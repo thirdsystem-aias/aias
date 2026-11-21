@@ -1,0 +1,8 @@
+{
+ "file": "statement_r2_guide.md",
+ "what": "r2 consent text carried by each labelling form: guide page 1, section \"How your labels will be used\" (heading and its five lines), and guide page 3, section \"Same terms as Part 1\" (heading and its paragraph), word for word, headings in bold as **...**. The live sign-up form's consent question names this section (\"I have read \\\"How your labels will be used\\\" and agree to take part.\").",
+ "source": "guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf (Drive file 15In6pw41jxpsro1rfRse3BOIy-ar8KmN, 200,234 bytes, SHA-256 709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d)",
+ "check": "lock/paperB_lock_v1_11.py --check: each section, spaces normalised, occurs in the pdftotext text of its page",
+ "r1_statement": "statement_exercise_doc.md (exercise doc rev 11) is kept unchanged as the r1 record: the invitation of 2026-11-13 carried it (as LOCK_STEPS r1 required; the email itself was not opened by the runner). Re-read on 2026-11-21 with the Claude Docs connector: still rev 11, same seven paragraphs (\"about 45 minutes\", tone only). Superseded for the forms by this file (DEVIATIONS Entry 3).",
+ "written": "2026-11-21, AIAS runner (Paper B lane)"
+}

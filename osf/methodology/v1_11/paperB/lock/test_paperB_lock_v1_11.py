@@ -61,9 +61,22 @@ class Forms(unittest.TestCase):
         code = L.read(L.P["code"]).replace("'Quoted sources'", "'Quoted sources (reviews)'")
         self.assertFalse(L.check_forms(code)["source"]["same"])
 
-    def test_code_statement_equals_statement_file(self):
-        self.assertEqual(L.code_statement(), L.statement_paragraphs())
-        self.assertEqual(len(L.statement_paragraphs()), 7)
+    def test_code_statement_equals_r2_statement_file(self):
+        self.assertEqual(L.code_statement(), L.statement_r2_paragraphs())
+        self.assertEqual(len(L.statement_r2_paragraphs()), 8)          # 2 headings + 5 lines + 1 paragraph
+        self.assertEqual(len(L.statement_paragraphs()), 7)             # r1 invitation statement, unchanged
+
+    def test_code_signup_equals_live_record(self):
+        s = L.code_signup()
+        self.assertEqual(s, L.signup())
+        self.assertIn("Part 2", s["description"])
+        self.assertIn("About 50 minutes", s["description"])
+        self.assertEqual(len(s["questions"]), 4)
+
+    def test_forms_r2_detects_a_changed_part2_item(self):
+        code = L.read(L.P["code"]).replace("says something about who I am.", "says a lot about who I am.")
+        self.assertEqual(L.check_forms_r2(code)["P2_TITLES"]["missing"], ["Buying this brand says a lot about who I am."])
+        self.assertTrue(all(not v["missing"] for v in L.check_forms_r2().values()))
 
     def test_js_literal_round_trip(self):
         import ast
@@ -81,9 +94,26 @@ class Forms(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         o = r.stdout
         self.assertIn("LOG: All 19 forms built.", o)
-        self.assertIn("map rows 5180", o)
+        m = re.search(r"map rows (\d+) expected (\d+)", o)
+        self.assertEqual(m.group(1), m.group(2))
+        self.assertGreater(int(m.group(1)), 5180)                     # 5 x 1,036 Part 1 rows + Part 2 rows
         self.assertIn("DESC_HAS_STATEMENT true", o)
-        self.assertIn('"equals_statement":true', o)
+        self.assertIn('"equals_live_description":true', o)
+        p2 = json.loads(re.search(r"^P2CHECK (.*)$", o, re.M).group(1))
+        self.assertTrue(p2["nav_ok"])
+        self.assertTrue(p2["order_ok"])
+        self.assertEqual(p2["brands"], p2["pages"])
+        self.assertEqual(p2["brands"], p2["know_items"])
+        self.assertEqual(p2["know"], ["Yes", "Only the name", "No"])
+        self.assertEqual(p2["scale"], ["1 · Not at all", "2 · A little", "3 · Somewhat", "4 · Quite a lot", "5 · Very much"])
+        self.assertEqual(p2["skip"], [["Yes, go to Part 2", "CONTINUE"], ["No, skip Part 2 and submit my labels", "SUBMIT"]])
+        self.assertFalse(p2["p2_required"])
+        n = re.search(r"identity rows (\d+) expected (\d+)", o)
+        self.assertEqual(n.group(1), n.group(2))
+        idc = json.loads(re.search(r"^IDCHECK (.*)$", o, re.M).group(1))
+        self.assertTrue(idc["brands_in_order"])
+        self.assertEqual([r[2] for r in idc["first"]], ["Yes", "Only the name", "No"])   # know_answer
+        self.assertEqual([r[3] for r in idc["first"]], [True, True, False])              # know
         q = json.loads(re.search(r"^QCHECK (.*)$", o, re.M).group(1))
         g = L.guide_page1()
         self.assertEqual([x["title"] for x in q], g["titles"])
@@ -108,8 +138,11 @@ class Statement(unittest.TestCase):
 
     def test_prereg_statement_block_matches_file(self):
         pr = L.read(L.P["prereg"])
-        self.assertIn("<!-- BEGIN STATEMENT -->\n" + L.prereg_statement_body() + "\n<!-- END STATEMENT -->", pr)
+        self.assertIn("<!-- BEGIN STATEMENT -->\n" + L.prereg_statement_r2_body() + "\n<!-- END STATEMENT -->", pr)
+        self.assertIn("<!-- BEGIN INVITATION_R1 -->\n" + L.prereg_statement_body() + "\n<!-- END INVITATION_R1 -->", pr)
+        self.assertIn("<!-- BEGIN SIGNUP -->\n" + L.prereg_signup_body() + "\n<!-- END SIGNUP -->", pr)
         self.assertIn("<!-- BEGIN GUIDE -->\n" + L.prereg_guide_body() + "\n<!-- END GUIDE -->", pr)
+        self.assertIn("#### Page 3", L.prereg_guide_body())
 
 
 class Packets(unittest.TestCase):
@@ -175,7 +208,63 @@ class Manifest(unittest.TestCase):
     def test_locked_files_exist_and_tag_is_the_proposed_one(self):
         missing = [L.REL(p) for p in L.LOCKED if not os.path.exists(p)]
         self.assertEqual(missing, [])
-        self.assertEqual(L.TAG, "v1.11-paperB-prereg-r1")
+        self.assertEqual(L.TAG, "v1.11-paperB-prereg-r2")
+        self.assertEqual(L.R1_TAG, "v1.11-paperB-prereg-r1")
+        self.assertNotEqual(L.P["manifest"], os.path.join(L.PB, "prereg", "LOCK_MANIFEST_v1_11_paperB.sha256"))
+        self.assertTrue(L.P["anchor"].endswith("git_anchor_v1_11_paperB_r2.json"))
+
+    def test_r1_records_unchanged(self):
+        """r2 changes only the files it amends; every r1 record (guide pages, statement, packets, sample) verifies."""
+        bad = set(L.verify_manifest(os.path.join(L.PB, "prereg", "LOCK_MANIFEST_v1_11_paperB.sha256")))
+        amended = {L.REL(p) for p in [L.P["prereg"], L.P["code"], os.path.join(L.PB, "forms", "mock_test.js"),
+                                      os.path.join(L.PB, "forms", "mock_driver.js"), os.path.abspath(L.__file__),
+                                      os.path.join(L.HERE, "test_paperB_lock_v1_11.py"),
+                                      os.path.join(L.PB, "LOCK_STEPS.md"),
+                                      os.path.join(L.PB, os.pardir, "anchor", "DEVIATIONS.md")]}
+        self.assertTrue(bad <= amended, bad - amended)
+        for k in ("page1", "page2", "guide_md", "diff", "statement", "sample", "judge", "design", "make_packets"):
+            self.assertNotIn(L.REL(L.P[k]), bad)
+
+
+class GuideR2(unittest.TestCase):
+    def test_pdf_is_the_locked_guide(self):
+        self.assertEqual(os.path.getsize(L.P["pdf"]), 200234)
+        self.assertEqual(L.sha256(L.P["pdf"]), "709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d")
+        self.assertIn("page 3 of 3", L.pdf_page_text(3))
+
+    def test_r2_markdown_is_generated_from_pdf(self):
+        self.assertEqual(L.read(L.P["guide_md_r2"]), L.guide_markdown_r2() + "\n")
+
+    def test_r2_page2_equals_judge_rules_and_scale(self):
+        d = L.diff_guide_r2()
+        self.assertTrue(d["identical"], d["differences"])
+        self.assertEqual((d["judge_lines"], d["rules"], d["scale_lines"]), (14, 7, 5))
+        self.assertEqual(json.load(open(L.P["diff_r2"], encoding="utf-8")), d)
+
+    def test_r2_line_join_and_diff_detect_changes(self):
+        lines = L.pdf_page_lines(2)
+        g = L.guide_block_r2(lines)
+        self.assertEqual(len(g), 14)
+        bad = [l.replace("Plain facts", "Simple facts") for l in lines]
+        self.assertEqual([x["line"] for x in L.diff_guide_r2(L.guide_block_r2(bad))["differences"]], [4])
+
+    def test_r2_statement_occurs_in_guide_and_detects_a_change(self):
+        self.assertEqual(L.statement_r2_in_guide(), {"How your labels will be used": True, "Same terms as Part 1": True})
+        md = L.read(L.P["statement_r2"]).replace("only I keep the key", "only we keep the key")
+        self.assertFalse(L.statement_r2_in_guide(md)["How your labels will be used"])
+
+    def test_signup_agrees_with_guide_and_detects_a_change(self):
+        r = L.signup_vs_guide()
+        self.assertTrue(all(v["same"] for v in r.values()), r)
+        self.assertEqual(r["minutes"]["guide"], "50")
+        bad = L.signup()["description"].replace("About 50 minutes", "About 45 minutes")
+        self.assertFalse(L.signup_vs_guide(bad)["minutes"]["same"])
+
+    def test_identity_load_overlap(self):
+        il = L.il_overlap()
+        self.assertEqual(L.sha256(L.P["il"]), L.IL_SOURCE_SHA256)
+        self.assertEqual((il["pairs"], il["names"], il["il_rows"]), (48, 47, 72))
+        self.assertEqual(il["by_substrate"], {"v0.20": 17, "v0.21": 17, "v0.22": 14})
 
     def test_write_anchor_refuses_without_osf_note(self):
         with self.assertRaises(SystemExit):

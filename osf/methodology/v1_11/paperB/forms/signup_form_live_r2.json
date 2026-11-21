@@ -1,0 +1,18 @@
+{
+ "what": "The live sign-up form, as used (built by hand by the author in Google Forms, not by Code.gs buildSignupForm()). Text only: no response, name or email was read.",
+ "form_drive_id": "1gNgfw5R0Tzs7RnyzzaF5lKmXb-zaI_jEYQFQAWCnJgQ",
+ "drive_title": "AIAS Sentiment labels — sign-up (SVA Class of 2027)",
+ "drive_modified_utc": "2026-11-17T21:52:08.434Z",
+ "read": "2026-11-21T13:44Z, public form page (viewform), FB_PUBLIC_LOAD_DATA_ parsed by the runner; the page was still accepting responses at that time",
+ "form_title": "Sign-up: Labeling AI answers about brands (Class of 2027)",
+ "description": "An optional exercise before our class in April. Part 1: read about 55 short AI answers about brands and rate the tone toward one brand in each. Part 2 (about 5 minutes, you can skip it): rate what buying each brand says about the person. About 50 minutes in all, on your own time, due December 4. Not graded.\n\nBefore you sign up, please read the three-page guide, including \"How your labels will be used\": https://drive.google.com/file/d/15In6pw41jxpsro1rfRse3BOIy-ar8KmN/view\n\nSign up by November 20. Questions: pablou@pablou.com\n\nYou can withdraw your answers until December 18, no questions asked.",
+ "questions": [
+  {"title": "Your full name", "type": "short answer", "required": true, "choices": []},
+  {"title": "Your SVA email", "type": "short answer", "required": true, "choices": []},
+  {"title": "I have read \"How your labels will be used\" and agree to take part.", "type": "multiple choice", "required": true, "choices": ["Yes, I agree"]},
+  {"title": "Would you like to be thanked by name in the paper's acknowledgments?", "type": "multiple choice", "required": true, "choices": ["No, keep me anonymous", "Yes, thank me by name"]}
+ ],
+ "confirmation_message_live": null,
+ "confirmation_message_note": "Not readable from the public page. Suggested (coordinator, 2026-11-21), for the author to set by hand if he wants it: see confirmation_message_suggested.",
+ "confirmation_message_suggested": "Thanks for signing up! You'll get your own form by email on Monday, November 23. It takes about 50 minutes and is due December 4."
+}

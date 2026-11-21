@@ -78,3 +78,38 @@ Expect PASS for each folder. On a mismatch: re-upload that folder and verify aga
 - Invitations go out with the statement exactly as locked; the sign-up form is built by `buildSignupForm()` from the locked `Code.gs`.
 - After sign-up closes (Fri 11-20): `python3 osf/methodology/v1_11/paperB/packets/make_packets_v1_11_paperB.py --n <N> --variant b --out <dir>` (seed 111023), then `forms/mock_run.sh <dir>` before Pablo imports `packets/packets_all.csv`. A different N changes the packets, not the rule; record N and the new `packet_design.json` hashes.
 - Merge note: this branch appends DEVIATIONS Entry 2 to `osf/methodology/v1_11/anchor/DEVIATIONS.md`; `v1.11` itself is not moved.
+
+---
+
+# r2 — pre-registration amendment (for the coordinator, after Pablo's 24-hour window)
+
+Prepared 2026-11-21 by the runner (Paper B lane). Run before the personal forms go out (Mon 2026-11-23), in the same worktree, with the same rules (`zsh -ic '...'`, ≤ 55 s per call, attribution lines on every commit, never touch `/Users/pablou/aias`). r1 (tag `v1.11-paperB-prereg-r1`, its manifest `prereg/LOCK_MANIFEST_v1_11_paperB.sha256` and anchor `../anchor/git_anchor_v1_11_paperB.json`) is not moved or rewritten. `H=osf/methodology/v1_11/paperB/lock/paperB_lock_v1_11.py` (now r2: `TAG = v1.11-paperB-prereg-r2`; needs `pdftotext`, `/opt/homebrew/bin/pdftotext` on the Mac).
+
+## r2.0 Preconditions (stop if any fails)
+
+1. Tag free: `git tag -l v1.11-paperB-prereg-r2; git ls-remote --tags origin | grep -c "v1.11-paperB-prereg-r2"` → no line, then `0`.
+2. Worktree clean, on `v1.11-paperB`.
+3. **Guide unchanged:** Drive file `15In6pw41jxpsro1rfRse3BOIy-ar8KmN` still 200,234 bytes with SHA-256 `709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d` (download and `shasum -a 256`). If it differs, Pablo changed the guide: stop and ask.
+4. **Part 2 wording:** if wording other than guide page 3's arrived before the lock, stop: the guide, `Code.gs` and the pre-registration change together.
+5. **Sign-up count N** (the one open item on 2026-11-21): Pablo gives N (codes R01…RN only). Then:
+   ```
+   cd /Users/pablou/aias/_worktrees/v1.11-paperB && PYTHONDONTWRITEBYTECODE=1 python3 osf/methodology/v1_11/paperB/packets/make_packets_v1_11_paperB.py --n <N> --variant b --out /tmp/paperB_packets_N<N> && osf/methodology/v1_11/paperB/forms/mock_run.sh /tmp/paperB_packets_N<N> | grep -E "forms built|map rows|label rows|identity rows|P2CHECK" | cut -c1-200
+   ```
+   Record N, the item split (`items_per_student`) and the `outputs_sha256` of `packet_design.json` in DEVIATIONS Entry 3 ("Packets" paragraph) before `--lock-manifest`. Hand `packets/packets_all.csv` to Pablo; `key_PRIVATE/` never leaves the Mac.
+6. Optional, Pablo's call: set the live sign-up form's confirmation message to the suggested text in `forms/signup_form_live_r2.json`; the live form was still accepting responses at 2026-11-21 13:44 UTC (close it if sign-up is over).
+
+## r2.1 Readiness check and tests
+
+```
+cd /Users/pablou/aias/_worktrees/v1.11-paperB && PYTHONDONTWRITEBYTECODE=1 python3 $H --check
+cd /Users/pablou/aias/_worktrees/v1.11-paperB && TMPDIR=/tmp PYTHONDONTWRITEBYTECODE=1 python3 -m unittest osf/methodology/v1_11/paperB/lock/test_paperB_lock_v1_11.py 2>&1 | tail -3
+```
+Expect all checks to pass (count printed) and `OK`.
+
+## r2.2 Content lock, tag, push, deposit, anchor
+
+As r1 §2–§7, with: manifest `prereg/LOCK_MANIFEST_v1_11_paperB_r2.sha256` (`--lock-manifest`, then `--verify-lock`; one line per file in `LOCKED`, 29); status line "r2, amendment of r1, lock-ready, not locked (2026-11-21)" → "r2, locked (<date>)" before `--lock-manifest`; commit message "v1.11 Paper B prereg r2 content lock (Part 2, three-page guide, live sign-up form)"; annotated tag `v1.11-paperB-prereg-r2` at that commit ("AIAS v1.11 Sentiment Paper B, pre-registration r2 (amends r1). Locked before the personal forms; no label or Part 2 answer collected."); push branch and tag; OSF deposit of the same folders to `methodology/v1_11/paperB/` (new files: `guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf`, `guide/STUDENT_GUIDE_v1_11_paperB_r2.md`, `guide/guide_vs_judge_v1_11_paperB_r2.json`, `statement/statement_r2_*`, `forms/signup_form_live_r2.json`, `prereg/LOCK_MANIFEST_v1_11_paperB_r2.sha256`; changed: the pre-registration, `Code.gs`, the mock, the lock script and its tests, this file, `anchor/DEVIATIONS.md`) with `osf_deposit.py` (dry run first; changed files need `--allow-new-versions`, on purpose); then `python3 $H --write-anchor --osf-note "..."` writes `../anchor/git_anchor_v1_11_paperB_r2.json`; commit, push, deposit it; verify by SHA-256.
+
+## r2.3 After the lock
+
+Pablo imports `packets_all.csv`, pastes the r2 `Code.gs`, fills `CONFIG.VIDEO_URL`, runs `testBuildOne()` (check Part 2: "No" jumps to the next brand, the skip choice submits), then `buildLabelForms()`; forms out Mon 11-23. Do not run `buildSignupForm()`.

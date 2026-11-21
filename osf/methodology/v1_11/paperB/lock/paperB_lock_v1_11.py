@@ -1,33 +1,49 @@
 #!/usr/bin/env python3
-"""Sentiment Paper B (human labels, v1.11): lock helper. r1, 2026-11-11, AIAS runner (branch v1.11-paperB).
+"""Sentiment Paper B (human labels, v1.11): lock helper. r1, 2026-11-11; r2, 2026-11-21 (pre-registration
+amendment r2: three-page guide PDF, Part 2, live sign-up form), AIAS runner (branch v1.11-paperB).
 
-No network, no model call. Commands (run from anywhere; paths are relative to the repo root):
-  --guide-md        write guide/STUDENT_GUIDE_v1_11_paperB.md from the two saved guide pages (guide/source)
-  --diff-guide      compare guide page 2 with judge_prompt_v1_11.md rules 1-7 and the valence scale
-                    (writes guide/guide_vs_judge_v1_11_paperB.json; exit 1 on any difference)
-  --sync            write the statement (statement/statement_exercise_doc.md) into forms/Code.gs and into
-                    the pre-registration, and the guide text into the pre-registration (between markers)
+No network, no model call. Needs pdftotext (poppler) for the r2 guide PDF. Commands (paths relative to the repo):
+  --guide-md        write guide/STUDENT_GUIDE_v1_11_paperB_r2.md from the locked guide PDF (pdftotext, per page);
+                    the r1 file guide/STUDENT_GUIDE_v1_11_paperB.md (two HTML pages) is kept as the r1 record
+  --diff-guide      compare guide page 2 (PDF) with judge_prompt_v1_11.md rules 1-7 and the valence scale
+                    (writes guide/guide_vs_judge_v1_11_paperB_r2.json; exit 1 on any difference)
+  --sync            write the r2 consent text (statement/statement_r2_guide.md) into forms/Code.gs (STATEMENT)
+                    and the live sign-up form record (forms/signup_form_live_r2.json) into Code.gs (SIGNUP); into
+                    the pre-registration: the r2 consent text, the r1 invitation statement, the sign-up form
+                    description and the r2 guide text (between markers)
   --check           every readiness check (below); exit 1 if any fails
   --lock-manifest   write prereg/LOCK_MANIFEST_v1_11_paperB.sha256 (refuses if --check fails)
   --verify-lock     every file in the manifest has its recorded SHA-256
   --write-anchor --osf-note "..."   anchor/git_anchor_v1_11_paperB.json (after tag, push and OSF deposit)
 """
-import argparse, ast, csv, datetime, hashlib, html, json, os, re, subprocess, sys, tempfile
+import argparse, ast, csv, datetime, hashlib, html, json, os, re, shutil, subprocess, sys, tempfile
 from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PB = os.path.normpath(os.path.join(HERE, os.pardir))                       # .../v1_11/paperB
 REPO = os.path.normpath(os.path.join(PB, os.pardir, os.pardir, os.pardir, os.pardir))
 REL = lambda p: os.path.relpath(p, REPO)
-TAG = "v1.11-paperB-prereg-r1"
+TAG = "v1.11-paperB-prereg-r2"          # proposed; r1 = v1.11-paperB-prereg-r1 (commit cbfeeb4), not moved
+R1_TAG = "v1.11-paperB-prereg-r1"
 BRANCH = "v1.11-paperB"
+# r2 guide: three-page PDF, final as is (author, replaced on Drive 2026-11-17 3:28 pm CT)
+GUIDE_R2_DRIVE_ID = "15In6pw41jxpsro1rfRse3BOIy-ar8KmN"
+GUIDE_R2_BYTES = 200234
+GUIDE_R2_SHA256 = "709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d"
+GUIDE_R2_READ = "2026-11-21 (Drive file downloaded, size and SHA-256 verified; Drive modifiedTime 2026-11-17T21:28:14.676Z)"
+# Part 2 secondary test: AI-rated identity load (v0.37, IL-Direct = R_cult_total - R_cat_total) per brand
+IL_SOURCE = "osf/methodology/v1_7/data/v1_7_cpc.csv"
+IL_SOURCE_SHA256 = "45009bceb164c545f8ba9cc010d8de0548120d087fa7637e6599d9b1d0ffbb8e"
+IL_SAMPLE_PAIRS = 48                     # (substrate, brand) pairs of the 518 labelled units with IL-Direct
+IL_SAMPLE_NAMES = 47                     # distinct brand names among them (Rare Beauty in v0.20 and v0.21)
 GUIDE_URL = "https://claude.ai/artifact/4sCt6DcfA4RD6h4TdvUdZZ"
 GUIDE_VERSION = "1794367225-74d8"
 GUIDE_READ = "2026-11-11"
 STATEMENT_URL = "https://claude.ai/artifact/QHkHLwkqZHAaHs7pTrFTH2"
 P = {
     "prereg": os.path.join(PB, "prereg", "PRE_REGISTRATION_v1_11_paperB.md"),
-    "manifest": os.path.join(PB, "prereg", "LOCK_MANIFEST_v1_11_paperB.sha256"),
+    # r2 manifest (the r1 manifest, LOCK_MANIFEST_v1_11_paperB.sha256, stays as locked at r1)
+    "manifest": os.path.join(PB, "prereg", "LOCK_MANIFEST_v1_11_paperB_r2.sha256"),
     "page1": os.path.join(PB, "guide", "source", "Main.dc.html"),
     "page2": os.path.join(PB, "guide", "source", "Rules.dc.html"),
     "guide_md": os.path.join(PB, "guide", "STUDENT_GUIDE_v1_11_paperB.md"),
@@ -39,16 +55,29 @@ P = {
     "make_packets": os.path.join(PB, "packets", "make_packets_v1_11_paperB.py"),
     "coi": os.path.join(PB, "packets", "coi_screen_v1_11_paperB.py"),
     "design": os.path.join(PB, "packets", "packet_design_N19_b.json"),
-    "anchor": os.path.join(PB, os.pardir, "anchor", "git_anchor_v1_11_paperB.json"),
+    # r2 anchor (the r1 anchor, git_anchor_v1_11_paperB.json, is kept as written at the r1 lock)
+    "anchor": os.path.join(PB, os.pardir, "anchor", "git_anchor_v1_11_paperB_r2.json"),
+    # r2
+    "pdf": os.path.join(PB, "guide", "source", "STUDENT_GUIDE_v1_11_paperB_r2.pdf"),
+    "guide_md_r2": os.path.join(PB, "guide", "STUDENT_GUIDE_v1_11_paperB_r2.md"),
+    "diff_r2": os.path.join(PB, "guide", "guide_vs_judge_v1_11_paperB_r2.json"),
+    "statement_r2": os.path.join(PB, "statement", "statement_r2_guide.md"),
+    "statement_r2_source": os.path.join(PB, "statement", "statement_r2_source.json"),
+    "signup": os.path.join(PB, "forms", "signup_form_live_r2.json"),
+    "il": os.path.join(REPO, IL_SOURCE),
 }
 LOCKED = [P["prereg"], P["guide_md"], P["page1"], P["page2"], P["diff"], P["statement"],
+          P["pdf"], P["guide_md_r2"], P["diff_r2"], P["statement_r2"], P["statement_r2_source"], P["signup"],
           os.path.join(PB, "statement", "statement_source.json"), P["code"],
           os.path.join(PB, "forms", "mock_test.js"), os.path.join(PB, "forms", "mock_driver.js"),
           os.path.join(PB, "forms", "mock_run.sh"), P["make_packets"], P["coi"], P["design"],
           os.path.abspath(__file__), os.path.join(HERE, "test_paperB_lock_v1_11.py"),
           os.path.join(PB, "LOCK_STEPS.md"),
           # pinned inputs (unchanged by this study)
-          P["sample"], P["judge"], os.path.join(PB, os.pardir, "anchor", "DEVIATIONS.md")]
+          P["sample"], P["judge"], os.path.join(PB, os.pardir, "anchor", "DEVIATIONS.md"), P["il"],
+          # the r1 lock record, unchanged
+          os.path.join(PB, "prereg", "LOCK_MANIFEST_v1_11_paperB.sha256"),
+          os.path.join(PB, os.pardir, "anchor", "git_anchor_v1_11_paperB.json")]
 AI_USE = ("## Use of AI tools {-}\n\nDuring the preparation of this work the author used AI tools (Anthropic's "
           "Claude) to assist with study design, analysis and writing. The author reviewed and edited all content "
           "and takes full responsibility for it.")
@@ -223,6 +252,173 @@ def statement_vs_guide(md=None, page1=None):
     return out
 
 
+# ------------------------------------------------------------------ r2: the three-page guide PDF
+def pdftotext_bin():
+    b = shutil.which("pdftotext") or "/opt/homebrew/bin/pdftotext"
+    if not os.path.exists(b):
+        sys.exit("pdftotext (poppler) not found: needed to read the r2 guide PDF")
+    return b
+
+
+def pdftotext_version():
+    r = subprocess.run([pdftotext_bin(), "-v"], capture_output=True, text=True)
+    return (r.stderr or r.stdout).splitlines()[0].strip()
+
+
+def pdf_page_lines(n, pdf=None):
+    """Text of page n of the guide PDF (pdftotext, reading order, UTF-8): non-empty lines, stripped."""
+    out = subprocess.run([pdftotext_bin(), "-enc", "UTF-8", "-f", str(n), "-l", str(n), pdf or P["pdf"], "-"],
+                         check=True, capture_output=True, text=True).stdout
+    return [l.strip() for l in out.splitlines() if l.strip()]
+
+
+def norm(s):
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def pdf_page_text(n, pdf=None):
+    return norm(" ".join(pdf_page_lines(n, pdf)))
+
+
+def guide_markdown_r2():
+    out = ["# Student guide, Sentiment Paper B (three pages), as locked by pre-registration r2", "",
+           f"Source: Google Drive file `{GUIDE_R2_DRIVE_ID}` (\"Labeling AI answers about brands - student guide "
+           f"(SVA Class of 2027).pdf\"), {GUIDE_R2_BYTES:,} bytes, read {GUIDE_R2_READ}. Saved byte for byte as "
+           "`guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf`; this file is generated from it by "
+           f"`lock/paperB_lock_v1_11.py --guide-md` with `{pdftotext_version()}` (text only, in pdftotext's reading "
+           "order, one line per extracted line, empty lines dropped; letter-spaced headings come out spaced; layout, "
+           "colours and bold dropped). The words are the guide's, unchanged. The PDF is the locked guide.", "",
+           "| Page | File | SHA-256 |", "|---|---|---|",
+           f"| 1-3 | `guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf` | `{sha256(P['pdf'])}` |", ""]
+    for n in (1, 2, 3):
+        out += [f"## Page {n}", "", "```text"] + pdf_page_lines(n) + ["```", ""]
+    return "\n".join(out)
+
+
+def guide_block_r2(lines=None):
+    """Page 2 (PDF), from 'Rules:' to the end of the '-2 = ' scale line, wrapped lines joined with a space."""
+    lines = lines if lines is not None else pdf_page_lines(2)
+    i = lines.index("Rules:")
+    start = re.compile(r"^(Rules:|Valence scale:|\d\. |-?\d = )")
+    out = []
+    for l in lines[i:]:
+        if l.startswith("All examples are invented"):
+            break
+        if start.match(l) or not out:
+            out.append(l)
+        else:
+            out[-1] = out[-1] + " " + l
+    return out
+
+
+def diff_guide_r2(g=None, j=None):
+    d = diff_guide(guide_block_r2() if g is None else g, j)
+    d["compared"] = ("judge_prompt_v1_11.md USER_TEMPLATE, from 'Rules:' to the '-2 = ' scale line, vs guide page 2 "
+                     "of guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf (pdftotext; lines wrapped by the PDF joined "
+                     "with one space before comparing); exact string comparison per line")
+    return d
+
+
+def check_forms_r2(code=None):
+    """Code.gs question and option wording occurs on the r2 guide (Part 1: page 1; Part 2: page 3)."""
+    code = code if code is not None else read(P["code"])
+    p1, p3 = pdf_page_text(1), pdf_page_text(3)
+    strip = lambda t: re.sub(r"^(\d|[ABC])\. ", "", t)
+    res = {}
+    for name in ("Q_TITLES", "TONE", "SOURCE", "SURE", "BOTH"):
+        vals = [strip(v) for v in js_array(code, name)]
+        res[name] = {"missing": [v for v in vals if v not in p1]}
+    for name in ("P2_TITLES", "P2_KNOW"):
+        vals = [strip(v) for v in js_array(code, name)]
+        res[name] = {"missing": [v for v in vals if v not in p3]}
+    scale = [v.replace(" · ", " ") for v in js_array(code, "P2_SCALE")]
+    res["P2_SCALE"] = {"missing": [v for v in scale if v not in p3]}
+    know = "Yes · Only the name · No" in p3 and js_array(code, "P2_KNOW") == ["Yes", "Only the name", "No"]
+    res["P2_KNOW"]["order_as_guide"] = know
+    return res
+
+
+def statement_r2_sections(md=None):
+    """[(heading, [lines])] of statement/statement_r2_guide.md."""
+    md = md if md is not None else read(P["statement_r2"])
+    secs = []
+    for p in [p.strip() for p in md.split("\n\n") if p.strip()]:
+        m = re.fullmatch(r"\*\*(.+)\*\*", p)
+        if m:
+            secs.append((m.group(1), []))
+        else:
+            secs[-1][1].append(norm(p))
+    return secs
+
+
+def statement_r2_paragraphs(md=None):
+    out = []
+    for h, ls in statement_r2_sections(md):
+        out += [h] + ls
+    return out
+
+
+def statement_r2_in_guide(md=None):
+    secs = statement_r2_sections(md)
+    pages = {"How your labels will be used": 1, "Same terms as Part 1": 3}
+    return {h: (h in pages and norm(" ".join([h] + ls)) in pdf_page_text(pages[h])) for h, ls in secs}
+
+
+def signup():
+    return json.loads(read(P["signup"]))
+
+
+def signup_vs_guide(desc=None, page1=None):
+    """Facts the live sign-up description shares with guide page 1 (r2) must agree."""
+    d = norm(desc if desc is not None else signup()["description"])
+    lines = page1 if page1 is not None else pdf_page_lines(1)
+    g = norm(" ".join(lines))
+    head = "".join(re.sub(r"(?<=\S) (?=\S)", "", l) for l in lines[:4])      # letter-spaced header line
+    mon = {m[:3]: m for m in MONTHS}
+    dates = re.findall(r"\b(Nov|Dec|Apr) (\d+)\b", g)
+    facts = {
+        "answers": (re.search(r"about (\d+) short AI answers", d), re.search(r"about (\d+) short AI answers", g)),
+        "minutes": (re.search(r"About (\d+) minutes in all", d), re.search(r"ABOUT(\d+)MINUTES", head)),
+        "due": (re.search(r"due (" + "|".join(MONTHS) + r") (\d+)", d), dates[2] if len(dates) == 4 else None),
+        "withdraw_until": (re.search(r"withdraw your answers until (" + "|".join(MONTHS) + r") (\d+)", d),
+                           re.search(r"withdraw your labels until (" + "|".join(MONTHS) + r") (\d+)", g)),
+    }
+    out = {}
+    for k, (a, b) in facts.items():
+        if k in ("answers", "minutes"):
+            sa, sb = a and a.group(1), b and b.group(1)
+        elif k == "due":
+            sa, sb = a and _date(a.group(1), a.group(2)), b and _date(mon[b[0]], b[1])
+        else:
+            sa, sb = a and _date(a.group(1), a.group(2)), b and _date(b.group(1), b.group(2))
+        out[k] = {"signup": sa, "guide": sb, "same": sa is not None and sa == sb}
+    return out
+
+
+def code_signup(code=None):
+    code = code if code is not None else read(P["code"])
+    return json.loads(code.split("const SIGNUP = ", 1)[1].split(";\n// END SIGNUP", 1)[0])
+
+
+def il_overlap():
+    """(substrate, brand) pairs of the 518 labelled units that have AI-rated identity load (IL-Direct)."""
+    csv.field_size_limit(sys.maxsize)
+    with open(P["il"], newline="", encoding="utf-8") as fh:
+        il = {(r["substrate"], r["brand"]) for r in csv.DictReader(fh)}
+    with open(P["sample"], newline="", encoding="utf-8") as fh:
+        units = [r for r in csv.DictReader(fh) if r["unit_type"] != "recognition"]
+    pairs = set()
+    for r in units:
+        m = re.search(r"v0\.\d+", r["unit_id"])
+        if m and (m.group(0), r["brand_display"]) in il:
+            pairs.add((m.group(0), r["brand_display"]))
+    by = {}
+    for s, b in pairs:
+        by[s] = by.get(s, 0) + 1
+    return {"pairs": len(pairs), "names": len({b for _, b in pairs}), "by_substrate": dict(sorted(by.items())),
+            "il_rows": len(il)}
+
+
 # ------------------------------------------------------------------ pre-registration blocks
 def replace_between(text, begin, end, body):
     a, rest = text.split(begin, 1)
@@ -236,21 +432,43 @@ def prereg_statement_body(md=None):
 
 
 def prereg_guide_body():
-    g = read(P["guide_md"]).split("## Page 1", 1)[1]
-    return "#### Page 1" + g.replace("## Page 2", "#### Page 2").rstrip("\n")
+    """r2: the three pages of the PDF guide (guide/STUDENT_GUIDE_v1_11_paperB_r2.md)."""
+    g = read(P["guide_md_r2"]).split("## Page 1", 1)[1]
+    return "#### Page 1" + g.replace("## Page 2", "#### Page 2").replace("## Page 3", "#### Page 3").rstrip("\n")
+
+
+def prereg_statement_r2_body(md=None):
+    return prereg_statement_body(md if md is not None else read(P["statement_r2"]))
+
+
+def prereg_signup_body():
+    return "\n>\n".join("> " + p.strip() for p in signup()["description"].strip().split("\n\n"))
+
+
+def code_signup_literal():
+    return json.dumps(signup(), ensure_ascii=False, indent=1)
 
 
 def sync():
-    md = read(P["statement"])
     code = read(P["code"])
-    lines = ",\n".join("  " + js_literal(p) for p in statement_paragraphs(md)) + ","
+    lines = ",\n".join("  " + js_literal(p) for p in statement_r2_paragraphs()) + ","
     a, rest = code.split("const STATEMENT = [\n", 1)
     _, b = rest.split("].join('\\n\\n');", 1)
-    open(P["code"], "w", encoding="utf-8").write(a + "const STATEMENT = [\n" + lines + "\n].join('\\n\\n');" + b)
+    code = a + "const STATEMENT = [\n" + lines + "\n].join('\\n\\n');" + b
+    a, rest = code.split("const SIGNUP = ", 1)
+    _, b = rest.split(";\n// END SIGNUP", 1)
+    code = a + "const SIGNUP = " + code_signup_literal() + ";\n// END SIGNUP" + b
+    open(P["code"], "w", encoding="utf-8").write(code)
     pr = read(P["prereg"])
-    pr = replace_between(pr, "<!-- BEGIN STATEMENT -->", "<!-- END STATEMENT -->", prereg_statement_body(md))
+    pr = replace_between(pr, "<!-- BEGIN STATEMENT -->", "<!-- END STATEMENT -->", prereg_statement_r2_body())
+    pr = replace_between(pr, "<!-- BEGIN INVITATION_R1 -->", "<!-- END INVITATION_R1 -->", prereg_statement_body())
+    pr = replace_between(pr, "<!-- BEGIN SIGNUP -->", "<!-- END SIGNUP -->", prereg_signup_body())
     pr = replace_between(pr, "<!-- BEGIN GUIDE -->", "<!-- END GUIDE -->", prereg_guide_body())
     open(P["prereg"], "w", encoding="utf-8").write(pr)
+
+
+def block(text, name):
+    return text.split(f"<!-- BEGIN {name} -->\n", 1)[1].split(f"\n<!-- END {name} -->", 1)[0]
 
 
 # ------------------------------------------------------------------ packets and the COI screen
@@ -297,22 +515,39 @@ def check_packets(outdir):
 def checks(packets=True):
     res = []
     add = lambda name, ok, info="": res.append({"check": name, "ok": bool(ok), "info": info})
-    add("guide markdown matches the saved pages", read(P["guide_md"]) == guide_markdown() + "\n")
-    d = diff_guide()
-    add("guide page 2 = judge rules 1-7 and scale, word for word", d["identical"] and d["rules"] == 7
-        and d["scale_lines"] == 5, f"{len(d['differences'])} differences")
+    # r1 records, kept unchanged
+    add("r1 record: guide markdown matches the two saved r1 pages", read(P["guide_md"]) == guide_markdown() + "\n")
+    add("r1 record: r1 diff file is current", json.loads(read(P["diff"])) == diff_guide())
+    add("r1 record: invitation statement agrees with r1 guide page 1", all(v["same"] for v in statement_vs_guide().values()))
+    # r2 guide
+    add("r2 guide: PDF is the locked file (200,234 bytes, SHA-256 709d57ba...)",
+        os.path.getsize(P["pdf"]) == GUIDE_R2_BYTES and sha256(P["pdf"]) == GUIDE_R2_SHA256)
+    add("r2 guide: markdown matches the PDF", read(P["guide_md_r2"]) == guide_markdown_r2() + "\n")
+    d = diff_guide_r2()
+    add("r2 guide: page 2 = judge rules 1-7 and scale, word for word", d["identical"] and d["rules"] == 7
+        and d["scale_lines"] == 5 and json.loads(read(P["diff_r2"])) == d, f"{len(d['differences'])} differences")
     f = check_forms()
-    add("forms: four questions and options = guide page 1", all(v["same"] for v in f.values()),
+    add("forms: Part 1 questions and options = r1 guide page 1 (unchanged)", all(v["same"] for v in f.values()),
         [k for k, v in f.items() if not v["same"]])
-    add("forms: STATEMENT = statement file, word for word", code_statement() == statement_paragraphs())
-    sv = statement_vs_guide()
-    add("statement agrees with guide page 1 (answers, time, due date, withdrawal date)",
+    f2 = check_forms_r2()
+    add("forms: Part 1 and Part 2 wording occurs on r2 guide pages 1 and 3",
+        all(not v["missing"] for v in f2.values()) and f2["P2_KNOW"]["order_as_guide"],
+        {k: v for k, v in f2.items() if v["missing"]})
+    add("forms: STATEMENT = r2 consent text (guide page 1 and page 3), word for word",
+        code_statement() == statement_r2_paragraphs() and all(statement_r2_in_guide().values()),
+        statement_r2_in_guide())
+    add("forms: SIGNUP = the live sign-up form record", code_signup() == signup())
+    sv = signup_vs_guide()
+    add("live sign-up form agrees with r2 guide page 1 (answers, minutes, due date, withdrawal date)",
         all(v["same"] for v in sv.values()), {k: v for k, v in sv.items() if not v["same"]})
+    il = il_overlap()
+    add("Part 2: AI-rated identity load source pinned; 48 sample (substrate, brand) pairs, 47 names",
+        sha256(P["il"]) == IL_SOURCE_SHA256 and il["pairs"] == IL_SAMPLE_PAIRS and il["names"] == IL_SAMPLE_NAMES, il)
     pr = read(P["prereg"])
-    add("pre-registration carries the statement verbatim",
-        pr.split("<!-- BEGIN STATEMENT -->\n", 1)[1].split("\n<!-- END STATEMENT -->", 1)[0] == prereg_statement_body())
-    add("pre-registration carries the guide verbatim",
-        pr.split("<!-- BEGIN GUIDE -->\n", 1)[1].split("\n<!-- END GUIDE -->", 1)[0] == prereg_guide_body())
+    add("pre-registration carries the r2 consent text, the r1 invitation statement and the sign-up text verbatim",
+        block(pr, "STATEMENT") == prereg_statement_r2_body() and block(pr, "INVITATION_R1") == prereg_statement_body()
+        and block(pr, "SIGNUP") == prereg_signup_body())
+    add("pre-registration carries the r2 guide verbatim", block(pr, "GUIDE") == prereg_guide_body())
     coi_sec = pr.split("### Conflict of interest {-}", 1)[1].split("\n### ", 1)[0] if "### Conflict of interest {-}" in pr else ""
     add("Samsung named only in the COI section", "Samsung" in coi_sec and "Samsung" not in pr.replace(coi_sec, ""))
     eth = pr.find("### Ethics {-}")
@@ -389,11 +624,11 @@ def main():
     ap.add_argument("--osf-note", default="")
     a = ap.parse_args()
     if a.guide_md:
-        open(P["guide_md"], "w", encoding="utf-8").write(guide_markdown() + "\n")
-        print("written", REL(P["guide_md"]))
+        open(P["guide_md_r2"], "w", encoding="utf-8").write(guide_markdown_r2() + "\n")
+        print("written", REL(P["guide_md_r2"]))
     if a.diff_guide:
-        d = diff_guide()
-        with open(P["diff"], "w", encoding="utf-8") as fh:
+        d = diff_guide_r2()
+        with open(P["diff_r2"], "w", encoding="utf-8") as fh:
             json.dump(d, fh, indent=1, ensure_ascii=False)
             fh.write("\n")
         print(f"guide vs judge: {d['rules']} rules, {d['scale_lines']} scale lines, identical={d['identical']}, "

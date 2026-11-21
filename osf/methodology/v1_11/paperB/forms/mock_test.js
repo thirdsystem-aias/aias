@@ -6,6 +6,10 @@ function Item(form, kind) { this.id = ++_id; this.kind = kind; this.req = false;
   Item.prototype[m] = function (v) { this[m] = v; return this; };
 });
 Item.prototype.setRequired = function (v) { this.req = v; return this; };
+// r3 (2026-11-21, Part 2): choices with page navigation (a PageBreakItem or a PageNavigationType).
+Item.prototype.createChoice = function (v, nav) { return { value: v, nav: nav }; };
+Item.prototype.setChoices = function (cs) { this.choices = cs; this.setChoiceValues = cs.map(function (c) {
+  return c.value; }); return this; };
 Item.prototype.getId = function () { return this.id; };
 function Form(title) { this.title = title; this.items = []; this.id = 'F' + (++_id); this.responses = []; }
 ['setDescription', 'setProgressBar', 'setCollectEmail', 'setAllowResponseEdits', 'setShowLinkToRespondAgain',
@@ -20,6 +24,7 @@ Form.prototype.getResponses = function () { return this.responses.slice(); };
 var FormApp = {
   create: function (t) { var f = new Form(t); FORMS[f.id] = f; return f; },
   openById: function (id) { return FORMS[id]; },
+  PageNavigationType: { CONTINUE: 'CONTINUE', SUBMIT: 'SUBMIT' },
   createTextValidation: function () { return { requireTextIsEmail: function () { return this; },
     setHelpText: function () { return this; }, build: function () { return {}; } }; },
 };
