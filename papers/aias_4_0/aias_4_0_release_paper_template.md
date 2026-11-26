@@ -82,7 +82,7 @@ Presence, Consistency and Coverage enter exactly as AIAS 3.0 released them. {{P:
 
 ## 3.4 The release's analyses
 
-Each analysis is pre-registered in {{P:PREREG_TAG}}, locked the day after {{X:PART}}'s gate was issued and before any of the release's own statistics existed.
+Each analysis is pre-registered in {{P:PREREG_TAG}}, locked {{X:LOCK_WHEN}} and before any of the release's own statistics existed.
 
 *Calibration of four scores.* As Methodology v1.9 did for two scores and AIAS 3.0 for three, the calibration asks whether any combination of the four both adds information to Presence and keeps each component separate, without crediting brands for one or two mentions. The candidates ({{P:CAL_N_CANDIDATES}}) and the rules are those of the release pre-registration.
 

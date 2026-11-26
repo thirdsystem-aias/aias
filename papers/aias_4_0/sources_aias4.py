@@ -3,8 +3,10 @@
 sources_aias4.py -- every number or locked word that the AIAS 4.0 drafts print TODAY, with the file and the commit
 it is copied from (git show COMMIT:PATH). Nothing here is typed by hand. It extends the AIAS 3.0 pre-build's
 sources (papers/aias_3_0/sources_aias3.py, 77 keys, unchanged and imported) with the records of the part in line
-for AIAS 4.0 (Grounding: v1.13 Paper A, the v1.22 Paper B pre-registration) and of the part that takes its place if
-Grounding does not pass (Sentiment: v1.20 result, v1.21 redesign lock), plus the AIAS 6.0 Preview's locked rules.
+for AIAS 4.0 (Grounding: v1.13 Paper A, the v1.22 Paper B pre-registration) and of the candidate part if Grounding
+does not pass, under a release pre-registration of its own (Sentiment: v1.20 result, v1.21 redesign lock), plus the
+AIAS 6.0 Preview's locked rules. r3.data_lock reads AIAS 3.0 r0's own target (Sat 2026-12-12); the control chat of
+Thu 2026-11-26, 7:13 am moves 3.0's data lock to right after the Preview's (pre-registration r0b §11.5).
 
 DRAFT_COMMITS lists commits that are drafts, not locks (today: v1.22 r2, which locks as r3 at tag v1.22-prereg-r1,
 and the AIAS 3.0 release pre-registration r0). A final build refuses any key read from a draft commit
