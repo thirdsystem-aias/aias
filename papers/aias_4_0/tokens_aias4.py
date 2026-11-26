@@ -83,8 +83,9 @@ INPUTS = {
         "step": "score_aias_6_0_preview.py --run, once, at the Preview data lock",
         "prereg": "LOCKED (aias-6-0-preview-prereg-r1)",
         "pablo": "no",
-        "earliest": "data lock the day v1.14 Stage 2 exists, about Fri 2026-12-04 to Sat 12/5; public Tue "
-                    "2026-12-15 (Pablo, Thu 11/26 7:13 am, via the control chat)",
+        "earliest": "data lock the day v1.14 Stage 2 exists, about Fri 2026-12-04 to Sat 12/5 (Pablo, Thu 11/26 "
+                    "7:13 am, via the control chat); public as soon as ready, about Thu 2026-12-10 (Pablo, Thu "
+                    "11/26 7:39 am, control chat)",
     },
     "I4_calibration": {
         "what": "Three -> four-score calibration (the N -> N+1 step): the part's rating rule, eight candidate "
@@ -143,8 +144,8 @@ INPUTS = {
         "prereg": "n/a",
         "pablo": "cover image (photo library series image for AIAS 4.0), report code; Zenodo token if anything "
                  "deposits in January (deposit rule of Nov 25)",
-        "earliest": "after the data lock (about Sun 2026-12-06 to Mon 12/7); ship target about Tue 2026-12-22, "
-                    "fallback Wed 2026-12-30 (Pablo, Thu 11/26 7:13 am, via the control chat)",
+        "earliest": "after the data lock (about Sun 2026-12-06 to Mon 12/7); ship target about Fri 2026-12-18, "
+                    "fallback Wed 2026-12-30 if the chain slips (Pablo, Thu 11/26 7:39 am, control chat)",
     },
 }
 
