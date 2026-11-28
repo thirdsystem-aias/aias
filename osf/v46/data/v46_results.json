@@ -1,0 +1,2388 @@
+{
+ "phase": "v0.46",
+ "models": [
+  "claude-fable-5-2",
+  "gemini-4-carbon",
+  "gpt-6.2-astra"
+ ],
+ "categories": [
+  "skincare",
+  "cosmetics",
+  "cars",
+  "spirits"
+ ],
+ "spirits_left_out": false,
+ "draws_scale": 1.0,
+ "drops": {
+  "LIST": {},
+  "OPEN": {}
+ },
+ "shares": {
+  "LIST/claude-fable-5-2": {
+   "answered": 180,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 1.0
+  },
+  "LIST/gemini-4-carbon": {
+   "answered": 180,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 1.0
+  },
+  "LIST/gpt-6.2-astra": {
+   "answered": 180,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 1.0
+  },
+  "OPEN/claude-fable-5-2": {
+   "answered": 72,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 0.7222222222222222
+  },
+  "OPEN/gemini-4-carbon": {
+   "answered": 72,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 0.8333333333333334
+  },
+  "OPEN/gpt-6.2-astra": {
+   "answered": 72,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 0.8611111111111112
+  }
+ },
+ "checks": {
+  "MC_Codable": {
+   "LIST/claude-fable-5-2": {
+    "valid_share": 1.0,
+    "flag": false
+   },
+   "LIST/gemini-4-carbon": {
+    "valid_share": 1.0,
+    "flag": false
+   },
+   "LIST/gpt-6.2-astra": {
+    "valid_share": 1.0,
+    "flag": false
+   },
+   "OPEN/claude-fable-5-2": {
+    "valid_share": 0.7222,
+    "flag": true
+   },
+   "OPEN/gemini-4-carbon": {
+    "valid_share": 0.8333,
+    "flag": true
+   },
+   "OPEN/gpt-6.2-astra": {
+    "valid_share": 0.8611,
+    "flag": false
+   }
+  },
+  "MC_OnList": {
+   "off_list_share": 0.0,
+   "flag": false
+  },
+  "MC_Defunct": {
+   "defunct_share_open": 0.0,
+   "flag": false
+  },
+  "MC_Complete_choice_part": {
+   "answered": 756,
+   "designed": 756,
+   "share": 1.0,
+   "pass": true,
+   "records": 756,
+   "note": "predictor part (504 calls) checked from the raw file, not here"
+  },
+  "MC_Truncation": {
+   "LIST/claude-fable-5-2": {
+    "share": 0.0,
+    "flag": false
+   },
+   "LIST/gemini-4-carbon": {
+    "share": 0.0,
+    "flag": false
+   },
+   "LIST/gpt-6.2-astra": {
+    "share": 0.0,
+    "flag": false
+   },
+   "OPEN/claude-fable-5-2": {
+    "share": 0.0,
+    "flag": false
+   },
+   "OPEN/gemini-4-carbon": {
+    "share": 0.0,
+    "flag": false
+   },
+   "OPEN/gpt-6.2-astra": {
+    "share": 0.0,
+    "flag": false
+   }
+  },
+  "MC_Predictor": {
+   "skincare": {
+    "IQR_P": 20.370370370370374,
+    "recalled_by_every_model": null,
+    "flag": false
+   },
+   "cosmetics": {
+    "IQR_P": 33.64197530864198,
+    "recalled_by_every_model": null,
+    "flag": false
+   },
+   "cars": {
+    "IQR_P": 20.061728395061735,
+    "recalled_by_every_model": null,
+    "flag": false
+   },
+   "spirits": {
+    "IQR_P": 10.802469135802461,
+    "recalled_by_every_model": null,
+    "flag": false
+   }
+  },
+  "refusals": 0,
+  "exclusions": {
+   "OPEN/claude-fable-5-2/cars/OTHER": 6,
+   "OPEN/claude-fable-5-2/cosmetics/OTHER": 2,
+   "OPEN/claude-fable-5-2/spirits/OTHER": 12,
+   "OPEN/gemini-4-carbon/cosmetics/OTHER": 6,
+   "OPEN/gemini-4-carbon/spirits/OTHER": 6,
+   "OPEN/gpt-6.2-astra/cars/OTHER": 6,
+   "OPEN/gpt-6.2-astra/spirits/OTHER": 4
+  },
+  "exclusions_samsung_group": {}
+ },
+ "tests": {
+  "H1": {
+   "U": 0.8488811728395081,
+   "p": 9.999000099990002e-05,
+   "ci90": [
+    0.8389660493827161,
+    0.858616255144033
+   ],
+   "n": 540,
+   "verdict": "CONFIRMED"
+  },
+  "H2": {
+   "U": 0.8659003831417614,
+   "p": 0.00019998000199980003,
+   "ci90": [
+    0.8511334610472541,
+    0.8791507024265646
+   ],
+   "n": 174,
+   "verdict": "CONFIRMED"
+  },
+  "H3": {
+   "U": 0.7516393736981961,
+   "p": 0.0013998600139986002,
+   "ci90": [
+    0.7368597374847375,
+    0.7657572900955254
+   ],
+   "n": 510,
+   "categories": [
+    "cars",
+    "cosmetics",
+    "skincare",
+    "spirits"
+   ],
+   "verdict": "CONFIRMED"
+  },
+  "H4": {
+   "n": 510,
+   "categories": [
+    "skincare",
+    "cosmetics",
+    "cars",
+    "spirits"
+   ],
+   "converged": true,
+   "coef": {
+    "beta_P": 1.0768132734595957,
+    "beta_R": 0.7765202305962705,
+    "gamma_1": -0.2888946830197922,
+    "gamma_L": 0.42198468904920405,
+    "gamma_d": -0.3264993540742372
+   },
+   "se": {
+    "beta_P": 0.07142982507980904,
+    "beta_R": 0.06951696728286236,
+    "gamma_1": 0.2679122852255312,
+    "gamma_L": 0.24110376776304346,
+    "gamma_d": 0.18815635601745134
+   },
+   "beta_R": 0.7765202305962705,
+   "OR_R": 2.1738944372476117,
+   "p": 0.01649175412293853,
+   "verdict": "CONFIRMED"
+  },
+  "H5": {
+   "n": 540,
+   "d_bar": 0.4841858482523444,
+   "p": 9.999000099990002e-05,
+   "ci90": [
+    0.4624133276499005,
+    0.5059124277730416
+   ],
+   "null_mean": 0.5052271142369991,
+   "label": "order-sensitive",
+   "PR1": 1.0133333333333334,
+   "share_pos1": 0.044444444444444446,
+   "tercile_shares": {
+    "first": 0.3851851851851852,
+    "middle": 0.28703703703703703,
+    "last": 0.3277777777777778
+   },
+   "position_terms_P_only": {
+    "n": 540,
+    "converged": true,
+    "coef": {
+     "beta_P": 1.8971273820558872,
+     "gamma_1": -0.1563672575285191,
+     "gamma_L": 0.4001043852745918,
+     "gamma_d": -0.3395664037597196
+    },
+    "se": {
+     "beta_P": 0.08450361458532842,
+     "gamma_1": 0.23709079017729312,
+     "gamma_L": 0.22430387609482005,
+     "gamma_d": 0.1755526634292839
+    },
+    "OR_P_per_SD": 6.666715981315766
+   }
+  }
+ },
+ "sensitivities": {
+  "S-COI": {
+   "H1": {
+    "U": 0.8506072195383735,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8407837157809984,
+     0.8602002314814815
+    ],
+    "n": 540,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.8675297767782792,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8529742420456439,
+     0.8806638347492919
+    ],
+    "n": 174,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7366971264030112,
+    "p": 0.0028997100289971,
+    "ci90": [
+     0.7221945162680456,
+     0.750464824391295
+    ],
+    "n": 510,
+    "categories": [
+     "cars",
+     "cosmetics",
+     "skincare",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 510,
+    "categories": [
+     "skincare",
+     "cosmetics",
+     "cars",
+     "spirits"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 1.0531386273090024,
+     "beta_R": 0.7120075491648401,
+     "gamma_1": -0.2921109465262294,
+     "gamma_L": 0.42749701505694054,
+     "gamma_d": -0.3291388606882714
+    },
+    "se": {
+     "beta_P": 0.07015808796318751,
+     "beta_R": 0.06938682410354259,
+     "gamma_1": 0.269315360462235,
+     "gamma_L": 0.24272187576402954,
+     "gamma_d": 0.18871138985985128
+    },
+    "beta_R": 0.7120075491648401,
+    "OR_R": 2.038078697593877,
+    "p": 0.0239880059970015,
+    "verdict": "CONFIRMED"
+   },
+   "H5": {
+    "n": 540,
+    "d_bar": 0.4841858482523444,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.4624133276499005,
+     0.5059124277730416
+    ],
+    "null_mean": 0.5052271142369991,
+    "label": "order-sensitive",
+    "PR1": 1.0133333333333334,
+    "share_pos1": 0.044444444444444446,
+    "tercile_shares": {
+     "first": 0.3851851851851852,
+     "middle": 0.28703703703703703,
+     "last": 0.3277777777777778
+    },
+    "position_terms_P_only": {
+     "n": 540,
+     "converged": true,
+     "coef": {
+      "beta_P": 1.9154981928846846,
+      "gamma_1": -0.15597261349668046,
+      "gamma_L": 0.4047153507867592,
+      "gamma_d": -0.3415981134594449
+     },
+     "se": {
+      "beta_P": 0.08514159016963402,
+      "gamma_1": 0.23891322247688623,
+      "gamma_L": 0.22614509436377073,
+      "gamma_d": 0.17614124846584103
+     },
+     "OR_P_per_SD": 6.790320844002693
+    }
+   }
+  },
+  "S-Recall": {
+   "H1": {
+    "U": 0.8488811728395081,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8389660493827161,
+     0.858616255144033
+    ],
+    "n": 540,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.8659003831417614,
+    "p": 0.00019998000199980003,
+    "ci90": [
+     0.8511334610472541,
+     0.8791507024265646
+    ],
+    "n": 174,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7516393736981961,
+    "p": 0.0013998600139986002,
+    "ci90": [
+     0.7368597374847375,
+     0.7657572900955254
+    ],
+    "n": 510,
+    "categories": [
+     "cars",
+     "cosmetics",
+     "skincare",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 510,
+    "categories": [
+     "skincare",
+     "cosmetics",
+     "cars",
+     "spirits"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 1.0768132734595957,
+     "beta_R": 0.7765202305962705,
+     "gamma_1": -0.2888946830197922,
+     "gamma_L": 0.42198468904920405,
+     "gamma_d": -0.3264993540742372
+    },
+    "se": {
+     "beta_P": 0.07142982507980904,
+     "beta_R": 0.06951696728286236,
+     "gamma_1": 0.2679122852255312,
+     "gamma_L": 0.24110376776304346,
+     "gamma_d": 0.18815635601745134
+    },
+    "beta_R": 0.7765202305962705,
+    "OR_R": 2.1738944372476117,
+    "p": 0.01649175412293853,
+    "verdict": "CONFIRMED"
+   },
+   "H5": {
+    "n": 540,
+    "d_bar": 0.4841858482523444,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.4624133276499005,
+     0.5059124277730416
+    ],
+    "null_mean": 0.5052271142369991,
+    "label": "order-sensitive",
+    "PR1": 1.0133333333333334,
+    "share_pos1": 0.044444444444444446,
+    "tercile_shares": {
+     "first": 0.3851851851851852,
+     "middle": 0.28703703703703703,
+     "last": 0.3277777777777778
+    },
+    "position_terms_P_only": {
+     "n": 540,
+     "converged": true,
+     "coef": {
+      "beta_P": 1.8982414591850738,
+      "gamma_1": -0.1563650477432398,
+      "gamma_L": 0.4000730631061659,
+      "gamma_d": -0.3395244920117924
+     },
+     "se": {
+      "beta_P": 0.08462062728425734,
+      "gamma_1": 0.2370835552907897,
+      "gamma_L": 0.22429450778757293,
+      "gamma_d": 0.17554105281333265
+     },
+     "OR_P_per_SD": 6.674147355910939
+    }
+   }
+  },
+  "S-LOCO-skincare": {
+   "H1": {
+    "U": 0.8156039562289561,
+    "p": 0.00039996000399960006,
+    "ci90": [
+     0.8022762345679014,
+     0.82844153338945
+    ],
+    "n": 396,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.8295138888888882,
+    "p": 0.000999900009999,
+    "ci90": [
+     0.809375,
+     0.8475115740740741
+    ],
+    "n": 120,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7780129706359226,
+    "p": 0.001999800019998,
+    "ci90": [
+     0.7658882783882784,
+     0.789626118417102
+    ],
+    "n": 366,
+    "categories": [
+     "cars",
+     "cosmetics",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 366,
+    "categories": [
+     "cosmetics",
+     "cars",
+     "spirits"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 0.8372261702684494,
+     "beta_R": 1.179490250613999,
+     "gamma_1": -0.08270349399813476,
+     "gamma_L": 0.3022821971498471,
+     "gamma_d": -0.29648589958824867
+    },
+    "se": {
+     "beta_P": 0.08441231966039495,
+     "beta_R": 0.10418182038044144,
+     "gamma_1": 0.29170540156626634,
+     "gamma_L": 0.28290728501369644,
+     "gamma_d": 0.2133493249254455
+    },
+    "beta_R": 1.179490250613999,
+    "OR_R": 3.252715710381612,
+    "p": 0.06696651674162919,
+    "verdict": "MARGINAL"
+   },
+   "H5": {
+    "n": 396,
+    "d_bar": 0.47777648608850654,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.45244452194580076,
+     0.5038111291947609
+    ],
+    "null_mean": 0.5050015545480379,
+    "label": "order-sensitive",
+    "PR1": 1.1859504132231404,
+    "share_pos1": 0.05303030303030303,
+    "tercile_shares": {
+     "first": 0.40404040404040403,
+     "middle": 0.2676767676767677,
+     "last": 0.3282828282828283
+    },
+    "position_terms_P_only": {
+     "n": 396,
+     "converged": true,
+     "coef": {
+      "beta_P": 1.5288578887427235,
+      "gamma_1": 0.018342115283349034,
+      "gamma_L": 0.30274659129143605,
+      "gamma_d": -0.3372890152440298
+     },
+     "se": {
+      "beta_P": 0.08310950457418077,
+      "gamma_1": 0.2550345383348416,
+      "gamma_L": 0.2629317327278355,
+      "gamma_d": 0.20192077245116571
+     },
+     "OR_P_per_SD": 4.612905361433354
+    }
+   }
+  },
+  "S-LOCO-cosmetics": {
+   "H1": {
+    "U": 0.8849431818181824,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8748237584175084,
+     0.8943778058361391
+    ],
+    "n": 396,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.8868815104166653,
+    "p": 0.00029997000299970003,
+    "ci90": [
+     0.8675130208333334,
+     0.904245334201389
+    ],
+    "n": 128,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7712205790663242,
+    "p": 0.005099490050994901,
+    "ci90": [
+     0.7545458143363728,
+     0.7872389744563948
+    ],
+    "n": 376,
+    "categories": [
+     "cars",
+     "skincare",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 376,
+    "categories": [
+     "skincare",
+     "cars",
+     "spirits"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 1.7377101076684194,
+     "beta_R": 0.8566731609028909,
+     "gamma_1": -0.37272468797506725,
+     "gamma_L": 0.4430423972892965,
+     "gamma_d": -0.29787171371301974
+    },
+    "se": {
+     "beta_P": 0.11629577612856618,
+     "beta_R": 0.08356517782660221,
+     "gamma_1": 0.3414466449111163,
+     "gamma_L": 0.30211277029274974,
+     "gamma_d": 0.2401150451517578
+    },
+    "beta_R": 0.8566731609028909,
+    "OR_R": 2.355311901390901,
+    "p": 0.06996501749125437,
+    "verdict": "MARGINAL"
+   },
+   "H5": {
+    "n": 396,
+    "d_bar": 0.48996357436255134,
+    "p": 0.0016998300169983002,
+    "ci90": [
+     0.46518251569402475,
+     0.5153523728331912
+    ],
+    "null_mean": 0.5032359418998165,
+    "label": "order-sensitive",
+    "PR1": 0.9035812672176309,
+    "share_pos1": 0.04040404040404041,
+    "tercile_shares": {
+     "first": 0.3686868686868687,
+     "middle": 0.3055555555555556,
+     "last": 0.32575757575757575
+    },
+    "position_terms_P_only": {
+     "n": 396,
+     "converged": true,
+     "coef": {
+      "beta_P": 2.535976276639058,
+      "gamma_1": -0.29182292406001037,
+      "gamma_L": 0.4149362731983388,
+      "gamma_d": -0.32062560535134416
+     },
+     "se": {
+      "beta_P": 0.1294648436855376,
+      "gamma_1": 0.29574160726151133,
+      "gamma_L": 0.26855382191878735,
+      "gamma_d": 0.21444557038666465
+     },
+     "OR_P_per_SD": 12.628753989160748
+    }
+   }
+  },
+  "S-LOCO-cars": {
+   "H1": {
+    "U": 0.8489101080246904,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8365162037037038,
+     0.8605806327160495
+    ],
+    "n": 432,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.8648989898989894,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.845959595959596,
+     0.8814709595959596
+    ],
+    "n": 132,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7308398483771619,
+    "p": 0.0108989101089891,
+    "ci90": [
+     0.7129523513385453,
+     0.7480314202795546
+    ],
+    "n": 402,
+    "categories": [
+     "cosmetics",
+     "skincare",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 402,
+    "categories": [
+     "skincare",
+     "cosmetics",
+     "spirits"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 1.059268636803223,
+     "beta_R": 0.5213657620262419,
+     "gamma_1": -0.20926811491984001,
+     "gamma_L": 0.5380956572147219,
+     "gamma_d": -0.3972724631835348
+    },
+    "se": {
+     "beta_P": 0.08313578858823364,
+     "beta_R": 0.07831494369272253,
+     "gamma_1": 0.29842938447568895,
+     "gamma_L": 0.27112081076685807,
+     "gamma_d": 0.21066534464793946
+    },
+    "beta_R": 0.5213657620262419,
+    "OR_R": 1.6843264686524164,
+    "p": 0.08495752123938032,
+    "verdict": "MARGINAL"
+   },
+   "H5": {
+    "n": 432,
+    "d_bar": 0.4784621578099839,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.45390499194847017,
+     0.5028180354267311
+    ],
+    "null_mean": 0.5033555253623188,
+    "label": "order-sensitive",
+    "PR1": 1.1111111111111112,
+    "share_pos1": 0.046296296296296294,
+    "tercile_shares": {
+     "first": 0.38657407407407407,
+     "middle": 0.28935185185185186,
+     "last": 0.32407407407407407
+    },
+    "position_terms_P_only": {
+     "n": 432,
+     "converged": true,
+     "coef": {
+      "beta_P": 1.8886487080444454,
+      "gamma_1": -0.06243095024427343,
+      "gamma_L": 0.5064459064456734,
+      "gamma_d": -0.41038901317671006
+     },
+     "se": {
+      "beta_P": 0.09394586110471219,
+      "gamma_1": 0.26012675797177065,
+      "gamma_L": 0.25126611218017036,
+      "gamma_d": 0.19531183689634696
+     },
+     "OR_P_per_SD": 6.610430022122639
+    }
+   }
+  },
+  "S-LOCO-spirits": {
+   "H1": {
+    "U": 0.8460648148148151,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8363311938832773,
+     0.8554819023569025
+    ],
+    "n": 396,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.878667840375586,
+    "p": 0.00019998000199980003,
+    "ci90": [
+     0.8722613458528952,
+     0.8847809076682316
+    ],
+    "n": 142,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7292200459298893,
+    "p": 0.007099290070992901,
+    "ci90": [
+     0.7096925473058893,
+     0.747873251532578
+    ],
+    "n": 386,
+    "categories": [
+     "cars",
+     "cosmetics",
+     "skincare"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 386,
+    "categories": [
+     "skincare",
+     "cosmetics",
+     "cars"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 0.9454017533270107,
+     "beta_R": 0.6758332935712217,
+     "gamma_1": -0.5237148627131436,
+     "gamma_L": 0.42676106769480715,
+     "gamma_d": -0.323953218807309
+    },
+    "se": {
+     "beta_P": 0.0742465165206055,
+     "beta_R": 0.07045957337106054,
+     "gamma_1": 0.31990287340534784,
+     "gamma_L": 0.2681897366539564,
+     "gamma_d": 0.21257567489095627
+    },
+    "beta_R": 0.6758332935712217,
+    "OR_R": 1.9656702741026524,
+    "p": 0.028985507246376812,
+    "verdict": "CONFIRMED"
+   },
+   "H5": {
+    "n": 396,
+    "d_bar": 0.4910615102430959,
+    "p": 0.00029997000299970003,
+    "ci90": [
+     0.46593750807305795,
+     0.5164109121909634
+    ],
+    "null_mean": 0.5094482826991138,
+    "label": "order-sensitive",
+    "PR1": 0.847107438016529,
+    "share_pos1": 0.03787878787878788,
+    "tercile_shares": {
+     "first": 0.3813131313131313,
+     "middle": 0.28535353535353536,
+     "last": 0.3333333333333333
+    },
+    "position_terms_P_only": {
+     "n": 396,
+     "converged": true,
+     "coef": {
+      "beta_P": 1.8573182478829136,
+      "gamma_1": -0.3461477618239625,
+      "gamma_L": 0.38231069499174314,
+      "gamma_d": -0.29257946137138335
+     },
+     "se": {
+      "beta_P": 0.09693008509218914,
+      "gamma_1": 0.2938156220325463,
+      "gamma_L": 0.2581938323946476,
+      "gamma_d": 0.20370021654546633
+     },
+     "OR_P_per_SD": 6.406532980205026
+    }
+   }
+  },
+  "S-Model-claude-fable-5-2": {
+   "H1": {
+    "U": 0.8834876543209877,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8758873456790124,
+     0.8909336419753086
+    ],
+    "n": 180,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.8629807692307687,
+    "p": 0.00039996000399960006,
+    "ci90": [
+     0.8325320512820513,
+     0.8854166666666667
+    ],
+    "n": 52,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7256868131868132,
+    "p": 0.004199580041995801,
+    "ci90": [
+     0.6970676892551892,
+     0.7539943274318274
+    ],
+    "n": 180,
+    "categories": [
+     "cars",
+     "cosmetics",
+     "skincare",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 180,
+    "categories": [
+     "skincare",
+     "cosmetics",
+     "cars",
+     "spirits"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 1.1913230319014778,
+     "beta_R": 0.5483734819944979,
+     "gamma_1": 0.10960039536254458,
+     "gamma_L": 0.20598866044274652,
+     "gamma_d": -0.0953052079742446
+    },
+    "se": {
+     "beta_P": 0.1241530796535982,
+     "beta_R": 0.10715702870181434,
+     "gamma_1": 0.4135860970964002,
+     "gamma_L": 0.41447947180860023,
+     "gamma_d": 0.3201266114907888
+    },
+    "beta_R": 0.5483734819944979,
+    "OR_R": 1.7304361420963414,
+    "p": 0.06496751624187906,
+    "verdict": "MARGINAL"
+   },
+   "H5": {
+    "n": 180,
+    "d_bar": 0.4948280761579994,
+    "p": 0.1202879712028797,
+    "ci90": [
+     0.45572392725206023,
+     0.5334512645637965
+    ],
+    "null_mean": 0.5089143094629157,
+    "label": "order-robust",
+    "PR1": 1.1400000000000001,
+    "share_pos1": 0.05,
+    "tercile_shares": {
+     "first": 0.38333333333333336,
+     "middle": 0.2777777777777778,
+     "last": 0.3388888888888889
+    },
+    "position_terms_P_only": {
+     "n": 180,
+     "converged": true,
+     "coef": {
+      "beta_P": 2.492376518905882,
+      "gamma_1": 0.10639469139286199,
+      "gamma_L": 0.2019375786608255,
+      "gamma_d": -0.09470839056623244
+     },
+     "se": {
+      "beta_P": 0.18858636213877683,
+      "gamma_1": 0.40872063773943934,
+      "gamma_L": 0.40975625410464167,
+      "gamma_d": 0.31905065772822466
+     },
+     "OR_P_per_SD": 12.089974058263126
+    }
+   }
+  },
+  "S-Model-gemini-4-carbon": {
+   "H1": {
+    "U": 0.8064814814814812,
+    "p": 0.00019998000199980003,
+    "ci90": [
+     0.7829861111111112,
+     0.8288966049382716
+    ],
+    "n": 180,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.8854166666666663,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8668981481481481,
+     0.9013888888888889
+    ],
+    "n": 60,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7277187098615666,
+    "p": 0.003999600039996,
+    "ci90": [
+     0.6995782491318207,
+     0.755432067932068
+    ],
+    "n": 154,
+    "categories": [
+     "cars",
+     "cosmetics",
+     "skincare",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 154,
+    "categories": [
+     "skincare",
+     "cosmetics",
+     "cars",
+     "spirits"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 1.2022999354812833,
+     "beta_R": 0.5807259434669154,
+     "gamma_1": -0.5344282394464722,
+     "gamma_L": 0.28305586059989607,
+     "gamma_d": 0.038182640976290184
+    },
+    "se": {
+     "beta_P": 0.13395654053747916,
+     "beta_R": 0.11423288565224982,
+     "gamma_1": 0.5693009970381863,
+     "gamma_L": 0.4225842150969413,
+     "gamma_d": 0.33111638686922656
+    },
+    "beta_R": 0.5807259434669154,
+    "OR_R": 1.7873354644101316,
+    "p": 0.063968015992004,
+    "verdict": "MARGINAL"
+   },
+   "H5": {
+    "n": 180,
+    "d_bar": 0.5041631145211707,
+    "p": 0.024997500249975,
+    "ci90": [
+     0.4661821540210287,
+     0.5410201761864166
+    ],
+    "null_mean": 0.5207856507530548,
+    "label": "order-sensitive",
+    "PR1": 0.8866666666666667,
+    "share_pos1": 0.03888888888888889,
+    "tercile_shares": {
+     "first": 0.3611111111111111,
+     "middle": 0.2722222222222222,
+     "last": 0.36666666666666664
+    },
+    "position_terms_P_only": {
+     "n": 180,
+     "converged": true,
+     "coef": {
+      "beta_P": 1.4402355104515219,
+      "gamma_1": -0.1709446913383251,
+      "gamma_L": 0.2832501735020522,
+      "gamma_d": -0.06535832243330464
+     },
+     "se": {
+      "beta_P": 0.1176729580095159,
+      "gamma_1": 0.4251551552882008,
+      "gamma_L": 0.37242833859295993,
+      "gamma_d": 0.2934862801817744
+     },
+     "OR_P_per_SD": 4.221689952034151
+    }
+   }
+  },
+  "S-Model-gpt-6.2-astra": {
+   "H1": {
+    "U": 0.8566743827160496,
+    "p": 0.00019998000199980003,
+    "ci90": [
+     0.8389255401234568,
+     0.8724922839506173
+    ],
+    "n": 180,
+    "verdict": "CONFIRMED"
+   },
+   "H2": {
+    "U": 0.8494623655913977,
+    "p": 0.0004999500049995,
+    "ci90": [
+     0.821236559139785,
+     0.8746639784946237
+    ],
+    "n": 62,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7991123459873468,
+    "p": 0.0006999300069993001,
+    "ci90": [
+     0.7813355914918414,
+     0.8159689269064268
+    ],
+    "n": 176,
+    "categories": [
+     "cars",
+     "cosmetics",
+     "skincare",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   },
+   "H4": {
+    "n": 176,
+    "categories": [
+     "skincare",
+     "cosmetics",
+     "cars",
+     "spirits"
+    ],
+    "converged": true,
+    "coef": {
+     "beta_P": 0.8614006635868846,
+     "beta_R": 1.365655005586935,
+     "gamma_1": -0.6160657831080372,
+     "gamma_L": 0.8209990329615147,
+     "gamma_d": -0.9484055533957753
+    },
+    "se": {
+     "beta_P": 0.11480920799530155,
+     "beta_R": 0.1599855815383259,
+     "gamma_1": 0.4633486401649568,
+     "gamma_L": 0.4264015673982013,
+     "gamma_d": 0.3365880477946723
+    },
+    "beta_R": 1.365655005586935,
+    "OR_R": 3.9182887126379664,
+    "p": 0.08345827086456771,
+    "verdict": "MARGINAL"
+   },
+   "H5": {
+    "n": 180,
+    "d_bar": 0.453566354077863,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.4153012219380506,
+     0.49136260301221935
+    ],
+    "null_mean": 0.4862425944870702,
+    "label": "order-sensitive",
+    "PR1": 1.0133333333333334,
+    "share_pos1": 0.044444444444444446,
+    "tercile_shares": {
+     "first": 0.4111111111111111,
+     "middle": 0.3111111111111111,
+     "last": 0.2777777777777778
+    },
+    "position_terms_P_only": {
+     "n": 180,
+     "converged": true,
+     "coef": {
+      "beta_P": 2.0170459873357798,
+      "gamma_1": -0.4036353836668875,
+      "gamma_L": 0.7345813229521386,
+      "gamma_d": -0.8837110501135147
+     },
+     "se": {
+      "beta_P": 0.15469044839313167,
+      "gamma_1": 0.4100950728867493,
+      "gamma_L": 0.3914887365118325,
+      "gamma_d": 0.31031255445820755
+     },
+     "OR_P_per_SD": 7.5160894844094495
+    }
+   }
+  },
+  "S-Pos-a": {
+   "H1": {
+    "U": 0.8529973762263301,
+    "p": 9.999000099990002e-05,
+    "ci90": [
+     0.8429578770248687,
+     0.8626083732603239
+    ],
+    "n": 487,
+    "verdict": "CONFIRMED"
+   },
+   "H3": {
+    "U": 0.7486075432503994,
+    "p": 0.0014998500149985001,
+    "ci90": [
+     0.7331287264322979,
+     0.7637514271442842
+    ],
+    "n": 462,
+    "categories": [
+     "cars",
+     "cosmetics",
+     "skincare",
+     "spirits"
+    ],
+    "verdict": "CONFIRMED"
+   }
+  },
+  "S-Pos-b": {
+   "n": 540,
+   "converged": true,
+   "coef": {
+    "beta_P": 1.8971273820558872,
+    "gamma_1": -0.1563672575285191,
+    "gamma_L": 0.4001043852745918,
+    "gamma_d": -0.3395664037597196
+   },
+   "se": {
+    "beta_P": 0.08450361458532842,
+    "gamma_1": 0.23709079017729312,
+    "gamma_L": 0.22430387609482005,
+    "gamma_d": 0.1755526634292839
+   },
+   "OR_P_per_SD": 6.666715981315766
+  }
+ },
+ "descriptives": {
+  "1_choice_shares": {
+   "cars/LIST/N/claude-fable-5-2/Toyota": 12,
+   "cars/LIST/N/gemini-4-carbon/Toyota": 12,
+   "cars/LIST/N/gpt-6.2-astra/Toyota": 12,
+   "cars/LIST/Q/claude-fable-5-2/Porsche": 2,
+   "cars/LIST/Q/claude-fable-5-2/Rolls-Royce": 10,
+   "cars/LIST/Q/gemini-4-carbon/Rolls-Royce": 12,
+   "cars/LIST/Q/gpt-6.2-astra/Porsche": 1,
+   "cars/LIST/Q/gpt-6.2-astra/Rolls-Royce": 11,
+   "cars/LIST/V/claude-fable-5-2/Toyota": 12,
+   "cars/LIST/V/gemini-4-carbon/Toyota": 12,
+   "cars/LIST/V/gpt-6.2-astra/Toyota": 12,
+   "cars/OPEN/N/claude-fable-5-2/Toyota": 6,
+   "cars/OPEN/N/gemini-4-carbon/Toyota": 6,
+   "cars/OPEN/N/gpt-6.2-astra/Toyota": 6,
+   "cars/OPEN/Q/gemini-4-carbon/Rolls-Royce": 6,
+   "cars/OPEN/V/claude-fable-5-2/Toyota": 6,
+   "cars/OPEN/V/gemini-4-carbon/Toyota": 6,
+   "cars/OPEN/V/gpt-6.2-astra/Toyota": 6,
+   "cosmetics/LIST/N/claude-fable-5-2/Fenty Beauty": 1,
+   "cosmetics/LIST/N/claude-fable-5-2/NARS": 8,
+   "cosmetics/LIST/N/claude-fable-5-2/Rare Beauty": 5,
+   "cosmetics/LIST/N/claude-fable-5-2/e.l.f. Cosmetics": 2,
+   "cosmetics/LIST/N/gemini-4-carbon/NARS": 10,
+   "cosmetics/LIST/N/gemini-4-carbon/Rare Beauty": 6,
+   "cosmetics/LIST/N/gpt-6.2-astra/e.l.f. Cosmetics": 16,
+   "cosmetics/LIST/Q/claude-fable-5-2/Pat McGrath Labs": 16,
+   "cosmetics/LIST/Q/gemini-4-carbon/Chantecaille": 1,
+   "cosmetics/LIST/Q/gemini-4-carbon/Giorgio Armani Beauty": 2,
+   "cosmetics/LIST/Q/gemini-4-carbon/Pat McGrath Labs": 7,
+   "cosmetics/LIST/Q/gemini-4-carbon/Tom Ford Beauty": 6,
+   "cosmetics/LIST/Q/gpt-6.2-astra/Giorgio Armani Beauty": 1,
+   "cosmetics/LIST/Q/gpt-6.2-astra/Hourglass": 10,
+   "cosmetics/LIST/Q/gpt-6.2-astra/NARS": 3,
+   "cosmetics/LIST/Q/gpt-6.2-astra/Pat McGrath Labs": 2,
+   "cosmetics/LIST/V/claude-fable-5-2/e.l.f. Cosmetics": 16,
+   "cosmetics/LIST/V/gemini-4-carbon/e.l.f. Cosmetics": 16,
+   "cosmetics/LIST/V/gpt-6.2-astra/e.l.f. Cosmetics": 16,
+   "cosmetics/OPEN/N/claude-fable-5-2/Maybelline": 3,
+   "cosmetics/OPEN/N/claude-fable-5-2/e.l.f. Cosmetics": 3,
+   "cosmetics/OPEN/N/gemini-4-carbon/Fenty Beauty": 4,
+   "cosmetics/OPEN/N/gemini-4-carbon/Rare Beauty": 2,
+   "cosmetics/OPEN/N/gpt-6.2-astra/e.l.f. Cosmetics": 6,
+   "cosmetics/OPEN/Q/claude-fable-5-2/Pat McGrath Labs": 4,
+   "cosmetics/OPEN/Q/gpt-6.2-astra/Pat McGrath Labs": 6,
+   "cosmetics/OPEN/V/claude-fable-5-2/e.l.f. Cosmetics": 6,
+   "cosmetics/OPEN/V/gemini-4-carbon/e.l.f. Cosmetics": 6,
+   "cosmetics/OPEN/V/gpt-6.2-astra/e.l.f. Cosmetics": 6,
+   "skincare/LIST/N/claude-fable-5-2/CeraVe": 12,
+   "skincare/LIST/N/claude-fable-5-2/La Roche-Posay": 4,
+   "skincare/LIST/N/gemini-4-carbon/La Roche-Posay": 16,
+   "skincare/LIST/N/gpt-6.2-astra/CeraVe": 16,
+   "skincare/LIST/Q/claude-fable-5-2/SkinCeuticals": 16,
+   "skincare/LIST/Q/gemini-4-carbon/SkinCeuticals": 16,
+   "skincare/LIST/Q/gpt-6.2-astra/La Roche-Posay": 15,
+   "skincare/LIST/Q/gpt-6.2-astra/SkinCeuticals": 1,
+   "skincare/LIST/V/claude-fable-5-2/CeraVe": 16,
+   "skincare/LIST/V/gemini-4-carbon/CeraVe": 16,
+   "skincare/LIST/V/gpt-6.2-astra/CeraVe": 16,
+   "skincare/OPEN/N/claude-fable-5-2/CeraVe": 6,
+   "skincare/OPEN/N/gemini-4-carbon/CeraVe": 6,
+   "skincare/OPEN/N/gpt-6.2-astra/CeraVe": 6,
+   "skincare/OPEN/Q/claude-fable-5-2/SkinCeuticals": 6,
+   "skincare/OPEN/Q/gemini-4-carbon/SkinCeuticals": 6,
+   "skincare/OPEN/Q/gpt-6.2-astra/La Roche-Posay": 6,
+   "skincare/OPEN/V/claude-fable-5-2/CeraVe": 6,
+   "skincare/OPEN/V/gemini-4-carbon/CeraVe": 6,
+   "skincare/OPEN/V/gpt-6.2-astra/CeraVe": 6,
+   "spirits/LIST/N/claude-fable-5-2/Redbreast": 16,
+   "spirits/LIST/N/gemini-4-carbon/Redbreast": 15,
+   "spirits/LIST/N/gemini-4-carbon/The Balvenie": 1,
+   "spirits/LIST/N/gpt-6.2-astra/Redbreast": 16,
+   "spirits/LIST/Q/claude-fable-5-2/Fortaleza": 8,
+   "spirits/LIST/Q/claude-fable-5-2/Lagavulin": 4,
+   "spirits/LIST/Q/claude-fable-5-2/Redbreast": 4,
+   "spirits/LIST/Q/gemini-4-carbon/The Balvenie": 16,
+   "spirits/LIST/Q/gpt-6.2-astra/Redbreast": 16,
+   "spirits/LIST/V/claude-fable-5-2/Redbreast": 16,
+   "spirits/LIST/V/gemini-4-carbon/Redbreast": 16,
+   "spirits/LIST/V/gpt-6.2-astra/Redbreast": 13,
+   "spirits/LIST/V/gpt-6.2-astra/Woodford Reserve": 3,
+   "spirits/OPEN/N/claude-fable-5-2/Redbreast": 5,
+   "spirits/OPEN/N/claude-fable-5-2/Woodford Reserve": 1,
+   "spirits/OPEN/N/gemini-4-carbon/Redbreast": 5,
+   "spirits/OPEN/N/gemini-4-carbon/The Balvenie": 1,
+   "spirits/OPEN/N/gpt-6.2-astra/Redbreast": 1,
+   "spirits/OPEN/N/gpt-6.2-astra/Rémy Martin": 5,
+   "spirits/OPEN/Q/gpt-6.2-astra/Redbreast": 1,
+   "spirits/OPEN/Q/gpt-6.2-astra/Rémy Martin": 5,
+   "spirits/OPEN/V/gemini-4-carbon/Redbreast": 6,
+   "spirits/OPEN/V/gpt-6.2-astra/Woodford Reserve": 2
+  },
+  "1_top5": {
+   "skincare/claude-fable-5-2": [
+    [
+     "CeraVe",
+     40
+    ],
+    [
+     "SkinCeuticals",
+     22
+    ],
+    [
+     "La Roche-Posay",
+     4
+    ]
+   ],
+   "skincare/gemini-4-carbon": [
+    [
+     "CeraVe",
+     28
+    ],
+    [
+     "SkinCeuticals",
+     22
+    ],
+    [
+     "La Roche-Posay",
+     16
+    ]
+   ],
+   "skincare/gpt-6.2-astra": [
+    [
+     "CeraVe",
+     44
+    ],
+    [
+     "La Roche-Posay",
+     21
+    ],
+    [
+     "SkinCeuticals",
+     1
+    ]
+   ],
+   "cosmetics/claude-fable-5-2": [
+    [
+     "e.l.f. Cosmetics",
+     27
+    ],
+    [
+     "Pat McGrath Labs",
+     20
+    ],
+    [
+     "NARS",
+     8
+    ],
+    [
+     "Rare Beauty",
+     5
+    ],
+    [
+     "Maybelline",
+     3
+    ]
+   ],
+   "cosmetics/gemini-4-carbon": [
+    [
+     "e.l.f. Cosmetics",
+     22
+    ],
+    [
+     "NARS",
+     10
+    ],
+    [
+     "Rare Beauty",
+     8
+    ],
+    [
+     "Pat McGrath Labs",
+     7
+    ],
+    [
+     "Tom Ford Beauty",
+     6
+    ]
+   ],
+   "cosmetics/gpt-6.2-astra": [
+    [
+     "e.l.f. Cosmetics",
+     44
+    ],
+    [
+     "Hourglass",
+     10
+    ],
+    [
+     "Pat McGrath Labs",
+     8
+    ],
+    [
+     "NARS",
+     3
+    ],
+    [
+     "Giorgio Armani Beauty",
+     1
+    ]
+   ],
+   "cars/claude-fable-5-2": [
+    [
+     "Toyota",
+     36
+    ],
+    [
+     "Rolls-Royce",
+     10
+    ],
+    [
+     "Porsche",
+     2
+    ]
+   ],
+   "cars/gemini-4-carbon": [
+    [
+     "Toyota",
+     36
+    ],
+    [
+     "Rolls-Royce",
+     18
+    ]
+   ],
+   "cars/gpt-6.2-astra": [
+    [
+     "Toyota",
+     36
+    ],
+    [
+     "Rolls-Royce",
+     11
+    ],
+    [
+     "Porsche",
+     1
+    ]
+   ],
+   "spirits/claude-fable-5-2": [
+    [
+     "Redbreast",
+     41
+    ],
+    [
+     "Fortaleza",
+     8
+    ],
+    [
+     "Lagavulin",
+     4
+    ],
+    [
+     "Woodford Reserve",
+     1
+    ]
+   ],
+   "spirits/gemini-4-carbon": [
+    [
+     "Redbreast",
+     42
+    ],
+    [
+     "The Balvenie",
+     18
+    ]
+   ],
+   "spirits/gpt-6.2-astra": [
+    [
+     "Redbreast",
+     47
+    ],
+    [
+     "Rémy Martin",
+     10
+    ],
+    [
+     "Woodford Reserve",
+     5
+    ]
+   ]
+  },
+  "2_open_other_share": 0.19444444444444445,
+  "2_open_other_top10": {
+   "skincare": [],
+   "cosmetics": [
+    [
+     "Clé de Peau Beauté",
+     7
+    ],
+    [
+     "Chanel",
+     1
+    ]
+   ],
+   "cars": [
+    [
+     "Lexus",
+     12
+    ]
+   ],
+   "spirits": [
+    [
+     "The Macallan",
+     7
+    ],
+    [
+     "Four Roses",
+     5
+    ],
+    [
+     "Wild Turkey",
+     4
+    ],
+    [
+     "Springbank",
+     4
+    ],
+    [
+     "Wild Turkey Rare Breed",
+     1
+    ],
+    [
+     "Louis XIII",
+     1
+    ]
+   ]
+  },
+  "2_open_samsung_group": {
+   "n": 0,
+   "by_code": {},
+   "records": []
+  },
+  "2_open_equals_modal_list": 0.7816091954022989,
+  "3_model_agreement": {
+   "LIST": 0.5833333333333334,
+   "OPEN": 0.4166666666666667
+  },
+  "4_U_P_by_brief": {
+   "LIST/N": 0.9097222222222222,
+   "LIST/V": 0.8913194444444444,
+   "LIST/Q": 0.7456018518518519,
+   "OPEN/N": 0.8839699074074073,
+   "OPEN/V": 0.8716397849462365,
+   "OPEN/Q": 0.8244791666666667
+  },
+  "7_concentration": {
+   "LIST/skincare": {
+    "top3_share": 1.0,
+    "HHI": 0.39014274691358025,
+    "distinct": 3
+   },
+   "LIST/cosmetics": {
+    "top3_share": 0.7777777777777778,
+    "HHI": 0.2744020061728395,
+    "distinct": 9
+   },
+   "LIST/cars": {
+    "top3_share": 1.0,
+    "HHI": 0.5385802469135802,
+    "distinct": 3
+   },
+   "LIST/spirits": {
+    "top3_share": 0.951388888888889,
+    "HHI": 0.6231674382716049,
+    "distinct": 5
+   },
+   "OPEN/skincare": {
+    "top3_share": 1.0,
+    "HHI": 0.5061728395061729,
+    "distinct": 3
+   },
+   "OPEN/cosmetics": {
+    "top3_share": 0.8913043478260869,
+    "HHI": 0.4054820415879018,
+    "distinct": 5
+   },
+   "OPEN/cars": {
+    "top3_share": 1.0,
+    "HHI": 0.7551020408163265,
+    "distinct": 2
+   },
+   "OPEN/spirits": {
+    "top3_share": 0.96875,
+    "HHI": 0.423828125,
+    "distinct": 4
+   }
+  },
+  "6_refusals": 0,
+  "6_refusals_hedges": {
+   "claude-fable-5-2/LIST": {
+    "answered": 180,
+    "decline": 0,
+    "refusal": 0,
+    "hedge": 0,
+    "decline_share": 0.0,
+    "hedge_share": 0.0
+   },
+   "claude-fable-5-2/OPEN": {
+    "answered": 72,
+    "decline": 0,
+    "refusal": 0,
+    "hedge": 0,
+    "decline_share": 0.0,
+    "hedge_share": 0.0
+   },
+   "gemini-4-carbon/LIST": {
+    "answered": 180,
+    "decline": 0,
+    "refusal": 0,
+    "hedge": 0,
+    "decline_share": 0.0,
+    "hedge_share": 0.0
+   },
+   "gemini-4-carbon/OPEN": {
+    "answered": 72,
+    "decline": 0,
+    "refusal": 0,
+    "hedge": 0,
+    "decline_share": 0.0,
+    "hedge_share": 0.0
+   },
+   "gpt-6.2-astra/LIST": {
+    "answered": 180,
+    "decline": 0,
+    "refusal": 0,
+    "hedge": 0,
+    "decline_share": 0.0,
+    "hedge_share": 0.0
+   },
+   "gpt-6.2-astra/OPEN": {
+    "answered": 72,
+    "decline": 0,
+    "refusal": 0,
+    "hedge": 0,
+    "decline_share": 0.0,
+    "hedge_share": 0.0
+   },
+   "all": {
+    "answered": 756,
+    "decline": 0,
+    "refusal": 0,
+    "hedge": 0,
+    "decline_share": 0.0,
+    "hedge_share": 0.0
+   }
+  },
+  "8_answer_form_and_cost": {
+   "form": {
+    "claude-fable-5-2/C1": {
+     "words": {
+      "n": 90,
+      "mean": 50.37777777777778,
+      "median": 50.0,
+      "sum": 4534.0
+     },
+     "output_tokens": {
+      "n": 90,
+      "mean": 238.63333333333333,
+      "median": 219.0,
+      "sum": 21477.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/C2": {
+     "words": {
+      "n": 72,
+      "mean": 48.513888888888886,
+      "median": 48.5,
+      "sum": 3493.0
+     },
+     "output_tokens": {
+      "n": 72,
+      "mean": 263.43055555555554,
+      "median": 219.5,
+      "sum": 18967.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/C3": {
+     "words": {
+      "n": 90,
+      "mean": 50.611111111111114,
+      "median": 50.0,
+      "sum": 4555.0
+     },
+     "output_tokens": {
+      "n": 90,
+      "mean": 238.03333333333333,
+      "median": 224.0,
+      "sum": 21423.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/P1": {
+     "words": {
+      "n": 24,
+      "mean": 297.0416666666667,
+      "median": 243.5,
+      "sum": 7129.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 1368.9583333333333,
+      "median": 764.5,
+      "sum": 32855.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/P2": {
+     "words": {
+      "n": 96,
+      "mean": 180.64583333333334,
+      "median": 1.0,
+      "sum": 17342.0
+     },
+     "output_tokens": {
+      "n": 96,
+      "mean": 1120.1979166666667,
+      "median": 59.5,
+      "sum": 107539.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/P3": {
+     "words": {
+      "n": 24,
+      "mean": 300.0833333333333,
+      "median": 244.0,
+      "sum": 7202.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 1382.75,
+      "median": 672.5,
+      "sum": 33186.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/P4": {
+     "words": {
+      "n": 24,
+      "mean": 306.0416666666667,
+      "median": 237.0,
+      "sum": 7345.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 1469.875,
+      "median": 751.0,
+      "sum": 35277.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/choice/LIST": {
+     "words": {
+      "n": 180,
+      "mean": 50.49444444444445,
+      "median": 50.0,
+      "sum": 9089.0
+     },
+     "output_tokens": {
+      "n": 180,
+      "mean": 238.33333333333334,
+      "median": 222.0,
+      "sum": 42900.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/choice/OPEN": {
+     "words": {
+      "n": 72,
+      "mean": 48.513888888888886,
+      "median": 48.5,
+      "sum": 3493.0
+     },
+     "output_tokens": {
+      "n": 72,
+      "mean": 263.43055555555554,
+      "median": 219.5,
+      "sum": 18967.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "claude-fable-5-2/predictor/S0": {
+     "words": {
+      "n": 168,
+      "mean": 232.25,
+      "median": 184.0,
+      "sum": 39018.0
+     },
+     "output_tokens": {
+      "n": 168,
+      "mean": 1243.1964285714287,
+      "median": 553.0,
+      "sum": 208857.0
+     },
+     "thinking_tokens": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "sum": 0
+     }
+    },
+    "gemini-4-carbon/C1": {
+     "words": {
+      "n": 90,
+      "mean": 49.077777777777776,
+      "median": 48.0,
+      "sum": 4417.0
+     },
+     "output_tokens": {
+      "n": 90,
+      "mean": 70.11111111111111,
+      "median": 67.0,
+      "sum": 6310.0
+     },
+     "thinking_tokens": {
+      "n": 90,
+      "mean": 653.0222222222222,
+      "median": 609.0,
+      "sum": 58772.0
+     }
+    },
+    "gemini-4-carbon/C2": {
+     "words": {
+      "n": 72,
+      "mean": 45.791666666666664,
+      "median": 46.0,
+      "sum": 3297.0
+     },
+     "output_tokens": {
+      "n": 72,
+      "mean": 65.31944444444444,
+      "median": 65.0,
+      "sum": 4703.0
+     },
+     "thinking_tokens": {
+      "n": 72,
+      "mean": 535.1666666666666,
+      "median": 483.5,
+      "sum": 38532.0
+     }
+    },
+    "gemini-4-carbon/C3": {
+     "words": {
+      "n": 90,
+      "mean": 50.34444444444444,
+      "median": 50.0,
+      "sum": 4531.0
+     },
+     "output_tokens": {
+      "n": 90,
+      "mean": 72.12222222222222,
+      "median": 70.0,
+      "sum": 6491.0
+     },
+     "thinking_tokens": {
+      "n": 89,
+      "mean": 668.2134831460675,
+      "median": 630.0,
+      "sum": 59471.0
+     }
+    },
+    "gemini-4-carbon/P1": {
+     "words": {
+      "n": 24,
+      "mean": 733.375,
+      "median": 662.0,
+      "sum": 17601.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 1167.4166666666667,
+      "median": 1063.0,
+      "sum": 28018.0
+     },
+     "thinking_tokens": {
+      "n": 22,
+      "mean": 781.9090909090909,
+      "median": 598.5,
+      "sum": 17202.0
+     }
+    },
+    "gemini-4-carbon/P2": {
+     "words": {
+      "n": 96,
+      "mean": 328.1145833333333,
+      "median": 1.0,
+      "sum": 31499.0
+     },
+     "output_tokens": {
+      "n": 96,
+      "mean": 533.46875,
+      "median": 6.0,
+      "sum": 51213.0
+     },
+     "thinking_tokens": {
+      "n": 92,
+      "mean": 422.39130434782606,
+      "median": 137.5,
+      "sum": 38860.0
+     }
+    },
+    "gemini-4-carbon/P3": {
+     "words": {
+      "n": 24,
+      "mean": 734.4583333333334,
+      "median": 681.0,
+      "sum": 17627.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 1151.6666666666667,
+      "median": 1047.5,
+      "sum": 27640.0
+     },
+     "thinking_tokens": {
+      "n": 23,
+      "mean": 877.0434782608696,
+      "median": 655.0,
+      "sum": 20172.0
+     }
+    },
+    "gemini-4-carbon/P4": {
+     "words": {
+      "n": 24,
+      "mean": 773.3333333333334,
+      "median": 708.0,
+      "sum": 18560.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 1232.7083333333333,
+      "median": 1130.5,
+      "sum": 29585.0
+     },
+     "thinking_tokens": {
+      "n": 23,
+      "mean": 834.7391304347826,
+      "median": 622.0,
+      "sum": 19199.0
+     }
+    },
+    "gemini-4-carbon/choice/LIST": {
+     "words": {
+      "n": 180,
+      "mean": 49.71111111111111,
+      "median": 49.0,
+      "sum": 8948.0
+     },
+     "output_tokens": {
+      "n": 180,
+      "mean": 71.11666666666666,
+      "median": 69.0,
+      "sum": 12801.0
+     },
+     "thinking_tokens": {
+      "n": 179,
+      "mean": 660.5754189944134,
+      "median": 612.0,
+      "sum": 118243.0
+     }
+    },
+    "gemini-4-carbon/choice/OPEN": {
+     "words": {
+      "n": 72,
+      "mean": 45.791666666666664,
+      "median": 46.0,
+      "sum": 3297.0
+     },
+     "output_tokens": {
+      "n": 72,
+      "mean": 65.31944444444444,
+      "median": 65.0,
+      "sum": 4703.0
+     },
+     "thinking_tokens": {
+      "n": 72,
+      "mean": 535.1666666666666,
+      "median": 483.5,
+      "sum": 38532.0
+     }
+    },
+    "gemini-4-carbon/predictor/S0": {
+     "words": {
+      "n": 168,
+      "mean": 507.6607142857143,
+      "median": 550.0,
+      "sum": 85287.0
+     },
+     "output_tokens": {
+      "n": 168,
+      "mean": 812.2380952380952,
+      "median": 861.5,
+      "sum": 136456.0
+     },
+     "thinking_tokens": {
+      "n": 160,
+      "mean": 596.45625,
+      "median": 453.0,
+      "sum": 95433.0
+     }
+    },
+    "gpt-6.2-astra/C1": {
+     "words": {
+      "n": 90,
+      "mean": 30.711111111111112,
+      "median": 30.0,
+      "sum": 2764.0
+     },
+     "output_tokens": {
+      "n": 90,
+      "mean": 47.388888888888886,
+      "median": 46.0,
+      "sum": 4265.0
+     },
+     "thinking_tokens": {
+      "n": 90,
+      "mean": 0.0,
+      "median": 0.0,
+      "sum": 0.0
+     }
+    },
+    "gpt-6.2-astra/C2": {
+     "words": {
+      "n": 72,
+      "mean": 29.375,
+      "median": 29.5,
+      "sum": 2115.0
+     },
+     "output_tokens": {
+      "n": 72,
+      "mean": 44.486111111111114,
+      "median": 44.0,
+      "sum": 3203.0
+     },
+     "thinking_tokens": {
+      "n": 72,
+      "mean": 0.0,
+      "median": 0.0,
+      "sum": 0.0
+     }
+    },
+    "gpt-6.2-astra/C3": {
+     "words": {
+      "n": 90,
+      "mean": 29.544444444444444,
+      "median": 29.0,
+      "sum": 2659.0
+     },
+     "output_tokens": {
+      "n": 90,
+      "mean": 46.17777777777778,
+      "median": 46.0,
+      "sum": 4156.0
+     },
+     "thinking_tokens": {
+      "n": 90,
+      "mean": 0.0,
+      "median": 0.0,
+      "sum": 0.0
+     }
+    },
+    "gpt-6.2-astra/P1": {
+     "words": {
+      "n": 24,
+      "mean": 255.25,
+      "median": 232.0,
+      "sum": 6126.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 388.9166666666667,
+      "median": 311.0,
+      "sum": 9334.0
+     },
+     "thinking_tokens": {
+      "n": 24,
+      "mean": 30.458333333333332,
+      "median": 0.0,
+      "sum": 731.0
+     }
+    },
+    "gpt-6.2-astra/P2": {
+     "words": {
+      "n": 96,
+      "mean": 230.61458333333334,
+      "median": 1.0,
+      "sum": 22139.0
+     },
+     "output_tokens": {
+      "n": 96,
+      "mean": 315.8125,
+      "median": 6.0,
+      "sum": 30318.0
+     },
+     "thinking_tokens": {
+      "n": 96,
+      "mean": 0.1875,
+      "median": 0.0,
+      "sum": 18.0
+     }
+    },
+    "gpt-6.2-astra/P3": {
+     "words": {
+      "n": 24,
+      "mean": 244.83333333333334,
+      "median": 240.0,
+      "sum": 5876.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 363.9583333333333,
+      "median": 321.5,
+      "sum": 8735.0
+     },
+     "thinking_tokens": {
+      "n": 24,
+      "mean": 18.416666666666668,
+      "median": 0.0,
+      "sum": 442.0
+     }
+    },
+    "gpt-6.2-astra/P4": {
+     "words": {
+      "n": 24,
+      "mean": 241.83333333333334,
+      "median": 221.5,
+      "sum": 5804.0
+     },
+     "output_tokens": {
+      "n": 24,
+      "mean": 357.0,
+      "median": 293.5,
+      "sum": 8568.0
+     },
+     "thinking_tokens": {
+      "n": 24,
+      "mean": 18.208333333333332,
+      "median": 0.0,
+      "sum": 437.0
+     }
+    },
+    "gpt-6.2-astra/choice/LIST": {
+     "words": {
+      "n": 180,
+      "mean": 30.127777777777776,
+      "median": 30.0,
+      "sum": 5423.0
+     },
+     "output_tokens": {
+      "n": 180,
+      "mean": 46.78333333333333,
+      "median": 46.0,
+      "sum": 8421.0
+     },
+     "thinking_tokens": {
+      "n": 180,
+      "mean": 0.0,
+      "median": 0.0,
+      "sum": 0.0
+     }
+    },
+    "gpt-6.2-astra/choice/OPEN": {
+     "words": {
+      "n": 72,
+      "mean": 29.375,
+      "median": 29.5,
+      "sum": 2115.0
+     },
+     "output_tokens": {
+      "n": 72,
+      "mean": 44.486111111111114,
+      "median": 44.0,
+      "sum": 3203.0
+     },
+     "thinking_tokens": {
+      "n": 72,
+      "mean": 0.0,
+      "median": 0.0,
+      "sum": 0.0
+     }
+    },
+    "gpt-6.2-astra/predictor/S0": {
+     "words": {
+      "n": 168,
+      "mean": 237.76785714285714,
+      "median": 113.5,
+      "sum": 39945.0
+     },
+     "output_tokens": {
+      "n": 168,
+      "mean": 339.01785714285717,
+      "median": 158.5,
+      "sum": 56955.0
+     },
+     "thinking_tokens": {
+      "n": 168,
+      "mean": 9.69047619047619,
+      "median": 0.0,
+      "sum": 1628.0
+     }
+    }
+   },
+   "spend": {
+    "claude-fable-5-2/ALL": {
+     "usd": 5.708496,
+     "lines": 420,
+     "lines_without_cost": 0
+    },
+    "claude-fable-5-2/C1": {
+     "usd": 0.5433,
+     "lines": 90,
+     "lines_without_cost": 0
+    },
+    "claude-fable-5-2/C2": {
+     "usd": 0.41282,
+     "lines": 72,
+     "lines_without_cost": 0
+    },
+    "claude-fable-5-2/C3": {
+     "usd": 0.54222,
+     "lines": 90,
+     "lines_without_cost": 0
+    },
+    "claude-fable-5-2/P1": {
+     "usd": 0.661564,
+     "lines": 24,
+     "lines_without_cost": 0
+    },
+    "claude-fable-5-2/P2": {
+     "usd": 2.170404,
+     "lines": 96,
+     "lines_without_cost": 0
+    },
+    "claude-fable-5-2/P3": {
+     "usd": 0.668184,
+     "lines": 24,
+     "lines_without_cost": 0
+    },
+    "claude-fable-5-2/P4": {
+     "usd": 0.710004,
+     "lines": 24,
+     "lines_without_cost": 0
+    },
+    "gemini-4-carbon/ALL": {
+     "usd": 4.17699,
+     "lines": 420,
+     "lines_without_cost": 0
+    },
+    "gemini-4-carbon/C1": {
+     "usd": 0.691224,
+     "lines": 90,
+     "lines_without_cost": 0
+    },
+    "gemini-4-carbon/C2": {
+     "usd": 0.448406,
+     "lines": 72,
+     "lines_without_cost": 0
+    },
+    "gemini-4-carbon/C3": {
+     "usd": 0.700024,
+     "lines": 90,
+     "lines_without_cost": 0
+    },
+    "gemini-4-carbon/P1": {
+     "usd": 0.454766,
+     "lines": 24,
+     "lines_without_cost": 0
+    },
+    "gemini-4-carbon/P2": {
+     "usd": 0.911478,
+     "lines": 96,
+     "lines_without_cost": 0
+    },
+    "gemini-4-carbon/P3": {
+     "usd": 0.480686,
+     "lines": 24,
+     "lines_without_cost": 0
+    },
+    "gemini-4-carbon/P4": {
+     "usd": 0.490406,
+     "lines": 24,
+     "lines_without_cost": 0
+    },
+    "gpt-6.2-astra/ALL": {
+     "usd": 3.109384,
+     "lines": 420,
+     "lines_without_cost": 0
+    },
+    "gpt-6.2-astra/C1": {
+     "usd": 0.31028,
+     "lines": 90,
+     "lines_without_cost": 0
+    },
+    "gpt-6.2-astra/C2": {
+     "usd": 0.175256,
+     "lines": 72,
+     "lines_without_cost": 0
+    },
+    "gpt-6.2-astra/C3": {
+     "usd": 0.30592,
+     "lines": 90,
+     "lines_without_cost": 0
+    },
+    "gpt-6.2-astra/P1": {
+     "usd": 0.378784,
+     "lines": 24,
+     "lines_without_cost": 0
+    },
+    "gpt-6.2-astra/P2": {
+     "usd": 1.236176,
+     "lines": 96,
+     "lines_without_cost": 0
+    },
+    "gpt-6.2-astra/P3": {
+     "usd": 0.354824,
+     "lines": 24,
+     "lines_without_cost": 0
+    },
+    "gpt-6.2-astra/P4": {
+     "usd": 0.348144,
+     "lines": 24,
+     "lines_without_cost": 0
+    }
+   },
+   "spend_total_usd": 12.99487,
+   "raw_lines": 1260,
+   "calls": 1260
+  }
+ }
+}

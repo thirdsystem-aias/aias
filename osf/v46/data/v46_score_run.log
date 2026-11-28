@@ -1,0 +1,4 @@
+/Users/pablou/aias/_worktrees/v0.46-stage1/osf/v46/scripts/score_v0_46.py:259: RuntimeWarning: invalid value encountered in sqrt
+  se = np.sqrt(np.diag(np.linalg.inv(H)))
+[v46] wrote osf/v46/data/v46_results.json
+EXIT 0
