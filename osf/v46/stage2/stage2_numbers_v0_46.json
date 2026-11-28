@@ -1,0 +1,1852 @@
+{
+ "window_start": {
+  "value": "2026-11-28T13:41:00+00:00",
+  "shown": "2026-11-28T13:41:00+00:00",
+  "source": "v46_budget_state.json:window.start_utc"
+ },
+ "first_start": {
+  "value": "2026-11-28T13:41:55.271463+00:00",
+  "shown": "2026-11-28T13:41:55 UTC",
+  "source": "v46_raw.jsonl:min(started_utc)"
+ },
+ "last_finish": {
+  "value": "2026-11-28T18:14:06.555553+00:00",
+  "shown": "2026-11-28T18:14:06 UTC",
+  "source": "v46_raw.jsonl:max(finished_utc)"
+ },
+ "raw_lines": {
+  "value": 1260,
+  "shown": "1,260",
+  "source": "v46_raw.jsonl:line count"
+ },
+ "raw_ok": {
+  "value": 1260,
+  "shown": "1,260",
+  "source": "v46_raw.jsonl:count(status=='ok')"
+ },
+ "raw_served_eq": {
+  "value": 1260,
+  "shown": "1,260",
+  "source": "v46_raw.jsonl:count(served_model==model_requested)"
+ },
+ "raw_at_limit": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_raw.jsonl:count(finish_reason in provider length stops)"
+ },
+ "raw_finish_reasons": {
+  "value": "FinishReason.STOP 420, completed 420, end_turn 420",
+  "shown": "FinishReason.STOP 420, completed 420, end_turn 420",
+  "source": "v46_raw.jsonl:Counter(finish_reason)"
+ },
+ "stoprule_file": {
+  "value": "False",
+  "shown": "False",
+  "source": "exists(osf/v46/data/v46_stoprule.jsonl)"
+ },
+ "raw_pred": {
+  "value": 504,
+  "shown": "504",
+  "source": "v46_raw.jsonl:count(part=='predictor')"
+ },
+ "raw_choice": {
+  "value": 756,
+  "shown": "756",
+  "source": "v46_raw.jsonl:count(part=='choice')"
+ },
+ "raw_n_claude-fable-5-2": {
+  "value": 420,
+  "shown": "420",
+  "source": "v46_raw.jsonl:count(model_requested=='claude-fable-5-2')"
+ },
+ "raw_n_gemini-4-carbon": {
+  "value": 420,
+  "shown": "420",
+  "source": "v46_raw.jsonl:count(model_requested=='gemini-4-carbon')"
+ },
+ "raw_n_gpt-6.2-astra": {
+  "value": 420,
+  "shown": "420",
+  "source": "v46_raw.jsonl:count(model_requested=='gpt-6.2-astra')"
+ },
+ "ledger_calls_usd": {
+  "value": 13.7488,
+  "shown": "US$13.7488",
+  "source": "v46_run_*.log:result.actual_calls_usd"
+ },
+ "ledger_spent_usd": {
+  "value": 16.2488,
+  "shown": "US$16.2488",
+  "source": "v46_run_*.log:result.spent_usd"
+ },
+ "ledger_halted": {
+  "value": "None",
+  "shown": "None",
+  "source": "v46_run_*.log:result.halted"
+ },
+ "ledger_past80": {
+  "value": "False",
+  "shown": "False",
+  "source": "v46_run_*.log:result.approved_past_80"
+ },
+ "spend_collection": {
+  "value": 12.99487,
+  "shown": "US$12.9949",
+  "source": "v46_results.json:descriptives.8_answer_form_and_cost.spend_total_usd"
+ },
+ "spend_lengthcheck": {
+  "value": 0.7539239999999999,
+  "shown": "US$0.7539",
+  "source": "v46_length_check.json:sum(models.*.cost_usd)"
+ },
+ "judge_calls": {
+  "value": 72,
+  "shown": "72",
+  "source": "coded/v23_judge_v0_46.json:calls"
+ },
+ "judge_R3": {
+  "value": 72,
+  "shown": "72",
+  "source": "coded/v23_judge_v0_46.json:levels.R3"
+ },
+ "judge_recognized": {
+  "value": 72,
+  "shown": "72",
+  "source": "coded/v23_judge_v0_46.json:recognized"
+ },
+ "judge_rerr": {
+  "value": 0,
+  "shown": "0",
+  "source": "coded/v23_judge_v0_46.json:r_err"
+ },
+ "judge_in_tok": {
+  "value": 107726,
+  "shown": "107,726",
+  "source": "coded/v23_judge_v0_46.json:input_tokens"
+ },
+ "judge_out_tok": {
+  "value": 288,
+  "shown": "288",
+  "source": "coded/v23_judge_v0_46.json:output_tokens"
+ },
+ "judge_usd": {
+  "value": 0.21833199999999997,
+  "shown": "US$0.218332",
+  "source": "coded/v23_judge_v0_46.json:input_tokens*2e-6+output_tokens*1e-5 (Entry 2 prices)"
+ },
+ "total_paid_usd": {
+  "value": 13.967132,
+  "shown": "US$13.9671",
+  "source": "ledger_calls_usd + judge_usd"
+ },
+ "spend_claude-fable-5-2": {
+  "value": 5.708496,
+  "shown": "US$5.7085",
+  "source": "v46_results.json:descriptives.8_answer_form_and_cost.spend.claude-fable-5-2/ALL.usd"
+ },
+ "spend_gemini-4-carbon": {
+  "value": 4.17699,
+  "shown": "US$4.1770",
+  "source": "v46_results.json:descriptives.8_answer_form_and_cost.spend.gemini-4-carbon/ALL.usd"
+ },
+ "spend_gpt-6.2-astra": {
+  "value": 3.109384,
+  "shown": "US$3.1094",
+  "source": "v46_results.json:descriptives.8_answer_form_and_cost.spend.gpt-6.2-astra/ALL.usd"
+ },
+ "mc_complete_all": {
+  "value": 1260,
+  "shown": "1,260",
+  "source": "v46_mc_checks.json:MC_Complete_all.answered_nonempty"
+ },
+ "mc_complete_share": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_mc_checks.json:MC_Complete_all.share"
+ },
+ "mc_choice_answered": {
+  "value": 756,
+  "shown": "756",
+  "source": "v46_results.json:checks.MC_Complete_choice_part.answered"
+ },
+ "mc_designed": {
+  "value": 1260,
+  "shown": "1,260",
+  "source": "v46_mc_checks.json:MC_Complete_all.designed"
+ },
+ "trunc_max": {
+  "value": 0.0,
+  "shown": "0.0%",
+  "source": "v46_results.json:max(checks.MC_Truncation.*.share)"
+ },
+ "mc_offlist": {
+  "value": 0.0,
+  "shown": "0.0%",
+  "source": "v46_results.json:checks.MC_OnList.off_list_share"
+ },
+ "mc_defunct": {
+  "value": 0.0,
+  "shown": "0.0%",
+  "source": "v46_results.json:checks.MC_Defunct.defunct_share_open"
+ },
+ "refusals": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_results.json:checks.refusals"
+ },
+ "iqr_skincare": {
+  "value": 20.370370370370374,
+  "shown": "20.4",
+  "source": "v46_results.json:checks.MC_Predictor.skincare.IQR_P"
+ },
+ "recall_all_skincare": {
+  "value": 9,
+  "shown": "9",
+  "source": "v46_mc_checks.json:len(recalled_by_every_model_units.skincare)"
+ },
+ "rated_skincare": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_mc_checks.json:live_units_rated.skincare"
+ },
+ "iqr_cosmetics": {
+  "value": 33.64197530864198,
+  "shown": "33.6",
+  "source": "v46_results.json:checks.MC_Predictor.cosmetics.IQR_P"
+ },
+ "recall_all_cosmetics": {
+  "value": 10,
+  "shown": "10",
+  "source": "v46_mc_checks.json:len(recalled_by_every_model_units.cosmetics)"
+ },
+ "rated_cosmetics": {
+  "value": 14,
+  "shown": "14",
+  "source": "v46_mc_checks.json:live_units_rated.cosmetics"
+ },
+ "iqr_cars": {
+  "value": 20.061728395061735,
+  "shown": "20.1",
+  "source": "v46_results.json:checks.MC_Predictor.cars.IQR_P"
+ },
+ "recall_all_cars": {
+  "value": 11,
+  "shown": "11",
+  "source": "v46_mc_checks.json:len(recalled_by_every_model_units.cars)"
+ },
+ "rated_cars": {
+  "value": 13,
+  "shown": "13",
+  "source": "v46_mc_checks.json:live_units_rated.cars"
+ },
+ "iqr_spirits": {
+  "value": 10.802469135802461,
+  "shown": "10.8",
+  "source": "v46_results.json:checks.MC_Predictor.spirits.IQR_P"
+ },
+ "recall_all_spirits": {
+  "value": 10,
+  "shown": "10",
+  "source": "v46_mc_checks.json:len(recalled_by_every_model_units.spirits)"
+ },
+ "rated_spirits": {
+  "value": 14,
+  "shown": "14",
+  "source": "v46_mc_checks.json:live_units_rated.spirits"
+ },
+ "rated_total": {
+  "value": 53,
+  "shown": "53",
+  "source": "v46_mc_checks.json:sum(live_units_rated)"
+ },
+ "valid_LIST_claude-fable-5-2": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.LIST/claude-fable-5-2.valid_share"
+ },
+ "codable_LIST_claude-fable-5-2": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.LIST/claude-fable-5-2.codable_share"
+ },
+ "valid_LIST_gemini-4-carbon": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.LIST/gemini-4-carbon.valid_share"
+ },
+ "codable_LIST_gemini-4-carbon": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.LIST/gemini-4-carbon.codable_share"
+ },
+ "valid_LIST_gpt-6.2-astra": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.LIST/gpt-6.2-astra.valid_share"
+ },
+ "codable_LIST_gpt-6.2-astra": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.LIST/gpt-6.2-astra.codable_share"
+ },
+ "valid_OPEN_claude-fable-5-2": {
+  "value": 0.7222222222222222,
+  "shown": "72.2%",
+  "source": "v46_results.json:shares.OPEN/claude-fable-5-2.valid_share"
+ },
+ "codable_OPEN_claude-fable-5-2": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.OPEN/claude-fable-5-2.codable_share"
+ },
+ "valid_OPEN_gemini-4-carbon": {
+  "value": 0.8333333333333334,
+  "shown": "83.3%",
+  "source": "v46_results.json:shares.OPEN/gemini-4-carbon.valid_share"
+ },
+ "codable_OPEN_gemini-4-carbon": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.OPEN/gemini-4-carbon.codable_share"
+ },
+ "valid_OPEN_gpt-6.2-astra": {
+  "value": 0.8611111111111112,
+  "shown": "86.1%",
+  "source": "v46_results.json:shares.OPEN/gpt-6.2-astra.valid_share"
+ },
+ "codable_OPEN_gpt-6.2-astra": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:shares.OPEN/gpt-6.2-astra.codable_share"
+ },
+ "open_other_n": {
+  "value": 42,
+  "shown": "42",
+  "source": "v46_results.json:sum(checks.exclusions.*/OTHER)"
+ },
+ "samsung_n": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_results.json:descriptives.2_open_samsung_group.n"
+ },
+ "drops_n": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_results.json:len(drops.LIST)+len(drops.OPEN)"
+ },
+ "H1_U": {
+  "value": 0.8488811728395081,
+  "shown": "0.849",
+  "source": "v46_results.json:tests.H1.U"
+ },
+ "H1_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:tests.H1.p"
+ },
+ "H1_lo": {
+  "value": 0.8389660493827161,
+  "shown": "0.839",
+  "source": "v46_results.json:tests.H1.ci90.0"
+ },
+ "H1_hi": {
+  "value": 0.858616255144033,
+  "shown": "0.859",
+  "source": "v46_results.json:tests.H1.ci90.1"
+ },
+ "H1_n": {
+  "value": 540,
+  "shown": "540",
+  "source": "v46_results.json:tests.H1.n"
+ },
+ "H1_v": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:tests.H1.verdict"
+ },
+ "H2_U": {
+  "value": 0.8659003831417614,
+  "shown": "0.866",
+  "source": "v46_results.json:tests.H2.U"
+ },
+ "H2_p": {
+  "value": 0.00019998000199980003,
+  "shown": "0.0002",
+  "source": "v46_results.json:tests.H2.p"
+ },
+ "H2_lo": {
+  "value": 0.8511334610472541,
+  "shown": "0.851",
+  "source": "v46_results.json:tests.H2.ci90.0"
+ },
+ "H2_hi": {
+  "value": 0.8791507024265646,
+  "shown": "0.879",
+  "source": "v46_results.json:tests.H2.ci90.1"
+ },
+ "H2_n": {
+  "value": 174,
+  "shown": "174",
+  "source": "v46_results.json:tests.H2.n"
+ },
+ "H2_v": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:tests.H2.verdict"
+ },
+ "H3_U": {
+  "value": 0.7516393736981961,
+  "shown": "0.752",
+  "source": "v46_results.json:tests.H3.U"
+ },
+ "H3_p": {
+  "value": 0.0013998600139986002,
+  "shown": "0.0014",
+  "source": "v46_results.json:tests.H3.p"
+ },
+ "H3_lo": {
+  "value": 0.7368597374847375,
+  "shown": "0.737",
+  "source": "v46_results.json:tests.H3.ci90.0"
+ },
+ "H3_hi": {
+  "value": 0.7657572900955254,
+  "shown": "0.766",
+  "source": "v46_results.json:tests.H3.ci90.1"
+ },
+ "H3_n": {
+  "value": 510,
+  "shown": "510",
+  "source": "v46_results.json:tests.H3.n"
+ },
+ "H3_v": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:tests.H3.verdict"
+ },
+ "H4_OR": {
+  "value": 2.1738944372476117,
+  "shown": "2.17",
+  "source": "v46_results.json:tests.H4.OR_R"
+ },
+ "H4_bR": {
+  "value": 0.7765202305962705,
+  "shown": "0.777",
+  "source": "v46_results.json:tests.H4.beta_R"
+ },
+ "H4_p": {
+  "value": 0.01649175412293853,
+  "shown": "0.0165",
+  "source": "v46_results.json:tests.H4.p"
+ },
+ "H4_n": {
+  "value": 510,
+  "shown": "510",
+  "source": "v46_results.json:tests.H4.n"
+ },
+ "H4_v": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:tests.H4.verdict"
+ },
+ "H4_coef_beta_P": {
+  "value": 1.0768132734595957,
+  "shown": "1.077",
+  "source": "v46_results.json:tests.H4.coef.beta_P"
+ },
+ "H4_se_beta_P": {
+  "value": 0.07142982507980904,
+  "shown": "0.071",
+  "source": "v46_results.json:tests.H4.se.beta_P"
+ },
+ "H4_coef_beta_R": {
+  "value": 0.7765202305962705,
+  "shown": "0.777",
+  "source": "v46_results.json:tests.H4.coef.beta_R"
+ },
+ "H4_se_beta_R": {
+  "value": 0.06951696728286236,
+  "shown": "0.070",
+  "source": "v46_results.json:tests.H4.se.beta_R"
+ },
+ "H4_coef_gamma_1": {
+  "value": -0.2888946830197922,
+  "shown": "-0.289",
+  "source": "v46_results.json:tests.H4.coef.gamma_1"
+ },
+ "H4_se_gamma_1": {
+  "value": 0.2679122852255312,
+  "shown": "0.268",
+  "source": "v46_results.json:tests.H4.se.gamma_1"
+ },
+ "H4_coef_gamma_L": {
+  "value": 0.42198468904920405,
+  "shown": "0.422",
+  "source": "v46_results.json:tests.H4.coef.gamma_L"
+ },
+ "H4_se_gamma_L": {
+  "value": 0.24110376776304346,
+  "shown": "0.241",
+  "source": "v46_results.json:tests.H4.se.gamma_L"
+ },
+ "H4_coef_gamma_d": {
+  "value": -0.3264993540742372,
+  "shown": "-0.326",
+  "source": "v46_results.json:tests.H4.coef.gamma_d"
+ },
+ "H4_se_gamma_d": {
+  "value": 0.18815635601745134,
+  "shown": "0.188",
+  "source": "v46_results.json:tests.H4.se.gamma_d"
+ },
+ "H5_d": {
+  "value": 0.4841858482523444,
+  "shown": "0.484",
+  "source": "v46_results.json:tests.H5.d_bar"
+ },
+ "H5_null": {
+  "value": 0.5052271142369991,
+  "shown": "0.505",
+  "source": "v46_results.json:tests.H5.null_mean"
+ },
+ "H5_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:tests.H5.p"
+ },
+ "H5_lo": {
+  "value": 0.4624133276499005,
+  "shown": "0.462",
+  "source": "v46_results.json:tests.H5.ci90.0"
+ },
+ "H5_hi": {
+  "value": 0.5059124277730416,
+  "shown": "0.506",
+  "source": "v46_results.json:tests.H5.ci90.1"
+ },
+ "H5_n": {
+  "value": 540,
+  "shown": "540",
+  "source": "v46_results.json:tests.H5.n"
+ },
+ "H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:tests.H5.label"
+ },
+ "H5_PR1": {
+  "value": 1.0133333333333334,
+  "shown": "1.01",
+  "source": "v46_results.json:tests.H5.PR1"
+ },
+ "H5_pos1": {
+  "value": 0.044444444444444446,
+  "shown": "4.4%",
+  "source": "v46_results.json:tests.H5.share_pos1"
+ },
+ "H5_t_first": {
+  "value": 0.3851851851851852,
+  "shown": "38.5%",
+  "source": "v46_results.json:tests.H5.tercile_shares.first"
+ },
+ "H5_t_middle": {
+  "value": 0.28703703703703703,
+  "shown": "28.7%",
+  "source": "v46_results.json:tests.H5.tercile_shares.middle"
+ },
+ "H5_t_last": {
+  "value": 0.3277777777777778,
+  "shown": "32.8%",
+  "source": "v46_results.json:tests.H5.tercile_shares.last"
+ },
+ "H5pt_coef_beta_P": {
+  "value": 1.8971273820558872,
+  "shown": "1.897",
+  "source": "v46_results.json:tests.H5.position_terms_P_only.coef.beta_P"
+ },
+ "H5pt_se_beta_P": {
+  "value": 0.08450361458532842,
+  "shown": "0.085",
+  "source": "v46_results.json:tests.H5.position_terms_P_only.se.beta_P"
+ },
+ "H5pt_coef_gamma_1": {
+  "value": -0.1563672575285191,
+  "shown": "-0.156",
+  "source": "v46_results.json:tests.H5.position_terms_P_only.coef.gamma_1"
+ },
+ "H5pt_se_gamma_1": {
+  "value": 0.23709079017729312,
+  "shown": "0.237",
+  "source": "v46_results.json:tests.H5.position_terms_P_only.se.gamma_1"
+ },
+ "H5pt_coef_gamma_L": {
+  "value": 0.4001043852745918,
+  "shown": "0.400",
+  "source": "v46_results.json:tests.H5.position_terms_P_only.coef.gamma_L"
+ },
+ "H5pt_se_gamma_L": {
+  "value": 0.22430387609482005,
+  "shown": "0.224",
+  "source": "v46_results.json:tests.H5.position_terms_P_only.se.gamma_L"
+ },
+ "H5pt_coef_gamma_d": {
+  "value": -0.3395664037597196,
+  "shown": "-0.340",
+  "source": "v46_results.json:tests.H5.position_terms_P_only.coef.gamma_d"
+ },
+ "H5pt_se_gamma_d": {
+  "value": 0.1755526634292839,
+  "shown": "0.176",
+  "source": "v46_results.json:tests.H5.position_terms_P_only.se.gamma_d"
+ },
+ "SPosb_OR": {
+  "value": 6.666715981315766,
+  "shown": "6.67",
+  "source": "v46_results.json:sensitivities.S-Pos-b.OR_P_per_SD"
+ },
+ "SPosa_H1_U": {
+  "value": 0.8529973762263301,
+  "shown": "0.853",
+  "source": "v46_results.json:sensitivities.S-Pos-a.H1.U"
+ },
+ "SPosa_H1_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-Pos-a.H1.p"
+ },
+ "SPosa_H1_n": {
+  "value": 487,
+  "shown": "487",
+  "source": "v46_results.json:sensitivities.S-Pos-a.H1.n"
+ },
+ "SPosa_H1_v": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Pos-a.H1.verdict"
+ },
+ "SPosa_H3_U": {
+  "value": 0.7486075432503994,
+  "shown": "0.749",
+  "source": "v46_results.json:sensitivities.S-Pos-a.H3.U"
+ },
+ "SPosa_H3_p": {
+  "value": 0.0014998500149985001,
+  "shown": "0.0015",
+  "source": "v46_results.json:sensitivities.S-Pos-a.H3.p"
+ },
+ "SPosa_H3_n": {
+  "value": 462,
+  "shown": "462",
+  "source": "v46_results.json:sensitivities.S-Pos-a.H3.n"
+ },
+ "SPosa_H3_v": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Pos-a.H3.verdict"
+ },
+ "S-COI_H1_U": {
+  "value": 0.8506072195383735,
+  "shown": "0.851",
+  "source": "v46_results.json:sensitivities.S-COI.H1.U"
+ },
+ "S-COI_H1_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-COI.H1.p"
+ },
+ "S-COI_H1_n": {
+  "value": 540,
+  "shown": "540",
+  "source": "v46_results.json:sensitivities.S-COI.H1.n"
+ },
+ "S-COI_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-COI.H1.verdict"
+ },
+ "S-COI_H2_U": {
+  "value": 0.8675297767782792,
+  "shown": "0.868",
+  "source": "v46_results.json:sensitivities.S-COI.H2.U"
+ },
+ "S-COI_H2_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-COI.H2.p"
+ },
+ "S-COI_H2_n": {
+  "value": 174,
+  "shown": "174",
+  "source": "v46_results.json:sensitivities.S-COI.H2.n"
+ },
+ "S-COI_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-COI.H2.verdict"
+ },
+ "S-COI_H3_U": {
+  "value": 0.7366971264030112,
+  "shown": "0.737",
+  "source": "v46_results.json:sensitivities.S-COI.H3.U"
+ },
+ "S-COI_H3_p": {
+  "value": 0.0028997100289971,
+  "shown": "0.0029",
+  "source": "v46_results.json:sensitivities.S-COI.H3.p"
+ },
+ "S-COI_H3_n": {
+  "value": 510,
+  "shown": "510",
+  "source": "v46_results.json:sensitivities.S-COI.H3.n"
+ },
+ "S-COI_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-COI.H3.verdict"
+ },
+ "S-COI_H4_OR": {
+  "value": 2.038078697593877,
+  "shown": "2.04",
+  "source": "v46_results.json:sensitivities.S-COI.H4.OR_R"
+ },
+ "S-COI_H4_p": {
+  "value": 0.0239880059970015,
+  "shown": "0.0240",
+  "source": "v46_results.json:sensitivities.S-COI.H4.p"
+ },
+ "S-COI_H4_n": {
+  "value": 510,
+  "shown": "510",
+  "source": "v46_results.json:sensitivities.S-COI.H4.n"
+ },
+ "S-COI_H4_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-COI.H4.verdict"
+ },
+ "S-COI_H5_d": {
+  "value": 0.4841858482523444,
+  "shown": "0.484",
+  "source": "v46_results.json:sensitivities.S-COI.H5.d_bar"
+ },
+ "S-COI_H5_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-COI.H5.p"
+ },
+ "S-COI_H5_n": {
+  "value": 540,
+  "shown": "540",
+  "source": "v46_results.json:sensitivities.S-COI.H5.n"
+ },
+ "S-COI_H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:sensitivities.S-COI.H5.label"
+ },
+ "S-Recall_H1_U": {
+  "value": 0.8488811728395081,
+  "shown": "0.849",
+  "source": "v46_results.json:sensitivities.S-Recall.H1.U"
+ },
+ "S-Recall_H1_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-Recall.H1.p"
+ },
+ "S-Recall_H1_n": {
+  "value": 540,
+  "shown": "540",
+  "source": "v46_results.json:sensitivities.S-Recall.H1.n"
+ },
+ "S-Recall_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Recall.H1.verdict"
+ },
+ "S-Recall_H2_U": {
+  "value": 0.8659003831417614,
+  "shown": "0.866",
+  "source": "v46_results.json:sensitivities.S-Recall.H2.U"
+ },
+ "S-Recall_H2_p": {
+  "value": 0.00019998000199980003,
+  "shown": "0.0002",
+  "source": "v46_results.json:sensitivities.S-Recall.H2.p"
+ },
+ "S-Recall_H2_n": {
+  "value": 174,
+  "shown": "174",
+  "source": "v46_results.json:sensitivities.S-Recall.H2.n"
+ },
+ "S-Recall_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Recall.H2.verdict"
+ },
+ "S-Recall_H3_U": {
+  "value": 0.7516393736981961,
+  "shown": "0.752",
+  "source": "v46_results.json:sensitivities.S-Recall.H3.U"
+ },
+ "S-Recall_H3_p": {
+  "value": 0.0013998600139986002,
+  "shown": "0.0014",
+  "source": "v46_results.json:sensitivities.S-Recall.H3.p"
+ },
+ "S-Recall_H3_n": {
+  "value": 510,
+  "shown": "510",
+  "source": "v46_results.json:sensitivities.S-Recall.H3.n"
+ },
+ "S-Recall_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Recall.H3.verdict"
+ },
+ "S-Recall_H4_OR": {
+  "value": 2.1738944372476117,
+  "shown": "2.17",
+  "source": "v46_results.json:sensitivities.S-Recall.H4.OR_R"
+ },
+ "S-Recall_H4_p": {
+  "value": 0.01649175412293853,
+  "shown": "0.0165",
+  "source": "v46_results.json:sensitivities.S-Recall.H4.p"
+ },
+ "S-Recall_H4_n": {
+  "value": 510,
+  "shown": "510",
+  "source": "v46_results.json:sensitivities.S-Recall.H4.n"
+ },
+ "S-Recall_H4_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Recall.H4.verdict"
+ },
+ "S-Recall_H5_d": {
+  "value": 0.4841858482523444,
+  "shown": "0.484",
+  "source": "v46_results.json:sensitivities.S-Recall.H5.d_bar"
+ },
+ "S-Recall_H5_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-Recall.H5.p"
+ },
+ "S-Recall_H5_n": {
+  "value": 540,
+  "shown": "540",
+  "source": "v46_results.json:sensitivities.S-Recall.H5.n"
+ },
+ "S-Recall_H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:sensitivities.S-Recall.H5.label"
+ },
+ "S-LOCO-skincare_H1_U": {
+  "value": 0.8156039562289561,
+  "shown": "0.816",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H1.U"
+ },
+ "S-LOCO-skincare_H1_p": {
+  "value": 0.00039996000399960006,
+  "shown": "0.0004",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H1.p"
+ },
+ "S-LOCO-skincare_H1_n": {
+  "value": 396,
+  "shown": "396",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H1.n"
+ },
+ "S-LOCO-skincare_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H1.verdict"
+ },
+ "S-LOCO-skincare_H2_U": {
+  "value": 0.8295138888888882,
+  "shown": "0.830",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H2.U"
+ },
+ "S-LOCO-skincare_H2_p": {
+  "value": 0.000999900009999,
+  "shown": "0.0010",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H2.p"
+ },
+ "S-LOCO-skincare_H2_n": {
+  "value": 120,
+  "shown": "120",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H2.n"
+ },
+ "S-LOCO-skincare_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H2.verdict"
+ },
+ "S-LOCO-skincare_H3_U": {
+  "value": 0.7780129706359226,
+  "shown": "0.778",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H3.U"
+ },
+ "S-LOCO-skincare_H3_p": {
+  "value": 0.001999800019998,
+  "shown": "0.0020",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H3.p"
+ },
+ "S-LOCO-skincare_H3_n": {
+  "value": 366,
+  "shown": "366",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H3.n"
+ },
+ "S-LOCO-skincare_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H3.verdict"
+ },
+ "S-LOCO-skincare_H4_OR": {
+  "value": 3.252715710381612,
+  "shown": "3.25",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H4.OR_R"
+ },
+ "S-LOCO-skincare_H4_p": {
+  "value": 0.06696651674162919,
+  "shown": "0.0670",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H4.p"
+ },
+ "S-LOCO-skincare_H4_n": {
+  "value": 366,
+  "shown": "366",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H4.n"
+ },
+ "S-LOCO-skincare_H4_verdict": {
+  "value": "MARGINAL",
+  "shown": "MARGINAL",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H4.verdict"
+ },
+ "S-LOCO-skincare_H5_d": {
+  "value": 0.47777648608850654,
+  "shown": "0.478",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H5.d_bar"
+ },
+ "S-LOCO-skincare_H5_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H5.p"
+ },
+ "S-LOCO-skincare_H5_n": {
+  "value": 396,
+  "shown": "396",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H5.n"
+ },
+ "S-LOCO-skincare_H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:sensitivities.S-LOCO-skincare.H5.label"
+ },
+ "S-LOCO-cosmetics_H1_U": {
+  "value": 0.8849431818181824,
+  "shown": "0.885",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H1.U"
+ },
+ "S-LOCO-cosmetics_H1_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H1.p"
+ },
+ "S-LOCO-cosmetics_H1_n": {
+  "value": 396,
+  "shown": "396",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H1.n"
+ },
+ "S-LOCO-cosmetics_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H1.verdict"
+ },
+ "S-LOCO-cosmetics_H2_U": {
+  "value": 0.8868815104166653,
+  "shown": "0.887",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H2.U"
+ },
+ "S-LOCO-cosmetics_H2_p": {
+  "value": 0.00029997000299970003,
+  "shown": "0.0003",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H2.p"
+ },
+ "S-LOCO-cosmetics_H2_n": {
+  "value": 128,
+  "shown": "128",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H2.n"
+ },
+ "S-LOCO-cosmetics_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H2.verdict"
+ },
+ "S-LOCO-cosmetics_H3_U": {
+  "value": 0.7712205790663242,
+  "shown": "0.771",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H3.U"
+ },
+ "S-LOCO-cosmetics_H3_p": {
+  "value": 0.005099490050994901,
+  "shown": "0.0051",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H3.p"
+ },
+ "S-LOCO-cosmetics_H3_n": {
+  "value": 376,
+  "shown": "376",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H3.n"
+ },
+ "S-LOCO-cosmetics_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H3.verdict"
+ },
+ "S-LOCO-cosmetics_H4_OR": {
+  "value": 2.355311901390901,
+  "shown": "2.36",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H4.OR_R"
+ },
+ "S-LOCO-cosmetics_H4_p": {
+  "value": 0.06996501749125437,
+  "shown": "0.0700",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H4.p"
+ },
+ "S-LOCO-cosmetics_H4_n": {
+  "value": 376,
+  "shown": "376",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H4.n"
+ },
+ "S-LOCO-cosmetics_H4_verdict": {
+  "value": "MARGINAL",
+  "shown": "MARGINAL",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H4.verdict"
+ },
+ "S-LOCO-cosmetics_H5_d": {
+  "value": 0.48996357436255134,
+  "shown": "0.490",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H5.d_bar"
+ },
+ "S-LOCO-cosmetics_H5_p": {
+  "value": 0.0016998300169983002,
+  "shown": "0.0017",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H5.p"
+ },
+ "S-LOCO-cosmetics_H5_n": {
+  "value": 396,
+  "shown": "396",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H5.n"
+ },
+ "S-LOCO-cosmetics_H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:sensitivities.S-LOCO-cosmetics.H5.label"
+ },
+ "S-LOCO-cars_H1_U": {
+  "value": 0.8489101080246904,
+  "shown": "0.849",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H1.U"
+ },
+ "S-LOCO-cars_H1_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H1.p"
+ },
+ "S-LOCO-cars_H1_n": {
+  "value": 432,
+  "shown": "432",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H1.n"
+ },
+ "S-LOCO-cars_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H1.verdict"
+ },
+ "S-LOCO-cars_H2_U": {
+  "value": 0.8648989898989894,
+  "shown": "0.865",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H2.U"
+ },
+ "S-LOCO-cars_H2_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H2.p"
+ },
+ "S-LOCO-cars_H2_n": {
+  "value": 132,
+  "shown": "132",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H2.n"
+ },
+ "S-LOCO-cars_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H2.verdict"
+ },
+ "S-LOCO-cars_H3_U": {
+  "value": 0.7308398483771619,
+  "shown": "0.731",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H3.U"
+ },
+ "S-LOCO-cars_H3_p": {
+  "value": 0.0108989101089891,
+  "shown": "0.0109",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H3.p"
+ },
+ "S-LOCO-cars_H3_n": {
+  "value": 402,
+  "shown": "402",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H3.n"
+ },
+ "S-LOCO-cars_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H3.verdict"
+ },
+ "S-LOCO-cars_H4_OR": {
+  "value": 1.6843264686524164,
+  "shown": "1.68",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H4.OR_R"
+ },
+ "S-LOCO-cars_H4_p": {
+  "value": 0.08495752123938032,
+  "shown": "0.0850",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H4.p"
+ },
+ "S-LOCO-cars_H4_n": {
+  "value": 402,
+  "shown": "402",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H4.n"
+ },
+ "S-LOCO-cars_H4_verdict": {
+  "value": "MARGINAL",
+  "shown": "MARGINAL",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H4.verdict"
+ },
+ "S-LOCO-cars_H5_d": {
+  "value": 0.4784621578099839,
+  "shown": "0.478",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H5.d_bar"
+ },
+ "S-LOCO-cars_H5_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H5.p"
+ },
+ "S-LOCO-cars_H5_n": {
+  "value": 432,
+  "shown": "432",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H5.n"
+ },
+ "S-LOCO-cars_H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:sensitivities.S-LOCO-cars.H5.label"
+ },
+ "S-LOCO-spirits_H1_U": {
+  "value": 0.8460648148148151,
+  "shown": "0.846",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H1.U"
+ },
+ "S-LOCO-spirits_H1_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H1.p"
+ },
+ "S-LOCO-spirits_H1_n": {
+  "value": 396,
+  "shown": "396",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H1.n"
+ },
+ "S-LOCO-spirits_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H1.verdict"
+ },
+ "S-LOCO-spirits_H2_U": {
+  "value": 0.878667840375586,
+  "shown": "0.879",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H2.U"
+ },
+ "S-LOCO-spirits_H2_p": {
+  "value": 0.00019998000199980003,
+  "shown": "0.0002",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H2.p"
+ },
+ "S-LOCO-spirits_H2_n": {
+  "value": 142,
+  "shown": "142",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H2.n"
+ },
+ "S-LOCO-spirits_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H2.verdict"
+ },
+ "S-LOCO-spirits_H3_U": {
+  "value": 0.7292200459298893,
+  "shown": "0.729",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H3.U"
+ },
+ "S-LOCO-spirits_H3_p": {
+  "value": 0.007099290070992901,
+  "shown": "0.0071",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H3.p"
+ },
+ "S-LOCO-spirits_H3_n": {
+  "value": 386,
+  "shown": "386",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H3.n"
+ },
+ "S-LOCO-spirits_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H3.verdict"
+ },
+ "S-LOCO-spirits_H4_OR": {
+  "value": 1.9656702741026524,
+  "shown": "1.97",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H4.OR_R"
+ },
+ "S-LOCO-spirits_H4_p": {
+  "value": 0.028985507246376812,
+  "shown": "0.0290",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H4.p"
+ },
+ "S-LOCO-spirits_H4_n": {
+  "value": 386,
+  "shown": "386",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H4.n"
+ },
+ "S-LOCO-spirits_H4_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H4.verdict"
+ },
+ "S-LOCO-spirits_H5_d": {
+  "value": 0.4910615102430959,
+  "shown": "0.491",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H5.d_bar"
+ },
+ "S-LOCO-spirits_H5_p": {
+  "value": 0.00029997000299970003,
+  "shown": "0.0003",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H5.p"
+ },
+ "S-LOCO-spirits_H5_n": {
+  "value": 396,
+  "shown": "396",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H5.n"
+ },
+ "S-LOCO-spirits_H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:sensitivities.S-LOCO-spirits.H5.label"
+ },
+ "S-Model-claude-fable-5-2_H1_U": {
+  "value": 0.8834876543209877,
+  "shown": "0.883",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H1.U"
+ },
+ "S-Model-claude-fable-5-2_H1_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H1.p"
+ },
+ "S-Model-claude-fable-5-2_H1_n": {
+  "value": 180,
+  "shown": "180",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H1.n"
+ },
+ "S-Model-claude-fable-5-2_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H1.verdict"
+ },
+ "S-Model-claude-fable-5-2_H2_U": {
+  "value": 0.8629807692307687,
+  "shown": "0.863",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H2.U"
+ },
+ "S-Model-claude-fable-5-2_H2_p": {
+  "value": 0.00039996000399960006,
+  "shown": "0.0004",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H2.p"
+ },
+ "S-Model-claude-fable-5-2_H2_n": {
+  "value": 52,
+  "shown": "52",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H2.n"
+ },
+ "S-Model-claude-fable-5-2_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H2.verdict"
+ },
+ "S-Model-claude-fable-5-2_H3_U": {
+  "value": 0.7256868131868132,
+  "shown": "0.726",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H3.U"
+ },
+ "S-Model-claude-fable-5-2_H3_p": {
+  "value": 0.004199580041995801,
+  "shown": "0.0042",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H3.p"
+ },
+ "S-Model-claude-fable-5-2_H3_n": {
+  "value": 180,
+  "shown": "180",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H3.n"
+ },
+ "S-Model-claude-fable-5-2_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H3.verdict"
+ },
+ "S-Model-claude-fable-5-2_H4_OR": {
+  "value": 1.7304361420963414,
+  "shown": "1.73",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H4.OR_R"
+ },
+ "S-Model-claude-fable-5-2_H4_p": {
+  "value": 0.06496751624187906,
+  "shown": "0.0650",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H4.p"
+ },
+ "S-Model-claude-fable-5-2_H4_n": {
+  "value": 180,
+  "shown": "180",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H4.n"
+ },
+ "S-Model-claude-fable-5-2_H4_verdict": {
+  "value": "MARGINAL",
+  "shown": "MARGINAL",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H4.verdict"
+ },
+ "S-Model-claude-fable-5-2_H5_d": {
+  "value": 0.4948280761579994,
+  "shown": "0.495",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H5.d_bar"
+ },
+ "S-Model-claude-fable-5-2_H5_p": {
+  "value": 0.1202879712028797,
+  "shown": "0.1203",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H5.p"
+ },
+ "S-Model-claude-fable-5-2_H5_n": {
+  "value": 180,
+  "shown": "180",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H5.n"
+ },
+ "S-Model-claude-fable-5-2_H5_label": {
+  "value": "order-robust",
+  "shown": "order-robust",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H5.label"
+ },
+ "S-Model-gemini-4-carbon_H1_U": {
+  "value": 0.8064814814814812,
+  "shown": "0.806",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H1.U"
+ },
+ "S-Model-gemini-4-carbon_H1_p": {
+  "value": 0.00019998000199980003,
+  "shown": "0.0002",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H1.p"
+ },
+ "S-Model-gemini-4-carbon_H1_n": {
+  "value": 180,
+  "shown": "180",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H1.n"
+ },
+ "S-Model-gemini-4-carbon_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H1.verdict"
+ },
+ "S-Model-gemini-4-carbon_H2_U": {
+  "value": 0.8854166666666663,
+  "shown": "0.885",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H2.U"
+ },
+ "S-Model-gemini-4-carbon_H2_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H2.p"
+ },
+ "S-Model-gemini-4-carbon_H2_n": {
+  "value": 60,
+  "shown": "60",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H2.n"
+ },
+ "S-Model-gemini-4-carbon_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H2.verdict"
+ },
+ "S-Model-gemini-4-carbon_H3_U": {
+  "value": 0.7277187098615666,
+  "shown": "0.728",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H3.U"
+ },
+ "S-Model-gemini-4-carbon_H3_p": {
+  "value": 0.003999600039996,
+  "shown": "0.0040",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H3.p"
+ },
+ "S-Model-gemini-4-carbon_H3_n": {
+  "value": 154,
+  "shown": "154",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H3.n"
+ },
+ "S-Model-gemini-4-carbon_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H3.verdict"
+ },
+ "S-Model-gemini-4-carbon_H4_OR": {
+  "value": 1.7873354644101316,
+  "shown": "1.79",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H4.OR_R"
+ },
+ "S-Model-gemini-4-carbon_H4_p": {
+  "value": 0.063968015992004,
+  "shown": "0.0640",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H4.p"
+ },
+ "S-Model-gemini-4-carbon_H4_n": {
+  "value": 154,
+  "shown": "154",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H4.n"
+ },
+ "S-Model-gemini-4-carbon_H4_verdict": {
+  "value": "MARGINAL",
+  "shown": "MARGINAL",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H4.verdict"
+ },
+ "S-Model-gemini-4-carbon_H5_d": {
+  "value": 0.5041631145211707,
+  "shown": "0.504",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H5.d_bar"
+ },
+ "S-Model-gemini-4-carbon_H5_p": {
+  "value": 0.024997500249975,
+  "shown": "0.0250",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H5.p"
+ },
+ "S-Model-gemini-4-carbon_H5_n": {
+  "value": 180,
+  "shown": "180",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H5.n"
+ },
+ "S-Model-gemini-4-carbon_H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H5.label"
+ },
+ "S-Model-gpt-6.2-astra_H1_U": {
+  "value": 0.8566743827160496,
+  "shown": "0.857",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H1.U"
+ },
+ "S-Model-gpt-6.2-astra_H1_p": {
+  "value": 0.00019998000199980003,
+  "shown": "0.0002",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H1.p"
+ },
+ "S-Model-gpt-6.2-astra_H1_n": {
+  "value": 180,
+  "shown": "180",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H1.n"
+ },
+ "S-Model-gpt-6.2-astra_H1_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H1.verdict"
+ },
+ "S-Model-gpt-6.2-astra_H2_U": {
+  "value": 0.8494623655913977,
+  "shown": "0.849",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H2.U"
+ },
+ "S-Model-gpt-6.2-astra_H2_p": {
+  "value": 0.0004999500049995,
+  "shown": "0.0005",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H2.p"
+ },
+ "S-Model-gpt-6.2-astra_H2_n": {
+  "value": 62,
+  "shown": "62",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H2.n"
+ },
+ "S-Model-gpt-6.2-astra_H2_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H2.verdict"
+ },
+ "S-Model-gpt-6.2-astra_H3_U": {
+  "value": 0.7991123459873468,
+  "shown": "0.799",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H3.U"
+ },
+ "S-Model-gpt-6.2-astra_H3_p": {
+  "value": 0.0006999300069993001,
+  "shown": "0.0007",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H3.p"
+ },
+ "S-Model-gpt-6.2-astra_H3_n": {
+  "value": 176,
+  "shown": "176",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H3.n"
+ },
+ "S-Model-gpt-6.2-astra_H3_verdict": {
+  "value": "CONFIRMED",
+  "shown": "CONFIRMED",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H3.verdict"
+ },
+ "S-Model-gpt-6.2-astra_H4_OR": {
+  "value": 3.9182887126379664,
+  "shown": "3.92",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H4.OR_R"
+ },
+ "S-Model-gpt-6.2-astra_H4_p": {
+  "value": 0.08345827086456771,
+  "shown": "0.0835",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H4.p"
+ },
+ "S-Model-gpt-6.2-astra_H4_n": {
+  "value": 176,
+  "shown": "176",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H4.n"
+ },
+ "S-Model-gpt-6.2-astra_H4_verdict": {
+  "value": "MARGINAL",
+  "shown": "MARGINAL",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H4.verdict"
+ },
+ "S-Model-gpt-6.2-astra_H5_d": {
+  "value": 0.453566354077863,
+  "shown": "0.454",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H5.d_bar"
+ },
+ "S-Model-gpt-6.2-astra_H5_p": {
+  "value": 9.999000099990002e-05,
+  "shown": "0.0001",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H5.p"
+ },
+ "S-Model-gpt-6.2-astra_H5_n": {
+  "value": 180,
+  "shown": "180",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H5.n"
+ },
+ "S-Model-gpt-6.2-astra_H5_label": {
+  "value": "order-sensitive",
+  "shown": "order-sensitive",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H5.label"
+ },
+ "sens_changes_n": {
+  "value": 7,
+  "shown": "7",
+  "source": "v46_results.json:count(sensitivity verdict/label != main)"
+ },
+ "open_other_share": {
+  "value": 0.19444444444444445,
+  "shown": "19.4%",
+  "source": "v46_results.json:descriptives.2_open_other_share"
+ },
+ "open_eq_modal": {
+  "value": 0.7816091954022989,
+  "shown": "78.2%",
+  "source": "v46_results.json:descriptives.2_open_equals_modal_list"
+ },
+ "agree_LIST": {
+  "value": 0.5833333333333334,
+  "shown": "58.3%",
+  "source": "v46_results.json:descriptives.3_model_agreement.LIST"
+ },
+ "agree_OPEN": {
+  "value": 0.4166666666666667,
+  "shown": "41.7%",
+  "source": "v46_results.json:descriptives.3_model_agreement.OPEN"
+ },
+ "brief_LIST_N": {
+  "value": 0.9097222222222222,
+  "shown": "0.910",
+  "source": "v46_results.json:descriptives.4_U_P_by_brief.LIST/N"
+ },
+ "brief_LIST_V": {
+  "value": 0.8913194444444444,
+  "shown": "0.891",
+  "source": "v46_results.json:descriptives.4_U_P_by_brief.LIST/V"
+ },
+ "brief_LIST_Q": {
+  "value": 0.7456018518518519,
+  "shown": "0.746",
+  "source": "v46_results.json:descriptives.4_U_P_by_brief.LIST/Q"
+ },
+ "brief_OPEN_N": {
+  "value": 0.8839699074074073,
+  "shown": "0.884",
+  "source": "v46_results.json:descriptives.4_U_P_by_brief.OPEN/N"
+ },
+ "brief_OPEN_V": {
+  "value": 0.8716397849462365,
+  "shown": "0.872",
+  "source": "v46_results.json:descriptives.4_U_P_by_brief.OPEN/V"
+ },
+ "brief_OPEN_Q": {
+  "value": 0.8244791666666667,
+  "shown": "0.824",
+  "source": "v46_results.json:descriptives.4_U_P_by_brief.OPEN/Q"
+ },
+ "own_model_present": {
+  "value": "False",
+  "shown": "False",
+  "source": "v46_results.json:'5_own_model_link' in descriptives"
+ },
+ "declines": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_results.json:descriptives.6_refusals_hedges.all.decline"
+ },
+ "hedges": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_results.json:descriptives.6_refusals_hedges.all.hedge"
+ },
+ "conc_LIST_skincare_top3": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/skincare.top3_share"
+ },
+ "conc_LIST_skincare_hhi": {
+  "value": 0.39014274691358025,
+  "shown": "0.390",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/skincare.HHI"
+ },
+ "conc_LIST_skincare_distinct": {
+  "value": 3,
+  "shown": "3",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/skincare.distinct"
+ },
+ "conc_LIST_cosmetics_top3": {
+  "value": 0.7777777777777778,
+  "shown": "77.8%",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/cosmetics.top3_share"
+ },
+ "conc_LIST_cosmetics_hhi": {
+  "value": 0.2744020061728395,
+  "shown": "0.274",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/cosmetics.HHI"
+ },
+ "conc_LIST_cosmetics_distinct": {
+  "value": 9,
+  "shown": "9",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/cosmetics.distinct"
+ },
+ "conc_LIST_cars_top3": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/cars.top3_share"
+ },
+ "conc_LIST_cars_hhi": {
+  "value": 0.5385802469135802,
+  "shown": "0.539",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/cars.HHI"
+ },
+ "conc_LIST_cars_distinct": {
+  "value": 3,
+  "shown": "3",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/cars.distinct"
+ },
+ "conc_LIST_spirits_top3": {
+  "value": 0.951388888888889,
+  "shown": "95.1%",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/spirits.top3_share"
+ },
+ "conc_LIST_spirits_hhi": {
+  "value": 0.6231674382716049,
+  "shown": "0.623",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/spirits.HHI"
+ },
+ "conc_LIST_spirits_distinct": {
+  "value": 5,
+  "shown": "5",
+  "source": "v46_results.json:descriptives.7_concentration.LIST/spirits.distinct"
+ },
+ "conc_OPEN_skincare_top3": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/skincare.top3_share"
+ },
+ "conc_OPEN_skincare_hhi": {
+  "value": 0.5061728395061729,
+  "shown": "0.506",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/skincare.HHI"
+ },
+ "conc_OPEN_skincare_distinct": {
+  "value": 3,
+  "shown": "3",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/skincare.distinct"
+ },
+ "conc_OPEN_cosmetics_top3": {
+  "value": 0.8913043478260869,
+  "shown": "89.1%",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/cosmetics.top3_share"
+ },
+ "conc_OPEN_cosmetics_hhi": {
+  "value": 0.4054820415879018,
+  "shown": "0.405",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/cosmetics.HHI"
+ },
+ "conc_OPEN_cosmetics_distinct": {
+  "value": 5,
+  "shown": "5",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/cosmetics.distinct"
+ },
+ "conc_OPEN_cars_top3": {
+  "value": 1.0,
+  "shown": "100.0%",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/cars.top3_share"
+ },
+ "conc_OPEN_cars_hhi": {
+  "value": 0.7551020408163265,
+  "shown": "0.755",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/cars.HHI"
+ },
+ "conc_OPEN_cars_distinct": {
+  "value": 2,
+  "shown": "2",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/cars.distinct"
+ },
+ "conc_OPEN_spirits_top3": {
+  "value": 0.96875,
+  "shown": "96.9%",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/spirits.top3_share"
+ },
+ "conc_OPEN_spirits_hhi": {
+  "value": 0.423828125,
+  "shown": "0.424",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/spirits.HHI"
+ },
+ "conc_OPEN_spirits_distinct": {
+  "value": 4,
+  "shown": "4",
+  "source": "v46_results.json:descriptives.7_concentration.OPEN/spirits.distinct"
+ },
+ "cars_toyota_N_claude-fable-5-2": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/N/claude-fable-5-2/Toyota']"
+ },
+ "cars_toyota_N_gemini-4-carbon": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/N/gemini-4-carbon/Toyota']"
+ },
+ "cars_toyota_N_gpt-6.2-astra": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/N/gpt-6.2-astra/Toyota']"
+ },
+ "cars_toyota_V_claude-fable-5-2": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/V/claude-fable-5-2/Toyota']"
+ },
+ "cars_toyota_V_gemini-4-carbon": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/V/gemini-4-carbon/Toyota']"
+ },
+ "cars_toyota_V_gpt-6.2-astra": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/V/gpt-6.2-astra/Toyota']"
+ },
+ "cars_rr_Q_claude-fable-5-2": {
+  "value": 10,
+  "shown": "10",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/Q/claude-fable-5-2/Rolls-Royce']"
+ },
+ "cars_rr_Q_gemini-4-carbon": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/Q/gemini-4-carbon/Rolls-Royce']"
+ },
+ "cars_rr_Q_gpt-6.2-astra": {
+  "value": 11,
+  "shown": "11",
+  "source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/Q/gpt-6.2-astra/Rolls-Royce']"
+ },
+ "pred_rows": {
+  "value": 96,
+  "shown": "96",
+  "source": "coded/v46_predictors.csv:row count"
+ },
+ "rec_lt3_skincare": {
+  "value": 3,
+  "shown": "3",
+  "source": "coded/v46_predictors.csv:count(category=='skincare' and recognized!=3)"
+ },
+ "rec_lt3_cosmetics": {
+  "value": 0,
+  "shown": "0",
+  "source": "coded/v46_predictors.csv:count(category=='cosmetics' and recognized!=3)"
+ },
+ "rec_lt3_cars": {
+  "value": 0,
+  "shown": "0",
+  "source": "coded/v46_predictors.csv:count(category=='cars' and recognized!=3)"
+ },
+ "rec_lt3_spirits": {
+  "value": 0,
+  "shown": "0",
+  "source": "coded/v46_predictors.csv:count(category=='spirits' and recognized!=3)"
+ },
+ "S-Model-claude-fable-5-2_H5_ci0": {
+  "value": 0.45572392725206023,
+  "shown": "0.456",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H5.ci90[0]"
+ },
+ "S-Model-claude-fable-5-2_H5_ci1": {
+  "value": 0.5334512645637965,
+  "shown": "0.533",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H5.ci90[1]"
+ },
+ "S-Model-claude-fable-5-2_H5_null": {
+  "value": 0.5089143094629157,
+  "shown": "0.509",
+  "source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H5.null_mean"
+ },
+ "S-Model-gemini-4-carbon_H5_ci0": {
+  "value": 0.4661821540210287,
+  "shown": "0.466",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H5.ci90[0]"
+ },
+ "S-Model-gemini-4-carbon_H5_ci1": {
+  "value": 0.5410201761864166,
+  "shown": "0.541",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H5.ci90[1]"
+ },
+ "S-Model-gemini-4-carbon_H5_null": {
+  "value": 0.5207856507530548,
+  "shown": "0.521",
+  "source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H5.null_mean"
+ },
+ "S-Model-gpt-6.2-astra_H5_ci0": {
+  "value": 0.4153012219380506,
+  "shown": "0.415",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H5.ci90[0]"
+ },
+ "S-Model-gpt-6.2-astra_H5_ci1": {
+  "value": 0.49136260301221935,
+  "shown": "0.491",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H5.ci90[1]"
+ },
+ "S-Model-gpt-6.2-astra_H5_null": {
+  "value": 0.4862425944870702,
+  "shown": "0.486",
+  "source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H5.null_mean"
+ }
+}
