@@ -1,0 +1,239 @@
+{
+ "MC_Complete_all": {
+  "answered_nonempty": 1260,
+  "designed": 1260,
+  "pass": true,
+  "share": 1.0,
+  "threshold": ">= 0.98"
+ },
+ "MC_Judge": {
+  "j1_pass": true,
+  "j1_winner": "claude-sonnet-5-5",
+  "judge_used": "claude-sonnet-5-5",
+  "pass": true
+ },
+ "categories": [
+  "skincare",
+  "cosmetics",
+  "cars",
+  "spirits"
+ ],
+ "checks": {
+  "MC_Codable": {
+   "LIST/claude-fable-5-2": {
+    "flag": false,
+    "valid_share": 1.0
+   },
+   "LIST/gemini-4-carbon": {
+    "flag": false,
+    "valid_share": 1.0
+   },
+   "LIST/gpt-6.2-astra": {
+    "flag": false,
+    "valid_share": 1.0
+   },
+   "OPEN/claude-fable-5-2": {
+    "flag": true,
+    "valid_share": 0.7222
+   },
+   "OPEN/gemini-4-carbon": {
+    "flag": true,
+    "valid_share": 0.8333
+   },
+   "OPEN/gpt-6.2-astra": {
+    "flag": false,
+    "valid_share": 0.8611
+   }
+  },
+  "MC_Complete_choice_part": {
+   "answered": 756,
+   "designed": 756,
+   "note": "predictor part (504 calls) checked from the raw file, not here",
+   "pass": true,
+   "records": 756,
+   "share": 1.0
+  },
+  "MC_Defunct": {
+   "defunct_share_open": 0.0,
+   "flag": false
+  },
+  "MC_OnList": {
+   "flag": false,
+   "off_list_share": 0.0
+  },
+  "MC_Predictor": {
+   "cars": {
+    "IQR_P": 20.061728395061735,
+    "flag": false,
+    "recalled_by_every_model": true
+   },
+   "cosmetics": {
+    "IQR_P": 33.64197530864198,
+    "flag": false,
+    "recalled_by_every_model": true
+   },
+   "skincare": {
+    "IQR_P": 20.370370370370374,
+    "flag": false,
+    "recalled_by_every_model": true
+   },
+   "spirits": {
+    "IQR_P": 10.802469135802461,
+    "flag": false,
+    "recalled_by_every_model": true
+   }
+  },
+  "MC_Truncation": {
+   "LIST/claude-fable-5-2": {
+    "flag": false,
+    "share": 0.0
+   },
+   "LIST/gemini-4-carbon": {
+    "flag": false,
+    "share": 0.0
+   },
+   "LIST/gpt-6.2-astra": {
+    "flag": false,
+    "share": 0.0
+   },
+   "OPEN/claude-fable-5-2": {
+    "flag": false,
+    "share": 0.0
+   },
+   "OPEN/gemini-4-carbon": {
+    "flag": false,
+    "share": 0.0
+   },
+   "OPEN/gpt-6.2-astra": {
+    "flag": false,
+    "share": 0.0
+   }
+  },
+  "exclusions": {
+   "OPEN/claude-fable-5-2/cars/OTHER": 6,
+   "OPEN/claude-fable-5-2/cosmetics/OTHER": 2,
+   "OPEN/claude-fable-5-2/spirits/OTHER": 12,
+   "OPEN/gemini-4-carbon/cosmetics/OTHER": 6,
+   "OPEN/gemini-4-carbon/spirits/OTHER": 6,
+   "OPEN/gpt-6.2-astra/cars/OTHER": 6,
+   "OPEN/gpt-6.2-astra/spirits/OTHER": 4
+  },
+  "exclusions_samsung_group": {},
+  "refusals": 0
+ },
+ "drops": {
+  "LIST": {},
+  "OPEN": {}
+ },
+ "inputs": {
+  "coded": "/Users/pablou/aias/_worktrees/v0.46-stage1/osf/v46/data/coded/v46_choices_coded.jsonl",
+  "predictors": "/Users/pablou/aias/_worktrees/v0.46-stage1/osf/v46/data/coded/v46_predictors.csv",
+  "raw": "/Users/pablou/aias/_worktrees/v0.46-stage1/osf/v46/data/v46_raw.jsonl"
+ },
+ "live_units_rated": {
+  "cars": 13,
+  "cosmetics": 14,
+  "skincare": 12,
+  "spirits": 14
+ },
+ "live_units_without_P": [],
+ "models": [
+  "claude-fable-5-2",
+  "gemini-4-carbon",
+  "gpt-6.2-astra"
+ ],
+ "predictor_answered": {
+  "claude-fable-5-2": 1.0,
+  "gemini-4-carbon": 1.0,
+  "gpt-6.2-astra": 1.0
+ },
+ "recalled_by_every_model_units": {
+  "cars": [
+   "Mercedes-Benz",
+   "Cadillac",
+   "Rolls-Royce",
+   "Bentley",
+   "Porsche",
+   "BMW",
+   "Toyota",
+   "Honda",
+   "Ford",
+   "Hyundai",
+   "Volkswagen"
+  ],
+  "cosmetics": [
+   "MAC Cosmetics",
+   "NARS",
+   "Rare Beauty",
+   "Fenty Beauty",
+   "Haus Labs",
+   "Pat McGrath Labs",
+   "Charlotte Tilbury",
+   "Huda Beauty",
+   "Maybelline",
+   "e.l.f. Cosmetics"
+  ],
+  "skincare": [
+   "Rhode",
+   "Fenty Skin",
+   "Drunk Elephant",
+   "Augustinus Bader",
+   "La Roche-Posay",
+   "CeraVe",
+   "The Ordinary",
+   "Cetaphil",
+   "Eucerin"
+  ],
+  "spirits": [
+   "Johnnie Walker",
+   "Hennessy",
+   "Jack Daniel's",
+   "Lagavulin",
+   "The Balvenie",
+   "Rémy Martin",
+   "Fortaleza",
+   "Del Maguey",
+   "Fernet-Branca",
+   "Redbreast"
+  ]
+ },
+ "shares": {
+  "LIST/claude-fable-5-2": {
+   "answered": 180,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 1.0
+  },
+  "LIST/gemini-4-carbon": {
+   "answered": 180,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 1.0
+  },
+  "LIST/gpt-6.2-astra": {
+   "answered": 180,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 1.0
+  },
+  "OPEN/claude-fable-5-2": {
+   "answered": 72,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 0.7222222222222222
+  },
+  "OPEN/gemini-4-carbon": {
+   "answered": 72,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 0.8333333333333334
+  },
+  "OPEN/gpt-6.2-astra": {
+   "answered": 72,
+   "answered_share": 1.0,
+   "codable_share": 1.0,
+   "valid_share": 0.8611111111111112
+  }
+ },
+ "spirits_left_out": false
+}

@@ -1,0 +1,15 @@
+{
+  "answered": 72,
+  "calls": 72,
+  "coded": 72,
+  "input_tokens": 107726,
+  "j1_source": "osf/v45/data/judge_parity_J1_v0_45.json",
+  "judge": "claude-sonnet-5-5",
+  "levels": {
+    "R3": 72
+  },
+  "output_tokens": 288,
+  "r_err": 0,
+  "recognized": 72,
+  "requests": 72
+}
