@@ -134,18 +134,25 @@ class TestV114Check(unittest.TestCase):
 
 
 class TestGuards(unittest.TestCase):
-    def test_deviations_entries_not_yet_committed(self):
-        """Today (2026-11-28) the S-Q entries are drafts only: the guard must say so, and the real run must refuse."""
+    def test_deviations_entries_committed(self):
+        """The S-Q Entry 2 files are committed on origin/v1.12 (f4cdca7) and origin/v1.19 (e68bd46): the guard reads
+        those refs, finds the S-Q / U+2019 entry in the added text, and the locked bytes are an unchanged prefix."""
         r = Q.deviations_guard(ROOT)
-        self.assertFalse(r["ok"])
-        for name in ("v1.12", "v1.19"):
+        self.assertTrue(r["ok"], r)
+        for name, ref in (("v1.12", "origin/v1.12"), ("v1.19", "origin/v1.19")):
+            self.assertEqual(r["entries"][name]["ref"], ref, r)
             self.assertTrue(r["entries"][name]["locked_prefix_unchanged"], r)
+            self.assertTrue(r["entries"][name]["s_q_entry_found"], r)
 
-    def test_real_run_refuses_and_writes_nothing(self):
+    def test_real_run_guards_pass_and_write_nothing(self):
+        """With the entries committed the real-run guards get past the DEVIATIONS check. The code checks no OSF
+        receipt for the DEVIATIONS files, so nothing here refuses; the guards only read (git, pins) and must write
+        nothing into the output directory (a temp dir here; no S-Q output is computed)."""
         tmp = Path(tempfile.mkdtemp())
         try:
-            with self.assertRaises(Q.Refused):
-                Q.real_guards(ROOT, tmp)
+            g = Q.real_guards(ROOT, tmp)
+            self.assertTrue(g["deviations"]["ok"], g)
+            self.assertTrue(g["MQ_Lock"]["ok"], g)
             self.assertEqual(list(tmp.iterdir()), [])
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
