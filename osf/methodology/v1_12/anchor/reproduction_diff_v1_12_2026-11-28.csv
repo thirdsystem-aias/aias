@@ -1,0 +1,297 @@
+study,file,leaf_or_cell,published,reproduced,abs_diff,counted_by_step5_as_written,hypothesis,label_published,label_reproduced
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|claude-fable-5-2.beta_distribution.median,-0.47910794266139733,-0.479107942661397,3.3306690738754696e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|claude-fable-5-2.beta_distribution.q1,-0.6933374071672269,-0.693337407167227,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|claude-fable-5-2.beta_distribution.q3,-0.2825598759679675,-0.28255987596796794,4.440892098500626e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|claude-opus-5-5.beta_distribution.q1,-0.5132144280956911,-0.5132144280956907,3.3306690738754696e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|gemini-4-argon.beta_distribution.median,-0.605655737844384,-0.6056557378443834,5.551115123125783e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|gemini-4-argon.beta_distribution.q1,-0.7173526972149322,-0.7173526972149326,3.3306690738754696e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|gemini-4-argon.beta_distribution.q3,-0.37820003270273717,-0.37820003270273744,2.7755575615628914e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|gpt-6-astra.beta_distribution.median,-0.7482861749017088,-0.748286174901709,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.19|gpt-6-astra.beta_distribution.q1,-0.7717051320229539,-0.7717051320229537,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.20|claude-fable-5-2.beta_distribution.q1,-0.8966234906017843,-0.8966234906017845,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.20|claude-opus-5-5.beta_distribution.median,-0.720965807304557,-0.7209658073045571,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.20|gpt-6-astra.beta_distribution.q3,-0.28727404978532156,-0.2872740497853219,3.3306690738754696e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.21|claude-fable-5-2.beta_distribution.q1,-0.6924430565904445,-0.6924430565904446,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.21|claude-fable-5-2.beta_distribution.q3,-0.2626786868106836,-0.2626786868106835,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.21|claude-opus-5-5.beta_distribution.median,-0.46867711056923556,-0.4686771105692354,1.6653345369377348e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.21|claude-opus-5-5.beta_distribution.q1,-0.7405553655579813,-0.7405553655579815,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.21|claude-opus-5-5.beta_distribution.q3,-0.3102706261983805,-0.31027062619838053,5.551115123125783e-17,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|claude-fable-5-2.beta_distribution.median,-0.7310082582187295,-0.7310082582187296,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|claude-fable-5-2.beta_distribution.q3,-0.6381242815639122,-0.6381242815639123,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|claude-opus-5-5.beta_distribution.median,-0.5070101107777465,-0.5070101107777467,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|claude-opus-5-5.beta_distribution.min,-0.9942187726365184,-0.9942187726365166,1.7763568394002505e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|claude-opus-5-5.beta_distribution.q1,-0.8651732951831361,-0.8651732951831363,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|claude-opus-5-5.beta_distribution.q3,-0.3860650324171773,-0.3860650324171772,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|gemini-4-argon.beta_distribution.median,-0.6897826970469949,-0.6897826970469951,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|gemini-4-argon.beta_distribution.min,-0.9312762104547252,-0.9312762104547243,8.881784197001252e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|gemini-4-argon.beta_distribution.q1,-0.8730866687209903,-0.8730866687209904,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|gemini-4-argon.beta_distribution.q3,-0.42650423365261464,-0.42650423365261453,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|gpt-6-astra.beta_distribution.max,-0.41966139622296056,-0.4196613962229604,1.6653345369377348e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|gpt-6-astra.beta_distribution.median,-0.6408046373900758,-0.6408046373900756,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.22|gpt-6-astra.beta_distribution.q3,-0.5287193453239245,-0.5287193453239243,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.23|claude-fable-5-2.beta_distribution.median,-0.49400237166251026,-0.4940023716625105,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.23|claude-fable-5-2.beta_distribution.q3,-0.4008545288084943,-0.4008545288084945,1.6653345369377348e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.23|claude-opus-5-5.beta_distribution.q1,-0.5286858210816671,-0.5286858210816674,3.3306690738754696e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.23|gemini-4-argon.beta_distribution.median,-0.4519485020083007,-0.4519485020083005,2.220446049250313e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_model.v0.23|gemini-4-argon.beta_distribution.q3,-0.29224233891984747,-0.29224233891984736,1.1102230246251565e-16,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|A4.cov_star.median,27.328074704105532,27.328074704105525,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|A4.cov_star.q1,18.41829913030747,18.418299130307474,3.552713678800501e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|A4.cov_star.q3,35.667380577726924,35.66738057772693,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|C3.cov_star.median,28.02653279437866,28.026532794378667,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|C3.cov_star.q1,19.224903486882184,19.224903486882173,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|C3.cov_star.q3,31.48281241032298,31.482812410322968,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|N3.cov_star.median,22.656506323429497,22.656506323429486,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|N3.cov_star.min,11.849509066872072,11.849509066872077,5.329070518200751e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|N3.cov_star.q1,17.31454541269217,17.314545412692176,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.19|N3.cov_star.q3,32.341233355163844,32.34123335516385,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.20|A4.cov_star.median,13.982987993087132,13.982987993087121,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.20|A4.cov_star.min,7.857361781436256,7.857361781436245,1.1546319456101628e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.20|A4.cov_star.q1,10.28016177638469,10.280161776384677,1.2434497875801753e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.20|C3.cov_star.median,16.507898585613482,16.507898585613475,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.20|C3.cov_star.q1,11.421178768441075,11.421178768441083,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.20|C3.cov_star.q3,23.071875880288,23.071875880288008,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.20|N3.cov_star.median,15.204447303265024,15.204447303265011,1.2434497875801753e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.20|N3.cov_star.q1,13.42785147045917,13.427851470459165,5.329070518200751e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.21|A4.cov_star.max,38.72077159263586,38.72077159263587,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.21|A4.cov_star.q1,20.458606380733492,20.458606380733475,1.7763568394002505e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.21|C3.cov_star.median,26.818447948874848,26.818447948874834,1.4210854715202004e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.21|N3.cov_star.max,45.44453090002229,45.4445309000223,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.21|N3.cov_star.min,14.536655149253718,14.536655149253729,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.21|N3.cov_star.q1,21.66994465196015,21.669944651960144,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|A4.cov_star.max,27.92802279712513,27.928022797125134,3.552713678800501e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|A4.cov_star.median,20.234430686203996,20.234430686203993,3.552713678800501e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|A4.cov_star.min,2.7115423322057186,2.7115423322057297,1.1102230246251565e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|A4.cov_star.q1,14.362738779892437,14.362738779892442,5.329070518200751e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|A4.cov_star.q3,24.163507205567004,24.163507205567008,3.552713678800501e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|C3.cov_star.max,32.901173334238344,32.90117333423835,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|C3.cov_star.median,22.296148141266407,22.296148141266404,3.552713678800501e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|C3.cov_star.min,2.082670177649754,2.0826701776497982,4.440892098500626e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|C3.cov_star.q1,17.03321425179769,17.03321425179768,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|C3.cov_star.q3,29.59787638468329,29.597876384683296,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|N3.cov_star.median,18.952069040047398,18.95206904004739,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|N3.cov_star.min,3.519035986882929,3.519035986882918,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.22|N3.cov_star.q1,14.608200565164426,14.60820056516443,5.329070518200751e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.23|A4.cov_star.median,23.426283774974443,23.426283774974447,3.552713678800501e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.23|A4.cov_star.min,16.113431820975027,16.113431820975023,3.552713678800501e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.23|A4.cov_star.q1,18.652819766486367,18.652819766486363,3.552713678800501e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.23|A4.cov_star.q3,28.26030092061086,28.260300920610852,7.105427357601002e-15,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.23|C3.cov_star.median,22.796051740427743,22.796051740427753,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.descriptives.per_category_panel.v0.23|N3.cov_star.q1,18.67440255354303,18.67440255354304,1.0658141036401503e-14,no (<= 1e-12),,,
+v1.12,v112_verdicts.json,.gate_repeated_on.A4.rho_w.H4_Reliability,0.4408224674022066,0.4421053186984185,0.0012828512962119176,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.gate_repeated_on.C3.rho_w.H4_Reliability,0.4543596730245232,0.456092685663165,0.0017330126386418399,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.legs.H4_Reliability.ci95_rho_w[0],0.10629810517038778,0.10908199643493761,0.002783891264549837,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.legs.H4_Reliability.ci95_rho_w[1],0.7475464040963024,0.7513758624858589,0.003829458389556506,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.legs.H4_Reliability.ci95_transformed[0],0.19216900495402126,0.19670681566601655,0.004537810711995299,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.legs.H4_Reliability.ci95_transformed[1],0.8555382590521711,0.8580406733856132,0.0025024143334421156,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.legs.H4_Reliability.p_perm,0.0021997800219978004,0.0024997500249975004,0.0002999700029997,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.legs.H4_Reliability.rho_w,0.47672413793103446,0.4788976797964304,0.0021735418653959226,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.legs.H4_Reliability.transformed,0.6456509048453006,0.6476413971551439,0.0019904923098432725,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.sensitivities.S10_without_Denon.rho_w.H4_Reliability,0.47672413793103446,0.4788976797964304,0.0021735418653959226,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.sensitivities.S5_leave_one_category_out.per_category_left_out.v0.20.rho_w.H4_Reliability,0.47232142857142856,0.4745764600138601,0.0022550314424315543,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.sensitivities.S5_leave_one_category_out.per_category_left_out.v0.21.rho_w.H4_Reliability,0.43734939759036146,0.44043353189196277,0.0030841343016013156,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.sensitivities.S5_leave_one_category_out.per_category_left_out.v0.22.rho_w.H4_Reliability,0.45133587786259544,0.45376569712577514,0.0024298192631797,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.sensitivities.S5_leave_one_category_out.per_category_left_out.v0.23.rho_w.H4_Reliability,0.6680555555555555,0.6712905208427612,0.003234965287205682,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.sensitivities.S5_leave_one_category_out.rho_w_range.H4_Reliability[1],0.6680555555555555,0.6712905208427612,0.003234965287205682,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_verdicts.json,.sensitivities.S9_uncentred_rho_w.rho_w.H4_Reliability,0.5408141210374641,0.5426732049688953,0.0018590839314311935,yes,H4_Reliability,CONFIRMED,CONFIRMED
+v1.12,v112_unit_table.csv,v0.19|Audeze|cov_star,18.148993003105147,18.14899300310516,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audeze|mean_beta,-0.6370201399378971,-0.6370201399378967,3.3306690738754696e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audeze|cov_star_A,24.652043137594283,24.65204313759432,3.552713678800501e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audeze|cov_star_N3,18.148993003105147,18.14899300310516,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audeze|cov_star_C3,16.588314557992952,16.588314557992945,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audeze|cov_star_A4,18.696563707018584,18.696563707018587,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audio-Technica|cov_star,23.98720811024495,23.987208110244936,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audio-Technica|mean_beta,-0.520255837795101,-0.5202558377951013,3.3306690738754696e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audio-Technica|cov_star_mid_S8,3.1394557875996485,3.139455787599643,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audio-Technica|cov_star_N3,23.98720811024495,23.987208110244936,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Audio-Technica|cov_star_A4,27.265141859343828,27.265141859343817,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Dan Clark Audio|cov_star_A,27.368636024591662,27.368636024591652,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Dan Clark Audio|cov_star_A4,29.83303302706382,29.833033027063827,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Denon|mean_beta,-0.8416493747104348,-0.8416493747104347,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Focal|cov_star_A,19.680329593059874,19.68032959305989,1.7763568394002505e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Focal|cov_star_B,7.286064432409689,7.286064432409694,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Grado|cov_star,18.941748498360983,18.941748498360987,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Grado|mean_beta,-0.6211650300327803,-0.6211650300327802,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Grado|cov_star_N3,18.941748498360983,18.941748498360987,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Grado|cov_star_C3,21.34589846351312,21.345898463513137,1.7763568394002505e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Grado|cov_star_A4,20.15959674336297,20.159596743362982,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|HiFiMan|cov_star,31.691596780149787,31.6915967801498,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|HiFiMan|mean_beta,-0.3661680643970042,-0.36616806439700395,2.7755575615628914e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|HiFiMan|cov_star_A,33.59182949952183,33.59182949952181,2.1316282072803006e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|HiFiMan|cov_star_N3,31.691596780149787,31.6915967801498,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|HiFiMan|cov_star_C3,30.087101421455166,30.087101421455177,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|HiFiMan|cov_star_A4,36.370376317558026,36.37037631755804,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Koss|mean_beta,-0.8919207342258328,-0.891920734225833,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Meze|cov_star,13.900855584092902,13.900855584092891,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Meze|mean_beta,-0.721982888318142,-0.7219828883181422,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Meze|cov_star_A,17.867950770889014,17.867950770889024,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Meze|cov_star_N3,13.900855584092902,13.900855584092891,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Meze|cov_star_C3,20.08478539044801,20.084785390447994,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Meze|cov_star_A4,17.583505400174136,17.583505400174133,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Sony|cov_star,22.656506323429497,22.656506323429486,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Sony|mean_beta,-0.54686987353141,-0.5468698735314103,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Sony|cov_star_N3,22.656506323429497,22.656506323429486,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Sony|cov_star_C3,30.847173714181032,30.847173714181018,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Sony|cov_star_A4,27.391007548867236,27.39100754886723,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Stax|cov_star,11.849509066872072,11.849509066872077,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Stax|mean_beta,-0.7630098186625586,-0.7630098186625585,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.19|Stax|cov_star_N3,11.849509066872072,11.849509066872077,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Bioderma|cov_star_A4,7.857361781436256,7.857361781436245,1.1546319456101628e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|CeraVe|cov_star_A,21.85511389304679,21.855113893046802,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|CeraVe|cov_star_C3,10.792384491267077,10.792384491267093,1.5987211554602254e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|CeraVe|cov_star_A4,9.249826638405867,9.249826638405878,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Cetaphil|cov_star_B,34.36834618578344,34.36834618578343,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Eucerin|cov_star,14.225792794376519,14.225792794376508,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Eucerin|mean_beta,-0.7154841441124696,-0.7154841441124699,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Eucerin|cov_star_A,19.90028143564817,19.900281435648164,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Eucerin|cov_star_N3,14.225792794376519,14.225792794376508,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Eucerin|cov_star_C3,15.962970420169626,15.962970420169615,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Eucerin|cov_star_A4,13.264434182604917,13.264434182604907,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Glossier|mean_beta,-0.4649856395540203,-0.4649856395540204,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|La Mer|mean_beta,-0.8307673710826075,-0.8307673710826077,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|La Mer|cov_star_C3,9.461046691532072,9.461046691532065,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|La Mer|cov_star_A4,9.898145700743804,9.898145700743788,1.5987211554602254e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|La Roche-Posay|cov_star_B,6.037675381587326,6.037675381587343,1.687538997430238e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|La Roche-Posay|cov_star_C3,13.30756159996307,13.307561599963053,1.5987211554602254e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|La Roche-Posay|cov_star_A4,10.407500468264985,10.407500468264974,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|Paula's Choice|cov_star_A,35.90402710316139,35.90402710316138,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|SkinCeuticals|cov_star,15.204447303265024,15.204447303265011,1.2434497875801753e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|SkinCeuticals|mean_beta,-0.6959110539346995,-0.6959110539346998,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|SkinCeuticals|cov_star_B,13.578310779966806,13.578310779966813,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|SkinCeuticals|cov_star_N3,15.204447303265024,15.204447303265011,1.2434497875801753e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|SkinCeuticals|cov_star_C3,17.052826751057342,17.05282675105734,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|SkinCeuticals|cov_star_A4,14.701541803569345,14.701541803569334,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|The Ordinary|cov_star_B,23.381637845902926,23.38163784590294,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.20|The Ordinary|cov_star_C3,25.05185452284714,25.05185452284715,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Bobbi Brown|cov_star,19.567235165190453,19.56723516519045,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Bobbi Brown|mean_beta,-0.6086552966961909,-0.608655296696191,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Bobbi Brown|cov_star_A,24.46293204445169,24.462932044451684,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Bobbi Brown|cov_star_B,11.150233258059266,11.150233258059277,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Bobbi Brown|cov_star_N3,19.567235165190453,19.56723516519045,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Bobbi Brown|cov_star_C3,17.81743490569617,17.817434905696167,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Bobbi Brown|cov_star_A4,17.808097325486628,17.80809732548662,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Charlotte Tilbury|cov_star_B,24.93933110630443,24.939331106304426,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Fenty Beauty|mean_beta,-0.2622727362149169,-0.26227273621491687,5.551115123125783e-17,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Fenty Beauty|cov_star_C3,36.076590555618615,36.07659055561862,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Fenty Beauty|cov_star_A4,36.18196297594627,36.18196297594628,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|L'Oréal Paris|cov_star,45.44453090002229,45.4445309000223,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|L'Oréal Paris|mean_beta,-0.0911093819995541,-0.09110938199955398,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|L'Oréal Paris|cov_star_A,38.48707195490887,38.48707195490888,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|L'Oréal Paris|cov_star_N3,45.44453090002229,45.4445309000223,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|L'Oréal Paris|cov_star_A4,38.72077159263586,38.72077159263587,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Laura Mercier|cov_star_B,23.733756829906426,23.733756829906422,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|MAC Cosmetics|cov_star,22.58042576465369,22.5804257646537,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|MAC Cosmetics|mean_beta,-0.5483914847069262,-0.548391484706926,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|MAC Cosmetics|cov_star_N3,22.58042576465369,22.5804257646537,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|MAC Cosmetics|cov_star_C3,24.339962498173605,24.339962498173612,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|MAC Cosmetics|cov_star_A4,24.339962498173605,24.339962498173612,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Maybelline|cov_star_A,29.941757828410374,29.94175782841039,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Maybelline|cov_star_C3,29.286840340436658,29.28684034043667,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Maybelline|cov_star_A4,29.500064691110794,29.500064691110804,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NARS|cov_star,22.370847814216717,22.370847814216706,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NARS|mean_beta,-0.5525830437156657,-0.5525830437156659,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NARS|cov_star_A,15.147161547673083,15.147161547673077,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NARS|cov_star_B,16.664666973067536,16.664666973067543,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NARS|cov_star_N3,22.370847814216717,22.370847814216706,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NARS|cov_star_C3,18.549263921221026,18.549263921221016,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NARS|cov_star_A4,20.057989450831588,20.05798945083157,1.7763568394002505e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NYX Professional Makeup|cov_star_A,26.899158259496055,26.89915825949603,2.4868995751603507e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|NYX Professional Makeup|cov_star_B,26.767026875652633,26.76702687565259,4.263256414560601e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Pat McGrath Labs|cov_star,19.086492267059313,19.086492267059302,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Pat McGrath Labs|mean_beta,-0.6182701546588137,-0.618270154658814,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Pat McGrath Labs|cov_star_N3,19.086492267059313,19.086492267059302,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Pat McGrath Labs|cov_star_C3,24.555406308553085,24.555406308553067,1.7763568394002505e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Pat McGrath Labs|cov_star_A4,21.6604571704392,21.66045717043919,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Rare Beauty|cov_star_B,43.8872235863534,43.88722358635341,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Rare Beauty|cov_star_C3,26.818447948874848,26.818447948874834,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|Rare Beauty|cov_star_A4,28.46771196215897,28.467711962158965,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|e.l.f. Cosmetics|cov_star,14.536655149253718,14.536655149253729,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|e.l.f. Cosmetics|mean_beta,-0.7092668970149256,-0.7092668970149254,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|e.l.f. Cosmetics|cov_star_A,7.652409303982733,7.652409303982743,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.21|e.l.f. Cosmetics|cov_star_N3,14.536655149253718,14.536655149253729,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|BMW|cov_star,22.923669309398807,22.923669309398804,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|BMW|mean_beta,-0.5415266138120238,-0.5415266138120239,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|BMW|cov_star_B,22.396938842305293,22.396938842305286,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|BMW|cov_star_N3,22.923669309398807,22.923669309398804,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|BMW|cov_star_A4,20.234430686203996,20.234430686203993,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Chevrolet|cov_star,25.69228358422032,25.692283584220334,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Chevrolet|mean_beta,-0.4861543283155935,-0.4861543283155934,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Chevrolet|cov_star_B,24.32571611203807,24.325716112038066,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Chevrolet|cov_star_N3,25.69228358422032,25.692283584220334,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Chevrolet|cov_star_C3,29.15228677720487,29.152286777204882,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Ford|cov_star,20.69975481137234,20.699754811372333,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Ford|mean_beta,-0.5860049037725532,-0.5860049037725533,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Ford|cov_star_N3,20.69975481137234,20.699754811372333,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Ford|cov_star_C3,22.24325636504134,22.243256365041336,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Ford|cov_star_A4,21.68718972380742,21.687189723807414,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Honda|cov_star,12.085025909653279,12.085025909653286,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Honda|mean_beta,-0.7582994818069344,-0.7582994818069343,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Honda|cov_star_B,20.96766378358137,20.967663783581347,2.1316282072803006e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Honda|cov_star_mid_S8,2.000123807672166,2.0001238076721606,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Honda|cov_star_N3,12.085025909653279,12.085025909653286,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Honda|cov_star_C3,10.948100138215032,10.948100138215011,2.1316282072803006e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Honda|cov_star_A4,9.360614802629701,9.360614802629685,1.5987211554602254e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Hyundai|cov_star,15.44925878366814,15.449258783668146,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Hyundai|mean_beta,-0.6910148243266372,-0.6910148243266371,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Hyundai|cov_star_A,50.166845777925154,50.16684577792514,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Hyundai|cov_star_N3,15.44925878366814,15.449258783668146,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Hyundai|cov_star_A4,24.163507205567004,24.163507205567008,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Mercedes-Benz|cov_star,17.204383268722452,17.204383268722445,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Mercedes-Benz|mean_beta,-0.655912334625551,-0.6559123346255511,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Mercedes-Benz|cov_star_N3,17.204383268722452,17.204383268722445,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Mercedes-Benz|cov_star_C3,19.06158562299191,19.061585622991906,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Mercedes-Benz|cov_star_A4,19.09754617084476,19.097546170844755,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Porsche|mean_beta,-0.8108121806395029,-0.8108121806395031,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Porsche|cov_star_B,11.644201079663702,11.644201079663691,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Rivian|mean_beta,-0.747492969311379,-0.7474929693113792,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Tesla|cov_star_A,16.431819853596057,16.431819853596053,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Tesla|cov_star_A4,14.362738779892437,14.362738779892442,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Toyota|cov_star,3.519035986882929,3.519035986882918,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Toyota|mean_beta,-0.9296192802623414,-0.9296192802623416,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Toyota|cov_star_B,18.366828195382716,18.366828195382706,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Toyota|cov_star_N3,3.519035986882929,3.519035986882918,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Toyota|cov_star_C3,2.082670177649754,2.0826701776497982,4.440892098500626e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Toyota|cov_star_A4,2.7115423322057186,2.7115423322057297,1.1102230246251565e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Volkswagen|mean_beta,-0.4598977146042707,-0.45989771460427065,5.551115123125783e-17,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Volkswagen|cov_star_A,34.30290318513817,34.30290318513818,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Volkswagen|cov_star_C3,32.901173334238344,32.90117333423835,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.22|Volkswagen|cov_star_A4,27.92802279712513,27.928022797125134,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S01|mean_beta,-0.4519485020083007,-0.4519485020083005,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S02|cov_star,21.93203779396013,21.93203779396014,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S02|mean_beta,-0.5613592441207974,-0.5613592441207972,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S02|cov_star_N3,21.93203779396013,21.93203779396014,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S02|cov_star_C3,22.796051740427743,22.796051740427753,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S02|cov_star_A4,23.349741620782943,23.34974162078295,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S05|cov_star_B,32.462078986057065,32.46207898605706,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S09|cov_star,21.60117795652322,21.601177956523227,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S09|mean_beta,-0.5679764408695356,-0.5679764408695355,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S09|cov_star_N3,21.60117795652322,21.601177956523227,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S10|cov_star_C3,31.49342574001143,31.49342574001142,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S10|cov_star_A4,24.805270076390233,24.80527007639023,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S11|cov_star_A4,29.055733349899633,29.055733349899626,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S12|cov_star,15.953450037375294,15.953450037375266,2.842170943040401e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S12|mean_beta,-0.6809309992524941,-0.6809309992524947,5.551115123125783e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S12|cov_star_B,8.892409552919617,8.892409552919611,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S12|cov_star_N3,15.953450037375294,15.953450037375266,2.842170943040401e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S12|cov_star_C3,20.100586465411514,20.100586465411507,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S12|cov_star_A4,18.228182921927804,18.228182921927775,2.842170943040401e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S13|cov_star_A,17.02352200111846,17.023522001118458,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S13|cov_star_B,19.67292487084365,19.672924870843673,2.1316282072803006e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S13|cov_star_A4,25.87400363274454,25.874003632744536,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S14|cov_star_B,25.758737015522026,25.758737015522016,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S15|cov_star,16.470931206726654,16.470931206726647,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S15|mean_beta,-0.670581375865467,-0.6705813758654671,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S15|cov_star_N3,16.470931206726654,16.470931206726647,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S15|cov_star_A4,16.113431820975027,16.113431820975023,3.552713678800501e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S16|mean_beta,-0.5342036742197929,-0.534203674219793,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S16|cov_star_A,17.995179208465917,17.99517920846591,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S16|cov_star_A4,29.929590952765096,29.929590952765082,1.4210854715202004e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S17|cov_star,18.67440255354303,18.67440255354304,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S17|mean_beta,-0.6265119489291394,-0.6265119489291392,2.220446049250313e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S17|cov_star_A,7.286673140986322,7.286673140986327,5.329070518200751e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S17|cov_star_N3,18.67440255354303,18.67440255354304,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S17|cov_star_A4,17.16738805569058,17.16738805569059,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S19|cov_star_A4,18.503433314707724,18.503433314707717,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S20|cov_star_B,42.87560336258201,42.875603362582005,7.105427357601002e-15,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S22|cov_star,27.671636625810937,27.671636625810926,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S22|mean_beta,-0.44656726748378134,-0.44656726748378145,1.1102230246251565e-16,yes,,n/a (unit table),n/a (unit table)
+v1.12,v112_unit_table.csv,v0.23|S22|cov_star_N3,27.671636625810937,27.671636625810926,1.0658141036401503e-14,yes,,n/a (unit table),n/a (unit table)
