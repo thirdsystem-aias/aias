@@ -1,0 +1,291 @@
+{
+ "D1_own_model_link": {
+  "U_own_pi": {
+   "claude-fable-5-2/LIST": 0.8505401234567902,
+   "claude-fable-5-2/OPEN": 0.8357371794871796,
+   "gemini-4-carbon/LIST": 0.8244212962962962,
+   "gemini-4-carbon/OPEN": 0.8722222222222221,
+   "gpt-6.2-astra/LIST": 0.8849922839506174,
+   "gpt-6.2-astra/OPEN": 0.8696236559139785
+  },
+  "U_panel_P_same_choices": {
+   "claude-fable-5-2/LIST": 0.8834876543209877,
+   "claude-fable-5-2/OPEN": 0.8629807692307687,
+   "gemini-4-carbon/LIST": 0.8064814814814812,
+   "gemini-4-carbon/OPEN": 0.8854166666666663,
+   "gpt-6.2-astra/LIST": 0.8566743827160496,
+   "gpt-6.2-astra/OPEN": 0.8494623655913977
+  }
+ },
+ "D2_H4_OR_R": {
+  "OR": 2.1738944372476117,
+  "OR_ci90": [
+   1.9453086526256547,
+   2.4501179907455235
+  ],
+  "coef": 0.7765202305962705,
+  "coef_ci90": [
+   0.6654206547764029,
+   0.8961361828849734
+  ],
+  "converged": true,
+  "draws": 10000,
+  "draws_not_converged": 0,
+  "draws_not_finite": 0,
+  "n": 510,
+  "strata": 12
+ },
+ "D3_SPosb_OR_P": {
+  "OR": 6.666715981315766,
+  "OR_ci90": [
+   5.878754269436632,
+   7.678689049587893
+  ],
+  "coef": 1.8971273820558872,
+  "coef_ci90": [
+   1.771344880525912,
+   2.0384488359210033
+  ],
+  "converged": true,
+  "draws": 10000,
+  "draws_not_converged": 0,
+  "draws_not_finite": 0,
+  "n": 540,
+  "strata": 12
+ },
+ "D4_D5_H5_position": {
+  "PR1": 1.0133333333333334,
+  "PR1_ci90": [
+   0.6755555555555556,
+   1.3511111111111112
+  ],
+  "mean_L": 22.8,
+  "n": 540,
+  "share_pos1": 0.044444444444444446,
+  "share_pos1_ci90": [
+   0.02962962962962963,
+   0.05925925925925926
+  ],
+  "tercile_ci90": {
+   "first": [
+    0.35185185185185186,
+    0.4185185185185185
+   ],
+   "last": [
+    0.2962962962962963,
+    0.3611111111111111
+   ],
+   "middle": [
+    0.25555555555555554,
+    0.31851851851851853
+   ]
+  },
+  "tercile_shares": {
+   "first": 0.3851851851851852,
+   "last": 0.3277777777777778,
+   "middle": 0.28703703703703703
+  }
+ },
+ "E1_stability_t4_vs_v46": {
+  "full_panels_context": {
+   "P": {
+    "cars": {
+     "rho": 0.9720254225616475,
+     "units": 18
+    },
+    "cosmetics": {
+     "rho": 0.9597878921785241,
+     "units": 24
+    },
+    "skincare": {
+     "rho": 0.9518188632804155,
+     "units": 24
+    },
+    "spirits": {
+     "rho": 0.9024301018866838,
+     "units": 24
+    }
+   },
+   "R_star": {
+    "cars": {
+     "rho": 0.807471264367816,
+     "units": 13
+    },
+    "cosmetics": {
+     "rho": 0.7909121181996251,
+     "units": 13
+    },
+    "skincare": {
+     "rho": 0.7924141424070011,
+     "units": 12
+    },
+    "spirits": {
+     "rho": 0.8723107973619737,
+     "units": 13
+    }
+   }
+  },
+  "models_in_both_panels": [
+   "claude-fable-5-2"
+  ],
+  "same_model": {
+   "claude-fable-5-2": {
+    "P": {
+     "cars": {
+      "rho": 0.9838204592901878,
+      "units": 18
+     },
+     "cosmetics": {
+      "rho": 0.9534714227390846,
+      "units": 24
+     },
+     "skincare": {
+      "rho": 0.9597482841854328,
+      "units": 24
+     },
+     "spirits": {
+      "rho": 0.9450576408133192,
+      "units": 24
+     }
+    },
+    "R_star": {
+     "cars": {
+      "rho": 0.8147291392236797,
+      "units": 11
+     },
+     "cosmetics": {
+      "rho": 0.46897904961054176,
+      "units": 6
+     },
+     "skincare": {
+      "rho": 1.0,
+      "units": 7
+     },
+     "spirits": {
+      "rho": 0.6748593260129511,
+      "units": 8
+     }
+    }
+   }
+  }
+ },
+ "E2_U_P_with_t4_P": {
+  "LIST_as_H1": {
+   "U": 0.8221450617283925,
+   "ci90": [
+    0.8119206532921812,
+    0.8321244855967079
+   ],
+   "n": 540,
+   "p": 0.00019998000199980003
+  },
+  "OPEN_as_H2": {
+   "U": 0.8444683908045991,
+   "ci90": [
+    0.829382183908046,
+    0.858117816091954
+   ],
+   "n": 174,
+   "p": 0.00039996000399960006
+  },
+  "live_units_without_t4_P": [],
+  "re_measured_P_for_comparison": {
+   "H1_U": 0.8488811728395081,
+   "H2_U": 0.8659003831417614
+  }
+ },
+ "categories": [
+  "skincare",
+  "cosmetics",
+  "cars",
+  "spirits"
+ ],
+ "draws": 10000,
+ "inputs_sha256": {
+  "osf/v46/data/coded/v46_choices_coded.jsonl": "b8b2ec43525239fd067d565a39ba59353da874f6b2c4dc6d85d959e239b500d7",
+  "osf/v46/data/coded/v46_predictors.csv": "d395831897b8b677d2f6eabbd12983d634c2135fe2cb7aad9d08b09f0e2dfdc3",
+  "osf/v46/data/v46_raw.jsonl": "89aecde2b5babde0e593b6068bd8b59a0ab09b98b6218af904ecacacec726ecf",
+  "osf/v46/data/v46_results.json": "2ca4d9af5920046f5061bfb1dcc52b8b9f2340cc90bcbd9ac383e2508f3cb9e9"
+ },
+ "models": [
+  "claude-fable-5-2",
+  "gemini-4-carbon",
+  "gpt-6.2-astra"
+ ],
+ "n_list_valid": 540,
+ "n_open_valid": 174,
+ "predictors_recomputed_vs_table": {
+  "equal": true,
+  "examples": [],
+  "mismatches": 0,
+  "rows": 96
+ },
+ "rank_check_recall": {
+  "cars": {
+   "recognition_distinct_values": 1,
+   "rho_P_LISTchoices": 0.5691398906404814,
+   "rho_P_pi": 1.0,
+   "rho_pi_LISTchoices": 0.5691398906404814,
+   "rho_recognition_LISTchoices": null,
+   "same_order_P_pi": true,
+   "units": 18
+  },
+  "cosmetics": {
+   "recognition_distinct_values": 1,
+   "rho_P_LISTchoices": 0.32690225202661694,
+   "rho_P_pi": 1.0,
+   "rho_pi_LISTchoices": 0.32690225202661694,
+   "rho_recognition_LISTchoices": null,
+   "same_order_P_pi": true,
+   "units": 24
+  },
+  "skincare": {
+   "recognition_distinct_values": 3,
+   "rho_P_LISTchoices": 0.568804076725803,
+   "rho_P_pi": 0.8766938563634533,
+   "rho_pi_LISTchoices": 0.5690610471824292,
+   "rho_recognition_LISTchoices": 0.14219884582405207,
+   "same_order_P_pi": false,
+   "units": 24
+  },
+  "spirits": {
+   "recognition_distinct_values": 1,
+   "rho_P_LISTchoices": 0.2711108834552907,
+   "rho_P_pi": 1.0,
+   "rho_pi_LISTchoices": 0.2711108834552907,
+   "rho_recognition_LISTchoices": null,
+   "same_order_P_pi": true,
+   "units": 24
+  }
+ },
+ "script": "osf/v46/scripts/descriptives_exploratory_v0_46_entry10.py",
+ "seed_bootstrap": 460005,
+ "status": "POST-SCORING, DEVIATIONS Entry 10, descriptive/exploratory, not part of the locked confirmatory analysis, no model calls",
+ "t4_inputs": {
+  "G1_v46_subset": {
+   "mismatches": 0,
+   "passes": true,
+   "units_compared": 79,
+   "with_P": 79
+  },
+  "panel": [
+   "claude-fable-5-2",
+   "gpt-6-astra",
+   "gemini-4-argon"
+  ],
+  "read_from_git": [
+   "3129674:osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json",
+   "v0.42-scoring-locked:osf/v42/data/coded/v19_phase_a.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v19_phase_b.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v20_phase_a.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v20_phase_b.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v21_phase_a.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v21_phase_b.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v22_phase_a.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v22_phase_b.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v23_phase_a.csv",
+   "v0.42-scoring-locked:osf/v42/data/coded/v23_phase_b.csv",
+   "v0.42-scoring-locked:osf/v42/data/t4_raw.jsonl"
+  ]
+ }
+}

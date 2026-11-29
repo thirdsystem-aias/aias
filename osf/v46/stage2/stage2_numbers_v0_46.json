@@ -1549,6 +1549,476 @@
   "shown": "7",
   "source": "v46_results.json:count(sensitivity verdict/label != main)"
  },
+ "h4_marg_model": {
+  "value": 3,
+  "shown": "3",
+  "source": "v46_results.json:count(sensitivities.S-Model-*.H4.verdict=='MARGINAL')"
+ },
+ "h4_marg_loco": {
+  "value": 3,
+  "shown": "3",
+  "source": "v46_results.json:count(sensitivities.S-LOCO-*.H4.verdict=='MARGINAL')"
+ },
+ "h4_or_min_sens": {
+  "value": 1.6843264686524164,
+  "shown": "1.68",
+  "source": "v46_results.json:min(sensitivities.*.H4.OR_R)"
+ },
+ "e10_sha": {
+  "value": "04f600e021a83ddca229bfa8cf23c4b710bcc207a3e37e876f9130e8ea608afc",
+  "shown": "04f600e021a83ddca229bfa8cf23c4b710bcc207a3e37e876f9130e8ea608afc",
+  "source": "sha256(osf/v46/data/v46_entry10_outputs.json)"
+ },
+ "e10_script_sha": {
+  "value": "071a1a719f9657ea4710b238c891ac5bbb4e880c77e1fada57682726df25f94c",
+  "shown": "071a1a719f9657ea4710b238c891ac5bbb4e880c77e1fada57682726df25f94c",
+  "source": "sha256(osf/v46/scripts/descriptives_exploratory_v0_46_entry10.py)"
+ },
+ "e10_draws": {
+  "value": 10000,
+  "shown": "10,000",
+  "source": "v46_entry10_outputs.json:draws"
+ },
+ "own_claude-fable-5-2_LIST": {
+  "value": 0.8505401234567902,
+  "shown": "0.851",
+  "source": "v46_entry10_outputs.json:D1_own_model_link.U_own_pi['claude-fable-5-2/LIST']"
+ },
+ "own_claude-fable-5-2_OPEN": {
+  "value": 0.8357371794871796,
+  "shown": "0.836",
+  "source": "v46_entry10_outputs.json:D1_own_model_link.U_own_pi['claude-fable-5-2/OPEN']"
+ },
+ "own_gemini-4-carbon_LIST": {
+  "value": 0.8244212962962962,
+  "shown": "0.824",
+  "source": "v46_entry10_outputs.json:D1_own_model_link.U_own_pi['gemini-4-carbon/LIST']"
+ },
+ "own_gemini-4-carbon_OPEN": {
+  "value": 0.8722222222222221,
+  "shown": "0.872",
+  "source": "v46_entry10_outputs.json:D1_own_model_link.U_own_pi['gemini-4-carbon/OPEN']"
+ },
+ "own_gpt-6.2-astra_LIST": {
+  "value": 0.8849922839506174,
+  "shown": "0.885",
+  "source": "v46_entry10_outputs.json:D1_own_model_link.U_own_pi['gpt-6.2-astra/LIST']"
+ },
+ "own_gpt-6.2-astra_OPEN": {
+  "value": 0.8696236559139785,
+  "shown": "0.870",
+  "source": "v46_entry10_outputs.json:D1_own_model_link.U_own_pi['gpt-6.2-astra/OPEN']"
+ },
+ "H4_ci_lo": {
+  "value": 1.9453086526256547,
+  "shown": "1.95",
+  "source": "v46_entry10_outputs.json:D2_H4_OR_R.OR_ci90[0]"
+ },
+ "H4_ci_hi": {
+  "value": 2.4501179907455235,
+  "shown": "2.45",
+  "source": "v46_entry10_outputs.json:D2_H4_OR_R.OR_ci90[1]"
+ },
+ "H4_ci_nonconv": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_entry10_outputs.json:D2_H4_OR_R.draws_not_converged+draws_not_finite"
+ },
+ "SPosb_ci_lo": {
+  "value": 5.878754269436632,
+  "shown": "5.88",
+  "source": "v46_entry10_outputs.json:D3_SPosb_OR_P.OR_ci90[0]"
+ },
+ "SPosb_ci_hi": {
+  "value": 7.678689049587893,
+  "shown": "7.68",
+  "source": "v46_entry10_outputs.json:D3_SPosb_OR_P.OR_ci90[1]"
+ },
+ "SPosb_ci_nonconv": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_entry10_outputs.json:D3_SPosb_OR_P.draws_not_converged+draws_not_finite"
+ },
+ "H5_PR1_lo": {
+  "value": 0.6755555555555556,
+  "shown": "0.68",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.PR1_ci90[0]"
+ },
+ "H5_PR1_hi": {
+  "value": 1.3511111111111112,
+  "shown": "1.35",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.PR1_ci90[1]"
+ },
+ "H5_meanL": {
+  "value": 22.8,
+  "shown": "22.8",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.mean_L"
+ },
+ "H5_t_first_lo": {
+  "value": 0.35185185185185186,
+  "shown": "35.2%",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.tercile_ci90.first[0]"
+ },
+ "H5_t_first_hi": {
+  "value": 0.4185185185185185,
+  "shown": "41.9%",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.tercile_ci90.first[1]"
+ },
+ "H5_t_middle_lo": {
+  "value": 0.25555555555555554,
+  "shown": "25.6%",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.tercile_ci90.middle[0]"
+ },
+ "H5_t_middle_hi": {
+  "value": 0.31851851851851853,
+  "shown": "31.9%",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.tercile_ci90.middle[1]"
+ },
+ "H5_t_last_lo": {
+  "value": 0.2962962962962963,
+  "shown": "29.6%",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.tercile_ci90.last[0]"
+ },
+ "H5_t_last_hi": {
+  "value": 0.3611111111111111,
+  "shown": "36.1%",
+  "source": "v46_entry10_outputs.json:D4_D5_H5_position.tercile_ci90.last[1]"
+ },
+ "e1_P_skincare": {
+  "value": 0.9597482841854328,
+  "shown": "0.96",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.P.skincare.rho"
+ },
+ "e1_Pn_skincare": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.P.skincare.units"
+ },
+ "e1c_P_skincare": {
+  "value": 0.9518188632804155,
+  "shown": "0.95",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.P.skincare.rho"
+ },
+ "e1c_Pn_skincare": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.P.skincare.units"
+ },
+ "e1_R_skincare": {
+  "value": 1.0,
+  "shown": "1.00",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.R_star.skincare.rho"
+ },
+ "e1_Rn_skincare": {
+  "value": 7,
+  "shown": "7",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.R_star.skincare.units"
+ },
+ "e1c_R_skincare": {
+  "value": 0.7924141424070011,
+  "shown": "0.79",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.R_star.skincare.rho"
+ },
+ "e1c_Rn_skincare": {
+  "value": 12,
+  "shown": "12",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.R_star.skincare.units"
+ },
+ "e1_P_cosmetics": {
+  "value": 0.9534714227390846,
+  "shown": "0.95",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.P.cosmetics.rho"
+ },
+ "e1_Pn_cosmetics": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.P.cosmetics.units"
+ },
+ "e1c_P_cosmetics": {
+  "value": 0.9597878921785241,
+  "shown": "0.96",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.P.cosmetics.rho"
+ },
+ "e1c_Pn_cosmetics": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.P.cosmetics.units"
+ },
+ "e1_R_cosmetics": {
+  "value": 0.46897904961054176,
+  "shown": "0.47",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.R_star.cosmetics.rho"
+ },
+ "e1_Rn_cosmetics": {
+  "value": 6,
+  "shown": "6",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.R_star.cosmetics.units"
+ },
+ "e1c_R_cosmetics": {
+  "value": 0.7909121181996251,
+  "shown": "0.79",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.R_star.cosmetics.rho"
+ },
+ "e1c_Rn_cosmetics": {
+  "value": 13,
+  "shown": "13",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.R_star.cosmetics.units"
+ },
+ "e1_P_cars": {
+  "value": 0.9838204592901878,
+  "shown": "0.98",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.P.cars.rho"
+ },
+ "e1_Pn_cars": {
+  "value": 18,
+  "shown": "18",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.P.cars.units"
+ },
+ "e1c_P_cars": {
+  "value": 0.9720254225616475,
+  "shown": "0.97",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.P.cars.rho"
+ },
+ "e1c_Pn_cars": {
+  "value": 18,
+  "shown": "18",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.P.cars.units"
+ },
+ "e1_R_cars": {
+  "value": 0.8147291392236797,
+  "shown": "0.81",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.R_star.cars.rho"
+ },
+ "e1_Rn_cars": {
+  "value": 11,
+  "shown": "11",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.R_star.cars.units"
+ },
+ "e1c_R_cars": {
+  "value": 0.807471264367816,
+  "shown": "0.81",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.R_star.cars.rho"
+ },
+ "e1c_Rn_cars": {
+  "value": 13,
+  "shown": "13",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.R_star.cars.units"
+ },
+ "e1_P_spirits": {
+  "value": 0.9450576408133192,
+  "shown": "0.95",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.P.spirits.rho"
+ },
+ "e1_Pn_spirits": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.P.spirits.units"
+ },
+ "e1c_P_spirits": {
+  "value": 0.9024301018866838,
+  "shown": "0.90",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.P.spirits.rho"
+ },
+ "e1c_Pn_spirits": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.P.spirits.units"
+ },
+ "e1_R_spirits": {
+  "value": 0.6748593260129511,
+  "shown": "0.67",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.R_star.spirits.rho"
+ },
+ "e1_Rn_spirits": {
+  "value": 8,
+  "shown": "8",
+  "source": "v46_entry10_outputs.json:E1.same_model.claude-fable-5-2.R_star.spirits.units"
+ },
+ "e1c_R_spirits": {
+  "value": 0.8723107973619737,
+  "shown": "0.87",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.R_star.spirits.rho"
+ },
+ "e1c_Rn_spirits": {
+  "value": 13,
+  "shown": "13",
+  "source": "v46_entry10_outputs.json:E1.full_panels_context.R_star.spirits.units"
+ },
+ "e2_missing": {
+  "value": 0,
+  "shown": "0",
+  "source": "v46_entry10_outputs.json:len(E2.live_units_without_t4_P)"
+ },
+ "e2_H1_U": {
+  "value": 0.8221450617283925,
+  "shown": "0.822",
+  "source": "v46_entry10_outputs.json:E2.LIST_as_H1.U"
+ },
+ "e2_H1_lo": {
+  "value": 0.8119206532921812,
+  "shown": "0.812",
+  "source": "v46_entry10_outputs.json:E2.LIST_as_H1.ci90[0]"
+ },
+ "e2_H1_hi": {
+  "value": 0.8321244855967079,
+  "shown": "0.832",
+  "source": "v46_entry10_outputs.json:E2.LIST_as_H1.ci90[1]"
+ },
+ "e2_H1_p": {
+  "value": 0.00019998000199980003,
+  "shown": "0.0002",
+  "source": "v46_entry10_outputs.json:E2.LIST_as_H1.p"
+ },
+ "e2_H1_n": {
+  "value": 540,
+  "shown": "540",
+  "source": "v46_entry10_outputs.json:E2.LIST_as_H1.n"
+ },
+ "e2_H1_loss": {
+  "value": 0.026736111111115624,
+  "shown": "0.027",
+  "source": "v46_results.json:tests.H1.U - v46_entry10_outputs.json:E2.LIST_as_H1.U"
+ },
+ "e2_H2_U": {
+  "value": 0.8444683908045991,
+  "shown": "0.844",
+  "source": "v46_entry10_outputs.json:E2.OPEN_as_H2.U"
+ },
+ "e2_H2_lo": {
+  "value": 0.829382183908046,
+  "shown": "0.829",
+  "source": "v46_entry10_outputs.json:E2.OPEN_as_H2.ci90[0]"
+ },
+ "e2_H2_hi": {
+  "value": 0.858117816091954,
+  "shown": "0.858",
+  "source": "v46_entry10_outputs.json:E2.OPEN_as_H2.ci90[1]"
+ },
+ "e2_H2_p": {
+  "value": 0.00039996000399960006,
+  "shown": "0.0004",
+  "source": "v46_entry10_outputs.json:E2.OPEN_as_H2.p"
+ },
+ "e2_H2_n": {
+  "value": 174,
+  "shown": "174",
+  "source": "v46_entry10_outputs.json:E2.OPEN_as_H2.n"
+ },
+ "e2_H2_loss": {
+  "value": 0.02143199233716231,
+  "shown": "0.021",
+  "source": "v46_results.json:tests.H2.U - v46_entry10_outputs.json:E2.OPEN_as_H2.U"
+ },
+ "rk_units_skincare": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:rank_check_recall.skincare.units"
+ },
+ "rk_Ppi_skincare": {
+  "value": 0.8766938563634533,
+  "shown": "0.877",
+  "source": "v46_entry10_outputs.json:rank_check_recall.skincare.rho_P_pi"
+ },
+ "rk_same_skincare": {
+  "value": "no",
+  "shown": "no",
+  "source": "v46_entry10_outputs.json:rank_check_recall.skincare.same_order_P_pi"
+ },
+ "rk_pich_skincare": {
+  "value": 0.5690610471824292,
+  "shown": "0.57",
+  "source": "v46_entry10_outputs.json:rank_check_recall.skincare.rho_pi_LISTchoices"
+ },
+ "rk_recd_skincare": {
+  "value": 3,
+  "shown": "3",
+  "source": "v46_entry10_outputs.json:rank_check_recall.skincare.recognition_distinct_values"
+ },
+ "rk_units_cosmetics": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cosmetics.units"
+ },
+ "rk_Ppi_cosmetics": {
+  "value": 1.0,
+  "shown": "1.000",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cosmetics.rho_P_pi"
+ },
+ "rk_same_cosmetics": {
+  "value": "yes",
+  "shown": "yes",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cosmetics.same_order_P_pi"
+ },
+ "rk_pich_cosmetics": {
+  "value": 0.32690225202661694,
+  "shown": "0.33",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cosmetics.rho_pi_LISTchoices"
+ },
+ "rk_recd_cosmetics": {
+  "value": 1,
+  "shown": "1",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cosmetics.recognition_distinct_values"
+ },
+ "rk_units_cars": {
+  "value": 18,
+  "shown": "18",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cars.units"
+ },
+ "rk_Ppi_cars": {
+  "value": 1.0,
+  "shown": "1.000",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cars.rho_P_pi"
+ },
+ "rk_same_cars": {
+  "value": "yes",
+  "shown": "yes",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cars.same_order_P_pi"
+ },
+ "rk_pich_cars": {
+  "value": 0.5691398906404814,
+  "shown": "0.57",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cars.rho_pi_LISTchoices"
+ },
+ "rk_recd_cars": {
+  "value": 1,
+  "shown": "1",
+  "source": "v46_entry10_outputs.json:rank_check_recall.cars.recognition_distinct_values"
+ },
+ "rk_units_spirits": {
+  "value": 24,
+  "shown": "24",
+  "source": "v46_entry10_outputs.json:rank_check_recall.spirits.units"
+ },
+ "rk_Ppi_spirits": {
+  "value": 1.0,
+  "shown": "1.000",
+  "source": "v46_entry10_outputs.json:rank_check_recall.spirits.rho_P_pi"
+ },
+ "rk_same_spirits": {
+  "value": "yes",
+  "shown": "yes",
+  "source": "v46_entry10_outputs.json:rank_check_recall.spirits.same_order_P_pi"
+ },
+ "rk_pich_spirits": {
+  "value": 0.2711108834552907,
+  "shown": "0.27",
+  "source": "v46_entry10_outputs.json:rank_check_recall.spirits.rho_pi_LISTchoices"
+ },
+ "rk_recd_spirits": {
+  "value": 1,
+  "shown": "1",
+  "source": "v46_entry10_outputs.json:rank_check_recall.spirits.recognition_distinct_values"
+ },
+ "rk_recch_skincare": {
+  "value": 0.14219884582405207,
+  "shown": "0.14",
+  "source": "v46_entry10_outputs.json:rank_check_recall.skincare.rho_recognition_LISTchoices"
+ },
+ "rk_same_n": {
+  "value": 3,
+  "shown": "3",
+  "source": "v46_entry10_outputs.json:count(rank_check_recall.*.same_order_P_pi)"
+ },
  "open_other_share": {
   "value": 0.19444444444444445,
   "shown": "19.4%",

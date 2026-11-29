@@ -41,8 +41,15 @@ D = ROOT / "osf/v46/data"
 R10 = ROOT / "osf/v46/stage1/stage1_manuscript_r10.md"
 R10_SHA = "7e57cf902f830a624e3947b99dcbc78dc960d3c733e7e2de8e0a8d5f398204ce"
 RES_SHA = "2ca4d9af5920046f5061bfb1dcc52b8b9f2340cc90bcbd9ac383e2508f3cb9e9"
-TEMPLATE = HERE / "stage2_manuscript_template_r0.md"
-OUT = HERE / "stage2_manuscript_DRAFT_r0.md"
+REV = "r1"   # r1 (2026-11-28): Pablo's seven answers of 9:21 pm; r0's template and draft are kept unchanged
+for _a in sys.argv[1:]:
+    if _a.startswith("--rev="):
+        REV = _a.split("=", 1)[1]
+TEMPLATE = HERE / f"stage2_manuscript_template_{REV}.md"
+OUT = HERE / f"stage2_manuscript_DRAFT_{REV}.md"
+# r1: DEVIATIONS Entry 10 outputs (post-scoring, descriptive/exploratory, no model calls), read only
+E10 = ROOT / "osf/v46/data/v46_entry10_outputs.json"
+E10_SCRIPT = ROOT / "osf/v46/scripts/descriptives_exploratory_v0_46_entry10.py"
 
 MODELS = ["claude-fable-5-2", "gemini-4-carbon", "gpt-6.2-astra"]
 MNAME = {"claude-fable-5-2": "Claude Fable 5.2", "gemini-4-carbon": "Gemini 4 Carbon",
@@ -57,6 +64,7 @@ def sha(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
+def _mean(v): return sum(v) / len(v)
 def f3(v): return f"{v:.3f}"
 def f2(v): return f"{v:.2f}"
 def f4(v): return f"{v:.4f}"
@@ -213,7 +221,10 @@ def main() -> int:
     sens_rows = []
     changes = []
     for s in [k for k in S if k not in ("S-Pos-a", "S-Pos-b")]:
-        cells = [s.replace("S-Model-", "S-Model: ").replace("S-LOCO-", "S-LOCO: without ")]
+        lab = s
+        for m in MODELS:   # r1: display names (the model IDs did not wrap in the narrow first column)
+            lab = lab.replace(f"S-Model-{m}", f"S-Model: {MNAME[m]}")
+        cells = [lab.replace("S-LOCO-", "S-LOCO: without ")]
         for h in ("H1", "H2", "H3", "H4", "H5"):
             r = S[s].get(h)
             if r is None:
@@ -230,10 +241,102 @@ def main() -> int:
             v = rv(f"{s}_{h}_{key}", ["sensitivities", s, h, key], str)
             main = T[h]["label" if h == "H5" else "verdict"]
             if v != main:
-                changes.append(f"{s} {h}: {main} → {v}")
+                changes.append(f"{cells[0]}, {h}: {main} → {v}")
             cells.append(f"{a}; p {b}; n {n}; **{v}**")
         sens_rows.append(cells)
     put("sens_changes_n", len(changes), i0, SRC + "count(sensitivity verdict/label != main)")
+    put("h4_marg_model", sum(S[f"S-Model-{m}"]["H4"]["verdict"] == "MARGINAL" for m in MODELS), i0,
+        SRC + "count(sensitivities.S-Model-*.H4.verdict=='MARGINAL')")
+    put("h4_marg_loco", sum(S[f"S-LOCO-{c}"]["H4"]["verdict"] == "MARGINAL" for c in CATS), i0,
+        SRC + "count(sensitivities.S-LOCO-*.H4.verdict=='MARGINAL')")
+    put("h4_or_min_sens", min(S[k]["H4"]["OR_R"] for k in S if "H4" in S[k]), f2,
+        SRC + "min(sensitivities.*.H4.OR_R)")
+
+    # ---------------- r1: DEVIATIONS Entry 10 (post-scoring, descriptive/exploratory, no model calls) ----------------
+    if E10.exists():
+        E = json.loads(E10.read_text())
+        ES = "v46_entry10_outputs.json:"
+        put("e10_sha", sha(E10), str, "sha256(osf/v46/data/v46_entry10_outputs.json)")
+        put("e10_script_sha", sha(E10_SCRIPT), str, "sha256(osf/v46/scripts/descriptives_exploratory_v0_46_entry10.py)")
+        if E["inputs_sha256"]["osf/v46/data/v46_results.json"] != RES_SHA:
+            raise SystemExit("Entry 10 outputs were not computed from the scored v46_results.json")
+        put("e10_draws", E["draws"], i0, ES + "draws")
+        for m in MODELS:
+            for cond in ("LIST", "OPEN"):
+                put(f"own_{m}_{cond}", E["D1_own_model_link"]["U_own_pi"][f"{m}/{cond}"], f3,
+                    ES + f"D1_own_model_link.U_own_pi['{m}/{cond}']")
+        d2, d3 = E["D2_H4_OR_R"], E["D3_SPosb_OR_P"]
+        if abs(d2["OR"] - T["H4"]["OR_R"]) > 1e-12 or abs(d3["OR"] - S["S-Pos-b"]["OR_P_per_SD"]) > 1e-12:
+            raise SystemExit("Entry 10 point estimates differ from the scorer's")
+        for nm, d, k in (("H4_ci", d2, "D2_H4_OR_R"), ("SPosb_ci", d3, "D3_SPosb_OR_P")):
+            put(f"{nm}_lo", d["OR_ci90"][0], f2, ES + f"{k}.OR_ci90[0]")
+            put(f"{nm}_hi", d["OR_ci90"][1], f2, ES + f"{k}.OR_ci90[1]")
+            put(f"{nm}_nonconv", d["draws_not_converged"] + d["draws_not_finite"], i0,
+                ES + f"{k}.draws_not_converged+draws_not_finite")
+        h5 = E["D4_D5_H5_position"]
+        put("H5_PR1_lo", h5["PR1_ci90"][0], f2, ES + "D4_D5_H5_position.PR1_ci90[0]")
+        put("H5_PR1_hi", h5["PR1_ci90"][1], f2, ES + "D4_D5_H5_position.PR1_ci90[1]")
+        put("H5_meanL", h5["mean_L"], lambda v: f"{v:.1f}", ES + "D4_D5_H5_position.mean_L")
+        for t in ("first", "middle", "last"):
+            put(f"H5_t_{t}_lo", h5["tercile_ci90"][t][0], pct, ES + f"D4_D5_H5_position.tercile_ci90.{t}[0]")
+            put(f"H5_t_{t}_hi", h5["tercile_ci90"][t][1], pct, ES + f"D4_D5_H5_position.tercile_ci90.{t}[1]")
+        e1 = E["E1_stability_t4_vs_v46"]
+        if e1["models_in_both_panels"] != ["claude-fable-5-2"]:
+            raise SystemExit("Entry 10: unexpected shared model set")
+        sm = e1["same_model"]["claude-fable-5-2"]
+        for c in CATS:
+            for key, nm in (("P", "P"), ("R_star", "R")):
+                put(f"e1_{nm}_{c}", sm[key][c]["rho"], f2, ES + f"E1.same_model.claude-fable-5-2.{key}.{c}.rho")
+                put(f"e1_{nm}n_{c}", sm[key][c]["units"], i0, ES + f"E1.same_model.claude-fable-5-2.{key}.{c}.units")
+                put(f"e1c_{nm}_{c}", e1["full_panels_context"][key][c]["rho"], f2,
+                    ES + f"E1.full_panels_context.{key}.{c}.rho")
+                put(f"e1c_{nm}n_{c}", e1["full_panels_context"][key][c]["units"], i0,
+                    ES + f"E1.full_panels_context.{key}.{c}.units")
+        e2 = E["E2_U_P_with_t4_P"]
+        put("e2_missing", len(e2["live_units_without_t4_P"]), i0, ES + "len(E2.live_units_without_t4_P)")
+        for h, k in (("H1", "LIST_as_H1"), ("H2", "OPEN_as_H2")):
+            put(f"e2_{h}_U", e2[k]["U"], f3, ES + f"E2.{k}.U")
+            put(f"e2_{h}_lo", e2[k]["ci90"][0], f3, ES + f"E2.{k}.ci90[0]")
+            put(f"e2_{h}_hi", e2[k]["ci90"][1], f3, ES + f"E2.{k}.ci90[1]")
+            put(f"e2_{h}_p", e2[k]["p"], f4, ES + f"E2.{k}.p")
+            put(f"e2_{h}_n", e2[k]["n"], i0, ES + f"E2.{k}.n")
+            put(f"e2_{h}_loss", T[h]["U"] - e2[k]["U"], f3, SRC + f"tests.{h}.U - " + ES + f"E2.{k}.U")
+        rk = E["rank_check_recall"]
+        for c in CATS:
+            put(f"rk_units_{c}", rk[c]["units"], i0, ES + f"rank_check_recall.{c}.units")
+            put(f"rk_Ppi_{c}", rk[c]["rho_P_pi"], f3, ES + f"rank_check_recall.{c}.rho_P_pi")
+            put(f"rk_same_{c}", "yes" if rk[c]["same_order_P_pi"] else "no", str,
+                ES + f"rank_check_recall.{c}.same_order_P_pi")
+            put(f"rk_pich_{c}", rk[c]["rho_pi_LISTchoices"], f2, ES + f"rank_check_recall.{c}.rho_pi_LISTchoices")
+            put(f"rk_recd_{c}", rk[c]["recognition_distinct_values"], i0,
+                ES + f"rank_check_recall.{c}.recognition_distinct_values")
+        put("rk_recch_skincare", rk["skincare"]["rho_recognition_LISTchoices"], f2,
+            ES + "rank_check_recall.skincare.rho_recognition_LISTchoices")
+        put("rk_same_n", sum(rk[c]["same_order_P_pi"] for c in CATS), i0,
+            ES + "count(rank_check_recall.*.same_order_P_pi)")
+        # guards on the r1 prose (each qualitative sentence is checked against the numbers it describes)
+        own_d = [E["D1_own_model_link"]["U_own_pi"][f"{m}/{c}"] - S[f"S-Model-{m}"][h]["U"]
+                 for m in MODELS for c, h in (("LIST", "H1"), ("OPEN", "H2"))]
+        prose = {
+            "own: higher for some, lower for others": min(own_d) < 0 < max(own_d),
+            "E1: Ranking less stable than Presence": all(
+                _mean([x[k]["R_star"][c]["rho"] for c in CATS]) < _mean([x[k]["P"][c]["rho"] for c in CATS])
+                for x, k in ((e1["same_model"], "claude-fable-5-2"), ({"p": e1["full_panels_context"]}, "p"))),
+            "E2: t4 P still clears 0.70": e2["LIST_as_H1"]["U"] > 0.70 and e2["OPEN_as_H2"]["U"] > 0.70,
+            "E2: t4 P loses": e2["LIST_as_H1"]["U"] < T["H1"]["U"] and e2["OPEN_as_H2"]["U"] < T["H2"]["U"],
+            "rank: identical in 3, recognition varies only in skincare": [rk[c]["same_order_P_pi"] for c in CATS]
+                == [False, True, True, True] and [rk[c]["recognition_distinct_values"] for c in CATS] == [3, 1, 1, 1],
+            "rank: recall > recognition on choices (skincare)":
+                rk["skincare"]["rho_pi_LISTchoices"] > rk["skincare"]["rho_recognition_LISTchoices"],
+            "terciles: first > middle, last > middle, last/middle intervals overlap":
+                h5["tercile_shares"]["first"] > h5["tercile_shares"]["middle"] < h5["tercile_shares"]["last"]
+                and h5["tercile_ci90"]["last"][0] < h5["tercile_ci90"]["middle"][1]
+                and h5["tercile_ci90"]["first"][0] > h5["tercile_ci90"]["middle"][1],
+            "H4: MARGINAL in each model alone": all(S[f"S-Model-{m}"]["H4"]["verdict"] == "MARGINAL" for m in MODELS),
+        }
+        bad = [k for k, ok in prose.items() if not ok]
+        if bad:
+            raise SystemExit("r1 prose not supported by the numbers: " + "; ".join(bad))
 
     # ---------------- descriptives ----------------
     DS = R["descriptives"]
@@ -288,7 +391,7 @@ def main() -> int:
         f"| H1 `H_Presence_Choice_List` (PRIMARY) | Ū_P = {g('H1_U')} | {g('H1_lo')}–{g('H1_hi')} | {g('H1_p')} | {g('H1_n')} | **{g('H1_v')}** |",
         f"| H2 `H_Presence_Choice_Open` | Ū_P = {g('H2_U')} | {g('H2_lo')}–{g('H2_hi')} | {g('H2_p')} | {g('H2_n')} | **{g('H2_v')}** |",
         f"| H3 `H_Ranking_Choice_List` | Ū_R = {g('H3_U')} | {g('H3_lo')}–{g('H3_hi')} | {g('H3_p')} | {g('H3_n')} | **{g('H3_v')}** |",
-        f"| H4 `H_Ranking_Beyond_Presence` | OR_R = {g('H4_OR')} (β_R = {g('H4_bR')}) | not in the scorer's output | {g('H4_p')} | {g('H4_n')} | **{g('H4_v')}** |",
+        f"| H4 `H_Ranking_Beyond_Presence` | OR_R = {g('H4_OR')} (β_R = {g('H4_bR')}) | {g('H4_ci_lo')}–{g('H4_ci_hi')} (Entry 10) | {g('H4_p')} | {g('H4_n')} | **{g('H4_v')}** |",
         f"| H5 `H_Position_List` | d̄ = {g('H5_d')} (randomisation null mean {g('H5_null')}) | {g('H5_lo')}–{g('H5_hi')} | {g('H5_p')} | {g('H5_n')} | **{g('H5_label')}** |",
     ])
     TB["h4coef"] = "\n".join(["| Term | Coefficient | Standard error |", "|---|---|---|"] + [
@@ -308,7 +411,7 @@ def main() -> int:
         "| H1 version | Statistic | p | n | Verdict |", "|---|---|---|---|---|",
         f"| H1 as pre-registered | Ū_P = {g('H1_U')} | {g('H1_p')} | {g('H1_n')} | {g('H1_v')} |",
         f"| S-Pos-a (first and last positions excluded) | Ū_P = {g('SPosa_H1_U')} | {g('SPosa_H1_p')} | {g('SPosa_H1_n')} | {g('SPosa_H1_v')} |",
-        f"| S-Pos-b (conditional logit, P and position terms) | OR_P per SD = {g('SPosb_OR')} (β_P = {g('H5pt_coef_beta_P')}, SE {g('H5pt_se_beta_P')}) | not in the scorer's output | {g('H5_n')} | no verdict rule |",
+        f"| S-Pos-b (conditional logit, P and position terms) | OR_P per SD = {g('SPosb_OR')} (β_P = {g('H5pt_coef_beta_P')}, SE {g('H5pt_se_beta_P')}); 90% interval {g('SPosb_ci_lo')}–{g('SPosb_ci_hi')} (Entry 10) | none pre-registered | {g('H5_n')} | no verdict rule |",
         f"| H3 with S-Pos-a | Ū_R = {g('SPosa_H3_U')} | {g('SPosa_H3_p')} | {g('SPosa_H3_n')} | {g('SPosa_H3_v')} |",
     ])
     TB["sens"] = "\n".join(["| Sensitivity | H1 Ū_P | H2 Ū_P | H3 Ū_R | H4 OR_R | H5 d̄ |", "|---|---|---|---|---|---|"]
@@ -340,6 +443,26 @@ def main() -> int:
         rows.append(f"| {MNAME[m]} | {g('raw_n_' + m)} | {g('spend_' + m)} |")
     rows.append(f"| **All three** | **{g('raw_lines')}** | **{g('spend_collection')}** |")
     TB["spend"] = "\n".join(rows)
+
+    # r1: Entry 10 tables
+    rows = ["| Chooser | LIST: Ū, own π̂_m | LIST: Ū_P, panel P | OPEN: Ū, own π̂_m | OPEN: Ū_P, panel P |",
+            "|---|---|---|---|---|"]
+    for m in MODELS:
+        rows.append(f"| {MNAME[m]} | {g(f'own_{m}_LIST')} | {g(f'S-Model-{m}_H1_U')} | {g(f'own_{m}_OPEN')} | "
+                    f"{g(f'S-Model-{m}_H2_U')} |")
+    TB["own"] = "\n".join(rows)
+    rows = ["| Category | P, Claude Fable 5.2 (units) | R\\*, Claude Fable 5.2 (units) | P, full panels (units) | R\\*, full panels (units) |",
+            "|---|---|---|---|---|"]
+    for c in CATS:
+        rows.append(f"| {CNAME[c]} | {g(f'e1_P_{c}')} ({g(f'e1_Pn_{c}')}) | {g(f'e1_R_{c}')} ({g(f'e1_Rn_{c}')}) | "
+                    f"{g(f'e1c_P_{c}')} ({g(f'e1c_Pn_{c}')}) | {g(f'e1c_R_{c}')} ({g(f'e1c_Rn_{c}')}) |")
+    TB["e1"] = "\n".join(rows)
+    rows = ["| Category | Live units | Distinct recognition counts | ρ(P, π̂) | Same order | ρ(π̂, LIST choices) |",
+            "|---|---|---|---|---|---|"]
+    for c in CATS:
+        rows.append(f"| {CNAME[c]} | {g(f'rk_units_{c}')} | "
+                    f"{g(f'rk_recd_{c}')} | {g(f'rk_Ppi_{c}')} | {g(f'rk_same_{c}')} | {g(f'rk_pich_{c}')} |")
+    TB["rank"] = "\n".join(rows)
 
     # ---------------- fill ----------------
     tpl = TEMPLATE.read_text()
