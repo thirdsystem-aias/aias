@@ -115,7 +115,16 @@ def bands(ax, conf, fals, symmetric=True):
 
 
 # ---------------------------------------------------------------- calibration (paper fig 1, report chart 4)
-def draw_calibration(ax, X):
+GLOSS = {"ADD3": "average", "MOD3": "Presence-scaled", "Cov*_mid": "mid-p", "Cov*": "",
+         "FLOOR": "rated only", "SHRINK": "all, pulled to 50"}
+
+
+def gloss(cand):
+    """Plain words for a candidate name (report register): form, Coverage statistic, low-count rule."""
+    return ", ".join(g for g in (GLOSS[p.strip()] for p in cand.split("|")) if g)
+
+
+def draw_calibration(ax, X, plain=False):
     rows = X.cal["primary"]["table"]
     sel = X.cal["primary"]["composite"]["selected"]
     k2 = rows[0]["K2_3"]["line"]
@@ -135,12 +144,15 @@ def draw_calibration(ax, X):
     ax.axvline(aias2, color=GREY, lw=0.7, ls=(0, (2, 2)), zorder=1)
     ax.text(aias2 + 0.004, -0.75, f"AIAS 2.0\n{r3(aias2)}", ha="left", va="center", fontsize=6.5, color=GREY)
     ax.set_yticks(range(n))
-    ax.set_yticklabels([r["candidate"] + ("  (selected)" if r["candidate"] == sel else "")
-                        + ("" if r["passes_all"] else "  (fails a constraint)") for r in rows][::-1], fontsize=7.3)
+    ax.set_yticklabels([(gloss(r["candidate"]) if plain else r["candidate"])
+                        + ("  (selected)" if r["candidate"] == sel else "")
+                        + ("" if r["passes_all"] else ("  (fails)" if plain else "  (fails a constraint)"))
+                        for r in rows][::-1], fontsize=7.3)
     ax.set_ylim(-1.3, n - 0.2)
     lo_all = min(r["bootstrap"]["rho_A_P"]["rho_w"]["ci95"][0] for r in rows)
     ax.set_xlim(round(lo_all - 0.05, 1), 1.04)
-    ax.set_xlabel("ρ_w(A, P), combined score against Presence, all brands (dot) with bootstrap interval",
+    ax.set_xlabel(("Rank correlation of the combined score with Presence" if plain else
+                   "ρ_w(A, P), combined score against Presence") + ", all brands (dot) with bootstrap interval",
                   fontsize=7.5)
     clean(ax)
 
@@ -156,19 +168,21 @@ def paper_fig_calibration(X, out):
 def report_fig_04(X, out):
     h = 3.5
     fig = frame(X, "report_fig_04_calibration",
-                f"Selected: {X.v('CAL_SELECTED')}, {r3(X.cal['primary']['table'][[r['candidate'] for r in X.cal['primary']['table']].index(X.cal['primary']['composite']['selected'])]['K2_3']['rho_w'])} "
+                f"Selected: {gloss(X.cal['primary']['composite']['selected'])}; {r3(X.cal['primary']['table'][[r['candidate'] for r in X.cal['primary']['table']].index(X.cal['primary']['composite']['selected'])]['K2_3']['rho_w'])} "
                 f"against the limit of {X.v('CAL_K2_LINE')}; not adopted", h, "calibration output, primary coding")
-    ax = fig.add_axes([0.36, 0.20, 0.58, 0.60])
-    draw_calibration(ax, X)
+    ax = fig.add_axes([0.44, 0.20, 0.50, 0.60])
+    draw_calibration(ax, X, plain=True)
     save(fig, out / "report_fig_04_calibration.pdf")
 
 
 # ---------------------------------------------------------------- dissociation (paper fig 2, report chart 5)
-def draw_dissociation(ax, X):
+def draw_dissociation(ax, X, plain=False):
     labels = [("joint", "R_adj", "R_adj", "Coverage on the other two together (R_adj)"),
               ("P_Cov", "rho_w", "rho_Cov_P", "Coverage with Presence"),
               ("C_Cov", "rho_w", "rho_Cov_C", "Coverage with Consistency"),
               ("P_C", "rho_w", "rho_P_C", "Presence with Consistency (descriptive)")]
+    if plain:
+        labels[0] = labels[0][:3] + ("Coverage against the other two together (adjusted correlation)",)
     n = len(labels)
     for i, (k, stat, cik, lab) in enumerate(labels):
         y = n - 1 - i
@@ -185,7 +199,8 @@ def draw_dissociation(ax, X):
     ax.set_yticklabels([x[3] for x in labels][::-1], fontsize=7.3)
     ax.set_ylim(-0.6, n - 0.25)
     ax.set_xlim(-0.6, 0.75)
-    ax.set_xlabel("Rank statistic within category, with bootstrap interval (circle: primary; square: S-Q)",
+    ax.set_xlabel(("Rank statistic with bootstrap interval (circle: primary; square: apostrophe read)" if plain
+                   else "Rank statistic within category, with bootstrap interval (circle: primary; square: S-Q)"),
                   fontsize=7.5)
     clean(ax)
 
@@ -211,9 +226,9 @@ def report_fig_05(X, out):
     fig = frame(X, "report_fig_05_three_scores",
                 f"Coverage against the other two together: {X.v('DIS_JOINT')} on {X.v('DIS_N')} brands; "
                 f"shaded: separate", h, "dissociation output")
-    ax = fig.add_axes([0.40, 0.20, 0.56, 0.56])
+    ax = fig.add_axes([0.44, 0.20, 0.52, 0.56])
     dis_bands(ax, X)
-    draw_dissociation(ax, X)
+    draw_dissociation(ax, X, plain=True)
     save(fig, out / "report_fig_05_three_scores.pdf")
 
 

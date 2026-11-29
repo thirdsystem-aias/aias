@@ -35,7 +35,9 @@ REF = {
     "sq": "779da4c",                                        # S-Q real run (quotes_v1_12.py --run, once)
     "lock": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",    # tag aias-3-0-prereg-r1
     "anchor": "f19d7a1",                                    # anchor json written after the lock
+    "dev": "7db1ec4",                                       # DEVIATIONS.md with Entry 2 (section 11.3, descriptive)
 }
+PREC = "osf/aias_3_0/prereg/precision_aias_3_0.json"
 CAL = "osf/aias_3_0/outputs/aias_3_0_calibration.json"
 DIS = "osf/aias_3_0/outputs/aias_3_0_dissociation.json"
 PROF = "osf/aias_3_0/outputs/aias_3_0_profile.csv"
@@ -253,13 +255,22 @@ def build():
     for name, stat, path, key, cik, vpath in rows:
         a = get("runs", DIS, ["primary"] + path)
         b = get("runs", DIS, ["SQ"] + path)
+        desc = vpath[-1] == "verdict_reading"          # D_PC_U3 is descriptive: no verdict printed
+        vp = "—" if desc else get("runs", DIS, ["primary"] + vpath)
+        vq = "—" if desc else get("runs", DIS, ["SQ"] + vpath)
         lines.append(f"| {name} | {stat} | {i0(a['n'])} | {r3(a[key])} | {r3(a['p_perm'])} | {ci('primary', cik)} | "
-                     f"{get('runs', DIS, ['primary'] + vpath)} | {r3(b[key])} | {get('runs', DIS, ['SQ'] + vpath)} |")
+                     f"{vp} | {r3(b[key])} | {vq} |")
     V.put("DIS_TABLE", "\n".join(lines), src("runs", DIS, "primary/SQ joint, pairs, bootstrap.intervals, verdicts"))
 
     # sensitivities of the primary joint test (never change a verdict, W9)
     sens = get("runs", DIS, P + ["sensitivities"])
-    names = {"SA": "SA, without Denon", "S-COI": "S-COI, without the six COI-flagged units",
+    _prof = list(csv.DictReader(io.StringIO(show("runs", PROF))))
+    _u3 = {(r["substrate"], r["brand"]) for r in _prof if r["in_U3"] == "1"}
+    _den = [r for r in _prof if r["brand"] == "Denon"][0]
+    _ncoi = sum(1 for s, b in sens["S-COI"]["excluded"] if (s, b) in _u3)
+    names = {"SA": "SA, without Denon" + (" (not rated; U3 unchanged)" if (_den["C_rated"], _den["Cov_rated"]) ==
+                                           ("0", "0") else ""),
+             "S-COI": f"S-COI, without the six COI-flagged units ({i0(_ncoi)} in U3)",
              "SB": "SB, uncentred ranks (pairwise rows)", "SD": "SD, Cov\\* from the continuity panel C3",
              "SE": "SE, Cov\\*_mid in place of Cov\\*"}
     lines = ["| Sensitivity | $n$ | Categories | $R_{adj}$ | $p_{perm}$ | Verdict |", "|:------------------|---:|---:|-----:|-----:|:-----|"]
@@ -339,7 +350,26 @@ def build():
     gate = [x for x in cmpv["v1_12"] if x["test"].startswith("paper_A_verdict")][0]
     V.put("SQ_GATE", f"{gate['primary']} and {gate['SQ']}", {"commit": REF["sq"], "path": SQREC,
                                                              "where": "comparison.v1_12 paper_A_verdict"})
-    lines = ["| Study | Test | Primary | S-Q | $\\rho_w$ primary | $\\rho_w$ S-Q |", "|:---|:----------------|:-----|:-----|-----:|-----:|"]
+    # v1.19 statistics beside the labels: primary verdict file at 6e8f157, S-Q file at 779da4c
+    v19p = json.loads(subprocess.run(["git", "-C", str(ROOT), "show", f"{S.C['v119_scored']}:{S.V119}"],
+                                     capture_output=True, text=True, check=True).stdout)
+    v19q = js("sq", "osf/methodology/v1_12/sensitivity/v119_verdicts_SQ.json")
+    V19STAT = {"H32_SetSampling": ("median split-half", ["H32_SetSampling", "rel_median"], r3),
+               "H32_CueType": ("cue types beyond range", ["H32_CueType", "count"], i0),
+               "H34_Floor_Signature": ("Cliff's δ", ["H34_Floor", "primary", "cliffs_delta"], r3),
+               "H34_Floor_BeyondPresence": ("δ after Presence", ["H34_Floor", "beyond_presence",
+                                                                 "cliffs_delta_resid"], r3),
+               "H34_Defunct_Occupancy": ("answers naming a defunct brand", ["H34_Defunct_Occupancy",
+                                                                            "answers_naming_defunct"], i0),
+               "H35_IL_Coverage": ("eligible brands", ["H35", "n"], i0),
+               "H36_Profile_Replication": ("mean $\\rho_w$", ["H36_Profile_Replication", "mean_rho_w_over_W"], r3)}
+
+    def dig(o, p):
+        for k in p:
+            o = o[k]
+        return o
+    lines = ["| Study | Test | Statistic | Primary | S-Q | Value primary | Value S-Q |",
+             "|:---|:----------------|:-----------|:-----|:-----|-----:|-----:|"]
     for study, rows_ in (("v1.12", cmpv["v1_12"]), ("v1.19", cmpv["v1_19"])):
         for x in rows_:
             t = x["test"].split(" (")[0].replace("_", "\\_")
@@ -347,18 +377,126 @@ def build():
             p_, q_ = word(x["primary"]), word(x["SQ"])
             if len(p_) > 24:                       # the H36 structure label, shortened to its first words
                 p_, q_ = p_.split(" (")[0], q_.split(" (")[0]
-            a = "" if x.get("rho_w_primary") is None else r3(x["rho_w_primary"])
-            b = "" if x.get("rho_w_SQ") is None else r3(x["rho_w_SQ"])
-            lines.append(f"| {study} | {t} | {p_} | {q_} | {a} | {b} |")
+            stat, a, b = "", "", ""
+            if x.get("rho_w_primary") is not None:
+                stat = "$\\rho_w$" + (" (half to half, before step-up)" if x["test"] == "H4_Reliability" else "")
+                a, b = r3(x["rho_w_primary"]), r3(x["rho_w_SQ"])
+            elif study == "v1.19" and x["test"] in V19STAT:
+                stat, path, f = V19STAT[x["test"]]
+                a, b = f(dig(v19p, path)), f(dig(v19q, path))
+            lines.append(f"| {study} | {t} | {stat} | {p_} | {q_} | {a} | {b} |")
+    other = js("sq", SQREC)["counts"]["raw_lines"]["other_apostrophe_like_not_mapped"]
+    ext = js("sq", SQREC)["v114_extractor_check"]
+    nov = one("lock", PRE, r"\*\*(\d+) Coverage answers name Paula's Choice and (\d+) name L'Oréal Paris only")
+    V.put("SQ_EXTRA_SENTENCE",
+          f"The run also reports what §10.2 asks for: the other apostrophe-like characters "
+          f"({', '.join(other)}) occur {i0(sum(v['characters'] for v in other.values()))} times and are not mapped; "
+          f"Ranking's position extractor (v1.14), checked read-only on the "
+          f"{i0(ext['answers_typographic_only'])} answers it covers, holds {i0(ext['answers_in_rank_table'])} of them "
+          f"in its rank table, so the miss cannot reach the Ranking values H5 reads; and H7's comparator, AIAS 2.0's published "
+          f"Presence, is kept as published, because no S-Q table of $t_3$ is locked. The 26 November read-only "
+          f"count quoted in §10.2 gave {i0(int(nov[0]) + int(nov[1]))} answers under a different text rule; the run "
+          f"changed {i0(fs['n_cells_differ'])} cells, each a distinct answer; no verdict depends on the count.",
+          {"commit": REF["sq"], "path": SQREC, "where": "counts.raw_lines.other_apostrophe_like_not_mapped, "
+                                                       "v114_extractor_check, H7_note; prereg §10.2 count"})
     V.put("SQ_TABLE", "\n".join(lines), {"commit": REF["sq"], "path": SQREC, "where": "comparison"})
 
     # ---- deviations (entries on record at the runs commit; the next one is a placeholder for the coordinator)
-    heads = re.findall(r"(?m)^## Entry (\d+) \(([^)]*?)(?:;|\))", show("runs", DEV))
-    V.put("DEVIATIONS_LIST", "; ".join(f"Entry {n} ({w.split(',')[0]})" for n, w in heads),
-          src("runs", DEV, "## Entry headings"))
-    V.put("DEVIATIONS_NEXT", "DEVIATIONS Entry [next]", {"note": "placeholder reference; the coordinator fills it "
-                                                                 "(section 11.3: a Mac collection possibly running "
-                                                                 "beside the release runs)"})
+    devt = show("dev", DEV)
+    heads = re.findall(r"(?m)^## Entry (\d+) \(([^)]*?)(?:;|\))", devt)
+    V.put("DEVIATIONS_LIST", "; ".join(f"Entry {n} ({w.split(',')[0]}" + (", descriptive" if "descriptive" in
+                                       re.search(rf"(?m)^## Entry {n} .*$", devt).group(0) else "") + ")"
+                                       for n, w in heads), src("dev", DEV, "## Entry headings"))
+    V.put("DEVIATIONS_COUNT", i0(len(heads)), src("dev", DEV, "count of ## Entry headings"))
+    judge, coll = one("dev", DEV, r"ended about (\d+ h \d+ min) before the first of these files \(the judge\) and "
+                                  r"the last collection call about (\d+ h \d+ min) before")
+    V.put("DEVIATIONS_NEXT", f"Entry 2 records that the release runs did not overlap the v0.46 collection (its last "
+          f"collection call ended about {coll} before the first release run; its one later model step, a judge run, "
+          f"about {judge} before); no effect on inference.", src("dev", DEV, "Entry 2, What"))
+    V.put("SQ_TOL_FIRST", one("dev", DEV, r"\(2\) (0\.\d+) \(option \(d\)"), src("dev", DEV, "Entry 1, sequence (2)"))
+
+    # ---- reviewer round (Sat Nov 28, ~10 pm): precision note, attenuation, SC ranges, D4, SA/S-COI, provisos
+    prec = js("lock", PREC)["rows"]
+    n47 = [r for r in prec if r["n"] == get("runs", DIS, P + ["joint", "n"])]
+    pr = {r["true_R2"]: r for r in n47}
+    t0, _t1, t2, t3 = sorted(pr)[:4]            # true R2 = 0, 0.04, 0.09, 0.25 in the locked note
+    V.put("PREC_SENTENCE", f"The pre-registered precision note (synthetic, {i0(js('lock', PREC)['reps_per_cell'])} "
+          f"replications per cell) gives, at n = {i0(n47[0]['n'])} with these bands, a CONFIRMED verdict with "
+          f"probability {r3(pr[t0]['P_CONFIRMED_bands_030_050'])} when there is no true overlap, "
+          f"{r3(pr[t2]['P_CONFIRMED_bands_030_050'])} when the true $R^2$ is {t2:.2f} and "
+          f"{r3(pr[t3]['P_CONFIRMED_bands_030_050'])} when it is {t3:.2f} (FALSIFIED "
+          f"{r3(pr[t3]['P_FALSIFIED_bands_030_050'])}): a CONFIRMED verdict at this n rules out large overlap "
+          f"better than modest overlap.", {"commit": REF["lock"], "path": PREC, "where": "rows with n = joint.n"})
+    V.num("DIS_JOINT_CI_LO", "runs", DIS, P + ["bootstrap", "intervals", "R_adj", "ci95", 0])
+    V.num("DIS_PC_CI_LO", "runs", DIS, P + ["bootstrap", "intervals", "rho_Cov_P", "ci95", 0])
+    V.num("DIS_PC_CI_HI", "runs", DIS, P + ["bootstrap", "intervals", "rho_Cov_P", "ci95", 1])
+    V.num("DIS_CC_CI_LO", "runs", DIS, P + ["bootstrap", "intervals", "rho_Cov_C", "ci95", 0])
+    V.num("DIS_CC_CI_HI", "runs", DIS, P + ["bootstrap", "intervals", "rho_Cov_C", "ci95", 1])
+    prof = list(csv.DictReader(io.StringIO(show("runs", PROF))))
+    u3 = [r for r in prof if r["in_U3"] == "1"]
+    ceil = 95
+    V.put("ATTEN_SENTENCE", f"Correlations with Cov\\* are attenuated by its moderate reliability, and C\\* sits near "
+          f"its ceiling on U3 ({i0(sum(float(r['C_star']) >= ceil for r in u3))} of {i0(len(u3))} brands at {ceil} "
+          f"or above, {i0(sum(float(r['C_star']) == 100 for r in u3))} at 100), which restricts its range; both make "
+          f"low correlations easier to obtain, so a low value is weaker evidence of separation than its size "
+          f"suggests.", src("runs", PROF, "in_U3, C_star"))
+    top = max(float(r["Cov_star"]) for r in prof if r["Cov_rated"] == "1")
+    d4 = get("runs", DIS, P + ["descriptives", "D4_joint_on_U3"])
+    names = {"v0.19": "headphones", "v0.20": "skincare", "v0.21": "cosmetics", "v0.22": "automotive",
+             "v0.23": "spirits"}
+    V.put("D4_SENTENCE", "By category, the medians on U3 (Presence, Consistency, Coverage) are " + "; ".join(
+          f"{names[c]} {r1(v['P']['median'])}, {r1(v['C_star']['median'])}, {r1(v['Cov_star']['median'])} "
+          f"(n = {i0(v['n'])})" for c, v in sorted(d4.items())) + f" (D4). No rated brand exceeds 50 on Cov\\*: the "
+          f"highest is {r1(top)}.", src("runs", DIS, P + ["descriptives", "D4_joint_on_U3"]))
+    scr = get("runs", DIS, P + ["sensitivities", "SC", "range"])
+    V.put("SC_SENTENCE", f"Leaving one category out (SC), $R_{{adj}}$ stays at {r3(scr['R_adj'][1])} and every "
+          f"verdict holds; $\\rho_w$ ranges from {r3(scr['rho_Cov_P'][0])} to {r3(scr['rho_Cov_P'][1])} for Presence "
+          f"with Coverage, {r3(scr['rho_Cov_C'][0])} to {r3(scr['rho_Cov_C'][1])} for Consistency with Coverage and "
+          f"{r3(scr['rho_P_C'][0])} to {r3(scr['rho_P_C'][1])} for Presence with Consistency.",
+          src("runs", DIS, P + ["sensitivities", "SC", "range"]))
+    sel_name = comp["selected"]
+    scc = get("runs", CAL, cp + ["sensitivities", "SC"])
+    kp = [v["calibration"]["rows"][sel_name]["rho_Cov_P"] for v in scc.values()]
+    kc = [v["calibration"]["rows"][sel_name]["rho_Cov_C"] for v in scc.values()]
+    ka = [v["calibration"]["rows"][sel_name]["rho_A_P"] for v in scc.values()]
+    same_sel = all(v["calibration"]["selected"] == sel_name for v in scc.values())
+    V.put("CAL_SC_SENTENCE", f"Leaving one category out, the same candidate is {'selected each time' if same_sel else 'not always selected'}; its "
+          f"K1 correlations range from {r3(min(kp))} to {r3(max(kp))} (with Presence) and {r3(min(kc))} to "
+          f"{r3(max(kc))} (with Consistency), and its $\\rho_w(A, P)$ from {r3(min(ka))} to {r3(max(ka))}.",
+          src("runs", CAL, cp + ["sensitivities", "SC"]))
+    coi = get("runs", DIS, P + ["sensitivities", "S-COI", "excluded"])
+    u3keys = {(r["substrate"], r["brand"]) for r in u3}
+    n_coi_u3 = sum(1 for s, b in coi if (s, b) in u3keys)
+    den = [r for r in prof if r["brand"] == "Denon"][0]
+    den_out = den["C_rated"] == "0" and den["Cov_rated"] == "0"
+    V.put("SA_NOTE", ("Denon is not rated on Consistency or Coverage, so SA leaves U3 and every release statistic "
+                      "unchanged" if den_out else "Denon is rated") + f"; {i0(n_coi_u3)} of the {i0(len(coi))} "
+          f"COI-flagged units are in U3, so S-COI removes {i0(n_coi_u3)} brands from it.",
+          src("runs", PROF, "Denon flags; S-COI excluded units in U3"))
+    V.put("SA_LABEL", "SA, without Denon (not rated; U3 unchanged)" if den_out else "SA, without Denon",
+          src("runs", PROF, "Denon flags"))
+    V.put("SCOI_LABEL", f"S-COI, without the six flagged units ({i0(n_coi_u3)} in U3)",
+          src("runs", DIS, P + ["sensitivities", "S-COI", "excluded"]))
+    g3 = get("runs", DIS, ["CLASS", "G3"])
+    V.put("CLASS_PROVISO", f"(Wording class {cls}, provisional: G3, the AIAS 6.0 Preview's Coverage status, is {g3}.)"
+          if g3 == "not issued" else f"(Wording class {cls}.)", src("runs", DIS, ["CLASS"]))
+    V.put("REPORT_PROVISO", "Provisional: one pre-set check, the AIAS 6.0 Preview's own Coverage tests, is still to "
+          "come." if g3 == "not issued" else "", src("runs", DIS, ["CLASS", "G3"]))
+    V.put("REL_MEDIAN_NOTE", f"median across all {S.resolve('b.h32.splits')} ways of halving: "
+          f"{S.resolve('b.h32.rel')}", {"commit": S.C["v119_scored"], "path": S.V119, "where": "H32_SetSampling"})
+
+    # ---- hand-off facts that exist before the lock
+    V.put("DEPOSIT", "OSF, osf.io/ec6wh (DOI 10.17605/OSF.IO/EC6WH), AIAS 3.0 folder",
+          src("anchor", ANC, ["osf_deposit"]))
+    V.put("MONTH", "December 2026", {"note": "planned release month (ship ~Tue 2026-12-15, control panel, Pablo "
+                                             "Thu 2026-11-26 7:39 am); changes if the release slips"})
+    facts = HERE / "values" / "build_facts_prelock.json"
+    if facts.exists():
+        fx = json.loads(facts.read_text(encoding="utf-8"))
+        for k in ("PAPER_PAGES", "REPORT_PAGES", "ABSTRACT_VERBATIM", "PLAIN_FOUND", "PLAIN_SHORT"):
+            if fx.get(k):
+                V.put(k, fx[k], {"path": str(facts.relative_to(ROOT)), "where": k,
+                                 "note": "pre-lock build; re-derived at the paper lock"})
 
     # ---- figures (built by build_charts_aias3.py from the two outputs)
     V.put("FIG_CALIBRATION", "![Rank correlation $\\rho_w$(A, P) of each of the eight candidate combined scores with "
@@ -371,7 +509,7 @@ def build():
           "(../../reports/figs/aias3/fig_02_dissociation.pdf){#fig:dis width=94%}",
           src("runs", DIS, "primary/SQ joint, pairs, bootstrap"))
 
-    pending = {k: PENDING_REASON[k] for k in PENDING_REASON}
+    pending = {k: PENDING_REASON[k] for k in PENDING_REASON if k not in V.values}
     return {"synthetic": False, "status": "prelock (built from the release outputs at 776099b and the S-Q run at "
                                           "779da4c; not the data lock)",
             "values": V.values, "provenance": V.prov, "full_precision": V.full, "pending": pending,

@@ -30,7 +30,7 @@ DECK = "AIAS™ 3.0 adds Coverage: for how many of a category's buying situation
 STANDFIRST = [
     "AIAS™ 3.0 adds a third score to Presence and Consistency. Coverage asks whether AI answers name a brand across a "
     "category's buying situations or only in a few, read against how often the brand is named at all. "
-    "{{P:REPORT_HEADLINE}}",
+    "{{P:REPORT_HEADLINE}} {{P:REPORT_PROVISO}}",
 ]
 
 GLANCE_NUMBERS = [
@@ -38,8 +38,8 @@ GLANCE_NUMBERS = [
      "label": "Rank correlation of Coverage with Presence, within category",
      "source": "{{L:a.h1.n}} rated brands; separate at {{L:a.band.conf}} or below"},
     {"value": "{{L:a.h4.rel}}", "unit": "",
-     "label": "Reliability of Coverage across two halves of the situations",
-     "source": "{{L:a.h4.n}} brands rated on both halves"},
+     "label": "Reliability across two halves of the situations, Paper A's own split",
+     "source": "{{L:a.h4.n}} brands; median of {{L:b.h32.splits}} splits {{L:b.h32.rel}}"},
     {"value": "{{L:a.rated}}", "unit": "",
      "label": "Brands named often enough to rate for Coverage",
      "source": "of {{L:a.units}} brands in five categories"},
@@ -47,14 +47,14 @@ GLANCE_NUMBERS = [
 
 MEASURED = ("Claude Fable 5.2, GPT-6 Astra and Gemini 4 Argon, the newest flagship of three providers, search off. "
             "{{L:a.cep_per_cat}} buying situations per category, asked as questions that name no brand, for "
-            "{{L:a.units}} brands in headphones, skincare, cosmetics, cars and spirits. Plan, scorer and "
+            "{{L:a.units}} brand entries (one brand appears in two categories) in headphones, skincare, cosmetics, cars and spirits. Plan, scorer and "
             "deviations record: {{P:DEPOSIT}}, pre-registration {{P:PREREG_TAG}}.")
 
 SUMMARY = [
     "AIAS™ describes how AI answers treat a brand in parts, each its own score from 0 to 100. Presence (AIAS 1.0) is "
     "how often AI names the brand; Consistency (AIAS 2.0) is how evenly different models name it. Coverage is the "
     "third: whether the naming spreads across the situations in which people buy.",
-    "{{P:REPORT_HEADLINE}} No single AIAS number per brand is published unless a combined score passes its "
+    "{{P:REPORT_HEADLINE}} {{P:REPORT_PROVISO}} No single AIAS number per brand is published unless a combined score passes its "
     "pre-set tests. {{P:CAL_COMPOSITE_SENTENCE}}",
 ]
 
@@ -89,7 +89,7 @@ MEASURED_PARAS = [
 CHARTS = {
     "report_fig_01_gate.pdf": {
         "title": "Rank correlation of the Coverage score with each existing measure, within category",
-        "subtitle": "{{L:a.h1.n}} rated brands; shaded: separate at {{L:a.band.conf}} or below",
+        "subtitle": "{{L:a.h1.n}} rated brands ({{L:a.h2.n}} for Consistency); shaded: separate at {{L:a.band.conf}} or below",
         "data": "v1.12 verdict file, legs H1-H3 (L tokens a.h1-a.h3)"},
     "report_fig_02_reliability.pdf": {
         "title": "Split-half reliability for every balanced way of halving the questions",
@@ -126,15 +126,15 @@ FINDINGS = [
          "A plain count of situations would have told a different story: it followed the naming rate closely, as "
          "bigger brands are linked to more situations. The adjusted score is what makes Coverage a separate reading.",
      ]},
-    {"title": "Steady across models, less so across questions",
+    {"title": "Steady on a second panel, less so across questions",
      "chart": "report_fig_02_reliability.pdf",
      "caption": "Each bar one way of splitting the situations into two balanced halves; height: how alike the two "
                 "halves rank brands. Source: Coverage Paper B (v1.19).",
      "body": [
-         "Swapping one model for another left the brand order largely in place (rank correlation {{L:a.h8.rho}}). "
+         "Swapping one model for another (the second panel shares two of the three models) left the brand order largely in place (rank correlation {{L:a.h8.rho}}). "
          "Across the {{L:b.h32.splits}} ways of splitting the situations in half, the median reliability was "
-         "{{L:b.h32.rel}}, below the bar set in advance: which situations are asked matters for a single brand's "
-         "score.",
+         "{{L:b.h32.rel}}, below the bar set in advance and well under the {{L:a.h4.rel}} of Paper A's own split: which "
+         "situations are asked matters for a single brand's score.",
          "Read one brand's Coverage as a broad indication, and compare brands only when the gap is large.",
      ]},
     {"title": "No brand types and no fading-brand pattern",
@@ -166,11 +166,11 @@ FINDINGS = [
                 "and the pre-set band for separate scores (shaded). Source: AIAS 3.0 dissociation output.",
      "body": [
          "On the {{P:DIS_N}} brands named often enough to carry all three scores, Presence and Consistency "
-         "together told us nothing about a brand's Coverage: the adjusted correlation was {{P:DIS_JOINT}}. Pair by "
+         "together did not predict a brand's Coverage: the adjusted correlation was {{P:DIS_JOINT}}, with a likely range up to {{P:DIS_JOINT_CI_HI}}. Pair by "
          "pair, Coverage correlated at {{P:DIS_RHO_P_COV}} with Presence and {{P:DIS_RHO_C_COV}} with Consistency.",
          "Those brands are mostly the well-named ones, so the comparison is made among brands that AI already "
          "names often. {{P:DIS_PREVIEW_SENTENCE}}",
-         "{{P:REPORT_HEADLINE}}",
+         "{{P:REPORT_HEADLINE}} {{P:REPORT_PROVISO}}",
      ]},
     {"requires": ["PRED_RESULT"],
      "title": "Coverage and where search interest went next",
@@ -186,22 +186,27 @@ SCORED_ROWS = [
     {"row": ["01", "Coverage is separate from Presence, from Consistency and from how often a brand is named, and "
                    "reliable across two halves of the situations",
              "Held (rank correlations {{L:a.h1.rho}}, {{L:a.h2.rho}} and {{L:a.h3.rho}}; reliability "
-             "{{L:a.h4.rel}})"]},
+             "{{L:a.h4.rel}} on Paper A's own split, {{P:REL_MEDIAN_NOTE}})"]},
     {"row": ["02", "Coverage is reliable across samples of situations",
              "Partly held (median {{L:b.h32.rel}})"]},
     {"row": ["03", "Brands have situation profiles that repeat", "Did not hold"]},
     {"row": ["04", "Brands below the recall floor are tied to fewer situations", "Did not hold"]},
-    {"row": ["05", "Coverage is separate from Presence and Consistency taken together, on the same brands",
-             "Held (adjusted correlation {{P:DIS_JOINT}}, {{P:DIS_N}} brands)"]},
-    {"row": ["06", "A combined score of the three passes the pre-set limits",
+    {"row": ["05", "Brands that carry more identity are covered differently",
+             "Could not be tested: too few brands qualified ({{L:b.il.n}} against {{L:b.il.floor}} needed)"]},
+    {"row": ["06", "Discontinued car brands still appear in buying situations",
+             "Could not be tested: no answer named one ({{L:b.defunct.naming}} of {{L:b.defunct.answers}})"]},
+    {"row": ["07", "Coverage is separate from Presence and Consistency taken together, on the same brands",
+             "Held (adjusted correlation {{P:DIS_JOINT}}, likely range up to {{P:DIS_JOINT_CI_HI}}; {{P:DIS_N}} "
+             "brands)"]},
+    {"row": ["08", "A combined score of the three passes the pre-set limits",
              "{{P:CAL_N_PASS}} of {{P:CAL_N_CANDIDATES}} passed; the one selected is not adopted until Coverage is "
              "measured again"]},
     {"requires": ["RETEST_RUN"],
-     "row": ["07", "Coverage keeps its brand order over time",
+     "row": ["09", "Coverage keeps its brand order over time",
              "{{P:RETEST_SENTENCE}} (rank correlation {{P:RETEST_RHO}}, {{P:RETEST_N}} brands, {{P:RETEST_DAYS}} "
              "days apart)"]},
     {"requires": ["!RETEST_RUN"],
-     "row": ["07", "Coverage keeps its brand order over time", "Not yet measured"]},
+     "row": ["09", "Coverage keeps its brand order over time", "Not yet measured"]},
 ]
 
 LIMITS_HEAD = "Limitations"
@@ -210,7 +215,9 @@ LIMITS = [
     "brands were fixed in May 2026. Answers change between model versions.",
     "One set of situations per category, written by one procedure; the score depends on which situations are "
     "asked, and no buyer data weight them.",
-    "Only brands named often enough are rated; Coverage is read among registry brands only.",
+    "Only brands named often enough are rated; Coverage is read among registry brands only. The brands that carry "
+    "all three scores are mostly well-named ones, and Coverage is only moderately reliable, so a low correlation "
+    "among them is weaker evidence of a separate reading than it looks.",
     "{{P:CAL_BRIDGE_SENTENCE}}",
     "{{P:RETEST_SENTENCE}}",
     "Separate is not the same as valid: {{P:PRED_SENTENCE}}",
@@ -247,4 +254,4 @@ DISCLOSURES = {
                     "result was computed once by a locked scoring script from locked study files.",
 }
 
-CLOSING_STATEMENT = ["{{P:REPORT_HEADLINE}}"]
+CLOSING_STATEMENT = ["{{P:REPORT_HEADLINE}} {{P:REPORT_PROVISO}}"]

@@ -219,7 +219,7 @@ class TestRegisterRules(unittest.TestCase):
 
     def test_no_typed_number_in_report_or_site(self):
         allowed = {"0", "100", "50", "1.0", "2.0", "3.0", "4.0", "5.0", "5.2", "5.5", "6", "4", "2025", "2026",
-                   "10", "23", "01", "02", "03", "04", "05", "06", "07", "1.12", "1.19", "0.43"}
+                   "10", "23", "01", "02", "03", "04", "05", "06", "07", "08", "09", "1.12", "1.19", "0.43"}
         for doc in ({k: v for k, v in REPORT.items() if k not in ("TIER",)}, SITE):
             for s, _ in walk(doc):
                 bare = T.TOKEN.sub(" ", s)
@@ -242,6 +242,7 @@ class TestRegisterRules(unittest.TestCase):
                  r"\b\d\.\d (?:Release|release)", r"(?:Fable|Opus|Gemini) \d(?:\.\d)?", r"GPT-\d",
                  r"aias-\d\.\d-draft", r"\bEntry \d+\b", r"§\d+\.\d+",
                  r"R\^2", r"towards 50\b",                         # notation; Cov*'s scale midpoint (v1.12 §2.4)
+                 r"U\+[0-9A-F]{4}", r"(?m)^\d+\. ",                # character names; list item numbers
                  r"\b(?:4\.0|5\.0|6\.0)\b", r"26-132", r"\bth\b"]
         for p in strip:
             body = re.sub(p, " ", body)

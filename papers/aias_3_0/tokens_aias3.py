@@ -254,7 +254,25 @@ PENDING.update({
     "SQ_GATE": (_SQ, "sq_record_v1_12.json comparison.v1_12 paper_A_verdict", "gate primary and S-Q"),
     "SQ_TABLE": (_SQ, "sq_record_v1_12.json comparison, formatted", "Table 5"),
     "DEVIATIONS_LIST": ("I8_build", "## Entry headings of osf/aias_3_0/anchor/DEVIATIONS.md", "entries on record"),
-    "DEVIATIONS_NEXT": ("I8_build", "the next DEVIATIONS entry (section 11.3; written by another lane)", "entry ref"),
+    "DEVIATIONS_NEXT": ("I8_build", "DEVIATIONS Entry 2 (7db1ec4): section 11.3, runs did not overlap v0.46",
+                        "sentence on Entry 2"),
+    # reviewer round (Fable full-draft review, Sat 2026-11-28 ~10 pm)
+    "DIS_JOINT_CI_LO": (_DIS, "primary.bootstrap.intervals.R_adj.ci95[0]", "interval, lower"),
+    "DIS_PC_CI_LO": (_DIS, "primary.bootstrap.intervals.rho_Cov_P.ci95[0]", "interval"),
+    "DIS_PC_CI_HI": (_DIS, "primary.bootstrap.intervals.rho_Cov_P.ci95[1]", "interval"),
+    "DIS_CC_CI_LO": (_DIS, "primary.bootstrap.intervals.rho_Cov_C.ci95[0]", "interval"),
+    "DIS_CC_CI_HI": (_DIS, "primary.bootstrap.intervals.rho_Cov_C.ci95[1]", "interval"),
+    "PREC_SENTENCE": ("I0_release_prereg", "prereg/precision_aias_3_0.json rows at n = joint.n", "precision note"),
+    "ATTEN_SENTENCE": (_DIS, "aias_3_0_profile.csv in_U3, C_star", "attenuation limitation"),
+    "D4_SENTENCE": (_DIS, "primary.descriptives.D4_joint_on_U3 + profile max Cov*", "D4 by category"),
+    "SC_SENTENCE": (_DIS, "primary.sensitivities.SC.range", "leave-one-category-out ranges"),
+    "CAL_SC_SENTENCE": (_CAL, "primary.sensitivities.SC rows of the selected candidate", "K1 ranges under SC"),
+    "SA_NOTE": (_DIS, "profile Denon flags; S-COI excluded units in U3", "SA/S-COI note"),
+    "SQ_EXTRA_SENTENCE": (_SQ, "sq_record other characters, v114 check, H7 note; prereg §10.2 count", "S-Q extras"),
+    "SQ_TOL_FIRST": ("I8_build", "DEVIATIONS Entry 1, tolerance sequence (2)", "first tolerance tried"),
+    "CLASS_PROVISO": (_DIS, "CLASS.G3 -> 'provisional' parenthesis", "class proviso (paper)"),
+    "REPORT_PROVISO": (_DIS, "CLASS.G3 -> managerial proviso", "class proviso (report)"),
+    "REL_MEDIAN_NOTE": (_SQ, "v1.19 H32_SetSampling rel_median and splits (L tokens)", "median note (report)"),
 })
 
 # flags a content item may require (set in the values file at the data lock)

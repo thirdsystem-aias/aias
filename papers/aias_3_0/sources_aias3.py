@@ -108,6 +108,7 @@ LOCKED = {
     "b.floor.v": _j("v119_scored", V119, ["H34_Floor", "primary", "verdict"], "word"),
     "b.floor.resid": _j("v119_scored", V119, ["H34_Floor", "beyond_presence", "cliffs_delta_resid"], "r3m"),
     "b.defunct.answers": _j("v119_scored", V119, ["H34_Defunct_Occupancy", "answers"], "i0"),
+    "b.defunct.v": _j("v119_scored", V119, ["H34_Defunct_Occupancy", "verdict"], "word"),
     "b.defunct.naming": _j("v119_scored", V119, ["H34_Defunct_Occupancy", "answers_naming_defunct"], "i0"),
     "b.il.n": _j("v119_scored", V119, ["H35", "n"], "i0"),
     "b.il.floor": _t("v119_paper", P119, r"The pre-registered floor is (45) units", "word"),
