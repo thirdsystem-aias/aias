@@ -146,8 +146,8 @@ HYPOTHESIS_DETAILS = {
            "Any measure of agreement gets some stability from the questions themselves: "
            "with the answers to each question reassigned at random among the six models, the "
            "same comparison averages 0.44, and 95 of 100 tries stay below 0.585. Consistency "
-           "clears that line, so the stability belongs to the brands, not only to the "
-           "questions. Consistency's own figure was 0.74 over three weeks and 0.65 over five "
+           "clears that line, so the brands themselves account for part of the "
+           "stability. Consistency's own figure was 0.74 over three weeks and 0.65 over five "
            "months. A check for decay, run on the underlying agreement measure, was "
            "inconclusive: it detected no loss of stability but, with this many brands, could "
            "not rule out a moderate one."),
@@ -165,7 +165,7 @@ HYPOTHESIS_DETAILS = {
            "points against 30 for brands never named, a premium earned by chance. Rating Consistency only from six mentions "
            "removes it. The cost is coverage: 55, 54 and 54 of 112 brands were rated in "
            "May, June and November, between 38% and 58% by category. A brand below the "
-           "line is shown as not rated, not as inconsistent."),
+           "line is shown as not rated, which says nothing about its consistency."),
     "P5": ("Before the November data were scored, eight combined scores were fixed and "
            "tested on the May and June data against three conditions: keep Consistency "
            "separate, rank brands differently from Presence, and give no extra credit for "
@@ -205,6 +205,6 @@ CLOSING = (
     "often they name a brand was the first step. Knowing whether they agree is the second, "
     "and it turns out to be a different fact about the brand and, for the brands named "
     "often enough to rate, stable enough over five months to be worth tracking. Read "
-    "together, the two scores show not only how often a brand is in the AI shortlist, but "
+    "together, the two scores show how often a brand is in the AI shortlist, and "
     "how evenly."
 )

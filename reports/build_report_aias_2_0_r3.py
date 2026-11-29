@@ -68,6 +68,36 @@ from reportlab.pdfgen.canvas import Canvas  # noqa: E402
 
 content = r2.content
 AIAS_ROOT = r2.AIAS_ROOT
+
+# r4 voice redo (book voice guide v1.4; Pablo's go, Sun Nov 29, 2026, 1:55 pm): no em dashes, no
+# "not only ... but", no "X, not Y". The content module's own lines are rewritten there; the lines
+# below come from modules other reports share (r2 captions, tsboilerplate, the brand disclaimer), so
+# they are rewritten here, for this report only. Every number is unchanged.
+STATUS_SEP = ": "   # scored table and finding kickers: "SUPPORTED: 0.07, ..." (r2 joined with an em dash)
+content.HYPOTHESIS_SCORING["rows"] = [(i, p, s.replace(" — ", STATUS_SEP), k)
+                                      for i, p, s, k in content.HYPOTHESIS_SCORING["rows"]]
+VOICE_V14 = {
+    "caption_order": ("tries, so its stability is not only a product of the questions.",
+                      "tries, so the questions alone do not explain its stability."),
+    "about": ("brands compete not only for human attention but for inclusion within AI-generated outputs.",
+              "brands compete for human attention and also for inclusion within AI-generated outputs."),
+    "methodology": ("Construct validity — the correlation between AI Availability and consumer "
+                    "behavior — has not yet been established",
+                    "Construct validity, the correlation between AI Availability and consumer "
+                    "behavior, has not yet been established"),
+}
+
+
+def _voice(text: str, key: str) -> str:
+    old, new = VOICE_V14[key]
+    if text.count(old) != 1:
+        raise SystemExit(f"voice v1.4 rewrite '{key}': source text changed; check it by hand")
+    return text.replace(old, new)
+
+
+for _slot, _cap in list(r2.HERO_FIGURE_CAPTIONS.items()):
+    if VOICE_V14["caption_order"][0] in _cap:
+        r2.HERO_FIGURE_CAPTIONS[_slot] = _voice(_cap, "caption_order")
 CHART_DIR = AIAS_ROOT / "reports" / "figs" / "aias_2_0" / "report"
 # Charts redrawn for r3, source line only: chart 1 cited Methodology v1.9 as SSRN 7685126, which
 # SSRN declined; CLAUDE.md's SSRN rule (Nov 11, 2026) moves the AIAS 2.0 report to the
@@ -131,7 +161,7 @@ def _system_overview() -> str:
     text = r2.boilerplate.SYSTEM_OVERVIEW["medium"]
     if not text.startswith("The Third System describes") or text.count("Third System") != 1:
         raise SystemExit("SYSTEM_OVERVIEW changed; check the 'Third System' wording by hand")
-    return text.replace("The Third System describes", "Third System describes", 1)
+    return _voice(text.replace("The Third System describes", "Third System describes", 1), "about")
 
 
 # The closing page (statement, colophon, Indigo band with the report code) is ts_layout.closing_page();
@@ -194,7 +224,7 @@ def build(output: Path, code: str, chart_dir: Path = CHART_DIR, photo_id: str = 
     brand = t.brand
     findings = content.PATTERNS
     scoring = content.HYPOTHESIS_SCORING
-    verdicts = [row[2].split(" — ")[0] for row in scoring["rows"]]
+    verdicts = [row[2].split(STATUS_SEP)[0] for row in scoring["rows"]]
     wwm = content.WHAT_WE_MEASURED
     lim, nxt, clo = content.LIMITATIONS, content.WHATS_NEXT, content.CLOSING
 
@@ -206,7 +236,7 @@ def build(output: Path, code: str, chart_dir: Path = CHART_DIR, photo_id: str = 
     fd, base_pdf = tempfile.mkstemp(suffix=".pdf", prefix="aias20_r3_base_")
     os.close(fd)
     c = Canvas(base_pdf, pagesize=(t.page_w, t.page_h))
-    c.setTitle(f"{content.COVER['title']} — AIAS™ 2.0 synthesis")
+    c.setTitle(f"{content.COVER['title']}: AIAS™ 2.0 synthesis")  # r4 voice redo: no em dash
     c.setAuthor("Pablo Ulpiano González Castro")
     c.setSubject(RC.pdf_subject(code, PDF_SUBJECT))
     c.setKeywords(RC.pdf_keywords(code, "Third System", "AIAS 2.0", t.website))
@@ -221,7 +251,7 @@ def build(output: Path, code: str, chart_dir: Path = CHART_DIR, photo_id: str = 
     # 1 Cover (C2)
     g = L.cover_c2(c, t, photo_path=L.pool_photo(t, photo_id, cover="C2"), kicker=PRESENTATIONAL["cover_kicker"],
                    title=content.COVER["title"], deck=content.COVER["subtitle"],
-                   byline=PRESENTATIONAL["cover_byline"])
+                   byline=PRESENTATIONAL["cover_byline"], code=code)  # SY: night ground (464c9df)
     done("cover C2", g, note=f"photo {photo_id}")
 
     # 2 At a glance
@@ -311,6 +341,7 @@ def build(output: Path, code: str, chart_dir: Path = CHART_DIR, photo_id: str = 
     methodology_text = brand["disclaimers"]["methodology_standard"].replace(
         "(current: v0.3)", "(current: Presence v1.6; Consistency v1.8, v1.9)").replace(
         "Gonzalez Castro", "González Castro")
+    methodology_text = _voice(methodology_text, "methodology")
     cite = citation_text(code)
     overview = _system_overview()
     about = PRESENTATIONAL["about_heading"]
