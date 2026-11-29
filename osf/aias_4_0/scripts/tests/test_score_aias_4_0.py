@@ -13,6 +13,7 @@ import hashlib
 import io
 import json
 import math
+import os
 import subprocess
 import sys
 import tempfile
@@ -31,7 +32,7 @@ SUB13 = {v: k for k, v in S.CODER_SUB.items()}
 
 
 NAMED = {("v0.19", 15): "Denon", ("v0.20", 23): "Eucerin", ("v0.22", 21): "Chevrolet", ("v0.22", 22): "BMW",
-         ("v0.22", 23): "Bentley", ("v0.23", 23): "Jack Daniel's"}   # the COI keys S-COI / SA drop
+         ("v0.22", 23): "Bentley", ("v0.23", 20): "S03"}   # the COI keys S-COI / SA drop
 
 
 def all_keys():
@@ -52,7 +53,8 @@ def world(seed, w_all=0.0, w_cov=0.0, w_p=0.0, g_rated=None, c_rated=None, menti
         rated = g_rated is None or k in g_rated
         P, C, Cov = (float(np.clip(50 + 18 * lat[i], 0, 100)) for i in range(3))
         u = {"P": P, "C": C if (c_rated is None or k in c_rated) else None, "Cov": Cov,
-             "Cov_alt": float(np.clip(Cov + rng.normal() * 6, 0, 100)),
+             "Cov_shr": float(np.clip(Cov + rng.normal() * 6, 0, 100)),
+             "Cov_mid": float(np.clip(Cov + rng.normal() * 9, 0, 100)),
              "g": g if rated else int(rng.integers(0, 6)), "has_db": True, "house": False,
              "mentions": int(rng.integers(3, 40)) if mentions is None else mentions(k, rng)}
         u["o"] = min(o, u["g"])
@@ -88,6 +90,14 @@ class TestLockedCode(unittest.TestCase):
             self.assertEqual(S.LOADED[name]["git_blob"], S.LOCKED_CODE[name]["blob"])
             self.assertEqual(len(S.LOADED[name]["sha256"]), 64)
 
+    def test_aias_3_0_code_for_cov_shr_loads_at_its_pin(self):
+        # N5: Cov*_shr is built with AIAS 3.0's own code as it ran at 776099b (code only; no data read here)
+        m = S.load_locked("score_aias_3_0")
+        self.assertEqual(S.LOADED["score_aias_3_0"]["git_blob"], "ed3e07396ffda604024fdff7ff149e1a51027659")
+        self.assertTrue(S.LOADED["score_aias_3_0"]["commit"].startswith("776099b"))
+        self.assertEqual((m.FLOOR, m.KAPPA_FULL), (14, 14))
+        self.assertTrue(callable(m.cov_from_table) and callable(m.load_world))
+
     def test_seeds_as_section_2(self):
         self.assertEqual(S.SEEDS["H4_G_Joint"], 404001)
         self.assertEqual([S.SEEDS[n] for n in ("H4_G_P_U4", "H4_G_C_U4", "H4_G_Cov_U4")], [404002, 404003, 404004])
@@ -119,18 +129,25 @@ class TestCandidates(unittest.TestCase):
         self.assertEqual(fl[("v0.19", "b")], 100.0)
         self.assertEqual(S.g_floor_map(units, 3)[("v0.19", "a")], 25.0)
 
-    def test_cov_rules_pair(self):
-        self.assertEqual(S.cov_rules_from_3_0("FLOOR"), {"SEL": "FLOOR", "ALT": "SHRINK"})
-        self.assertEqual(S.cov_rules_from_3_0("SHRINK"), {"SEL": "SHRINK", "ALT": "FLOOR"})
-        with self.assertRaises(S.Halt):
-            S.cov_rules_from_3_0("MID")
+    def test_r1_coverage_inputs_are_released_cov_and_cov_shr(self):
+        # r1 section 4.3: Cov* as AIAS 3.0 released it, or Cov*_shr; never Cov*_mid; nothing depends on 3.0's selection
+        u = world(3)
+        self.assertEqual(S.COV_RULES, ("Cov*", "Cov*_shr"))
+        k = next(iter(u))
+        self.assertEqual(S.cov_candidate(u, "Cov*")[k], u[k]["Cov"])
+        self.assertEqual(S.cov_candidate(u, "Cov*_shr")[k], u[k]["Cov_shr"])
+        with self.assertRaises(KeyError):
+            S.cov_candidate(u, "Cov*_mid")
+        self.assertEqual(S.CANDIDATE_NAMES[0], "ADD4 | Cov* | G* FLOOR")
+        self.assertEqual(len(set(S.CANDIDATE_NAMES)), 8)
+        self.assertFalse(hasattr(S, "cov_rules_from_3_0"))
 
 
 class TestNotRatedNeverImputed(unittest.TestCase):
     def test_units_unchanged_and_sets_exclude_not_rated(self):
         u = world(7, g_rated=set(all_keys()[::2]), c_rated=set(all_keys()[::3]))
         before = copy.deepcopy(u)
-        S.calibration(u, S.cov_rules_from_3_0("FLOOR"), n_boot=0)
+        S.calibration(u, n_boot=0)
         c = core(u)
         self.assertEqual(u, before)                            # nothing written back, nothing filled in
         k4 = S.u4_keys(u)
@@ -223,8 +240,13 @@ class TestH6Carry(unittest.TestCase):
         c1 = core(u, h6={"rho": rho, "n": 33, "verdict": "MARGINAL", "keys": keys})
         self.assertEqual(c1["pairs"]["H4_G_Cov_U4"]["verdict"], "MARGINAL")
         self.assertIn("carried", c1["pairs"]["H4_G_Cov_U4"]["source"])
+        # r1 R1 (c): the carried statistic reproduces within 0.01 (strict); beyond it the run halts
+        c_in = core(u, h6={"rho": rho + 0.009, "n": 33, "verdict": "MARGINAL", "keys": keys})
+        self.assertIn("carried", c_in["pairs"]["H4_G_Cov_U4"]["source"])
         with self.assertRaises(S.Halt):
-            core(u, h6={"rho": rho + 1e-6, "n": 33, "verdict": "MARGINAL", "keys": keys})
+            core(u, h6={"rho": rho + 0.0101, "n": 33, "verdict": "MARGINAL", "keys": keys})
+        with self.assertRaises(S.Halt):
+            core(u, h6={"rho": rho, "n": 34, "verdict": "MARGINAL", "keys": keys})     # n exact
         c2 = core(u, h6={"rho": 0.0, "n": 33, "verdict": "MARGINAL", "keys": keys[1:]})   # other set: not carried
         self.assertEqual(c2["pairs"]["H4_G_Cov_U4"]["source"], "AIAS 4.0")
 
@@ -232,29 +254,83 @@ class TestH6Carry(unittest.TestCase):
 class TestCalibration(unittest.TestCase):
     def test_candidate_composite_reported_not_adopted(self):
         u = world(21)
-        out = S.calibration(u, S.cov_rules_from_3_0("FLOOR"), n_boot=0)
+        out = S.calibration(u, n_boot=0)
         self.assertEqual(out["n_candidates"], 8)
-        self.assertEqual(out["outcome"], "CANDIDATE COMPOSITE")
-        self.assertIsNotNone(out["selected"])
-        self.assertFalse(out["adopted"])
+        comp = out["composite"]
+        self.assertEqual(comp["outcome"], "CANDIDATE COMPOSITE")
+        self.assertIsNotNone(comp["selected"])
+        self.assertFalse(comp["adopted"])
+        self.assertEqual(comp["not_adopted_reason"], S.NOT_ADOPTED_REASON)
 
     def test_no_composite(self):
         u = world(22, w_p=0.97)                                # G* ranks brands as Presence does: K1_4 fails
-        out = S.calibration(u, S.cov_rules_from_3_0("FLOOR"), n_boot=0)
-        self.assertEqual(out["outcome"], "NO COMPOSITE")
-        self.assertIsNone(out["selected"])
+        out = S.calibration(u, n_boot=0)
+        comp = out["composite"]
+        self.assertEqual(comp["outcome"], "NO COMPOSITE")
+        self.assertIsNone(comp["selected"])
         self.assertTrue(all(not r["K1_4"]["pass"] for r in out["candidates"]))
-        self.assertIn(out["best_rho_A_P"]["candidate"], [r["candidate"] for r in out["candidates"]])
+        self.assertIn(comp["min_abs_rho_A_P"]["candidate"], S.CANDIDATE_NAMES)
 
     def test_ties_go_to_the_simpler_choice(self):
         u = world(23, t5_noise=0.0)                            # t5 = t4: every criterion is 1.0 -> all tied
-        out = S.calibration(u, S.cov_rules_from_3_0("FLOOR"), n_boot=0)
-        if all(r["passes_all"] for r in out["candidates"]):
-            self.assertEqual(out["selected"], "FLOOR+SEL+ADD4")
-        else:
-            passing = [r["candidate"] for r in out["candidates"] if r["passes_all"]]
-            order = ["+".join(c) for c in S.CANDIDATE_ORDER]
-            self.assertEqual(out["selected"], sorted(passing, key=order.index)[0])
+        comp = S.calibration(u, n_boot=0)["composite"]
+        passing = [r["candidate"] for r in S.calibration(u, n_boot=0)["candidates"] if r["passes_all"]]
+        self.assertEqual(comp["selected"]["candidate"], sorted(passing, key=S.CANDIDATE_NAMES.index)[0])
+        if len(passing) == 8:
+            self.assertEqual(comp["selected"]["candidate"], "ADD4 | Cov* | G* FLOOR")
+
+    def test_r1_tie_is_inclusive_and_order_is_floor_cov_add(self):
+        # r1 section 4.5: criterion >= best - 0.01 is tied (inclusive); FLOOR over SHRINK, Cov* over Cov*_shr,
+        # ADD4 over MOD4; a non-finite criterion cannot be selected
+        crit = {"ADD4 | Cov* | G* FLOOR": 0.80, "MOD4 | Cov* | G* FLOOR": 0.95, "ADD4 | Cov*_shr | G* FLOOR": 0.96,
+                "MOD4 | Cov*_shr | G* FLOOR": float("nan"), "ADD4 | Cov* | G* SHRINK": 0.97,
+                "MOD4 | Cov* | G* SHRINK": 0.90, "ADD4 | Cov*_shr | G* SHRINK": 0.90,
+                "MOD4 | Cov*_shr | G* SHRINK": 0.90}
+        rows = [{"candidate": S.cand_name(c), "low_count_rule_G": c[0], "coverage_input": c[1], "form": c[2],
+                 "partial_retest_A_t4_t5": {"rho_w": crit[S.cand_name(c)]}} for c in S.CANDIDATE_ORDER]
+        top, tied = S.select_tied(rows)
+        self.assertEqual(top, 0.97)
+        # 0.96 is exactly best - 0.01: tied (inclusive); 0.95 is not; FLOOR (Grounding) beats SHRINK first
+        self.assertEqual([r["candidate"] for r in tied], ["ADD4 | Cov*_shr | G* FLOOR", "ADD4 | Cov* | G* SHRINK"])
+        crit.update({"MOD4 | Cov*_shr | G* FLOOR": float("inf"), "ADD4 | Cov*_shr | G* FLOOR": 0.97,
+                     "ADD4 | Cov* | G* FLOOR": 0.965, "MOD4 | Cov* | G* FLOOR": 0.97})
+        rows = [dict(r, partial_retest_A_t4_t5={"rho_w": crit[r["candidate"]]}) for r in rows]
+        _, tied = S.select_tied(rows)                       # Cov* over Cov*_shr, then ADD4 over MOD4
+        self.assertEqual(tied[0]["candidate"], "ADD4 | Cov* | G* FLOOR")
+        self.assertNotIn("MOD4 | Cov*_shr | G* FLOOR", [r["candidate"] for r in tied])   # inf: not finite
+
+    def test_r3_selected_and_min_fields_no_best(self):
+        # r1 section 2.1 R3: composite.selected = {candidate, rho_A_P, criterion, n}; min_abs_rho_A_P labelled;
+        # CAL_RHO_AP and W1 name the selected candidate (CANDIDATE) or the smallest of the eight (NO COMPOSITE)
+        out = S.calibration(world(21), n_boot=0)
+        comp = out["composite"]
+        self.assertEqual(set(comp["selected"]), {"candidate", "rho_A_P", "criterion", "n"})
+        row = next(r for r in out["candidates"] if r["candidate"] == comp["selected"]["candidate"])
+        self.assertEqual(comp["selected"]["rho_A_P"], row["K2_4"]["rho_w"])
+        self.assertEqual(comp["selected"]["criterion"], row["partial_retest_A_t4_t5"]["rho_w"])
+        self.assertEqual(comp["min_abs_rho_A_P"]["label"], "smallest of the eight")
+        self.assertEqual(comp["min_abs_rho_A_P"]["value"],
+                         min(abs(r["K2_4"]["rho_w"]) for r in out["candidates"]))
+        self.assertEqual(out["CAL_RHO_AP"]["candidate"], comp["selected"]["candidate"])
+        self.assertEqual(out["CAL_RHO_AP"]["value"], abs(row["K2_4"]["rho_w"]))
+        self.assertIn(comp["selected"]["candidate"], out["W1_composite_sentence"])
+        self.assertEqual(S.forbidden_fields(out), [])
+        no = S.calibration(world(22, w_p=0.97), n_boot=0)
+        self.assertEqual(no["CAL_RHO_AP"]["basis"], "smallest of the eight")
+        self.assertEqual(no["CAL_RHO_AP"]["candidate"], no["composite"]["min_abs_rho_A_P"]["candidate"])
+        self.assertEqual(no["W1_composite_sentence"], S.W1["NO COMPOSITE"])
+        # a sentence naming another candidate refuses to be written
+        bad = copy.deepcopy(out)
+        other = next(c for c in S.CANDIDATE_NAMES if c != comp["selected"]["candidate"])
+        bad["W1_composite_sentence"] = S.W1["CANDIDATE COMPOSITE"].replace("[candidate]", other)
+        with self.assertRaises(S.Halt):
+            S.check_sentences(bad)
+        bad = copy.deepcopy(out)
+        bad["CAL_RHO_AP"]["candidate"] = other
+        with self.assertRaises(S.Halt):
+            S.check_sentences(bad)
+        self.assertEqual(S.forbidden_fields({"composite": {"best": 1}, "x": [{"stepped_up": 2}]}),
+                         ["composite.best", "x[0].stepped_up"])
 
     def test_k3_windfall(self):
         pos = {k: i for i, k in enumerate(all_keys())}
@@ -265,11 +341,36 @@ class TestCalibration(unittest.TestCase):
             elif v["mentions"] == 1:
                 v["P"], v["G"], v["C"], v["Cov"] = 10.0, 100.0, None, 100.0     # one mention buys a high score
         G4 = S.g_candidate(u, "FLOOR")
-        Cv = S.cov_candidate(u, "SEL")
+        Cv = S.cov_candidate(u, "Cov*")
         A = S.composite_map(u, G4, Cv, "ADD4")
         k3 = S.constraints4(u, G4, Cv, A)["K3_4"]
         self.assertFalse(k3["pass"])
         self.assertGreater(k3["dA"], k3["dP"] + 5)
+
+
+class TestR2Intervals(unittest.TestCase):
+    def test_interval_rule(self):
+        # r1 section 2.1 R2 (ii)-(iv): finite draws >= 9,500 of 10,000 -> percentile kept; else null with the label
+        ok = S.interval_r2({"ci95": [0.1, 0.2], "n_draws": 9500, "dropped_nonfinite": 500}, 10000, 404020)
+        self.assertEqual(ok["ci95"], [0.1, 0.2])
+        self.assertEqual((ok["n_draws"], ok["dropped_nonfinite"]), (9500, 500))
+        no = S.interval_r2({"ci95": [0.1, 0.2], "n_draws": 9499, "dropped_nonfinite": 501}, 10000, 404020)
+        self.assertIsNone(no["ci95"])
+        self.assertEqual(no["label"], "not computable (501 of 10,000 draws non-finite)")
+        z = S.interval_r2({"ci95": [0.0, 0.3], "n_draws": 10, "dropped_nonfinite": 0}, 10, 1, draws_at_zero=4)
+        self.assertAlmostEqual(z["share_of_draws_at_0"], 0.4)
+        self.assertTrue(z["report_only"])
+
+    def test_joint_and_pair_intervals_on_u4(self):
+        u = world(31)
+        c = S.dissociation_core(u, S.PRIMARY_SEEDS, 0, 40, True, None)
+        iv = c["H4_G_Joint"]["interval"]
+        self.assertEqual(iv["seed"], 404020)
+        self.assertIn("share_of_draws_at_0", iv)
+        self.assertEqual(iv["n_draws"] + iv["dropped_nonfinite"], 40)
+        for t in c["pairs"].values():
+            self.assertEqual(set(t["interval"]) >= {"ci95", "n_draws", "dropped_nonfinite"}, True)
+        self.assertEqual(S.forbidden_fields(c), [])
 
 
 class TestGateAndSQ(unittest.TestCase):
@@ -341,7 +442,20 @@ def _fmt(v):
     return "" if v is None else repr(float(v))
 
 
-def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3):
+def _sha(b):
+    return hashlib.sha256(b if isinstance(b, bytes) else b.encode("utf-8")).hexdigest()
+
+
+def _blob(b):
+    b = b if isinstance(b, bytes) else b.encode("utf-8")
+    return hashlib.sha1(b"blob %d\0" % len(b) + b).hexdigest()
+
+
+PREREG_TEXT = "synthetic pre-registration (r1 stand-in)\n"
+
+
+def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=None, cov_shr_tamper=False,
+              t5_first_call=None, lock_text=PREREG_TEXT, late_stage1=False):
     """Scratch repository: synthetic t4 S1 answers, v1.13-style verdicts computed with v1.13's own functions, v1.12 /
     AIAS 3.0 / v0.45 / v1.22 files with the configured paths, a locked pre-registration tag and anchor."""
     root = Path(tmp)
@@ -351,9 +465,13 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3):
     cfg = copy.deepcopy(S.CONFIG)
     for k in ("v1.22", "v1.13", "v1.12", "v0.45", "preview", "sq"):
         cfg[k]["ref"] = "inputs"
+    cfg["sq"]["v112_ref"] = "inputs"
     cfg["v0.42"]["raw_ref"] = cfg["v0.42"]["scored_ref"] = "inputs"
     cfg["v1.22"]["g_stats_t5"] = "osf/methodology/v1_22/outputs/stage1/g_stats_t5_synthetic.csv"
     cfg["v1.22"]["g_star_pool"] = "osf/methodology/v1_22/outputs/stage1/g_star_pool_synthetic.csv"
+    cfg["u4_expected"] = None                       # the U4 = 32 guard has its own test
+    cfg["process_list"] = (lambda: list(procs)) if procs is not None else (lambda: [])
+    cfg["prereg_text"]["git_blob"] = _blob(PREREG_TEXT)
     rng = np.random.default_rng(seed)
     keys = all_keys()
     for name in ("score_v1_13", "score_v1_12"):        # the pinned scorers at the paths the readers blob-check
@@ -397,29 +515,41 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3):
         (Path(d) / "m.csv").write_text(map_csv, encoding="utf-8")
         classes, units13 = V13.load_classes(Path(d) / "c.md"), V13.load_brand_domains(Path(d) / "m.csv")
     stats = S.g_pipeline(records, [dict(zip(hdr, map(str, r))) for s in coded.values() for r in s], units13, classes, N3)
-    # Cov*, P, C* (v1.12 unit table = AIAS 3.0 profile; parity (c) holds by construction)
+    # v1.12 unit table (and its S-Q copy) and AIAS 3.0's profile (parity (c) holds by construction)
     P = {k: float(rng.uniform(0, 100)) for k in keys}
     C = {k: (float(rng.uniform(40, 100)) if rng.uniform() < 0.7 else None) for k in keys}
     cov = {k: (float(rng.uniform(20, 80)) if rng.uniform() < 0.6 else None) for k in keys}
     cov_shr = {k: (cov[k] if cov[k] is not None else float(rng.uniform(40, 60))) for k in keys}
+    cov_mid = {k: (None if cov[k] is None else float(np.clip(cov[k] + rng.normal() * 5, 0, 100))) for k in keys}
     ment = {k: int(rng.integers(0, 30)) for k in keys}
-    _put(root, cfg["v1.12"]["unit_table"], _csv(
-        ["substrate", "brand", "cov_star", "rated", "cov_star_N3", "P_comparator", "C_star_comparator",
-         "t4_mentions_N3_S0"],
-        [[c, b, _fmt(cov[(c, b)]), int(cov[(c, b)] is not None), _fmt(cov[(c, b)]), _fmt(P[(c, b)]), _fmt(C[(c, b)]),
-          ment[(c, b)]] for c, b in keys]))
+    v112_csv = _csv(
+        ["substrate", "brand", "cov_star", "rated", "cov_star_mid_S8", "cov_star_N3", "P_comparator",
+         "C_star_comparator", "t4_mentions_N3_S0"],
+        [[c, b, _fmt(cov[(c, b)]), int(cov[(c, b)] is not None), _fmt(cov_mid[(c, b)]), _fmt(cov[(c, b)]),
+          _fmt(P[(c, b)]), _fmt(C[(c, b)]), ment[(c, b)]] for c, b in keys])
+    _put(root, cfg["v1.12"]["unit_table"], v112_csv)
+    _put(root, cfg["sq"]["v112_unit_table"], v112_csv)
     s30 = cfg["aias_3_0"]
-    prof = _csv(["substrate", "brand", "P", "C_star", "cov_star", "cov_star_shr", "t4_mentions_N3_S0"],
-                [[c, b, _fmt(P[(c, b)]), _fmt(C[(c, b)]), _fmt(cov[(c, b)]), _fmt(cov_shr[(c, b)]), ment[(c, b)]]
-                 for c, b in keys])
+    prof = _csv(["substrate", "brand", "P", "C_star", "Cov_star", "P_defined", "C_rated", "Cov_rated", "in_U3",
+                 "label"],
+                [[c, b, _fmt(P[(c, b)]), _fmt(C[(c, b)]), _fmt(cov[(c, b)]), 1, int(C[(c, b)] is not None),
+                  int(cov[(c, b)] is not None), 0, "synthetic"] for c, b in keys])
+    cal30 = json.dumps({"primary": {"composite": {
+        "verdict": "CANDIDATE COMPOSITE", "selected": "ADD3 | Cov* | SHRINK", "adopted": False,
+        "sentence": "One combined score (ADD3 | Cov* | SHRINK) passed (synthetic)."}}})
+    dis30 = json.dumps({"CLASS": {"class": class30, "G2": "CONFIRMED", "G3": "not issued"}})
     _put(root, s30["profile"], prof)
-    _put(root, s30["sq_profile"], prof)
-    _put(root, s30["calibration"], json.dumps({"selected": None, "outcome": "NO COMPOSITE"}))
-    _put(root, s30["dissociation"], json.dumps({"class": class30}))
+    _put(root, s30["calibration"], cal30)
+    _put(root, s30["dissociation"], dis30)
+    cfg["aias_3_0"]["sha256"] = {"profile": _sha(prof), "calibration": _sha(cal30), "dissociation": _sha(dis30)}
+    shr_map = {k: cov_shr[k] for k in keys}
+    flo_map = {k: (cov[k] + (1e-6 if cov_shr_tamper and cov[k] is not None else 0.0)) if cov[k] is not None else None
+               for k in keys}
+    cfg["cov_shr_provider"] = lambda root_, cfg_, coding: {"Cov_shr": shr_map, "Cov_floor_rebuilt": flo_map,
+                                                           "source": {"code": "synthetic stub", "coding": coding}}
     # v1.13 verdict file, with H6 computed by v1.13's functions on (G*, Cov*_N3)
     gs = V13.gstar_map(stats)
     cov13 = {(SUB13[c], b): cov[(c, b)] for c, b in keys}
-    pk, x, y, g, info = V13.paired(gs, cov13)
     leg = V13.sep_leg(gs, cov13, 113006, 0, 0)
     units_doc = {f"{k[0]}|{k[1]}": dict(v, house_portal_domain=(k == ("v20", "B05"))) for k, v in stats.items()}
     if tamper_gstar:
@@ -444,19 +574,23 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3):
     _put(root, cfg["v1.22"]["g_star_t5"], _csv(["substrate", "brand", "value"], rows_g5))
     _put(root, cfg["v1.22"]["g_stats_t5"], _csv(["substrate", "brand", "g", "o"], rows_go))
     _put(root, cfg["v1.22"]["g_star_pool"], _csv(["substrate", "brand", "value"], rows_pool))
-    _put(root, cfg["v1.22"]["stage1"], json.dumps({
+    stage1 = json.dumps({
         "phase": "v1.22", "stage": 1, "status": "RUN", "prereg_tag": cfg["v1.22"]["lock_tag"],
         "verdicts": {"GB": gb, "HB1": "CONFIRMED", "HB2": "CONFIRMED", "HB3": "UNDETERMINED", "HB4": "CONFIRMED"},
-        "results": {"HB2": {"rho_pw": 0.61, "n": 38}}}))
+        "results": {"HB2": {"rho_pw": 0.61, "n": 38}}})
+    if not late_stage1:
+        _put(root, cfg["v1.22"]["stage1"], stage1)
     _put(root, cfg["preview"]["results"], json.dumps({"K": ["P", "C", "Cov"], "descriptive_marginal_pairs": {
         "PxG": {"rho": 0.2, "n": 40, "verdict": "CONFIRMED"}, "CovxG": {"rho": -0.3, "n": 33, "verdict": "MARGINAL"}}}))
+    if t5_first_call:
+        _put(root, cfg["v0.45"]["t5_raw"], json.dumps({"call_id": "t5-1", "started_utc": t5_first_call}) + "\n")
     _git(root, "add", "-A")
     _git(root, "commit", "-q", "-m", "synthetic inputs")
     _git(root, "tag", "inputs")
     _git(root, "tag", s30["ref"])
     # the lock: pre-registration, manifest, tag, then the anchor naming the tag's commit
-    pre, dev = f"{S.PHASE_DIR}/prereg/PRE_REGISTRATION_aias_4_0.md", cfg["deviations"]
-    _put(root, pre, "synthetic pre-registration\n")
+    pre, dev = cfg["prereg_text"]["path"], cfg["deviations"]
+    _put(root, pre, lock_text)
     _put(root, dev, "Entry 0\n")
     man = "".join(f"{hashlib.sha256((root / f).read_bytes()).hexdigest()}  {f}\n" for f in sorted([pre, dev]))
     _put(root, cfg["manifest"], man)
@@ -467,7 +601,20 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3):
                                           "lock_manifest_sha256": hashlib.sha256(man.encode()).hexdigest()}))
     _git(root, "add", "-A")
     _git(root, "commit", "-q", "-m", "anchor")
+    if late_stage1:                                   # v1.22's Stage 1 committed after the lock (as GB will be)
+        _put(root, cfg["v1.22"]["stage1"], stage1)
+        _git(root, "add", "-A")
+        subprocess.run(["git", "-C", str(root), "commit", "-q", "-m", "stage 1"], check=True, capture_output=True,
+                       env=dict(os.environ, GIT_COMMITTER_DATE="2030-01-01T00:00:00+00:00",
+                                GIT_AUTHOR_DATE="2030-01-01T00:00:00+00:00"))
+        _git(root, "tag", "stage1")
+        cfg["v1.22"]["ref"] = "stage1"
     return root, cfg
+
+
+def _outputs(root, cfg):
+    od = root / cfg["out_dir"]
+    return sorted(str(p.relative_to(od)) for p in od.rglob("*") if p.is_file()) if od.exists() else []
 
 
 class TestRuns(unittest.TestCase):
@@ -475,22 +622,36 @@ class TestRuns(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             root, cfg = make_repo(d)
             cal = S.run("calibration", root, cfg, n_perm=30, n_boot=30)
-            self.assertIn(cal["outcome"], ("NO COMPOSITE", "CANDIDATE COMPOSITE"))
+            self.assertIn(cal["composite"]["outcome"], ("NO COMPOSITE", "CANDIDATE COMPOSITE"))
             self.assertEqual(len(cal["candidates"]), 8)
             self.assertTrue(cal["checks"]["MQ_Parity"]["ok"])
             self.assertEqual(cal["checks"]["MQ_Gate"]["GB"], "PASS")
             self.assertTrue(cal["checks"]["MQ_Blind"]["ok"])
+            self.assertEqual(cal["checks"]["MQ_PreT5"]["case"], "before")
+            self.assertTrue(cal["checks"]["MQ_Concurrent"]["ok"])
+            self.assertEqual(cal["W1_AIAS_3_0"]["sentence"], "One combined score (ADD3 | Cov* | SHRINK) passed (synthetic).")
+            self.assertEqual(cal["S_Q"]["status"], "computed (rows); selection not computed")
+            self.assertEqual(S.forbidden_fields(cal), [])
             log = json.loads((root / cfg["out_dir"] / "inputs_read_aias_4_0_calibration.json").read_text())
             self.assertTrue(all(len(v["sha256"]) == 64 and len(v["git_blob"]) == 40 for v in log["inputs"].values()))
+            self.assertEqual(log["prereg_implemented"], S.PREREG_IMPLEMENTED)
             dis = S.run("dissociation", root, cfg, n_perm=30, n_boot=30)
             self.assertIn(dis["class"]["class"], ("A", "B", "C", "U"))
             self.assertEqual(dis["S_Q"]["status"], "computed")
             self.assertEqual(dis["S_Q"]["coding_sensitive"], [])        # identical S-Q tables: no label moves
+            self.assertEqual(dis["S_Q"]["U4_n_SQ"], dis["U4"]["n"])
             self.assertGreater(dis["S_Q"]["curly_only_S1_answers"]["Paula's Choice"]["total"], 0)
             self.assertTrue(dis["G4_preview_rows"]["issued"])
             self.assertNotIn("status", dis["sensitivities"]["SG"])
+            self.assertNotIn("status", dis["sensitivities"]["SJ"])
+            self.assertTrue(dis["checks"]["MQ_SQ4"]["ok"])
+            self.assertEqual(S.forbidden_fields(dis), [])
             cl = S.run("class", root, cfg)
             self.assertEqual(cl["class"]["class"], dis["class"]["class"])
+            self.assertEqual(cl["CAL_RHO_AP"], cal["CAL_RHO_AP"])
+            for doc in (cal, dis, cl):
+                self.assertEqual(doc["prereg_implemented"]["version"], "r1")
+                self.assertEqual(doc["prereg_implemented"]["text_commit"], "f6c022a47b7d6403f1d3806b921142326e5ac6bc")
             for mode in ("calibration", "dissociation", "class"):
                 with self.assertRaises(S.Refused):
                     S.run(mode, root, cfg, n_perm=10, n_boot=10)
@@ -501,7 +662,8 @@ class TestRuns(unittest.TestCase):
                 root, cfg = make_repo(d, gb=gb)
                 with self.assertRaises(S.Refused):
                     S.run("calibration", root, cfg, n_perm=10, n_boot=10)
-                self.assertFalse((root / cfg["out_dir"]).exists())       # nothing written, nothing computed
+                # nothing computed: only the MQ_Concurrent record (section 2.1 R4) is in outputs/
+                self.assertTrue(all(p.startswith("mq_concurrent/") for p in _outputs(root, cfg)))
 
     def test_parity_failure_halts_before_any_statistic(self):
         with tempfile.TemporaryDirectory() as d:
@@ -521,11 +683,222 @@ class TestRuns(unittest.TestCase):
             with self.assertRaises(S.Refused) as cm:
                 S.run("calibration", root, cfg, n_perm=10, n_boot=10)
             self.assertIn("MQ_Lock", str(cm.exception))
+            self.assertEqual(_outputs(root, cfg), [])                 # refused before the lock: nothing written
         with tempfile.TemporaryDirectory() as d:
             root, cfg = make_repo(d, class30="C")
             with self.assertRaises(S.Refused) as cm:
                 S.run("dissociation", root, cfg, n_perm=10, n_boot=10)
             self.assertIn("G5", str(cm.exception))
+
+    def test_no_tag_refuses_and_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d)
+            _git(root, "tag", "-d", cfg["prereg_tag"])
+            with self.assertRaises(S.Refused):
+                S.run("dissociation", root, cfg, n_perm=10, n_boot=10)
+            self.assertEqual(_outputs(root, cfg), [])
+
+
+class TestR1Changes(unittest.TestCase):
+    """One test (or more) per rule changed r0 -> r1, synthetic only."""
+
+    def test_prereg_version_recorded_and_locked_text_must_match(self):
+        self.assertEqual(S.PREREG_IMPLEMENTED["version"], "r1")
+        self.assertEqual(S.PREREG_IMPLEMENTED["git_blob"], "218e013537b34281fca17610ec060f2c341d5602")
+        self.assertEqual(S.CONFIG["prereg_text"]["git_blob"], S.PREREG_IMPLEMENTED["git_blob"])
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d, lock_text="a locked text that is not r1\n")
+            with self.assertRaises(S.Refused) as cm:
+                S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertIn("bring the scorer to the locked text", str(cm.exception))
+            self.assertEqual(_outputs(root, cfg), [])
+
+    def test_r1_repro_rule_tolerances(self):
+        rp = S.Repro()
+        rp.score("a", 1.0, 1.0 + 5e-10)
+        rp.stat("b", 0.3, 0.3 + 0.004537810711995299)        # AIAS 3.0's largest v1.12 difference: passes, listed
+        self.assertEqual(rp.bad, [])
+        self.assertEqual([w["path"] for w in rp.within], ["b"])
+        rp.score("c", 1.0, 1.0 + 2e-9)
+        rp.stat("d", 0.3, 0.31)
+        rp.exact("e", 33, 32)
+        rp.score("f", None, 1.0)
+        self.assertEqual(len(rp.bad), 4)
+        self.assertEqual(S.REPRO_RULE_4["per_unit_scores_and_counts_abs_diff_le"], 1e-9)
+        self.assertEqual(S.REPRO_RULE_4["statistics_abs_diff_lt"], 0.01)
+
+    def test_r1_pinned_3_0_files_and_cov_shr_parity(self):
+        with tempfile.TemporaryDirectory() as d:          # a 3.0 output that differs from its pin halts
+            root, cfg = make_repo(d)
+            cfg["aias_3_0"]["sha256"]["profile"] = "0" * 64
+            with self.assertRaises(S.Halt) as cm:
+                S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertIn("SHA-256", str(cm.exception))
+        with tempfile.TemporaryDirectory() as d:          # 3.0's rebuilt Cov* 1e-6 away from the released one
+            root, cfg = make_repo(d, cov_shr_tamper=True)
+            with self.assertRaises(S.Halt) as cm:
+                S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertIn("Cov*_shr source", str(cm.exception))
+        self.assertEqual(S.CONFIG["aias_3_0"]["sha256"]["profile"],
+                         "4dfbc915a229ef3a43313577dd111999c28252385d8db50e2f849e09d7fb77af")
+        self.assertEqual(S.CONFIG["aias_3_0"]["columns"], {"P": "P", "C": "C_star", "Cov": "Cov_star"})
+
+    def test_r1_profile_flags_exact(self):
+        class Rd:
+            def __init__(self, text):
+                self.b = text.encode()
+
+            def read(self, ref, path):
+                return self.b
+        s = copy.deepcopy(S.CONFIG["aias_3_0"])
+        s["sha256"] = {}
+        hdr = "substrate,brand,P,C_star,Cov_star,P_defined,C_rated,Cov_rated\n"
+        good = S.read_3_0_profile(Rd(hdr + "v0.19,A,50.0,,40.0,1,0,1\n"), s)
+        self.assertEqual(good[("v0.19", "A")]["C"], None)
+        self.assertEqual(good[("v0.19", "A")]["Cov"], 40.0)
+        with self.assertRaises(S.Halt):                     # a value where the flag says NOT RATED
+            S.read_3_0_profile(Rd(hdr + "v0.19,A,50.0,60.0,40.0,1,0,1\n"), s)
+
+    def test_r4_mq_concurrent(self):
+        procs = [(1, 0, "/sbin/launchd"), (100, 1, "zsh -ic python3 score_aias_4_0.py --calibration"),
+                 (101, 100, "python3 osf/aias_4_0/scripts/score_aias_4_0.py --calibration"),
+                 (200, 1, "python3 osf/v45/scripts/acquire_v0_45.py --collect"),
+                 (300, 1, "python3 judge_t5_v1_21.py --run"), (400, 1, "python3 score_aias_3_0.py --dissociation"),
+                 (500, 1, "python3 osf/methodology/v1_22/scripts/reaudit_v1_22.py"), (600, 1, "vim notes.md")]
+        r = S.mq_concurrent(procs, own_pid=101)
+        self.assertEqual(sorted(m["pid"] for m in r["matches"]), [200, 300, 400, 500])   # self and parent ignored
+        self.assertFalse(r["ok"])
+        self.assertEqual(set(r["patterns"]), set(S.CONCURRENT_PATTERNS))
+        self.assertTrue(S.mq_concurrent(procs[:3] + procs[-1:], own_pid=101)["ok"])
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d, procs=[(os.getpid(), 1, "python3 -m unittest"),
+                                            (7, 1, "python3 acquire_v1_22.py")])
+            with self.assertRaises(S.Refused) as cm:
+                S.run("dissociation", root, cfg, n_perm=10, n_boot=10)
+            self.assertIn("MQ_Concurrent", str(cm.exception))
+            rec = [p for p in _outputs(root, cfg) if p.startswith("mq_concurrent/")]
+            self.assertEqual(len(rec), 1)
+            self.assertEqual(len(_outputs(root, cfg)), 1)       # nothing else written
+            body = json.loads((root / cfg["out_dir"] / rec[0]).read_text())
+            self.assertEqual(body["matches"][0]["pid"], 7)
+            self.assertIn("utc", body)
+
+    def test_r5_below_floor_printed_and_listed_apart(self):
+        # U4's counted shape 9 / 5 / 8 / 5 / 5: every SC row leaves <= 27 units -> UNDETERMINED by construction
+        per = {"v0.19": 9, "v0.20": 5, "v0.21": 8, "v0.22": 5, "v0.23": 5}
+        g_rated = {(c, f"B{j:02d}") for c, n in per.items() for j in range(n)}
+        u = world(41, g_rated=g_rated)
+        c = core(u)
+        self.assertEqual(c["U4"]["n"], 32)
+        sens = S.sensitivities(u, {"rows": []}, n_perm=0)
+        for cat, row in sens["SC"].items():
+            j = row["H4_G_Joint"]
+            self.assertEqual(j["verdict"], "UNDETERMINED")
+            self.assertEqual(j["label"], S.BELOW_FLOOR_LABEL)
+            self.assertTrue(S._f(j["R_adj"]))                    # still computed: n - c - 3 >= 1
+            for t in row["pairs"].values():
+                self.assertEqual(t["verdict"], "UNDETERMINED")
+                self.assertTrue(S._f(t["rho_w"]))
+                self.assertEqual(t["label"], S.BELOW_FLOOR_LABEL)
+        ch = S.verdict_changes(S._brief(c, {"rows": []}), sens)
+        sc = [x for x in ch if x["sensitivity"].startswith("SC") and x["test"] != "class"]
+        if c["H4_G_Joint"]["verdict"] != "UNDETERMINED":
+            self.assertTrue(sc)
+        self.assertTrue(all(x["kind"] == "UNDETERMINED by the floor" for x in sc))
+        self.assertEqual(S.joint_descriptive({}, [])["descriptive_note"], "R_adj not computable (n - c - 3 = -3)")
+
+    def test_u4_below_floor_joint_prints_r_adj(self):
+        per = {"v0.19": 10, "v0.20": 5, "v0.21": 8, "v0.22": 5, "v0.23": 5}
+        g_rated = {(c, f"B{j:02d}") for c, n in per.items() for j in range(n)}
+        u = world(5, g_rated=g_rated, c_rated=set(all_keys()) - {("v0.20", "B00")})
+        j = core(u)["H4_G_Joint"]
+        self.assertEqual((j["verdict"], j["n"], j["categories"]), ("UNDETERMINED", 28, 4))
+        self.assertTrue(S._f(j["R_adj"]))
+        self.assertIsNone(j["p_perm"])
+        self.assertIn("0.766", j["precision_note"])
+
+    def test_mq_pret5_cases(self):
+        f = S.mq_pret5
+        self.assertEqual(f("2026-12-02T20:00:00-06:00", "2026-12-03T06:00:05+00:00", None, None)["case"], "before")
+        self.assertEqual(f("2026-12-02T20:00:00-06:00", None, None, None)["case"], "before")
+        r = f("2026-12-03T08:00:00+00:00", "2026-12-03T06:00:05Z", "2026-12-08T00:00:00Z", "2026-12-06T12:00:00Z")
+        self.assertEqual((r["case"], r["label"]), ("after_unscored", S.T5_LABELS["after_unscored"]))
+        r = f("2026-12-07T08:00:00+00:00", "2026-12-03T06:00:05Z", None, "2026-12-06T12:00:00Z")
+        self.assertEqual(r["case"], "after_scored")
+        with tempfile.TemporaryDirectory() as d:             # a late tag refuses until DEVIATIONS names MQ_PreT5
+            root, cfg = make_repo(d, t5_first_call="2026-01-01T00:00:00Z", late_stage1=True)
+            with self.assertRaises(S.Refused) as cm:
+                S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertIn("MQ_PreT5", str(cm.exception))
+            with open(root / cfg["deviations"], "a", encoding="utf-8") as fh:
+                fh.write("Entry 1: MQ_PreT5 times (synthetic)\n")
+            cal = S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertEqual(cal["checks"]["MQ_PreT5"]["case"], "after_unscored")
+            self.assertEqual(cal["candidates"][0]["partial_retest_A_t4_t5"]["label"], S.T5_LABELS["after_unscored"])
+        with tempfile.TemporaryDirectory() as d:             # after a scored commit: --calibration refuses (Q1)
+            root, cfg = make_repo(d, t5_first_call="2026-01-01T00:00:00Z")
+            with open(root / cfg["deviations"], "a", encoding="utf-8") as fh:
+                fh.write("Entry 1: MQ_PreT5 times (synthetic)\n")
+            # v1.22's Stage 1 (in the synthetic inputs) was committed before the tag
+            with self.assertRaises(S.Refused) as cm:
+                S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertIn("split-half", str(cm.exception))
+
+    def test_u4_count_other_than_32_needs_a_deviations_entry(self):
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d)
+            cfg["u4_expected"] = 32
+            with self.assertRaises(S.Refused) as cm:
+                S.run("dissociation", root, cfg, n_perm=10, n_boot=0)
+            msg = str(cm.exception)
+            self.assertIn("section 5.1", msg)
+            n = int(msg.split("U4 = ")[1].split(",")[0])
+            self.assertNotEqual(n, 32)
+            self.assertFalse((root / cfg["out_dir"] / cfg["out_names"]["dissociation"]).exists())
+            with open(root / cfg["deviations"], "a", encoding="utf-8") as fh:
+                fh.write(f"Entry 1: U4 = {n} (synthetic)\n")
+            dis = S.run("dissociation", root, cfg, n_perm=10, n_boot=0)
+            self.assertTrue(dis["checks"]["U4_count"]["logged_in_DEVIATIONS"])
+            self.assertEqual(dis["U4"]["counted_r0b"], 32)
+
+    def test_g4_status_when_preview_puts_g_into_k(self):
+        g4 = S.preview_rows({"K": ["P", "C", "Cov", "G"], "S_tests": {"PxG": {"rho": 0.9, "n": 40}},
+                             "I_tests": {"G": {"R_adj": 0.4}}, "status": {"G": "PARTLY DISTINCT"}})
+        self.assertTrue(g4["G_in_K"])
+        c = S.classify("CONFIRMED", "CONFIRMED", g4["rows"], g4["status_G"], True)
+        self.assertEqual(c["class"], "B")                  # PARTLY DISTINCT -> B; the S-test row is not class-bearing
+        self.assertEqual(S.classify("CONFIRMED", "CONFIRMED", [], "NOT DISTINCT", True)["class"], "C")
+        self.assertEqual(S.classify("UNDETERMINED", "CONFIRMED", [], "PARTLY DISTINCT", True)["class"], "U")
+        self.assertEqual(S.classify("CONFIRMED", "CONFIRMED", [], "DISTINCT", True)["class"], "A")
+        self.assertEqual(S.classify("CONFIRMED", "CONFIRMED", [], "NOT DISTINCT", False)["class"], "A")
+
+    def test_sj_is_cov_mid(self):
+        u = world(51)
+        s = S.sensitivities(u, {"rows": []}, n_perm=0)["SJ"]
+        swapped = {k: dict(v, Cov=v["Cov_mid"]) for k, v in u.items()}
+        self.assertEqual(s["pairs"]["H4_G_Cov_U4"]["rho_w"],
+                         S._brief(S.dissociation_core(swapped, S._seed_all(S.SENS_SEEDS["SJ"]), 0), {"rows": []})
+                         ["pairs"]["H4_G_Cov_U4"]["rho_w"])
+        self.assertIn("Cov*_mid", s["note"])
+
+    def test_coi_key_and_g5_reader(self):
+        self.assertIn(("v0.23", "S03"), S.COI_UNITS)
+        self.assertNotIn(("v0.23", "Jack Daniel's"), S.COI_UNITS)
+        u = world(52)
+        self.assertEqual(S.sensitivities(u, {"rows": []}, n_perm=0)["S-COI"]["U4_n"],
+                         core({k: v for k, v in u.items() if k not in set(S.COI_UNITS)})["U4"]["n"])
+
+    def test_sq_block_mq_sq4_refusal_keeps_primary(self):
+        u = world(53)
+        prim = S._brief(core(u), {"rows": []})
+        r = S.sq_block(None, prim, {"rows": []}, 0, None, "MQ_SQ4: G*_t4 does not reproduce")
+        self.assertEqual(r["status"], "refused (MQ_SQ4)")
+        r = S.sq_block(u, prim, {"rows": []}, 0, None)
+        self.assertEqual((r["status"], r["U4_n_SQ"], r["coding_sensitive"]), ("computed", prim["U4_n"], []))
+        self.assertTrue(r["both_waves_mapped_together"])
+        self.assertIn("not computed", S._sq_t5_status({"v0.45_sq": None}))
+        with self.assertRaises(S.Halt):
+            S._sq_t5_status({"v0.45_sq": {"ref": "x"}})
 
 
 if __name__ == "__main__":
