@@ -31,7 +31,8 @@ REPORT_PATH = "osf/v46/stage2/stage2_manuscript_r1_final.md"
 SHAS = {LEDGER_PATH: "658907c724ab7dd3534e469f765e9790dbd7a70178a3651a227bfbd8768ec767",
         SCORER_PATH: "a2efd8a6382969a61a6cef7f1e40c3fcba2a0688469c8271e7ac25b655805363",
         REPORT_PATH: "8c00cf4b59d344151cccbe5d96fefbb3b9d69b1b56b1e9c5d754645dbf4629ba"}
-PROV_OUT = ROOT / "reports/briefs/v0_46/brief_v0_46_provenance.json"
+# r2 writes its own provenance file; r1's (brief_v0_46_provenance.json, on OSF beside the r1 PDF) is kept as it is
+PROV_OUT = ROOT / "reports/briefs/v0_46/brief_v0_46_r2_provenance.json"
 MODELS = ("claude-fable-5-2", "gemini-4-carbon", "gpt-6.2-astra")
 MNAME = {"claude-fable-5-2": "Claude Fable 5.2", "gemini-4-carbon": "Gemini 4 Carbon", "gpt-6.2-astra": "GPT-6.2 Astra"}
 CATS = ("skincare", "cosmetics", "cars", "spirits")

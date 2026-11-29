@@ -1,0 +1,507 @@
+{
+ "_note": "Every number printed in TS-BR-v0.46-r1 and its chart: name -> ledger key (or locked constant), raw value, printed string. Sources read with git show at 73d4ed5 (branch v0.46-stage2, Stage 2 report r1 final; sources at 3972c64, scoring run 33e3fbb).",
+ "sources_sha256": {
+  "osf/v46/stage2/stage2_numbers_v0_46.json": "658907c724ab7dd3534e469f765e9790dbd7a70178a3651a227bfbd8768ec767",
+  "osf/v46/scripts/score_v0_46.py": "a2efd8a6382969a61a6cef7f1e40c3fcba2a0688469c8271e7ac25b655805363",
+  "osf/v46/stage2/stage2_manuscript_r1_final.md": "8c00cf4b59d344151cccbe5d96fefbb3b9d69b1b56b1e9c5d754645dbf4629ba"
+ },
+ "values": {
+  "BAR": {
+   "kind": "rule",
+   "source": "osf/v46/scripts/score_v0_46.py",
+   "constant": "U_CONF",
+   "raw": 0.7,
+   "fmt": "two",
+   "formatted": "0.70"
+  },
+  "FALS": {
+   "kind": "rule",
+   "source": "osf/v46/scripts/score_v0_46.py",
+   "constant": "U_FALS",
+   "raw": 0.6,
+   "fmt": "two",
+   "formatted": "0.60"
+  },
+  "ALPHA": {
+   "kind": "rule",
+   "source": "osf/v46/scripts/score_v0_46.py",
+   "constant": "ALPHA",
+   "raw": 0.05,
+   "fmt": "two",
+   "formatted": "0.05"
+  },
+  "CALLS": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "raw_lines",
+   "raw": 1260,
+   "ledger_source": "v46_raw.jsonl:line count",
+   "formatted": "1,260"
+  },
+  "CALLS_OK": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "raw_ok",
+   "raw": 1260,
+   "ledger_source": "v46_raw.jsonl:count(status=='ok')",
+   "formatted": "1,260"
+  },
+  "PAID": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "total_paid_usd",
+   "raw": 13.967132,
+   "ledger_source": "ledger_calls_usd + judge_usd",
+   "formatted": "US$13.9671"
+  },
+  "LIVE": {
+   "kind": "sum",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "keys": [
+    "rk_units_skincare",
+    "rk_units_cosmetics",
+    "rk_units_cars",
+    "rk_units_spirits"
+   ],
+   "raw": 90,
+   "formatted": "90"
+  },
+  "UNITS_CARS": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "rk_units_cars",
+   "raw": 18,
+   "ledger_source": "v46_entry10_outputs.json:rank_check_recall.cars.units",
+   "formatted": "18"
+  },
+  "H1_U": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H1_U",
+   "raw": 0.8488811728395081,
+   "ledger_source": "v46_results.json:tests.H1.U",
+   "formatted": "0.849"
+  },
+  "H1_LO": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H1_lo",
+   "raw": 0.8389660493827161,
+   "ledger_source": "v46_results.json:tests.H1.ci90.0",
+   "formatted": "0.839"
+  },
+  "H1_HI": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H1_hi",
+   "raw": 0.858616255144033,
+   "ledger_source": "v46_results.json:tests.H1.ci90.1",
+   "formatted": "0.859"
+  },
+  "H1_P": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H1_p",
+   "raw": 9.999000099990002e-05,
+   "ledger_source": "v46_results.json:tests.H1.p",
+   "formatted": "0.0001"
+  },
+  "H1_N": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H1_n",
+   "raw": 540,
+   "ledger_source": "v46_results.json:tests.H1.n",
+   "formatted": "540"
+  },
+  "H1_CLAUDE_FABLE_5_2": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "S-Model-claude-fable-5-2_H1_U",
+   "raw": 0.8834876543209877,
+   "ledger_source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H1.U",
+   "formatted": "0.883"
+  },
+  "H1_N_CLAUDE_FABLE_5_2": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "S-Model-claude-fable-5-2_H1_n",
+   "raw": 180,
+   "ledger_source": "v46_results.json:sensitivities.S-Model-claude-fable-5-2.H1.n",
+   "formatted": "180"
+  },
+  "H1_GEMINI_4_CARBON": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "S-Model-gemini-4-carbon_H1_U",
+   "raw": 0.8064814814814812,
+   "ledger_source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H1.U",
+   "formatted": "0.806"
+  },
+  "H1_N_GEMINI_4_CARBON": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "S-Model-gemini-4-carbon_H1_n",
+   "raw": 180,
+   "ledger_source": "v46_results.json:sensitivities.S-Model-gemini-4-carbon.H1.n",
+   "formatted": "180"
+  },
+  "H1_GPT_6_2_ASTRA": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "S-Model-gpt-6.2-astra_H1_U",
+   "raw": 0.8566743827160496,
+   "ledger_source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H1.U",
+   "formatted": "0.857"
+  },
+  "H1_N_GPT_6_2_ASTRA": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "S-Model-gpt-6.2-astra_H1_n",
+   "raw": 180,
+   "ledger_source": "v46_results.json:sensitivities.S-Model-gpt-6.2-astra.H1.n",
+   "formatted": "180"
+  },
+  "H1_MODEL_MIN": {
+   "kind": "pick",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "how": "min",
+   "among": [
+    "S-Model-claude-fable-5-2_H1_U",
+    "S-Model-gemini-4-carbon_H1_U",
+    "S-Model-gpt-6.2-astra_H1_U"
+   ],
+   "key": "S-Model-gemini-4-carbon_H1_U",
+   "raw": 0.8064814814814812,
+   "formatted": "0.806"
+  },
+  "H1_MODEL_MAX": {
+   "kind": "pick",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "how": "max",
+   "among": [
+    "S-Model-claude-fable-5-2_H1_U",
+    "S-Model-gemini-4-carbon_H1_U",
+    "S-Model-gpt-6.2-astra_H1_U"
+   ],
+   "key": "S-Model-claude-fable-5-2_H1_U",
+   "raw": 0.8834876543209877,
+   "formatted": "0.883"
+  },
+  "H1_LOCO_MIN": {
+   "kind": "pick",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "how": "min",
+   "among": [
+    "S-LOCO-skincare_H1_U",
+    "S-LOCO-cosmetics_H1_U",
+    "S-LOCO-cars_H1_U",
+    "S-LOCO-spirits_H1_U"
+   ],
+   "key": "S-LOCO-skincare_H1_U",
+   "raw": 0.8156039562289561,
+   "formatted": "0.816"
+  },
+  "H1_COI": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "S-COI_H1_U",
+   "raw": 0.8506072195383735,
+   "ledger_source": "v46_results.json:sensitivities.S-COI.H1.U",
+   "formatted": "0.851"
+  },
+  "H1_POSA": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "SPosa_H1_U",
+   "raw": 0.8529973762263301,
+   "ledger_source": "v46_results.json:sensitivities.S-Pos-a.H1.U",
+   "formatted": "0.853"
+  },
+  "H1_POSA_N": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "SPosa_H1_n",
+   "raw": 487,
+   "ledger_source": "v46_results.json:sensitivities.S-Pos-a.H1.n",
+   "formatted": "487"
+  },
+  "H2_U": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H2_U",
+   "raw": 0.8659003831417614,
+   "ledger_source": "v46_results.json:tests.H2.U",
+   "formatted": "0.866"
+  },
+  "H2_N": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H2_n",
+   "raw": 174,
+   "ledger_source": "v46_results.json:tests.H2.n",
+   "formatted": "174"
+  },
+  "OPEN_OTHER": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "open_other_share",
+   "raw": 0.19444444444444445,
+   "ledger_source": "v46_results.json:descriptives.2_open_other_share",
+   "formatted": "19.4%"
+  },
+  "OPEN_OTHER_N": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "open_other_n",
+   "raw": 42,
+   "ledger_source": "v46_results.json:sum(checks.exclusions.*/OTHER)",
+   "formatted": "42"
+  },
+  "H3_U": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H3_U",
+   "raw": 0.7516393736981961,
+   "ledger_source": "v46_results.json:tests.H3.U",
+   "formatted": "0.752"
+  },
+  "H4_OR": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H4_OR",
+   "raw": 2.1738944372476117,
+   "ledger_source": "v46_results.json:tests.H4.OR_R",
+   "formatted": "2.17"
+  },
+  "H4_LO": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H4_ci_lo",
+   "raw": 1.9453086526256547,
+   "ledger_source": "v46_entry10_outputs.json:D2_H4_OR_R.OR_ci90[0]",
+   "formatted": "1.95"
+  },
+  "H4_HI": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H4_ci_hi",
+   "raw": 2.4501179907455235,
+   "ledger_source": "v46_entry10_outputs.json:D2_H4_OR_R.OR_ci90[1]",
+   "formatted": "2.45"
+  },
+  "H4_P": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H4_p",
+   "raw": 0.01649175412293853,
+   "ledger_source": "v46_results.json:tests.H4.p",
+   "formatted": "0.0165"
+  },
+  "H5_D": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H5_d",
+   "raw": 0.4841858482523444,
+   "ledger_source": "v46_results.json:tests.H5.d_bar",
+   "formatted": "0.484"
+  },
+  "H5_NULL": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H5_null",
+   "raw": 0.5052271142369991,
+   "ledger_source": "v46_results.json:tests.H5.null_mean",
+   "formatted": "0.505"
+  },
+  "H5_LO": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H5_lo",
+   "raw": 0.4624133276499005,
+   "ledger_source": "v46_results.json:tests.H5.ci90.0",
+   "formatted": "0.462"
+  },
+  "H5_HI": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H5_hi",
+   "raw": 0.5059124277730416,
+   "ledger_source": "v46_results.json:tests.H5.ci90.1",
+   "formatted": "0.506"
+  },
+  "H5_POS1": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H5_pos1",
+   "raw": 0.044444444444444446,
+   "ledger_source": "v46_results.json:tests.H5.share_pos1",
+   "formatted": "4.4%"
+  },
+  "H5_MEANL": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H5_meanL",
+   "raw": 22.8,
+   "ledger_source": "v46_entry10_outputs.json:D4_D5_H5_position.mean_L",
+   "formatted": "22.8"
+  },
+  "H5_FIRST": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H5_t_first",
+   "raw": 0.3851851851851852,
+   "ledger_source": "v46_results.json:tests.H5.tercile_shares.first",
+   "formatted": "38.5%"
+  },
+  "H5_LAST": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "H5_t_last",
+   "raw": 0.3277777777777778,
+   "ledger_source": "v46_results.json:tests.H5.tercile_shares.last",
+   "formatted": "32.8%"
+  },
+  "CONC_CARS": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "conc_LIST_cars_distinct",
+   "raw": 3,
+   "ledger_source": "v46_results.json:descriptives.7_concentration.LIST/cars.distinct",
+   "formatted": "3"
+  },
+  "CONC_SKIN": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "conc_LIST_skincare_distinct",
+   "raw": 3,
+   "ledger_source": "v46_results.json:descriptives.7_concentration.LIST/skincare.distinct",
+   "formatted": "3"
+  },
+  "CONC_COSM": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "conc_LIST_cosmetics_distinct",
+   "raw": 9,
+   "ledger_source": "v46_results.json:descriptives.7_concentration.LIST/cosmetics.distinct",
+   "formatted": "9"
+  },
+  "TOP3_CARS": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "conc_LIST_cars_top3",
+   "raw": 1.0,
+   "ledger_source": "v46_results.json:descriptives.7_concentration.LIST/cars.top3_share",
+   "formatted": "100.0%"
+  },
+  "TOYOTA_N": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "cars_toyota_N_claude-fable-5-2",
+   "raw": 12,
+   "ledger_source": "v46_results.json:descriptives.1_choice_shares['cars/LIST/N/claude-fable-5-2/Toyota']",
+   "formatted": "12"
+  },
+  "AGREE_LIST": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "agree_LIST",
+   "raw": 0.5833333333333334,
+   "ledger_source": "v46_results.json:descriptives.3_model_agreement.LIST",
+   "formatted": "58.3%"
+  },
+  "BRIEF_Q": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "brief_LIST_Q",
+   "raw": 0.7456018518518519,
+   "ledger_source": "v46_results.json:descriptives.4_U_P_by_brief.LIST/Q",
+   "formatted": "0.746"
+  },
+  "BRIEF_N": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "brief_LIST_N",
+   "raw": 0.9097222222222222,
+   "ledger_source": "v46_results.json:descriptives.4_U_P_by_brief.LIST/N",
+   "formatted": "0.910"
+  },
+  "RK_SAME_N": {
+   "kind": "ledger",
+   "source": "osf/v46/stage2/stage2_numbers_v0_46.json",
+   "key": "rk_same_n",
+   "raw": 3,
+   "ledger_source": "v46_entry10_outputs.json:count(rank_check_recall.*.same_order_P_pi)",
+   "formatted": "3"
+  },
+  "AI_USE": {
+   "kind": "wording",
+   "source": "osf/v46/stage2/stage2_manuscript_r1_final.md",
+   "raw": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it.",
+   "fmt": "verbatim",
+   "formatted": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it."
+  }
+ },
+ "report_code": "TS-BR-v0.46-r2",
+ "pdf": "reports/briefs/v0_46/TS-BR-v0.46-r2_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
+ "keys_used_in_text": [
+  "AGREE_LIST",
+  "AI_USE",
+  "ALPHA",
+  "BAR",
+  "BRIEF_N",
+  "BRIEF_Q",
+  "CALLS",
+  "CALLS_OK",
+  "CONC_CARS",
+  "CONC_COSM",
+  "CONC_SKIN",
+  "FALS",
+  "H1_COI",
+  "H1_HI",
+  "H1_LO",
+  "H1_LOCO_MIN",
+  "H1_MODEL_MAX",
+  "H1_MODEL_MIN",
+  "H1_P",
+  "H1_POSA",
+  "H1_U",
+  "H2_U",
+  "H3_U",
+  "H4_OR",
+  "H5_D",
+  "H5_MEANL",
+  "H5_NULL",
+  "H5_POS1",
+  "LIVE",
+  "OPEN_OTHER",
+  "PAID",
+  "RK_SAME_N",
+  "TOYOTA_N",
+  "UNITS_CARS"
+ ],
+ "digit_audit": {
+  "checked": 76,
+  "unknown": [],
+  "by_kind": {
+   "page number or note marker": 13,
+   "provenance value": 59,
+   "chart axis tick": 4
+  },
+  "non_result_tokens_removed": {
+   "code": 1,
+   "tag": 1,
+   "folders": 2,
+   "files": 1,
+   "versions": 4,
+   "osf": 1,
+   "pct": 3,
+   "models": 6,
+   "years": 5,
+   "dates": 2,
+   "tier": 1,
+   "entries": 1,
+   "study": 0
+  }
+ }
+}

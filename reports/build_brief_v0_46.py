@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AI choice brief, From Named to Chosen (AIAS™ v0.46, study #76), report code TS-BR-v0.46-r1 (Tier 3 brief).
+AI choice brief, From Named to Chosen (AIAS™ v0.46, study #76), report code TS-BR-v0.46-r2 (Tier 3 brief; r1 reworded to the voice rule, numbers unchanged).
 Adapted from reports/build_brief_v0_62.py (same layout, checks and digit audit; only the study inputs differ).
 
 Short designed brief, in the format Pablo approved on Sun Nov 22, 2026, 10:47 am (decisions 1-7): 2 pages,
@@ -17,7 +17,7 @@ scripts/build_chart_brief_v0_46.py. After the build, every digit group in the PD
 the provenance or to a listed non-result token (versions, model names, dates, code, page numbers, axis ticks).
 
 Run from the worktree root:
-    AIAS_ROOT=$PWD ~/aias/venv/bin/python reports/build_brief_v0_46.py [--code TS-BR-v0.46-r1] [--out-dir DIR]
+    AIAS_ROOT=$PWD ~/aias/venv/bin/python reports/build_brief_v0_46.py [--code TS-BR-v0.46-r2] [--out-dir DIR]
 """
 from __future__ import annotations
 
@@ -148,7 +148,7 @@ def build(output: Path, code: str) -> dict:
 
 # Digit groups that are not results: identifiers, model names, dates, page numbers, chart axis ticks, the code.
 NON_RESULT = {
-    "code": r"TS-BR-v0\.46-r1", "tag": r"v0\.46-stage1-ipa", "folders": r"v46-stage1-lock|v46-stage2",
+    "code": r"TS-BR-v0\.46-r[12]", "tag": r"v0\.46-stage1-ipa", "folders": r"v46-stage1-lock|v46-stage2",
     "files": r"osf/v46/stage2/stage2_numbers_v0_46\.json|osf/v46|stage2_numbers_v0_46", "versions": r"v\d+\.\d+",
     "osf": r"ec6wh", "pct": r"\b90%", "models": r"Fable 5\.2|GPT-6\.2|Gemini 4", "years": r"\b20(?:25|26)\b",
     "dates": r"November 27|November 28", "tier": r"tier 2/3", "entries": r"Entry 10", "study": r"#76",
@@ -192,7 +192,7 @@ def digit_audit(pdf, v) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--code", default="TS-BR-v0.46-r1")
+    ap.add_argument("--code", default="TS-BR-v0.46-r2")
     ap.add_argument("--out-dir", type=Path, default=OUT_DIR)
     a = ap.parse_args()
     out = a.out_dir / RC.file_name(a.code, C.TITLE)
