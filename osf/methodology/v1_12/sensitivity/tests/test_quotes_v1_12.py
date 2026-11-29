@@ -97,6 +97,72 @@ class TestDiffs(unittest.TestCase):
         b["legs"]["H1"]["rho_w"] = 0.1000001
         self.assertEqual(len(Q.json_leaf_diff(a, b)), 2)
 
+    def test_repro_rule_json(self):
+        """Section 10.2 step 5 as changed on Sat 2026-11-28 (option (i); AIAS 3.0 DEVIATIONS Entry 1, v1.12 / v1.19
+        Entry 3): labels exact, numbers |diff| < 0.01 (strict)."""
+        self.assertEqual(R3.REPRO_TOL, 0.01)
+        a = {"verdicts": {"H1": "CONFIRMED"}, "legs": {"H1": {"rho_w": 0.5, "n": 30, "passed": True, "p": None}},
+             "inputs": {"raw": "/x", "raw_sha256": "aa"}}
+        same = Q.repro_compare_json(a, json.loads(json.dumps(dict(a, inputs={"raw": "/y", "raw_sha256": "aa"}))))
+        self.assertEqual((same["differ_exact"], same["non_numeric_differ"], same["numbers_beyond_tolerance"],
+                          same["max_abs_diff"]), (0, 0, 0, 0.0))
+
+        def leg(**kw):
+            b = json.loads(json.dumps(a))
+            b["legs"]["H1"].update(kw)
+            return Q.repro_compare_json(a, b)
+        r = leg(rho_w=0.506)                                   # 0.006: passes
+        self.assertEqual((r["non_numeric_differ"], r["numbers_beyond_tolerance"], r["numbers_within_tolerance"]),
+                         (0, 0, 1))
+        self.assertAlmostEqual(r["max_abs_diff"], 0.006, places=12)
+        self.assertEqual(Q.repro_failures({"coded_cells_differ": 0, "registry_same": True, "v112_verdicts": r,
+                                           "v112_unit_table": same, "v119_verdicts": same}), [])
+        for kw in ({"rho_w": 0.511}, {"rho_w": 0.51}, {"rho_w": 0.49}, {"n": 31}, {"rho_w": float("nan")}):
+            r = leg(**kw)                                      # 0.011, exactly 0.01, -0.01, an integer, NaN: refuse
+            self.assertEqual(r["numbers_beyond_tolerance"], 1, kw)
+            self.assertTrue(Q.repro_failures({"coded_cells_differ": 0, "registry_same": True, "v112_verdicts": r,
+                                              "v112_unit_table": same, "v119_verdicts": same}), kw)
+        for kw in ({"passed": False}, {"passed": 1}, {"p": 0.0}, {"rho_w": None}, {"rho_w": "0.5"}):
+            r = leg(**kw)                                      # a label, bool vs int, null vs number, number vs text
+            self.assertEqual(r["non_numeric_differ"], 1, kw)
+        b = json.loads(json.dumps(a))
+        b["verdicts"]["H1"] = "MARGINAL"                       # a changed verdict label refuses
+        r = Q.repro_compare_json(a, b)
+        self.assertEqual((r["non_numeric_differ"], r["numbers_beyond_tolerance"]), (1, 0))
+        self.assertIn("v112_verdicts: 1 labels / non-numeric values differ",
+                      Q.repro_failures({"coded_cells_differ": 0, "registry_same": True, "v112_verdicts": r,
+                                        "v112_unit_table": same, "v119_verdicts": same}))
+        del b["verdicts"]["H1"]                                # a leaf on one side only refuses
+        self.assertEqual(Q.repro_compare_json(a, b)["non_numeric_differ"], 1)
+        self.assertEqual(Q.repro_failures({"coded_cells_differ": 1, "registry_same": False, "v112_verdicts": same,
+                                           "v112_unit_table": same, "v119_verdicts": same}),
+                         ["coded_cells_differ", "registry"])
+
+    def test_repro_rule_csv(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            def table(name, x, label="FLOOR", extra=None):
+                with open(tmp / name, "w", newline="") as f:
+                    w = csv.writer(f)
+                    w.writerow(["substrate", "brand", "x", "kind"])
+                    w.writerow(["v0.19", "Grado", x, label])
+                    if extra:
+                        w.writerow(extra)
+                return tmp / name
+            pub = table("p.csv", "0.5")
+            r = Q.repro_compare_csv(pub, table("a.csv", "0.50000000000004"))
+            self.assertEqual((r["numbers_within_tolerance"], r["numbers_beyond_tolerance"], r["non_numeric_differ"]),
+                             (1, 0, 0))
+            r = Q.repro_compare_csv(pub, table("b.csv", "0.506"))
+            self.assertEqual((r["numbers_within_tolerance"], r["numbers_beyond_tolerance"]), (1, 0))
+            self.assertEqual(Q.repro_compare_csv(pub, table("c.csv", "0.511"))["numbers_beyond_tolerance"], 1)
+            self.assertEqual(Q.repro_compare_csv(pub, table("d.csv", ""))["non_numeric_differ"], 1)
+            self.assertEqual(Q.repro_compare_csv(pub, table("e.csv", "0.5", "SHRINK"))["non_numeric_differ"], 1)
+            r = Q.repro_compare_csv(pub, table("f.csv", "0.5", extra=["v0.19", "Sennheiser", "0.1", "FLOOR"]))
+            self.assertEqual(r["non_numeric_differ"], 1)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
     def test_csv_cell_diff(self):
         tmp = Path(tempfile.mkdtemp())
         try:
@@ -135,14 +201,33 @@ class TestV114Check(unittest.TestCase):
 
 class TestGuards(unittest.TestCase):
     def test_deviations_entries_committed(self):
-        """The S-Q Entry 2 files are committed on origin/v1.12 (f4cdca7) and origin/v1.19 (e68bd46): the guard reads
-        those refs, finds the S-Q / U+2019 entry in the added text, and the locked bytes are an unchanged prefix."""
+        """The S-Q Entry 2 (f4cdca7, e68bd46) and the reproduction-tolerance Entry 3 (Sat 2026-11-28, option (i)) are
+        committed on origin/v1.12 and origin/v1.19, and AIAS 3.0's Entry 1 (reproduction tolerance) at HEAD: the guard
+        reads those refs, finds each entry in the added text, and the locked bytes are an unchanged prefix."""
         r = Q.deviations_guard(ROOT)
         self.assertTrue(r["ok"], r)
-        for name, ref in (("v1.12", "origin/v1.12"), ("v1.19", "origin/v1.19")):
+        self.assertEqual(set(r["entries"]), {"v1.12", "v1.19", "aias_3_0"})
+        for name, ref in (("v1.12", "origin/v1.12"), ("v1.19", "origin/v1.19"), ("aias_3_0", "HEAD")):
             self.assertEqual(r["entries"][name]["ref"], ref, r)
             self.assertTrue(r["entries"][name]["locked_prefix_unchanged"], r)
+            self.assertTrue(r["entries"][name]["tolerance_entry_found"], r)
+        for name in ("v1.12", "v1.19"):
             self.assertTrue(r["entries"][name]["s_q_entry_found"], r)
+        for name, path, n in (("v1.12", "osf/methodology/v1_12/anchor/DEVIATIONS.md", 3),
+                              ("v1.19", "osf/methodology/v1_19/anchor/DEVIATIONS.md", 3),
+                              ("aias_3_0", "osf/aias_3_0/anchor/DEVIATIONS.md", 1)):
+            text = R3._git_show(ROOT, r["entries"][name]["ref"], path).decode("utf-8")
+            self.assertRegex(text, rf"(?m)^## Entry {n} .*reproduction tolerance")
+
+    def test_guard_needs_the_tolerance_entry(self):
+        locked = R3._git_show(ROOT, "v1.12-prereg-r1", "osf/methodology/v1_12/anchor/DEVIATIONS.md")
+        sq = locked + b"\n## Entry 2 (ex ante): S-Q, U+2019 read as an apostrophe\n"
+        tol = sq + b"\n## Entry 3 (ex post): reproduction tolerance\nnumbers |diff| < 0.01\n"
+        spec = {"x": {"ref": "R", "path": "P", "lock_tag": "T", "needs": ("S-Q", "tolerance")}}
+        from unittest import mock
+        for body, ok in ((sq, False), (tol, True), (tol.replace(b"0.01", b"0.02"), False)):
+            with mock.patch.object(Q.R3, "_git_show", lambda root, ref, path, b=body: b if ref == "R" else locked):
+                self.assertEqual(Q.deviations_guard(ROOT, spec)["ok"], ok, body[-80:])
 
     def test_real_run_guards_pass_and_write_nothing(self):
         """With the entries committed the real-run guards get past the DEVIATIONS check. The code checks no OSF
@@ -296,10 +381,16 @@ class TestEndToEnd(unittest.TestCase):
             self.assertTrue((self.out / n).exists(), n)
 
     def test_reproduction_was_exact(self):
+        """Same machine, same libraries: the synthetic reproduction is exact; the record carries the rule."""
         rec = json.loads((self.out / Q.OUTPUTS["record"]).read_text(encoding="utf-8"))
         rep = rec["reproduction"]
-        self.assertEqual((rep["coded_cells_differ"], rep["v112_verdict_leaves_differ"],
-                          rep["v112_unit_table_cells_differ"], rep["v119_verdict_leaves_differ"]), (0, 0, 0, 0))
+        self.assertEqual(rep["coded_cells_differ"], 0)
+        self.assertEqual(rep["rule"], R3.REPRO_RULE)
+        for part in R3.REPRO_PARTS:
+            c = rep[part]
+            self.assertGreater(c["compared"], 0, part)
+            self.assertEqual((c["differ_exact"], c["non_numeric_differ"], c["numbers_beyond_tolerance"],
+                              c["max_abs_diff"]), (0, 0, 0, 0.0), part)
         self.assertTrue(rep["registry_same"])
         self.assertTrue(R3.mq_sq(rec)["ok"])
 
@@ -349,20 +440,70 @@ class TestEndToEnd(unittest.TestCase):
         r = _run([WRAPPER, "--synthetic", self.tmp / "in/src.json", "--out", self.out, "--draws", 30])
         self.assertEqual(r.returncode, 3, r.stderr[-2000:])
 
-    def test_tampered_published_file_refuses_and_writes_nothing(self):
+    def _tampered(self, name, change, republish_v119=False):
+        """Runs the wrapper with a copy of the 'published' v1.12 verdict file changed by `change(doc)`. With
+        republish_v119 the 'published' v1.19 file is made again from that copy (as the real v1.19 was made from the
+        published v1.12 file: v1.19 records the SHA-256 of the Paper A file it read), so that only the change differs."""
         src = json.loads(json.dumps(self.src))
         doc = json.loads(Path(src["v112_verdicts"]).read_text(encoding="utf-8"))
-        doc["legs"]["H1_Sep_Presence"]["rho_w"] = (doc["legs"]["H1_Sep_Presence"]["rho_w"] or 0) + 1e-6
-        bad = self.tmp / "bad_v112_verdicts.json"
+        change(doc)
+        bad = self.tmp / f"{name}_v112_verdicts.json"
         bad.write_text(json.dumps(doc), encoding="utf-8")
         src["v112_verdicts"] = str(bad)
-        sp = self.tmp / "src_bad.json"
+        if republish_v119:
+            S19 = Q.load_v119(src["v119"]["scorer"])
+            _d, f19 = Q.run_v119(S19, src, src["v112_raw"], src["v112_coded"], src["v112_verdicts"],
+                                 src["v112_unit_table"], src["t4"]["primary"]["coded"], self.tmp / f"pub119_{name}",
+                                 30, 3)
+            src["v119"]["verdicts"] = str(f19)
+        sp = self.tmp / f"src_{name}.json"
         sp.write_text(json.dumps(src), encoding="utf-8")
-        out = self.tmp / "out_bad"
-        r = _run([WRAPPER, "--synthetic", sp, "--out", out, "--draws", 30])
+        out = self.tmp / f"out_{name}"
+        return _run([WRAPPER, "--synthetic", sp, "--out", out, "--draws", 30]), out
+
+    @staticmethod
+    def _shift_h1(delta):
+        def f(doc):
+            leg = doc["legs"]["H1_Sep_Presence"]
+            assert isinstance(leg.get("rho_w"), float), leg     # a number on both sides (not a label change)
+            leg["rho_w"] += delta
+        return f
+
+    def test_tampered_published_file_refuses_and_writes_nothing(self):
+        """+0.02 on one published number is beyond the tolerance (|diff| < 0.01): refused, nothing written."""
+        r, out = self._tampered("bad", self._shift_h1(0.02))
         self.assertEqual(r.returncode, 3, r.stderr[-2000:])
         self.assertIn("reproduction failed", r.stderr)
+        self.assertIn("v112_verdicts: 1 numbers differ by >= 0.01", r.stderr)
         self.assertFalse(out.exists() and any(out.iterdir()))
+
+    def test_difference_of_0_011_refuses_and_writes_nothing(self):
+        r, out = self._tampered("d011", self._shift_h1(0.011))
+        self.assertEqual(r.returncode, 3, r.stderr[-2000:])
+        self.assertIn("v112_verdicts: 1 numbers differ by >= 0.01", r.stderr)
+        self.assertFalse(out.exists() and any(out.iterdir()))
+
+    def test_changed_label_refuses_and_writes_nothing(self):
+        def relabel(doc):
+            h = "H1_Sep_Presence"
+            doc["verdicts"][h] = "CONFIRMED" if doc["verdicts"][h] != "CONFIRMED" else "FALSIFIED"
+        r, out = self._tampered("label", relabel)
+        self.assertEqual(r.returncode, 3, r.stderr[-2000:])
+        self.assertIn("v112_verdicts: 1 labels / non-numeric values differ", r.stderr)
+        self.assertFalse(out.exists() and any(out.iterdir()))
+
+    def test_difference_of_0_006_passes(self):
+        """A 0.006 difference on one published number is within the tolerance: the wrapper runs and records it."""
+        r, out = self._tampered("d006", self._shift_h1(0.006), republish_v119=True)
+        self.assertEqual(r.returncode, 0, r.stderr[-3000:])
+        rec = json.loads((out / Q.OUTPUTS["record"]).read_text(encoding="utf-8"))
+        self.assertEqual(rec["reproduction"]["v119_verdicts"]["differ_exact"], 0)
+        c = rec["reproduction"]["v112_verdicts"]
+        self.assertEqual((c["non_numeric_differ"], c["numbers_beyond_tolerance"]), (0, 0))
+        self.assertGreaterEqual(c["numbers_within_tolerance"], 1)
+        self.assertAlmostEqual(c["max_abs_diff"], 0.006, places=9)
+        self.assertEqual(c["examples"]["largest_within_tolerance"][0][0], ".legs.H1_Sep_Presence.rho_w")
+        self.assertTrue(R3.mq_sq(rec)["ok"])
 
 
 if __name__ == "__main__":

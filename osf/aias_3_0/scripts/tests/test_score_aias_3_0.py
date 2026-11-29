@@ -501,14 +501,42 @@ class TestLockAndPins(unittest.TestCase):
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
+    @staticmethod
+    def _sq_record(max_diff=0.0, beyond=0, labels=0):
+        part = {"non_numeric_differ": labels, "numbers_beyond_tolerance": beyond,
+                "numbers_within_tolerance": 1 if isinstance(max_diff, float) and 0 < max_diff < S.REPRO_TOL else 0,
+                "max_abs_diff": max_diff}
+        return json.loads(json.dumps({"reproduction": {
+            "rule": S.REPRO_RULE, "coded_cells_differ": 0, "registry_same": True,
+            "v112_verdicts": dict(part), "v112_unit_table": dict(part, max_abs_diff=0.0, numbers_within_tolerance=0),
+            "v119_verdicts": dict(part)}}))
+
     def test_mq_sq(self):
-        ok = {"reproduction": {"coded_cells_differ": 0, "v112_verdict_leaves_differ": 0,
-                               "v112_unit_table_cells_differ": 0, "v119_verdict_leaves_differ": 0}}
-        self.assertTrue(S.mq_sq(ok)["ok"])
+        """DEVIATIONS Entry 1 (Sat 2026-11-28, option (i)): labels exact, numbers |diff| < 0.01 (strict)."""
+        self.assertEqual(S.REPRO_TOL, 0.01)
+        self.assertEqual(S.REPRO_RULE, {"labels": "exact", "numbers_abs_diff_lt": 0.01, "coded_cells": "exact",
+                                        "registry": "exact"})
+        self.assertTrue(S.mq_sq(self._sq_record())["ok"])
         self.assertFalse(S.mq_sq(None)["ok"])
-        bad = json.loads(json.dumps(ok))
-        bad["reproduction"]["v119_verdict_leaves_differ"] = None
+        bad = self._sq_record()
+        bad["reproduction"]["v119_verdicts"] = None
         self.assertFalse(S.mq_sq(bad)["ok"])
+        old = {"reproduction": {"coded_cells_differ": 0, "v112_verdict_leaves_differ": 0,
+                                "v112_unit_table_cells_differ": 0, "v119_verdict_leaves_differ": 0}}
+        self.assertFalse(S.mq_sq(old)["ok"])                  # a record without the rule and the comparisons
+        for k, v in (("coded_cells_differ", 1), ("registry_same", False), ("rule", dict(S.REPRO_RULE, numbers_abs_diff_lt=0.02))):
+            r = self._sq_record()
+            r["reproduction"][k] = v
+            self.assertFalse(S.mq_sq(r)["ok"], k)
+
+    def test_mq_sq_tolerance(self):
+        """A 0.006 difference passes; 0.011, exactly 0.01, or one changed label refuses."""
+        self.assertTrue(S.mq_sq(self._sq_record(max_diff=0.006))["ok"])
+        self.assertFalse(S.mq_sq(self._sq_record(max_diff=0.011, beyond=1))["ok"])
+        self.assertFalse(S.mq_sq(self._sq_record(max_diff=0.011, beyond=0))["ok"])    # max checked on its own too
+        self.assertFalse(S.mq_sq(self._sq_record(max_diff=0.01, beyond=1))["ok"])
+        self.assertFalse(S.mq_sq(self._sq_record(max_diff=0.0, labels=1))["ok"])
+        self.assertFalse(S.mq_sq(self._sq_record(max_diff="inf"))["ok"])
 
     def test_mq_blind_no_outputs_yet(self):
         r = S.mq_blind(ROOT)

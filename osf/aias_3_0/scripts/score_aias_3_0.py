@@ -58,7 +58,10 @@ the hand-off as an ambiguity, with the reading chosen closest to the text)
  N10 (A8) S-Q inputs (10.2 step 4, 11.3): the S-Q wrapper (osf/methodology/v1_12/sensitivity/quotes_v1_12.py) writes,
      beside the files section 10.2 step 6 lists, v1.12's S-Q unit table (v112_unit_table_SQ.csv) and its S-Q mentions;
      every statistic here is computed on them in the same run as the primary. The run refuses if they do not exist or
-     the wrapper's record does not show the reproduction with 0 differences (MQ_SQ).
+     the wrapper's record does not show the reproduction passing (MQ_SQ). Since DEVIATIONS Entry 1 (Sat 2026-11-28,
+     ex post; the pre-registrant's option (i), 6:47 pm CT) "passing" is REPRO_RULE: coded cells and registry exact,
+     every label (non-numeric value) identical, every number within |diff| < 0.01 (strict) of the published value;
+     before it, 0 differences (beyond 1e-12 for floats) were required.
  N11 (A9) Class (6.2): G3 UNDETERMINED is read as "not issued" (the table gives it no row); when G2 is UNDETERMINED and
      G3 is PARTLY DISTINCT, the class is U (G2's own row; B's headline needs an R_adj that does not exist).
  N12 D1 is written as outputs/aias_3_0_profile.csv (the text names no file). D2 terciles: within-category average rank
@@ -948,15 +951,51 @@ def mq_blind(root: Path = ROOT, tag: str = PREREG_TAG, paths=None) -> dict:
             "label": None if not early else "exploratory (MQ_Blind): a DEVIATIONS entry records it and Pablo is told"}
 
 
+# Section 10.2 step 5 as changed by DEVIATIONS Entry 1 (Sat 2026-11-28, ex post; v1.12 and v1.19 Entry 3), on the
+# pre-registrant's decision of Sat 2026-11-28, 6:47 pm CT (option (i)): the reproduction passes when every label
+# (every non-numeric value: verdict labels, strings, hashes, booleans, nulls, and any leaf, row or column present on one
+# side only) is identical and every number differs from the published one by strictly less than REPRO_TOL in absolute
+# value (|published - reproduced| < 0.01); the coded cells and the registry stay exact. Anything else refuses and
+# nothing is written. Used by the S-Q wrapper (quotes_v1_12.py) and by MQ_SQ below.
+REPRO_TOL = 0.01
+REPRO_RULE = {"labels": "exact", "numbers_abs_diff_lt": REPRO_TOL, "coded_cells": "exact", "registry": "exact"}
+REPRO_PARTS = ("v112_verdicts", "v112_unit_table", "v119_verdicts")
+
+
 def mq_sq(record: dict | None) -> dict:
-    """MQ_SQ (section 10.2 step 5): the S-Q wrapper reproduced v1.12 and v1.19 with 0 differences before writing."""
+    """MQ_SQ (section 10.2 step 5; DEVIATIONS Entry 1): the S-Q wrapper's record shows the reproduction of v1.12 and
+    v1.19 under REPRO_RULE: 0 coded cells differ, the registry is the same, and for each of v112_verdicts.json,
+    v112_unit_table.csv and v119_verdicts.json 0 non-numeric values differ, 0 numbers differ by 0.01 or more and the
+    largest |difference| is < 0.01."""
     if record is None:
-        return {"check": "MQ_SQ", "ok": False, "why": "the S-Q wrapper's record does not exist"}
+        return {"check": "MQ_SQ", "ok": False, "why": ["the S-Q wrapper's record does not exist"]}
     rep = record.get("reproduction") or {}
-    keys = ("coded_cells_differ", "v112_verdict_leaves_differ", "v112_unit_table_cells_differ",
-            "v119_verdict_leaves_differ")
-    ok = all(rep.get(k) == 0 for k in keys)
-    return {"check": "MQ_SQ", "ok": ok, "reproduction": {k: rep.get(k) for k in keys}}
+    why = []
+    if rep.get("coded_cells_differ") != 0:
+        why.append(f"coded cells differ: {rep.get('coded_cells_differ')}")
+    if rep.get("registry_same") is not True:
+        why.append("registry not shown the same")
+    if rep.get("rule") != REPRO_RULE:
+        why.append(f"the record's rule {rep.get('rule')} is not {REPRO_RULE}")
+    summary = {}
+    for part in REPRO_PARTS:
+        c = rep.get(part)
+        if not isinstance(c, dict):
+            why.append(f"{part}: no comparison recorded")
+            summary[part] = None
+            continue
+        m = c.get("max_abs_diff")
+        summary[part] = {k: c.get(k) for k in ("non_numeric_differ", "numbers_beyond_tolerance",
+                                                "numbers_within_tolerance", "max_abs_diff")}
+        if c.get("non_numeric_differ") != 0:
+            why.append(f"{part}: {c.get('non_numeric_differ')} labels / non-numeric values differ")
+        if c.get("numbers_beyond_tolerance") != 0:
+            why.append(f"{part}: {c.get('numbers_beyond_tolerance')} numbers differ by >= {REPRO_TOL}")
+        if not (isinstance(m, (int, float)) and not isinstance(m, bool) and math.isfinite(m) and m < REPRO_TOL):
+            why.append(f"{part}: largest |difference| {m} is not < {REPRO_TOL}")
+    return {"check": "MQ_SQ", "ok": not why, "why": why, "rule": REPRO_RULE,
+            "reproduction": {"coded_cells_differ": rep.get("coded_cells_differ"),
+                             "registry_same": rep.get("registry_same"), **summary}}
 
 
 # =========================================================================== loading the two worlds (primary, S-Q)

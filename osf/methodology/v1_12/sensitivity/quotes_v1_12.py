@@ -20,9 +20,15 @@ Definition (section 10.2, exactly):
      unchanged (blob-checked against v1.19's lock manifest), on the S-Q tables of v1.12. AIAS 3.0's own statistics on the
      S-Q inputs are computed by osf/aias_3_0/scripts/score_aias_3_0.py in the same run as the primary (its N10).
   5. Reproduction first. Before writing anything, the wrapper re-codes v1.12 with the locked coder and re-scores v1.12
-     and v1.19 with the locked scorers; it writes nothing unless 0 coded cells, 0 leaves of v112_verdicts.json and
-     v119_verdicts.json and 0 cells of v112_unit_table.csv differ from the published files.
-  6. When. Once, after the AIAS 3.0 lock and after the S-Q DEVIATIONS entries are committed on v1.12 and v1.19; the
+     and v1.19 with the locked scorers; it writes nothing unless 0 coded cells differ, the registry is the same, and
+     in v112_verdicts.json, v119_verdicts.json and v112_unit_table.csv every label (every non-numeric value) is
+     identical and every number is within |published - reproduced| < 0.01 (strict) of the published file
+     (R3.REPRO_RULE). This tolerance replaces "0 leaves / 0 cells differ" by DEVIATIONS Entry 1 of AIAS 3.0 and
+     Entry 3 of v1.12 and v1.19 (Sat 2026-11-28, ex post; the pre-registrant's option (i), 6:47 pm CT): a
+     computing-environment difference, recorded with the full before/after tables; the published figures are
+     unchanged. Anything beyond it refuses and writes nothing.
+  6. When. Once, after the AIAS 3.0 lock and after the S-Q DEVIATIONS entries and the reproduction-tolerance entries
+     (v1.12 and v1.19 Entry 3 on origin/v1.12 and origin/v1.19; AIAS 3.0 Entry 1 committed at HEAD) are committed; the
      wrapper refuses to overwrite its outputs.
   7. Reporting. Beside each v1.12 and v1.19 statistic: the S-Q value, its label and whether the label is the same
      (comparison in sq_record_v1_12.json); a changed label is "coding-sensitive".
@@ -40,6 +46,9 @@ WRAPPER_NOTES (where the text is silent; "A<n>" = listed in the hand-off as an a
     file and unit table of v1.12, and t4's S-Q coded tables for its identity load (both sides together, step 2).
  Q3 (A13) The DEVIATIONS guard: refs origin/v1.12 and origin/v1.19 (overridable) must hold an anchor/DEVIATIONS.md whose
     locked bytes (at the lock tag) are an unchanged prefix and whose added text has an entry naming "S-Q" and "U+2019".
+    Since Sat 2026-11-28 (option (i)) the added text must also hold an entry whose heading names the "reproduction
+    tolerance" and whose text names 0.01 (v1.12 and v1.19 Entry 3), and AIAS 3.0's own DEVIATIONS file at HEAD must hold
+    such an entry too (Entry 1; its locked bytes at tag aias-3-0-prereg-r1 an unchanged prefix).
  Q4 (A14) The v1.14 check (the [OPEN] item of 10.2 step 4) is read-only: t4 S0 Phase B answers of N3 whose text
     names Paula's Choice or L'Oreal Paris only with U+2019/U+2018, and whether v1.14's Stage 1 rank table (3129674) lists
     that brand for that answer. Reported; it changes nothing.
@@ -93,9 +102,11 @@ SQ_PINS = {
               "il_t1": "osf/methodology/v1_7/data/v1_7_cpc.csv"},
     "v0.42_probes": {"ref": P["v0.42"]["ref"], "path": "osf/v42/prereg/probes_v0_42.jsonl"},
     "deviations": {"v1.12": {"ref": "origin/v1.12", "path": "osf/methodology/v1_12/anchor/DEVIATIONS.md",
-                             "lock_tag": "v1.12-prereg-r1"},
+                             "lock_tag": "v1.12-prereg-r1", "needs": ("S-Q", "tolerance")},
                    "v1.19": {"ref": "origin/v1.19", "path": "osf/methodology/v1_19/anchor/DEVIATIONS.md",
-                             "lock_tag": "v1.19-prereg-r1"}},
+                             "lock_tag": "v1.19-prereg-r1", "needs": ("S-Q", "tolerance")},
+                   "aias_3_0": {"ref": "HEAD", "path": "osf/aias_3_0/anchor/DEVIATIONS.md",
+                                "lock_tag": "aias-3-0-prereg-r1", "needs": ("tolerance",)}},
 }
 
 
@@ -211,6 +222,124 @@ def csv_cell_diff(pa, pb, keys=("substrate", "brand")) -> list:
             if Ra[k].get(c) != Rb[k].get(c):
                 out.append([list(k), c, Ra[k].get(c), Rb[k].get(c)])
     return out
+
+
+# --------------------------------------------------------------------------- step 5: the reproduction rule (R3.REPRO_RULE)
+def _isnum(x) -> bool:
+    return isinstance(x, (int, float)) and not isinstance(x, bool)
+
+
+class _Tally:
+    """Counts of one comparison under R3.REPRO_RULE: labels (non-numeric values) exact, numbers |diff| < tol."""
+
+    def __init__(self, tol):
+        self.tol, self.n, self.same = tol, 0, 0
+        self.non_numeric, self.beyond, self.within = [], [], []
+        self.max = 0.0
+
+    def number(self, key, x, y, fx, fy):
+        self.n += 1
+        if fx == fy or (fx != fx and fy != fy):
+            self.same += 1
+            return
+        d = abs(fx - fy)
+        if math.isfinite(d) and d < self.tol:
+            self.within.append([key, x, y, d])
+            self.max = max(self.max, d)
+        else:
+            self.beyond.append([key, x, y, d if math.isfinite(d) else repr(d)])
+            self.max = max(self.max, d) if math.isfinite(d) else float("inf")
+
+    def label(self, key, x, y):
+        self.n += 1
+        if x == y and type(x) is type(y):
+            self.same += 1
+        else:
+            self.non_numeric.append([key, x, y])
+
+    def result(self) -> dict:
+        top = sorted(self.within, key=lambda r: -r[3])
+        return {"compared": self.n, "identical": self.same, "differ_exact": self.n - self.same,
+                "non_numeric_differ": len(self.non_numeric), "numbers_beyond_tolerance": len(self.beyond),
+                "numbers_within_tolerance": len(self.within),
+                "max_abs_diff": self.max if math.isfinite(self.max) else repr(self.max),
+                "examples": {"non_numeric": self.non_numeric[:10], "beyond_tolerance": self.beyond[:10],
+                             "largest_within_tolerance": top[:10]}}
+
+
+def repro_compare_json(pub, rep, ignore=IGNORED_PATH_LEAVES, tol=None) -> dict:
+    """Every leaf of a published and a reproduced verdict file (the local-path leaves of Q1 ignored): a leaf that is a
+    number (int or float, not bool) on both sides counts as a number, compared as |published - reproduced| < tol
+    (NaN = NaN); every other leaf (verdict labels, strings, hashes, booleans, nulls, a leaf present on one side only)
+    is a label and must be identical."""
+    t = _Tally(R3.REPRO_TOL if tol is None else tol)
+    la, lb = dict(_leaves(pub)), dict(_leaves(rep))
+    pats = [re.compile(x) for x in ignore]
+    for k in sorted(set(la) | set(lb)):
+        if any(pt.search(k) for pt in pats):
+            continue
+        x, y = la.get(k, "<absent>"), lb.get(k, "<absent>")
+        if _isnum(x) and _isnum(y):
+            t.number(k, x, y, float(x), float(y))
+        else:
+            t.label(k, x, y)
+    return t.result()
+
+
+def _parse(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def repro_compare_csv(pa, pb, keys=("substrate", "brand"), tol=None) -> dict:
+    """Every cell of a published and a reproduced unit table: cells equal as text are identical; otherwise a cell that
+    parses as a number on both sides is compared as |published - reproduced| < tol, and any other cell, a row or a
+    column present on one side only is a label difference."""
+    t = _Tally(R3.REPRO_TOL if tol is None else tol)
+    ra, rb = A.read_csv_rows(pa), A.read_csv_rows(pb)
+    Ra = {tuple(r[k] for k in keys): r for r in ra}
+    Rb = {tuple(r[k] for k in keys): r for r in rb}
+    if len(Ra) != len(ra) or len(Rb) != len(rb):
+        t.label("<duplicate keys>", len(ra) - len(Ra), len(rb) - len(Rb))
+    for k in sorted(set(Ra) | set(Rb)):
+        if k not in Ra or k not in Rb:
+            t.label(f"{'|'.join(k)}|<row>", k in Ra, k in Rb)
+            continue
+        for c in sorted(set(Ra[k]) | set(Rb[k])):
+            x, y = Ra[k].get(c, "<absent>"), Rb[k].get(c, "<absent>")
+            key = f"{'|'.join(k)}|{c}"
+            if x == y:
+                t.label(key, x, y)
+                continue
+            fx, fy = _parse(x), _parse(y)
+            if fx is not None and fy is not None:
+                t.number(key, x, y, fx, fy)
+            else:
+                t.label(key, x, y)
+    return t.result()
+
+
+def repro_failures(rep: dict) -> list:
+    """The parts of a reproduction record that break R3.REPRO_RULE (empty: the reproduction passes)."""
+    bad = []
+    if rep.get("coded_cells_differ") != 0:
+        bad.append("coded_cells_differ")
+    if not rep.get("registry_same"):
+        bad.append("registry")
+    for part in R3.REPRO_PARTS:
+        c = rep.get(part)
+        if c is None and part == "v119_verdicts" and rep.get("v119_status"):
+            continue                        # synthetic input map without v1.19 (as before; MQ_SQ still refuses it)
+        if not isinstance(c, dict):
+            bad.append(f"{part}: not compared")
+            continue
+        if c["non_numeric_differ"]:
+            bad.append(f"{part}: {c['non_numeric_differ']} labels / non-numeric values differ")
+        if c["numbers_beyond_tolerance"]:
+            bad.append(f"{part}: {c['numbers_beyond_tolerance']} numbers differ by >= {R3.REPRO_TOL}")
+    return bad
 
 
 def compare_v112(pub: dict, sq: dict) -> list:
@@ -340,18 +469,26 @@ def v114_check(t4_raw: list[dict], rank_table_path) -> dict:
 
 # --------------------------------------------------------------------------- step 6: guards
 def deviations_guard(root: Path = ROOT, spec: dict | None = None) -> dict:
-    """Q3: the S-Q entries are committed on v1.12 and v1.19 (their locked DEVIATIONS bytes an unchanged prefix)."""
+    """Q3: the S-Q entries (Entry 2) and the reproduction-tolerance entries (Entry 3) are committed on v1.12 and v1.19,
+    and AIAS 3.0's Entry 1 (reproduction tolerance) at HEAD; each file's locked bytes are an unchanged prefix. A spec
+    item without "needs" asks for the S-Q entry only."""
     spec = spec or SQ_PINS["deviations"]
     out, ok = {}, True
     for name, s in spec.items():
         cur, locked = R3._git_show(root, s["ref"], s["path"]), R3._git_show(root, s["lock_tag"], s["path"])
         added = cur[len(locked):].decode("utf-8", "replace") if (cur is not None and locked is not None
                                                                  and cur.startswith(locked)) else ""
+        needs = tuple(s.get("needs", ("S-Q",)))
         has = bool(re.search(r"^##+ .*Entry", added, re.M)) and "S-Q" in added and "U+2019" in added
+        has_tol = bool(re.search(r"^##+ .*Entry \d+.*reproduction tolerance", added, re.M | re.I)) and "0.01" in added
         out[name] = {"ref": s["ref"], "locked_prefix_unchanged": bool(cur is not None and locked is not None
-                                                                      and cur.startswith(locked)),
-                     "s_q_entry_found": has}
-        ok = ok and out[name]["locked_prefix_unchanged"] and has
+                                                                      and cur.startswith(locked))}
+        if "S-Q" in needs:
+            out[name]["s_q_entry_found"] = has
+        if "tolerance" in needs:
+            out[name]["tolerance_entry_found"] = has_tol
+        ok = (ok and out[name]["locked_prefix_unchanged"] and ("S-Q" not in needs or has)
+              and ("tolerance" not in needs or has_tol))
     return {"ok": ok, "entries": out}
 
 
@@ -366,7 +503,8 @@ def real_guards(root: Path = ROOT, out_dir: Path = OUT_DIR) -> dict:
         raise Refused("MQ_Lock (AIAS 3.0): " + "; ".join(lock["why"]))
     dev = deviations_guard(root)
     if not dev["ok"]:
-        raise Refused(f"the S-Q DEVIATIONS entries are not committed on v1.12 and v1.19 first (section 10.2): {dev}")
+        raise Refused(f"the S-Q and reproduction-tolerance DEVIATIONS entries are not committed first "
+                      f"(v1.12, v1.19 Entries 2-3; AIAS 3.0 Entry 1; section 10.2): {dev}")
     tag = A.coder_blob_at_tag()
     if not tag["match"] or not A.verify_coder()["match"]:
         raise Refused(f"v0.42 coder pin: {tag}, {A.verify_coder()}")
@@ -451,31 +589,32 @@ def sq_pipeline(src: dict, out_dir: Path, cfg=None, v119_draws: tuple | None = N
     doc_re = score_v112(src, src["v112_raw"], src["v112_coded"], "primary", rep_dir / "v112_verdicts.json",
                         rep_dir / "v112_unit_table.csv", cfg)
     pub_doc = json.loads(Path(src["v112_verdicts"]).read_text(encoding="utf-8"))
-    d_v112 = json_leaf_diff(pub_doc, doc_re)
-    d_tab = csv_cell_diff(src["v112_unit_table"], rep_dir / "v112_unit_table.csv")
-    rep = {"coded_cells_differ": d_code["n_cells_differ"], "registry_same": reg == pub_reg,
-           "v112_verdict_leaves_differ": len(d_v112), "v112_unit_table_cells_differ": len(d_tab),
-           "ignored_path_leaves": list(IGNORED_PATH_LEAVES), "examples": {"v112": d_v112[:10], "table": d_tab[:10],
-                                                                          "coded": d_code["cells"][:10]}}
+    rep = {"rule": dict(R3.REPRO_RULE),
+           "rule_source": "AIAS 3.0 DEVIATIONS Entry 1; v1.12 and v1.19 DEVIATIONS Entry 3 (Sat 2026-11-28, ex post)",
+           "coded_cells_differ": d_code["n_cells_differ"], "registry_same": reg == pub_reg,
+           "v112_verdicts": repro_compare_json(pub_doc, doc_re),
+           "v112_unit_table": repro_compare_csv(src["v112_unit_table"], rep_dir / "v112_unit_table.csv"),
+           "ignored_path_leaves": list(IGNORED_PATH_LEAVES), "examples": {"coded": d_code["cells"][:10]}}
     S19 = None
     if src.get("v119"):
         S19 = load_v119(src["v119"]["scorer"])
         doc19_re, _f19 = run_v119(S19, src, src["v112_raw"], src["v112_coded"], src["v112_verdicts"],
                                   src["v112_unit_table"], src["t4"]["primary"]["coded"], rep_dir / "v119", n19, gap19)
         pub19 = json.loads(Path(src["v119"]["verdicts"]).read_text(encoding="utf-8"))
-        d19 = json_leaf_diff(pub19, doc19_re)
-        rep["v119_verdict_leaves_differ"] = len(d19)
-        rep["examples"]["v119"] = d19[:10]
+        rep["v119_verdicts"] = repro_compare_json(pub19, doc19_re)
     else:
-        rep["v119_verdict_leaves_differ"] = None
+        rep["v119_verdicts"] = None
         rep["v119_status"] = "not run (no v1.19 inputs supplied: synthetic test)"
-    bad = [k for k in ("coded_cells_differ", "v112_verdict_leaves_differ", "v112_unit_table_cells_differ",
-                       "v119_verdict_leaves_differ") if rep.get(k)] + ([] if rep["registry_same"] else ["registry"])
+    bad = repro_failures(rep)
     if bad:
-        raise Refused(f"reproduction failed ({bad}): nothing written (section 10.2 step 5). "
-                      f"{json.dumps(R3._jsonable(rep['examples']), ensure_ascii=False)[:2000]}")
-    log(f"[S-Q] reproduction: 0 coded cells, 0 v1.12 leaves, 0 table cells"
-        f"{', 0 v1.19 leaves' if S19 else ''} differ")
+        ex = {p: (rep[p] or {}).get("examples") for p in R3.REPRO_PARTS if isinstance(rep.get(p), dict)}
+        ex["coded"] = rep["examples"]["coded"]
+        raise Refused(f"reproduction failed ({bad}): nothing written (section 10.2 step 5; labels exact, numbers "
+                      f"|diff| < {R3.REPRO_TOL}). {json.dumps(R3._jsonable(ex), ensure_ascii=False)[:2000]}")
+    log(f"[S-Q] reproduction passed (labels exact, numbers |diff| < {R3.REPRO_TOL}): 0 coded cells differ; largest "
+        f"|diff| v1.12 verdicts {rep['v112_verdicts']['max_abs_diff']}, unit table "
+        f"{rep['v112_unit_table']['max_abs_diff']}, v1.19 verdicts "
+        f"{rep['v119_verdicts']['max_abs_diff'] if S19 else 'not run'}")
     # steps 1, 3: the text map and the coding
     mapped = normalise_records(raw)
     raw_sq = write_jsonl(mapped, scratch / "sq" / "v112_raw_SQ.jsonl")
