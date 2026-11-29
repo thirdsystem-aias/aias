@@ -172,11 +172,19 @@ class TestBuilds(unittest.TestCase):
             B.fill(TPL, "final", v, "sentiment")
 
     def test_final_build_refuses_a_key_from_a_draft_commit(self):
-        drafts = [k for k in S.LOCKED if S.is_draft(k)]
-        self.assertTrue(drafts)
-        with self.assertRaises(T.TokenError):
-            B.fill(TPL + "\n{{L:" + drafts[0] + "}}\n", "final", synthetic_values(), "grounding")
-        B.fill(TPL + "\n{{L:" + drafts[0] + "}}\n", "draft", part="grounding")   # allowed in a draft
+        # r1: no source is a draft any more (both re-pointed to lock tags); the guard is tested by marking
+        # one key's commit as a draft for the duration of the test.
+        self.assertEqual([k for k in S.LOCKED if S.is_draft(k)], [])
+        key = "gb.seed_hb2"
+        S.DRAFT_COMMITS[S.LOCKED[key]["commit"]] = "test: synthetic draft marker"
+        try:
+            drafts = [k for k in S.LOCKED if S.is_draft(k)]
+            self.assertIn(key, drafts)
+            with self.assertRaises(T.TokenError):
+                B.fill(TPL + "\n{{L:" + key + "}}\n", "final", synthetic_values(), "grounding")
+            B.fill(TPL + "\n{{L:" + key + "}}\n", "draft", part="grounding")   # allowed in a draft
+        finally:
+            S.DRAFT_COMMITS.clear()
 
     def test_cli_refuses_synthetic_values_in_real_mode_and_builds_outside_the_repo(self):
         with tempfile.TemporaryDirectory() as d:
