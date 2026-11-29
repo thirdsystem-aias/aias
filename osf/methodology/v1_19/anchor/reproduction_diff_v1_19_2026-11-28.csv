@@ -1,0 +1,48 @@
+study,file,leaf_or_cell,published,reproduced,abs_diff,counted_by_step5_as_written,hypothesis,label_published,label_reproduced
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.0.r,0.47672413793103446,0.4788976797964304,0.0021735418653959226,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.0.rel,0.6456509048453006,0.6476413971551439,0.0019904923098432725,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.100.r,0.11640221823495733,0.1189689618741506,0.002566743639193264,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.100.rel,0.2085309690964075,0.21264032502722974,0.004109355930822234,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.108.r,0.22801702191508513,0.2245147284401887,0.003502293474896445,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.108.rel,0.37135808029679257,0.36669992320334116,0.004658157093451409,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.124.r,0.4217731421121252,0.4207437294382839,0.0010294126738412679,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.124.rel,0.5933058230169648,0.5922865900729787,0.0010192329439860925,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.18.r,0.4656892296573421,0.4636153428108279,0.002073886846514217,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.18.rel,0.6354542562425922,0.6335207472210137,0.0019335090215785167,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.2.r,0.34910836762688613,0.35459533607681754,0.005486968449931406,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.2.rel,0.5175394001016778,0.5235443037974683,0.006004903695790542,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.26.r,0.4327788438761013,0.4299425064220116,0.0028363374540897324,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H32_SetSampling.per_split.26.rel,0.6041111588517085,0.601342367949897,0.00276879090181148,yes,H32_SetSampling,MARGINAL,MARGINAL
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.19.mean_excess.how feeling,0.003556487373960572,0.0035564873739605753,3.469446951953614e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.19.mean_excess.when,-0.023209777203675522,-0.023209777203675508,1.3877787807814457e-17,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.19.mean_excess.where,0.007030139054191359,0.007030139054191364,5.204170427930421e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.19.mean_excess.while,0.0016975201864537896,0.0016975201864537998,1.0191500421363742e-17,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.19.mean_excess.with what,-0.022964125262460798,-0.0229641252624608,3.469446951953614e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.19.mean_excess.with whom,0.01207709425767845,0.012077094257678455,5.204170427930421e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.20.mean_excess.when,0.0707138319302351,0.07071383193023512,1.3877787807814457e-17,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.20.mean_excess.where,-0.027004311061830592,-0.0270043110618306,6.938893903907228e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.20.mean_excess.with what,0.0162842570470808,0.016284257047080804,3.469446951953614e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.21.mean_excess.how feeling,0.028863211724918788,0.02886321172491878,6.938893903907228e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.21.mean_excess.when,-0.021151470283493415,-0.02115147028349344,2.42861286636753e-17,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.21.mean_excess.while,-0.011363909471826127,-0.011363909471826134,6.938893903907228e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.21.mean_excess.why,-0.024000170105968766,-0.024000170105968773,6.938893903907228e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.21.mean_excess.with what,0.010618345706034411,0.010618345706034404,6.938893903907228e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.22.mean_excess.when,-0.0022264563543984203,-0.0022264563543984116,8.673617379884035e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.22.mean_excess.where,-0.022563000004263145,-0.022563000004263138,6.938893903907228e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.22.mean_excess.while,-0.019093444775707714,-0.01909344477570772,6.938893903907228e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.22.mean_excess.why,-0.025752365410702215,-0.025752365410702197,1.734723475976807e-17,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.22.mean_excess.with what,0.02095299825456691,0.02095299825456692,1.0408340855860843e-17,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.22.mean_excess.with whom,0.002788885050563932,0.0027888850505639355,3.469446951953614e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.23.mean_excess.how feeling,-0.008548739022873795,-0.008548739022873793,1.734723475976807e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.23.mean_excess.when,0.0073075426207657316,0.0073075426207657185,1.3010426069826053e-17,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.23.mean_excess.where,-0.013050743031425912,-0.013050743031425914,1.734723475976807e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.23.mean_excess.while,0.01037864923021297,0.010378649230212967,3.469446951953614e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.23.mean_excess.with what,-0.007251150464933794,-0.007251150464933788,6.071532165918825e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.D36_profiles.category_mean_profiles.v0.23.mean_excess.with whom,0.028904019280478286,0.02890401928047828,6.938893903907228e-18,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.full.gap[3],0.9028354674021302,0.9028354674021304,2.220446049250313e-16,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.full.gap[4],0.9703944294295703,0.9703944294295701,2.220446049250313e-16,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.full.gap[5],1.0545451206178003,1.0545451206177998,4.440892098500626e-16,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.full.gap[7],1.104657974462251,1.1046579744622511,2.220446049250313e-16,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.residual.gap[1],0.8469940741643298,0.8469940741643296,2.220446049250313e-16,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.residual.gap[2],0.865515673940495,0.8655156739404952,2.220446049250313e-16,no (<= 1e-12),,,
+v1.19,v119_verdicts.json,.H36_Structure.residual.gap[4],0.9533144333247323,0.9533144333247325,2.220446049250313e-16,no (<= 1e-12),,,
