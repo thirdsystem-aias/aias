@@ -86,8 +86,8 @@ LIMITATIONS = (
     "part of each category.\n\n"
     "Part of Consistency's stability comes from the questions themselves; the comparison "
     "with shuffled answers measures that share but does not remove it. Questions were in "
-    "English. Neither score has yet been tested against what buyers do: stable, separate "
-    "scores are what a useful measure needs, not proof that it predicts sales."
+    "English. Neither score has yet been tested against what buyers do. Stable, separate "
+    "scores are what a useful measure needs first; whether they predict sales is a later test."
 )
 
 WHATS_NEXT = (
@@ -123,7 +123,7 @@ HYPOTHESIS_SCORING = [
      "verdict": "LOCKED RULE",
      "qualifier": "fixed before the November wave; 48 to 49% of brands rated in each wave",
      "status_class": "neutral"},
-    {"id": "P5", "headline": "Two numbers, not one",
+    {"id": "P5", "headline": "Two numbers, side by side",
      "proposition": "The AI Availability Score reports Presence and Consistency separately.",
      "verdict": "DECIDED",
      "qualifier": "8 of 8 pre-set combined scores failed; an average of the two still matched Presence at 0.97 in November",
