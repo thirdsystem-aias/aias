@@ -2379,20 +2379,20 @@
         "rev": "r1",
         "title": "Asked to pick one brand for a buyer, AI models chose the brands they name most",
         "date": "2026-11-28",
-        "date_source": "PDF CreationDate 2026-11-28 (not yet deposited or published)",
+        "date_source": "OSF deposit, version 1, 2026-11-29T06:12:27Z",
         "tier": 3,
         "design": "v2",
         "git_tag": null,
         "git_commit": "9fa81fb",
         "repo_path": "reports/briefs/v0_46/TS-BR-v0.46-r1_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
         "osf_path": "v46-stage2/reports/briefs/v0_46/TS-BR-v0.46-r1_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
-        "osf_version": null,
+        "osf_version": 1,
         "sha256": "47c1f1cbd9ada0dd28dc231e560c55c0ebf0c8918b285446a14370e339499016",
-        "sha256_source": "local build at 9fa81fb (reports/briefs/v0_46/TS-BR-v0.46-r1_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf)",
+        "sha256_source": "identical in: OSF v46-stage2/ v1 (file 6b0bc24b33c520f1954e7982), local build at 9fa81fb (reports/briefs/v0_46/TS-BR-v0.46-r1_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf)",
         "website": null,
         "status": "current",
         "held": false,
-        "note": "Tier 3 brief of the v0.46 (#76) Stage 2 report r1 final (branch v0.46-stage2, 73d4ed5), in the brief format approved by Pablo Nov 22, 2026, 10:47 am. Review gate record reviews/TS-BR-v0.46-r1/2026-11-28.md. osf_path is the planned location in OSF v46-stage2/ (osf.io/ec6wh); not yet deposited."
+        "note": "Tier 3 brief of the v0.46 (#76) Stage 2 report r1 final (branch v0.46-stage2, 73d4ed5), in the brief format approved by Pablo Nov 22, 2026, 10:47 am. Review gate record reviews/TS-BR-v0.46-r1/2026-11-28.md. Deposited in OSF v46-stage2/ (osf.io/ec6wh), verified by SHA-256 (API and re-download); receipt in reports/briefs/v0_46/osf_receipt.json."
       }
     ]
   }

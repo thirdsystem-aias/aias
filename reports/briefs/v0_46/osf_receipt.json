@@ -1,0 +1,23 @@
+{
+ "tool": "osf_deposit.py 1.0 (WaterButler upload, API sha256 check) + anonymous re-download",
+ "project": "ec6wh",
+ "code": "TS-BR-v0.46-r1",
+ "remote_path": "v46-stage2/reports/briefs/v0_46/TS-BR-v0.46-r1_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
+ "file": "TS-BR-v0.46-r1_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
+ "sha256_local": "47c1f1cbd9ada0dd28dc231e560c55c0ebf0c8918b285446a14370e339499016",
+ "sha256_osf": "47c1f1cbd9ada0dd28dc231e560c55c0ebf0c8918b285446a14370e339499016",
+ "sha256_redownload": "47c1f1cbd9ada0dd28dc231e560c55c0ebf0c8918b285446a14370e339499016",
+ "verified": "match",
+ "size": 80180,
+ "osf_file_id": "6b0bc24b33c520f1954e7982",
+ "osf_version": 1,
+ "osf_download_url": "https://osf.io/download/6b0bc24b33c520f1954e7982/",
+ "osf_view_url": "https://osf.io/ec6wh/files/osfstorage/6b0bc24b33c520f1954e7982",
+ "uploaded_utc": "2026-11-29T06:12:27Z",
+ "deposit_receipt": "~/aias/_worktrees/_runner_tmp/r1129_uploads/receipts/s76.json (status ok, exit 0; 3 match, 0 mismatch; no --allow-new-versions)",
+ "beside": {
+  "file": "v46-stage2/reports/briefs/v0_46/brief_v0_46_provenance.json",
+  "osf_file_id": "6b0bc24f37d81150464e79be",
+  "sha256_osf": "bc38bb0ff77ff9bef2308c93044199a40215b058ce0f1333eef6b13b549fff30"
+ }
+}
