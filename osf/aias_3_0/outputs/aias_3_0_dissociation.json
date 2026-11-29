@@ -1,0 +1,3834 @@
+{
+  "phase": "AIAS 3.0",
+  "prereg": "osf/aias_3_0/prereg/PRE_REGISTRATION_aias_3_0.md",
+  "prereg_tag": "aias-3-0-prereg-r1",
+  "created_utc": "2026-11-29T02:26:04+00:00",
+  "run": "dissociation",
+  "MQ_Lock": {
+    "check": "MQ_Lock",
+    "ok": true,
+    "why": [],
+    "tag": "aias-3-0-prereg-r1",
+    "commit": "2545427655a31d0a82623101e7bb5d8d3d34a1ea"
+  },
+  "MQ_Inputs_scorer": {
+    "imported": "/Users/pablou/aias/_worktrees/aias-3.0-scorer/osf/methodology/v1_12/scripts/score_v1_12.py",
+    "git_blob": "11cded95437fd2ed30c1cdf1120b23a5a3cebe2d",
+    "sha256": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+    "manifest_sha256": [
+      "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20"
+    ],
+    "blob_at_scored_commit": "11cded95437fd2ed30c1cdf1120b23a5a3cebe2d",
+    "pinned_blob": "11cded95437fd2ed30c1cdf1120b23a5a3cebe2d",
+    "passed": true
+  },
+  "MQ_SQ": {
+    "check": "MQ_SQ",
+    "ok": true,
+    "why": [],
+    "rule": {
+      "labels": "exact",
+      "numbers_abs_diff_lt": 0.01,
+      "coded_cells": "exact",
+      "registry": "exact"
+    },
+    "reproduction": {
+      "coded_cells_differ": 0,
+      "registry_same": true,
+      "v112_verdicts": {
+        "non_numeric_differ": 0,
+        "numbers_beyond_tolerance": 0,
+        "numbers_within_tolerance": 94,
+        "max_abs_diff": 0.004537810711995299
+      },
+      "v112_unit_table": {
+        "non_numeric_differ": 0,
+        "numbers_beyond_tolerance": 0,
+        "numbers_within_tolerance": 202,
+        "max_abs_diff": 4.440892098500626e-14
+      },
+      "v119_verdicts": {
+        "non_numeric_differ": 0,
+        "numbers_beyond_tolerance": 0,
+        "numbers_within_tolerance": 47,
+        "max_abs_diff": 0.006004903695790542
+      }
+    }
+  },
+  "MQ_Blind": {
+    "check": "MQ_Blind",
+    "ok": true,
+    "tag_date": "2026-11-27T10:40:04-06:00",
+    "early": [],
+    "label": null
+  },
+  "checks": {
+    "primary": {
+      "MQ_Parity": {
+        "check": "MQ_Parity (section 3)",
+        "units": 112,
+        "rated_112": 51,
+        "rho": {
+          "H1_Sep_Presence": {
+            "recomputed": 0.05456359946549266,
+            "v1_12": 0.05456359946549266,
+            "n": 51,
+            "v1_12_n": 51,
+            "equal": true
+          },
+          "H2_Sep_Consistency": {
+            "recomputed": -0.06048392560190567,
+            "v1_12": -0.06048392560190567,
+            "n": 47,
+            "v1_12_n": 47,
+            "equal": true
+          }
+        },
+        "mismatches": {},
+        "n_mismatches": {},
+        "passed": true
+      },
+      "MQ_Join": {
+        "units": 112,
+        "unique": 112,
+        "duplicates": [],
+        "not_in_registry": [],
+        "registry_not_in_table": [],
+        "profile_t3_missing": [],
+        "passed": true
+      },
+      "legacy": {
+        "check": "P_t3_legacy (unit table) = AIAS 2.0 t3 P (profiles)",
+        "mismatches": [],
+        "passed": true
+      }
+    },
+    "SQ": {
+      "MQ_Parity": {
+        "check": "MQ_Parity (section 3)",
+        "units": 112,
+        "rated_112": 51,
+        "rho": {
+          "H1_Sep_Presence": {
+            "recomputed": 0.12996057327235525,
+            "v1_12": 0.12996057327235525,
+            "n": 51,
+            "v1_12_n": 51,
+            "equal": true
+          },
+          "H2_Sep_Consistency": {
+            "recomputed": -0.016049394946960116,
+            "v1_12": -0.016049394946960116,
+            "n": 48,
+            "v1_12_n": 48,
+            "equal": true
+          }
+        },
+        "mismatches": {},
+        "n_mismatches": {},
+        "passed": true
+      },
+      "MQ_Join": {
+        "units": 112,
+        "unique": 112,
+        "duplicates": [],
+        "not_in_registry": [],
+        "registry_not_in_table": [],
+        "profile_t3_missing": [],
+        "passed": true
+      },
+      "legacy": {
+        "check": "P_t3_legacy (unit table) = AIAS 2.0 t3 P (profiles)",
+        "mismatches": [],
+        "passed": true
+      }
+    }
+  },
+  "seeds": {
+    "tests": {
+      "H3_Cov_Joint": 330001,
+      "H3_Cov_P_U3": 330002,
+      "H3_Cov_C_U3": 330003,
+      "D_PC_U3": 330004,
+      "calibration_bootstrap": 330010,
+      "dissociation_bootstrap": 330020,
+      "bridge_bootstrap": 330021
+    },
+    "sensitivities": {
+      "SA": 330030,
+      "S-COI": 330031,
+      "SB": 330032,
+      "SC": 330033,
+      "SD": 330034,
+      "SE": 330035,
+      "SF": 330036
+    }
+  },
+  "draws": {
+    "permutation": 10000,
+    "bootstrap": 10000
+  },
+  "label": "confirmatory as registered",
+  "primary": {
+    "U3": {
+      "n": 47,
+      "units": [
+        [
+          "v0.19",
+          "Audeze"
+        ],
+        [
+          "v0.19",
+          "Audio-Technica"
+        ],
+        [
+          "v0.19",
+          "Beyerdynamic"
+        ],
+        [
+          "v0.19",
+          "Dan Clark Audio"
+        ],
+        [
+          "v0.19",
+          "Focal"
+        ],
+        [
+          "v0.19",
+          "HiFiMan"
+        ],
+        [
+          "v0.19",
+          "Meze"
+        ],
+        [
+          "v0.19",
+          "Sennheiser"
+        ],
+        [
+          "v0.19",
+          "Sony"
+        ],
+        [
+          "v0.19",
+          "Stax"
+        ],
+        [
+          "v0.20",
+          "CeraVe"
+        ],
+        [
+          "v0.20",
+          "Cetaphil"
+        ],
+        [
+          "v0.20",
+          "Eucerin"
+        ],
+        [
+          "v0.20",
+          "La Roche-Posay"
+        ],
+        [
+          "v0.20",
+          "Paula's Choice"
+        ],
+        [
+          "v0.20",
+          "SkinCeuticals"
+        ],
+        [
+          "v0.20",
+          "The Ordinary"
+        ],
+        [
+          "v0.21",
+          "Bobbi Brown"
+        ],
+        [
+          "v0.21",
+          "Charlotte Tilbury"
+        ],
+        [
+          "v0.21",
+          "Fenty Beauty"
+        ],
+        [
+          "v0.21",
+          "Laura Mercier"
+        ],
+        [
+          "v0.21",
+          "MAC Cosmetics"
+        ],
+        [
+          "v0.21",
+          "Maybelline"
+        ],
+        [
+          "v0.21",
+          "NARS"
+        ],
+        [
+          "v0.21",
+          "NYX Professional Makeup"
+        ],
+        [
+          "v0.21",
+          "Pat McGrath Labs"
+        ],
+        [
+          "v0.21",
+          "Rare Beauty"
+        ],
+        [
+          "v0.21",
+          "e.l.f. Cosmetics"
+        ],
+        [
+          "v0.22",
+          "BMW"
+        ],
+        [
+          "v0.22",
+          "Chevrolet"
+        ],
+        [
+          "v0.22",
+          "Ford"
+        ],
+        [
+          "v0.22",
+          "Honda"
+        ],
+        [
+          "v0.22",
+          "Hyundai"
+        ],
+        [
+          "v0.22",
+          "Mercedes-Benz"
+        ],
+        [
+          "v0.22",
+          "Toyota"
+        ],
+        [
+          "v0.22",
+          "Volkswagen"
+        ],
+        [
+          "v0.23",
+          "S02"
+        ],
+        [
+          "v0.23",
+          "S05"
+        ],
+        [
+          "v0.23",
+          "S09"
+        ],
+        [
+          "v0.23",
+          "S11"
+        ],
+        [
+          "v0.23",
+          "S13"
+        ],
+        [
+          "v0.23",
+          "S14"
+        ],
+        [
+          "v0.23",
+          "S15"
+        ],
+        [
+          "v0.23",
+          "S17"
+        ],
+        [
+          "v0.23",
+          "S19"
+        ],
+        [
+          "v0.23",
+          "S20"
+        ],
+        [
+          "v0.23",
+          "S22"
+        ]
+      ]
+    },
+    "joint": {
+      "statistic": "R_adj",
+      "n": 47,
+      "categories": 5,
+      "predecessors": [
+        "P",
+        "C*"
+      ],
+      "perm_seed": 330001,
+      "n_perm": 10000,
+      "sided": "one (R^2)",
+      "units": [
+        [
+          "v0.19",
+          "Audeze"
+        ],
+        [
+          "v0.19",
+          "Audio-Technica"
+        ],
+        [
+          "v0.19",
+          "Beyerdynamic"
+        ],
+        [
+          "v0.19",
+          "Dan Clark Audio"
+        ],
+        [
+          "v0.19",
+          "Focal"
+        ],
+        [
+          "v0.19",
+          "HiFiMan"
+        ],
+        [
+          "v0.19",
+          "Meze"
+        ],
+        [
+          "v0.19",
+          "Sennheiser"
+        ],
+        [
+          "v0.19",
+          "Sony"
+        ],
+        [
+          "v0.19",
+          "Stax"
+        ],
+        [
+          "v0.20",
+          "CeraVe"
+        ],
+        [
+          "v0.20",
+          "Cetaphil"
+        ],
+        [
+          "v0.20",
+          "Eucerin"
+        ],
+        [
+          "v0.20",
+          "La Roche-Posay"
+        ],
+        [
+          "v0.20",
+          "Paula's Choice"
+        ],
+        [
+          "v0.20",
+          "SkinCeuticals"
+        ],
+        [
+          "v0.20",
+          "The Ordinary"
+        ],
+        [
+          "v0.21",
+          "Bobbi Brown"
+        ],
+        [
+          "v0.21",
+          "Charlotte Tilbury"
+        ],
+        [
+          "v0.21",
+          "Fenty Beauty"
+        ],
+        [
+          "v0.21",
+          "Laura Mercier"
+        ],
+        [
+          "v0.21",
+          "MAC Cosmetics"
+        ],
+        [
+          "v0.21",
+          "Maybelline"
+        ],
+        [
+          "v0.21",
+          "NARS"
+        ],
+        [
+          "v0.21",
+          "NYX Professional Makeup"
+        ],
+        [
+          "v0.21",
+          "Pat McGrath Labs"
+        ],
+        [
+          "v0.21",
+          "Rare Beauty"
+        ],
+        [
+          "v0.21",
+          "e.l.f. Cosmetics"
+        ],
+        [
+          "v0.22",
+          "BMW"
+        ],
+        [
+          "v0.22",
+          "Chevrolet"
+        ],
+        [
+          "v0.22",
+          "Ford"
+        ],
+        [
+          "v0.22",
+          "Honda"
+        ],
+        [
+          "v0.22",
+          "Hyundai"
+        ],
+        [
+          "v0.22",
+          "Mercedes-Benz"
+        ],
+        [
+          "v0.22",
+          "Toyota"
+        ],
+        [
+          "v0.22",
+          "Volkswagen"
+        ],
+        [
+          "v0.23",
+          "S02"
+        ],
+        [
+          "v0.23",
+          "S05"
+        ],
+        [
+          "v0.23",
+          "S09"
+        ],
+        [
+          "v0.23",
+          "S11"
+        ],
+        [
+          "v0.23",
+          "S13"
+        ],
+        [
+          "v0.23",
+          "S14"
+        ],
+        [
+          "v0.23",
+          "S15"
+        ],
+        [
+          "v0.23",
+          "S17"
+        ],
+        [
+          "v0.23",
+          "S19"
+        ],
+        [
+          "v0.23",
+          "S20"
+        ],
+        [
+          "v0.23",
+          "S22"
+        ]
+      ],
+      "per_category": {
+        "v0.19": 10,
+        "v0.20": 7,
+        "v0.21": 11,
+        "v0.22": 8,
+        "v0.23": 11
+      },
+      "R2": 0.005987098942079716,
+      "R2_adj": -0.04371354611081624,
+      "R_adj": 0.0,
+      "p_perm": 0.8933106689331067,
+      "below_n_floor": false,
+      "verdict": "CONFIRMED"
+    },
+    "pairs": {
+      "P_Cov": {
+        "rho_w": 0.03903109699018635,
+        "n": 47,
+        "n_categories": 5,
+        "per_category": {
+          "v0.19": 10,
+          "v0.20": 7,
+          "v0.21": 11,
+          "v0.22": 8,
+          "v0.23": 11
+        },
+        "dropped_categories": {},
+        "p_perm": 0.8135186481351865,
+        "n_perm": 10000,
+        "perm_seed": 330002,
+        "sided": "two",
+        "centred": true,
+        "below_n_floor": false,
+        "verdict": "CONFIRMED",
+        "units": [
+          [
+            "v0.19",
+            "Audeze"
+          ],
+          [
+            "v0.19",
+            "Audio-Technica"
+          ],
+          [
+            "v0.19",
+            "Beyerdynamic"
+          ],
+          [
+            "v0.19",
+            "Dan Clark Audio"
+          ],
+          [
+            "v0.19",
+            "Focal"
+          ],
+          [
+            "v0.19",
+            "HiFiMan"
+          ],
+          [
+            "v0.19",
+            "Meze"
+          ],
+          [
+            "v0.19",
+            "Sennheiser"
+          ],
+          [
+            "v0.19",
+            "Sony"
+          ],
+          [
+            "v0.19",
+            "Stax"
+          ],
+          [
+            "v0.20",
+            "CeraVe"
+          ],
+          [
+            "v0.20",
+            "Cetaphil"
+          ],
+          [
+            "v0.20",
+            "Eucerin"
+          ],
+          [
+            "v0.20",
+            "La Roche-Posay"
+          ],
+          [
+            "v0.20",
+            "Paula's Choice"
+          ],
+          [
+            "v0.20",
+            "SkinCeuticals"
+          ],
+          [
+            "v0.20",
+            "The Ordinary"
+          ],
+          [
+            "v0.21",
+            "Bobbi Brown"
+          ],
+          [
+            "v0.21",
+            "Charlotte Tilbury"
+          ],
+          [
+            "v0.21",
+            "Fenty Beauty"
+          ],
+          [
+            "v0.21",
+            "Laura Mercier"
+          ],
+          [
+            "v0.21",
+            "MAC Cosmetics"
+          ],
+          [
+            "v0.21",
+            "Maybelline"
+          ],
+          [
+            "v0.21",
+            "NARS"
+          ],
+          [
+            "v0.21",
+            "NYX Professional Makeup"
+          ],
+          [
+            "v0.21",
+            "Pat McGrath Labs"
+          ],
+          [
+            "v0.21",
+            "Rare Beauty"
+          ],
+          [
+            "v0.21",
+            "e.l.f. Cosmetics"
+          ],
+          [
+            "v0.22",
+            "BMW"
+          ],
+          [
+            "v0.22",
+            "Chevrolet"
+          ],
+          [
+            "v0.22",
+            "Ford"
+          ],
+          [
+            "v0.22",
+            "Honda"
+          ],
+          [
+            "v0.22",
+            "Hyundai"
+          ],
+          [
+            "v0.22",
+            "Mercedes-Benz"
+          ],
+          [
+            "v0.22",
+            "Toyota"
+          ],
+          [
+            "v0.22",
+            "Volkswagen"
+          ],
+          [
+            "v0.23",
+            "S02"
+          ],
+          [
+            "v0.23",
+            "S05"
+          ],
+          [
+            "v0.23",
+            "S09"
+          ],
+          [
+            "v0.23",
+            "S11"
+          ],
+          [
+            "v0.23",
+            "S13"
+          ],
+          [
+            "v0.23",
+            "S14"
+          ],
+          [
+            "v0.23",
+            "S15"
+          ],
+          [
+            "v0.23",
+            "S17"
+          ],
+          [
+            "v0.23",
+            "S19"
+          ],
+          [
+            "v0.23",
+            "S20"
+          ],
+          [
+            "v0.23",
+            "S22"
+          ]
+        ]
+      },
+      "C_Cov": {
+        "rho_w": -0.06048392560190567,
+        "n": 47,
+        "n_categories": 5,
+        "per_category": {
+          "v0.19": 10,
+          "v0.20": 7,
+          "v0.21": 11,
+          "v0.22": 8,
+          "v0.23": 11
+        },
+        "dropped_categories": {},
+        "p_perm": 0.7188281171882812,
+        "n_perm": 10000,
+        "perm_seed": 330003,
+        "sided": "two",
+        "centred": true,
+        "below_n_floor": false,
+        "verdict": "CONFIRMED",
+        "units": [
+          [
+            "v0.19",
+            "Audeze"
+          ],
+          [
+            "v0.19",
+            "Audio-Technica"
+          ],
+          [
+            "v0.19",
+            "Beyerdynamic"
+          ],
+          [
+            "v0.19",
+            "Dan Clark Audio"
+          ],
+          [
+            "v0.19",
+            "Focal"
+          ],
+          [
+            "v0.19",
+            "HiFiMan"
+          ],
+          [
+            "v0.19",
+            "Meze"
+          ],
+          [
+            "v0.19",
+            "Sennheiser"
+          ],
+          [
+            "v0.19",
+            "Sony"
+          ],
+          [
+            "v0.19",
+            "Stax"
+          ],
+          [
+            "v0.20",
+            "CeraVe"
+          ],
+          [
+            "v0.20",
+            "Cetaphil"
+          ],
+          [
+            "v0.20",
+            "Eucerin"
+          ],
+          [
+            "v0.20",
+            "La Roche-Posay"
+          ],
+          [
+            "v0.20",
+            "Paula's Choice"
+          ],
+          [
+            "v0.20",
+            "SkinCeuticals"
+          ],
+          [
+            "v0.20",
+            "The Ordinary"
+          ],
+          [
+            "v0.21",
+            "Bobbi Brown"
+          ],
+          [
+            "v0.21",
+            "Charlotte Tilbury"
+          ],
+          [
+            "v0.21",
+            "Fenty Beauty"
+          ],
+          [
+            "v0.21",
+            "Laura Mercier"
+          ],
+          [
+            "v0.21",
+            "MAC Cosmetics"
+          ],
+          [
+            "v0.21",
+            "Maybelline"
+          ],
+          [
+            "v0.21",
+            "NARS"
+          ],
+          [
+            "v0.21",
+            "NYX Professional Makeup"
+          ],
+          [
+            "v0.21",
+            "Pat McGrath Labs"
+          ],
+          [
+            "v0.21",
+            "Rare Beauty"
+          ],
+          [
+            "v0.21",
+            "e.l.f. Cosmetics"
+          ],
+          [
+            "v0.22",
+            "BMW"
+          ],
+          [
+            "v0.22",
+            "Chevrolet"
+          ],
+          [
+            "v0.22",
+            "Ford"
+          ],
+          [
+            "v0.22",
+            "Honda"
+          ],
+          [
+            "v0.22",
+            "Hyundai"
+          ],
+          [
+            "v0.22",
+            "Mercedes-Benz"
+          ],
+          [
+            "v0.22",
+            "Toyota"
+          ],
+          [
+            "v0.22",
+            "Volkswagen"
+          ],
+          [
+            "v0.23",
+            "S02"
+          ],
+          [
+            "v0.23",
+            "S05"
+          ],
+          [
+            "v0.23",
+            "S09"
+          ],
+          [
+            "v0.23",
+            "S11"
+          ],
+          [
+            "v0.23",
+            "S13"
+          ],
+          [
+            "v0.23",
+            "S14"
+          ],
+          [
+            "v0.23",
+            "S15"
+          ],
+          [
+            "v0.23",
+            "S17"
+          ],
+          [
+            "v0.23",
+            "S19"
+          ],
+          [
+            "v0.23",
+            "S20"
+          ],
+          [
+            "v0.23",
+            "S22"
+          ]
+        ],
+        "source": "carried: v1.12 H2_Sep_Consistency (section 5.3)",
+        "U3_equals_v112_H2_set": true
+      },
+      "P_C": {
+        "rho_w": 0.14420498271322518,
+        "n": 47,
+        "n_categories": 5,
+        "per_category": {
+          "v0.19": 10,
+          "v0.20": 7,
+          "v0.21": 11,
+          "v0.22": 8,
+          "v0.23": 11
+        },
+        "dropped_categories": {},
+        "p_perm": 0.37266273372662734,
+        "n_perm": 10000,
+        "perm_seed": 330004,
+        "sided": "two",
+        "centred": true,
+        "below_n_floor": false,
+        "units": [
+          [
+            "v0.19",
+            "Audeze"
+          ],
+          [
+            "v0.19",
+            "Audio-Technica"
+          ],
+          [
+            "v0.19",
+            "Beyerdynamic"
+          ],
+          [
+            "v0.19",
+            "Dan Clark Audio"
+          ],
+          [
+            "v0.19",
+            "Focal"
+          ],
+          [
+            "v0.19",
+            "HiFiMan"
+          ],
+          [
+            "v0.19",
+            "Meze"
+          ],
+          [
+            "v0.19",
+            "Sennheiser"
+          ],
+          [
+            "v0.19",
+            "Sony"
+          ],
+          [
+            "v0.19",
+            "Stax"
+          ],
+          [
+            "v0.20",
+            "CeraVe"
+          ],
+          [
+            "v0.20",
+            "Cetaphil"
+          ],
+          [
+            "v0.20",
+            "Eucerin"
+          ],
+          [
+            "v0.20",
+            "La Roche-Posay"
+          ],
+          [
+            "v0.20",
+            "Paula's Choice"
+          ],
+          [
+            "v0.20",
+            "SkinCeuticals"
+          ],
+          [
+            "v0.20",
+            "The Ordinary"
+          ],
+          [
+            "v0.21",
+            "Bobbi Brown"
+          ],
+          [
+            "v0.21",
+            "Charlotte Tilbury"
+          ],
+          [
+            "v0.21",
+            "Fenty Beauty"
+          ],
+          [
+            "v0.21",
+            "Laura Mercier"
+          ],
+          [
+            "v0.21",
+            "MAC Cosmetics"
+          ],
+          [
+            "v0.21",
+            "Maybelline"
+          ],
+          [
+            "v0.21",
+            "NARS"
+          ],
+          [
+            "v0.21",
+            "NYX Professional Makeup"
+          ],
+          [
+            "v0.21",
+            "Pat McGrath Labs"
+          ],
+          [
+            "v0.21",
+            "Rare Beauty"
+          ],
+          [
+            "v0.21",
+            "e.l.f. Cosmetics"
+          ],
+          [
+            "v0.22",
+            "BMW"
+          ],
+          [
+            "v0.22",
+            "Chevrolet"
+          ],
+          [
+            "v0.22",
+            "Ford"
+          ],
+          [
+            "v0.22",
+            "Honda"
+          ],
+          [
+            "v0.22",
+            "Hyundai"
+          ],
+          [
+            "v0.22",
+            "Mercedes-Benz"
+          ],
+          [
+            "v0.22",
+            "Toyota"
+          ],
+          [
+            "v0.22",
+            "Volkswagen"
+          ],
+          [
+            "v0.23",
+            "S02"
+          ],
+          [
+            "v0.23",
+            "S05"
+          ],
+          [
+            "v0.23",
+            "S09"
+          ],
+          [
+            "v0.23",
+            "S11"
+          ],
+          [
+            "v0.23",
+            "S13"
+          ],
+          [
+            "v0.23",
+            "S14"
+          ],
+          [
+            "v0.23",
+            "S15"
+          ],
+          [
+            "v0.23",
+            "S17"
+          ],
+          [
+            "v0.23",
+            "S19"
+          ],
+          [
+            "v0.23",
+            "S20"
+          ],
+          [
+            "v0.23",
+            "S22"
+          ]
+        ],
+        "verdict_reading": "CONFIRMED",
+        "role": "descriptive (section 5.3)"
+      }
+    },
+    "verdicts": {
+      "H3_Cov_Joint": "CONFIRMED",
+      "H3_Cov_P_U3": "CONFIRMED",
+      "H3_Cov_C_U3": "CONFIRMED"
+    },
+    "bootstrap": {
+      "seed": 330020,
+      "n_boot": 10000,
+      "percentile": 95,
+      "intervals": {
+        "R_adj": {
+          "ci95": [
+            0.0,
+            0.4312983995668594
+          ],
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "rho_Cov_P": {
+          "ci95": [
+            -0.29760237510841314,
+            0.3448028253805576
+          ],
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "rho_Cov_C": {
+          "ci95": [
+            -0.41244167777566176,
+            0.28048822177442384
+          ],
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "rho_P_C": {
+          "ci95": [
+            -0.15882222606212915,
+            0.41206199213172806
+          ],
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      }
+    },
+    "sensitivities": {
+      "SA": {
+        "excluded": [
+          [
+            "v0.19",
+            "Denon"
+          ]
+        ],
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 47,
+            "categories": 5,
+            "p_perm": 0.8933106689331067,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.03903109699018635,
+            "n": 47,
+            "p_perm": 0.8166183381661833,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": -0.06048392560190567,
+            "n": 47,
+            "p_perm": 0.7147285271472853,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.14420498271322518,
+            "n": 47,
+            "p_perm": 0.36976302369763026,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "S-COI": {
+        "excluded": [
+          [
+            "v0.19",
+            "Denon"
+          ],
+          [
+            "v0.22",
+            "Chevrolet"
+          ],
+          [
+            "v0.22",
+            "BMW"
+          ],
+          [
+            "v0.22",
+            "Bentley"
+          ],
+          [
+            "v0.23",
+            "S03"
+          ],
+          [
+            "v0.20",
+            "Eucerin"
+          ]
+        ],
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 44,
+            "categories": 5,
+            "p_perm": 0.8845115488451155,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.07280864245302554,
+            "n": 44,
+            "p_perm": 0.6812318768123188,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": -0.03115730432305633,
+            "n": 44,
+            "p_perm": 0.8620137986201379,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.19196449826012937,
+            "n": 44,
+            "p_perm": 0.27547245275472454,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "SB": {
+        "what": "uncentred pooled ranks for the pairwise rows (v1.12 S9); the joint test keeps centred ranks",
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 47,
+            "categories": 5,
+            "p_perm": 0.8968103189681031,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.10650227722539138,
+            "n": 47,
+            "p_perm": 0.529047095290471,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": 0.013881143669845454,
+            "n": 47,
+            "p_perm": 0.9333066693330667,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.20436687951595647,
+            "n": 47,
+            "p_perm": 0.21877812218778123,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "SC": {
+        "leave_one_category_out": {
+          "without v0.19": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 37,
+                "categories": 4,
+                "p_perm": 0.8954104589541045,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": -0.07260179980610919,
+                "n": 37,
+                "p_perm": 0.7017298270172982,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": -0.06384816871830265,
+                "n": 37,
+                "p_perm": 0.7314268573142686,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": 0.2145331930492834,
+                "n": 37,
+                "p_perm": 0.24377562243775622,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          },
+          "without v0.20": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 40,
+                "categories": 4,
+                "p_perm": 0.8459154084591541,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": 0.09170344536882578,
+                "n": 40,
+                "p_perm": 0.6003399660033997,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": -0.03052328805615385,
+                "n": 40,
+                "p_perm": 0.8569143085691431,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": 0.11516047221027527,
+                "n": 40,
+                "p_perm": 0.49905009499050096,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          },
+          "without v0.21": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 36,
+                "categories": 4,
+                "p_perm": 0.47655234476552344,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": -0.055343612230607596,
+                "n": 36,
+                "p_perm": 0.7747225277472253,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": -0.2211631128848316,
+                "n": 36,
+                "p_perm": 0.2390760923907609,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": -0.007640882186190741,
+                "n": 36,
+                "p_perm": 0.9726027397260274,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          },
+          "without v0.22": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 39,
+                "categories": 4,
+                "p_perm": 0.8001199880011999,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": 0.11684424068522334,
+                "n": 39,
+                "p_perm": 0.5131486851314868,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": -0.0075757662715457055,
+                "n": 39,
+                "p_perm": 0.9721027897210279,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": 0.18693030705834088,
+                "n": 39,
+                "p_perm": 0.2820717928207179,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          },
+          "without v0.23": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 36,
+                "categories": 4,
+                "p_perm": 0.8868113188681132,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": 0.0897806932929296,
+                "n": 36,
+                "p_perm": 0.639036096390361,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": -0.0019084004217450896,
+                "n": 36,
+                "p_perm": 0.9956004399560044,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": 0.202870906284633,
+                "n": 36,
+                "p_perm": 0.2816718328167183,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          }
+        },
+        "range": {
+          "R_adj": [
+            0.0,
+            0.0
+          ],
+          "rho_Cov_P": [
+            -0.07260179980610919,
+            0.11684424068522334
+          ],
+          "rho_Cov_C": [
+            -0.2211631128848316,
+            -0.0019084004217450896
+          ],
+          "rho_P_C": [
+            -0.007640882186190741,
+            0.2145331930492834
+          ]
+        }
+      },
+      "SD": {
+        "what": "Cov* from the continuity panel C3 (cov_star_C3); comparators unchanged",
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 50,
+            "categories": 5,
+            "p_perm": 0.9585041495850415,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": -0.021764089187310137,
+            "n": 50,
+            "p_perm": 0.8935106489351065,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": -0.04350321239701459,
+            "n": 50,
+            "p_perm": 0.7923207679232077,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.10327024074829755,
+            "n": 50,
+            "p_perm": 0.5147485251474853,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "SE": {
+        "what": "Cov*_mid (cov_star_mid_S8) in place of Cov*",
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 47,
+            "categories": 5,
+            "p_perm": 0.5334466553344666,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.162853887441812,
+            "n": 47,
+            "p_perm": 0.3137686231376862,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": 0.1061828916122344,
+            "n": 47,
+            "p_perm": 0.5209479052094791,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.14420498271322518,
+            "n": 47,
+            "p_perm": 0.3798620137986201,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "SF": {
+        "floor_6": {
+          "dissociation": {
+            "H3_Cov_Joint": {
+              "R_adj": 0.0,
+              "n": 56,
+              "categories": 5,
+              "p_perm": 0.7638236176382361,
+              "verdict": "CONFIRMED"
+            },
+            "H3_Cov_P_U3": {
+              "rho_w": 0.10359263947086433,
+              "n": 56,
+              "p_perm": 0.47485251474852513,
+              "verdict": "CONFIRMED"
+            },
+            "H3_Cov_C_U3": {
+              "rho_w": 0.020859423930073284,
+              "n": 56,
+              "p_perm": 0.8881111888811118,
+              "verdict": "CONFIRMED"
+            },
+            "D_PC_U3": {
+              "rho_w": 0.0928482537623761,
+              "n": 56,
+              "p_perm": 0.5123487651234877,
+              "verdict_reading": "CONFIRMED"
+            }
+          }
+        },
+        "floor_28": {
+          "dissociation": {
+            "H3_Cov_Joint": {
+              "R_adj": null,
+              "n": 25,
+              "categories": 3,
+              "p_perm": null,
+              "verdict": "UNDETERMINED"
+            },
+            "H3_Cov_P_U3": {
+              "rho_w": 0.038327758791991656,
+              "n": 25,
+              "p_perm": 0.8677132286771323,
+              "verdict": "UNDETERMINED"
+            },
+            "H3_Cov_C_U3": {
+              "rho_w": 0.2222222222222222,
+              "n": 25,
+              "p_perm": 0.32066793320667936,
+              "verdict": "UNDETERMINED"
+            },
+            "D_PC_U3": {
+              "rho_w": 0.35888719596137647,
+              "n": 25,
+              "p_perm": 0.09459054094590541,
+              "verdict_reading": "UNDETERMINED"
+            }
+          }
+        }
+      }
+    },
+    "verdict_changes_under_sensitivities": [
+      {
+        "sensitivity": "SF / floor_28",
+        "test": "H3_Cov_Joint",
+        "primary": "CONFIRMED",
+        "under_sensitivity": "UNDETERMINED"
+      },
+      {
+        "sensitivity": "SF / floor_28",
+        "test": "H3_Cov_P_U3",
+        "primary": "CONFIRMED",
+        "under_sensitivity": "UNDETERMINED"
+      },
+      {
+        "sensitivity": "SF / floor_28",
+        "test": "H3_Cov_C_U3",
+        "primary": "CONFIRMED",
+        "under_sensitivity": "UNDETERMINED"
+      }
+    ],
+    "descriptives": {
+      "D2_rated": {
+        "per_category": {
+          "v0.19": {
+            "units": 16,
+            "P_defined": 16,
+            "C_rated": 11,
+            "Cov_rated": 11,
+            "U3": 10
+          },
+          "v0.20": {
+            "units": 24,
+            "P_defined": 24,
+            "C_rated": 13,
+            "Cov_rated": 7,
+            "U3": 7
+          },
+          "v0.21": {
+            "units": 24,
+            "P_defined": 24,
+            "C_rated": 15,
+            "Cov_rated": 12,
+            "U3": 11
+          },
+          "v0.22": {
+            "units": 24,
+            "P_defined": 24,
+            "C_rated": 14,
+            "Cov_rated": 8,
+            "U3": 8
+          },
+          "v0.23": {
+            "units": 24,
+            "P_defined": 24,
+            "C_rated": 17,
+            "Cov_rated": 13,
+            "U3": 11
+          }
+        },
+        "by_presence_tercile": {
+          "low": {
+            "units": 37,
+            "Cov_rated": 3,
+            "U3": 1
+          },
+          "middle": {
+            "units": 37,
+            "Cov_rated": 15,
+            "U3": 13
+          },
+          "high": {
+            "units": 38,
+            "Cov_rated": 33,
+            "U3": 33
+          }
+        },
+        "U3_share_of_112": 0.41964285714285715
+      },
+      "D4_joint_on_U3": {
+        "v0.19": {
+          "n": 10,
+          "P": {
+            "n": 10,
+            "median": 70.37037037037037,
+            "q1": 60.18518518518518,
+            "q3": 73.45679012345678,
+            "min": 44.444444444444436,
+            "max": 100.0
+          },
+          "C_star": {
+            "n": 10,
+            "median": 97.11288711288711,
+            "q1": 94.0647546897547,
+            "q3": 98.29274891774891,
+            "min": 88.13692480359148,
+            "max": 100.0
+          },
+          "Cov_star": {
+            "n": 10,
+            "median": 23.321857216837223,
+            "q1": 16.897321617485677,
+            "q3": 32.66605164267087,
+            "min": 11.849509066872072,
+            "max": 50.0
+          },
+          "spearman": {
+            "P_C": -0.10365853658536585,
+            "P_Cov": 0.43161293601284584,
+            "C_Cov": -0.04863244349440517
+          }
+        },
+        "v0.20": {
+          "n": 7,
+          "P": {
+            "n": 7,
+            "median": 79.01234567901234,
+            "q1": 58.641975308641975,
+            "q3": 89.50617283950616,
+            "min": 48.148148148148145,
+            "max": 100.0
+          },
+          "C_star": {
+            "n": 7,
+            "median": 94.70695970695971,
+            "q1": 86.72334201745966,
+            "q3": 96.66971916971917,
+            "min": 53.39105339105339,
+            "max": 100.0
+          },
+          "Cov_star": {
+            "n": 7,
+            "median": 15.204447303265024,
+            "q1": 13.42785147045917,
+            "q3": 27.540813533168546,
+            "min": 11.086345040063012,
+            "max": 38.897118091512475
+          },
+          "spearman": {
+            "P_C": 0.5,
+            "P_Cov": -0.6071428571428571,
+            "C_Cov": -0.42857142857142855
+          }
+        },
+        "v0.21": {
+          "n": 11,
+          "P": {
+            "n": 11,
+            "median": 76.5432098765432,
+            "q1": 64.81481481481481,
+            "q3": 79.62962962962962,
+            "min": 45.679012345679006,
+            "max": 93.82716049382715
+          },
+          "C_star": {
+            "n": 11,
+            "median": 91.91176470588236,
+            "q1": 85.21823855157189,
+            "q3": 96.67582417582418,
+            "min": 63.456790123456784,
+            "max": 100.0
+          },
+          "Cov_star": {
+            "n": 11,
+            "median": 26.22774747179284,
+            "q1": 20.969041489703585,
+            "q3": 29.731300240243254,
+            "min": 14.536655149253718,
+            "max": 36.886363189254155
+          },
+          "spearman": {
+            "P_C": 0.5080104834060724,
+            "P_Cov": 0.2648429436867894,
+            "C_Cov": 0.3234632537805257
+          }
+        },
+        "v0.22": {
+          "n": 8,
+          "P": {
+            "n": 8,
+            "median": 66.0493827160494,
+            "q1": 57.71604938271605,
+            "q3": 76.85185185185185,
+            "min": 46.913580246913575,
+            "max": 82.71604938271605
+          },
+          "C_star": {
+            "n": 8,
+            "median": 97.0467032967033,
+            "q1": 94.52290764790764,
+            "q3": 97.79761904761905,
+            "min": 80.87912087912088,
+            "max": 100.0
+          },
+          "Cov_star": {
+            "n": 8,
+            "median": 18.952069040047398,
+            "q1": 14.608200565164426,
+            "q3": 23.615822878104186,
+            "min": 3.519035986882929,
+            "max": 27.005114269786468
+          },
+          "spearman": {
+            "P_C": -0.19047619047619047,
+            "P_Cov": -0.5714285714285714,
+            "C_Cov": -0.47619047619047616
+          }
+        },
+        "v0.23": {
+          "n": 11,
+          "P": {
+            "n": 11,
+            "median": 53.086419753086425,
+            "q1": 45.06172839506172,
+            "q3": 62.345679012345684,
+            "min": 40.74074074074074,
+            "max": 67.90123456790124
+          },
+          "C_star": {
+            "n": 11,
+            "median": 89.55065359477125,
+            "q1": 84.50386215092098,
+            "q3": 92.00507054673722,
+            "min": 77.27272727272727,
+            "max": 95.17094017094017
+          },
+          "Cov_star": {
+            "n": 11,
+            "median": 21.93203779396013,
+            "q1": 18.99062249575831,
+            "q3": 24.820523026892076,
+            "min": 13.858863638624214,
+            "max": 30.021219422837696
+          },
+          "spearman": {
+            "P_C": 0.004555820475782052,
+            "P_Cov": -0.08200476856407694,
+            "C_Cov": -0.2
+          }
+        }
+      },
+      "D5": "the calibration table: outputs/aias_3_0_calibration.json (section 4.5)",
+      "D3_bridge": {
+        "P": {
+          "rho_w": 0.8234403442613751,
+          "n": 112,
+          "n_categories": 5,
+          "mean_level_shift_N3_minus_t3": 4.23280428935185,
+          "bootstrap": {
+            "rho_w": {
+              "ci95": [
+                0.7113331883709152,
+                0.8834116503291227
+              ],
+              "n_draws": 10000,
+              "dropped_nonfinite": 0
+            },
+            "mean_level_shift": {
+              "ci95": [
+                2.524250522605267,
+                5.974426857578261
+              ],
+              "n_draws": 10000,
+              "dropped_nonfinite": 0
+            }
+          }
+        },
+        "C_star": {
+          "rho_w": 0.4522458011041444,
+          "n": 50,
+          "n_categories": 5,
+          "level_comparison": "none (phi_max depends on the number of models; AIAS 2.0 outline D9)",
+          "bootstrap": {
+            "rho_w": {
+              "ci95": [
+                0.19066270022343665,
+                0.6431736150577935
+              ],
+              "n_draws": 10000,
+              "dropped_nonfinite": 0
+            }
+          }
+        }
+      }
+    },
+    "preview_beside": {
+      "status": "not issued",
+      "G3": null
+    },
+    "class": {
+      "class": "A",
+      "G2": "CONFIRMED",
+      "G3": "not issued",
+      "G3_read_as": "not issued",
+      "drafting_pauses": false,
+      "both_stated": false
+    },
+    "DIS": {
+      "DIS_JOINT": 0.0,
+      "DIS_N": 47,
+      "DIS_RHO_P_COV": 0.03903109699018635,
+      "DIS_RHO_C_COV": -0.06048392560190567,
+      "DIS_VERDICT": "CONFIRMED"
+    }
+  },
+  "SQ": {
+    "U3": {
+      "n": 48,
+      "units": [
+        [
+          "v0.19",
+          "Audeze"
+        ],
+        [
+          "v0.19",
+          "Audio-Technica"
+        ],
+        [
+          "v0.19",
+          "Beyerdynamic"
+        ],
+        [
+          "v0.19",
+          "Dan Clark Audio"
+        ],
+        [
+          "v0.19",
+          "Focal"
+        ],
+        [
+          "v0.19",
+          "HiFiMan"
+        ],
+        [
+          "v0.19",
+          "Meze"
+        ],
+        [
+          "v0.19",
+          "Sennheiser"
+        ],
+        [
+          "v0.19",
+          "Sony"
+        ],
+        [
+          "v0.19",
+          "Stax"
+        ],
+        [
+          "v0.20",
+          "CeraVe"
+        ],
+        [
+          "v0.20",
+          "Cetaphil"
+        ],
+        [
+          "v0.20",
+          "Eucerin"
+        ],
+        [
+          "v0.20",
+          "La Roche-Posay"
+        ],
+        [
+          "v0.20",
+          "Paula's Choice"
+        ],
+        [
+          "v0.20",
+          "SkinCeuticals"
+        ],
+        [
+          "v0.20",
+          "The Ordinary"
+        ],
+        [
+          "v0.21",
+          "Bobbi Brown"
+        ],
+        [
+          "v0.21",
+          "Charlotte Tilbury"
+        ],
+        [
+          "v0.21",
+          "Fenty Beauty"
+        ],
+        [
+          "v0.21",
+          "L'Oréal Paris"
+        ],
+        [
+          "v0.21",
+          "Laura Mercier"
+        ],
+        [
+          "v0.21",
+          "MAC Cosmetics"
+        ],
+        [
+          "v0.21",
+          "Maybelline"
+        ],
+        [
+          "v0.21",
+          "NARS"
+        ],
+        [
+          "v0.21",
+          "NYX Professional Makeup"
+        ],
+        [
+          "v0.21",
+          "Pat McGrath Labs"
+        ],
+        [
+          "v0.21",
+          "Rare Beauty"
+        ],
+        [
+          "v0.21",
+          "e.l.f. Cosmetics"
+        ],
+        [
+          "v0.22",
+          "BMW"
+        ],
+        [
+          "v0.22",
+          "Chevrolet"
+        ],
+        [
+          "v0.22",
+          "Ford"
+        ],
+        [
+          "v0.22",
+          "Honda"
+        ],
+        [
+          "v0.22",
+          "Hyundai"
+        ],
+        [
+          "v0.22",
+          "Mercedes-Benz"
+        ],
+        [
+          "v0.22",
+          "Toyota"
+        ],
+        [
+          "v0.22",
+          "Volkswagen"
+        ],
+        [
+          "v0.23",
+          "S02"
+        ],
+        [
+          "v0.23",
+          "S05"
+        ],
+        [
+          "v0.23",
+          "S09"
+        ],
+        [
+          "v0.23",
+          "S11"
+        ],
+        [
+          "v0.23",
+          "S13"
+        ],
+        [
+          "v0.23",
+          "S14"
+        ],
+        [
+          "v0.23",
+          "S15"
+        ],
+        [
+          "v0.23",
+          "S17"
+        ],
+        [
+          "v0.23",
+          "S19"
+        ],
+        [
+          "v0.23",
+          "S20"
+        ],
+        [
+          "v0.23",
+          "S22"
+        ]
+      ]
+    },
+    "joint": {
+      "statistic": "R_adj",
+      "n": 48,
+      "categories": 5,
+      "predecessors": [
+        "P",
+        "C*"
+      ],
+      "perm_seed": 330001,
+      "n_perm": 10000,
+      "sided": "one (R^2)",
+      "units": [
+        [
+          "v0.19",
+          "Audeze"
+        ],
+        [
+          "v0.19",
+          "Audio-Technica"
+        ],
+        [
+          "v0.19",
+          "Beyerdynamic"
+        ],
+        [
+          "v0.19",
+          "Dan Clark Audio"
+        ],
+        [
+          "v0.19",
+          "Focal"
+        ],
+        [
+          "v0.19",
+          "HiFiMan"
+        ],
+        [
+          "v0.19",
+          "Meze"
+        ],
+        [
+          "v0.19",
+          "Sennheiser"
+        ],
+        [
+          "v0.19",
+          "Sony"
+        ],
+        [
+          "v0.19",
+          "Stax"
+        ],
+        [
+          "v0.20",
+          "CeraVe"
+        ],
+        [
+          "v0.20",
+          "Cetaphil"
+        ],
+        [
+          "v0.20",
+          "Eucerin"
+        ],
+        [
+          "v0.20",
+          "La Roche-Posay"
+        ],
+        [
+          "v0.20",
+          "Paula's Choice"
+        ],
+        [
+          "v0.20",
+          "SkinCeuticals"
+        ],
+        [
+          "v0.20",
+          "The Ordinary"
+        ],
+        [
+          "v0.21",
+          "Bobbi Brown"
+        ],
+        [
+          "v0.21",
+          "Charlotte Tilbury"
+        ],
+        [
+          "v0.21",
+          "Fenty Beauty"
+        ],
+        [
+          "v0.21",
+          "L'Oréal Paris"
+        ],
+        [
+          "v0.21",
+          "Laura Mercier"
+        ],
+        [
+          "v0.21",
+          "MAC Cosmetics"
+        ],
+        [
+          "v0.21",
+          "Maybelline"
+        ],
+        [
+          "v0.21",
+          "NARS"
+        ],
+        [
+          "v0.21",
+          "NYX Professional Makeup"
+        ],
+        [
+          "v0.21",
+          "Pat McGrath Labs"
+        ],
+        [
+          "v0.21",
+          "Rare Beauty"
+        ],
+        [
+          "v0.21",
+          "e.l.f. Cosmetics"
+        ],
+        [
+          "v0.22",
+          "BMW"
+        ],
+        [
+          "v0.22",
+          "Chevrolet"
+        ],
+        [
+          "v0.22",
+          "Ford"
+        ],
+        [
+          "v0.22",
+          "Honda"
+        ],
+        [
+          "v0.22",
+          "Hyundai"
+        ],
+        [
+          "v0.22",
+          "Mercedes-Benz"
+        ],
+        [
+          "v0.22",
+          "Toyota"
+        ],
+        [
+          "v0.22",
+          "Volkswagen"
+        ],
+        [
+          "v0.23",
+          "S02"
+        ],
+        [
+          "v0.23",
+          "S05"
+        ],
+        [
+          "v0.23",
+          "S09"
+        ],
+        [
+          "v0.23",
+          "S11"
+        ],
+        [
+          "v0.23",
+          "S13"
+        ],
+        [
+          "v0.23",
+          "S14"
+        ],
+        [
+          "v0.23",
+          "S15"
+        ],
+        [
+          "v0.23",
+          "S17"
+        ],
+        [
+          "v0.23",
+          "S19"
+        ],
+        [
+          "v0.23",
+          "S20"
+        ],
+        [
+          "v0.23",
+          "S22"
+        ]
+      ],
+      "per_category": {
+        "v0.19": 10,
+        "v0.20": 7,
+        "v0.21": 12,
+        "v0.22": 8,
+        "v0.23": 11
+      },
+      "R2": 0.002908919460091308,
+      "R2_adj": -0.04572966983453841,
+      "R_adj": 0.0,
+      "p_perm": 0.9479052094790521,
+      "below_n_floor": false,
+      "verdict": "CONFIRMED"
+    },
+    "pairs": {
+      "P_Cov": {
+        "rho_w": 0.048207811098824126,
+        "n": 48,
+        "n_categories": 5,
+        "per_category": {
+          "v0.19": 10,
+          "v0.20": 7,
+          "v0.21": 12,
+          "v0.22": 8,
+          "v0.23": 11
+        },
+        "dropped_categories": {},
+        "p_perm": 0.7808219178082192,
+        "n_perm": 10000,
+        "perm_seed": 330002,
+        "sided": "two",
+        "centred": true,
+        "below_n_floor": false,
+        "verdict": "CONFIRMED",
+        "units": [
+          [
+            "v0.19",
+            "Audeze"
+          ],
+          [
+            "v0.19",
+            "Audio-Technica"
+          ],
+          [
+            "v0.19",
+            "Beyerdynamic"
+          ],
+          [
+            "v0.19",
+            "Dan Clark Audio"
+          ],
+          [
+            "v0.19",
+            "Focal"
+          ],
+          [
+            "v0.19",
+            "HiFiMan"
+          ],
+          [
+            "v0.19",
+            "Meze"
+          ],
+          [
+            "v0.19",
+            "Sennheiser"
+          ],
+          [
+            "v0.19",
+            "Sony"
+          ],
+          [
+            "v0.19",
+            "Stax"
+          ],
+          [
+            "v0.20",
+            "CeraVe"
+          ],
+          [
+            "v0.20",
+            "Cetaphil"
+          ],
+          [
+            "v0.20",
+            "Eucerin"
+          ],
+          [
+            "v0.20",
+            "La Roche-Posay"
+          ],
+          [
+            "v0.20",
+            "Paula's Choice"
+          ],
+          [
+            "v0.20",
+            "SkinCeuticals"
+          ],
+          [
+            "v0.20",
+            "The Ordinary"
+          ],
+          [
+            "v0.21",
+            "Bobbi Brown"
+          ],
+          [
+            "v0.21",
+            "Charlotte Tilbury"
+          ],
+          [
+            "v0.21",
+            "Fenty Beauty"
+          ],
+          [
+            "v0.21",
+            "L'Oréal Paris"
+          ],
+          [
+            "v0.21",
+            "Laura Mercier"
+          ],
+          [
+            "v0.21",
+            "MAC Cosmetics"
+          ],
+          [
+            "v0.21",
+            "Maybelline"
+          ],
+          [
+            "v0.21",
+            "NARS"
+          ],
+          [
+            "v0.21",
+            "NYX Professional Makeup"
+          ],
+          [
+            "v0.21",
+            "Pat McGrath Labs"
+          ],
+          [
+            "v0.21",
+            "Rare Beauty"
+          ],
+          [
+            "v0.21",
+            "e.l.f. Cosmetics"
+          ],
+          [
+            "v0.22",
+            "BMW"
+          ],
+          [
+            "v0.22",
+            "Chevrolet"
+          ],
+          [
+            "v0.22",
+            "Ford"
+          ],
+          [
+            "v0.22",
+            "Honda"
+          ],
+          [
+            "v0.22",
+            "Hyundai"
+          ],
+          [
+            "v0.22",
+            "Mercedes-Benz"
+          ],
+          [
+            "v0.22",
+            "Toyota"
+          ],
+          [
+            "v0.22",
+            "Volkswagen"
+          ],
+          [
+            "v0.23",
+            "S02"
+          ],
+          [
+            "v0.23",
+            "S05"
+          ],
+          [
+            "v0.23",
+            "S09"
+          ],
+          [
+            "v0.23",
+            "S11"
+          ],
+          [
+            "v0.23",
+            "S13"
+          ],
+          [
+            "v0.23",
+            "S14"
+          ],
+          [
+            "v0.23",
+            "S15"
+          ],
+          [
+            "v0.23",
+            "S17"
+          ],
+          [
+            "v0.23",
+            "S19"
+          ],
+          [
+            "v0.23",
+            "S20"
+          ],
+          [
+            "v0.23",
+            "S22"
+          ]
+        ]
+      },
+      "C_Cov": {
+        "rho_w": -0.016049394946960116,
+        "n": 48,
+        "n_categories": 5,
+        "per_category": {
+          "v0.19": 10,
+          "v0.20": 7,
+          "v0.21": 12,
+          "v0.22": 8,
+          "v0.23": 11
+        },
+        "dropped_categories": {},
+        "p_perm": 0.9207079292070793,
+        "n_perm": 10000,
+        "perm_seed": 330003,
+        "sided": "two",
+        "centred": true,
+        "below_n_floor": false,
+        "verdict": "CONFIRMED",
+        "units": [
+          [
+            "v0.19",
+            "Audeze"
+          ],
+          [
+            "v0.19",
+            "Audio-Technica"
+          ],
+          [
+            "v0.19",
+            "Beyerdynamic"
+          ],
+          [
+            "v0.19",
+            "Dan Clark Audio"
+          ],
+          [
+            "v0.19",
+            "Focal"
+          ],
+          [
+            "v0.19",
+            "HiFiMan"
+          ],
+          [
+            "v0.19",
+            "Meze"
+          ],
+          [
+            "v0.19",
+            "Sennheiser"
+          ],
+          [
+            "v0.19",
+            "Sony"
+          ],
+          [
+            "v0.19",
+            "Stax"
+          ],
+          [
+            "v0.20",
+            "CeraVe"
+          ],
+          [
+            "v0.20",
+            "Cetaphil"
+          ],
+          [
+            "v0.20",
+            "Eucerin"
+          ],
+          [
+            "v0.20",
+            "La Roche-Posay"
+          ],
+          [
+            "v0.20",
+            "Paula's Choice"
+          ],
+          [
+            "v0.20",
+            "SkinCeuticals"
+          ],
+          [
+            "v0.20",
+            "The Ordinary"
+          ],
+          [
+            "v0.21",
+            "Bobbi Brown"
+          ],
+          [
+            "v0.21",
+            "Charlotte Tilbury"
+          ],
+          [
+            "v0.21",
+            "Fenty Beauty"
+          ],
+          [
+            "v0.21",
+            "L'Oréal Paris"
+          ],
+          [
+            "v0.21",
+            "Laura Mercier"
+          ],
+          [
+            "v0.21",
+            "MAC Cosmetics"
+          ],
+          [
+            "v0.21",
+            "Maybelline"
+          ],
+          [
+            "v0.21",
+            "NARS"
+          ],
+          [
+            "v0.21",
+            "NYX Professional Makeup"
+          ],
+          [
+            "v0.21",
+            "Pat McGrath Labs"
+          ],
+          [
+            "v0.21",
+            "Rare Beauty"
+          ],
+          [
+            "v0.21",
+            "e.l.f. Cosmetics"
+          ],
+          [
+            "v0.22",
+            "BMW"
+          ],
+          [
+            "v0.22",
+            "Chevrolet"
+          ],
+          [
+            "v0.22",
+            "Ford"
+          ],
+          [
+            "v0.22",
+            "Honda"
+          ],
+          [
+            "v0.22",
+            "Hyundai"
+          ],
+          [
+            "v0.22",
+            "Mercedes-Benz"
+          ],
+          [
+            "v0.22",
+            "Toyota"
+          ],
+          [
+            "v0.22",
+            "Volkswagen"
+          ],
+          [
+            "v0.23",
+            "S02"
+          ],
+          [
+            "v0.23",
+            "S05"
+          ],
+          [
+            "v0.23",
+            "S09"
+          ],
+          [
+            "v0.23",
+            "S11"
+          ],
+          [
+            "v0.23",
+            "S13"
+          ],
+          [
+            "v0.23",
+            "S14"
+          ],
+          [
+            "v0.23",
+            "S15"
+          ],
+          [
+            "v0.23",
+            "S17"
+          ],
+          [
+            "v0.23",
+            "S19"
+          ],
+          [
+            "v0.23",
+            "S20"
+          ],
+          [
+            "v0.23",
+            "S22"
+          ]
+        ],
+        "source": "carried: v1.12 H2_Sep_Consistency (section 5.3)",
+        "U3_equals_v112_H2_set": true
+      },
+      "P_C": {
+        "rho_w": 0.1621288370387241,
+        "n": 48,
+        "n_categories": 5,
+        "per_category": {
+          "v0.19": 10,
+          "v0.20": 7,
+          "v0.21": 12,
+          "v0.22": 8,
+          "v0.23": 11
+        },
+        "dropped_categories": {},
+        "p_perm": 0.31496850314968505,
+        "n_perm": 10000,
+        "perm_seed": 330004,
+        "sided": "two",
+        "centred": true,
+        "below_n_floor": false,
+        "units": [
+          [
+            "v0.19",
+            "Audeze"
+          ],
+          [
+            "v0.19",
+            "Audio-Technica"
+          ],
+          [
+            "v0.19",
+            "Beyerdynamic"
+          ],
+          [
+            "v0.19",
+            "Dan Clark Audio"
+          ],
+          [
+            "v0.19",
+            "Focal"
+          ],
+          [
+            "v0.19",
+            "HiFiMan"
+          ],
+          [
+            "v0.19",
+            "Meze"
+          ],
+          [
+            "v0.19",
+            "Sennheiser"
+          ],
+          [
+            "v0.19",
+            "Sony"
+          ],
+          [
+            "v0.19",
+            "Stax"
+          ],
+          [
+            "v0.20",
+            "CeraVe"
+          ],
+          [
+            "v0.20",
+            "Cetaphil"
+          ],
+          [
+            "v0.20",
+            "Eucerin"
+          ],
+          [
+            "v0.20",
+            "La Roche-Posay"
+          ],
+          [
+            "v0.20",
+            "Paula's Choice"
+          ],
+          [
+            "v0.20",
+            "SkinCeuticals"
+          ],
+          [
+            "v0.20",
+            "The Ordinary"
+          ],
+          [
+            "v0.21",
+            "Bobbi Brown"
+          ],
+          [
+            "v0.21",
+            "Charlotte Tilbury"
+          ],
+          [
+            "v0.21",
+            "Fenty Beauty"
+          ],
+          [
+            "v0.21",
+            "L'Oréal Paris"
+          ],
+          [
+            "v0.21",
+            "Laura Mercier"
+          ],
+          [
+            "v0.21",
+            "MAC Cosmetics"
+          ],
+          [
+            "v0.21",
+            "Maybelline"
+          ],
+          [
+            "v0.21",
+            "NARS"
+          ],
+          [
+            "v0.21",
+            "NYX Professional Makeup"
+          ],
+          [
+            "v0.21",
+            "Pat McGrath Labs"
+          ],
+          [
+            "v0.21",
+            "Rare Beauty"
+          ],
+          [
+            "v0.21",
+            "e.l.f. Cosmetics"
+          ],
+          [
+            "v0.22",
+            "BMW"
+          ],
+          [
+            "v0.22",
+            "Chevrolet"
+          ],
+          [
+            "v0.22",
+            "Ford"
+          ],
+          [
+            "v0.22",
+            "Honda"
+          ],
+          [
+            "v0.22",
+            "Hyundai"
+          ],
+          [
+            "v0.22",
+            "Mercedes-Benz"
+          ],
+          [
+            "v0.22",
+            "Toyota"
+          ],
+          [
+            "v0.22",
+            "Volkswagen"
+          ],
+          [
+            "v0.23",
+            "S02"
+          ],
+          [
+            "v0.23",
+            "S05"
+          ],
+          [
+            "v0.23",
+            "S09"
+          ],
+          [
+            "v0.23",
+            "S11"
+          ],
+          [
+            "v0.23",
+            "S13"
+          ],
+          [
+            "v0.23",
+            "S14"
+          ],
+          [
+            "v0.23",
+            "S15"
+          ],
+          [
+            "v0.23",
+            "S17"
+          ],
+          [
+            "v0.23",
+            "S19"
+          ],
+          [
+            "v0.23",
+            "S20"
+          ],
+          [
+            "v0.23",
+            "S22"
+          ]
+        ],
+        "verdict_reading": "CONFIRMED",
+        "role": "descriptive (section 5.3)"
+      }
+    },
+    "verdicts": {
+      "H3_Cov_Joint": "CONFIRMED",
+      "H3_Cov_P_U3": "CONFIRMED",
+      "H3_Cov_C_U3": "CONFIRMED"
+    },
+    "bootstrap": {
+      "seed": 330020,
+      "n_boot": 10000,
+      "percentile": 95,
+      "intervals": {
+        "R_adj": {
+          "ci95": [
+            0.0,
+            0.41150876252004703
+          ],
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "rho_Cov_P": {
+          "ci95": [
+            -0.27778154114022446,
+            0.3472677776710695
+          ],
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "rho_Cov_C": {
+          "ci95": [
+            -0.37388031976647756,
+            0.32473357399535846
+          ],
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "rho_P_C": {
+          "ci95": [
+            -0.1403155845585243,
+            0.4155031599771904
+          ],
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      }
+    },
+    "sensitivities": {
+      "SA": {
+        "excluded": [
+          [
+            "v0.19",
+            "Denon"
+          ]
+        ],
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 48,
+            "categories": 5,
+            "p_perm": 0.9439056094390561,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.048207811098824126,
+            "n": 48,
+            "p_perm": 0.7724227577242275,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": -0.016049394946960116,
+            "n": 48,
+            "p_perm": 0.9258074192580742,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.1621288370387241,
+            "n": 48,
+            "p_perm": 0.30456954304569545,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "S-COI": {
+        "excluded": [
+          [
+            "v0.19",
+            "Denon"
+          ],
+          [
+            "v0.22",
+            "Chevrolet"
+          ],
+          [
+            "v0.22",
+            "BMW"
+          ],
+          [
+            "v0.22",
+            "Bentley"
+          ],
+          [
+            "v0.23",
+            "S03"
+          ],
+          [
+            "v0.20",
+            "Eucerin"
+          ]
+        ],
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 45,
+            "categories": 5,
+            "p_perm": 0.8965103489651035,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.07983791078554744,
+            "n": 45,
+            "p_perm": 0.65003499650035,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": 0.001351352585238497,
+            "n": 45,
+            "p_perm": 0.9975002499750025,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.20189720431813898,
+            "n": 45,
+            "p_perm": 0.23167683231676833,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "SB": {
+        "what": "uncentred pooled ranks for the pairwise rows (v1.12 S9); the joint test keeps centred ranks",
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 48,
+            "categories": 5,
+            "p_perm": 0.9444055594440556,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.13088496878032446,
+            "n": 48,
+            "p_perm": 0.44825517448255175,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": 0.0721097841688016,
+            "n": 48,
+            "p_perm": 0.6857314268573143,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.23499238130271738,
+            "n": 48,
+            "p_perm": 0.1740825917408259,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "SC": {
+        "leave_one_category_out": {
+          "without v0.19": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 38,
+                "categories": 4,
+                "p_perm": 0.9639036096390361,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": -0.049651026637594374,
+                "n": 38,
+                "p_perm": 0.78992100789921,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": -0.007745935708733965,
+                "n": 38,
+                "p_perm": 0.9713028697130287,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": 0.2298139416569579,
+                "n": 38,
+                "p_perm": 0.20837916208379162,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          },
+          "without v0.20": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 41,
+                "categories": 4,
+                "p_perm": 0.8636136386361364,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": 0.08897773748880322,
+                "n": 41,
+                "p_perm": 0.6060393960603939,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": -0.017241394473860062,
+                "n": 41,
+                "p_perm": 0.9206079392060794,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": 0.14228735984840316,
+                "n": 41,
+                "p_perm": 0.41355864413558646,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          },
+          "without v0.21": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 36,
+                "categories": 4,
+                "p_perm": 0.6253374662533746,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": -0.04389320970013706,
+                "n": 36,
+                "p_perm": 0.8194180581941806,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": -0.17540522746038367,
+                "n": 36,
+                "p_perm": 0.3534646535346465,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": -0.015281764372381481,
+                "n": 36,
+                "p_perm": 0.9411058894110589,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          },
+          "without v0.22": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 40,
+                "categories": 4,
+                "p_perm": 0.786021397860214,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": 0.12000045660189262,
+                "n": 40,
+                "p_perm": 0.49495050494950504,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": 0.03719011792429893,
+                "n": 40,
+                "p_perm": 0.8316168383161684,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": 0.20303886770756818,
+                "n": 40,
+                "p_perm": 0.24077592240775922,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          },
+          "without v0.23": {
+            "dissociation": {
+              "H3_Cov_Joint": {
+                "R_adj": 0.0,
+                "n": 37,
+                "categories": 4,
+                "p_perm": 0.8622137786221378,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_P_U3": {
+                "rho_w": 0.09669242498359167,
+                "n": 37,
+                "p_perm": 0.6129387061293871,
+                "verdict": "CONFIRMED"
+              },
+              "H3_Cov_C_U3": {
+                "rho_w": 0.05254244835174675,
+                "n": 37,
+                "p_perm": 0.7841215878412159,
+                "verdict": "CONFIRMED"
+              },
+              "D_PC_U3": {
+                "rho_w": 0.22090067446098158,
+                "n": 37,
+                "p_perm": 0.2385761423857614,
+                "verdict_reading": "CONFIRMED"
+              }
+            }
+          }
+        },
+        "range": {
+          "R_adj": [
+            0.0,
+            0.0
+          ],
+          "rho_Cov_P": [
+            -0.049651026637594374,
+            0.12000045660189262
+          ],
+          "rho_Cov_C": [
+            -0.17540522746038367,
+            0.05254244835174675
+          ],
+          "rho_P_C": [
+            -0.015281764372381481,
+            0.2298139416569579
+          ]
+        }
+      },
+      "SD": {
+        "what": "Cov* from the continuity panel C3 (cov_star_C3); comparators unchanged",
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 51,
+            "categories": 5,
+            "p_perm": 0.9961003899610039,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.01051527036189033,
+            "n": 51,
+            "p_perm": 0.946005399460054,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": 0.010509734551892611,
+            "n": 51,
+            "p_perm": 0.9467053294670533,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.1242759519333449,
+            "n": 51,
+            "p_perm": 0.41815818418158185,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "SE": {
+        "what": "Cov*_mid (cov_star_mid_S8) in place of Cov*",
+        "dissociation": {
+          "H3_Cov_Joint": {
+            "R_adj": 0.0,
+            "n": 48,
+            "categories": 5,
+            "p_perm": 0.7339266073392661,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_P_U3": {
+            "rho_w": 0.11742928344585364,
+            "n": 48,
+            "p_perm": 0.48005199480051997,
+            "verdict": "CONFIRMED"
+          },
+          "H3_Cov_C_U3": {
+            "rho_w": 0.07037042399820974,
+            "n": 48,
+            "p_perm": 0.674932506749325,
+            "verdict": "CONFIRMED"
+          },
+          "D_PC_U3": {
+            "rho_w": 0.1621288370387241,
+            "n": 48,
+            "p_perm": 0.32556744325567444,
+            "verdict_reading": "CONFIRMED"
+          }
+        }
+      },
+      "SF": {
+        "floor_6": {
+          "dissociation": {
+            "H3_Cov_Joint": {
+              "R_adj": 0.0,
+              "n": 57,
+              "categories": 5,
+              "p_perm": 0.6463353664633537,
+              "verdict": "CONFIRMED"
+            },
+            "H3_Cov_P_U3": {
+              "rho_w": 0.11723634285681638,
+              "n": 57,
+              "p_perm": 0.41375862413758624,
+              "verdict": "CONFIRMED"
+            },
+            "H3_Cov_C_U3": {
+              "rho_w": 0.07910048003857936,
+              "n": 57,
+              "p_perm": 0.5828417158284172,
+              "verdict": "CONFIRMED"
+            },
+            "D_PC_U3": {
+              "rho_w": 0.1165954931665628,
+              "n": 57,
+              "p_perm": 0.41705829417058293,
+              "verdict_reading": "CONFIRMED"
+            }
+          }
+        },
+        "floor_28": {
+          "dissociation": {
+            "H3_Cov_Joint": {
+              "R_adj": 0.0,
+              "n": 30,
+              "categories": 4,
+              "p_perm": 0.6175382461753824,
+              "verdict": "CONFIRMED"
+            },
+            "H3_Cov_P_U3": {
+              "rho_w": -0.022801423895661376,
+              "n": 30,
+              "p_perm": 0.918108189181082,
+              "verdict": "CONFIRMED"
+            },
+            "H3_Cov_C_U3": {
+              "rho_w": 0.18181818181818182,
+              "n": 30,
+              "p_perm": 0.3915608439156084,
+              "verdict": "CONFIRMED"
+            },
+            "D_PC_U3": {
+              "rho_w": 0.35505074351815574,
+              "n": 30,
+              "p_perm": 0.08769123087691232,
+              "verdict_reading": "MARGINAL"
+            }
+          }
+        }
+      }
+    },
+    "verdict_changes_under_sensitivities": [],
+    "descriptives": {
+      "D2_rated": {
+        "per_category": {
+          "v0.19": {
+            "units": 16,
+            "P_defined": 16,
+            "C_rated": 11,
+            "Cov_rated": 11,
+            "U3": 10
+          },
+          "v0.20": {
+            "units": 24,
+            "P_defined": 24,
+            "C_rated": 13,
+            "Cov_rated": 7,
+            "U3": 7
+          },
+          "v0.21": {
+            "units": 24,
+            "P_defined": 24,
+            "C_rated": 16,
+            "Cov_rated": 12,
+            "U3": 12
+          },
+          "v0.22": {
+            "units": 24,
+            "P_defined": 24,
+            "C_rated": 14,
+            "Cov_rated": 8,
+            "U3": 8
+          },
+          "v0.23": {
+            "units": 24,
+            "P_defined": 24,
+            "C_rated": 17,
+            "Cov_rated": 13,
+            "U3": 11
+          }
+        },
+        "by_presence_tercile": {
+          "low": {
+            "units": 37,
+            "Cov_rated": 3,
+            "U3": 1
+          },
+          "middle": {
+            "units": 37,
+            "Cov_rated": 15,
+            "U3": 14
+          },
+          "high": {
+            "units": 38,
+            "Cov_rated": 33,
+            "U3": 33
+          }
+        },
+        "U3_share_of_112": 0.42857142857142855
+      },
+      "D4_joint_on_U3": {
+        "v0.19": {
+          "n": 10,
+          "P": {
+            "n": 10,
+            "median": 70.37037037037037,
+            "q1": 60.18518518518518,
+            "q3": 73.45679012345678,
+            "min": 44.444444444444436,
+            "max": 100.0
+          },
+          "C_star": {
+            "n": 10,
+            "median": 97.11288711288711,
+            "q1": 94.0647546897547,
+            "q3": 98.29274891774891,
+            "min": 88.13692480359148,
+            "max": 100.0
+          },
+          "Cov_star": {
+            "n": 10,
+            "median": 23.32185721683721,
+            "q1": 16.89732161748568,
+            "q3": 32.66605164267088,
+            "min": 11.849509066872077,
+            "max": 50.0
+          },
+          "spearman": {
+            "P_C": -0.10365853658536585,
+            "P_Cov": 0.43161293601284584,
+            "C_Cov": -0.04863244349440517
+          }
+        },
+        "v0.20": {
+          "n": 7,
+          "P": {
+            "n": 7,
+            "median": 83.95061728395062,
+            "q1": 70.98765432098764,
+            "q3": 89.50617283950616,
+            "min": 48.148148148148145,
+            "max": 100.0
+          },
+          "C_star": {
+            "n": 7,
+            "median": 95.55555555555556,
+            "q1": 91.20968900380666,
+            "q3": 97.86630036630035,
+            "min": 85.73426573426573,
+            "max": 100.0
+          },
+          "Cov_star": {
+            "n": 7,
+            "median": 15.598094101186167,
+            "q1": 13.913489752284942,
+            "q3": 22.06804019594008,
+            "min": 11.824837250578918,
+            "max": 30.018076114615234
+          },
+          "spearman": {
+            "P_C": 0.42857142857142855,
+            "P_Cov": -0.5,
+            "C_Cov": 0.0
+          }
+        },
+        "v0.21": {
+          "n": 12,
+          "P": {
+            "n": 12,
+            "median": 72.8395061728395,
+            "q1": 59.876543209876544,
+            "q3": 78.7037037037037,
+            "min": 45.679012345679006,
+            "max": 93.82716049382715
+          },
+          "C_star": {
+            "n": 12,
+            "median": 90.91619981325864,
+            "q1": 83.89277389277389,
+            "q3": 96.55219780219781,
+            "min": 63.456790123456784,
+            "max": 100.0
+          },
+          "Cov_star": {
+            "n": 12,
+            "median": 26.429082267831546,
+            "q1": 21.550837240882153,
+            "q3": 29.45274042778891,
+            "min": 14.495652440134482,
+            "max": 36.788293277961294
+          },
+          "spearman": {
+            "P_C": 0.48857720444646163,
+            "P_Cov": 0.21754519880497622,
+            "C_Cov": 0.27670795499364675
+          }
+        },
+        "v0.22": {
+          "n": 8,
+          "P": {
+            "n": 8,
+            "median": 66.0493827160494,
+            "q1": 57.71604938271605,
+            "q3": 76.85185185185185,
+            "min": 46.913580246913575,
+            "max": 82.71604938271605
+          },
+          "C_star": {
+            "n": 8,
+            "median": 97.0467032967033,
+            "q1": 94.52290764790764,
+            "q3": 97.79761904761905,
+            "min": 80.87912087912088,
+            "max": 100.0
+          },
+          "Cov_star": {
+            "n": 8,
+            "median": 18.95206904004739,
+            "q1": 14.60820056516443,
+            "q3": 23.615822878104186,
+            "min": 3.519035986882918,
+            "max": 27.005114269786468
+          },
+          "spearman": {
+            "P_C": -0.19047619047619047,
+            "P_Cov": -0.5714285714285714,
+            "C_Cov": -0.47619047619047616
+          }
+        },
+        "v0.23": {
+          "n": 11,
+          "P": {
+            "n": 11,
+            "median": 53.086419753086425,
+            "q1": 45.06172839506172,
+            "q3": 62.345679012345684,
+            "min": 40.74074074074074,
+            "max": 67.90123456790124
+          },
+          "C_star": {
+            "n": 11,
+            "median": 89.55065359477125,
+            "q1": 84.50386215092098,
+            "q3": 92.00507054673722,
+            "min": 77.27272727272727,
+            "max": 95.17094017094017
+          },
+          "Cov_star": {
+            "n": 11,
+            "median": 21.93203779396014,
+            "q1": 18.990622495758313,
+            "q3": 24.820523026892076,
+            "min": 13.858863638624214,
+            "max": 30.021219422837696
+          },
+          "spearman": {
+            "P_C": 0.004555820475782052,
+            "P_Cov": -0.08200476856407694,
+            "C_Cov": -0.2
+          }
+        }
+      },
+      "D5": "the calibration table: outputs/aias_3_0_calibration.json (section 4.5)",
+      "D3_bridge": {
+        "P": {
+          "rho_w": 0.822312484245577,
+          "n": 112,
+          "n_categories": 5,
+          "mean_level_shift_N3_minus_t3": 4.563492120039681,
+          "bootstrap": {
+            "rho_w": {
+              "ci95": [
+                0.7090816634358665,
+                0.8823226754825628
+              ],
+              "n_draws": 10000,
+              "dropped_nonfinite": 0
+            },
+            "mean_level_shift": {
+              "ci95": [
+                2.9431217496527755,
+                6.222580552350635
+              ],
+              "n_draws": 10000,
+              "dropped_nonfinite": 0
+            }
+          }
+        },
+        "C_star": {
+          "rho_w": 0.4357254065432624,
+          "n": 50,
+          "n_categories": 5,
+          "level_comparison": "none (phi_max depends on the number of models; AIAS 2.0 outline D9)",
+          "bootstrap": {
+            "rho_w": {
+              "ci95": [
+                0.1773269045858114,
+                0.6268673815931424
+              ],
+              "n_draws": 10000,
+              "dropped_nonfinite": 0
+            }
+          }
+        }
+      }
+    },
+    "preview_beside": {
+      "status": "not issued",
+      "G3": null
+    },
+    "class": {
+      "class": "A",
+      "G2": "CONFIRMED",
+      "G3": "not issued",
+      "G3_read_as": "not issued",
+      "drafting_pauses": false,
+      "both_stated": false
+    },
+    "DIS": {
+      "DIS_JOINT": 0.0,
+      "DIS_N": 48,
+      "DIS_RHO_P_COV": 0.048207811098824126,
+      "DIS_RHO_C_COV": -0.016049394946960116,
+      "DIS_VERDICT": "CONFIRMED"
+    }
+  },
+  "SQ_comparison": {
+    "sensitivity": "S-Q (U+2019/U+2018 -> U+0027 before coding; section 10.2)",
+    "tests": [
+      {
+        "test": "H3_Cov_Joint",
+        "primary": {
+          "statistic": 0.0,
+          "verdict": "CONFIRMED"
+        },
+        "SQ": {
+          "statistic": 0.0,
+          "verdict": "CONFIRMED"
+        },
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H3_Cov_P_U3",
+        "primary": {
+          "statistic": 0.03903109699018635,
+          "verdict": "CONFIRMED"
+        },
+        "SQ": {
+          "statistic": 0.048207811098824126,
+          "verdict": "CONFIRMED"
+        },
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H3_Cov_C_U3",
+        "primary": {
+          "statistic": -0.06048392560190567,
+          "verdict": "CONFIRMED"
+        },
+        "SQ": {
+          "statistic": -0.016049394946960116,
+          "verdict": "CONFIRMED"
+        },
+        "same_label": true,
+        "flag": ""
+      }
+    ],
+    "all_labels_same": true,
+    "rule": "S-Q never replaces a primary verdict, never changes the class, never re-opens v1.12's GATE"
+  },
+  "CLASS": {
+    "class": "A",
+    "G2": "CONFIRMED",
+    "G3": "not issued",
+    "G3_read_as": "not issued",
+    "drafting_pauses": false,
+    "both_stated": false
+  },
+  "legacy": {
+    "ref": "aias-2-0-data-locked",
+    "commit": "94f66182beac37d620006b1be127d72f2c5e0e1e",
+    "sha256": "022ef56ecad9ddb60ad9ce0a2129698fd84ee9656630500e30b05f1e4b7e8c6e"
+  }
+}
