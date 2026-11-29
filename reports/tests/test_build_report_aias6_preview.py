@@ -190,9 +190,9 @@ class TestReport(unittest.TestCase):
         with self.assertRaises(SystemExit):                            # synthetic report inside the repository
             B.build(SCEN, charts, ROOT / "reports/output_synthetic_test", synthetic=True)
         self.assertFalse((ROOT / "reports/output_synthetic_test").exists())
-        with self.assertRaises(SystemExit):                            # the cover is an A-pool image (call 9)
+        with self.assertRaises(SystemExit):                            # the cover is the AI image or an A-pool image
             B.build(SCEN, charts, TMP / "real", synthetic=False, cover_photo="v0.40_airlines")
-        with self.assertRaises(Exception):                             # synthetic outputs in real mode (cover A04)
+        with self.assertRaises(Exception):                             # synthetic outputs in real mode (default cover)
             B.build(SCEN, charts, TMP / "real", synthetic=False)
         with self.assertRaises(Exception):                             # synthetic outputs in real mode
             B.build(SCEN, charts, TMP / "real", synthetic=False, cover_photo="A18")
@@ -206,14 +206,15 @@ class TestPreviewCalls(unittest.TestCase):
     def test_code_title_cover(self):                                   # calls 5, 6, 9
         self.assertEqual(B.C.REPORT_CODE, "TS-SY-AIAS6.0Preview-r1")
         self.assertEqual(B.C.TITLE, "All the Parts at Once")
-        self.assertEqual(B.C.COVER, "A04")
+        # call 9 chose A04; replaced Nov 29, 2026, 1:14 pm by the AI image "Concrete lattice"
+        self.assertEqual(B.C.COVER, "AIAS-6.0-Preview-concrete-lattice")
+        self.assertEqual(B.C.AI_CREDIT, "Cover image generated with AI; art direction by Third System")
         import ts_layout as L
         t = L.Tokens(ROOT)
-        pool = [p["id"] for p in t.photography["pool"]]
-        self.assertIn("A04", pool)
-        self.assertNotIn("A04", [u["photo"] for u in t.photography["usage_record"]])
-        self.assertFalse(L.photo_in_use(t, "A04", exclude_report=B.REPORT_ID))
-        self.assertTrue(L.pool_photo(t, "A04", cover="C2").name.startswith("A04"))
+        self.assertIn(B.C.COVER, [p["id"] for p in t.photography["library_v2"]])
+        self.assertFalse(L.photo_in_use(t, B.C.COVER, exclude_report=B.REPORT_ID))
+        cover = L.pool_photo(t, B.C.COVER, cover="C2")
+        self.assertEqual((cover.parent.name, cover.name), ("print", B.C.COVER + ".png"))
         # every pool id before A04 in pool order has been used (website category pages, Nov 11-12, 2026)
         replaced = {u.get("replaces") for u in t.photography["usage_record"]}
         self.assertTrue({"A01", "A02", "A03"} <= replaced)

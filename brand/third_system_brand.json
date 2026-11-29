@@ -3313,8 +3313,142 @@
         "credit": "Cover image generated with AI",
         "tool": "ChatGPT (OpenAI)",
         "generated_on": "2026-11-12"
+      },
+      {
+        "id": "AIAS-1.0-light-slit",
+        "manifest_id": "G-AIAS-1.0-light-slit",
+        "generated": "AI",
+        "study": "AIAS 1.0",
+        "category": "synthesis",
+        "status": "only if the AIAS 1.0 report is re-rendered; synthesis cover series, concrete and light",
+        "file_web": "selected/web/AIAS-1.0-light-slit.png",
+        "file_print": "selected/print/AIAS-1.0-light-slit.png",
+        "sha256_print": "ab29d96d275f3c145644787789a0b036a596bd7d3e9df2db5e4740433ed25498",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
+      },
+      {
+        "id": "AIAS-2.0-white-stair",
+        "manifest_id": "G-AIAS-2.0-white-stair",
+        "generated": "AI",
+        "study": "AIAS 2.0",
+        "category": "synthesis",
+        "status": "AIAS 2.0 report r4 cover (replaces A18); synthesis cover series, concrete and light",
+        "file_web": "selected/web/AIAS-2.0-white-stair.png",
+        "file_print": "selected/print/AIAS-2.0-white-stair.png",
+        "sha256_print": "2a6686b4d7e4e8f2630e52ad34a374658898d9ca5f9b64adc344e54993a39344",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
+      },
+      {
+        "id": "AIAS-3.0-curved-slats",
+        "manifest_id": "G-AIAS-3.0-curved-slats",
+        "generated": "AI",
+        "study": "AIAS 3.0",
+        "category": "synthesis",
+        "status": "AIAS 3.0 report cover; synthesis cover series, concrete and light",
+        "file_web": "selected/web/AIAS-3.0-curved-slats.png",
+        "file_print": "selected/print/AIAS-3.0-curved-slats.png",
+        "sha256_print": "10429592e4877d5088e8189b9690ca26db5b67d85fd2c9060a287b9fff56254a",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
+      },
+      {
+        "id": "AIAS-4.0-concrete-terraces",
+        "manifest_id": "G-AIAS-4.0-concrete-terraces",
+        "generated": "AI",
+        "study": "AIAS 4.0",
+        "category": "synthesis",
+        "status": "AIAS 4.0 report cover; synthesis cover series, concrete and light",
+        "file_web": "selected/web/AIAS-4.0-concrete-terraces.png",
+        "file_print": "selected/print/AIAS-4.0-concrete-terraces.png",
+        "sha256_print": "2c757711b3adf5e61cd6c8bebec9f92bb3525472da030b6536b772e400ef64a3",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
+      },
+      {
+        "id": "AIAS-5.0-round-atrium",
+        "manifest_id": "G-AIAS-5.0-round-atrium",
+        "generated": "AI",
+        "study": "AIAS 5.0",
+        "category": "synthesis",
+        "status": "AIAS 5.0 report cover; synthesis cover series, concrete and light",
+        "file_web": "selected/web/AIAS-5.0-round-atrium.png",
+        "file_print": "selected/print/AIAS-5.0-round-atrium.png",
+        "sha256_print": "0bfc94d9e7dffbcd42d2ead840bc5fe08554cf4baaafa8ae9345f0fa4af489e3",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
+      },
+      {
+        "id": "AIAS-6.0-Preview-concrete-lattice",
+        "manifest_id": "G-AIAS-6.0-Preview-concrete-lattice",
+        "generated": "AI",
+        "study": "AIAS 6.0 Preview",
+        "category": "synthesis",
+        "status": "AIAS 6.0 Preview report cover; synthesis cover series, concrete and light",
+        "file_web": "selected/web/AIAS-6.0-Preview-concrete-lattice.png",
+        "file_print": "selected/print/AIAS-6.0-Preview-concrete-lattice.png",
+        "sha256_print": "5c559a9494ed09d0149b660bd8dc153ac40c1a970854c313de8c410413d3b42f",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
       }
     ],
+    "synthesis_series": {
+      "_note": "Synthesis cover series from Nov 29, 2026 (Pablo, 1:14 pm, \"ai set\"): six AI images, concrete and light. Replaces the Nov 14 photographs (retired from all use) and their full-size-files-first rule.",
+      "generated": "AI",
+      "credit": "Cover image generated with AI; art direction by Third System",
+      "dir": "Try system book/photo_library_ai/selected/",
+      "images": [
+        {
+          "release": "AIAS 1.0",
+          "photo": "AIAS-1.0-light-slit",
+          "manifest_id": "G-AIAS-1.0-light-slit",
+          "subject": "Light slit",
+          "use": "only if the AIAS 1.0 report is re-rendered"
+        },
+        {
+          "release": "AIAS 2.0",
+          "photo": "AIAS-2.0-white-stair",
+          "manifest_id": "G-AIAS-2.0-white-stair",
+          "subject": "White stair",
+          "use": "AIAS 2.0 report r4 cover (replaces A18)"
+        },
+        {
+          "release": "AIAS 3.0",
+          "photo": "AIAS-3.0-curved-slats",
+          "manifest_id": "G-AIAS-3.0-curved-slats",
+          "subject": "Curved slats",
+          "use": "AIAS 3.0 report cover"
+        },
+        {
+          "release": "AIAS 4.0",
+          "photo": "AIAS-4.0-concrete-terraces",
+          "manifest_id": "G-AIAS-4.0-concrete-terraces",
+          "subject": "Concrete terraces",
+          "use": "AIAS 4.0 report cover"
+        },
+        {
+          "release": "AIAS 5.0",
+          "photo": "AIAS-5.0-round-atrium",
+          "manifest_id": "G-AIAS-5.0-round-atrium",
+          "subject": "Round atrium",
+          "use": "AIAS 5.0 report cover"
+        },
+        {
+          "release": "AIAS 6.0 Preview",
+          "photo": "AIAS-6.0-Preview-concrete-lattice",
+          "manifest_id": "G-AIAS-6.0-Preview-concrete-lattice",
+          "subject": "Concrete lattice",
+          "use": "AIAS 6.0 Preview report cover"
+        }
+      ]
+    },
     "pool_rules": [
       "The licensed Getty/iStock pool (A01-A18) stays licensed. From Nov 12, 2026 it is used only where no study category applies: synthesis papers (AIAS 2.0 keeps A18), methodology papers and general website pages. It is not used on category studies.",
       "A category study uses the image for its category in library_v2. If its category has no image, do not borrow one and do not use the A-pool: ask Pablo to generate one at scaffolding."

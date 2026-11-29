@@ -17,7 +17,8 @@ word budgets). What changes:
     "SYNTHETIC TEST", the cover has a plain placeholder instead of a photo, every page is stamped
     (scripts/watermark_aias6.py: diagonal, header and footer lines), the file name starts with SYNTHETIC_, and the
     output folder must be outside the repository. Real mode refuses synthetic outputs; its cover is COVER in the
-    content module (A04, Pablo's call 9 of Wed 2026-11-25, 7:15 am CT) unless --cover-photo names another.
+    content module (the AI image "Concrete lattice", Pablo, Sun 2026-11-29, 1:14 pm; was A04, call 9 of Wed
+    2026-11-25) unless --cover-photo names another.
 
 Report code: REPORT_CODE in the content module (TS-SY-AIAS6.0Preview-r1, Pablo's call 5 of Wed 2026-11-25). The
 catalogue entry and the cover's usage_record entry are added after the real build only.
@@ -115,9 +116,9 @@ def build(outputs: Path, charts: Path, out_dir: Path, synthetic: bool = False, c
     if synthetic and str(out_dir).startswith(str(ROOT)):
         raise BuildError(f"REFUSED: a synthetic report must be written outside the repository ({out_dir})")
     if not synthetic:
-        cover_photo = cover_photo or C.COVER               # call 9: the next unused A-pool image (A04)
-        if not re.fullmatch(r"A\d\d", cover_photo or ""):
-            raise BuildError(f"REFUSED: the Preview's cover is an A-pool image (call 9), not {cover_photo!r}")
+        cover_photo = cover_photo or C.COVER               # Nov 29, 2026, 1:14 pm: the AI image (was A04, call 9)
+        if cover_photo != C.COVER and not re.fullmatch(r"A\d\d", cover_photo or ""):
+            raise BuildError(f"REFUSED: the Preview's cover is {C.COVER} or an A-pool image, not {cover_photo!r}")
     ctx = T.context(outputs, synthetic=synthetic)          # the paper fill's refusals apply (mode, class C, ...)
     if ctx["src"]["results"]["structure"]["wording_class"] == "C":
         raise BuildError("REFUSED: class C has no report; drafting pauses (pre-registration section 6.6)")
@@ -259,7 +260,7 @@ def build(outputs: Path, charts: Path, out_dir: Path, synthetic: bool = False, c
                     cp("Pablo Ulpiano González Castro"),
                     cp("School of Visual Arts, MPS Branding Program, New York (primary academic affiliation)"),
                     cp("Citation", "head", before=gap - CLOSING["colophon_space_after_pt"]), cp(cite, after=0)]
-    credit = ("Synthetic test build: no cover image." if synthetic else "Cover image: licensed photograph.")
+    credit = ("Synthetic test build: no cover image." if synthetic else C.AI_CREDIT)
     right = lambda: [cp("Methodology", "head"), cp(meth, after=gap), cp("Underlying data", "head"),  # noqa: E731
                      cp(data), cp(credit, before=gap - CLOSING["colophon_space_after_pt"]),
                      cp("<b>Inquiries:</b> hello@thirdsystem.ai", after=0)]

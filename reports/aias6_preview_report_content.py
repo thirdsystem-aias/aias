@@ -36,7 +36,10 @@ TIER = 1                                      # CLAUDE.md: Tier 1 Flagship inclu
 # Nov 11-12, 2026, website commit 384fe34, replaced by d8d0d3a; A17 Literature 2.0; A18 AIAS 2.0 r3; A05/A06 are C3
 # only); A04 was only reserved for v0.40 and freed when v0.40 took v0.40_airlines (brand file usage_record). The
 # brand file's usage_record entry is added with the real build (locked file: diff to Pablo first).
-COVER = "A04"
+# Replaced Sun 2026-11-29, 1:14 pm (Pablo, "ai set"): the cover is the AI image "Concrete lattice" (photo library v2
+# id AIAS-6.0-Preview-concrete-lattice, manifest G-AIAS-6.0-Preview-concrete-lattice); A04 is not used.
+COVER = "AIAS-6.0-Preview-concrete-lattice"
+AI_CREDIT = "Cover image generated with AI; art direction by Third System"
 
 TITLE = "All the Parts at Once"               # decided (Pablo, Wed 2026-11-25, 7:15 am CT, call 6); every outcome class
 DECK = ("{{v:pv.title}}: how the parts of AI Availability relate when all are measured on the same "
