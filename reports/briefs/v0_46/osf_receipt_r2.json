@@ -1,0 +1,45 @@
+{
+ "tool": "osf_deposit.py 1.0 (WaterButler upload, API sha256 check) + anonymous re-download",
+ "project": "ec6wh",
+ "code": "TS-BR-v0.46-r2",
+ "remote_path": "v46-stage2/reports/briefs/v0_46/TS-BR-v0.46-r2_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
+ "file": "TS-BR-v0.46-r2_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
+ "sha256_local": "120a7903fa2236022a4172f42d14aad0a856e435c1f49da1302786695dd8c313",
+ "sha256_osf": "120a7903fa2236022a4172f42d14aad0a856e435c1f49da1302786695dd8c313",
+ "sha256_redownload": "120a7903fa2236022a4172f42d14aad0a856e435c1f49da1302786695dd8c313",
+ "verified": "match",
+ "size": 80149,
+ "osf_file_id": "6b0c4f7edd1f11afec2e42d1",
+ "osf_version": 1,
+ "osf_download_url": "https://osf.io/download/6b0c4f7edd1f11afec2e42d1/",
+ "osf_view_url": "https://osf.io/ec6wh/files/osfstorage/6b0c4f7edd1f11afec2e42d1",
+ "uploaded_utc": "2026-11-29T16:14:54Z",
+ "deposit_receipt": "~/aias/_worktrees/_runner_tmp/r1129_v046_r2_upload/receipts/upload_receipt.json (status ok, exit 0; 5 match, 0 mismatch, 0 missing; allow_new_versions false; osf_deposit.py 1.0, time_utc 2026-11-29T16:14:27Z)",
+ "beside": {
+  "file": "v46-stage2/reports/briefs/v0_46/brief_v0_46_r2_provenance.json",
+  "osf_file_id": "6b0c4f837d9add2c1ddfe504",
+  "sha256_osf": "4e6e5bb57bf17028798d0ad43742282b6ad2b4620b6bd243526bd93365be5a0c"
+ },
+ "also_uploaded_same_call": [
+  {
+   "file": "v46-stage2/osf/v46/stage2/stage2_manuscript_r2.pdf",
+   "osf_file_id": "6b0c4f743d8816c874d8dee1",
+   "size": 245246,
+   "sha256_osf": "8bfb26c7aef09b0f9cf4081e98676b339dba9a4c839a67822052dfef9f6375cc",
+   "sha256_redownload": "8bfb26c7aef09b0f9cf4081e98676b339dba9a4c839a67822052dfef9f6375cc",
+   "note": "51 pp, built on branch v0.46-stage2-r2 at 7fa2256; OSF list commit c49b569"
+  },
+  {
+   "file": "v46-stage2/osf/v46/stage2/stage2_manuscript_r2.md",
+   "osf_file_id": "6b0c4f71258b1f28fb629160",
+   "size": 122005,
+   "sha256_osf": "81ecf1416254f5b21aae6916d444e41d2ffc7fdd43115b4a77cba90a7cb0c6a9"
+  },
+  {
+   "file": "v46-stage2/osf/v46/stage2/stage2_manuscript_template_r2.md",
+   "osf_file_id": "6b0c4f78258b1f28fb629162",
+   "size": 31937,
+   "sha256_osf": "ebbbe27d7ecf95b0f423fb6c43b4fefbc3ece82dc656ed76f92116cb3f205408"
+  }
+ ]
+}

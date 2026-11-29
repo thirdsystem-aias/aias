@@ -9,7 +9,7 @@
       "1.2 \u2014 report design system v2, approved by Pablo on Nov 11, 2026: a tier on each document (see third_system_brand.json publication_tiers), section_template per tier, word_budget, and the running-header label ('Focal-Brand Study' retired). Nov 12, 2026: section_template.page_templates.closing_page (Tier 1 closing page with colophon and Indigo band), approved with the AIAS 2.0 report r3.",
       "1.2, Nov 13, 2026 \u2014 Pablo's decisions 13 (updated) and 14 (Nov 13, 7:13 am): report_catalogue (every report's catalogue code TS-{TYPE}-{STUDY}-{REV}; the published reports backfilled without re-rendering); closing_page band line (wordmark, thirdsystem.ai in lower case, the report code, the page number); footer.last_page_text (Tiers 2 and 3). The website is printed in lower case everywhere.",
       "1.2, Nov 15, 2026 \u2014 page_templates.small_print (Pablo, Nov 15, 8:33 am): type scale and layout of numbered notes, margin callouts and the closing Disclosures block, for new reports only.",
-      "1.2, Nov 22, 2026 \u2014 page_templates.brief_page (Pablo's approval of the brief format, Nov 22, 10:47 am): Tier 3 front and text pages drawn by ts_layout.brief_page(); report_catalogue entries TS-BR-v1.20-r1, TS-BR-v1.12-r1, TS-BR-v1.19-r1, TS-BR-v1.14-r1, TS-BR-v0.43-r1, TS-BR-v1.13-r1, TS-BR-v0.62-r1 and TS-BR-v0.46-r1."
+      "1.2, Nov 22, 2026 \u2014 page_templates.brief_page (Pablo's approval of the brief format, Nov 22, 10:47 am): Tier 3 front and text pages drawn by ts_layout.brief_page(); report_catalogue entries TS-BR-v1.20-r1, TS-BR-v1.12-r1, TS-BR-v1.19-r1, TS-BR-v1.14-r1, TS-BR-v0.43-r1, TS-BR-v1.13-r1, TS-BR-v0.62-r1, TS-BR-v0.46-r1 and TS-BR-v0.46-r2."
     ]
   },
   "product_structure_summary": {
@@ -2390,9 +2390,31 @@
         "sha256": "47c1f1cbd9ada0dd28dc231e560c55c0ebf0c8918b285446a14370e339499016",
         "sha256_source": "identical in: OSF v46-stage2/ v1 (file 6b0bc24b33c520f1954e7982), local build at 9fa81fb (reports/briefs/v0_46/TS-BR-v0.46-r1_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf)",
         "website": null,
+        "status": "superseded",
+        "held": false,
+        "note": "Tier 3 brief of the v0.46 (#76) Stage 2 report r1 final (branch v0.46-stage2, 73d4ed5), in the brief format approved by Pablo Nov 22, 2026, 10:47 am. Review gate record reviews/TS-BR-v0.46-r1/2026-11-28.md. Deposited in OSF v46-stage2/ (osf.io/ec6wh), verified by SHA-256 (API and re-download); receipt in reports/briefs/v0_46/osf_receipt.json. Superseded by TS-BR-v0.46-r2 (Nov 29, 2026); r1 stays deposited."
+      },
+      {
+        "code": "TS-BR-v0.46-r2",
+        "type": "BR",
+        "study": "v0.46",
+        "rev": "r2",
+        "title": "Asked to pick one brand for a buyer, AI models chose the brands they name most",
+        "date": "2026-11-29",
+        "date_source": "OSF deposit, version 1, 2026-11-29T16:14:54Z",
+        "tier": 3,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": "9541239",
+        "repo_path": "reports/briefs/v0_46/TS-BR-v0.46-r2_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
+        "osf_path": "v46-stage2/reports/briefs/v0_46/TS-BR-v0.46-r2_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf",
+        "osf_version": 1,
+        "sha256": "120a7903fa2236022a4172f42d14aad0a856e435c1f49da1302786695dd8c313",
+        "sha256_source": "identical in: OSF v46-stage2/ v1 (file 6b0c4f7edd1f11afec2e42d1), local build at 9541239 (reports/briefs/v0_46/TS-BR-v0.46-r2_asked-to-pick-one-brand-for-a-buyer-ai-models-chose-the.pdf)",
+        "website": null,
         "status": "current",
         "held": false,
-        "note": "Tier 3 brief of the v0.46 (#76) Stage 2 report r1 final (branch v0.46-stage2, 73d4ed5), in the brief format approved by Pablo Nov 22, 2026, 10:47 am. Review gate record reviews/TS-BR-v0.46-r1/2026-11-28.md. Deposited in OSF v46-stage2/ (osf.io/ec6wh), verified by SHA-256 (API and re-download); receipt in reports/briefs/v0_46/osf_receipt.json."
+        "note": "Tier 3 brief of the v0.46 (#76) Stage 2 report, r1 reworded to the voice rule on Pablo's 9:00 am go, Nov 29, 2026; numbers, chart, disclosures and AI-use statement unchanged from r1. Review gate record reviews/TS-BR-v0.46-r2/2026-11-29.md. Deposited in OSF v46-stage2/ (osf.io/ec6wh) with the Stage 2 manuscript r2 files, verified by SHA-256 (API and re-download); receipt in reports/briefs/v0_46/osf_receipt_r2.json."
       }
     ]
   }
