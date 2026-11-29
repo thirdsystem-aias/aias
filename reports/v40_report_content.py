@@ -143,7 +143,7 @@ FINDINGS = [
      "body": [
          "Across all pairs the correlation was {{v:H_Decay.rho}}: a fade, just short of the strong fade set in "
          "advance ({{v:thresholds.decay_rho}}). On the older models alone it was "
-         "{{v:sensitivity.S-Arm.legacy.H_Decay.rho}} (a check, not a test).",
+         "{{v:sensitivity.S-Arm.legacy.H_Decay.rho}} (we ran this only as a check).",
          "Most departed brands are never named at all, so the pattern rests on {{v:H_Decay.pairs_present}} of "
          "{{v:H_Decay.pairs}} pairs. The newest models named too few to test. The data show a link, not its cause.",
      ]},
