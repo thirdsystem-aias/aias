@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""fill_stage2_v0_46.py -- AIAS(TM) v0.46 (#76) Stage 2 report DRAFT filler.
+"""fill_stage2_v0_46.py -- AIAS(TM) v0.46 (#76) Stage 2 report filler (r0, r1 review versions; r1 final).
 
 Every number in the Stage 2 draft's Sections 10-13 comes from this script, read from the deposited
 files of the single scoring run (commit 33e3fbb); none is typed by hand. The scorer is NOT run here.
@@ -41,12 +41,26 @@ D = ROOT / "osf/v46/data"
 R10 = ROOT / "osf/v46/stage1/stage1_manuscript_r10.md"
 R10_SHA = "7e57cf902f830a624e3947b99dcbc78dc960d3c733e7e2de8e0a8d5f398204ce"
 RES_SHA = "2ca4d9af5920046f5061bfb1dcc52b8b9f2340cc90bcbd9ac383e2508f3cb9e9"
-REV = "r1"   # r1 (2026-11-28): Pablo's seven answers of 9:21 pm; r0's template and draft are kept unchanged
+REV = "r1_final"   # r1 final (2026-11-28): Pablo approved r1 at 9:59 pm; r0's and r1's templates and outputs are kept
 for _a in sys.argv[1:]:
     if _a.startswith("--rev="):
         REV = _a.split("=", 1)[1]
 TEMPLATE = HERE / f"stage2_manuscript_template_{REV}.md"
-OUT = HERE / f"stage2_manuscript_DRAFT_{REV}.md"
+# r0 and r1 were review versions (file names marked DRAFT); the final file name carries no such mark
+OUT = HERE / (f"stage2_manuscript_DRAFT_{REV}.md" if REV in ("r0", "r1") else f"stage2_manuscript_{REV}.md")
+
+
+def package_commit() -> str:
+    """r1 final: the commit the report is built from ({{PKG_COMMIT}}; not a number, so not in the ledger).
+    Refuses if the template or this script differ from that commit, so the stated commit reproduces the text."""
+    import subprocess
+    rel = [str(TEMPLATE.relative_to(ROOT)), str(Path(__file__).resolve().relative_to(ROOT))]
+    dirty = subprocess.run(["git", "-C", str(ROOT), "status", "--porcelain", "--"] + rel,
+                           capture_output=True, text=True, check=True).stdout.strip()
+    if dirty:
+        raise SystemExit("template or filler not committed; {{PKG_COMMIT}} would not reproduce: " + dirty)
+    return subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--short=7", "HEAD"],
+                          capture_output=True, text=True, check=True).stdout.strip()
 # r1: DEVIATIONS Entry 10 outputs (post-scoring, descriptive/exploratory, no model calls), read only
 E10 = ROOT / "osf/v46/data/v46_entry10_outputs.json"
 E10_SCRIPT = ROOT / "osf/v46/scripts/descriptives_exploratory_v0_46_entry10.py"
@@ -474,6 +488,8 @@ def main() -> int:
         j = next(k for k, ln in enumerate(r10) if k > i and ln.startswith(end))
         return "".join(r10[i:j]).rstrip("\n")
 
+    if "{{PKG_COMMIT}}" in tpl:
+        tpl = tpl.replace("{{PKG_COMMIT}}", package_commit())
     out = re.sub(r"\{\{STAGE1:([^|}]+)\|([^}]+)\}\}", stage1, tpl)
     out = re.sub(r"\{\{TABLE:([A-Za-z0-9_]+)\}\}", lambda m: TB[m.group(1)], out)
     out = re.sub(r"\{\{([A-Za-z0-9_.\-]+)\}\}", lambda m: LEDGER[m.group(1)]["shown"], out)

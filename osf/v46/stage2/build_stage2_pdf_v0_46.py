@@ -25,11 +25,13 @@ B1.TABLE_WIDTHS.update({   # header row prefix -> dash counts per column
     "| Category | Model | Most chosen brands": [16, 18, 66],
     "| Entry | Date | What | Effect on the tests |": [6, 18, 48, 28],
 })
-B1.DEFAULT_SOURCE = HERE / "stage2_manuscript_DRAFT_r1.md"
+B1.DEFAULT_SOURCE = HERE / "stage2_manuscript_r1_final.md"   # r1 final (2026-11-28); r1 was stage2_manuscript_DRAFT_r1.md
 # Keep a heading with the table that follows it (r1's check found 11.1 and 11.2 alone at a page foot): a
 # \needspace before these headings, added in the pre-processed copy only (the manuscript .md is not changed).
 B1.HEADER_TEX += "\\usepackage{needspace}\n"
-KEEP_WITH_NEXT = {"## 11. Results": 18, "### 11.2 Confirmatory tests": 14}
+KEEP_WITH_NEXT = {"## 11. Results": 18, "### 11.2 Confirmatory tests": 14,
+                  # r1 final's page check: this lead-in sat alone at a page foot, its table on the next page
+                  "**4. Brief effects (Ū_P per brief).**": 8}
 _layout = B1.layout
 
 
