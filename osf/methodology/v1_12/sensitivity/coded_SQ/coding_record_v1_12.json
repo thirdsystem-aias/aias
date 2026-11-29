@@ -1,0 +1,23 @@
+{
+  "phase": "v1.12 S-Q (AIAS 3.0 pre-registration section 10.2)",
+  "coder": {
+    "file": "code_t4_v0_42.py",
+    "git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+    "pinned_git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "pinned_sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+    "match": true
+  },
+  "coder_at_v042_tag": {
+    "tag": "v0.42-prereg-r1",
+    "blob_at_tag": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "pinned": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "match": true
+  },
+  "raw_sha256": "e23b66526b8e745a1d59098c2389daefbd07cc40e6bd271424a0eb7117106c11",
+  "raw_SQ_sha256": "d63598f861843eef9638abb59656bcc9eb3196dc5d10e7e4f2d93d7fa1fb38e6",
+  "calls_deduplicated": 900,
+  "mention_rows": 20160,
+  "url_removal": true,
+  "coded_utc": "2026-11-29T02:17:34+00:00"
+}

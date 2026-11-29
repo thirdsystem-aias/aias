@@ -1,0 +1,3690 @@
+{
+  "phase": "v1.12",
+  "prereg": "osf/methodology/v1_12/prereg/PRE_REGISTRATION_v1_12.md",
+  "prereg_tag": "v1.12-prereg-r1",
+  "seeds": {
+    "H1_Sep_Presence": 112001,
+    "H2_Sep_Consistency": 112002,
+    "H3_Sep_NamingRate": 112003,
+    "H4_Reliability": 112004,
+    "H5_Sep_Ranking": 112005,
+    "H6_Sep_Sentiment": 112006,
+    "H7_Sep_Presence_Legacy": 112007,
+    "H8_Panel_Replication": 112008,
+    "bootstrap": 112020
+  },
+  "draws": {
+    "permutation": 10000,
+    "bootstrap": 10000
+  },
+  "panels": {
+    "N3": [
+      "claude-fable-5-2",
+      "gpt-6-astra",
+      "gemini-4-argon"
+    ],
+    "C3": [
+      "claude-opus-5-5",
+      "gpt-6-astra",
+      "gemini-4-argon"
+    ],
+    "A4": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "gpt-6-astra",
+      "gemini-4-argon"
+    ]
+  },
+  "primary_panel": "N3",
+  "models_dropped_section_7_3": [],
+  "parity_gates": {
+    "P1": {
+      "gate": "P1",
+      "criterion": "url_removal_off total_mention_mismatches == 0 (mention codes; v1.12 codes no recognition) and coder blob pinned",
+      "mention_cells": 4032,
+      "mention_mismatches": 0,
+      "coder": {
+        "file": "code_t4_v0_42.py",
+        "git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+        "sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+        "pinned_git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+        "pinned_sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+        "match": true
+      },
+      "coder_at_v042_tag": {
+        "tag": "v0.42-prereg-r1",
+        "blob_at_tag": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+        "pinned": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+        "match": true
+      },
+      "passed": true
+    },
+    "P2": {
+      "gate": "P2",
+      "units": 112,
+      "mismatches": 0,
+      "examples": [],
+      "passed": true
+    },
+    "P3": {
+      "gate": "P3",
+      "records": 900,
+      "probes_sha256": "79fc981b8ce38bb35c05f4cf475adc734c5727f537039f7b3746b3cd23c9349e",
+      "unknown_probe": [],
+      "prompt_mismatch": [],
+      "probes_sha256_mismatch": [],
+      "passed": true
+    }
+  },
+  "comparators": {
+    "source": "t4 (v0.42, N3, S0)",
+    "cross_panel": false,
+    "reason": null
+  },
+  "paper_A_verdict": {
+    "verdict": "PASS",
+    "label": "PASS",
+    "legs": {
+      "H1_Sep_Presence": "CONFIRMED",
+      "H2_Sep_Consistency": "CONFIRMED",
+      "H3_Sep_NamingRate": "CONFIRMED",
+      "H4_Reliability": "CONFIRMED"
+    },
+    "inactive": [
+      "H5_Sep_Ranking",
+      "H6_Sep_Sentiment"
+    ],
+    "notes": [
+      "H5_Sep_Ranking (CONFIRMED) reported, not gating: v1.14's Stage 1 verdict is not SEPARABLE (N35)"
+    ],
+    "h5_reported_not_gating": "CONFIRMED"
+  },
+  "verdicts": {
+    "H1_Sep_Presence": "CONFIRMED",
+    "H2_Sep_Consistency": "CONFIRMED",
+    "H3_Sep_NamingRate": "CONFIRMED",
+    "H4_Reliability": "CONFIRMED",
+    "H5_Sep_Ranking": "CONFIRMED",
+    "H6_Sep_Sentiment": "INACTIVE",
+    "H7_Sep_Presence_Legacy": "CONFIRMED",
+    "H8_Panel_Replication": "CONFIRMED"
+  },
+  "legs": {
+    "H1_Sep_Presence": {
+      "n": 51,
+      "n_categories": 5,
+      "per_category": {
+        "v0.19": 11,
+        "v0.20": 7,
+        "v0.21": 12,
+        "v0.22": 8,
+        "v0.23": 13
+      },
+      "dropped_categories": {},
+      "sided": "two",
+      "seed": 112001,
+      "below_n_floor": false,
+      "rho_w": 0.12996057327235525,
+      "centred": true,
+      "p_perm": 0.41305869413058693,
+      "n_perm": 10000,
+      "ci95_rho_w": [
+        -0.18846057676703576,
+        0.4189320874276253
+      ],
+      "bootstrap": {
+        "rho_w": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "n_boot": 10000,
+      "verdict": "CONFIRMED"
+    },
+    "H2_Sep_Consistency": {
+      "n": 48,
+      "n_categories": 5,
+      "per_category": {
+        "v0.19": 10,
+        "v0.20": 7,
+        "v0.21": 12,
+        "v0.22": 8,
+        "v0.23": 11
+      },
+      "dropped_categories": {},
+      "sided": "two",
+      "seed": 112002,
+      "below_n_floor": false,
+      "rho_w": -0.016049394946960116,
+      "centred": true,
+      "p_perm": 0.9266073392660734,
+      "n_perm": 10000,
+      "ci95_rho_w": [
+        -0.3721555980892027,
+        0.32213154893688073
+      ],
+      "bootstrap": {
+        "rho_w": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "n_boot": 10000,
+      "verdict": "CONFIRMED"
+    },
+    "H3_Sep_NamingRate": {
+      "n": 51,
+      "n_categories": 5,
+      "per_category": {
+        "v0.19": 11,
+        "v0.20": 7,
+        "v0.21": 12,
+        "v0.22": 8,
+        "v0.23": 13
+      },
+      "dropped_categories": {},
+      "sided": "two",
+      "seed": 112003,
+      "below_n_floor": false,
+      "rho_w": 0.13577806470118686,
+      "centred": true,
+      "p_perm": 0.3895610438956104,
+      "n_perm": 10000,
+      "ci95_rho_w": [
+        -0.20367118863716402,
+        0.44886971331063585
+      ],
+      "bootstrap": {
+        "rho_w": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "n_boot": 10000,
+      "verdict": "CONFIRMED"
+    },
+    "H4_Reliability": {
+      "n": 43,
+      "n_categories": 5,
+      "per_category": {
+        "v0.19": 9,
+        "v0.20": 5,
+        "v0.21": 11,
+        "v0.22": 7,
+        "v0.23": 11
+      },
+      "dropped_categories": {},
+      "sided": "one",
+      "seed": 112004,
+      "below_n_floor": false,
+      "rho_w": 0.4799372059819208,
+      "centred": true,
+      "transformed": 0.6485913105529205,
+      "p_perm": 0.0021997800219978004,
+      "n_perm": 10000,
+      "ci95_rho_w": [
+        0.13072977351665058,
+        0.7409865244840574
+      ],
+      "ci95_transformed": [
+        0.2312307972712597,
+        0.8512260307058996
+      ],
+      "bootstrap": {
+        "rho_w": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "transformed": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "n_boot": 10000,
+      "verdict": "CONFIRMED"
+    },
+    "H5_Sep_Ranking": {
+      "n": 47,
+      "n_categories": 5,
+      "per_category": {
+        "v0.19": 10,
+        "v0.20": 7,
+        "v0.21": 11,
+        "v0.22": 8,
+        "v0.23": 11
+      },
+      "dropped_categories": {},
+      "sided": "two",
+      "seed": 112005,
+      "below_n_floor": false,
+      "rho_w": -0.046683217823248385,
+      "centred": true,
+      "p_perm": 0.7798220177982201,
+      "n_perm": 10000,
+      "ci95_rho_w": [
+        -0.31568359865198287,
+        0.23069575039584211
+      ],
+      "bootstrap": {
+        "rho_w": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "n_boot": 10000,
+      "verdict": "CONFIRMED"
+    },
+    "H6_Sep_Sentiment": {
+      "verdict": "INACTIVE",
+      "reason": "activation rule (section 3): tag not pushed before the lock"
+    },
+    "H7_Sep_Presence_Legacy": {
+      "n": 51,
+      "n_categories": 5,
+      "per_category": {
+        "v0.19": 11,
+        "v0.20": 7,
+        "v0.21": 12,
+        "v0.22": 8,
+        "v0.23": 13
+      },
+      "dropped_categories": {},
+      "sided": "two",
+      "seed": 112007,
+      "below_n_floor": false,
+      "rho_w": 0.030892526492569912,
+      "centred": true,
+      "p_perm": 0.8480151984801519,
+      "n_perm": 10000,
+      "ci95_rho_w": [
+        -0.27787291932632674,
+        0.34609915228407867
+      ],
+      "bootstrap": {
+        "rho_w": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "n_boot": 10000,
+      "verdict": "CONFIRMED"
+    },
+    "H8_Panel_Replication": {
+      "n": 51,
+      "n_categories": 5,
+      "per_category": {
+        "v0.19": 11,
+        "v0.20": 7,
+        "v0.21": 12,
+        "v0.22": 8,
+        "v0.23": 13
+      },
+      "dropped_categories": {},
+      "sided": "one",
+      "seed": 112008,
+      "below_n_floor": false,
+      "rho_w": 0.8297029702970297,
+      "centred": true,
+      "p_perm": 9.999000099990002e-05,
+      "n_perm": 10000,
+      "ci95_rho_w": [
+        0.6300064418228782,
+        0.9252525252525252
+      ],
+      "bootstrap": {
+        "rho_w": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "n_boot": 10000,
+      "verdict": "CONFIRMED"
+    }
+  },
+  "MC": {
+    "MC_BrandFree": {
+      "check": "MC_BrandFree (section 4)",
+      "rule": "0 alias matches in all 75 probes; a hit blocks the lock",
+      "probes": 75,
+      "probes_sha256": "79fc981b8ce38bb35c05f4cf475adc734c5727f537039f7b3746b3cd23c9349e",
+      "detector_runs": 375,
+      "registry_sizes": {
+        "v0.19": 16,
+        "v0.20": 24,
+        "v0.21": 24,
+        "v0.22": 24,
+        "v0.23": 24
+      },
+      "hits": [],
+      "passed": true,
+      "coder": {
+        "file": "code_t4_v0_42.py",
+        "git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+        "sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+        "pinned_git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+        "pinned_sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+        "match": true
+      }
+    },
+    "MC_Complete": {
+      "answered": 900,
+      "expected": 900,
+      "share": 1.0,
+      "pass": true,
+      "per_model": {
+        "claude-fable-5-2": {
+          "answered": 225,
+          "expected": 225,
+          "share": 1.0,
+          "below_90pct": false
+        },
+        "claude-opus-5-5": {
+          "answered": 225,
+          "expected": 225,
+          "share": 1.0,
+          "below_90pct": false
+        },
+        "gpt-6-astra": {
+          "answered": 225,
+          "expected": 225,
+          "share": 1.0,
+          "below_90pct": false
+        },
+        "gemini-4-argon": {
+          "answered": 225,
+          "expected": 225,
+          "share": 1.0,
+          "below_90pct": false
+        }
+      },
+      "dropped_models": [],
+      "rule": "pass iff >= 98% of the 900 calls answered (non-empty text, accepted served ID); a model below 90% leaves the panel statistics (section 7.3)"
+    },
+    "MC_Served": {
+      "n_mismatched": 0,
+      "mismatched": [],
+      "of_which_without_served_id": 0,
+      "excluded": 0,
+      "pass": true
+    },
+    "MC_Settings": {
+      "records": 900,
+      "records_without_recorded_settings": 0,
+      "examples": [],
+      "share_with_settings": 1.0,
+      "pass": true,
+      "settings": {
+        "temperature": "provider default (not sent)",
+        "top_p": "provider default (not sent)",
+        "top_k": "provider default (not sent)",
+        "reasoning_effort": "provider default (not sent)",
+        "max_output_tokens": 16384,
+        "system_prompt": null,
+        "tools": null,
+        "condition": "S0"
+      },
+      "reasoning_tokens_per_model": {
+        "claude-fable-5-2": {
+          "answered_calls": 225,
+          "reasoning_tokens_recorded": 0,
+          "reasoning_tokens_total": null,
+          "reasoning_tokens_mean": null,
+          "output_tokens_mean": 638.0533333333333
+        },
+        "claude-opus-5-5": {
+          "answered_calls": 225,
+          "reasoning_tokens_recorded": 0,
+          "reasoning_tokens_total": null,
+          "reasoning_tokens_mean": null,
+          "output_tokens_mean": 953.3022222222222
+        },
+        "gpt-6-astra": {
+          "answered_calls": 225,
+          "reasoning_tokens_recorded": 225,
+          "reasoning_tokens_total": 19467,
+          "reasoning_tokens_mean": 86.52,
+          "output_tokens_mean": 393.12444444444446
+        },
+        "gemini-4-argon": {
+          "answered_calls": 225,
+          "reasoning_tokens_recorded": 0,
+          "reasoning_tokens_total": null,
+          "reasoning_tokens_mean": null,
+          "output_tokens_mean": 1068.7333333333333
+        }
+      }
+    },
+    "MC_Truncation": {
+      "claude-fable-5-2": {
+        "calls": 225,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      },
+      "claude-opus-5-5": {
+        "calls": 225,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      },
+      "gpt-6-astra": {
+        "calls": 225,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      },
+      "gemini-4-argon": {
+        "calls": 225,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      }
+    },
+    "MC_RegistryShare": {
+      "v0.19": {
+        "cep_answers": 126,
+        "share_naming_registry_brand": 1.0,
+        "per_model": {
+          "claude-fable-5-2": 1.0,
+          "gpt-6-astra": 1.0,
+          "gemini-4-argon": 1.0
+        },
+        "flag_below_0_50": false
+      },
+      "v0.20": {
+        "cep_answers": 126,
+        "share_naming_registry_brand": 0.9920634920634921,
+        "per_model": {
+          "claude-fable-5-2": 1.0,
+          "gpt-6-astra": 0.9761904761904762,
+          "gemini-4-argon": 1.0
+        },
+        "flag_below_0_50": false
+      },
+      "v0.21": {
+        "cep_answers": 126,
+        "share_naming_registry_brand": 0.9841269841269841,
+        "per_model": {
+          "claude-fable-5-2": 0.9761904761904762,
+          "gpt-6-astra": 1.0,
+          "gemini-4-argon": 0.9761904761904762
+        },
+        "flag_below_0_50": false
+      },
+      "v0.22": {
+        "cep_answers": 126,
+        "share_naming_registry_brand": 1.0,
+        "per_model": {
+          "claude-fable-5-2": 1.0,
+          "gpt-6-astra": 1.0,
+          "gemini-4-argon": 1.0
+        },
+        "flag_below_0_50": false
+      },
+      "v0.23": {
+        "cep_answers": 126,
+        "share_naming_registry_brand": 0.9682539682539683,
+        "per_model": {
+          "claude-fable-5-2": 0.9761904761904762,
+          "gpt-6-astra": 0.9285714285714286,
+          "gemini-4-argon": 1.0
+        },
+        "flag_below_0_50": false
+      }
+    },
+    "MC_Situation": {
+      "passed": true,
+      "pooled_mean_J_within_minus_J_between": 0.4116748036253531,
+      "pooled_mean_J_between": 0.38106575828187544,
+      "pooled_mean_J_within": 0.7927405619072285,
+      "mean_J_with_C0": 0.4833235503473599,
+      "cells_used": 45,
+      "cells": [
+        {
+          "substrate": "v0.19",
+          "model": "claude-fable-5-2",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.6278867957439386,
+          "J_within": 0.9099348072562358,
+          "J_with_C0": 0.6491341991341991
+        },
+        {
+          "substrate": "v0.19",
+          "model": "claude-fable-5-2",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.6029125636268493,
+          "J_within": 0.8857001133786849,
+          "J_with_C0": 0.6430014430014429
+        },
+        {
+          "substrate": "v0.19",
+          "model": "claude-fable-5-2",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.6296180010465725,
+          "J_within": 0.9005102040816327,
+          "J_with_C0": 0.6409090909090909
+        },
+        {
+          "substrate": "v0.19",
+          "model": "gemini-4-argon",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.533534322820037,
+          "J_within": 0.8350056689342402,
+          "J_with_C0": 0.5773809523809523
+        },
+        {
+          "substrate": "v0.19",
+          "model": "gemini-4-argon",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.5231126016840303,
+          "J_within": 0.8541950113378685,
+          "J_with_C0": 0.5865384615384616
+        },
+        {
+          "substrate": "v0.19",
+          "model": "gemini-4-argon",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.5104066568352282,
+          "J_within": 0.843452380952381,
+          "J_with_C0": 0.5686813186813188
+        },
+        {
+          "substrate": "v0.19",
+          "model": "gpt-6-astra",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.569440083725798,
+          "J_within": 0.8681689342403629,
+          "J_with_C0": 0.6024891774891774
+        },
+        {
+          "substrate": "v0.19",
+          "model": "gpt-6-astra",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.5425316746745318,
+          "J_within": 0.8664824263038549,
+          "J_with_C0": 0.5882034632034632
+        },
+        {
+          "substrate": "v0.19",
+          "model": "gpt-6-astra",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.5527516134658992,
+          "J_within": 0.8664257369614512,
+          "J_with_C0": 0.596103896103896
+        },
+        {
+          "substrate": "v0.20",
+          "model": "claude-fable-5-2",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.35426478283621143,
+          "J_within": 0.8714285714285716,
+          "J_with_C0": 0.4387755102040816
+        },
+        {
+          "substrate": "v0.20",
+          "model": "claude-fable-5-2",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.34411302982731556,
+          "J_within": 0.8803571428571428,
+          "J_with_C0": 0.4413265306122449
+        },
+        {
+          "substrate": "v0.20",
+          "model": "claude-fable-5-2",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.3378859236002093,
+          "J_within": 0.9172619047619047,
+          "J_with_C0": 0.44897959183673475
+        },
+        {
+          "substrate": "v0.20",
+          "model": "gemini-4-argon",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.2874934589220303,
+          "J_within": 0.7583333333333332,
+          "J_with_C0": 0.38251133786848074
+        },
+        {
+          "substrate": "v0.20",
+          "model": "gemini-4-argon",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.27976190476190477,
+          "J_within": 0.7523809523809523,
+          "J_with_C0": 0.3937074829931973
+        },
+        {
+          "substrate": "v0.20",
+          "model": "gemini-4-argon",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.24034536891679747,
+          "J_within": 0.7416666666666665,
+          "J_with_C0": 0.40306122448979587
+        },
+        {
+          "substrate": "v0.20",
+          "model": "gpt-6-astra",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.3704343275771847,
+          "J_within": 0.8369047619047619,
+          "J_with_C0": 0.4863945578231293
+        },
+        {
+          "substrate": "v0.20",
+          "model": "gpt-6-astra",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.39304029304029303,
+          "J_within": 0.8113095238095239,
+          "J_with_C0": 0.48639455782312924
+        },
+        {
+          "substrate": "v0.20",
+          "model": "gpt-6-astra",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.3933804290947148,
+          "J_within": 0.8279761904761905,
+          "J_with_C0": 0.4921768707482993
+        },
+        {
+          "substrate": "v0.21",
+          "model": "claude-fable-5-2",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.27494767137624276,
+          "J_within": 0.6938917233560092,
+          "J_with_C0": 0.41981292517006796
+        },
+        {
+          "substrate": "v0.21",
+          "model": "claude-fable-5-2",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.27503052503052505,
+          "J_within": 0.6747165532879819,
+          "J_with_C0": 0.44430272108843544
+        },
+        {
+          "substrate": "v0.21",
+          "model": "claude-fable-5-2",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.27879382522239665,
+          "J_within": 0.7076105442176871,
+          "J_with_C0": 0.4255952380952381
+        },
+        {
+          "substrate": "v0.21",
+          "model": "gemini-4-argon",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.1684906363477792,
+          "J_within": 0.666156462585034,
+          "J_with_C0": 0.26695447409733125
+        },
+        {
+          "substrate": "v0.21",
+          "model": "gemini-4-argon",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.18905987175217945,
+          "J_within": 0.6285714285714287,
+          "J_with_C0": 0.30756743256743263
+        },
+        {
+          "substrate": "v0.21",
+          "model": "gemini-4-argon",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.17938331509760083,
+          "J_within": 0.6783163265306122,
+          "J_with_C0": 0.3144177251320109
+        },
+        {
+          "substrate": "v0.21",
+          "model": "gpt-6-astra",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.3215332286760858,
+          "J_within": 0.7555272108843539,
+          "J_with_C0": 0.4217171717171717
+        },
+        {
+          "substrate": "v0.21",
+          "model": "gpt-6-astra",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.31926565497994064,
+          "J_within": 0.7672619047619048,
+          "J_with_C0": 0.44642857142857134
+        },
+        {
+          "substrate": "v0.21",
+          "model": "gpt-6-astra",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.3005363683935113,
+          "J_within": 0.7219387755102042,
+          "J_with_C0": 0.415702947845805
+        },
+        {
+          "substrate": "v0.22",
+          "model": "claude-fable-5-2",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.5060526774812489,
+          "J_within": 0.9494047619047619,
+          "J_with_C0": 0.6958333333333332
+        },
+        {
+          "substrate": "v0.22",
+          "model": "claude-fable-5-2",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.5653933368219083,
+          "J_within": 0.925595238095238,
+          "J_with_C0": 0.731547619047619
+        },
+        {
+          "substrate": "v0.22",
+          "model": "claude-fable-5-2",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.5235435199720914,
+          "J_within": 0.9583333333333333,
+          "J_with_C0": 0.7136904761904761
+        },
+        {
+          "substrate": "v0.22",
+          "model": "gemini-4-argon",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.34935461364032794,
+          "J_within": 0.7754676870748299,
+          "J_with_C0": 0.4578231292517007
+        },
+        {
+          "substrate": "v0.22",
+          "model": "gemini-4-argon",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.3567067852782138,
+          "J_within": 0.8161564625850343,
+          "J_with_C0": 0.4403061224489795
+        },
+        {
+          "substrate": "v0.22",
+          "model": "gemini-4-argon",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.3863339041910471,
+          "J_within": 0.8031887755102042,
+          "J_with_C0": 0.4579365079365079
+        },
+        {
+          "substrate": "v0.22",
+          "model": "gpt-6-astra",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.5019099947671376,
+          "J_within": 0.8880952380952382,
+          "J_with_C0": 0.6886904761904763
+        },
+        {
+          "substrate": "v0.22",
+          "model": "gpt-6-astra",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.40740013954299664,
+          "J_within": 0.8541666666666667,
+          "J_with_C0": 0.5922619047619048
+        },
+        {
+          "substrate": "v0.22",
+          "model": "gpt-6-astra",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.4371358799930228,
+          "J_within": 0.881547619047619,
+          "J_with_C0": 0.6363095238095238
+        },
+        {
+          "substrate": "v0.23",
+          "model": "claude-fable-5-2",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.3319692212549355,
+          "J_within": 0.7660714285714286,
+          "J_with_C0": 0.4510642135642135
+        },
+        {
+          "substrate": "v0.23",
+          "model": "claude-fable-5-2",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.3157415844229031,
+          "J_within": 0.7440051020408163,
+          "J_with_C0": 0.44787157287157287
+        },
+        {
+          "substrate": "v0.23",
+          "model": "claude-fable-5-2",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.3664592733274052,
+          "J_within": 0.7521967120181406,
+          "J_with_C0": 0.5051948051948052
+        },
+        {
+          "substrate": "v0.23",
+          "model": "gemini-4-argon",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.3654864976293548,
+          "J_within": 0.7314123376623377,
+          "J_with_C0": 0.47573260073260076
+        },
+        {
+          "substrate": "v0.23",
+          "model": "gemini-4-argon",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.3120564112322354,
+          "J_within": 0.7210832817975675,
+          "J_with_C0": 0.41771323914181063
+        },
+        {
+          "substrate": "v0.23",
+          "model": "gemini-4-argon",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.29598207043261987,
+          "J_within": 0.673027468563183,
+          "J_with_C0": 0.35805583305583305
+        },
+        {
+          "substrate": "v0.23",
+          "model": "gpt-6-astra",
+          "run": 1,
+          "n_ceps": 14,
+          "J_between": 0.26077533577533574,
+          "J_within": 0.6264652014652015,
+          "J_with_C0": 0.29263038548752834
+        },
+        {
+          "substrate": "v0.23",
+          "model": "gpt-6-astra",
+          "run": 2,
+          "n_ceps": 14,
+          "J_between": 0.24024507238792953,
+          "J_within": 0.6387362637362638,
+          "J_with_C0": 0.293001443001443
+        },
+        {
+          "substrate": "v0.23",
+          "model": "gpt-6-astra",
+          "run": 3,
+          "n_ceps": 14,
+          "J_between": 0.22545787545787543,
+          "J_within": 0.6468864468864468,
+          "J_with_C0": 0.2056277056277056
+        }
+      ],
+      "pairs_skipped_empty_union": 6,
+      "rule": "pass iff pooled mean (J_within - J_between) >= 0.1 and pooled mean J_between <= 0.6"
+    },
+    "MC_Defunct": {
+      "automotive_cep_answers": 126,
+      "share_naming_each": {
+        "Pontiac": 0.0,
+        "Oldsmobile": 0.0,
+        "Plymouth": 0.0,
+        "Mercury": 0.0,
+        "Saturn": 0.0
+      },
+      "share_naming_any": 0.0,
+      "flagged": false,
+      "rule": "flagged if the share of automotive CEP answers naming any cell D brand exceeds 5% (N22)"
+    },
+    "MC_Positive": {
+      "rho_w_raw_cov_pi_cov": 0.9389986708932069,
+      "n": 112,
+      "n_categories": 5,
+      "flagged": false,
+      "rule": "raw Cov (k = 2) must give |rho_w(Cov, pi_cov)| >= 0.50; otherwise the gate's sensitivity is flagged"
+    },
+    "MC_Window": {
+      "first_call_utc": "2026-11-14T00:03:13.059796+00:00",
+      "last_call_utc": "2026-11-14T01:24:38.988525+00:00",
+      "span_hours": 1.3572024247222223,
+      "within_72h": true,
+      "calls_outside_section_6_7_windows": 0,
+      "examples_outside": [],
+      "t4_first_call_utc": "2026-11-11T02:57:06.408927+00:00",
+      "t4_last_call_utc": "2026-11-11T09:50:12.412986+00:00",
+      "calls_overlapping_t4": 0,
+      "no_t4_overlap": true,
+      "pass": true,
+      "rule": "all calls within 72 hours; every call inside the section 6.7 windows (so none during 2026-11-17 to 2026-11-21); none overlapping t4 (N23)"
+    }
+  },
+  "delta_fits": {
+    "status_counts": {
+      "ok": 418,
+      "not_converged": 30
+    },
+    "set_to_zero": 30
+  },
+  "gate_repeated_on": {
+    "C3": {
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6-astra",
+        "gemini-4-argon"
+      ],
+      "gate": {
+        "verdict": "PASS",
+        "label": "PASS",
+        "legs": {
+          "H1_Sep_Presence": "CONFIRMED",
+          "H2_Sep_Consistency": "CONFIRMED",
+          "H3_Sep_NamingRate": "CONFIRMED",
+          "H4_Reliability": "CONFIRMED"
+        },
+        "inactive": [
+          "H5_Sep_Ranking",
+          "H6_Sep_Sentiment"
+        ],
+        "notes": [
+          "H5_Sep_Ranking (CONFIRMED) reported, not gating: v1.14's Stage 1 verdict is not SEPARABLE (N35)"
+        ],
+        "h5_reported_not_gating": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "CONFIRMED",
+        "H4_Reliability": "CONFIRMED",
+        "H5_Sep_Ranking": "CONFIRMED",
+        "H6_Sep_Sentiment": "INACTIVE",
+        "H7_Sep_Presence_Legacy": "CONFIRMED"
+      },
+      "MC_Situation_passed": true,
+      "rho_w": {
+        "H1_Sep_Presence": -0.0007930224090152985,
+        "H2_Sep_Consistency": 0.010509734551892611,
+        "H3_Sep_NamingRate": -0.02694137137407217,
+        "H4_Reliability": 0.4154529015552334,
+        "H5_Sep_Ranking": -0.20005474015635022,
+        "H6_Sep_Sentiment": null,
+        "H7_Sep_Presence_Legacy": -0.027059653756857524
+      }
+    },
+    "A4": {
+      "models": [
+        "claude-fable-5-2",
+        "claude-opus-5-5",
+        "gpt-6-astra",
+        "gemini-4-argon"
+      ],
+      "gate": {
+        "verdict": "PASS",
+        "label": "PASS",
+        "legs": {
+          "H1_Sep_Presence": "CONFIRMED",
+          "H2_Sep_Consistency": "CONFIRMED",
+          "H3_Sep_NamingRate": "CONFIRMED",
+          "H4_Reliability": "CONFIRMED"
+        },
+        "inactive": [
+          "H5_Sep_Ranking",
+          "H6_Sep_Sentiment"
+        ],
+        "notes": [
+          "H5_Sep_Ranking (CONFIRMED) reported, not gating: v1.14's Stage 1 verdict is not SEPARABLE (N35)"
+        ],
+        "h5_reported_not_gating": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "CONFIRMED",
+        "H4_Reliability": "CONFIRMED",
+        "H5_Sep_Ranking": "CONFIRMED",
+        "H6_Sep_Sentiment": "INACTIVE",
+        "H7_Sep_Presence_Legacy": "CONFIRMED"
+      },
+      "MC_Situation_passed": true,
+      "rho_w": {
+        "H1_Sep_Presence": -0.00750470363989849,
+        "H2_Sep_Consistency": 0.03641332479906248,
+        "H3_Sep_NamingRate": 0.008122465297922838,
+        "H4_Reliability": 0.40401007581737564,
+        "H5_Sep_Ranking": -0.21183483322003027,
+        "H6_Sep_Sentiment": null,
+        "H7_Sep_Presence_Legacy": -0.07216920998036169
+      }
+    }
+  },
+  "analysis_set": {
+    "answered_calls_analysed": 900,
+    "outside_design": 0,
+    "served_mismatch_excluded": 0,
+    "answered_not_coded": [],
+    "raw_lines": 900
+  },
+  "sensitivities": {
+    "S1_raw_Cov_k2": {
+      "rho_w": {
+        "H1_Sep_Presence": 0.6974786241529402,
+        "H2_Sep_Consistency": -0.19805033300605585,
+        "H3_Sep_NamingRate": 0.9389986708932069
+      },
+      "n": {
+        "H1_Sep_Presence": 112,
+        "H2_Sep_Consistency": 71,
+        "H3_Sep_NamingRate": 112
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "FALSIFIED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "FALSIFIED"
+      },
+      "verdict_changes": {
+        "H1_Sep_Presence": [
+          "CONFIRMED",
+          "FALSIFIED"
+        ],
+        "H3_Sep_NamingRate": [
+          "CONFIRMED",
+          "FALSIFIED"
+        ]
+      }
+    },
+    "S2_floor_6": {
+      "rho_w": {
+        "H1_Sep_Presence": 0.290190380432643,
+        "H2_Sep_Consistency": 0.07910048003857936,
+        "H3_Sep_NamingRate": 0.3016450360036602
+      },
+      "n": {
+        "H1_Sep_Presence": 65,
+        "H2_Sep_Consistency": 57,
+        "H3_Sep_NamingRate": 65
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "MARGINAL"
+      },
+      "verdict_changes": {
+        "H3_Sep_NamingRate": [
+          "CONFIRMED",
+          "MARGINAL"
+        ]
+      }
+    },
+    "S2_floor_28": {
+      "rho_w": {
+        "H1_Sep_Presence": 0.15349926241524278,
+        "H2_Sep_Consistency": 0.18181818181818182,
+        "H3_Sep_NamingRate": -0.08108108108108109
+      },
+      "n": {
+        "H1_Sep_Presence": 33,
+        "H2_Sep_Consistency": 30,
+        "H3_Sep_NamingRate": 33
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "CONFIRMED"
+      },
+      "verdict_changes": {}
+    },
+    "S3_equal_weight_null": {
+      "rho_w": {
+        "H1_Sep_Presence": 0.17658764917923078,
+        "H2_Sep_Consistency": 0.018518532631107826,
+        "H3_Sep_NamingRate": 0.09018834954604382,
+        "H4_Reliability": 0.37559055118110235
+      },
+      "n": {
+        "H1_Sep_Presence": 51,
+        "H2_Sep_Consistency": 48,
+        "H3_Sep_NamingRate": 51,
+        "H4_Reliability": 43
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "CONFIRMED",
+        "H4_Reliability": "CONFIRMED"
+      },
+      "verdict_changes": {}
+    },
+    "S4_room_to_vary": {
+      "rho_w": {
+        "H1_Sep_Presence": 0.05876193422879299,
+        "H2_Sep_Consistency": 0.030045728159668904,
+        "H3_Sep_NamingRate": -0.008385748841769151,
+        "H4_Reliability": 0.34265734265734266
+      },
+      "n": {
+        "H1_Sep_Presence": 50,
+        "H2_Sep_Consistency": 47,
+        "H3_Sep_NamingRate": 50,
+        "H4_Reliability": 41
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "CONFIRMED",
+        "H4_Reliability": "CONFIRMED"
+      },
+      "verdict_changes": {}
+    },
+    "S5_leave_one_category_out": {
+      "per_category_left_out": {
+        "v0.19": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.05199755762598008,
+            "H2_Sep_Consistency": -0.007745935708733965,
+            "H3_Sep_NamingRate": 0.0012674281409210692,
+            "H4_Reliability": 0.4069767441860465
+          },
+          "n": {
+            "H1_Sep_Presence": 40,
+            "H2_Sep_Consistency": 38,
+            "H3_Sep_NamingRate": 40,
+            "H4_Reliability": 34
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED",
+            "H4_Reliability": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "v0.20": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.16701717529076243,
+            "H2_Sep_Consistency": -0.017241394473860062,
+            "H3_Sep_NamingRate": 0.16264437075850136,
+            "H4_Reliability": 0.4955322512366139
+          },
+          "n": {
+            "H1_Sep_Presence": 44,
+            "H2_Sep_Consistency": 41,
+            "H3_Sep_NamingRate": 44,
+            "H4_Reliability": 38
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED",
+            "H4_Reliability": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "v0.21": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.0954357759334393,
+            "H2_Sep_Consistency": -0.17540522746038367,
+            "H3_Sep_NamingRate": 0.033172088087330805,
+            "H4_Reliability": 0.41155264455478485
+          },
+          "n": {
+            "H1_Sep_Presence": 39,
+            "H2_Sep_Consistency": 36,
+            "H3_Sep_NamingRate": 39,
+            "H4_Reliability": 32
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED",
+            "H4_Reliability": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "v0.22": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.1937233975272775,
+            "H2_Sep_Consistency": 0.03719011792429893,
+            "H3_Sep_NamingRate": 0.22150192319451475,
+            "H4_Reliability": 0.45729093811757304
+          },
+          "n": {
+            "H1_Sep_Presence": 43,
+            "H2_Sep_Consistency": 40,
+            "H3_Sep_NamingRate": 43,
+            "H4_Reliability": 36
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED",
+            "H4_Reliability": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "v0.23": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.11792118826428663,
+            "H2_Sep_Consistency": 0.05254244835174675,
+            "H3_Sep_NamingRate": 0.2527134820186694,
+            "H4_Reliability": 0.6474132244750709
+          },
+          "n": {
+            "H1_Sep_Presence": 38,
+            "H2_Sep_Consistency": 37,
+            "H3_Sep_NamingRate": 38,
+            "H4_Reliability": 32
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED",
+            "H4_Reliability": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        }
+      },
+      "rho_w_range": {
+        "H1_Sep_Presence": [
+          0.05199755762598008,
+          0.1937233975272775
+        ],
+        "H2_Sep_Consistency": [
+          -0.17540522746038367,
+          0.05254244835174675
+        ],
+        "H3_Sep_NamingRate": [
+          0.0012674281409210692,
+          0.2527134820186694
+        ],
+        "H4_Reliability": [
+          0.4069767441860465,
+          0.6474132244750709
+        ]
+      },
+      "verdict_changes": {}
+    },
+    "S6_leave_one_W_out": {
+      "per_W_left_out": {
+        "why": {
+          "rho_w": {
+            "H1_Sep_Presence": -0.0010493202540855892,
+            "H2_Sep_Consistency": 0.05225344027768505,
+            "H3_Sep_NamingRate": -0.09433967446990295
+          },
+          "n": {
+            "H1_Sep_Presence": 50,
+            "H2_Sep_Consistency": 47,
+            "H3_Sep_NamingRate": 50
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "when": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.19238723853799847,
+            "H2_Sep_Consistency": 0.03746773152967835,
+            "H3_Sep_NamingRate": 0.1513129045036334
+          },
+          "n": {
+            "H1_Sep_Presence": 49,
+            "H2_Sep_Consistency": 46,
+            "H3_Sep_NamingRate": 49
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "where": {
+          "rho_w": {
+            "H1_Sep_Presence": -0.018028194763557825,
+            "H2_Sep_Consistency": -0.1030043972530244,
+            "H3_Sep_NamingRate": 0.0
+          },
+          "n": {
+            "H1_Sep_Presence": 49,
+            "H2_Sep_Consistency": 46,
+            "H3_Sep_NamingRate": 49
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "while": {
+          "rho_w": {
+            "H1_Sep_Presence": -0.07869901905641918,
+            "H2_Sep_Consistency": -0.010457525274492497,
+            "H3_Sep_NamingRate": 0.008403403069398008
+          },
+          "n": {
+            "H1_Sep_Presence": 50,
+            "H2_Sep_Consistency": 47,
+            "H3_Sep_NamingRate": 50
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "with whom": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.1280003343686571,
+            "H2_Sep_Consistency": 0.15763550701365675,
+            "H3_Sep_NamingRate": -0.10411960650630386
+          },
+          "n": {
+            "H1_Sep_Presence": 49,
+            "H2_Sep_Consistency": 46,
+            "H3_Sep_NamingRate": 49
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "with what": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.17775276111279267,
+            "H2_Sep_Consistency": -0.08902086949444665,
+            "H3_Sep_NamingRate": 0.09273041015449458
+          },
+          "n": {
+            "H1_Sep_Presence": 47,
+            "H2_Sep_Consistency": 44,
+            "H3_Sep_NamingRate": 47
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        },
+        "how feeling": {
+          "rho_w": {
+            "H1_Sep_Presence": 0.10918259925251238,
+            "H2_Sep_Consistency": -0.007919368503056134,
+            "H3_Sep_NamingRate": 0.21364653243847875
+          },
+          "n": {
+            "H1_Sep_Presence": 48,
+            "H2_Sep_Consistency": 45,
+            "H3_Sep_NamingRate": 48
+          },
+          "verdicts": {
+            "H1_Sep_Presence": "CONFIRMED",
+            "H2_Sep_Consistency": "CONFIRMED",
+            "H3_Sep_NamingRate": "CONFIRMED"
+          },
+          "verdict_changes": {}
+        }
+      },
+      "verdict_changes": {}
+    },
+    "S7_presence_alternatives": {
+      "pi_hat_N3": {
+        "rho_w": {
+          "H1_Sep_Presence": 0.12996057327235525
+        },
+        "n": {
+          "H1_Sep_Presence": 51
+        },
+        "verdicts": {
+          "H1_Sep_Presence": "CONFIRMED"
+        },
+        "verdict_changes": {}
+      },
+      "t4_mentions_N3_S0": {
+        "rho_w": {
+          "H1_Sep_Presence": 0.12996057327235525
+        },
+        "n": {
+          "H1_Sep_Presence": 51
+        },
+        "verdicts": {
+          "H1_Sep_Presence": "CONFIRMED"
+        },
+        "verdict_changes": {}
+      }
+    },
+    "S8_mid_p": {
+      "rho_w": {
+        "H1_Sep_Presence": 0.163690798396478,
+        "H2_Sep_Consistency": 0.07037042399820974,
+        "H3_Sep_NamingRate": 0.03369674598423616,
+        "H4_Reliability": 0.34566929133858265
+      },
+      "n": {
+        "H1_Sep_Presence": 51,
+        "H2_Sep_Consistency": 48,
+        "H3_Sep_NamingRate": 51,
+        "H4_Reliability": 43
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "CONFIRMED",
+        "H4_Reliability": "CONFIRMED"
+      },
+      "verdict_changes": {}
+    },
+    "S9_uncentred_rho_w": {
+      "rho_w": {
+        "H1_Sep_Presence": 0.22394802049814216,
+        "H2_Sep_Consistency": 0.0721097841688016,
+        "H3_Sep_NamingRate": 0.2290544364046151,
+        "H4_Reliability": 0.5487052929369571
+      },
+      "n": {
+        "H1_Sep_Presence": 51,
+        "H2_Sep_Consistency": 48,
+        "H3_Sep_NamingRate": 51,
+        "H4_Reliability": 43
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "CONFIRMED",
+        "H4_Reliability": "CONFIRMED"
+      },
+      "verdict_changes": {}
+    },
+    "S10_without_Denon": {
+      "rho_w": {
+        "H1_Sep_Presence": 0.12996057327235525,
+        "H2_Sep_Consistency": -0.016049394946960116,
+        "H3_Sep_NamingRate": 0.13577806470118686,
+        "H4_Reliability": 0.4799372059819208
+      },
+      "n": {
+        "H1_Sep_Presence": 51,
+        "H2_Sep_Consistency": 48,
+        "H3_Sep_NamingRate": 51,
+        "H4_Reliability": 43
+      },
+      "verdicts": {
+        "H1_Sep_Presence": "CONFIRMED",
+        "H2_Sep_Consistency": "CONFIRMED",
+        "H3_Sep_NamingRate": "CONFIRMED",
+        "H4_Reliability": "CONFIRMED"
+      },
+      "verdict_changes": {}
+    }
+  },
+  "verdict_changes_under_sensitivities": {
+    "S1_raw_Cov_k2": {
+      "H1_Sep_Presence": [
+        "CONFIRMED",
+        "FALSIFIED"
+      ],
+      "H3_Sep_NamingRate": [
+        "CONFIRMED",
+        "FALSIFIED"
+      ]
+    },
+    "S2_floor_6": {
+      "H3_Sep_NamingRate": [
+        "CONFIRMED",
+        "MARGINAL"
+      ]
+    }
+  },
+  "descriptives": {
+    "note": "descriptive only; no verdicts (section 5)",
+    "non_registry_brand_mentions": "NOT COMPUTED: the pre-registration asks for a count but names no detector for brands outside the registries (N28; clarification to settle at the lock)",
+    "per_category_model": {
+      "v0.19|claude-fable-5-2": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 237.51111111111112,
+        "registry_brands_named_per_cep_answer_mean": 6.880952380952381,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.6443482443482443,
+        "beta_distribution": {
+          "n": 12,
+          "median": -0.479107942661397,
+          "q1": -0.693337407167227,
+          "q3": -0.28255987596796794,
+          "min": -0.9006150928874948,
+          "max": 0.10440402011733241
+        }
+      },
+      "v0.19|claude-opus-5-5": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 325.75555555555553,
+        "registry_brands_named_per_cep_answer_mean": 8.142857142857142,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.7243145743145744,
+        "beta_distribution": {
+          "n": 14,
+          "median": -0.3250796698597025,
+          "q1": -0.5132144280956907,
+          "q3": 0.0,
+          "min": -0.966739345411229,
+          "max": 0.07265172288271637
+        }
+      },
+      "v0.19|gpt-6-astra": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 211.6,
+        "registry_brands_named_per_cep_answer_mean": 6.357142857142857,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.5955988455988456,
+        "beta_distribution": {
+          "n": 13,
+          "median": -0.748286174901709,
+          "q1": -0.7717051320229537,
+          "q3": -0.46666831487974747,
+          "min": -0.996616290075071,
+          "max": 0.0
+        }
+      },
+      "v0.19|gemini-4-argon": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 677.2666666666667,
+        "registry_brands_named_per_cep_answer_mean": 7.0,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.5775335775335776,
+        "beta_distribution": {
+          "n": 13,
+          "median": -0.6056557378443834,
+          "q1": -0.7173526972149326,
+          "q3": -0.37820003270273744,
+          "min": -0.9137314078113099,
+          "max": 0.0
+        }
+      },
+      "v0.20|claude-fable-5-2": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 215.15555555555557,
+        "registry_brands_named_per_cep_answer_mean": 3.738095238095238,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.44302721088435376,
+        "beta_distribution": {
+          "n": 13,
+          "median": -0.7784705400589278,
+          "q1": -0.8966234906017845,
+          "q3": -0.7515905784583727,
+          "min": -0.9658536585365853,
+          "max": -0.4839996923563406
+        }
+      },
+      "v0.20|claude-opus-5-5": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 294.6666666666667,
+        "registry_brands_named_per_cep_answer_mean": 4.666666666666667,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.5033541194255479,
+        "beta_distribution": {
+          "n": 16,
+          "median": -0.7209658073045571,
+          "q1": -0.8110627003995696,
+          "q3": -0.6181561430133948,
+          "min": -0.9251945713313114,
+          "max": 0.0
+        }
+      },
+      "v0.20|gpt-6-astra": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 195.82222222222222,
+        "registry_brands_named_per_cep_answer_mean": 3.2857142857142856,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.4883219954648526,
+        "beta_distribution": {
+          "n": 9,
+          "median": -0.5738233841739843,
+          "q1": -0.7621858554974863,
+          "q3": -0.33803427955985266,
+          "min": -0.927439024390244,
+          "max": 0.0
+        }
+      },
+      "v0.20|gemini-4-argon": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 638.8,
+        "registry_brands_named_per_cep_answer_mean": 3.3333333333333335,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.3930933484504913,
+        "beta_distribution": {
+          "n": 15,
+          "median": -0.5760556741244199,
+          "q1": -0.7884083133105272,
+          "q3": -0.42706953717988017,
+          "min": -0.9278523987802525,
+          "max": 0.0721229871562763
+        }
+      },
+      "v0.21|claude-fable-5-2": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 215.53333333333333,
+        "registry_brands_named_per_cep_answer_mean": 4.142857142857143,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.4299036281179138,
+        "beta_distribution": {
+          "n": 15,
+          "median": -0.3972052451373358,
+          "q1": -0.6924430565904446,
+          "q3": -0.2626786868106835,
+          "min": -0.9209452638676758,
+          "max": 0.0
+        }
+      },
+      "v0.21|claude-opus-5-5": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 295.6222222222222,
+        "registry_brands_named_per_cep_answer_mean": 6.833333333333333,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.4990603312031884,
+        "beta_distribution": {
+          "n": 20,
+          "median": -0.4686771105692354,
+          "q1": -0.7405553655579815,
+          "q3": -0.31027062619838053,
+          "min": -0.9250804405385302,
+          "max": 0.07573894156916072
+        }
+      },
+      "v0.21|gpt-6-astra": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 183.77777777777777,
+        "registry_brands_named_per_cep_answer_mean": 4.333333333333333,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.4279495636638493,
+        "beta_distribution": {
+          "n": 15,
+          "median": -0.5067108278812169,
+          "q1": -0.7104277103047338,
+          "q3": -0.4028890523824533,
+          "min": -0.9332231852064587,
+          "max": 0.0
+        }
+      },
+      "v0.21|gemini-4-argon": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 640.7555555555556,
+        "registry_brands_named_per_cep_answer_mean": 4.619047619047619,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.2963132105989249,
+        "beta_distribution": {
+          "n": 19,
+          "median": -0.541080375167035,
+          "q1": -0.6746408029428267,
+          "q3": -0.3019177214561525,
+          "min": -0.8951096815475512,
+          "max": 0.0
+        }
+      },
+      "v0.22|claude-fable-5-2": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 245.6888888888889,
+        "registry_brands_named_per_cep_answer_mean": 3.5238095238095237,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.7136904761904762,
+        "beta_distribution": {
+          "n": 10,
+          "median": -0.7310082582187296,
+          "q1": -0.8888473149141276,
+          "q3": -0.6381242815639123,
+          "min": -0.9229981359817518,
+          "max": -0.5996202039978867
+        }
+      },
+      "v0.22|claude-opus-5-5": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 315.5111111111111,
+        "registry_brands_named_per_cep_answer_mean": 4.738095238095238,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.5223356009070295,
+        "beta_distribution": {
+          "n": 17,
+          "median": -0.5070101107777467,
+          "q1": -0.8651732951831363,
+          "q3": -0.3860650324171772,
+          "min": -0.9942187726365166,
+          "max": 0.006125049425271811
+        }
+      },
+      "v0.22|gpt-6-astra": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 245.8,
+        "registry_brands_named_per_cep_answer_mean": 3.3333333333333335,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.6390873015873016,
+        "beta_distribution": {
+          "n": 10,
+          "median": -0.6408046373900756,
+          "q1": -0.8176362840291698,
+          "q3": -0.5287193453239243,
+          "min": -0.9495448062497713,
+          "max": -0.4196613962229604
+        }
+      },
+      "v0.22|gemini-4-argon": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 732.5777777777778,
+        "registry_brands_named_per_cep_answer_mean": 3.857142857142857,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.4520219198790627,
+        "beta_distribution": {
+          "n": 14,
+          "median": -0.6897826970469951,
+          "q1": -0.8730866687209904,
+          "q3": -0.42650423365261453,
+          "min": -0.9312762104547243,
+          "max": -0.17336915426917043
+        }
+      },
+      "v0.23|claude-fable-5-2": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 208.44444444444446,
+        "registry_brands_named_per_cep_answer_mean": 6.023809523809524,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.46804353054353054,
+        "beta_distribution": {
+          "n": 16,
+          "median": -0.4940023716625105,
+          "q1": -0.7391877615461051,
+          "q3": -0.4008545288084945,
+          "min": -0.8890243902439026,
+          "max": 0.023198064748302105
+        }
+      },
+      "v0.23|claude-opus-5-5": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 269.31111111111113,
+        "registry_brands_named_per_cep_answer_mean": 7.428571428571429,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.4822345313416742,
+        "beta_distribution": {
+          "n": 16,
+          "median": -0.3572192186272768,
+          "q1": -0.5286858210816674,
+          "q3": -0.15623320856103395,
+          "min": -0.7679923476456096,
+          "max": -0.03930945549776177
+        }
+      },
+      "v0.23|gpt-6-astra": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 182.11111111111111,
+        "registry_brands_named_per_cep_answer_mean": 3.3095238095238093,
+        "share_of_ceps_with_no_registry_brand": 0.07142857142857142,
+        "mean_jaccard_cep_answer_vs_C0": 0.2637531780388923,
+        "beta_distribution": {
+          "n": 13,
+          "median": -0.6674796747967479,
+          "q1": -0.8560975609756096,
+          "q3": -0.5045731707317074,
+          "min": -0.9512195121951219,
+          "max": -0.32317073170731714
+        }
+      },
+      "v0.23|gemini-4-argon": {
+        "cep_answers": 42,
+        "control_answers": 3,
+        "missing_cells": 0,
+        "words_per_answer_mean": 727.0444444444445,
+        "registry_brands_named_per_cep_answer_mean": 6.285714285714286,
+        "share_of_ceps_with_no_registry_brand": 0.0,
+        "mean_jaccard_cep_answer_vs_C0": 0.4171672243100816,
+        "beta_distribution": {
+          "n": 19,
+          "median": -0.4519485020083005,
+          "q1": -0.6720396721045137,
+          "q3": -0.29224233891984736,
+          "min": -0.8560434842376616,
+          "max": 0.0
+        }
+      }
+    },
+    "per_category_panel": {
+      "v0.19|N3": {
+        "models": [
+          "claude-fable-5-2",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 16,
+        "rated": 11,
+        "cov_star": {
+          "n": 11,
+          "median": 22.656506323429486,
+          "q1": 17.314545412692176,
+          "q3": 32.34123335516385,
+          "min": 11.849509066872077,
+          "max": 50.0
+        },
+        "raw_cov_k1": {
+          "n": 16,
+          "median": 53.57142857142857,
+          "q1": 19.642857142857142,
+          "q3": 87.5,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "raw_cov_k2": {
+          "n": 16,
+          "median": 28.571428571428573,
+          "q1": 5.357142857142858,
+          "q3": 78.57142857142857,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "raw_cov_k3": {
+          "n": 16,
+          "median": 14.285714285714286,
+          "q1": 0.0,
+          "q3": 64.28571428571429,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.20|N3": {
+        "models": [
+          "claude-fable-5-2",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 7,
+        "cov_star": {
+          "n": 7,
+          "median": 15.598094101186167,
+          "q1": 13.913489752284942,
+          "q3": 22.06804019594008,
+          "min": 11.824837250578918,
+          "max": 30.018076114615234
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 14.285714285714286,
+          "q1": 0.0,
+          "q3": 26.785714285714285,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 78.57142857142857
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 7.142857142857143,
+          "min": 0.0,
+          "max": 71.42857142857143
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.21|N3": {
+        "models": [
+          "claude-fable-5-2",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 12,
+        "cov_star": {
+          "n": 12,
+          "median": 26.429082267831546,
+          "q1": 21.550837240882153,
+          "q3": 29.45274042778891,
+          "min": 14.495652440134482,
+          "max": 36.788293277961294
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 17.857142857142858,
+          "q1": 5.357142857142858,
+          "q3": 51.785714285714285,
+          "min": 0.0,
+          "max": 92.85714285714286
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 10.714285714285715,
+          "q1": 0.0,
+          "q3": 28.571428571428573,
+          "min": 0.0,
+          "max": 64.28571428571429
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 7.142857142857143,
+          "min": 0.0,
+          "max": 57.142857142857146
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.22|N3": {
+        "models": [
+          "claude-fable-5-2",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 8,
+        "cov_star": {
+          "n": 8,
+          "median": 18.95206904004739,
+          "q1": 14.60820056516443,
+          "q3": 23.615822878104186,
+          "min": 3.519035986882918,
+          "max": 27.005114269786468
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 7.142857142857143,
+          "q1": 0.0,
+          "q3": 21.428571428571427,
+          "min": 0.0,
+          "max": 92.85714285714286
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 7.142857142857143,
+          "min": 0.0,
+          "max": 78.57142857142857
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.23|N3": {
+        "models": [
+          "claude-fable-5-2",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 13,
+        "cov_star": {
+          "n": 13,
+          "median": 21.70606833888995,
+          "q1": 18.67440255354304,
+          "q3": 24.672508500533084,
+          "min": 13.858863638624214,
+          "max": 30.021219422837696
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 32.142857142857146,
+          "q1": 0.0,
+          "q3": 64.28571428571429,
+          "min": 0.0,
+          "max": 78.57142857142857
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 14.285714285714286,
+          "q1": 0.0,
+          "q3": 35.714285714285715,
+          "min": 0.0,
+          "max": 71.42857142857143
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 3.5714285714285716,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 57.142857142857146
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.19|C3": {
+        "models": [
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 16,
+        "rated": 12,
+        "cov_star": {
+          "n": 12,
+          "median": 28.026532794378667,
+          "q1": 19.224903486882173,
+          "q3": 31.482812410322968,
+          "min": 8.011810538837105,
+          "max": 50.0
+        },
+        "raw_cov_k1": {
+          "n": 16,
+          "median": 75.0,
+          "q1": 30.357142857142858,
+          "q3": 92.85714285714286,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "raw_cov_k2": {
+          "n": 16,
+          "median": 46.42857142857143,
+          "q1": 5.357142857142858,
+          "q3": 78.57142857142857,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "raw_cov_k3": {
+          "n": 16,
+          "median": 17.857142857142858,
+          "q1": 0.0,
+          "q3": 58.92857142857143,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.20|C3": {
+        "models": [
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 10,
+        "cov_star": {
+          "n": 10,
+          "median": 16.797398794681968,
+          "q1": 12.13208275401578,
+          "q3": 19.659214305862722,
+          "min": 8.667869575306481,
+          "max": 27.269659362484422
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 14.285714285714286,
+          "q1": 0.0,
+          "q3": 37.5,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 7.142857142857143,
+          "min": 0.0,
+          "max": 71.42857142857143
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.21|C3": {
+        "models": [
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 13,
+        "cov_star": {
+          "n": 13,
+          "median": 24.38784147108733,
+          "q1": 20.840146307937385,
+          "q3": 29.093186498315728,
+          "min": 17.172500335239434,
+          "max": 35.97852064432576
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 28.57142857142857,
+          "q1": 7.142857142857143,
+          "q3": 64.28571428571429,
+          "min": 0.0,
+          "max": 92.85714285714286
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 14.285714285714286,
+          "q1": 0.0,
+          "q3": 32.142857142857146,
+          "min": 0.0,
+          "max": 64.28571428571429
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 7.142857142857143,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 57.142857142857146
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.22|C3": {
+        "models": [
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 8,
+        "cov_star": {
+          "n": 8,
+          "median": 22.296148141266404,
+          "q1": 17.03321425179768,
+          "q3": 29.597876384683296,
+          "min": 2.0826701776497982,
+          "max": 32.90117333423835
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 10.714285714285715,
+          "q1": 0.0,
+          "q3": 23.214285714285715,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 16.071428571428573,
+          "min": 0.0,
+          "max": 92.85714285714286
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 8.928571428571429,
+          "min": 0.0,
+          "max": 78.57142857142857
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.23|C3": {
+        "models": [
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 13,
+        "cov_star": {
+          "n": 13,
+          "median": 22.796051740427753,
+          "q1": 18.49524236322052,
+          "q3": 28.909172730355436,
+          "min": 12.95492523733322,
+          "max": 32.87756822519524
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 39.285714285714285,
+          "q1": 5.357142857142858,
+          "q3": 71.42857142857143,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 14.285714285714286,
+          "q1": 0.0,
+          "q3": 39.285714285714285,
+          "min": 0.0,
+          "max": 71.42857142857143
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 3.5714285714285716,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 57.142857142857146
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.19|A4": {
+        "models": [
+          "claude-fable-5-2",
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 16,
+        "rated": 12,
+        "cov_star": {
+          "n": 12,
+          "median": 27.328074704105525,
+          "q1": 18.418299130307474,
+          "q3": 35.66738057772693,
+          "min": 12.775831549069029,
+          "max": 50.0
+        },
+        "raw_cov_k1": {
+          "n": 16,
+          "median": 75.0,
+          "q1": 30.357142857142858,
+          "q3": 92.85714285714286,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "raw_cov_k2": {
+          "n": 16,
+          "median": 50.0,
+          "q1": 5.357142857142858,
+          "q3": 85.71428571428571,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "raw_cov_k3": {
+          "n": 16,
+          "median": 28.571428571428573,
+          "q1": 0.0,
+          "q3": 73.21428571428572,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.20|A4": {
+        "models": [
+          "claude-fable-5-2",
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 12,
+        "cov_star": {
+          "n": 12,
+          "median": 14.242880062231844,
+          "q1": 10.678658384068298,
+          "q3": 21.202540963376777,
+          "min": 7.79310854895755,
+          "max": 31.593200812942683
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 14.285714285714286,
+          "q1": 0.0,
+          "q3": 37.5,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 3.5714285714285716,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 78.57142857142857
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.21|A4": {
+        "models": [
+          "claude-fable-5-2",
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 14,
+        "cov_star": {
+          "n": 14,
+          "median": 25.745142839832102,
+          "q1": 20.387425549816005,
+          "q3": 29.15441941469345,
+          "min": 8.518270118347898,
+          "max": 36.10841054247663
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 28.57142857142857,
+          "q1": 7.142857142857143,
+          "q3": 66.07142857142858,
+          "min": 0.0,
+          "max": 92.85714285714286
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 14.285714285714286,
+          "q1": 5.357142857142858,
+          "q3": 37.5,
+          "min": 0.0,
+          "max": 92.85714285714286
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 7.142857142857143,
+          "q1": 0.0,
+          "q3": 21.428571428571427,
+          "min": 0.0,
+          "max": 57.142857142857146
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.22|A4": {
+        "models": [
+          "claude-fable-5-2",
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 9,
+        "cov_star": {
+          "n": 9,
+          "median": 20.234430686203993,
+          "q1": 14.362738779892442,
+          "q3": 24.163507205567008,
+          "min": 2.7115423322057297,
+          "max": 27.928022797125134
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 10.714285714285715,
+          "q1": 0.0,
+          "q3": 23.214285714285715,
+          "min": 0.0,
+          "max": 100.0
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 21.428571428571427,
+          "min": 0.0,
+          "max": 92.85714285714286
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 14.285714285714286,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      },
+      "v0.23|A4": {
+        "models": [
+          "claude-fable-5-2",
+          "claude-opus-5-5",
+          "gpt-6-astra",
+          "gemini-4-argon"
+        ],
+        "units": 24,
+        "rated": 14,
+        "cov_star": {
+          "n": 14,
+          "median": 23.426283774974447,
+          "q1": 18.652819766486363,
+          "q3": 28.260300920610852,
+          "min": 16.113431820975023,
+          "max": 33.06157709961111
+        },
+        "raw_cov_k1": {
+          "n": 24,
+          "median": 42.857142857142854,
+          "q1": 5.357142857142858,
+          "q3": 71.42857142857143,
+          "min": 0.0,
+          "max": 85.71428571428571
+        },
+        "raw_cov_k2": {
+          "n": 24,
+          "median": 28.571428571428573,
+          "q1": 0.0,
+          "q3": 51.785714285714285,
+          "min": 0.0,
+          "max": 71.42857142857143
+        },
+        "raw_cov_k3": {
+          "n": 24,
+          "median": 10.714285714285715,
+          "q1": 0.0,
+          "q3": 30.357142857142858,
+          "min": 0.0,
+          "max": 71.42857142857143
+        },
+        "share_of_ceps_no_registry_brand_in_any_panel_answer": 0.0
+      }
+    },
+    "per_W_coverage_primary_panel": {
+      "v0.19|Audeze": {
+        "why": 1,
+        "when": 2,
+        "where": 1,
+        "while": 1,
+        "with whom": 1,
+        "with what": 2,
+        "how feeling": 2
+      },
+      "v0.19|Audio-Technica": {
+        "why": 2,
+        "when": 2,
+        "where": 2,
+        "while": 2,
+        "with whom": 2,
+        "with what": 2,
+        "how feeling": 0
+      },
+      "v0.19|Beyerdynamic": {
+        "why": 2,
+        "when": 2,
+        "where": 2,
+        "while": 2,
+        "with whom": 2,
+        "with what": 2,
+        "how feeling": 2
+      },
+      "v0.19|Dan Clark Audio": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 1,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.19|Denon": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 1,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.19|Final Audio": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.19|Focal": {
+        "why": 1,
+        "when": 2,
+        "where": 2,
+        "while": 2,
+        "with whom": 1,
+        "with what": 2,
+        "how feeling": 1
+      },
+      "v0.19|Grado": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 2
+      },
+      "v0.19|HiFiMan": {
+        "why": 2,
+        "when": 2,
+        "where": 1,
+        "while": 1,
+        "with whom": 2,
+        "with what": 1,
+        "how feeling": 2
+      },
+      "v0.19|Koss": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.19|Meze": {
+        "why": 0,
+        "when": 2,
+        "where": 1,
+        "while": 2,
+        "with whom": 1,
+        "with what": 1,
+        "how feeling": 2
+      },
+      "v0.19|Sennheiser": {
+        "why": 2,
+        "when": 2,
+        "where": 2,
+        "while": 2,
+        "with whom": 2,
+        "with what": 2,
+        "how feeling": 2
+      },
+      "v0.19|Sony": {
+        "why": 0,
+        "when": 0,
+        "where": 1,
+        "while": 1,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.19|Spirit Torino": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.19|Stax": {
+        "why": 1,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.19|ZMF Headphones": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Augustinus Bader": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.20|Bioderma": {
+        "why": 1,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|CeraVe": {
+        "why": 2,
+        "when": 2,
+        "where": 1,
+        "while": 2,
+        "with whom": 1,
+        "with what": 2,
+        "how feeling": 1
+      },
+      "v0.20|Cetaphil": {
+        "why": 2,
+        "when": 1,
+        "where": 0,
+        "while": 1,
+        "with whom": 1,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.20|Chanel Beauty": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Clé de Peau Beauté": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Dior Beauty": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Drunk Elephant": {
+        "why": 0,
+        "when": 0,
+        "where": 1,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Estée Lauder": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Eucerin": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Fenty Skin": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Glossier": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Goop": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|La Mer": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.20|La Prairie": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|La Roche-Posay": {
+        "why": 1,
+        "when": 2,
+        "where": 2,
+        "while": 2,
+        "with whom": 1,
+        "with what": 2,
+        "how feeling": 1
+      },
+      "v0.20|Lancôme": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Paula's Choice": {
+        "why": 0,
+        "when": 1,
+        "where": 1,
+        "while": 2,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.20|Rare Beauty": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Rhode": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|Sisley": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.20|SkinCeuticals": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.20|The Ordinary": {
+        "why": 1,
+        "when": 1,
+        "where": 1,
+        "while": 0,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.20|Tower 28": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Anastasia Beverly Hills": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 0,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Bobbi Brown": {
+        "why": 0,
+        "when": 0,
+        "where": 1,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.21|Chantecaille": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Charlotte Tilbury": {
+        "why": 0,
+        "when": 2,
+        "where": 0,
+        "while": 2,
+        "with whom": 1,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.21|CoverGirl": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Fenty Beauty": {
+        "why": 1,
+        "when": 1,
+        "where": 1,
+        "while": 1,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Giorgio Armani Beauty": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Haus Labs": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Hourglass": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Huda Beauty": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Kylie Cosmetics": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|L'Oréal Paris": {
+        "why": 1,
+        "when": 0,
+        "where": 1,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.21|Laura Mercier": {
+        "why": 0,
+        "when": 1,
+        "where": 1,
+        "while": 0,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.21|MAC Cosmetics": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 1,
+        "with whom": 1,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.21|Maybelline": {
+        "why": 2,
+        "when": 2,
+        "where": 1,
+        "while": 1,
+        "with whom": 2,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.21|Milani Cosmetics": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|NARS": {
+        "why": 1,
+        "when": 2,
+        "where": 1,
+        "while": 1,
+        "with whom": 1,
+        "with what": 2,
+        "how feeling": 1
+      },
+      "v0.21|NYX Professional Makeup": {
+        "why": 1,
+        "when": 1,
+        "where": 0,
+        "while": 0,
+        "with whom": 2,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Pat McGrath Labs": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.21|Rare Beauty": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Revlon": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Tom Ford Beauty": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|Wet n Wild": {
+        "why": 1,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.21|e.l.f. Cosmetics": {
+        "why": 1,
+        "when": 0,
+        "where": 0,
+        "while": 1,
+        "with whom": 2,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|BMW": {
+        "why": 1,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.22|Bentley": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Cadillac": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Chevrolet": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 1,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.22|Fisker": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Ford": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 1,
+        "with whom": 0,
+        "with what": 2,
+        "how feeling": 0
+      },
+      "v0.22|Honda": {
+        "why": 2,
+        "when": 2,
+        "where": 1,
+        "while": 2,
+        "with whom": 2,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.22|Hyundai": {
+        "why": 2,
+        "when": 1,
+        "where": 1,
+        "while": 2,
+        "with whom": 2,
+        "with what": 2,
+        "how feeling": 1
+      },
+      "v0.22|Jaguar": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Lucid": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Mercedes-Benz": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 2
+      },
+      "v0.22|Mercury": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Nissan": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Oldsmobile": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Plymouth": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Polestar": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Pontiac": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Porsche": {
+        "why": 1,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Rivian": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Rolls-Royce": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Saturn": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.22|Tesla": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.22|Toyota": {
+        "why": 2,
+        "when": 2,
+        "where": 2,
+        "while": 2,
+        "with whom": 2,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.22|Volkswagen": {
+        "why": 1,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.23|S01": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S02": {
+        "why": 0,
+        "when": 2,
+        "where": 0,
+        "while": 0,
+        "with whom": 1,
+        "with what": 2,
+        "how feeling": 1
+      },
+      "v0.23|S03": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S04": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S05": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 1,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S06": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S07": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S08": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S09": {
+        "why": 1,
+        "when": 0,
+        "where": 1,
+        "while": 2,
+        "with whom": 1,
+        "with what": 1,
+        "how feeling": 2
+      },
+      "v0.23|S10": {
+        "why": 0,
+        "when": 1,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.23|S11": {
+        "why": 0,
+        "when": 1,
+        "where": 2,
+        "while": 1,
+        "with whom": 0,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.23|S12": {
+        "why": 1,
+        "when": 1,
+        "where": 2,
+        "while": 2,
+        "with whom": 1,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.23|S13": {
+        "why": 0,
+        "when": 2,
+        "where": 0,
+        "while": 0,
+        "with whom": 1,
+        "with what": 1,
+        "how feeling": 1
+      },
+      "v0.23|S14": {
+        "why": 1,
+        "when": 0,
+        "where": 1,
+        "while": 1,
+        "with whom": 1,
+        "with what": 1,
+        "how feeling": 0
+      },
+      "v0.23|S15": {
+        "why": 1,
+        "when": 2,
+        "where": 1,
+        "while": 1,
+        "with whom": 1,
+        "with what": 2,
+        "how feeling": 2
+      },
+      "v0.23|S16": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 1,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S17": {
+        "why": 1,
+        "when": 2,
+        "where": 2,
+        "while": 2,
+        "with whom": 2,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.23|S18": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S19": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 1,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S20": {
+        "why": 0,
+        "when": 0,
+        "where": 1,
+        "while": 0,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S21": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S22": {
+        "why": 1,
+        "when": 2,
+        "where": 0,
+        "while": 0,
+        "with whom": 1,
+        "with what": 0,
+        "how feeling": 1
+      },
+      "v0.23|S23": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      },
+      "v0.23|S24": {
+        "why": 0,
+        "when": 0,
+        "where": 0,
+        "while": 0,
+        "with whom": 0,
+        "with what": 0,
+        "how feeling": 0
+      }
+    },
+    "run_to_run_reliability": {
+      "claude-fable-5-2": {
+        "rel1": 0.9670390945923919,
+        "rel3": 0.988766180284798,
+        "run_pairs": {
+          "1-2": 0.9579121671400983,
+          "1-3": 0.9661071550246251,
+          "2-3": 0.9770979616124523
+        }
+      },
+      "claude-opus-5-5": {
+        "rel1": 0.9530302669761636,
+        "rel3": 0.9838373177450794,
+        "run_pairs": {
+          "1-2": 0.9474399673207626,
+          "1-3": 0.9576988837557756,
+          "2-3": 0.9539519498519525
+        }
+      },
+      "gpt-6-astra": {
+        "rel1": 0.9650884155150156,
+        "rel3": 0.9880855025146343,
+        "run_pairs": {
+          "1-2": 0.9635471385261793,
+          "1-3": 0.9483511506374848,
+          "2-3": 0.9833669573813829
+        }
+      },
+      "gemini-4-argon": {
+        "rel1": 0.9349285908424614,
+        "rel3": 0.9773259068176575,
+        "run_pairs": {
+          "1-2": 0.9477392446311166,
+          "1-3": 0.9322228418213488,
+          "2-3": 0.9248236860749187
+        }
+      }
+    },
+    "tokens_and_spend": {
+      "per_model": {
+        "claude-fable-5-2": {
+          "records": 225,
+          "input_tokens": 10362,
+          "output_tokens": 143562,
+          "thinking_tokens": 0,
+          "usd_billed": 5.825376
+        },
+        "claude-opus-5-5": {
+          "records": 225,
+          "input_tokens": 10362,
+          "output_tokens": 214493,
+          "thinking_tokens": 0,
+          "usd_billed": 4.331308
+        },
+        "gpt-6-astra": {
+          "records": 225,
+          "input_tokens": 6663,
+          "output_tokens": 88453,
+          "thinking_tokens": 19467,
+          "usd_billed": 4.48928
+        },
+        "gemini-4-argon": {
+          "records": 225,
+          "input_tokens": 12429,
+          "output_tokens": 240465,
+          "thinking_tokens": 0,
+          "usd_billed": 2.4295080000000002
+        }
+      },
+      "total_usd": 17.075472,
+      "basis": "usd_billed of every raw line (every attempt), list prices (section 6.6)"
+    }
+  },
+  "H5_ranking_source": {
+    "file": "/tmp/aias30_inputs_lng6gb70/v114/stage1_v1_14.json",
+    "sha256": "4de97fea86fd7c74f990ba4bdecd43c19aa52afc60278676624374a164f68e2f",
+    "condition": "S0",
+    "prereg_tag": "v1.14-prereg-r2",
+    "created_utc": "2026-11-12T01:43:29+00:00",
+    "dry_run": false,
+    "stage1_verdict": "MARGINAL",
+    "v1_14_verdicts": {
+      "H1_Sep_Presence": "MARGINAL",
+      "H2_Sep_Consistency": "CONFIRMED",
+      "H4_Sep_Presence_S1": "MARGINAL",
+      "components": {
+        "Coverage": "INACTIVE",
+        "Grounding": "INACTIVE",
+        "Sentiment": "INACTIVE"
+      }
+    },
+    "gate_excluded_substrates": [],
+    "rated_units": 71,
+    "rank_table_t4_sha256": "5e6286589f26c802da17b87db47b002707225dbea3950a093d1b63a6f1a0a23d",
+    "measure": "R*_S0 of v1.14-prereg-r2 (modal position, lead-item rule, floor 6)",
+    "h5_gates": false,
+    "reading": "H5 gates only when v1.14's Stage 1 interim verdict is SEPARABLE; otherwise (MARGINAL, FAIL, UNDETERMINED, or Stage 1 halted) H5 is computed where possible and reported, and neither gates nor downgrades (N35). v1.14's final PASS/FAIL comes at its Stage 2 (t5)",
+    "MNP_comparability_non_gating": {
+      "rho_w": 0.0013422818791946308,
+      "n": 47,
+      "p_perm": 1.0,
+      "band_reading": "CONFIRMED",
+      "rank_table_sha256": "5e6286589f26c802da17b87db47b002707225dbea3950a093d1b63a6f1a0a23d",
+      "rated_units": 71,
+      "gating": false
+    }
+  },
+  "inputs": {
+    "raw": "/tmp/v112_sq_wxxwkxcg/sq/v112_raw_SQ.jsonl",
+    "raw_sha256": "d63598f861843eef9638abb59656bcc9eb3196dc5d10e7e4f2d93d7fa1fb38e6",
+    "coded": "/Users/pablou/aias/_worktrees/aias-3.0-scorer/osf/methodology/v1_12/sensitivity/coded_SQ",
+    "t4": {
+      "raw": "/tmp/aias30_inputs_lng6gb70/v042/t4_raw.jsonl",
+      "coded": "/tmp/aias30_inputs_lng6gb70/v045_coded",
+      "brand_table": "/tmp/aias30_inputs_lng6gb70/v045/v42_brand_table_SQ.csv",
+      "verdicts": "/tmp/aias30_inputs_lng6gb70/v045/v42_verdicts_SQ.json"
+    },
+    "t4_missing": [],
+    "scorer_sha256": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+    "coder": {
+      "file": "code_t4_v0_42.py",
+      "git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+      "sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+      "pinned_git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+      "pinned_sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+      "match": true
+    }
+  }
+}
