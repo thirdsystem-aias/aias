@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""fill_stage2_v0_46.py -- AIAS(TM) v0.46 (#76) Stage 2 report filler (r0, r1 review versions; r1 final).
+"""fill_stage2_v0_46.py -- AIAS(TM) v0.46 (#76) Stage 2 report filler (r0, r1 review versions; r1 final; r2).
 
 Every number in the Stage 2 draft's Sections 10-13 comes from this script, read from the deposited
 files of the single scoring run (commit 33e3fbb); none is typed by hand. The scorer is NOT run here.
@@ -41,7 +41,8 @@ D = ROOT / "osf/v46/data"
 R10 = ROOT / "osf/v46/stage1/stage1_manuscript_r10.md"
 R10_SHA = "7e57cf902f830a624e3947b99dcbc78dc960d3c733e7e2de8e0a8d5f398204ce"
 RES_SHA = "2ca4d9af5920046f5061bfb1dcc52b8b9f2340cc90bcbd9ac383e2508f3cb9e9"
-REV = "r1_final"   # r1 final (2026-11-28): Pablo approved r1 at 9:59 pm; r0's and r1's templates and outputs are kept
+REV = "r2"   # r2 (2026-11-29): voice-rule rewording of Sections 10-14 and the Declarations on Pablo's 9:00 am go;
+            # r1 final (2026-11-28, approved 9:59 pm) and the r0/r1 templates and outputs are kept (--rev=r1_final)
 for _a in sys.argv[1:]:
     if _a.startswith("--rev="):
         REV = _a.split("=", 1)[1]
