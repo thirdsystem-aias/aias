@@ -126,7 +126,10 @@ class TestRegister(unittest.TestCase):
         self.assertEqual(e["git_tag"], "aias-2-0-report-locked-r3")
         self.assertEqual(e["osf_path"], "aias_2_0/report_r3/aias_2_0_synthesis_report_r3.pdf")
         self.assertEqual(e["tier"], 1)
-        self.assertEqual(RC.next_revision("AIAS2.0", ENTRIES), 4)
+        # r4 (cover swap, Nov 29, 2026) is registered, so the next render takes r5
+        self.assertEqual(RC.next_revision("AIAS2.0", ENTRIES), 5)
+        self.assertEqual(_entry("TS-SY-AIAS2.0-r4")["status"], "current")
+        self.assertEqual(e["status"], "superseded")
 
 
 class TestUniqueness(unittest.TestCase):
@@ -143,15 +146,15 @@ class TestUniqueness(unittest.TestCase):
         RC.check_code("TS-CS-v0.27-r1", ENTRIES, sha256=e["website"]["sha256"])
 
     def test_new_code_is_the_next_revision(self):
-        RC.check_code("TS-SY-AIAS2.0-r4", ENTRIES)
+        RC.check_code("TS-SY-AIAS2.0-r5", ENTRIES)
         RC.check_code("TS-FL-v0.40-r1", ENTRIES)
-        for bad in ("TS-SY-AIAS2.0-r5", "TS-FL-v0.40-r2", "TS-CS-v0.22-r1"):
+        for bad in ("TS-SY-AIAS2.0-r4", "TS-SY-AIAS2.0-r6", "TS-FL-v0.40-r2", "TS-CS-v0.22-r1"):
             with self.assertRaises(RC.ReportCodeError, msg=bad):
                 RC.check_code(bad, ENTRIES)
 
     def test_a_registered_pdf_takes_no_second_code(self):
         with self.assertRaises(RC.ReportCodeError):
-            RC.check_code("TS-SY-AIAS2.0-r4", ENTRIES, sha256=R3_SHA)
+            RC.check_code("TS-SY-AIAS2.0-r5", ENTRIES, sha256=R3_SHA)
 
     def test_validator_catches_duplicates(self):
         e = dict(_entry("TS-CS-v0.22-r1"))

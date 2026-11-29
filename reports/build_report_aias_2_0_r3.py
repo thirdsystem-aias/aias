@@ -38,6 +38,13 @@ path that holds a registered (published) PDF. --test marks a check render with a
 registered (it must be written outside osf/ and reports/output/). The pre-flight addition runs on
 the written PDF.
 
+Revision r4 (Pablo, Sun Nov 29, 2026, 1:14 pm), TS-SY-AIAS2.0-r4: one change, the cover. A18 (licensed
+Getty pool) is replaced by the AI image "white stair" (photo library v2, AIAS-2.0-white-stair; same C2
+treatment through pool_photo() and cover_c2()), and the colophon carries the credit "Cover image
+generated with AI; art direction by Third System". Every word, number, figure and chart is r3's; the
+other differences are the ones the Nov 13 code rule brings (code in the band, citation, metadata, file
+name; website in lower case). Written to osf/aias_2_0/report_r4/.
+
 Run:
     AIAS_ROOT=<worktree> python3 reports/build_report_aias_2_0_r3.py --code TS-SY-AIAS2.0-r4 --out-dir <dir> [--test]
 """
@@ -70,10 +77,14 @@ R3_CHARTS = {"report_fig_01_link_between_scores.pdf",   # source line (v1.9)
              "report_fig_02_brand_order_kept.pdf",      # colour roles; source line (v0.41), r3b
              "report_fig_03_agreement_vs_naming.pdf",   # current measure in Rust (Nov 12)
              "report_fig_05_combined_scores.pdf"}       # wave tints, r3b
-REPORT_ID = "AIAS 2.0 synthesis report, revision r3 (Tier 1 restyle)"
-# Proposed, pending Pablo's choice: A02 (first draft) is v0.17's photo on the website, so the
-# Tier 1 rule rules it out; A17 and A18 are the only free print photos allowed on a C2 cover.
-COVER_PHOTO = "A18"
+# r3 (Nov 12, 2026) used the licensed pool photo A18 (REPORT_ID "AIAS 2.0 synthesis report, revision r3
+# (Tier 1 restyle)" in photography.usage_record). r4 (Pablo, Sun Nov 29, 2026, 1:14 pm): the only change is
+# the cover, A18 replaced by the AI image "white stair" (photo library v2 id AIAS-2.0-white-stair, manifest
+# G-AIAS-2.0-white-stair), with the AI credit in the colophon (photography.credit_rule); recorded in
+# photography.library_usage_record, as the t4 report's AI cover is.
+REPORT_ID = "AIAS 2.0 synthesis report, revision r4 (cover image swap), TS-SY-AIAS2.0-r4"
+COVER_PHOTO = "AIAS-2.0-white-stair"
+AI_CREDIT = "Cover image generated with AI; art direction by Third System"
 
 # ---------------------------------------------------------------------------
 # New presentational strings (everything else on the page is r2 text)
@@ -172,8 +183,13 @@ def build(output: Path, code: str, chart_dir: Path = CHART_DIR, photo_id: str = 
     used = L.photo_in_use(t, photo_id, exclude_report=REPORT_ID)
     if used:
         raise SystemExit(f"cover photo {photo_id} already used by {used}")
-    if not any(u["report"] == REPORT_ID and u["photo"] == photo_id for u in t.photography["usage_record"]):
-        raise SystemExit(f"record {photo_id} for this report in photography.usage_record first")
+    from_library = any(p["id"] == photo_id for p in t.photography.get("library_v2", []))
+    record = "library_usage_record" if from_library else "usage_record"
+    if from_library and any(u["photo"] == photo_id and u["report"] != REPORT_ID
+                            for u in t.photography.get(record, [])):
+        raise SystemExit(f"cover photo {photo_id} already used by another report ({record})")
+    if not any(u["report"] == REPORT_ID and u["photo"] == photo_id for u in t.photography.get(record, [])):
+        raise SystemExit(f"record {photo_id} for this report in photography.{record} first")
 
     brand = t.brand
     findings = content.PATTERNS
@@ -300,11 +316,14 @@ def build(output: Path, code: str, chart_dir: Path = CHART_DIR, photo_id: str = 
     about = PRESENTATIONAL["about_heading"]
     cpara = L.colophon_paragraphs(t)
     gap = CLOSING_PAGE["colophon_block_gap_pt"]
+    # r4: the AI cover's credit closes the left column (photography.credit_rule; as in the t4 report)
+    credit = ([cpara(AI_CREDIT, before=gap - CLOSING_PAGE["colophon_space_after_pt"], after=0)]
+              if from_library else [])
     left = lambda: ([cpara(about, "head"), cpara(overview, after=gap), cpara("Authored by", "head")] +
                     [cpara(ln) for ln in clo["byline_long"]] +
                     [cpara("Citation", "head", before=gap - CLOSING_PAGE["colophon_space_after_pt"]),
                      cpara(cite),
-                     cpara("Declarations, including conflicts of interest, are in the paper.", after=0)])
+                     cpara("Declarations, including conflicts of interest, are in the paper.", after=0)] + credit)
     right = lambda: ([cpara("Methodology", "head"), cpara(methodology_text, after=gap), cpara("Underlying datasets", "head")] +
                      [cpara(ds) for ds in clo["datasets"]] +
                      [cpara(f"<b>Methodology log:</b> {clo['methodology_log']}.", before=gap - CLOSING_PAGE["colophon_space_after_pt"]),
@@ -312,6 +331,7 @@ def build(output: Path, code: str, chart_dir: Path = CHART_DIR, photo_id: str = 
     cw = (L.count_words(clo["closing_text"]) + L.count_words(about) + L.count_words(overview) +
           2 + sum(L.count_words(x) for x in clo["byline_long"]) + 1 + L.count_words(cite) +
           L.count_words("Declarations, including conflicts of interest, are in the paper.") + 1 +
+          (L.count_words(AI_CREDIT) if from_library else 0) +
           L.count_words(methodology_text) + 2 + sum(L.count_words(x) for x in clo["datasets"]) +
           L.count_words(f"Methodology log: {clo['methodology_log']}.") + 2 +
           L.count_words(f"Third System {t.website} {code}"))

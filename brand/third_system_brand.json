@@ -2974,6 +2974,23 @@
         "tool": "ChatGPT (OpenAI)",
         "generated_on": "2026-11-13",
         "tool_date_source": "tool and date per Pablo, Sat Nov 14, 2026, 8:54 am (via the control chat)"
+      },
+      {
+        "report": "AIAS 2.0 synthesis report, revision r4 (cover image swap), TS-SY-AIAS2.0-r4",
+        "tier": 1,
+        "cover": "C2",
+        "photo": "AIAS-2.0-white-stair",
+        "manifest_id": "G-AIAS-2.0-white-stair",
+        "photo_source": "AI-generated library image (photo_library_ai/selected/print/AIAS-2.0-white-stair.png, 3072x2048, 2x Lanczos of selected/web/AIAS-2.0-white-stair.png); not an A-pool photo",
+        "replaces": "A18",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "generated": "AI",
+        "status": "approved by Pablo, Sun Nov 29, 2026, 1:14 pm: the AIAS 2.0 report's cover A18 (licensed Getty pool) is replaced by the AI image \"white stair\"; used from the TS-SY-AIAS2.0-r4 PDF on; AI credit in the colophon; never presented as a photograph of a real place",
+        "chosen": "2026-11-29",
+        "recorded": "2026-11-29",
+        "source": "photo library manifest entry G-AIAS-2.0-white-stair (synthesis cover series, concrete and light)",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
       }
     ],
     "library_v2_dir": "Try system book/photo_library_ai/",
@@ -3277,6 +3294,20 @@
         "credit": "Cover image generated with AI",
         "tool": "ChatGPT (OpenAI)",
         "generated_on": "2026-11-12"
+      },
+      {
+        "id": "AIAS-2.0-white-stair",
+        "manifest_id": "G-AIAS-2.0-white-stair",
+        "generated": "AI",
+        "study": "AIAS 2.0",
+        "category": "synthesis",
+        "status": "AIAS 2.0 report r4 cover (replaces A18); synthesis cover series, concrete and light",
+        "file_web": "selected/web/AIAS-2.0-white-stair.png",
+        "file_print": "selected/print/AIAS-2.0-white-stair.png",
+        "sha256_print": "2a6686b4d7e4e8f2630e52ad34a374658898d9ca5f9b64adc344e54993a39344",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
       }
     ],
     "pool_rules": [
