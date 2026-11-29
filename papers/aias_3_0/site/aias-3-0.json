@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT, pre-data (Nov 26, 2026; branch aias-3.0-draft in ~/aias; the same bytes sit in the website repo at content/pending/aias-3-0.json on branch site-aias-3.0-draft, local only). Website study page content for the AIAS 3.0 (Coverage) release in the site's format (CLAUDE.md ship step 7): one Studies DATA entry, its SLUGS line, its abstract (content/abstracts.json) and plain summary (content/plain.json), its LEDGER rows and PART_BY_ID line (scripts/methodology_data.py), the lines that keep up with the research, and the Claims Register rows to add. {{L:KEY}} tokens are copied from locked records by papers/aias_3_0/sources_aias3.py; {{P:KEY}} tokens are placeholders mapped in papers/aias_3_0/tokens_aias3.py (filled at the release data lock and the website hand-off). Nothing here is live: not in the boards, not built, not pushed to main.",
+  "_note": "DRAFT before the data lock (Nov 26, 2026; release values wired Sat Nov 28, 2026: the {{P:KEY}} tokens fill from papers/aias_3_0/values/aias_3_0_values_prelock.json, built by values_aias3.py from the release outputs; the Preview-dependent sentence, data-lock tag, deposit, page counts, report code and the abstract-derived lines stay pending; branch aias-3.0-draft in ~/aias; the same bytes sit in the website repo at content/pending/aias-3-0.json on branch site-aias-3.0-draft). Website study page content for the AIAS 3.0 (Coverage) release in the site's format (CLAUDE.md ship step 7): one Studies DATA entry, its SLUGS line, its abstract (content/abstracts.json) and plain summary (content/plain.json), its LEDGER rows and PART_BY_ID line (scripts/methodology_data.py), the lines that keep up with the research, and the Claims Register rows to add. {{L:KEY}} tokens are copied from locked records by papers/aias_3_0/sources_aias3.py; {{P:KEY}} tokens are placeholders mapped in papers/aias_3_0/tokens_aias3.py (filled at the release data lock and the website hand-off). Nothing here is live: not in the boards, not built, not pushed to main.",
   "slug": "aias-3-0",
   "slugs_line": "'AIAS 3.0': 'aias-3-0'",
   "held": false,
@@ -29,10 +29,11 @@
     ]
   },
   "ledger": {
-    "_rule": "scripts/methodology_data.py LEDGER: tests from the deposited verdict files, verdict words unchanged; a new word goes into CLASS. PART_BY_ID gets 'AIAS 3.0': 'coverage'. The release's own verdict files do not exist yet; v1.12 and v1.19 are already in the ledger.",
+    "_rule": "scripts/methodology_data.py LEDGER: tests from the deposited verdict files, verdict words unchanged; a new word goes into CLASS ('CANDIDATE COMPOSITE' is new: it is not a test verdict, so it is listed as a descriptive outcome, never as held). PART_BY_ID gets 'AIAS 3.0': 'coverage'. The release's own output files exist since 776099b (Sat Nov 28, 2026, branch aias-3.0-scorer) and are deposited at the ship; v1.12 and v1.19 are already in the ledger.",
     "verdict_files": ["osf/aias_3_0/outputs/aias_3_0_calibration.json", "osf/aias_3_0/outputs/aias_3_0_dissociation.json"],
     "rows": [
       {"test": "Release dissociation (Presence, Consistency, Coverage)", "verdict": "{{P:DIS_VERDICT}}"},
+      {"test": "Three-score calibration (combined score)", "verdict": "{{P:CAL_VERDICT}}"},
       {"requires": ["RETEST_RUN"], "test": "Coverage retest", "verdict": "{{P:RETEST_SENTENCE}}"}
     ],
     "part_by_id_line": "'AIAS 3.0': 'coverage'",

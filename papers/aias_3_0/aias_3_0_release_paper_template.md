@@ -39,6 +39,7 @@ Correspondence: pablou@pablou.com · pablou.com\\
 ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 
 Release pre-registration: \texttt{ {{P:PREREG_TAG}} } (commit \texttt{ {{P:PREREG_COMMIT}} }; locked {{P:PREREG_DATE}})\\
+Data lock: \texttt{ {{P:DATA_LOCK_TAG}} }\\
 Data and code: {{P:DEPOSIT}}\\
 
 \end{center}
@@ -46,13 +47,13 @@ Data and code: {{P:DEPOSIT}}\\
 
 # Abstract {-}
 
-AIAS 1.0 established Presence, how often a panel of large language models names a brand, as a measurable component of AI Availability, and AIAS 2.0 added Consistency, how evenly the models name it, reporting the two scores side by side. This release adds a third component, Coverage: in how many of a category's buying situations AI answers name the brand. Coverage Paper A (Methodology v1.12) asked {{L:a.cep_per_cat}} brand-free situation questions per category to the newest flagship model of each of three providers and defined a rate-adjusted breadth score, Cov\*; its pre-registered separability gate returned {{L:a.verdict}} (within category, ρ = {{L:a.h1.rho}} with Presence, {{L:a.h2.rho}} with Consistency, {{L:a.h3.rho}} with the brand's naming rate; split-half reliability {{L:a.h4.rel}}). Coverage Paper B (Methodology v1.19) found the score's reliability across samples of situations marginal ({{L:b.h32.rel}}), no phantom-brand signature and no replicable brand profiles, so no typology is reported. {{P:CAL_COMPOSITE_SENTENCE}} {{P:DIS_PREVIEW_SENTENCE}} {{P:RETEST_SENTENCE}} {{P:PRED_SENTENCE}} {{P:HEADLINE}} The results bind to one panel of three models, five categories and US English.
+AIAS 1.0 established Presence, how often a panel of large language models names a brand, as a measurable component of AI Availability, and AIAS 2.0 added Consistency, how evenly the models name it, reporting the two scores side by side. This release adds a third component, Coverage: in how many of a category's buying situations AI answers name the brand, read against how often the brand is named at all. Coverage Paper A (Methodology v1.12) asked {{L:a.cep_per_cat}} brand-free situation questions per category to the newest flagship model of each of three providers and defined a rate-adjusted breadth score, Cov\*; its pre-registered separability gate returned {{L:a.verdict}} (within category, ρ = {{L:a.h1.rho}} with Presence, {{L:a.h2.rho}} with Consistency, {{L:a.h3.rho}} with the brand's naming rate; split-half reliability {{L:a.h4.rel}}). Coverage Paper B (Methodology v1.19) found the score's reliability across samples of situations marginal ({{L:b.h32.rel}}), no phantom-brand signature and no replicable brand profiles, so no typology is reported. In the release's own pre-registered test, on the {{P:DIS_N}} brands rated on all three scores, Coverage was {{P:DIS_VERDICT}} as separate from Presence and Consistency taken together (adjusted multiple correlation $R_{adj}$ = {{P:DIS_JOINT}}, permutation p = {{P:DIS_P}}). {{P:CAL_COMPOSITE_SENTENCE}} {{P:RETEST_SENTENCE}} {{P:PRED_SENTENCE}} {{P:HEADLINE}} The results bind to one panel of three models, five categories and US English.
 
 **Keywords:** AI availability; brand availability; AIAS; pre-registration; Ehrenberg-Bass; category entry points; large language models; Coverage; Double Jeopardy; measurement synthesis
 
 **JEL codes:** M31; L86, L15, D83, M37
 
-**Paper status:** DRAFT, pre-data (branch `aias-3.0-draft`). Synthesis of locked records plus the release's calibration and dissociation analyses under the release pre-registration {{P:PREREG_TAG}}; every statistic is taken from a locked verdict file or from the release's own outputs at its data lock ({{P:DATA_LOCK_TAG}}); deviations recorded in `anchor/DEVIATIONS.md` ({{P:DEVIATIONS_COUNT}} dated entries). Part of the AIAS measurement programme.
+**Paper status:** DRAFT before the data lock (branch `aias-3.0-draft`). Synthesis of locked records plus the release's calibration and dissociation analyses under the release pre-registration {{P:PREREG_TAG}}, each run once after the lock; every statistic is taken from a locked verdict file or from the release's own outputs; the data lock ({{P:DATA_LOCK_TAG}}) follows the AIAS 6.0 Preview's. Deviations recorded in `anchor/DEVIATIONS.md` ({{P:DEVIATIONS_COUNT}} dated entries). Part of the AIAS measurement programme.
 
 # 1. Introduction
 
@@ -62,41 +63,43 @@ The programme's release rule, set on 12 November 2026, gives each remaining part
 
 Coverage carries the Ehrenberg-Bass idea of category entry points into AI answers. A buyer meets a category in situations, and the number of situations a brand is linked to is a core part of its Mental Availability (Romaniuk & Sharp, 2016). The analogue for AI answers is whether a brand is named across a category's buying situations or only in a few. The difficulty, known before any data, is Double Jeopardy: bigger brands are linked to more situations, so a raw count of situations would follow Presence, and a component built on it would repeat the failure of the programme's first Consistency instrument (Methodology v1.7). Coverage Paper A therefore defined a rate-adjusted breadth, Cov\*, and tested it against Presence, Consistency and the brand's own naming rate.
 
-This paper reports the release. Section 3 sets out the corpus, the three scores and the tests; Section 4 gives the evidence: the gate (Paper A), robustness and structure (Paper B), the calibration of three scores, the dissociation of the three, Coverage over time and predictive validity; Section 5 states the AIAS 3.0 construct; Sections 6 and 7 discuss it and its limits.
+This paper reports the release. Section 3 sets out the corpus, the three scores and the tests; Section 4 gives the evidence: the gate (Paper A), robustness and structure (Paper B), the calibration of three scores, the dissociation of the three, the coding sensitivity, Coverage over time and predictive validity; Section 5 states the AIAS 3.0 construct; Sections 6 and 7 discuss it and its limits.
 
 # 2. Theoretical positioning
 
 Category entry points are the cues that bring a category, and then a brand, to mind in a buying situation (Romaniuk & Sharp, 2016). Their count per brand follows Double Jeopardy, so a brand's linkage is best read against what its size predicts rather than as a raw count. Cov\* follows the same logic inside each model's answers: a brand's breadth across situations is read against the breadth expected from its number of mentions alone (Section 3.3).
 
-AIAS reports each component as its own score and adds a combined score only if one passes its pre-registered tests (AIAS 2.0). The Tri-System framework (MSI Working Paper 26-132) treats AI answers as a route by which brands come to mind and to hand; Coverage asks whether that route opens across a category's situations or only in some.
+AIAS reports each component as its own score and adds a combined score only if one passes its pre-registered tests and a confirmation (AIAS 2.0). The Tri-System framework (MSI Working Paper 26-132) treats AI answers as a route by which brands come to mind and to hand; Coverage asks whether that route opens across a category's situations or only in some.
 
 # 3. Corpus, scores and tests
 
 ## 3.1 Corpus and panel
 
-The corpus is the programme's five-category omnibus: audiophile headphones, skincare, cosmetics, automotive and premium spirits, with the brand registries fixed in v0.19--v0.23, unchanged. The panel is N3, the newest generally available flagship of each of three providers (Claude Fable 5.2, GPT-6 Astra, Gemini 4 Argon), search off. Presence and Consistency on N3 come from the fourth omnibus wave, $t_4$ (v0.42); Coverage comes from Paper A's own situation questions to the same models in the same week (Paper A: {{L:a.answered}} of {{L:a.expected}} calls answered, Claude Opus 5.5 included for continuity).
+The corpus is the programme's five-category omnibus: audiophile headphones, skincare, cosmetics, automotive and premium spirits, with the brand registries fixed in v0.19--v0.23, unchanged ({{P:CAL_UNITS}} brand units). The panel is N3, the newest generally available flagship of each of three providers (Claude Fable 5.2, GPT-6 Astra, Gemini 4 Argon), search off. Presence and Consistency on N3 come from the fourth omnibus wave, $t_4$ (v0.42); Coverage comes from Paper A's own situation questions to the same models in the same week (Paper A: {{L:a.answered}} of {{L:a.expected}} calls answered, Claude Opus 5.5 included for continuity).
 
 ## 3.2 Presence and Consistency, and the bridge from AIAS 2.0
 
-AIAS 2.0's scores were measured on a six-model panel that is retiring. On the newest models (v0.42), recall Presence kept the brand order of the older panel (ρ = {{L:g.p.rho}}, n = {{L:g.p.n}}, {{L:g.p.v}}), while the order by Consistency held only partly (ρ = {{L:g.phi.rho}}, n = {{L:g.phi.n}}, {{L:g.phi.v}}). After the coding correction of 25 November 2026, which read the typographic apostrophe in two brand names ({{L:g.err.cells}} answer cells), these values are {{L:g.p.rho_corr}} and {{L:g.phi.rho_corr}}, with both verdicts unchanged (v0.42 erratum). {{P:CAL_BRIDGE_SENTENCE}}
+AIAS 2.0's scores were measured on a six-model panel that is retiring. On the newest models (v0.42), recall Presence kept the brand order of the older panel (ρ = {{L:g.p.rho}}, n = {{L:g.p.n}}, {{L:g.p.v}}), while the order by Consistency held only partly (ρ = {{L:g.phi.rho}}, n = {{L:g.phi.n}}, {{L:g.phi.v}}). After the coding correction of 25 November 2026, which read the typographic apostrophe in two brand names ({{L:g.err.cells}} answer cells), these values are {{L:g.p.rho_corr}} and {{L:g.phi.rho_corr}}, with both verdicts unchanged (v0.42 erratum). {{P:CAL_BRIDGE_SENTENCE}} {{P:BRIDGE_DESC_SENTENCE}}
 
 ## 3.3 Coverage
 
-Coverage Paper A fixed {{L:a.cep_per_cat}} buying situations per category, two for each of seven cue types, each asked as a brand-free question. For each brand and model, Cov\* compares the number of situations in which the brand is named with the number expected if the brand were named without regard to the situation, given the same number of mentions, and scales the difference so that situation-blind naming scores 50. Cov\* is rated only when the panel's mentions of a brand total at least {{L:a.floor}} and at least two models name it; {{L:a.rated}} brands met the floor. {{P:CAL_RULE}}
+Coverage Paper A fixed {{L:a.cep_per_cat}} buying situations per category, two for each of seven cue types, each asked as a brand-free question. For each brand and model, Cov\* compares the number of situations in which the brand is named with the number expected if the brand were named without regard to the situation, given the same number of mentions, and scales the difference so that situation-blind naming scores 50. Cov\* is rated only when the panel's mentions of a brand total at least {{L:a.floor}} and at least two models name it; {{L:a.rated}} brands met the floor. {{P:CAL_RULE}} It rates a share of {{P:CAL_SHARE_RATED}} of the brands ({{P:CAL_RATED}} of {{P:CAL_UNITS}}); at Paper A's lower and upper sensitivity floors the share would be {{P:CAL_SHARE_F6}} and {{P:CAL_SHARE_F28}} (descriptive).
 
 ## 3.4 The release's analyses
 
-Three analyses complete the release; each is pre-registered in {{P:PREREG_TAG}}, locked before its inputs were read.
+Two analyses complete the release; each is pre-registered in {{P:PREREG_TAG}}, locked on {{P:PREREG_DATE}} before any of its statistics existed, and each was run once by the release scorer, whose lock, input and order checks passed (MQ_Lock, MQ_Inputs, MQ_Join, MQ_Parity, MQ_SQ, MQ_Blind).
 
-*Calibration of three scores.* As Methodology v1.9 did for two scores, the calibration asks whether Cov\* keeps its scale and rating rule beside Presence and Consistency, and whether any combination of the three both adds information to Presence and keeps each component separate. The candidates ({{P:CAL_N_CANDIDATES}}) and the rules are those of the release pre-registration.
+*Calibration of three scores.* As Methodology v1.9 did for two scores, the calibration asks whether any combination of the three scores both adds information to Presence and keeps each component separate. Three binary choices give {{P:CAL_N_CANDIDATES}} candidates: the Coverage statistic (Cov\* or its mid-p variant Cov\*_mid), the rule for brands below the floor (FLOOR, not rated; or SHRINK, Cov\* shrunk towards 50 with a weight that grows with the brand's mentions), and the form (ADD3, the mean of the rated scores; or MOD3, Presence scaled by the other two). Every candidate must pass three constraints: K1, Cov\* within the candidate stays separate from Presence and from Consistency ($|\rho_w| \leq$ {{P:CAL_K1_LINE}}); K2, the combined score A does not simply repeat Presence ($|\rho_w(A, P)| \leq$ {{P:CAL_K2_LINE}} over all brands); K3, brands with one or two mentions gain no more in A than in Presence plus a fixed margin. Coverage has one wave, so the candidates that pass are ranked by the split-half reliability of A over the two locked halves of the situations (Spearman--Brown stepped up). A passing candidate is reported and, by the pre-registration's default, not adopted until a wave that re-measures Coverage confirms it.
 
-*Dissociation of the three scores.* Presence, Consistency and Coverage are compared on the same brands, models and week, pair by pair and each against the other two together. {{P:DIS_PREVIEW_SENTENCE}}
+*Dissociation of the three scores.* On U3, the brands rated on all three scores, the primary test H3_Cov_Joint regresses the within-category ranks of Cov\* on those of Presence and Consistency together and reads the adjusted multiple correlation $R_{adj}$ against the programme's bands (separate at or below {{L:a.band.conf}}, overlapping at or above {{L:a.band.fals}}); the pairwise rows on U3 are secondary and never set the outcome alone. The AIAS 6.0 Preview locks its own Coverage tests on the same week (governing verdict G3 of the pre-registration's wording rules). {{P:DIS_PREVIEW_SENTENCE}}
 
 *Predictive validity.* Under the rule of the programme's predictive-validity study (v0.43, §2.6), a component that passed its gate enters that study's prospective stage by a dated amendment, with the outcome, windows, statistic and verdict rule unchanged. The outcome is the change in each brand's US search interest to the four weeks ending {{L:pv.s2.window_end}}, measured from pulls no earlier than {{L:pv.s2.first_pull}}. {{P:PRED_SENTENCE}}
 
-## 3.5 Pre-registration chain
+## 3.5 Pre-registration chain and deviations
 
-Coverage Paper A was locked at tag `v1.12-prereg-r1` and deposited on OSF before its first call; Paper B at `v1.19-prereg-r1`, before Paper A's first call. The release pre-registration {{P:PREREG_TAG}} (commit {{P:PREREG_COMMIT}}, {{P:PREREG_DATE}}) fixes the calibration and dissociation analyses and the wording of this paper's headline for every possible outcome, in the form of the AIAS 2.0 outline; the outcome set the wording class {{P:CLASS}}. Deviations: {{P:DEVIATIONS_COUNT}} dated entries.
+Coverage Paper A was locked at tag `v1.12-prereg-r1` and deposited on OSF before its first call; Paper B at `v1.19-prereg-r1`, before Paper A's first call. The release pre-registration {{P:PREREG_TAG}} (commit {{P:PREREG_COMMIT}}, {{P:PREREG_DATE}}) fixes the calibration and dissociation analyses, the quotes-normalised coding sensitivity (S-Q, Section 4.6) and the wording of this paper's headline for every possible outcome, in the form of the AIAS 2.0 outline; the outcome set the wording class {{P:CLASS}}, computed mechanically with G3 {{P:CLASS_G3}}.
+
+Every deviation is recorded in a dated entry. The release's record (`osf/aias_3_0/anchor/DEVIATIONS.md`) holds {{P:DEVIATIONS_LIST}}. Entry 0, written with the pre-registration draft on 26 November 2026, states what was read before the lock, carries the conflict-of-interest handling forward from Paper A, and fixes the anchor sequence; Entry 1, written on 28 November 2026 after the reproduction step of S-Q had been seen and before any S-Q or release statistic existed, replaces that step's exact-match rule with a tolerance (labels and coded cells exact, numbers within {{P:SQ_TOL}}), after the reproduction of the published v1.12 and v1.19 verdict files on the same libraries differed by at most {{P:SQ_REPRO_V112}} and {{P:SQ_REPRO_V119}} (a tie-ranking difference between computing environments; the published values remain the record). The S-Q analysis itself is recorded where the pre-registration requires, in the source studies' own files: v1.12 and v1.19 Entry 2 (28 November 2026, before any S-Q statistic: S-Q as a pre-specified sensitivity, the locked coding primary) and Entry 3 (the same tolerance). {{P:DEVIATIONS_NEXT}} (a descriptive entry under §11.3, on a collection that may have run on the same machine beside the release runs) is added before the data lock.
 
 # 4. Evidence
 
@@ -130,21 +133,47 @@ Brands below the programme's recall floor were not more situation-bound by Cov\*
 
 ## 4.4 Calibration of three scores
 
-{{P:CAL_COMPOSITE_SENTENCE}} The best candidate ranked brands with a correlation of {{P:CAL_RHO_AP}} to Presence. Cov\* is rated for a share of {{P:CAL_SHARE_RATED}} of the brands under the selected rule. AIAS 2.0's no-composite result is the reference: on the older panel the descriptive combined score ranked brands at {{L:z.nocomp.rho}} to Presence, against a line of {{L:z.nocomp.k2}}.
+The calibration returned {{P:CAL_VERDICT}}: {{P:CAL_N_PASS}} of the {{P:CAL_N_CANDIDATES}} candidates passed K1--K3 (Table 2), and the one with the highest split-half reliability, {{P:CAL_SELECTED}}, was selected (stepped-up reliability {{P:CAL_REL}}; no other passing candidate within the tie margin). {{P:CAL_COMPOSITE_SENTENCE}} The selected candidate ranks brands at $\rho_w(A, P)$ = {{P:CAL_RHO_AP_SELECTED}} with Presence (bootstrap interval {{P:CAL_SEL_CI_LO}} to {{P:CAL_SEL_CI_HI}}), against the K2 limit of {{P:CAL_K2_LINE}} and the {{P:CAL_AIAS2_RHO}} at which AIAS 2.0's floored two-part composite followed Presence on the older panel (against a line of {{L:z.nocomp.k2}}). Under SHRINK, Coverage is defined for {{P:CAL_SEL_N_SHR}} brands, and on them its shrunk score correlates with Presence at {{P:CAL_SEL_COV_P}} (inside K1's limit of {{P:CAL_K1_LINE}}, but far from the near-zero correlation of the floored Cov\*): shrinking towards 50 pulls the rarely named brands, which are also the low-Presence brands, to the middle of the scale. Its K3 gain is {{P:CAL_SEL_DA}} points against a limit of {{P:CAL_SEL_LIMIT}}. Under S-Q the outcome is the same ({{P:CAL_SQ_VERDICT}}, {{P:CAL_SQ_SELECTED}}, reliability {{P:CAL_SQ_REL}}), and none of the sensitivities SA, S-COI or SC changes it ({{P:CAL_SENS_CHANGES}} label changes).
+
+Table: The eight candidate combined scores (release calibration output, primary coding). $\rho_w$(Cov, P) and $\rho_w$(Cov, C\*): the candidate's Coverage statistic against Presence and Consistency (K1); $\rho_w$(A, P): the combined score against Presence over all brands (K2); $\Delta A$: the gain of brands with one or two mentions over brands with none, in points (K3, against the gain in Presence plus the margin); reliability: split-half over the two locked halves of the situations, stepped up. Selected candidate in bold.
+
+{{P:CAL_TABLE}}
 
 {{P:FIG_CALIBRATION}}
 
+Two features of the output are reported as written. First, the bootstrap interval of the stepped-up reliability of $\rho_w(A, P)$ is empty for every candidate ({{P:CAL_NULL_CI_COUNT}} of {{P:CAL_N_CANDIDATES}}): all {{P:CAL_SEL_NONFINITE}} draws were non-finite and dropped. This interval feeds no verdict (bootstrap intervals are reported, never a verdict input), and the intervals of $\rho_w(A, P)$ itself and of the half-split reliability are complete. Second, the output's `composite.best` field names {{P:CAL_BEST_CANDIDATE}} with $\rho_w(A, P)$ = {{P:CAL_RHO_AP}}, the smallest of the eight, not the selected candidate: the pre-registration defines that field for the case in which no candidate passes, and the scorer fills it in either case. The selected candidate is the one named by `composite.selected`; nothing in the selection depends on `composite.best`.
+
 ## 4.5 Three scores on the same brands
 
-{{P:DIS_PREVIEW_SENTENCE}} Pairwise, Presence and Coverage correlated at {{P:DIS_RHO_P_COV}} and Consistency and Coverage at {{P:DIS_RHO_C_COV}}; against Presence and Consistency together, Coverage gave {{P:DIS_JOINT}} ({{P:DIS_N}} brands rated on all three). Verdict: {{P:DIS_VERDICT}}. For reference, AIAS 2.0 kept Consistency separate from Presence on the older panel (ρ = {{L:z.dis.rho}}, n = {{L:z.dis.n}}).
+On U3 ({{P:DIS_N}} brands in {{P:DIS_CATS}} categories, a share of {{P:DIS_U3_SHARE}} of all brands), Coverage regressed on Presence and Consistency together gave $R^2$ = {{P:DIS_R2}} and an adjusted $R^2$ of {{P:DIS_R2ADJ}}, so $R_{adj}$ = {{P:DIS_JOINT}} (one-sided permutation p = {{P:DIS_P}}; bootstrap interval up to {{P:DIS_JOINT_CI_HI}}): H3_Cov_Joint is {{P:DIS_VERDICT}}. Pairwise, Presence and Coverage correlated at {{P:DIS_RHO_P_COV}} and Consistency and Coverage at {{P:DIS_RHO_C_COV}} (the latter equal to Paper A's H2, because U3 is Paper A's H2 set); Presence and Consistency correlated at {{P:DIS_RHO_P_C}} (descriptive). {{P:DIS_SQ_SENTENCE}} For reference, AIAS 2.0 kept Consistency separate from Presence on the older panel (ρ = {{L:z.dis.rho}}, n = {{L:z.dis.n}}).
+
+Table: The release's dissociation tests on U3 (release dissociation output; primary coding and S-Q). Permutation p two-sided for the pairwise rows, one-sided on $R^2$ for the joint test; intervals: bootstrap within category, percentile.
+
+{{P:DIS_TABLE}}
 
 {{P:FIG_DISSOCIATION}}
 
-## 4.6 Coverage over time
+Every floor requires naming, so U3 leans to well-named brands: it holds {{P:DIS_TERCILES}}. The correlations with Presence are therefore computed on a restricted range. The sensitivities of the joint test are in Table 4. {{P:SENS_SENTENCE}}
+
+Table: Sensitivities of H3_Cov_Joint (release dissociation output; they never change a verdict).
+
+{{P:SENS_TABLE}}
+
+The class of the release's wording rules rests on G2 (H3_Cov_Joint, {{P:DIS_VERDICT}}) and G3, the Preview's Coverage status, which is {{P:CLASS_G3}} at the time of the release runs; with G3 not issued the class is {{P:CLASS}}. {{P:DIS_PREVIEW_SENTENCE}}
+
+## 4.6 Coding sensitivity: the typographic apostrophe (S-Q)
+
+Paper A codes its answers with the $t_4$ coder, which matched two registry names that contain an apostrophe only in their straight form. S-Q re-codes Paper A's answers with the typographic single quotes read as an apostrophe, re-scores v1.12, v1.19 and the release with their locked scorers, and reports each value beside the primary one; it never replaces a primary verdict. Before writing anything, the wrapper reproduced the published v1.12 and v1.19 files with the locked code (coded cells exact; numbers within the tolerance of Entry 1). {{P:APOS_SENTENCE}} Paper A's gate is {{P:SQ_GATE}} (primary and S-Q), and every v1.12 and v1.19 label is the same (Table 5).
+
+Table: S-Q beside the primary coding for Coverage Papers A and B (S-Q run record).
+
+{{P:SQ_TABLE}}
+
+## 4.7 Coverage over time
 
 {{P:RETEST_SENTENCE}} AIAS 2.0 tested both of its scores over five months (Presence ρ = {{L:z.prel.rho}}, n = {{L:z.prel.n}}; Consistency ρ = {{L:z.crel.rho}}, n = {{L:z.crel.n}}). Coverage has one wave: the programme's three-week retest wave ($t_5$, from {{L:t5.window}}) carries {{L:t5.no_cov}}, and the next wave ($t_6$) is targeted for {{L:t6.target}}.
 
-## 4.7 Predictive validity
+## 4.8 Predictive validity
 
 The programme's first predictive test, on past data, read Presence and Consistency against later change in search interest: the Presence hypothesis was {{L:pv.s1.presence}} and the Consistency hypothesis {{L:pv.s1.consistency}} (v0.43, Stage 1). The Coverage amendment to the prospective stage was deposited on {{P:PRED_AMENDMENT_DATE}}. {{P:PRED_SENTENCE}}
 
@@ -154,33 +183,35 @@ The programme's first predictive test, on past data, read Presence and Consisten
 
 *Claim 2 --- Coverage is breadth across buying situations, read against size.* Cov\* measures how widely a brand's naming spreads over a category's situations against situation-blind naming with the same number of mentions; it is rated only where there are enough mentions to rate.
 
-*Claim 3 --- Coverage is separable from Presence and Consistency.* Governed by the Paper A gate ({{L:a.verdict}}) and the release's dissociation study ({{P:DIS_VERDICT}}).
+*Claim 3 --- Coverage is separable from Presence and Consistency.* Governed by the Paper A gate ({{L:a.verdict}}) and the release's dissociation test (H3_Cov_Joint {{P:DIS_VERDICT}}, $R_{adj}$ = {{P:DIS_JOINT}}, {{P:DIS_N}} brands), on one week of answers.
 
 *Claim 4 --- reliability.* Across halves of the situations Paper A's split gave {{L:a.h4.rel}}; across all splits, Paper B's median gave {{L:b.h32.rel}} ({{L:b.h32.v}}). {{P:RETEST_SENTENCE}}
 
 *Claim 5 --- no typology and no phantom signature.* Paper B (Section 4.3).
 
-*Claim 6 --- combined score.* {{P:CAL_COMPOSITE_SENTENCE}}
+*Claim 6 --- combined score.* {{P:CAL_COMPOSITE_SENTENCE}} AIAS 3.0 publishes the three scores side by side; the candidate is not a published score.
 
 # 6. Discussion
 
-Coverage adds a reading that Presence cannot give: two brands named equally often can differ in whether that naming spreads across buying situations. The release's evidence that Cov\* is separate is strong on one week of answers; its evidence of precision is moderate, because the score's reliability depends on which situations are sampled (Paper B). {{P:CAL_BRIDGE_SENTENCE}} {{P:APOS_SENTENCE}}
+Coverage adds a reading that Presence cannot give: two brands named equally often can differ in whether that naming spreads across buying situations. On one week of answers, the release's evidence that Cov\* is separate is strong, pair by pair and against Presence and Consistency together; its evidence of precision is moderate, because the score's reliability depends on which situations are sampled (Paper B). The calibration found one combination of the three scores that passes the constraints, but it passes partly by construction: shrinking unrated brands towards the scale's midpoint gives a score for every brand while moving Coverage closer to Presence, and its selection rests on the only reliability one wave allows, across halves of the same situations. That is why the pre-registration does not adopt it without a wave that re-measures Coverage. {{P:CAL_BRIDGE_SENTENCE}} {{P:APOS_SENTENCE}}
 
 # 7. Limitations
 
-One set of situations per category, drafted by one procedure and by a model that is also a panel model; reliability across samples of situations was marginal (Paper B). Coverage is measured on registry brands only, in US English, search off, on one panel of three models. {{P:RETEST_SENTENCE}} Behavioural validity: {{P:PRED_SENTENCE}} {{P:APOS_SENTENCE}}
+One set of situations per category, drafted by one procedure and by a model that is also a panel model; reliability across samples of situations was marginal (Paper B). Coverage is measured on registry brands only, in US English, search off, on one panel of three models; Presence and Consistency come from the $t_4$ answers and Coverage from Paper A's own collection in the same week. Every Coverage floor requires naming, so the brands rated on all three scores lean to well-named brands (Section 4.5). The release's inputs are public, so only the joint statistic and the calibration table are new; the governing record of pairwise separability stays Paper A's blind gate. With Cov\* rated only at the upper sensitivity floor, too few brands remain for the joint test (UNDETERMINED); sensitivities never change a verdict, but the result rests on Paper A's floor. In the calibration output, the bootstrap interval of the stepped-up reliability of $\rho_w(A, P)$ is empty for every candidate, and the `composite.best` field names the least Presence-like candidate rather than the selected one (Section 4.4); neither feeds a verdict. The release's class was computed before the AIAS 6.0 Preview's Coverage tests existed and is recomputed by the addendum rule if they arrive before the paper lock. {{P:RETEST_SENTENCE}} Behavioural validity: {{P:PRED_SENTENCE}} {{P:APOS_SENTENCE}} Verdicts rest on effect-size bands, not p-values, with no multiplicity correction; separability is not validity.
 
 # 8. Future research
 
-An independently written parallel set of situations with buyer weights and a test of question wording (Coverage studies #32b and #33) need their own collections; Coverage with search on belongs with the programme's Grounding component; the AIAS 4.0 and 5.0 releases add the remaining parts in the order their gates pass.
+An independently written parallel set of situations with buyer weights and a test of question wording (Coverage studies #32b and #33) need their own collections; a Coverage retest wave would give the confirmation the calibration's candidate needs; Coverage with search on belongs with the programme's Grounding component; the AIAS 4.0 and 5.0 releases add the remaining parts in the order their gates pass.
 
 # Declarations {-}
 
 ## Conflict of interest {-}
 
-This release selects no brands and makes no new collection of its own beyond what its pre-registration states; it reads the records of Coverage Papers A and B, whose conflict-of-interest declaration applies unchanged and is reproduced here from Paper A (Methodology v1.12, revision of November 2026).
+This release selects no brands and makes no new collection; it reads the records of Coverage Papers A and B, whose conflict-of-interest declaration applies unchanged and is reproduced here from Paper A (Methodology v1.12, revision of November 2026).
 
 {{L:coi.v112}}
+
+In this release Denon and the five brands above stay in every analysis; the dissociation and calibration are also reported without Denon (SA) and without all six (S-COI), with the same verdicts.
 
 ## Funding {-}
 
@@ -188,7 +219,7 @@ Self-funded. No external funding supported this research.
 
 ## Ethics {-}
 
-Not applicable; no human subjects. The study queries large language models under their public interfaces.
+Not applicable; no human subjects. The release analyses scores computed from responses of large language models queried under their public interfaces.
 
 ## Use of AI tools {-}
 

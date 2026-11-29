@@ -1,0 +1,773 @@
+{
+ "synthetic": false,
+ "status": "prelock (built from the release outputs at 776099b and the S-Q run at 779da4c; not the data lock)",
+ "values": {
+  "PREREG_TAG": "aias-3-0-prereg-r1",
+  "PREREG_COMMIT": "2545427655",
+  "PREREG_DATE": "2026-11-27",
+  "CLASS": "A",
+  "HEADLINE": "On the newest models, AI Availability is measured on three separable components — Presence, Consistency and Coverage — reported side by side, from one week of answers.",
+  "REPORT_HEADLINE": "Being named, being named evenly across AI models, and being named across buying situations are three different readings of a brand.",
+  "CLASS_G3": "not issued",
+  "CAL_RULE": "Under the release's selected rule Cov\\* keeps Paper A's definition, scale and floor (Cov\\* (v1.12 section 2.4), floor 14, ≥ 2 models).",
+  "CAL_SHARE_RATED": "0.455",
+  "CAL_RATED": "51",
+  "CAL_UNITS": "112",
+  "CAL_SHARE_F6": "0.580",
+  "CAL_SHARE_F28": "0.321",
+  "CAL_N_CANDIDATES": "8",
+  "CAL_VERDICT": "CANDIDATE COMPOSITE",
+  "CAL_SELECTED": "ADD3 | Cov\\* | SHRINK",
+  "CAL_COMPOSITE_SENTENCE": "One combined score (ADD3 | Cov\\* | SHRINK) passed the calibration's constraints on one week of answers; it is reported as a candidate and is not adopted until a wave that re-measures Coverage confirms it.",
+  "CAL_REL": "0.961",
+  "CAL_RHO_AP": "0.778",
+  "CAL_BEST_CANDIDATE": "ADD3 | Cov\\*_mid | FLOOR",
+  "CAL_RHO_AP_SELECTED": "0.847",
+  "CAL_K1_LINE": "0.50",
+  "CAL_K2_LINE": "0.95",
+  "CAL_SEL_COV_P": "−0.447",
+  "CAL_SEL_COV_P_N": "84",
+  "CAL_SEL_COV_C": "0.131",
+  "CAL_SEL_DA": "2.9",
+  "CAL_SEL_LIMIT": "6.7",
+  "CAL_SEL_N_SHR": "84",
+  "CAL_SEL_CI_LO": "0.736",
+  "CAL_SEL_CI_HI": "0.899",
+  "CAL_SEL_NONFINITE": "10,000",
+  "CAL_NULL_CI_COUNT": "8",
+  "CAL_N_PASS": "3",
+  "CAL_SQ_SELECTED": "ADD3 | Cov\\* | SHRINK",
+  "CAL_SQ_REL": "0.960",
+  "CAL_SQ_VERDICT": "CANDIDATE COMPOSITE",
+  "CAL_AIAS2_RHO": "0.969",
+  "CAL_SENS_CHANGES": "0",
+  "CAL_TABLE": "| Candidate | $\\rho_w$(Cov, P) | $\\rho_w$(Cov, C\\*) | K1 | $\\rho_w$(A, P) | K2 | $\\Delta A$ | K3 | Reliability | All |\n|:----------------------|-----:|-----:|:--:|-----:|:--:|-----:|:--:|-----:|:--:|\n| ADD3 \\| Cov\\* \\| FLOOR | 0.055 | −0.060 | yes | 0.813 | yes | 2.1 | yes | 0.940 | yes |\n| MOD3 \\| Cov\\* \\| FLOOR | 0.055 | −0.060 | yes | 0.964 | no | 0.4 | yes | 0.989 | no |\n| **ADD3 \\| Cov\\* \\| SHRINK** | −0.447 | 0.131 | yes | 0.847 | yes | 2.9 | yes | 0.961 | yes |\n| MOD3 \\| Cov\\* \\| SHRINK | −0.447 | 0.131 | yes | 0.955 | no | 1.3 | yes | 0.971 | no |\n| ADD3 \\| Cov\\*_mid \\| FLOOR | 0.124 | 0.106 | yes | 0.778 | yes | 2.4 | yes | 0.937 | yes |\n| MOD3 \\| Cov\\*_mid \\| FLOOR | 0.124 | 0.106 | yes | 0.983 | no | 0.4 | yes | 0.991 | no |\n| ADD3 \\| Cov\\*_mid \\| SHRINK | −0.545 | 0.021 | no | 0.810 | yes | 2.3 | yes | 0.952 | no |\n| MOD3 \\| Cov\\*_mid \\| SHRINK | −0.545 | 0.021 | no | 0.937 | yes | 1.2 | yes | 0.967 | no |",
+  "DIS_VERDICT": "CONFIRMED",
+  "DIS_JOINT": "0.000",
+  "DIS_R2": "0.006",
+  "DIS_R2ADJ": "−0.044",
+  "DIS_P": "0.893",
+  "DIS_N": "47",
+  "DIS_CATS": "5",
+  "DIS_RHO_P_COV": "0.039",
+  "DIS_RHO_C_COV": "−0.060",
+  "DIS_RHO_P_C": "0.144",
+  "DIS_JOINT_CI_HI": "0.431",
+  "DIS_U3_SHARE": "0.420",
+  "DIS_TERCILES": "1 of 37 brands in the lowest Presence tercile, 13 of 37 in the middle one and 33 of 38 in the highest",
+  "DIS_SQ_SENTENCE": "With the apostrophe read (S-Q), U3 holds 48 brands, $R_{adj}$ = 0.000 (one-sided permutation p = 0.948) and the verdict is CONFIRMED; Presence and Coverage correlate at 0.048 and Consistency and Coverage at −0.016, both CONFIRMED.",
+  "DIS_TABLE": "| Test | Statistic | $n$ | Value | $p_{perm}$ | 95% interval | Verdict | S-Q value | S-Q verdict |\n|:-------------|:-------------------|---:|-----:|-----:|:-----------|:-----|-----:|:-----|\n| H3_Cov_Joint (primary) | Cov\\* on P and C\\* together, $R_{adj}$ | 47 | 0.000 | 0.893 | 0.000 to 0.431 | CONFIRMED | 0.000 | CONFIRMED |\n| H3_Cov_P_U3 | Cov\\* with P, $\\rho_w$ | 47 | 0.039 | 0.814 | −0.298 to 0.345 | CONFIRMED | 0.048 | CONFIRMED |\n| H3_Cov_C_U3 | Cov\\* with C\\*, $\\rho_w$ | 47 | −0.060 | 0.719 | −0.412 to 0.280 | CONFIRMED | −0.016 | CONFIRMED |\n| D_PC_U3 (descriptive) | P with C\\*, $\\rho_w$ | 47 | 0.144 | 0.373 | −0.159 to 0.412 | CONFIRMED | 0.162 | CONFIRMED |",
+  "SENS_TABLE": "| Sensitivity | $n$ | Categories | $R_{adj}$ | $p_{perm}$ | Verdict |\n|:------------------|---:|---:|-----:|-----:|:-----|\n| SA, without Denon | 47 | 5 | 0.000 | 0.893 | CONFIRMED |\n| S-COI, without the six COI-flagged units | 44 | 5 | 0.000 | 0.885 | CONFIRMED |\n| SB, uncentred ranks (pairwise rows) | 47 | 5 | 0.000 | 0.897 | CONFIRMED |\n| SD, Cov\\* from the continuity panel C3 | 50 | 5 | 0.000 | 0.959 | CONFIRMED |\n| SE, Cov\\*_mid in place of Cov\\* | 47 | 5 | 0.000 | 0.533 | CONFIRMED |\n| SF, Cov\\* floor 6 | 56 | 5 | 0.000 | 0.764 | CONFIRMED |\n| SF, Cov\\* floor 28 | 25 | 3 | n/a | n/a | UNDETERMINED |\n| SC, leave one category out (range) | | | 0.000 to 0.000 | | CONFIRMED |",
+  "SENS_SENTENCE": "The sensitivities change no verdict (rule W9) but are reported as computed: with Cov\\* rated only from 28 mentions (SF), U3 falls to 25 brands in 3 categories, below the floor of the pre-registration's section 2, and H3_Cov_Joint is UNDETERMINED there, as are the two pairwise rows (3 label changes, all under that floor and all to UNDETERMINED); under S-Q the same floor leaves 30 brands and the joint test CONFIRMED.",
+  "BRIDGE_DESC_SENTENCE": "Descriptively (D3), on the 112 brands the within-category order of Presence on the newest models follows AIAS 2.0's published Presence at $\\rho_w$ = 0.823, with a mean level 4.2 points higher on the newest models; for Consistency, $\\rho_w$ = 0.452 on the 50 brands rated on both panels, with no level comparison.",
+  "CAL_BRIDGE_SENTENCE": "AIAS 3.0 publishes its scores on the newest-models panel. On it, Presence keeps the brand order of AIAS 2.0's panel (ρ = 0.828, n = 112; 0.827 with the apostrophe correction), and Consistency keeps it only partly (ρ = 0.310, n = 73; 0.304 corrected); Consistency levels are not comparable with AIAS 2.0's published values, because the scale's maximum depends on the number of models.",
+  "RETEST_SENTENCE": "Coverage has been measured in one week of answers (November 2026). Whether a brand's Coverage holds over time has not been tested: the three-week repeat wave carries no Coverage block, and no Coverage retest is part of this release.",
+  "PRED_AMENDMENT_DATE": "2026-11-27",
+  "PRED_SENTENCE": "Coverage's predictive test, against the later change in US search interest, is registered in the programme's prospective predictive-validity study (v0.43, amendment deposited 2026-11-27); its result is due no earlier than 12 March 2027 and is not part of this release.",
+  "APOS_SENTENCE": "Reading the typographic apostrophe in two brand names (a pre-specified sensitivity analysis) changes no Coverage verdict and no verdict of this release. Under that reading 41 brand-answer cells of the Coverage collection change, all from not named to named (Paula's Choice 30; L'Oréal Paris 11; models gemini-4-argon, gpt-6-astra), out of 398 answers that contain a typographic quote.",
+  "SQ_CELLS": "41",
+  "SQ_TOL": "0.01",
+  "SQ_REPRO_V112": "0.0045",
+  "SQ_REPRO_V119": "0.0060",
+  "SQ_GATE": "PASS and PASS",
+  "SQ_TABLE": "| Study | Test | Primary | S-Q | $\\rho_w$ primary | $\\rho_w$ S-Q |\n|:---|:----------------|:-----|:-----|-----:|-----:|\n| v1.12 | paper\\_A\\_verdict | PASS | PASS |  |  |\n| v1.12 | H1\\_Sep\\_Presence | CONFIRMED | CONFIRMED | 0.055 | 0.130 |\n| v1.12 | H2\\_Sep\\_Consistency | CONFIRMED | CONFIRMED | −0.060 | −0.016 |\n| v1.12 | H3\\_Sep\\_NamingRate | CONFIRMED | CONFIRMED | 0.046 | 0.136 |\n| v1.12 | H4\\_Reliability | CONFIRMED | CONFIRMED | 0.477 | 0.480 |\n| v1.12 | H5\\_Sep\\_Ranking | CONFIRMED | CONFIRMED | −0.063 | −0.047 |\n| v1.12 | H6\\_Sep\\_Sentiment | INACTIVE | INACTIVE |  |  |\n| v1.12 | H7\\_Sep\\_Presence\\_Legacy | CONFIRMED | CONFIRMED | −0.020 | 0.031 |\n| v1.12 | H8\\_Panel\\_Replication | CONFIRMED | CONFIRMED | 0.853 | 0.830 |\n| v1.12 | MC\\_Situation | passed | passed |  |  |\n| v1.19 | H32\\_CueType | CONFIRMED | CONFIRMED |  |  |\n| v1.19 | H32\\_SetSampling | MARGINAL | MARGINAL |  |  |\n| v1.19 | H34\\_Defunct\\_Occupancy | UNDETERMINED | UNDETERMINED |  |  |\n| v1.19 | H34\\_Floor\\_BeyondPresence | FALSIFIED | FALSIFIED |  |  |\n| v1.19 | H34\\_Floor\\_Signature | FALSIFIED | FALSIFIED |  |  |\n| v1.19 | H35\\_IL\\_Coverage | UNDETERMINED | UNDETERMINED |  |  |\n| v1.19 | H35\\_IL\\_CueType | UNDETERMINED | UNDETERMINED |  |  |\n| v1.19 | H35\\_IL\\_Robust\\_cell | UNDETERMINED | UNDETERMINED |  |  |\n| v1.19 | H36\\_Profile\\_Replication | FALSIFIED | FALSIFIED |  |  |\n| v1.19 | H36\\_Typology\\_cell | NO TYPOLOGY | NO TYPOLOGY |  |  |",
+  "DEVIATIONS_LIST": "Entry 0 (ex ante); Entry 1 (ex post)",
+  "DEVIATIONS_NEXT": "DEVIATIONS Entry [next]",
+  "FIG_CALIBRATION": "![Rank correlation $\\rho_w$(A, P) of each of the eight candidate combined scores with Presence over all brands, with bootstrap intervals; vertical line: the K2 limit; open marker: a candidate that fails a constraint. Source: release calibration output.](../../reports/figs/aias3/fig_01_calibration.pdf){#fig:cal width=94%}",
+  "FIG_DISSOCIATION": "![The release's tests on the brands rated on all three scores (U3): $R_{adj}$ of Cov\\* on Presence and Consistency together and the three pairwise $\\rho_w$, with bootstrap intervals, primary coding and S-Q; shaded: separate at or below the lower band. Source: release dissociation output.](../../reports/figs/aias3/fig_02_dissociation.pdf){#fig:dis width=94%}"
+ },
+ "provenance": {
+  "PREREG_TAG": {
+   "commit": "f19d7a1",
+   "path": "osf/aias_3_0/anchor/git_anchor_aias_3_0.json",
+   "where": [
+    "tag"
+   ]
+  },
+  "PREREG_COMMIT": {
+   "commit": "f19d7a1",
+   "path": "osf/aias_3_0/anchor/git_anchor_aias_3_0.json",
+   "where": [
+    "commit"
+   ]
+  },
+  "PREREG_DATE": {
+   "commit": "f19d7a1",
+   "path": "osf/aias_3_0/anchor/git_anchor_aias_3_0.json",
+   "where": [
+    "lock_time_utc"
+   ]
+  },
+  "CLASS": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "CLASS",
+    "class"
+   ]
+  },
+  "HEADLINE": {
+   "commit": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",
+   "path": "osf/aias_3_0/prereg/PRE_REGISTRATION_aias_3_0.md",
+   "where": "section 6.2, class A row, HEADLINE"
+  },
+  "REPORT_HEADLINE": {
+   "commit": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",
+   "path": "osf/aias_3_0/prereg/PRE_REGISTRATION_aias_3_0.md",
+   "where": "section 6.2, class A row, REPORT_HEADLINE"
+  },
+  "CLASS_G3": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "CLASS",
+    "G3"
+   ]
+  },
+  "CAL_RULE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "primary",
+    "CAL_RULE",
+    "selected",
+    "rule"
+   ]
+  },
+  "CAL_SHARE_RATED": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "CAL_RULE",
+    "selected",
+    "share_rated_112"
+   ]
+  },
+  "CAL_RATED": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "CAL_RULE",
+    "selected",
+    "rated"
+   ]
+  },
+  "CAL_UNITS": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "CAL_RULE",
+    "selected",
+    "units"
+   ]
+  },
+  "CAL_SHARE_F6": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "CAL_RULE",
+    "descriptive_beside",
+    "floor_6"
+   ]
+  },
+  "CAL_SHARE_F28": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "CAL_RULE",
+    "descriptive_beside",
+    "floor_28"
+   ]
+  },
+  "CAL_N_CANDIDATES": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "candidates"
+   ]
+  },
+  "CAL_VERDICT": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "primary",
+    "composite",
+    "verdict"
+   ]
+  },
+  "CAL_SELECTED": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "primary",
+    "composite",
+    "selected"
+   ]
+  },
+  "CAL_COMPOSITE_SENTENCE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "primary",
+    "composite",
+    "sentence"
+   ]
+  },
+  "CAL_REL": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "composite",
+    "best_reliability"
+   ]
+  },
+  "CAL_RHO_AP": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "composite",
+    "best",
+    "rho_A_P"
+   ]
+  },
+  "CAL_BEST_CANDIDATE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "primary",
+    "composite",
+    "best",
+    "candidate"
+   ]
+  },
+  "CAL_RHO_AP_SELECTED": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "K2_3",
+    "rho_w"
+   ]
+  },
+  "CAL_K1_LINE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "K1_3",
+    "line"
+   ]
+  },
+  "CAL_K2_LINE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "K2_3",
+    "line"
+   ]
+  },
+  "CAL_SEL_COV_P": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "K1_3",
+    "rho_Cov_P",
+    "rho_w"
+   ]
+  },
+  "CAL_SEL_COV_P_N": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "K1_3",
+    "rho_Cov_P",
+    "n"
+   ]
+  },
+  "CAL_SEL_COV_C": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "K1_3",
+    "rho_Cov_C",
+    "rho_w"
+   ]
+  },
+  "CAL_SEL_DA": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "K3_3",
+    "dA"
+   ]
+  },
+  "CAL_SEL_LIMIT": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "K3_3",
+    "limit"
+   ]
+  },
+  "CAL_SEL_N_SHR": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "n_cov_rated"
+   ]
+  },
+  "CAL_SEL_CI_LO": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "bootstrap",
+    "rho_A_P",
+    "rho_w",
+    "ci95",
+    0
+   ]
+  },
+  "CAL_SEL_CI_HI": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "bootstrap",
+    "rho_A_P",
+    "rho_w",
+    "ci95",
+    1
+   ]
+  },
+  "CAL_SEL_NONFINITE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "table",
+    2,
+    "bootstrap",
+    "rho_A_P",
+    "stepped_up",
+    "dropped_nonfinite"
+   ]
+  },
+  "CAL_NULL_CI_COUNT": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": "table[*].bootstrap.rho_A_P.stepped_up.ci95 is null"
+  },
+  "CAL_N_PASS": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": "table[*].passes_all"
+  },
+  "CAL_SQ_SELECTED": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "SQ",
+    "composite",
+    "selected"
+   ]
+  },
+  "CAL_SQ_REL": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "SQ",
+    "composite",
+    "best_reliability"
+   ]
+  },
+  "CAL_SQ_VERDICT": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "SQ",
+    "composite",
+    "verdict"
+   ]
+  },
+  "CAL_AIAS2_RHO": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "jpath": [
+    "primary",
+    "W1_comparison",
+    "AIAS_2_0_rho_A_P"
+   ]
+  },
+  "CAL_SENS_CHANGES": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "primary",
+    "verdict_changes_under_sensitivities"
+   ]
+  },
+  "CAL_TABLE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": [
+    "primary",
+    "table"
+   ]
+  },
+  "DIS_VERDICT": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "primary",
+    "verdicts",
+    "H3_Cov_Joint"
+   ]
+  },
+  "DIS_JOINT": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "joint",
+    "R_adj"
+   ]
+  },
+  "DIS_R2": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "joint",
+    "R2"
+   ]
+  },
+  "DIS_R2ADJ": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "joint",
+    "R2_adj"
+   ]
+  },
+  "DIS_P": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "joint",
+    "p_perm"
+   ]
+  },
+  "DIS_N": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "joint",
+    "n"
+   ]
+  },
+  "DIS_CATS": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "joint",
+    "categories"
+   ]
+  },
+  "DIS_RHO_P_COV": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "pairs",
+    "P_Cov",
+    "rho_w"
+   ]
+  },
+  "DIS_RHO_C_COV": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "pairs",
+    "C_Cov",
+    "rho_w"
+   ]
+  },
+  "DIS_RHO_P_C": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "pairs",
+    "P_C",
+    "rho_w"
+   ]
+  },
+  "DIS_JOINT_CI_HI": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "bootstrap",
+    "intervals",
+    "R_adj",
+    "ci95",
+    1
+   ]
+  },
+  "DIS_U3_SHARE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "jpath": [
+    "primary",
+    "descriptives",
+    "D2_rated",
+    "U3_share_of_112"
+   ]
+  },
+  "DIS_TERCILES": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "primary",
+    "descriptives",
+    "D2_rated",
+    "by_presence_tercile"
+   ]
+  },
+  "DIS_SQ_SENTENCE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "SQ",
+    "joint"
+   ]
+  },
+  "DIS_TABLE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": "primary/SQ joint, pairs, bootstrap.intervals, verdicts"
+  },
+  "SENS_TABLE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "primary",
+    "sensitivities"
+   ]
+  },
+  "SENS_SENTENCE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "primary",
+    "verdict_changes_under_sensitivities"
+   ]
+  },
+  "BRIDGE_DESC_SENTENCE": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "primary",
+    "descriptives",
+    "D3_bridge"
+   ]
+  },
+  "CAL_BRIDGE_SENTENCE": {
+   "commit": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",
+   "path": "osf/aias_3_0/prereg/PRE_REGISTRATION_aias_3_0.md",
+   "where": "section 6.3 W2"
+  },
+  "RETEST_SENTENCE": {
+   "commit": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",
+   "path": "osf/aias_3_0/prereg/PRE_REGISTRATION_aias_3_0.md",
+   "where": "section 6.3 W3"
+  },
+  "PRED_AMENDMENT_DATE": {
+   "commit": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",
+   "path": "osf/aias_3_0/prereg/AMENDMENT_v0_43_coverage.md",
+   "where": "Amendment, dated"
+  },
+  "PRED_SENTENCE": {
+   "commit": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",
+   "path": "osf/aias_3_0/prereg/PRE_REGISTRATION_aias_3_0.md",
+   "where": "section 6.3 W4 + amendment date"
+  },
+  "APOS_SENTENCE": {
+   "commit": "779da4c",
+   "path": "osf/methodology/v1_12/sensitivity/sq_record_v1_12.json",
+   "where": "comparison (all same_label), flips_summary, counts.answers.total; W5 wording from section 6.3"
+  },
+  "SQ_CELLS": {
+   "commit": "779da4c",
+   "path": "osf/methodology/v1_12/sensitivity/sq_record_v1_12.json",
+   "where": [
+    "flips_summary",
+    "n_cells_differ"
+   ]
+  },
+  "SQ_TOL": {
+   "commit": "779da4c",
+   "path": "osf/methodology/v1_12/sensitivity/sq_record_v1_12.json",
+   "where": [
+    "reproduction",
+    "rule",
+    "numbers_abs_diff_lt"
+   ]
+  },
+  "SQ_REPRO_V112": {
+   "commit": "779da4c",
+   "path": "osf/methodology/v1_12/sensitivity/sq_record_v1_12.json",
+   "where": [
+    "reproduction",
+    "v112_verdicts",
+    "max_abs_diff"
+   ]
+  },
+  "SQ_REPRO_V119": {
+   "commit": "779da4c",
+   "path": "osf/methodology/v1_12/sensitivity/sq_record_v1_12.json",
+   "where": [
+    "reproduction",
+    "v119_verdicts",
+    "max_abs_diff"
+   ]
+  },
+  "SQ_GATE": {
+   "commit": "779da4c",
+   "path": "osf/methodology/v1_12/sensitivity/sq_record_v1_12.json",
+   "where": "comparison.v1_12 paper_A_verdict"
+  },
+  "SQ_TABLE": {
+   "commit": "779da4c",
+   "path": "osf/methodology/v1_12/sensitivity/sq_record_v1_12.json",
+   "where": "comparison"
+  },
+  "DEVIATIONS_LIST": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/anchor/DEVIATIONS.md",
+   "where": "## Entry headings"
+  },
+  "DEVIATIONS_NEXT": {
+   "note": "placeholder reference; the coordinator fills it (section 11.3: a Mac collection possibly running beside the release runs)"
+  },
+  "FIG_CALIBRATION": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_calibration.json",
+   "where": "table[*].K2_3, bootstrap"
+  },
+  "FIG_DISSOCIATION": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": "primary/SQ joint, pairs, bootstrap"
+  }
+ },
+ "full_precision": {
+  "CAL_SHARE_RATED": 0.45535714285714285,
+  "CAL_RATED": 51,
+  "CAL_UNITS": 112,
+  "CAL_SHARE_F6": 0.5803571428571429,
+  "CAL_SHARE_F28": 0.32142857142857145,
+  "CAL_N_CANDIDATES": 8,
+  "CAL_REL": 0.9610516083845715,
+  "CAL_RHO_AP": 0.777806465813068,
+  "CAL_RHO_AP_SELECTED": 0.8472371791037366,
+  "CAL_K1_LINE": 0.5,
+  "CAL_K2_LINE": 0.95,
+  "CAL_SEL_COV_P": -0.4474870286149324,
+  "CAL_SEL_COV_P_N": 84,
+  "CAL_SEL_COV_C": 0.13069829175752348,
+  "CAL_SEL_DA": 2.933794685935979,
+  "CAL_SEL_LIMIT": 6.7448559670781805,
+  "CAL_SEL_N_SHR": 84,
+  "CAL_SEL_CI_LO": 0.736137986803065,
+  "CAL_SEL_CI_HI": 0.8988597062282946,
+  "CAL_SEL_NONFINITE": 10000,
+  "CAL_SQ_REL": 0.9600596667249706,
+  "CAL_AIAS2_RHO": 0.969,
+  "DIS_JOINT": 0.0,
+  "DIS_R2": 0.005987098942079716,
+  "DIS_R2ADJ": -0.04371354611081624,
+  "DIS_P": 0.8933106689331067,
+  "DIS_N": 47,
+  "DIS_CATS": 5,
+  "DIS_RHO_P_COV": 0.03903109699018635,
+  "DIS_RHO_C_COV": -0.06048392560190567,
+  "DIS_RHO_P_C": 0.14420498271322518,
+  "DIS_JOINT_CI_HI": 0.4312983995668594,
+  "DIS_U3_SHARE": 0.41964285714285715,
+  "SQ_REPRO_V112": 0.004537810711995299,
+  "SQ_REPRO_V119": 0.006004903695790542
+ },
+ "pending": {
+  "DIS_PREVIEW_SENTENCE": "G3: the AIAS 6.0 Preview's Coverage tests (results_aias_6_0_preview.json) do not exist until the Preview's data lock (~Fri 12/4-Sat 12/5); read at the release data lock or by the dated addendum of pre-registration section 11.4",
+  "DATA_LOCK_TAG": "tag aias-3-0-data-locked: written at the release data lock, right after the Preview's",
+  "DEVIATIONS_COUNT": "count of dated entries at the data lock; DEVIATIONS Entry [next] (section 11.3, the Mac collection that may have run beside the release runs) is being written by another lane",
+  "DEPOSIT": "the release's OSF deposit receipt (outputs, data lock, paper, report) does not exist yet",
+  "MONTH": "release month: set at the paper lock (planned ship ~Tue 2026-12-15)",
+  "PAPER_PAGES": "page count of the paper as locked (tonight's pre-lock build is reported in the run log)",
+  "REPORT_PAGES": "page count of the report as locked",
+  "REPORT_CODE": "Pablo's call; catalogue convention gives TS-SY-AIAS3.0-r1 (used provisionally by the pre-lock build)",
+  "REPORT_FILE": "file name follows REPORT_CODE",
+  "COVER_IMAGE": "Pablo's call: full-size 'Curved slats' file, not in the brand file's pool",
+  "ABSTRACT_VERBATIM": "the paper's abstract as published (after the paper lock)",
+  "PLAIN_FOUND": "drawn only from the published abstract (CLAUDE.md step 7), after the paper lock",
+  "PLAIN_SHORT": "drawn only from the published abstract, after the paper lock",
+  "RETEST_RHO": "not filled by rule W3 (no Coverage retest in 3.0, D2); every item using it requires RETEST_RUN",
+  "RETEST_N": "not filled by rule W3 (no Coverage retest in 3.0, D2)",
+  "RETEST_DAYS": "not filled by rule W3 (no Coverage retest in 3.0, D2)"
+ },
+ "flags": {
+  "RETEST_RUN": false,
+  "PRED_RESULT": false,
+  "COMPOSITE_ADOPTED": false
+ },
+ "refs": {
+  "runs": "776099b6b01ce82e43dcd836a8d9185114222af9",
+  "sq": "779da4c",
+  "lock": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",
+  "anchor": "f19d7a1"
+ }
+}

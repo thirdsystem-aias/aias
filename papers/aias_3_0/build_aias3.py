@@ -34,6 +34,7 @@ import tokens_aias3 as T  # noqa: E402
 TEMPLATE = HERE / "aias_3_0_release_paper_template.md"
 DRAFT_OUT = Path.home() / "aias" / "_worktrees" / "_runner_tmp" / "aias3_draft"
 STAMP = "DRAFT, PRE-DATA: PLACEHOLDERS"
+STAMP_PRELOCK = "DRAFT BEFORE THE DATA LOCK: NOT PUBLIC"
 
 
 def _inside_repo(p):
@@ -66,6 +67,9 @@ def fill(template_text, mode, values=None):
         used["P"][key] = T.PENDING[key][0]
         if mode == "draft":
             return _draft_box(key, in_header)
+        if mode == "prelock":
+            v = (values or {}).get("values", {}).get(key)
+            return _draft_box(key, in_header) if not v else str(v)
         return T.resolve("P", key, "final", values)
 
     head = T.TOKEN.sub(lambda mm: rep(mm, True), template_text[:head_end])
@@ -100,23 +104,28 @@ def build_pdf(md_path, pdf_path, stamp=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="AIAS 3.0 release paper: fill and build")
-    ap.add_argument("--mode", choices=("draft", "final"), required=True)
-    ap.add_argument("--values", type=Path, default=T.VALUES_DEFAULT)
+    ap.add_argument("--mode", choices=("draft", "prelock", "final"), required=True)
+    ap.add_argument("--values", type=Path, default=None)
     ap.add_argument("--out", type=Path, default=None)
     ap.add_argument("--synthetic", action="store_true")
     ap.add_argument("--pdf", action="store_true")
     a = ap.parse_args(argv)
 
     values = None
+    if a.mode == "prelock":
+        values = T.load_values(a.values or T.PRELOCK_DEFAULT)
+        if values["synthetic"]:
+            raise SystemExit("ERROR: a pre-lock build reads the real pre-lock values file")
+        print("pending (shown as placeholders):", ", ".join(T.pending_left(values)))
     if a.mode == "final":
-        values = T.load_values(a.values)
+        values = T.load_values(a.values or T.VALUES_DEFAULT)
         if values["synthetic"] and not a.synthetic:
             raise SystemExit("ERROR: synthetic values file in a real build")
         if a.synthetic and not values["synthetic"]:
             raise SystemExit("ERROR: --synthetic given but the values file is not marked synthetic")
     out = a.out or DRAFT_OUT
-    if (a.mode == "draft" or a.synthetic) and _inside_repo(out):
-        raise SystemExit("ERROR: draft and synthetic builds are written outside the repository")
+    if (a.mode in ("draft", "prelock") or a.synthetic) and _inside_repo(out):
+        raise SystemExit("ERROR: draft, pre-lock and synthetic builds are written outside the repository")
     out.mkdir(parents=True, exist_ok=True)
 
     text, used = fill(TEMPLATE.read_text(encoding="utf-8"), a.mode, values)
@@ -130,7 +139,8 @@ def main(argv=None):
                                                                  encoding="utf-8")
     print(f"filled: {md} ({len(used['L'])} locked keys, {len(used['P'])} placeholder keys)")
     if a.pdf:
-        stamp = STAMP if a.mode == "draft" else ("SYNTHETIC TEST — NOT RESULTS" if a.synthetic else None)
+        stamp = {"draft": STAMP, "prelock": STAMP_PRELOCK}.get(a.mode) or \
+            ("SYNTHETIC TEST — NOT RESULTS" if a.synthetic else None)
         n = build_pdf(md, out / "aias_3_0_release_paper.pdf", stamp)
         print(f"built: {out / 'aias_3_0_release_paper.pdf'} ({n} pages)")
     return 0

@@ -1,45 +1,51 @@
 # AIAS 3.0 (Coverage) release: what it still needs, dated
 
-Written Thu 2026-11-26 (US Central) on branch `aias-3.0-draft` (pre-build, nothing public). Dates are either fixed by a locked or dated record (cited) or derived from those with the step lengths of earlier releases; a date that depends on a decision not yet taken says so. Forecast on the control panel: AIAS 3.0 ~Fri 2027-01-08. Data-lock and ship dates re-dated the same day (dates only) to Pablo's decision of Thu 2026-11-26, 7:39 am CT, via the control chat: Preview public ~Thu 12/10; AIAS 3.0's data lock right after the Preview's (the Preview's the day v1.14 Stage 2 exists, ~Fri 12/4 – Sat 12/5; 7:13 am); ship ~Tue 12/15; v0.40's launch Mon 11/30.
+**Updated Sat 2026-11-28, about 9 pm CT (lane A of the runner, release write-up), on branch `aias-3.0-draft`. Nothing public.** The first version (Thu 2026-11-26, pre-data) is in git history at `abfdcb2`; its items 1-6 and 9's inputs are now done (below).
 
-## What exists today (copied into the drafts as {{L:KEY}} tokens, 77 keys, each with file + commit)
+Release order (control panel): the AIAS 6.0 Preview goes public first (~Thu 12/10); AIAS 3.0's data lock comes right after the Preview's (~Sat 12/5 - Sun 12/6); AIAS 3.0 ships ~Tue 12/15.
 
-- Coverage Paper A, v1.12: locked `v1.12-prereg-r1` (49efc47), scored once 949be61 (PASS), paper 86b929a (published, 20 pp).
-- Coverage Paper B, v1.19: locked `v1.19-prereg-r1` (4bc4ce4), scored once 6e8f157, paper b9e0d20 (published, 16 pp).
-- AIAS 2.0 (release precedent and comparison values): outline f97db70, data lock 94f6618, paper r3 a425191.
-- Bridge from the AIAS 2.0 panel to the newest models: v0.42 scored 31c64c6; erratum of Nov 25 b3eb526; corrected values v0.45 S-Q 47f1748.
-- Predictive validity: v0.43 locked 8c96d9c (§2.6: new components join Stage 2 by dated amendment), Stage 1 scored 3ed9e1d.
+## Done since Nov 26 (each with its record)
 
-## What it still needs
+- D1-D4 decided by Pablo, Thu 11/26, 6:52 am ("Ok to all"); recorded in the pre-registration §0.
+- Release pre-registration locked: tag `aias-3-0-prereg-r1`, commit `2545427`, Fri 2026-11-27 10:40 am CT; anchor `osf/aias_3_0/anchor/git_anchor_aias_3_0.json` (`f19d7a1`); OSF ec6wh `aias_3_0/` (prereg, anchor) and `v43/prereg/AMENDMENT_v0_43_coverage.md` (the predictive leg, dated 2026-11-27).
+- S-Q (typographic apostrophe) run once at `779da4c`: reproduction passed under the tolerance of AIAS 3.0 DEVIATIONS Entry 1 / v1.12 and v1.19 Entry 3; 41 cells 0->1; every v1.12 and v1.19 label unchanged; GATE PASS under both codings.
+- Release runs once at `776099b` (branch `aias-3.0-scorer`): calibration CANDIDATE COMPOSITE (ADD3 | Cov* | SHRINK; not adopted, §4.6 default), dissociation H3_Cov_Joint CONFIRMED (n 47), class A with G3 "not issued"; S-Q labels all the same.
+- Release write-up, pre-lock (this branch, merge `41054ef` of `aias-3.0-scorer` and the commit after it): `values_aias3.py` builds `values/aias_3_0_values_prelock.json` from the outputs (every number with commit, path, JSON path and full precision); paper template rewritten with the results (Tables 2-5, two new figures, limitations as instructed); report builder forked (`reports/build_report_aias3.py`, 14 pages pre-lock); report charts (`scripts/build_charts_aias3.py`); site page ledger rows. No 2-page brief: the release has a full Tier 1 report (CLAUDE.md step 7: "a study with a full report needs no brief").
 
-| # | Item | Pre-registered? | Data it needs, and when that data exists | Earliest feasible | Depends on | Needs Pablo |
-|---|---|---|---|---|---|---|
-| 1 | **Scope decisions** (below, D1-D4) | n/a | none | his next answer | none | **yes** |
-| 2 | **Typographic-apostrophe check for v1.12/v1.19.** v1.12 uses v0.42's coder unchanged (P1 pins blob 2d36735), so the miss the Nov 25 t4 erratum fixed also affects Coverage answers and the t4 comparators. Read-only count today (raw file at 86b929a, mentions file): 30 Coverage answers name Paula's Choice and 10 name L'Oréal Paris only with a typographic apostrophe, all coded "not mentioned" (GPT-6 Astra 12 + 4, Gemini 4 Argon 18 + 6). Effect on Cov*, the gate legs and v1.19 not computed. | no (sensitivity of locked studies, as v0.45's S-Q; DEVIATIONS note first) | v1.12 raw answers, v0.42 corrected tables (exist) | about one session after his decision; before the calibration reads v1.12 | none | **yes** (handling, as the Nov 24 t4 options A/B/C; a corrections-log row if a published value changes) |
-| 3 | **Release pre-registration** (outline with outcome-contingent headline wording in the AIAS 2.0 form, the calibration and dissociation analyses with scorer and tests, the panel decision, the v0.43 Coverage amendment) | **no, not drafted** | none to write it | sent ~Mon 11/30 if D1-D4 come by Fri 11/27; locks 24 h after he receives it (~Tue 12/1); must lock before the Preview's scoring run (~Fri 12/4 – Sat 12/5) to read its Coverage tests blind; a lock in 2026 still deposits to OSF ec6wh | 1 | **yes** (new pre-registration) |
-| 4 | **Two -> three-score calibration** (the N -> N+1 step; v1.9 did it for two scores) | no (in 3) | t4 P and C* on N3 (v0.42, exists), Cov* (v1.12, exists), AIAS 2.0 profiles (exist) | the day 3 locks (~12/1); re-analysis, no model call | 2, 3 | inside 3 |
-| 5 | **Three-score dissociation** (P, C*, Cov* on the same brands and week) | no (in 3); the Preview (`aias-6-0-preview-prereg-r1`) already locks pairwise and all-earlier-parts tests that include Coverage on t4 | t4 + v1.12 (exist); the Preview's outputs from its data lock **~Fri 12/4 – Sat 12/5** (public ~Thu 12/10) | ~12/1 on t4 alone; **~12/4 – 12/5** if it reads the Preview | 3 (and 6) | inside 3 |
-| 6 | AIAS 6.0 Preview scorer outputs | yes (locked Nov 11) | t5 for v1.14 Stage 2 (t5 window opens Thu **12/3**, 72 h) | **~Fri 12/4 – Sat 12/5** (data lock, the day v1.14 Stage 2 exists), public **~Thu 12/10** | t5, v1.14 Stage 2 | no |
-| 7 | **Coverage over time** (OPTIONAL retest: v1.12's probes re-asked to N3). Nothing measures Cov* over time today: t5 carries "no Coverage block" (v0.45 §1), v1.19 did not include the re-ask, and t6 (target **2027-02-12**) repeats t4's design. | **no** | a new paid collection; one paid job at a time, never during t5 (12/3-12/6) or the v1.21 judge that follows it; v1.12 recorded $17.08 on four models at November prices (Argon's list price doubled Dec 1, so re-estimate) | collection ~12/8-12/10, scored the next day, if pre-registered (in 3 or separately) by ~12/5 | 3, t5 end, v1.21 judge end | **yes** (spend and scope) |
-| 8 | **Predictive-validity update** (Cov* into v0.43 Stage 2 by the §2.6 amendment) | rule locked (v0.43 §2.6); the amendment **not drafted** | search interest to the four weeks ending **2027-03-06**; outcome pulls from **Wed 2027-03-10**, three at least 24 h apart | amendment: any day before 3/10 (with 3); **result not before Fri 2027-03-12** | 3 | **yes**: ship 3.0 with this leg registered and its result pending (then reported in AIAS 4.0/5.0), or hold 3.0 for it (it would then follow AIAS 4.0, ~2/19, against "releases stay in order") |
-| 9 | Data lock (`aias-3-0-data-locked`, class computed mechanically from 4, 5 and 7) | in 3 | 4, 5 (+7) | **~Sat 12/5 – Sun 12/6** (right after the Preview's data lock) | 4-7 | no |
-| 10 | Charts, paper (fill `--mode final`), report (after the paper; fork `build_report_aias6_preview.py`), page-by-page pre-flight | n/a | 9 | ~12/7-12/11 (estimate; v0.40's launch Mon 11/30 and the Preview ~Thu 12/10 come first) | 9 | cover: full-size "Curved slats" file; report code |
-| 11 | Fable review of the full draft (milestone rule) | n/a | 10 | ~12/12-12/14 (estimate) | 10 | no |
-| 12 | Ship: OSF deposit, website (content/pending/aias-3-0.json wired in, Methodology/Home keep-up lines, Claims Register), GitHub | n/a | 11 | **~Tue 12/15** | 11 | no (automatic), unless it slips into January: then data, paper and report go to Zenodo (deposit rule of Nov 25), which needs his Zenodo token and the December test deposit |
-| - | Not required for the release (Pablo's call whether they belong in it): #32b parallel situation set with buyer weights, #33 question wording (each a paid collection and its own pre-registration); the identity-load question (v1.19: 26 eligible brands against a floor of 45) | no | new collections | after 3.0 unless he says otherwise | - | yes, if he wants them inside 3.0 |
+## Still pending, and what fills each (the pre-lock builds show these as yellow `P:KEY` boxes or `[[P:KEY]]`)
 
-## Decisions for Pablo (nothing below is done)
+| Key / section | Depends on | Earliest | Who |
+|---|---|---|---|
+| `DIS_PREVIEW_SENTENCE` (paper §3.4 and §4.5, report finding 05) and **G3** in the class rule (pre-registration §6.2): the Preview's Coverage tests (S-tests P x Cov*, C* x Cov*, R* x Cov*, S x Cov*, Cov* x G*; the I-test of Cov* on its earlier set; Cov*'s component status; H_PC_N3) read from `osf/aias_6_0_preview/outputs/results_aias_6_0_preview.json` | **the AIAS 6.0 Preview's data lock** | ~Fri 12/4 - Sat 12/5 | runner, at the 3.0 data lock (or the dated addendum of §11.4 before the paper lock) |
+| `CLASS`, `HEADLINE`, `REPORT_HEADLINE` (filled now: class A, G3 "not issued") | **recomputed with G3**: DISTINCT keeps A; PARTLY DISTINCT gives B; NOT DISTINCT gives C (drafting pauses, options memo to Pablo); if G2 and G3 differ by more than a step, both are stated (§6.2) | at the data lock | runner (mechanical) |
+| `DATA_LOCK_TAG` (`aias-3-0-data-locked`) | the data lock | ~Sat 12/5 - Sun 12/6 | runner |
+| `DEVIATIONS_COUNT`; the reference **"DEVIATIONS Entry [next]"** in paper §3.5 (value `DEVIATIONS_NEXT`, a literal placeholder) | the descriptive §11.3 entry on a Mac collection that may have run beside the release runs (being written Sat 11/28 by another lane) | tonight / before the data lock | **coordinator**: set `DEVIATIONS_NEXT` in `values_aias3.py` to the entry's number and rebuild |
+| `DEPOSIT` | the release's OSF deposit (outputs, data lock, paper, report) to ec6wh `aias_3_0/` (a 2026 deposit) | at the ship | runner |
+| `MONTH`, `PAPER_PAGES`, `REPORT_PAGES`, `REPORT_FILE` | the locked builds | after the data lock | runner |
+| `REPORT_CODE` | Pablo's call; the catalogue convention gives `TS-SY-AIAS3.0-r1`, used provisionally by the pre-lock report | before the report lock | **Pablo** |
+| `COVER_IMAGE` | Pablo's call: the full-size "Curved slats" file (not in the brand file's pool; the pre-lock report has a plain placeholder cover) | before the report lock | **Pablo** |
+| `ABSTRACT_VERBATIM`, `PLAIN_FOUND`, `PLAIN_SHORT` (site page) | the paper's abstract as locked | after the paper lock | runner |
+| `RETEST_RHO`, `RETEST_N`, `RETEST_DAYS` | never filled in 3.0 (rule W3; D2: no Coverage retest); the items that use them require RETEST_RUN and drop out | - | - |
+| Fable review of the full draft (milestone rule) | the locked paper and report | ~12/12 - 12/14 | runner |
+| Ship (OSF, website: Studies entry, ledger rows, Methodology/Home keep-up lines, Claims Register; GitHub) | Fable review | ~Tue 12/15 | runner (automatic) |
+| Predictive result (`H_Pred_Coverage_Confirm`) | v0.43 Stage 2 pulls from 2027-03-10 | not before Fri 2027-03-12; reported in AIAS 4.0/5.0, never added to 3.0 | - |
 
-- **D1 Panel and score set.** Coverage exists only on the newest-models panel (N3). The legacy six-model panel that carries AIAS 2.0's published scores is retiring (Claude Opus 4.5 from Nov 24, Sonnet 4.5 Nov 30), so a three-score calibration on the AIAS 2.0 panel is not possible. The release would move the published score set to N3, with AIAS 2.0's scores bridged through v0.42 (Presence order held, 0.828; Consistency order held only partly, 0.310; corrected 0.827 and 0.304). AIAS 2.0's outline (D9) said Consistency must be recalibrated on the new reference panel before any post-legacy comparison, and the roadmap lists the new reference panel as his decision.
-- **D2 Coverage retest (item 7):** yes/no, and if yes the panel (N3 only, or with Opus 5.5 as in v1.12) and the cap.
-- **D3 Predictive leg (item 8):** registered-and-pending in 3.0, or wait to March.
-- **D4 Apostrophe check (item 2):** handling, as for t4.
-- Also his: report code, cover file, working titles (paper "Presence, Consistency and Coverage"; report "Named in Which Situations").
+## Reported as written (limitations in the paper §4.4, §4.5, §7; nothing here changes a verdict)
 
-## Earliest realistic release
+- The bootstrap interval of the stepped-up reliability of rho(A, P) is null for every candidate (10,000 non-finite draws dropped in each); it feeds no verdict.
+- The calibration JSON's `composite.best` names ADD3 | Cov*_mid | FLOOR (rho_A_P 0.778), the least Presence-like candidate, not the selected one; the selection uses `composite.selected` only.
+- Under sensitivity SF at the upper floor, U3 falls to 25 brands in 3 categories and the joint test is UNDETERMINED (3 label changes, all there); sensitivities never change a verdict.
+- The S-Q run changed 41 cells (the pre-build's read-only count of Nov 26 said 40 answers: 30 + 10); the paper prints the run record's 41 (Paula's Choice 30, L'Oreal Paris 11).
 
-**~Tue 2026-12-15** for the release as planned (calibration, dissociation with the Preview's locked Coverage tests, Coverage retest only if he approves it in time, predictive leg registered with its result due after 2027-03-12), about three and a half weeks before the ~1/8 forecast. Reasoning: every input of the calibration exists now; the last input with a fixed date is the Preview's outputs (data lock the day v1.14 Stage 2 exists, ~Fri 12/4 – Sat 12/5); the Preview goes public ~Thu 12/10, as soon as it is ready; this plan allows about nine days (~12/6 to 12/15) for charts, paper, report and the Fable review, alongside the Preview's publication (v0.40 launches Mon 11/30). Conditions: D1-D4 answered by about Fri 11/27-Mon 11/30 so the pre-registration locks by ~12/2 (the release runs must precede t5, Thu 12/3); the apostrophe check done before the calibration; no slip of the Preview's data lock. If the release slips past Dec 31, its deposit needs the Zenodo path. Jan 8 stays the safe date; holding for the predictive result would put AIAS 3.0 after mid-March 2027.
+## How to rebuild (Mac)
 
-## Placeholders (every {{P:KEY}} and the input that fills it)
+```
+cd ~/aias/_worktrees/aias-3.0-draft
+~/aias/venv/bin/python papers/aias_3_0/values_aias3.py
+~/aias/venv/bin/python scripts/build_charts_aias3.py
+~/aias/venv/bin/python papers/aias_3_0/build_aias3.py --mode prelock --out ~/aias/_worktrees/_runner_tmp/<dir>/paper --pdf
+AIAS_ROOT=$PWD ~/aias/venv/bin/python reports/build_report_aias3.py --mode prelock --out-dir ~/aias/_worktrees/_runner_tmp/<dir>/report
+PYTHONDONTWRITEBYTECODE=1 ~/aias/venv/bin/python papers/aias_3_0/tests/test_tokens_aias3.py
+```
 
-`python3 papers/aias_3_0/tokens_aias3.py` prints the table (39 keys, 9 future inputs); `--inputs` prints the inputs with their dates. A final build (`build_aias3.py --mode final`) refuses any key without a value and any token left in its output; `tests/test_tokens_aias3.py` checks both.
+At the data lock: write the values file `osf/aias_3_0/outputs/aias_3_0_values.json` (the pre-lock values plus G3, the class, the Preview sentence and the build facts), then `--mode final`, which refuses any key left empty.

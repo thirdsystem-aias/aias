@@ -219,7 +219,7 @@ class TestRegisterRules(unittest.TestCase):
 
     def test_no_typed_number_in_report_or_site(self):
         allowed = {"0", "100", "50", "1.0", "2.0", "3.0", "4.0", "5.0", "5.2", "5.5", "6", "4", "2025", "2026",
-                   "10", "23", "01", "02", "03", "04", "05", "06", "1.12", "1.19", "0.43"}
+                   "10", "23", "01", "02", "03", "04", "05", "06", "07", "1.12", "1.19", "0.43"}
         for doc in ({k: v for k, v in REPORT.items() if k not in ("TIER",)}, SITE):
             for s, _ in walk(doc):
                 bare = T.TOKEN.sub(" ", s)
@@ -240,7 +240,8 @@ class TestRegisterRules(unittest.TestCase):
                  r"\b(?:Methodology|Section|Sections|Claim) [\d.]+(?: and \d+)?", r"§\d+(?:\.\d+)?", r"#\d+\w?",
                  r"\$t_\d\$|t_\d|\(t_\d\)|\$P_\{N3\}\$|\$C\^\*_\{N3\}\$|N3|C3|A4", r"\b(?:19|20)\d\d\b",
                  r"\b\d\.\d (?:Release|release)", r"(?:Fable|Opus|Gemini) \d(?:\.\d)?", r"GPT-\d",
-                 r"aias-\d\.\d-draft",
+                 r"aias-\d\.\d-draft", r"\bEntry \d+\b", r"§\d+\.\d+",
+                 r"R\^2", r"towards 50\b",                         # notation; Cov*'s scale midpoint (v1.12 §2.4)
                  r"\b(?:4\.0|5\.0|6\.0)\b", r"26-132", r"\bth\b"]
         for p in strip:
             body = re.sub(p, " ", body)
@@ -260,6 +261,56 @@ class TestRegisterRules(unittest.TestCase):
         if not SITE_COPY.exists():
             self.skipTest("website worktree not present")
         self.assertEqual(SITE_COPY.read_bytes(), SITE_PATH.read_bytes())
+
+
+class TestPrelockValues(unittest.TestCase):
+    """The pre-lock values file (Sat Nov 28, 2026): built only from the release outputs, reproducible, and every key
+    left empty carries the reason it cannot be filled yet."""
+
+    @classmethod
+    def setUpClass(cls):
+        import values_aias3 as VA
+        cls.VA = VA
+        cls.fresh = VA.build()
+        cls.saved = T.load_values(T.PRELOCK_DEFAULT)
+
+    def test_saved_values_file_is_reproduced_from_the_outputs(self):
+        self.assertEqual(self.fresh["values"], self.saved["values"])
+        self.assertEqual(self.fresh["pending"], self.saved["pending"])
+        self.assertFalse(self.saved["synthetic"])
+
+    def test_every_value_has_a_source(self):
+        for k in self.saved["values"]:
+            self.assertIn(k, self.saved["provenance"], k)
+
+    def test_only_reasoned_keys_are_left(self):
+        left = T.pending_left(self.saved)
+        self.assertIn("DIS_PREVIEW_SENTENCE", left)       # G3 waits for the AIAS 6.0 Preview
+        self.assertIn("DATA_LOCK_TAG", left)
+        for k in ("DIS_VERDICT", "DIS_JOINT", "CAL_COMPOSITE_SENTENCE", "CAL_RHO_AP", "HEADLINE", "APOS_SENTENCE",
+                  "PRED_SENTENCE", "RETEST_SENTENCE", "CAL_BRIDGE_SENTENCE", "PREREG_TAG"):
+            self.assertNotIn(k, left, k)
+
+    def test_key_numbers_match_the_output_files_at_full_precision(self):
+        cal, dis = self.VA.js("runs", self.VA.CAL), self.VA.js("runs", self.VA.DIS)
+        f = self.saved["full_precision"]
+        self.assertEqual(f["CAL_REL"], cal["primary"]["composite"]["best_reliability"])
+        self.assertEqual(f["CAL_RHO_AP"], cal["primary"]["composite"]["best"]["rho_A_P"])
+        self.assertEqual(f["DIS_JOINT"], dis["primary"]["joint"]["R_adj"])
+        self.assertEqual(f["DIS_P"], dis["primary"]["joint"]["p_perm"])
+        self.assertEqual(self.saved["values"]["CLASS"], dis["CLASS"]["class"])
+        self.assertEqual(self.saved["values"]["CAL_SELECTED"].replace("\\*", "*"), cal["primary"]["composite"]["selected"])
+
+    def test_prelock_paper_fill_leaves_only_pending_placeholders(self):
+        text, used = B.fill(TPL, "prelock", self.saved)
+        self.assertNotIn("{{", text)
+        shown = set(re.findall(r"P:([A-Z0-9_]+)", text.replace("\\_", "_")))
+        self.assertTrue(shown <= set(T.pending_left(self.saved)), shown - set(T.pending_left(self.saved)))
+
+    def test_headline_is_the_locked_class_row(self):
+        pre = S.blob(self.VA.REF["lock"], self.VA.PRE)
+        self.assertIn(self.saved["values"]["HEADLINE"], pre)
+        self.assertIn(self.saved["values"]["REPORT_HEADLINE"], pre)
 
 
 if __name__ == "__main__":

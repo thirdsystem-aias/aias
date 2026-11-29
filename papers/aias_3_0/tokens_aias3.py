@@ -204,6 +204,59 @@ PENDING = {
     "PLAIN_SHORT": ("I8_build", "drawn only from the published abstract", "plain 'short' paragraph"),
 }
 
+# Added Sat 2026-11-28 (lane A, release write-up): keys read from the release outputs that exist since 776099b
+# (calibration and dissociation, run once) and 779da4c (S-Q), and from the lock record; filled by values_aias3.py.
+_CAL, _DIS, _SQ = "I1_calibration", "I2_dissociation", "I5_apostrophe_sensitivity"
+PENDING.update({
+    "CLASS_G3": ("I2_dissociation", "CLASS.G3 ('not issued' until the Preview's outputs exist)", "G3 as read"),
+    "CAL_RATED": (_CAL, "primary.CAL_RULE.selected.rated", "brands rated on Cov*"),
+    "CAL_UNITS": (_CAL, "primary.CAL_RULE.selected.units", "brand units"),
+    "CAL_SHARE_F6": (_CAL, "primary.CAL_RULE.descriptive_beside.floor_6 (3 decimals)", "share rated, lower floor"),
+    "CAL_SHARE_F28": (_CAL, "primary.CAL_RULE.descriptive_beside.floor_28 (3 decimals)", "share rated, upper floor"),
+    "CAL_VERDICT": (_CAL, "primary.composite.verdict", "calibration outcome word"),
+    "CAL_N_PASS": (_CAL, "count of primary.table[*].passes_all", "candidates passing K1-K3"),
+    "CAL_SELECTED": (_CAL, "primary.composite.selected", "selected candidate"),
+    "CAL_REL": (_CAL, "primary.composite.best_reliability (3 decimals)", "selected candidate's stepped-up reliability"),
+    "CAL_BEST_CANDIDATE": (_CAL, "primary.composite.best.candidate", "candidate the composite.best field names"),
+    "CAL_RHO_AP_SELECTED": (_CAL, "primary.table[selected].K2_3.rho_w (3 decimals)", "selected candidate's rho(A,P)"),
+    "CAL_SEL_CI_LO": (_CAL, "primary.table[selected].bootstrap.rho_A_P.rho_w.ci95[0]", "interval, lower"),
+    "CAL_SEL_CI_HI": (_CAL, "primary.table[selected].bootstrap.rho_A_P.rho_w.ci95[1]", "interval, upper"),
+    "CAL_K1_LINE": (_CAL, "primary.table[selected].K1_3.line", "K1 limit"),
+    "CAL_K2_LINE": (_CAL, "primary.table[selected].K2_3.line", "K2 limit"),
+    "CAL_AIAS2_RHO": (_CAL, "primary.W1_comparison.AIAS_2_0_rho_A_P", "AIAS 2.0's rho(A,P)"),
+    "CAL_SEL_N_SHR": (_CAL, "primary.table[selected].n_cov_rated", "brands with a shrunk Cov*"),
+    "CAL_SEL_COV_P": (_CAL, "primary.table[selected].K1_3.rho_Cov_P.rho_w", "shrunk Cov* with P"),
+    "CAL_SEL_DA": (_CAL, "primary.table[selected].K3_3.dA (1 decimal)", "K3 gain"),
+    "CAL_SEL_LIMIT": (_CAL, "primary.table[selected].K3_3.limit (1 decimal)", "K3 limit"),
+    "CAL_SQ_VERDICT": (_CAL, "SQ.composite.verdict", "S-Q calibration outcome"),
+    "CAL_SQ_SELECTED": (_CAL, "SQ.composite.selected", "S-Q selected candidate"),
+    "CAL_SQ_REL": (_CAL, "SQ.composite.best_reliability (3 decimals)", "S-Q reliability"),
+    "CAL_SENS_CHANGES": (_CAL, "len(primary.verdict_changes_under_sensitivities)", "label changes"),
+    "CAL_TABLE": (_CAL, "primary.table (8 rows), formatted", "Table 2"),
+    "CAL_NULL_CI_COUNT": (_CAL, "count of table[*].bootstrap.rho_A_P.stepped_up.ci95 null", "limitation"),
+    "CAL_SEL_NONFINITE": (_CAL, "table[selected].bootstrap.rho_A_P.stepped_up.dropped_nonfinite", "limitation"),
+    "DIS_CATS": (_DIS, "primary.joint.categories", "categories entering"),
+    "DIS_P": (_DIS, "primary.joint.p_perm (3 decimals)", "permutation p"),
+    "DIS_R2": (_DIS, "primary.joint.R2 (3 decimals)", "R2"),
+    "DIS_R2ADJ": (_DIS, "primary.joint.R2_adj (3 decimals)", "adjusted R2"),
+    "DIS_JOINT_CI_HI": (_DIS, "primary.bootstrap.intervals.R_adj.ci95[1]", "interval, upper"),
+    "DIS_RHO_P_C": (_DIS, "primary.pairs.P_C.rho_w (3 decimals)", "D_PC_U3"),
+    "DIS_U3_SHARE": (_DIS, "primary.descriptives.D2_rated.U3_share_of_112", "share of U3"),
+    "DIS_TERCILES": (_DIS, "primary.descriptives.D2_rated.by_presence_tercile", "U3 by Presence tercile"),
+    "DIS_SQ_SENTENCE": (_DIS, "SQ.joint, SQ.pairs, SQ.verdicts", "S-Q dissociation sentence"),
+    "DIS_TABLE": (_DIS, "primary/SQ joint, pairs, bootstrap.intervals, verdicts, formatted", "Table 3"),
+    "SENS_TABLE": (_DIS, "primary.sensitivities, formatted", "Table 4"),
+    "SENS_SENTENCE": (_DIS, "primary.sensitivities.SF.floor_28 + verdict_changes_under_sensitivities", "limitation"),
+    "BRIDGE_DESC_SENTENCE": (_DIS, "primary.descriptives.D3_bridge", "bridge descriptives (D3)"),
+    "SQ_TOL": (_SQ, "sq_record_v1_12.json reproduction.rule.numbers_abs_diff_lt", "tolerance"),
+    "SQ_REPRO_V112": (_SQ, "sq_record_v1_12.json reproduction.v112_verdicts.max_abs_diff (4 decimals)", "number"),
+    "SQ_REPRO_V119": (_SQ, "sq_record_v1_12.json reproduction.v119_verdicts.max_abs_diff (4 decimals)", "number"),
+    "SQ_GATE": (_SQ, "sq_record_v1_12.json comparison.v1_12 paper_A_verdict", "gate primary and S-Q"),
+    "SQ_TABLE": (_SQ, "sq_record_v1_12.json comparison, formatted", "Table 5"),
+    "DEVIATIONS_LIST": ("I8_build", "## Entry headings of osf/aias_3_0/anchor/DEVIATIONS.md", "entries on record"),
+    "DEVIATIONS_NEXT": ("I8_build", "the next DEVIATIONS entry (section 11.3; written by another lane)", "entry ref"),
+})
+
 # flags a content item may require (set in the values file at the data lock)
 FLAGS = {
     "RETEST_RUN": "I4 ran and was scored",
@@ -242,6 +295,19 @@ def load_values(path):
     return d
 
 
+PRELOCK_DEFAULT = HERE / "values" / "aias_3_0_values_prelock.json"   # values_aias3.py, before the data lock
+
+
+def pending_left(values):
+    """Placeholder keys with no value in a pre-lock values file (each must carry its reason)."""
+    left = sorted(k for k in PENDING if not (values.get("values", {}).get(k)))
+    why = values.get("pending", {})
+    missing_reason = [k for k in left if k not in why]
+    if missing_reason:
+        raise TokenError(f"pending keys without a stated reason: {missing_reason}")
+    return left
+
+
 def resolve(kind, key, mode, values=None):
     """mode 'draft': L filled, P shown as a visible placeholder. mode 'final': both filled or an error."""
     if kind == "L":
@@ -251,6 +317,8 @@ def resolve(kind, key, mode, values=None):
     if mode == "draft":
         return f"[[P:{key}]]"
     v = (values or {}).get("values", {}).get(key)
+    if mode == "prelock":                         # before the data lock: filled where the input exists, else shown
+        return f"[[P:{key}]]" if v is None or v == "" else str(v)
     if v is None or v == "":
         raise TokenError(f"placeholder {{{{P:{key}}}}} has no value in the values file ({PENDING[key][0]})")
     return str(v)
@@ -281,7 +349,7 @@ def fill_content(obj, mode, values=None, used=None):
         return fill_text(obj, mode, values, used)
     if isinstance(obj, dict):
         reqs = obj.get("requires", [])
-        if mode == "final" and not all(holds(r, values) for r in reqs):
+        if mode in ("final", "prelock") and not all(holds(r, values) for r in reqs):
             return None
         out = {k: fill_content(v, mode, values, used) for k, v in obj.items()
                if k != "requires" and not str(k).startswith("_")}

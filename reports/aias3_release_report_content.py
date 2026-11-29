@@ -101,12 +101,12 @@ CHARTS = {
         "data": "v1.12 unit table (cov_star_N3)"},
     "report_fig_04_calibration.pdf": {
         "title": "Rank correlation of each candidate combined score with Presence",
-        "subtitle": "{{P:CAL_N_CANDIDATES}} candidates against the pre-set line",
-        "data": "{{P:FIG_CALIBRATION}}"},
+        "subtitle": "{{P:CAL_N_CANDIDATES}} candidates, all brands; open dot: fails a pre-set limit",
+        "data": "release calibration output (osf/aias_3_0/outputs/aias_3_0_calibration.json), table"},
     "report_fig_05_three_scores.pdf": {
-        "title": "Brand ranks on Presence, Consistency and Coverage, pair by pair",
-        "subtitle": "{{P:DIS_N}} brands rated on all three, within category",
-        "data": "{{P:FIG_DISSOCIATION}}"},
+        "title": "Rank statistics for each pair of scores, and for Coverage against the other two",
+        "subtitle": "{{P:DIS_N}} brands rated on all three, within category; square: apostrophe read",
+        "data": "release dissociation output (osf/aias_3_0/outputs/aias_3_0_dissociation.json)"},
     "report_fig_06_search_interest.pdf": {
         "requires": ["PRED_RESULT"],
         "title": "Change in search interest against the November Coverage score",
@@ -126,7 +126,7 @@ FINDINGS = [
          "A plain count of situations would have told a different story: it followed the naming rate closely, as "
          "bigger brands are linked to more situations. The adjusted score is what makes Coverage a separate reading.",
      ]},
-    {"title": "The score holds on other models, less firmly across questions",
+    {"title": "Steady across models, less so across questions",
      "chart": "report_fig_02_reliability.pdf",
      "caption": "Each bar one way of splitting the situations into two balanced halves; height: how alike the two "
                 "halves rank brands. Source: Coverage Paper B (v1.19).",
@@ -150,18 +150,26 @@ FINDINGS = [
      ]},
     {"title": "How the three scores are reported together",
      "chart": "report_fig_04_calibration.pdf",
-     "caption": "Each bar a candidate way of combining the scores; line: the pre-set limit above which a combined "
-                "score only repeats Presence. Source: {{P:DEPOSIT}}.",
+     "caption": "Each dot a candidate way of combining the three scores, with its bootstrap range; line: the "
+                "pre-set limit above which a combined score only repeats Presence. Source: AIAS 3.0 calibration "
+                "output.",
      "body": [
-         "{{P:CAL_COMPOSITE_SENTENCE}}",
-         "{{P:CAL_BRIDGE_SENTENCE}}",
+         "We tried {{P:CAL_N_CANDIDATES}} ways of combining the three scores into one, held to three pre-set "
+         "limits. {{P:CAL_N_PASS}} passed; the steadiest ranks brands at {{P:CAL_RHO_AP_SELECTED}} with Presence, "
+         "against the limit of {{P:CAL_K2_LINE}}.",
+         "It works partly by giving brands named too rarely to rate a middle score, and it rests on one week of "
+         "answers. It is not adopted: the three scores are published side by side.",
      ]},
     {"title": "Presence, Consistency and Coverage on the same brands",
      "chart": "report_fig_05_three_scores.pdf",
-     "caption": "Rank correlations within category for each pair of scores, with the pre-set band. Source: "
-                "{{P:DEPOSIT}}.",
+     "caption": "Rank statistics within category on the brands rated on all three scores, with bootstrap ranges "
+                "and the pre-set band for separate scores (shaded). Source: AIAS 3.0 dissociation output.",
      "body": [
-         "{{P:DIS_PREVIEW_SENTENCE}}",
+         "On the {{P:DIS_N}} brands named often enough to carry all three scores, Presence and Consistency "
+         "together told us nothing about a brand's Coverage: the adjusted correlation was {{P:DIS_JOINT}}. Pair by "
+         "pair, Coverage correlated at {{P:DIS_RHO_P_COV}} with Presence and {{P:DIS_RHO_C_COV}} with Consistency.",
+         "Those brands are mostly the well-named ones, so the comparison is made among brands that AI already "
+         "names often. {{P:DIS_PREVIEW_SENTENCE}}",
          "{{P:REPORT_HEADLINE}}",
      ]},
     {"requires": ["PRED_RESULT"],
@@ -183,13 +191,17 @@ SCORED_ROWS = [
              "Partly held (median {{L:b.h32.rel}})"]},
     {"row": ["03", "Brands have situation profiles that repeat", "Did not hold"]},
     {"row": ["04", "Brands below the recall floor are tied to fewer situations", "Did not hold"]},
-    {"row": ["05", "The three scores, calibrated and compared on the same brands", "{{P:DIS_VERDICT}}"]},
+    {"row": ["05", "Coverage is separate from Presence and Consistency taken together, on the same brands",
+             "Held (adjusted correlation {{P:DIS_JOINT}}, {{P:DIS_N}} brands)"]},
+    {"row": ["06", "A combined score of the three passes the pre-set limits",
+             "{{P:CAL_N_PASS}} of {{P:CAL_N_CANDIDATES}} passed; the one selected is not adopted until Coverage is "
+             "measured again"]},
     {"requires": ["RETEST_RUN"],
-     "row": ["06", "Coverage keeps its brand order over time",
+     "row": ["07", "Coverage keeps its brand order over time",
              "{{P:RETEST_SENTENCE}} (rank correlation {{P:RETEST_RHO}}, {{P:RETEST_N}} brands, {{P:RETEST_DAYS}} "
              "days apart)"]},
     {"requires": ["!RETEST_RUN"],
-     "row": ["06", "Coverage keeps its brand order over time", "Not yet measured"]},
+     "row": ["07", "Coverage keeps its brand order over time", "Not yet measured"]},
 ]
 
 LIMITS_HEAD = "Limitations"
@@ -199,6 +211,7 @@ LIMITS = [
     "One set of situations per category, written by one procedure; the score depends on which situations are "
     "asked, and no buyer data weight them.",
     "Only brands named often enough are rated; Coverage is read among registry brands only.",
+    "{{P:CAL_BRIDGE_SENTENCE}}",
     "{{P:RETEST_SENTENCE}}",
     "Separate is not the same as valid: {{P:PRED_SENTENCE}}",
     "{{P:APOS_SENTENCE}}",
