@@ -12,10 +12,10 @@ small_print.check_pdf_min_size, word budgets). What changes:
     same words). Items with "requires" are kept only when the values file's flags hold.
   - Charts: scripts/build_charts_aias3.py (one per finding).
   - PRELOCK mode (now, before the data lock): placeholders left for inputs that do not exist yet are printed as
-    [[P:KEY]]; the cover is a plain placeholder (the cover image is Pablo's call); the report code is the
+    [[P:KEY]]; the cover is the AI image "Curved slats" (Nov 29, 2026); the report code is the
     catalogue's next code for the study (TS-SY-AIAS3.0-r1 unless --code), provisional; every page is stamped
     "DRAFT BEFORE THE DATA LOCK: NOT PUBLIC"; the output folder must be outside the repository.
-  - FINAL mode (after the data lock): every placeholder filled or refused; --cover-photo required.
+  - FINAL mode (after the data lock): every placeholder filled or refused; --cover-photo optional (default: the AI image "Curved slats").
 
   AIAS_ROOT=$PWD ~/aias/venv/bin/python reports/build_report_aias3.py --mode prelock --out-dir DIR
 """
@@ -48,6 +48,11 @@ C = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(C)
 
 REPORT_ID = "AIAS 3.0 release"
+# Cover (Pablo, Sun Nov 29, 2026, 1:14 pm, "ai set"): the AI image "Curved slats" (photo library v2 id
+# AIAS-3.0-curved-slats, manifest G-AIAS-3.0-curved-slats), through pool_photo() and cover_c2() (C2 treatment).
+# Credit in the colophon per photography.credit_rule. The usage record entry is added with the real build.
+COVER_PHOTO = "AIAS-3.0-curved-slats"
+AI_CREDIT = "Cover image generated with AI; art direction by Third System"
 KICKER = "AIAS™ 3.0 · The Coverage release"
 CITATION_WHERE = "osf.io/ec6wh (folder aias_3_0); thirdsystem.ai"
 PDF_SUBJECT = "Independent measurement for the AI mediation layer."
@@ -97,8 +102,7 @@ def build(mode: str, values_path: Path | None, charts: Path, out_dir: Path, code
     values = T.load_values(values_path or (T.PRELOCK_DEFAULT if prelock else T.VALUES_DEFAULT))
     if values["synthetic"]:
         raise BuildError("REFUSED: synthetic values file")
-    if not prelock and not cover_photo:
-        raise BuildError("REFUSED: a final build needs --cover-photo (Pablo's call)")
+    cover_photo = cover_photo or COVER_PHOTO               # Nov 29, 2026, 1:14 pm: the AI image, set at scaffolding
     if values["values"].get("CLASS") == "C":
         raise BuildError("REFUSED: class C has no report; drafting pauses (pre-registration section 6.2)")
     F, used = fill_all(mode, values)
@@ -110,13 +114,10 @@ def build(mode: str, values_path: Path | None, charts: Path, out_dir: Path, code
         "SY", STUDY, RCODE.next_revision(STUDY, t.catalogue, "SY")))
     RCODE.check_code(code, t.catalogue)
     name = RCODE.file_name(code, C.TITLE)
-    if prelock:
-        photo = placeholder_cover()
-    else:
-        used_by = L.photo_in_use(t, cover_photo, exclude_report=REPORT_ID)
-        if used_by:
-            raise BuildError(f"cover photo {cover_photo} already used by {used_by}")
-        photo = L.pool_photo(t, cover_photo, cover="C2")
+    used_by = L.photo_in_use(t, cover_photo, exclude_report=REPORT_ID)
+    if used_by:
+        raise BuildError(f"cover photo {cover_photo} already used by {used_by}")
+    photo = L.pool_photo(t, cover_photo, cover="C2")
     label = ("DRAFT · " if prelock else "") + KICKER
     year = "2026"
 
@@ -144,7 +145,7 @@ def build(mode: str, values_path: Path | None, charts: Path, out_dir: Path, code
 
     L.cover_c2(c, t, photo_path=photo, kicker=label, title=C.TITLE, deck=F["DECK"],
                byline="Pablo Ulpiano González Castro · thirdsystem.ai", code=code)
-    done("cover C2", note="placeholder cover (pre-lock)" if prelock else f"photo {cover_photo}")
+    done("cover C2", note=f"photo {cover_photo}")
 
     g = L.at_a_glance(c, t, label=label, page_no=pno["glance"], standfirst=F["STANDFIRST"],
                       numbers=[dict(n, icon=None) for n in F["GLANCE_NUMBERS"]], measured=F["MEASURED"],
@@ -230,7 +231,7 @@ def build(mode: str, values_path: Path | None, charts: Path, out_dir: Path, code
                     cp("Pablo Ulpiano González Castro"),
                     cp("School of Visual Arts, MPS Branding Program, New York (primary academic affiliation)"),
                     cp("Citation", "head", before=gap - CLOSING["colophon_space_after_pt"]), cp(cite, after=0)]
-    credit = ("Draft build: cover image not yet chosen." if prelock else "Cover image: licensed photograph.")
+    credit = AI_CREDIT
     right = lambda: [cp("Methodology", "head"), cp(meth, after=gap), cp("Underlying data", "head"),  # noqa: E731
                      cp(data), cp(credit, before=gap - CLOSING["colophon_space_after_pt"]),
                      cp("<b>Inquiries:</b> hello@thirdsystem.ai", after=0)]

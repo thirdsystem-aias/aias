@@ -358,9 +358,15 @@ class TestPhotography(unittest.TestCase):
 
     def test_library_v2_ids_resolve(self):
         lib = {p["id"]: p for p in T.photography["library_v2"]}
-        self.assertEqual(len(lib), 23)
+        # 23 category images (Nov 12) + the six synthesis cover images (Nov 29, 2026, 1:14 pm, "ai set")
+        self.assertEqual(len(lib), 29)
         self.assertTrue(all(p["generated"] == "AI" for p in lib.values()))
-        self.assertTrue(all(p["credit"] == "Cover image generated with AI" for p in lib.values()))
+        self.assertTrue(all(p["credit"] in ("Cover image generated with AI",
+                                            "Cover image generated with AI; art direction by Third System")
+                            for p in lib.values()))
+        for sid in ("AIAS-3.0-curved-slats", "AIAS-4.0-concrete-terraces", "AIAS-6.0-Preview-concrete-lattice"):
+            c = L.pool_photo(T, sid, cover="C2")
+            self.assertEqual((c.parent.name, c.name), ("print", sid + ".png"))
         for sid in ("v0.16_kitchen-knives", "v0.24_b2b-saas", "v0.40_airlines", "v0.40_retail-banks"):
             cover = L.pool_photo(T, sid, cover="C2")
             self.assertEqual((cover.parent.name, cover.name), ("print", sid + ".png"))
