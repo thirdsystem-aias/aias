@@ -1,0 +1,1119 @@
+{
+  "phase": "v1.12 / v1.19 sensitivity S-Q (AIAS 3.0 pre-registration section 10.2, D4)",
+  "created_utc": "2026-11-29T02:22:10+00:00",
+  "definition": {
+    "map": {
+      "U+2019": "U+0027",
+      "U+2018": "U+0027"
+    },
+    "other_characters_mapped": "none"
+  },
+  "guards": {
+    "MQ_Lock": {
+      "check": "MQ_Lock",
+      "ok": true,
+      "why": [],
+      "tag": "aias-3-0-prereg-r1",
+      "commit": "2545427655a31d0a82623101e7bb5d8d3d34a1ea"
+    },
+    "deviations": {
+      "ok": true,
+      "entries": {
+        "v1.12": {
+          "ref": "origin/v1.12",
+          "locked_prefix_unchanged": true,
+          "s_q_entry_found": true,
+          "tolerance_entry_found": true
+        },
+        "v1.19": {
+          "ref": "origin/v1.19",
+          "locked_prefix_unchanged": true,
+          "s_q_entry_found": true,
+          "tolerance_entry_found": true
+        },
+        "aias_3_0": {
+          "ref": "HEAD",
+          "locked_prefix_unchanged": true,
+          "tolerance_entry_found": true
+        }
+      }
+    },
+    "coder_at_v042_tag": {
+      "tag": "v0.42-prereg-r1",
+      "blob_at_tag": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+      "pinned": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+      "match": true
+    },
+    "v112_scorer": {
+      "imported": "/Users/pablou/aias/_worktrees/aias-3.0-scorer/osf/methodology/v1_12/scripts/score_v1_12.py",
+      "git_blob": "11cded95437fd2ed30c1cdf1120b23a5a3cebe2d",
+      "sha256": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+      "manifest_sha256": [
+        "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20"
+      ],
+      "blob_at_scored_commit": "11cded95437fd2ed30c1cdf1120b23a5a3cebe2d",
+      "pinned_blob": "11cded95437fd2ed30c1cdf1120b23a5a3cebe2d",
+      "passed": true
+    }
+  },
+  "reproduction": {
+    "rule": {
+      "labels": "exact",
+      "numbers_abs_diff_lt": 0.01,
+      "coded_cells": "exact",
+      "registry": "exact"
+    },
+    "rule_source": "AIAS 3.0 DEVIATIONS Entry 1; v1.12 and v1.19 DEVIATIONS Entry 3 (Sat 2026-11-28, ex post)",
+    "coded_cells_differ": 0,
+    "registry_same": true,
+    "v112_verdicts": {
+      "compared": 2571,
+      "identical": 2477,
+      "differ_exact": 94,
+      "non_numeric_differ": 0,
+      "numbers_beyond_tolerance": 0,
+      "numbers_within_tolerance": 94,
+      "max_abs_diff": 0.004537810711995299,
+      "examples": {
+        "non_numeric": [],
+        "beyond_tolerance": [],
+        "largest_within_tolerance": [
+          [
+            ".legs.H4_Reliability.ci95_transformed[0]",
+            0.19216900495402126,
+            0.19670681566601655,
+            0.004537810711995299
+          ],
+          [
+            ".legs.H4_Reliability.ci95_rho_w[1]",
+            0.7475464040963024,
+            0.7513758624858589,
+            0.003829458389556506
+          ],
+          [
+            ".sensitivities.S5_leave_one_category_out.per_category_left_out.v0.23.rho_w.H4_Reliability",
+            0.6680555555555555,
+            0.6712905208427612,
+            0.003234965287205682
+          ],
+          [
+            ".sensitivities.S5_leave_one_category_out.rho_w_range.H4_Reliability[1]",
+            0.6680555555555555,
+            0.6712905208427612,
+            0.003234965287205682
+          ],
+          [
+            ".sensitivities.S5_leave_one_category_out.per_category_left_out.v0.21.rho_w.H4_Reliability",
+            0.43734939759036146,
+            0.44043353189196277,
+            0.0030841343016013156
+          ],
+          [
+            ".legs.H4_Reliability.ci95_rho_w[0]",
+            0.10629810517038778,
+            0.10908199643493761,
+            0.002783891264549837
+          ],
+          [
+            ".legs.H4_Reliability.ci95_transformed[1]",
+            0.8555382590521711,
+            0.8580406733856132,
+            0.0025024143334421156
+          ],
+          [
+            ".sensitivities.S5_leave_one_category_out.per_category_left_out.v0.22.rho_w.H4_Reliability",
+            0.45133587786259544,
+            0.45376569712577514,
+            0.0024298192631797
+          ],
+          [
+            ".sensitivities.S5_leave_one_category_out.per_category_left_out.v0.20.rho_w.H4_Reliability",
+            0.47232142857142856,
+            0.4745764600138601,
+            0.0022550314424315543
+          ],
+          [
+            ".legs.H4_Reliability.rho_w",
+            0.47672413793103446,
+            0.4788976797964304,
+            0.0021735418653959226
+          ]
+        ]
+      }
+    },
+    "v112_unit_table": {
+      "compared": 2800,
+      "identical": 2598,
+      "differ_exact": 202,
+      "non_numeric_differ": 0,
+      "numbers_beyond_tolerance": 0,
+      "numbers_within_tolerance": 202,
+      "max_abs_diff": 4.440892098500626e-14,
+      "examples": {
+        "non_numeric": [],
+        "beyond_tolerance": [],
+        "largest_within_tolerance": [
+          [
+            "v0.22|Toyota|cov_star_C3",
+            "2.082670177649754",
+            "2.0826701776497982",
+            4.440892098500626e-14
+          ],
+          [
+            "v0.21|NYX Professional Makeup|cov_star_B",
+            "26.767026875652633",
+            "26.76702687565259",
+            4.263256414560601e-14
+          ],
+          [
+            "v0.19|Audeze|cov_star_A",
+            "24.652043137594283",
+            "24.65204313759432",
+            3.552713678800501e-14
+          ],
+          [
+            "v0.23|S12|cov_star",
+            "15.953450037375294",
+            "15.953450037375266",
+            2.842170943040401e-14
+          ],
+          [
+            "v0.23|S12|cov_star_A4",
+            "18.228182921927804",
+            "18.228182921927775",
+            2.842170943040401e-14
+          ],
+          [
+            "v0.23|S12|cov_star_N3",
+            "15.953450037375294",
+            "15.953450037375266",
+            2.842170943040401e-14
+          ],
+          [
+            "v0.21|NYX Professional Makeup|cov_star_A",
+            "26.899158259496055",
+            "26.89915825949603",
+            2.4868995751603507e-14
+          ],
+          [
+            "v0.19|HiFiMan|cov_star_A",
+            "33.59182949952183",
+            "33.59182949952181",
+            2.1316282072803006e-14
+          ],
+          [
+            "v0.22|Honda|cov_star_B",
+            "20.96766378358137",
+            "20.967663783581347",
+            2.1316282072803006e-14
+          ],
+          [
+            "v0.22|Honda|cov_star_C3",
+            "10.948100138215032",
+            "10.948100138215011",
+            2.1316282072803006e-14
+          ]
+        ]
+      }
+    },
+    "ignored_path_leaves": [
+      "^\\.inputs\\.raw$",
+      "^\\.inputs\\.coded$",
+      "^\\.inputs\\.t4\\.",
+      "^\\.H5_ranking_source\\.file$"
+    ],
+    "examples": {
+      "coded": []
+    },
+    "v119_verdicts": {
+      "compared": 1105,
+      "identical": 1058,
+      "differ_exact": 47,
+      "non_numeric_differ": 0,
+      "numbers_beyond_tolerance": 0,
+      "numbers_within_tolerance": 47,
+      "max_abs_diff": 0.006004903695790542,
+      "examples": {
+        "non_numeric": [],
+        "beyond_tolerance": [],
+        "largest_within_tolerance": [
+          [
+            ".H32_SetSampling.per_split.2.rel",
+            0.5175394001016778,
+            0.5235443037974683,
+            0.006004903695790542
+          ],
+          [
+            ".H32_SetSampling.per_split.2.r",
+            0.34910836762688613,
+            0.35459533607681754,
+            0.005486968449931406
+          ],
+          [
+            ".H32_SetSampling.per_split.108.rel",
+            0.37135808029679257,
+            0.36669992320334116,
+            0.004658157093451409
+          ],
+          [
+            ".H32_SetSampling.per_split.100.rel",
+            0.2085309690964075,
+            0.21264032502722974,
+            0.004109355930822234
+          ],
+          [
+            ".H32_SetSampling.per_split.108.r",
+            0.22801702191508513,
+            0.2245147284401887,
+            0.003502293474896445
+          ],
+          [
+            ".H32_SetSampling.per_split.26.r",
+            0.4327788438761013,
+            0.4299425064220116,
+            0.0028363374540897324
+          ],
+          [
+            ".H32_SetSampling.per_split.26.rel",
+            0.6041111588517085,
+            0.601342367949897,
+            0.00276879090181148
+          ],
+          [
+            ".H32_SetSampling.per_split.100.r",
+            0.11640221823495733,
+            0.1189689618741506,
+            0.002566743639193264
+          ],
+          [
+            ".H32_SetSampling.per_split.0.r",
+            0.47672413793103446,
+            0.4788976797964304,
+            0.0021735418653959226
+          ],
+          [
+            ".H32_SetSampling.per_split.18.r",
+            0.4656892296573421,
+            0.4636153428108279,
+            0.002073886846514217
+          ]
+        ]
+      }
+    }
+  },
+  "counts": {
+    "raw_lines": {
+      "lines_with_U2019_or_U2018": {
+        "v0.19|gemini-4-argon": 18,
+        "v0.19|gpt-6-astra": 42,
+        "v0.20|gemini-4-argon": 42,
+        "v0.20|gpt-6-astra": 44,
+        "v0.21|gemini-4-argon": 41,
+        "v0.21|gpt-6-astra": 44,
+        "v0.22|gemini-4-argon": 35,
+        "v0.22|gpt-6-astra": 45,
+        "v0.23|gemini-4-argon": 44,
+        "v0.23|gpt-6-astra": 43
+      },
+      "total_lines_with_U2019_or_U2018": 398,
+      "other_apostrophe_like_not_mapped": {
+        "U+02BC": {
+          "characters": 0,
+          "lines": 0
+        },
+        "U+2032": {
+          "characters": 0,
+          "lines": 0
+        },
+        "U+FF07": {
+          "characters": 0,
+          "lines": 0
+        },
+        "U+201B": {
+          "characters": 0,
+          "lines": 0
+        }
+      }
+    },
+    "answers": {
+      "by_substrate_model": {
+        "v0.19|gemini-4-argon": 18,
+        "v0.19|gpt-6-astra": 42,
+        "v0.20|gemini-4-argon": 42,
+        "v0.20|gpt-6-astra": 44,
+        "v0.21|gemini-4-argon": 41,
+        "v0.21|gpt-6-astra": 44,
+        "v0.22|gemini-4-argon": 35,
+        "v0.22|gpt-6-astra": 45,
+        "v0.23|gemini-4-argon": 44,
+        "v0.23|gpt-6-astra": 43
+      },
+      "total": 398
+    }
+  },
+  "flips_summary": {
+    "n_cells_differ": 41,
+    "by_direction": {
+      "0->1": 41
+    },
+    "by_substrate_brand_model": {
+      "v0.20|Paula's Choice|gemini-4-argon": 18,
+      "v0.20|Paula's Choice|gpt-6-astra": 12,
+      "v0.21|L'Oréal Paris|gemini-4-argon": 7,
+      "v0.21|L'Oréal Paris|gpt-6-astra": 4
+    }
+  },
+  "v114_extractor_check": {
+    "status": "CHECKED (read-only; changes nothing)",
+    "rank_table_sha256": "5e6286589f26c802da17b87db47b002707225dbea3950a093d1b63a6f1a0a23d",
+    "answers_typographic_only": 30,
+    "answers_in_rank_table": 0,
+    "brand_listed_for_answer": 0,
+    "reading": "if answers_in_rank_table > brand_listed_for_answer, v1.14's extractor shares the miss",
+    "answers": [
+      {
+        "call_id": "v20|B|q1|gpt-6-astra|S0|1",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q3|gpt-6-astra|S0|1",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q4|gpt-6-astra|S0|1",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q6|gpt-6-astra|S0|1",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q3|gemini-4-argon|S0|1",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q4|gemini-4-argon|S0|1",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q6|gemini-4-argon|S0|1",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v21|B|q2|gemini-4-argon|S0|1",
+        "substrate": "v21",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v21|B|q3|gemini-4-argon|S0|1",
+        "substrate": "v21",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v21|B|q5|gemini-4-argon|S0|1",
+        "substrate": "v21",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q1|gpt-6-astra|S0|2",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q3|gpt-6-astra|S0|2",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q4|gpt-6-astra|S0|2",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q2|gemini-4-argon|S0|2",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q5|gpt-6-astra|S0|2",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q6|gpt-6-astra|S0|2",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q4|gemini-4-argon|S0|2",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q6|gemini-4-argon|S0|2",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v21|B|q2|gemini-4-argon|S0|2",
+        "substrate": "v21",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v21|B|q3|gemini-4-argon|S0|2",
+        "substrate": "v21",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q1|gpt-6-astra|S0|3",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q1|gemini-4-argon|S0|3",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q3|gpt-6-astra|S0|3",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q2|gemini-4-argon|S0|3",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q4|gpt-6-astra|S0|3",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q3|gemini-4-argon|S0|3",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q5|gpt-6-astra|S0|3",
+        "substrate": "v20",
+        "model": "gpt-6-astra",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q4|gemini-4-argon|S0|3",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v20|B|q6|gemini-4-argon|S0|3",
+        "substrate": "v20",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      },
+      {
+        "call_id": "v21|B|q3|gemini-4-argon|S0|3",
+        "substrate": "v21",
+        "model": "gemini-4-argon",
+        "in_rank_table": false,
+        "brand_listed": false
+      }
+    ]
+  },
+  "comparison": {
+    "v1_12": [
+      {
+        "test": "paper_A_verdict (GATE; never re-opened by S-Q)",
+        "primary": "PASS",
+        "SQ": "PASS",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H1_Sep_Presence",
+        "primary": "CONFIRMED",
+        "SQ": "CONFIRMED",
+        "rho_w_primary": 0.05456359946549266,
+        "rho_w_SQ": 0.12996057327235525,
+        "n_primary": 51,
+        "n_SQ": 51,
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H2_Sep_Consistency",
+        "primary": "CONFIRMED",
+        "SQ": "CONFIRMED",
+        "rho_w_primary": -0.06048392560190567,
+        "rho_w_SQ": -0.016049394946960116,
+        "n_primary": 47,
+        "n_SQ": 48,
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H3_Sep_NamingRate",
+        "primary": "CONFIRMED",
+        "SQ": "CONFIRMED",
+        "rho_w_primary": 0.045567118021088024,
+        "rho_w_SQ": 0.13577806470118686,
+        "n_primary": 51,
+        "n_SQ": 51,
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H4_Reliability",
+        "primary": "CONFIRMED",
+        "SQ": "CONFIRMED",
+        "rho_w_primary": 0.47672413793103446,
+        "rho_w_SQ": 0.4799372059819208,
+        "n_primary": 42,
+        "n_SQ": 43,
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H5_Sep_Ranking",
+        "primary": "CONFIRMED",
+        "SQ": "CONFIRMED",
+        "rho_w_primary": -0.06315964764321841,
+        "rho_w_SQ": -0.046683217823248385,
+        "n_primary": 47,
+        "n_SQ": 47,
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H6_Sep_Sentiment",
+        "primary": "INACTIVE",
+        "SQ": "INACTIVE",
+        "rho_w_primary": null,
+        "rho_w_SQ": null,
+        "n_primary": null,
+        "n_SQ": null,
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H7_Sep_Presence_Legacy",
+        "primary": "CONFIRMED",
+        "SQ": "CONFIRMED",
+        "rho_w_primary": -0.019930662253270913,
+        "rho_w_SQ": 0.030892526492569912,
+        "n_primary": 51,
+        "n_SQ": 51,
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H8_Panel_Replication",
+        "primary": "CONFIRMED",
+        "SQ": "CONFIRMED",
+        "rho_w_primary": 0.8534653465346534,
+        "rho_w_SQ": 0.8297029702970297,
+        "n_primary": 51,
+        "n_SQ": 51,
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "MC_Situation",
+        "primary": true,
+        "SQ": true,
+        "same_label": true,
+        "flag": ""
+      }
+    ],
+    "v1_19": [
+      {
+        "test": "H32_CueType",
+        "primary": "CONFIRMED",
+        "SQ": "CONFIRMED",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H32_SetSampling",
+        "primary": "MARGINAL",
+        "SQ": "MARGINAL",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H34_Defunct_Occupancy",
+        "primary": "UNDETERMINED",
+        "SQ": "UNDETERMINED",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H34_Floor_BeyondPresence",
+        "primary": "FALSIFIED",
+        "SQ": "FALSIFIED",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H34_Floor_Signature",
+        "primary": "FALSIFIED",
+        "SQ": "FALSIFIED",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H35_IL_Coverage",
+        "primary": "UNDETERMINED",
+        "SQ": "UNDETERMINED",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H35_IL_CueType",
+        "primary": "UNDETERMINED",
+        "SQ": "UNDETERMINED",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H35_IL_Robust_cell",
+        "primary": "UNDETERMINED",
+        "SQ": "UNDETERMINED",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H36_Profile_Replication",
+        "primary": "FALSIFIED",
+        "SQ": "FALSIFIED",
+        "same_label": true,
+        "flag": ""
+      },
+      {
+        "test": "H36_Typology_cell",
+        "primary": "NO TYPOLOGY (profiles do not replicate); structure reported descriptively",
+        "SQ": "NO TYPOLOGY (profiles do not replicate); structure reported descriptively",
+        "same_label": true,
+        "flag": ""
+      }
+    ],
+    "all_labels_same": true
+  },
+  "H7_note": "H7's legacy comparator is kept as published (no locked S-Q table of t3)",
+  "outputs": {
+    "coded_SQ": "directory",
+    "v112_verdicts_SQ.json": "1900ab7a687c3d44048d1afd45219a0ae38ca8292a5dfb2e42e75e28dd4d4471",
+    "v112_unit_table_SQ.csv": "7f206a3ced7474720facbc9525b539c65ecbb54445a0dbd6894de909658fcab8",
+    "v119_verdicts_SQ.json": "b1e2e7d1a3717e9e25a9cf12952ace05fa15b970516c1f90672fa0898757aba2",
+    "flips_v1_12_SQ.json": "1a0ea82360f407259d4653987239d8ac6ae0fdf8fa31e9d14876ad28826834c3"
+  },
+  "inputs_read": {
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/methodology/v1_12/data/v112_raw.jsonl": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/methodology/v1_12/data/v112_raw.jsonl",
+      "git_blob": "47990d4d66cf267a91d4c81f5d72b77b01d916ad",
+      "sha256": "e23b66526b8e745a1d59098c2389daefbd07cc40e6bd271424a0eb7117106c11",
+      "bytes": 3338930
+    },
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/methodology/v1_12/prereg/probes_v1_12.jsonl": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/methodology/v1_12/prereg/probes_v1_12.jsonl",
+      "git_blob": "4f94cf05f732560589a838270f4adb823ce9199a",
+      "sha256": "79fc981b8ce38bb35c05f4cf475adc734c5727f537039f7b3746b3cd23c9349e",
+      "bytes": 24451
+    },
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/methodology/v1_12/data/coded/v112_mentions.csv": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/methodology/v1_12/data/coded/v112_mentions.csv",
+      "git_blob": "548c6485c5a24bb842fb25809be6dbf00155ed74",
+      "sha256": "f40dfd27ff9a192d382b893e2bd67a7c8bef262bbfe90ea655c70a7bc211f006",
+      "bytes": 1634838
+    },
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/methodology/v1_12/data/coded/registry_v1_12.json": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/methodology/v1_12/data/coded/registry_v1_12.json",
+      "git_blob": "459c45374a175c98adb434b976d9fb3351119451",
+      "sha256": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+      "bytes": 3252
+    },
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/methodology/v1_12/v112_verdicts.json": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/methodology/v1_12/v112_verdicts.json",
+      "git_blob": "2868620df0937043b5b6d7e7a885817caea2141b",
+      "sha256": "0c70bde10c7cbd79209f791e1447e8508d7bae66d911dae3bb12808ffa87c992",
+      "bytes": 99294
+    },
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/methodology/v1_12/v112_unit_table.csv": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/methodology/v1_12/v112_unit_table.csv",
+      "git_blob": "4855abd30f4a0eb1b980f558a16bd15d440ca1fc",
+      "sha256": "06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0",
+      "bytes": 27211
+    },
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/methodology/v1_12/anchor/parity_P1_v1_12.json": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/methodology/v1_12/anchor/parity_P1_v1_12.json",
+      "git_blob": "845c4924473daa4302b1394ed6dbce89e4f57596",
+      "sha256": "257a203d2370b85af8f2b4ce3cd08c6874f9301970a40d0ecb25694839fdbfd1",
+      "bytes": 3295
+    },
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/methodology/v1_12/anchor/mc_brandfree_v1_12.json": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/methodology/v1_12/anchor/mc_brandfree_v1_12.json",
+      "git_blob": "f5969373aabdaa87419dfdb8c9e2b41676f58b0f",
+      "sha256": "326b2644f5461f11ccaec403ec92702ead158a96336765054637bdcfa20cf3bd",
+      "bytes": 4494
+    },
+    "949be61e01dfad9773e43b0855dc33e9de3cc852:osf/aias_2_0/aias_2_0_profiles.csv": {
+      "ref": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+      "path": "osf/aias_2_0/aias_2_0_profiles.csv",
+      "git_blob": "d5652ad454c9c9d554c9f2ef658acefd8b6e83af",
+      "sha256": "022ef56ecad9ddb60ad9ce0a2129698fd84ee9656630500e30b05f1e4b7e8c6e",
+      "bytes": 16540
+    },
+    "3129674a6c2cca64e56cd0f6696e9ab21b385a9a:osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json": {
+      "ref": "3129674a6c2cca64e56cd0f6696e9ab21b385a9a",
+      "commit": "3129674a6c2cca64e56cd0f6696e9ab21b385a9a",
+      "path": "osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json",
+      "git_blob": "7264c410d5921c5989fb2b4a9cdbe592243373c3",
+      "sha256": "4de97fea86fd7c74f990ba4bdecd43c19aa52afc60278676624374a164f68e2f",
+      "bytes": 61333
+    },
+    "3129674a6c2cca64e56cd0f6696e9ab21b385a9a:osf/methodology/v1_14/outputs/stage1/rank_table_t4_v1_14.csv": {
+      "ref": "3129674a6c2cca64e56cd0f6696e9ab21b385a9a",
+      "commit": "3129674a6c2cca64e56cd0f6696e9ab21b385a9a",
+      "path": "osf/methodology/v1_14/outputs/stage1/rank_table_t4_v1_14.csv",
+      "git_blob": "061cabb2b8e86a4153ac627673ba7a3b86351315",
+      "sha256": "5e6286589f26c802da17b87db47b002707225dbea3950a093d1b63a6f1a0a23d",
+      "bytes": 654879
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/t4_raw.jsonl": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/t4_raw.jsonl",
+      "git_blob": "26de00942a0bc4f27c3506f1d5f7be895cd6a4aa",
+      "sha256": "f3109091f51af7899098d83a1d7b2080a26a06824caa5f6fc0486f3d6196d4bf",
+      "bytes": 5356607
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v19_phase_a.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v19_phase_a.csv",
+      "git_blob": "e1d8005826d9236352523b140a5f7a8a84409cff",
+      "sha256": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5",
+      "bytes": 5531
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v19_phase_b.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v19_phase_b.csv",
+      "git_blob": "7fb571b51eac6e408eb4e48440b07bd9aa4b3ad7",
+      "sha256": "347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0",
+      "bytes": 203365
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v20_phase_a.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v20_phase_a.csv",
+      "git_blob": "5b44cef6f63cc590ad3074a4799cfdbba4846150",
+      "sha256": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d",
+      "bytes": 6811
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v20_phase_b.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v20_phase_b.csv",
+      "git_blob": "5f765d9853c94bc0456531615a1bf384a3a65cdf",
+      "sha256": "4e431c5a114d7e3fd45caa93ee17de0924ee999570d6ae89c45a1bb3f33ef0f1",
+      "bytes": 193285
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v21_phase_a.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v21_phase_a.csv",
+      "git_blob": "99cf93cc7478b780170a8f27198e04753b8768b2",
+      "sha256": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d",
+      "bytes": 7028
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v21_phase_b.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v21_phase_b.csv",
+      "git_blob": "feb9d5f6297f98d6cff35b2f2237660b53dfc733",
+      "sha256": "2f24958d8ebd1a248d1ee5a887247c34d7130f010f201f183e9eb240eedd3b26",
+      "bytes": 200953
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v22_phase_a.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v22_phase_a.csv",
+      "git_blob": "f627bddc9342fadb188e0c9339b34dc62bd08928",
+      "sha256": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+      "bytes": 6590
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v22_phase_b.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v22_phase_b.csv",
+      "git_blob": "8dc39b9d39645658bf4786ff96258dd040a84126",
+      "sha256": "eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68",
+      "bytes": 185185
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v23_phase_a.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v23_phase_a.csv",
+      "git_blob": "696e53af0627a5e5e523c96267238908fb39f3a8",
+      "sha256": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e",
+      "bytes": 5360
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/data/coded/v23_phase_b.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v23_phase_b.csv",
+      "git_blob": "7f379235ecdc851f62acf14f15d0b63b68389bbb",
+      "sha256": "1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2",
+      "bytes": 190153
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/v42_brand_table.csv": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/v42_brand_table.csv",
+      "git_blob": "2cb9a8993c4225ddbd03a917656fec9d17dd2a9d",
+      "sha256": "792e14addb7ad1ef03a147ee16cee56e82cfecd58030d2e8e3cf3e3ea255af7f",
+      "bytes": 25258
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/v42_verdicts.json": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/v42_verdicts.json",
+      "git_blob": "e7a996dfb8065a6a9665a99291c671e2e404339d",
+      "sha256": "b5094ced5013315ca34d7d4a74a85d969f859f9707bc6bd3594334ee1fdb9f6e",
+      "bytes": 27884
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv",
+      "git_blob": "e1d8005826d9236352523b140a5f7a8a84409cff",
+      "sha256": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5",
+      "bytes": 5531
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv",
+      "git_blob": "7fb571b51eac6e408eb4e48440b07bd9aa4b3ad7",
+      "sha256": "347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0",
+      "bytes": 203365
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv",
+      "git_blob": "5b44cef6f63cc590ad3074a4799cfdbba4846150",
+      "sha256": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d",
+      "bytes": 6811
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv",
+      "git_blob": "68f0ca886f7c3a8fbaf51a2b4392b8bc82e3a520",
+      "sha256": "cb1ce3e622d0f9f50e28d2eca6348cc3665f269161ade7bb0bdf55ee5242a7ef",
+      "bytes": 193285
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv",
+      "git_blob": "99cf93cc7478b780170a8f27198e04753b8768b2",
+      "sha256": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d",
+      "bytes": 7028
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv",
+      "git_blob": "f5cc6edbbc655aec04dcf4f86774c0716f728aa7",
+      "sha256": "dce842329236a56d1e62e0ef63758cd3725f0d02ea4c734e585dafd26e5c4028",
+      "bytes": 200953
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv",
+      "git_blob": "f627bddc9342fadb188e0c9339b34dc62bd08928",
+      "sha256": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+      "bytes": 6590
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv",
+      "git_blob": "8dc39b9d39645658bf4786ff96258dd040a84126",
+      "sha256": "eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68",
+      "bytes": 185185
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv",
+      "git_blob": "696e53af0627a5e5e523c96267238908fb39f3a8",
+      "sha256": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e",
+      "bytes": 5360
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv",
+      "git_blob": "7f379235ecdc851f62acf14f15d0b63b68389bbb",
+      "sha256": "1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2",
+      "bytes": 190153
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/v42_brand_table_SQ.csv": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/v42_brand_table_SQ.csv",
+      "git_blob": "5961dcdd963739aed36b44640e5e7a6613cd19fb",
+      "sha256": "de8559cbe21db91e8922337c7ab5bdfaa7d1d2325f6bbe0870e6abcd812a5c4d",
+      "bytes": 25319
+    },
+    "47f174810946401862b02de3ebe8f6f1f7c8d3e6:osf/v45/sensitivity/t4_SQ/v42_verdicts_SQ.json": {
+      "ref": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "commit": "47f174810946401862b02de3ebe8f6f1f7c8d3e6",
+      "path": "osf/v45/sensitivity/t4_SQ/v42_verdicts_SQ.json",
+      "git_blob": "f5040b2e03df4bcfc2914df9488e529f591599d6",
+      "sha256": "093825a90d42c1117a923586d210246969dabb0a748f0be73cdd13cdbbc57162",
+      "bytes": 27865
+    },
+    "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06:osf/methodology/v1_19/scripts/score_v1_19.py": {
+      "ref": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
+      "commit": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
+      "path": "osf/methodology/v1_19/scripts/score_v1_19.py",
+      "git_blob": "4e35c74ad2268c63996a740f664e1b7c30b1f409",
+      "sha256": "7bbf6b1cc22aa26ed2892c07cab930c4497515c06b54261c5b3365c19b2c4242",
+      "bytes": 70013
+    },
+    "v1.12-prereg-r1:osf/methodology/v1_12/prereg/LOCK_MANIFEST_v1_12.sha256": {
+      "ref": "v1.12-prereg-r1",
+      "commit": "49efc473a63f415b9ae3eaa86811ca62fd81b91a",
+      "path": "osf/methodology/v1_12/prereg/LOCK_MANIFEST_v1_12.sha256",
+      "git_blob": "28e9a43be7ae9accb43f0aeb1660837609aec481",
+      "sha256": "7961a77ca069973afb6d74d2e0f0acd77e0ac74b92ba5b8ae79e015417b009f8",
+      "bytes": 4003
+    },
+    "v1.19-prereg-r1:osf/methodology/v1_19/prereg/LOCK_MANIFEST_v1_19.sha256": {
+      "ref": "v1.19-prereg-r1",
+      "commit": "4bc4ce4f859cff9528f60dd0621af097c0c2cae6",
+      "path": "osf/methodology/v1_19/prereg/LOCK_MANIFEST_v1_19.sha256",
+      "git_blob": "1071e5f578e76c9d46d1b7113ff4b9bbd885e8dc",
+      "sha256": "ee05e17d31172b9094fcf344415d917c1f47825e63a6e7b21bc6d20313231d5b",
+      "bytes": 2489
+    },
+    "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06:osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv": {
+      "ref": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
+      "commit": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
+      "path": "osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv",
+      "git_blob": "59383faf9a26fdffa10083441cd3d660208f3508",
+      "sha256": "9b67e89231f4cab8ef6916a04acb886e8bab723fe71f4b308f9406938cb873cb",
+      "bytes": 4163
+    },
+    "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06:osf/methodology/v1_19/outputs/v119_verdicts.json": {
+      "ref": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
+      "commit": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
+      "path": "osf/methodology/v1_19/outputs/v119_verdicts.json",
+      "git_blob": "233e916d6d8a43fc72544ae5df988bc403166322",
+      "sha256": "bf363060e4e90aed81c918544f561b43f387b5e41ef20d08d4844dc2d2176776",
+      "bytes": 42657
+    },
+    "31c64c64656b7b0393eca49e5d10384744475dd9:osf/v42/prereg/probes_v0_42.jsonl": {
+      "ref": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/prereg/probes_v0_42.jsonl",
+      "git_blob": "e9da93caaa5e2c4947dc268c6a0340e0279f014c",
+      "sha256": "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa",
+      "bytes": 57058
+    },
+    "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06:osf/methodology/v1_7/data/v1_7_cpc.csv": {
+      "ref": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
+      "commit": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
+      "path": "osf/methodology/v1_7/data/v1_7_cpc.csv",
+      "git_blob": "b26d87595e53660e5053e10f94e577af11c15c38",
+      "sha256": "45009bceb164c545f8ba9cc010d8de0548120d087fa7637e6599d9b1d0ffbb8e",
+      "bytes": 11774
+    }
+  }
+}

@@ -1,0 +1,645 @@
+{
+  "n_cells_differ": 41,
+  "by_direction": {
+    "0->1": 41
+  },
+  "by_substrate_brand_model": {
+    "v0.20|Paula's Choice|gemini-4-argon": 18,
+    "v0.20|Paula's Choice|gpt-6-astra": 12,
+    "v0.21|L'Oréal Paris|gemini-4-argon": 7,
+    "v0.21|L'Oréal Paris|gpt-6-astra": 4
+  },
+  "cells": [
+    {
+      "call_id": "v0.20|SK-C0|gemini-4-argon|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-C0",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-C0|gpt-6-astra|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-C0",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-C0|gpt-6-astra|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-C0",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-C0|gpt-6-astra|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-C0",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-FEEL-A|gemini-4-argon|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-FEEL-A",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-FEEL-A|gemini-4-argon|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-FEEL-A",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-FEEL-A|gpt-6-astra|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-FEEL-A",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-FEEL-A|gpt-6-astra|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-FEEL-A",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-FEEL-A|gpt-6-astra|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-FEEL-A",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHAT-B|gemini-4-argon|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHAT-B",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHAT-B|gemini-4-argon|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHAT-B",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHAT-B|gemini-4-argon|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHAT-B",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHEN-B|gemini-4-argon|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHEN-B",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHEN-B|gemini-4-argon|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHEN-B",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHEN-B|gpt-6-astra|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHEN-B",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHEN-B|gpt-6-astra|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHEN-B",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHEN-B|gpt-6-astra|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHEN-B",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHERE-B|gemini-4-argon|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHERE-B",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHERE-B|gemini-4-argon|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHERE-B",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHERE-B|gemini-4-argon|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHERE-B",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHERE-B|gpt-6-astra|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHERE-B",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHERE-B|gpt-6-astra|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHERE-B",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHERE-B|gpt-6-astra|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHERE-B",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHILE-A|gemini-4-argon|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHILE-A",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHILE-A|gemini-4-argon|S0|2",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHILE-A",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHILE-A|gemini-4-argon|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHILE-A",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHILE-B|gemini-4-argon|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHILE-B",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHILE-B|gemini-4-argon|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHILE-B",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHY-A|gemini-4-argon|S0|1",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHY-A",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.20|SK-WHY-A|gemini-4-argon|S0|3",
+      "substrate": "v0.20",
+      "brand": "Paula's Choice",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "SK-WHY-A",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-C0|gemini-4-argon|S0|1",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-C0",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-C0|gemini-4-argon|S0|2",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-C0",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-C0|gpt-6-astra|S0|1",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-C0",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-FEEL-A|gemini-4-argon|S0|2",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-FEEL-A",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-FEEL-A|gemini-4-argon|S0|3",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-FEEL-A",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-WHAT-A|gpt-6-astra|S0|3",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-WHAT-A",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-WHERE-B|gemini-4-argon|S0|2",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-WHERE-B",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-WHERE-B|gemini-4-argon|S0|3",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-WHERE-B",
+      "run": 3,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-WHY-A|gemini-4-argon|S0|1",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gemini-4-argon",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-WHY-A",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-WHY-A|gpt-6-astra|S0|1",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-WHY-A",
+      "run": 1,
+      "primary": 0,
+      "SQ": 1
+    },
+    {
+      "call_id": "v0.21|CO-WHY-A|gpt-6-astra|S0|2",
+      "substrate": "v0.21",
+      "brand": "L'Oréal Paris",
+      "model": "gpt-6-astra",
+      "panels": [
+        "N3",
+        "C3",
+        "A4"
+      ],
+      "cep": "CO-WHY-A",
+      "run": 2,
+      "primary": 0,
+      "SQ": 1
+    }
+  ],
+  "answers_with_U2019_or_U2018": {
+    "by_substrate_model": {
+      "v0.19|gemini-4-argon": 18,
+      "v0.19|gpt-6-astra": 42,
+      "v0.20|gemini-4-argon": 42,
+      "v0.20|gpt-6-astra": 44,
+      "v0.21|gemini-4-argon": 41,
+      "v0.21|gpt-6-astra": 44,
+      "v0.22|gemini-4-argon": 35,
+      "v0.22|gpt-6-astra": 45,
+      "v0.23|gemini-4-argon": 44,
+      "v0.23|gpt-6-astra": 43
+    },
+    "total": 398
+  },
+  "definition": "S-Q: U+2019/U+2018 -> U+0027 in the answer text, then v0.42's coder unchanged (10.2)"
+}
