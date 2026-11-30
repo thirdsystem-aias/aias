@@ -489,7 +489,7 @@ def make_t5_calls(rng, keys, first_call=None, served_mismatch=0):
 
 def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=None, cov_shr_tamper=False,
               t5_first_call=None, lock_text=PREREG_TEXT, late_stage1=False, t5_served_mismatch=0,
-              t5_pi_tamper=False, anchor_style="files", anchor_tamper=False):
+              t5_pi_tamper=False, anchor_style="files", anchor_tamper=False, preview_pg_rho=0.2):
     """Scratch repository: synthetic t4 S1 answers, v1.13-style verdicts computed with v1.13's own functions, v1.12 /
     AIAS 3.0 / v0.45 / v1.22 files with the configured paths, a locked pre-registration tag and anchor."""
     root = Path(tmp)
@@ -626,8 +626,13 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=Non
         "results": {"HB2": {"rho_pw": 0.61, "n": 38}}})
     if not late_stage1:
         _put(root, cfg["v1.22"]["stage1"], stage1)
-    _put(root, cfg["preview"]["results"], json.dumps({"K": ["P", "C", "Cov"], "descriptive_marginal_pairs": {
-        "PxG": {"rho": 0.2, "n": 40, "verdict": "CONFIRMED"}, "CovxG": {"rho": -0.3, "n": 33, "verdict": "MARGINAL"}}}))
+    # the Preview's results file as its --run writes it: K at the top, its tests under "structure" (N29)
+    _put(root, cfg["preview"]["results"], json.dumps({
+        "phase": "AIAS 6.0 Preview", "K": ["P", "C", "Cov"], "structure": {
+            "K": ["P", "C", "Cov"], "S_tests": {"PxC": {"rho": 0.1, "n": 80, "verdict": "CONFIRMED"}},
+            "descriptive_marginal_pairs": {
+                "PxG": {"rho": preview_pg_rho, "n": 40, "verdict": "CONFIRMED"},
+                "CovxG": {"rho": -0.3, "n": 33, "verdict": "MARGINAL"}}}}))
     _git(root, "add", "-A")
     _git(root, "commit", "-q", "-m", "synthetic inputs")
     _git(root, "tag", "inputs")
@@ -964,6 +969,26 @@ class TestPreregCommitPinned(unittest.TestCase):
             with self.assertRaises(S.Refused) as cm:
                 S.run("calibration", root, cfg, n_perm=10, n_boot=10)
             self.assertIn("MQ_Lock", str(cm.exception))
+
+
+class TestN29PreviewNesting(unittest.TestCase):
+    def test_rows_read_under_structure_and_flat(self):
+        rows = {"PxG": {"rho": 0.2, "n": 40, "verdict": "CONFIRMED"}, "CxG": {"rho": 0.1, "n": 40, "verdict": "CONFIRMED"}}
+        nested = S.preview_rows({"K": ["P", "C"], "structure": {"K": ["P", "C"], "S_tests": {},
+                                                                "descriptive_marginal_pairs": rows}})
+        flat = S.preview_rows({"K": ["P", "C"], "descriptive_marginal_pairs": rows})
+        self.assertEqual([r["pair"] for r in nested["rows"]], ["CxG", "PxG"])
+        self.assertEqual(nested["rows"], flat["rows"])
+        none = S.preview_rows({"K": ["P", "C"], "structure": {"H_Structure": {}}})
+        self.assertFalse(none["issued"])
+
+    def test_class_C_from_a_nested_preview_row_in_a_run(self):
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d, preview_pg_rho=0.62)
+            dis = S.run("dissociation", root, cfg, n_perm=10, n_boot=10)
+            self.assertTrue(dis["G4_preview_rows"]["issued"])
+            self.assertEqual(len(dis["G4_preview_rows"]["rows"]), 2)
+            self.assertEqual(dis["class"]["class"], "C")
 
 
 class TestN28AnchorSchema(unittest.TestCase):
