@@ -470,10 +470,11 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
             name = leg["name"]
             label, said, kind = VV.leg_words(name)
             sym = "$\\rho$" if kind == "stab" else "$\\rho_w$"
-            rs, ns, rr = [], [], []
+            rs, ns, rr, raw = [], [], [], []
             for i, (cond, rho, n, prho, pn) in enumerate(leg["stats"]):
                 if rho is None:
                     continue
+                raw.append(abs(float(rho)))
                 r = val.put(f"LEG_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r3)
                 rr.append(val.put(f"LEGR_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r2m)
                           + (f" with {cond}" if cond else ""))
@@ -485,13 +486,15 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
             t = (label + ": " if label else "") + esc(name)
             if rs:
                 t += f", {sym} = {VV.joinand(rs)}" + (f", $n$ = {VV.joinand(ns)}" if ns else "")
+            S_ = scorer()
             bar = (f"under the {VV.r2(stab_bar)} stability bar" if (kind == "stab" and m == "R" and stab_bar)
-                   else "between the two bars" if kind == "sep" else "")
+                   else "between the two bars" if (kind == "sep" and raw and all(
+                       S_.SEP_CONF < x < S_.SEP_FALS for x in raw)) else "")
             if bar and kind == "stab":
                 t += f", {bar}"
             parts.append(t)
             if said:
-                c = "its scores " + said
+                c = said
                 if rr:
                     c += f" (rank correlation {VV.joinand(rr)}" + (f", {bar})" if bar else ")")
                 clauses.append(c)
@@ -500,7 +503,8 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                  ["components", m], [n for n in val.vals if n.startswith(f"LEG_{m}_")])
         if states[m] == "MARGINAL":
             report_review.append(f"{VV.NAME[m]} is under review: " + (
-                f"in its own study {VV.joinand(clauses)}." if clauses else "its own study's gate was MARGINAL."))
+                f"in its own study its scores {VV.joinand(clauses)}." if clauses else
+                "its own study's gate was MARGINAL."))
             review_nums += [n for n in val.vals if n.startswith(f"LEGR_{m}_")]
     if states["S"] == "MARGINAL":
         report_review.append("Sentiment is under review: its own study's primary tests read as MARGINAL.")
@@ -721,7 +725,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
             lean_d = (f"yet on these data the brands that carry a full profile do not lean to well-named brands (median "
                       f"Presence {um} against {am}). Sensitivity SD (§3.9) shows what the restriction does.")
             lean_l = ("Every rating floor requires a brand to be named. On these data the complete-profile set does "
-                      "not lean to well-named brands (§3.8), but the same rule could make it lean on other data.")
+                      "not lean to well-named brands (§3.8); on other data the same rule could make it lean.")
         else:
             ukt = "The median Presence of the set could not be compared with that of all units (D9)."
             lean_d = lean_l = None
