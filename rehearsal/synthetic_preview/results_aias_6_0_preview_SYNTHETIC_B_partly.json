@@ -1,0 +1,674 @@
+{
+ "SYNTHETIC": true,
+ "phase": "AIAS 6.0 Preview",
+ "prereg_tag": "aias-6-0-preview-prereg-r1",
+ "note": "SYNTHETIC rehearsal file in the results schema of score_aias_6_0_preview.py (598990b); built from its synthetic() world; NOT the Preview's results",
+ "K": [
+  "P",
+  "C",
+  "R",
+  "S",
+  "Cov",
+  "G"
+ ],
+ "structure": {
+  "phase": "AIAS 6.0 Preview",
+  "prereg_tag": "aias-6-0-preview-prereg-r1",
+  "K": [
+   "P",
+   "C",
+   "R",
+   "S",
+   "Cov",
+   "G"
+  ],
+  "gate_states": {
+   "P": "PASS",
+   "C": "PASS",
+   "R": "PASS_RETEST_PENDING",
+   "S": "PASS_AI_JUDGED",
+   "Cov": "PASS",
+   "G": "PASS"
+  },
+  "labels": {
+   "R": "provisional; retest pending",
+   "S": "provisional; AI-judged, human-label check pending",
+   "Cov": "provisional",
+   "G": "provisional"
+  },
+  "S_tests": {
+   "PxC": {
+    "pair": [
+     "P",
+     "C"
+    ],
+    "rho": -0.15036162923486868,
+    "n": 71,
+    "categories": 5,
+    "p_perm": 0.24550898203592814,
+    "perm_seed": 600001,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "PxR": {
+    "pair": [
+     "P",
+     "R"
+    ],
+    "rho": 0.040585009140767826,
+    "n": 71,
+    "categories": 5,
+    "p_perm": 0.7524950099800399,
+    "perm_seed": 600002,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "PxS": {
+    "pair": [
+     "P",
+     "S"
+    ],
+    "rho": -0.10035335689045936,
+    "n": 71,
+    "categories": 5,
+    "p_perm": 0.42714570858283435,
+    "perm_seed": 600004,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "PxCov": {
+    "pair": [
+     "P",
+     "Cov"
+    ],
+    "rho": 0.35728542914171657,
+    "n": 63,
+    "categories": 5,
+    "p_perm": 0.007984031936127744,
+    "perm_seed": 600007,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "MARGINAL",
+    "source": "Preview"
+   },
+   "PxG": {
+    "pair": [
+     "P",
+     "G"
+    ],
+    "rho": 0.055305202785743544,
+    "n": 69,
+    "categories": 5,
+    "p_perm": 0.6966067864271457,
+    "perm_seed": 600011,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CxR": {
+    "pair": [
+     "C",
+     "R"
+    ],
+    "rho": 0.012903225806451613,
+    "n": 63,
+    "categories": 5,
+    "p_perm": 0.9341317365269461,
+    "perm_seed": 600003,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CxS": {
+    "pair": [
+     "C",
+     "S"
+    ],
+    "rho": 0.1091358024691358,
+    "n": 64,
+    "categories": 5,
+    "p_perm": 0.47305389221556887,
+    "perm_seed": 600005,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CxCov": {
+    "pair": [
+     "C",
+     "Cov"
+    ],
+    "rho": -0.14161490683229813,
+    "n": 59,
+    "categories": 5,
+    "p_perm": 0.29740518962075846,
+    "perm_seed": 600008,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CxG": {
+    "pair": [
+     "C",
+     "G"
+    ],
+    "rho": -0.16161616161616163,
+    "n": 64,
+    "categories": 5,
+    "p_perm": 0.25748502994011974,
+    "perm_seed": 600012,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "RxS": {
+    "pair": [
+     "R",
+     "S"
+    ],
+    "rho": -0.08117913832199547,
+    "n": 66,
+    "categories": 5,
+    "p_perm": 0.5548902195608783,
+    "perm_seed": 600006,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "RxCov": {
+    "pair": [
+     "R",
+     "Cov"
+    ],
+    "rho": 0.023894862604540025,
+    "n": 60,
+    "categories": 5,
+    "p_perm": 0.8762475049900199,
+    "perm_seed": 600009,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "RxG": {
+    "pair": [
+     "R",
+     "G"
+    ],
+    "rho": -0.17373737373737375,
+    "n": 64,
+    "categories": 5,
+    "p_perm": 0.20758483033932135,
+    "perm_seed": 600013,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "SxCov": {
+    "pair": [
+     "S",
+     "Cov"
+    ],
+    "rho": 0.05309734513274336,
+    "n": 61,
+    "categories": 5,
+    "p_perm": 0.720558882235529,
+    "perm_seed": 600010,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "SxG": {
+    "pair": [
+     "S",
+     "G"
+    ],
+    "rho": 0.25252525252525254,
+    "n": 64,
+    "categories": 5,
+    "p_perm": 0.07385229540918163,
+    "perm_seed": 600014,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CovxG": {
+    "pair": [
+     "Cov",
+     "G"
+    ],
+    "rho": 0.08528111181301326,
+    "n": 59,
+    "categories": 5,
+    "p_perm": 0.5489021956087824,
+    "perm_seed": 600015,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   }
+  },
+  "H_PC_N3": "CONFIRMED",
+  "U_K": {
+   "n": 58,
+   "units": [
+    [
+     "v0.19",
+     "B01"
+    ],
+    [
+     "v0.19",
+     "B02"
+    ],
+    [
+     "v0.19",
+     "B05"
+    ],
+    [
+     "v0.19",
+     "B07"
+    ],
+    [
+     "v0.19",
+     "B09"
+    ],
+    [
+     "v0.19",
+     "B11"
+    ],
+    [
+     "v0.19",
+     "B12"
+    ],
+    [
+     "v0.19",
+     "B13"
+    ],
+    [
+     "v0.19",
+     "B15"
+    ],
+    [
+     "v0.20",
+     "B00"
+    ],
+    [
+     "v0.20",
+     "B03"
+    ],
+    [
+     "v0.20",
+     "B06"
+    ],
+    [
+     "v0.20",
+     "B08"
+    ],
+    [
+     "v0.20",
+     "B10"
+    ],
+    [
+     "v0.20",
+     "B11"
+    ],
+    [
+     "v0.20",
+     "B13"
+    ],
+    [
+     "v0.20",
+     "B14"
+    ],
+    [
+     "v0.20",
+     "B15"
+    ],
+    [
+     "v0.20",
+     "B16"
+    ],
+    [
+     "v0.20",
+     "B17"
+    ],
+    [
+     "v0.20",
+     "B19"
+    ],
+    [
+     "v0.21",
+     "B00"
+    ],
+    [
+     "v0.21",
+     "B01"
+    ],
+    [
+     "v0.21",
+     "B03"
+    ],
+    [
+     "v0.21",
+     "B05"
+    ],
+    [
+     "v0.21",
+     "B06"
+    ],
+    [
+     "v0.21",
+     "B07"
+    ],
+    [
+     "v0.21",
+     "B08"
+    ],
+    [
+     "v0.21",
+     "B12"
+    ],
+    [
+     "v0.21",
+     "B15"
+    ],
+    [
+     "v0.21",
+     "B16"
+    ],
+    [
+     "v0.21",
+     "B17"
+    ],
+    [
+     "v0.21",
+     "B19"
+    ],
+    [
+     "v0.21",
+     "B20"
+    ],
+    [
+     "v0.21",
+     "B23"
+    ],
+    [
+     "v0.22",
+     "B04"
+    ],
+    [
+     "v0.22",
+     "B06"
+    ],
+    [
+     "v0.22",
+     "B07"
+    ],
+    [
+     "v0.22",
+     "B09"
+    ],
+    [
+     "v0.22",
+     "B12"
+    ],
+    [
+     "v0.22",
+     "B13"
+    ],
+    [
+     "v0.22",
+     "B14"
+    ],
+    [
+     "v0.22",
+     "B19"
+    ],
+    [
+     "v0.23",
+     "B00"
+    ],
+    [
+     "v0.23",
+     "B02"
+    ],
+    [
+     "v0.23",
+     "B03"
+    ],
+    [
+     "v0.23",
+     "B04"
+    ],
+    [
+     "v0.23",
+     "B06"
+    ],
+    [
+     "v0.23",
+     "B08"
+    ],
+    [
+     "v0.23",
+     "B10"
+    ],
+    [
+     "v0.23",
+     "B11"
+    ],
+    [
+     "v0.23",
+     "B12"
+    ],
+    [
+     "v0.23",
+     "B13"
+    ],
+    [
+     "v0.23",
+     "B14"
+    ],
+    [
+     "v0.23",
+     "B15"
+    ],
+    [
+     "v0.23",
+     "B18"
+    ],
+    [
+     "v0.23",
+     "B21"
+    ],
+    [
+     "v0.23",
+     "B22"
+    ]
+   ]
+  },
+  "I_tests": {
+   "C": {
+    "target": "C",
+    "predecessors": [
+     "P"
+    ],
+    "n": 71,
+    "categories": 5,
+    "R2": 0.02260861954616422,
+    "R2_adj": 0.007571829077643755,
+    "R_adj": 0.08701625754790741,
+    "p_perm": 0.2894211576846307,
+    "perm_seed": 600021,
+    "verdict": "CONFIRMED"
+   },
+   "R": {
+    "target": "R",
+    "predecessors": [
+     "P",
+     "C"
+    ],
+    "n": 63,
+    "categories": 5,
+    "R2": 0.0027162501414653706,
+    "R2_adj": -0.032901026639196695,
+    "R_adj": 0.0,
+    "p_perm": 0.9341317365269461,
+    "perm_seed": 600022,
+    "verdict": "CONFIRMED"
+   },
+   "S": {
+    "target": "S",
+    "predecessors": [
+     "P",
+     "C",
+     "R"
+    ],
+    "n": 62,
+    "categories": 5,
+    "R2": 0.006247081948301592,
+    "R2_adj": -0.04896141349901506,
+    "R_adj": 0.0,
+    "p_perm": 0.9660678642714571,
+    "perm_seed": 600023,
+    "verdict": "CONFIRMED"
+   },
+   "Cov": {
+    "target": "Cov",
+    "predecessors": [
+     "P",
+     "C",
+     "R",
+     "S"
+    ],
+    "n": 58,
+    "categories": 5,
+    "R2": 0.10579893216788583,
+    "R2_adj": 0.032802926630570384,
+    "R_adj": 0.1811157823895267,
+    "p_perm": 0.34331337325349304,
+    "perm_seed": 600024,
+    "verdict": "CONFIRMED"
+   },
+   "G": {
+    "target": "G",
+    "predecessors": [
+     "P",
+     "C",
+     "R",
+     "S",
+     "Cov"
+    ],
+    "n": 58,
+    "categories": 5,
+    "R2": 0.13306749461985212,
+    "R2_adj": 0.04276202530942008,
+    "R_adj": 0.20678980949123213,
+    "p_perm": 0.24151696606786427,
+    "perm_seed": 600025,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "status": {
+   "P": "DISTINCT",
+   "C": "DISTINCT",
+   "R": "DISTINCT",
+   "S": "DISTINCT",
+   "Cov": "PARTLY DISTINCT",
+   "G": "DISTINCT"
+  },
+  "H_Structure": {
+   "verdict": "PARTIAL",
+   "k": 6,
+   "d": 6,
+   "u": 0,
+   "by_status": {
+    "DISTINCT": [
+     "P",
+     "C",
+     "R",
+     "S",
+     "G"
+    ],
+    "PARTLY DISTINCT": [
+     "Cov"
+    ],
+    "NOT DISTINCT": [],
+    "UNDETERMINED": []
+   }
+  },
+  "wording_class": "B",
+  "descriptive_marginal_pairs": {},
+  "composite_check": {
+   "rho_A_P": 0.7036437246963563,
+   "K2_passes": true,
+   "K3_dA": 10.761636406490759,
+   "K3_dP_plus_5": 12.570712113094302,
+   "K3_passes": true,
+   "n_low": 25,
+   "n_never": 26,
+   "adopted": false,
+   "floor_set": {
+    "n": 58,
+    "rho_A_P": 0.3833887043189369,
+    "K2_passes": true
+   },
+   "variance_shares_U_K": {
+    "P": 0.13036157219269368,
+    "C": 0.18932115997434124,
+    "R": 0.1919769214494034,
+    "S": 0.23576228271184146,
+    "Cov": 0.16144717996916128,
+    "G": 0.09113088370255903
+   },
+   "K1_passes": true,
+   "H_Structure": "PARTIAL",
+   "H_PC_N3": "CONFIRMED"
+  },
+  "DRY_RUN": "SYNTHETIC rehearsal (seed 601001, Cov overlap on P w=0.3); not program data"
+ }
+}

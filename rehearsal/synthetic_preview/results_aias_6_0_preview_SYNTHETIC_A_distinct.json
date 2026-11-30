@@ -1,0 +1,705 @@
+{
+ "SYNTHETIC": true,
+ "phase": "AIAS 6.0 Preview",
+ "prereg_tag": "aias-6-0-preview-prereg-r1",
+ "note": "SYNTHETIC rehearsal file in the results schema of score_aias_6_0_preview.py (598990b); built from its synthetic() world; NOT the Preview's results",
+ "K": [
+  "P",
+  "C",
+  "R",
+  "S",
+  "Cov",
+  "G"
+ ],
+ "structure": {
+  "phase": "AIAS 6.0 Preview",
+  "prereg_tag": "aias-6-0-preview-prereg-r1",
+  "K": [
+   "P",
+   "C",
+   "R",
+   "S",
+   "Cov",
+   "G"
+  ],
+  "gate_states": {
+   "P": "PASS",
+   "C": "PASS",
+   "R": "PASS_RETEST_PENDING",
+   "S": "PASS_AI_JUDGED",
+   "Cov": "PASS",
+   "G": "PASS"
+  },
+  "labels": {
+   "R": "provisional; retest pending",
+   "S": "provisional; AI-judged, human-label check pending",
+   "Cov": "provisional",
+   "G": "provisional"
+  },
+  "S_tests": {
+   "PxC": {
+    "pair": [
+     "P",
+     "C"
+    ],
+    "rho": -0.09954751131221719,
+    "n": 82,
+    "categories": 5,
+    "p_perm": 0.40718562874251496,
+    "perm_seed": 600001,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "PxR": {
+    "pair": [
+     "P",
+     "R"
+    ],
+    "rho": -0.026385224274406333,
+    "n": 80,
+    "categories": 5,
+    "p_perm": 0.8423153692614771,
+    "perm_seed": 600002,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "PxS": {
+    "pair": [
+     "P",
+     "S"
+    ],
+    "rho": 0.17833089311859443,
+    "n": 77,
+    "categories": 5,
+    "p_perm": 0.1596806387225549,
+    "perm_seed": 600004,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "PxCov": {
+    "pair": [
+     "P",
+     "Cov"
+    ],
+    "rho": 0.03858267716535433,
+    "n": 70,
+    "categories": 5,
+    "p_perm": 0.7644710578842315,
+    "perm_seed": 600007,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "PxG": {
+    "pair": [
+     "P",
+     "G"
+    ],
+    "rho": 0.06235565819861432,
+    "n": 76,
+    "categories": 5,
+    "p_perm": 0.6347305389221557,
+    "perm_seed": 600011,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CxR": {
+    "pair": [
+     "C",
+     "R"
+    ],
+    "rho": -0.23564110524681775,
+    "n": 76,
+    "categories": 5,
+    "p_perm": 0.0658682634730539,
+    "perm_seed": 600003,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CxS": {
+    "pair": [
+     "C",
+     "S"
+    ],
+    "rho": 0.11315610088616224,
+    "n": 74,
+    "categories": 5,
+    "p_perm": 0.3852295409181637,
+    "perm_seed": 600005,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CxCov": {
+    "pair": [
+     "C",
+     "Cov"
+    ],
+    "rho": -0.011023622047244094,
+    "n": 70,
+    "categories": 5,
+    "p_perm": 0.9401197604790419,
+    "perm_seed": 600008,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CxG": {
+    "pair": [
+     "C",
+     "G"
+    ],
+    "rho": -0.03861517976031957,
+    "n": 73,
+    "categories": 5,
+    "p_perm": 0.7744510978043913,
+    "perm_seed": 600012,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "RxS": {
+    "pair": [
+     "R",
+     "S"
+    ],
+    "rho": -0.16883942766295706,
+    "n": 74,
+    "categories": 5,
+    "p_perm": 0.20159680638722555,
+    "perm_seed": 600006,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "RxCov": {
+    "pair": [
+     "R",
+     "Cov"
+    ],
+    "rho": -0.031496062992125984,
+    "n": 70,
+    "categories": 5,
+    "p_perm": 0.8023952095808383,
+    "perm_seed": 600009,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "RxG": {
+    "pair": [
+     "R",
+     "G"
+    ],
+    "rho": -0.11307086614173228,
+    "n": 74,
+    "categories": 5,
+    "p_perm": 0.36127744510978044,
+    "perm_seed": 600013,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "SxCov": {
+    "pair": [
+     "S",
+     "Cov"
+    ],
+    "rho": 0.16889848812095032,
+    "n": 68,
+    "categories": 5,
+    "p_perm": 0.2055888223552894,
+    "perm_seed": 600010,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "SxG": {
+    "pair": [
+     "S",
+     "G"
+    ],
+    "rho": 0.14354230900993492,
+    "n": 72,
+    "categories": 5,
+    "p_perm": 0.249500998003992,
+    "perm_seed": 600014,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   },
+   "CovxG": {
+    "pair": [
+     "Cov",
+     "G"
+    ],
+    "rho": 0.08295122967903293,
+    "n": 68,
+    "categories": 5,
+    "p_perm": 0.5449101796407185,
+    "perm_seed": 600015,
+    "ci90": [
+     null,
+     null
+    ],
+    "verdict": "CONFIRMED",
+    "source": "Preview"
+   }
+  },
+  "H_PC_N3": "CONFIRMED",
+  "U_K": {
+   "n": 66,
+   "units": [
+    [
+     "v0.19",
+     "B00"
+    ],
+    [
+     "v0.19",
+     "B01"
+    ],
+    [
+     "v0.19",
+     "B02"
+    ],
+    [
+     "v0.19",
+     "B05"
+    ],
+    [
+     "v0.19",
+     "B09"
+    ],
+    [
+     "v0.19",
+     "B10"
+    ],
+    [
+     "v0.19",
+     "B11"
+    ],
+    [
+     "v0.19",
+     "B13"
+    ],
+    [
+     "v0.20",
+     "B00"
+    ],
+    [
+     "v0.20",
+     "B05"
+    ],
+    [
+     "v0.20",
+     "B07"
+    ],
+    [
+     "v0.20",
+     "B08"
+    ],
+    [
+     "v0.20",
+     "B09"
+    ],
+    [
+     "v0.20",
+     "B13"
+    ],
+    [
+     "v0.20",
+     "B15"
+    ],
+    [
+     "v0.20",
+     "B16"
+    ],
+    [
+     "v0.20",
+     "B18"
+    ],
+    [
+     "v0.20",
+     "B19"
+    ],
+    [
+     "v0.20",
+     "B20"
+    ],
+    [
+     "v0.20",
+     "B22"
+    ],
+    [
+     "v0.20",
+     "B23"
+    ],
+    [
+     "v0.21",
+     "B00"
+    ],
+    [
+     "v0.21",
+     "B03"
+    ],
+    [
+     "v0.21",
+     "B06"
+    ],
+    [
+     "v0.21",
+     "B07"
+    ],
+    [
+     "v0.21",
+     "B08"
+    ],
+    [
+     "v0.21",
+     "B12"
+    ],
+    [
+     "v0.21",
+     "B13"
+    ],
+    [
+     "v0.21",
+     "B14"
+    ],
+    [
+     "v0.21",
+     "B15"
+    ],
+    [
+     "v0.21",
+     "B17"
+    ],
+    [
+     "v0.21",
+     "B18"
+    ],
+    [
+     "v0.21",
+     "B21"
+    ],
+    [
+     "v0.21",
+     "B22"
+    ],
+    [
+     "v0.22",
+     "B00"
+    ],
+    [
+     "v0.22",
+     "B03"
+    ],
+    [
+     "v0.22",
+     "B04"
+    ],
+    [
+     "v0.22",
+     "B05"
+    ],
+    [
+     "v0.22",
+     "B06"
+    ],
+    [
+     "v0.22",
+     "B08"
+    ],
+    [
+     "v0.22",
+     "B10"
+    ],
+    [
+     "v0.22",
+     "B11"
+    ],
+    [
+     "v0.22",
+     "B13"
+    ],
+    [
+     "v0.22",
+     "B15"
+    ],
+    [
+     "v0.22",
+     "B19"
+    ],
+    [
+     "v0.22",
+     "B20"
+    ],
+    [
+     "v0.22",
+     "B21"
+    ],
+    [
+     "v0.22",
+     "B22"
+    ],
+    [
+     "v0.22",
+     "B23"
+    ],
+    [
+     "v0.23",
+     "B00"
+    ],
+    [
+     "v0.23",
+     "B01"
+    ],
+    [
+     "v0.23",
+     "B02"
+    ],
+    [
+     "v0.23",
+     "B03"
+    ],
+    [
+     "v0.23",
+     "B04"
+    ],
+    [
+     "v0.23",
+     "B05"
+    ],
+    [
+     "v0.23",
+     "B07"
+    ],
+    [
+     "v0.23",
+     "B08"
+    ],
+    [
+     "v0.23",
+     "B11"
+    ],
+    [
+     "v0.23",
+     "B12"
+    ],
+    [
+     "v0.23",
+     "B13"
+    ],
+    [
+     "v0.23",
+     "B14"
+    ],
+    [
+     "v0.23",
+     "B15"
+    ],
+    [
+     "v0.23",
+     "B18"
+    ],
+    [
+     "v0.23",
+     "B19"
+    ],
+    [
+     "v0.23",
+     "B22"
+    ],
+    [
+     "v0.23",
+     "B23"
+    ]
+   ]
+  },
+  "I_tests": {
+   "C": {
+    "target": "C",
+    "predecessors": [
+     "P"
+    ],
+    "n": 82,
+    "categories": 5,
+    "R2": 0.009909707008456059,
+    "R2_adj": -0.003117796846695775,
+    "R_adj": 0.0,
+    "p_perm": 0.35728542914171657,
+    "perm_seed": 600021,
+    "verdict": "CONFIRMED"
+   },
+   "R": {
+    "target": "R",
+    "predecessors": [
+     "P",
+     "C"
+    ],
+    "n": 76,
+    "categories": 5,
+    "R2": 0.059023220950233046,
+    "R2_adj": 0.03174853170241376,
+    "R_adj": 0.1781811766220376,
+    "p_perm": 0.1437125748502994,
+    "perm_seed": 600022,
+    "verdict": "CONFIRMED"
+   },
+   "S": {
+    "target": "S",
+    "predecessors": [
+     "P",
+     "C",
+     "R"
+    ],
+    "n": 72,
+    "categories": 5,
+    "R2": 0.05842586655185522,
+    "R2_adj": 0.014289579046473433,
+    "R_adj": 0.11953902729432524,
+    "p_perm": 0.3013972055888224,
+    "perm_seed": 600023,
+    "verdict": "CONFIRMED"
+   },
+   "Cov": {
+    "target": "Cov",
+    "predecessors": [
+     "P",
+     "C",
+     "R",
+     "S"
+    ],
+    "n": 68,
+    "categories": 5,
+    "R2": 0.035419655587557664,
+    "R2_adj": -0.029975621999726698,
+    "R_adj": 0.0,
+    "p_perm": 0.7305389221556886,
+    "perm_seed": 600024,
+    "verdict": "CONFIRMED"
+   },
+   "G": {
+    "target": "G",
+    "predecessors": [
+     "P",
+     "C",
+     "R",
+     "S",
+     "Cov"
+    ],
+    "n": 66,
+    "categories": 5,
+    "R2": 0.07169757692818735,
+    "R2_adj": -0.01118656798893869,
+    "R_adj": 0.0,
+    "p_perm": 0.5748502994011976,
+    "perm_seed": 600025,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "status": {
+   "P": "DISTINCT",
+   "C": "DISTINCT",
+   "R": "DISTINCT",
+   "S": "DISTINCT",
+   "Cov": "DISTINCT",
+   "G": "DISTINCT"
+  },
+  "H_Structure": {
+   "verdict": "CONFIRMED",
+   "k": 6,
+   "d": 6,
+   "u": 0,
+   "by_status": {
+    "DISTINCT": [
+     "P",
+     "C",
+     "R",
+     "S",
+     "Cov",
+     "G"
+    ],
+    "PARTLY DISTINCT": [],
+    "NOT DISTINCT": [],
+    "UNDETERMINED": []
+   }
+  },
+  "wording_class": "A",
+  "descriptive_marginal_pairs": {},
+  "composite_check": {
+   "rho_A_P": 0.6461538461538462,
+   "K2_passes": true,
+   "K3_dA": 12.209884518003527,
+   "K3_dP_plus_5": 16.81483811760142,
+   "K3_passes": true,
+   "n_low": 21,
+   "n_never": 25,
+   "adopted": false,
+   "floor_set": {
+    "n": 66,
+    "rho_A_P": 0.37751371115173676,
+    "K2_passes": true
+   },
+   "variance_shares_U_K": {
+    "P": 0.15152979324394514,
+    "C": 0.12485310447933358,
+    "R": 0.09466740360651237,
+    "S": 0.23809337641816805,
+    "Cov": 0.24190699322802464,
+    "G": 0.14894932902401634
+   },
+   "K1_passes": true,
+   "H_Structure": "CONFIRMED",
+   "H_PC_N3": "CONFIRMED"
+  },
+  "DRY_RUN": "SYNTHETIC rehearsal (seed 600999, Cov overlap on P w=0.0); not program data"
+ }
+}
