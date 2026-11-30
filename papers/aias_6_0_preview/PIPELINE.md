@@ -21,6 +21,7 @@ The paper names the marginal leg of a MARGINAL part from the part's own record. 
 ```
 cd <worktree that ran the scorer>; O=osf/aias_6_0_preview/outputs; mkdir -p $O/components
 git show <v1.14 ref>:osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json > $O/components/stage1_v1_14.json
+git show <v1.14 ref>:osf/methodology/v1_14/outputs/stage2/stage2_v1_14.json > $O/components/stage2_v1_14.json   # when Stage 2 exists
 git show <v1.12 ref>:osf/methodology/v1_12/v112_verdicts.json > $O/components/v112_verdicts.json
 git show <v1.13 ref>:osf/methodology/v1_13/v1_13_verdicts.json > $O/components/v1_13_verdicts.json
 ```
