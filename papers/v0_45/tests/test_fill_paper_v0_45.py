@@ -18,8 +18,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE.parents[2] / "reports"))
+os.environ.setdefault("AIAS_ROOT", str(HERE.parents[2]))
 import fill_paper_v0_45 as F  # noqa: E402
 import brief_v0_45_content as BC  # noqa: E402
+import build_brief_v0_45 as BB  # noqa: E402
 
 CASE = Path(os.environ.get("T5_CASE_DIR", Path.home() / "aias/_worktrees/_runner_tmp/t5r/caseA"))
 FACTS = {"MONTH": "December 2026", "DEPOSIT": "ec6wh/v45", "G2": "G2 sentence.", "DEVIATIONS": []}
@@ -32,8 +34,8 @@ def base():
             "j1": json.loads((CASE / "extras/SYNTHETIC_j1.json").read_text())}
 
 
-def run(srcs, synthetic=True):
-    vals, cases, flags, prov = F.compute(srcs, FACTS, synthetic, "/tmp/figs", "SYNTHETIC")
+def run(srcs, synthetic=True, facts=None, budget_state=None):
+    vals, cases, flags, prov = F.compute(srcs, facts or FACTS, synthetic, "/tmp/figs", "SYNTHETIC", budget_state)
     return F.render(F.TEMPLATE.read_text(encoding="utf-8"), vals, cases, flags), cases, prov
 
 
@@ -51,6 +53,12 @@ def variant(pres=None, drift=None, phi=None, search=None, sq_diff=False, drop_mo
                 H["H_Stab_Drift"]["reason"] = "fewer than 2 N3 models retained at both waves"
             elif drift == "UNDETERMINED_PAIR":
                 H["H_Stab_Drift"]["reason"] = "gpt-6-astra: a run pair has no computable rho_pw"
+            else:
+                H["H_Stab_Drift"]["within"] = 0.25
+        elif drift.startswith("PARTIAL"):
+            H["H_Stab_Drift"]["verdict"] = "PARTIAL"
+            H["H_Stab_Drift"]["p_exact"] = 0.01 if drift == "PARTIAL_MOVED" else 0.30
+            H["H_Stab_Drift"]["SR"] = 0.85
         else:
             H["H_Stab_Drift"]["verdict"] = drift
     if phi:
@@ -58,6 +66,8 @@ def variant(pres=None, drift=None, phi=None, search=None, sq_diff=False, drop_mo
             H["H_Stab_Consistency"]["verdict"] = "UNDETERMINED"
             if phi == "UNDETERMINED_PANEL":
                 H["H_Stab_Consistency"]["reason"] = "phi needs all three N3 models at both waves (section 5.4)"
+            else:
+                H["H_Stab_Consistency"]["n"] = 30
         else:
             H["H_Stab_Consistency"]["verdict"] = phi
     if search:
@@ -86,7 +96,8 @@ class TestFill(unittest.TestCase):
         for p in ("CONFIRMED", "PARTIAL", "FALSIFIED", "UNDETERMINED"):
             variants.append(variant(pres=p))
             variants.append(variant(search=p))
-        for d_ in ("CONFIRMED", "PARTIAL", "FALSIFIED", "UNDETERMINED_NOISE", "UNDETERMINED_PANEL", "UNDETERMINED_PAIR"):
+        for d_ in ("CONFIRMED", "PARTIAL_MOVED", "PARTIAL_OPEN", "FALSIFIED", "UNDETERMINED_NOISE", "UNDETERMINED_PANEL",
+                   "UNDETERMINED_PAIR"):
             variants.append(variant(drift=d_))
             variants.append(variant(pres="CONFIRMED", drift=d_))
         for ph in ("CONFIRMED", "PARTIAL", "FALSIFIED", "UNDETERMINED_FLOOR", "UNDETERMINED_PANEL"):
@@ -136,16 +147,146 @@ class TestFill(unittest.TestCase):
         self.assertNotIn("Samsung", body[body.index("## Funding"):])
 
     def test_brief_text_covers_every_headline(self):
-        for k in ("HOLD", "HOLD_MOVED", "HOLD_NODRIFT", "PARTIAL", "BROKE", "UNDET"):
+        for k in ("HOLD", "HOLD_MOVED", "HOLD_MOVED_OPEN", "HOLD_NODRIFT", "PARTIAL", "BROKE", "UNDET"):
             for table in (BC.TITLES, BC.STANDFIRST, BC.FOUND, BC.MEANS):
                 self.assertIn(k, table)
         for k in ("CONFIRMED", "PARTIAL", "FALSIFIED", "UNDET"):
             self.assertIn(k, BC.FOUND_PHI)
         prose = json.dumps([BC.TITLES, BC.STANDFIRST, BC.FOUND, BC.FOUND_PHI, BC.MEANS, BC.HOW, BC.NOTES_P1,
-                            BC.NOTES_P2, BC.NUMBERS, BC.DISCLOSURES, BC.FOUND_SEARCH], ensure_ascii=False)
-        prose = re.sub(r'"(CONFIRMED|PARTIAL|FALSIFIED|UNDET|HOLD|HOLD_MOVED|HOLD_NODRIFT|BROKE)":', "", prose)
+                            BC.NOTES_P2, BC.NUMBERS, BC.DISCLOSURES, BC.FOUND_SEARCH, BC.FOUND_SEARCH_NOT_SENT,
+                            BC.DRIFT_TILE_SOURCE], ensure_ascii=False)
+        prose = re.sub(r'"(CONFIRMED|PARTIAL|FALSIFIED|UNDET|HOLD|HOLD_MOVED|HOLD_MOVED_OPEN|HOLD_NODRIFT|BROKE|READ|'
+                       r'NOISE|OTHER)":', "", prose)
+        for claim in ("comes from the models themselves", "changes inside the models"):
+            self.assertNotIn(claim, prose)
         for word in ("CONFIRMED", "FALSIFIED", "H_Stab", "Samsung", "\u2014"):
             self.assertNotIn(word, prose)
+
+    # ---------------------------------------------------------------- Fable review (r1) conditionals
+    def test_drift_partial_split_on_p(self):
+        body, cases, _ = run(variant(pres="CONFIRMED", drift="PARTIAL_OPEN"))
+        self.assertEqual(cases["CASE_DRIFT"], "PARTIAL_OPEN")
+        self.assertIn("so movement beyond run-to-run noise is not ruled out", body)
+        self.assertNotIn("still found more movement", body)
+        body, cases, _ = run(variant(pres="CONFIRMED", drift="PARTIAL_MOVED"))
+        self.assertEqual(cases["CASE_DRIFT"], "PARTIAL_MOVED")
+        self.assertIn("still found more movement", body)
+        self.assertNotIn("is not ruled out", body)
+        body, _, _ = run(variant(pres="PARTIAL", drift="PARTIAL_OPEN"))
+        self.assertIn("did not clear its no-drift rule either", body)
+
+    def test_consistency_sentence_follows_its_own_verdict(self):
+        for pres in ("CONFIRMED", "PARTIAL", "FALSIFIED"):
+            for phi in ("PARTIAL", "FALSIFIED", "UNDETERMINED_PANEL"):
+                body, _, _ = run(variant(pres=pres, phi=phi))
+                disc = body[body.index("# 4. Discussion"):body.index("# 5. Limitations")]
+                self.assertNotIn("Consistency kept its brand order", disc)
+                self.assertNotIn("both parts", disc)
+        body, _, _ = run(variant(pres="PARTIAL", phi="CONFIRMED"))
+        disc = body[body.index("# 4. Discussion"):body.index("# 5. Limitations")]
+        self.assertIn("Consistency kept its brand order (§3.3).", disc)
+        self.assertNotIn("also", disc.split("Consistency kept")[1][:40])
+
+    def test_fallbacks_refuse_when_no_rule_fits(self):
+        s = variant(drift="UNDETERMINED_NOISE")
+        s["v"]["verdicts"]["H_Stab_Drift"]["within"] = 0.5
+        with self.assertRaises(F.FillError):
+            run(s)
+        s = variant(phi="UNDETERMINED_FLOOR")
+        s["v"]["verdicts"]["H_Stab_Consistency"]["n"] = 80
+        with self.assertRaises(F.FillError):
+            run(s)
+        body, _, _ = run(variant(phi="UNDETERMINED_PANEL"))
+        self.assertIn("at least one was dropped", body)
+
+    def test_presence_partial_above_bar_without_significance_refuses(self):
+        s = variant(pres="PARTIAL")
+        s["v"]["verdicts"]["H_Stab_Presence"].update(rho=0.75, p_perm=0.08)
+        with self.assertRaises(F.FillError):
+            run(s)
+
+    def test_sq_differs_in_abstract_and_plural(self):
+        body, _, _ = run(variant(sq_diff=True))
+        abstract = body[body.index("# Abstract"):body.index("**Keywords:**")]
+        self.assertIn("coding-sensitive", abstract)
+        self.assertIn("so that test is reported", body)
+        s = variant(sq_diff=True)
+        for t in s["sq"]["tests"][:2]:
+            t["same_verdict"] = False
+        body, _, _ = run(s)
+        self.assertIn("the labels of", body)
+        self.assertIn("so those tests are reported", body)
+
+    def test_ranking_pending_and_carried(self):
+        body, _, _ = run(variant(ranking={"verdict": "PENDING", "reason": "not supplied"}))
+        self.assertIn("not yet available", body)
+        self.assertIn("| Ranking | pending | v1.14 Stage 2 `H3_Retest_Reliability`: not yet available |",
+                      re.sub(r" +", " ", body))
+        body, _, _ = run(variant())
+        sha = base()["v"]["parts"]["Ranking"]["sha256"]
+        self.assertIn(sha, body)
+
+    def test_budget_gap_panel_and_judge_slots(self):
+        body, _, _ = run(variant())
+        self.assertIn("The budget guard recorded no pause or stop, and every design call was sent", body)
+        s = variant(search="UNDETERMINED")
+        pmc = s["v"]["manipulation_checks_t5"]["MC_Complete"]["per_model_condition"]
+        for m in F.MODELS:
+            pmc[f"{m}|S1"]["calls"] = 30
+        facts = dict(FACTS, BUDGET_EVENTS=["a projection pause after search-on run 1 was not approved"])
+        body, _, _ = run(s, facts=facts, budget_state={"approvals": {"past_80": {"note": "x"}}})
+        self.assertIn("180 search-on calls were not sent after a budget stop", body)
+        self.assertIn("180 design calls were not sent (all search-on)", body)
+        self.assertIn("approved continuing past the US$80 pause", body)
+        s = variant()
+        s["v"]["manipulation_checks_t5"]["MC_Gap"]["pass"] = False
+        self.assertIn("outside that range and is flagged", run(s)[0])
+        s = variant(drift="CONFIRMED")
+        s["v"]["verdicts"]["H_Stab_Drift"]["panel"] = "reduced panel"
+        s["v"]["verdicts"]["H_Stab_Search_Presence"]["panel"] = "reduced panel"
+        body = run(s)[0]
+        self.assertIn("so the exact test enumerated", body)
+        self.assertIn("kept in the search-on condition at both waves", body)
+        s = variant()
+        s["v"]["verdicts"]["H_Stab_Presence"]["P_alongside"]["v23_t4_codes"] = "v0.42 Sonnet 4.5 codes (mixed judges; flagged)"
+        body = run(s)[0]
+        self.assertNotIn("one judge at both waves", body)
+        self.assertIn("P mixes the two judges' codes", body)
+
+    def test_real_mode_needs_budget_events(self):
+        with tempfile.TemporaryDirectory() as td:
+            facts = Path(td) / "f.json"
+            facts.write_text(json.dumps(FACTS))
+            with self.assertRaises(F.FillError):
+                F.main(["--verdicts", str(CASE / "_score/v45_verdicts.json"), "--sq-dir", str(CASE / "sq"),
+                        "--j1", str(CASE / "extras/SYNTHETIC_j1.json"), "--facts", str(facts),
+                        "--out", str(Path(td) / "x.md")])
+
+    def _brief(self, s):
+        with tempfile.TemporaryDirectory() as td:
+            vp = Path(td) / "v.json"
+            vp.write_text(json.dumps(s["v"]))
+            (Path(td) / "sq").mkdir()
+            (Path(td) / "sq/comparison_SQ.json").write_text(json.dumps(s["sq"]))
+            return BB.load(vp, Path(td) / "sq")
+
+    def test_brief_drift_tile_and_variants(self):
+        _, v, head, _, _ = self._brief(variant(drift="UNDETERMINED_NOISE"))
+        self.assertEqual(v.vals["DRIFT_TILE"], "n/a")
+        self.assertEqual(v.vals["DRIFT_TILE_SOURCE"], "runs varied too much to read this number")
+        _, v, head, _, _ = self._brief(variant(drift="CONFIRMED"))
+        self.assertEqual(v.vals["DRIFT_TILE"], v.vals["DRIFT_SR"])
+        _, v, head, _, _ = self._brief(variant(pres="CONFIRMED", drift="PARTIAL_OPEN"))
+        self.assertEqual(head, "HOLD_MOVED_OPEN")
+        self.assertTrue(BC.TITLES[head].endswith("with some movement not ruled out"))
+        _, v, head, _, _ = self._brief(variant(pres="CONFIRMED", drift="PARTIAL_MOVED"))
+        self.assertEqual(head, "HOLD_MOVED")
+        s = variant(sq_diff=True)
+        for t in s["sq"]["tests"][:2]:
+            t["same_verdict"] = False
+        _, v, _, _, _ = self._brief(s)
+        self.assertIn("two results' labels", v.vals["SQ_WORD"])
+        self.assertEqual(self._brief(variant())[1].vals["BRANDS"], "112")
 
 
 if __name__ == "__main__":

@@ -14,7 +14,10 @@ Inputs
   --sq-dir    osf/v45/sensitivity/out              (quotes_v0_45.py --t5: comparison_SQ.json, flips_t5_SQ.json)
   --j1        osf/v45/data/judge_parity_J1_v0_45.json
   --facts     a small JSON of build facts the scorer does not hold: MONTH, DEPOSIT, G2 (the test-run line),
-              DEVIATIONS (list of entry titles after Entry 2, may be empty)
+              DEVIATIONS (list of entry titles after Entry 2, may be empty), BUDGET_EVENTS (list of the budget
+              guard's pauses and stops from the collection log, in words, may be empty; required in real mode,
+              because budget_v0_45.Ledger writes only approvals to the state file)
+  --budget-state osf/v45/data/t5_budget_state.json (approvals; absent = none recorded)
   --fig-dir   where scripts/build_charts_v45.py wrote fig_01/fig_02
 Real mode refuses: synthetic verdicts; prereg_tag != v0.45-prereg-r1; the tag missing here; the OSF anchor not
 naming the tag's commit; MC_Probe_Parity or G3 not passed; no S-Q comparison.
@@ -245,7 +248,7 @@ def why_presence(h, cond):
     return "its statistic was undefined on the data"
 
 
-def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
+def compute(srcs, facts, synthetic, fig_dir, prereg_commit, budget_state=None):
     V = Val(srcs)
     d = srcs["v"]
     H = d["verdicts"]
@@ -255,22 +258,48 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
     cases["CASE_PRES"] = hp["verdict"]
     cases["CASE_SEARCH"] = hs["verdict"]
     if hc["verdict"] == "UNDETERMINED":
-        cases["CASE_PHI"] = "UNDETERMINED_PANEL" if hc.get("reason") else "UNDETERMINED_FLOOR"
+        if hc.get("reason"):
+            cases["CASE_PHI"] = "UNDETERMINED_PANEL"
+        elif isinstance(hc.get("n"), (int, float)) and hc["n"] < 40:
+            cases["CASE_PHI"] = "UNDETERMINED_FLOOR"
+        else:
+            raise FillError(f"H_Stab_Consistency UNDETERMINED with no reason and n = {hc.get('n')} (not < 40): "
+                            "no template sentence fits")
     else:
         cases["CASE_PHI"] = hc["verdict"]
     if hd["verdict"] == "UNDETERMINED":
         r = hd.get("reason", "")
-        cases["CASE_DRIFT"] = ("UNDETERMINED_PAIR" if "run pair" in r else "UNDETERMINED_PANEL") if r else "UNDETERMINED_NOISE"
+        if r:
+            cases["CASE_DRIFT"] = "UNDETERMINED_PAIR" if "run pair" in r else "UNDETERMINED_PANEL"
+        elif isinstance(hd.get("within"), (int, float)) and hd["within"] < 0.30:
+            cases["CASE_DRIFT"] = "UNDETERMINED_NOISE"
+        else:
+            raise FillError(f"H_Stab_Drift UNDETERMINED with no reason and within = {hd.get('within')} (not < 0.30): "
+                            "no template sentence fits")
+    elif hd["verdict"] == "PARTIAL":
+        # prereg 2.4: PARTIAL is either p < .05 with SR >= 0.75 (movement detected) or p >= .05 with SR < 0.90
+        # (no-drift rule not cleared: movement not ruled out); the two need different sentences
+        if not isinstance(hd.get("p_exact"), (int, float)):
+            raise FillError("H_Stab_Drift PARTIAL without p_exact")
+        cases["CASE_DRIFT"] = "PARTIAL_MOVED" if hd["p_exact"] < 0.05 else "PARTIAL_OPEN"
     else:
         cases["CASE_DRIFT"] = hd["verdict"]
+    if (hp["verdict"] == "PARTIAL" and isinstance(hp.get("rho"), (int, float)) and hp["rho"] >= 0.70
+            and isinstance(hp.get("p_perm"), (int, float)) and hp["p_perm"] >= 0.05):
+        raise FillError(f"H_Stab_Presence PARTIAL with rho = {hp['rho']:.3f} >= 0.70 and p = {hp['p_perm']:.3f} >= .05: "
+                        "the PARTIAL sentences (paper and brief) say the order fell short of 0.70; write this case "
+                        "by hand")
     cases["HEADLINE"] = headline(hp["verdict"], hd["verdict"])
     sq = srcs.get("sq")
     cases["CASE_SQ"] = ("SAME" if sq["all_verdicts_same"] else "DIFFERS")
     flags["PRES_REDUCED"] = hp.get("panel") == "reduced panel"
     flags["PRES_HAS"] = hp["verdict"] != "UNDETERMINED"
+    flags["DRIFT_REDUCED"] = hd.get("panel") == "reduced panel"
+    flags["S_REDUCED"] = hs.get("panel") == "reduced panel" and hs["verdict"] != "UNDETERMINED"
+    flags["GAP_OUT"] = d["manipulation_checks_t5"]["MC_Gap"].get("pass") is False
     # ------------------------------------------------ front matter and facts
     vals.update({"MONTH": facts["MONTH"], "DEPOSIT": facts["DEPOSIT"], "PREREG_TAG": d["prereg_tag"],
-                 "PREREG_COMMIT": prereg_commit, "CASE_ID": str((d.get("rehearsal_case") or {}).get("case", "")),
+                 "PREREG_COMMIT": prereg_commit, "CASE_ID": str((d.get("rehearsal_case") or {}).get("case", "")).replace("*", "\\*"),
                  "CASE_DESC": str((d.get("rehearsal_case") or {}).get("description", "")).replace("%", "\\%"),
                  "FIG_SYN": " SYNTHETIC REHEARSAL, NOT RESULTS." if synthetic else ""})
     devs = facts.get("DEVIATIONS") or []
@@ -310,6 +339,29 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
     vals["BUDGET_USD"] = V.f("v", MC + ["MC_Budget", "t5_calls_usd"], f2)
     vals["RESERVE_USD"] = V.f("v", MC + ["MC_Budget", "judge_reserve_usd"], f2)
     vals["CAP_USD"] = V.f("v", MC + ["MC_Budget", "cap_usd"], lambda x: f"{x:.0f}")
+    # MC_Budget (prereg 2.7): every pause, approval and stop, with the calls not sent
+    pmc = d["manipulation_checks_t5"]["MC_Complete"].get("per_model_condition") or {}
+    not_sent = {c: sum(max(0, int(x.get("expected", 0)) - int(x.get("calls", 0)))
+                       for k, x in pmc.items() if k.endswith("|" + c)) for c in ("S0", "S1")}
+    n_ns = not_sent["S0"] + not_sent["S1"]
+    for c, n in (("all", n_ns), ("S1", not_sent["S1"])):
+        V.prov.append({"text": fint(n), "source": "v", "path": f"manipulation_checks_t5/MC_Complete/per_model_condition"
+                       f" ({c}): sum(expected - calls)", "raw": n, "fmt": "fint"})
+    events = [str(e).rstrip(".") for e in (facts.get("BUDGET_EVENTS") or [])]
+    appr = (budget_state or {}).get("approvals") or {}
+    events += [{"past_80": "the pre-registrant approved continuing past the US$80 pause",
+                "projection": "the pre-registrant approved continuing past the projection pause"}[k]
+               for k in ("past_80", "projection") if appr.get(k)]
+    if not events and n_ns == 0:
+        vals["BUDGET_EVENTS_SENTENCE"] = "The budget guard recorded no pause or stop, and every design call was sent (MC_Budget)."
+    else:
+        ns = (f"{fint(n_ns)} design calls were not sent" +
+              (f" ({fint(not_sent['S1'])} of them search-on)" if not_sent["S1"] and not_sent["S0"] else
+               " (all search-on)" if not_sent["S1"] else "") if n_ns else "every design call was sent")
+        vals["BUDGET_EVENTS_SENTENCE"] = (
+            ("Budget guard (MC_Budget): " + "; ".join(events) + "; " + ns + "." if events else
+             "The budget guard recorded no pause or stop (MC_Budget); " + ns + "."))
+    vals["_S1_NOT_SENT"] = (not_sent["S1"], bool(events))
     j1 = srcs["j1"]
     if j1.get("verdict", {}).get("pass"):
         vals["J1_SENTENCE"] = (f"it agreed with Sonnet 4.5's binary code on {V.f('j1', ['verdict', 'binary_share_all'], fpct)} "
@@ -326,6 +378,11 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
                              ("P_RHO", ["P_alongside", "rho"], f3), ("P_N", ["P_alongside", "n"], fint)):
         vals[k] = V.f("v", P + src_path, fmt)
     vals["PRES_PANEL_NOTE"] = "; reduced panel" if flags["PRES_REDUCED"] else ""
+    held = str((hp.get("P_alongside") or {}).get("v23_t4_codes", "")).startswith("successor")
+    vals["P_JUDGE_NOTE"] = ("with one judge at both waves" if held else
+                            "with different recognition judges at the two waves, flagged by the scorer")
+    vals["P_JUDGE_LIMIT"] = ("P is compared with one judge at both waves" if held else
+                             "P mixes the two judges' codes, so its comparison is flagged")
     vals["PRES_MODELS"] = ", ".join(MNAME[m] for m in hp.get("models", []))
     vals["PRES_WHY"] = why_presence(hp, "S0") if hp["verdict"] == "UNDETERMINED" else ""
     rows = []
@@ -341,7 +398,7 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
                        ("PHI_CI_LO", ["ci95_rho", 0], f3), ("PHI_CI_HI", ["ci95_rho", 1], f3)):
         vals[k] = V.f("v", C + p_, fmt)
     if cases["CASE_PHI"] == "UNDETERMINED_PANEL":
-        vals["PHI_WHY"] = "$\\varphi$ needs all three models at both waves, and one was dropped"
+        vals["PHI_WHY"] = "$\\varphi$ needs all three models at both waves, and at least one was dropped"
     elif cases["CASE_PHI"] == "UNDETERMINED_FLOOR":
         vals["PHI_WHY"] = f"$\\varphi$ was defined at both waves for {vals['PHI_N']} brands, below the floor of 40"
     else:
@@ -362,6 +419,8 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
     for k, p_, fmt in (("DRIFT_W", ["within"], f3), ("DRIFT_X", ["cross"], f3), ("DRIFT_SR", ["SR"], f3),
                        ("DRIFT_D", ["D"], fsigned3), ("DRIFT_P", ["p_exact"], fp), ("DRIFT_SPLITS", ["n_splits"], fint)):
         vals[k] = V.f("v", Dp + p_, fmt)
+    vals["DRIFT_PANEL_NOTE"] = "; reduced panel" if flags["DRIFT_REDUCED"] else ""
+    vals["DRIFT_MODELS"] = ", ".join(MNAME[m] for m in hd.get("models", []))
     vals["DRIFT_WHY"] = {"UNDETERMINED_PANEL": "fewer than two models were kept at both waves",
                          "UNDETERMINED_PAIR": "a pair of runs had no computable $\\rho_{pw}$"}.get(cases["CASE_DRIFT"], "")
     rows, pairs = [], []
@@ -380,8 +439,10 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
     vals["DRIFT_DISCUSS"] = {
         "CONFIRMED": "The drift test found no change between the waves beyond run-to-run noise (§3.4): single runs "
                      "of the same week disagreed about as much as runs of different weeks",
-        "PARTIAL": "The drift test found more movement between the waves than run-to-run noise (§3.4), and the "
-                   "per-model rows show where it came from",
+        "PARTIAL_MOVED": "The drift test found more movement between the waves than run-to-run noise (§3.4), and "
+                         "the per-model rows show where it came from",
+        "PARTIAL_OPEN": "The drift test found no movement between the waves beyond run-to-run noise at p < .05, but "
+                        "it did not clear its no-drift rule either (§3.4), so such movement is not ruled out",
         "FALSIFIED": "The drift test found more movement between the waves than run-to-run noise (§3.4), and the "
                      "per-model rows show where it came from",
     }.get(cases["CASE_DRIFT"], "The drift test could not separate movement between the waves from run-to-run "
@@ -397,6 +458,12 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
                        ("S_CI_LO", ["ci95_rho", 0], f3), ("S_CI_HI", ["ci95_rho", 1], f3)):
         vals[k] = V.f("v", Sp + p_, fmt)
     vals["S_WHY"] = why_presence(hs, "S1") if hs["verdict"] == "UNDETERMINED" else ""
+    s1_ns, budget_ev = vals.pop("_S1_NOT_SENT")
+    if hs["verdict"] == "UNDETERMINED" and s1_ns:
+        vals["S_WHY"] += f"; {fint(s1_ns)} search-on calls were not sent" + (" after a budget stop" if budget_ev else "") + \
+            " (§3.1)"
+    vals["S_PANEL_NOTE"] = "; reduced panel" if flags["S_REDUCED"] else ""
+    vals["S_MODELS"] = ", ".join(MNAME[m] for m in hs.get("models", []))
     vals["CASE_SEARCH"] = hs["verdict"]
     # ------------------------------------------------ parts
     Pt = d["parts"]
@@ -404,9 +471,24 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
     prow = [["Presence", hp["verdict"], "`H_Stab_Presence`, this study"],
             ["Consistency", hc["verdict"], "`H_Stab_Consistency`, this study"]]
     rk = Pt["Ranking"]
-    rk_src = "v1.14 Stage 2 `H3_Retest_Reliability`, carried" + (
-        f" ($\\rho$ = {V.f('v', ['parts', 'Ranking', 'rho'], f3)}, n = {V.f('v', ['parts', 'Ranking', 'n'], fint)})"
-        if V.has("v", ["parts", "Ranking", "rho"]) else "")
+    if rk["verdict"] == "PENDING":
+        rk_src = "v1.14 Stage 2 `H3_Retest_Reliability`: not yet available"
+        vals["RANKING_SENTENCE"] = ("Ranking's retest belongs to v1.14 Stage 2, whose output was not yet available "
+                                    "when this study was scored; its verdict, source file and SHA-256 are reported "
+                                    "when it is (pre-registration §5.5).")
+    else:
+        rk_src = "v1.14 Stage 2 `H3_Retest_Reliability`, carried" + (
+            f" ($\\rho$ = {V.f('v', ['parts', 'Ranking', 'rho'], f3)}, n = {V.f('v', ['parts', 'Ranking', 'n'], fint)})"
+            if V.has("v", ["parts", "Ranking", "rho"]) else "")
+        cf = Path(str(rk.get("carried_from", "")))
+        try:
+            shown = str(cf.resolve().relative_to(ROOT))
+        except ValueError:
+            shown = cf.name
+        if not rk.get("sha256"):
+            raise FillError("Ranking is carried without a SHA-256 (pre-registration §5.5)")
+        vals["RANKING_SENTENCE"] = (f"Ranking's verdict is carried from v1.14 Stage 2's output file `{shown}` "
+                                    f"(pre-registration §5.5), SHA-256:\n\n`{rk['sha256']}`")
     prow.append(["Ranking", word.get(rk["verdict"], rk["verdict"]), rk_src])
     for name in ("Grounding", "Coverage", "Sentiment"):
         c = Pt[name]
@@ -466,6 +548,13 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
     vals["SQ_CURLY_T5"] = V.f("flips", ["answers_with_U2019_or_U2018"], lambda x: fint(x if not isinstance(x, dict) else x.get("total", sum(v for v in x.values() if isinstance(v, int)))))
     diff = [t["test"] for t in sq["tests"] if not t["same_verdict"]]
     vals["SQ_DIFF_TESTS"] = ", ".join(f"`{t}`" for t in diff)
+    if diff:
+        names = [f"`{t}`" for t in diff]
+        joined = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+        vals["SQ_DIFF_PHRASE"] = (f"the label of {joined} changed, so that test is" if len(diff) == 1 else
+                                  f"the labels of {joined} changed, so those tests are")
+    else:
+        vals["SQ_DIFF_PHRASE"] = ""
     sqr = []
     for i, t in enumerate(sq["tests"]):
         k = "SR" if t["test"] == "H_Stab_Drift" else "rho"     # H_Stab_Drift has SR, no rho
@@ -510,6 +599,7 @@ def main(argv=None):
     ap.add_argument("--facts", type=Path, required=True)
     ap.add_argument("--fig-dir", type=Path, default=ROOT / "papers/v0_45/figs")
     ap.add_argument("--out", type=Path, default=HERE / "v0_45_paper_draft.md")
+    ap.add_argument("--budget-state", type=Path, default=ROOT / "osf/v45/data/t5_budget_state.json")
     ap.add_argument("--synthetic", action="store_true")
     a = ap.parse_args(argv)
     d = json.loads(a.verdicts.read_text(encoding="utf-8"))
@@ -526,7 +616,10 @@ def main(argv=None):
             "flips": json.loads((a.sq_dir / "flips_t5_SQ.json").read_text(encoding="utf-8")),
             "j1": json.loads(a.j1.read_text(encoding="utf-8"))}
     facts = json.loads(a.facts.read_text(encoding="utf-8"))
-    vals, cases, flags, prov = compute(srcs, facts, a.synthetic, a.fig_dir, commit)
+    if not a.synthetic and "BUDGET_EVENTS" not in facts:
+        raise FillError("facts need BUDGET_EVENTS (the guard's pauses and stops from the collection log; [] if none)")
+    bstate = json.loads(a.budget_state.read_text(encoding="utf-8")) if a.budget_state.exists() else None
+    vals, cases, flags, prov = compute(srcs, facts, a.synthetic, a.fig_dir, commit, bstate)
     body = render(TEMPLATE.read_text(encoding="utf-8"), vals, cases, flags)
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(body, encoding="utf-8")

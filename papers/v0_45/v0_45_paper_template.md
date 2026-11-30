@@ -68,11 +68,13 @@ Recall Presence changed its brand order within three weeks (`H_Stab_Presence` FA
 {% endswitch %}
 {% switch CASE_DRIFT %}
 {% case CONFIRMED %}
-Runs from different waves agreed with each other as closely as runs from the same wave (`H_Stab_Drift` CONFIRMED: ratio of cross-wave to within-wave agreement {{DRIFT_SR}}, exact p {{DRIFT_P}}), so no change beyond run-to-run noise was found.
-{% case PARTIAL %}
-The drift test fell between its bars (`H_Stab_Drift` PARTIAL: ratio of cross-wave to within-wave agreement {{DRIFT_SR}}, exact p {{DRIFT_P}}).
+Runs from different waves agreed with each other nearly as closely as runs from the same wave or more (`H_Stab_Drift` CONFIRMED: ratio of cross-wave to within-wave agreement {{DRIFT_SR}}, at or above 0.90, exact p {{DRIFT_P}}{{DRIFT_PANEL_NOTE}}), so no change beyond run-to-run noise was found.
+{% case PARTIAL_MOVED %}
+Runs from different waves agreed less than runs from the same wave by more than noise allows, though by less than the drift test's falsification rule (`H_Stab_Drift` PARTIAL: ratio of cross-wave to within-wave agreement {{DRIFT_SR}}, exact p {{DRIFT_P}}{{DRIFT_PANEL_NOTE}}).
+{% case PARTIAL_OPEN %}
+Runs from different waves did not differ from runs of the same wave at p < .05, and the drift test did not clear its no-drift rule (`H_Stab_Drift` PARTIAL: SR {{DRIFT_SR}}, exact p {{DRIFT_P}}{{DRIFT_PANEL_NOTE}}), so movement beyond run-to-run noise is not ruled out.
 {% case FALSIFIED %}
-Runs from different waves agreed less than runs from the same wave by more than noise allows (`H_Stab_Drift` FALSIFIED: ratio {{DRIFT_SR}}, exact p {{DRIFT_P}}), which is a change in the brand order a reader would notice.
+Runs from different waves agreed less than runs from the same wave by more than noise allows (`H_Stab_Drift` FALSIFIED: ratio {{DRIFT_SR}}, exact p {{DRIFT_P}}{{DRIFT_PANEL_NOTE}}), which is a change in the brand order a reader would notice.
 {% case UNDETERMINED_NOISE %}
 `H_Stab_Drift` was UNDETERMINED because runs of the same wave agreed too little (mean within-wave $\rho$ = {{DRIFT_W}}, below the floor of 0.30) to judge drift.
 {% case UNDETERMINED_PANEL|UNDETERMINED_PAIR %}
@@ -90,9 +92,14 @@ Consistency ($\varphi$) did not keep its brand order (`H_Stab_Consistency` FALSI
 {% endswitch %}
 {% switch CASE_SEARCH %}
 {% case CONFIRMED|PARTIAL|FALSIFIED %}
-With each provider's web search on, the same test gave $\rho$ = {{S_RHO}} (`H_Stab_Search_Presence` {{CASE_SEARCH}}).
+With each provider's web search on, the same test gave $\rho$ = {{S_RHO}} (`H_Stab_Search_Presence` {{CASE_SEARCH}}{{S_PANEL_NOTE}}).
 {% case UNDETERMINED %}
 The search-on retest was UNDETERMINED: {{S_WHY}}.
+{% endswitch %}
+{% switch CASE_SQ %}
+{% case SAME %}
+{% case DIFFERS %}
+Under the declared sensitivity analysis S-Q (typographic apostrophes read as straight ones; DEVIATIONS Entry 2), {{SQ_DIFF_PHRASE}} reported as coding-sensitive; the primary coding decides every verdict.
 {% endswitch %}
 {{PARTS_ABSTRACT}} The paper reports one verdict per part and no composite.
 
@@ -145,7 +152,7 @@ Scoring halts unless every $t_5$ prompt equals $t_4$'s for its probe ID (G1), th
 
 ## 2.6 Pre-registration and deviations
 
-The pre-registration was written before any $t_4$ answer existed (r0, 10 November 2026), revised for cost and code provenance only (r1, 11 November), locked as tag `{{PREREG_TAG}}` and deposited on OSF before the first $t_5$ call. {{DEV_SENTENCE}}
+The pre-registration was written before any $t_4$ answer existed (r0, 10 November 2026), revised for cost figures, code provenance, logistics and the J1 procedure, with no hypothesis, threshold, test or seed changed (r1, 11 November), locked as tag `{{PREREG_TAG}}` and deposited on OSF before the first $t_5$ call. {{DEV_SENTENCE}}
 
 # 3. Results
 
@@ -155,7 +162,7 @@ The pre-registration was written before any $t_4$ answer existed (r0, 10 Novembe
 
 ## 3.1 Collection, gates and manipulation checks
 
-The $t_5$ calls ran from {{WIN_FIRST}} to {{WIN_LAST}} UTC ({{WIN_HOURS}} hours); {{MC_ANSWERED}} of 876 were answered. The median search-off call came {{GAP_DAYS}} days after $t_4$'s (pre-registered range 14 to 35 days). {{EXCL_SENTENCE}} Every $t_5$ prompt equalled $t_4$'s (G1: {{G1_OTHER}} calls with another prompt). {{G2_SENTENCE}} {{G3_SENTENCE}} {{SERVED_SENTENCE}} Recorded spend on the $t_5$ calls was US${{BUDGET_USD}}, with a judge reserve of US${{RESERVE_USD}}, under the US${{CAP_USD}} cap.
+The $t_5$ calls ran from {{WIN_FIRST}} to {{WIN_LAST}} UTC ({{WIN_HOURS}} hours); {{MC_ANSWERED}} of 876 were answered. The median search-off call came {{GAP_DAYS}} days after $t_4$'s (pre-registered range 14 to 35 days){% if GAP_OUT %}; it fell outside that range and is flagged (MC_Gap; no verdict changes){% endif %}. {{EXCL_SENTENCE}} Every $t_5$ prompt equalled $t_4$'s (G1: {{G1_OTHER}} calls with another prompt). {{G2_SENTENCE}} {{G3_SENTENCE}} {{SERVED_SENTENCE}} Recorded spend on the $t_5$ calls was US${{BUDGET_USD}}, with a judge reserve of US${{RESERVE_USD}}, under the US${{CAP_USD}} cap. {{BUDGET_EVENTS_SENTENCE}}
 
 ## 3.2 Recall Presence over three weeks (`H_Stab_Presence`)
 
@@ -173,7 +180,7 @@ Brands changed their Presence order: $\rho_{pw}$ = {{PRES_RHO}} (95% interval {{
 The test ran on the reduced panel of the models kept at both waves ({{PRES_MODELS}}).
 {% endif %}
 {% if PRES_HAS %}
-The level of Presence moved by $\Delta$ = {{PRES_DELTA}} (mean of $t_5$ minus $t_4$; 95% interval {{PRES_DCI_LO}} to {{PRES_DCI_HI}}). The uncentred correlation used by v0.41 was {{PRES_RHO_U}}, and the Presence score P (recognition and recall combined, with one judge at both waves) gave $\rho_{pw}$ = {{P_RHO}} over {{P_N}} brands.
+The level of Presence moved by $\Delta$ = {{PRES_DELTA}} (mean of $t_5$ minus $t_4$; 95% interval {{PRES_DCI_LO}} to {{PRES_DCI_HI}}). The uncentred correlation used by v0.41 was {{PRES_RHO_U}}, and the Presence score P (recognition and recall combined, {{P_JUDGE_NOTE}}) gave $\rho_{pw}$ = {{P_RHO}} over {{P_N}} brands.
 {% endif %}
 
 {{TABLE_PRES_MODEL}}
@@ -201,9 +208,11 @@ $\varphi$ changed its brand order: $\rho_{pw}$ = {{PHI_RHO}} (95% interval {{PHI
 
 {% switch CASE_DRIFT %}
 {% case CONFIRMED %}
-Runs of different waves agreed as well as runs of the same wave: mean within-wave $\rho_{pw}$ {{DRIFT_W}}, mean cross-wave {{DRIFT_X}}, ratio SR = {{DRIFT_SR}}, D = {{DRIFT_D}}, exact p {{DRIFT_P}} over {{DRIFT_SPLITS}} splits. **`H_Stab_Drift` is CONFIRMED:** no drift beyond run-to-run noise.
-{% case PARTIAL %}
-Mean within-wave $\rho_{pw}$ was {{DRIFT_W}} and mean cross-wave {{DRIFT_X}} (SR = {{DRIFT_SR}}, D = {{DRIFT_D}}, exact p {{DRIFT_P}} over {{DRIFT_SPLITS}} splits), between the two rules. **`H_Stab_Drift` is PARTIAL.**
+Runs of different waves agreed nearly as well as runs of the same wave or better: mean within-wave $\rho_{pw}$ {{DRIFT_W}}, mean cross-wave {{DRIFT_X}}, ratio SR = {{DRIFT_SR}} (at or above 0.90), D = {{DRIFT_D}}, exact p {{DRIFT_P}} over {{DRIFT_SPLITS}} splits. **`H_Stab_Drift` is CONFIRMED:** no drift beyond run-to-run noise.
+{% case PARTIAL_MOVED %}
+Mean within-wave $\rho_{pw}$ was {{DRIFT_W}} and mean cross-wave {{DRIFT_X}} (SR = {{DRIFT_SR}}, D = {{DRIFT_D}}, exact p {{DRIFT_P}} over {{DRIFT_SPLITS}} splits). Runs of different waves agreed less than runs of the same wave by more than noise allows, but SR stayed at or above the falsification rule's 0.75. **`H_Stab_Drift` is PARTIAL.**
+{% case PARTIAL_OPEN %}
+Mean within-wave $\rho_{pw}$ was {{DRIFT_W}} and mean cross-wave {{DRIFT_X}} (SR = {{DRIFT_SR}}, D = {{DRIFT_D}}, exact p {{DRIFT_P}} over {{DRIFT_SPLITS}} splits). The difference was not significant at .05, but SR fell below the 0.90 the no-drift rule requires, so movement beyond run-to-run noise is not ruled out. **`H_Stab_Drift` is PARTIAL.**
 {% case FALSIFIED %}
 Runs of different waves agreed less than runs of the same wave: mean within-wave $\rho_{pw}$ {{DRIFT_W}}, mean cross-wave {{DRIFT_X}}, SR = {{DRIFT_SR}}, D = {{DRIFT_D}}, exact p {{DRIFT_P}} over {{DRIFT_SPLITS}} splits. **`H_Stab_Drift` is FALSIFIED:** the brand order drifted beyond run-to-run noise.
 {% case UNDETERMINED_NOISE %}
@@ -211,6 +220,9 @@ Runs of the same wave agreed too little to judge drift (mean within-wave $\rho_{
 {% case UNDETERMINED_PANEL|UNDETERMINED_PAIR %}
 **`H_Stab_Drift` is UNDETERMINED:** {{DRIFT_WHY}}.
 {% endswitch %}
+{% if DRIFT_REDUCED %}
+The test ran on the reduced panel of the models kept at both waves ({{DRIFT_MODELS}}), so the exact test enumerated {{DRIFT_SPLITS}} splits instead of 8,000.
+{% endif %}
 
 {{TABLE_DRIFT}}
 
@@ -226,6 +238,9 @@ With each provider's web search on, $\rho_{pw}$ = {{S_RHO}} (95% interval {{S_CI
 {% case UNDETERMINED %}
 **`H_Stab_Search_Presence` is UNDETERMINED:** {{S_WHY}}.
 {% endswitch %}
+{% if S_REDUCED %}
+The test ran on the reduced panel of the models kept in the search-on condition at both waves ({{S_MODELS}}).
+{% endif %}
 
 \needspace{16\baselineskip}
 ## 3.6 The six parts
@@ -234,12 +249,14 @@ With each provider's web search on, $\rho_{pw}$ = {{S_RHO}} (95% interval {{S_CI
 
 Table: Where each part's $t_4 \rightarrow t_5$ verdict comes from (pre-registration §2.6). No composite is formed.
 
+{{RANKING_SENTENCE}}
+
 \needspace{16\baselineskip}
 ## 3.7 Pre-registered descriptives
 
 {{TABLE_REL}}
 
-Table: Run-to-run reliability by model, condition and wave: rel1 (one run against another) and rel3 (three runs pooled), with the disattenuated per-model Presence retest $\rho^{*}$ = $\rho$ $\div$ $\sqrt{\text{rel3}_{t_4} \cdot \text{rel3}_{t_5}}$ (search off).
+Table: Run-to-run reliability by model, condition and wave: rel1 (one run against another) and rel3 (three runs pooled). The search-off rel3 values give the disattenuated per-model Presence retest of Table 2, $\rho^{*}$ = $\rho$ $\div$ $\sqrt{\text{rel3}_{t_4} \cdot \text{rel3}_{t_5}}$.
 
 {{FLOOR_SENTENCE}} {{RECOG_SENTENCE}} {{SEARCH_SENTENCE}} Recorded spend on the model calls was US${{COST_T4}} at $t_4$ and US${{COST_T5}} at $t_5$.
 
@@ -249,40 +266,45 @@ Table: Run-to-run reliability by model, condition and wave: rel1 (one run agains
 {% case SAME %}
 Before $t_5$ the pre-registrant added a declared sensitivity analysis (DEVIATIONS Entry 2): the same coder and scorer after typographic single quotes (U+2019, U+2018) in both waves' answers are mapped to the straight apostrophe the registry names use. It changed {{SQ_CELLS_T5}} brand-answer cells at $t_5$ ({{SQ_CURLY_T5}} answers held such a quote) and left every verdict label unchanged (Appendix table). The primary coding decides every verdict.
 {% case DIFFERS %}
-Before $t_5$ the pre-registrant added a declared sensitivity analysis (DEVIATIONS Entry 2): the same coder and scorer after typographic single quotes (U+2019, U+2018) in both waves' answers are mapped to the straight apostrophe the registry names use. It changed {{SQ_CELLS_T5}} brand-answer cells at $t_5$ ({{SQ_CURLY_T5}} answers held such a quote), and the label of {{SQ_DIFF_TESTS}} changed under it, so that test is reported as coding-sensitive. The primary coding decides every verdict.
+Before $t_5$ the pre-registrant added a declared sensitivity analysis (DEVIATIONS Entry 2): the same coder and scorer after typographic single quotes (U+2019, U+2018) in both waves' answers are mapped to the straight apostrophe the registry names use. It changed {{SQ_CELLS_T5}} brand-answer cells at $t_5$ ({{SQ_CURLY_T5}} answers held such a quote), and {{SQ_DIFF_PHRASE}} reported as coding-sensitive. The primary coding decides every verdict.
 {% endswitch %}
 
 # 4. Discussion
 
 {% switch HEADLINE %}
 {% case HOLD %}
-Three weeks on the same three model IDs left the brand order of AI Presence where it was. The order held above the programme's stability bar, and the exact test found no change larger than the difference between two runs of the same week. For a tracking metric this is the property a reader needs first: a change between two waves of this size can be read as noise unless it exceeds the run-to-run range reported here.
+Three weeks on the same three model IDs left the brand order of AI Presence where it was. The order held above the programme's stability bar, and the exact test found no change larger than the difference between two runs of the same week. For a tracking metric this is the property a reader needs first. It also gives a yardstick: a change between two waves of these models is worth reading only when it is larger than the run-to-run differences reported in §3.4 and §3.7.
 {% case HOLD_MOVED %}
+{% switch CASE_DRIFT %}
+{% case PARTIAL_MOVED|FALSIFIED %}
 The brand order of AI Presence held above the programme's stability bar over three weeks, and the exact drift test still found more movement than two runs of the same week show. Both results stand together. The order a reader sees is stable enough to track, and part of what changes between waves is a change in the models' answers that a single wave's noise floor does not cover. A reader comparing two waves should therefore allow for more than the within-wave range.
+{% case PARTIAL_OPEN %}
+The brand order of AI Presence held above the programme's stability bar over three weeks. The drift test found no difference between the waves beyond run-to-run noise at p < .05, but its ratio fell below the 0.90 its no-drift rule requires, so movement beyond run-to-run noise is not ruled out (§3.4). A reader comparing two waves should not yet take the within-wave range as the whole of the noise; $t_6$ asks again.
+{% endswitch %}
 {% case HOLD_NODRIFT %}
 The brand order of AI Presence held above the programme's stability bar over three weeks. Whether it moved more than run-to-run noise could not be decided on these data (§3.4), so the size of a change between two waves that a reader can treat as noise is not known from this study; $t_6$ asks again.
 {% case PARTIAL %}
-Over three weeks the brand order of AI Presence held in part. It stayed related to the $t_4$ order and fell short of the stability bar the programme set before $t_4$ existed. {{DRIFT_DISCUSS}}; until $t_6$ separates short-term noise from a slower change, a single wave should be read with that uncertainty attached.
+Over three weeks the brand order of AI Presence held in part. It stayed related to the $t_4$ order but agreed with it less closely than the stability bar the programme set before $t_4$ existed requires. {{DRIFT_DISCUSS}}; until $t_6$ separates short-term noise from a slower change, a single wave should be read with that uncertainty attached.
 {% case BROKE %}
-Within three weeks, on the same three model IDs, the brand order of AI Presence changed below the falsification bar. {{DRIFT_DISCUSS}}. On these data a single wave of these models cannot stand in for the next one. The result applies to these models as served under their IDs; a vendor may change the model behind an undated ID, and the served-model check cannot see a change the vendor does not disclose.
+Within three weeks, on the same three model IDs, the agreement between the $t_4$ and $t_5$ brand orders of AI Presence fell below the falsification bar. {{DRIFT_DISCUSS}}. On these data a single wave of these models cannot stand in for the next one. The result applies to these models as served under their IDs; a vendor may change the model behind an undated ID, and the served-model check cannot see a change the vendor does not disclose.
 {% case UNDET %}
 The primary test could not be decided on these data. The reasons are in §3.1 and §3.2. The other tests are reported as pre-registered and carry no weight for the primary question.
 {% endswitch %}
 
 {% switch CASE_PHI %}
 {% case CONFIRMED %}
-Consistency also kept its order, so both parts the programme scores at $t_5$ held.
+Consistency kept its brand order (§3.3).
 {% case PARTIAL %}
-Consistency held in part; $\varphi$ is computed from three models only, and fewer brands enter its test than Presence's.
+Consistency held in part (§3.3); $\varphi$ is computed from three models only, and fewer brands enter its test than Presence's.
 {% case FALSIFIED %}
-Consistency did not keep its order over three weeks. Read with $t_4$'s own result for $\varphi$, this limits what a single wave's Consistency score can say.
+Consistency did not keep its brand order over three weeks (§3.3), which limits what a single wave's Consistency score can say.
 {% case UNDETERMINED_FLOOR|UNDETERMINED_PANEL %}
 Consistency could not be tested on these data (§3.3).
 {% endswitch %}
 
 # 5. Limitations
 
-The same model IDs are no proof of the same models: `gpt-6-astra` and `gemini-4-argon` are undated IDs, and a vendor can change the model behind an ID between waves. Three runs per wave estimate run-to-run noise coarsely, and the exact drift test has a smallest attainable p of {{DRIFT_PMIN}}. Search-on answers depend on the web on the day and are reproducible only as recorded. The recognition judge changed between the coding of $t_4$ and $t_5$; J1 bounds the effect, and P is compared with one judge at both waves. $t_5$ falls in early December, so a seasonal change in what the web says can enter the search-on answers, and the study cannot separate season from drift. One market and language (US English) and five categories chosen in May 2026 are covered. Two waves three weeks apart cannot separate short-term noise from a slow trend; the three-month wave $t_6$ is planned for that.
+The same model IDs are no proof of the same models: `gpt-6-astra` and `gemini-4-argon` are undated IDs, and a vendor can change the model behind an ID between waves. Three runs per wave estimate run-to-run noise coarsely, and the exact drift test has a smallest attainable p of {{DRIFT_PMIN}}. Search-on answers depend on the web on the day and are reproducible only as recorded. The recognition judge changed between the coding of $t_4$ and $t_5$; J1 bounds the effect, and {{P_JUDGE_LIMIT}}. $t_5$ falls in early December, so a seasonal change in what the web says can enter the search-on answers, and the study cannot separate season from drift. One market and language (US English) and five categories chosen in May 2026 are covered. Two waves three weeks apart cannot separate short-term noise from a slow trend; the three-month wave $t_6$ is planned for that.
 
 # Declarations {-}
 

@@ -36,6 +36,7 @@ def walk(o):
 
 
 walk([BC.TITLES, BC.STANDFIRST, BC.NUMBERS, BC.NOTES_P1, BC.FOUND, BC.FOUND_SEARCH, BC.FOUND_SEARCH_UNDET,
+      BC.FOUND_SEARCH_NOT_SENT, BC.DRIFT_TILE_SOURCE,
       BC.FOUND_PHI, BC.MEANS, BC.HOW, BC.NOTES_P2, BC.SOURCE_LINE, BC.DISCLOSURES])
 for f in sys.argv[2:]:
     walk(json.loads(Path(f).read_text(encoding="utf-8")))

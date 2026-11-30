@@ -11,8 +11,9 @@ RUNNING_LABEL = "AIAS™ v0.45 · {MONTH}"
 
 # ---------------------------------------------------------------- titles by headline class
 TITLES = {
-    "HOLD": "Three weeks on, the same AI models put the same brands in the same order",
+    "HOLD": "Three weeks on, AI models under the same names kept their brand order",
     "HOLD_MOVED": "Three weeks on, AI models kept their brand order, though it moved more than chance",
+    "HOLD_MOVED_OPEN": "Three weeks on, AI models kept their brand order, with some movement not ruled out",
     "HOLD_NODRIFT": "Three weeks on, AI models kept their brand order",
     "PARTIAL": "Three weeks on, AI models kept part of their brand order",
     "BROKE": "Three weeks on, the same AI models ordered the same brands differently",
@@ -27,10 +28,13 @@ STANDFIRST = {
                                "more than two runs of the same week do{N2}."),
     "HOLD_MOVED": STANDFIRST_OPEN + ("They named the brands in much the same order, though the order moved a bit "
                                      "more than two runs of the same week do{N2}."),
+    "HOLD_MOVED_OPEN": STANDFIRST_OPEN + ("They named the brands in much the same order. The two measurements "
+                                          "differed a little more than two runs of the same week do, too little to "
+                                          "call it a change and too much to rule one out{N2}."),
     "HOLD_NODRIFT": STANDFIRST_OPEN + ("They named the brands in much the same order; whether the order moved "
                                        "more than two runs of the same week do couldn't be told this time{N2}."),
-    "PARTIAL": STANDFIRST_OPEN + ("The order the models gave the brands stayed related to the first one and moved "
-                                  "more than the plan allowed for a stable score{N2}."),
+    "PARTIAL": STANDFIRST_OPEN + ("The second order stayed related to the first but agreed with it less closely "
+                                  "than the plan required for a stable score{N2}."),
     "BROKE": STANDFIRST_OPEN + ("The order the models gave the brands changed more than the plan allowed, under the "
                                 "same model names{N2}."),
     "UNDET": STANDFIRST_OPEN + ("Too few answers came back to settle whether the order held{N2}."),
@@ -39,8 +43,8 @@ STANDFIRST = {
 NUMBERS = [
     {"value": "{PRES_RHO}", "unit": "", "label": "Agreement of the brand order, first and second measurement",
      "source": "{ONE} is the same order; the plan asked for {BAR} or above"},
-    {"value": "{DRIFT_SR}", "unit": "", "label": "Agreement across the weeks, relative to two runs of one week",
-     "source": "{ONE} means no more change than run-to-run noise"},
+    {"value": "{DRIFT_TILE}", "unit": "", "label": "Agreement across the weeks, relative to two runs of one week",
+     "source": "{DRIFT_TILE_SOURCE}"},
     {"value": "{FLOOR_STILL}", "unit": "", "label": "Rarely named brands still rarely named three weeks later",
      "source": "of {FLOOR_BELOW} brands below the floor the first time"},
 ]
@@ -62,6 +66,10 @@ FOUND = {
                   "at {PRES_RHO}, above the {BAR} the plan set. Single runs from different weeks agreed a bit less "
                   "than single runs from the same week ({DRIFT_SR} of the same-week level), more than noise would "
                   "explain.",
+    "HOLD_MOVED_OPEN": "<b>The brand order held; some movement isn't ruled out.</b> The order agreed with the first "
+                       "measurement at {PRES_RHO}, above the {BAR} the plan set. Single runs from different weeks "
+                       "agreed a little less than single runs from the same week ({DRIFT_SR} of the same-week level): "
+                       "too little to count as a change, too much to rule one out.",
     "HOLD_NODRIFT": "<b>The brand order held.</b> It agreed with the first measurement at {PRES_RHO}, against "
                     "the {BAR} the plan set before any answer existed. Single runs varied too much, or too few "
                     "models answered, to compare them across the weeks.",
@@ -76,35 +84,47 @@ FOUND_REDUCED = " {DROPPED} answered too few of the questions the second time an
 FOUND_SEARCH = ("<b>With web search on,</b> the order agreed at {S_RHO}. Those answers also depend on what the web "
                 "said that day.")
 FOUND_SEARCH_UNDET = "<b>With web search on,</b> too few answers came back to compare the weeks."
+FOUND_SEARCH_NOT_SENT = ("<b>With web search on,</b> the weeks couldn't be compared: the budget limit stopped "
+                         "part of the second measurement before it was sent.")
+# the drift tile: the ratio is shown only when the test could read it
+DRIFT_TILE_SOURCE = {
+    "READ": "{ONE} means no more change than run-to-run noise",
+    "NOISE": "runs varied too much to read this number",
+    "OTHER": "too few models or runs to compute this number",
+}
 FOUND_PHI = {
-    "CONFIRMED": "<b>The models' agreement about each brand held as well</b> (agreement {PHI_RHO} over {PHI_N} brands).",
+    "CONFIRMED": "<b>The models' agreement about each brand held</b> (agreement {PHI_RHO} over {PHI_N} brands).",
     "PARTIAL": "<b>The models' agreement about each brand held in part</b> (agreement {PHI_RHO} over {PHI_N} brands).",
     "FALSIFIED": "<b>The models' agreement about each brand didn't hold</b> (agreement {PHI_RHO} over {PHI_N} brands).",
     "UNDET": "<b>The models' agreement about each brand</b> couldn't be compared this time.",
 }
 
 MEANS = {
-    "HOLD": "A brand's standing in these models' answers is steady over a few weeks, so a change between two "
-            "measurements a month apart is worth a look only when it's bigger than the run-to-run range. The "
-            "three-month retest in February will show whether it stays steady for longer.",
-    "HOLD_MOVED": "A brand's standing is steady enough to track over a few weeks, and part of the change between "
-                  "two measurements comes from the models themselves. Read a small move between months with care; "
-                  "the three-month retest in February will show how much of it lasts.",
+    "HOLD": "A brand's standing in these models' answers was steady over three weeks, and two measurements "
+            "differed about as much as two runs of the same week. The three-month retest in February will show "
+            "whether it stays steady for longer.",
+    "HOLD_MOVED": "A brand's standing is steady enough to track over a few weeks, but two measurements differ by "
+                  "more than run-to-run noise. The test can't say whether the models changed behind their names. "
+                  "Read a small move between months with care; the three-month retest in February will show how "
+                  "much of it lasts.",
+    "HOLD_MOVED_OPEN": "A brand's standing in these models' answers is steady enough to track over a few weeks. "
+                       "Whether a small move between two measurements is more than noise can't be told yet; the "
+                       "three-month retest in February asks again.",
     "HOLD_NODRIFT": "A brand's standing in these models' answers is steady over a few weeks. How big a change "
                     "between two measurements has to be before it means something isn't known yet; the three-month "
                     "retest in February asks again.",
     "PARTIAL": "One measurement of these models doesn't fully stand in for the next. Until the three-month retest "
                "in February, read a brand's month-to-month change with that in mind.",
-    "BROKE": "On these models a single measurement doesn't predict the next one three weeks later. That points to "
-             "changes inside the models behind the same names, and it means a brand's month-to-month change can't "
-             "be read on its own.",
+    "BROKE": "On these models a single measurement doesn't predict the next one three weeks later, so a brand's "
+             "month-to-month change can't be read on its own. The test can't say whether the models changed "
+             "behind their names.",
     "UNDET": "Nothing can be said yet about how steady these measures are. The three-month retest in February "
              "asks again.",
 }
 
 HOW = ("Same questions, same three model names and the same settings as the first measurement, all fixed in a plan "
        "locked before the first answer: {CALLS} calls from {T5_FIRST}, {ANSWERED} answered. A test that compares every "
-       "run of one week with every run of the other tells real change from noise.")
+       "run of one week with every run of the other is designed to tell real change from noise.")
 
 NOTES_P2 = [
     "Data: two collections under one locked plan; the brands are those of five registries fixed in earlier studies. "

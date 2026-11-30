@@ -85,8 +85,8 @@ def load(verdicts: Path, sq_dir: Path):
     first = datetime.fromisoformat(mc["MC_Window"]["first_call_utc"])
     v.put("T5_FIRST", first.strftime("%B %-d, %Y"), "MC_Window/first_call_utc")
     v.put("MONTH", first.strftime("%B %Y"), "MC_Window/first_call_utc")
-    rows = d.get("_unit_rows_n")
-    v.put("BRANDS", str(hp.get("n") or 112), "H_Stab_Presence/n")
+    n_a = sum(1 for l in PROBES.read_text(encoding="utf-8").splitlines() if l.strip() and json.loads(l).get("phase") == "A")
+    v.put("BRANDS", str(n_a), "osf/v45/prereg/probes_v0_45.jsonl Phase A line count (one brand question per brand)")
     for key, h, path in (("PRES_RHO", hp, "rho"), ("S_RHO", hs, "rho"), ("PHI_RHO", hc, "rho"), ("DRIFT_SR", hd, "SR")):
         x = h.get(path)
         v.put(key, f2(x) if isinstance(x, (int, float)) and x == x else "n/a", f"verdicts/{key}")
@@ -98,8 +98,11 @@ def load(verdicts: Path, sq_dir: Path):
     v.put("FLOOR_BELOW", str(fl.get("below_t4", "n/a")), "floor_persistence/S0/below_t4")
     sh = fl.get("share_still_below")
     v.put("FLOOR_STILL", f"{100 * sh:.0f}%" if sh is not None else "n/a", "floor_persistence/S0/share_still_below")
+    n_diff = sum(1 for t in sq["tests"] if not t["same_verdict"])
+    words = {1: "one result's label", 2: "two results' labels", 3: "three results' labels", 4: "four results' labels"}
     v.put("SQ_WORD", "left every result as it was" if sq["all_verdicts_same"] else
-          "changed one result's label, which the paper reports", "comparison_SQ.json all_verdicts_same")
+          f"changed {words.get(n_diff, 'some results' + chr(39) + ' labels')}, which the paper reports",
+          "comparison_SQ.json tests/same_verdict")
     v.put("UNDET_REASON", "Fewer than two of the three models answered enough questions at both times."
           if hp["verdict"] == "UNDETERMINED" else "", "H_Stab_Presence/reason")
     sys.path.insert(0, str(ROOT / "papers/v0_45"))
@@ -110,8 +113,27 @@ def load(verdicts: Path, sq_dir: Path):
     v.put("DROPPED", " and ".join(names), "models_excluded (search off)")
     v.put("DROPPED_VERB", "are" if len(names) > 1 else "is", "models_excluded (search off)")
     head = FP.headline(hp["verdict"], hd["verdict"])
+    # same guard as the paper's fill: the PARTIAL text says the order fell short of the bar
+    if (hp["verdict"] == "PARTIAL" and isinstance(hp.get("rho"), (int, float)) and hp["rho"] >= k["STAB_CONF"]
+            and isinstance(hp.get("p_perm"), (int, float)) and hp["p_perm"] >= 0.05):
+        raise SystemExit("Presence PARTIAL with rho >= the bar and p >= .05: the PARTIAL text doesn't fit; write it by hand")
+    # drift PARTIAL with p >= .05: the no-drift rule was not cleared, but no movement was detected (prereg 2.4)
+    text_head = head
+    if head == "HOLD_MOVED" and hd["verdict"] == "PARTIAL" and hd.get("p_exact", 0) >= 0.05:
+        text_head = "HOLD_MOVED_OPEN"
+    # the drift tile reads the ratio only when the test could (not when it is UNDETERMINED)
+    if hd["verdict"] == "UNDETERMINED":
+        noise = not hd.get("reason") and isinstance(hd.get("within"), (int, float)) and hd["within"] < 0.30
+        v.put("DRIFT_TILE", "n/a", "H_Stab_Drift UNDETERMINED: ratio not shown")
+        v.put("DRIFT_TILE_SOURCE", C.DRIFT_TILE_SOURCE["NOISE" if noise else "OTHER"], "H_Stab_Drift/within, reason")
+    else:
+        v.put("DRIFT_TILE", v.vals["DRIFT_SR"], "verdicts/DRIFT_SR")
+        v.put("DRIFT_TILE_SOURCE", C.DRIFT_TILE_SOURCE["READ"].replace("{ONE}", v.vals["ONE"]), "text")
+    pmc = mc["MC_Complete"].get("per_model_condition") or {}
+    s1_not_sent = sum(max(0, x.get("expected", 0) - x.get("calls", 0)) for kk, x in pmc.items() if kk.endswith("|S1"))
     phi = hc["verdict"] if hc["verdict"] != "UNDETERMINED" else "UNDET"
-    return d, v, head, phi, hs["verdict"]
+    s_case = hs["verdict"] if not (hs["verdict"] == "UNDETERMINED" and s1_not_sent) else "NOT_SENT"
+    return d, v, text_head, phi, s_case
 
 
 def fill(text, vals, used, notes=None):
@@ -183,7 +205,7 @@ def build(out_dir: Path, code: str, verdicts: Path, sq_dir: Path, chart: Path, s
     for n in C.NOTES_P2:
         ns2.cite(fill(n, v.vals, used))
     found = [C.FOUND[head] + (C.FOUND_REDUCED if v.vals["DROPPED"] and head != "UNDET" else "")]
-    found.append(C.FOUND_SEARCH if s_case != "UNDETERMINED" else C.FOUND_SEARCH_UNDET)
+    found.append({"UNDETERMINED": C.FOUND_SEARCH_UNDET, "NOT_SENT": C.FOUND_SEARCH_NOT_SENT}.get(s_case, C.FOUND_SEARCH))
     found.append(C.FOUND_PHI[phi])
     secs = [("What we found", [fill(p, v.vals, used) for p in found]),
             ("What it means for brands", [fill(C.MEANS[head], v.vals, used)]),

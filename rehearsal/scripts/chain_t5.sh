@@ -6,11 +6,17 @@ WT=${0:A:h:h:h}
 D=${1:A}
 cd $WT
 export PYTHONDONTWRITEBYTECODE=1
+# BUDGET_EVENTS: on the day, the guard's pauses and stops copied in words from the collection log ([] if none)
+EV='[]'
+if grep -q '"budget stop' $D/CASE.json 2>/dev/null; then
+  EV='["a projection pause after search-on run 1 was not approved, so collection stopped there (SYNTHETIC)"]'
+fi
 cat > $D/SYNTHETIC_facts.json <<EOF
 {"MONTH": "December 2026",
  "DEPOSIT": "ec6wh/v45",
  "G2": "The acquisition code equalled the code t₄ ran (G2: the locked unit tests re-run on the scoring day; SYNTHETIC REHEARSAL, no re-run made).",
- "DEVIATIONS": []}
+ "DEVIATIONS": [],
+ "BUDGET_EVENTS": $EV}
 EOF
 T0=$(date +%H:%M:%S)
 python3 scripts/build_charts_v45.py --verdicts $D/_score/v45_verdicts.json --table $D/_score/v45_unit_table.csv --out $D/figs --synthetic
