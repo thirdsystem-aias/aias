@@ -334,7 +334,8 @@ def build(output: Path, code: str, chart_dir: Path = CHART_DIR, photo_id: str = 
     # 13 Limitations and What's next
     g = L.text_page(c, t, label=RUNNING_LABEL, page_no=pno["limits"],
                     sections=[{"heading": lim["heading"], "paras": lim["paragraphs"], "columns": 2, "gap_after": 26},
-                              {"heading": nxt["heading"], "paras": nxt["paragraphs"], "columns": 2}])
+                              {"heading": nxt["heading"], "paras": [content.WHATS_NEXT_DATED_LINE], "columns": 1},
+                              {"heading": None, "paras": nxt["paragraphs"], "columns": 2}])
     done("limitations, what's next", g, ("section_opener",), g["words"])
 
     # 14 Closing: r2's closing statement, About, Authored by, Citation, Methodology, datasets

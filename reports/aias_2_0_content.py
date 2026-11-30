@@ -102,6 +102,14 @@ WHATS_NEXT = (
     "reopens under a new lock that keeps the same tests and the same rule."
 )
 
+# r4 (Pablo, Sun Nov 29, 2026): one dated line set under the What's next heading by
+# build_report_aias_2_0_r3.py; WHATS_NEXT itself stays as first published on Nov 10.
+WHATS_NEXT_DATED_LINE = (
+    "This section is as first published on November 10, 2026. Since then v0.42 and v0.43 have "
+    "reported, Ranking is reported as part of Presence, and Coverage opens AIAS 3.0; the current "
+    "plan is at thirdsystem.ai."
+)
+
 HYPOTHESIS_SCORING = [
     {"id": "P1", "headline": "Consistency is a measure of its own",
      "proposition": "A brand's Consistency carries information its Presence does not.",
