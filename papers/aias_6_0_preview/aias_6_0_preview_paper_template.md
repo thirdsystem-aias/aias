@@ -325,7 +325,7 @@ One wave carries the structure tests; $t_5$ adds only Ranking's retest and descr
 
 # 6. Future Research
 
-The validated releases that follow (AIAS 3.0 to 5.0; the locked plan, written before the release names were changed on November 12, 2026, calls them AIAS 3.0--6.0) each calibrate their component under their own pre-registration with a blind confirmation wave, as v1.9 had $t_3$; they may cite the Preview's structure results but are not bound by them. Ranking's final gate needs the $t_5$ retest; Sentiment's validation needs the human labels of its Paper B; a composite, if any, is a decision for those releases.
+The validated releases that follow (AIAS 3.0 to 5.0; the locked plan, written before the release names were changed on November 12, 2026, calls them AIAS 3.0--6.0) each calibrate their component under their own pre-registration with a blind confirmation wave, as v1.9 had $t_3$; they may cite the Preview's structure results but are not bound by them. {% if R_PENDING %}Ranking's final gate needs the $t_5$ retest; {% endif %}Sentiment's validation needs the human labels of its Paper B; a composite, if any, is a decision for those releases.
 
 # Declarations {-}
 
