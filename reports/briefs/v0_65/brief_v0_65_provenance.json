@@ -1,0 +1,636 @@
+{
+ "_note": "Every number printed in TS-BR-v0.65-r1 and its chart: name -> source, JSON path (or locked constant), raw value, format. Results: osf/v65/outputs/v65_verdicts.json (tag v0.65-scored); decision lines: osf/v65/scripts/score_v0_65.py (locked, tag v0.65-prereg-r1).",
+ "sources_sha256": {
+  "osf/v65/outputs/v65_verdicts.json": "a9b5b5004d22b4c8ee0e90b02929f434ebea269344c6eadf6dd1499cf771d06d",
+  "osf/v65/scripts/score_v0_65.py": "3f66f6754cf6c598a8dd67c41cb1d3bfad4d6e4ef4bd9464531386607b75c0f3",
+  "papers/v0_65/v0_65_paper_draft.md": "17872c636d2403590e29c4faa7ea18b810e5e9e2e7c8065f4286f0b8a69f8b55"
+ },
+ "values": {
+  "H1_CONF": {
+   "kind": "rule",
+   "source": "osf/v65/scripts/score_v0_65.py",
+   "const": "H1_BARS[0]",
+   "raw": 0.5,
+   "fmt": "r2",
+   "printed": "0.50"
+  },
+  "H1_FALS": {
+   "kind": "rule",
+   "source": "osf/v65/scripts/score_v0_65.py",
+   "const": "H1_BARS[1]",
+   "raw": 0.3,
+   "fmt": "r2",
+   "printed": "0.30"
+  },
+  "H2_CONF": {
+   "kind": "rule",
+   "source": "osf/v65/scripts/score_v0_65.py",
+   "const": "-H2_BARS[0]",
+   "raw": -0.3,
+   "fmt": "r2",
+   "printed": "−0.30"
+  },
+  "FLOOR": {
+   "kind": "rule",
+   "source": "osf/v65/scripts/score_v0_65.py",
+   "const": "N_FLOOR",
+   "raw": 45,
+   "fmt": "i0",
+   "printed": "45"
+  },
+  "ALPHA": {
+   "kind": "rule",
+   "source": "osf/v65/scripts/score_v0_65.py",
+   "const": "ALPHA",
+   "raw": 0.05,
+   "fmt": "r2",
+   "printed": "0.05"
+  },
+  "N_TRIO": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "n_trio_units"
+   ],
+   "raw": 72,
+   "fmt": "i0",
+   "printed": "72"
+  },
+  "EPS": {
+   "kind": "derived",
+   "fn": "<lambda>",
+   "refs": [
+    [
+     "tests",
+     "H3_IL_Shift_es",
+     "sesoi"
+    ]
+   ],
+   "raw": 0.07407407407407407,
+   "fmt": "r3",
+   "printed": "0.074"
+  },
+  "H1_ES": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_es",
+    "rho_c"
+   ],
+   "raw": 0.9081216905702033,
+   "fmt": "r3",
+   "printed": "0.908"
+  },
+  "H1_ES_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_es",
+    "n"
+   ],
+   "raw": 49,
+   "fmt": "i0",
+   "printed": "49"
+  },
+  "H1_ES_LO": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_es",
+    "ci95_rho_c",
+    0
+   ],
+   "raw": 0.7842957159834198,
+   "fmt": "r2",
+   "printed": "0.78"
+  },
+  "H1_ES_HI": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_es",
+    "ci95_rho_c",
+    1
+   ],
+   "raw": 0.9578775778052686,
+   "fmt": "r2",
+   "printed": "0.96"
+  },
+  "H1_ES_P": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_es",
+    "p_perm_one_sided"
+   ],
+   "raw": 9.999000099990002e-05,
+   "fmt": "pfloor",
+   "printed": "under 0.001"
+  },
+  "H2_ES": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H2_IL_Moderates_Language_es",
+    "rho_partial"
+   ],
+   "raw": -0.17415629502589386,
+   "fmt": "r3",
+   "printed": "−0.174"
+  },
+  "H2_ES_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H2_IL_Moderates_Language_es",
+    "n"
+   ],
+   "raw": 51,
+   "fmt": "i0",
+   "printed": "51"
+  },
+  "H3_ES": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H3_IL_Shift_es",
+    "delta_IL"
+   ],
+   "raw": 0.006046863189720326,
+   "fmt": "s3",
+   "printed": "+0.006"
+  },
+  "COI_H2_ES": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "es",
+    "S-COI",
+    "H2",
+    "rho_partial"
+   ],
+   "raw": -0.11146985991998477,
+   "fmt": "r3",
+   "printed": "−0.111"
+  },
+  "DRIFT_ES_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "es",
+    "S-Drift",
+    "H1",
+    "n"
+   ],
+   "raw": 42,
+   "fmt": "i0",
+   "printed": "42"
+  },
+  "H1_KO": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_ko",
+    "rho_c"
+   ],
+   "raw": 0.8961526869425263,
+   "fmt": "r3",
+   "printed": "0.896"
+  },
+  "H1_KO_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_ko",
+    "n"
+   ],
+   "raw": 44,
+   "fmt": "i0",
+   "printed": "44"
+  },
+  "H1_KO_LO": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_ko",
+    "ci95_rho_c",
+    0
+   ],
+   "raw": 0.7643841357232382,
+   "fmt": "r2",
+   "printed": "0.76"
+  },
+  "H1_KO_HI": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_ko",
+    "ci95_rho_c",
+    1
+   ],
+   "raw": 0.9513525570999678,
+   "fmt": "r2",
+   "printed": "0.95"
+  },
+  "H1_KO_P": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_ko",
+    "p_perm_one_sided"
+   ],
+   "raw": 9.999000099990002e-05,
+   "fmt": "pfloor",
+   "printed": "under 0.001"
+  },
+  "H2_KO": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H2_IL_Moderates_Language_ko",
+    "rho_partial"
+   ],
+   "raw": -0.29711385261276296,
+   "fmt": "r3",
+   "printed": "−0.297"
+  },
+  "H2_KO_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H2_IL_Moderates_Language_ko",
+    "n"
+   ],
+   "raw": 51,
+   "fmt": "i0",
+   "printed": "51"
+  },
+  "H3_KO": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H3_IL_Shift_ko",
+    "delta_IL"
+   ],
+   "raw": -0.06481481481481481,
+   "fmt": "s3",
+   "printed": "−0.065"
+  },
+  "COI_H2_KO": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "ko",
+    "S-COI",
+    "H2",
+    "rho_partial"
+   ],
+   "raw": -0.31797165064872196,
+   "fmt": "r3",
+   "printed": "−0.318"
+  },
+  "DRIFT_KO_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "ko",
+    "S-Drift",
+    "H1",
+    "n"
+   ],
+   "raw": 34,
+   "fmt": "i0",
+   "printed": "34"
+  },
+  "H1_ZH": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_zh",
+    "rho_c"
+   ],
+   "raw": 0.8957256123183497,
+   "fmt": "r3",
+   "printed": "0.896"
+  },
+  "H1_ZH_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_zh",
+    "n"
+   ],
+   "raw": 45,
+   "fmt": "i0",
+   "printed": "45"
+  },
+  "H1_ZH_LO": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_zh",
+    "ci95_rho_c",
+    0
+   ],
+   "raw": 0.7571888340761809,
+   "fmt": "r2",
+   "printed": "0.76"
+  },
+  "H1_ZH_HI": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_zh",
+    "ci95_rho_c",
+    1
+   ],
+   "raw": 0.9409022591473496,
+   "fmt": "r2",
+   "printed": "0.94"
+  },
+  "H1_ZH_P": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H1_IL_Order_zh",
+    "p_perm_one_sided"
+   ],
+   "raw": 9.999000099990002e-05,
+   "fmt": "pfloor",
+   "printed": "under 0.001"
+  },
+  "H2_ZH": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H2_IL_Moderates_Language_zh",
+    "rho_partial"
+   ],
+   "raw": -0.30475087558479397,
+   "fmt": "r3",
+   "printed": "−0.305"
+  },
+  "H2_ZH_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H2_IL_Moderates_Language_zh",
+    "n"
+   ],
+   "raw": 51,
+   "fmt": "i0",
+   "printed": "51"
+  },
+  "H3_ZH": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "tests",
+    "H3_IL_Shift_zh",
+    "delta_IL"
+   ],
+   "raw": -0.021399176954732507,
+   "fmt": "s3",
+   "printed": "−0.021"
+  },
+  "COI_H2_ZH": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "zh",
+    "S-COI",
+    "H2",
+    "rho_partial"
+   ],
+   "raw": -0.3400876625546826,
+   "fmt": "r3",
+   "printed": "−0.340"
+  },
+  "DRIFT_ZH_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "zh",
+    "S-Drift",
+    "H1",
+    "n"
+   ],
+   "raw": 17,
+   "fmt": "i0",
+   "printed": "17"
+  },
+  "COI_UNITS": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "es",
+    "S-COI",
+    "n_units"
+   ],
+   "raw": 68,
+   "fmt": "i0",
+   "printed": "68"
+  },
+  "COI_ZH": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "zh",
+    "S-COI",
+    "H1",
+    "rho_c"
+   ],
+   "raw": 0.8900568953633726,
+   "fmt": "r3",
+   "printed": "0.890"
+  },
+  "COI_ZH_N": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "sensitivities",
+    "zh",
+    "S-COI",
+    "H1",
+    "n"
+   ],
+   "raw": 41,
+   "fmt": "i0",
+   "printed": "41"
+  },
+  "DRIFT_MIN": {
+   "kind": "derived",
+   "fn": "<lambda>",
+   "refs": [
+    [
+     "sensitivities",
+     "es",
+     "S-Drift",
+     "H1",
+     "rho_c"
+    ],
+    [
+     "sensitivities",
+     "ko",
+     "S-Drift",
+     "H1",
+     "rho_c"
+    ],
+    [
+     "sensitivities",
+     "zh",
+     "S-Drift",
+     "H1",
+     "rho_c"
+    ]
+   ],
+   "raw": 0.7909090909090909,
+   "fmt": "r2",
+   "printed": "0.79"
+  },
+  "DRIFT_MAX": {
+   "kind": "derived",
+   "fn": "<lambda>",
+   "refs": [
+    [
+     "sensitivities",
+     "es",
+     "S-Drift",
+     "H1",
+     "rho_c"
+    ],
+    [
+     "sensitivities",
+     "ko",
+     "S-Drift",
+     "H1",
+     "rho_c"
+    ],
+    [
+     "sensitivities",
+     "zh",
+     "S-Drift",
+     "H1",
+     "rho_c"
+    ]
+   ],
+   "raw": 0.9112815503296722,
+   "fmt": "r2",
+   "printed": "0.91"
+  },
+  "D3": {
+   "kind": "value",
+   "source": "osf/v65/outputs/v65_verdicts.json",
+   "path": [
+    "descriptives",
+    "D3_benchmark_t1_vs_t4_EN",
+    "rho_c"
+   ],
+   "raw": 0.9008979010446032,
+   "fmt": "r2",
+   "printed": "0.90"
+  },
+  "AI_USE": {
+   "kind": "wording",
+   "source": "papers/v0_65/v0_65_paper_draft.md Declarations, Use of AI tools, verbatim",
+   "raw": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it.",
+   "fmt": "verbatim",
+   "printed": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it."
+  }
+ },
+ "report_code": "TS-BR-v0.65-r1",
+ "pdf": "reports/briefs/v0_65/TS-BR-v0.65-r1_in-spanish-korean-and-chinese-ai-models-tied-the-same-brands.pdf",
+ "keys_used_in_text": [
+  "AI_USE",
+  "ALPHA",
+  "COI_H2_ES",
+  "COI_H2_KO",
+  "COI_UNITS",
+  "COI_ZH",
+  "COI_ZH_N",
+  "D3",
+  "DRIFT_ES_N",
+  "DRIFT_KO_N",
+  "DRIFT_MAX",
+  "DRIFT_MIN",
+  "DRIFT_ZH_N",
+  "EPS",
+  "FLOOR",
+  "H1_CONF",
+  "H1_ES",
+  "H1_ES_HI",
+  "H1_ES_LO",
+  "H1_ES_N",
+  "H1_ES_P",
+  "H1_FALS",
+  "H1_KO",
+  "H1_KO_N",
+  "H1_ZH",
+  "H1_ZH_HI",
+  "H1_ZH_LO",
+  "H1_ZH_N",
+  "H2_CONF",
+  "H2_ES",
+  "H2_ES_N",
+  "H2_KO",
+  "H2_ZH",
+  "H3_ES",
+  "H3_KO",
+  "H3_ZH",
+  "N_TRIO"
+ ],
+ "digit_audit": {
+  "checked": 76,
+  "unknown": [],
+  "by_kind": {
+   "page number or note marker": 12,
+   "provenance value": 60,
+   "chart axis tick": 4
+  },
+  "non_result_tokens_removed": {
+   "code": 1,
+   "p_floor": 1,
+   "pointer": 1,
+   "versions": 9,
+   "osf": 1,
+   "files": 4,
+   "pct": 4,
+   "models": 3,
+   "years": 4,
+   "dates": 3,
+   "tier": 1,
+   "scale": 1
+  }
+ }
+}
