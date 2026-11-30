@@ -1,6 +1,6 @@
 """AIAS 3.0 (Coverage) release report (Tier 1 Flagship, report design system v2): content, managerial register
 (P1-P5 findings, no hypothesis labels, no verdict words). DRAFT, pre-data (branch aias-3.0-draft, Nov 26, 2026).
-Not built, not published.
+Not built or published.
 
 Tokens (papers/aias_3_0/tokens_aias3.py): {{L:KEY}} is a value that exists today, copied by
 papers/aias_3_0/sources_aias3.py from the cited locked file at the cited commit; {{P:KEY}} is a placeholder for an
@@ -15,7 +15,7 @@ file, byline.commercial_outputs_disclosure; the small-print COI carries every it
 employer-neutral words, as in the AIAS 6.0 Preview draft); AI-use statement verbatim; small-print notes and a
 Disclosures block (Pablo, Nov 15, 2026); no held study; Coverage is named as the AIAS 3.0 part because it passed its
 gate (control panel milestone, Nov 14) and this is its release.
-Builder (to fork after the data lock, not before): reports/build_report_aias6_preview.py with reports/ts_layout.py,
+Builder (to fork after the data lock and never before): reports/build_report_aias6_preview.py with reports/ts_layout.py,
 reports/small_print.py and reports/report_code.py from branch preview-6.0-draft (taken unchanged from v0.44-report).
 """
 
