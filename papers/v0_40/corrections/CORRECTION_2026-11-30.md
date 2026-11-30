@@ -2,7 +2,7 @@
 
 Paper: AIAS v0.40, "Leaders, challengers and ghosts", revision r2 (OSF ec6wh, v40/paper/v0_40_ssrn_paper_r2.pdf, SHA-256 556e9c6c…, the same file as the copy on thirdsystem.ai). Report: TS-FL-v0.40-r3. Both stay as published; this note sits beside the note of November 28. Page numbers are printed page numbers.
 
-Source: four items from an independent audit of 30 November 2026, checked against the deposited data (v40/data/v40_raw.jsonl, v40_batches.jsonl, v40_stoprule.jsonl, v40_mentions.csv, v40_coded_answers.csv, v40_verdicts.json), the locked scorer (v40/scripts/score_v0_40.py) and the pre-registration. Recompute scripts: program repository, branch `corrections-nov30`, `papers/v0_40/corrections/audit_2026-11-30_scripts/`. **No score, test value or verdict changes.**
+Source: four items from an audit of 30 November 2026, checked against the deposited data (v40/data/v40_raw.jsonl, v40_batches.jsonl, v40_stoprule.jsonl, v40_mentions.csv, v40_coded_answers.csv, v40_verdicts.json), the locked scorer (v40/scripts/score_v0_40.py) and the pre-registration. Recompute scripts: program repository, branch `corrections-nov30`, `papers/v0_40/corrections/audit_2026-11-30_scripts/`. **No score, test value or verdict changes.**
 
 ## A. Collection dates (§2.2, p. 4; Limitations, p. 15)
 
