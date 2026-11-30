@@ -25,12 +25,12 @@ The only data input still missing is **I3, the AIAS 6.0 Preview's results file**
 
 ## 1. Before the day (once)
 
-1. **Restore the cover's print file.** Put `~/aias/Try system book/photo_library_ai/selected/print/AIAS-3.0-curved-slats.png` back. Its SHA-256 should be 10429592...56254a, the brand file's `sha256_print`. A copy with that hash is at `~/aias/_worktrees/_runner_tmp/r1129_print_restore_test/AIAS-3.0-curved-slats.png`.
+1. **Done Mon 2026-11-30 (1:06 am run): print file restored, test_library_v2_ids_resolve passes, hash 10429592...254a.** Kept for the record: **Restore the cover's print file.** Put `~/aias/Try system book/photo_library_ai/selected/print/AIAS-3.0-curved-slats.png` back. Its SHA-256 should be 10429592...56254a, the brand file's `sha256_print`. A copy with that hash is at `~/aias/_worktrees/_runner_tmp/r1129_print_restore_test/AIAS-3.0-curved-slats.png`.
    - Why it's missing: every pre-lock report build before fa2f107 deleted it. The rehearsal's own baseline build did so again at 22:47.
    - The rehearsal used a copy through `TS_LIBRARY_DIR`. Until the file is back, `reports/tests/test_ts_layout.py` fails and a final report can't build.
 2. **Pablo's calls:**
    - The report code. The default is `TS-SY-AIAS3.0-r1`.
-   - Go or no-go on DEVIATIONS Entry 3. The draft is at `_runner_tmp/r1128_laneA/DEVIATIONS_entry3_DRAFT.md`. If he approves it, commit it first so that DEVIATIONS_COUNT and DEVIATIONS_LIST read it.
+   - Done: the Entry 3 draft was filed as DEVIATIONS Entry 4 (7c3cbfd) and the class-B HEADLINE note as Entry 5 (8d4cccf), both on aias-3.0-scorer and merged into aias-3.0-draft (d46d714, aefafdf, Mon 2026-11-30). Entries 1 to 5 are now on the draft branch, so DEVIATIONS_COUNT and DEVIATIONS_LIST read them. Earlier text: Go or no-go on DEVIATIONS Entry 3. The draft is at `_runner_tmp/r1128_laneA/DEVIATIONS_entry3_DRAFT.md`. If he approves it, commit it first so that DEVIATIONS_COUNT and DEVIATIONS_LIST read it.
 3. **Website, the MONTHS fix:** merge 3238dc3 (`'Dec'` in `MONTHS`, `scripts/methodology_data.py`). Without it, any December study stops the build, and the Preview hits this too. A 2027 study needs a year there as well.
 
 ## 2. Research repo (a worktree on the release branch, never the main tree)
