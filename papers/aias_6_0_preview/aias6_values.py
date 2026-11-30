@@ -11,8 +11,9 @@ literal:
   inputs    osf/aias_6_0_preview/outputs/inputs_read_aias_6_0_preview.json  (git ref, blob and SHA-256 of every input)
   profile   osf/aias_6_0_preview/outputs/profile_aias_6_0_preview.csv       (D4; per unit)
   components (to name a MARGINAL leg, section 4.2): the component files the scorer read, extracted with `git show`
-            from the refs in results.refs into outputs/components/ (stage1_v1_14.json, v112_verdicts.json,
-            v1_13_verdicts.json); each must have the SHA-256 that inputs_read records, else the fill refuses.
+            from the refs in results.refs into outputs/components/ (stage1_v1_14.json, stage2_v1_14.json when
+            v1.14's Stage 2 exists, v112_verdicts.json, v1_13_verdicts.json); each must have the SHA-256 that
+            inputs_read records, else the fill refuses.
 
 Values.put() records the source, the JSON path, the raw value and the format of every printed value
 (tests/test_fill_paper_aias6.py re-resolves them). Verdict and state words are the scorer's, verbatim.
@@ -39,8 +40,11 @@ STATE_WORD = {"PASS": "PASS", "PASS_RETEST_PENDING": "PASS, retest pending", "PA
               "MARGINAL": "MARGINAL", "FAIL": "FAIL", "UNDETERMINED": "UNDETERMINED", "NOT_RUN": "NOT RUN"}
 STATE_PHRASE = {"NOT_RUN": "pending", "MARGINAL": "under review", "FAIL": "not passed",
                 "UNDETERMINED": "not determined"}           # A_k wording (section 6.6) and the 4.2 label column
-COMPONENT_FILES = {"v1.14": "stage1_v1_14.json", "v1.12": "v112_verdicts.json", "v1.13": "v1_13_verdicts.json"}
+COMPONENT_FILES = {"v1.14": "stage1_v1_14.json", "v1.14s2": "stage2_v1_14.json", "v1.12": "v112_verdicts.json",
+                   "v1.13": "v1_13_verdicts.json"}
+COMPONENT_REF = {"v1.14s2": "v1.14"}          # Stage 2 is read from v1.14's ref
 COMPONENT_PATHS = {"v1.14": "osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json",
+                   "v1.14s2": "osf/methodology/v1_14/outputs/stage2/stage2_v1_14.json",
                    "v1.12": "osf/methodology/v1_12/v112_verdicts.json",
                    "v1.13": "osf/methodology/v1_13/v1_13_verdicts.json"}
 SYNTHETIC_MARK = "SYNTHETIC TEST — NOT RESULTS"
@@ -201,7 +205,7 @@ def components_verified(src):
     refs = src["results"].get("refs") or {}
     bad = []
     for name, sh in src["_component_sha256"].items():
-        ref = (refs.get(name) or {}).get("ref")
+        ref = (refs.get(COMPONENT_REF.get(name, name)) or {}).get("ref")
         rec = (log.get(f"{ref}:{COMPONENT_PATHS[name]}") or {}).get("sha256")
         if rec != sh:
             bad.append(f"{name}: {sh} vs logged {rec}")
@@ -216,6 +220,9 @@ def marginal_legs(src, part):
         for k, v in s1.items():
             if k.startswith("H") and isinstance(v, dict) and v.get("verdict") == "MARGINAL":
                 out.append((k, v.get("rho"), v.get("n"), ["components", "v1.14", k]))
+        for k, v in (src["components"].get("v1.14s2") or {}).items():     # the final gate's retest leg (Stage 2)
+            if k.startswith("H") and isinstance(v, dict) and v.get("verdict") == "MARGINAL":
+                out.append((k, v.get("rho"), v.get("n"), ["components", "v1.14s2", k]))
     elif part == "Cov" and "v1.12" in src["components"]:
         for k, v in ((src["components"]["v1.12"].get("paper_A_verdict") or {}).get("legs") or {}).items():
             if v == "MARGINAL":
