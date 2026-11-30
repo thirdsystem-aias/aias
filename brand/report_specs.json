@@ -2140,7 +2140,7 @@
           "site_commit": "8837d74"
         },
         "status": "superseded",
-        "superseded_note": "superseded by TS-SY-AIAS2.0-r4 (cover A18 replaced by the AI image white stair; Pablo, Sun Nov 29, 2026, 1:14 pm); the website file stays r3 until the site is updated",
+        "superseded_note": "superseded by TS-SY-AIAS2.0-r4 (cover A18 replaced by the AI image white stair; Pablo, Sun Nov 29, 2026, 1:14 pm). The website file stays hosted at its old path (Nov 13 code rule: superseded URLs stay live); the site links r4 at files/reports/aias_2_0_synthesis_report_r4.pdf from main f2c4684 (Sun Nov 29, 2026)",
         "held": false
       },
       {
@@ -2149,20 +2149,25 @@
         "study": "AIAS2.0",
         "rev": "r4",
         "title": "How Often, and How Evenly",
-        "date": "2026-11-29",
-        "date_source": "PDF CreationDate 2026-11-29 18:30:11 CST (render on branch aias-2.0-r4, voice v1.4 redo, two text lines, dated line under What's next); OSF deposit pending",
+        "date": "2026-11-30",
+        "date_source": "OSF deposit, version 1, 2026-11-30T00:52:39Z (Sun Nov 29, 2026, 6:52 pm CST; receipt _runner_tmp/r1129_aias20_r4_upload/receipts/upload_receipt.json, uploaded-new, verified match); PDF CreationDate 2026-11-29 18:30:11 CST",
         "tier": 1,
         "design": "v2",
         "change": "cover only: A18 (licensed Getty pool) replaced by the AI image AIAS-2.0-white-stair (G-AIAS-2.0-white-stair), credit 'Cover image generated with AI; art direction by Third System' in the colophon (Pablo, Sun Nov 29, 2026, 1:14 pm); plus the Nov 13 code rule (code in the closing band, citation, PDF metadata and file name; website in lower case). Redo before upload (Pablo's go, Sun Nov 29, 2026, 1:55 pm): the cover on the night ground (C2 ground per document type, 464c9df) and the wording to the book voice guide v1.4 (no em dashes, no 'not only', no 'X, not Y': the scored-table status lines, the P2 and P4 paragraphs, the finding 02 caption, the closing statement, the About and Methodology colophon paragraphs, and the PDF Title). Two more text lines (Pablo's go, Sun Nov 29, 2026, 5:43 pm): finding 05 title 'Two numbers, side by side' (contents and finding page) and the last Limitations sentences. One dated line under the What's next heading on p. 13 (Pablo, Sun Nov 29, 2026, evening): the section is as first published on November 10, 2026, and the current plan is at thirdsystem.ai. Every number, figure and chart is r3's",
         "git_tag": null,
-        "git_commit": null,
+        "git_commit": "64cbf57",
         "git_branch": "aias-2.0-r4",
         "repo_path": "osf/aias_2_0/report_r4/TS-SY-AIAS2.0-r4_how-often-and-how-evenly.pdf",
         "osf_path": "aias_2_0/report_r4/TS-SY-AIAS2.0-r4_how-often-and-how-evenly.pdf",
-        "osf_version": null,
+        "osf_version": 1,
         "sha256": "fdb9f8ffd4bbcecd9a5cd9fcd20c8ef8a99f8724895907bffcd4f6ab6e562cea",
-        "sha256_source": "local build: reports/build_report_aias_2_0_r3.py --code TS-SY-AIAS2.0-r4 on branch aias-2.0-r4; osf_path is the intended deposit path (not yet uploaded)",
-        "website": null,
+        "sha256_source": "identical in: OSF aias_2_0/report_r4/TS-SY-AIAS2.0-r4_how-often-and-how-evenly.pdf v1 (receipt, verified match), website file files/reports/aias_2_0_synthesis_report_r4.pdf (main f2c4684), and the local build reports/build_report_aias_2_0_r3.py --code TS-SY-AIAS2.0-r4 on branch aias-2.0-r4 (64cbf57)",
+        "website": {
+          "path": "files/reports/aias_2_0_synthesis_report_r4.pdf",
+          "sha256": "fdb9f8ffd4bbcecd9a5cd9fcd20c8ef8a99f8724895907bffcd4f6ab6e562cea",
+          "since": "2026-11-29",
+          "site_commit": "f2c4684"
+        },
         "status": "current",
         "held": false
       },
