@@ -193,7 +193,7 @@ FINDINGS = [
          "Presence: {{v:pv.label.P}}, {{v:pv.bridge.P}}. Consistency: {{v:pv.label.C}}, {{v:pv.bridge.C}}. "
          "Ranking: {{v:pv.state.R}} ({{v:pv.label.R}}). Sentiment: {{v:pv.state.S}} ({{v:pv.label.S}}). "
          "Coverage: {{v:pv.state.Cov}} ({{v:pv.label.Cov}}). Grounding: {{v:pv.state.G}} ({{v:pv.label.G}}).",
-         {"requires": ["CASE_R=MARGINAL|PASS_RETEST_PENDING"],
+         {"requires": ["CASE_R=MARGINAL|PASS_RETEST_PENDING", "R_PENDING"],
           "text": "Ranking's final reading needs the retest wave; until then every Ranking "
                   "result here is provisional, retest pending."},
          # call 3: Ranking analysed as locked, described as reported within Presence
@@ -270,9 +270,14 @@ LIMITS = [
 
 NEXT_HEAD = "What's next"
 NEXT = [
-    "Each provisional part becomes a released AIAS score only after its own second study and calibration; the "
-    "next releases are AIAS 3.0 to 5.0. Ranking's retest, and any part scored after the data lock, enter this "
-    "preview as dated addenda before its paper is locked.",
+    {"requires": ["R_PENDING"],
+     "text": "Each provisional part becomes a released AIAS score only after its own second study and calibration; "
+             "the next releases are AIAS 3.0 to 5.0. Ranking's retest, and any part scored after the data lock, enter "
+             "this preview as dated addenda before its paper is locked."},
+    {"requires": ["!R_PENDING"],
+     "text": "Each provisional part becomes a released AIAS score only after its own second study and calibration; "
+             "the next releases are AIAS 3.0 to 5.0. Any part scored after the data lock enters this preview as a "
+             "dated addendum before its paper is locked."},
     "Plan, scorer, outputs and deviations record: osf.io/ec6wh (aias_6_0_preview). Code: "
     "github.com/thirdsystem-aias/aias, tag {{v:pv.prereg_tag}}.",
 ]

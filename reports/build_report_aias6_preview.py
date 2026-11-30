@@ -235,7 +235,7 @@ def build(outputs: Path, charts: Path, out_dir: Path, synthetic: bool = False, c
     y = t.y(tp["heading_top_from_top_pt"])
     colw = (t.content_w - tp["gutter_pt"]) / 2
     xs = [t.margin, t.margin + colw + tp["gutter_pt"]]
-    for head, paras in ((F["LIMITS_HEAD"], F["LIMITS"]), (F["NEXT_HEAD"], F["NEXT"])):
+    for head, paras in ((F["LIMITS_HEAD"], F["LIMITS"]), (F["NEXT_HEAD"], texts(F["NEXT"]))):
         y = L._block(c, lambda h=head: [L._para(t, h, t.style("finding_headline"))], t.margin, y, t.content_w,
                      bottom, "heading", runt=True) - 12
         res = L._columns(c, lambda ps=paras: L._body_paras(t, ps), y, bottom, xs, colw, head)
