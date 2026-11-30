@@ -971,6 +971,26 @@ class TestPreregCommitPinned(unittest.TestCase):
             self.assertIn("MQ_Lock", str(cm.exception))
 
 
+class TestN30ShrinkAtT5(unittest.TestCase):
+    def test_shrink_rows_not_computable_without_t5_g_and_o(self):
+        u = world(61)
+        for v in u.values():
+            v["g5"] = v["o5"] = None
+        cal = S.calibration(u, n_boot=0)
+        for r in cal["candidates"]:
+            crit = r["partial_retest_A_t4_t5"]
+            if r["low_count_rule_G"] == "SHRINK":
+                self.assertIsNone(crit["rho_w"])
+                self.assertIn("N30", crit["label"])
+            else:
+                self.assertTrue(math.isfinite(crit["rho_w"]))
+        sel = cal["composite"]["selected"]
+        if sel:
+            self.assertIn("G* FLOOR", sel["candidate"])
+        with_go = S.calibration(world(61), n_boot=0)
+        self.assertTrue(all(math.isfinite(r["partial_retest_A_t4_t5"]["rho_w"]) for r in with_go["candidates"]))
+
+
 class TestN29PreviewNesting(unittest.TestCase):
     def test_rows_read_under_structure_and_flat(self):
         rows = {"PxG": {"rho": 0.2, "n": 40, "verdict": "CONFIRMED"}, "CxG": {"rho": 0.1, "n": 40, "verdict": "CONFIRMED"}}

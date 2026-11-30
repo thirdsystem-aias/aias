@@ -143,6 +143,13 @@ at r0; N5, N7, N10, N11, N13-N15 were rewritten at r1, N17-N26 added at r1 (sect
      status and descriptive_marginal_pairs). r1's reader looked only at the top level, so a real file gave G4 no
      rows at all and a Grounding row at |rho| >= 0.50 could not set class C. A flat file is still read; a file with
      neither block counts as "no rows issued".
+ N30 (after the lock; rehearsal of 2026-11-29) Section 4.5 computes A_t5+ "with P, C*, G* at t5". For the four
+     G* SHRINK candidates G*_shr at t5 needs each unit's g and o at t5; v1.22's Stage 1 writes only G*_t5
+     (CONFIG g_stats_t5 = None, open question Q4). r1's code then gave every unit G*_shr,t5 = NOT RATED and still
+     computed a criterion, so A_t5+ carried no Grounding at all for those four candidates (MOD4: factor 0.5 for
+     every unit; ADD4: the mean of the other three) and they could be selected on a retest that never re-measured
+     Grounding. Now, with no unit's g and o at t5, a SHRINK row's criterion is "not computable" and, by section
+     4.5, it cannot be selected; FLOOR rows are unchanged. Supplying g_stats_t5 restores all eight.
 """
 from __future__ import annotations
 
@@ -549,6 +556,11 @@ T5_LABELS = {"after_unscored": "registered after t5's collection began, before a
              "after_scored": "registered after t5 was scored; t5 selection replaced (MQ_PreT5)"}
 
 
+T5_SHRINK_NOT_COMPUTABLE = ("not computable (N30): G*_shr at t5 needs each unit's g and o at t5, and v1.22's Stage 1 "
+                            "writes only G*_t5 (CONFIG v1.22 g_stats_t5 = None; open question Q4); a candidate whose "
+                            "criterion is not finite cannot be selected (section 4.5)")
+
+
 def select_tied(rows: list) -> tuple[float, list]:
     """Section 4.5 (r1): among rows with a finite criterion, those >= the highest - 0.01 are tied (inclusive; 1e-12
     slack for float as AIAS 3.0's select()), ordered simplest first: FLOOR over SHRINK (Grounding), Cov* over
@@ -576,7 +588,10 @@ def calibration(units: dict, n_boot: int = N_BOOT, t5: bool = True, t5_label: st
         row = {"candidate": cand_name(spec), "low_count_rule_G": low, "coverage_input": cov,
                "coverage_input_rule": COVERAGE_INPUTS[cov], "form": form,
                "share_G_rated_112": sum(1 for v in G4.values() if _f(v)) / len(units), **cons}
-        if t5:
+        if t5 and low == "SHRINK" and not any(_f(u.get("g5")) for u in units.values()):
+            # N30: G*_shr at t5 needs per-unit g and o at t5; without them A_t5+ would carry no G* at all
+            row["partial_retest_A_t4_t5"] = {"rho_w": None, "n": 0, "label": T5_SHRINK_NOT_COMPUTABLE}
+        elif t5:
             G5 = g_candidate(units, low, "t5")
             A5 = composite_map(units, G5, Cv, form, "t5")      # Cov* held at its t4 value (section 4.5)
             rel = rho_pair(A4, A5, n_boot=n_boot, boot_seed=SEEDS["calibration_selection_bootstrap"])
