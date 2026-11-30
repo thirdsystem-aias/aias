@@ -1,4 +1,6 @@
-# Proposed DEVIATIONS entries, AIAS™ 6.0 Preview (not filed)
+# Proposed DEVIATIONS entries, AIAS™ 6.0 Preview (FILED)
+
+**Filed Mon 2026-11-30 (1:06 am run):** Entries 1 to 7 were checked (three factual fixes: Entry 1 calls 1 and 2, Entry 5 sections 0/4.5/7.1, Entry 7 provenance) and appended to `osf/aias_6_0_preview/anchor/DEVIATIONS.md` on aias-6.0-preview (3a41edd) and on this branch (e3f53fd). That file is the record; this one is kept as the draft history.
 
 Drafted Sun 2026-11-29 by lane F of the AIAS runner from the review of the synthetic rehearsal. **Not part of the
 locked record.** `osf/aias_6_0_preview/anchor/DEVIATIONS.md` is in the lock manifest and is only appended to (C2:
