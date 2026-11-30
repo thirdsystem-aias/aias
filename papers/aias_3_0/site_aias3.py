@@ -89,6 +89,8 @@ def main(argv=None):
     se["date"] = f"{mon[:3]} {yr}"
     for k in ("reportPages", "paperPages"):
         se[k] = int(se[k])
+    for k in ("found", "short"):                 # the site's typography: typographic apostrophe in plain copy
+        se[k] = se[k].replace("'", "\u2019")
     if a.synthetic:
         filled["_SYNTHETIC"] = "SYNTHETIC rehearsal content: NOT RESULTS; never copy into the website's main"
     a.out_dir.mkdir(parents=True, exist_ok=True)
