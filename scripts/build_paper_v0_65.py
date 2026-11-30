@@ -19,6 +19,11 @@ ROOT = Path(__file__).resolve().parents[1]
 PAPER_DIR = ROOT / "papers" / "v0_65"
 sys.path.insert(0, str(ROOT / "scripts"))
 
+# PDF Author field (d18f78c): the title page is hand-authored LaTeX and the YAML has no author:, so the plain
+# name is passed as author-meta; the shared filter keeps LaTeX out of the field if an author: is ever added.
+AUTHOR_META = "Pablo Ulpiano González Castro"
+AUTHOR_META_FILTER = ROOT / "scripts" / "pandoc" / "plain_author_meta.lua"
+
 # Unicode -> LaTeX substitutions (Carlito glyph gaps): the v0.41/v0.42 list, plus ₄ ₅ ₆ for t4-t6.
 # Curly quotes ‘ ’ “ ” are deliberately NOT substituted: Carlito has the glyphs, and the old ` / `` / '' forms
 # were read by pandoc as code-span openers (quoted words garbled, text swallowed).
@@ -119,7 +124,10 @@ def main(argv=None):
     tmp.write_text(apply_subs(raw), encoding="utf-8")
     cmd = ["pandoc", str(tmp), "-o", str(a.output), "--pdf-engine=xelatex",
            f"--resource-path={PAPER_DIR}:{a.source.parent}", "--standalone",
-           f"--lua-filter={PAPER_DIR / 'tables_as_tabular.lua'}"]
+           f"--lua-filter={PAPER_DIR / 'tables_as_tabular.lua'}",
+           f"--lua-filter={AUTHOR_META_FILTER}"]
+    if not re.search(r"^author(-meta)?:", raw.split("\n---\n", 1)[0], re.M):
+        cmd += ["--metadata", f"author-meta={AUTHOR_META}"]
     print(f"Building: {a.source} -> {a.output}")
     r = subprocess.run(cmd, capture_output=True, text=True, cwd=str(PAPER_DIR))
     tmp.unlink(missing_ok=True)

@@ -80,7 +80,7 @@ def build(output: Path, code: str) -> dict:
     fd, base_pdf = tempfile.mkstemp(suffix=".pdf", prefix="brief_v0_65_base_")
     os.close(fd)
     c = Canvas(base_pdf, pagesize=(t.page_w, t.page_h))
-    c.setTitle(f"{C.TITLE} — AIAS™ v0.65")
+    c.setTitle(f"{C.TITLE}: AIAS™ v0.65")
     c.setAuthor("Pablo Ulpiano González Castro")
     c.setSubject(RC.pdf_subject(code, PDF_SUBJECT))
     c.setKeywords(RC.pdf_keywords(code, "Third System", "AIAS v0.65", "Cross-cultural identity load", t.website))

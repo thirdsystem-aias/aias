@@ -312,7 +312,7 @@ Two limits bear directly on these readings. The cultural questions translate les
 
 # 6. Limitations
 
-1. **Language, not market or culture.** v0.62 names no country, sends no system prompt and uses the same three US-developed models in every language. A difference between languages describes how these models answer in that language; it does not describe what users in any country receive, and it is no measured difference between collectivist and individualist cultures. No culture index is attached.
+1. **The design varies the language alone.** v0.62 names no country, sends no system prompt and uses the same three US-developed models in every language. A difference between languages describes how these models answer in that language; it does not describe what users in any country receive, and it is no measured difference between collectivist and individualist cultures. No culture index is attached.
 2. **Translation.** The cultural questions translate less cleanly than the category questions. On translation-equivalent questions only (S-Drift) every test falls below the floor, and Chinese cosmetics drops out. The translations were made by a model and checked by other models only, without native review (v0.62).
 3. **Coding by language.** Korean and Chinese mentions rest on v0.62's alias table, mostly unconfirmed on brand sites before its lock; a brand under-counted in one channel and not the other would move its identity load. S-Alias, S-Script and S-Language are NOT AVAILABLE from the locked scorer (DEVIATIONS Entry 3).
 4. **Time and language are confounded.** t₄ was collected in mid-November 2026 and v0.62 on 25 November 2026. D3 shows English identity load's own stability across time and panel, which is of the same size as the language agreement.
