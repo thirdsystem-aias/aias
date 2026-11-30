@@ -1,0 +1,21 @@
+------------------------------------------------------------------
+v043_snapshot | mode: dry | Mon 2026-11-30 12:23 CST | log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/v043_snapshot_dry_20261130T182321Z.log
+------------------------------------------------------------------
+1. Lock, anchor, scripts
+  [ok]   tag v0.43-prereg-r1 present locally
+  [ok]   anchor file present
+  [ok]   locked scripts and registries unchanged
+2. Offline tests (mock data, keys removed)
+  [ok]   tests: PASS test_window_sums_sunday_weeks 16/16 pass 
+3. Date rules
+  [WARN] today 2026-11-30 is not the 1st (fine for a dry run)
+  [ok]   no snapshot yet for 2026-11-30
+  [ok]   no paid collection running
+  [ok]   env SERPAPI_KEY is set (value not shown)
+4. Rehearsal on mock data in a temp copy (nothing sent, the worktree untouched)
+   mock world: 111 terms
+snapshot_2027-01-01: 28 requests, 0 missing
+  [ok]   rehearsal snapshot as of 2027-01-01: exit 0, 28 files in data/trends_raw/snapshot_2027-01-01 (temp copy /tmp/v43dry.UB22Bq)
+------------------------------------------------------------------
+RESULT: 0 failed check(s), 1 warning(s). Log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/v043_snapshot_dry_20261130T182321Z.log
+Dry run only: no SerpAPI request, no commit, no upload.

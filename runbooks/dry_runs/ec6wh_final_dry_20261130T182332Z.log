@@ -1,0 +1,29 @@
+------------------------------------------------------------------
+ec6wh_final | mode: dry | Mon 2026-11-30 12:23 CST | log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/ec6wh_final_dry_20261130T182332Z.log
+------------------------------------------------------------------
+  [ok]   osf_deposit.py: /Users/pablou/aias/_worktrees/_runner_tmp/osf_deposit/osf_deposit.py
+id | branch | local | files tracked / untracked | remote | due | status
+  [ok]   t5-v045 | v0.45 | osf/v45 | 48 tracked / 0 untracked | ec6wh:v45 | due 2026-12-14
+     rehearsal: staged 48 tracked file(s) in /tmp/ec6wh_stage.I5FGzD (local only)
+  [ok]   v121 | v1.21-u0 | osf/methodology/v1_21 | 71 tracked / 0 untracked | ec6wh:methodology/v1_21 | due 2027-02-12
+     rehearsal: staged 71 tracked file(s) in /tmp/ec6wh_stage.QBI3Vz (local only)
+  [ok]   v122 | v1.22 | osf/methodology/v1_22 | 31 tracked / 0 untracked | ec6wh:methodology/v1_22 | due 2027-02-12
+     rehearsal: staged 31 tracked file(s) in /tmp/ec6wh_stage.mBrXis (local only)
+  [NOT YET] arma-pull1: osf/arm_a/data/raw/pull1 not produced yet; due 2026-12-02 | arm A pull 1 raw responses + manifest (pull Tue Dec 1)
+  [NOT YET] arma-pull2: osf/arm_a/data/raw/pull2 not produced yet; due 2027-01-05 | arm A pull 2 raw responses + manifest (pull Mon Jan 4)
+  [ok]   arma-devs | arma-seo-prereg | osf/arm_a/DEVIATIONS.md | 1 tracked / 0 untracked | ec6wh:arm_a | due 2027-02-12
+     rehearsal: staged 1 tracked file(s) in /tmp/ec6wh_stage.ny4iK4 (local only)
+  [NOT YET] v43-snap-dec: osf/v43/data/trends_raw/snapshot_2026-12-01 not produced yet; due 2026-12-02 | v0.43 monthly snapshot Dec 1
+  [NOT YET] v43-snap-jan: osf/v43/data/trends_raw/snapshot_2027-01-01 not produced yet; due 2027-01-02 | v0.43 monthly snapshot Jan 1
+  [NOT YET] v43-snap-feb: osf/v43/data/trends_raw/snapshot_2027-02-01 not produced yet; due 2027-02-02 | v0.43 monthly snapshot Feb 1
+  [NOT YET] v43-amend: osf/v43/prereg/amendments not produced yet; due 2027-02-18 | v0.43 s2.6 component amendments (+ Keepa amendment if Pablo says go): must precede the first Stage 2 pull (Mar 10); after Feb 18 they cannot go to ec6wh
+  [ok]   aias3 | aias-3.0-draft | osf/aias_3_0 | 14 tracked / 0 untracked | ec6wh:aias_3_0 | due 2027-01-15
+     rehearsal: staged 14 tracked file(s) in /tmp/ec6wh_stage.ms5fxT (local only)
+  [ok]   aias4 | aias-4.0-prereg | osf/aias_4_0 | 8 tracked / 0 untracked | ec6wh:aias_4_0 | due 2027-02-12
+     rehearsal: staged 8 tracked file(s) in /tmp/ec6wh_stage.7dIXA3 (local only)
+  [ok]   preview60 | aias-6.0-preview | osf/aias_6_0_preview | 12 tracked / 0 untracked | ec6wh:aias_6_0_preview | due 2026-12-14
+     rehearsal: staged 12 tracked file(s) in /tmp/ec6wh_stage.FjQzGD (local only)
+  [ok]   v46-stage2 | v0.46-stage2-r2 | osf/v46 | 128 tracked / 0 untracked | ec6wh:v46 | due 2027-02-12
+     rehearsal: staged 128 tracked file(s) in /tmp/ec6wh_stage.xgneAf (local only)
+------------------------------------------------------------------
+RESULT: 0 failed check(s), 0 warning(s). Log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/ec6wh_final_dry_20261130T182332Z.log

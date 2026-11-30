@@ -1,0 +1,16 @@
+------------------------------------------------------------------
+keepa_month | mode: dry | Mon 2026-11-30 12:24 CST | log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/keepa_month_dry_20261130T182418Z.log
+------------------------------------------------------------------
+  [ok]   v0.43 worktree: /Users/pablou/aias/_worktrees/v0.43
+1. Decision and budget
+  [WARN] no --go-note: Pablo's go (spend and account) is required before any Keepa step
+   cost: NOT FIXED. No locked pre-registration or run log prices it. Cap: the $100-per-paper rule (CLAUDE.md, Collection budget).
+2. Pre-registration amendment (v0.43, dated, deposited BEFORE the Keepa pull; AIAS 4.0 pre-reg s8)
+  [FAIL] no Keepa amendment in osf/v43/prereg/amendments/ (hypotheses, outcome, product mapping, categories, cost)
+   it can still go to ec6wh v43/prereg/amendments until 2027-02-18; after that: OSF Registries (RB-03), linked to v0.43
+3. Account and script
+  [FAIL] env KEEPA_API_KEY not set (Pablo buys the Keepa month, then stores the key like the others)
+  [FAIL] collection script osf/v43/scripts/acquire_keepa_v0_43.py does not exist: it has to be built and tested (a Claude or developer run) before March
+  [ok]   no paid collection running
+------------------------------------------------------------------
+RESULT: 3 failed check(s), 1 warning(s). Log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/keepa_month_dry_20261130T182418Z.log

@@ -1,0 +1,132 @@
+------------------------------------------------------------------
+january_move_plan | mode: dry | Mon 2026-11-30 12:23 CST | log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/january_move_plan_dry_20261130T182331Z.log
+------------------------------------------------------------------
+1. Scripts and offline tests
+  [ok]   january-move contains 0d47d5a
+  [ok]   tests: Ran 18 tests in 0.006s OK 
+  [ok]   manifest /Users/pablou/aias/_worktrees/january-move/scripts/january_move/examples/test_manifest.json
+2. Plan (both scripts, dry run, keys removed)
+DRY RUN (nothing sent).
+1) POST https://api.osf.io/v2/draft_registrations/  (no project; provider osf)
+{
+  "data": {
+    "attributes": {
+      "category": "project",
+      "description": "",
+      "node_license": {
+        "copyright_holders": [
+          "Pablo Ulpiano González Castro"
+        ],
+        "year": "2027"
+      },
+      "tags": [
+        "test"
+      ],
+      "title": "TEST - January move dry run (unpublished draft, deleted after the check)"
+    },
+    "relationships": {
+      "license": {
+        "data": {
+          "id": "<license id>",
+          "type": "licenses"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "osf",
+          "type": "registration-providers"
+        }
+      },
+      "registration_schema": {
+        "data": {
+          "id": "<schema id of Open-Ended Registration>",
+          "type": "registration-schemas"
+        }
+      }
+    },
+    "type": "draft_registrations"
+  }
+}
+2) PATCH https://api.osf.io/v2/draft_registrations/<draft>/  registration_responses:
+{
+  "432-14": "[<pre-registration PDF uploaded to the draft node>]",
+  "432-2": "TEST - January move dry run. Draft registration created by the AIAS runner to check the API path; deleted without being submitted.",
+  "432-4": "<option starting 'Data does not yet exist'>"
+}
+3) submit (PUBLIC, PERMANENT, by hand only):  POST https://api.osf.io/v2/registrations/
+{
+  "data": {
+    "attributes": {
+      "draft_registration": "<draft>",
+      "registration_choice": "immediate"
+    },
+    "type": "registrations"
+  }
+}
+4) after each Zenodo record is published:  POST https://api.osf.io/v2/resources/ then PATCH:
+{
+  "data": {
+    "relationships": {
+      "registration": {
+        "data": {
+          "id": "<registration guid>",
+          "type": "registrations"
+        }
+      }
+    },
+    "type": "resources"
+  }
+}
+{
+  "data": {
+    "attributes": {
+      "description": "Data (Zenodo)",
+      "finalized": true,
+      "pid": "10.5281/zenodo.<N>",
+      "resource_type": "data"
+    },
+    "type": "resources"
+  }
+}
+  [ok]   OSF registration plan printed
+DRY RUN (nothing sent). Target: https://zenodo.org
+1) POST https://zenodo.org/api/deposit/depositions body {}
+2) PUT  <bucket>/test_payload.txt (72 B, md5 7bd864f20aa129ae474e59f476ff27af, application/octet-stream)
+3) PUT  https://zenodo.org/api/deposit/depositions/<id> body:
+{
+  "metadata": {
+    "access_right": "open",
+    "creators": [
+      {
+        "affiliation": "Third System; School of Visual Arts, MPS Branding Program",
+        "name": "González Castro, Pablo Ulpiano",
+        "orcid": "0009-0003-8968-9990"
+      }
+    ],
+    "description": "<p>Test deposit made by the AIAS runner to check the January 2027 archiving route. Not a study record. This draft is deleted after its metadata and file checksum are verified; it is never published.</p>",
+    "keywords": [
+      "AIAS",
+      "test"
+    ],
+    "license": "cc-by-4.0",
+    "notes": "Test only. The registration DOI here is the program archive (ec6wh) standing in for a study registration.",
+    "prereserve_doi": true,
+    "publication_date": "2026-11-30",
+    "related_identifiers": [
+      {
+        "identifier": "10.17605/OSF.IO/EC6WH",
+        "relation": "isSupplementTo",
+        "scheme": "doi"
+      }
+    ],
+    "title": "TEST - January move dry run (unpublished draft, deleted after the check)",
+    "upload_type": "dataset",
+    "version": "test-1"
+  }
+}
+4) GET   https://zenodo.org/api/deposit/depositions/<id> -> check metadata and md5s
+5) publish only by hand: publish --id <id> --execute --confirm-publish <id>
+  [ok]   Zenodo plan printed
+------------------------------------------------------------------
+RESULT: 0 failed check(s), 0 warning(s). Log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/january_move_plan_dry_20261130T182331Z.log
+Dry run only: no OSF or Zenodo call.

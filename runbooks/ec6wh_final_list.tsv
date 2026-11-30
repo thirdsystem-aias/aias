@@ -1,0 +1,18 @@
+# Everything that must be on OSF project ec6wh before it turns read-only on Fri 2027-02-19 (deadline: Thu 2027-02-18).
+# Columns (tab-separated): id	branch	local_dir (in that branch's worktree; tracked files only)	remote_path (in ec6wh osfstorage)	due	what
+# Source of the rule: CLAUDE.md "Deposit convention from January 2027" rules (1)-(2); per-study routes: january-move scripts/january_move/study_map_2027.csv.
+# A row whose local_dir does not exist yet is reported as NOT YET (expected for future outputs); it becomes a FAIL from 2027-02-08.
+t5-v045	v0.45	osf/v45	v45	2026-12-14	t5 wave: raw, coded, scored, paper, report, DEVIATIONS (collected Dec 3-6; result ~Dec 10)
+v121	v1.21-u0	osf/methodology/v1_21	methodology/v1_21	2027-02-12	v1.21 data, scorer, paper (finishes in ec6wh only if deposited by Feb 18)
+v122	v1.22	osf/methodology/v1_22	methodology/v1_22	2027-02-12	v1.22 Grounding pipeline outputs and paper (gate ~Dec 6)
+arma-pull1	arma-seo-prereg	osf/arm_a/data/raw/pull1	arm_a/data/raw/pull1	2026-12-02	arm A pull 1 raw responses + manifest (pull Tue Dec 1)
+arma-pull2	arma-seo-prereg	osf/arm_a/data/raw/pull2	arm_a/data/raw/pull2	2027-01-05	arm A pull 2 raw responses + manifest (pull Mon Jan 4)
+arma-devs	arma-seo-prereg	osf/arm_a/DEVIATIONS.md	arm_a	2027-02-12	arm A DEVIATIONS (any entry dated before Feb 19)
+v43-snap-dec	v0.43	osf/v43/data/trends_raw/snapshot_2026-12-01	v43/data/trends_raw/snapshot_2026-12-01	2026-12-02	v0.43 monthly snapshot Dec 1
+v43-snap-jan	v0.43	osf/v43/data/trends_raw/snapshot_2027-01-01	v43/data/trends_raw/snapshot_2027-01-01	2027-01-02	v0.43 monthly snapshot Jan 1
+v43-snap-feb	v0.43	osf/v43/data/trends_raw/snapshot_2027-02-01	v43/data/trends_raw/snapshot_2027-02-01	2027-02-02	v0.43 monthly snapshot Feb 1
+v43-amend	v0.43	osf/v43/prereg/amendments	v43/prereg/amendments	2027-02-18	v0.43 s2.6 component amendments (+ Keepa amendment if Pablo says go): must precede the first Stage 2 pull (Mar 10); after Feb 18 they cannot go to ec6wh
+aias3	aias-3.0-draft	osf/aias_3_0	aias_3_0	2027-01-15	AIAS 3.0 release outputs (pre-reg already in ec6wh, locked Nov 27)
+aias4	aias-4.0-prereg	osf/aias_4_0	aias_4_0	2027-02-12	AIAS 4.0 outputs if GB = PASS (~Dec 18, fallback Dec 30); if it slips to the Feb 19 slot it goes to Registries + Zenodo instead
+preview60	aias-6.0-preview	osf/aias_6_0_preview	aias_6_0_preview	2026-12-14	AIAS 6.0 Preview outputs (~Dec 7)
+v46-stage2	v0.46-stage2-r2	osf/v46	v46	2027-02-12	#76 v0.46 Stage 2 r2 files already deposited; re-check only (later Stage 1 IPA goes to Registries)

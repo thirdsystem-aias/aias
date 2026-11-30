@@ -1,0 +1,20 @@
+------------------------------------------------------------------
+v043_stage21 | mode: dry | Mon 2026-11-30 12:23 CST | log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/v043_stage21_dry_20261130T182324Z.log
+------------------------------------------------------------------
+1. Lock, anchor, scripts
+  [ok]   tag v0.43-prereg-r1 present locally
+  [ok]   anchor file present
+  [ok]   locked scripts and registries unchanged
+2. Offline tests (mock data, keys removed)
+  [ok]   tests: PASS test_window_sums_sunday_weeks 16/16 pass 
+3. Date rules
+  [WARN] Stage 2 not before 2027-03-10 (fine for a dry run)
+  [ok]   no paid collection running
+  [ok]   env SERPAPI_KEY is set (value not shown)
+4. Rehearsal on mock data in a temp copy (nothing sent, the worktree untouched)
+   mock world: 111 terms
+stage2_1: 28 requests, 0 missing
+  [ok]   rehearsal stage2-pull --n 1 as of 2027-03-10: exit 0, 28 files in data/trends_raw/stage2_1 (temp copy /tmp/v43dry.IFbH6V)
+------------------------------------------------------------------
+RESULT: 0 failed check(s), 1 warning(s). Log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/v043_stage21_dry_20261130T182324Z.log
+Dry run only: no SerpAPI request, no commit, no upload.

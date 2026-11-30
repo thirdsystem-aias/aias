@@ -1,0 +1,19 @@
+------------------------------------------------------------------
+ssrn_submit | mode: dry | Mon 2026-11-30 12:24 CST | log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/ssrn_submit_dry_20261130T182419Z.log
+------------------------------------------------------------------
+1. Calendar and pacing
+  [WARN] before 2027-02-01: SSRN paused (fine for a dry run)
+  [ok]   today is Mon
+  [ok]   0 submission(s) logged this week (2026-W49); max 3
+  [ok]   none logged today
+2. The paper
+  [ok]   AI-use statement present, verbatim
+  [WARN] no **JEL codes:** label: keep the JEL codes already on SSRN (revision)
+  [ok]   revision of SSRN 6817841
+  [ok]   PDF /Users/pablou/aias/_worktrees/aias1-ssrn-rev/papers/aias_1_0/aias_1_0_synthesis_paper.pdf (375482 bytes)
+3. Packet (local; scripts/generate_ssrn_packet.py)
+  [ok]   packet: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/ssrn_packet_aias_1_0_synthesis_paper_draft_20261130.md
+  [ok]   packet title matches the paper: AI Availability as a Third Measurable Layer of Brand Availability
+------------------------------------------------------------------
+RESULT: 0 failed check(s), 2 warning(s). Log: /Users/pablou/aias/_worktrees/continuity-runbooks/runbooks/dry_runs/ssrn_submit_dry_20261130T182419Z.log
+Dry run only: nothing submitted, nothing logged.
