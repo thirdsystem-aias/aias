@@ -2383,16 +2383,16 @@
         "tier": 3,
         "design": "v2",
         "git_tag": null,
-        "git_commit": "8c485a5",
+        "git_commit": "344a0a5",
         "repo_path": "reports/briefs/v0_65/TS-BR-v0.65-r1_in-spanish-korean-and-chinese-ai-models-tied-the-same-brands.pdf",
         "osf_path": "v65/paper/TS-BR-v0.65-r1_in-spanish-korean-and-chinese-ai-models-tied-the-same-brands.pdf",
         "osf_version": null,
-        "sha256": "17fa7e3f1b7b8d655a506f08e5747376d11444fe4a59c3e9bf3610a1ce12d59d",
-        "sha256_source": "local build at 8c485a5 (reports/briefs/v0_65/TS-BR-v0.65-r1_in-spanish-korean-and-chinese-ai-models-tied-the-same-brands.pdf)",
+        "sha256": "fd8e7bdfd25402f5de8d73da6295529be966f0cfe284c64ff06553f9f6a2fedc",
+        "sha256_source": "local build at 344a0a5 (reports/briefs/v0_65/TS-BR-v0.65-r1_in-spanish-korean-and-chinese-ai-models-tied-the-same-brands.pdf)",
         "website": null,
         "status": "current",
         "held": false,
-        "note": "Tier 3 brief of the v0.65 cross-cultural identity-load paper (r1, 8c485a5), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; shipped on the runner's defaults (Pablo, Nov 30, 2026, 12:02 pm). Review gate record reviews/TS-BR-v0.65-r1/2026-11-30.md. osf_path is the planned location beside the paper in OSF v65/paper/ (osf.io/ec6wh); staged in _runner_tmp/r1130b_v065, not yet deposited."
+        "note": "Tier 3 brief of the v0.65 cross-cultural identity-load paper (r1, 8c485a5; rebuilt at 344a0a5 with a colon in the PDF Title metadata, page text unchanged), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; shipped on the runner's defaults (Pablo, Nov 30, 2026, 12:02 pm). Review gate record reviews/TS-BR-v0.65-r1/2026-11-30.md. osf_path is the planned location beside the paper in OSF v65/paper/ (osf.io/ec6wh); staged in _runner_tmp/r1130b_v065, not yet deposited."
       }
     ]
   }
