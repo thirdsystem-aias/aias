@@ -133,6 +133,11 @@ at r0; N5, N7, N10, N11, N13-N15 were rewritten at r1, N17-N26 added at r1 (sect
      scored ref. Check: pi_hat recomputed from the same counts (V12.pi_hat_t4) must equal v0.45's pi_t5_S0 for
      every unit within 1e-9 (R1 (b)), so the counts come from v0.45's own analysis set; otherwise the run halts.
      No rule, floor or band changes.
+ N28 (after the lock; rehearsal of 2026-11-29) MQ_Lock reads the anchor the lock actually wrote: `files[]` with each
+     file's SHA-256 (checked against the manifest's lines) and the manifest's git blob (checked against the tag), as
+     AIAS 3.0's MQ_Lock does; the anchor has no `lock_manifest_sha256`, which r1's scorer required, so every real
+     run refused at MQ_Lock. A run must start from a tree that holds the lock's anchor and manifest (a branch that
+     contains 2334c05).
 """
 from __future__ import annotations
 
@@ -1411,6 +1416,38 @@ def build_units(p30: dict, v113units: dict, x112: dict, cov_shr: dict, t5: dict 
 # ===========================================================================
 # Lock, blindness, outputs
 # ===========================================================================
+def anchor_vs_manifest(root: Path, cfg: dict, a: dict, tag: str) -> list:
+    """The anchor must describe the manifest (N28). The anchor the lock wrote (git_anchor_aias_4_0.json at 2334c05,
+    as AIAS 3.0's) lists `files[]` with each file's SHA-256 and the manifest's own git blob, and has no
+    `lock_manifest_sha256`: every listed SHA-256 must equal the manifest's line for that path and the manifest's
+    git blob at the tag must equal the anchor's. An anchor that carries `lock_manifest_sha256` is checked by it."""
+    mp = root / cfg["manifest"]
+    if not mp.exists():
+        return [f"manifest {cfg['manifest']} does not exist"]
+    if "lock_manifest_sha256" in a:
+        return ([] if a["lock_manifest_sha256"] == P6.sha256_bytes(mp.read_bytes())
+                else ["the anchor's lock-manifest SHA-256 differs from the manifest"])
+    man = {}
+    for line in mp.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            h, p = line.split(None, 1)
+            man[p.strip()] = h
+    files = a.get("files") or []
+    why = []
+    if not files:
+        why.append("the anchor lists no files and no lock-manifest SHA-256")
+    for e in files:
+        if e.get("path") == cfg["manifest"]:
+            blob = P6._git_ok(root, "rev-parse", "-q", "--verify", f"{tag}:{cfg['manifest']}")
+            if e.get("git_blob") != blob:
+                why.append(f"the anchor's git blob of the manifest ({e.get('git_blob')}) differs from the tag's ({blob})")
+        elif man.get(e.get("path")) != e.get("sha256"):
+            why.append(f"anchor SHA-256 of {e.get('path')} differs from the manifest")
+    if set(man) - {e.get("path") for e in files}:
+        why.append(f"manifest files missing from the anchor: {sorted(set(man) - {e.get('path') for e in files})}")
+    return why
+
+
 def mq_lock(root: Path, cfg: dict) -> dict:
     """MQ_Lock (section 11.2): tag, anchor naming the tag's commit and the manifest, manifest files unchanged
     (DEVIATIONS may only grow): the Preview's verify_manifest, imported."""
@@ -1424,9 +1461,7 @@ def mq_lock(root: Path, cfg: dict) -> dict:
         a = json.loads(ap.read_text(encoding="utf-8"))
         if a.get("tag") != tag or a.get("commit") != P6._git_ok(root, "rev-parse", f"{tag}^{{commit}}"):
             why.append("the anchor does not name the tag's commit")
-        mp = root / cfg["manifest"]
-        if not mp.exists() or a.get("lock_manifest_sha256") != P6.sha256_bytes(mp.read_bytes()):
-            why.append("the anchor's lock-manifest SHA-256 differs from the manifest")
+        why += anchor_vs_manifest(root, cfg, a, tag)
         why += P6.verify_manifest(root, cfg["manifest"], tag, append_only=(cfg["deviations"],))
         pt = cfg["prereg_text"]
         commit = P6._git_ok(root, "rev-parse", f"{tag}^{{commit}}")

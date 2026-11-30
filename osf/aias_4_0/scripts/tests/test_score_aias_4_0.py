@@ -489,7 +489,7 @@ def make_t5_calls(rng, keys, first_call=None, served_mismatch=0):
 
 def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=None, cov_shr_tamper=False,
               t5_first_call=None, lock_text=PREREG_TEXT, late_stage1=False, t5_served_mismatch=0,
-              t5_pi_tamper=False):
+              t5_pi_tamper=False, anchor_style="files", anchor_tamper=False):
     """Scratch repository: synthetic t4 S1 answers, v1.13-style verdicts computed with v1.13's own functions, v1.12 /
     AIAS 3.0 / v0.45 / v1.22 files with the configured paths, a locked pre-registration tag and anchor."""
     root = Path(tmp)
@@ -642,8 +642,16 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=Non
     _git(root, "commit", "-q", "-m", "lock")
     _git(root, "tag", "-a", cfg["prereg_tag"], "-m", "lock")
     cfg["prereg_text"]["lock_commit"] = _git(root, "rev-parse", "HEAD")    # the scratch lock, not fffb9f8
-    _put(root, cfg["anchor"], json.dumps({"tag": cfg["prereg_tag"], "commit": _git(root, "rev-parse", "HEAD"),
-                                          "lock_manifest_sha256": hashlib.sha256(man.encode()).hexdigest()}))
+    anchor = {"tag": cfg["prereg_tag"], "commit": _git(root, "rev-parse", "HEAD")}
+    if anchor_style == "legacy":
+        anchor["lock_manifest_sha256"] = hashlib.sha256(man.encode()).hexdigest()
+    else:      # the schema the real lock wrote (git_anchor_aias_4_0.json at 2334c05)
+        anchor["files"] = [{"path": f, "sha256": hashlib.sha256((root / f).read_bytes()).hexdigest(),
+                            "git_blob": _blob((root / f).read_bytes())} for f in sorted([pre, dev])]
+        anchor["files"].append({"path": cfg["manifest"], "git_blob": _blob(man)})
+        if anchor_tamper:
+            anchor["files"][0]["sha256"] = "0" * 64
+    _put(root, cfg["anchor"], json.dumps(anchor))
     _git(root, "add", "-A")
     _git(root, "commit", "-q", "-m", "anchor")
     if late_stage1:                                   # v1.22's Stage 1 committed after the lock (as GB will be)
@@ -956,6 +964,25 @@ class TestPreregCommitPinned(unittest.TestCase):
             with self.assertRaises(S.Refused) as cm:
                 S.run("calibration", root, cfg, n_perm=10, n_boot=10)
             self.assertIn("MQ_Lock", str(cm.exception))
+
+
+class TestN28AnchorSchema(unittest.TestCase):
+    def test_real_anchor_schema_legacy_key_and_tamper(self):
+        for style, tamper, ok in (("files", False, True), ("legacy", False, True), ("files", True, False)):
+            with self.subTest(style=style, tamper=tamper), tempfile.TemporaryDirectory() as d:
+                root, cfg = make_repo(d, anchor_style=style, anchor_tamper=tamper)
+                if ok:
+                    self.assertTrue(S.mq_lock(root, cfg)["ok"])
+                else:
+                    with self.assertRaises(S.Refused) as cm:
+                        S.mq_lock(root, cfg)
+                    self.assertIn("anchor SHA-256", str(cm.exception))
+
+    def test_the_real_lock_passes_when_present(self):
+        a = S.ROOT / S.CONFIG["anchor"]
+        if not a.exists() or not S.P6.tag_exists(S.ROOT, S.PREREG_TAG):
+            self.skipTest("the real anchor and tag are not in this tree (branch without the lock)")
+        self.assertTrue(S.mq_lock(S.ROOT, S.CONFIG)["ok"])
 
 
 class TestN27T5Mentions(unittest.TestCase):
