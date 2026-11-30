@@ -13,7 +13,10 @@ local function render(blocks)
 end
 
 local function cell_text(c)
-  return pandoc.utils.stringify(c.contents)
+  -- visible text, roughly: a LaTeX command (\times, \rho) counts as one character, $ { } as none
+  local s = pandoc.utils.stringify(c.contents)
+  s = s:gsub('\\%a+', 'x'):gsub('[%$%{%}_%^]', '')
+  return s
 end
 
 local function row(r)
@@ -35,18 +38,34 @@ function Table(tbl)
     end
   end
   for _, b in ipairs(tbl.bodies) do for _, r in ipairs(b.body) do scan(r) end end
-  local nlong = 0
-  for i = 1, ncol do if maxlen[i] > 45 then nlong = nlong + 1 end end
+  -- AIAS 6.0 Preview (lane F, Nov 29): a table whose cells add up to more than a line of \small text wraps every
+  -- column wider than 24 characters in a p{} column sized by its longest cell, so that no column runs into the next
+  -- (Table 2 of the synthetic rehearsal); narrower tables keep the old rule (cells over 45 characters wrap).
+  local total, nlong = 0, 0
+  for i = 1, ncol do
+    total = total + math.max(maxlen[i], 4) + 2
+    if maxlen[i] > 45 then nlong = nlong + 1 end
+  end
+  local wide = total > 92
+  local narrow_w, wide_sum = 0, 0
+  for i = 1, ncol do
+    if wide and maxlen[i] > 24 then wide_sum = wide_sum + math.min(maxlen[i], 70)
+    else narrow_w = narrow_w + (math.max(maxlen[i], 4) + 2) * 0.0106 end
+  end
   local spec = {}
   for i, cs in ipairs(tbl.colspecs) do
     local a = tostring(cs[1])
-    if maxlen[i] > 45 then
+    if wide and maxlen[i] > 24 then
+      local w = (0.95 - narrow_w - 0.012 * ncol) * math.min(maxlen[i], 70) / wide_sum
+      spec[i] = string.format('>{\\raggedright\\arraybackslash}p{%.3f\\linewidth}', math.max(w, 0.08))
+    elseif (not wide) and maxlen[i] > 45 then
       spec[i] = string.format('>{\\raggedright\\arraybackslash}p{%.2f\\linewidth}', 0.62 / nlong)
     elseif a == 'AlignRight' then spec[i] = 'r'
     elseif a == 'AlignCenter' then spec[i] = 'c'
     else spec[i] = 'l' end
   end
-  local out = {'\\begin{table}[htbp]', '\\centering', '\\small'}
+  -- [H]: a table stays where the text puts it (no table floating into the middle of a sentence)
+  local out = {'\\begin{table}[H]', '\\centering', '\\small'}
   local cap = render(tbl.caption.long)
   if cap ~= '' then table.insert(out, '\\caption{' .. cap .. '}') end
   table.insert(out, '\\resizebox{\\ifdim\\width>\\linewidth\\linewidth\\else\\width\\fi}{!}{%')

@@ -7,6 +7,7 @@ locked scorer's own outputs on its own synthetic test repository, or scenarios d
   python3 papers/aias_6_0_preview/tests/test_fill_paper_aias6.py
 """
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -179,7 +180,7 @@ class TestFill(unittest.TestCase):
                                                       ("PREREG_TAG", "PREREG_COMMIT", "PREREG_DATE", "DEV_SENTENCE",
                                                        "VALIDATION_LINE", "FIG_DIR", "DROPPED", "R_GATE_SOURCE_WORD"))))
             allowed |= {"1.14", "1.12", "1.13", "1.11", "0.42", "1.9", "2.0", "6.6", "4.2", "4.3", "6.4", "7", "3",
-                        "4", "5", "6", "1", "2", "0.30", "0.50", "95"}
+                        "4", "5", "6", "1", "2", "0.30", "0.50", "95", "11.3", "3.9", "3.8", "3.6", "3.5", "3.4"}
             part = section(text, "# Abstract", "**Keywords") + section(text, "# 3. Results", "# 4. Discussion")
             stray = [t for t in VV.numeric_tokens(part) if t not in allowed]
             self.assertFalse(stray, f"{s}: {stray[:10]}")
@@ -210,8 +211,8 @@ class TestFill(unittest.TestCase):
             self.assertEqual(V["gate_states"]["R"], "MARGINAL")
             self.assertNotIn("R", V["K"])
             self.assertIn("Ranking (retest pending) is MARGINAL: v1.14's Stage 1 interim verdict was MARGINAL "
-                          "(H1\\_Sep\\_Presence, $\\rho_w$ = 0.410, $n$ = 70)", text)
-            self.assertIn("shown in a separate band below the profile, labelled under review, and is not in $K$", text)
+                          "(separation from Presence: H1\\_Sep\\_Presence, $\\rho_w$ = 0.410, $n$ = 70)", text)
+            self.assertIn("Ranking is labelled under review and is not in $K$", text)
             self.assertIn("excluded from the composite check", text)
             self.assertIn("## 3.6 Parts under review", text)
             self.assertNotIn("Ranking", val.vals["TABLE_S"])
@@ -228,7 +229,8 @@ class TestFill(unittest.TestCase):
     def test_every_case_and_flag_renders(self):
         text, val, cases, flags = FILLED["six_partial"]
         vals = dict(val.vals)
-        for extra in ("R_LEGS", "COV_LEGS", "G_LEGS", "R_GATE_SOURCE_WORD", "DROPPED", "U_CAUSE"):
+        for extra in ("R_LEGS", "COV_LEGS", "G_LEGS", "R_GATE_SOURCE_WORD", "DROPPED", "U_CAUSE",
+                      "R_LEG_NOTE_SENTENCE"):
             vals.setdefault(extra, "x")
         for var, vs in EXPECTED.items():
             for v in vs:
@@ -243,6 +245,91 @@ class TestFill(unittest.TestCase):
             self.assertEqual(text.count(AI_USE), 1)
             self.assertIn("(provisional)", text.splitlines()[1])
             self.assertIn(load(s)["results"]["validation_status_line"], text)
+
+
+class TestReviewFixes(unittest.TestCase):
+    """The template fixes of the Nov 29 review (lane F): every outcome prints the sentence that fits it."""
+
+    def test_stage2_marginal_names_every_leg_in_plain_words(self):
+        text, val, cases, flags = FILLED["ranking_final_marginal"]
+        self.assertIn("Ranking is MARGINAL: v1.14's final gate after its retest was MARGINAL (separation from Presence: "
+                      "H1\\_Sep\\_Presence, $\\rho_w$ = 0.410, $n$ = 70; separation from search-on Presence: "
+                      "H4\\_Sep\\_Presence\\_S1, $\\rho_w$ = 0.460, $n$ = 65; retest stability: "
+                      "H3\\_Retest\\_Reliability, $\\rho$ = 0.420, $n$ = 50, under the 0.50 stability bar)", text)
+        self.assertFalse("retest pending" in section(text, "# 3. Results", "# Declarations"))
+        self.assertIn("(separation from Presence: H1\\_Sep\\_Presence, $\\rho_w$ = 0.340 (search on) and", text)
+        rv = val.vals["REPORT_UNDER_REVIEW"]
+        self.assertIn("Ranking is under review: in its own study its scores partly followed Presence (rank correlation "
+                      "0.41, between the two bars)", rv)
+        self.assertIn("were only partly stable from one wave to the next (rank correlation 0.42, under the 0.50 "
+                      "stability bar)", rv)
+        self.assertIn("Grounding is under review", rv)
+        self.assertTrue(flags["R_LEG_NOTE"])
+
+    def test_fail_part_negative_result_and_appendix_table(self):
+        text, val, cases, flags = FILLED["ranking_final_fail"]
+        self.assertEqual(cases["CASE_R"], "FAIL")
+        self.assertIn("a negative result, with its paper (Methodology v1.14)", text)
+        self.assertTrue(flags["ANY_FAIL_PART"])
+        self.assertIn("Presence × Ranking", val.vals["TABLE_FAIL"])
+        self.assertIn("Descriptive correlations of the parts that did not pass their own gate", text)
+        self.assertNotIn("Ranking", val.vals["TABLE_S"])
+
+    def test_undetermined_part_prints_its_data_cause(self):
+        text, val, cases, flags = FILLED["parts_failed"]
+        self.assertEqual(cases["CASE_G"], "UNDETERMINED")
+        self.assertIn("Grounding's Paper A gate was UNDETERMINED, with the data cause: ", text)
+
+    def test_deviations_entries_counted_and_sentiment_entry_named(self):
+        base = FP.DEVIATIONS.read_text(encoding="utf-8")
+        txt, basis, info = FP.deviations_text(FP.DEVIATIONS)
+        self.assertEqual(info["n"], 0)
+        self.assertIn("no entries after it", txt)
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "DEVIATIONS.md"
+            p.write_text(base + "\n## Entry 1 — ex post (2026-11-25): Sentiment's legacy-panel reading not delivered\n\n"
+                         "x\n\n## Entry 2 — ex post (2026-11-25): another\n\ny\n", encoding="utf-8")
+            txt, basis, info = FP.deviations_text(p)
+            self.assertEqual((info["n"], info["sentiment"]), (2, 1))
+            self.assertIn("two entries after it (Entries 1–2)", txt)
+            old = os.environ.get(FP.DEVIATIONS_ENV)
+            os.environ[FP.DEVIATIONS_ENV] = str(p)
+            try:
+                text, val, cases, flags = FP.fill(FIX / "ranking_final_marginal", synthetic=True)
+            finally:
+                os.environ.pop(FP.DEVIATIONS_ENV) if old is None else os.environ.__setitem__(FP.DEVIATIONS_ENV, old)
+            self.assertIn("This departs from §3.4 and W2 of the plan (DEVIATIONS Entry 1): no legacy-panel reading can "
+                          "be printed.", text)
+
+    def test_lean_sentence_follows_the_medians(self):
+        for s, (text, val, cases, flags) in FILLED.items():
+            V = load(s)["results"]
+            d9 = (V["descriptives"]["D9_coverage"].get("U_K_against_all") or {}).get("P") or {}
+            if not flags["STRUCT"] or "U_K" not in d9:
+                continue
+            leans = d9["U_K"]["median"] > d9["all"]["median"]
+            self.assertEqual(flags["UK_LEANS"], leans, s)
+            self.assertEqual("does not lean" in val.vals["UK_SENTENCE"], not leans, s)
+            self.assertEqual("do not lean" in val.vals["LEAN_DISCUSSION"], not leans, s)
+
+    def test_sensitivity_changes_are_printed_beside_the_verdict(self):
+        for s, (text, val, cases, flags) in FILLED.items():
+            if not flags["STRUCT"]:
+                continue
+            ch = [c for c in load(s)["results"]["sensitivities"].get("verdict_changes") or []
+                  if c["test"] in ("H_Structure", "H_PC_N3")]
+            a = text.index("## 3.5")
+            sec = text[a:text.index("\n## 3.", a + 5)]
+            self.assertEqual("The primary result stands." in sec, bool(ch), s)
+            self.assertNotIn("SH\\_search", text, s)
+
+    def test_voice_rules_in_the_filled_text(self):
+        for s, (text, val, cases, flags) in FILLED.items():
+            body = text[:text.index("# References")].replace(val.vals["FIG_CAPTION"], "")
+            self.assertNotRegex(body, r"(?m)(^|[.!?] )And ", s)
+            self.assertEqual(body.count(" --- "), 0, s)
+            self.assertNotIn("printed beside, never pooled", val.vals["BRIDGE_SENTENCE"])
+            self.assertFalse("shown below the profile" in text, s)
 
 
 class TestRefusals(unittest.TestCase):
