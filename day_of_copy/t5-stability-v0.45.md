@@ -33,6 +33,8 @@ There is no rehearsal runbook for v0.45 (branch `rehearsal-t5` carries the lock 
 | FALSIFIED | T5-F-sum, T5-F-lead, 8.1 to 8.6, keeps-up T5-K-*-F |
 | UNDETERMINED | T5-U-sum, T5-U-lead, 8.4 to 8.6 only, keeps-up T5-K-*-U |
 
+Drift PARTIAL splits on its exact p, as the paper and the brief now do (`rehearsal-t5` f69fa1c): p_exact < .05 is PARTIAL_MOVED and takes T5-D-PARTIAL-MOVED; p_exact ≥ .05 is PARTIAL_OPEN and takes T5-D-PARTIAL-OPEN. With Presence CONFIRMED, PARTIAL_OPEN is the brief's HOLD_MOVED_OPEN class (title "…kept their brand order, with some movement not ruled out"): use T5-C-sum-OPEN in place of T5-C-sum. The site's draft "found" line follows the same key (`wire_site_t5.py`, `text_class`).
+
 Add T5-RP (reduced panel) to every block when the common panel in S0 has two models. Add T5-SQ-diff when any label changes under S-Q, else T5-SQ-same. The lead's last sentence is the drift line from 8.1 for that word.
 
 ## 3. Placeholders
@@ -44,6 +46,10 @@ Add T5-RP (reduced panel) to every block when the common panel in S0 has two mod
 **T5-C-sum**
 
 > Three weeks later, on the same three newest AI models, brands kept their order by how often they were named ({rho}, 112 brands).
+
+**T5-C-sum-OPEN** (drift PARTIAL with p_exact ≥ .05)
+
+> Three weeks later, on the same three newest AI models, brands kept their order by how often they were named ({rho}, 112 brands), with some movement not ruled out.
 
 **T5-C-lead**
 
@@ -87,9 +93,13 @@ Add T5-RP (reduced panel) to every block when the common panel in S0 has two mod
 
 > The order moved no more between the two rounds than between two runs of the same round, so we found no drift beyond run-to-run noise.
 
-**T5-D-PARTIAL**
+**T5-D-PARTIAL-MOVED** (p_exact < .05)
 
 > Between the two rounds the order moved a little more than between two runs of the same round ({sr}), short of a change a reader would notice.
+
+**T5-D-PARTIAL-OPEN** (p_exact ≥ .05)
+
+> The exact test found no movement between the two rounds beyond run-to-run noise ({sr}), but the order agreed less closely than the bar we set for no drift, so movement beyond run-to-run noise is not ruled out.
 
 **T5-D-FALSIFIED**
 

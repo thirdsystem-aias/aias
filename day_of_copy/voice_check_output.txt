@@ -16,7 +16,7 @@ TOTAL HARD: 0
 --- voice_check.py --strings day_of_copy/strings/aias-6.0-preview.straight.txt
 TOTAL HARD: 0
 --- grep and site limits: 0 grep hits
-#### t5-stability-v0.45.md: 41 copy blocks
+#### t5-stability-v0.45.md: 43 copy blocks
 --- voice_check.py --strings day_of_copy/strings/t5-stability-v0.45.txt
 TOTAL HARD: 0
 --- voice_check.py --strings day_of_copy/strings/t5-stability-v0.45.straight.txt
@@ -34,7 +34,7 @@ none
 == aias-6.0-preview.md
   rhythm: {"sentences": 67, "mean_words": 35.9, "cv": 0.97, "flat_runs": "3 of 65 windows", "short_lt10": 13, "long_gt40": 18, "colons": 59, "possible_triads": 10}
 == t5-stability-v0.45.md
-  rhythm: {"sentences": 54, "mean_words": 38.8, "cv": 2.2, "flat_runs": "3 of 52 windows", "short_lt10": 9, "long_gt40": 12, "colons": 37, "possible_triads": 7}
+  rhythm: {"sentences": 57, "mean_words": 39.4, "cv": 2.26, "flat_runs": "3 of 55 windows", "short_lt10": 9, "long_gt40": 12, "colons": 39, "possible_triads": 8}
 TOTAL HARD: 0
 
 #### Copy blocks read as one text per release (rhythm)
@@ -45,5 +45,5 @@ TOTAL HARD: 0
 == strings/aias-4.0.txt
   rhythm: {"sentences": 88, "mean_words": 27.6, "cv": 0.47, "flat_runs": "8 of 86 windows", "short_lt10": 2, "long_gt40": 13, "colons": 29, "possible_triads": 9}
 == strings/t5-stability-v0.45.txt
-  rhythm: {"sentences": 42, "mean_words": 27.6, "cv": 0.39, "flat_runs": "11 of 40 windows", "short_lt10": 0, "long_gt40": 7, "colons": 1, "possible_triads": 4}
+  rhythm: {"sentences": 44, "mean_words": 27.9, "cv": 0.38, "flat_runs": "10 of 42 windows", "short_lt10": 0, "long_gt40": 7, "colons": 1, "possible_triads": 4}
 TOTAL HARD: 0

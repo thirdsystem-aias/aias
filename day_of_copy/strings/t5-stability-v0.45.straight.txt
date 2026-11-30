@@ -1,4 +1,5 @@
 Three weeks later, on the same three newest AI models, brands kept their order by how often they were named ({rho}, 112 brands).
+Three weeks later, on the same three newest AI models, brands kept their order by how often they were named ({rho}, 112 brands), with some movement not ruled out.
 We asked the newest model of each of three providers the same 142 questions about 112 brands in five categories a second time, three weeks after the first, with the same code and settings, and compared the two rounds with tests fixed before either existed. Brands kept their order by how often the models named them ({rho}, 112 brands; confirmed, as set in advance). {drift_line}
 Three weeks later, on the same newest AI models, brands only partly kept their order by how often they were named ({rho}, 112 brands).
 We asked the newest model of each of three providers the same 142 questions about 112 brands in five categories a second time, three weeks after the first, with the same code and settings, and compared the two rounds with tests fixed before either existed. The order of brands by how often the models named them held only partly ({rho}, 112 brands), between the two bars we had set. {drift_line}
@@ -8,6 +9,7 @@ Whether brands kept their order over three weeks on the newest AI models couldn'
 We set out to ask the newest model of each of three providers the same 142 questions about 112 brands a second time, three weeks after the first. Fewer than two of the three models answered enough of their questions in both rounds, so under the rule we fixed in advance the stability tests couldn't run. The paper reports what was collected and why, and it makes no claim about stability.
 The order moved no more between the two rounds than between two runs of the same round, so we found no drift beyond run-to-run noise.
 Between the two rounds the order moved a little more than between two runs of the same round ({sr}), short of a change a reader would notice.
+The exact test found no movement between the two rounds beyond run-to-run noise ({sr}), but the order agreed less closely than the bar we set for no drift, so movement beyond run-to-run noise is not ruled out.
 Between the two rounds the order moved more than run-to-run noise explains ({sr}), so something changed in three weeks on the same model names.
 Whether the order drifted beyond run-to-run noise couldn't be judged, because {drift_cause}.
 How evenly the models named each brand also kept its order ({rho_c}, {n_c} brands).
