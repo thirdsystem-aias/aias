@@ -1,0 +1,29 @@
+sampling params in call_anthropic_current / anthropic_params: none (temperature/top_p/top_k not sent)
+TODO: model IDs (PANEL, EXTRA_ARMS) and prices (budget_v0_47.py) as read 2026-11-30 (r1); re-verify from vendor docs at pre-registration (vendor re-check near 2027-02-05) and for the availability record (2027-02-11) [MODELS_REVERIFIED=False]
+block                         claude-fable-5-2       gpt-6-astra    gemini-4-argon     gpt-6.2-astra   claude-opus-5-5  total
+   1. Phase B S0 run 1 (N3)                   30                30                30                 0                 0     90
+   2. Phase B S0 run 2 (N3)                   30                30                30                 0                 0     90
+   3. Phase B S0 run 3 (N3)                   30                30                30                 0                 0     90
+   4. Phase A S0 run 1 (N3)                  112               112               112                 0                 0    336
+4x-1. Phase B S0 run 1 (X )                    0                 0                 0                30                30     60
+4x-2. Phase B S0 run 2 (X )                    0                 0                 0                30                30     60
+4x-3. Phase B S0 run 3 (X )                    0                 0                 0                30                30     60
+   5. Phase B S1 run 1 (N3)                   30                30                30                 0                 0     90
+   6. Phase B S1 run 2 (N3)                   30                30                30                 0                 0     90
+   7. Phase B S1 run 3 (N3)                   30                30                30                 0                 0     90
+
+TOTAL calls: 1056 (expected 1056) -> OK
+by model: {'claude-fable-5-2': 292, 'gpt-6-astra': 292, 'gemini-4-argon': 292, 'gpt-6.2-astra': 90, 'claude-opus-5-5': 90}  modes: {'claude-fable-5-2': 'batch', 'gpt-6-astra': 'standard', 'gemini-4-argon': 'standard', 'gpt-6.2-astra': 'standard', 'claude-opus-5-5': 'batch'}
+by condition: {'S0': 786, 'S1': 270}  by phase: {'B': 720, 'A': 336}
+
+worst-case reservation per request (USD; input/output/searches at the practical bounds of budget_v0_47.WORST):
+  claude-fable-5-2  batch    S0 0.336  S1 1.028
+  gpt-6-astra       standard S0 0.839  S1 2.419
+  gemini-4-argon    standard S0 0.168  S1 0.604
+  gpt-6.2-astra     standard S0 0.671  S1 1.955
+  claude-opus-5-5   batch    S0 0.168  S1 0.564
+budget: pause at $80, hard stop at $100; judge reserve $2.50; projection pause after block B-S1 run 1
+cost estimate (r1, cost_t6_draft.py, t6 prices; D5 N3 + gpt-6.2-astra B S0 x3 + opus-5-5 B S0 x3): central $77.62, high $161.45
+window: first call not before 2027-02-12T06:00:00+00:00; no new request after the earlier of 72 h from the first call and 2027-02-15T05:59:59+00:00
+availability record required before --collect: osf/v47/data/t6_availability_v0_47.json
+nothing sent.

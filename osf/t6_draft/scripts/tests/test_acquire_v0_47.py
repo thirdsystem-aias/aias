@@ -1,0 +1,413 @@
+#!/usr/bin/env python3
+"""
+Tests for the t6 (provisional v0.47) acquisition fork (acquire_v0_47.py, budget_v0_47.py, _fork_v0_47.py).
+Every provider call is stubbed: fake clients, fake senders and fake runners; no request leaves the machine, nothing is
+billed, no key is needed. t5's locked files are read with `git show` only.
+"""
+import ast
+import hashlib
+import inspect
+import json
+import subprocess
+import sys
+import tempfile
+import time
+import unittest
+from pathlib import Path
+from types import SimpleNamespace as NS
+from unittest import mock
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+import acquire_v0_47 as AQ          # noqa: E402
+import budget_v0_47 as BG           # noqa: E402
+import _fork_v0_47 as F             # noqa: E402
+
+ROOT = HERE.parents[3]
+T5_LOCKED = "f827d9d7eff6f756c3a10bfae886d9d624d2f958"      # tag v0.45-prereg-r1
+PROBES_SHA = "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa"
+N3 = ["claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"]
+ARMS = ["gpt-6.2-astra", "claude-opus-5-5"]
+OPUS = AQ.EXTRA_ARMS[1]
+
+
+def git_show(path):
+    return subprocess.run(["git", "show", f"{T5_LOCKED}:{path}"], cwd=ROOT, capture_output=True, text=True,
+                          check=True).stdout
+
+
+def fn_src(text, name):
+    for node in ast.parse(text).body:
+        if isinstance(node, (ast.FunctionDef, ast.ClassDef)) and node.name == name:
+            return ast.get_source_segment(text, node)
+    raise KeyError(name)
+
+
+def message(text="CeraVe and La Roche-Posay.", tin=1000, tout=200, model="claude-opus-5-5"):
+    return NS(content=[NS(type="text", text=text, citations=None)], stop_reason="end_turn", model=model,
+              usage=NS(input_tokens=tin, output_tokens=tout))
+
+
+class FakeBatches:
+    def __init__(self, script):
+        self.script, self.created, self.n = script, [], 0
+
+    def create(self, requests):
+        self.n += 1
+        self.created.append(requests)
+        return NS(id=f"batch_{self.n}", processing_status="in_progress")
+
+    def retrieve(self, bid):
+        return NS(id=bid, processing_status="ended", ended_at="2027-02-12T07:00:00+00:00")
+
+    def results(self, bid):
+        reqs = self.created[int(bid.split("_")[1]) - 1]
+        return [NS(custom_id=r["custom_id"], result=self.script(r["custom_id"], r["params"], self.n)) for r in reqs]
+
+
+class FakeClient:
+    def __init__(self, script):
+        self.batches = FakeBatches(script)
+        self.messages = self
+
+    def create(self, **kw):
+        raise AssertionError("no synchronous Anthropic call expected")
+
+
+class Base(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.raw = Path(self.tmp.name) / "raw.jsonl"
+        self.state = Path(self.tmp.name) / "state.json"
+        self.written = []
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def ledger(self, **kw):
+        return BG.Ledger(self.raw, self.state, **kw)
+
+    def write(self, rec):
+        self.written.append(rec)
+        with open(self.raw, "a") as f:
+            f.write(json.dumps(rec) + "\n")
+
+    def runner(self, cost_of):
+        def r(specs, ledger, write):
+            for s in specs:
+                while True:                      # as run_sync: a "wait" (other threads reservations) is retried; the
+                    st, tok = ledger.reserve(cost_of(s))   # t5 fake returned it, which makes that projection test flaky
+                    if st != "wait":
+                        break
+                    time.sleep(0.001)
+                if st != "ok":
+                    return st
+                rec = {"call_id": s["call_id"], "phase": s["phase"], "condition": s["condition"], "run": s["run"],
+                       "model_requested": s["model"]["model_id"], "status": "ok", "text": "x", "error": None,
+                       "output_tokens": 1, "finish_reason": "end_turn", "search": None, "usage_parts": [],
+                       "cost_usd": cost_of(s), "block": s["block"]}
+                write(rec)
+                ledger.settle(tok, rec["cost_usd"])
+            return "done"
+        return r
+
+
+# --------------------------------------------------------------------------- design
+class TestDesign(unittest.TestCase):
+    def setUp(self):
+        self.specs = AQ.build_specs(AQ.load_probes())
+
+    def test_matrix_1056_and_counts(self):
+        self.assertEqual(len(self.specs), 1056)
+        self.assertEqual(AQ.EXPECTED_TOTAL, 1056)
+        by = {m: sum(1 for s in self.specs if s["model"]["model_id"] == m) for m in N3 + ARMS}
+        self.assertEqual(by, {"claude-fable-5-2": 292, "gpt-6-astra": 292, "gemini-4-argon": 292,
+                              "gpt-6.2-astra": 90, "claude-opus-5-5": 90})
+        self.assertEqual(len([s for s in self.specs if s["model"]["model_id"] in N3]), 876)
+
+    def test_panel_and_arms_and_modes(self):
+        self.assertEqual([m["model_id"] for m in AQ.PANEL], N3)
+        self.assertEqual([m["mode"] for m in AQ.PANEL], ["batch", "standard", "standard"])
+        self.assertEqual([(m["model_id"], m["provider"], m["mode"]) for m in AQ.EXTRA_ARMS],
+                         [("gpt-6.2-astra", "openai", "standard"), ("claude-opus-5-5", "anthropic", "batch")])
+
+    def test_block_order_and_4x_scope(self):
+        blocks = [s["block"] for s in self.specs]
+        self.assertEqual(blocks, sorted(blocks))
+        self.assertEqual(AQ.BLOCK_LABELS, ["1", "2", "3", "4", "4x-1", "4x-2", "4x-3", "5", "6", "7"])
+        arms = [s for s in self.specs if s["model"]["model_id"] in ARMS]
+        self.assertEqual({(s["phase"], s["condition"]) for s in arms}, {("B", "S0")})
+        self.assertEqual({AQ.BLOCK_LABELS[s["block"]] for s in arms}, {"4x-1", "4x-2", "4x-3"})
+        self.assertEqual(sorted({s["run"] for s in arms}), [1, 2, 3])
+        n3_in_4x = [s for s in self.specs if AQ.BLOCK_PANEL[s["block"]] == "X" and s["model"]["model_id"] in N3]
+        self.assertEqual(n3_in_4x, [])
+        # 4x comes after the brand block and before every search-on block (section 4.2)
+        last_a = max(i for i, s in enumerate(self.specs) if s["phase"] == "A")
+        first_s1 = min(i for i, s in enumerate(self.specs) if s["condition"] == "S1")
+        idx = [i for i, s in enumerate(self.specs) if s["model"]["model_id"] in ARMS]
+        self.assertTrue(last_a < min(idx) and max(idx) < first_s1)
+        n3_blocks = [b for b, p in zip(AQ.BLOCKS, AQ.BLOCK_PANEL) if p == "N3"]
+        self.assertEqual(n3_blocks, [("B", "S0", 1), ("B", "S0", 2), ("B", "S0", 3), ("A", "S0", 1),
+                                     ("B", "S1", 1), ("B", "S1", 2), ("B", "S1", 3)])      # = t5's BLOCKS
+        self.assertEqual(AQ.PROJECTION_BLOCK, ("B", "S1", 1))
+
+    def test_drop_extra_arm_only(self):
+        sp = AQ.build_specs(AQ.load_probes(), drop=["gpt-6.2-astra"])
+        self.assertEqual(len(sp), 966)
+        self.assertNotIn("gpt-6.2-astra", {s["model"]["model_id"] for s in sp})
+        with self.assertRaises(SystemExit):
+            AQ.build_specs(AQ.load_probes(), drop=["gpt-6-astra"])
+
+    def test_probes_t4_bytes(self):
+        self.assertEqual(hashlib.sha256(AQ.PROBES_PATH.read_bytes()).hexdigest(), PROBES_SHA)
+        self.assertEqual(len(AQ.load_probes()), 142)
+
+    def test_paths_tag_window(self):
+        self.assertTrue(str(AQ.RAW_PATH).endswith("osf/v47/data/t6_raw.jsonl"))
+        self.assertTrue(str(AQ.ANCHOR_PATH).endswith("osf/v47/anchor/osf_anchor_v0_47.json"))
+        self.assertTrue(str(AQ.BATCH_LOG).endswith("osf/v47/data/t6_batches.jsonl"))
+        self.assertEqual(AQ.PREREG_TAG, "v0.47-prereg-r1")
+        tz = AQ.timezone.utc
+        self.assertEqual(AQ.WINDOW_START, AQ.datetime(2027, 2, 12, 6, 0, 0, tzinfo=tz))
+        self.assertEqual(AQ.WINDOW_HARD_END, AQ.datetime(2027, 2, 15, 5, 59, 59, tzinfo=tz))
+        self.assertEqual(AQ.WINDOW_HOURS, 72)
+
+    def test_no_sampling_params_and_cap(self):
+        self.assertEqual(AQ.confirm_no_sampling_params(), [])
+        self.assertEqual((AQ.CURRENT_MAX_TOKENS, AQ.MAX_ATTEMPTS, AQ.EMPTY_RESENDS), (16384, 3, 1))
+
+    def test_models_todo_present(self):
+        self.assertFalse(AQ.MODELS_REVERIFIED)
+        self.assertEqual(AQ.MODELS_VERIFIED_ON, "2026-11-30")
+        self.assertIn("re-verify from vendor docs at pre-registration", AQ.MODELS_TODO)
+        self.assertIn("MODELS TODO", (HERE.parent / "acquire_v0_47.py").read_text())
+
+    def test_dry_run_sends_nothing(self):
+        def boom(*a, **k):
+            raise AssertionError("no call in a dry run")
+        with mock.patch.dict(AQ.CURRENT_DISPATCH, {k: boom for k in AQ.CURRENT_DISPATCH}), \
+                mock.patch("builtins.print"):
+            self.assertEqual(AQ.dry_run(), 0)
+            self.assertEqual(AQ.dry_run(drop=["claude-opus-5-5"]), 0)
+
+
+# --------------------------------------------------------------------------- fork integrity
+class TestFork(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.v45 = git_show("osf/v45/scripts/acquire_v0_45.py")
+        cls.mine = (HERE.parent / "acquire_v0_47.py").read_text(encoding="utf-8")
+
+    def test_regenerates_byte_for_byte_from_t5_tag(self):
+        self.assertEqual(F.SRC_REF, T5_LOCKED)
+        tag = subprocess.run(["git", "rev-parse", "v0.45-prereg-r1^{commit}"], cwd=ROOT, capture_output=True, text=True)
+        if tag.returncode == 0:
+            self.assertEqual(tag.stdout.strip(), T5_LOCKED)
+        self.assertEqual(F.build_acquire(), self.mine)
+        self.assertEqual(F.build_budget(), (HERE.parent / "budget_v0_47.py").read_text(encoding="utf-8"))
+
+    def test_locked_t5_files_untouched(self):
+        r = subprocess.run(["git", "diff", "--name-only", T5_LOCKED, "--", "osf/v45/scripts", "osf/v42/scripts"],
+                           cwd=ROOT, capture_output=True, text=True, check=True)
+        self.assertEqual(r.stdout.strip(), "")
+        r = subprocess.run(["git", "status", "--porcelain", "--", "osf/v45", "osf/v42"], cwd=ROOT, capture_output=True,
+                           text=True, check=True)
+        self.assertEqual(r.stdout.strip(), "")
+
+    def test_call_path_identical_to_t5(self):
+        for name in ("call_anthropic_current", "call_openai_current", "call_google_current", "_call_with_retry",
+                     "send_call", "anthropic_params", "parse_anthropic_blocks", "_record", "_batch_message_out",
+                     "_anthropic_billed_searches", "run_sync", "_finish_batch", "recover_batches", "collection_deadline",
+                     "past_deadline", "other_collection_guard", "prereg_guard", "done_ids", "block_cost",
+                     "blocks_started", "make_writer", "_searches_in", "open_batches", "written_batch_requests",
+                     "load_probes", "call_id", "_invoke", "require_keys", "confirm_no_sampling_params"):
+            self.assertEqual(fn_src(self.mine, name), fn_src(self.v45, name), name)
+        self.assertEqual(AQ.S1_ANTHROPIC, {"type": "web_search_20250305", "name": "web_search", "max_uses": 5,
+                                           "user_location": {"type": "approximate", "country": "US"}})
+        self.assertEqual(AQ.PAUSE, {"anthropic": 2.0, "openai": 1.0, "google": 1.0})
+
+    def test_changed_functions_differ_only_as_listed(self):
+        self.assertEqual(fn_src(self.mine, "run_anthropic_batch").replace('f"v47-', 'f"v45-'),
+                         fn_src(self.v45, "run_anthropic_batch"))
+        self.assertEqual(fn_src(self.mine, "window_open_guard").replace("t6 window", "t5 window"),
+                         fn_src(self.v45, "window_open_guard"))
+        rc = (fn_src(self.mine, "run_collection").replace("for m in ALL_MODELS]", "for m in PANEL]")
+              .replace("{BLOCK_LABELS[bi]} {block} {BLOCK_PANEL[bi]}:", "{bi + 1} {block}:")
+              .replace("{BLOCK_LABELS[bi]}", "{bi + 1}"))
+        self.assertEqual(rc, fn_src(self.v45, "run_collection"))
+        _part = fn_src(self.mine, "_part").replace("budget_v0_47.record_cost", "budget_v0_45.record_cost")
+        self.assertEqual(_part, fn_src(self.v45, "_part"))
+
+    def test_budget_functions_identical_to_t5(self):
+        theirs = git_show("osf/v45/scripts/budget_v0_45.py")
+        mine = (HERE.parent / "budget_v0_47.py").read_text(encoding="utf-8")
+
+        def defs(t):
+            return {n.name: ast.get_source_segment(t, n) for n in ast.parse(t).body
+                    if isinstance(n, (ast.FunctionDef, ast.ClassDef))}
+        self.assertEqual(defs(mine), defs(theirs))
+
+    def test_paid_collection_guard_sees_this_script(self):
+        self.assertTrue(AQ.PAID_COLLECTION.search("python3 osf/t6_draft/scripts/acquire_v0_47.py --collect"))
+        self.assertEqual(AQ.PAID_COLLECTION.pattern, r"acquire_v[0-9][0-9_.]*\.py\b.*--collect")
+
+
+# --------------------------------------------------------------------------- budget
+class TestBudget(Base):
+    def test_prices(self):
+        when = "2027-02-12T07:00:00+00:00"
+        self.assertEqual(BG.prices("gpt-6.2-astra", "standard", when), (8.0, 40.0))
+        self.assertEqual(BG.prices("gpt-6.2-astra", "batch", when), (4.0, 20.0))
+        self.assertEqual(BG.prices("claude-opus-5-5", "batch", when), (2.0, 10.0))
+        self.assertEqual(BG.prices("claude-fable-5-2", "batch", when), (4.0, 20.0))
+        self.assertEqual(BG.prices("gpt-6-astra", "standard", when), (10.0, 50.0))
+        self.assertEqual(BG.prices("gemini-4-argon", "standard", when), (4.0, 20.0))
+        self.assertEqual((BG.PAUSE_AT_USD, BG.BUDGET_CAP_USD, BG.JUDGE_RESERVE_USD), (80.0, 100.0, 2.50))
+
+    def test_gpt62_costed_here_but_free_under_t5_table(self):
+        rec = {"model_requested": "gpt-6.2-astra", "condition": "S0", "started_utc": "2027-02-12T07:00:00+00:00",
+               "usage_parts": [{"mode": "standard", "input_tokens": 1000, "output_tokens": 1000, "n_searches": 0}]}
+        self.assertAlmostEqual(BG.record_cost(rec), (1000 * 8 + 1000 * 40) / 1e6, places=12)
+        sys.path.insert(0, str(ROOT / "osf/v45/scripts"))
+        import budget_v0_45 as B45
+        self.assertEqual(B45.record_cost(rec), 0.0)      # the reason budget_v0_47 exists
+
+    def test_extra_arm_worst_case_reserved(self):
+        self.assertGreater(BG.worst_case("gpt-6.2-astra", "S0", "standard"), 0.5)
+        self.assertGreater(BG.worst_case("claude-opus-5-5", "S0", "batch"), 0.1)
+
+
+# --------------------------------------------------------------------------- guards
+class TestGuards(Base):
+    def test_window(self):
+        tz = AQ.timezone.utc
+        with self.assertRaises(SystemExit) as cm:
+            AQ.window_open_guard(AQ.datetime(2027, 2, 12, 5, 59, 59, tzinfo=tz))
+        self.assertIn("t6 window opens", str(cm.exception))
+        self.assertTrue(AQ.window_open_guard(AQ.datetime(2027, 2, 12, 6, 0, 0, tzinfo=tz)))
+        with self.assertRaises(SystemExit):
+            AQ.window_open_guard(AQ.datetime(2027, 2, 15, 6, 0, 0, tzinfo=tz))
+
+    def test_availability_n3_refused_arm_dropped(self):
+        p = Path(self.tmp.name) / "avail.json"
+        with self.assertRaises(SystemExit):
+            AQ.availability_guard(p)
+        allm = {m: {"available": True} for m in N3 + ARMS}
+        p.write_text(json.dumps({"models": {**allm, "gemini-4-argon": {"available": False}}}))
+        with self.assertRaises(SystemExit) as cm:
+            AQ.availability_guard(p, log=lambda *a: None)
+        self.assertIn("gemini-4-argon", str(cm.exception))
+        p.write_text(json.dumps({"models": {**allm, "claude-opus-5-5": {"available": False}}}))
+        logs = []
+        self.assertEqual(AQ.availability_guard(p, log=logs.append), ["claude-opus-5-5"])
+        self.assertIn("dropped", logs[0])
+        p.write_text(json.dumps({"models": allm}))
+        self.assertEqual(AQ.availability_guard(p, log=lambda *a: None), [])
+
+    def test_collect_refused_by_models_todo_before_any_network(self):
+        with mock.patch.object(AQ, "other_collection_guard", return_value=[1]), \
+                mock.patch.object(AQ, "prereg_guard", side_effect=AssertionError("must not be reached")), \
+                mock.patch.object(AQ, "require_keys", side_effect=AssertionError("must not be reached")):
+            with self.assertRaises(SystemExit) as cm:
+                AQ.collect()
+            self.assertIn("re-verify from vendor docs", str(cm.exception))
+
+    def test_collect_refused_before_window_when_models_reverified(self):
+        with mock.patch.object(AQ, "MODELS_REVERIFIED", True), \
+                mock.patch.object(AQ, "other_collection_guard", return_value=[1]), \
+                mock.patch.object(AQ, "prereg_guard", side_effect=AssertionError("must not be reached")), \
+                mock.patch.object(AQ, "datetime", wraps=AQ.datetime) as dt:
+            dt.now.return_value = AQ.datetime(2026, 11, 30, tzinfo=AQ.timezone.utc)
+            with self.assertRaises(SystemExit) as cm:
+                AQ.collect()
+            self.assertIn("t6 window opens", str(cm.exception))
+
+    def test_feasibility_refused(self):
+        with mock.patch.object(sys, "argv", ["acquire_v0_47.py", "--feasibility"]):
+            with self.assertRaises(SystemExit) as cm:
+                AQ.main()
+            self.assertIn("no feasibility call", str(cm.exception))
+
+
+# --------------------------------------------------------------------------- collection with stubbed calls
+class TestCollection(Base):
+    def _specs(self, drop=()):
+        return AQ.build_specs(AQ.load_probes(), drop)
+
+    def test_full_run_and_resume(self):
+        runners = {"batch": self.runner(lambda s: 0.05), "standard": self.runner(lambda s: 0.05)}
+        self.assertEqual(AQ.run_collection(self._specs(), self.ledger(), self.raw, runners, log=lambda *a: None), "done")
+        lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
+        self.assertEqual(len(lines), 1056)
+        self.assertEqual(sum(1 for r in lines if r["model_requested"] in ARMS), 180)
+        self.assertEqual([r["block"] for r in lines], sorted(r["block"] for r in lines))
+        self.assertEqual(AQ.run_collection(self._specs(), self.ledger(), self.raw, runners, log=lambda *a: None), "done")
+        self.assertEqual(len(self.raw.read_text().splitlines()), 1056)
+
+    def test_arms_collected_before_the_projection_pause(self):
+        cost = lambda s: 0.40 if s["condition"] == "S1" else 0.01
+        L = self.ledger(pause_at=1000)
+        with mock.patch.object(BG, "record_cost", side_effect=lambda r: r.get("cost_usd", 0.0)):
+            st = AQ.run_collection(self._specs(), L, self.raw, {"batch": self.runner(cost), "standard": self.runner(cost)},
+                                   log=lambda *a: None)
+        self.assertEqual(st, "pause")
+        self.assertIn("projection", L.halt_reason)
+        lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
+        self.assertEqual(sum(1 for r in lines if r["model_requested"] in ARMS), 180)
+        self.assertNotIn(("B", "S1", 2), {(r["phase"], r["condition"], r["run"]) for r in lines})
+
+    def test_hard_stop_never_exceeded(self):
+        cost = lambda s: 0.30
+        L = self.ledger(pause_at=1000)
+        L.approve("projection", "test")
+        with mock.patch.object(BG, "record_cost", side_effect=lambda r: r.get("cost_usd", 0.0)):
+            st = AQ.run_collection(self._specs(), L, self.raw, {"batch": self.runner(cost), "standard": self.runner(cost)},
+                                   log=lambda *a: None)
+        self.assertEqual(st, "stop")
+        self.assertLessEqual(L.spent(), 100.0 + 1e-9)
+
+    def test_dropped_arm_not_sent(self):
+        runners = {"batch": self.runner(lambda s: 0.01), "standard": self.runner(lambda s: 0.01)}
+        AQ.run_collection(self._specs(drop=["claude-opus-5-5"]), self.ledger(), self.raw, runners, log=lambda *a: None)
+        lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
+        self.assertEqual(len(lines), 966)
+        self.assertNotIn("claude-opus-5-5", {r["model_requested"] for r in lines})
+
+    def test_opus_batch_path_with_fake_client(self):
+        sp = [s for s in self._specs() if s["model"]["model_id"] == "claude-opus-5-5" and AQ.BLOCK_LABELS[s["block"]] == "4x-1"]
+        self.assertEqual(len(sp), 30)
+        client = FakeClient(lambda cid, p, n: NS(type="succeeded", message=message()))
+        L = self.ledger()
+        st = AQ.run_anthropic_batch(sp, L, self.write, client=client, poll=0, sleep=lambda s: None)
+        self.assertEqual(st, "done")
+        self.assertEqual(len(self.written), 30)
+        r = self.written[0]
+        self.assertEqual((r["status"], r["mode"], r["model_requested"]), ("ok", "batch", "claude-opus-5-5"))
+        self.assertAlmostEqual(r["cost_usd"], (1000 * 2 + 200 * 10) / 1e6, places=12)
+        for req in client.batches.created[0]:
+            self.assertRegex(req["custom_id"], r"^v47-[0-9]{4}-a1$")
+            self.assertEqual(req["params"]["model"], "claude-opus-5-5")
+            self.assertNotIn("tools", req["params"])              # S0: no search tool
+            for k in ("temperature", "top_p", "top_k"):
+                self.assertNotIn(k, req["params"])
+
+    def test_gpt62_sync_path_with_stub_sender(self):
+        sp = [s for s in self._specs() if s["model"]["model_id"] == "gpt-6.2-astra"][:5]
+        seen = []
+
+        def fake_openai(model_id, prompt, search, system=None):
+            seen.append((model_id, search))
+            return {"text": "Brand A, Brand B.", "served_model": model_id, "finish_reason": "completed",
+                    "tokens_in": 500, "tokens_out": 300, "tokens_thought": 100, "billed_searches": 0,
+                    "paused_continued": False, "search": None}
+        with mock.patch.dict(AQ.CURRENT_DISPATCH, {"openai": fake_openai}), mock.patch.object(AQ.time, "sleep"):
+            st = AQ.run_sync(sp, self.ledger(), self.write)
+        self.assertEqual(st, "done")
+        self.assertEqual(seen, [("gpt-6.2-astra", False)] * 5)
+        self.assertEqual(len(self.written), 5)
+        self.assertTrue(all(r["status"] == "ok" for r in self.written))
+        self.assertAlmostEqual(self.written[0]["cost_usd"], (500 * 8 + 300 * 40) / 1e6, places=12)   # budget_v0_47
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=1)
