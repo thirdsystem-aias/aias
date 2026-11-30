@@ -1,5 +1,5 @@
 """
-Text of the cross-cultural identity-load brief (TS-BR-v0.65-r1, DRAFT). Managerial register: plain findings, no
+Text of the cross-cultural identity-load brief (TS-BR-v0.65-r1). Managerial register: plain findings, no
 hypothesis labels. Every number is a {KEY} placeholder filled by reports/build_brief_v0_65.py from
 brief_v0_65_values.py (unknown key -> KeyError). Note markers are {N1}, {N2}, ... (small_print.NoteSeq, per page).
 Forked from reports/brief_v0_62_content.py (branch brief-v0-62).
@@ -12,8 +12,8 @@ RUNNING_LABEL = "AIAS™ v0.65 · November 2026"
 STANDFIRST = ("AI models name some brands mostly when asked what is popular, what celebrities use or what is "
               "iconic, and less when asked which brand is best. Asked the same questions in Spanish, Korean and "
               "Chinese, three models gave the same brands that cultural lead as in English{N1}. Brands that lean "
-              "on it in English kept less of their visibility in the other languages{N2}. Korean fell one brand "
-              "short of the minimum the plan set{N3}.")
+              "on it in English kept less of their visibility in Chinese{N2}. "
+              "Korean fell one brand short of the minimum the plan set{N3}.")
 
 NUMBERS = [
     {"value": "{H1_ES}", "unit": "", "label": "Agreement with the English pattern, Spanish",
@@ -82,11 +82,11 @@ SECTIONS = [
 
 NOTES_P2 = [
     "Data: the Spanish, Korean and Chinese answers of v0.62 beside the English answers of the v0.42 wave, same "
-    "models and settings; no country or market is named in any question, so the study compares languages; it "
-    "does not compare national cultures. Correlations are centred within-category Spearman correlations with 95% bootstrap "
+    "models and settings; no country or market is named in any question, so what the study compares is the "
+    "language of the question. Correlations are centred within-category Spearman correlations with 95% bootstrap "
     "intervals.",
     "Pre-registered at tag v0.65-prereg-r1, deposited on OSF before the answers it re-reads were collected: "
-    "osf.io/ec6wh, folder v65. Paper: Does Identity Load Travel Across Languages? (AIAS™ v0.65, draft).",
+    "osf.io/ec6wh, folder v65. Paper: Does Identity Load Travel Across Languages? (AIAS™ v0.65, r1).",
 ]
 
 SOURCE_LINE = ("Every number in this brief is read by code from the study's verdict file "

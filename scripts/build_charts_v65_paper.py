@@ -122,10 +122,10 @@ def fig2_moderation():
         ax.scatter([v(f"H2.{L}.rho")], [y + 0.12], s=52, color=INDIGO, zorder=4)
         ax.text(v(f"H2.{L}.rho") - 0.012, y + 0.12,
                 f"{d(f'H2.{L}.rho')}  p {d(f'H2.{L}.p_lo')}  {d(f'H2.{L}.verdict')}",
-                fontsize=7.8, color=INK, va="center", ha="right")
+                fontsize=7.8, color=INK, va="center", ha="right", bbox=LBOX, zorder=5)
         ax.scatter([v(f"COI.{L}.H2.rho")], [y - 0.18], s=30, color=LAVENDER, edgecolor=IRIS, marker="D", zorder=4)
         ax.text(v(f"COI.{L}.H2.rho") - 0.012, y - 0.18, f"{d(f'COI.{L}.H2.rho')}  {d(f'COI.{L}.H2.verdict')}",
-                fontsize=7.3, color=GREY, va="center", ha="right")
+                fontsize=7.3, color=GREY, va="center", ha="right", bbox=LBOX, zorder=5)
     ax.set_yticks(range(len(order)))
     ax.set_yticklabels([f"{LNAME[L]} (n = {d(f'H2.{L}.n')})" for L in order], fontsize=8.5)
     ax.set_xlim(-0.75, 0.1)
@@ -138,6 +138,9 @@ def fig2_moderation():
     ax.legend(handles=h, loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=2, fontsize=7.5, frameon=False)
     clean(ax)
     save(fig, "fig_02_moderation")
+
+
+LBOX = dict(facecolor="white", edgecolor="none", pad=0.8, alpha=0.9)  # keeps reference lines from striking through labels
 
 
 def fig3_shift():
@@ -160,7 +163,7 @@ def fig3_shift():
         ax.scatter([v(f"H3.{L}.d")], [y], s=52, zorder=4, linewidth=1.4, color="white" if under else INDIGO,
                    edgecolor=INDIGO)
         ax.text(hi + 0.006, y, f"{d(f'H3.{L}.d')}  {d(f'H3.{L}.verdict')}", fontsize=8, color=INK, va="center",
-                ha="left")
+                ha="left", bbox=LBOX, zorder=5)
     ax.set_yticks(range(len(order)))
     ax.set_yticklabels([f"{LNAME[L]} (n = {d(f'H3.{L}.n')})" for L in order], fontsize=8.5)
     ax.set_xlim(-0.16, 0.2)

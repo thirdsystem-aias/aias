@@ -3,7 +3,7 @@
  "sources_sha256": {
   "osf/v65/outputs/v65_verdicts.json": "a9b5b5004d22b4c8ee0e90b02929f434ebea269344c6eadf6dd1499cf771d06d",
   "osf/v65/scripts/score_v0_65.py": "3f66f6754cf6c598a8dd67c41cb1d3bfad4d6e4ef4bd9464531386607b75c0f3",
-  "papers/v0_65/v0_65_paper_draft.md": "17872c636d2403590e29c4faa7ea18b810e5e9e2e7c8065f4286f0b8a69f8b55"
+  "papers/v0_65/v0_65_paper_draft.md": "5297903f498e51b422135970ba182974fcfab9d6263b5512e50d737f6f9210c0"
  },
  "values": {
   "H1_CONF": {
@@ -611,10 +611,10 @@
   "N_TRIO"
  ],
  "digit_audit": {
-  "checked": 76,
+  "checked": 77,
   "unknown": [],
   "by_kind": {
-   "page number or note marker": 12,
+   "page number or note marker": 13,
    "provenance value": 60,
    "chart axis tick": 4
   },

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Cross-cultural identity-load brief (AIAS™ v0.65), report code TS-BR-v0.65-r1 (Tier 3 brief, DRAFT).
+Cross-cultural identity-load brief (AIAS™ v0.65), report code TS-BR-v0.65-r1 (Tier 3 brief).
 Forked from the v0.62 brief builder (branch brief-v0-62); layout code unchanged.
 
 Short designed brief, in the format Pablo approved on Sun Nov 22, 2026, 10:47 am (decisions 1-7): 2 pages,
