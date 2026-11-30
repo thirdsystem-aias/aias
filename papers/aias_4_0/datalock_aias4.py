@@ -208,9 +208,11 @@ def lock(root, out_dir, synthetic, fig_dir=None):
                           f"{cv['verdict']}" + (f", {cv['label']}" if cv.get("label") else "") + "."),
         src("dissociation", "pairs.H4_G_Cov_U4"))
     put("DIS_PREVIEW_SENTENCE", preview_sentence(dis["G4_preview_rows"]), src("dissociation", "G4_preview_rows"))
-    amend = (ROOT / AMENDMENT).read_text(encoding="utf-8")
+    amend = git(ROOT, "show", f"{PREREG_TAG}:{AMENDMENT}")      # the locked file, at the tag (any branch)
+    if amend is None:
+        raise SystemExit(f"REFUSED: {PREREG_TAG}:{AMENDMENT} not readable")
     m = re.search(r"Deposited (\d{4}-\d{2}-\d{2})", amend)
-    put("PRED_AMENDMENT_DATE", day(m.group(1) + "T12:00:00+00:00"), {"file": AMENDMENT, "where": "Deposited"})
+    put("PRED_AMENDMENT_DATE", day(m.group(1) + "T12:00:00+00:00"), {"file": AMENDMENT, "at": PREREG_TAG, "where": "Deposited"})
     w4 = locked_w("W4 Predictive validity (PRED_SENTENCE)")
     w4s = re.search(r"\"([^\"]+)\"", w4).group(1).replace("[PRED_AMENDMENT_DATE]", v["PRED_AMENDMENT_DATE"])
     put("PRED_SENTENCE", w4s, {"file": PRE, "at": PREREG_TAG, "where": "section 6.3 W4"})
