@@ -198,7 +198,7 @@ def lock(root, out_dir, synthetic, fig_dir=None):
     put("CAL_RHO_AP", f"{r3(ap['value'])} ({ap['candidate']}, {ap['basis']})", src("calibration", "CAL_RHO_AP"))
     put("CAL_RHO_AP_VALUE", r3(ap["value"]), src("calibration", "CAL_RHO_AP.value"))
     j, prs = dis["H4_G_Joint"], dis["pairs"]
-    put("DIS_VERDICT", j["verdict"] + (f" ({j['label']})" if j.get("label") else ""), src("dissociation", "H4_G_Joint"))
+    put("DIS_VERDICT", j["verdict"] + (f", {j['label']}" if j.get("label") else ""), src("dissociation", "H4_G_Joint"))
     put("DIS_JOINT", r3(j["R_adj"]), src("dissociation", "H4_G_Joint.R_adj"))
     put("DIS_N", str(j["n"]), src("dissociation", "H4_G_Joint.n"))
     put("DIS_RHO_P_X", r3(prs["H4_G_P_U4"]["rho_w"]), src("dissociation", "pairs.H4_G_P_U4.rho_w"))
