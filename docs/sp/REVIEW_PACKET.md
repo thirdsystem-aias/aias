@@ -127,6 +127,8 @@ This week's six S&P items, finished as v1.0 candidates in your voice, each in it
 
 **Found tonight.** The site's Methodology page already has "Every test, and how it came out": 33 studies and 159 tests at origin/main bcc78dc, built by `scripts/methodology_data.py`. It includes v0.25, v0.46 and v0.62, which this ledger lists as pending or doesn't hold. The two need one source before "Our record" goes live.
 
+**Pass 3 (30 Nov), reconciled with the site.** Each row checked against the paper PDF and the verdict file. Two verdicts corrected (v0.28 H_Disc_Familiarity PARTIAL → UNDETERMINED; v1.13 H6_Sep_Coverage UNDETERMINED → MARGINAL), two rows removed (v1.20 H5_secondary_early, a secondary row of H5; v0.41 H_Horizon_Decay now one row), 23 rows added (v0.25, v0.46, v0.62; v0.33 H_Provider_Phantom, v0.42 H_Search_Presence, v1.19 H36_Typology). Now 197 rows: 186 hypothesis rows, 8 pending, 2 exploratory; public rows held 76, no verdict 42, failed 32, partly held 27. See `CHANGES-calls-ledger.md`.
+
 **Open questions, with the default**
 1. Page name "Our record" (item (f)). **Default:** keep.
 2. Verdict groups. **Default:** use the site's four groups and show the word as written; put v0.17's "FALSIFIED on panel inadequacy" under failed and "AMBIGUOUS" under no verdict.
