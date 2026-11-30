@@ -1,0 +1,62 @@
+{
+  "_note": "DRAFT and pre-data, kept out of the boards (Thu 2026-11-26; branch aias-4.0-draft in ~/aias; the same bytes sit in the website repo at content/pending/aias-4-0.json on branch site-aias-4.0-draft, local only). Website study page content for the AIAS 4.0 release in the site's format (CLAUDE.md ship step 7): one Studies DATA entry, its SLUGS line, its abstract and plain summary, its LEDGER rows and PART_BY_ID line, the keeps-up lines and the Claims Register rows. {{L:KEY}} tokens are copied from locked records by papers/aias_4_0/sources_aias4.py; {{P:KEY}} tokens are placeholders mapped in papers/aias_4_0/tokens_aias4.py; {{X:KEY}} tokens are the wording of the part AIAS 4.0 adds (Grounding in line, under a release pre-registration that runs only if Grounding's gate returns PASS, status of Thu 2026-11-26 7:13 am, dates of 7:39 am: ship about Fri 2026-12-18; Sentiment only if it does not, if Sentiment's gate passes, and under a release pre-registration of its own), filled at hand-off with the part named in the values file. Nothing here is live: the page is outside the boards, and nothing is built or pushed to main.",
+  "slug": "aias-4-0",
+  "slugs_line": "'AIAS 4.0': 'aias-4-0'",
+  "held": false,
+  "studies_entry": {
+    "id": "AIAS 4.0",
+    "date": "{{P:MONTH}}",
+    "type": "Synthesis",
+    "title": "{{X:REPORT_TITLE}}",
+    "topic": "Five categories, the newest models, {{X:PART}} added",
+    "report": "files/reports/{{P:REPORT_FILE}}",
+    "reportPages": "{{P:REPORT_PAGES}}",
+    "reportCode": "{{P:REPORT_CODE}}",
+    "paper": "files/papers/aias_4_0_release_paper.pdf",
+    "paperPages": "{{P:PAPER_PAGES}}",
+    "found": "{{P:PLAIN_FOUND}}",
+    "short": "{{P:PLAIN_SHORT}}",
+    "ind": ["Headphones", "Skincare", "Cosmetics", "Cars", "Spirits"]
+  },
+  "abstract": "{{P:ABSTRACT_VERBATIM}}",
+  "plain_draft": {
+    "_rule": "content/plain.json: found and short are drawn only from the paper's abstract as published; these drafts are re-derived from it at hand-off and checked against it.",
+    "found": "{{P:REPORT_HEADLINE}}",
+    "short": [
+      "AIAS 4.0 adds a fourth score, {{X:PART}}: {{X:PLAIN_DEF}}. It passed its own pre-set test and was then compared with Presence, Consistency and Coverage on the same brands and week.",
+      "{{P:CAL_COMPOSITE_SENTENCE}} {{P:REPORT_HEADLINE}}",
+      "{{P:PRED_SENTENCE}}"
+    ]
+  },
+  "ledger": {
+    "_rule": "scripts/methodology_data.py LEDGER: tests from the deposited verdict files, verdict words unchanged; a new word goes into CLASS. PART_BY_ID gets 'AIAS 4.0': the part's slug. The release's own verdict files do not exist yet; the part's own studies are already in the ledger or join it when they ship.",
+    "verdict_files": ["osf/aias_4_0/outputs/aias_4_0_calibration.json", "osf/aias_4_0/outputs/aias_4_0_dissociation.json"],
+    "rows": [
+      {"test": "Release dissociation (Presence, Consistency, Coverage, {{X:PART}})", "verdict": "{{P:DIS_VERDICT}}"},
+      {"test": "{{X:PART}} gate as completed", "verdict": "{{P:PART_GATE}}"}
+    ],
+    "part_by_id_line": "'AIAS 4.0': '{{X:SLUG_PART}}'",
+    "parts_row_change": "the part's row moves from 'Planned' to 'Published', AIAS 4.0, only when the release ships"
+  },
+  "page_lines": {
+    "in_short_head": "AIAS 4.0: {{X:PART}} added",
+    "report_download": "Report · PDF, {{P:REPORT_PAGES}} pages · {{P:REPORT_CODE}}",
+    "data_line": "Plan, scorer, outputs and deviations record: {{P:DEPOSIT}}, pre-registration {{P:PREREG_TAG}}. {{X:PART}}'s studies: osf.io/ec6wh (methodology, {{X:VERSIONS}})."
+  },
+  "keeps_up": {
+    "_rule": "CLAUDE.md step 7 (Nov 11): every page whose wording the release confirms, changes or replaces, words and numbers only from the published paper; claude/messaging-standard.md decides names and status wording. Each changed line gets a Claims Register row; replaced rows are marked Cut.",
+    "pages": [
+      "Home: status line and findings (four published scores instead of three)",
+      "Methodology: 'Where the score stands today', 'What comes next', the part's status chip (Planned to Published, AIAS 4.0), the versions list, the glossary entry for the part",
+      "The idea, About, the tools, the sample diagnostic: any 'three published scores' line",
+      "claude/messaging-standard.md status line: the part published (AIAS 4.0); the remaining part planned"
+    ]
+  },
+  "claims_register_rows": [
+    "Studies list entry: title, topic, found (source: paper abstract)",
+    "Study page: In short (source: paper abstract)",
+    "Methodology ledger: the release's verdict rows (source: aias_4_0 outputs)",
+    "Methodology status chip and 'Where the score stands today' (source: paper abstract and Section 5)",
+    "Home status line, if the release changes its wording (keeps-up rule, Nov 11)"
+  ]
+}
