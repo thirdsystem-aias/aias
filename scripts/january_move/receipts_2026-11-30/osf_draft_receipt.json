@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "files": false,
+    "foreknowledge": false,
+    "summary": false,
+    "title": false
+  },
+  "current_user_permissions": [
+    "admin",
+    "write",
+    "read"
+  ],
+  "draft_id": "6b0da0aa6dc21fb2296dd225",
+  "draft_node": "y89mp",
+  "license_id": "563c1cf88c5e4a3877f9e96a",
+  "registration_supplement": null,
+  "schema_id": "6afb9b928dd335a001daa56c",
+  "steps": [
+    {
+      "status": 201,
+      "step": "create"
+    },
+    {
+      "status": 201,
+      "step": "attach_upload"
+    },
+    {
+      "status": 400,
+      "step": "responses"
+    },
+    {
+      "status": 200,
+      "step": "verify"
+    }
+  ]
+}

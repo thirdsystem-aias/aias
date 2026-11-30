@@ -1,0 +1,23 @@
+{
+  "study_id": "jm-test",
+  "title": "TEST - January move dry run (unpublished draft, deleted after the check)",
+  "description": "<p>Test deposit made by the AIAS runner to check the January 2027 archiving route. Not a study record. This draft is deleted after its metadata and file checksum are verified; it is never published.</p>",
+  "keywords": ["AIAS", "test"],
+  "version": "test-1",
+  "registration_doi": "10.17605/OSF.IO/EC6WH",
+  "registration_url": "https://osf.io/ec6wh/",
+  "zenodo": {
+    "upload_type": "dataset",
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "files": ["test_payload.txt"],
+    "notes": "Test only. The registration DOI here is the program archive (ec6wh) standing in for a study registration."
+  },
+  "osf": {
+    "schema": "Open-Ended Registration",
+    "summary": "TEST - January move dry run. Draft registration created by the AIAS runner to check the API path; deleted without being submitted.",
+    "foreknowledge_prefix": "Data does not yet exist",
+    "tags": ["test"],
+    "license": "CC-By Attribution 4.0 International"
+  }
+}

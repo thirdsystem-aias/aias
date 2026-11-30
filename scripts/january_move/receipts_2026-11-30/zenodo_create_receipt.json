@@ -1,0 +1,68 @@
+{
+  "base": "https://zenodo.org",
+  "files": [
+    {
+      "bytes": 72,
+      "md5": "7bd864f20aa129ae474e59f476ff27af",
+      "name": "test_payload.txt",
+      "path": "~/aias/_worktrees/january-move/scripts/january_move/examples/test_payload.txt",
+      "sha256": "4239ce3916b1eb9347017d57ec4ac3994eee1ef4c96468e23a58c42884457577"
+    }
+  ],
+  "html": "https://zenodo.org/deposit/24689915",
+  "id": 24689915,
+  "metadata_sent": {
+    "access_right": "open",
+    "creators": [
+      {
+        "affiliation": "Third System; School of Visual Arts, MPS Branding Program",
+        "name": "González Castro, Pablo Ulpiano",
+        "orcid": "0009-0003-8968-9990"
+      }
+    ],
+    "description": "<p>Test deposit made by the AIAS runner to check the January 2027 archiving route. Not a study record. This draft is deleted after its metadata and file checksum are verified; it is never published.</p>",
+    "keywords": [
+      "AIAS",
+      "test"
+    ],
+    "license": "cc-by-4.0",
+    "notes": "Test only. The registration DOI here is the program archive (ec6wh) standing in for a study registration.",
+    "prereserve_doi": true,
+    "publication_date": "2026-11-30",
+    "related_identifiers": [
+      {
+        "identifier": "10.17605/OSF.IO/EC6WH",
+        "relation": "isSupplementTo",
+        "scheme": "doi"
+      }
+    ],
+    "title": "TEST - January move dry run (unpublished draft, deleted after the check)",
+    "upload_type": "dataset",
+    "version": "test-1"
+  },
+  "problems": [],
+  "reserved_doi": "10.5281/zenodo.24689915",
+  "state": "unsubmitted",
+  "steps": [
+    {
+      "status": 201,
+      "step": "create"
+    },
+    {
+      "checksum": "md5:7bd864f20aa129ae474e59f476ff27af",
+      "md5_match": true,
+      "name": "test_payload.txt",
+      "status": 201,
+      "step": "upload"
+    },
+    {
+      "status": 200,
+      "step": "metadata"
+    },
+    {
+      "status": 200,
+      "step": "verify"
+    }
+  ],
+  "submitted": false
+}

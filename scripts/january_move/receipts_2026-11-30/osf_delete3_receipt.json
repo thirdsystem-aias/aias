@@ -1,0 +1,11 @@
+{
+  "delete_status": 204,
+  "draft_id": "6b0da100e6c355028714eec9",
+  "draft_node_files_removed": [
+    {
+      "name": "test_payload.txt",
+      "status": 204
+    }
+  ],
+  "get_after": 410
+}
