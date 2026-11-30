@@ -167,6 +167,7 @@ PENDING = {
     "PREREG_TAG": ("I0_release_prereg", "tag name", "git tag"),
     "PREREG_DATE": ("I0_release_prereg", "registration date (UTC)", "lock date"),
     "DATA_LOCK_TAG": ("I12_build", "tag aias-5-0-data-locked", "data-lock tag"),
+    "PAPER_STATUS_LEAD": ("I12_build", "build stage, written by datalock_aias5.py", "paper status lead"),
     "DEVIATIONS_COUNT": ("I12_build", "dated entries in osf/aias_5_0/anchor/DEVIATIONS.md", "number"),
     "CLASS": ("I0_release_prereg", "values.class (I0 wording table applied to I5/I6/I2 verdicts)", "wording class"),
     "HEADLINE": ("I0_release_prereg", "values.headline (row for CLASS)", "headline sentence"),

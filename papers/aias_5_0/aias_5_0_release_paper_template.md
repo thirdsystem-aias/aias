@@ -52,13 +52,13 @@ AIAS 1.0 released Presence, AIAS 2.0 Consistency and AIAS 3.0 Coverage; AIAS 4.0
 
 **JEL codes:** M31; L86, L15, D83, M37
 
-**Paper status:** DRAFT, pre-data (branch `aias-5.0-draft`). Synthesis of locked records plus the release's calibration, dissociation, stability and validity analyses under the release pre-registration {{P:PREREG_ID}}; every statistic is taken from a locked verdict file or from the release's own outputs at its data lock ({{P:DATA_LOCK_TAG}}); deviations recorded in `anchor/DEVIATIONS.md` ({{P:DEVIATIONS_COUNT}} dated entries). Part of the AIAS measurement programme.
+**Paper status:** {{P:PAPER_STATUS_LEAD}} Synthesis of locked records plus the release's calibration, dissociation, stability and validity analyses under the release pre-registration {{P:PREREG_ID}}; every statistic is taken from a locked verdict file or from the release's own outputs at its data lock ({{P:DATA_LOCK_TAG}}); deviations recorded in `anchor/DEVIATIONS.md` ({{P:DEVIATIONS_COUNT}} dated entries). Part of the AIAS measurement programme.
 
 # 1. Introduction
 
 AI Availability, the discoverability and representation of a brand in the outputs of large language models, has been proposed as a third measurable layer of brand availability (González Castro, 2026, SSRN 6659000), beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010; Romaniuk & Sharp, 2016), within the Tri-System framework (González Castro, 2026, MSI Working Paper 26-132). The AIAS programme adds parts one at a time and releases a part only after it passes a pre-registered separability gate, a second paper of robustness tests, and a calibration that decides how it is reported beside the parts already released.
 
-The programme's release rule, set on 12 November 2026, gives each remaining part the next release number when it passes its gate, and makes AIAS 5.0 the last validated release. Ranking is reported as part of Presence (Methodology v1.14 and v1.16). Coverage passed its gate ({{L:cov.verdict}}, Methodology v1.12) and is AIAS 3.0's part. Grounding's first gate returned {{L:gr.gate}} (Methodology v1.13) and is re-tested in its Paper B (Methodology v1.22). Sentiment's first instrument did not pass (the separability leg against Presence was {{L:se.h2.v}}, Methodology v1.20); its last redesign (Methodology v1.21) is confirmed on the {{L:se.redesign.data}} wave. {{P:PART5_SENTENCE}}
+The programme's release rule, set on 12 November 2026, gives each remaining part the next release number when it passes its gate, and makes AIAS 5.0 the last validated release. Ranking is reported as part of Presence (Methodology v1.14 and v1.16). Coverage passed its gate ({{L:cov.verdict}}, Methodology v1.12) and is AIAS 3.0's part. Grounding's first gate returned {{L:gr.gate}} (Methodology v1.13) and is re-tested in its Paper B (Methodology v1.22). Sentiment's first instrument did not pass (the separability leg against Presence was {{L:se.h2.v}}, Methodology v1.20); its last redesign (Methodology v1.21) is confirmed on the {{L:se.redesign.data}} wave. {{P:PART5_SENTENCE}}.
 
 This paper reports the release. Section 3 sets out the corpus, the five scores and the tests; Section 4 gives the evidence: the calibration of five scores, their dissociation, stability over three months, predictive validity and discriminant validity; Section 5 states the AIAS 5.0 construct; Sections 6 and 7 discuss it and its limits.
 
@@ -128,7 +128,7 @@ On past data, the Presence hypothesis was {{L:pv.s1.presence}} and the Consisten
 
 *Claim 2 --- each part is separable.* Governed by each part's gate and the release's dissociation study ({{P:DIS_VERDICT}}).
 
-*Claim 3 --- stability.* {{P:T6_PRES_V}} for Presence over three months; {{P:T6_PARTS_SENTENCE}}
+*Claim 3 --- stability.* {{P:T6_PRES_V}} for Presence over three months. {{P:T6_PARTS_SENTENCE}}
 
 *Claim 4 --- validity beyond separability.* {{P:PRED_S2_SENTENCE}} {{P:DISC_SENTENCE}}
 
@@ -138,7 +138,7 @@ On past data, the Presence hypothesis was {{L:pv.s1.presence}} and the Consisten
 
 # 6. Discussion
 
-{{P:HEADLINE}} {{P:PART5_SENTENCE}} {{P:LABELS_SENTENCE}}
+{{P:HEADLINE}} {{P:PART5_SENTENCE}}. {{P:LABELS_SENTENCE}}
 
 # 7. Limitations
 

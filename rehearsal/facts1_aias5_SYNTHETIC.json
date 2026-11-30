@@ -1,0 +1,22 @@
+{
+ "SYNTHETIC": true,
+ "note": "SYNTHETIC build facts for the AIAS 5.0 rehearsal. Every value is a stand-in that says so; none is a real registration, deposit, date or count. MONTH is the planned ship month (STILL_NEEDS_aias_5_0.md row 27, ~Fri 2027-03-19), used because the site needs a month.",
+ "values": {
+  "PREREG_ID": "SYNTHETIC-REGISTRATION",
+  "PREREG_TAG": "aias-5-0-prereg-r1",
+  "PREREG_DATE": "SYNTHETIC-DATE",
+  "DATA_LOCK_TAG": "aias-5-0-data-locked",
+  "DEVIATIONS_COUNT": "0 (SYNTHETIC)",
+  "T6_PREREG_ID": "SYNTHETIC-T6-REGISTRATION",
+  "T6_PANEL_SENTENCE": "SYNTHETIC panel sentence: on the day it says whether all three models were served under their registered IDs at the third wave.",
+  "MONTH": "March 2027",
+  "REPORT_CODE": "TS-SY-AIAS5.0-r1",
+  "COVER_IMAGE": "AIAS-5.0-round-atrium",
+  "DEPOSIT": "SYNTHETIC-DEPOSIT",
+  "PRED_SNAP_SENTENCE": "SYNTHETIC snapshots sentence: the monthly-snapshot reading has its own pre-registration, not drafted.",
+  "KEEPA_SENTENCE": "SYNTHETIC sales-rank sentence: the Keepa month runs only on Pablo's go.",
+  "DISC_SENTENCE": "SYNTHETIC discriminant sentence: which outside measures stand for Mental and Physical Availability is still open.",
+  "LABELS_SENTENCE": "SYNTHETIC labels sentence: Sentiment stays provisional until its human-label check."
+ },
+ "flags": {"KEEPA_RUN": false, "SNAP_RUN": false, "DISC_RUN": false}
+}

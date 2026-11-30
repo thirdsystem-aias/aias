@@ -31,7 +31,7 @@ STANDFIRST = [
 
 GLANCE_NUMBERS = [
     {"value": "{{P:T6_PRES_RHO}}", "unit": "",
-     "label": "Rank correlation of Presence with itself three months later, same models",
+     "label": "Rank correlation of Presence with itself three months later",
      "source": "{{P:T6_PRES_N}} brands"},
     {"value": "{{P:DIS_N}}", "unit": "",
      "label": "Brands rated on all five scores",
@@ -60,7 +60,7 @@ INTRO = [
     "Every part of AIAS passed its own pre-set test before it was released. This release asks the remaining "
     "questions of the whole set: how the five scores sit together, whether they hold over three months on the same "
     "models, and whether they say anything about where people's searches went next.",
-    "{{P:PART5_SENTENCE}}",
+    "{{P:PART5_SENTENCE}}.",
 ]
 
 MEASURED_HEAD = "What we measured"
@@ -97,7 +97,7 @@ CHARTS = {
 }
 
 FINDINGS = [
-    {"title": "Five readings, reported side by side unless one number earns it",
+    {"title": "The readings side by side, unless one number earns it",
      "chart": "report_fig_01_calibration.pdf",
      "caption": "Each bar a candidate way of combining the scores; line: the pre-set limit above which a combined "
                 "score only repeats Presence. Source: {{P:DEPOSIT}}.",
