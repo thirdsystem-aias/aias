@@ -64,7 +64,8 @@ Steps 1 to 4 are LOCK_STEPS 10 to 13, unchanged; the rest is new.
 
 **Machine time from the data-lock tag to a website branch that passes every check: about 10 minutes** (scoring and
 S-Q under 2 min; charts, fill, paper, brief under 30 s; site hand-off, two builds and the fixtures about 15 s; vitest
-4 s; build 8 s; check:launch 1 s; Playwright 334 s on the private port). Coding with the real judge, the page check,
+4 s; build 8 s; check:launch 1 s; Playwright 334 s on the private port, 4.3 min on the second run). The site fixture
+counts took two Playwright rounds in the rehearsal; with both fixture scripts as they now stand, one round should do. Coding with the real judge, the page check,
 the hand-written copy, the review and Pablo's gates come on top.
 
 **Decision before step 4 (Pablo):** `score_v0_45.py --run` scores **once** and refuses to run again. Ranking
@@ -91,7 +92,10 @@ Cases, each scored at the pre-registered 10,000 draws with the locked scorer and
 S-Q left every label the same in all eight cases (A: 55 cells changed, G: 76); the coding-sensitive wording is covered
 by the fill tests only. Tests: locked v0.45 suite 67 of 68 (the known post-lock failure); fill tests 5 of 5 (every
 alternative of every template switch reached; Results numbers traced; real mode refuses synthetic verdicts; employer only
-in Declarations; brief text has every class and no verdict words). Voice: 0 HARD over 133 template lines.
+in Declarations; brief text has every class and no verdict words). Voice: 0 HARD over 138 template lines (paper
+prose, brief text, plain-summary drafts are checked on the day). A sixth class, HOLD_NODRIFT (Presence CONFIRMED, drift
+UNDETERMINED), was added during the rehearsal and built once from case A with the drift label overwritten
+(`rehearsal/scripts/mutate_case.py`; labels only, so its numbers contradict the label by construction).
 
 ## 3. Website (rehearsed on `rehearsal-site-t5`, case A)
 
@@ -117,7 +121,15 @@ Results on case A:
   links and assets, held-study check clean); check:launch OK; Playwright 654 passed, 203 skipped, 28 failed: every
   failure was a count the new study moves (58 → 59 studies, 107 → 109 PDFs, Interactive 11 → 12, Spirits 12 → 13,
   ledger 165 → 169) plus `shift-levels.spec.ts` (fails on clean main too: the favicon 404 the AIAS 4.0 rehearsal
-  recorded). `site_e2e_fixtures_t5.py` was written from these; see the re-run line in times.tsv for its result.
+  recorded). `site_e2e_fixtures_t5.py` was written from these.
+- Second Playwright run (after the e2e counts): 672 passed, 203 skipped, 10 failed: 9 were three more counts (briefs
+  9 → 10, Methodology ledger rows 34 → 35, Interactive cards 11 → 12; now in `site_e2e_fixtures_t5.py`) on three
+  viewports, 1 was `shift-levels.spec.ts` again (a different Shift test than in run 1: the known favicon 404, flaky).
+  Targeted re-run of the three specs: 9 of 9 passed. Final vitest: 343 of 344 (only the SYNTHETIC source-line test).
+- Screenshots at 1280 and 390 px (`rehearsal_shots_t5.mjs`, untracked in the site worktree): study page with its
+  explorer, Studies and Methodology; no page scrolls sideways; each page logs one local 404 console error (as in the AIAS
+  4.0 rehearsal). On the desktop explorer the group label runs under the "3 of 3 models" squares for long group names;
+  v0.42's page uses the same labels and template (not changed here).
 - Found during the hand-off: the plain "found" line has a 160-character limit (`plain.test.ts`); the drafts are now under
   125 so the SYNTHETIC prefix fits. The Methodology timeline needs Dec (`1e0cdfd`, not on main on 11/30).
 - Counts are computed from the verdict file (`CLASS` of `methodology_data.py`), never typed. Base numbers are main's on

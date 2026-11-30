@@ -123,3 +123,6 @@ caseA_nodrift fill paper	08:54:06	08:54:06	synthetic
 caseA_nodrift paper PDF	08:54:06	08:54:14	synthetic
 caseA_nodrift brief PDF	08:54:14	08:54:15	synthetic
 caseA_nodrift page PNGs	08:54:15	08:54:17	synthetic
+Playwright re-run after e2e fixtures (port 4411)	08:50:40	08:55:11	synthetic caseA
+Playwright targeted re-run (3 specs x 3 viewports) after the last e2e counts	08:55:57	08:56:02	synthetic caseA
+screenshots 1280 and 390 px (study page, Studies, Methodology)	08:56:17	08:56:32	synthetic caseA
