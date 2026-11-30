@@ -138,6 +138,11 @@ at r0; N5, N7, N10, N11, N13-N15 were rewritten at r1, N17-N26 added at r1 (sect
      AIAS 3.0's MQ_Lock does; the anchor has no `lock_manifest_sha256`, which r1's scorer required, so every real
      run refused at MQ_Lock. A run must start from a tree that holds the lock's anchor and manifest (a branch that
      contains 2334c05).
+ N29 (after the lock; rehearsal of 2026-11-29) G4 reads the Preview's results file as its --run writes it
+     (score_aias_6_0_preview.py at its tag: doc["K"] at the top, and doc["structure"] holding S_tests, I_tests,
+     status and descriptive_marginal_pairs). r1's reader looked only at the top level, so a real file gave G4 no
+     rows at all and a Grounding row at |rho| >= 0.50 could not set class C. A flat file is still read; a file with
+     neither block counts as "no rows issued".
 """
 from __future__ import annotations
 
@@ -777,8 +782,16 @@ def preview_rows(results: dict | None) -> dict:
     """G4 (section 5.4; N11)."""
     if results is None:
         return {"issued": False, "rows": [], "G_in_K": None}
-    K = results.get("K") or []
+    # N29: the Preview's --run writes its tests under "structure" (score_aias_6_0_preview.py, doc["structure"] =
+    # structure(...): S_tests, I_tests, status, descriptive_marginal_pairs); "K" is at both levels
+    st = results["structure"] if isinstance(results.get("structure"), dict) else results
+    K = results.get("K") or st.get("K") or []
     in_k = "G" in K
+    if "S_tests" not in st and "descriptive_marginal_pairs" not in st:
+        # e.g. the Preview's panel check failed (structure() returns H_Structure only): no rows were issued
+        return {"issued": False, "rows": [], "G_in_K": in_k,
+                "note": "the Preview's results carry no S_tests and no descriptive_marginal_pairs (no rows issued)"}
+    results = st
     src = (results.get("S_tests") if in_k else results.get("descriptive_marginal_pairs")) or {}
     rows = []
     for key, v in sorted(src.items()):
