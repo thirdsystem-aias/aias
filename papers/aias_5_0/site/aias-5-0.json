@@ -23,7 +23,7 @@
     "_rule": "content/plain.json: found and short are drawn only from the paper's abstract as published; these drafts are re-derived from it at hand-off and checked against it.",
     "found": "{{P:REPORT_HEADLINE}}",
     "short": [
-      "AIAS 5.0 is the last validated release. It adds {{P:PART5_NAME}} to Presence, Consistency, Coverage and {{P:PART4_NAME}}, and tests the {{P:N_SCORES}} scores together: {{P:CAL_COMPOSITE_SENTENCE}}",
+      "AIAS 5.0 is the last validated release. {{P:PART5_SITE_CLAUSE}}: {{P:CAL_COMPOSITE_SENTENCE}}",
       "Asked the same questions three months apart, the same models kept the brand order by Presence at a rank correlation of {{P:T6_PRES_RHO}}. {{P:PRED_S2_SENTENCE}}"
     ]
   },

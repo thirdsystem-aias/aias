@@ -46,7 +46,7 @@ Data and code: {{P:DEPOSIT}}\\
 
 # Abstract {-}
 
-AIAS 1.0 released Presence, AIAS 2.0 Consistency and AIAS 3.0 Coverage; AIAS 4.0 added {{P:PART4_NAME}}. This final validated release adds {{P:PART5_NAME}} ({{P:PART5_SENTENCE}}) and tests the measurement as a whole. {{P:N_SCORES_CAP}} scores are calibrated together and compared on the same brands: {{P:CAL_COMPOSITE_SENTENCE}} {{P:DIS_SENTENCE}} A third wave on the same three models, about three months after the first, tests stability: recall Presence kept its brand order at ρ = {{P:T6_PRES_RHO}} (n = {{P:T6_PRES_N}}, {{P:T6_PRES_V}}). Predictive validity is read prospectively against the change in US search interest to the four weeks ending {{L:pv.s2.window_end}}: {{P:PRED_S2_SENTENCE}} {{P:DISC_SENTENCE}} {{P:HEADLINE}} The results bind to one panel of three models, five categories and US English.
+AIAS 1.0 released Presence, AIAS 2.0 Consistency and AIAS 3.0 Coverage; AIAS 4.0 added {{P:PART4_NAME}}. {{P:PART5_ABSTRACT_SENTENCE}} {{P:N_SCORES_CAP}} scores are calibrated together and compared on the same brands: {{P:CAL_COMPOSITE_SENTENCE}} {{P:DIS_SENTENCE}} A third wave on the same three models, about three months after the first, tests stability: recall Presence kept its brand order at ρ = {{P:T6_PRES_RHO}} (n = {{P:T6_PRES_N}}, {{P:T6_PRES_V}}). Predictive validity is read prospectively against the change in US search interest to the four weeks ending {{L:pv.s2.window_end}}: {{P:PRED_S2_SENTENCE}} {{P:DISC_SENTENCE}} {{P:HEADLINE}} The results bind to one panel of three models, five categories and US English.
 
 **Keywords:** AI availability; brand availability; AIAS; pre-registration; Ehrenberg-Bass; large language models; validation; predictive validity; stability; measurement synthesis
 

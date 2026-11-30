@@ -93,6 +93,19 @@ class DataLock(unittest.TestCase):
             self.assertIn(f"{part} is scored by its own locked instrument.", text, case)
             self.assertNotIn("no new part are scored", text, case)
 
+    def test_abstract_and_site_line_without_a_third_part(self):
+        g5, _ = DL.lock(self.g5, FACTS, "/tmp/figs", True)
+        self.assertIn("the part that passed its own gate third", g5["values"]["PART5_ABSTRACT_SENTENCE"])
+        for case, part in (("G4", "Grounding"), ("F4", "Sentiment")):
+            doc, _ = DL.lock(outputs(case), FACTS, "/tmp/figs", True)
+            v = doc["values"]
+            self.assertTrue(v["PART5_ABSTRACT_SENTENCE"].startswith("No third part passed its gate"), case)
+            self.assertIn(f"Coverage and {part})", v["PART5_SITE_CLAUSE"], case)
+            text, _ = __import__("build_aias5").fill(
+                (HERE.parent / "aias_5_0_release_paper_template.md").read_text(encoding="utf-8"), "final", doc)
+            self.assertNotIn("adds no new part", text, case)
+            self.assertNotIn("(No third part", text, case)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=1)

@@ -175,6 +175,10 @@ PENDING = {
     "PART4_NAME": ("I4_aias4", "the part AIAS 4.0 released", "part name"),
     "PART5_NAME": ("I3_part_third", "the part that passed third", "part name"),
     "PART5_SENTENCE": ("I3_part_third", "gate verdict -> I0 sentence", "how the third part passed"),
+    "PART5_ABSTRACT_SENTENCE": ("I3_part_third", "the third part or none (datalock_aias5.py part5_lines)",
+                                "abstract: what the release adds"),
+    "PART5_SITE_CLAUSE": ("I3_part_third", "the third part or none (datalock_aias5.py part5_lines)",
+                          "site short line: what the release adds"),
     "OWN_INSTRUMENTS_SENTENCE": ("I3_part_third", "the scored parts after Coverage (datalock_aias5.py)",
                                  "section 3.2: the parts scored by their own locked instruments"),
     # The score count (STILL_NEEDS D1): written by datalock_aias5.py from the number of scored parts, so a four-score

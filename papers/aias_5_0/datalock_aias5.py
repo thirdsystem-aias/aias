@@ -57,6 +57,20 @@ def own_instruments_sentence(part4, part5):
     return f"{part4} is scored by its own locked instrument."
 
 
+def part5_lines(part4, part5, k):
+    """The abstract's sentence and the site's short line on what 5.0 adds. With no third part they say so in plain
+    words, instead of filling "adds no new part (No third part passed ...)" into wording that assumes one."""
+    if part5:
+        return {"PART5_ABSTRACT_SENTENCE": (f"This final validated release adds {part5}, the part that passed its own "
+                                            "gate third, and tests the measurement as a whole."),
+                "PART5_SITE_CLAUSE": (f"It adds {part5} to Presence, Consistency, Coverage and {part4}, and tests "
+                                      f"the {NUM[k]} scores together")}
+    return {"PART5_ABSTRACT_SENTENCE": ("No third part passed its gate before this final validated release, so it "
+                                        f"adds no new score and tests the {NUM[k]} it has as one measurement."),
+            "PART5_SITE_CLAUSE": (f"No third part passed its gate in time, so it tests the {NUM[k]} scores it "
+                                  f"already has together (Presence, Consistency, Coverage and {part4})")}
+
+
 def class_of(dis, stab):
     """STAND-IN class rule: A = the new part separate and Presence stable; C = the new part not separate; else B."""
     if dis["verdict"] == "FALSIFIED":
@@ -149,6 +163,7 @@ def lock(outputs, facts, fig_dir, synthetic, t6=None):
     vals["OWN_INSTRUMENTS_SENTENCE"] = own_instruments_sentence(meta["aias4_part"], meta["part5"])
     names = dict(zip(meta["parts"], meta["part_names"]))
     vals.update(count_values(len(names)))
+    vals.update(part5_lines(meta["aias4_part"], meta["part5"], len(names)))
     P, C = stab["legs"]["P"], stab["legs"]["C"]
     vals.update(T6_PRES_RHO=r3(P["rho_t4_t6"]), T6_PRES_N=str(P["n"]), T6_PRES_V=P["verdict"],
                 T6_CONS_RHO=r3(C["rho_t4_t6"]), T6_CONS_V=C["verdict"], T6_DRIFT_V=stab["drift"],
