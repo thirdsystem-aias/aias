@@ -16,7 +16,7 @@ This week's six S&P items, finished as v1.0 candidates in your voice, each in it
 | 5 | `05-calls-ledger-v1.0.md` and `calls-ledger-v1.0.csv` | Calls ledger ("Our record"): page text, internal master, one row per study | Full gate on first publication |
 | 6 | `06-corrections-log-v1.0.md` | Corrections log: page text, rules, index of the 24 live rows, open items | Light gate per row (the page is already live) |
 
-**Voice check.** `voice_check.py --strings` on every file: 0 HARD in all seven markdown files. A search for ", not ", "not only" and em dashes finds none. The CSV is data, with verdicts copied as written, so it wasn't voice-checked (one v0.17 verdict sentence in it carries an em dash from the study's own file).
+**Voice check.** `voice_check.py --strings` on every file: 0 HARD in all eight markdown files, this packet included. A search for the comma-not contrast, the not-only construction and em dashes finds none. The CSV is data, with verdicts copied as written, so it wasn't voice-checked (one v0.17 verdict sentence in it carries an em dash from the study's own file).
 
 ---
 
