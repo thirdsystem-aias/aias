@@ -165,7 +165,8 @@ def f3(x):
 
 
 def f2(x):
-    return f"{x:.2f}"
+    s = f"{x:.2f}"
+    return "0.00" if s == "-0.00" else s
 
 
 def fp(x):
@@ -375,6 +376,20 @@ def compute(srcs, facts, synthetic, fig_dir, prereg_commit):
             pairs.append(md_table([MNAME[m]] + lab, mrows) +
                          f"\n\nTable: Run-pair $\\rho_{{pw}}$ of single runs, {MNAME[m]}, search off (rates k/n).\n")
     vals["TABLE_DRIFT"] = md_table(["Model", "W", "X", "D", "SR"], rows)
+    # Discussion sentence on drift, used by the PARTIAL and BROKE paragraphs (no claim the drift test can't carry)
+    vals["DRIFT_DISCUSS"] = {
+        "CONFIRMED": "The drift test found no change between the waves beyond run-to-run noise (§3.4): single runs "
+                     "of the same week disagreed about as much as runs of different weeks",
+        "PARTIAL": "The drift test found more movement between the waves than run-to-run noise (§3.4), and the "
+                   "per-model rows show where it came from",
+        "FALSIFIED": "The drift test found more movement between the waves than run-to-run noise (§3.4), and the "
+                     "per-model rows show where it came from",
+    }.get(cases["CASE_DRIFT"], "The drift test could not separate movement between the waves from run-to-run "
+                               "noise (§3.4), so the per-model rows are the only guide to where the order moved")
+    # smallest attainable exact p: a split and its complement give the same D, so 2^M of the 20^M splits tie
+    m_drift = len(hd.get("models") or []) if hd.get("n_splits") else 3
+    m_drift = m_drift if m_drift >= 2 else 3
+    vals["DRIFT_PMIN"] = f"{(2 ** m_drift) / (20 ** m_drift):g}"
     vals["TABLE_PAIRS"] = "\n".join(pairs) if pairs else "No run-pair matrix was computed."
     # ------------------------------------------------ H_Stab_Search_Presence
     Sp = ["verdicts", "H_Stab_Search_Presence"]

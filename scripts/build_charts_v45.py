@@ -64,8 +64,11 @@ def fig_drift(v, out, syn):
     ax.bar([i + 0.18 for i in x], [pm[m]["cross"] for m in ms], width=0.34, color="#BD4718", label="t4 run vs t5 run (9 pairs)")
     ax.set_xticks(list(x))
     ax.set_xticklabels([MNAME[m] for m in ms])
-    ax.set_ylim(0, 1)
-    ax.set_ylabel("Mean agreement of two single runs (rho_pw)")
+    lo = min([0.0] + [pm[m][k] for m in ms for k in ("within", "cross") if pm[m][k] == pm[m][k]])
+    ax.set_ylim(min(0.0, lo - 0.05), 1)   # negative run-pair agreement must stay visible (case F)
+    if lo < 0:
+        ax.axhline(0, color="#1A1A1A", lw=0.6)
+    ax.set_ylabel(r"Mean agreement of two single runs ($\rho_{pw}$)")
     ax.legend(frameon=False, fontsize=8, loc="upper right")
     ax.spines[["top", "right"]].set_visible(False)
     if not ms:
@@ -98,7 +101,7 @@ def fig_brief(v, out, syn):
     fig.text(0.0, 0.985, "How closely the brand order agreed between the two measurements", fontsize=10,
              fontweight="bold", color="#1A1A1A", ha="left", va="top")
     fig.text(0.0, 0.0, "Source: Third System™, AIAS™ v0.45, scoring run. Web search off; dashed line: the plan's bar; "
-             "grey zone: below the point where the order has not held.", fontsize=6.5, color="#6E6E6E",
+             "grey zone: below the point where the plan counts the order as not held.", fontsize=6.5, color="#6E6E6E",
              ha="left", va="bottom")
     ax = fig.add_axes([0.22, 0.2, 0.7, 0.62])
     k = plan_lines()
@@ -108,6 +111,9 @@ def fig_brief(v, out, syn):
     for y, (lab, r) in zip(ys, rows):
         if r is not None and r == r:
             ax.barh(y, r, height=0.55, color="#37237B" if y == ys[0] else "#908EC5", zorder=2)
+        else:   # a model lost at t5 (reduced panel): say so instead of an empty row
+            ax.text(0.01, y, "not answered at the second measurement", va="center", ha="left", fontsize=7,
+                    color="#6E6E6E", zorder=3)
     ax.set_yticks(ys)
     ax.set_yticklabels([r[0] for r in rows], fontsize=8)
     ax.set_xlim(0, 1)

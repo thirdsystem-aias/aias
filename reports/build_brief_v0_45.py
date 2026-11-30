@@ -104,6 +104,11 @@ def load(verdicts: Path, sq_dir: Path):
           if hp["verdict"] == "UNDETERMINED" else "", "H_Stab_Presence/reason")
     sys.path.insert(0, str(ROOT / "papers/v0_45"))
     import fill_paper_v0_45 as FP
+    dropped = sorted({x.split("|")[0] for w in ("t4", "t5") for x in d["models_excluded"][w] if x.endswith("|S0")},
+                     key=MODELS.index)
+    names = [FP.MNAME[m] for m in dropped]
+    v.put("DROPPED", " and ".join(names), "models_excluded (search off)")
+    v.put("DROPPED_VERB", "are" if len(names) > 1 else "is", "models_excluded (search off)")
     head = FP.headline(hp["verdict"], hd["verdict"])
     phi = hc["verdict"] if hc["verdict"] != "UNDETERMINED" else "UNDET"
     return d, v, head, phi, hs["verdict"]
@@ -177,7 +182,7 @@ def build(out_dir: Path, code: str, verdicts: Path, sq_dir: Path, chart: Path, s
     ns2 = SP.NoteSeq(t)
     for n in C.NOTES_P2:
         ns2.cite(fill(n, v.vals, used))
-    found = [C.FOUND[head]]
+    found = [C.FOUND[head] + (C.FOUND_REDUCED if v.vals["DROPPED"] and head != "UNDET" else "")]
     found.append(C.FOUND_SEARCH if s_case != "UNDETERMINED" else C.FOUND_SEARCH_UNDET)
     found.append(C.FOUND_PHI[phi])
     secs = [("What we found", [fill(p, v.vals, used) for p in found]),

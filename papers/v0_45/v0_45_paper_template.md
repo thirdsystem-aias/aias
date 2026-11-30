@@ -178,7 +178,7 @@ The level of Presence moved by $\Delta$ = {{PRES_DELTA}} (mean of $t_5$ minus $t
 
 {{TABLE_PRES_MODEL}}
 
-Table: Presence retest by model and by category, search off. Per-model rows use each model's own $\hat\pi$; per-category rows are Spearman's $\rho$ within the category. A dash marks a model not kept at both waves.
+Table: Presence retest by model and by category, search off. Per-model rows use each model's own $\hat\pi$; per-category rows are Spearman's $\rho$ within the category. A dash marks a model not kept at both waves. $\rho^{*}$ (defined with Table 5) is descriptive and can exceed 1 when a model's run-to-run reliability is low.
 
 ![Recall Presence of each brand at $t_4$ and $t_5$, search off, pooled over the models kept at both waves.{{FIG_SYN}}]({{FIG1}}){width=82%}
 
@@ -262,9 +262,9 @@ The brand order of AI Presence held above the programme's stability bar over thr
 {% case HOLD_NODRIFT %}
 The brand order of AI Presence held above the programme's stability bar over three weeks. Whether it moved more than run-to-run noise could not be decided on these data (§3.4), so the size of a change between two waves that a reader can treat as noise is not known from this study; $t_6$ asks again.
 {% case PARTIAL %}
-Over three weeks the brand order of AI Presence held in part. It stayed related to the $t_4$ order and fell short of the stability bar the programme set before $t_4$ existed. The drift test and the per-model rows show where the movement came from; until $t_6$ separates short-term noise from a slower change, a single wave should be read with that uncertainty attached.
+Over three weeks the brand order of AI Presence held in part. It stayed related to the $t_4$ order and fell short of the stability bar the programme set before $t_4$ existed. {{DRIFT_DISCUSS}}; until $t_6$ separates short-term noise from a slower change, a single wave should be read with that uncertainty attached.
 {% case BROKE %}
-Within three weeks, on the same three model IDs, the brand order of AI Presence changed below the falsification bar. Taken with the drift test, this means a single wave of these models cannot stand in for the next one. The result applies to these models as served under their IDs; a vendor may change the model behind an undated ID, and the served-model check cannot see a change the vendor does not disclose.
+Within three weeks, on the same three model IDs, the brand order of AI Presence changed below the falsification bar. {{DRIFT_DISCUSS}}. On these data a single wave of these models cannot stand in for the next one. The result applies to these models as served under their IDs; a vendor may change the model behind an undated ID, and the served-model check cannot see a change the vendor does not disclose.
 {% case UNDET %}
 The primary test could not be decided on these data. The reasons are in §3.1 and §3.2. The other tests are reported as pre-registered and carry no weight for the primary question.
 {% endswitch %}
@@ -282,7 +282,7 @@ Consistency could not be tested on these data (§3.3).
 
 # 5. Limitations
 
-The same model IDs are no proof of the same models: `gpt-6-astra` and `gemini-4-argon` are undated IDs, and a vendor can change the model behind an ID between waves. Three runs per wave estimate run-to-run noise coarsely, and the exact drift test has a smallest attainable p of 0.001. Search-on answers depend on the web on the day and are reproducible only as recorded. The recognition judge changed between the coding of $t_4$ and $t_5$; J1 bounds the effect, and P is compared with one judge at both waves. $t_5$ falls in early December, so a seasonal change in what the web says can enter the search-on answers, and the study cannot separate season from drift. One market and language (US English) and five categories chosen in May 2026 are covered. Two waves three weeks apart cannot separate short-term noise from a slow trend; the three-month wave $t_6$ is planned for that.
+The same model IDs are no proof of the same models: `gpt-6-astra` and `gemini-4-argon` are undated IDs, and a vendor can change the model behind an ID between waves. Three runs per wave estimate run-to-run noise coarsely, and the exact drift test has a smallest attainable p of {{DRIFT_PMIN}}. Search-on answers depend on the web on the day and are reproducible only as recorded. The recognition judge changed between the coding of $t_4$ and $t_5$; J1 bounds the effect, and P is compared with one judge at both waves. $t_5$ falls in early December, so a seasonal change in what the web says can enter the search-on answers, and the study cannot separate season from drift. One market and language (US English) and five categories chosen in May 2026 are covered. Two waves three weeks apart cannot separate short-term noise from a slow trend; the three-month wave $t_6$ is planned for that.
 
 # Declarations {-}
 

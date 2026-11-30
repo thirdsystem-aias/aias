@@ -72,6 +72,7 @@ FOUND = {
              "{FALS} the plan named as the point where the order hasn't held.",
     "UNDET": "<b>The retest couldn't be settled.</b> {UNDET_REASON}",
 }
+FOUND_REDUCED = " {DROPPED} answered too few of the questions the second time and {DROPPED_VERB} left out of these numbers."
 FOUND_SEARCH = ("<b>With web search on,</b> the order agreed at {S_RHO}. Those answers also depend on what the web "
                 "said that day.")
 FOUND_SEARCH_UNDET = "<b>With web search on,</b> too few answers came back to compare the weeks."
