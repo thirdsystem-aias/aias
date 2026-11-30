@@ -1,0 +1,125 @@
+step	start	end	note
+locked tests v45	08:24:20	08:24:28	
+score case A (10,000 draws, S-Q included)	08:27:54	08:28:44	synthetic
+score case B (10,000 draws, S-Q included)	08:28:44	08:29:35	synthetic
+score case C (10,000 draws, S-Q included)	08:29:35	08:30:03	synthetic
+score case D (10,000 draws, S-Q included)	08:30:03	08:30:29	synthetic
+score case E (10,000 draws, S-Q included)	08:30:29	08:31:08	synthetic
+caseA charts	08:32:31	08:32:32	synthetic
+caseA fill paper	08:32:32	08:32:32	synthetic
+caseA paper PDF	08:32:32	08:32:33	synthetic
+caseA brief PDF	08:32:33	08:32:33	synthetic
+caseA page PNGs	08:32:33	08:32:34	synthetic
+caseA charts	08:33:55	08:33:56	synthetic
+caseA fill paper	08:33:56	08:33:56	synthetic
+caseA paper PDF	08:33:56	08:33:57	synthetic
+caseA brief PDF	08:33:57	08:33:57	synthetic
+caseA page PNGs	08:33:57	08:33:58	synthetic
+caseA charts	08:36:33	08:36:34	synthetic
+caseA fill paper	08:36:34	08:36:34	synthetic
+caseA paper PDF	08:36:34	08:36:35	synthetic
+caseA brief PDF	08:36:35	08:36:36	synthetic
+caseA page PNGs	08:36:36	08:36:36	synthetic
+caseA charts	08:36:55	08:36:56	synthetic
+caseA fill paper	08:36:56	08:36:56	synthetic
+caseA paper PDF	08:36:56	08:36:57	synthetic
+caseA brief PDF	08:36:57	08:36:58	synthetic
+caseA page PNGs	08:36:58	08:36:58	synthetic
+caseB charts	08:36:58	08:36:59	synthetic
+caseB fill paper	08:36:59	08:36:59	synthetic
+caseB paper PDF	08:36:59	08:37:00	synthetic
+caseB brief PDF	08:37:00	08:37:01	synthetic
+caseB page PNGs	08:37:01	08:37:01	synthetic
+caseC charts	08:37:01	08:37:02	synthetic
+caseC fill paper	08:37:02	08:37:02	synthetic
+caseC paper PDF	08:37:02	08:37:03	synthetic
+caseC brief PDF	08:37:03	08:37:04	synthetic
+caseC page PNGs	08:37:04	08:37:04	synthetic
+caseD charts	08:37:04	08:37:05	synthetic
+caseD fill paper	08:37:05	08:37:05	synthetic
+caseD paper PDF	08:37:05	08:37:06	synthetic
+caseD brief PDF	08:37:06	08:37:07	synthetic
+caseD page PNGs	08:37:07	08:37:07	synthetic
+caseE charts	08:37:07	08:37:08	synthetic
+caseE fill paper	08:37:08	08:37:08	synthetic
+caseE paper PDF	08:37:08	08:37:09	synthetic
+caseE brief PDF	08:37:09	08:37:10	synthetic
+caseE page PNGs	08:37:10	08:37:10	synthetic
+score case F (10,000 draws, S-Q included)	08:37:45	08:38:25	synthetic
+score case G (10,000 draws, S-Q included)	08:38:25	08:40:09	synthetic
+score case H (10,000 draws, S-Q included)	08:40:09	08:40:14	synthetic
+caseF charts	08:40:14	08:40:16	synthetic
+caseF fill paper	08:40:16	08:40:16	synthetic
+caseF paper PDF	08:40:16	08:40:21	synthetic
+caseF brief PDF	08:40:21	08:40:21	synthetic
+caseF page PNGs	08:40:21	08:40:24	synthetic
+caseG charts	08:40:24	08:40:26	synthetic
+caseG fill paper	08:40:26	08:40:26	synthetic
+caseG paper PDF	08:40:26	08:40:29	synthetic
+caseG brief PDF	08:40:29	08:40:30	synthetic
+caseG page PNGs	08:40:30	08:40:32	synthetic
+caseH charts	08:40:32	08:40:33	synthetic
+caseH fill paper	08:40:33	08:40:33	synthetic
+caseH paper PDF	08:40:33	08:40:36	synthetic
+caseH brief PDF	08:40:36	08:40:37	synthetic
+caseH page PNGs	08:40:37	08:40:39	synthetic
+site: npm ci + first build (clean origin/main 1677e79)	~08:39 (approx.)	08:41:50	npm ci launched about 08:39 (start not logged); build started 08:41:41
+site hand-off (wire_site_t5.py)	08:41:56	08:41:57	synthetic case A
+site hand-off (wire_site_t5.py: DATA, abstract, plain, LEDGER, explorer fixture)	08:43:44	08:43:46	synthetic caseA
+methodology_data --src, build, methodology_data again	08:43:46	08:43:56	synthetic caseA
+unit-test fixtures (counts from the verdict file)	08:43:56	08:43:57	synthetic caseA
+vitest	08:43:57	08:44:01	synthetic caseA
+npm run build (incl. check-held, check-links)	08:44:01	08:44:09	synthetic caseA
+npm run check:launch	08:44:09	08:44:10	synthetic caseA
+caseA charts	08:46:17	08:46:19	synthetic
+caseA fill paper	08:46:19	08:46:19	synthetic
+caseA paper PDF	08:46:19	08:46:24	synthetic
+caseA brief PDF	08:46:24	08:46:25	synthetic
+caseA page PNGs	08:46:25	08:46:27	synthetic
+caseB charts	08:46:30	08:46:33	synthetic
+caseB fill paper	08:46:33	08:46:33	synthetic
+caseB paper PDF	08:46:33	08:46:38	synthetic
+caseB brief PDF	08:46:38	08:46:38	synthetic
+caseB page PNGs	08:46:38	08:46:40	synthetic
+caseC charts	08:46:42	08:46:44	synthetic
+caseC fill paper	08:46:44	08:46:44	synthetic
+caseC paper PDF	08:46:44	08:46:48	synthetic
+caseC brief PDF	08:46:48	08:46:49	synthetic
+caseC page PNGs	08:46:49	08:46:51	synthetic
+caseD charts	08:46:53	08:46:55	synthetic
+caseD fill paper	08:46:55	08:46:55	synthetic
+caseD paper PDF	08:46:55	08:46:58	synthetic
+caseD brief PDF	08:46:58	08:46:58	synthetic
+caseD page PNGs	08:46:58	08:47:01	synthetic
+caseE charts	08:47:04	08:47:06	synthetic
+caseE fill paper	08:47:06	08:47:06	synthetic
+caseE paper PDF	08:47:06	08:47:10	synthetic
+caseE brief PDF	08:47:10	08:47:11	synthetic
+caseE page PNGs	08:47:11	08:47:14	synthetic
+caseF charts	08:47:16	08:47:18	synthetic
+caseF fill paper	08:47:18	08:47:18	synthetic
+caseF paper PDF	08:47:18	08:47:22	synthetic
+caseF brief PDF	08:47:22	08:47:24	synthetic
+caseF page PNGs	08:47:24	08:47:26	synthetic
+caseG charts	08:47:29	08:47:32	synthetic
+caseG fill paper	08:47:32	08:47:32	synthetic
+caseG paper PDF	08:47:32	08:47:43	synthetic
+caseG brief PDF	08:47:43	08:47:45	synthetic
+caseG page PNGs	08:47:45	08:47:52	synthetic
+caseH charts	08:47:59	08:48:05	synthetic
+caseH fill paper	08:48:05	08:48:06	synthetic
+caseH paper PDF	08:48:06	08:48:18	synthetic
+caseH brief PDF	08:48:18	08:48:20	synthetic
+caseH page PNGs	08:48:20	08:48:25	synthetic
+caseH charts	08:48:48	08:48:52	synthetic
+caseH fill paper	08:48:52	08:48:52	synthetic
+caseH paper PDF	08:48:52	08:49:00	synthetic
+caseH brief PDF	08:49:00	08:49:02	synthetic
+caseH page PNGs	08:49:02	08:49:06	synthetic
+Playwright (private port 4411)	08:44:10	08:49:44	synthetic caseA
+e2e fixtures (site_e2e_fixtures_t5.py)	08:50:40	08:50:40	synthetic caseA
+caseA_nodrift charts	08:54:04	08:54:06	synthetic
+caseA_nodrift fill paper	08:54:06	08:54:06	synthetic
+caseA_nodrift paper PDF	08:54:06	08:54:14	synthetic
+caseA_nodrift brief PDF	08:54:14	08:54:15	synthetic
+caseA_nodrift page PNGs	08:54:15	08:54:17	synthetic

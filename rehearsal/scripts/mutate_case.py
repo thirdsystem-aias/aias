@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+"""mutate_case.py -- SYNTHETIC: copies a scored rehearsal case and overwrites test labels in its verdicts file, to
+build the paper and brief for a class no synthetic generator produced end to end (e.g. HOLD_NODRIFT). The numbers stay
+the source case's; only the labels (and the reason fields) change. Output is SYNTHETIC like its source.
+  python3 rehearsal/scripts/mutate_case.py SRC DST TEST=LABEL[:REASON] ..."""
+import json
+import shutil
+import sys
+from pathlib import Path
+
+src, dst = Path(sys.argv[1]), Path(sys.argv[2])
+if dst.exists():
+    shutil.rmtree(dst)
+shutil.copytree(src, dst, ignore=shutil.ignore_patterns("paper", "brief", "figs", "sheets", "pages"))
+p = dst / "_score/v45_verdicts.json"
+d = json.loads(p.read_text())
+for spec in sys.argv[3:]:
+    test, rest = spec.split("=", 1)
+    label, _, reason = rest.partition(":")
+    d["verdicts"][test]["verdict"] = label
+    if reason:
+        d["verdicts"][test]["reason"] = reason
+d["rehearsal_case"]["case"] = d["rehearsal_case"]["case"] + "*"
+d["rehearsal_case"]["description"] += " | labels overwritten: " + ", ".join(sys.argv[3:])
+p.write_text(json.dumps(d, indent=1))
+print("wrote", dst)
