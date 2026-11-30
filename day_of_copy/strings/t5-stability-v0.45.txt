@@ -1,0 +1,41 @@
+Three weeks later, on the same three newest AI models, brands kept their order by how often they were named ({rho}, 112 brands).
+We asked the newest model of each of three providers the same 142 questions about 112 brands in five categories a second time, three weeks after the first, with the same code and settings, and compared the two rounds with tests fixed before either existed. Brands kept their order by how often the models named them ({rho}, 112 brands; confirmed, as set in advance). {drift_line}
+Three weeks later, on the same newest AI models, brands only partly kept their order by how often they were named ({rho}, 112 brands).
+We asked the newest model of each of three providers the same 142 questions about 112 brands in five categories a second time, three weeks after the first, with the same code and settings, and compared the two rounds with tests fixed before either existed. The order of brands by how often the models named them held only partly ({rho}, 112 brands), between the two bars we had set. {drift_line}
+Three weeks later, on the same newest AI models, the order of brands by how often they were named didn’t hold ({rho}, 112 brands).
+We asked the newest model of each of three providers the same 142 questions about 112 brands in five categories a second time, three weeks after the first, with the same code and settings, and compared the two rounds with tests fixed before either existed. The order of brands by how often the models named them didn’t hold ({rho}, 112 brands), below the lower of the two bars we had set. {drift_line}
+Whether brands kept their order over three weeks on the newest AI models couldn’t be tested: too few of the models answered in both rounds.
+We set out to ask the newest model of each of three providers the same 142 questions about 112 brands a second time, three weeks after the first. Fewer than two of the three models answered enough of their questions in both rounds, so under the rule we fixed in advance the stability tests couldn’t run. The paper reports what was collected and why, and it makes no claim about stability.
+The order moved no more between the two rounds than between two runs of the same round, so we found no drift beyond run-to-run noise.
+Between the two rounds the order moved a little more than between two runs of the same round ({sr}), short of a change a reader would notice.
+Between the two rounds the order moved more than run-to-run noise explains ({sr}), so something changed in three weeks on the same model names.
+Whether the order drifted beyond run-to-run noise couldn’t be judged, because {drift_cause}.
+How evenly the models named each brand also kept its order ({rho_c}, {n_c} brands).
+How evenly the models named each brand kept its order only partly ({rho_c}, {n_c} brands).
+How evenly the models named each brand didn’t keep its order ({rho_c}, {n_c} brands).
+Whether Consistency kept its order couldn’t be determined, because {cons_cause}.
+With web search on, the order held as well ({rho_s}), so the models and their search results together stayed steady over three weeks.
+With web search on, the order held only partly ({rho_s}), and those answers carry that week’s web as well as the models.
+With web search on, the order didn’t hold ({rho_s}), and since those answers depend on what the web showed that week, this reads the models and the web together.
+With web search on, too few models answered in both rounds to test the order.
+Where a brand sits among the brands named with it kept its order too ({rho_r}, {n_r} brands; from the Ranking study, v1.14), and Ranking stays reported as part of Presence.
+Where a brand sits among the brands named with it came out {r_word} on the same retest ({rho_r}, {n_r} brands; from the Ranking study, v1.14), and Ranking stays reported as part of Presence.
+With search on, brands kept their order on how often the answers rested on their own website ({rho_g}, {n_g} brands).
+With search on, brands partly kept their order on how often the answers rested on their own website ({rho_g}, {n_g} brands).
+With search on, brands didn’t keep their order on how often the answers rested on their own website ({rho_g}, {n_g} brands).
+Too few brands had enough search-on answers in both rounds to test Grounding’s order ({n_g} brands, below the 30 we set).
+Coverage wasn’t measured in this round, because its questions didn’t fit the budget.
+Sentiment had no score on these models in both rounds when this paper was scored, so it’s listed as not measured.
+{dropped_model} answered too few of its questions in one round, so the tests use the other two models and carry the label reduced panel.
+Reading the typographic apostrophe in two brand names, a check we set in advance, changes no verdict.
+Reading the typographic apostrophe in two brand names, a check we set in advance, changes {sq_tests}, so we report those as sensitive to coding.
+A newer AI judge read the spirits recognition answers in both rounds, after it agreed with the retired one on every one of the earlier answers it was checked on.
+Three weeks later, on the same newest models, brands kept that order ({rho}, 112 brands, AIAS v0.45, {month}).
+Three weeks later, on the same newest models, brands kept that order only partly ({rho}, 112 brands, AIAS v0.45, {month}).
+Three weeks later, on the same newest models, that order didn’t hold ({rho}, 112 brands, AIAS v0.45, {month}), which is why we re-measure.
+Three weeks later, on the same newest models (v0.45, {month}), brands kept their order by how often they were named ({rho}, 112 brands), {cons_clause}.
+Three weeks later, on the same newest models (v0.45, {month}), brands kept their order by how often they were named only partly ({rho}, 112 brands), {cons_clause}.
+Three weeks later, on the same newest models (v0.45, {month}), brands’ order by how often they were named didn’t hold ({rho}, 112 brands), {cons_clause}.
+We asked the newest AI models the same questions three weeks apart, and brands kept their order by how often they were named.
+We asked the newest AI models the same questions three weeks apart, and brands only partly kept their order by how often they were named.
+We asked the newest AI models the same questions three weeks apart, and the order of brands by how often they were named didn’t hold.

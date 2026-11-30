@@ -1,0 +1,72 @@
+AIAS 4.0 adds a fourth score, Grounding: how often AI answers that search the web rest on a brand’s own website, read separately from the other three.
+AIAS 4.0 adds Grounding to the score: how often AI answers that search the web for a category rest on a brand’s own website. Its first test came out marginal, and a rule we fixed in advance completed it on a second round of answers three weeks later, which showed it separate from Presence and Consistency. On the {n_u4} brands rated on all four scores it stayed separate from Coverage too, and it added to the three published scores taken together. {composite_plain}
+AIAS 4.0 adds a fourth score, Grounding, how often AI answers that search rest on a brand’s own site; it overlaps partly with Coverage ({rho_g_cov}).
+AIAS 4.0 adds Grounding to the score: how often AI answers that search the web for a category rest on a brand’s own website. Its first test came out marginal, and a rule we fixed in advance completed it on a second round of answers three weeks later. On the {n_u4} brands rated on all four scores it added to the other three taken together, though it moved partly with Coverage ({rho_g_cov}), so we report that overlap beside it. {composite_plain}
+AIAS 4.0 adds a fourth score, Grounding, how often AI answers that search rest on a brand’s own site; how far it overlaps Coverage isn’t settled yet.
+AIAS 4.0 adds Grounding to the score: how often AI answers that search the web for a category rest on a brand’s own website. Its first test came out marginal, and a rule we fixed in advance completed it on a second round of answers three weeks later. It added to Presence, Consistency and Coverage taken together ({n_u4} brands), while its link to Coverage alone couldn’t be settled on so few brands, so we report it with that question open. {composite_plain}
+AIAS 4.0 adds a fourth score, Grounding, how often AI answers that search rest on a brand’s own site; it overlaps a little with the other three together.
+AIAS 4.0 adds Grounding to the score: how often AI answers that search the web for a category rest on a brand’s own website. Its first test came out marginal, and a rule we fixed in advance completed it on a second round of answers three weeks later. On the {n_u4} brands rated on all four scores it was only partly separate from Presence, Consistency and Coverage taken together ({r_adj}), so we report it with that overlap stated. {composite_plain}
+No public copy: under the pre-registration, drafting pauses at this result and Pablo decides the direction from a one-page options memo.
+AIAS 4.0 adds a fourth score, Grounding, how often AI answers that search rest on a brand’s own site; its overlap with the other three isn’t known yet.
+AIAS 4.0 adds Grounding to the score: how often AI answers that search the web for a category rest on a brand’s own website. Its first test came out marginal, and a rule we fixed in advance completed it on a second round of answers three weeks later, which showed it separate from Presence and Consistency. Whether it adds to the three published scores taken together couldn’t be determined, because {cause_plain}. {composite_plain}
+AIAS 4.0 adds a fourth score, Sentiment: how favourably AI answers describe a brand next to the brands named beside it, judged by AI for now.
+AIAS 4.0 adds Sentiment to the score: how favourably AI answers describe a brand compared with the other brands named in the same answers. Our first Sentiment measure moved with Presence, so we redesigned it once, fixed the new measure in advance and tested it on answers its test had never seen, where it passed. On the {n_u4} brands rated on all four scores it stayed separate from Coverage and added to the three published scores taken together, and it stays provisional until people check the AI judges. {composite_plain}
+AIAS 4.0 adds Sentiment to the score: how favourably AI answers describe a brand compared with the other brands named in the same answers. Our first Sentiment measure moved with Presence, so we redesigned it once, fixed the new measure in advance and tested it on answers its test had never seen, where it passed. On the {n_u4} brands rated on all four scores it was only partly separate from {s_partners} ({s_stat}), and it stays provisional until people check the AI judges. {composite_plain}
+AIAS 4.0 adds Sentiment to the score: how favourably AI answers describe a brand compared with the other brands named in the same answers. Our first Sentiment measure moved with Presence, so we redesigned it once, fixed the new measure in advance and tested it on answers its test had never seen, where it passed. Whether it adds to the three published scores taken together couldn’t be determined, because {cause_plain}, and it stays provisional until people check the AI judges. {composite_plain}
+Sentiment is judged by AI models, and it stays provisional until people’s ratings check those judges.
+No AIAS 4.0 now: neither remaining part has passed its gate, so the slot stays open for the next part that does, and Pablo decides from a one-page options memo.
+Grounding’s first test came out marginal, and a rule we fixed in advance completed it on a second round of answers three weeks later, so it can join the score.
+On a second round of answers Grounding still sat between our two bars, so it stays out of the score for now, and the next step is a decision we’ll record.
+On a second round of answers Grounding failed a test we set in advance, so it stays out of the score.
+A second round of answers couldn’t settle Grounding’s test, because too few brands had enough answers that searched the web, so it stays out of the score until a later round can settle it.
+Grounding tells you something that Presence, Consistency and Coverage together don’t ({r_adj}).
+Grounding overlaps a little with Presence, Consistency and Coverage taken together ({r_adj}).
+Taken together, Presence, Consistency and Coverage already account for much of Grounding ({r_adj}), so we paused the release to decide what to do.
+Too few brands are rated on all four scores to tell whether Grounding adds to the other three together ({n_u4} brands).
+On this few brands, a test like this comes out partly or wholly overlapping about one time in four even when there is no overlap at all, so read the result with that in mind.
+Grounding and Coverage read a brand separately ({rho_g_cov}).
+Grounding moves partly with Coverage ({rho_g_cov}), so the two overlap a little, and we say so beside both scores.
+Grounding moves with Coverage ({rho_g_cov}), so we paused the release to decide what to do.
+Too few brands are rated on both Grounding and Coverage to tell how far they overlap ({n_u4} brands).
+Against Presence on the same brands, Grounding’s link was {rho_g_p}, which our bars read as {word_g_p}.
+Against Consistency on the same brands, Grounding’s link was {rho_g_c}, which our bars read as {word_g_c}.
+In the AIAS 6.0 Preview, where Grounding was shown as a description only, its link to {g4_part} was {g4_rho}.
+Coverage keeps the reading AIAS 3.0 published: {cov_class_line}
+No combination of the four scores passed our tests, so they’re reported side by side.
+The four scores are reported side by side: one way of combining them, {candidate}, passed our tests on one week of answers, and we won’t adopt it until a round that measures every part again confirms it.
+From one round of answers to the next, three weeks apart, brands kept their order on Grounding ({rho_hb2}, {n_hb2} brands); whether that holds over months is tested in the next round.
+From one round of answers to the next, three weeks apart, brands partly kept their order on Grounding ({rho_hb2}, {n_hb2} brands); whether it holds over months is tested in the next round.
+From one round of answers to the next, three weeks apart, brands didn’t keep their order on Grounding ({rho_hb2}, {n_hb2} brands).
+Too few brands were rated in both rounds to tell whether Grounding holds over three weeks ({n_hb2} brands).
+Whether Grounding predicts later changes in US search interest is registered in our prospective study (v0.43, {pred_date}), and its result is due no earlier than 12 March 2027, after this release.
+Grounding is now a published part of the score; we don’t call it validated yet, since its stability over months and its link to buyer behaviour haven’t been tested.
+Grounding’s first test came out marginal, with its link to Presence between our two bars and its reliability impossible to compute, and it was completed on a second round of answers by a rule fixed in advance.
+The redesigned Sentiment measure passed the test we fixed in advance, so it can join the score, provisional until people check the AI judges.
+Before combining it with any other score, we checked the redesigned Sentiment against each one on the same brands, and it moved with {s_partner} ({s_rho}), so by our own rule it stays out of the score.
+The redesigned Sentiment measure didn’t pass the test we fixed in advance, so it stays out of the score, and by the rule we set before the test there won’t be another redesign.
+Four published scores, each a separate reading of a brand.
+Four published scores, with one overlap we name beside the score it touches.
+Four published scores; how far the newest one overlaps the other three together isn’t known yet.
+We measure it with the AI Availability Score (AIAS). Four parts are published, each a score from 0 to 100 and reported on its own: Presence (does AI name the brand?), Consistency (how evenly do the AI models name it?), Coverage (in how many buying situations does AI name it?) and Grounding (when AI searches the web, does the answer rest on the brand’s own website?).
+We measure it with the AI Availability Score (AIAS). Four parts are published, each a score from 0 to 100 and reported on its own: Presence (does AI name the brand?), Consistency (how evenly do the AI models name it?), Coverage (in how many buying situations does AI name it?) and Sentiment (how favourably does AI describe it next to the brands named with it?).
+0 to 100: the share of a brand’s search-on AI answers whose sources include its own website. Rated for brands with a recorded website that at least {g_floor} such answers name.
+0 to 100: how favourably AI answers describe a brand next to the brands named beside it, judged by two AI models. Rated for brands that meet the measure’s rating rule ({s_rule_plain}).
+Four scores so far
+The AI Availability Score (AIAS™) reports each part as its own score, from 0 to 100. A part is added only after its method is tested and published, and so far that’s true of four: Presence, Consistency, Coverage and Grounding.
+The AI Availability Score (AIAS™) reports each part as its own score, from 0 to 100. A part is added only after its method is tested and published, and so far that’s true of four: Presence, Consistency, Coverage and Sentiment.
+AIAS 4.0 ({month}) added Grounding as the fourth score: after a marginal first test, a second round of answers three weeks later completed its gate by a rule fixed in advance, and on the newest models it stayed separate from the other three scores ({n_u4} brands).
+AIAS 4.0 ({month}) added Grounding as the fourth score: after a marginal first test, a second round of answers three weeks later completed its gate by a rule fixed in advance, and on the newest models it overlapped partly with {g_partners} ({g_stat}, {n_u4} brands).
+AIAS 4.0 ({month}) added Grounding as the fourth score: after a marginal first test, a second round of answers three weeks later completed its gate by a rule fixed in advance; whether it adds to the other three taken together couldn’t be determined ({cause_plain}).
+AIAS 4.0 ({month}) added Sentiment as the fourth score: a redesigned measure, fixed in advance, passed its test on answers it had never seen, {s_structure_clause}; it stays provisional until people’s ratings check the AI judges.
+Neither Grounding nor the redesigned Sentiment has passed its gate yet, so the next release waits for whichever part passes first.
+That leaves five parts: Presence, with Ranking reported inside it; Consistency; Coverage, published in AIAS 3.0; Grounding, published in AIAS 4.0; and Sentiment. The one still planned becomes AIAS 5.0, the last validated release, when it passes its own test set in advance.
+That leaves five parts: Presence, with Ranking reported inside it; Consistency; Coverage, published in AIAS 3.0; Sentiment, published in AIAS 4.0; and Grounding. The one still planned becomes AIAS 5.0, the last validated release, when it passes its own test set in advance.
+So far there are four, Presence, Consistency, Coverage and Grounding, reported side by side.
+When AI searches the web to answer, how often does the answer rest on the brand’s own website? The fourth published score (AIAS™ 4.0), read from search-on answers.
+So far there are four, Presence, Consistency, Coverage and Sentiment, reported side by side.
+How favourably do AI answers describe the brand next to the brands named beside it? The fourth published score (AIAS™ 4.0), judged by AI models and provisional until people check those judges.
+{month} · AIAS 4.0: {report_title}. Five categories, the newest models, {part} added
+Four scores so far
+Presence, Consistency, Coverage and {part} are published and reported side by side. Ranking is reported as part of Presence (v1.16). One more part is planned, and it becomes AIAS 5.0 when it passes its test.
+AIAS 4.0 adds a fourth score, Grounding: when AI searches the web to answer, how often the answer rests on a brand’s own website.
+AIAS 4.0 adds a fourth score, Sentiment: how favourably AI answers describe a brand next to the brands named beside it, provisional until people check the AI judges.

@@ -1,0 +1,49 @@
+#### aias-3.0.md: 37 copy blocks
+--- voice_check.py --strings day_of_copy/strings/aias-3.0.txt
+TOTAL HARD: 0
+--- voice_check.py --strings day_of_copy/strings/aias-3.0.straight.txt
+TOTAL HARD: 0
+--- grep and site limits: 0 grep hits
+#### aias-4.0.md: 72 copy blocks
+--- voice_check.py --strings day_of_copy/strings/aias-4.0.txt
+TOTAL HARD: 0
+--- voice_check.py --strings day_of_copy/strings/aias-4.0.straight.txt
+TOTAL HARD: 0
+--- grep and site limits: 0 grep hits
+#### aias-6.0-preview.md: 30 copy blocks
+--- voice_check.py --strings day_of_copy/strings/aias-6.0-preview.txt
+TOTAL HARD: 0
+--- voice_check.py --strings day_of_copy/strings/aias-6.0-preview.straight.txt
+TOTAL HARD: 0
+--- grep and site limits: 0 grep hits
+#### t5-stability-v0.45.md: 41 copy blocks
+--- voice_check.py --strings day_of_copy/strings/t5-stability-v0.45.txt
+TOTAL HARD: 0
+--- voice_check.py --strings day_of_copy/strings/t5-stability-v0.45.straight.txt
+TOTAL HARD: 0
+--- grep and site limits: 0 grep hits
+#### problems:
+none
+#### TOTAL HARD over all runs: 0
+
+#### Whole files (scaffolding included), voice_check.py FILE; rhythm is a smoke alarm only
+== aias-3.0.md
+  rhythm: {"sentences": 69, "mean_words": 39.0, "cv": 1.31, "flat_runs": "1 of 67 windows", "short_lt10": 15, "long_gt40": 21, "colons": 69, "possible_triads": 12}
+== aias-4.0.md
+  rhythm: {"sentences": 100, "mean_words": 41.5, "cv": 1.68, "flat_runs": "5 of 98 windows", "short_lt10": 18, "long_gt40": 27, "colons": 95, "possible_triads": 16}
+== aias-6.0-preview.md
+  rhythm: {"sentences": 67, "mean_words": 35.9, "cv": 0.97, "flat_runs": "3 of 65 windows", "short_lt10": 13, "long_gt40": 18, "colons": 59, "possible_triads": 10}
+== t5-stability-v0.45.md
+  rhythm: {"sentences": 54, "mean_words": 38.8, "cv": 2.2, "flat_runs": "3 of 52 windows", "short_lt10": 9, "long_gt40": 12, "colons": 37, "possible_triads": 7}
+TOTAL HARD: 0
+
+#### Copy blocks read as one text per release (rhythm)
+== strings/aias-6.0-preview.txt
+  rhythm: {"sentences": 47, "mean_words": 26.0, "cv": 0.36, "flat_runs": "1 of 45 windows", "short_lt10": 0, "long_gt40": 7, "colons": 9, "possible_triads": 9}
+== strings/aias-3.0.txt
+  rhythm: {"sentences": 46, "mean_words": 30.7, "cv": 0.44, "flat_runs": "5 of 44 windows", "short_lt10": 1, "long_gt40": 9, "colons": 17, "possible_triads": 10}
+== strings/aias-4.0.txt
+  rhythm: {"sentences": 88, "mean_words": 27.6, "cv": 0.47, "flat_runs": "8 of 86 windows", "short_lt10": 2, "long_gt40": 13, "colons": 29, "possible_triads": 9}
+== strings/t5-stability-v0.45.txt
+  rhythm: {"sentences": 42, "mean_words": 27.6, "cv": 0.39, "flat_runs": "11 of 40 windows", "short_lt10": 0, "long_gt40": 7, "colons": 1, "possible_triads": 4}
+TOTAL HARD: 0
