@@ -12,8 +12,11 @@ fixture (Synth: brand names B01..., random values). Runs the locked scorer's run
 its own tests) and, by default, the real draw counts (10,000 permutations, 2,000 bootstrap, 1,000 parallel analysis)
 so that the scoring step is timed at its real size.
 
-  python3 rehearsal/make_rehearsal_scenario.py OUT [--fast] [--h3=MARGINAL]   (Stage 2 retest leg; default CONFIRMED)
+  python3 rehearsal/make_rehearsal_scenario.py OUT [--fast] [--h3=MARGINAL] [--gate=FAIL]
+  (--h3: Stage 2 retest leg, default CONFIRMED; --gate: v1.14's final GATE, default MARGINAL, FAIL with --h3=FALSIFIED)
 OUT must be outside the repository.
+Nov 29 review (lane F): Stage 1 also has H4_Sep_Presence_S1 MARGINAL (as v1.14's real Stage 1), and v1.13 names its
+H1_Sep_Presence leg MARGINAL in gate.legs with a search-on statistic (as v1.13's real file), so the legs are named.
 """
 import json, shutil, sys, tempfile, time
 from pathlib import Path
@@ -24,16 +27,19 @@ sys.path.insert(0, str(ROOT / "papers/aias_6_0_preview/tests"))
 import make_scenarios_aias6 as M  # noqa: E402  (read-only: overlay, mark, scorer and fixture imports)
 S, T = M.S, M.T
 NAME = "SYNTHETIC_rehearsal_dec04"
-OV = {"stage1": {"STAGE1_VERDICT": "MARGINAL", "H1_Sep_Presence": {"verdict": "MARGINAL", "rho": 0.41, "n": 70}},
-      "v113_gate": "MARGINAL", "drop_refs": ["v1.11"]}
+OV = {"stage1": {"STAGE1_VERDICT": "MARGINAL", "H1_Sep_Presence": {"verdict": "MARGINAL", "rho": 0.41, "n": 70},
+                 "H4_Sep_Presence_S1": {"verdict": "MARGINAL", "rho": 0.46, "n": 65}},
+      "v113_gate": "MARGINAL", "v113_legs": {"H1_Sep_Presence": ("MARGINAL", 0.34, 42)}, "drop_refs": ["v1.11"]}
+H3_RHO = {"CONFIRMED": 0.71, "MARGINAL": 0.42, "FALSIFIED": 0.21}
 S2 = "osf/methodology/v1_14/outputs/stage2/stage2_v1_14.json"
 
 
-def main(out, fast=False, h3="CONFIRMED"):
+def main(out, fast=False, h3="CONFIRMED", gate="MARGINAL"):
     out = Path(out).resolve()
     if str(out).startswith(str(ROOT)):
         raise SystemExit(f"REFUSED: {out} is inside the repository")
     name = NAME if h3 == "CONFIRMED" else f"{NAME}_h3_{h3.lower()}"
+    name += "" if gate == "MARGINAL" else f"_gate_{gate.lower()}"
     dest = out / name
     if dest.exists():
         shutil.rmtree(dest)
@@ -42,8 +48,8 @@ def main(out, fast=False, h3="CONFIRMED"):
         refs, s_t4 = M.overlay(syn, OV)
         s1_text = M.git_bytes(syn.d, refs["v1.14"], M.COMPONENT_FILES["v1.14"]).decode("utf-8")
         s2 = json.loads(M.git_bytes(syn.d, "v114-scored", S2))
-        s2.update(GATE="MARGINAL", stage1_sha256=M.sha(s1_text),
-                  H3_Retest_Reliability={"verdict": h3, "rho": 0.71 if h3 == "CONFIRMED" else 0.42, "n": 50})
+        s2.update(GATE=gate, stage1_sha256=M.sha(s1_text),
+                  H3_Retest_Reliability={"verdict": h3, "rho": H3_RHO[h3], "n": 50})
         T.write(syn.d, S2, json.dumps(s2))
         T.commit(syn.d, "rehearsal: v1.14 Stage 2 (synthetic)", "2026-12-04T12:00:00-06:00", "rehearsal-stage2")
         refs["v1.14"] = "rehearsal-stage2"
@@ -68,4 +74,5 @@ if __name__ == "__main__":
     if not a:
         sys.exit(__doc__)
     h3 = next((x.split("=", 1)[1] for x in sys.argv if x.startswith("--h3=")), "CONFIRMED")
-    main(a[0], fast="--fast" in sys.argv, h3=h3)
+    gate = next((x.split("=", 1)[1] for x in sys.argv if x.startswith("--gate=")), "MARGINAL")
+    main(a[0], fast="--fast" in sys.argv, h3=h3, gate=gate)

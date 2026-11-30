@@ -237,7 +237,7 @@ class TestPreviewCalls(unittest.TestCase):
         self.assertIn("Exploratory note, dated November 25, 2026 (outside the locked plan)", flat)
         self.assertIn("v1.20 (a re-scoring of v1.11's judge replies) and v1.21", flat)
         self.assertIn("(sensitivity SG), is pending: v1.11 issued no verdict file", flat)
-        self.assertIn("SG Sentiment, legacy panel | -- | pending: v1.11 issued no verdict file", flat)
+        self.assertIn("SG: Sentiment, legacy panel | -- | -- | pending: v1.11 issued no verdict file", flat)
         self.assertIn("Are the Six Parts of AI Availability Separate Readings of a Brand?", flat)
         self.assertIn("A Pre-Registered Structure Test of Six Provisional Components on the Newest Models", flat)
 

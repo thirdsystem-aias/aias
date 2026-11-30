@@ -104,6 +104,7 @@ def fill_all(ctx):
     F["FINDINGS"] = findings
     F["STANDFIRST"] = one_text(F["STANDFIRST"], "standfirst")
     F["SUMMARY"] = texts(F["SUMMARY"])
+    F["LIMITS"] = texts(F["LIMITS"])
     F["CLOSING_STATEMENT"] = one_text(F["CLOSING_STATEMENT"], "closing statement")
     F["SCORED_ROWS"] = [r["row"] if isinstance(r, dict) else r for r in F["SCORED_ROWS"]]
     return F, used
