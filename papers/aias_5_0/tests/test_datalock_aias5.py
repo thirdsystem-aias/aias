@@ -82,6 +82,17 @@ class DataLock(unittest.TestCase):
         with self.assertRaises(SystemExit):
             DL.count_values(3)
 
+    def test_section_3_2_names_only_the_scored_parts(self):
+        g5, _ = DL.lock(self.g5, FACTS, "/tmp/figs", True)
+        self.assertRegex(g5["values"]["OWN_INSTRUMENTS_SENTENCE"], r"^\w+ and \w+ are scored by their own locked instruments\.$")
+        for case, part in (("G4", "Grounding"), ("F4", "Sentiment")):
+            doc, _ = DL.lock(outputs(case), FACTS, "/tmp/figs", True)
+            self.assertEqual(doc["values"]["OWN_INSTRUMENTS_SENTENCE"], f"{part} is scored by its own locked instrument.")
+            text, _ = __import__("build_aias5").fill(
+                (HERE.parent / "aias_5_0_release_paper_template.md").read_text(encoding="utf-8"), "final", doc)
+            self.assertIn(f"{part} is scored by its own locked instrument.", text, case)
+            self.assertNotIn("no new part are scored", text, case)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=1)

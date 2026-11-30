@@ -49,6 +49,14 @@ def count_values(k):
             "N_LATER_PARTS": ("one more part" if later == 1 else f"{NUM[later]} more parts")}
 
 
+def own_instruments_sentence(part4, part5):
+    """Section 3.2's sentence on the parts scored by their own locked instruments: it names only the parts scored,
+    so a four-score release (no third part passed) reads "Grounding is scored by its own locked instrument." """
+    if part5:
+        return f"{part4} and {part5} are scored by their own locked instruments."
+    return f"{part4} is scored by its own locked instrument."
+
+
 def class_of(dis, stab):
     """STAND-IN class rule: A = the new part separate and Presence stable; C = the new part not separate; else B."""
     if dis["verdict"] == "FALSIFIED":
@@ -138,6 +146,7 @@ def lock(outputs, facts, fig_dir, synthetic, t6=None):
     vals = {k: facts["values"][k] for k in FACT_KEYS}
     vals["PAPER_STATUS_LEAD"] = f"Built after the release's data lock ({vals['DATA_LOCK_TAG']})."
     vals.update(CLASS=cls, PART4_NAME=meta["aias4_part"], PART5_NAME=meta["part5"] or "no new part")
+    vals["OWN_INSTRUMENTS_SENTENCE"] = own_instruments_sentence(meta["aias4_part"], meta["part5"])
     names = dict(zip(meta["parts"], meta["part_names"]))
     vals.update(count_values(len(names)))
     P, C = stab["legs"]["P"], stab["legs"]["C"]

@@ -74,7 +74,7 @@ The corpus is the programme's five-category omnibus: audiophile headphones, skin
 
 ## 3.2 The {{P:N_SCORES}} scores
 
-Presence and Consistency are computed as in AIAS 2.0 on N3; on the newest models Presence kept the older panel's brand order (ρ = {{L:g.p.rho}}, n = {{L:g.p.n}}; {{L:g.p.rho_corr}} after the coding correction of 25 November 2026). Coverage is Cov\*, rated for {{L:cov.rated}} brands. {{P:PART4_NAME}} and {{P:PART5_NAME}} are scored by their own locked instruments.
+Presence and Consistency are computed as in AIAS 2.0 on N3; on the newest models Presence kept the older panel's brand order (ρ = {{L:g.p.rho}}, n = {{L:g.p.n}}; {{L:g.p.rho_corr}} after the coding correction of 25 November 2026). Coverage is Cov\*, rated for {{L:cov.rated}} brands. {{P:OWN_INSTRUMENTS_SENTENCE}}
 
 ## 3.3 The release's analyses
 
