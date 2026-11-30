@@ -22,6 +22,8 @@ os.environ.setdefault("AIAS_ROOT", str(HERE.parents[2]))
 import fill_paper_v0_45 as F  # noqa: E402
 import brief_v0_45_content as BC  # noqa: E402
 import build_brief_v0_45 as BB  # noqa: E402
+sys.path.insert(0, str(HERE.parents[2] / "rehearsal/scripts"))
+import wire_site_t5 as WS  # noqa: E402
 
 CASE = Path(os.environ.get("T5_CASE_DIR", Path.home() / "aias/_worktrees/_runner_tmp/t5r/caseA"))
 FACTS = {"MONTH": "December 2026", "DEPOSIT": "ec6wh/v45", "G2": "G2 sentence.", "DEVIATIONS": []}
@@ -287,6 +289,19 @@ class TestFill(unittest.TestCase):
         _, v, _, _, _ = self._brief(s)
         self.assertIn("two results' labels", v.vals["SQ_WORD"])
         self.assertEqual(self._brief(variant())[1].vals["BRANDS"], "112")
+
+    def test_site_found_line_keyed_like_the_brief(self):
+        for pres, drift in (("CONFIRMED", "PARTIAL_OPEN"), ("CONFIRMED", "PARTIAL_MOVED"), ("CONFIRMED", "FALSIFIED"),
+                            ("CONFIRMED", "CONFIRMED"), ("CONFIRMED", "UNDETERMINED_NOISE"), ("PARTIAL", "PARTIAL_OPEN")):
+            s = variant(pres=pres, drift=drift)
+            _, _, brief_head, _, _ = self._brief(s)
+            hp, hd = s["v"]["verdicts"]["H_Stab_Presence"], s["v"]["verdicts"]["H_Stab_Drift"]
+            key = WS.text_class(F.headline(hp["verdict"], hd["verdict"]), hd)
+            self.assertEqual(key, brief_head, (pres, drift))
+            self.assertIn(key, WS.FOUND)
+        self.assertIn("with some movement not ruled out", WS.FOUND["HOLD_MOVED_OPEN"])
+        for k, line in WS.FOUND.items():
+            self.assertLessEqual(len(line.format(PRES_RHO="0.000")), 125, k)
 
 
 if __name__ == "__main__":

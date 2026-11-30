@@ -13,7 +13,7 @@ the abstract (from the filled paper's Abstract) to content/abstracts.json; found
 LEDGER row (the four H_Stab tests under "verdicts") to scripts/methodology_data.py and the verdict file into a copy of
 the --src folder; PLAIN['v0.45'] to scripts/explorers.py and the explorer reader (site_explorer_v45.py); writes the
 explorer fixture (--t5-dir CASEDIR/sq/coded_t5 + raw) and runs scripts/explorers.py.
-found and short are DRAFTS from the headline class (outcome_classes_t5.md): on the day they are rewritten by hand in
+found and short are DRAFTS from the headline class (OUTCOME_CLASSES_t5.md; HOLD_MOVED splits on the drift p as the brief does): on the day they are rewritten by hand in
 Pablo's voice from the published abstract.
 """
 import argparse
@@ -31,6 +31,7 @@ ID = "v0.45"
 FOUND = {   # the site's one-line limit is 160 characters (tests/unit/plain.test.ts); these stay under 125
     "HOLD": "Three weeks later, the same AI models named brands in much the same order ({PRES_RHO}, 112 brands).",
     "HOLD_MOVED": "Three weeks later, the same AI models kept their brand order ({PRES_RHO}, 112 brands), with a little drift.",
+    "HOLD_MOVED_OPEN": "Three weeks later, the same AI models kept their brand order ({PRES_RHO}, 112 brands), with some movement not ruled out.",
     "HOLD_NODRIFT": "Three weeks later, the same AI models named brands in much the same order ({PRES_RHO}, 112 brands).",
     "PARTIAL": "Three weeks later, the same AI models kept part of their brand order ({PRES_RHO}, 112 brands).",
     "BROKE": "Three weeks later, the same AI models put the same 112 brands in a different order ({PRES_RHO}).",
@@ -41,6 +42,14 @@ SHORT = ("We asked the same questions about 112 brands in headphones, skincare, 
          "Argon), with every rule fixed in advance. {FOUND_CORE} We also compared every single run of one week with "
          "every run of the other, so real change can be told from run-to-run noise ({DRIFT_SR}). {ANSWERED} of 876 "
          "calls were answered.")
+
+
+def text_class(head, hd):
+    """The class the copy is keyed on, as the brief keys it (build_brief_v0_45.py): HOLD_MOVED with drift PARTIAL at
+    p_exact >= .05 (no movement detected, the no-drift bar not cleared; the paper's PARTIAL_OPEN) reads HOLD_MOVED_OPEN."""
+    if head == "HOLD_MOVED" and hd["verdict"] == "PARTIAL" and hd.get("p_exact", 0) >= 0.05:
+        return "HOLD_MOVED_OPEN"
+    return head
 
 
 def pages(pdf):
@@ -97,7 +106,8 @@ def main():
     f2 = lambda x: f"{x:.3f}" if isinstance(x, (int, float)) and x == x else "n/a"
     vals = {"PRES_RHO": f2(hp.get("rho")), "DRIFT_SR": f"cross-week agreement {f2(hd.get('SR'))} of the same-week level",
             "ANSWERED": f"{v['manipulation_checks_t5']['MC_Complete']['answered']:,}"}
-    found = FOUND[head].format(**vals)
+    text_head = text_class(head, hd)
+    found = FOUND[text_head].format(**vals)
     if len(found) > 125:
         raise SystemExit(f"found line is {len(found)} characters; the site allows 160 with the prefix")
     short = SHORT.format(FOUND_CORE=found, **vals)
@@ -166,8 +176,8 @@ def main():
     subprocess.run(["python3", "scripts/explorer_fixtures.py", "--only", "v0-45", "--t5-git", str(a.research_repo),
                     "--t5-ref", a.t5_ref] + (["--t5-dir", str(sq_dir)] if a.synthetic else []), cwd=site, check=True)
     subprocess.run(["python3", "scripts/explorers.py"], cwd=site, check=True)
-    json.dump({"entry": entry, "headline": head}, open(a.case / "site_entry.json", "w"), ensure_ascii=False, indent=1)
-    print("wired", ID, "headline", head, "| paper", entry["paperPages"], "pp | brief", entry["briefPages"], "pp")
+    json.dump({"entry": entry, "headline": head, "text_class": text_head}, open(a.case / "site_entry.json", "w"), ensure_ascii=False, indent=1)
+    print("wired", ID, "headline", head, "text", text_head, "| paper", entry["paperPages"], "pp | brief", entry["briefPages"], "pp")
 
 
 if __name__ == "__main__":

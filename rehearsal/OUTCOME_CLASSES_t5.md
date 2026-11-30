@@ -30,6 +30,7 @@ The fill, the brief and the site hand-off pick one class from the primary test a
 |---|---|---|---|
 | HOLD | Presence CONFIRMED and Drift CONFIRMED | the brand order held and moved no more than run-to-run noise | A, C, D |
 | HOLD_MOVED | Presence CONFIRMED and Drift PARTIAL or FALSIFIED | the order held above the bar, with more movement than run-to-run noise | G |
+| (text: HOLD_MOVED_OPEN) | HOLD_MOVED with Drift PARTIAL and p_exact ≥ .05 (the paper's PARTIAL_OPEN); a text variant of HOLD_MOVED in the brief and the site's found line (`wire_site_t5.py` `text_class`) | the order held; movement beyond run-to-run noise is not ruled out | G_open (case G with p_exact set to 0.30, `mutate_case.py`) |
 | HOLD_NODRIFT | Presence CONFIRMED and Drift UNDETERMINED (runs too noisy, a pair incomputable, or < 2 models) | the order held; whether it moved more than noise couldn't be told | built from case A with the drift label overwritten (`mutate_case.py`, labels only, numbers inconsistent by construction) |
 | PARTIAL | Presence PARTIAL | the order held in part, short of the bar | B, E |
 | BROKE | Presence FALSIFIED | the order changed under the same model names | F |
