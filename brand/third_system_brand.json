@@ -3004,6 +3004,22 @@
         "source": "photo library manifest entry G-AIAS-2.0-white-stair (synthesis cover series, concrete and light)",
         "tool": "ChatGPT (OpenAI)",
         "generated_on": "2026-11-29"
+      },
+      {
+        "report": "AIAS 1.0 synthesis report, revision r4 (Tier 1 restyle in design v2), TS-SY-AIAS1.0-r4",
+        "tier": 1,
+        "cover": "C2",
+        "photo": "AIAS-1.0-light-slit",
+        "manifest_id": "G-AIAS-1.0-light-slit",
+        "photo_source": "AI-generated library image (photo_library_ai/selected/print/AIAS-1.0-light-slit.png, 3072x2048, 2x Lanczos of selected/web/AIAS-1.0-light-slit.png); not an A-pool photo",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "generated": "AI",
+        "status": "Pablo's spec for the AIAS 1.0 report r4 (Sun Nov 29, 2026, 10:29 pm): cover C2 on night indigo with the AI light-slit image; used from the TS-SY-AIAS1.0-r4 PDF on (built, not yet published); AI credit in the colophon; never presented as a photograph of a real place",
+        "chosen": "2026-11-29",
+        "recorded": "2026-11-29",
+        "source": "photo library manifest entry G-AIAS-1.0-light-slit (synthesis cover series, concrete and light; use: AIAS 1.0, only if that report is re-rendered)",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
       }
     ],
     "library_v2_dir": "Try system book/photo_library_ai/",
@@ -3318,6 +3334,20 @@
         "file_web": "selected/web/AIAS-2.0-white-stair.png",
         "file_print": "selected/print/AIAS-2.0-white-stair.png",
         "sha256_print": "2a6686b4d7e4e8f2630e52ad34a374658898d9ca5f9b64adc344e54993a39344",
+        "credit": "Cover image generated with AI; art direction by Third System",
+        "tool": "ChatGPT (OpenAI)",
+        "generated_on": "2026-11-29"
+      },
+      {
+        "id": "AIAS-1.0-light-slit",
+        "manifest_id": "G-AIAS-1.0-light-slit",
+        "generated": "AI",
+        "study": "AIAS 1.0",
+        "category": "synthesis",
+        "status": "AIAS 1.0 report r4 cover; synthesis cover series, concrete and light",
+        "file_web": "selected/web/AIAS-1.0-light-slit.png",
+        "file_print": "selected/print/AIAS-1.0-light-slit.png",
+        "sha256_print": "ab29d96d275f3c145644787789a0b036a596bd7d3e9df2db5e4740433ed25498",
         "credit": "Cover image generated with AI; art direction by Third System",
         "tool": "ChatGPT (OpenAI)",
         "generated_on": "2026-11-29"

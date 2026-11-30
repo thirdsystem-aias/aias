@@ -1,0 +1,792 @@
+{
+  "output": "osf/aias_1_0/report_r4/TS-SY-AIAS1.0-r4_ai-availability-as-a-third-measurable-layer.pdf",
+  "pages": 27,
+  "starts": {
+    "cover": 1,
+    "glance": 2,
+    "contents": 3,
+    "intro": 4,
+    "part1": 8,
+    "f1": 9,
+    "f2": 11,
+    "f3": 13,
+    "f4": 15,
+    "f5": 17,
+    "scored": 19,
+    "part2": 22,
+    "limits": 23,
+    "next": 25,
+    "closing": 27
+  },
+  "page_record": [
+    {
+      "page": 1,
+      "kind": "cover C2",
+      "note": "photo AIAS-1.0-light-slit; ground night"
+    },
+    {
+      "page": 2,
+      "kind": "at a glance",
+      "note": "words {'kicker': 3, 'standfirst': 74, 'numbers': 34, 'measured': 33, 'summary': 102}"
+    },
+    {
+      "page": 3,
+      "kind": "contents",
+      "note": "At a glance; Introduction; Five findings; The five-substrate empirical anchor base is complete.; Brand presence in AI retrieval extends beyond the panel.; Recall splits into two channels that can be managed separately.; Identity Load predicts the AI channel where a brand will surface.; Methodology v1.6 closes the operational layer.; Five propositions, anchored; Limitations and what’s next; Limitations; What’s next; About Third System"
+    },
+    {
+      "page": 4,
+      "kind": "introduction (runs on)",
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "introduction (runs on)",
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "introduction (runs on)",
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "introduction",
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "section opener",
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "finding 01 (runs on)",
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "finding 01",
+      "note": "chart chart_02_anchor_base_lineage.pdf 540 x 332 pt (scale 0.730)"
+    },
+    {
+      "page": 11,
+      "kind": "finding 02 (runs on)",
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "finding 02",
+      "note": "chart chart_p2_phantom_channel_brand_format.pdf 513 x 390 pt (scale 0.702)"
+    },
+    {
+      "page": 13,
+      "kind": "finding 03 (runs on)",
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "finding 03",
+      "note": "chart chart_04_type2_emergence.pdf 540 x 368 pt (scale 0.704)"
+    },
+    {
+      "page": 15,
+      "kind": "finding 04 (runs on)",
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "finding 04",
+      "note": "chart chart_05_il_direct_forest.pdf 509 x 359 pt (scale 0.688)"
+    },
+    {
+      "page": 17,
+      "kind": "finding 05 (runs on)",
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "finding 05",
+      "note": "no chart (as r3)"
+    },
+    {
+      "page": 19,
+      "kind": "propositions (runs on)",
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "propositions (runs on)",
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "five propositions",
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "section opener",
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "limitations (runs on)",
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "limitations",
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "what's next (runs on)",
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "what's next",
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "closing",
+      "note": "colophon rule 292 pt from top; band: thirdsystem.ai · TS-SY-AIAS1.0-r4"
+    }
+  ],
+  "slots": [
+    [
+      9,
+      "aias_1_0/chart_02_anchor_base_lineage.pdf",
+      0.7302
+    ],
+    [
+      11,
+      "aias_1_0_report/chart_p2_phantom_channel_brand_format.pdf",
+      0.7016
+    ],
+    [
+      13,
+      "aias_1_0/chart_04_type2_emergence.pdf",
+      0.7043
+    ],
+    [
+      15,
+      "aias_1_0/chart_05_il_direct_forest.pdf",
+      0.6877
+    ]
+  ],
+  "presentational": {
+    "running_header": "AIAS™ 1.0 Synthesis · May 2026",
+    "cover_kicker": "AIAS™ 1.0 Synthesis · May 2026",
+    "cover_byline": "Pablo Ulpiano González Castro · thirdsystem.ai",
+    "glance_kicker": "AT A GLANCE",
+    "contents_kicker": "CONTENTS",
+    "intro_kicker": "INTRODUCTION",
+    "continued": "{what} · CONTINUED",
+    "part_1": [
+      "PART 1",
+      "Five findings"
+    ],
+    "part_2": [
+      "PART 2",
+      "Limitations and what’s next"
+    ],
+    "finding_kicker": "FINDING {nn} · {verdict}",
+    "scored_kicker": "THE FIVE PROPOSITIONS",
+    "limits_kicker": "LIMITATIONS",
+    "next_kicker": "WHAT’S NEXT",
+    "about_heading": "About Third System",
+    "declarations": "Declarations, including conflicts of interest, are in the paper.",
+    "closing_band": "thirdsystem.ai"
+  },
+  "glance_numbers": [
+    {
+      "value": "5",
+      "unit": "",
+      "label": "Substrate families anchored",
+      "source": "v0.16 to v0.21; locked methodology v1.6",
+      "icon": null,
+      "r3": "Finding 01: 'Six pre-registered measurement events between March and May 2026 anchor the AIAS Presence Measurement Protocol across five substrate families'; 'locked at v1.6'."
+    },
+    {
+      "value": "1:17",
+      "unit": "",
+      "label": "Rare Beauty, canonical to cultural Recall",
+      "source": "v0.21 cosmetics; R_cat 1, R_cult 17",
+      "icon": null,
+      "r3": "Finding 03: 'canonical-channel Recall is 1/18 while its cultural-channel Recall is 17/18. The 1:17 split ...'"
+    },
+    {
+      "value": "+7.13",
+      "unit": "",
+      "label": "Cell B, cultural channel lead",
+      "source": "v0.21; 95% CI [+4.75, +10.25]",
+      "icon": null,
+      "r3": "Finding 04: 'Cell B δ = +7.13 with 95% bootstrap CI [+4.75, +10.25]'."
+    }
+  ],
+  "photo": "AIAS-1.0-light-slit",
+  "voice_rewrites": [
+    {
+      "where": "STANDFIRST",
+      "old": "AIAS™ measures AI Availability — the probability that an AI intermediary retrieves, recommends, or selects a brand in a category-anchored decision context — as a third measurable channel",
+      "new": "AIAS™ measures AI Availability (the probability that an AI intermediary retrieves, recommends, or selects a brand in a category-anchored decision context) as a third measurable channel"
+    },
+    {
+      "where": "EXEC_SUMMARY/0",
+      "old": "AIAS™ measures AI Availability — the probability that an AI intermediary retrieves, recommends, or selects a brand in a category-anchored decision context — as a third measurable channel",
+      "new": "AIAS™ measures AI Availability (the probability that an AI intermediary retrieves, recommends, or selects a brand in a category-anchored decision context) as a third measurable channel"
+    },
+    {
+      "where": "LEAD_DECK",
+      "old": "anchored across five substrate families — kitchenware, indie fragrance, audiophile electronics, skincare, and cosmetics — as a measurable third channel",
+      "new": "anchored across five substrate families (kitchenware, indie fragrance, audiophile electronics, skincare, and cosmetics) as a measurable third channel"
+    },
+    {
+      "where": "LEAD_DECK",
+      "old": "their channel signature tracks Identity Load — Estée Lauder and Clinique canonical-pure",
+      "new": "their channel signature tracks Identity Load: Estée Lauder and Clinique canonical-pure"
+    },
+    {
+      "where": "EXEC_SUMMARY/2",
+      "old": "comparability discipline — verdicts are properties",
+      "new": "comparability discipline: verdicts are properties"
+    },
+    {
+      "where": "EXEC_SUMMARY/3",
+      "old": "its channel signature tracks Identity Load — Estée Lauder and Clinique surface canonical-pure",
+      "new": "its channel signature tracks Identity Load: Estée Lauder and Clinique surface canonical-pure"
+    },
+    {
+      "where": "EXEC_SUMMARY/3",
+      "old": "can be managed separately — Rare Beauty’s 1:17 R_cat:R_cult split is the textbook diagnostic.",
+      "new": "can be managed separately; Rare Beauty’s 1:17 R_cat:R_cult split is the textbook diagnostic."
+    },
+    {
+      "where": "EXEC_SUMMARY/4",
+      "old": "(three Cell B cases — Rare Beauty, Huda Beauty, Kylie Cosmetics)",
+      "new": "(three Cell B cases: Rare Beauty, Huda Beauty, Kylie Cosmetics)"
+    },
+    {
+      "where": "EXEC_SUMMARY/5",
+      "old": "The channel signature tracks Identity Load — prestige and heritage cosmetics",
+      "new": "The channel signature tracks Identity Load: prestige and heritage cosmetics"
+    },
+    {
+      "where": "EXEC_SUMMARY/6",
+      "old": "Recall is 17/18 — a 1:17 split",
+      "new": "Recall is 17/18, a 1:17 split"
+    },
+    {
+      "where": "EXEC_SUMMARY/7",
+      "old": "Canonical Recall responds to authority surfaces — editorial coverage",
+      "new": "Canonical Recall responds to authority surfaces: editorial coverage"
+    },
+    {
+      "where": "EXEC_SUMMARY/7",
+      "old": "Cultural Recall responds to discourse density — social-media volume",
+      "new": "Cultural Recall responds to discourse density: social-media volume"
+    },
+    {
+      "where": "EXEC_SUMMARY/8",
+      "old": "AIAS™ 1.0 names the Presence component of the AIAS construct, not the full six-component composite.",
+      "new": "AIAS™ 1.0 names the Presence component of the AIAS construct. It does not name the full six-component composite."
+    },
+    {
+      "where": "EXEC_SUMMARY/8",
+      "old": "The consumer-behavior correlate of AI Availability — whether AI Availability scores predict consideration, search, or purchase behavior — is plausible",
+      "new": "The consumer-behavior correlate of AI Availability (whether AI Availability scores predict consideration, search, or purchase behavior) is plausible"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/1",
+      "old": "comparability discipline — verdicts produced in any one phase",
+      "new": "comparability discipline: verdicts produced in any one phase"
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/0",
+      "old": "comparability discipline — verdicts produced in any one phase",
+      "new": "comparability discipline: verdicts produced in any one phase"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/2",
+      "old": "<b>Phase A — Recognition.</b>",
+      "new": "<b>Phase A: Recognition.</b>"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/2",
+      "old": "Recognition component of AI Availability — a brand with C_P = 6",
+      "new": "Recognition component of AI Availability: a brand with C_P = 6"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/3",
+      "old": "<b>Phase B — Recall, two-channel decomposition.</b>",
+      "new": "<b>Phase B: Recall, two-channel decomposition.</b>"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/3",
+      "old": "(R_cat — best brands",
+      "new": "(R_cat: best brands"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/3",
+      "old": "(R_cult — most popular brands",
+      "new": "(R_cult: most popular brands"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/4",
+      "old": "(C_P ≥ 5 ∧ R_cat ≤ 2) — named after",
+      "new": "(C_P ≥ 5 ∧ R_cat ≤ 2), named after"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/4",
+      "old": "(R_cat ≥ 5 ∧ R_cult ≤ 2) — prestige and authority-anchored brands cluster here.",
+      "new": "(R_cat ≥ 5 ∧ R_cult ≤ 2); prestige and authority-anchored brands cluster here."
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/4",
+      "old": "(R_cat ≤ 2 ∧ R_cult ≥ 5) — celebrity-DTC and discourse-driven brands cluster here.",
+      "new": "(R_cat ≤ 2 ∧ R_cult ≥ 5); celebrity-DTC and discourse-driven brands cluster here."
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/5",
+      "old": "<b>Methodology v1.6 — three increments.</b>",
+      "new": "<b>Methodology v1.6: three increments.</b>"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/6",
+      "old": "(kitchenware family — Cell A heritage",
+      "new": "(kitchenware family: Cell A heritage"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/6",
+      "old": "(two-cell uniform-IL design — Heritage and Boutique",
+      "new": "(two-cell uniform-IL design: Heritage and Boutique"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/6",
+      "old": "locked its 24-brand panel — eight brands per cell × three cells, or twelve per cell × two cells for v0.19 — at pre-registration",
+      "new": "locked its 24-brand panel (eight brands per cell × three cells, or twelve per cell × two cells for v0.19) at pre-registration"
+    },
+    {
+      "where": "WHAT_WE_MEASURED/paragraphs/7",
+      "old": "All artifacts — pre-registrations, acquisition data, scoring code, verdict outputs, reference vocabularies — are deposited",
+      "new": "All artifacts (pre-registrations, acquisition data, scoring code, verdict outputs, reference vocabularies) are deposited"
+    },
+    {
+      "where": "PATTERNS/0/title",
+      "old": "AI Availability is anchored, not provisional.",
+      "new": "AI Availability is anchored and no longer provisional."
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/1",
+      "old": "dissociation pattern — named Iwachu after the Japanese kitchenware brand that anchored the first case — and surfaced",
+      "new": "dissociation pattern (named Iwachu after the Japanese kitchenware brand that anchored the first case) and surfaced"
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/1",
+      "old": "was the substrate-shape case — a uniform-Identity-Load substrate",
+      "new": "was the substrate-shape case: a uniform-Identity-Load substrate"
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/2",
+      "old": "The Type 2 dissociation pattern — cultural-channel-preferred Recall, defined as R_cat ≤ 2 and R_cult ≥ 5 — was pre-registered",
+      "new": "The Type 2 dissociation pattern (cultural-channel-preferred Recall, defined as R_cat ≤ 2 and R_cult ≥ 5) was pre-registered"
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/2",
+      "old": "(v0.20 skincare, Cell A — prestige;",
+      "new": "(v0.20 skincare, Cell A, prestige;"
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/2",
+      "old": "(v0.21 cosmetics, Cell C — drugstore/mass;",
+      "new": "(v0.21 cosmetics, Cell C, drugstore/mass;"
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/2",
+      "old": "the panel-design cell it was placed in — supply-side tier classification",
+      "new": "the panel-design cell it was placed in; supply-side tier classification"
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/3",
+      "old": "candidates for prospective measurement — v0.22 and successor phases under the same v1.6 lock — and",
+      "new": "candidates for prospective measurement (v0.22 and successor phases under the same v1.6 lock), and"
+    },
+    {
+      "where": "PATTERNS/0/paragraphs/3",
+      "old": "Construct validity — whether AI Availability scores predict downstream consumer behavior such as consideration, search, or purchase — is Phase 3",
+      "new": "Construct validity (whether AI Availability scores predict downstream consumer behavior such as consideration, search, or purchase) is Phase 3"
+    },
+    {
+      "where": "PATTERNS/1/paragraphs/0",
+      "old": "absent from the v0.21 panel — the panel was tier-balanced at 8 brands per cell × 3 cells = 24 brands, drawn from prestige, celebrity-DTC/cult, and drugstore/mass tiers — but appeared",
+      "new": "absent from the v0.21 panel (the panel was tier-balanced at 8 brands per cell × 3 cells = 24 brands, drawn from prestige, celebrity-DTC/cult, and drugstore/mass tiers) but appeared"
+    },
+    {
+      "where": "PATTERNS/1/paragraphs/1",
+      "old": "sort the brands by Identity Load — prestige and heritage cosmetics",
+      "new": "sort the brands by Identity Load: prestige and heritage cosmetics"
+    },
+    {
+      "where": "PATTERNS/1/paragraphs/1",
+      "old": "The phantom layer is not panel-incidental; it is substrate-structural.",
+      "new": "The phantom layer is substrate-structural and isn’t an incidental product of the panel."
+    },
+    {
+      "where": "PATTERNS/1/paragraphs/2",
+      "old": "cross-validated by the market-share list — designed to break",
+      "new": "cross-validated by the market-share list, designed to break"
+    },
+    {
+      "where": "PATTERNS/1/paragraphs/3",
+      "old": "is calibrated on cosmetics, not yet replicated across substrates.",
+      "new": "is calibrated on cosmetics and hasn’t yet been replicated across substrates."
+    },
+    {
+      "where": "PATTERNS/1/paragraphs/3",
+      "old": "that test is v0.22+ future work — prospective phases",
+      "new": "that test is v0.22+ future work: prospective phases"
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/1/1",
+      "old": "that test is v0.22+ future work — prospective phases",
+      "new": "that test is v0.22+ future work: prospective phases"
+    },
+    {
+      "where": "PATTERNS/2/paragraphs/0",
+      "old": "R_cat responds to authority surfaces — editorial coverage, expert recommendation, category-best curation, professional certification, dermatologist endorsement, makeup-artist recommendation.",
+      "new": "R_cat responds to authority surfaces (editorial coverage, expert recommendation, category-best curation, professional certification, dermatologist endorsement, makeup-artist recommendation)."
+    },
+    {
+      "where": "PATTERNS/2/paragraphs/0",
+      "old": "R_cult responds to discourse density — social-media volume, celebrity endorsement, viral content, community-curated cult-tier discourse, founder-identity association.",
+      "new": "R_cult responds to discourse density (social-media volume, celebrity endorsement, viral content, community-curated cult-tier discourse, founder-identity association)."
+    },
+    {
+      "where": "PATTERNS/2/paragraphs/1",
+      "old": "With Recognition saturated at C_P = 6/6 — universally categorized as a cosmetics brand by every panel intermediary — the brand’s",
+      "new": "With Recognition saturated at C_P = 6/6 (universally categorized as a cosmetics brand by every panel intermediary), the brand’s"
+    },
+    {
+      "where": "PATTERNS/2/paragraphs/1",
+      "old": "share a brand-positioning profile — celebrity-DTC cosmetics with founder-identity association at the substrate’s high-Identity-Load tier — and the Type 2",
+      "new": "share a brand-positioning profile (celebrity-DTC cosmetics with founder-identity association at the substrate’s high-Identity-Load tier), and the Type 2"
+    },
+    {
+      "where": "PATTERNS/2/paragraphs/2",
+      "old": "The audit is the diagnostic, not the prescription — but the audit surfaces a structural distinction",
+      "new": "The audit is the diagnostic, and the prescription comes after it. What the audit surfaces is a structural distinction"
+    },
+    {
+      "where": "PATTERNS/2/paragraphs/3",
+      "old": "The Type 1 pattern — canonical-channel-preferred Recall, R_cat ≥ 5 and R_cult ≤ 2 — surfaces",
+      "new": "The Type 1 pattern (canonical-channel-preferred Recall, R_cat ≥ 5 and R_cult ≤ 2) surfaces"
+    },
+    {
+      "where": "PATTERNS/2/paragraphs/3",
+      "old": "a brand near the Iwachu region — high Recognition with low Recall in both channels — has a different question — why the categorical",
+      "new": "a brand near the Iwachu region (high Recognition with low Recall in both channels) has a different question, namely why the categorical"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/0",
+      "old": "(Cell A, medium IL — established",
+      "new": "(Cell A, medium IL: established"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/0",
+      "old": "(Cell B, high IL — strong",
+      "new": "(Cell B, high IL: strong"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/0",
+      "old": "(Cell C, low IL — distribution-led",
+      "new": "(Cell C, low IL: distribution-led"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/0",
+      "old": "Regime 4 conditions — a separation",
+      "new": "Regime 4 conditions, a separation"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/1",
+      "old": "CI [+4.75, +10.25] — the program’s strongest",
+      "new": "CI [+4.75, +10.25], the program’s strongest"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/1",
+      "old": "CI [−6.00, −0.25] — the canonical channel leads",
+      "new": "CI [−6.00, −0.25]: the canonical channel leads"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/1",
+      "old": "CI [−0.50, +3.25] — between Cell A and Cell B",
+      "new": "CI [−0.50, +3.25], between Cell A and Cell B"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/2",
+      "old": "overlapping zero — clinical and heritage",
+      "new": "overlapping zero: clinical and heritage"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/2",
+      "old": "coherent cross-phase question — the v1.5 two-channel decomposition",
+      "new": "coherent cross-phase question; the v1.5 two-channel decomposition"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/3",
+      "old": "itself diagnostic information — the brand is operating",
+      "new": "itself diagnostic information: the brand is operating"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/3",
+      "old": "social-media leverage uncharacteristic",
+      "new": "social-media strength uncharacteristic"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/3",
+      "old": "Identity Load is operationalized through the substrate’s panel design, not through independently-measured consumer perceptions of the brand. The moderator operates on the panel-design construction, not on a separately-measured consumer-side construct of brand identity.",
+      "new": "Identity Load is operationalized through the substrate’s panel design; it isn’t drawn from independently-measured consumer perceptions of the brand. The moderator operates on the panel-design construction and uses no separately-measured consumer-side construct of brand identity."
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/3/1",
+      "old": "Identity Load is operationalized through the substrate’s panel design, not through independently-measured consumer perceptions of the brand. The moderator operates on the panel-design construction, not on a separately-measured consumer-side construct of brand identity.",
+      "new": "Identity Load is operationalized through the substrate’s panel design; it isn’t drawn from independently-measured consumer perceptions of the brand. The moderator operates on the panel-design construction and uses no separately-measured consumer-side construct of brand identity."
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/0",
+      "old": "uniformly saturated — every brand recognized as a category member by every panel intermediary, in every cell — is routed",
+      "new": "uniformly saturated (every brand recognized as a category member by every panel intermediary, in every cell) is routed"
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/1",
+      "old": "in Cell A, Cell B, and Cell C — a substrate where",
+      "new": "in Cell A, Cell B, and Cell C, a substrate where"
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/1",
+      "old": "would have collapsed the verdict — Increment 1 preserves",
+      "new": "would have collapsed the verdict: Increment 1 preserves"
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/4/1",
+      "old": "would have collapsed the verdict — Increment 1 preserves",
+      "new": "would have collapsed the verdict: Increment 1 preserves"
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/2",
+      "old": "lives entirely in Recall — a vocabulary distinction",
+      "new": "lives entirely in Recall, a vocabulary distinction"
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/2",
+      "old": "makes Identity-Load asymmetry an audit input, not an inferred property — the audit returns",
+      "new": "makes Identity-Load asymmetry a measured audit input: the audit returns"
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/2",
+      "old": "the operational layer is what each new prospective phase consumes, not what each new phase has to first redefine.",
+      "new": "the operational layer is what each new prospective phase consumes, so no new phase has to redefine it first."
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/3",
+      "old": "AIAS™ 1.0 names the Presence component of the AIAS construct, not the full multi-component composite. ",
+      "new": "AIAS™ 1.0 names the Presence component of the AIAS construct. It does not name the full multi-component composite. "
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/3",
+      "old": "six measurable dimensions — Presence, Ranking, Consistency, Coverage, Grounding, Sentiment — and positions",
+      "new": "six measurable dimensions (Presence, Ranking, Consistency, Coverage, Grounding, Sentiment) and positions"
+    },
+    {
+      "where": "PATTERNS/4/paragraphs/3",
+      "old": "the boundary is the program’s credibility asset — what AIAS 1.0 measures is what it claims to measure, and the multi-year roadmap is signposted, not over-claimed.",
+      "new": "the boundary is the program’s credibility asset: what AIAS 1.0 measures is what it claims to measure, and the multi-year roadmap is signposted without being over-claimed."
+    },
+    {
+      "where": "PROPOSITION_SCORING/intro",
+      "old": "The detailed interpretation of each — what it means, what it does not mean — follows",
+      "new": "The detailed interpretation of each (what it means, what it does not mean) follows"
+    },
+    {
+      "where": "PROPOSITION_SCORING/rows/3/2",
+      "old": "by 7.13 mentions on average — the strongest",
+      "new": "by 7.13 mentions on average, the strongest"
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/0/1",
+      "old": "The synthesis claims measurability — that AI Availability can be measured under a falsifiable pre-registered protocol with cross-substrate replicability — not predictive validity against behavioral outcomes.",
+      "new": "The synthesis claims measurability: that AI Availability can be measured under a falsifiable pre-registered protocol with cross-substrate replicability. It does not claim predictive validity against behavioral outcomes."
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/1/1",
+      "old": "is itself a moving question — emerging brands",
+      "new": "is itself a moving question: emerging brands"
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/1/1",
+      "old": "is the calibration anchor — the substrate where",
+      "new": "is the calibration anchor: the substrate where"
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/2/1",
+      "old": "the diagnostic is the audit surface, not the prescription.",
+      "new": "the diagnostic is the audit surface, and the prescription is a separate step."
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/3/1",
+      "old": "Identity Load — operationalized through the substrate’s panel design — empirically predicts",
+      "new": "Identity Load, operationalized through the substrate’s panel design, empirically predicts"
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/3/1",
+      "old": "expected asymmetry directly — deviation from expectation",
+      "new": "expected asymmetry directly; deviation from expectation"
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/3/1",
+      "old": "surfaced substrate-specific architecture — the cell where canonical authority concentrates is substrate-dependent, not panel-design-invariant.",
+      "new": "surfaced substrate-specific architecture: the cell where canonical authority concentrates is substrate-dependent, and the panel design alone doesn’t fix it."
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/4/1",
+      "old": "would extend the protocol further — the program’s methodology arc is ongoing, not closed.",
+      "new": "would extend the protocol further; the program’s methodology arc is still ongoing."
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/4/1",
+      "old": "AIAS™ 1.0 names the Presence component of the AIAS construct, not the full multi-component composite — and the version-number arc",
+      "new": "AIAS™ 1.0 names the Presence component of the AIAS construct. It does not name the full multi-component composite, and the version-number arc"
+    },
+    {
+      "where": "LIMITATIONS/paragraphs/0",
+      "old": "evaluated at acquisition time, not permanent properties of the substrate.",
+      "new": "evaluated at acquisition time. They aren’t permanent properties of the substrate."
+    },
+    {
+      "where": "LIMITATIONS/paragraphs/1",
+      "old": "carryforward at v0.16 — where Japanese-language category-bound discourse surfaced different brand mention patterns than English-language responses for the same substrate — is the program’s",
+      "new": "carryforward at v0.16 (where Japanese-language category-bound discourse surfaced different brand mention patterns than English-language responses for the same substrate) is the program’s"
+    },
+    {
+      "where": "LIMITATIONS/paragraphs/2",
+      "old": "supply-side tier classification — a drugstore/mass brand should sit in Cell C, a celebrity-DTC brand in Cell B, a prestige brand in Cell A — and a brand",
+      "new": "supply-side tier classification (a drugstore/mass brand should sit in Cell C, a celebrity-DTC brand in Cell B, a prestige brand in Cell A), and a brand"
+    },
+    {
+      "where": "LIMITATIONS/paragraphs/2",
+      "old": "useful at the aggregate level — the IL gradient holds for cell-typical brands — but brand managers",
+      "new": "useful at the aggregate level (the IL gradient holds for cell-typical brands), but brand managers"
+    },
+    {
+      "where": "LIMITATIONS/paragraphs/3",
+      "old": "bounded to v0.20 and v0.21 — the only phases",
+      "new": "bounded to v0.20 and v0.21, the only phases"
+    },
+    {
+      "where": "LIMITATIONS/paragraphs/3",
+      "old": "The boundary is methodology discipline, not data — extending Increments 2 and 3",
+      "new": "The boundary is set by methodology discipline: extending Increments 2 and 3"
+    },
+    {
+      "where": "LIMITATIONS/paragraphs/4",
+      "old": "plausible on theoretical grounds — the Ehrenberg-Bass canon’s logic implies that availability constructs should be load-bearing for category buying — but the present program",
+      "new": "plausible on theoretical grounds (the Ehrenberg-Bass canon’s logic implies that availability constructs should be load-bearing for category buying), but the present program"
+    },
+    {
+      "where": "LIMITATIONS/paragraphs/4",
+      "old": "with anchored measurability and bounded scope, not as a predictor of downstream consumer behavior",
+      "new": "with anchored measurability and bounded scope, and shouldn’t use it as a predictor of downstream consumer behavior"
+    },
+    {
+      "where": "WHATS_NEXT/paragraphs/0",
+      "old": "a different IL-gradient shape — brand identity carries",
+      "new": "a different IL-gradient shape: brand identity carries"
+    },
+    {
+      "where": "WHATS_NEXT/paragraphs/1",
+      "old": "Predictive validity against behavioral outcomes — whether AI Availability scores predict consumer behavior such as consideration, search, or purchase — is the discipline’s",
+      "new": "Predictive validity against behavioral outcomes (whether AI Availability scores predict consumer behavior such as consideration, search, or purchase) is the discipline’s"
+    },
+    {
+      "where": "WHATS_NEXT/paragraphs/3",
+      "old": "substrate phases — Japanese, Spanish, Mandarin, and others selected on substrate-availability grounds — will test",
+      "new": "substrate phases (Japanese, Spanish, Mandarin, and others selected on substrate-availability grounds) will test"
+    },
+    {
+      "where": "WHATS_NEXT/paragraphs/3",
+      "old": "varying the panel — substituting providers, varying panel size, testing single-provider panels against multi-provider panels — will supply",
+      "new": "varying the panel (substituting providers, varying panel size, testing single-provider panels against multi-provider panels) will supply"
+    },
+    {
+      "where": "WHATS_NEXT/paragraphs/4",
+      "old": "downstream consumer behavior — until that work ships, brand managers",
+      "new": "downstream consumer behavior. Until that work ships, brand managers"
+    },
+    {
+      "where": "CAPTIONS/f2_phantom_channel",
+      "old": "appear exclusively in canonical-channel frames — the authority pathway: prestige and heritage cosmetics.",
+      "new": "appear exclusively in canonical-channel frames (the authority pathway: prestige and heritage cosmetics)."
+    },
+    {
+      "where": "CAPTIONS/f2_phantom_channel",
+      "old": "appears exclusively in cultural-channel frames — the discourse pathway: celebrity, DTC, and cult brands.",
+      "new": "appears exclusively in cultural-channel frames (the discourse pathway: celebrity, DTC, and cult brands)."
+    },
+    {
+      "where": "CAPTIONS/f3_type2_emergence",
+      "old": "(R_cat = 1, R_cult = 17 — the program's textbook",
+      "new": "(R_cat = 1, R_cult = 17; the program's textbook"
+    },
+    {
+      "where": "CAPTIONS/f3_type2_emergence",
+      "old": "Type 2 anchors — La Mer (v0.20 Cell A) and e.l.f. Cosmetics (v0.21 Cell C) — establish",
+      "new": "Type 2 anchors, La Mer (v0.20 Cell A) and e.l.f. Cosmetics (v0.21 Cell C), establish"
+    },
+    {
+      "where": "CAPTIONS/f4_il_direct_forest",
+      "old": "(clinical authority lives in mass tier, not prestige).",
+      "new": "(clinical authority lives in mass tier; prestige doesn’t carry it)."
+    },
+    {
+      "where": "ABOUT",
+      "old": "brands compete not only for human attention but for inclusion within AI-generated outputs.",
+      "new": "brands compete for human attention and also for inclusion within AI-generated outputs."
+    },
+    {
+      "where": "METHODOLOGY",
+      "old": "Construct validity — the correlation between AI Availability and consumer behavior — has not yet been established",
+      "new": "Construct validity, the correlation between AI Availability and consumer behavior, has not yet been established"
+    }
+  ],
+  "dated_line": "Dated note, November 29, 2026: this section is as first published in May 2026. Since then v0.22 and later phases have reported and AIAS 2.0 was published in November 2026; the current plan is at thirdsystem.ai.",
+  "code": "TS-SY-AIAS1.0-r4",
+  "test": false,
+  "preflight": {
+    "ok": true,
+    "checks": {
+      "file_name": true,
+      "metadata_subject": true,
+      "metadata_keywords": true,
+      "last_page_code": true,
+      "last_page_website_lower_case": true,
+      "website_lower_case_throughout": true,
+      "register": true
+    },
+    "problems": [],
+    "sha256": "18e86655115124a5a61b9dc59001976b6732a79314787689fb6f3294d622ee9c"
+  },
+  "catalogue_entry": {
+    "code": "TS-SY-AIAS1.0-r4",
+    "title": "AI Availability as a Third Measurable Layer",
+    "date": null,
+    "tier": 1,
+    "design": "v2",
+    "git_tag": null,
+    "osf_path": null,
+    "sha256": "18e86655115124a5a61b9dc59001976b6732a79314787689fb6f3294d622ee9c",
+    "file": "TS-SY-AIAS1.0-r4_ai-availability-as-a-third-measurable-layer.pdf",
+    "test": false
+  }
+}
