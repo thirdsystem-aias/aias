@@ -156,6 +156,7 @@ PENDING = {
     "PREREG_DATE": ("I0_release_prereg", "tagger date (UTC)", "lock date"),
     "DATA_LOCK_TAG": ("I9_build", "tag aias-4-0-data-locked", "data-lock tag name"),
     "DEVIATIONS_COUNT": ("I9_build", "count of dated entries in osf/aias_4_0/anchor/DEVIATIONS.md", "number"),
+    "PAPER_STATUS_LEAD": ("I9_build", "build stage, written by datalock_aias4.py", "paper status lead"),
     # headline (wording fixed in I0, chosen mechanically at the data lock)
     "CLASS": ("I0_release_prereg", "values.class (I0 §6.2 rule on I5's verdicts)", "wording class"),
     "HEADLINE": ("I0_release_prereg", "values.headline (I0 §6.2 row for CLASS)", "headline sentence"),
@@ -175,7 +176,9 @@ PENDING = {
     "CAL_SHARE_RATED": ("I4_calibration", "selected.share_rated_112 (3 decimals)", "share of 112 brands rated"),
     "CAL_N_CANDIDATES": ("I4_calibration", "candidates (count)", "number of candidate combined scores"),
     "CAL_COMPOSITE_SENTENCE": ("I4_calibration", "composite.verdict -> I0 sentence W1", "whether any combination passed"),
-    "CAL_RHO_AP": ("I4_calibration", "composite.best.rho_A_P (3 decimals)", "best candidate's rho with Presence"),
+    "CAL_RHO_AP": ("I4_calibration", "CAL_RHO_AP.value (3 decimals) with its candidate and basis (r1 section 2.1 R3)",
+                   "the selected candidate's |rho| with Presence, or the smallest of the eight"),
+    "CAL_RHO_AP_VALUE": ("I4_calibration", "CAL_RHO_AP.value (3 decimals) alone", "the number of CAL_RHO_AP"),
     "FIG_CALIBRATION": ("I4_calibration", "figure built from calibration.json", "figure / chart path"),
     # dissociation (I5, I3)
     "DIS_VERDICT": ("I5_dissociation", "verdicts.H4_X_Joint (word)", "the release's own test"),
@@ -263,7 +266,7 @@ PARTS = {
                   "B's second stage; Coverage with search on and the structure studies of Paper B are reported "
                   "there.",
         "REF": "González Castro, P. U. (2026). *{{L:g.title}}* (AIAS™ Methodology v1.13). Third System; OSF "
-               "`ec6wh/methodology/v1_13`. {{P:PART_REFS}}",
+               "`ec6wh/methodology/v1_13`.\n\n{{P:PART_REFS}}",
     },
     "sentiment": {
         "PART": "Sentiment",
