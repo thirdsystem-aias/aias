@@ -18,7 +18,7 @@ SYSTEM_OVERVIEW = {
         "The Third System describes a shift in how consumers make decisions: "
         "instead of browsing and comparing options directly, many now rely on AI "
         "systems to generate recommendations. In this environment, brands compete "
-        "not only for human attention but for inclusion within AI-generated outputs. "
+        "for human attention and also for inclusion within AI-generated outputs. "
         "This creates a new competitive layer where visibility is determined by how "
         "AI systems interpret and surface brands."
     ),
