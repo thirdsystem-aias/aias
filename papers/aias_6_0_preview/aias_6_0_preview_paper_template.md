@@ -199,7 +199,7 @@ No Sentiment score on the $t_4$ answers was locked and scored by the data lock, 
 {% else %}
 No Sentiment score on the $t_4$ answers was locked and scored by the data lock, so Sentiment is not on the Preview's panel: it is reported beside the profile as a separate reading on the legacy panel (v1.11's score at $t_3$; sensitivity SG) and enters no structure test.
 {% endif %}
-*Exploratory note, dated November 25, 2026 (outside the locked plan): two later Sentiment studies are not inputs of this Preview and enter none of its results. They are v1.20 (a re-scoring of v1.11's judge replies) and v1.21 (a redesigned measure, locked on November 24, 2026, before any $t_5$ answer existed).*
+*Exploratory note, dated November 25, 2026 (outside the locked plan): two later Sentiment studies stay outside this Preview's inputs and results. They are v1.20 (a re-scoring of v1.11's judge replies) and v1.21 (a redesigned measure, locked on November 24, 2026, before any $t_5$ answer existed).*
 {% endswitch %}
 {% switch CASE_COV %}
 {% case PASS %}

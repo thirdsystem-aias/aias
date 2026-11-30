@@ -261,8 +261,10 @@ class TestReviewFixes(unittest.TestCase):
         rv = val.vals["REPORT_UNDER_REVIEW"]
         self.assertIn("Ranking is under review: in its own study its scores partly followed Presence (rank correlation "
                       "0.41, between the two bars)", rv)
-        self.assertIn("were only partly stable from one wave to the next (rank correlation 0.42, under the 0.50 "
+        self.assertIn("and were only partly stable from one wave to the next (rank correlation 0.42, under the 0.50 "
                       "stability bar)", rv)
+        self.assertEqual(rv.count("its scores"), 2)                     # once per part under review
+        self.assertNotIn("0.34 with search on and −0.06 with search off, between", rv)  # one leg inside the bar
         self.assertIn("Grounding is under review", rv)
         self.assertTrue(flags["R_LEG_NOTE"])
 
