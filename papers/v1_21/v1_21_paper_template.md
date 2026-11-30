@@ -45,7 +45,7 @@ OSF deposit of the pre-registration: {{OSF_DEPOSIT}}\\[14pt]
 
 # Abstract {-}
 
-Presence records whether AI answers name a brand. Sentiment should record how the answers describe it. The first AIAS Sentiment score, the mean judged tone of a brand's mention windows, failed its separability gate against Presence at one of three waves ($\lvert\rho_w\rvert$ = {{V120_H2_T3}} at $t_3$, against a falsification line of 0.50). This study replaces it, once, with co-mention tone (TONE): for every pair of brands named in the same answer, the brand whose window the judge rated more warmly wins; a Bradley–Terry fit turns the head-to-heads of a category into one strength per brand. Comparing brands inside one answer holds fixed the answering model, the run, the question and the answer's register, so how often a brand is named changes how many comparisons it has and leaves their direction alone. The measure, the judges, the bands and the gate were locked before any answer of the test wave existed. On the {{T5_WINDOWS}} mention windows of the $t_5$ wave, judged by two models from different providers in {{RECORDS_T5}} batch calls at a recorded spend of {{SPEND_T5}}, {{ABSTRACT_RESULT}} {{ABSTRACT_LABEL}}
+Presence records whether AI answers name a brand. Sentiment should record how the answers describe it. The first AIAS Sentiment score, the mean judged tone of a brand's mention windows, failed its separability gate against Presence at one of three waves ($\lvert\rho_w\rvert$ = {{V120_H2_T3}} at $t_3$, against a falsification line of 0.50). This study replaces it, once, with co-mention tone (TONE): for every pair of brands named in the same answer, the brand whose window the judge rated more warmly wins; a Bradley–Terry fit turns the head-to-heads of a category into one strength per brand. Comparing brands inside one answer holds fixed the answering model, the run, the question and the answer's register, so how often a brand is named changes how many comparisons it has and leaves their direction alone. The measure, the judges, the bands and the gate were locked before any answer of the test wave existed. On the {{T5_WINDOWS}} mention windows of the $t_5$ wave, judged by two models from different providers ({{RECORDS_T5}} stored judge records, recorded spend {{SPEND_T5}}), {{ABSTRACT_RESULT}} {{ABSTRACT_LABEL}}
 
 **Keywords:** AI availability; brand sentiment; large language models; LLM-as-judge; Bradley–Terry; pre-registration; separability
 
@@ -112,6 +112,8 @@ Table: Pre-registered rows at $t_5$ (and $t_4$ for H5_t4). $\rho_w$ is the poole
 {{HYP_ROWS}}
 
 **Gate: {{GATE}}.** The consequence, as the locked scorer writes it: "{{CONSEQUENCE_TEXT}}"
+
+\needspace{16\baselineskip}
 
 ## 4.2 Secondary measures, checks and sensitivities
 

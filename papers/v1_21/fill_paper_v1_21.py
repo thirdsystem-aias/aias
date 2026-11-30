@@ -52,6 +52,13 @@ def f3(x) -> str:
     return "n/a" if x is None or (isinstance(x, float) and x != x) else f"{x:.3f}"
 
 
+def fp(p) -> str:
+    """A permutation p-value with its relation sign: '< 0.001' below 0.001, else '= 0.xxx'."""
+    if p is None or (isinstance(p, float) and p != p):
+        return "= n/a"
+    return "< 0.001" if p < 0.001 else f"= {p:.3f}"
+
+
 def ci(d) -> str:
     c = d.get("ci95")
     return f" [{f3(c[0])}, {f3(c[1])}]" if c and None not in c else ""
@@ -87,15 +94,15 @@ def hyp_rows(d: dict) -> str:
         return v + (f" (noise guard; {before[h]} before)" if before.get(h) and before[h] != v else "")
     h1 = d["H1_t5_Judge_Agreement"]
     br = h1.get("brand_rho") or {}
-    rows = [f"| H1_t5 | $\\alpha$ = {f3(h1.get('alpha_ordinal'))} ({h1.get('windows_judged_by_both')} windows); "
+    rows = [f"| H1_t5 | $\\alpha$ = {f3(h1.get('alpha_ordinal'))} ({h1.get('windows_judged_by_both') or 0:,} windows); "
             f"brand $\\rho_w$ = {f3(br.get('rho'))}{ci(br)} | {br.get('n', '')} | {verdict('H1_t5')} |"]
     for h, key, lab in (("H2_t5", "H2_t5_Sep_Presence", "with $P$"), ("H3_t5", "H3_t5_Sep_Consistency", "with $C^*$")):
         r = d[key]
-        rows.append(f"| {h} | $\\lvert\\rho_w\\rvert$ {lab} = {f3(r.get('abs_rho'))}; $\\rho_w$ {f3(r.get('rho'))}{ci(r)} "
+        rows.append(f"| {h} | $\\lvert\\rho_w\\rvert$ {lab} = {f3(r.get('abs_rho'))}; $\\rho_w$ = {f3(r.get('rho'))}{ci(r)} "
                     f"| {r.get('n', '')} | {verdict(h)} |")
     r = d["H4_Retest_t4_t5"]
-    rows.append(f"| H4 | $\\rho_w$ = {f3(r.get('rho'))}{ci(r)}; $p_{{perm}}$ = {f3(r.get('p_perm'))}, "
-                f"$p_{{shuffle}}$ = {f3(r.get('p_shuffle'))} | {r.get('n', '')} | {verdict('H4')} |")
+    rows.append(f"| H4 | $\\rho_w$ = {f3(r.get('rho'))}{ci(r)}; $p_{{perm}}$ {fp(r.get('p_perm'))}, "
+                f"$p_{{shuffle}}$ {fp(r.get('p_shuffle'))} | {r.get('n', '')} | {verdict('H4')} |")
     r = d["H5_t4_Sep_Presence"]
     rows.append(f"| H5_t4 | $\\lvert\\rho_w\\rvert$ with $P$ at $t_4$ = {f3(r.get('abs_rho'))}{ci(r)} | {r.get('n', '')} "
                 f"| {verdict('H5_t4')} |")
@@ -181,8 +188,8 @@ def results_text(d: dict) -> str:
             f"{h1.get('windows_judged_by_both'):,} windows, and the brand order of TONE under J1 and J2 correlated at "
             f"$\\rho_w$ = {f3((h1.get('brand_rho') or {}).get('rho'))} (H1_t5: {V['H1_t5']}). Within category, TONE "
             f"correlated with Presence at $\\rho_w$ = {f3(h2.get('rho'))} (H2_t5: {V['H2_t5']}) and with Consistency "
-            f"at {f3(h3.get('rho'))} (H3_t5: {V['H3_t5']}). The brand order held from $t_4$ to $t_5$ at "
-            f"$\\rho_w$ = {f3(h4.get('rho'))}, against a within-answer shuffle null whose mean was "
+            f"at {f3(h3.get('rho'))} (H3_t5: {V['H3_t5']}). The retest correlation of the brand order from $t_4$ to "
+            f"$t_5$ was $\\rho_w$ = {f3(h4.get('rho'))}, against a within-answer shuffle null whose mean was "
             f"{f3(h4.get('shuffled_mean_rho'))} (H4: {V['H4']}).")
 
 
@@ -209,7 +216,7 @@ def checks_text(d: dict, sj: dict) -> str:
     v120s = ", ".join(f"{w} {f3(x['rho'])}" for w, x in sorted(pw.items())) or "not available"
     return (f"**Checks.** The positive control shows the gate can see overlap: naming frequency correlated with "
             f"Presence at $\\rho_w$ = {f3(mq6.get('rho'))} (MQ6). The mean retest correlation under the within-answer "
-            f"shuffle was {f3(mq7['shuffled_mean_rho'])}, below the 0.20 flag (MQ7: "
+            f"shuffle was {f3(mq7['shuffled_mean_rho'])}, against a flag at 0.20 (MQ7: "
             f"{'flagged' if mq7['flag_list_composition_driven'] else 'not flagged'}). Units at the rating floor outside "
             f"the main comparison component: {mq9['t5']['outside_main_component']} at $t_5$ and "
             f"{mq9['t4']['outside_main_component']} at $t_4$ (MQ9). S_cat reproduced S_ref's correlations exactly "
