@@ -1005,8 +1005,9 @@ def deviations_text(path=None):
     s_entry = next((int(k) for k, h in heads if re.search(r"Sentiment", h) and re.search(r"legacy", h, re.I)), None)
     nums = [int(k) for k, _ in heads]
     listed = "" if not nums else (f" (Entry {nums[0]})" if n == 1 else f" (Entries {nums[0]}–{nums[-1]})")
+    nw = {**VV.NUMWORD, 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}.get(n, str(n))
     return (f"The deviations record (`{rel}`) holds Entry 0 and the clarifications {crange}, all written before the "
-            f"lock, and {VV.NUMWORD.get(n, str(n))} entr{'y' if n == 1 else 'ies'} after it{listed}.", [rel],
+            f"lock, and {nw} entr{'y' if n == 1 else 'ies'} after it{listed}.", [rel],
             {"n": n, "sentiment": s_entry, "path": str(path)})
 
 
