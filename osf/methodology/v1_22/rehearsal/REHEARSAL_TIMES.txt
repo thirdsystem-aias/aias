@@ -1,0 +1,15 @@
+[04:55:35Z] PASS synthetic inputs: 1 s
+[04:55:54Z] PASS v0.45 scoring (stand-in, default draws): 19 s
+[04:55:55Z] PASS t5 brand table + v0.45 cross-check: 1 s
+[04:55:55Z] PASS SDRI from pass-3 records: 0 s
+[04:57:38Z] PASS Stage 1 + supplement (draws 10000, gap-b 500): 103 s
+[04:57:39Z] PASS AIAS 4.0 interface check (expect PASS): 1 s
+[04:57:39Z] PASS total: 125 s; GB = PASS
+[04:57:40Z] FAIL synthetic inputs: 1 s
+[04:57:59Z] FAIL v0.45 scoring (stand-in, default draws): 19 s
+[04:58:00Z] FAIL t5 brand table + v0.45 cross-check: 1 s
+[04:58:00Z] FAIL SDRI from pass-3 records: 0 s
+[04:59:44Z] FAIL Stage 1 + supplement (draws 10000, gap-b 500): 104 s
+[04:59:44Z] FAIL AIAS 4.0 interface check (expect REFUSED): 0 s
+[04:59:44Z] FAIL total: 125 s; GB = FAIL
+[04:59:44Z] rehearsal done

@@ -1,0 +1,154 @@
+{
+ "_synthetic": "SYNTHETIC v1.22 rehearsal output -- not a v1.22 result",
+ "case_dir": "/Users/pablou/aias/_worktrees/v1.22-pipeline/osf/methodology/v1_22/rehearsal/synthetic/PASS",
+ "exit": 0,
+ "seconds_stage1": 98.4,
+ "draws": 10000,
+ "gap_b": 500,
+ "finished_utc": "2026-11-30T04:57:33.809960+00:00",
+ "verdicts": {
+  "HB1": "CONFIRMED",
+  "HB4": "CONFIRMED",
+  "HB3": "CONFIRMED",
+  "HB2": "CONFIRMED",
+  "GB": "PASS",
+  "HB44": "FALSIFIED",
+  "HB44b": "FALSIFIED",
+  "HB46": "FALSIFIED",
+  "HB46b": "FALSIFIED",
+  "HB47": "FALSIFIED",
+  "HB47b": "MARGINAL",
+  "HB48": "FALSIFIED",
+  "HB48b": "NO TYPOLOGY"
+ },
+ "parity": {
+  "B-P0": "passed",
+  "B-P1": true,
+  "B-P2": true,
+  "B-P3": true
+ },
+ "rated": {
+  "t4": 89,
+  "t5": 88,
+  "pool": 100
+ },
+ "labels": {
+  "all": "conditional on a MARGINAL Paper A gate (H1 MARGINAL, H3 UNDETERMINED)",
+  "pool_tests": "partly seen (t4 half published in Paper A)",
+  "reduced_panel": null,
+  "class_based_low_coverage": null
+ },
+ "HB1_legs": [
+  [
+   "S1",
+   0.15618190849467453,
+   88
+  ],
+  [
+   "S0",
+   0.15204036979544358,
+   88
+  ]
+ ],
+ "HB2": {
+  "rho_pw": 0.834080442217336,
+  "p_perm_one_sided": 9.999000099990002e-05,
+  "n": 81,
+  "verdict": "CONFIRMED"
+ },
+ "HB3": {
+  "rel3": 0.8618207258996551,
+  "p": 9.999000099990002e-05,
+  "verdict": "CONFIRMED"
+ },
+ "HB4_legs": [
+  [
+   "S1",
+   0.07524010155161276,
+   88
+  ],
+  [
+   "S0",
+   0.14574154867039107,
+   83
+  ]
+ ],
+ "verdict_changes": {
+  "S-Uncentred": {
+   "HB44": [
+    "MARGINAL",
+    "FALSIFIED"
+   ]
+  },
+  "S-NoGemini": {
+   "HB47b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  },
+  "S-LOCO:v20": {
+   "HB47": [
+    "UNDETERMINED",
+    "FALSIFIED"
+   ],
+   "HB47b": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ]
+  },
+  "S-LOCO:v21": {
+   "HB47": [
+    "UNDETERMINED",
+    "FALSIFIED"
+   ],
+   "HB47b": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ]
+  },
+  "S-LOCO:v22": {
+   "HB47": [
+    "UNDETERMINED",
+    "FALSIFIED"
+   ],
+   "HB47b": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ]
+  },
+  "S-LOCO:v23": {
+   "HB1": [
+    "MARGINAL",
+    "CONFIRMED"
+   ],
+   "GB": [
+    "MARGINAL",
+    "PASS"
+   ]
+  }
+ },
+ "sensitivities_not_available": [
+  "S-C5",
+  "S-IL-t1"
+ ],
+ "files": [
+  "g_star_t4_v1_22.csv",
+  "g_star_t5_v1_22.csv",
+  "v122_hb2_for_v045.json",
+  "v122_stage1.json"
+ ],
+ "seconds_supplement": 5.1,
+ "supplement": {
+  "S-IL-t1_changes": {
+   "HB47b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  },
+  "MQ7": {
+   "osf/methodology/v1_13/prereg/source_classes_v1_13.md": true,
+   "osf/methodology/v1_13/registries/brand_domains_v1_13.csv": true
+  },
+  "D48_R_star": true
+ }
+}

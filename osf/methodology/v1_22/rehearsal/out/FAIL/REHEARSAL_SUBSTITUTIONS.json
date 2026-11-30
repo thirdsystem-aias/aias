@@ -1,0 +1,9 @@
+{
+ "_synthetic": "SYNTHETIC v1.22 rehearsal output -- not a v1.22 result",
+ "substitutions": [
+  "origin lookup of v1.22-prereg-r1 -> local tag (no network)",
+  "v0.45-acquisition-locked and v0.45's scored commit not required (they do not exist before t5)",
+  "Paper A verdict document -> /Users/pablou/aias/_worktrees/v1.22-pipeline/osf/methodology/v1_22/rehearsal/synthetic/FAIL/paper_a_verdicts_SYNTHETIC.json",
+  "OUT_DIR -> /Users/pablou/aias/_worktrees/v1.22-pipeline/osf/methodology/v1_22/rehearsal/out/FAIL"
+ ]
+}

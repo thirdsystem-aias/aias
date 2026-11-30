@@ -1,0 +1,6 @@
+# SYNTHETIC rehearsal inputs and full outputs: rebuilt by run_rehearsal_v1_22.sh (fixed seeds)
+synthetic/
+out/*/stage1/
+out/*/stage1_supplement/
+out/*.stage1.log
+__pycache__/

@@ -1,0 +1,266 @@
+{
+ "_synthetic": "SYNTHETIC v1.22 rehearsal output -- not a v1.22 result",
+ "case_dir": "/Users/pablou/aias/_worktrees/v1.22-pipeline/osf/methodology/v1_22/rehearsal/synthetic/FAIL",
+ "exit": 0,
+ "seconds_stage1": 98.6,
+ "draws": 10000,
+ "gap_b": 500,
+ "finished_utc": "2026-11-30T04:59:39.095127+00:00",
+ "verdicts": {
+  "HB1": "FALSIFIED",
+  "HB4": "CONFIRMED",
+  "HB3": "CONFIRMED",
+  "HB2": "FALSIFIED",
+  "GB": "FAIL",
+  "HB44": "MARGINAL",
+  "HB44b": "CONFIRMED",
+  "HB46": "MARGINAL",
+  "HB46b": "MARGINAL",
+  "HB47": "MARGINAL",
+  "HB47b": "MARGINAL",
+  "HB48": "FALSIFIED",
+  "HB48b": "NO TYPOLOGY"
+ },
+ "parity": {
+  "B-P0": "passed",
+  "B-P1": true,
+  "B-P2": true,
+  "B-P3": true
+ },
+ "rated": {
+  "t4": 81,
+  "t5": 81,
+  "pool": 100
+ },
+ "labels": {
+  "all": "conditional on a MARGINAL Paper A gate (H1 MARGINAL, H3 UNDETERMINED)",
+  "pool_tests": "partly seen (t4 half published in Paper A)",
+  "reduced_panel": null,
+  "class_based_low_coverage": null
+ },
+ "HB1_legs": [
+  [
+   "S1",
+   0.70050141677319,
+   81
+  ],
+  [
+   "S0",
+   0.6837431693989071,
+   81
+  ]
+ ],
+ "HB2": {
+  "rho_pw": -0.11387496781326434,
+  "p_perm_one_sided": 0.7989201079892011,
+  "n": 74,
+  "verdict": "FALSIFIED"
+ },
+ "HB3": {
+  "rel3": 0.8630238291681946,
+  "p": 9.999000099990002e-05,
+  "verdict": "CONFIRMED"
+ },
+ "HB4_legs": [
+  [
+   "S1",
+   0.10395818680321027,
+   81
+  ],
+  [
+   "S0",
+   0.2505521067346381,
+   74
+  ]
+ ],
+ "verdict_changes": {
+  "S-COI": {
+   "HB44b": [
+    "MARGINAL",
+    "CONFIRMED"
+   ],
+   "HB47b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  },
+  "S-Floor3": {
+   "HB44b": [
+    "MARGINAL",
+    "CONFIRMED"
+   ]
+  },
+  "S-Floor10": {
+   "HB47b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  },
+  "S-m": {
+   "HB44b": [
+    "MARGINAL",
+    "CONFIRMED"
+   ]
+  },
+  "S-Uncentred": {
+   "HB4": [
+    "MARGINAL",
+    "CONFIRMED"
+   ],
+   "HB44": [
+    "CONFIRMED",
+    "MARGINAL"
+   ]
+  },
+  "S-NoGemini": {
+   "HB47": [
+    "FALSIFIED",
+    "MARGINAL"
+   ],
+   "HB47b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  },
+  "S-Wave": {
+   "HB44": [
+    "CONFIRMED",
+    "MARGINAL"
+   ],
+   "HB46": [
+    "CONFIRMED",
+    "MARGINAL"
+   ],
+   "HB46b": [
+    "CONFIRMED",
+    "MARGINAL"
+   ],
+   "HB47": [
+    "FALSIFIED",
+    "MARGINAL"
+   ],
+   "HB47b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  },
+  "S-Cited": {
+   "HB44b": [
+    "MARGINAL",
+    "CONFIRMED"
+   ],
+   "HB47": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  },
+  "S-SDRI-site": {
+   "HB44": [
+    "FALSIFIED",
+    "MARGINAL"
+   ],
+   "HB44b": [
+    "FALSIFIED",
+    "CONFIRMED"
+   ]
+  },
+  "S-LOCO:v19": {
+   "HB44b": [
+    "MARGINAL",
+    "CONFIRMED"
+   ]
+  },
+  "S-LOCO:v20": {
+   "HB46": [
+    "CONFIRMED",
+    "MARGINAL"
+   ],
+   "HB47": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ],
+   "HB47b": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ]
+  },
+  "S-LOCO:v21": {
+   "HB4": [
+    "MARGINAL",
+    "CONFIRMED"
+   ],
+   "HB44b": [
+    "MARGINAL",
+    "CONFIRMED"
+   ],
+   "HB46": [
+    "FALSIFIED",
+    "MARGINAL"
+   ],
+   "HB46b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ],
+   "HB47": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ],
+   "HB47b": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ]
+  },
+  "S-LOCO:v22": {
+   "HB46b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ],
+   "HB47": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ],
+   "HB47b": [
+    "UNDETERMINED",
+    "MARGINAL"
+   ]
+  },
+  "S-LOCO:v23": {
+   "HB44b": [
+    "MARGINAL",
+    "CONFIRMED"
+   ],
+   "HB46": [
+    "FALSIFIED",
+    "MARGINAL"
+   ],
+   "HB46b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  }
+ },
+ "sensitivities_not_available": [
+  "S-C5",
+  "S-IL-t1"
+ ],
+ "files": [
+  "g_star_t4_v1_22.csv",
+  "g_star_t5_v1_22.csv",
+  "v122_hb2_for_v045.json",
+  "v122_stage1.json"
+ ],
+ "seconds_supplement": 5.0,
+ "supplement": {
+  "S-IL-t1_changes": {
+   "HB47b": [
+    "FALSIFIED",
+    "MARGINAL"
+   ]
+  },
+  "MQ7": {
+   "osf/methodology/v1_13/prereg/source_classes_v1_13.md": true,
+   "osf/methodology/v1_13/registries/brand_domains_v1_13.csv": true
+  },
+  "D48_R_star": true
+ }
+}
