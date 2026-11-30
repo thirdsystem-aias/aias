@@ -1,0 +1,673 @@
+{
+  "phase": "v0.65",
+  "prereg_tag": "v0.65-prereg-r1",
+  "n_trio_units": 72,
+  "tests": {
+    "H1_IL_Order_es": {
+      "n": 49,
+      "rho_c": 0.9081216905702033,
+      "rho_uncentred": 0.9097192165808026,
+      "p_perm_one_sided": 9.999000099990002e-05,
+      "ci95_rho_c": [
+        0.7842957159834198,
+        0.9578775778052686
+      ],
+      "per_category_rho_c": {
+        "v0.20": 0.9425205212092892,
+        "v0.21": 0.845318271419818,
+        "v0.22": 0.9749552772808586
+      },
+      "verdict": "CONFIRMED"
+    },
+    "H2_IL_Moderates_Language_es": {
+      "n": 51,
+      "rho_partial": -0.17415629502589386,
+      "p_lower": 0.11938806119388061,
+      "p_upper": 0.8807119288071192,
+      "verdict": "MARGINAL",
+      "label": null,
+      "reported_alongside_rho_c_IL_EN_vs_delta_pi": -0.15426546829725707
+    },
+    "H3_IL_Shift_es": {
+      "n": 49,
+      "delta_IL": 0.006046863189720326,
+      "ci95": [
+        -0.045351473922902494,
+        0.05517762660619802
+      ],
+      "sesoi": 0.07407407407407407,
+      "verdict": "FALSIFIED",
+      "direction": "equivalent within the bound",
+      "channel_rates": {
+        "cat": {
+          "mean_rate_en": 0.33333333333333337,
+          "mean_rate_l": 0.40060468631897206
+        },
+        "cult": {
+          "mean_rate_en": 0.41118669690098253,
+          "mean_rate_l": 0.4845049130763416
+        }
+      }
+    },
+    "H1_IL_Order_ko": {
+      "n": 44,
+      "rho_c": 0.8961526869425263,
+      "rho_uncentred": 0.8982446785783438,
+      "p_perm_one_sided": 9.999000099990002e-05,
+      "ci95_rho_c": [
+        0.7643841357232382,
+        0.9513525570999678
+      ],
+      "per_category_rho_c": {
+        "v0.20": 0.9118457300275482,
+        "v0.21": 0.8273064983610275,
+        "v0.22": 0.9695340501792115
+      },
+      "verdict": "UNDETERMINED"
+    },
+    "H2_IL_Moderates_Language_ko": {
+      "n": 51,
+      "rho_partial": -0.29711385261276296,
+      "p_lower": 0.022797720227977204,
+      "p_upper": 0.9773022697730227,
+      "verdict": "MARGINAL",
+      "label": null,
+      "reported_alongside_rho_c_IL_EN_vs_delta_pi": -0.11473261305989182
+    },
+    "H3_IL_Shift_ko": {
+      "n": 44,
+      "delta_IL": -0.06481481481481481,
+      "ci95": [
+        -0.1271043771043771,
+        -0.005050505050505045
+      ],
+      "sesoi": 0.07407407407407407,
+      "verdict": "UNDETERMINED",
+      "direction": null,
+      "channel_rates": {
+        "cat": {
+          "mean_rate_en": 0.3737373737373737,
+          "mean_rate_l": 0.3021885521885522
+        },
+        "cult": {
+          "mean_rate_en": 0.4393939393939394,
+          "mean_rate_l": 0.303030303030303
+        }
+      }
+    },
+    "H1_IL_Order_zh": {
+      "n": 45,
+      "rho_c": 0.8957256123183497,
+      "rho_uncentred": 0.8991788439212576,
+      "p_perm_one_sided": 9.999000099990002e-05,
+      "ci95_rho_c": [
+        0.7571888340761809,
+        0.9409022591473496
+      ],
+      "per_category_rho_c": {
+        "v0.20": 0.8736559139784946,
+        "v0.21": 0.9007425663584889,
+        "v0.22": 0.9185082872928176
+      },
+      "verdict": "CONFIRMED"
+    },
+    "H2_IL_Moderates_Language_zh": {
+      "n": 51,
+      "rho_partial": -0.30475087558479397,
+      "p_lower": 0.0193980601939806,
+      "p_upper": 0.9807019298070193,
+      "verdict": "CONFIRMED",
+      "label": null,
+      "reported_alongside_rho_c_IL_EN_vs_delta_pi": -0.2591234781560898
+    },
+    "H3_IL_Shift_zh": {
+      "n": 45,
+      "delta_IL": -0.021399176954732507,
+      "ci95": [
+        -0.09876543209876544,
+        0.0551440329218107
+      ],
+      "sesoi": 0.07407407407407407,
+      "verdict": "MARGINAL",
+      "direction": null,
+      "channel_rates": {
+        "cat": {
+          "mean_rate_en": 0.374485596707819,
+          "mean_rate_l": 0.28395061728395066
+        },
+        "cult": {
+          "mean_rate_en": 0.4419753086419753,
+          "mean_rate_l": 0.3300411522633745
+        }
+      }
+    }
+  },
+  "sensitivities": {
+    "es": {
+      "S-COI": {
+        "H1": {
+          "n": 45,
+          "rho_c": 0.9019879895253374,
+          "rho_uncentred": 0.9086183246965852,
+          "p_perm_one_sided": 9.999000099990002e-05,
+          "ci95_rho_c": [
+            0.7638250933501249,
+            0.9576918825527658
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.9534471144040324,
+            "v0.21": 0.845318271419818,
+            "v0.22": 0.993006993006993
+          },
+          "verdict": "CONFIRMED"
+        },
+        "H2": {
+          "n": 47,
+          "rho_partial": -0.11146985991998477,
+          "p_lower": 0.2506749325067493,
+          "p_upper": 0.7494250574942506,
+          "verdict": "FALSIFIED",
+          "label": null,
+          "reported_alongside_rho_c_IL_EN_vs_delta_pi": -0.09168898879952833
+        },
+        "H3": {
+          "n": 45,
+          "delta_IL": 0.0057613168724279734,
+          "ci95": [
+            -0.04938271604938274,
+            0.05679012345679012
+          ],
+          "sesoi": 0.07407407407407407,
+          "verdict": "FALSIFIED",
+          "direction": "equivalent within the bound",
+          "channel_rates": {
+            "cat": {
+              "mean_rate_en": 0.3308641975308642,
+              "mean_rate_l": 0.3975308641975308
+            },
+            "cult": {
+              "mean_rate_en": 0.411522633744856,
+              "mean_rate_l": 0.48395061728395056
+            }
+          }
+        },
+        "n_units": 68,
+        "H1_differs_from_primary": false
+      },
+      "S-Drift": {
+        "H1": {
+          "n": 42,
+          "rho_c": 0.9112815503296722,
+          "rho_uncentred": 0.9121762922567092,
+          "p_perm_one_sided": 9.999000099990002e-05,
+          "ci95_rho_c": [
+            0.7332815139095358,
+            0.9831027334624634
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.8545794741967949,
+            "v0.21": 0.9275766016713092,
+            "v0.22": 0.9680270492198638
+          },
+          "verdict": "UNDETERMINED"
+        },
+        "H3": {
+          "n": 42,
+          "delta_IL": 0.022927689594356256,
+          "ci95": [
+            -0.03747795414462081,
+            0.08333333333333333
+          ],
+          "sesoi": 0.07407407407407407,
+          "verdict": "UNDETERMINED",
+          "direction": null,
+          "channel_rates": {
+            "cat": {
+              "mean_rate_en": 0.30687830687830686,
+              "mean_rate_l": 0.3606701940035273
+            },
+            "cult": {
+              "mean_rate_en": 0.44973544973544977,
+              "mean_rate_l": 0.5264550264550264
+            }
+          }
+        },
+        "frames_kept": [
+          "v0.20/q1",
+          "v0.20/q2",
+          "v0.20/q3",
+          "v0.20/q4",
+          "v0.20/q5",
+          "v0.21/q2",
+          "v0.21/q5",
+          "v0.22/q1",
+          "v0.22/q2",
+          "v0.22/q3",
+          "v0.22/q4",
+          "v0.22/q5"
+        ],
+        "H1_differs_from_primary": true
+      },
+      "S-Count": {
+        "H1": {
+          "n": 49,
+          "rho_c": 0.9081216905702033,
+          "rho_uncentred": 0.9097192165808026,
+          "p_perm_one_sided": 9.999000099990002e-05,
+          "ci95_rho_c": [
+            0.7842957159834198,
+            0.9578775778052686
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.9425205212092892,
+            "v0.21": 0.845318271419818,
+            "v0.22": 0.9749552772808586
+          },
+          "verdict": "CONFIRMED"
+        },
+        "H1_differs_from_primary": false
+      },
+      "S-Language": {
+        "status": "NOT AVAILABLE"
+      },
+      "S-Script": {
+        "status": "not applicable"
+      },
+      "S-Alias": {
+        "status": "not applicable"
+      }
+    },
+    "ko": {
+      "S-COI": {
+        "H1": {
+          "n": 40,
+          "rho_c": 0.880112269446672,
+          "rho_uncentred": 0.8870675328599487,
+          "p_perm_one_sided": 9.999000099990002e-05,
+          "ci95_rho_c": [
+            0.7153994574415229,
+            0.9520294401476838
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.9192982456140351,
+            "v0.21": 0.8273064983610275,
+            "v0.22": 0.9666095771422802
+          },
+          "verdict": "UNDETERMINED"
+        },
+        "H2": {
+          "n": 47,
+          "rho_partial": -0.31797165064872196,
+          "p_lower": 0.024997500249975,
+          "p_upper": 0.9751024897510249,
+          "verdict": "CONFIRMED",
+          "label": null,
+          "reported_alongside_rho_c_IL_EN_vs_delta_pi": -0.19964603904912082
+        },
+        "H3": {
+          "n": 40,
+          "delta_IL": -0.06481481481481481,
+          "ci95": [
+            -0.13240740740740742,
+            0.0009259259259259273
+          ],
+          "sesoi": 0.07407407407407407,
+          "verdict": "UNDETERMINED",
+          "direction": null,
+          "channel_rates": {
+            "cat": {
+              "mean_rate_en": 0.37499999999999994,
+              "mean_rate_l": 0.30277777777777776
+            },
+            "cult": {
+              "mean_rate_en": 0.44259259259259254,
+              "mean_rate_l": 0.3055555555555555
+            }
+          }
+        },
+        "n_units": 68,
+        "H1_differs_from_primary": false
+      },
+      "S-Drift": {
+        "H1": {
+          "n": 34,
+          "rho_c": 0.8838699007144076,
+          "rho_uncentred": 0.8844935797291228,
+          "p_perm_one_sided": 9.999000099990002e-05,
+          "ci95_rho_c": [
+            0.6976133965287351,
+            0.948266063242937
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.8400715961345635,
+            "v0.21": 0.9540255093850438,
+            "v0.22": 0.8710047367000563
+          },
+          "verdict": "UNDETERMINED"
+        },
+        "H3": {
+          "n": 34,
+          "delta_IL": -0.10076252723311548,
+          "ci95": [
+            -0.18191721132897604,
+            -0.026688453159041385
+          ],
+          "sesoi": 0.07407407407407407,
+          "verdict": "UNDETERMINED",
+          "direction": null,
+          "channel_rates": {
+            "cat": {
+              "mean_rate_en": 0.38779956427015255,
+              "mean_rate_l": 0.32679738562091504
+            },
+            "cult": {
+              "mean_rate_en": 0.5392156862745099,
+              "mean_rate_l": 0.37745098039215685
+            }
+          }
+        },
+        "frames_kept": [
+          "v0.20/q1",
+          "v0.20/q2",
+          "v0.20/q3",
+          "v0.20/q4",
+          "v0.20/q5",
+          "v0.21/q2",
+          "v0.21/q5",
+          "v0.22/q1",
+          "v0.22/q2",
+          "v0.22/q3",
+          "v0.22/q5"
+        ],
+        "H1_differs_from_primary": false
+      },
+      "S-Count": {
+        "H1": {
+          "n": 44,
+          "rho_c": 0.8961526869425263,
+          "rho_uncentred": 0.8982446785783438,
+          "p_perm_one_sided": 9.999000099990002e-05,
+          "ci95_rho_c": [
+            0.7643841357232382,
+            0.9513525570999678
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.9118457300275482,
+            "v0.21": 0.8273064983610275,
+            "v0.22": 0.9695340501792115
+          },
+          "verdict": "UNDETERMINED"
+        },
+        "H1_differs_from_primary": false
+      },
+      "S-Language": {
+        "status": "NOT AVAILABLE"
+      },
+      "S-Script": {
+        "status": "not applicable"
+      },
+      "S-Alias": {
+        "status": "NOT AVAILABLE"
+      }
+    },
+    "zh": {
+      "S-COI": {
+        "H1": {
+          "n": 41,
+          "rho_c": 0.8900568953633726,
+          "rho_uncentred": 0.9008234725486409,
+          "p_perm_one_sided": 9.999000099990002e-05,
+          "ci95_rho_c": [
+            0.7372657357064599,
+            0.9429711566498105
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.8620309050772627,
+            "v0.21": 0.9007425663584889,
+            "v0.22": 0.9146341463414634
+          },
+          "verdict": "UNDETERMINED"
+        },
+        "H2": {
+          "n": 47,
+          "rho_partial": -0.3400876625546826,
+          "p_lower": 0.016298370162983702,
+          "p_upper": 0.9838016198380162,
+          "verdict": "CONFIRMED",
+          "label": null,
+          "reported_alongside_rho_c_IL_EN_vs_delta_pi": -0.3527328386914304
+        },
+        "H3": {
+          "n": 41,
+          "delta_IL": -0.01806684733514001,
+          "ci95": [
+            -0.10027100271002712,
+            0.06413730803974706
+          ],
+          "sesoi": 0.07407407407407407,
+          "verdict": "UNDETERMINED",
+          "direction": null,
+          "channel_rates": {
+            "cat": {
+              "mean_rate_en": 0.3757904245709124,
+              "mean_rate_l": 0.28184281842818426
+            },
+            "cult": {
+              "mean_rate_en": 0.44534778681120146,
+              "mean_rate_l": 0.3333333333333333
+            }
+          }
+        },
+        "n_units": 68,
+        "H1_differs_from_primary": true
+      },
+      "S-Drift": {
+        "H1": {
+          "n": 17,
+          "rho_c": 0.7909090909090909,
+          "rho_uncentred": 0.8071516646115906,
+          "p_perm_one_sided": 0.0007999200079992001,
+          "ci95_rho_c": [
+            0.4205539753487742,
+            0.9263893188719095
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.5765999761251577,
+            "v0.22": 0.8632258720256917
+          },
+          "verdict": "UNDETERMINED"
+        },
+        "H3": {
+          "n": 17,
+          "delta_IL": -0.021786492374727677,
+          "ci95": [
+            -0.19389978213507628,
+            0.1503267973856209
+          ],
+          "sesoi": 0.07407407407407407,
+          "verdict": "UNDETERMINED",
+          "direction": null,
+          "channel_rates": {
+            "cat": {
+              "mean_rate_en": 0.5250544662309368,
+              "mean_rate_l": 0.40958605664488024
+            },
+            "cult": {
+              "mean_rate_en": 0.5555555555555556,
+              "mean_rate_l": 0.41830065359477125
+            }
+          }
+        },
+        "frames_kept": [
+          "v0.20/q1",
+          "v0.20/q2",
+          "v0.20/q3",
+          "v0.20/q4",
+          "v0.21/q2",
+          "v0.22/q1",
+          "v0.22/q2",
+          "v0.22/q3",
+          "v0.22/q5"
+        ],
+        "H1_differs_from_primary": true
+      },
+      "S-Count": {
+        "H1": {
+          "n": 45,
+          "rho_c": 0.8957256123183497,
+          "rho_uncentred": 0.8991788439212576,
+          "p_perm_one_sided": 9.999000099990002e-05,
+          "ci95_rho_c": [
+            0.7571888340761809,
+            0.9409022591473496
+          ],
+          "per_category_rho_c": {
+            "v0.20": 0.8736559139784946,
+            "v0.21": 0.9007425663584889,
+            "v0.22": 0.9185082872928176
+          },
+          "verdict": "CONFIRMED"
+        },
+        "H1_differs_from_primary": false
+      },
+      "S-Language": {
+        "status": "NOT AVAILABLE"
+      },
+      "S-Script": {
+        "status": "NOT AVAILABLE"
+      },
+      "S-Alias": {
+        "status": "NOT AVAILABLE"
+      }
+    }
+  },
+  "descriptives": {
+    "D2_pairwise_language_rho_c": {
+      "es-ko": {
+        "n": 44,
+        "rho_c": 0.8228248798250776
+      },
+      "es-zh": {
+        "n": 46,
+        "rho_c": 0.8489359618890884
+      },
+      "ko-zh": {
+        "n": 45,
+        "rho_c": 0.9318593140743423
+      }
+    },
+    "D3_benchmark_t1_vs_t4_EN": {
+      "n": 51,
+      "rho_c": 0.9008979010446032
+    },
+    "D5_counts": {
+      "es": {
+        "counts": {
+          "eligible_v0.20": 16,
+          "floor_en": 20,
+          "ceiling_en": 1,
+          "floor_es": 19,
+          "ceiling_es": 2,
+          "eligible_v0.21": 18,
+          "eligible_v0.22": 15
+        },
+        "MC_Channel_answered_calls": {
+          "v0.20/cat": 27,
+          "v0.20/cult": 27,
+          "v0.21/cat": 27,
+          "v0.21/cult": 27,
+          "v0.22/cat": 27,
+          "v0.22/cult": 27
+        }
+      },
+      "ko": {
+        "counts": {
+          "eligible_v0.20": 13,
+          "floor_en": 20,
+          "ceiling_en": 1,
+          "floor_ko": 25,
+          "ceiling_ko": 0,
+          "eligible_v0.21": 16,
+          "eligible_v0.22": 15
+        },
+        "MC_Channel_answered_calls": {
+          "v0.20/cat": 27,
+          "v0.20/cult": 27,
+          "v0.21/cat": 27,
+          "v0.21/cult": 27,
+          "v0.22/cat": 27,
+          "v0.22/cult": 27
+        }
+      },
+      "zh": {
+        "counts": {
+          "eligible_v0.20": 15,
+          "floor_en": 20,
+          "ceiling_en": 1,
+          "floor_zh": 20,
+          "ceiling_zh": 0,
+          "eligible_v0.21": 17,
+          "eligible_v0.22": 13
+        },
+        "MC_Channel_answered_calls": {
+          "v0.20/cat": 27,
+          "v0.20/cult": 27,
+          "v0.21/cat": 27,
+          "v0.21/cult": 27,
+          "v0.22/cat": 27,
+          "v0.22/cult": 27
+        }
+      }
+    },
+    "D4_home_language": {
+      "status": "uses v0.62's country column (v0.62 section 2.9 item 5) when it exists; NOT AVAILABLE in this skeleton"
+    }
+  },
+  "exploratory": {
+    "E1_es": {
+      "n": 31,
+      "rho_c": 0.8957614453298854,
+      "rho_uncentred": 0.9121156998946146,
+      "p_perm_one_sided": 9.999000099990002e-05,
+      "ci95_rho_c": [
+        0.7003959971064315,
+        0.9626737996870929
+      ],
+      "per_category_rho_c": {
+        "v0.19": 0.9840572227689233,
+        "v0.23": 0.8811343339890835
+      }
+    },
+    "E1_ko": {
+      "n": 28,
+      "rho_c": 0.864221485129513,
+      "rho_uncentred": 0.8851247650913058,
+      "p_perm_one_sided": 9.999000099990002e-05,
+      "ci95_rho_c": [
+        0.6187941779287766,
+        0.9582293658097825
+      ],
+      "per_category_rho_c": {
+        "v0.19": 0.9358192003574065,
+        "v0.23": 0.8521204142710705
+      }
+    },
+    "E1_zh": {
+      "n": 32,
+      "rho_c": 0.9152918006978756,
+      "rho_uncentred": 0.9297545446697397,
+      "p_perm_one_sided": 9.999000099990002e-05,
+      "ci95_rho_c": [
+        0.7919769554417945,
+        0.962619775400892
+      ],
+      "per_category_rho_c": {
+        "v0.19": 0.9609830238318591,
+        "v0.23": 0.908825691705579
+      }
+    }
+  },
+  "en_dropped_models": [],
+  "joint_reading": "Partly portable",
+  "t1_il_hash": "a09d00b8144a6e028b0bfe4d3fb7a7f42fa4597843377c457bd171ea697b0a99"
+}
