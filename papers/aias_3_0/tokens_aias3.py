@@ -273,7 +273,19 @@ PENDING.update({
     "CLASS_PROVISO": (_DIS, "CLASS.G3 -> 'provisional' parenthesis", "class proviso (paper)"),
     "REPORT_PROVISO": (_DIS, "CLASS.G3 -> managerial proviso", "class proviso (report)"),
     "REL_MEDIAN_NOTE": (_SQ, "v1.19 H32_SetSampling rel_median and splits (L tokens)", "median note (report)"),
+    # data-lock round (rehearsal, Sun 2026-11-29, lane C): sentences that assumed G3 "not issued"
+    "REPORT_PREVIEW_SENTENCE": ("I3_preview_outputs", "structure.status.Cov -> managerial sentence (no labels)",
+                                "the Preview's Coverage check, report finding 05"),
+    "CLASS_STATUS_INTRO": ("I3_preview_outputs", "CLASS.G3 at the data lock -> clause", "class status (paper section 3.5)"),
+    "CLASS_STATUS_45": ("I3_preview_outputs", "CLASS.G3 at the data lock -> clause", "class status (paper section 4.5)"),
+    "DIS_PREVIEW_POINTER": ("I3_preview_outputs", "status of the Preview's results at the data lock -> clause",
+                            "section 3.4 pointer to section 4.5 (the Preview sentence is printed once)"),
+    "PAPER_STATUS_LEAD": ("I8_build", "build stage: pre-lock draft or after the data lock", "paper status line"),
+    "CLASS_LIMIT": ("I3_preview_outputs", "class record (runs, data lock) -> limitation 7", "limitation 7 (paper)"),
 })
+
+# keys whose value may be empty in a final build (REPORT_PROVISO is "" once G3 is issued)
+EMPTY_OK = {"REPORT_PROVISO"}
 
 # flags a content item may require (set in the values file at the data lock)
 FLAGS = {
@@ -337,6 +349,8 @@ def resolve(kind, key, mode, values=None):
     v = (values or {}).get("values", {}).get(key)
     if mode == "prelock":                         # before the data lock: filled where the input exists, else shown
         return f"[[P:{key}]]" if v is None or v == "" else str(v)
+    if v == "" and key in EMPTY_OK:
+        return ""
     if v is None or v == "":
         raise TokenError(f"placeholder {{{{P:{key}}}}} has no value in the values file ({PENDING[key][0]})")
     return str(v)

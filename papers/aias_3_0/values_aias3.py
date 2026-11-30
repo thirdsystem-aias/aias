@@ -52,6 +52,8 @@ MINUS = "−"
 
 # keys that cannot be filled tonight, and why (input that fills each; see tokens_aias3.INPUTS)
 PENDING_REASON = {
+    "REPORT_PREVIEW_SENTENCE": "the managerial form of DIS_PREVIEW_SENTENCE for report finding 05 (no labels); "
+                               "written by datalock_aias3.py from the Preview's results at the data lock",
     "DIS_PREVIEW_SENTENCE": "G3: the AIAS 6.0 Preview's Coverage tests (results_aias_6_0_preview.json) do not exist "
                             "until the Preview's data lock (~Fri 12/4-Sat 12/5); read at the release data lock or by "
                             "the dated addendum of pre-registration section 11.4",
@@ -73,6 +75,19 @@ PENDING_REASON = {
     "RETEST_N": "not filled by rule W3 (no Coverage retest in 3.0, D2)",
     "RETEST_DAYS": "not filled by rule W3 (no Coverage retest in 3.0, D2)",
 }
+
+
+def class_text_prelock(cls, g3):
+    """The paper's class-status sentences while G3 is not issued (the pre-lock wording, unchanged); at the data lock
+    datalock_aias3.py rewrites them from G3 as read."""
+    return {"CLASS_STATUS_INTRO": f"computed mechanically with G3 {g3}; the class is therefore provisional until G3 "
+                                  f"is read (Section 7).",
+            "CLASS_STATUS_45": f"at the time of the release runs; with G3 not issued the class is {cls}, "
+                               f"provisional until G3 is read.",
+            "CLASS_LIMIT": f"7. **Provisional class.** The class ({cls}) was computed before the AIAS 6.0 Preview's "
+                           f"Coverage tests existed (G3 {g3}). It is recomputed by the same rule at the data lock if "
+                           f"the Preview's outputs exist then, and otherwise by the dated addendum of the "
+                           f"pre-registration's §11.4, only before the paper lock."}
 
 
 @lru_cache(maxsize=None)
@@ -482,6 +497,12 @@ def build():
           if g3 == "not issued" else f"(Wording class {cls}.)", src("runs", DIS, ["CLASS"]))
     V.put("REPORT_PROVISO", "Provisional: one pre-set check, the AIAS 6.0 Preview's own Coverage tests, is still to "
           "come." if g3 == "not issued" else "", src("runs", DIS, ["CLASS", "G3"]))
+    V.put("DIS_PREVIEW_POINTER", "Its Coverage tests did not exist when the release analyses ran; they are read at "
+          "the data lock (Section 4.5).", {"note": "pre-lock; datalock_aias3.py rewrites it from the Preview's status"})
+    V.put("PAPER_STATUS_LEAD", "DRAFT before the data lock (branch `aias-3.0-draft`).",
+          {"note": "pre-lock build stage; datalock_aias3.py rewrites it at the data lock"})
+    for k, x in class_text_prelock(cls, g3).items():
+        V.put(k, x, src("runs", DIS, ["CLASS"]))
     V.put("REL_MEDIAN_NOTE", f"median across all {S.resolve('b.h32.splits')} ways of halving: "
           f"{S.resolve('b.h32.rel')}", {"commit": S.C["v119_scored"], "path": S.V119, "where": "H32_SetSampling"})
 
