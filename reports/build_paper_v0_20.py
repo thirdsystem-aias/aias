@@ -43,6 +43,9 @@ DEFAULT_SOURCE = DEFAULT_PAPER_DIR / "v0_20_ssrn_paper_draft.md"
 DEFAULT_OUTPUT = DEFAULT_PAPER_DIR / "v0_20_ssrn_paper.pdf"
 DEFAULT_RESOURCE_PATH = DEFAULT_PAPER_DIR  # for figure embeds
 
+# Plain name for the PDF Author field (the YAML author: block carries LaTeX).
+AUTHOR_META_FILTER = Path(__file__).resolve().parents[1] / "scripts" / "pandoc" / "plain_author_meta.lua"
+
 
 # --- Carlito glyph substitution table ---------------------------------------
 
@@ -142,6 +145,7 @@ def run_pandoc(source_path: Path, output_path: Path, resource_path: Path) -> int
         "--variable", "linkcolor:black",
         "--variable", "urlcolor:black",
         f"--resource-path={resource_path}",
+        f"--lua-filter={AUTHOR_META_FILTER}",
         "--standalone",
     ]
     print("Running pandoc:")
