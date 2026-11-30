@@ -80,13 +80,30 @@ def texts(items):
     return [x["text"] if isinstance(x, dict) else x for x in items]
 
 
+SYN_COVER_PREFIX = "aias6_syn_cover_"
+
+
 def placeholder_cover(w_px=3072, h_px=2048) -> str:
     """Synthetic builds only: a plain warm-grey frame instead of a photo (no image is chosen for the Preview)."""
     from PIL import Image
-    fd, p = tempfile.mkstemp(suffix=".jpg", prefix="aias6_syn_cover_")
+    fd, p = tempfile.mkstemp(suffix=".jpg", prefix=SYN_COVER_PREFIX)
     os.close(fd)
     Image.new("RGB", (w_px, h_px), (196, 192, 186)).save(p, quality=90)
     return p
+
+
+def is_disposable_cover(path) -> bool:
+    """True only for a placeholder this builder made: a file inside the system temp folder whose name starts with
+    aias6_syn_cover_. A library photo (anything under photo_library_ai/) is never disposable."""
+    if not path:
+        return False
+    p = Path(path).resolve()
+    if "photo_library_ai" in p.parts:
+        return False
+    tmp = Path(tempfile.gettempdir()).resolve()
+    if tmp not in p.parents:
+        return False
+    return p.name.startswith(SYN_COVER_PREFIX)
 
 
 def fill_all(ctx):
@@ -284,7 +301,8 @@ def build(outputs: Path, charts: Path, out_dir: Path, synthetic: bool = False, c
     final = out_dir / (("SYNTHETIC_" if synthetic else "") + name)
     if synthetic:
         WM.stamp(built, final, WATERMARK)
-        os.unlink(photo)
+        if is_disposable_cover(photo):                     # never a library file (Nov 30, 2026 guard)
+            os.unlink(photo)
     else:
         built.replace(final)
     for p in work.iterdir():
