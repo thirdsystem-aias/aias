@@ -466,7 +466,8 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
     stab_bar = getattr(scorer().R, "STAB_CONF", None)
     for m in ("R", "Cov", "G"):
         parts, clauses = [], []
-        for leg in VV.component_legs(src, m):
+        legs_m = VV.component_legs(src, m)
+        for leg in legs_m:
             name = leg["name"]
             label, said, kind = VV.leg_words(name)
             sym = "$\\rho$" if kind == "stab" else "$\\rho_w$"
@@ -479,13 +480,14 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                 rr.append(val.put(f"LEGR_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r2m)
                           + (f" with {cond}" if cond else ""))
                 rs.append(r + (f" ({cond})" if cond else ""))
-                if n is not None:
+                if n is not None and len(legs_m) == 1:
                     nv = val.put(f"LEG_{m}_{name}_{i}_N", "components", pn[1:], VV.i0)
                     if nv not in ns:
                         ns.append(nv)
             t = (label + ": " if label else "") + esc(name)
             if rs:
-                t += f", {sym} = {VV.joinand(rs)}" + (f", $n$ = {VV.joinand(ns)}" if ns else "")
+                # n printed for a single leg; with two or three legs the sentence names the statistics only
+                t += f", {sym} = {VV.joinand(rs)}" + (f", $n$ = {VV.joinand(ns)}" if ns and len(legs_m) == 1 else "")
             S_ = scorer()
             bar = (f"under the {VV.r2(stab_bar)} stability bar" if (kind == "stab" and m == "R" and stab_bar)
                    else "between the two bars" if (kind == "sep" and raw and all(
@@ -537,8 +539,8 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
     rank_disc = {"PASS": "Ranking enters with its final gate; its place in the structure is as tested above.",
                  "PASS_RETEST_PENDING": "Every Ranking result above is provisional, retest pending: v1.14's final gate "
                                         "needs the $t_5$ retest, and a different final gate is entered by dated addendum.",
-                 "MARGINAL": f"Ranking's place is open{rp}: its {val.vals['R_GATE_SOURCE']} was MARGINAL ({legs_txt['R']}), "
-                             f"so it stands outside every structure verdict here, and its correlations with the included "
+                 "MARGINAL": f"Ranking's place is open{rp}: its {val.vals['R_GATE_SOURCE']} was MARGINAL ({legs_txt['R']}). "
+                             f"It stands outside every structure verdict here, and its correlations with the included "
                              f"parts are descriptive only."
                              + (" Whether it joins the profile is decided by v1.14's final gate after its retest, entered "
                                 "by dated addendum." if r_pending else ""),
@@ -695,9 +697,9 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                       f"{VV.NUMWORD.get(nav, str(nav)).capitalize()} of them stood above chance.")
             val.word("D3_SENTENCE", f"On the {nu} units of the complete-profile set, the effective number of dimensions "
                      f"of the included parts' rank correlations was {pr} of {kword} (D3). The eigenvalues were "
-                     f"{VV.joinand(eig)}, against 95th percentiles of {VV.joinand(p95)} under the within-category "
-                     f"permutation null; {'none was' if nav == 0 else na + (' was' if nav == 1 else ' were')} above "
-                     f"them. {chance}",
+                     f"{VV.joinand(eig)}. The 95th percentiles of the within-category permutation null were "
+                     f"{VV.joinand(p95)}, and {'none' if nav == 0 else VV.NUMWORD.get(nav, na)} of the eigenvalues "
+                     f"{'was' if nav <= 1 else 'were'} above them. {chance}",
                      ["results", "descriptives", "D3_dimensions"],
                      ["D3_PR", "D3_NA", "D3_N"] + [n for n in val.vals if n.startswith(("D3_EIG_", "D3_P95_"))])
         else:
@@ -793,17 +795,18 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
         sens = V["sensitivities"]
         ch = sens.get("verdict_changes") or []
         hs_ch = [c for c in ch if c["test"] in ("H_Structure", "H_PC_N3")]
+        # one short sentence per change (a list of changes in one sentence ran past 45 words with six parts)
         val.word("SENS_SENTENCE", ("No sensitivity analysis changed H\\_Structure or H\\_PC\\_N3." if not hs_ch else
-                                   "Under the sensitivity analyses H\\_Structure or H\\_PC\\_N3 differed in: " + "; ".join(
-                                       f"{sens_label(c['sensitivity'])}, {esc(c['test'])} {c['primary']} $\\rightarrow$ "
-                                       f"{c['under_sensitivity']}" for c in hs_ch) + ". They are listed beside the "
-                                   "verdicts (§3.5); the primary verdicts stand.")
-                 + (" Every other listed difference concerns a single pair or status: " + "; ".join(
-                     f"{sens_label(c['sensitivity'])}, {sens_test(c['test'])} {c['primary']} $\\rightarrow$ "
-                     f"{c['under_sensitivity']}" for c in ch if c not in hs_ch) + "." if len(ch) > len(hs_ch) else ""),
+                                   "Under the sensitivity analyses H\\_Structure or H\\_PC\\_N3 changed as follows; the "
+                                   "changes are listed beside the verdicts (§3.5), and the primary verdicts stand. "
+                                   + " ".join(f"{sens_label(c['sensitivity'])}: {esc(c['test'])} {c['primary']} "
+                                              f"$\\rightarrow$ {c['under_sensitivity']}." for c in hs_ch))
+                 + (" Single pairs or statuses changed as well. " + " ".join(
+                     f"{sens_label(c['sensitivity'])}: {sens_test(c['test'])} {c['primary']} $\\rightarrow$ "
+                     f"{c['under_sensitivity']}." for c in ch if c not in hs_ch) if len(ch) > len(hs_ch) else ""),
                  ["results", "sensitivities", "verdict_changes"])
         # section 10: every verdict change is listed beside the verdict (3.5), in plain words, for the paper and report
-        beside, plain = [], []
+        beside, plain, sc_groups = [], [], {}
         for c in hs_ch:
             sk = c["sensitivity"]
             sv = sens.get(sk) or (sens.get("SC_leave_one_category_out") or {}).get(sk.replace("SC without ", ""), {})
@@ -819,11 +822,21 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                 if s != st["status"].get(m):
                     det.append(f"{VV.NAME[m]} would be {s}")
             what = "H\\_Structure" if c["test"] == "H_Structure" else "H\\_PC\\_N3"
-            beside.append(f"With {SENS_WORDS.get(sens_code(sk), esc(sk))} (sensitivity {sens_label(sk)}) {what} would be "
-                          f"{c['under_sensitivity']}" + (": " + "; ".join(det) if det else "") + ".")
-            plain.append(f"With {SENS_PLAIN.get(sens_code(sk), 'a sensitivity analysis')} the "
-                         + ("result" if c["test"] == "H_Structure" else "Presence and Consistency test")
-                         + f" would be {c['under_sensitivity']}.")
+            if sk.startswith("SC without "):       # leave-one-category-out: one sentence for every category
+                cat = VV.CAT.get(sk.replace("SC without ", ""), esc(sk))
+                sc_groups.setdefault((what, c["under_sensitivity"]), []).append((cat, det))
+            else:
+                beside.append(f"With {SENS_WORDS.get(sens_code(sk), esc(sk))} (sensitivity {sens_label(sk)}) {what} "
+                              f"would be {c['under_sensitivity']}" + (": " + "; ".join(det) if det else "") + ".")
+            p = (f"With {SENS_PLAIN.get(sens_code(sk), 'a sensitivity analysis')} the "
+                 + ("result" if c["test"] == "H_Structure" else "Presence and Consistency test")
+                 + f" would be {c['under_sensitivity']}.")
+            if p not in plain:
+                plain.append(p)
+        for (what, under), cats in sc_groups.items():
+            beside.append(f"With one category left out (sensitivity SC) {what} would be {under} without "
+                          f"{VV.joinand(c_ for c_, _ in cats)}." + "".join(
+                              f" Without {c_}: {'; '.join(d_)}." for c_, d_ in cats if d_))
         flags["SENS_HS_CHANGE"] = bool(beside)
         val.word("SENS_BESIDE", " ".join(beside) + (" The primary result stands." if beside else ""),
                  ["results", "sensitivities", "verdict_changes"], [n for n in val.vals if n.startswith("SB_")])

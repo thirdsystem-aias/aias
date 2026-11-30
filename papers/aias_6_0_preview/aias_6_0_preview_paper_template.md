@@ -138,7 +138,7 @@ Following AIAS 2.0, the parts are reported side by side and no 0--100 composite 
 
 ## 2.7 Descriptives and sensitivity analyses
 
-Descriptives (§10) are the score distributions per part (D1), the full matrix of $\rho_w$ on pairwise-complete sets and on the complete-profile set (D2), and the eigenvalues and effective number of dimensions of that matrix with a parallel analysis (D3). Next come the per-unit profile table (D4) and the bridge (D5). The others are the retests where $t_5$ allows (D6), the search-on profile (D7), the composite check (D8) and the coverage tables (D9). Sensitivities never change a verdict. They are SA without the COI-flagged unit (Declarations), SB uncentred ranks, SC leave one category out, SD every S-test on the complete-profile set, SE without Sentiment, SF Ranking by v1.10's mean normalised position, SG Sentiment from the legacy panel and SH the search-on variants.
+Descriptives (§10) are the score distributions per part (D1), the full matrix of $\rho_w$ on pairwise-complete sets and on the complete-profile set (D2), and the eigenvalues and effective number of dimensions of that matrix with a parallel analysis (D3). Next come the per-unit profile table (D4) and the bridge (D5). The others are the retests where $t_5$ allows (D6), the search-on profile (D7), the composite check (D8) and the coverage tables (D9). Sensitivities never change a verdict. They are SA without the COI-flagged unit (Declarations), SB uncentred ranks, SC leave one category out and SD every S-test on the complete-profile set. SE is without Sentiment, SF Ranking by v1.10's mean normalised position, SG Sentiment from the legacy panel and SH the search-on variants.
 
 ## 2.8 Pre-registration, order of operations and deviations
 
@@ -197,7 +197,7 @@ Sentiment's gate read as UNDETERMINED from v1.11's primary hypotheses, with the 
 {% if S_FALLBACK_PENDING %}
 No Sentiment score on the $t_4$ answers was locked and scored by the data lock, so Sentiment is NOT RUN: it is not on the Preview's panel and enters no structure test. The plan's fallback, v1.11's score on the legacy panel reported beside the profile (sensitivity SG), is pending: {{S_FALLBACK_CAUSE}}. This departs from §3.4 and W2 of the plan ({{DEV_S_REF}}): no legacy-panel reading can be printed. A Sentiment score locked before the paper lock would have entered by dated addendum (§4.4). After it, Sentiment goes to its validated release.
 {% else %}
-No Sentiment score on the $t_4$ answers was locked and scored by the data lock, so Sentiment is not on the Preview's panel: it is reported beside the profile as a separate reading on the legacy panel (v1.11's score at $t_3$; sensitivity SG) and enters no structure test.
+No Sentiment score on the $t_4$ answers was locked and scored by the data lock, so Sentiment is not on the Preview's panel. It is reported beside the profile as a separate reading on the legacy panel (v1.11's score at $t_3$; sensitivity SG) and enters no structure test.
 {% endif %}
 *Exploratory note, dated November 25, 2026 (outside the locked plan): two later Sentiment studies stay outside this Preview's inputs and results. They are v1.20 (a re-scoring of v1.11's judge replies) and v1.21 (a redesigned measure, locked on November 24, 2026, before any $t_5$ answer existed).*
 {% endswitch %}
