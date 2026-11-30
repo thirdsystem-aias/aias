@@ -253,9 +253,9 @@ class TestReviewFixes(unittest.TestCase):
     def test_stage2_marginal_names_every_leg_in_plain_words(self):
         text, val, cases, flags = FILLED["ranking_final_marginal"]
         self.assertIn("Ranking is MARGINAL: v1.14's final gate after its retest was MARGINAL (separation from Presence: "
-                      "H1\\_Sep\\_Presence, $\\rho_w$ = 0.410, $n$ = 70; separation from search-on Presence: "
-                      "H4\\_Sep\\_Presence\\_S1, $\\rho_w$ = 0.460, $n$ = 65; retest stability: "
-                      "H3\\_Retest\\_Reliability, $\\rho$ = 0.420, $n$ = 50, under the 0.50 stability bar)", text)
+                      "H1\\_Sep\\_Presence, $\\rho_w$ = 0.410; separation from search-on Presence: "
+                      "H4\\_Sep\\_Presence\\_S1, $\\rho_w$ = 0.460; retest stability: "
+                      "H3\\_Retest\\_Reliability, $\\rho$ = 0.420, under the 0.50 stability bar)", text)
         self.assertFalse("retest pending" in section(text, "# 3. Results", "# Declarations"))
         self.assertIn("(separation from Presence: H1\\_Sep\\_Presence, $\\rho_w$ = 0.340 (search on) and", text)
         rv = val.vals["REPORT_UNDER_REVIEW"]
