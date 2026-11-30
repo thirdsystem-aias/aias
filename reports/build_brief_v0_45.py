@@ -73,7 +73,7 @@ def load(verdicts: Path, sq_dir: Path):
     hp, hd, hc, hs = H["H_Stab_Presence"], H["H_Stab_Drift"], H["H_Stab_Consistency"], H["H_Stab_Search_Presence"]
     v = Vals()
     k = consts()
-    f2 = lambda x: f"{x:.2f}"
+    f2 = lambda x: f"{x:.2f}".replace("-0.00", "0.00")
     v.put("BAR", f2(k["STAB_CONF"]), "score_v0_45.py STAB_CONF")
     v.put("FALS", f2(k["STAB_FALS"]), "score_v0_45.py STAB_FALS")
     v.put("ONE", "1", "constant: a correlation of 1")
