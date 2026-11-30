@@ -160,13 +160,13 @@ ROOT = Path(__file__).resolve().parents[3]
 PHASE_ID = "AIAS 4.0"
 PREREG_TAG = "aias-4-0-prereg-r1"
 PREREG_PATH = "osf/aias_4_0/prereg/PRE_REGISTRATION_aias_4_0.md"
-# The pre-registration text this scorer implements (N26). PREREG_COMMIT is the lock commit, written in once the tag
-# exists (as AIAS 3.0's scorer pins its own); until then MQ_Lock checks the locked file's git blob against r1's.
+# The pre-registration text this scorer implements (N26). PREREG_COMMIT is the lock commit (written in after the lock,
+# as AIAS 3.0 scorer pins its own); MQ_Lock checks the tag names it and the locked file is r1 git blob.
 PREREG_IMPLEMENTED = {"version": "r1", "path": PREREG_PATH, "branch": "aias-4.0-draft",
                       "text_commit": "f6c022a47b7d6403f1d3806b921142326e5ac6bc",
                       "git_blob": "218e013537b34281fca17610ec060f2c341d5602",
                       "sha256": "caf799185725f905c5de3ecbdaf34ccf5da33478bfe76a46fdf6d5a994ff86de"}
-PREREG_COMMIT = None
+PREREG_COMMIT = "fffb9f860e172361bab3ec415225620e904a76c1"   # tag aias-4-0-prereg-r1 (Sun 2026-11-29 22:30 CT)
 NAN = float("nan")
 
 

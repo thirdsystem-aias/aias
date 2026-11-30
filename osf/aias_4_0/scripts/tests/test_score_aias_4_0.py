@@ -641,6 +641,7 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=Non
     _git(root, "add", "-A")
     _git(root, "commit", "-q", "-m", "lock")
     _git(root, "tag", "-a", cfg["prereg_tag"], "-m", "lock")
+    cfg["prereg_text"]["lock_commit"] = _git(root, "rev-parse", "HEAD")    # the scratch lock, not fffb9f8
     _put(root, cfg["anchor"], json.dumps({"tag": cfg["prereg_tag"], "commit": _git(root, "rev-parse", "HEAD"),
                                           "lock_manifest_sha256": hashlib.sha256(man.encode()).hexdigest()}))
     _git(root, "add", "-A")
@@ -943,6 +944,18 @@ class TestR1Changes(unittest.TestCase):
         self.assertIn("not computed", S._sq_t5_status({"v0.45_sq": None}))
         with self.assertRaises(S.Halt):
             S._sq_t5_status({"v0.45_sq": {"ref": "x"}})
+
+
+class TestPreregCommitPinned(unittest.TestCase):
+    def test_lock_commit_is_fffb9f8_and_another_commit_refuses(self):
+        self.assertEqual(S.PREREG_COMMIT, "fffb9f860e172361bab3ec415225620e904a76c1")
+        self.assertEqual(S.CONFIG["prereg_text"]["lock_commit"], S.PREREG_COMMIT)
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d)
+            cfg["prereg_text"]["lock_commit"] = S.PREREG_COMMIT     # the scratch tag names another commit
+            with self.assertRaises(S.Refused) as cm:
+                S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertIn("MQ_Lock", str(cm.exception))
 
 
 class TestN27T5Mentions(unittest.TestCase):
