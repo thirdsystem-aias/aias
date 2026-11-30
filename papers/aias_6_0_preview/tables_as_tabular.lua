@@ -50,7 +50,7 @@ function Table(tbl)
   local narrow_w, wide_sum = 0, 0
   for i = 1, ncol do
     if wide and maxlen[i] > 24 then wide_sum = wide_sum + math.min(maxlen[i], 70)
-    else narrow_w = narrow_w + (math.max(maxlen[i], 4) + 2) * 0.0106 end
+    else narrow_w = narrow_w + (math.max(maxlen[i], 4) + 2) * 0.0100 end
   end
   local spec = {}
   for i, cs in ipairs(tbl.colspecs) do
@@ -65,7 +65,8 @@ function Table(tbl)
     else spec[i] = 'l' end
   end
   -- [H]: a table stays where the text puts it (no table floating into the middle of a sentence)
-  local out = {'\\begin{table}[H]', '\\centering', '\\small'}
+  -- single line spacing inside tables (the body is set at 1.36), so a table placed here more often fits the page
+  local out = {'\\begin{table}[H]', '\\centering', '\\small', '\\setstretch{1.05}'}
   local cap = render(tbl.caption.long)
   if cap ~= '' then table.insert(out, '\\caption{' .. cap .. '}') end
   table.insert(out, '\\resizebox{\\ifdim\\width>\\linewidth\\linewidth\\else\\width\\fi}{!}{%')
