@@ -145,7 +145,7 @@ FINDINGS = [
          "advance ({{v:thresholds.decay_rho}}). On the older models alone it was "
          "{{v:sensitivity.S-Arm.legacy.H_Decay.rho}} (we ran this only as a check).",
          "Most departed brands are never named at all, so the pattern rests on {{v:H_Decay.pairs_present}} of "
-         "{{v:H_Decay.pairs}} pairs. The newest models named too few to test. The data show a link, not its cause.",
+         "{{v:H_Decay.pairs}} pairs. The newest models named too few to test. The data show a link; they don't show its cause.",
      ]},
     {"verdict": "{{v:H_Flag.verdict}}",
      "title": "Asked, the models say the brand is gone",

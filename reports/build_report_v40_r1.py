@@ -82,7 +82,7 @@ def build(output: Path, code: str) -> dict:
     fd, base_pdf = tempfile.mkstemp(suffix=".pdf", prefix="v40_r1_base_")
     os.close(fd)
     c = Canvas(base_pdf, pagesize=(t.page_w, t.page_h), initialFontName=L.font_name("Regular"))
-    c.setTitle(f"{C.TITLE} — AIAS™ v0.40")
+    c.setTitle(f"{C.TITLE}: AIAS™ v0.40")  # r3: no em dash (book voice guide v1.4)
     c.setAuthor("Pablo Ulpiano González Castro")
     c.setSubject(RC.pdf_subject(code, PDF_SUBJECT))
     c.setKeywords(RC.pdf_keywords(code, "Third System", "AIAS v0.40", t.website))
