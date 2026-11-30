@@ -283,10 +283,12 @@ class TestReviewFixes(unittest.TestCase):
         self.assertIn("Grounding's Paper A gate was UNDETERMINED, with the data cause: ", text)
 
     def test_deviations_entries_counted_and_sentiment_entry_named(self):
-        base = FP.DEVIATIONS.read_text(encoding="utf-8")
+        filed = FP.DEVIATIONS.read_text(encoding="utf-8")
         txt, basis, info = FP.deviations_text(FP.DEVIATIONS)
-        self.assertEqual(info["n"], 0)
-        self.assertIn("no entries after it", txt)
+        self.assertEqual((info["n"], info["sentiment"]), (7, 1))      # Entries 1-7 filed 2026-11-30
+        self.assertIn("seven entries after it (Entries 1–7)", txt)
+        base = filed.split("\n## Entry 1 ")[0]                        # the locked text (C2: an unchanged prefix)
+        self.assertNotIn("## Entry 1", base)
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "DEVIATIONS.md"
             p.write_text(base + "\n## Entry 1 — ex post (2026-11-25): Sentiment's legacy-panel reading not delivered\n\n"
