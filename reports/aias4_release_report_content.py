@@ -13,7 +13,7 @@ Register rules applied: one chart per finding, and a chart title says what is pl
 paraphrases its finding's title (CLAUDE.md, Nov 9, 2026); the employer and its affiliates are not named (the
 small-print COI carries every item of the paper's Declarations in employer-neutral words, as the AIAS 3.0 draft);
 AI-use statement verbatim; no held study.
-Builder (to fork after the data lock, not before): the AIAS 3.0 report builder once it exists, else
+Builder (to fork after the data lock and never before): the AIAS 3.0 report builder once it exists, else
 reports/build_report_aias6_preview.py with reports/ts_layout.py, reports/small_print.py and reports/report_code.py
 from branch preview-6.0-draft.
 """

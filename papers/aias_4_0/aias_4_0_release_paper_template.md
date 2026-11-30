@@ -64,7 +64,7 @@ Section 3 sets out the corpus, the four scores and the tests; Section 4 gives th
 
 # 2. Theoretical positioning
 
-AIAS reports each component as its own score and adds a combined score only if one passes its pre-registered tests (AIAS 2.0). A new component has to add information to the components already released, taken together and not only one at a time: a part can be separate from each earlier part and still be predictable from their combination. This release applies that test, in the form the AIAS 6.0 Preview locked for its own structure analysis, to {{X:PART}} against Presence, Consistency and Coverage.
+AIAS reports each component as its own score and adds a combined score only if one passes its pre-registered tests (AIAS 2.0). A new component has to add information to the components already released, taken together as well as one at a time: a part can be separate from each earlier part and still be predictable from their combination. This release applies that test, in the form the AIAS 6.0 Preview locked for its own structure analysis, to {{X:PART}} against Presence, Consistency and Coverage.
 
 # 3. Corpus, scores and tests
 
