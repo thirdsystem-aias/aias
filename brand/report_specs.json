@@ -2255,9 +2255,8 @@
         "website": {
           "path": "files/reports/v40_leaders_challengers_ghosts_report.pdf",
           "sha256": "c47d971a4d0b45fcb515cd9f49b05433e136664b54e2ad4782430621a5d75d7e",
-          "since": null,
-          "site_commit": null,
-          "note": "on branch v0.40-site-launch-rebased (byte-identical), goes live with the Monday Nov 30 launch push; since and site_commit filled then"
+          "since": "2026-11-30",
+          "site_commit": "77f3052"
         },
         "status": "current",
         "held": false
