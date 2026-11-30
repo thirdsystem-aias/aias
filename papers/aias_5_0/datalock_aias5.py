@@ -26,7 +26,7 @@ sys.path.insert(0, str(HERE))
 import tokens_aias5 as T  # noqa: E402
 
 PREREG_LOCKED = None          # set to the 5.0 lock commit when the pre-registration is locked
-NUM = {3: "three", 4: "four", 5: "five"}
+NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five"}
 FACT_KEYS = ("PREREG_ID", "PREREG_TAG", "PREREG_DATE", "DATA_LOCK_TAG", "DEVIATIONS_COUNT", "T6_PREREG_ID",
              "T6_PANEL_SENTENCE", "MONTH", "REPORT_CODE", "COVER_IMAGE", "DEPOSIT", "PRED_SNAP_SENTENCE",
              "KEEPA_SENTENCE", "DISC_SENTENCE", "LABELS_SENTENCE")
@@ -37,6 +37,16 @@ UPDATE_KEYS = ("PAPER_PAGES", "REPORT_PAGES", "REPORT_FILE", "ABSTRACT_VERBATIM"
 def r3(x):
     s = f"{float(x):.3f}"
     return "0.000" if s == "-0.000" else s
+
+
+def count_values(k):
+    """The score count in words (STILL_NEEDS D1), from the number of scored parts: titles, headings and copy read
+    these tokens, so a four-score release prints "Four" where a five-score one prints "Five"."""
+    if k not in (4, 5):
+        raise SystemExit(f"REFUSED: {k} scored parts; 5.0 has four or five")
+    later = k - 3
+    return {"N_SCORES": NUM[k], "N_SCORES_CAP": NUM[k].capitalize(), "N_OTHERS": NUM[k - 1],
+            "N_LATER_PARTS": ("one more part" if later == 1 else f"{NUM[later]} more parts")}
 
 
 def class_of(dis, stab):
@@ -129,6 +139,7 @@ def lock(outputs, facts, fig_dir, synthetic, t6=None):
     vals["PAPER_STATUS_LEAD"] = f"Built after the release's data lock ({vals['DATA_LOCK_TAG']})."
     vals.update(CLASS=cls, PART4_NAME=meta["aias4_part"], PART5_NAME=meta["part5"] or "no new part")
     names = dict(zip(meta["parts"], meta["part_names"]))
+    vals.update(count_values(len(names)))
     P, C = stab["legs"]["P"], stab["legs"]["C"]
     vals.update(T6_PRES_RHO=r3(P["rho_t4_t6"]), T6_PRES_N=str(P["n"]), T6_PRES_V=P["verdict"],
                 T6_CONS_RHO=r3(C["rho_t4_t6"]), T6_CONS_V=C["verdict"], T6_DRIFT_V=stab["drift"],

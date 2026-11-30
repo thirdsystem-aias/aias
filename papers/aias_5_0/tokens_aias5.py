@@ -175,6 +175,13 @@ PENDING = {
     "PART4_NAME": ("I4_aias4", "the part AIAS 4.0 released", "part name"),
     "PART5_NAME": ("I3_part_third", "the part that passed third", "part name"),
     "PART5_SENTENCE": ("I3_part_third", "gate verdict -> I0 sentence", "how the third part passed"),
+    # The score count (STILL_NEEDS D1): written by datalock_aias5.py from the number of scored parts, so a four-score
+    # release (only one of Grounding and Sentiment passed) never prints "five".
+    "N_SCORES": ("I3_part_third", "len(parts) as a word, lower case (datalock_aias5.py)", "'four' or 'five'"),
+    "N_SCORES_CAP": ("I3_part_third", "len(parts) as a word, capitalised (datalock_aias5.py)", "'Four' or 'Five'"),
+    "N_OTHERS": ("I3_part_third", "len(parts) - 1 as a word (datalock_aias5.py)", "'three' or 'four'"),
+    "N_LATER_PARTS": ("I3_part_third", "parts after Coverage, len(parts) - 3 (datalock_aias5.py)",
+                      "'one more part' or 'two more parts'"),
     "T6_PREREG_ID": ("I1_t6_prereg", "OSF Registries DOI of t6", "registration"),
     "T6_PRES_RHO": ("I2_t6_scored", "H_Stab3m_Presence.rho (3 decimals)", "t4 -> t6 Presence rho"),
     "T6_PRES_N": ("I2_t6_scored", "H_Stab3m_Presence.n", "brands"),

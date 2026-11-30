@@ -62,6 +62,26 @@ class DataLock(unittest.TestCase):
         self.assertFalse(doc["flags"]["PART5_PRESENT"])
         self.assertTrue(doc["values"]["PART5_SENTENCE"].startswith("No third part"))
 
+    def test_score_count_comes_from_the_scored_parts(self):
+        """STILL_NEEDS D1: titles and copy print the count of scored parts, never a fixed "five"."""
+        g5, _ = DL.lock(self.g5, FACTS, "/tmp/figs", True)
+        self.assertEqual(len(g5["parts"]), 5)
+        self.assertEqual({k: g5["values"][k] for k in ("N_SCORES", "N_SCORES_CAP", "N_OTHERS", "N_LATER_PARTS")},
+                         {"N_SCORES": "five", "N_SCORES_CAP": "Five", "N_OTHERS": "four",
+                          "N_LATER_PARTS": "two more parts"})
+        for case in ("G4", "F4"):
+            doc, _ = DL.lock(outputs(case), FACTS, "/tmp/figs", True)
+            self.assertEqual(len(doc["parts"]), 4, case)
+            self.assertEqual({k: doc["values"][k] for k in ("N_SCORES", "N_SCORES_CAP", "N_OTHERS", "N_LATER_PARTS")},
+                             {"N_SCORES": "four", "N_SCORES_CAP": "Four", "N_OTHERS": "three",
+                              "N_LATER_PARTS": "one more part"}, case)
+            text, _ = __import__("build_aias5").fill(
+                (HERE.parent / "aias_5_0_release_paper_template.md").read_text(encoding="utf-8"), "final", doc)
+            self.assertIn('title: "Four Parts of AI Availability, Validated', text, case)
+            self.assertNotRegex(text, r"\b[Ff]ive (?:scores|parts|Parts)\b", case)
+        with self.assertRaises(SystemExit):
+            DL.count_values(3)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=1)

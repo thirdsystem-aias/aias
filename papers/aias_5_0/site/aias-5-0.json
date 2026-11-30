@@ -7,8 +7,8 @@
     "id": "AIAS 5.0",
     "date": "{{P:MONTH}}",
     "type": "Synthesis",
-    "title": "Five Readings, Tested",
-    "topic": "Five categories, the newest models, five scores validated",
+    "title": "{{P:N_SCORES_CAP}} Readings, Tested",
+    "topic": "Five categories, the newest models, {{P:N_SCORES}} scores validated",
     "report": "files/reports/{{P:REPORT_FILE}}",
     "reportPages": "{{P:REPORT_PAGES}}",
     "reportCode": "{{P:REPORT_CODE}}",
@@ -23,7 +23,7 @@
     "_rule": "content/plain.json: found and short are drawn only from the paper's abstract as published; these drafts are re-derived from it at hand-off and checked against it.",
     "found": "{{P:REPORT_HEADLINE}}",
     "short": [
-      "AIAS 5.0 is the last validated release. It adds {{P:PART5_NAME}} to Presence, Consistency, Coverage and {{P:PART4_NAME}}, and tests the five scores together: {{P:CAL_COMPOSITE_SENTENCE}}",
+      "AIAS 5.0 is the last validated release. It adds {{P:PART5_NAME}} to Presence, Consistency, Coverage and {{P:PART4_NAME}}, and tests the {{P:N_SCORES}} scores together: {{P:CAL_COMPOSITE_SENTENCE}}",
       "Asked the same questions three months apart, the same models kept the brand order by Presence at a rank correlation of {{P:T6_PRES_RHO}}. {{P:PRED_S2_SENTENCE}}"
     ]
   },
@@ -31,7 +31,7 @@
     "_rule": "scripts/methodology_data.py LEDGER: tests from the deposited verdict files, verdict words unchanged. The release's own verdict files do not exist yet.",
     "verdict_files": ["osf/aias_5_0/outputs/aias_5_0_calibration.json", "osf/aias_5_0/outputs/aias_5_0_dissociation.json"],
     "rows": [
-      {"test": "Release dissociation (five scores)", "verdict": "{{P:DIS_VERDICT}}"},
+      {"test": "Release dissociation ({{P:N_SCORES}} scores)", "verdict": "{{P:DIS_VERDICT}}"},
       {"test": "Presence over three months", "verdict": "{{P:T6_PRES_V}}"},
       {"test": "Consistency over three months", "verdict": "{{P:T6_CONS_V}}"},
       {"test": "Drift beyond run-to-run noise", "verdict": "{{P:T6_DRIFT_V}}"},
@@ -40,14 +40,14 @@
     ]
   },
   "page_lines": {
-    "in_short_head": "AIAS 5.0: five scores, validated",
+    "in_short_head": "AIAS 5.0: {{P:N_SCORES}} scores, validated",
     "report_download": "Report · PDF, {{P:REPORT_PAGES}} pages · {{P:REPORT_CODE}}",
     "data_line": "Registration {{P:PREREG_ID}}; plan, scorer, outputs and deviations record: {{P:DEPOSIT}}. Earlier records: osf.io/ec6wh."
   },
   "keeps_up": {
     "_rule": "CLAUDE.md step 7 (Nov 11): every page whose wording the release confirms, changes or replaces, words and numbers only from the published paper; claude/messaging-standard.md decides names and status wording. Each changed line gets a Claims Register row.",
     "pages": [
-      "Home: status line and findings (five published scores, validated)",
+      "Home: status line and findings ({{P:N_SCORES}} published scores, validated)",
       "Methodology: 'Where the score stands today', 'What comes next', the status chips of the two parts released in AIAS 4.0 and 5.0, the versions list",
       "The idea, About, the tools, the sample diagnostic: any 'three published scores' or 'planned' line",
       "claude/messaging-standard.md status line"

@@ -20,11 +20,11 @@ REPORT_CODE = "{{P:REPORT_CODE}}"   # Pablo's call
 TIER = 1                            # CLAUDE.md: Tier 1 Flagship includes the AIAS 3.0 to 5.0 releases
 COVER = "{{P:COVER_IMAGE}}"         # photo library: the AIAS 5.0 image is "Round atrium" (claude/photo-library-v2-prompt.md)
 
-TITLE = "Five Readings, Tested"     # working title; Pablo's call
-DECK = "AIAS™ 5.0, the final validated release: five scores, tested together, over time and against later demand"
+TITLE = "{{P:N_SCORES_CAP}} Readings, Tested"     # working title; Pablo's call
+DECK = "AIAS™ 5.0, the final validated release: {{P:N_SCORES}} scores, tested together, over time and against later demand"
 
 STANDFIRST = [
-    "AIAS™ 5.0 completes the measurement. It adds {{P:PART5_NAME}} and asks of all five scores what a measure "
+    "AIAS™ 5.0 completes the measurement. It adds {{P:PART5_NAME}} and asks of all {{P:N_SCORES}} scores what a measure "
     "needs beyond being separate: do they hold over three months, and do they say anything about where demand goes "
     "next? {{P:REPORT_HEADLINE}}",
 ]
@@ -34,7 +34,7 @@ GLANCE_NUMBERS = [
      "label": "Rank correlation of Presence with itself three months later",
      "source": "{{P:T6_PRES_N}} brands"},
     {"value": "{{P:DIS_N}}", "unit": "",
-     "label": "Brands rated on all five scores",
+     "label": "Brands rated on all {{P:N_SCORES}} scores",
      "source": "of {{L:cov.units}} brands in five categories"},
     {"value": "{{L:t5.calls}}", "unit": "",
      "label": "Questions asked of the models in each wave",
@@ -49,7 +49,7 @@ MEASURED = ("Three models, the newest flagship of three providers at the first w
 SUMMARY = [
     "AIAS™ describes how AI answers treat a brand in parts, each its own score from 0 to 100: how often AI names "
     "the brand (Presence), how evenly different models name it (Consistency), across how many buying situations "
-    "(Coverage), and two more parts released after them.",
+    "(Coverage), and {{P:N_LATER_PARTS}} released after them.",
     "{{P:REPORT_HEADLINE}} {{P:CAL_COMPOSITE_SENTENCE}}",
 ]
 
@@ -58,7 +58,7 @@ INTRO_LEAD = ("A score earns its place by being separate from the others. It ear
 
 INTRO = [
     "Every part of AIAS passed its own pre-set test before it was released. This release asks the remaining "
-    "questions of the whole set: how the five scores sit together, whether they hold over three months on the same "
+    "questions of the whole set: how the {{P:N_SCORES}} scores sit together, whether they hold over three months on the same "
     "models, and whether they say anything about where people's searches went next.",
     "{{P:PART5_SENTENCE}}.",
 ]
@@ -79,7 +79,7 @@ CHARTS = {
         "data": "{{P:FIG_CALIBRATION}}"},
     "report_fig_02_five_scores.pdf": {
         "title": "Rank correlations within category for every pair of scores",
-        "subtitle": "{{P:DIS_N}} brands rated on all five",
+        "subtitle": "{{P:DIS_N}} brands rated on all {{P:N_SCORES}}",
         "data": "{{P:FIG_DISSOCIATION}}"},
     "report_fig_03_stability.pdf": {
         "title": "Brand ranks in November against the same ranks in February",
@@ -125,7 +125,7 @@ SCORED_HEAD = "The pre-set tests, scored"
 SCORED_INTRO = ("Each test, its bar and the wording of every possible headline were registered before the data they "
                 "read. Results use the pre-set words and were computed once by the locked scoring scripts.")
 SCORED_ROWS = [
-    {"row": ["01", "The five scores, calibrated and compared on the same brands", "{{P:DIS_VERDICT}}"]},
+    {"row": ["01", "The {{P:N_SCORES}} scores, calibrated and compared on the same brands", "{{P:DIS_VERDICT}}"]},
     {"row": ["02", "Presence keeps its brand order over three months", "{{P:T6_PRES_V}}"]},
     {"row": ["03", "Consistency keeps its brand order over three months", "{{P:T6_CONS_V}}"]},
     {"row": ["04", "No change beyond run-to-run noise", "{{P:T6_DRIFT_V}}"]},
