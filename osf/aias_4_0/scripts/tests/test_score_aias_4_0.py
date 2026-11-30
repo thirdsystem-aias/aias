@@ -18,6 +18,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from collections import Counter
 from pathlib import Path
 
 import numpy as np
@@ -454,8 +455,41 @@ def _blob(b):
 PREREG_TEXT = "synthetic pre-registration (r1 stand-in)\n"
 
 
+# score_v0_45.score() unit-table columns, in its order (pis for t4 S0, t4 S1, t5 S0, t5 S1; phis; P)
+V45_COLUMNS = ["substrate", "brand", "pi_t4_S0", "pi_t4_S1", "pi_t5_S0", "pi_t5_S1", "phi_t4_S0",
+               "phi_partition_t4_S0", "phi_t5_S0", "phi_partition_t5_S0", "P_t4_S0", "P_t5_S0"]
+
+
+def make_t5_calls(rng, keys, first_call=None, served_mismatch=0):
+    """Synthetic t5 Phase B calls (N3, S0 and S1, runs 1-3, six frames per substrate) and their coded rows
+    (v0.42 coder columns). served_mismatch: that many S0 calls served by another model ID (excluded by N27's rule)."""
+    by_sub = {}
+    for c, b in keys:
+        by_sub.setdefault(c, []).append(b)
+    raw, coded, i = [], {s: [] for s in S.SUBSTRATES_V13}, 0
+    start = first_call or "2099-01-01T00:00:00Z"     # after any test's tag unless a test sets it
+    for c, brands in by_sub.items():
+        for m in N3:
+            for cond in ("S0", "S1"):
+                for run in (1, 2, 3):
+                    for f in range(6):
+                        i += 1
+                        cid = f"t5-{i}"
+                        served = m if not (served_mismatch and cond == "S0" and i % 97 == 0) else m + "-other"
+                        if served != m:
+                            served_mismatch -= 1
+                        raw.append({"call_id": cid, "condition": cond, "phase": "B", "model_requested": m,
+                                    "served_model": served, "status": "ok", "text": "an answer", "run": run,
+                                    "substrate": SUB13[c], "started_utc": start})
+                        for b in brands:
+                            coded[SUB13[c]].append([cid, c, b, m, cond, run, f"p{f}", f"f{f}",
+                                                    int(rng.uniform() < 0.25)])
+    return raw, coded
+
+
 def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=None, cov_shr_tamper=False,
-              t5_first_call=None, lock_text=PREREG_TEXT, late_stage1=False):
+              t5_first_call=None, lock_text=PREREG_TEXT, late_stage1=False, t5_served_mismatch=0,
+              t5_pi_tamper=False):
     """Scratch repository: synthetic t4 S1 answers, v1.13-style verdicts computed with v1.13's own functions, v1.12 /
     AIAS 3.0 / v0.45 / v1.22 files with the configured paths, a locked pre-registration tag and anchor."""
     root = Path(tmp)
@@ -560,17 +594,29 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=Non
         "gate": {"verdict": "MARGINAL"},
         "stage_C2": {"coverage": {"H6_Sep_Coverage": V13.sep_verdict([leg]), "leg": leg}}}, default=str))
     # t5: v0.45 unit table, v1.22's HB2 file, g / o at t5, G*_pool
+    # v0.45 writes its unit table in score_v0_45.score()'s columns (no mention count, N27); its coded t5 Phase B
+    # tables and raw calls are what the mention count is derived from
+    t5_raw, t5_coded = make_t5_calls(rng, keys, t5_first_call, served_mismatch=t5_served_mismatch)
+    _put(root, cfg["v0.45"]["t5_raw"], "".join(json.dumps(r) + "\n" for r in t5_raw))
+    for s in S.SUBSTRATES_V13:
+        _put(root, f"{cfg['v0.45']['coded_dir']}/{s}_phase_b.csv", _csv(hdr, t5_coded[s]))
+    excl5, _ = S.V12.t4_excluded(t5_raw)
+    rows5 = [dict(zip(hdr, r), run=int(r[5])) for s in t5_coded.values() for r in s]
+    k5, a5 = S.V12.t4_counts(rows5, excl5)
+    pi5 = S.V12.pi_hat_t4(k5, a5, keys)
+    if t5_pi_tamper:
+        pi5[keys[0]] = (pi5[keys[0]] if math.isfinite(pi5[keys[0]]) else 0.0) + 0.01
     rows45, rows_g5, rows_go, rows_pool = [], [], [], []
     for (c, b) in keys:
         st = stats[(SUB13[c], b)]
-        rows45.append([c, b, _fmt(P[(c, b)] + rng.normal() * 3), _fmt(rng.uniform(0, 9)),
-                       "defined" if rng.uniform() < 0.8 else "zero", int(rng.integers(0, 30))])
+        p5 = pi5[(c, b)]
+        rows45.append([c, b, "", "", _fmt(p5 if math.isfinite(p5) else None), "", "", "", _fmt(rng.uniform(0, 9)),
+                       "defined" if rng.uniform() < 0.8 else "zero", _fmt(P[(c, b)]),
+                       _fmt(P[(c, b)] + rng.normal() * 3)])
         rows_g5.append([c, b, _fmt(st["G_star"] if st["rated"] else None)])
         rows_go.append([c, b, st["g"], st["o"] if st["o"] is not None else ""])
         rows_pool.append([c, b, _fmt(st["G_star"] if st["g"] >= 3 and st["G_star"] is not None else None)])
-    c45 = cfg["v0.45"]["columns"]
-    _put(root, cfg["v0.45"]["unit_table"], _csv(["substrate", "brand", c45["P"], c45["phi"], c45["partition"],
-                                                 c45["mentions"]], rows45))
+    _put(root, cfg["v0.45"]["unit_table"], _csv(V45_COLUMNS, rows45))
     _put(root, cfg["v1.22"]["g_star_t5"], _csv(["substrate", "brand", "value"], rows_g5))
     _put(root, cfg["v1.22"]["g_stats_t5"], _csv(["substrate", "brand", "g", "o"], rows_go))
     _put(root, cfg["v1.22"]["g_star_pool"], _csv(["substrate", "brand", "value"], rows_pool))
@@ -582,8 +628,6 @@ def make_repo(tmp, gb="PASS", class30="A", tamper_gstar=False, seed=3, procs=Non
         _put(root, cfg["v1.22"]["stage1"], stage1)
     _put(root, cfg["preview"]["results"], json.dumps({"K": ["P", "C", "Cov"], "descriptive_marginal_pairs": {
         "PxG": {"rho": 0.2, "n": 40, "verdict": "CONFIRMED"}, "CovxG": {"rho": -0.3, "n": 33, "verdict": "MARGINAL"}}}))
-    if t5_first_call:
-        _put(root, cfg["v0.45"]["t5_raw"], json.dumps({"call_id": "t5-1", "started_utc": t5_first_call}) + "\n")
     _git(root, "add", "-A")
     _git(root, "commit", "-q", "-m", "synthetic inputs")
     _git(root, "tag", "inputs")
@@ -899,6 +943,49 @@ class TestR1Changes(unittest.TestCase):
         self.assertIn("not computed", S._sq_t5_status({"v0.45_sq": None}))
         with self.assertRaises(S.Halt):
             S._sq_t5_status({"v0.45_sq": {"ref": "x"}})
+
+
+class TestN27T5Mentions(unittest.TestCase):
+    """C*_t5's mention count is derived from v0.45's coded t5 tables (v0.45 writes no t5_mentions_N3_S0)."""
+
+    def test_unit_table_has_v045_columns_only_and_count_is_derived(self):
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d, t5_served_mismatch=4)
+            rd = S.P6.Reader(root)
+            head = rd.rows(cfg["v0.45"]["ref"], cfg["v0.45"]["unit_table"])[0]
+            self.assertEqual(list(head), V45_COLUMNS)
+            self.assertNotIn("t5_mentions_N3_S0", head)
+            t5 = S.read_t5(rd, cfg)
+            raw = [json.loads(x) for x in rd.text("inputs", cfg["v0.45"]["t5_raw"]).splitlines() if x.strip()]
+            bad = {r["call_id"] for r in raw if r["served_model"] != r["model_requested"]}
+            self.assertTrue(0 < len(bad) <= 4)       # mismatched served IDs exist and are excluded below
+            want = Counter()
+            for r in S.read_coded_b(rd, "inputs", cfg["v0.45"]["coded_dir"]):
+                if r["condition"] == "S0" and r["call_id"] not in bad:
+                    want[(r["substrate"], r["brand"])] += int(r["mentioned"])
+            rows = {(r["substrate"], r["brand"]): r for r in rd.rows("inputs", cfg["v0.45"]["unit_table"])}
+            for k, v in t5.items():
+                self.assertEqual(v["mentions5"], want[k])
+                r = rows[k]
+                self.assertEqual(v["C5"], S.c_star_t5(S._num(r["phi_t5_S0"]), r["phi_partition_t5_S0"], want[k]))
+            cal = S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertEqual(len(cal["candidates"]), 8)
+
+    def test_pi_mismatch_halts_before_any_statistic(self):
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d, t5_pi_tamper=True)
+            with self.assertRaises(S.Halt) as cm:
+                S.run("calibration", root, cfg, n_perm=10, n_boot=10)
+            self.assertIn("N27", str(cm.exception))
+            self.assertFalse((root / cfg["out_dir"] / cfg["out_names"]["calibration"]).exists())
+
+    def test_missing_coded_tables_halt(self):
+        with tempfile.TemporaryDirectory() as d:
+            root, cfg = make_repo(d)
+            cfg["v0.45"]["coded_dir"] = "osf/v45/data/not_there"
+            with self.assertRaises(S.Halt) as cm:
+                S.read_t5(S.P6.Reader(root), cfg)
+            self.assertIn("coded t5 Phase B tables", str(cm.exception))
 
 
 if __name__ == "__main__":

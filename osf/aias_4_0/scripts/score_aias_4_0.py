@@ -124,6 +124,15 @@ at r0; N5, N7, N10, N11, N13-N15 were rewritten at r1, N17-N26 added at r1 (sect
  N25 Candidate names: "<form> | <Coverage input> | G* <low-count rule>", e.g. "ADD4 | Cov* | G* FLOOR".
  N26 PREREG_IMPLEMENTED (version, text commit, git blob, SHA-256) is written into every output; MQ_Lock compares the
      pre-registration at the tag with its git blob.
+ N27 (after the lock; rehearsal of 2026-11-29) C*_t5's mention count. Section 4.5 reads "C*_S0,t5" and section 3
+     defines C* as AIAS 3.0's released C* = v1.12's C_star_comparator (v1.12 section 2.6: rated only with >= 6 N3 S0
+     Phase B recall mentions); K3_4 names the same count at t4. v0.45's unit table (score_v0_45.score) writes
+     pi_t5_S0, phi_t5_S0 and phi_partition_t5_S0 but no mention count, so the count is derived, not read: v1.12's
+     own rule (comparators_t4: S0, the N3 models, runs 1-3, coded Phase B `mentioned`, calls outside the design or
+     with another served ID excluded by t4_excluded) applied to v0.45's coded t5 tables and raw calls at v0.45's
+     scored ref. Check: pi_hat recomputed from the same counts (V12.pi_hat_t4) must equal v0.45's pi_t5_S0 for
+     every unit within 1e-9 (R1 (b)), so the counts come from v0.45's own analysis set; otherwise the run halts.
+     No rule, floor or band changes.
 """
 from __future__ import annotations
 
@@ -338,8 +347,11 @@ CONFIG = {
     # t5 P and C* for the selection (section 4.5) [pre-run: v0.45's scored commit; columns checked at read]
     "v0.45": {"ref": "v0.45-scored", "unit_table": "osf/v45/v45_unit_table.csv",              # [pre-run]
               "verdicts": "osf/v45/v45_verdicts.json", "t5_raw": "osf/v45/data/t5_raw.jsonl",   # MQ_PreT5
+              # N27: v0.45 writes no mention count; t5's N3 S0 recall mentions are counted from its coded
+              # Phase B tables with v1.12's comparator rule, and checked against its pi_t5_S0
+              "coded_dir": "osf/v45/data/coded",                                                  # [pre-run]
               "columns": {"P": "P_t5_S0", "phi": "phi_t5_S0", "partition": "phi_partition_t5_S0",
-                          "mentions": "t5_mentions_N3_S0"}},                                  # [pre-run]
+                          "pi": "pi_t5_S0"}},                                                 # [pre-run]
     # S-Q at t5 for section 4.5 (v0.45 Entry 2, quotes_v0_45.py --t5); None = not supplied -> "not computed"
     "v0.45_sq": None,                                                                          # [pre-run]
     # G4 (section 5.4) [pre-run: the Preview's data-lock ref]
@@ -1165,6 +1177,31 @@ def c_star_t5(phi, partition, mentions):
     return None
 
 
+def t5_mentions(rd, s45: dict, keys) -> tuple[dict, dict]:
+    """N27: t5's N3 S0 recall mentions per unit, by v1.12's comparator rule (score_v1_12.comparators_t4, the rule
+    that defines C*'s ">= 6 N3 S0 Phase B mentions"): coded Phase B rows of v0.45's t5 tables, condition S0, the N3
+    models (V12.T4_N3), runs 1-3, calls outside the design or with another served ID excluded (V12.t4_excluded on
+    t5's raw calls). Returns (mentions, pi_hat) with pi_hat = V12.pi_hat_t4 on the same counts."""
+    raw = rd.text(s45["ref"], s45["t5_raw"])
+    excl, _window = V12.t4_excluded([json.loads(line) for line in raw.splitlines() if line.strip()])
+    coded = read_coded_b(rd, s45["ref"], s45["coded_dir"])
+    if not coded:
+        raise Halt(f"v0.45's coded t5 Phase B tables {s45['ref']}:{s45['coded_dir']}/v19..v23_phase_b.csv are "
+                   "missing (N27: t5's mention count is counted from them) [pre-run]")
+    rows = []
+    for r in coded:
+        r = dict(r)
+        r["run"] = int(r["run"])
+        rows.append(r)
+    ment = Counter()
+    for r in rows:
+        if r["condition"] == "S0" and r["model"] in V12.T4_N3 and r["call_id"] not in excl and r["run"] in V12.RUNS:
+            ment[(r["substrate"], r["brand"])] += int(r["mentioned"])
+    k, ans = V12.t4_counts([r for r in rows if r["model"] in V12.T4_N3], excl)
+    pi = V12.pi_hat_t4(k, ans, list(keys))
+    return {u: int(ment[u]) for u in keys}, pi
+
+
 def read_t5(rd, cfg: dict) -> dict:
     s45, s22 = cfg["v0.45"], cfg["v1.22"]
     rows = rd.rows(s45["ref"], s45["unit_table"])
@@ -1172,12 +1209,24 @@ def read_t5(rd, cfg: dict) -> dict:
     miss = [c for c in col.values() if rows and c not in rows[0]]
     if not rows or miss:
         raise Halt(f"v0.45's unit table {s45['ref']}:{s45['unit_table']} lacks columns {miss or list(col.values())} "
-                   "(section 4.5 needs P_t5 and C*_t5 with its mention count) [pre-run]")
+                   "(section 4.5 needs P_t5 and C*_t5) [pre-run]")
+    keys = [(r["substrate"], r["brand"]) for r in rows]
+    ment, pi = t5_mentions(rd, s45, keys)
+    bad = []
+    for r in rows:     # the count's analysis set must be v0.45's own: its pi_t5_S0 reproduces (R1 (b), 1e-9)
+        k = (r["substrate"], r["brand"])
+        want, got = _num(r.get(col["pi"])), pi.get(k)
+        got = got if _f(got) else None
+        if (want is None) != (got is None) or (want is not None and abs(want - got) > SCORE_TOL):
+            bad.append(f"{k}: pi_t5_S0 {want} vs counted {got}")
+    if bad:
+        raise Halt(f"N27: t5 mention counts do not reproduce v0.45's pi_t5_S0 for {len(bad)} units "
+                   f"(e.g. {bad[:3]}); the analysis set differs from v0.45's, so C*_t5's rating floor is not read")
     out = {}
     for r in rows:
         k = (r["substrate"], r["brand"])
-        out[k] = {"P5": _num(r.get(col["P"])),
-                  "C5": c_star_t5(_num(r.get(col["phi"])), r.get(col["partition"]), _num(r.get(col["mentions"])))}
+        out[k] = {"P5": _num(r.get(col["P"])), "mentions5": ment[k],
+                  "C5": c_star_t5(_num(r.get(col["phi"])), r.get(col["partition"]), ment[k])}
     for r in rd.rows(s22["ref"], s22["g_star_t5"]):
         out.setdefault((r["substrate"], r["brand"]), {})["G5"] = _num(r.get("value"))
     if s22.get("g_stats_t5"):
