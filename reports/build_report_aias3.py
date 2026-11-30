@@ -57,6 +57,7 @@ KICKER = "AIAS™ 3.0 · The Coverage release"
 CITATION_WHERE = "osf.io/ec6wh (folder aias_3_0); thirdsystem.ai"
 PDF_SUBJECT = "Independent measurement for the AI mediation layer."
 STAMP_PRELOCK = "DRAFT BEFORE THE DATA LOCK: NOT PUBLIC"
+STAMP_SYNTHETIC = "SYNTHETIC TEST — NOT RESULTS"
 NUMBER_WORDS = ["", "One", "Two", "Three", "Four", "Five", "Six"]
 STUDY = "AIAS3.0"
 
@@ -94,14 +95,16 @@ def fill_all(mode, values):
 
 
 def build(mode: str, values_path: Path | None, charts: Path, out_dir: Path, code: str | None = None,
-          cover_photo: str | None = None) -> dict:
+          cover_photo: str | None = None, synthetic: bool = False) -> dict:
     out_dir = Path(out_dir).resolve()
     prelock = mode == "prelock"
-    if prelock and str(out_dir).startswith(str(ROOT)):
-        raise BuildError(f"REFUSED: a pre-lock report is written outside the repository ({out_dir})")
+    if (prelock or synthetic) and str(out_dir).startswith(str(ROOT)):
+        raise BuildError(f"REFUSED: a pre-lock or synthetic report is written outside the repository ({out_dir})")
     values = T.load_values(values_path or (T.PRELOCK_DEFAULT if prelock else T.VALUES_DEFAULT))
-    if values["synthetic"]:
-        raise BuildError("REFUSED: synthetic values file")
+    if values["synthetic"] and not (synthetic and mode == "final"):
+        raise BuildError("REFUSED: synthetic values file (only a --synthetic final rehearsal reads one)")
+    if synthetic and not values["synthetic"]:
+        raise BuildError("REFUSED: --synthetic given but the values file is not marked synthetic")
     cover_photo = cover_photo or COVER_PHOTO               # Nov 29, 2026, 1:14 pm: the AI image, set at scaffolding
     if values["values"].get("CLASS") == "C":
         raise BuildError("REFUSED: class C has no report; drafting pauses (pre-registration section 6.2)")
@@ -251,10 +254,12 @@ def build(mode: str, values_path: Path | None, charts: Path, out_dir: Path, code
         chk = L.check_page_budget(t, p["words"], p["elements"])
         budget.append({**p, "budget": chk["budget"], "ok": chk["ok"]})
     out_dir.mkdir(parents=True, exist_ok=True)
-    final = out_dir / (("DRAFT_" if prelock else "") + name)
-    if prelock:
-        WM.stamp(built, final, STAMP_PRELOCK)
-        os.unlink(photo)
+    final = out_dir / (("DRAFT_" if prelock else "SYNTHETIC_" if synthetic else "") + name)
+    if prelock or synthetic:
+        # never unlink `photo`: since the cover is set to the library image (Nov 29, 1:14 pm), pool_photo() returns the
+        # photo library's own print file, and the unlink inherited from the Preview fork (where it removed a
+        # placeholder temp file) deleted selected/print/AIAS-3.0-curved-slats.png on every pre-lock build
+        WM.stamp(built, final, STAMP_PRELOCK if prelock else STAMP_SYNTHETIC)
     else:
         built.replace(final)
     for p in work.iterdir():
@@ -274,8 +279,9 @@ def main(argv=None):
     ap.add_argument("--out-dir", type=Path, required=True)
     ap.add_argument("--code", default=None)
     ap.add_argument("--cover-photo", default=None)
+    ap.add_argument("--synthetic", action="store_true", help="final rehearsal on a synthetic values file (stamped)")
     a = ap.parse_args(argv)
-    res = build(a.mode, a.values, a.charts, a.out_dir, a.code, a.cover_photo)
+    res = build(a.mode, a.values, a.charts, a.out_dir, a.code, a.cover_photo, a.synthetic)
     for b in res["budget"]:
         print(f"p{b['page']:>2} {b['kind']:<40} words={b['words']!s:>4} budget={b['budget']!s:>4} "
               f"{'' if b['ok'] else 'OVER'}")
