@@ -291,5 +291,30 @@ class TestReportPoints(unittest.TestCase):
                              "models was dropped under a rule set in advance, so the test was not run.")
 
 
+class TestCoverUnlinkGuard(unittest.TestCase):
+    """Nov 30, 2026: the builder deletes its cover only when it is the synthetic placeholder in the system temp
+    folder; a library photo is never deleted. Nothing outside a temporary folder is created or removed here."""
+
+    def test_placeholder_is_disposable(self):
+        p = B.placeholder_cover(8, 8)
+        try:
+            self.assertTrue(B.is_disposable_cover(p))
+        finally:
+            Path(p).unlink(missing_ok=True)
+
+    def test_temp_file_without_prefix_is_kept(self):
+        with tempfile.NamedTemporaryFile(suffix=".jpg", prefix="other_cover_") as fh:
+            self.assertFalse(B.is_disposable_cover(fh.name))
+
+    def test_prefix_outside_temp_is_kept(self):
+        self.assertFalse(B.is_disposable_cover(ROOT / "reports" / "aias6_syn_cover_x.jpg"))
+        self.assertFalse(B.is_disposable_cover(None))
+
+    def test_library_path_is_kept_even_in_temp(self):
+        lib = Path(tempfile.gettempdir()) / "photo_library_ai" / "aias6_syn_cover_x.jpg"
+        self.assertFalse(B.is_disposable_cover(lib))
+        self.assertFalse(B.is_disposable_cover(ROOT / "photo_library_ai" / "aias6_syn_cover_x.jpg"))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
