@@ -105,7 +105,8 @@ def chart_01(V, out):
     ax.set_xlabel(M("ρ_w (centred within-category ranks; pairwise-complete units)"), fontsize=9)
     ax.tick_params(axis="x", labelsize=8.5)
     fig.subplots_adjust(top=1 - 1.05 / h, bottom=0.55 / h + 0.08, left=0.3, right=0.97)
-    _header(fig, 1, "Point = ρ_w; bar = 90% bootstrap interval; diamonds below the line: parts under review (no verdict).",
+    _header(fig, 1, "Point = ρ_w; bar = 90% bootstrap interval; diamonds below the line: parts under review "
+            "(no verdict, no interval).",
             "Dotted gray: |ρ| = 0.30; dotted orange: |ρ| = 0.50.")
     hs = st["H_Structure"]
     _save(fig, 1, f"H_Structure: {hs['verdict']} (k = {hs['k']}); H_PC_N3: {st.get('H_PC_N3')}", V["prereg_tag"], out)
@@ -131,8 +132,18 @@ def chart_02(V, out):
     ax.legend(loc="center left", bbox_to_anchor=(1.01, 0.5), fontsize=7.2, frameon=False, title="parts rated",
               title_fontsize=7.2)
     fig.subplots_adjust(top=0.72, bottom=0.2, left=0.16, right=0.82)
-    _header(fig, 2, "Units by the number of the included parts on which they are rated.",
-            "Every rating floor requires the brand to be named, so full profiles lean to well-named brands.")
+    # the lean to well-named brands is said only when the complete-profile set's median Presence is above the
+    # median over all units (D9), as in the paper's section 3.8
+    d9 = (V["descriptives"]["D9_coverage"].get("U_K_against_all") or {}).get("P") or {}
+    try:
+        leans = float(d9["U_K"]["median"]) > float(d9["all"]["median"])
+    except (KeyError, TypeError, ValueError):
+        leans = None
+    note = ("Every rating floor requires the brand to be named; here full profiles lean to well-named brands."
+            if leans else
+            "Every rating floor requires the brand to be named; here full profiles do not lean to well-named brands."
+            if leans is False else "Every rating floor requires the brand to be named.")
+    _header(fig, 2, "Units by the number of the included parts on which they are rated.", note)
     _save(fig, 2, f"Complete-profile set: {V['structure'].get('U_K', {}).get('n', 'n/a')} units", V["prereg_tag"], out)
 
 

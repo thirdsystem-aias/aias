@@ -44,6 +44,7 @@ OUT_NAMES = S.OUT_NAMES
 COMPONENT_FILES = {"v1.14": "osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json",
                    "v1.12": "osf/methodology/v1_12/v112_verdicts.json",
                    "v1.13": "osf/methodology/v1_13/v1_13_verdicts.json"}
+STAGE2 = "osf/methodology/v1_14/outputs/stage2/stage2_v1_14.json"     # read from v1.14's ref when it exists
 QUIET = lambda *a, **k: None  # noqa: E731
 OVERLAY_DATE = "2026-11-21T12:00:00-06:00"
 
@@ -73,6 +74,17 @@ RUNS = {
                                                      "v113_gate": "MARGINAL", "drop_refs": ["v1.11"]}),
 }
 # run scenarios kept outside tests/fixtures (and outside SCENARIOS): written to papers/aias_6_0_preview/synthetic/
+# v1.14 Stage 2 exists (the expected state at the real data lock): Stage 1 MARGINAL on H1_Sep_Presence and on the
+# search-on replication H4_Sep_Presence_S1 (as v1.14's real Stage 1), a final GATE MARGINAL (retest leg MARGINAL) or
+# FAIL (retest leg FALSIFIED); v1.13 gate MARGINAL with its H1 leg named in gate.legs (as v1.13's real file);
+# v1.11 issued no verdict file (ref dropped). K = P, C, Cov.
+_FINAL = {"stage1": {"STAGE1_VERDICT": "MARGINAL", "H1_Sep_Presence": {"verdict": "MARGINAL", "rho": 0.41, "n": 70},
+                     "H4_Sep_Presence_S1": {"verdict": "MARGINAL", "rho": 0.46, "n": 65}},
+          "v113_gate": "MARGINAL", "v113_legs": {"H1_Sep_Presence": ("MARGINAL", 0.34, 42)}, "drop_refs": ["v1.11"]}
+RUNS["ranking_final_marginal"] = ({"h5_gates": False, "stage2": True}, dict(_FINAL, stage2={
+    "GATE": "MARGINAL", "H3_Retest_Reliability": {"verdict": "MARGINAL", "rho": 0.42, "n": 50}}))
+RUNS["ranking_final_fail"] = ({"h5_gates": False, "stage2": True}, dict(_FINAL, stage2={
+    "GATE": "FAIL", "H3_Retest_Reliability": {"verdict": "FALSIFIED", "rho": 0.21, "n": 50}}))
 SYNTHETIC_DIR_SCENARIOS = ("SYNTHETIC_nov25_inputs",)
 # derived scenarios: (base run scenario, statistics changed); "*" = every other S-test / I-test of K
 DERIVED = {
@@ -111,6 +123,11 @@ def overlay(syn, ov):
         s1_text = json.dumps(s1, indent=1)
         T.write(d, COMPONENT_FILES["v1.14"], s1_text)
         moved.add("v1.14")
+    if "stage2" in ov:                                           # Stage 2 records the Stage 1 file it read
+        s2 = json.loads(git_bytes(d, refs["v1.14"], STAGE2))
+        s2.update(ov["stage2"], stage1_sha256=sha(s1_text))
+        T.write(d, STAGE2, json.dumps(s2))
+        moved.add("v1.14")
     if "stage1" in ov or "v112_gate" in ov:                       # v1.12 records the Stage 1 file it read
         v = json.loads(git_bytes(d, "v112-scored", COMPONENT_FILES["v1.12"]))
         v["H5_ranking_source"] = {"sha256": sha(s1_text)}
@@ -129,6 +146,10 @@ def overlay(syn, ov):
         v["H4_ranking_source"] = {"sha256": sha(s1_text)}
         if ov.get("v113_gate"):
             v["gate"]["verdict"] = ov["v113_gate"]
+        for leg, (verd, rho_on, n) in (ov.get("v113_legs") or {}).items():
+            v["verdicts"][leg] = verd                             # the search-on leg (index 0) only: the search-off
+            v["gate"].setdefault("legs", {})[leg] = verd          # leg (index 1) is what the Preview carries
+            v["legs"][leg][0].update(rho_w=rho_on, n=n)
         T.write(d, COMPONENT_FILES["v1.13"], json.dumps(v))
         moved.add("v1.13")
     if "v111" in ov:
@@ -186,6 +207,8 @@ def run_scenario(name, out, n_perm=200, n_boot=200, n_pa=100):
         for cname, rel in COMPONENT_FILES.items():
             if cname in refs:
                 (comp / Path(rel).name).write_bytes(git_bytes(syn.d, refs[cname], rel))
+        if "stage2" in ov:
+            (comp / Path(STAGE2).name).write_bytes(git_bytes(syn.d, refs["v1.14"], STAGE2))
     mark(dest, name)
     return dest
 

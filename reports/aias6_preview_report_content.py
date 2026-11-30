@@ -83,10 +83,11 @@ MEASURED = ("Claude Fable 5.2, GPT-6 Astra and Gemini 4 Argon, the newest flagsh
             "spirits. No new question was asked: each part's score comes from its own locked study. Plan, scorer "
             "and deviations record: osf.io/ec6wh (aias_6_0_preview), pre-registration {{v:pv.prereg_tag}}.")
 
+# the standfirst above the summary prints the headline; the summary does not repeat it (Nov 29 review)
 SUMMARY = [
     "AIAS™ describes how AI answers treat a brand in parts. Presence and Consistency are published; the others "
-    "are provisional and each has had one test of its own. This preview is the first time the parts are read "
-    "together, on the same brands and the same three models. {{v:pv.k_sentence}} {{v:pv.report_headline}}",
+    "are provisional, and each is tested first in its own study. This preview is the first time the parts are read "
+    "together, on the same brands and the same three models. {{v:pv.k_sentence}}",
     {"requires": ["STRUCT"], "text": "{{v:pv.w1}} No single AIAS number per brand is published: the parts are "
                                      "shown side by side."},
 ]
@@ -95,15 +96,15 @@ INTRO_LEAD = ("Is a brand's place in AI answers one thing, or several? This prev
               "on the same brands and the same models, and tests whether each adds something the others do not.")
 
 INTRO = [
-    "AIAS™, the AI Availability Score, reports each part of how AI answers treat a brand as its own score from 0 "
-    "to 100. Two are published: Presence, how often AI answers name a brand, and Consistency, how evenly "
-    "different models name it. Ranking, where a brand sits in an answer, is reported as part of Presence after "
-    "its last redesign; Sentiment, Coverage and Grounding are still in their first tests. Each part was tested "
-    "against Presence and Consistency in its own study, but never against the others on the same brands.",
+    "AIAS™, the AI Availability Score, reports each part of how AI answers treat a brand as its own score. Two "
+    "are published: Presence, how often AI answers name a brand, and Consistency, how evenly different models "
+    "name it. The others are Ranking, where a brand sits in an answer, and Sentiment, Coverage and Grounding, "
+    "which are still in their first tests. Each is tested first in its own study, against Presence and "
+    "Consistency, but never against the others on the same brands. {{v:pv.report_rank_intro}}",
     "This preview does that, provisionally. It reads each part in the state its own first test gave it, keeps "
-    "only the parts that passed in the structure test, and asks whether each one can be predicted from the "
-    "others, one at a time and all together. Every test, bar and headline wording was fixed and deposited before "
-    "any score on the newest models existed.",
+    "in the structure test only the parts that passed, and asks whether each one can be predicted from the "
+    "earlier ones, one at a time and all together. Every test and its bar were fixed and deposited before any "
+    "score on the newest models existed.",
     "{{v:pv.validation_line}}",
 ]
 
@@ -119,7 +120,7 @@ MEASURED_PARAS = [
     "partly separate. The same bars apply to each part against all earlier parts together. Intervals come from "
     "{{v:pv.n_boot}} resamples and chance levels from {{v:pv.n_perm}} reshuffles within category.",
     "Parts that did not pass their own first test are not in the structure test: a part under review is shown "
-    "below the profile and counts in no result; a part not yet scored is pending.",
+    "with its state and counts in no result; a part not yet scored is pending.",
 ]
 
 # One chart per finding. Chart titles say what is plotted and never repeat or paraphrase the finding title.
@@ -162,10 +163,15 @@ FINDINGS = [
                 "shaded: the pre-set bars. Parts under review are shown below, descriptive only. Provisional.",
      "body": [
          "{{v:pv.report_headline}}",
-         "The test compared every pair of included parts, and each part with all earlier parts together. Of the "
-         "{{v:pv.structure.k}} included parts, {{v:pv.structure.d}} were separate or partly separate readings "
-         "(Presence counted as the anchor). Separate: {{v:pv.structure.distinct}}. Partly separate: "
-         "{{v:pv.structure.partly}}. Overlapping: {{v:pv.structure.not_distinct}}.",
+         # every included part separate (classes A, A_k): one plain sentence instead of empty status lists
+         {"requires": ["CLASS=A|A_k"],
+          "text": "The test compared every pair of included parts, and each part with all earlier parts together. "
+                  "{{v:pv.all_separate}}"},
+         {"requires": ["!CLASS=A|A_k"],
+          "text": "The test compared every pair of included parts, and each part with all earlier parts together. "
+                  "Of the {{v:pv.structure.k}} included parts, {{v:pv.structure.d}} were separate or partly separate "
+                  "readings (Presence counted as the anchor). Separate: {{v:pv.structure.distinct}}. Partly "
+                  "separate: {{v:pv.structure.partly}}. Overlapping: {{v:pv.structure.not_distinct}}."},
      ]},
     {"requires": ["STRUCT"],
      "verdict": "{{v:pv.pc.verdict}}",
@@ -199,6 +205,8 @@ FINDINGS = [
          # call 3: Ranking analysed as locked, described as reported within Presence
          "Ranking is read here as this preview's locked plan defines it; the published score reports Ranking as "
          "part of Presence.",
+         # the marginal legs in plain words, from each part's own study file (Nov 29 review, finding 10)
+         {"requires": ["UNDER_REVIEW"], "text": "{{v:pv.report_under_review}}"},
          {"requires": ["W2", "!S_FALLBACK_PENDING"],
           "text": "Sentiment has no score yet on the newest models' answers, so it is not in the structure test."},
          # call 2: the legacy-panel fallback printed as pending, with its cause
@@ -209,13 +217,23 @@ FINDINGS = [
      ]},
     {"requires": ["STRUCT"],
      "verdict": "",
-     "title": "The full profile leans to brands that are named often",
+     # the lean is said only when the full-profile brands' median Presence is above all brands' (Nov 29 review)
+     "title_by_class": [
+         {"requires": ["UK_LEANS"], "text": "The full profile leans to brands that are named often"},
+         {"requires": ["!UK_LEANS"], "text": "The full profile does not lean to often-named brands"},
+     ],
      "chart": "report_fig_04_parts_per_brand.pdf",
      "caption": "Brands by how many included parts rate them, per category. A part rates a brand only when "
                 "answers name it often enough. Provisional.",
      "body": [
-         "{{v:pv.uk.n}} of the {{v:pv.units}} brands are rated on every included part. Every part needs a brand "
-         "to be named often enough before it can rate it, so the full profile leans to well-named brands.",
+         "{{v:pv.uk.n}} of the {{v:pv.units}} brands are rated on every included part. Their median Presence is "
+         "{{v:pv.uk.p_med}}, against {{v:pv.all.p_med}} for all {{v:pv.units}} brands.",
+         {"requires": ["UK_LEANS"],
+          "text": "Every part needs a brand to be named often enough before it can rate it, so the full profile "
+                  "leans to well-named brands."},
+         {"requires": ["!UK_LEANS"],
+          "text": "Every part needs a brand to be named often enough before it can rate it, yet here the full "
+                  "profile does not lean to well-named brands."},
      ]},
     {"requires": ["STRUCT"],
      "verdict": "",
@@ -228,20 +246,28 @@ FINDINGS = [
          "included parts ranked brands with a correlation of {{v:pv.comp.rho_AP}} to Presence (limit "
          "{{v:pv.k2_max}}): it {{v:pv.comp.k2}} the added-information rule and {{v:pv.comp.k3}} the no-windfall "
          "rule ({{v:pv.k3_points}} points). No combined score is adopted in a preview.",
+         "{{v:pv.f05_note}}",
      ]},
 ]
 
 SCORED_HEAD = "The pre-set tests, scored"
-SCORED_INTRO = ("Each test, its bar and the wording of every possible headline were deposited before any score on "
-                "the newest models existed. Outcomes use the pre-set words and were computed once by the locked "
-                "scoring script. Later changes to a part's state enter only as dated addenda, listed with the "
-                "original result.")
+# the paper prints the fixed headline; this report adapts its words (Pablo, Nov 25, 8:38 am), so it says so
+SCORED_INTRO = ("Each test and its bar were deposited before any score on the newest models existed, with a fixed "
+                "headline for every outcome. The paper prints that headline word for word. This report says the "
+                "same result in plainer words. Every outcome was computed once by the locked scoring script. "
+                "Changes after publication go to the next releases.")
 SCORED_ROWS = [
-    {"requires": ["STRUCT"],
+    {"requires": ["STRUCT", "!SENS_HS_CHANGE"],
      "row": ["01", "The included parts are separate readings of a brand, pair by pair and each against all earlier "
                    "parts together",
              "{{v:pv.structure.verdict}} ({{v:pv.structure.d}} of {{v:pv.structure.k}} parts separate or partly "
              "separate; bars {{v:pv.band.confirm}} and {{v:pv.band.falsify}})"]},
+    # a sensitivity that changes the result is listed beside it (plan section 10)
+    {"requires": ["STRUCT", "SENS_HS_CHANGE"],
+     "row": ["01", "The included parts are separate readings of a brand, pair by pair and each against all earlier "
+                   "parts together",
+             "{{v:pv.structure.verdict}} ({{v:pv.structure.d}} of {{v:pv.structure.k}} parts separate or partly "
+             "separate; bars {{v:pv.band.confirm}} and {{v:pv.band.falsify}}). {{v:pv.report_sens}}"]},
     {"requires": ["STRUCT"],
      "row": ["02", "Presence and Consistency stay apart on the newest models",
              "{{v:pv.pc.verdict}} (rank correlation {{v:pv.pc.rho}}, 90% interval {{v:pv.pc.lo}} to {{v:pv.pc.hi}}, "
@@ -250,7 +276,7 @@ SCORED_ROWS = [
      "row": ["01", "The included parts are separate readings of a brand", "{{v:pv.structure.verdict}}"]},
     {"row": ["", "Pre-set checks: plan locked and unchanged, every part's file is the one its study scored, the same "
                  "brands in every file, the Presence and Consistency recomputation matches",
-             "See the methodology log (osf.io/ec6wh, aias_6_0_preview)"]},
+             "{{v:pv.checks}} Details in the methodology log (osf.io/ec6wh, aias_6_0_preview)."]},
 ]
 
 LIMITS_HEAD = "Limitations"
@@ -259,25 +285,26 @@ LIMITS = [
     "fixed in May 2026. Answers change between model versions.",
     "The parts come from two collections and two search settings within one week: Grounding from answers with web "
     "search on, the others from answers with search off.",
-    "Every part rates a brand only once answers name it often enough, so the brands with a full profile lean to "
-    "well-named brands, and correlations with Presence are computed on a narrower range of Presence.",
+    {"requires": ["UK_LEANS"],
+     "text": "Every part rates a brand only once answers name it often enough, so the brands with a full profile "
+             "lean to well-named brands, and correlations with Presence are computed on a narrower range of "
+             "Presence."},
+    {"requires": ["!UK_LEANS"],
+     "text": "Every part rates a brand only once answers name it often enough. Here the brands with a full profile "
+             "do not lean to well-named brands; on other data the same rule could make them lean."},
     "Separate is not the same as valid: no part is tested here against what buyers do. Four of the six parts are "
     "provisional and none has completed its validation.",
-    "Sentiment is judged by AI models; the check against human labels is a separate study.",
+    {"requires": ["S_SCORED"], "text": "Sentiment is judged by AI models; the check against human labels is a "
+                                       "separate study."},
+    {"requires": ["!S_SCORED"], "text": "Sentiment has no score on this panel."},
     "Fixed bars, many tests and no correction for multiplicity: a part needs every one of its tests inside the "
     "bar to count as separate, so small true overlaps can still show as partly separate.",
 ]
 
 NEXT_HEAD = "What's next"
 NEXT = [
-    {"requires": ["R_PENDING"],
-     "text": "Each provisional part becomes a released AIAS score only after its own second study and calibration; "
-             "the next releases are AIAS 3.0 to 5.0. Ranking's retest, and any part scored after the data lock, enter "
-             "this preview as dated addenda before its paper is locked."},
-    {"requires": ["!R_PENDING"],
-     "text": "Each provisional part becomes a released AIAS score only after its own second study and calibration; "
-             "the next releases are AIAS 3.0 to 5.0. Any part scored after the data lock enters this preview as a "
-             "dated addendum before its paper is locked."},
+    "A provisional part enters a released AIAS score only after its own second study and calibration; the next "
+    "releases are AIAS 3.0 to 5.0. Changes after publication go to the next releases.",
     "Plan, scorer, outputs and deviations record: osf.io/ec6wh (aias_6_0_preview). Code: "
     "github.com/thirdsystem-aias/aias, tag {{v:pv.prereg_tag}}.",
 ]

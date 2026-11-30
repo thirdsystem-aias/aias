@@ -103,6 +103,13 @@ TOKEN_MAP = {
     "pv.report_headline": ("paper", "REPORT_HEADLINE", "word"),   # report only (Pablo, Nov 25, 8:38 am, points 2-3)
     "pv.w1": ("paper", "W1_SENTENCE", "word", "STRUCT"),
     "pv.k_sentence": ("paper", "K_SENTENCE", "word"),
+    # report-only sentences the paper fill computes from the same outputs (Nov 29 review, lane F)
+    "pv.report_rank_intro": ("paper", "REPORT_RANK_INTRO", "word"),
+    "pv.report_under_review": ("paper", "REPORT_UNDER_REVIEW", "word", "UNDER_REVIEW"),
+    "pv.report_sens": ("paper", "REPORT_SENS", "word", "SENS_HS_CHANGE"),
+    "pv.checks": ("paper", "REPORT_CHECKS", "word"),
+    "pv.f05_note": ("paper", "REPORT_F05_NOTE", "word", "STRUCT"),
+    "pv.all_separate": ("paper", "REPORT_ALL_SEPARATE", "word", "STRUCT"),
     "pv.structure.verdict": ("results", ["structure", "H_Structure", "verdict"], "word"),
     "pv.structure.k": ("results", ["structure", "H_Structure", "k"], "num"),
     "pv.structure.d": ("results", ["structure", "H_Structure", "d"], "num", "STRUCT"),
@@ -121,6 +128,9 @@ TOKEN_MAP = {
     "pv.pc.rho_2dp": ("results", ["structure", "S_tests", "PxC", "rho"], "r2m", "STRUCT"),   # report big number
     # complete-profile set and coverage (D9, section 8)
     "pv.uk.n": ("results", ["structure", "U_K", "n"], "i0", "STRUCT"),
+    "pv.uk.p_med": ("results", ["descriptives", "D9_coverage", "U_K_against_all", "P", "U_K", "median"], "f1", "STRUCT"),
+    "pv.all.p_med": ("results", ["descriptives", "D9_coverage", "U_K_against_all", "P", "all", "median"], "f1",
+                     "STRUCT"),
     # dimensions (D3) and bridge to AIAS 2.0 (D5); descriptive
     "pv.d3.pr": ("results", ["descriptives", "D3_dimensions", "participation_ratio"], "f1", "STRUCT"),
     "pv.d3.members": ("results", ["descriptives", "D3_dimensions", "members"], "len", "STRUCT"),
@@ -138,7 +148,7 @@ TOKEN_MAP = {
 }
 
 # flags under which a "when" key exists; they are the paper fill's own flags, so both registers select one outcome
-FLAGS = ("STRUCT", "RANK_SHOWN", "ANY_MARGINAL_PART", "W2")
+FLAGS = ("STRUCT", "RANK_SHOWN", "ANY_MARGINAL_PART", "W2", "UNDER_REVIEW", "SENS_HS_CHANGE")
 
 
 class TokenError(KeyError):

@@ -23,6 +23,7 @@ outputs: --watermark is refused.
   python3 scripts/build_charts_aias6_report.py --outputs DIR [--out DIR] [--watermark TEXT]
 """
 import argparse
+import textwrap
 import csv
 import importlib.util
 import sys
@@ -157,12 +158,16 @@ def fig_01(X, out):
                    edgecolor="white", linewidth=0.4)
         ax.text(1.04, y, "descriptive" if desc else t["verdict"], fontsize=6.8, color=GREY if desc else INK,
                 va="center", ha="left", transform=ax.get_yaxis_transform())
-        ax.text(t["rho"], y + 0.32, num(t["rho"]), fontsize=6.6, color=INK, ha="center", va="bottom")
+        if desc:      # beside the diamond, clear of the rule above the band (Nov 29 review)
+            ax.text(t["rho"] + 0.035, y, num(t["rho"]), fontsize=6.6, color=INK, ha="left", va="center")
+        else:
+            ax.text(t["rho"], y + 0.32, num(t["rho"]), fontsize=6.6, color=INK, ha="center", va="bottom")
     if nk < n:
         ymid = n - nk - 0.5 + GAP / 2
         ax.axhline(ymid, color=GREY, lw=0.5)
-        ax.text(-0.98, ymid - 0.12, "Parts under review (no verdict)", fontsize=6.6, color=GREY, va="top",
-                ha="left")
+        # in the label column, left of the plot: it crosses no bar line (it crossed the -0.50 line inside the plot)
+        ax.text(-0.02, ymid, "Parts under review (no verdict; no interval)", fontsize=6.6, color=GREY,
+                va="center", ha="right", fontstyle="italic", transform=ax.get_yaxis_transform())
     top = n - 1 + GAP
     ax.set_yticks(ys, labels, fontsize=7.6)
     ax.set_xlim(-1, 1)
@@ -248,9 +253,11 @@ def fig_03(X, out):
         inK = part in K
         ax.scatter([col - 0.36], [y], s=48, marker="o", zorder=3, color=INDIGO if inK else "white",
                    edgecolor=INDIGO if inK else GREY, linewidth=1.0)
-        ax.text(col - 0.29, y, word, fontsize=6.9, color=INK if inK else GREY, va="center", ha="left")
+        # wrapped to the column (the longest label ran into the next column in the rehearsal)
+        ax.text(col - 0.29, y, textwrap.fill(word, 15), fontsize=6.6, color=INK if inK else GREY, va="center",
+                ha="left", linespacing=1.0)
     ax.set_yticks(range(n - 1, -1, -1), [VV.NAME[p] for p in VV.ORDER], fontsize=7.8)
-    ax.set_xticks(range(len(STATE_COLUMNS)), [c for c, _ in STATE_COLUMNS], fontsize=7.2)
+    ax.set_xticks(range(len(STATE_COLUMNS)), [textwrap.fill(c, 16) for c, _ in STATE_COLUMNS], fontsize=7.0)
     ax.xaxis.tick_top()
     ax.set_xlim(-0.5, len(STATE_COLUMNS) - 0.5)
     ax.set_ylim(-0.6, n - 0.4)

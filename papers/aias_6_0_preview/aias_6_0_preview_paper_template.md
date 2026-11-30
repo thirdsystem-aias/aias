@@ -20,7 +20,7 @@ header-includes: |
   \clubpenalty=10000
   \renewcommand{\topfraction}{0.9}
   \renewcommand{\bottomfraction}{0.8}
-  \makeatletter\def\fps@figure{tbp}\makeatother
+  \makeatletter\def\fps@figure{H}\makeatother
   \usepackage{booktabs}
   \usepackage{array}
   \usepackage{longtable}
@@ -43,7 +43,9 @@ Pablo Ulpiano González Castro\\[4pt]
 School of Visual Arts, MPS Branding Program, New York, NY \textit{(primary academic affiliation)}\\
 Third System™ (research entity; data archive and methodology venue)\\[8pt]
 Correspondence: pablou@pablou.com · pablou.com\\
-ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
+ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[12pt]
+
+{{PAPER_DATE}}\\[20pt]
 
 Pre-registration: \texttt{ {{PREREG_TAG}} } (commit \texttt{ {{PREREG_COMMIT}} }; deposited on OSF before any $t_4$-based component score existed)\\
 Data and code: OSF \texttt{ec6wh}, \texttt{aias\_6\_0\_preview}\\
@@ -59,7 +61,7 @@ Data and code: OSF \texttt{ec6wh}, \texttt{aias\_6\_0\_preview}\\
 
 # Abstract {-}
 
-The AIAS programme describes a brand's AI Availability in six parts: whether AI answers name the brand (Presence), how evenly models name it (Consistency), where it sits in an answer's list (Ranking), how answers describe it (Sentiment), across how many buying situations it is named (Coverage) and what search-on answers rest on (Grounding). Each part is first tested on its own, against Presence and Consistency, in its own pre-registered Paper A. This provisional synthesis asks the question no Paper A can: on one panel and one wave, are the parts that passed their own gates still separate from each other when all of them are measured on the same brands? Its analysis plan was locked before any score on the newest models existed. It reads each part's locked score for the 112 brand units of five categories on the newest flagship model of each of three providers in the week of the fourth omnibus wave, includes a part only in the state its own gate gives it, and tests every pair of included parts (pairwise separability) and every part against all earlier parts together (incremental separability). {{K_SENTENCE}}
+The AIAS programme describes a brand's AI Availability in six parts. Presence is whether AI answers name the brand, Consistency how evenly models name it and Ranking where it sits in an answer's list. Sentiment is how answers describe it, Coverage across how many buying situations it is named and Grounding what search-on answers rest on. Each part is first tested on its own, against Presence and Consistency, in its own pre-registered Paper A. This provisional synthesis asks the question no Paper A can: on one panel and one wave, are the parts that passed their own gates still separate from each other when all of them are measured on the same brands? Its analysis plan was locked before any score on the newest models existed. It reads each part's locked score for the 112 brand units of five categories, on the newest flagship model of each of three providers in the week of the fourth omnibus wave. It includes a part only in the state its own gate gives it. It then tests every pair of included parts (pairwise separability) and every part against all earlier parts together (incremental separability). {{K_SENTENCE}}
 {{HEADLINE}} {{W1_SENTENCE}}{% if W2 %} {{W2_SENTENCE}}{% endif %}{% if RANK_SHOWN %} {{RANK_ABSTRACT}}{% endif %}
 No composite score is computed: the parts are reported side by side, and every part other than Presence and Consistency stays provisional until its own validation.
 
@@ -69,11 +71,11 @@ No composite score is computed: the parts are reported side by side, and every p
 
 # 1. Introduction
 
-AI Availability --- the discoverability and representation of a brand in the outputs of large language models (LLMs) --- has been proposed as a third layer of brand availability (González Castro, 2026a) beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010; Sharp & Romaniuk, 2021), within the Tri-System framework (González Castro, 2026l). The AIAS™ programme builds the score one part at a time, each pre-registered and locked before it is used, on the Presence measurement protocol (González Castro, 2026b, 2026c, 2026d, 2026e). Presence is whether and how often models name a brand (Methodology v1.6: González Castro, 2026f), anchored across five categories in AIAS 1.0 (González Castro, 2026j). Consistency is how evenly the models of a panel name it: the first Consistency instrument failed its separability test because it moved with how often a brand is named (v1.7: González Castro, 2026g); its replacement measures the dispersion statistic $\varphi$ (v1.8: González Castro, 2026h), scaled to $C^*$ without a composite (v1.9: González Castro, 2026i). The AIAS 2.0 synthesis reported Presence and Consistency side by side and showed them separable on the retiring six-model panel (González Castro, 2026k).
+AI Availability is the discoverability and representation of a brand in the outputs of large language models (LLMs). It has been proposed as a third layer of brand availability (González Castro, 2026a), beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010; Sharp & Romaniuk, 2021) and within the Tri-System framework (González Castro, 2026l). The AIAS™ programme builds the score one part at a time, each pre-registered and locked before it is used, on the Presence measurement protocol (González Castro, 2026b, 2026c, 2026d, 2026e). Presence is whether and how often models name a brand (Methodology v1.6: González Castro, 2026f), anchored across five categories in AIAS 1.0 (González Castro, 2026j). Consistency is how evenly the models of a panel name it. The first Consistency instrument failed its separability test because it moved with how often a brand is named (v1.7: González Castro, 2026g). Its replacement measures the dispersion statistic $\varphi$ (v1.8: González Castro, 2026h), scaled to $C^*$ without a composite (v1.9: González Castro, 2026i). The AIAS 2.0 synthesis reported Presence and Consistency side by side and showed them separable on the retiring six-model panel (González Castro, 2026k).
 
-Four further parts are in their first tests: Ranking (where a brand sits in an answer's list; Methodology v1.10, whose statistic did not clear separability from Presence, and its redesign v1.14), Sentiment (how answers describe a brand; v1.11, AI-judged), Coverage (across how many buying situations a brand is named; v1.12) and Grounding (what search-on answers rest on; v1.13). A last pre-registered Ranking redesign (v1.16) also returned MARGINAL against Presence on November 12, 2026; under a consequence clause fixed before it was run, the published score reports Ranking inside Presence instead of as its own score (the v1.14 and v1.16 closing paper, *Precedence Without Separation*, <https://thirdsystem.ai/studies/v1-14-16/>). The Preview, locked the day before, reads Ranking exactly as its plan defines it: v1.14's modal position with v1.14's gate. Each Paper A tests its part against Presence and Consistency. None can test the parts against one another on the same brands, models and week, because no archived panel carries all six: the retiring panel never answered buying-situation questions and never searched.
+Four further parts are in their first tests. Ranking is where a brand sits in an answer's list (Methodology v1.10, whose statistic did not clear separability from Presence, and its redesign v1.14). Sentiment is how answers describe a brand (v1.11, AI-judged), Coverage across how many buying situations a brand is named (v1.12) and Grounding what search-on answers rest on (v1.13). A last pre-registered Ranking redesign (v1.16) also returned MARGINAL against Presence on November 12, 2026. Under a consequence clause fixed before it was run, the published score reports Ranking inside Presence instead of as its own score (the v1.14 and v1.16 closing paper, *Precedence Without Separation*, <https://thirdsystem.ai/studies/v1-14-16/>). The Preview, locked the day before, reads Ranking exactly as its plan defines it: v1.14's modal position with v1.14's gate. Each Paper A tests its part against Presence and Consistency. None can test the parts against one another on the same brands, models and week, because no archived panel carries all six: the retiring panel never answered buying-situation questions and never searched.
 
-This Preview does that test, provisionally. It comes before any Paper B and before the validated releases, and it says so in every result. It asks whether the parts that passed their own gates are separate readings of a brand on the newest models (the structure question), whether AIAS 2.0's Presence--Consistency separability holds off the retiring panel, which brands carry a full profile, and whether any equal-weight composite would pass the constraints v1.9 set (descriptive only). Its unfavourable outcomes are pre-specified with the same prominence as its favourable ones, including a class in which drafting pauses and the author decides the direction.
+This Preview does that test, provisionally. It comes before any Paper B and before the validated releases, and it says so in every result. It asks whether the parts that passed their own gates are separate readings of a brand on the newest models (the structure question), and whether AIAS 2.0's Presence--Consistency separability holds off the retiring panel. It also asks which brands carry a full profile, and whether any equal-weight composite would pass the constraints v1.9 set (descriptive only). Its unfavourable outcomes are pre-specified with the same prominence as its favourable ones, including a class in which drafting pauses and the author decides the direction.
 
 # 2. Method
 
@@ -81,7 +83,7 @@ The method is the locked pre-registration (Section 2.8); section numbers in pare
 
 ## 2.1 Units, panel, wave and condition
 
-The units are the 112 brand units of the five omnibus registries (v0.19 audiophile headphones, 16; v0.20 skincare, v0.21 cosmetics, v0.22 automotive and v0.23 premium spirits, 24 each), unchanged since the first wave; a brand named in two registries is two units (§2). The panel, N3, is the newest generally available flagship of each of three providers: Claude Fable 5.2, GPT-6 Astra and Gemini 4 Argon. The wave is $t_4$, the fourth omnibus wave (v0.42); Coverage comes from v1.12's own collection on the same three models in the same week, and the two are treated as one wave ("the $t_4$ week"). Presence, Consistency, Ranking, Sentiment and Coverage are read from search-off answers; Grounding is defined on search-on answers. Every score is oriented so that higher means more of the reading; signs are reported and separability verdicts use $\lvert\rho\rvert$.
+The units are the 112 brand units of the five omnibus registries (v0.19 audiophile headphones, 16; v0.20 skincare, v0.21 cosmetics, v0.22 automotive and v0.23 premium spirits, 24 each), unchanged since the first wave. A brand named in two registries is two units (§2). The panel, N3, is the newest generally available flagship of each of three providers: Claude Fable 5.2, GPT-6 Astra and Gemini 4 Argon. The wave is $t_4$, the fourth omnibus wave (v0.42); Coverage comes from v1.12's own collection on the same three models in the same week, and the two are treated as one wave ("the $t_4$ week"). Presence, Consistency, Ranking, Sentiment and Coverage are read from search-off answers; Grounding is defined on search-on answers. Every score is oriented so that higher means more of the reading; signs are reported and separability verdicts use $\lvert\rho\rvert$.
 
 ## 2.2 The six parts and where they are read
 
@@ -100,7 +102,7 @@ Table: The six parts as the Preview reads them (§3).
 
 ## 2.3 Reading each part's gate and the included set
 
-Each part enters in the state its own gate gives it (§4.1). Ranking: v1.14's final gate after its retest (Stage 2) if it exists; otherwise its Stage 1 interim verdict, read as SEPARABLE → PASS, retest pending; MARGINAL → MARGINAL; FAIL → FAIL; UNDETERMINED → UNDETERMINED. Sentiment: FAIL if any of v1.11's primary hypotheses H1--H5 is FALSIFIED, else UNDETERMINED if any is UNDETERMINED, else PASS (AI-judged, human-label check pending) if all are CONFIRMED (a pending H5 does not block), else MARGINAL; without a locked and scored Sentiment score on the $t_4$ answers the part is not on the Preview's panel and is reported beside the profile from the legacy panel. Coverage and Grounding: their Paper A gate as last issued.
+Each part enters in the state its own gate gives it (§4.1). Ranking: v1.14's final gate after its retest (Stage 2) if it exists; otherwise its Stage 1 interim verdict, read as SEPARABLE → PASS, retest pending; MARGINAL → MARGINAL; FAIL → FAIL; UNDETERMINED → UNDETERMINED. Sentiment: FAIL if any of v1.11's primary hypotheses H1--H5 is FALSIFIED, else UNDETERMINED if any is UNDETERMINED, else PASS (AI-judged, human-label check pending) if all are CONFIRMED (a pending H5 does not block), else MARGINAL. Without a locked and scored Sentiment score on the $t_4$ answers the part is not on the Preview's panel and is reported beside the profile from the legacy panel. Coverage and Grounding: their Paper A gate as last issued.
 
 Table: What the Preview does with each gate state (§4.2).
 
@@ -109,10 +111,10 @@ Table: What the Preview does with each gate state (§4.2).
 | PASS | shown | provisional | included |
 | PASS, retest pending | shown | provisional; retest pending | included |
 | PASS, AI-judged | shown | provisional; AI-judged, human-label check pending | included |
-| MARGINAL | separate band below the profile | under review: the marginal leg named | computed and printed as descriptive; not counted in any verdict |
+| MARGINAL | a band below it | under review: the marginal leg named | computed and printed as descriptive; not counted in any verdict |
 | FAIL | not shown | none (a sentence: negative result) | excluded |
 | UNDETERMINED | not shown | not determined, with the cause | excluded |
-| NOT RUN | not shown | pending | completed in a dated addendum when the score exists |
+| NOT RUN | not shown | pending | completed in a dated addendum when the score exists, before the paper lock |
 
 The included set $K$ is Presence and Consistency plus every part in a PASS row; $k = \lvert K\rvert \le 6$. If v0.42's drop rule removes any N3 model in the search-off condition, no structure test is run (§4.3). A gate that changes before the paper lock (v1.14's final gate, a v1.13 re-issue, Sentiment Paper B, a first score of a part not run) produces a dated addendum by the same rules (§4.4). Where a rule needs an order it is the programme order: Presence, Consistency, Ranking, Sentiment, Coverage, Grounding (§4.5).
 
@@ -120,11 +122,11 @@ The included set $K$ is Presence and Consistency plus every part in a PASS row; 
 
 **Pairwise separability (S-tests, §6.2).** Every pair of $K$ is tested with the within-category rank correlation $\rho_w$ on the units rated on both. Where a part's Paper A has already tested exactly the same statistic on the same units, its verdict is carried and the Preview's recomputation must equal it within $10^{-9}$; every other pair is the Preview's own primary test. The Presence--Consistency pair is named H\_PC\_N3. Verdicts use the programme's bands: $\lvert\rho_w\rvert \le 0.30$ CONFIRMED, $\ge 0.50$ FALSIFIED, MARGINAL between, UNDETERMINED below the floor.
 
-**Incremental separability (I-tests, §6.3).** For each part $X$ of $K$ after Presence, on the units rated on $X$ and on every earlier member of $K$, the centred within-category ranks of $X$ are regressed on those of the earlier members; $R^2_{\text{adj}} = 1 - (1 - R^2)(n - c)/(n - c - j)$ with $c$ categories and $j$ predecessors, and $R_{\text{adj}} = \sqrt{\max(0, R^2_{\text{adj}})}$ is read with the same bands. A one-sided permutation $p$ is reported. The pairwise tests catch a single overlap; the incremental test catches a combination of earlier parts.
+**Incremental separability (I-tests, §6.3).** For each part $X$ of $K$ after Presence, on the units rated on $X$ and on every earlier member of $K$, the centred within-category ranks of $X$ are regressed on those of the earlier members. $R^2_{\text{adj}} = 1 - (1 - R^2)(n - c)/(n - c - j)$ with $c$ categories and $j$ predecessors, and $R_{\text{adj}} = \sqrt{\max(0, R^2_{\text{adj}})}$ is read with the same bands. A one-sided permutation $p$ is reported. The pairwise tests catch a single overlap; the incremental test catches a combination of earlier parts.
 
-**Component status (§6.4).** A part is NOT DISTINCT if an S-test with an earlier member of $K$ or its I-test is FALSIFIED (a falsified pair marks only its later member); DISTINCT if all of them are CONFIRMED; UNDETERMINED if neither and at least one is UNDETERMINED; PARTLY DISTINCT otherwise. Presence is the anchor.
+**Component status (§6.4).** A part is NOT DISTINCT if an S-test with an earlier member of $K$ or its I-test is FALSIFIED (a falsified pair marks only its later member). It is DISTINCT if all of them are CONFIRMED, UNDETERMINED if neither and at least one is UNDETERMINED, and PARTLY DISTINCT otherwise. Presence is the anchor.
 
-**H\_Structure (§6.5, the headline test).** With $d$ the number of members of $K$ that are DISTINCT or PARTLY DISTINCT (Presence counted DISTINCT) and $u$ the number UNDETERMINED: UNDETERMINED if the panel is incomplete, $k < 3$ or $k - u < 3$; CONFIRMED if every member after Presence is DISTINCT; FALSIFIED if $d \le 2$ and $u = 0$; PARTIAL otherwise. The headline wording of each outcome was fixed before any $t_4$ score existed (§6.6): class A (CONFIRMED, $k = 6$), A$_k$ (CONFIRMED, $k < 6$), B (PARTIAL), C (FALSIFIED: drafting pauses and the author decides the direction) and U (UNDETERMINED).
+**H\_Structure (§6.5, the headline test).** With $d$ the number of members of $K$ that are DISTINCT or PARTLY DISTINCT (Presence counted DISTINCT) and $u$ the number UNDETERMINED, H\_Structure is UNDETERMINED if the panel is incomplete, $k < 3$ or $k - u < 3$. It is CONFIRMED if every member after Presence is DISTINCT, FALSIFIED if $d \le 2$ and $u = 0$, and PARTIAL otherwise. The headline wording of each outcome was fixed before any $t_4$ score existed (§6.6): class A (CONFIRMED, $k = 6$), A$_k$ (CONFIRMED, $k < 6$), B (PARTIAL), C (FALSIFIED: drafting pauses and the author decides the direction) and U (UNDETERMINED).
 
 ## 2.5 Conventions
 
@@ -136,11 +138,11 @@ Following AIAS 2.0, the parts are reported side by side and no 0--100 composite 
 
 ## 2.7 Descriptives and sensitivity analyses
 
-Descriptives (§10): score distributions per part (D1), the full matrix of $\rho_w$ on pairwise-complete sets and on the complete-profile set (D2), the eigenvalues and effective number of dimensions of that matrix with a parallel analysis (D3), the per-unit profile table (D4), the bridge (D5), retests where $t_5$ allows (D6), the search-on profile (D7), the composite check (D8) and the coverage tables (D9). Sensitivities, which never change a verdict: SA without the conflict-of-interest-flagged unit (Declarations), SB uncentred ranks, SC leave one category out, SD every S-test on the complete-profile set, SE without Sentiment, SF Ranking by v1.10's mean normalised position, SG Sentiment from the legacy panel, SH the search-on variants.
+Descriptives (§10) are the score distributions per part (D1), the full matrix of $\rho_w$ on pairwise-complete sets and on the complete-profile set (D2), and the eigenvalues and effective number of dimensions of that matrix with a parallel analysis (D3). Next come the per-unit profile table (D4) and the bridge (D5). The others are the retests where $t_5$ allows (D6), the search-on profile (D7), the composite check (D8) and the coverage tables (D9). Sensitivities never change a verdict. They are SA without the COI-flagged unit (Declarations), SB uncentred ranks, SC leave one category out, SD every S-test on the complete-profile set, SE without Sentiment, SF Ranking by v1.10's mean normalised position, SG Sentiment from the legacy panel and SH the search-on variants.
 
 ## 2.8 Pre-registration, order of operations and deviations
 
-The analysis plan, its scorer and tests were locked at tag `{{PREREG_TAG}}` ({{PREREG_DATE}}) and deposited on OSF before any $t_4$-based component score existed; the scorer checks at run time that every $t_4$-based input was committed after that tag (MQ\_Blind) and labels the Preview's own tests on a late input exploratory. The scorer runs once, after the data lock, and refuses without the lock record. {{DEV_SENTENCE}}
+The analysis plan, its scorer and tests were locked at tag `{{PREREG_TAG}}` ({{PREREG_DATE}}) and deposited on OSF before any $t_4$-based component score existed. The scorer checks at run time that every $t_4$-based input was committed after that tag (MQ\_Blind) and labels the Preview's own tests on a late input exploratory. The scorer runs once, after the data lock, and refuses without the lock record. {{DEV_SENTENCE}}
 
 # 3. Results
 
@@ -162,7 +164,7 @@ An N3 model failed v0.42's drop rule in the search-off condition (MQ\_Panel: {{D
 
 {{VALIDATION_LINE}} The table below gives each part's gate as its own study issued it and the state the Preview reads from it.
 
-Table: Gate states read at the data lock (§4.1--4.2). {{K_CAPTION}}
+Table: Gate states read at the data lock (§4.1--4.2; provisional). {{K_CAPTION}}
 
 {{TABLE_GATES}}
 
@@ -172,11 +174,11 @@ Ranking passed its final gate after its retest and is in the profile as provisio
 {% case PASS_RETEST_PENDING %}
 Ranking passed its Stage 1 gate (SEPARABLE) and is in the profile as provisional, retest pending: its final gate needs the $t_5$ retest (v1.14 Stage 2), which enters by dated addendum.
 {% case MARGINAL %}
-Ranking{{R_RETEST}} is MARGINAL: v1.14's {{R_GATE_SOURCE}} was MARGINAL ({{R_LEGS}}). Under §4.2 Ranking is shown in a separate band below the profile, labelled under review, and is not in $K$: its correlations with the members of $K$ are printed as descriptive rows (§3.6) and count in no verdict, and it is excluded from the composite check.{% if R_PENDING %} A final gate after v1.14's retest enters by dated addendum.{% endif %}
+Ranking{{R_RETEST}} is MARGINAL: v1.14's {{R_GATE_SOURCE}} was MARGINAL ({{R_LEGS}}). Under §4.2 Ranking is labelled under review and is not in $K$. Its correlations with the members of $K$ are printed as descriptive rows (§3.6) and count in no verdict, and it is excluded from the composite check.{% if R_PENDING %} A final gate after v1.14's retest enters by dated addendum.{% endif %}
 {% case FAIL %}
-Ranking did not pass its gate (v1.14: {{R_GATE_SOURCE_WORD}}); it is not shown in the profile and enters no test.
+Ranking did not pass its gate (v1.14: {{R_GATE_SOURCE_WORD}}): a negative result, with its paper (Methodology v1.14). It is not shown in the profile and enters no test; its correlations with the members of $K$ are in the appendix, descriptive only.
 {% case UNDETERMINED %}
-Ranking's gate was UNDETERMINED (v1.14: {{R_GATE_SOURCE_WORD}}); it is not shown in the profile and enters no test.
+Ranking's gate was UNDETERMINED (v1.14: {{R_GATE_SOURCE_WORD}}), with the data cause: {{R_UND_CAUSE}}. It is not shown in the profile and enters no test.
 {% case NOT_RUN %}
 No Ranking output existed at the data lock; Ranking is pending and enters by dated addendum when it does.
 {% endswitch %}
@@ -186,28 +188,28 @@ Sentiment passed its gate and its human-label check and is in the profile as pro
 {% case PASS_AI_JUDGED %}
 Sentiment on the $t_4$ answers was locked and scored, and v1.11's primary hypotheses read as PASS: it is in the profile as provisional, AI-judged, human-label check pending.
 {% case MARGINAL %}
-Sentiment's gate read as MARGINAL from v1.11's primary hypotheses; it is shown in the band below the profile, under review, and enters no verdict.
+Sentiment's gate read as MARGINAL from v1.11's primary hypotheses; it is under review (§3.6) and enters no verdict.
 {% case FAIL %}
-Sentiment's gate read as FAIL (a primary hypothesis of v1.11 was FALSIFIED); it is not shown in the profile.
+Sentiment's gate read as FAIL (a primary hypothesis of v1.11 was FALSIFIED): a negative result, with its paper (Methodology v1.11). It is not shown in the profile; its correlations with the members of $K$ are in the appendix, descriptive only.
 {% case UNDETERMINED %}
-Sentiment's gate read as UNDETERMINED from v1.11's primary hypotheses; it is not shown in the profile.
+Sentiment's gate read as UNDETERMINED from v1.11's primary hypotheses, with the data cause: {{S_UND_CAUSE}}. It is not shown in the profile.
 {% case NOT_RUN %}
 {% if S_FALLBACK_PENDING %}
-No Sentiment score on the $t_4$ answers was locked and scored by the data lock, so Sentiment is NOT RUN: it is not on the Preview's panel and enters no structure test. The plan's fallback, v1.11's score on the legacy panel reported beside the profile (sensitivity SG), is pending: {{S_FALLBACK_CAUSE}}. A Sentiment score enters by dated addendum when it exists (§4.4).
+No Sentiment score on the $t_4$ answers was locked and scored by the data lock, so Sentiment is NOT RUN: it is not on the Preview's panel and enters no structure test. The plan's fallback, v1.11's score on the legacy panel reported beside the profile (sensitivity SG), is pending: {{S_FALLBACK_CAUSE}}. This departs from §3.4 and W2 of the plan ({{DEV_S_REF}}): no legacy-panel reading can be printed. A Sentiment score locked before the paper lock would have entered by dated addendum (§4.4). After it, Sentiment goes to its validated release.
 {% else %}
 No Sentiment score on the $t_4$ answers was locked and scored by the data lock, so Sentiment is not on the Preview's panel: it is reported beside the profile as a separate reading on the legacy panel (v1.11's score at $t_3$; sensitivity SG) and enters no structure test.
 {% endif %}
-*Exploratory note, dated November 25, 2026 (outside the locked plan): two later Sentiment studies, v1.20 (a re-scoring of v1.11's judge replies) and v1.21 (a redesigned measure, locked on November 24, 2026, and confirmed blind on $t_5$), are not inputs of this Preview and enter none of its results.*
+*Exploratory note, dated November 25, 2026 (outside the locked plan): two later Sentiment studies stay outside this Preview's inputs and results. They are v1.20 (a re-scoring of v1.11's judge replies) and v1.21 (a redesigned measure, locked on November 24, 2026, before any $t_5$ answer existed).*
 {% endswitch %}
 {% switch CASE_COV %}
 {% case PASS %}
 Coverage passed its Paper A gate and is in the profile as provisional{% if COV_REDUCED %} (reduced panel){% endif %}.
 {% case MARGINAL %}
-Coverage's Paper A gate was MARGINAL ({{COV_LEGS}}); it is shown in the band below the profile, under review, and enters no verdict.
+Coverage's Paper A gate was MARGINAL ({{COV_LEGS}}); it is under review (§3.6) and enters no verdict.
 {% case FAIL %}
-Coverage did not pass its Paper A gate; it is not shown in the profile.
+Coverage did not pass its Paper A gate: a negative result, with its paper (Methodology v1.12). It is not shown in the profile; its correlations with the members of $K$ are in the appendix, descriptive only.
 {% case UNDETERMINED %}
-Coverage's Paper A gate was UNDETERMINED; it is not shown in the profile.
+Coverage's Paper A gate was UNDETERMINED, with the data cause: {{COV_UND_CAUSE}}. It is not shown in the profile.
 {% case NOT_RUN %}
 No Coverage output existed at the data lock; Coverage is pending.
 {% endswitch %}
@@ -215,11 +217,11 @@ No Coverage output existed at the data lock; Coverage is pending.
 {% case PASS %}
 Grounding passed its Paper A gate and is in the profile as provisional{% if G_REDUCED %} (reduced panel){% endif %}.
 {% case MARGINAL %}
-Grounding's Paper A gate was MARGINAL ({{G_LEGS}}); it is shown in the band below the profile, under review, and enters no verdict.
+Grounding's Paper A gate was MARGINAL ({{G_LEGS}}); it is under review (§3.6) and enters no verdict.
 {% case FAIL %}
-Grounding did not pass its Paper A gate; it is not shown in the profile.
+Grounding did not pass its Paper A gate: a negative result, with its paper (Methodology v1.13). It is not shown in the profile; its correlations with the members of $K$ are in the appendix, descriptive only.
 {% case UNDETERMINED %}
-Grounding's Paper A gate was UNDETERMINED; it is not shown in the profile.
+Grounding's Paper A gate was UNDETERMINED, with the data cause: {{G_UND_CAUSE}}. It is not shown in the profile.
 {% case NOT_RUN %}
 No Grounding output existed at the data lock; Grounding is pending.
 {% endswitch %}
@@ -234,15 +236,15 @@ Over {{HPC_N}} units rated on both, $\rho_w(P, C^*)$ was {{HPC_RHO}} (90% interv
 
 The two tables below give every S-test and every I-test of $K$, and Figure 1 the pairwise correlations against the bands.{% if ANY_EXPLORATORY %} Tests marked exploratory used an input committed after the pre-registration tag (MQ\_Blind) and do not count as confirmatory.{% endif %}
 
-Table: Pairwise separability (S-tests) among the members of $K$: $\rho_w$, 90% bootstrap interval, units, categories, two-sided permutation $p$, verdict and its source (a Paper A's carried verdict or the Preview's own test).
+Table: Pairwise separability (S-tests) among the members of $K$ (provisional): $\rho_w$, 90% bootstrap interval, units, categories, two-sided permutation $p$, verdict and its source (a Paper A's carried verdict or the Preview's own test).
 
 {{TABLE_S}}
 
-Table: Incremental separability (I-tests): each part against all earlier members of $K$ together.
+Table: Incremental separability (I-tests): each part against all earlier members of $K$ together (provisional).
 
 {{TABLE_I}}
 
-![Within-category rank correlation of every pair of included parts, with the separability bands; parts under review in the lower band. {{FIG_CAPTION}}]({{FIG_DIR}}/chart_01_pairwise.pdf){#fig:pairs width=100%}
+![Within-category rank correlation of every pair of included parts, with the separability bands; parts under review in the lower band, as points without an interval (provisional). {{FIG_CAPTION}}]({{FIG_DIR}}/chart_01_pairwise.pdf){#fig:pairs width=100%}
 
 ## 3.5 Component status and H\_Structure
 
@@ -257,21 +259,28 @@ At most two members of $K$ are distinct or partly distinct and none is undetermi
 {% case UNDETERMINED %}
 H\_Structure is UNDETERMINED ($k$ = {{HS_K}}, undetermined {{HS_U}}): {{U_CAUSE}}.
 {% endswitch %}
+{% if SENS_HS_CHANGE %}
+{{SENS_BESIDE}}
+{% endif %}
 
-Table: Component status (§6.4).
+**Headline (wording fixed in §6.6, class {{CLASS}}).** {{HEADLINE}}{% if PROV_NOTE %} {{PROV_NOTE_SENTENCE}}{% endif %}
+
+Table: Component status (§6.4; provisional).
 
 {{TABLE_STATUS}}
-
-**Headline (wording fixed in §6.6, class {{CLASS}}).** {{HEADLINE}}
 {% if ANY_MARGINAL_PART %}
 
 ## 3.6 Parts under review
 
 Parts in the MARGINAL row are outside $K$ and outside every verdict. Their correlations with the members of $K$ are printed here as descriptive (§4.2, §6.5).
 
-Table: Descriptive correlations of the parts under review with the members of $K$ (no verdict counts).
+Table: Descriptive correlations of the parts under review with the members of $K$ (provisional; no verdict counts).
 
 {{TABLE_MARGINAL}}
+{% if R_LEG_NOTE %}
+
+{{R_LEG_NOTE_SENTENCE}}
+{% endif %}
 {% endif %}
 
 ## 3.7 The composite check (descriptive)
@@ -280,23 +289,29 @@ Table: Descriptive correlations of the parts under review with the members of $K
 
 ## 3.8 Dimensions, bridge and coverage of the profile (descriptive)
 
-{{D3_SENTENCE}} {{BRIDGE_SENTENCE}} {{UK_SENTENCE}}
+{{D3_SENTENCE}} {{BRIDGE_SENTENCE}}
 
-![Number of included parts rated per unit, by category. {{FIG_CAPTION}}]({{FIG_DIR}}/chart_02_profile_coverage.pdf){#fig:cov width=88%}
+{{UK_SENTENCE}} {{D4_SENTENCE}} {{D6_SENTENCE}} {{D7_SENTENCE}}
+
+![Number of included parts rated per unit, by category (provisional). {{FIG_CAPTION}}]({{FIG_DIR}}/chart_02_profile_coverage.pdf){#fig:cov width=88%}
 
 ## 3.9 Sensitivity analyses
 
 {{SENS_SENTENCE}}
 
-Table: H\_Structure and H\_PC\_N3 under the sensitivity analyses (they never change a verdict).
+Table: H\_Structure and H\_PC\_N3 under the sensitivity analyses (provisional; reported beside the verdicts; the primary verdicts stand).
 
 {{TABLE_SENS}}
+
+Table: Sensitivity SD: every S-test on the complete-profile set, beside the primary test (provisional; descriptive).
+
+{{TABLE_SD}}
 {% else %}
 ## 3.3 Structure
 
 No structure test was run (§4.3): {{U_CAUSE}}. H\_Structure is UNDETERMINED and H\_PC\_N3 is not tested. **Headline (wording fixed in §6.6, class U).** {{HEADLINE}}
 
-{{BRIDGE_SENTENCE}}
+{{BRIDGE_SENTENCE}} {{D6_SENTENCE}}
 {% endif %}
 
 # 4. Discussion
@@ -305,7 +320,7 @@ No structure test was run (§4.3): {{U_CAUSE}}. H\_Structure is UNDETERMINED and
 {% case A %}
 On the newest models, the six provisional parts behaved as six separate readings of a brand: no part could be predicted from the others, singly or together, within category. This is the structure the framework assumes, measured once, on one panel and one week. It does not validate any part: four of the six remain provisional until their Paper B and release calibration, and separability says nothing about what a part predicts.
 {% case A_k %}
-The parts measured so far behaved as separate readings of a brand on the newest models. The claim is limited to $K$: the parts outside it are pending, under review or did not pass their own gate, and the structure question for them stays open until a dated addendum or the validated releases. Separability is not validity, and every part other than Presence and Consistency remains provisional.
+The parts measured so far behaved as separate readings of a brand on the newest models. The claim is limited to $K$: {{OUTSIDE_PHRASE}}. The structure question for those parts stays open until the validated releases. Separability is not validity, and every part other than Presence and Consistency remains provisional.
 {% case B %}
 The parts did not all behave as separate readings. Every included part stays in the profile with its status, and the overlaps named in the headline become the first question of the next release calibration. A partial result was anticipated (§6.7): with several tests that must all fall in the confirmed band, a small true overlap is enough to move a part to PARTLY DISTINCT, which is why the overlaps are printed with their values.
 {% case C %}
@@ -317,21 +332,21 @@ How the parts relate could not be determined on these data, so the Preview makes
 {{RANK_DISCUSSION}}
 {% endif %}
 
-The Preview has two features that bound its reading. It is one wave on three models, and the profile mixes two collections and two search conditions within one week. And every rating floor requires a brand to be named, so the brands that carry a full profile lean to well-named brands; the correlations with Presence are computed on a restricted range (sensitivity SD shows the effect).
+The Preview has two features that bound its reading. It is one wave on three models, and the profile mixes two collections and two search conditions within one week. Every rating floor also requires a brand to be named, {{LEAN_DISCUSSION}}
 
 # 5. Limitations
 
-One wave carries the structure tests; $t_5$ adds only Ranking's retest and descriptive retests. Three models, one per provider, at provider-default settings: model generation and serving settings are confounded. Five categories, 112 units, US English, registries fixed in May 2026. Every rating floor requires a brand to be named, so the complete-profile set leans to well-named brands and correlations with Presence are computed on a restricted Presence range. Coverage comes from its own collection a few days after the $t_4$ answers on the same models, and Grounding from search-on answers, the others from search-off answers. Sentiment is AI-judged, and its human-label check uses archived legacy-panel windows, so it validates the instrument itself and says nothing about the $t_4$ scores. Ranking's statistic was chosen after its archived values were seen; $t_4$ and $t_5$ are its first confirmatory data. The incremental test's bands are new and could be calibrated only on synthetic data. Fifteen pairs and five incremental tests are read with fixed bands and no multiplicity correction, so CONFIRMED is demanding. Separability is not validity: no part is tested against behaviour here. The Preview inherits every source's limitations and cannot repair a component.
+One wave carries the structure tests; $t_5$ adds only Ranking's retest and descriptive retests. Three models, one per provider, at provider-default settings: model generation and serving settings are confounded. Five categories, 112 units, US English, registries fixed in May 2026. {{LEAN_LIMIT}} Coverage comes from its own collection a few days after the $t_4$ answers on the same models, and Grounding from search-on answers, the others from search-off answers. {% if S_SCORED %}Sentiment is AI-judged, and its human-label check uses archived legacy-panel windows, so it validates the instrument itself and says nothing about the $t_4$ scores.{% else %}Sentiment has no score on this panel.{% endif %} Ranking's statistic was chosen after its archived values were seen; $t_4$ and $t_5$ are its first confirmatory data. The incremental test's bands are new and could be calibrated only on synthetic data. Up to fifteen pairs and five incremental tests ({{N_TESTS_HERE}}) are read with fixed bands and no multiplicity correction, so CONFIRMED is demanding. Separability is not validity: no part is tested against behaviour here. The Preview inherits every source's limitations and cannot repair a component.
 
 # 6. Future Research
 
-The validated releases that follow (AIAS 3.0 to 5.0; the locked plan, written before the release names were changed on November 12, 2026, calls them AIAS 3.0--6.0) each calibrate their component under their own pre-registration with a blind confirmation wave, as v1.9 had $t_3$; they may cite the Preview's structure results but are not bound by them. {% if R_PENDING %}Ranking's final gate needs the $t_5$ retest; {% endif %}Sentiment's validation needs the human labels of its Paper B; a composite, if any, is a decision for those releases.
+The validated releases that follow are AIAS 3.0 to 5.0; the locked plan, written before the release names were changed on November 12, 2026, calls them AIAS 3.0--6.0. Each calibrates its component under its own pre-registration with a blind confirmation wave, as v1.9 had $t_3$; they may cite the Preview's structure results but are not bound by them. {% if R_PENDING %}Ranking's final gate needs the $t_5$ retest; {% endif %}Sentiment's validation needs the human labels of its Paper B; a composite, if any, is a decision for those releases.
 
 # Declarations {-}
 
 ## Conflict of interest {-}
 
-The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This synthesis performs no brand selection and no collection: it reads scores that locked component studies compute on the five omnibus registries fixed in earlier phases, and each registry carries its source-phase conflict-of-interest handling forward unchanged. Two items of record apply to the registries used. *Audiophile headphones (v0.19).* The v0.19 record states: "The panel substitution of AKG → Denon documented in §5 was made out of an abundance of caution given that Samsung's subsidiary Harman International owns AKG; the substitution occurred prior to pre-registration lock." (v0.19 paper, Declaration of interest; v0.19 pre-registration §2.3; v0.19 DEVIATIONS Entry 1.) Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Source: HARMAN, "HARMAN Completes Sound United Acquisition to Expand Premium Audio Leadership", press release, Business Wire, September 23, 2025. In this synthesis Denon remains in the registry and in the primary analysis, as in every component study; every structure statistic is also reported without the Denon unit (sensitivity SA). *Automotive (v0.22).* Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands --- Harman International (audio systems), Samsung SDI (battery cells) and Samsung Display (infotainment) --- characterized in the source phase as non-competitive, with no brand-level competitive overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). These are supply relationships with no ownership involved; no v0.22 brand is removed. Cheil Worldwide, a marketing company of the Samsung group in which Samsung Electronics holds 28.43%, or its agency Iris has done advertising, public-relations or search-marketing work for five registry brands: Chevrolet (for GM Korea, 2017), BMW (UK consumer public relations, 2018), Bentley (experiential agency of record in the Americas from 2021), Jack Daniel's (UK digital agency from 2022, since replaced) and Eucerin (search marketing for Beiersdorf from 2024) (conflict-of-interest screen of v0.62, DEVIATIONS Entry 0, Part F). These five brands stay in every analysis as locked; the pre-registration specifies no sensitivity analysis without them. All statistics are computed automatically from locked inputs under the pre-registration. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
+The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This synthesis performs no brand selection and no collection: it reads scores that locked component studies compute on the five omnibus registries fixed in earlier phases, and each registry carries its source-phase conflict-of-interest handling forward unchanged. Two items of record apply to the registries used. *Audiophile headphones (v0.19).* The v0.19 record states: "The panel substitution of AKG → Denon documented in §5 was made out of an abundance of caution given that Samsung's subsidiary Harman International owns AKG; the substitution occurred prior to pre-registration lock." (v0.19 paper, Declaration of interest; v0.19 pre-registration §2.3; v0.19 DEVIATIONS Entry 1.) Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Source: HARMAN, "HARMAN Completes Sound United Acquisition to Expand Premium Audio Leadership", press release, Business Wire, September 23, 2025. In this synthesis Denon remains in the registry and in the primary analysis, as in every component study; every structure statistic is also reported without the Denon unit (sensitivity SA). *Automotive (v0.22).* Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands (Harman International: audio systems; Samsung SDI: battery cells; Samsung Display: infotainment). The source phase characterized them as non-competitive, with no brand-level competitive overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). These are supply relationships with no ownership involved; no v0.22 brand is removed. Cheil Worldwide is a marketing company of the Samsung group in which Samsung Electronics holds 28.43%. Cheil or its agency Iris has done advertising, public-relations or search-marketing work for five registry brands (conflict-of-interest screen of v0.62, DEVIATIONS Entry 0, Part F). They are Chevrolet (for GM Korea, 2017), BMW (UK consumer public relations, 2018) and Bentley (experiential agency of record in the Americas from 2021), and also Jack Daniel's (UK digital agency from 2022, since replaced) and Eucerin (search marketing for Beiersdorf from 2024). These five brands stay in every analysis as locked; the pre-registration specifies no sensitivity analysis without them. All statistics are computed automatically from locked inputs under the pre-registration. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
 
 ## Funding {-}
 
@@ -379,16 +394,34 @@ Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know*. Oxford Universit
 
 Sharp, B., & Romaniuk, J. (2021). *How Brands Grow Part 2: Including Emerging Markets, Services, Durables, New and Luxury Brands* (revised ed.). Oxford University Press.
 
-Programme records cited by version, as the locked pre-registration names them (OSF `ec6wh`; github.com/thirdsystem-aias/aias): the pre-registrations of Methodology v1.10 (Ranking, tag `v1.10-prereg-r2`), v1.11 (Sentiment, tag `v1.11-prereg-r1`), v1.12 (Coverage, tag `v1.12-prereg-r1`), v1.13 (Grounding, tag `v1.13-prereg-r1`) and v1.14 (Ranking redesign, tag `v1.14-prereg-r1`); the $t_4$ wave, v0.42 (tag `v0.42-prereg-r1`); the omnibus registries of v0.19 (audiophile headphones, SSRN 6809182), v0.20 (skincare, SSRN 6811441), v0.21 (cosmetics, SSRN 6815378), v0.22 (automotive, SSRN 6829118) and v0.23 (premium spirits, SSRN 6834298). HARMAN, "HARMAN Completes Sound United Acquisition to Expand Premium Audio Leadership", press release, Business Wire, September 23, 2025, <https://www.businesswire.com/news/home/20250923135384/en/HARMAN-Completes-Sound-United-Acquisition-to-Expand-Premium-Audio-Leadership>.
+Programme records cited by version, as the locked pre-registration names them (OSF `ec6wh`; github.com/thirdsystem-aias/aias): the pre-registrations of Methodology v1.10 (Ranking, tag `v1.10-prereg-r2`), v1.11 (Sentiment, tag `v1.11-prereg-r1`), v1.12 (Coverage, tag `v1.12-prereg-r1`), v1.13 (Grounding, tag `v1.13-prereg-r1`), v1.14 (Ranking redesign, tag `v1.14-prereg-r2`, re-locked before any $t_4$ answer; clarification C3), v1.16 (Ranking, last redesign, tag `v1.16-prereg-r1`; closing paper with v1.14, *Precedence Without Separation*, <https://thirdsystem.ai/studies/v1-14-16/>), v1.20 (Sentiment, re-scoring of v1.11's judge replies, tag `v1.20-prereg-r1`) and v1.21 (Sentiment, redesigned measure, tag `v1.21-prereg-r1`); the $t_4$ wave, v0.42 (tag `v0.42-prereg-r1`); the omnibus registries of v0.19 (audiophile headphones, SSRN 6809182), v0.20 (skincare, SSRN 6811441), v0.21 (cosmetics, SSRN 6815378), v0.22 (automotive, SSRN 6829118) and v0.23 (premium spirits, SSRN 6834298); the conflict-of-interest screen of v0.62 (tag `v0.62-prereg-r1`, DEVIATIONS Entry 0, Part F). HARMAN, "HARMAN Completes Sound United Acquisition to Expand Premium Audio Leadership", press release, Business Wire, September 23, 2025, <https://www.businesswire.com/news/home/20250923135384/en/HARMAN-Completes-Sound-United-Acquisition-to-Expand-Premium-Audio-Leadership>.
 
 \clearpage
 
 # Appendix: pre-registered descriptives {-}
 
-Table: Score distributions per part over the 112 units (D1): rated units, median, interquartile range, range.
+Table: Score distributions per part over the 112 units (D1; provisional): rated units, median, interquartile range, range.
 
 {{TABLE_D1}}
 
-Table: Units by the number of included parts on which they are rated (0 to $k$), by category (D9).
+Table: Units by the number of included parts on which they are rated (0 to $k$), by category (D9; provisional).
 
 {{TABLE_D9}}
+{% if STRUCT %}
+
+Table: Rank correlations among the members of $K$ on pairwise-complete sets and on the complete-profile set (D2; provisional; descriptive).
+
+{{TABLE_D2}}
+
+Table: The search-on profile: rank correlations of $P_{S1}$, $C^*_{S1}$, $R^*_{S1}$ and $G^*$ (D7; provisional; descriptive).
+
+{{TABLE_D7}}
+
+{{UK_LIST}}
+{% endif %}
+{% if ANY_FAIL_PART %}
+
+Table: Descriptive correlations of the parts that did not pass their own gate with the members of $K$ (§4.2, FAIL row; provisional; no verdict counts).
+
+{{TABLE_FAIL}}
+{% endif %}

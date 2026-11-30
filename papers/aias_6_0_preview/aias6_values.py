@@ -113,7 +113,12 @@ def sf1(x):
     return "0.0" if s in ("+0.0", "-0.0") else s.replace("-", "−")
 
 
-FORMATS = {f.__name__: f for f in (r3, r2, sr3, p4, pct0, i0, f1, sf1)}
+def r2m(x):
+    """r2 with a typographic minus (report sentences)."""
+    return r2(x).replace("-", "−")
+
+
+FORMATS = {f.__name__: f for f in (r3, r2, r2m, sr3, p4, pct0, i0, f1, sf1)}
 
 
 def d_len(x):
@@ -232,6 +237,76 @@ def marginal_legs(src, part):
             if v == "MARGINAL":
                 out.append((k, None, None, ["components", "v1.13", "verdicts", k]))
     return out
+
+
+# v1.13 writes its H1 and H2 legs as a list over the two conditions, search on first (score_v1_13.gate_statistics:
+# `for c in ("S1", "S0")`); every other leg list has one entry
+V113_CONDITIONS = ("search on", "search off")
+
+
+def component_legs(src, part, want=("MARGINAL",)):
+    """The legs of a component's own record whose verdict is in `want`, with their statistics where the record
+    holds them: [{"name", "verdict", "stats": [(condition or None, rho, n, path to rho, path to n)]}].
+    Ranking: v1.14 Stage 1 legs (H*: {rho, n, verdict}) and Stage 2 legs when Stage 2 exists. Coverage: the gate legs
+    of v1.12's paper_A_verdict, statistics from its `legs` block ({rho_w, n}). Grounding: v1.13's gate legs
+    (`gate.legs` where present, else `verdicts`), statistics from its `legs` block (a list per condition)."""
+    comp = src["components"]
+    out = []
+    if part == "R":
+        for cname in ("v1.14", "v1.14s2"):
+            for k, v in (comp.get(cname) or {}).items():
+                if k.startswith("H") and isinstance(v, dict) and v.get("verdict") in want:
+                    st = [(None, v.get("rho"), v.get("n"), ["components", cname, k, "rho"], ["components", cname, k, "n"])]
+                    out.append({"name": k, "verdict": v["verdict"], "stats": st})
+    elif part in ("Cov", "G"):
+        cname = "v1.12" if part == "Cov" else "v1.13"
+        doc = comp.get(cname)
+        if not doc:
+            return out
+        if part == "Cov":
+            verd = (doc.get("paper_A_verdict") or {}).get("legs") or {}
+        else:
+            g = doc.get("gate") if isinstance(doc.get("gate"), dict) else {}
+            verd = g.get("legs") or doc.get("verdicts") or {}
+        block = doc.get("legs") or {}
+        for k, v in verd.items():
+            if v not in want:
+                continue
+            entries = block.get(k)
+            st = []
+            if isinstance(entries, dict):
+                st.append((None, entries.get("rho_w"), entries.get("n"), ["components", cname, "legs", k, "rho_w"],
+                           ["components", cname, "legs", k, "n"]))
+            elif isinstance(entries, list):
+                for i, e in enumerate(entries):
+                    cond = V113_CONDITIONS[i] if (part == "G" and len(entries) == 2) else None
+                    st.append((cond, (e or {}).get("rho_w"), (e or {}).get("n"),
+                               ["components", cname, "legs", k, i, "rho_w"], ["components", cname, "legs", k, i, "n"]))
+            out.append({"name": k, "verdict": v, "stats": st})
+    return out
+
+
+# plain words for a leg, by its name: (paper label, report clause verb phrase, kind)
+def leg_words(name):
+    n = name.lower()
+    for key, label, said, kind in (
+            ("sep_presence_s1", "separation from search-on Presence", "partly followed Presence with search on", "sep"),
+            ("sep_presence_legacy", "separation from Presence on the legacy panel",
+             "partly followed Presence on the older panel", "sep"),
+            ("sep_presence", "separation from Presence", "partly followed Presence", "sep"),
+            ("sep_consistency", "separation from Consistency", "partly followed Consistency", "sep"),
+            ("sep_namingrate", "separation from the naming rate", "partly followed how often the brand is named", "sep"),
+            ("sep_ranking", "separation from Ranking", "partly followed Ranking", "sep"),
+            ("sep_sentiment", "separation from Sentiment", "partly followed Sentiment", "sep"),
+            ("sep_coverage", "separation from Coverage", "partly followed Coverage", "sep"),
+            ("retest", "retest stability", "were only partly stable from one wave to the next", "stab"),
+            ("rank_stability", "rank stability", "were only partly stable", "stab"),
+            ("run_reliability", "run-to-run stability", "were only partly stable from run to run", "stab"),
+            ("reliability", "reliability", "were only partly reliable", "stab"),
+            ("panel_replication", "replication on another panel", "only partly replicated on another panel", "rep")):
+        if key in n:
+            return label, said, kind
+    return None, None, None
 
 
 def joinand(xs):

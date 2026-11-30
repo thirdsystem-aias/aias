@@ -56,6 +56,13 @@ compared every real component file at its real-day ref with the synthetic fixtur
    Choice and L'Oreal Paris) sits beside the pinned `v42_brand_table.csv`, which the Preview reads unchanged as locked;
    whether the paper mentions it is a wording decision, not a scorer change.
 
+5. File the post-lock DEVIATIONS entries (coordinator, after a check): the drafts are in
+   `papers/aias_6_0_preview/proposed_deviations_preview.md` (preview-6.0-draft; lane F, Sun 11/29). Append them to
+   `osf/aias_6_0_preview/anchor/DEVIATIONS.md` on the locked branch (append only, C2) before the fill: the paper
+   counts the `## Entry N` headings in section 2.8, and a real fill refuses while Sentiment's fallback is pending and no
+   entry heading names Sentiment's legacy-panel reading. A synthetic rehearsal points the fill at a copy with
+   `AIAS6_DEVIATIONS=<file>` (refused in real mode).
+
 ## 2. Data lock and scoring, once (about 10 s of machine time)
 
 Use SHAs, not branch names, so the refs cannot move. In the locked branch's worktree:
@@ -93,7 +100,11 @@ python3 papers/aias_6_0_preview/tests/test_tokens_aias6.py                      
 ~/aias/venv/bin/python -m unittest reports.tests.test_build_report_aias6_preview reports.tests.test_ts_layout reports.tests.test_report_code   # 91 tests, 11 s
 ```
 Both merges were clean in the rehearsal (paper branch 6adada5 + the locked head a400aa8 into 7bb6c7d; and again
-paper branch cb87380 into draft 8498528 in a throwaway worktree). `test_library_v2_ids_resolve` fails while
+paper branch cb87380 into draft 8498528 in a throwaway worktree). Sun 11/29, lane F: merging the review fixes
+(paper branch 3c33282) into the draft conflicted in the template, the fill and make_scenarios_aias6.py, because the
+merge base was still d00e716 and the draft had its own Nov 25 edits of those files; the paper branch's copies were
+taken (they are the draft's text, synced in 377bd88, plus the fixes). Since that merge (37d6b12) the merge base is
+3c33282, and a later paper-branch commit merges cleanly. `test_library_v2_ids_resolve` fails while
 `Try system book/photo_library_ai/selected/print/AIAS-3.0-curved-slats.png` is missing (moved by another lane on
 Sun ~10:47 pm); it does not touch the Preview's cover.
 
@@ -222,10 +233,10 @@ the wording calls.
 4. **Report file name** on the site: `aias_6_0_preview_report.pdf` (rehearsal choice after
    `aias_2_0_synthesis_report.pdf`); fix before the real hand-off if another name is wanted.
 5. **v0.42 erratum** (Nov 25): whether the paper names it (the Preview reads the pinned original, as locked).
-6. **Report limitation sentence** "Sentiment is judged by AI models ..." prints even when Sentiment is NOT RUN (fixed
-   text in `LIMITS`); harmless but could be conditional.
-7. **No test fixture with a v1.14 Stage 2 file**: the paper and token suites still cover Stage 2 only through
-   `six_parts` (GATE PASS); the Stage 2 MARGINAL path is exercised by `rehearsal/make_rehearsal_scenario.py`
-   (`--h3=MARGINAL` for a MARGINAL retest leg) and checked by eye. A fixture `ranking_final_marginal` would lock it in.
+6. ~~Report limitation sentence on Sentiment~~: done Sun 11/29 (lane F): it prints only when S_t4 was scored, else
+   "Sentiment has no score on this panel."
+7. ~~No test fixture with a v1.14 Stage 2 file~~: done Sun 11/29 (lane F): fixtures `ranking_final_marginal` (Stage 2
+   GATE MARGINAL, retest leg MARGINAL) and `ranking_final_fail` (GATE FAIL). The rehearsal scenario takes
+   `--gate=FAIL --h3=FALSIFIED` for a FAIL case.
 8. **Photo library**: `selected/print/AIAS-3.0-curved-slats.png` disappeared during the rehearsal (another lane's work,
    ~10:47 pm); one report test fails until it is back. The Preview's own cover file is present.
