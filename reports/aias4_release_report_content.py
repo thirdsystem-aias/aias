@@ -32,13 +32,13 @@ STANDFIRST = [
 
 GLANCE_NUMBERS = [
     {"value": "{{P:DIS_JOINT}}", "unit": "",
-     "label": "How far {{X:PART_LC}} can be predicted from the three released scores together",
-     "source": "{{P:DIS_N}} brands rated on all four; separate at {{L:a.band.conf}} or below"},
+     "label": "How far {{X:PART_LC}} follows the three released scores together",
+     "source": "{{P:DIS_N}} brands on all four; separate at {{L:a.band.conf}} or less"},
     {"value": "{{P:CAL_SHARE_RATED}}", "unit": "",
      "label": "Share of brands named often enough to rate for {{X:PART_LC}}",
      "source": "of {{L:a.units}} brands in five categories"},
-    {"value": "{{P:CAL_RHO_AP}}", "unit": "",
-     "label": "Rank correlation of the best combined score with Presence",
+    {"value": "{{P:CAL_RHO_AP_VALUE}}", "unit": "",
+     "label": "Rank correlation of the named combined score with Presence",
      "source": "against the pre-set line"},
 ]
 
@@ -85,7 +85,7 @@ CHARTS = {
         "subtitle": "Brands rated in both weeks, within category",
         "data": "I1 (the part's retest output)"},
     "report_fig_03_four_scores.pdf": {
-        "title": "Rank correlations within category for each pair of the four scores",
+        "title": "Rank correlations within category of {{X:PART_LC}} with each released score and with all three",
         "subtitle": "{{P:DIS_N}} brands rated on all four",
         "data": "{{P:FIG_DISSOCIATION}}"},
     "report_fig_04_calibration.pdf": {
@@ -111,7 +111,7 @@ FINDINGS = [
      "body": ["{{P:PART_RETEST_SENTENCE}}"]},
     {"title": "Four scores on the same brands",
      "chart": "report_fig_03_four_scores.pdf",
-     "caption": "Rank correlations within category for each pair of scores, with the pre-set band. Source: "
+     "caption": "Rank correlations within category of {{X:PART_LC}} with each released score and with all three, with the pre-set band. Source: "
                 "{{P:DEPOSIT}}.",
      "body": ["{{P:DIS_RHO_COV_X}} {{X:OVERLAP_NOTE}}", "{{P:DIS_PREVIEW_SENTENCE}}", "{{P:REPORT_HEADLINE}}"]},
     {"title": "How the four scores are reported together",
