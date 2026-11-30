@@ -9,7 +9,7 @@
       "1.2 \u2014 report design system v2, approved by Pablo on Nov 11, 2026: a tier on each document (see third_system_brand.json publication_tiers), section_template per tier, word_budget, and the running-header label ('Focal-Brand Study' retired). Nov 12, 2026: section_template.page_templates.closing_page (Tier 1 closing page with colophon and Indigo band), approved with the AIAS 2.0 report r3.",
       "1.2, Nov 13, 2026 \u2014 Pablo's decisions 13 (updated) and 14 (Nov 13, 7:13 am): report_catalogue (every report's catalogue code TS-{TYPE}-{STUDY}-{REV}; the published reports backfilled without re-rendering); closing_page band line (wordmark, thirdsystem.ai in lower case, the report code, the page number); footer.last_page_text (Tiers 2 and 3). The website is printed in lower case everywhere.",
       "1.2, Nov 15, 2026 \u2014 page_templates.small_print (Pablo, Nov 15, 8:33 am): type scale and layout of numbered notes, margin callouts and the closing Disclosures block, for new reports only.",
-      "1.2, Nov 22, 2026 \u2014 page_templates.brief_page (Pablo's approval of the brief format, Nov 22, 10:47 am): Tier 3 front and text pages drawn by ts_layout.brief_page(); report_catalogue entries TS-BR-v1.20-r1, TS-BR-v1.12-r1, TS-BR-v1.19-r1, TS-BR-v1.14-r1, TS-BR-v0.43-r1, TS-BR-v1.13-r1 and TS-BR-v0.62-r1."
+      "1.2, Nov 22, 2026 \u2014 page_templates.brief_page (Pablo's approval of the brief format, Nov 22, 10:47 am): Tier 3 front and text pages drawn by ts_layout.brief_page(); report_catalogue entries TS-BR-v1.20-r1, TS-BR-v1.12-r1, TS-BR-v1.19-r1, TS-BR-v1.14-r1, TS-BR-v0.43-r1, TS-BR-v1.13-r1, TS-BR-v0.62-r1 and TS-BR-v0.65-r1."
     ]
   },
   "product_structure_summary": {
@@ -2371,6 +2371,28 @@
         "status": "current",
         "held": false,
         "note": "Tier 3 brief of the v0.62 non-English wave paper (r2, 5749211), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; requested by Pablo Wed Nov 25, 2026, 4:41 pm. Review gate record reviews/TS-BR-v0.62-r1/2026-11-25.md. Deposited beside the paper in OSF v62/paper/ (osf.io/ec6wh), verified by SHA-256 (API and re-download); receipt in reports/briefs/v0_62/osf_receipt.json."
+      },
+      {
+        "code": "TS-BR-v0.65-r1",
+        "type": "BR",
+        "study": "v0.65",
+        "rev": "r1",
+        "title": "In Spanish, Korean and Chinese, AI models tied the same brands to culture as in English",
+        "date": "2026-11-30",
+        "date_source": "PDF CreationDate 2026-11-30 (not yet deposited or published)",
+        "tier": 3,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": "8c485a5",
+        "repo_path": "reports/briefs/v0_65/TS-BR-v0.65-r1_in-spanish-korean-and-chinese-ai-models-tied-the-same-brands.pdf",
+        "osf_path": "v65/paper/TS-BR-v0.65-r1_in-spanish-korean-and-chinese-ai-models-tied-the-same-brands.pdf",
+        "osf_version": null,
+        "sha256": "17fa7e3f1b7b8d655a506f08e5747376d11444fe4a59c3e9bf3610a1ce12d59d",
+        "sha256_source": "local build at 8c485a5 (reports/briefs/v0_65/TS-BR-v0.65-r1_in-spanish-korean-and-chinese-ai-models-tied-the-same-brands.pdf)",
+        "website": null,
+        "status": "current",
+        "held": false,
+        "note": "Tier 3 brief of the v0.65 cross-cultural identity-load paper (r1, 8c485a5), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; shipped on the runner's defaults (Pablo, Nov 30, 2026, 12:02 pm). Review gate record reviews/TS-BR-v0.65-r1/2026-11-30.md. osf_path is the planned location beside the paper in OSF v65/paper/ (osf.io/ec6wh); staged in _runner_tmp/r1130b_v065, not yet deposited."
       }
     ]
   }
