@@ -1,5 +1,5 @@
 """AIAS 6.0 Preview report (Tier 1, report design system v2): content, managerial register (P1-P5, no hypothesis
-labels). DRAFT SKELETON, pre-data (branch preview-6.0-draft, Nov 25, 2026). Not built, not published.
+labels). DRAFT SKELETON, pre-data (branch preview-6.0-draft, Nov 25, 2026). Not built or published.
 
 Every number and every outcome word is a {{v:KEY}} token resolved by papers/aias_6_0_preview/tokens_aias6.py from
 the locked scorer's outputs (osf/aias_6_0_preview/outputs/, written once after the data lock, section 11.4) or
@@ -14,7 +14,7 @@ section 5); the validation status line printed once; no single AIAS number per b
 is plotted and never repeats or paraphrases its finding's title (CLAUDE.md, Nov 9, 2026); the report omits the
 author's employer by name (brand file, byline.commercial_outputs_disclosure) and the small-print COI carries
 every item of record from the paper's Declarations in employer-neutral words; AI-use statement verbatim.
-Builder (to fork after the data lock, not before): reports/build_report_v44_r1.py with reports/ts_layout.py and
+Builder (to fork after the data lock and never before): reports/build_report_v44_r1.py with reports/ts_layout.py and
 reports/small_print.py from branch v0.44-report. Report code: see REPORT_CODE.
 
 Pablo's nine Preview calls (control panel, Wed 2026-11-25, 7:15 am CT, "Ok to all", as drafted at ~0:35 am):
@@ -165,7 +165,7 @@ FINDINGS = [
          "The test compared every pair of included parts, and each part with all earlier parts together. Of the "
          "{{v:pv.structure.k}} included parts, {{v:pv.structure.d}} were separate or partly separate readings "
          "(Presence counted as the anchor). Separate: {{v:pv.structure.distinct}}. Partly separate: "
-         "{{v:pv.structure.partly}}. Not separate: {{v:pv.structure.not_distinct}}.",
+         "{{v:pv.structure.partly}}. Overlapping: {{v:pv.structure.not_distinct}}.",
      ]},
     {"requires": ["STRUCT"],
      "verdict": "{{v:pv.pc.verdict}}",
