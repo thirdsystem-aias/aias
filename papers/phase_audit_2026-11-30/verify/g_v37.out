@@ -1,0 +1,17 @@
+n 53 {'v0.20': 19, 'v0.21': 19, 'v0.22': 15}
+v0.20 distinct float phi 14 exact 12
+v0.21 distinct float phi 18 exact 17
+v0.22 distinct float phi 12 exact 12
+== phi_fl: pooled rho -0.00806  partial +0.00357
+   LOSO ['drop v0.20: -0.1121', 'drop v0.21: +0.0869', 'drop v0.22: -0.0176']
+   per-sub ['v0.20: +0.1369', 'v0.21: -0.1716', 'v0.22: -0.1247']
+   perm p (seed 370037, 10k) 0.9556  partial perm p 0.9804
+   centred pooled -0.0387
+== phi_ex: pooled rho -0.00257  partial +0.00679
+   LOSO ['drop v0.20: -0.1110', 'drop v0.21: +0.0953', 'drop v0.22: -0.0106']
+   per-sub ['v0.20', 'v0.21', 'v0.22']
+   per-sub exact v0.20 +0.1504
+   per-sub exact v0.21 -0.1699
+   per-sub exact v0.22 -0.1247
+   perm p (seed 370037, 10k) 0.9852  partial perm p 0.9605
+   centred pooled -0.0332

@@ -1,0 +1,5 @@
+flagged 57 t1 analyzable 29
+t1 table vs roster analyzability mismatches: []
+t1 all-zero -> t2 non-zero: 5 [('v0.19', 'Denon'), ('v0.21', 'Chantecaille'), ('v0.22', 'Lucid'), ('v0.23', 'S14'), ('v0.23', 'S18')]
+t1 analyzable -> t2 all-zero: 1 [('v0.20', 'Tower 28')]
+t2 analyzable phantoms: 33

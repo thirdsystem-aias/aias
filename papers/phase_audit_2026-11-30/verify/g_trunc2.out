@@ -1,0 +1,9 @@
+largest gap 355.837687 s between 2026-11-09T14:25:59.367731+00:00 and 2026-11-09T14:31:55.205418+00:00 ; rows before: 132
+interrupted per model Counter({'claude-opus-4-5': 22, 'claude-sonnet-4-5': 22, 'gpt-4o': 22, 'gpt-4o-mini': 22, 'gemini-2.5-flash': 22, 'gemini-2.5-flash-lite': 22})
+study calls 852
+study only claude-opus-4-5: 9 of 142 (6.3%)
+study only claude-sonnet-4-5: 0 of 142 (0.0%)
+study only gemini-2.5-flash: 36 of 142 (25.4%)
+study only gemini-2.5-flash-lite: 8 of 142 (5.6%)
+study only gpt-4o: 0 of 142 (0.0%)
+study only gpt-4o-mini: 0 of 142 (0.0%)

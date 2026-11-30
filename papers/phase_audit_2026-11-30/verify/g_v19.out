@@ -1,0 +1,10 @@
+Cfl rated per substrate at t3 {'v0.19': 8, 'v0.20': 9, 'v0.21': 13, 'v0.22': 14, 'v0.23': 10}
+  raw: dissociation |rho(C*t3,Pt3)| 0.1895 (n 54);  reliability rho(C*t2,C*t3) 0.6473 (n 52)
+  pct: dissociation |rho(C*t3,Pt3)| 0.0317 (n 54);  reliability rho(C*t2,C*t3) 0.6470 (n 52)
+  cen: dissociation |rho(C*t3,Pt3)| 0.0892 (n 54);  reliability rho(C*t2,C*t3) 0.6007 (n 52)
+Cex rated per substrate at t3 {'v0.19': 8, 'v0.20': 9, 'v0.21': 13, 'v0.22': 14, 'v0.23': 10}
+  raw: dissociation |rho(C*t3,Pt3)| 0.1895 (n 54);  reliability rho(C*t2,C*t3) 0.6484 (n 52)
+  pct: dissociation |rho(C*t3,Pt3)| 0.0317 (n 54);  reliability rho(C*t2,C*t3) 0.6494 (n 52)
+  cen: dissociation |rho(C*t3,Pt3)| 0.0892 (n 54);  reliability rho(C*t2,C*t3) 0.6019 (n 52)
+Cfl K1 t1=0.0729 K1 t2=0.0815 K2 ADD t1=0.9712 K2 ADD t2=0.9750 retest A ADD=0.9617 K2 MOD t1=0.9886 K2 MOD t2=0.9916 retest A MOD=0.9710 retest C*=0.7357
+Cex K1 t1=0.0716 K1 t2=0.0816 K2 ADD t1=0.9712 K2 ADD t2=0.9750 retest A ADD=0.9622 K2 MOD t1=0.9886 K2 MOD t2=0.9917 retest A MOD=0.9706 retest C*=0.7397

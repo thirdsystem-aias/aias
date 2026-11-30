@@ -1,0 +1,21 @@
+rows per wave {'t1': 112, 't2': 112, 't3': 112} float phi != table: 0
+===== phi fl
+H_Phi_LongHorizon t2-t3 pooled rho 0.68066 n 80  within-substrate 0.62862
+   LOSO {'v0.19': np.float64(0.6542), 'v0.20': np.float64(0.7296), 'v0.21': np.float64(0.6788), 'v0.22': np.float64(0.6372), 'v0.23': np.float64(0.6847)}
+t1-t2 pooled rho (v1.8 two-wave / gate P2) 0.64539 n 83
+t1-t2 trio (v0.37 tertiary) rho 0.63744 n 52
+Decay: n 80 rho12 0.65631 rho13 0.63780 D +0.01851
+Drift rho +0.03240  baseline t2 coupling +0.15148
+===== phi ex
+H_Phi_LongHorizon t2-t3 pooled rho 0.68630 n 80  within-substrate 0.63508
+   LOSO {'v0.19': np.float64(0.658), 'v0.20': np.float64(0.7321), 'v0.21': np.float64(0.6875), 'v0.22': np.float64(0.6447), 'v0.23': np.float64(0.6911)}
+t1-t2 pooled rho (v1.8 two-wave / gate P2) 0.64169 n 83
+t1-t2 trio (v0.37 tertiary) rho 0.63061 n 52
+Decay: n 80 rho12 0.65287 rho13 0.64173 D +0.01114
+Drift rho +0.02706  baseline t2 coupling +0.15832
+Drift with exact percentile deltas, phi fl: rho +0.03151
+Drift with exact percentile deltas, phi ex: rho +0.02553
+D bootstrap 95% (fl): [-0.129, +0.170]
+drift (fl, exact deltas) rho +0.0315 two-sided p 0.780
+D bootstrap 95% (ex): [-0.135, +0.161]
+drift (ex, exact deltas) rho +0.0255 two-sided p 0.818

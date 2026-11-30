@@ -1,0 +1,24 @@
+# Phase-paper audit: lane G verification (Mon 30 Nov 2026) — DRAFT, nothing posted
+
+Input: lane F findings, `_worktrees/_runner_tmp/r1130b_audit_phase/findings.md`. Its scripts were not re-run. Every number below comes from lane G's own code in `verify/` (outputs `verify/*.out`), run on trees exported from origin/v0.35 (61ee67d), origin/v0.36 (d229fd7), origin/v0.37 (1619643), origin/v0.41 (af8fe59) and origin/v1.9 (43dd41c), with the locked rules read at tags v0.37-prereg-r2, v0.41-prereg-r1 and v1.9-prereg-r1. Exact ties: φ as a Python `Fraction` from the integer count vectors. The website PDFs (website origin/main 1677e79) of v0.35, v0.36, v0.37, v0.41 and v1.9 are byte-identical to the repo PDFs (SHA-256 checked), so every item is in public text.
+
+| Item | Verdict | Key numbers (published → recomputed) | New? |
+|---|---|---|---|
+| A1 v0.37 φ ties | CONFIRMED | ρ −0.008 → −0.003; perm p 0.955 → ≈0.985; partial +0.004 → +0.007; LOSO −0.112/+0.087/−0.018 → −0.111/+0.095/−0.011; per substrate +0.137/−0.172/−0.125 → +0.150/−0.170/−0.125; **also tertiary t1→t2 0.637 → 0.631 (not in lane F)**. Float run reproduces every published value. Verdict FALSIFIED / CLEAN-NULL stands | New for v0.37 (STATUS.md line 243 covered only v0.41 H_Drift) |
+| A2 v0.41 + v1.8 φ ties | CONFIRMED for v0.41 and v1.8; NOT CONFIRMED that v1.9 quotes 0.645 (it doesn't) | v0.41: 0.681 → 0.686; within 0.629 → 0.635; LOSO 0.637–0.730 → 0.645–0.732; ρ12/ρ13 0.656/0.638 → 0.653/0.642; D +0.019 → +0.011 (CI ≈ −0.135, +0.161); drift 0.032 → **0.026** (p ≈ 0.82); drift baseline 0.151 → 0.158. v1.8 two-wave 0.645 → 0.642 (v1.8 abstract, §4.6, Fig. 4; v0.41 §1, §4). Verdicts stand | Partly: the AIAS 2.0 erratum (row 7) already gives 0.642/0.686/0.011/0.026 where the synthesis quotes them; nothing yet on the v0.41 or v1.8 pages; v1.8 row 11 doesn't include it |
+| A2b v1.9 own tie values | CONFIRMED (found by lane G) | K1 t1 0.073 → 0.072; C* retest 0.736 → 0.740 (Table 1, C_φ FLOOR rows); H_Consistency_Reliability 0.647 → 0.648 (abstract, Table 2) | Same values already in row 7 for AIAS 2.0; new for v1.9 |
+| A3 v1.9 rank basis | CONFIRMED | Dissociation t3: raw 0.1895 (published), percentile 0.0317, centred 0.0892; reliability 0.6473 / 0.6470 / 0.6007; rated per substrate 8/9/13/14/10 | Wording error new; centred values already in STATUS.md line 243 |
+| A4 v0.36 n | CONFIRMED (one nuance) | Clustering on 55 (8/10/14/14/9 with mean recall ≥ 1); text §2.5, §3.2 and Fig. 3 caption say 112. Nuance: Fig. 3's left panel heading prints "112 -> 55 defined", so the paper does state 55 once | New |
+| A5 v0.41 truncation | CONFIRMED, extended | 1,157 provenance rows, 1,013 counted (144 A_judge dropped). Sonnet 193 = 142 study + 22 interrupted + 29 B_code; its one truncation is a B_code call (study calls 0 of 142). B_code = `judge_elaboration_batch` (Sonnet, max_tokens 200) inside `score_phase_b`; mention counts are deterministic, the step is not. **Extension:** §5 "Flash ended 35% of its calls" is 58/164 incl. 22 interrupted (all truncated); scored calls 36/142 (25.4%); Opus 9, Flash Lite 8 | Partly: row 7 already gives this for AIAS 2.0; new for v0.41 |
+| A6 v0.35 phantoms | CONFIRMED | 5 gain (t1 all-zero → t2 non-zero), 1 drops (t1 analyzable → t2 zero); 29 → 33 correct | New |
+| A7 v0.37 refs / COI | PARTLY | v1.8 "in preparation" (SSRN 6963359, posted Jul 15): confirmed. v0.38 = home roasters, no Phantom × φ phase: confirmed. v0.30, v0.35 declined by SSRN (CLAUDE.md list): confirmed; links not fetched. **COI "since 2016": already corrected** by row P1 (OSF `v37/`, `v37/paper/` ERRATUM_COI_2026-11-24, site note live Nov 25); lane F also missed that v0.35 and v0.36 carry the same wording (also in P1) | References new; COI not new |
+
+Judgement calls (no correction drafted):
+- B1: checked. All 19 excluded trio units have R_cat_total = R_cult_total = 0, so IL-Direct = 0 by construction. The "neutral category staples" reading is not supported by data. Recommend a wording fix at the next revision only.
+- B2: not independently checked (v1.6/v0.22 sources); the v0.37 abstract's v0.20 quote is already covered by row 9.
+- B3: checked. Centred pooled ρ with exact ties −0.033 (float −0.039). Clean null either way; the locked method is the raw pooled one.
+- B4, B5: not re-checked; wording-only. Recommend no row.
+
+Drift figure reconciliation: published 0.0324 (float φ, float percentile deltas); lane 5's 0.0315 (float φ, exact deltas); lane F's ≈0.027 (exact φ, float deltas); fully exact 0.0255 = row 7's 0.026. Use 0.026.
+
+Not checked: v0.37 and v0.41 report PDFs on OSF (they may quote the same figures); the methodology ledger on the site (it renders the verdict files; no 3-decimal matches found in site content other than abstracts.json); OSF folder layout (destinations follow the Nov 24 and Nov 10 notes).
