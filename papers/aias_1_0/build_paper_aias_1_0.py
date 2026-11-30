@@ -40,6 +40,9 @@ DEFAULT_TEMP   = PAPER_DIR / "_aias_1_0_synthesis_paper_pre.md"
 
 RESOURCE_PATH = f"{PAPER_DIR}:{FIGS_DIR}"
 
+# Plain name for the PDF Author field (the YAML author: block carries LaTeX).
+AUTHOR_META_FILTER = AIAS_ROOT / "scripts" / "pandoc" / "plain_author_meta.lua"
+
 
 # --- Unicode → LaTeX substitutions (Carlito glyph-gap defense) --------------
 # Canonical dict from build_paper_v1_6.py.
@@ -85,6 +88,7 @@ def run_pandoc(source: Path, output: Path, resource_path: str) -> int:
         "pandoc",
         "--pdf-engine=xelatex",
         f"--resource-path={resource_path}",
+        f"--lua-filter={AUTHOR_META_FILTER}",
         str(source),
         "-o", str(output),
     ]
