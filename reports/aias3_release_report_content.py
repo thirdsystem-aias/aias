@@ -169,7 +169,7 @@ FINDINGS = [
          "together did not predict a brand's Coverage: the adjusted correlation was {{P:DIS_JOINT}}, with a likely range up to {{P:DIS_JOINT_CI_HI}}. Pair by "
          "pair, Coverage correlated at {{P:DIS_RHO_P_COV}} with Presence and {{P:DIS_RHO_C_COV}} with Consistency.",
          "Those brands are mostly the well-named ones, so the comparison is made among brands that AI already "
-         "names often. {{P:DIS_PREVIEW_SENTENCE}}",
+         "names often. {{P:REPORT_PREVIEW_SENTENCE}}",
          "{{P:REPORT_HEADLINE}} {{P:REPORT_PROVISO}}",
      ]},
     {"requires": ["PRED_RESULT"],

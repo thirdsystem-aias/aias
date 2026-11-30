@@ -91,6 +91,11 @@
   "SCOI_LABEL": "S-COI, without the six flagged units (3 in U3)",
   "CLASS_PROVISO": "(Wording class A, provisional: G3, the AIAS 6.0 Preview's Coverage status, is not issued.)",
   "REPORT_PROVISO": "Provisional: one pre-set check, the AIAS 6.0 Preview's own Coverage tests, is still to come.",
+  "DIS_PREVIEW_POINTER": "Its Coverage tests did not exist when the release analyses ran; they are read at the data lock (Section 4.5).",
+  "PAPER_STATUS_LEAD": "DRAFT before the data lock (branch `aias-3.0-draft`).",
+  "CLASS_STATUS_INTRO": "computed mechanically with G3 not issued; the class is therefore provisional until G3 is read (Section 7).",
+  "CLASS_STATUS_45": "at the time of the release runs; with G3 not issued the class is A, provisional until G3 is read.",
+  "CLASS_LIMIT": "7. **Provisional class.** The class (A) was computed before the AIAS 6.0 Preview's Coverage tests existed (G3 not issued). It is recomputed by the same rule at the data lock if the Preview's outputs exist then, and otherwise by the dated addendum of the pre-registration's §11.4, only before the paper lock.",
   "REL_MEDIAN_NOTE": "median across all 64 ways of halving: 0.459",
   "DEPOSIT": "OSF, osf.io/ec6wh (DOI 10.17605/OSF.IO/EC6WH), AIAS 3.0 folder",
   "MONTH": "December 2026",
@@ -869,6 +874,33 @@
     "G3"
    ]
   },
+  "DIS_PREVIEW_POINTER": {
+   "note": "pre-lock; datalock_aias3.py rewrites it from the Preview's status"
+  },
+  "PAPER_STATUS_LEAD": {
+   "note": "pre-lock build stage; datalock_aias3.py rewrites it at the data lock"
+  },
+  "CLASS_STATUS_INTRO": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "CLASS"
+   ]
+  },
+  "CLASS_STATUS_45": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "CLASS"
+   ]
+  },
+  "CLASS_LIMIT": {
+   "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
+   "path": "osf/aias_3_0/outputs/aias_3_0_dissociation.json",
+   "where": [
+    "CLASS"
+   ]
+  },
   "REL_MEDIAN_NOTE": {
    "commit": "6e8f1570de0967749a7ab2e8e0a4e968c9a18c06",
    "path": "osf/methodology/v1_19/outputs/v119_verdicts.json",
@@ -963,6 +995,7 @@
   "DIS_CC_CI_HI": 0.28048822177442384
  },
  "pending": {
+  "REPORT_PREVIEW_SENTENCE": "the managerial form of DIS_PREVIEW_SENTENCE for report finding 05 (no labels); written by datalock_aias3.py from the Preview's results at the data lock",
   "DIS_PREVIEW_SENTENCE": "G3: the AIAS 6.0 Preview's Coverage tests (results_aias_6_0_preview.json) do not exist until the Preview's data lock (~Fri 12/4-Sat 12/5); read at the release data lock or by the dated addendum of pre-registration section 11.4",
   "DATA_LOCK_TAG": "tag aias-3-0-data-locked: written at the release data lock, right after the Preview's",
   "REPORT_CODE": "Pablo's call; catalogue convention gives TS-SY-AIAS3.0-r1 (used provisionally by the pre-lock build)",
