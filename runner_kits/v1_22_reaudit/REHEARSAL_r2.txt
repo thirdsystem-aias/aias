@@ -1,0 +1,19 @@
+sandbox /Users/pablou/aias/_worktrees/_runner_tmp/v122_reaudit_rehearsal/20261201T081603Z
+R0 live preflight, real paths, now | expect refused | got rc=3 ['clock_after_t5_window_open', 't5_last_call_passed']
+R1 before t5 window opens | expect refused clock | got rc=3 refusals=['clock_after_t5_window_open']
+R2 t5 ended in PAUSE | expect refused t5 | got rc=3 refusals=['t5_last_call_passed']
+R3 PAUSE + C5 resolved note | expect eligible | got rc=0 refusals=[]
+R4 done with 875/876 answered | expect refused t5 (re-run pass may follow) | got rc=3 refusals=['t5_last_call_passed']
+R5 875/876 after the one re-run pass | expect eligible | got rc=0 refusals=[]
+R6 paid process in ps | expect refused no_paid_job | got rc=3 refusals=['no_paid_job_running']
+R7 after kit NOT_AFTER | expect refused clock_not_after | got rc=3 refusals=['clock_not_after_kit_limit']
+R8 no result line, inside t5 window | expect refused t5 | got rc=3 refusals=['t5_last_call_passed']
+R9 no result line, past t5 72-h deadline | expect eligible | got rc=0 refusals=[]
+R10 start while lock held | expect exit 4 | got exit 4
+R11 stub collector fails | expect exit 6, failed | got exit 6 failed 
+R12 stub run end to end | expect exit 0, finished_checks_ok | got exit 0 finished_checks_ok 
+   post-check: [('records_exist', True), ('one_record_per_unit', True), ('window_pass3_written', True), ('window_prereg_commit', True), ('window_audit_sha256', True), ('raw_html_git_ignored', True)]
+   reported p1 outcomes: {'ok': 77, 'blocked': 23, 'robots_unavailable': 7, 'None': 5} min recorded hop gap 8.743
+R13 second start after a finished run | expect exit 3 records_absent | got exit 3 refused records_absent
+R14 --wait: refused until t5 log says done, then runs | expect exit 0, finished_checks_ok | got exit 0 finished_checks_ok t5_last_call_passed ['checking', 'waiting', 'waiting', 'waiting', 'running', 'finished_checks_ok']
+sandbox kept: /Users/pablou/aias/_worktrees/_runner_tmp/v122_reaudit_rehearsal/20261201T081603Z
