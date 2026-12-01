@@ -31,3 +31,6 @@ runbooks/bin/v043_snapshot.sh stage2 --n 1 --go    # Mar 10; --n 2 on Mar 11; --
 **Outputs.** `~/aias/_worktrees/v0.43/osf/v43/data/trends_raw/snapshot_<UTC date>/` and `stage2_<n>/` (28 JSON each), pushed on `v0.43`. Jan and Feb → ec6wh. From Mar 1 → git now, Zenodo with the Stage 2 record (RB-03).
 
 **Still needs a Claude run:** the §2.6 amendments (Ranking, Sentiment, Coverage, Grounding hypotheses) before Mar 10, and Stage 2 scoring and paper (spring 2027).
+
+**Deposit log**
+- 2026-12-01 (December snapshot): pulled on v0.43 (dd78374); uploaded to OSF ec6wh v43/data/trends_raw/snapshot_2026-12-01/ by the control chat, 10:43:39 to 10:45:46 UTC, on Pablo ok of 4:41 am CT. 28 JSON files, 1,851,317 B; script verify 28 match, 0 mismatch, 0 missing; independent OSF API check 28 of 28 SHA-256 and sizes match. Receipt ~/aias/_worktrees/_runner_tmp/r1201_ctl_v43/upload_receipt.json (SHA-256 6ac9458d...384f), SHA256SUMS beside it (5ca4a052...7f44). Recorded by the AIAS runner, 5:05 am CT run.
