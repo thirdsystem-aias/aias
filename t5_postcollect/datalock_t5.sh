@@ -18,7 +18,7 @@
 #                                                           # chain runs); no write to the repository
 #         zsh t5_postcollect/datalock_t5.sh --plan        # print the plan and the exact commands, nothing else
 # env:    WT (default ~/aias/_worktrees/v0.45)  BRANCH (v0.45)  RUNTMP (~/aias/_worktrees/_runner_tmp)
-#         KIT_STATUS (RUNTMP/t5_status.json)  COMMIT_TRAILER (text appended to commit messages, optional)
+#         KIT_STATUS (RUNTMP/t5_arm/status.json)  COMMIT_TRAILER (text appended to commit messages, optional)
 #         ACCEPT_INCOMPLETE="<who, when, channel>"  lock with fewer than 876 answered calls before the re-run pass
 #         REHEARSAL=1 + AUTO_GO=1: rehearsal only (refused unless origin is a local path under RUNTMP)
 setopt pipefail no_nomatch
@@ -26,7 +26,7 @@ MODE=${1:-full}
 WT=${WT:-$HOME/aias/_worktrees/v0.45}
 BRANCH=${BRANCH:-v0.45}
 RUNTMP=${RUNTMP:-$HOME/aias/_worktrees/_runner_tmp}
-KIT_STATUS=${KIT_STATUS:-$RUNTMP/t5_status.json}
+KIT_STATUS=${KIT_STATUS:-$RUNTMP/t5_arm/status.json}
 PC=${0:A:h}
 TS=$(date -u +%Y%m%dT%H%M%SZ)
 LOG=${DATALOCK_LOG:-$RUNTMP/t5_datalock_$TS.log}

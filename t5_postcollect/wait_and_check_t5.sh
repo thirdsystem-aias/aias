@@ -18,7 +18,7 @@
 setopt pipefail no_nomatch
 WT=${WT:-$HOME/aias/_worktrees/v0.45}
 RUNTMP=${RUNTMP:-$HOME/aias/_worktrees/_runner_tmp}
-KIT_STATUS=${KIT_STATUS:-$RUNTMP/t5_status.json}
+KIT_STATUS=${KIT_STATUS:-$RUNTMP/t5_arm/status.json}
 POLL=${POLL:-120}
 QUIET_MIN=${QUIET_MIN:-10}
 GIVE_UP_UTC=${GIVE_UP_UTC:-2026-12-07T12:00:00Z}
@@ -34,6 +34,7 @@ trap 'rm -f $PIDF' EXIT
 say "start pid $$; WT=$WT KIT_STATUS=$KIT_STATUS POLL=${POLL}s QUIET_MIN=$QUIET_MIN give-up $GIVE_UP_UTC"
 LOGF=$WT/osf/v45/data/collect_v0_45.log
 paused_told=0
+kit_told=0
 
 kit_state() {  # finished | <other> | none | stale:<x>
   [[ -f $KIT_STATUS ]] || { print none; return }
@@ -59,6 +60,11 @@ while true; do
     say "PAUSED: $(grep -E '^result: ' $LOGF | tail -1 | cut -c1-160) -- Pablo's OK needed (LOCK_STEPS 10)"
     notify "t5 collection PAUSED by the budget guard: Pablo's OK needed"; paused_told=1
   fi
+  if [[ $ks == halted || $ks == refused || $ks == disarmed ]] && (( kit_told == 0 )); then
+    say "ARM KIT $ks ($KIT_STATUS): $(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("reason") or "")' $KIT_STATUS 2>/dev/null | cut -c1-200) -- Pablo OK needed; still waiting"
+    notify "t5 arm kit state=$ks (paused/stopped/failed): Pablo OK needed"; kit_told=1
+  fi
+  [[ $ks != halted && $ks != refused && $ks != disarmed ]] && kit_told=0
   [[ $ls_ != paused ]] && paused_told=0
   say "waiting: kit=$ks log=$ls_ procs=${procs:+yes}${procs:-none} log_age_min=$age"
   sleep $POLL

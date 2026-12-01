@@ -94,7 +94,7 @@ tests' generator; a synthetic collection log with one $80 pause and an approval 
 
 1. The data-lock push (step 2) is Pablo's gate; the chain cannot do it. Run `datalock_t5.sh` (or tell the runner GO).
 2. `wait_and_check_t5.sh` is written, not launched (launch line in its header); the arm kit lane should know it reads
-   `_runner_tmp/t5_status.json` (`"state": "finished"`, written after 2026-12-03 06:00 UTC).
+   `_runner_tmp/t5_arm/status.json` (`"state": "finished"`, written after 2026-12-03 06:00 UTC).
 3. The t5 judge's own cost is not written by the locked coder; MC_Budget can only state the reserve and J1's recorded cost.
 4. G2 wording on the day: 66 or 67 of 68 (flaky test above).
 5. `v0.45-scored` vs `v0.45-scoring-locked`: the script makes both (two commits), as RUNBOOK_t5 plans (`:172-173`).
