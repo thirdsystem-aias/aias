@@ -270,14 +270,14 @@ REWRITES = [
      "medium-IL prestige cell, as the IL gradient predicts. The locked rule first drops brands with "
      "zero mentions. Chantecaille had none, so Cell A δ = −3.57 on the other 7, with CI [−6.57, "
      "−0.57]. Cell C δ = +1.00 on all 8 brands, with CI [−0.50, +3.25], between Cell A and Cell B, "
-     "satisfying the monotonic-gradient check on all 8 brands. After the drop Cell C keeps 4 brands "
+     "satisfying the monotonic-gradient check on all eight brands. After the drop Cell C keeps four brands "
      "(δ = +2.00), too few for the rule to evaluate.", 1),
     ("Cell A δ = −3.13 (CI [−6.00, −0.25]), Cell C δ = +1.00 (CI [−0.50, +3.25]), monotonic-gradient "
      "check satisfied.",
      "Cell A δ = −3.13 (CI [−6.00, −0.25]) on all 8 brands and −3.57 (CI [−6.57, −0.57]) after the "
      "locked rule drops zero-mention brands (n 7), Cell C δ = +1.00 (CI [−0.50, +3.25]) on all 8 "
-     "brands and +2.00 after the drop (n 4), monotonic-gradient check satisfied on all 8 brands; after "
-     "the locked attrition Cell C keeps 4 brands, so the check is not evaluable and the verdict rests "
+     "brands and +2.00 after the drop (n 4), monotonic-gradient check satisfied on all eight brands; after "
+     "the locked attrition Cell C keeps four brands, so the check is not evaluable and the verdict rests "
      "on Cells A and B.", 1),
     ("Cell A canonical-led by 3.13; Cell C balanced.",
      "Cell A canonical-led by 3.13 on all 8 brands, 3.57 after zero-mention brands drop (n 7, CI "
@@ -293,7 +293,7 @@ REWRITES = [
      "δ = −3.13 (CI [−6.00, −0.25]) on all 8 brands excludes zero in opposite direction as IL gradient "
      "predicts (−3.57, CI [−6.57, −0.57], after the locked rule drops zero-mention brands, n 7); Cell C "
      "δ = +1.00 (CI [−0.50, +3.25]) between Cell A and Cell B, satisfying monotonic-gradient check on "
-     "all 8 brands; after the locked attrition Cell C keeps 4 brands (δ = +2.00), so the check is not "
+     "all eight brands; after the locked attrition Cell C keeps four brands (δ = +2.00), so the check is not "
      "evaluable and the verdict rests on Cells A and B.", 1),
     # --- gradient check on all brands; post-attrition Cell C not evaluable (Tue Dec 1, 2026) --------
     # Attrition rule: methodology/v1_6/aias_v1_6_outline.md l. 65 (zero mentions across all 18 canonical
@@ -303,11 +303,11 @@ REWRITES = [
     # (n 10,000, seed 1621 + ord("A")) rerun on the 7 brands left. Verdict stays CONFIRMED.
     ("(95% bootstrap confidence intervals satisfying the monotonic-gradient check across cells)",
      "(95% bootstrap confidence intervals satisfying the monotonic-gradient check across cells on all "
-     "8 brands in each cell; after the locked attrition Cell C keeps 4 brands, so the check is not "
+     "eight brands in each cell; after the locked attrition Cell C keeps four brands, so the check is not "
      "evaluable and the verdict rests on Cells A and B)", 1),
     ("with each cell’s δ falling in its predicted region and the monotonic-gradient check satisfied.",
      "with each cell’s δ falling in its predicted region and the monotonic-gradient check satisfied on "
-     "all 8 brands; after the locked attrition Cell C keeps 4 brands, so the check is not evaluable and "
+     "all eight brands; after the locked attrition Cell C keeps four brands, so the check is not evaluable and "
      "the verdict rests on Cells A and B.", 1),
 ]
 
