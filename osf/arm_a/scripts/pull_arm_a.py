@@ -76,11 +76,37 @@ def load_domains(path=None):
 
 
 # --- checks before the pull -------------------------------------------------------------------------------------
+PRICE_ROW_LABEL = "Historical Rank Overview"   # the endpoint the pull uses (P.ENDPOINT)
+
+
 def parse_price(html):
-    """'$0.12 + $0.0012' as DataForSEO's Historical Rank pricing page shows it (read 2026-11-24)."""
-    text = re.sub(r"<[^>]+>", " ", html)
-    m = re.search(r"\$\s*(0\.\d+)\s*\+\s*\$\s*(0\.\d+)", text)
-    return (float(m.group(1)), float(m.group(2))) if m else None
+    """'$0.12 + $0.0012' from the Historical Rank Overview row of DataForSEO's pricing page, or None.
+
+    The price is read only from a table row (<tr>) whose first cell is labelled exactly "Historical Rank Overview"
+    (the cell's pricing-table__name span when present, else the whole cell). The page's other rows (on 2026-12-01 a
+    general "DataForSEO Labs Google endpoints" row at $0.012 + $0.00012 came first) and its FAQ text are ignored
+    (DEVIATIONS Entry 1). Fails closed: None (the pull refuses) if no such row exists, if a matching row has no
+    single "$x + $y" price, or if matching rows disagree.
+    """
+    def plain(fragment):
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", fragment)).strip()
+
+    found = set()
+    for row in re.findall(r"<tr\b.*?</tr>", html, flags=re.S | re.I):
+        first = re.search(r"<t[hd]\b.*?</t[hd]>", row, flags=re.S | re.I)
+        if not first:
+            continue
+        label = re.search(r"<span[^>]*pricing-table__name[^>]*>(.*?)</span>", first.group(0), flags=re.S | re.I)
+        if plain(label.group(1) if label else first.group(0)) != PRICE_ROW_LABEL:
+            continue
+        pairs = set(re.findall(r"\$\s*(0\.\d+)\s*\+\s*\$\s*(0\.\d+)", plain(row)))
+        if len(pairs) != 1:
+            return None
+        found |= pairs
+    if len(found) != 1:
+        return None
+    a, b = found.pop()
+    return float(a), float(b)
 
 
 def read_price(fetch=None):

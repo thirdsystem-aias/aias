@@ -5,6 +5,7 @@ import contextlib
 import io
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -20,6 +21,45 @@ import simulate_google_arm_a as SIM  # noqa: E402
 
 DAY1 = date(2026, 12, 1)
 PRICE = (0.12, 0.0012)
+
+
+# Fixture for the DataForSEO pricing page, built from the markup of
+# https://dataforseo.com/pricing/dataforseo-labs/historical-rank as read (unauthenticated) on 2026-12-01.
+def price_row(name, price, path="/dataforseo_labs/google/x/live"):
+    return ('<tr>\n\t\t<th class="pricing-table__endpoint" scope="rowgroup" rowspan="1">\n\t\t\t'
+            f'<span class="pricing-table__name">{name}</span>\n\t\t\t'
+            f'<code class="pricing-table__path">{path}</code>\n\t\t</th>\n\t\t'
+            '<td class="pricing-table__cell pricing-table__cell--mode" data-label="Mode"><span class="pricing-table__'
+            'main">Live mode</span><span class="pricing-table__sub">Single POST request</span></td><td class="pricing'
+            '-table__cell pricing-table__cell--turnaround" data-label="Turnaround time"><span class="pricing-table__'
+            'main">Up to 2 seconds on average</span></td><td class="pricing-table__cell pricing-table__cell--unit" '
+            'data-label="Billing unit"><span class="pricing-table__main">Per task + per item</span></td><td class="'
+            'pricing-table__cell pricing-table__cell--price" data-label="Price"><span class="pricing-table__main">'
+            f'{price}</span></td>\t\t\t\t\t</tr>')
+
+
+LABS_ROW = price_row("DataForSEO Labs Google endpoints (with exceptions)", "$0.012 + $0.00012",
+                     "/dataforseo_labs/google/*/live")
+HRO_ROW = price_row("Historical Rank Overview", "$0.12 + $0.0012",
+                    "/dataforseo_labs/google/historical_rank_overview/live")
+_HEAD = ('<thead>\n\t<tr>\n\t\t<th scope="col">Endpoint</th>\n\t\t<th scope="col">Mode</th>\n\t\t<th scope="col">'
+         'Turnaround time<sup aria-hidden="true">*</sup></th>\n\t\t<th scope="col">Billing unit</th>\n\t\t'
+         '<th scope="col">Price</th>\n\t</tr>\n</thead>\n')
+
+
+def price_page(mode_rows, exception_rows=()):
+    def table(i, title, rows):
+        body = "".join(f'<tbody class="pricing-table__group">\n{r}\n</tbody>\n' for r in rows)
+        return (f'<section class="pricing-table wp-block-dfs-pricing-table">\n<h2 class="pricing-table__title" '
+                f'id="pricing-table-{i}">{title}</h2>\n<table class="pricing-table__table" aria-labelledby="pricing-'
+                f'table-{i}">\n{_HEAD}{body}</table>\n</section>\n')
+    faq = ('<script type="application/ld+json">{"@type":"Question","name":"How is the price for the Historical Rank '
+           'Overview endpoint calculated?","acceptedAnswer":{"text":"<p>Given that the price for setting a task is '
+           '$0.12 and the price for each item is $0.0012 ...<\\/p>"}}</script>\n')
+    out = "<html><head>" + faq + "</head><body>\n" + table(1, "Pricing by mode", mode_rows)
+    if exception_rows:
+        out += table(2, "Exceptions", exception_rows)
+    return out + "</body></html>"
 
 
 class Sandbox(unittest.TestCase):
@@ -115,10 +155,30 @@ class TestPlan(unittest.TestCase):
         self.assertEqual([r["domain"] for r in d[72:]], ["mbusa.com", "bmwusa.com", "jaguarusa.com", "marcus.com"])
 
     def test_parse_price(self):
-        html = '<div class="p">Historical Rank Overview</div><span>$0.12</span> + <b>$0.0012</b> per month'
-        self.assertEqual(PL.parse_price(html), (0.12, 0.0012))
+        # old layout (as the parser assumed when written, 2026-11-24): the Historical Rank Overview row is the first
+        # and only "$x + $y" on the page
+        self.assertEqual(PL.parse_price(price_page([HRO_ROW])), (0.12, 0.0012))
         self.assertIsNone(PL.parse_price("<html>no price here</html>"))
-        self.assertEqual(PL.parse_price("$0.13 + $0.0012"), (0.13, 0.0012))
+        self.assertEqual(PL.parse_price(price_page([price_row("Historical Rank Overview", "$0.13 + $0.0012")])),
+                         (0.13, 0.0012))
+        # a bare "$x + $y" outside the Historical Rank Overview row is no longer read (DEVIATIONS Entry 1)
+        self.assertIsNone(PL.parse_price("$0.13 + $0.0012"))
+
+    def test_parse_price_new_layout_reads_only_the_hro_row(self):
+        # page as read 2026-12-01: FAQ mentions the endpoint first, then the general Labs row at $0.012 + $0.00012
+        # in "Pricing by mode", then the Exceptions table with the Historical Rank Overview row at $0.12 + $0.0012
+        html = price_page([LABS_ROW], [HRO_ROW, price_row("Search Intent", "$0.012 + $0.00012")])
+        self.assertEqual(PL.parse_price(html), (0.12, 0.0012))
+        old_rule = re.search(r"\$\s*(0\.\d+)\s*\+\s*\$\s*(0\.\d+)", re.sub(r"<[^>]+>", " ", html))
+        self.assertEqual(old_rule.groups(), ("0.012", "0.00012"))      # what the old parser read (the refusal)
+
+    def test_parse_price_missing_row_fails_closed(self):
+        self.assertIsNone(PL.parse_price(price_page([LABS_ROW], [price_row("Search Intent", "$0.012 + $0.00012")])))
+        self.assertIsNone(PL.parse_price(price_page([LABS_ROW, price_row("Historical Rank Overview", "$0.12")])))
+        self.assertIsNone(PL.parse_price(price_page([price_row("Historical Rank Overview", "$0.12 + $0.0012"),
+                                                     price_row("Historical Rank Overview", "$0.13 + $0.0012")])))
+        self.assertIsNone(PL.parse_price(price_page([price_row("Historical Rank Overview Extended",
+                                                               "$0.12 + $0.0012")])))
 
     def test_plan_cli_sends_nothing(self):
         buf = io.StringIO()
@@ -145,6 +205,16 @@ class TestRefusals(Sandbox):
 
     def test_price_unreadable(self):
         self.assertRefused("could not be read", price=None)
+
+    def test_page_without_hro_row_refuses(self):
+        price = PL.read_price(fetch=lambda url: price_page([LABS_ROW]))
+        self.assertIsNone(price)
+        self.assertRefused("could not be read", price=price)
+
+    def test_new_layout_page_passes_the_price_check(self):
+        price = PL.read_price(fetch=lambda url: price_page([LABS_ROW], [HRO_ROW]))
+        self.assertEqual(price, (0.12, 0.0012))
+        self.assertEqual(PL.preflight(1, DAY1, price, ps_lines=[])["months"], 26)
 
     def test_date_outside_window(self):
         self.assertRefused("outside", day=date(2026, 11, 30))

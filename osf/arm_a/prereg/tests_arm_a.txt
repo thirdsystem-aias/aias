@@ -1,4 +1,4 @@
-Arm A tests, 2026-11-25T05:39:47+00:00: 84 of 84 passed (failures 0, errors 0); no API call, simulated Google data only
+Arm A tests, 2026-12-01T15:10:22+00:00: 88 of 88 passed (failures 0, errors 0); no API call, simulated Google data only
 test_end_to_end_on_simulated_data (test_analyze_arm_a.TestDryRun.test_end_to_end_on_simulated_data) ... ok
 test_h_a1_pooling_needs_n8_and_three_categories (test_analyze_arm_a.TestHypotheses.test_h_a1_pooling_needs_n8_and_three_categories) ... ok
 test_h_a2_detects_a_built_effect_and_not_a_null (test_analyze_arm_a.TestHypotheses.test_h_a2_detects_a_built_effect_and_not_a_null) ... ok
@@ -36,6 +36,8 @@ test_domains_in_pull_order (test_pull_arm_a.TestPlan.test_domains_in_pull_order)
 test_limits_match_text (test_pull_arm_a.TestPlan.test_limits_match_text) ... ok
 test_modes_and_fallbacks (test_pull_arm_a.TestPlan.test_modes_and_fallbacks) ... ok
 test_parse_price (test_pull_arm_a.TestPlan.test_parse_price) ... ok
+test_parse_price_missing_row_fails_closed (test_pull_arm_a.TestPlan.test_parse_price_missing_row_fails_closed) ... ok
+test_parse_price_new_layout_reads_only_the_hro_row (test_pull_arm_a.TestPlan.test_parse_price_new_layout_reads_only_the_hro_row) ... ok
 test_plan_cli_sends_nothing (test_pull_arm_a.TestPlan.test_plan_cli_sends_nothing) ... ok
 test_section_5_2_arithmetic (test_pull_arm_a.TestPlan.test_section_5_2_arithmetic) ... ok
 test_fail_twice_is_pull_failed_and_pull_continues (test_pull_arm_a.TestPull.test_fail_twice_is_pull_failed_and_pull_continues) ... ok
@@ -59,8 +61,10 @@ Section 5.4 one-off exception: pull 1 on Tue 2026-12-01 may run beside another p
 test_existing_manifest (test_pull_arm_a.TestRefusals.test_existing_manifest) ... ok
 test_hard_stop_allows_exact_fit (test_pull_arm_a.TestRefusals.test_hard_stop_allows_exact_fit) ... ok
 test_hard_stop_before_start (test_pull_arm_a.TestRefusals.test_hard_stop_before_start) ... ok
+test_new_layout_page_passes_the_price_check (test_pull_arm_a.TestRefusals.test_new_layout_page_passes_the_price_check) ... ok
 test_no_anchor (test_pull_arm_a.TestRefusals.test_no_anchor) ... ok
 test_other_paid_collection (test_pull_arm_a.TestRefusals.test_other_paid_collection) ... ok
+test_page_without_hro_row_refuses (test_pull_arm_a.TestRefusals.test_page_without_hro_row_refuses) ... ok
 test_per_pull_limit_before_start (test_pull_arm_a.TestRefusals.test_per_pull_limit_before_start) ... ok
 test_price_differs (test_pull_arm_a.TestRefusals.test_price_differs) ... ok
 test_price_unreadable (test_pull_arm_a.TestRefusals.test_price_unreadable) ... ok
@@ -86,6 +90,6 @@ test_sales_sources_fixed (test_registries_arm_a.TestInputs.test_sales_sources_fi
 test_shift_counts_match_the_shift_doc (test_registries_arm_a.TestInputs.test_shift_counts_match_the_shift_doc) ... ok
 
 ----------------------------------------------------------------------
-Ran 84 tests in 1.015s
+Ran 88 tests in 1.019s
 
 OK
