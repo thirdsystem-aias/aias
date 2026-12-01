@@ -2,6 +2,8 @@
 AIAS 1.0 report r4 (TS-SY-AIAS1.0-r4): the wording changes to Pablo's voice (book voice guide v1.4;
 Pablo, Sun Nov 29, 2026, 8:12 am, and his go for r4 at 10:29 pm). No em dashes, no flagged words,
 no "X, not Y" / "not only" contrasts. Every number is unchanged.
+The last block (Pablo, Tue Dec 1, 2026) adds the v0.21 post-attrition δ and n beside the all-brand
+δ; it removes or changes no number.
 
 The published r3 text stays as it is in aias_1_0_content.py (tag aias-1-0-report-locked-r3, fd89ee6),
 in build_report_aias_1_0.py's HERO_FIGURE_CAPTIONS and in the shared boilerplate; the r4 builder
@@ -256,6 +258,40 @@ REWRITES = [
      "been established",
      "Construct validity, the correlation between AI Availability and consumer behavior, has not yet "
      "been established", 1),
+    # --- post-attrition delta beside the all-brand delta (Pablo, Tue Dec 1, 2026, 4:41 am) ----------
+    # The locked rule (v1.6 section 3.3) first drops brands with zero Phase B mentions. v0.21 numbers
+    # from osf/v21/v21_verdicts.json, delta = mean(R_cult) - mean(R_cat): Cell A -3.125 on 8 brands,
+    # -3.571 on 7 (Chantecaille 0/0 dropped); Cell C +1.000 on 8, +2.000 on 4 (n < 5, not evaluable);
+    # Cell B +7.125 on 8 either way. Additions only: every r3 number and verdict stays as printed.
+    ("Cell A δ = −3.13 with CI [−6.00, −0.25]: the canonical channel leads in the medium-IL prestige "
+     "cell, as the IL gradient predicts. Cell C δ = +1.00 with CI [−0.50, +3.25], between Cell A and "
+     "Cell B, satisfying the monotonic-gradient check.",
+     "Cell A δ = −3.13 on all 8 brands, with CI [−6.00, −0.25]: the canonical channel leads in the "
+     "medium-IL prestige cell, as the IL gradient predicts. The locked rule first drops brands with "
+     "zero mentions. Chantecaille had none, so Cell A δ = −3.57 on the other 7. Cell C δ = +1.00 on "
+     "all 8 brands, with CI [−0.50, +3.25], between Cell A and Cell B, satisfying the "
+     "monotonic-gradient check. After the drop Cell C keeps 4 brands (δ = +2.00), too few for the "
+     "rule to evaluate.", 1),
+    ("Cell A δ = −3.13 (CI [−6.00, −0.25]), Cell C δ = +1.00 (CI [−0.50, +3.25]), monotonic-gradient "
+     "check satisfied.",
+     "Cell A δ = −3.13 (CI [−6.00, −0.25]) on all 8 brands and −3.57 after the locked rule drops "
+     "zero-mention brands (n 7), Cell C δ = +1.00 (CI [−0.50, +3.25]) on all 8 brands and +2.00 after "
+     "the drop (n 4, not evaluable), monotonic-gradient check satisfied.", 1),
+    ("Cell A canonical-led by 3.13; Cell C balanced.",
+     "Cell A canonical-led by 3.13 on all 8 brands, 3.57 after zero-mention brands drop (n 7); Cell C "
+     "balanced (n 4 after the drop, not evaluable).", 1),
+    ("Cell A δ = −3.13 with CI [−6.00, −0.25]; Cell C δ = +1.00 with CI [−0.50, +3.25]; all in "
+     "IL-predicted regions",
+     "Cell A δ = −3.13 with CI [−6.00, −0.25] on all 8 brands, −3.57 after the locked rule drops "
+     "zero-mention brands (n 7); Cell C δ = +1.00 with CI [−0.50, +3.25] on all 8 brands, +2.00 after "
+     "the drop (n 4, not evaluable); all in IL-predicted regions", 1),
+    ("δ = −3.13 (CI [−6.00, −0.25]) excludes zero in opposite direction as IL gradient predicts; "
+     "Cell C δ = +1.00 (CI [−0.50, +3.25]) between Cell A and Cell B, satisfying monotonic-gradient "
+     "check.",
+     "δ = −3.13 (CI [−6.00, −0.25]) on all 8 brands excludes zero in opposite direction as IL gradient "
+     "predicts (−3.57 after the locked rule drops zero-mention brands, n 7); Cell C δ = +1.00 (CI "
+     "[−0.50, +3.25]) between Cell A and Cell B, satisfying monotonic-gradient check (+2.00 after the "
+     "drop, n 4, not evaluable).", 1),
 ]
 
 
