@@ -153,6 +153,13 @@ WHATS_NEXT_DATED_LINE = (
     "and later phases have reported and AIAS 2.0 was published in November 2026; the current plan is "
     "at thirdsystem.ai."
 )
+# r5 (Tue Dec 1, 2026): a dated note under the propositions table, in the What's next line's format,
+# for the P4 row fix (Cells A and B; δ's signed CI; Cell C not evaluable after the drop).
+P4_DATED_NOTE = (
+    "Dated note, December 1, 2026: the P4 row now gives Cell A’s post-attrition δ with its signed CI "
+    "(−3.57, CI [−6.57, −0.57], n 7) and says the Cell C check is not evaluable after the drop (n 4), "
+    "so the gradient match rests on Cells A and B. The corrections log records the change."
+)
 
 # ---------------------------------------------------------------------------
 # Cover photo, credit, register
@@ -224,7 +231,7 @@ GLANCE_NUMBERS = [
 
 def extra_strings() -> list[str]:
     """Every printed string that is not in the content module (for the voice check)."""
-    out = [ABOUT, METHODOLOGY, WHATS_NEXT_DATED_LINE, CLOSING_STATEMENT, citation_text("TS-SY-AIAS1.0-r4"),
+    out = [ABOUT, METHODOLOGY, WHATS_NEXT_DATED_LINE, P4_DATED_NOTE, CLOSING_STATEMENT, citation_text("TS-SY-AIAS1.0-r4"),
            AI_CREDIT, RUNNING_LABEL]
     out += [v if isinstance(v, str) else " ".join(v) for v in PRESENTATIONAL.values()]
     for n in GLANCE_NUMBERS:
@@ -488,7 +495,8 @@ def _render(c: Canvas, t: L.Tokens, code: str, pno: dict, photo_path: Path, cred
         rows_t.append([p_id, prop, result, st])
     bottom = t.pages["finding_page"]["body"]["bottom_from_bottom_pt"]
     y = L._block(c, lambda: [L.paragraph(t, scoring["intro"], "body", space_after=10),
-                             L.table_flowable(t, TABLE_HEADER, rows_t, [44, 165, 195, 136])],
+                             L.table_flowable(t, TABLE_HEADER, rows_t, [44, 165, 195, 136]),
+                             L.paragraph(t, _symbols(P4_DATED_NOTE), "body", space_before=8)],
                  t.margin, y, t.content_w, bottom, "propositions table") - 18
     interp = lambda: ([_subheading(t, details["heading"]), L.paragraph(t, details["intro"], "body", space_after=6.5)] +
                       _body(t, [body for _pid, body in details["items"]]))
@@ -589,7 +597,7 @@ def build(output: Path, code: str, photo_id: str = COVER_PHOTO, test: bool = Fal
                       for s in pg.slots],
             "presentational": PRESENTATIONAL, "glance_numbers": GLANCE_NUMBERS, "photo": photo_id,
             "voice_rewrites": [{"where": "/".join(map(str, k)), "old": o, "new": n} for k, o, n in VOICE_LOG],
-            "dated_line": WHATS_NEXT_DATED_LINE, "code": code, "test": test, "preflight": pf,
+            "dated_line": WHATS_NEXT_DATED_LINE, "p4_dated_note": P4_DATED_NOTE, "code": code, "test": test, "preflight": pf,
             "catalogue_entry": {"code": code, "title": content.COVER["title"], "date": None, "tier": 1,
                                 "design": "v2", "git_tag": None, "osf_path": None, "sha256": pf["sha256"],
                                 "file": output.name, "test": test}}

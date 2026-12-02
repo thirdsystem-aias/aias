@@ -279,9 +279,13 @@ REWRITES = [
      "brands and +2.00 after the drop (n 4), monotonic-gradient check satisfied on all eight brands; after "
      "the locked attrition Cell C keeps four brands, so the check is not evaluable and the verdict rests "
      "on Cells A and B.", 1),
-    ("Cell A canonical-led by 3.13; Cell C balanced.",
-     "Cell A canonical-led by 3.13 on all 8 brands, 3.57 after zero-mention brands drop (n 7, CI "
-     "[−6.57, −0.57]); Cell C balanced (n 4 after the drop, not evaluable).", 1),
+    # P4 row (r5 fix, Tue Dec 1, 2026): Cell C's post-attrition CI [−1.25, +6.25] includes zero, so the
+    # closing sentence names Cells A and B; the signed CI is labelled as δ's (the row prints magnitudes).
+    ("Cell A canonical-led by 3.13; Cell C balanced. All three cells matched the IL-gradient prediction "
+     "with confidence-interval margin.",
+     "Cell A canonical-led by 3.13 on all 8 brands and by 3.57 after zero-mention brands drop (n 7, δ CI "
+     "[−6.57, −0.57]); Cell C balanced (n 4 after the drop, not evaluable). Cells A and B matched the "
+     "IL-gradient prediction with confidence intervals excluding zero.", 1),
     ("Cell A δ = −3.13 with CI [−6.00, −0.25]; Cell C δ = +1.00 with CI [−0.50, +3.25]; all in "
      "IL-predicted regions",
      "Cell A δ = −3.13 with CI [−6.00, −0.25] on all 8 brands, −3.57 with CI [−6.57, −0.57] after "
