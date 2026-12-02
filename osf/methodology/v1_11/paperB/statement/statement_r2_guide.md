@@ -8,7 +8,7 @@ Coded labels, with no names, go on OSF, a public research archive. Results appea
 
 You're named only if you ask to be thanked in the paper.
 
-You can stop at any time, and withdraw your labels until December 18 by emailing pablou@pablou.com.
+You can stop at any time, and withdraw your labels until December 28 by emailing pablou@pablou.com.
 
 **Same terms as Part 1**
 

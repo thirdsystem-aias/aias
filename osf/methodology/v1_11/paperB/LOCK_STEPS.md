@@ -113,3 +113,14 @@ As r1 §2–§7, with: manifest `prereg/LOCK_MANIFEST_v1_11_paperB_r2.sha256` (`
 ## r2.3 After the lock
 
 Pablo imports `packets_all.csv`, pastes the r2 `Code.gs`, fills `CONFIG.VIDEO_URL`, runs `testBuildOne()` (check Part 2: "No" jumps to the next brand, the skip choice submits), then `buildLabelForms()`; forms out Mon 11-23. Do not run `buildSignupForm()`.
+
+## r2.4 As locked (2026-12-02; supersedes r2.0 items 3 and 5 and the r2.2 file list where they differ)
+
+Locked on the author's decision of Wed 2026-12-02, 12:01 am CT (option (a)), from `prereg/AMENDMENT_r2_v1_11_paperB.md`:
+- `prereg/PRE_REGISTRATION_v1_11_paperB.md` was restored to r1 (`git checkout v1.11-paperB-prereg-r1 -- …`; `git diff v1.11-paperB-prereg-r1` on it is empty). The amendment alone carries r2; `--sync` no longer writes the pre-registration.
+- Guides: student guide v4 (`guide/source/STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf`, 278,163 bytes) is the locked student guide; `guide/source/PROLIFIC_GUIDE_v1_11_paperB_r2.pdf` (221,897 bytes) is the Prolific guide; v3 (`guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf`, 200,234 bytes) stays as a record. Both new PDFs were downloaded from Drive by the coordinator and re-hashed on the Mac before copying.
+- N = 18 (7 students R01–R07, 11 Prolific raters R08–R18): `packets/packet_design_N18_b.json` replaces `packets/packet_design_N19_b.json`.
+- New: `prolific/prolific_study_text_r2.md`, `statement/statement_r2_prolific_guide.md`; `forms/Code.gs` has the Prolific variant.
+- `--check` covers: pre-registration = r1, amendment status and N, both guide SHA-256, Prolific consent text, Prolific variant of the forms, N = 18 packets rebuilt byte-identical.
+- Steps run: `--check` (all pass), unittest (OK), `--lock-manifest`, `--verify-lock`, commit, annotated tag `v1.11-paperB-prereg-r2`, push branch and tag, then `--write-anchor` with an OSF note saying the deposit was still pending (the coordinator routes the OSF deposit), commit and push of the anchor (the tag does not move).
+- OSF deposit (coordinator): to `methodology/v1_11/paperB/` the folders `prereg`, `guide`, `statement`, `forms`, `packets`, `lock`, `prolific` (new folder), the top-level `LOCK_STEPS.md`, and to `methodology/v1_11/paperB/anchor` `DEVIATIONS.md` and `git_anchor_v1_11_paperB_r2.json`; changed files need new versions on purpose. Verify by SHA-256 against `prereg/LOCK_MANIFEST_v1_11_paperB_r2.sha256` (r1 §7).

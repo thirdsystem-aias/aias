@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 """Sentiment Paper B (human labels, v1.11): lock helper. r1, 2026-11-11; r2, 2026-11-21 (pre-registration
 amendment r2: three-page guide PDF, Part 2, live sign-up form), AIAS runner (branch v1.11-paperB).
+r2 as locked, 2026-12-02 (prereg/AMENDMENT_r2_v1_11_paperB.md): the pre-registration file is r1 byte for byte
+(--sync never writes it); student guide v4 and the Prolific guide; N = 18 (packet_design_N18_b.json); Prolific
+consent text and the Prolific variant of Code.gs; --check adapted to all of these.
 
 No network, no model call. Needs pdftotext (poppler) for the r2 guide PDF. Commands (paths relative to the repo):
   --guide-md        write guide/STUDENT_GUIDE_v1_11_paperB_r2.md from the locked guide PDF (pdftotext, per page);
                     the r1 file guide/STUDENT_GUIDE_v1_11_paperB.md (two HTML pages) is kept as the r1 record
   --diff-guide      compare guide page 2 (PDF) with judge_prompt_v1_11.md rules 1-7 and the valence scale
                     (writes guide/guide_vs_judge_v1_11_paperB_r2.json; exit 1 on any difference)
-  --sync            write the r2 consent text (statement/statement_r2_guide.md) into forms/Code.gs (STATEMENT)
-                    and the live sign-up form record (forms/signup_form_live_r2.json) into Code.gs (SIGNUP); into
-                    the pre-registration: the r2 consent text, the r1 invitation statement, the sign-up form
-                    description and the r2 guide text (between markers)
+  --sync            write the r2 consent texts (statement/statement_r2_guide.md, statement_r2_prolific_guide.md)
+                    into forms/Code.gs (STATEMENT, PROLIFIC_STATEMENT) and the live sign-up form record
+                    (forms/signup_form_live_r2.json) into Code.gs (SIGNUP); the pre-registration is not written
   --check           every readiness check (below); exit 1 if any fails
-  --lock-manifest   write prereg/LOCK_MANIFEST_v1_11_paperB.sha256 (refuses if --check fails)
+  --lock-manifest   write prereg/LOCK_MANIFEST_v1_11_paperB_r2.sha256 (refuses if --check fails)
   --verify-lock     every file in the manifest has its recorded SHA-256
-  --write-anchor --osf-note "..."   anchor/git_anchor_v1_11_paperB.json (after tag, push and OSF deposit)
+  --write-anchor --osf-note "..."   anchor/git_anchor_v1_11_paperB_r2.json (after tag and push)
 """
 import argparse, ast, csv, datetime, hashlib, html, json, os, re, shutil, subprocess, sys, tempfile
 from html.parser import HTMLParser
@@ -26,11 +28,34 @@ REL = lambda p: os.path.relpath(p, REPO)
 TAG = "v1.11-paperB-prereg-r2"          # proposed; r1 = v1.11-paperB-prereg-r1 (commit cbfeeb4), not moved
 R1_TAG = "v1.11-paperB-prereg-r1"
 BRANCH = "v1.11-paperB"
-# r2 guide: three-page PDF, final as is (author, replaced on Drive 2026-11-17 3:28 pm CT)
+# r2 as locked (2026-12-02, prereg/AMENDMENT_r2_v1_11_paperB.md): the pre-registration file stays r1
+# (byte-identical to tag v1.11-paperB-prereg-r1); the amendment carries every r2 change.
+AMENDMENT_STATUS = "**Status: r2, locked (Wed 2026-12-02).**"
+N_LABELLERS = 18                         # 7 students (R01-R07) + 11 Prolific raters (R08-R18)
+PACKET_DESIGN_SHA256 = "8fed001e759f3afe4b9ddbf5ac6fced7e267296dd96f878611bae45dd22fb27c"
+# Student guide v4 (three pages; page 1 dates updated 2026-12-01): the locked student guide
 GUIDE_R2_DRIVE_ID = "15In6pw41jxpsro1rfRse3BOIy-ar8KmN"
-GUIDE_R2_BYTES = 200234
-GUIDE_R2_SHA256 = "709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d"
-GUIDE_R2_READ = "2026-11-21 (Drive file downloaded, size and SHA-256 verified; Drive modifiedTime 2026-11-17T21:28:14.676Z)"
+GUIDE_R2_BYTES = 278163
+GUIDE_R2_SHA256 = "16a7b6965370bbcff7674a37b9ff98ba0de0d4a1486733ab483f421d14a7d058"
+GUIDE_R2_READ = "2026-12-02 (Drive file downloaded by the coordinator; size and SHA-256 verified on the Mac)"
+# Student guide v3 (2026-11-17; the guide the sign-up text pointed to on 2026-11-21): kept as a record
+GUIDE_V3_BYTES = 200234
+GUIDE_V3_SHA256 = "709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d"
+# Guide for Prolific raters (three pages)
+GUIDE_PROLIFIC_DRIVE_ID = "1wHBWokvbpFMQMVsYJIRH4AGBAK6YG5tb"
+GUIDE_PROLIFIC_BYTES = 221897
+GUIDE_PROLIFIC_SHA256 = "1ed88b53d2f790fa737358d28e04161c1c3735c1a6618e882e64778d1dbf1fcf"
+# Prolific consent (amendment section E): each element must occur in the study description
+PROLIFIC_CONSENT = ["We do not collect your name or email",
+                    "replaced by a code before analysis",
+                    "AI tools (Claude) help analyze the coded data",
+                    "with no Prolific IDs, are published on OSF",
+                    "summary results appear in a research paper and on thirdsystem.ai and may appear in Third System talks",
+                    "You can stop at any time.",
+                    "withdraw your answers until December 28, 2026 by sending us a message on Prolific",
+                    "they will be deleted before analysis",
+                    "By starting the study, you confirm that you've read this and agree to take part.",
+                    GUIDE_PROLIFIC_DRIVE_ID]
 # Part 2 secondary test: AI-rated identity load (v0.37, IL-Direct = R_cult_total - R_cat_total) per brand
 IL_SOURCE = "osf/methodology/v1_7/data/v1_7_cpc.csv"
 IL_SOURCE_SHA256 = "45009bceb164c545f8ba9cc010d8de0548120d087fa7637e6599d9b1d0ffbb8e"
@@ -54,11 +79,17 @@ P = {
     "sample": os.path.join(PB, "human_sample_v1_11_paperB_r1.csv"),
     "make_packets": os.path.join(PB, "packets", "make_packets_v1_11_paperB.py"),
     "coi": os.path.join(PB, "packets", "coi_screen_v1_11_paperB.py"),
-    "design": os.path.join(PB, "packets", "packet_design_N19_b.json"),
+    "design": os.path.join(PB, "packets", "packet_design_N18_b.json"),
+    "amendment": os.path.join(PB, "prereg", "AMENDMENT_r2_v1_11_paperB.md"),
+    "r1_manifest": os.path.join(PB, "prereg", "LOCK_MANIFEST_v1_11_paperB.sha256"),
+    "pdf_v3": os.path.join(PB, "guide", "source", "STUDENT_GUIDE_v1_11_paperB_r2.pdf"),
+    "pdf_prolific": os.path.join(PB, "guide", "source", "PROLIFIC_GUIDE_v1_11_paperB_r2.pdf"),
+    "statement_r2_prolific": os.path.join(PB, "statement", "statement_r2_prolific_guide.md"),
+    "prolific_text": os.path.join(PB, "prolific", "prolific_study_text_r2.md"),
     # r2 anchor (the r1 anchor, git_anchor_v1_11_paperB.json, is kept as written at the r1 lock)
     "anchor": os.path.join(PB, os.pardir, "anchor", "git_anchor_v1_11_paperB_r2.json"),
     # r2
-    "pdf": os.path.join(PB, "guide", "source", "STUDENT_GUIDE_v1_11_paperB_r2.pdf"),
+    "pdf": os.path.join(PB, "guide", "source", "STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf"),
     "guide_md_r2": os.path.join(PB, "guide", "STUDENT_GUIDE_v1_11_paperB_r2.md"),
     "diff_r2": os.path.join(PB, "guide", "guide_vs_judge_v1_11_paperB_r2.json"),
     "statement_r2": os.path.join(PB, "statement", "statement_r2_guide.md"),
@@ -66,8 +97,9 @@ P = {
     "signup": os.path.join(PB, "forms", "signup_form_live_r2.json"),
     "il": os.path.join(REPO, IL_SOURCE),
 }
-LOCKED = [P["prereg"], P["guide_md"], P["page1"], P["page2"], P["diff"], P["statement"],
-          P["pdf"], P["guide_md_r2"], P["diff_r2"], P["statement_r2"], P["statement_r2_source"], P["signup"],
+LOCKED = [P["amendment"], P["prereg"], P["guide_md"], P["page1"], P["page2"], P["diff"], P["statement"],
+          P["pdf"], P["pdf_prolific"], P["pdf_v3"], P["guide_md_r2"], P["diff_r2"], P["statement_r2"],
+          P["statement_r2_prolific"], P["statement_r2_source"], P["prolific_text"], P["signup"],
           os.path.join(PB, "statement", "statement_source.json"), P["code"],
           os.path.join(PB, "forms", "mock_test.js"), os.path.join(PB, "forms", "mock_driver.js"),
           os.path.join(PB, "forms", "mock_run.sh"), P["make_packets"], P["coi"], P["design"],
@@ -281,15 +313,18 @@ def pdf_page_text(n, pdf=None):
 
 
 def guide_markdown_r2():
-    out = ["# Student guide, Sentiment Paper B (three pages), as locked by pre-registration r2", "",
-           f"Source: Google Drive file `{GUIDE_R2_DRIVE_ID}` (\"Labeling AI answers about brands - student guide "
-           f"(SVA Class of 2027).pdf\"), {GUIDE_R2_BYTES:,} bytes, read {GUIDE_R2_READ}. Saved byte for byte as "
-           "`guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf`; this file is generated from it by "
+    out = ["# Student guide v4, Sentiment Paper B (three pages), as locked by pre-registration r2", "",
+           f"Source: Google Drive file `{GUIDE_R2_DRIVE_ID}` (student guide v4), {GUIDE_R2_BYTES:,} bytes, read "
+           f"{GUIDE_R2_READ}. Saved byte for byte as `guide/source/STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf`; this "
+           "file is generated from it by "
            f"`lock/paperB_lock_v1_11.py --guide-md` with `{pdftotext_version()}` (text only, in pdftotext's reading "
            "order, one line per extracted line, empty lines dropped; letter-spaced headings come out spaced; layout, "
-           "colours and bold dropped). The words are the guide's, unchanged. The PDF is the locked guide.", "",
+           "colours and bold dropped). The words are the guide's, unchanged. The PDF is the locked guide. The v3 "
+           "PDF of 2026-11-17 (`guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf`) is kept as a record; v4 differs "
+           "from it only in the page 1 dates. The guide for Prolific raters is "
+           "`guide/source/PROLIFIC_GUIDE_v1_11_paperB_r2.pdf` (amendment r2, section E).", "",
            "| Page | File | SHA-256 |", "|---|---|---|",
-           f"| 1-3 | `guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf` | `{sha256(P['pdf'])}` |", ""]
+           f"| 1-3 | `guide/source/STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf` | `{sha256(P['pdf'])}` |", ""]
     for n in (1, 2, 3):
         out += [f"## Page {n}", "", "```text"] + pdf_page_lines(n) + ["```", ""]
     return "\n".join(out)
@@ -314,15 +349,15 @@ def guide_block_r2(lines=None):
 def diff_guide_r2(g=None, j=None):
     d = diff_guide(guide_block_r2() if g is None else g, j)
     d["compared"] = ("judge_prompt_v1_11.md USER_TEMPLATE, from 'Rules:' to the '-2 = ' scale line, vs guide page 2 "
-                     "of guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf (pdftotext; lines wrapped by the PDF joined "
+                     "of guide/source/STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf (pdftotext; lines wrapped by the PDF joined "
                      "with one space before comparing); exact string comparison per line")
     return d
 
 
-def check_forms_r2(code=None):
+def check_forms_r2(code=None, pdf=None):
     """Code.gs question and option wording occurs on the r2 guide (Part 1: page 1; Part 2: page 3)."""
     code = code if code is not None else read(P["code"])
-    p1, p3 = pdf_page_text(1), pdf_page_text(3)
+    p1, p3 = pdf_page_text(1, pdf), pdf_page_text(3, pdf)
     strip = lambda t: re.sub(r"^(\d|[ABC])\. ", "", t)
     res = {}
     for name in ("Q_TITLES", "TONE", "SOURCE", "SURE", "BOTH"):
@@ -358,10 +393,28 @@ def statement_r2_paragraphs(md=None):
     return out
 
 
-def statement_r2_in_guide(md=None):
+def statement_r2_in_guide(md=None, pdf=None):
     secs = statement_r2_sections(md)
     pages = {"How your labels will be used": 1, "Same terms as Part 1": 3}
-    return {h: (h in pages and norm(" ".join([h] + ls)) in pdf_page_text(pages[h])) for h, ls in secs}
+    return {h: (h in pages and norm(" ".join([h] + ls)) in pdf_page_text(pages[h], pdf)) for h, ls in secs}
+
+
+def statement_r2_prolific_paragraphs(md=None):
+    return statement_r2_paragraphs(md if md is not None else read(P["statement_r2_prolific"]))
+
+
+def statement_r2_prolific_in_guide(md=None):
+    return statement_r2_in_guide(md if md is not None else read(P["statement_r2_prolific"]), P["pdf_prolific"])
+
+
+def prolific_description(text=None):
+    t = text if text is not None else read(P["prolific_text"])
+    return t.split("<!-- BEGIN PROLIFIC_DESCRIPTION -->\n", 1)[1].split("\n<!-- END PROLIFIC_DESCRIPTION -->", 1)[0]
+
+
+def prolific_consent_missing(text=None):
+    d = norm(prolific_description(text))
+    return [c for c in PROLIFIC_CONSENT if c not in d]
 
 
 def signup():
@@ -369,9 +422,10 @@ def signup():
 
 
 def signup_vs_guide(desc=None, page1=None):
-    """Facts the live sign-up description shares with guide page 1 (r2) must agree."""
+    """Facts the live sign-up description (as read 2026-11-21) shares with guide v3 page 1 must agree. The
+    live text was updated on 2026-11-30 to the v4 dates (amendment r2, section E); that update was not re-read."""
     d = norm(desc if desc is not None else signup()["description"])
-    lines = page1 if page1 is not None else pdf_page_lines(1)
+    lines = page1 if page1 is not None else pdf_page_lines(1, P["pdf_v3"])
     g = norm(" ".join(lines))
     head = "".join(re.sub(r"(?<=\S) (?=\S)", "", l) for l in lines[:4])      # letter-spaced header line
     mon = {m[:3]: m for m in MONTHS}
@@ -449,22 +503,47 @@ def code_signup_literal():
     return json.dumps(signup(), ensure_ascii=False, indent=1)
 
 
-def sync():
-    code = read(P["code"])
-    lines = ",\n".join("  " + js_literal(p) for p in statement_r2_paragraphs()) + ","
-    a, rest = code.split("const STATEMENT = [\n", 1)
+def _set_js_array(code, name, paragraphs):
+    lines = ",\n".join("  " + js_literal(p) for p in paragraphs) + ","
+    a, rest = code.split(f"const {name} = [\n", 1)
     _, b = rest.split("].join('\\n\\n');", 1)
-    code = a + "const STATEMENT = [\n" + lines + "\n].join('\\n\\n');" + b
+    return a + f"const {name} = [\n" + lines + "\n].join('\\n\\n');" + b
+
+
+def sync():
+    """r2 as locked: writes Code.gs only (STATEMENT, PROLIFIC_STATEMENT, SIGNUP). The pre-registration file
+    stays r1, byte for byte (the amendment carries r2), so it is never written."""
+    code = read(P["code"])
+    code = _set_js_array(code, "STATEMENT", statement_r2_paragraphs())
+    code = _set_js_array(code, "PROLIFIC_STATEMENT", statement_r2_prolific_paragraphs())
     a, rest = code.split("const SIGNUP = ", 1)
     _, b = rest.split(";\n// END SIGNUP", 1)
     code = a + "const SIGNUP = " + code_signup_literal() + ";\n// END SIGNUP" + b
     open(P["code"], "w", encoding="utf-8").write(code)
-    pr = read(P["prereg"])
-    pr = replace_between(pr, "<!-- BEGIN STATEMENT -->", "<!-- END STATEMENT -->", prereg_statement_r2_body())
-    pr = replace_between(pr, "<!-- BEGIN INVITATION_R1 -->", "<!-- END INVITATION_R1 -->", prereg_statement_body())
-    pr = replace_between(pr, "<!-- BEGIN SIGNUP -->", "<!-- END SIGNUP -->", prereg_signup_body())
-    pr = replace_between(pr, "<!-- BEGIN GUIDE -->", "<!-- END GUIDE -->", prereg_guide_body())
-    open(P["prereg"], "w", encoding="utf-8").write(pr)
+
+
+def code_prolific_statement(code=None):
+    code = code if code is not None else read(P["code"])
+    block = code.split("const PROLIFIC_STATEMENT = [", 1)[1].split("].join('\\n\\n');", 1)[0]
+    return [ast.literal_eval(l.strip().rstrip(",")) for l in block.strip().splitlines()]
+
+
+def r1_manifest_sha(path):
+    for line in open(P["r1_manifest"], encoding="utf-8"):
+        h, rel = line.rstrip("\n").split("  ", 1)
+        if rel == REL(path):
+            return h
+    return None
+
+
+def prereg_equals_r1_tag():
+    """Byte comparison with the file at tag v1.11-paperB-prereg-r1 (needs git and the tag)."""
+    try:
+        r = subprocess.run(["git", "-C", REPO, "show", f"{R1_TAG}:{REL(P['prereg'])}"], capture_output=True, check=True)
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        return False
+    with open(P["prereg"], "rb") as fh:
+        return fh.read() == r.stdout
 
 
 def block(text, name):
@@ -472,7 +551,7 @@ def block(text, name):
 
 
 # ------------------------------------------------------------------ packets and the COI screen
-def rebuild_packets(n=19, variant="b"):
+def rebuild_packets(n=N_LABELLERS, variant="b"):
     d = tempfile.mkdtemp(prefix="paperB_packets_")
     subprocess.run([sys.executable, P["make_packets"], "--n", str(n), "--variant", variant, "--out", d],
                    check=True, capture_output=True, env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"})
@@ -499,10 +578,13 @@ def check_packets(outdir):
     labelled = {k["unit_id"] for k in key}
     subj, ment = coi.screen([r for r in sample if r["unit_id"] in labelled])
     return {
-        "byte_identical_to_recorded": des["outputs_sha256"] == rec["outputs_sha256"],
+        "byte_identical_to_recorded": des["outputs_sha256"] == rec["outputs_sha256"]
+                                      and sha256(os.path.join(outdir, "packet_design.json")) == sha256(P["design"]),
+        "design_sha256": sha256(os.path.join(outdir, "packet_design.json")),
+        "n_students": des["n_students"],
         "units": des["units"], "labels": des["labels_total"], "seed": des["seed"], "variant": des["variant"],
         "sample_sha256": des["sample_sha256"],
-        "loads": {"55": loads.count(55), "54": loads.count(54), "other": len(loads) - loads.count(55) - loads.count(54)},
+        "loads": {"58": loads.count(58), "57": loads.count(57), "other": len(loads) - loads.count(58) - loads.count(57)},
         "every_unit_two_distinct_students": coders_ok and len(key) == des["units"],
         "no_student_sees_a_unit_twice": all(len(v) == len(set(v)) for v in per.values()),
         "recognition_units": sum(1 for k in key if k["unit_type"] == "recognition"),
@@ -519,35 +601,78 @@ def checks(packets=True):
     add("r1 record: guide markdown matches the two saved r1 pages", read(P["guide_md"]) == guide_markdown() + "\n")
     add("r1 record: r1 diff file is current", json.loads(read(P["diff"])) == diff_guide())
     add("r1 record: invitation statement agrees with r1 guide page 1", all(v["same"] for v in statement_vs_guide().values()))
-    # r2 guide
-    add("r2 guide: PDF is the locked file (200,234 bytes, SHA-256 709d57ba...)",
+    # pre-registration file = r1; the amendment carries r2
+    add("pre-registration file is r1, byte for byte (r1 manifest SHA-256 and tag v1.11-paperB-prereg-r1)",
+        sha256(P["prereg"]) == r1_manifest_sha(P["prereg"]) and prereg_equals_r1_tag())
+    am = read(P["amendment"])
+    add("amendment r2: status locked (Wed 2026-12-02), no open placeholder",
+        AMENDMENT_STATUS in am and "Not locked" not in am and not re.search(r"\[OPEN|placeholder|TBD|TODO", am))
+    add("amendment r2: names N = 18 (R01-R07 students, R08-R18 Prolific), --n 18 --variant b, seed 111023",
+        "**N = 18.**" in am and "codes R01 to R07" in am and "codes R08 to R18" in am
+        and "`make_packets_v1_11_paperB.py --n 18 --variant b` (seed 111023)" in am)
+    add("amendment r2: states both guide SHA-256 and sizes, equal to the saved PDFs",
+        all(s in am for s in (GUIDE_R2_SHA256, "278,163 bytes", GUIDE_PROLIFIC_SHA256, "221,897 bytes",
+                              GUIDE_R2_DRIVE_ID, GUIDE_PROLIFIC_DRIVE_ID, GUIDE_V3_SHA256)))
+    # guides
+    add("student guide v4: PDF is the locked file (278,163 bytes, SHA-256 16a7b696...)",
         os.path.getsize(P["pdf"]) == GUIDE_R2_BYTES and sha256(P["pdf"]) == GUIDE_R2_SHA256)
-    add("r2 guide: markdown matches the PDF", read(P["guide_md_r2"]) == guide_markdown_r2() + "\n")
+    add("Prolific guide: PDF is the locked file (221,897 bytes, SHA-256 1ed88b53...)",
+        os.path.getsize(P["pdf_prolific"]) == GUIDE_PROLIFIC_BYTES and sha256(P["pdf_prolific"]) == GUIDE_PROLIFIC_SHA256)
+    add("student guide v3 record: 200,234 bytes, SHA-256 709d57ba...",
+        os.path.getsize(P["pdf_v3"]) == GUIDE_V3_BYTES and sha256(P["pdf_v3"]) == GUIDE_V3_SHA256)
+    add("student guide v4: markdown matches the PDF", read(P["guide_md_r2"]) == guide_markdown_r2() + "\n")
     d = diff_guide_r2()
-    add("r2 guide: page 2 = judge rules 1-7 and scale, word for word", d["identical"] and d["rules"] == 7
+    add("student guide v4: page 2 = judge rules 1-7 and scale, word for word", d["identical"] and d["rules"] == 7
         and d["scale_lines"] == 5 and json.loads(read(P["diff_r2"])) == d, f"{len(d['differences'])} differences")
+    dp = diff_guide_r2(guide_block_r2(pdf_page_lines(2, P["pdf_prolific"])))
+    add("Prolific guide: page 2 = judge rules 1-7 and scale, word for word", dp["identical"] and dp["rules"] == 7
+        and dp["scale_lines"] == 5, f"{len(dp['differences'])} differences")
+    g4p1 = pdf_page_text(1)
+    add("student guide v4 page 1: about 55 answers, about 50 minutes, sign up Dec 1, form Dec 3, due Dec 14, "
+        "withdraw until December 28",
+        all(s in g4p1 for s in ("about 55 short AI answers", "Dec 1", "Dec 3", "Dec 14",
+                                "withdraw your labels until December 28"))
+        and "ABOUT50MINUTES" in re.sub(r"\s", "", g4p1))
+    pp1 = pdf_page_text(1, P["pdf_prolific"])
+    add("Prolific guide page 1: about 57 answers, 50 min, $10, withdraw until Dec 28; no SVA, April 21 or classmates",
+        all(s in pp1 for s in ("about 57 short AI answers", "50 min", "$10", "Dec 28",
+                               "Starting the study means you've read this and agree to take part."))
+        and not re.search(r"SVA|Apr 21|April 21|classmates|Class of", " ".join(pdf_page_text(n, P["pdf_prolific"])
+                                                                         for n in (1, 2, 3))))
+    # forms
     f = check_forms()
     add("forms: Part 1 questions and options = r1 guide page 1 (unchanged)", all(v["same"] for v in f.values()),
         [k for k, v in f.items() if not v["same"]])
     f2 = check_forms_r2()
-    add("forms: Part 1 and Part 2 wording occurs on r2 guide pages 1 and 3",
+    add("forms: Part 1 and Part 2 wording occurs on student guide v4 pages 1 and 3",
         all(not v["missing"] for v in f2.values()) and f2["P2_KNOW"]["order_as_guide"],
         {k: v for k, v in f2.items() if v["missing"]})
-    add("forms: STATEMENT = r2 consent text (guide page 1 and page 3), word for word",
+    f3 = check_forms_r2(pdf=P["pdf_prolific"])
+    add("forms: Part 1 and Part 2 wording occurs on Prolific guide pages 1 and 3",
+        all(not v["missing"] for v in f3.values()) and f3["P2_KNOW"]["order_as_guide"],
+        {k: v for k, v in f3.items() if v["missing"]})
+    add("forms: STATEMENT = student consent text (guide v4 page 1 and page 3), word for word",
         code_statement() == statement_r2_paragraphs() and all(statement_r2_in_guide().values()),
         statement_r2_in_guide())
+    add("forms: PROLIFIC_STATEMENT = Prolific consent text (Prolific guide page 1 and page 3), word for word",
+        code_prolific_statement() == statement_r2_prolific_paragraphs()
+        and all(statement_r2_prolific_in_guide().values()) and len(statement_r2_prolific_paragraphs()) == 7,
+        statement_r2_prolific_in_guide())
+    code = read(P["code"])
+    add("forms: Prolific variant (R08 on), due December 14, Prolific ID page, completion code, no April 21 line",
+        "PROLIFIC_FIRST: 'R08'," in code and "DUE_TEXT: 'Monday, December 14'," in code
+        and "PROLIFIC_ID_TITLE" in code and "Your Prolific completion code is: " in code
+        and "don\\'t compare answers with anyone. '" in code)
     add("forms: SIGNUP = the live sign-up form record", code_signup() == signup())
     sv = signup_vs_guide()
-    add("live sign-up form agrees with r2 guide page 1 (answers, minutes, due date, withdrawal date)",
+    add("live sign-up form record (read 2026-11-21) agrees with student guide v3 page 1",
         all(v["same"] for v in sv.values()), {k: v for k, v in sv.items() if not v["same"]})
+    add("Prolific study text: every element of the amendment's consent text (section E) is present",
+        not prolific_consent_missing(), prolific_consent_missing())
     il = il_overlap()
     add("Part 2: AI-rated identity load source pinned; 48 sample (substrate, brand) pairs, 47 names",
         sha256(P["il"]) == IL_SOURCE_SHA256 and il["pairs"] == IL_SAMPLE_PAIRS and il["names"] == IL_SAMPLE_NAMES, il)
     pr = read(P["prereg"])
-    add("pre-registration carries the r2 consent text, the r1 invitation statement and the sign-up text verbatim",
-        block(pr, "STATEMENT") == prereg_statement_r2_body() and block(pr, "INVITATION_R1") == prereg_statement_body()
-        and block(pr, "SIGNUP") == prereg_signup_body())
-    add("pre-registration carries the r2 guide verbatim", block(pr, "GUIDE") == prereg_guide_body())
     coi_sec = pr.split("### Conflict of interest {-}", 1)[1].split("\n### ", 1)[0] if "### Conflict of interest {-}" in pr else ""
     add("Samsung named only in the COI section", "Samsung" in coi_sec and "Samsung" not in pr.replace(coi_sec, ""))
     eth = pr.find("### Ethics {-}")
@@ -556,11 +681,15 @@ def checks(packets=True):
     if packets:
         d2 = rebuild_packets()
         pk = check_packets(d2)
-        add("packets: rebuilt byte-identical, 518 units, 10 x 55 + 9 x 54, two students per unit, no recognition",
-            pk["byte_identical_to_recorded"] and pk["units"] == 518 and pk["labels"] == 1036
-            and pk["loads"] == {"55": 10, "54": 9, "other": 0} and pk["every_unit_two_distinct_students"]
-            and pk["no_student_sees_a_unit_twice"] and pk["recognition_units"] == 0 and pk["seed"] == 111023,
-            {k: pk[k] for k in ("units", "labels", "loads", "seed")})
+        add("packets: N = 18, variant b, rebuilt byte-identical (SHA-256 8fed001e...), 518 units, "
+            "10 x 58 + 8 x 57, two labellers per unit, no recognition",
+            pk["byte_identical_to_recorded"] and pk["design_sha256"] == PACKET_DESIGN_SHA256
+            and pk["n_students"] == N_LABELLERS and pk["variant"] == "b" and pk["units"] == 518
+            and pk["labels"] == 1036 and pk["loads"] == {"58": 10, "57": 8, "other": 0}
+            and pk["every_unit_two_distinct_students"] and pk["no_student_sees_a_unit_twice"]
+            and pk["recognition_units"] == 0 and pk["seed"] == 111023,
+            {k: pk[k] for k in ("design_sha256", "n_students", "units", "labels", "loads", "seed")})
+        shutil.rmtree(d2, ignore_errors=True)
         add("packets: no Samsung-group target brand (Denon included)", pk["coi_target_brand_hits"] == [],
             pk["coi_text_mentions"])
     return res
@@ -637,7 +766,7 @@ def main():
             sys.exit(1)
     if a.sync:
         sync()
-        print("statement -> Code.gs and pre-registration; guide -> pre-registration")
+        print("consent texts and sign-up record -> Code.gs (pre-registration not written)")
     if a.check or a.lock_manifest:
         res = checks(packets=not a.no_packets)
         for r in res:

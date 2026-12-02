@@ -1,10 +1,10 @@
-# Student guide, Sentiment Paper B (three pages), as locked by pre-registration r2
+# Student guide v4, Sentiment Paper B (three pages), as locked by pre-registration r2
 
-Source: Google Drive file `15In6pw41jxpsro1rfRse3BOIy-ar8KmN` ("Labeling AI answers about brands - student guide (SVA Class of 2027).pdf"), 200,234 bytes, read 2026-11-21 (Drive file downloaded, size and SHA-256 verified; Drive modifiedTime 2026-11-17T21:28:14.676Z). Saved byte for byte as `guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf`; this file is generated from it by `lock/paperB_lock_v1_11.py --guide-md` with `pdftotext version 26.11.0` (text only, in pdftotext's reading order, one line per extracted line, empty lines dropped; letter-spaced headings come out spaced; layout, colours and bold dropped). The words are the guide's, unchanged. The PDF is the locked guide.
+Source: Google Drive file `15In6pw41jxpsro1rfRse3BOIy-ar8KmN` (student guide v4), 278,163 bytes, read 2026-12-02 (Drive file downloaded by the coordinator; size and SHA-256 verified on the Mac). Saved byte for byte as `guide/source/STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf`; this file is generated from it by `lock/paperB_lock_v1_11.py --guide-md` with `pdftotext version 26.11.0` (text only, in pdftotext's reading order, one line per extracted line, empty lines dropped; letter-spaced headings come out spaced; layout, colours and bold dropped). The words are the guide's, unchanged. The PDF is the locked guide. The v3 PDF of 2026-11-17 (`guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf`) is kept as a record; v4 differs from it only in the page 1 dates. The guide for Prolific raters is `guide/source/PROLIFIC_GUIDE_v1_11_paperB_r2.pdf` (amendment r2, section E).
 
 | Page | File | SHA-256 |
 |---|---|---|
-| 1-3 | `guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf` | `709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d` |
+| 1-3 | `guide/source/STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf` | `16a7b6965370bbcff7674a37b9ff98ba0de0d4a1486733ab483f421d14a7d058` |
 
 ## Page 1
 
@@ -16,13 +16,13 @@ Labeling AI answers about brands
 You'll read about 55 short AI answers and mark the tone toward one brand in each. Your
 labels show whether an AI judges tone the way people do.
 SIGN UP BY
-Nov 20
+Dec 1
 FORM ARRIVES
-Nov 23
+Dec 3
 LABELS DUE
 RESULTS TOGETHER
-Dec 4
 Apr 21
+Dec 14
 Four questions for each answer
 About the named brand only. Examples use a made-up brand, “Halvor”.
 1
@@ -66,7 +66,7 @@ I use AI tools (Claude) to help analyze the coded data.
 Coded labels, with no names, go on OSF, a public research archive. Results appear in a paper, on
 thirdsystem.ai and in Third System talks.
 You're named only if you ask to be thanked in the paper.
-You can stop at any time, and withdraw your labels until December 18 by emailing
+You can stop at any time, and withdraw your labels until December 28 by emailing
 pablou@pablou.com.
 Signing up means you've read this and agree to take part.
 Questions: pablou@pablou.com or Emily Weiland

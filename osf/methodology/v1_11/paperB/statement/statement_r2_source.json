@@ -1,8 +1,11 @@
 {
  "file": "statement_r2_guide.md",
- "what": "r2 consent text carried by each labelling form: guide page 1, section \"How your labels will be used\" (heading and its five lines), and guide page 3, section \"Same terms as Part 1\" (heading and its paragraph), word for word, headings in bold as **...**. The live sign-up form's consent question names this section (\"I have read \\\"How your labels will be used\\\" and agree to take part.\").",
- "source": "guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf (Drive file 15In6pw41jxpsro1rfRse3BOIy-ar8KmN, 200,234 bytes, SHA-256 709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d)",
- "check": "lock/paperB_lock_v1_11.py --check: each section, spaces normalised, occurs in the pdftotext text of its page",
- "r1_statement": "statement_exercise_doc.md (exercise doc rev 11) is kept unchanged as the r1 record: the invitation of 2026-11-13 carried it (as LOCK_STEPS r1 required; the email itself was not opened by the runner). Re-read on 2026-11-21 with the Claude Docs connector: still rev 11, same seven paragraphs (\"about 45 minutes\", tone only). Superseded for the forms by this file (DEVIATIONS Entry 3).",
- "written": "2026-11-21, AIAS runner (Paper B lane)"
+ "what": "r2 consent text carried by each student labelling form: guide page 1, section \"How your labels will be used\" (heading and its five lines), and guide page 3, section \"Same terms as Part 1\" (heading and its paragraph), word for word, headings in bold as **...**. The live sign-up form's consent question names this section (\"I have read \\\"How your labels will be used\\\" and agree to take part.\").",
+ "source": "guide/source/STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf (student guide v4, Drive file 15In6pw41jxpsro1rfRse3BOIy-ar8KmN, 278,163 bytes, SHA-256 16a7b6965370bbcff7674a37b9ff98ba0de0d4a1486733ab483f421d14a7d058). The only change from the v3 text (guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf, 200,234 bytes, SHA-256 709d57ba...eb23d) is the withdrawal date, December 18 -> December 28 (amendment r2, section D).",
+ "prolific_file": "statement_r2_prolific_guide.md",
+ "prolific_what": "r2 consent text carried by each Prolific labelling form: Prolific guide page 1, section \"How your labels will be used\" (heading and its four lines), and page 3, section \"Same terms as Part 1\", word for word.",
+ "prolific_source": "guide/source/PROLIFIC_GUIDE_v1_11_paperB_r2.pdf (Drive file 1wHBWokvbpFMQMVsYJIRH4AGBAK6YG5tb, 221,897 bytes, SHA-256 1ed88b53d2f790fa737358d28e04161c1c3735c1a6618e882e64778d1dbf1fcf)",
+ "check": "lock/paperB_lock_v1_11.py --check: each section, spaces normalised, occurs in the pdftotext text of its page; Code.gs STATEMENT and PROLIFIC_STATEMENT equal these files",
+ "r1_statement": "statement_exercise_doc.md (exercise doc rev 11) is kept unchanged as the r1 record: the invitation carried it. Superseded for the forms by these files (amendment r2, section E).",
+ "written": "2026-11-21, AIAS runner (Paper B lane); updated 2026-12-02 for the r2 lock (guide v4, Prolific guide)"
 }

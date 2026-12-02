@@ -65,6 +65,10 @@ class Forms(unittest.TestCase):
         self.assertEqual(L.code_statement(), L.statement_r2_paragraphs())
         self.assertEqual(len(L.statement_r2_paragraphs()), 8)          # 2 headings + 5 lines + 1 paragraph
         self.assertEqual(len(L.statement_paragraphs()), 7)             # r1 invitation statement, unchanged
+        self.assertEqual(L.code_prolific_statement(), L.statement_r2_prolific_paragraphs())
+        self.assertEqual(len(L.statement_r2_prolific_paragraphs()), 7)  # 2 headings + 4 lines + 1 paragraph
+        self.assertIn("December 28", L.statement_r2_paragraphs()[5])
+        self.assertIn("December 28", L.statement_r2_prolific_paragraphs()[4])
 
     def test_code_signup_equals_live_record(self):
         s = L.code_signup()
@@ -93,7 +97,22 @@ class Forms(unittest.TestCase):
         r = subprocess.run(["zsh", os.path.join(L.PB, "forms", "mock_run.sh"), OUT], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr)
         o = r.stdout
-        self.assertIn("LOG: All 19 forms built.", o)
+        self.assertIn("LOG: All 18 forms built.", o)
+        pro = json.loads(re.search(r"^PROCHECK (.*)$", o, re.M).group(1))
+        self.assertEqual((pro["n_student"], pro["n_prolific"], pro["first"]), (7, 11, "R08"))
+        self.assertEqual(pro["first_item"], ["addTextItem", "Your Prolific ID", True])
+        self.assertIn("completion code is: MOCKR08", pro["confirmation"])
+        self.assertNotIn("April 21", pro["confirmation"])
+        self.assertEqual(pro["student_confirmation"], "Thank you. Your labels are in. See you on April 21.")
+        for k in ("desc_has_prolific_statement", "desc_has_prolific_guide", "no_april_classmates_video_sva",
+                  "student_has_april_line", "part1_questions_same_as_student", "part2_titles_same"):
+            self.assertTrue(pro[k], k)
+        self.assertFalse(pro["desc_has_student_statement"])
+        self.assertTrue(pro["rater_types"].startswith("R01:student,") and pro["rater_types"].endswith("R18:prolific"))
+        pid = json.loads(re.search(r"^PIDCHECK (.*)$", o, re.M).group(1))
+        self.assertEqual(pid["rows"], [["R08", "note 0"]])
+        self.assertEqual(pid["labels_for_prolific"], pid["expected"])
+        self.assertTrue(pid["id_not_in_labels"])
         m = re.search(r"map rows (\d+) expected (\d+)", o)
         self.assertEqual(m.group(1), m.group(2))
         self.assertGreater(int(m.group(1)), 5180)                     # 5 x 1,036 Part 1 rows + Part 2 rows
@@ -136,13 +155,21 @@ class Statement(unittest.TestCase):
         bad = ok.replace("December 18", "February 1")
         self.assertFalse(L.statement_vs_guide(bad, page1)["withdraw_until"]["same"])
 
-    def test_prereg_statement_block_matches_file(self):
-        pr = L.read(L.P["prereg"])
-        self.assertIn("<!-- BEGIN STATEMENT -->\n" + L.prereg_statement_r2_body() + "\n<!-- END STATEMENT -->", pr)
-        self.assertIn("<!-- BEGIN INVITATION_R1 -->\n" + L.prereg_statement_body() + "\n<!-- END INVITATION_R1 -->", pr)
-        self.assertIn("<!-- BEGIN SIGNUP -->\n" + L.prereg_signup_body() + "\n<!-- END SIGNUP -->", pr)
-        self.assertIn("<!-- BEGIN GUIDE -->\n" + L.prereg_guide_body() + "\n<!-- END GUIDE -->", pr)
-        self.assertIn("#### Page 3", L.prereg_guide_body())
+    def test_prereg_is_r1_and_amendment_carries_r2(self):
+        self.assertEqual(L.sha256(L.P["prereg"]), L.r1_manifest_sha(L.P["prereg"]))
+        self.assertTrue(L.prereg_equals_r1_tag())
+        self.assertIn("**Status: r1, locked (2026-11-11).**", L.read(L.P["prereg"]))
+        am = L.read(L.P["amendment"])
+        self.assertIn(L.AMENDMENT_STATUS, am)
+        self.assertIn("r1 (`v1.11-paperB-prereg-r1`, locked 2026-11-11) stays as it is", am)
+
+    def test_prolific_consent_check_detects_a_missing_element(self):
+        self.assertEqual(L.prolific_consent_missing(), [])
+        t = L.read(L.P["prolific_text"]).replace("they will be deleted before analysis", "they will be kept")
+        self.assertEqual(L.prolific_consent_missing(t), ["they will be deleted before analysis"])
+
+    def test_sync_never_writes_the_prereg(self):
+        self.assertNotIn("open(P[\"prereg\"], \"w\"", open(L.__file__, encoding="utf-8").read())
 
 
 class Packets(unittest.TestCase):
@@ -150,7 +177,9 @@ class Packets(unittest.TestCase):
         pk = L.check_packets(OUT)
         self.assertTrue(pk["byte_identical_to_recorded"])
         self.assertEqual((pk["units"], pk["labels"], pk["seed"], pk["variant"]), (518, 1036, 111023, "b"))
-        self.assertEqual(pk["loads"], {"55": 10, "54": 9, "other": 0})
+        self.assertEqual(pk["loads"], {"58": 10, "57": 8, "other": 0})
+        self.assertEqual(pk["n_students"], 18)
+        self.assertEqual(pk["design_sha256"], "8fed001e759f3afe4b9ddbf5ac6fced7e267296dd96f878611bae45dd22fb27c")
         self.assertTrue(pk["every_unit_two_distinct_students"])
         self.assertTrue(pk["no_student_sees_a_unit_twice"])
         self.assertEqual(pk["recognition_units"], 0)
@@ -216,21 +245,33 @@ class Manifest(unittest.TestCase):
     def test_r1_records_unchanged(self):
         """r2 changes only the files it amends; every r1 record (guide pages, statement, packets, sample) verifies."""
         bad = set(L.verify_manifest(os.path.join(L.PB, "prereg", "LOCK_MANIFEST_v1_11_paperB.sha256")))
-        amended = {L.REL(p) for p in [L.P["prereg"], L.P["code"], os.path.join(L.PB, "forms", "mock_test.js"),
+        amended = {L.REL(p) for p in [os.path.join(L.PB, "packets", "packet_design_N19_b.json"),  # N = 18 replaces it
+                                      L.P["code"], os.path.join(L.PB, "forms", "mock_test.js"),
                                       os.path.join(L.PB, "forms", "mock_driver.js"), os.path.abspath(L.__file__),
                                       os.path.join(L.HERE, "test_paperB_lock_v1_11.py"),
                                       os.path.join(L.PB, "LOCK_STEPS.md"),
                                       os.path.join(L.PB, os.pardir, "anchor", "DEVIATIONS.md")]}
         self.assertTrue(bad <= amended, bad - amended)
-        for k in ("page1", "page2", "guide_md", "diff", "statement", "sample", "judge", "design", "make_packets"):
+        for k in ("prereg", "page1", "page2", "guide_md", "diff", "statement", "sample", "judge", "make_packets"):
             self.assertNotIn(L.REL(L.P[k]), bad)
 
 
 class GuideR2(unittest.TestCase):
     def test_pdf_is_the_locked_guide(self):
-        self.assertEqual(os.path.getsize(L.P["pdf"]), 200234)
-        self.assertEqual(L.sha256(L.P["pdf"]), "709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d")
+        self.assertEqual(os.path.getsize(L.P["pdf"]), 278163)
+        self.assertEqual(L.sha256(L.P["pdf"]), "16a7b6965370bbcff7674a37b9ff98ba0de0d4a1486733ab483f421d14a7d058")
         self.assertIn("page 3 of 3", L.pdf_page_text(3))
+        self.assertEqual(os.path.getsize(L.P["pdf_prolific"]), 221897)
+        self.assertEqual(L.sha256(L.P["pdf_prolific"]), "1ed88b53d2f790fa737358d28e04161c1c3735c1a6618e882e64778d1dbf1fcf")
+        self.assertEqual(L.sha256(L.P["pdf_v3"]), "709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d")
+
+    def test_prolific_guide_page2_and_consent(self):
+        d = L.diff_guide_r2(L.guide_block_r2(L.pdf_page_lines(2, L.P["pdf_prolific"])))
+        self.assertTrue(d["identical"], d["differences"])
+        self.assertEqual(L.statement_r2_prolific_in_guide(),
+                         {"How your labels will be used": True, "Same terms as Part 1": True})
+        md = L.read(L.P["statement_r2_prolific"]).replace("December 28", "December 18")
+        self.assertFalse(L.statement_r2_prolific_in_guide(md)["How your labels will be used"])
 
     def test_r2_markdown_is_generated_from_pdf(self):
         self.assertEqual(L.read(L.P["guide_md_r2"]), L.guide_markdown_r2() + "\n")

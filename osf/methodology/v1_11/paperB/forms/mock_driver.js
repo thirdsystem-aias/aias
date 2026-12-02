@@ -3,8 +3,11 @@
 // form's description (SIGNUP), and the parsed labels of one response per tone option (TONECHECK).
 // r3 (2026-11-21, pre-registration r2): Part 2 (P2CHECK: brands met, A/B/C wording, page navigation),
 // the identity tab (IDCHECK), and the sign-up record (SIGNUP equals the live form's description).
+// r4 (2026-12-02, pre-registration r2 as locked): packets from CONFIG.PROLIFIC_FIRST on are Prolific forms
+// (PROCHECK: Prolific ID page, completion code, Prolific guide and consent text, no April 21 / classmates line).
 var rows = JSON.parse(read(ITEMS_JSON));
 SHEETS.items = new Sheet('items'); SHEETS.items.v = rows;
+rows.slice(1).forEach(function (r) { if (isProlific_(r[0])) CONFIG.PROLIFIC_CODES[r[0]] = 'MOCK' + r[0]; });
 buildLabelForms();
 var tr = SHEETS.tracker.v, nForms = tr.length - 1;
 print('forms built', nForms, 'status', JSON.stringify(tr.slice(1).map(function (r) { return r[2]; })
@@ -15,7 +18,26 @@ f1.items.forEach(function (it) { kinds[it.kind] = (kinds[it.kind] || 0) + 1; if 
 print('form R01 items by kind', JSON.stringify(kinds), 'required', req, 'max helpText', maxHelp);
 var by = readItems_(), nBrands = 0, nLab = 0;
 Object.keys(by).forEach(function (s) { nBrands += brandsMet_(by[s]).length; nLab += by[s].length; });
-print('map rows', SHEETS.map.v.length - 1, 'expected', 5 * nLab + nForms + 3 * nBrands);
+var nPro = Object.keys(by).filter(isProlific_).length;
+print('map rows', SHEETS.map.v.length - 1, 'expected', 5 * nLab + nForms + 3 * nBrands + nPro);
+var rp = tr.filter(function (r) { return r[0] === CONFIG.PROLIFIC_FIRST; })[0], fp = FORMS[rp[3]];
+var f1q = f1.items.filter(function (it) { return it.kind === 'addMultipleChoiceItem'; })
+  .map(function (it) { return [it.setTitle, it.setChoiceValues, it.setHelpText || ''].join('|'); });
+var fpq = fp.items.filter(function (it) { return it.kind === 'addMultipleChoiceItem'; })
+  .map(function (it) { return [it.setTitle, it.setChoiceValues, it.setHelpText || ''].join('|'); });
+print('PROCHECK ' + JSON.stringify({ n_prolific: nPro, n_student: nForms - nPro, first: CONFIG.PROLIFIC_FIRST,
+  rater_types: tr.slice(1).map(function (r) { return r[0] + ':' + r[11]; }).join(','),
+  title: fp.title, first_item: [fp.items[0].kind, fp.items[0].setTitle, fp.items[0].req],
+  confirmation: fp.setConfirmationMessage, student_confirmation: f1.setConfirmationMessage,
+  desc_has_prolific_statement: fp.setDescription.indexOf(PROLIFIC_STATEMENT) >= 0,
+  desc_has_student_statement: fp.setDescription.indexOf(STATEMENT) >= 0,
+  desc_has_prolific_guide: fp.setDescription.indexOf(CONFIG.PROLIFIC_GUIDE_URL) >= 0,
+  no_april_classmates_video_sva: !/April 21|classmates|video|SVA/.test(fp.setDescription + fp.title + fp.setConfirmationMessage),
+  student_has_april_line: f1.setDescription.indexOf('classmates before April 21') >= 0,
+  part1_questions_same_as_student: JSON.stringify(f1q.slice(0, 4).map(function (s) { return s.split('|').slice(0, 2); }))
+    === JSON.stringify(fpq.slice(0, 4).map(function (s) { return s.split('|').slice(0, 2); })),
+  part2_titles_same: JSON.stringify(fp.items.filter(function (it) { return /^[ABC]\. /.test(it.setTitle || ''); })
+    .slice(0, 3).map(function (it) { return it.setTitle; })) === JSON.stringify(P2_TITLES) }));
 var q = f1.items.filter(function (it) { return it.kind === 'addMultipleChoiceItem'; }).slice(0, 4)
   .map(function (it) { return { title: it.setTitle, choices: it.setChoiceValues, help: it.setHelpText || '' }; });
 print('QCHECK ' + JSON.stringify(q));
@@ -72,3 +94,10 @@ print('IDCHECK ' + JSON.stringify({ head: idt[0], first: idt.slice(1, 4).map(fun
   brands_in_order: idt.slice(1).map(function (r) { return r[2]; }).join('|') === b1.map(function (x) { return x.brand; }).join('|') }));
 print(JSON.stringify(lab[0])); print(JSON.stringify(lab[1]));
 print('tracker R01', JSON.stringify(tr[1].slice(8)), 'R02', JSON.stringify(tr[2].slice(8)));
+// r4: a Prolific packet answers (first option everywhere); its Prolific ID goes to the private prolific_ids tab only.
+respond(fp, new Date(2026, 11, 4), function () { return 0; });
+collectLabels();
+var pid = SHEETS.prolific_ids.v, lab2 = SHEETS.labels.v;
+print('PIDCHECK ' + JSON.stringify({ head: pid[0], rows: pid.slice(1).map(function (r) { return r.slice(0, 2); }),
+  labels_for_prolific: lab2.slice(1).filter(function (r) { return r[0] === rp[0]; }).length, expected: rp[1],
+  id_not_in_labels: JSON.stringify(lab2).indexOf('"note 0"') < 0, tracker: tr.filter(function (r) { return r[0] === rp[0]; })[0].slice(8) }));
