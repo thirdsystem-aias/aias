@@ -331,6 +331,199 @@ REWRITES = [
      "v0.20 skincare is INDETERMINATE on the same test under the locked attrition rule (Cell A keeps "
      "three brands); PARTIAL is the verdict first reported. The test surfaced substrate-specific "
      "architecture", 1),
+    # --- r3 alignment (r5, Tue Dec 1, 2026): the AIAS 1.0 r3 paper's notice of revision (Nov 30 audit,
+    # items 11-23, and erratum items 1, 7, 8, 9 where they touch the same passages), carried into the
+    # report text in r3's wording (papers/aias_1_0/aias_1_0_synthesis_paper_draft.md at c098196,
+    # branch aias1-paper-r3). No number changes; every number added here is printed in r3. Chart images
+    # are unchanged; where a chart's own label is now wrong, its caption gives the corrected reading.
+    # (a) P2: off-panel channel signatures are a descriptive reading (r3 notice; sec 4.5, Fig 6
+    #     caption, sec 5.6, sec 6.2; audit item 23). Pablo pre-approved P2 wording that follows r3.
+    ("P2: brands not on a measurement panel can still drive AI retrieval, and their channel signature "
+     "tracks Identity Load: Estée Lauder and Clinique canonical-pure, Glossier cultural-pure.",
+     "P2: brands not on a measurement panel can still drive AI retrieval, and three of the six such "
+     "brands in cosmetics have a channel signature consistent with the IL gradient (a descriptive "
+     "reading): Estée Lauder and Clinique canonical-pure, Glossier cultural-pure.", 1),
+    ("P2: off-panel brand presence is real and its channel signature tracks Identity Load: Estée Lauder "
+     "and Clinique surface canonical-pure, Glossier surfaces cultural-pure.",
+     "P2: off-panel brand presence is real, and three of the six off-panel brands have a channel "
+     "signature consistent with the IL gradient (a descriptive reading): Estée Lauder and Clinique "
+     "surface canonical-pure, Glossier surfaces cultural-pure.", 1),
+    ("Off-panel brand presence is real and tracks Identity Load. Brands not on a measurement panel can "
+     "still drive AI retrieval with auditable channel signatures.",
+     "Off-panel brand presence is real. Brands not on a measurement panel can still drive AI retrieval "
+     "with auditable channel signatures.", 1),
+    ("Glossier cultural-pure (R_cat = 0). Glossier validity anchor",
+     "Glossier cultural-pure (R_cat = 0); IL fit is descriptive. Glossier validity anchor", 1),
+    ("and off-panel brand presence enters as a measured component with channel signatures that track "
+     "the same Identity-Load gradient as panel-internal brands.",
+     "and off-panel brand presence enters as a measured component, with three of six channel "
+     "signatures consistent with the IL gradient (a descriptive reading).", 1),
+    ("The channel signature tracks Identity Load: prestige and heritage cosmetics in the authority "
+     "pathway; celebrity, DTC, and cult brands in the discourse pathway.",
+     "These three signatures are consistent with the IL gradient: prestige and heritage cosmetics in "
+     "the authority pathway; celebrity, DTC, and cult brands in the discourse pathway. The other three "
+     "are mixed, and no IL tier was set for off-panel brands in advance, so this reading is descriptive.", 1),
+    ("Brand presence in AI retrieval extends beyond the panel. Channel signature tracks Identity Load.",
+     "Brand presence in AI retrieval extends beyond the panel. Three of six signatures fit the IL "
+     "gradient.", 1),
+    ("The channel-pure cases sort the brands by Identity Load: prestige and heritage cosmetics (Estée "
+     "Lauder, Clinique) in the authority pathway; cult and DTC cosmetics (Glossier) in the discourse "
+     "pathway. The same Identity-Load gradient that operates on the panel-internal brands (Finding 04 "
+     "below) operates on the off-panel brands.",
+     "The channel-pure cases are consistent with the IL gradient: prestige and heritage cosmetics "
+     "(Estée Lauder, Clinique) in the authority pathway; cult and DTC cosmetics (Glossier) in the "
+     "discourse pathway. This reading is descriptive: no IL tier was set for off-panel brands in "
+     "advance.", 1),
+    ("with channel signatures that track the same Identity-Load gradient as the panel-internal brands.",
+     "and three of the six cosmetics signatures are consistent with the IL gradient, a descriptive "
+     "reading, since no IL tier was set for off-panel brands in advance.", 1),
+    ("The channel signature tracks the brands' Identity Load, with the same gradient operating on "
+     "off-panel brands as on the panel-internal brands (Finding 04). Glossier was pre-registered as the "
+     "validity anchor and passed at R_phantom = 12, well clear of the K = 6 threshold.",
+     "Three of the six signatures are consistent with the IL gradient, a descriptive reading, since no "
+     "IL tier was assigned to off-panel brands in advance. The Glossier validity check could not fail, "
+     "because K = 6 was set from Glossier’s own q6 count; the chart’s “passes” label predates this "
+     "correction.", 1),
+    # (b) Glossier check circular; (e) the Phantom vocabulary (r3 notice; sec 3, sec 4.5, sec 5.6;
+    #     audit item 18; erratum item 9: K = 6 defined in Protocol v1.6 after v0.21 was scored).
+    ("(union of the panel, a pre-registered top-50 market-share list, and prior-phase Phase B emergents "
+     "cross-validated by the market-share list) with persistence threshold K = 6 and a pre-registered "
+     "validity anchor.",
+     "(union of the panel, a top-50 market-share list, and prior-phase Phase B emergents "
+     "cross-validated by the market-share list) with persistence threshold K = 6. For v0.21, the only "
+     "substrate scored, the vocabulary was fixed at the v1.6 lock, after the v0.21 data had been "
+     "scored; it lists no cross-validated emergents, so it is the 24 panel brands plus the 50-brand "
+     "market-share list. Its Glossier validity check could not fail, because K = 6 was set from "
+     "Glossier’s own count.", 1),
+    ("The reference vocabulary for v0.21 cosmetics was constructed as the union of the panel, a "
+     "pre-registered top-50 market-share list, and prior-phase Phase B emergents cross-validated by the "
+     "market-share list, designed to break the endogeneity hazard that discovery-driven vocabulary "
+     "expansion would introduce. Glossier was pre-registered as the validity anchor (its strong "
+     "off-panel presence in v0.20 skincare and earlier-phase cosmetics observation made it the "
+     "program’s a priori expected highest R_phantom) and passed at R_phantom = 12, well clear of the "
+     "K = 6 threshold. The construct meets its pre-registered validity check on the calibration "
+     "substrate.",
+     "The reference vocabulary for v0.21 cosmetics was fixed at the v1.6 lock, after the v0.21 data "
+     "had been scored. It lists no cross-validated emergents, so it is the 24 panel brands plus the "
+     "50-brand market-share list. Glossier, the validity anchor, has R_phantom = 12, but the check "
+     "could not fail: K = 6 was set from Glossier’s own q6 count. So it adds no evidence.", 1),
+    ("where the reference vocabulary was constructed, and where the validity anchor passed.",
+     "where the reference vocabulary was constructed, and where K = 6 was anchored.", 1),
+    ("the Glossier validity anchor passing at R_phantom = 12).",
+     "the Glossier validity check, at R_phantom = 12, could not fail, because K = 6 was set from "
+     "Glossier’s own count).", 1),
+    ("six off-panel brands cleared the K = 6 persistence threshold, and the pre-registered Glossier "
+     "validity anchor passed at R_phantom = 12.",
+     "six off-panel brands cleared the K = 6 persistence threshold. The Glossier validity check "
+     "(R_phantom = 12) adds no evidence, because K = 6 was set from Glossier’s own count.", 1),
+    ("Glossier validity anchor passed at R_phantom = 12.",
+     "Glossier check (R_phantom = 12) could not fail: K = 6 was set from its own count.", 1),
+    ("where the reference vocabulary was constructed, and where the validity anchor (Glossier "
+     "R_phantom = 12) passed.",
+     "where the reference vocabulary was constructed, and where K = 6 was anchored and the Glossier "
+     "check (R_phantom = 12) was first applied. That check could not fail, because K = 6 was set from "
+     "Glossier’s own count.", 1),
+    ("the substrate where the construct was empirically motivated and where the validity anchor was "
+     "anchored.",
+     "the substrate where the construct was empirically motivated and where K = 6 was anchored.", 1),
+    ("(which would compromise the validity anchor’s pre-registration)",
+     "(which would bring back the endogeneity hazard the exogenous vocabulary was built to break)", 1),
+    # (c) v0.20 cell labels and the canonical-channel lead (r3 sec 4.4; audit items 11, 12, 13) and
+    # (d) the v0.20 overstatements (r3 sec 4.4: Cell A against the predicted direction; INDETERMINATE).
+    ("The substrate’s IL signal carried directionally with prediction but with substrate-specific "
+     "architecture. Cell B δ = +3.75 with CI [+2.25, +5.25] cleared the IL-predicted direction. Cell A "
+     "δ = +0.75 with CI [−0.25, +2.12] carried against prediction with CI overlapping zero: clinical and "
+     "heritage skincare brands such as CeraVe, La Roche-Posay, and Eucerin do not concentrate in "
+     "canonical-channel Recall the way prestige cosmetics brands do, because skincare’s canonical "
+     "authority lives in dermatologist-recommended and clinical-result-anchored discourse rather than "
+     "in editorial-prestige curation. Cell C δ = −2.50 with CI [−5.25, +0.38] broke the "
+     "monotonic-gradient check with Cell A. The skincare finding is substrate-specific rather than "
+     "methodology-disqualifying: the IL-gradient model holds for the substrate, but the cell where "
+     "canonical authority concentrates is not the cell that the standard panel-design heuristic "
+     "predicts.",
+     "Cell B δ = +3.75 with CI [+2.25, +5.25] cleared the IL-predicted direction. Cell A δ = +0.75 with "
+     "CI [−0.25, +2.12] runs against the predicted direction, with CI overlapping zero; on the three "
+     "Cell A brands left after attrition it stays positive (+2.00). v0.20’s own moderator leg returned "
+     "FALSIFIED, and the deposited IL signature check is negative. The skincare finding concerns where "
+     "the canonical-channel lead sits. The clinical brands of Cell C carry it: mean R_cat is 10.875 of "
+     "18 in Cell C, against 0.375 in Cell A (prestige) and 1.625 in Cell B, with CeraVe and "
+     "SkinCeuticals at R_cat = 18, La Roche-Posay at 17 and Eucerin at 3. Skincare’s canonical "
+     "authority lives in dermatologist-recommended and clinical-result-anchored discourse. Cell C "
+     "δ = −2.50 with CI [−5.25, +0.38] carries that canonical lead and broke the monotonic-gradient "
+     "check with Cell A. The finding is substrate-specific: the cell with the strongest "
+     "canonical-channel lead is the clinical cell, where the standard panel-design heuristic predicts "
+     "the prestige cell.", 1),
+    ("The moderator holds for the substrate; the cell-architecture assumption requires substrate-aware "
+     "interpretation.",
+     "In v0.20 Cell A runs against the predicted direction, so the moderator does not hold there; the "
+     "cell-architecture assumption requires substrate-aware interpretation.", 1),
+    ("v0.20 skincare (Cell A heritage / clinical, Cell B celebrity-DTC, Cell C mass / drugstore)",
+     "v0.20 skincare (Cell A prestige, Cell B celebrity-DTC / cult, Cell C clinical / "
+     "dermatologist-recommended)", 1),
+    ("plus a skincare-specific Cell A architecture finding (clinical authority lives in a different "
+     "place than prestige authority).",
+     "plus a skincare-specific cell-architecture finding (the clinical cell, Cell C, carries the "
+     "canonical-channel lead; the prestige cell barely registers in it).", 1),
+    ("Its Cell A architecture is substrate-specific (clinical authority lives in mass tier; prestige "
+     "doesn’t carry it).",
+     "Its clinical cell (Cell C) carries the canonical-channel lead. The chart rounds +7.125 and "
+     "−3.125 half to even; the text rounds them half up.", 1),
+    # Erratum item 9 as worked into r3 (abstract, sec 4.5, sec 5.5): v0.21 H_IdentityLoad_Direct
+    # CONFIRMED is retrospective and exploratory; r3 no longer calls it the first CONFIRMED verdict.
+    ("with cosmetics returning the program’s first CONFIRMED moderator verdict at any layer.",
+     "with cosmetics returning a CONFIRMED moderator verdict (retrospective and exploratory).", 1),
+    ("the Identity-Load moderator returned CONFIRMED with the program’s first CONFIRMED moderator "
+     "verdict at any layer (",
+     "the Identity-Load moderator returned CONFIRMED, a retrospective and exploratory verdict, because "
+     "the test was specified in Protocol v1.6 after the v0.21 data had been scored (", 1),
+    ("Cosmetics returned the program’s first CONFIRMED moderator verdict.",
+     "Cosmetics returned a CONFIRMED moderator verdict, retrospective and exploratory.", 1),
+    ("v0.21 is the program’s first CONFIRMED moderator verdict at any layer.",
+     "This CONFIRMED is retrospective and exploratory, because the test was specified in Protocol v1.6 "
+     "after the v0.21 data had been scored. The moderator test that v0.21 pre-registered, the five-leg "
+     "joint, returned NARROWED.", 1),
+    ("Increment 2 returned the program’s first CONFIRMED moderator verdict at any layer, with",
+     "Increment 2 returned CONFIRMED, a retrospective and exploratory verdict, with", 1),
+    ("v0.21 cosmetics returned the program’s first CONFIRMED moderator at any layer.",
+     "v0.21 cosmetics returned CONFIRMED, a retrospective and exploratory verdict.", 1),
+    ("v0.21 cosmetics is the program’s first CONFIRMED moderator verdict at any layer (",
+     "v0.21 cosmetics returned CONFIRMED, a retrospective and exploratory verdict, because the test was "
+     "specified after the v0.21 data had been scored (", 1),
+    ("v0.21 cosmetics returned the program's first CONFIRMED moderator verdict at any layer:",
+     "v0.21 cosmetics returned CONFIRMED (retrospective and exploratory):", 1),
+    # Erratum item 1 as worked into r3's abstract: the panel was the same from v0.17 to v0.21.
+    ("The reference panel is six LLMs held fixed across the program:",
+     "The reference panel is six LLMs, the same from v0.17 to v0.21 (v0.16 used a different six-model "
+     "panel):", 1),
+    ("under a panel of six LLMs held fixed across the program.",
+     "under a panel of six LLMs held fixed from v0.17 to v0.21.", 1),
+    ("locked at v0.17 and held constant across the program:",
+     "locked at v0.17 and held constant from v0.17 to v0.21 (v0.16 used a different six-model panel):", 1),
+    ("held fixed at the v0.17 six-slot specification across all phases of the synthesis:",
+     "held fixed at the v0.17 six-slot specification from v0.17 to v0.21 (v0.16 used a different "
+     "six-model panel):", 1),
+    # The three patterns overlap (r3 sec 1, sec 5.2, sec 5.4; audit item 17).
+    ("The three patterns occupy the Recognition × Recall plane and bracket the dissociation construct’s "
+     "empirical geometry.",
+     "The three patterns overlap: every Type 2 case in v0.20 and v0.21 is also an Iwachu case, so they "
+     "are labels on overlapping regions of the Recognition × Recall plane.", 1),
+    ("a brand near the Iwachu region (high Recognition with low Recall in both channels) has",
+     "a brand with high Recognition and low Recall in both channels has", 1),
+    # Type 1 cell list (r3 sec 5.4; audit item 15): the v0.20 case beside the v0.21 ones.
+    ("(R_cat ≥ 5 ∧ R_cult ≤ 2); prestige and authority-anchored brands cluster here.",
+     "(R_cat ≥ 5 ∧ R_cult ≤ 2); prestige and authority-anchored brands cluster here (v0.21 Cell A: "
+     "Bobbi Brown, Laura Mercier; v0.20’s clinical cell: Cetaphil, R_cat = 6, R_cult = 2).", 1),
+    # Which phase first pre-registered the Type 2 test (r3 sec 4.5; audit item 19).
+    ("was pre-registered to be tested in each phase against the cell where Identity Load is highest "
+     "(Cell B in the standard panel design).",
+     "was pre-registered to be tested against the cell where Identity Load is highest (Cell B in the "
+     "standard panel design), first in v0.20 and then in v0.21.", 1),
+    # v0.16 replicated the v0.8 discourse-language finding (r3 sec 4.1; audit item 20).
+    ("and surfaced the substrate-language-carryforward phenomenon that constrains panel design for "
+     "non-English-language substrates.",
+     "and, in v0.16, replicated the discourse-language finding first reported in v0.8 (the "
+     "substrate-language carryforward that constrains panel design for non-English-language "
+     "substrates).", 1),
 ]
 
 
