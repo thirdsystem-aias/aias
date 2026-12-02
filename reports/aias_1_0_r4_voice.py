@@ -313,6 +313,24 @@ REWRITES = [
      "with each cell’s δ falling in its predicted region and the monotonic-gradient check satisfied on "
      "all eight brands; after the locked attrition Cell C keeps four brands, so the check is not evaluable and "
      "the verdict rests on Cells A and B.", 1),
+    # --- v0.20 H_IdentityLoad_Direct verdict wording (r5 fix, Tue Dec 1, 2026) -------------------
+    # Matches the AIAS 1.0 r3 paper (section 4.4 and the Figure 4 caption), the v1.6 corrections
+    # (Mon Nov 30, 2026) and IJRM r9: INDETERMINATE under the locked attrition rule (Cell A keeps three
+    # brands); PARTIAL is the verdict first reported. The p. 15 chart image is unchanged; its caption
+    # explains the chart label. Type 2 emergence PARTIALs are correct and untouched.
+    ("v0.20 skincare PARTIAL on the same test with substrate-specific Cell A architecture",
+     "v0.20 skincare is INDETERMINATE on the same test under the locked attrition rule (Cell A keeps "
+     "three brands); the chart’s label PARTIAL is the verdict first reported. Its Cell A architecture "
+     "is substrate-specific", 1),
+    ("The skincare measurement (v0.20) returned PARTIAL on the same test, with the substrate’s IL "
+     "signal carrying",
+     "The skincare measurement (v0.20) is INDETERMINATE on the same test under the locked attrition "
+     "rule, because Cell A keeps three brands. PARTIAL is the verdict first reported. The substrate’s "
+     "IL signal carried", 1),
+    ("v0.20 skincare’s PARTIAL on the same test surfaced substrate-specific architecture",
+     "v0.20 skincare is INDETERMINATE on the same test under the locked attrition rule (Cell A keeps "
+     "three brands); PARTIAL is the verdict first reported. The test surfaced substrate-specific "
+     "architecture", 1),
 ]
 
 

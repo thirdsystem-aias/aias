@@ -102,7 +102,7 @@
     {
       "page": 17,
       "kind": "finding 04",
-      "note": "chart chart_05_il_direct_forest.pdf 475 x 335 pt (scale 0.642)"
+      "note": "chart chart_05_il_direct_forest.pdf 458 x 323 pt (scale 0.619)"
     },
     {
       "page": 18,
@@ -179,7 +179,7 @@
     [
       15,
       "aias_1_0/chart_05_il_direct_forest.pdf",
-      0.6418
+      0.6188
     ]
   ],
   "presentational": {
@@ -798,10 +798,25 @@
       "where": "PATTERNS/3/paragraphs/1",
       "old": "with each cell’s δ falling in its predicted region and the monotonic-gradient check satisfied.",
       "new": "with each cell’s δ falling in its predicted region and the monotonic-gradient check satisfied on all eight brands; after the locked attrition Cell C keeps four brands, so the check is not evaluable and the verdict rests on Cells A and B."
+    },
+    {
+      "where": "CAPTIONS/f4_il_direct_forest",
+      "old": "v0.20 skincare PARTIAL on the same test with substrate-specific Cell A architecture",
+      "new": "v0.20 skincare is INDETERMINATE on the same test under the locked attrition rule (Cell A keeps three brands); the chart’s label PARTIAL is the verdict first reported. Its Cell A architecture is substrate-specific"
+    },
+    {
+      "where": "PATTERNS/3/paragraphs/2",
+      "old": "The skincare measurement (v0.20) returned PARTIAL on the same test, with the substrate’s IL signal carrying",
+      "new": "The skincare measurement (v0.20) is INDETERMINATE on the same test under the locked attrition rule, because Cell A keeps three brands. PARTIAL is the verdict first reported. The substrate’s IL signal carried"
+    },
+    {
+      "where": "PROPOSITION_DETAILS/items/3/1",
+      "old": "v0.20 skincare’s PARTIAL on the same test surfaced substrate-specific architecture",
+      "new": "v0.20 skincare is INDETERMINATE on the same test under the locked attrition rule (Cell A keeps three brands); PARTIAL is the verdict first reported. The test surfaced substrate-specific architecture"
     }
   ],
   "dated_line": "Dated note, November 29, 2026: this section is as first published in May 2026. Since then v0.22 and later phases have reported and AIAS 2.0 was published in November 2026; the current plan is at thirdsystem.ai.",
-  "p4_dated_note": "Dated note, December 1, 2026: the P4 row now gives Cell A’s post-attrition δ with its signed CI (−3.57, CI [−6.57, −0.57], n 7) and says the Cell C check is not evaluable after the drop (n 4), so the gradient match rests on Cells A and B. The corrections log records the change.",
+  "p4_dated_note": "Dated note, December 1, 2026: the P4 row now gives Cell A’s post-attrition δ with its signed CI (−3.57, CI [−6.57, −0.57], n 7) and says the Cell C check is not evaluable after the drop (n 4), so the gradient match rests on Cells A and B. This revision also corrects the v0.20 H_IdentityLoad_Direct verdict wording to INDETERMINATE under the locked attrition rule (PARTIAL being the verdict first reported), matching the r3 paper. The corrections log records the changes.",
   "code": "TS-SY-AIAS1.0-r5",
   "test": false,
   "preflight": {
@@ -816,7 +831,7 @@
       "register": true
     },
     "problems": [],
-    "sha256": "ff87873c9f58d4d57a26f0dda7402851e7c1021bed483ab9be10ea4cd54521d9"
+    "sha256": "08f9660de1672f4d0e7e73cd55c19122a03126212169bd9d9f1df82d47310432"
   },
   "catalogue_entry": {
     "code": "TS-SY-AIAS1.0-r5",
@@ -826,7 +841,7 @@
     "design": "v2",
     "git_tag": null,
     "osf_path": null,
-    "sha256": "ff87873c9f58d4d57a26f0dda7402851e7c1021bed483ab9be10ea4cd54521d9",
+    "sha256": "08f9660de1672f4d0e7e73cd55c19122a03126212169bd9d9f1df82d47310432",
     "file": "TS-SY-AIAS1.0-r5_ai-availability-as-a-third-measurable-layer.pdf",
     "test": false
   }

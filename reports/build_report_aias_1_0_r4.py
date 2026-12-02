@@ -155,10 +155,13 @@ WHATS_NEXT_DATED_LINE = (
 )
 # r5 (Tue Dec 1, 2026): a dated note under the propositions table, in the What's next line's format,
 # for the P4 row fix (Cells A and B; δ's signed CI; Cell C not evaluable after the drop).
+# Same note, second sentence: the v0.20 H_IdentityLoad_Direct wording fix (INDETERMINATE; r3 paper).
 P4_DATED_NOTE = (
     "Dated note, December 1, 2026: the P4 row now gives Cell A’s post-attrition δ with its signed CI "
     "(−3.57, CI [−6.57, −0.57], n 7) and says the Cell C check is not evaluable after the drop (n 4), "
-    "so the gradient match rests on Cells A and B. The corrections log records the change."
+    "so the gradient match rests on Cells A and B. This revision also corrects the v0.20 "
+    "H_IdentityLoad_Direct verdict wording to INDETERMINATE under the locked attrition rule (PARTIAL "
+    "being the verdict first reported), matching the r3 paper. The corrections log records the changes."
 )
 
 # ---------------------------------------------------------------------------
