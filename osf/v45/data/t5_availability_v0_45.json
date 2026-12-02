@@ -4,19 +4,19 @@
     "claude-fable-5-2": {
       "available": true,
       "page": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "read_utc": "2026-12-02T13:20:00Z",
+      "read_utc": "2026-12-02T13:08:00Z",
       "status_quoted": "| `claude-fable-5-2` | Active | N/A | Not sooner than November 9, 2027 |"
     },
     "gpt-6-astra": {
       "available": true,
       "page": "https://developers.openai.com/docs/models/gpt-6-astra",
-      "read_utc": "2026-12-02T13:20:00Z",
+      "read_utc": "2026-12-02T13:08:00Z",
       "status_quoted": "A reasoning model for complex coding and professional work. Snapshots: gpt-6-astra. No deprecation or shutdown notice on the model page; not listed in any deprecation table at https://developers.openai.com/api/docs/deprecations (only a link to the GPT-6 migration guide)."
     },
     "gemini-4-argon": {
       "available": true,
       "page": "https://ai.google.dev/gemini-api/docs/changelog",
-      "read_utc": "2026-12-02T13:20:00Z",
+      "read_utc": "2026-12-02T13:08:00Z",
       "status_quoted": "October 13, 2026: Gemini 4 Argon (gemini-4-argon) generally available (GA). Newest changelog entry October 30, 2026; no deprecation or shutdown notice. Not listed at https://ai.google.dev/gemini-api/docs/deprecations."
     }
   }
