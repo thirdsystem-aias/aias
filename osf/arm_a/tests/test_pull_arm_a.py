@@ -324,6 +324,32 @@ class TestPull(Sandbox):
         self.assertIn("months", s["stopped"])
         self.assertEqual(s["requests"], 1)
 
+    def test_first_request_missing_only_pull_month_continues(self):
+        # DEVIATIONS Entry 2: on 2026-12-02 the API returned Nov 2024-Nov 2026 (25 months) without the partial Dec.
+        s = self.run_pull(self.fake(months_drop=lambda k: [(2026, 12)]), domains=self.domains[:3])
+        self.assertIsNone(s["stopped"])
+        self.assertEqual(s["requests"], 3)
+        self.assertEqual([r["months_returned"] for r in PL.read_manifest(1)], ["25", "25", "25"])
+
+    def test_first_request_missing_pull_month_and_another_stops(self):
+        s = self.run_pull(self.fake(months_drop=lambda k: [(2026, 12), (2025, 6)] if k == 1 else ()))
+        self.assertIn("months", s["stopped"])
+        self.assertEqual(s["requests"], 1)
+
+    def test_first_request_missing_a_middle_month_still_stops(self):
+        s = self.run_pull(self.fake(months_drop=lambda k: [(2025, 6)] if k == 1 else ()))
+        self.assertIn("plan 26", s["stopped"])
+        self.assertEqual(s["requests"], 1)
+
+    def test_only_pull_month_missing_on_the_real_dec_2_response_shape(self):
+        items = [{"year": y, "month": m} for (y, m) in reversed(SIM.month_list("2024-11-01", 2026, 11))]
+        raw = json.dumps({"tasks": [{"result": [{"items": items}]}]}).encode()
+        self.assertTrue(PL.only_pull_month_missing(raw, "2024-11-01", date(2026, 12, 2)))
+        self.assertFalse(PL.only_pull_month_missing(raw, "2024-11-01", date(2027, 1, 4)))
+        self.assertFalse(PL.only_pull_month_missing(raw[:-3], "2024-11-01", date(2026, 12, 2)))
+        dup = json.dumps({"tasks": [{"result": [{"items": items + items[:1]}]}]}).encode()
+        self.assertFalse(PL.only_pull_month_missing(dup, "2024-11-01", date(2026, 12, 2)))
+
     def test_later_months_difference_recorded_not_stopped(self):
         s = self.run_pull(self.fake(months_drop=lambda k: [(2024, 11)] if k == 2 else ()), domains=self.domains[:3])
         self.assertIsNone(s["stopped"])

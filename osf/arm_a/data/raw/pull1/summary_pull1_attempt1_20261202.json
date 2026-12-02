@@ -1,0 +1,22 @@
+{
+ "plan": {
+  "pull": 1,
+  "pull_day": "2026-12-02",
+  "date_from": "2024-11-01",
+  "mode": "full",
+  "months": 26,
+  "per_request": 0.1512,
+  "n_domains": 76,
+  "expected": 11.4912
+ },
+ "price_read": [
+  0.12,
+  0.0012
+ ],
+ "requests": 1,
+ "pull_spent": 0.15,
+ "cumulative_spent": 0.15,
+ "pull_failed": [],
+ "stopped": "first request returned 25 months, plan 26",
+ "finished_utc": "2026-12-02T13:07:31.750525+00:00"
+}

@@ -1,4 +1,4 @@
-Arm A tests, 2026-12-01T15:10:22+00:00: 88 of 88 passed (failures 0, errors 0); no API call, simulated Google data only
+Arm A tests, 2026-12-02T14:07:36+00:00: 92 of 92 passed (failures 0, errors 0); no API call, simulated Google data only
 test_end_to_end_on_simulated_data (test_analyze_arm_a.TestDryRun.test_end_to_end_on_simulated_data) ... ok
 test_h_a1_pooling_needs_n8_and_three_categories (test_analyze_arm_a.TestHypotheses.test_h_a1_pooling_needs_n8_and_three_categories) ... ok
 test_h_a2_detects_a_built_effect_and_not_a_null (test_analyze_arm_a.TestHypotheses.test_h_a2_detects_a_built_effect_and_not_a_null) ... ok
@@ -43,6 +43,9 @@ test_section_5_2_arithmetic (test_pull_arm_a.TestPlan.test_section_5_2_arithmeti
 test_fail_twice_is_pull_failed_and_pull_continues (test_pull_arm_a.TestPull.test_fail_twice_is_pull_failed_and_pull_continues) ... ok
 test_first_request_cost_off_stops (test_pull_arm_a.TestPull.test_first_request_cost_off_stops) ... ok
 test_first_request_cost_within_tolerance_continues (test_pull_arm_a.TestPull.test_first_request_cost_within_tolerance_continues) ... ok
+test_first_request_missing_a_middle_month_still_stops (test_pull_arm_a.TestPull.test_first_request_missing_a_middle_month_still_stops) ... ok
+test_first_request_missing_only_pull_month_continues (test_pull_arm_a.TestPull.test_first_request_missing_only_pull_month_continues) ... ok
+test_first_request_missing_pull_month_and_another_stops (test_pull_arm_a.TestPull.test_first_request_missing_pull_month_and_another_stops) ... ok
 test_first_request_months_off_stops (test_pull_arm_a.TestPull.test_first_request_months_off_stops) ... ok
 test_full_pull_records_everything (test_pull_arm_a.TestPull.test_full_pull_records_everything) ... ok
 test_hard_stop_checked_before_every_request (test_pull_arm_a.TestPull.test_hard_stop_checked_before_every_request) ... ok
@@ -50,6 +53,7 @@ test_key_only_in_header_never_written (test_pull_arm_a.TestPull.test_key_only_in
 test_later_months_difference_recorded_not_stopped (test_pull_arm_a.TestPull.test_later_months_difference_recorded_not_stopped) ... ok
 test_no_items_is_a_failure (test_pull_arm_a.TestPull.test_no_items_is_a_failure) ... ok
 test_one_retry_after_60s_cost_counts (test_pull_arm_a.TestPull.test_one_retry_after_60s_cost_counts) ... ok
+test_only_pull_month_missing_on_the_real_dec_2_response_shape (test_pull_arm_a.TestPull.test_only_pull_month_missing_on_the_real_dec_2_response_shape) ... ok
 test_per_pull_limit_checked_before_every_request (test_pull_arm_a.TestPull.test_per_pull_limit_checked_before_every_request) ... ok
 test_raw_never_overwritten (test_pull_arm_a.TestPull.test_raw_never_overwritten) ... ok
 test_request_above_020_stops (test_pull_arm_a.TestPull.test_request_above_020_stops) ... ok
@@ -90,6 +94,6 @@ test_sales_sources_fixed (test_registries_arm_a.TestInputs.test_sales_sources_fi
 test_shift_counts_match_the_shift_doc (test_registries_arm_a.TestInputs.test_shift_counts_match_the_shift_doc) ... ok
 
 ----------------------------------------------------------------------
-Ran 88 tests in 1.019s
+Ran 92 tests in 1.000s
 
 OK

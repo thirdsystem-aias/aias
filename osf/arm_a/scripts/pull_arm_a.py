@@ -12,7 +12,7 @@ Rules implemented (each is unit-tested with a fake transport; tests/test_pull_ar
   * Before every request (retries included): cumulative spend + this request's expected cost <= $48.00, and this
     pull's spend + expected cost <= $13.00; otherwise the pull stops.
   * After the first request of the pull: stop if its cost differs from 0.12 + 0.0012 x months returned by more than
-    $0.005, or its months returned differ from the plan. After every request: stop if it cost more than $0.20.
+    $0.005, or its months returned differ from the plan (unless only the partial pull month is missing, Entry 2). After every request: stop if it cost more than $0.20.
   * A failed request (status_message other than "Ok." or no items) is retried once after 60 s; its cost counts. A
     domain failing twice is PULL_FAILED for this pull.
   * Every response is saved exactly as returned, one file per request, never overwritten; a manifest row per request
@@ -54,6 +54,22 @@ class Refuse(Exception):
 def months_inclusive(date_from, pull_day):
     y0, m0 = int(date_from[:4]), int(date_from[5:7])
     return (pull_day.year - y0) * 12 + (pull_day.month - m0) + 1
+
+
+def only_pull_month_missing(raw, date_from, pull_day):
+    """True when the response holds every month from date_from to the month before the pull month, each once, and
+    only the partial pull month is missing (DEVIATIONS Entry 2: the API may not return the current month yet)."""
+    try:
+        resp = json.loads(raw.decode("utf-8"))
+        res = (((resp.get("tasks") or [{}])[0] or {}).get("result") or [None])[0] or {}
+        got = [(int(i["year"]), int(i["month"])) for i in (res.get("items") or [])]
+    except (ValueError, UnicodeDecodeError, KeyError, TypeError, AttributeError):
+        return False
+    y, m, want = int(date_from[:4]), int(date_from[5:7]), []
+    while (y, m) < (pull_day.year, pull_day.month):
+        want.append((y, m))
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return sorted(got) == want
 
 
 def request_cost(months):
@@ -274,7 +290,7 @@ def run_pull(pull, pull_day, post, price, sleep=time.sleep, now=utcnow, domains=
                     if abs(counted - request_cost(months)) > P.FIRST_COST_TOL + 1e-9:
                         raise Stop(f"first request cost ${counted:.4f} vs ${request_cost(months):.4f} for "
                                    f"{months} months (tolerance ${P.FIRST_COST_TOL})")
-                    if months != pl["months"]:
+                    if months != pl["months"] and not only_pull_month_missing(raw, pl["date_from"], pull_day):
                         raise Stop(f"first request returned {months} months, plan {pl['months']}")
                 if ok:
                     if months != pl["months"]:

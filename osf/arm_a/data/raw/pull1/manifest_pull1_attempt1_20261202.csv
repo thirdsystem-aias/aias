@@ -1,0 +1,2 @@
+pull,seq,attempt,brand_id,domain,request_body,http_status,status_message,cost,months_returned,months_planned,sent_utc,received_utc,price_per_request,price_per_month,file,sha256,outcome
+1,1,1,BR-00370,mercedes-benz.com,"[{""target"": ""mercedes-benz.com"", ""location_code"": 2840, ""language_code"": ""en"", ""date_from"": ""2024-11-01""}]",200,Ok.,0.15,25,26,2026-12-02T13:07:28.086818+00:00,2026-12-02T13:07:31.747265+00:00,0.12,0.0012,osf/arm_a/data/raw/pull1/hro_mercedes-benz.com_20261202T130731747265Z.json,2803292e562b339ca8e8f92403971b29a8c98d76b5c37b05ab5844c9146be3fd,OK
