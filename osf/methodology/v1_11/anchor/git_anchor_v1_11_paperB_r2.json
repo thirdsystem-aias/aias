@@ -1,0 +1,155 @@
+{
+  "tag": "v1.11-paperB-prereg-r2",
+  "tag_object": "9d9f1c323b675feb7f4bde0b0cf186a6cc2301d9",
+  "commit": "45112ed3012bc5b7d838e870c39c98d6a996fbd8",
+  "tree": "64c8f666bdb13538723911222040007e8d79b893",
+  "branch": "v1.11-paperB",
+  "tagger_date": "2026-12-02T00:16:21-06:00",
+  "remote_tag_ref": "9d9f1c323b675feb7f4bde0b0cf186a6cc2301d9\trefs/tags/v1.11-paperB-prereg-r2",
+  "recorded_utc": "2026-12-02T06:16:33+00:00",
+  "repository": "https://github.com/thirdsystem-aias/aias.git",
+  "osf_deposit": "OSF deposit to https://osf.io/ec6wh/ (osfstorage: methodology/v1_11/paperB/) pending when this anchor was written (2026-12-02); routed by the coordinator after the tag and push",
+  "lock_manifest_sha256": "09468840e8e08450b4efef77fcc3c12eaf0e3a14fa8d9ca6d9581488fd74cc3a",
+  "locked_files": {
+    "osf/methodology/v1_11/paperB/prereg/AMENDMENT_r2_v1_11_paperB.md": {
+      "sha256": "d28a9cbe1e454964d528941322c8d77f6a479d38468fb1f8abd9b750507aefb7",
+      "git_blob": "46504dca362b29a5f6232f0bf1e5463b1fa8157d"
+    },
+    "osf/methodology/v1_11/paperB/prereg/PRE_REGISTRATION_v1_11_paperB.md": {
+      "sha256": "3583d604f42510e3e3420285c302d940e291f9e72d90741bfc76c309d46fd2ec",
+      "git_blob": "2438fe430b94e9a6f5cc63da76f1ff74e2efb9a2"
+    },
+    "osf/methodology/v1_11/paperB/guide/STUDENT_GUIDE_v1_11_paperB.md": {
+      "sha256": "2f2c7f859cee8c3d71e8ea275c9fcfc2c948802382485ee3848e2a2b63d3b059",
+      "git_blob": "cb7e249b59327d67c38e8f7d541631cef5827eed"
+    },
+    "osf/methodology/v1_11/paperB/guide/source/Main.dc.html": {
+      "sha256": "fc577e17cc7664dad1e6d85fe6c6b00e5e9762f62c56ae98d3cdd62dee4c1744",
+      "git_blob": "7fd10a6248fa5e6ef6c0a7d4b3389df734997a47"
+    },
+    "osf/methodology/v1_11/paperB/guide/source/Rules.dc.html": {
+      "sha256": "806cd6313650b33b99a3fd8e557ddb67c0dd27068852b42ea233e5e4fafa9d23",
+      "git_blob": "93827d39b38e86fe85df430703b75d4ac21b3a22"
+    },
+    "osf/methodology/v1_11/paperB/guide/guide_vs_judge_v1_11_paperB.json": {
+      "sha256": "f19324776028a3d0ecaca2adf5b01aa5d6d75c9dda4adabbda1915524f3b3b9b",
+      "git_blob": "219ad01f94b98dade83bf123e9900f304baa8bf3"
+    },
+    "osf/methodology/v1_11/paperB/statement/statement_exercise_doc.md": {
+      "sha256": "4002f94cc02fd84d577d9f354119ac608f195350da240e7a3af2b5ca740152bf",
+      "git_blob": "58e28f6235f0a743266bf9bd904310a2d96dee61"
+    },
+    "osf/methodology/v1_11/paperB/guide/source/STUDENT_GUIDE_v4_v1_11_paperB_r2.pdf": {
+      "sha256": "16a7b6965370bbcff7674a37b9ff98ba0de0d4a1486733ab483f421d14a7d058",
+      "git_blob": "c2358df590bc4bc32f04eeca15f8be6e3ca49446"
+    },
+    "osf/methodology/v1_11/paperB/guide/source/PROLIFIC_GUIDE_v1_11_paperB_r2.pdf": {
+      "sha256": "1ed88b53d2f790fa737358d28e04161c1c3735c1a6618e882e64778d1dbf1fcf",
+      "git_blob": "972c44e63f2152c3626d7450fa9212fa35674869"
+    },
+    "osf/methodology/v1_11/paperB/guide/source/STUDENT_GUIDE_v1_11_paperB_r2.pdf": {
+      "sha256": "709d57ba9357f061328b1f250ec4eb8a5dfaffa69e410290bb9c03693d4eb23d",
+      "git_blob": "a7abf8d63a71958d1a31925cdfbf67c2201ff69c"
+    },
+    "osf/methodology/v1_11/paperB/guide/STUDENT_GUIDE_v1_11_paperB_r2.md": {
+      "sha256": "e1737c58d048e067a0aeec35697dbbb58ef0b66bdf2526e01ff8cff2d1fe40b5",
+      "git_blob": "2e855c652fa2eeba6311df229e34f76324e5c486"
+    },
+    "osf/methodology/v1_11/paperB/guide/guide_vs_judge_v1_11_paperB_r2.json": {
+      "sha256": "81aaf25506990e1cbf91db09df7688b5ee7f49e9f269280dddb9d3d841f146e4",
+      "git_blob": "f03dcfb4fc3e5682836cf65c6d4fc8c22c76a239"
+    },
+    "osf/methodology/v1_11/paperB/statement/statement_r2_guide.md": {
+      "sha256": "5c3a3696b3d48a995fcd0b8f4ac02090f84f2366dbd7f23496f36429e85808db",
+      "git_blob": "9b50dabaa73ff0e72f155ec0d4d4fdc5dec1488e"
+    },
+    "osf/methodology/v1_11/paperB/statement/statement_r2_prolific_guide.md": {
+      "sha256": "c2fbd0fd7a87b00b210d06c78de225ff587cbb28fda88a0922e64b4283b199b1",
+      "git_blob": "9a68a8505cdac4317a7313a2c5e9573d66f91350"
+    },
+    "osf/methodology/v1_11/paperB/statement/statement_r2_source.json": {
+      "sha256": "0dda859723ca8c7797121e8905f57cd3be1f71c81c99683e17f099958d7f6504",
+      "git_blob": "b42f4dffeca8685bc097ad5789605bf6e66452c0"
+    },
+    "osf/methodology/v1_11/paperB/prolific/prolific_study_text_r2.md": {
+      "sha256": "ce6ce6062405fe85ab471ce7f1267c9eb3a73bba3ad84a1510240a2e8ba0e917",
+      "git_blob": "768f4eb5be9daed09e6244ee3dadc9920978f776"
+    },
+    "osf/methodology/v1_11/paperB/forms/signup_form_live_r2.json": {
+      "sha256": "2df8a98c4aec85abbea1cb7bb6b631fe5028c1520e74971a4960730f30b09aee",
+      "git_blob": "199f5a702e9afd197ffd1bb60832fe64f7869130"
+    },
+    "osf/methodology/v1_11/paperB/statement/statement_source.json": {
+      "sha256": "14be9552ca176cd6a6698705b6eb489dbc666b95292230bb7007aee6a69eb2c2",
+      "git_blob": "0cff6a69b5fa6cab3c666947310a072a0eeed13c"
+    },
+    "osf/methodology/v1_11/paperB/forms/Code.gs": {
+      "sha256": "3cdd085747f4920fc7f98abb59a5284f0798038897d667e655c96b1fdfa62547",
+      "git_blob": "5fc0752bbca0109e2b9192acde98aa9105fb63f8"
+    },
+    "osf/methodology/v1_11/paperB/forms/mock_test.js": {
+      "sha256": "5ce4ddfb7749b5e0312158cdb2369ae5715b54598589b54e2444f381876b1062",
+      "git_blob": "7aa1c8254f2dfede2b44aa974119fa8dc45a480c"
+    },
+    "osf/methodology/v1_11/paperB/forms/mock_driver.js": {
+      "sha256": "c29b5f0da67a391de28f285d3482ac4a1f657cfedf2b70e88107447ead068170",
+      "git_blob": "0a5bee22cad1a89ea7fccdbe41fb1d8fc531bb25"
+    },
+    "osf/methodology/v1_11/paperB/forms/mock_run.sh": {
+      "sha256": "bf720cc1b058413a7d722aea4bfb7990a7638f4bb264c27b3e2795dfe8325dd7",
+      "git_blob": "41f81c49d9eb99090c4724db5fbdeb6cafd6cfc5"
+    },
+    "osf/methodology/v1_11/paperB/packets/make_packets_v1_11_paperB.py": {
+      "sha256": "22a35c408bea18d35bf41f8e083cacbd4a28b8e0714c143d6e03700860fe75d9",
+      "git_blob": "09f89017e65bbcbacb2e4f26b5252280d6dac239"
+    },
+    "osf/methodology/v1_11/paperB/packets/coi_screen_v1_11_paperB.py": {
+      "sha256": "f56e0b09519150a0b7153df7b5755d76eea17d98db693e3f2b538a281df6027b",
+      "git_blob": "9af7bb9baae16b89712411c22e826567f1502625"
+    },
+    "osf/methodology/v1_11/paperB/packets/packet_design_N18_b.json": {
+      "sha256": "8fed001e759f3afe4b9ddbf5ac6fced7e267296dd96f878611bae45dd22fb27c",
+      "git_blob": "b175a70296f34880874ee8a2c1ce698fe82ef837"
+    },
+    "osf/methodology/v1_11/paperB/lock/paperB_lock_v1_11.py": {
+      "sha256": "848b718ceabcd73f821764df5becf865be140f13116e3fd802a9342bd98f0e1a",
+      "git_blob": "88260f7b3af2914102d332e3f1dc34cbd3bec6c4"
+    },
+    "osf/methodology/v1_11/paperB/lock/test_paperB_lock_v1_11.py": {
+      "sha256": "61d76651218e47a7894baefd46b2f172042ac34c2a5db0dec8930c49e9a94b57",
+      "git_blob": "f2117b234794b7c6268ef4bbf94bbdb59a06db35"
+    },
+    "osf/methodology/v1_11/paperB/LOCK_STEPS.md": {
+      "sha256": "96764d0313de8d3add1a10d8ec3f97a52245cc1e3350e6d63cd2bdf85732ada4",
+      "git_blob": "e63be2cc3483e28fcb933bb870fe1b60cc137281"
+    },
+    "osf/methodology/v1_11/paperB/human_sample_v1_11_paperB_r1.csv": {
+      "sha256": "94d120f4a752d72f4fe96f90523fb3be663b3feba92fc3ff0dcdd2a11da0295e",
+      "git_blob": "fceb497862e5dc916b52d9c446aa7fd2c97695c4"
+    },
+    "osf/methodology/v1_11/prereg/judge_prompt_v1_11.md": {
+      "sha256": "bcc079d38c677bd3eb616e6532e15b799c36d976431e3f4d09fc605979c1c284",
+      "git_blob": "cfb2075cfef55b6a37e013f96453acaa27b13733"
+    },
+    "osf/methodology/v1_11/anchor/DEVIATIONS.md": {
+      "sha256": "206ec0e810b98cfd34027e81315d71571ccdec93ed941320503dd587e99cc727",
+      "git_blob": "f57a2825b4984b13eabcf7f0cd5e993fced73c97"
+    },
+    "osf/methodology/v1_7/data/v1_7_cpc.csv": {
+      "sha256": "45009bceb164c545f8ba9cc010d8de0548120d087fa7637e6599d9b1d0ffbb8e",
+      "git_blob": "b26d87595e53660e5053e10f94e577af11c15c38"
+    },
+    "osf/methodology/v1_11/paperB/prereg/LOCK_MANIFEST_v1_11_paperB.sha256": {
+      "sha256": "8f5060cfb5aba5db7294b67136437a0331836f99c20751da4e6e37ebbf4d4ae9",
+      "git_blob": "65f723e4eede3ca731a2b3a453edc279fda309f8"
+    },
+    "osf/methodology/v1_11/anchor/git_anchor_v1_11_paperB.json": {
+      "sha256": "8419d60d09c6199fb5cd31dff4eebe856b8fe00c7797d51646af39ff02c1cda4",
+      "git_blob": "d00c6df87f1941f59a965d578102834984f6f708"
+    },
+    "osf/methodology/v1_11/paperB/prereg/LOCK_MANIFEST_v1_11_paperB_r2.sha256": {
+      "sha256": "09468840e8e08450b4efef77fcc3c12eaf0e3a14fa8d9ca6d9581488fd74cc3a",
+      "git_blob": "f2222d5e53aa09b59f43888d36a61e2de866a450"
+    }
+  }
+}
