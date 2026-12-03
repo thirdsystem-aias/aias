@@ -8,7 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 V125 = HERE.parent
-DOC = HERE / "PRE_REGISTRATION_v1_26_DRAFT_r1.md"
+DOC = HERE / "PRE_REGISTRATION_v1_26.md"
 POWER = V125 / "dryrun/power_v1_26.json"
 LABEL = {"S1_no_wording_effect": "no wording effect", "S2_five_brand_truncation_only": "W1 cut to five, no other effect",
          "S3_moderate_wording_effect": "moderate wording effect (τ_w 0.75)",

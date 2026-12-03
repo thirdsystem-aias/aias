@@ -251,6 +251,32 @@ class TestScoringStep(unittest.TestCase):
         self.assertEqual(set(s["S5_leave_one_category_out"]["per_left_out_category"]), set(A.CATS))
         self.assertIsInstance(s["changed"], list)
 
+    def test_per_w_occupancy_on_hand_built_answers(self):
+        probes = [{"role": "CEP", "paper_a_probe_id": "X-WHY-A", "w": "why"},
+                  {"role": "CEP", "paper_a_probe_id": "X-WHY-B", "w": "why"},
+                  {"role": "CEP", "paper_a_probe_id": "X-WHEN-A", "w": "when"},
+                  {"role": "C0", "paper_a_probe_id": None, "w": None}]
+        f, g, nf = "claude-fable-5-2", "gpt-6-astra", "gpt-6.2-astra"
+        cep = {"W0": {("s", f, "X-WHY-A", 1): frozenset({"A", "B"}), ("s", g, "X-WHY-B", 2): frozenset({"A"}),
+                      ("s", f, "X-WHEN-A", 1): frozenset({"A", "C"}),
+                      ("s", nf, "X-WHEN-A", 1): frozenset({"D"})},            # NF-only model: not in N3, ignored
+               "W1": {("s", g, "X-WHEN-A", 3): frozenset()}, "W2": {}}
+        o = S.per_w_occupancy(cep, probes)
+        self.assertEqual(o["n_w"], 2)
+        self.assertEqual(o["W0"]["per_w"]["why"], {"answers": 2, "mean_registry_brands": 1.5, "units_occupying": 2})
+        self.assertEqual(o["W0"]["per_w"]["when"], {"answers": 1, "mean_registry_brands": 2.0, "units_occupying": 2})
+        self.assertEqual(o["W0"]["units_named"], 3)                          # A (2 W), B (1 W), C (1 W); D excluded
+        self.assertEqual(o["W0"]["units_by_w_occupied"], {"1": 2, "2": 1})
+        self.assertAlmostEqual(o["W0"]["mean_w_occupied"], 4 / 3)
+        self.assertEqual(o["W0"]["median_w_occupied"], 1.0)
+        self.assertEqual(o["W1"]["per_w"]["when"]["answers"], 1)
+        self.assertEqual(o["W1"]["units_named"], 0)
+        self.assertTrue(np.isnan(o["W2"]["mean_w_occupied"]))
+        real = S.per_w_occupancy(self.arms, S.load_v126_probes())
+        self.assertEqual(real["n_w"], 7)
+        for a in S.ARMS:
+            self.assertEqual(sum(real[a]["units_by_w_occupied"].values()), real[a]["units_named"])
+
     def test_wp3_detects_a_changed_prompt(self):
         probes = S.load_v126_probes()
         sha = S.sha256_file(S.PROBES_PATH)
@@ -314,6 +340,9 @@ class TestEndToEnd(unittest.TestCase):
         self.assertEqual(doc["MC"]["MC_ListLength"]["W1"]["share_at_most_5"], 1.0)
         self.assertEqual(set(doc["MC_Situation"]), {"W0", "W1", "W2"})
         self.assertIn("S4_without_COI_brands", doc["sensitivities"])
+        occ = doc["descriptives"]["per_w_occupancy"]
+        self.assertEqual(occ["n_w"], 7)
+        self.assertEqual(sum(d["answers"] for d in occ["W0"]["per_w"].values()), 3 * 70 * 3)
         rows = A.read_csv_rows(self.tmp / "_score/v126_unit_table.csv")
         self.assertEqual(len(rows), 112)
 

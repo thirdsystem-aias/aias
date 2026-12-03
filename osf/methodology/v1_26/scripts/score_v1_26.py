@@ -29,11 +29,14 @@ SCORER_NOTES
     that arm; a test whose panel loses a model is capped at MARGINAL (Paper A section 7.3), and one left with fewer
     than 2 models is UNDETERMINED (no unit can be rated). For H33_Retest the same reduced panel is applied to Paper A's
     answers, so both sides use the same models.
- W9 (r1) MC_Situation (section 4.3) is computed per arm on N3; an arm Wk that fails makes H33_Wk UNDETERMINED. The
-    pre-registration is silent on W0 failing; the result is reported and changes no verdict (open item, section 14).
+ W9 (r1) MC_Situation (section 4.3) is computed per arm on N3; an arm Wk that fails makes H33_Wk UNDETERMINED. A W0
+    failure is reported and changes no verdict (section 4.3; proposed at r1, locked as written).
  W10 (r1) Sensitivities S1 to S7 are computed with permutation p (10,000 draws) and no bootstrap (verdicts use point
-    estimates). S6 uses raw Cov (k = 2) on the units Cov* rates in each arm. Per-W occupancy (a section 7
-    descriptive) is not computed by this kit.
+    estimates). S6 uses raw Cov (k = 2) on the units Cov* rates in each arm.
+ W11 (lock) Per-W occupancy (a section 7 descriptive) is computed by per_w_occupancy: per arm on N3, pooled over models
+    and runs, a unit occupies cue type W if any answer to a CEP of W names it; per W the answers, mean registry
+    brands per answer and units occupying W; over units named at least once, the number of W occupied (mean, median,
+    count at 1 to 7). Descriptive only.
 """
 import argparse
 import collections
@@ -484,7 +487,7 @@ def mc_checks(arms, probes):
 
 def descriptives(arms, doc, design_calls):
     """Section 7 descriptives (no verdicts): words per answer, rho_k per category, Jaccard between arms against the
-    within-arm run-to-run Jaccard. (Per-W occupancy is not computed here: SCORER_NOTES W10.)"""
+    within-arm run-to-run Jaccard. (Per-W occupancy: per_w_occupancy, SCORER_NOTES W11.)"""
     out = {"words_per_answer": {}, "rho_k_per_category": {}, "jaccard": {}}
     for a in ARMS:
         w = [len((r.get("text") or "").split()) for r in design_calls if r.get("probe_id", "").startswith(a + "-")
@@ -515,6 +518,42 @@ def descriptives(arms, doc, design_calls):
         between = [v for v in between if v is not None]
         out["jaccard"][f"W0_vs_{k}_same_run"] = float(np.mean(between)) if between else NAN
     out["panel_for_category_rho"] = list(n3)
+    return out
+
+
+def per_w_occupancy(cep_arms, probes, models=None):
+    """Per-W occupancy (section 7 descriptive; added at the lock, SCORER_NOTES W11). Per arm, on the N3 panel, pooled
+    over models and runs. A unit occupies cue type W in an arm if at least one answer to a CEP of W (any N3 model, any
+    run) names it. Reports, per arm: for each W the answers, the mean registry brands per answer and the units that
+    occupy W; and over units named at least once in the arm, the number of W occupied (of 7): mean, median and the
+    count of units at each value 1 to 7. Descriptive only; no verdict uses it."""
+    models = set(models or PANELS["N3"])
+    w_of = {p["paper_a_probe_id"]: p["w"] for p in probes if p["role"] == "CEP"}
+    ws = sorted(set(w_of.values()))
+    out = {}
+    for a in ARMS:
+        per_w = {w: {"answers": 0, "brands_named": 0, "units": set()} for w in ws}
+        occ = collections.defaultdict(set)
+        for (sub, m, pid, _run), named in cep_arms.get(a, {}).items():
+            if m not in models or pid not in w_of:
+                continue
+            w = w_of[pid]
+            per_w[w]["answers"] += 1
+            per_w[w]["brands_named"] += len(named)
+            for b in named:
+                per_w[w]["units"].add((sub, b))
+                occ[(sub, b)].add(w)
+        counts = sorted(len(v) for v in occ.values())
+        hist = {str(k): sum(c == k for c in counts) for k in range(1, len(ws) + 1)}
+        out[a] = {"per_w": {w: {"answers": d["answers"],
+                                "mean_registry_brands": d["brands_named"] / d["answers"] if d["answers"] else NAN,
+                                "units_occupying": len(d["units"])} for w, d in per_w.items()},
+                  "units_named": len(counts),
+                  "mean_w_occupied": float(np.mean(counts)) if counts else NAN,
+                  "median_w_occupied": float(np.median(counts)) if counts else NAN,
+                  "units_by_w_occupied": hist}
+    out["panel"] = sorted(models)
+    out["n_w"] = len(ws)
     return out
 
 
@@ -562,6 +601,7 @@ def score(raw_path, coded_dir, out_dir, n_perm=A.N_PERM, n_boot=A.N_BOOT, probes
                                                                           "overall")},
                                          coi_unit_keys(registry), n_perm)
     doc["descriptives"] = descriptives(arms, doc, arms["design_calls"])
+    doc["descriptives"]["per_w_occupancy"] = per_w_occupancy(arms["cep"], probes)
     doc["inputs"] = {"raw": str(raw_path), "raw_sha256": sha256_file(raw_path), "raw_lines": len(raw),
                      "coded_record": rec["paper_a_record"].get("mention_rows"), "probes_sha256": sha256_file(probes_path),
                      "n_perm": n_perm, "n_boot": n_boot}
