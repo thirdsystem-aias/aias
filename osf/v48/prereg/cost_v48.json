@@ -1,0 +1,251 @@
+{
+ "source_rows": 1157,
+ "models": {
+  "claude-opus-4-5": {
+   "cells": {
+    "yesno": {
+     "t3_rows": 88,
+     "mean_tokens": 5.079545454545454,
+     "p90_tokens": 4.0,
+     "calls": 88,
+     "central_usd": 0.011174999999999997,
+     "high_usd": 0.009680000000000001
+    },
+    "open_v23": {
+     "t3_rows": 46,
+     "mean_tokens": 1885.1304347826087,
+     "p90_tokens": 2048.0,
+     "calls": 24,
+     "central_usd": 1.131078260869565,
+     "high_usd": 1.35168
+    },
+    "category": {
+     "t3_rows": 24,
+     "mean_tokens": 276.4583333333333,
+     "p90_tokens": 350.6,
+     "calls": 24,
+     "central_usd": 0.165875,
+     "high_usd": 0.23139600000000005
+    },
+    "category_v23": {
+     "t3_rows": 6,
+     "mean_tokens": 539.0,
+     "p90_tokens": 857.0,
+     "calls": 6,
+     "central_usd": 0.08085,
+     "high_usd": 0.14140500000000003
+    }
+   },
+   "central_usd": 1.388978260869565,
+   "high_usd": 1.734161
+  },
+  "gpt-4o": {
+   "cells": {
+    "yesno": {
+     "t3_rows": 88,
+     "mean_tokens": 2.0,
+     "p90_tokens": 2.0,
+     "calls": 88,
+     "central_usd": 0.00176,
+     "high_usd": 0.0019360000000000002
+    },
+    "open_v23": {
+     "t3_rows": 46,
+     "mean_tokens": 720.3913043478261,
+     "p90_tokens": 813.5,
+     "calls": 24,
+     "central_usd": 0.17289391304347826,
+     "high_usd": 0.214764
+    },
+    "category": {
+     "t3_rows": 24,
+     "mean_tokens": 401.8333333333333,
+     "p90_tokens": 600.5,
+     "calls": 24,
+     "central_usd": 0.09644,
+     "high_usd": 0.158532
+    },
+    "category_v23": {
+     "t3_rows": 6,
+     "mean_tokens": 645.0,
+     "p90_tokens": 760.0,
+     "calls": 6,
+     "central_usd": 0.0387,
+     "high_usd": 0.05016
+    }
+   },
+   "central_usd": 0.3097939130434783,
+   "high_usd": 0.425392
+  },
+  "gpt-4o-mini": {
+   "cells": {
+    "yesno": {
+     "t3_rows": 88,
+     "mean_tokens": 2.0,
+     "p90_tokens": 2.0,
+     "calls": 88,
+     "central_usd": 0.00010559999999999999,
+     "high_usd": 0.00011616000000000001
+    },
+    "open_v23": {
+     "t3_rows": 46,
+     "mean_tokens": 816.1304347826087,
+     "p90_tokens": 906.5,
+     "calls": 24,
+     "central_usd": 0.011752278260869565,
+     "high_usd": 0.01435896
+    },
+    "category": {
+     "t3_rows": 24,
+     "mean_tokens": 443.5416666666667,
+     "p90_tokens": 680.2,
+     "calls": 24,
+     "central_usd": 0.006387,
+     "high_usd": 0.010774368000000001
+    },
+    "category_v23": {
+     "t3_rows": 6,
+     "mean_tokens": 797.8333333333334,
+     "p90_tokens": 891.0,
+     "calls": 6,
+     "central_usd": 0.0028721999999999997,
+     "high_usd": 0.00352836
+    }
+   },
+   "central_usd": 0.021117078260869566,
+   "high_usd": 0.028777848
+  },
+  "gemini-2.5-flash": {
+   "cells": {
+    "yesno": {
+     "t3_rows": 88,
+     "mean_tokens": 4.363636363636363,
+     "p90_tokens": 2.0,
+     "calls": 88,
+     "central_usd": 0.00096,
+     "high_usd": 0.00048400000000000006
+    },
+    "open_v23": {
+     "t3_rows": 46,
+     "mean_tokens": 2043.9782608695652,
+     "p90_tokens": 2044.0,
+     "calls": 24,
+     "central_usd": 0.12263869565217392,
+     "high_usd": 0.134904
+    },
+    "category": {
+     "t3_rows": 24,
+     "mean_tokens": 662.0416666666666,
+     "p90_tokens": 1326.6,
+     "calls": 24,
+     "central_usd": 0.0397225,
+     "high_usd": 0.0875556
+    },
+    "category_v23": {
+     "t3_rows": 6,
+     "mean_tokens": 2044.0,
+     "p90_tokens": 2044.0,
+     "calls": 6,
+     "central_usd": 0.03066,
+     "high_usd": 0.033726
+    }
+   },
+   "central_usd": 0.19398119565217392,
+   "high_usd": 0.2566696
+  },
+  "gemini-2.5-flash-lite": {
+   "cells": {
+    "yesno": {
+     "t3_rows": 88,
+     "mean_tokens": 1.0340909090909092,
+     "p90_tokens": 1.0,
+     "calls": 88,
+     "central_usd": 3.64e-05,
+     "high_usd": 3.872000000000001e-05
+    },
+    "open_v23": {
+     "t3_rows": 46,
+     "mean_tokens": 1787.7608695652175,
+     "p90_tokens": 2037.0,
+     "calls": 24,
+     "central_usd": 0.01716250434782609,
+     "high_usd": 0.02151072
+    },
+    "category": {
+     "t3_rows": 24,
+     "mean_tokens": 1100.125,
+     "p90_tokens": 1599.1999999999998,
+     "calls": 24,
+     "central_usd": 0.010561200000000001,
+     "high_usd": 0.016887552
+    },
+    "category_v23": {
+     "t3_rows": 6,
+     "mean_tokens": 1857.3333333333333,
+     "p90_tokens": 2048.0,
+     "calls": 6,
+     "central_usd": 0.0044576,
+     "high_usd": 0.005406720000000001
+    }
+   },
+   "central_usd": 0.03221770434782609,
+   "high_usd": 0.04384371200000001
+  }
+ },
+ "prices_per_1M": {
+  "claude-opus-4-5": [
+   5.0,
+   25.0
+  ],
+  "gpt-4o": [
+   2.5,
+   10.0
+  ],
+  "gpt-4o-mini": [
+   0.15,
+   0.6
+  ],
+  "gemini-2.5-flash": [
+   0.3,
+   2.5
+  ],
+  "gemini-2.5-flash-lite": [
+   0.1,
+   0.4
+  ],
+  "claude-sonnet-5-5": [
+   2.0,
+   10.0
+  ]
+ },
+ "output_central_usd": 1.946088152173913,
+ "output_high_usd": 2.4888441599999997,
+ "input_usd": 0.11431000000000001,
+ "judge_per_call_usd": 0.0028965833333333335,
+ "judge_usd": 0.34759,
+ "total_central_usd": 2.407988152173913,
+ "total_high_usd": 2.9507441599999997,
+ "worst_case_output_at_caps": {
+  "claude-opus-4-5": {
+   "output_tokens_at_caps": 125440,
+   "usd": 3.136
+  },
+  "gpt-4o": {
+   "output_tokens_at_caps": 125440,
+   "usd": 1.2544
+  },
+  "gpt-4o-mini": {
+   "output_tokens_at_caps": 125440,
+   "usd": 0.075264
+  },
+  "gemini-2.5-flash": {
+   "output_tokens_at_caps": 5982208,
+   "usd": 14.95552
+  },
+  "gemini-2.5-flash-lite": {
+   "output_tokens_at_caps": 5982208,
+   "usd": 2.3928832
+  }
+ },
+ "worst_case_total_usd": 22.2759672
+}
