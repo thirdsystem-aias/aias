@@ -1,0 +1,30 @@
+{
+ "phase_b_records": 432,
+ "answered": 432,
+ "claude-fable-5-2": {
+  "records_with_cost": 144,
+  "recorded_usd": 2.6556,
+  "repriced_nov_output_only": 2.6556,
+  "repriced_nov_output_plus_thinking": 2.6556,
+  "rule": "output",
+  "december_standard_usd_estimate": 5.31
+ },
+ "gpt-6-astra": {
+  "records_with_cost": 144,
+  "recorded_usd": 4.9254,
+  "repriced_nov_output_only": 4.9254,
+  "repriced_nov_output_plus_thinking": 6.0309,
+  "rule": "output",
+  "december_standard_usd_estimate": 4.93
+ },
+ "gemini-4-argon": {
+  "records_with_cost": 144,
+  "recorded_usd": 1.6918,
+  "repriced_nov_output_only": 1.6918,
+  "repriced_nov_output_plus_thinking": 1.6918,
+  "rule": "output",
+  "december_standard_usd_estimate": 3.38
+ },
+ "december_standard_total_usd_estimate": 13.62,
+ "recorded_phase_b_total_usd": 9.27
+}

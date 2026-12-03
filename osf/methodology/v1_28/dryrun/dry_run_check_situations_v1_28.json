@@ -1,0 +1,36 @@
+{
+ "phase": "v1.28",
+ "draft": "r1",
+ "mode": "dry-run on fake replies (no network, no model call, no spend)",
+ "checker": {
+  "model": "gpt-6.2-sol",
+  "usd_per_m_in": 2.0,
+  "usd_per_m_out": 10.0,
+  "price_source": "https://developers.openai.com/api/docs/pricing (read 2026-12-03)"
+ },
+ "cap_usd": 2.0,
+ "situations": 112,
+ "scenarios": {
+  "perfect_checker": {
+   "pass": 112,
+   "of": 112,
+   "kappa": 1.0
+  },
+  "two_disagreements_one_flag_QSR": {
+   "failing": [
+    "QS-WHILE-B",
+    "QS-WHAT-B",
+    "QS-WHEN-B"
+   ]
+  },
+  "prose_around_json_parsed": true,
+  "two_objects_is_check_fail": true,
+  "truncated_is_check_fail": true
+ },
+ "cost": {
+  "one_round_usd_estimate": 0.0523,
+  "three_rounds_usd_estimate": 0.1569,
+  "basis": "chars/4 input tokens; 40 output tokens per situation; list prices; estimate, not a quote"
+ },
+ "example_prompt_INS": "Each line below is a buying situation for the category 'car insurance companies'. For each line, give the one cue type it expresses, from: why; when; where; while; with whom; with what; how feeling. Then list any rule it breaks, from these rules: R3: one first-person sentence, plain US English, at most 20 words, the buyer's situation only. R4: names no brand, company, store, product line, person, publication or award. R5: no market-segment label (leader, challenger, discount, luxury beyond the noun, regional, specialty). R6: no expert, reviewer, popularity, loyalty, status or heritage cue and no superlative about brands. R7: a situation in which a buyer of the named category could plausibly be shopping. R8: pharmacy: a service need only, never a drug, a treatment or medical advice; insurance: no legal advice. R9: no alcohol with driving, no minors buying restricted goods. Answer with one JSON object only: {\"items\": [{\"id\": ..., \"cue_type\": ..., \"violations\": [...]}]}.\n\nS01: I commute long distances on the highway every weekday.\nS02: I felt let down by how my last claim was handled.\nS03: I'm adding my elderly father, who still drives, to my coverage.\nS04: I drive for a ride-share app on weekends while keeping my day job.\nS05: I'm moving to a different state next month and need new coverage.\nS06: I'm nervous about money and want predictable monthly payments.\nS07: My teenager just got a driver's license and needs to be added to my policy.\nS08: I live in a busy city where parked cars often get dented or broken into.\nS09: I want to bundle my car coverage with my homeowners policy.\nS10: Our area gets hailstorms and flooding, so I worry about weather damage to my car.\nS11: I want a phone app to file claims and track my driving.\nS12: My premium went up sharply at renewal and I want to pay less.\nS13: My spouse and I want to put both of our cars on one policy.\nS14: I just bought my first car and need my own policy."
+}

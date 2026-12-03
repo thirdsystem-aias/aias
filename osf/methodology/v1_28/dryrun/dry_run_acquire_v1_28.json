@@ -1,0 +1,41 @@
+{
+ "phase": "v1.28",
+ "draft": "r1",
+ "mode": "dry-run (fake providers, no network, no model call)",
+ "specs": 1080,
+ "per_model": {
+  "claude-fable-5-2": 360,
+  "gpt-6-astra": 360,
+  "gemini-4-argon": 360
+ },
+ "per_industry": {
+  "INS": 135,
+  "HOT": 135,
+  "GRO": 135,
+  "QSR": 135,
+  "APR": 135,
+  "PHA": 135,
+  "CVF": 135,
+  "FAS": 135
+ },
+ "probes_sha256": "e6ea979923fc5a90b80e83d55b375e98d573744d609be4a61e0451b7f92c0031",
+ "fake_tokens_per_call": {
+  "in": 1200,
+  "out": 900
+ },
+ "spend_at_fake_tokens_usd": 45.14,
+ "worst_case_guard": {
+  "pause_after_calls": 133,
+  "spend_at_pause_usd": 80.15,
+  "stop_after_calls": 165,
+  "spend_at_stop_usd": 99.37
+ },
+ "window_checks": {
+  "2026-12-13T23:00:00+00:00": "outside both windows",
+  "2026-12-14T06:00:00+00:00": "open",
+  "2026-12-19T06:00:00+00:00": "outside both windows",
+  "2027-01-05T12:00:00+00:00": "open",
+  "2027-02-13T12:00:00+00:00": "inside t6's window"
+ },
+ "v126_complete_now": "v1.26 completion record missing"
+}

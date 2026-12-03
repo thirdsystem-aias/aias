@@ -1,0 +1,219 @@
+{
+ "lane": "C3b",
+ "date": "2026-12-03",
+ "python": "3.14.4",
+ "numpy": "2.4.4",
+ "scipy": "1.17.1",
+ "files": {
+  "score_v1_19.py": {
+   "sha256": "7bbf6b1cc22aa26ed2892c07cab930c4497515c06b54261c5b3365c19b2c4242",
+   "locked": true
+  },
+  "score_v1_12.py": {
+   "sha256": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+   "locked": true
+  },
+  "v119_verdicts.json": {
+   "sha256": "bf363060e4e90aed81c918544f561b43f387b5e41ef20d08d4844dc2d2176776",
+   "locked": true
+  }
+ },
+ "t4_channel_call_counts": {
+  "v0.20": {
+   "n_cat": 27,
+   "n_cult": 27
+  },
+  "v0.21": {
+   "n_cat": 27,
+   "n_cult": 27
+  },
+  "v0.22": {
+   "n_cat": 27,
+   "n_cult": 27
+  }
+ },
+ "units_with_il": 72,
+ "eligible_same_set": true,
+ "eligible_count": 51,
+ "pi_hat_bit_identical_all_units": true,
+ "il_float_minus_exact_max_abs": 1.1102230246251565e-16,
+ "il_float_not_bit_identical_to_exact": 9,
+ "eligible_exact_tie_groups": 7,
+ "eligible_units_in_exact_ties": 15,
+ "eligible_tie_groups_split_by_float": 2,
+ "eligible_units_in_split_groups": 5,
+ "paired_same_keys": true,
+ "paired_info_float": {
+  "n": 26,
+  "per_category": {
+   "v0.20": 6,
+   "v0.21": 12,
+   "v0.22": 8
+  },
+  "n_categories": 3
+ },
+ "paired_units_rank_differs": 2,
+ "paired_units_rank_differs_keys": [
+  [
+   "v0.21",
+   "L'Or\u00e9al Paris"
+  ],
+  [
+   "v0.21",
+   "Pat McGrath Labs"
+  ]
+ ],
+ "in_memory_rho_w_bit_identical": false,
+ "in_memory_rho_w_differs_by_more_than_1e-12": true,
+ "note_rho": "rho_w is computed in memory by h35 before its floor check; its value is not recorded here",
+ "h35_paths": {
+  "primary": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 26,
+   "per_category": {
+    "v0.20": 6,
+    "v0.21": 12,
+    "v0.22": 8
+   },
+   "eligible": 51,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  },
+  "S-COI": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 23,
+   "per_category": {
+    "v0.20": 5,
+    "v0.21": 12,
+    "v0.22": 6
+   },
+   "eligible": 47,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  },
+  "S-Floor6": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 35,
+   "per_category": {
+    "v0.20": 10,
+    "v0.21": 15,
+    "v0.22": 10
+   },
+   "eligible": 51,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  },
+  "S-LOCO-v0.19": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 26,
+   "per_category": {
+    "v0.20": 6,
+    "v0.21": 12,
+    "v0.22": 8
+   },
+   "eligible": 51,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  },
+  "S-LOCO-v0.20": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 20,
+   "per_category": {
+    "v0.21": 12,
+    "v0.22": 8
+   },
+   "eligible": 35,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  },
+  "S-LOCO-v0.21": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 14,
+   "per_category": {
+    "v0.20": 6,
+    "v0.22": 8
+   },
+   "eligible": 33,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  },
+  "S-LOCO-v0.22": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 18,
+   "per_category": {
+    "v0.20": 6,
+    "v0.21": 12
+   },
+   "eligible": 34,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  },
+  "S-LOCO-v0.23": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 26,
+   "per_category": {
+    "v0.20": 6,
+    "v0.21": 12,
+    "v0.22": 8
+   },
+   "eligible": 51,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  },
+  "S-C3": {
+   "float_equals_exact": true,
+   "float_equals_published": true,
+   "n": 30,
+   "per_category": {
+    "v0.20": 9,
+    "v0.21": 13,
+    "v0.22": 8
+   },
+   "eligible": 51,
+   "verdicts": {
+    "primary": "UNDETERMINED",
+    "robust": "UNDETERMINED",
+    "cue_type": "UNDETERMINED"
+   }
+  }
+ },
+ "all_paths_float_equals_exact": true,
+ "all_paths_float_equals_published": true,
+ "s_il_t1_note": "S-IL-t1 uses v0.37's integer count difference (R_cult_total - R_cat_total), exact in floating point; it does not use il_from_t4 and is not affected",
+ "grid_27x27": {
+  "exact_values": 55,
+  "exact_values_with_more_than_one_float": 40
+ }
+}

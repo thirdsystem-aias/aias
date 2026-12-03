@@ -1,0 +1,26 @@
+v1.28 Samsung-group screen (draft r1, 2026-12-03): 159 v0.44 units (registries at v0.44-prereg-r1) x 89 terms (70 of v0.62's screen, script SHA-256 853c89eb9a981b22afe4be75d22b477f66907f4a47ba243a4e2bd66ca16a14ff, + 19 new)
+fields screened: brand, aliases, source_entity (whole word, case-sensitive)
+new terms: Samsung Fire; Samsung Life; Samsung C&T; Samsung Bioepis; Samsung Next; Samsung Food; Whisk; Welstory; Shilla Stay; Cheil Worldwide; Iris Worldwide; Attention Arc; CYLNDR; Bravo Asia; ColourData; Beattie McGuinness Bungay; Cordavis; Quallent; LYNK
+string matches: 0
+ties found in sources (Entry 0, draft): agency 12, supply or partnership 6, retail 1
+  agency  GRO01: Kroger: McKinney client 2008 to present (agencycompile client list)
+  agency  HOT03: Choice Hotels: McKinney client 2018 to 2024 (A Stay for Any You, 2024-01)
+  agency  HOT05: IHG: Iris client 2008 to present; Winter Chalet activation, winter 2023-24
+  agency  INS13: Nationwide: McKinney (Cheil-owned from 2012-08) creative agency 2009 to about 2016
+  agency  PHA06: Kroger Pharmacy: same company as GRO01 (McKinney client 2008 to present)
+  agency  QSR02: Starbucks: Iris, EMEA creative agency from 2017-11; later replaced
+  agency  QSR06: Dunkin': Cheil Worldwide, Dunkin' Donuts campaign in Korea, 2012
+  agency  QSR08: Burger King: Cheil Worldwide Seoul, Burger King work in Korea, 2015 and 2017
+  agency  QSR09: Subway: McKinney client 2011 to 2012 (overlap with Cheil ownership from 2012-08 not established)
+  agency  QSR10: Domino's: Iris, Domino's UK agency before 2018 ('Dominos' former agency Iris London')
+  agency  QSR13: Popeyes: McKinney, US creative agency of record 2023 to July 2026
+  agency  QSR14: Pizza Hut: Iris London, Pizza Hut UK creative and strategic account from 2018
+  supply  GRO01: Kroger: Whisk (acquired by Samsung Next in 2019; now Samsung Food) added The Kroger Co. to its ecosystem (2020)
+  supply  HOT05: IHG: 436 Samsung Hospitality TVs at voco Times Square Broadway, an IHG hotel (2026)
+  supply  PHA01: CVS Pharmacy: Samsung Bioepis biosimilar supplied to Cordavis (CVS Caremark) (v0.44 Entry 0, Part C)
+  supply  PHA03: Express Scripts: Samsung Bioepis biosimilar supplied to Quallent (v0.44 Entry 0, Part C)
+  supply  PHA05: Walmart Pharmacy: Samsung Electronics America Galaxy XCover Pro phones for 740,000 Walmart store associates (2021)
+  supply  PHA06: Kroger Pharmacy: same company as GRO01 (Whisk / Samsung Food partnership, 2020)
+  retail  FAS03: Chanel: duplex boutique in The Shilla Duty Free (Hotel Shilla, a Samsung affiliate) at Incheon T2 (2025)
+S-COI units (proposed; agency ties): GRO01, HOT03, HOT05, INS13, PHA06, QSR02, QSR06, QSR08, QSR09, QSR10, QSR13, QSR14 (12 units)
+keys checked against the registries' unit_id: all real

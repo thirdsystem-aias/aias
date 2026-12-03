@@ -1,0 +1,134 @@
+{
+ "phase": "v1.28",
+ "draft": "r1",
+ "mode": "dry-run, synthetic data only (no v0.44 row, no model call)",
+ "python": "3.14.4",
+ "numpy": "2.4.4",
+ "scipy": "1.17.1",
+ "imports": {
+  "score_v1_12.py": true,
+  "score_v1_19.py": true
+ },
+ "n_perm_dry_run": 1000,
+ "n_perm_real_run": 10000,
+ "tests": {
+  "exact_one_double_per_value": true,
+  "float_values_with_several_doubles": 40,
+  "G-P2_synthetic": {
+   "gate": "G-P2",
+   "passed": true,
+   "eligible": 72,
+   "differing_keys": []
+  },
+  "il_reliability_synthetic": {
+   "spearman_brown_3": 0.17476836293104284,
+   "label": "identity load below the reliability floor in these industries: not interpretable"
+  },
+  "drop_rule": {
+   "all_ok": {
+    "panel": [
+     "claude-fable-5-2",
+     "gpt-6-astra",
+     "gemini-4-argon"
+    ],
+    "dropped": [],
+    "replaced": [],
+    "cap": null,
+    "label": null,
+    "min_models_naming": 2
+   },
+   "one_below_90": {
+    "panel": [
+     "gpt-6-astra",
+     "gemini-4-argon"
+    ],
+    "dropped": [
+     "claude-fable-5-2"
+    ],
+    "replaced": [],
+    "cap": "MARGINAL",
+    "label": "two-model panel (Coverage and identity load both on the two models)",
+    "min_models_naming": 2
+   },
+   "one_replaced": {
+    "panel": [
+     "claude-fable-5-2",
+     "gemini-4-argon"
+    ],
+    "dropped": [
+     "gpt-6-astra"
+    ],
+    "replaced": [
+     "gpt-6-astra"
+    ],
+    "cap": "MARGINAL",
+    "label": "two-model panel (Coverage and identity load both on the two models)",
+    "min_models_naming": 2
+   },
+   "two_below_90": {
+    "panel": [
+     "gemini-4-argon"
+    ],
+    "dropped": [
+     "claude-fable-5-2",
+     "gpt-6-astra"
+    ],
+    "replaced": [],
+    "cap": "UNDETERMINED",
+    "label": "fewer than two models",
+    "min_models_naming": null
+   }
+  },
+  "cap": {
+   "CONFIRMED": "MARGINAL",
+   "CONFIRMED_REVERSED": "MARGINAL",
+   "FALSIFIED": "MARGINAL",
+   "MARGINAL": "MARGINAL",
+   "UNDETERMINED": "UNDETERMINED"
+  },
+  "v126_label": {
+   "CONFIRMED": null,
+   "FALSIFIED": "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)",
+   "UNDETERMINED": "conditional on v1.26's UNDETERMINED study verdict (Coverage wording and retest)",
+   "MARGINAL": null,
+   "None": "v1.26 not scored when v1.28 was scored"
+  },
+  "s_coi_keys_shape": true,
+  "primary_verdict_counts": {
+   "45_null": {
+    "UNDETERMINED": 10
+   },
+   "45_weak": {
+    "UNDETERMINED": 10
+   },
+   "45_moderate": {
+    "UNDETERMINED": 10
+   },
+   "60_null": {
+    "MARGINAL": 4,
+    "FALSIFIED": 6
+   },
+   "60_weak": {
+    "CONFIRMED": 1,
+    "MARGINAL": 4,
+    "FALSIFIED": 5
+   },
+   "60_moderate": {
+    "CONFIRMED": 7,
+    "MARGINAL": 3
+   },
+   "79_null": {
+    "FALSIFIED": 8,
+    "MARGINAL": 2
+   },
+   "79_weak": {
+    "FALSIFIED": 6,
+    "MARGINAL": 3,
+    "CONFIRMED": 1
+   },
+   "79_moderate": {
+    "CONFIRMED": 10
+   }
+  }
+ }
+}
