@@ -25,8 +25,8 @@ cs = bc.cs
 F = ROOT / "osf/methodology/v1_25/outputs/stage1/v125_verdicts.json"
 SHA_PREFIX = "f2080888"
 bc.TAG = "v1.25-prereg-r1"
-bc.SOURCE = ("Source: AIAS™ Methodology v1.25, reported in Grounding Paper B (v1.22) | pre-registration {tag} | "
-             "audits: pass 1 (13 Nov), pass 3 (3 Dec) | Third System™")
+bc.SOURCE = ("Source: AIAS Methodology v1.25, reported in Grounding Paper B (v1.22) | pre-registration {tag} | "
+             "audits: pass 1 (13 Nov), pass 3 (3 Dec) | Third System")
 r3 = bc.r3
 
 

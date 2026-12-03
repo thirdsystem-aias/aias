@@ -107,12 +107,28 @@ def main():
     if J["HB2C"]["verdict"] != h["verdict"] or J["HB2C"]["HB2"]["rho_pw"] != h["rho_pw"]:
         sys.exit("ERROR: HB2 carry file disagrees with Stage 1")
     h = R["HB3"]
-    rows = []
+    rows, lit, kept, drops = [], [], [], []
     for i, pr in enumerate(h["pairs"]):
         a, b = pr["pair"]
-        rows.append(f"| runs {a} and {b} | {pr['n']} | {r3(pr['rho_w'])} | "
+        n_lit = pr["n"] + sum(pr["dropped_substrates"].values())   # rated in both, before v1.13 paired()'s drop
+        lit.append(n_lit)
+        kept.append(pr["n"])
+        rows.append(f"| runs {a} and {b} | {n_lit} | {pr['n']} | {r3(pr['rho_w'])} | "
                     f"{'yes' if pr['qualifies'] else 'no (below 30)'} |")
-    put("HB3_TABLE", "\n".join(rows), "S1", "results.HB3.pairs[*]")
+        if pr["dropped_substrates"]:
+            cats = " and ".join(f"{CAT[k]} ({v} units)" for k, v in pr["dropped_substrates"].items())
+            drops.append(f"{cats} out of runs {a} and {b}")
+    put("HB3_TABLE", "\n".join(rows), "S1",
+        "results.HB3.pairs[*] (rated in both = n + sum(dropped_substrates); then n, rho_w, qualifies)")
+    lst = lambda v: ", ".join(map(str, v[:-1])) + " and " + str(v[-1])
+    put("HB3_LIT_LIST", lst(lit), "S1", "results.HB3.pairs[*].n + sum(dropped_substrates)")
+    put("HB3_N_LIST", lst(kept), "S1", "results.HB3.pairs[*].n")
+    d = drops[0] if len(drops) == 1 else ", ".join(drops[:-1]) + ", and " + drops[-1] if drops else ""
+    put("HB3_DROPS", "The rule takes " + d if drops else "The rule drops no category", "S1",
+        "results.HB3.pairs[*].dropped_substrates")
+    words = {0: "no pair", 1: "one pair", 2: "two pairs", 3: "all three pairs"}
+    put("HB3_NQ_LIT", words[sum(1 for x in lit if x >= 30)], "S1",
+        "results.HB3.pairs[*] rated-in-both >= 30 (count)")
     put("HB3_NQ", str(h["n_qualifying_pairs"]), "S1", "results.HB3.n_qualifying_pairs")
     put("HB3_REL1", r3(h["rel1"]), "S1", "results.HB3.rel1")
     put("HB3_REL3", r3(h["rel3"]), "S1", "results.HB3.rel3")
@@ -169,6 +185,17 @@ def main():
         put(f"{hb}_V", h["verdict"], "S1", f"results.{hb}.verdict")
         put(f"{hb}_DROP", ", ".join(f"{CAT[k]} ({v} units)" for k, v in h["dropped_substrates"].items()) or "none",
             "S1", f"results.{hb}.dropped_substrates")
+    sup_pool = [k.split("|") for k in J["SUP"]["D48_with_R_star_S1_t4"]["R_star_S1_t4_column"]]
+    if len(sup_pool) != R["rated"]["pool"]:
+        sys.exit("ERROR: supplement's pooled-rated list differs from Stage 1's rated.pool")
+    out_cats = sorted({c for c, _ in sup_pool} - set(R["HB46"]["categories_with_both"]))
+    put("HB46_OUT", " and ".join(f"{CAT[c]}'s {sum(1 for x, _ in sup_pool if x == c)} rated units" for c in out_cats)
+        if out_cats else "no rated unit", "SUP", "D48_with_R_star_S1_t4.R_star_S1_t4_column (keys per category not in "
+        "results.HB46.categories_with_both)")
+    put("HB48b_MISS", str(R["rated"]["pool"] - R["HB48b"]["n"]), "S1", "results.rated.pool minus results.HB48b.n")
+    d46w = J["SUP"]["D46_search_surfaced_per_wave"]
+    put("D46_T4", str(len(d46w["t4"])), "SUP", "D46_search_surfaced_per_wave.t4")
+    put("D46_T5", str(len(d46w["t5"])), "SUP", "D46_search_surfaced_per_wave.t5")
     put("HB47b_ELIG", str(R["HB47b"]["eligible_il_units"]), "S1", "results.HB47b.eligible_il_units")
     for hb in ("HB46", "HB46b"):
         h = R[hb]

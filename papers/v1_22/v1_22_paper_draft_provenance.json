@@ -122,6 +122,16 @@
    "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
    "path": "descriptives.D46.F_units_search_surfaced"
   },
+  "D46_T4": {
+   "value": "6",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "D46_search_surfaced_per_wave.t4"
+  },
+  "D46_T5": {
+   "value": "5",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "D46_search_surfaced_per_wave.t5"
+  },
   "D48_ON": {
    "value": "20",
    "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
@@ -327,10 +337,30 @@
    "file": "osf/methodology/v1_22/outputs/stage1/v122_hb2_for_v045.json",
    "path": "HB2.v045_verdict"
   },
+  "HB3_DROPS": {
+   "value": "The rule takes automotive (4 units) and spirits (4 units) out of runs 1 and 2, and automotive (4 units) out of runs 2 and 3",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.pairs[*].dropped_substrates"
+  },
+  "HB3_LIT_LIST": {
+   "value": "32, 32 and 31",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.pairs[*].n + sum(dropped_substrates)"
+  },
   "HB3_NQ": {
    "value": "1",
    "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
    "path": "results.HB3.n_qualifying_pairs"
+  },
+  "HB3_NQ_LIT": {
+   "value": "all three pairs",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.pairs[*] rated-in-both >= 30 (count)"
+  },
+  "HB3_N_LIST": {
+   "value": "24, 32 and 27",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.pairs[*].n"
   },
   "HB3_REL1": {
    "value": "0.614",
@@ -343,9 +373,9 @@
    "path": "results.HB3.rel3"
   },
   "HB3_TABLE": {
-   "value": "| runs 1 and 2 | 24 | 0.224 | no (below 30) |\n| runs 1 and 3 | 32 | 0.614 | yes |\n| runs 2 and 3 | 27 | 0.527 | no (below 30) |",
+   "value": "| runs 1 and 2 | 32 | 24 | 0.224 | no (below 30) |\n| runs 1 and 3 | 32 | 32 | 0.614 | yes |\n| runs 2 and 3 | 31 | 27 | 0.527 | no (below 30) |",
    "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
-   "path": "results.HB3.pairs[*]"
+   "path": "results.HB3.pairs[*] (rated in both = n + sum(dropped_substrates); then n, rho_w, qualifies)"
   },
   "HB3_V": {
    "value": "UNDETERMINED",
@@ -426,6 +456,11 @@
    "value": "44",
    "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
    "path": "results.HB46.n_nonF"
+  },
+  "HB46_OUT": {
+   "value": "automotive's 9 rated units",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "D48_with_R_star_S1_t4.R_star_S1_t4_column (keys per category not in results.HB46.categories_with_both)"
   },
   "HB46_P": {
    "value": "0.117",
@@ -556,6 +591,11 @@
    "value": "1",
    "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
    "path": "results.HB48b.residual.k"
+  },
+  "HB48b_MISS": {
+   "value": "4",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.rated.pool minus results.HB48b.n"
   },
   "HB48b_N": {
    "value": "56",

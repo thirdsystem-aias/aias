@@ -13,6 +13,7 @@ Usage: python3 scripts/build_charts_v122.py
 """
 import csv
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -30,7 +31,7 @@ cs.setup()
 D = ROOT / "osf/methodology/v1_22/outputs/stage1"
 OUT = ROOT / "reports/figs/v122"
 TAG = "v1.22-prereg-r1"
-SOURCE = "Source: AIAS™ Methodology v1.22, Grounding Paper B | pre-registration {tag} | answers: t₄ (v0.42), t₅ (v0.45) | Third System™"
+SOURCE = "Source: AIAS Methodology v1.22, Grounding Paper B | pre-registration {tag} | answers: t₄ (v0.42), t₅ (v0.45) | Third System"
 CATN = {"v19": "Headphones", "v20": "Skincare", "v21": "Cosmetics", "v22": "Automotive", "v23": "Spirits"}
 CATC = {"v0.19": cs.PALETTE["indigo"], "v0.20": cs.PALETTE["warm"], "v0.21": cs.PALETTE["teal_t1"],
         "v0.22": cs.PALETTE["blue"], "v0.23": cs.PALETTE["magenta"]}
@@ -75,11 +76,13 @@ def legs_chart(S, hb, pa_keys, comp, name, title, subtitle):
         x = xs[c]
         a = pa[pa_keys[c]]["recomputed"]
         ax.scatter([x - 0.12], [a], s=40, color=cs.GRAY, zorder=3)
-        ax.text(x - 0.17, a, f"{r3(a)}", ha="right", va="center", fontsize=7.8, color=cs.GRAY)
+        ya = a + 0.07 if abs(a) < 0.06 else a
+        ax.text(x - 0.17, ya, f"{r3(a)}", ha="right", va="center", fontsize=7.8, color=cs.GRAY)
         l = legs[c]
         ax.plot([x + 0.12] * 2, [l["ci90"]["lo"], l["ci90"]["hi"]], color=cs.INDIGO, lw=1.4, zorder=2)
         ax.scatter([x + 0.12], [l["rho_w"]], s=55, color=cs.INDIGO, zorder=3)
-        ax.text(x + 0.17, l["rho_w"], f"{r3(l['rho_w'])}  (p = {l['p']:.3f}, n = {l['n']})", ha="left",
+        yl = l["rho_w"] + 0.07 if abs(l["rho_w"]) < 0.06 else l["rho_w"]
+        ax.text(x + 0.17, yl, f"{r3(l['rho_w'])}  (p = {l['p']:.3f}, n = {l['n']})", ha="left",
                 va="center", fontsize=7.8, color=cs.INDIGO)
     ax.set_xticks([0, 1])
     ax.set_xticklabels([f"{comp} with search on (S1)", f"{comp} with search off (S0)"], fontsize=8.5)
@@ -104,14 +107,15 @@ def chart_02(S):
     if len(both) != h["n"]:
         sys.exit(f"chart 2: {len(both)} units rated at both waves, HB2 n = {h['n']}")
     fig, ax = plt.subplots(figsize=cs.FIGSIZE["hero"])
-    ax.plot([0, 100], [0, 100], color=cs.GRAY_LIGHT if hasattr(cs, "GRAY_LIGHT") else "#CCCCCC", lw=0.8, zorder=1)
+    top = 10 * math.ceil((max(max(a[k], b[k]) for k in both) + 5) / 10)
+    ax.plot([0, top], [0, top], color=cs.GRAY_LIGHT if hasattr(cs, "GRAY_LIGHT") else "#CCCCCC", lw=0.8, zorder=1)
     for s in CATC:
         pts = [(a[k], b[k]) for k in both if k[0] == s]
         if pts:
             ax.scatter([p[0] for p in pts], [p[1] for p in pts], s=34, color=CATC[s], alpha=0.85, zorder=3,
                        label=f"{CATL[s]} ({len(pts)})", edgecolor="white", lw=0.5)
-    ax.set_xlim(-4, 104)
-    ax.set_ylim(-4, 104)
+    ax.set_xlim(-0.04 * top, 1.04 * top)
+    ax.set_ylim(-0.04 * top, 1.04 * top)
     ax.set_xlabel("G* at t₄ (per cent of grounded answers retrieving the brand's own site)", fontsize=9)
     ax.set_ylabel("G* at t₅", fontsize=9)
     ax.legend(loc="upper left", fontsize=7.6, title="units rated at both waves", title_fontsize=7.6)
@@ -120,17 +124,21 @@ def chart_02(S):
             transform=ax.transAxes, ha="right", va="bottom", fontsize=7.8, color=cs.INDIGO,
             bbox=dict(boxstyle="round,pad=0.4", fc="white", ec=cs.INDIGO, lw=0.6))
     header(fig, "G* per brand unit at t₄ and at t₅",
-           "Units rated at both waves ($g_b \\geq 6$), same three models and questions; gray line: equal values")
+           "Units rated at both waves ($g_b \\geq 6$), same three models and questions; gray line: equal values; points at 0 overlap")
     fig.subplots_adjust(top=0.82, bottom=0.16, left=0.10, right=0.97)
     save(fig, "chart_02_retest", f"HB2: {h['verdict']} (statistic on within-category centred ranks)")
 
 
+LBL3 = {(1, 2): (18.6, 0.10), (2, 3): (18.6, 0.86), (1, 3): (32.8, 0.50)}
+
+
 def chart_03(S):
     sp = S["six_run_pairs"]
+    hb3 = S["results"]["HB3"]
     fig, ax = plt.subplots(figsize=cs.FIGSIZE["hero"])
     ax.axvspan(0, 30, color=cs.PALETTE["warm_t3"], alpha=0.25, zorder=0)
     ax.axvline(30, color=cs.PALETTE["warm_t1"], lw=0.8, ls=":")
-    ax.text(29.6, 0.93, "floor: 30 units", ha="right", fontsize=7.4, color=cs.PALETTE["warm_t1"])
+    ax.text(30.3, 0.97, "floor: 30 units", ha="left", va="top", fontsize=7.4, color=cs.PALETTE["warm_t1"])
     for x in sp:
         a, b = x["pair"]
         if x["within_wave"] and a.startswith("t5"):
@@ -141,20 +149,30 @@ def chart_03(S):
             col, mk, lab = cs.PALETTE["teal_t1"], "s", "across waves (t₄ run, t₅ run)"
         ax.scatter([x["n"]], [x["rho_w"]], s=40, color=col, marker=mk, zorder=3, label=lab)
         if x["within_wave"] and a.startswith("t5"):
-            ax.annotate(f"{a.replace('r', ' r')}/{b.replace('r', ' r')}: n = {x['n']}, {r3(x['rho_w'])}",
-                        (x["n"], x["rho_w"]), xytext=(6, -3), textcoords="offset points", fontsize=7.0, color=col)
+            ra, rb = int(a[-1]), int(b[-1])
+            pr = next(q for q in hb3["pairs"] if tuple(q["pair"]) == (ra, rb))
+            n_lit = pr["n"] + sum(pr["dropped_substrates"].values())
+            if pr["n"] != x["n"]:
+                sys.exit("chart 3: HB3 pair and six-run pair disagree")
+            txt = (f"t$_5$ r{ra}/t$_5$ r{rb}: {pr['n']} units\n({n_lit} rated in both before the\n"
+                   f"five-per-category rule); $\\rho_w$ {r3(x['rho_w'])}")
+            ax.annotate(txt, (x["n"], x["rho_w"]), xytext=LBL3[(ra, rb)], textcoords="data", fontsize=6.8,
+                        color=col, ha="left", va="center",
+                        arrowprops=dict(arrowstyle="-", color=col, lw=0.5, shrinkA=0, shrinkB=4))
     hnd, labs = ax.get_legend_handles_labels()
     uniq = dict(zip(labs, hnd))
     ax.legend(uniq.values(), uniq.keys(), loc="lower right", fontsize=7.4)
-    ax.set_xlim(18, 38)
+    ax.set_xlim(18, 40)
+    ax.set_xticks(range(18, 41, 2))
     ax.set_ylim(0, 1.0)
-    ax.set_xlabel("units rated in both runs (per-run floor $g_{b,r} \\geq 3$)", fontsize=9)
+    ax.set_xlabel("units rated in both runs, in categories with at least 5 such units (per-run floor $g_{b,r} \\geq 3$)",
+                  fontsize=8.6)
     ax.set_ylabel("$\\rho_w$ of per-run G*", fontsize=9)
     h = S["results"]["HB3"]
     header(fig, "$\\rho_w$ of per-run G* for each of the 15 pairs of the six runs",
            "Against the number of brand units rated in both runs; runs r1 to r3 of each wave")
     fig.subplots_adjust(top=0.82, bottom=0.14, left=0.10, right=0.97)
-    save(fig, "chart_03_run_pairs", f"HB3: {h['verdict']} ({h['n_qualifying_pairs']} of 3 t₅ pairs at 30 units or more)")
+    save(fig, "chart_03_run_pairs", f"HB3: {h['verdict']} ({h['n_qualifying_pairs']} of 3 t₅ pairs at 30 units or more, counted as the scorer counts)")
 
 
 def chart_05(S):
@@ -207,7 +225,8 @@ def chart_06(S):
                        Patch(color=cs.PALETTE["warm_t3"], alpha=0.5, label="|δ| < 0.15")],
               loc="lower right", fontsize=7.4)
     header(fig, "Cliff's δ of G* between recall-floor-flagged and other brand units",
-           f"Within category, pair-count weighted; {R['HB46']['n_F']} flagged and {R['HB46']['n_nonF']} other rated units")
+           f"Within category, pair-count weighted; {R['HB46']['n_F']} flagged, {R['HB46']['n_nonF']} other rated units; "
+           f"pairs in the {len(R['HB46']['categories_with_both'])} categories holding both")
     fig.subplots_adjust(top=0.74, bottom=0.25, left=0.17, right=0.97)
     save(fig, "chart_06_phantom", f"HB46: {R['HB46']['verdict']}; HB46b: {R['HB46b']['verdict']}")
 
@@ -218,20 +237,21 @@ def chart_07(S):
     h = R["HB47"]
     a1.axhspan(5, 15, color=cs.PALETTE["indigo_t3"], alpha=0.30, zorder=0)
     a1.axhspan(-15, 2, color=cs.PALETTE["warm_t3"], alpha=0.25, zorder=0)
-    a1.scatter([0], [h["dbar"]], s=60, color=cs.INDIGO, zorder=3)
+    hollow = lambda v: dict(facecolor="white", edgecolor=cs.INDIGO, linewidth=1.2) if v == "UNDETERMINED" else dict(color=cs.INDIGO)
+    a1.scatter([0], [h["dbar"]], s=60, zorder=3, **hollow(h["verdict"]))
     a1.text(0.06, h["dbar"], f"mean d = {h['dbar']:.2f} points\np = {h['p']:.3f}, n = {h['n']}\n(floor 20): {h['verdict']}",
             va="center", fontsize=7.6, color=cs.INDIGO)
     a1.set_xlim(-0.3, 1.0)
     a1.set_ylim(-5, 12)
     a1.set_xticks([])
-    a1.set_ylabel("mean within-brand difference, points", fontsize=8.6)
+    a1.set_ylabel("mean difference, points", fontsize=8.6)
     a1.set_title("own-site share: category-anchored\nminus cultural questions (HB47)", fontsize=8.6, loc="left")
     l = R["HB47b"]
     a2.axhspan(-0.30, -1, color=cs.PALETTE["indigo_t3"], alpha=0.30, zorder=0)
     a2.axhspan(0.30, 1, color=cs.PALETTE["indigo_t3"], alpha=0.30, zorder=0)
     a2.axhspan(-0.15, 0.15, color=cs.PALETTE["warm_t3"], alpha=0.25, zorder=0)
     a2.plot([0, 0], [l["ci90"]["lo"], l["ci90"]["hi"]], color=cs.INDIGO, lw=1.4)
-    a2.scatter([0], [l["rho_w"]], s=60, color=cs.INDIGO, zorder=3)
+    a2.scatter([0], [l["rho_w"]], s=60, zorder=3, **hollow(l["verdict"]))
     a2.text(0.06, l["rho_w"], f"$\\rho_w$ = {r3(l['rho_w'])}\np = {l['p']:.3f}, n = {l['n']}\n(floor 45): {l['verdict']}",
             va="center", fontsize=7.6, color=cs.INDIGO)
     a2.set_xlim(-0.3, 1.0)
@@ -240,7 +260,7 @@ def chart_07(S):
     a2.set_ylabel("$\\rho_w$(IL, G* pooled)", fontsize=8.6)
     a2.set_title("identity load and G*,\nwith 90% interval (HB47b)", fontsize=8.6, loc="left")
     header(fig, "Own-site share by question channel, and identity load against G*",
-           "Two-channel categories (skincare, cosmetics, automotive); shaded: CONFIRMED and FALSIFIED bands")
+           "Skincare, cosmetics, automotive; shaded: CONFIRMED and FALSIFIED bands; open marker: below the unit floor")
     fig.subplots_adjust(top=0.62, bottom=0.17, left=0.10, right=0.97, wspace=0.45)
     save(fig, "chart_07_channel", f"HB47: {h['verdict']}; HB47b: {l['verdict']} (both below their unit floors)")
 
@@ -255,7 +275,10 @@ def chart_08(S):
     ax.axhline(0.10, color=cs.PALETTE["warm_t1"], lw=0.8, ls=":")
     ax.bar(range(len(ks)), [h["per_class"][k] for k in ks], color=cs.PALETTE["indigo_t2"], width=0.6)
     for i, k in enumerate(ks):
-        ax.text(i, h["per_class"][k] + 0.015, r3(h["per_class"][k]), ha="center", fontsize=7.8, color=cs.INDIGO)
+        yb = h["per_class"][k] + 0.015
+        if abs(yb - h["R"]) < 0.035:
+            yb = h["R"] + 0.018
+        ax.text(i, yb, r3(h["per_class"][k]), ha="center", fontsize=7.8, color=cs.INDIGO)
     ax.axhline(h["R"], color=cs.INDIGO, lw=1.4)
     ax.text(3, h["R"] + 0.015, f"R (mean) = {r3(h['R'])}", ha="center", fontsize=7.8, color=cs.INDIGO)
     ax.text(-0.45, 0.205, "0.20", fontsize=7, color=cs.INDIGO, va="bottom")
@@ -273,7 +296,7 @@ def chart_08(S):
 def chart_09(S):
     tests = ["GB", "HB1", "HB2", "HB3", "HB4", "HB44", "HB44b", "HB46", "HB46b", "HB47", "HB47b", "HB48"]
     sens = [(k, v["verdicts"]) for k, v in S["sensitivities"].items() if k not in ("S-LOCO", "_not_available")]
-    sens += [(f"S-LOCO −{CATN[k].lower()}", v) for k, v in S["sensitivities"]["S-LOCO"].items()]
+    sens += [(f"S-LOCO, without {CATN[k].lower()}", v) for k, v in S["sensitivities"]["S-LOCO"].items()]
     prim = S["verdicts"]
     ab = {"CONFIRMED": "C", "MARGINAL": "M", "FALSIFIED": "F", "UNDETERMINED": "U", "PASS": "PASS",
           "CONFIRMED_REVERSED": "CR", "FAIL": "FAIL", "NOT MEASURED": "NM"}
