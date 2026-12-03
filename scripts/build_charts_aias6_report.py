@@ -41,6 +41,7 @@ import chart_style as cs  # noqa: E402
 import aias6_values as VV  # noqa: E402
 import tokens_aias6 as T  # noqa: E402
 cs.setup()
+plt.rcParams["axes.unicode_minus"] = True  # report axis ticks: U+2212, matching num() and the report text
 
 _spec = importlib.util.spec_from_file_location("aias6_rc", ROOT / "reports" / "aias6_preview_report_content.py")
 RC = importlib.util.module_from_spec(_spec)
