@@ -1,0 +1,56 @@
+{
+ "phase": "v1.25",
+ "tag": "v1.25-prereg-r1",
+ "tag_object": "303e9c4933cb666624bbd70857b3a2ea42eba9e6",
+ "commit": "9597eb1c7c4049ad4956db4ea0c4ceee82f801af",
+ "tree": "e226961f940cc24289cc56de92b956fde52d1044",
+ "branch": "gb-remaining-prereg",
+ "tagger_date": "2026-12-03T09:14:06-06:00",
+ "remote_tag_refs": "303e9c4933cb666624bbd70857b3a2ea42eba9e6\trefs/tags/v1.25-prereg-r1\n9597eb1c7c4049ad4956db4ea0c4ceee82f801af\trefs/tags/v1.25-prereg-r1^{}",
+ "recorded_utc": "2026-12-03T16:31:10Z",
+ "repository": "https://github.com/thirdsystem-aias/aias.git",
+ "osf_deposit": "https://osf.io/ec6wh/ (osfstorage: methodology/v1_25/)",
+ "osf_deposit_record": {
+  "by": "control chat, on Pablo's go of Thu Dec 3, 2026, 10:07 am CT (OSF batch, item f)",
+  "tool": "osf_deposit.py 1.0",
+  "time_utc": "2026-12-03T16:30:01+00:00",
+  "files": 9,
+  "verified": "all match (SHA-256, OSF listing after upload)",
+  "receipt_sha256": "3f1b7c6f09ecb681a7078c76ed5da4b69d0373476cf3d1f1fd18c2a0096cd8f2",
+  "independent_check": "public OSF API without a token, every file's SHA-256 and size against the staged copies of the tagged files: 9 match, 0 differ, 0 missing (control chat, Thu Dec 3, 2026, ~10:33 am CT; first upload attempt 16:26Z left 2 scripts unsent after a transient OSF 403/401; second attempt sent them)"
+ },
+ "locked_files": {
+  "osf/methodology/v1_25/prereg/PRE_REGISTRATION_v1_25.md": {
+   "sha256": "02d92c5b8b22b7de7397e483078f83038a42467d2ecbf7de5a81c12c4b4c8fbb",
+   "git_blob": "4189276f56282e5c649d672c5890562635bf476f"
+  },
+  "osf/methodology/v1_25/prereg/PRE_REGISTRATION_v1_25_DRAFT_r0.md": {
+   "sha256": "ca122392b99645350f1eed2e8960821f6b43dd386df774e7155feef5e5b5a09d",
+   "git_blob": "8b8a2fbadbdaa757ef5bdf2c282c2c2e7f2ebe25"
+  },
+  "osf/methodology/v1_25/prereg/eligibility_counts_v1_25.py": {
+   "sha256": "ea744ff6df5aa58fcea892b83c32fb72fd447e0d3ea34f0afb2315809a3640c4",
+   "git_blob": "22e95e728130ddc29d2751de4668de5840f565ae"
+  },
+  "osf/methodology/v1_25/prereg/eligibility_counts_v1_25.json": {
+   "sha256": "2de83bcb4a07087406d998f153c8152e60f27670083791293163300980aecc6c",
+   "git_blob": "dacde1629b4f0a19d1fb8abaaac68e8a7156eba8"
+  },
+  "osf/methodology/v1_25/anchor/DEVIATIONS.md": {
+   "sha256": "b5a62a9ea041c5208a662e5cd269f78f8b43db8bac7801333feb259415f1c4b5",
+   "git_blob": "a4f0afa11a7d8dfa00c3234288b3b50c4d182dc0"
+  },
+  "osf/methodology/v1_25/scripts/score_v1_25.py": {
+   "sha256": "1ec58a08957998aec258692647506f520ca75e033d8343c7dec054d9679889a8",
+   "git_blob": "18b5485ad4c277cc45ea1b0b17ad2bf4e727eeb6"
+  },
+  "osf/methodology/v1_25/scripts/tests/test_score_v1_25.py": {
+   "sha256": "fc5236e18e928ccfabf10422a0581c09bffc6140d22a3dd0745c221087771997",
+   "git_blob": "f18185c634602bcbf2684dca25c549c5400c1021"
+  },
+  "osf/methodology/v1_25/dryrun/dry_run_v1_25_r0.json": {
+   "sha256": "064b43da6e6981e1fe197f38926a68095c16051a7f8fbd50dcfdd94cee247d8f",
+   "git_blob": "87d2d6c80eb2a3264f6991e97371edde7eb485af"
+  }
+ }
+}
