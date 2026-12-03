@@ -1,0 +1,62 @@
+{
+ "raw_files": [
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v48_provenance.csv",
+   "sha256": "36435baebad9e75b2be07dd3eac2de80def2ca06a1582b3a6909f1166b6a7072"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/run_summary_v48.json",
+   "sha256": "16995818369fbd4203242bc73dc65df32ae2b12020830bf69aa290a1b8c6367b"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v19/phase_a_responses.jsonl",
+   "sha256": "007e076d0221d3d39017c5e1610b993e169b4557a4ae58650dd45db7a5caf344"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v19/phase_b_responses.jsonl",
+   "sha256": "4b0920188edf3f4b4565e84b8ca6a6153bf42ea4f52e613ca9f66db91ef66e3a"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v20/phase_a_results.csv",
+   "sha256": "0db815d58224bb30ca6c64c23e0554bc89b96e1900d3cc68ad54d1d45ebcafeb"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v20/phase_b_results.csv",
+   "sha256": "810afb9baa8eb2a74f7615043fd6eb5867c0edc6d9fbbd843a9cbd822d1635fd"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v21/phase_a_results.csv",
+   "sha256": "a9da79e8ba054a70dd937b2eba8cd7050d9482e52ded62dc63488687584ff937"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v21/phase_b_results.csv",
+   "sha256": "4bf808bc018a0b10cc0cfdaca75414321a3fe8e6eec3d49992ba807a99a6c1b8"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v22/phase_a_results.csv",
+   "sha256": "6963a8c120e8fd7e66f4ea273f660fe7829b32d5dcf583a1daa5c3540321a03b"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v22/phase_b_results.csv",
+   "sha256": "765efa385dbcb125a1ed11dd7443733748586f13b7423d200c383c5c6f5bc73d"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v23/v23_phase_a_raw.json",
+   "sha256": "f61d47975f8291351446017d3b40224e2d78a35d9019dd59c786a5833187741c"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v23/v23_phase_b_raw.json",
+   "sha256": "c59452550fc9a77b06012bca88aa1738ff8f47a90c2d78bf6c68ff4344b1dae5"
+  }
+ ],
+ "last_call_utc": "2026-12-03T20:46:15.897427+00:00",
+ "recorded_by": "AIAS runner lane 1 for the coordinator, Thu 2026-12-03 (format: v1.26 DEVIATIONS Entry 0, Part D)",
+ "study": "v0.48 Option B, L5 legacy round (tag v0.48-prereg-r1)",
+ "data_commit": "option-b-kit bed6b12",
+ "first_call_utc": "2026-12-03T20:00:02.695998+00:00",
+ "calls": 710,
+ "spent_usd": 1.99430455,
+ "blocked_calls": 0,
+ "hash_gate": "8/8",
+ "mc_served_note": "gemini-2.5-flash answered by gemini-3.5-flash-lite on 142/142 calls: dropped from L5 under v0.48 section 3.2 (L4), recorded as a limitation"
+}
