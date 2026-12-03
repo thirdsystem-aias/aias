@@ -1,0 +1,57 @@
+{
+ "phase": "v1.26",
+ "section": "pre-registration r1 section 3.2, availability record (checked by acquire_v1_26.availability_guard, 48 h limit)",
+ "read_by": "AIAS runner lane 4 with the WebFetch tool on Thu 2026-12-03 (US Central afternoon); quotes are the tool's extraction of each page",
+ "read_utc_note": "read_utc is the Mac's `date -u` taken immediately after this batch of page fetches (all pages fetched in the minutes just before it)",
+ "models": {
+  "claude-fable-5-2": {
+   "provider": "anthropic",
+   "available": true,
+   "page": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "read_utc": "2026-12-03T21:25:03+00:00",
+   "quoted_status": "| `claude-fable-5-2` | Active | N/A | Not sooner than November 9, 2027 |"
+  },
+  "gpt-6.2-astra": {
+   "provider": "openai",
+   "available": true,
+   "page": "https://developers.openai.com/docs/models/gpt-6.2-astra",
+   "read_utc": "2026-12-03T21:25:03+00:00",
+   "quoted_status": "\"Our most capable model for your hardest projects, from start to finish.\" marked \"Latest\"; model ID gpt-6.2-astra; no deprecation mentioned (only the Google Cloud model ID is \"Private preview\")"
+  },
+  "gemini-4-argon": {
+   "provider": "google",
+   "available": true,
+   "page": "https://ai.google.dev/gemini-api/docs/changelog",
+   "read_utc": "2026-12-03T21:25:03+00:00",
+   "quoted_status": "October 13, 2026: \"Gemini 4 Argon (gemini-4-argon) generally available (GA): Released Gemini 4 Argon (gemini-4-argon), our most capable model built for complex coding, agentic, math, and science tasks.\"",
+   "also_read": [
+    {"page": "https://ai.google.dev/gemini-api/docs/deprecations",
+     "quoted_status": "banner \"Gemini 4 Argon is now available.\"; gemini-4-argon in no deprecation table, no shutdown date"},
+    {"page": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
+     "quoted_status": "302 redirect to https://aistudio.google.com/docs/models/gemini-4-argon, whose fetched text shows no status line (page shell only; meta description \"The fastest path from prompt to production with Gemini\"). Not used as the status page; the model page was not readable today."}
+   ]
+  },
+  "gpt-6-astra": {
+   "provider": "openai",
+   "available": true,
+   "page": "https://developers.openai.com/docs/models/gpt-6-astra",
+   "read_utc": "2026-12-03T21:25:03+00:00",
+   "quoted_status": "\"A reasoning model for complex coding and professional work.\" snapshot gpt-6-astra; no deprecation or retirement mentioned (only the Google Cloud model ID is \"Private preview\")"
+  }
+ },
+ "gemini_4_carbon_reread": {
+  "note": "section 3.2 / open choice 3: re-read on the availability day; still excluded as restricted",
+  "pages": [
+   {"page": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-carbon",
+    "read_utc": "2026-12-03T21:25:03+00:00",
+    "quoted_status": "\"Launch stage: GA\"; \"Release date: November 10, 2026\"; \"Gemini 4 Carbon is available to verified enterprise customers in select regions.\"; cyber variant \"generally available on Gemini Enterprise Agent Platform behind an allowlist.\""},
+   {"page": "https://ai.google.dev/gemini-api/docs/changelog",
+    "read_utc": "2026-12-03T21:25:03+00:00",
+    "quoted_status": "no entry mentions Gemini 4 Carbon; newest entry October 30, 2026 (Computer Use tool GA)"},
+   {"page": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "read_utc": "2026-12-03T21:25:03+00:00",
+    "quoted_status": "page does not mention Gemini 4 Carbon"}
+  ],
+  "status": "unchanged from the lock: restricted (verified enterprise customers in select regions); no Gemini API page shows it generally available"
+ }
+}
