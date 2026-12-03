@@ -664,83 +664,13 @@
         "floor_pt": 6.5,
         "min_contrast": 4.5,
         "styles": {
-          "note": {
-            "weight": "Regular",
-            "size_pt": 7.0,
-            "leading_pt": 8.8,
-            "color": "soft_black",
-            "band_pt": [
-              6.5,
-              7.0
-            ],
-            "space_after_pt": 1.6
-          },
-          "source_line": {
-            "weight": "Regular",
-            "size_pt": 6.5,
-            "leading_pt": 8.2,
-            "color": "soft_black",
-            "band_pt": [
-              6.5,
-              7.0
-            ],
-            "space_after_pt": 0
-          },
-          "margin_callout": {
-            "weight": "Regular",
-            "size_pt": 7.5,
-            "leading_pt": 9.9,
-            "color": "soft_black",
-            "band_pt": [
-              7.5,
-              7.5
-            ],
-            "space_after_pt": 0
-          },
-          "margin_callout_label": {
-            "weight": "Bold",
-            "size_pt": 7.5,
-            "leading_pt": 9.9,
-            "color": "indigo",
-            "band_pt": [
-              7.5,
-              7.5
-            ],
-            "space_after_pt": 1.5
-          },
-          "disclosures": {
-            "weight": "Regular",
-            "size_pt": 7.5,
-            "leading_pt": 9.9,
-            "color": "soft_black",
-            "band_pt": [
-              7.5,
-              7.5
-            ],
-            "space_after_pt": 2.4
-          },
-          "disclosures_head": {
-            "weight": "Bold",
-            "size_pt": 7.5,
-            "leading_pt": 9.9,
-            "color": "indigo",
-            "band_pt": [
-              7.5,
-              7.5
-            ],
-            "space_after_pt": 0
-          },
-          "note_marker": {
-            "weight": "Regular",
-            "size_pt": 6.5,
-            "leading_pt": 8.2,
-            "color": "soft_black",
-            "band_pt": [
-              6.5,
-              7.0
-            ],
-            "space_after_pt": 0
-          }
+          "note": {"weight": "Regular", "size_pt": 7.0, "leading_pt": 8.8, "color": "soft_black", "band_pt": [6.5, 7.0], "space_after_pt": 1.6},
+          "source_line": {"weight": "Regular", "size_pt": 6.5, "leading_pt": 8.2, "color": "soft_black", "band_pt": [6.5, 7.0], "space_after_pt": 0},
+          "margin_callout": {"weight": "Regular", "size_pt": 7.5, "leading_pt": 9.9, "color": "soft_black", "band_pt": [7.5, 7.5], "space_after_pt": 0},
+          "margin_callout_label": {"weight": "Bold", "size_pt": 7.5, "leading_pt": 9.9, "color": "indigo", "band_pt": [7.5, 7.5], "space_after_pt": 1.5},
+          "disclosures": {"weight": "Regular", "size_pt": 7.5, "leading_pt": 9.9, "color": "soft_black", "band_pt": [7.5, 7.5], "space_after_pt": 2.4},
+          "disclosures_head": {"weight": "Bold", "size_pt": 7.5, "leading_pt": 9.9, "color": "indigo", "band_pt": [7.5, 7.5], "space_after_pt": 0},
+          "note_marker": {"weight": "Regular", "size_pt": 6.5, "leading_pt": 8.2, "color": "soft_black", "band_pt": [6.5, 7.0], "space_after_pt": 0}
         },
         "layout": {
           "notes_rule_color": "lavender_grey",
@@ -756,12 +686,7 @@
           "disclosures_gutter_pt": 36,
           "disclosures_head_gap_pt": 3
         },
-        "disclosure_items": [
-          "conflicts_of_interest",
-          "held_out_brands",
-          "ai_use",
-          "independence"
-        ]
+        "disclosure_items": ["conflicts_of_interest", "held_out_brands", "ai_use", "independence"]
       },
       "table": {
         "header_size_pt": 8.5,
