@@ -8,6 +8,7 @@ geometry: [letterpaper, margin=1in]
 header-includes: |
   \usepackage{setspace}
   \usepackage{float}
+  \floatplacement{figure}{H}
   \usepackage{caption}
   \usepackage{titlesec}
   \usepackage{needspace}
@@ -52,7 +53,7 @@ AIAS 1.0 released Presence, how often a panel of large language models names a b
 
 **JEL codes:** M31; L86, L15, D83, M37
 
-**Paper status:** DRAFT, pre-data (branch `aias-4.0-draft`). Synthesis of locked records plus the release's calibration and dissociation analyses under the release pre-registration {{P:PREREG_TAG}}; every statistic is taken from a locked verdict file or from the release's own outputs at its data lock ({{P:DATA_LOCK_TAG}}); deviations recorded in `anchor/DEVIATIONS.md` ({{P:DEVIATIONS_COUNT}} dated entries). Every {{X:PART_LC}} result is {{X:CONDITIONAL}}.
+**Paper status:** {{P:PAPER_STATUS_LEAD}} Synthesis of locked records plus the release's calibration and dissociation analyses under the release pre-registration {{P:PREREG_TAG}}; every statistic is taken from a locked verdict file or from the release's own outputs at its data lock ({{P:DATA_LOCK_TAG}}); deviations recorded in `anchor/DEVIATIONS.md` (dated entries: {{P:DEVIATIONS_COUNT}}). Every {{X:PART_LC}} result is {{X:CONDITIONAL}}.
 
 # 1. Introduction
 
@@ -92,7 +93,7 @@ Each analysis is pre-registered in {{P:PREREG_TAG}}, locked {{X:LOCK_WHEN}} and 
 
 ## 3.5 Pre-registration chain
 
-{{X:PART}}'s studies ({{X:VERSIONS}}) were each locked before the answers they test existed. The release pre-registration {{P:PREREG_TAG}} (commit {{P:PREREG_COMMIT}}, {{P:PREREG_DATE}}) fixes the calibration and dissociation analyses and the wording of this paper's headline for every possible outcome, in the form of the AIAS 2.0 outline; the outcome set the wording class {{P:CLASS}}. Deviations: {{P:DEVIATIONS_COUNT}} dated entries.
+{{X:PART}}'s studies ({{X:VERSIONS}}) were each locked before the answers they test existed. The release pre-registration {{P:PREREG_TAG}} (commit {{P:PREREG_COMMIT}}, {{P:PREREG_DATE}}) fixes the calibration and dissociation analyses and the wording of this paper's headline for every possible outcome, in the form of the AIAS 2.0 outline; the outcome set the wording class {{P:CLASS}}. Dated deviation entries: {{P:DEVIATIONS_COUNT}}.
 
 # 4. Evidence
 
@@ -110,7 +111,7 @@ Each analysis is pre-registered in {{P:PREREG_TAG}}, locked {{X:LOCK_WHEN}} and 
 
 ## 4.3 Calibration of four scores
 
-{{P:CAL_COMPOSITE_SENTENCE}} The best candidate ranked brands with a correlation of {{P:CAL_RHO_AP}} to Presence. {{X:SYM}} is rated for a share of {{P:CAL_SHARE_RATED}} of the brands under the selected rule. AIAS 2.0's no-composite result is the reference: on the older panel the descriptive combined score ranked brands at {{L:z.nocomp.rho}} to Presence, against a line of {{L:z.nocomp.k2}}.
+{{P:CAL_COMPOSITE_SENTENCE}} Against Presence, the combined score named here ranked brands with a correlation of {{P:CAL_RHO_AP}}. {{X:SYM}} is rated for a share of {{P:CAL_SHARE_RATED}} of the brands under the selected rule. AIAS 2.0's no-composite result is the reference: on the older panel the descriptive combined score ranked brands at {{L:z.nocomp.rho}} to Presence, against a line of {{L:z.nocomp.k2}}.
 
 {{P:FIG_CALIBRATION}}
 
@@ -128,7 +129,7 @@ The programme's first predictive test, on past data, read Presence and Consisten
 
 *Claim 1 --- four components, reported as a profile.* {{P:HEADLINE}}
 
-*Claim 2 --- what {{X:PART}} is.* {{X:DEF}}.
+*Claim 2 --- what {{X:PART}} is.* {{X:PART}} is {{X:DEF}}.
 
 *Claim 3 --- {{X:PART}} is separable from the released components.* Governed by {{X:PART}}'s gate ({{P:PART_GATE}}) and the release's dissociation study ({{P:DIS_VERDICT}}).
 
