@@ -289,6 +289,9 @@ def build_paper(md_path: Path, pdf_path: Path, verbose: bool = True) -> None:
             # directory makes `../../reports/figs/v19/chart_NN.pdf` resolve
             # correctly to <project_root>/reports/figs/v19/chart_NN.pdf.
             '--resource-path', str(md_path.parent),
+            # Plain name for the PDF Author field (the YAML author: block
+            # carries LaTeX).
+            '--lua-filter', str(Path(__file__).resolve().parents[1] / 'scripts' / 'pandoc' / 'plain_author_meta.lua'),
             '--standalone',
             # Leave --toc off: the v0.19 paper is short enough that a TOC
             # adds friction rather than help. Add later if needed.
