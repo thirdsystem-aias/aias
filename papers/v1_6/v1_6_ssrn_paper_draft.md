@@ -30,6 +30,7 @@ header-includes:
   - \titleformat{\section}{\bfseries\large}{\thesection}{1em}{}
   - \titleformat{\subsection}{\bfseries\normalsize}{\thesubsection}{1em}{}
   - \renewcommand{\maketitle}{}
+  - \usepackage{needspace}
 ---
 
 \begin{titlepage}
@@ -180,6 +181,12 @@ Table 2 reports the H_IdentityLoad_Direct verdict for v0.20 and v0.21 under the 
 
 Note: v0.21 Cell A $\delta = -3.13$ on all 8 brands (−3.57, CI [−6.57, −0.57], after the locked rule drops zero-mention brands, n 7).
 
+```{=latex}
+\widowpenalty=10000
+\clubpenalty=10000
+\makeatletter\@clubpenalty=10000\makeatother
+```
+
 The v0.21 verdict is the program's first CONFIRMED moderator outcome at any layer. The substrate signal is unambiguous: Cell B's $\delta = +7.12$ with CI excluding zero by a wide margin (lower bound $+4.75$) directly evidences the IL-gradient prediction that brands with high consumer-discovery-channel cultural footprint (Rare Beauty, Fenty Beauty, Haus Labs, Pat McGrath Labs, Charlotte Tilbury, Huda Beauty, Kylie Cosmetics, Anastasia Beverly Hills) are over-represented relative to canonical-channel frames in the cell's cultural-channel Phase B retrieval. Cell A's $\delta = -3.13$ with CI excluding zero directly evidences the opposite-direction prediction for medium-IL prestige brands (MAC Cosmetics, NARS, Bobbi Brown, Tom Ford Beauty, Giorgio Armani Beauty, Hourglass, Chantecaille, Laura Mercier). Cell C's $\delta = +1.00$ satisfies the monotonic-gradient check.
 
 The v0.20 verdict is PARTIAL with substrate-specific structure. Cell B's $\delta = +3.75$ with CI excluding zero supports the IL-gradient prediction in the high-IL cell; the direction and magnitude track the cosmetics result at smaller scale. Cell A's $\delta = +0.75$, however, is against the IL-prediction direction — heritage/clinical skincare brands (CeraVe, La Roche-Posay, Eucerin and the cell's other panel members) do not concentrate in canonical-channel frames the way cosmetics' Cell A prestige brands do. The CI overlaps zero ($[-0.25, +2.12]$), so the verdict path is PARTIAL rather than FALSIFIED. Cell C's $\delta = -2.50$ — substantial negative — carries the substrate's R$_{cat}$ dominance: mass/drugstore skincare names (Cetaphil, Neutrogena, and the cell's other panel members) are canonical-channel-dominant. The skincare IL-gradient signal lives in Cell B vs. Cell C, not Cell A vs. Cell B as the standard prediction frames it. This is a substantive finding about the skincare substrate's category structure and is documented for the AIAS™ 1.0 synthesis: the IL-gradient model holds in cosmetics (the cultural-footprint cell is the high-IL cell as anticipated) but the canonical-channel pole shifts from prestige to mass under skincare's category structure.
@@ -220,6 +227,10 @@ The verdict matrix for **H_PhantomBrandPersistence** is:
 - **ABSENT** — zero off-panel reference-vocabulary brands have R$_{phantom}$ ≥ K.
 
 The construct's calibration validity is anchored to the v0.21 retrospective scoring: Glossier R$_{phantom}$ ≥ 6 is required under v1.6 measurement. Failure of the validity anchor triggers a pre-registration amendment to revisit K, not silent re-tuning post-hoc. The retrospective scoring (§4.4) confirms the validity anchor with margin.
+
+```{=latex}
+\Needspace{15\baselineskip}
+```
 
 ## 4.4 Retrospective application — v0.21
 
@@ -338,10 +349,6 @@ The v0.22 substrate is not specified in the present paper and is reserved for th
 **Conflict of interest.** The author is employed by Samsung Electronics America (Director, Corporate Brand Creative & Governance). The v1.6 methodology paper introduces no new panel; it scores the phase registries of v0.16 to v0.21 retrospectively. Correction (December 3, 2026): as first posted, this declaration stated that a per-phase ex-ante COI screen confirmed that no brand in the panel is Samsung-affiliated and that the screen carries forward from the empirical anchor phases; that statement was wrong. Four registries include brands with ties to the Samsung group, as the program's records state. Headphones (v0.19). AKG was replaced by Denon in the v0.19 headphones registry before the pre-registration lock, to avoid the appearance of a conflict of interest, because AKG belongs to Harman International, a subsidiary of Samsung Electronics since March 2017 (the acquisition was agreed in November 2016). Denon has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo (HARMAN press release, Business Wire, September 23, 2025). The v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026 (osf.io/ec6wh/v19/, ERRATUM_COI_2026-11-24.md). Fragrance (v0.18). The v0.18 records hold no brand-level conflict-of-interest screen. A screen of the 24 v0.18 brands, recorded in v0.63 DEVIATIONS Entry 0, item 5 (November 11, 2026), found one tie. Ellis Brooklyn (Cell B) was launched exclusively in Korea by Samsung C&T's fashion division through LABEL C (Asia Economy, December 28, 2022). Samsung C&T's fashion division later withdrew from LABEL C (Dealsite, March 17, 2025); whether the distribution continued is not established. This is a distribution relationship, not ownership. No tie was found for the other 23 brands in the sources checked, which is not a finding that they are unaffiliated (osf.io/ec6wh/v18/, ERRATUM_COI_2026-11-11.md). Kitchenware (v0.17). Hestan (American cell) also sells home appliances, including ranges, wall ovens, refrigeration and ventilation (Hestan, home.hestan.com and hestanappliances.com, read November 11, 2026). Home appliances are a Samsung Electronics product category. This was not noticed until November 10, 2026 (osf.io/ec6wh/v17/, ERRATUM_COI_2026-11-11.md). Skincare (v0.20). A screen recorded in v0.62 DEVIATIONS Entry 0, Part F (November 11, 2026) found that Iris, the Cheil-owned agency, with Cheil Brazil, Cheil Chile and Cheil UAE (Cheil Worldwide is a Samsung affiliate), was appointed lead search partner for Beiersdorf's skincare brands including Eucerin in Latin America, Brazil and MENAT in 2024 (lbbonline, December 19, 2024). This is an agency relationship, not ownership. Agency accounts change and are not fully public, so this screen is not exhaustive. None of these ties changes a result reported here. Apart from the AKG substitution, the author's affiliation played no role in registry construction, scoring, or the resulting verdicts. The employer has no role in the research program's methodology, pre-registration, scoring, or publication decisions.
 
 **Open data and pre-registration.** All pre-registrations, registries, scoring scripts, retrospective scoring outputs, and reference vocabularies are deposited at osf.io/ec6wh/methodology/v1_6/. The v1.6 pre-registration is locked at git commit, tag `v1.6-prereg-r1`. Reference vocabulary for the v0.21 retrospective Phantom scoring is at `methodology/v1_6/reference_vocabs/cosmetics_v021.json`.
-
-```{=latex}
-\widowpenalty=10000
-```
 
 # References
 
