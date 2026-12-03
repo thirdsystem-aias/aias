@@ -34,6 +34,8 @@ FILES = {
     "D16": "osf/methodology/v1_16/anchor/DEVIATIONS.md",
     "L16": "osf/methodology/v1_16/outputs/run_v1_16.log",
     "PA10": "papers/v1_10/v1_10_ssrn_paper_draft.md",
+    "S2": "osf/methodology/v1_14/outputs/stage2/stage2_v1_14.json",
+    "L2": "osf/methodology/v1_14/outputs/stage2/stage2_v1_14.log",
 }
 CACHE = {}
 
@@ -247,6 +249,36 @@ T("11 November 2026", "D16", "Pablo, Wed Nov 11, 2026, 11:22 pm")
 T("28.43%", "P16", "Samsung Electronics holds 28.43%")
 T("0.0001", "PA10", "0.0001 is the smallest value 10,000 draws can return")
 
+
+# ---------------- Addendum, 3 December 2026: v1.14 Stage 2 ----------------
+H3S = "H3_Retest_Reliability"
+J("0.848", "S2", f"{H3S}/rho")
+J("67", "S2", f"{H3S}/n", "int")
+J("0.0001", "S2", f"{H3S}/p_perm", "p")
+J("0.0001", "S2", f"{H3S}/p_shuffle", "p")
+J("0.724", "S2", f"{H3S}/ci90[0]")
+J("0.924", "S2", f"{H3S}/ci90[1]")
+J("110003", "S2", f"{H3S}/perm_seed", "int")
+J("110010", "S2", f"{H3S}/shuffle_seed", "int")
+J("10,000", "S2", f"{H3S}/shuffle_draws", "int")
+J("0.815", "S2", "descriptive_S1_retest/rho")
+J("61", "S2", "descriptive_S1_retest/n", "int")
+J("0.944", "S2", "descriptive_MNP_retest/rho")
+J("67", "S2", "descriptive_MNP_retest/n", "int")
+J("30", "S2", "probe_parity/t5_phase_b", "int")
+J("540", "S2", "t5_analysis_set/counts", "sum54")
+T("CONFIRMED", "S2", '"verdict": "CONFIRMED"')
+T("MARGINAL", "S2", '"GATE": "MARGINAL"')
+T("INACTIVE", "S2", '"Coverage": "INACTIVE"')
+T("6c2f748", "S2", '"git_blob": "6c2f748')
+T("e9da93c", "S2", '"git_blob": "e9da93c')
+T("v0.45-acquisition-locked", "S2", '"t5_ref": "v0.45-acquisition-locked"')
+T("3 December 2026", "S2", '"created_utc": "2026-12-03T14:28')
+T("14:28", "L2", "end 2026-12-03T14:28:15Z")
+T("0.05", "P14", "p_perm < 0.05")
+T("90%", "P14", "≥ 90% of its t5 S0 Phase B calls are answered")
+T("110003", "P14", "10,000, seed 110003, one-sided")
+T("110010", "P14", "10,000, seed 110010, one-sided")
 
 def check():
     rows, bad = [], []

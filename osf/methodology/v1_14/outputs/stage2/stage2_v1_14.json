@@ -1,0 +1,118 @@
+{
+  "phase": "v1.14",
+  "stage": "2",
+  "created_utc": "2026-12-03T14:28:15+00:00",
+  "dry_run": false,
+  "t5_ref": "v0.45-acquisition-locked",
+  "stage1_sha256": "4de97fea86fd7c74f990ba4bdecd43c19aa52afc60278676624374a164f68e2f",
+  "probe_parity": {
+    "t4_phase_b": 30,
+    "t5_phase_b": 30,
+    "identical": true
+  },
+  "inputs_read": {
+    "osf/v42/prereg/probes_v0_42.jsonl": {
+      "git_blob": "e9da93caaa5e2c4947dc268c6a0340e0279f014c",
+      "sha256": "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa",
+      "bytes": 57058,
+      "source": "git:v0.42-acquisition-locked"
+    },
+    "osf/v42/data/t4_raw.jsonl": {
+      "git_blob": "26de00942a0bc4f27c3506f1d5f7be895cd6a4aa",
+      "sha256": "f3109091f51af7899098d83a1d7b2080a26a06824caa5f6fc0486f3d6196d4bf",
+      "bytes": 5356607,
+      "source": "git:v0.42-acquisition-locked"
+    },
+    "t5:osf/v45/prereg/probes_v0_45.jsonl": {
+      "git_blob": "e9da93caaa5e2c4947dc268c6a0340e0279f014c",
+      "sha256": "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa",
+      "bytes": 57058,
+      "source": "git:v0.45-acquisition-locked"
+    },
+    "t5:osf/v45/data/t5_raw.jsonl": {
+      "git_blob": "6c2f74887c4d6c9fc4166d603fd37fa292fc5d51",
+      "sha256": "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3eb",
+      "bytes": 5354113,
+      "source": "git:v0.45-acquisition-locked"
+    }
+  },
+  "rank_table_t5_sha256": "64e4509e937b1866480c8eaec5b45dbf0e4fa15e354c003fd594426d2738cef8",
+  "t5_analysis_set": {
+    "excluded_call_ids": [],
+    "counts": {
+      "v0.19|S0|answered": 54,
+      "v0.19|S1|answered": 54,
+      "v0.20|S0|answered": 54,
+      "v0.20|S1|answered": 54,
+      "v0.21|S0|answered": 54,
+      "v0.21|S1|answered": 54,
+      "v0.22|S0|answered": 54,
+      "v0.22|S1|answered": 54,
+      "v0.23|S0|answered": 54,
+      "v0.23|S1|answered": 54
+    },
+    "calls_after_dedupe": 876,
+    "attempt_lines": 876
+  },
+  "models_t4": [
+    "claude-fable-5-2",
+    "gpt-6-astra",
+    "gemini-4-argon"
+  ],
+  "models_in_retest": [
+    "claude-fable-5-2",
+    "gpt-6-astra",
+    "gemini-4-argon"
+  ],
+  "H3_Retest_Reliability": {
+    "rho": 0.848378170515301,
+    "n": 67,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 12,
+      "v0.21": 13,
+      "v0.22": 14,
+      "v0.23": 17
+    },
+    "p_perm": 9.999000099990002e-05,
+    "perm_seed": 110003,
+    "p_shuffle": 9.999000099990002e-05,
+    "shuffle_seed": 110010,
+    "shuffle_draws": 10000,
+    "ci90": [
+      0.723902640452977,
+      0.9244102573752746
+    ],
+    "verdict": "CONFIRMED"
+  },
+  "descriptive_S1_retest": {
+    "rho": 0.8150365934797072,
+    "n": 61,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 10,
+      "v0.21": 14,
+      "v0.22": 14,
+      "v0.23": 12
+    }
+  },
+  "descriptive_MNP_retest": {
+    "rho": 0.9439514245679589,
+    "n": 67,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 12,
+      "v0.21": 13,
+      "v0.22": 14,
+      "v0.23": 17
+    }
+  },
+  "component_legs_completed_at_stage2": {},
+  "component_legs": {
+    "Coverage": "INACTIVE",
+    "Grounding": "INACTIVE",
+    "Sentiment": "INACTIVE"
+  },
+  "component_legs_pending": [],
+  "GATE": "MARGINAL"
+}

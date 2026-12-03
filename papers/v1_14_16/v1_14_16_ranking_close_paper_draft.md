@@ -38,6 +38,9 @@ ORCID: 0009-0003-8968-9990\\[20pt]
 
 Pre-registrations: \texttt{v1.14-prereg-r2} and \texttt{v1.16-prereg-r1} (each locked and deposited on OSF before its confirmatory run)\\
 Materials: OSF \texttt{ec6wh/methodology/v1\_14} and \texttt{ec6wh/methodology/v1\_16}\\
+\vspace{14pt}
+{\large \textbf{DRAFT}}\\[4pt]
+With a dated addendum of 3 December 2026 reporting v1.14 Stage 2\\
 
 \end{center}
 \end{titlepage}
@@ -271,6 +274,38 @@ All four waves had been analysed with other position statistics before v1.16 exi
 PREC pools one precedence per brand per wave over models; models that disagree on order lower its reliability, which H3 tested on the legacy panel only. The newest panel has a single wave in the archive, so its retest belongs to v1.14 Stage 2 and is reported for the record only. Each comparison rests on 52 to 71 rated brands, 8 to 18 per category, and roughly half of the 112 units are not rated at the legacy waves; the result is about brands named often enough to have a position. The every-wave rule has limited power for true correlations near 0.20 (§2.2). The H1 values at $t_2$ and $t_3$ would be lower under some sensitivities and higher under others (§3.6).
 
 Positions are among registry brands only; position in text is not visual prominence, and the lead-item rule relies on Markdown conventions. Five categories, US English, provider-default settings; Presence at $t_4$ rests on one recognition answer per model. The outside evidence that motivated PREC includes a study that is not peer-reviewed (Fishkin, 2026) and a paper checked from its abstract only (Boffa et al., 2026). The exploratory moderators (§4) rest on five categories and twenty cells, one of them the only small category.
+
+\newpage
+
+# Addendum, Thursday, December 3, 2026: v1.14 Stage 2 {-}
+
+This addendum is dated and adds to the paper above without changing it. Every value, verdict and figure in §§1 to 6 stands as first released. It reports the one confirmatory result the paper said was still to come: the $t_4 \rightarrow t_5$ retest of the modal position, which is v1.14's Stage 2. Stage 2 ran once, on 3 December 2026, earlier than the date §3.1 anticipated.
+
+**What Stage 2 pre-registered.** The v1.14 pre-registration, locked at tag `v1.14-prereg-r2`, states the test in its §6 as follows (symbols typeset).
+
+> **H3_Retest_Reliability** (PRIMARY, gate: reliability leg). Brand order by modal position holds over about three weeks beyond list composition. $\rho_w(R^*_{t4}, R^*_{t5})$, S0, units rated in both waves (categories with ≥ 5 such units); nulls (a) $R^*_{t5}$ permuted within substrate, 10,000, seed 110003, one-sided, and (b) within-answer order shuffle of both waves, 10,000, seed 110010, one-sided; bootstrap CI. **CONFIRMED iff ρ ≥ 0.50 and p_perm < 0.05 and p_shuffle < 0.05; FALSIFIED iff ρ < 0.30 or p_perm ≥ 0.05 or p_shuffle ≥ 0.05; MARGINAL otherwise; UNDETERMINED if n < 30.** (v1.10's H3, unchanged.)
+
+The same section requires $t_5$ to repeat the 30 category questions verbatim on the same three models, search off, three runs, and admits a model to the retest if it was retained at $t_4$ and at least 90% of its $t_5$ search-off calls were answered. The final gate (§8) is FAIL if "any of H1, H2, H3 or an active component leg" is FALSIFIED and PASS only if all are CONFIRMED and H4_S1 is not FALSIFIED. For the remaining case, "all CONFIRMED but H4_S1 FALSIFIED, or any MARGINAL", the verdict is MARGINAL, with the consequence "reported as is; options back to Pablo; no Paper B, no AIAS 3.0 calibration until a measure passes".
+
+**Data.** $t_5$ is study v0.45 (pre-registration tag `v0.45-prereg-r1`). Stage 2 read its answers from tag `v0.45-acquisition-locked`, and the raw answer file there is the same git blob (`6c2f748`) as the one at `v0.45-scored`. Its probe file is the same git blob as $t_4$'s (`e9da93c`), and the scorer's parity check found all 30 category questions identical. The three $t_4$ models (Claude Fable 5.2, GPT-6 Astra, Gemini 4 Argon) answered every one of the 540 category calls, 54 per category and condition, with search off and on; no call was excluded. All three models entered the retest, so H3 uses the full panel. Before computing anything, Stage 2 re-extracted the $t_4$ rank table from v0.42's acquisition-locked answers and checked it against the hash recorded by Stage 1, as §6 requires; the run completed at 14:28 UTC.
+
+\needspace{10\baselineskip}
+
+Table: v1.14 Stage 2, $t_4 \rightarrow t_5$ retest on the newest panel. One-sided $p$ for both nulls; 90% bootstrap interval. The two descriptive rows are printed by the scorer and carry no verdict.
+
+| Test | $\rho_w$ | $n$ | $p$ | 90% interval | Verdict |
+|:-----------------------------|:-----:|:---:|:--------------|:------------------:|:----------:|
+| H3 Retest, search off (gate) | 0.848 | 67 | perm 0.0001; shuffle 0.0001 | [0.724, 0.924] | CONFIRMED |
+| Retest, search on (descriptive) | 0.815 | 61 | | | |
+| Retest of MNP, search off (descriptive) | 0.944 | 67 | | | |
+
+**H3 is CONFIRMED.** On the newest panel the brand order by modal position held from $t_4$ to $t_5$ at $\rho_w$ = 0.848 over 67 units. Both nulls returned the smallest $p$ that 10,000 draws can give. The shuffle null keeps the brands each answer names and moves only their order, and it never reached the observed value, so the retest reflects the order itself and goes beyond list composition. The value is close to the modal position's archived $t_1 \rightarrow t_2$ calibration value of 0.858. The component legs for Coverage, Grounding and Sentiment were INACTIVE, as at Stage 1, and none is PENDING.
+
+**The final v1.14 gate is MARGINAL.** The scorer printed GATE: MARGINAL. No leg was FALSIFIED, so the gate cannot FAIL; H1 (0.369) and H4_S1 (0.496) were MARGINAL at Stage 1, so it cannot PASS. With H2 and H3 CONFIRMED, the gate falls in the MARGINAL row quoted above.
+
+**What this changes in the paper.** No verdict changes. Stage 1's interim MARGINAL becomes v1.14's final gate. The v1.16 gate and its consequence (§3.5) are untouched: Ranking is reported as part of Presence, and there is no further Ranking redesign. The consequence clause had already ruled out that a later wave could turn the verdict into a pass (§2.3), and this one does not try to. What Stage 2 adds is the newest-panel retest that §6 named as missing. The reading in §5, that where a brand sits among co-named brands is a stable property of AI answers, now rests on both panels: precedence held its order at 0.893 on the legacy panel and the modal position held its order at 0.848 on the newest one. The shortfall stays where the paper located it, in separability from Presence, which Stage 2 does not test.
+
+**Files.** The Stage 2 outputs (`stage2_v1_14.json`, the hashed $t_5$ rank table `rank_table_t5_v1_14.csv` and the run log) are in `osf/methodology/v1_14/outputs/stage2/` on branch `v1.14` (commit `c3b73d1`). Every number in this addendum is read from that JSON file or from the Stage 1 and calibration files already cited, and is listed in `NUMBERS_PROVENANCE.md`.
 
 # Declarations {-}
 
