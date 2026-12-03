@@ -1,0 +1,282 @@
+{
+ "phase": "v1.29",
+ "draft": "r1",
+ "network": false,
+ "max_calls": {
+  "author": 15,
+  "checker": 15,
+  "same": 5
+ },
+ "max_calls_total": 35,
+ "worst_case_usd_all_calls_at_cap": 6.0144,
+ "runs": {
+  "scripted_failures_void": {
+   "status": "failed",
+   "rounds": {
+    "v0.19": 2,
+    "v0.20": 2,
+    "v0.21": 2,
+    "v0.22": 3
+   },
+   "calls": {
+    "author": 9,
+    "checker": 8,
+    "same": 0
+   },
+   "spend_usd": 0.060322,
+   "open_slots": {
+    "v0.19": [],
+    "v0.20": [],
+    "v0.21": [],
+    "v0.22": [
+     "why|A"
+    ]
+   },
+   "per_round": {
+    "v0.19": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 11,
+      "fails": {
+       "why|A": [
+        2
+       ],
+       "when|B": [
+        5
+       ]
+      }
+     },
+     {
+      "round": 2,
+      "requested": 3,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 3,
+      "fails": {}
+     }
+    ],
+    "v0.20": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": false,
+      "checker_readable": null,
+      "accepted": 0,
+      "fails": {}
+     },
+     {
+      "round": 2,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 14,
+      "fails": {}
+     }
+    ],
+    "v0.21": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": false,
+      "accepted": 0,
+      "fails": {}
+     },
+     {
+      "round": 2,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 14,
+      "fails": {}
+     }
+    ],
+    "v0.22": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 13,
+      "fails": {
+       "why|A": [
+        5,
+        7
+       ]
+      }
+     },
+     {
+      "round": 2,
+      "requested": 1,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 0,
+      "fails": {
+       "why|A": [
+        5,
+        7
+       ]
+      }
+     },
+     {
+      "round": 3,
+      "requested": 1,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 0,
+      "fails": {
+       "why|A": [
+        5,
+        7
+       ]
+      }
+     }
+    ]
+   },
+   "mc_setrules_agreement": {
+    "n": 122,
+    "share_agree": 0.9672131147540983,
+    "kappa": 0.0
+   },
+   "void": "set building failed (section 4.4 (a)): the study is VOID before collection; record to Pablo",
+   "ceps": 0,
+   "same_situation_flagged": null
+  },
+  "scripted_failures_complete": {
+   "status": "complete",
+   "rounds": {
+    "v0.19": 2,
+    "v0.20": 2,
+    "v0.21": 2,
+    "v0.22": 2,
+    "v0.23": 1
+   },
+   "calls": {
+    "author": 9,
+    "checker": 8,
+    "same": 5
+   },
+   "spend_usd": 0.087116,
+   "open_slots": {
+    "v0.19": [],
+    "v0.20": [],
+    "v0.21": [],
+    "v0.22": [],
+    "v0.23": []
+   },
+   "per_round": {
+    "v0.19": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 11,
+      "fails": {
+       "why|A": [
+        2
+       ],
+       "when|B": [
+        5
+       ]
+      }
+     },
+     {
+      "round": 2,
+      "requested": 3,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 3,
+      "fails": {}
+     }
+    ],
+    "v0.20": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": false,
+      "checker_readable": null,
+      "accepted": 0,
+      "fails": {}
+     },
+     {
+      "round": 2,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 14,
+      "fails": {}
+     }
+    ],
+    "v0.21": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": false,
+      "accepted": 0,
+      "fails": {}
+     },
+     {
+      "round": 2,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 14,
+      "fails": {}
+     }
+    ],
+    "v0.22": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 13,
+      "fails": {
+       "why|A": [
+        5,
+        7
+       ]
+      }
+     },
+     {
+      "round": 2,
+      "requested": 1,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 1,
+      "fails": {}
+     }
+    ],
+    "v0.23": [
+     {
+      "round": 1,
+      "requested": 14,
+      "author_reply_readable": true,
+      "checker_readable": true,
+      "accepted": 14,
+      "fails": {}
+     }
+    ]
+   },
+   "mc_setrules_agreement": {
+    "n": 148,
+    "share_agree": 0.9864864864864865,
+    "kappa": 0.0
+   },
+   "void": null,
+   "ceps": 70,
+   "same_situation_flagged": [
+    "SB-AU-WHY-A",
+    "SB-CO-WHILE-B",
+    "SB-HP-WHERE-B",
+    "SB-SK-WHILE-B",
+    "SB-SP-WHY-B"
+   ]
+  }
+ }
+}

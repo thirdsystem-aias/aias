@@ -1,7 +1,9 @@
 {
  "phase": "v1.29 (proposed)",
- "draft": "r0",
+ "draft": "r1",
  "label": "ESTIMATE",
+ "pause_minus_high_usd": 1.47,
+ "construction_calls_max": 35,
  "nf_arm_not_chosen": {
   "model": "gpt-6.2-astra",
   "calls": 435,
@@ -10,8 +12,8 @@
  },
  "variant_without_P0_not_chosen": {
   "calls_per_model": 225,
-  "central_usd": 15.43,
-  "high_usd": 26.03
+  "central_usd": 15.5,
+  "high_usd": 26.97
  },
  "runtime_hours_estimate": 2.63,
  "runtime_basis": "Paper A's slowest model: 1.36 hours for 225 calls (v1.26 section 6.2)",
@@ -51,7 +53,7 @@
   {
    "step": "author_gpt-6.2-sol",
    "central_usd": 0.15,
-   "worst_usd": 2.53,
+   "worst_usd": 2.58,
    "assumption": {
     "price": [
      2.0,
@@ -66,7 +68,7 @@
   {
    "step": "checker_claude-sonnet-5-5",
    "central_usd": 0.11,
-   "worst_usd": 2.55,
+   "worst_usd": 2.58,
    "assumption": {
     "price": [
      2.0,
@@ -77,24 +79,39 @@
     "tokens_in": 3000,
     "tokens_out_central": 1500
    }
+  },
+  {
+   "step": "same_situation_claude-sonnet-5-5",
+   "central_usd": 0.07,
+   "worst_usd": 0.86,
+   "assumption": {
+    "price": [
+     2.0,
+     10.0
+    ],
+    "calls_central": 5,
+    "calls_max": 5,
+    "tokens_in": 2000,
+    "tokens_out_central": 1000
+   }
   }
  ],
  "total": {
-  "central_usd": 29.59,
-  "high_usd": 45.59,
-  "worst_usd": 790.97,
+  "central_usd": 29.66,
+  "high_usd": 46.53,
+  "worst_usd": 791.91,
   "note": "high = collection high + construction worst (every construction call at the output cap)"
  },
  "cap_usd": 50.0,
- "pause_usd": 45.0,
+ "pause_usd": 48.0,
  "worst_usd_per_call": {
   "claude-fable-5-2": 0.657,
   "gpt-6-astra": 0.8212,
   "gemini-4-argon": 0.3285
  },
  "guard_if_every_call_at_cap": {
-  "construction_reserved_usd": 5.08,
-  "pause_after_calls": 66,
-  "stop_after_calls": 74
+  "construction_reserved_usd": 6.02,
+  "pause_after_calls": 69,
+  "stop_after_calls": 72
  }
 }

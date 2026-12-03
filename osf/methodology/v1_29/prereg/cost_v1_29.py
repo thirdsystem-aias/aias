@@ -1,4 +1,4 @@
-"""v1.29 (proposed) cost estimate: Coverage situation-set sensitivity, #32b. DRAFT r0.
+"""v1.29 (proposed) cost estimate: Coverage situation-set sensitivity, #32b. DRAFT r1 (r0 at commit 44291c5).
 
 Every number is an estimate. It is built from v1.26's locked cost record
 (prereg/cost_v1_26.json at tag v1.26-prereg-r1), which measured Paper A's
@@ -10,8 +10,9 @@ Design priced (section 6 of the draft):
   per model and run: 70 CEP probes of Paper A's set (arm P0) + 70 CEP probes of
   the parallel set (arm P1) + 5 situation-free controls (C0, shared) = 145 probes
   3 runs -> 435 calls per model, 1,305 calls in all
-  set construction (before the lock): author model gpt-6.2-sol, checker
-  claude-sonnet-5-5, one call per category each, at most 2 regenerations
+  set building (after the lock tag and the OSF anchor, before any collection call; section 3.1): author model
+  gpt-6.2-sol and checker claude-sonnet-5-5, at most 3 rounds per category of one author call and one checker call
+  (15 + 15 calls at most), then at most 5 same-situation calls by the checker model: 35 calls at most (r1, B2)
 
 Usage: python3 -I cost_v1_29.py <cost_v1_26.json> <out.json>
 """
@@ -37,9 +38,12 @@ CONSTRUCTION = {
                            "tokens_in": 2500, "tokens_out_central": 2500},
     "checker_claude-sonnet-5-5": {"price": (2.0, 10.0), "calls_central": 5, "calls_max": 15,
                                   "tokens_in": 3000, "tokens_out_central": 1500},
+    "same_situation_claude-sonnet-5-5": {"price": (2.0, 10.0), "calls_central": 5, "calls_max": 5,
+                                         "tokens_in": 2000, "tokens_out_central": 1000},
 }
+CONSTRUCTION_WORST_IN = 4000                      # the set builder's guard reserve per request (r1)
 CAP_USD = 50.0
-PAUSE_USD = 45.0
+PAUSE_USD = 48.0                                  # r1 (review S9): above the high estimate, below the hard stop
 
 
 def usd(price, tin, tout):
@@ -63,7 +67,7 @@ def main(src, out_path):
     cons = []
     for name, c in CONSTRUCTION.items():
         central = c["calls_central"] * usd(c["price"], c["tokens_in"], c["tokens_out_central"])
-        worst = c["calls_max"] * usd(c["price"], c["tokens_in"], WORST_OUT)
+        worst = c["calls_max"] * usd(c["price"], CONSTRUCTION_WORST_IN, WORST_OUT)
         cons.append({"step": name, "central_usd": round(central, 2), "worst_usd": round(worst, 2),
                      "assumption": c})
     coll_c = sum(t["central_usd"] for t in table)
@@ -95,7 +99,9 @@ def main(src, out_path):
     no_p0 = {"calls_per_model": calls_no_p0,
              "central_usd": round(sum(rows[m]["mean_usd_per_call"] * calls_no_p0 for m in PANEL) + cons_c, 2),
              "high_usd": round(sum(rows[m]["p90_usd_per_call"] * calls_no_p0 * RESEND_FACTOR_HIGH for m in PANEL) + cons_w, 2)}
-    out = {"phase": "v1.29 (proposed)", "draft": "r0", "label": "ESTIMATE",
+    out = {"phase": "v1.29 (proposed)", "draft": "r1", "label": "ESTIMATE",
+           "pause_minus_high_usd": round(PAUSE_USD - (coll_h + cons_w), 2),
+           "construction_calls_max": sum(c["calls_max"] for c in CONSTRUCTION.values()),
            "nf_arm_not_chosen": nf_arm,
            "variant_without_P0_not_chosen": no_p0,
            "runtime_hours_estimate": round(1.36 * CALLS_PER_MODEL / 225, 2),

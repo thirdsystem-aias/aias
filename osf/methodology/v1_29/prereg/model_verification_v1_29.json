@@ -1,0 +1,27 @@
+{
+ "phase": "v1.29",
+ "draft": "r1",
+ "read_by": "lane C4b of the control chat (web fetch, public vendor pages; no API call, no key)",
+ "read_ct": "Thu 2026-12-03, between 4:37 pm (clock read 16:37:42 CST) and 4:39 pm CT (clock read 16:39:15 CST)",
+ "models": {
+  "claude-sonnet-5-5": {
+   "role": "rule checker and same-situation check (set building)",
+   "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview.md",
+   "quoted": ["Model ID: `claude-sonnet-5-5`", "Input pricing: $2 / MTok · Output pricing: $10 / MTok", "Status | Active (latest)", "Released | September 28, 2026", "Retirement | Not sooner than September 28, 2027", "Setting `temperature`, `top_p`, or `top_k` returns a 400 error.", "Adaptive thinking is on by default.", "Default effort | `high`", "Training data cutoff | Jun 2026"],
+   "price_usd_per_1m": [2.0, 10.0],
+   "available": true,
+   "note": "Matches the program price list of Nov 10 (CLAUDE.md). Provider defaults are used: no temperature, top-p, top-k or effort parameter is sent (Paper A's call function), so adaptive thinking runs at the default effort and its tokens are billed as output."
+  },
+  "gpt-6.2-sol": {
+   "role": "set author",
+   "url": "https://developers.openai.com/api/docs/pricing?no_head=1",
+   "quoted": ["| gpt-6.2-sol   | $2.00  | $10.00  | $0.10        | $2.50     | $5.00          |"],
+   "price_usd_per_1m": [2.0, 10.0],
+   "available": true,
+   "note": "Standard tier row of the pricing page; no deprecation date is listed for gpt-6.2-sol. A model page naming the ID with a release date or snapshot was not found in this read (the pricing page names it only as a row label); the v1.26 record holds the changelog line 'Nov 17 [2026]: Released GPT-6.2 Astra and GPT-6.2 Sol.' The coordinator's availability record within 48 hours before set building re-reads both."
+  },
+  "N3": {
+   "note": "Not re-read here. Claude Fable 5.2 ($8 / $40) is listed on the Sonnet 5.5 page's comparison table read above; GPT-6 Astra ($10.00 / $50.00) is on the OpenAI pricing page read above; Gemini 4 Argon is as in the v1.26 record (prereg/model_verification_v1_26.json at tag v1.26-prereg-r1). The availability record (data/availability_v1_29.json) re-reads all three within 48 hours before the first collection call (section 3.2)."
+  }
+ }
+}

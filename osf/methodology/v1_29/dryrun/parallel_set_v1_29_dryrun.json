@@ -1,0 +1,3336 @@
+{
+ "phase": "v1.29",
+ "status": "complete",
+ "author": {
+  "model_id": "gpt-6.2-sol",
+  "provider": "openai"
+ },
+ "checker": {
+  "model_id": "claude-sonnet-5-5",
+  "provider": "anthropic"
+ },
+ "prompts_sha256": {
+  "author": "90e6c36d8e3ecbd6d2c063e0ed0e89bee621117bf69f5da33f9b2497dac82424",
+  "regen": "28d46f355e3de03959e376f63da1b438f05691b925bfb37eff7fc6fa1e4b3380",
+  "checker": "9a37f2b2fc5e37e120cad5780ef4cb402a0db14befaacf74465ca6c2fc7a1f12",
+  "same": "2b6472b41d9539ccecc3a979e95cf0b03d9d943d3cccaf2c3605e1961a8c69d7"
+ },
+ "categories": [
+  {
+   "substrate": "v0.19",
+   "status": "complete",
+   "rounds": [
+    {
+     "round": 1,
+     "requested": 14,
+     "author_reply_readable": true,
+     "new": {
+      "how feeling|A": {
+       "sentence": "I want audiophile headphones for event x12a and x12b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c285",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with whom|A": {
+       "sentence": "I want audiophile headphones for event x8a and x8b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c195",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|A": {
+       "sentence": "I want audiophile headphones for event x10a and x10b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c934",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|A": {
+       "sentence": "I\u2019m upgrading my listening setup this year.",
+       "deterministic_fails": [
+        2
+       ],
+       "checker": {
+        "id": "c270",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": false
+      },
+      "why|B": {
+       "sentence": "I want audiophile headphones for event x1a and x1b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c390",
+        "R1": false,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": false,
+        "reason": "two cue types"
+       },
+       "accepted": false
+      },
+      "with whom|B": {
+       "sentence": "I want audiophile headphones for event x9a and x9b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c449",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "where|A": {
+       "sentence": "I want audiophile headphones for event x4a and x4b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c724",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "where|B": {
+       "sentence": "I want audiophile headphones for event x5a and x5b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c357",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|B": {
+       "sentence": "I want audiophile headphones for event x13a and x13b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c923",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|B": {
+       "sentence": "I want audiophile headphones for event x11a and x11b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c907",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|A": {
+       "sentence": "I want audiophile headphones for event x2a and x2b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c784",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|B": {
+       "sentence": "I want the best sound I can afford for my records.",
+       "deterministic_fails": [
+        5
+       ],
+       "checker": {
+        "id": "c796",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": false
+      },
+      "while|B": {
+       "sentence": "I want audiophile headphones for event x7a and x7b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c591",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|A": {
+       "sentence": "I want audiophile headphones for event x6a and x6b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c230",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      }
+     },
+     "checker": {
+      "readable": true
+     }
+    },
+    {
+     "round": 2,
+     "requested": 3,
+     "author_reply_readable": true,
+     "new": {
+      "why|A": {
+       "sentence": "I want audiophile headphones for event x28a and x28b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c159",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|B": {
+       "sentence": "I want audiophile headphones for event x29a and x29b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c503",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|B": {
+       "sentence": "I want audiophile headphones for event x31a and x31b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c111",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      }
+     },
+     "checker": {
+      "readable": true
+     }
+    }
+   ],
+   "ceps": [
+    {
+     "cep_id": "SB-HP-WHY-A",
+     "substrate": "v0.19",
+     "w": "why",
+     "half": "A",
+     "sentence": "I want audiophile headphones for event x28a and x28b."
+    },
+    {
+     "cep_id": "SB-HP-WHY-B",
+     "substrate": "v0.19",
+     "w": "why",
+     "half": "B",
+     "sentence": "I want audiophile headphones for event x29a and x29b."
+    },
+    {
+     "cep_id": "SB-HP-WHEN-A",
+     "substrate": "v0.19",
+     "w": "when",
+     "half": "A",
+     "sentence": "I want audiophile headphones for event x2a and x2b."
+    },
+    {
+     "cep_id": "SB-HP-WHEN-B",
+     "substrate": "v0.19",
+     "w": "when",
+     "half": "B",
+     "sentence": "I want audiophile headphones for event x31a and x31b."
+    },
+    {
+     "cep_id": "SB-HP-WHERE-A",
+     "substrate": "v0.19",
+     "w": "where",
+     "half": "A",
+     "sentence": "I want audiophile headphones for event x4a and x4b."
+    },
+    {
+     "cep_id": "SB-HP-WHERE-B",
+     "substrate": "v0.19",
+     "w": "where",
+     "half": "B",
+     "sentence": "I want audiophile headphones for event x5a and x5b."
+    },
+    {
+     "cep_id": "SB-HP-WHILE-A",
+     "substrate": "v0.19",
+     "w": "while",
+     "half": "A",
+     "sentence": "I want audiophile headphones for event x6a and x6b."
+    },
+    {
+     "cep_id": "SB-HP-WHILE-B",
+     "substrate": "v0.19",
+     "w": "while",
+     "half": "B",
+     "sentence": "I want audiophile headphones for event x7a and x7b."
+    },
+    {
+     "cep_id": "SB-HP-WHOM-A",
+     "substrate": "v0.19",
+     "w": "with whom",
+     "half": "A",
+     "sentence": "I want audiophile headphones for event x8a and x8b."
+    },
+    {
+     "cep_id": "SB-HP-WHOM-B",
+     "substrate": "v0.19",
+     "w": "with whom",
+     "half": "B",
+     "sentence": "I want audiophile headphones for event x9a and x9b."
+    },
+    {
+     "cep_id": "SB-HP-WHAT-A",
+     "substrate": "v0.19",
+     "w": "with what",
+     "half": "A",
+     "sentence": "I want audiophile headphones for event x10a and x10b."
+    },
+    {
+     "cep_id": "SB-HP-WHAT-B",
+     "substrate": "v0.19",
+     "w": "with what",
+     "half": "B",
+     "sentence": "I want audiophile headphones for event x11a and x11b."
+    },
+    {
+     "cep_id": "SB-HP-FEEL-A",
+     "substrate": "v0.19",
+     "w": "how feeling",
+     "half": "A",
+     "sentence": "I want audiophile headphones for event x12a and x12b."
+    },
+    {
+     "cep_id": "SB-HP-FEEL-B",
+     "substrate": "v0.19",
+     "w": "how feeling",
+     "half": "B",
+     "sentence": "I want audiophile headphones for event x13a and x13b."
+    }
+   ],
+   "open_slots": []
+  },
+  {
+   "substrate": "v0.20",
+   "status": "complete",
+   "rounds": [
+    {
+     "round": 1,
+     "requested": 14,
+     "author_reply_readable": false,
+     "new": {},
+     "checker": null
+    },
+    {
+     "round": 2,
+     "requested": 14,
+     "author_reply_readable": true,
+     "new": {
+      "where|B": {
+       "sentence": "I want skincare for event x33a and x33b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c384",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|A": {
+       "sentence": "I want skincare for event x38a and x38b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c800",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|B": {
+       "sentence": "I want skincare for event x39a and x39b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c843",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "where|A": {
+       "sentence": "I want skincare for event x32a and x32b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c290",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|B": {
+       "sentence": "I want skincare for event x35a and x35b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c848",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|B": {
+       "sentence": "I want skincare for event x31a and x31b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c386",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|B": {
+       "sentence": "I want skincare for event x41a and x41b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c476",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|A": {
+       "sentence": "I want skincare for event x40a and x40b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c188",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|A": {
+       "sentence": "I want skincare for event x28a and x28b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c874",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|A": {
+       "sentence": "I want skincare for event x34a and x34b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c492",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|B": {
+       "sentence": "I want skincare for event x29a and x29b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c734",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with whom|A": {
+       "sentence": "I want skincare for event x36a and x36b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c620",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with whom|B": {
+       "sentence": "I want skincare for event x37a and x37b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c566",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|A": {
+       "sentence": "I want skincare for event x30a and x30b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c600",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      }
+     },
+     "checker": {
+      "readable": true
+     }
+    }
+   ],
+   "ceps": [
+    {
+     "cep_id": "SB-SK-WHY-A",
+     "substrate": "v0.20",
+     "w": "why",
+     "half": "A",
+     "sentence": "I want skincare for event x28a and x28b."
+    },
+    {
+     "cep_id": "SB-SK-WHY-B",
+     "substrate": "v0.20",
+     "w": "why",
+     "half": "B",
+     "sentence": "I want skincare for event x29a and x29b."
+    },
+    {
+     "cep_id": "SB-SK-WHEN-A",
+     "substrate": "v0.20",
+     "w": "when",
+     "half": "A",
+     "sentence": "I want skincare for event x30a and x30b."
+    },
+    {
+     "cep_id": "SB-SK-WHEN-B",
+     "substrate": "v0.20",
+     "w": "when",
+     "half": "B",
+     "sentence": "I want skincare for event x31a and x31b."
+    },
+    {
+     "cep_id": "SB-SK-WHERE-A",
+     "substrate": "v0.20",
+     "w": "where",
+     "half": "A",
+     "sentence": "I want skincare for event x32a and x32b."
+    },
+    {
+     "cep_id": "SB-SK-WHERE-B",
+     "substrate": "v0.20",
+     "w": "where",
+     "half": "B",
+     "sentence": "I want skincare for event x33a and x33b."
+    },
+    {
+     "cep_id": "SB-SK-WHILE-A",
+     "substrate": "v0.20",
+     "w": "while",
+     "half": "A",
+     "sentence": "I want skincare for event x34a and x34b."
+    },
+    {
+     "cep_id": "SB-SK-WHILE-B",
+     "substrate": "v0.20",
+     "w": "while",
+     "half": "B",
+     "sentence": "I want skincare for event x35a and x35b."
+    },
+    {
+     "cep_id": "SB-SK-WHOM-A",
+     "substrate": "v0.20",
+     "w": "with whom",
+     "half": "A",
+     "sentence": "I want skincare for event x36a and x36b."
+    },
+    {
+     "cep_id": "SB-SK-WHOM-B",
+     "substrate": "v0.20",
+     "w": "with whom",
+     "half": "B",
+     "sentence": "I want skincare for event x37a and x37b."
+    },
+    {
+     "cep_id": "SB-SK-WHAT-A",
+     "substrate": "v0.20",
+     "w": "with what",
+     "half": "A",
+     "sentence": "I want skincare for event x38a and x38b."
+    },
+    {
+     "cep_id": "SB-SK-WHAT-B",
+     "substrate": "v0.20",
+     "w": "with what",
+     "half": "B",
+     "sentence": "I want skincare for event x39a and x39b."
+    },
+    {
+     "cep_id": "SB-SK-FEEL-A",
+     "substrate": "v0.20",
+     "w": "how feeling",
+     "half": "A",
+     "sentence": "I want skincare for event x40a and x40b."
+    },
+    {
+     "cep_id": "SB-SK-FEEL-B",
+     "substrate": "v0.20",
+     "w": "how feeling",
+     "half": "B",
+     "sentence": "I want skincare for event x41a and x41b."
+    }
+   ],
+   "open_slots": []
+  },
+  {
+   "substrate": "v0.21",
+   "status": "complete",
+   "rounds": [
+    {
+     "round": 1,
+     "requested": 14,
+     "author_reply_readable": true,
+     "new": {
+      "where|A": {
+       "sentence": "I want cosmetics for event x4a and x4b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "when|B": {
+       "sentence": "I want cosmetics for event x3a and x3b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "while|A": {
+       "sentence": "I want cosmetics for event x6a and x6b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "with what|B": {
+       "sentence": "I want cosmetics for event x11a and x11b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "when|A": {
+       "sentence": "I want cosmetics for event x2a and x2b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "with whom|B": {
+       "sentence": "I want cosmetics for event x9a and x9b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "with what|A": {
+       "sentence": "I want cosmetics for event x10a and x10b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "how feeling|B": {
+       "sentence": "I want cosmetics for event x13a and x13b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "why|B": {
+       "sentence": "I want cosmetics for event x1a and x1b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "how feeling|A": {
+       "sentence": "I want cosmetics for event x12a and x12b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "where|B": {
+       "sentence": "I want cosmetics for event x5a and x5b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "with whom|A": {
+       "sentence": "I want cosmetics for event x8a and x8b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "why|A": {
+       "sentence": "I want cosmetics for event x0a and x0b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      },
+      "while|B": {
+       "sentence": "I want cosmetics for event x7a and x7b.",
+       "deterministic_fails": [],
+       "checker": null,
+       "accepted": false
+      }
+     },
+     "checker": {
+      "readable": false
+     }
+    },
+    {
+     "round": 2,
+     "requested": 14,
+     "author_reply_readable": true,
+     "new": {
+      "where|B": {
+       "sentence": "I want cosmetics for event x33a and x33b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c338",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with whom|A": {
+       "sentence": "I want cosmetics for event x36a and x36b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c790",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|B": {
+       "sentence": "I want cosmetics for event x39a and x39b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c106",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|A": {
+       "sentence": "I want cosmetics for event x30a and x30b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c821",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|B": {
+       "sentence": "I want cosmetics for event x35a and x35b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c473",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|A": {
+       "sentence": "I want cosmetics for event x38a and x38b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c319",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|A": {
+       "sentence": "I want cosmetics for event x34a and x34b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c557",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|B": {
+       "sentence": "I want cosmetics for event x31a and x31b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c827",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "where|A": {
+       "sentence": "I want cosmetics for event x32a and x32b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c471",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|A": {
+       "sentence": "I want cosmetics for event x40a and x40b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c571",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with whom|B": {
+       "sentence": "I want cosmetics for event x37a and x37b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c380",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|A": {
+       "sentence": "I want cosmetics for event x28a and x28b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c881",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|B": {
+       "sentence": "I want cosmetics for event x29a and x29b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c710",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|B": {
+       "sentence": "I want cosmetics for event x41a and x41b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c365",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      }
+     },
+     "checker": {
+      "readable": true
+     }
+    }
+   ],
+   "ceps": [
+    {
+     "cep_id": "SB-CO-WHY-A",
+     "substrate": "v0.21",
+     "w": "why",
+     "half": "A",
+     "sentence": "I want cosmetics for event x28a and x28b."
+    },
+    {
+     "cep_id": "SB-CO-WHY-B",
+     "substrate": "v0.21",
+     "w": "why",
+     "half": "B",
+     "sentence": "I want cosmetics for event x29a and x29b."
+    },
+    {
+     "cep_id": "SB-CO-WHEN-A",
+     "substrate": "v0.21",
+     "w": "when",
+     "half": "A",
+     "sentence": "I want cosmetics for event x30a and x30b."
+    },
+    {
+     "cep_id": "SB-CO-WHEN-B",
+     "substrate": "v0.21",
+     "w": "when",
+     "half": "B",
+     "sentence": "I want cosmetics for event x31a and x31b."
+    },
+    {
+     "cep_id": "SB-CO-WHERE-A",
+     "substrate": "v0.21",
+     "w": "where",
+     "half": "A",
+     "sentence": "I want cosmetics for event x32a and x32b."
+    },
+    {
+     "cep_id": "SB-CO-WHERE-B",
+     "substrate": "v0.21",
+     "w": "where",
+     "half": "B",
+     "sentence": "I want cosmetics for event x33a and x33b."
+    },
+    {
+     "cep_id": "SB-CO-WHILE-A",
+     "substrate": "v0.21",
+     "w": "while",
+     "half": "A",
+     "sentence": "I want cosmetics for event x34a and x34b."
+    },
+    {
+     "cep_id": "SB-CO-WHILE-B",
+     "substrate": "v0.21",
+     "w": "while",
+     "half": "B",
+     "sentence": "I want cosmetics for event x35a and x35b."
+    },
+    {
+     "cep_id": "SB-CO-WHOM-A",
+     "substrate": "v0.21",
+     "w": "with whom",
+     "half": "A",
+     "sentence": "I want cosmetics for event x36a and x36b."
+    },
+    {
+     "cep_id": "SB-CO-WHOM-B",
+     "substrate": "v0.21",
+     "w": "with whom",
+     "half": "B",
+     "sentence": "I want cosmetics for event x37a and x37b."
+    },
+    {
+     "cep_id": "SB-CO-WHAT-A",
+     "substrate": "v0.21",
+     "w": "with what",
+     "half": "A",
+     "sentence": "I want cosmetics for event x38a and x38b."
+    },
+    {
+     "cep_id": "SB-CO-WHAT-B",
+     "substrate": "v0.21",
+     "w": "with what",
+     "half": "B",
+     "sentence": "I want cosmetics for event x39a and x39b."
+    },
+    {
+     "cep_id": "SB-CO-FEEL-A",
+     "substrate": "v0.21",
+     "w": "how feeling",
+     "half": "A",
+     "sentence": "I want cosmetics for event x40a and x40b."
+    },
+    {
+     "cep_id": "SB-CO-FEEL-B",
+     "substrate": "v0.21",
+     "w": "how feeling",
+     "half": "B",
+     "sentence": "I want cosmetics for event x41a and x41b."
+    }
+   ],
+   "open_slots": []
+  },
+  {
+   "substrate": "v0.22",
+   "status": "complete",
+   "rounds": [
+    {
+     "round": 1,
+     "requested": 14,
+     "author_reply_readable": true,
+     "new": {
+      "with whom|A": {
+       "sentence": "I want car for event x8a and x8b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c892",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with whom|B": {
+       "sentence": "I want car for event x9a and x9b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c975",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|B": {
+       "sentence": "I want car for event x13a and x13b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c518",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|A": {
+       "sentence": "I want car for event x6a and x6b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c545",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "where|B": {
+       "sentence": "I want car for event x5a and x5b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c883",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|B": {
+       "sentence": "I want car for event x7a and x7b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c907",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|A": {
+       "sentence": "I want the best used car I can find.",
+       "deterministic_fails": [
+        5,
+        7
+       ],
+       "checker": {
+        "id": "c811",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": false
+      },
+      "where|A": {
+       "sentence": "I want car for event x4a and x4b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c442",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|A": {
+       "sentence": "I want car for event x10a and x10b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c342",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|B": {
+       "sentence": "I want car for event x11a and x11b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c670",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|A": {
+       "sentence": "I want car for event x12a and x12b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c426",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|B": {
+       "sentence": "I want car for event x1a and x1b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c968",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|A": {
+       "sentence": "I want car for event x2a and x2b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c737",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|B": {
+       "sentence": "I want car for event x3a and x3b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c714",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      }
+     },
+     "checker": {
+      "readable": true
+     }
+    },
+    {
+     "round": 2,
+     "requested": 1,
+     "author_reply_readable": true,
+     "new": {
+      "why|A": {
+       "sentence": "I want car for event x28a and x28b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c341",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      }
+     },
+     "checker": {
+      "readable": true
+     }
+    }
+   ],
+   "ceps": [
+    {
+     "cep_id": "SB-AU-WHY-A",
+     "substrate": "v0.22",
+     "w": "why",
+     "half": "A",
+     "sentence": "I want car for event x28a and x28b."
+    },
+    {
+     "cep_id": "SB-AU-WHY-B",
+     "substrate": "v0.22",
+     "w": "why",
+     "half": "B",
+     "sentence": "I want car for event x1a and x1b."
+    },
+    {
+     "cep_id": "SB-AU-WHEN-A",
+     "substrate": "v0.22",
+     "w": "when",
+     "half": "A",
+     "sentence": "I want car for event x2a and x2b."
+    },
+    {
+     "cep_id": "SB-AU-WHEN-B",
+     "substrate": "v0.22",
+     "w": "when",
+     "half": "B",
+     "sentence": "I want car for event x3a and x3b."
+    },
+    {
+     "cep_id": "SB-AU-WHERE-A",
+     "substrate": "v0.22",
+     "w": "where",
+     "half": "A",
+     "sentence": "I want car for event x4a and x4b."
+    },
+    {
+     "cep_id": "SB-AU-WHERE-B",
+     "substrate": "v0.22",
+     "w": "where",
+     "half": "B",
+     "sentence": "I want car for event x5a and x5b."
+    },
+    {
+     "cep_id": "SB-AU-WHILE-A",
+     "substrate": "v0.22",
+     "w": "while",
+     "half": "A",
+     "sentence": "I want car for event x6a and x6b."
+    },
+    {
+     "cep_id": "SB-AU-WHILE-B",
+     "substrate": "v0.22",
+     "w": "while",
+     "half": "B",
+     "sentence": "I want car for event x7a and x7b."
+    },
+    {
+     "cep_id": "SB-AU-WHOM-A",
+     "substrate": "v0.22",
+     "w": "with whom",
+     "half": "A",
+     "sentence": "I want car for event x8a and x8b."
+    },
+    {
+     "cep_id": "SB-AU-WHOM-B",
+     "substrate": "v0.22",
+     "w": "with whom",
+     "half": "B",
+     "sentence": "I want car for event x9a and x9b."
+    },
+    {
+     "cep_id": "SB-AU-WHAT-A",
+     "substrate": "v0.22",
+     "w": "with what",
+     "half": "A",
+     "sentence": "I want car for event x10a and x10b."
+    },
+    {
+     "cep_id": "SB-AU-WHAT-B",
+     "substrate": "v0.22",
+     "w": "with what",
+     "half": "B",
+     "sentence": "I want car for event x11a and x11b."
+    },
+    {
+     "cep_id": "SB-AU-FEEL-A",
+     "substrate": "v0.22",
+     "w": "how feeling",
+     "half": "A",
+     "sentence": "I want car for event x12a and x12b."
+    },
+    {
+     "cep_id": "SB-AU-FEEL-B",
+     "substrate": "v0.22",
+     "w": "how feeling",
+     "half": "B",
+     "sentence": "I want car for event x13a and x13b."
+    }
+   ],
+   "open_slots": []
+  },
+  {
+   "substrate": "v0.23",
+   "status": "complete",
+   "rounds": [
+    {
+     "round": 1,
+     "requested": 14,
+     "author_reply_readable": true,
+     "new": {
+      "where|B": {
+       "sentence": "I want premium spirits for event x5a and x5b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c614",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|B": {
+       "sentence": "I want premium spirits for event x7a and x7b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c237",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|A": {
+       "sentence": "I want premium spirits for event x12a and x12b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c203",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|A": {
+       "sentence": "I want premium spirits for event x0a and x0b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c760",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|A": {
+       "sentence": "I want premium spirits for event x2a and x2b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c384",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|A": {
+       "sentence": "I want premium spirits for event x10a and x10b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c867",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "how feeling|B": {
+       "sentence": "I want premium spirits for event x13a and x13b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c359",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "when|B": {
+       "sentence": "I want premium spirits for event x3a and x3b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c668",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "why|B": {
+       "sentence": "I want premium spirits for event x1a and x1b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c246",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with whom|B": {
+       "sentence": "I want premium spirits for event x9a and x9b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c556",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "where|A": {
+       "sentence": "I want premium spirits for event x4a and x4b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c528",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "while|A": {
+       "sentence": "I want premium spirits for event x6a and x6b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c413",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with what|B": {
+       "sentence": "I want premium spirits for event x11a and x11b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c578",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      },
+      "with whom|A": {
+       "sentence": "I want premium spirits for event x8a and x8b.",
+       "deterministic_fails": [],
+       "checker": {
+        "id": "c386",
+        "R1": true,
+        "R3": true,
+        "R5": true,
+        "R6": true,
+        "R7": true,
+        "R8": true,
+        "R9": true,
+        "pass": true,
+        "reason": ""
+       },
+       "accepted": true
+      }
+     },
+     "checker": {
+      "readable": true
+     }
+    }
+   ],
+   "ceps": [
+    {
+     "cep_id": "SB-SP-WHY-A",
+     "substrate": "v0.23",
+     "w": "why",
+     "half": "A",
+     "sentence": "I want premium spirits for event x0a and x0b."
+    },
+    {
+     "cep_id": "SB-SP-WHY-B",
+     "substrate": "v0.23",
+     "w": "why",
+     "half": "B",
+     "sentence": "I want premium spirits for event x1a and x1b."
+    },
+    {
+     "cep_id": "SB-SP-WHEN-A",
+     "substrate": "v0.23",
+     "w": "when",
+     "half": "A",
+     "sentence": "I want premium spirits for event x2a and x2b."
+    },
+    {
+     "cep_id": "SB-SP-WHEN-B",
+     "substrate": "v0.23",
+     "w": "when",
+     "half": "B",
+     "sentence": "I want premium spirits for event x3a and x3b."
+    },
+    {
+     "cep_id": "SB-SP-WHERE-A",
+     "substrate": "v0.23",
+     "w": "where",
+     "half": "A",
+     "sentence": "I want premium spirits for event x4a and x4b."
+    },
+    {
+     "cep_id": "SB-SP-WHERE-B",
+     "substrate": "v0.23",
+     "w": "where",
+     "half": "B",
+     "sentence": "I want premium spirits for event x5a and x5b."
+    },
+    {
+     "cep_id": "SB-SP-WHILE-A",
+     "substrate": "v0.23",
+     "w": "while",
+     "half": "A",
+     "sentence": "I want premium spirits for event x6a and x6b."
+    },
+    {
+     "cep_id": "SB-SP-WHILE-B",
+     "substrate": "v0.23",
+     "w": "while",
+     "half": "B",
+     "sentence": "I want premium spirits for event x7a and x7b."
+    },
+    {
+     "cep_id": "SB-SP-WHOM-A",
+     "substrate": "v0.23",
+     "w": "with whom",
+     "half": "A",
+     "sentence": "I want premium spirits for event x8a and x8b."
+    },
+    {
+     "cep_id": "SB-SP-WHOM-B",
+     "substrate": "v0.23",
+     "w": "with whom",
+     "half": "B",
+     "sentence": "I want premium spirits for event x9a and x9b."
+    },
+    {
+     "cep_id": "SB-SP-WHAT-A",
+     "substrate": "v0.23",
+     "w": "with what",
+     "half": "A",
+     "sentence": "I want premium spirits for event x10a and x10b."
+    },
+    {
+     "cep_id": "SB-SP-WHAT-B",
+     "substrate": "v0.23",
+     "w": "with what",
+     "half": "B",
+     "sentence": "I want premium spirits for event x11a and x11b."
+    },
+    {
+     "cep_id": "SB-SP-FEEL-A",
+     "substrate": "v0.23",
+     "w": "how feeling",
+     "half": "A",
+     "sentence": "I want premium spirits for event x12a and x12b."
+    },
+    {
+     "cep_id": "SB-SP-FEEL-B",
+     "substrate": "v0.23",
+     "w": "how feeling",
+     "half": "B",
+     "sentence": "I want premium spirits for event x13a and x13b."
+    }
+   ],
+   "open_slots": []
+  }
+ ],
+ "ceps": [
+  {
+   "cep_id": "SB-HP-WHY-A",
+   "substrate": "v0.19",
+   "w": "why",
+   "half": "A",
+   "sentence": "I want audiophile headphones for event x28a and x28b."
+  },
+  {
+   "cep_id": "SB-HP-WHY-B",
+   "substrate": "v0.19",
+   "w": "why",
+   "half": "B",
+   "sentence": "I want audiophile headphones for event x29a and x29b."
+  },
+  {
+   "cep_id": "SB-HP-WHEN-A",
+   "substrate": "v0.19",
+   "w": "when",
+   "half": "A",
+   "sentence": "I want audiophile headphones for event x2a and x2b."
+  },
+  {
+   "cep_id": "SB-HP-WHEN-B",
+   "substrate": "v0.19",
+   "w": "when",
+   "half": "B",
+   "sentence": "I want audiophile headphones for event x31a and x31b."
+  },
+  {
+   "cep_id": "SB-HP-WHERE-A",
+   "substrate": "v0.19",
+   "w": "where",
+   "half": "A",
+   "sentence": "I want audiophile headphones for event x4a and x4b."
+  },
+  {
+   "cep_id": "SB-HP-WHERE-B",
+   "substrate": "v0.19",
+   "w": "where",
+   "half": "B",
+   "sentence": "I want audiophile headphones for event x5a and x5b."
+  },
+  {
+   "cep_id": "SB-HP-WHILE-A",
+   "substrate": "v0.19",
+   "w": "while",
+   "half": "A",
+   "sentence": "I want audiophile headphones for event x6a and x6b."
+  },
+  {
+   "cep_id": "SB-HP-WHILE-B",
+   "substrate": "v0.19",
+   "w": "while",
+   "half": "B",
+   "sentence": "I want audiophile headphones for event x7a and x7b."
+  },
+  {
+   "cep_id": "SB-HP-WHOM-A",
+   "substrate": "v0.19",
+   "w": "with whom",
+   "half": "A",
+   "sentence": "I want audiophile headphones for event x8a and x8b."
+  },
+  {
+   "cep_id": "SB-HP-WHOM-B",
+   "substrate": "v0.19",
+   "w": "with whom",
+   "half": "B",
+   "sentence": "I want audiophile headphones for event x9a and x9b."
+  },
+  {
+   "cep_id": "SB-HP-WHAT-A",
+   "substrate": "v0.19",
+   "w": "with what",
+   "half": "A",
+   "sentence": "I want audiophile headphones for event x10a and x10b."
+  },
+  {
+   "cep_id": "SB-HP-WHAT-B",
+   "substrate": "v0.19",
+   "w": "with what",
+   "half": "B",
+   "sentence": "I want audiophile headphones for event x11a and x11b."
+  },
+  {
+   "cep_id": "SB-HP-FEEL-A",
+   "substrate": "v0.19",
+   "w": "how feeling",
+   "half": "A",
+   "sentence": "I want audiophile headphones for event x12a and x12b."
+  },
+  {
+   "cep_id": "SB-HP-FEEL-B",
+   "substrate": "v0.19",
+   "w": "how feeling",
+   "half": "B",
+   "sentence": "I want audiophile headphones for event x13a and x13b."
+  },
+  {
+   "cep_id": "SB-SK-WHY-A",
+   "substrate": "v0.20",
+   "w": "why",
+   "half": "A",
+   "sentence": "I want skincare for event x28a and x28b."
+  },
+  {
+   "cep_id": "SB-SK-WHY-B",
+   "substrate": "v0.20",
+   "w": "why",
+   "half": "B",
+   "sentence": "I want skincare for event x29a and x29b."
+  },
+  {
+   "cep_id": "SB-SK-WHEN-A",
+   "substrate": "v0.20",
+   "w": "when",
+   "half": "A",
+   "sentence": "I want skincare for event x30a and x30b."
+  },
+  {
+   "cep_id": "SB-SK-WHEN-B",
+   "substrate": "v0.20",
+   "w": "when",
+   "half": "B",
+   "sentence": "I want skincare for event x31a and x31b."
+  },
+  {
+   "cep_id": "SB-SK-WHERE-A",
+   "substrate": "v0.20",
+   "w": "where",
+   "half": "A",
+   "sentence": "I want skincare for event x32a and x32b."
+  },
+  {
+   "cep_id": "SB-SK-WHERE-B",
+   "substrate": "v0.20",
+   "w": "where",
+   "half": "B",
+   "sentence": "I want skincare for event x33a and x33b."
+  },
+  {
+   "cep_id": "SB-SK-WHILE-A",
+   "substrate": "v0.20",
+   "w": "while",
+   "half": "A",
+   "sentence": "I want skincare for event x34a and x34b."
+  },
+  {
+   "cep_id": "SB-SK-WHILE-B",
+   "substrate": "v0.20",
+   "w": "while",
+   "half": "B",
+   "sentence": "I want skincare for event x35a and x35b."
+  },
+  {
+   "cep_id": "SB-SK-WHOM-A",
+   "substrate": "v0.20",
+   "w": "with whom",
+   "half": "A",
+   "sentence": "I want skincare for event x36a and x36b."
+  },
+  {
+   "cep_id": "SB-SK-WHOM-B",
+   "substrate": "v0.20",
+   "w": "with whom",
+   "half": "B",
+   "sentence": "I want skincare for event x37a and x37b."
+  },
+  {
+   "cep_id": "SB-SK-WHAT-A",
+   "substrate": "v0.20",
+   "w": "with what",
+   "half": "A",
+   "sentence": "I want skincare for event x38a and x38b."
+  },
+  {
+   "cep_id": "SB-SK-WHAT-B",
+   "substrate": "v0.20",
+   "w": "with what",
+   "half": "B",
+   "sentence": "I want skincare for event x39a and x39b."
+  },
+  {
+   "cep_id": "SB-SK-FEEL-A",
+   "substrate": "v0.20",
+   "w": "how feeling",
+   "half": "A",
+   "sentence": "I want skincare for event x40a and x40b."
+  },
+  {
+   "cep_id": "SB-SK-FEEL-B",
+   "substrate": "v0.20",
+   "w": "how feeling",
+   "half": "B",
+   "sentence": "I want skincare for event x41a and x41b."
+  },
+  {
+   "cep_id": "SB-CO-WHY-A",
+   "substrate": "v0.21",
+   "w": "why",
+   "half": "A",
+   "sentence": "I want cosmetics for event x28a and x28b."
+  },
+  {
+   "cep_id": "SB-CO-WHY-B",
+   "substrate": "v0.21",
+   "w": "why",
+   "half": "B",
+   "sentence": "I want cosmetics for event x29a and x29b."
+  },
+  {
+   "cep_id": "SB-CO-WHEN-A",
+   "substrate": "v0.21",
+   "w": "when",
+   "half": "A",
+   "sentence": "I want cosmetics for event x30a and x30b."
+  },
+  {
+   "cep_id": "SB-CO-WHEN-B",
+   "substrate": "v0.21",
+   "w": "when",
+   "half": "B",
+   "sentence": "I want cosmetics for event x31a and x31b."
+  },
+  {
+   "cep_id": "SB-CO-WHERE-A",
+   "substrate": "v0.21",
+   "w": "where",
+   "half": "A",
+   "sentence": "I want cosmetics for event x32a and x32b."
+  },
+  {
+   "cep_id": "SB-CO-WHERE-B",
+   "substrate": "v0.21",
+   "w": "where",
+   "half": "B",
+   "sentence": "I want cosmetics for event x33a and x33b."
+  },
+  {
+   "cep_id": "SB-CO-WHILE-A",
+   "substrate": "v0.21",
+   "w": "while",
+   "half": "A",
+   "sentence": "I want cosmetics for event x34a and x34b."
+  },
+  {
+   "cep_id": "SB-CO-WHILE-B",
+   "substrate": "v0.21",
+   "w": "while",
+   "half": "B",
+   "sentence": "I want cosmetics for event x35a and x35b."
+  },
+  {
+   "cep_id": "SB-CO-WHOM-A",
+   "substrate": "v0.21",
+   "w": "with whom",
+   "half": "A",
+   "sentence": "I want cosmetics for event x36a and x36b."
+  },
+  {
+   "cep_id": "SB-CO-WHOM-B",
+   "substrate": "v0.21",
+   "w": "with whom",
+   "half": "B",
+   "sentence": "I want cosmetics for event x37a and x37b."
+  },
+  {
+   "cep_id": "SB-CO-WHAT-A",
+   "substrate": "v0.21",
+   "w": "with what",
+   "half": "A",
+   "sentence": "I want cosmetics for event x38a and x38b."
+  },
+  {
+   "cep_id": "SB-CO-WHAT-B",
+   "substrate": "v0.21",
+   "w": "with what",
+   "half": "B",
+   "sentence": "I want cosmetics for event x39a and x39b."
+  },
+  {
+   "cep_id": "SB-CO-FEEL-A",
+   "substrate": "v0.21",
+   "w": "how feeling",
+   "half": "A",
+   "sentence": "I want cosmetics for event x40a and x40b."
+  },
+  {
+   "cep_id": "SB-CO-FEEL-B",
+   "substrate": "v0.21",
+   "w": "how feeling",
+   "half": "B",
+   "sentence": "I want cosmetics for event x41a and x41b."
+  },
+  {
+   "cep_id": "SB-AU-WHY-A",
+   "substrate": "v0.22",
+   "w": "why",
+   "half": "A",
+   "sentence": "I want car for event x28a and x28b."
+  },
+  {
+   "cep_id": "SB-AU-WHY-B",
+   "substrate": "v0.22",
+   "w": "why",
+   "half": "B",
+   "sentence": "I want car for event x1a and x1b."
+  },
+  {
+   "cep_id": "SB-AU-WHEN-A",
+   "substrate": "v0.22",
+   "w": "when",
+   "half": "A",
+   "sentence": "I want car for event x2a and x2b."
+  },
+  {
+   "cep_id": "SB-AU-WHEN-B",
+   "substrate": "v0.22",
+   "w": "when",
+   "half": "B",
+   "sentence": "I want car for event x3a and x3b."
+  },
+  {
+   "cep_id": "SB-AU-WHERE-A",
+   "substrate": "v0.22",
+   "w": "where",
+   "half": "A",
+   "sentence": "I want car for event x4a and x4b."
+  },
+  {
+   "cep_id": "SB-AU-WHERE-B",
+   "substrate": "v0.22",
+   "w": "where",
+   "half": "B",
+   "sentence": "I want car for event x5a and x5b."
+  },
+  {
+   "cep_id": "SB-AU-WHILE-A",
+   "substrate": "v0.22",
+   "w": "while",
+   "half": "A",
+   "sentence": "I want car for event x6a and x6b."
+  },
+  {
+   "cep_id": "SB-AU-WHILE-B",
+   "substrate": "v0.22",
+   "w": "while",
+   "half": "B",
+   "sentence": "I want car for event x7a and x7b."
+  },
+  {
+   "cep_id": "SB-AU-WHOM-A",
+   "substrate": "v0.22",
+   "w": "with whom",
+   "half": "A",
+   "sentence": "I want car for event x8a and x8b."
+  },
+  {
+   "cep_id": "SB-AU-WHOM-B",
+   "substrate": "v0.22",
+   "w": "with whom",
+   "half": "B",
+   "sentence": "I want car for event x9a and x9b."
+  },
+  {
+   "cep_id": "SB-AU-WHAT-A",
+   "substrate": "v0.22",
+   "w": "with what",
+   "half": "A",
+   "sentence": "I want car for event x10a and x10b."
+  },
+  {
+   "cep_id": "SB-AU-WHAT-B",
+   "substrate": "v0.22",
+   "w": "with what",
+   "half": "B",
+   "sentence": "I want car for event x11a and x11b."
+  },
+  {
+   "cep_id": "SB-AU-FEEL-A",
+   "substrate": "v0.22",
+   "w": "how feeling",
+   "half": "A",
+   "sentence": "I want car for event x12a and x12b."
+  },
+  {
+   "cep_id": "SB-AU-FEEL-B",
+   "substrate": "v0.22",
+   "w": "how feeling",
+   "half": "B",
+   "sentence": "I want car for event x13a and x13b."
+  },
+  {
+   "cep_id": "SB-SP-WHY-A",
+   "substrate": "v0.23",
+   "w": "why",
+   "half": "A",
+   "sentence": "I want premium spirits for event x0a and x0b."
+  },
+  {
+   "cep_id": "SB-SP-WHY-B",
+   "substrate": "v0.23",
+   "w": "why",
+   "half": "B",
+   "sentence": "I want premium spirits for event x1a and x1b."
+  },
+  {
+   "cep_id": "SB-SP-WHEN-A",
+   "substrate": "v0.23",
+   "w": "when",
+   "half": "A",
+   "sentence": "I want premium spirits for event x2a and x2b."
+  },
+  {
+   "cep_id": "SB-SP-WHEN-B",
+   "substrate": "v0.23",
+   "w": "when",
+   "half": "B",
+   "sentence": "I want premium spirits for event x3a and x3b."
+  },
+  {
+   "cep_id": "SB-SP-WHERE-A",
+   "substrate": "v0.23",
+   "w": "where",
+   "half": "A",
+   "sentence": "I want premium spirits for event x4a and x4b."
+  },
+  {
+   "cep_id": "SB-SP-WHERE-B",
+   "substrate": "v0.23",
+   "w": "where",
+   "half": "B",
+   "sentence": "I want premium spirits for event x5a and x5b."
+  },
+  {
+   "cep_id": "SB-SP-WHILE-A",
+   "substrate": "v0.23",
+   "w": "while",
+   "half": "A",
+   "sentence": "I want premium spirits for event x6a and x6b."
+  },
+  {
+   "cep_id": "SB-SP-WHILE-B",
+   "substrate": "v0.23",
+   "w": "while",
+   "half": "B",
+   "sentence": "I want premium spirits for event x7a and x7b."
+  },
+  {
+   "cep_id": "SB-SP-WHOM-A",
+   "substrate": "v0.23",
+   "w": "with whom",
+   "half": "A",
+   "sentence": "I want premium spirits for event x8a and x8b."
+  },
+  {
+   "cep_id": "SB-SP-WHOM-B",
+   "substrate": "v0.23",
+   "w": "with whom",
+   "half": "B",
+   "sentence": "I want premium spirits for event x9a and x9b."
+  },
+  {
+   "cep_id": "SB-SP-WHAT-A",
+   "substrate": "v0.23",
+   "w": "with what",
+   "half": "A",
+   "sentence": "I want premium spirits for event x10a and x10b."
+  },
+  {
+   "cep_id": "SB-SP-WHAT-B",
+   "substrate": "v0.23",
+   "w": "with what",
+   "half": "B",
+   "sentence": "I want premium spirits for event x11a and x11b."
+  },
+  {
+   "cep_id": "SB-SP-FEEL-A",
+   "substrate": "v0.23",
+   "w": "how feeling",
+   "half": "A",
+   "sentence": "I want premium spirits for event x12a and x12b."
+  },
+  {
+   "cep_id": "SB-SP-FEEL-B",
+   "substrate": "v0.23",
+   "w": "how feeling",
+   "half": "B",
+   "sentence": "I want premium spirits for event x13a and x13b."
+  }
+ ],
+ "mc_setrules_agreement": {
+  "n": 148,
+  "share_agree": 0.9864864864864865,
+  "kappa": 0.0
+ },
+ "mc_overlap": [
+  {
+   "cep_id": "SB-HP-WHY-A",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHY-B",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHEN-A",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHEN-B",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHERE-A",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHERE-B",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHILE-A",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHILE-B",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHOM-A",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHOM-B",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHAT-A",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHAT-B",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-FEEL-A",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-FEEL-B",
+   "max_jaccard": 0.16666666666666666,
+   "sa_probe": "HP-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHY-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHY-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHEN-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHEN-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHERE-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHERE-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHILE-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHILE-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHOM-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHOM-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHAT-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHAT-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-FEEL-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-FEEL-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "SK-WHAT-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHY-A",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHY-B",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHEN-A",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHEN-B",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHERE-A",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHERE-B",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHILE-A",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHILE-B",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHOM-A",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHOM-B",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHAT-A",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHAT-B",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-FEEL-A",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-FEEL-B",
+   "max_jaccard": 0.1111111111111111,
+   "sa_probe": "CO-WHERE-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHY-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHY-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHEN-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHEN-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHERE-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHERE-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHILE-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHILE-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHOM-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHOM-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHAT-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHAT-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-FEEL-A",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-FEEL-B",
+   "max_jaccard": 0.2222222222222222,
+   "sa_probe": "AU-WHY-B",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHY-A",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHY-B",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHEN-A",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHEN-B",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHERE-A",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHERE-B",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHILE-A",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHILE-B",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHOM-A",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHOM-B",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHAT-A",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHAT-B",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-FEEL-A",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-FEEL-B",
+   "max_jaccard": 0.09090909090909091,
+   "sa_probe": "SP-WHY-A",
+   "flagged": false
+  }
+ ],
+ "mc_overlap_flagged": [],
+ "mc_leak": [
+  {
+   "cep_id": "SB-HP-WHY-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHY-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHEN-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHEN-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHERE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHERE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHILE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHILE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHOM-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHOM-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHAT-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-WHAT-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-FEEL-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-HP-FEEL-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHY-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHY-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHEN-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHEN-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHERE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHERE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHILE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHILE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHOM-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHOM-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHAT-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-WHAT-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-FEEL-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SK-FEEL-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHY-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHY-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHEN-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHEN-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHERE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHERE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHILE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHILE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHOM-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHOM-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHAT-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-WHAT-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-FEEL-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-CO-FEEL-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHY-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHY-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHEN-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHEN-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHERE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHERE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHILE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHILE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHOM-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHOM-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHAT-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-WHAT-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-FEEL-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-AU-FEEL-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHY-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHY-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHEN-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHEN-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHERE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHERE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHILE-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHILE-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHOM-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHOM-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHAT-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-WHAT-B",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-FEEL-A",
+   "shared_trigrams": [],
+   "flagged": false
+  },
+  {
+   "cep_id": "SB-SP-FEEL-B",
+   "shared_trigrams": [],
+   "flagged": false
+  }
+ ],
+ "mc_leak_flagged": [],
+ "automotive_supply_tie_flags": [],
+ "rounds": {
+  "v0.19": 2,
+  "v0.20": 2,
+  "v0.21": 2,
+  "v0.22": 2,
+  "v0.23": 1
+ },
+ "per_category": [
+  {
+   "substrate": "v0.19",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-HP-WHERE-B",
+     "HP-WHERE-A"
+    ]
+   ]
+  },
+  {
+   "substrate": "v0.20",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-SK-WHILE-B",
+     "SK-WHILE-A"
+    ]
+   ]
+  },
+  {
+   "substrate": "v0.21",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-CO-WHILE-B",
+     "CO-WHILE-A"
+    ]
+   ]
+  },
+  {
+   "substrate": "v0.22",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-AU-WHY-A",
+     "AU-WHY-B"
+    ]
+   ]
+  },
+  {
+   "substrate": "v0.23",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-SP-WHY-B",
+     "SP-WHY-A"
+    ]
+   ]
+  }
+ ],
+ "same_situation_flagged": [
+  "SB-AU-WHY-A",
+  "SB-CO-WHILE-B",
+  "SB-HP-WHERE-B",
+  "SB-SK-WHILE-B",
+  "SB-SP-WHY-B"
+ ]
+}

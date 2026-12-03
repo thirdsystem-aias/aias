@@ -40,6 +40,8 @@ N_SIM = 1000
 N_PERM = 499
 SIZES = {"n51": [11, 7, 12, 8, 13], "n45": [10, 6, 11, 7, 11]}
 TARGETS = [0.300, 0.459, 0.550, 0.646, 0.750]
+EXTRA_SEED = 129301
+EXTRA_TARGETS = [0.000, 0.400, 0.429, 0.500]
 
 
 def centred_ranks(v):
@@ -94,8 +96,26 @@ def main(out_path):
                          "rho_w_p10_median_p90": [round(float(x), 3) for x in q],
                          "share_pct": {k: round(100.0 * v / N_SIM, 1) for k, v in counts.items()}})
             print(size_name, rho_s, rows[-1]["rho_w_p10_median_p90"], rows[-1]["share_pct"])
-    out = {"phase": "v1.29 (proposed)", "draft": "r0", "label": "ESTIMATE (bivariate-normal model, not Paper A's answers)",
-           "seed": SEED, "n_sim": N_SIM, "n_perm": N_PERM, "sizes": SIZES, "rows": rows}
+    # r1 (review R25, S4 and S5): extra rows on their own seed, so the r0 rows above stay byte-identical. 0.429 is
+    # v1.19's rel_median under the S-Q coding sensitivity (v119_verdicts_SQ.json); 0.000, 0.400 and 0.500 bracket it.
+    rng2 = np.random.default_rng(EXTRA_SEED)
+    extra = []
+    for rho_s in EXTRA_TARGETS:
+        sizes = SIZES["n51"]
+        r_lat = 2.0 * math.sin(math.pi * rho_s / 6.0)
+        rhos, counts = [], {"CONFIRMED": 0, "MARGINAL": 0, "FALSIFIED": 0}
+        for _ in range(N_SIM):
+            rho, p = one_world(rng2, sizes, r_lat)
+            rhos.append(rho)
+            counts[verdict(rho, p)] += 1
+        q = np.percentile(rhos, [10, 50, 90])
+        extra.append({"sizes": "n51", "n": sum(sizes), "true_spearman": rho_s, "latent_r": round(r_lat, 4),
+                      "rho_w_p10_median_p90": [round(float(x), 3) for x in q],
+                      "share_pct": {k: round(100.0 * v / N_SIM, 1) for k, v in counts.items()}})
+        print("n51 extra", rho_s, extra[-1]["rho_w_p10_median_p90"], extra[-1]["share_pct"])
+    out = {"phase": "v1.29 (proposed)", "draft": "r1", "label": "ESTIMATE (bivariate-normal model, not Paper A's answers)",
+           "seed": SEED, "n_sim": N_SIM, "n_perm": N_PERM, "sizes": SIZES, "rows": rows,
+           "extra_seed": EXTRA_SEED, "rows_r1_extra": extra}
     with open(out_path, "w") as fh:
         json.dump(out, fh, indent=1)
         fh.write("\n")

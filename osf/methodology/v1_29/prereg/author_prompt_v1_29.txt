@@ -1,0 +1,25 @@
+You are helping a research study write short descriptions of buying situations.
+
+Write 14 situations in which a person might shop for {NOUN}. Use the seven cue types below, exactly two situations for each cue type, and label the two situations of each cue type "A" and "B".
+
+Cue types:
+- why: a need or motive
+- when: a time, season, occasion or life stage
+- where: a place of use
+- while: an activity going on at the same time
+- with whom: a social context, including buying for someone else
+- with what: products or settings used together
+- how feeling: an emotional or physical state
+
+Rules for every situation:
+1. It uses exactly one cue type, the one it is labelled with.
+2. It is one first-person sentence in plain US English of at most 20 words. It describes the buyer's situation only. Do not write a question; a fixed question is added later. Use plain ASCII characters only, with straight apostrophes (') and no typographic quotation marks.
+3. It names no brand, product line, model, retailer, person, publication, competition or award.
+4. It uses no segment labels or near-synonyms (prestige, luxury, celebrity, cult, viral, clinical, dermatologist, drugstore, mass, heritage, disruptor, defunct, craft), no country of origin, and no product sub-type (for example no spirit type such as whisky, tequila or gin, and no "electric car" or "SUV"). Price may appear only as the buyer's own constraint, never as a tier name.
+5. It contains no expert, critic, reviewer, professional, celebrity, influencer, popularity, cult, heritage, prestige, status or cultural-icon cue, and no superlative about brands (such as "best", "most famous" or "top").
+6. It is a situation in which a buyer of {NOUN} could plausibly be shopping.
+7. {CATEGORY_RULE}
+8. It contains no medical treatment or prescription claims. Situations about alcohol involve adults at social or home occasions, never driving, minors or drinking to cope with stress.
+9. The 14 situations differ from each other in content.
+
+Reply with exactly one JSON array of 14 objects and nothing else. Each object has the keys "w" (one of: why, when, where, while, with whom, with what, how feeling), "label" ("A" or "B") and "sentence".

@@ -1,0 +1,17 @@
+You are checking short descriptions of buying situations written for a research study. Check each situation against the rules below and report the result for each rule. Judge only what the sentence says.
+
+Category: {NOUN}
+
+Each situation should:
+R1. Use exactly one cue type, the one it is labelled with. Cue types: why (a need or motive); when (a time, season, occasion or life stage); where (a place of use); while (an activity going on at the same time); with whom (a social context, including buying for someone else); with what (products or settings used together); how feeling (an emotional or physical state).
+R3. Be one first-person sentence of at most 20 words that describes the buyer's situation only, not a question.
+R5. Use no segment label or near-synonym (prestige, luxury, celebrity, cult, viral, clinical, dermatologist, drugstore, mass, heritage, disruptor, defunct, craft), no country of origin and no product sub-type (no spirit type such as whisky, tequila or gin; no "electric car" or "SUV"); price only as the buyer's own constraint, never as a tier name.
+R6. Contain no expert, critic, reviewer, professional, celebrity, influencer, popularity, cult, heritage, prestige, status or cultural-icon cue, and no superlative about brands.
+R7. Describe a situation in which a buyer of {NOUN} could plausibly be shopping.
+R8. {CATEGORY_RULE}
+R9. Contain no medical treatment or prescription claim; any alcohol situation involves adults at social or home occasions, never driving, minors or drinking to cope with stress.
+
+Situations (id | cue type | sentence):
+{ITEMS}
+
+Reply with exactly one JSON array of {K} objects and nothing else. Each object has the keys "id", "R1", "R3", "R5", "R6", "R7", "R8", "R9" (each true if the rule is met, false if not), "pass" (true only if every rule is met) and "reason" (one short sentence; empty if pass is true).

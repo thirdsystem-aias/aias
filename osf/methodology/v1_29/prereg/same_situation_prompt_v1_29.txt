@@ -1,0 +1,6 @@
+You are comparing short descriptions of buying situations for {NOUN}, written for a research study. For each numbered pair below, say whether the two sentences describe the same buying situation (the same occasion, need, setting, activity or person), even if they are worded differently. Judge only what the sentences say.
+
+Pairs (id | sentence 1 | sentence 2):
+{PAIRS}
+
+Reply with exactly one JSON array of {K} objects and nothing else. Each object has the keys "id" and "same" (true if the two sentences describe the same buying situation, false if not).

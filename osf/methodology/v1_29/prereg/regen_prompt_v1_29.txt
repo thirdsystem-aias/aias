@@ -1,0 +1,4 @@
+
+Some of these situations were not accepted. Keep these accepted situations unchanged: {ACCEPTED_JSON}
+Write one new situation for each slot listed here. Each slot names the rule numbers above that the previous situation did not meet, or "not checked" where its check could not be completed: {SLOTS_JSON}
+Reply with exactly one JSON array of {K} objects, one for each listed slot, and nothing else. Each object has the keys "w", "label" and "sentence".

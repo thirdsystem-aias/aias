@@ -1,0 +1,71 @@
+{
+ "phase": "v1.29",
+ "utc": "2026-12-03T22:47:03.413813+00:00",
+ "environment": {
+  "python": "3.14.4 (v3.14.4:23116f998f6, Apr  7 2026, 09:45:22) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "implementation": "CPython",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "numpy_config": {
+   "blas": "accelerate",
+   "lapack": "accelerate"
+  }
+ },
+ "gates": [
+  {
+   "gate": "W-P0",
+   "score_v1_12": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+   "manifest": [
+    "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20"
+   ],
+   "score_v1_19": "7bbf6b1cc22aa26ed2892c07cab930c4497515c06b54261c5b3365c19b2c4242",
+   "score_v1_19_expected": "7bbf6b1cc22aa26ed2892c07cab930c4497515c06b54261c5b3365c19b2c4242",
+   "vendored_mismatch": [],
+   "vendored_files": 8,
+   "pass": true
+  },
+  {
+   "gate": "W-P1",
+   "units": 112,
+   "rated": 51,
+   "mismatches": [],
+   "pass": true
+  },
+  {
+   "gate": "W-P2",
+   "published": {
+    "median_r": 0.29801192259322673,
+    "rel_median": 0.4591821036556353
+   },
+   "reproduced": {
+    "median_r": 0.29801192259322673,
+    "rel_median": 0.4591821036556353,
+    "splits_meeting_n_floor": 64
+   },
+   "abs_diff": {
+    "median_r": 0.0,
+    "rel_median": 0.0
+   },
+   "pass": true,
+   "with_tie_rule_not_a_gate": {
+    "median_r": 0.29801192259322673,
+    "rel": 0.4591821036556353,
+    "splits_meeting_n_floor": 64
+   }
+  },
+  {
+   "gate": "W-P3",
+   "coder": {
+    "file": "code_t4_v0_42.py",
+    "git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+    "pinned_git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "pinned_sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+    "match": true
+   },
+   "pass": true
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "phase": "v1.29 (proposed)",
- "draft": "r0",
+ "draft": "r1",
  "label": "ESTIMATE (bivariate-normal model, not Paper A's answers)",
  "seed": 129300,
  "n_sim": 1000,
@@ -180,6 +180,73 @@
     "CONFIRMED": 96.0,
     "MARGINAL": 4.0,
     "FALSIFIED": 0.0
+   }
+  }
+ ],
+ "extra_seed": 129301,
+ "rows_r1_extra": [
+  {
+   "sizes": "n51",
+   "n": 51,
+   "true_spearman": 0.0,
+   "latent_r": 0.0,
+   "rho_w_p10_median_p90": [
+    -0.192,
+    0.008,
+    0.206
+   ],
+   "share_pct": {
+    "CONFIRMED": 0.1,
+    "MARGINAL": 3.3,
+    "FALSIFIED": 96.6
+   }
+  },
+  {
+   "sizes": "n51",
+   "n": 51,
+   "true_spearman": 0.4,
+   "latent_r": 0.4158,
+   "rho_w_p10_median_p90": [
+    0.184,
+    0.376,
+    0.541
+   ],
+   "share_pct": {
+    "CONFIRMED": 16.4,
+    "MARGINAL": 54.0,
+    "FALSIFIED": 29.6
+   }
+  },
+  {
+   "sizes": "n51",
+   "n": 51,
+   "true_spearman": 0.429,
+   "latent_r": 0.4455,
+   "rho_w_p10_median_p90": [
+    0.224,
+    0.408,
+    0.561
+   ],
+   "share_pct": {
+    "CONFIRMED": 23.2,
+    "MARGINAL": 53.7,
+    "FALSIFIED": 23.1
+   }
+  },
+  {
+   "sizes": "n51",
+   "n": 51,
+   "true_spearman": 0.5,
+   "latent_r": 0.5176,
+   "rho_w_p10_median_p90": [
+    0.287,
+    0.461,
+    0.612
+   ],
+   "share_pct": {
+    "CONFIRMED": 38.4,
+    "MARGINAL": 49.7,
+    "FALSIFIED": 11.9
    }
   }
  ]

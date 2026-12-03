@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""test_v1_29.py -- unit and kit tests for the v1.29 DRAFT r1 kit. Every socket is blocked: no test can call a model,
+OSF or any network service. Run: python -m unittest osf/methodology/v1_29/scripts/tests/test_v1_29.py"""
+import collections
+import csv
+import json
+import math
+import random
+import socket
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SCRIPTS = HERE.parent
+sys.path.insert(0, str(SCRIPTS))
+
+
+def _blocked(*a, **k):
+    raise OSError("network blocked in tests")
+
+
+socket.socket = _blocked
+socket.create_connection = _blocked
+
+import score_v1_29 as S  # noqa: E402
+import build_parallel_set_v1_29 as BS  # noqa: E402
+import build_probes_v1_29 as BP  # noqa: E402
+import acquire_v1_29 as Q  # noqa: E402
+
+A = S.A
+V129 = S.V129
+
+
+class TieRule(unittest.TestCase):
+    def test_snap_groups_within_tol(self):
+        v = [1.0, 1.0 + 4e-10, 2.0, 2.0 + 2e-9, 3.0]
+        out = S.snap_ties(v, ["c"] * 5)
+        self.assertEqual(out[0], out[1])
+        self.assertNotEqual(out[2], out[3])
+
+    def test_v112_entry3_pairs_tie(self):
+        x = {("c", "a"): 33.59182949952181, ("c", "b"): 33.59182949952183, ("c", "d"): 17.63157894736842,
+             ("c", "e"): 17.631578947368443, ("c", "f"): 5.0}
+        y = {k: float(i) for i, k in enumerate(sorted(x))}
+        xs, ys, info = S.tie_pair(x, y)
+        self.assertEqual(xs[("c", "a")], xs[("c", "b")])
+        self.assertEqual(xs[("c", "d")], xs[("c", "e")])
+        self.assertEqual(info["snapped_x"], 2)
+
+    def test_noise_cannot_move_rho(self):
+        rng = random.Random(1)
+        base = {(c, f"b{i}"): float(rng.randint(0, 6)) for c in ("v0.19", "v0.20", "v0.21") for i in range(12)}
+        other = {k: v + rng.random() for k, v in base.items()}
+        noisy = {k: v + rng.choice([-1, 1]) * 1e-13 for k, v in base.items()}
+        r1 = S.rho_t(base, other, 1, "one", 0, 0)["rho_w"]
+        r2 = S.rho_t(noisy, other, 1, "one", 0, 0)["rho_w"]
+        self.assertAlmostEqual(r1, r2, places=12)
+
+    def test_band_rounding(self):
+        t = {"rho_w": 0.49999999999999994, "p_perm": 0.001, "below_n_floor": False}
+        self.assertEqual(S.verdict_h4_bands(t), "CONFIRMED")
+        self.assertEqual(S.verdict_h4_bands(dict(t, rho_w=0.4999)), "MARGINAL")
+        self.assertEqual(S.verdict_h4_bands(dict(t, rho_w=0.29)), "FALSIFIED")
+        self.assertEqual(S.verdict_h4_bands(dict(t, rho_w=0.6, p_perm=0.06)), "FALSIFIED")
+        self.assertEqual(S.verdict_h4_bands(t, mc_ok=False), "UNDETERMINED")
+
+
+class Verdicts(unittest.TestCase):
+    def su(self, d, r0=0.45, r1=0.45, k0=64, k1=64):
+        return {"P0": {"splits_meeting_n_floor": k0, "rel": r0}, "P1": {"splits_meeting_n_floor": k1, "rel": r1},
+                "delta_a": d}
+
+    def test_same_universe(self):
+        f = S.verdict_same_universe
+        self.assertEqual(f("MARGINAL", self.su(0.05)), "CONFIRMED")
+        self.assertEqual(f("MARGINAL", self.su(-0.3)), "CONFIRMED")
+        self.assertEqual(f("MARGINAL", self.su(0.2)), "MARGINAL")
+        self.assertEqual(f("MARGINAL", self.su(0.25)), "FALSIFIED")
+        self.assertEqual(f("MARGINAL", self.su(0.27), ), "FALSIFIED")
+        self.assertEqual(f("MARGINAL", self.su(0.27), gap_fals=0.30), "MARGINAL")
+        self.assertEqual(f("UNDETERMINED", self.su(0.0)), "UNDETERMINED")
+        self.assertEqual(f("MARGINAL", self.su(0.0, r1=0.29)), "UNDETERMINED")
+        self.assertEqual(f("MARGINAL", self.su(0.0, k0=31)), "UNDETERMINED")
+
+    def test_drop_rule(self):
+        self.assertEqual(S.cap_reduced_panel("CONFIRMED", 2), "MARGINAL")
+        self.assertEqual(S.cap_reduced_panel("FALSIFIED", 2), "FALSIFIED")
+        self.assertEqual(S.cap_reduced_panel("MARGINAL", 1), "UNDETERMINED")
+        self.assertEqual(S.cap_reduced_panel("CONFIRMED", 3), "CONFIRMED")
+
+    def test_reading_cell(self):
+        self.assertEqual(S.reading_cell("MARGINAL", "CONFIRMED", "verdict"), "MARGINAL|CONFIRMED")
+        self.assertEqual(S.reading_cell("MARGINAL", "DESCRIPTIVE", "descriptive"), "MARGINAL|descriptive")
+
+
+class SetBuilder(unittest.TestCase):
+    def test_paper_a_set_passes_every_deterministic_check(self):
+        sa = BS.sa_sentences()
+        n = 0
+        for sub, rows in sa.items():
+            earlier = []
+            for (_pid, _w, s) in rows:
+                self.assertEqual(BS.deterministic(s, sub), [], s)
+                self.assertFalse(BS.repeated(s, earlier), s)
+                earlier.append(s)
+                n += 1
+        self.assertEqual(n, 70)
+
+    def test_prompts_share_no_content_trigram_with_paper_a(self):
+        sa = [s for rows in BS.sa_sentences().values() for (_i, _w, s) in rows]
+        texts = [BS.author_prompt(sub) for sub in BS.CATS] + [BS.prompt_text(k) for k in ("regen", "checker", "same")]
+        texts += [BS.checker_prompt(sub, []) for sub in BS.CATS]
+        for t in texts:
+            for s in sa:
+                self.assertEqual(BS.trigrams(t) & BS.trigrams(s), set(), s)
+        for phrase in ("on a tight budget", "without overspending"):
+            self.assertNotIn(phrase, " ".join(texts))
+
+    def test_rules(self):
+        self.assertIn(2, BS.deterministic("I’m buying a car for my family.", "v0.22"))
+        self.assertIn(2, BS.deterministic("Which car should I buy for my family?", "v0.22"))
+        self.assertIn(5, BS.deterministic("I want the best car for my family.", "v0.22"))
+        self.assertIn(7, BS.deterministic("I want a used car for my family.", "v0.22"))
+        self.assertIn(7, BS.deterministic("I want headphones for my gym sessions.", "v0.19"))
+        self.assertIn(3, BS.deterministic("I want something like my old Bose pair.", "v0.19"))
+        self.assertIn(4, BS.deterministic("I want a good tequila for my party.", "v0.23"))
+        self.assertEqual(BS.deterministic("I want a car for my long weekend drives.", "v0.22"), [])
+
+    def test_extract(self):
+        k = {"w", "label", "sentence"}
+        one = [{"w": "why", "label": "A", "sentence": "x"}]
+        self.assertIsNotNone(BS.extract("text " + json.dumps(one) + " more", 1, k))
+        self.assertIsNone(BS.extract(json.dumps(one) + json.dumps(one), 1, k))
+        self.assertIsNone(BS.extract(json.dumps(one), 2, k))
+        self.assertIsNone(BS.extract("no json", 1, k))
+        self.assertIsNotNone(BS.extract("```json\n" + json.dumps(one) + "\n```", 1, k))
+
+    def test_state_machine_and_budget(self):
+        with tempfile.TemporaryDirectory() as d:
+            out, complete = BS.dry_run(Path(d) / "dry.json")
+        void, ok = out["runs"]["scripted_failures_void"], out["runs"]["scripted_failures_complete"]
+        self.assertEqual(void["status"], "failed")
+        self.assertEqual(void["rounds"]["v0.22"], 3)
+        self.assertEqual(ok["status"], "complete")
+        self.assertEqual(ok["ceps"], 70)
+        for run in (void, ok):
+            for role, n in run["calls"].items():
+                self.assertLessEqual(n, BS.MAX_CALLS[role])
+        self.assertEqual(out["max_calls_total"], 35)
+        self.assertTrue(all(all(32 <= ord(ch) < 127 for ch in c["sentence"]) for c in complete["ceps"]))
+        self.assertTrue(ok["same_situation_flagged"])
+
+    def test_stop_words(self):
+        self.assertEqual(len(BS.STOP), 68)
+
+    def test_appendices_equal_prompt_files(self):
+        doc = (V129 / "prereg/PRE_REGISTRATION_v1_29_DRAFT_r1.md").read_text(encoding="utf-8")
+        for name in ("author", "regen", "checker", "same"):
+            self.assertIn("```text\n" + BS.prompt_text(name) + "```", doc, name)
+
+
+class Probes(unittest.TestCase):
+    def test_probe_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            _o, complete = BS.dry_run(Path(d) / "dry.json")
+            sp = Path(d) / "set.json"
+            sp.write_text(json.dumps(complete))
+            info = BP.build(sp, Path(d) / "probes.jsonl")
+            probes = [json.loads(x) for x in (Path(d) / "probes.jsonl").read_text().splitlines()]
+        self.assertEqual(info["per_arm"], {"P0": 70, "P1": 70, "C0": 5})
+        pa = {p["probe_id"]: p for p in A.load_probes()}
+        for p in probes:
+            if p["arm"] in ("P0", "C0"):
+                self.assertEqual(p["prompt"], pa[p["paper_a_probe_id"]]["prompt"])
+            else:
+                self.assertTrue(p["prompt"].startswith(p["situation"] + " "))
+                self.assertTrue(p["prompt"].endswith(p["question"]))
+        d1 = S.designs_from_probes(probes)
+        self.assertEqual(sum(len(v) for v in d1["P1"]["ceps"].values()), 70)
+
+
+class Acquire(unittest.TestCase):
+    def test_design(self):
+        probes, sha = Q.load_probes(Q.DRY_PROBES) if Q.DRY_PROBES.exists() else (None, None)
+        if probes is None:
+            self.skipTest("dry-run probe file not built")
+        specs = Q.build_specs(probes)
+        self.assertEqual(len(specs), 1305)
+        c = collections.Counter(s["model"]["model_id"] for s in specs)
+        self.assertEqual(set(c.values()), {435})
+
+    def test_guard_window_pause_cap_span(self):
+        t0 = Q.WINDOWS[0][0] + timedelta(hours=1)
+        g = Q.Guard(clock=lambda: t0)
+        g.reserve("gpt-6-astra")
+        late = Q.Guard(clock=lambda: Q.WINDOWS[0][1] + timedelta(seconds=1))
+        with self.assertRaises(Q.GuardStop):
+            late.reserve("gpt-6-astra")
+        span = Q.Guard(clock=lambda: t0 + timedelta(hours=73), first_call=t0)
+        with self.assertRaises(Q.GuardStop):
+            span.reserve("gpt-6-astra")
+        p = Q.Guard(spent=48.0, clock=lambda: t0)
+        with self.assertRaises(Q.GuardStop):
+            p.reserve("gpt-6-astra")
+        cap = Q.Guard(spent=49.9, approved=True, clock=lambda: t0)
+        with self.assertRaises(Q.GuardStop):
+            cap.reserve("gpt-6-astra")
+        self.assertEqual((Q.CAP_USD, Q.PAUSE_USD), (50.0, 48.0))
+        self.assertFalse(Q.in_window(datetime(2026, 12, 19, 5, 59, tzinfo=timezone.utc)))
+        self.assertTrue(Q.in_window(datetime(2027, 1, 11, 6, 0, tzinfo=timezone.utc)))
+
+    def test_queue_and_set_anchor_guards(self):
+        now = datetime(2026, 12, 20, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(SystemExit):
+                Q.queue_guard(now, Path(d) / "none.json")
+            raw = Path(d) / "raw.jsonl"
+            raw.write_text(json.dumps({"finished_utc": "2026-12-18T00:00:00+00:00"}) + "\n")
+            import hashlib
+            rec = {"study": "v1.28", "raw_files": [{"path": str(raw), "sha256": hashlib.sha256(raw.read_bytes()).hexdigest()}],
+                   "last_call_utc": "2026-12-18T01:00:00+00:00"}
+            (Path(d) / "q.json").write_text(json.dumps(rec))
+            Q.queue_guard(now, Path(d) / "q.json")
+            (Path(d) / "q2.json").write_text(json.dumps(dict(rec, study="v1.26")))
+            with self.assertRaises(SystemExit):
+                Q.queue_guard(now, Path(d) / "q2.json")
+            (Path(d) / "a.json").write_text(json.dumps({"probes_sha256": "x", "osf_verified_utc": "2026-12-19T00:00:00+00:00"}))
+            with self.assertRaises(SystemExit):
+                Q.set_anchor_guard(now, "y", Path(d) / "a.json")
+            Q.set_anchor_guard(now, "x", Path(d) / "a.json")
+
+    def test_prereg_guard_refuses_before_lock(self):
+        with self.assertRaises(SystemExit):
+            Q.prereg_guard(ls_remote="")
+
+
+class Analysis(unittest.TestCase):
+    """analyse() on synthetic answers (no coder): every verdict word is one of the defined ones."""
+
+    def test_analyse_synthetic(self):
+        ans, brands, design = S.paper_a_inputs()
+        rows = [{"cep_id": "SB-" + c, "substrate": design["sub"][c], "w": design["w"][c],
+                 "half": "A" if c in design["half"]["A"][design["sub"][c]] else "B"}
+                for sub in design["ceps"] for c in design["ceps"][sub]]
+        db = S.design_from_ceps(rows)
+        p1 = {(s, m, "SB-" + c, r): v for (s, m, c, r), v in ans.items() if m in S.PANEL_N3}
+        p0 = {k: v for k, v in ans.items() if k[1] in S.PANEL_N3}
+        d = S.analyse({"P0": p0, "P1": p1}, {"P0": design, "P1": db}, brands, paper_a_ans=ans, P_map=S.p_map(),
+                      n_perm=99, n_boot=0, codes=[0, 2, 4], with_boot=True)
+        self.assertAlmostEqual(d["tests"]["H32b_Parallel"]["rho_w"], 1.0, places=9)   # identical answers
+        self.assertAlmostEqual(d["tests"]["H32b_SameUniverse"]["delta_a"],
+                               d["tests"]["H32b_SameUniverse"]["rho_exp"] - 1.0, places=9)
+        allowed = {"CONFIRMED", "MARGINAL", "FALSIFIED", "UNDETERMINED", "DESCRIPTIVE"}
+        for k, v in d["verdicts"].items():
+            self.assertIn(v, allowed, k)
+
+
+if __name__ == "__main__":
+    unittest.main()
