@@ -14,6 +14,9 @@ Inputs (branch v1.22-results, commit c0b92d2, tag v1.22-stage1-scored):
   osf/methodology/v1_22/outputs/aias4_interface_check.json
   osf/methodology/v1_22/data/t5_brand_table_v1_22.csv.check.json
   osf/methodology/v1_22/data/reaudit/v1_22_sdri_t5.csv.record.json, window_pass3.json
+Section 3.12 (study v1.25; branch gb-remaining-prereg, commit 1994664, copied byte-identical):
+  osf/methodology/v1_25/outputs/stage1/v125_verdicts.json               (SHA-256 f2080888..., checked)
+  osf/methodology/v1_13/audit/v1_13_audit_checks.json, window_pass1.json, window_pass2.json  (AQ4 contrast)
 
 Usage: python3 papers/v1_22/fill_paper_v1_22.py
 """
@@ -34,7 +37,14 @@ FILES = {
     "T5C": D / "data/t5_brand_table_v1_22.csv.check.json",
     "SDRI": D / "data/reaudit/v1_22_sdri_t5.csv.record.json",
     "WIN": D / "data/reaudit/window_pass3.json",
+    # Section 3.12 (study v1.25): its Stage 1 verdict file, copied byte-identical from branch gb-remaining-prereg,
+    # commit 1994664 (SHA-256 f2080888...), and Paper A's pass-1 and pass-2 audit records for the AQ4 contrast.
+    "V125": ROOT / "osf/methodology/v1_25/outputs/stage1/v125_verdicts.json",
+    "AQ": ROOT / "osf/methodology/v1_13/audit/v1_13_audit_checks.json",
+    "WIN1": ROOT / "osf/methodology/v1_13/audit/window_pass1.json",
+    "WIN2": ROOT / "osf/methodology/v1_13/audit/window_pass2.json",
 }
+V125_SHA_PREFIX = "f2080888"
 CAT = {"v19": "headphones", "v20": "skincare", "v21": "cosmetics", "v22": "automotive", "v23": "spirits"}
 CLASS = {"brand_owned": "brand-owned", "reference": "reference", "forum_ugc": "forum/UGC", "news": "news",
          "review_editorial": "review/editorial", "retailer": "retailer"}
@@ -251,6 +261,76 @@ def main():
     put("DECISION_TIME", S["decision"]["time"], "S1", "decision.time")
     put("N_PERM", f"{S['draws']['permutation']:,}", "S1", "draws.permutation")
     put("N_BOOT", f"{S['draws']['bootstrap']:,}", "S1", "draws.bootstrap")
+
+    # ---- Section 3.12: study v1.25 (structured-data stability, pass 1 to pass 3) ----
+    if not hashlib.sha256(FILES["V125"].read_bytes()).hexdigest().startswith(V125_SHA_PREFIX):
+        sys.exit("ERROR: v125_verdicts.json is not the pinned Stage 1 file (SHA-256 f2080888...)")
+    W = J["V125"]
+    put("V125_TAG", W["prereg_tag"], "V125", "prereg_tag")
+    for key, name in (("RT", "H_SDRI_Retest"), ("RTS", "H_SDRI_Retest_site"), ("RTK", "H_SDRI_Retest_kg")):
+        t = W["tests"][name]
+        b = f"tests.{name}"
+        put(f"{key}_N", str(t["n"]), "V125", b + ".n")
+        put(f"{key}_RHO", r3(t["rho_w"]), "V125", b + ".rho_w")
+        put(f"{key}_P", p4(t["p_one_sided"]), "V125", b + ".p_one_sided")
+        put(f"{key}_LO", r3(t["ci90"]["lo"]), "V125", b + ".ci90.lo")
+        put(f"{key}_HI", r3(t["ci90"]["hi"]), "V125", b + ".ci90.hi")
+        put(f"{key}_V", t["verdict"], "V125", b + ".verdict")
+        put(f"{key}_PERSUB", ", ".join(f"{CAT[k]} {v}" for k, v in t["per_substrate"].items()), "V125",
+            b + ".per_substrate")
+        put(f"{key}_DROP", ", ".join(CAT[k] for k in t["dropped_substrates"]) or "none", "V125",
+            b + ".dropped_substrates")
+        s = W["sensitivities"][f"S-COI/{name}"]
+        sb = f"sensitivities.S-COI/{name}"
+        put(f"{key}_COI_N", str(s["n"]), "V125", sb + ".n")
+        put(f"{key}_COI_RHO", r3(s["rho_w"]), "V125", sb + ".rho_w")
+        put(f"{key}_COI_P", p4(s["p_one_sided"]), "V125", sb + ".p_one_sided")
+        put(f"{key}_COI_V", s["verdict"], "V125", sb + ".verdict")
+    nperm = {t["n_perm"] for t in W["tests"].values()}
+    nboot = {t["ci90"]["draws"] for t in W["tests"].values()}
+    if len(nperm) != 1 or len(nboot) != 1:
+        sys.exit("ERROR: v1.25 tests differ in draws")
+    put("V125_NPERM", f"{nperm.pop():,}", "V125", "tests[*].n_perm")
+    put("V125_NBOOT", f"{nboot.pop():,}", "V125", "tests[*].ci90.draws")
+    vc = W["verdict_changes_under_sensitivities"]
+    put("V125_COI_CHANGES", "changes no verdict" if not vc else "changes " + ", ".join(map(str, vc)), "V125",
+        "verdict_changes_under_sensitivities")
+    dc = W["D_Change"]
+    put("DC_UNITS", str(dc["units_in_both"]), "V125", "D_Change.units_in_both")
+    put("DC_SITE_CH", str(dc["site_set_changed"]["changed"]), "V125", "D_Change.site_set_changed.changed")
+    put("DC_SITE_N", str(dc["site_set_changed"]["n"]), "V125", "D_Change.site_set_changed.n")
+    put("DC_SITE_PCT", pct(dc["site_set_changed"]["changed"] / dc["site_set_changed"]["n"]), "V125",
+        "D_Change.site_set_changed.changed / n")
+    put("DC_KG_CH", str(dc["kg_set_changed"]["changed"]), "V125", "D_Change.kg_set_changed.changed")
+    put("DC_KG_N", str(dc["kg_set_changed"]["n"]), "V125", "D_Change.kg_set_changed.n")
+    fl = dc["indicator_flips"]
+    put("DC_FLIPS_SITE", ", ".join(f"{i} {fl[i]['flipped']}" for i in ("i1", "i2", "i3", "i4", "i5")), "V125",
+        "D_Change.indicator_flips.i1..i5.flipped")
+    put("DC_FLIPS_SITE_N", str(fl["i1"]["n"]), "V125", "D_Change.indicator_flips.i1.n")
+    if len({fl[i]["n"] for i in ("i1", "i2", "i3", "i4", "i5")}) != 1:
+        sys.exit("ERROR: site indicators differ in n")
+    put("DC_FLIPS_KG", str(sum(fl[i]["flipped"] for i in ("i6", "i7", "i8"))), "V125",
+        "D_Change.indicator_flips.i6..i8.flipped (sum)")
+    tr = dc["p1_outcome_transitions"]
+    lab = {"ok": "fetched", "blocked": "blocked", "robots_unavailable": "robots.txt unreadable"}
+    put("DC_TRANS", "; ".join(f"{lab[a]} to {lab[b]} {v}" for a, b, v in
+                              ((*k.split("->"), v) for k, v in tr.items())), "V125", "D_Change.p1_outcome_transitions")
+    put("DC_LOST", str(sum(v for k, v in tr.items() if k.split("->")[0] == "ok" and k.split("->")[1] != "ok")),
+        "V125", "D_Change.p1_outcome_transitions[ok->not ok] (sum)")
+    put("DC_GAINED", str(sum(v for k, v in tr.items() if k.split("->")[0] != "ok" and k.split("->")[1] == "ok")),
+        "V125", "D_Change.p1_outcome_transitions[not ok->ok] (sum)")
+    from datetime import datetime
+    t1 = datetime.fromisoformat(J["WIN1"]["start_utc"])
+    t2 = datetime.fromisoformat(J["WIN2"]["start_utc"])
+    t3 = datetime.fromisoformat(J["WIN"]["start_utc"].replace("Z", "+00:00"))
+    put("GAP13_DAYS", str((t3 - t1).days), "WIN", "start_utc minus window_pass1.start_utc (whole days)")
+    g12 = t2 - t1
+    put("GAP12", f"{g12.days} days {round(g12.seconds / 3600)} hours", "WIN2",
+        "start_utc minus window_pass1.start_utc (hours rounded, as Paper A's AQ4 text)")
+    aq = J["AQ"]["AQ4"]
+    put("AQ4_BOTH", str(aq["units_ok_in_both"]), "AQ", "AQ4.units_ok_in_both")
+    put("AQ4_CH", str(aq["changed"]), "AQ", "AQ4.changed")
+    put("AQ4_PCT", f"{100 * aq['share_changed']:.0f}%", "AQ", "AQ4.share_changed")
 
     tpl = (PAPER / "v1_22_paper_template.md").read_text(encoding="utf-8")
     need = set(re.findall(r"\{\{([A-Za-z0-9_]+)\}\}", tpl))

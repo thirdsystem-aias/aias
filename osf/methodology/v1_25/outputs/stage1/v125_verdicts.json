@@ -1,0 +1,205 @@
+{
+ "phase": "v1.25",
+ "tests": {
+  "H_SDRI_Retest": {
+   "n": 77,
+   "n_substrates": 5,
+   "per_substrate": {
+    "v19": 12,
+    "v20": 15,
+    "v21": 21,
+    "v22": 11,
+    "v23": 18
+   },
+   "dropped_substrates": {},
+   "column": "SDRI",
+   "seed": 125001,
+   "rho_w": 0.9870176211946656,
+   "p_one_sided": 9.999000099990002e-05,
+   "n_perm": 10000,
+   "ci90": {
+    "level": 90.0,
+    "lo": 0.9679954591476271,
+    "hi": 0.9958463539202845,
+    "draws": 2000,
+    "dropped_nonfinite": 0
+   },
+   "verdict": "CONFIRMED"
+  },
+  "H_SDRI_Retest_site": {
+   "n": 77,
+   "n_substrates": 5,
+   "per_substrate": {
+    "v19": 12,
+    "v20": 15,
+    "v21": 21,
+    "v22": 11,
+    "v23": 18
+   },
+   "dropped_substrates": {},
+   "column": "SDRI_site",
+   "seed": 125002,
+   "rho_w": 0.9728802168805083,
+   "p_one_sided": 9.999000099990002e-05,
+   "n_perm": 10000,
+   "ci90": {
+    "level": 90.0,
+    "lo": 0.9451498749463915,
+    "hi": 0.991930898517755,
+    "draws": 2000,
+    "dropped_nonfinite": 0
+   },
+   "verdict": "CONFIRMED"
+  },
+  "H_SDRI_Retest_kg": {
+   "n": 107,
+   "n_substrates": 5,
+   "per_substrate": {
+    "v19": 16,
+    "v20": 24,
+    "v21": 24,
+    "v22": 19,
+    "v23": 24
+   },
+   "dropped_substrates": {},
+   "column": "SDRI_kg",
+   "seed": 125003,
+   "rho_w": 1.0,
+   "p_one_sided": 9.999000099990002e-05,
+   "n_perm": 10000,
+   "ci90": {
+    "level": 90.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "draws": 2000,
+    "dropped_nonfinite": 0
+   },
+   "verdict": "CONFIRMED"
+  }
+ },
+ "sensitivities": {
+  "S-COI/H_SDRI_Retest": {
+   "n": 74,
+   "n_substrates": 5,
+   "per_substrate": {
+    "v19": 11,
+    "v20": 14,
+    "v21": 21,
+    "v22": 11,
+    "v23": 17
+   },
+   "dropped_substrates": {},
+   "column": "SDRI",
+   "seed": 125001,
+   "rho_w": 0.9873253220234244,
+   "p_one_sided": 9.999000099990002e-05,
+   "n_perm": 10000,
+   "ci90": null,
+   "verdict": "CONFIRMED"
+  },
+  "S-COI/H_SDRI_Retest_site": {
+   "n": 74,
+   "n_substrates": 5,
+   "per_substrate": {
+    "v19": 11,
+    "v20": 14,
+    "v21": 21,
+    "v22": 11,
+    "v23": 17
+   },
+   "dropped_substrates": {},
+   "column": "SDRI_site",
+   "seed": 125002,
+   "rho_w": 0.9734692276073195,
+   "p_one_sided": 9.999000099990002e-05,
+   "n_perm": 10000,
+   "ci90": null,
+   "verdict": "CONFIRMED"
+  },
+  "S-COI/H_SDRI_Retest_kg": {
+   "n": 101,
+   "n_substrates": 5,
+   "per_substrate": {
+    "v19": 15,
+    "v20": 23,
+    "v21": 24,
+    "v22": 16,
+    "v23": 23
+   },
+   "dropped_substrates": {},
+   "column": "SDRI_kg",
+   "seed": 125003,
+   "rho_w": 1.0,
+   "p_one_sided": 9.999000099990002e-05,
+   "n_perm": 10000,
+   "ci90": null,
+   "verdict": "CONFIRMED"
+  }
+ },
+ "D_Change": {
+  "units_in_both": 107,
+  "indicator_flips": {
+   "i1": {
+    "n": 77,
+    "flipped": 2
+   },
+   "i2": {
+    "n": 77,
+    "flipped": 2
+   },
+   "i3": {
+    "n": 77,
+    "flipped": 3
+   },
+   "i4": {
+    "n": 77,
+    "flipped": 2
+   },
+   "i5": {
+    "n": 77,
+    "flipped": 0
+   },
+   "i6": {
+    "n": 107,
+    "flipped": 0
+   },
+   "i7": {
+    "n": 107,
+    "flipped": 0
+   },
+   "i8": {
+    "n": 107,
+    "flipped": 0
+   }
+  },
+  "p1_outcome_transitions": {
+   "blocked->blocked": 22,
+   "blocked->ok": 1,
+   "ok->ok": 77,
+   "robots_unavailable->ok": 1,
+   "robots_unavailable->robots_unavailable": 6
+  },
+  "site_set_changed": {
+   "n": 77,
+   "changed": 6
+  },
+  "kg_set_changed": {
+   "n": 107,
+   "changed": 0
+  }
+ },
+ "verdict_changes_under_sensitivities": [],
+ "prereg_tag": "v1.25-prereg-r1",
+ "v113_scorer_sha256": "fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641",
+ "scorer_sha256": "1ec58a08957998aec258692647506f520ca75e033d8343c7dec054d9679889a8",
+ "inputs": {
+  "pass1": {
+   "path": "../v1_13/audit/v1_13_sdri.csv",
+   "sha256": "28d4681452d4626105a2416ee370a5d8ea18f97a141fca9689296d0b0f2b0cd7"
+  },
+  "pass3": {
+   "path": "/Users/pablou/aias/_worktrees/_runner_tmp/r1203d/inputs/v1_22_sdri_t5.csv",
+   "sha256": "63304be851b04ae4346722352f2634b0f292e46f4098cff705ef69bc1fbec114"
+  }
+ }
+}

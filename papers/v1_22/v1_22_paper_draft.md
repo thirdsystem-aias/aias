@@ -49,7 +49,7 @@ before the first answer of the $t_5$ wave existed\\[4pt]
 Stage 1 run: \texttt{v1.22-stage1-scored} (commit \texttt{c0b92d2d24}), run once on 3 December 2026\\[4pt]
 Data and code: OSF \texttt{ec6wh}, \texttt{methodology/v1\_22}\\[20pt]
 
-\textbf{DRAFT, not published.} Section 3.12 is a placeholder for a study that has not run.
+\textbf{DRAFT, not published.} Section 3.12 reports study v1.25; Section 3.13 (Stage 2) has not run.
 
 \end{center}
 \end{titlepage}
@@ -60,13 +60,13 @@ Grounding Paper A (AIAS Methodology v1.13) defined G\*, the share of a brand's g
 
 On $t_5$, G\* correlated with search-on Presence at $\rho_w$ = 0.322 ($p$ = 0.060, $n$ = 44) and with search-off Presence at 0.193 ($p$ = 0.262). The first leg sits just above the 0.30 bar, so separability from Presence (HB1) is MARGINAL. G\* kept its brand order from $t_4$ to $t_5$ ($\rho$ = 0.760, one-sided $p$ = 0.0001, $n$ = 38; HB2 CONFIRMED); per-run reliability on $t_5$ again had too few units (HB3 UNDETERMINED); and G\* stayed separable from Consistency (HB4 CONFIRMED). Under the locked completion rule the Grounding gate stays MARGINAL: G\* remains a candidate measure reported beside Presence and Consistency, and the AIAS 4.0 calibration that would add Grounding does not run. Under three of the pre-registered sensitivity analyses (S-Cited, S-LOCO without skincare and S-LOCO without spirits) the gate would read PASS; by the locked rule a sensitivity never changes a verdict.
 
-Structure studies: richer structured data on brands' sites did not go with a higher own-site share (HB44 MARGINAL, $\rho_w$ = 0.145; on $t_5$ alone FALSIFIED). Brands below the programme's recall floor did not differ clearly from the others (HB46 MARGINAL, Cliff's $\delta$ = −0.292, opposite in sign to the prediction). Both identity-load tests fell below their unit floors (UNDETERMINED). Brands' source-class profiles repeated from $t_4$ to $t_5$ (HB48 CONFIRMED, $R$ = 0.454), but they formed no typology (UNSTRUCTURED).
+Structure studies: richer structured data on brands' sites did not go with a higher own-site share (HB44 MARGINAL, $\rho_w$ = 0.145; on $t_5$ alone FALSIFIED). Brands below the programme's recall floor did not differ clearly from the others (HB46 MARGINAL, Cliff's $\delta$ = −0.292, opposite in sign to the prediction). Both identity-load tests fell below their unit floors (UNDETERMINED). Brands' source-class profiles repeated from $t_4$ to $t_5$ (HB48 CONFIRMED, $R$ = 0.454), but they formed no typology (UNSTRUCTURED). A separately pre-registered retest (v1.25) found that the structured-data index ordered brands almost identically at audits 20 days apart ($\rho_w$ = 0.987, $n$ = 77; CONFIRMED), as did its site part (0.973; CONFIRMED) and its knowledge-graph part (1.000; CONFIRMED).
 
 **Keywords:** AI availability; brand availability; AIAS; pre-registration; large language models; web search; retrieval grounding; test-retest reliability; separability; structured data; phantom brands
 
 **JEL codes:** M31; L86, D83, M37
 
-**Paper status:** Pre-registered methodology paper (Paper B of the Grounding component), re-analysis of the stored $t_4$ answers and the $t_5$ answers collected under v0.45's own pre-registration, plus a free re-audit of brand websites; no model was called and nothing was spent. Every verdict is conditional on a MARGINAL Paper A gate (H1 MARGINAL, H3 UNDETERMINED). Gate verdict MARGINAL. Deviations: four entries (§2.6). The $t_6$ legs (Stage 2) and the structured-data retest of v1.25 have not run.
+**Paper status:** Pre-registered methodology paper (Paper B of the Grounding component), re-analysis of the stored $t_4$ answers and the $t_5$ answers collected under v0.45's own pre-registration, plus a free re-audit of brand websites; no model was called and nothing was spent. Every verdict is conditional on a MARGINAL Paper A gate (H1 MARGINAL, H3 UNDETERMINED). Gate verdict MARGINAL. Deviations: four entries (§2.6). The structured-data retest of v1.25 ran once on 3 December 2026 under its own pre-registration (§3.12). The $t_6$ legs (Stage 2) have not run.
 
 # 1. Introduction
 
@@ -94,7 +94,7 @@ A rule fixed before the data (§2.3) decides whether this paper completes the Gr
 
 **Presence and Consistency at $t_5$.** $P_{S0}$, $P_{S1}$, $C^*_{S0}$ and $C^*_{S1}$ at $t_5$ follow Paper A's formulas on a $t_5$ brand table written in v0.42's schema with v0.42's own functions. That table was checked against v0.45's unit table before use: 303 values compared, 0 mismatches.
 
-**Other inputs.** The phantom set F (#46) is the recall-floor flag frozen in Coverage Paper B's roster (González Castro, 2026g; 57 of 112 units: mean recall below 1.0 across the six legacy models at $t_1$). Question channels (#47) are the `channel` field of the probe file: three category-anchored and three cultural questions per category. Identity load $\text{IL}_b$ is v1.19's definition on $t_4$'s search-off answers, construct-valid only in the two-channel categories skincare, cosmetics and automotive. The structured-data richness index SDRI (#44) is Paper A's first-pass audit of the brands' own sites and Wikidata records. A third audit pass of the same protocol ran on 3 December 2026 from 08:40 to 10:07 UTC (887 requests, no paid call); it gave 112 rows with 79 rated, and enters only a sensitivity (S-SDRI-t5) and a descriptive.
+**Other inputs.** The phantom set F (#46) is the recall-floor flag frozen in Coverage Paper B's roster (González Castro, 2026g; 57 of 112 units: mean recall below 1.0 across the six legacy models at $t_1$). Question channels (#47) are the `channel` field of the probe file: three category-anchored and three cultural questions per category. Identity load $\text{IL}_b$ is v1.19's definition on $t_4$'s search-off answers, construct-valid only in the two-channel categories skincare, cosmetics and automotive. The structured-data richness index SDRI (#44) is Paper A's first-pass audit of the brands' own sites and Wikidata records. A third audit pass of the same protocol ran on 3 December 2026 from 08:40 to 10:07 UTC (887 requests, no paid call); it gave 112 rows with 79 rated, and enters this study's tests only through a sensitivity (S-SDRI-t5) and a descriptive. Its agreement with the first pass is the subject of study v1.25 (§3.12).
 
 ## 2.2 Tests
 
@@ -270,9 +270,29 @@ Five of these concern the gate. With only cited sources (S-Cited), and with skin
 
 ![Verdict of each test under each pre-registered sensitivity analysis; shaded cells differ from the primary verdict. C CONFIRMED, M MARGINAL, F FALSIFIED, U UNDETERMINED, CR CONFIRMED_REVERSED. ](../../reports/figs/v122/chart_09_sensitivity.pdf){#fig:sens width=96%}
 
-## 3.12 Structured-data stability, first to third audit pass (v1.25): placeholder
+## 3.12 Structured-data stability, first to third audit pass (v1.25)
 
-\begin{center}\fbox{\parbox{0.92\linewidth}{\textbf{PLACEHOLDER: NOT RUN. No result is reported here.} Study v1.25 (pre-registration tag \texttt{v1.25-prereg-r1}, locked on 3 December 2026) tests whether the brand-site structured-data index SDRI holds between Paper A's first audit pass and this study's third pass (H\_SDRI\_Retest, with site-only and knowledge-graph-only secondary tests). It runs once, on archived audit data, after its OSF anchor. This section will be filled from v1.25's verdict file when that file exists; until then the third pass enters this paper only through S-SDRI-t5 (§3.11) and its counts in §2.1.}}\end{center}
+Study v1.25 has its own pre-registration (tag `v1.25-prereg-r1`, locked on 3 December 2026 after this study's Stage 1) and re-analyses archived audit data only. It correlates each unit's SDRI at Paper A's first pass (13 November 2026) with its SDRI at this study's third pass, 20 days later, same protocol and fetcher, using Paper A's $\rho_w$ with a one-sided within-category permutation $p$ (10,000 draws) and a 90% bootstrap interval (2,000 draws, reported only); the two secondary tests apply the same statistic to SDRI's site part (indicators 1 to 5) and its knowledge-graph part (6 to 8, Wikidata and Wikipedia). A test is CONFIRMED at $\rho_w \geq 0.70$ with $p < 0.05$, FALSIFIED below 0.50 and UNDETERMINED below 30 units; anything else is MARGINAL. The three tests were unseen before the run; v1.25's deviation log (Entry 2, written before its Stage 1) labels the fetch-outcome part of the descriptive "partly seen", because the count of each fetch outcome at each pass had been read. Stage 1 ran once on 3 December 2026 (commit `1994664`).
+
+Table: Every test of study v1.25, in its scorer's words (`v125_verdicts.json`). $p$ is one-sided, from 10,000 within-category permutations. S-COI repeats each test without Denon and the five agency-tie brands.
+
+| Test | Role | Units | $\rho_w$ | 90% interval | $p$ | Verdict | S-COI |
+|:--------------------|:----------|------:|------:|:--------------|------:|:-------------|:--------------------|
+| H_SDRI_Retest | primary | 77 | 0.987 | 0.968 to 0.996 | 0.0001 | CONFIRMED | 0.987, $n$ = 74, CONFIRMED |
+| H_SDRI_Retest_site | secondary | 77 | 0.973 | 0.945 to 0.992 | 0.0001 | CONFIRMED | 0.973, $n$ = 74, CONFIRMED |
+| H_SDRI_Retest_kg | secondary | 107 | 1.000 | 1.000 to 1.000 | 0.0001 | CONFIRMED | 1.000, $n$ = 101, CONFIRMED |
+
+H_SDRI_Retest is **CONFIRMED**; H_SDRI_Retest_site is CONFIRMED and H_SDRI_Retest_kg is CONFIRMED. The pre-registration predicted CONFIRMED for all three. The primary test rated 77 units (headphones 12, skincare 15, cosmetics 21, automotive 11, spirits 18; categories left out: none) and the site test the same units; the knowledge-graph part is rated whether or not a site could be fetched, so it covers 107 units (headphones 16, skincare 24, cosmetics 24, automotive 19, spirits 24). The lower ends of the intervals, 0.968 and 0.945, are far above the 0.70 bar. The knowledge-graph part did not change for any unit, so its $\rho_w$ is exactly 1 and its interval has no width. S-COI changes no verdict.
+
+The descriptive record (D_Change, no verdict) shows where the few changes sit. Of the 107 units present at both passes (the five defunct automotive brands, which have no own site, are left out), 6 of the 77 with every site indicator read at both passes (7.8%) changed at least one of indicators 1 to 5 (units changed, of 77: i1 2, i2 2, i3 3, i4 2, i5 0). Of the 107 units with knowledge-graph indicators at both passes, 0 changed any of them (0 changes across indicators 6 to 8). The home-page fetch outcome, first pass to third, was: blocked to blocked 22; blocked to fetched 1; fetched to fetched 77; robots.txt unreadable to fetched 1; robots.txt unreadable to robots.txt unreadable 6 ("partly seen"). Units fetched at the first pass and not at the third: 0; the reverse: 2.
+
+Paper A's own check of this kind (AQ4) re-fetched only the home page, 9 days 11 hours after the first pass began, and found 0 of 77 units (0%) with a change in indicators 1 to 5 read from that page alone. Over 20 days and all three pages, 6 of 77 changed. The two counts differ in interval and in the pages read, so they are set side by side as a description only; no test compares them.
+
+![Left: $\rho_w$ between the first and third audit passes for SDRI and its two parts, with 90% bootstrap intervals (filled) and under S-COI (open); shaded, the CONFIRMED band ($\geq 0.70$) and the FALSIFIED band ($< 0.50$). Right: units whose indicator differs between the passes, of the units with a value at both. ](../../reports/figs/v122/chart_10_sdri_passes.pdf){#fig:v125 width=100%}
+
+For this paper the result bears on #44. SDRI gave almost the same brand order 20 days apart, so the weak link between SDRI and own-site share (HB44, §3.7) does not come from a reading that drifts between audits: over these weeks brands' structured data and Wikidata records barely moved.
+
+The retest has limits of its own. Two snapshots 20 days apart show short-term stability and say nothing about durability over months. The audit reads static HTML only, at most three pages per brand, from one US vantage point; sites that blocked the crawler or whose `robots.txt` could not be read at the first pass have no site score and are outside the primary and site tests, so their stability is unknown. SDRI takes nine values and its knowledge-graph part four, so ranks carry many ties ($\rho_w$ uses average ranks), and with so few changes $\rho_w$ near 1 is expected. The AQ4 contrast mixes two windows and two page sets.
 
 ## 3.13 Stage 2: the $t_6$ legs of #45 (pending)
 
@@ -294,7 +314,7 @@ Every verdict is conditional on Paper A's MARGINAL gate and the pre-registrant's
 
 # 6. What follows
 
-Three things remain on the record for this study. Stage 2 runs the $t_6$ legs of #45 once $t_6$ is collected and scored (§3.13). Study v1.25, locked on 3 December 2026, tests the stability of the structured-data index from the first to the third audit pass and will fill §3.12. Whether anything further runs on Grounding, and in what form, is the pre-registrant's decision on the record; a locked pre-registration never changes, so any new test of the Presence leg would need its own pre-registration and fresh data.
+Two things remain on the record for this study. Stage 2 runs the $t_6$ legs of #45 once $t_6$ is collected and scored (§3.13). Study v1.25, the retest of the structured-data index from the first to the third audit pass, has run and is reported in §3.12. Whether anything further runs on Grounding, and in what form, is the pre-registrant's decision on the record; a locked pre-registration never changes, so any new test of the Presence leg would need its own pre-registration and fresh data.
 
 # Declarations {-}
 
@@ -326,7 +346,7 @@ During the preparation of this work the author used AI tools (Anthropic's Claude
 
 ## Data and code availability {-}
 
-Deposited at OSF (osf.io/ec6wh), `methodology/v1_22/`, before $t_5$'s first call: the locked pre-registration and its drafts, the lock manifest, the deviation log's anchor file and the decision record, the scorer with its tests, and the synthetic dry-run records (`prereg/`, `anchor/`, `scripts/`, `dryrun/`). At publication the deposit adds the Stage 1 outputs (`outputs/stage1/`, with the per-unit G\* tables of both waves and HB2's record for v0.45), the post-lock supplement, the $t_5$ brand table with its check, the third-pass audit records and SDRI table, the continued deviation log, and this paper with the scripts that fill it and draw its figures (branch `v1.22-paper` of github.com/thirdsystem-aias/aias). The $t_4$ and $t_5$ answers are in the deposits of v0.42 and v0.45.
+Deposited at OSF (osf.io/ec6wh), `methodology/v1_22/`, before $t_5$'s first call: the locked pre-registration and its drafts, the lock manifest, the deviation log's anchor file and the decision record, the scorer with its tests, and the synthetic dry-run records (`prereg/`, `anchor/`, `scripts/`, `dryrun/`). At publication the deposit adds the Stage 1 outputs (`outputs/stage1/`, with the per-unit G\* tables of both waves and HB2's record for v0.45), the post-lock supplement, the $t_5$ brand table with its check, the third-pass audit records and SDRI table, the continued deviation log, and this paper with the scripts that fill it and draw its figures (branch `v1.22-paper` of github.com/thirdsystem-aias/aias). The $t_4$ and $t_5$ answers are in the deposits of v0.42 and v0.45. Study v1.25's locked pre-registration, scorer and anchor are deposited under `methodology/v1_25/`; its Stage 1 verdict file (branch `gb-remaining-prereg`, commit `1994664`), from which §3.12 is filled, is copied unchanged into this paper's branch.
 
 # References {-}
 

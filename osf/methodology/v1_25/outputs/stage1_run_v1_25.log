@@ -1,0 +1,5 @@
+start_utc 2026-12-03T19:08:26Z
+cmd: ~/aias/venv/bin/python scripts/score_v1_25.py --stage 1 --pass1 ../v1_13/audit/v1_13_sdri.csv --pass3 /Users/pablou/aias/_worktrees/_runner_tmp/r1203d/inputs/v1_22_sdri_t5.csv
+~/aias/venv/bin/python scripts/score_v1_25.py --stage 1 --pass1  --pass3   1.11s user 0.03s system 71% cpu 1.592 total
+exit_code 0
+end_utc 2026-12-03T19:08:28Z
