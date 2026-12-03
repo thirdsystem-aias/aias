@@ -1,0 +1,158 @@
+{
+ "phase": "v0.48",
+ "revision": "r2",
+ "tag": "v0.48-prereg-r1",
+ "tag_object": "62a9808b21970292d5ad47a479de9df471ef2818",
+ "commit": "f54cd65106dd5130ecff1f54ac0844d052d73139",
+ "tree": "9e1eebc23c093155acdcb8e47fe943bcc8a233df",
+ "branch": "option-b-kit",
+ "tagger_date": "2026-12-03T09:19:32-06:00",
+ "remote_tag_refs": "62a9808b21970292d5ad47a479de9df471ef2818\trefs/tags/v0.48-prereg-r1\nf54cd65106dd5130ecff1f54ac0844d052d73139\trefs/tags/v0.48-prereg-r1^{}",
+ "recorded_utc": "2026-12-03T15:24:27Z",
+ "repository": "https://github.com/thirdsystem-aias/aias.git",
+ "osf_deposit": "https://osf.io/ec6wh/ (osfstorage: v48/prereg, v48/prereg/scripts, v48/prereg/scripts/tests, v48/anchor)",
+ "osf_deposit_record": {
+  "by": "control chat, on Pablo's go of Thu Dec 3, 2026, 9:09 am CT",
+  "tool": "osf_deposit.py 1.0",
+  "time_utc": "2026-12-03T15:22:09+00:00",
+  "files": 16,
+  "verified": "all match (SHA-256, OSF listing after upload)",
+  "receipt_sha256": "0649fa9969104c4bf89409c5c2f62b544dd26614c52007b9cce168434c76da65",
+  "independent_check": "public OSF API without a token, every file's SHA-256 against git show at the tag: 16 match, 0 differ, 0 missing, 0 extra (control chat, Thu Dec 3, 2026, ~9:23 am CT)"
+ },
+ "locked_files": {
+  "osf/v48/anchor/DEVIATIONS.md": {
+   "sha256": "a78f1f7ac091369c77db892d1dd6908a3ee47305bfc14b33b6a8a243ff752994",
+   "git_blob": "e5d390ae5d28fc0b363c43b90bf2f3d27c07794a"
+  },
+  "osf/v48/prereg/PRE_REGISTRATION_v0_48.md": {
+   "sha256": "ff2af204ec09530b7bbf3283c9ece0c154715350e0d20ae975387fc68ae350f0",
+   "git_blob": "d370d9373dcde2b8da3b44a792729b8fe3e24470"
+  },
+  "osf/v48/prereg/cost_v48.json": {
+   "sha256": "3ff417c3cf8eb5a732b9603b785de4a6bfcebc1722e00f54f019698155a64667",
+   "git_blob": "e306d7b8a5ccc334f180e168f5bde7c017734e6a"
+  },
+  "osf/v48/prereg/dry_run_v48.json": {
+   "sha256": "cb1366465156a692825ba0fe9b47db480e3f7267608dd47ddf792191e0708992",
+   "git_blob": "922298dda0b7198a703e4a4250f3907ecec0a9d4"
+  },
+  "osf/v48/prereg/models_list_check_v48.json": {
+   "sha256": "b713514b8626ff28f7779bdc86bc65b12e3a503b797b47c891aaa5e11bccc879",
+   "git_blob": "49f4d332798ef33746f99833a85fcb3291e221b6"
+  },
+  "osf/v48/prereg/price_reads_v48.md": {
+   "sha256": "72a45c5caabc2dfd9cf6f2a84a3fc9957f661457d6061b5d216613dcc5594fcf",
+   "git_blob": "91fcae93081e093f1d22fa64aa04fe083d1fc5bb"
+  },
+  "osf/v48/scripts/cost_v48.py": {
+   "sha256": "8937ed60565f4c619dcccb8eecdc1a319ddeb2658e4e483af38ba4a3d2c4b577",
+   "git_blob": "7160114be2e25400d310f1b873720021340d8fe3"
+  },
+  "osf/v48/scripts/guard_v48.py": {
+   "sha256": "1e27ab8188ca8d55908ad32e728ada0e06ba39538fc25e1b3e396d9586e01151",
+   "git_blob": "9b6604296ec6c293a50102f398221a6267ccfb7c"
+  },
+  "osf/v48/scripts/lock_manifest_v48.py": {
+   "sha256": "71ef859c866f58d79eb0152d6f161bbcb311ce47a099ba78eb7f771ac4f6139e",
+   "git_blob": "80ec7314558394d3abf882402b760d3e89e32dd5"
+  },
+  "osf/v48/scripts/mc_served_v48.py": {
+   "sha256": "04085d231ef5fc90d12fdf6c5967c591f6a79e710dc88f62e7a6c8f18f461687",
+   "git_blob": "13753ff6edabe899b465799e7acd23ca74500f2d"
+  },
+  "osf/v48/scripts/run_acquisition_v48.py": {
+   "sha256": "b2afacaeeccbf514fb98a64fc132ef49d2df8164f2990b98d032e9a4de888ba0",
+   "git_blob": "3b2b7ba9cf0fd7cc47a9c7727c8d00c868f237bb"
+  },
+  "osf/v48/scripts/v48_provenance.py": {
+   "sha256": "268535cb73fa84b7e33209392e451b9ca60447478d9193d68270ef34a7394f91",
+   "git_blob": "63de4b667b129d2e9e5ff521dca04d9473ecdbc2"
+  },
+  "osf/v48/scripts/tests/dry_run_v48.py": {
+   "sha256": "a55defa5b5bfe15b304f3dac2cf0860eeacc80968be5b4150c4b72f2175923f5",
+   "git_blob": "588d259f7b60ef55a83512790b933727777279a0"
+  },
+  "osf/v48/scripts/tests/harness_v48.py": {
+   "sha256": "03aa5d72c615e735e5dcbb2e36409c429b99402911afdbc409035f81190b617f",
+   "git_blob": "90f1cd4d4b0da99f31f0d3a70b70c78ef677b32e"
+  },
+  "osf/v48/scripts/tests/test_kit_v48.py": {
+   "sha256": "4e9667f02f84b175a869442086743ef85f211c1f4dd1e9a4eb1d4155e4003b36",
+   "git_blob": "aeb6e4a1ae9b74d1d13731912998ae5da50c8e59"
+  },
+  "osf/v19/run_v0_19.py": {
+   "sha256": "e716f6ffe78bc9f27389ad8ecdd24daa5287bd5ec0a7c3b9c3ed27e7a97d8c22",
+   "git_blob": "1fb6d07b792fca430ad457a20f71f057b21a3840"
+  },
+  "protocol/__init__.py": {
+   "sha256": "89b9816934e936582eed3695653d080d06d2f9750eb9ffe5e590963122d5f47b",
+   "git_blob": "3b07f3aeb9fd302054cf62944e1ab1f270d1dc4f"
+  },
+  "protocol/providers.py": {
+   "sha256": "8783ff4df4ef2325c24408a5a032961bcb23e198b73c9fef7666def7aed5a85d",
+   "git_blob": "e2ed8b6acfe3d0353b75022d7e847f77b6554fe1"
+  },
+  "scripts/run_acquisition_v20.py": {
+   "sha256": "1eca4ff7423ffe53b5a2098391a116684c1d718dbe56d02816c7caf378c8c4f0",
+   "git_blob": "8ea5d5af6ca7ff979ea14f2ed96f70f1a115eb5b"
+  },
+  "scripts/run_acquisition_v21.py": {
+   "sha256": "f29bb0ade9d74e56a21c9343e191510dd30c91a52063760f7b819c0fa6f9a436",
+   "git_blob": "fb7bf537b33eea351d39aae2cb1bd4ca1c6ac187"
+  },
+  "scripts/run_acquisition_v22.py": {
+   "sha256": "59f711b82efb0846f8305e7d84423667571e819aa80ad071edb01c9b1c883cfe",
+   "git_blob": "076b96681906646dcf3050f22247530a71503554"
+  },
+  "scripts/acquire_v0_23.py": {
+   "sha256": "7056f4fa88a9c2e353421f9a967470375db77f5f4a17603115810681b87152da",
+   "git_blob": "a9347905033560fe1d4990082ed3d91aa25eb8f4"
+  },
+  "osf/v41/scripts/run_acquisition_v41.py": {
+   "sha256": "c6b07e5bff76e13ec3d3f3fc6c2dfbcec5b26cf914a0c72cac8f1bdc2ba4fb7b",
+   "git_blob": "56f0cc2536112de46cc914bf32db96e967c70d49"
+  },
+  "osf/v41/scripts/v41_provenance.py": {
+   "sha256": "6a311141f7c246ae719b04ea1da64746bb6a7080f47127abfa3fda206e5f0eb1",
+   "git_blob": "7e7af5715b43821289e6dc71ec20516bd257da2c"
+  },
+  "osf/v41/prereg/acquisition_manifest_v41.md": {
+   "sha256": "e97d72a14ab8cf9aee9b4589f369db4b0e25375f4faeaf77568bb1351247e59c",
+   "git_blob": "804ab9b56babba4749d0bc77b63d494cc5d4e0ac"
+  },
+  "osf/v41/data/v41_provenance.csv": {
+   "sha256": "9b6a82d1d23b1f203ea3888a7c534b7514d69921780fd907170e97422f58f8ac",
+   "git_blob": "1c830ede05ecaec70a14ccfda55c128fe8587898"
+  },
+  "osf/v19/phase_a_queries.jsonl": {
+   "sha256": "276f8f5c16a9b28e813842601b5ecc416b78e6948bfefdf2df7d617b658c687e",
+   "git_blob": "47b35416303ce4d1fdb5952c33108b9352e67183"
+  },
+  "osf/v19/phase_b_queries.jsonl": {
+   "sha256": "75e4838dee08d6862118b6d4ef19d3f38b2d061e8059afc402eab88f874c4188",
+   "git_blob": "cbc63a66e9e37200cb2b177b1855ba4b1b4e24c1"
+  },
+  "osf/v19/thresholds_v0_19.json": {
+   "sha256": "542fd89b9406d18bb8635baa64d99fa1ce0999cd183f16aa56d3fb023cf6aa61",
+   "git_blob": "361e60f8270dae01d93bf4d62023d20d1e56aea8"
+  },
+  "prereg/v0_20_registry.json": {
+   "sha256": "eb9559eaa6595eaf588dc5ec26c5c742d14c91d4ea93aaedd1e4577e3fa25782",
+   "git_blob": "7a33141421a9d453ee1e6d2be375c35cc9678453"
+  },
+  "prereg/v0_21_registry.json": {
+   "sha256": "45efbae5db983c24e00ad30d4b66369e685857295e8fd292a0ee0ca73349b5d3",
+   "git_blob": "63198885831ab64420ee4657597cc24db8264e0b"
+  },
+  "prereg/v0_22_automotive_content.py": {
+   "sha256": "431f919c809c6260815b9a7a10fe14cb915ae2ce67660aaa6ef48227783d66b9",
+   "git_blob": "9e5b15f9038b38e463b1cb573b92ea4dd32319fb"
+  }
+ },
+ "collection": {
+  "raw_dir": "osf/v48/data/",
+  "exists_at_anchor": false,
+  "launch": "runner, run_acquisition_v48.py, first full hour (:00 UTC) at least 30 minutes after this anchor is posted, not before 2026-12-03T20:00:00Z, no other paid run going (pre-registration section 9)"
+ }
+}
