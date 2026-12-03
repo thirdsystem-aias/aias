@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-acquire_v1_26.py -- AIAS(TM) v1.26 (#33, Coverage wording) acquisition. DRAFT r0 skeleton: no paid call is possible
+acquire_v1_26.py -- AIAS(TM) v1.26 (#33, Coverage wording) acquisition. DRAFT r1 kit: no paid call is possible
 from this draft (the prereg guard refuses until tag v1.26-prereg-r1 is on origin and the OSF anchor names it).
 
 IMPORTED, not forked: the provider call functions, the retry policy (_call_with_retry), the pause between calls and
@@ -9,11 +9,12 @@ So W0 is asked exactly as Paper A asked it (same functions, settings, output cap
 
 Added here (pre-registration section 6): the four-model panel, the 225 probes of three arms, the interleaved order,
 the cost guard with today's prices (pause at $80, hard stop at $100, worst case of every in-flight request reserved),
-the window, the one-collection guard, the Option B guard (this collection starts only after Option B's legacy round
+the window, the one-collection guard, the Option B guard (this collection starts only after Option B (v0.48)'s legacy round
 is recorded complete), the availability record guard, and a dry run with fake providers (no network).
-Modes: --dry-run (no network, no keys), --collect (refuses before the lock).
+Modes: --dry-run (no network, no keys), --collect (refuses before the lock; r1: complete loop with journal, resume and re-run pass).
 """
 import argparse
+import collections
 import hashlib
 import json
 import os
@@ -55,8 +56,12 @@ PRICES = {"claude-fable-5-2": (8.0, 40.0), "gpt-6.2-astra": (8.0, 40.0), "gemini
           "gpt-6-astra": (10.0, 50.0)}         # US$ per 1M tokens in / out, vendor pages read 2026-12-03 (section 6.2)
 CAP_USD, PAUSE_USD = 100.0, 80.0
 IN_WORST, OUT_WORST = 200, 16384
-WINDOWS = [(datetime(2026, 12, 8, 6, 0, 0, tzinfo=timezone.utc), datetime(2026, 12, 11, 5, 59, 59, tzinfo=timezone.utc)),
+# r1 (section 6.2): the window opens Fri 2026-12-04 00:00 UTC; the other guards (lock tag, OSF anchor, Option B's
+# completion record, no other paid collection, availability record) decide when collection may actually start.
+# Tue 2026-12-08 06:00 UTC is the latest planned start (a plan, not a guard); no request after Fri 2026-12-11 05:59:59.
+WINDOWS = [(datetime(2026, 12, 4, 0, 0, 0, tzinfo=timezone.utc), datetime(2026, 12, 11, 5, 59, 59, tzinfo=timezone.utc)),
            (datetime(2026, 12, 12, 6, 0, 0, tzinfo=timezone.utc), datetime(2026, 12, 18, 5, 59, 59, tzinfo=timezone.utc))]
+LATEST_PLANNED_START = datetime(2026, 12, 8, 6, 0, 0, tzinfo=timezone.utc)
 AVAILABILITY_MAX_AGE_H = 48
 
 
@@ -113,23 +118,29 @@ def prereg_guard(ls_remote=None):
 
 
 def option_b_guard(now):
-    """Section 6.4: start only after Option B's legacy round is recorded complete. Record:
-    {raw_path, raw_sha256, last_call_utc, recorded_by}; the raw file must still have that SHA-256, no record in it may
-    finish later, and the last call must be in the past."""
+    """Section 6.2: start only after Option B (v0.48)'s L5 legacy round is recorded complete. Record:
+    {raw_files: [{path, sha256}, ...] (or the r0 form raw_path + raw_sha256), last_call_utc, recorded_by}. v0.48 writes
+    one response file per substrate and phase, so r1 accepts a list. Every file must still have its SHA-256, no record
+    in any of them may finish later than last_call_utc, and last_call_utc must be in the past."""
     if not OPTION_B_RECORD.exists():
         sys.exit(f"REFUSED: {OPTION_B_RECORD.name} missing: Option B's legacy round is not recorded complete")
     rec = json.loads(OPTION_B_RECORD.read_text(encoding="utf-8"))
-    raw = Path(rec.get("raw_path") or "")
-    if not raw.is_file() or _sha256(raw) != rec.get("raw_sha256"):
-        sys.exit("REFUSED: Option B raw file missing or changed since it was recorded complete")
+    files = rec.get("raw_files") or ([{"path": rec.get("raw_path"), "sha256": rec.get("raw_sha256")}]
+                                     if rec.get("raw_path") else [])
+    if not files:
+        sys.exit("REFUSED: Option B completion record names no raw file")
     last = datetime.fromisoformat(rec["last_call_utc"])
-    for line in raw.read_text(encoding="utf-8").splitlines():
-        try:
-            t = json.loads(line).get("finished_utc")
-        except (json.JSONDecodeError, AttributeError):
-            continue
-        if t and datetime.fromisoformat(t) > last:
-            sys.exit("REFUSED: an Option B call finished after its recorded last call")
+    for f in files:
+        raw = Path(f.get("path") or "")
+        if not raw.is_file() or _sha256(raw) != f.get("sha256"):
+            sys.exit(f"REFUSED: Option B raw file {raw} missing or changed since it was recorded complete")
+        for line in raw.read_text(encoding="utf-8").splitlines():
+            try:
+                t = json.loads(line).get("finished_utc")
+            except (json.JSONDecodeError, AttributeError):
+                continue
+            if t and datetime.fromisoformat(t) > last:
+                sys.exit("REFUSED: an Option B call finished after its recorded last call")
     if not last < now:
         sys.exit("REFUSED: Option B's recorded last call is not in the past")
     return rec
@@ -172,9 +183,9 @@ def other_collection_guard(commands=None):
 class Guard:
     """Cost guard and windows, checked before every request (as acquire_v1_12.Guard, today's prices)."""
 
-    def __init__(self, spent=0.0, approved=False, clock=_utcnow):
+    def __init__(self, spent=0.0, approved=False, clock=None):
         self.spent, self.reserved, self.approved, self.stopped = float(spent), 0.0, approved, None
-        self.clock = clock
+        self.clock = clock or (lambda: _utcnow())      # looked up at call time (one clock for every check)
         self.lock = threading.Lock()
 
     def reserve(self, model_id):
@@ -230,34 +241,53 @@ def build_specs(probes):
 
 
 # ------------------------------------------------------------------ sending
-def make_sender(dispatch, call_with_retry, served_ok, guard, pause, sleep=time.sleep):
+def make_sender(dispatch, call_with_retry, served_ok, guard, pause, sleep=time.sleep, settings=None):
+    """One call, as acquire_v1_12.send_call: the imported retry policy, then one retry of an empty answer (Paper A's
+    rule), the guard before every request, the imported pause after the call. Returns (record or None, guard stop);
+    a call stopped before any request was billed is not written (missing cell)."""
     def send_call(spec, probes_sha, pass_no):
         model, p = spec["model"], spec["probe"]
         billed = []
 
         def request(model_id, prompt, search, system=None):
             w = guard.reserve(model_id)
+            when = _utcnow().isoformat()
             try:
                 out = dispatch[model["provider"]](model_id, prompt, search, system)
             except Exception as e:
-                timeout = "timeout" in (type(e).__name__ + str(e)).lower()
-                billed.append({"usd": w if timeout else 0.0, "estimated": timeout, "error": type(e).__name__})
+                timeout = "timeout" in (type(e).__name__ + type(e.__cause__).__name__ + str(e)).lower()
+                billed.append({"utc": when, "usd": w if timeout else 0.0, "estimated": timeout,
+                               "input_tokens": None, "output_tokens": None, "thinking_tokens": None,
+                               "error": type(e).__name__})
                 guard.settle(w, billed[-1]["usd"])
                 raise
             c = usd(model_id, model["provider"], out.get("tokens_in"), out.get("tokens_out"), out.get("tokens_thought"))
-            billed.append({"usd": c, "estimated": False, "input_tokens": out.get("tokens_in"),
-                           "output_tokens": out.get("tokens_out"), "thinking_tokens": out.get("tokens_thought")})
+            billed.append({"utc": when, "usd": c, "estimated": False, "input_tokens": out.get("tokens_in"),
+                           "output_tokens": out.get("tokens_out"), "thinking_tokens": out.get("tokens_thought"),
+                           "error": None})
             guard.settle(w, c)
             return out
 
         ts = _utcnow().isoformat()
-        out, attempts, err, stop = None, 0, None, None
+        out, attempts, err, stop, empty_retry = None, 0, None, None, False
         try:
             out, attempts, err = call_with_retry(request, model["model_id"], p["prompt"], False, None)
         except GuardStop as e:
             stop = str(e)
+        if stop is None and out is not None and not (out.get("text") or "").strip():
+            empty_retry = True
+            try:
+                out2, a2, err2 = call_with_retry(request, model["model_id"], p["prompt"], False, None)
+                attempts += a2
+                if out2 is not None:
+                    out = out2
+                if err2:
+                    err = err2
+            except GuardStop as e:
+                stop = str(e)
         if stop is not None and not billed:
             return None, stop
+        ts_end = _utcnow().isoformat()
         sleep(pause.get(model["provider"], 1.0))
         status = "error" if out is None else ("empty" if not (out.get("text") or "").strip() else "ok")
         out = out or {}
@@ -270,22 +300,25 @@ def make_sender(dispatch, call_with_retry, served_ok, guard, pause, sleep=time.s
                "text": out.get("text", ""), "status": status, "error": err if stop is None else (err or f"guard: {stop}"),
                "finish_reason": out.get("finish_reason"), "input_tokens": out.get("tokens_in"),
                "output_tokens": out.get("tokens_out"), "thinking_tokens": out.get("tokens_thought"),
-               "attempts": max(attempts, len(billed)), "billed_attempts": billed,
+               "settings": settings, "attempts": max(attempts, len(billed)), "empty_retry": empty_retry,
+               "paused_continued": out.get("paused_continued", False), "billed_attempts": billed,
                "usd_billed": float(sum(b["usd"] for b in billed)), "guard_stop": stop, "probes_sha256": probes_sha,
-               "started_utc": ts, "finished_utc": _utcnow().isoformat()}
+               "started_utc": ts, "finished_utc": ts_end}
         return rec, stop
     return send_call
 
 
-def run_collection(specs, send_call, probes_sha, done=frozenset(), write=None, max_conc=4):
-    """One worker per model, in parallel; within a model the spec order. Resumable: call IDs in `done` are skipped."""
+def run_collection(specs, send_call, probes_sha, done=frozenset(), write=None, max_conc=4, pass_of=None):
+    """One worker per model, in parallel; within a model the spec order. Resumable: call IDs in `done` are skipped.
+    A guard stop ends every worker (the guard refuses all later requests)."""
     lock, stops, recs = threading.Lock(), [], []
+    pass_of = pass_of or (lambda cid: 1)
 
     def worker(model_id):
         for s in specs:
             if s["model"]["model_id"] != model_id or s["call_id"] in done:
                 continue
-            rec, stop = send_call(s, probes_sha, 1)
+            rec, stop = send_call(s, probes_sha, pass_of(s["call_id"]))
             with lock:
                 if rec is not None:
                     recs.append(rec)
@@ -297,6 +330,84 @@ def run_collection(specs, send_call, probes_sha, done=frozenset(), write=None, m
     with ThreadPoolExecutor(max_workers=max_conc) as ex:
         list(ex.map(worker, [m["model_id"] for m in PANEL]))
     return recs, stops
+
+
+# ------------------------------------------------------------------ journal, resume and the re-run pass
+def read_raw(path=RAW_PATH):
+    recs = []
+    if Path(path).exists():
+        for line in Path(path).read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                try:
+                    recs.append(json.loads(line))
+                except json.JSONDecodeError:
+                    continue        # a line cut by a crash is skipped; its call is re-sent (it has no answer)
+    return recs
+
+
+def answered(r, served_ok):
+    """As acquire_v1_12.answered: status ok, non-empty text, no error, served ID accepted."""
+    return (r.get("status") == "ok" and bool((r.get("text") or "").strip()) and not r.get("error")
+            and served_ok(r.get("model_requested"), r.get("served_model")))
+
+
+def journal(path):
+    """Append one record per call, flushed and fsynced before the next (the journal is the raw file itself). A last
+    line cut by a crash is closed with a newline first, so the next record starts on its own line."""
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    if Path(path).exists() and Path(path).stat().st_size:
+        with open(path, "rb") as f:
+            f.seek(-1, os.SEEK_END)
+            cut = f.read(1) != b"\n"
+        if cut:
+            with open(path, "a", encoding="utf-8") as f:
+                f.write("\n")
+
+    def write(rec):
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            f.flush()
+            os.fsync(f.fileno())
+    return write
+
+
+def log_guard(event, path=GUARD_LOG):
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "a", encoding="utf-8") as f:
+        f.write(json.dumps({"utc": _utcnow().isoformat(), **event}, ensure_ascii=False) + "\n")
+
+
+def collect_core(specs, probes_sha, dispatch, call_with_retry, served_ok, pause, settings, guard,
+                 raw_path=RAW_PATH, log_path=GUARD_LOG, sleep=time.sleep):
+    """The --collect loop (section 6.2). Resumes from the raw file: a call answered there is never re-sent; a call is
+    sent at most MAX_PASSES (2) times in all. Pass round 1 sends every call not yet answered; round 2 (the re-run pass)
+    re-sends, once, the calls of round 1 that came back unanswered (error, empty, or served ID not accepted). Calls
+    still unanswered after two passes, or never sent because the guard stopped, are missing cells."""
+    rounds = []
+    for rnd in (1, 2):
+        recs = read_raw(raw_path)
+        passes = collections.Counter(r["call_id"] for r in recs)
+        done = {r["call_id"] for r in recs if answered(r, served_ok)}
+        todo = [s for s in specs if s["call_id"] not in done and passes[s["call_id"]] < MAX_PASSES]
+        if not todo or guard.stopped:
+            break
+        send = make_sender(dispatch, call_with_retry, served_ok, guard, pause, sleep=sleep, settings=settings)
+        new, stops = run_collection(todo, send, probes_sha, write=journal(raw_path),
+                                    pass_of=lambda cid: passes[cid] + 1)
+        rounds.append({"round": rnd, "to_send": len(todo), "written": len(new),
+                       "answered": sum(answered(r, served_ok) for r in new), "stops": stops[:1]})
+        if stops:
+            log_guard({"event": "stopped", "reason": stops[0], "spend": round(guard.spent, 6)}, log_path)
+            break
+    recs = read_raw(raw_path)
+    passes = collections.Counter(r["call_id"] for r in recs)
+    done = {r["call_id"] for r in recs if answered(r, served_ok)}
+    return {"rounds": rounds, "answered": len(done), "expected": len(specs),
+            "missing_after_two_passes": sum(1 for s in specs if s["call_id"] not in done
+                                            and passes[s["call_id"]] >= MAX_PASSES),
+            "not_sent_or_resumable": sum(1 for s in specs if s["call_id"] not in done
+                                         and passes[s["call_id"]] < MAX_PASSES),
+            "spend_usd": round(guard.spent, 6), "stopped": guard.stopped}
 
 
 # ------------------------------------------------------------------ dry run (no network)
@@ -328,7 +439,7 @@ def dry_run(out_path=DRY_RUN_PATH, clock=None):
     send2 = make_sender(fake_dispatch(capped), simple_retry, lambda a, b: a == b, g2, {}, sleep=lambda s: None)
     recs2, stops2 = run_collection(specs, send2, sha, max_conc=1)
     first = [s["probe"]["arm"] for s in specs if s["model"]["model_id"] == PANEL[0]["model_id"] and s["run"] == 1][:30]
-    doc = {"phase": "v1.26", "draft": "r0", "network": False, "probes_sha256": sha, "specs": len(specs),
+    doc = {"phase": "v1.26", "draft": "r1", "network": False, "probes_sha256": sha, "specs": len(specs),
            "per_model": {m["model_id"]: sum(1 for s in specs if s["model"] is m) for m in PANEL},
            "per_arm": {a: sum(1 for s in specs if s["probe"]["arm"] == a) for a in ARMS},
            "first_30_arms_model1_run1": first, "records_written": len(recs), "stops": stops,
@@ -341,15 +452,32 @@ def dry_run(out_path=DRY_RUN_PATH, clock=None):
 
 # ------------------------------------------------------------------ collect (refuses before the lock)
 def collect(approve_past_80=False):
+    """--collect. Refuses unless: tag v1.26-prereg-r1 is on origin and the OSF anchor file names its commit; now is
+    inside a window; no other paid collection runs; Option B (v0.48) is recorded complete; the availability record is
+    at most 48 h old. Then sends with Paper A's imported call functions, retry policy, pause and settings."""
     commit = prereg_guard()
+    print(f"prereg guard passed: {PREREG_TAG} -> {commit}")
     now = _utcnow()
     if not in_window(now):
-        sys.exit("REFUSED: outside the collection windows (section 6.4)")
+        sys.exit("REFUSED: outside the collection windows (section 6.2)")
     other_collection_guard()
-    option_b_guard(now)
+    ob = option_b_guard(now)
+    print(f"Option B guard passed: last call {ob['last_call_utc']}")
     availability_guard(now)
-    raise NotImplementedError(f"r0 skeleton ({commit}): the --collect loop (journal, re-run pass, keys) is completed "
-                              "and tested before the lock (open item 6)")
+    A12 = load_a12()
+    A12.require_keys()                      # exits naming any missing variable; never prints a key
+    probes, sha = load_probes()
+    specs = build_specs(probes)
+    spent = sum(float(r.get("usd_billed") or 0.0) for r in read_raw(RAW_PATH))
+    guard = Guard(spent=spent, approved=approve_past_80)
+    if approve_past_80:
+        log_guard({"event": "approval to spend past $80 (--approve-past-80)", "spend_so_far": spent}, GUARD_LOG)
+    log_guard({"event": "collect start", "commit": commit, "spend_so_far": spent}, GUARD_LOG)
+    summary = collect_core(specs, sha, A12.CURRENT_DISPATCH, A12._call_with_retry, A12.served_ok, A12.PAUSE,
+                           A12.SETTINGS, guard, raw_path=RAW_PATH, log_path=GUARD_LOG)
+    log_guard({"event": "collect end", **summary}, GUARD_LOG)
+    print(json.dumps(summary, indent=1))
+    return 4 if guard.stopped else 0
 
 
 def main():
@@ -361,7 +489,7 @@ def main():
     if a.dry_run:
         print(json.dumps(dry_run(), indent=1))
     elif a.collect:
-        collect(a.approve_past_80)
+        sys.exit(collect(a.approve_past_80))
     else:
         ap.print_help()
 

@@ -1,10 +1,10 @@
 #!/bin/zsh
-# Builds PRE_REGISTRATION_v1_26_DRAFT_r0.pdf from the markdown (pandoc + xelatex) and renders each page to PNG
+# Builds PRE_REGISTRATION_v1_26_DRAFT_r1.pdf from the markdown (pandoc + xelatex) and renders each page to PNG
 # for the page-by-page look. Usage: zsh build_pdf_v1_26.sh [png_dir]
 set -e
 cd "$(dirname "$0")"
-SRC=PRE_REGISTRATION_v1_26_DRAFT_r0.md
-OUT=PRE_REGISTRATION_v1_26_DRAFT_r0.pdf
+SRC=PRE_REGISTRATION_v1_26_DRAFT_r1.md
+OUT=PRE_REGISTRATION_v1_26_DRAFT_r1.pdf
 pandoc "$SRC" -o "$OUT" --pdf-engine=xelatex \
   -V geometry:letterpaper,margin=0.9in -V fontsize=10pt \
   -V mainfont="STIXGeneral" -V sansfont="Inter" -V monofont="Menlo" -V monofontoptions="Scale=0.82" \

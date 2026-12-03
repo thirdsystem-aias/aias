@@ -132,9 +132,12 @@ class TestAcquire(unittest.TestCase):
         g = Q.Guard(spent=99.5, approved=True, clock=lambda: t)
         with self.assertRaises(Q.GuardStop):
             g.reserve("gpt-6-astra")
-        g = Q.Guard(clock=lambda: datetime(2026, 12, 7, 0, 0, tzinfo=UTC))
-        with self.assertRaises(Q.GuardStop):
-            g.reserve("gpt-6-astra")
+        for outside in (datetime(2026, 12, 3, 23, 59, 59, tzinfo=UTC), datetime(2026, 12, 11, 6, 0, tzinfo=UTC)):
+            g = Q.Guard(clock=lambda: outside)
+            with self.assertRaises(Q.GuardStop):
+                g.reserve("gpt-6-astra")
+        for inside in (datetime(2026, 12, 4, 0, 0, tzinfo=UTC), datetime(2026, 12, 11, 5, 59, 59, tzinfo=UTC)):
+            Q.Guard(clock=lambda: inside).reserve("gpt-6-astra")     # r1 window: Fri Dec 4 00:00 to Fri Dec 11 05:59:59
         g = Q.Guard(clock=lambda: t)
         w = g.reserve("gemini-4-argon")
         self.assertAlmostEqual(w, (200 * 4 + 16384 * 20) / 1e6)

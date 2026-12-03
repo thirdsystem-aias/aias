@@ -8,7 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 V125 = HERE.parent
-DOC = HERE / "PRE_REGISTRATION_v1_26_DRAFT_r0.md"
+DOC = HERE / "PRE_REGISTRATION_v1_26_DRAFT_r1.md"
 POWER = V125 / "dryrun/power_v1_26.json"
 LABEL = {"S1_no_wording_effect": "no wording effect", "S2_five_brand_truncation_only": "W1 cut to five, no other effect",
          "S3_moderate_wording_effect": "moderate wording effect (τ_w 0.75)",
@@ -29,20 +29,22 @@ def table(p):
     lines = ["<!-- SIM_TABLE_START -->",
              f"Results ({p['reps']} simulated collections per row; `power_v1_26.json` SHA-256 "
              f"`{hashlib.sha256(POWER.read_bytes()).hexdigest()[:16]}…`). ρ values: median (10th–90th percentile). "
-             "Verdict shares: CONFIRMED / MARGINAL / FALSIFIED / UNDETERMINED.", "",
+             "Verdict shares (Table 5b, in percent): C/M/F/U = CONFIRMED / MARGINAL / FALSIFIED / UNDETERMINED; Overall C and F = the study verdict CONFIRMED and FALSIFIED.", "",
              "**Table 5a. Correlations.**", "",
              "| c | Scenario | ρ_T | ρ_W1 | ρ_W2 |", "|---|---|---|---|---|"]
-    f = lambda d: " / ".join(pct(d, k) for k in ("CONFIRMED", "MARGINAL", "FALSIFIED", "UNDETERMINED"))
+    # r1: Table 5b cells without % signs and spaces, so the table fits the page width (it ran 38 pt wide in r0)
+    f = lambda d: "/".join(f"{100 * d.get(k, 0):.0f}" for k in ("CONFIRMED", "MARGINAL", "FALSIFIED", "UNDETERMINED"))
+    n = lambda d, k: f"{100 * d.get(k, 0):.0f}"
     for name, s in p["scenarios"].items():
         base = name.split("_", 1)[1]
         lines.append(f"| {s['sharpness_c']} | {LABEL[base]} | {q(s, 'rho_T')} | {q(s, 'rho_W1')} | {q(s, 'rho_W2')} |")
     lines += ["", "**Table 5b. Verdict shares.**", "",
-              "| c | Scenario | H33_W1 | H33_W2 | Overall CONF. | Overall FALS. |", "|---|---|---|---|---|---|"]
+              "| c | Scenario | H33_W1 | H33_W2 | Overall C | Overall F |", "|---|---|---|---|---|---|"]
     for name, s in p["scenarios"].items():
         base = name.split("_", 1)[1]
         v1, v2, vo = s["verdicts_H33_W1"], s["verdicts_H33_W2"], s["verdicts_overall"]
-        lines.append(f"| {s['sharpness_c']} | {LABEL[base]} | {f(v1)} | {f(v2)} | {pct(vo, 'CONFIRMED')} | "
-                     f"{pct(vo, 'FALSIFIED')} |")
+        lines.append(f"| {s['sharpness_c']} | {LABEL[base]} | {f(v1)} | {f(v2)} | {n(vo, 'CONFIRMED')} | "
+                     f"{n(vo, 'FALSIFIED')} |")
     lines += ["", "Calibration check (first 20 collections of each row, W0 on N3, Paper A's H4 split): median split-half "
               "r " + ", ".join(f"{s['sharpness_c']}/{name.split('_', 2)[1]}: {s['half_r_W0']['median']:.2f}"
                                for name, s in p["scenarios"].items() if "half_r_W0" in s)
