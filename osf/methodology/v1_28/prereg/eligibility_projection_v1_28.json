@@ -1,0 +1,140 @@
+{
+ "what": "counts of identity-load-eligible v0.44 units (0 < pi_hat < 1) and a projection of Cov*-rated ones; no identity-load value, channel split, Cov* value or correlation is computed",
+ "pins": {
+  "paperA_unit_table": {
+   "commit": "949be61",
+   "path": "osf/methodology/v1_12/v112_unit_table.csv",
+   "sha256": "06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0"
+  },
+  "v44_unit_table": {
+   "commit": "306af42",
+   "path": "osf/v44/v44_unit_table.csv",
+   "sha256": "ed51d2d3b350af4d88a9d5acc9b53743f411176de5fbeb33c8745f07ab68fb8d"
+  }
+ },
+ "bands_pi_hat": [
+  [
+   0.0,
+   1e-09
+  ],
+  [
+   1e-09,
+   0.05
+  ],
+  [
+   0.05,
+   0.1
+  ],
+  [
+   0.1,
+   0.2
+  ],
+  [
+   0.2,
+   0.3
+  ],
+  [
+   0.3,
+   0.5
+  ],
+  [
+   0.5,
+   0.999999999
+  ],
+  [
+   0.999999999,
+   1.01
+  ]
+ ],
+ "paperA_rated_share_by_t4_pi_band": {
+  "(0.0, 1e-09)": {
+   "rated": 1,
+   "units": 25
+  },
+  "(1e-09, 0.05)": {
+   "rated": 0,
+   "units": 9
+  },
+  "(0.05, 0.1)": {
+   "rated": 3,
+   "units": 8
+  },
+  "(0.1, 0.2)": {
+   "rated": 7,
+   "units": 17
+  },
+  "(0.2, 0.3)": {
+   "rated": 6,
+   "units": 13
+  },
+  "(0.3, 0.5)": {
+   "rated": 10,
+   "units": 13
+  },
+  "(0.5, 0.999999999)": {
+   "rated": 22,
+   "units": 25
+  },
+  "(0.999999999, 1.01)": {
+   "rated": 2,
+   "units": 2
+  }
+ },
+ "v44_units": 159,
+ "v44_units_per_industry": {
+  "APR": 16,
+  "CVF": 19,
+  "FAS": 24,
+  "GRO": 20,
+  "HOT": 20,
+  "INS": 23,
+  "PHA": 16,
+  "QSR": 21
+ },
+ "v44_pi_hat_zero": 38,
+ "v44_pi_hat_one": 6,
+ "v44_il_eligible_total": 115,
+ "v44_il_eligible_per_industry": {
+  "APR": 15,
+  "CVF": 12,
+  "FAS": 21,
+  "GRO": 9,
+  "HOT": 11,
+  "INS": 15,
+  "PHA": 13,
+  "QSR": 19
+ },
+ "projected_eligible_and_rated_per_industry": {
+  "APR": 10.2,
+  "CVF": 8.4,
+  "FAS": 12.5,
+  "GRO": 4.6,
+  "HOT": 6.8,
+  "INS": 10.4,
+  "PHA": 8.8,
+  "QSR": 10.2
+ },
+ "projected_eligible_and_rated_total": 71.9,
+ "bootstrap": {
+  "seed": 128900,
+  "draws": 10000,
+  "n_after_floor_rule_p10_p50_p90": [
+   61.0,
+   71.0,
+   79.0
+  ],
+  "share_reaching_floor_45_and_3_categories": 0.9992
+ },
+ "leave_one_omnibus_category_out_expected_total": {
+  "v0.19": 68.2,
+  "v0.20": 76.2,
+  "v0.21": 69.1,
+  "v0.22": 79.0,
+  "v0.23": 68.2
+ },
+ "floor": {
+  "n": 45,
+  "per_category": 5,
+  "categories": 3
+ }
+}
