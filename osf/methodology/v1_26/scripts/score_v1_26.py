@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-score_v1_25.py -- AIAS(TM) v1.25 (#33, Coverage Paper B: stability across question wording). DRAFT r0 skeleton.
+score_v1_26.py -- AIAS(TM) v1.26 (#33, Coverage Paper B: stability across question wording). DRAFT r0 skeleton.
 
 IMPORTED, not forked: Paper A's locked scorer score_v1_12.py (tag v1.12-prereg-r1) supplies the answer index, the
 probe design, beta / Cov* (Rasch-type null, floors), pi_cov, rho_w (centred), the permutation p, the bootstrap, the
 n floor, MC_Situation and the separability and replication verdict functions. This file adds only what section 4 of
-the v1.25 pre-registration defines: the three wording arms, the retest benchmark against Paper A's answers, the
+the v1.26 pre-registration defines: the three wording arms, the retest benchmark against Paper A's answers, the
 wording verdicts, the overall verdict, the parity gates W-P0 to W-P3 and the exactly-once rule.
 
 THE PRE-REGISTRATION PROSE IS AUTHORITATIVE; where it is silent the simplest faithful option is taken (SCORER_NOTES).
@@ -18,10 +18,10 @@ SCORER_NOTES
  W3 Retest benchmark rho_T = rho_w(Cov*_PaperA, Cov*_W0) on N3 (Paper A's answers of 2026-11-14/15 against this
     collection's W0 answers); one-sided permutation p, seed 125001.
  W4 Wording statistic rho_k = rho_w(Cov*_W0, Cov*_Wk) on the same panel, same session; one-sided p (seeds below).
- W5 Exactly once: --run refuses if outputs/SCORED_ONCE_v1_25.json or the verdict file exists; it writes the
+ W5 Exactly once: --run refuses if outputs/SCORED_ONCE_v1_26.json or the verdict file exists; it writes the
     SCORED_ONCE record (commit, start time, input SHA-256) before any statistic. A crash after that is a DEVIATIONS
     entry, never a silent re-run.
- W6 No model API is called here. --run refuses before tag v1.25-prereg-r1 is on origin.
+ W6 No model API is called here. --run refuses before tag v1.26-prereg-r1 is on origin.
 """
 import argparse
 import collections
@@ -39,15 +39,15 @@ A_SCRIPTS = ROOT / "osf/methodology/v1_12/scripts"
 sys.path.insert(0, str(A_SCRIPTS))
 import score_v1_12 as A  # noqa: E402  (Paper A's locked scorer, imported unchanged)
 
-PHASE_ID = "v1.25"
-PREREG_TAG = "v1.25-prereg-r1"
-V125 = ROOT / "osf/methodology/v1_25"
-PROBES_PATH = V125 / "prereg/probes_v1_25.jsonl"
-RAW_PATH = V125 / "data/v125_raw.jsonl"
+PHASE_ID = "v1.26"
+PREREG_TAG = "v1.26-prereg-r1"
+V125 = ROOT / "osf/methodology/v1_26"
+PROBES_PATH = V125 / "prereg/probes_v1_26.jsonl"
+RAW_PATH = V125 / "data/v126_raw.jsonl"
 CODED_DIR = V125 / "data/coded"
 OUT_DIR = V125 / "outputs"
-VERDICTS_PATH = OUT_DIR / "v125_verdicts.json"
-SCORED_ONCE_PATH = OUT_DIR / "SCORED_ONCE_v1_25.json"
+VERDICTS_PATH = OUT_DIR / "v126_verdicts.json"
+SCORED_ONCE_PATH = OUT_DIR / "SCORED_ONCE_v1_26.json"
 A_MANIFEST = ROOT / "osf/methodology/v1_12/prereg/LOCK_MANIFEST_v1_12.sha256"
 A_UNIT_TABLE = ROOT / "osf/methodology/v1_12/v112_unit_table.csv"
 A_CODED = ROOT / "osf/methodology/v1_12/data/coded"
@@ -240,7 +240,7 @@ def _git(*args):
 def exactly_once_guard():
     for p in (SCORED_ONCE_PATH, VERDICTS_PATH):
         if p.exists():
-            raise Refused(f"{p.name} exists: v1.25 is scored exactly once (SCORER_NOTES W5); any re-run needs a "
+            raise Refused(f"{p.name} exists: v1.26 is scored exactly once (SCORER_NOTES W5); any re-run needs a "
                           "DEVIATIONS entry and a new output name")
 
 
@@ -259,7 +259,7 @@ def run_real():
     SCORED_ONCE_PATH.write_text(json.dumps({"phase": PHASE_ID, "commit": _git("rev-parse", "HEAD"),
                                             "started_utc": datetime.now(timezone.utc).isoformat(),
                                             "raw_sha256": sha256_file(RAW_PATH)}, indent=2) + "\n")
-    raise NotImplementedError("r0 skeleton: coding of v125_raw.jsonl through Paper A's coder is written and tested "
+    raise NotImplementedError("r0 skeleton: coding of v126_raw.jsonl through Paper A's coder is written and tested "
                               "before the lock (open item 6)")
 
 

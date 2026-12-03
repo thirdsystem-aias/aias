@@ -1,5 +1,5 @@
-"""Unit tests for v1.25 (#33) DRAFT r0: probes, cost, acquisition guards (no network), scorer, simulation.
-Run: python -m unittest discover -s osf/methodology/v1_25/scripts/tests -v   (from the repository root)"""
+"""Unit tests for v1.26 (#33) DRAFT r0: probes, cost, acquisition guards (no network), scorer, simulation.
+Run: python -m unittest discover -s osf/methodology/v1_26/scripts/tests -v   (from the repository root)"""
 import hashlib
 import json
 import socket
@@ -16,11 +16,11 @@ SCRIPTS = Path(__file__).resolve().parents[1]
 V125 = SCRIPTS.parent
 sys.path.insert(0, str(SCRIPTS))
 sys.path.insert(0, str(V125 / "prereg"))
-import acquire_v1_25 as Q  # noqa: E402
-import build_probes_v1_25 as B  # noqa: E402
-import cost_v1_25 as C  # noqa: E402
-import score_v1_25 as S  # noqa: E402
-import simulate_power_v1_25 as P  # noqa: E402
+import acquire_v1_26 as Q  # noqa: E402
+import build_probes_v1_26 as B  # noqa: E402
+import cost_v1_26 as C  # noqa: E402
+import score_v1_26 as S  # noqa: E402
+import simulate_power_v1_26 as P  # noqa: E402
 
 A = S.A
 UTC = timezone.utc
@@ -117,7 +117,7 @@ class TestAcquire(unittest.TestCase):
             Q.prereg_guard(ls_remote="")
         with tempfile.TemporaryDirectory() as d, mock.patch.object(Q, "ANCHOR_PATH", Path(d) / "none.json"):
             with self.assertRaises(SystemExit):
-                Q.prereg_guard(ls_remote="abc123\trefs/tags/v1.25-prereg-r1\n")
+                Q.prereg_guard(ls_remote="abc123\trefs/tags/v1.26-prereg-r1\n")
 
     def test_collect_refuses_now(self):
         with NoNetwork(), mock.patch.object(Q, "prereg_guard", side_effect=SystemExit("no tag")):
@@ -228,7 +228,7 @@ class TestScore(unittest.TestCase):
 
     def test_exactly_once_and_lock(self):
         with tempfile.TemporaryDirectory() as d:
-            once = Path(d) / "SCORED_ONCE_v1_25.json"
+            once = Path(d) / "SCORED_ONCE_v1_26.json"
             with mock.patch.object(S, "SCORED_ONCE_PATH", once), mock.patch.object(S, "VERDICTS_PATH", Path(d) / "v.json"):
                 S.exactly_once_guard()
                 once.write_text("{}")

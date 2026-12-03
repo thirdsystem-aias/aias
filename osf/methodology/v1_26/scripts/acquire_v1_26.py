@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-acquire_v1_25.py -- AIAS(TM) v1.25 (#33, Coverage wording) acquisition. DRAFT r0 skeleton: no paid call is possible
-from this draft (the prereg guard refuses until tag v1.25-prereg-r1 is on origin and the OSF anchor names it).
+acquire_v1_26.py -- AIAS(TM) v1.26 (#33, Coverage wording) acquisition. DRAFT r0 skeleton: no paid call is possible
+from this draft (the prereg guard refuses until tag v1.26-prereg-r1 is on origin and the OSF anchor names it).
 
 IMPORTED, not forked: the provider call functions, the retry policy (_call_with_retry), the pause between calls and
 served_ok come from Paper A's acquire_v1_12.py (tag v1.12-prereg-r1), which copies them byte for byte from v0.42.
@@ -29,17 +29,17 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = Path(os.environ.get("AIAS_ROOT", str(HERE.parents[3])))
-V125 = ROOT / "osf/methodology/v1_25"
+V125 = ROOT / "osf/methodology/v1_26"
 A12_DIR = ROOT / "osf/methodology/v1_12/scripts"
-PROBES_PATH = V125 / "prereg/probes_v1_25.jsonl"
-RAW_PATH = V125 / "data/v125_raw.jsonl"
-GUARD_LOG = V125 / "data/v125_guard_log.jsonl"
-ANCHOR_PATH = V125 / "anchor/osf_anchor_v1_25.json"
-OPTION_B_RECORD = V125 / "anchor/option_b_complete_v1_25.json"
-AVAILABILITY_PATH = V125 / "data/availability_v1_25.json"
-DRY_RUN_PATH = V125 / "dryrun/dry_run_acquire_v1_25.json"
+PROBES_PATH = V125 / "prereg/probes_v1_26.jsonl"
+RAW_PATH = V125 / "data/v126_raw.jsonl"
+GUARD_LOG = V125 / "data/v126_guard_log.jsonl"
+ANCHOR_PATH = V125 / "anchor/osf_anchor_v1_26.json"
+OPTION_B_RECORD = V125 / "anchor/option_b_complete_v1_26.json"
+AVAILABILITY_PATH = V125 / "data/availability_v1_26.json"
+DRY_RUN_PATH = V125 / "dryrun/dry_run_acquire_v1_26.json"
 
-PREREG_TAG = "v1.25-prereg-r1"
+PREREG_TAG = "v1.26-prereg-r1"
 PAID_COLLECTION = re.compile(r"acquire_v[0-9][0-9_.]*\.py\b.*--collect")
 PANEL = [
     {"model_id": "claude-fable-5-2", "provider": "anthropic"},
@@ -261,7 +261,7 @@ def make_sender(dispatch, call_with_retry, served_ok, guard, pause, sleep=time.s
         sleep(pause.get(model["provider"], 1.0))
         status = "error" if out is None else ("empty" if not (out.get("text") or "").strip() else "ok")
         out = out or {}
-        rec = {"phase": "v1.25", "call_id": spec["call_id"], "arm": p["arm"], "substrate": p["substrate"],
+        rec = {"phase": "v1.26", "call_id": spec["call_id"], "arm": p["arm"], "substrate": p["substrate"],
                "category": p["category"], "probe_id": p["probe_id"], "paper_a_probe_id": p["paper_a_probe_id"],
                "role": p["role"], "w": p.get("w"), "half": p.get("half"), "model_requested": model["model_id"],
                "provider": model["provider"], "served_model": out.get("served_model"),
@@ -328,7 +328,7 @@ def dry_run(out_path=DRY_RUN_PATH, clock=None):
     send2 = make_sender(fake_dispatch(capped), simple_retry, lambda a, b: a == b, g2, {}, sleep=lambda s: None)
     recs2, stops2 = run_collection(specs, send2, sha, max_conc=1)
     first = [s["probe"]["arm"] for s in specs if s["model"]["model_id"] == PANEL[0]["model_id"] and s["run"] == 1][:30]
-    doc = {"phase": "v1.25", "draft": "r0", "network": False, "probes_sha256": sha, "specs": len(specs),
+    doc = {"phase": "v1.26", "draft": "r0", "network": False, "probes_sha256": sha, "specs": len(specs),
            "per_model": {m["model_id"]: sum(1 for s in specs if s["model"] is m) for m in PANEL},
            "per_arm": {a: sum(1 for s in specs if s["probe"]["arm"] == a) for a in ARMS},
            "first_30_arms_model1_run1": first, "records_written": len(recs), "stops": stops,

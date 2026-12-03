@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-simulate_power_v1_25.py -- AIAS(TM) v1.25 (#33) power and precision check by simulation, DRAFT r0. No network.
+simulate_power_v1_26.py -- AIAS(TM) v1.26 (#33) power and precision check by simulation, DRAFT r0. No network.
 
 Worlds are a parametric bootstrap of Coverage Paper A's own answers (pre-registration section 5):
  * Latent logit per (category, model, CEP, brand): L = c * log((k + 0.5) / (3.5 - k)), clipped to [-8, 8], where
@@ -15,7 +15,7 @@ Worlds are a parametric bootstrap of Coverage Paper A's own answers (pre-registr
    brand) (a wording effect that only moves how often a brand is named; Cov* should not move with it).
  * Three runs per cell, Bernoulli(expit(L')). Truncation scenarios keep, in each W1 answer naming more than five
    registry brands, the five with the highest L' + Gumbel noise ("Name five brands").
- * Every simulated collection is scored by score_v1_25.analyse (Paper A's Cov* imported), permutation draws reduced
+ * Every simulated collection is scored by score_v1_26.analyse (Paper A's Cov* imported), permutation draws reduced
    to N_PERM_SIM and no bootstrap (verdicts use point estimates and p).
 """
 import argparse
@@ -28,10 +28,10 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import score_v1_25 as S  # noqa: E402
+import score_v1_26 as S  # noqa: E402
 
 A = S.A
-OUT = S.V125 / "dryrun/power_v1_25.json"
+OUT = S.V125 / "dryrun/power_v1_26.json"
 SEED = 125300
 N_PERM_SIM = 499
 SHARPNESS = 2.5
@@ -135,7 +135,7 @@ def run(reps, out_path=OUT, scenarios=None, log=print):
     res = {"phase": S.PHASE_ID, "kind": "power and precision simulation (synthetic; no model call)", "seed": SEED,
            "reps": reps, "n_perm": N_PERM_SIM, "calibrations": CALIBRATIONS, "scenarios": {},
            "paper_a_real": {"H4_r": 0.47672413793103446, "source": "osf/methodology/v1_12/v112_verdicts.json legs"},
-           "scorer_sha256": S.sha256_file(Path(__file__).with_name("score_v1_25.py")),
+           "scorer_sha256": S.sha256_file(Path(__file__).with_name("score_v1_26.py")),
            "simulator_sha256": S.sha256_file(Path(__file__))}
     t0 = time.time()
     jobs = [(ci, c, si, name, sc) for ci, c in enumerate(CALIBRATIONS)

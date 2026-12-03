@@ -1,10 +1,10 @@
 ---
-title: "AIAS v1.25: Coverage, Paper B (new collection). Stability across question wording"
+title: "AIAS v1.26: Coverage, Paper B (new collection). Stability across question wording"
 subtitle: "Pre-registration DRAFT r0, not locked"
 date: "Thursday, December 3, 2026"
 ---
 
-AIAS™ Measurement Program, Third System™. Full study list #33. Pre-registration **DRAFT r0**, written Thursday 2026-12-03 by a lane of the AIAS runner for the pre-registrant's review. It is still open: the lock is tag `v1.25-prereg-r1` on origin plus the OSF anchor, and it comes no earlier than 24 hours after the pre-registrant receives the final draft (program rule for new collections). No paid call was made for this draft. Branch `coverage-wording-prereg` (from `v1.12` at `fa84a34`, which holds Paper A's locked files, answers and coded mentions).
+AIAS™ Measurement Program, Third System™. Full study list #33. Pre-registration **DRAFT r0**, written Thursday 2026-12-03 by a lane of the AIAS runner for the pre-registrant's review. It is still open: the lock is tag `v1.26-prereg-r1` on origin plus the OSF anchor, and it comes no earlier than 24 hours after the pre-registrant receives the final draft (program rule for new collections). No paid call was made for this draft. Branch `coverage-wording-prereg` (from `v1.12` at `fa84a34`, which holds Paper A's locked files, answers and coded mentions).
 
 Pre-registrant: Pablo Ulpiano González Castro.
 
@@ -20,7 +20,7 @@ Coverage Paper A (v1.12, PASS) measured how widely AI answers spread a brand acr
 
 ### Choices for Pablo (each has a recommendation; silence = the recommendation)
 
-1. **Study number v1.25**, the next free one. Recommended: yes.
+1. **Study number v1.26**, the next free one. Recommended: yes.
 2. **Primary panel N3** (Paper A's three models), with the newest flagships (NF, GPT-6.2 Astra in place of GPT-6 Astra) as a secondary repeat. Recommended: yes, because wording must not be mixed with a model change; NF still gives the forward-panel answer.
 3. **Gemini 4 Carbon left out** as restricted (enterprise customers in select regions; no Gemini API page shows it generally available). Recommended: leave out; re-read on the availability day.
 4. **Two variants** (W1 "Name five brands", W2 "best for this") plus Paper A's wording re-asked. Recommended: yes (§3.1 gives why two and why these two).
@@ -33,7 +33,7 @@ Coverage Paper A (v1.12, PASS) measured how widely AI answers spread a brand acr
 
 | Field | Value |
 |---|---|
-| PHASE_ID | v1.25 [proposed]: the next free program number. Branches and tags run to v1.24 (v1.23 and v1.24 are pre-registration drafts of Nov 30); no branch, tag or STATUS.md entry names v1.25 (checked 2026-12-03). |
+| PHASE_ID | v1.26 [proposed]: the next free program number. Renumbered from v1.25 on Thu 2026-12-03, before any lock, because v1.25 was locked that day for the structured-data stability test (tag `v1.25-prereg-r1`). When this row was first written (v1.25), branches and tags ran to v1.24 (v1.23 and v1.24 are pre-registration drafts of Nov 30); no branch, tag or STATUS.md entry named v1.26 at the renumbering (not re-checked). |
 | Study list | #33 "Coverage: stability across question wording" (Coverage Paper B; deferred by v1.19 §4 because it needs new answers) |
 | PHASE_TYPE | methodology study with **new acquisition** (paid calls after the lock; hard cap $100) |
 | Inherits, unchanged | Paper A's CEP sets, situation sentences, registries, coder (v0.42's `code_t4_v0_42.py`), Cov\* definition and floors, ρ_w, permutation p, bootstrap, n floor, MC_Situation (tag `v1.12-prereg-r1`); Paper A's answers as the retest baseline |
@@ -61,7 +61,7 @@ Coverage Paper A (v1.12, PASS) measured how widely AI answers spread a brand acr
 
 ### 3.1 Wording variants: how many and why
 
-Three arms, each the 70 CEP probes plus the 5 control probes (C0) of Paper A. **Only the question sentence changes**; every situation sentence is Paper A's, byte for byte (`build_probes_v1_25.py` checks it).
+Three arms, each the 70 CEP probes plus the 5 control probes (C0) of Paper A. **Only the question sentence changes**; every situation sentence is Paper A's, byte for byte (`build_probes_v1_26.py` checks it).
 
 | Arm | CEP question sentence (automotive in brackets) | C0 |
 |---|---|---|
@@ -75,7 +75,7 @@ Three arms, each the 70 CEP probes plus the 5 control probes (C0) of Paper A. **
 
 ### 3.2 Models (verified 2026-12-03)
 
-Rule: the newest generally available flagship of each provider, from the vendor's own pages, restricted and pre-release models out; plus the current arm. Pages, dates and quotes: `prereg/model_verification_v1_25.json`.
+Rule: the newest generally available flagship of each provider, from the vendor's own pages, restricted and pre-release models out; plus the current arm. Pages, dates and quotes: `prereg/model_verification_v1_26.json`.
 
 | Provider | Model (ID) | Role | Status read today (source) |
 |---|---|---|---|
@@ -86,7 +86,7 @@ Rule: the newest generally available flagship of each provider, from the vendor'
 
 **Excluded.** Gemini 4 Carbon: Google's enterprise model page says it is "available to verified enterprise customers in select regions", and no Gemini API page read today shows it generally available (restricted; OPEN choice 3). Claude Mythos 5.2: restricted (program record, v0.42 §4.3). GPT-6.2 Sol: newer generation but priced and described as a tier below Astra.
 
-**Availability record.** Within 48 hours before the first call, the coordinator re-reads the four models' pages and writes `data/availability_v1_25.json` (per model: available, page, time read, quoted status); `acquire_v1_25.py --collect` refuses otherwise. If a model is retired or redirected before or during the window, v0.45 §4.3's replacement rule applies, with a DEVIATIONS entry before the replacement's first call.
+**Availability record.** Within 48 hours before the first call, the coordinator re-reads the four models' pages and writes `data/availability_v1_26.json` (per model: available, page, time read, quoted status); `acquire_v1_26.py --collect` refuses otherwise. If a model is retired or redirected before or during the window, v0.45 §4.3's replacement rule applies, with a DEVIATIONS entry before the replacement's first call.
 
 ### 3.3 Calls, decoding and order
 
@@ -94,7 +94,7 @@ Rule: the newest generally available flagship of each provider, from the vendor'
 - Decoding exactly as Paper A §6.4: no temperature, top-p, top-k or reasoning-effort parameter sent; maximum output 16,384 tokens; settings written to every record (MC_Settings). All four models synchronously, as in Paper A (Fable through the Batch API would cut the high estimate to about $81; not used, so W0 is asked exactly as Paper A asked it; OPEN choice 5).
 - Call functions, retry policy and pause between calls: **imported unchanged** from Paper A's `acquire_v1_12.py` (which copies them byte for byte from v0.42).
 - **Order:** one worker per model, four in parallel; within a model run 1, then 2, then 3; within each run the 225 probes of the three arms in one seeded random order (seed 125100 + run), the same order for every model. Arms are interleaved, so wording is not confounded with time of asking.
-- **Record:** `osf/methodology/v1_25/data/v125_raw.jsonl`, Paper A's fields plus `arm` and `paper_a_probe_id`, one line per call, with tokens and the list-price cost of every billed request.
+- **Record:** `osf/methodology/v1_26/data/v126_raw.jsonl`, Paper A's fields plus `arm` and `paper_a_probe_id`, one line per call, with tokens and the list-price cost of every billed request.
 
 ### 3.4 Retest anchor
 
@@ -138,10 +138,10 @@ All primary tests on **N3**, S0, units rated in both compared arms. Verdict word
 
 ## 5. Power and precision check by simulation
 
-`scripts/simulate_power_v1_25.py` (seed 125300; 200 simulated collections per scenario; 499 permutation draws; output `dryrun/power_v1_25.json`). Worlds are a parametric bootstrap of Paper A's own answers: the latent logit per (category, model, CEP, brand) is c · log((k + 0.5)/(3.5 − k)), k = Paper A runs naming the brand. Each simulated collection adds drift between collections (d ~ N(0, τ_d) per model, CEP and brand), a wording effect on which situations a brand is named for (w ~ N(0, τ_w)), and a wording effect on how often a brand is named overall (s ~ N(0, 0.5) per model and brand, in every scenario; Cov\* should ignore it). A first version that shrank k toward each brand's mean rate erased the situation structure (simulated split-half r about 0.1 against Paper A's 0.477), so the sharpness c was calibrated instead; c = 2.5 and c = 4 bracket Paper A's split-half reliability.
+`scripts/simulate_power_v1_26.py` (seed 125300; 200 simulated collections per scenario; 499 permutation draws; output `dryrun/power_v1_26.json`). Worlds are a parametric bootstrap of Paper A's own answers: the latent logit per (category, model, CEP, brand) is c · log((k + 0.5)/(3.5 − k)), k = Paper A runs naming the brand. Each simulated collection adds drift between collections (d ~ N(0, τ_d) per model, CEP and brand), a wording effect on which situations a brand is named for (w ~ N(0, τ_w)), and a wording effect on how often a brand is named overall (s ~ N(0, 0.5) per model and brand, in every scenario; Cov\* should ignore it). A first version that shrank k toward each brand's mean rate erased the situation structure (simulated split-half r about 0.1 against Paper A's 0.477), so the sharpness c was calibrated instead; c = 2.5 and c = 4 bracket Paper A's split-half reliability.
 
 <!-- SIM_TABLE_START -->
-Results (200 simulated collections per row; `power_v1_25.json` SHA-256 `c14f9e1b5e78c029…`). ρ values: median (10th–90th percentile). Verdict shares: CONFIRMED / MARGINAL / FALSIFIED / UNDETERMINED.
+Results (200 simulated collections per row; `power_v1_26.json` SHA-256 `b6f039dcedfbbb91…`). ρ values: median (10th–90th percentile). Verdict shares: CONFIRMED / MARGINAL / FALSIFIED / UNDETERMINED.
 
 **Table 5a. Correlations.**
 
@@ -191,7 +191,7 @@ Rated units per test (median over all rows): n_T 52, n_W1 51, n_W2 52 (n floor 3
 
 ### 6.1 Cost and hard cap
 
-**Prices** (vendor pages read 2026-12-03; US$ per 1M tokens, standard tier): Claude Fable 5.2 8 / 40; GPT-6.2 Astra 8 / 40; Gemini 4 Argon 4 / 20 (from Dec 1); GPT-6 Astra 10 / 50. Sources in §3.2 and `model_verification_v1_25.json`.
+**Prices** (vendor pages read 2026-12-03; US$ per 1M tokens, standard tier): Claude Fable 5.2 8 / 40; GPT-6.2 Astra 8 / 40; Gemini 4 Argon 4 / 20 (from Dec 1); GPT-6 Astra 10 / 50. Sources in §3.2 and `model_verification_v1_26.json`.
 
 **Usage:** Paper A's recorded usage on the same 75 probes (`v112_raw.jsonl`), per call. The arithmetic reproduces Paper A's recorded spend exactly at Paper A's prices ($17.075472 recorded = $17.075472 recomputed). **Central** = Paper A's mean per-call cost at today's prices × 675 calls per model. **High** = the 90th percentile of Paper A's per-call cost at today's prices × 675 × 1.10 for re-sends (v0.45 §4.5's rule); GPT-6.2 Astra has no record, so it uses GPT-6 Astra's tokens and doubles them in the high case. **Worst** = every call at the 16,384-token cap.
 
@@ -203,28 +203,28 @@ Rated units per test (median over all rows): n_T 52, n_W1 51, n_W2 52 (n floor 3
 | GPT-6 Astra | 675 | Paper A, GPT-6 Astra | $13.47 | $19.14 | $554.31 |
 | **Total** | **2,700** | | **$56.30** | **$93.48** | $1,662.93 |
 
-`prereg/cost_v1_25.py` writes `cost_v1_25.csv` and `.json`. No coding cost: mention coding is deterministic (no judge). **Hard cap $100** for all v1.25 calls including re-sends. Before each request the guard adds that request's worst case (200 input and 16,384 output tokens at list price) to the recorded spend and to the requests in flight and does not send it if the sum passes $100; at **$80** of recorded spend the collection pauses and Pablo is asked (`--approve-past-80`, logged). If every request ended at the cap, the guard would pause after about 123 to 130 calls (dry run and `cost_v1_25.json`). Unsent calls are missing cells.
+`prereg/cost_v1_26.py` writes `cost_v1_26.csv` and `.json`. No coding cost: mention coding is deterministic (no judge). **Hard cap $100** for all v1.26 calls including re-sends. Before each request the guard adds that request's worst case (200 input and 16,384 output tokens at list price) to the recorded spend and to the requests in flight and does not send it if the sum passes $100; at **$80** of recorded spend the collection pauses and Pablo is asked (`--approve-past-80`, logged). If every request ended at the cap, the guard would pause after about 123 to 130 calls (dry run and `cost_v1_26.json`). Unsent calls are missing cells.
 
 **Trade-off stated.** Three arms on four models fit the cap at the high estimate with $6.52 to spare. A Batch API for Fable would cut the high estimate to about $81 but change Paper A's call mode; a fourth arm does not fit.
 
 ### 6.2 Timing and the one-collection rule
 
-- One paid collection on the Mac at a time. **Option B's legacy round comes first** (its r1 draft proposes Mon Dec 7, 06:00 UTC). `acquire_v1_25.py --collect` refuses until `anchor/option_b_complete_v1_25.json` records Option B's raw file, its SHA-256 and its last call, the file still has that SHA-256, no call in it finished later, and that call is in the past; and while any other `acquire_v*.py --collect` runs.
+- One paid collection on the Mac at a time. **Option B's legacy round comes first** (its r1 draft proposes Mon Dec 7, 06:00 UTC). `acquire_v1_26.py --collect` refuses until `anchor/option_b_complete_v1_26.json` records Option B's raw file, its SHA-256 and its last call, the file still has that SHA-256, no call in it finished later, and that call is in the past; and while any other `acquire_v*.py --collect` runs.
 - **Proposed window:** 2026-12-08 06:00 UTC to 2026-12-11 05:59 UTC (Paper A's slowest model took 1.36 hours for 225 calls, so about 4 to 5 hours for 675). **Fallback:** 2026-12-12 06:00 UTC to 2026-12-18 05:59 UTC. The guard checks the window before every request. OPEN: the coordinator confirms no other paid collection is scheduled in these windows.
-- Lock: Pablo receives the final draft → 24 hours → tag `v1.25-prereg-r1` → push → OSF deposit of `prereg/` and `anchor/` → only then `--collect`.
+- Lock: Pablo receives the final draft → 24 hours → tag `v1.26-prereg-r1` → push → OSF deposit of `prereg/` and `anchor/` → only then `--collect`.
 
 ### 6.3 Dry run (no network)
 
-`acquire_v1_25.py --dry-run` with fake providers (no keys, no network): 2,700 specs, 675 per model, 900 per arm, arms interleaved; spend at Paper A's mean tokens $56.46; with every request at the cap, the guard pauses after 123 records ($80.65). Record: `dryrun/dry_run_acquire_v1_25.json`.
+`acquire_v1_26.py --dry-run` with fake providers (no keys, no network): 2,700 specs, 675 per model, 900 per arm, arms interleaved; spend at Paper A's mean tokens $56.46; with every request at the cap, the guard pauses after 123 records ($80.65). Record: `dryrun/dry_run_acquire_v1_26.json`.
 
 ## 7. Analysis plan
 
 1. Code the raw answers with Paper A's coder through Paper A's Phase B path (unchanged), per arm.
 2. Parity gates W-P0 to W-P3 (§8).
 3. Cov\* and π_cov per arm and panel; ρ_T, ρ_k and the separability tests; verdicts (§4); MC checks per arm.
-4. Write `outputs/v125_verdicts.json` with every verdict word as defined.
+4. Write `outputs/v126_verdicts.json` with every verdict word as defined.
 
-**Exactly once.** `score_v1_25.py --run` refuses unless tag `v1.25-prereg-r1` is on origin, and refuses if `outputs/SCORED_ONCE_v1_25.json` or the verdict file exists. It writes the SCORED_ONCE record (commit, start time, raw-file SHA-256) before any statistic. A crash after that is a DEVIATIONS entry, never a silent re-run.
+**Exactly once.** `score_v1_26.py --run` refuses unless tag `v1.26-prereg-r1` is on origin, and refuses if `outputs/SCORED_ONCE_v1_26.json` or the verdict file exists. It writes the SCORED_ONCE record (commit, start time, raw-file SHA-256) before any statistic. A crash after that is a DEVIATIONS entry, never a silent re-run.
 
 **Sensitivities (reported; never change a verdict).** S1 rating floors 6 and 28; S2 equal-weight null (Paper A's S3); S3 uncentred ρ_w (Paper A's S9); S4 without Denon and the five Cheil/Iris brands (S-COI, §10); S5 leave-one-category-out range of ρ_k and ρ_T; S6 raw Cov (k = 2) in place of Cov\*; S7 ρ_k on the units rated in all four of Paper A, W0, W1 and W2. A verdict that changes under a sensitivity is listed next to it.
 
@@ -232,22 +232,22 @@ Rated units per test (median over all rows): n_T 52, n_W1 51, n_W2 52 (n floor 3
 
 **Drop rule and missing data.** Paper A §7.3: a model with fewer than 90% of an arm's calls answered leaves that arm's panel statistics; if Fable drops, N3 and NF become two-model panels (verdicts at most MARGINAL). No imputation.
 
-## 8. Parity gates (before any v1.25 statistic)
+## 8. Parity gates (before any v1.26 statistic)
 
 - **W-P0.** The imported `score_v1_12.py` has the SHA-256 listed in Paper A's lock manifest (`f7689898…9d20`). Passes at r0.
 - **W-P1.** Paper A's N3 Cov\* recomputed through the import equals `v112_unit_table.csv` (column `cov_star_N3`) for all 112 units. Passes at r0 (51 rated, 0 mismatches).
 - **W-P2.** The coder is Paper A's (git blob `2d36735d`, SHA-256 `d0e4e685…`), checked at load by Paper A's own code.
-- **W-P3.** The probes sent equal `probes_v1_25.jsonl` byte for byte (SHA-256 `c47b1794…db64` at r0, recomputed into the lock manifest).
+- **W-P3.** The probes sent equal `probes_v1_26.jsonl` byte for byte (SHA-256 `c47b1794…db64` at r0, recomputed into the lock manifest).
 
 A failed gate stops scoring; the fix is logged in `anchor/DEVIATIONS.md` first.
 
-## 9. Predictions (before any v1.25 answer exists)
+## 9. Predictions (before any v1.26 answer exists)
 
 H33_Retest lean CONFIRMED (the simulation's worlds give median ρ_T of 0.54 to 0.79; the better-calibrated c = 4 rows 0.75 to 0.79). H33_W2 lean CONFIRMED ("best" changes which brands lead more than which situations they are named for). H33_W1 lean MARGINAL: five-brand lists cut mentions, so fewer brands reach the floor of 14 and the order is noisier. H33_Sep both lean CONFIRMED. MC_Situation passes in every arm.
 
 ## 10. Declarations
 
-**Conflict of interest.** The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study asks new questions but performs no new brand selection: it scores answers against the brand registries fixed in v0.19 to v0.23, and each registry carries its source-phase conflict-of-interest handling forward (v1.12 §8, v1.19 §14). Three items of record apply. *Audiophile headphones (v0.19)*: AKG (Samsung-owned since 2016) was removed and Denon substituted (`osf/v19/PRE_REGISTRATION_v0_19.md` §2.3). Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Source: HARMAN press release, Business Wire, September 23, 2025. Denon stays in every analysis. *Automotive (v0.22)*: Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands (Harman International audio systems, Samsung SDI battery cells, Samsung Display infotainment), characterized as non-competitive with no brand-level overlap; no operational restriction on registry composition was imposed (v0.22 DEVIATIONS Entry 0, Part B). *Agency work (Cheil Worldwide and Iris)*: Cheil Worldwide, a marketing company of the Samsung group in which Samsung Electronics holds 28.43%, or its agency Iris has done advertising, public-relations or search-marketing work for five registry brands: Chevrolet (for GM Korea, 2017), BMW (UK consumer public relations, 2018), Bentley (experiential agency of record in the Americas from 2021), Jack Daniel's (UK digital agency from 2022, since replaced) and Eucerin (search marketing for Beiersdorf from 2024) (v0.62 DEVIATIONS Entry 0, Part F). Like Denon, these five brands stay in every analysis, and every test is also reported without them and Denon (sensitivity S4). Headphone situations stay inside audiophile listening (Paper A rule R8b), and no question sentence names a brand. Non-registry brands named in answers (which may include Samsung-owned brands) are not scored. Acquisition, coding and scoring are automated against the locked registries; this pre-registration is locked and deposited before any v1.25 call. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
+**Conflict of interest.** The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study asks new questions but performs no new brand selection: it scores answers against the brand registries fixed in v0.19 to v0.23, and each registry carries its source-phase conflict-of-interest handling forward (v1.12 §8, v1.19 §14). Three items of record apply. *Audiophile headphones (v0.19)*: AKG (Samsung-owned since 2016) was removed and Denon substituted (`osf/v19/PRE_REGISTRATION_v0_19.md` §2.3). Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Source: HARMAN press release, Business Wire, September 23, 2025. Denon stays in every analysis. *Automotive (v0.22)*: Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands (Harman International audio systems, Samsung SDI battery cells, Samsung Display infotainment), characterized as non-competitive with no brand-level overlap; no operational restriction on registry composition was imposed (v0.22 DEVIATIONS Entry 0, Part B). *Agency work (Cheil Worldwide and Iris)*: Cheil Worldwide, a marketing company of the Samsung group in which Samsung Electronics holds 28.43%, or its agency Iris has done advertising, public-relations or search-marketing work for five registry brands: Chevrolet (for GM Korea, 2017), BMW (UK consumer public relations, 2018), Bentley (experiential agency of record in the Americas from 2021), Jack Daniel's (UK digital agency from 2022, since replaced) and Eucerin (search marketing for Beiersdorf from 2024) (v0.62 DEVIATIONS Entry 0, Part F). Like Denon, these five brands stay in every analysis, and every test is also reported without them and Denon (sensitivity S4). Headphone situations stay inside audiophile listening (Paper A rule R8b), and no question sentence names a brand. Non-registry brands named in answers (which may include Samsung-owned brands) are not scored. Acquisition, coding and scoring are automated against the locked registries; this pre-registration is locked and deposited before any v1.26 call. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects.
 
@@ -266,7 +266,7 @@ This study measures the stability of a score and has no outcome, so most of the 
 | 3. Pooled and within category | Met in part: every test is a within-category statistic pooled over categories (ρ_w), with per-category ρ_k and a leave-one-category-out range beside it; no size bands (no outcome to confound) | §2, §7 S5 and descriptives |
 | 4. Each brand once | Met: each unit enters each test once; no size weighting, since no outcome is weighted (Rare Beauty's two units as in Paper A) | §2 |
 | 5. Data as it stood | Met: every response saved as returned, one line per call, never edited; registries and Paper A's answers fixed by SHA-256; no outside series | §3.3, §3.4 |
-| 6. Stability before fit | Met: no threshold, floor or transformation is tuned on new data; thresholds were set on synthetic worlds before any v1.25 answer exists; the retest benchmark is the in-study stability measure | §4.2, §5 |
+| 6. Stability before fit | Met: no threshold, floor or transformation is tuned on new data; thresholds were set on synthetic worlds before any v1.26 answer exists; the retest benchmark is the in-study stability measure | §4.2, §5 |
 | 7. A baseline for reversion | Not applicable: no test starts from a ranked group; the analogous control is the retest benchmark ρ_T | §4.1 |
 
 ## 12. Limitations
@@ -281,16 +281,17 @@ This study measures the stability of a score and has no outcome, so most of the 
 ## 13. Change log and lock procedure
 
 - **2026-12-03, r0.** Drafted by a runner lane: probes, cost, model verification, scorer and acquisition skeletons, power simulation, dry run, tests. No paid call; no tag; no OSF deposit.
-- Lock: refresh `LOCK_MANIFEST_v1_25.sha256` (this file, probes, builder, cost files, model verification, simulation and dry-run records, scorer, acquisition script, tests, the imported Paper A files they read); commit; tag `v1.25-prereg-r1`; push; deposit `prereg/` and `anchor/` at OSF and verify their SHA-256; only then collect.
+- Lock: refresh `LOCK_MANIFEST_v1_26.sha256` (this file, probes, builder, cost files, model verification, simulation and dry-run records, scorer, acquisition script, tests, the imported Paper A files they read); commit; tag `v1.26-prereg-r1`; push; deposit `prereg/` and `anchor/` at OSF and verify their SHA-256; only then collect.
+- Thu 2026-12-03: renumbered v1.25 to v1.26 (every path, file name and in-text id; seeds in the 125xxx range are unchanged, as they do not contain the id). The SHA-256 prefix of `power_v1_26.json` quoted in §5 changed because the file's own text carries the id. No rule, band, floor or number changed.
 
 ## 14. Open items before the lock
 
-1. Program ID v1.25 (OPEN until the coordinator confirms no other lane took it).
-2. Complete `acquire_v1_25.py --collect` (journal, re-run pass, keys) and `score_v1_25.py --run` coding step; test both end to end on synthetic files laid out as Paper A's (v1.19's e2e pattern).
+1. Program ID v1.26 (OPEN until the coordinator confirms no other lane took it).
+2. Complete `acquire_v1_26.py --collect` (journal, re-run pass, keys) and `score_v1_26.py --run` coding step; test both end to end on synthetic files laid out as Paper A's (v1.19's e2e pattern).
 3. MC_BrandFree with Paper A's full alias check.
 4. The coordinator's check that no other paid collection is scheduled in the windows; Option B's completion record format agreed with the Option B lane (read-only here).
 5. `anchor/DEVIATIONS.md` (Entry 0: COI handling carried forward; no new brand selection).
 
 ## 15. Files (branch `coverage-wording-prereg`)
 
-`osf/methodology/v1_25/prereg/`: this document (and its PDF), `build_probes_v1_25.py`, `probes_v1_25.jsonl`, `probes_v1_25.md`, `cost_v1_25.py`, `cost_v1_25.csv`, `cost_v1_25.json`, `model_verification_v1_25.json`, `fill_sim_table_v1_25.py` (writes §5's table from `power_v1_25.json`), `build_pdf_v1_25.sh`. `scripts/`: `acquire_v1_25.py`, `score_v1_25.py`, `simulate_power_v1_25.py`, `tests/test_v1_25.py` (25 unit tests, all pass at r0; no network). `dryrun/`: `dry_run_acquire_v1_25.json`, `power_v1_25.json`.
+`osf/methodology/v1_26/prereg/`: this document (and its PDF), `build_probes_v1_26.py`, `probes_v1_26.jsonl`, `probes_v1_26.md`, `cost_v1_26.py`, `cost_v1_26.csv`, `cost_v1_26.json`, `model_verification_v1_26.json`, `fill_sim_table_v1_26.py` (writes §5's table from `power_v1_26.json`), `build_pdf_v1_26.sh`. `scripts/`: `acquire_v1_26.py`, `score_v1_26.py`, `simulate_power_v1_26.py`, `tests/test_v1_26.py` (25 unit tests, all pass at r0; no network). `dryrun/`: `dry_run_acquire_v1_26.json`, `power_v1_26.json`.

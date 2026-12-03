@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""fill_sim_table_v1_25.py -- writes the section 5 table of the v1.25 draft from dryrun/power_v1_25.json (every number
+"""fill_sim_table_v1_26.py -- writes the section 5 table of the v1.26 draft from dryrun/power_v1_26.json (every number
 in the table is read from that file). Replaces the block between the SIM markers (or the {{SIM_TABLE}} placeholder)."""
 import hashlib
 import json
@@ -8,8 +8,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 V125 = HERE.parent
-DOC = HERE / "PRE_REGISTRATION_v1_25_DRAFT_r0.md"
-POWER = V125 / "dryrun/power_v1_25.json"
+DOC = HERE / "PRE_REGISTRATION_v1_26_DRAFT_r0.md"
+POWER = V125 / "dryrun/power_v1_26.json"
 LABEL = {"S1_no_wording_effect": "no wording effect", "S2_five_brand_truncation_only": "W1 cut to five, no other effect",
          "S3_moderate_wording_effect": "moderate wording effect (τ_w 0.75)",
          "S4_strong_wording_effect": "strong wording effect (τ_w 1.5)",
@@ -27,7 +27,7 @@ def q(s, key):
 
 def table(p):
     lines = ["<!-- SIM_TABLE_START -->",
-             f"Results ({p['reps']} simulated collections per row; `power_v1_25.json` SHA-256 "
+             f"Results ({p['reps']} simulated collections per row; `power_v1_26.json` SHA-256 "
              f"`{hashlib.sha256(POWER.read_bytes()).hexdigest()[:16]}…`). ρ values: median (10th–90th percentile). "
              "Verdict shares: CONFIRMED / MARGINAL / FALSIFIED / UNDETERMINED.", "",
              "**Table 5a. Correlations.**", "",

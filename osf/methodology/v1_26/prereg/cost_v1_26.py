@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""cost_v1_25.py -- AIAS(TM) v1.25 (#33) cost estimate, DRAFT r0. No network.
+"""cost_v1_26.py -- AIAS(TM) v1.26 (#33) cost estimate, DRAFT r0. No network.
 
 Prices: the vendors' pages read on 2026-12-03 (pre-registration section 6.2; PRICES below, US$ per 1M tokens,
 standard synchronous tier, the call mode of Paper A). Usage: Paper A's own recorded usage on the same 75 probes
@@ -10,7 +10,7 @@ High    = per model, the 90th percentile of Paper A's per-call cost at today's p
           rule of v0.45 section 4.5. GPT-6.2 Astra has no record: its tokens are GPT-6 Astra's (proxy) and its high
           case doubles the proxy's 90th-percentile tokens before the 1.10 (a newer model may reason longer).
 Worst   = every call at the 16,384-token output cap (200 input tokens), the guard's per-request reservation.
-Also reproduces Paper A's recorded total at Paper A's prices (a check of the arithmetic, test_cost_v1_25.py).
+Also reproduces Paper A's recorded total at Paper A's prices (a check of the arithmetic, test_cost_v1_26.py).
 """
 import csv
 import hashlib
@@ -22,7 +22,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 RAW_A = ROOT / "osf/methodology/v1_12/data/v112_raw.jsonl"
 RAW_A_SHA256 = "e23b66526b8e745a1d59098c2389daefbd07cc40e6bd271424a0eb7117106c11"
-OUT_CSV, OUT_JSON = HERE / "cost_v1_25.csv", HERE / "cost_v1_25.json"
+OUT_CSV, OUT_JSON = HERE / "cost_v1_26.csv", HERE / "cost_v1_26.json"
 
 PRICES = {  # read 2026-12-03 (section 6.2)
     "claude-fable-5-2": (8.0, 40.0),
@@ -114,7 +114,7 @@ def main():
             w.writerow({k: (round(v, 6) if isinstance(v, float) else v) for k, v in t.items()})
         w.writerow({"model": "TOTAL", "calls": tot["calls"], "central_usd": round(tot["central_usd"], 6),
                     "high_usd": round(tot["high_usd"], 6), "worst_usd": round(tot["worst_usd"], 6)})
-    doc = {"phase": "v1.25", "draft": "r0", "prices_read": "2026-12-03", "paper_a_raw_sha256": sha,
+    doc = {"phase": "v1.26", "draft": "r0", "prices_read": "2026-12-03", "paper_a_raw_sha256": sha,
            "calls_per_model": CALLS_PER_MODEL, "table": table, "total": tot, "cap_usd": CAP, "pause_usd": PAUSE,
            "guard_if_every_call_at_cap": guard_worst_case(), "paper_a_reproduction": paper_a_reproduction(rows)}
     OUT_JSON.write_text(json.dumps(doc, indent=2) + "\n")
