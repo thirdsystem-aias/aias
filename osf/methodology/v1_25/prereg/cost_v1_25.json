@@ -1,0 +1,75 @@
+{
+  "phase": "v1.25",
+  "draft": "r0",
+  "prices_read": "2026-12-03",
+  "paper_a_raw_sha256": "e23b66526b8e745a1d59098c2389daefbd07cc40e6bd271424a0eb7117106c11",
+  "calls_per_model": 675,
+  "table": [
+    {
+      "model": "claude-fable-5-2",
+      "usage_source": "claude-fable-5-2",
+      "calls": 675,
+      "price_in": 8.0,
+      "price_out": 40.0,
+      "mean_usd_per_call": 0.02589056,
+      "p90_usd_per_call": 0.034056,
+      "central_usd": 17.476128,
+      "high_usd": 25.286580000000004,
+      "worst_usd": 443.448
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "usage_source": "gpt-6-astra",
+      "calls": 675,
+      "price_in": 8.0,
+      "price_out": 40.0,
+      "mean_usd_per_call": 0.015961884444444446,
+      "p90_usd_per_call": 0.020624,
+      "central_usd": 10.774272000000002,
+      "high_usd": 30.626640000000005,
+      "worst_usd": 443.448
+    },
+    {
+      "model": "gemini-4-argon",
+      "usage_source": "gemini-4-argon",
+      "calls": 675,
+      "price_in": 4.0,
+      "price_out": 20.0,
+      "mean_usd_per_call": 0.021595626666666666,
+      "p90_usd_per_call": 0.024812,
+      "central_usd": 14.577048,
+      "high_usd": 18.42291,
+      "worst_usd": 221.724
+    },
+    {
+      "model": "gpt-6-astra",
+      "usage_source": "gpt-6-astra",
+      "calls": 675,
+      "price_in": 10.0,
+      "price_out": 50.0,
+      "mean_usd_per_call": 0.019952355555555554,
+      "p90_usd_per_call": 0.02578,
+      "central_usd": 13.467839999999999,
+      "high_usd": 19.141650000000006,
+      "worst_usd": 554.3100000000001
+    }
+  ],
+  "total": {
+    "calls": 2700,
+    "central_usd": 56.295288,
+    "high_usd": 93.47778000000002,
+    "worst_usd": 1662.93
+  },
+  "cap_usd": 100.0,
+  "pause_usd": 80.0,
+  "guard_if_every_call_at_cap": {
+    "pause_after_calls": 130,
+    "pause_at_usd": 80.14911999999991,
+    "stop_after_calls": 162,
+    "stop_at_usd": 99.85791999999991
+  },
+  "paper_a_reproduction": {
+    "recorded_usd": 17.075472,
+    "recomputed_usd": 17.075472
+  }
+}

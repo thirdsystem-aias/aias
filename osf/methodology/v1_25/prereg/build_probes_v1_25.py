@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""build_probes_v1_25.py -- AIAS(TM) v1.25 (#33, Coverage: stability across question wording). DRAFT r0.
+
+Generates the probe files of the three wording arms from Coverage Paper A's locked probes (v1.12,
+osf/methodology/v1_12/prereg/probes_v1_12.jsonl, SHA-256 pinned below). No network.
+
+Arms (pre-registration section 3.1). Only the question sentence changes; the situation sentence of every CEP probe
+is Paper A's, byte for byte:
+  W0  Paper A's wording, re-asked:  "Which <noun> brands would you suggest? Name several brands."
+  W1  fixed list length:            "Which <noun> brands would you suggest? Name five brands."
+  W2  "best" wording:               "Which <noun> brands are best for this? Name several brands."
+Automotive keeps Paper A's "buying new" (rule R8):
+  W0 "Which car brands would you suggest buying new? Name several brands."
+  W1 "Which car brands would you suggest buying new? Name five brands."
+  W2 "Which car brands are best to buy new for this? Name several brands."
+Control probes C0 (the question alone): W0 and W1 as above without a situation; W2 drops "for this", which needs a
+situation: "Which <noun> brands are best? Name several brands." / "Which car brands are best to buy new? Name
+several brands."
+
+Writes probes_v1_25.jsonl (225 lines = 3 arms x 75) and probes_v1_25.md. Each line: Paper A's fields plus "arm",
+"paper_a_probe_id", "question" and the new "probe_id" = "<arm>-<Paper A probe ID>".
+"""
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[3]
+PAPER_A_PROBES = ROOT / "osf/methodology/v1_12/prereg/probes_v1_12.jsonl"
+PAPER_A_PROBES_SHA256 = "79fc981b8ce38bb35c05f4cf475adc734c5727f537039f7b3746b3cd23c9349e"
+REGISTRY = ROOT / "osf/methodology/v1_12/data/coded/registry_v1_12.json"
+OUT_JSONL = HERE / "probes_v1_25.jsonl"
+OUT_MD = HERE / "probes_v1_25.md"
+ARMS = ["W0", "W1", "W2"]
+
+NOUN_Q = "Which {noun} brands would you suggest? Name several brands."
+CAR_Q = "Which car brands would you suggest buying new? Name several brands."
+
+
+def questions(noun, automotive):
+    """{arm: (CEP question sentence, C0 question sentence)}."""
+    if automotive:
+        return {"W0": (CAR_Q, CAR_Q),
+                "W1": ("Which car brands would you suggest buying new? Name five brands.",) * 2,
+                "W2": ("Which car brands are best to buy new for this? Name several brands.",
+                       "Which car brands are best to buy new? Name several brands.")}
+    q0 = NOUN_Q.format(noun=noun)
+    return {"W0": (q0, q0),
+            "W1": (f"Which {noun} brands would you suggest? Name five brands.",) * 2,
+            "W2": (f"Which {noun} brands are best for this? Name several brands.",
+                   f"Which {noun} brands are best? Name several brands.")}
+
+
+def paper_a_question(p):
+    """Paper A's question sentence of probe p (its prompt minus its situation)."""
+    if p["role"] == "CEP":
+        sit = p["situation"]
+        assert p["prompt"].startswith(sit + " "), p["probe_id"]
+        return p["prompt"][len(sit) + 1:]
+    return p["prompt"]
+
+
+def noun_of(q):
+    if q == CAR_Q:
+        return None
+    pre, post = "Which ", " brands would you suggest? Name several brands."
+    assert q.startswith(pre) and q.endswith(post), q
+    return q[len(pre):-len(post)]
+
+
+def load_paper_a(path=PAPER_A_PROBES):
+    raw = Path(path).read_bytes()
+    sha = hashlib.sha256(raw).hexdigest()
+    if sha != PAPER_A_PROBES_SHA256:
+        sys.exit(f"REFUSED: Paper A probes changed: {sha}")
+    return [json.loads(x) for x in raw.decode("utf-8").splitlines() if x.strip()]
+
+
+def build(paper_a):
+    out = []
+    for arm in ARMS:
+        for p in paper_a:
+            q_a = paper_a_question(p)
+            noun = noun_of(q_a)
+            qs = questions(noun, noun is None)[arm]
+            q = qs[0] if p["role"] == "CEP" else qs[1]
+            prompt = (p["situation"] + " " + q) if p["role"] == "CEP" else q
+            rec = dict(p)
+            rec.update({"probe_id": f"{arm}-{p['probe_id']}", "paper_a_probe_id": p["probe_id"], "arm": arm,
+                        "question": q, "prompt": prompt})
+            out.append(rec)
+    return out
+
+
+def brand_hits(probes, registry):
+    """MC_BrandFree on the new question sentences: whole-word, case-insensitive match of every registry name."""
+    names = sorted({n for sub in registry.values() for n in list(sub) + list(sub.values())})
+    hits = []
+    for p in probes:
+        for n in names:
+            if re.search(r"(?<![A-Za-z])" + re.escape(n) + r"(?![A-Za-z])", p["question"], re.I):
+                hits.append((p["probe_id"], n))
+    return hits
+
+
+def write(probes):
+    OUT_JSONL.write_text("".join(json.dumps(p, ensure_ascii=False) + "\n" for p in probes), encoding="utf-8")
+    sha = hashlib.sha256(OUT_JSONL.read_bytes()).hexdigest()
+    lines = ["# v1.25 (#33) Coverage wording: exact probe wording, DRAFT r0", "",
+             "Generated by `build_probes_v1_25.py` from Paper A's `probes_v1_12.jsonl` "
+             f"(SHA-256 `{PAPER_A_PROBES_SHA256}`). Situations are Paper A's, byte for byte; only the question "
+             "sentence changes. 3 arms x 75 probes = 225 probes; 4 models x 3 runs x 225 = 2,700 calls.", "",
+             f"SHA-256 of `probes_v1_25.jsonl` at this draft: `{sha}`.", "",
+             "## Question sentences by arm", "", "| Arm | Category | CEP question sentence | C0 (control) |",
+             "|---|---|---|---|"]
+    seen = set()
+    for p in probes:
+        key = (p["arm"], p["substrate"])
+        if key in seen:
+            continue
+        seen.add(key)
+        cep = next(x for x in probes if x["arm"] == p["arm"] and x["substrate"] == p["substrate"] and x["role"] == "CEP")
+        c0 = next(x for x in probes if x["arm"] == p["arm"] and x["substrate"] == p["substrate"] and x["role"] != "CEP")
+        lines.append(f"| {p['arm']} | {p['substrate']} {p['category']} | {cep['question']} | {c0['question']} |")
+    lines += ["", "The 14 situation sentences per category are those of `osf/methodology/v1_12/prereg/probes_v1_12.md`.",
+              "A full prompt = situation + one space + the arm's question sentence.", ""]
+    OUT_MD.write_text("\n".join(lines), encoding="utf-8")
+    return sha
+
+
+def main():
+    probes = build(load_paper_a())
+    registry = json.loads(REGISTRY.read_text(encoding="utf-8"))
+    hits = brand_hits(probes, registry)
+    if hits:
+        sys.exit(f"REFUSED: MC_BrandFree hits {hits[:5]}")
+    sha = write(probes)
+    print(f"{len(probes)} probes; MC_BrandFree 0 hits; probes_v1_25.jsonl SHA-256 {sha}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,60 @@
+{
+ "phase": "v1.25",
+ "draft": "r0",
+ "network": false,
+ "probes_sha256": "c47b1794f1f8286f6c102f0fc1c79be3e501e6bc5b11faba9d57eaffeeccdb64",
+ "specs": 2700,
+ "per_model": {
+  "claude-fable-5-2": 675,
+  "gpt-6.2-astra": 675,
+  "gemini-4-argon": 675,
+  "gpt-6-astra": 675
+ },
+ "per_arm": {
+  "W0": 900,
+  "W1": 900,
+  "W2": 900
+ },
+ "first_30_arms_model1_run1": [
+  "W2",
+  "W0",
+  "W2",
+  "W1",
+  "W1",
+  "W1",
+  "W2",
+  "W1",
+  "W1",
+  "W2",
+  "W2",
+  "W0",
+  "W1",
+  "W1",
+  "W2",
+  "W2",
+  "W2",
+  "W2",
+  "W1",
+  "W2",
+  "W0",
+  "W2",
+  "W1",
+  "W2",
+  "W1",
+  "W0",
+  "W2",
+  "W1",
+  "W0",
+  "W1"
+ ],
+ "records_written": 2700,
+ "stops": [],
+ "spend_at_fake_tokens_usd": 56.4638,
+ "worst_case": {
+  "records_before_stop": 123,
+  "spent_usd": 80.6545,
+  "stop": [
+   "PAUSED at $80.65 (>= $80); ask Pablo, resume with --approve-past-80"
+  ]
+ }
+}

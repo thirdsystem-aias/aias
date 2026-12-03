@@ -1,0 +1,6 @@
+model,usage_source,calls,price_in,price_out,mean_usd_per_call,p90_usd_per_call,central_usd,high_usd,worst_usd
+claude-fable-5-2,claude-fable-5-2,675,8.0,40.0,0.025891,0.034056,17.476128,25.28658,443.448
+gpt-6.2-astra,gpt-6-astra,675,8.0,40.0,0.015962,0.020624,10.774272,30.62664,443.448
+gemini-4-argon,gemini-4-argon,675,4.0,20.0,0.021596,0.024812,14.577048,18.42291,221.724
+gpt-6-astra,gpt-6-astra,675,10.0,50.0,0.019952,0.02578,13.46784,19.14165,554.31
+TOTAL,,2700,,,,,56.295288,93.47778,1662.93

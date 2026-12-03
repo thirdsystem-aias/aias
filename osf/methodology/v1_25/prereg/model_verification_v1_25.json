@@ -1,0 +1,51 @@
+{
+ "phase": "v1.25",
+ "draft": "r0",
+ "read_on": "2026-12-03 (US Central morning), by a runner lane with the WebFetch tool; quotes are the tool's extraction of each page",
+ "rule": "newest generally available flagship of each provider (restricted or pre-release models out), plus the current arm (N3: claude-fable-5-2, gpt-6-astra, gemini-4-argon)",
+ "anthropic": {
+  "chosen": "claude-fable-5-2",
+  "pages": [
+   {"url": "https://platform.claude.com/docs/about-claude/pricing",
+    "read": "Claude Fable 5.2 $8 / $40 per MTok (batch $4 / $20), listed first, 'For demanding reasoning and long-horizon agentic work'; Claude Opus 5.5 $4 / $20; Claude Mythos 5.2 $8 / $40 (the page names a 'Claude Mythos Preview' and links Project Glasswing; no access terms)"},
+   {"url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "read": "claude-fable-5-2 Active, not sooner than November 9, 2027; claude-mythos-5-2 Active; claude-opus-5-5 Active, not sooner than September 22, 2027; no model newer than Claude Fable 5.2 in the table"}
+  ],
+  "excluded": {"claude-mythos-5-2": "restricted (program record v0.42 section 4.3 and v0.45 section 4.3; not re-checked beyond the pricing page today)"}
+ },
+ "openai": {
+  "chosen": "gpt-6.2-astra",
+  "pages": [
+   {"url": "https://developers.openai.com/docs/models/gpt-6.2-astra",
+    "read": "'Our most capable model for your hardest projects, from start to finish'; marked 'Latest'; $8.00 input / $40.00 output per 1M tokens, Batch 50% of Standard; max output 128,000; no deprecation date; Google Cloud access in private preview (the direct API is not marked preview)"},
+   {"url": "https://developers.openai.com/api/docs/changelog",
+    "read": "Nov 17 [2026]: 'Released GPT-6.2 Astra and GPT-6.2 Sol. Use GPT-6.2 Astra for demanding reasoning and coding tasks.' Responses API and Chat Completions. Nov 24: 'We recommend leveraging the GPT-6.2 model family.' No restriction stated."},
+   {"url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "read": "'Developers can also access gpt-6.2-astra'; no preview, waitlist or staged rollout mentioned (page shows no exact date)"},
+   {"url": "https://developers.openai.com/api/docs/pricing",
+    "read": "Flagship models, Standard: gpt-6.2-astra $8.00 / $40.00; gpt-6.2-sol $2.00 / $10.00; gpt-6-astra $10.00 / $50.00; gpt-6.1-sol $2.00 / $10.00"},
+   {"url": "https://developers.openai.com/docs/models/gpt-6-astra",
+    "read": "gpt-6-astra: one snapshot, $10.00 / $50.00, no deprecation date (current arm)"}
+  ],
+  "not_chosen": {"gpt-6.2-sol": "newer generation but priced and described below Astra (a cheaper tier, not the flagship)"}
+ },
+ "google": {
+  "chosen": "gemini-4-argon",
+  "pages": [
+   {"url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "read": "October 13, 2026: Gemini 4 Argon (gemini-4-argon) generally available, 'our most capable model built for complex coding, agentic, math, and science tasks'; newest entry October 30, 2026; no Gemini 4 Carbon entry"},
+   {"url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
+    "read": "'Stable: gemini-4-argon'; 'our flagship reasoning model'; max output 65,536 by default"},
+   {"url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "read": "no Gemini 4 model deprecated; banner 'Gemini 4 Argon is now available'"},
+   {"url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+    "read": "Gemini 4 Argon $2.00 / $10.00 through November 30, 2026; from December 1, 2026 the Argon row reads $4.00 / $20.00 (batch $2.00 / $10.00), labelled 'Cyber Permissive' in the extracted table; Carbon the same"},
+   {"url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-carbon",
+    "read": "Gemini 4 Carbon GA on the enterprise platform, released November 10, 2026, but 'available to verified enterprise customers in select regions'; the cyber variant 'behind an allowlist'"},
+   {"url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers/",
+    "read": "November 10, 2026: 'Starting today, developers can build with Gemini 4 Carbon', paid tier of the API in Google AI Studio; no GA statement"}
+  ],
+  "excluded": {"gemini-4-carbon": "restricted: Google's own model page limits it to verified enterprise customers in select regions; the Gemini API changelog, model page and deprecations page show no generally available Carbon (open choice 3 in the pre-registration)"},
+  "price_used": "$4 / $20 per 1M tokens (from Dec 1, 2026), the price v0.45 recorded for the same date"
+ }
+}
