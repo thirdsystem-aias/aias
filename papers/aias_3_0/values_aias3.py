@@ -35,7 +35,7 @@ REF = {
     "sq": "779da4c",                                        # S-Q real run (quotes_v1_12.py --run, once)
     "lock": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",    # tag aias-3-0-prereg-r1
     "anchor": "f19d7a1",                                    # anchor json written after the lock
-    "dev": "7db1ec4",                                       # DEVIATIONS.md with Entry 2 (section 11.3, descriptive)
+    "dev": "ff1d1c8",                                       # DEVIATIONS.md with Entries 0-5 (latest on aias-3.0-scorer)
 }
 PREC = "osf/aias_3_0/prereg/precision_aias_3_0.json"
 CAL = "osf/aias_3_0/outputs/aias_3_0_calibration.json"
@@ -271,8 +271,8 @@ def build():
         a = get("runs", DIS, ["primary"] + path)
         b = get("runs", DIS, ["SQ"] + path)
         desc = vpath[-1] == "verdict_reading"          # D_PC_U3 is descriptive: no verdict printed
-        vp = "—" if desc else get("runs", DIS, ["primary"] + vpath)
-        vq = "—" if desc else get("runs", DIS, ["SQ"] + vpath)
+        vp = "none" if desc else get("runs", DIS, ["primary"] + vpath)
+        vq = "none" if desc else get("runs", DIS, ["SQ"] + vpath)
         lines.append(f"| {name} | {stat} | {i0(a['n'])} | {r3(a[key])} | {r3(a['p_perm'])} | {ci('primary', cik)} | "
                      f"{vp} | {r3(b[key])} | {vq} |")
     V.put("DIS_TABLE", "\n".join(lines), src("runs", DIS, "primary/SQ joint, pairs, bootstrap.intervals, verdicts"))
@@ -411,7 +411,8 @@ def build():
           f"in its rank table, so the miss cannot reach the Ranking values H5 reads; and H7's comparator, AIAS 2.0's published "
           f"Presence, is kept as published, because no S-Q table of $t_3$ is locked. The 26 November read-only "
           f"count quoted in §10.2 gave {i0(int(nov[0]) + int(nov[1]))} answers under a different text rule; the run "
-          f"changed {i0(fs['n_cells_differ'])} cells, each a distinct answer; no verdict depends on the count.",
+          f"changed {i0(fs['n_cells_differ'])} cells, each a distinct answer (DEVIATIONS Entry 4 sets out the "
+          f"difference); no verdict depends on the count.",
           {"commit": REF["sq"], "path": SQREC, "where": "counts.raw_lines.other_apostrophe_like_not_mapped, "
                                                        "v114_extractor_check, H7_note; prereg §10.2 count"})
     V.put("SQ_TABLE", "\n".join(lines), {"commit": REF["sq"], "path": SQREC, "where": "comparison"})
@@ -427,7 +428,16 @@ def build():
                                   r"the last collection call about (\d+ h \d+ min) before")
     V.put("DEVIATIONS_NEXT", f"Entry 2 records that the release runs did not overlap the v0.46 collection (its last "
           f"collection call ended about {coll} before the first release run; its one later model step, a judge run, "
-          f"about {judge} before); no effect on inference.", src("dev", DEV, "Entry 2, What"))
+          f"about {judge} before); no effect on inference. Entry 3 adds that two earlier pieces of release work "
+          f"on the same day, the refused first S-Q run with its read-only diagnostics and a check of tied ranks, "
+          f"ran while that collection or its judge step was running; they made no model calls and wrote only "
+          f"scratch files. Entry 4 explains why the read-only count quoted in the pre-registration differs from "
+          f"the number of cells the S-Q run changed (Section 4.6). Entry 5, written before any G3 existed, fixes "
+          f"that a class B headline would print the release's own $R_{{adj}}$. None of these entries changes a "
+          f"rule, a value or a verdict.", src("dev", DEV, "Entries 2-5"))
+    missing = [n for n in ("2", "3", "4", "5") if not re.search(rf"(?m)^## Entry {n} \(", devt)]
+    if missing:
+        raise SystemExit(f"DEVIATIONS entries cited but not in the record at {REF['dev']}: {missing}")
     V.put("SQ_TOL_FIRST", one("dev", DEV, r"\(2\) (0\.\d+) \(option \(d\)"), src("dev", DEV, "Entry 1, sequence (2)"))
 
     # ---- reviewer round (Sat Nov 28, ~10 pm): precision note, attenuation, SC ranges, D4, SA/S-COI, provisos

@@ -56,7 +56,7 @@
   "DIS_U3_SHARE": "0.420",
   "DIS_TERCILES": "1 of 37 brands in the lowest Presence tercile, 13 of 37 in the middle one and 33 of 38 in the highest",
   "DIS_SQ_SENTENCE": "With the apostrophe read (S-Q), U3 holds 48 brands, $R_{adj}$ = 0.000 (one-sided permutation p = 0.948) and the verdict is CONFIRMED; Presence and Coverage correlate at 0.048 and Consistency and Coverage at −0.016, both CONFIRMED.",
-  "DIS_TABLE": "| Test | Statistic | $n$ | Value | $p_{perm}$ | 95% interval | Verdict | S-Q value | S-Q verdict |\n|:-------------|:-------------------|---:|-----:|-----:|:-----------|:-----|-----:|:-----|\n| H3_Cov_Joint (primary) | Cov\\* on P and C\\* together, $R_{adj}$ | 47 | 0.000 | 0.893 | 0.000 to 0.431 | CONFIRMED | 0.000 | CONFIRMED |\n| H3_Cov_P_U3 | Cov\\* with P, $\\rho_w$ | 47 | 0.039 | 0.814 | −0.298 to 0.345 | CONFIRMED | 0.048 | CONFIRMED |\n| H3_Cov_C_U3 | Cov\\* with C\\*, $\\rho_w$ | 47 | −0.060 | 0.719 | −0.412 to 0.280 | CONFIRMED | −0.016 | CONFIRMED |\n| D_PC_U3 (descriptive) | P with C\\*, $\\rho_w$ | 47 | 0.144 | 0.373 | −0.159 to 0.412 | — | 0.162 | — |",
+  "DIS_TABLE": "| Test | Statistic | $n$ | Value | $p_{perm}$ | 95% interval | Verdict | S-Q value | S-Q verdict |\n|:-------------|:-------------------|---:|-----:|-----:|:-----------|:-----|-----:|:-----|\n| H3_Cov_Joint (primary) | Cov\\* on P and C\\* together, $R_{adj}$ | 47 | 0.000 | 0.893 | 0.000 to 0.431 | CONFIRMED | 0.000 | CONFIRMED |\n| H3_Cov_P_U3 | Cov\\* with P, $\\rho_w$ | 47 | 0.039 | 0.814 | −0.298 to 0.345 | CONFIRMED | 0.048 | CONFIRMED |\n| H3_Cov_C_U3 | Cov\\* with C\\*, $\\rho_w$ | 47 | −0.060 | 0.719 | −0.412 to 0.280 | CONFIRMED | −0.016 | CONFIRMED |\n| D_PC_U3 (descriptive) | P with C\\*, $\\rho_w$ | 47 | 0.144 | 0.373 | −0.159 to 0.412 | none | 0.162 | none |",
   "SENS_TABLE": "| Sensitivity | $n$ | Categories | $R_{adj}$ | $p_{perm}$ | Verdict |\n|:------------------|---:|---:|-----:|-----:|:-----|\n| SA, without Denon (not rated; U3 unchanged) | 47 | 5 | 0.000 | 0.893 | CONFIRMED |\n| S-COI, without the six COI-flagged units (3 in U3) | 44 | 5 | 0.000 | 0.885 | CONFIRMED |\n| SB, uncentred ranks (pairwise rows) | 47 | 5 | 0.000 | 0.897 | CONFIRMED |\n| SD, Cov\\* from the continuity panel C3 | 50 | 5 | 0.000 | 0.959 | CONFIRMED |\n| SE, Cov\\*_mid in place of Cov\\* | 47 | 5 | 0.000 | 0.533 | CONFIRMED |\n| SF, Cov\\* floor 6 | 56 | 5 | 0.000 | 0.764 | CONFIRMED |\n| SF, Cov\\* floor 28 | 25 | 3 | n/a | n/a | UNDETERMINED |\n| SC, leave one category out (range) | | | 0.000 to 0.000 | | CONFIRMED |",
   "SENS_SENTENCE": "The sensitivities change no verdict (rule W9) but are reported as computed: with Cov\\* rated only from 28 mentions (SF), U3 falls to 25 brands in 3 categories, below the floor of the pre-registration's section 2, and H3_Cov_Joint is UNDETERMINED there, as are the two pairwise rows (3 label changes, all under that floor and all to UNDETERMINED); under S-Q the same floor leaves 30 brands and the joint test CONFIRMED.",
   "BRIDGE_DESC_SENTENCE": "Descriptively (D3), on the 112 brands the within-category order of Presence on the newest models follows AIAS 2.0's published Presence at $\\rho_w$ = 0.823, with a mean level 4.2 points higher on the newest models; for Consistency, $\\rho_w$ = 0.452 on the 50 brands rated on both panels, with no level comparison.",
@@ -70,11 +70,11 @@
   "SQ_REPRO_V112": "0.0045",
   "SQ_REPRO_V119": "0.0060",
   "SQ_GATE": "PASS and PASS",
-  "SQ_EXTRA_SENTENCE": "The run also reports what §10.2 asks for: the other apostrophe-like characters (U+02BC, U+2032, U+FF07, U+201B) occur 0 times and are not mapped; Ranking's position extractor (v1.14), checked read-only on the 30 answers it covers, holds 0 of them in its rank table, so the miss cannot reach the Ranking values H5 reads; and H7's comparator, AIAS 2.0's published Presence, is kept as published, because no S-Q table of $t_3$ is locked. The 26 November read-only count quoted in §10.2 gave 40 answers under a different text rule; the run changed 41 cells, each a distinct answer; no verdict depends on the count.",
+  "SQ_EXTRA_SENTENCE": "The run also reports what §10.2 asks for: the other apostrophe-like characters (U+02BC, U+2032, U+FF07, U+201B) occur 0 times and are not mapped; Ranking's position extractor (v1.14), checked read-only on the 30 answers it covers, holds 0 of them in its rank table, so the miss cannot reach the Ranking values H5 reads; and H7's comparator, AIAS 2.0's published Presence, is kept as published, because no S-Q table of $t_3$ is locked. The 26 November read-only count quoted in §10.2 gave 40 answers under a different text rule; the run changed 41 cells, each a distinct answer (DEVIATIONS Entry 4 sets out the difference); no verdict depends on the count.",
   "SQ_TABLE": "| Study | Test | Statistic | Primary | S-Q | Value primary | Value S-Q |\n|:---|:----------------|:-----------|:-----|:-----|-----:|-----:|\n| v1.12 | paper\\_A\\_verdict |  | PASS | PASS |  |  |\n| v1.12 | H1\\_Sep\\_Presence | $\\rho_w$ | CONFIRMED | CONFIRMED | 0.055 | 0.130 |\n| v1.12 | H2\\_Sep\\_Consistency | $\\rho_w$ | CONFIRMED | CONFIRMED | −0.060 | −0.016 |\n| v1.12 | H3\\_Sep\\_NamingRate | $\\rho_w$ | CONFIRMED | CONFIRMED | 0.046 | 0.136 |\n| v1.12 | H4\\_Reliability | $\\rho_w$ (half to half, before step-up) | CONFIRMED | CONFIRMED | 0.477 | 0.480 |\n| v1.12 | H5\\_Sep\\_Ranking | $\\rho_w$ | CONFIRMED | CONFIRMED | −0.063 | −0.047 |\n| v1.12 | H6\\_Sep\\_Sentiment |  | INACTIVE | INACTIVE |  |  |\n| v1.12 | H7\\_Sep\\_Presence\\_Legacy | $\\rho_w$ | CONFIRMED | CONFIRMED | −0.020 | 0.031 |\n| v1.12 | H8\\_Panel\\_Replication | $\\rho_w$ | CONFIRMED | CONFIRMED | 0.853 | 0.830 |\n| v1.12 | MC\\_Situation |  | passed | passed |  |  |\n| v1.19 | H32\\_CueType | cue types beyond range | CONFIRMED | CONFIRMED | 1 | 1 |\n| v1.19 | H32\\_SetSampling | median split-half | MARGINAL | MARGINAL | 0.459 | 0.429 |\n| v1.19 | H34\\_Defunct\\_Occupancy | answers naming a defunct brand | UNDETERMINED | UNDETERMINED | 0 | 0 |\n| v1.19 | H34\\_Floor\\_BeyondPresence | δ after Presence | FALSIFIED | FALSIFIED | 0.062 | 0.086 |\n| v1.19 | H34\\_Floor\\_Signature | Cliff's δ | FALSIFIED | FALSIFIED | −0.062 | −0.062 |\n| v1.19 | H35\\_IL\\_Coverage | eligible brands | UNDETERMINED | UNDETERMINED | 26 | 26 |\n| v1.19 | H35\\_IL\\_CueType |  | UNDETERMINED | UNDETERMINED |  |  |\n| v1.19 | H35\\_IL\\_Robust\\_cell |  | UNDETERMINED | UNDETERMINED |  |  |\n| v1.19 | H36\\_Profile\\_Replication | mean $\\rho_w$ | FALSIFIED | FALSIFIED | −0.022 | −0.015 |\n| v1.19 | H36\\_Typology\\_cell |  | NO TYPOLOGY | NO TYPOLOGY |  |  |",
-  "DEVIATIONS_LIST": "Entry 0 (ex ante); Entry 1 (ex post); Entry 2 (ex post, descriptive)",
-  "DEVIATIONS_COUNT": "3",
-  "DEVIATIONS_NEXT": "Entry 2 records that the release runs did not overlap the v0.46 collection (its last collection call ended about 7 h 55 min before the first release run; its one later model step, a judge run, about 4 h 55 min before); no effect on inference.",
+  "DEVIATIONS_LIST": "Entry 0 (ex ante); Entry 1 (ex post); Entry 2 (ex post, descriptive); Entry 3 (ex post, descriptive); Entry 4 (ex post, descriptive); Entry 5 (ex post)",
+  "DEVIATIONS_COUNT": "6",
+  "DEVIATIONS_NEXT": "Entry 2 records that the release runs did not overlap the v0.46 collection (its last collection call ended about 7 h 55 min before the first release run; its one later model step, a judge run, about 4 h 55 min before); no effect on inference. Entry 3 adds that two earlier pieces of release work on the same day, the refused first S-Q run with its read-only diagnostics and a check of tied ranks, ran while that collection or its judge step was running; they made no model calls and wrote only scratch files. Entry 4 explains why the read-only count quoted in the pre-registration differs from the number of cells the S-Q run changed (Section 4.6). Entry 5, written before any G3 existed, fixes that a class B headline would print the release's own $R_{adj}$. None of these entries changes a rule, a value or a verdict.",
   "SQ_TOL_FIRST": "0.005",
   "PREC_SENTENCE": "The pre-registered precision note (synthetic, 4,000 replications per cell) gives, at n = 47 with these bands, a CONFIRMED verdict with probability 0.945 when there is no true overlap, 0.670 when the true $R^2$ is 0.09 and 0.205 when it is 0.25 (FALSIFIED 0.283): a CONFIRMED verdict at this n rules out large overlap better than modest overlap.",
   "DIS_JOINT_CI_LO": "0.000",
@@ -722,22 +722,22 @@
    "where": "comparison"
   },
   "DEVIATIONS_LIST": {
-   "commit": "7db1ec4",
+   "commit": "ff1d1c8",
    "path": "osf/aias_3_0/anchor/DEVIATIONS.md",
    "where": "## Entry headings"
   },
   "DEVIATIONS_COUNT": {
-   "commit": "7db1ec4",
+   "commit": "ff1d1c8",
    "path": "osf/aias_3_0/anchor/DEVIATIONS.md",
    "where": "count of ## Entry headings"
   },
   "DEVIATIONS_NEXT": {
-   "commit": "7db1ec4",
+   "commit": "ff1d1c8",
    "path": "osf/aias_3_0/anchor/DEVIATIONS.md",
-   "where": "Entry 2, What"
+   "where": "Entries 2-5"
   },
   "SQ_TOL_FIRST": {
-   "commit": "7db1ec4",
+   "commit": "ff1d1c8",
    "path": "osf/aias_3_0/anchor/DEVIATIONS.md",
    "where": "Entry 1, sequence (2)"
   },
@@ -1015,6 +1015,6 @@
   "sq": "779da4c",
   "lock": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",
   "anchor": "f19d7a1",
-  "dev": "7db1ec4"
+  "dev": "ff1d1c8"
  }
 }

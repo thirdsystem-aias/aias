@@ -57,7 +57,7 @@ AIAS 1.0 established Presence, how often a panel of large language models names 
 
 # 1. Introduction
 
-AI Availability --- the discoverability and representation of a brand in the outputs of large language models (LLMs) --- has been proposed as a third measurable layer of brand availability (González Castro, 2026, SSRN 6659000), beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010; Romaniuk & Sharp, 2016), within the Tri-System framework (González Castro, 2026, MSI Working Paper 26-132). The AIAS programme adds components one at a time and releases a component only after it has passed a pre-registered separability gate, a second paper of robustness and structure tests, and a calibration that decides how it is reported beside the components already released. AIAS 1.0 (SSRN 6817841) released Presence. AIAS 2.0 (SSRN 7717659) released Consistency and reported the two scores side by side, because no combined score both added information to Presence and kept Consistency separate from it.
+AI Availability, the discoverability and representation of a brand in the outputs of large language models (LLMs), has been proposed as a third measurable layer of brand availability (González Castro, 2026, SSRN 6659000), beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010; Romaniuk & Sharp, 2016), within the Tri-System framework (González Castro, 2026, MSI Working Paper 26-132). The AIAS programme adds components one at a time and releases a component only after it has passed a pre-registered separability gate, a second paper of robustness and structure tests, and a calibration that decides how it is reported beside the components already released. AIAS 1.0 (SSRN 6817841) released Presence. AIAS 2.0 (SSRN 7717659) released Consistency and reported the two scores side by side, because no combined score both added information to Presence and kept Consistency separate from it.
 
 The programme's release rule, set on 12 November 2026, gives each remaining part the next release number when it passes its gate. Ranking did not pass (it is reported as part of Presence; Methodology v1.14 and v1.16). Coverage passed its gate on 14 November 2026 and is the third component released.
 
@@ -179,17 +179,17 @@ The programme's first predictive test, on past data, read Presence and Consisten
 
 # 5. The AIAS 3.0 construct
 
-*Claim 1 --- three components, reported as a profile.* {{P:HEADLINE}} {{P:CLASS_PROVISO}}
+*Claim 1. Three components, reported as a profile.* {{P:HEADLINE}} {{P:CLASS_PROVISO}}
 
-*Claim 2 --- Coverage is breadth across buying situations, read against size.* Cov\* measures how widely a brand's naming spreads over a category's situations against situation-blind naming with the same number of mentions; it is rated only where there are enough mentions to rate.
+*Claim 2. Coverage is breadth across buying situations, read against size.* Cov\* measures how widely a brand's naming spreads over a category's situations against situation-blind naming with the same number of mentions; it is rated only where there are enough mentions to rate.
 
-*Claim 3 --- Coverage is separable from Presence and Consistency.* Governed by the Paper A gate ({{L:a.verdict}}) and the release's dissociation test (H3_Cov_Joint {{P:DIS_VERDICT}}, $R_{adj}$ = {{P:DIS_JOINT}}, interval to {{P:DIS_JOINT_CI_HI}}, {{P:DIS_N}} brands), on one week of answers; the evidence is consistent with separability and rules out large overlap better than modest overlap.
+*Claim 3. Coverage is separable from Presence and Consistency.* Governed by the Paper A gate ({{L:a.verdict}}) and the release's dissociation test (H3_Cov_Joint {{P:DIS_VERDICT}}, $R_{adj}$ = {{P:DIS_JOINT}}, interval to {{P:DIS_JOINT_CI_HI}}, {{P:DIS_N}} brands), on one week of answers; the evidence is consistent with separability and rules out large overlap better than modest overlap.
 
-*Claim 4 --- reliability.* Across halves of the situations Paper A's split gave {{L:a.h4.rel}}; across all splits, Paper B's median gave {{L:b.h32.rel}} ({{L:b.h32.v}}). {{P:RETEST_SENTENCE}}
+*Claim 4. Reliability.* Across halves of the situations Paper A's split gave {{L:a.h4.rel}}; across all splits, Paper B's median gave {{L:b.h32.rel}} ({{L:b.h32.v}}). {{P:RETEST_SENTENCE}}
 
-*Claim 5 --- no typology and no phantom signature.* Paper B (Section 4.3).
+*Claim 5. No typology and no phantom signature.* Paper B (Section 4.3).
 
-*Claim 6 --- combined score.* {{P:CAL_COMPOSITE_SENTENCE}} AIAS 3.0 publishes the three scores side by side; the candidate is not a published score.
+*Claim 6. Combined score.* {{P:CAL_COMPOSITE_SENTENCE}} AIAS 3.0 publishes the three scores side by side; the candidate is not a published score.
 
 # 6. Discussion
 
