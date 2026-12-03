@@ -8,7 +8,7 @@
   6
  ],
  "raw_records": 1305,
- "seconds": 51.9,
+ "seconds": 46.9,
  "verdicts": {
   "H32b_Parallel": "CONFIRMED",
   "H32b_SameUniverse": "DESCRIPTIVE",
@@ -67,6 +67,7 @@
   "per_w_jaccard_A_vs_B",
   "rho_S_per_category",
   "rho_S_without_GPT6_Astra",
+  "rho_v126_W0_vs_P0",
   "run_split_reliability",
   "set_record"
  ],
@@ -82,5 +83,5 @@
    "lapack": "accelerate"
   }
  },
- "scorer_sha256": "e2b76ffeda4594add474ebdfff10dd802814df3a647494da0dd77cdd087ff432"
+ "scorer_sha256": "320146d570e5dad24b4c52c3fd8c3e95ef13be8976dbb30741b30cfd831eeaf3"
 }

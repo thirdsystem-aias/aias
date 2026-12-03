@@ -112,7 +112,7 @@ This draft answers a narrower question than v1.12 R10 promised. A **language mod
 | 7 (R8) | automotive: used, pre-owned, second-hand, secondhand; headphones (R8b, new, review S10): gym, workout, running, commute, commuting, noise cancelling, noise-cancelling, noise canceling, wireless, earbuds, earbud, Bluetooth |
 | 9 (R2) | a repeated situation: identical after normalisation, or content-word Jaccard ≥ 0.60 with an earlier sentence of the category (stop words: the script's fixed 68-word list) |
 
-Everyday words can fail these lists ("my best friend", "a professional event"); a false failure only sends the slot back. Paper A's own 70 situations pass every deterministic check (`test_paper_a_set_passes_every_deterministic_check`: 70 of 70; review S10).
+Everyday words can fail these lists ("my best friend", "a professional event"); a false failure only sends the slot back. Paper A's own 70 situations pass every rule-2, rule-4, rule-5, rule-7 and rule-9 check and the non-registry list (`test_paper_a_set_passes_every_deterministic_check`: 70 of 70; review S10); the certified brand detector found 0 hits in Paper A's 75 probes at its lock (`osf/methodology/v1_12/anchor/mc_brandfree_v1_12.json`, 375 detector runs).
 
 **Set building, the state table (B2; one consistent budget).** Per category, in the order v0.19, v0.20, v0.21, v0.22, v0.23:
 

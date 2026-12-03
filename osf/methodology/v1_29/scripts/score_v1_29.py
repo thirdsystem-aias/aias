@@ -901,6 +901,13 @@ def descriptives(arms, designs, brands, doc, panel, n_perm=A.N_PERM):
                                 vals[w].append(j)
         jac[a] = {w: float(np.mean(v)) if v else None for w, v in vals.items()}
     out["per_w_jaccard_A_vs_B"] = jac
+    v126 = ROOT / "osf/methodology/v1_26/outputs/v126_unit_table.csv"     # section 3.4: read only if vendored
+    if v126.exists():
+        w0 = p_map(v126, "cov_star_N3_W0")
+        t = rho_t(w0, cs0, SEEDS["H32b_Retest"], "one", 0, 0)
+        out["rho_v126_W0_vs_P0"] = {"rho_w": t["rho_w"], "n": t["n"], "source_sha256": sha256_file(v126)}
+    else:
+        out["rho_v126_W0_vs_P0"] = {"note": "v1.26's unit table not vendored; not computed"}
     return out
 
 
