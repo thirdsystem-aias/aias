@@ -2561,6 +2561,8 @@
         "sha256_source": "build_report_aias3.py --mode final --code TS-SY-AIAS3.0-r1 on the values file of aias-3-0-data-locked, 14 pages, 1447844 bytes, committed at 0077d46",
         "website": null,
         "status": "current",
+        "draft": false,
+        "distribution": "public",
         "held": false
       }
     ]
