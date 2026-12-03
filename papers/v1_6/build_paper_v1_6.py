@@ -39,7 +39,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-AIAS_ROOT = Path.home() / "aias"
+AIAS_ROOT = Path(__file__).resolve().parents[2]  # repo root of this checkout (was Path.home() / "aias")
 PAPER_DIR = AIAS_ROOT / "papers" / "v1_6"
 
 DEFAULT_SOURCE = PAPER_DIR / "v1_6_ssrn_paper_draft.md"
@@ -47,6 +47,9 @@ DEFAULT_OUTPUT = PAPER_DIR / "v1_6_ssrn_paper.pdf"
 DEFAULT_TEMP = PAPER_DIR / "_v1_6_ssrn_paper_pre.md"
 
 RESOURCE_PATH = str(PAPER_DIR)
+
+# Plain name for the PDF Author field (the YAML author: block carries LaTeX).
+AUTHOR_META_FILTER = AIAS_ROOT / "scripts" / "pandoc" / "plain_author_meta.lua"
 
 
 # --- Unicode → LaTeX substitutions (Carlito glyph-gap defense) --------------
@@ -94,6 +97,7 @@ def run_pandoc(source: Path, output: Path, resource_path: str) -> int:
         "pandoc",
         "--pdf-engine=xelatex",
         f"--resource-path={resource_path}",
+        f"--lua-filter={AUTHOR_META_FILTER}",
         str(source),
         "-o", str(output),
     ]
