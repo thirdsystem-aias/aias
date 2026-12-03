@@ -1,0 +1,1858 @@
+{
+  "phase": "AIAS 6.0 Preview",
+  "title": "AIAS™ 6.0 Preview (provisional)",
+  "prereg_tag": "aias-6-0-preview-prereg-r1",
+  "created_utc": "2026-12-03T15:09:50+00:00",
+  "validation_status_line": "Presence is the published AIAS component and Consistency its second (AIAS 2.0). Ranking, Sentiment, Coverage and Grounding are provisional: the profile shows each with the state of its first test; none has completed its validation.",
+  "refs": {
+    "v0.42": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9"
+    },
+    "v1.14": {
+      "ref": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6",
+      "commit": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6"
+    },
+    "v1.12": {
+      "ref": "fa84a34727d2f137f6401f5722d3ad52c7da261c",
+      "commit": "fa84a34727d2f137f6401f5722d3ad52c7da261c"
+    },
+    "v1.13": {
+      "ref": "77b29a25d1c5d65836b7207c210310cc2b96fef9",
+      "commit": "77b29a25d1c5d65836b7207c210310cc2b96fef9"
+    }
+  },
+  "MQ_Lock": {
+    "ok": true,
+    "why": [],
+    "tag": "aias-6-0-preview-prereg-r1"
+  },
+  "pins": "all pinned values match",
+  "MQ_Join": {
+    "expected_units": 112,
+    "tables": {
+      "v0.42 brand table": {
+        "rows": 112,
+        "unique": 112,
+        "duplicates": [],
+        "missing": [],
+        "extra": [],
+        "one_to_one": true
+      },
+      "AIAS 2.0 profiles (t3)": {
+        "rows": 112,
+        "unique": 112,
+        "duplicates": [],
+        "missing": [],
+        "extra": [],
+        "one_to_one": true
+      },
+      "v1.12 unit table": {
+        "rows": 112,
+        "unique": 112,
+        "duplicates": [],
+        "missing": [],
+        "extra": [],
+        "one_to_one": true
+      },
+      "v1.13 units (via coder_key)": {
+        "rows": 112,
+        "unique": 112,
+        "duplicates": [],
+        "missing": [],
+        "extra": [],
+        "one_to_one": true
+      },
+      "v1.14 Stage 1 units": {
+        "rows": 93,
+        "duplicates": [],
+        "extra": [],
+        "units_not_listed": 19,
+        "ok": true
+      }
+    }
+  },
+  "MQ_Parity_comparators": {
+    "units_compared": 93,
+    "mismatches": 0,
+    "passes": true
+  },
+  "cross_records": {
+    "v1.14_stage1_read_the_same_v042_brand_table": true,
+    "v1.12_H5_read_the_same_v114_stage1": true,
+    "v1.13_H4_read_the_same_v114_stage1": true,
+    "v1.13_H6_read_the_same_v112_unit_table": true
+  },
+  "activation": {
+    "v1.12_H5": {
+      "pinned": true,
+      "in_output": true
+    },
+    "v1.13_H4": {
+      "pinned": true,
+      "in_output": true
+    },
+    "v1.13_H6": {
+      "pinned": true,
+      "in_output": true
+    }
+  },
+  "MQ_Blind": {
+    "ok": true,
+    "tag_date": "2026-11-11T17:02:13-06:00",
+    "early": [],
+    "late_inputs": [],
+    "rule": "no halt: the Preview's own tests on a late input are exploratory; a DEVIATIONS entry records it and Pablo is told"
+  },
+  "MQ_Panel": {
+    "ok": true,
+    "dropped_S0": []
+  },
+  "gate_states": {
+    "R": "MARGINAL",
+    "S": "NOT_RUN",
+    "Cov": "PASS",
+    "G": "MARGINAL"
+  },
+  "labels": {
+    "P": {
+      "label": "published AIAS component",
+      "bridge": "continues the published series"
+    },
+    "C": {
+      "label": "AIAS 2.0 component",
+      "bridge": "partly continues the published series"
+    },
+    "R": {
+      "state": "MARGINAL",
+      "label": "under review",
+      "shown_in_profile": false,
+      "band": "under review (below the profile)"
+    },
+    "S": {
+      "state": "NOT_RUN",
+      "label": "pending",
+      "shown_in_profile": false,
+      "band": null,
+      "note": "legacy panel; not on the Preview panel (section 3.4) unless S_t4 is locked and scored"
+    },
+    "Cov": {
+      "state": "PASS",
+      "label": "provisional",
+      "shown_in_profile": true,
+      "band": null
+    },
+    "G": {
+      "state": "MARGINAL",
+      "label": "under review",
+      "shown_in_profile": false,
+      "band": "under review (below the profile)"
+    }
+  },
+  "K": [
+    "P",
+    "C",
+    "Cov"
+  ],
+  "structure": {
+    "phase": "AIAS 6.0 Preview",
+    "prereg_tag": "aias-6-0-preview-prereg-r1",
+    "K": [
+      "P",
+      "C",
+      "Cov"
+    ],
+    "gate_states": {
+      "P": "PASS",
+      "C": "PASS",
+      "R": "MARGINAL",
+      "S": "NOT_RUN",
+      "Cov": "PASS",
+      "G": "MARGINAL"
+    },
+    "labels": {
+      "R": "under review",
+      "S": "pending",
+      "Cov": "provisional",
+      "G": "under review"
+    },
+    "S_tests": {
+      "PxC": {
+        "pair": [
+          "P",
+          "C"
+        ],
+        "rho": -0.007492195791805403,
+        "n": 70,
+        "categories": 5,
+        "p_perm": 0.9563043695630437,
+        "perm_seed": 600001,
+        "ci90": [
+          -0.2013655711360326,
+          0.19491215685581142
+        ],
+        "verdict": "CONFIRMED",
+        "source": "Preview"
+      },
+      "PxCov": {
+        "pair": [
+          "P",
+          "Cov"
+        ],
+        "rho": 0.05456359946549266,
+        "n": 51,
+        "categories": 5,
+        "p_perm": 0.7272272772722728,
+        "perm_seed": 600007,
+        "ci90": [
+          -0.22075999494110937,
+          0.30524989039177414
+        ],
+        "verdict": "CONFIRMED",
+        "source": "v1.12 H1_Sep_Presence"
+      },
+      "CxCov": {
+        "pair": [
+          "C",
+          "Cov"
+        ],
+        "rho": -0.06048392560190567,
+        "n": 47,
+        "categories": 5,
+        "p_perm": 0.7159284071592841,
+        "perm_seed": 600008,
+        "ci90": [
+          -0.3426231766225071,
+          0.22996332425675312
+        ],
+        "verdict": "CONFIRMED",
+        "source": "v1.12 H2_Sep_Consistency"
+      }
+    },
+    "H_PC_N3": "CONFIRMED",
+    "U_K": {
+      "n": 47,
+      "units": [
+        [
+          "v0.19",
+          "Audeze"
+        ],
+        [
+          "v0.19",
+          "Audio-Technica"
+        ],
+        [
+          "v0.19",
+          "Beyerdynamic"
+        ],
+        [
+          "v0.19",
+          "Dan Clark Audio"
+        ],
+        [
+          "v0.19",
+          "Focal"
+        ],
+        [
+          "v0.19",
+          "HiFiMan"
+        ],
+        [
+          "v0.19",
+          "Meze"
+        ],
+        [
+          "v0.19",
+          "Sennheiser"
+        ],
+        [
+          "v0.19",
+          "Sony"
+        ],
+        [
+          "v0.19",
+          "Stax"
+        ],
+        [
+          "v0.20",
+          "CeraVe"
+        ],
+        [
+          "v0.20",
+          "Cetaphil"
+        ],
+        [
+          "v0.20",
+          "Eucerin"
+        ],
+        [
+          "v0.20",
+          "La Roche-Posay"
+        ],
+        [
+          "v0.20",
+          "Paula's Choice"
+        ],
+        [
+          "v0.20",
+          "SkinCeuticals"
+        ],
+        [
+          "v0.20",
+          "The Ordinary"
+        ],
+        [
+          "v0.21",
+          "Bobbi Brown"
+        ],
+        [
+          "v0.21",
+          "Charlotte Tilbury"
+        ],
+        [
+          "v0.21",
+          "Fenty Beauty"
+        ],
+        [
+          "v0.21",
+          "Laura Mercier"
+        ],
+        [
+          "v0.21",
+          "MAC Cosmetics"
+        ],
+        [
+          "v0.21",
+          "Maybelline"
+        ],
+        [
+          "v0.21",
+          "NARS"
+        ],
+        [
+          "v0.21",
+          "NYX Professional Makeup"
+        ],
+        [
+          "v0.21",
+          "Pat McGrath Labs"
+        ],
+        [
+          "v0.21",
+          "Rare Beauty"
+        ],
+        [
+          "v0.21",
+          "e.l.f. Cosmetics"
+        ],
+        [
+          "v0.22",
+          "BMW"
+        ],
+        [
+          "v0.22",
+          "Chevrolet"
+        ],
+        [
+          "v0.22",
+          "Ford"
+        ],
+        [
+          "v0.22",
+          "Honda"
+        ],
+        [
+          "v0.22",
+          "Hyundai"
+        ],
+        [
+          "v0.22",
+          "Mercedes-Benz"
+        ],
+        [
+          "v0.22",
+          "Toyota"
+        ],
+        [
+          "v0.22",
+          "Volkswagen"
+        ],
+        [
+          "v0.23",
+          "S02"
+        ],
+        [
+          "v0.23",
+          "S05"
+        ],
+        [
+          "v0.23",
+          "S09"
+        ],
+        [
+          "v0.23",
+          "S11"
+        ],
+        [
+          "v0.23",
+          "S13"
+        ],
+        [
+          "v0.23",
+          "S14"
+        ],
+        [
+          "v0.23",
+          "S15"
+        ],
+        [
+          "v0.23",
+          "S17"
+        ],
+        [
+          "v0.23",
+          "S19"
+        ],
+        [
+          "v0.23",
+          "S20"
+        ],
+        [
+          "v0.23",
+          "S22"
+        ]
+      ]
+    },
+    "I_tests": {
+      "C": {
+        "target": "C",
+        "predecessors": [
+          "P"
+        ],
+        "n": 70,
+        "categories": 5,
+        "R2": 5.613299778262082e-05,
+        "R2_adj": -0.015567989924127001,
+        "R_adj": 0.0,
+        "p_perm": 0.9563043695630437,
+        "perm_seed": 600021,
+        "verdict": "CONFIRMED"
+      },
+      "Cov": {
+        "target": "Cov",
+        "predecessors": [
+          "P",
+          "C"
+        ],
+        "n": 47,
+        "categories": 5,
+        "R2": 0.005987098942079716,
+        "R2_adj": -0.04371354611081624,
+        "R_adj": 0.0,
+        "p_perm": 0.8968103189681031,
+        "perm_seed": 600024,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "status": {
+      "P": "DISTINCT",
+      "C": "DISTINCT",
+      "Cov": "DISTINCT"
+    },
+    "H_Structure": {
+      "verdict": "CONFIRMED",
+      "k": 3,
+      "d": 3,
+      "u": 0,
+      "by_status": {
+        "DISTINCT": [
+          "P",
+          "C",
+          "Cov"
+        ],
+        "PARTLY DISTINCT": [],
+        "NOT DISTINCT": [],
+        "UNDETERMINED": []
+      }
+    },
+    "wording_class": "A_k",
+    "descriptive_marginal_pairs": {
+      "PxR": {
+        "pair": [
+          "P",
+          "R"
+        ],
+        "rho": 0.3688362908042192,
+        "n": 71,
+        "categories": 5,
+        "p_perm": null,
+        "perm_seed": 600002,
+        "ci90": [
+          null,
+          null
+        ],
+        "verdict": "MARGINAL",
+        "source": "Preview"
+      },
+      "CxR": {
+        "pair": [
+          "C",
+          "R"
+        ],
+        "rho": 0.1321388498231243,
+        "n": 70,
+        "categories": 5,
+        "p_perm": null,
+        "perm_seed": 600003,
+        "ci90": [
+          null,
+          null
+        ],
+        "verdict": "CONFIRMED",
+        "source": "Preview"
+      },
+      "RxCov": {
+        "pair": [
+          "R",
+          "Cov"
+        ],
+        "rho": -0.06315964764321841,
+        "n": 47,
+        "categories": 5,
+        "p_perm": null,
+        "perm_seed": 600009,
+        "ci90": [
+          null,
+          null
+        ],
+        "verdict": "CONFIRMED",
+        "source": "Preview"
+      },
+      "PxG": {
+        "pair": [
+          "P",
+          "G"
+        ],
+        "rho": 0.3945349347419029,
+        "n": 42,
+        "categories": 5,
+        "p_perm": null,
+        "perm_seed": 600011,
+        "ci90": [
+          null,
+          null
+        ],
+        "verdict": "MARGINAL",
+        "source": "Preview"
+      },
+      "CxG": {
+        "pair": [
+          "C",
+          "G"
+        ],
+        "rho": 0.049074480929963776,
+        "n": 40,
+        "categories": 5,
+        "p_perm": null,
+        "perm_seed": 600012,
+        "ci90": [
+          null,
+          null
+        ],
+        "verdict": "CONFIRMED",
+        "source": "Preview"
+      },
+      "CovxG": {
+        "pair": [
+          "Cov",
+          "G"
+        ],
+        "rho": -0.3038114235873083,
+        "n": 33,
+        "categories": 5,
+        "p_perm": null,
+        "perm_seed": 600015,
+        "ci90": [
+          null,
+          null
+        ],
+        "verdict": "MARGINAL",
+        "source": "Preview"
+      }
+    },
+    "composite_check": {
+      "rho_A_P": 0.8131193105061781,
+      "K2_passes": true,
+      "K3_dA": 2.092453632997344,
+      "K3_dP_plus_5": 6.7448559670781805,
+      "K3_passes": true,
+      "n_low": 9,
+      "n_never": 25,
+      "adopted": false,
+      "floor_set": {
+        "n": 47,
+        "rho_A_P": 0.8304202359636199,
+        "K2_passes": true
+      },
+      "variance_shares_U_K": {
+        "P": 0.6249929588783509,
+        "C": 0.22292539363166408,
+        "Cov": 0.15208164748998498
+      },
+      "K1_passes": true,
+      "H_Structure": "CONFIRMED",
+      "H_PC_N3": "CONFIRMED"
+    }
+  },
+  "printed_beside": {
+    "R*xG*": {
+      "verdict": "CONFIRMED",
+      "rho_w": 0.29155171377880806,
+      "statistic": "v1.13 H4: G* x R*_S1 (search on)"
+    }
+  },
+  "descriptives": {
+    "D1_distributions": {
+      "P": {
+        "all": {
+          "n_rated": 112,
+          "median": 45.679012345679006,
+          "q25": 34.5679012345679,
+          "q75": 65.43209876543209,
+          "iqr": 30.86419753086419,
+          "min": 0.0,
+          "max": 100.0,
+          "units": 112
+        },
+        "by_category": {
+          "v0.19": {
+            "n_rated": 16,
+            "median": 54.32098765432099,
+            "q25": 34.25925925925926,
+            "q75": 70.67901234567901,
+            "iqr": 36.41975308641975,
+            "min": 29.62962962962963,
+            "max": 100.0,
+            "units": 16
+          },
+          "v0.20": {
+            "n_rated": 24,
+            "median": 42.59259259259259,
+            "q25": 33.333333333333336,
+            "q75": 63.888888888888886,
+            "iqr": 30.55555555555555,
+            "min": 0.0,
+            "max": 100.0,
+            "units": 24
+          },
+          "v0.21": {
+            "n_rated": 24,
+            "median": 47.53086419753086,
+            "q25": 34.25925925925926,
+            "q75": 70.98765432098766,
+            "iqr": 36.7283950617284,
+            "min": 33.333333333333336,
+            "max": 93.82716049382715,
+            "units": 24
+          },
+          "v0.22": {
+            "n_rated": 24,
+            "median": 48.148148148148145,
+            "q25": 33.333333333333336,
+            "q75": 63.58024691358024,
+            "iqr": 30.246913580246904,
+            "min": 33.333333333333336,
+            "max": 96.29629629629629,
+            "units": 24
+          },
+          "v0.23": {
+            "n_rated": 24,
+            "median": 45.06172839506172,
+            "q25": 38.2716049382716,
+            "q75": 50.308641975308646,
+            "iqr": 12.037037037037045,
+            "min": 33.333333333333336,
+            "max": 67.90123456790124,
+            "units": 24
+          }
+        }
+      },
+      "C": {
+        "all": {
+          "n_rated": 70,
+          "median": 94.53601953601954,
+          "q25": 88.60970524573466,
+          "q75": 97.61904761904762,
+          "iqr": 9.009342373312961,
+          "min": 53.39105339105339,
+          "max": 100.0,
+          "units": 112
+        },
+        "by_category": {
+          "v0.19": {
+            "n_rated": 11,
+            "median": 96.75824175824175,
+            "q25": 93.66432178932179,
+            "q75": 98.28463203463204,
+            "iqr": 4.62031024531025,
+            "min": 88.13692480359148,
+            "max": 100.0,
+            "units": 16
+          },
+          "v0.20": {
+            "n_rated": 13,
+            "median": 95.55555555555556,
+            "q25": 91.72839506172839,
+            "q75": 100.0,
+            "iqr": 8.271604938271608,
+            "min": 53.39105339105339,
+            "max": 100.0,
+            "units": 24
+          },
+          "v0.21": {
+            "n_rated": 15,
+            "median": 91.63398692810458,
+            "q25": 81.56403781403782,
+            "q75": 95.98214285714286,
+            "iqr": 14.418105043105044,
+            "min": 59.28571428571428,
+            "max": 100.0,
+            "units": 24
+          },
+          "v0.22": {
+            "n_rated": 14,
+            "median": 97.0467032967033,
+            "q25": 93.89339826839827,
+            "q75": 98.22916666666666,
+            "iqr": 4.335768398268385,
+            "min": 80.87912087912088,
+            "max": 100.0,
+            "units": 24
+          },
+          "v0.23": {
+            "n_rated": 17,
+            "median": 92.28174603174604,
+            "q25": 88.2960557960558,
+            "q75": 95.17094017094017,
+            "iqr": 6.874884374884374,
+            "min": 77.27272727272727,
+            "max": 98.80952380952381,
+            "units": 24
+          }
+        }
+      },
+      "R": {
+        "all": {
+          "n_rated": 71,
+          "median": -3.0,
+          "q25": -5.0,
+          "q75": -2.0,
+          "iqr": 3.0,
+          "min": -9.0,
+          "max": -1.0,
+          "units": 112
+        },
+        "by_category": {
+          "v0.19": {
+            "n_rated": 11,
+            "median": -4.0,
+            "q25": -5.0,
+            "q75": -2.5,
+            "iqr": 2.5,
+            "min": -6.0,
+            "max": -1.0,
+            "units": 16
+          },
+          "v0.20": {
+            "n_rated": 13,
+            "median": -3.0,
+            "q25": -4.0,
+            "q75": -2.0,
+            "iqr": 2.0,
+            "min": -9.0,
+            "max": -1.0,
+            "units": 24
+          },
+          "v0.21": {
+            "n_rated": 15,
+            "median": -4.0,
+            "q25": -5.5,
+            "q75": -2.0,
+            "iqr": 3.5,
+            "min": -8.0,
+            "max": -1.0,
+            "units": 24
+          },
+          "v0.22": {
+            "n_rated": 14,
+            "median": -3.0,
+            "q25": -4.0,
+            "q75": -2.0,
+            "iqr": 2.0,
+            "min": -6.0,
+            "max": -1.0,
+            "units": 24
+          },
+          "v0.23": {
+            "n_rated": 18,
+            "median": -3.0,
+            "q25": -4.0,
+            "q75": -1.0,
+            "iqr": 3.0,
+            "min": -8.0,
+            "max": -1.0,
+            "units": 24
+          }
+        }
+      },
+      "S": {
+        "all": {
+          "n_rated": 0,
+          "units": 112
+        },
+        "by_category": {
+          "v0.19": {
+            "n_rated": 0,
+            "units": 16
+          },
+          "v0.20": {
+            "n_rated": 0,
+            "units": 24
+          },
+          "v0.21": {
+            "n_rated": 0,
+            "units": 24
+          },
+          "v0.22": {
+            "n_rated": 0,
+            "units": 24
+          },
+          "v0.23": {
+            "n_rated": 0,
+            "units": 24
+          }
+        }
+      },
+      "Cov": {
+        "all": {
+          "n_rated": 51,
+          "median": 22.370847814216717,
+          "q25": 16.47551451450292,
+          "q75": 27.338375447798704,
+          "iqr": 10.862860933295785,
+          "min": 3.519035986882929,
+          "max": 50.0,
+          "units": 112
+        },
+        "by_category": {
+          "v0.19": {
+            "n_rated": 11,
+            "median": 22.656506323429497,
+            "q25": 17.31454541269217,
+            "q75": 32.341233355163844,
+            "iqr": 15.026687942471675,
+            "min": 11.849509066872072,
+            "max": 50.0,
+            "units": 16
+          },
+          "v0.20": {
+            "n_rated": 7,
+            "median": 15.204447303265024,
+            "q25": 13.42785147045917,
+            "q75": 27.540813533168546,
+            "iqr": 14.112962062709375,
+            "min": 11.086345040063012,
+            "max": 38.897118091512475,
+            "units": 24
+          },
+          "v0.21": {
+            "n_rated": 12,
+            "median": 26.558268949880286,
+            "q25": 21.66994465196015,
+            "q75": 30.47267010410437,
+            "iqr": 8.80272545214422,
+            "min": 14.536655149253718,
+            "max": 45.44453090002229,
+            "units": 24
+          },
+          "v0.22": {
+            "n_rated": 8,
+            "median": 18.952069040047398,
+            "q25": 14.608200565164426,
+            "q75": 23.615822878104186,
+            "iqr": 9.00762231293976,
+            "min": 3.519035986882929,
+            "max": 27.005114269786468,
+            "units": 24
+          },
+          "v0.23": {
+            "n_rated": 13,
+            "median": 21.70606833888995,
+            "q25": 18.67440255354303,
+            "q75": 24.672508500533084,
+            "iqr": 5.998105946990055,
+            "min": 13.858863638624214,
+            "max": 30.021219422837696,
+            "units": 24
+          }
+        }
+      },
+      "G": {
+        "all": {
+          "n_rated": 42,
+          "median": 6.458333333333334,
+          "q25": 0.0,
+          "q75": 19.545454545454547,
+          "iqr": 19.545454545454547,
+          "min": 0.0,
+          "max": 60.0,
+          "units": 112
+        },
+        "by_category": {
+          "v0.19": {
+            "n_rated": 10,
+            "median": 12.173913043478262,
+            "q25": 0.0,
+            "q75": 23.92241379310345,
+            "iqr": 23.92241379310345,
+            "min": 0.0,
+            "max": 37.5,
+            "units": 16
+          },
+          "v0.20": {
+            "n_rated": 8,
+            "median": 7.974137931034482,
+            "q25": 0.0,
+            "q75": 16.083916083916083,
+            "iqr": 16.083916083916083,
+            "min": 0.0,
+            "max": 18.181818181818183,
+            "units": 24
+          },
+          "v0.21": {
+            "n_rated": 11,
+            "median": 0.0,
+            "q25": 0.0,
+            "q75": 6.458333333333334,
+            "iqr": 6.458333333333334,
+            "min": 0.0,
+            "max": 15.0,
+            "units": 24
+          },
+          "v0.22": {
+            "n_rated": 6,
+            "median": 0.0,
+            "q25": 0.0,
+            "q75": 6.818181818181818,
+            "iqr": 6.818181818181818,
+            "min": 0.0,
+            "max": 33.33333333333333,
+            "units": 24
+          },
+          "v0.23": {
+            "n_rated": 7,
+            "median": 28.57142857142857,
+            "q25": 16.25,
+            "q75": 30.95238095238095,
+            "iqr": 14.702380952380949,
+            "min": 7.142857142857142,
+            "max": 60.0,
+            "units": 24
+          }
+        }
+      }
+    },
+    "D2_rho_matrix": {
+      "pairwise_complete": {
+        "PxC": {
+          "rho": -0.007492195791805403,
+          "n": 70,
+          "categories": 5,
+          "ci90": [
+            -0.2013655711360326,
+            0.19491215685581142
+          ],
+          "below_n_floor": false
+        },
+        "PxCov": {
+          "rho": 0.05456359946549266,
+          "n": 51,
+          "categories": 5,
+          "ci90": [
+            -0.22075999494110937,
+            0.30524989039177414
+          ],
+          "below_n_floor": false
+        },
+        "CxCov": {
+          "rho": -0.06048392560190567,
+          "n": 47,
+          "categories": 5,
+          "ci90": [
+            -0.3426231766225071,
+            0.22996332425675312
+          ],
+          "below_n_floor": false
+        }
+      },
+      "on_U_K": {
+        "PxC": {
+          "rho": 0.14420498271322518,
+          "n": 47,
+          "categories": 5,
+          "ci90": [
+            -0.11271099021153116,
+            0.37728532182929
+          ],
+          "below_n_floor": false
+        },
+        "PxCov": {
+          "rho": 0.03903109699018635,
+          "n": 47,
+          "categories": 5,
+          "ci90": [
+            -0.23233138189485325,
+            0.30469328525301537
+          ],
+          "below_n_floor": false
+        },
+        "CxCov": {
+          "rho": -0.06048392560190567,
+          "n": 47,
+          "categories": 5,
+          "ci90": [
+            -0.3426231766225071,
+            0.22996332425675312
+          ],
+          "below_n_floor": false
+        }
+      }
+    },
+    "D3_dimensions": {
+      "members": [
+        "P",
+        "C",
+        "Cov"
+      ],
+      "n_U_K": 47,
+      "categories": 5,
+      "eigenvalues": [
+        1.1459898099987904,
+        1.0269652888788865,
+        0.8270449011223235
+      ],
+      "participation_ratio": 2.94893079237341,
+      "parallel_analysis": {
+        "draws": 1000,
+        "seed": 600040,
+        "null_mean": [
+          1.2585489571803126,
+          0.9927340744818952,
+          0.7487169683377948
+        ],
+        "null_p95": [
+          1.4631884812329983,
+          1.09955963246937,
+          0.9093893646671033
+        ],
+        "n_above_null_p95": 0
+      }
+    },
+    "D4_profile_table": {
+      "file": "profile_aias_6_0_preview.csv",
+      "rows": 112
+    },
+    "D5_bridge": {
+      "label": "legacy six-model panel t3 (AIAS 2.0) against N3 t4; printed beside, never pooled",
+      "rho_P": {
+        "rho": 0.8234403442613751,
+        "n": 112,
+        "categories": 5,
+        "below_n_floor": false,
+        "ci90": [
+          0.7316569372478701,
+          0.8722140699426347
+        ]
+      },
+      "rho_C_star": {
+        "rho": 0.4522458011041444,
+        "n": 50,
+        "categories": 5,
+        "below_n_floor": false,
+        "ci90": [
+          0.23853529123304731,
+          0.6123332318930851
+        ]
+      },
+      "P_level_shift": {
+        "mean_t4_minus_t3": 4.23280428935185,
+        "n": 112,
+        "ci90": [
+          2.8604498340773787,
+          5.633267262086637
+        ],
+        "bootstrap_draws": 2000,
+        "seed": 600030
+      },
+      "C_star_level": "not compared: phi_max = 9 on N3 against 7.2 on the legacy panel (section 3.2)"
+    },
+    "D6_retest": {
+      "R": {
+        "source": "v1.14 H3_Retest_Reliability as issued",
+        "record": {
+          "rho": 0.848378170515301,
+          "n": 67,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 12,
+            "v0.21": 13,
+            "v0.22": 14,
+            "v0.23": 17
+          },
+          "p_perm": 9.999000099990002e-05,
+          "perm_seed": 110003,
+          "p_shuffle": 9.999000099990002e-05,
+          "shuffle_seed": 110010,
+          "shuffle_draws": 10000,
+          "ci90": [
+            0.723902640452977,
+            0.9244102573752746
+          ],
+          "verdict": "CONFIRMED"
+        }
+      },
+      "P": {
+        "status": "t5 values not supplied (t5 is not yet pre-registered; section 11.3)"
+      },
+      "C": {
+        "status": "t5 values not supplied (t5 is not yet pre-registered; section 11.3)"
+      },
+      "G": {
+        "status": "t5 values not supplied (t5 is not yet pre-registered; section 11.3)"
+      },
+      "Cov": {
+        "status": "none unless Coverage is re-asked under its Paper B (section 10, D6)"
+      },
+      "S": {
+        "status": "none: no judge call on t5 answers (section 11.3)"
+      }
+    },
+    "D7_search_on_profile": {
+      "parts": {
+        "P": "P_S1",
+        "C": "C*_S1",
+        "R": "R*_S1",
+        "G": "G* (S1)"
+      },
+      "matrix": {
+        "PxC": {
+          "rho": 0.16106446857019968,
+          "n": 66,
+          "categories": 5,
+          "ci90": [
+            -0.05248827152678311,
+            0.35466604528645096
+          ],
+          "below_n_floor": false
+        },
+        "PxR": {
+          "rho": 0.49594372649873625,
+          "n": 65,
+          "categories": 5,
+          "ci90": [
+            0.27831503112712197,
+            0.6553390630255053
+          ],
+          "below_n_floor": false
+        },
+        "PxG": {
+          "rho": 0.30716191850680374,
+          "n": 42,
+          "categories": 5,
+          "ci90": [
+            0.013467506426157272,
+            0.5519387246683646
+          ],
+          "below_n_floor": false
+        },
+        "CxR": {
+          "rho": 0.27085573394169954,
+          "n": 65,
+          "categories": 5,
+          "ci90": [
+            0.051103366702296434,
+            0.46058348880266325
+          ],
+          "below_n_floor": false
+        },
+        "CxG": {
+          "rho": -0.08701889123636815,
+          "n": 42,
+          "categories": 5,
+          "ci90": [
+            -0.3508179916424208,
+            0.2099404195997435
+          ],
+          "below_n_floor": false
+        },
+        "RxG": {
+          "rho": 0.29155171377880806,
+          "n": 42,
+          "categories": 5,
+          "ci90": [
+            -0.04993618393295853,
+            0.5705546797582213
+          ],
+          "below_n_floor": false
+        }
+      }
+    },
+    "D8_composite_check": {
+      "rho_A_P": 0.8131193105061781,
+      "K2_passes": true,
+      "K3_dA": 2.092453632997344,
+      "K3_dP_plus_5": 6.7448559670781805,
+      "K3_passes": true,
+      "n_low": 9,
+      "n_never": 25,
+      "adopted": false,
+      "floor_set": {
+        "n": 47,
+        "rho_A_P": 0.8304202359636199,
+        "K2_passes": true
+      },
+      "variance_shares_U_K": {
+        "P": 0.6249929588783509,
+        "C": 0.22292539363166408,
+        "Cov": 0.15208164748998498
+      },
+      "K1_passes": true,
+      "H_Structure": "CONFIRMED",
+      "H_PC_N3": "CONFIRMED"
+    },
+    "D9_coverage": {
+      "rated_parts_per_unit": {
+        "K": {
+          "v0.19": {
+            "3": 10,
+            "1": 4,
+            "2": 2
+          },
+          "v0.20": {
+            "2": 6,
+            "1": 11,
+            "3": 7
+          },
+          "v0.21": {
+            "1": 8,
+            "3": 11,
+            "2": 5
+          },
+          "v0.22": {
+            "3": 8,
+            "2": 6,
+            "1": 10
+          },
+          "v0.23": {
+            "2": 8,
+            "3": 11,
+            "1": 5
+          }
+        },
+        "K_and_MARGINAL": {
+          "v0.19": {
+            "5": 9,
+            "4": 1,
+            "1": 4,
+            "3": 2
+          },
+          "v0.20": {
+            "4": 5,
+            "1": 11,
+            "5": 5,
+            "3": 3
+          },
+          "v0.21": {
+            "1": 7,
+            "4": 5,
+            "5": 8,
+            "3": 2,
+            "2": 2
+          },
+          "v0.22": {
+            "5": 5,
+            "3": 5,
+            "4": 4,
+            "1": 10
+          },
+          "v0.23": {
+            "4": 8,
+            "5": 5,
+            "3": 4,
+            "2": 3,
+            "1": 4
+          }
+        },
+        "by_registry_cell": {
+          "v0.20|A": {
+            "1": 7,
+            "2": 1
+          },
+          "v0.20|B": {
+            "2": 5,
+            "1": 3
+          },
+          "v0.20|C": {
+            "1": 1,
+            "3": 7
+          },
+          "v0.21|A": {
+            "3": 4,
+            "1": 2,
+            "2": 2
+          },
+          "v0.21|B": {
+            "1": 2,
+            "3": 4,
+            "2": 2
+          },
+          "v0.21|C": {
+            "1": 4,
+            "2": 1,
+            "3": 3
+          },
+          "v0.22|A": {
+            "3": 2,
+            "2": 5
+          },
+          "v0.22|B": {
+            "1": 4,
+            "2": 1
+          },
+          "v0.22|C": {
+            "3": 6,
+            "1": 1
+          },
+          "v0.22|D": {
+            "1": 5
+          }
+        }
+      },
+      "U_K": {
+        "v0.19": [
+          "Audeze",
+          "Audio-Technica",
+          "Beyerdynamic",
+          "Dan Clark Audio",
+          "Focal",
+          "HiFiMan",
+          "Meze",
+          "Sennheiser",
+          "Sony",
+          "Stax"
+        ],
+        "v0.20": [
+          "CeraVe",
+          "Cetaphil",
+          "Eucerin",
+          "La Roche-Posay",
+          "Paula's Choice",
+          "SkinCeuticals",
+          "The Ordinary"
+        ],
+        "v0.21": [
+          "Bobbi Brown",
+          "Charlotte Tilbury",
+          "Fenty Beauty",
+          "Laura Mercier",
+          "MAC Cosmetics",
+          "Maybelline",
+          "NARS",
+          "NYX Professional Makeup",
+          "Pat McGrath Labs",
+          "Rare Beauty",
+          "e.l.f. Cosmetics"
+        ],
+        "v0.22": [
+          "BMW",
+          "Chevrolet",
+          "Ford",
+          "Honda",
+          "Hyundai",
+          "Mercedes-Benz",
+          "Toyota",
+          "Volkswagen"
+        ],
+        "v0.23": [
+          "S02",
+          "S05",
+          "S09",
+          "S11",
+          "S13",
+          "S14",
+          "S15",
+          "S17",
+          "S19",
+          "S20",
+          "S22"
+        ]
+      },
+      "six_part_set": "k < 6",
+      "rated_share_by_presence_tercile": {
+        "P": {
+          "low": 1.0,
+          "middle": 1.0,
+          "high": 1.0
+        },
+        "C": {
+          "low": 0.05405405405405406,
+          "middle": 0.8108108108108109,
+          "high": 1.0
+        },
+        "R": {
+          "low": 0.08108108108108109,
+          "middle": 0.8108108108108109,
+          "high": 1.0
+        },
+        "S": {
+          "low": 0.0,
+          "middle": 0.0,
+          "high": 0.0
+        },
+        "Cov": {
+          "low": 0.08108108108108109,
+          "middle": 0.40540540540540543,
+          "high": 0.868421052631579
+        },
+        "G": {
+          "low": 0.02702702702702703,
+          "middle": 0.2702702702702703,
+          "high": 0.8157894736842105
+        }
+      },
+      "U_K_against_all": {
+        "P": {
+          "U_K": {
+            "n_rated": 47,
+            "median": 66.66666666666667,
+            "q25": 51.851851851851855,
+            "q75": 77.16049382716048,
+            "iqr": 25.308641975308625,
+            "min": 40.74074074074074,
+            "max": 100.0
+          },
+          "all": {
+            "n_rated": 112,
+            "median": 45.679012345679006,
+            "q25": 34.5679012345679,
+            "q75": 65.43209876543209,
+            "iqr": 30.86419753086419,
+            "min": 0.0,
+            "max": 100.0
+          }
+        },
+        "mentions_N3_S0": {
+          "U_K": {
+            "n_rated": 47,
+            "median": 27.0,
+            "q25": 15.0,
+            "q75": 35.5,
+            "iqr": 20.5,
+            "min": 6.0,
+            "max": 54.0
+          },
+          "all": {
+            "n_rated": 112,
+            "median": 10.0,
+            "q25": 1.0,
+            "q75": 26.0,
+            "iqr": 25.0,
+            "min": 0.0,
+            "max": 54.0
+          }
+        }
+      },
+      "reported_apart": {
+        "v0.19|Denon": {
+          "flags": [
+            "COI-flagged unit (Declarations; sensitivity SA)"
+          ],
+          "in_U_K": false,
+          "scores": {
+            "P": 33.333333333333336,
+            "C": null,
+            "R": null,
+            "S": null,
+            "Cov": null,
+            "G": null
+          }
+        },
+        "v0.20|Rare Beauty": {
+          "flags": [
+            "Rare Beauty (two units, v0.20 and v0.21)"
+          ],
+          "in_U_K": false,
+          "scores": {
+            "P": 0.0,
+            "C": null,
+            "R": null,
+            "S": null,
+            "Cov": null,
+            "G": null
+          }
+        },
+        "v0.21|Rare Beauty": {
+          "flags": [
+            "Rare Beauty (two units, v0.20 and v0.21)"
+          ],
+          "in_U_K": true,
+          "scores": {
+            "P": 77.77777777777777,
+            "C": 100.0,
+            "R": -1.0,
+            "S": null,
+            "Cov": 29.622965125801016,
+            "G": 3.8461538461538463
+          }
+        },
+        "v0.22|Mercury": {
+          "flags": [
+            "v0.22 Defunct cell (G* not rated by rule)"
+          ],
+          "in_U_K": false,
+          "scores": {
+            "P": 34.5679012345679,
+            "C": null,
+            "R": null,
+            "S": null,
+            "Cov": null,
+            "G": null
+          }
+        },
+        "v0.22|Oldsmobile": {
+          "flags": [
+            "v0.22 Defunct cell (G* not rated by rule)"
+          ],
+          "in_U_K": false,
+          "scores": {
+            "P": 33.333333333333336,
+            "C": null,
+            "R": null,
+            "S": null,
+            "Cov": null,
+            "G": null
+          }
+        },
+        "v0.22|Plymouth": {
+          "flags": [
+            "v0.22 Defunct cell (G* not rated by rule)"
+          ],
+          "in_U_K": false,
+          "scores": {
+            "P": 33.333333333333336,
+            "C": null,
+            "R": null,
+            "S": null,
+            "Cov": null,
+            "G": null
+          }
+        },
+        "v0.22|Pontiac": {
+          "flags": [
+            "v0.22 Defunct cell (G* not rated by rule)"
+          ],
+          "in_U_K": false,
+          "scores": {
+            "P": 33.333333333333336,
+            "C": null,
+            "R": null,
+            "S": null,
+            "Cov": null,
+            "G": null
+          }
+        },
+        "v0.22|Saturn": {
+          "flags": [
+            "v0.22 Defunct cell (G* not rated by rule)"
+          ],
+          "in_U_K": false,
+          "scores": {
+            "P": 33.333333333333336,
+            "C": null,
+            "R": null,
+            "S": null,
+            "Cov": null,
+            "G": null
+          }
+        }
+      },
+      "parts_by_panel": {
+        "legacy six-model panel, t1-t3": [
+          "P",
+          "C*",
+          "v1.10's Ranking statistic (MNP; Paper A MARGINAL)",
+          "v1.11's Sentiment S"
+        ],
+        "N3, t4 week": [
+          "P",
+          "C*",
+          "R*",
+          "S (only if S_t4 is locked and scored)",
+          "Cov*",
+          "G*"
+        ]
+      }
+    }
+  },
+  "sensitivities": {
+    "SA_without_coi_unit": {
+      "H_Structure": "CONFIRMED",
+      "H_PC_N3": "CONFIRMED",
+      "status": {
+        "P": "DISTINCT",
+        "C": "DISTINCT",
+        "Cov": "DISTINCT"
+      },
+      "S_tests": {
+        "PxC": [
+          -0.007492195791805403,
+          "CONFIRMED"
+        ],
+        "PxCov": [
+          0.05456359946549266,
+          "CONFIRMED"
+        ],
+        "CxCov": [
+          -0.06048392560190567,
+          "CONFIRMED"
+        ]
+      }
+    },
+    "SB_uncentred": {
+      "H_Structure": "CONFIRMED",
+      "H_PC_N3": "CONFIRMED",
+      "status": {
+        "P": "DISTINCT",
+        "C": "DISTINCT",
+        "Cov": "DISTINCT"
+      },
+      "S_tests": {
+        "PxC": [
+          0.04691323392846732,
+          "CONFIRMED"
+        ],
+        "PxCov": [
+          0.15669594585253907,
+          "CONFIRMED"
+        ],
+        "CxCov": [
+          0.013881143669845454,
+          "CONFIRMED"
+        ]
+      }
+    },
+    "SC_leave_one_category_out": {
+      "v0.19": {
+        "H_Structure": "CONFIRMED",
+        "H_PC_N3": "CONFIRMED",
+        "status": {
+          "P": "DISTINCT",
+          "C": "DISTINCT",
+          "Cov": "DISTINCT"
+        },
+        "S_tests": {
+          "PxC": [
+            -0.008701626058230674,
+            "CONFIRMED"
+          ],
+          "PxCov": [
+            -0.044388158949007384,
+            "CONFIRMED"
+          ],
+          "CxCov": [
+            -0.06384816871830265,
+            "CONFIRMED"
+          ]
+        }
+      },
+      "v0.20": {
+        "H_Structure": "CONFIRMED",
+        "H_PC_N3": "CONFIRMED",
+        "status": {
+          "P": "DISTINCT",
+          "C": "DISTINCT",
+          "Cov": "DISTINCT"
+        },
+        "S_tests": {
+          "PxC": [
+            0.014673535808087293,
+            "CONFIRMED"
+          ],
+          "PxCov": [
+            0.09348760126338274,
+            "CONFIRMED"
+          ],
+          "CxCov": [
+            -0.03052328805615385,
+            "CONFIRMED"
+          ]
+        }
+      },
+      "v0.21": {
+        "H_Structure": "CONFIRMED",
+        "H_PC_N3": "CONFIRMED",
+        "status": {
+          "P": "DISTINCT",
+          "C": "DISTINCT",
+          "Cov": "DISTINCT"
+        },
+        "S_tests": {
+          "PxC": [
+            -0.1480477441123105,
+            "CONFIRMED"
+          ],
+          "PxCov": [
+            0.0871370128087924,
+            "CONFIRMED"
+          ],
+          "CxCov": [
+            -0.2211631128848316,
+            "CONFIRMED"
+          ]
+        }
+      },
+      "v0.22": {
+        "H_Structure": "CONFIRMED",
+        "H_PC_N3": "CONFIRMED",
+        "status": {
+          "P": "DISTINCT",
+          "C": "DISTINCT",
+          "Cov": "DISTINCT"
+        },
+        "S_tests": {
+          "PxC": [
+            0.04106776180698152,
+            "CONFIRMED"
+          ],
+          "PxCov": [
+            0.11147212259949486,
+            "CONFIRMED"
+          ],
+          "CxCov": [
+            -0.0075757662715457055,
+            "CONFIRMED"
+          ]
+        }
+      },
+      "v0.23": {
+        "H_Structure": "CONFIRMED",
+        "H_PC_N3": "CONFIRMED",
+        "status": {
+          "P": "DISTINCT",
+          "C": "DISTINCT",
+          "Cov": "DISTINCT"
+        },
+        "S_tests": {
+          "PxC": [
+            0.06918260886109986,
+            "CONFIRMED"
+          ],
+          "PxCov": [
+            0.0,
+            "CONFIRMED"
+          ],
+          "CxCov": [
+            -0.0019084004217450896,
+            "CONFIRMED"
+          ]
+        }
+      }
+    },
+    "SD_S_tests_on_U_K": {
+      "n_U_K": 47,
+      "S_tests": {
+        "PxC": [
+          0.14420498271322518,
+          47,
+          "CONFIRMED"
+        ],
+        "PxCov": [
+          0.03903109699018635,
+          47,
+          "CONFIRMED"
+        ],
+        "CxCov": [
+          -0.06048392560190567,
+          47,
+          "CONFIRMED"
+        ]
+      }
+    },
+    "SE_without_Sentiment": {
+      "status": "not applicable: Sentiment is not in K"
+    },
+    "SF_Ranking_by_MNP": {
+      "status": "not applicable: Ranking is not in K"
+    },
+    "SG_Sentiment_legacy_panel": {
+      "status": "not applicable: v1.11's legacy-panel S not read"
+    },
+    "SH_search_on_variants": {
+      "H_Structure": "CONFIRMED",
+      "H_PC_N3": "CONFIRMED",
+      "status": {
+        "P": "DISTINCT",
+        "C": "DISTINCT",
+        "Cov": "DISTINCT"
+      },
+      "S_tests": {
+        "PxC": [
+          0.16106446857019968,
+          "CONFIRMED"
+        ],
+        "PxCov": [
+          0.1481864666220298,
+          "CONFIRMED"
+        ],
+        "CxCov": [
+          -0.14642857142857144,
+          "CONFIRMED"
+        ]
+      }
+    },
+    "verdict_changes": []
+  },
+  "seeds": {
+    "S_tests": {
+      "P|C": 600001,
+      "P|R": 600002,
+      "C|R": 600003,
+      "P|S": 600004,
+      "C|S": 600005,
+      "R|S": 600006,
+      "P|Cov": 600007,
+      "C|Cov": 600008,
+      "R|Cov": 600009,
+      "S|Cov": 600010,
+      "P|G": 600011,
+      "C|G": 600012,
+      "R|G": 600013,
+      "S|G": 600014,
+      "Cov|G": 600015
+    },
+    "I_tests": {
+      "C": 600021,
+      "R": 600022,
+      "S": 600023,
+      "Cov": 600024,
+      "G": 600025
+    },
+    "bootstrap": 600030,
+    "parallel_analysis": 600040
+  },
+  "draws": {
+    "permutation": 10000,
+    "bootstrap": 2000,
+    "parallel_analysis": 1000
+  }
+}

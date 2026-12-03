@@ -1,0 +1,182 @@
+{
+  "phase": "AIAS 6.0 Preview",
+  "created_utc": "2026-12-03T15:09:50+00:00",
+  "inputs_read": {
+    "v0.42-acquisition-locked:osf/v42/data/t4_raw.jsonl": {
+      "ref": "v0.42-acquisition-locked",
+      "commit": "a790bb1ac552adfc6615b0bcb49430aa95e7bc16",
+      "path": "osf/v42/data/t4_raw.jsonl",
+      "git_blob": "26de00942a0bc4f27c3506f1d5f7be895cd6a4aa",
+      "sha256": "f3109091f51af7899098d83a1d7b2080a26a06824caa5f6fc0486f3d6196d4bf",
+      "bytes": 5356607
+    },
+    "v0.42-scoring-locked:osf/v42/v42_brand_table.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/v42_brand_table.csv",
+      "git_blob": "2cb9a8993c4225ddbd03a917656fec9d17dd2a9d",
+      "sha256": "792e14addb7ad1ef03a147ee16cee56e82cfecd58030d2e8e3cf3e3ea255af7f",
+      "bytes": 25258
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v19_phase_a.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v19_phase_a.csv",
+      "git_blob": "e1d8005826d9236352523b140a5f7a8a84409cff",
+      "sha256": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5",
+      "bytes": 5531
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v19_phase_b.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v19_phase_b.csv",
+      "git_blob": "7fb571b51eac6e408eb4e48440b07bd9aa4b3ad7",
+      "sha256": "347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0",
+      "bytes": 203365
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v20_phase_a.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v20_phase_a.csv",
+      "git_blob": "5b44cef6f63cc590ad3074a4799cfdbba4846150",
+      "sha256": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d",
+      "bytes": 6811
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v20_phase_b.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v20_phase_b.csv",
+      "git_blob": "5f765d9853c94bc0456531615a1bf384a3a65cdf",
+      "sha256": "4e431c5a114d7e3fd45caa93ee17de0924ee999570d6ae89c45a1bb3f33ef0f1",
+      "bytes": 193285
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v21_phase_a.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v21_phase_a.csv",
+      "git_blob": "99cf93cc7478b780170a8f27198e04753b8768b2",
+      "sha256": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d",
+      "bytes": 7028
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v21_phase_b.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v21_phase_b.csv",
+      "git_blob": "feb9d5f6297f98d6cff35b2f2237660b53dfc733",
+      "sha256": "2f24958d8ebd1a248d1ee5a887247c34d7130f010f201f183e9eb240eedd3b26",
+      "bytes": 200953
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v22_phase_a.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v22_phase_a.csv",
+      "git_blob": "f627bddc9342fadb188e0c9339b34dc62bd08928",
+      "sha256": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+      "bytes": 6590
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v22_phase_b.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v22_phase_b.csv",
+      "git_blob": "8dc39b9d39645658bf4786ff96258dd040a84126",
+      "sha256": "eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68",
+      "bytes": 185185
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v23_phase_a.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v23_phase_a.csv",
+      "git_blob": "696e53af0627a5e5e523c96267238908fb39f3a8",
+      "sha256": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e",
+      "bytes": 5360
+    },
+    "v0.42-scoring-locked:osf/v42/data/coded/v23_phase_b.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/data/coded/v23_phase_b.csv",
+      "git_blob": "7f379235ecdc851f62acf14f15d0b63b68389bbb",
+      "sha256": "1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2",
+      "bytes": 190153
+    },
+    "v0.42-scoring-locked:osf/v42/v42_verdicts.json": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v42/v42_verdicts.json",
+      "git_blob": "e7a996dfb8065a6a9665a99291c671e2e404339d",
+      "sha256": "b5094ced5013315ca34d7d4a74a85d969f859f9707bc6bd3594334ee1fdb9f6e",
+      "bytes": 27884
+    },
+    "v0.42-scoring-locked:osf/v41/v41_three_wave_table.csv": {
+      "ref": "v0.42-scoring-locked",
+      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+      "path": "osf/v41/v41_three_wave_table.csv",
+      "git_blob": "86168a6854ac6d901340ed218e2dc2713887dccf",
+      "sha256": "dd239926886f24f3c9e5b12c27ea89c9c8e12a222ff7dce4070b51fd49923219",
+      "bytes": 35561
+    },
+    "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6:osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json": {
+      "ref": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6",
+      "commit": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6",
+      "path": "osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json",
+      "git_blob": "7264c410d5921c5989fb2b4a9cdbe592243373c3",
+      "sha256": "4de97fea86fd7c74f990ba4bdecd43c19aa52afc60278676624374a164f68e2f",
+      "bytes": 61333
+    },
+    "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6:osf/methodology/v1_14/outputs/stage1/rank_table_t4_v1_14.csv": {
+      "ref": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6",
+      "commit": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6",
+      "path": "osf/methodology/v1_14/outputs/stage1/rank_table_t4_v1_14.csv",
+      "git_blob": "061cabb2b8e86a4153ac627673ba7a3b86351315",
+      "sha256": "5e6286589f26c802da17b87db47b002707225dbea3950a093d1b63a6f1a0a23d",
+      "bytes": 654879
+    },
+    "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6:osf/methodology/v1_14/outputs/stage2/stage2_v1_14.json": {
+      "ref": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6",
+      "commit": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6",
+      "path": "osf/methodology/v1_14/outputs/stage2/stage2_v1_14.json",
+      "git_blob": "7ccd8b6f874a1b69bdaeb833581dbe20342401a3",
+      "sha256": "41e2eb038d1ca08831689ffa0004587ff9599b11ba9a34070bb4a12ee068634f",
+      "bytes": 3203
+    },
+    "fa84a34727d2f137f6401f5722d3ad52c7da261c:osf/methodology/v1_12/v112_verdicts.json": {
+      "ref": "fa84a34727d2f137f6401f5722d3ad52c7da261c",
+      "commit": "fa84a34727d2f137f6401f5722d3ad52c7da261c",
+      "path": "osf/methodology/v1_12/v112_verdicts.json",
+      "git_blob": "2868620df0937043b5b6d7e7a885817caea2141b",
+      "sha256": "0c70bde10c7cbd79209f791e1447e8508d7bae66d911dae3bb12808ffa87c992",
+      "bytes": 99294
+    },
+    "fa84a34727d2f137f6401f5722d3ad52c7da261c:osf/methodology/v1_12/v112_unit_table.csv": {
+      "ref": "fa84a34727d2f137f6401f5722d3ad52c7da261c",
+      "commit": "fa84a34727d2f137f6401f5722d3ad52c7da261c",
+      "path": "osf/methodology/v1_12/v112_unit_table.csv",
+      "git_blob": "4855abd30f4a0eb1b980f558a16bd15d440ca1fc",
+      "sha256": "06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0",
+      "bytes": 27211
+    },
+    "77b29a25d1c5d65836b7207c210310cc2b96fef9:osf/methodology/v1_13/v1_13_verdicts.json": {
+      "ref": "77b29a25d1c5d65836b7207c210310cc2b96fef9",
+      "commit": "77b29a25d1c5d65836b7207c210310cc2b96fef9",
+      "path": "osf/methodology/v1_13/v1_13_verdicts.json",
+      "git_blob": "84a0f2c4df4a17983a4e178aade9ef36f51c0f41",
+      "sha256": "896f08d3c00abd0828e01bb775c6f041d10565a413ae5bcc53ef504f29f1cd57",
+      "bytes": 72186
+    },
+    "77b29a25d1c5d65836b7207c210310cc2b96fef9:osf/methodology/v1_13/registries/brand_domains_v1_13.csv": {
+      "ref": "77b29a25d1c5d65836b7207c210310cc2b96fef9",
+      "commit": "77b29a25d1c5d65836b7207c210310cc2b96fef9",
+      "path": "osf/methodology/v1_13/registries/brand_domains_v1_13.csv",
+      "git_blob": "1143a404b00861a215ae848a164d3066658ceccc",
+      "sha256": "38198fdfa92ccff58dbba3fcc2e06930310a8df55d5933c9ca6d77646f9a855a",
+      "bytes": 38404
+    },
+    "aias-2-0-data-locked:osf/aias_2_0/aias_2_0_profiles.csv": {
+      "ref": "aias-2-0-data-locked",
+      "commit": "94f66182beac37d620006b1be127d72f2c5e0e1e",
+      "path": "osf/aias_2_0/aias_2_0_profiles.csv",
+      "git_blob": "d5652ad454c9c9d554c9f2ef658acefd8b6e83af",
+      "sha256": "022ef56ecad9ddb60ad9ce0a2129698fd84ee9656630500e30b05f1e4b7e8c6e",
+      "bytes": 16540
+    }
+  }
+}
