@@ -1,0 +1,1497 @@
+{
+ "synthetic": false,
+ "cases": {
+  "CASE_PRES": "CONFIRMED",
+  "CASE_SEARCH": "CONFIRMED",
+  "CASE_PHI": "CONFIRMED",
+  "CASE_DRIFT": "CONFIRMED",
+  "HEADLINE": "HOLD",
+  "CASE_SQ": "SAME"
+ },
+ "flags": {
+  "SYNTHETIC": false,
+  "PRES_REDUCED": false,
+  "PRES_HAS": true,
+  "DRIFT_REDUCED": false,
+  "S_REDUCED": false,
+  "GAP_OUT": false
+ },
+ "inputs": {
+  "verdicts": "/Users/pablou/aias/_worktrees/v0.45-paper/osf/v45/v45_verdicts.json",
+  "sq": "/Users/pablou/aias/_worktrees/v0.45-paper/osf/v45/sensitivity/out/comparison_SQ.json",
+  "j1": "/Users/pablou/aias/_worktrees/v0.45-paper/osf/v45/data/judge_parity_J1_v0_45.json",
+  "facts": "papers/v0_45/facts.json"
+ },
+ "numbers": [
+  {
+   "text": "876",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Complete/answered",
+   "raw": 876,
+   "fmt": "fint"
+  },
+  {
+   "text": "22.1",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Gap/days",
+   "raw": 22.12925814556713,
+   "fmt": "f1"
+  },
+  {
+   "text": "2.5",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Window/span_hours",
+   "raw": 2.4795989894444443,
+   "fmt": "f1"
+  },
+  {
+   "text": "0",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Probe_Parity/calls_with_other_prompt",
+   "raw": 0,
+   "fmt": "fint"
+  },
+  {
+   "text": "72.90",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Budget/t5_calls_usd",
+   "raw": 72.9024,
+   "fmt": "f2"
+  },
+  {
+   "text": "2.50",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Budget/judge_reserve_usd",
+   "raw": 2.5,
+   "fmt": "f2"
+  },
+  {
+   "text": "100",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Budget/cap_usd",
+   "raw": 100.0,
+   "fmt": "<lambda>"
+  },
+  {
+   "text": "0",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Complete/per_model_condition (all): sum(expected - calls)",
+   "raw": 0,
+   "fmt": "fint"
+  },
+  {
+   "text": "0",
+   "source": "v",
+   "path": "manipulation_checks_t5/MC_Complete/per_model_condition (S1): sum(expected - calls)",
+   "raw": 0,
+   "fmt": "fint"
+  },
+  {
+   "text": "100%",
+   "source": "j1",
+   "path": "verdict/binary_share_all",
+   "raw": 1.0,
+   "fmt": "fpct"
+  },
+  {
+   "text": "216",
+   "source": "j1",
+   "path": "verdict/n_all",
+   "raw": 216,
+   "fmt": "fint"
+  },
+  {
+   "text": "0.968",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/rho",
+   "raw": 0.9678552638523943,
+   "fmt": "f3"
+  },
+  {
+   "text": "< 0.001",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/p_perm",
+   "raw": 9.999000099990002e-05,
+   "fmt": "fp"
+  },
+  {
+   "text": "112",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/n",
+   "raw": 112,
+   "fmt": "fint"
+  },
+  {
+   "text": "0.925",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/ci95_rho/0",
+   "raw": 0.9254958873537285,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.983",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/ci95_rho/1",
+   "raw": 0.9829456788378618,
+   "fmt": "f3"
+  },
+  {
+   "text": "−0.003",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/delta",
+   "raw": -0.002810846560846558,
+   "fmt": "fsigned3"
+  },
+  {
+   "text": "−0.010",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/ci95_delta/0",
+   "raw": -0.009920634920634922,
+   "fmt": "fsigned3"
+  },
+  {
+   "text": "+0.004",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/ci95_delta/1",
+   "raw": 0.0042989417989418004,
+   "fmt": "fsigned3"
+  },
+  {
+   "text": "0.969",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/rho_uncentred_v041",
+   "raw": 0.9692458022516567,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.968",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/P_alongside/rho",
+   "raw": 0.9680290720998054,
+   "fmt": "f3"
+  },
+  {
+   "text": "112",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/P_alongside/n",
+   "raw": 112,
+   "fmt": "fint"
+  },
+  {
+   "text": "0.954",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/per_model/claude-fable-5-2/rho",
+   "raw": 0.9541776286639732,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.984",
+   "source": "v",
+   "path": "descriptives/disattenuated_rho_S0/claude-fable-5-2/rho_star",
+   "raw": 0.9838188096410216,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.931",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/per_model/gpt-6-astra/rho",
+   "raw": 0.931383393178984,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.966",
+   "source": "v",
+   "path": "descriptives/disattenuated_rho_S0/gpt-6-astra/rho_star",
+   "raw": 0.9659362883163649,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.957",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/per_model/gemini-4-argon/rho",
+   "raw": 0.9572232360740016,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.996",
+   "source": "v",
+   "path": "descriptives/disattenuated_rho_S0/gemini-4-argon/rho_star",
+   "raw": 0.9960116074231666,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.973",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/per_substrate/v0.19/rho",
+   "raw": 0.9725339636257666,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.963",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/per_substrate/v0.20/rho",
+   "raw": 0.9625334522747547,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.985",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/per_substrate/v0.21/rho",
+   "raw": 0.9854143887039932,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.980",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/per_substrate/v0.22/rho",
+   "raw": 0.9799376809824084,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.942",
+   "source": "v",
+   "path": "verdicts/H_Stab_Presence/per_substrate/v0.23/rho",
+   "raw": 0.9424530221694869,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.687",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/rho",
+   "raw": 0.6873122656496832,
+   "fmt": "f3"
+  },
+  {
+   "text": "< 0.001",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/p_perm",
+   "raw": 9.999000099990002e-05,
+   "fmt": "fp"
+  },
+  {
+   "text": "78",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/n",
+   "raw": 78,
+   "fmt": "fint"
+  },
+  {
+   "text": "0.453",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/ci95_rho/0",
+   "raw": 0.45268145750096733,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.835",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/ci95_rho/1",
+   "raw": 0.8354612842108817,
+   "fmt": "f3"
+  },
+  {
+   "text": "79",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/partitions/t4/defined",
+   "raw": 79,
+   "fmt": "fint"
+  },
+  {
+   "text": "6",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/partitions/t4/undefined",
+   "raw": 6,
+   "fmt": "fint"
+  },
+  {
+   "text": "25",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/partitions/t4/zero",
+   "raw": 25,
+   "fmt": "fint"
+  },
+  {
+   "text": "2",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/partitions/t4/saturated",
+   "raw": 2,
+   "fmt": "fint"
+  },
+  {
+   "text": "79",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/partitions/t5/defined",
+   "raw": 79,
+   "fmt": "fint"
+  },
+  {
+   "text": "5",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/partitions/t5/undefined",
+   "raw": 5,
+   "fmt": "fint"
+  },
+  {
+   "text": "27",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/partitions/t5/zero",
+   "raw": 27,
+   "fmt": "fint"
+  },
+  {
+   "text": "1",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/partitions/t5/saturated",
+   "raw": 1,
+   "fmt": "fint"
+  },
+  {
+   "text": "0.693",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/C_star_alongside/rho",
+   "raw": 0.6929233634634567,
+   "fmt": "f3"
+  },
+  {
+   "text": "79",
+   "source": "v",
+   "path": "verdicts/H_Stab_Consistency/C_star_alongside/n",
+   "raw": 79,
+   "fmt": "fint"
+  },
+  {
+   "text": "0.902",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/within",
+   "raw": 0.9021217065130704,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.900",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/cross",
+   "raw": 0.8997362669086968,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.997",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/SR",
+   "raw": 0.9973557452534936,
+   "fmt": "f3"
+  },
+  {
+   "text": "+0.002",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/D",
+   "raw": 0.0023854396043736514,
+   "fmt": "fsigned3"
+  },
+  {
+   "text": "= 0.293",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/p_exact",
+   "raw": 0.293,
+   "fmt": "fp"
+  },
+  {
+   "text": "8,000",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/n_splits",
+   "raw": 8000,
+   "fmt": "fint"
+  },
+  {
+   "text": "0.915",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/within",
+   "raw": 0.9147577580757024,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.903",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/cross",
+   "raw": 0.9031796135840406,
+   "fmt": "f3"
+  },
+  {
+   "text": "+0.012",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/D",
+   "raw": 0.011578144491661724,
+   "fmt": "fsigned3"
+  },
+  {
+   "text": "0.987",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/SR",
+   "raw": 0.9873429392760574,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/0/1",
+   "raw": 0.9022793211610581,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/0/2",
+   "raw": 0.9212541985192239,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/0/3",
+   "raw": 0.9077787792022254,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/0/4",
+   "raw": 0.8952148165675393,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/0/5",
+   "raw": 0.9093244233671851,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/1/0",
+   "raw": 0.9022793211610581,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/1/2",
+   "raw": 0.912396839108285,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/1/3",
+   "raw": 0.9075442510018424,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/1/4",
+   "raw": 0.8886297983225991,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/1/5",
+   "raw": 0.8998522638447677,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/2/0",
+   "raw": 0.9212541985192239,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/2/1",
+   "raw": 0.912396839108285,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/2/3",
+   "raw": 0.907417029608651,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/2/4",
+   "raw": 0.9094568119476104,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/2/5",
+   "raw": 0.9033983483939433,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/3/0",
+   "raw": 0.9077787792022254,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/3/1",
+   "raw": 0.9075442510018424,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/3/2",
+   "raw": 0.907417029608651,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/3/4",
+   "raw": 0.8988659119980472,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/3/5",
+   "raw": 0.9288833985709738,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/4/0",
+   "raw": 0.8952148165675393,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/4/1",
+   "raw": 0.8886297983225991,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/4/2",
+   "raw": 0.9094568119476104,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/4/3",
+   "raw": 0.8988659119980472,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/4/5",
+   "raw": 0.9248668790966262,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/5/0",
+   "raw": 0.9093244233671851,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/5/1",
+   "raw": 0.8998522638447677,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/5/2",
+   "raw": 0.9033983483939433,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/5/3",
+   "raw": 0.9288833985709738,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/claude-fable-5-2/pair_matrix/5/4",
+   "raw": 0.9248668790966262,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.900",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/within",
+   "raw": 0.8998662262900531,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.905",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/cross",
+   "raw": 0.905051178307021,
+   "fmt": "f3"
+  },
+  {
+   "text": "−0.005",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/D",
+   "raw": -0.005184952016967892,
+   "fmt": "fsigned3"
+  },
+  {
+   "text": "1.006",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/SR",
+   "raw": 1.0057619142329013,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/0/1",
+   "raw": 0.9316249205281171,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/0/2",
+   "raw": 0.8868402916682465,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/0/3",
+   "raw": 0.9229043254462569,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/0/4",
+   "raw": 0.9206843061253903,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/0/5",
+   "raw": 0.9313963039656792,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/1/0",
+   "raw": 0.9316249205281171,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/1/2",
+   "raw": 0.8934852464977664,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/1/3",
+   "raw": 0.8869542617169608,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/1/4",
+   "raw": 0.9253691845101572,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/1/5",
+   "raw": 0.9261024056241591,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/2/0",
+   "raw": 0.8868402916682465,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/2/1",
+   "raw": 0.8934852464977664,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.87",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/2/3",
+   "raw": 0.870184828027705,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/2/4",
+   "raw": 0.8762601895837362,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/2/5",
+   "raw": 0.885604799763145,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/3/0",
+   "raw": 0.9229043254462569,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/3/1",
+   "raw": 0.8869542617169608,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.87",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/3/2",
+   "raw": 0.870184828027705,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.87",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/3/4",
+   "raw": 0.8666479687943324,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.87",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/3/5",
+   "raw": 0.8685589953479036,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/4/0",
+   "raw": 0.9206843061253903,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/4/1",
+   "raw": 0.9253691845101572,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/4/2",
+   "raw": 0.8762601895837362,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.87",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/4/3",
+   "raw": 0.8666479687943324,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.95",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/4/5",
+   "raw": 0.9520399349039527,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/5/0",
+   "raw": 0.9313963039656792,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/5/1",
+   "raw": 0.9261024056241591,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/5/2",
+   "raw": 0.885604799763145,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.87",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/5/3",
+   "raw": 0.8685589953479036,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.95",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gpt-6-astra/pair_matrix/5/4",
+   "raw": 0.9520399349039527,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.892",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/within",
+   "raw": 0.8917411351734558,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.891",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/cross",
+   "raw": 0.8909780088350286,
+   "fmt": "f3"
+  },
+  {
+   "text": "+0.001",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/D",
+   "raw": 0.0007631263384271225,
+   "fmt": "fsigned3"
+  },
+  {
+   "text": "0.999",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/SR",
+   "raw": 0.9991442288481189,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/0/1",
+   "raw": 0.8843243840637466,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/0/2",
+   "raw": 0.8773411784660631,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/0/3",
+   "raw": 0.881074988818947,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/0/4",
+   "raw": 0.886951064318502,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/0/5",
+   "raw": 0.8930694162358315,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/1/0",
+   "raw": 0.8843243840637466,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/1/2",
+   "raw": 0.8778840910771276,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/1/3",
+   "raw": 0.9242960380750578,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/1/4",
+   "raw": 0.9033643367021634,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/1/5",
+   "raw": 0.9115726744733708,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/2/0",
+   "raw": 0.8773411784660631,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/2/1",
+   "raw": 0.8778840910771276,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.86",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/2/3",
+   "raw": 0.8577778804234272,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/2/4",
+   "raw": 0.8960087052539215,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.86",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/2/5",
+   "raw": 0.8646869752140368,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.88",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/3/0",
+   "raw": 0.881074988818947,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.92",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/3/1",
+   "raw": 0.9242960380750578,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.86",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/3/2",
+   "raw": 0.8577778804234272,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/3/4",
+   "raw": 0.8944305915646071,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/3/5",
+   "raw": 0.9262656022475793,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/4/0",
+   "raw": 0.886951064318502,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/4/1",
+   "raw": 0.9033643367021634,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.90",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/4/2",
+   "raw": 0.8960087052539215,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/4/3",
+   "raw": 0.8944305915646071,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/4/5",
+   "raw": 0.8902009636216107,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/5/0",
+   "raw": 0.8930694162358315,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.91",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/5/1",
+   "raw": 0.9115726744733708,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.86",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/5/2",
+   "raw": 0.8646869752140368,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.93",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/5/3",
+   "raw": 0.9262656022475793,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.89",
+   "source": "v",
+   "path": "verdicts/H_Stab_Drift/per_model/gemini-4-argon/pair_matrix/5/4",
+   "raw": 0.8902009636216107,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.955",
+   "source": "v",
+   "path": "verdicts/H_Stab_Search_Presence/rho",
+   "raw": 0.9549484737841888,
+   "fmt": "f3"
+  },
+  {
+   "text": "< 0.001",
+   "source": "v",
+   "path": "verdicts/H_Stab_Search_Presence/p_perm",
+   "raw": 9.999000099990002e-05,
+   "fmt": "fp"
+  },
+  {
+   "text": "112",
+   "source": "v",
+   "path": "verdicts/H_Stab_Search_Presence/n",
+   "raw": 112,
+   "fmt": "fint"
+  },
+  {
+   "text": "0.897",
+   "source": "v",
+   "path": "verdicts/H_Stab_Search_Presence/ci95_rho/0",
+   "raw": 0.8967675481826857,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.977",
+   "source": "v",
+   "path": "verdicts/H_Stab_Search_Presence/ci95_rho/1",
+   "raw": 0.9772583751866284,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.912",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|claude-fable-5-2|S0/rel1",
+   "raw": 0.9119767862628557,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.969",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|claude-fable-5-2|S0/rel3",
+   "raw": 0.9688297943020296,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.918",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|claude-fable-5-2|S0/rel1",
+   "raw": 0.9175387298885491,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.971",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|claude-fable-5-2|S0/rel3",
+   "raw": 0.970913926945074,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.897",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|claude-fable-5-2|S1/rel1",
+   "raw": 0.8973420381698057,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.963",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|claude-fable-5-2|S1/rel3",
+   "raw": 0.9632667024157335,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.890",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|claude-fable-5-2|S1/rel1",
+   "raw": 0.889503747384878,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.960",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|claude-fable-5-2|S1/rel3",
+   "raw": 0.9602389511999944,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.904",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|gpt-6-astra|S0/rel1",
+   "raw": 0.9039834862313767,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.966",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|gpt-6-astra|S0/rel3",
+   "raw": 0.9658056826486064,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.896",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|gpt-6-astra|S0/rel1",
+   "raw": 0.8957489663487296,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.963",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|gpt-6-astra|S0/rel3",
+   "raw": 0.9626540888925067,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.845",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|gpt-6-astra|S1/rel1",
+   "raw": 0.8449021908360117,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.942",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|gpt-6-astra|S1/rel3",
+   "raw": 0.9423386287044498,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.896",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|gpt-6-astra|S1/rel1",
+   "raw": 0.8959255304241012,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.963",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|gpt-6-astra|S1/rel3",
+   "raw": 0.9627220552573891,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.880",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|gemini-4-argon|S0/rel1",
+   "raw": 0.8798498845356457,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.956",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|gemini-4-argon|S0/rel3",
+   "raw": 0.9564626135020521,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.904",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|gemini-4-argon|S0/rel1",
+   "raw": 0.9036323858112657,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.966",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|gemini-4-argon|S0/rel3",
+   "raw": 0.965672060874744,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.915",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|gemini-4-argon|S1/rel1",
+   "raw": 0.9148666810295984,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.970",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t4|gemini-4-argon|S1/rel3",
+   "raw": 0.969914720548635,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.880",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|gemini-4-argon|S1/rel1",
+   "raw": 0.880372085381596,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.957",
+   "source": "v",
+   "path": "descriptives/run_to_run_reliability/t5|gemini-4-argon|S1/rel3",
+   "raw": 0.9566682360918166,
+   "fmt": "f3"
+  },
+  {
+   "text": "49",
+   "source": "v",
+   "path": "descriptives/floor_persistence/S0/below_t4",
+   "raw": 49,
+   "fmt": "fint"
+  },
+  {
+   "text": "47",
+   "source": "v",
+   "path": "descriptives/floor_persistence/S0/still_below_t5",
+   "raw": 47,
+   "fmt": "fint"
+  },
+  {
+   "text": "3",
+   "source": "v",
+   "path": "descriptives/floor_persistence/S0/above_t4_below_t5",
+   "raw": 3,
+   "fmt": "fint"
+  },
+  {
+   "text": "97%",
+   "source": "v",
+   "path": "descriptives/recognition_share_by_model/t4|claude-fable-5-2/share_recognized",
+   "raw": 0.9732142857142857,
+   "fmt": "fpct"
+  },
+  {
+   "text": "97%",
+   "source": "v",
+   "path": "descriptives/recognition_share_by_model/t5|claude-fable-5-2/share_recognized",
+   "raw": 0.9732142857142857,
+   "fmt": "fpct"
+  },
+  {
+   "text": "99%",
+   "source": "v",
+   "path": "descriptives/recognition_share_by_model/t4|gpt-6-astra/share_recognized",
+   "raw": 0.9910714285714286,
+   "fmt": "fpct"
+  },
+  {
+   "text": "99%",
+   "source": "v",
+   "path": "descriptives/recognition_share_by_model/t5|gpt-6-astra/share_recognized",
+   "raw": 0.9910714285714286,
+   "fmt": "fpct"
+  },
+  {
+   "text": "99%",
+   "source": "v",
+   "path": "descriptives/recognition_share_by_model/t4|gemini-4-argon/share_recognized",
+   "raw": 0.9910714285714286,
+   "fmt": "fpct"
+  },
+  {
+   "text": "98%",
+   "source": "v",
+   "path": "descriptives/recognition_share_by_model/t5|gemini-4-argon/share_recognized",
+   "raw": 0.9821428571428571,
+   "fmt": "fpct"
+  },
+  {
+   "text": "0.43",
+   "source": "v",
+   "path": "descriptives/cited_domains/claude-fable-5-2/jaccard",
+   "raw": 0.42857142857142855,
+   "fmt": "f2"
+  },
+  {
+   "text": "0.43",
+   "source": "v",
+   "path": "descriptives/cited_domains/gpt-6-astra/jaccard",
+   "raw": 0.42857142857142855,
+   "fmt": "f2"
+  },
+  {
+   "text": "1.00",
+   "source": "v",
+   "path": "descriptives/cited_domains/gemini-4-argon/jaccard",
+   "raw": 1.0,
+   "fmt": "f2"
+  },
+  {
+   "text": "67.46",
+   "source": "v",
+   "path": "descriptives/cost_usd_recorded/t4",
+   "raw": 67.4551,
+   "fmt": "f2"
+  },
+  {
+   "text": "72.90",
+   "source": "v",
+   "path": "descriptives/cost_usd_recorded/t5",
+   "raw": 72.9024,
+   "fmt": "f2"
+  },
+  {
+   "text": "56",
+   "source": "flips",
+   "path": "n_cells_differ",
+   "raw": 56,
+   "fmt": "fint"
+  },
+  {
+   "text": "359",
+   "source": "flips",
+   "path": "answers_with_U2019_or_U2018",
+   "raw": {
+    "v0.19|phase_B": 53,
+    "v0.20|phase_B": 67,
+    "v0.21|phase_B": 64,
+    "v0.22|phase_B": 56,
+    "v0.23|phase_A": 48,
+    "v0.23|phase_B": 71
+   },
+   "fmt": "<lambda>"
+  },
+  {
+   "text": "0.968",
+   "source": "sq",
+   "path": "tests/0/primary/rho",
+   "raw": 0.9678552638523943,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.968",
+   "source": "sq",
+   "path": "tests/0/SQ/rho",
+   "raw": 0.9679599036424817,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.687",
+   "source": "sq",
+   "path": "tests/1/primary/rho",
+   "raw": 0.6873122656496832,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.682",
+   "source": "sq",
+   "path": "tests/1/SQ/rho",
+   "raw": 0.6815906234798628,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.997",
+   "source": "sq",
+   "path": "tests/2/primary/SR",
+   "raw": 0.9973557452534936,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.996",
+   "source": "sq",
+   "path": "tests/2/SQ/SR",
+   "raw": 0.9964417941212396,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.955",
+   "source": "sq",
+   "path": "tests/3/primary/rho",
+   "raw": 0.9549484737841888,
+   "fmt": "f3"
+  },
+  {
+   "text": "0.957",
+   "source": "sq",
+   "path": "tests/3/SQ/rho",
+   "raw": 0.9565982962672644,
+   "fmt": "f3"
+  }
+ ]
+}

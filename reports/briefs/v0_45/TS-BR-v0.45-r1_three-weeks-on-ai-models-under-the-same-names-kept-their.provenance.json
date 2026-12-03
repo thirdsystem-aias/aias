@@ -1,0 +1,129 @@
+{
+ "synthetic": false,
+ "code": "TS-BR-v0.45-r1",
+ "headline_case": "HOLD",
+ "values": {
+  "BAR": {
+   "printed": "0.70",
+   "source": "score_v0_45.py STAB_CONF"
+  },
+  "FALS": {
+   "printed": "0.50",
+   "source": "score_v0_45.py STAB_FALS"
+  },
+  "ONE": {
+   "printed": "1",
+   "source": "constant: a correlation of 1"
+  },
+  "QUESTIONS": {
+   "printed": "142",
+   "source": "osf/v45/prereg/probes_v0_45.jsonl line count"
+  },
+  "CALLS": {
+   "printed": "876",
+   "source": "MC_Complete/expected"
+  },
+  "ANSWERED": {
+   "printed": "876",
+   "source": "MC_Complete/answered"
+  },
+  "T5_FIRST": {
+   "printed": "December 3, 2026",
+   "source": "MC_Window/first_call_utc"
+  },
+  "MONTH": {
+   "printed": "December 2026",
+   "source": "MC_Window/first_call_utc"
+  },
+  "BRANDS": {
+   "printed": "112",
+   "source": "osf/v45/prereg/probes_v0_45.jsonl Phase A line count (one brand question per brand)"
+  },
+  "PRES_RHO": {
+   "printed": "0.97",
+   "source": "verdicts/PRES_RHO"
+  },
+  "S_RHO": {
+   "printed": "0.95",
+   "source": "verdicts/S_RHO"
+  },
+  "PHI_RHO": {
+   "printed": "0.69",
+   "source": "verdicts/PHI_RHO"
+  },
+  "DRIFT_SR": {
+   "printed": "1.00",
+   "source": "verdicts/DRIFT_SR"
+  },
+  "PHI_N": {
+   "printed": "78",
+   "source": "H_Stab_Consistency/n"
+  },
+  "MODEL_MIN": {
+   "printed": "0.93",
+   "source": "H_Stab_Presence/per_model min"
+  },
+  "MODEL_MAX": {
+   "printed": "0.96",
+   "source": "H_Stab_Presence/per_model max"
+  },
+  "FLOOR_BELOW": {
+   "printed": "49",
+   "source": "floor_persistence/S0/below_t4"
+  },
+  "FLOOR_STILL": {
+   "printed": "96%",
+   "source": "floor_persistence/S0/share_still_below"
+  },
+  "SQ_WORD": {
+   "printed": "left every result as it was",
+   "source": "comparison_SQ.json tests/same_verdict"
+  },
+  "UNDET_REASON": {
+   "printed": "",
+   "source": "H_Stab_Presence/reason"
+  },
+  "DROPPED": {
+   "printed": "",
+   "source": "models_excluded (search off)"
+  },
+  "DROPPED_VERB": {
+   "printed": "is",
+   "source": "models_excluded (search off)"
+  },
+  "DRIFT_TILE": {
+   "printed": "1.00",
+   "source": "verdicts/DRIFT_SR"
+  },
+  "DRIFT_TILE_SOURCE": {
+   "printed": "1 means no more change than run-to-run noise",
+   "source": "text"
+  }
+ },
+ "keys_used": [
+  "ANSWERED",
+  "BAR",
+  "BRANDS",
+  "CALLS",
+  "DRIFT_TILE",
+  "DRIFT_TILE_SOURCE",
+  "FLOOR_BELOW",
+  "FLOOR_STILL",
+  "MODEL_MAX",
+  "MODEL_MIN",
+  "MONTH",
+  "ONE",
+  "PHI_N",
+  "PHI_RHO",
+  "PRES_RHO",
+  "QUESTIONS",
+  "SQ_WORD",
+  "S_RHO",
+  "T5_FIRST"
+ ],
+ "digit_audit": {
+  "checked": 40,
+  "unknown": []
+ },
+ "verdicts": "/Users/pablou/aias/_worktrees/v0.45-paper/osf/v45/v45_verdicts.json"
+}

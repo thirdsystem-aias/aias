@@ -23,6 +23,7 @@ header-includes: |
   \usepackage{array}
   \renewcommand{\textfraction}{0.07}
   \renewcommand{\floatpagefraction}{0.8}
+  \makeatletter\setlength{\@fptop}{0pt}\makeatother
 ---
 
 \begin{titlepage}
@@ -162,7 +163,7 @@ The pre-registration was written before any $t_4$ answer existed (r0, 10 Novembe
 
 ## 3.1 Collection, gates and manipulation checks
 
-The $t_5$ calls ran from {{WIN_FIRST}} to {{WIN_LAST}} UTC ({{WIN_HOURS}} hours); {{MC_ANSWERED}} of 876 were answered. The median search-off call came {{GAP_DAYS}} days after $t_4$'s (pre-registered range 14 to 35 days){% if GAP_OUT %}; it fell outside that range and is flagged (MC_Gap; no verdict changes){% endif %}. {{EXCL_SENTENCE}} Every $t_5$ prompt equalled $t_4$'s (G1: {{G1_OTHER}} calls with another prompt). {{G2_SENTENCE}} {{G3_SENTENCE}} {{SERVED_SENTENCE}} Recorded spend on the $t_5$ calls was US${{BUDGET_USD}}, with a judge reserve of US${{RESERVE_USD}}, under the US${{CAP_USD}} cap. {{BUDGET_EVENTS_SENTENCE}}
+The $t_5$ calls ran from {{WIN_FIRST}} to {{WIN_LAST}} UTC ({{WIN_HOURS}} hours); {{MC_ANSWERED}} of 876 were answered. The median search-off call came {{GAP_DAYS}} days after $t_4$'s (pre-registered range 14 to 35 days){% if GAP_OUT %}; it fell outside that range and is flagged (MC_Gap; no verdict changes){% endif %}. {{EXCL_SENTENCE}} Every $t_5$ prompt equalled $t_4$'s (G1: {{G1_OTHER}} calls with another prompt). {{G2_SENTENCE}} {{G3_SENTENCE}} {{SERVED_SENTENCE}} Recorded spend on the $t_5$ calls was US${{BUDGET_USD}}, with a judge reserve of US${{RESERVE_USD}}, under the US${{CAP_USD}} cap. The locked coder does not log the recognition judge's usage, so the judge's cost is an estimate only; it is not part of the recorded spend. {{BUDGET_EVENTS_SENTENCE}}
 
 ## 3.2 Recall Presence over three weeks (`H_Stab_Presence`)
 
@@ -273,7 +274,7 @@ Before $t_5$ the pre-registrant added a declared sensitivity analysis (DEVIATION
 
 {% switch HEADLINE %}
 {% case HOLD %}
-Three weeks on the same three model IDs left the brand order of AI Presence where it was. The order held above the programme's stability bar, and the exact test found no change larger than the difference between two runs of the same week. For a tracking metric this is the property a reader needs first. It also gives a yardstick: a change between two waves of these models is worth reading only when it is larger than the run-to-run differences reported in §3.4 and §3.7.
+Three weeks on the same three model IDs left the brand order of AI Presence where it was. The order held well above the programme's stability bar, and the exact test found no change between the waves larger than the difference between two runs of the same week, which is the property a tracking metric needs first. It also gives a yardstick: a change between two waves of these models is worth reading only when it is larger than the run-to-run differences reported in §3.4 and §3.7. The yardstick has limits, though. Three weeks is a short gap on unchanged IDs, so whether the order survives a longer one, or a vendor's update behind an undated ID, is the question $t_6$ asks.
 {% case HOLD_MOVED %}
 {% switch CASE_DRIFT %}
 {% case PARTIAL_MOVED|FALSIFIED %}
@@ -293,7 +294,7 @@ The primary test could not be decided on these data. The reasons are in §3.1 an
 
 {% switch CASE_PHI %}
 {% case CONFIRMED %}
-Consistency kept its brand order (§3.3).
+Consistency kept its brand order too (§3.3), though less tightly than Presence and over fewer brands, because $\varphi$ is defined only where the three models' answers allow it. That's a reason to read a single brand's Consistency with more care than its Presence.
 {% case PARTIAL %}
 Consistency held in part (§3.3); $\varphi$ is computed from three models only, and fewer brands enter its test than Presence's.
 {% case FALSIFIED %}

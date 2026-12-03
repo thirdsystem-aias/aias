@@ -69,7 +69,7 @@ def fig_drift(v, out, syn):
     if lo < 0:
         ax.axhline(0, color="#1A1A1A", lw=0.6)
     ax.set_ylabel(r"Mean agreement of two single runs ($\rho_{pw}$)")
-    ax.legend(frameon=False, fontsize=8, loc="upper right")
+    ax.legend(frameon=False, fontsize=8, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2)  # above the bars (real data: bars near 0.9)
     ax.spines[["top", "right"]].set_visible(False)
     if not ms:
         ax.text(0.5, 0.5, "No model kept at both waves", transform=ax.transAxes, ha="center")

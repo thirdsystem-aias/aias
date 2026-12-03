@@ -1,0 +1,14 @@
+{
+ "MONTH": "December 2026",
+ "DEPOSIT": "ec6wh/v45",
+ "G2": "The acquisition code's call functions, retry policy, batch path and record builder equal v0.42's source (G2): the locked unit tests, re-run on the scoring tree on 3 December 2026, passed 67 of 68; the one failure, `test_judge_and_parity_refuse_before_lock`, is expected after the lock, because the tag is on origin and the guard it tests no longer refuses (DEVIATIONS Entry 1).",
+ "DEVIATIONS": [
+  "Entry 3 (descriptive): the first $t_5$ launch was refused by the one-paid-collection guard before any call, and the unchanged collection command was relaunched at 06:07 UTC on 3 December 2026"
+ ],
+ "BUDGET_EVENTS": [],
+ "_sources": {
+  "G2": "osf/v45/scripts/tests/run_all_v0_45.py run 2026-12-03 on v0.45-paper (log _runner_tmp/r1203_t5/tests.log)",
+  "BUDGET_EVENTS": "_runner_tmp/t5_facts_inputs.json (from the collection log)",
+  "DEVIATIONS": "osf/v45/anchor/DEVIATIONS.md Entry 3 (66da3ed)"
+ }
+}
