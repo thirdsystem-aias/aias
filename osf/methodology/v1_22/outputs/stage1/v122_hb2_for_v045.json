@@ -1,0 +1,30 @@
+{
+  "HB2": {
+    "n": 38,
+    "rho_pw": 0.7600576344368928,
+    "p_perm_one_sided": 9.999000099990002e-05,
+    "ci95": [
+      0.47876221402107,
+      0.9191684320640536
+    ],
+    "seed": 450046,
+    "n_perm": 10000,
+    "n_boot": 10000,
+    "v045_verdict": "CONFIRMED",
+    "verdict": "CONFIRMED",
+    "inputs_sha256": {
+      "t4": "ff6cd1af23df3e40d30d07c215fc5422641847586051b40a3c7387fef8bc91ea",
+      "t5": "45ae83a7daf493fd22c9c13958b4069acb1426f28a2dca1fc991d2b59325d1ae"
+    },
+    "v045_tag": "v0.45-prereg-r1",
+    "v045_commit": "f827d9d7eff6f756c3a10bfae886d9d624d2f958",
+    "v045_scorer_sha256": "6fa26930daf801f05ddb7bc49b76080eb93ab5367783f61e3b2f61067926fd2a",
+    "files": [
+      "/Users/pablou/aias/_worktrees/v1.22-results/osf/methodology/v1_22/outputs/stage1/g_star_t4_v1_22.csv",
+      "/Users/pablou/aias/_worktrees/v1.22-results/osf/methodology/v1_22/outputs/stage1/g_star_t5_v1_22.csv"
+    ],
+    "v122_band_check": "CONFIRMED"
+  },
+  "verdict": "CONFIRMED",
+  "label": "conditional on a MARGINAL Paper A gate (H1 MARGINAL, H3 UNDETERMINED)"
+}

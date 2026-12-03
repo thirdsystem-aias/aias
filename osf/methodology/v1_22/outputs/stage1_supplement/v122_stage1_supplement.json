@@ -1,0 +1,273 @@
+{
+  "phase": "v1.22",
+  "stage": "1-supplement",
+  "prereg_tag": "v1.22-prereg-r1",
+  "prereg_commit": "d62c711b2818b5922e1ba94a33a4d24bd809ad1f",
+  "stage1_sha256": "4358ce401afb177fc8f4c7621b96d0b376c656c60f150f6ce9a97ae64f1301ab",
+  "stage1_GB": "MARGINAL",
+  "note": "no verdict or GB is computed or changed here",
+  "MQ": {
+    "t4": {
+      "MQ1_parsed_s1_records": 270,
+      "MQ2_full_N3": {
+        "claude-fable-5-2": {
+          "answers": 90,
+          "with_source": 75,
+          "share": 0.8333333333333334,
+          "flag_search_rarely_used": false,
+          "dropped_from_g_star": false
+        },
+        "gpt-6-astra": {
+          "answers": 90,
+          "with_source": 86,
+          "share": 0.9555555555555556,
+          "flag_search_rarely_used": false,
+          "dropped_from_g_star": false
+        },
+        "gemini-4-argon": {
+          "answers": 90,
+          "with_source": 16,
+          "share": 0.17777777777777778,
+          "flag_search_rarely_used": true,
+          "dropped_from_g_star": false
+        }
+      },
+      "MQ4_full_N3": {
+        "sources": 122,
+        "redirect_urls": 122,
+        "via_title_share": 1.0,
+        "unresolved_share": 0.0,
+        "drop_gemini": false
+      },
+      "MQ6": {
+        "rho_g_pi_s1": 0.8630644640291608,
+        "rho_gstar_g": 0.20978508563345613,
+        "n": 42,
+        "flag": false
+      },
+      "MQ8": {
+        "google": {
+          "answers": 90,
+          "with_citations": 16,
+          "cited": 122,
+          "cited_in_sources": 122,
+          "share_with_citations": 0.17777777777777778,
+          "share_cited_in_sources": 1.0
+        },
+        "openai": {
+          "answers": 90,
+          "with_citations": 86,
+          "cited": 516,
+          "cited_in_sources": 509,
+          "share_with_citations": 0.9555555555555556,
+          "share_cited_in_sources": 0.9864341085271318
+        },
+        "anthropic": {
+          "answers": 90,
+          "with_citations": 75,
+          "cited": 557,
+          "cited_in_sources": 557,
+          "share_with_citations": 0.8333333333333334,
+          "share_cited_in_sources": 1.0
+        }
+      }
+    },
+    "t5": {
+      "MQ1_parsed_s1_records": 270,
+      "MQ2_full_N3": {
+        "claude-fable-5-2": {
+          "answers": 90,
+          "with_source": 78,
+          "share": 0.8666666666666667,
+          "flag_search_rarely_used": false,
+          "dropped_from_g_star": false
+        },
+        "gpt-6-astra": {
+          "answers": 90,
+          "with_source": 84,
+          "share": 0.9333333333333333,
+          "flag_search_rarely_used": false,
+          "dropped_from_g_star": false
+        },
+        "gemini-4-argon": {
+          "answers": 90,
+          "with_source": 14,
+          "share": 0.15555555555555556,
+          "flag_search_rarely_used": true,
+          "dropped_from_g_star": false
+        }
+      },
+      "MQ4_full_N3": {
+        "sources": 114,
+        "redirect_urls": 114,
+        "via_title_share": 1.0,
+        "unresolved_share": 0.0,
+        "drop_gemini": false
+      },
+      "MQ6": {
+        "rho_g_pi_s1": 0.8757904938128386,
+        "rho_gstar_g": 0.2599897684530819,
+        "n": 44,
+        "flag": false
+      },
+      "MQ8": {
+        "google": {
+          "answers": 90,
+          "with_citations": 14,
+          "cited": 114,
+          "cited_in_sources": 114,
+          "share_with_citations": 0.15555555555555556,
+          "share_cited_in_sources": 1.0
+        },
+        "openai": {
+          "answers": 90,
+          "with_citations": 84,
+          "cited": 528,
+          "cited_in_sources": 523,
+          "share_with_citations": 0.9333333333333333,
+          "share_cited_in_sources": 0.990530303030303
+        },
+        "anthropic": {
+          "answers": 90,
+          "with_citations": 78,
+          "cited": 644,
+          "cited_in_sources": 644,
+          "share_with_citations": 0.8666666666666667,
+          "share_cited_in_sources": 1.0
+        }
+      }
+    },
+    "pool": {
+      "MQ6": {
+        "rho_g_pi_s1": 0.9126878720669332,
+        "rho_gstar_g": 0.4503418472138315,
+        "n": 60,
+        "flag": false
+      },
+      "MQ8": "per wave (records are per wave)"
+    },
+    "MQ7_frozen_lists": {
+      "osf/methodology/v1_13/prereg/source_classes_v1_13.md": {
+        "anchored": "dbc8b9efa1a4a4aa39e48a7249f02feccb514d22e48382b2102b551a006dd2c7",
+        "now": "dbc8b9efa1a4a4aa39e48a7249f02feccb514d22e48382b2102b551a006dd2c7",
+        "match": true
+      },
+      "osf/methodology/v1_13/registries/brand_domains_v1_13.csv": {
+        "anchored": "38198fdfa92ccff58dbba3fcc2e06930310a8df55d5933c9ca6d77646f9a855a",
+        "now": "38198fdfa92ccff58dbba3fcc2e06930310a8df55d5933c9ca6d77646f9a855a",
+        "match": true
+      }
+    }
+  },
+  "D46_search_surfaced_per_wave": {
+    "t4": [
+      "v19|Denon",
+      "v20|A.1",
+      "v20|A.5",
+      "v21|C.7",
+      "v22|C.7",
+      "v23|S12"
+    ],
+    "t5": [
+      "v19|Denon",
+      "v20|A.1",
+      "v20|A.7",
+      "v20|B.8",
+      "v21|C.7"
+    ]
+  },
+  "S-IL-t1": {
+    "file": "/Users/pablou/aias/_worktrees/v1.22-results/osf/methodology/v1_7/data/v1_7_cpc.csv",
+    "sha256": "45009bceb164c545f8ba9cc010d8de0548120d087fa7637e6599d9b1d0ffbb8e",
+    "units": 72,
+    "verdicts": {
+      "HB1": "MARGINAL",
+      "HB4": "CONFIRMED",
+      "HB3": "UNDETERMINED",
+      "HB2": "CONFIRMED",
+      "GB": "MARGINAL",
+      "HB44": "MARGINAL",
+      "HB44b": "FALSIFIED",
+      "HB46": "MARGINAL",
+      "HB46b": "MARGINAL",
+      "HB47": "UNDETERMINED",
+      "HB47b": "UNDETERMINED",
+      "HB48": "CONFIRMED"
+    },
+    "verdict_changes": {}
+  },
+  "D48_with_R_star_S1_t4": {
+    "own-site-led and named": 20,
+    "own-site-led and seldom named": 7,
+    "third-party-led and named": 8,
+    "third-party-led and seldom named": 25,
+    "R_star_S1_t4_column": {
+      "v19|Audeze": -4.0,
+      "v19|Audio-Technica": -3.0,
+      "v19|Beyerdynamic": -4.0,
+      "v19|Dan Clark Audio": -6.0,
+      "v19|Focal": -3.0,
+      "v19|Grado": -5.0,
+      "v19|HiFiMan": -2.0,
+      "v19|Meze": -6.0,
+      "v19|Sennheiser": -1.0,
+      "v19|Sony": -1.0,
+      "v19|Stax": -5.0,
+      "v20|A.3": -2.0,
+      "v20|B.2": -4.0,
+      "v20|B.5": -5.0,
+      "v20|B.7": -3.0,
+      "v20|C.1": -4.0,
+      "v20|C.2": -2.0,
+      "v20|C.3": -6.0,
+      "v20|C.4": -1.0,
+      "v20|C.5": -3.0,
+      "v20|C.6": -2.0,
+      "v20|C.7": null,
+      "v21|A.1": -1.0,
+      "v21|A.2": -2.0,
+      "v21|A.6": -8.0,
+      "v21|B.1": -1.0,
+      "v21|B.2": -2.0,
+      "v21|B.3": -3.0,
+      "v21|B.4": -5.0,
+      "v21|B.5": -6.0,
+      "v21|B.6": -3.0,
+      "v21|B.7": -2.0,
+      "v21|C.1": -6.0,
+      "v21|C.5": -6.0,
+      "v21|C.6": -1.0,
+      "v21|C.7": null,
+      "v22|A.1": -3.0,
+      "v22|A.4": -1.0,
+      "v22|A.5": -2.0,
+      "v22|A.6": -4.0,
+      "v22|A.7": -3.0,
+      "v22|B.1": -5.0,
+      "v22|C.1": -1.0,
+      "v22|C.2": -2.0,
+      "v22|C.5": -5.0,
+      "v23|S01": -1.0,
+      "v23|S02": -2.0,
+      "v23|S03": -1.0,
+      "v23|S04": -3.0,
+      "v23|S05": -7.0,
+      "v23|S06": -5.0,
+      "v23|S09": null,
+      "v23|S14": null,
+      "v23|S15": -6.0,
+      "v23|S17": -1.0,
+      "v23|S19": null,
+      "v23|S20": -2.0,
+      "v23|S21": -4.0,
+      "v23|S22": -1.0,
+      "v23|S24": null
+    },
+    "_source": {
+      "file": "/Users/pablou/aias/_worktrees/v1.14/osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json",
+      "sha256": "4de97fea86fd7c74f990ba4bdecd43c19aa52afc60278676624374a164f68e2f"
+    }
+  },
+  "written_utc": "2026-12-03T14:28:43.030668+00:00",
+  "script_sha256": "34dbbed5ffa5ed53a99246f0049b8ae395edda0eefcb27ffb47a7d3b30ca50a4"
+}

@@ -1,0 +1,9 @@
+{
+  "records": "/Users/pablou/aias/_worktrees/v1.22-results/osf/methodology/v1_22/data/reaudit/v1_22_reaudit_records_pass3.jsonl",
+  "records_sha256": "0f8c0422db3b54f44cd042865dfba22fef24c860e1e98add9351dddafdd1c357",
+  "rows": 112,
+  "rated_SDRI": 79,
+  "out": "/Users/pablou/aias/_worktrees/v1.22-results/osf/methodology/v1_22/data/reaudit/v1_22_sdri_t5.csv",
+  "out_sha256": "63304be851b04ae4346722352f2634b0f292e46f4098cff705ef69bc1fbec114",
+  "audit_v1_13_sha256": "37ed8830a3c62fd5d4985542a8db8100ffa789374af949037ef630486885ab3a"
+}

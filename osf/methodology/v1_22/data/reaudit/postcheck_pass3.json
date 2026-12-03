@@ -1,0 +1,87 @@
+{
+  "ok": true,
+  "dir": "/Users/pablou/aias/_worktrees/v1.22-pipeline/osf/methodology/v1_22/data/reaudit",
+  "hard_checks": [
+    {
+      "check": "records_exist",
+      "ok": true,
+      "detail": "/Users/pablou/aias/_worktrees/v1.22-pipeline/osf/methodology/v1_22/data/reaudit/v1_22_reaudit_records_pass3.jsonl"
+    },
+    {
+      "check": "one_record_per_unit",
+      "ok": true,
+      "detail": {
+        "records": 112,
+        "distinct": 112,
+        "units_expected": 112,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "check": "window_pass3_written",
+      "ok": true,
+      "detail": "/Users/pablou/aias/_worktrees/v1.22-pipeline/osf/methodology/v1_22/data/reaudit/window_pass3.json"
+    },
+    {
+      "check": "window_prereg_commit",
+      "ok": true,
+      "detail": "d62c711b2818b5922e1ba94a33a4d24bd809ad1f"
+    },
+    {
+      "check": "window_audit_sha256",
+      "ok": true,
+      "detail": "37ed8830a3c62fd5d4985542a8db8100ffa789374af949037ef630486885ab3a"
+    },
+    {
+      "check": "raw_html_git_ignored",
+      "ok": true,
+      "detail": "/Users/pablou/aias/_worktrees/v1.22-pipeline/osf/methodology/v1_22/data/reaudit/raw"
+    }
+  ],
+  "reported": {
+    "min_recorded_hop_gap_same_host": {
+      "min_gap_s": 9.07,
+      "host": "www.ford.com",
+      "hosts": 170,
+      "note": "times recorded after each response; request-start spacing (>= 10 s/host) is enforced by the Limiter"
+    },
+    "p1_outcomes_pass3": {
+      "ok": 79,
+      "blocked": 22,
+      "robots_unavailable": 6,
+      "None": 5
+    },
+    "p1_outcomes_pass1": {
+      "ok": 77,
+      "blocked": 23,
+      "robots_unavailable": 7,
+      "None": 5
+    },
+    "phantom_units": {
+      "count": 5,
+      "with_P1": 0
+    },
+    "kg_status": {
+      "chosen": 58,
+      "none": 54
+    },
+    "kg_ties_need_adjudication": [],
+    "pass3_window": {
+      "start_utc": "2026-12-03T08:40:28.928224+00:00",
+      "end_utc": "2026-12-03T10:07:27.061804+00:00",
+      "requests": 887,
+      "retries": 18
+    },
+    "pass3_duration_min": 87.0,
+    "pass1_window": {
+      "start_utc": "2026-11-13T07:15:01.048367+00:00",
+      "end_utc": "2026-11-13T08:25:11.646217+00:00",
+      "requests": 863,
+      "retries": 7,
+      "user_agent": "AIAS research crawler; https://thirdsystem.ai"
+    },
+    "records_sha256": "0f8c0422db3b54f44cd042865dfba22fef24c860e1e98add9351dddafdd1c357",
+    "next": "runbook step 3 (offline): python3 reaudit_pass3_v1_22.py --sdri <records> --out <dir>/v1_22_sdri_t5.csv  (refuses on an unadjudicated QID tie)"
+  }
+}

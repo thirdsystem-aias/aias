@@ -1,0 +1,49 @@
+{
+ "aias4_scorer": "/Users/pablou/aias/_worktrees/aias-4.0-scorer/osf/aias_4_0/scripts/score_aias_4_0.py",
+ "config_v1_22": {
+  "ref": "v1.22-stage1-scored",
+  "lock_tag": "v1.22-prereg-r1",
+  "stage1": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+  "g_star_t5": "osf/methodology/v1_22/outputs/stage1/g_star_t5_v1_22.csv",
+  "g_stats_t5": null,
+  "g_star_pool": null
+ },
+ "read_gate_GB": "MARGINAL",
+ "mq_gate": "Refused: MQ_Gate: GB = 'MARGINAL'; AIAS 4.0 (Grounding) runs only on GB = PASS (section 1.4)",
+ "outcome": "REFUSED",
+ "g_star_t5": {
+  "rows": 112,
+  "columns": [
+   "substrate",
+   "brand",
+   "value"
+  ],
+  "values_parsed": 44,
+  "substrates": [
+   "v0.19",
+   "v0.20",
+   "v0.21",
+   "v0.22",
+   "v0.23"
+  ]
+ },
+ "missing_for_4_0": {
+  "g_stats_t5": "not written by v1.22 Stage 1 (4.0 config None)",
+  "g_star_pool": "not written by v1.22 Stage 1 (4.0 config None)"
+ },
+ "reader_calls": [
+  [
+   "v1.22-stage1-scored",
+   "osf/methodology/v1_22/outputs/stage1/v122_stage1.json"
+  ],
+  [
+   "v1.22-stage1-scored",
+   "osf/methodology/v1_22/outputs/stage1/v122_stage1.json"
+  ],
+  [
+   "v1.22-stage1-scored",
+   "osf/methodology/v1_22/outputs/stage1/g_star_t5_v1_22.csv"
+  ]
+ ],
+ "matches_expectation": true
+}
