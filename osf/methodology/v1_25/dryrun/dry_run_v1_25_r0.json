@@ -1,0 +1,82 @@
+{
+ "phase": "v1.25",
+ "scorer_sha256": "1ec58a08957998aec258692647506f520ca75e033d8343c7dec054d9679889a8",
+ "v113_scorer_sha256": "fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641",
+ "n_perm": 10000,
+ "worlds": {
+  "stable (0.95)": {
+   "H_SDRI_Retest": {
+    "n": 77,
+    "rho_w": 0.9451630606608766,
+    "p": 9.999000099990002e-05,
+    "verdict": "CONFIRMED"
+   },
+   "H_SDRI_Retest_site": {
+    "n": 77,
+    "rho_w": 0.9649380813310745,
+    "p": 9.999000099990002e-05,
+    "verdict": "CONFIRMED"
+   },
+   "H_SDRI_Retest_kg": {
+    "n": 112,
+    "rho_w": 0.9611590584104972,
+    "p": 9.999000099990002e-05,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "moderate (0.60)": {
+   "H_SDRI_Retest": {
+    "n": 82,
+    "rho_w": 0.7014711076839848,
+    "p": 9.999000099990002e-05,
+    "verdict": "CONFIRMED"
+   },
+   "H_SDRI_Retest_site": {
+    "n": 82,
+    "rho_w": 0.7343749438485877,
+    "p": 9.999000099990002e-05,
+    "verdict": "CONFIRMED"
+   },
+   "H_SDRI_Retest_kg": {
+    "n": 112,
+    "rho_w": 0.5757722751887615,
+    "p": 9.999000099990002e-05,
+    "verdict": "MARGINAL"
+   }
+  },
+  "null (0.0)": {
+   "H_SDRI_Retest": {
+    "n": 74,
+    "rho_w": -0.09281120490639176,
+    "p": 0.7679232076792321,
+    "verdict": "FALSIFIED"
+   },
+   "H_SDRI_Retest_site": {
+    "n": 74,
+    "rho_w": -0.17177027361034555,
+    "p": 0.9123087691230877,
+    "verdict": "FALSIFIED"
+   },
+   "H_SDRI_Retest_kg": {
+    "n": 112,
+    "rho_w": 0.022358121313873613,
+    "p": 0.4096590340965903,
+    "verdict": "FALSIFIED"
+   }
+  },
+  "thin (28 units)": {
+   "H_SDRI_Retest": {
+    "n": 17,
+    "verdict": "UNDETERMINED"
+   },
+   "H_SDRI_Retest_site": {
+    "n": 17,
+    "verdict": "UNDETERMINED"
+   },
+   "H_SDRI_Retest_kg": {
+    "n": 24,
+    "verdict": "UNDETERMINED"
+   }
+  }
+ }
+}

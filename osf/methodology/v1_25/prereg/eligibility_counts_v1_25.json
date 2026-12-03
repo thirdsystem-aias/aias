@@ -1,0 +1,150 @@
+{
+ "what": "counts of eligible units only (no IL value, no Cov* value, no statistic)",
+ "trio_units": 72,
+ "trio_cov_rated_paperA": 27,
+ "trio_cov_rated_per_category": {
+  "v0.20": 7,
+  "v0.21": 12,
+  "v0.22": 8
+ },
+ "max_possible_n": 27,
+ "floor": 45,
+ "inputs": {
+  "v1.19-paper:osf/methodology/v1_19/scripts/score_v1_19.py": {
+   "commit": "b9e0d20a9e61a336a20e0e140f7df742ef6b7752",
+   "sha256": "7bbf6b1cc22aa26ed2892c07cab930c4497515c06b54261c5b3365c19b2c4242"
+  },
+  "v1.19-paper:osf/methodology/v1_12/scripts/score_v1_12.py": {
+   "commit": "b9e0d20a9e61a336a20e0e140f7df742ef6b7752",
+   "sha256": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20"
+  },
+  "v1.12:osf/methodology/v1_12/v112_unit_table.csv": {
+   "commit": "fa84a34727d2f137f6401f5722d3ad52c7da261c",
+   "sha256": "06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0"
+  },
+  "v0.42-scoring-locked:osf/v42/data/t4_raw.jsonl": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "f3109091f51af7899098d83a1d7b2080a26a06824caa5f6fc0486f3d6196d4bf"
+  },
+  "v0.42-scoring-locked:osf/v42/prereg/probes_v0_42.jsonl": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v19_phase_a.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v19_phase_b.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v20_phase_a.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v20_phase_b.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "4e431c5a114d7e3fd45caa93ee17de0924ee999570d6ae89c45a1bb3f33ef0f1"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v21_phase_a.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v21_phase_b.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "2f24958d8ebd1a248d1ee5a887247c34d7130f010f201f183e9eb240eedd3b26"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v22_phase_a.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v22_phase_b.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v23_phase_a.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e"
+  },
+  "v0.42-scoring-locked:osf/v42/data/coded/v23_phase_b.csv": {
+   "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "sha256": "1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2"
+  },
+  "v0.45-scored:osf/v45/data/t5_raw.jsonl": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3eb"
+  },
+  "v0.45-scored:osf/v45/data/coded/v19_phase_a.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "070a42ac2d180c27dc1b7ac3a2caaefc107cbab084cb86ff4802d323d19176f8"
+  },
+  "v0.45-scored:osf/v45/data/coded/v19_phase_b.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "fe38797484a309063f45829c59bb426d8b609aa36b96a7cd674e9a23b8f25f61"
+  },
+  "v0.45-scored:osf/v45/data/coded/v20_phase_a.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "a059d1509945ca098e50e39d05bc4971696b69648fd8508879f141fb5f4c445e"
+  },
+  "v0.45-scored:osf/v45/data/coded/v20_phase_b.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "dfd87d5d12c39c4f46548362956d8827ee3f4ca6a0716d6747266a99ae51a6fa"
+  },
+  "v0.45-scored:osf/v45/data/coded/v21_phase_a.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "778f8c510f67638d1865da26b746cf3ec0d74d3d96c2e5b3f9875f26a290c34d"
+  },
+  "v0.45-scored:osf/v45/data/coded/v21_phase_b.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "8d2db644f1a94963bece2ae6e41306c09aa976993ce356ec33541e8ebeb09624"
+  },
+  "v0.45-scored:osf/v45/data/coded/v22_phase_a.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a"
+  },
+  "v0.45-scored:osf/v45/data/coded/v22_phase_b.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "7149b88ed2eaad73b696300095b6240ce7b02d5ca31ca7b49f618b9d93435996"
+  },
+  "v0.45-scored:osf/v45/data/coded/v23_phase_a.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "a5e31c7d0ed442bfdb565ede3b338e803f1817545de59b61989f070f330ff3be"
+  },
+  "v0.45-scored:osf/v45/data/coded/v23_phase_b.csv": {
+   "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
+   "sha256": "5b97dc60444fcf7252f42770f383ad62f743989cb0471906768845c4cccab52f"
+  }
+ },
+ "t4": {
+  "eligible_il_units": 51,
+  "eligible_and_cov_rated": 26,
+  "per_category": {
+   "v0.20": 6,
+   "v0.21": 12,
+   "v0.22": 8
+  },
+  "reaches_floor_45": false,
+  "excluded_calls": 0
+ },
+ "t5": {
+  "eligible_il_units": 52,
+  "eligible_and_cov_rated": 27,
+  "per_category": {
+   "v0.20": 7,
+   "v0.21": 12,
+   "v0.22": 8
+  },
+  "reaches_floor_45": false,
+  "excluded_calls": 0
+ },
+ "t4_t5_pooled": {
+  "eligible_il_units": 55,
+  "eligible_and_cov_rated": 27,
+  "per_category": {
+   "v0.20": 7,
+   "v0.21": 12,
+   "v0.22": 8
+  },
+  "reaches_floor_45": false
+ }
+}
