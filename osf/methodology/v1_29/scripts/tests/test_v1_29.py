@@ -258,5 +258,28 @@ class Analysis(unittest.TestCase):
             self.assertIn(v, allowed, k)
 
 
+class EndToEnd(unittest.TestCase):
+    """score() from raw records and coded mentions to the verdict file, on synthetic inputs (e2e_synthetic_v1_29)."""
+
+    def test_score_end_to_end(self):
+        sys.path.insert(0, str(HERE))
+        import e2e_synthetic_v1_29 as E
+        with tempfile.TemporaryDirectory() as d:
+            doc, n, _secs = E.run(Path(d) / "e2e")
+            self.assertTrue((Path(d) / "e2e/_score/v129_verdicts.json").exists())
+            self.assertTrue((Path(d) / "e2e/_score/v129_unit_table.csv").exists())
+        self.assertEqual(n, 1305)
+        self.assertAlmostEqual(doc["MC"]["MC_Complete"]["share"], 1.0)
+        self.assertFalse(doc["VOID"]["void"])
+        self.assertEqual(doc["verdicts"]["study"], doc["verdicts"]["H32b_Parallel"])
+        self.assertEqual(doc["verdicts"]["H32b_SameUniverse"], "DESCRIPTIVE")
+        self.assertIn("label_not_a_verdict", doc["tests"]["H32b_SameUniverse"])
+        for k in ("S1_floor_6", "S2_equal_weight_null", "S4_without_COI_brands", "S7_without_flagged_SB_CEPs",
+                  "S8_SQ_both_sides", "S9_split0_only", "S10_as_locked_ranking", "S11_rel_on_rho_S_units",
+                  "S12_without_section10_brands"):
+            self.assertIn(k, doc["sensitivities"])
+        self.assertAlmostEqual(doc["sensitivities"]["S8_SQ_both_sides"]["benchmark_v119_SQ_rel"], 0.42883409905265446)
+
+
 if __name__ == "__main__":
     unittest.main()

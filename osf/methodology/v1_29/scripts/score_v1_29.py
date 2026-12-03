@@ -677,7 +677,7 @@ def mc_checks(arms, brands, designs, panel_of):
     per_model_arm = {f"{m}/{a}": arms["answered"][(m, a)] / CALLS_PER_ARM_MODEL for m in MODELS for a in ARMS}
     dropped = {a: sorted(m for m in MODELS if arms["answered"][(m, a)] / CALLS_PER_ARM_MODEL < MC_MODEL_MIN)
                for a in ARMS}
-    total = sum(arms["answered"].values()) + len(arms["ctl"])
+    total = sum(arms["answered"].values())            # every answered call of P0, P1 and C0 (C0 counted once)
     settings = A._acquire().SETTINGS
     dc = arms["design_calls"]
     trunc = {}
@@ -809,7 +809,7 @@ def sensitivities(arm_ans, designs, brands, paper_a_ans, panel, doc, registry, f
     else:
         out["S7_without_flagged_SB_CEPs"] = {"removed": [], "note": "no S_B CEP flagged; same as the main analysis"}
     if sq is not None:
-        out["S8_SQ_both_sides"] = sq
+        out["S8_SQ_both_sides"] = dict(sq, **sq["verdicts"])      # labels at top level, so 'changed' sees them
     out["S9_split0_only"] = _prim(base["P0"], base["P1"], su["P0"]["split0_rel"], su["P1"]["split0_rel"], None, n_perm,
                                   gap_fals=gap_fals)
     rl = [split_rel(arm_ans[a], brands, designs[a], panel, False)["rel"] for a in ARMS]
@@ -821,7 +821,7 @@ def sensitivities(arm_ans, designs, brands, paper_a_ans, panel, doc, registry, f
                                          units=len(keepS))
     without(coi + unit_keys(registry, SUPPLY_DISPLAY), "S12_without_section10_brands")
     main = doc["verdicts"]
-    changed, tie_sensitive = [], []
+    changed, tie_sensitive, coding_sensitive = [], [], []
     for name, r in out.items():
         blocks = r.get("per_left_out_category", {}).items() if name.startswith("S5") else [(None, r)]
         for sub, rr_ in blocks:
@@ -831,8 +831,11 @@ def sensitivities(arm_ans, designs, brands, paper_a_ans, panel, doc, registry, f
                                     "main": main.get(k), "here": rr_[k]})
                     if name.startswith("S10"):
                         tie_sensitive.append(k)
+                    if name.startswith("S8"):
+                        coding_sensitive.append(k)
     out["changed"] = changed
     out["tie_sensitive"] = sorted(set(tie_sensitive))
+    out["coding_sensitive"] = sorted(set(coding_sensitive))
     out["panel"] = panel
     return out
 
@@ -918,9 +921,10 @@ def coverage_of_probes(arms, designs, panel):
 def void_checks(set_doc, raw, arms, designs, set_anchor=None, guard_log=None, w_p4=None):
     v = {}
     v["a_set_building_failed"] = (set_doc or {}).get("status") != "complete"
-    first = min((r.get("started_utc") for r in raw if r.get("started_utc")), default=None)
+    first = min((datetime.fromisoformat(r["started_utc"]) for r in raw if r.get("started_utc")), default=None)
     anchored = (set_anchor or {}).get("osf_verified_utc")
-    v["b_call_before_anchors"] = bool(first and (not anchored or first < anchored))
+    anchored = datetime.fromisoformat(anchored) if anchored else None
+    v["b_call_before_anchors"] = bool(first and (anchored is None or first < anchored))
     v["c_no_collection"] = not raw                     # no collection call was sent in either window
     lacking = coverage_of_probes(arms, designs, PANEL_N3)
     short = any(lacking[a] for a in ARMS)
