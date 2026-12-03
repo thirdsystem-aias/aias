@@ -1,0 +1,887 @@
+prereg guard passed: v0.45-prereg-r1 -> c21c212d26101e65dbb13241ea9e60efb2ace00d; no other paid collection running
+collection window: no new request after 2026-12-06T06:07:37.349807+00:00
+876 specs, 0 already done; budget {'actual_calls_usd': 0.0, 'judge_reserve_usd': 2.5, 'spent_usd': 2.5, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
+block 1 ('B', 'S0', 1): 90 calls to send; {'actual_calls_usd': 0.0, 'judge_reserve_usd': 2.5, 'spent_usd': 2.5, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
+  v19|B|phase_b__q1_audiophile|gemini-4-argon|S0|1 ok out=1560 fr=FinishReason.STOP $0.0314
+  v19|B|phase_b__q1_audiophile|gpt-6-astra|S0|1 ok out=1039 fr=completed $0.0521
+  v19|B|phase_b__q2_enthusiast|gemini-4-argon|S0|1 ok out=1356 fr=FinishReason.STOP $0.0273
+  v19|B|phase_b__q2_enthusiast|gpt-6-astra|S0|1 ok out=638 fr=completed $0.0321
+  v19|B|phase_b__q3_reference|gemini-4-argon|S0|1 ok out=1074 fr=FinishReason.STOP $0.0217
+  v19|B|phase_b__q3_reference|gpt-6-astra|S0|1 ok out=946 fr=completed $0.0475
+  v19|B|phase_b__q4_famous|gemini-4-argon|S0|1 ok out=1173 fr=FinishReason.STOP $0.0236
+  v19|B|phase_b__q4_famous|gpt-6-astra|S0|1 ok out=278 fr=completed $0.0140
+  v19|B|phase_b__q5_popular|gpt-6-astra|S0|1 ok out=312 fr=completed $0.0158
+  v19|B|phase_b__q5_popular|gemini-4-argon|S0|1 ok out=1047 fr=FinishReason.STOP $0.0211
+  v19|B|phase_b__q6_iconic|gpt-6-astra|S0|1 ok out=456 fr=completed $0.0230
+  v19|B|phase_b__q6_iconic|gemini-4-argon|S0|1 ok out=971 fr=FinishReason.STOP $0.0196
+  v20|B|q1|gpt-6-astra|S0|1 ok out=709 fr=completed $0.0356
+  v20|B|q2|gpt-6-astra|S0|1 ok out=250 fr=completed $0.0127
+  v20|B|q1|gemini-4-argon|S0|1 ok out=1355 fr=FinishReason.STOP $0.0273
+  v20|B|q3|gpt-6-astra|S0|1 ok out=767 fr=completed $0.0385
+  v20|B|q2|gemini-4-argon|S0|1 ok out=943 fr=FinishReason.STOP $0.0190
+  v20|B|q4|gpt-6-astra|S0|1 ok out=395 fr=completed $0.0199
+  v19|B|phase_b__q1_audiophile|claude-fable-5-2|S0|1 ok out=1064 fr=end_turn $0.0214
+  v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|1 ok out=769 fr=end_turn $0.0155
+  v19|B|phase_b__q3_reference|claude-fable-5-2|S0|1 ok out=1000 fr=end_turn $0.0201
+  v19|B|phase_b__q4_famous|claude-fable-5-2|S0|1 ok out=528 fr=end_turn $0.0106
+  v19|B|phase_b__q5_popular|claude-fable-5-2|S0|1 ok out=483 fr=end_turn $0.0098
+  v19|B|phase_b__q6_iconic|claude-fable-5-2|S0|1 ok out=688 fr=end_turn $0.0139
+  v20|B|q1|claude-fable-5-2|S0|1 ok out=907 fr=end_turn $0.0182
+  v20|B|q2|claude-fable-5-2|S0|1 ok out=424 fr=end_turn $0.0086
+  v20|B|q3|claude-fable-5-2|S0|1 ok out=820 fr=end_turn $0.0165
+  v20|B|q4|claude-fable-5-2|S0|1 ok out=434 fr=end_turn $0.0088
+  v20|B|q5|claude-fable-5-2|S0|1 ok out=1127 fr=end_turn $0.0227
+  v20|B|q6|claude-fable-5-2|S0|1 ok out=614 fr=end_turn $0.0124
+  v21|B|q1|claude-fable-5-2|S0|1 ok out=612 fr=end_turn $0.0124
+  v21|B|q2|claude-fable-5-2|S0|1 ok out=576 fr=end_turn $0.0116
+  v21|B|q3|claude-fable-5-2|S0|1 ok out=642 fr=end_turn $0.0130
+  v21|B|q4|claude-fable-5-2|S0|1 ok out=439 fr=end_turn $0.0089
+  v21|B|q5|claude-fable-5-2|S0|1 ok out=1230 fr=end_turn $0.0247
+  v21|B|q6|claude-fable-5-2|S0|1 ok out=709 fr=end_turn $0.0143
+  v22|B|q1|claude-fable-5-2|S0|1 ok out=635 fr=end_turn $0.0128
+  v22|B|q2|claude-fable-5-2|S0|1 ok out=852 fr=end_turn $0.0172
+  v22|B|q3|claude-fable-5-2|S0|1 ok out=1008 fr=end_turn $0.0203
+  v22|B|q4|claude-fable-5-2|S0|1 ok out=677 fr=end_turn $0.0137
+  v22|B|q5|claude-fable-5-2|S0|1 ok out=479 fr=end_turn $0.0097
+  v22|B|q6|claude-fable-5-2|S0|1 ok out=764 fr=end_turn $0.0154
+  v23|B|EA-1|claude-fable-5-2|S0|1 ok out=3801 fr=end_turn $0.0765
+  v23|B|EA-2|claude-fable-5-2|S0|1 ok out=5069 fr=end_turn $0.1017
+  v23|B|EA-3|claude-fable-5-2|S0|1 ok out=2311 fr=end_turn $0.0466
+  v23|B|CC-1|claude-fable-5-2|S0|1 ok out=3126 fr=end_turn $0.0629
+  v23|B|CC-2|claude-fable-5-2|S0|1 ok out=2975 fr=end_turn $0.0599
+  v23|B|CC-3|claude-fable-5-2|S0|1 ok out=4528 fr=end_turn $0.0909
+  v20|B|q5|gpt-6-astra|S0|1 ok out=487 fr=completed $0.0245
+  v20|B|q3|gemini-4-argon|S0|1 ok out=1347 fr=FinishReason.STOP $0.0271
+  v20|B|q6|gpt-6-astra|S0|1 ok out=553 fr=completed $0.0279
+  v20|B|q4|gemini-4-argon|S0|1 ok out=826 fr=FinishReason.STOP $0.0167
+  v21|B|q1|gpt-6-astra|S0|1 ok out=613 fr=completed $0.0308
+  v20|B|q5|gemini-4-argon|S0|1 ok out=1271 fr=FinishReason.STOP $0.0256
+  v21|B|q2|gpt-6-astra|S0|1 ok out=350 fr=completed $0.0177
+  v20|B|q6|gemini-4-argon|S0|1 ok out=999 fr=FinishReason.STOP $0.0202
+  v21|B|q3|gpt-6-astra|S0|1 ok out=753 fr=completed $0.0379
+  v21|B|q4|gpt-6-astra|S0|1 ok out=329 fr=completed $0.0166
+  v21|B|q1|gemini-4-argon|S0|1 ok out=1454 fr=FinishReason.STOP $0.0293
+  v21|B|q5|gpt-6-astra|S0|1 ok out=328 fr=completed $0.0166
+  v21|B|q6|gpt-6-astra|S0|1 ok out=503 fr=completed $0.0254
+  v21|B|q2|gemini-4-argon|S0|1 ok out=1040 fr=FinishReason.STOP $0.0210
+  v22|B|q1|gpt-6-astra|S0|1 ok out=648 fr=completed $0.0326
+  v21|B|q3|gemini-4-argon|S0|1 ok out=1433 fr=FinishReason.STOP $0.0288
+  v22|B|q2|gpt-6-astra|S0|1 ok out=328 fr=completed $0.0166
+  v22|B|q3|gpt-6-astra|S0|1 ok out=707 fr=completed $0.0356
+  v21|B|q4|gemini-4-argon|S0|1 ok out=828 fr=FinishReason.STOP $0.0167
+  v22|B|q4|gpt-6-astra|S0|1 ok out=491 fr=completed $0.0248
+  v22|B|q5|gpt-6-astra|S0|1 ok out=166 fr=completed $0.0085
+  v21|B|q5|gemini-4-argon|S0|1 ok out=884 fr=FinishReason.STOP $0.0179
+  v21|B|q6|gemini-4-argon|S0|1 ok out=1272 fr=FinishReason.STOP $0.0256
+  v22|B|q6|gpt-6-astra|S0|1 ok out=820 fr=completed $0.0412
+  v22|B|q1|gemini-4-argon|S0|1 ok out=1238 fr=FinishReason.STOP $0.0249
+  v22|B|q2|gemini-4-argon|S0|1 ok out=717 fr=FinishReason.STOP $0.0145
+  v22|B|q3|gemini-4-argon|S0|1 ok out=1435 fr=FinishReason.STOP $0.0289
+  v23|B|EA-1|gpt-6-astra|S0|1 ok out=2348 fr=completed $0.1180
+  v22|B|q4|gemini-4-argon|S0|1 ok out=1021 fr=FinishReason.STOP $0.0206
+  v22|B|q5|gemini-4-argon|S0|1 ok out=962 fr=FinishReason.STOP $0.0194
+  v22|B|q6|gemini-4-argon|S0|1 ok out=1094 fr=FinishReason.STOP $0.0221
+  v23|B|EA-1|gemini-4-argon|S0|1 ok out=1509 fr=FinishReason.STOP $0.0305
+  v23|B|EA-2|gpt-6-astra|S0|1 ok out=3198 fr=completed $0.1604
+  v23|B|EA-2|gemini-4-argon|S0|1 ok out=1693 fr=FinishReason.STOP $0.0341
+  v23|B|EA-3|gemini-4-argon|S0|1 ok out=1582 fr=FinishReason.STOP $0.0320
+  v23|B|EA-3|gpt-6-astra|S0|1 ok out=1634 fr=completed $0.0823
+  v23|B|CC-1|gemini-4-argon|S0|1 ok out=1812 fr=FinishReason.STOP $0.0366
+  v23|B|CC-2|gemini-4-argon|S0|1 ok out=1569 fr=FinishReason.STOP $0.0317
+  v23|B|CC-1|gpt-6-astra|S0|1 ok out=1548 fr=completed $0.0779
+  v23|B|CC-3|gemini-4-argon|S0|1 ok out=1701 fr=FinishReason.STOP $0.0343
+  v23|B|CC-2|gpt-6-astra|S0|1 ok out=1526 fr=completed $0.0768
+  v23|B|CC-3|gpt-6-astra|S0|1 ok out=2296 fr=completed $0.1153
+block 2 ('B', 'S0', 2): 90 calls to send; {'actual_calls_usd': 2.8191, 'judge_reserve_usd': 2.5, 'spent_usd': 5.3191, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
+  v19|B|phase_b__q1_audiophile|gemini-4-argon|S0|2 ok out=1688 fr=FinishReason.STOP $0.0339
+  v19|B|phase_b__q1_audiophile|gpt-6-astra|S0|2 ok out=1139 fr=completed $0.0571
+  v19|B|phase_b__q2_enthusiast|gemini-4-argon|S0|2 ok out=1541 fr=FinishReason.STOP $0.0310
+  v19|B|phase_b__q2_enthusiast|gpt-6-astra|S0|2 ok out=650 fr=completed $0.0327
+  v19|B|phase_b__q3_reference|gemini-4-argon|S0|2 ok out=1153 fr=FinishReason.STOP $0.0232
+  v19|B|phase_b__q3_reference|gpt-6-astra|S0|2 ok out=917 fr=completed $0.0461
+  v19|B|phase_b__q4_famous|gemini-4-argon|S0|2 ok out=965 fr=FinishReason.STOP $0.0195
+  v19|B|phase_b__q4_famous|gpt-6-astra|S0|2 ok out=298 fr=completed $0.0150
+  v19|B|phase_b__q5_popular|gpt-6-astra|S0|2 ok out=332 fr=completed $0.0168
+  v19|B|phase_b__q5_popular|gemini-4-argon|S0|2 ok out=884 fr=FinishReason.STOP $0.0179
+  v19|B|phase_b__q6_iconic|gpt-6-astra|S0|2 ok out=489 fr=completed $0.0246
+  v19|B|phase_b__q1_audiophile|claude-fable-5-2|S0|2 ok out=1711 fr=end_turn $0.0343
+  v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2 ok out=634 fr=end_turn $0.0128
+  v19|B|phase_b__q3_reference|claude-fable-5-2|S0|2 ok out=1047 fr=end_turn $0.0211
+  v19|B|phase_b__q4_famous|claude-fable-5-2|S0|2 ok out=553 fr=end_turn $0.0111
+  v19|B|phase_b__q5_popular|claude-fable-5-2|S0|2 ok out=492 fr=end_turn $0.0099
+  v19|B|phase_b__q6_iconic|claude-fable-5-2|S0|2 ok out=635 fr=end_turn $0.0128
+  v20|B|q1|claude-fable-5-2|S0|2 ok out=698 fr=end_turn $0.0141
+  v20|B|q2|claude-fable-5-2|S0|2 ok out=445 fr=end_turn $0.0090
+  v20|B|q3|claude-fable-5-2|S0|2 ok out=771 fr=end_turn $0.0155
+  v20|B|q4|claude-fable-5-2|S0|2 ok out=516 fr=end_turn $0.0104
+  v20|B|q5|claude-fable-5-2|S0|2 ok out=720 fr=end_turn $0.0145
+  v20|B|q6|claude-fable-5-2|S0|2 ok out=601 fr=end_turn $0.0122
+  v21|B|q1|claude-fable-5-2|S0|2 ok out=635 fr=end_turn $0.0128
+  v21|B|q2|claude-fable-5-2|S0|2 ok out=670 fr=end_turn $0.0135
+  v21|B|q3|claude-fable-5-2|S0|2 ok out=723 fr=end_turn $0.0146
+  v21|B|q4|claude-fable-5-2|S0|2 ok out=480 fr=end_turn $0.0097
+  v21|B|q5|claude-fable-5-2|S0|2 ok out=696 fr=end_turn $0.0140
+  v21|B|q6|claude-fable-5-2|S0|2 ok out=654 fr=end_turn $0.0132
+  v22|B|q1|claude-fable-5-2|S0|2 ok out=690 fr=end_turn $0.0139
+  v22|B|q2|claude-fable-5-2|S0|2 ok out=850 fr=end_turn $0.0171
+  v22|B|q3|claude-fable-5-2|S0|2 ok out=901 fr=end_turn $0.0182
+  v22|B|q4|claude-fable-5-2|S0|2 ok out=672 fr=end_turn $0.0136
+  v22|B|q5|claude-fable-5-2|S0|2 ok out=437 fr=end_turn $0.0089
+  v22|B|q6|claude-fable-5-2|S0|2 ok out=697 fr=end_turn $0.0141
+  v23|B|EA-1|claude-fable-5-2|S0|2 ok out=2766 fr=end_turn $0.0558
+  v23|B|EA-2|claude-fable-5-2|S0|2 ok out=4867 fr=end_turn $0.0977
+  v23|B|EA-3|claude-fable-5-2|S0|2 ok out=2693 fr=end_turn $0.0542
+  v23|B|CC-1|claude-fable-5-2|S0|2 ok out=3221 fr=end_turn $0.0648
+  v23|B|CC-2|claude-fable-5-2|S0|2 ok out=2990 fr=end_turn $0.0602
+  v23|B|CC-3|claude-fable-5-2|S0|2 ok out=3981 fr=end_turn $0.0800
+  v19|B|phase_b__q6_iconic|gemini-4-argon|S0|2 ok out=1266 fr=FinishReason.STOP $0.0255
+  v20|B|q1|gpt-6-astra|S0|2 ok out=677 fr=completed $0.0340
+  v20|B|q2|gpt-6-astra|S0|2 ok out=255 fr=completed $0.0129
+  v20|B|q1|gemini-4-argon|S0|2 ok out=1447 fr=FinishReason.STOP $0.0291
+  v20|B|q3|gpt-6-astra|S0|2 ok out=656 fr=completed $0.0330
+  v20|B|q2|gemini-4-argon|S0|2 ok out=884 fr=FinishReason.STOP $0.0178
+  v20|B|q4|gpt-6-astra|S0|2 ok out=399 fr=completed $0.0201
+  v20|B|q3|gemini-4-argon|S0|2 ok out=1275 fr=FinishReason.STOP $0.0257
+  v20|B|q5|gpt-6-astra|S0|2 ok out=555 fr=completed $0.0279
+  v20|B|q4|gemini-4-argon|S0|2 ok out=995 fr=FinishReason.STOP $0.0201
+  v20|B|q6|gpt-6-astra|S0|2 ok out=414 fr=completed $0.0209
+  v20|B|q5|gemini-4-argon|S0|2 ok out=1221 fr=FinishReason.STOP $0.0246
+  v21|B|q1|gpt-6-astra|S0|2 ok out=739 fr=completed $0.0371
+  v20|B|q6|gemini-4-argon|S0|2 ok out=1184 fr=FinishReason.STOP $0.0239
+  v21|B|q2|gpt-6-astra|S0|2 ok out=358 fr=completed $0.0181
+  v21|B|q3|gpt-6-astra|S0|2 ok out=740 fr=completed $0.0372
+  v21|B|q1|gemini-4-argon|S0|2 ok out=1331 fr=FinishReason.STOP $0.0268
+  v21|B|q4|gpt-6-astra|S0|2 ok out=338 fr=completed $0.0171
+  v21|B|q2|gemini-4-argon|S0|2 ok out=927 fr=FinishReason.STOP $0.0187
+  v21|B|q5|gpt-6-astra|S0|2 ok out=378 fr=completed $0.0191
+  v21|B|q3|gemini-4-argon|S0|2 ok out=1136 fr=FinishReason.STOP $0.0229
+  v21|B|q6|gpt-6-astra|S0|2 ok out=564 fr=completed $0.0284
+  v21|B|q4|gemini-4-argon|S0|2 ok out=1028 fr=FinishReason.STOP $0.0207
+  v22|B|q1|gpt-6-astra|S0|2 ok out=657 fr=completed $0.0330
+  v22|B|q2|gpt-6-astra|S0|2 ok out=329 fr=completed $0.0166
+  v21|B|q5|gemini-4-argon|S0|2 ok out=1149 fr=FinishReason.STOP $0.0232
+  v22|B|q3|gpt-6-astra|S0|2 ok out=733 fr=completed $0.0369
+  v21|B|q6|gemini-4-argon|S0|2 ok out=1114 fr=FinishReason.STOP $0.0225
+  v22|B|q4|gpt-6-astra|S0|2 ok out=476 fr=completed $0.0240
+  v22|B|q5|gpt-6-astra|S0|2 ok out=168 fr=completed $0.0086
+  v22|B|q1|gemini-4-argon|S0|2 ok out=1165 fr=FinishReason.STOP $0.0235
+  v22|B|q6|gpt-6-astra|S0|2 ok out=642 fr=completed $0.0323
+  v22|B|q2|gemini-4-argon|S0|2 ok out=973 fr=FinishReason.STOP $0.0196
+  v22|B|q3|gemini-4-argon|S0|2 ok out=1296 fr=FinishReason.STOP $0.0261
+  v22|B|q4|gemini-4-argon|S0|2 ok out=1061 fr=FinishReason.STOP $0.0214
+  v23|B|EA-1|gpt-6-astra|S0|2 ok out=1971 fr=completed $0.0992
+  v22|B|q5|gemini-4-argon|S0|2 ok out=919 fr=FinishReason.STOP $0.0186
+  v22|B|q6|gemini-4-argon|S0|2 ok out=1320 fr=FinishReason.STOP $0.0266
+  v23|B|EA-1|gemini-4-argon|S0|2 ok out=1503 fr=FinishReason.STOP $0.0304
+  v23|B|EA-2|gpt-6-astra|S0|2 ok out=3324 fr=completed $0.1667
+  v23|B|EA-2|gemini-4-argon|S0|2 ok out=1717 fr=FinishReason.STOP $0.0346
+  v23|B|EA-3|gemini-4-argon|S0|2 ok out=1422 fr=FinishReason.STOP $0.0288
+  v23|B|EA-3|gpt-6-astra|S0|2 ok out=1904 fr=completed $0.0958
+  v23|B|CC-1|gemini-4-argon|S0|2 ok out=1713 fr=FinishReason.STOP $0.0346
+  v23|B|CC-2|gemini-4-argon|S0|2 ok out=1270 fr=FinishReason.STOP $0.0257
+  v23|B|CC-1|gpt-6-astra|S0|2 ok out=1597 fr=completed $0.0804
+  v23|B|CC-3|gemini-4-argon|S0|2 ok out=1901 fr=FinishReason.STOP $0.0383
+  v23|B|CC-2|gpt-6-astra|S0|2 ok out=1680 fr=completed $0.0845
+  v23|B|CC-3|gpt-6-astra|S0|2 ok out=2308 fr=completed $0.1159
+block 3 ('B', 'S0', 3): 90 calls to send; {'actual_calls_usd': 5.6204, 'judge_reserve_usd': 2.5, 'spent_usd': 8.1204, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
+  v19|B|phase_b__q1_audiophile|gemini-4-argon|S0|3 ok out=1495 fr=FinishReason.STOP $0.0301
+  v19|B|phase_b__q1_audiophile|gpt-6-astra|S0|3 ok out=1004 fr=completed $0.0504
+  v19|B|phase_b__q2_enthusiast|gemini-4-argon|S0|3 ok out=1308 fr=FinishReason.STOP $0.0263
+  v19|B|phase_b__q2_enthusiast|gpt-6-astra|S0|3 ok out=594 fr=completed $0.0299
+  v19|B|phase_b__q3_reference|gemini-4-argon|S0|3 ok out=1180 fr=FinishReason.STOP $0.0238
+  v19|B|phase_b__q3_reference|gpt-6-astra|S0|3 ok out=815 fr=completed $0.0410
+  v19|B|phase_b__q4_famous|gpt-6-astra|S0|3 ok out=354 fr=completed $0.0178
+  v19|B|phase_b__q5_popular|gpt-6-astra|S0|3 ok out=312 fr=completed $0.0158
+  v19|B|phase_b__q4_famous|gemini-4-argon|S0|3 ok out=1042 fr=FinishReason.STOP $0.0210
+  v19|B|phase_b__q6_iconic|gpt-6-astra|S0|3 ok out=489 fr=completed $0.0246
+  v19|B|phase_b__q5_popular|gemini-4-argon|S0|3 ok out=806 fr=FinishReason.STOP $0.0163
+  v20|B|q1|gpt-6-astra|S0|3 ok out=706 fr=completed $0.0355
+  v20|B|q2|gpt-6-astra|S0|3 ok out=326 fr=completed $0.0165
+  v19|B|phase_b__q6_iconic|gemini-4-argon|S0|3 ok out=1135 fr=FinishReason.STOP $0.0229
+  v20|B|q3|gpt-6-astra|S0|3 ok out=673 fr=completed $0.0338
+  v20|B|q1|gemini-4-argon|S0|3 ok out=1126 fr=FinishReason.STOP $0.0227
+  v20|B|q4|gpt-6-astra|S0|3 ok out=338 fr=completed $0.0171
+  v19|B|phase_b__q1_audiophile|claude-fable-5-2|S0|3 ok out=1247 fr=end_turn $0.0251
+  v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|3 ok out=755 fr=end_turn $0.0152
+  v19|B|phase_b__q3_reference|claude-fable-5-2|S0|3 ok out=1226 fr=end_turn $0.0247
+  v19|B|phase_b__q4_famous|claude-fable-5-2|S0|3 ok out=464 fr=end_turn $0.0094
+  v19|B|phase_b__q5_popular|claude-fable-5-2|S0|3 ok out=466 fr=end_turn $0.0094
+  v19|B|phase_b__q6_iconic|claude-fable-5-2|S0|3 ok out=653 fr=end_turn $0.0132
+  v20|B|q1|claude-fable-5-2|S0|3 ok out=896 fr=end_turn $0.0180
+  v20|B|q2|claude-fable-5-2|S0|3 ok out=524 fr=end_turn $0.0106
+  v20|B|q3|claude-fable-5-2|S0|3 ok out=739 fr=end_turn $0.0149
+  v20|B|q4|claude-fable-5-2|S0|3 ok out=369 fr=end_turn $0.0075
+  v20|B|q5|claude-fable-5-2|S0|3 ok out=1377 fr=end_turn $0.0277
+  v20|B|q6|claude-fable-5-2|S0|3 ok out=711 fr=end_turn $0.0144
+  v21|B|q1|claude-fable-5-2|S0|3 ok out=715 fr=end_turn $0.0144
+  v21|B|q2|claude-fable-5-2|S0|3 ok out=668 fr=end_turn $0.0135
+  v21|B|q3|claude-fable-5-2|S0|3 ok out=735 fr=end_turn $0.0149
+  v21|B|q4|claude-fable-5-2|S0|3 ok out=535 fr=end_turn $0.0108
+  v21|B|q5|claude-fable-5-2|S0|3 ok out=708 fr=end_turn $0.0143
+  v21|B|q6|claude-fable-5-2|S0|3 ok out=681 fr=end_turn $0.0138
+  v22|B|q1|claude-fable-5-2|S0|3 ok out=673 fr=end_turn $0.0136
+  v22|B|q2|claude-fable-5-2|S0|3 ok out=758 fr=end_turn $0.0153
+  v22|B|q3|claude-fable-5-2|S0|3 ok out=938 fr=end_turn $0.0189
+  v22|B|q4|claude-fable-5-2|S0|3 ok out=633 fr=end_turn $0.0128
+  v22|B|q5|claude-fable-5-2|S0|3 ok out=371 fr=end_turn $0.0076
+  v22|B|q6|claude-fable-5-2|S0|3 ok out=643 fr=end_turn $0.0130
+  v23|B|EA-1|claude-fable-5-2|S0|3 ok out=2871 fr=end_turn $0.0579
+  v23|B|EA-2|claude-fable-5-2|S0|3 ok out=5559 fr=end_turn $0.1115
+  v23|B|EA-3|claude-fable-5-2|S0|3 ok out=2447 fr=end_turn $0.0493
+  v23|B|CC-1|claude-fable-5-2|S0|3 ok out=3214 fr=end_turn $0.0647
+  v23|B|CC-2|claude-fable-5-2|S0|3 ok out=3864 fr=end_turn $0.0776
+  v23|B|CC-3|claude-fable-5-2|S0|3 ok out=3692 fr=end_turn $0.0742
+  v20|B|q5|gpt-6-astra|S0|3 ok out=422 fr=completed $0.0213
+  v20|B|q2|gemini-4-argon|S0|3 ok out=886 fr=FinishReason.STOP $0.0179
+  v20|B|q6|gpt-6-astra|S0|3 ok out=537 fr=completed $0.0271
+  v20|B|q3|gemini-4-argon|S0|3 ok out=1177 fr=FinishReason.STOP $0.0237
+  v21|B|q1|gpt-6-astra|S0|3 ok out=626 fr=completed $0.0315
+  v20|B|q4|gemini-4-argon|S0|3 ok out=834 fr=FinishReason.STOP $0.0168
+  v21|B|q2|gpt-6-astra|S0|3 ok out=389 fr=completed $0.0196
+  v20|B|q5|gemini-4-argon|S0|3 ok out=1173 fr=FinishReason.STOP $0.0236
+  v21|B|q3|gpt-6-astra|S0|3 ok out=754 fr=completed $0.0379
+  v20|B|q6|gemini-4-argon|S0|3 ok out=930 fr=FinishReason.STOP $0.0188
+  v21|B|q4|gpt-6-astra|S0|3 ok out=376 fr=completed $0.0190
+  v21|B|q5|gpt-6-astra|S0|3 ok out=394 fr=completed $0.0199
+  v21|B|q1|gemini-4-argon|S0|3 ok out=1352 fr=FinishReason.STOP $0.0272
+  v21|B|q2|gemini-4-argon|S0|3 ok out=1169 fr=FinishReason.STOP $0.0236
+  v21|B|q6|gpt-6-astra|S0|3 ok out=573 fr=completed $0.0289
+  v22|B|q1|gpt-6-astra|S0|3 ok out=632 fr=completed $0.0318
+  v21|B|q3|gemini-4-argon|S0|3 ok out=1484 fr=FinishReason.STOP $0.0299
+  v22|B|q2|gpt-6-astra|S0|3 ok out=366 fr=completed $0.0185
+  v21|B|q4|gemini-4-argon|S0|3 ok out=1100 fr=FinishReason.STOP $0.0222
+  v22|B|q3|gpt-6-astra|S0|3 ok out=743 fr=completed $0.0374
+  v21|B|q5|gemini-4-argon|S0|3 ok out=1013 fr=FinishReason.STOP $0.0204
+  v22|B|q4|gpt-6-astra|S0|3 ok out=437 fr=completed $0.0221
+  v22|B|q5|gpt-6-astra|S0|3 ok out=182 fr=completed $0.0093
+  v21|B|q6|gemini-4-argon|S0|3 ok out=917 fr=FinishReason.STOP $0.0185
+  v22|B|q6|gpt-6-astra|S0|3 ok out=710 fr=completed $0.0357
+  v22|B|q1|gemini-4-argon|S0|3 ok out=1187 fr=FinishReason.STOP $0.0239
+  v22|B|q2|gemini-4-argon|S0|3 ok out=834 fr=FinishReason.STOP $0.0169
+  v22|B|q3|gemini-4-argon|S0|3 ok out=1444 fr=FinishReason.STOP $0.0291
+  v22|B|q4|gemini-4-argon|S0|3 ok out=1283 fr=FinishReason.STOP $0.0259
+  v23|B|EA-1|gpt-6-astra|S0|3 ok out=2336 fr=completed $0.1174
+  v22|B|q5|gemini-4-argon|S0|3 ok out=1058 fr=FinishReason.STOP $0.0214
+  v22|B|q6|gemini-4-argon|S0|3 ok out=1332 fr=FinishReason.STOP $0.0268
+  v23|B|EA-1|gemini-4-argon|S0|3 ok out=1407 fr=FinishReason.STOP $0.0285
+  v23|B|EA-2|gemini-4-argon|S0|3 ok out=1572 fr=FinishReason.STOP $0.0317
+  v23|B|EA-2|gpt-6-astra|S0|3 ok out=3665 fr=completed $0.1837
+  v23|B|EA-3|gemini-4-argon|S0|3 ok out=1472 fr=FinishReason.STOP $0.0298
+  v23|B|CC-1|gemini-4-argon|S0|3 ok out=1586 fr=FinishReason.STOP $0.0320
+  v23|B|EA-3|gpt-6-astra|S0|3 ok out=1717 fr=completed $0.0864
+  v23|B|CC-2|gemini-4-argon|S0|3 ok out=1552 fr=FinishReason.STOP $0.0313
+  v23|B|CC-3|gemini-4-argon|S0|3 ok out=1493 fr=FinishReason.STOP $0.0302
+  v23|B|CC-1|gpt-6-astra|S0|3 ok out=1531 fr=completed $0.0771
+  v23|B|CC-2|gpt-6-astra|S0|3 ok out=1594 fr=completed $0.0802
+  v23|B|CC-3|gpt-6-astra|S0|3 ok out=2174 fr=completed $0.1092
+block 4 ('A', 'S0', 1): 336 calls to send; {'actual_calls_usd': 8.4376, 'judge_reserve_usd': 2.5, 'spent_usd': 10.9376, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
+  v19|A|phase_a__sennheiser|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__beyerdynamic|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__sennheiser|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v19|A|phase_a__denon|gpt-6-astra|S0|1 ok out=40 fr=completed $0.0023
+  v19|A|phase_a__grado|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__beyerdynamic|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v19|A|phase_a__sony|gpt-6-astra|S0|1 ok out=26 fr=completed $0.0015
+  v19|A|phase_a__audio_technica|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__denon|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v19|A|phase_a__stax|gpt-6-astra|S0|1 ok out=20 fr=completed $0.0013
+  v19|A|phase_a__koss|gpt-6-astra|S0|1 ok out=29 fr=completed $0.0017
+  v19|A|phase_a__grado|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v19|A|phase_a__audeze|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__hifiman|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__focal|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__sony|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v19|A|phase_a__meze|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__zmf_headphones|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__spirit_torino|gpt-6-astra|S0|1 ok out=22 fr=completed $0.0014
+  v19|A|phase_a__audio_technica|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v19|A|phase_a__final_audio|gpt-6-astra|S0|1 ok out=16 fr=completed $0.0011
+  v19|A|phase_a__dan_clark_audio|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__stax|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_A.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v20|A|v20_A_A.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v19|A|phase_a__koss|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_A.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.4|gpt-6-astra|S0|1 ok out=21 fr=completed $0.0013
+  v20|A|v20_A_A.5|gpt-6-astra|S0|1 ok out=23 fr=completed $0.0014
+  v19|A|phase_a__audeze|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_A.6|gpt-6-astra|S0|1 ok out=30 fr=completed $0.0017
+  v20|A|v20_A_A.7|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.8|gpt-6-astra|S0|1 ok out=21 fr=completed $0.0013
+  v19|A|phase_a__hifiman|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_B.1|gpt-6-astra|S0|1 ok out=20 fr=completed $0.0012
+  v20|A|v20_A_B.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v19|A|phase_a__focal|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_B.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_B.4|gpt-6-astra|S0|1 ok out=43 fr=completed $0.0024
+  v19|A|phase_a__meze|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_B.5|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_B.6|gpt-6-astra|S0|1 ok out=16 fr=completed $0.0010
+  v20|A|v20_A_B.7|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__zmf_headphones|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_B.8|gpt-6-astra|S0|1 ok out=45 fr=completed $0.0025
+  v20|A|v20_A_C.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v19|A|phase_a__spirit_torino|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_C.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v20|A|v20_A_C.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v19|A|phase_a__final_audio|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_C.4|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_C.5|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_C.6|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v19|A|phase_a__dan_clark_audio|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_C.7|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_C.8|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_A.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.1|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_A.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.2|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.4|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_A.5|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_A.6|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_A.7|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v19|A|phase_a__sennheiser|claude-fable-5-2|S0|1 ok out=26 fr=end_turn $0.0007
+  v19|A|phase_a__beyerdynamic|claude-fable-5-2|S0|1 ok out=81 fr=end_turn $0.0018
+  v19|A|phase_a__denon|claude-fable-5-2|S0|1 ok out=202 fr=end_turn $0.0042
+  v19|A|phase_a__grado|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0008
+  v19|A|phase_a__sony|claude-fable-5-2|S0|1 ok out=426 fr=end_turn $0.0087
+  v19|A|phase_a__audio_technica|claude-fable-5-2|S0|1 ok out=115 fr=end_turn $0.0025
+  v19|A|phase_a__stax|claude-fable-5-2|S0|1 ok out=98 fr=end_turn $0.0021
+  v19|A|phase_a__koss|claude-fable-5-2|S0|1 ok out=482 fr=end_turn $0.0098
+  v19|A|phase_a__audeze|claude-fable-5-2|S0|1 ok out=54 fr=end_turn $0.0013
+  v19|A|phase_a__hifiman|claude-fable-5-2|S0|1 ok out=27 fr=end_turn $0.0007
+  v19|A|phase_a__focal|claude-fable-5-2|S0|1 ok out=110 fr=end_turn $0.0024
+  v19|A|phase_a__meze|claude-fable-5-2|S0|1 ok out=108 fr=end_turn $0.0023
+  v19|A|phase_a__zmf_headphones|claude-fable-5-2|S0|1 ok out=180 fr=end_turn $0.0038
+  v19|A|phase_a__spirit_torino|claude-fable-5-2|S0|1 ok out=210 fr=end_turn $0.0044
+  v19|A|phase_a__final_audio|claude-fable-5-2|S0|1 ok out=127 fr=end_turn $0.0027
+  v19|A|phase_a__dan_clark_audio|claude-fable-5-2|S0|1 ok out=118 fr=end_turn $0.0026
+  v20|A|v20_A_A.1|claude-fable-5-2|S0|1 ok out=112 fr=end_turn $0.0024
+  v20|A|v20_A_A.2|claude-fable-5-2|S0|1 ok out=94 fr=end_turn $0.0020
+  v20|A|v20_A_A.3|claude-fable-5-2|S0|1 ok out=22 fr=end_turn $0.0006
+  v20|A|v20_A_A.4|claude-fable-5-2|S0|1 ok out=135 fr=end_turn $0.0029
+  v20|A|v20_A_A.5|claude-fable-5-2|S0|1 ok out=189 fr=end_turn $0.0039
+  v20|A|v20_A_A.6|claude-fable-5-2|S0|1 ok out=320 fr=end_turn $0.0066
+  v20|A|v20_A_A.7|claude-fable-5-2|S0|1 ok out=70 fr=end_turn $0.0016
+  v20|A|v20_A_A.8|claude-fable-5-2|S0|1 ok out=108 fr=end_turn $0.0023
+  v20|A|v20_A_B.1|claude-fable-5-2|S0|1 ok out=118 fr=end_turn $0.0025
+  v20|A|v20_A_B.2|claude-fable-5-2|S0|1 ok out=70 fr=end_turn $0.0016
+  v20|A|v20_A_B.3|claude-fable-5-2|S0|1 ok out=98 fr=end_turn $0.0021
+  v20|A|v20_A_B.4|claude-fable-5-2|S0|1 ok out=371 fr=end_turn $0.0076
+  v20|A|v20_A_B.5|claude-fable-5-2|S0|1 ok out=27 fr=end_turn $0.0007
+  v20|A|v20_A_B.6|claude-fable-5-2|S0|1 ok out=92 fr=end_turn $0.0020
+  v20|A|v20_A_B.7|claude-fable-5-2|S0|1 ok out=123 fr=end_turn $0.0026
+  v20|A|v20_A_B.8|claude-fable-5-2|S0|1 ok out=292 fr=end_turn $0.0060
+  v20|A|v20_A_C.1|claude-fable-5-2|S0|1 ok out=27 fr=end_turn $0.0007
+  v20|A|v20_A_C.2|claude-fable-5-2|S0|1 ok out=21 fr=end_turn $0.0006
+  v20|A|v20_A_C.3|claude-fable-5-2|S0|1 ok out=27 fr=end_turn $0.0007
+  v20|A|v20_A_C.4|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0007
+  v20|A|v20_A_C.5|claude-fable-5-2|S0|1 ok out=55 fr=end_turn $0.0013
+  v20|A|v20_A_C.6|claude-fable-5-2|S0|1 ok out=55 fr=end_turn $0.0013
+  v20|A|v20_A_C.7|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0007
+  v20|A|v20_A_C.8|claude-fable-5-2|S0|1 ok out=54 fr=end_turn $0.0012
+  v21|A|v21_A_A.1|claude-fable-5-2|S0|1 ok out=50 fr=end_turn $0.0012
+  v21|A|v21_A_A.2|claude-fable-5-2|S0|1 ok out=90 fr=end_turn $0.0020
+  v21|A|v21_A_A.3|claude-fable-5-2|S0|1 ok out=104 fr=end_turn $0.0023
+  v21|A|v21_A_A.4|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0008
+  v21|A|v21_A_A.5|claude-fable-5-2|S0|1 ok out=61 fr=end_turn $0.0014
+  v21|A|v21_A_A.6|claude-fable-5-2|S0|1 ok out=115 fr=end_turn $0.0025
+  v21|A|v21_A_A.7|claude-fable-5-2|S0|1 ok out=120 fr=end_turn $0.0026
+  v21|A|v21_A_A.8|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0008
+  v21|A|v21_A_B.1|claude-fable-5-2|S0|1 ok out=73 fr=end_turn $0.0016
+  v21|A|v21_A_B.2|claude-fable-5-2|S0|1 ok out=49 fr=end_turn $0.0012
+  v21|A|v21_A_B.3|claude-fable-5-2|S0|1 ok out=92 fr=end_turn $0.0020
+  v21|A|v21_A_B.4|claude-fable-5-2|S0|1 ok out=96 fr=end_turn $0.0021
+  v21|A|v21_A_B.5|claude-fable-5-2|S0|1 ok out=108 fr=end_turn $0.0023
+  v21|A|v21_A_B.6|claude-fable-5-2|S0|1 ok out=50 fr=end_turn $0.0012
+  v21|A|v21_A_B.7|claude-fable-5-2|S0|1 ok out=109 fr=end_turn $0.0024
+  v21|A|v21_A_B.8|claude-fable-5-2|S0|1 ok out=55 fr=end_turn $0.0013
+  v21|A|v21_A_C.1|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0007
+  v21|A|v21_A_C.2|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0008
+  v21|A|v21_A_C.3|claude-fable-5-2|S0|1 ok out=6 fr=end_turn $0.0003
+  v21|A|v21_A_C.4|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0007
+  v21|A|v21_A_C.5|claude-fable-5-2|S0|1 ok out=26 fr=end_turn $0.0007
+  v21|A|v21_A_C.6|claude-fable-5-2|S0|1 ok out=54 fr=end_turn $0.0013
+  v21|A|v21_A_C.7|claude-fable-5-2|S0|1 ok out=85 fr=end_turn $0.0019
+  v21|A|v21_A_C.8|claude-fable-5-2|S0|1 ok out=60 fr=end_turn $0.0014
+  v22|A|v22_A_A.1|claude-fable-5-2|S0|1 ok out=33 fr=end_turn $0.0008
+  v22|A|v22_A_A.2|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0007
+  v22|A|v22_A_A.3|claude-fable-5-2|S0|1 ok out=32 fr=end_turn $0.0008
+  v22|A|v22_A_A.4|claude-fable-5-2|S0|1 ok out=51 fr=end_turn $0.0012
+  v22|A|v22_A_A.5|claude-fable-5-2|S0|1 ok out=51 fr=end_turn $0.0012
+  v22|A|v22_A_A.6|claude-fable-5-2|S0|1 ok out=43 fr=end_turn $0.0010
+  v22|A|v22_A_A.7|claude-fable-5-2|S0|1 ok out=41 fr=end_turn $0.0010
+  v22|A|v22_A_B.1|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0007
+  v22|A|v22_A_B.2|claude-fable-5-2|S0|1 ok out=84 fr=end_turn $0.0018
+  v22|A|v22_A_B.3|claude-fable-5-2|S0|1 ok out=108 fr=end_turn $0.0023
+  v22|A|v22_A_B.4|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0007
+  v22|A|v22_A_B.5|claude-fable-5-2|S0|1 ok out=99 fr=end_turn $0.0021
+  v22|A|v22_A_C.1|claude-fable-5-2|S0|1 ok out=24 fr=end_turn $0.0006
+  v22|A|v22_A_C.2|claude-fable-5-2|S0|1 ok out=50 fr=end_turn $0.0011
+  v22|A|v22_A_C.3|claude-fable-5-2|S0|1 ok out=42 fr=end_turn $0.0010
+  v22|A|v22_A_C.4|claude-fable-5-2|S0|1 ok out=23 fr=end_turn $0.0006
+  v22|A|v22_A_C.5|claude-fable-5-2|S0|1 ok out=29 fr=end_turn $0.0007
+  v22|A|v22_A_C.6|claude-fable-5-2|S0|1 ok out=53 fr=end_turn $0.0012
+  v22|A|v22_A_C.7|claude-fable-5-2|S0|1 ok out=52 fr=end_turn $0.0012
+  v22|A|v22_A_D.1|claude-fable-5-2|S0|1 ok out=52 fr=end_turn $0.0012
+  v22|A|v22_A_D.2|claude-fable-5-2|S0|1 ok out=50 fr=end_turn $0.0012
+  v22|A|v22_A_D.3|claude-fable-5-2|S0|1 ok out=83 fr=end_turn $0.0018
+  v22|A|v22_A_D.4|claude-fable-5-2|S0|1 ok out=98 fr=end_turn $0.0021
+  v22|A|v22_A_D.5|claude-fable-5-2|S0|1 ok out=75 fr=end_turn $0.0016
+  v23|A|S01|claude-fable-5-2|S0|1 ok out=4211 fr=end_turn $0.0846
+  v23|A|S02|claude-fable-5-2|S0|1 ok out=4567 fr=end_turn $0.0917
+  v23|A|S03|claude-fable-5-2|S0|1 ok out=4987 fr=end_turn $0.1001
+  v23|A|S04|claude-fable-5-2|S0|1 ok out=4234 fr=end_turn $0.0850
+  v23|A|S05|claude-fable-5-2|S0|1 ok out=3486 fr=end_turn $0.0700
+  v23|A|S06|claude-fable-5-2|S0|1 ok out=4461 fr=end_turn $0.0895
+  v23|A|S07|claude-fable-5-2|S0|1 ok out=4475 fr=end_turn $0.0898
+  v23|A|S08|claude-fable-5-2|S0|1 ok out=4409 fr=end_turn $0.0885
+  v23|A|S09|claude-fable-5-2|S0|1 ok out=4559 fr=end_turn $0.0915
+  v23|A|S10|claude-fable-5-2|S0|1 ok out=3849 fr=end_turn $0.0773
+  v23|A|S11|claude-fable-5-2|S0|1 ok out=4270 fr=end_turn $0.0857
+  v23|A|S12|claude-fable-5-2|S0|1 ok out=4207 fr=end_turn $0.0845
+  v23|A|S13|claude-fable-5-2|S0|1 ok out=4204 fr=end_turn $0.0844
+  v23|A|S14|claude-fable-5-2|S0|1 ok out=4409 fr=end_turn $0.0885
+  v23|A|S15|claude-fable-5-2|S0|1 ok out=4111 fr=end_turn $0.0825
+  v23|A|S16|claude-fable-5-2|S0|1 ok out=3459 fr=end_turn $0.0695
+  v23|A|S17|claude-fable-5-2|S0|1 ok out=3591 fr=end_turn $0.0721
+  v23|A|S18|claude-fable-5-2|S0|1 ok out=4064 fr=end_turn $0.0816
+  v23|A|S19|claude-fable-5-2|S0|1 ok out=5225 fr=end_turn $0.1048
+  v23|A|S20|claude-fable-5-2|S0|1 ok out=4636 fr=end_turn $0.0930
+  v23|A|S21|claude-fable-5-2|S0|1 ok out=3768 fr=end_turn $0.0757
+  v23|A|S22|claude-fable-5-2|S0|1 ok out=4195 fr=end_turn $0.0842
+  v23|A|S23|claude-fable-5-2|S0|1 ok out=4404 fr=end_turn $0.0884
+  v23|A|S24|claude-fable-5-2|S0|1 ok out=3165 fr=end_turn $0.0636
+  v21|A|v21_A_A.8|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_B.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.3|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_B.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.4|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.4|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v21|A|v21_A_B.5|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.6|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_B.7|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.6|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.8|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v21|A|v21_A_C.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.7|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v21|A|v21_A_C.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_C.4|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_A.8|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.5|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v21|A|v21_A_C.6|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v20|A|v20_A_B.1|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.7|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v21|A|v21_A_C.8|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_B.2|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_A.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_A.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_B.3|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.4|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0006
+  v22|A|v22_A_A.5|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_B.4|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.6|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_A.7|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_B.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_B.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_B.3|gpt-6-astra|S0|1 ok out=16 fr=completed $0.0010
+  v20|A|v20_A_B.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_B.4|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_B.5|gpt-6-astra|S0|1 ok out=16 fr=completed $0.0010
+  v20|A|v20_A_B.6|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_C.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_B.7|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_C.4|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_C.5|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_B.8|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.6|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_C.1|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.7|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_D.1|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_D.2|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_C.2|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_D.3|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v22|A|v22_A_D.4|gpt-6-astra|S0|1 ok out=16 fr=completed $0.0010
+  v22|A|v22_A_D.5|gpt-6-astra|S0|1 ok out=6 fr=completed $0.0005
+  v20|A|v20_A_C.3|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_C.4|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_C.5|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_C.6|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_C.7|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v20|A|v20_A_C.8|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.1|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.2|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.3|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.4|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.6|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.7|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_A.8|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.1|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.2|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.3|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.4|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.6|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v23|A|S01|gpt-6-astra|S0|1 ok out=4167 fr=completed $0.2089
+  v21|A|v21_A_B.7|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_B.8|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.1|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.2|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.3|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.4|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.6|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.7|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v21|A|v21_A_C.8|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.1|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.2|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.3|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.4|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v23|A|S02|gpt-6-astra|S0|1 ok out=4029 fr=completed $0.2020
+  v22|A|v22_A_A.6|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_A.7|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_B.1|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_B.2|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_B.3|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_B.4|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_B.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.1|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.2|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.3|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.4|gemini-4-argon|S0|1 ok out=6 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.6|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_C.7|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_D.1|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_D.2|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_D.3|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v22|A|v22_A_D.4|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v23|A|S03|gpt-6-astra|S0|1 ok out=3229 fr=completed $0.1620
+  v22|A|v22_A_D.5|gemini-4-argon|S0|1 ok out=5 fr=FinishReason.STOP $0.0003
+  v23|A|S01|gemini-4-argon|S0|1 ok out=1751 fr=FinishReason.STOP $0.0353
+  v23|A|S02|gemini-4-argon|S0|1 ok out=2100 fr=FinishReason.STOP $0.0423
+  v23|A|S03|gemini-4-argon|S0|1 ok out=1907 fr=FinishReason.STOP $0.0385
+  v23|A|S04|gpt-6-astra|S0|1 ok out=3851 fr=completed $0.1931
+  v23|A|S04|gemini-4-argon|S0|1 ok out=1906 fr=FinishReason.STOP $0.0384
+  v23|A|S05|gemini-4-argon|S0|1 ok out=1727 fr=FinishReason.STOP $0.0348
+  v23|A|S05|gpt-6-astra|S0|1 ok out=3289 fr=completed $0.1650
+  v23|A|S06|gemini-4-argon|S0|1 ok out=1846 fr=FinishReason.STOP $0.0372
+  v23|A|S07|gemini-4-argon|S0|1 ok out=1944 fr=FinishReason.STOP $0.0392
+  v23|A|S08|gemini-4-argon|S0|1 ok out=1806 fr=FinishReason.STOP $0.0364
+  v23|A|S09|gemini-4-argon|S0|1 ok out=2013 fr=FinishReason.STOP $0.0406
+  v23|A|S06|gpt-6-astra|S0|1 ok out=3629 fr=completed $0.1820
+  v23|A|S10|gemini-4-argon|S0|1 ok out=1767 fr=FinishReason.STOP $0.0356
+  v23|A|S11|gemini-4-argon|S0|1 ok out=1742 fr=FinishReason.STOP $0.0352
+  v23|A|S12|gemini-4-argon|S0|1 ok out=1766 fr=FinishReason.STOP $0.0356
+  v23|A|S07|gpt-6-astra|S0|1 ok out=3836 fr=completed $0.1923
+  v23|A|S13|gemini-4-argon|S0|1 ok out=1788 fr=FinishReason.STOP $0.0361
+  v23|A|S14|gemini-4-argon|S0|1 ok out=2116 fr=FinishReason.STOP $0.0426
+  v23|A|S15|gemini-4-argon|S0|1 ok out=1818 fr=FinishReason.STOP $0.0367
+  v23|A|S08|gpt-6-astra|S0|1 ok out=3938 fr=completed $0.1974
+  v23|A|S16|gemini-4-argon|S0|1 ok out=1792 fr=FinishReason.STOP $0.0362
+  v23|A|S17|gemini-4-argon|S0|1 ok out=1837 fr=FinishReason.STOP $0.0370
+  v23|A|S18|gemini-4-argon|S0|1 ok out=1801 fr=FinishReason.STOP $0.0363
+  v23|A|S19|gemini-4-argon|S0|1 ok out=1928 fr=FinishReason.STOP $0.0389
+  v23|A|S09|gpt-6-astra|S0|1 ok out=4012 fr=completed $0.2011
+  v23|A|S20|gemini-4-argon|S0|1 ok out=2024 fr=FinishReason.STOP $0.0408
+  v23|A|S21|gemini-4-argon|S0|1 ok out=1811 fr=FinishReason.STOP $0.0365
+  v23|A|S22|gemini-4-argon|S0|1 ok out=2089 fr=FinishReason.STOP $0.0421
+  v23|A|S10|gpt-6-astra|S0|1 ok out=3707 fr=completed $0.1859
+  v23|A|S23|gemini-4-argon|S0|1 ok out=2072 fr=FinishReason.STOP $0.0418
+  v23|A|S24|gemini-4-argon|S0|1 ok out=1815 fr=FinishReason.STOP $0.0366
+  v23|A|S11|gpt-6-astra|S0|1 ok out=3784 fr=completed $0.1897
+  v23|A|S12|gpt-6-astra|S0|1 ok out=4085 fr=completed $0.2048
+  v23|A|S13|gpt-6-astra|S0|1 ok out=4519 fr=completed $0.2265
+  v23|A|S14|gpt-6-astra|S0|1 ok out=4017 fr=completed $0.2014
+  v23|A|S15|gpt-6-astra|S0|1 ok out=4132 fr=completed $0.2071
+  v23|A|S16|gpt-6-astra|S0|1 ok out=3623 fr=completed $0.1817
+  v23|A|S17|gpt-6-astra|S0|1 ok out=3711 fr=completed $0.1860
+  v23|A|S18|gpt-6-astra|S0|1 ok out=4344 fr=completed $0.2177
+  v23|A|S19|gpt-6-astra|S0|1 ok out=4532 fr=completed $0.2271
+  v23|A|S20|gpt-6-astra|S0|1 ok out=3811 fr=completed $0.1911
+  v23|A|S21|gpt-6-astra|S0|1 ok out=3144 fr=completed $0.1577
+  v23|A|S22|gpt-6-astra|S0|1 ok out=4166 fr=completed $0.2088
+  v23|A|S23|gpt-6-astra|S0|1 ok out=3912 fr=completed $0.1961
+  v23|A|S24|gpt-6-astra|S0|1 ok out=4052 fr=completed $0.2031
+block 5 ('B', 'S1', 1): 90 calls to send; {'actual_calls_usd': 16.3231, 'judge_reserve_usd': 2.5, 'spent_usd': 18.8231, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
+  v19|B|phase_b__q1_audiophile|gemini-4-argon|S1|1 ok out=1743 fr=FinishReason.STOP $0.0638 searches=2
+  v19|B|phase_b__q2_enthusiast|gemini-4-argon|S1|1 ok out=1295 fr=FinishReason.STOP $0.0268 searches=0
+  v19|B|phase_b__q1_audiophile|gpt-6-astra|S1|1 ok out=1452 fr=completed $0.3998 searches=2
+  v19|B|phase_b__q2_enthusiast|gpt-6-astra|S1|1 ok out=668 fr=completed $0.2629 searches=2
+  v19|B|phase_b__q3_reference|gemini-4-argon|S1|1 ok out=1219 fr=FinishReason.STOP $0.0253 searches=0
+  v19|B|phase_b__q3_reference|gpt-6-astra|S1|1 ok out=1097 fr=completed $0.4745 searches=2
+  v19|B|phase_b__q4_famous|gemini-4-argon|S1|1 ok out=1102 fr=FinishReason.STOP $0.0229 searches=0
+  v19|B|phase_b__q4_famous|gpt-6-astra|S1|1 ok out=578 fr=completed $0.2220 searches=1
+  v19|B|phase_b__q5_popular|gpt-6-astra|S1|1 ok out=339 fr=completed $0.1124 searches=1
+  v19|B|phase_b__q5_popular|gemini-4-argon|S1|1 ok out=990 fr=FinishReason.STOP $0.0207 searches=0
+  v19|B|phase_b__q6_iconic|gpt-6-astra|S1|1 ok out=770 fr=completed $0.2720 searches=2
+  v19|B|phase_b__q6_iconic|gemini-4-argon|S1|1 ok out=1159 fr=FinishReason.STOP $0.0241 searches=0
+  v20|B|q1|gpt-6-astra|S1|1 ok out=873 fr=completed $0.2766 searches=2
+  v20|B|q1|gemini-4-argon|S1|1 ok out=1180 fr=FinishReason.STOP $0.0245 searches=0
+  v19|B|phase_b__q1_audiophile|claude-fable-5-2|S1|1 ok out=3339 fr=end_turn $0.1814 searches=2
+  v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S1|1 ok out=3199 fr=end_turn $0.1772 searches=2
+  v19|B|phase_b__q3_reference|claude-fable-5-2|S1|1 ok out=2927 fr=end_turn $0.1732 searches=2
+  v19|B|phase_b__q4_famous|claude-fable-5-2|S1|1 ok out=584 fr=end_turn $0.0230 searches=0
+  v19|B|phase_b__q5_popular|claude-fable-5-2|S1|1 ok out=1454 fr=end_turn $0.1027 searches=1
+  v19|B|phase_b__q6_iconic|claude-fable-5-2|S1|1 ok out=2311 fr=end_turn $0.1220 searches=1
+  v20|B|q1|claude-fable-5-2|S1|1 ok out=3637 fr=end_turn $0.1434 searches=1
+  v20|B|q2|claude-fable-5-2|S1|1 ok out=2612 fr=end_turn $0.1212 searches=1
+  v20|B|q3|claude-fable-5-2|S1|1 ok out=2835 fr=end_turn $0.1690 searches=2
+  v20|B|q4|claude-fable-5-2|S1|1 ok out=2128 fr=end_turn $0.1520 searches=2
+  v20|B|q5|claude-fable-5-2|S1|1 ok out=3887 fr=end_turn $0.1913 searches=2
+  v20|B|q6|claude-fable-5-2|S1|1 ok out=3211 fr=end_turn $0.1325 searches=1
+  v21|B|q1|claude-fable-5-2|S1|1 ok out=3754 fr=end_turn $0.1903 searches=2
+  v21|B|q2|claude-fable-5-2|S1|1 ok out=2129 fr=end_turn $0.1126 searches=1
+  v21|B|q3|claude-fable-5-2|S1|1 ok out=3143 fr=end_turn $0.1755 searches=2
+  v21|B|q4|claude-fable-5-2|S1|1 ok out=2476 fr=end_turn $0.1603 searches=2
+  v21|B|q5|claude-fable-5-2|S1|1 ok out=2718 fr=end_turn $0.1231 searches=1
+  v21|B|q6|claude-fable-5-2|S1|1 ok out=2625 fr=end_turn $0.1210 searches=1
+  v22|B|q1|claude-fable-5-2|S1|1 ok out=3875 fr=end_turn $0.1919 searches=2
+  v22|B|q2|claude-fable-5-2|S1|1 ok out=2908 fr=end_turn $0.1711 searches=2
+  v22|B|q3|claude-fable-5-2|S1|1 ok out=4782 fr=end_turn $0.3425 searches=3
+  v22|B|q4|claude-fable-5-2|S1|1 ok out=597 fr=end_turn $0.0233 searches=0
+  v22|B|q5|claude-fable-5-2|S1|1 ok out=598 fr=end_turn $0.0234 searches=0
+  v22|B|q6|claude-fable-5-2|S1|1 ok out=649 fr=end_turn $0.0244 searches=0
+  v23|B|EA-1|claude-fable-5-2|S1|1 ok out=6702 fr=end_turn $0.3698 searches=5
+  v23|B|EA-2|claude-fable-5-2|S1|1 ok out=4986 fr=end_turn $0.2973 searches=4
+  v23|B|EA-3|claude-fable-5-2|S1|1 ok out=7928 fr=end_turn $0.5285 searches=5
+  v23|B|CC-1|claude-fable-5-2|S1|1 ok out=10868 fr=end_turn $0.5530 searches=5
+  v23|B|CC-2|claude-fable-5-2|S1|1 ok out=6773 fr=end_turn $0.5296 searches=5
+  v23|B|CC-3|claude-fable-5-2|S1|1 ok out=7637 fr=end_turn $0.3965 searches=5
+  v20|B|q2|gpt-6-astra|S1|1 ok out=377 fr=completed $0.1554 searches=1
+  v20|B|q2|gemini-4-argon|S1|1 ok out=1095 fr=FinishReason.STOP $0.0228 searches=0
+  v20|B|q3|gpt-6-astra|S1|1 ok out=1057 fr=completed $0.3374 searches=2
+  v20|B|q4|gpt-6-astra|S1|1 ok out=487 fr=completed $0.2551 searches=1
+  v20|B|q3|gemini-4-argon|S1|1 ok out=1153 fr=FinishReason.STOP $0.0240 searches=0
+  v20|B|q5|gpt-6-astra|S1|1 ok out=559 fr=completed $0.2575 searches=1
+  v20|B|q4|gemini-4-argon|S1|1 ok out=965 fr=FinishReason.STOP $0.0482 searches=2
+  v20|B|q6|gpt-6-astra|S1|1 ok out=527 fr=completed $0.2587 searches=2
+  v20|B|q5|gemini-4-argon|S1|1 ok out=1107 fr=FinishReason.STOP $0.0231 searches=0
+  v21|B|q1|gpt-6-astra|S1|1 ok out=1018 fr=completed $0.3337 searches=1
+  v20|B|q6|gemini-4-argon|S1|1 ok out=1137 fr=FinishReason.STOP $0.0237 searches=0
+  v21|B|q2|gpt-6-astra|S1|1 ok out=466 fr=completed $0.2537 searches=1
+  v21|B|q1|gemini-4-argon|S1|1 ok out=1167 fr=FinishReason.STOP $0.0243 searches=0
+  v21|B|q2|gemini-4-argon|S1|1 ok out=1036 fr=FinishReason.STOP $0.0216 searches=0
+  v21|B|q3|gpt-6-astra|S1|1 ok out=975 fr=completed $0.3752 searches=2
+  v21|B|q3|gemini-4-argon|S1|1 ok out=1409 fr=FinishReason.STOP $0.0291 searches=0
+  v21|B|q4|gpt-6-astra|S1|1 ok out=499 fr=completed $0.2548 searches=1
+  v21|B|q5|gpt-6-astra|S1|1 ok out=490 fr=completed $0.2563 searches=1
+  v21|B|q4|gemini-4-argon|S1|1 ok out=855 fr=FinishReason.STOP $0.0460 searches=2
+  v21|B|q6|gpt-6-astra|S1|1 ok out=577 fr=completed $0.2192 searches=2
+  v21|B|q5|gemini-4-argon|S1|1 ok out=1310 fr=FinishReason.STOP $0.0271 searches=0
+  v22|B|q1|gpt-6-astra|S1|1 ok out=807 fr=completed $0.2464 searches=2
+  v22|B|q2|gpt-6-astra|S1|1 ok out=627 fr=completed $0.2037 searches=1
+  v21|B|q6|gemini-4-argon|S1|1 ok out=1098 fr=FinishReason.STOP $0.0229 searches=0
+  v22|B|q1|gemini-4-argon|S1|1 ok out=1009 fr=FinishReason.STOP $0.0211 searches=0
+  v22|B|q3|gpt-6-astra|S1|1 ok out=1125 fr=completed $0.3978 searches=2
+  v22|B|q2|gemini-4-argon|S1|1 ok out=992 fr=FinishReason.STOP $0.0348 searches=1
+  v22|B|q4|gpt-6-astra|S1|1 ok out=491 fr=completed $0.0692 searches=0
+  v22|B|q5|gpt-6-astra|S1|1 ok out=246 fr=completed $0.1070 searches=1
+  v22|B|q3|gemini-4-argon|S1|1 ok out=1573 fr=FinishReason.STOP $0.0324 searches=0
+  v22|B|q6|gpt-6-astra|S1|1 ok out=603 fr=completed $0.0747 searches=0
+  v22|B|q4|gemini-4-argon|S1|1 ok out=1342 fr=FinishReason.STOP $0.0278 searches=0
+  v22|B|q5|gemini-4-argon|S1|1 ok out=928 fr=FinishReason.STOP $0.0195 searches=0
+  v22|B|q6|gemini-4-argon|S1|1 ok out=1388 fr=FinishReason.STOP $0.0287 searches=0
+  v23|B|EA-1|gemini-4-argon|S1|1 ok out=1579 fr=FinishReason.STOP $0.0327 searches=0
+  v23|B|EA-2|gemini-4-argon|S1|1 ok out=2846 fr=FinishReason.STOP $0.1419 searches=6
+  v23|B|EA-1|gpt-6-astra|S1|1 ok out=4288 fr=completed $1.7417 searches=16
+  v23|B|EA-3|gemini-4-argon|S1|1 ok out=2113 fr=FinishReason.STOP $0.0433 searches=0
+  v23|B|CC-1|gemini-4-argon|S1|1 ok out=1796 fr=FinishReason.STOP $0.0370 searches=0
+  v23|B|CC-2|gemini-4-argon|S1|1 ok out=1923 fr=FinishReason.STOP $0.0395 searches=0
+  v23|B|CC-3|gemini-4-argon|S1|1 ok out=2141 fr=FinishReason.STOP $0.0439 searches=0
+  v23|B|EA-2|gpt-6-astra|S1|1 ok out=3930 fr=completed $1.4476 searches=12
+  v23|B|EA-3|gpt-6-astra|S1|1 ok out=2647 fr=completed $0.9281 searches=7
+  v23|B|CC-1|gpt-6-astra|S1|1 ok out=1936 fr=completed $0.7949 searches=6
+  v23|B|CC-2|gpt-6-astra|S1|1 ok out=1904 fr=completed $0.6100 searches=4
+  v23|B|CC-3|gpt-6-astra|S1|1 ok out=2701 fr=completed $0.9342 searches=7
+block 6 ('B', 'S1', 2): 90 calls to send; {'actual_calls_usd': 35.902, 'judge_reserve_usd': 2.5, 'spent_usd': 38.402, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
+  v19|B|phase_b__q1_audiophile|gemini-4-argon|S1|2 ok out=1818 fr=FinishReason.STOP $0.0513 searches=1
+  v19|B|phase_b__q2_enthusiast|gemini-4-argon|S1|2 ok out=1442 fr=FinishReason.STOP $0.0298 searches=0
+  v19|B|phase_b__q1_audiophile|gpt-6-astra|S1|2 ok out=1524 fr=completed $0.4588 searches=4
+  v19|B|phase_b__q3_reference|gemini-4-argon|S1|2 ok out=1255 fr=FinishReason.STOP $0.0260 searches=0
+  v19|B|phase_b__q2_enthusiast|gpt-6-astra|S1|2 ok out=669 fr=completed $0.2261 searches=2
+  v19|B|phase_b__q4_famous|gemini-4-argon|S1|2 ok out=988 fr=FinishReason.STOP $0.0207 searches=0
+  v19|B|phase_b__q5_popular|gemini-4-argon|S1|2 ok out=907 fr=FinishReason.STOP $0.0191 searches=0
+  v19|B|phase_b__q3_reference|gpt-6-astra|S1|2 ok out=1217 fr=completed $0.3901 searches=3
+  v19|B|phase_b__q4_famous|gpt-6-astra|S1|2 ok out=336 fr=completed $0.1135 searches=1
+  v19|B|phase_b__q6_iconic|gemini-4-argon|S1|2 ok out=1037 fr=FinishReason.STOP $0.0216 searches=0
+  v20|B|q1|gemini-4-argon|S1|2 ok out=877 fr=FinishReason.STOP $0.0185 searches=0
+  v19|B|phase_b__q5_popular|gpt-6-astra|S1|2 ok out=410 fr=completed $0.1174 searches=1
+  v19|B|phase_b__q1_audiophile|claude-fable-5-2|S1|2 ok out=4662 fr=end_turn $0.2090 searches=2
+  v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S1|2 ok out=4036 fr=end_turn $0.1948 searches=2
+  v19|B|phase_b__q3_reference|claude-fable-5-2|S1|2 ok out=2464 fr=end_turn $0.1639 searches=2
+  v19|B|phase_b__q4_famous|claude-fable-5-2|S1|2 ok out=734 fr=end_turn $0.0260 searches=0
+  v19|B|phase_b__q5_popular|claude-fable-5-2|S1|2 ok out=1926 fr=end_turn $0.1092 searches=1
+  v19|B|phase_b__q6_iconic|claude-fable-5-2|S1|2 ok out=2110 fr=end_turn $0.1180 searches=1
+  v20|B|q1|claude-fable-5-2|S1|2 ok out=1955 fr=end_turn $0.1100 searches=1
+  v20|B|q2|claude-fable-5-2|S1|2 ok out=2543 fr=end_turn $0.1197 searches=1
+  v20|B|q3|claude-fable-5-2|S1|2 ok out=3365 fr=end_turn $0.1786 searches=2
+  v20|B|q4|claude-fable-5-2|S1|2 ok out=1910 fr=end_turn $0.1476 searches=2
+  v20|B|q5|claude-fable-5-2|S1|2 ok out=4464 fr=end_turn $0.2011 searches=2
+  v20|B|q6|claude-fable-5-2|S1|2 ok out=2445 fr=end_turn $0.1159 searches=1
+  v21|B|q1|claude-fable-5-2|S1|2 ok out=3726 fr=end_turn $0.1923 searches=2
+  v21|B|q2|claude-fable-5-2|S1|2 ok out=2272 fr=end_turn $0.1121 searches=1
+  v21|B|q3|claude-fable-5-2|S1|2 ok out=3004 fr=end_turn $0.1757 searches=2
+  v21|B|q4|claude-fable-5-2|S1|2 ok out=2625 fr=end_turn $0.1644 searches=2
+  v21|B|q5|claude-fable-5-2|S1|2 ok out=2927 fr=end_turn $0.1307 searches=1
+  v21|B|q6|claude-fable-5-2|S1|2 ok out=3857 fr=end_turn $0.1891 searches=2
+  v22|B|q1|claude-fable-5-2|S1|2 ok out=3372 fr=end_turn $0.1849 searches=2
+  v22|B|q2|claude-fable-5-2|S1|2 ok out=3997 fr=end_turn $0.1979 searches=2
+  v22|B|q3|claude-fable-5-2|S1|2 ok out=3926 fr=end_turn $0.3179 searches=3
+  v22|B|q4|claude-fable-5-2|S1|2 ok out=720 fr=end_turn $0.0258 searches=0
+  v22|B|q5|claude-fable-5-2|S1|2 ok out=691 fr=end_turn $0.0252 searches=0
+  v22|B|q6|claude-fable-5-2|S1|2 ok out=800 fr=end_turn $0.0274 searches=0
+  v23|B|EA-1|claude-fable-5-2|S1|2 ok out=6444 fr=end_turn $0.5078 searches=5
+  v23|B|EA-2|claude-fable-5-2|S1|2 ok out=6036 fr=end_turn $0.5111 searches=5
+  v23|B|EA-3|claude-fable-5-2|S1|2 ok out=5746 fr=end_turn $0.4722 searches=5
+  v23|B|CC-1|claude-fable-5-2|S1|2 ok out=7681 fr=end_turn $0.5052 searches=5
+  v23|B|CC-2|claude-fable-5-2|S1|2 ok out=4681 fr=end_turn $0.2908 searches=4
+  v23|B|CC-3|claude-fable-5-2|S1|2 ok out=6925 fr=end_turn $0.3810 searches=5
+  v20|B|q2|gemini-4-argon|S1|2 ok out=1028 fr=FinishReason.STOP $0.0215 searches=0
+  v19|B|phase_b__q6_iconic|gpt-6-astra|S1|2 ok out=750 fr=completed $0.2709 searches=2
+  v20|B|q3|gemini-4-argon|S1|2 ok out=1211 fr=FinishReason.STOP $0.0251 searches=0
+  v20|B|q1|gpt-6-astra|S1|2 ok out=919 fr=completed $0.2783 searches=2
+  v20|B|q4|gemini-4-argon|S1|2 ok out=1146 fr=FinishReason.STOP $0.0518 searches=2
+  v20|B|q2|gpt-6-astra|S1|2 ok out=466 fr=completed $0.2131 searches=1
+  v20|B|q5|gemini-4-argon|S1|2 ok out=1236 fr=FinishReason.STOP $0.0256 searches=0
+  v20|B|q3|gpt-6-astra|S1|2 ok out=1150 fr=completed $0.3431 searches=2
+  v20|B|q6|gemini-4-argon|S1|2 ok out=1119 fr=FinishReason.STOP $0.0233 searches=0
+  v20|B|q4|gpt-6-astra|S1|2 ok out=438 fr=completed $0.2326 searches=1
+  v20|B|q5|gpt-6-astra|S1|2 ok out=543 fr=completed $0.2193 searches=2
+  v21|B|q1|gemini-4-argon|S1|2 ok out=1291 fr=FinishReason.STOP $0.0267 searches=0
+  v20|B|q6|gpt-6-astra|S1|2 ok out=538 fr=completed $0.2587 searches=2
+  v21|B|q2|gemini-4-argon|S1|2 ok out=1135 fr=FinishReason.STOP $0.0236 searches=0
+  v21|B|q3|gemini-4-argon|S1|2 ok out=1538 fr=FinishReason.STOP $0.0317 searches=0
+  v21|B|q1|gpt-6-astra|S1|2 ok out=926 fr=completed $0.3726 searches=2
+  v21|B|q2|gpt-6-astra|S1|2 ok out=496 fr=completed $0.2547 searches=1
+  v21|B|q4|gemini-4-argon|S1|2 ok out=1086 fr=FinishReason.STOP $0.0506 searches=2
+  v21|B|q3|gpt-6-astra|S1|2 ok out=1016 fr=completed $0.2844 searches=2
+  v21|B|q5|gemini-4-argon|S1|2 ok out=1071 fr=FinishReason.STOP $0.0223 searches=0
+  v21|B|q4|gpt-6-astra|S1|2 ok out=468 fr=completed $0.2551 searches=1
+  v21|B|q6|gemini-4-argon|S1|2 ok out=970 fr=FinishReason.STOP $0.0203 searches=0
+  v21|B|q5|gpt-6-astra|S1|2 ok out=538 fr=completed $0.1647 searches=1
+  v21|B|q6|gpt-6-astra|S1|2 ok out=489 fr=completed $0.2556 searches=2
+  v22|B|q1|gemini-4-argon|S1|2 ok out=1133 fr=FinishReason.STOP $0.0236 searches=0
+  v22|B|q2|gemini-4-argon|S1|2 ok out=926 fr=FinishReason.STOP $0.0194 searches=0
+  v22|B|q1|gpt-6-astra|S1|2 ok out=812 fr=completed $0.2891 searches=2
+  v22|B|q2|gpt-6-astra|S1|2 ok out=528 fr=completed $0.2166 searches=2
+  v22|B|q3|gemini-4-argon|S1|2 ok out=1353 fr=FinishReason.STOP $0.0280 searches=0
+  v22|B|q4|gemini-4-argon|S1|2 ok out=1354 fr=FinishReason.STOP $0.0280 searches=0
+  v22|B|q3|gpt-6-astra|S1|2 ok out=1149 fr=completed $0.3602 searches=3
+  v22|B|q5|gemini-4-argon|S1|2 ok out=1076 fr=FinishReason.STOP $0.0225 searches=0
+  v22|B|q4|gpt-6-astra|S1|2 ok out=581 fr=completed $0.0736 searches=0
+  v22|B|q5|gpt-6-astra|S1|2 ok out=269 fr=completed $0.1103 searches=1
+  v22|B|q6|gemini-4-argon|S1|2 ok out=1389 fr=FinishReason.STOP $0.0287 searches=0
+  v22|B|q6|gpt-6-astra|S1|2 ok out=573 fr=completed $0.0732 searches=0
+  v23|B|EA-1|gemini-4-argon|S1|2 ok out=1964 fr=FinishReason.STOP $0.0404 searches=0
+  v23|B|EA-2|gemini-4-argon|S1|2 ok out=2626 fr=FinishReason.STOP $0.1515 searches=7
+  v23|B|EA-3|gemini-4-argon|S1|2 ok out=1753 fr=FinishReason.STOP $0.0361 searches=0
+  v23|B|EA-1|gpt-6-astra|S1|2 ok out=4057 fr=completed $1.5625 searches=14
+  v23|B|CC-1|gemini-4-argon|S1|2 ok out=2061 fr=FinishReason.STOP $0.0423 searches=0
+  v23|B|CC-2|gemini-4-argon|S1|2 ok out=1611 fr=FinishReason.STOP $0.0333 searches=0
+  v23|B|EA-2|gpt-6-astra|S1|2 ok out=3485 fr=completed $1.3306 searches=11
+  v23|B|CC-3|gemini-4-argon|S1|2 ok out=1798 fr=FinishReason.STOP $0.0370 searches=0
+  v23|B|EA-3|gpt-6-astra|S1|2 ok out=2734 fr=completed $0.7433 searches=5
+  v23|B|CC-1|gpt-6-astra|S1|2 ok out=2228 fr=completed $0.6213 searches=5
+  v23|B|CC-2|gpt-6-astra|S1|2 ok out=1764 fr=completed $0.5116 searches=4
+  v23|B|CC-3|gpt-6-astra|S1|2 ok out=2102 fr=completed $0.6198 searches=4
+block 7 ('B', 'S1', 3): 90 calls to send; {'actual_calls_usd': 54.2289, 'judge_reserve_usd': 2.5, 'spent_usd': 56.7289, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
+  v19|B|phase_b__q1_audiophile|gemini-4-argon|S1|3 ok out=1714 fr=FinishReason.STOP $0.0352 searches=0
+  v19|B|phase_b__q1_audiophile|gpt-6-astra|S1|3 ok out=1325 fr=completed $0.4827 searches=2
+  v19|B|phase_b__q2_enthusiast|gpt-6-astra|S1|3 ok out=620 fr=completed $0.2240 searches=2
+  v19|B|phase_b__q2_enthusiast|gemini-4-argon|S1|3 ok out=1291 fr=FinishReason.STOP $0.0267 searches=0
+  v19|B|phase_b__q3_reference|gpt-6-astra|S1|3 ok out=1015 fr=completed $0.2870 searches=2
+  v19|B|phase_b__q3_reference|gemini-4-argon|S1|3 ok out=1048 fr=FinishReason.STOP $0.0219 searches=0
+  v19|B|phase_b__q4_famous|gpt-6-astra|S1|3 ok out=356 fr=completed $0.1139 searches=1
+  v19|B|phase_b__q5_popular|gpt-6-astra|S1|3 ok out=419 fr=completed $0.1180 searches=1
+  v19|B|phase_b__q4_famous|gemini-4-argon|S1|3 ok out=1145 fr=FinishReason.STOP $0.0238 searches=0
+  v19|B|phase_b__q6_iconic|gpt-6-astra|S1|3 ok out=761 fr=completed $0.2297 searches=2
+  v19|B|phase_b__q5_popular|gemini-4-argon|S1|3 ok out=843 fr=FinishReason.STOP $0.0178 searches=0
+  v19|B|phase_b__q6_iconic|gemini-4-argon|S1|3 ok out=1018 fr=FinishReason.STOP $0.0213 searches=0
+  v20|B|q1|gpt-6-astra|S1|3 ok out=1007 fr=completed $0.2913 searches=2
+  v20|B|q2|gpt-6-astra|S1|3 ok out=472 fr=completed $0.1630 searches=1
+  v19|B|phase_b__q1_audiophile|claude-fable-5-2|S1|3 ok out=4066 fr=end_turn $0.1971 searches=2
+  v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S1|3 ok out=3251 fr=end_turn $0.1780 searches=2
+  v19|B|phase_b__q3_reference|claude-fable-5-2|S1|3 ok out=2287 fr=end_turn $0.1604 searches=2
+  v19|B|phase_b__q4_famous|claude-fable-5-2|S1|3 ok out=604 fr=end_turn $0.0234 searches=0
+  v19|B|phase_b__q5_popular|claude-fable-5-2|S1|3 ok out=2096 fr=end_turn $0.1125 searches=1
+  v19|B|phase_b__q6_iconic|claude-fable-5-2|S1|3 ok out=2212 fr=end_turn $0.1200 searches=1
+  v20|B|q1|claude-fable-5-2|S1|3 ok out=4200 fr=end_turn $0.1980 searches=2
+  v20|B|q2|claude-fable-5-2|S1|3 ok out=2511 fr=end_turn $0.1191 searches=1
+  v20|B|q3|claude-fable-5-2|S1|3 ok out=4084 fr=end_turn $0.1945 searches=2
+  v20|B|q4|claude-fable-5-2|S1|3 ok out=2414 fr=end_turn $0.1576 searches=2
+  v20|B|q5|claude-fable-5-2|S1|3 ok out=3478 fr=end_turn $0.1828 searches=2
+  v20|B|q6|claude-fable-5-2|S1|3 ok out=2695 fr=end_turn $0.1208 searches=1
+  v21|B|q1|claude-fable-5-2|S1|3 ok out=2697 fr=end_turn $0.1227 searches=1
+  v21|B|q2|claude-fable-5-2|S1|3 ok out=2320 fr=end_turn $0.1131 searches=1
+  v21|B|q3|claude-fable-5-2|S1|3 ok out=3245 fr=end_turn $0.1813 searches=2
+  v21|B|q4|claude-fable-5-2|S1|3 ok out=3636 fr=end_turn $0.1835 searches=2
+  v21|B|q5|claude-fable-5-2|S1|3 ok out=3824 fr=end_turn $0.1854 searches=2
+  v21|B|q6|claude-fable-5-2|S1|3 ok out=2841 fr=end_turn $0.1253 searches=1
+  v22|B|q1|claude-fable-5-2|S1|3 ok out=3399 fr=end_turn $0.1824 searches=2
+  v22|B|q2|claude-fable-5-2|S1|3 ok out=3525 fr=end_turn $0.1864 searches=2
+  v22|B|q3|claude-fable-5-2|S1|3 ok out=5895 fr=end_turn $0.3573 searches=3
+  v22|B|q4|claude-fable-5-2|S1|3 ok out=620 fr=end_turn $0.0238 searches=0
+  v22|B|q5|claude-fable-5-2|S1|3 ok out=700 fr=end_turn $0.0254 searches=0
+  v22|B|q6|claude-fable-5-2|S1|3 ok out=676 fr=end_turn $0.0249 searches=0
+  v23|B|EA-1|claude-fable-5-2|S1|3 ok out=4962 fr=end_turn $0.3330 searches=5
+  v23|B|EA-2|claude-fable-5-2|S1|3 ok out=4959 fr=end_turn $0.4921 searches=5
+  v23|B|EA-3|claude-fable-5-2|S1|3 ok out=7042 fr=end_turn $0.4920 searches=5
+  v23|B|CC-1|claude-fable-5-2|S1|3 ok out=5405 fr=end_turn $0.3046 searches=4
+  v23|B|CC-2|claude-fable-5-2|S1|3 ok out=6291 fr=end_turn $0.3733 searches=5
+  v23|B|CC-3|claude-fable-5-2|S1|3 ok out=8298 fr=end_turn $0.3615 searches=4
+  v20|B|q1|gemini-4-argon|S1|3 ok out=1197 fr=FinishReason.STOP $0.0249 searches=0
+  v20|B|q2|gemini-4-argon|S1|3 ok out=1095 fr=FinishReason.STOP $0.0228 searches=0
+  v20|B|q3|gpt-6-astra|S1|3 ok out=1158 fr=completed $0.4310 searches=4
+  v20|B|q3|gemini-4-argon|S1|3 ok out=1353 fr=FinishReason.STOP $0.0280 searches=0
+  v20|B|q4|gpt-6-astra|S1|3 ok out=583 fr=completed $0.2583 searches=1
+  v20|B|q4|gemini-4-argon|S1|3 ok out=1132 fr=FinishReason.STOP $0.0515 searches=2
+  v20|B|q5|gpt-6-astra|S1|3 ok out=574 fr=completed $0.2581 searches=2
+  v20|B|q6|gpt-6-astra|S1|3 ok out=480 fr=completed $0.2130 searches=2
+  v20|B|q5|gemini-4-argon|S1|3 ok out=1382 fr=FinishReason.STOP $0.0286 searches=0
+  v20|B|q6|gemini-4-argon|S1|3 ok out=1164 fr=FinishReason.STOP $0.0242 searches=0
+  v21|B|q1|gpt-6-astra|S1|3 ok out=947 fr=completed $0.3717 searches=2
+  v21|B|q2|gpt-6-astra|S1|3 ok out=430 fr=completed $0.2567 searches=2
+  v21|B|q1|gemini-4-argon|S1|3 ok out=1554 fr=FinishReason.STOP $0.0320 searches=0
+  v21|B|q2|gemini-4-argon|S1|3 ok out=971 fr=FinishReason.STOP $0.0203 searches=0
+  v21|B|q3|gpt-6-astra|S1|3 ok out=1239 fr=completed $0.4435 searches=3
+  v21|B|q3|gemini-4-argon|S1|3 ok out=1410 fr=FinishReason.STOP $0.0291 searches=0
+  v21|B|q4|gpt-6-astra|S1|3 ok out=437 fr=completed $0.2529 searches=1
+  v21|B|q5|gpt-6-astra|S1|3 ok out=422 fr=completed $0.1609 searches=1
+  v21|B|q6|gpt-6-astra|S1|3 ok out=546 fr=completed $0.2201 searches=2
+  v21|B|q4|gemini-4-argon|S1|3 ok out=1333 fr=FinishReason.STOP $0.0556 searches=2
+  v22|B|q1|gpt-6-astra|S1|3 ok out=787 fr=completed $0.2445 searches=2
+  v21|B|q5|gemini-4-argon|S1|3 ok out=1070 fr=FinishReason.STOP $0.0223 searches=0
+  v22|B|q2|gpt-6-astra|S1|3 ok out=610 fr=completed $0.2632 searches=2
+  v21|B|q6|gemini-4-argon|S1|3 ok out=1195 fr=FinishReason.STOP $0.0248 searches=0
+  v22|B|q3|gpt-6-astra|S1|3 ok out=838 fr=completed $0.1949 searches=1
+  v22|B|q1|gemini-4-argon|S1|3 ok out=1291 fr=FinishReason.STOP $0.0267 searches=0
+  v22|B|q4|gpt-6-astra|S1|3 ok out=427 fr=completed $0.0659 searches=0
+  v22|B|q5|gpt-6-astra|S1|3 ok out=258 fr=completed $0.1088 searches=1
+  v22|B|q6|gpt-6-astra|S1|3 ok out=642 fr=completed $0.0767 searches=0
+  v22|B|q2|gemini-4-argon|S1|3 ok out=981 fr=FinishReason.STOP $0.0485 searches=2
+  v22|B|q3|gemini-4-argon|S1|3 ok out=1410 fr=FinishReason.STOP $0.0571 searches=2
+  v22|B|q4|gemini-4-argon|S1|3 ok out=1179 fr=FinishReason.STOP $0.0245 searches=0
+  v22|B|q5|gemini-4-argon|S1|3 ok out=1049 fr=FinishReason.STOP $0.0219 searches=0
+  v22|B|q6|gemini-4-argon|S1|3 ok out=1351 fr=FinishReason.STOP $0.0280 searches=0
+  v23|B|EA-1|gpt-6-astra|S1|3 ok out=4106 fr=completed $1.4760 searches=12
+  v23|B|EA-1|gemini-4-argon|S1|3 ok out=1929 fr=FinishReason.STOP $0.0397 searches=0
+  v23|B|EA-2|gemini-4-argon|S1|3 ok out=2019 fr=FinishReason.STOP $0.0694 searches=2
+  v23|B|EA-3|gemini-4-argon|S1|3 ok out=1534 fr=FinishReason.STOP $0.0317 searches=0
+  v23|B|EA-2|gpt-6-astra|S1|3 ok out=4022 fr=completed $1.5394 searches=13
+  v23|B|CC-1|gemini-4-argon|S1|3 ok out=2298 fr=FinishReason.STOP $0.0470 searches=0
+  v23|B|CC-2|gemini-4-argon|S1|3 ok out=1551 fr=FinishReason.STOP $0.0321 searches=0
+  v23|B|CC-3|gemini-4-argon|S1|3 ok out=1945 fr=FinishReason.STOP $0.0399 searches=0
+  v23|B|EA-3|gpt-6-astra|S1|3 ok out=2684 fr=completed $1.0222 searches=6
+  v23|B|CC-1|gpt-6-astra|S1|3 ok out=2159 fr=completed $0.6694 searches=6
+  v23|B|CC-2|gpt-6-astra|S1|3 ok out=1779 fr=completed $0.6961 searches=6
+  v23|B|CC-3|gpt-6-astra|S1|3 ok out=2541 fr=completed $0.7311 searches=6
+result: done {'actual_calls_usd': 72.9024, 'judge_reserve_usd': 2.5, 'spent_usd': 75.4024, 'reserved_in_flight_usd': 0, 'pause_at_usd': 80.0, 'cap_usd': 100.0, 'approved_past_80': False, 'approved_projection': False, 'halted': None, 'halt_reason': None}
