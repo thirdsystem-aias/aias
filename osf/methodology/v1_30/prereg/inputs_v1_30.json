@@ -1,5 +1,5 @@
 {
-  "script": "inputs_v1_30.py (v1.30 DRAFT r0)",
+  "script": "inputs_v1_30.py (v1.30 DRAFT r1)",
   "blindness": "hashes and counts only; no value column read as a number; no rate, change, band, rank, transition or split computed",
   "inputs": [
     {
@@ -28,15 +28,6 @@
       "sha256": "792e14addb7ad1ef03a147ee16cee56e82cfecd58030d2e8e3cf3e3ea255af7f",
       "bytes": 25258,
       "label": "t4_brand_table_published"
-    },
-    {
-      "ref": "v0.42-scoring-locked",
-      "commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
-      "path": "osf/v42/v42_verdicts.json",
-      "blob": "e7a996dfb8065a6a9665a99291c671e2e404339d",
-      "sha256": "b5094ced5013315ca34d7d4a74a85d969f859f9707bc6bd3594334ee1fdb9f6e",
-      "bytes": 27884,
-      "label": "t4_verdicts_published"
     },
     {
       "ref": "b3eb526",
@@ -84,15 +75,6 @@
       "label": "t5_unit_table_published"
     },
     {
-      "ref": "v0.45-scoring-locked",
-      "commit": "2d83c30f772f499a3353234528c855964a765515",
-      "path": "osf/v45/v45_verdicts.json",
-      "blob": "0d9d4c8cc781adbe087833766bb9f61a3a480443",
-      "sha256": "0e76b956cb38799e7f7e6ff6bdaf2e9841b13783dc4f15da2a92f3277413b6ce",
-      "bytes": 29686,
-      "label": "t5_verdicts_published"
-    },
-    {
       "ref": "v0.45-scored",
       "commit": "f6827c7133c93acabc9494a278f553feff0d04aa",
       "path": "osf/v45/sensitivity/out/v45_unit_table_SQ.csv",
@@ -135,7 +117,61 @@
       "blob": "b4192c8e106e871579d77c91c0595bda354ecd11",
       "sha256": "68f1a2c3223c544ee988402e6c8b984996cb155bbe138c325ddc407dde0b4776",
       "bytes": 11213,
-      "label": "t5_DEVIATIONS"
+      "label": "t5_DEVIATIONS_record"
+    },
+    {
+      "ref": "v0.32-prereg-r2",
+      "commit": "7dbf2f2f82d12a4a97571b932630dc2f940c8460",
+      "path": "prereg/v0_32_cpc_version_stability_content.py",
+      "blob": "d33acad5b82746949b0d693f726773f3ee586f11",
+      "sha256": "8482785df13eabe82dd32118408642a1fa2f764ba49ae44bcddb9b6fcdecf072",
+      "bytes": 16675,
+      "label": "v032_prereg_content_r2"
+    },
+    {
+      "ref": "e28c456",
+      "commit": "e28c456932ad981b2a097fea1249b36aae73304d",
+      "path": "osf/v32/data/phase_a_A.csv",
+      "blob": "2ad9e773108ea28b3b8ade022debb0179f272dcc",
+      "sha256": "53c7144af93d88e1093e987d0da40b10137afd1e773156fe5b2ac91326d69cf1",
+      "bytes": 27874,
+      "label": "v032_phase_a_A"
+    },
+    {
+      "ref": "e28c456",
+      "commit": "e28c456932ad981b2a097fea1249b36aae73304d",
+      "path": "osf/v32/data/phase_a_B.csv",
+      "blob": "4c17a790c809b225c75479cad2f06bfaeddd6fc5",
+      "sha256": "0f3e87c0470b5900cfb4eae14e16c07e27410cf0a40c6f4b9fbfb8a660dc9c22",
+      "bytes": 27807,
+      "label": "v032_phase_a_B"
+    },
+    {
+      "ref": "e28c456",
+      "commit": "e28c456932ad981b2a097fea1249b36aae73304d",
+      "path": "osf/v32/data/phase_b_A.csv",
+      "blob": "8d5e57736a4cb753e8d83cedb03469e53f683dba",
+      "sha256": "65d88842d5e01c6af7357ee6a0e35ca5fd7cd8699ff57479f333867ea43302d9",
+      "bytes": 100641,
+      "label": "v032_phase_b_A"
+    },
+    {
+      "ref": "e28c456",
+      "commit": "e28c456932ad981b2a097fea1249b36aae73304d",
+      "path": "osf/v32/data/phase_b_B.csv",
+      "blob": "e2a867603bfd7dbe80e2674f0ec9546ef6c1dd29",
+      "sha256": "db9f1a90f5775c00f22880781b84c9c407a6f51ee2615e9d052d92fbb1fa7080",
+      "bytes": 101212,
+      "label": "v032_phase_b_B"
+    },
+    {
+      "ref": "e500894",
+      "commit": "e500894dde158a6568cbe4fc682e8bcf92b4a116",
+      "path": "osf/v32/v32_verdicts.json",
+      "blob": "a7ba78ebe240e1b31302eccc3cbf04a6f8d59377",
+      "sha256": "d8591fb8f16a391e3f2584b78b5a042293699898f0644c9e6545d17a7e33620b",
+      "bytes": 9706,
+      "label": "v032_verdicts_gate_G8_only"
     },
     {
       "ref": "v0.42-scoring-locked",
@@ -318,20 +354,6 @@
       "label": "t5_coded_SQ_v23"
     }
   ],
-  "on_disk_records": [
-    {
-      "label": "coding_note_v41_2026_11_25",
-      "path": "_worktrees/_runner_tmp/r1125/stage_note_v41/CODING_NOTE_2026-11-25.md",
-      "present": true,
-      "sha256": "1a099e186c8f8f019936abd516cbda3c1bcc5b7004da3a23be4dfebddb6f4acf"
-    },
-    {
-      "label": "coding_note_v20_2026_11_25",
-      "path": "_worktrees/_runner_tmp/r1125/stage_note_v20/CODING_NOTE_2026-11-25.md",
-      "present": true,
-      "sha256": "5e34b35245c06bd3e222c1e6fa15a1b4be91cbb5dfceb5d6f1631f1dfe6e2aa0"
-    }
-  ],
   "tie_errata_drafts": {
     "ref": "0874027",
     "files": [
@@ -361,6 +383,94 @@
       }
     ]
   },
+  "on_disk_records": [
+    {
+      "label": "coding_note_v41_2026_11_25",
+      "path": "_worktrees/_runner_tmp/r1125/stage_note_v41/CODING_NOTE_2026-11-25.md",
+      "present": true,
+      "sha256": "1a099e186c8f8f019936abd516cbda3c1bcc5b7004da3a23be4dfebddb6f4acf"
+    },
+    {
+      "label": "coding_note_v20_2026_11_25",
+      "path": "_worktrees/_runner_tmp/r1125/stage_note_v20/CODING_NOTE_2026-11-25.md",
+      "present": true,
+      "sha256": "5e34b35245c06bd3e222c1e6fa15a1b4be91cbb5dfceb5d6f1631f1dfe6e2aa0"
+    }
+  ],
+  "imported": [
+    {
+      "file": "prereg/imported/v42_brand_table_corrected_2026-11-25.csv",
+      "sha256": "de8559cbe21db91e8922337c7ab5bdfaa7d1d2325f6bbe0870e6abcd812a5c4d",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v42_ERRATUM_2026-11-25.md",
+      "sha256": "786f23c42240a5c3aa27805aa6a22d4ae58739a478ea5cb0e1a41d1f45dd3d40",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v32_phase_a_A.csv",
+      "sha256": "53c7144af93d88e1093e987d0da40b10137afd1e773156fe5b2ac91326d69cf1",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v32_phase_a_B.csv",
+      "sha256": "0f3e87c0470b5900cfb4eae14e16c07e27410cf0a40c6f4b9fbfb8a660dc9c22",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v32_phase_b_A.csv",
+      "sha256": "65d88842d5e01c6af7357ee6a0e35ca5fd7cd8699ff57479f333867ea43302d9",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v32_phase_b_B.csv",
+      "sha256": "db9f1a90f5775c00f22880781b84c9c407a6f51ee2615e9d052d92fbb1fa7080",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v32_verdicts.json",
+      "sha256": "d8591fb8f16a391e3f2584b78b5a042293699898f0644c9e6545d17a7e33620b",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v41_paper_ERRATUM_2026-11-30_DRAFT.md",
+      "sha256": "ac116299c63150399b9a1764fc030919cdde338f6cf1f0083d95686fce04aefc",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v1_8_ERRATUM_TIES_2026-11-30_DRAFT.md",
+      "sha256": "bff22d0827c093604b61b613ac91c80697dc83760155d9cc944115be32b04511",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/corrections_log_rows_12-17_DRAFT.md",
+      "sha256": "66a8e5f682baced65d3cbc9fe59c5739c71263060e343e26229849745429191f",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v41_CODING_NOTE_2026-11-25.md",
+      "sha256": "1a099e186c8f8f019936abd516cbda3c1bcc5b7004da3a23be4dfebddb6f4acf",
+      "present": true,
+      "equals_source": true
+    },
+    {
+      "file": "prereg/imported/v20_CODING_NOTE_2026-11-25.md",
+      "sha256": "5e34b35245c06bd3e222c1e6fa15a1b4be91cbb5dfceb5d6f1631f1dfe6e2aa0",
+      "present": true,
+      "equals_source": true
+    }
+  ],
   "counts": {
     "three_wave_table": {
       "rows": 336,
@@ -404,9 +514,12 @@
         }
       }
     },
-    "brands_in_more_than_one_substrate": [
-      "Rare Beauty"
-    ],
+    "brands_in_more_than_one_substrate": {
+      "Rare Beauty": [
+        "20",
+        "21"
+      ]
+    },
     "t4_brand_table_published": {
       "rows": 112,
       "units": 112,
@@ -1026,24 +1139,111 @@
           6
         ]
       }
+    },
+    "v032": {
+      "phase_a_A": {
+        "rows": 144,
+        "columns": [
+          "arm",
+          "brand",
+          "cascade_order",
+          "cell",
+          "latency_ms",
+          "model_id",
+          "probe_text",
+          "recognized",
+          "resolved_version",
+          "response_text",
+          "slot",
+          "timestamp"
+        ],
+        "distinct_slot": 6,
+        "distinct_model_id": 6,
+        "distinct_brand": 24,
+        "distinct_arm": 1
+      },
+      "phase_b_A": {
+        "rows": 36,
+        "columns": [
+          "arm",
+          "channel",
+          "frame_id",
+          "frame_text",
+          "latency_ms",
+          "model_id",
+          "resolved_version",
+          "response_text",
+          "slot",
+          "timestamp"
+        ],
+        "distinct_slot": 6,
+        "distinct_model_id": 6,
+        "distinct_frame_id": 6,
+        "distinct_arm": 1,
+        "answers_per_slot": [
+          6
+        ],
+        "answers_per_frame": [
+          6
+        ]
+      },
+      "phase_a_B": {
+        "rows": 144,
+        "columns": [
+          "arm",
+          "brand",
+          "cascade_order",
+          "cell",
+          "latency_ms",
+          "model_id",
+          "probe_text",
+          "recognized",
+          "resolved_version",
+          "response_text",
+          "slot",
+          "timestamp"
+        ],
+        "distinct_slot": 6,
+        "distinct_model_id": 6,
+        "distinct_brand": 24,
+        "distinct_arm": 1
+      },
+      "phase_b_B": {
+        "rows": 36,
+        "columns": [
+          "arm",
+          "channel",
+          "frame_id",
+          "frame_text",
+          "latency_ms",
+          "model_id",
+          "resolved_version",
+          "response_text",
+          "slot",
+          "timestamp"
+        ],
+        "distinct_slot": 6,
+        "distinct_model_id": 6,
+        "distinct_frame_id": 6,
+        "distinct_arm": 1,
+        "answers_per_slot": [
+          6
+        ],
+        "answers_per_frame": [
+          6
+        ]
+      },
+      "registry_units": 24
     }
   },
   "checks": {
-    "t4_brand_table_published_units_equal_t1": true,
-    "t4_brand_table_published_units_missing_vs_t1": [],
-    "t4_brand_table_published_units_extra_vs_t1": [],
-    "t4_brand_table_corrected_units_equal_t1": true,
-    "t4_brand_table_corrected_units_missing_vs_t1": [],
-    "t4_brand_table_corrected_units_extra_vs_t1": [],
-    "t5_unit_table_published_units_equal_t1": true,
-    "t5_unit_table_published_units_missing_vs_t1": [],
-    "t5_unit_table_published_units_extra_vs_t1": [],
-    "t5_unit_table_SQ_units_equal_t1": true,
-    "t5_unit_table_SQ_units_missing_vs_t1": [],
-    "t5_unit_table_SQ_units_extra_vs_t1": [],
     "three_wave_t1_units_equal_t1": true,
     "three_wave_t2_units_equal_t1": true,
     "three_wave_t3_units_equal_t1": true,
+    "t4_brand_table_published_units_equal_t1": true,
+    "t4_brand_table_corrected_units_equal_t1": true,
+    "t5_unit_table_published_units_equal_t1": true,
+    "t5_unit_table_SQ_units_equal_t1": true,
     "t4_coded_published_v19_brands_equal_t1": true,
     "t4_coded_SQ_v19_brands_equal_t1": true,
     "t4_coded_SQ_v19_same_cells_as_published": true,
@@ -1073,6 +1273,10 @@
     "t4_coded_SQ_v23_same_cells_as_published": true,
     "t5_coded_published_v23_brands_equal_t1": true,
     "t5_coded_SQ_v23_brands_equal_t1": true,
-    "t5_coded_SQ_v23_same_cells_as_published": true
+    "t5_coded_SQ_v23_same_cells_as_published": true,
+    "v032_units_equal_omnibus_v0_22": true,
+    "v032_phase_b_36_answers_per_arm": true,
+    "v032_phase_b_6_answers_per_slot": true,
+    "imported_copies_present_and_equal": true
   }
 }
