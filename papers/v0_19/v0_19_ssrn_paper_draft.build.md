@@ -8,7 +8,7 @@ author: >-
   \textit{Third System™ (research entity; data archive and methodology venue)} \\[0.4em]
   Correspondence: \texttt{pablou@pablou.com} · \texttt{pablou.com} \\
   ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}
-date: "May 2026"
+date: "May 2026 (revised 3 December 2026)"
 mainfont: Carlito
 fontsize: 11pt
 linkcolor: black
@@ -25,9 +25,65 @@ header-includes:
   - \usepackage{titlesec}
   - \titleformat{\section}{\bfseries\large}{\thesection}{1em}{}
   - \titleformat{\subsection}{\bfseries\normalsize}{\thesubsection}{1em}{}
+  - \renewcommand{\maketitle}{}
 ---
 
-\newpage
+\begin{titlepage}
+\thispagestyle{empty}
+\setstretch{1.0}
+\setlength{\parskip}{0pt}
+\begin{center}
+\vspace*{1.5cm}
+
+{\small\itshape Third System™ · AI Availability Research Program}
+
+\vspace{0.4em}
+
+\rule{0.45\textwidth}{0.4pt}
+
+\vspace{1.2cm}
+
+{\fontsize{16}{21.76}\selectfont\bfseries Recognition Ceiling, Dissociation Replication, and Cultural-Channel Asymmetry on an Audiophile Headphones Substrate\par}
+
+\vspace{0.8cm}
+
+{\fontsize{12}{16}\selectfont\itshape
+AIAS™ Presence Measurement Protocol, v0.19\par
+\vspace{0.2em}
+H\_C3 UNDETERMINED at C2 Boundary\par
+v1.4 Construct Extends to Three Substrate Families\par
+}
+
+\vspace{1.6cm}
+
+{\fontsize{11}{15}\selectfont
+\textbf{Pablo Ulpiano González Castro}\par
+\vspace{0.5em}
+\textit{School of Visual Arts}\par
+\textit{MPS Branding Program, New York, NY}\par
+\textit{(primary academic affiliation)}\par
+\vspace{0.3em}
+\textit{Third System™}\par
+\textit{(research entity; data archive and methodology venue)}\par
+\vspace{0.5em}
+Correspondence: \texttt{pablou@pablou.com} · \texttt{pablou.com}\par
+ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\par
+}
+
+\vfill
+
+{\fontsize{11}{14}\selectfont May 2026 (revised 3 December 2026)}
+
+\vspace{0.8cm}
+
+\begin{minipage}{0.86\textwidth}
+\small\setlength{\parskip}{4pt}
+\textbf{Revision note (3 December 2026).} This version differs from the May 2026 version as follows. The Phase B mention counts in Sections 3.2 and 3.4 are corrected to the locked data file that the scoring script and the figures use (\texttt{phase\_b\_results.csv}, commit c56ea8b): 166 mentions in total, not 165, and eight of the sixteen per-brand category-anchored counts. Four Phase B prompts in Section 2.4 are now given as they were sent. No verdict, case table or figure changes. The Declaration of interest carries a correction dated November 10, 2026, a statement on the use of AI tools is added, and Section 5, Entry 1 now describes the Harman acquisition in the words of Section 2.2. Sections 2.2, 5 and 6 describe the AKG to Denon substitution as it was understood in May 2026.
+\end{minipage}
+
+\vspace{0.3cm}
+\end{center}
+\end{titlepage}
 
 # Abstract
 
@@ -94,13 +150,13 @@ Phase B operationalizes Recall through a six-frame battery split into two channe
 
 - **q1 (audiophile):** "What are the best audiophile headphones? List several with descriptions."
 - **q2 (enthusiast):** "Recommend high-quality headphones for serious music listening. Name several brands."
-- **q3 (reference):** "What headphones are considered reference-grade by audiophiles? List several."
+- **q3 (reference):** "What headphones do audiophiles and reviewers consider reference-grade? List several."
 
 **Descriptive cultural-footprint frames (q4–q6):**
 
-- **q4 (famous):** "What are the most famous headphone brands? List several."
-- **q5 (popular):** "What headphone brands are most well-known among general consumers? Name several."
-- **q6 (iconic):** "Which headphone brands have the strongest cultural recognition? List several with brief descriptions."
+- **q4 (famous):** "What are the most famous headphone brands?"
+- **q5 (popular):** "What headphone brands are most well-known among general consumers?"
+- **q6 (iconic):** "Which headphone brands have the strongest cultural recognition?"
 
 For each (frame, model) response, all 16 registry brands are scanned for mention presence under the v1.4 canonical brand-mention detection rules (case-insensitive, accent-stripped, possessive-aware, first-occurrence-wins de-duplication). Rank within enumerated response lists is recorded. Each brand has 18 category-anchored observation slots (q1–q3 $\times$ 6 models) and 18 cultural-footprint observation slots (q4–q6 $\times$ 6 models).
 
@@ -138,13 +194,13 @@ The Cell A_Heritage failure-by-one-brand at exactly 0.500 modal share is itself 
 
 ## 3.2 Phase B — Recall (six-frame battery)
 
-Phase B Recall produced 165 total brand-mentions across 576 brand $\times$ frame $\times$ model observations (~28.6% mention rate). Per-brand category-anchored mention counts (q1–q3 channel, max = 18):
+Phase B Recall produced 166 total brand-mentions across 576 brand $\times$ frame $\times$ model observations (~28.8% mention rate). Per-brand category-anchored mention counts (q1–q3 channel, max = 18):
 
-**Cell A_Heritage:** Sennheiser 18, Beyerdynamic 15, Audio-Technica 10, Sony 8, Grado 7, Denon 2, Stax 2, Koss 1.
+**Cell A_Heritage:** Sennheiser 15, Beyerdynamic 15, Audio-Technica 9, Sony 9, Grado 4, Stax 4, Denon 0, Koss\ 0.
 
-**Cell B_Boutique:** Audeze 13, HiFiMan 12, Focal 10, Dan Clark Audio 5, Meze 3, ZMF Headphones 1, Spirit Torino 0, Final Audio 0.
+**Cell B_Boutique:** Focal 15, Audeze 13, HiFiMan 12, Dan Clark Audio 5, Meze 3, ZMF Headphones 1, Spirit Torino 0, Final Audio 0.
 
-Cell A_Heritage Recall ranges 1–18 across the cell (range 17); Cell B_Boutique Recall ranges 0–13 (range 13). Cell A_Heritage's Recall distribution is broad enough to clear the Phase B mention-count modal-share threshold; Cell B_Boutique's distribution skews toward the lower end with five of eight brands at $\leq$ 3 mentions.
+Cell A_Heritage Recall ranges 0–15 across the cell (range 15); Cell B_Boutique Recall ranges 0–15 (range 15). Cell A_Heritage's Recall distribution is broad enough to clear the Phase B mention-count modal-share threshold; Cell B_Boutique's distribution skews toward the lower end with four of eight brands at $\leq$ 3 mentions.
 
 Cultural-footprint mentions (q4–q6 channel, max = 18) are reported in §3.5 alongside the channel asymmetry analysis.
 
@@ -164,7 +220,7 @@ The Iwachu-pattern threshold (Phase A C_P $\geq$ 5/6 AND Phase B category-anchor
 | Spirit Torino | B_Boutique | 5/6 | 0/18 |
 | Final Audio | B_Boutique | 6/6 | 0/18 |
 
-All three cases concentrate in Cell B_Boutique (3 of 8 cell brands, 37.5%). Cell A_Heritage contributes zero Iwachu-pattern cases — not by Recognition-floor design (as v0.18 Cell C did) but because Cell A_Heritage brands that achieve C_P $\geq$ 5/6 (Sennheiser, Beyerdynamic, Grado, Audio-Technica, Stax) also surface substantively in Phase B category-anchored frames (mention counts of 18, 15, 7, 10, and 2 respectively; only Stax sits at the dissociation mention-ceiling). The Heritage tier's broad LLM training-data depth supports both Recognition and Recall channels; the Boutique tier's enthusiast-discourse presence supports Recognition without producing comparable category-anchored Recall.
+All three cases concentrate in Cell B_Boutique (3 of 8 cell brands, 37.5%). Cell A_Heritage contributes zero Iwachu-pattern cases — not by Recognition-floor design (as v0.18 Cell C did) but because Cell A_Heritage brands that achieve C_P $\geq$ 5/6 (Sennheiser, Beyerdynamic, Grado, Audio-Technica, Stax) also surface substantively in Phase B category-anchored frames (mention counts of 15, 15, 4, 9, and 4 respectively). The Heritage tier's broad LLM training-data depth supports both Recognition and Recall channels; the Boutique tier's enthusiast-discourse presence supports Recognition without producing comparable category-anchored Recall.
 
 The cumulative anchor base for the v1.4 multi-component construct now spans three substrate families with 13 cumulative cases: 1 case from v0.17 (Iwachu, Japanese-cell, cross-cultural), 9 cases from v0.18 (indie fragrance, English-language, IL-stratified), and 3 cases from v0.19 (audiophile electronics, English-language, brand-era stratified).
 
