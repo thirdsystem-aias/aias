@@ -314,7 +314,8 @@ def fig_05(X, out):
                 f"Average against Presence: {X.v('pv.comp.rho_AP')}; pre-set limit {X.v('pv.k2_max')}", h)
     ax = fig.add_axes([0.30, 0.55 / h + 0.08, 0.62, 1 - (0.55 / h + 0.08) - 0.95 / h])
     ax.axvline(k2, color=GREY, lw=0.8, ls=(0, (3, 2)), zorder=1)
-    ax.text(k2 - 0.015, n - 0.35, f"pre-set limit {num(k2)}", fontsize=6.6, color=GREY, ha="right", va="bottom")
+    # clear of the dashed limit line (it touched the line in the Dec 02 pre-build check)
+    ax.text(k2 - 0.04, n - 0.35, f"pre-set limit {num(k2)}", fontsize=6.6, color=GREY, ha="right", va="bottom")
     ax.axvline(0, color=LIGHT, lw=0.6, zorder=1)
     for i, (lab, rho, main) in enumerate(rows):
         y = n - 1 - i

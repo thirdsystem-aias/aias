@@ -118,7 +118,17 @@ def r2m(x):
     return r2(x).replace("-", "−")
 
 
-FORMATS = {f.__name__: f for f in (r3, r2, r2m, sr3, p4, pct0, i0, f1, sf1)}
+def r3m(x):
+    """r3 with a typographic minus (paper text and tables)."""
+    return r3(x).replace("-", "−")
+
+
+def f1m(x):
+    """f1 with a typographic minus (paper text and tables)."""
+    return f1(x).replace("-", "−")
+
+
+FORMATS = {f.__name__: f for f in (r3, r2, r2m, r3m, sr3, p4, pct0, i0, f1, f1m, sf1)}
 
 
 def d_len(x):

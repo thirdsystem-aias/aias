@@ -374,10 +374,10 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
     val.word("PROV_NOTE_SENTENCE", "The fixed wording says “provisional parts”. " + pn, ["results", "K"])
     pc = (st.get("S_tests") or {}).get("PxC")
     if pc is not None:
-        put_or(val, "HPC_RHO", "results", ["structure", "S_tests", "PxC", "rho"], VV.r3)
+        put_or(val, "HPC_RHO", "results", ["structure", "S_tests", "PxC", "rho"], VV.r3m)
         val.put("HPC_N", "results", ["structure", "S_tests", "PxC", "n"], VV.i0)
-        put_or(val, "HPC_LO", "results", ["structure", "S_tests", "PxC", "ci90", 0], VV.r3)
-        put_or(val, "HPC_HI", "results", ["structure", "S_tests", "PxC", "ci90", 1], VV.r3)
+        put_or(val, "HPC_LO", "results", ["structure", "S_tests", "PxC", "ci90", 0], VV.r3m)
+        put_or(val, "HPC_HI", "results", ["structure", "S_tests", "PxC", "ci90", 1], VV.r3m)
         val.word("HPC_V", st["H_PC_N3"], ["results", "structure", "H_PC_N3"])
     hpc = st.get("H_PC_N3")
     w1 = {"CONFIRMED": "Presence and Consistency stay separable on the newest models.",
@@ -418,7 +418,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
         for key, t in st["S_tests"].items():
             if t["verdict"] == "FALSIFIED":
                 a, b = t["pair"]
-                r = val.put(f"OVL_{key}", "results", ["structure", "S_tests", key, "rho"], VV.r3)
+                r = val.put(f"OVL_{key}", "results", ["structure", "S_tests", key, "rho"], VV.r3m)
                 bits.append(f"{VV.NAME[b]} overlaps {VV.NAME[a]} (ρ = {r})")
         for m in K[1:]:
             if st["status"][m] == "PARTLY DISTINCT":
@@ -476,7 +476,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                 if rho is None:
                     continue
                 raw.append(abs(float(rho)))
-                r = val.put(f"LEG_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r3)
+                r = val.put(f"LEG_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r3m)
                 rr.append(val.put(f"LEGR_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r2m)
                           + (f" with {cond}" if cond else ""))
                 rs.append(r + (f" ({cond})" if cond else ""))
@@ -489,7 +489,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                 # n printed for a single leg; with two or three legs the sentence names the statistics only
                 t += f", {sym} = {VV.joinand(rs)}" + (f", $n$ = {VV.joinand(ns)}" if ns and len(legs_m) == 1 else "")
             S_ = scorer()
-            bar = (f"under the {VV.r2(stab_bar)} stability bar" if (kind == "stab" and m == "R" and stab_bar)
+            bar = (f"under the {VV.r2m(stab_bar)} stability bar" if (kind == "stab" and m == "R" and stab_bar)
                    else "between the two bars" if (kind == "sep" and raw and all(
                        S_.SEP_CONF < x < S_.SEP_FALS for x in raw)) else "")
             if bar and kind == "stab":
@@ -623,7 +623,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
         for x, t in st["I_tests"].items():
             pk = ["structure", "I_tests", x]
             rows.append([VV.NAME[x], names(t.get("predecessors") or []), cl.f("results", pk + ["n"], VV.i0),
-                         cl.f("results", pk + ["R2"], VV.r3), cl.f("results", pk + ["R_adj"], VV.r3),
+                         cl.f("results", pk + ["R2"], VV.r3m), cl.f("results", pk + ["R_adj"], VV.r3m),
                          cl.f("results", pk + ["p_perm"], VV.p4), t["verdict"] + (" (exploratory)" if t.get("label") else "")])
         val.table("TABLE_I", md_table(["Part", "Earlier members", "$n$", "$R^2$", "$R_{\\text{adj}}$", "$p$", "Verdict"],
                                       rows, ["l", "l", "r", "r", "r", "r", "l"]), cl.cells)
@@ -647,8 +647,8 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
         h1 = (src["components"].get("v1.14") or {}).get("H1_Sep_Presence") or {}
         if states["R"] == "MARGINAL" and pr and pr.get("rho") is not None and h1.get("rho") is not None:
             flags["R_LEG_NOTE"] = True
-            a = val.put("RLN_PREVIEW_RHO", "results", ["structure", "descriptive_marginal_pairs", "PxR", "rho"], VV.r3)
-            b = val.put("RLN_V114_RHO", "components", ["v1.14", "H1_Sep_Presence", "rho"], VV.r3)
+            a = val.put("RLN_PREVIEW_RHO", "results", ["structure", "descriptive_marginal_pairs", "PxR", "rho"], VV.r3m)
+            b = val.put("RLN_V114_RHO", "components", ["v1.14", "H1_Sep_Presence", "rho"], VV.r3m)
             bn = val.put("RLN_V114_N", "components", ["v1.14", "H1_Sep_Presence", "n"], VV.i0)
             same = abs(float(pr["rho"]) - float(h1["rho"])) <= scorer().PARITY_TOL and pr.get("n") == h1.get("n")
             if same:
@@ -666,11 +666,11 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
         cc = st.get("composite_check") or {}
         if cc:
             P = ["structure", "composite_check"]
-            r = put_or(val, "CC_RHO", "results", P + ["rho_A_P"], VV.r3)
-            da = put_or(val, "CC_DA", "results", P + ["K3_dA"], VV.f1)
-            dp = put_or(val, "CC_DP5", "results", P + ["K3_dP_plus_5"], VV.f1)
+            r = put_or(val, "CC_RHO", "results", P + ["rho_A_P"], VV.r3m)
+            da = put_or(val, "CC_DA", "results", P + ["K3_dA"], VV.f1m)
+            dp = put_or(val, "CC_DP5", "results", P + ["K3_dP_plus_5"], VV.f1m)
             fn = val.put("CC_FLOOR_N", "results", P + ["floor_set", "n"], VV.i0)
-            fr = put_or(val, "CC_FLOOR_RHO", "results", P + ["floor_set", "rho_A_P"], VV.r3)
+            fr = put_or(val, "CC_FLOOR_RHO", "results", P + ["floor_set", "rho_A_P"], VV.r3m)
             yes = lambda b: "passes" if b else "does not pass"  # noqa: E731
             allp = cc.get("K1_passes") and cc.get("K2_passes") and cc.get("K3_passes")
             val.word("COMPOSITE_SENTENCE",
@@ -684,13 +684,13 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
             val.word("COMPOSITE_SENTENCE", "The composite check was not computed.", ["results", "structure"])
         d3 = V["descriptives"]["D3_dimensions"]
         if "participation_ratio" in d3:
-            pr = val.put("D3_PR", "results", ["descriptives", "D3_dimensions", "participation_ratio"], VV.r2)
+            pr = val.put("D3_PR", "results", ["descriptives", "D3_dimensions", "participation_ratio"], VV.r2m)
             na = val.put("D3_NA", "results", ["descriptives", "D3_dimensions", "parallel_analysis", "n_above_null_p95"], VV.i0)
             nu = val.put("D3_N", "results", ["descriptives", "D3_dimensions", "n_U_K"], VV.i0)
             D3 = ["descriptives", "D3_dimensions"]
-            eig = [val.put(f"D3_EIG_{i}", "results", D3 + ["eigenvalues", i], VV.r2)
+            eig = [val.put(f"D3_EIG_{i}", "results", D3 + ["eigenvalues", i], VV.r2m)
                    for i in range(len(d3.get("eigenvalues") or []))]
-            p95 = [val.put(f"D3_P95_{i}", "results", D3 + ["parallel_analysis", "null_p95", i], VV.r2)
+            p95 = [val.put(f"D3_P95_{i}", "results", D3 + ["parallel_analysis", "null_p95", i], VV.r2m)
                    for i in range(len((d3.get("parallel_analysis") or {}).get("null_p95") or []))]
             nav = int(d3["parallel_analysis"]["n_above_null_p95"])
             chance = ("No shared factor stood out above chance." if nav == 0 else
@@ -706,8 +706,8 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
             val.word("D3_SENTENCE", "The dimension analysis (D3) was below its floor.", ["results", "descriptives", "D3_dimensions"])
         D9 = ["descriptives", "D9_coverage", "U_K_against_all", "P"]
         un = val.put("UK_N", "results", ["structure", "U_K", "n"], VV.i0)
-        um = put_or(val, "UK_P_MED", "results", D9 + ["U_K", "median"], VV.f1)
-        am = put_or(val, "ALL_P_MED", "results", D9 + ["all", "median"], VV.f1)
+        um = put_or(val, "UK_P_MED", "results", D9 + ["U_K", "median"], VV.f1m)
+        am = put_or(val, "ALL_P_MED", "results", D9 + ["all", "median"], VV.f1m)
         try:
             leans = float(VV.jget(V, D9 + ["U_K", "median"])) > float(VV.jget(V, D9 + ["all", "median"]))
         except (VV.Missing, TypeError, ValueError):
@@ -816,7 +816,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                     a, b = key.split("x")
                     pth = (["sensitivities", sk, "S_tests", key, 0] if sk in sens else
                            ["sensitivities", "SC_leave_one_category_out", sk.replace("SC without ", ""), "S_tests", key, 0])
-                    rv = val.put(f"SB_{sk}_{key}".replace(" ", "_"), "results", pth, VV.r3)
+                    rv = val.put(f"SB_{sk}_{key}".replace(" ", "_"), "results", pth, VV.r3m)
                     det.append(f"{VV.NAME[a]} × {VV.NAME[b]}, $\\rho_w$ = {rv}")
             for m, s in (sv.get("status") or {}).items():
                 if s != st["status"].get(m):
@@ -921,12 +921,12 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
              "(Presence counted as the anchor).", ["results", "structure", "H_Structure"])
     # ---------------- bridge (descriptive; also without structure)
     B = ["descriptives", "D5_bridge"]
-    br = put_or(val, "BR_P_RHO", "results", B + ["rho_P", "rho"], VV.r3)
+    br = put_or(val, "BR_P_RHO", "results", B + ["rho_P", "rho"], VV.r3m)
     bn = val.put("BR_P_N", "results", B + ["rho_P", "n"], VV.i0)
     sh = put_or(val, "BR_SHIFT", "results", B + ["P_level_shift", "mean_t4_minus_t3"], VV.sf1)
     lo = put_or(val, "BR_SHIFT_LO", "results", B + ["P_level_shift", "ci90", 0], VV.sf1)
     hi = put_or(val, "BR_SHIFT_HI", "results", B + ["P_level_shift", "ci90", 1], VV.sf1)
-    bc = put_or(val, "BR_C_RHO", "results", B + ["rho_C_star", "rho"], VV.r3)
+    bc = put_or(val, "BR_C_RHO", "results", B + ["rho_C_star", "rho"], VV.r3m)
     bcn = val.put("BR_C_N", "results", B + ["rho_C_star", "n"], VV.i0)
     fl = "; below the floor, descriptive" if V["descriptives"]["D5_bridge"]["rho_C_star"].get("below_n_floor") else ""
     dis = []
@@ -952,7 +952,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
     d6 = []
     rec = (D6.get("R") or {}).get("record")
     if rec:
-        rr = put_or(val, "D6_R_RHO", "results", ["descriptives", "D6_retest", "R", "record", "rho"], VV.r3)
+        rr = put_or(val, "D6_R_RHO", "results", ["descriptives", "D6_retest", "R", "record", "rho"], VV.r3m)
         rn = put_or(val, "D6_R_N", "results", ["descriptives", "D6_retest", "R", "record", "n"], VV.i0)
         d6.append(f"Ranking, v1.14's H3\\_Retest\\_Reliability as issued ($\\rho$ = {rr}, $n$ = {rn}, "
                   f"{rec.get('verdict')})")
@@ -962,7 +962,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
     for m in ("P", "C", "G"):
         e = D6.get(m) or {}
         if e.get("rho") is not None:
-            rv = put_or(val, f"D6_{m}_RHO", "results", ["descriptives", "D6_retest", m, "rho"], VV.r3)
+            rv = put_or(val, f"D6_{m}_RHO", "results", ["descriptives", "D6_retest", m, "rho"], VV.r3m)
             d6.append(f"{VV.NAME[m]}, $\\rho_w$ = {rv} ({e.get('band')})")
         else:
             none_t5.append(VV.NAME[m])
@@ -980,9 +980,9 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
         if not d.get("n_rated"):
             rows.append([VV.NAME[m], "0", "--", "--", "--"])
             continue
-        rows.append([VV.NAME[m], cl.f("results", pk + ["n_rated"], VV.i0), cl.f("results", pk + ["median"], VV.f1),
-                     f"{cl.f('results', pk + ['q25'], VV.f1)} to {cl.f('results', pk + ['q75'], VV.f1)}",
-                     f"{cl.f('results', pk + ['min'], VV.f1)} to {cl.f('results', pk + ['max'], VV.f1)}"])
+        rows.append([VV.NAME[m], cl.f("results", pk + ["n_rated"], VV.i0), cl.f("results", pk + ["median"], VV.f1m),
+                     f"{cl.f('results', pk + ['q25'], VV.f1m)} to {cl.f('results', pk + ['q75'], VV.f1m)}",
+                     f"{cl.f('results', pk + ['min'], VV.f1m)} to {cl.f('results', pk + ['max'], VV.f1m)}"])
     val.table("TABLE_D1", md_table(["Part", "Rated", "Median", "IQR", "Range"], rows), cl.cells)
     rpu = V["descriptives"]["D9_coverage"]["rated_parts_per_unit"]["K"]
     cl = Cells(val)

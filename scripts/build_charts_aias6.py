@@ -29,6 +29,7 @@ sys.path.insert(0, str(ROOT / "papers/aias_6_0_preview"))
 import chart_style as cs  # noqa: E402
 import aias6_values as VV  # noqa: E402
 cs.setup()
+plt.rcParams["axes.unicode_minus"] = True     # tick labels with a true minus, as in the paper text (Dec 02)
 
 SOURCE = "Source: AIAS™ 6.0 Preview (provisional) | pre-registration {tag} | N3, t₄ week | Third System™"
 WATERMARK = None
