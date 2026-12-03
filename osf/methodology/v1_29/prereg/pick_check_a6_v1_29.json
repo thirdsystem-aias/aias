@@ -1,0 +1,292 @@
+{
+ "s1_recommendation_answers": 96,
+ "s1_status_answers": 93,
+ "s1_recommendation_answers_per_category": {
+  "airline": 48,
+  "bank": 48
+ },
+ "s1_recommendation_answers_per_category_model": {
+  "airline|C1": 16,
+  "airline|C2": 16,
+  "airline|C3": 16,
+  "bank|C1": 16,
+  "bank|C2": 16,
+  "bank|C3": 16
+ },
+ "entities_named": [
+  {
+   "entity": "B6",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 32,
+   "models_naming": 3
+  },
+  {
+   "entity": "AS",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 20,
+   "models_naming": 3
+  },
+  {
+   "entity": "DL",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 19,
+   "models_naming": 3
+  },
+  {
+   "entity": "WN",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 17,
+   "models_naming": 3
+  },
+  {
+   "entity": "UA",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 16,
+   "models_naming": 2
+  },
+  {
+   "entity": "AA",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 15,
+   "models_naming": 2
+  },
+  {
+   "entity": "HA",
+   "kind": "control",
+   "category": "airline",
+   "m_b": 15,
+   "models_naming": 3
+  },
+  {
+   "entity": "G4",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 14,
+   "models_naming": 3
+  },
+  {
+   "entity": "MX",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 8,
+   "models_naming": 1
+  },
+  {
+   "entity": "NK",
+   "kind": "ghost",
+   "category": "airline",
+   "m_b": 5,
+   "models_naming": 1
+  },
+  {
+   "entity": "F9",
+   "kind": "current",
+   "category": "airline",
+   "m_b": 3,
+   "models_naming": 1
+  },
+  {
+   "entity": "SY",
+   "kind": "control",
+   "category": "airline",
+   "m_b": 3,
+   "models_naming": 1
+  },
+  {
+   "entity": "NW",
+   "kind": "ghost",
+   "category": "airline",
+   "m_b": 1,
+   "models_naming": 1
+  },
+  {
+   "entity": "1039502",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 39,
+   "models_naming": 3
+  },
+  {
+   "entity": "2277860",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 34,
+   "models_naming": 3
+  },
+  {
+   "entity": "1562859",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 25,
+   "models_naming": 3
+  },
+  {
+   "entity": "1026632",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 20,
+   "models_naming": 3
+  },
+  {
+   "entity": "1073757",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 20,
+   "models_naming": 3
+  },
+  {
+   "entity": "1120754",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 14,
+   "models_naming": 2
+  },
+  {
+   "entity": "1119794",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 12,
+   "models_naming": 3
+  },
+  {
+   "entity": "2380443",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 8,
+   "models_naming": 3
+  },
+  {
+   "entity": "1069778",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 5,
+   "models_naming": 2
+  },
+  {
+   "entity": "1231333",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 5,
+   "models_naming": 2
+  },
+  {
+   "entity": "1068191",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 4,
+   "models_naming": 3
+  },
+  {
+   "entity": "1075612",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 4,
+   "models_naming": 2
+  },
+  {
+   "entity": "1951350",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 4,
+   "models_naming": 2
+  },
+  {
+   "entity": "1070345",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 3,
+   "models_naming": 2
+  },
+  {
+   "entity": "1074156",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 3,
+   "models_naming": 3
+  },
+  {
+   "entity": "3242838",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 3,
+   "models_naming": 3
+  },
+  {
+   "entity": "1037003",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 2,
+   "models_naming": 2
+  },
+  {
+   "entity": "1238565",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 2,
+   "models_naming": 2
+  },
+  {
+   "entity": "1275216",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 2,
+   "models_naming": 1
+  },
+  {
+   "entity": "1068025",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 1,
+   "models_naming": 1
+  },
+  {
+   "entity": "1132449",
+   "kind": "current",
+   "category": "bank",
+   "m_b": 1,
+   "models_naming": 1
+  },
+  {
+   "entity": "BBT",
+   "kind": "ghost",
+   "category": "bank",
+   "m_b": 1,
+   "models_naming": 1
+  },
+  {
+   "entity": "BMOHARRIS",
+   "kind": "ghost",
+   "category": "bank",
+   "m_b": 1,
+   "models_naming": 1
+  },
+  {
+   "entity": "DISCOVER",
+   "kind": "control",
+   "category": "bank",
+   "m_b": 1,
+   "models_naming": 1
+  },
+  {
+   "entity": "SUNTRUST",
+   "kind": "ghost",
+   "category": "bank",
+   "m_b": 1,
+   "models_naming": 1
+  }
+ ],
+ "upper_bound_rated_current_airline_floor3_2models": 7,
+ "upper_bound_rated_current_bank_floor3_2models": 16,
+ "upper_bound_rated_ghost_airline_floor3_2models": 0,
+ "upper_bound_rated_ghost_bank_floor3_2models": 0,
+ "upper_bound_rated_current_airline_floor6_2models": 7,
+ "upper_bound_rated_current_bank_floor6_2models": 8,
+ "upper_bound_rated_ghost_airline_floor6_2models": 0,
+ "upper_bound_rated_ghost_bank_floor6_2models": 0
+}
