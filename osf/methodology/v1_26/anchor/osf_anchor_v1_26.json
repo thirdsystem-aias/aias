@@ -1,0 +1,153 @@
+{
+ "phase": "v1.26",
+ "tag": "v1.26-prereg-r1",
+ "tag_object": "cc998908517121ddee618d1ef464c88d506bc12c",
+ "commit": "f0eff7d40067cf23fe2bf4af05257d2d1e6e8d94",
+ "tree": "bef55b406bb8107e59affcf35c52e41c5eaac9a0",
+ "branch": "coverage-wording-prereg",
+ "tagger_date": "2026-12-03T10:30:47-06:00",
+ "remote_tag_refs": "cc998908517121ddee618d1ef464c88d506bc12c\trefs/tags/v1.26-prereg-r1\nf0eff7d40067cf23fe2bf4af05257d2d1e6e8d94\trefs/tags/v1.26-prereg-r1^{}",
+ "recorded_utc": "2026-12-03T20:10:39Z",
+ "repository": "https://github.com/thirdsystem-aias/aias.git",
+ "osf_deposit": "https://osf.io/ec6wh/ (osfstorage: methodology/v1_26/)",
+ "osf_deposit_record": {
+  "by": "control chat, on Pablo's go of Thu Dec 3, 2026, 2:06 pm CT (control chat: \"Ok\" to the v1.26 lock deposit and its anchor file)",
+  "tool": "osf_deposit.py 1.0",
+  "time_utc": "2026-12-03T20:06:48+00:00",
+  "files": 23,
+  "verified": "all match (SHA-256, OSF listing after upload)",
+  "receipt_sha256": "8529ad574429fcbbd2d70eb17f75dad16c06a31b221d58d4dfc53905b672b32b",
+  "independent_check": "public OSF API, no token: 23 match, 0 differ, 0 missing of 23 (Thu Dec 3, 2026, after the deposit)",
+  "imported_v1_12_files": "the 10 v1.12 files in the manifest come from the v1.12 lock (tag v1.12-prereg-r1, public on GitHub); 6 sit on OSF under methodology/v1_12/ at the same paths, v112_unit_table.csv at outputs/ with the same SHA-256, and the 3 v1.12 scripts were added at methodology/v1_12/scripts/ on Thu Dec 3, 2026 (20:08 UTC, with v1.12's 5 tests), byte for byte as locked; all 10 checked through the public OSF API"
+ },
+ "locked_files": {
+  "osf/methodology/v1_26/anchor/DEVIATIONS.md": {
+   "sha256": "b08cc7eee11fb537fd62191b4ad29b5f363a8e26d30d3131d1fa399e34800e27",
+   "git_blob": "d32a04181373a3e52fc410fccb91b159d0f31bf2"
+  },
+  "osf/methodology/v1_26/anchor/mc_brandfree_v1_26.json": {
+   "sha256": "f820ada53247f9692d778dc57e8be6f65f73d4f2332a8ce66684a0c5eddabc8e",
+   "git_blob": "2ab62e322296f7dd836fc1e76b000721241aa0e8"
+  },
+  "osf/methodology/v1_26/dryrun/dry_run_acquire_v1_26.json": {
+   "sha256": "a54afdf4ecf09e8d6a8aabc5f47246b9a0e105d7b4a7ed823659d9f4edcc98fe",
+   "git_blob": "77131acc4d2a49f8d0e5d2cbe1215e46fd3405ca"
+  },
+  "osf/methodology/v1_26/dryrun/power_v1_26.json": {
+   "sha256": "b6f039dcedfbbb916426a2c8492dfb8743d7eed4f46599ddccae673d240655dc",
+   "git_blob": "17d3752b900eb376e2a1d17a74a41bfe74fc64c6"
+  },
+  "osf/methodology/v1_26/prereg/PRE_REGISTRATION_v1_26.md": {
+   "sha256": "aad5fdd7093b41bacbf8d5aa03ce3be9d431120b8c665edf2533a74ce9aa7141",
+   "git_blob": "fee29379ebae1e95e54647f78d485c246b6972c1"
+  },
+  "osf/methodology/v1_26/prereg/PRE_REGISTRATION_v1_26.pdf": {
+   "sha256": "e4613e143c2ac7ccb49737a1681cf1bc04139723ea4c7dba71955e73e9b8478f",
+   "git_blob": "14088fd68287db0bbcfc29294ed375f58d548c81"
+  },
+  "osf/methodology/v1_26/prereg/PRE_REGISTRATION_v1_26_DRAFT_r1.md": {
+   "sha256": "6135914a6c7f98ad9c234dfe6d22e8507a0fdc340bc2d46e14f9d75e2464871c",
+   "git_blob": "480030d265defa86bc848edb7d77ead78c5eddac"
+  },
+  "osf/methodology/v1_26/prereg/PRE_REGISTRATION_v1_26_DRAFT_r1.pdf": {
+   "sha256": "c8266b99faba140d0694f42200194d0da9a6aa6c6954f7e9064a0a60e29440a7",
+   "git_blob": "07cf8534c762a6bcc7ab0aedd2511bf52d6b8ead"
+  },
+  "osf/methodology/v1_26/prereg/build_pdf_v1_26.sh": {
+   "sha256": "651d0a2b79a5c7ea8b9929edd3060dc04daaa571f70e920b512d5c9c82631e5a",
+   "git_blob": "a04cdcd435d49b77c4739f13cf354310441d1a73"
+  },
+  "osf/methodology/v1_26/prereg/build_probes_v1_26.py": {
+   "sha256": "2c5ba87420062212543ccc1dfce17b0e5fdec236f0301a66e4eadc6d98e4f1d7",
+   "git_blob": "d874e09bb0dfdf104de55463a846421a8afc5ef0"
+  },
+  "osf/methodology/v1_26/prereg/cost_v1_26.csv": {
+   "sha256": "8086ba5ff267a4dc7666e0d3c8f3376c604b71c5ee2f45f62f599fe1dfaefaf5",
+   "git_blob": "88b125e5b4b7164a24dfc56a2c881d6c69950cc7"
+  },
+  "osf/methodology/v1_26/prereg/cost_v1_26.json": {
+   "sha256": "730656c1fcbd6f3e1de00b40cd95d84627d8702b4230ce89e45cbdd597f276db",
+   "git_blob": "9ece95104fe6dab86b28f58a07fa970c2ed4c147"
+  },
+  "osf/methodology/v1_26/prereg/cost_v1_26.py": {
+   "sha256": "7a52688ebd3d5d51490c2fe5ac578cd4e5d98dddf351c215ef1b5717234ab97f",
+   "git_blob": "7ca9d54bac8b8be470711849193ded60fd611506"
+  },
+  "osf/methodology/v1_26/prereg/fill_sim_table_v1_26.py": {
+   "sha256": "375d1643c48f09406acd3b7cc634b4f0c8015dae61571de79b8f4cbf63c82d91",
+   "git_blob": "cc639bd7fc5f4f2b7cac88960df39c14b8cd6ee8"
+  },
+  "osf/methodology/v1_26/prereg/model_verification_v1_26.json": {
+   "sha256": "42f2a72768059470136095d6c68d5a09a7ca30162b4d880fb2643fd33b891161",
+   "git_blob": "6f12577549936b79d9d6c18197b0dc780454e7d2"
+  },
+  "osf/methodology/v1_26/prereg/probes_v1_26.jsonl": {
+   "sha256": "c47b1794f1f8286f6c102f0fc1c79be3e501e6bc5b11faba9d57eaffeeccdb64",
+   "git_blob": "e7baabac1ae7c11798ab985c8ade913efa69b485"
+  },
+  "osf/methodology/v1_26/prereg/probes_v1_26.md": {
+   "sha256": "7dec81a5197c845841964a53b96d1413b43e4afa3c728ee7be587b42767c65bd",
+   "git_blob": "cbe0461b2a63e9bf578d20045b3b6495381fac47"
+  },
+  "osf/methodology/v1_26/scripts/acquire_v1_26.py": {
+   "sha256": "8fd8819a3c5e64a7bb84a650fc47ccd6fee4155632d359ecb99e25c0ad84e0b0",
+   "git_blob": "b4da64d86741785e839f0e415223695e3fc2f81a"
+  },
+  "osf/methodology/v1_26/scripts/score_v1_26.py": {
+   "sha256": "4d3a2de6dfb6ca2405db48163648cbf43c4e63b11bfe15e55663b000955abfd6",
+   "git_blob": "e4cdb0974224b8079b6a4b352f54890b9ff5c297"
+  },
+  "osf/methodology/v1_26/scripts/simulate_power_v1_26.py": {
+   "sha256": "43379148bdd5b9f4e01aa68f01ec484575ce97e3e745128426e7608fb54ccfb4",
+   "git_blob": "a0a40bf509b1b4c34bec60803b1ec1b67e1e24c9"
+  },
+  "osf/methodology/v1_26/scripts/tests/test_kit_v1_26.py": {
+   "sha256": "e9c46b09adc037973af0341837fc21070a6e8a7af80f320d55557c417360a699",
+   "git_blob": "0a96372324c779e6b4506658d3b11f4100c130d5"
+  },
+  "osf/methodology/v1_26/scripts/tests/test_v1_26.py": {
+   "sha256": "7714adf6a03dcac8d99a5f9923dd27122ddbad0395187d60de351f09cf1b319c",
+   "git_blob": "a61111b6faf8ab8ebd439962769b3bb69619f0b9"
+  },
+  "osf/methodology/v1_12/scripts/score_v1_12.py": {
+   "sha256": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+   "git_blob": "11cded95437fd2ed30c1cdf1120b23a5a3cebe2d"
+  },
+  "osf/methodology/v1_12/scripts/acquire_v1_12.py": {
+   "sha256": "56c1869ae1c8464239a473cf414ef5e45fdc62031fbf64f2a8b9930ed01e86e6",
+   "git_blob": "2c8122ad529ac5cdbf8e6eb419feb11accbe8b4e"
+  },
+  "osf/methodology/v1_12/scripts/code_t4_v0_42.py": {
+   "sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+   "git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc"
+  },
+  "osf/methodology/v1_12/prereg/probes_v1_12.jsonl": {
+   "sha256": "79fc981b8ce38bb35c05f4cf475adc734c5727f537039f7b3746b3cd23c9349e",
+   "git_blob": "4f94cf05f732560589a838270f4adb823ce9199a"
+  },
+  "osf/methodology/v1_12/prereg/LOCK_MANIFEST_v1_12.sha256": {
+   "sha256": "7961a77ca069973afb6d74d2e0f0acd77e0ac74b92ba5b8ae79e015417b009f8",
+   "git_blob": "28e9a43be7ae9accb43f0aeb1660837609aec481"
+  },
+  "osf/methodology/v1_12/data/v112_raw.jsonl": {
+   "sha256": "e23b66526b8e745a1d59098c2389daefbd07cc40e6bd271424a0eb7117106c11",
+   "git_blob": "47990d4d66cf267a91d4c81f5d72b77b01d916ad"
+  },
+  "osf/methodology/v1_12/data/coded/coding_record_v1_12.json": {
+   "sha256": "aefeef0aeeb4a564807502cd778a47bed5b66e592e80917f372d9af48f57041f",
+   "git_blob": "fc715a854c837934facb8094fc55cc8cbf49578f"
+  },
+  "osf/methodology/v1_12/data/coded/registry_v1_12.json": {
+   "sha256": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+   "git_blob": "459c45374a175c98adb434b976d9fb3351119451"
+  },
+  "osf/methodology/v1_12/data/coded/v112_mentions.csv": {
+   "sha256": "f40dfd27ff9a192d382b893e2bd67a7c8bef262bbfe90ea655c70a7bc211f006",
+   "git_blob": "548c6485c5a24bb842fb25809be6dbf00155ed74"
+  },
+  "osf/methodology/v1_12/v112_unit_table.csv": {
+   "sha256": "06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0",
+   "git_blob": "4855abd30f4a0eb1b980f558a16bd15d440ca1fc"
+  }
+ }
+}
