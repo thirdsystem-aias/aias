@@ -337,6 +337,10 @@ The v0.22 substrate is not specified in the present paper and is reserved for th
 
 **Open data and pre-registration.** All pre-registrations, registries, scoring scripts, retrospective scoring outputs, and reference vocabularies are deposited at osf.io/ec6wh/methodology/v1_6/. The v1.6 pre-registration is locked at git commit, tag `v1.6-prereg-r1`. Reference vocabulary for the v0.21 retrospective Phantom scoring is at `methodology/v1_6/reference_vocabs/cosmetics_v021.json`.
 
+```{=latex}
+\widowpenalty=10000
+```
+
 # References
 
 González Castro, P. U. (2026a). Tri-System Brand Growth: Foundations for AI Availability as a Third Measurable Layer Alongside Mental and Physical Availability. SSRN. https://ssrn.com/abstract=6659000
