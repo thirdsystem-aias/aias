@@ -187,7 +187,7 @@ Why these rows: **0.459** is v1.19's median Spearman–Brown reliability of a 14
 | 0.646 | 45 | 0.445 / 0.603 / 0.733 | 80.3 | 18.4 | 1.3 |
 | 0.750 | 45 | 0.560 / 0.707 / 0.813 | 96.0 | 4.0 | 0.0 |
 
-**What it says.** The rule separates a set that agrees as well as Paper A's own split did (CONFIRMED in about 80% of collections, FALSIFIED in at most 1.3%) from one at the FALSIFIED edge (FALSIFIED in 53% to 55%). At the value most likely under pure situation sampling (0.459) the primary is MARGINAL about half the time and CONFIRMED about a third of the time: with about 50 rated units the study cannot tell 0.46 from 0.55 apart. That is a property of 14 situations and about 50 rated brands, and it is why H32b_SameUniverse reads ρ_S against the in-session reliability instead of a fixed band.
+**What it says.** The rule separates a set that agrees as well as Paper A's own split did (CONFIRMED in about 80% of collections, FALSIFIED in at most 1.3%) from one at the FALSIFIED edge (FALSIFIED in 53% to 55%). At the value most likely under pure situation sampling (0.459) the primary is MARGINAL about half the time and CONFIRMED about a third of the time: with about 50 rated units the study cannot reliably tell 0.46 from 0.55 apart (CONFIRMED in 32.1% against 56.5% of collections at n 51). That is a property of 14 situations and about 50 rated brands, and it is why H32b_SameUniverse reads ρ_S against the in-session reliability instead of a fixed band.
 
 **Before r1 (OPEN, §15).** The bivariate model ignores how Cov\* is built (β against the Rasch-type null, floors that change the rated set). r1 replaces this table with a parametric bootstrap of Paper A's answers, as v1.26 §5 did, extended to draw a second set of situations from the same latent situation universe, and adds H32b_SameUniverse's false-alarm and detection rates. If that simulation shows a false-FALSIFIED rate above 10% for H32b_SameUniverse under no authoring effect, its 0.25 band is widened at r1, before the lock.
 
@@ -286,7 +286,7 @@ This study measures the robustness of a score and has no outcome, so most of the
 1. **The parallel set is written by an AI model, not by people** (v1.12 R10 named a human-authored set). It tests a second authoring procedure within the program's design (7 cue types, 2 per type, Paper A's rules), not a different taxonomy of buying situations, and its author shares a provider with one panel arm.
 2. **One parallel set.** ρ_S is one draw of a set; the within-set reliability (64 splits) is the only gauge of how much another draw would differ.
 3. **Buyer-weighted situations stay untested** (no buyer data); every situation weighs the same, as in Paper A.
-4. **About 50 rated units.** The primary cannot separate a true agreement of 0.46 from 0.55 (§5); a MARGINAL verdict is likely and carries that caveat.
+4. **About 50 rated units.** The primary cannot reliably separate a true agreement of 0.46 from 0.55 (§5); a MARGINAL verdict is likely and carries that caveat.
 5. **Five weeks after Paper A.** ρ_T mixes run noise with drift; P0 removes time from the main comparison but not from the retest.
 6. Registry brands only (16 to 24 per category); N3 only, S0 only; US English; one market.
 7. Cost rests on Paper A's usage; S_B's sentences may be a little longer or shorter (the guard holds the cap).
