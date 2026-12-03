@@ -101,14 +101,17 @@
   "MONTH": "December 2026",
   "PAPER_PAGES": "19",
   "REPORT_PAGES": "14",
-  "ABSTRACT_VERBATIM": "AIAS 1.0 established Presence, how often a panel of large language models names a brand, as a measurable component of AI Availability, and AIAS 2.0 added Consistency, how evenly the models name it, reporting the two scores side by side. This release adds a third component, Coverage: in how many of a category's buying situations AI answers name the brand, read against how often the brand is named at all. Coverage Paper A (Methodology v1.12) asked 14 brand-free situation questions per category to the newest flagship model of each of three providers and defined a rate-adjusted breadth score, Cov*; its pre-registered separability gate returned PASS (within category, ρ = 0.055 with Presence, −0.060 with Consistency, 0.046 with the brand's naming rate; split-half reliability 0.646). Coverage Paper B (Methodology v1.19) found the score's reliability across samples of situations marginal (0.459), no phantom-brand signature and no replicable brand profiles, so no typology is reported. In the release's own pre-registered test, on the 47 brands rated on all three scores, Coverage was CONFIRMED as separate from Presence and Consistency taken together (adjusted multiple correlation R_adj = 0.000, bootstrap interval 0.000 to 0.431, permutation p = 0.893). One combined score (ADD3 | Cov* | SHRINK) passed the calibration's constraints on one week of answers; it is reported as a candidate and is not adopted until a wave that re-measures Coverage confirms it. Coverage has been measured in one week of answers (November 2026). Whether a brand's Coverage holds over time has not been tested: the three-week repeat wave carries no Coverage block, and no Coverage retest is part of this release. Coverage's predictive test, against the later change in US search interest, is registered in the programme's prospective predictive-validity study (v0.43, amendment deposited 2026-11-27); its result is due no earlier than 12 March 2027 and is not part of this release. On the newest models, AI Availability is measured on three separable components — Presence, Consistency and Coverage — reported side by side, from one week of answers. (Wording class A, provisional: G3, the AIAS 6.0 Preview's Coverage status, is not issued.) The results bind to one panel of three models, five categories and US English.",
-  "PLAIN_FOUND": "Being named, being named evenly across AI models, and being named across buying situations are three different readings of a brand. Provisional: one pre-set check, the AIAS 6.0 Preview's own Coverage tests, is still to come.",
+  "ABSTRACT_VERBATIM": "AIAS 1.0 established Presence, how often a panel of large language models names a brand, as a measurable component of AI Availability, and AIAS 2.0 added Consistency, how evenly the models name it, reporting the two scores side by side. This release adds a third component, Coverage: in how many of a category's buying situations AI answers name the brand, read against how often the brand is named at all. Coverage Paper A (Methodology v1.12) asked 14 brand-free situation questions per category to the newest flagship model of each of three providers and defined a rate-adjusted breadth score, Cov*; its pre-registered separability gate returned PASS (within category, ρ = 0.055 with Presence, −0.060 with Consistency, 0.046 with the brand's naming rate; split-half reliability 0.646). Coverage Paper B (Methodology v1.19) found the score's reliability across samples of situations marginal (0.459), no phantom-brand signature and no replicable brand profiles, so no typology is reported. In the release's own pre-registered test, on the 47 brands rated on all three scores, Coverage was CONFIRMED as separate from Presence and Consistency taken together (adjusted multiple correlation R_adj = 0.000, bootstrap interval 0.000 to 0.431, permutation p = 0.893). One combined score (ADD3 | Cov* | SHRINK) passed the calibration's constraints on one week of answers; it is reported as a candidate and is not adopted until a wave that re-measures Coverage confirms it. Coverage has been measured in one week of answers (November 2026). Whether a brand's Coverage holds over time has not been tested: the three-week repeat wave carries no Coverage block, and no Coverage retest is part of this release. Coverage's predictive test, against the later change in US search interest, is registered in the programme's prospective predictive-validity study (v0.43, amendment deposited 2026-11-27); its result is due no earlier than 12 March 2027 and is not part of this release. On the newest models, AI Availability is measured on three separable components — Presence, Consistency and Coverage — reported side by side, from one week of answers. (Wording class A.) The results bind to one panel of three models, five categories and US English.",
+  "PLAIN_FOUND": "Being named, being named evenly across AI models, and being named across buying situations are three different readings of a brand.",
   "PLAIN_SHORT": "AIAS 3.0 adds a third score, Coverage: whether AI answers name a brand across the buying situations of its category or only in a few, read against how often the brand is named at all. Asked 14 questions per category that name no brand, the newest models' answers gave a Coverage score that did not follow Presence (rank correlation 0.055 within category) or Consistency (−0.060). One combined score (ADD3 | Cov* | SHRINK) passed the calibration's constraints on one week of answers; it is reported as a candidate and is not adopted until a wave that re-measures Coverage confirms it. Being named, being named evenly across AI models, and being named across buying situations are three different readings of a brand. The score depends on which situations are asked. Coverage's predictive test, against the later change in US search interest, is registered in the programme's prospective predictive-validity study (v0.43, amendment deposited 2026-11-27); its result is due no earlier than 12 March 2027 and is not part of this release.",
   "FIG_CALIBRATION": "![Rank correlation $\\rho_w$(A, P) of each of the eight candidate combined scores with Presence over all brands, with bootstrap intervals; vertical line: the K2 limit; open marker: a candidate that fails a constraint. Source: release calibration output.](../../reports/figs/aias3/fig_01_calibration.pdf){#fig:cal width=94%}",
   "FIG_DISSOCIATION": "![The release's tests on the brands rated on all three scores (U3): $R_{adj}$ of Cov\\* on Presence and Consistency together and the three pairwise $\\rho_w$, with bootstrap intervals, primary coding and S-Q; shaded: separate at or below the lower band. Source: release dissociation output.](../../reports/figs/aias3/fig_02_dissociation.pdf){#fig:dis width=94%}",
   "DATA_LOCK_TAG": "aias-3-0-data-locked",
   "DIS_PREVIEW_SENTENCE": "Read as issued (primary coding; results file at 5445c5dde4), the Preview's S-tests of Coverage are: with Presence $\\rho_w$ = 0.055 (CONFIRMED, n = 51); with Consistency $\\rho_w$ = −0.060 (CONFIRMED, n = 47); its I-test on the earlier members of the included set (P, C), $R_{adj}$ = 0.000 (one-sided permutation p = 0.897, n = 47), CONFIRMED; H_PC_N3 is CONFIRMED; and Coverage's component status, G3, is DISTINCT. These are the Preview's verdicts, not the release's; with G2 CONFIRMED they give wording class A (Section 3.5).",
-  "REPORT_PREVIEW_SENTENCE": "The AIAS 6.0 Preview's own checks on the same week agreed: Coverage stood apart from every earlier part it was tested against."
+  "REPORT_PREVIEW_SENTENCE": "The AIAS 6.0 Preview's own checks on the same week agreed: Coverage stood apart from every earlier part it was tested against.",
+  "REPORT_CODE": "TS-SY-AIAS3.0-r1",
+  "REPORT_FILE": "TS-SY-AIAS3.0-r1_named-in-which-situations.pdf",
+  "COVER_IMAGE": "AIAS-3.0-curved-slats"
  },
  "provenance": {
   "PREREG_TAG": {
@@ -905,29 +908,24 @@
    "note": "planned release month (ship ~Tue 2026-12-15, control panel, Pablo Thu 2026-11-26 7:39 am); changes if the release slips"
   },
   "PAPER_PAGES": {
-   "path": "papers/aias_3_0/values/build_facts_prelock.json",
-   "where": "PAPER_PAGES",
-   "note": "pre-lock build; re-derived at the paper lock"
+   "facts_file": "site_aias3.py from /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/paper/aias_3_0_release_paper.pdf and /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/report/TS-SY-AIAS3.0-r1_named-in-which-situations.pdf",
+   "where": "PAPER_PAGES"
   },
   "REPORT_PAGES": {
-   "path": "papers/aias_3_0/values/build_facts_prelock.json",
-   "where": "REPORT_PAGES",
-   "note": "pre-lock build; re-derived at the paper lock"
+   "facts_file": "site_aias3.py from /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/paper/aias_3_0_release_paper.pdf and /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/report/TS-SY-AIAS3.0-r1_named-in-which-situations.pdf",
+   "where": "REPORT_PAGES"
   },
   "ABSTRACT_VERBATIM": {
-   "path": "papers/aias_3_0/values/build_facts_prelock.json",
-   "where": "ABSTRACT_VERBATIM",
-   "note": "pre-lock build; re-derived at the paper lock"
+   "facts_file": "site_aias3.py from /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/paper/aias_3_0_release_paper.pdf and /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/report/TS-SY-AIAS3.0-r1_named-in-which-situations.pdf",
+   "where": "ABSTRACT_VERBATIM"
   },
   "PLAIN_FOUND": {
-   "path": "papers/aias_3_0/values/build_facts_prelock.json",
-   "where": "PLAIN_FOUND",
-   "note": "pre-lock build; re-derived at the paper lock"
+   "facts_file": "build facts",
+   "where": "PLAIN_FOUND"
   },
   "PLAIN_SHORT": {
-   "path": "papers/aias_3_0/values/build_facts_prelock.json",
-   "where": "PLAIN_SHORT",
-   "note": "pre-lock build; re-derived at the paper lock"
+   "facts_file": "build facts",
+   "where": "PLAIN_SHORT"
   },
   "FIG_CALIBRATION": {
    "commit": "776099b6b01ce82e43dcd836a8d9185114222af9",
@@ -951,6 +949,18 @@
    "preview": "5445c5dde4e5c25978cfe5450da388e5f7670640",
    "commit": "5445c5dde4e5c25978cfe5450da388e5f7670640",
    "rule": "section 5.4 / 6.2"
+  },
+  "REPORT_CODE": {
+   "facts_file": "site_aias3.py from /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/paper/aias_3_0_release_paper.pdf and /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/report/TS-SY-AIAS3.0-r1_named-in-which-situations.pdf",
+   "where": "REPORT_CODE"
+  },
+  "REPORT_FILE": {
+   "facts_file": "site_aias3.py from /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/paper/aias_3_0_release_paper.pdf and /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/report/TS-SY-AIAS3.0-r1_named-in-which-situations.pdf",
+   "where": "REPORT_FILE"
+  },
+  "COVER_IMAGE": {
+   "facts_file": "site_aias3.py from /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/paper/aias_3_0_release_paper.pdf and /Users/pablou/aias/_worktrees/_runner_tmp/r1203_lane7/locked/report/TS-SY-AIAS3.0-r1_named-in-which-situations.pdf",
+   "where": "COVER_IMAGE"
   }
  },
  "full_precision": {
@@ -996,9 +1006,6 @@
   "DIS_CC_CI_HI": 0.28048822177442384
  },
  "pending": {
-  "REPORT_CODE": "Pablo's call; catalogue convention gives TS-SY-AIAS3.0-r1 (used provisionally by the pre-lock build)",
-  "REPORT_FILE": "file name follows REPORT_CODE",
-  "COVER_IMAGE": "Pablo's call: full-size 'Curved slats' file, not in the brand file's pool",
   "RETEST_RHO": "not filled by rule W3 (no Coverage retest in 3.0, D2); every item using it requires RETEST_RUN",
   "RETEST_N": "not filled by rule W3 (no Coverage retest in 3.0, D2)",
   "RETEST_DAYS": "not filled by rule W3 (no Coverage retest in 3.0, D2)"
