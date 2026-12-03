@@ -1,4 +1,4 @@
-# r2, Thu Dec 3 2026 (US Central): lock-ready, not locked, not deposited
+# r2, Thu Dec 3 2026 (US Central): locked Thu Dec 3, 2026 (tag v0.48-prereg-r1), not deposited
 
 # AIAS Presence Measurement Protocol: Pre-Registration of the Option B panel-overlap study (B1), v0.48, revision r2
 
@@ -272,6 +272,7 @@ During the preparation of this work the author used AI tools (Anthropic's Claude
 - **2026-12-02, r0.** Drafted by a runner lane on Pablo's 10:28 pm decision (B1). Read only; no paid call. Cost recomputed from t₃'s provenance file and the v0.40 price table ($2.41 and $2.95).
 - **2026-12-03, r1.** Pablo's 7:47 am and 7:55 am decisions and the control chat's 7:55 am notes applied (five models with MC_Served, ordinal splice, code's settings kept, Watch rule, §11 ties as plain statements, t₅ facts). §7 re-added; no figure changed.
 - **2026-12-03, r2.** Pablo's 8:18 am lock rule and request; control chat's 8:20 am read (§11 supply sentence, lock rule, start time, t₅ tags, §9 Index date). Open items 1, 3, 5, 6, 7 (acquisition kit) and 8 closed; §2.3 parameter table corrected from the code (what is sent is unchanged); seeds fixed; §7 display fixed (five-decimal row totals, High cells shown) with prices re-read, no figure changed; L5 start proposed from Thu Dec 3 20:00 UTC. Paid calls: none. Free calls: one models-list request per provider; vendor pages read.
+- **2026-12-03, lock.** Pablo's ok through the control chat, Thu Dec 3, 9:09 am CT ("Yes to all"). It settles open item 10: guard pause at $5 and hard stop at $10; earliest L5 start Thu Dec 3, 20:00 UTC; no new L5 request after Thu Dec 10, 05:59:59 UTC; coding within three days of the acquisition lock; fallback window Mon Dec 14, 06:00 UTC to Thu Dec 17, 05:59:59 UTC. No hypothesis, threshold, panel, probe or decision rule changed.
 
 ## Sources
 
@@ -290,4 +291,4 @@ Mac repo, branch `option-b-kit` (= `v0.45-scored` f6827c7 + `osf/v48/`), read De
 | 7 | The fork with the M2 filter, the guard and tests | **Closed for acquisition:** kit built, 17 of 17 tests pass, dry run clean. Coder wrapper and scorer follow the §10 rule [proposed] | branch `option-b-kit` |
 | 8 | Legacy prices re-read on the day of the lock | **Closed:** read Dec 3, all unchanged. If the lock slips past Dec 3, they are re-read on the lock day | vendor pages, Dec 3 |
 | 9 | Cheil items in §COI | **Closed** (r1); supply sentence reworded in r2 | control chat 7:55 and 8:20 am |
-| 10 | Guard levels and dates | **Partly closed:** lock rule and the latest start fixed. **Pablo's ok on r2 settles:** guard $5 pause and $10 stop; earliest start Thu Dec 3 20:00 UTC; window end Thu Dec 10 05:59:59 UTC; coding within three days of the acquisition lock; fallback window Dec 14 to 17 | Pablo 12/3 7:47 and 8:18 am |
+| 10 | Guard levels and dates | **Closed:** Pablo's ok, Thu Dec 3, 9:09 am CT (see §12) | Pablo 12/3 7:47 and 8:18 am |
