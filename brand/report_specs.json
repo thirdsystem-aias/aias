@@ -664,13 +664,83 @@
         "floor_pt": 6.5,
         "min_contrast": 4.5,
         "styles": {
-          "note": {"weight": "Regular", "size_pt": 7.0, "leading_pt": 8.8, "color": "soft_black", "band_pt": [6.5, 7.0], "space_after_pt": 1.6},
-          "source_line": {"weight": "Regular", "size_pt": 6.5, "leading_pt": 8.2, "color": "soft_black", "band_pt": [6.5, 7.0], "space_after_pt": 0},
-          "margin_callout": {"weight": "Regular", "size_pt": 7.5, "leading_pt": 9.9, "color": "soft_black", "band_pt": [7.5, 7.5], "space_after_pt": 0},
-          "margin_callout_label": {"weight": "Bold", "size_pt": 7.5, "leading_pt": 9.9, "color": "indigo", "band_pt": [7.5, 7.5], "space_after_pt": 1.5},
-          "disclosures": {"weight": "Regular", "size_pt": 7.5, "leading_pt": 9.9, "color": "soft_black", "band_pt": [7.5, 7.5], "space_after_pt": 2.4},
-          "disclosures_head": {"weight": "Bold", "size_pt": 7.5, "leading_pt": 9.9, "color": "indigo", "band_pt": [7.5, 7.5], "space_after_pt": 0},
-          "note_marker": {"weight": "Regular", "size_pt": 6.5, "leading_pt": 8.2, "color": "soft_black", "band_pt": [6.5, 7.0], "space_after_pt": 0}
+          "note": {
+            "weight": "Regular",
+            "size_pt": 7.0,
+            "leading_pt": 8.8,
+            "color": "soft_black",
+            "band_pt": [
+              6.5,
+              7.0
+            ],
+            "space_after_pt": 1.6
+          },
+          "source_line": {
+            "weight": "Regular",
+            "size_pt": 6.5,
+            "leading_pt": 8.2,
+            "color": "soft_black",
+            "band_pt": [
+              6.5,
+              7.0
+            ],
+            "space_after_pt": 0
+          },
+          "margin_callout": {
+            "weight": "Regular",
+            "size_pt": 7.5,
+            "leading_pt": 9.9,
+            "color": "soft_black",
+            "band_pt": [
+              7.5,
+              7.5
+            ],
+            "space_after_pt": 0
+          },
+          "margin_callout_label": {
+            "weight": "Bold",
+            "size_pt": 7.5,
+            "leading_pt": 9.9,
+            "color": "indigo",
+            "band_pt": [
+              7.5,
+              7.5
+            ],
+            "space_after_pt": 1.5
+          },
+          "disclosures": {
+            "weight": "Regular",
+            "size_pt": 7.5,
+            "leading_pt": 9.9,
+            "color": "soft_black",
+            "band_pt": [
+              7.5,
+              7.5
+            ],
+            "space_after_pt": 2.4
+          },
+          "disclosures_head": {
+            "weight": "Bold",
+            "size_pt": 7.5,
+            "leading_pt": 9.9,
+            "color": "indigo",
+            "band_pt": [
+              7.5,
+              7.5
+            ],
+            "space_after_pt": 0
+          },
+          "note_marker": {
+            "weight": "Regular",
+            "size_pt": 6.5,
+            "leading_pt": 8.2,
+            "color": "soft_black",
+            "band_pt": [
+              6.5,
+              7.0
+            ],
+            "space_after_pt": 0
+          }
         },
         "layout": {
           "notes_rule_color": "lavender_grey",
@@ -686,7 +756,12 @@
           "disclosures_gutter_pt": 36,
           "disclosures_head_gap_pt": 3
         },
-        "disclosure_items": ["conflicts_of_interest", "held_out_brands", "ai_use", "independence"]
+        "disclosure_items": [
+          "conflicts_of_interest",
+          "held_out_brands",
+          "ai_use",
+          "independence"
+        ]
       },
       "table": {
         "header_size_pt": 8.5,
@@ -2415,6 +2490,28 @@
         "status": "current",
         "held": false,
         "note": "Tier 3 brief of the v0.46 (#76) Stage 2 report, r1 reworded to the voice rule on Pablo's 9:00 am go, Nov 29, 2026; numbers, chart, disclosures and AI-use statement unchanged from r1. Review gate record reviews/TS-BR-v0.46-r2/2026-11-29.md. Deposited in OSF v46-stage2/ (osf.io/ec6wh) with the Stage 2 manuscript r2 files, verified by SHA-256 (API and re-download); receipt in reports/briefs/v0_46/osf_receipt_r2.json."
+      },
+      {
+        "code": "TS-BR-v0.45-r1",
+        "type": "BR",
+        "study": "v0.45",
+        "rev": "r1",
+        "title": "Three weeks on, AI models under the same names kept their brand order",
+        "date": "2026-12-03",
+        "date_source": "PDF CreationDate (not yet deposited; OSF deposit is Pablo's gate)",
+        "tier": 3,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": "408eccd",
+        "repo_path": "reports/briefs/v0_45/TS-BR-v0.45-r1_three-weeks-on-ai-models-under-the-same-names-kept-their.pdf",
+        "osf_path": null,
+        "osf_version": null,
+        "sha256": "4bb353e7e2dae5f1cb67f0cdfab2ede246a71dbb9066cfc63db2944d4f50c858",
+        "sha256_source": "local build at 408eccd on branch v0.45-paper",
+        "website": null,
+        "status": "current",
+        "held": false,
+        "note": "Tier 3 brief of the v0.45 (t5) short-term stability paper r1 (branch v0.45-paper), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; built from osf/v45/v45_verdicts.json at tag v0.45-scored. Headline class HOLD. Planned OSF path v45/paper/ beside the paper; osf_path, osf_version and date are set at the deposit."
       }
     ]
   }
