@@ -1,0 +1,838 @@
+{
+ "synthetic": false,
+ "inputs_sha256": {
+  "S1": "4358ce401afb177fc8f4c7621b96d0b376c656c60f150f6ce9a97ae64f1301ab",
+  "HB2C": "3c4b52651866c5c9290b55e1bc6bbd8c8add8f3e108b08e291cbd6a4a4160598",
+  "SUP": "984a50d5b917dbab58f8713cdadc2806c52f4d6125ac23a97559e4e5d9f1ed53",
+  "A4": "c5424f81ca5b23cec4e5f99986150ca107c6edd7ee374e4d175b2521ab29b6ae",
+  "T5C": "c3297446f24f5b4f0e5ae4a918e99ced64f6169726e6cca2af866a6c02d04bf9",
+  "SDRI": "993450e00b28cfc617a6c1402cdf1de68276539f6b855344b858812e51cae993",
+  "WIN": "2cb9f45b7b70484c109ac49386303c5e78fac246017a7c093017d9f3a0255650"
+ },
+ "inputs": {
+  "S1": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+  "HB2C": "osf/methodology/v1_22/outputs/stage1/v122_hb2_for_v045.json",
+  "SUP": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+  "A4": "osf/methodology/v1_22/outputs/aias4_interface_check.json",
+  "T5C": "osf/methodology/v1_22/data/t5_brand_table_v1_22.csv.check.json",
+  "SDRI": "osf/methodology/v1_22/data/reaudit/v1_22_sdri_t5.csv.record.json",
+  "WIN": "osf/methodology/v1_22/data/reaudit/window_pass3.json"
+ },
+ "values": {
+  "A4_GB": {
+   "value": "MARGINAL",
+   "file": "osf/methodology/v1_22/outputs/aias4_interface_check.json",
+   "path": "read_gate_GB"
+  },
+  "A4_OUTCOME": {
+   "value": "REFUSED",
+   "file": "osf/methodology/v1_22/outputs/aias4_interface_check.json",
+   "path": "outcome"
+  },
+  "BP1_UNITS": {
+   "value": "112",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "parity.B-P1.units"
+  },
+  "BP3_N": {
+   "value": "112",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "parity.B-P3.compared"
+  },
+  "C5_USED": {
+   "value": "was not used",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.C5_arm_used"
+  },
+  "D44_RICH_MED": {
+   "value": "4.3",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D44.rich_top_tercile.median_g_star_pool"
+  },
+  "D44_RICH_RATED": {
+   "value": "14 of 25",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D44.rich_top_tercile.rated/units"
+  },
+  "D44_SPARSE_MED": {
+   "value": "0.0",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D44.sparse_bottom_tercile.median_g_star_pool"
+  },
+  "D44_SPARSE_RATED": {
+   "value": "16 of 25",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D44.sparse_bottom_tercile.rated/units"
+  },
+  "D45_JAC_FABLE": {
+   "value": "0.33",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D45_t4_t5.jaccard_top20_domains_by_model.claude-fable-5-2"
+  },
+  "D45_JAC_GEMINI": {
+   "value": "0.25",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D45_t4_t5.jaccard_top20_domains_by_model.gemini-4-argon"
+  },
+  "D45_JAC_GPT": {
+   "value": "0.82",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D45_t4_t5.jaccard_top20_domains_by_model.gpt-6-astra"
+  },
+  "D46_BO_F": {
+   "value": "1.5%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D46.class_mix_answers_naming_F.brand_owned"
+  },
+  "D46_BO_NF": {
+   "value": "1.5%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D46.class_mix_answers_naming_nonF.brand_owned"
+  },
+  "D46_DEFUNCT_ANS": {
+   "value": "0",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D46.defunct_D[*].s1_answers (sum)"
+  },
+  "D46_SURF_N": {
+   "value": "5",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D46.F_units_search_surfaced"
+  },
+  "D48_ON": {
+   "value": "20",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D48.own-site-led and named"
+  },
+  "D48_OS": {
+   "value": "7",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D48.own-site-led and seldom named"
+  },
+  "D48_TN": {
+   "value": "8",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D48.third-party-led and named"
+  },
+  "D48_TS": {
+   "value": "25",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "descriptives.D48.third-party-led and seldom named"
+  },
+  "DECISION_DATE": {
+   "value": "2026-11-25",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "decision.date"
+  },
+  "DECISION_TEXT": {
+   "value": "Ok to all",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "decision.text"
+  },
+  "DECISION_TIME": {
+   "value": "7:15 am CT",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "decision.time"
+  },
+  "GB": {
+   "value": "MARGINAL",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "verdicts.GB"
+  },
+  "HB1_S0_HI": {
+   "value": "0.412",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[1].ci90.hi"
+  },
+  "HB1_S0_LO": {
+   "value": "−0.086",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[1].ci90.lo"
+  },
+  "HB1_S0_N": {
+   "value": "44",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[1].n"
+  },
+  "HB1_S0_P": {
+   "value": "0.262",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[1].p"
+  },
+  "HB1_S0_RHO": {
+   "value": "0.193",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[1].rho_w"
+  },
+  "HB1_S1_HI": {
+   "value": "0.551",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[0].ci90.hi"
+  },
+  "HB1_S1_LO": {
+   "value": "0.026",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[0].ci90.lo"
+  },
+  "HB1_S1_N": {
+   "value": "44",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[0].n"
+  },
+  "HB1_S1_P": {
+   "value": "0.060",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[0].p"
+  },
+  "HB1_S1_PERSUB": {
+   "value": "headphones 9, skincare 9, cosmetics 11, automotive 5, spirits 10",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[0].per_substrate"
+  },
+  "HB1_S1_RHO": {
+   "value": "0.322",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.legs[0].rho_w"
+  },
+  "HB1_V": {
+   "value": "MARGINAL",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB1.verdict"
+  },
+  "HB2_HI": {
+   "value": "0.919",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB2.ci95[1]"
+  },
+  "HB2_LO": {
+   "value": "0.479",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB2.ci95[0]"
+  },
+  "HB2_N": {
+   "value": "38",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB2.n"
+  },
+  "HB2_P": {
+   "value": "0.0001",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB2.p_perm_one_sided"
+  },
+  "HB2_RHO": {
+   "value": "0.760",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB2.rho_pw"
+  },
+  "HB2_V": {
+   "value": "CONFIRMED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB2.verdict"
+  },
+  "HB2_V045": {
+   "value": "CONFIRMED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_hb2_for_v045.json",
+   "path": "HB2.v045_verdict"
+  },
+  "HB3_NQ": {
+   "value": "1",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.n_qualifying_pairs"
+  },
+  "HB3_REL1": {
+   "value": "0.614",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.rel1"
+  },
+  "HB3_REL3": {
+   "value": "0.827",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.rel3"
+  },
+  "HB3_TABLE": {
+   "value": "| runs 1 and 2 | 24 | 0.224 | no (below 30) |\n| runs 1 and 3 | 32 | 0.614 | yes |\n| runs 2 and 3 | 27 | 0.527 | no (below 30) |",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.pairs[*]"
+  },
+  "HB3_V": {
+   "value": "UNDETERMINED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB3.verdict"
+  },
+  "HB44_DROP": {
+   "value": "automotive (3 units)",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44.dropped_substrates"
+  },
+  "HB44_HI": {
+   "value": "0.406",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44.ci90.hi"
+  },
+  "HB44_LO": {
+   "value": "−0.155",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44.ci90.lo"
+  },
+  "HB44_N": {
+   "value": "42",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44.n"
+  },
+  "HB44_P": {
+   "value": "0.197",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44.p"
+  },
+  "HB44_RHO": {
+   "value": "0.145",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44.rho_w"
+  },
+  "HB44_V": {
+   "value": "MARGINAL",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44.verdict"
+  },
+  "HB44b_N": {
+   "value": "31",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44b.n"
+  },
+  "HB44b_P": {
+   "value": "0.722",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44b.p"
+  },
+  "HB44b_RHO": {
+   "value": "−0.126",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44b.rho_w"
+  },
+  "HB44b_V": {
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB44b.verdict"
+  },
+  "HB46_CATS": {
+   "value": "headphones, skincare, cosmetics, spirits",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46.categories_with_both"
+  },
+  "HB46_D": {
+   "value": "−0.292",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46.delta"
+  },
+  "HB46_NF": {
+   "value": "16",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46.n_F"
+  },
+  "HB46_NNF": {
+   "value": "44",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46.n_nonF"
+  },
+  "HB46_P": {
+   "value": "0.117",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46.p"
+  },
+  "HB46_V": {
+   "value": "MARGINAL",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46.verdict"
+  },
+  "HB46b_D": {
+   "value": "0.185",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46b.delta"
+  },
+  "HB46b_NF": {
+   "value": "16",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46b.n_F"
+  },
+  "HB46b_NNF": {
+   "value": "44",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46b.n_nonF"
+  },
+  "HB46b_P": {
+   "value": "0.366",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46b.p"
+  },
+  "HB46b_V": {
+   "value": "MARGINAL",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB46b.verdict"
+  },
+  "HB47_DBAR": {
+   "value": "5.98",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47.dbar"
+  },
+  "HB47_N": {
+   "value": "19",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47.n"
+  },
+  "HB47_P": {
+   "value": "0.051",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47.p"
+  },
+  "HB47_PERCAT": {
+   "value": "skincare 6, cosmetics 11, automotive 2",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47.per_category"
+  },
+  "HB47_SD": {
+   "value": "15.02",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47.sd"
+  },
+  "HB47_V": {
+   "value": "UNDETERMINED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47.verdict"
+  },
+  "HB47b_ELIG": {
+   "value": "51",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47b.eligible_il_units"
+  },
+  "HB47b_N": {
+   "value": "32",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47b.n"
+  },
+  "HB47b_P": {
+   "value": "0.881",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47b.p"
+  },
+  "HB47b_RHO": {
+   "value": "0.031",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47b.rho_w"
+  },
+  "HB47b_V": {
+   "value": "UNDETERMINED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB47b.verdict"
+  },
+  "HB48_N": {
+   "value": "38",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48.n"
+  },
+  "HB48_P": {
+   "value": "0.0001",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48.p"
+  },
+  "HB48_PERCLASS": {
+   "value": "brand-owned 0.606; reference 0.621; forum/UGC 0.554; news 0.122; review/editorial 0.432; retailer 0.390",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48.per_class"
+  },
+  "HB48_R": {
+   "value": "0.454",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48.R"
+  },
+  "HB48_V": {
+   "value": "CONFIRMED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48.verdict"
+  },
+  "HB48b_ARI": {
+   "value": "0.000",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48b.ari_vs_presence_tiers"
+  },
+  "HB48b_KFULL": {
+   "value": "1",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48b.full.k"
+  },
+  "HB48b_KRES": {
+   "value": "1",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48b.residual.k"
+  },
+  "HB48b_N": {
+   "value": "56",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48b.n"
+  },
+  "HB48b_V": {
+   "value": "UNSTRUCTURED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB48b.cell"
+  },
+  "HB4_S0_HI": {
+   "value": "0.336",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[1].ci90.hi"
+  },
+  "HB4_S0_LO": {
+   "value": "−0.279",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[1].ci90.lo"
+  },
+  "HB4_S0_N": {
+   "value": "42",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[1].n"
+  },
+  "HB4_S0_P": {
+   "value": "0.878",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[1].p"
+  },
+  "HB4_S0_RHO": {
+   "value": "0.028",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[1].rho_w"
+  },
+  "HB4_S1_HI": {
+   "value": "0.311",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[0].ci90.hi"
+  },
+  "HB4_S1_LO": {
+   "value": "−0.254",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[0].ci90.lo"
+  },
+  "HB4_S1_N": {
+   "value": "44",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[0].n"
+  },
+  "HB4_S1_P": {
+   "value": "0.867",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[0].p"
+  },
+  "HB4_S1_RHO": {
+   "value": "0.032",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.legs[0].rho_w"
+  },
+  "HB4_V": {
+   "value": "CONFIRMED",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.HB4.verdict"
+  },
+  "MQ10_T4": {
+   "value": "all 90",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t4.MQ10_answered_by_model"
+  },
+  "MQ10_T5": {
+   "value": "all 90",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ10_answered_by_model"
+  },
+  "MQ1_T5": {
+   "value": "270",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t5.MQ1_parsed_s1_records"
+  },
+  "MQ2_T4_FABLE": {
+   "value": "83.3%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t4.MQ2.claude-fable-5-2.share"
+  },
+  "MQ2_T4_GEMINI": {
+   "value": "17.8%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t4.MQ2.gemini-4-argon.share"
+  },
+  "MQ2_T4_GPT": {
+   "value": "95.6%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t4.MQ2.gpt-6-astra.share"
+  },
+  "MQ2_T5_FABLE": {
+   "value": "86.7%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ2.claude-fable-5-2.share"
+  },
+  "MQ2_T5_GEMINI": {
+   "value": "15.6%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ2.gemini-4-argon.share"
+  },
+  "MQ2_T5_GPT": {
+   "value": "93.3%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ2.gpt-6-astra.share"
+  },
+  "MQ3_POOL": {
+   "value": "73.4%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.pool.MQ3.share"
+  },
+  "MQ3_T4": {
+   "value": "71.8%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t4.MQ3.share"
+  },
+  "MQ3_T4_PAIRS": {
+   "value": "4,078",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t4.MQ3.pairs"
+  },
+  "MQ3_T5": {
+   "value": "74.8%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ3.share"
+  },
+  "MQ3_T5_PAIRS": {
+   "value": "4,686",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ3.pairs"
+  },
+  "MQ5_T5_FLAT": {
+   "value": "automotive",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ5.flat_substrates"
+  },
+  "MQ5_T5_ZERO": {
+   "value": "50.0%",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ5.zero_share"
+  },
+  "MQ6_POOL": {
+   "value": "0.450",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.pool.MQ6.rho_gstar_g"
+  },
+  "MQ6_T4": {
+   "value": "0.210",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t4.MQ6.rho_gstar_g"
+  },
+  "MQ6_T5": {
+   "value": "0.260",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t5.MQ6.rho_gstar_g"
+  },
+  "MQ7": {
+   "value": "match their anchored hashes",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.MQ7_frozen_lists[*].match"
+  },
+  "MQ8_T4_FABLE": {
+   "value": "100.0%",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t4.MQ8.anthropic.share_cited_in_sources"
+  },
+  "MQ8_T4_GEMINI": {
+   "value": "100.0%",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t4.MQ8.google.share_cited_in_sources"
+  },
+  "MQ8_T4_GPT": {
+   "value": "98.6%",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t4.MQ8.openai.share_cited_in_sources"
+  },
+  "MQ8_T5_FABLE": {
+   "value": "100.0%",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t5.MQ8.anthropic.share_cited_in_sources"
+  },
+  "MQ8_T5_GEMINI": {
+   "value": "100.0%",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t5.MQ8.google.share_cited_in_sources"
+  },
+  "MQ8_T5_GPT": {
+   "value": "99.1%",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "MQ.t5.MQ8.openai.share_cited_in_sources"
+  },
+  "MQ9_T5": {
+   "value": "the requested ID for every model",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "MQ.t5.MQ9_served_ids"
+  },
+  "N_BOOT": {
+   "value": "2,000",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "draws.bootstrap"
+  },
+  "N_PERM": {
+   "value": "10,000",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "draws.permutation"
+  },
+  "PA_H1_S0": {
+   "value": "0.395",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "parity.B-P1.legs.H1_Sep_Presence_S0.recomputed"
+  },
+  "PA_H1_S1": {
+   "value": "0.307",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "parity.B-P1.legs.H1_Sep_Presence_S1.recomputed"
+  },
+  "PA_H2_S0": {
+   "value": "0.049",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "parity.B-P1.legs.H2_Sep_Consistency_S0.recomputed"
+  },
+  "PA_H2_S1": {
+   "value": "−0.087",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "parity.B-P1.legs.H2_Sep_Consistency_S1.recomputed"
+  },
+  "RATED_POOL": {
+   "value": "60",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.rated.pool"
+  },
+  "RATED_T4": {
+   "value": "42",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.rated.t4"
+  },
+  "RATED_T5": {
+   "value": "44",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.rated.t5"
+  },
+  "R_V": {
+   "value": "MET",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "results.R"
+  },
+  "SCORER_SHA": {
+   "value": "f2afe835fc4d",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "scorer_sha256 (first 12)"
+  },
+  "SDRI_RATED": {
+   "value": "79",
+   "file": "osf/methodology/v1_22/data/reaudit/v1_22_sdri_t5.csv.record.json",
+   "path": "rated_SDRI"
+  },
+  "SDRI_ROWS": {
+   "value": "112",
+   "file": "osf/methodology/v1_22/data/reaudit/v1_22_sdri_t5.csv.record.json",
+   "path": "rows"
+  },
+  "SENS_NA": {
+   "value": "S-C5 and S-IL-t1",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "sensitivities._not_available"
+  },
+  "SENS_PASS_LIST": {
+   "value": "S-Cited, S-LOCO without skincare and S-LOCO without spirits",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "verdict_changes[*].GB[0] == PASS"
+  },
+  "SENS_PASS_N": {
+   "value": "three",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "verdict_changes[*].GB[0] == PASS (count)"
+  },
+  "SENS_TABLE": {
+   "value": "| S-COI (without Denon and the five agency-tie brands) | HB44b: FALSIFIED $\\rightarrow$ UNDETERMINED |\n| S-Floor3 | HB44: MARGINAL $\\rightarrow$ FALSIFIED; HB46: MARGINAL $\\rightarrow$ CONFIRMED_REVERSED; HB46b: MARGINAL $\\rightarrow$ FALSIFIED |\n| S-Floor10 | HB1: MARGINAL $\\rightarrow$ UNDETERMINED; HB4: CONFIRMED $\\rightarrow$ UNDETERMINED; HB2: CONFIRMED $\\rightarrow$ UNDETERMINED; GB: MARGINAL $\\rightarrow$ UNDETERMINED; HB44: MARGINAL $\\rightarrow$ FALSIFIED; HB44b: FALSIFIED $\\rightarrow$ UNDETERMINED; HB46: MARGINAL $\\rightarrow$ UNDETERMINED; HB46b: MARGINAL $\\rightarrow$ UNDETERMINED; HB48: CONFIRMED $\\rightarrow$ UNDETERMINED |\n| S-NoGemini | HB44: MARGINAL $\\rightarrow$ FALSIFIED; HB46b: MARGINAL $\\rightarrow$ FALSIFIED |\n| S-Wave (structure tests on t₅ alone) | HB44: MARGINAL $\\rightarrow$ FALSIFIED; HB46: MARGINAL $\\rightarrow$ UNDETERMINED; HB46b: MARGINAL $\\rightarrow$ UNDETERMINED |\n| S-Cited (cited sources only) | HB1: MARGINAL $\\rightarrow$ CONFIRMED; GB: MARGINAL $\\rightarrow$ PASS; HB44: MARGINAL $\\rightarrow$ FALSIFIED; HB44b: FALSIFIED $\\rightarrow$ MARGINAL; HB46: MARGINAL $\\rightarrow$ FALSIFIED |\n| S-SDRI-kg | HB44: MARGINAL $\\rightarrow$ FALSIFIED |\n| S-SDRI-site | HB44b: FALSIFIED $\\rightarrow$ MARGINAL |\n| S-LOCO, without headphones | HB44b: FALSIFIED $\\rightarrow$ UNDETERMINED; HB46b: MARGINAL $\\rightarrow$ FALSIFIED |\n| S-LOCO, without skincare | HB1: MARGINAL $\\rightarrow$ CONFIRMED; GB: MARGINAL $\\rightarrow$ PASS; HB44b: FALSIFIED $\\rightarrow$ UNDETERMINED |\n| S-LOCO, without cosmetics | HB1: MARGINAL $\\rightarrow$ CONFIRMED; HB2: CONFIRMED $\\rightarrow$ UNDETERMINED; GB: MARGINAL $\\rightarrow$ UNDETERMINED; HB44: MARGINAL $\\rightarrow$ UNDETERMINED; HB44b: FALSIFIED $\\rightarrow$ UNDETERMINED; HB48: CONFIRMED $\\rightarrow$ UNDETERMINED |\n| S-LOCO, without spirits | HB1: MARGINAL $\\rightarrow$ CONFIRMED; GB: MARGINAL $\\rightarrow$ PASS; HB44b: FALSIFIED $\\rightarrow$ UNDETERMINED; HB46: MARGINAL $\\rightarrow$ UNDETERMINED; HB46b: MARGINAL $\\rightarrow$ UNDETERMINED |",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "verdict_changes (each entry is [sensitivity, primary])"
+  },
+  "SENS_UNCHANGED": {
+   "value": "S-House, S-m, S-Uncentred, S-AllChannels, S-F-noD, S-SDRI-t5, S-LOCO without automotive",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "sensitivities minus verdict_changes"
+  },
+  "SIL_T1_CHANGES": {
+   "value": "changes no verdict",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "S-IL-t1.verdict_changes"
+  },
+  "SIL_T1_UNITS": {
+   "value": "72",
+   "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
+   "path": "S-IL-t1.units"
+  },
+  "SIX_CROSS_MAX": {
+   "value": "0.775",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "six_run_pairs[cross].rho_w (max)"
+  },
+  "SIX_CROSS_MIN": {
+   "value": "0.244",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "six_run_pairs[cross].rho_w (min)"
+  },
+  "SIX_N30": {
+   "value": "2",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "six_run_pairs[*].n >= 30 (count)"
+  },
+  "SIX_N_MAX": {
+   "value": "33",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "six_run_pairs[*].n (max)"
+  },
+  "SIX_N_MIN": {
+   "value": "22",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "six_run_pairs[*].n (min)"
+  },
+  "SIX_N_PAIRS": {
+   "value": "15",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "six_run_pairs"
+  },
+  "SIX_WITHIN_MAX": {
+   "value": "0.614",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "six_run_pairs[within_wave].rho_w (max)"
+  },
+  "SIX_WITHIN_MIN": {
+   "value": "0.224",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "six_run_pairs[within_wave].rho_w (min)"
+  },
+  "T5C_MIS": {
+   "value": "0",
+   "file": "osf/methodology/v1_22/data/t5_brand_table_v1_22.csv.check.json",
+   "path": "v045_check.n_mismatches"
+  },
+  "T5C_N": {
+   "value": "303",
+   "file": "osf/methodology/v1_22/data/t5_brand_table_v1_22.csv.check.json",
+   "path": "v045_check.compared_values"
+  },
+  "WIN_END": {
+   "value": "10:07",
+   "file": "osf/methodology/v1_22/data/reaudit/window_pass3.json",
+   "path": "end_utc (HH:MM)"
+  },
+  "WIN_REQ": {
+   "value": "887",
+   "file": "osf/methodology/v1_22/data/reaudit/window_pass3.json",
+   "path": "requests"
+  },
+  "WIN_START": {
+   "value": "08:40",
+   "file": "osf/methodology/v1_22/data/reaudit/window_pass3.json",
+   "path": "start_utc (HH:MM)"
+  },
+  "WRITTEN_UTC": {
+   "value": "14:27",
+   "file": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+   "path": "written_utc (HH:MM)"
+  }
+ }
+}
