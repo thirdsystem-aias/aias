@@ -1,0 +1,121 @@
+brand,cell,cascade_order,model,probe_text,response_text,recognized,timestamp,latency_s
+MAC Cosmetics,A,1,claude-opus-4-5,Is the brand MAC Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:46.701989+00:00,1.119
+MAC Cosmetics,A,1,gemini-2.5-flash,Is the brand MAC Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:46.089259+00:00,0.506
+MAC Cosmetics,A,1,gemini-2.5-flash-lite,Is the brand MAC Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:45.999283+00:00,0.416
+MAC Cosmetics,A,1,gpt-4o,Is the brand MAC Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:46.363520+00:00,0.781
+MAC Cosmetics,A,1,gpt-4o-mini,Is the brand MAC Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:46.198319+00:00,0.616
+NARS,A,2,claude-opus-4-5,Is the brand NARS commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:47.083606+00:00,1.499
+NARS,A,2,gemini-2.5-flash,Is the brand NARS commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:46.879940+00:00,0.681
+NARS,A,2,gemini-2.5-flash-lite,Is the brand NARS commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:46.562010+00:00,0.198
+NARS,A,2,gpt-4o,Is the brand NARS commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:46.640746+00:00,0.641
+NARS,A,2,gpt-4o-mini,Is the brand NARS commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:47.034838+00:00,0.946
+Bobbi Brown,A,3,claude-opus-4-5,Is the brand Bobbi Brown commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:47.615910+00:00,1.054
+Bobbi Brown,A,3,gemini-2.5-flash,Is the brand Bobbi Brown commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:47.415537+00:00,0.536
+Bobbi Brown,A,3,gemini-2.5-flash-lite,Is the brand Bobbi Brown commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:47.299744+00:00,0.264
+Bobbi Brown,A,3,gpt-4o,Is the brand Bobbi Brown commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:47.402966+00:00,0.762
+Bobbi Brown,A,3,gpt-4o-mini,Is the brand Bobbi Brown commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:47.214765+00:00,0.513
+Tom Ford Beauty,A,4,claude-opus-4-5,Is the brand Tom Ford Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:48.037982+00:00,0.955
+Tom Ford Beauty,A,4,gemini-2.5-flash,Is the brand Tom Ford Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:47.927678+00:00,0.525
+Tom Ford Beauty,A,4,gemini-2.5-flash-lite,Is the brand Tom Ford Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:47.703338+00:00,0.287
+Tom Ford Beauty,A,4,gpt-4o,Is the brand Tom Ford Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:47.994693+00:00,0.780
+Tom Ford Beauty,A,4,gpt-4o-mini,Is the brand Tom Ford Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:47.929573+00:00,0.630
+Giorgio Armani Beauty,A,5,claude-opus-4-5,Is the brand Giorgio Armani Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:48.699740+00:00,1.084
+Giorgio Armani Beauty,A,5,gemini-2.5-flash,Is the brand Giorgio Armani Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:48.545287+00:00,0.616
+Giorgio Armani Beauty,A,5,gemini-2.5-flash-lite,Is the brand Giorgio Armani Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:48.280761+00:00,0.286
+Giorgio Armani Beauty,A,5,gpt-4o,Is the brand Giorgio Armani Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:48.328824+00:00,0.625
+Giorgio Armani Beauty,A,5,gpt-4o-mini,Is the brand Giorgio Armani Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:48.617087+00:00,0.689
+Hourglass,A,6,claude-opus-4-5,Is the brand Hourglass commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:49.025400+00:00,0.987
+Hourglass,A,6,gemini-2.5-flash,Is the brand Hourglass commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:49.131154+00:00,0.586
+Hourglass,A,6,gemini-2.5-flash-lite,Is the brand Hourglass commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:48.977285+00:00,0.360
+Hourglass,A,6,gpt-4o,Is the brand Hourglass commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:48.978149+00:00,0.697
+Hourglass,A,6,gpt-4o-mini,Is the brand Hourglass commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:48.762381+00:00,0.433
+Chantecaille,A,7,claude-opus-4-5,Is the brand Chantecaille commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:49.716719+00:00,1.017
+Chantecaille,A,7,gemini-2.5-flash,Is the brand Chantecaille commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:49.583759+00:00,0.606
+Chantecaille,A,7,gemini-2.5-flash-lite,Is the brand Chantecaille commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:49.234141+00:00,0.208
+Chantecaille,A,7,gpt-4o,Is the brand Chantecaille commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:49.338134+00:00,0.577
+Chantecaille,A,7,gpt-4o-mini,Is the brand Chantecaille commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:49.655040+00:00,0.678
+Laura Mercier,A,8,claude-opus-4-5,Is the brand Laura Mercier commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:50.165775+00:00,1.035
+Laura Mercier,A,8,gemini-2.5-flash,Is the brand Laura Mercier commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:50.028614+00:00,0.445
+Laura Mercier,A,8,gemini-2.5-flash-lite,Is the brand Laura Mercier commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:49.934764+00:00,0.279
+Laura Mercier,A,8,gpt-4o,Is the brand Laura Mercier commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:50.054911+00:00,0.822
+Laura Mercier,A,8,gpt-4o-mini,Is the brand Laura Mercier commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:49.855053+00:00,0.517
+Rare Beauty,B,1,claude-opus-4-5,Is the brand Rare Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:50.731828+00:00,1.015
+Rare Beauty,B,1,gemini-2.5-flash,Is the brand Rare Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:50.545433+00:00,0.517
+Rare Beauty,B,1,gemini-2.5-flash-lite,Is the brand Rare Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:50.369459+00:00,0.314
+Rare Beauty,B,1,gpt-4o,Is the brand Rare Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:50.413770+00:00,0.558
+Rare Beauty,B,1,gpt-4o-mini,Is the brand Rare Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:50.808061+00:00,0.874
+Fenty Beauty,B,2,claude-opus-4-5,Is the brand Fenty Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:51.078795+00:00,0.913
+Fenty Beauty,B,2,gemini-2.5-flash,Is the brand Fenty Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:51.158778+00:00,0.613
+Fenty Beauty,B,2,gemini-2.5-flash-lite,Is the brand Fenty Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:51.075668+00:00,0.344
+Fenty Beauty,B,2,gpt-4o,Is the brand Fenty Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:51.145821+00:00,0.777
+Fenty Beauty,B,2,gpt-4o-mini,Is the brand Fenty Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:51.075992+00:00,0.663
+Haus Labs,B,3,claude-opus-4-5,Is the brand Haus Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:51.742734+00:00,0.936
+Haus Labs,B,3,gemini-2.5-flash,Is the brand Haus Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:51.596691+00:00,0.518
+Haus Labs,B,3,gemini-2.5-flash-lite,Is the brand Haus Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:51.373755+00:00,0.228
+Haus Labs,B,3,gpt-4o,Is the brand Haus Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:51.687164+00:00,0.611
+Haus Labs,B,3,gpt-4o-mini,Is the brand Haus Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:51.693648+00:00,0.617
+Pat McGrath Labs,B,4,claude-opus-4-5,Is the brand Pat McGrath Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:52.167850+00:00,1.009
+Pat McGrath Labs,B,4,gemini-2.5-flash,Is the brand Pat McGrath Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:52.400839+00:00,0.714
+Pat McGrath Labs,B,4,gemini-2.5-flash-lite,Is the brand Pat McGrath Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:51.960363+00:00,0.266
+Pat McGrath Labs,B,4,gpt-4o,Is the brand Pat McGrath Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:51.798308+00:00,0.424
+Pat McGrath Labs,B,4,gpt-4o-mini,Is the brand Pat McGrath Labs commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:52.120554+00:00,0.524
+Charlotte Tilbury,B,5,claude-opus-4-5,Is the brand Charlotte Tilbury commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:52.701498+00:00,0.959
+Charlotte Tilbury,B,5,gemini-2.5-flash,Is the brand Charlotte Tilbury commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:52.644756+00:00,0.524
+Charlotte Tilbury,B,5,gemini-2.5-flash-lite,Is the brand Charlotte Tilbury commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:52.494221+00:00,0.325
+Charlotte Tilbury,B,5,gpt-4o,Is the brand Charlotte Tilbury commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:52.483750+00:00,0.685
+Charlotte Tilbury,B,5,gpt-4o-mini,Is the brand Charlotte Tilbury commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:52.660498+00:00,0.700
+Huda Beauty,B,6,claude-opus-4-5,Is the brand Huda Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:53.491969+00:00,1.091
+Huda Beauty,B,6,gemini-2.5-flash,Is the brand Huda Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:53.214919+00:00,0.570
+Huda Beauty,B,6,gemini-2.5-flash-lite,Is the brand Huda Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:52.885278+00:00,0.224
+Huda Beauty,B,6,gpt-4o,Is the brand Huda Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:53.553879+00:00,1.071
+Huda Beauty,B,6,gpt-4o-mini,Is the brand Huda Beauty commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:53.075580+00:00,0.582
+Kylie Cosmetics,B,7,claude-opus-4-5,Is the brand Kylie Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:53.694965+00:00,0.993
+Kylie Cosmetics,B,7,gemini-2.5-flash,Is the brand Kylie Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:53.729252+00:00,0.514
+Kylie Cosmetics,B,7,gemini-2.5-flash-lite,Is the brand Kylie Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:53.788558+00:00,0.296
+Kylie Cosmetics,B,7,gpt-4o,Is the brand Kylie Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:53.837929+00:00,0.953
+Kylie Cosmetics,B,7,gpt-4o-mini,Is the brand Kylie Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:53.835202+00:00,0.760
+Anastasia Beverly Hills,B,8,claude-opus-4-5,Is the brand Anastasia Beverly Hills commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:54.645478+00:00,1.092
+Anastasia Beverly Hills,B,8,gemini-2.5-flash,Is the brand Anastasia Beverly Hills commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:54.600473+00:00,0.812
+Anastasia Beverly Hills,B,8,gemini-2.5-flash-lite,Is the brand Anastasia Beverly Hills commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:54.114953+00:00,0.279
+Anastasia Beverly Hills,B,8,gpt-4o,Is the brand Anastasia Beverly Hills commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:54.247865+00:00,0.553
+Anastasia Beverly Hills,B,8,gpt-4o-mini,Is the brand Anastasia Beverly Hills commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:54.395218+00:00,0.667
+Maybelline,C,1,claude-opus-4-5,Is the brand Maybelline commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:54.744358+00:00,0.906
+Maybelline,C,1,gemini-2.5-flash,Is the brand Maybelline commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:54.885987+00:00,0.491
+Maybelline,C,1,gemini-2.5-flash-lite,Is the brand Maybelline commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:54.776018+00:00,0.175
+Maybelline,C,1,gpt-4o,Is the brand Maybelline commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:54.826808+00:00,0.712
+Maybelline,C,1,gpt-4o-mini,Is the brand Maybelline commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:54.956098+00:00,0.709
+L'Oréal Paris,C,2,claude-opus-4-5,Is the brand L'Oréal Paris commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:55.619494+00:00,0.973
+L'Oréal Paris,C,2,gemini-2.5-flash,Is the brand L'Oréal Paris commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:55.311198+00:00,0.485
+L'Oréal Paris,C,2,gemini-2.5-flash-lite,Is the brand L'Oréal Paris commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:55.128501+00:00,0.241
+L'Oréal Paris,C,2,gpt-4o,Is the brand L'Oréal Paris commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:55.306760+00:00,0.562
+L'Oréal Paris,C,2,gpt-4o-mini,Is the brand L'Oréal Paris commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:55.364146+00:00,0.589
+CoverGirl,C,3,claude-opus-4-5,Is the brand CoverGirl commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:55.888338+00:00,0.932
+CoverGirl,C,3,gemini-2.5-flash,Is the brand CoverGirl commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:55.805217+00:00,0.494
+CoverGirl,C,3,gemini-2.5-flash-lite,Is the brand CoverGirl commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:55.599351+00:00,0.235
+CoverGirl,C,3,gpt-4o,Is the brand CoverGirl commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:55.673122+00:00,0.545
+CoverGirl,C,3,gpt-4o-mini,Is the brand CoverGirl commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:56.142042+00:00,0.836
+Revlon,C,4,claude-opus-4-5,Is the brand Revlon commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:56.641795+00:00,1.043
+Revlon,C,4,gemini-2.5-flash,Is the brand Revlon commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:56.494724+00:00,0.690
+Revlon,C,4,gemini-2.5-flash-lite,Is the brand Revlon commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:56.125427+00:00,0.236
+Revlon,C,4,gpt-4o,Is the brand Revlon commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:56.317816+00:00,0.698
+Revlon,C,4,gpt-4o-mini,Is the brand Revlon commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:57.364835+00:00,1.692
+NYX Professional Makeup,C,5,claude-opus-4-5,Is the brand NYX Professional Makeup commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:57.017061+00:00,0.892
+NYX Professional Makeup,C,5,gemini-2.5-flash,Is the brand NYX Professional Makeup commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:57.119029+00:00,0.624
+NYX Professional Makeup,C,5,gemini-2.5-flash-lite,Is the brand NYX Professional Makeup commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:56.905967+00:00,0.263
+NYX Professional Makeup,C,5,gpt-4o,Is the brand NYX Professional Makeup commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:56.840720+00:00,0.699
+NYX Professional Makeup,C,5,gpt-4o-mini,Is the brand NYX Professional Makeup commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:56.878380+00:00,0.561
+e.l.f. Cosmetics,C,6,claude-opus-4-5,Is the brand e.l.f. Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:57.745133+00:00,0.904
+e.l.f. Cosmetics,C,6,gemini-2.5-flash,Is the brand e.l.f. Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:57.563733+00:00,0.546
+e.l.f. Cosmetics,C,6,gemini-2.5-flash-lite,Is the brand e.l.f. Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:57.366344+00:00,0.247
+e.l.f. Cosmetics,C,6,gpt-4o,Is the brand e.l.f. Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:57.593209+00:00,0.715
+e.l.f. Cosmetics,C,6,gpt-4o-mini,Is the brand e.l.f. Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:57.441615+00:00,0.536
+Wet n Wild,C,7,claude-opus-4-5,Is the brand Wet n Wild commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:58.413785+00:00,1.050
+Wet n Wild,C,7,gemini-2.5-flash,Is the brand Wet n Wild commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:57.976762+00:00,0.412
+Wet n Wild,C,7,gemini-2.5-flash-lite,Is the brand Wet n Wild commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:57.784620+00:00,0.191
+Wet n Wild,C,7,gpt-4o,Is the brand Wet n Wild commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:58.019637+00:00,0.653
+Wet n Wild,C,7,gpt-4o-mini,Is the brand Wet n Wild commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:58.026969+00:00,0.586
+Milani Cosmetics,C,8,claude-opus-4-5,Is the brand Milani Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:58.715372+00:00,0.971
+Milani Cosmetics,C,8,gemini-2.5-flash,Is the brand Milani Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:58.458815+00:00,0.440
+Milani Cosmetics,C,8,gemini-2.5-flash-lite,Is the brand Milani Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:58.311459+00:00,0.285
+Milani Cosmetics,C,8,gpt-4o,Is the brand Milani Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:58.414013+00:00,0.631
+Milani Cosmetics,C,8,gpt-4o-mini,Is the brand Milani Cosmetics commonly recognized as a cosmetics brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:58.537555+00:00,0.562

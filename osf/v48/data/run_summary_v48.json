@@ -1,0 +1,15 @@
+{
+ "filter_on": true,
+ "substrates_run": [
+  "v20",
+  "v21",
+  "v22",
+  "v23",
+  "v19"
+ ],
+ "guard_state": "running",
+ "spent_usd": 1.99430455,
+ "blocked_calls": 0,
+ "max_committed_usd": 2.00557595,
+ "hash_gate": "8/8"
+}

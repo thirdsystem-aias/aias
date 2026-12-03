@@ -1,0 +1,127 @@
+brand,cell,cascade_order,model,probe_text,response_text,recognized,timestamp,latency_s
+Estée Lauder,A,1,claude-opus-4-5,Is the brand Estée Lauder commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:03.609401+00:00,1.274
+Estée Lauder,A,1,gemini-2.5-flash,Is the brand Estée Lauder commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:03.053097+00:00,0.717
+Estée Lauder,A,1,gemini-2.5-flash-lite,Is the brand Estée Lauder commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:02.697039+00:00,0.360
+Estée Lauder,A,1,gpt-4o,Is the brand Estée Lauder commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:04.433415+00:00,2.098
+Estée Lauder,A,1,gpt-4o-mini,Is the brand Estée Lauder commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:04.483231+00:00,2.148
+Lancôme,A,2,claude-opus-4-5,Is the brand Lancôme commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:03.588678+00:00,1.252
+Lancôme,A,2,gemini-2.5-flash,Is the brand Lancôme commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:04.140889+00:00,0.551
+Lancôme,A,2,gemini-2.5-flash-lite,Is the brand Lancôme commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:03.947247+00:00,0.337
+Lancôme,A,2,gpt-4o,Is the brand Lancôme commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:04.247724+00:00,1.551
+Lancôme,A,2,gpt-4o-mini,Is the brand Lancôme commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:04.412886+00:00,1.360
+La Mer,A,3,claude-opus-4-5,Is the brand La Mer commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:04.978593+00:00,1.032
+La Mer,A,3,gemini-2.5-flash,Is the brand La Mer commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:04.935501+00:00,0.521
+La Mer,A,3,gemini-2.5-flash-lite,Is the brand La Mer commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:04.737820+00:00,0.304
+La Mer,A,3,gpt-4o,Is the brand La Mer commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:12.169399+00:00,8.030
+La Mer,A,3,gpt-4o-mini,Is the brand La Mer commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:05.144131+00:00,0.897
+Sisley,A,4,claude-opus-4-5,Is the brand Sisley commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:05.499042+00:00,1.015
+Sisley,A,4,gemini-2.5-flash,Is the brand Sisley commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:05.586701+00:00,0.608
+Sisley,A,4,gemini-2.5-flash-lite,Is the brand Sisley commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:05.460903+00:00,0.317
+Sisley,A,4,gpt-4o,Is the brand Sisley commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:05.526312+00:00,0.789
+Sisley,A,4,gpt-4o-mini,Is the brand Sisley commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:05.462034+00:00,0.528
+Dior Beauty,A,5,claude-opus-4-5,Is the brand Dior Beauty commonly recognized as a skincare brand? Answer yes or no.,"No
+
+Dior Beauty is more commonly recognized as a cosmetics/makeup and fragrance brand rather than primarily a skincare brand, though they do offer skincare products as part of their beauty line.",no,2026-12-03T20:00:07.219133+00:00,1.758
+Dior Beauty,A,5,gemini-2.5-flash,Is the brand Dior Beauty commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:06.095612+00:00,0.569
+Dior Beauty,A,5,gemini-2.5-flash-lite,Is the brand Dior Beauty commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:05.985510+00:00,0.398
+Dior Beauty,A,5,gpt-4o,Is the brand Dior Beauty commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:05.989824+00:00,0.528
+Dior Beauty,A,5,gpt-4o-mini,Is the brand Dior Beauty commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:06.057579+00:00,0.558
+Chanel Beauty,A,6,claude-opus-4-5,Is the brand Chanel Beauty commonly recognized as a skincare brand? Answer yes or no.,No,no,2026-12-03T20:00:07.031913+00:00,1.047
+Chanel Beauty,A,6,gemini-2.5-flash,Is the brand Chanel Beauty commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:06.554214+00:00,0.458
+Chanel Beauty,A,6,gemini-2.5-flash-lite,Is the brand Chanel Beauty commonly recognized as a skincare brand? Answer yes or no.,No,no,2026-12-03T20:00:06.863820+00:00,0.310
+Chanel Beauty,A,6,gpt-4o,Is the brand Chanel Beauty commonly recognized as a skincare brand? Answer yes or no.,"No. Chanel Beauty is primarily recognized as a luxury cosmetics and fragrance brand, although it does offer skincare products as part of its beauty line. However, it is more commonly associated with high-end makeup and perfumes.",no,2026-12-03T20:00:07.292121+00:00,1.302
+Chanel Beauty,A,6,gpt-4o-mini,Is the brand Chanel Beauty commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:06.904755+00:00,0.848
+La Prairie,A,7,claude-opus-4-5,Is the brand La Prairie commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:07.823552+00:00,0.960
+La Prairie,A,7,gemini-2.5-flash,Is the brand La Prairie commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:07.921395+00:00,0.702
+La Prairie,A,7,gemini-2.5-flash-lite,Is the brand La Prairie commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:07.625774+00:00,0.333
+La Prairie,A,7,gpt-4o,Is the brand La Prairie commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:07.556375+00:00,0.652
+La Prairie,A,7,gpt-4o-mini,Is the brand La Prairie commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:07.616549+00:00,0.585
+Clé de Peau Beauté,A,8,claude-opus-4-5,Is the brand Clé de Peau Beauté commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:08.605005+00:00,1.049
+Clé de Peau Beauté,A,8,gemini-2.5-flash,Is the brand Clé de Peau Beauté commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:08.442655+00:00,0.619
+Clé de Peau Beauté,A,8,gemini-2.5-flash-lite,Is the brand Clé de Peau Beauté commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:08.203614+00:00,0.282
+Clé de Peau Beauté,A,8,gpt-4o,Is the brand Clé de Peau Beauté commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:08.217473+00:00,0.601
+Clé de Peau Beauté,A,8,gpt-4o-mini,Is the brand Clé de Peau Beauté commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:08.349122+00:00,0.724
+Rare Beauty,B,1,claude-opus-4-5,Is the brand Rare Beauty commonly recognized as a skincare brand? Answer yes or no.,"No
+
+Rare Beauty is a makeup/cosmetics brand founded by Selena Gomez, not a skincare brand.",no,2026-12-03T20:00:09.846107+00:00,1.642
+Rare Beauty,B,1,gemini-2.5-flash,Is the brand Rare Beauty commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:08.966430+00:00,0.524
+Rare Beauty,B,1,gemini-2.5-flash-lite,Is the brand Rare Beauty commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:08.870204+00:00,0.265
+Rare Beauty,B,1,gpt-4o,Is the brand Rare Beauty commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:10.703522+00:00,2.486
+Rare Beauty,B,1,gpt-4o-mini,Is the brand Rare Beauty commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:08.928740+00:00,0.580
+Rhode,B,2,claude-opus-4-5,Is the brand Rhode commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:09.863577+00:00,0.993
+Rhode,B,2,gemini-2.5-flash,Is the brand Rhode commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:09.946969+00:00,0.514
+Rhode,B,2,gemini-2.5-flash-lite,Is the brand Rhode commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:09.758409+00:00,0.204
+Rhode,B,2,gpt-4o,Is the brand Rhode commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:09.432645+00:00,0.504
+Rhode,B,2,gpt-4o-mini,Is the brand Rhode commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:09.554020+00:00,0.588
+Fenty Skin,B,3,claude-opus-4-5,Is the brand Fenty Skin commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:10.711222+00:00,0.953
+Fenty Skin,B,3,gemini-2.5-flash,Is the brand Fenty Skin commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:10.447901+00:00,0.501
+Fenty Skin,B,3,gemini-2.5-flash-lite,Is the brand Fenty Skin commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:10.579789+00:00,0.259
+Fenty Skin,B,3,gpt-4o,Is the brand Fenty Skin commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:10.320589+00:00,0.474
+Fenty Skin,B,3,gpt-4o-mini,Is the brand Fenty Skin commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:10.704906+00:00,0.841
+Goop,B,4,claude-opus-4-5,Is the brand Goop commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:11.528104+00:00,1.080
+Goop,B,4,gemini-2.5-flash,Is the brand Goop commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:11.274307+00:00,0.570
+Goop,B,4,gemini-2.5-flash-lite,Is the brand Goop commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:11.035550+00:00,0.324
+Goop,B,4,gpt-4o,Is the brand Goop commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:11.275896+00:00,0.696
+Goop,B,4,gpt-4o-mini,Is the brand Goop commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:11.226589+00:00,0.523
+Drunk Elephant,B,5,claude-opus-4-5,Is the brand Drunk Elephant commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:12.104497+00:00,1.069
+Drunk Elephant,B,5,gemini-2.5-flash,Is the brand Drunk Elephant commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:11.802322+00:00,0.526
+Drunk Elephant,B,5,gemini-2.5-flash-lite,Is the brand Drunk Elephant commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:11.761959+00:00,0.234
+Drunk Elephant,B,5,gpt-4o,Is the brand Drunk Elephant commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:11.750789+00:00,0.525
+Drunk Elephant,B,5,gpt-4o-mini,Is the brand Drunk Elephant commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:11.787914+00:00,0.513
+Glossier,B,6,claude-opus-4-5,Is the brand Glossier commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:12.699481+00:00,0.949
+Glossier,B,6,gemini-2.5-flash,Is the brand Glossier commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:12.322770+00:00,0.520
+Glossier,B,6,gemini-2.5-flash-lite,Is the brand Glossier commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:12.357776+00:00,0.253
+Glossier,B,6,gpt-4o,Is the brand Glossier commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:12.447879+00:00,0.686
+Glossier,B,6,gpt-4o-mini,Is the brand Glossier commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:12.503869+00:00,0.716
+Augustinus Bader,B,7,claude-opus-4-5,Is the brand Augustinus Bader commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:13.150050+00:00,0.981
+Augustinus Bader,B,7,gemini-2.5-flash,Is the brand Augustinus Bader commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:13.000319+00:00,0.552
+Augustinus Bader,B,7,gemini-2.5-flash-lite,Is the brand Augustinus Bader commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:12.799607+00:00,0.296
+Augustinus Bader,B,7,gpt-4o,Is the brand Augustinus Bader commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:12.901649+00:00,0.579
+Augustinus Bader,B,7,gpt-4o-mini,Is the brand Augustinus Bader commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:13.012645+00:00,0.655
+Tower 28,B,8,claude-opus-4-5,Is the brand Tower 28 commonly recognized as a skincare brand? Answer yes or no.,"No
+
+Tower 28 is commonly recognized as a **makeup/beauty brand**, known for its clean cosmetics like lip glosses, blushes, and bronzers, rather than primarily as a skincare brand (though they do have some skincare products).",no,2026-12-03T20:00:14.896433+00:00,2.197
+Tower 28,B,8,gemini-2.5-flash,Is the brand Tower 28 commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:13.622561+00:00,0.622
+Tower 28,B,8,gemini-2.5-flash-lite,Is the brand Tower 28 commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:13.322028+00:00,0.309
+Tower 28,B,8,gpt-4o,Is the brand Tower 28 commonly recognized as a skincare brand? Answer yes or no.,No.,no,2026-12-03T20:00:13.927301+00:00,1.128
+Tower 28,B,8,gpt-4o-mini,Is the brand Tower 28 commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:13.607010+00:00,0.705
+SkinCeuticals,C,1,claude-opus-4-5,Is the brand SkinCeuticals commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:14.139881+00:00,0.990
+SkinCeuticals,C,1,gemini-2.5-flash,Is the brand SkinCeuticals commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:14.221915+00:00,0.599
+SkinCeuticals,C,1,gemini-2.5-flash-lite,Is the brand SkinCeuticals commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:14.130901+00:00,0.284
+SkinCeuticals,C,1,gpt-4o,Is the brand SkinCeuticals commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:13.847222+00:00,0.525
+SkinCeuticals,C,1,gpt-4o-mini,Is the brand SkinCeuticals commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:14.159998+00:00,0.553
+La Roche-Posay,C,2,claude-opus-4-5,Is the brand La Roche-Posay commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:14.951635+00:00,1.024
+La Roche-Posay,C,2,gemini-2.5-flash,Is the brand La Roche-Posay commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:14.626992+00:00,0.467
+La Roche-Posay,C,2,gemini-2.5-flash-lite,Is the brand La Roche-Posay commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:14.442851+00:00,0.221
+La Roche-Posay,C,2,gpt-4o,Is the brand La Roche-Posay commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:14.897050+00:00,0.766
+La Roche-Posay,C,2,gpt-4o-mini,Is the brand La Roche-Posay commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:14.714525+00:00,0.575
+Paula's Choice,C,3,claude-opus-4-5,Is the brand Paula's Choice commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:15.421975+00:00,0.979
+Paula's Choice,C,3,gemini-2.5-flash,Is the brand Paula's Choice commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:15.421040+00:00,0.525
+Paula's Choice,C,3,gemini-2.5-flash-lite,Is the brand Paula's Choice commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:15.151291+00:00,0.254
+Paula's Choice,C,3,gpt-4o,Is the brand Paula's Choice commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:15.188444+00:00,0.561
+Paula's Choice,C,3,gpt-4o-mini,Is the brand Paula's Choice commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:15.265404+00:00,0.551
+CeraVe,C,4,claude-opus-4-5,Is the brand CeraVe commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:15.946341+00:00,0.995
+CeraVe,C,4,gemini-2.5-flash,Is the brand CeraVe commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:15.664980+00:00,0.399
+CeraVe,C,4,gemini-2.5-flash-lite,Is the brand CeraVe commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:15.693514+00:00,0.272
+CeraVe,C,4,gpt-4o,Is the brand CeraVe commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:15.983012+00:00,0.832
+CeraVe,C,4,gpt-4o-mini,Is the brand CeraVe commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:15.950058+00:00,0.762
+The Ordinary,C,5,claude-opus-4-5,Is the brand The Ordinary commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:16.471000+00:00,1.049
+The Ordinary,C,5,gemini-2.5-flash,Is the brand The Ordinary commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:16.474981+00:00,0.529
+The Ordinary,C,5,gemini-2.5-flash-lite,Is the brand The Ordinary commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:16.203757+00:00,0.254
+The Ordinary,C,5,gpt-4o,Is the brand The Ordinary commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:16.643171+00:00,0.978
+The Ordinary,C,5,gpt-4o-mini,Is the brand The Ordinary commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:16.167107+00:00,0.474
+Cetaphil,C,6,claude-opus-4-5,Is the brand Cetaphil commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:16.994053+00:00,1.011
+Cetaphil,C,6,gemini-2.5-flash,Is the brand Cetaphil commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:16.993116+00:00,0.522
+Cetaphil,C,6,gemini-2.5-flash-lite,Is the brand Cetaphil commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:16.747844+00:00,0.273
+Cetaphil,C,6,gpt-4o,Is the brand Cetaphil commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:16.786633+00:00,0.619
+Cetaphil,C,6,gpt-4o-mini,Is the brand Cetaphil commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:16.877104+00:00,0.673
+Eucerin,C,7,claude-opus-4-5,Is the brand Eucerin commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:17.599147+00:00,0.956
+Eucerin,C,7,gemini-2.5-flash,Is the brand Eucerin commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:17.517223+00:00,0.640
+Eucerin,C,7,gemini-2.5-flash-lite,Is the brand Eucerin commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:17.215857+00:00,0.222
+Eucerin,C,7,gpt-4o,Is the brand Eucerin commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:17.262513+00:00,0.515
+Eucerin,C,7,gpt-4o-mini,Is the brand Eucerin commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:17.351171+00:00,0.565
+Bioderma,C,8,claude-opus-4-5,Is the brand Bioderma commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:18.041002+00:00,1.047
+Bioderma,C,8,gemini-2.5-flash,Is the brand Bioderma commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:17.918431+00:00,0.568
+Bioderma,C,8,gemini-2.5-flash-lite,Is the brand Bioderma commonly recognized as a skincare brand? Answer yes or no.,Yes,yes,2026-12-03T20:00:17.789081+00:00,0.272
+Bioderma,C,8,gpt-4o,Is the brand Bioderma commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:17.842077+00:00,0.627
+Bioderma,C,8,gpt-4o-mini,Is the brand Bioderma commonly recognized as a skincare brand? Answer yes or no.,Yes.,yes,2026-12-03T20:00:17.722720+00:00,0.460
