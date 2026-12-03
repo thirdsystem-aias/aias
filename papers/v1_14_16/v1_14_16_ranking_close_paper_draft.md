@@ -39,7 +39,6 @@ ORCID: 0009-0003-8968-9990\\[20pt]
 Pre-registrations: \texttt{v1.14-prereg-r2} and \texttt{v1.16-prereg-r1} (each locked and deposited on OSF before its confirmatory run)\\
 Materials: OSF \texttt{ec6wh/methodology/v1\_14} and \texttt{ec6wh/methodology/v1\_16}\\
 \vspace{14pt}
-{\large \textbf{DRAFT}}\\[4pt]
 With a dated addendum of 3 December 2026 reporting v1.14 Stage 2\\
 
 \end{center}
@@ -299,7 +298,7 @@ Table: v1.14 Stage 2, $t_4 \rightarrow t_5$ retest on the newest panel. One-side
 | Retest, search on (descriptive) | 0.815 | 61 | | | |
 | Retest of MNP, search off (descriptive) | 0.944 | 67 | | | |
 
-**H3 is CONFIRMED.** On the newest panel the brand order by modal position held from $t_4$ to $t_5$ at $\rho_w$ = 0.848 over 67 units. Both nulls returned the smallest $p$ that 10,000 draws can give. The shuffle null keeps the brands each answer names and moves only their order, and it never reached the observed value, so the retest reflects the order itself and goes beyond list composition. The value is close to the modal position's archived $t_1 \rightarrow t_2$ calibration value of 0.858. The component legs for Coverage, Grounding and Sentiment were INACTIVE, as at Stage 1, and none is PENDING.
+**H3 is CONFIRMED.** On the newest panel the brand order by modal position held from $t_4$ to $t_5$ at $\rho_w$ = 0.848 over 67 units. Both nulls returned the smallest $p$ that 10,000 draws can give. The shuffle null keeps the brands each answer names and moves only their order, and it never reached the observed value, so the retest reflects the order itself and goes beyond list composition. The value is close to the modal position's archived $t_1 \rightarrow t_2$ calibration value of 0.858. The component legs for Coverage, Grounding and Sentiment were INACTIVE, as at Stage 1, and none is PENDING. The Stage 2 file holds no S7 value (without the Denon unit) for H3; S7 was computed at Stage 1 for the separability tests, and Stage 2 did not compute it for the retest.
 
 **The final v1.14 gate is MARGINAL.** The scorer printed GATE: MARGINAL. No leg was FALSIFIED, so the gate cannot FAIL; H1 (0.369) and H4_S1 (0.496) were MARGINAL at Stage 1, so it cannot PASS. With H2 and H3 CONFIRMED, the gate falls in the MARGINAL row quoted above.
 
@@ -337,7 +336,7 @@ During the preparation of this work the author used AI tools (Anthropic's Claude
 
 *v1.16.* OSF `ec6wh`, `methodology/v1_16`: the locked pre-registration, lock manifest, input-parity record, precision note, dry run with its synthetic worlds, deviations record and README (13 files SHA-256 verified at the deposit), with the scorer and its tests staged in `methodology/v1_16/code/` (pre-registration §12). Repository github.com/thirdsystem-aias/aias, tag `v1.16-prereg-r1` (commit `5afa7d6`); the scorer `scripts/score_v1_16.py` imports `scripts/score_v1_10.py` and `scripts/score_v1_14.py` unchanged. The results file `osf/methodology/v1_16/outputs/results_v1_16.json` (with the per-unit PREC table) and the run log `outputs/run_v1_16.log` are on branch `v1.16` (commit `b6f5749`) and on OSF in `methodology/v1_16/outputs/`, with the run's git anchor record in `methodology/v1_16/anchor/`.
 
-*v1.14.* OSF `ec6wh`, `methodology/v1_14/r2/` (pre-registration, calibration, anchor; r1 kept under `methodology/v1_14/`). Repository tag `v1.14-prereg-r2`; scorer `scripts/score_v1_14.py`. The Stage 1 outputs (`osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json`, the hashed $t_4$ rank table and the log) are on branch `v1.14` (commit `3129674`) and on OSF in `methodology/v1_14/outputs/stage1/`. Stage 2 will write `outputs/stage2/`.
+*v1.14.* OSF `ec6wh`, `methodology/v1_14/r2/` (pre-registration, calibration, anchor; r1 kept under `methodology/v1_14/`). Repository tag `v1.14-prereg-r2`; scorer `scripts/score_v1_14.py`. The Stage 1 outputs (`osf/methodology/v1_14/outputs/stage1/stage1_v1_14.json`, the hashed $t_4$ rank table and the log) are on branch `v1.14` (commit `3129674`) and on OSF in `methodology/v1_14/outputs/stage1/`. Stage 2 wrote its outputs to the sibling folder `outputs/stage2/` on branch `v1.14` (commit `c3b73d1`): `stage2_v1_14.json`, the hashed $t_5$ rank table and the log; they are reported in the Addendum.
 
 *Inputs.* v1.10's rank tables and verdicts (OSF `ec6wh/methodology/v1_10`; tag `v1.10-prereg-r2`); the AIAS 2.0 profiles table (`osf/aias_2_0/aias_2_0_profiles.csv`); the $t_4$ answers of v0.42 (tags `v0.42-acquisition-locked` and `v0.42-scoring-locked`). The underlying answers are deposited with their source studies.
 
