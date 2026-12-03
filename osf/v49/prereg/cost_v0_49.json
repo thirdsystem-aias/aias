@@ -1,0 +1,142 @@
+{
+  "input": "/Users/pablou/aias/_worktrees/_runner_tmp/r1203_ctl_C2/v40_raw.jsonl",
+  "input_sha256": "c43535e3d9f67e2686ea5d3b41f25e7bdc7bc4f980a350d51d06137c4f2d947f",
+  "prices_per_token": {
+    "claude-fable-5-2": [
+      4e-06,
+      2e-05
+    ],
+    "gpt-6.2-astra": [
+      8e-06,
+      4e-05
+    ],
+    "gemini-4-argon": [
+      4e-06,
+      2e-05
+    ]
+  },
+  "search_fee": {
+    "claude-fable-5-2": 0.01,
+    "gpt-6-astra": 0.01,
+    "gemini-4-argon": 0.014
+  },
+  "designs": {
+    "MAIN_S0": {
+      "desc": "P0: 32 v0.40 recommendation probes x 5 runs; personas: 4 x 12 generic probes x 5 runs; search off",
+      "calls": 1200,
+      "rows": [
+        {
+          "model": "claude-fable-5-2",
+          "calls": 400,
+          "usage_records": 96,
+          "per_call_central": 0.01725,
+          "per_call_high": 0.02214,
+          "central": 6.9,
+          "high": 9.74,
+          "worst_at_cap": 131.39
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "calls": 400,
+          "usage_records": 96,
+          "per_call_central": 0.01719,
+          "per_call_high": 0.04898,
+          "central": 6.87,
+          "high": 21.55,
+          "worst_at_cap": 262.78
+        },
+        {
+          "model": "gemini-4-argon",
+          "calls": 400,
+          "usage_records": 96,
+          "per_call_central": 0.02131,
+          "per_call_high": 0.02583,
+          "central": 8.52,
+          "high": 11.37,
+          "worst_at_cap": 131.39
+        }
+      ],
+      "central": 22.3,
+      "high": 42.66,
+      "worst_at_cap": 525.57
+    },
+    "OPT_S1": {
+      "desc": "option: P0 32 probes x 1 run with each provider's own search on",
+      "calls": 96,
+      "rows": [
+        {
+          "model": "claude-fable-5-2",
+          "calls": 32,
+          "usage_records": 32,
+          "per_call_central": 0.18066,
+          "per_call_high": 0.21484,
+          "central": 5.78,
+          "high": 7.56,
+          "worst_at_cap": 10.51
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "calls": 32,
+          "usage_records": 32,
+          "per_call_central": 0.20274,
+          "per_call_high": 0.52619,
+          "central": 6.49,
+          "high": 18.52,
+          "worst_at_cap": 21.02
+        },
+        {
+          "model": "gemini-4-argon",
+          "calls": 32,
+          "usage_records": 32,
+          "per_call_central": 0.04137,
+          "per_call_high": 0.05863,
+          "central": 1.32,
+          "high": 2.06,
+          "worst_at_cap": 10.51
+        }
+      ],
+      "central": 13.59,
+      "high": 28.15,
+      "worst_at_cap": 42.05
+    },
+    "OPT_CEP": {
+      "desc": "option (only with the survey): 28 CEP probes (14 per category) x 5 runs, search off",
+      "calls": 420,
+      "rows": [
+        {
+          "model": "claude-fable-5-2",
+          "calls": 140,
+          "usage_records": 96,
+          "per_call_central": 0.01725,
+          "per_call_high": 0.02214,
+          "central": 2.41,
+          "high": 3.41,
+          "worst_at_cap": 45.99
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "calls": 140,
+          "usage_records": 96,
+          "per_call_central": 0.01719,
+          "per_call_high": 0.04898,
+          "central": 2.41,
+          "high": 7.54,
+          "worst_at_cap": 91.97
+        },
+        {
+          "model": "gemini-4-argon",
+          "calls": 140,
+          "usage_records": 96,
+          "per_call_central": 0.02131,
+          "per_call_high": 0.02583,
+          "central": 2.98,
+          "high": 3.98,
+          "worst_at_cap": 45.99
+        }
+      ],
+      "central": 7.8,
+      "high": 14.93,
+      "worst_at_cap": 183.95
+    }
+  }
+}
