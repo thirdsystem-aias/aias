@@ -1,0 +1,3054 @@
+{
+ "outputs": "/Users/pablou/aias/_worktrees/aias-6.0-preview-build/osf/aias_6_0_preview/outputs",
+ "synthetic": false,
+ "cases": {
+  "CASE_PANEL": "COMPLETE",
+  "CASE_R": "MARGINAL",
+  "CASE_S": "NOT_RUN",
+  "CASE_COV": "PASS",
+  "CASE_G": "MARGINAL",
+  "CLASS": "A_k",
+  "CASE_HS": "CONFIRMED"
+ },
+ "flags": {
+  "SYNTHETIC": false,
+  "CLASS_C_DRAFT": false,
+  "STRUCT": true,
+  "W2": true,
+  "S_FALLBACK_PENDING": true,
+  "RANK_SHOWN": true,
+  "R_PENDING": false,
+  "ANY_EXPLORATORY": false,
+  "ANY_MARGINAL_PART": true,
+  "COV_REDUCED": false,
+  "G_REDUCED": false,
+  "S_SCORED": false,
+  "ANY_FAIL_PART": false,
+  "PROV_NOTE": true,
+  "SENS_HS_CHANGE": false,
+  "R_LEG_NOTE": true,
+  "UK_LEANS": true,
+  "UNDER_REVIEW": true
+ },
+ "values": {
+  "PREREG_TAG": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "prereg_tag"
+   ],
+   "formatted": "aias-6-0-preview-prereg-r1",
+   "numbers": []
+  },
+  "PREREG_COMMIT": {
+   "kind": "text",
+   "basis": [
+    "git",
+    "refs/tags/aias-6-0-preview-prereg-r1"
+   ],
+   "formatted": "598990b8a5",
+   "numbers": []
+  },
+  "PREREG_DATE": {
+   "kind": "text",
+   "basis": [
+    "git",
+    "taggerdate"
+   ],
+   "formatted": "November 11, 2026",
+   "numbers": []
+  },
+  "PAPER_DATE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "created_utc"
+   ],
+   "formatted": "December 2026",
+   "numbers": []
+  },
+  "FIG_DIR": {
+   "kind": "text",
+   "basis": [
+    "argument --fig-dir"
+   ],
+   "formatted": "../../reports/figs/aias6",
+   "numbers": []
+  },
+  "FIG_CAPTION": {
+   "kind": "text",
+   "basis": [
+    "synthetic flag"
+   ],
+   "formatted": "",
+   "numbers": []
+  },
+  "DEV_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "osf/aias_6_0_preview/anchor/DEVIATIONS.md"
+   ],
+   "formatted": "The deviations record (`osf/aias_6_0_preview/anchor/DEVIATIONS.md`) holds Entry 0 and the clarifications C1–C6, all written before the lock, and seven entries after it (Entries 1–7).",
+   "numbers": []
+  },
+  "DEV_S_REF": {
+   "kind": "text",
+   "basis": [
+    "osf/aias_6_0_preview/anchor/DEVIATIONS.md"
+   ],
+   "formatted": "DEVIATIONS Entry 1",
+   "numbers": []
+  },
+  "VALIDATION_LINE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "validation_status_line"
+   ],
+   "formatted": "Presence is the published AIAS component and Consistency its second (AIAS 2.0). Ranking, Sentiment, Coverage and Grounding are provisional: the profile shows each with the state of its first test; none has completed its validation.",
+   "numbers": []
+  },
+  "K_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "K",
+    "gate_states"
+   ],
+   "formatted": "The included set has three parts (Presence, Consistency and Coverage).",
+   "numbers": []
+  },
+  "K_CAPTION": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "K"
+   ],
+   "formatted": "Included set $K$: Presence, Consistency and Coverage.",
+   "numbers": []
+  },
+  "OUTSIDE_PHRASE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "gate_states"
+   ],
+   "formatted": "Ranking and Grounding are under review; Sentiment is pending",
+   "numbers": []
+  },
+  "PROV_NOTE_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "K"
+   ],
+   "formatted": "The fixed wording says “provisional parts”. Presence and Consistency are published; Coverage is the provisional one.",
+   "numbers": []
+  },
+  "HPC_RHO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "PxC",
+    "rho"
+   ],
+   "raw": -0.007492195791805403,
+   "fmt": "r3m",
+   "formatted": "−0.007"
+  },
+  "HPC_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "PxC",
+    "n"
+   ],
+   "raw": 70,
+   "fmt": "i0",
+   "formatted": "70"
+  },
+  "HPC_LO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "PxC",
+    "ci90",
+    0
+   ],
+   "raw": -0.2013655711360326,
+   "fmt": "r3m",
+   "formatted": "−0.201"
+  },
+  "HPC_HI": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "PxC",
+    "ci90",
+    1
+   ],
+   "raw": 0.19491215685581142,
+   "fmt": "r3m",
+   "formatted": "0.195"
+  },
+  "HPC_V": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "H_PC_N3"
+   ],
+   "formatted": "CONFIRMED",
+   "numbers": []
+  },
+  "W1_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "H_PC_N3"
+   ],
+   "formatted": "Presence and Consistency stay separable on the newest models.",
+   "numbers": []
+  },
+  "S_FALLBACK_CAUSE": {
+   "kind": "text",
+   "basis": [
+    "gates",
+    "v1.11_H1_H5"
+   ],
+   "formatted": "v1.11 issued no verdict file, because its judge stage halted under its own pre-registered rule",
+   "numbers": []
+  },
+  "W2_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "gate_states",
+    "S"
+   ],
+   "formatted": "Sentiment is not on the Preview's panel (NOT RUN), and its legacy-panel fallback is pending: v1.11 issued no verdict file, because its judge stage halted under its own pre-registered rule.",
+   "numbers": []
+  },
+  "HS_K": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "H_Structure",
+    "k"
+   ],
+   "raw": 3,
+   "fmt": "i0",
+   "formatted": "3"
+  },
+  "HS_D": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "H_Structure",
+    "d"
+   ],
+   "raw": 3,
+   "fmt": "i0",
+   "formatted": "3"
+  },
+  "HS_U": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "H_Structure",
+    "u"
+   ],
+   "raw": 0,
+   "fmt": "i0",
+   "formatted": "0"
+  },
+  "U_CAUSE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "H_Structure"
+   ],
+   "formatted": "fewer than three included parts had a determined status",
+   "numbers": []
+  },
+  "CLASS": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "wording_class"
+   ],
+   "formatted": "A$_k$",
+   "numbers": []
+  },
+  "HEADLINE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "wording_class"
+   ],
+   "formatted": "On the newest models, the three provisional parts measured so far are separate readings of a brand; Ranking and Grounding are under review; Sentiment is pending.",
+   "numbers": []
+  },
+  "REPORT_HEADLINE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "wording_class"
+   ],
+   "formatted": "On the newest models, the three parts measured so far (Presence, Consistency and Coverage) are separate readings of a brand; Ranking and Grounding are under review; Sentiment is pending.",
+   "numbers": []
+  },
+  "R_GATE_SOURCE": {
+   "kind": "text",
+   "basis": [
+    "gates",
+    "v1.14"
+   ],
+   "formatted": "final gate after its retest",
+   "numbers": []
+  },
+  "LEG_R_H1_Sep_Presence_0_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.14",
+    "H1_Sep_Presence",
+    "rho"
+   ],
+   "raw": 0.3688362908042192,
+   "fmt": "r3m",
+   "formatted": "0.369"
+  },
+  "LEGR_R_H1_Sep_Presence_0_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.14",
+    "H1_Sep_Presence",
+    "rho"
+   ],
+   "raw": 0.3688362908042192,
+   "fmt": "r2m",
+   "formatted": "0.37"
+  },
+  "LEG_R_H4_Sep_Presence_S1_0_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.14",
+    "H4_Sep_Presence_S1",
+    "rho"
+   ],
+   "raw": 0.49594372649873625,
+   "fmt": "r3m",
+   "formatted": "0.496"
+  },
+  "LEGR_R_H4_Sep_Presence_S1_0_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.14",
+    "H4_Sep_Presence_S1",
+    "rho"
+   ],
+   "raw": 0.49594372649873625,
+   "fmt": "r2m",
+   "formatted": "0.50"
+  },
+  "R_LEGS": {
+   "kind": "text",
+   "basis": [
+    "components",
+    "R"
+   ],
+   "formatted": "separation from Presence: H1\\_Sep\\_Presence, $\\rho_w$ = 0.369; separation from search-on Presence: H4\\_Sep\\_Presence\\_S1, $\\rho_w$ = 0.496",
+   "numbers": [
+    "LEG_R_H1_Sep_Presence_0_RHO",
+    "LEG_R_H4_Sep_Presence_S1_0_RHO"
+   ]
+  },
+  "COV_LEGS": {
+   "kind": "text",
+   "basis": [
+    "components",
+    "Cov"
+   ],
+   "formatted": "the marginal leg is not named in the component files read",
+   "numbers": []
+  },
+  "LEG_G_H1_Sep_Presence_0_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.13",
+    "legs",
+    "H1_Sep_Presence",
+    0,
+    "rho_w"
+   ],
+   "raw": 0.30716191850680374,
+   "fmt": "r3m",
+   "formatted": "0.307"
+  },
+  "LEGR_G_H1_Sep_Presence_0_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.13",
+    "legs",
+    "H1_Sep_Presence",
+    0,
+    "rho_w"
+   ],
+   "raw": 0.30716191850680374,
+   "fmt": "r2m",
+   "formatted": "0.31"
+  },
+  "LEG_G_H1_Sep_Presence_0_N": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.13",
+    "legs",
+    "H1_Sep_Presence",
+    0,
+    "n"
+   ],
+   "raw": 42,
+   "fmt": "i0",
+   "formatted": "42"
+  },
+  "LEG_G_H1_Sep_Presence_1_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.13",
+    "legs",
+    "H1_Sep_Presence",
+    1,
+    "rho_w"
+   ],
+   "raw": 0.3945349347419029,
+   "fmt": "r3m",
+   "formatted": "0.395"
+  },
+  "LEGR_G_H1_Sep_Presence_1_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.13",
+    "legs",
+    "H1_Sep_Presence",
+    1,
+    "rho_w"
+   ],
+   "raw": 0.3945349347419029,
+   "fmt": "r2m",
+   "formatted": "0.39"
+  },
+  "LEG_G_H1_Sep_Presence_1_N": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.13",
+    "legs",
+    "H1_Sep_Presence",
+    1,
+    "n"
+   ],
+   "raw": 42,
+   "fmt": "i0",
+   "formatted": "42"
+  },
+  "G_LEGS": {
+   "kind": "text",
+   "basis": [
+    "components",
+    "G"
+   ],
+   "formatted": "separation from Presence: H1\\_Sep\\_Presence, $\\rho_w$ = 0.307 (search on) and 0.395 (search off), $n$ = 42",
+   "numbers": [
+    "LEG_G_H1_Sep_Presence_0_RHO",
+    "LEG_G_H1_Sep_Presence_0_N",
+    "LEG_G_H1_Sep_Presence_1_RHO",
+    "LEG_G_H1_Sep_Presence_1_N"
+   ]
+  },
+  "REPORT_UNDER_REVIEW": {
+   "kind": "text",
+   "basis": [
+    "components"
+   ],
+   "formatted": "Ranking is under review: in its own study its scores partly followed Presence (rank correlation 0.37, between the two bars) and partly followed Presence with search on (rank correlation 0.50, between the two bars). Grounding is under review: in its own study its scores partly followed Presence (rank correlation 0.31 with search on and 0.39 with search off, between the two bars).",
+   "numbers": [
+    "LEGR_R_H1_Sep_Presence_0_RHO",
+    "LEGR_R_H4_Sep_Presence_S1_0_RHO",
+    "LEGR_G_H1_Sep_Presence_0_RHO",
+    "LEGR_G_H1_Sep_Presence_1_RHO"
+   ]
+  },
+  "R_UND_CAUSE": {
+   "kind": "text",
+   "basis": [
+    "components",
+    "R"
+   ],
+   "formatted": "the cause is not named in the component files read",
+   "numbers": []
+  },
+  "COV_UND_CAUSE": {
+   "kind": "text",
+   "basis": [
+    "components",
+    "Cov"
+   ],
+   "formatted": "the cause is not named in the component files read",
+   "numbers": []
+  },
+  "G_UND_CAUSE": {
+   "kind": "text",
+   "basis": [
+    "components",
+    "G"
+   ],
+   "formatted": "its own record gives UNDETERMINED for H3\\_Run\\_Reliability",
+   "numbers": []
+  },
+  "S_UND_CAUSE": {
+   "kind": "text",
+   "basis": [
+    "gates",
+    "v1.11_H1_H5"
+   ],
+   "formatted": "the cause is not named in the files read",
+   "numbers": []
+  },
+  "RANK_ABSTRACT": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "gate_states",
+    "R"
+   ],
+   "formatted": "Ranking is under review: its final gate after its retest was MARGINAL, so it is reported apart from the included parts and counts in no verdict. The published score reports Ranking as part of Presence (v1.16).",
+   "numbers": []
+  },
+  "RANK_DISCUSSION": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "gate_states",
+    "R"
+   ],
+   "formatted": "Ranking's place is open: its final gate after its retest was MARGINAL (separation from Presence: H1\\_Sep\\_Presence, $\\rho_w$ = 0.369; separation from search-on Presence: H4\\_Sep\\_Presence\\_S1, $\\rho_w$ = 0.496). It stands outside every structure verdict here, and its correlations with the included parts are descriptive only.",
+   "numbers": [
+    "LEG_R_H1_Sep_Presence_0_RHO",
+    "LEG_R_H4_Sep_Presence_S1_0_RHO"
+   ]
+  },
+  "R_RETEST": {
+   "kind": "text",
+   "basis": [
+    "gates",
+    "v1.14",
+    "GATE"
+   ],
+   "formatted": "",
+   "numbers": []
+  },
+  "R_GATE_SOURCE_WORD": {
+   "kind": "text",
+   "basis": [
+    "gates",
+    "v1.14"
+   ],
+   "formatted": "final gate after its retest MARGINAL",
+   "numbers": []
+  },
+  "BRIDGE_P": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "labels",
+    "P",
+    "bridge"
+   ],
+   "formatted": "is labelled “continues the published series”",
+   "numbers": []
+  },
+  "BRIDGE_C": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "labels",
+    "C",
+    "bridge"
+   ],
+   "formatted": "is labelled “partly continues the published series”",
+   "numbers": []
+  },
+  "JOIN_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "MQ_Join",
+    "expected_units"
+   ],
+   "raw": 112,
+   "fmt": "i0",
+   "formatted": "112"
+  },
+  "PARITY_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "MQ_Parity_comparators",
+    "units_compared"
+   ],
+   "raw": 93,
+   "fmt": "i0",
+   "formatted": "93"
+  },
+  "MQ_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "MQ_Join"
+   ],
+   "formatted": "Every unit table carried the same 112 unit keys one to one (MQ\\_Join). Presence and Consistency recomputed from v0.42's files with v1.14's locked function equalled v1.14's values on all 93 units it lists (MQ\\_Parity). Every hash record that chains the components' files agreed, and the lock record (tag, anchor and every locked file) was verified (MQ\\_Lock).",
+   "numbers": [
+    "JOIN_N",
+    "PARITY_N"
+   ]
+  },
+  "BLIND_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "MQ_Blind"
+   ],
+   "formatted": "Every $t_4$-based input was committed after the pre-registration tag (MQ\\_Blind).",
+   "numbers": []
+  },
+  "DROPPED": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "MQ_Panel"
+   ],
+   "formatted": "",
+   "numbers": []
+  },
+  "TABLE_GATES": {
+   "kind": "table",
+   "formatted": "| Part | Its own gate | State read | Label | In profile |\n|:---------------|:-------------------------|:---------------|:------------------------|:------------|\n| Presence | AIAS 1.0 (published) | always included | published AIAS component | yes |\n| Consistency | AIAS 2.0 | always included | AIAS 2.0 component | yes |\n| Ranking | v1.14 final gate MARGINAL | MARGINAL | under review | under review |\n| Sentiment | no output | NOT RUN | pending | no |\n| Coverage | v1.12 gate PASS | PASS | provisional | yes |\n| Grounding | v1.13 gate MARGINAL | MARGINAL | under review | under review |",
+   "cells": []
+  },
+  "TABLE_S": {
+   "kind": "table",
+   "formatted": "| Pair | $\\rho_w$ | 90% interval | $n$ | Cat. | $p$ | Verdict | Source |\n|:--------------------------|------:|--------------:|----:|----:|------:|:---------|:--------------------------|\n| Presence × Consistency | −0.007 | −0.201, +0.195 | 70 | 5 | 0.9563 | CONFIRMED | Preview |\n| Presence × Coverage | +0.055 | −0.221, +0.305 | 51 | 5 | 0.7272 | CONFIRMED | v1.12 H1\\_Sep\\_Presence |\n| Consistency × Coverage | −0.060 | −0.343, +0.230 | 47 | 5 | 0.7159 | CONFIRMED | v1.12 H2\\_Sep\\_Consistency |",
+   "cells": [
+    {
+     "formatted": "−0.007",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxC",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "−0.201",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxC",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.195",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxC",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "70",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxC",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxC",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "0.9563",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxC",
+      "p_perm"
+     ],
+     "fmt": "p4"
+    },
+    {
+     "formatted": "+0.055",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "−0.221",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxCov",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.305",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxCov",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "51",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxCov",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "0.7272",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxCov",
+      "p_perm"
+     ],
+     "fmt": "p4"
+    },
+    {
+     "formatted": "−0.060",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "CxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "−0.343",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "CxCov",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.230",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "CxCov",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "CxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "CxCov",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "0.7159",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "CxCov",
+      "p_perm"
+     ],
+     "fmt": "p4"
+    }
+   ]
+  },
+  "TABLE_I": {
+   "kind": "table",
+   "formatted": "| Part | Earlier members | $n$ | $R^2$ | $R_{\\text{adj}}$ | $p$ | Verdict |\n|:---------------|:------------------------|----:|-----:|-----:|------:|:---------|\n| Consistency | Presence | 70 | 0.000 | 0.000 | 0.9563 | CONFIRMED |\n| Coverage | Presence and Consistency | 47 | 0.006 | 0.000 | 0.8968 | CONFIRMED |",
+   "cells": [
+    {
+     "formatted": "70",
+     "source": "results",
+     "path": [
+      "structure",
+      "I_tests",
+      "C",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "0.000",
+     "source": "results",
+     "path": [
+      "structure",
+      "I_tests",
+      "C",
+      "R2"
+     ],
+     "fmt": "r3m"
+    },
+    {
+     "formatted": "0.000",
+     "source": "results",
+     "path": [
+      "structure",
+      "I_tests",
+      "C",
+      "R_adj"
+     ],
+     "fmt": "r3m"
+    },
+    {
+     "formatted": "0.9563",
+     "source": "results",
+     "path": [
+      "structure",
+      "I_tests",
+      "C",
+      "p_perm"
+     ],
+     "fmt": "p4"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "structure",
+      "I_tests",
+      "Cov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "0.006",
+     "source": "results",
+     "path": [
+      "structure",
+      "I_tests",
+      "Cov",
+      "R2"
+     ],
+     "fmt": "r3m"
+    },
+    {
+     "formatted": "0.000",
+     "source": "results",
+     "path": [
+      "structure",
+      "I_tests",
+      "Cov",
+      "R_adj"
+     ],
+     "fmt": "r3m"
+    },
+    {
+     "formatted": "0.8968",
+     "source": "results",
+     "path": [
+      "structure",
+      "I_tests",
+      "Cov",
+      "p_perm"
+     ],
+     "fmt": "p4"
+    }
+   ]
+  },
+  "TABLE_STATUS": {
+   "kind": "table",
+   "formatted": "| Member | Status |\n|:---------------|:-----------------|\n| Presence | DISTINCT (anchor) |\n| Consistency | DISTINCT |\n| Coverage | DISTINCT |",
+   "cells": []
+  },
+  "STATUS_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "status"
+   ],
+   "formatted": "Status of the members of $K$ (§6.4): Presence DISTINCT; Consistency DISTINCT; Coverage DISTINCT.",
+   "numbers": []
+  },
+  "TABLE_MARGINAL": {
+   "kind": "table",
+   "formatted": "| Pair | $\\rho_w$ | $n$ | Cat. | $\\lvert\\rho_w\\rvert$ (no verdict) |\n|:---------------------------|------:|----:|----:|:---------------------|\n| Presence × Ranking | +0.369 | 71 | 5 | between 0.30 and 0.50 |\n| Consistency × Ranking | +0.132 | 70 | 5 | at most 0.30 |\n| Ranking × Coverage | −0.063 | 47 | 5 | at most 0.30 |\n| Presence × Grounding | +0.395 | 42 | 5 | between 0.30 and 0.50 |\n| Consistency × Grounding | +0.049 | 40 | 5 | at most 0.30 |\n| Coverage × Grounding | −0.304 | 33 | 5 | between 0.30 and 0.50 |",
+   "cells": [
+    {
+     "formatted": "+0.369",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "PxR",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "71",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "PxR",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "PxR",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.132",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CxR",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "70",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CxR",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CxR",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "−0.063",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "RxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "RxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "RxCov",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.395",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "PxG",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "42",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "PxG",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "PxG",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.049",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CxG",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "40",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CxG",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CxG",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "−0.304",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CovxG",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "33",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CovxG",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "structure",
+      "descriptive_marginal_pairs",
+      "CovxG",
+      "categories"
+     ],
+     "fmt": "i0"
+    }
+   ]
+  },
+  "RLN_PREVIEW_RHO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "descriptive_marginal_pairs",
+    "PxR",
+    "rho"
+   ],
+   "raw": 0.3688362908042192,
+   "fmt": "r3m",
+   "formatted": "0.369"
+  },
+  "RLN_V114_RHO": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.14",
+    "H1_Sep_Presence",
+    "rho"
+   ],
+   "raw": 0.3688362908042192,
+   "fmt": "r3m",
+   "formatted": "0.369"
+  },
+  "RLN_V114_N": {
+   "kind": "json",
+   "source": "components",
+   "path": [
+    "v1.14",
+    "H1_Sep_Presence",
+    "n"
+   ],
+   "raw": 71,
+   "fmt": "i0",
+   "formatted": "71"
+  },
+  "R_LEG_NOTE_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "descriptive_marginal_pairs",
+    "PxR"
+   ],
+   "formatted": "The Presence × Ranking row is the same statistic as Ranking's own leg H1\\_Sep\\_Presence in §3.2: the Preview's recomputation equals v1.14's value ($\\rho_w$ = 0.369, $n$ = 71).",
+   "numbers": [
+    "RLN_PREVIEW_RHO",
+    "RLN_V114_RHO",
+    "RLN_V114_N"
+   ]
+  },
+  "CC_RHO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "composite_check",
+    "rho_A_P"
+   ],
+   "raw": 0.8131193105061781,
+   "fmt": "r3m",
+   "formatted": "0.813"
+  },
+  "CC_DA": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "composite_check",
+    "K3_dA"
+   ],
+   "raw": 2.092453632997344,
+   "fmt": "f1m",
+   "formatted": "2.1"
+  },
+  "CC_DP5": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "composite_check",
+    "K3_dP_plus_5"
+   ],
+   "raw": 6.7448559670781805,
+   "fmt": "f1m",
+   "formatted": "6.7"
+  },
+  "CC_FLOOR_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "composite_check",
+    "floor_set",
+    "n"
+   ],
+   "raw": 47,
+   "fmt": "i0",
+   "formatted": "47"
+  },
+  "CC_FLOOR_RHO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "composite_check",
+    "floor_set",
+    "rho_A_P"
+   ],
+   "raw": 0.8304202359636199,
+   "fmt": "r3m",
+   "formatted": "0.830"
+  },
+  "COMPOSITE_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "composite_check"
+   ],
+   "formatted": "Descriptively, the equal-weight mean $A_K$ of each brand's rated parts in $K$ would pass v1.9's constraints. K1 (separation) passes; K2 (adds information) passes, with $\\rho_w(A_K, P)$ = 0.813; K3 (no windfall) passes, with a difference of 2.1 points for barely named brands against 6.7 allowed. On the 47 units of the complete-profile set, $\\rho_w(A_K, P)$ = 0.830. Nothing is adopted (§7).",
+   "numbers": [
+    "CC_RHO",
+    "CC_DA",
+    "CC_DP5",
+    "CC_FLOOR_N",
+    "CC_FLOOR_RHO"
+   ]
+  },
+  "D3_PR": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "participation_ratio"
+   ],
+   "raw": 2.94893079237341,
+   "fmt": "r2m",
+   "formatted": "2.95"
+  },
+  "D3_NA": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "parallel_analysis",
+    "n_above_null_p95"
+   ],
+   "raw": 0,
+   "fmt": "i0",
+   "formatted": "0"
+  },
+  "D3_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "n_U_K"
+   ],
+   "raw": 47,
+   "fmt": "i0",
+   "formatted": "47"
+  },
+  "D3_EIG_0": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "eigenvalues",
+    0
+   ],
+   "raw": 1.1459898099987904,
+   "fmt": "r2m",
+   "formatted": "1.15"
+  },
+  "D3_EIG_1": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "eigenvalues",
+    1
+   ],
+   "raw": 1.0269652888788865,
+   "fmt": "r2m",
+   "formatted": "1.03"
+  },
+  "D3_EIG_2": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "eigenvalues",
+    2
+   ],
+   "raw": 0.8270449011223235,
+   "fmt": "r2m",
+   "formatted": "0.83"
+  },
+  "D3_P95_0": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "parallel_analysis",
+    "null_p95",
+    0
+   ],
+   "raw": 1.4631884812329983,
+   "fmt": "r2m",
+   "formatted": "1.46"
+  },
+  "D3_P95_1": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "parallel_analysis",
+    "null_p95",
+    1
+   ],
+   "raw": 1.09955963246937,
+   "fmt": "r2m",
+   "formatted": "1.10"
+  },
+  "D3_P95_2": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D3_dimensions",
+    "parallel_analysis",
+    "null_p95",
+    2
+   ],
+   "raw": 0.9093893646671033,
+   "fmt": "r2m",
+   "formatted": "0.91"
+  },
+  "D3_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives",
+    "D3_dimensions"
+   ],
+   "formatted": "On the 47 units of the complete-profile set, the effective number of dimensions of the included parts' rank correlations was 2.95 of three (D3). The eigenvalues were 1.15, 1.03 and 0.83. The 95th percentiles of the within-category permutation null were 1.46, 1.10 and 0.91, and none of the eigenvalues was above them. No shared factor stood out above chance.",
+   "numbers": [
+    "D3_PR",
+    "D3_NA",
+    "D3_N",
+    "D3_EIG_0",
+    "D3_EIG_1",
+    "D3_EIG_2",
+    "D3_P95_0",
+    "D3_P95_1",
+    "D3_P95_2"
+   ]
+  },
+  "UK_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "U_K",
+    "n"
+   ],
+   "raw": 47,
+   "fmt": "i0",
+   "formatted": "47"
+  },
+  "UK_P_MED": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D9_coverage",
+    "U_K_against_all",
+    "P",
+    "U_K",
+    "median"
+   ],
+   "raw": 66.66666666666667,
+   "fmt": "f1m",
+   "formatted": "66.7"
+  },
+  "ALL_P_MED": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D9_coverage",
+    "U_K_against_all",
+    "P",
+    "all",
+    "median"
+   ],
+   "raw": 45.679012345679006,
+   "fmt": "f1m",
+   "formatted": "45.7"
+  },
+  "UK_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives",
+    "D9_coverage",
+    "U_K_against_all",
+    "P"
+   ],
+   "formatted": "47 units carry every part of $K$ (the complete-profile set). Their median Presence was 66.7, against 45.7 over all 112 units: the set leans to well-named brands, which sensitivity SD examines (D9).",
+   "numbers": [
+    "UK_N",
+    "UK_P_MED",
+    "ALL_P_MED",
+    "JOIN_N"
+   ]
+  },
+  "LEAN_DISCUSSION": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives",
+    "D9_coverage",
+    "U_K_against_all",
+    "P"
+   ],
+   "formatted": "so the brands that carry a full profile lean to well-named brands (median Presence 66.7 against 45.7). The correlations with Presence are therefore computed on a restricted range; sensitivity SD (§3.9) shows the effect.",
+   "numbers": [
+    "UK_P_MED",
+    "ALL_P_MED"
+   ]
+  },
+  "LEAN_LIMIT": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives",
+    "D9_coverage",
+    "U_K_against_all",
+    "P"
+   ],
+   "formatted": "Every rating floor requires a brand to be named, so the complete-profile set leans to well-named brands and correlations with Presence are computed on a restricted Presence range.",
+   "numbers": []
+  },
+  "D4_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives",
+    "D4_profile_table"
+   ],
+   "formatted": "The per-unit profile is the deposited `profile_aias_6_0_preview.csv` (D4): every part with its rated flag and its label, so a part under review carries that label there. The complete-profile set is listed by category in the appendix.",
+   "numbers": []
+  },
+  "TABLE_D2": {
+   "kind": "table",
+   "formatted": "| Pair | $\\rho_w$, pairwise-complete | $n$ | $\\rho_w$, complete-profile set | $n$ |\n|:--------------------------|--------------------:|----:|-----------------------:|----:|\n| Presence × Consistency | −0.007 | 70 | +0.144 | 47 |\n| Presence × Coverage | +0.055 | 51 | +0.039 | 47 |\n| Consistency × Coverage | −0.060 | 47 | −0.060 | 47 |",
+   "cells": [
+    {
+     "formatted": "−0.007",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "pairwise_complete",
+      "PxC",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "70",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "pairwise_complete",
+      "PxC",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.144",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "on_U_K",
+      "PxC",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "on_U_K",
+      "PxC",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.055",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "pairwise_complete",
+      "PxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "51",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "pairwise_complete",
+      "PxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.039",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "on_U_K",
+      "PxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "on_U_K",
+      "PxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "−0.060",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "pairwise_complete",
+      "CxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "pairwise_complete",
+      "CxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "−0.060",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "on_U_K",
+      "CxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D2_rho_matrix",
+      "on_U_K",
+      "CxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    }
+   ]
+  },
+  "TABLE_D7": {
+   "kind": "table",
+   "formatted": "| Pair | $\\rho_w$ | 90% interval | $n$ | Cat. |\n|:---------|------:|--------------:|----:|----:|\n| $P_{S1}$ × $C^*_{S1}$ | +0.161 | −0.052, +0.355 | 66 | 5 |\n| $P_{S1}$ × $R^*_{S1}$ | +0.496 | +0.278, +0.655 | 65 | 5 |\n| $P_{S1}$ × $G^*$ | +0.307 | +0.013, +0.552 | 42 | 5 |\n| $C^*_{S1}$ × $R^*_{S1}$ | +0.271 | +0.051, +0.461 | 65 | 5 |\n| $C^*_{S1}$ × $G^*$ | −0.087 | −0.351, +0.210 | 42 | 5 |\n| $R^*_{S1}$ × $G^*$ | +0.292 | −0.050, +0.571 | 42 | 5 |",
+   "cells": [
+    {
+     "formatted": "+0.161",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxC",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "−0.052",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxC",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.355",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxC",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "66",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxC",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxC",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.496",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxR",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.278",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxR",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.655",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxR",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "65",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxR",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxR",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.307",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxG",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.013",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxG",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.552",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxG",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "42",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxG",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "PxG",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.271",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxR",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.051",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxR",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.461",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxR",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "65",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxR",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxR",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "−0.087",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxG",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "−0.351",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxG",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.210",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxG",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "42",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxG",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "CxG",
+      "categories"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.292",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "RxG",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "−0.050",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "RxG",
+      "ci90",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "+0.571",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "RxG",
+      "ci90",
+      1
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "42",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "RxG",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D7_search_on_profile",
+      "matrix",
+      "RxG",
+      "categories"
+     ],
+     "fmt": "i0"
+    }
+   ]
+  },
+  "D7_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives"
+   ],
+   "formatted": "The rank correlations among the search-on variants (D7) and the full matrix on the complete-profile set (D2) are in the appendix.",
+   "numbers": []
+  },
+  "UK_LIST": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives",
+    "D9_coverage",
+    "U_K"
+   ],
+   "formatted": "**The complete-profile set by category (D9, §8; provisional).** Headphones (10): Audeze, Audio-Technica, Beyerdynamic, Dan Clark Audio, Focal, HiFiMan, Meze, Sennheiser, Sony, Stax; Skincare (7): CeraVe, Cetaphil, Eucerin, La Roche-Posay, Paula's Choice, SkinCeuticals, The Ordinary; Cosmetics (11): Bobbi Brown, Charlotte Tilbury, Fenty Beauty, Laura Mercier, MAC Cosmetics, Maybelline, NARS, NYX Professional Makeup, Pat McGrath Labs, Rare Beauty, e.l.f. Cosmetics; Automotive (8): BMW, Chevrolet, Ford, Honda, Hyundai, Mercedes-Benz, Toyota, Volkswagen; Spirits (11): S02, S05, S09, S11, S13, S14, S15, S17, S19, S20, S22.",
+   "numbers": []
+  },
+  "TABLE_FAIL": {
+   "kind": "table",
+   "formatted": "| Pair | $\\rho_w$ | $n$ | Cat. | $\\lvert\\rho_w\\rvert$ (no verdict) |\n|:--------|----:|----:|----:|:--------------|",
+   "cells": [],
+   "computed": "score_aias_6_0_preview.s_test(n_perm=0, boot=False) on profile_aias_6_0_preview.csv (section 4.2 FAIL row)"
+  },
+  "SENS_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "sensitivities",
+    "verdict_changes"
+   ],
+   "formatted": "No sensitivity analysis changed H\\_Structure or H\\_PC\\_N3.",
+   "numbers": []
+  },
+  "SENS_BESIDE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "sensitivities",
+    "verdict_changes"
+   ],
+   "formatted": "",
+   "numbers": []
+  },
+  "REPORT_SENS": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "sensitivities",
+    "verdict_changes"
+   ],
+   "formatted": "",
+   "numbers": []
+  },
+  "TABLE_SENS": {
+   "kind": "table",
+   "formatted": "| Sensitivity | H\\_Structure | H\\_PC\\_N3 | Note |\n|:-------------------------------------------|:---------------------|:---------------------|:-------------------------------------|\n| SA: without the COI-flagged unit | CONFIRMED | CONFIRMED |  |\n| SB: uncentred ranks | CONFIRMED | CONFIRMED |  |\n| SC: leave one category out | CONFIRMED in all five | CONFIRMED in all five |  |\n| SD: S-tests on the complete-profile set | -- | CONFIRMED | S-tests only (next table) |\n| SE: without Sentiment | -- | -- | not applicable: Sentiment is not in K |\n| SF: Ranking by v1.10's MNP | -- | -- | not applicable: Ranking is not in K |\n| SG: Sentiment, legacy panel | -- | -- | pending: v1.11 issued no verdict file |\n| SH: search-on variants | CONFIRMED | CONFIRMED |  |",
+   "cells": []
+  },
+  "TABLE_SD": {
+   "kind": "table",
+   "formatted": "| Pair | $\\rho_w$ | $n$ | Verdict | $\\rho_w$, SD | $n$, SD | Under SD |\n|:--------------------------|------:|----:|:---------|------:|-----:|:---------|\n| Presence × Consistency | −0.007 | 70 | CONFIRMED | +0.144 | 47 | CONFIRMED |\n| Presence × Coverage | +0.055 | 51 | CONFIRMED | +0.039 | 47 | CONFIRMED |\n| Consistency × Coverage | −0.060 | 47 | CONFIRMED | −0.060 | 47 | CONFIRMED |",
+   "cells": [
+    {
+     "formatted": "−0.007",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxC",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "70",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxC",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.144",
+     "source": "results",
+     "path": [
+      "sensitivities",
+      "SD_S_tests_on_U_K",
+      "S_tests",
+      "PxC",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "sensitivities",
+      "SD_S_tests_on_U_K",
+      "S_tests",
+      "PxC",
+      1
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.055",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "51",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "PxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "+0.039",
+     "source": "results",
+     "path": [
+      "sensitivities",
+      "SD_S_tests_on_U_K",
+      "S_tests",
+      "PxCov",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "sensitivities",
+      "SD_S_tests_on_U_K",
+      "S_tests",
+      "PxCov",
+      1
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "−0.060",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "CxCov",
+      "rho"
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "structure",
+      "S_tests",
+      "CxCov",
+      "n"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "−0.060",
+     "source": "results",
+     "path": [
+      "sensitivities",
+      "SD_S_tests_on_U_K",
+      "S_tests",
+      "CxCov",
+      0
+     ],
+     "fmt": "sr3"
+    },
+    {
+     "formatted": "47",
+     "source": "results",
+     "path": [
+      "sensitivities",
+      "SD_S_tests_on_U_K",
+      "S_tests",
+      "CxCov",
+      1
+     ],
+     "fmt": "i0"
+    }
+   ]
+  },
+  "N_TESTS_HERE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure"
+   ],
+   "formatted": "here three and two",
+   "numbers": []
+  },
+  "REPORT_RANK_INTRO": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "gate_states",
+    "R"
+   ],
+   "formatted": "Ranking is reported inside Presence in the published score. This preview was locked a day earlier, so it still reads Ranking as its own part, and here it is under review.",
+   "numbers": []
+  },
+  "REPORT_CHECKS": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "MQ_Lock",
+    "MQ_Join",
+    "MQ_Parity_comparators",
+    "cross_records",
+    "MQ_Blind"
+   ],
+   "formatted": "All passed; every score file was committed after the plan was locked.",
+   "numbers": []
+  },
+  "REPORT_F05_NOTE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "K"
+   ],
+   "formatted": "Passing these checks is the minimum. A combined score also needs its own confirmation wave, and one of the averaged parts (Coverage) is still provisional.",
+   "numbers": []
+  },
+  "REPORT_ALL_SEPARATE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "H_Structure"
+   ],
+   "formatted": "All three included parts are separate readings (Presence counted as the anchor).",
+   "numbers": []
+  },
+  "BR_P_RHO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D5_bridge",
+    "rho_P",
+    "rho"
+   ],
+   "raw": 0.8234403442613751,
+   "fmt": "r3m",
+   "formatted": "0.823"
+  },
+  "BR_P_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D5_bridge",
+    "rho_P",
+    "n"
+   ],
+   "raw": 112,
+   "fmt": "i0",
+   "formatted": "112"
+  },
+  "BR_SHIFT": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D5_bridge",
+    "P_level_shift",
+    "mean_t4_minus_t3"
+   ],
+   "raw": 4.23280428935185,
+   "fmt": "sf1",
+   "formatted": "+4.2"
+  },
+  "BR_SHIFT_LO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D5_bridge",
+    "P_level_shift",
+    "ci90",
+    0
+   ],
+   "raw": 2.8604498340773787,
+   "fmt": "sf1",
+   "formatted": "+2.9"
+  },
+  "BR_SHIFT_HI": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D5_bridge",
+    "P_level_shift",
+    "ci90",
+    1
+   ],
+   "raw": 5.633267262086637,
+   "fmt": "sf1",
+   "formatted": "+5.6"
+  },
+  "BR_C_RHO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D5_bridge",
+    "rho_C_star",
+    "rho"
+   ],
+   "raw": 0.4522458011041444,
+   "fmt": "r3m",
+   "formatted": "0.452"
+  },
+  "BR_C_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D5_bridge",
+    "rho_C_star",
+    "n"
+   ],
+   "raw": 50,
+   "fmt": "i0",
+   "formatted": "50"
+  },
+  "BRIDGE_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives",
+    "D5_bridge"
+   ],
+   "formatted": "Against the AIAS 2.0 legacy profile ($t_3$, six-model panel), the within-category rank correlation of Presence was 0.823 (112 units), with a mean level shift of +4.2 points (90% interval +2.9 to +5.6). For $C^*$ it was 0.452 (50 units), without a level comparison (D5).",
+   "numbers": [
+    "BR_P_RHO",
+    "BR_P_N",
+    "BR_SHIFT",
+    "BR_SHIFT_LO",
+    "BR_SHIFT_HI",
+    "BR_C_RHO",
+    "BR_C_N"
+   ]
+  },
+  "D6_R_RHO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D6_retest",
+    "R",
+    "record",
+    "rho"
+   ],
+   "raw": 0.848378170515301,
+   "fmt": "r3m",
+   "formatted": "0.848"
+  },
+  "D6_R_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "descriptives",
+    "D6_retest",
+    "R",
+    "record",
+    "n"
+   ],
+   "raw": 67,
+   "fmt": "i0",
+   "formatted": "67"
+  },
+  "D6_SENTENCE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "descriptives",
+    "D6_retest"
+   ],
+   "formatted": "Retests from $t_4$ to $t_5$ (D6): Ranking, v1.14's H3\\_Retest\\_Reliability as issued ($\\rho$ = 0.848, $n$ = 67, CONFIRMED); Presence, Consistency and Grounding, none ($t_5$ values not supplied, §11.3); Coverage and Sentiment, none by design.",
+   "numbers": [
+    "D6_R_RHO",
+    "D6_R_N"
+   ]
+  },
+  "TABLE_D1": {
+   "kind": "table",
+   "formatted": "| Part | Rated | Median | IQR | Range |\n|:---------------|-----:|------:|------------:|-------------:|\n| Presence | 112 | 45.7 | 34.6 to 65.4 | 0.0 to 100.0 |\n| Consistency | 70 | 94.5 | 88.6 to 97.6 | 53.4 to 100.0 |\n| Ranking | 71 | −3.0 | −5.0 to −2.0 | −9.0 to −1.0 |\n| Sentiment | 0 | -- | -- | -- |\n| Coverage | 51 | 22.4 | 16.5 to 27.3 | 3.5 to 50.0 |\n| Grounding | 42 | 6.5 | 0.0 to 19.5 | 0.0 to 60.0 |",
+   "cells": [
+    {
+     "formatted": "112",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "P",
+      "all",
+      "n_rated"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "45.7",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "P",
+      "all",
+      "median"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "34.6",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "P",
+      "all",
+      "q25"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "65.4",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "P",
+      "all",
+      "q75"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "0.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "P",
+      "all",
+      "min"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "100.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "P",
+      "all",
+      "max"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "70",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "C",
+      "all",
+      "n_rated"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "94.5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "C",
+      "all",
+      "median"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "88.6",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "C",
+      "all",
+      "q25"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "97.6",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "C",
+      "all",
+      "q75"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "53.4",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "C",
+      "all",
+      "min"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "100.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "C",
+      "all",
+      "max"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "71",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "R",
+      "all",
+      "n_rated"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "−3.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "R",
+      "all",
+      "median"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "−5.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "R",
+      "all",
+      "q25"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "−2.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "R",
+      "all",
+      "q75"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "−9.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "R",
+      "all",
+      "min"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "−1.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "R",
+      "all",
+      "max"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "51",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "Cov",
+      "all",
+      "n_rated"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "22.4",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "Cov",
+      "all",
+      "median"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "16.5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "Cov",
+      "all",
+      "q25"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "27.3",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "Cov",
+      "all",
+      "q75"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "3.5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "Cov",
+      "all",
+      "min"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "50.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "Cov",
+      "all",
+      "max"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "42",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "G",
+      "all",
+      "n_rated"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "6.5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "G",
+      "all",
+      "median"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "0.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "G",
+      "all",
+      "q25"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "19.5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "G",
+      "all",
+      "q75"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "0.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "G",
+      "all",
+      "min"
+     ],
+     "fmt": "f1m"
+    },
+    {
+     "formatted": "60.0",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D1_distributions",
+      "G",
+      "all",
+      "max"
+     ],
+     "fmt": "f1m"
+    }
+   ]
+  },
+  "TABLE_D9": {
+   "kind": "table",
+   "formatted": "| Category | 0 | 1 | 2 | 3 |\n|:--------------|----:|----:|----:|----:|\n| Headphones | 0 | 4 | 2 | 10 |\n| Skincare | 0 | 11 | 6 | 7 |\n| Cosmetics | 0 | 8 | 5 | 11 |\n| Automotive | 0 | 10 | 6 | 8 |\n| Spirits | 0 | 5 | 8 | 11 |",
+   "cells": [
+    {
+     "formatted": "4",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.19",
+      "1"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "2",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.19",
+      "2"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "10",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.19",
+      "3"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "11",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.20",
+      "1"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "6",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.20",
+      "2"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "7",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.20",
+      "3"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "8",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.21",
+      "1"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.21",
+      "2"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "11",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.21",
+      "3"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "10",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.22",
+      "1"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "6",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.22",
+      "2"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "8",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.22",
+      "3"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "5",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.23",
+      "1"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "8",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.23",
+      "2"
+     ],
+     "fmt": "i0"
+    },
+    {
+     "formatted": "11",
+     "source": "results",
+     "path": [
+      "descriptives",
+      "D9_coverage",
+      "rated_parts_per_unit",
+      "K",
+      "v0.23",
+      "3"
+     ],
+     "fmt": "i0"
+    }
+   ]
+  }
+ }
+}
