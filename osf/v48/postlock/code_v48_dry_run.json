@@ -1,0 +1,25 @@
+{
+ "judge": "claude-sonnet-5-5",
+ "judge_settings": "t5's (code_t5_v0_45.SuccessorJudgeClient): no temperature, thinking between_tools, effort low, max_tokens 10",
+ "recognition_judge_calls_planned": 120,
+ "per_model": {
+  "claude-opus-4-5": 24,
+  "gpt-4o": 24,
+  "gpt-4o-mini": 24,
+  "gemini-2.5-flash": 24,
+  "gemini-2.5-flash-lite": 24
+ },
+ "expected_section_7": 120,
+ "matches_section_7": true,
+ "alias_resolution_probe_calls": 1,
+ "elaboration_requests_sent": 0,
+ "elaboration_requests_possible_not_sent": 30,
+ "cost_estimate_usd": 0.34759,
+ "cost_rule": "120 x $0.0028966 (section 7)",
+ "spend_before_coding_usd": 1.99430455,
+ "guard_state_before": "running",
+ "spend_after_estimate_usd": 2.34189655,
+ "pause_usd": 5.0,
+ "hard_stop_usd": 10.0,
+ "network_calls_made_by_dry_run": 0
+}
