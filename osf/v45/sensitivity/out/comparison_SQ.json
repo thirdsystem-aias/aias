@@ -1,0 +1,116 @@
+{
+ "sensitivity": "S-Q (U+2019/U+2018 -> U+0027 before coding; DEVIATIONS Entry 2)",
+ "tests": [
+  {
+   "test": "H_Stab_Presence",
+   "primary": {
+    "panel": "N3",
+    "n": 112,
+    "rho": 0.9678552638523943,
+    "p_perm": 9.999000099990002e-05,
+    "delta": -0.002810846560846558,
+    "verdict": "CONFIRMED"
+   },
+   "SQ": {
+    "panel": "N3",
+    "n": 112,
+    "rho": 0.9679599036424817,
+    "p_perm": 9.999000099990002e-05,
+    "delta": -0.0024801587301587283,
+    "verdict": "CONFIRMED"
+   },
+   "same_verdict": true,
+   "flag": ""
+  },
+  {
+   "test": "H_Stab_Consistency",
+   "primary": {
+    "n": 78,
+    "rho": 0.6873122656496832,
+    "p_perm": 9.999000099990002e-05,
+    "delta": -0.0020390196153771147,
+    "verdict": "CONFIRMED"
+   },
+   "SQ": {
+    "n": 78,
+    "rho": 0.6815906234798628,
+    "p_perm": 9.999000099990002e-05,
+    "delta": -0.005181465404881713,
+    "verdict": "CONFIRMED"
+   },
+   "same_verdict": true,
+   "flag": ""
+  },
+  {
+   "test": "H_Stab_Drift",
+   "primary": {
+    "panel": "N3",
+    "p_exact": 0.293,
+    "SR": 0.9973557452534936,
+    "D": 0.0023854396043736514,
+    "verdict": "CONFIRMED"
+   },
+   "SQ": {
+    "panel": "N3",
+    "p_exact": 0.219,
+    "SR": 0.9964417941212396,
+    "D": 0.003218719834663782,
+    "verdict": "CONFIRMED"
+   },
+   "same_verdict": true,
+   "flag": ""
+  },
+  {
+   "test": "H_Stab_Search_Presence",
+   "primary": {
+    "panel": "N3",
+    "n": 112,
+    "rho": 0.9549484737841888,
+    "p_perm": 9.999000099990002e-05,
+    "delta": 0.00396825396825397,
+    "verdict": "CONFIRMED"
+   },
+   "SQ": {
+    "panel": "N3",
+    "n": 112,
+    "rho": 0.9565982962672644,
+    "p_perm": 9.999000099990002e-05,
+    "delta": 0.0052910052910052924,
+    "verdict": "CONFIRMED"
+   },
+   "same_verdict": true,
+   "flag": ""
+  }
+ ],
+ "parts": {
+  "Presence": {
+   "primary": "H_Stab_Presence",
+   "SQ": "H_Stab_Presence"
+  },
+  "Consistency": {
+   "primary": "H_Stab_Consistency",
+   "SQ": "H_Stab_Consistency"
+  },
+  "Ranking": {
+   "primary": "PENDING",
+   "SQ": "PENDING"
+  },
+  "Grounding": {
+   "primary": "NOT MEASURED",
+   "SQ": "NOT MEASURED"
+  },
+  "Coverage": {
+   "primary": "NOT MEASURED",
+   "SQ": "NOT MEASURED"
+  },
+  "Sentiment": {
+   "primary": "NOT MEASURED",
+   "SQ": "NOT MEASURED"
+  }
+ },
+ "P_alongside_rho": {
+  "primary": 0.9680290720998054,
+  "SQ": 0.9681334743264448
+ },
+ "all_verdicts_same": true
+}

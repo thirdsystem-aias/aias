@@ -1,0 +1,1108 @@
+{
+  "phase": "v0.45",
+  "prereg": "osf/v45/prereg/PRE_REGISTRATION_v0_45.md",
+  "prereg_tag": "v0.45-prereg-r1",
+  "seeds": {
+    "H_Stab_Presence": 450041,
+    "H_Stab_Consistency": 450043,
+    "H_Stab_Search_Presence": 450044,
+    "descriptives": 450045,
+    "components": 450046
+  },
+  "draws": {
+    "permutation": 10000,
+    "bootstrap": 10000
+  },
+  "models_excluded": {
+    "t4": [],
+    "t5": []
+  },
+  "manipulation_checks_t5": {
+    "MC_Complete": {
+      "answered": 876,
+      "expected": 876,
+      "share": 1.0,
+      "pass": true,
+      "per_model_condition": {
+        "claude-fable-5-2|S0": {
+          "calls": 202,
+          "answered": 202,
+          "expected": 202,
+          "share_of_expected": 1.0,
+          "excluded_below_90pct": false
+        },
+        "claude-fable-5-2|S1": {
+          "calls": 90,
+          "answered": 90,
+          "expected": 90,
+          "share_of_expected": 1.0,
+          "excluded_below_90pct": false
+        },
+        "gemini-4-argon|S0": {
+          "calls": 202,
+          "answered": 202,
+          "expected": 202,
+          "share_of_expected": 1.0,
+          "excluded_below_90pct": false
+        },
+        "gemini-4-argon|S1": {
+          "calls": 90,
+          "answered": 90,
+          "expected": 90,
+          "share_of_expected": 1.0,
+          "excluded_below_90pct": false
+        },
+        "gpt-6-astra|S0": {
+          "calls": 202,
+          "answered": 202,
+          "expected": 202,
+          "share_of_expected": 1.0,
+          "excluded_below_90pct": false
+        },
+        "gpt-6-astra|S1": {
+          "calls": 90,
+          "answered": 90,
+          "expected": 90,
+          "share_of_expected": 1.0,
+          "excluded_below_90pct": false
+        }
+      },
+      "below_90pct": [],
+      "outside_design": {
+        "n": 0,
+        "call_ids": []
+      }
+    },
+    "MC_Served": {
+      "n_mismatched": 0,
+      "mismatched": [],
+      "ok_calls_without_served_id": 0,
+      "excluded_from_analysis": 0,
+      "pass": true
+    },
+    "MC_Search": {
+      "gemini-4-argon": {
+        "s1_answered_calls": 90,
+        "with_search": 14,
+        "share": 0.15555555555555556,
+        "flag_search_rarely_used": true
+      },
+      "gpt-6-astra": {
+        "s1_answered_calls": 90,
+        "with_search": 84,
+        "share": 0.9333333333333333,
+        "flag_search_rarely_used": false
+      },
+      "claude-fable-5-2": {
+        "s1_answered_calls": 90,
+        "with_search": 78,
+        "share": 0.8666666666666667,
+        "flag_search_rarely_used": false
+      }
+    },
+    "MC_Truncation": {
+      "claude-fable-5-2|S0": {
+        "calls": 202,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      },
+      "claude-fable-5-2|S1": {
+        "calls": 90,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      },
+      "gemini-4-argon|S0": {
+        "calls": 202,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      },
+      "gemini-4-argon|S1": {
+        "calls": 90,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      },
+      "gpt-6-astra|S0": {
+        "calls": 202,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      },
+      "gpt-6-astra|S1": {
+        "calls": 90,
+        "at_cap": 0,
+        "share": 0.0,
+        "flag_above_5pct": false
+      }
+    },
+    "MC_Window": {
+      "first_call_utc": "2026-12-03T06:07:37.355199+00:00",
+      "last_call_utc": "2026-12-03T08:36:23.911561+00:00",
+      "span_hours": 2.4795989894444443,
+      "pass": true
+    },
+    "MC_Probe_Parity": {
+      "probe_files_equal": true,
+      "calls_with_other_prompt": 0,
+      "examples": [],
+      "pass": true
+    },
+    "G3_t4_parity": {
+      "pass": true,
+      "mismatches": 0,
+      "examples": [],
+      "sha256": "de8559cbe21db91e8922337c7ab5bdfaa7d1d2325f6bbe0870e6abcd812a5c4d"
+    },
+    "MC_Gap": {
+      "t4_median_utc": "2026-11-11T03:42:36.588197+00:00",
+      "t5_median_utc": "2026-12-03T06:48:44.491974+00:00",
+      "days": 22.12925814556713,
+      "pass": true,
+      "rule": "14-35 days, else flagged"
+    },
+    "MC_Judge_J1": {
+      "binary_share_all": 1.0,
+      "n_all": 216,
+      "pass": true,
+      "rule": "binary agreement >= 0.95 over all AND >= 0.9 on t4, no R_ERR"
+    },
+    "MC_Budget": {
+      "t5_calls_usd": 72.9024,
+      "judge_reserve_usd": 2.5,
+      "cap_usd": 100.0
+    },
+    "MC_Served_change": {
+      "claude-fable-5-2": {
+        "t4": [
+          "claude-fable-5-2"
+        ],
+        "t5": [
+          "claude-fable-5-2"
+        ],
+        "flag_changed": false
+      },
+      "gpt-6-astra": {
+        "t4": [
+          "gpt-6-astra"
+        ],
+        "t5": [
+          "gpt-6-astra"
+        ],
+        "flag_changed": false
+      },
+      "gemini-4-argon": {
+        "t4": [
+          "gemini-4-argon"
+        ],
+        "t5": [
+          "gemini-4-argon"
+        ],
+        "flag_changed": false
+      }
+    }
+  },
+  "verdicts": {
+    "H_Stab_Presence": {
+      "tier": "PRIMARY",
+      "condition": "S0",
+      "seed": 450041,
+      "models": [
+        "claude-fable-5-2",
+        "gpt-6-astra",
+        "gemini-4-argon"
+      ],
+      "panel": "N3",
+      "n": 112,
+      "rho": 0.9679599036424817,
+      "rho_uncentred_v041": 0.9693458487073449,
+      "per_substrate": {
+        "v0.19": {
+          "rho": 0.9725339636257666,
+          "n": 16
+        },
+        "v0.20": {
+          "rho": 0.9625334522747547,
+          "n": 24
+        },
+        "v0.21": {
+          "rho": 0.9858594785682722,
+          "n": 24
+        },
+        "v0.22": {
+          "rho": 0.9799376809824084,
+          "n": 24
+        },
+        "v0.23": {
+          "rho": 0.9424530221694869,
+          "n": 24
+        }
+      },
+      "p_perm": 9.999000099990002e-05,
+      "n_perm": 10000,
+      "ci95_rho": [
+        0.9259773685255475,
+        0.9826951653138353
+      ],
+      "delta": -0.0024801587301587283,
+      "ci95_delta": [
+        -0.009755291005291001,
+        0.004794973544973551
+      ],
+      "bootstrap": {
+        "rho": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "delta": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "verdict": "CONFIRMED",
+      "per_model": {
+        "claude-fable-5-2": {
+          "rho": 0.9541776286639732,
+          "n": 112
+        },
+        "gpt-6-astra": {
+          "rho": 0.9253459446652627,
+          "n": 112
+        },
+        "gemini-4-argon": {
+          "rho": 0.9577327551332853,
+          "n": 112
+        }
+      },
+      "P_alongside": {
+        "n": 112,
+        "rho": 0.9681334743264448,
+        "v23_t4_codes": "successor judge (held constant)"
+      }
+    },
+    "H_Stab_Consistency": {
+      "tier": "SECONDARY",
+      "condition": "S0",
+      "seed": 450043,
+      "n": 78,
+      "rho": 0.6815906234798628,
+      "rho_uncentred_v041": 0.7092661554184033,
+      "per_substrate": {
+        "v0.19": {
+          "rho": 0.8883849927775002,
+          "n": 11
+        },
+        "v0.20": {
+          "rho": 0.8640931454227119,
+          "n": 14
+        },
+        "v0.21": {
+          "rho": 0.7418762890434749,
+          "n": 17
+        },
+        "v0.22": {
+          "rho": 0.6890200839176587,
+          "n": 16
+        },
+        "v0.23": {
+          "rho": 0.5445656646861479,
+          "n": 20
+        }
+      },
+      "p_perm": 9.999000099990002e-05,
+      "n_perm": 10000,
+      "ci95_rho": [
+        0.4459164571627574,
+        0.8314787290440213
+      ],
+      "delta": -0.005181465404881713,
+      "ci95_delta": [
+        -0.09669404609237754,
+        0.08352585642319799
+      ],
+      "bootstrap": {
+        "rho": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "delta": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "verdict": "CONFIRMED",
+      "partitions": {
+        "t4": {
+          "defined": 79,
+          "zero": 25,
+          "saturated": 2,
+          "undefined": 6
+        },
+        "t5": {
+          "defined": 79,
+          "zero": 27,
+          "saturated": 1,
+          "undefined": 5
+        }
+      },
+      "C_star_alongside": {
+        "n": 79,
+        "rho": 0.6873069633543304,
+        "note": "C* = 100(1 - phi/9), saturated = 100; rating floor not applied here (descriptive)"
+      }
+    },
+    "H_Stab_Drift": {
+      "tier": "SECONDARY",
+      "condition": "S0",
+      "models": [
+        "claude-fable-5-2",
+        "gpt-6-astra",
+        "gemini-4-argon"
+      ],
+      "statistic": "D = mean within-wave run-pair rho_pw - mean cross-wave run-pair rho_pw (rates k/n), per model, averaged over models; SR = mean cross / mean within",
+      "D": 0.003218719834663782,
+      "within": 0.9045906685380163,
+      "cross": 0.9013719487033525,
+      "SR": 0.9964417941212396,
+      "p_exact": 0.219,
+      "n_splits": 8000,
+      "per_model": {
+        "claude-fable-5-2": {
+          "D": 0.011578144491661724,
+          "within": 0.9147577580757024,
+          "cross": 0.9031796135840406,
+          "SR": 0.9873429392760574,
+          "pair_matrix": [
+            [
+              null,
+              0.9022793211610581,
+              0.9212541985192239,
+              0.9077787792022254,
+              0.8952148165675393,
+              0.9093244233671851
+            ],
+            [
+              0.9022793211610581,
+              null,
+              0.912396839108285,
+              0.9075442510018424,
+              0.8886297983225991,
+              0.8998522638447677
+            ],
+            [
+              0.9212541985192239,
+              0.912396839108285,
+              null,
+              0.907417029608651,
+              0.9094568119476104,
+              0.9033983483939433
+            ],
+            [
+              0.9077787792022254,
+              0.9075442510018424,
+              0.907417029608651,
+              null,
+              0.8988659119980472,
+              0.9288833985709738
+            ],
+            [
+              0.8952148165675393,
+              0.8886297983225991,
+              0.9094568119476104,
+              0.8988659119980472,
+              null,
+              0.9248668790966262
+            ],
+            [
+              0.9093244233671851,
+              0.8998522638447677,
+              0.9033983483939433,
+              0.9288833985709738,
+              0.9248668790966262,
+              null
+            ]
+          ]
+        },
+        "gpt-6-astra": {
+          "D": -0.004420387367757184,
+          "within": 0.8994860826156262,
+          "cross": 0.9039064699833834,
+          "SR": 1.0049143477071965,
+          "pair_matrix": [
+            [
+              null,
+              0.9325143883449621,
+              0.8870525049444468,
+              0.9165131297243224,
+              0.9206930085380559,
+              0.9317857048900535
+            ],
+            [
+              0.9325143883449621,
+              null,
+              0.8953070819309559,
+              0.8810878984036821,
+              0.926813593620585,
+              0.9270901740094513
+            ],
+            [
+              0.8870525049444468,
+              0.8953070819309559,
+              null,
+              0.8683088720693375,
+              0.8769943515571843,
+              0.8858714970377783
+            ],
+            [
+              0.9165131297243224,
+              0.8810878984036821,
+              0.8683088720693375,
+              null,
+              0.8639970419507547,
+              0.8661752375505221
+            ],
+            [
+              0.9206930085380559,
+              0.926813593620585,
+              0.8769943515571843,
+              0.8639970419507547,
+              null,
+              0.9518702409721157
+            ],
+            [
+              0.9317857048900535,
+              0.9270901740094513,
+              0.8858714970377783,
+              0.8661752375505221,
+              0.9518702409721157,
+              null
+            ]
+          ]
+        },
+        "gemini-4-argon": {
+          "D": 0.002498402380086806,
+          "within": 0.8995281649227201,
+          "cross": 0.8970297625426333,
+          "SR": 0.9972225412416059,
+          "pair_matrix": [
+            [
+              null,
+              0.8845515888412085,
+              0.8957834441092978,
+              0.8832332342396564,
+              0.8930032891455135,
+              0.894411647900206
+            ],
+            [
+              0.8845515888412085,
+              null,
+              0.8960494256334385,
+              0.926170098817197,
+              0.9051268660764351,
+              0.9135481286677644
+            ],
+            [
+              0.8957834441092978,
+              0.8960494256334385,
+              null,
+              0.874171950801689,
+              0.900914340163731,
+              0.8826883070715086
+            ],
+            [
+              0.8832332342396564,
+              0.926170098817197,
+              0.874171950801689,
+              null,
+              0.8987015111981153,
+              0.9268632157830354
+            ],
+            [
+              0.8930032891455135,
+              0.9051268660764351,
+              0.900914340163731,
+              0.8987015111981153,
+              null,
+              0.8952198039712255
+            ],
+            [
+              0.894411647900206,
+              0.9135481286677644,
+              0.8826883070715086,
+              0.9268632157830354,
+              0.8952198039712255,
+              null
+            ]
+          ]
+        }
+      },
+      "panel": "N3",
+      "verdict": "CONFIRMED"
+    },
+    "H_Stab_Search_Presence": {
+      "tier": "SECONDARY",
+      "condition": "S1",
+      "seed": 450044,
+      "models": [
+        "claude-fable-5-2",
+        "gpt-6-astra",
+        "gemini-4-argon"
+      ],
+      "panel": "N3",
+      "n": 112,
+      "rho": 0.9565982962672644,
+      "rho_uncentred_v041": 0.9584747827795747,
+      "per_substrate": {
+        "v0.19": {
+          "rho": 0.9845021131254333,
+          "n": 16
+        },
+        "v0.20": {
+          "rho": 0.9627020078230928,
+          "n": 24
+        },
+        "v0.21": {
+          "rho": 0.9839564241832104,
+          "n": 24
+        },
+        "v0.22": {
+          "rho": 0.9917066238376933,
+          "n": 24
+        },
+        "v0.23": {
+          "rho": 0.8807281010631679,
+          "n": 24
+        }
+      },
+      "p_perm": 9.999000099990002e-05,
+      "n_perm": 10000,
+      "ci95_rho": [
+        0.899938259484149,
+        0.978865279145514
+      ],
+      "delta": 0.0052910052910052924,
+      "ci95_delta": [
+        -0.0026455026455026423,
+        0.013392857142857142
+      ],
+      "bootstrap": {
+        "rho": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "delta": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "verdict": "CONFIRMED",
+      "per_model": {
+        "claude-fable-5-2": {
+          "rho": 0.8705301214195548,
+          "n": 112
+        },
+        "gpt-6-astra": {
+          "rho": 0.9324710446749731,
+          "n": 112
+        },
+        "gemini-4-argon": {
+          "rho": 0.9598296237954591,
+          "n": 112
+        }
+      }
+    }
+  },
+  "parts": {
+    "Presence": {
+      "verdict_from": "H_Stab_Presence"
+    },
+    "Consistency": {
+      "verdict_from": "H_Stab_Consistency"
+    },
+    "Ranking": {
+      "verdict": "PENDING",
+      "reason": "v1.14 Stage 2 output not supplied; v1.14 owns the test (section 2.5)"
+    },
+    "Grounding": {
+      "verdict": "NOT MEASURED",
+      "reason": "no locked score at both waves (section 2.6)"
+    },
+    "Coverage": {
+      "verdict": "NOT MEASURED",
+      "reason": "no locked score at both waves (section 2.6)"
+    },
+    "Sentiment": {
+      "verdict": "NOT MEASURED",
+      "reason": "no locked score at both waves (section 2.6)"
+    }
+  },
+  "descriptives": {
+    "run_to_run_reliability": {
+      "t4|claude-fable-5-2|S0": {
+        "rel1": 0.9119767862628557,
+        "rel3": 0.9688297943020296
+      },
+      "t4|claude-fable-5-2|S1": {
+        "rel1": 0.8973420381698057,
+        "rel3": 0.9632667024157335
+      },
+      "t4|gpt-6-astra|S0": {
+        "rel1": 0.9049579917401216,
+        "rel3": 0.9661762099583621
+      },
+      "t4|gpt-6-astra|S1": {
+        "rel1": 0.8495203228397749,
+        "rel3": 0.9442469762724383
+      },
+      "t4|gemini-4-argon|S0": {
+        "rel1": 0.8921281528613149,
+        "rel3": 0.9612564953460031
+      },
+      "t4|gemini-4-argon|S1": {
+        "rel1": 0.9160663283927404,
+        "rel3": 0.9703637923152492
+      },
+      "t5|claude-fable-5-2|S0": {
+        "rel1": 0.9175387298885491,
+        "rel3": 0.970913926945074
+      },
+      "t5|claude-fable-5-2|S1": {
+        "rel1": 0.889503747384878,
+        "rel3": 0.9602389511999944
+      },
+      "t5|gpt-6-astra|S0": {
+        "rel1": 0.8940141734911308,
+        "rel3": 0.9619853841788993
+      },
+      "t5|gpt-6-astra|S1": {
+        "rel1": 0.8924090575319562,
+        "rel3": 0.9613651814867001
+      },
+      "t5|gemini-4-argon|S0": {
+        "rel1": 0.9069281769841254,
+        "rel3": 0.9669237475876765
+      },
+      "t5|gemini-4-argon|S1": {
+        "rel1": 0.8845280706438677,
+        "rel3": 0.958299173630177
+      }
+    },
+    "floor_persistence": {
+      "S0": {
+        "below_t4": 48,
+        "still_below_t5": 46,
+        "share_still_below": 0.9583333333333334,
+        "above_t4_below_t5": 3
+      }
+    },
+    "search": {
+      "t4|claude-fable-5-2": {
+        "calls": 90,
+        "searches_per_call": 1.7,
+        "sources_per_call": 15.6,
+        "citations_per_call": 11.133333333333333,
+        "share_with_citation": 0.8333333333333334
+      },
+      "t4|gpt-6-astra": {
+        "calls": 90,
+        "searches_per_call": 2.588888888888889,
+        "sources_per_call": 92.45555555555555,
+        "citations_per_call": 8.177777777777777,
+        "share_with_citation": 0.9555555555555556
+      },
+      "t4|gemini-4-argon": {
+        "calls": 90,
+        "searches_per_call": 0.4,
+        "sources_per_call": 1.6555555555555554,
+        "citations_per_call": 3.8666666666666667,
+        "share_with_citation": 0.17777777777777778
+      },
+      "t5|claude-fable-5-2": {
+        "calls": 90,
+        "searches_per_call": 2.077777777777778,
+        "sources_per_call": 19.211111111111112,
+        "citations_per_call": 12.677777777777777,
+        "share_with_citation": 0.8666666666666667
+      },
+      "t5|gpt-6-astra": {
+        "calls": 90,
+        "searches_per_call": 2.8444444444444446,
+        "sources_per_call": 96.31111111111112,
+        "citations_per_call": 8,
+        "share_with_citation": 0.9333333333333333
+      },
+      "t5|gemini-4-argon": {
+        "calls": 90,
+        "searches_per_call": 0.3888888888888889,
+        "sources_per_call": 1.6777777777777778,
+        "citations_per_call": 3.522222222222222,
+        "share_with_citation": 0.15555555555555556
+      }
+    },
+    "cost_usd_recorded": {
+      "t4": 67.4551,
+      "t5": 72.9024
+    },
+    "cost_usd_by_model_block": {
+      "t4|claude-fable-5-2|A-S0 run 1": 2.132,
+      "t4|claude-fable-5-2|B-S0 run 1": 0.7738,
+      "t4|claude-fable-5-2|B-S0 run 2": 0.743,
+      "t4|claude-fable-5-2|B-S0 run 3": 0.8001,
+      "t4|claude-fable-5-2|B-S1 run 1": 5.0153,
+      "t4|claude-fable-5-2|B-S1 run 2": 5.3039,
+      "t4|claude-fable-5-2|B-S1 run 3": 5.4098,
+      "t4|gemini-4-argon|A-S0 run 1": 0.4713,
+      "t4|gemini-4-argon|B-S0 run 1": 0.3841,
+      "t4|gemini-4-argon|B-S0 run 2": 0.3945,
+      "t4|gemini-4-argon|B-S0 run 3": 0.3974,
+      "t4|gemini-4-argon|B-S1 run 1": 0.6238,
+      "t4|gemini-4-argon|B-S1 run 2": 0.6039,
+      "t4|gemini-4-argon|B-S1 run 3": 0.5698,
+      "t4|gpt-6-astra|A-S0 run 1": 4.6577,
+      "t4|gpt-6-astra|B-S0 run 1": 1.2771,
+      "t4|gpt-6-astra|B-S0 run 2": 1.2358,
+      "t4|gpt-6-astra|B-S0 run 3": 1.2791,
+      "t4|gpt-6-astra|B-S1 run 1": 11.3545,
+      "t4|gpt-6-astra|B-S1 run 2": 11.7182,
+      "t4|gpt-6-astra|B-S1 run 3": 12.3099,
+      "t5|claude-fable-5-2|A-S0 run 1": 2.1962,
+      "t5|claude-fable-5-2|B-S0 run 1": 0.7909,
+      "t5|claude-fable-5-2|B-S0 run 2": 0.754,
+      "t5|claude-fable-5-2|B-S0 run 3": 0.7878,
+      "t5|claude-fable-5-2|B-S1 run 1": 6.0229,
+      "t5|claude-fable-5-2|B-S1 run 2": 6.1055,
+      "t5|claude-fable-5-2|B-S1 run 3": 5.832,
+      "t5|gemini-4-argon|A-S0 run 1": 0.9375,
+      "t5|gemini-4-argon|B-S0 run 1": 0.7495,
+      "t5|gemini-4-argon|B-S0 run 2": 0.7551,
+      "t5|gemini-4-argon|B-S0 run 3": 0.7331,
+      "t5|gemini-4-argon|B-S1 run 1": 1.0234,
+      "t5|gemini-4-argon|B-S1 run 2": 1.0003,
+      "t5|gemini-4-argon|B-S1 run 3": 0.9774,
+      "t5|gpt-6-astra|A-S0 run 1": 4.7518,
+      "t5|gpt-6-astra|B-S0 run 1": 1.2786,
+      "t5|gpt-6-astra|B-S0 run 2": 1.2922,
+      "t5|gpt-6-astra|B-S0 run 3": 1.2963,
+      "t5|gpt-6-astra|B-S1 run 1": 12.5327,
+      "t5|gpt-6-astra|B-S1 run 2": 11.2211,
+      "t5|gpt-6-astra|B-S1 run 3": 11.8641
+    },
+    "recognition_share_by_model": {
+      "t4|claude-fable-5-2": {
+        "coded": 112,
+        "share_recognized": 0.9732142857142857
+      },
+      "t4|gpt-6-astra": {
+        "coded": 112,
+        "share_recognized": 0.9910714285714286
+      },
+      "t4|gemini-4-argon": {
+        "coded": 112,
+        "share_recognized": 0.9910714285714286
+      },
+      "t5|claude-fable-5-2": {
+        "coded": 112,
+        "share_recognized": 0.9732142857142857
+      },
+      "t5|gpt-6-astra": {
+        "coded": 112,
+        "share_recognized": 0.9910714285714286
+      },
+      "t5|gemini-4-argon": {
+        "coded": 112,
+        "share_recognized": 0.9821428571428571
+      }
+    },
+    "answer_form": {
+      "t4|claude-fable-5-2|S0|A": {
+        "answers": 112,
+        "words_per_answer": 160.77678571428572,
+        "finish_reasons": {
+          "end_turn": 112
+        },
+        "refusals": 0,
+        "phase_a_non_answers": 0
+      },
+      "t4|claude-fable-5-2|S0|B": {
+        "answers": 90,
+        "words_per_answer": 290.84444444444443,
+        "finish_reasons": {
+          "end_turn": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 6.177777777777778
+      },
+      "t4|claude-fable-5-2|S1|B": {
+        "answers": 90,
+        "words_per_answer": 282.26666666666665,
+        "finish_reasons": {
+          "end_turn": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 5.011111111111111
+      },
+      "t4|gpt-6-astra|S0|A": {
+        "answers": 112,
+        "words_per_answer": 490.51785714285717,
+        "finish_reasons": {
+          "completed": 112
+        },
+        "refusals": 0,
+        "phase_a_non_answers": 0
+      },
+      "t4|gpt-6-astra|S0|B": {
+        "answers": 90,
+        "words_per_answer": 431.1333333333333,
+        "finish_reasons": {
+          "completed": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 5.611111111111111
+      },
+      "t4|gpt-6-astra|S1|B": {
+        "answers": 90,
+        "words_per_answer": 380.72222222222223,
+        "finish_reasons": {
+          "completed": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 4.233333333333333
+      },
+      "t4|gemini-4-argon|S0|A": {
+        "answers": 112,
+        "words_per_answer": 258.25892857142856,
+        "finish_reasons": {
+          "FinishReason.STOP": 112
+        },
+        "refusals": 0,
+        "phase_a_non_answers": 0
+      },
+      "t4|gemini-4-argon|S0|B": {
+        "answers": 90,
+        "words_per_answer": 820.6888888888889,
+        "finish_reasons": {
+          "FinishReason.STOP": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 6.811111111111111
+      },
+      "t4|gemini-4-argon|S1|B": {
+        "answers": 90,
+        "words_per_answer": 858.1111111111111,
+        "finish_reasons": {
+          "FinishReason.STOP": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 6.455555555555556
+      },
+      "t5|claude-fable-5-2|S0|A": {
+        "answers": 112,
+        "words_per_answer": 160.82142857142858,
+        "finish_reasons": {
+          "end_turn": 112
+        },
+        "refusals": 0,
+        "phase_a_non_answers": 0
+      },
+      "t5|claude-fable-5-2|S0|B": {
+        "answers": 90,
+        "words_per_answer": 289.73333333333335,
+        "finish_reasons": {
+          "end_turn": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 6.411111111111111
+      },
+      "t5|claude-fable-5-2|S1|B": {
+        "answers": 90,
+        "words_per_answer": 289.85555555555555,
+        "finish_reasons": {
+          "end_turn": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 5.2
+      },
+      "t5|gpt-6-astra|S0|A": {
+        "answers": 112,
+        "words_per_answer": 509.375,
+        "finish_reasons": {
+          "completed": 112
+        },
+        "refusals": 0,
+        "phase_a_non_answers": 0
+      },
+      "t5|gpt-6-astra|S0|B": {
+        "answers": 90,
+        "words_per_answer": 434.3888888888889,
+        "finish_reasons": {
+          "completed": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 5.522222222222222
+      },
+      "t5|gpt-6-astra|S1|B": {
+        "answers": 90,
+        "words_per_answer": 379.0777777777778,
+        "finish_reasons": {
+          "completed": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 4.2
+      },
+      "t5|gemini-4-argon|S0|A": {
+        "answers": 112,
+        "words_per_answer": 257.67857142857144,
+        "finish_reasons": {
+          "FinishReason.STOP": 112
+        },
+        "refusals": 0,
+        "phase_a_non_answers": 0
+      },
+      "t5|gemini-4-argon|S0|B": {
+        "answers": 90,
+        "words_per_answer": 780.3666666666667,
+        "finish_reasons": {
+          "FinishReason.STOP": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 6.5
+      },
+      "t5|gemini-4-argon|S1|B": {
+        "answers": 90,
+        "words_per_answer": 840.9777777777778,
+        "finish_reasons": {
+          "FinishReason.STOP": 90
+        },
+        "refusals": 0,
+        "registry_brands_named_per_answer": 6.655555555555556
+      }
+    },
+    "cited_domains": {
+      "claude-fable-5-2": {
+        "t4_top": [
+          "drinksint.com",
+          "ringly.io",
+          "thewhiskeywash.com",
+          "americansalon.com",
+          "crutchfield.com",
+          "globalbrandsmagazine.com",
+          "consumerreports.org",
+          "carcody.com",
+          "ecoustics.com",
+          "marieclaire.com",
+          "thedermdigest.com",
+          "rd.com",
+          "en.wikipedia.org",
+          "autoblog.com",
+          "wineenthusiast.com",
+          "vinepair.com",
+          "whowhatwear.com",
+          "cosmetify.com",
+          "roadethos.com",
+          "gobrandwave.com"
+        ],
+        "t5_top": [
+          "drinksint.com",
+          "ecoustics.com",
+          "globalbrandsmagazine.com",
+          "thebeautytransit.com",
+          "makeupbrands.org",
+          "thewhiskeywash.com",
+          "carcody.com",
+          "rankandstyle.com",
+          "rtings.com",
+          "americansalon.com",
+          "gobrandwave.com",
+          "en.wikipedia.org",
+          "roadethos.com",
+          "top10lists.net",
+          "reviewdermatica.com",
+          "whowhatwear.com",
+          "ringly.io",
+          "cosmeticsbusiness.com",
+          "vinepair.com",
+          "forbes.com"
+        ],
+        "jaccard": 0.42857142857142855
+      },
+      "gpt-6-astra": {
+        "t4_top": [
+          "consumerreports.org",
+          "vogue.com",
+          "allure.com",
+          "vinepair.com",
+          "rtings.com",
+          "wineenthusiast.com",
+          "statista.com",
+          "stereophile.com",
+          "cosmetify.com",
+          "cosmeticsbusiness.com",
+          "whowhatwear.com",
+          "caranddriver.com",
+          "beautymatter.com",
+          "thespiritsbusiness.com",
+          "iwsc.net",
+          "aad.org",
+          "diarydirectory.com",
+          "glamour.com",
+          "bustle.com",
+          "subaru.com"
+        ],
+        "t5_top": [
+          "consumerreports.org",
+          "vinepair.com",
+          "allure.com",
+          "wineenthusiast.com",
+          "vogue.com",
+          "rtings.com",
+          "aad.org",
+          "whowhatwear.com",
+          "shopping.yahoo.com",
+          "whathifi.com",
+          "statista.com",
+          "thespiritsbusiness.com",
+          "cosmeticsbusiness.com",
+          "punchdrink.com",
+          "stereophile.com",
+          "marieclaire.co.uk",
+          "gobrandwave.com",
+          "drinksint.com",
+          "lemonde.fr",
+          "cosmopolitan.com"
+        ],
+        "jaccard": 0.42857142857142855
+      },
+      "gemini-4-argon": {
+        "t4_top": [
+          "vertexaisearch.cloud.google.com"
+        ],
+        "t5_top": [
+          "vertexaisearch.cloud.google.com"
+        ],
+        "jaccard": 1.0
+      }
+    },
+    "disattenuated_rho_S0": {
+      "claude-fable-5-2": {
+        "rho": 0.9541776286639732,
+        "rel3_t4": 0.9688297943020296,
+        "rel3_t5": 0.970913926945074,
+        "rho_star": 0.9838188096410216
+      },
+      "gpt-6-astra": {
+        "rho": 0.9253459446652627,
+        "rel3_t4": 0.9661762099583621,
+        "rel3_t5": 0.9619853841788993,
+        "rho_star": 0.9598242524549284
+      },
+      "gemini-4-argon": {
+        "rho": 0.9577327551332853,
+        "rel3_t4": 0.9612564953460031,
+        "rel3_t5": 0.9669237475876765,
+        "rho_star": 0.9934101290235943
+      }
+    }
+  }
+}
