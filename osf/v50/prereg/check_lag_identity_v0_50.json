@@ -1,0 +1,99 @@
+{
+ "B": 10000,
+ "worlds": [
+  {
+   "beta_planted": 0.45,
+   "n": 112,
+   "rho_X": 0.4785348243682759,
+   "lag_verdict_by_rule": "FALSIFIED",
+   "lag_labels_by_rule": [
+    "REVERSED"
+   ],
+   "v043_verdict_on_negX": "FALSIFIED",
+   "v043_labels_on_negX": [
+    "REVERSED"
+   ],
+   "checks": {
+    "rho_mirror": true,
+    "p_neg_equal": true,
+    "p_two_equal": true,
+    "ci90_mirror": true,
+    "ci95_mirror": true,
+    "verdict_equal": true
+   }
+  },
+  {
+   "beta_planted": 0.25,
+   "n": 112,
+   "rho_X": 0.2884176783865895,
+   "lag_verdict_by_rule": "FALSIFIED",
+   "lag_labels_by_rule": [
+    "REVERSED"
+   ],
+   "v043_verdict_on_negX": "FALSIFIED",
+   "v043_labels_on_negX": [
+    "REVERSED"
+   ],
+   "checks": {
+    "rho_mirror": true,
+    "p_neg_equal": true,
+    "p_two_equal": true,
+    "ci90_mirror": true,
+    "ci95_mirror": true,
+    "verdict_equal": true
+   }
+  },
+  {
+   "beta_planted": 0.0,
+   "n": 112,
+   "rho_X": -0.13863631610989577,
+   "lag_verdict_by_rule": "MARGINAL",
+   "lag_labels_by_rule": [],
+   "v043_verdict_on_negX": "MARGINAL",
+   "v043_labels_on_negX": [],
+   "checks": {
+    "rho_mirror": true,
+    "p_neg_equal": true,
+    "p_two_equal": true,
+    "ci90_mirror": true,
+    "ci95_mirror": true,
+    "verdict_equal": true
+   }
+  },
+  {
+   "beta_planted": -0.25,
+   "n": 112,
+   "rho_X": -0.2922007555880424,
+   "lag_verdict_by_rule": "CONFIRMED",
+   "lag_labels_by_rule": [],
+   "v043_verdict_on_negX": "CONFIRMED",
+   "v043_labels_on_negX": [],
+   "checks": {
+    "rho_mirror": true,
+    "p_neg_equal": true,
+    "p_two_equal": true,
+    "ci90_mirror": true,
+    "ci95_mirror": true,
+    "verdict_equal": true
+   }
+  },
+  {
+   "beta_planted": -0.45,
+   "n": 112,
+   "rho_X": -0.4182339770840909,
+   "lag_verdict_by_rule": "CONFIRMED",
+   "lag_labels_by_rule": [],
+   "v043_verdict_on_negX": "CONFIRMED",
+   "v043_labels_on_negX": [],
+   "checks": {
+    "rho_mirror": true,
+    "p_neg_equal": true,
+    "p_two_equal": true,
+    "ci90_mirror": true,
+    "ci95_mirror": true,
+    "verdict_equal": true
+   }
+  }
+ ],
+ "all_pass": true
+}
