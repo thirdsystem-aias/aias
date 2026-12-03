@@ -2540,6 +2540,30 @@
         "distribution": "public",
         "held": false,
         "note": "Tier 1 flagship report of the v0.44 industry-breadth wave (paper v0_44_paper.pdf, 22 pp), in report design system v2 like TS-FL-v0.40-r1. Row 32 review gate of 2026-11-24 (reviews/v0.44-report/2026-11-24.md). Approved by Pablo 2026-11-24, 8:55 am, with three fixes (OSF location of answers and coding, intro sentence on the refused starts cut, American spelling), applied in 39f566e. Deposited on OSF v44/report (osf.io/ec6wh), receipt reports/output/TS-FL-v0.44-r1_osf_receipt.json; linked on /studies/v0-44/ and the Studies list."
+      },
+      {
+        "code": "TS-SY-AIAS6.0Preview-r1",
+        "type": "SY",
+        "study": "AIAS6.0Preview",
+        "rev": "r1",
+        "title": "All the Parts at Once",
+        "date": "2026-12-03",
+        "date_source": "built after the data lock aias-6-0-preview-data-locked (Thu 2026-12-03); not yet deposited on OSF: replace with the OSF deposit date",
+        "tier": 1,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": "e7d57fe",
+        "git_branch": "aias-6.0-preview-build",
+        "repo_path": "osf/aias_6_0_preview/report/TS-SY-AIAS6.0Preview-r1_all-the-parts-at-once.pdf",
+        "osf_path": null,
+        "osf_version": null,
+        "sha256": "26610bc85441b4d65f9e95213dc6ed42f4b8b41fc119ca72c8e10219c33f892e",
+        "sha256_source": "built outside the repo (_runner_tmp/r1203_lane2/real2/report), 14 pages, 1329236 bytes, committed on aias-6.0-preview-build (git_commit is the parent build commit; this file's own commit is the next one on the branch)",
+        "website": null,
+        "status": "current",
+        "draft": false,
+        "distribution": "public",
+        "held": false
       }
     ]
   }
