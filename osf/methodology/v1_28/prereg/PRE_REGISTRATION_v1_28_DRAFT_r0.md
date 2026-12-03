@@ -1,6 +1,6 @@
 # AIAS v1.28: Coverage identity-load moderator, follow-up with more two-channel brands (Full study list #35)
 
-AIAS™ Measurement Program, Third System™. Pre-registration **DRAFT r0**, Thursday 2026-12-03 (about 2:50 to 3:35 pm CT), written by lane C3 of the program's control chat. **Not locked, not tagged, not pushed, not deposited on OSF, not sent.** Branch `il-coverage-followup-prereg` (local), from `origin/v1.19` at `23ba3cd` (v1.19's last commit, which holds v1.19's locked scorer and Paper A's scorer as v1.19 imports it). No paid model call was made for this draft, no identity-load value was computed for any brand, and no statistic of this study exists (§11 lists everything that was read).
+AIAS™ Measurement Program, Third System™. Pre-registration **DRAFT r0**, Thursday 2026-12-03 (about 2:50 to 3:15 pm CT), written by lane C3 of the program's control chat. **Not locked, not tagged, not pushed, not deposited on OSF, not sent.** Branch `il-coverage-followup-prereg` (local), from `origin/v1.19` at `23ba3cd` (v1.19's last commit, which holds v1.19's locked scorer and Paper A's scorer as v1.19 imports it). No paid model call was made for this draft, no identity-load value was computed for any brand, and no statistic of this study exists (§11 lists everything that was read).
 
 Pre-registrant: Pablo Ulpiano González Castro.
 
