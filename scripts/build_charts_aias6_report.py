@@ -57,7 +57,7 @@ INK = "#1A1A1A"
 WARMBG = "#EFEFEF"
 W = 7.5
 SOURCE = ("Source: Third System™, AIAS™ 6.0 Preview (provisional), pre-registration {tag} (osf.io/ec6wh, "
-          "aias_6_0_preview); values read from the locked scorer's outputs.")
+          "aias_6_0_preview);\nvalues read from the locked scorer's outputs.")
 SYN_SOURCE = "SYNTHETIC TEST DATA — NOT RESULTS. Invented brands and scores, made to exercise the pipeline."
 CHART_KEYS = ["report_fig_01_pairs", "report_fig_02_presence_consistency", "report_fig_03_part_states",
               "report_fig_04_parts_per_brand", "report_fig_05_average_vs_presence"]
@@ -92,7 +92,7 @@ def frame(X, key, insight, h):
     fig.text(0.0, 1 - 0.07 / h, spec["title"], fontsize=10.5, fontweight="bold", color=INK, ha="left", va="top")
     fig.text(0.0, 1 - 0.30 / h, spec["subtitle"], fontsize=7.8, color=GREY, ha="left", va="top")
     fig.text(0.0, 1 - 0.52 / h, insight, fontsize=9, color=INDIGO, ha="left", va="top")
-    fig.text(0.0, 0.0, SOURCE.format(tag=X.v("pv.prereg_tag")), fontsize=6.5, color=GREY, ha="left", va="bottom")
+    fig.text(0.0, 0.0, SOURCE.format(tag=X.v("pv.prereg_tag")), fontsize=6.8, linespacing=1.1, color=GREY, ha="left", va="bottom")
     if X.synthetic:
         fig.text(0.0, 0.14 / h, SYN_SOURCE, fontsize=6.8, color="#B5441A", fontweight="bold", ha="left",
                  va="bottom")
@@ -133,8 +133,7 @@ def fig_01(X, out):
     n = len(rows)
     h = 1.95 + (0.27 if n <= 9 else 0.19) * n          # six parts: 15 pairs; the page keeps room for the body
     fig = frame(X, "report_fig_01_pairs",
-                f"{cap(X.v('pv.structure.d'))} of {X.v('pv.structure.k')} included parts separate or partly "
-                f"separate; structure test {X.v('pv.structure.verdict')}", h)
+                f"{cap(X.v('pv.sep_phrase'))}; structure test {X.v('pv.structure.verdict')}", h)
     ax = fig.add_axes([0.30, 0.55 / h + 0.12, 0.56, 1 - (0.55 / h + 0.12) - 0.85 / h])
     conf, fals = float(X.tok["scorer"].SEP_CONF), float(X.tok["scorer"].SEP_FALS)
     ax.axvspan(-conf, conf, color=WARMBG, zorder=0, lw=0)
@@ -160,7 +159,11 @@ def fig_01(X, out):
         ax.text(1.04, y, "descriptive" if desc else t["verdict"], fontsize=6.8, color=GREY if desc else INK,
                 va="center", ha="left", transform=ax.get_yaxis_transform())
         if desc:      # beside the diamond, clear of the rule above the band (Nov 29 review)
-            ax.text(t["rho"] + 0.035, y, num(t["rho"]), fontsize=6.6, color=INK, ha="left", va="center")
+            # left of the diamond when the label would cross a dashed bar line (Fable review, Dec 3)
+            fals_ = float(X.tok["scorer"].SEP_FALS)
+            cross = any(t["rho"] < x0 < t["rho"] + 0.17 for x0 in (-fals_, fals_))
+            ax.text(t["rho"] + (-0.035 if cross else 0.035), y, num(t["rho"]), fontsize=6.6, color=INK,
+                    ha="right" if cross else "left", va="center")
         else:
             ax.text(t["rho"], y + 0.32, num(t["rho"]), fontsize=6.6, color=INK, ha="center", va="bottom")
     if nk < n:
@@ -173,8 +176,8 @@ def fig_01(X, out):
     ax.set_yticks(ys, labels, fontsize=7.6)
     ax.set_xlim(-1, 1)
     ax.set_ylim(-0.7, top + 0.8)
-    ax.text(conf, top + 0.55, f"±{num(conf)}", fontsize=6.6, color=GREY, ha="center", va="bottom")
-    ax.text(fals, top + 0.55, f"±{num(fals)}", fontsize=6.6, color=GREY, ha="center", va="bottom")
+    ax.text(conf + 0.02, top + 0.55, f"±{num(conf)}", fontsize=6.6, color=GREY, ha="left", va="bottom")
+    ax.text(fals + 0.02, top + 0.55, f"±{num(fals)}", fontsize=6.6, color=GREY, ha="left", va="bottom")
     ax.set_xlabel("Rank correlation within category (dot) and its 90% interval (bar); shaded: separate", fontsize=7.4)
     clean(ax)
     return save(X, fig, "report_fig_01_pairs", out)
@@ -275,7 +278,7 @@ def fig_04(X, out):
     cats = [c for c in VV.SUBS if c in rpu]
     h = 3.0
     fig = frame(X, "report_fig_04_parts_per_brand",
-                f"{X.v('pv.uk.n')} of {X.v('pv.units')} brands rated on every included part", h)
+                f"{X.v('pv.uk.n')} of {X.v('pv.units')} brand units rated on every included part", h)
     ax = fig.add_axes([0.14, 0.62 / h + 0.04, 0.70, 1 - (0.62 / h + 0.04) - 1.0 / h])
     shades = {0: FAILZ}
     mids = [LAVENDER, IRIS, "#6B5FA8", "#4E3F92"]

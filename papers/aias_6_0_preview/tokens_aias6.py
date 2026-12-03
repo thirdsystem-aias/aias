@@ -66,6 +66,7 @@ NO_LABEL = "not shown; negative result"      # pre-registration section 4.2, FAI
 
 FMT = {**VV.FORMATS, "word": _word, "label": _word, "state": _state, "num": _num, "passes": _passes, "names": _list_names,
        "len": lambda x: f"{len(x):,}",
+       "date": lambda x: __import__("datetime").datetime.fromisoformat(str(x).replace("Z", "+00:00")).strftime("%B %-d, %Y"),
        "r2m": lambda x: VV.r2(x).replace("-", "−"), "r3m": lambda x: VV.r3(x).replace("-", "−")}
 
 # key: (source, path, format[, when])   path: a JSON path list (results/gates/inputs), a paper value name, or a scorer
@@ -110,6 +111,8 @@ TOKEN_MAP = {
     "pv.checks": ("paper", "REPORT_CHECKS", "word"),
     "pv.f05_note": ("paper", "REPORT_F05_NOTE", "word", "STRUCT"),
     "pv.all_separate": ("paper", "REPORT_ALL_SEPARATE", "word", "STRUCT"),
+    "pv.sep_phrase": ("paper", "REPORT_SEP_PHRASE", "word", "STRUCT"),
+    "pv.data_date": ("results", ["created_utc"], "date"),
     "pv.structure.verdict": ("results", ["structure", "H_Structure", "verdict"], "word"),
     "pv.structure.k": ("results", ["structure", "H_Structure", "k"], "num"),
     "pv.structure.d": ("results", ["structure", "H_Structure", "d"], "num", "STRUCT"),

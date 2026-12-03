@@ -57,7 +57,7 @@ def _save(fig, key, verdict, tag, out):
     if verdict:
         fig.text(cs.LEFT_X, vy, M(verdict), fontsize=cs.FONT_SIZES["verdict"], color=cs.INDIGO, fontstyle="italic",
                  ha="left", va="bottom")
-    fig.text(cs.LEFT_X, sy, SOURCE.format(tag=tag), fontsize=cs.FONT_SIZES["source"], color=cs.GRAY,
+    fig.text(cs.LEFT_X, sy, SOURCE.format(tag=tag), fontsize=max(cs.FONT_SIZES["source"], 7.5), color=cs.GRAY,
              fontstyle="italic", ha="left", va="bottom")
     if WATERMARK:
         fig.text(0.5, 0.5, WATERMARK, rotation=28, fontsize=30, color=cs.WARM, alpha=0.22, ha="center",

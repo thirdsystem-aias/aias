@@ -239,7 +239,7 @@ class TestPreviewCalls(unittest.TestCase):
         self.assertIn("(sensitivity SG), is pending: v1.11 issued no verdict file", flat)
         self.assertIn("SG: Sentiment, legacy panel | -- | -- | pending: v1.11 issued no verdict file", flat)
         self.assertIn("Are the Six Parts of AI Availability Separate Readings of a Brand?", flat)
-        self.assertIn("A Pre-Registered Structure Test of Six Provisional Components on the Newest Models", flat)
+        self.assertIn("A Pre-Registered Structure Test of the Parts Measured So Far on the Newest Models", flat)
 
 
 class TestReportPoints(unittest.TestCase):

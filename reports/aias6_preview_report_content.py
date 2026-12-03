@@ -48,10 +48,10 @@ DECK = ("{{v:pv.title}}: how the parts of AI Availability relate when all are me
 STANDFIRST = [
     {"requires": ["STRUCT"],
      "text": "We read every part of AI Availability that has been measured on the newest AI models, for the same "
-             "{{v:pv.units}} brands, and asked whether they are separate readings of a brand. {{v:pv.report_headline}}"},
+             "{{v:pv.units}} brand units, and asked whether they are separate readings of a brand. {{v:pv.report_headline}}"},
     {"requires": ["!STRUCT"],
      "text": "We read every part of AI Availability that has been measured on the newest AI models, for the same "
-             "{{v:pv.units}} brands. {{v:pv.report_headline}}"},
+             "{{v:pv.units}} brand units. {{v:pv.report_headline}}"},
 ]
 
 GLANCE_NUMBERS = [
@@ -67,7 +67,7 @@ GLANCE_NUMBERS = [
      "source": "within categories, {{v:pv.pc.n}} brands; pre-set bar {{v:pv.band.confirm}}"},
     {"requires": ["STRUCT"], "value": "{{v:pv.uk.n}}", "unit": "",
      "label": "Brands rated on every included part",
-     "source": "of {{v:pv.units}} brands in five categories"},
+     "source": "of {{v:pv.units}} brand units in five categories"},
     # no structure test (section 4.3): the number row still takes three numbers (ts_layout.number_row); big numbers
     # print two decimals (a signed three-decimal value is wider than its column)
     {"requires": ["!STRUCT"], "value": "{{v:pv.units}}", "unit": "",
@@ -79,7 +79,7 @@ GLANCE_NUMBERS = [
 ]
 
 MEASURED = ("Claude Fable 5.2, GPT-6 Astra and Gemini 4 Argon, the newest flagship of three providers, in the "
-            "week of the fourth omnibus wave: {{v:pv.units}} brands in headphones, skincare, cosmetics, cars and "
+            "week of the fourth omnibus wave: {{v:pv.units}} brand units in headphones, skincare, cosmetics, cars and "
             "spirits. No new question was asked: each part's score comes from its own locked study. Plan, scorer "
             "and deviations record: osf.io/ec6wh (aias_6_0_preview), pre-registration {{v:pv.prereg_tag}}.")
 
@@ -101,7 +101,7 @@ INTRO = [
     "name it. The others are Ranking, where a brand sits in an answer, and Sentiment, Coverage and Grounding, "
     "which are still in their first tests. Each is tested first in its own study, against Presence and "
     "Consistency, but never against the others on the same brands. {{v:pv.report_rank_intro}}",
-    "This preview does that, provisionally. It reads each part in the state its own first test gave it, keeps "
+    "This preview tests the parts against one another, provisionally. It reads each part in the state its own first test gave it, keeps "
     "in the structure test only the parts that passed, and asks whether each one can be predicted from the "
     "earlier ones, one at a time and all together. Every test and its bar were fixed and deposited before any "
     "score on the newest models existed.",
@@ -110,7 +110,7 @@ INTRO = [
 
 MEASURED_HEAD = "What we measured"
 MEASURED_PARAS = [
-    "Brands. The {{v:pv.units}} brands of five category studies (headphones, skincare, cosmetics, cars and "
+    "Brands. The {{v:pv.units}} brand units of five category studies (headphones, skincare, cosmetics, cars and "
     "spirits), unchanged since their first wave in May 2026.",
     "Models and week. Claude Fable 5.2, GPT-6 Astra and Gemini 4 Argon in the week of the fourth omnibus wave. "
     "Coverage comes from its own questions to the same models that week; Grounding from answers with web search "
@@ -135,11 +135,11 @@ CHARTS = {
         "title": "Presence rank against Consistency rank, by category",
         "subtitle": "{{v:pv.pc.n}} brands rated on both, newest models (provisional)"},
     "report_fig_03_part_states.pdf": {
-        "title": "State of each part at the data lock",
+        "title": "State of each part as of {{v:pv.data_date}}",
         "subtitle": "As each part's own first test issued it (provisional)"},
     "report_fig_04_parts_per_brand.pdf": {
         "title": "Brands by number of included parts rated, per category",
-        "subtitle": "{{v:pv.units}} brands, five categories (provisional)"},
+        "subtitle": "{{v:pv.units}} brand units, five categories (provisional)"},
     "report_fig_05_average_vs_presence.pdf": {
         "requires": ["STRUCT"],
         "title": "Rank correlation of the parts' average with Presence",
@@ -191,9 +191,9 @@ FINDINGS = [
          "the first test of that result on the newest models.",
      ]},
     {"verdict": "",
-     "title": "Each part is shown with the state of its own first test",
+     "title": "Each part is shown with its own study's gate",
      "chart": "report_fig_03_part_states.pdf",
-     "caption": "State as each part's own study issued it at the data lock; label as the plan assigns it. "
+     "caption": "State as each part's own study issued it as of {{v:pv.data_date}}; label as the plan assigns it. "
                 "Provisional.",
      "body": [
          "Presence: {{v:pv.label.P}}, {{v:pv.bridge.P}}. Consistency: {{v:pv.label.C}}, {{v:pv.bridge.C}}. "
@@ -226,8 +226,8 @@ FINDINGS = [
      "caption": "Brands by how many included parts rate them, per category. A part rates a brand only when "
                 "answers name it often enough. Provisional.",
      "body": [
-         "{{v:pv.uk.n}} of the {{v:pv.units}} brands are rated on every included part. Their median Presence is "
-         "{{v:pv.uk.p_med}}, against {{v:pv.all.p_med}} for all {{v:pv.units}} brands.",
+         "{{v:pv.uk.n}} of the {{v:pv.units}} brand units are rated on every included part. Their median Presence is "
+         "{{v:pv.uk.p_med}}, against {{v:pv.all.p_med}} for all {{v:pv.units}} brand units.",
          {"requires": ["UK_LEANS"],
           "text": "Every part needs a brand to be named often enough before it can rate it, so the full profile "
                   "leans to well-named brands."},
@@ -260,14 +260,12 @@ SCORED_ROWS = [
     {"requires": ["STRUCT", "!SENS_HS_CHANGE"],
      "row": ["01", "The included parts are separate readings of a brand, pair by pair and each against all earlier "
                    "parts together",
-             "{{v:pv.structure.verdict}} ({{v:pv.structure.d}} of {{v:pv.structure.k}} parts separate or partly "
-             "separate; bars {{v:pv.band.confirm}} and {{v:pv.band.falsify}})"]},
+             "{{v:pv.structure.verdict}} ({{v:pv.sep_phrase}}; bars {{v:pv.band.confirm}} and {{v:pv.band.falsify}})"]},
     # a sensitivity that changes the result is listed beside it (plan section 10)
     {"requires": ["STRUCT", "SENS_HS_CHANGE"],
      "row": ["01", "The included parts are separate readings of a brand, pair by pair and each against all earlier "
                    "parts together",
-             "{{v:pv.structure.verdict}} ({{v:pv.structure.d}} of {{v:pv.structure.k}} parts separate or partly "
-             "separate; bars {{v:pv.band.confirm}} and {{v:pv.band.falsify}}). {{v:pv.report_sens}}"]},
+             "{{v:pv.structure.verdict}} ({{v:pv.sep_phrase}}; bars {{v:pv.band.confirm}} and {{v:pv.band.falsify}}). {{v:pv.report_sens}}"]},
     {"requires": ["STRUCT"],
      "row": ["02", "Presence and Consistency stay apart on the newest models",
              "{{v:pv.pc.verdict}} (rank correlation {{v:pv.pc.rho}}, 90% interval {{v:pv.pc.lo}} to {{v:pv.pc.hi}}, "

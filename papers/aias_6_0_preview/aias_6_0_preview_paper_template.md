@@ -1,6 +1,6 @@
 ---
 title: "AIAS™ 6.0 Preview (provisional): Are the Six Parts of AI Availability Separate Readings of a Brand?"
-subtitle: "A Pre-Registered Structure Test of Six Provisional Components on the Newest Models"
+subtitle: "A Pre-Registered Structure Test of the Parts Measured So Far on the Newest Models"
 date: "{{PAPER_DATE}}"
 mainfont: "Carlito"
 fontsize: 11pt
@@ -37,7 +37,7 @@ header-includes: |
 
 {\LARGE \textbf{AIAS™ 6.0 Preview (provisional)}}\\[8pt]
 
-{\large Are the Six Parts of AI Availability Separate Readings of a Brand?\\ A Pre-Registered Structure Test of Six Provisional Components on the Newest Models}\\[28pt]
+{\large Are the Six Parts of AI Availability Separate Readings of a Brand?\\ A Pre-Registered Structure Test of the Parts Measured So Far on the Newest Models}\\[28pt]
 
 Pablo Ulpiano González Castro\\[4pt]
 School of Visual Arts, MPS Branding Program, New York, NY \textit{(primary academic affiliation)}\\
@@ -47,7 +47,7 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[12pt]
 
 {{PAPER_DATE}}\\[20pt]
 
-Pre-registration: \texttt{ {{PREREG_TAG}} } (commit \texttt{ {{PREREG_COMMIT}} }; deposited on OSF before any $t_4$-based component score existed)\\
+Pre-registration: \texttt{{{PREREG_TAG}}} (commit \texttt{{{PREREG_COMMIT}}}; deposited on OSF before any $t_4$-based component score existed)\\
 Data and code: OSF \texttt{ec6wh}, \texttt{aias\_6\_0\_preview}\\
 {% if SYNTHETIC %}
 \vspace{14pt}\textbf{SYNTHETIC TEST BUILD: every number in this document comes from synthetic files, so none of them is a result.}\\
@@ -89,7 +89,7 @@ The units are the 112 brand units of the five omnibus registries (v0.19 audiophi
 
 The Preview computes no part's score; it reads each unit-level score, its rated flag and its gate verdict from the part's locked output, checks the file's hash against the part's own record, and never imputes a unit a part leaves unrated (§3).
 
-Table: The six parts as the Preview reads them (§3).
+Table: The six parts as the Preview reads them (§3; provisional).
 
 | Part | Score | Read from |
 |:------------|:--------------------------------------------------------|:--------------------------|
@@ -104,7 +104,7 @@ Table: The six parts as the Preview reads them (§3).
 
 Each part enters in the state its own gate gives it (§4.1). Ranking: v1.14's final gate after its retest (Stage 2) if it exists; otherwise its Stage 1 interim verdict, read as SEPARABLE → PASS, retest pending; MARGINAL → MARGINAL; FAIL → FAIL; UNDETERMINED → UNDETERMINED. Sentiment: FAIL if any of v1.11's primary hypotheses H1--H5 is FALSIFIED, else UNDETERMINED if any is UNDETERMINED, else PASS (AI-judged, human-label check pending) if all are CONFIRMED (a pending H5 does not block), else MARGINAL. Without a locked and scored Sentiment score on the $t_4$ answers the part is not on the Preview's panel and is reported beside the profile from the legacy panel. Coverage and Grounding: their Paper A gate as last issued.
 
-Table: What the Preview does with each gate state (§4.2).
+Table: What the Preview does with each gate state (§4.2; provisional).
 
 | Gate state | In the profile | Label | Structure tests |
 |:---------------------|:------------------|:------------------------------------|:--------------------------------------|
@@ -217,7 +217,7 @@ No Coverage output existed at the data lock; Coverage is pending.
 {% case PASS %}
 Grounding passed its Paper A gate and is in the profile as provisional{% if G_REDUCED %} (reduced panel){% endif %}.
 {% case MARGINAL %}
-Grounding's Paper A gate was MARGINAL ({{G_LEGS}}); it is under review (§3.6) and enters no verdict.
+Grounding's Paper A gate was MARGINAL ({{G_LEGS}}){{G_UND_NOTE}}; it is under review (§3.6) and enters no verdict.
 {% case FAIL %}
 Grounding did not pass its Paper A gate: a negative result, with its paper (Methodology v1.13). It is not shown in the profile; its correlations with the members of $K$ are in the appendix, descriptive only.
 {% case UNDETERMINED %}
@@ -293,7 +293,7 @@ Table: Descriptive correlations of the parts under review with the members of $K
 
 {{UK_SENTENCE}} {{D4_SENTENCE}} {{D6_SENTENCE}} {{D7_SENTENCE}}
 
-![Number of included parts rated per unit, by category (provisional). {{FIG_CAPTION}}]({{FIG_DIR}}/chart_02_profile_coverage.pdf){#fig:cov width=88%}
+![Number of included parts rated per unit, by category (provisional). {{FIG_CAPTION}}]({{FIG_DIR}}/chart_02_profile_coverage.pdf){#fig:cov width=74%}
 
 ## 3.9 Sensitivity analyses
 
@@ -336,7 +336,7 @@ The Preview has two features that bound its reading. It is one wave on three mod
 
 # 5. Limitations
 
-One wave carries the structure tests; $t_5$ adds only Ranking's retest and descriptive retests. Three models, one per provider, at provider-default settings: model generation and serving settings are confounded. Five categories, 112 units, US English, registries fixed in May 2026. {{LEAN_LIMIT}} Coverage comes from its own collection a few days after the $t_4$ answers on the same models, and Grounding from search-on answers, the others from search-off answers. {% if S_SCORED %}Sentiment is AI-judged, and its human-label check uses archived legacy-panel windows, so it validates the instrument itself and says nothing about the $t_4$ scores.{% else %}Sentiment has no score on this panel.{% endif %} Ranking's statistic was chosen after its archived values were seen; $t_4$ and $t_5$ are its first confirmatory data. The incremental test's bands are new and could be calibrated only on synthetic data. Up to fifteen pairs and five incremental tests ({{N_TESTS_HERE}}) are read with fixed bands and no multiplicity correction, so CONFIRMED is demanding. Separability is not validity: no part is tested against behaviour here. The Preview inherits every source's limitations and cannot repair a component.
+One wave carries the structure tests; $t_5$ adds only Ranking's retest, and no other retest was supplied. Three models, one per provider, at provider-default settings: model generation and serving settings are confounded. Five categories, 112 units, US English, registries fixed in May 2026. {{LEAN_LIMIT}} Coverage comes from its own collection a few days after the $t_4$ answers on the same models, and Grounding from search-on answers, the others from search-off answers. {% if S_SCORED %}Sentiment is AI-judged, and its human-label check uses archived legacy-panel windows, so it validates the instrument itself and says nothing about the $t_4$ scores.{% else %}Sentiment has no score on this panel.{% endif %} Ranking's statistic was chosen after its archived values were seen; $t_4$ and $t_5$ are its first confirmatory data. The incremental test's bands are new and could be calibrated only on synthetic data. Up to fifteen pairs and five incremental tests ({{N_TESTS_HERE}}) are read with fixed bands and no multiplicity correction, so CONFIRMED is demanding.{% if CI_WIDE %} {{CI_LIMIT}}{% endif %} Separability is not validity: no part is tested against behaviour here. The Preview inherits every source's limitations and cannot repair a component.
 
 # 6. Future Research
 
@@ -346,7 +346,7 @@ The validated releases that follow are AIAS 3.0 to 5.0; the locked plan, written
 
 ## Conflict of interest {-}
 
-The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This synthesis performs no brand selection and no collection: it reads scores that locked component studies compute on the five omnibus registries fixed in earlier phases, and each registry carries its source-phase conflict-of-interest handling forward unchanged. Three items of record apply to the registries used. *Audiophile headphones (v0.19).* The v0.19 record states: "The panel substitution of AKG → Denon documented in §5 was made out of an abundance of caution given that Samsung's subsidiary Harman International owns AKG; the substitution occurred prior to pre-registration lock." (v0.19 paper, Declaration of interest; v0.19 pre-registration §2.3; v0.19 DEVIATIONS Entry 1.) Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Source: HARMAN, "HARMAN Completes Sound United Acquisition to Expand Premium Audio Leadership", press release, Business Wire, September 23, 2025. In this synthesis Denon remains in the registry and in the primary analysis, as in every component study; every structure statistic is also reported without the Denon unit (sensitivity SA). *Automotive (v0.22).* Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands (Harman International: audio systems; Samsung SDI: battery cells; Samsung Display: infotainment). The source phase characterized them as non-competitive, with no brand-level competitive overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). These are supply relationships with no ownership involved; no v0.22 brand is removed. *Marketing affiliate (v0.62).* Cheil Worldwide is a marketing company of the Samsung group in which Samsung Electronics holds 28.43%. Cheil or its agency Iris has done advertising, public-relations or search-marketing work for five registry brands (conflict-of-interest screen of v0.62, DEVIATIONS Entry 0, Part F). They are Chevrolet (for GM Korea, 2017), BMW (UK consumer public relations, 2018) and Bentley (experiential agency of record in the Americas from 2021), and also Jack Daniel's (UK digital agency from 2022, since replaced) and Eucerin (search marketing for Beiersdorf from 2024). These five brands stay in every analysis as locked; the pre-registration specifies no sensitivity analysis without them. All statistics are computed automatically from locked inputs under the pre-registration. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
+The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This synthesis performs no brand selection and no collection: it reads scores that locked component studies compute on the five omnibus registries fixed in earlier phases, and each registry carries its source-phase conflict-of-interest handling forward unchanged. Three items of record apply to the registries used. *Audiophile headphones (v0.19).* The v0.19 record states: "The panel substitution of AKG → Denon documented in §5 was made out of an abundance of caution given that Samsung's subsidiary Harman International owns AKG; the substitution occurred prior to pre-registration lock." (v0.19 paper, Declaration of interest; v0.19 pre-registration §2.3; v0.19 DEVIATIONS Entry 1.) Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Source: HARMAN, "HARMAN Completes Sound United Acquisition to Expand Premium Audio Leadership", press release, Business Wire, September 23, 2025. In this synthesis Denon remains in the registry and in the primary analysis, as in every component study; every structure statistic is also reported without the Denon unit (sensitivity SA).{{SA_NOTE}} *Automotive (v0.22).* Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands (Harman International: audio systems; Samsung SDI: battery cells; Samsung Display: infotainment). The source phase characterized them as non-competitive, with no brand-level competitive overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). These are supply relationships with no ownership involved; no v0.22 brand is removed. *Marketing affiliate (v0.62).* Cheil Worldwide is a marketing company of the Samsung group in which Samsung Electronics holds 28.43%. Cheil or its agency Iris has done advertising, public-relations or search-marketing work for five registry brands (conflict-of-interest screen of v0.62, DEVIATIONS Entry 0, Part F). They are Chevrolet (for GM Korea, 2017), BMW (UK consumer public relations, 2018) and Bentley (experiential agency of record in the Americas from 2021), and also Jack Daniel's (UK digital agency from 2022, since replaced) and Eucerin (search marketing for Beiersdorf from 2024). These five brands stay in every analysis as locked; the pre-registration specifies no sensitivity analysis without them. All statistics are computed automatically from locked inputs under the pre-registration. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
 
 ## Funding {-}
 
@@ -396,9 +396,9 @@ Sharp, B., & Romaniuk, J. (2021). *How Brands Grow Part 2: Including Emerging Ma
 
 Programme records cited by version (OSF `ec6wh`; github.com/thirdsystem-aias/aias): the pre-registrations of Methodology v1.10 (Ranking, tag `v1.10-prereg-r2`), v1.11 (Sentiment, tag `v1.11-prereg-r1`), v1.12 (Coverage, tag `v1.12-prereg-r1`), v1.13 (Grounding, tag `v1.13-prereg-r1`), v1.14 (Ranking redesign, tag `v1.14-prereg-r2`, re-locked before any $t_4$ answer; clarification C3), v1.16 (Ranking, last redesign, tag `v1.16-prereg-r1`; closing paper with v1.14, *Precedence Without Separation*, <https://thirdsystem.ai/studies/v1-14-16/>), v1.20 (Sentiment, re-scoring of v1.11's judge replies, tag `v1.20-prereg-r1`) and v1.21 (Sentiment, redesigned measure, tag `v1.21-prereg-r1`); the $t_4$ wave, v0.42 (tag `v0.42-prereg-r1`); the omnibus registries of v0.19 (audiophile headphones, SSRN 6809182), v0.20 (skincare, SSRN 6811441), v0.21 (cosmetics, SSRN 6815378), v0.22 (automotive, SSRN 6829118) and v0.23 (premium spirits, SSRN 6834298); the conflict-of-interest screen of v0.62 (tag `v0.62-prereg-r1`, DEVIATIONS Entry 0, Part F). HARMAN, "HARMAN Completes Sound United Acquisition to Expand Premium Audio Leadership", press release, Business Wire, September 23, 2025, <https://www.businesswire.com/news/home/20250923135384/en/HARMAN-Completes-Sound-United-Acquisition-to-Expand-Premium-Audio-Leadership>.
 
-\setstretch{1.15}
-\setlength{\intextsep}{8pt plus 2pt minus 2pt}
-\setlength{\parskip}{6pt}
+\setstretch{1.05}
+\setlength{\intextsep}{5pt plus 2pt minus 2pt}
+\setlength{\parskip}{4pt}
 \clearpage
 
 # Appendix: pre-registered descriptives {-}
@@ -420,7 +420,9 @@ Table: The search-on profile: rank correlations of $P_{S1}$, $C^*_{S1}$, $R^*_{S
 
 {{TABLE_D7}}
 
-{{UK_LIST}}
+\begingroup\footnotesize
+{{UK_LIST}}\par
+\endgroup
 {% endif %}
 {% if ANY_FAIL_PART %}
 

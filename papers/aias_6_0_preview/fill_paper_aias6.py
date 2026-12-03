@@ -306,6 +306,10 @@ def sens_test(test):
     return esc(test)
 
 
+def S_SEP_CONF():
+    return float(scorer().SEP_CONF)
+
+
 def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, class_c_draft):
     V, G = src["results"], src["gates"]
     st = V["structure"]
@@ -336,7 +340,10 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
              "ANY_FAIL_PART": struct and any(states[m] == "FAIL" for m in ("R", "S", "Cov", "G")),
              # the fixed wording says "provisional parts" (classes A and A_k): say which are published
              "PROV_NOTE": cls in ("A", "A_k"),
-             "SENS_HS_CHANGE": False, "R_LEG_NOTE": False, "UK_LEANS": False, "UNDER_REVIEW": False}
+             "SENS_HS_CHANGE": False, "R_LEG_NOTE": False, "UK_LEANS": False, "UNDER_REVIEW": False,
+             # Fable review, Dec 3: CONFIRMED S-tests whose 90% interval reaches past the bar (Limitations)
+             "CI_WIDE": False}
+    val.word("CI_LIMIT", "", ["results", "structure", "S_tests"])
     val.word("PREREG_TAG", V["prereg_tag"], ["results", "prereg_tag"])
     val.word("PREREG_COMMIT", prereg_commit, ["git", f"refs/tags/{VV.EXPECTED_PREREG_TAG}"])
     val.word("PREREG_DATE", prereg_date, ["git", "taggerdate"])
@@ -477,7 +484,7 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                     continue
                 raw.append(abs(float(rho)))
                 r = val.put(f"LEG_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r3m)
-                rr.append(val.put(f"LEGR_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r2m)
+                rr.append(val.put(f"LEGR_{m}_{name}_{i}_RHO", "components", prho[1:], VV.r3m)
                           + (f" with {cond}" if cond else ""))
                 rs.append(r + (f" ({cond})" if cond else ""))
                 if n is not None and len(legs_m) == 1:
@@ -552,6 +559,19 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
     val.word("RANK_DISCUSSION", rank_disc, ["results", "gate_states", "R"],
              [n for n in val.vals if n.startswith("LEG_R_")] if states["R"] == "MARGINAL" else [])
     val.word("R_RETEST", rp, ["gates", "v1.14", "GATE"])
+    # Fable review, Dec 3: a MARGINAL Grounding names its UNDETERMINED gate legs too
+    gu = [esc(leg["name"]) for leg in VV.component_legs(src, "G", ("UNDETERMINED",))] if states["G"] == "MARGINAL" else []
+    val.word("G_UND_NOTE", (f"; its {VV.joinand(gu)} leg{'s were' if len(gu) > 1 else ' was'} UNDETERMINED") if gu else "",
+             ["components", "G"])
+    # Fable review, Dec 3: the COI-flagged unit's rated parts in K (SA equals the primary when it is rated on P only)
+    drow = next((r for r in src["profile"]["rows"] if (r.get("substrate"), r.get("brand")) == ("v0.19", "Denon")), None)
+    if drow is not None:
+        rated = [m for m in K if str(drow.get(f"{m}_rated")) == "1"]
+        sa = (" In this Preview Denon is rated on Presence alone, so it enters no structure test and SA equals the "
+              "primary analysis." if rated == ["P"] else f" In this Preview Denon is rated on {names(rated)}.")
+    else:
+        sa = ""
+    val.word("SA_NOTE", sa, ["profile", "v0.19|Denon"])
     gw = G.get("v1.14") or {}
     val.word("R_GATE_SOURCE_WORD", f"{val.vals['R_GATE_SOURCE']} {gw.get('GATE') or gw.get('STAGE1_VERDICT')}{rp}",
              ["gates", "v1.14"])
@@ -765,9 +785,29 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
         val.word("D7_SENTENCE", "The rank correlations among the search-on variants (D7) and the full matrix on the "
                  "complete-profile set (D2) are in the appendix.", ["results", "descriptives"])
         uk = VV.jget(V, ["descriptives", "D9_coverage", "U_K"]) if VV.has(V, ["descriptives", "D9_coverage", "U_K"]) else {}
+        # v0.23 records its brands by registry code (S02, ...): say so (Fable review, Dec 3)
+        coded = lambda bs: bool(bs) and all(re.fullmatch(r"S\d\d", b) for b in bs)  # noqa: E731
         val.word("UK_LIST", "**The complete-profile set by category (D9, §8; provisional).** " + "; ".join(
-            f"{VV.CAT.get(c, c)} ({len(bs)}): {esc(', '.join(bs))}" for c, bs in uk.items() if bs) + ".",
+            f"{VV.CAT.get(c, c)} ({len(bs)}{', v0.23 registry codes' if coded(bs) else ''}): {esc(', '.join(bs))}"
+            for c, bs in uk.items() if bs) + ".",
             ["results", "descriptives", "D9_coverage", "U_K"])
+        wide, wn = [], []
+        for key, t in st["S_tests"].items():
+            ci = t.get("ci90") or [None, None]
+            if (t.get("verdict") == "CONFIRMED" and ci[0] is not None and ci[1] is not None
+                    and (ci[0] < -S_SEP_CONF() or ci[1] > S_SEP_CONF())):
+                a, b = t["pair"]
+                lo = val.put(f"CIW_{key}_LO", "results", ["structure", "S_tests", key, "ci90", 0], VV.sr3)
+                hi = val.put(f"CIW_{key}_HI", "results", ["structure", "S_tests", key, "ci90", 1], VV.sr3)
+                wn.append(val.put(f"CIW_{key}_N", "results", ["structure", "S_tests", key, "n"], VV.i0))
+                wide.append(f"{VV.NAME[a]} × {VV.NAME[b]} ({lo} to {hi})")
+        if wide:
+            flags["CI_WIDE"] = True
+            one = len(wide) == 1
+            val.word("CI_LIMIT", f"The 90% interval{'' if one else 's'} of {VV.joinand(wide)} reach{'es' if one else ''} "
+                     f"past {VV.r2(S_SEP_CONF())}, so {'that' if one else 'those'} CONFIRMED verdict{'' if one else 's'} "
+                     f"rest{'s' if one else ''} on the point estimate{'' if one else 's'} at $n$ = {VV.joinand(wn)}.",
+                     ["results", "structure", "S_tests"], [n for n in val.vals if n.startswith("CIW_")])
         # section 4.2 FAIL row: the failed part's correlations with the members of K, descriptive, in an appendix
         # table. The scorer prints none (its descriptive rows cover the MARGINAL row only), so they are computed here
         # with the locked scorer's own s_test (no permutation, no bootstrap: as its descriptive rows) on the
@@ -917,6 +957,11 @@ def compute(src, synthetic, fig_dir, prereg_commit, prereg_date, deviations, cla
                                           f"{'is' if len(pk) == 1 else 'are'} still provisional." if pk else
                                           "four parts are still provisional."), ["results", "K"])
     kk = len(K)
+    if struct:            # Fable review, Dec 3: "all k included parts separate" when every member is DISTINCT
+        all_d = all(st["status"].get(m) == "DISTINCT" for m in K)
+        val.word("REPORT_SEP_PHRASE", f"all {VV.NUMWORD.get(kk, str(kk))} included parts separate" if all_d else
+                 f"{VV.NUMWORD.get(st['H_Structure']['d'], str(st['H_Structure']['d']))} of "
+                 f"{VV.NUMWORD.get(kk, str(kk))} parts separate or partly separate", ["results", "structure", "status"])
     val.word("REPORT_ALL_SEPARATE", f"All {VV.NUMWORD.get(kk, str(kk))} included parts are separate readings "
              "(Presence counted as the anchor).", ["results", "structure", "H_Structure"])
     # ---------------- bridge (descriptive; also without structure)

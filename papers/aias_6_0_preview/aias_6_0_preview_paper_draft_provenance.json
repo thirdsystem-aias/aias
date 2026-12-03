@@ -28,9 +28,27 @@
   "SENS_HS_CHANGE": false,
   "R_LEG_NOTE": true,
   "UK_LEANS": true,
-  "UNDER_REVIEW": true
+  "UNDER_REVIEW": true,
+  "CI_WIDE": true
  },
  "values": {
+  "CI_LIMIT": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "S_tests"
+   ],
+   "formatted": "The 90% intervals of Presence × Coverage (−0.221 to +0.305) and Consistency × Coverage (−0.343 to +0.230) reach past 0.30, so those CONFIRMED verdicts rest on the point estimates at $n$ = 51 and 47.",
+   "numbers": [
+    "CIW_PxCov_LO",
+    "CIW_PxCov_HI",
+    "CIW_PxCov_N",
+    "CIW_CxCov_LO",
+    "CIW_CxCov_HI",
+    "CIW_CxCov_N"
+   ]
+  },
   "PREREG_TAG": {
    "kind": "text",
    "basis": [
@@ -344,8 +362,8 @@
     "rho"
    ],
    "raw": 0.3688362908042192,
-   "fmt": "r2m",
-   "formatted": "0.37"
+   "fmt": "r3m",
+   "formatted": "0.369"
   },
   "LEG_R_H4_Sep_Presence_S1_0_RHO": {
    "kind": "json",
@@ -368,8 +386,8 @@
     "rho"
    ],
    "raw": 0.49594372649873625,
-   "fmt": "r2m",
-   "formatted": "0.50"
+   "fmt": "r3m",
+   "formatted": "0.496"
   },
   "R_LEGS": {
    "kind": "text",
@@ -417,8 +435,8 @@
     "rho_w"
    ],
    "raw": 0.30716191850680374,
-   "fmt": "r2m",
-   "formatted": "0.31"
+   "fmt": "r3m",
+   "formatted": "0.307"
   },
   "LEG_G_H1_Sep_Presence_0_N": {
    "kind": "json",
@@ -459,8 +477,8 @@
     "rho_w"
    ],
    "raw": 0.3945349347419029,
-   "fmt": "r2m",
-   "formatted": "0.39"
+   "fmt": "r3m",
+   "formatted": "0.395"
   },
   "LEG_G_H1_Sep_Presence_1_N": {
    "kind": "json",
@@ -495,7 +513,7 @@
    "basis": [
     "components"
    ],
-   "formatted": "Ranking is under review: in its own study its scores partly followed Presence (rank correlation 0.37, between the two bars) and partly followed Presence with search on (rank correlation 0.50, between the two bars). Grounding is under review: in its own study its scores partly followed Presence (rank correlation 0.31 with search on and 0.39 with search off, between the two bars).",
+   "formatted": "Ranking is under review: in its own study its scores partly followed Presence (rank correlation 0.369, between the two bars) and partly followed Presence with search on (rank correlation 0.496, between the two bars). Grounding is under review: in its own study its scores partly followed Presence (rank correlation 0.307 with search on and 0.395 with search off, between the two bars).",
    "numbers": [
     "LEGR_R_H1_Sep_Presence_0_RHO",
     "LEGR_R_H4_Sep_Presence_S1_0_RHO",
@@ -570,6 +588,24 @@
     "GATE"
    ],
    "formatted": "",
+   "numbers": []
+  },
+  "G_UND_NOTE": {
+   "kind": "text",
+   "basis": [
+    "components",
+    "G"
+   ],
+   "formatted": "; its H3\\_Run\\_Reliability leg was UNDETERMINED",
+   "numbers": []
+  },
+  "SA_NOTE": {
+   "kind": "text",
+   "basis": [
+    "profile",
+    "v0.19|Denon"
+   ],
+   "formatted": " In this Preview Denon is rated on Presence alone, so it enters no structure test and SA equals the primary analysis.",
    "numbers": []
   },
   "R_GATE_SOURCE_WORD": {
@@ -2092,8 +2128,90 @@
     "D9_coverage",
     "U_K"
    ],
-   "formatted": "**The complete-profile set by category (D9, §8; provisional).** Headphones (10): Audeze, Audio-Technica, Beyerdynamic, Dan Clark Audio, Focal, HiFiMan, Meze, Sennheiser, Sony, Stax; Skincare (7): CeraVe, Cetaphil, Eucerin, La Roche-Posay, Paula's Choice, SkinCeuticals, The Ordinary; Cosmetics (11): Bobbi Brown, Charlotte Tilbury, Fenty Beauty, Laura Mercier, MAC Cosmetics, Maybelline, NARS, NYX Professional Makeup, Pat McGrath Labs, Rare Beauty, e.l.f. Cosmetics; Automotive (8): BMW, Chevrolet, Ford, Honda, Hyundai, Mercedes-Benz, Toyota, Volkswagen; Spirits (11): S02, S05, S09, S11, S13, S14, S15, S17, S19, S20, S22.",
+   "formatted": "**The complete-profile set by category (D9, §8; provisional).** Headphones (10): Audeze, Audio-Technica, Beyerdynamic, Dan Clark Audio, Focal, HiFiMan, Meze, Sennheiser, Sony, Stax; Skincare (7): CeraVe, Cetaphil, Eucerin, La Roche-Posay, Paula's Choice, SkinCeuticals, The Ordinary; Cosmetics (11): Bobbi Brown, Charlotte Tilbury, Fenty Beauty, Laura Mercier, MAC Cosmetics, Maybelline, NARS, NYX Professional Makeup, Pat McGrath Labs, Rare Beauty, e.l.f. Cosmetics; Automotive (8): BMW, Chevrolet, Ford, Honda, Hyundai, Mercedes-Benz, Toyota, Volkswagen; Spirits (11, v0.23 registry codes): S02, S05, S09, S11, S13, S14, S15, S17, S19, S20, S22.",
    "numbers": []
+  },
+  "CIW_PxCov_LO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "PxCov",
+    "ci90",
+    0
+   ],
+   "raw": -0.22075999494110937,
+   "fmt": "sr3",
+   "formatted": "−0.221"
+  },
+  "CIW_PxCov_HI": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "PxCov",
+    "ci90",
+    1
+   ],
+   "raw": 0.30524989039177414,
+   "fmt": "sr3",
+   "formatted": "+0.305"
+  },
+  "CIW_PxCov_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "PxCov",
+    "n"
+   ],
+   "raw": 51,
+   "fmt": "i0",
+   "formatted": "51"
+  },
+  "CIW_CxCov_LO": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "CxCov",
+    "ci90",
+    0
+   ],
+   "raw": -0.3426231766225071,
+   "fmt": "sr3",
+   "formatted": "−0.343"
+  },
+  "CIW_CxCov_HI": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "CxCov",
+    "ci90",
+    1
+   ],
+   "raw": 0.22996332425675312,
+   "fmt": "sr3",
+   "formatted": "+0.230"
+  },
+  "CIW_CxCov_N": {
+   "kind": "json",
+   "source": "results",
+   "path": [
+    "structure",
+    "S_tests",
+    "CxCov",
+    "n"
+   ],
+   "raw": 47,
+   "fmt": "i0",
+   "formatted": "47"
   },
   "TABLE_FAIL": {
    "kind": "table",
@@ -2319,6 +2437,16 @@
     "K"
    ],
    "formatted": "Passing these checks is the minimum. A combined score also needs its own confirmation wave, and one of the averaged parts (Coverage) is still provisional.",
+   "numbers": []
+  },
+  "REPORT_SEP_PHRASE": {
+   "kind": "text",
+   "basis": [
+    "results",
+    "structure",
+    "status"
+   ],
+   "formatted": "all three included parts separate",
    "numbers": []
   },
   "REPORT_ALL_SEPARATE": {
