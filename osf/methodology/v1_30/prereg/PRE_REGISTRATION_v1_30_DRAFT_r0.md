@@ -39,7 +39,7 @@ The S&P lessons asked for two tools before the Index shows changes over time. Th
 | Field | Value |
 |---|---|
 | Status | **DRAFT r0**, Thu 2026-12-03; not locked, not tagged, not deposited |
-| PHASE_ID | **v1.30** [proposed]. Checked Thu 2026-12-03 about 16:00 CT: no local or origin tag `v1.30*`, no branch naming v1.30, no `osf/methodology/v1_30` on any branch, and the roadmap file names no v1.30. Taken that day: v1.27 (`predictive-past-prereg`), v1.28 (`il-coverage-followup-prereg`), v1.29 (lane C4, `coverage-set-prereg`); lane C5's #62 draft is v0.50. Re-checked at the lock. |
+| PHASE_ID | **v1.30** [proposed]. Checked Thu 2026-12-03 at 15:54 CT: no local or origin tag `v1.30*`, no branch naming v1.30, no `osf/methodology/v1_30` on any branch, and the roadmap file names no v1.30. Taken that day: v1.27 (`predictive-past-prereg`), v1.28 (`il-coverage-followup-prereg`), v1.29 (lane C4, `coverage-set-prereg`); lane C5's #62 draft is v0.50. Re-checked at the lock. |
 | Plan rows | still_needs_aias5.md A4 and A5 (branch `aias-5.0-draft`, `papers/aias_5_0/STILL_NEEDS_aias_5_0.md`, written Nov 26); control panel Next list rows 43 and 44 (Nov 30 export, §1.1) |
 | PHASE_TYPE | methodology study; re-analysis of archived waves; no acquisition, no model call, no network |
 | Inherits, unchanged | the omnibus registries (v0.19 to v0.23); the certified mention matchers; k and recall Presence π̂ as defined in v0.42 §2.1 and v0.45 §2.1; the S-Q recoding rule (v0.42 erratum of Nov 25; v0.45 DEVIATIONS Entry 2) |
