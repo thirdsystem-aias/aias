@@ -3,8 +3,10 @@
 sources_aias4.py -- every number or locked word that the AIAS 4.0 drafts print TODAY, with the file and the commit
 it is copied from (git show COMMIT:PATH). Nothing here is typed by hand. It extends the AIAS 3.0 pre-build's
 sources (papers/aias_3_0/sources_aias3.py, 77 keys, unchanged and imported) with the records of the part in line
-for AIAS 4.0 (Grounding: v1.13 Paper A, the v1.22 Paper B pre-registration) and of the part that takes its place if
-Grounding does not pass (Sentiment: v1.20 result, v1.21 redesign lock), plus the AIAS 6.0 Preview's locked rules.
+for AIAS 4.0 (Grounding: v1.13 Paper A, the v1.22 Paper B pre-registration) and of the candidate part if Grounding
+does not pass, under a release pre-registration of its own (Sentiment: v1.20 result, v1.21 redesign lock), plus the
+AIAS 6.0 Preview's locked rules. r3.data_lock reads AIAS 3.0 r0's own target (Sat 2026-12-12); the control chat of
+Thu 2026-11-26, 7:13 am moves 3.0's data lock to right after the Preview's (pre-registration r0b §11.5).
 
 DRAFT_COMMITS lists commits that are drafts, not locks (today: v1.22 r2, which locks as r3 at tag v1.22-prereg-r1,
 and the AIAS 3.0 release pre-registration r0). A final build refuses any key read from a draft commit
@@ -26,18 +28,18 @@ C = dict(S3.C)
 C.update({
     "v113_c2": "07d0e6cae0d5eec570f1cecff376f686fbacd52e",     # v1.13 Stage C2 (once), gate stays MARGINAL
     "v113_paper": "32b85a596f7365c169dcf69d1c37f97653f48daa",  # v1.13 Paper A, published 2026-11-22
-    "v122_r2": "d17dc92f268ba96eb90018b9ed64a8bd66e1662c",     # v1.22 pre-registration DRAFT r2 (not locked)
+    "v122_lock": "d62c711b2818b5922e1ba94a33a4d24bd809ad1f",   # tag v1.22-prereg-r1 (locked Thu 2026-11-26, 10:00 am CT)
     "v120_scored": "d8efc4eb3456d665c735ab4fa28bede26f604612", # v1.20 scoring (once): Sentiment Paper A result
     "v121_lock": "2b39fc558597f179f85c3bdf1cb8457d0876e004",   # tag v1.21-prereg-r1 (locked 2026-11-24)
     "preview_prereg": "598990b8a5d761c9ee13c2dd7f00ca8cfb91c673",  # tag aias-6-0-preview-prereg-r1
-    "aias3_prereg_r0": "1072cdc28881b27623b65c8fcaa5b4151a6cd95f",  # AIAS 3.0 release pre-registration r0 (draft)
+    "aias3_lock": "2545427655a31d0a82623101e7bb5d8d3d34a1ea",  # tag aias-3-0-prereg-r1 (locked Fri 2026-11-27, 10:40 am CT)
 })
-DRAFT_COMMITS = {C["v122_r2"]: "v1.22 r2 draft: re-point to tag v1.22-prereg-r1 after its lock",
-                 C["aias3_prereg_r0"]: "AIAS 3.0 r0 draft: re-point to tag aias-3-0-prereg-r1 after its lock"}
+# r1 (Sat 2026-11-28): both former draft sources re-pointed to their lock tags; no draft source remains.
+DRAFT_COMMITS = {}
 
 V113 = "osf/methodology/v1_13/v1_13_verdicts.json"
 P113 = "papers/v1_13/v1_13_paper_draft.md"
-PR122 = "osf/methodology/v1_22/prereg/PRE_REGISTRATION_v1_22_DRAFT_r2.md"
+PR122 = "osf/methodology/v1_22/prereg/PRE_REGISTRATION_v1_22.md"
 V120 = "osf/methodology/v1_20/outputs/v1_20_verdicts.json"
 PR121 = "osf/methodology/v1_21/prereg/PRE_REGISTRATION_v1_21.md"
 PRPV = "osf/aias_6_0_preview/prereg/PRE_REGISTRATION_aias_6_0_preview.md"
@@ -80,10 +82,10 @@ NEW = {
     "g.title": _t("v113_paper", P113, r'\A---\ntitle: "(Grounding: What Search-On AI Answers about Brands Retrieve)"',
                   "word"),
     "g.floor": _t("v113_paper", P113, r"\\text\{rated iff \} g_b \\geq (6) \\text", "word"),
-    # ---- Grounding Paper B (v1.22): DRAFT r2 (locks today as r3 at tag v1.22-prereg-r1; re-point at the lock)
-    "gb.t5_first_call": _t("v122_r2", PR122, r"t₅'s first call is not before (Thu 2026-12-03 06:00 UTC), v0\.45",
+    # ---- Grounding Paper B (v1.22): locked at tag v1.22-prereg-r1 (draft r3 text)
+    "gb.t5_first_call": _t("v122_lock", PR122, r"t₅'s first call is not before (Thu 2026-12-03 06:00 UTC), v0\.45",
                            "word"),
-    "gb.seed_hb2": _t("v122_r2", PR122, r"\(t₅ values shuffled within category\), 10,000 draws, seed (450046);",
+    "gb.seed_hb2": _t("v122_lock", PR122, r"\(t₅ values shuffled within category\), 10,000 draws, seed (450046);",
                       "word"),
     # ---- Sentiment: the result that triggered the redesign (v1.20) and the locked redesign (v1.21)
     "s.v120.h2.v": _j("v120_scored", V120, ["VERDICTS", "H2"], "word"),
@@ -100,9 +102,10 @@ NEW = {
     "pv.i.conf40": _t("preview_prereg", PRPV, r"CONFIRMED with probability (0\.821) \(n = 40\)", "word"),
     "pv.i.conf55": _t("preview_prereg", PRPV, r"CONFIRMED with probability 0\.821 \(n = 40\) and (0\.903) \(n = 55\)",
                       "word"),
-    # ---- AIAS 3.0 release pre-registration r0 (DRAFT; re-point to tag aias-3-0-prereg-r1 at its lock)
-    "r3.u3_expected": _t("aias3_prereg_r0", PR3, r"expected n = (47) \(`v112_verdicts\.json`", "word"),
-    "r3.data_lock": _t("aias3_prereg_r0", PR3, r"\(tag `aias-3-0-data-locked`; target (Sat 2026-12-12)\)", "word"),
+    # ---- AIAS 3.0 release pre-registration, locked at tag aias-3-0-prereg-r1
+    "r3.u3_expected": _t("aias3_lock", PR3, r"expected n = (47) \(`v112_verdicts\.json`", "word"),
+    "r3.data_lock": _t("aias3_lock", PR3, r"\(tag `aias-3-0-data-locked`; target (right after the Preview's data "
+                                         r"lock, about Sat 2026-12-05 to Sun 12/6);", "word"),
 }
 
 LOCKED = dict(S3.LOCKED)

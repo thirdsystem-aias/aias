@@ -64,7 +64,7 @@ Section 3 sets out the corpus, the four scores and the tests; Section 4 gives th
 
 # 2. Theoretical positioning
 
-AIAS reports each component as its own score and adds a combined score only if one passes its pre-registered tests (AIAS 2.0). A new component has to add information to the components already released, taken together and not only one at a time: a part can be separate from each earlier part and still be predictable from their combination. This release applies that test, in the form the AIAS 6.0 Preview locked for its own structure analysis, to {{X:PART}} against Presence, Consistency and Coverage.
+AIAS reports each component as its own score and adds a combined score only if one passes its pre-registered tests (AIAS 2.0). A new component has to add information to the components already released, taken together as well as one at a time: a part can be separate from each earlier part and still be predictable from their combination. This release applies that test, in the form the AIAS 6.0 Preview locked for its own structure analysis, to {{X:PART}} against Presence, Consistency and Coverage.
 
 # 3. Corpus, scores and tests
 
@@ -82,7 +82,7 @@ Presence, Consistency and Coverage enter exactly as AIAS 3.0 released them. {{P:
 
 ## 3.4 The release's analyses
 
-Each analysis is pre-registered in {{P:PREREG_TAG}}, locked the day after {{X:PART}}'s gate was issued and before any of the release's own statistics existed.
+Each analysis is pre-registered in {{P:PREREG_TAG}}, locked {{X:LOCK_WHEN}} and before any of the release's own statistics existed.
 
 *Calibration of four scores.* As Methodology v1.9 did for two scores and AIAS 3.0 for three, the calibration asks whether any combination of the four both adds information to Presence and keeps each component separate, without crediting brands for one or two mentions. The candidates ({{P:CAL_N_CANDIDATES}}) and the rules are those of the release pre-registration.
 

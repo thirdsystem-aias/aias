@@ -9,10 +9,13 @@ Three kinds of token, one syntax for all three documents:
              file at the cited commit. Never typed by hand.
   {{P:KEY}}  a value that depends on an input that does not exist yet. Every KEY is in PENDING, which names the
              future input that fills it (INPUTS). A final build refuses any {{P:KEY}} it cannot fill.
-  {{X:KEY}}  wording that depends on WHICH part AIAS 4.0 adds. Grounding (v1.22) is in line; if its gate rule
-             (v1.22 r2 §3.5) does not return PASS, Sentiment's redesign (v1.21) takes its place if its own gate
-             passes (Pablo, Thu 2026-11-26, 6:54 am). PARTS[part][KEY] holds the text, which may itself carry L and
-             P tokens. Every build names its part (--part grounding | sentiment); nothing else in the drafts changes.
+  {{X:KEY}}  wording that depends on WHICH part AIAS 4.0 adds. Grounding (v1.22) is in line, and the release
+             pre-registration is conditional on its gate rule GB (v1.22 r2 §3.5) returning PASS (Pablo, Thu
+             2026-11-26, 7:13 am, via the control chat). With any other GB the Fri 2027-02-19 slot goes to the next
+             part that passes under its OWN release pre-registration; Sentiment's redesign (v1.21) is the candidate
+             in line, and its wording is kept here for that case (papers/aias_4_0/SENTIMENT_SWITCH_NOTES.md).
+             PARTS[part][KEY] holds the text, which may itself carry L and P tokens. Every build names its part
+             (--part grounding | sentiment); nothing else in the drafts changes.
 
 A content dict with "requires": [FLAG, ...] is kept only when every FLAG ("!FLAG" negated) holds in the values file.
 
@@ -43,12 +46,14 @@ INPUTS = {
         "what": "AIAS 4.0 release pre-registration (r0 drafted 2026-11-26 on this branch): four-score calibration, "
                 "four-score dissociation, outcome-contingent wording, predictive leg registered pending",
         "file": "osf/aias_4_0/prereg/PRE_REGISTRATION_aias_4_0.md; tag aias-4-0-prereg-r1; anchor osf/aias_4_0/anchor/",
-        "step": "r0 -> r1 the day the part's gate returns PASS (gate values written in) -> Pablo -> lock 24 h later "
-                "-> OSF ec6wh aias_4_0/prereg (a 2026 lock deposits to ec6wh)",
-        "prereg": "DRAFT r0 (this branch)",
-        "pablo": "new pre-registration: reaches him the day the part's gate returns PASS; his choices in its §17",
-        "earliest": "Grounding: gate about Sun 2026-12-06 (Pablo, Thu 11/26 7:11 am) -> lock about Mon 12/7. "
-                    "Sentiment: after v1.21's Stage C (judge from Mon 2026-12-07 06:00 UTC, v1.21 §13); date [OPEN]",
+        "step": "Grounding: r0b -> r1 by Mon 2026-11-30 -> Pablo -> lock 24 h later, before t5's first call "
+                "(Thu 2026-12-03 06:00 UTC) -> OSF ec6wh aias_4_0/prereg (a 2026 lock deposits to ec6wh); run only "
+                "if GB = PASS. Sentiment: its own release pre-registration, only if GB is not PASS and v1.21 passes",
+        "prereg": "DRAFT r0b (this branch); conditional on GB = PASS",
+        "pablo": "new pre-registration: r1 reaches him by Mon 2026-11-30 (morning); his choices in its §17",
+        "earliest": "Grounding: r1 by Mon 2026-11-30, lock by Wed 2026-12-02 evening CT, before t5's first call "
+                    "(Pablo, Thu 11/26 7:13 am, via the control chat). Sentiment: a separate pre-registration after "
+                    "v1.21's Stage C (judge from Mon 2026-12-07 06:00 UTC, v1.21 §13); date [OPEN]",
     },
     "I1_part_gate": {
         "what": "The added part's gate. Grounding: v1.22 Stage 1 output (HB1-HB4 and the completion rule GB, "
@@ -67,7 +72,8 @@ INPUTS = {
         "step": "AIAS 3.0 release pre-registration (r0 at 1072cdc) -> lock -> runs -> data lock",
         "prereg": "AIAS 3.0 r0 DRAFT (locks as aias-3-0-prereg-r1)",
         "pablo": "only if 3.0 is class C (pause; his decision)",
-        "earliest": "Sat 2026-12-12 (AIAS 3.0 r0 §11.4)",
+        "earliest": "right after the Preview's data lock, about Fri 2026-12-04 to Sat 12/5 (Pablo, Thu 11/26 "
+                    "7:13 am, via the control chat; AIAS 3.0 r0 §11.4 at 1072cdc still says Sat 2026-12-12)",
     },
     "I3_preview_outputs": {
         "what": "AIAS 6.0 Preview outputs: its Coverage status, H_PC_N3, and its rows for the added part "
@@ -77,7 +83,9 @@ INPUTS = {
         "step": "score_aias_6_0_preview.py --run, once, at the Preview data lock",
         "prereg": "LOCKED (aias-6-0-preview-prereg-r1)",
         "pablo": "no",
-        "earliest": "Fri 2026-12-11 (data lock), public Tue 2026-12-15 (AIAS 3.0 STILL_NEEDS, 6f27101)",
+        "earliest": "data lock the day v1.14 Stage 2 exists, about Fri 2026-12-04 to Sat 12/5 (Pablo, Thu 11/26 "
+                    "7:13 am, via the control chat); public as soon as ready, about Thu 2026-12-10 (Pablo, Thu "
+                    "11/26 7:39 am, control chat)",
     },
     "I4_calibration": {
         "what": "Three -> four-score calibration (the N -> N+1 step): the part's rating rule, eight candidate "
@@ -87,7 +95,7 @@ INPUTS = {
                 "selection",
         "prereg": "in I0 (DRAFT r0)",
         "pablo": "inside I0",
-        "earliest": "Grounding: after I0's lock and I2, about Sun 2026-12-13",
+        "earliest": "Grounding: after I0's lock, I1 = PASS and I2, about Sun 2026-12-06 to Mon 12/7",
     },
     "I5_dissociation": {
         "what": "Four-score dissociation: the part against Presence, Consistency and Coverage together (R_adj, "
@@ -96,7 +104,7 @@ INPUTS = {
         "step": "after I0's lock, I2 and I3",
         "prereg": "in I0 (DRAFT r0)",
         "pablo": "inside I0; class C pauses drafting for his decision",
-        "earliest": "about Sun 2026-12-13 (after I2 Sat 12/12 and I3 Fri 12/11)",
+        "earliest": "about Sun 2026-12-06 to Mon 12/7 (after I1 = PASS, I2 and I3, each about 12/4 to 12/6)",
     },
     "I6_predictive_part": {
         "what": "The part added to v0.43 Stage 2 by its §2.6 amendment (outcome: search-interest change to the four "
@@ -136,7 +144,8 @@ INPUTS = {
         "prereg": "n/a",
         "pablo": "cover image (photo library series image for AIAS 4.0), report code; Zenodo token if anything "
                  "deposits in January (deposit rule of Nov 25)",
-        "earliest": "after the data lock (about Sun 2026-12-13); ship target Wed 2026-12-30 (Pablo, Thu 11/26)",
+        "earliest": "after the data lock (about Sun 2026-12-06 to Mon 12/7); ship target about Fri 2026-12-18, "
+                    "fallback Wed 2026-12-30 if the chain slips (Pablo, Thu 11/26 7:39 am, control chat)",
     },
 }
 
@@ -206,8 +215,9 @@ FLAGS = {
 }
 
 # ---------------------------------------------------------------------------------------------------------------
-# PARTS: the wording that changes with the part. Grounding first (in line); Sentiment only if Grounding's gate is
-# FAIL, MARGINAL or UNDETERMINED and v1.21's gate is PASS (I0 §1.4).
+# PARTS: the wording that changes with the part. Grounding first (in line; I0 runs only if GB = PASS); Sentiment
+# only if Grounding's gate is FAIL, MARGINAL or UNDETERMINED, v1.21's gate is PASS, and a separate Sentiment release
+# pre-registration is locked (I0 §1.4; papers/aias_4_0/SENTIMENT_SWITCH_NOTES.md).
 PARTS = {
     "grounding": {
         "PART": "Grounding",
@@ -240,6 +250,8 @@ PARTS = {
                         "descriptive, outside its verdicts.",
         "LABEL": "released component; gate completed on a second wave after a marginal first gate",
         "CONDITIONAL": "conditional on a MARGINAL Paper A gate completed by Paper B",
+        "LOCK_WHEN": "before the first answer of the wave that completed Grounding's gate was collected, on the "
+                     "condition, fixed in advance, that the gate returned PASS,",
         "FIG_A_LINE": "![Every computed gate leg of Grounding Paper A against its pre-registered bands, with bootstrap "
                       "intervals (Grounding Paper A, figure unchanged). ]"
                       "(../../reports/figs/v113/chart_07_legs_bands.pdf){#fig:ga width=92%}",
@@ -280,6 +292,7 @@ PARTS = {
                         "row for tone.",
         "LABEL": "released component; provisional (AI-judged; human-label check pending)",
         "CONDITIONAL": "AI-judged and provisional until the human-label check",
+        "LOCK_WHEN": "after Sentiment's gate was issued, under a release pre-registration of its own,",
         "FIG_A_LINE": "",
         "LIMIT": "Sentiment is judged by AI models, not by people; the human-label check is pending.",
         "FUTURE": "The human-label check of the judges (Sentiment Paper B) decides whether the provisional label is "

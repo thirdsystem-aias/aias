@@ -4,15 +4,16 @@ published.
 
 Tokens (papers/aias_4_0/tokens_aias4.py): {{L:KEY}} is a value that exists today, copied by
 papers/aias_4_0/sources_aias4.py from the cited locked file at the cited commit; {{P:KEY}} is a placeholder for an
-input that does not exist yet; {{X:KEY}} is wording that depends on the part AIAS 4.0 adds (Grounding in line;
-Sentiment if Grounding's gate does not return PASS and Sentiment's does). No number is typed: the tests fail on a
+input that does not exist yet; {{X:KEY}} is wording that depends on the part AIAS 4.0 adds (Grounding in line,
+under a release pre-registration that runs only if Grounding's gate returns PASS; Sentiment only if it does not, if
+Sentiment's gate passes, and under a release pre-registration of its own). No number is typed: the tests fail on a
 typed number in this module. A dict with "requires" is kept only when its flags hold in the values file.
 
 Register rules applied: one chart per finding, and a chart title says what is plotted and never repeats or
 paraphrases its finding's title (CLAUDE.md, Nov 9, 2026); the employer and its affiliates are not named (the
 small-print COI carries every item of the paper's Declarations in employer-neutral words, as the AIAS 3.0 draft);
 AI-use statement verbatim; no held study.
-Builder (to fork after the data lock, not before): the AIAS 3.0 report builder once it exists, else
+Builder (to fork after the data lock and never before): the AIAS 3.0 report builder once it exists, else
 reports/build_report_aias6_preview.py with reports/ts_layout.py, reports/small_print.py and reports/report_code.py
 from branch preview-6.0-draft.
 """

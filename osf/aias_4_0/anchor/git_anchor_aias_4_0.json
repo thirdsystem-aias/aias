@@ -1,0 +1,47 @@
+{
+  "study": "AIAS 4.0 (Grounding, conditional on v1.22 GB = PASS) release pre-registration",
+  "tag": "aias-4-0-prereg-r1",
+  "tag_object": "907f3d5dea4967c47e5ba5e1eeee4442f3b4a196",
+  "commit": "fffb9f860e172361bab3ec415225620e904a76c1",
+  "tree": "764b82aaa24e6c636bad42fb4cd0c67a22e75407",
+  "branch": "aias-4.0-prereg",
+  "branch_on_origin": "fffb9f860e172361bab3ec415225620e904a76c1\trefs/heads/aias-4.0-prereg",
+  "remote_tag_refs": "907f3d5dea4967c47e5ba5e1eeee4442f3b4a196\trefs/tags/aias-4-0-prereg-r1\nfffb9f860e172361bab3ec415225620e904a76c1\trefs/tags/aias-4-0-prereg-r1^{}",
+  "lock_time": "Sun 2026-11-29, 10:30 PM CT",
+  "lock_time_utc": "2026-11-30T04:30:26Z",
+  "go": "r1 brought to Pablo Sat 2026-11-28 ~10:30 pm CT by the control chat; 24 hours passed with no \"hold AIAS 4.0\" (programme rule; section 17 choice 2 default)",
+  "condition": "Runs only if v1.22's GB = PASS (section 1.4, MQ_Gate); the lock does not wait for GB",
+  "repository": "https://github.com/thirdsystem-aias/aias.git",
+  "osf_deposit": "https://osf.io/ec6wh/ osfstorage aias_4_0/ (prereg/, anchor/) and v43/prereg/AMENDMENT_v0_43_grounding.md",
+  "files": [
+    {
+      "path": "osf/aias_4_0/anchor/DEVIATIONS.md",
+      "sha256": "e8ebc9d4d22907b95bfa46e7a3a3dcf576c9789190a0b5fa46f4834a3b3c999f",
+      "git_blob": "1913ced41cd9569e63ff038924f3e5e238a69f64"
+    },
+    {
+      "path": "osf/aias_4_0/prereg/AMENDMENT_v0_43_grounding.md",
+      "sha256": "febdb2aa28e978cdee38468b82516f19d828bd1b17d6b49fdcb54828ff3cca62",
+      "git_blob": "a979a775ecf86880ded5bc928f8b8d48a1781741"
+    },
+    {
+      "path": "osf/aias_4_0/prereg/PRE_REGISTRATION_aias_4_0.md",
+      "sha256": "caf799185725f905c5de3ecbdaf34ccf5da33478bfe76a46fdf6d5a994ff86de",
+      "git_blob": "218e013537b34281fca17610ec060f2c341d5602"
+    },
+    {
+      "path": "osf/aias_4_0/prereg/precision_aias_4_0.json",
+      "sha256": "bc3481cf4f1966ea562a8a42e41e0a6a1826808a3c1a1794aa7367b60425a463",
+      "git_blob": "b9d0b6e94801815220325c50ed557a4afa44154f"
+    },
+    {
+      "path": "osf/aias_4_0/prereg/precision_aias_4_0.py",
+      "sha256": "91d3f2a90595ad67cc5bd9c269154895728e7e19dbfcc6376b94834d9e93a1be",
+      "git_blob": "e19f961b1d22e883ca903badea80aa8cc1cb124f"
+    },
+    {
+      "path": "osf/aias_4_0/prereg/LOCK_MANIFEST_aias_4_0.sha256",
+      "git_blob": "7c5269b0644c79fb3db6e87292ee987ec6289746"
+    }
+  ]
+}
