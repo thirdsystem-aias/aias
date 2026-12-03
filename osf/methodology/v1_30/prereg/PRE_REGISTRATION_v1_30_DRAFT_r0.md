@@ -295,7 +295,7 @@ A failed gate stops the run; the fix is logged in `anchor/DEVIATIONS.md` first. 
 - **G4.** S-Q changes exactly the cells on record and no others, each from "not named" to "named": t1, 1 cell; t2, none; t3, 2 cells (with t1's cell, the three cells of the coding note, §3.5); t4, 46 cells (the erratum's table); t5, the cells of `flips_t5_SQ.json`.
 - **G5.** Every model's answered Phase B count per unit and wave equals the design count (6 per run), so π̂ equals the mean of per-model rates exactly. If a wave fails, its π̂ uses answered-count weights (pre-specified fallback), the identity of §4.1 is restated with those weights, and the outputs say so.
 - **G6.** The same 112 (substrate, brand) units in every wave and table. Passes at r0 (`inputs_v1_30.py`, 45 checks).
-- **G7 (code).** On synthetic counts only: the four effects sum to ΔP exactly for every unit, step and span; a swap draw with every coin on tails reproduces the observed values; a draw with every coin on heads exchanges the two waves.
+- **G7 (code).** On synthetic counts only: the four effects sum to ΔP exactly for every unit, step and span; a swap draw with every coin on tails reproduces the observed values; a draw with every coin on heads exchanges the two waves. At r0, `prereg/identities_check_v1_30.py` already checks the algebra this text asserts (the split's exact sum on steps and on X15, the zero cross term, the provider parts, the two swap cases and the band edges on both grids) on synthetic counts only (test-only seed 130099); it reads no archived file.
 
 ## 8. Sensitivities (reported beside; they never change a usable-result call)
 
@@ -394,7 +394,7 @@ These notes have no outside outcome, so standing rule 6 does not bind them; the 
 
 ## 18. Change log and lock procedure
 
-- **2026-12-03, r0** (lane C6 of the control chat, Thursday afternoon, US Central). This draft; `prereg/inputs_v1_30.py` and `prereg/inputs_v1_30.json` (hashes and counts only). No model call; no tag; no push; no OSF deposit.
+- **2026-12-03, r0** (lane C6 of the control chat, Thursday afternoon, US Central). This draft; `prereg/inputs_v1_30.py` and `prereg/inputs_v1_30.json` (hashes and counts only); `prereg/identities_check_v1_30.py` (synthetic counts only). No model call; no tag; no push; no OSF deposit.
 - **r1** [proposed]: Pablo's answers to the choices; the scorer kit with synthetic tests; gates G0 to G7 run (they print pass or fail only); the dry run with its measured runtime; DEVIATIONS Entry 0.
 - **Lock procedure** [proposed]: on Pablo's ok through the control chat, or 24 hours after r1 reaches him if he says nothing: refresh `LOCK_MANIFEST_v1_30.sha256` (this file, the input manifest and its script, the scorer, the tests, the imported locked files); commit; tag `v1.30-prereg-r1`; push; deposit the anchor; record it; only then `--run`. **Where the anchor goes** (deposit convention of Nov 25): a lock in December goes to OSF `ec6wh` (`methodology/v1_30/`); a lock in January or later goes to OSF Registries, with the files on Zenodo linked from the registration.
 
@@ -413,4 +413,4 @@ These notes have no outside outcome, so standing rule 6 does not bind them; the 
 
 ## 20. Files (branch `sp-change-notes-prereg`)
 
-All under `osf/methodology/v1_30/`. In `prereg/`: this draft, `inputs_v1_30.py` and `inputs_v1_30.json`. To come at r1: `scripts/score_v1_30.py` and `scripts/tests/`, `anchor/DEVIATIONS.md`, `prereg/LOCK_MANIFEST_v1_30.sha256` and the PDF.
+All under `osf/methodology/v1_30/`. In `prereg/`: this draft, `inputs_v1_30.py`, `inputs_v1_30.json` and `identities_check_v1_30.py`. To come at r1: `scripts/score_v1_30.py` and `scripts/tests/`, `anchor/DEVIATIONS.md`, `prereg/LOCK_MANIFEST_v1_30.sha256` and the PDF.
