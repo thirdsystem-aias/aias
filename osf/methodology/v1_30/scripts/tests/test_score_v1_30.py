@@ -169,8 +169,8 @@ def labels_beyond_within_and_caution():
     world, wa, wb = tiny_world([2] * 15 + [6], [2] * 15 + [36])  # one unit jumps, the rest are flat
     split, null = run_ctx(world, wa, wb, 999)
     assert null["pD"][15] == F(1, 1000)                        # no draw reaches the observed jump
-    # The flat units' own parts are minus the category part, and the null labels them as a block:
-    # section 4.5 caveat (2) ("calibrated only against nothing changed anywhere"); r2 question 15.
+    # At the null's level the flat units' own parts are minus the category part, so their p_D equals p_C
+    # (section 4.5 caveat (2)); rule 4 of section 4.3 (r3) takes them out of the labels (tests below).
     assert all(null["pD"][i] == F(1, 1000) for i in range(15))
     q = S.bh([null["pD"][i] for i in range(16)])
     assert all(x < S.ALPHA for x in q)
@@ -312,29 +312,151 @@ def run_guard_refusals():
             assert False
         except S.Refused as e:
             assert "not on origin" in str(e)
-    tagged = mock.Mock(returncode=0, stdout=f"abc\trefs/tags/{S.PREREG_TAG}\n")
-    with tempfile.TemporaryDirectory() as d, mock.patch.object(S, "git_out", return_value=tagged), \
-            mock.patch.object(S.np, "__version__", S.NUMPY_PIN), mock.patch.object(S, "ANCHOR", Path(d)):
-        try:
-            S.run_guard(S.REPO_DEFAULT)
-            assert False
-        except S.Refused as e:
-            assert "anchor" in str(e)
-        (Path(d) / "osf_anchor_v1_30.json").write_text(json.dumps({"recorded": True}))
-        out = Path(d) / "out"
-        out.mkdir()
-        (out / "SCORED_ONCE_v1_30.json").write_text("{}")
-        with mock.patch.object(S, "OUTPUTS", out):
-            try:
-                S.run_guard(S.REPO_DEFAULT)
-                assert False
-            except S.Refused as e:
-                assert "exactly once" in str(e)
 
 
 @test
 def gate_g7_passes():
     assert S.gate_g7(100)["passed"]
+
+
+# --------------------------------------------------------------------------- r3 (review R44)
+def pair_world(cells_a, cells_b, measure="pi"):
+    """One category of 16 units on L6 whose named cells are given exactly per wave (lists of cell indices),
+    run through analyze() on S12 so section 4.3's rules apply as in the real run."""
+    n = len(cells_a)
+    units = [("v0.20", f"b{i:02d}") for i in range(n)]
+    cells = [("v0.20", m, f"q{q}", 1) for m in S.L6 for q in range(1, 7)]
+    waves = []
+    for spec in (cells_a, cells_b):
+        X = np.zeros((36, n), dtype=np.int8)
+        for u, cs in enumerate(spec):
+            X[list(cs), u] = 1
+        k = np.zeros((n, 6), dtype=np.int64)
+        for i, (s, m, q, r) in enumerate(cells):
+            k[:, S.L6.index(m)] += X[i]
+        waves.append(S.WaveData("w", "L6", S.L6, 1, k, X, cells, [[1] * 6 for _ in range(n)]))
+    world = {"units": units, "cat": np.array([1] * n), "closed_before": set(),
+             "answered": {t: {(s, m): 6 for s in S.SUBS for m in S.L6} for t in S.WAVES},
+             "waves": {}}
+    for t, w in zip(S.WAVES, [waves[0], waves[1], waves[1], waves[1], waves[1]]):
+        world["waves"][(t, "SQ", "S0")] = w
+    ctx = {"name": "t", "coding": "SQ", "cond": "S0", "units": list(range(n)), "measure": measure,
+           "bands": "fixed" if measure == "pi" else "rel", "pairs": ("S12",)}
+    with mock.patch.dict(S.SEEDS, {"S12": 130102}):
+        return S.analyze(world, ctx, S.make_draws(1999), 1999)["pairs"]["S12"]
+
+
+@test
+def rule4_identical_answers_get_no_change():
+    flat = [list(range(20))] * 15                            # 15 units: the same 20 cells at both waves
+    pr = pair_world(flat + [list(range(6))], flat + [list(range(36))])
+    rows = pr["noteA_rows"]
+    assert all(r["line"] == S.NO_CHANGE_TEXT["pi"] and r["label_BH"] == "" and r["boundary"] == "unchanged"
+               and r["p_D"] != "" and r["BH_q"] == "" for r in rows[:15])
+    assert rows[15]["label_BH"] == "beyond noise"            # the jumping unit keeps its label
+    sm = pr["noteA_summary"]
+    assert sm["unchanged_units_rule_4"] == 15 and sm["m_unit_tests"] == 1 and sm["units_beyond_noise_BH"] == 1
+    assert sum(map(sum, pr["noteB_tables"]["pooled"]["plain"])) == 16      # kept in Note B
+
+
+@test
+def rule4_churned_unchanged_units_too():
+    a = [[c for c in range(20) if c != j] + [20 + j] for j in range(15)]     # one cell moves each way
+    b = [list(range(20))] * 15
+    pr = pair_world(a + [list(range(6))], b + [list(range(36))])
+    assert all(r["line"] == S.NO_CHANGE_TEXT["pi"] for r in pr["noteA_rows"][:15])
+    assert pr["noteA_summary"]["m_unit_tests"] == 1
+
+
+@test
+def rule4_not_on_panel_pairs():
+    world = S.synthetic_world()
+    res = S.score_all(world, n_draws=200)
+    for name in ("S34", "X35", "X15", "V32"):
+        rows = res["primary"]["pairs"][name]["noteA_rows"]
+        assert not any(r["boundary"] == "unchanged" for r in rows)
+    for name in ("S12", "S45"):
+        rows = res["primary"]["pairs"][name]["noteA_rows"]
+        assert all((r["line"] == S.NO_CHANGE_TEXT["pi"]) == (r["boundary"] == "unchanged") for r in rows)
+    sp = res["S-P"]["pairs"]["S12"]["noteA_rows"]
+    assert all(r.get("recognition_noise_label") == "no noise test" for r in sp if not r["boundary"])
+    assert "band_sizes" in res["S-REL"]["pairs"]["S12"]["severity"]["pooled"]
+    assert "sticky_held_in_B1_at_zero" in res["primary"]["pairs"]["S12"]["severity"]["pooled"]
+
+
+@test
+def gate_only_output_holds_counts_only():
+    g = {"G1": {"gate": "G1", "passed": True, "rows": 336, "mismatches": 0, "values": [0.1]},
+         "G4": {"gate": "G4", "passed": False, "mismatches": 1, "_detail_counts_only": {"t1": {"changed": 2}},
+                "per_wave": {"t1": {"match": False, "changed": 2}}}}
+    out = S.only_counts(g)
+    assert out == {"G1": {"gate": "G1", "passed": True, "rows": 336, "mismatches": 0},
+                   "G4": {"gate": "G4", "passed": False, "mismatches": 1, "per_wave_pass": {"t1": False}}}
+
+
+@test
+def run_writes_nothing_when_a_gate_fails():
+    with tempfile.TemporaryDirectory() as d:
+        out = Path(d) / "outputs"
+        bad = {k: {"gate": k, "passed": k != "G2", "mismatches": int(k == "G2")} for k in
+               ("G0", "G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8")}
+        with mock.patch.object(S, "run_guard"), mock.patch.object(S, "Source"), \
+                mock.patch.object(S, "build_world", return_value={}), \
+                mock.patch.object(S, "run_gates", return_value=bad), mock.patch.object(S, "OUTPUTS", out):
+            code = S.main(["--run"])
+        assert code == 2 and not out.exists()
+
+
+@test
+def guard_checks_lock_manifest_and_tag():
+    with tempfile.TemporaryDirectory() as d:
+        wt = Path(d)
+        study = wt / "osf/methodology/v1_30"
+        (study / "prereg").mkdir(parents=True)
+        f = study / "prereg/x.md"
+        f.write_text("locked")
+        man = study / "prereg/LOCK_MANIFEST_v1_30.sha256"
+
+        def git_fake(repo, *args):
+            if args[0] == "ls-remote":
+                return mock.Mock(returncode=0, stdout=f"abc\trefs/tags/{S.PREREG_TAG}\n")
+            if args[0] == "diff":
+                return mock.Mock(returncode=state["diff"], stdout="")
+            return mock.Mock(returncode=0, stdout="")
+        state = {"diff": 0}
+        patches = [mock.patch.object(S, "git_out", side_effect=git_fake),
+                   mock.patch.object(S.np, "__version__", S.NUMPY_PIN),
+                   mock.patch.object(S, "worktree_of_scorer", return_value=wt),
+                   mock.patch.object(S, "PREREG", study / "prereg"), mock.patch.object(S, "STUDY", study),
+                   mock.patch.object(S, "ANCHOR", study / "anchor"), mock.patch.object(S, "OUTPUTS", study / "outputs")]
+        for p_ in patches:
+            p_.start()
+        try:
+            def refused(word):
+                try:
+                    S.run_guard(wt)
+                    return False
+                except S.Refused as e:
+                    return word in str(e)
+            assert refused("lock manifest missing")
+            man.write_text("0" * 64 + "  osf/methodology/v1_30/prereg/x.md\n")
+            assert refused("differs from the locked file")
+            import hashlib
+            man.write_text(hashlib.sha256(b"locked").hexdigest() + "  osf/methodology/v1_30/prereg/x.md\n")
+            state["diff"] = 1
+            assert refused("differs from tag")
+            state["diff"] = 0
+            assert refused("anchor")
+            (study / "anchor").mkdir()
+            (study / "anchor/osf_anchor_v1_30.json").write_text(json.dumps({"recorded": True}))
+            (study / "outputs").mkdir()
+            (study / "outputs/SCORED_ONCE_v1_30.json").write_text("{}")
+            assert refused("exactly once")
+            (study / "outputs/SCORED_ONCE_v1_30.json").unlink()
+            S.run_guard(wt)                                      # everything in place: no refusal
+        finally:
+            for p_ in patches:
+                p_.stop()
 
 
 def main():

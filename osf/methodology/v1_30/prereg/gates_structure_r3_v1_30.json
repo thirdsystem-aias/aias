@@ -1,0 +1,60 @@
+{
+ "G0": {
+  "gate": "G0",
+  "passed": true,
+  "checked": 117,
+  "mismatches": 0
+ },
+ "G4_structure": {
+  "gate": "G4 (structural part)",
+  "passed": true,
+  "mismatches": 0,
+  "deferred_to_run": "cell-level diff and direction (reads `mentioned` and the t1-t3 answer text)"
+ },
+ "G5": {
+  "gate": "G5",
+  "passed": true,
+  "checked": 462,
+  "mismatches": 0
+ },
+ "G6": {
+  "gate": "G6",
+  "passed": true,
+  "mismatches": 0,
+  "units": 112
+ },
+ "G7": {
+  "gate": "G7",
+  "passed": true,
+  "mismatches": 0,
+  "failed": [],
+  "synthetic_draws": 200
+ },
+ "G1": {
+  "gate": "G1",
+  "status": "DEFERRED to the run (needs values)",
+  "needs": "t1-t3 answer text matched by the locked v0.41 path; k_per_model and pi_hat of v41_three_wave_table.csv"
+ },
+ "G2": {
+  "gate": "G2",
+  "status": "DEFERRED to the run (needs values)",
+  "needs": "`mentioned` of the t4 coded Phase B files (both codings); the pi_* and t3_* columns of both v0.42 brand tables"
+ },
+ "G3": {
+  "gate": "G3",
+  "status": "DEFERRED to the run (needs values)",
+  "needs": "`mentioned` of the t4 and t5 coded files (both codings); the pi_t4_* and pi_t5_* columns of both v0.45 unit tables"
+ },
+ "G4_cells": {
+  "gate": "G4_cells",
+  "status": "DEFERRED to the run (needs values)",
+  "needs": "`mentioned` of every coded file and the t1-t3 answer text under both codings; the cell lists of flips_t4_SQ.json and flips_t5_SQ.json"
+ },
+ "G8": {
+  "gate": "G8",
+  "status": "DEFERRED to the run (needs values)",
+  "needs": "v0.32's 72 Phase B answer texts matched by score_v22; counts_A and counts_B of v32_verdicts.json"
+ },
+ "runtime_s": 6.0,
+ "blindness": "read: hashes, identifier columns, row counts, answer presence (empty or not), JSON keys and list lengths; no value column"
+}

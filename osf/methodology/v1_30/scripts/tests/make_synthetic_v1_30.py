@@ -262,6 +262,11 @@ def make(root, repo, seed=130777):
         put(f"v032_phase_a_{arm}", D / f"v32_phase_a_{arm}.csv")
     (D / "v32_verdicts.json").write_text(json.dumps({"per_brand_cpc": ver}), encoding="utf-8")
     put("v032_verdicts_gate_G8_only", D / "v32_verdicts.json")
+    t4_v23 = [r for r in csv.DictReader(open(ov["t4_phase_a_coded_v23"], newline="", encoding="utf-8"))]
+    j1 = {"runs": [], "judge": "synthetic", "verdict": {"pass": True},
+          "t4_codes": {r["call_id"]: ("R2" if rng.uniform() < 0.8 else "R0") for r in t4_v23}}
+    (D / "judge_parity_J1.json").write_text(json.dumps(j1), encoding="utf-8")
+    put("t5_judge_J1_record", D / "judge_parity_J1.json")
     ms = {m: {"flag_search_rarely_used": i == 2, "s1_answered_calls": 90, "share": 0.5, "with_search": 45}
           for i, m in enumerate(S.N3)}
     (D / "v42_mc.json").write_text(json.dumps({"manipulation_checks": {"MC_Search": ms}}))
@@ -296,16 +301,20 @@ def dry_run(root, repo, n_draws=S.N_DRAWS):
     t["score"] = time.time()
     written = S.write_outputs(results, world, root / "outputs", gates) if results else []
     t["write"] = time.time()
-    rep = {"n_draws": n_draws, "gates": {k: {kk: vv for kk, vv in v.items() if kk != "_detail_counts_only"}
+    gv = S.gates_values(src, root / "work_gv")                 # the blind gate-only pass, on synthetic files
+    t["gates_values"] = time.time()
+    rep = {"n_draws": n_draws, "gates_values_mode": gv, "gates": {k: {kk: vv for kk, vv in v.items() if kk != "_detail_counts_only"}
                                          for k, v in gates.items()},
            "failed_gates": failed, "outputs": [str(p.relative_to(root)) for p in written],
            "seconds": {"generate": round(t["generate"] - t["start"], 1), "build": round(t["build"] - t["generate"], 1),
                        "gates": round(t["gates"] - t["build"], 1), "score_all": round(t["score"] - t["gates"], 1),
-                       "write": round(t["write"] - t["score"], 1), "total": round(t["write"] - t["start"], 1)},
+                       "write": round(t["write"] - t["score"], 1), "total": round(t["write"] - t["start"], 1),
+                       "gates_values_mode": round(t["gates_values"] - t["write"], 1)},
            "units": len(world["units"]), "contexts": list(results)}
     (root / "dry_run_v1_30.json").write_text(json.dumps(S.jsonable(rep), indent=1))
     print(json.dumps(S.jsonable(rep["seconds"])), "failed gates:", failed or "none")
-    return 0 if not failed else 2
+    gv_bad = [k for k, v in gv.items() if not v["passed"]]
+    return 0 if not failed and not gv_bad else 2
 
 
 if __name__ == "__main__":

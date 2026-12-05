@@ -1,0 +1,202 @@
+{
+ "n_draws": 10000,
+ "gates_values_mode": {
+  "G0": {
+   "gate": "G0",
+   "passed": true,
+   "checked": 117,
+   "mismatches": 0
+  },
+  "G1": {
+   "gate": "G1",
+   "passed": true,
+   "rows": 336,
+   "mismatches": 0
+  },
+  "G2": {
+   "gate": "G2",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G3": {
+   "gate": "G3",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G4": {
+   "gate": "G4",
+   "passed": true,
+   "mismatches": 0,
+   "per_wave_pass": {
+    "t1": true,
+    "t2": true,
+    "t3": true,
+    "t4": true,
+    "t5": true
+   }
+  },
+  "G5": {
+   "gate": "G5",
+   "passed": true,
+   "checked": 462,
+   "mismatches": 0
+  },
+  "G6": {
+   "gate": "G6",
+   "passed": true,
+   "mismatches": 0,
+   "units": 112
+  },
+  "G7": {
+   "gate": "G7",
+   "passed": true,
+   "mismatches": 0
+  },
+  "G8": {
+   "gate": "G8",
+   "passed": true,
+   "units": 24,
+   "mismatches": 0
+  }
+ },
+ "gates": {
+  "G0": {
+   "gate": "G0",
+   "passed": true,
+   "checked": 117,
+   "mismatches": 0,
+   "synthetic_files_checked": 81
+  },
+  "G1": {
+   "gate": "G1",
+   "passed": true,
+   "rows": 336,
+   "mismatches": 0
+  },
+  "G2": {
+   "gate": "G2",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G3": {
+   "gate": "G3",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G4": {
+   "gate": "G4",
+   "passed": true,
+   "per_wave": {
+    "t1": {
+     "match": true
+    },
+    "t2": {
+     "match": true
+    },
+    "t3": {
+     "match": true
+    },
+    "t4": {
+     "match": true
+    },
+    "t5": {
+     "match": true
+    }
+   },
+   "mismatches": 0
+  },
+  "G4_structure": {
+   "gate": "G4 (structural part)",
+   "passed": true,
+   "mismatches": 0,
+   "deferred_to_run": "cell-level diff and direction (reads `mentioned` and the t1-t3 answer text)"
+  },
+  "G5": {
+   "gate": "G5",
+   "passed": true,
+   "checked": 462,
+   "mismatches": 0
+  },
+  "G6": {
+   "gate": "G6",
+   "passed": true,
+   "mismatches": 0,
+   "units": 112
+  },
+  "G7": {
+   "gate": "G7",
+   "passed": true,
+   "mismatches": 0,
+   "failed": [],
+   "synthetic_draws": 200
+  },
+  "G8": {
+   "gate": "G8",
+   "passed": true,
+   "units": 24,
+   "mismatches": 0
+  }
+ },
+ "failed_gates": [],
+ "outputs": [
+  "outputs/v130_note_a_units.csv",
+  "outputs/v130_note_a_summary.json",
+  "outputs/v130_note_b_tables.csv",
+  "outputs/v130_note_b_summary.json",
+  "outputs/v130_note_a_units_S-PUB.csv",
+  "outputs/v130_note_a_summary_S-PUB.json",
+  "outputs/v130_note_b_tables_S-PUB.csv",
+  "outputs/v130_note_b_summary_S-PUB.json",
+  "outputs/v130_note_a_units_S-COI.csv",
+  "outputs/v130_note_a_summary_S-COI.json",
+  "outputs/v130_note_b_tables_S-COI.csv",
+  "outputs/v130_note_b_summary_S-COI.json",
+  "outputs/v130_note_a_units_S-ONCE.csv",
+  "outputs/v130_note_a_summary_S-ONCE.json",
+  "outputs/v130_note_b_tables_S-ONCE.csv",
+  "outputs/v130_note_b_summary_S-ONCE.json",
+  "outputs/v130_note_a_units_S-REL.csv",
+  "outputs/v130_note_a_summary_S-REL.json",
+  "outputs/v130_note_b_tables_S-REL.csv",
+  "outputs/v130_note_b_summary_S-REL.json",
+  "outputs/v130_note_a_units_S-S1.csv",
+  "outputs/v130_note_a_summary_S-S1.json",
+  "outputs/v130_note_b_tables_S-S1.csv",
+  "outputs/v130_note_b_summary_S-S1.json",
+  "outputs/v130_note_a_units_S-P.csv",
+  "outputs/v130_note_a_summary_S-P.json",
+  "outputs/v130_note_b_tables_S-P.csv",
+  "outputs/v130_note_b_summary_S-P.json",
+  "outputs/v130_note_a_units_S-P-J1.csv",
+  "outputs/v130_note_a_summary_S-P-J1.json",
+  "outputs/v130_note_b_tables_S-P-J1.csv",
+  "outputs/v130_note_b_summary_S-P-J1.json",
+  "outputs/v130_note_a_summary_S-LOO.json"
+ ],
+ "seconds": {
+  "generate": 0.6,
+  "build": 3.8,
+  "gates": 2.1,
+  "score_all": 20.7,
+  "write": 0.2,
+  "total": 27.3,
+  "gates_values_mode": 5.9
+ },
+ "units": 112,
+ "contexts": [
+  "primary",
+  "S-PUB",
+  "S-COI",
+  "S-ONCE",
+  "S-REL",
+  "S-S1",
+  "S-P",
+  "S-P-J1",
+  "S-LOO"
+ ],
+ "note": "Synthetic world (tests/make_synthetic_v1_30.py, seed 130777) through the whole path, plus the blind gate-only mode on the synthetic files; run Sat Dec 5 2026 09:03:07-09:03:41 CST under nice -n 10; 317 MB peak (/usr/bin/time -l). Outputs stay in _runner_tmp/r1203_ctl_C6b/dry10k_r3/outputs (seeded, reproducible)."
+}

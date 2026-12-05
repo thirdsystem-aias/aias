@@ -14,11 +14,15 @@ tests check the integer path against the Fraction path on synthetic data.
 Modes (exactly one):
   --gates-structure   real pinned files: G0, G5, G6, G7 and the structural part of G4. Reads no value
                       column (section 12): hashes, identifier columns, row counts and answer presence only.
+  --gates-values OUT  the blind gate-only pass (section 7, choice 12): builds the world (the locked v0.41
+                      loader and S-Q on t1-t3 included) and runs G0-G8; writes only pass or fail and
+                      mismatch counts, never a value; computes no statistic; writes nothing under outputs/.
   --dry-run DIR       synthetic world (tests/make_synthetic_v1_30.py) through the whole path: build,
                       G0-G8, Note A, Note B, every sensitivity, 10,000 draws per pair; prints the runtime.
   --run               the one real run (section 9 step 5): refuses unless tag v1.30-prereg-r1 is on origin,
-                      the external anchor is recorded, numpy is 2.4.4 and no output exists; writes the
-                      SCORED_ONCE record before any statistic.
+                      the lock manifest verifies, the study folder equals the tag, the external anchor is
+                      recorded, numpy is 2.4.4 and no output exists; runs the build and G0-G8 first and
+                      writes the SCORED_ONCE record only after they pass, before any statistic.
 No network except `git ls-remote` in --run; no model call.
 """
 import argparse
@@ -79,6 +83,9 @@ NOT_SCORED_FLOOR = {"L6": 33, "V32": 33, "N3": 49}                         # of 
 QUOTE_MAP = {"’": "'", "‘": "'"}                                  # quotes_v0_45.QUOTE_MAP
 _QT = str.maketrans(QUOTE_MAP)
 CAUTION = " (movement on this step as a whole is within the baseline)"
+NO_CHANGE_TEXT = {"pi": "no change (same Presence at both waves)",
+                  "P": "no change (same Presence score at both waves)"}           # section 4.3 rule 4
+NOISE_PAIRS = ("S12", "S23", "L13", "S45")
 
 
 class GateFailure(RuntimeError):
@@ -517,6 +524,16 @@ def build_world(src, workdir, with_values=True):
             flags[(w, m)] = {"s1_answered_calls": d["s1_answered_calls"], "with_search": d["with_search"],
                              "search_rarely_used": bool(d["flag_search_rarely_used"])}
     world["search_flags"] = flags
+    # S-P-J1 (choice 19): J1's codes of the t4 v0.23 Phase A answers, keyed by call_id (v0.45's reading:
+    # R0, empty or NONE -> 0, R_ERR -> not coded, any other level -> 1)
+    t4c = json.loads(src.read("t5_judge_J1_record"))["t4_codes"]
+    j1 = {}
+    for r in rows_a["t4"]["v0.23"]:
+        if r["condition"] == "S0" and str(r["run"]) == "1" and r["model"] in N3:
+            lvl = str(t4c.get(r["call_id"], "R_ERR") or "").strip().upper()
+            code = None if lvl == "R_ERR" else (0 if lvl in ("", "R0", "NONE") else 1)
+            j1.setdefault(uidx[("v0.23", r["brand"])], [None] * 3)[N3.index(r["model"])] = code
+    world["j1_t4_recog"] = j1
     return world
 
 
@@ -543,6 +560,8 @@ def gate_g1(world):
         u = world["uidx"][(r["substrate"], r["brand"])]
         if json.loads(r["k_per_model"]) != [int(x) for x in w.k[u]] or not printed_equal(w.pi(u), r["pi_hat"]):
             mism += 1
+        if "C_P" in r and str(r["C_P"]).strip() != "" and int(float(r["C_P"])) != sum(w.recog[u]):
+            mism += 1                                         # recognition parity (review R44 NS3)
     # the helper's own counts must agree with the answer-level cells built from its frames
     for cod in ("PUB", "SQ"):
         for wv in ("t1", "t2", "t3"):
@@ -944,6 +963,8 @@ def analyze(world, ctx, draws, n_draws=N_DRAWS):
     names = [world["units"][u] for u in units]
     res = {"context": ctx["name"], "pairs": {}, "units": names}
     W = {t: ctx_wave(world, ctx, t) for t in WAVES}
+    if ctx.get("j1"):
+        W["t4"] = with_recog(W["t4"], world["j1_t4_recog"])
     if measure == "P":                                    # units without a P at some wave leave S-P
         keep = [u for u in units if all(W[t].P(u) is not None for t in WAVES)]
         res["units_without_P"] = [world["units"][u] for u in units if u not in keep]
@@ -1085,7 +1106,7 @@ def null_block(world, ctx, name, W, a, b, units, groups, measure, kind, draws, n
     out["noteB_null"] = exp
     # section 5.8 noise widths, per observed start band (fixed bands, recall Presence)
     if kind == "fixed" and measure == "pi":
-        nonb = [i for i in range(len(units)) if not split[i]["boundary"]]
+        nonb = [i for i in range(len(units)) if not split[i]["boundary"] and split[i]["dP"] != 0]
         start = [int(x) for x in st0["ba"][0]]
         absd = np.abs(st["dV"])
         widths = {}
@@ -1169,7 +1190,12 @@ def pair_result(world, ctx, name, steps, W, units, groups, pos, draws, n_draws, 
                                             + steps["S12"][i]["dD"] + steps["S23"][i]["dD"])
                 assert r["dC"] == steps["S12"][i]["dC"] + steps["S23"][i]["dC"]
     # ---- Note A
-    rows, nonb = [], [i for i in range(len(out_units)) if not split_full[i]["boundary"]]
+    # section 4.3 rule 4: on the pairs with a noise label, a unit with dP = 0 gets the fixed line, no label,
+    # and leaves the BH family, its count and the widths; its p_D stays in the file, unlabelled
+    unchanged = {i for i in range(len(out_units))
+                 if null and not split_full[i]["boundary"] and split_full[i]["dP"] == 0}
+    rows = []
+    nonb = [i for i in range(len(out_units)) if not split_full[i]["boundary"] and i not in unchanged]
     labels, q = {}, {}
     if null:
         ps = [null["pD"][i] for i in nonb]
@@ -1179,20 +1205,22 @@ def pair_result(world, ctx, name, steps, W, units, groups, pos, draws, n_draws, 
     for i, u in enumerate(out_units):
         r = split_full[i]
         c = int(world["cat"][u])
-        if null and not r["boundary"]:
+        unch = i in unchanged
+        if null and not r["boundary"] and not unch:
             lab_bh = "beyond noise" if q[i] < ALPHA else "within noise"
             lab_un = "beyond noise" if null["pD"][i] < ALPHA else "within noise"
         else:
-            lab_bh = lab_un = "" if r["boundary"] else "no noise test"
+            lab_bh = lab_un = "" if (r["boundary"] or unch) else "no noise test"
         span_parts = ((r["PANEL"], r["CATEGORY"]), (r["INTERACTION"], r["BRAND"])) if kindp == "span" else None
-        txt = line("panel" if kindp == "panel" else "fixed", r, lab_bh if null else "no noise test", measure,
-                   caution and not r["boundary"], span_parts)
+        txt = NO_CHANGE_TEXT[measure] if unch else line(
+            "panel" if kindp == "panel" else "fixed", r, lab_bh if null else "no noise test", measure,
+            caution and not r["boundary"], span_parts)
         row = {"context": ctx["name"], "pair": name, "substrate": world["units"][u][0], "brand": world["units"][u][1],
-               "boundary": r["boundary"], "value_start": fr(r["va"]), "value_end": fr(r["vb"]),
+               "boundary": r["boundary"] or ("unchanged" if unch else ""), "value_start": fr(r["va"]), "value_end": fr(r["vb"]),
                "dP": fr(r["dP"]), "dP_display": fmt3(r["dP"]), "category_part": fr(r["dC"]),
                "unit_part": fr(r["dD"]), "residual": fr(r.get("residual", r["dP"] - r["dC"] - r["dD"])),
                "p_D": fr(null["pD"][i]) if null and not r["boundary"] else "",
-               "BH_q": fr(q[i]) if null and not r["boundary"] else "",
+               "BH_q": fr(q[i]) if i in q else "",
                "p_C": fr(null["pC"][c]) if null else "", "label_BH": lab_bh, "label_unadjusted": lab_un,
                "line": txt}
         if kindp == "span":
@@ -1206,11 +1234,13 @@ def pair_result(world, ctx, name, steps, W, units, groups, pos, draws, n_draws, 
                     row[f"{pn}_category"] = fr(r["prov_cat"][p])
         if measure == "P" and "rec_own" in r:
             row.update({"recognition_category": fr(r["rec_cat"]), "recognition_own": fr(r["rec_own"]),
-                        "recall_category": fr(r["pi_cat"]), "recall_own": fr(r["pi_own"])})
-        if r["boundary"]:                       # section 4.3 (1): no split, no provider part, no noise label
+                        "recall_category": fr(r["pi_cat"]), "recall_own": fr(r["pi_own"]),
+                        "recognition_noise_label": "no noise test"})       # section 8, S-P (R44 NS3)
+        if r["boundary"] or unch:              # section 4.3 (1), (4): no split, no provider part, no label
+            keep = ("context", "pair", "substrate", "brand", "boundary", "value_start", "value_end",
+                    "dP", "dP_display", "residual", "line") + (("p_D",) if unch else ())
             for key in list(row):
-                if key not in ("context", "pair", "substrate", "brand", "boundary", "value_start", "value_end",
-                               "dP", "dP_display", "residual", "line"):
+                if key not in keep:
                     row[key] = ""
         labels[u] = (lab_bh, lab_un)
         rows.append(row)
@@ -1218,7 +1248,10 @@ def pair_result(world, ctx, name, steps, W, units, groups, pos, draws, n_draws, 
     if resid != 0:
         raise GateFailure(f"Note A: residual {resid} on {name} (a code fault; section 4.9)")
     m = len(nonb)
-    summ = {"pair": name, "kind": kindp, "units": len(out_units), "boundary_units": len(out_units) - m,
+    summ = {"pair": name, "kind": kindp, "units": len(out_units),
+            "boundary_units": sum(1 for i in range(len(out_units)) if split_full[i]["boundary"]),
+            "unchanged_units_rule_4": len(unchanged),
+            "unchanged_by_category": dict(Counter(SUBS[int(world["cat"][out_units[i]])] for i in unchanged)),
             "boundary_by_category": dict(Counter(SUBS[int(world["cat"][out_units[i]])] for i in range(len(out_units))
                                                  if split_full[i]["boundary"])),
             "largest_abs_residual": resid,
@@ -1246,6 +1279,9 @@ def pair_result(world, ctx, name, steps, W, units, groups, pos, draws, n_draws, 
             Tc = table_counts([coarse(x) for x in ba], [coarse(x) for x in bb], idx, 3, ns_a, ns_b)
             tabs[scope]["coarse"], tabs[scope]["coarse_row_shares"] = Tc, row_shares(Tc)
         sev[scope] = severity_exact(ba, bb, idx)
+        if kind == "rel":                                     # choice 13: each band's size per wave
+            sev[scope]["band_sizes"] = {"start": [sum(1 for i in idx if ba[i] == k) for k in range(3)],
+                                        "end": [sum(1 for i in idx if bb[i] == k) for k in range(3)]}
         sev[scope]["closed_before_start_registry"] = sum(1 for i in idx if out_units[i] in world.get("closed_before", set()))
         sev[scope]["closed_during_span_program_record"] = "none recorded"
         if null:
@@ -1267,6 +1303,7 @@ def pair_result(world, ctx, name, steps, W, units, groups, pos, draws, n_draws, 
         sb = [sticky_band(ba[i], ends[i], w_by.get(f"B{ba[i]}", F(0))) for i in range(len(out_units))]
         for scope, idx in scopes:
             tabs[scope]["sticky"] = table_counts(ba, sb, idx, nb, ns_a, ns_b)
+            sev[scope]["sticky_held_in_B1_at_zero"] = sum(1 for i in idx if ba[i] == 1 and ends[i] == 0 and sb[i] == 1)
         out["noise_widths"] = null["noise_widths"]
     out["noteB_tables"], out["severity"] = tabs, sev
     out["bands"] = {u: (int(ba[i]), int(bb[i])) for i, u in enumerate(out_units)}
@@ -1304,9 +1341,21 @@ def contexts(world, with_v32=True):
     base = {"coding": "SQ", "cond": "S0", "units": U, "measure": "pi", "bands": "fixed", "pairs": pairs}
     coi = [u for u in U if world["units"][u] not in COI]
     once = [u for u in U if world["units"][u] != ONCE_DROP]
-    return [dict(base, name="primary"), dict(base, name="S-PUB", coding="PUB"), dict(base, name="S-COI", units=coi),
-            dict(base, name="S-ONCE", units=once), dict(base, name="S-REL", bands="rel"),
-            dict(base, name="S-S1", cond="S1", pairs=("S45",)), dict(base, name="S-P", measure="P", bands="rel")]
+    out = [dict(base, name="primary"), dict(base, name="S-PUB", coding="PUB"), dict(base, name="S-COI", units=coi),
+           dict(base, name="S-ONCE", units=once), dict(base, name="S-REL", bands="rel"),
+           dict(base, name="S-S1", cond="S1", pairs=("S45",)), dict(base, name="S-P", measure="P", bands="rel")]
+    if world.get("j1_t4_recog"):                               # choice 19: S45, spirits, judge held constant
+        spirits = [u for u in U if world["units"][u][0] == "v0.23"]
+        out.append(dict(base, name="S-P-J1", measure="P", bands="rel", pairs=("S45",), units=spirits, j1=True))
+    return out
+
+
+def with_recog(w, override):
+    """A copy of wave w whose recognition codes are replaced for the units in override."""
+    rec = [list(x) for x in w.recog]
+    for u, codes in override.items():
+        rec[u] = list(codes)
+    return WaveData(w.name, w.panel, w.models, w.runs, w.k, w.X, w.cells, rec, w.answered)
 
 
 def trending(world, res):
@@ -1389,7 +1438,8 @@ SEEN_BEFORE_LOCK = [
     "S45 unit-weighted mean of CATEGORY (-0.003, v0.45 paper section 3.2)",
     "S45 reading under section 4.9 rule 1 and section 5.9 rule 1 (v0.45 H_Stab_Drift CONFIRMED, SR 0.997)",
     "V32 split and table (functions of v0.32's published counts_A and counts_B)",
-    "Section 5.8 noise widths (index rules v1.0 line 57: a neighbouring figure on P)"]
+    "Section 5.8 noise widths (index rules v1.0 line 57: a neighbouring figure on P)",
+    "S-P on S45, automotive: recognition part zero (v0.22 Phase A coded tables identical at t4 and t5, by hash)"]
 
 
 def jsonable(o):
@@ -1536,8 +1586,12 @@ def gate_g7(n_draws=200):
     for name in ("S12", "S45"):
         rows = res["pairs"][name]["noteA_rows"]
         for r in rows:
-            if r["boundary"] and (r["line"] != BOUNDARY_TEXT[r["boundary"]] or r["BH_q"] != ""):
+            want = NO_CHANGE_TEXT["pi"] if r["boundary"] == "unchanged" else BOUNDARY_TEXT.get(r["boundary"])
+            if r["boundary"] and (r["line"] != want or r["BH_q"] != ""):
                 bad.append(f"boundary {name}")
+                break
+            if not r["boundary"] and r["dP"] == "0/1":           # rule 4: dP = 0 never keeps a label
+                bad.append(f"rule 4 {name}")
                 break
         m = res["pairs"][name]["noteA_summary"]["m_unit_tests"]
         if m != sum(1 for r in rows if not r["boundary"]):
@@ -1590,14 +1644,62 @@ def gates_structure(repo, outfile, workdir):
     return g
 
 
+GATE_KEYS = ("gate", "passed", "mismatches", "rows", "checked", "units")
+
+
+def only_counts(gates):
+    """What the blind gate-only pass may print: pass or fail and counts of checks and mismatches."""
+    out = {}
+    for k, v in gates.items():
+        out[k] = {kk: vv for kk, vv in v.items() if kk in GATE_KEYS}
+        if "per_wave" in v:
+            out[k]["per_wave_pass"] = {w: bool(x.get("match")) for w, x in v["per_wave"].items()}
+    return out
+
+
+def run_gates(src, world, work):
+    """G0-G7 (any failure halts) and G8 (a failure only removes V32), as in section 7."""
+    gates = {"G0": src.g0(), "G1": gate_g1(world), "G2": gate_g2(world), "G3": gate_g3(world),
+             "G4": gate_g4(world), "G5": gate_g5(world), "G6": gate_g6(world), "G7": gate_g7()}
+    gates["G8"] = gate_g8(world, work)
+    return gates
+
+
+def gates_values(src, workdir):
+    """The blind gate-only pass (choice 12): the whole build on the real files, the value gates, and nothing
+    else; returns pass or fail and mismatch counts only."""
+    world = build_world(src, workdir)
+    return only_counts(run_gates(src, world, workdir))
+
+
+def worktree_of_scorer():
+    return Path(subprocess.run(["git", "-C", str(HERE), "rev-parse", "--show-toplevel"],
+                               capture_output=True, text=True).stdout.strip())
+
+
 def run_guard(repo):
-    """Section 9 step 5: refuse unless the tag is on origin, the anchor is recorded, numpy is pinned and no
-    output exists."""
+    """Section 9 step 5: refuse unless numpy is pinned, the tag is on origin, the lock manifest verifies, the
+    study folder in the scorer's own worktree equals the tag, the anchor is recorded and no output exists."""
     if np.__version__ != NUMPY_PIN:
         raise Refused(f"numpy {np.__version__} != {NUMPY_PIN}")
     r = git_out(repo, "ls-remote", "--tags", "origin", f"refs/tags/{PREREG_TAG}")
     if r.returncode != 0 or PREREG_TAG not in r.stdout:
         raise Refused(f"tag {PREREG_TAG} is not on origin")
+    wt = worktree_of_scorer()
+    man = PREREG / "LOCK_MANIFEST_v1_30.sha256"
+    if not man.exists():
+        raise Refused("lock manifest missing (prereg/LOCK_MANIFEST_v1_30.sha256)")
+    for ln in man.read_text().splitlines():
+        if ln.strip():
+            want, rel = ln.split(None, 1)
+            p = wt / rel.strip()
+            if not p.exists() or hashlib.sha256(p.read_bytes()).hexdigest() != want:
+                raise Refused(f"lock manifest: {rel.strip()} differs from the locked file")
+    rel_study = STUDY.relative_to(wt)
+    d = git_out(wt, "diff", "--quiet", f"refs/tags/{PREREG_TAG}", "--", str(rel_study))
+    u = git_out(wt, "status", "--porcelain", "--untracked-files=all", "--", str(rel_study))
+    if d.returncode != 0 or u.stdout.strip():
+        raise Refused(f"the study folder differs from tag {PREREG_TAG}")
     anc = ANCHOR / "osf_anchor_v1_30.json"
     if not anc.exists() or not json.loads(anc.read_text()).get("recorded"):
         raise Refused("external anchor not recorded (anchor/osf_anchor_v1_30.json)")
@@ -1609,6 +1711,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="v1.30 scorer (DRAFT r2)")
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--gates-structure", metavar="OUT_JSON")
+    g.add_argument("--gates-values", metavar="OUT_JSON")
     g.add_argument("--dry-run", metavar="DIR")
     g.add_argument("--run", action="store_true")
     ap.add_argument("--repo", default=str(REPO_DEFAULT))
@@ -1624,25 +1727,36 @@ def main(argv=None):
                 if isinstance(v, dict):
                     print(k, v.get("passed", v.get("status")), "mismatches:", v.get("mismatches", "-"))
             return 0 if all(v.get("passed", True) for v in g.values() if isinstance(v, dict)) else 2
+        if a.gates_values:
+            work = Path(tempfile.mkdtemp(prefix="v130_gv_"))
+            try:
+                g = gates_values(Source(repo), work)
+            finally:
+                shutil.rmtree(work, ignore_errors=True)
+            Path(a.gates_values).write_text(json.dumps(jsonable(g), indent=1) + "\n")
+            for k, v in g.items():
+                print(k, "pass" if v["passed"] else "FAIL", "mismatches:", v.get("mismatches"))
+            return 0 if all(v["passed"] for k, v in g.items() if k != "G8") else 2
         if a.dry_run:
             sys.path.insert(0, str(HERE / "tests"))
             import make_synthetic_v1_30 as MS
             return MS.dry_run(Path(a.dry_run), repo, a.n_draws)
         run_guard(repo)
-        OUTPUTS.mkdir(parents=True, exist_ok=True)
         src = Source(repo)
-        rec = {"commit": git_out(repo, "rev-parse", "HEAD").stdout.strip(), "start_utc": time.strftime(
-            "%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "numpy": np.__version__, "python": sys.version.split()[0],
-            "inputs": {k: v["sha256"] for k, v in src.rec.items()}}
-        (OUTPUTS / "SCORED_ONCE_v1_30.json").write_text(json.dumps(rec, indent=1) + "\n")
         work = Path(tempfile.mkdtemp(prefix="v130_run_"))
         world = build_world(src, work)
-        gates = {"G0": src.g0(), "G1": gate_g1(world), "G2": gate_g2(world), "G3": gate_g3(world),
-                 "G4": gate_g4(world), "G5": gate_g5(world), "G6": gate_g6(world), "G7": gate_g7()}
-        failed = [k for k, v in gates.items() if not v["passed"]]
-        if failed:
+        gates = run_gates(src, world, work)
+        failed = [k for k, v in gates.items() if k != "G8" and not v["passed"]]
+        if failed:                                            # nothing is written: the one run is not used up
             raise GateFailure(f"gates failed: {failed} (log a DEVIATIONS entry before any fix)")
-        gates["G8"] = gate_g8(world, work)
+        wt = worktree_of_scorer()
+        OUTPUTS.mkdir(parents=True, exist_ok=True)
+        rec = {"commit": git_out(wt, "rev-parse", "HEAD").stdout.strip(),
+               "tag_commit": git_out(wt, "rev-parse", f"refs/tags/{PREREG_TAG}^{{commit}}").stdout.strip(),
+               "start_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "numpy": np.__version__,
+               "python": sys.version.split()[0], "inputs": {k: v["sha256"] for k, v in src.rec.items()},
+               "gates": only_counts(gates)}
+        (OUTPUTS / "SCORED_ONCE_v1_30.json").write_text(json.dumps(rec, indent=1) + "\n")
         results = score_all(world, N_DRAWS, with_v32=gates["G8"]["passed"])
         write_outputs(results, world, OUTPUTS, gates)
         return 0
