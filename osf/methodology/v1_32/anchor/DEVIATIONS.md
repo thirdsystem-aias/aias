@@ -1,8 +1,8 @@
 # AIAS v1.32 (proposed): DEVIATIONS
 
-Sentiment Paper B, stability of co-mention tone across model versions (Full study list #20). Pre-registration `prereg/PRE_REGISTRATION_v1_32_DRAFT_r1.md` (DRAFT r1; r0 kept beside it). Entries are appended, never edited; each says whether it was written before (ex ante) or after any v1.32 statistic existed on real data.
+Sentiment Paper B, stability of co-mention tone across model versions (Full study list #20). Pre-registration `prereg/PRE_REGISTRATION_v1_32_DRAFT_r1b.md` (DRAFT r1b; r0 and r1 kept beside it). Entries are appended, never edited; each says whether it was written before (ex ante) or after any v1.32 statistic existed on real data.
 
-## Entry 0 (ex ante; DRAFT, written Sat 2026-12-05 from 08:52 CST and revised for r1 from 09:16 CST; completed and dated at the lock)
+## Entry 0 (ex ante; DRAFT, written Sat 2026-12-05 from 08:52 CST, revised for r1 from 09:16 CST and for r1b from 09:25 CST; completed and dated at the lock)
 
 **Part A, state of the data.** No v1.32 statistic exists. No model was called, no paid request was sent, nothing was deposited at OSF. No TONE value has been computed at any wave: v1.21's DEVIATIONS Entry 2 (Mon 2026-11-30, branch `v1.21-u0`) records that v1.21 "has made no model call and computed no TONE, contrast, S, P, C\* or Ranking value on any real wave", and no v1.21 U0, judge or Stage J output was found on `sentiment-redesign`, `v1.21-u0` or `rehearsal-v1.21` on Thu 2026-12-03 at 16:58 CST or on Sat 2026-12-05 at 08:49 CST (file listings only). The judgements of t1 to t4 are in the repository and the locked code is importable, so the state is "not computed", which this entry attests at the lock (Part F, item 1). The archived unit tables were read for structure only (pre-registration §12).
 
@@ -10,9 +10,9 @@ Sentiment Paper B, stability of co-mention tone across model versions (Full stud
 
 **Part C, what was read before the draft.** As listed in pre-registration §12 (text read; structure-only data reads with the columns named; aggregates known from published files and lane summaries; synthetic-only computations; what was not read). Two outputs of other studies existed when this part was drafted and were not opened: v1.26's collection and scoring (commit `400495f` on `coverage-wording-prereg`, committed Sat 2026-12-05 08:18:20 CST) and v1.31's drafts r1 (`cebae98`, 08:45:13 CST) and r2 (`e680902`, 08:54:16 CST) on `sentiment-priming-prereg`.
 
-**Part D, lock timing and run condition.** Choice 3 of the pre-registration: lock before v1.21's Stage J writes any TONE value, on Pablo's explicit ok, or the fallback (lock after v1.21's gate is recorded, under §12's rule). The run waits for v1.21's recorded PASS (or Pablo's recorded decision). At the lock this part records which applies.
+**Part D, lock timing and run condition.** Choice 3 of the pre-registration, a departure from v1.13 §8's timing (Paper B pre-registered only after PASS): **approved by Pablo on Sat 2026-12-05 at 9:08 am CT ("Ok"), conditional on review R45's recheck** (relayed by the coordinator; the recheck found the draft "lockable before Stage J as r1b"). The lock is to be tagged and pushed before Sun 2026-12-06, 11:00 pm CT and before v1.21's Stage J output is first written. The run waits for v1.21's recorded PASS (or Pablo's recorded decision). If the lock can't be made in time, the fallback of §3.4 applies and this part says so.
 
-**Part E, gates run before the lock.** PG2 (matcher) and PG3 (question texts) results, to be written here before the lock.
+**Part E, gates.** PG3 (question texts), run Sat 2026-12-05 about 09:22 CST: **PASS** (`anchor/pg3_v1_32.json`; in every category the six question texts are the same at t1, t2, t3 and t4 in the unit tables and at t4 and t5 as sent). PG2 (matcher) runs after the lock and before any v1.32 statistic, as an ex ante entry (review R45's list).
 
 **Part F, review R45's eight items, recorded at the lock** (review `_runner_tmp/r1205_ctl_R45/review-v1-32-prereg-r0-dec05.md`, SHA-256 `efa2a8703cb704e24b0bf5dd886a36ff989fe04aaf86472aa1fb9b0b8e524688`, B4):
 
@@ -21,6 +21,14 @@ Sentiment Paper B, stability of co-mention tone across model versions (Full stud
 3. The state and commit times of every v1.21 U0, judge and Stage J file at the lock, and who opened which.
 4. The S-level aggregates known (v1.20's S statistics at t1 to t3, its retests 0.7345 and 0.7431; v0.42's generation results), and that §9's leans used them.
 5. Pablo's ok for choice 3, quoted with its time, as a departure from v1.13 §8's timing (or the fallback, with the coordinator's record that §3.4 asks for).
-6. PG2's and PG3's results, and the SHA-256 of `dryrun/precision_v1_32.json` with A1 to A3's outcome (§5).
+6. PG3's result (Part E) and the SHA-256 of `dryrun/precision_v1_32.json` with A1 to A3's outcome (§5); PG2 follows the lock (Part E).
 7. The lock commit's time against v1.21's first judge-batch submission.
 8. Review R45 and what it read (its blinding statement), and the judge-run days it read from the frozen records (v1.15's 3,353 records on 2026-11-12 UTC; v1.11's 12,336 on 2026-11-22 UTC), re-read at the lock.
+
+**Part G, records made before the lock (Sat 2026-12-05).**
+
+- *Lane C10's attestation (part of Part F, item 1):* none of lane C10's scripts or commands has read a judgement, valence or score column or computed TONE, CONTRAST, a win matrix or a cross-wave co-mention correlation on real t1 to t4 judgements; their reads are listed in pre-registration §12. The coordinator's attestation for every other lane is added at the lock.
+- *State of v1.21's files (Part F, item 3), interim:* on Sat 2026-12-05 at 09:25 CST no U0, judge or Stage J output of v1.21 exists on `sentiment-redesign` (`75c56b9`, 2026-11-24 22:14 CST), `v1.21-u0` (`71efde7`, 2026-11-30 10:11 CST) or `rehearsal-v1.21` (`f588b53`, 2026-11-30 11:06 CST); file listings only. Re-checked at the lock.
+- *Number on origin:* `git ls-remote --tags origin 'v1.32*'` and `git ls-remote --heads origin '*1.32*' '*1_32*' '*version-prereg*'` returned nothing (09:22 CST). Re-checked at the lock.
+- *Vendor pages:* `prereg/model_verification_v1_32.json` (read about 09:23 CST): no change from v1.15's record for either judge.
+- *Precision simulation:* started Sat 2026-12-05 09:21:43 CST (15:21:43 UTC), PID 31927, detached at lowered priority: `nohup nice -n 10 python3 osf/methodology/v1_32/scripts/simulate_precision_v1_32.py --worlds 200 --perm 499 --shuffle 499` from the repository root, output `dryrun/precision_v1_32.json`, log `dryrun/precision_v1_32.log`; script SHA-256 `ea9cb13afdd1e6a066e084373b1666af9634ed6be193dff8acc87b084d6473d8`, scorer `295f64bdb35328ffc1e2722fde2a933a14bff32aa6517007fcb3274af99c4710`. Its outcome on A1 to A3 and the output's SHA-256 are written here when it finishes, before the lock.

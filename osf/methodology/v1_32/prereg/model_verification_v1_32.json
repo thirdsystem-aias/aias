@@ -1,0 +1,29 @@
+{
+  "study": "v1.32 (proposed)",
+  "purpose": "pre-lock read of the two judges' vendor pages (availability and batch prices), pre-registration r1b section 3.3 and section 14.1",
+  "read_on": "2026-12-05, about 09:23 CST (clock read 09:22:24 CST just before)",
+  "tool": "WebFetch of public pages; the quotes below are as the fetch tool returned them",
+  "judges": {
+    "J1": {
+      "model_id": "claude-opus-5-5",
+      "pages": [
+        {"url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+         "returned": "| `claude-opus-5-5` | Active | N/A | Not sooner than September 22, 2027 |",
+         "reading": "Active; not deprecated; retirement not sooner than 2027-09-22"},
+        {"url": "https://platform.claude.com/docs/en/about-claude/pricing?",
+         "returned": "Batch processing: Claude Opus 5.5 | $2 / MTok | $10 / MTok",
+         "reading": "batch input US$2 and output US$10 per million tokens (as v1.15 section 4 recorded on 2026-11-11)"}
+      ]
+    },
+    "J2": {
+      "model_id": "gpt-6.1-sol",
+      "pages": [
+        {"url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+         "returned": "snapshot gpt-6.1-sol; not described as deprecated, no deprecation or shutdown date; input $2.00, output $10.00 per 1M text tokens; Batch prices 50% lower than Standard",
+         "reading": "available; batch input US$1 and output US$5 per million tokens by the page's 50% rule (as v1.15 section 4 recorded on 2026-11-11)"}
+      ]
+    }
+  },
+  "change_from_v1_15_record": "none found",
+  "re_read": "on the run day of the judge batch, before any call (pre-registration section 3.3)"
+}
