@@ -1,14 +1,15 @@
-"""AIAS v1.33 (proposed), DRAFT r0 STUB: Sentiment Paper B #24, tone types (two-channel co-mention tone).
+"""AIAS v1.33 (proposed), DRAFT r1 kit: Sentiment Paper B #24, tone types (two-channel co-mention tone).
 
-Status: DRAFT r0 stub for the pre-registration `osf/methodology/v1_33/prereg/PRE_REGISTRATION_v1_33_DRAFT_r0.md`.
-Not locked. It holds the rules the draft fixes (channel map, per-channel TONE through v1.21's own functions,
-the 9-decimal tie step, the lean, the verdict rules, the structure criteria, the typology matrix and the study
-verdict) so they can be tested on synthetic data. It has no `--run`: loading v1.21's real outputs, the nulls at
-10,000 draws, R_X's folds, sensitivities, descriptives, parity gates and the exactly-once guard are kit items
-before the lock (pre-registration section 14.1). It reads no real judgement, TONE or Presence value.
+Status: DRAFT r1 for `osf/methodology/v1_33/prereg/PRE_REGISTRATION_v1_33_DRAFT_r1.md`. Not locked. It holds the
+rules the draft fixes (channel map, per-channel TONE through v1.21's own functions, the 9-decimal tie step, the
+reliability-weighted lean, the channel-label and within-answer shuffle nulls, the verdict rules, the structure
+arm with v1.19's tier function, the typology matrix and the study verdict), tested on synthetic data and used
+by the precision simulation. Still to write (pre-registration section 14.1): loading v1.21's real outputs and
+joining frames, R_X's folds, the S-SPLIT yardstick, the sensitivities, descriptives, PG1 to PG5 and the
+exactly-once guard. It reads no real judgement, TONE or Presence value.
 
 v1.21's scorer (tag v1.21-prereg-r1) is imported unchanged, and through it v1.16's fit_bt (blob-checked) and
-v1.10's correlation machinery; nothing is forked.
+v1.10's correlation machinery; v1.19's tier function is loaded from its tag (blob-checked). Nothing is forked.
 """
 from __future__ import annotations
 
@@ -31,10 +32,14 @@ for p in (ROOT / "scripts", ROOT / "osf/methodology/v1_21/scripts"):
 import score_v1_10 as V    # noqa: E402  v1.10's locked correlation machinery (pinned below)
 
 PHASE_ID = "v1.33"
-STATUS = "DRAFT r0 stub (not locked)"
+STATUS = "DRAFT r1 kit (not locked)"
 CHANNEL_MAP_FILE = ROOT / V133 / "prereg/channel_map_v1_33.json"
 V110_SHA256 = "651cb8c240e914e2a82f9b31aa5e46eb5d9d61dbb7a8b4d7072b91d2997975a5"   # as v1.21's CODE_PINS
 V121_SCORER_SHA256 = "2792f429952f5db78475bb1b8079ca397bd4e8381daee7ebbd3151fe4394c3e4"  # LOCK_MANIFEST_v1_21
+V119_TAG, V119_PATH = "v1.19-prereg-r1", "osf/methodology/v1_19/scripts/score_v1_19.py"
+V119_BLOB = "4e35c74ad2268c63996a740f664e1b7c30b1f409"     # git blob of v1.19's scorer at the tag
+V112_PATH = "osf/methodology/v1_12/scripts/score_v1_12.py"   # Paper A's scorer at the same tag (v1.19's `A`)
+V112_BLOB = "11cded95437fd2ed30c1cdf1120b23a5a3cebe2d"
 
 CHANNELS = ("Q", "C")
 FLOOR_CHANNEL = 3                          # section 2, choice 5
@@ -50,10 +55,12 @@ ALPHA, ALPHA_INHERIT = 0.05, 0.01
 SIL_MIN, ARI_LINE = 0.25, 0.30             # v1.19 section 7.3 / v0.36
 K_MAX, GAP_REFS = 8, 500
 MQ7_LEAN_FLAG = 0.10
-SEEDS = {"R_T_perm": 133001, "R_T_shuffle": 133011, "R_X_perm": 133002, "sil_full": 133003,
+SEEDS = {"R_T_label": 133001, "R_T_shuffle": 133011, "R_X_perm": 133002, "sil_full": 133003, "split": 133030,
+         "R_T_perm_reported": 133040,
          "sil_resid": 133004, "ari": 133005, "gap": 133006, "boot": 133020, "precision": 133300}
 
 VERDICTS = ("CONFIRMED", "MARGINAL", "FALSIFIED", "UNDETERMINED")
+MACHINERIES = ("pc_gauss", "v119", "pc_perm")   # section 4.3: primary, S-V119NULL, S-PCPERM
 CELLS = ("LAYERED", "BORROWED", "AUTONOMOUS", "PRESENCE-DEPENDENT", "RESIDUAL-ONLY", "UNSTRUCTURED")
 
 
@@ -191,30 +198,51 @@ def analysis_set(vals_by_wave: Dict[str, Dict[Tuple[str, str, str], dict]], wave
     return [k for k, keep in zip(ks, m) if keep]
 
 
-def lean_table(vals: Dict[Tuple[str, str, str], dict], U: Sequence[Tuple[str, str]], raw: bool = False) -> np.ndarray:
+def retest_rhos(vals4, vals5, U) -> Dict[str, float]:
+    """rho_Q and rho_C: each channel's own t4 -> t5 retest over U (the level guard and the weights)."""
+    g = [c for c, _ in U]
+    out = {}
+    for ch in CHANNELS:
+        out[f"rho_{ch}"] = (rho_w([vals4[(c, ch, b)]["value"] for c, b in U],
+                                  [vals5[(c, ch, b)]["value"] for c, b in U], g) if len(U) >= 3 else math.nan)
+    return out
+
+
+def lean_weights(rho_q: float, rho_c: float) -> Tuple[float, float]:
+    """Section 2, r1: each channel's ranks are divided by the square root of its own retest (floored at the
+    level guard's 0.30), so a channel that repeats better doesn't carry more of the level into the lean."""
+    f = lambda r: 1.0 / math.sqrt(max(r, LEVEL_GUARD)) if _finite(r) else 1.0  # noqa: E731
+    return f(rho_q), f(rho_c)
+
+
+def lean_table(vals: Dict[Tuple[str, str, str], dict], U: Sequence[Tuple[str, str]], raw: bool = False,
+               w_q: float = 1.0, w_c: float = 1.0) -> np.ndarray:
+    """L = w_C * r^C - w_Q * r^Q (ranks centred within category over U). w = 1 gives r0's plain lean."""
     tq = [vals[(c, "Q", b)]["value"] for c, b in U]
     tc = [vals[(c, "C", b)]["value"] for c, b in U]
     if raw:                                            # S-RAWLEAN
-        return round9(tc) - round9(tq)
-    return leans(tq, tc, [c for c, _ in U])
+        return w_c * round9(tc) - w_q * round9(tq)
+    g = [c for c, _ in U]
+    return w_c * centred_ranks(tc, g) - w_q * centred_ranks(tq, g)
 
 
-def r_t(vals4, vals5, U, raw: bool = False) -> Dict[str, float]:
-    """R_T, rho_Q and rho_C over U (section 4.1)."""
+def r_t(vals4, vals5, U, raw: bool = False, disattenuate: bool = True) -> Dict[str, float]:
+    """R_T (primary: reliability-weighted lean), R_T_plain (r0's lean, reported), rho_Q and rho_C over U."""
     g = [c for c, _ in U]
     out = {"n": len(U), "n_categories": len(set(g)), "determinable": determinable(g)}
     if len(U) < 3:
-        out.update(R_T=math.nan, rho_Q=math.nan, rho_C=math.nan)
+        out.update(R_T=math.nan, R_T_plain=math.nan, rho_Q=math.nan, rho_C=math.nan, w_Q=1.0, w_C=1.0)
         return out
-    out["R_T"] = rho_w(lean_table(vals4, U, raw), lean_table(vals5, U, raw), g)
-    for ch in CHANNELS:
-        out[f"rho_{ch}"] = rho_w([vals4[(c, ch, b)]["value"] for c, b in U],
-                                 [vals5[(c, ch, b)]["value"] for c, b in U], g)
+    out.update(retest_rhos(vals4, vals5, U))
+    wq, wc = lean_weights(out["rho_Q"], out["rho_C"]) if disattenuate else (1.0, 1.0)
+    out["w_Q"], out["w_C"] = wq, wc
+    out["R_T"] = rho_w(lean_table(vals4, U, raw, wq, wc), lean_table(vals5, U, raw, wq, wc), g)
+    out["R_T_plain"] = rho_w(lean_table(vals4, U, raw), lean_table(vals5, U, raw), g)
     return out
 
 
 def perm_p_lean(L4: np.ndarray, L5: np.ndarray, groups: Sequence[str], obs: float, seed: int, n_draws: int) -> float:
-    """One-sided within-category permutation p for R_T: L_t5 permuted within category."""
+    """Reported only at r1 (not level-preserving, B1): L_t5 permuted within category, one-sided."""
     rng = np.random.default_rng(seed)
     g = np.asarray([str(x) for x in groups])
     idx = [np.where(g == c)[0] for c in dict.fromkeys(g.tolist())]
@@ -227,23 +255,110 @@ def perm_p_lean(L4: np.ndarray, L5: np.ndarray, groups: Sequence[str], obs: floa
     return (hits + 1) / (n_draws + 1)
 
 
-def shuffle_p_lean(comps4, comps5, U, obs: float, seed: int, n_draws: int, floor: int = FLOOR_CHANNEL,
-                   raw: bool = False) -> Tuple[float, float]:
-    """Within-answer shuffle null (v1.21 H4's, per channel): every answer's valid unit scores shuffled among
-    the brands it names at both waves (v1.21's Comps.shuffled_u), TONE refitted in every channel, U kept
-    (ratings don't change under the shuffle), leans and R_T recomputed. Returns (p, mean shuffled R_T)."""
+# --------------------------------------------------------------------------------------
+# The two nulls of the primary (section 4.1, r1): channel-label null and within-answer shuffle
+# --------------------------------------------------------------------------------------
+class Bank:
+    """All valid windows of ONE category at ONE wave (both channels), as v1.21's Comps builds them, with each
+    answer's channel. win(ch, u, lab) is the channel's win matrix for unit scores u and answer labels lab;
+    with the observed u and labels it equals the per-channel Comps' win matrix (unit test)."""
+
+    def __init__(self, rows: List[dict], answer_channel: Dict[str, str], role: str = "J1",
+                 weighting: str = "pairs", nv: bool = False):
+        T = _v121()
+        self.C = T.Comps(rows, role, weighting, nv)
+        valid = set()
+        for r in rows:
+            j = r[role]
+            if j["status"] == T.VALID and j["refers"] and (not nv or j["evaluative"]):
+                valid.add(r["answer_id"])
+        self.aids = sorted(valid)                      # Comps' answer order (sorted answer ids)
+        if len(self.aids) != self.C.n_answers:
+            raise Halt("Bank: answer order differs from v1.21's Comps")
+        self.lab = np.asarray([1 if answer_channel[a] == "C" else 0 for a in self.aids], np.int64)
+        self.brands, self.idx = self.C.brands, self.C.idx
+        self.ans_of_comp = self.C.ans[self.C.ra] if len(self.C.ra) else np.zeros(0, np.int64)
+
+    def win(self, ch: str, u: Optional[np.ndarray] = None, lab: Optional[np.ndarray] = None) -> np.ndarray:
+        C = self.C
+        u = C.u if u is None else u
+        lab = self.lab if lab is None else lab
+        n = len(self.brands)
+        if not len(C.ra):
+            return np.zeros((n, n))
+        mask = (lab[self.ans_of_comp] == (1 if ch == "C" else 0)).astype(float)
+        ua, ub = u[C.ra], u[C.rb]
+        a_win = (ua > ub).astype(float) + 0.5 * (ua == ub)
+        ia, ib = C.bi[C.ra], C.bi[C.rb]
+        W = np.bincount(ia * n + ib, weights=C.wt * a_win * mask, minlength=n * n)
+        W += np.bincount(ib * n + ia, weights=C.wt * (1.0 - a_win) * mask, minlength=n * n)
+        return W.reshape(n, n)
+
+    def theta(self, ch: str, u=None, lab=None, prior: float = PRIOR) -> Dict[str, float]:
+        th = _v121().fit_bt(self.win(ch, u, lab), prior)
+        return {b: float(th[i]) for b, i in self.idx.items()}
+
+
+def banks(rows: List[dict], answer_channel: Dict[str, str], role: str = "J1", weighting: str = "pairs",
+          nv: bool = False) -> Dict[str, Bank]:
+    by = defaultdict(list)
+    for r in rows:
+        by[r["category"]].append(r)
+    return {c: Bank(v, answer_channel, role, weighting, nv) for c, v in sorted(by.items())}
+
+
+def _vals_from_banks(B: Dict[str, Bank], U, u_by_cat=None, lab_by_cat=None) -> Dict[Tuple[str, str, str], dict]:
+    out = {}
+    cats = sorted({c for c, _ in U})
+    for c in cats:
+        for ch in CHANNELS:
+            th = B[c].theta(ch, None if u_by_cat is None else u_by_cat[c], None if lab_by_cat is None else lab_by_cat[c])
+            for b, v in th.items():
+                out[(c, ch, b)] = {"value": v, "rated": True}
+    return out
+
+
+def _stat_from_vals(v4, v5, U, disattenuate: bool = True) -> float:
+    st = r_t(v4, v5, U, disattenuate=disattenuate)
+    return st["R_T"]
+
+
+def label_null_p(B4: Dict[str, Bank], B5: Dict[str, Bank], U, obs: float, seed: int, n_draws: int,
+                 disattenuate: bool = True) -> Tuple[float, float]:
+    """Level-preserving null (B1): within each category and wave, the answers' channel labels are permuted
+    (27 Q and 27 C kept), every channel's TONE is refitted, and R_T is recomputed on U (weights recomputed
+    per draw). Every brand keeps its level; only the link between a brand's tone and the kind of question
+    is broken. One-sided; returns (p, mean null R_T). Draw order: one generator; per draw t4 then t5,
+    categories sorted."""
     rng = np.random.default_rng(seed)
-    g = [c for c, _ in U]
+    cats = sorted({c for c, _ in U})
     hits, vals = 0, []
     for _ in range(n_draws):
-        sh = {}
-        for side, C in (("t4", comps4), ("t5", comps5)):
-            u = {k: c.shuffled_u(rng) for k, c in C.items()}
-            sh[side] = channel_values(C, floor, PRIOR, u)
-        r = rho_w(lean_table(sh["t4"], U, raw), lean_table(sh["t5"], U, raw), g)
+        lab4 = {c: B4[c].lab[rng.permutation(len(B4[c].lab))] for c in cats}
+        lab5 = {c: B5[c].lab[rng.permutation(len(B5[c].lab))] for c in cats}
+        r = _stat_from_vals(_vals_from_banks(B4, U, lab_by_cat=lab4), _vals_from_banks(B5, U, lab_by_cat=lab5),
+                            U, disattenuate)
         vals.append(r)
-        hits += r >= obs - 1e-12
+        hits += _finite(r) and r >= obs - 1e-12
     return (hits + 1) / (n_draws + 1), float(np.nanmean(vals)) if vals else math.nan
+
+
+def shuffle_null_p(B4: Dict[str, Bank], B5: Dict[str, Bank], U, obs: float, seed: int, n_draws: int,
+                   disattenuate: bool = True) -> Tuple[float, float]:
+    """v1.21 H4's within-answer shuffle null, per category (v1.21's Comps.shuffled_u), channel labels kept,
+    every channel's TONE refitted, R_T recomputed on U. One-sided; returns (p, mean null R_T) (MQ7_lean)."""
+    rng = np.random.default_rng(seed)
+    cats = sorted({c for c, _ in U})
+    hits, vals = 0, []
+    for _ in range(n_draws):
+        u4 = {c: B4[c].C.shuffled_u(rng) for c in cats}
+        u5 = {c: B5[c].C.shuffled_u(rng) for c in cats}
+        r = _stat_from_vals(_vals_from_banks(B4, U, u_by_cat=u4), _vals_from_banks(B5, U, u_by_cat=u5),
+                            U, disattenuate)
+        vals.append(r)
+        hits += _finite(r) and r >= obs - 1e-12
+    return (hits + 1) / (n_draws + 1), float(np.nanmean(vals)) if vals else math.nan
+
 
 # --------------------------------------------------------------------------------------
 # Verdict rules (section 4.2)
@@ -252,35 +367,41 @@ def _finite(*xs) -> bool:
     return all(x is not None and isinstance(x, (int, float)) and math.isfinite(x) for x in xs)
 
 
-def lean_replication_verdict(R: float, p_perm: float, p_shuffle: float, rho_q: float, rho_c: float,
+def lean_replication_verdict(R: float, p_label: float, p_shuffle: float, rho_q: float, rho_c: float,
                              floors_met: bool) -> str:
-    """H24_Lean_Replication (and H24_Lean_J2): UNDETERMINED below the floors or under the level guard
-    (rho_Q or rho_C < 0.30); else CONFIRMED iff R >= 0.20 AND p_perm < .05 AND p_shuffle < .05;
-    FALSIFIED iff R < 0.10 OR p_perm >= .05 OR p_shuffle >= .05; MARGINAL otherwise."""
-    if not floors_met or not _finite(R, p_perm, p_shuffle, rho_q, rho_c):
+    """H24_Lean_Replication (and H24_Lean_J2), r1: UNDETERMINED below the floors or under the level guard
+    (rho_Q or rho_C < 0.30); else FALSIFIED iff R < 0.10; CONFIRMED iff R >= 0.20 AND p_label < .05 AND
+    p_shuffle < .05; MARGINAL otherwise (R >= 0.10 without CONFIRMED)."""
+    if not floors_met or not _finite(R, rho_q, rho_c):
         return "UNDETERMINED"
     if rho_q < LEVEL_GUARD or rho_c < LEVEL_GUARD:
         return "UNDETERMINED"
-    if R >= LEAN_CONF and p_perm < ALPHA and p_shuffle < ALPHA:
-        return "CONFIRMED"
-    if R < LEAN_FALS or p_perm >= ALPHA or p_shuffle >= ALPHA:
+    if R < LEAN_FALS:
         return "FALSIFIED"
+    if R >= LEAN_CONF and _finite(p_label, p_shuffle) and p_label < ALPHA and p_shuffle < ALPHA:
+        return "CONFIRMED"
     return "MARGINAL"
 
 
 def crossq_verdict(R_X: float, p: float, n_folds_entering: int) -> str:
-    """H24_Lean_CrossQuestion, v1.19 section 7.2's rule; UNDETERMINED with fewer than 2 folds entering."""
-    if n_folds_entering < 2 or not _finite(R_X, p):
+    """H24_Lean_CrossQuestion, r1: UNDETERMINED with fewer than 2 folds entering; FALSIFIED iff R_X < 0.10;
+    CONFIRMED iff R_X >= 0.20 AND p < .05; MARGINAL otherwise."""
+    if n_folds_entering < 2 or not _finite(R_X):
         return "UNDETERMINED"
-    if R_X >= LEAN_CONF and p < ALPHA:
-        return "CONFIRMED"
-    if R_X < LEAN_FALS or p >= ALPHA:
+    if R_X < LEAN_FALS:
         return "FALSIFIED"
+    if R_X >= LEAN_CONF and _finite(p) and p < ALPHA:
+        return "CONFIRMED"
     return "MARGINAL"
 
 
-def sep_verdict(abs_rho: float, floors_met: bool) -> str:
-    """H24_Lean_Presence: v1.21's bands on |rho_w| (<= 0.30 CONFIRMED, >= 0.50 FALSIFIED), unrounded."""
+def sep_verdict(abs_rho: float, floors_met: bool, primary: Optional[str] = None,
+                beyond_chance: bool = True) -> str:
+    """H24_Lean_Presence: v1.21's bands on |rho_w| (<= 0.30 CONFIRMED, >= 0.50 FALSIFIED), unrounded, with
+    v1.21 section 6's noise guard (r1): UNDETERMINED unless H24_Lean_Replication is CONFIRMED, or MARGINAL with
+    its lean beyond chance (both p < .05)."""
+    if primary is not None and not (primary == "CONFIRMED" or (primary == "MARGINAL" and beyond_chance)):
+        return "UNDETERMINED"
     if not floors_met or not _finite(abs_rho):
         return "UNDETERMINED"
     if abs_rho <= SEP_CONF:
@@ -386,10 +507,15 @@ def structure_flags(k: int, sil: float, sil_null95: float, ari_obs: float, ari_p
     return {"A": A, "I": I, "R": R}
 
 
-def typology_cell(primary: str, I: bool, A: bool, R: bool, structure_determinable: bool = True) -> str:
-    """Section 4.3's exhaustive matrix (v1.19's, unchanged), gated by H24_Lean_Replication."""
-    if primary in ("FALSIFIED", "UNDETERMINED"):
+def typology_cell(primary: str, I: bool, A: bool, R: bool, structure_determinable: bool = True,
+                  beyond_chance: bool = True) -> str:
+    """Section 4.3's exhaustive matrix (v1.19's cells), gated by H24_Lean_Replication (r1): FALSIFIED gives
+    NO TYPOLOGY; UNDETERMINED, and a MARGINAL whose lean isn't beyond chance (a p >= .05), give NOT ASSESSED;
+    CONFIRMED gives the cell; a MARGINAL beyond chance (0.10 <= R_T < 0.20, both p < .05) the cell, provisional."""
+    if primary == "FALSIFIED":
         return "NO TYPOLOGY"
+    if primary == "UNDETERMINED" or (primary == "MARGINAL" and not beyond_chance):
+        return "NOT ASSESSED"
     if primary not in ("CONFIRMED", "MARGINAL"):
         raise ValueError(primary)
     if not structure_determinable:
@@ -405,18 +531,53 @@ def typology_cell(primary: str, I: bool, A: bool, R: bool, structure_determinabl
     return cell + (", provisional" if primary == "MARGINAL" else "")
 
 
-def tiers_placeholder(P: Sequence[float], groups: Sequence[str]) -> np.ndarray:
-    """v0.23's per-brand rule within category (>= q75 Dominant, >= q50 Established, >= q25 Emerging, else
-    Absent) with numpy's default quantiles. PLACEHOLDER: the pre-registration imports v1.19's own tier
-    function (scorer note B8), pinned before the lock (OPEN, section 14.1 item 5)."""
-    P, g = round9(P), np.asarray([str(x) for x in groups])
-    out = np.empty(len(P), dtype=object)
-    for c in dict.fromkeys(g.tolist()):
-        ii = np.where(g == c)[0]
-        q25, q50, q75 = np.quantile(P[ii], [0.25, 0.50, 0.75])
-        out[ii] = ["Dominant" if x >= q75 else "Established" if x >= q50 else "Emerging" if x >= q25 else "Absent"
-                   for x in P[ii]]
-    return out
+def load_v119_tiers(root: Path = ROOT):
+    """presence_tiers and _f from `git show v1.19-prereg-r1:<scorer>` after checking the blob; only those two
+    function definitions are executed, from their exact source segments, in a namespace holding numpy and
+    math (B8: v0.23's regime rule within category, numpy percentile, linear)."""
+    import ast
+    import subprocess
+    import types
+
+    def _get(path, want):
+        data = subprocess.run(["git", "-C", str(root), "show", f"{V119_TAG}:{path}"],
+                              capture_output=True, check=True).stdout
+        blob = hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+        if blob != want:
+            raise Halt(f"PG0: {path} at {V119_TAG} is not blob {want}")
+        return data.decode("utf-8")
+
+    src112 = _get(V112_PATH, V112_BLOB)                 # v1.19's `A` is Paper A's scorer; only _finite is used
+    nsA = {"np": np, "math": math}
+    for node in ast.parse(src112).body:
+        if isinstance(node, ast.FunctionDef) and node.name == "_finite":
+            exec(compile(ast.get_source_segment(src112, node), f"{V119_TAG}:{V112_PATH}", "exec"), nsA)  # noqa: S102
+    if "_finite" not in nsA:
+        raise Halt("PG0: _finite not found in Paper A's scorer")
+    src = _get(V119_PATH, V119_BLOB)
+    ns = {"np": np, "math": math, "A": types.SimpleNamespace(_finite=nsA["_finite"])}
+    found = {}
+    for node in ast.parse(src).body:
+        if isinstance(node, ast.FunctionDef) and node.name in ("presence_tiers", "_f"):
+            exec(compile(ast.get_source_segment(src, node), f"{V119_TAG}:{V119_PATH}", "exec"), ns)  # noqa: S102
+            found[node.name] = ns[node.name]
+    if set(found) != {"presence_tiers", "_f"}:
+        raise Halt("PG0: presence_tiers / _f not found in v1.19's scorer")
+    return found["presence_tiers"]
+
+
+_TIERS = None
+
+
+def tiers_v119(P: Sequence[float], groups: Sequence[str]) -> np.ndarray:
+    """v1.19's own presence_tiers on (category, index) keys, after the 9-decimal step."""
+    global _TIERS
+    if _TIERS is None:
+        _TIERS = load_v119_tiers()
+    Pv = round9(P)
+    keys = [(str(g), i) for i, g in enumerate(groups)]
+    t = _TIERS({k: float(v) for k, v in zip(keys, Pv)}, keys)
+    return np.asarray([t[k] for k in keys], dtype=object)
 
 
 def zscore_within(values: Sequence[float], groups: Sequence[str]) -> np.ndarray:
@@ -457,6 +618,9 @@ def _sil_null95(X: np.ndarray, k: int, idx, seed: int, n_draws: int, kind: str =
         draws = (rng.multivariate_normal(mu, cov, size=len(X)) for _ in range(n_draws))
     elif kind == "permute":
         draws = (_permute_within(X, idx, rng) for _ in range(n_draws))
+    elif kind == "permute_pc":
+        S = pc_scores(X)
+        draws = (_permute_within(S, idx, rng) for _ in range(n_draws))
     else:
         raise ValueError(kind)
     vals = [silhouette(Y, ward_labels(Y, k)) for Y in draws]
@@ -464,8 +628,8 @@ def _sil_null95(X: np.ndarray, k: int, idx, seed: int, n_draws: int, kind: str =
 
 
 def structure_arm(vals5: Dict[Tuple[str, str, str], dict], P: Dict[Tuple[str, str], float],
-                  n_null: int = 10_000, refs: int = GAP_REFS, tier_fn=tiers_placeholder,
-                  v119_null: bool = False) -> dict:
+                  n_null: int = 10_000, refs: int = GAP_REFS, tier_fn=None,
+                  v119_null: bool = False, machinery: Optional[str] = None) -> dict:
     """Section 4.3 on t5: units rated in both channels with P (categories >= 4); profile = within-category
     z-scores of (TONE^Q, TONE^C); gap/Ward/silhouette; ARI with the Presence tiers; residual arm."""
     ks = sorted({(c, b) for (c, ch, b), v in vals5.items() if v["rated"]
@@ -480,7 +644,11 @@ def structure_arm(vals5: Dict[Tuple[str, str, str], dict], P: Dict[Tuple[str, st
     gi = np.asarray(g)
     idx = [np.where(gi == c)[0] for c in dict.fromkeys(g)]
     X = np.column_stack([zscore_within([vals5[(c, ch, b)]["value"] for c, b in ks], g) for ch in CHANNELS])
-    kind, pc = ("permute", False) if v119_null else ("gaussian", True)
+    machinery = machinery or ("v119" if v119_null else "pc_gauss")
+    if machinery not in MACHINERIES:
+        raise ValueError(machinery)
+    kind, pc = {"pc_gauss": ("gaussian", True), "v119": ("permute", False), "pc_perm": ("permute_pc", True)}[machinery]
+    tier_fn = tier_fn or tiers_v119
     k, lab, sil = _cluster(X, SEEDS["gap"], refs, pc)
     tiers = tier_fn([P[x] for x in ks], g)
     a_obs = ari(lab, tiers)
@@ -505,13 +673,21 @@ def structure_arm(vals5: Dict[Tuple[str, str, str], dict], P: Dict[Tuple[str, st
     flags = structure_flags(k, sil, s95, a_obs, a_p, k_r, sil_r, s95_r)
     out.update({"k": k, "silhouette": sil, "silhouette_null95": s95, "ari_tiers": a_obs, "ari_p": a_p,
                 "k_residual": k_r, "silhouette_residual": sil_r, "silhouette_residual_null95": s95_r,
-                "flags": flags, "n_null": n_null, "gap_refs": refs, "null": kind, "pc_reference": pc})
+                "flags": flags, "n_null": n_null, "gap_refs": refs, "null": kind, "pc_reference": pc,
+                "machinery": machinery})
     return out
 
 
 # --------------------------------------------------------------------------------------
 # Study verdict (section 4.4)
 # --------------------------------------------------------------------------------------
+def marginal_reason(R: float, p_label: float, p_shuffle: float) -> str:
+    """Section 4.2: the recorded reason of a MARGINAL primary."""
+    if _finite(p_label, p_shuffle) and p_label < ALPHA and p_shuffle < ALPHA and R < LEAN_CONF:
+        return "beyond chance but small"
+    return "not beyond chance at this size"
+
+
 def study_verdict(v121_gate: str, pablo_decision_to_run: bool, inputs_ok: bool, mc_channel_ok: bool,
                   parity_ok: bool, primary: Optional[str]) -> Tuple[str, str]:
     """Returns (verdict, reason). Case order as section 4.4."""

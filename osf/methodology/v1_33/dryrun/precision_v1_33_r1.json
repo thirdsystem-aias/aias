@@ -1,0 +1,424 @@
+{
+  "phase": "v1.33",
+  "status": "DRAFT r1 kit (not locked)",
+  "quick": false,
+  "scorer_sha256": "486eb68dcbf673c4c224e7133876062c9ca0852ade40c88c1b268c0862a36eec",
+  "simulator_sha256": "a64a023ac3429b78d21e40bbb425da21dc3dff5a33fe9c87a2bb3bb8bbf4a8fe",
+  "structure_source": {
+    "ref": "v1.15",
+    "path": "osf/methodology/v1_15/prereg/units_v1_15.csv",
+    "sha256": "2fb080fb982256265657244938a0c9c3e2eda09115f20ea3394b1b03bfa6e1ce",
+    "columns": [
+      "set",
+      "brand",
+      "answer_id",
+      "frame",
+      "judged"
+    ]
+  },
+  "draws": {
+    "label": 199,
+    "shuffle": 99,
+    "structure_nulls": 199,
+    "gap_refs": 50,
+    "preregistered": false
+  },
+  "seeds": "primary world w of scenario k: 133300 + 1000k + w; structure: 133500 + 1000k + w",
+  "primary": {
+    "N0_no_lean_equal_noise": {
+      "params": {
+        "level_sd": 1.0,
+        "lean_sd": 0.0,
+        "nq": 0.7,
+        "nc": 0.7,
+        "floors": true
+      },
+      "worlds": 1000,
+      "verdicts": {
+        "CONFIRMED": 41,
+        "FALSIFIED": 513,
+        "MARGINAL": 446
+      },
+      "CONFIRMED_share": 0.041,
+      "verdicts_plain_lean": {
+        "CONFIRMED": 43,
+        "FALSIFIED": 637,
+        "MARGINAL": 320
+      },
+      "CONFIRMED_share_plain_lean": 0.043,
+      "R_T_mean": 0.08291525918090303,
+      "R_T_p10_p50_p90": [
+        -0.1867612293144208,
+        0.08983451536643025,
+        0.3479905437352247
+      ],
+      "R_T_plain_mean": 0.007863841139458632,
+      "rho_Q_median": 0.8865248226950354,
+      "rho_C_median": 0.8723404255319149,
+      "U_p10_p50_p90": [
+        38.0,
+        38.0,
+        38.0
+      ],
+      "U_floor2_p10_p50_p90": [
+        44.0,
+        44.0,
+        44.0
+      ],
+      "U_floor6_p10_p50_p90": [
+        22.0,
+        22.0,
+        22.0
+      ]
+    },
+    "N1_no_lean_Q2.0_C0.4": {
+      "params": {
+        "level_sd": 1.0,
+        "lean_sd": 0.0,
+        "nq": 2.0,
+        "nc": 0.4
+      },
+      "worlds": 1000,
+      "verdicts": {
+        "CONFIRMED": 30,
+        "FALSIFIED": 602,
+        "MARGINAL": 334,
+        "UNDETERMINED": 34
+      },
+      "CONFIRMED_share": 0.03,
+      "verdicts_plain_lean": {
+        "CONFIRMED": 88,
+        "FALSIFIED": 492,
+        "MARGINAL": 386,
+        "UNDETERMINED": 34
+      },
+      "CONFIRMED_share_plain_lean": 0.088,
+      "R_T_mean": 0.043881796690307326,
+      "R_T_p10_p50_p90": [
+        -0.20094562647754138,
+        0.030732860520094562,
+        0.30023640661938533
+      ],
+      "R_T_plain_mean": 0.09241635204607929,
+      "rho_Q_median": 0.5839243498817966,
+      "rho_C_median": 0.9243498817966903,
+      "U_p10_p50_p90": [
+        38.0,
+        38.0,
+        38.0
+      ]
+    },
+    "N2_no_lean_Q3.0_C0.3": {
+      "params": {
+        "level_sd": 1.0,
+        "lean_sd": 0.0,
+        "nq": 3.0,
+        "nc": 0.3
+      },
+      "worlds": 1000,
+      "verdicts": {
+        "CONFIRMED": 22,
+        "FALSIFIED": 372,
+        "MARGINAL": 320,
+        "UNDETERMINED": 286
+      },
+      "CONFIRMED_share": 0.022,
+      "verdicts_plain_lean": {
+        "CONFIRMED": 99,
+        "FALSIFIED": 225,
+        "MARGINAL": 390,
+        "UNDETERMINED": 286
+      },
+      "CONFIRMED_share_plain_lean": 0.099,
+      "R_T_mean": 0.03097395888007213,
+      "R_T_p10_p50_p90": [
+        -0.20094562647754138,
+        0.026004728132387706,
+        0.2718676122931442
+      ],
+      "R_T_plain_mean": 0.1539810547998028,
+      "rho_Q_median": 0.408983451536643,
+      "rho_C_median": 0.9432624113475178,
+      "U_p10_p50_p90": [
+        38.0,
+        38.0,
+        38.0
+      ]
+    },
+    "L1_lean_0.25": {
+      "params": {
+        "level_sd": 1.0,
+        "lean_sd": 0.25,
+        "nq": 0.7,
+        "nc": 0.7
+      },
+      "worlds": 200,
+      "verdicts": {
+        "CONFIRMED": 24,
+        "FALSIFIED": 54,
+        "MARGINAL": 122
+      },
+      "CONFIRMED_share": 0.12,
+      "verdicts_plain_lean": {
+        "CONFIRMED": 39,
+        "FALSIFIED": 64,
+        "MARGINAL": 97
+      },
+      "CONFIRMED_share_plain_lean": 0.195,
+      "R_T_mean": 0.23086553635594437,
+      "R_T_p10_p50_p90": [
+        -0.031205673758865238,
+        0.2458628841607565,
+        0.476595744680851
+      ],
+      "R_T_plain_mean": 0.20418206628142138,
+      "rho_Q_median": 0.8912529550827423,
+      "rho_C_median": 0.8747044917257684,
+      "U_p10_p50_p90": [
+        38.0,
+        38.0,
+        38.0
+      ]
+    },
+    "L2_lean_0.40": {
+      "params": {
+        "level_sd": 1.0,
+        "lean_sd": 0.4,
+        "nq": 0.7,
+        "nc": 0.7
+      },
+      "worlds": 200,
+      "verdicts": {
+        "CONFIRMED": 66,
+        "FALSIFIED": 18,
+        "MARGINAL": 116
+      },
+      "CONFIRMED_share": 0.33,
+      "verdicts_plain_lean": {
+        "CONFIRMED": 87,
+        "FALSIFIED": 21,
+        "MARGINAL": 92
+      },
+      "CONFIRMED_share_plain_lean": 0.435,
+      "R_T_mean": 0.35546544757351123,
+      "R_T_p10_p50_p90": [
+        0.11583924349881797,
+        0.36879432624113473,
+        0.5650118203309693
+      ],
+      "R_T_plain_mean": 0.35843316887222243,
+      "rho_Q_median": 0.8912529550827423,
+      "rho_C_median": 0.8676122931442081,
+      "U_p10_p50_p90": [
+        38.0,
+        38.0,
+        38.0
+      ]
+    },
+    "L3_lean_0.60": {
+      "params": {
+        "level_sd": 1.0,
+        "lean_sd": 0.6,
+        "nq": 0.7,
+        "nc": 0.7
+      },
+      "worlds": 200,
+      "verdicts": {
+        "CONFIRMED": 133,
+        "FALSIFIED": 2,
+        "MARGINAL": 65
+      },
+      "CONFIRMED_share": 0.665,
+      "verdicts_plain_lean": {
+        "CONFIRMED": 150,
+        "FALSIFIED": 4,
+        "MARGINAL": 46
+      },
+      "CONFIRMED_share_plain_lean": 0.75,
+      "R_T_mean": 0.5086419339733897,
+      "R_T_p10_p50_p90": [
+        0.266193853427896,
+        0.5271867612293144,
+        0.7120567375886525
+      ],
+      "R_T_plain_mean": 0.529888152965506,
+      "rho_Q_median": 0.8865248226950354,
+      "rho_C_median": 0.8817966903073287,
+      "U_p10_p50_p90": [
+        38.0,
+        38.0,
+        38.0
+      ]
+    },
+    "L2u_lean_0.40_Q2.0_C0.4": {
+      "params": {
+        "level_sd": 1.0,
+        "lean_sd": 0.4,
+        "nq": 2.0,
+        "nc": 0.4
+      },
+      "worlds": 200,
+      "verdicts": {
+        "CONFIRMED": 19,
+        "FALSIFIED": 71,
+        "MARGINAL": 103,
+        "UNDETERMINED": 7
+      },
+      "CONFIRMED_share": 0.095,
+      "verdicts_plain_lean": {
+        "CONFIRMED": 37,
+        "FALSIFIED": 50,
+        "MARGINAL": 106,
+        "UNDETERMINED": 7
+      },
+      "CONFIRMED_share_plain_lean": 0.185,
+      "R_T_mean": 0.16872340425531918,
+      "R_T_p10_p50_p90": [
+        -0.054846335697399516,
+        0.1702127659574468,
+        0.3905437352245863
+      ],
+      "R_T_plain_mean": 0.22580869256146233,
+      "rho_Q_median": 0.5910165484633569,
+      "rho_C_median": 0.9290780141843972,
+      "U_p10_p50_p90": [
+        38.0,
+        38.0,
+        38.0
+      ]
+    }
+  },
+  "structure": {
+    "S_continuous_lean": {
+      "params": {
+        "level_sd": 1.0,
+        "lean_sd": 1.2,
+        "nq": 0.7,
+        "nc": 0.7
+      },
+      "worlds": 50,
+      "pc_gauss": {
+        "k": {
+          "1": 46,
+          "2": 4
+        },
+        "cells": {
+          "BORROWED": 2,
+          "UNSTRUCTURED": 48
+        },
+        "U_median": 38.0
+      },
+      "v119": {
+        "k": {
+          "1": 36,
+          "2": 13,
+          "3": 1
+        },
+        "cells": {
+          "BORROWED": 3,
+          "PRESENCE-DEPENDENT": 9,
+          "RESIDUAL-ONLY": 2,
+          "UNSTRUCTURED": 36
+        },
+        "U_median": 38.0
+      },
+      "pc_perm": {
+        "k": {
+          "1": 46,
+          "2": 4
+        },
+        "cells": {
+          "BORROWED": 2,
+          "PRESENCE-DEPENDENT": 1,
+          "UNSTRUCTURED": 47
+        },
+        "U_median": 38.0
+      }
+    },
+    "S_three_types": {
+      "params": {
+        "level_sd": 0.3,
+        "lean_sd": 0.0,
+        "types": [
+          -2.4,
+          0.0,
+          2.4
+        ],
+        "nq": 0.7,
+        "nc": 0.7
+      },
+      "worlds": 50,
+      "pc_gauss": {
+        "k": {
+          "1": 29,
+          "2": 12,
+          "3": 9
+        },
+        "cells": {
+          "AUTONOMOUS": 3,
+          "PRESENCE-DEPENDENT": 11,
+          "RESIDUAL-ONLY": 1,
+          "UNSTRUCTURED": 35
+        },
+        "U_median": 38.0
+      },
+      "v119": {
+        "k": {
+          "1": 1,
+          "2": 34,
+          "3": 15
+        },
+        "cells": {
+          "AUTONOMOUS": 45,
+          "PRESENCE-DEPENDENT": 4,
+          "RESIDUAL-ONLY": 1
+        },
+        "U_median": 38.0
+      },
+      "pc_perm": {
+        "k": {
+          "1": 29,
+          "2": 12,
+          "3": 9
+        },
+        "cells": {
+          "UNSTRUCTURED": 50
+        },
+        "U_median": 38.0
+      }
+    }
+  },
+  "R_X_folds": {
+    "fold_1": {
+      "units": 16,
+      "categories": 3,
+      "per_category": {
+        "v0.20": 6,
+        "v0.21": 6,
+        "v0.22": 4
+      },
+      "enters": false
+    },
+    "fold_2": {
+      "units": 13,
+      "categories": 3,
+      "per_category": {
+        "v0.20": 5,
+        "v0.21": 4,
+        "v0.22": 4
+      },
+      "enters": false
+    },
+    "fold_3": {
+      "units": 13,
+      "categories": 3,
+      "per_category": {
+        "v0.19": 4,
+        "v0.20": 5,
+        "v0.22": 4
+      },
+      "enters": false
+    }
+  },
+  "seconds": 2204.923147201538
+}

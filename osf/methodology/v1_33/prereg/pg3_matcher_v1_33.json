@@ -1,0 +1,96 @@
+{
+  "files": {
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v19_phase_a.csv": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v19_phase_b.csv": "347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv": "347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v20_phase_a.csv": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v20_phase_b.csv": "4e431c5a114d7e3fd45caa93ee17de0924ee999570d6ae89c45a1bb3f33ef0f1",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv": "cb1ce3e622d0f9f50e28d2eca6348cc3665f269161ade7bb0bdf55ee5242a7ef",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v21_phase_a.csv": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v21_phase_b.csv": "2f24958d8ebd1a248d1ee5a887247c34d7130f010f201f183e9eb240eedd3b26",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv": "dce842329236a56d1e62e0ef63758cd3725f0d02ea4c734e585dafd26e5c4028",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v22_phase_a.csv": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v22_phase_b.csv": "eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv": "eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v23_phase_a.csv": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e",
+    "t4|v0.42-scoring-locked:osf/v42/data/coded/v23_phase_b.csv": "1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2",
+    "t4|v0.45-scored:osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv": "1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2",
+    "t5|v0.45-scored:osf/v45/data/coded/v19_phase_a.csv": "070a42ac2d180c27dc1b7ac3a2caaefc107cbab084cb86ff4802d323d19176f8",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v19_phase_a.csv": "070a42ac2d180c27dc1b7ac3a2caaefc107cbab084cb86ff4802d323d19176f8",
+    "t5|v0.45-scored:osf/v45/data/coded/v19_phase_b.csv": "fe38797484a309063f45829c59bb426d8b609aa36b96a7cd674e9a23b8f25f61",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v19_phase_b.csv": "fe38797484a309063f45829c59bb426d8b609aa36b96a7cd674e9a23b8f25f61",
+    "t5|v0.45-scored:osf/v45/data/coded/v20_phase_a.csv": "a059d1509945ca098e50e39d05bc4971696b69648fd8508879f141fb5f4c445e",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v20_phase_a.csv": "a059d1509945ca098e50e39d05bc4971696b69648fd8508879f141fb5f4c445e",
+    "t5|v0.45-scored:osf/v45/data/coded/v20_phase_b.csv": "dfd87d5d12c39c4f46548362956d8827ee3f4ca6a0716d6747266a99ae51a6fa",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v20_phase_b.csv": "4ced98fa9e9d0998960364347a85a3a409cb4067e920e851935810fcef0fb627",
+    "t5|v0.45-scored:osf/v45/data/coded/v21_phase_a.csv": "778f8c510f67638d1865da26b746cf3ec0d74d3d96c2e5b3f9875f26a290c34d",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v21_phase_a.csv": "778f8c510f67638d1865da26b746cf3ec0d74d3d96c2e5b3f9875f26a290c34d",
+    "t5|v0.45-scored:osf/v45/data/coded/v21_phase_b.csv": "8d2db644f1a94963bece2ae6e41306c09aa976993ce356ec33541e8ebeb09624",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v21_phase_b.csv": "3cc0a8e5b06917685434c470e5e23e8182c18dd1d6aa20ce3fa23117d62ab95d",
+    "t5|v0.45-scored:osf/v45/data/coded/v22_phase_a.csv": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v22_phase_a.csv": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+    "t5|v0.45-scored:osf/v45/data/coded/v22_phase_b.csv": "7149b88ed2eaad73b696300095b6240ce7b02d5ca31ca7b49f618b9d93435996",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v22_phase_b.csv": "7149b88ed2eaad73b696300095b6240ce7b02d5ca31ca7b49f618b9d93435996",
+    "t5|v0.45-scored:osf/v45/data/coded/v23_phase_a.csv": "a5e31c7d0ed442bfdb565ede3b338e803f1817545de59b61989f070f330ff3be",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v23_phase_a.csv": "a5e31c7d0ed442bfdb565ede3b338e803f1817545de59b61989f070f330ff3be",
+    "t5|v0.45-scored:osf/v45/data/coded/v23_phase_b.csv": "5b97dc60444fcf7252f42770f383ad62f743989cb0471906768845c4cccab52f",
+    "t5|v0.45-scored:osf/v45/sensitivity/out/coded_t5/v23_phase_b.csv": "5b97dc60444fcf7252f42770f383ad62f743989cb0471906768845c4cccab52f"
+  },
+  "waves": {
+    "t4": {
+      "cells_differ": 46,
+      "by_cell": {
+        "B|v0.20|Paula's Choice|gemini-4-argon|S0": 11,
+        "B|v0.20|Paula's Choice|gemini-4-argon|S1": 7,
+        "B|v0.20|Paula's Choice|gpt-6-astra|S0": 13,
+        "B|v0.20|Paula's Choice|gpt-6-astra|S1": 6,
+        "B|v0.21|L'Oréal Paris|gemini-4-argon|S0": 6,
+        "B|v0.21|L'Oréal Paris|gemini-4-argon|S1": 3
+      },
+      "directions": {
+        "0->1": 46
+      },
+      "keys_in_one_table_only": 0,
+      "phase_b_S0_cells_differ": 30,
+      "phase_b_S0_by_cell": {
+        "B|v0.20|Paula's Choice|gemini-4-argon|S0": 11,
+        "B|v0.20|Paula's Choice|gpt-6-astra|S0": 13,
+        "B|v0.21|L'Oréal Paris|gemini-4-argon|S0": 6
+      }
+    },
+    "t5": {
+      "cells_differ": 56,
+      "by_cell": {
+        "B|v0.20|Paula's Choice|gemini-4-argon|S0": 10,
+        "B|v0.20|Paula's Choice|gemini-4-argon|S1": 10,
+        "B|v0.20|Paula's Choice|gpt-6-astra|S0": 13,
+        "B|v0.20|Paula's Choice|gpt-6-astra|S1": 7,
+        "B|v0.21|L'Oréal Paris|gemini-4-argon|S0": 7,
+        "B|v0.21|L'Oréal Paris|gemini-4-argon|S1": 6,
+        "B|v0.21|L'Oréal Paris|gpt-6-astra|S0": 2,
+        "B|v0.21|L'Oréal Paris|gpt-6-astra|S1": 1
+      },
+      "directions": {
+        "0->1": 56
+      },
+      "keys_in_one_table_only": 0,
+      "phase_b_S0_cells_differ": 32,
+      "phase_b_S0_by_cell": {
+        "B|v0.20|Paula's Choice|gemini-4-argon|S0": 10,
+        "B|v0.20|Paula's Choice|gpt-6-astra|S0": 13,
+        "B|v0.21|L'Oréal Paris|gemini-4-argon|S0": 7,
+        "B|v0.21|L'Oréal Paris|gpt-6-astra|S0": 2
+      }
+    }
+  },
+  "expected_phase_b_S0": {
+    "t4": 30,
+    "t5": 32
+  },
+  "PG3": "PASS"
+}
