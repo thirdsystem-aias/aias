@@ -1,0 +1,231 @@
+{
+  "phase": "v1.33",
+  "status": "DRAFT r0 stub (not locked)",
+  "written": "2026-12-05T15:18:42.637629+00:00",
+  "scorer_sha256": "35303c2d80952cd84bc6a1ccfae26b84ba2a9d248d78371e15cbb19a9759d4a9",
+  "draws": {
+    "perm": 999,
+    "shuffle": 199,
+    "structure_nulls": 199,
+    "gap_refs": 50,
+    "preregistered": false
+  },
+  "pins": {
+    "scripts/score_v1_10.py": "651cb8c240e914e2a82f9b31aa5e46eb5d9d61dbb7a8b4d7072b91d2997975a5",
+    "osf/methodology/v1_21/scripts/score_v1_21.py": "2792f429952f5db78475bb1b8079ca397bd4e8381daee7ebbd3151fe4394c3e4"
+  },
+  "worlds": [
+    {
+      "world": "lean",
+      "seed": 133400,
+      "n": 40,
+      "n_categories": 5,
+      "determinable": true,
+      "R_T": 0.887503,
+      "rho_Q": 0.971429,
+      "rho_C": 0.942857,
+      "p_perm": 0.001,
+      "p_shuffle": 0.005,
+      "MQ7_lean_mean_shuffled_R_T": -0.007951,
+      "MQ7_lean_flag": false,
+      "H24_Lean_Replication": "CONFIRMED",
+      "study_verdict": "CONFIRMED",
+      "H24_Structure": {
+        "n": 40,
+        "determinable": true,
+        "k": 1,
+        "silhouette": null,
+        "silhouette_null95": null,
+        "ari_tiers": 0.0,
+        "ari_p": 1.0,
+        "k_residual": 1,
+        "silhouette_residual": null,
+        "silhouette_residual_null95": null,
+        "flags": {
+          "A": false,
+          "I": false,
+          "R": false
+        },
+        "n_null": 199,
+        "gap_refs": 50,
+        "null": "gaussian",
+        "pc_reference": true,
+        "cell": "UNSTRUCTURED"
+      },
+      "S-V119NULL": {
+        "n": 40,
+        "determinable": true,
+        "k": 2,
+        "silhouette": 0.452803,
+        "silhouette_null95": 0.40998,
+        "ari_tiers": 0.226872,
+        "ari_p": 0.005,
+        "k_residual": 1,
+        "silhouette_residual": null,
+        "silhouette_residual_null95": null,
+        "flags": {
+          "A": true,
+          "I": false,
+          "R": false
+        },
+        "n_null": 199,
+        "gap_refs": 50,
+        "null": "permute",
+        "pc_reference": false,
+        "cell": "PRESENCE-DEPENDENT"
+      }
+    },
+    {
+      "world": "null",
+      "seed": 133410,
+      "n": 40,
+      "n_categories": 5,
+      "determinable": true,
+      "R_T": -0.065921,
+      "rho_Q": 0.714286,
+      "rho_C": 0.742857,
+      "p_perm": 0.65,
+      "p_shuffle": 0.69,
+      "MQ7_lean_mean_shuffled_R_T": 0.002204,
+      "MQ7_lean_flag": false,
+      "H24_Lean_Replication": "FALSIFIED",
+      "study_verdict": "FALSIFIED",
+      "H24_Structure": {
+        "n": 40,
+        "determinable": true,
+        "k": 1,
+        "silhouette": null,
+        "silhouette_null95": null,
+        "ari_tiers": 0.0,
+        "ari_p": 1.0,
+        "k_residual": 1,
+        "silhouette_residual": null,
+        "silhouette_residual_null95": null,
+        "flags": {
+          "A": false,
+          "I": false,
+          "R": false
+        },
+        "n_null": 199,
+        "gap_refs": 50,
+        "null": "gaussian",
+        "pc_reference": true,
+        "cell": "NO TYPOLOGY"
+      },
+      "S-V119NULL": {
+        "n": 40,
+        "determinable": true,
+        "k": 2,
+        "silhouette": 0.526992,
+        "silhouette_null95": 0.443244,
+        "ari_tiers": 0.226872,
+        "ari_p": 0.005,
+        "k_residual": 1,
+        "silhouette_residual": null,
+        "silhouette_residual_null95": null,
+        "flags": {
+          "A": true,
+          "I": false,
+          "R": false
+        },
+        "n_null": 199,
+        "gap_refs": 50,
+        "null": "permute",
+        "pc_reference": false,
+        "cell": "NO TYPOLOGY"
+      }
+    },
+    {
+      "world": "types",
+      "seed": 133430,
+      "n": 40,
+      "n_categories": 5,
+      "determinable": true,
+      "R_T": 0.887658,
+      "rho_Q": 0.880952,
+      "rho_C": 0.895238,
+      "p_perm": 0.001,
+      "p_shuffle": 0.005,
+      "MQ7_lean_mean_shuffled_R_T": -0.000858,
+      "MQ7_lean_flag": false,
+      "H24_Lean_Replication": "CONFIRMED",
+      "study_verdict": "CONFIRMED",
+      "H24_Structure": {
+        "n": 40,
+        "determinable": true,
+        "k": 2,
+        "silhouette": 0.630677,
+        "silhouette_null95": 0.573666,
+        "ari_tiers": -0.022415,
+        "ari_p": 0.92,
+        "k_residual": 2,
+        "silhouette_residual": 0.573159,
+        "silhouette_residual_null95": 0.569101,
+        "flags": {
+          "A": true,
+          "I": false,
+          "R": true
+        },
+        "n_null": 199,
+        "gap_refs": 50,
+        "null": "gaussian",
+        "pc_reference": true,
+        "cell": "AUTONOMOUS"
+      },
+      "S-V119NULL": {
+        "n": 40,
+        "determinable": true,
+        "k": 2,
+        "silhouette": 0.630677,
+        "silhouette_null95": 0.444036,
+        "ari_tiers": -0.022415,
+        "ari_p": 0.92,
+        "k_residual": 2,
+        "silhouette_residual": 0.573159,
+        "silhouette_residual_null95": 0.403248,
+        "flags": {
+          "A": true,
+          "I": false,
+          "R": true
+        },
+        "n_null": 199,
+        "gap_refs": 50,
+        "null": "permute",
+        "pc_reference": false,
+        "cell": "AUTONOMOUS"
+      }
+    },
+    {
+      "world": "noisy",
+      "seed": 133420,
+      "n": 40,
+      "n_categories": 5,
+      "determinable": true,
+      "R_T": -0.25867,
+      "rho_Q": -0.004762,
+      "rho_C": -0.309524,
+      "p_perm": 0.938,
+      "p_shuffle": 0.97,
+      "MQ7_lean_mean_shuffled_R_T": 0.024077,
+      "MQ7_lean_flag": false,
+      "H24_Lean_Replication": "UNDETERMINED",
+      "study_verdict": "UNDETERMINED"
+    }
+  ],
+  "not_run_paths": {
+    "gate_FAIL_no_decision": [
+      "NOT RUN",
+      "v1.21 gate is FAIL and no decision to run is recorded"
+    ],
+    "gate_MARGINAL_with_decision": [
+      "MARGINAL",
+      "H24_Lean_Replication"
+    ],
+    "VOID_unmapped_frame": [
+      "VOID",
+      "a pinned input is missing or differs, or MC_Channel failed",
+      "MC_Channel: frame 'q7' of 'v0.20' is not in the channel map"
+    ]
+  },
+  "seconds": 9.814783
+}
