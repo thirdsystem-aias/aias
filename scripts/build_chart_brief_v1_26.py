@@ -44,8 +44,8 @@ def build():
     fig = plt.figure(figsize=(W, H))
     fig.text(0.0, 0.985, "Coverage brand order under three question wordings: rank correlation with the original "
              "wording", fontsize=10, fontweight="bold", color=INK, ha="left", va="top")
-    fig.text(0.0, 0.905, f"Asked for five brands, the order falls to {v.vals['W1_RHO']}, below the {v.vals['LINE_FALS']} "
-             f"failure line; asked for the best, it holds at {v.vals['W2_RHO']}.", fontsize=9, color=INDIGO,
+    fig.text(0.0, 0.905, f"Bars: each wording against the original one; lines: {v.vals['LINE_CONF']} "
+             f"needed to pass, {v.vals['LINE_FALS']} or below fails.", fontsize=9, color=INDIGO,
              ha="left", va="top")
     fig.text(0.0, 0.0, "Source: Third System™, AIAS™ Methodology v1.26 (Coverage Paper B, new collection), "
              "v126_verdicts.json. Three models, search off; bars show 95% intervals.", fontsize=6.5, color=GREY,

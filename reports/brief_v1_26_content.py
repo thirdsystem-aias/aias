@@ -67,7 +67,7 @@ SECTIONS = [
         "as it came out.",
     ]),
     ("What comes next", [
-        "Coverage questions keep the open form. Other wordings, such as a market cue or a question in the second "
+        "We recommend that Coverage questions keep the open form. Other wordings, such as a market cue or a question in the second "
         "person, need their own registered studies.",
     ]),
 ]
