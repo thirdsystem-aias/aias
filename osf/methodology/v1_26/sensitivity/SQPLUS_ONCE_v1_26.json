@@ -1,0 +1,8 @@
+{
+  "phase": "v1.26 S-Q+",
+  "head": "18f7b43f7e6529a51f6cb47e92b2f6ab95dda361",
+  "started_utc": "2026-12-05T15:16:56.758086+00:00",
+  "wrapper_sha256": "4daedaa02df207bec32aef0ea3cb25499c82074c54e01f22c5a7a5b05e7f1cdc",
+  "raw_sha256": "ecfe12be669496fc443933cccbba5e5664acba6219d1e03d2ddd3a2657b49c32",
+  "note": "S-Q+ runs once (DEVIATIONS Entry 3 step (5)); a crash after this is a DEVIATIONS entry"
+}

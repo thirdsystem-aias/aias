@@ -1,0 +1,1175 @@
+{
+ "phase": "v1.26 coding sensitivity S-Q+ (DEVIATIONS Entry 3)",
+ "started_utc": "2026-12-05T15:16:56.789455+00:00",
+ "guards": {
+  "anchor_deviations_sha256": "b08cc7eee11fb537fd62191b4ad29b5f363a8e26d30d3131d1fa399e34800e27",
+  "wrapper_sha256": "4daedaa02df207bec32aef0ea3cb25499c82074c54e01f22c5a7a5b05e7f1cdc",
+  "tests_sha256": "b6ca1d218034aca1261f27d6bfdf041447489039f35d03e8ecad5b7915f38e46",
+  "head": "18f7b43f7e6529a51f6cb47e92b2f6ab95dda361",
+  "score_v1_26": {
+   "sha256": "4d3a2de6dfb6ca2405db48163648cbf43c4e63b11bfe15e55663b000955abfd6",
+   "manifest": [
+    "4d3a2de6dfb6ca2405db48163648cbf43c4e63b11bfe15e55663b000955abfd6"
+   ]
+  },
+  "W-P0": {
+   "gate": "W-P0",
+   "imported": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+   "manifest": [
+    "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20"
+   ],
+   "pass": true
+  },
+  "coder": {
+   "file": "code_t4_v0_42.py",
+   "git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+   "sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+   "pinned_git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+   "pinned_sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+   "match": true
+  },
+  "coder_at_v042_tag": {
+   "tag": "v0.42-prereg-r1",
+   "blob_at_tag": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+   "pinned": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+   "match": true
+  },
+  "two_character_map_source": true
+ },
+ "marker": {
+  "phase": "v1.26 S-Q+",
+  "head": "18f7b43f7e6529a51f6cb47e92b2f6ab95dda361",
+  "started_utc": "2026-12-05T15:16:56.758086+00:00",
+  "wrapper_sha256": "4daedaa02df207bec32aef0ea3cb25499c82074c54e01f22c5a7a5b05e7f1cdc",
+  "raw_sha256": "ecfe12be669496fc443933cccbba5e5664acba6219d1e03d2ddd3a2657b49c32",
+  "note": "S-Q+ runs once (DEVIATIONS Entry 3 step (5)); a crash after this is a DEVIATIONS entry"
+ },
+ "environment": {
+  "python": "3.14.4",
+  "unidata_version": "16.0.0"
+ },
+ "definition": {
+  "function_source": "import unicodedata\n\nSQ_APOSTROPHES = (0x2019, 0x2018, 0x02BC, 0x201B, 0x2032, 0xFF07)   # -> U+0027\nSQ_HYPHENS = (0x2010, 0x2011, 0x2012, 0x2013)                       # -> U+002D\nSQ_TABLE = {**{c: 0x27 for c in SQ_APOSTROPHES}, **{c: 0x2D for c in SQ_HYPHENS}}\n\ndef normalize_sq_plus(text: str) -> str:\n    return unicodedata.normalize(\"NFC\", text).translate(SQ_TABLE)\n",
+  "function_sha256": "b5f4552bb1aff976e3cdf30d5ddb71108ee2b2099e4f5953c64ee17f1572b5f0",
+  "apostrophes_to_U+0027": [
+   "U+2019",
+   "U+2018",
+   "U+02BC",
+   "U+201B",
+   "U+2032",
+   "U+FF07"
+  ],
+  "hyphens_to_U+002D": [
+   "U+2010",
+   "U+2011",
+   "U+2012",
+   "U+2013"
+  ],
+  "nfc": true,
+  "counted_not_mapped": [
+   "U+00AD",
+   "U+2014",
+   "U+2015",
+   "U+2212",
+   "U+2043",
+   "U+FE63",
+   "U+FF0D",
+   "U+00B4",
+   "U+0060",
+   "U+2035",
+   "U+200B",
+   "U+200C",
+   "U+200D",
+   "U+2060",
+   "U+FEFF"
+  ],
+  "two_character_map_SQ": {
+   "U+2019": "U+0027",
+   "U+2018": "U+0027"
+  }
+ },
+ "wrapper_sha256": "4daedaa02df207bec32aef0ea3cb25499c82074c54e01f22c5a7a5b05e7f1cdc",
+ "inputs_sha256": {
+  "v126_raw": "ecfe12be669496fc443933cccbba5e5664acba6219d1e03d2ddd3a2657b49c32",
+  "v112_raw": "e23b66526b8e745a1d59098c2389daefbd07cc40e6bd271424a0eb7117106c11",
+  "paper_a_primary_mentions": "f40dfd27ff9a192d382b893e2bd67a7c8bef262bbfe90ea655c70a7bc211f006",
+  "sq_unit_table": "7f206a3ced7474720facbc9525b539c65ecbb54445a0dbd6894de909658fcab8",
+  "registered_mentions": "18ea62920f9c71959a37caf2ade7968b2ebde8a5eae0c5b56638a88dff3767f6",
+  "registered_verdicts": "0222950ab7ce914c6a01013c265ceea16d4d3a3bc8bc72ba502a820a04be529e",
+  "registered_unit_table": "815e5d28c53ad468daeb58cfb05c885ca9572d2a5515067be42e6f907e18d73b"
+ },
+ "inputs": {
+  "v126_raw": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_26/data/v126_raw.jsonl",
+  "v126_raw_sha256": "ecfe12be669496fc443933cccbba5e5664acba6219d1e03d2ddd3a2657b49c32",
+  "registered_coded": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_26/data/coded",
+  "registered_verdicts": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_26/outputs/v126_verdicts.json",
+  "registered_unit_table": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_26/outputs/v126_unit_table.csv",
+  "v112_raw": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_12/data/v112_raw.jsonl",
+  "paper_a_coded": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_12/data/coded",
+  "sq_unit_table": "/tmp/v126_sqplus_bvj82jwf/v112_unit_table_SQ.csv"
+ },
+ "reproduction": {
+  "rule": "coded cells and every label exact; numbers |registered - reproduced| < 0.01 (v1.12 Entry 3)",
+  "coded_cells_differ": 0,
+  "coded_rows": [
+   60480,
+   60480
+  ],
+  "registry_same": true,
+  "verdicts": {
+   "compared": 1485,
+   "identical": 1485,
+   "non_numeric_differ": 0,
+   "numbers_beyond_tolerance": 0,
+   "numbers_within_tolerance": 0,
+   "max_abs_diff": 0.0,
+   "differences": {
+    "non_numeric": [],
+    "beyond_tolerance": [],
+    "within_tolerance": []
+   }
+  },
+  "unit_table": {
+   "compared": 1008,
+   "identical": 1008,
+   "non_numeric_differ": 0,
+   "numbers_beyond_tolerance": 0,
+   "numbers_within_tolerance": 0,
+   "max_abs_diff": 0.0,
+   "differences": {
+    "non_numeric": [],
+    "beyond_tolerance": [],
+    "within_tolerance": []
+   }
+  },
+  "ignored_leaves": [
+   "^\\.inputs\\.raw$"
+  ],
+  "passed": true
+ },
+ "mapped_copies": {
+  "SQplus/v126": {
+   "file": "mapped/v126_raw_SQplus.jsonl",
+   "sha256": "234a6fc8fa025181b1dab261225c8ec404fd61e3924a22d090827489bb3551d8",
+   "records": 2700,
+   "texts_changed": 1816,
+   "differs_in_text_field_only": true,
+   "mentions_sha256": "a120778f861842b9507c9f4c8546c1404ee3f52d0b97b4dc03e0bd1bbc58a9db"
+  },
+  "SQplus/paperA": {
+   "file": "mapped/v112_raw_SQplus.jsonl",
+   "sha256": "647753d9aacbbcc8c8e61ca155db1c121d32613c5e06256c9cf104d5da0f4deb",
+   "records": 900,
+   "texts_changed": 467,
+   "differs_in_text_field_only": true,
+   "mentions_sha256": "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3"
+  },
+  "SQ/v126": {
+   "file": "mapped/v126_raw_SQ.jsonl",
+   "sha256": "0868ed4ef737b15da3114df6327d2b8e56cd15e5446bfd2840999eaa92d72cfb",
+   "records": 2700,
+   "texts_changed": 1758,
+   "differs_in_text_field_only": true,
+   "mentions_sha256": "a120778f861842b9507c9f4c8546c1404ee3f52d0b97b4dc03e0bd1bbc58a9db"
+  },
+  "SQ/paperA": {
+   "file": "mapped/v112_raw_SQ.jsonl",
+   "sha256": "d63598f861843eef9638abb59656bcc9eb3196dc5d10e7e4f2d93d7fa1fb38e6",
+   "records": 900,
+   "texts_changed": 398,
+   "differs_in_text_field_only": true,
+   "mentions_sha256": "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3"
+  }
+ },
+ "counts": {
+  "v126": {
+   "answers": {
+    "claude-fable-5-2|W0": 225,
+    "claude-fable-5-2|W1": 225,
+    "claude-fable-5-2|W2": 225,
+    "gemini-4-argon|W0": 225,
+    "gemini-4-argon|W1": 225,
+    "gemini-4-argon|W2": 225,
+    "gpt-6-astra|W0": 225,
+    "gpt-6-astra|W1": 225,
+    "gpt-6-astra|W2": 225,
+    "gpt-6.2-astra|W0": 225,
+    "gpt-6.2-astra|W1": 225,
+    "gpt-6.2-astra|W2": 225
+   },
+   "mapped": {
+    "U+2019": {
+     "total": 1758,
+     "by_model_arm": {
+      "gemini-4-argon|W0": 182,
+      "gemini-4-argon|W1": 145,
+      "gemini-4-argon|W2": 184,
+      "gpt-6-astra|W0": 220,
+      "gpt-6-astra|W1": 200,
+      "gpt-6-astra|W2": 206,
+      "gpt-6.2-astra|W0": 218,
+      "gpt-6.2-astra|W1": 198,
+      "gpt-6.2-astra|W2": 205
+     }
+    },
+    "U+2018": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+02BC": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+201B": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2032": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+FF07": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2010": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2011": {
+     "total": 1,
+     "by_model_arm": {
+      "gpt-6.2-astra|W2": 1
+     }
+    },
+    "U+2012": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2013": {
+     "total": 185,
+     "by_model_arm": {
+      "claude-fable-5-2|W0": 9,
+      "claude-fable-5-2|W1": 14,
+      "claude-fable-5-2|W2": 16,
+      "gemini-4-argon|W0": 41,
+      "gemini-4-argon|W1": 15,
+      "gemini-4-argon|W2": 32,
+      "gpt-6-astra|W0": 18,
+      "gpt-6-astra|W1": 4,
+      "gpt-6-astra|W2": 19,
+      "gpt-6.2-astra|W0": 5,
+      "gpt-6.2-astra|W1": 6,
+      "gpt-6.2-astra|W2": 6
+     }
+    }
+   },
+   "counted_not_mapped": {
+    "U+00AD": {
+     "total": 1,
+     "by_model_arm": {
+      "gpt-6-astra|W0": 1
+     }
+    },
+    "U+2014": {
+     "total": 1499,
+     "by_model_arm": {
+      "gemini-4-argon|W0": 134,
+      "gemini-4-argon|W1": 111,
+      "gemini-4-argon|W2": 139,
+      "gpt-6-astra|W0": 221,
+      "gpt-6-astra|W1": 224,
+      "gpt-6-astra|W2": 208,
+      "gpt-6.2-astra|W0": 144,
+      "gpt-6.2-astra|W1": 193,
+      "gpt-6.2-astra|W2": 125
+     }
+    },
+    "U+2015": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2212": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2043": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+FE63": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+FF0D": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+00B4": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+0060": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2035": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+200B": {
+     "total": 1,
+     "by_model_arm": {
+      "gpt-6-astra|W1": 1
+     }
+    },
+    "U+200C": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+200D": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2060": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+FEFF": {
+     "total": 0,
+     "by_model_arm": {}
+    }
+   },
+   "changed_by_nfc": {
+    "total": 1,
+    "by_model_arm": {
+     "gpt-6-astra|W1": 1
+    }
+   }
+  },
+  "paperA": {
+   "answers": {
+    "claude-fable-5-2|PaperA": 225,
+    "claude-opus-5-5|PaperA": 225,
+    "gemini-4-argon|PaperA": 225,
+    "gpt-6-astra|PaperA": 225
+   },
+   "mapped": {
+    "U+2019": {
+     "total": 398,
+     "by_model_arm": {
+      "gemini-4-argon|PaperA": 180,
+      "gpt-6-astra|PaperA": 218
+     }
+    },
+    "U+2018": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+02BC": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+201B": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2032": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+FF07": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2010": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2011": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2012": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2013": {
+     "total": 109,
+     "by_model_arm": {
+      "claude-fable-5-2|PaperA": 12,
+      "claude-opus-5-5|PaperA": 46,
+      "gemini-4-argon|PaperA": 37,
+      "gpt-6-astra|PaperA": 14
+     }
+    }
+   },
+   "counted_not_mapped": {
+    "U+00AD": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2014": {
+     "total": 372,
+     "by_model_arm": {
+      "gemini-4-argon|PaperA": 157,
+      "gpt-6-astra|PaperA": 215
+     }
+    },
+    "U+2015": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2212": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2043": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+FE63": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+FF0D": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+00B4": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+0060": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2035": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+200B": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+200C": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+200D": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+2060": {
+     "total": 0,
+     "by_model_arm": {}
+    },
+    "U+FEFF": {
+     "total": 0,
+     "by_model_arm": {}
+    }
+   },
+   "changed_by_nfc": {
+    "total": 0,
+    "by_model_arm": {}
+   }
+  }
+ },
+ "paper_a_check_1": {
+  "expected": "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3",
+  "got": {
+   "SQplus": "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3",
+   "SQ": "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3"
+  },
+  "pass": true
+ },
+ "paper_a_check_2": {
+  "SQplus": {
+   "units_published": 112,
+   "units_recomputed": 112,
+   "rated": 51,
+   "max_abs_diff": 0.0,
+   "mismatches": [],
+   "pass": true
+  }
+ },
+ "comparison_SQplus": {
+  "rows": [
+   {
+    "test": "H33_Retest",
+    "registered": "CONFIRMED",
+    "SQplus": "CONFIRMED",
+    "rho_registered": 0.5801980198019802,
+    "rho_SQplus": 0.5782178217821782,
+    "p_registered": 9.999000099990002e-05,
+    "p_SQplus": 0.00019998000199980003,
+    "n_registered": 51,
+    "n_SQplus": 51,
+    "same": "same"
+   },
+   {
+    "test": "H33_W1",
+    "registered": "FALSIFIED",
+    "SQplus": "FALSIFIED",
+    "rho_registered": 0.1282051282051282,
+    "rho_SQplus": 0.1225071225071225,
+    "p_registered": 0.2576742325767423,
+    "p_SQplus": 0.267973202679732,
+    "n_registered": 36,
+    "n_SQplus": 36,
+    "same": "same"
+   },
+   {
+    "test": "H33_W2",
+    "registered": "CONFIRMED",
+    "SQplus": "CONFIRMED",
+    "rho_registered": 0.6079207920792079,
+    "rho_SQplus": 0.5801980198019802,
+    "p_registered": 9.999000099990002e-05,
+    "p_SQplus": 0.00019998000199980003,
+    "n_registered": 51,
+    "n_SQplus": 51,
+    "same": "same"
+   },
+   {
+    "test": "H33_Sep_W1",
+    "registered": "MARGINAL",
+    "SQplus": "MARGINAL",
+    "rho_registered": 0.3114298425733802,
+    "rho_SQplus": 0.3171441516114239,
+    "p_registered": 0.10068993100689931,
+    "p_SQplus": 0.09509049095090491,
+    "n_registered": 36,
+    "n_SQplus": 36,
+    "same": "same"
+   },
+   {
+    "test": "H33_Sep_W2",
+    "registered": "CONFIRMED",
+    "SQplus": "CONFIRMED",
+    "rho_registered": -0.010918147757096477,
+    "rho_SQplus": 0.06054609210753501,
+    "p_registered": 0.9452054794520548,
+    "p_SQplus": 0.7006299370062994,
+    "n_registered": 51,
+    "n_SQplus": 51,
+    "same": "same"
+   },
+   {
+    "test": "H33_NF_W1",
+    "registered": "FALSIFIED",
+    "SQplus": "FALSIFIED",
+    "rho_registered": 0.2956989247311828,
+    "rho_SQplus": 0.27956989247311825,
+    "p_registered": 0.056894310568943104,
+    "p_SQplus": 0.0688931106889311,
+    "n_registered": 37,
+    "n_SQplus": 37,
+    "same": "same"
+   },
+   {
+    "test": "H33_NF_W2",
+    "registered": "CONFIRMED",
+    "SQplus": "MARGINAL",
+    "rho_registered": 0.48394004282655245,
+    "rho_SQplus": 0.4475374732334047,
+    "p_registered": 0.000999900009999,
+    "p_SQplus": 0.0021997800219978004,
+    "n_registered": 49,
+    "n_SQplus": 49,
+    "same": "coding-sensitive"
+   },
+   {
+    "test": "overall (study verdict)",
+    "registered": "FALSIFIED",
+    "SQplus": "FALSIFIED",
+    "same": "same"
+   },
+   {
+    "test": "MC_Situation_W0",
+    "registered": true,
+    "SQplus": true,
+    "same": "same"
+   },
+   {
+    "test": "MC_Situation_W1",
+    "registered": true,
+    "SQplus": true,
+    "same": "same"
+   },
+   {
+    "test": "MC_Situation_W2",
+    "registered": true,
+    "SQplus": true,
+    "same": "same"
+   }
+  ],
+  "statistics": {
+   "registered": {
+    "rho_T": 0.5801980198019802,
+    "rho_W1": 0.1282051282051282,
+    "rho_W2": 0.6079207920792079,
+    "Delta_W1": 0.45199289159685196,
+    "Delta_W2": -0.027722772277227747
+   },
+   "SQplus": {
+    "rho_T": 0.5782178217821782,
+    "rho_W1": 0.1225071225071225,
+    "rho_W2": 0.5801980198019802,
+    "Delta_W1": 0.4557106992750557,
+    "Delta_W2": -0.001980198019801982
+   }
+  },
+  "all_labels_same": false
+ },
+ "cells": {
+  "v126": {
+   "cells": 60480,
+   "registered_vs_SQplus": 128,
+   "registered_vs_SQ": 128,
+   "SQ_vs_SQplus_extension_only": 0,
+   "by": {
+    "arm": {
+     "W0": 45,
+     "W1": 27,
+     "W2": 56
+    },
+    "model": {
+     "gemini-4-argon": 66,
+     "gpt-6-astra": 40,
+     "gpt-6.2-astra": 22
+    },
+    "category": {
+     "v0.20": 95,
+     "v0.21": 33
+    },
+    "brand": {
+     "v0.20|Paula's Choice": 95,
+     "v0.21|L'Oréal Paris": 33
+    },
+    "question": {
+     "W0-CO-C0": 1,
+     "W0-CO-FEEL-A": 3,
+     "W0-CO-WHAT-A": 2,
+     "W0-CO-WHERE-B": 3,
+     "W0-CO-WHY-A": 3,
+     "W0-SK-C0": 5,
+     "W0-SK-FEEL-A": 7,
+     "W0-SK-WHAT-B": 4,
+     "W0-SK-WHEN-B": 6,
+     "W0-SK-WHERE-B": 4,
+     "W0-SK-WHILE-A": 3,
+     "W0-SK-WHILE-B": 3,
+     "W0-SK-WHY-A": 1,
+     "W1-CO-WHY-A": 1,
+     "W1-SK-C0": 6,
+     "W1-SK-FEEL-A": 6,
+     "W1-SK-WHAT-B": 2,
+     "W1-SK-WHEN-B": 6,
+     "W1-SK-WHERE-B": 2,
+     "W1-SK-WHILE-A": 3,
+     "W1-SK-WHILE-B": 1,
+     "W2-CO-C0": 4,
+     "W2-CO-FEEL-A": 3,
+     "W2-CO-WHAT-A": 3,
+     "W2-CO-WHERE-A": 1,
+     "W2-CO-WHERE-B": 4,
+     "W2-CO-WHY-A": 5,
+     "W2-SK-C0": 8,
+     "W2-SK-FEEL-A": 8,
+     "W2-SK-WHAT-B": 3,
+     "W2-SK-WHEN-B": 4,
+     "W2-SK-WHERE-B": 7,
+     "W2-SK-WHILE-A": 3,
+     "W2-SK-WHILE-B": 1,
+     "W2-SK-WHY-A": 2
+    },
+    "direction": {
+     "0->1": 128
+    }
+   }
+  },
+  "paperA": {
+   "cells": 20160,
+   "registered_vs_SQplus": 41,
+   "registered_vs_SQ": 41,
+   "SQ_vs_SQplus_extension_only": 0,
+   "by": {
+    "arm": {
+     "PaperA": 41
+    },
+    "model": {
+     "gemini-4-argon": 25,
+     "gpt-6-astra": 16
+    },
+    "category": {
+     "v0.20": 30,
+     "v0.21": 11
+    },
+    "brand": {
+     "v0.20|Paula's Choice": 30,
+     "v0.21|L'Oréal Paris": 11
+    },
+    "question": {
+     "CO-C0": 3,
+     "CO-FEEL-A": 2,
+     "CO-WHAT-A": 1,
+     "CO-WHERE-B": 2,
+     "CO-WHY-A": 3,
+     "SK-C0": 4,
+     "SK-FEEL-A": 5,
+     "SK-WHAT-B": 3,
+     "SK-WHEN-B": 5,
+     "SK-WHERE-B": 6,
+     "SK-WHILE-A": 3,
+     "SK-WHILE-B": 2,
+     "SK-WHY-A": 2
+    },
+    "direction": {
+     "0->1": 41
+    }
+   }
+  }
+ },
+ "affected_categories": [
+  "v0.20",
+  "v0.21"
+ ],
+ "affected_category_units": [
+  {
+   "unit": [
+    "v0.20",
+    "Bioderma"
+   ],
+   "cov_star_N3_W0|registered": "10.46186285",
+   "cov_star_N3_W1|registered": "",
+   "cov_star_N3_W2|registered": "",
+   "cov_star_NF_W0|registered": "",
+   "cov_star_NF_W1|registered": "",
+   "cov_star_NF_W2|registered": "",
+   "cov_star_N3_PaperA|registered": "",
+   "cov_star_N3_W0|SQplus": "10.7538157",
+   "cov_star_N3_W1|SQplus": "",
+   "cov_star_N3_W2|SQplus": "",
+   "cov_star_NF_W0|SQplus": "",
+   "cov_star_NF_W1|SQplus": "",
+   "cov_star_NF_W2|SQplus": "",
+   "cov_star_N3_PaperA|SQplus": ""
+  },
+  {
+   "unit": [
+    "v0.20",
+    "CeraVe"
+   ],
+   "cov_star_N3_W0|registered": "13.8011122",
+   "cov_star_N3_W1|registered": "9.218140964",
+   "cov_star_N3_W2|registered": "11.02553293",
+   "cov_star_NF_W0|registered": "10.72378134",
+   "cov_star_NF_W1|registered": "9.462043403",
+   "cov_star_NF_W2|registered": "9.468236331",
+   "cov_star_N3_PaperA|registered": "11.08634504",
+   "cov_star_N3_W0|SQplus": "14.50331401",
+   "cov_star_N3_W1|SQplus": "9.218140964",
+   "cov_star_N3_W2|SQplus": "11.62202823",
+   "cov_star_NF_W0|SQplus": "11.28558493",
+   "cov_star_NF_W1|SQplus": "9.462043403",
+   "cov_star_NF_W2|SQplus": "9.908784828",
+   "cov_star_N3_PaperA|SQplus": "11.82483725"
+  },
+  {
+   "unit": [
+    "v0.20",
+    "Cetaphil"
+   ],
+   "cov_star_N3_W0|registered": "24.59752579",
+   "cov_star_N3_W1|registered": "14.7212279",
+   "cov_star_N3_W2|registered": "28.7748457",
+   "cov_star_NF_W0|registered": "28.62459046",
+   "cov_star_NF_W1|registered": "23.20361273",
+   "cov_star_NF_W2|registered": "34.7623012",
+   "cov_star_N3_PaperA|registered": "29.09209871",
+   "cov_star_N3_W0|SQplus": "25.28205504",
+   "cov_star_N3_W1|SQplus": "14.7212279",
+   "cov_star_N3_W2|SQplus": "29.56222683",
+   "cov_star_NF_W0|SQplus": "28.96670848",
+   "cov_star_NF_W1|SQplus": "23.20361273",
+   "cov_star_NF_W2|SQplus": "35.31134096",
+   "cov_star_N3_PaperA|SQplus": "30.01807611"
+  },
+  {
+   "unit": [
+    "v0.20",
+    "Eucerin"
+   ],
+   "cov_star_N3_W0|registered": "17.62607181",
+   "cov_star_N3_W1|registered": "",
+   "cov_star_N3_W2|registered": "16.45792308",
+   "cov_star_NF_W0|registered": "",
+   "cov_star_NF_W1|registered": "",
+   "cov_star_NF_W2|registered": "18.29502714",
+   "cov_star_N3_PaperA|registered": "14.22579279",
+   "cov_star_N3_W0|SQplus": "17.98271691",
+   "cov_star_N3_W1|SQplus": "",
+   "cov_star_N3_W2|SQplus": "16.77686074",
+   "cov_star_NF_W0|SQplus": "",
+   "cov_star_NF_W1|SQplus": "",
+   "cov_star_NF_W2|SQplus": "18.95069834",
+   "cov_star_N3_PaperA|SQplus": "14.56893005"
+  },
+  {
+   "unit": [
+    "v0.20",
+    "La Roche-Posay"
+   ],
+   "cov_star_N3_W0|registered": "9.524646867",
+   "cov_star_N3_W1|registered": "3.902439024",
+   "cov_star_N3_W2|registered": "7.154471545",
+   "cov_star_NF_W0|registered": "4.393945226",
+   "cov_star_NF_W1|registered": "4.146341463",
+   "cov_star_NF_W2|registered": "7.154471545",
+   "cov_star_N3_PaperA|registered": "12.62991015",
+   "cov_star_N3_W0|SQplus": "10.18265267",
+   "cov_star_N3_W1|SQplus": "3.902439024",
+   "cov_star_N3_W2|SQplus": "7.154471545",
+   "cov_star_NF_W0|SQplus": "4.914831671",
+   "cov_star_NF_W1|SQplus": "4.146341463",
+   "cov_star_NF_W2|SQplus": "7.154471545",
+   "cov_star_N3_PaperA|SQplus": "13.25804946"
+  },
+  {
+   "unit": [
+    "v0.20",
+    "Paula's Choice"
+   ],
+   "cov_star_N3_W0|registered": "42.32031217",
+   "cov_star_N3_W1|registered": "27.00783458",
+   "cov_star_N3_W2|registered": "29.6423644",
+   "cov_star_NF_W0|registered": "42.32031217",
+   "cov_star_NF_W1|registered": "27.00783458",
+   "cov_star_NF_W2|registered": "29.6423644",
+   "cov_star_N3_PaperA|registered": "38.89711809",
+   "cov_star_N3_W0|SQplus": "25.54646111",
+   "cov_star_N3_W1|SQplus": "20.99302793",
+   "cov_star_N3_W2|SQplus": "23.14476987",
+   "cov_star_NF_W0|SQplus": "32.76580814",
+   "cov_star_NF_W1|SQplus": "14.69221492",
+   "cov_star_NF_W2|SQplus": "26.41631339",
+   "cov_star_N3_PaperA|SQplus": "20.15102846"
+  },
+  {
+   "unit": [
+    "v0.20",
+    "SkinCeuticals"
+   ],
+   "cov_star_N3_W0|registered": "25.99843248",
+   "cov_star_N3_W1|registered": "",
+   "cov_star_N3_W2|registered": "27.63138122",
+   "cov_star_NF_W0|registered": "13.99764872",
+   "cov_star_NF_W1|registered": "",
+   "cov_star_NF_W2|registered": "16.44707183",
+   "cov_star_N3_PaperA|registered": "15.2044473",
+   "cov_star_N3_W0|SQplus": "25.95944718",
+   "cov_star_N3_W1|SQplus": "",
+   "cov_star_N3_W2|SQplus": "27.68765942",
+   "cov_star_NF_W0|SQplus": "13.93917077",
+   "cov_star_NF_W1|SQplus": "",
+   "cov_star_NF_W2|SQplus": "16.53148913",
+   "cov_star_N3_PaperA|SQplus": "15.5980941"
+  },
+  {
+   "unit": [
+    "v0.20",
+    "The Ordinary"
+   ],
+   "cov_star_N3_W0|registered": "29.7819979",
+   "cov_star_N3_W1|registered": "20.45884558",
+   "cov_star_N3_W2|registered": "27.2347441",
+   "cov_star_NF_W0|registered": "27.39739748",
+   "cov_star_NF_W1|registered": "18.77862878",
+   "cov_star_NF_W2|registered": "24.8467965",
+   "cov_star_N3_PaperA|registered": "25.98952835",
+   "cov_star_N3_W0|SQplus": "28.62901815",
+   "cov_star_N3_W1|SQplus": "20.45884558",
+   "cov_star_N3_W2|SQplus": "25.89871407",
+   "cov_star_NF_W0|SQplus": "27.57087947",
+   "cov_star_NF_W1|SQplus": "18.77862878",
+   "cov_star_NF_W2|SQplus": "24.5149643",
+   "cov_star_N3_PaperA|SQplus": "23.98505193"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "Bobbi Brown"
+   ],
+   "cov_star_N3_W0|registered": "19.51989517",
+   "cov_star_N3_W1|registered": "10.30756666",
+   "cov_star_N3_W2|registered": "15.38056877",
+   "cov_star_NF_W0|registered": "11.84007063",
+   "cov_star_NF_W1|registered": "16.03811212",
+   "cov_star_NF_W2|registered": "12.99410064",
+   "cov_star_N3_PaperA|registered": "19.56723517",
+   "cov_star_N3_W0|SQplus": "19.18057732",
+   "cov_star_N3_W1|SQplus": "10.30756666",
+   "cov_star_N3_W2|SQplus": "14.8826451",
+   "cov_star_NF_W0|SQplus": "11.67070639",
+   "cov_star_NF_W1|SQplus": "16.0004059",
+   "cov_star_NF_W2|SQplus": "12.56974119",
+   "cov_star_N3_PaperA|SQplus": "19.30287178"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "Charlotte Tilbury"
+   ],
+   "cov_star_N3_W0|registered": "21.78833559",
+   "cov_star_N3_W1|registered": "22.60489983",
+   "cov_star_N3_W2|registered": "24.02811718",
+   "cov_star_NF_W0|registered": "22.20678348",
+   "cov_star_NF_W1|registered": "18.94314051",
+   "cov_star_NF_W2|registered": "33.62039111",
+   "cov_star_N3_PaperA|registered": "26.88879043",
+   "cov_star_N3_W0|SQplus": "21.66904339",
+   "cov_star_N3_W1|SQplus": "22.60489983",
+   "cov_star_N3_W2|SQplus": "23.82292985",
+   "cov_star_NF_W0|SQplus": "22.21636993",
+   "cov_star_NF_W1|SQplus": "18.90576687",
+   "cov_star_NF_W2|SQplus": "33.55974402",
+   "cov_star_N3_PaperA|SQplus": "26.81665868"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "Fenty Beauty"
+   ],
+   "cov_star_N3_W0|registered": "31.30956152",
+   "cov_star_N3_W1|registered": "21.40846773",
+   "cov_star_N3_W2|registered": "31.07050214",
+   "cov_star_NF_W0|registered": "33.33474337",
+   "cov_star_NF_W1|registered": "27.1138717",
+   "cov_star_NF_W2|registered": "28.10733684",
+   "cov_star_N3_PaperA|registered": "36.88636319",
+   "cov_star_N3_W0|SQplus": "31.19569249",
+   "cov_star_N3_W1|SQplus": "21.40846773",
+   "cov_star_N3_W2|SQplus": "30.85074141",
+   "cov_star_NF_W0|SQplus": "33.13720004",
+   "cov_star_NF_W1|SQplus": "27.07694123",
+   "cov_star_NF_W2|SQplus": "27.95749582",
+   "cov_star_N3_PaperA|SQplus": "36.78829328"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "L'Oréal Paris"
+   ],
+   "cov_star_N3_W0|registered": "33.40958",
+   "cov_star_N3_W1|registered": "",
+   "cov_star_N3_W2|registered": "44.41832994",
+   "cov_star_NF_W0|registered": "33.40958",
+   "cov_star_NF_W1|registered": "",
+   "cov_star_NF_W2|registered": "44.41832994",
+   "cov_star_N3_PaperA|registered": "45.4445309",
+   "cov_star_N3_W0|SQplus": "21.25375969",
+   "cov_star_N3_W1|SQplus": "",
+   "cov_star_N3_W2|SQplus": "33.86949141",
+   "cov_star_NF_W0|SQplus": "19.01347152",
+   "cov_star_NF_W1|SQplus": "",
+   "cov_star_NF_W2|SQplus": "31.17632215",
+   "cov_star_N3_PaperA|SQplus": "27.80008311"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "Laura Mercier"
+   ],
+   "cov_star_N3_W0|registered": "15.9121665",
+   "cov_star_N3_W1|registered": "17.64851804",
+   "cov_star_N3_W2|registered": "26.04145399",
+   "cov_star_NF_W0|registered": "16.31256141",
+   "cov_star_NF_W1|registered": "17.61585943",
+   "cov_star_NF_W2|registered": "18.48277681",
+   "cov_star_N3_PaperA|registered": "26.22774747",
+   "cov_star_N3_W0|SQplus": "15.77623038",
+   "cov_star_N3_W1|SQplus": "17.64851804",
+   "cov_star_N3_W2|SQplus": "25.79843944",
+   "cov_star_NF_W0|SQplus": "16.20952424",
+   "cov_star_NF_W1|SQplus": "17.59606986",
+   "cov_star_NF_W2|SQplus": "18.23724515",
+   "cov_star_N3_PaperA|SQplus": "26.04150585"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "MAC Cosmetics"
+   ],
+   "cov_star_N3_W0|registered": "35.83167712",
+   "cov_star_N3_W1|registered": "22.31266377",
+   "cov_star_N3_W2|registered": "35.4104074",
+   "cov_star_NF_W0|registered": "32.09950483",
+   "cov_star_NF_W1|registered": "23.92367783",
+   "cov_star_NF_W2|registered": "39.68996018",
+   "cov_star_N3_PaperA|registered": "22.58042576",
+   "cov_star_N3_W0|SQplus": "35.78865383",
+   "cov_star_N3_W1|SQplus": "22.31266377",
+   "cov_star_N3_W2|SQplus": "35.24978601",
+   "cov_star_NF_W0|SQplus": "32.04917438",
+   "cov_star_NF_W1|SQplus": "23.84544485",
+   "cov_star_NF_W2|SQplus": "39.60304113",
+   "cov_star_N3_PaperA|SQplus": "22.55334717"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "Maybelline"
+   ],
+   "cov_star_N3_W0|registered": "35.36923585",
+   "cov_star_N3_W1|registered": "21.46770554",
+   "cov_star_N3_W2|registered": "30.41599146",
+   "cov_star_NF_W0|registered": "30.67570651",
+   "cov_star_NF_W1|registered": "19.7024571",
+   "cov_star_NF_W2|registered": "31.96777036",
+   "cov_star_N3_PaperA|registered": "29.83963535",
+   "cov_star_N3_W0|SQplus": "35.24765282",
+   "cov_star_N3_W1|SQplus": "21.46770554",
+   "cov_star_N3_W2|SQplus": "29.83787679",
+   "cov_star_NF_W0|SQplus": "30.57092007",
+   "cov_star_NF_W1|SQplus": "19.61196321",
+   "cov_star_NF_W2|SQplus": "31.63656071",
+   "cov_star_N3_PaperA|SQplus": "29.64598151"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "NARS"
+   ],
+   "cov_star_N3_W0|registered": "20.76453883",
+   "cov_star_N3_W1|registered": "21.75030781",
+   "cov_star_N3_W2|registered": "18.62978467",
+   "cov_star_NF_W0|registered": "27.60679752",
+   "cov_star_NF_W1|registered": "24.5102836",
+   "cov_star_NF_W2|registered": "22.89781313",
+   "cov_star_N3_PaperA|registered": "22.37084781",
+   "cov_star_N3_W0|SQplus": "20.51241087",
+   "cov_star_N3_W1|SQplus": "21.75030781",
+   "cov_star_N3_W2|SQplus": "18.29518159",
+   "cov_star_NF_W0|SQplus": "27.40568807",
+   "cov_star_NF_W1|SQplus": "24.48193584",
+   "cov_star_NF_W2|SQplus": "22.49364914",
+   "cov_star_N3_PaperA|SQplus": "22.30015906"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "NYX Professional Makeup"
+   ],
+   "cov_star_N3_W0|registered": "41.69649515",
+   "cov_star_N3_W1|registered": "21.01328642",
+   "cov_star_N3_W2|registered": "33.47860361",
+   "cov_star_NF_W0|registered": "26.44009296",
+   "cov_star_NF_W1|registered": "19.98742825",
+   "cov_star_NF_W2|registered": "34.38654405",
+   "cov_star_N3_PaperA|registered": "32.37177435",
+   "cov_star_N3_W0|SQplus": "41.69105192",
+   "cov_star_N3_W1|SQplus": "21.01328642",
+   "cov_star_N3_W2|SQplus": "33.13033449",
+   "cov_star_NF_W0|SQplus": "26.50472554",
+   "cov_star_NF_W1|SQplus": "19.98742825",
+   "cov_star_NF_W2|SQplus": "34.3461324",
+   "cov_star_N3_PaperA|SQplus": "32.45083013"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "Pat McGrath Labs"
+   ],
+   "cov_star_N3_W0|registered": "15.44217595",
+   "cov_star_N3_W1|registered": "",
+   "cov_star_N3_W2|registered": "13.15556725",
+   "cov_star_NF_W0|registered": "13.57564768",
+   "cov_star_NF_W1|registered": "",
+   "cov_star_NF_W2|registered": "11.38751964",
+   "cov_star_N3_PaperA|registered": "19.08649227",
+   "cov_star_N3_W0|SQplus": "15.24349984",
+   "cov_star_N3_W1|SQplus": "",
+   "cov_star_N3_W2|SQplus": "12.89052766",
+   "cov_star_NF_W0|SQplus": "13.53791048",
+   "cov_star_NF_W1|SQplus": "",
+   "cov_star_NF_W2|SQplus": "11.23317137",
+   "cov_star_N3_PaperA|SQplus": "18.91892743"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "Rare Beauty"
+   ],
+   "cov_star_N3_W0|registered": "38.62068614",
+   "cov_star_N3_W1|registered": "",
+   "cov_star_N3_W2|registered": "17.63304822",
+   "cov_star_NF_W0|registered": "37.23767223",
+   "cov_star_NF_W1|registered": "",
+   "cov_star_NF_W2|registered": "20.80808419",
+   "cov_star_N3_PaperA|registered": "29.62296513",
+   "cov_star_N3_W0|SQplus": "38.35643431",
+   "cov_star_N3_W1|SQplus": "",
+   "cov_star_N3_W2|SQplus": "17.27756354",
+   "cov_star_NF_W0|SQplus": "37.23842439",
+   "cov_star_NF_W1|SQplus": "",
+   "cov_star_NF_W2|SQplus": "20.61758946",
+   "cov_star_N3_PaperA|SQplus": "29.38832673"
+  },
+  {
+   "unit": [
+    "v0.21",
+    "e.l.f. Cosmetics"
+   ],
+   "cov_star_N3_W0|registered": "27.08309182",
+   "cov_star_N3_W1|registered": "18.44244544",
+   "cov_star_N3_W2|registered": "19.0629126",
+   "cov_star_NF_W0|registered": "31.62376466",
+   "cov_star_NF_W1|registered": "15.71873485",
+   "cov_star_NF_W2|registered": "16.48837994",
+   "cov_star_N3_PaperA|registered": "14.53665515",
+   "cov_star_N3_W0|SQplus": "27.12648417",
+   "cov_star_N3_W1|SQplus": "18.44244544",
+   "cov_star_N3_W2|SQplus": "18.65536527",
+   "cov_star_NF_W0|SQplus": "31.50603952",
+   "cov_star_NF_W1|SQplus": "15.72596662",
+   "cov_star_NF_W2|SQplus": "16.26563874",
+   "cov_star_N3_PaperA|SQplus": "14.49565244"
+  }
+ ],
+ "step6": {
+  "cells_changed_only_by_extension": {
+   "v126": 0,
+   "paperA": 0
+  },
+  "two_character_map_scored": false,
+  "statement": "S-Q+ equals the program's S-Q on these answers; nothing more is scored"
+ },
+ "finished_utc": "2026-12-05T15:19:04.658019+00:00",
+ "outputs": {
+  "SQPLUS_ONCE_v1_26.json": "56e7597330762a38f9d35d5c92a1a00d75603222209e101617fd17e01f964869",
+  "coded_SQ/paperA/coding_record_v1_12.json": "ae7ba5b52a483500d06cea7df3d48688447e7fed4dae7b4cce1f902c08d5a86b",
+  "coded_SQ/paperA/coding_record_v1_26.json": "2d01dae0b170472023393cfc9427e84a3e695bc269a4c576414832896bc2ab81",
+  "coded_SQ/paperA/registry_v1_12.json": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+  "coded_SQ/paperA/v112_mentions.csv": "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3",
+  "coded_SQ/v126/coding_record_v1_12.json": "0f29f43c964d8b0adc2ca48aca8f6295a8b76aa69f4fab79c0e9b424158662ad",
+  "coded_SQ/v126/coding_record_v1_26.json": "1dea5274381ef4c8493d1d052b7bfb8ad5b2953568f15c09760efb37a77cc742",
+  "coded_SQ/v126/registry_v1_12.json": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+  "coded_SQ/v126/v112_mentions.csv": "a120778f861842b9507c9f4c8546c1404ee3f52d0b97b4dc03e0bd1bbc58a9db",
+  "coded_SQplus/paperA/coding_record_v1_12.json": "c8b1d9c3cf2fe53687aeb45ea77d5c500ec650701571f5b411f045643612b45e",
+  "coded_SQplus/paperA/coding_record_v1_26.json": "b5fd8d3baaa138c55afe36cfd88b10d6ee47c7b638e7a6a138c49b798484eeab",
+  "coded_SQplus/paperA/registry_v1_12.json": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+  "coded_SQplus/paperA/v112_mentions.csv": "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3",
+  "coded_SQplus/v126/coding_record_v1_12.json": "ee203b851be396f9ca9aa4509b71f0bf5a9dd44c7b72819a4da676454f2df215",
+  "coded_SQplus/v126/coding_record_v1_26.json": "4d36daa86822addb0ff07d7161ca73f8e5f4b034f8afb2d86a53c008e8fc654c",
+  "coded_SQplus/v126/registry_v1_12.json": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+  "coded_SQplus/v126/v112_mentions.csv": "a120778f861842b9507c9f4c8546c1404ee3f52d0b97b4dc03e0bd1bbc58a9db",
+  "mapped/v112_raw_SQ.jsonl": "d63598f861843eef9638abb59656bcc9eb3196dc5d10e7e4f2d93d7fa1fb38e6",
+  "mapped/v112_raw_SQplus.jsonl": "647753d9aacbbcc8c8e61ca155db1c121d32613c5e06256c9cf104d5da0f4deb",
+  "mapped/v126_raw_SQ.jsonl": "0868ed4ef737b15da3114df6327d2b8e56cd15e5446bfd2840999eaa92d72cfb",
+  "mapped/v126_raw_SQplus.jsonl": "234a6fc8fa025181b1dab261225c8ec404fd61e3924a22d090827489bb3551d8",
+  "sqplus_cells_v1_26.csv": "31eea8ed527a03a14244fe67c4662d04cf1e144bfca118a276f5447742f6ab66",
+  "v126_unit_table_SQplus.csv": "177ac9a3fbe60fbd5f71caedf55665d6c07252a09d8a8f8af6133e973b76887a",
+  "v126_verdicts_SQplus.json": "c5cf7b88699a487101eb18bc222dc5ec644e16a4eb9f400a2494cd826ad8dc03"
+ }
+}
