@@ -1,0 +1,244 @@
+{
+  "study": "v1.26",
+  "record": "OSF deposit of the results, DEVIATIONS Entries 2 and 3 (postlock), and the S-Q+ coding sensitivity (Entry 3)",
+  "osf_project": "ec6wh",
+  "entries": {
+    "2": "filed Dec 3 (b7ece35/901283a)",
+    "3": "filed Sat 2026-12-05 ~9:17 am CT at 18f7b43, after the registered scoring run (8:17 am CT) and before the S-Q+ re-score (9:16-9:19 am CT, 04c3c30)",
+    "4": "not filed (cost stop not reached: $48.00 billed)"
+  },
+  "deposited_by": "control chat, Desktop Commander, scripts/osf_upload.py",
+  "verified": "full SHA-256 of every file via the public OSF API (osf_public_check_full.py), 23/23 match",
+  "files": [
+    {
+      "path": "methodology/v1_26/data/coded/coding_record_v1_12.json",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "f39ba0e35ba47e5daf7b26fe5da3c92266f3c6eaf66da9e4f2b1b2a34abe781f",
+      "size": 996,
+      "osf_date_utc": "2026-12-05T16:28:38",
+      "osf_id": "6b143bb69f830f236affe605"
+    },
+    {
+      "path": "methodology/v1_26/data/coded/coding_record_v1_26.json",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "e424d5db6fdba80c1adf19d3dba5eb5fe1e459bf48b6d07da9a493c8da53f48d",
+      "size": 1408,
+      "osf_date_utc": "2026-12-05T16:28:44",
+      "osf_id": "6b143bbc9f830f236affe608"
+    },
+    {
+      "path": "methodology/v1_26/data/coded/registry_v1_12.json",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+      "size": 3252,
+      "osf_date_utc": "2026-12-05T16:28:48",
+      "osf_id": "6b143bc09f830f236affe60c"
+    },
+    {
+      "path": "methodology/v1_26/data/coded/v112_mentions.csv",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "18ea62920f9c71959a37caf2ade7968b2ebde8a5eae0c5b56638a88dff3767f6",
+      "size": 5206806,
+      "osf_date_utc": "2026-12-05T16:28:52",
+      "osf_id": "6b143bc421d0c9b7e9e2780b"
+    },
+    {
+      "path": "methodology/v1_26/data/v126_guard_log.jsonl",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "241c6012034f351c270134d14628497e7d9cde071ca1b7fc6963e491851e306e",
+      "size": 438,
+      "osf_date_utc": "2026-12-05T16:28:55",
+      "osf_id": "6b143bc773e105c8c86e5594"
+    },
+    {
+      "path": "methodology/v1_26/data/v126_raw.jsonl",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "ecfe12be669496fc443933cccbba5e5664acba6219d1e03d2ddd3a2657b49c32",
+      "size": 8827780,
+      "osf_date_utc": "2026-12-05T16:29:03",
+      "osf_id": "6b143bcfbd6641dc72ffe647"
+    },
+    {
+      "path": "methodology/v1_26/outputs/SCORED_ONCE_v1_26.json",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "f2c963e830621d2b46ef0a064b2c6d383c7bf284256195cbb9e612bd3a7dee2f",
+      "size": 216,
+      "osf_date_utc": "2026-12-05T16:29:09",
+      "osf_id": "6b143bd55f92fc61abe27927"
+    },
+    {
+      "path": "methodology/v1_26/outputs/code_v1_26.log",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "87502487900b9b0f806868c8673d425d75d76c3b36427f36e09df2cec6143175",
+      "size": 136,
+      "osf_date_utc": "2026-12-05T16:29:12",
+      "osf_id": "6b143bd821d0c9b7e9e27815"
+    },
+    {
+      "path": "methodology/v1_26/outputs/run_v1_26.log",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "7cb3c3d78dde380b5a407ac38a029ab896886f138cd257f88025f37f62832b66",
+      "size": 203,
+      "osf_date_utc": "2026-12-05T16:29:15",
+      "osf_id": "6b143bdb424ebfa028e278de"
+    },
+    {
+      "path": "methodology/v1_26/outputs/v126_unit_table.csv",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "815e5d28c53ad468daeb58cfb05c885ca9572d2a5515067be42e6f907e18d73b",
+      "size": 6230,
+      "osf_date_utc": "2026-12-05T16:29:21",
+      "osf_id": "6b143be121d0c9b7e9e27828"
+    },
+    {
+      "path": "methodology/v1_26/outputs/v126_verdicts.json",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "0222950ab7ce914c6a01013c265ceea16d4d3a3bc8bc72ba502a820a04be529e",
+      "size": 48407,
+      "osf_date_utc": "2026-12-05T16:29:26",
+      "osf_id": "6b143be621d0c9b7e9e2782b"
+    },
+    {
+      "path": "methodology/v1_26/postlock/DEVIATIONS_continued_v1_26.md",
+      "group": "results_and_entry3",
+      "source_commit": "400495f (results); 04c3c30 (postlock/DEVIATIONS_continued_v1_26.md)",
+      "approval": "Pablo, Sat 2026-12-05 9:08 am CT (\"Ok\")",
+      "sha256": "f72bf989e6dc3f2303c82f83dd33f759386129611f7123500c345c84c7e883a8",
+      "size": 16633,
+      "osf_date_utc": "2026-12-05T16:29:31",
+      "osf_id": "6b143bebbd6641dc72ffe653"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/SQPLUS_ONCE_v1_26.json",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "56e7597330762a38f9d35d5c92a1a00d75603222209e101617fd17e01f964869",
+      "size": 407,
+      "osf_date_utc": "2026-12-05T19:31:24",
+      "osf_id": "6b14668c2be240f8eb6e5577"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/coded_SQplus/paperA/v112_mentions.csv",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3",
+      "size": 1634838,
+      "osf_date_utc": "2026-12-05T19:31:30",
+      "osf_id": "6b1466922be240f8eb6e5579"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/coded_SQplus/v126/v112_mentions.csv",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "a120778f861842b9507c9f4c8546c1404ee3f52d0b97b4dc03e0bd1bbc58a9db",
+      "size": 5206806,
+      "osf_date_utc": "2026-12-05T19:31:36",
+      "osf_id": "6b146698df454f32fee2788f"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/mapped/v112_raw_SQplus.jsonl",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "647753d9aacbbcc8c8e61ca155db1c121d32613c5e06256c9cf104d5da0f4deb",
+      "size": 3335974,
+      "osf_date_utc": "2026-12-05T19:31:41",
+      "osf_id": "6b14669d424dc5bbe216c13d"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/mapped/v126_raw_SQplus.jsonl",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "234a6fc8fa025181b1dab261225c8ec404fd61e3924a22d090827489bb3551d8",
+      "size": 8816859,
+      "osf_date_utc": "2026-12-05T19:31:45",
+      "osf_id": "6b1466a1997a3039abe27869"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/quotes_plus_v1_26.py",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "4daedaa02df207bec32aef0ea3cb25499c82074c54e01f22c5a7a5b05e7f1cdc",
+      "size": 35045,
+      "osf_date_utc": "2026-12-05T19:31:48",
+      "osf_id": "6b1466a4424dc5bbe216c142"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/sqplus_cells_v1_26.csv",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "31eea8ed527a03a14244fe67c4662d04cf1e144bfca118a276f5447742f6ab66",
+      "size": 20475,
+      "osf_date_utc": "2026-12-05T19:31:50",
+      "osf_id": "6b1466a6b69dc249daffe680"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "b39573eecb127828ec2a373f423d00e4f67f96919a3bea75b59588fa91ea08ac",
+      "size": 34389,
+      "osf_date_utc": "2026-12-05T19:31:53",
+      "osf_id": "6b1466a9b69dc249daffe682"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/tests/test_quotes_plus_v1_26.py",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "b6ca1d218034aca1261f27d6bfdf041447489039f35d03e8ecad5b7915f38e46",
+      "size": 8025,
+      "osf_date_utc": "2026-12-05T19:31:59",
+      "osf_id": "6b1466afdf454f32fee2789e"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/v126_unit_table_SQplus.csv",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "177ac9a3fbe60fbd5f71caedf55665d6c07252a09d8a8f8af6133e973b76887a",
+      "size": 6246,
+      "osf_date_utc": "2026-12-05T19:32:02",
+      "osf_id": "6b1466b2424dc5bbe216c14f"
+    },
+    {
+      "path": "methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+      "group": "sqplus",
+      "source_commit": "04c3c30 (outputs); ba2ba44 (wrapper and test)",
+      "approval": "Pablo, Sat 2026-12-05 1:28 pm CT (\"assuggested\")",
+      "sha256": "c5cf7b88699a487101eb18bc222dc5ec644e16a4eb9f400a2494cd826ad8dc03",
+      "size": 48285,
+      "osf_date_utc": "2026-12-05T19:32:06",
+      "osf_id": "6b1466b6424dc5bbe216c153"
+    }
+  ]
+}
