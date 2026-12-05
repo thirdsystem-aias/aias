@@ -1,0 +1,18 @@
+{
+  "source": "v1.26-prereg-r1:osf/methodology/v1_26/prereg/PRE_REGISTRATION_v1_26.md",
+  "source_paragraph_sha256": "bc337bee0e47b2e369e9649636f2424fab0375f4446171a898565fe45c2a93f2",
+  "v1_32_paragraph_sha256": "45c4297aa17064b7ed2eba0335c10a64dfdf7fa4b32980ff1afda3239ce690c1",
+  "substitutions": [
+    {
+      "from": "This study re-acquires measurements",
+      "to": "This study re-analyses measurements"
+    },
+    {
+      "from": "this pre-registration is locked and deposited before any v1.26 call",
+      "to": "this pre-registration is locked and deposited before any v1.32 call or statistic"
+    }
+  ],
+  "em_dash_in_v1_32_paragraph": false,
+  "words_source": 419,
+  "words_v1_32": 421
+}

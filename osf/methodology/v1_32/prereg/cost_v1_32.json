@@ -1,0 +1,38 @@
+{
+  "phase": "v1.32 (proposed)",
+  "status": "DRAFT r0; arithmetic on cited figures only; no model call",
+  "archived_rescoring_usd": 0.0,
+  "per_window_usd": 0.004857473,
+  "added_windows": {
+    "t1": {
+      "n": 1,
+      "source": "osf/v42/ERRATUM_2026-11-25.md (branch v0.42, b3eb526), 'Earlier waves'"
+    },
+    "t2": {
+      "n": 0,
+      "source": "same note: none at t2 (v0.34)"
+    },
+    "t3": {
+      "n": 2,
+      "source": "same note: 2 at t3 (v0.41)"
+    },
+    "t4": {
+      "n": 30,
+      "source": "same note, table, search off: Paula's Choice 13 + 11, L'Oreal Paris 6"
+    },
+    "t5": {
+      "n": 32,
+      "source": "osf/v45/sensitivity/out/flips_t5_SQ.json at v0.45-scored (f6827c7), by_cell S0: 13 + 10 + 7 + 2"
+    }
+  },
+  "added_windows_total": 65,
+  "planning_batch_usd": 0.315736,
+  "planning_t5_share_usd": 0.155439,
+  "cap_usd": 2.0,
+  "pause_usd": 1.5,
+  "alternative_no_batch_usd": 0.0,
+  "inputs": {
+    "v1_15_spend_usd": 7.514511,
+    "v1_15_judged_windows": 1547
+  }
+}
