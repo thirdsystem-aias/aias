@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""score_v1_30.py: AIAS v1.30 scorer, DRAFT r2 (Note A, score-change split; Note B, transition tables).
+"""score_v1_30.py: AIAS v1.30 scorer, DRAFT r4 (Note A, score-change split; Note B, transition tables).
 
-Transcribes PRE_REGISTRATION_v1_30_DRAFT_r2.md. The prose is authoritative; a disagreement is a bug
+Transcribes PRE_REGISTRATION_v1_30_DRAFT_r4.md. The prose is authoritative; a disagreement is a bug
 to fix toward the prose. Section numbers below cite the draft.
 
 Exactness (section 3.5b): every rate, mean, change, effect and sum of squares is exact. Observed values
@@ -14,9 +14,12 @@ tests check the integer path against the Fraction path on synthetic data.
 Modes (exactly one):
   --gates-structure   real pinned files: G0, G5, G6, G7 and the structural part of G4. Reads no value
                       column (section 12): hashes, identifier columns, row counts and answer presence only.
-  --gates-values OUT  the blind gate-only pass (section 7, choice 12): builds the world (the locked v0.41
-                      loader and S-Q on t1-t3 included) and runs G0-G8; writes only pass or fail and
-                      mismatch counts, never a value; computes no statistic; writes nothing under outputs/.
+  --gates-values OUT --work DIR
+                      the blind gate-only pass (section 7, choice 12): builds the world (the locked v0.41
+                      loader and S-Q on t1-t3 included) in DIR, runs G0-G8 and writes only pass or fail and
+                      counts. On any failure it reports the stage and the exception's class, nothing else;
+                      the loader's stderr is never echoed; DIR (which must not exist) is removed afterwards
+                      and its removal is checked and recorded. No statistic; nothing under outputs/.
   --dry-run DIR       synthetic world (tests/make_synthetic_v1_30.py) through the whole path: build,
                       G0-G8, Note A, Note B, every sensitivity, 10,000 draws per pair; prints the runtime.
   --run               the one real run (section 9 step 5): refuses unless tag v1.30-prereg-r1 is on origin,
@@ -330,17 +333,23 @@ def materialize(src, root, sq=False):
     return root
 
 
+def _spawn(cmd, env):
+    return subprocess.run(cmd, env=env, capture_output=True, text=True)
+
+
 def run_helper(root, mode, out_json, extra=()):
-    """Run the v0.41 loader (or the v0.22 matcher for G8) inside a HOME shim whose 'aias' is `root`."""
-    shim = Path(tempfile.mkdtemp(prefix="v130_home_"))
+    """Run the v0.41 loader (or the v0.22 matcher for G8) inside a HOME shim whose 'aias' is `root`. The shim
+    sits beside out_json in the work folder. The helper's stderr is captured and never echoed, since the
+    locked loader's assertion messages carry per-model counts; only the exit code is reported."""
+    shim = Path(out_json).parent / f"home_shim_{Path(out_json).stem}"
+    shim.mkdir()
     (shim / "aias").symlink_to(root.resolve())
     env = dict(os.environ, HOME=str(shim), AIAS_ROOT=str(root.resolve()))
     env.pop("_V41_HOME_SHIM", None)
-    r = subprocess.run([sys.executable, str(HELPER), mode, str(out_json), *map(str, extra)],
-                       env=env, capture_output=True, text=True)
-    shutil.rmtree(shim, ignore_errors=True)
+    r = _spawn([sys.executable, str(HELPER), mode, str(out_json), *map(str, extra)], env)
+    shutil.rmtree(shim)
     if r.returncode != 0:
-        raise GateFailure(f"v0.41 loading path failed ({mode}): {r.stderr[-2000:]}")
+        raise GateFailure(f"v0.41 loading path failed ({mode}): exit code {r.returncode}")
     return json.loads(Path(out_json).read_text())
 
 
@@ -1666,10 +1675,35 @@ def run_gates(src, world, work):
 
 
 def gates_values(src, workdir):
-    """The blind gate-only pass (choice 12): the whole build on the real files, the value gates, and nothing
-    else; returns pass or fail and mismatch counts only."""
-    world = build_world(src, workdir)
-    return only_counts(run_gates(src, world, workdir))
+    """The blind gate-only pass (choice 12), stage by stage. Every exception, of any class, becomes its stage
+    and its class name; no message, traceback or value is kept. Returns counts and pass flags only."""
+    import warnings
+    out = {"stages_completed": [], "gates": {}, "stopped": None}
+    stage = "build"
+    try:
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            world = build_world(src, workdir)
+            out["stages_completed"].append("build")
+            fns = {"G0": src.g0, "G1": lambda: gate_g1(world), "G2": lambda: gate_g2(world),
+                   "G3": lambda: gate_g3(world), "G4": lambda: gate_g4(world), "G5": lambda: gate_g5(world),
+                   "G6": lambda: gate_g6(world), "G7": gate_g7, "G8": lambda: gate_g8(world, workdir)}
+            for g in ("G0", "G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8"):
+                stage = g
+                out["gates"][g] = only_counts({g: fns[g]()})[g]
+                out["stages_completed"].append(g)
+    except Exception as e:                                    # noqa: BLE001 (blind by design)
+        out["stopped"] = {"stage": stage, "error_class": type(e).__name__}
+    return out
+
+
+def remove_work(work):
+    """Remove a work folder and confirm that it is gone."""
+    try:
+        shutil.rmtree(work)
+    except Exception:                                         # noqa: BLE001
+        pass
+    return not Path(work).exists()
 
 
 def worktree_of_scorer():
@@ -1696,10 +1730,11 @@ def run_guard(repo):
             if not p.exists() or hashlib.sha256(p.read_bytes()).hexdigest() != want:
                 raise Refused(f"lock manifest: {rel.strip()} differs from the locked file")
     rel_study = STUDY.relative_to(wt)
-    d = git_out(wt, "diff", "--quiet", f"refs/tags/{PREREG_TAG}", "--", str(rel_study))
-    u = git_out(wt, "status", "--porcelain", "--untracked-files=all", "--", str(rel_study))
+    covered = [str(rel_study / "prereg"), str(rel_study / "scripts")]     # anchor/ and outputs*/ come later
+    d = git_out(wt, "diff", "--quiet", f"refs/tags/{PREREG_TAG}", "--", *covered)
+    u = git_out(wt, "status", "--porcelain", "--untracked-files=all", "--", *covered)
     if d.returncode != 0 or u.stdout.strip():
-        raise Refused(f"the study folder differs from tag {PREREG_TAG}")
+        raise Refused(f"prereg/ or scripts/ differs from tag {PREREG_TAG}")
     anc = ANCHOR / "osf_anchor_v1_30.json"
     if not anc.exists() or not json.loads(anc.read_text()).get("recorded"):
         raise Refused("external anchor not recorded (anchor/osf_anchor_v1_30.json)")
@@ -1708,7 +1743,7 @@ def run_guard(repo):
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="v1.30 scorer (DRAFT r2)")
+    ap = argparse.ArgumentParser(description="v1.30 scorer (DRAFT r4)")
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--gates-structure", metavar="OUT_JSON")
     g.add_argument("--gates-values", metavar="OUT_JSON")
@@ -1716,38 +1751,59 @@ def main(argv=None):
     g.add_argument("--run", action="store_true")
     ap.add_argument("--repo", default=str(REPO_DEFAULT))
     ap.add_argument("--n-draws", type=int, default=N_DRAWS, help="dry run only")
+    ap.add_argument("--work", metavar="DIR", help="work folder; required with --gates-values; must not exist")
     a = ap.parse_args(argv)
     repo = Path(a.repo)
     try:
         if a.gates_structure:
-            work = Path(tempfile.mkdtemp(prefix="v130_gates_"))
-            g = gates_structure(repo, a.gates_structure, work)
-            shutil.rmtree(work, ignore_errors=True)
+            work = Path(a.work) if a.work else Path(tempfile.mkdtemp(prefix="v130_gates_"))
+            work.mkdir(parents=True, exist_ok=True)
+            try:
+                g = gates_structure(repo, a.gates_structure, work)
+            finally:
+                if not remove_work(work):
+                    print(f"[v1.30] work folder not removed: {work}", file=sys.stderr)
             for k, v in g.items():
                 if isinstance(v, dict):
                     print(k, v.get("passed", v.get("status")), "mismatches:", v.get("mismatches", "-"))
             return 0 if all(v.get("passed", True) for v in g.values() if isinstance(v, dict)) else 2
         if a.gates_values:
-            work = Path(tempfile.mkdtemp(prefix="v130_gv_"))
+            if not a.work:
+                raise Refused("--gates-values needs --work DIR (a folder that does not exist yet)")
+            work = Path(a.work)
+            if work.exists():
+                raise Refused("--work DIR must not exist")
+            res = {"stages_completed": [], "gates": {}, "stopped": None}
             try:
-                g = gates_values(Source(repo), work)
+                work.mkdir(parents=True)
+                res = gates_values(Source(repo), work)
+            except BaseException as e:                       # noqa: BLE001 (blind by design)
+                res["stopped"] = {"stage": "setup", "error_class": type(e).__name__}
             finally:
-                shutil.rmtree(work, ignore_errors=True)
-            Path(a.gates_values).write_text(json.dumps(jsonable(g), indent=1) + "\n")
-            for k, v in g.items():
+                res["work_folder"] = str(work)
+                res["work_folder_removed"] = remove_work(work)
+            Path(a.gates_values).write_text(json.dumps(jsonable(res), indent=1) + "\n")
+            for k, v in res["gates"].items():
                 print(k, "pass" if v["passed"] else "FAIL", "mismatches:", v.get("mismatches"))
-            return 0 if all(v["passed"] for k, v in g.items() if k != "G8") else 2
+            if res["stopped"]:
+                print(f"stopped at stage {res['stopped']['stage']}: {res['stopped']['error_class']}")
+            print("work folder removed:", res["work_folder_removed"])
+            ok = (not res["stopped"] and res["work_folder_removed"]
+                  and all(v["passed"] for k, v in res["gates"].items() if k != "G8"))
+            return 0 if ok else 2
         if a.dry_run:
             sys.path.insert(0, str(HERE / "tests"))
             import make_synthetic_v1_30 as MS
             return MS.dry_run(Path(a.dry_run), repo, a.n_draws)
         run_guard(repo)
         src = Source(repo)
-        work = Path(tempfile.mkdtemp(prefix="v130_run_"))
+        work = Path(a.work) if a.work else Path(tempfile.mkdtemp(prefix="v130_run_"))
+        work.mkdir(parents=True, exist_ok=True)
         world = build_world(src, work)
         gates = run_gates(src, world, work)
         failed = [k for k, v in gates.items() if k != "G8" and not v["passed"]]
         if failed:                                            # nothing is written: the one run is not used up
+            remove_work(work)
             raise GateFailure(f"gates failed: {failed} (log a DEVIATIONS entry before any fix)")
         wt = worktree_of_scorer()
         OUTPUTS.mkdir(parents=True, exist_ok=True)
@@ -1759,6 +1815,8 @@ def main(argv=None):
         (OUTPUTS / "SCORED_ONCE_v1_30.json").write_text(json.dumps(rec, indent=1) + "\n")
         results = score_all(world, N_DRAWS, with_v32=gates["G8"]["passed"])
         write_outputs(results, world, OUTPUTS, gates)
+        if not remove_work(work):
+            print(f"[v1.30] work folder not removed: {work}", file=sys.stderr)
         return 0
     except Refused as e:
         print(f"[v1.30] refused: {e}", file=sys.stderr)

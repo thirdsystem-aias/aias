@@ -301,7 +301,10 @@ def dry_run(root, repo, n_draws=S.N_DRAWS):
     t["score"] = time.time()
     written = S.write_outputs(results, world, root / "outputs", gates) if results else []
     t["write"] = time.time()
-    gv = S.gates_values(src, root / "work_gv")                 # the blind gate-only pass, on synthetic files
+    gv_work = root / "work_gv"
+    gv_work.mkdir()
+    gv = S.gates_values(src, gv_work)                          # the blind gate-only pass, on synthetic files
+    gv["work_folder_removed"] = S.remove_work(gv_work)
     t["gates_values"] = time.time()
     rep = {"n_draws": n_draws, "gates_values_mode": gv, "gates": {k: {kk: vv for kk, vv in v.items() if kk != "_detail_counts_only"}
                                          for k, v in gates.items()},
@@ -313,7 +316,8 @@ def dry_run(root, repo, n_draws=S.N_DRAWS):
            "units": len(world["units"]), "contexts": list(results)}
     (root / "dry_run_v1_30.json").write_text(json.dumps(S.jsonable(rep), indent=1))
     print(json.dumps(S.jsonable(rep["seconds"])), "failed gates:", failed or "none")
-    gv_bad = [k for k, v in gv.items() if not v["passed"]]
+    gv_bad = ([gv["stopped"]] if gv["stopped"] else []) + [k for k, v in gv["gates"].items() if not v["passed"]] \
+        + ([] if gv["work_folder_removed"] else ["work folder"])
     return 0 if not failed and not gv_bad else 2
 
 

@@ -408,25 +408,31 @@ def run_writes_nothing_when_a_gate_fails():
 
 
 @test
-def guard_checks_lock_manifest_and_tag():
+def guard_on_a_real_git_repo():
+    """R44 recheck R1: the anchor record and outputs_attempt folders come after the tag; the guard must pass
+    them and still refuse a change under prereg/ or scripts/. A real repository with a bare origin."""
+    import hashlib
+    import subprocess as sp
     with tempfile.TemporaryDirectory() as d:
-        wt = Path(d)
+        d = Path(d)
+        origin, wt = d / "origin.git", d / "wt"
+        g = ["git", "-c", "commit.gpgsign=false", "-c", "tag.gpgsign=false", "-c", "core.hooksPath=/dev/null",
+             "-c", "user.email=t@example.invalid", "-c", "user.name=t"]
+        sp.run(["git", "init", "-q", "--bare", str(origin)], check=True)
+        sp.run(["git", "init", "-q", str(wt)], check=True)
         study = wt / "osf/methodology/v1_30"
         (study / "prereg").mkdir(parents=True)
-        f = study / "prereg/x.md"
-        f.write_text("locked")
-        man = study / "prereg/LOCK_MANIFEST_v1_30.sha256"
-
-        def git_fake(repo, *args):
-            if args[0] == "ls-remote":
-                return mock.Mock(returncode=0, stdout=f"abc\trefs/tags/{S.PREREG_TAG}\n")
-            if args[0] == "diff":
-                return mock.Mock(returncode=state["diff"], stdout="")
-            return mock.Mock(returncode=0, stdout="")
-        state = {"diff": 0}
-        patches = [mock.patch.object(S, "git_out", side_effect=git_fake),
-                   mock.patch.object(S.np, "__version__", S.NUMPY_PIN),
-                   mock.patch.object(S, "worktree_of_scorer", return_value=wt),
+        (study / "scripts").mkdir()
+        (study / "prereg/x.md").write_text("locked")
+        (study / "scripts/y.py").write_text("code")
+        (study / "prereg/LOCK_MANIFEST_v1_30.sha256").write_text(
+            hashlib.sha256(b"locked").hexdigest() + "  osf/methodology/v1_30/prereg/x.md\n")
+        for cmd in (["add", "-A"], ["commit", "-q", "-m", "lock"], ["tag", S.PREREG_TAG],
+                    ["remote", "add", "origin", str(origin)], ["push", "-q", "origin", f"refs/tags/{S.PREREG_TAG}"]):
+            sp.run(g + ["-C", str(wt)] + cmd, check=True, capture_output=True)
+        (study / "anchor").mkdir()
+        (study / "anchor/osf_anchor_v1_30.json").write_text(json.dumps({"recorded": True}))   # after the tag
+        patches = [mock.patch.object(S, "worktree_of_scorer", return_value=wt),
                    mock.patch.object(S, "PREREG", study / "prereg"), mock.patch.object(S, "STUDY", study),
                    mock.patch.object(S, "ANCHOR", study / "anchor"), mock.patch.object(S, "OUTPUTS", study / "outputs")]
         for p_ in patches:
@@ -438,25 +444,147 @@ def guard_checks_lock_manifest_and_tag():
                     return False
                 except S.Refused as e:
                     return word in str(e)
-            assert refused("lock manifest missing")
-            man.write_text("0" * 64 + "  osf/methodology/v1_30/prereg/x.md\n")
-            assert refused("differs from the locked file")
-            import hashlib
-            man.write_text(hashlib.sha256(b"locked").hexdigest() + "  osf/methodology/v1_30/prereg/x.md\n")
-            state["diff"] = 1
-            assert refused("differs from tag")
-            state["diff"] = 0
-            assert refused("anchor")
-            (study / "anchor").mkdir()
-            (study / "anchor/osf_anchor_v1_30.json").write_text(json.dumps({"recorded": True}))
+            S.run_guard(wt)                                    # untracked anchor record: passes
+            sp.run(g + ["-C", str(wt), "add", "-A"], check=True)
+            sp.run(g + ["-C", str(wt), "commit", "-q", "-m", "anchor"], check=True)
+            S.run_guard(wt)                                    # anchor committed after the tag: passes
+            (study / "outputs_attempt1").mkdir()
+            (study / "outputs_attempt1/SCORED_ONCE_v1_30.json").write_text("{}")
+            S.run_guard(wt)                                    # an attempt folder (section 17): passes
+            (study / "scripts/y.py").write_text("changed")
+            assert refused("differs from tag")                 # tracked change under scripts/
+            (study / "scripts/y.py").write_text("code")
+            (study / "scripts/new.py").write_text("x")
+            assert refused("differs from tag")                 # untracked file under scripts/
+            (study / "scripts/new.py").unlink()
+            (study / "prereg/x.md").write_text("changed")
+            assert refused("lock manifest")                    # a locked file changed
+            (study / "prereg/x.md").write_text("locked")
             (study / "outputs").mkdir()
             (study / "outputs/SCORED_ONCE_v1_30.json").write_text("{}")
             assert refused("exactly once")
-            (study / "outputs/SCORED_ONCE_v1_30.json").unlink()
-            S.run_guard(wt)                                      # everything in place: no refusal
         finally:
             for p_ in patches:
                 p_.stop()
+
+
+_SYN = {}
+
+
+def synthetic_files():
+    """The dry run's synthetic world on disk, made once per test session."""
+    if not _SYN:
+        sys.path.insert(0, str(HERE))
+        import make_synthetic_v1_30 as MS
+        root = Path(tempfile.mkdtemp(prefix="v130_syn_"))
+        ov, _ = MS.make(root, S.REPO_DEFAULT)
+        _SYN.update(root=root, ov=ov)
+    return _SYN["root"], dict(_SYN["ov"])
+
+
+def run_gate_only(ov, secret=None, spawn=None, rmtree=None):
+    """main(['--gates-values', ...]) on synthetic files; returns (code, stdout, stderr, json text, work)."""
+    import contextlib
+    root, _ = synthetic_files()
+    d = Path(tempfile.mkdtemp(prefix="v130_gv_test_", dir=root))
+    out, work = d / "gv.json", d / "work"
+    so, se = io.StringIO(), io.StringIO()
+    real_source = S.Source
+    patches = [mock.patch.object(S, "Source", lambda repo: real_source(repo, overrides=ov))]
+    if spawn:
+        patches.append(mock.patch.object(S, "_spawn", spawn))
+    if rmtree:
+        patches.append(mock.patch.object(S.shutil, "rmtree", rmtree))
+    for p_ in patches:
+        p_.start()
+    try:
+        with contextlib.redirect_stdout(so), contextlib.redirect_stderr(se):
+            code = S.main(["--gates-values", str(out), "--work", str(work)])
+    finally:
+        for p_ in patches:
+            p_.stop()
+    return code, so.getvalue(), se.getvalue(), out.read_text(), work
+
+
+def leaked(secret, *texts, work=None):
+    if any(secret in t for t in texts):
+        return True
+    if work is not None and work.exists():
+        return any(secret in f.read_text(errors="ignore") for f in work.rglob("*") if f.is_file())
+    return False
+
+
+@test
+def gate_only_passes_blind_on_synthetic_files():
+    _, ov = synthetic_files()
+    code, so, se, js, work = run_gate_only(ov)
+    res = json.loads(js)
+    assert code == 0 and res["stopped"] is None and res["work_folder_removed"] and not work.exists()
+    assert set(res["gates"]) == {f"G{i}" for i in range(9)}
+    allowed = set(S.GATE_KEYS) | {"per_wave_pass"}
+    assert all(set(v) <= allowed for v in res["gates"].values())
+
+
+@test
+def gate_only_blind_when_the_loader_fails():
+    _, ov = synthetic_files()
+    secret = "bad counts [3, 1, 4, 1, 5, 9]"
+    spawn = lambda cmd, env: mock.Mock(returncode=1, stdout="", stderr=f"AssertionError: v0.20/Brand X: {secret}")
+    code, so, se, js, work = run_gate_only(ov, spawn=spawn)
+    res = json.loads(js)
+    assert code == 2 and res["stopped"] == {"stage": "build", "error_class": "GateFailure"}
+    assert not leaked(secret, so, se, js, work=work) and not leaked("Brand X", so, se, js) and not work.exists()
+
+
+def patched_copy(ov, label, edit):
+    root, _ = synthetic_files()
+    src = Path(ov[label])
+    dst = root / f"patched_{label}{src.suffix}"
+    dst.write_text(edit(src.read_text(encoding="utf-8")), encoding="utf-8")
+    ov = dict(ov)
+    ov[label] = str(dst)
+    return ov
+
+
+@test
+def gate_only_blind_on_a_malformed_count():
+    _, ov = synthetic_files()
+    def edit(t):
+        lines = t.splitlines()
+        cells = lines[1].split(",")
+        cells[-1] = "SECRET4242"                               # the `mentioned` cell
+        lines[1] = ",".join(cells)
+        return "\n".join(lines) + "\n"
+    ov2 = patched_copy(ov, "t4_coded_published_v20", edit)
+    code, so, se, js, work = run_gate_only(ov2)
+    res = json.loads(js)
+    assert code == 2 and res["stopped"] == {"stage": "build", "error_class": "ValueError"}
+    assert not leaked("SECRET4242", so, se, js, work=work) and not work.exists()
+
+
+@test
+def gate_only_blind_on_a_malformed_recognition_count():
+    _, ov = synthetic_files()
+    def edit(t):
+        lines = t.splitlines()
+        lines[1] = lines[1].rsplit(",", 1)[0] + ",SECRET77"        # the C_P cell of the first row
+        return "\n".join(lines) + "\n"
+    ov2 = patched_copy(ov, "t1_t3_three_wave_table", edit)
+    code, so, se, js, work = run_gate_only(ov2)
+    res = json.loads(js)
+    assert code == 2 and res["stopped"] == {"stage": "G1", "error_class": "ValueError"}
+    assert not leaked("SECRET77", so, se, js, work=work) and not work.exists()
+
+
+@test
+def gate_only_reports_a_work_folder_left_behind():
+    import shutil as real_shutil
+    _, ov = synthetic_files()
+    keep = real_shutil.rmtree
+    code, so, se, js, work = run_gate_only(ov, rmtree=lambda p, *a, **k: None)
+    res = json.loads(js)
+    assert code == 2 and res["work_folder_removed"] is False and work.exists()
+    keep(work)
 
 
 def main():
