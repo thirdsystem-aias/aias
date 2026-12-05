@@ -1,0 +1,78 @@
+{
+ "status": "done",
+ "plan": {
+  "judge": "claude-sonnet-5-5",
+  "judge_settings": "t5's (code_t5_v0_45.SuccessorJudgeClient): no temperature, thinking between_tools, effort low, max_tokens 10",
+  "recognition_judge_calls_planned": 120,
+  "per_model": {
+   "claude-opus-4-5": 24,
+   "gpt-4o": 24,
+   "gpt-4o-mini": 24,
+   "gemini-2.5-flash": 24,
+   "gemini-2.5-flash-lite": 24
+  },
+  "expected_section_7": 120,
+  "matches_section_7": true,
+  "alias_resolution_probe_calls": 1,
+  "elaboration_requests_sent": 0,
+  "elaboration_requests_possible_not_sent": 30,
+  "cost_estimate_usd": 0.34759,
+  "cost_rule": "120 x $0.0028966 (section 7)",
+  "spend_before_coding_usd": 1.99430455,
+  "guard_state_before": "running",
+  "spend_after_estimate_usd": 2.34189655,
+  "pause_usd": 5.0,
+  "hard_stop_usd": 10.0,
+  "network_calls_made_by_dry_run": 0
+ },
+ "data_dir": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data",
+ "pins": {
+  "osf/v41/scripts/v41_code_t3.py": "448dc1404df4eb019ea1038c32b3a8c48bffbc8ab4a18e6f8d3080e7adfe3f88",
+  "osf/v41/scripts/run_acquisition_v41.py": "c6b07e5bff76e13ec3d3f3fc6c2dfbcec5b26cf914a0c72cac8f1bdc2ba4fb7b",
+  "osf/v41/scripts/v41_provenance.py": "6a311141f7c246ae719b04ea1da64746bb6a7080f47127abfa3fda206e5f0eb1",
+  "osf/v45/scripts/code_t5_v0_45.py": "4c54fc890b138faa179c70bf9ff6f32b29b4542f34963a4a37da068236b80301",
+  "osf/v42/scripts/code_t4_v0_42.py": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+  "scripts/score_v0_23.py": "ee348a97e670ef0b602f216c6de72b3a648799ed1723b95c59a7e1b680f79d6e",
+  "osf/v19/acquire_v0_19.py": "fe95dfed8a791e2e586bb3ecf2e4f2b2a7f1ea3d0727c258bec3c852d128ef44",
+  "osf/v48/scripts/guard_v48.py": "1e27ab8188ca8d55908ad32e728ada0e06ba39538fc25e1b3e396d9586e01151",
+  "osf/v48/scripts/v48_provenance.py": "268535cb73fa84b7e33209392e451b9ca60447478d9193d68270ef34a7394f91",
+  "osf/v48/scripts/run_acquisition_v48.py": "b2afacaeeccbf514fb98a64fc132ef49d2df8164f2990b98d032e9a4de888ba0"
+ },
+ "wrapper_sha256": "2f08038babfeee7da2dcecd55a37fa864ff6a8ec8e948d5278020f1c3cf51455",
+ "python": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+ "requests": {
+  "probe_sent": 1,
+  "recognition_sent": 120,
+  "elaboration_not_sent": 29
+ },
+ "probe_returned_model": "claude-sonnet-5-5",
+ "spend_after_usd": 2.34924255,
+ "coding_spend_usd": 0.354938,
+ "guard_state_after": "running",
+ "blocked_calls": 0,
+ "outputs_sha256": {
+  "v19/phase_a_results.csv": "7a05728c3c320b71f95dff292f9c3329e6ccb1c38c0f42b4c9fc4163195f6cdb",
+  "v19/phase_b_results.csv": "a1e95229806153c4a7acc13e94a80f50db5e75afc0e34a1e151d26f842f6e549",
+  "v23/v23_phase_a_scored.json": "585be96ac369c4960cf7fdc6b52e10064b21624b31aba22e90e9106f11b9e5a6",
+  "v23/v23_phase_b_scored.json": "9835def48111da2b60c0e32b5cdeed489d6f97a739b048ace5e5f35b0d1a7458"
+ },
+ "r_levels_by_model": {
+  "claude-opus-4-5": {
+   "R3": 24
+  },
+  "gpt-4o": {
+   "R3": 24
+  },
+  "gpt-4o-mini": {
+   "R3": 23,
+   "R2": 1
+  },
+  "gemini-2.5-flash": {
+   "R3": 24
+  },
+  "gemini-2.5-flash-lite": {
+   "R3": 17,
+   "R2": 7
+  }
+ }
+}

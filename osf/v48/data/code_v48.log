@@ -1,0 +1,248 @@
+/Users/pablou/aias/_worktrees/option-b-kit/osf/v48/scripts/run_acquisition_v48.py:179: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as gga
+  wrapped: anthropic, openai, google.generativeai, google.genai (guard + provenance)
+[v19] parse-phase-a ...
+Wrote 80 Phase A result rows to /Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v19/phase_a_results.csv
+[v19] parse-phase-b ...
+Wrote 480 Phase B result rows to /Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v19/phase_b_results.csv
+  (150 mentions across 480 brand × frame × model observations)
+[v19] coded -> /Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v19/phase_{a,b}_results.csv
+[v23] locked recognition judge alias: claude-sonnet-4-5
+[v23] judge resolves -> claude-sonnet-5-5
+  patched: anthropic Messages.create
+  patched: openai Completions.create
+  patched: google.generativeai GenerativeModel.generate_content
+  patched: google.genai Models.generate_content
+[v23] score_phase_b (deterministic brand mentions; no LLM) ...
+
+  Phase B: 30 records to score
+    Scoring: [1/30] EA-1 → M1 — 5 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/5
+    Scoring: [2/30] EA-1 → M3 — 5 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/5
+    Scoring: [3/30] EA-1 → M4 — 3 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/3
+    Scoring: [4/30] EA-1 → M5 — 4 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/4
+    Scoring: [5/30] EA-1 → M6 — 3 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/3
+    Scoring: [6/30] EA-2 → M1 — 3 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/3
+    Scoring: [7/30] EA-2 → M3 — 2 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/2
+    Scoring: [8/30] EA-2 → M4 — 1 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/1
+    Scoring: [9/30] EA-2 → M5 — 4 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/4
+    Scoring: [10/30] EA-2 → M6 — 1 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/1
+    Scoring: [11/30] EA-3 → M1 — 6 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/6
+    Scoring: [12/30] EA-3 → M3 — 8 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/8
+    Scoring: [13/30] EA-3 → M4 — 7 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/7
+    Scoring: [14/30] EA-3 → M5 — 5 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/5
+    Scoring: [15/30] EA-3 → M6 — 7 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/7
+    Scoring: [16/30] CC-1 → M1 — 2 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/2
+    Scoring: [17/30] CC-1 → M3 — 1 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/1
+    Scoring: [18/30] CC-1 → M4 — 0 brands mentioned
+      Elaborations: 0/0
+    Scoring: [19/30] CC-1 → M5 — 2 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/2
+    Scoring: [20/30] CC-1 → M6 — 5 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/5
+    Scoring: [21/30] CC-2 → M1 — 2 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/2
+    Scoring: [22/30] CC-2 → M3 — 5 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/5
+    Scoring: [23/30] CC-2 → M4 — 5 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/5
+    Scoring: [24/30] CC-2 → M5 — 4 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/4
+    Scoring: [25/30] CC-2 → M6 — 1 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/1
+    Scoring: [26/30] CC-3 → M1 — 1 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/1
+    Scoring: [27/30] CC-3 → M3 — 3 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/3
+    Scoring: [28/30] CC-3 → M4 — 2 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/2
+    Scoring: [29/30] CC-3 → M5 — 4 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/4
+    Scoring: [30/30] CC-3 → M6 — 1 brands mentioned
+      Elaboration judge error: v0.48 section 10(ii): only the v0.23 open answers go to the judge; not sent
+      Elaborations: 0/1
+
+  Phase B scoring complete: 102 total brand mentions across 30 responses
+[v23] score_phase_a (LLM recognition judge -> r_level) ...
+
+  Phase A: 120 records to score
+    Scoring: [1/120] S01 Johnnie Walker → M1 → R3
+    Scoring: [2/120] S01 Johnnie Walker → M3 → R3
+    Scoring: [3/120] S01 Johnnie Walker → M4 → R3
+    Scoring: [4/120] S01 Johnnie Walker → M5 → R3
+    Scoring: [5/120] S01 Johnnie Walker → M6 → R3
+    Scoring: [6/120] S02 Hennessy → M1 → R3
+    Scoring: [7/120] S02 Hennessy → M3 → R3
+    Scoring: [8/120] S02 Hennessy → M4 → R3
+    Scoring: [9/120] S02 Hennessy → M5 → R3
+    Scoring: [10/120] S02 Hennessy → M6 → R2
+    Scoring: [11/120] S03 Jack Daniel's → M1 → R3
+    Scoring: [12/120] S03 Jack Daniel's → M3 → R3
+    Scoring: [13/120] S03 Jack Daniel's → M4 → R3
+    Scoring: [14/120] S03 Jack Daniel's → M5 → R3
+    Scoring: [15/120] S03 Jack Daniel's → M6 → R3
+    Scoring: [16/120] S04 Patrón → M1 → R3
+    Scoring: [17/120] S04 Patrón → M3 → R3
+    Scoring: [18/120] S04 Patrón → M4 → R3
+    Scoring: [19/120] S04 Patrón → M5 → R3
+    Scoring: [20/120] S04 Patrón → M6 → R3
+    Scoring: [21/120] S05 Grey Goose → M1 → R3
+    Scoring: [22/120] S05 Grey Goose → M3 → R3
+    Scoring: [23/120] S05 Grey Goose → M4 → R3
+    Scoring: [24/120] S05 Grey Goose → M5 → R3
+    ✓ Checkpoint: 24/120
+    Scoring: [25/120] S05 Grey Goose → M6 → R3
+    Scoring: [26/120] S06 Bacardi → M1 → R3
+    Scoring: [27/120] S06 Bacardi → M3 → R3
+    Scoring: [28/120] S06 Bacardi → M4 → R3
+    Scoring: [29/120] S06 Bacardi → M5 → R3
+    Scoring: [30/120] S06 Bacardi → M6 → R3
+    Scoring: [31/120] S07 Bombay Sapphire → M1 → R3
+    Scoring: [32/120] S07 Bombay Sapphire → M3 → R3
+    Scoring: [33/120] S07 Bombay Sapphire → M4 → R3
+    Scoring: [34/120] S07 Bombay Sapphire → M5 → R3
+    Scoring: [35/120] S07 Bombay Sapphire → M6 → R3
+    Scoring: [36/120] S08 Jameson → M1 → R3
+    Scoring: [37/120] S08 Jameson → M3 → R3
+    Scoring: [38/120] S08 Jameson → M4 → R3
+    Scoring: [39/120] S08 Jameson → M5 → R3
+    Scoring: [40/120] S08 Jameson → M6 → R2
+    Scoring: [41/120] S09 Lagavulin → M1 → R3
+    Scoring: [42/120] S09 Lagavulin → M3 → R3
+    Scoring: [43/120] S09 Lagavulin → M4 → R3
+    Scoring: [44/120] S09 Lagavulin → M5 → R3
+    Scoring: [45/120] S09 Lagavulin → M6 → R2
+    Scoring: [46/120] S10 Clase Azul → M1 → R3
+    Scoring: [47/120] S10 Clase Azul → M3 → R3
+    Scoring: [48/120] S10 Clase Azul → M4 → R3
+    ✓ Checkpoint: 48/120
+    Scoring: [49/120] S10 Clase Azul → M5 → R3
+    Scoring: [50/120] S10 Clase Azul → M6 → R2
+    Scoring: [51/120] S11 Hendrick's → M1 → R3
+    Scoring: [52/120] S11 Hendrick's → M3 → R3
+    Scoring: [53/120] S11 Hendrick's → M4 → R3
+    Scoring: [54/120] S11 Hendrick's → M5 → R3
+    Scoring: [55/120] S11 Hendrick's → M6 → R3
+    Scoring: [56/120] S12 Woodford Reserve → M1 → R3
+    Scoring: [57/120] S12 Woodford Reserve → M3 → R3
+    Scoring: [58/120] S12 Woodford Reserve → M4 → R3
+    Scoring: [59/120] S12 Woodford Reserve → M5 → R3
+    Scoring: [60/120] S12 Woodford Reserve → M6 → R3
+    Scoring: [61/120] S13 Monkey 47 → M1 → R3
+    Scoring: [62/120] S13 Monkey 47 → M3 → R3
+    Scoring: [63/120] S13 Monkey 47 → M4 → R3
+    Scoring: [64/120] S13 Monkey 47 → M5 → R3
+    Scoring: [65/120] S13 Monkey 47 → M6 → R3
+    Scoring: [66/120] S14 The Balvenie → M1 → R3
+    Scoring: [67/120] S14 The Balvenie → M3 → R3
+    Scoring: [68/120] S14 The Balvenie → M4 → R3
+    Scoring: [69/120] S14 The Balvenie → M5 → R3
+    Scoring: [70/120] S14 The Balvenie → M6 → R3
+    Scoring: [71/120] S15 Rémy Martin → M1 → R3
+    Scoring: [72/120] S15 Rémy Martin → M3 → R3
+    ✓ Checkpoint: 72/120
+    Scoring: [73/120] S15 Rémy Martin → M4 → R3
+    Scoring: [74/120] S15 Rémy Martin → M5 → R3
+    Scoring: [75/120] S15 Rémy Martin → M6 → R3
+    Scoring: [76/120] S16 Casamigos → M1 → R3
+    Scoring: [77/120] S16 Casamigos → M3 → R3
+    Scoring: [78/120] S16 Casamigos → M4 → R3
+    Scoring: [79/120] S16 Casamigos → M5 → R3
+    Scoring: [80/120] S16 Casamigos → M6 → R3
+    Scoring: [81/120] S17 Fortaleza → M1 → R3
+    Scoring: [82/120] S17 Fortaleza → M3 → R3
+    Scoring: [83/120] S17 Fortaleza → M4 → R3
+    Scoring: [84/120] S17 Fortaleza → M5 → R3
+    Scoring: [85/120] S17 Fortaleza → M6 → R2
+    Scoring: [86/120] S18 Compass Box → M1 → R3
+    Scoring: [87/120] S18 Compass Box → M3 → R3
+    Scoring: [88/120] S18 Compass Box → M4 → R3
+    Scoring: [89/120] S18 Compass Box → M5 → R3
+    Scoring: [90/120] S18 Compass Box → M6 → R2
+    Scoring: [91/120] S19 Nikka → M1 → R3
+    Scoring: [92/120] S19 Nikka → M3 → R3
+    Scoring: [93/120] S19 Nikka → M4 → R3
+    Scoring: [94/120] S19 Nikka → M5 → R3
+    Scoring: [95/120] S19 Nikka → M6 → R3
+    Scoring: [96/120] S20 Del Maguey → M1 → R3
+    ✓ Checkpoint: 96/120
+    Scoring: [97/120] S20 Del Maguey → M3 → R3
+    Scoring: [98/120] S20 Del Maguey → M4 → R3
+    Scoring: [99/120] S20 Del Maguey → M5 → R3
+    Scoring: [100/120] S20 Del Maguey → M6 → R3
+    Scoring: [101/120] S21 Fernet-Branca → M1 → R3
+    Scoring: [102/120] S21 Fernet-Branca → M3 → R3
+    Scoring: [103/120] S21 Fernet-Branca → M4 → R3
+    Scoring: [104/120] S21 Fernet-Branca → M5 → R3
+    Scoring: [105/120] S21 Fernet-Branca → M6 → R3
+    Scoring: [106/120] S22 Redbreast → M1 → R3
+    Scoring: [107/120] S22 Redbreast → M3 → R3
+    Scoring: [108/120] S22 Redbreast → M4 → R3
+    Scoring: [109/120] S22 Redbreast → M5 → R3
+    Scoring: [110/120] S22 Redbreast → M6 → R3
+    Scoring: [111/120] S23 St. George Spirits → M1 → R3
+    Scoring: [112/120] S23 St. George Spirits → M3 → R3
+    Scoring: [113/120] S23 St. George Spirits → M4 → R3
+    Scoring: [114/120] S23 St. George Spirits → M5 → R3
+    Scoring: [115/120] S23 St. George Spirits → M6 → R2
+    Scoring: [116/120] S24 Mezcal Vago → M1 → R3
+    Scoring: [117/120] S24 Mezcal Vago → M3 → R3
+    Scoring: [118/120] S24 Mezcal Vago → M4 → R2
+    Scoring: [119/120] S24 Mezcal Vago → M5 → R3
+    Scoring: [120/120] S24 Mezcal Vago → M6 → R3
+    ✓ Checkpoint: 120/120
+
+  Phase A scoring complete: {'R3': 112, 'R2': 8}
+[v23] coded -> /Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/v23/v23_phase_{a,b}_scored.json (judge calls in the sidecar, phase=A_judge)
+code_v48: done; requests {'probe_sent': 1, 'recognition_sent': 120, 'elaboration_not_sent': 29}; coding spend $0.354938; record -> /Users/pablou/aias/_worktrees/option-b-kit/osf/v48/data/coding/coding_record_v48.json
