@@ -1,6 +1,6 @@
 # AIAS v1.33 (proposed): DEVIATIONS
 
-Sentiment Paper B, tone types: does co-mention tone have a typology of its own (Full study list #24). Pre-registration `prereg/PRE_REGISTRATION_v1_33_DRAFT_r0.md` (DRAFT r0, not locked). Entries are appended, never edited; each says whether it was written before (ex ante) or after any v1.33 statistic existed on real data.
+Sentiment Paper B, tone types: does co-mention tone have a typology of its own (Full study list #24). Pre-registration `prereg/PRE_REGISTRATION_v1_33_DRAFT_r2.md` (DRAFT r2, not locked; drafts r0 and r1 beside it; at the lock this line names the locked file). Entries are appended, never edited; each says whether it was written before (ex ante) or after any v1.33 statistic existed on real data.
 
 ## Entry 0 (ex ante; DRAFT r0, written Sat 2026-12-05 from 09:13 CST, clock read; completed and dated at the lock)
 
@@ -30,3 +30,15 @@ Sentiment Paper B, tone types: does co-mention tone have a typology of its own (
 **Part G (r1), v1.32's batch.** v1.32's draft r1b (`af497d0`) plans its batch on "the 65 added windows plus the 60-window judge-run check" (as R46 quotes it). This study needs only the 62 added windows at t4 and t5 and enters them only through v1.32's frozen record, pinned here before this study scores. At the lock this part records whether the batch is planned and that the pinning rule is in both studies' DEVIATIONS.
 
 **Part H (r1), the kit.** At r1 the scorer holds the channel map, per-channel TONE through v1.21's functions, the weighted lean, both nulls, the structure arm with v1.19's tier function, and the r1 rules; still to write are listed in pre-registration §14.1 item 5. If they aren't written before the lock, the manifest holds the r1 kit and the rest is written after the lock against synthetic data only, tested, and logged in an entry before v1.21's Stage C; the locked text governs wherever code and text differ.
+
+**r2 additions to Entry 0 (ex ante; DRAFT r2, written Sat 2026-12-05 from 10:50 CST, clock read; the r0 and r1 text above is kept as written, except this file's header line, which names the current draft, R46's recheck, nit c).**
+
+**Part A (r2), state of the data.** Not re-checked on disk at r2: nothing in r2 needed a v1.21 output, and none was looked for. The lock re-checks it (file listing only) and records it below.
+
+**Part C (r2), what was read.** As listed in pre-registration §12 ("Read at r2"). Data read at r2, structure only: S-CAP5's oracle read the columns `set`, `wave`, `brand`, `unit_id`, `model` and `judged` of v1.15's t4 unit table (streamed with `git show` from `e50a8d1`, SHA-256 checked) and wrote counts only (Sat 11:00:41 CST); the rerun of the no-lean worlds N0 read the simulation's columns of that table (`set`, `brand`, `answer_id`, `frame`, `judged`). v1.21's six synthetic test fixtures were read whole by `dryrun/build_expected_v1_33.py`. The code written between r1 and r2, parked uncommitted in the lane folder (`r1205_ctl_C11/parked_kit_WIP/`), read v1.21's scorer source, the keys, column headers and types of v1.21's synthetic dry-run outputs, and the distinct (set, category, wave, block) counts of v1.15's t4 unit table (Sat 10:38 CST); it ran on synthetic fixtures only.
+
+**Part E (r2), checks run before the lock.** S-CAP5's oracle passed: v1.11's `cap_windows` (`scripts/score_v1_11.py`, blob `5e46e863`) on the 1,644 F-block windows of v1.15's t4 unit table keeps exactly the 1,547 that the table marks judged. The expected-output record `dryrun/expected_v1_33.json` was built on v1.21's six synthetic fixtures with the r2 scorer (Sat 11:00 CST; SHA-256 in pre-registration §15). The r2 scorer passes the 21 tests.
+
+**Part F (r2), what changed in the rules.** No band, floor, seed, null or statistic changed at r2. r2 wrote down in advance the algorithms R46's recheck found open (S-SPLIT, S-CAP5, the added windows' frames, the bootstrap, R_X's draw order), added gate PG1b and the conditions on the code written after the lock, made the structure reading a description by default (Q9, with r1's cell one word away), and replaced the 0.32 figure with R_T's 95th percentile in the no-lean worlds N0 (0.414), from a rerun of the committed simulation (R_T only). All of it rests on synthetic worlds, v1.21's synthetic fixtures and structure counts; no TONE value exists.
+
+**Part I (r2), the lock's fill-ins.** Pablo's explicit ok for the early lock (choice 3): [PABLO_OK_LOCK]. Q9 setting at the lock: [Q9_SETTING_AT_LOCK]. The lock completes Entry 0 below this part.

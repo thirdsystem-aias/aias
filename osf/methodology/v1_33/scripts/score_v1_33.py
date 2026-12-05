@@ -32,7 +32,7 @@ for p in (ROOT / "scripts", ROOT / "osf/methodology/v1_21/scripts"):
 import score_v1_10 as V    # noqa: E402  v1.10's locked correlation machinery (pinned below)
 
 PHASE_ID = "v1.33"
-STATUS = "DRAFT r1 kit (not locked)"
+STATUS = "kit of the v1.33 pre-registration (frozen at its lock)"
 CHANNEL_MAP_FILE = ROOT / V133 / "prereg/channel_map_v1_33.json"
 V110_SHA256 = "651cb8c240e914e2a82f9b31aa5e46eb5d9d61dbb7a8b4d7072b91d2997975a5"   # as v1.21's CODE_PINS
 V121_SCORER_SHA256 = "2792f429952f5db78475bb1b8079ca397bd4e8381daee7ebbd3151fe4394c3e4"  # LOCK_MANIFEST_v1_21
@@ -703,4 +703,4 @@ def study_verdict(v121_gate: str, pablo_decision_to_run: bool, inputs_ok: bool, 
 
 
 if __name__ == "__main__":
-    print(f"{PHASE_ID} {STATUS}: no --run at r0; see the pre-registration, section 14.1.")
+    print(f"{PHASE_ID} {STATUS}: this file has no --run; scripts/run_v1_33.py, written after the lock as new files (pre-registration sections 6 and 13), runs the study.")
