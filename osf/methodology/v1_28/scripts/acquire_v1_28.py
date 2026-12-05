@@ -47,8 +47,9 @@ RUNS = (1, 2, 3)
 PRICES = {"claude-fable-5-2": (8.0, 40.0), "gpt-6-astra": (10.0, 50.0), "gemini-4-argon": (4.0, 20.0)}  # read 2026-12-03
 MAX_TOKENS, WORST_IN = 16384, 200
 CAP, PAUSE_AT = 100.0, 80.0
-WINDOWS = [(datetime(2026, 12, 14, 6, 0, tzinfo=timezone.utc), datetime(2026, 12, 19, 5, 59, 59, tzinfo=timezone.utc)),
-           (datetime(2027, 1, 4, 6, 0, tzinfo=timezone.utc), datetime(2027, 1, 9, 5, 59, 59, tzinfo=timezone.utc))]
+# Option A at the lock (Pablo's ok): both windows close before Google routes gemini-4-argon to gemini-4-carbon (Dec 15)
+WINDOWS = [(datetime(2026, 12, 6, 6, 0, tzinfo=timezone.utc), datetime(2026, 12, 9, 5, 59, 59, tzinfo=timezone.utc)),
+           (datetime(2026, 12, 10, 6, 0, tzinfo=timezone.utc), datetime(2026, 12, 14, 5, 59, 59, tzinfo=timezone.utc))]
 T6 = (datetime(2027, 2, 12, tzinfo=timezone.utc), datetime(2027, 2, 16, tzinfo=timezone.utc))   # [Feb 12 00:00, Feb 16 00:00) UTC: the days Feb 12 to 15
 SPAN = timedelta(hours=72)
 PAID = re.compile(r"acquire_v[0-9][0-9_.]*\.py\b.*--collect")
@@ -347,7 +348,7 @@ def test_collect():
     probes = load_probes()
     specs = build_specs(probes)
     sha = sha256(PROBES)
-    t0 = datetime(2026, 12, 14, 7, 0, tzinfo=timezone.utc)
+    t0 = datetime(2026, 12, 6, 7, 0, tzinfo=timezone.utc)
 
     def fakes(out_tokens=400, served=None, empty_first=()):
         seen = set()
@@ -424,7 +425,7 @@ def test_collect():
 
     def late():
         ticks["n"] += 1
-        return t0 if ticks["n"] <= 20 else t0 + timedelta(hours=73)
+        return t0 if ticks["n"] <= 20 else t0 + timedelta(hours=97)   # option A: inside the fallback window, past 72 hours
     PA, f = fresh("span", fakes())
     r4 = run_collection(PA, specs, sha, f, 0.0, None, late)
     out["72_hours_after_first_call"] = {"stopped": r4["stopped"], "records_below_1080": len(read_jsonl(f)) < 1080}
@@ -458,8 +459,8 @@ def dry_run(fake_tokens=(1200, 900)):
         g.settle(s["call_id"], worst_usd(s["model"]))
         sent += 1
     cases = {t: window_state(datetime.fromisoformat(t))[1] for t in
-             ("2026-12-13T23:00:00+00:00", "2026-12-14T06:00:00+00:00", "2026-12-19T06:00:00+00:00",
-              "2027-01-05T12:00:00+00:00", "2027-02-13T12:00:00+00:00")}
+             ("2026-12-06T05:59:59+00:00", "2026-12-06T06:00:00+00:00", "2026-12-09T12:00:00+00:00",
+              "2026-12-12T12:00:00+00:00", "2026-12-14T06:00:00+00:00", "2027-02-13T12:00:00+00:00")}
     import tempfile
     tmp = Path(tempfile.mkdtemp(prefix="v128_guard_test_"))
     fake_check = {"rounds": [{"round": 1, "calls": [{"cost_usd": 0.25}] * 8}], "summary": {"check_passed": True}}

@@ -530,7 +530,7 @@ def synthetic_raw(probes, registry, seed=128990, models=N3):
     """Synthetic answers in Paper A's record layout for the 1,080 calls (no model call): each answer is a numbered
     list of registry aliases whose naming depends on a unit's base rate and its affinity to the situation."""
     rng = np.random.default_rng(seed)
-    t0 = datetime(2026, 12, 14, 7, 0, tzinfo=timezone.utc)
+    t0 = datetime(2026, 12, 6, 7, 0, tzinfo=timezone.utc)
     base = {u["unit_id"]: rng.beta(1.2, 3.0) for ind in registry for u in registry[ind]}
     aff = {(u["unit_id"], p["probe_id"]): rng.normal(0, 1.2) for ind in registry for u in registry[ind]
            for p in probes if p["substrate"] == ind}
