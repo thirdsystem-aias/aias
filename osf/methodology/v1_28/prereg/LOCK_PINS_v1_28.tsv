@@ -1,0 +1,56 @@
+# v1.28 lock: inputs read by git blob at pinned commits (pre-registration section 8 and every pin the kit checks).
+# Each SHA-256 was computed at the lock (Sat 2026-12-05) from `git cat-file blob <ref>:<path>` and matched the kit's
+# constant or section 8's table. Verify: zsh osf/methodology/v1_28/prereg/verify_lock_v1_28.sh (repository root).
+ref	commit	path	sha256	pinned_in
+v0.44-prereg-r1	01058b6	osf/v44/scripts/code_v0_44.py	ffe8ca7afa2cc675ce4a75253beb82bd723ff0e285319099bb7af18302e65126	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/industries_v0_44.csv	f2984bc3665d79f270b47cd18d3e0fe66d10e9c5ee92963a2056ba0b83865060	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/ins_car_insurance.csv	8ec67b1ac67248ca9e393ec648b4f827fd0d66b79c25d89473a06e9f787682ef	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/hot_hotel_chains.csv	db58a711d8cb6b5949af7cc31bac7266cab369204db18516a4acf87218f95f16	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/gro_grocery_chains.csv	377544a5d6bcd813d7744edb12d1e15ee52f059df26bf55b4629f0921487b78a	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/qsr_fast_food_chains.csv	63e79ab6fa41e4e80a7f5f1d945df42faafc963f09d1d7405ecd5a4a789021d2	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/apr_clothing_department_stores.csv	b19f81fe0890ecf67333bf8dc681c6b17b64c4277b1cdb281a0e0518143ea743	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/pha_pharmacies.csv	1650ecdba3127318cb2716eddef60f014951407bbe9016c728c0b18633b5b2e3	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/cvf_convenience_fuel.csv	88db9634db31705713266a094aaa4423da9686c284489c3d1d3c3e1b45a21279	build_probes_v1_28.py PINS
+v0.44-prereg-r1	01058b6	osf/v44/registries/fas_fashion_luxury.csv	d2c15ba30f33785564367d49ee08164a71b572d3ec0e24c45c47eb02543b1b69	build_probes_v1_28.py PINS
+306af42	306af42	osf/v44/data/coded/v44_phase_b.csv	8df7d49b7d36e141aaff352a181937820346e91bc06b3647b7de3e91a9307519	score_v1_28.py V44_PINS
+306af42	306af42	osf/v44/data/coded/v44_phase_a.csv	92f7a377af5347fe9b32626674c4438030140c90dbfe17e81ce2f9ae3c56a128	score_v1_28.py V44_PINS
+306af42	306af42	osf/v44/v44_unit_table.csv	ed51d2d3b350af4d88a9d5acc9b53743f411176de5fbeb33c8745f07ab68fb8d	score_v1_28.py V44_PINS
+v0.44-prereg-r1	01058b6	osf/v44/prereg/probes_v0_44.jsonl	107d9401c18d9ee00ee4d5d717642aaeac7eb812ce843ff559947fe8525c2bb6	score_v1_28.py V44_PINS
+306af42	306af42	osf/v44/data/v44_raw.jsonl	4b4f06b5e653d0216d06a40212affd66f027ff1900a9fbeabc9777572c95825e	phase_b_reask_cost_v1_28.py PIN; section 8
+949be61	949be61	osf/methodology/v1_12/v112_verdicts.json	0c70bde10c7cbd79209f791e1447e8508d7bae66d911dae3bb12808ffa87c992	b1_stage_v1_28.sh
+949be61	949be61	osf/methodology/v1_12/v112_unit_table.csv	06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0	b1_stage_v1_28.sh
+949be61	949be61	osf/methodology/v1_12/data/v112_raw.jsonl	e23b66526b8e745a1d59098c2389daefbd07cc40e6bd271424a0eb7117106c11	b1_stage_v1_28.sh
+949be61	949be61	osf/methodology/v1_12/data/coded/coding_record_v1_12.json	aefeef0aeeb4a564807502cd778a47bed5b66e592e80917f372d9af48f57041f	b1_stage_v1_28.sh
+949be61	949be61	osf/methodology/v1_12/data/coded/registry_v1_12.json	5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843	b1_stage_v1_28.sh
+949be61	949be61	osf/methodology/v1_12/data/coded/v112_mentions.csv	f40dfd27ff9a192d382b893e2bd67a7c8bef262bbfe90ea655c70a7bc211f006	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/t4_raw.jsonl	f3109091f51af7899098d83a1d7b2080a26a06824caa5f6fc0486f3d6196d4bf	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/prereg/probes_v0_42.jsonl	7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v19_phase_a.csv	f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v19_phase_b.csv	347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v20_phase_a.csv	9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v20_phase_b.csv	4e431c5a114d7e3fd45caa93ee17de0924ee999570d6ae89c45a1bb3f33ef0f1	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v21_phase_a.csv	d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v21_phase_b.csv	2f24958d8ebd1a248d1ee5a887247c34d7130f010f201f183e9eb240eedd3b26	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v22_phase_a.csv	70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v22_phase_b.csv	eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v23_phase_a.csv	52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e	b1_stage_v1_28.sh
+31c64c6	31c64c6	osf/v42/data/coded/v23_phase_b.csv	1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2	b1_stage_v1_28.sh
+779da4c	779da4c	osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv	c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3	score_v1_28.py SQ_PINS[a_coded]
+779da4c	779da4c	osf/methodology/v1_12/sensitivity/coded_SQ/registry_v1_12.json	5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843	score_v1_28.py SQ_PINS[a_coded]
+779da4c	779da4c	osf/methodology/v1_12/sensitivity/coded_SQ/coding_record_v1_12.json	ccaa5471d56237ebfa71180f2639fa6a2b379083b81d4b914be9ba7358cc6c6c	score_v1_28.py SQ_PINS[a_coded]
+779da4c	779da4c	osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv	7f206a3ced7474720facbc9525b539c65ecbb54445a0dbd6894de909658fcab8	score_v1_28.py SQ_PINS[a_unit_table]
+779da4c	779da4c	osf/methodology/v1_12/sensitivity/v112_verdicts_SQ.json	1900ab7a687c3d44048d1afd45219a0ae38ca8292a5dfb2e42e75e28dd4d4471	score_v1_28.py SQ_PINS[a_verdicts]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv	f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv	347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv	9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv	cb1ce3e622d0f9f50e28d2eca6348cc3665f269161ade7bb0bdf55ee5242a7ef	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv	d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv	dce842329236a56d1e62e0ef63758cd3725f0d02ea4c734e585dafd26e5c4028	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv	70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv	eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv	52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv	1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2	score_v1_28.py SQ_PINS[t4_coded]
+47f1748	47f1748	osf/v45/sensitivity/t4_SQ/v42_brand_table_SQ.csv	de8559cbe21db91e8922337c7ab5bdfaa7d1d2325f6bbe0870e6abcd812a5c4d	section 8 table (record only)
+ea38d62	ea38d62	osf/methodology/v1_12/sensitivity/quotes_v1_12.py	c60b41ec8df9e80f241c11ebd4beed421632bd2dc301b7e2226062539316a645	score_v1_28.py SQ_WRAPPER_PIN
+400495f	400495f	osf/methodology/v1_26/outputs/v126_verdicts.json	0222950ab7ce914c6a01013c265ceea16d4d3a3bc8bc72ba502a820a04be529e	score_v1_28.py V126_PIN (hash only; never opened)
+v0.62-prereg-r1	e449b6c	osf/v62/scripts/coi_screen_v0_62.py	853c89eb9a981b22afe4be75d22b477f66907f4a47ba243a4e2bd66ca16a14ff	coi_screen_v1_28.py; section 8 table
