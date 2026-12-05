@@ -1,0 +1,63 @@
+{
+ "files": [
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v112_unit_table.csv",
+   "sha256": "06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0",
+   "source_commit": "949be61e01dfad9773e43b0855dc33e9de3cc852",
+   "source_commit_title": "v1.12 scoring (once): Paper A PASS (H1-H4 CONFIRMED; H5 CONFIRMED, reported not gating; H6 INACTIVE; H7, H8 CONFIRMED)",
+   "source_path": "osf/methodology/v1_12/v112_unit_table.csv"
+  },
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v112_unit_table_SQ.csv",
+   "sha256": "7f206a3ced7474720facbc9525b539c65ecbb54445a0dbd6894de909658fcab8",
+   "source_commit": "779da4cb89948ed65b72e9a210f5dd40b0372812",
+   "source_commit_title": "S-Q real run (AIAS 3.0 section 10.2; quotes_v1_12.py --run, once): reproduction passed under REPRO_RULE (0 coded cells differ; max |diff| v1.12 verdicts 0.00453",
+   "source_path": "osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv"
+  },
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v1_13_verdicts.json",
+   "sha256": "896f08d3c00abd0828e01bb775c6f041d10565a413ae5bcc53ef504f29f1cd57",
+   "source_commit": "07d0e6cae0d5eec570f1cecff376f686fbacd52e",
+   "source_commit_title": "v1.13 Stage C2 (once, through the input-hash wrapper, 2026-11-22 18:09Z) and c2_extras: H7 UNDETERMINED (n 26 < 30), H6 MARGINAL, gate stays MARGINAL",
+   "source_path": "osf/methodology/v1_13/v1_13_verdicts.json"
+  },
+  {
+   "built_by": "osf/v50/scripts/score_v0_50.py build-pnew",
+   "from": "column P_comparator of inputs/v112_unit_table.csv, exact decimal text, rows in the order of units_v0_43.csv",
+   "note": "the one P_new file for v0.50 and for v0.43 Stage 2's --pnew (its SHA-256 goes into the closure record)",
+   "published": "osf/v50/registries/pnew_v0_50.csv",
+   "sha256": "75a53322dffaad9654c993d9b00d596318d3497469f58013d535e34c5e2459dc"
+  },
+  {
+   "in_tree_at": "3ed9e1dd8441e656867ec2f06e0142ef2a7131fe",
+   "published": "osf/v43/registries/units_v0_43.csv",
+   "sha256": "89122a5acbd1c7d04194f7c9534e23226ddd2eced4ba042d49c46b7654b174b8"
+  },
+  {
+   "in_tree_at": "3ed9e1dd8441e656867ec2f06e0142ef2a7131fe",
+   "published": "osf/v43/registries/bundles_v0_43.json",
+   "sha256": "7d6b08ca28e203c8953f8b6d84c7473d7a496110cae902db52d6c27f48b315c7"
+  },
+  {
+   "in_tree_at": "3ed9e1dd8441e656867ec2f06e0142ef2a7131fe",
+   "published": "osf/v43/registries/terms_v0_43.json",
+   "sha256": "2e83420f2c693f394aa4cea5003c6b3a29545a7a732fcf6c12e482e27952bb56"
+  }
+ ],
+ "grounding_gate": {
+  "commit": "c0b92d2d247e234d7948921bc6be58ca7253d7ec",
+  "referenced_not_copied": "osf/methodology/v1_22/outputs/stage1/v122_stage1.json",
+  "sha256": "4358ce401afb177fc8f4c7621b96d0b376c656c60f150f6ce9a97ae64f1301ab",
+  "tag": "v1.22-stage1-scored",
+  "used": "verdicts.GB = MARGINAL (the primary verdict; never a sensitivity)"
+ },
+ "not_yet_frozen": [
+  "g_star_crosswalk_v0_50.csv (v1.13 keys v0.20-v0.22 by cell code; D8 only; lock item)"
+ ],
+ "study": "v0.50 (#62)",
+ "what": "Frozen predictor sources and registries of v0.50 (review R35, S8). The base 3ed9e1d holds none of the predictor files; these copies are byte-identical to the source path at the source commit. Gate V-P3 checks the hashes before any statistic.",
+ "written": "2026-12-03, DRAFT r1, lane C9"
+}
