@@ -85,3 +85,38 @@ The locked kit tests still pass: `test_kit_v48.py`, 17 of 17.
 2. Scoring, once: `cd ~/aias/_worktrees/option-b-kit && (PYTHONDONTWRITEBYTECODE=1 nohup python3 -u osf/v48/scripts/score_v48.py --run > osf/v48/score_v48.log 2>&1 &)`. Commit the outputs.
 
 **Effect on inference.** None. No hypothesis, threshold, seed, panel, probe or decision rule changes. The choices above fill gaps in the locked text and are fixed now, before any L5 answer is read.
+
+## Entry 2 (ex ante, Sat 2026-12-05, about 10:20 UTC; before any L5 coding, before any L5 answer is read)
+
+**Type:** ex ante. It changes the scorer after the independent code review of Entry 1 (review lane r1205v48review, Dec 5) and before `code_v48.py --code` or `score_v48.py --run` has been run. No L5 answer text was read. The review read only the metadata columns of the acquisition sidecar, `probe_hash_check_v48.json` and `budget_state_v48.json`. No model or API call was made. `code_v48.py` is unchanged.
+
+### Files
+
+| File | SHA-256 |
+|---|---|
+| `osf/v48/scripts/code_v48.py` (unchanged) | `2f08038babfeee7da2dcecd55a37fa864ff6a8ec8e948d5278020f1c3cf51455` |
+| `osf/v48/scripts/score_v48.py` (changed) | `26ec63dd56cd68e978db9048bba567210da77ed5ae8f7ac1b7ed5859a856bceb` |
+| `osf/v48/scripts/tests/test_code_score_v48.py` (changed; 24 tests) | `fab9e8479f62e89735125765ead35ff1ec9a8371b5a585d080b7c67081e2cf76` |
+| `osf/v48/scripts/tests/harness_code_v48.py` (unchanged) | `62aa1a1f55b1149d3eb88027f99e87269fd72723baab856face7517ec5193ad2` |
+| `osf/v48/scripts/tests/fakes_v48.py` (unchanged) | `947ce435f259bc31be2b1bcf19b1514e755e7e306c836b4a22626d624cb86fed` |
+
+The Entry 1 SHA-256 of `score_v48.py` (`12bbcd2c…`) no longer describes the file that will run; the value above does. No locked file changed: the 12 reused-code pins, the 32 files of the lock manifest, `score_v0_23.py` and `score_v33.py` are untouched.
+
+### Changes
+
+1. **R_ERR is "not coded" (replaces the R_ERR part of C8).** If the judge request fails (an API error or a request blocked by the guard), the locked `score_v0_23.judge_recognition` writes R_ERR. t₃'s extractor `score_v33.recog_v23` then counts that as recognized, while the N3 side (`code_t4_v0_42.r_level_to_binary`, used by `score_v0_45.presence_P`) counts it as None. §4.4 defines C_P as the number of models *coding the brand recognized*, and a failed judge call codes nothing. The scorer now maps every v0.23 Phase A code through `r_level_to_binary` in a wrapper step (`recog_codes` in `score_v48.py`). R_ERR becomes None on every legacy wave (L5 at overlap, t₃, and rounds 1 and 2). It is left out of both C_P and |P|: the recognition share is taken over the retained models that have a code, as on N3. Every other code must equal t₃'s extractor, or scoring halts. `MC_Judge` reports `r_err_L5_overlap` and `r_err_t3`. **t₃'s archived codes have 0 R_ERR** in `osf/v41/data/v23/v23_phase_a_scored.json` (144 rows), as do t₁ (`osf/v23/data`) and t₂ (`osf/v34/data/v23`), so no published value changes. Recomputed under this rule, L6 C_P (and π̂) for t₁, t₂ and t₃ equal v0.41's locked `v41_three_wave_table.csv` on 112 of 112 brands each. C_Legacy_Continuity uses π̂ only, which recognition does not enter.
+2. **Old series, rounds 1 to 3 (§5.4).** Rounds 1 and 2 are archived and coded in the repo at v0.41's certified layouts (`score_v41.LAYOUT`): t₁ is `osf/v19`–`osf/v22` with `osf/v23/data`, and t₂ is `osf/v34/data`. Both are complete (852 of 852 calls each). `descriptives.old_series_L5` recomputes π̂ and P for rounds 1 to 3 on the retained L5 models. It includes an L6 parity check against the three-wave table (π̂ and C_P; information, not a gate), the R_ERR count and the input SHA-256 of each round. It also reports "places moved" only between overlap L5 and round 3 L5 (§4.7). The brand table gains `pi_L5_t1`, `pi_L5_t2`, `P_L5_t1`, `P_L5_t2`, `P_L5_t3`, `place_L5_t3` and `place_L5_overlap`. This output is descriptive, and no test or verdict reads it. If a round's files are missing, the output records them as MISSING, listing the files that were looked for.
+3. **MC_Truncation shares (adds to C18).** Each cell now reports `share` = truncated ÷ calls beside the counts. The reason is that t₃ has 46 v0.23 open calls per model (an interrupted pass included) where L5 has 24.
+
+### Tests (fakes only; network off for the coder runs)
+
+`test_code_score_v48.py`: 24 of 24 pass. Five tests are new:
+- MC_Truncation shares;
+- old series rounds 1 to 3 recomputed, with parity passing for all three rounds and R_ERR 0;
+- R_ERR = None out of C_P and |P| on a fake with 5 injected R_ERR codes;
+- the scorer reports `r_err` 5 / 5 / 0;
+- a missing round is recorded as MISSING.
+
+`test_kit_v48.py`: 17 of 17 pass.
+
+**Effect on inference.** None. No hypothesis, threshold, seed, panel, probe or decision rule changes. Change 1 can only matter if the coding run returns R_ERR, and it then aligns L5 with the rule N3 already uses.

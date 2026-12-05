@@ -289,6 +289,85 @@ class TestScorer(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.stderr[-2000:])
         self.assertEqual(p.stdout.strip().splitlines()[-1], "12 {}")
 
+    def test_11_mc_truncation_shares(self):
+        """DEVIATIONS Entry 2: MC_Truncation reports share = truncated / calls beside the counts."""
+        cells = self.v["manipulation_checks"]["MC_Truncation"]["cells"]
+        self.assertTrue(cells)
+        for c in cells.values():
+            self.assertAlmostEqual(c["share"], c["truncated"] / c["calls"], places=12)
+        self.assertEqual(cells["t3|gemini-2.5-flash|open (v0.23)"]["calls"], 46)
+
+    def test_12_old_series_rounds_1_to_3(self):
+        """DEVIATIONS Entry 2 (section 5.4): rounds 1 to 3 recomputed on the retained models; L6 parity with v0.41's
+        three-wave table (pi_hat and C_P) for every round; R_ERR 0 in t1, t2, t3."""
+        o = self.v["descriptives"]["old_series_L5"]
+        self.assertEqual(set(o["rounds"]), {"round1_t1", "round2_t2", "round3_t3"})
+        for r in o["rounds"].values():
+            self.assertEqual(r["status"], "RECOMPUTED")
+            self.assertTrue(r["L6_parity_with_three_wave_table"]["passed"])
+            self.assertEqual(r["L6_parity_with_three_wave_table"]["brands"], 112)
+            self.assertEqual(r["r_err"], 0)
+        self.assertEqual(set(o["places_moved_overlap_vs_round3_L5"]), {"v0.19", "v0.20", "v0.21", "v0.22", "v0.23"})
+        rows = list(csv.DictReader(open(self.out / "v48_brand_table.csv")))
+        for col in ("pi_L5_t1", "pi_L5_t2", "P_L5_t1", "P_L5_t2", "P_L5_t3", "place_L5_t3", "place_L5_overlap"):
+            self.assertIn(col, rows[0])
+        self.assertEqual(self.v["manipulation_checks"]["MC_Judge"]["r_err_t3"], 0)
+
+
+# =========================================================================== DEVIATIONS Entry 2
+class TestEntry2(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.d = fake("coded", "rerr_fake")
+        path = cls.d / "v23/v23_phase_a_scored.json"
+        rows = json.load(open(path, encoding="utf-8"))
+        cls.hit = []
+        for r in rows:
+            if r["model_id"] == "gpt-4o" and len(cls.hit) < 5:
+                r["r_level"] = "R_ERR"
+                cls.hit.append(r["brand_id"])
+        json.dump(rows, open(path, "w", encoding="utf-8"), indent=1)
+
+    def test_01_r_err_is_not_coded(self):
+        """A v0.23 R_ERR is None: out of C_P and of |P|; other codes unchanged; the count is reported."""
+        code = ("import sys, json; sys.path.insert(0, 'osf/v48/scripts'); import score_v48 as s; "
+                "w = s.Legacy(sys.argv[1], 'fake'); keep = [m for m in s.L5]; sh = w.recog_share(keep); "
+                "cp = w.C_P(keep); P = w.P(keep); pi = w.pi(keep); "
+                "rows = json.load(open(sys.argv[1] + '/v23/v23_phase_a_scored.json')); "
+                "exp = {}; [exp.setdefault(r['brand_id'], {}).__setitem__(r['model_id'], "
+                "s.C.r_level_to_binary(r['r_level'])) for r in rows if r['model_id'] in keep]; "
+                "bad = [b for b, d in exp.items() if (lambda v: abs(sh[('v0.23', b)] - sum(v) / len(v)) > 1e-12 "
+                "or cp[('v0.23', b)] != sum(v) or abs(P[('v0.23', b)] - 100 * (sum(v) / len(v) + 2 * pi[('v0.23', b)]) / 3) > 1e-9)"
+                "([x for x in d.values() if x is not None])]; "
+                "print(json.dumps([w.r_err, bad, sorted(b for (sub, b), d in w.recog.items() "
+                "if sub == 'v0.23' and d['gpt-4o'] is None), w.recog[('v0.23', sys.argv[2])]['gpt-4o']]))")
+        p = run(["-c", code, self.d, self.hit[0]])
+        self.assertEqual(p.returncode, 0, p.stderr[-2000:])
+        r = json.loads(p.stdout.strip().splitlines()[-1])
+        self.assertEqual(r[0], 5)
+        self.assertEqual(r[1], [])
+        self.assertEqual(r[2], sorted(self.hit))
+        self.assertIsNone(r[3])
+
+    def test_02_scorer_reports_r_err(self):
+        out = TMP / "rerr_out"
+        p = run([S48 / "score_v48.py", "--synthetic", self.d, t5_dir(), out, "--draws", "50"])
+        self.assertEqual(p.returncode, 0, p.stderr[-3000:])
+        v = json.load(open(out / "v48_verdicts.json"))
+        j = v["manipulation_checks"]["MC_Judge"]
+        self.assertEqual((j["r_err"], j["r_err_L5_overlap"], j["r_err_t3"], j["flag"]), (5, 5, 0, True))
+        self.assertEqual(v["verdicts"]["H_Overlap_Index_Presence"]["n"], 112)
+
+    def test_03_old_series_missing_round_is_recorded(self):
+        code = ("import sys, json; sys.path.insert(0, 'osf/v48/scripts'); import score_v48 as s; from pathlib import Path; "
+                "t3 = s.Legacy(s.sv.DATA3, 't3'); keep = list(s.L5); "
+                "o, rows = s.old_series(keep, t3, t3, {'round1_t1': {'base': Path(sys.argv[1]), 'v23': Path(sys.argv[1]) / 'v23'}}); "
+                "print(json.dumps([o['rounds']['round1_t1']['status'], len(o['rounds']['round1_t1']['missing_files']), "
+                "o['rounds']['round3_t3']['status']]))")
+        p = run(["-c", code, TMP / "no_such_round"])
+        self.assertEqual(p.returncode, 0, p.stderr[-2000:])
+        self.assertEqual(json.loads(p.stdout.strip().splitlines()[-1]), ["MISSING", 10, "RECOMPUTED"])
+
 
 if __name__ == "__main__":
     unittest.main()

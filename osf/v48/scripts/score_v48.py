@@ -117,12 +117,16 @@ def name_of(key, names):
 # =========================================================================== legacy waves (t3 extraction)
 class Legacy:
     """One legacy wave on the certified t3 extraction (score_v41.load_wave). pi uses answered Phase B calls as the
-    denominator (section 4.1); phi needs all 6 Phase B answers of every model of the panel in that substrate."""
+    denominator (section 4.1); phi needs all 6 Phase B answers of every model of the panel in that substrate.
+    Recognition (DEVIATIONS Entry 2): a v0.23 R_ERR code is "not coded" (None), as on the N3 side
+    (code_t4_v0_42.r_level_to_binary); it is left out of C_P and of |P| (section 4.4). Every other code is t3's
+    extractor's (score_v33.recog_raw / recog_v19 / recog_v23), unchanged."""
 
-    def __init__(self, base, name):
+    def __init__(self, base, name, v23_dir=None):
         self.name, self.base = name, Path(base)
-        self.wave = sv.load_wave(sv._layout(self.base, self.base / "v23"))
-        self.comp = sv.mc_completeness(self.base, self.base / "v23")
+        self.v23 = Path(v23_dir) if v23_dir else self.base / "v23"
+        self.wave = sv.load_wave(sv._layout(self.base, self.v23))
+        self.comp = sv.mc_completeness(self.base, self.v23)
         if len(self.comp["short_cells"]) >= 40:
             raise Halt(f"{name}: completeness cells truncated at 40; cannot form denominators")
         self.ans_b = {}
@@ -133,6 +137,7 @@ class Legacy:
             if c["phase"] == "B":
                 self.ans_b[(c["substrate"], c["model"])] = c["ok"]
         self.keys = [(s, b) for s in OMNI for b in self.wave[s]["counts"]]
+        self.recog, self.r_err = recog_codes(self.wave, self.keys, self.v23, name)
 
     def k(self, key, model):
         return int(self.wave[key[0]]["counts"][key[1]][L6.index(model)])
@@ -155,23 +160,53 @@ class Legacy:
         return out
 
     def recog_share(self, models):
-        """C_P / |P|: retained models coding the brand recognized, over the retained panel size (section 4.4)."""
+        """C_P / |P| (section 4.4): retained models coding the brand recognized, over the retained models with a code
+        (R_ERR = not coded, out of numerator and denominator; DEVIATIONS Entry 2). None if no model has a code."""
         out = {}
         for key in self.keys:
-            rg = self.wave[key[0]]["recog"].get(key[1], [0] * len(L6))
-            out[key] = sum(int(rg[L6.index(m)]) for m in models) / len(models)
+            vals = [self.recog[key][m] for m in models if self.recog[key][m] is not None]
+            out[key] = sum(vals) / len(vals) if vals else None
         return out
+
+    def C_P(self, models):
+        """Number of models coding the brand recognized (R_ERR not counted)."""
+        return {key: sum(self.recog[key][m] or 0 for m in models) for key in self.keys}
 
     def P(self, models):
         pi, cp = self.pi(models), self.recog_share(models)
-        return {k: (100 * (cp[k] + 2 * pi[k]) / 3 if np.isfinite(pi[k]) else NAN) for k in self.keys}
+        return {k: (100 * (cp[k] + 2 * pi[k]) / 3 if cp[k] is not None and np.isfinite(pi[k]) else NAN)
+                for k in self.keys}
 
     def answered(self, model):
         return self.comp["per_model"].get(model, {}).get("ok", 0)
 
     def model_recognition_share(self, model):
-        vals = [int(self.wave[s]["recog"].get(b, [0] * len(L6))[L6.index(model)]) for s, b in self.keys]
+        vals = [self.recog[key][model] for key in self.keys if self.recog[key][model] is not None]
         return sum(vals) / len(vals) if vals else None
+
+
+def recog_codes(wave, keys, v23_dir, name):
+    """{(sub, brand): {model: 1 | 0 | None}}. t3's extraction (load_wave recog vectors) for every code, except that a
+    v0.23 Phase A row whose r_level is R_ERR becomes None ("not coded"), the N3 rule (code_t4_v0_42.r_level_to_binary).
+    Non-R_ERR v0.23 codes are re-derived with that same function and must equal t3's extractor (score_v33.recog_v23),
+    or scoring halts. Returns (codes, number of R_ERR rows of the six legacy models)."""
+    codes = {}
+    for s, b in keys:
+        vec = wave[s]["recog"].get(b, [0] * len(L6))
+        codes[(s, b)] = {m: int(vec[i]) for i, m in enumerate(L6)}
+    n_err = 0
+    path = Path(v23_dir) / "v23_phase_a_scored.json"
+    for r in json.load(open(path, encoding="utf-8")):
+        m, key = r.get("model_id"), ("v0.23", r.get("brand_id"))
+        if m not in L6 or key not in codes:
+            continue
+        c = C.r_level_to_binary(r.get("r_level"))
+        if c is None:
+            n_err += 1
+        elif c != codes[key][m]:
+            raise Halt(f"{name}: v0.23 recognition {key} {m}: r_level_to_binary={c} but t3 extractor={codes[key][m]}")
+        codes[key][m] = c
+    return codes, n_err
 
 
 # =========================================================================== S-Q copy of a legacy data folder
@@ -255,8 +290,12 @@ def mc_truncation(rows_l5, rows_t3):
             d = out.setdefault(f"{wave}|{a}|{qtype(r['substrate'], r['phase'])}", {"calls": 0, "truncated": 0})
             d["calls"] += 1
             d["truncated"] += int(_trunc(r.get("finish_reason")))
+    for d in out.values():
+        d["share"] = d["truncated"] / d["calls"] if d["calls"] else None
     return {"status": "DESCRIPTIVE", "rule": "finish reason in score_v41.TRUNC_REASONS (provider calls, retries "
-            "included; Gemini 2.5 Flash's counts are a floor)", "cells": out}
+            "included; Gemini 2.5 Flash's counts are a floor); share = truncated / calls, so waves with different "
+            "call counts (t3's 46 v0.23 open calls per model, an interrupted pass included, vs L5's 24) compare "
+            "(DEVIATIONS Entry 2)", "cells": out}
 
 
 def _median_ts(rows):
@@ -382,7 +421,7 @@ def sens(x, y, cfg, primary_verdict, keys=None):
 
 
 # =========================================================================== scoring
-def score(l5_dir, t3_dir, t5_raw, t5_coded, t5_coded_sq, coding_record, cfg, enforce=True):
+def score(l5_dir, t3_dir, t5_raw, t5_coded, t5_coded_sq, coding_record, cfg, enforce=True, old_layouts=None):
     l5_dir = Path(l5_dir)
     names = brand_names()
     brands = S45.brands_list()
@@ -428,7 +467,7 @@ def score(l5_dir, t3_dir, t5_raw, t5_coded, t5_coded_sq, coding_record, cfg, enf
                                                   f"{(l5_dir / 'run_summary_v48.json').exists()})",
                             "after_run_log_check": "manual (run log), recorded in DEVIATIONS; not checkable here"},
            "MC_Budget": budget_check(l5_dir, coding_record),
-           "MC_Judge": judge_check(coding_record, l5_dir)}
+           "MC_Judge": {**judge_check(coding_record, l5_dir), "r_err_L5_overlap": ov.r_err, "r_err_t3": t3.r_err}}
     # ---- statistics
     pi_ov, pi_t3 = ov.pi(keep), t3.pi(keep)
     pi_n3 = S.pi_hat(w5.D, n3, "S0") if n3 else {}
@@ -507,6 +546,7 @@ def score(l5_dir, t3_dir, t5_raw, t5_coded, t5_coded_sq, coding_record, cfg, enf
             "L5_overlap_vs_published_L6_t3": S.presence_test(t3_l6, pi_ov, SEEDS["descriptives"], cfg),
             "seed": SEEDS["descriptives"]}
     desc["dropped_models"] = {m: dropped_model(m, ov, t3, pi_ov, pi_n3) for m in dropped}
+    desc["old_series_L5"], old_rows = old_series(keep, t3, ov, old_layouts)
     out = {"phase": PHASE_ID, "prereg": PREREG, "prereg_tag": PREREG_TAG, "acquisition_tag": ACQ_TAG,
            "seeds": SEEDS, "draws": {"permutation": cfg.n_perm, "bootstrap": cfg.n_boot},
            "gates": gates, "panel": {"L5_retained": keep, "L5_dropped": dropped, "label": panel_label,
@@ -528,8 +568,76 @@ def score(l5_dir, t3_dir, t5_raw, t5_coded, t5_coded_sq, coding_record, cfg, enf
              "P_L5_overlap": P_ov.get(key), "P_N3_S0": P_n3.get(key)}
         for m in L5:
             r[f"k_{m}"] = ov.k(key, m)
+        r.update(old_rows.get(key, {}))
         rows.append(r)
     return out, rows
+
+
+OLD_ROUNDS = {"round1_t1": "t1", "round2_t2": "t2"}   # score_v41.LAYOUT (v0.41's certified paths)
+
+
+def _places_by_cat(P):
+    out = {}
+    for s in OMNI:
+        keys = [k for k in P if k[0] == s and np.isfinite(P[k])]
+        if keys:
+            for k, pl in zip(keys, places([P[k] for k in keys])):
+                out[k] = int(pl)
+    return out
+
+
+def old_series(keep, t3, ov, layouts=None):
+    """Section 5.4: the old series for rounds 1 to 3 recomputed on the retained L5 models (descriptive; no test reads
+    it). Rounds 1 and 2 come from v0.41's certified layouts (score_v41.LAYOUT t1 and t2), round 3 is t3. Each round's
+    L6 pi_hat and C_P recomputed here are compared with v0.41's locked three-wave table (information, not a gate).
+    'Places moved' (section 4.7) is reported only between two rounds on the same panel: overlap L5 vs round 3 L5."""
+    layouts = layouts if layouts is not None else {n: sv.LAYOUT[w] for n, w in OLD_ROUNDS.items()}
+    table = {}
+    for r in csv.DictReader(open(S.T3_TABLE, newline="", encoding="utf-8")):
+        table[(r["wave"], r["substrate"], r["brand"])] = r
+    out = {"rule": "section 5.4: rounds 1 to 3 recomputed on the retained L5 models; section 4.7: places moved only "
+                   "between rounds on the same panel", "panel": keep, "rounds": {}}
+    per_brand = {}
+    rounds = {}
+    for name, lay in layouts.items():
+        wave = OLD_ROUNDS.get(name, name)
+        need = [Path(lay["v23"]) / "v23_phase_a_scored.json", Path(lay["v23"]) / "v23_phase_b_scored.json"] + \
+               [Path(lay["base"]) / sv.SUBDIR[s] / f for s in ("v0.19", "v0.20", "v0.21", "v0.22")
+                for f in ("phase_a_results.csv", "phase_b_results.csv")]
+        missing = [str(p) for p in need if not p.exists()]
+        if missing:
+            out["rounds"][name] = {"status": "MISSING", "looked_in": {k: str(v) for k, v in lay.items()},
+                                   "missing_files": missing}
+            continue
+        rounds[name] = (wave, Legacy(lay["base"], name, lay["v23"]), need)
+    rounds["round3_t3"] = ("t3", t3, [])
+    for name, (wave, w, need) in rounds.items():
+        pi6, cp6 = w.pi(L6), w.C_P(L6)
+        diffs = [k for k in w.keys if (wave, k[0], k[1]) not in table
+                 or abs(pi6[k] - float(table[(wave, k[0], k[1])]["pi_hat"])) > 1e-12
+                 or cp6[k] != int(table[(wave, k[0], k[1])]["C_P"])]
+        pi, P = (w.pi(keep), w.P(keep)) if keep else ({}, {})
+        out["rounds"][name] = {
+            "status": "RECOMPUTED", "wave": wave, "base": str(w.base), "v23": str(w.v23),
+            "completeness": w.comp["status"], "r_err": w.r_err,
+            "L6_parity_with_three_wave_table": {"brands": len(w.keys), "differ": [list(k) for k in diffs][:20],
+                                                "passed": not diffs},
+            "inputs_sha256": {str(p): sha256(p) for p in need}}
+        for k in w.keys:
+            per_brand.setdefault(k, {})[f"pi_L5_{wave}"] = pi.get(k)
+            per_brand[k][f"P_L5_{wave}"] = P.get(k)
+    if keep:
+        pl3, plo = _places_by_cat(t3.P(keep)), _places_by_cat(ov.P(keep))
+        moved = {}
+        for s in OMNI:
+            d = [abs(plo[k] - pl3[k]) for k in t3.keys if k[0] == s and k in pl3 and k in plo]
+            moved[s] = {"n": len(d), "mean_abs_place_change": float(np.mean(d)) if d else None,
+                        "moved_3_or_more": int(sum(x >= 3 for x in d))}
+        out["places_moved_overlap_vs_round3_L5"] = moved
+        for k in t3.keys:
+            per_brand.setdefault(k, {})["place_L5_t3"] = pl3.get(k)
+            per_brand[k]["place_L5_overlap"] = plo.get(k)
+    return out, per_brand
 
 
 def _n3_recog(w5, m):
@@ -567,7 +675,8 @@ def judge_check(coding_record, l5_dir):
         errs = sum(1 for r in json.load(open(p, encoding="utf-8")) if str(r.get("r_level")).upper() == "R_ERR")
     return {"requests": cr.get("requests"), "probe_returned_model": cr.get("probe_returned_model"),
             "r_err": errs, "flag": errs > 0,
-            "note": "t3's extractor (score_v33.recog_v23) counts any level other than R0 as recognized, R_ERR included"}
+            "note": "R_ERR is 'not coded' (None) on L5 and t3, as on N3 (code_t4_v0_42.r_level_to_binary): left out "
+                    "of C_P and of |P| (DEVIATIONS Entry 2)"}
 
 
 def inputs_sha(l5_dir, t5_raw, t5_coded, t5_coded_sq):
