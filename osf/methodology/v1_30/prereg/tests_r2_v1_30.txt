@@ -1,0 +1,28 @@
+test_score_v1_30.py, run Sat Dec 05 08:45 CST 2026 with Python 3.14.4 numpy 2.4.4; synthetic data only
+ok   bands_edges_go_up
+ok   fmt3_half_even_and_sign
+ok   nearest_rank_ties_and_ranks
+ok   bh_step_up_ties_and_cap
+ok   quartiles_keep_ties_together
+ok   sticky_rule_edges
+ok   printed_precision
+ok   sq_maps_answer_text_only
+ok   swap_draw_specification
+ok   identity_and_no_cross_term
+ok   boundary_units_zero_and_full
+ok   p_values_count_ties_and_zero_change
+ok   labels_beyond_within_and_caution
+ok   provider_naming_rule
+ok   loo_is_a_rescaling
+ok   integer_path_equals_fraction_path
+ok   all_tails_and_all_heads
+ok   residual_not_zero_halts
+ok   reading_rule_more_within_less
+ok   row_shares_need_five_units_and_ns_column
+ok   severity_counts_and_ratio_text
+ok   persistence_with_and_without_zeros
+ok   not_scored_rule_binds_below_floor
+ok   full_synthetic_world_every_context
+ok   run_guard_refusals
+ok   gate_g7_passes
+26 of 26 tests pass
