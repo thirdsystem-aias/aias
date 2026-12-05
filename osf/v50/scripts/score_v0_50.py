@@ -761,7 +761,8 @@ def gates(root, include_vp4=False):
     pn = read_csv(os.path.join(root, PNEW))
     res["V-P2a_stored_text_identical"] = len(pn) == 112 and all(r["P_new"] == v[(r["substrate"], r["unit"])] for r in pn)
     res["V-P2a_pnew_sha256"] = sha256(os.path.join(root, PNEW))
-    res["V-P2b_recomputation"] = "PENDING: run at the lock from v0.42's locked outputs (gate only; X stays the stored text)"
+    res["V-P2b_recomputation"] = (gate_vp2b(root) if os.path.isdir(os.path.join(root, V42_DIR)) else
+                                  "PENDING: v0.42's locked outputs not frozen")
     res["V-P3"] = {k: sha256(os.path.join(root, REG[k][0])) == REG[k][1] for k in ("v112", "v112_SQ", "v113")}
     pred = load_predictors_real(root)
     res["V-P3_units_covered"] = len(pred)
@@ -773,9 +774,36 @@ def gates(root, include_vp4=False):
     if include_vp4:
         res["V-P4"] = gate_vp4(root)
     ok = (all(res["V-P0"].values()) and all(res["V-P1"].values()) and res["V-P2a_stored_text_identical"]
+          and isinstance(res["V-P2b_recomputation"], dict) and res["V-P2b_recomputation"]["pass_"]
           and all(res["V-P3"].values()) and res["V-P3_units_covered"] == 112
           and res["V-P5"]["pass_"] and (not include_vp4 or res["V-P4"]["pass_"]))
     return ok, res
+
+
+V42_DIR = "osf/v50/registries/inputs/v42"  # frozen copies of v0.42's locked outputs at tag v0.42-scoring-locked
+
+
+def gate_vp2b(root):
+    """V-P2(b), a gate only: P_new recomputed by v0.43 s2.1 (100 * (r + 2 * pi_hat) / 3 on N3, S0, r = the share of
+    answered N3 model-runs coding the brand as recognised, pi_hat = pi_N3_S0) from v0.42's locked outputs equals the
+    stored text within 1e-9 for all 112 units. Prints counts and the largest difference only; X stays the stored text."""
+    bt = {(r["substrate"], r["brand"]): r for r in read_csv(os.path.join(root, V42_DIR, "v42_brand_table.csv"))}
+    rec = {}
+    for s in SUBSTRATES:
+        for r in read_csv(os.path.join(root, V42_DIR, f"v{s.split('.')[1]}_phase_a.csv")):
+            if r["condition"] == "S0" and r["recognized"] in ("0", "1"):
+                rec.setdefault((r["substrate"], r["brand"]), []).append(int(r["recognized"]))
+    stored = {(r["substrate"], r["unit"]): float(r["P_new"]) for r in read_csv(os.path.join(root, PNEW))}
+    diffs, missing = [], 0
+    for k, p in stored.items():
+        if k not in bt or not rec.get(k) or bt[k].get("pi_N3_S0") in ("", None):
+            missing += 1
+            continue
+        r_share = sum(rec[k]) / len(rec[k])
+        diffs.append(abs(100.0 * (r_share + 2.0 * float(bt[k]["pi_N3_S0"])) / 3.0 - p))
+    mx = max(diffs) if diffs else None
+    return {"units_compared": len(diffs), "units_missing": missing, "max_abs_diff": mx,
+            "pass_": missing == 0 and len(diffs) == 112 and mx is not None and mx < 1e-9}
 
 
 def firewall_self_test():

@@ -48,6 +48,60 @@
    "in_tree_at": "3ed9e1dd8441e656867ec2f06e0142ef2a7131fe",
    "published": "osf/v43/registries/terms_v0_43.json",
    "sha256": "2e83420f2c693f394aa4cea5003c6b3a29545a7a732fcf6c12e482e27952bb56"
+  },
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v42/v42_brand_table.csv",
+   "sha256": "792e14addb7ad1ef03a147ee16cee56e82cfecd58030d2e8e3cf3e3ea255af7f",
+   "source_commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "source_path": "osf/v42/v42_brand_table.csv",
+   "source_tag": "v0.42-scoring-locked",
+   "used_by": "gate V-P2(b) only (columns pi_N3_S0; recognized, condition S0)"
+  },
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v42/v19_phase_a.csv",
+   "sha256": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5",
+   "source_commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "source_path": "osf/v42/data/coded/v19_phase_a.csv",
+   "source_tag": "v0.42-scoring-locked",
+   "used_by": "gate V-P2(b) only (columns pi_N3_S0; recognized, condition S0)"
+  },
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v42/v20_phase_a.csv",
+   "sha256": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d",
+   "source_commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "source_path": "osf/v42/data/coded/v20_phase_a.csv",
+   "source_tag": "v0.42-scoring-locked",
+   "used_by": "gate V-P2(b) only (columns pi_N3_S0; recognized, condition S0)"
+  },
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v42/v21_phase_a.csv",
+   "sha256": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d",
+   "source_commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "source_path": "osf/v42/data/coded/v21_phase_a.csv",
+   "source_tag": "v0.42-scoring-locked",
+   "used_by": "gate V-P2(b) only (columns pi_N3_S0; recognized, condition S0)"
+  },
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v42/v22_phase_a.csv",
+   "sha256": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+   "source_commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "source_path": "osf/v42/data/coded/v22_phase_a.csv",
+   "source_tag": "v0.42-scoring-locked",
+   "used_by": "gate V-P2(b) only (columns pi_N3_S0; recognized, condition S0)"
+  },
+  {
+   "byte_identical_to_source": true,
+   "published": "osf/v50/registries/inputs/v42/v23_phase_a.csv",
+   "sha256": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e",
+   "source_commit": "31c64c64656b7b0393eca49e5d10384744475dd9",
+   "source_path": "osf/v42/data/coded/v23_phase_a.csv",
+   "source_tag": "v0.42-scoring-locked",
+   "used_by": "gate V-P2(b) only (columns pi_N3_S0; recognized, condition S0)"
   }
  ],
  "grounding_gate": {
@@ -59,5 +113,5 @@
  },
  "study": "v0.50 (#62)",
  "what": "Frozen predictor sources and registries of v0.50 (review R35, S8). The base 3ed9e1d holds none of the predictor files; these copies are byte-identical to the source path at the source commit. Gate V-P3 checks the hashes before any statistic.",
- "written": "2026-12-03, DRAFT r1, lane C9"
+ "written": "2026-12-03, DRAFT r1, lane C9; v0.42 inputs for V-P2(b) added at the lock, 2026-12-05, lane C9"
 }

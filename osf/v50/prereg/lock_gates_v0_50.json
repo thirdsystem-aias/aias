@@ -1,0 +1,52 @@
+{
+ "all_pass": true,
+ "gates": {
+  "D8_crosswalk": "dropped in r2: v1.13 keys v0.20-v0.22 by cell code, so D8 is NOT COMPUTED",
+  "D8_v113_keys_matched_directly": 40,
+  "V-P0": {
+   "osf/v43/scripts/score_v0_43.py": true,
+   "osf/v43/scripts/trends_common_v0_43.py": true
+  },
+  "V-P1": {
+   "bundles": true,
+   "terms": true,
+   "units": true
+  },
+  "V-P2a_pnew_sha256": "75a53322dffaad9654c993d9b00d596318d3497469f58013d535e34c5e2459dc",
+  "V-P2a_stored_text_identical": true,
+  "V-P2b_recomputation": {
+   "max_abs_diff": 0.0,
+   "pass_": true,
+   "units_compared": 112,
+   "units_missing": 0
+  },
+  "V-P3": {
+   "v112": true,
+   "v112_SQ": true,
+   "v113": true
+  },
+  "V-P3_units_covered": 112,
+  "V-P4": {
+   "n": 105,
+   "pass_": true,
+   "ref_n": 105,
+   "ref_rho": -0.1859935412130373,
+   "rho": -0.1859935412130373
+  },
+  "V-P5": {
+   "allowed_open": true,
+   "forbidden_raise": {
+    "x/main1": true,
+    "x/snapshot_2026-12-01": true,
+    "x/snapshot_2027-03-01": true,
+    "x/stage2_1": true,
+    "x/stage2_1_makeup": true
+   },
+   "pass_": true,
+   "truncation": true
+  }
+ },
+ "run_utc": "2026-12-05T16:01:09+00:00",
+ "study": "v0.50 (#62)",
+ "what": "parity gates run at the lock by lane C9 (score_v0_50.gates, include_vp4=True); V-P4 read v0.43's Stage 1 main pulls (weeks to 2026-11-07) inside the gate only and printed only rho, n and their match with the published values"
+}
