@@ -23,6 +23,7 @@ compare S_B with S_A only after every category is accepted (S_A is never shown t
 import argparse
 import hashlib
 import json
+import os
 import random
 import re
 import sys
@@ -239,20 +240,23 @@ def usd(model_id, tin, tout, tthought=0, provider=None):
 
 
 def make_caller(dispatch, call_with_retry, guard, log):
-    """One logical call: the imported retry policy; the guard before every request; every request logged."""
+    """One logical call: the imported retry policy; the guard before every request; every call logged twice (a 'start'
+    line before the first request, the full record after), so the budget and the spend survive a crash (r2, NB2).
+    A failed request is counted at its full reservation, whatever the error (r2, R43 section 5)."""
     def call(role, model, prompt):
         if guard.calls[role] >= MAX_CALLS[role]:
             raise GuardStop(f"{role} call budget {MAX_CALLS[role]} reached")
         guard.calls[role] += 1
         billed = []
+        log({"event": "start", "role": role, "model_requested": model["model_id"], "utc": _utcnow().isoformat(),
+             "reserve_usd": SetGuard.worst(model["model_id"])})
 
         def request(model_id, p, search, system=None):
             w = guard.reserve(model_id)
             try:
                 out = dispatch[model["provider"]](model_id, p, search, system)
             except Exception as e:
-                timeout = "timeout" in (type(e).__name__ + str(e)).lower()
-                billed.append({"usd": w if timeout else 0.0, "estimated": timeout, "error": type(e).__name__})
+                billed.append({"usd": w, "estimated": True, "error": type(e).__name__})
                 guard.settle(w, billed[-1]["usd"])
                 raise
             c = usd(model_id, out.get("tokens_in"), out.get("tokens_out"), out.get("tokens_thought"), model["provider"])
@@ -262,7 +266,8 @@ def make_caller(dispatch, call_with_retry, guard, log):
             return out
         t0 = _utcnow().isoformat()
         out, attempts, err = call_with_retry(request, model["model_id"], prompt, False, None)
-        rec = {"role": role, "model_requested": model["model_id"], "served_model": (out or {}).get("served_model"),
+        rec = {"event": "done", "role": role, "model_requested": model["model_id"],
+               "served_model": (out or {}).get("served_model"),
                "prompt": prompt, "prompt_sha256": sha256_text(prompt), "text": (out or {}).get("text", ""),
                "error": err, "attempts": attempts, "billed": billed, "usd": sum(b["usd"] for b in billed),
                "started_utc": t0, "finished_utc": _utcnow().isoformat()}
@@ -272,6 +277,20 @@ def make_caller(dispatch, call_with_retry, guard, log):
 
 
 # ------------------------------------------------------------------ the state machine (section 3.1)
+RULES7 = ("R1", "R3", "R5", "R6", "R7", "R8", "R9")
+
+
+def checker_item_consistent(v):
+    """r2 (R43 n1): an item counts only if every flag is a boolean and 'pass' equals 'all seven rules met'; an
+    inconsistent item is treated as unread ('not checked')."""
+    return (isinstance(v, dict) and isinstance(v.get("pass"), bool) and all(isinstance(v.get(k), bool) for k in RULES7)
+            and v["pass"] == all(v[k] for k in RULES7))
+
+
+def checker_item_passes(v):
+    return checker_item_consistent(v) and v["pass"] is True
+
+
 def build_category(sub, ci, call, brand_hit=None):
     """Rounds 1..3 for one category. Returns the category record; status 'complete' or 'failed'."""
     slots = [(w, l) for w in W_TYPES for l in ("A", "B")]
@@ -284,8 +303,9 @@ def build_category(sub, ci, call, brand_hit=None):
         a = call("author", AUTHOR, prompt)
         arr = extract(a["text"], len(open_slots), {"w", "label", "sentence"})
         got = {}
-        if arr is not None and {(o.get("w"), o.get("label")) for o in arr} == set(open_slots) \
-                and len({(o.get("w"), o.get("label")) for o in arr}) == len(open_slots):
+        typed = arr is not None and all(isinstance(o.get(k), str) for o in arr for k in ("w", "label", "sentence"))
+        if typed and {(o["w"], o["label"]) for o in arr} == set(open_slots) \
+                and len({(o["w"], o["label"]) for o in arr}) == len(open_slots):
             got = {(o["w"], o["label"]): o["sentence"] for o in arr}
         r = {"round": rnd, "requested": len(open_slots), "author_reply_readable": bool(got), "new": {}, "checker": None}
         if not got:
@@ -309,22 +329,23 @@ def build_category(sub, ci, call, brand_hit=None):
         c = call("checker", CHECKER, checker_prompt(sub, items))
         carr = extract(c["text"], len(items), {"id", "R1", "R3", "R5", "R6", "R7", "R8", "R9", "pass", "reason"})
         verdict = {}
-        if carr is not None and {o.get("id") for o in carr} == set(idmap):
+        if carr is not None and all(isinstance(o.get("id"), str) for o in carr) and {o["id"] for o in carr} == set(idmap):
             verdict = {idmap[o["id"]]: o for o in carr}
         r["checker"] = {"readable": bool(verdict)}
         for s in order:
             v = verdict.get(s)
-            ok_c = bool(v) and v.get("pass") is True
+            ok_c = checker_item_passes(v)
             r["new"]["|".join(s)] = {"sentence": got[s], "deterministic_fails": det[s],
-                                     "checker": v, "accepted": not det[s] and ok_c}
+                                     "checker": v, "checker_item_consistent": checker_item_consistent(v),
+                                     "accepted": not det[s] and ok_c}
             if not det[s] and ok_c:
                 accepted[s] = got[s]
                 reasons.pop(s, None)
             else:
-                ck = [k for k in ("R1", "R3", "R5", "R6", "R7", "R8", "R9") if v and v.get(k) is False]
+                ck = [k for k in RULES7 if checker_item_consistent(v) and v.get(k) is False]
                 cmap = {"R1": 1, "R3": 2, "R5": 4, "R6": 5, "R7": 6, "R8": 7, "R9": 8}
                 ids_ = sorted(set(det[s]) | {cmap[k] for k in ck})
-                reasons[s] = ids_ if ids_ else ("not checked" if not v else "checker: fail")
+                reasons[s] = ids_ if ids_ else "not checked"
         rounds.append(r)
     status = "complete" if len(accepted) == len(slots) else "failed"
     ceps = [{"cep_id": f"SB-{PREFIX[sub]}-{W_CODE[w]}-{l}", "substrate": sub, "w": w, "half": l, "sentence": accepted[(w, l)]}
@@ -549,76 +570,189 @@ def real_brand_hit():
     return hit
 
 
-def build(same_only=False):
-    sys.path.insert(0, str(HERE))
-    import acquire_v1_29 as Q  # noqa: E402  (guards: lock tag and OSF anchor, one paid job, availability)
-    Q.prereg_guard()
-    Q.other_collection_guard()
-    Q.availability_guard(_utcnow(), models=[AUTHOR["model_id"], CHECKER["model_id"]])
-    A12 = Q.load_a12()
-    A12.require_keys()
-    POSTLOCK.mkdir(parents=True, exist_ok=True)
-    if SET_PATH.exists() and not same_only:
-        sys.exit("REFUSED: the parallel set exists; set building runs once (section 3.1)")
-    spent = sum(json.loads(x).get("usd", 0.0) for p in (CALLS_LOG, TRIAL_CALLS) if p.exists()
-                for x in p.read_text().splitlines() if x.strip())        # the trial's spend counts toward the cap
-    g = SetGuard(spent=spent)
+# ------------------------------------------------------------------ runs once, across processes (r2, NB2)
+STATE_PATH = POSTLOCK / "set_state_v1_29.json"        # 'started' marker of set building
+SAME_STATE = POSTLOCK / "same_state_v1_29.json"       # 'started' marker of the same-situation check
+TRIAL_OK = PREREG / "trial_ok_v1_29.json"             # Pablo's ok, relayed by the control chat (O2, D11)
+TRIAL_PATH = PREREG / "trial_v1_29.json"
+TRIAL_CALLS = PREREG / "trial_calls_v1_29.jsonl"
+TRIAL_STATE = PREREG / "trial_state_v1_29.json"
+TRIAL_FAIL_SHARE_MAX = 0.20                           # SF4: the trial's decision rule (section 3.1)
+NOUN["trial"], CATEGORY_RULE["trial"], PREFIX["trial"] = "running shoes", "No additional rule applies.", "TR"
 
-    def log(rec):
-        with open(CALLS_LOG, "a", encoding="utf-8") as f:
-            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    call = make_caller(A12.CURRENT_DISPATCH, A12._call_with_retry, g, log)
+
+def read_log(path):
+    out = []
+    if Path(path).exists():
+        for line in Path(path).read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                try:
+                    out.append(json.loads(line))
+                except json.JSONDecodeError:
+                    continue                    # a line cut by a crash: its call is counted from its 'start' line
+    return out
+
+
+def logged_state(paths):
+    """Spend and calls per role from call logs. A 'done' record counts at its recorded spend; a 'start' line with no
+    'done' after it (a call cut by a crash) counts at its reservation. Calls are sequential, so starts and dones pair
+    in order. Records of the r1 format (no 'event') count as done."""
+    spend, calls = 0.0, {"author": 0, "checker": 0, "same": 0}
+    for p in paths:
+        pending = []
+        for r in read_log(p):
+            if r.get("event") == "start":
+                calls[r.get("role")] = calls.get(r.get("role"), 0) + 1
+                pending.append(r)
+            else:
+                spend += float(r.get("usd") or 0.0)
+                if pending:
+                    pending.pop(0)
+        spend += sum(float(s.get("reserve_usd") or 0.0) for s in pending)
+    return spend, calls
+
+
+def claim_once(path, what):
+    """Create the step's 'started' marker atomically before its first request; refuse if it exists. The step then runs
+    once across processes; an interrupted run is never resumed (section 3.1, section 4.4 (a))."""
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
     try:
-        if same_only:
-            d = json.loads(SET_PATH.read_text(encoding="utf-8"))
-            SAME_PATH.write_text(json.dumps(same_situation(d, call), indent=1) + "\n")
-            return 0
-        d = build_set(call, real_brand_hit())
+        with open(path, "x", encoding="utf-8") as f:
+            f.write(json.dumps({"step": what, "started_utc": _utcnow().isoformat(), "pid": os.getpid()}) + "\n")
+    except FileExistsError:
+        sys.exit(f"REFUSED: {what} has started before ({Path(path).name} exists); it runs once (section 3.1)")
+
+
+def appender(path):
+    def log(rec):
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            f.flush()
+            os.fsync(f.fileno())
+    return log
+
+
+def build_core(dispatch, call_with_retry, brand_hit, set_path=SET_PATH, calls_log=CALLS_LOG, state_path=STATE_PATH,
+               other_spend_logs=(TRIAL_CALLS,)):
+    """Set building once: refuse if the set file or the 'started' marker exists; budget and spend from the logs; any
+    failure after the marker is written as a failed set record (VOID before collection), never retried."""
+    if Path(set_path).exists():
+        sys.exit("REFUSED: the parallel set exists; set building runs once (section 3.1)")
+    claim_once(state_path, "set building")
+    spend, _c = logged_state([calls_log, *other_spend_logs])
+    _s, calls = logged_state([calls_log])
+    g = SetGuard(spent=spend)
+    g.calls.update({k: calls.get(k, 0) for k in g.calls})
+    call = make_caller(dispatch, call_with_retry, g, appender(calls_log))
+    try:
+        d = build_set(call, brand_hit)
     except GuardStop as e:
         d = {"phase": "v1.29", "status": "failed", "void": f"guard stop during set building: {e}"}
+    except Exception as e:                       # noqa: BLE001  (any failure is recorded; nothing is retried)
+        d = {"phase": "v1.29", "status": "failed",
+             "void": f"set building interrupted ({type(e).__name__}: {str(e)[:200]}); VOID before collection"}
     d["built_utc"] = _utcnow().isoformat()
-    d["spend_usd"] = g.spent
-    SET_PATH.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
+    d["spend_usd_this_step"] = g.spent - spend
+    d["calls_used"] = dict(g.calls)
+    Path(set_path).parent.mkdir(parents=True, exist_ok=True)
+    Path(set_path).write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
     return 0 if d["status"] == "complete" else 5
 
 
-TRIAL_OK = PREREG / "trial_ok_v1_29.json"          # Pablo's ok, relayed by the control chat (O2, D11)
-TRIAL_PATH = PREREG / "trial_v1_29.json"
-TRIAL_CALLS = PREREG / "trial_calls_v1_29.jsonl"
-NOUN["trial"], CATEGORY_RULE["trial"], PREFIX["trial"] = "running shoes", "No additional rule applies.", "TR"
+def same_core(dispatch, call_with_retry, set_path=SET_PATH, same_path=SAME_PATH, calls_log=CALLS_LOG,
+              state_path=SAME_STATE, other_spend_logs=(TRIAL_CALLS,)):
+    """The same-situation check once, on the complete frozen set (budget 'same' from the log)."""
+    d = json.loads(Path(set_path).read_text(encoding="utf-8"))
+    if d.get("status") != "complete":
+        sys.exit("REFUSED: the set is not complete")
+    if Path(same_path).exists():
+        sys.exit("REFUSED: the same-situation record exists; it runs once")
+    claim_once(state_path, "the same-situation check")
+    spend, _c = logged_state([calls_log, *other_spend_logs])
+    _s, calls = logged_state([calls_log])
+    g = SetGuard(spent=spend)
+    g.calls.update({k: calls.get(k, 0) for k in g.calls})
+    call = make_caller(dispatch, call_with_retry, g, appender(calls_log))
+    try:
+        rec = same_situation(d, call)
+    except (GuardStop, Exception) as e:          # noqa: BLE001  (recorded as missing; descriptive only)
+        rec = {"per_category": [], "same_situation_flagged": [], "error": f"{type(e).__name__}: {str(e)[:200]}"}
+    Path(same_path).write_text(json.dumps(rec, indent=1) + "\n")
+    return 0
+
+
+def trial_decision(cr):
+    """SF4: the procedure stands iff the trial category completed and at most 20% of its 14 round-1 sentences failed
+    (any deterministic check, the checker, or an unreadable reply); otherwise the procedure is changed before the lock
+    in a new revision with its own entry (for example a fourth round, or one rebuild of a failed category)."""
+    rounds = cr.get("rounds") or []
+    if not rounds:
+        return {"round1_fail_share": None, "threshold": TRIAL_FAIL_SHARE_MAX, "category_status": cr.get("status"),
+                "decision": "change the procedure before the lock (no round 1 recorded)"}
+    r1 = rounds[0]
+    acc = sum(1 for v in r1["new"].values() if v.get("accepted"))
+    share = 1.0 - acc / r1["requested"]
+    stands = share <= TRIAL_FAIL_SHARE_MAX and cr.get("status") == "complete"
+    return {"round1_requested": r1["requested"], "round1_accepted": acc, "round1_fail_share": share,
+            "threshold": TRIAL_FAIL_SHARE_MAX, "category_status": cr.get("status"),
+            "decision": "procedure stands" if stands else
+            "change the procedure before the lock (a new revision with its own entry)"}
+
+
+def trial_core(dispatch, call_with_retry, brand_hit, ok, trial_path=TRIAL_PATH, calls_log=TRIAL_CALLS,
+               state_path=TRIAL_STATE, set_path=SET_PATH):
+    if Path(trial_path).exists() or Path(set_path).exists():
+        sys.exit("REFUSED: the trial has run, or the real set exists")
+    claim_once(state_path, "the pre-lock trial")
+    g = SetGuard(spent=logged_state([calls_log])[0])
+    g.calls = {"author": MAX_CALLS["author"] - ROUNDS, "checker": MAX_CALLS["checker"] - ROUNDS, "same": MAX_CALLS["same"]}
+    call = make_caller(dispatch, call_with_retry, g, appender(calls_log))
+    try:
+        cr = build_category("trial", 0, call, brand_hit)
+    except (GuardStop, Exception) as e:          # noqa: BLE001
+        cr = {"status": "failed", "stop": f"{type(e).__name__}: {str(e)[:200]}", "rounds": []}
+    doc = {"phase": "v1.29", "step": "pre-lock trial (O2)", "category": "running shoes", "ok": ok, "record": cr,
+           "decision": trial_decision(cr), "spend_usd": g.spent, "finished_utc": _utcnow().isoformat(),
+           "note": "no S_B sentence is created; the trial's sentences are never used as stimuli"}
+    Path(trial_path).write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
+    return 0
+
+
+def _real_env(models_check=True):
+    sys.path.insert(0, str(HERE))
+    import acquire_v1_29 as Q  # noqa: E402  (guards: lock tag and OSF anchor, one paid job, availability, parity)
+    Q.other_collection_guard()
+    if models_check:
+        Q.availability_guard(_utcnow(), models=[AUTHOR["model_id"], CHECKER["model_id"]])
+    A12 = Q.load_a12()
+    A12.require_keys()
+    return Q, A12
+
+
+def build(same_only=False):
+    sys.path.insert(0, str(HERE))
+    import acquire_v1_29 as Q  # noqa: E402
+    Q.prereg_guard()
+    Q.parity_guard(POSTLOCK / "parity_prebuild_v1_29.json")     # SF5: W-P0 to W-P3 before any paid call
+    Q, A12 = _real_env()
+    if same_only:
+        return same_core(A12.CURRENT_DISPATCH, A12._call_with_retry)
+    bh = real_brand_hit()                        # load the coder before the marker (its HOME shim may re-execute)
+    return build_core(A12.CURRENT_DISPATCH, A12._call_with_retry, bh)
 
 
 def trial():
     """O2 / D11: the declared pre-lock trial on a category outside the study ("running shoes"): rounds as section 3.1
     (at most 3 author and 3 checker calls), real models, Paper A's call functions. Refuses without Pablo's recorded ok,
-    once it has run, or once the real set exists. Its spend counts toward the study's $50 hard stop."""
-    sys.path.insert(0, str(HERE))
-    import acquire_v1_29 as Q  # noqa: E402
+    once it has started, or once the real set exists. Its spend counts toward the study's $50 hard stop; its record
+    carries the decision of trial_decision (SF4)."""
     ok = json.loads(TRIAL_OK.read_text(encoding="utf-8")) if TRIAL_OK.exists() else {}
     if not (ok.get("ok") is True and ok.get("by") == "Pablo" and ok.get("text") and ok.get("utc")):
         sys.exit("REFUSED: no recorded ok from Pablo for the pre-lock trial (prereg/trial_ok_v1_29.json)")
-    if TRIAL_PATH.exists() or SET_PATH.exists():
-        sys.exit("REFUSED: the trial has run, or the real set exists")
-    Q.other_collection_guard()
-    Q.availability_guard(_utcnow(), models=[AUTHOR["model_id"], CHECKER["model_id"]])
-    A12 = Q.load_a12()
-    A12.require_keys()
-    g = SetGuard()
-    g.calls = {"author": MAX_CALLS["author"] - ROUNDS, "checker": MAX_CALLS["checker"] - ROUNDS, "same": MAX_CALLS["same"]}
-
-    def log(rec):
-        with open(TRIAL_CALLS, "a", encoding="utf-8") as f:
-            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    call = make_caller(A12.CURRENT_DISPATCH, A12._call_with_retry, g, log)
-    try:
-        cr = build_category("trial", 0, call, real_brand_hit())
-    except GuardStop as e:
-        cr = {"status": "failed", "stop": str(e)}
-    doc = {"phase": "v1.29", "step": "pre-lock trial (O2)", "category": "running shoes", "ok": ok, "record": cr,
-           "spend_usd": g.spent, "finished_utc": _utcnow().isoformat(),
-           "note": "no S_B sentence is created; the trial's sentences are never used as stimuli"}
-    TRIAL_PATH.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
-    return 0
+    Q, A12 = _real_env()
+    bh = real_brand_hit()
+    return trial_core(A12.CURRENT_DISPATCH, A12._call_with_retry, bh, ok)
 
 
 def main():

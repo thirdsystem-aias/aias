@@ -8,7 +8,7 @@
   6
  ],
  "raw_records": 1305,
- "seconds": 46.9,
+ "seconds": 25.6,
  "verdicts": {
   "H32b_Parallel": "CONFIRMED",
   "H32b_SameUniverse": "DESCRIPTIVE",
@@ -27,9 +27,8 @@
   "label": "CONFIRMED"
  },
  "reading_cell": "CONFIRMED|descriptive",
- "delta_a": -0.43172120059056407,
- "label_not_a_verdict": "UNDETERMINED",
- "delta_a_ci90": [
+ "delta_a_descriptive": -0.43172120059056407,
+ "delta_a_ci90_descriptive": [
   -0.7347903157547984,
   -0.19057841619702653
  ],
@@ -67,7 +66,6 @@
   "per_w_jaccard_A_vs_B",
   "rho_S_per_category",
   "rho_S_without_GPT6_Astra",
-  "rho_v126_W0_vs_P0",
   "run_split_reliability",
   "set_record"
  ],
@@ -83,5 +81,5 @@
    "lapack": "accelerate"
   }
  },
- "scorer_sha256": "320146d570e5dad24b4c52c3fd8c3e95ef13be8976dbb30741b30cfd831eeaf3"
+ "scorer_sha256": "0bf2e875afcd5c29a711babe01ab2d21d7166b5f3e3ec05e435e938078949a9b"
 }

@@ -206,9 +206,10 @@ def other_collection_guard(commands=None):
 class Guard:
     """Cost guard and windows, checked before every request (as acquire_v1_12.Guard, today's prices)."""
 
-    def __init__(self, spent=0.0, approved=False, clock=None, first_call=None):
+    def __init__(self, spent=0.0, approved=False, clock=None, first_call=None, bill_failed=False):
         self.spent, self.reserved, self.approved, self.stopped = float(spent), 0.0, approved, None
         self.first_call = first_call            # datetime of the first collection request (72-hour rule)
+        self.bill_failed = bill_failed          # r2: count every failed request at its reservation (section 6.1)
         self.clock = clock or (lambda: _utcnow())      # looked up at call time (one clock for every check)
         self.lock = threading.Lock()
 
@@ -284,6 +285,7 @@ def make_sender(dispatch, call_with_retry, served_ok, guard, pause, sleep=time.s
                 out = dispatch[model["provider"]](model_id, prompt, search, system)
             except Exception as e:
                 timeout = "timeout" in (type(e).__name__ + type(e.__cause__).__name__ + str(e)).lower()
+                timeout = timeout or guard.bill_failed
                 billed.append({"utc": when, "usd": w if timeout else 0.0, "estimated": timeout,
                                "input_tokens": None, "output_tokens": None, "thinking_tokens": None,
                                "error": type(e).__name__})
@@ -480,8 +482,32 @@ def dry_run(out_path=DRY_RUN_PATH, clock=None, probes_path=DRY_PROBES):
     return doc
 
 
+# ------------------------------------------------------------------ parity before money (r2, SF5)
+PARITY_GATES = ("W-P0", "W-P1", "W-P2", "W-P3")
+
+
+def parity_guard(out_path, runner=None):
+    """W-P0 to W-P3 (score_v1_29.py --parity, no new data) before the first paid request of set building or of the
+    collection; a failed or missing gate refuses, so VOID (f) cannot follow the spend (section 8)."""
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    if runner is None:
+        r = subprocess.run([sys.executable, str(HERE / "score_v1_29.py"), "--parity", str(out_path)],
+                           capture_output=True, text=True, cwd=str(ROOT), timeout=1800)
+        if r.returncode != 0:
+            sys.exit(f"REFUSED: the parity run failed: {r.stderr[-500:]}")
+    else:
+        runner(out_path)
+    doc = json.loads(out_path.read_text(encoding="utf-8"))
+    gates = {g.get("gate"): g.get("pass") for g in doc.get("gates", [])}
+    bad = [g for g in PARITY_GATES if gates.get(g) is not True]
+    if bad:
+        sys.exit(f"REFUSED: parity gate(s) {bad} failed or missing before a paid step (section 8)")
+    return gates
+
+
 # ------------------------------------------------------------------ collect (refuses before the lock)
-def collect(approve_past_48=False):
+def collect(approve_past_48=False, bill_failed=False):
     """--collect. Refuses unless: tag v1.29-prereg-r1 is on origin and the OSF anchor file names its commit; now is
     inside a window; no other paid collection runs; the collection ahead is recorded complete (queue record); the set
     anchor names the probe file; the availability record is at most 48 h old. Then sends with Paper A's imported call
@@ -495,6 +521,7 @@ def collect(approve_past_48=False):
     q = queue_guard(now)
     print(f"queue guard passed: {q.get('study')} last call {q['last_call_utc']}")
     availability_guard(now)
+    parity_guard(V129 / "data/parity_precollect_v1_29.json")      # SF5: W-P0 to W-P3 before any collection call
     A12 = load_a12()
     A12.require_keys()                      # exits naming any missing variable; never prints a key
     probes, sha = load_probes()
@@ -502,11 +529,13 @@ def collect(approve_past_48=False):
     specs = build_specs(probes)
     prior = read_raw(RAW_PATH)
     spent = sum(float(r.get("usd_billed") or 0.0) for r in prior)
-    for p in (SET_CALLS, V129 / "prereg/trial_calls_v1_29.jsonl"):      # set building and the pre-lock trial count
-        if p.exists():
-            spent += sum(float(json.loads(x).get("usd") or 0.0) for x in p.read_text().splitlines() if x.strip())
+    sys.path.insert(0, str(HERE))
+    import build_parallel_set_v1_29 as BS  # noqa: E402  (its log reader: a call cut by a crash counts at its reserve)
+    spent += BS.logged_state([SET_CALLS, V129 / "prereg/trial_calls_v1_29.jsonl"])[0]   # set building and the trial
     first = min((datetime.fromisoformat(r["started_utc"]) for r in prior if r.get("started_utc")), default=None)
-    guard = Guard(spent=spent, approved=approve_past_48, first_call=first)
+    guard = Guard(spent=spent, approved=approve_past_48, first_call=first, bill_failed=bill_failed)
+    if bill_failed:
+        log_guard({"event": "every failed request counted at its reservation (--bill-failed-at-reservation)"}, GUARD_LOG)
     if approve_past_48:
         log_guard({"event": "approval to spend past $48 (--approve-past-48)", "spend_so_far": spent}, GUARD_LOG)
     log_guard({"event": "collect start", "commit": commit, "spend_so_far": spent}, GUARD_LOG)
@@ -522,11 +551,13 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--collect", action="store_true")
     ap.add_argument("--approve-past-48", action="store_true")
+    ap.add_argument("--bill-failed-at-reservation", action="store_true",
+                    help="section 6.1: set by the coordinator if v1.26's billing exceeded its recorded spend by >5%%")
     a = ap.parse_args()
     if a.dry_run:
         print(json.dumps(dry_run(), indent=1))
     elif a.collect:
-        sys.exit(collect(a.approve_past_48))
+        sys.exit(collect(a.approve_past_48, a.bill_failed_at_reservation))
     else:
         ap.print_help()
 

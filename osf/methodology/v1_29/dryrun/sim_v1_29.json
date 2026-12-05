@@ -52,7 +52,7 @@
   "v119_rel_median": 0.4591821036556353,
   "source": "osf/methodology/v1_19/outputs/v119_verdicts.json"
  },
- "scorer_sha256": "d32e0ceee23a1a095af6141d54b546071790c395c3e19c24b12900977dcabb76",
+ "scorer_sha256": "0bf2e875afcd5c29a711babe01ab2d21d7166b5f3e3ec05e435e938078949a9b",
  "simulator_sha256": "88cfbeb3c91919b1a5607765cbaf0c41863a723929192bc7547510c1607954b8",
  "environment": {
   "python": "3.14.4 (v3.14.4:23116f998f6, Apr  7 2026, 09:45:22) [Clang 17.0.0 (clang-1700.6.4.2)]",
@@ -541,5 +541,5 @@
   "mode": "descriptive",
   "rule": "the FALSIFIED edge is the smallest of 0.25, 0.30, 0.35, 0.40 at which every criterion holds; if none does, H32b_SameUniverse is descriptive (Delta_A with its interval) and the reading uses the primary's row only"
  },
- "seconds": 1046.0
+ "seconds": 917.0
 }

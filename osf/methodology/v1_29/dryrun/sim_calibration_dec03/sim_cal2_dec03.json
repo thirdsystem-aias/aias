@@ -1,0 +1,558 @@
+{
+ "phase": "v1.29",
+ "kind": "precision and false-alarm simulation (synthetic; no model call)",
+ "seed": 129300,
+ "reps": 8,
+ "n_perm": 199,
+ "tau_d": 0.5,
+ "calibrations": [
+  [
+   2.5,
+   1.25
+  ],
+  [
+   2.5,
+   1.5
+  ],
+  [
+   2.5,
+   2.0
+  ],
+  [
+   2.0,
+   1.5
+  ]
+ ],
+ "split_subset": [
+  6,
+  20,
+  22,
+  30,
+  34,
+  44,
+  48,
+  54,
+  70,
+  78,
+  84,
+  98,
+  100,
+  116,
+  122,
+  126
+ ],
+ "note": "rel~ in the simulation = median over 16 of the 64 splits (fixed seeded subset [6, 20, 22, 30, 34, 44, 48, 54, 70, 78, 84, 98, 100, 116, 122, 126]); MIN_SPLITS is scaled to half of that subset (8 of 16) in the simulated verdicts",
+ "accept": {
+  "mean_delta_abs_max": 0.05,
+  "false_falsified_max": 0.1,
+  "undetermined_max": 0.2,
+  "false_confirmed_max": 0.2,
+  "stated_authoring_effect": "AUTH_1.0"
+ },
+ "edges": [
+  0.25,
+  0.3,
+  0.35,
+  0.4
+ ],
+ "paper_a_real": {
+  "v119_median_r": 0.29801192259322673,
+  "v119_rel_median": 0.4591821036556353,
+  "source": "osf/methodology/v1_19/outputs/v119_verdicts.json"
+ },
+ "scorer_sha256": "97043f988102ab2c021653b64888508c0ded663f36dbc05a7c09491b1ffe4118",
+ "simulator_sha256": "1b1069d806bda091c2049ef60b090dd8d61e7598fe535d0b3cb67efc8131751e",
+ "environment": {
+  "python": "3.14.4 (v3.14.4:23116f998f6, Apr  7 2026, 09:45:22) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "implementation": "CPython",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "numpy_config": {
+   "blas": "accelerate",
+   "lapack": "accelerate"
+  }
+ },
+ "scenarios": {
+  "c2.5_k1.25_U0_no_authoring_effect": {
+   "sharpness_c": 2.5,
+   "kappa": 1.25,
+   "rho_S": {
+    "mean": 0.30366596166419346,
+    "p10": 0.09933621933621933,
+    "median": 0.28153858131925447,
+    "p90": 0.5058029811868894,
+    "n": 8
+   },
+   "rel0": {
+    "mean": 0.2912654576873586,
+    "p10": 0.1303094647852982,
+    "median": 0.31927983085053935,
+    "p90": 0.440989181285899,
+    "n": 8
+   },
+   "rel1": {
+    "mean": 0.2988524647665231,
+    "p10": 0.20061123611352938,
+    "median": 0.27254942514229574,
+    "p90": 0.4143783582832241,
+    "n": 8
+   },
+   "rho_exp": {
+    "mean": 0.2743837884962712,
+    "p10": 0.1823826140091675,
+    "median": 0.2918245671340609,
+    "p90": 0.3520094359772117,
+    "n": 8
+   },
+   "delta": {
+    "mean": -0.029282173167922212,
+    "p10": -0.2546421104691838,
+    "median": -0.007845812320854864,
+    "p90": 0.16411997156551283,
+    "n": 8
+   },
+   "n": {
+    "mean": 52.75,
+    "p10": 50.1,
+    "median": 53.5,
+    "p90": 54.6,
+    "n": 8
+   },
+   "rated0": {
+    "mean": 58.0,
+    "p10": 55.1,
+    "median": 58.5,
+    "p90": 60.3,
+    "n": 8
+   },
+   "rated1": {
+    "mean": 57.25,
+    "p10": 55.7,
+    "median": 57.0,
+    "p90": 59.3,
+    "n": 8
+   },
+   "sep_naming": {
+    "mean": -0.30438509771662925,
+    "p10": -0.4539497247301173,
+    "median": -0.3397013544368628,
+    "p90": -0.09295177858515613,
+    "n": 8
+   },
+   "H32b_Parallel": {
+    "CONFIRMED": 0.125,
+    "FALSIFIED": 0.5,
+    "MARGINAL": 0.375
+   },
+   "H32b_SameUniverse": {
+    "edge_0.25": {
+     "CONFIRMED": 0.125,
+     "UNDETERMINED": 0.875
+    },
+    "edge_0.30": {
+     "CONFIRMED": 0.125,
+     "UNDETERMINED": 0.875
+    },
+    "edge_0.35": {
+     "CONFIRMED": 0.125,
+     "UNDETERMINED": 0.875
+    },
+    "edge_0.40": {
+     "CONFIRMED": 0.125,
+     "UNDETERMINED": 0.875
+    }
+   },
+   "tau_a": 0.0,
+   "reps": 8
+  },
+  "c2.5_k1.5_U0_no_authoring_effect": {
+   "sharpness_c": 2.5,
+   "kappa": 1.5,
+   "rho_S": {
+    "mean": 0.239665034123994,
+    "p10": 0.15716323397003618,
+    "median": 0.17888217838361176,
+    "p90": 0.4242303370786517,
+    "n": 8
+   },
+   "rel0": {
+    "mean": 0.24014491640279723,
+    "p10": 0.05835987582363848,
+    "median": 0.27902132173407895,
+    "p90": 0.34766030564689115,
+    "n": 8
+   },
+   "rel1": {
+    "mean": 0.28581922684482575,
+    "p10": 0.1623863767179013,
+    "median": 0.29519959558164743,
+    "p90": 0.39818980366739243,
+    "n": 8
+   },
+   "rho_exp": {
+    "mean": 0.2391698240464394,
+    "p10": 0.1529917966270407,
+    "median": 0.26103480388962236,
+    "p90": 0.30630225190210886,
+    "n": 8
+   },
+   "delta": {
+    "mean": -0.0004952100775546114,
+    "p10": -0.1594034949931627,
+    "median": 0.0568037268598499,
+    "p90": 0.1126025464957103,
+    "n": 8
+   },
+   "n": {
+    "mean": 56.125,
+    "p10": 53.4,
+    "median": 56.5,
+    "p90": 58.3,
+    "n": 8
+   },
+   "rated0": {
+    "mean": 60.875,
+    "p10": 58.1,
+    "median": 61.0,
+    "p90": 64.0,
+    "n": 8
+   },
+   "rated1": {
+    "mean": 60.25,
+    "p10": 58.0,
+    "median": 59.5,
+    "p90": 62.6,
+    "n": 8
+   },
+   "sep_naming": {
+    "mean": -0.3389619507766951,
+    "p10": -0.45651791256731633,
+    "median": -0.3495082006036494,
+    "p90": -0.21885755834552148,
+    "n": 8
+   },
+   "H32b_Parallel": {
+    "FALSIFIED": 0.75,
+    "MARGINAL": 0.25
+   },
+   "H32b_SameUniverse": {
+    "edge_0.25": {
+     "CONFIRMED": 0.125,
+     "UNDETERMINED": 0.875
+    },
+    "edge_0.30": {
+     "CONFIRMED": 0.125,
+     "UNDETERMINED": 0.875
+    },
+    "edge_0.35": {
+     "CONFIRMED": 0.125,
+     "UNDETERMINED": 0.875
+    },
+    "edge_0.40": {
+     "CONFIRMED": 0.125,
+     "UNDETERMINED": 0.875
+    }
+   },
+   "tau_a": 0.0,
+   "reps": 8
+  },
+  "c2.5_k2.0_U0_no_authoring_effect": {
+   "sharpness_c": 2.5,
+   "kappa": 2.0,
+   "rho_S": {
+    "mean": 0.36286907692647924,
+    "p10": 0.28166656310840477,
+    "median": 0.3615889636832045,
+    "p90": 0.4485340962909619,
+    "n": 8
+   },
+   "rel0": {
+    "mean": 0.36145746332103124,
+    "p10": 0.30199328848677803,
+    "median": 0.349715846229794,
+    "p90": 0.43469983466713513,
+    "n": 8
+   },
+   "rel1": {
+    "mean": 0.34627721351135365,
+    "p10": 0.19437180604004062,
+    "median": 0.38376345332890205,
+    "p90": 0.4333712327105823,
+    "n": 8
+   },
+   "rho_exp": {
+    "mean": 0.34845847548791914,
+    "p10": 0.24716443372307165,
+    "median": 0.3732027092099697,
+    "p90": 0.39730224207166936,
+    "n": 8
+   },
+   "delta": {
+    "mean": -0.01441060143856012,
+    "p10": -0.19584345643594356,
+    "median": 0.011613745526765196,
+    "p90": 0.11472995019321008,
+    "n": 8
+   },
+   "n": {
+    "mean": 62.375,
+    "p10": 61.0,
+    "median": 62.0,
+    "p90": 64.0,
+    "n": 8
+   },
+   "rated0": {
+    "mean": 66.0,
+    "p10": 63.7,
+    "median": 65.5,
+    "p90": 68.3,
+    "n": 8
+   },
+   "rated1": {
+    "mean": 65.875,
+    "p10": 64.7,
+    "median": 65.5,
+    "p90": 67.3,
+    "n": 8
+   },
+   "sep_naming": {
+    "mean": -0.4283991719229847,
+    "p10": -0.4945208645721611,
+    "median": -0.45818960478907145,
+    "p90": -0.3012371439605571,
+    "n": 8
+   },
+   "H32b_Parallel": {
+    "FALSIFIED": 0.375,
+    "MARGINAL": 0.625
+   },
+   "H32b_SameUniverse": {
+    "edge_0.25": {
+     "CONFIRMED": 0.5,
+     "MARGINAL": 0.25,
+     "UNDETERMINED": 0.25
+    },
+    "edge_0.30": {
+     "CONFIRMED": 0.5,
+     "MARGINAL": 0.25,
+     "UNDETERMINED": 0.25
+    },
+    "edge_0.35": {
+     "CONFIRMED": 0.5,
+     "MARGINAL": 0.25,
+     "UNDETERMINED": 0.25
+    },
+    "edge_0.40": {
+     "CONFIRMED": 0.5,
+     "MARGINAL": 0.25,
+     "UNDETERMINED": 0.25
+    }
+   },
+   "tau_a": 0.0,
+   "reps": 8
+  },
+  "c2.0_k1.5_U0_no_authoring_effect": {
+   "sharpness_c": 2.0,
+   "kappa": 1.5,
+   "rho_S": {
+    "mean": 0.3330217671629947,
+    "p10": 0.20067996485713932,
+    "median": 0.3579983519915185,
+    "p90": 0.4271458195364712,
+    "n": 8
+   },
+   "rel0": {
+    "mean": 0.3098980983059366,
+    "p10": 0.11519246694710336,
+    "median": 0.37284273171948173,
+    "p90": 0.45246604627782694,
+    "n": 8
+   },
+   "rel1": {
+    "mean": 0.3426597447169317,
+    "p10": 0.2446869201181682,
+    "median": 0.31386970744222986,
+    "p90": 0.4787924933468681,
+    "n": 8
+   },
+   "rho_exp": {
+    "mean": 0.307112331134462,
+    "p10": 0.22200343700178923,
+    "median": 0.3287810592348781,
+    "p90": 0.3809292735839175,
+    "n": 8
+   },
+   "delta": {
+    "mean": -0.025909436028532618,
+    "p10": -0.13055051194046866,
+    "median": -0.04809306680986408,
+    "p90": 0.11465471242033513,
+    "n": 8
+   },
+   "n": {
+    "mean": 60.125,
+    "p10": 57.7,
+    "median": 60.5,
+    "p90": 62.3,
+    "n": 8
+   },
+   "rated0": {
+    "mean": 64.5,
+    "p10": 62.0,
+    "median": 63.5,
+    "p90": 68.3,
+    "n": 8
+   },
+   "rated1": {
+    "mean": 64.125,
+    "p10": 61.4,
+    "median": 64.5,
+    "p90": 67.0,
+    "n": 8
+   },
+   "sep_naming": {
+    "mean": -0.3972169749896606,
+    "p10": -0.5294923976157888,
+    "median": -0.4061141842809209,
+    "p90": -0.2714084131755707,
+    "n": 8
+   },
+   "H32b_Parallel": {
+    "FALSIFIED": 0.25,
+    "MARGINAL": 0.75
+   },
+   "H32b_SameUniverse": {
+    "edge_0.25": {
+     "CONFIRMED": 0.25,
+     "MARGINAL": 0.125,
+     "UNDETERMINED": 0.625
+    },
+    "edge_0.30": {
+     "CONFIRMED": 0.25,
+     "MARGINAL": 0.125,
+     "UNDETERMINED": 0.625
+    },
+    "edge_0.35": {
+     "CONFIRMED": 0.25,
+     "MARGINAL": 0.125,
+     "UNDETERMINED": 0.625
+    },
+    "edge_0.40": {
+     "CONFIRMED": 0.25,
+     "MARGINAL": 0.125,
+     "UNDETERMINED": 0.625
+    }
+   },
+   "tau_a": 0.0,
+   "reps": 8
+  }
+ },
+ "acceptance": {
+  "edge_0.25": {
+   "criteria": {
+    "c2.5_k1.25_U0_no_authoring_effect": {
+     "mean_delta": -0.029282173167922212,
+     "false_falsified": 0.0,
+     "undetermined": 0.875
+    },
+    "c2.5_k1.5_U0_no_authoring_effect": {
+     "mean_delta": -0.0004952100775546114,
+     "false_falsified": 0.0,
+     "undetermined": 0.875
+    },
+    "c2.5_k2.0_U0_no_authoring_effect": {
+     "mean_delta": -0.01441060143856012,
+     "false_falsified": 0.0,
+     "undetermined": 0.25
+    },
+    "c2.0_k1.5_U0_no_authoring_effect": {
+     "mean_delta": -0.025909436028532618,
+     "false_falsified": 0.0,
+     "undetermined": 0.625
+    }
+   },
+   "passes": false
+  },
+  "edge_0.30": {
+   "criteria": {
+    "c2.5_k1.25_U0_no_authoring_effect": {
+     "mean_delta": -0.029282173167922212,
+     "false_falsified": 0.0,
+     "undetermined": 0.875
+    },
+    "c2.5_k1.5_U0_no_authoring_effect": {
+     "mean_delta": -0.0004952100775546114,
+     "false_falsified": 0.0,
+     "undetermined": 0.875
+    },
+    "c2.5_k2.0_U0_no_authoring_effect": {
+     "mean_delta": -0.01441060143856012,
+     "false_falsified": 0.0,
+     "undetermined": 0.25
+    },
+    "c2.0_k1.5_U0_no_authoring_effect": {
+     "mean_delta": -0.025909436028532618,
+     "false_falsified": 0.0,
+     "undetermined": 0.625
+    }
+   },
+   "passes": false
+  },
+  "edge_0.35": {
+   "criteria": {
+    "c2.5_k1.25_U0_no_authoring_effect": {
+     "mean_delta": -0.029282173167922212,
+     "false_falsified": 0.0,
+     "undetermined": 0.875
+    },
+    "c2.5_k1.5_U0_no_authoring_effect": {
+     "mean_delta": -0.0004952100775546114,
+     "false_falsified": 0.0,
+     "undetermined": 0.875
+    },
+    "c2.5_k2.0_U0_no_authoring_effect": {
+     "mean_delta": -0.01441060143856012,
+     "false_falsified": 0.0,
+     "undetermined": 0.25
+    },
+    "c2.0_k1.5_U0_no_authoring_effect": {
+     "mean_delta": -0.025909436028532618,
+     "false_falsified": 0.0,
+     "undetermined": 0.625
+    }
+   },
+   "passes": false
+  },
+  "edge_0.40": {
+   "criteria": {
+    "c2.5_k1.25_U0_no_authoring_effect": {
+     "mean_delta": -0.029282173167922212,
+     "false_falsified": 0.0,
+     "undetermined": 0.875
+    },
+    "c2.5_k1.5_U0_no_authoring_effect": {
+     "mean_delta": -0.0004952100775546114,
+     "false_falsified": 0.0,
+     "undetermined": 0.875
+    },
+    "c2.5_k2.0_U0_no_authoring_effect": {
+     "mean_delta": -0.01441060143856012,
+     "false_falsified": 0.0,
+     "undetermined": 0.25
+    },
+    "c2.0_k1.5_U0_no_authoring_effect": {
+     "mean_delta": -0.025909436028532618,
+     "false_falsified": 0.0,
+     "undetermined": 0.625
+    }
+   },
+   "passes": false
+  },
+  "chosen_falsified_edge": null,
+  "mode": "descriptive",
+  "rule": "the FALSIFIED edge is the smallest of 0.25, 0.30, 0.35, 0.40 at which every criterion holds; if none does, H32b_SameUniverse is descriptive (Delta_A with its interval) and the reading uses the primary's row only"
+ },
+ "seconds": 85.8
+}

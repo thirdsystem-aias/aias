@@ -157,9 +157,89 @@ class SetBuilder(unittest.TestCase):
         self.assertEqual(len(BS.STOP), 68)
 
     def test_appendices_equal_prompt_files(self):
-        doc = (V129 / "prereg/PRE_REGISTRATION_v1_29_DRAFT_r1.md").read_text(encoding="utf-8")
-        for name in ("author", "regen", "checker", "same"):
-            self.assertIn("```text\n" + BS.prompt_text(name) + "```", doc, name)
+        for rev in ("r1", "r2"):                           # the prompts did not change from r1 to r2
+            doc = (V129 / f"prereg/PRE_REGISTRATION_v1_29_DRAFT_{rev}.md").read_text(encoding="utf-8")
+            for name in ("author", "regen", "checker", "same"):
+                self.assertIn("```text\n" + BS.prompt_text(name) + "```", doc, f"{rev} {name}")
+
+
+class RunsOnce(unittest.TestCase):
+    """r2 (review R43 NB2, n1, SF4, SF5): set building runs once across processes, the budget and spend survive a
+    crash, inconsistent checker items do not pass, the trial has a decision rule, parity runs before money."""
+
+    def _world(self, fail_at=None):
+        w = BS.FakeWorld(fixed=True)
+        disp = w.dispatch()
+        n = {"k": 0}
+
+        def wrap(provider):
+            def call(model_id, prompt, search, system=None):
+                n["k"] += 1
+                if fail_at is not None and n["k"] == fail_at:
+                    raise RuntimeError("simulated crash")
+                return disp[provider](model_id, prompt, search, system)
+            return call
+        return {p: wrap(p) for p in disp}
+
+    def test_interrupted_build_is_recorded_and_never_rerun(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            paths = dict(set_path=d / "set.json", calls_log=d / "calls.jsonl", state_path=d / "state.json",
+                         other_spend_logs=())
+            rc = BS.build_core(self._world(fail_at=3), BS.simple_retry, BS.fake_brand_hit, **paths)
+            doc = json.loads((d / "set.json").read_text())
+            self.assertEqual(rc, 5)
+            self.assertEqual(doc["status"], "failed")
+            self.assertIn("interrupted", doc["void"])
+            (d / "set.json").unlink()                       # even with the set record gone, the marker refuses
+            with self.assertRaises(SystemExit):
+                BS.build_core(self._world(), BS.simple_retry, BS.fake_brand_hit, **paths)
+
+    def test_hard_kill_leaves_marker_and_budget(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            log = d / "calls.jsonl"
+            BS.claim_once(d / "state.json", "set building")
+            recs = [{"event": "start", "role": "author", "reserve_usd": 0.17184}] * 15
+            log.write_text("".join(json.dumps(r) + "\n" for r in recs))
+            spend, calls = BS.logged_state([log])
+            self.assertEqual(calls["author"], 15)
+            self.assertAlmostEqual(spend, 15 * 0.17184)
+            with self.assertRaises(SystemExit):
+                BS.build_core(self._world(), BS.simple_retry, BS.fake_brand_hit, set_path=d / "set.json",
+                              calls_log=log, state_path=d / "state.json", other_spend_logs=())
+            g = BS.SetGuard()
+            g.calls.update(calls)
+            call = BS.make_caller(self._world(), BS.simple_retry, g, lambda r: None)
+            with self.assertRaises(BS.GuardStop):
+                call("author", BS.AUTHOR, "x shop for car. x")
+
+    def test_inconsistent_checker_item_is_not_accepted(self):
+        good = {k: True for k in BS.RULES7}
+        self.assertTrue(BS.checker_item_passes(dict(good, **{"pass": True})))
+        self.assertFalse(BS.checker_item_passes(dict(good, R5=False, **{"pass": True})))
+        self.assertFalse(BS.checker_item_consistent(dict(good, **{"pass": False})))
+        self.assertFalse(BS.checker_item_passes({"pass": True}))
+
+    def test_trial_decision(self):
+        def cr(acc, status="complete"):
+            new = {f"s{i}": {"accepted": i < acc} for i in range(14)}
+            return {"status": status, "rounds": [{"requested": 14, "new": new}]}
+        self.assertEqual(BS.trial_decision(cr(12))["decision"], "procedure stands")          # 2 of 14 = 14% fail
+        self.assertTrue(BS.trial_decision(cr(11))["decision"].startswith("change"))          # 3 of 14 = 21% fail
+        self.assertTrue(BS.trial_decision(cr(14, "failed"))["decision"].startswith("change"))
+        self.assertTrue(BS.trial_decision({"status": "failed", "rounds": []})["decision"].startswith("change"))
+
+    def test_parity_guard_refuses_a_failed_gate(self):
+        def runner(ok):
+            def run(path):
+                Path(path).write_text(json.dumps({"gates": [{"gate": g, "pass": ok or g != "W-P2"}
+                                                            for g in Q.PARITY_GATES]}))
+            return run
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(set(Q.parity_guard(Path(d) / "p.json", runner(True))), set(Q.PARITY_GATES))
+            with self.assertRaises(SystemExit):
+                Q.parity_guard(Path(d) / "p2.json", runner(False))
 
 
 class Probes(unittest.TestCase):

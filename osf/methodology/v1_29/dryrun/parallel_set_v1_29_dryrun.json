@@ -40,6 +40,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with whom|A": {
@@ -57,6 +58,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|A": {
@@ -74,6 +76,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|A": {
@@ -93,6 +96,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": false
       },
       "why|B": {
@@ -110,6 +114,7 @@
         "pass": false,
         "reason": "two cue types"
        },
+       "checker_item_consistent": true,
        "accepted": false
       },
       "with whom|B": {
@@ -127,6 +132,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "where|A": {
@@ -144,6 +150,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "where|B": {
@@ -161,6 +168,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|B": {
@@ -178,6 +186,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|B": {
@@ -195,6 +204,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|A": {
@@ -212,6 +222,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|B": {
@@ -231,6 +242,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": false
       },
       "while|B": {
@@ -248,6 +260,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|A": {
@@ -265,6 +278,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       }
      },
@@ -292,6 +306,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|B": {
@@ -309,6 +324,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|B": {
@@ -326,6 +342,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       }
      },
@@ -467,6 +484,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|A": {
@@ -484,6 +502,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|B": {
@@ -501,6 +520,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "where|A": {
@@ -518,6 +538,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|B": {
@@ -535,6 +556,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|B": {
@@ -552,6 +574,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|B": {
@@ -569,6 +592,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|A": {
@@ -586,6 +610,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|A": {
@@ -603,6 +628,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|A": {
@@ -620,6 +646,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|B": {
@@ -637,6 +664,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with whom|A": {
@@ -654,6 +682,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with whom|B": {
@@ -671,6 +700,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|A": {
@@ -688,6 +718,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       }
      },
@@ -811,84 +842,98 @@
        "sentence": "I want cosmetics for event x4a and x4b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "when|B": {
        "sentence": "I want cosmetics for event x3a and x3b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "while|A": {
        "sentence": "I want cosmetics for event x6a and x6b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "with what|B": {
        "sentence": "I want cosmetics for event x11a and x11b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "when|A": {
        "sentence": "I want cosmetics for event x2a and x2b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "with whom|B": {
        "sentence": "I want cosmetics for event x9a and x9b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "with what|A": {
        "sentence": "I want cosmetics for event x10a and x10b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "how feeling|B": {
        "sentence": "I want cosmetics for event x13a and x13b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "why|B": {
        "sentence": "I want cosmetics for event x1a and x1b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "how feeling|A": {
        "sentence": "I want cosmetics for event x12a and x12b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "where|B": {
        "sentence": "I want cosmetics for event x5a and x5b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "with whom|A": {
        "sentence": "I want cosmetics for event x8a and x8b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "why|A": {
        "sentence": "I want cosmetics for event x0a and x0b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       },
       "while|B": {
        "sentence": "I want cosmetics for event x7a and x7b.",
        "deterministic_fails": [],
        "checker": null,
+       "checker_item_consistent": false,
        "accepted": false
       }
      },
@@ -916,6 +961,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with whom|A": {
@@ -933,6 +979,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|B": {
@@ -950,6 +997,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|A": {
@@ -967,6 +1015,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|B": {
@@ -984,6 +1033,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|A": {
@@ -1001,6 +1051,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|A": {
@@ -1018,6 +1069,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|B": {
@@ -1035,6 +1087,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "where|A": {
@@ -1052,6 +1105,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|A": {
@@ -1069,6 +1123,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with whom|B": {
@@ -1086,6 +1141,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|A": {
@@ -1103,6 +1159,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|B": {
@@ -1120,6 +1177,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|B": {
@@ -1137,6 +1195,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       }
      },
@@ -1271,6 +1330,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with whom|B": {
@@ -1288,6 +1348,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|B": {
@@ -1305,6 +1366,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|A": {
@@ -1322,6 +1384,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "where|B": {
@@ -1339,6 +1402,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|B": {
@@ -1356,6 +1420,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|A": {
@@ -1376,6 +1441,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": false
       },
       "where|A": {
@@ -1393,6 +1459,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|A": {
@@ -1410,6 +1477,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|B": {
@@ -1427,6 +1495,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|A": {
@@ -1444,6 +1513,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|B": {
@@ -1461,6 +1531,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|A": {
@@ -1478,6 +1549,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|B": {
@@ -1495,6 +1567,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       }
      },
@@ -1522,6 +1595,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       }
      },
@@ -1656,6 +1730,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|B": {
@@ -1673,6 +1748,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|A": {
@@ -1690,6 +1766,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|A": {
@@ -1707,6 +1784,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|A": {
@@ -1724,6 +1802,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|A": {
@@ -1741,6 +1820,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "how feeling|B": {
@@ -1758,6 +1838,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "when|B": {
@@ -1775,6 +1856,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "why|B": {
@@ -1792,6 +1874,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with whom|B": {
@@ -1809,6 +1892,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "where|A": {
@@ -1826,6 +1910,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "while|A": {
@@ -1843,6 +1928,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with what|B": {
@@ -1860,6 +1946,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       },
       "with whom|A": {
@@ -1877,6 +1964,7 @@
         "pass": true,
         "reason": ""
        },
+       "checker_item_consistent": true,
        "accepted": true
       }
      },

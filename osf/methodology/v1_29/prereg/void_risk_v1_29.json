@@ -1,0 +1,45 @@
+{
+ "phase": "v1.29",
+ "draft": "r2",
+ "label": "ESTIMATE (independence assumption stated in the docstring)",
+ "rounds": 3,
+ "slots": 70,
+ "rows": [
+  {
+   "q": 0.05,
+   "slot_open_after_3_rounds": 0.00012500000000000003,
+   "set_completes": 0.991287627684417
+  },
+  {
+   "q": 0.1,
+   "slot_open_after_3_rounds": 0.0010000000000000002,
+   "set_completes": 0.9323611649219126
+  },
+  {
+   "q": 0.15,
+   "slot_open_after_3_rounds": 0.0033749999999999995,
+   "set_completes": 0.7892678217666047
+  },
+  {
+   "q": 0.2,
+   "slot_open_after_3_rounds": 0.008000000000000002,
+   "set_completes": 0.5699241376754488
+  },
+  {
+   "q": 0.25,
+   "slot_open_after_3_rounds": 0.015625,
+   "set_completes": 0.3320781361954749
+  },
+  {
+   "q": 0.3,
+   "slot_open_after_3_rounds": 0.026999999999999996,
+   "set_completes": 0.1471969525437812
+  },
+  {
+   "q": 0.4,
+   "slot_open_after_3_rounds": 0.06400000000000002,
+   "set_completes": 0.009756845133618979
+  }
+ ],
+ "trial_threshold_round1_fail_share": 0.2
+}
