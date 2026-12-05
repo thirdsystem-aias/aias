@@ -16,11 +16,15 @@ answers. No real v0.44 category row is read here.
 """
 import argparse
 import collections
+import csv
 import hashlib
+import io
 import json
 import platform
 import re
+import subprocess
 import sys
+from datetime import datetime, timedelta, timezone
 from fractions import Fraction
 from pathlib import Path
 
@@ -48,6 +52,7 @@ S_COI_UNITS = ("GRO01", "HOT03", "HOT05", "INS13", "PHA06", "QSR02", "QSR06", "Q
 CAP_WORDS = ("CONFIRMED", "CONFIRMED_REVERSED", "FALSIFIED")
 OUT = HERE.parent / "outputs"
 DRY = HERE.parent / "dryrun/dry_run_score_v1_28.json"
+GATES = HERE.parent / "dryrun/gates_prelock_v1_28.json"
 
 
 def sha256(p):
@@ -375,6 +380,353 @@ def load_pinned_coder():
     return mod, reg
 
 
+# ------------------------------------------------------------------ r2b: the loader and the scoring of the new units
+# Pre-registration section 13 item 4. v1.28's raw records (Paper A's record layout, written by acquire_v1_28.py) are
+# coded by v0.44's coder (unchanged; its Phase B path, URLs removed), put into Paper A's answer index, and scored with
+# Paper A's and v1.19's imported functions (coverage_table / cov_star_map through v1.19's cov_map_for, mc_situation,
+# pi_cov_map, excess_profiles, h35 through verdicts()). Tested on synthetic answers only (dry run).
+SETTINGS_PAPER_A = {"temperature": "provider default (not sent)", "top_p": "provider default (not sent)",
+                    "top_k": "provider default (not sent)", "reasoning_effort": "provider default (not sent)",
+                    "max_output_tokens": 16384, "system_prompt": None, "tools": None, "condition": "S0"}
+BOOT_SEED, BOOT_N = 128950, 10_000
+
+
+def _acq():
+    sys.path.insert(0, str(HERE))
+    import acquire_v1_28 as Q   # noqa: E402  windows and the 72-hour rule (no network code at import)
+    return Q
+
+
+def design_of(probes):
+    d = {"w": {}, "ceps": {}, "half": {"A": {}, "B": {}}, "role": {}}
+    for p in probes:
+        d["role"][p["probe_id"]] = p["role"]
+        if p["role"] == "CEP":
+            d["w"][p["probe_id"]] = p["w"]
+            d["ceps"].setdefault(p["substrate"], []).append(p["probe_id"])
+            d["half"][p["half"]].setdefault(p["substrate"], []).append(p["probe_id"])
+    return d
+
+
+def cell_ok(rec, first_call):
+    """Section 6.1's missing-cell rules (S10): answered; served ID the requested one or a dated snapshot; the settings
+    Paper A's call code records; started inside a window, outside t6's, within 72 hours of the first call."""
+    if not (rec.get("status") == "ok" and (rec.get("text") or "").strip() and not rec.get("error")):
+        return False
+    if not rec.get("served_ok") or rec.get("settings") != SETTINGS_PAPER_A or not rec.get("started_utc"):
+        return False
+    return _acq().window_state(datetime.fromisoformat(rec["started_utc"]), first_call)[0]
+
+
+def load_new(raw, probes, coder, registry, models=N3):
+    """v1.28 raw records -> v0.44's coder -> Paper A's answer index ({(industry, model, probe_id, run): unit_ids}),
+    the C0 control sets, the design, the brands, v0.44's alias audit rows and the URL-stripped texts."""
+    starts = [datetime.fromisoformat(r["started_utc"]) for r in raw if r.get("started_utc")]
+    first = min(starts) if starts else None
+    calls = coder.dedupe_calls([dict(r, phase="B", frame_id=r["probe_id"]) for r in raw])
+    cells = [c for c in calls if c["model_requested"] in models and cell_ok(c, first)]
+    _pa, rows, audit = coder.code_calls(cells, registry, probes=None, strip=True)
+    named, keys = collections.defaultdict(set), set()
+    for row in rows:
+        k = (row["substrate"], row["model"], row["probe_id"], int(row["run"]))
+        keys.add(k)
+        if int(row["mentioned"]) == 1:
+            named[k].add(row["brand"])
+    design = design_of(probes)
+    ans = A.index_answers([{"substrate": k[0], "model": k[1], "probe_id": k[2], "run": k[3], "brands": named[k]}
+                           for k in sorted(keys) if design["role"].get(k[2]) == "CEP"])
+    control = {(k[0], k[1], k[3]): set(named[k]) for k in keys if design["role"].get(k[2]) == "CONTROL"}
+    texts = [(c["substrate"], coder.strip_urls(c["text"])) for c in cells]
+    return {"ans": ans, "control": control, "design": design,
+            "brands": {ind: [u["unit_id"] for u in registry[ind]] for ind in registry}, "audit": audit,
+            "texts": texts, "calls": len(calls), "cells": len(cells),
+            "cells_per_model": dict(collections.Counter(c["model_requested"] for c in cells))}
+
+
+def registry_share(inp):
+    """MC_RegistryShare per industry: share of CEP answers naming at least one registry unit (flag below 0.50)."""
+    out = {}
+    for ind in inp["design"]["ceps"]:
+        ks = [k for k in inp["ans"] if k[0] == ind]
+        out[ind] = {"share": (sum(1 for k in ks if inp["ans"][k]) / len(ks)) if ks else None, "answers": len(ks)}
+        out[ind]["flag"] = out[ind]["share"] is not None and out[ind]["share"] < 0.50
+    return out
+
+
+def boot_ci(cov, il, P, n_boot=BOOT_N, seed=BOOT_SEED):
+    """Section 5's descriptive: within-category bootstrap 95% interval of rho_w and of the partial rho given P."""
+    elig = {k: v["il"] for k, v in il.items() if 0 < v["pi_hat"] < 1}
+    keys, x, y, g, info = A.paired(elig, cov)
+    if info["n"] < 3:
+        return {"n": info["n"], "rho_w": None, "partial": None}
+    z = np.array([float(P.get(k, float("nan"))) for k in keys])
+    fz = np.isfinite(z).all()
+
+    def fn(idx):
+        r = {"rho_w": float(A.rho_w(x[idx], y[idx], g[idx]))}
+        if fz:
+            r["partial"] = float(B.partial_rho(x[idx], y[idx], z[idx], g[idx]))
+        return r
+    return {"n": info["n"], **A.bootstrap(g, seed, n_boot, fn)}
+
+
+def score_new(inp, il, P, panel_rec, rel, v126=None, n_perm=B.N_PERM, n_boot=BOOT_N, il_float_map=None,
+              il_noq5=None, alias_units=(), floor=A.FLOOR_FULL):
+    """MC checks, Cov*, the excess profile, the verdicts with labels (verdicts()), the bootstrap intervals and the
+    sensitivities of the new units. Returns the document (no file written here)."""
+    panel = panel_rec["panel"]
+    mcs = {ind: A.mc_situation({k: set(v) for k, v in inp["ans"].items() if k[0] == ind},
+                               {k: v for k, v in inp["control"].items() if k[0] == ind}, panel)
+           for ind in inp["design"]["ceps"]}
+    failed = sorted(i for i, r in mcs.items() if not r["passed"])
+    tab, cov = B.cov_map_for(inp["ans"], inp["brands"], inp["design"]["ceps"], panel, floor)
+    prof = B.excess_profiles(inp["ans"], inp["brands"], inp["design"]["ceps"], inp["design"], panel)
+    se_idx = [B.W.index(w) for w in B.SE_CUES]
+    se = {k: float(v[0][se_idx].sum()) for k, v in prof.items() if v[1] > 0 and B._f(cov.get(k))}
+    keep = lambda d: {k: v for k, v in d.items() if k[0] not in failed}   # noqa: E731  D8
+    rated = {k: v for k, v in keep(cov).items() if B._f(v)}
+    _k, xr, yr, gr, ir = A.paired(rated, A.pi_cov_map(tab, panel))
+    doc = {"panel": panel_rec, "mc_situation": {i: {k: r[k] for k in ("passed", "pooled_mean_J_within_minus_J_between",
+                                                                      "pooled_mean_J_between", "cells_used")}
+                                                for i, r in mcs.items()},
+           "industries_failing_mc_situation": failed, "mc_registry_share": registry_share(inp),
+           "mc_naming_rate": {"rho_w": float(A.rho_w(xr, yr, gr)) if ir["n"] >= 3 else None, "n": ir["n"]},
+           "mc_cov_ties": cov_near_pairs(rated), "rated_units": len(rated)}
+    main = verdicts(cov, il, P, se, panel_rec, rel, v126, n_perm, exclude_industries=failed)
+    doc["primary"] = main
+    doc["bootstrap"] = boot_ci(keep(cov), keep(il), P, n_boot)
+    sens = {"S-COI": dict(cov={k: v for k, v in cov.items() if k[1] not in S_COI_UNITS}),
+            "S-Floor6": dict(cov=B.cov_map_for(inp["ans"], inp["brands"], inp["design"]["ceps"], panel, 6)[1]),
+            "S-Cov-ties": dict(cov=cov_tied(rated))}
+    for ind in INDUSTRIES:
+        sens[f"S-LOCO-{ind}"] = dict(cov={k: v for k, v in cov.items() if k[0] != ind})
+    if il_float_map is not None:
+        sens["S-IL-float"] = dict(il=il_float_map)
+    if il_noq5 is not None:
+        sens["S-IL-noq5"] = dict(il=il_noq5)
+    if alias_units:
+        sens["S-Alias"] = dict(cov={k: v for k, v in cov.items() if k[1] not in set(alias_units)})
+    doc["sensitivities"] = {}
+    for name, s in sens.items():
+        o = verdicts(s.get("cov", cov), s.get("il", il), P, se, panel_rec, rel, v126, n_perm, exclude_industries=failed)
+        doc["sensitivities"][name] = {"verdicts": o["verdicts"], "n": o["h35"]["n"],
+                                      "note": ("S-COI not computable below the floor" if name == "S-COI" and
+                                               o["verdicts"]["primary"] == "UNDETERMINED" else None)}
+    return doc, {"cov": keep(cov), "se": keep(se)}
+
+
+def merge_pooled(new, trio):
+    """The pooled secondary's inputs: the new units' and the trio's maps side by side (keys never overlap)."""
+    out = {}
+    for name in ("cov", "il", "P", "se"):
+        a, b = new.get(name, {}), trio.get(name, {})
+        if set(a) & set(b):
+            raise ValueError(f"pooled {name}: keys overlap")
+        out[name] = {**a, **b}
+    return out
+
+
+def synthetic_raw(probes, registry, seed=128990, models=N3):
+    """Synthetic answers in Paper A's record layout for the 1,080 calls (no model call): each answer is a numbered
+    list of registry aliases whose naming depends on a unit's base rate and its affinity to the situation."""
+    rng = np.random.default_rng(seed)
+    t0 = datetime(2026, 12, 14, 7, 0, tzinfo=timezone.utc)
+    base = {u["unit_id"]: rng.beta(1.2, 3.0) for ind in registry for u in registry[ind]}
+    aff = {(u["unit_id"], p["probe_id"]): rng.normal(0, 1.2) for ind in registry for u in registry[ind]
+           for p in probes if p["substrate"] == ind}
+    out, n = [], 0
+    for m in models:
+        for r in (1, 2, 3):
+            for p in probes:
+                units = registry[p["substrate"]]
+                lines = []
+                for u in units:
+                    lo = np.log(base[u["unit_id"]] / (1 - base[u["unit_id"]])) + aff.get((u["unit_id"], p["probe_id"]), 0)
+                    if rng.random() < 1 / (1 + np.exp(-lo)):
+                        lines.append(f"{len(lines) + 1}. **{u['aliases'][0]}**: a fit for this need.")
+                n += 1
+                out.append({"phase": "v1.28", "call_id": f"{p['substrate']}|{p['probe_id']}|{m}|S0|{r}",
+                            "substrate": p["substrate"], "category": p["category"], "probe_id": p["probe_id"],
+                            "role": p["role"], "w": p["w"], "half": p["half"], "model_requested": m,
+                            "served_model": m, "served_ok": True, "condition": "S0", "run": r, "pass": 1,
+                            "prompt": p["prompt"], "text": "Here are several options:\n" + "\n".join(lines),
+                            "status": "ok", "error": None, "settings": SETTINGS_PAPER_A,
+                            "started_utc": (t0 + timedelta(seconds=20 * n)).isoformat(), "usd_billed": 0.0})
+    return out
+
+
+def synthetic_il(registry, seed=128991, n=27):
+    """Synthetic identity load and P for the new units (exact arithmetic), standing in for v0.44's archived answers."""
+    rng = np.random.default_rng(seed)
+    il, P = {}, {}
+    for ind in registry:
+        for u in registry[ind]:
+            kc, ku = int(rng.binomial(n, rng.uniform(0, 0.7))), int(rng.binomial(n, rng.uniform(0, 0.7)))
+            key = (ind, u["unit_id"])
+            il[key] = {"il": float(Fraction(ku * n - kc * n, n * n)), "pi_hat": float(Fraction(kc + ku, 2 * n))}
+            P[key] = p_exact(int(rng.integers(0, 4)), kc + ku, 2 * n)
+    return il, P
+
+
+# ------------------------------------------------------------------ r2b: identity load, P and the gates on v0.44's files
+V44_PINS = {"osf/v44/data/coded/v44_phase_b.csv": ("306af42", "8df7d49b7d36e141aaff352a181937820346e91bc06b3647b7de3e91a9307519"),
+            "osf/v44/data/coded/v44_phase_a.csv": ("306af42", "92f7a377af5347fe9b32626674c4438030140c90dbfe17e81ce2f9ae3c56a128"),
+            "osf/v44/v44_unit_table.csv": ("306af42", "ed51d2d3b350af4d88a9d5acc9b53743f411176de5fbeb33c8745f07ab68fb8d"),
+            "osf/v44/prereg/probes_v0_44.jsonl": ("v0.44-prereg-r1", "107d9401c18d9ee00ee4d5d717642aaeac7eb812ce843ff559947fe8525c2bb6")}
+
+
+def blob_pinned(path, pins=V44_PINS):
+    """A v0.44 file by git blob at its pinned commit, refused on a SHA-256 mismatch (section 8). Used only by --run."""
+    commit, want = pins[path]
+    r = subprocess.run(["git", "-C", str(ROOT), "show", f"{commit}:{path}"], capture_output=True, timeout=120)
+    if r.returncode != 0 or hashlib.sha256(r.stdout).hexdigest() != want:
+        raise SystemExit(f"REFUSED: {path} at {commit} is missing or not the pinned file")
+    return r.stdout.decode("utf-8")
+
+
+def v44_channels(probe_rows, drop_frames=()):
+    """{(industry, Phase B probe_id): R_cat / R_cult} from v0.44's probe file; S-IL-noq5 drops frame q5."""
+    return {(p["substrate"], p["probe_id"]): p["channel"] for p in probe_rows
+            if p.get("phase") == "B" and p.get("channel") and p.get("frame_id") not in drop_frames}
+
+
+def p_new(rows_a, rows_b, chan, units, models):
+    """P for the new units (section 4.1): 100 (C_P/k + 2 pi_hat)/3 in exact arithmetic, k = the panel's models; C_P
+    counts the panel models whose Phase A answer (S0) is coded recognized."""
+    rec = collections.defaultdict(set)
+    for r in rows_a:
+        if r["model"] in models and (r.get("condition") or "S0") == "S0" and str(r["recognized"]) in ("1", "True", "true"):
+            rec[(r["substrate"], r["brand"])].add(r["model"])
+    out = {}
+    for key, (kc, nc, ku, nu) in il_counts(rows_b, chan, units, models, INDUSTRIES).items():
+        out[key] = p_exact(len(rec[key]), kc + ku, nc + nu, n_models=len(models))
+    return out
+
+
+def gate_p3(il_full, unit_rows, tol=G_P2_TOL):
+    """G-P3: pi_hat from v0.44's coded category rows equals v0.44's published pi_hat for every unit (no value written)."""
+    pub = {(r["substrate"], r.get("unit_id") or r.get("brand")): float(r["pi_hat"]) for r in unit_rows
+           if r.get("pi_hat") not in (None, "")}
+    bad = sorted(k for k in pub if k not in il_full or abs(il_full[k]["pi_hat"] - pub[k]) > tol)
+    return {"gate": "G-P3", "units": len(pub), "passed": not bad and len(pub) == 159, "differing_keys": [list(k) for k in bad[:20]]}
+
+
+def gate_p6(units):
+    bad = [u for u in S_COI_UNITS if u not in {b for (_s, b) in units}]
+    return {"gate": "G-P6", "passed": not bad, "missing": bad}
+
+
+def run(stage=None, n_perm=B.N_PERM):
+    """--run: after the lock only. Guards, SCORED_ONCE, gates, loader, scoring, outputs (sections 8 and 9)."""
+    t = subprocess.run(["git", "-C", str(ROOT), "ls-remote", "--tags", "origin", PREREG_TAG], capture_output=True,
+                       text=True, timeout=60)
+    if f"refs/tags/{PREREG_TAG}" not in t.stdout:
+        raise SystemExit(f"REFUSED: tag {PREREG_TAG} is not on origin (no lock)")
+    anchor = HERE.parent / "anchor/osf_anchor_v1_28.json"
+    if not anchor.exists():
+        raise SystemExit("REFUSED: the OSF anchor is missing")
+    if OUT.exists() and any(OUT.iterdir()):
+        raise SystemExit("REFUSED: outputs/ is not empty (score once)")
+    if stage is None or not Path(stage).is_dir():
+        raise SystemExit("REFUSED: --stage <folder staged by prereg/b1_stage_v1_28.sh> is needed for the pooled test")
+    raw_path = HERE.parent / "data/v128_raw.jsonl"
+    OUT.mkdir(parents=True, exist_ok=True)
+    once = {"phase": PHASE_ID, "started_utc": datetime.now(timezone.utc).isoformat(),
+            "commit": subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip(),
+            "raw_sha256": sha256(raw_path), "env": env_record(), "pins": V44_PINS}
+    (OUT / "SCORED_ONCE_v1_28.json").write_text(json.dumps(once, indent=1, default=str) + "\n", encoding="utf-8")
+    coder, reg = load_pinned_coder()
+    probes = [json.loads(x) for x in (HERE.parent / "prereg/probes_v1_28.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
+    raw = [json.loads(x) for x in raw_path.read_text(encoding="utf-8").splitlines() if x.strip()]
+    gates = {"G-P0": sha256(A.__file__) == A_SHA256, "G-P1": sha256(B.__file__) == B_SHA256,
+             "G-P4": {"coder": sha256(Path(coder.__file__)) == CODER_SHA256,
+                      "probes_sent": all(r.get("probes_sha256") == sha256(HERE.parent / "prereg/probes_v1_28.jsonl") for r in raw)}}
+    share = {m: sum(1 for r in raw if r["model_requested"] == m and r.get("status") == "ok") / 360 for m in N3}
+    panel_rec = panel_after_checks(share)
+    v44p = [json.loads(x) for x in blob_pinned("osf/v44/prereg/probes_v0_44.jsonl").splitlines() if x.strip()]
+    rows_b = list(csv.DictReader(io.StringIO(blob_pinned("osf/v44/data/coded/v44_phase_b.csv"))))
+    rows_a = list(csv.DictReader(io.StringIO(blob_pinned("osf/v44/data/coded/v44_phase_a.csv"))))
+    units_tab = list(csv.DictReader(io.StringIO(blob_pinned("osf/v44/v44_unit_table.csv"))))
+    units = [(ind, u["unit_id"]) for ind in reg for u in reg[ind]]
+    chan = v44_channels(v44p)
+    gates["G-P3"] = gate_p3(il_exact(rows_b, chan, units, N3, INDUSTRIES), units_tab)
+    gates["G-P6"] = gate_p6(units)
+    if not all(v if isinstance(v, bool) else (v.get("passed", True) and all(x for x in v.values() if isinstance(x, bool)))
+               for v in gates.values()):
+        raise SystemExit(f"STOPPED: a parity gate failed (a DEVIATIONS entry comes first): {json.dumps(gates)[:800]}")
+    pm = panel_rec["panel"]
+    il = il_exact(rows_b, chan, units, pm, INDUSTRIES)
+    P = p_new(rows_a, rows_b, chan, units, pm)
+    rel = il_reliability(rows_b, chan, units, pm, INDUSTRIES)
+    inp = load_new(raw, probes, coder, reg, models=pm)
+    summ = alias_audit_summary(inp["texts"], reg, coder)
+    v126 = None
+    vf = ROOT / "osf/methodology/v1_26/outputs/v126_verdicts.json"
+    if vf.exists():
+        v126 = json.loads(vf.read_text(encoding="utf-8")).get("study_verdict")
+    doc, maps = score_new(inp, il, P, panel_rec, rel, v126, n_perm, il_float_map=il_float(rows_b, chan, units, pm, INDUSTRIES),
+                          il_noq5=il_exact(rows_b, v44_channels(v44p, ("q5",)), units, pm, INDUSTRIES),
+                          alias_units=s_alias_units(summ))
+    tinp, unit_rows, cb, tchan, excl, tunits = trio_inputs(stage)
+    _t, tcov = B.cov_map_for(tinp["ans"], tinp["brands"], tinp["design"]["ceps"], pm, A.FLOOR_FULL)
+    til = il_exact(cb, tchan, tunits, pm, B.TRIO, excluded=excl)
+    tprof = B.excess_profiles(tinp["ans"], tinp["brands"], tinp["design"]["ceps"], tinp["design"], pm)
+    sei = [B.W.index(w) for w in B.SE_CUES]
+    tse = {k: float(v[0][sei].sum()) for k, v in tprof.items() if v[1] > 0 and B._f(tcov.get(k))}
+    pooled = merge_pooled({"cov": maps["cov"], "il": il, "P": P, "se": maps["se"]},
+                          {"cov": tcov, "il": til, "P": tinp["P"], "se": tse})
+    doc["pooled"] = verdicts(pooled["cov"], pooled["il"], pooled["P"], pooled["se"], panel_rec, rel, v126, n_perm)
+    doc["pooled"]["label"] = "not blind: 26 of its units have public inputs"
+    doc["gates_prelock_repeat"] = gates_prelock(stage)
+    doc.update(gates=gates, mc_alias=summ, mc_oddchar=odd_char_flag(inp["texts"], coder.Matcher(reg)),
+               il_reliability=rel, v126_study_verdict=v126)
+    with open(OUT / "v128_alias_audit.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=coder.AUDIT_FIELDS)
+        w.writeheader()
+        w.writerows(inp["audit"])
+    (OUT / "v128_verdicts.json").write_text(json.dumps(doc, indent=1, default=str) + "\n", encoding="utf-8")
+    return doc
+
+
+# ------------------------------------------------------------------ r2b: the trio's inputs and the pre-lock gates
+def trio_inputs(stage):
+    """v1.19's own trio inputs through v1.19's locked load_real, on a folder staged by prereg/b1_stage_v1_28.sh (the 18
+    blobs of v1.19's run log, SHA-256 checked there). Returns the input dict, Paper A's unit rows, t4's coded Phase B
+    rows, t4's channel map, t4's exclusions and the trio units."""
+    st = str(Path(stage).resolve())
+    paths = {k: (Path(str(v).replace(str(B.ROOT), st)) if isinstance(v, (str, Path)) else v)
+             for k, v in B.REAL_PATHS.items()}
+    tinp, unit_rows, _rec = B.load_real(paths)
+    excl, _w = A.t4_excluded(A.read_jsonl(paths["t4_raw"]))
+    _ca, cb = A.read_t4_coded(paths["t4_coded"])
+    units = sorted((s, b) for s in tinp["brands"] for b in tinp["brands"][s])
+    return tinp, unit_rows, cb, B.load_channels(paths["t4_probes"]), excl, units
+
+
+def gates_prelock(stage):
+    """G-P0, G-P1, G-P2 (t4's trio rows), G-P4's coder pin, G-P5 (Paper A's Cov*) and G-P6 on the staged inputs before
+    the lock (section 13 item 4). Writes only pass or the differing keys: no identity-load value, no Cov* value."""
+    tinp, unit_rows, cb, chan, excl, units = trio_inputs(stage)
+    locked = B.il_from_t4(cb, chan, units, list(A.T4_N3), excl)
+    exact = il_exact(cb, chan, units, list(A.T4_N3), B.TRIO, excluded=excl)
+    _t, cov = B.cov_map_for(tinp["ans"], tinp["brands"], tinp["design"]["ceps"], tinp["panel"], A.FLOOR_FULL)
+    paired_n = A.paired({k: v["il"] for k, v in exact.items() if 0 < v["pi_hat"] < 1}, cov)[4]
+    p5 = B.parity_b_p1(cov, unit_rows)
+    coder, reg = load_pinned_coder()
+    g = {"G-P0": {"passed": sha256(A.__file__) == A_SHA256},
+         "G-P1": {"passed": sha256(B.__file__) == B_SHA256},
+         "G-P2": {**gate_p2(locked, exact, expect=51), "paired_n": paired_n["n"],
+                  "paired_per_category": paired_n["per_category"]},
+         "G-P4_coder_pin": {"passed": sha256(Path(coder.__file__)) == CODER_SHA256},
+         "G-P5": {"gate": "G-P5", "units": p5["units"], "passed": p5["passed"],
+                  "differing_keys": [m["unit"] for m in p5["mismatches"]]},
+         "G-P6": gate_p6([(ind, u["unit_id"]) for ind in reg for u in reg[ind]])}
+    g["G-P2"]["passed"] = bool(g["G-P2"]["passed"] and paired_n["n"] == 26
+                               and paired_n["per_category"] == {"v0.20": 6, "v0.21": 12, "v0.22": 8})
+    g["all_passed"] = all(v["passed"] for v in g.values() if isinstance(v, dict))
+    return g
+
+
 # ------------------------------------------------------------------ dry run (synthetic only)
 PROJ = {"INS": 10.4, "HOT": 6.8, "GRO": 4.6, "QSR": 10.2, "APR": 10.2, "PHA": 8.8, "CVF": 8.4, "FAS": 12.5}
 
@@ -512,6 +864,57 @@ def dry_run(n_perm=1000, worlds=10):
                                                   ("QSR", "Try Chick-fil-A.")], M)
     t["hotel_sub_brand_list_units_coded"] = sum(M.mentions(
         "HOT", "Hampton Inn, Holiday Inn Express, La Quinta, Comfort Inn, Residence Inn").values())
+    # ---- r2b: the loader end to end on synthetic answers in Paper A's record layout (no v0.44 row, no model call)
+    probes128 = [json.loads(x) for x in (HERE.parent / "prereg/probes_v1_28.jsonl").read_text(encoding="utf-8").splitlines()
+                 if x.strip()]
+    raw = synthetic_raw(probes128, reg)
+    for i, upd in enumerate((dict(started_utc="2026-12-20T07:00:00+00:00"), dict(served_ok=False),
+                             dict(settings={"temperature": 0.7}), dict(text=""))):
+        raw[100 + 50 * i].update(upd)                      # four missing cells: window, served ID, settings, empty
+    inp = load_new(raw, probes128, coder, reg)
+    il_s, P_s = synthetic_il(reg)
+    summ_s = alias_audit_summary(inp["texts"], reg, coder)
+    doc, _maps = score_new(inp, il_s, P_s, panel_after_checks({m: 1.0 for m in N3}), {"label": None}, "CONFIRMED",
+                           n_perm=n_perm, n_boot=200, alias_units=("INS13",))
+    t["loader_end_to_end_synthetic"] = {
+        "calls": inp["calls"], "cells": inp["cells"], "cells_per_model": inp["cells_per_model"],
+        "cep_answers": len(inp["ans"]), "control_answers": len(inp["control"]),
+        "mc_situation_passed": {i: r["passed"] for i, r in doc["mc_situation"].items()},
+        "industries_failing_mc_situation": doc["industries_failing_mc_situation"],
+        "registry_share_min": min(v["share"] for v in doc["mc_registry_share"].values()),
+        "rated_units": doc["rated_units"], "mc_cov_ties": doc["mc_cov_ties"], "naming_rate_n": doc["mc_naming_rate"]["n"],
+        "primary_n": doc["primary"]["h35"]["n"], "verdicts": doc["primary"]["verdicts"], "labels": doc["primary"]["labels"],
+        "bootstrap_keys": sorted(k for k in doc["bootstrap"] if k != "n"),
+        "sensitivities": {k: v["verdicts"]["primary"] for k, v in doc["sensitivities"].items()},
+        "alias_audit_rows": len(inp["audit"]), "alias_prose_initial": sum(v["prose_initial"] for v in summ_s.values())}
+    pm_ok = merge_pooled({"cov": {("INS", "INS01"): 1.0}}, {"cov": {("v0.20", "X"): 2.0}})
+    try:
+        merge_pooled({"cov": {("a", "b"): 1.0}}, {"cov": {("a", "b"): 2.0}})
+        overlap = "not refused"
+    except ValueError as e:
+        overlap = str(e)
+    t["merge_pooled"] = {"keys": len(pm_ok["cov"]), "overlap_refused": overlap}
+    v44p = [{"phase": "B", "substrate": "INS", "probe_id": f"INS_B_q{q}", "frame_id": f"q{q}",
+             "channel": "R_cat" if q <= 3 else "R_cult"} for q in range(1, 7)]
+    ch, ch5 = v44_channels(v44p), v44_channels(v44p, ("q5",))
+    rows_b = [{"call_id": f"INS|{m}|q{q}|{r}", "substrate": "INS", "brand": "INS01", "model": m, "condition": "S0",
+               "run": r, "probe_id": f"INS_B_q{q}", "mentioned": int((q + r) % 3 == 0)}
+              for m in N3 for r in (1, 2, 3) for q in range(1, 7)]
+    rows_a = [{"substrate": "INS", "brand": "INS01", "model": m, "condition": "S0", "recognized": int(m != N3[2])}
+              for m in N3]
+    kn = sum(x["mentioned"] for x in rows_b)
+    kn2 = sum(x["mentioned"] for x in rows_b if x["model"] in N3[:2])
+    t["v44_side_synthetic"] = {
+        "channels": len(ch), "channels_without_q5": len(ch5),
+        "p_new_equals_formula": p_new(rows_a, rows_b, ch, [("INS", "INS01")], N3)[("INS", "INS01")]
+        == float(Fraction(100) * (Fraction(2, 3) + 2 * Fraction(kn, 54)) / 3),
+        "p_new_two_models": p_new(rows_a, rows_b, ch, [("INS", "INS01")], N3[:2])[("INS", "INS01")]
+        == p_exact(2, kn2, 36, n_models=2)}
+    il159 = {(ind, u["unit_id"]): {"il": 0.0, "pi_hat": 0.5} for ind in reg for u in reg[ind]}
+    tab_ok = [{"substrate": k[0], "unit_id": k[1], "pi_hat": "0.5"} for k in il159]
+    tab_bad = [dict(r, pi_hat="0.25") if i == 0 else r for i, r in enumerate(tab_ok)]
+    t["gate_p3_synthetic"] = {"pass_case": gate_p3(il159, tab_ok)["passed"],
+                              "fail_case": gate_p3(il159, tab_bad)["differing_keys"]}
     DRY.parent.mkdir(parents=True, exist_ok=True)
     DRY.write_text(json.dumps(rec, indent=1, default=str) + "\n", encoding="utf-8")
     print(json.dumps(rec, indent=1, default=str))
@@ -523,11 +926,19 @@ def main():
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--dry-run", action="store_true")
     g.add_argument("--run", action="store_true")
+    g.add_argument("--gates", metavar="STAGE", help="pre-lock gates on a folder staged by prereg/b1_stage_v1_28.sh")
+    ap.add_argument("--stage", default=None, help="--run: the staged folder for the pooled test's trio inputs")
     ap.add_argument("--n-perm", type=int, default=1000)
     ap.add_argument("--worlds", type=int, default=10)
     a = ap.parse_args()
     if a.run:
-        sys.exit("r1 kit: --run is refused (no lock, no tag, no data; the real loader is an r2 step)")
+        run(a.stage)
+        return
+    if a.gates:
+        out = gates_prelock(a.gates)
+        GATES.write_text(json.dumps(out, indent=1, default=str) + "\n", encoding="utf-8")
+        print(json.dumps(out, indent=1, default=str))
+        return
     dry_run(a.n_perm, a.worlds)
 
 

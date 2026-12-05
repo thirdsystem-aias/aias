@@ -302,6 +302,84 @@
     "QSR03"
    ]
   },
-  "hotel_sub_brand_list_units_coded": 0
+  "hotel_sub_brand_list_units_coded": 0,
+  "loader_end_to_end_synthetic": {
+   "calls": 1080,
+   "cells": 1076,
+   "cells_per_model": {
+    "claude-fable-5-2": 356,
+    "gpt-6-astra": 360,
+    "gemini-4-argon": 360
+   },
+   "cep_answers": 1004,
+   "control_answers": 72,
+   "mc_situation_passed": {
+    "INS": true,
+    "HOT": true,
+    "GRO": true,
+    "QSR": true,
+    "APR": false,
+    "PHA": true,
+    "CVF": true,
+    "FAS": true
+   },
+   "industries_failing_mc_situation": [
+    "APR"
+   ],
+   "registry_share_min": 0.9920634920634921,
+   "rated_units": 126,
+   "mc_cov_ties": {
+    "exact_equal_pairs": 0,
+    "pairs_closer_than_tol_not_equal": 0,
+    "tol": 1e-09
+   },
+   "naming_rate_n": 126,
+   "primary_n": 126,
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "null on the raw arm, not clean (partial not null)",
+    "cue_type": "FALSIFIED"
+   },
+   "labels": [],
+   "bootstrap_keys": [
+    "partial",
+    "rho_w"
+   ],
+   "sensitivities": {
+    "S-COI": "MARGINAL",
+    "S-Floor6": "MARGINAL",
+    "S-Cov-ties": "FALSIFIED",
+    "S-LOCO-INS": "FALSIFIED",
+    "S-LOCO-HOT": "MARGINAL",
+    "S-LOCO-GRO": "FALSIFIED",
+    "S-LOCO-QSR": "MARGINAL",
+    "S-LOCO-APR": "FALSIFIED",
+    "S-LOCO-PHA": "FALSIFIED",
+    "S-LOCO-CVF": "FALSIFIED",
+    "S-LOCO-FAS": "MARGINAL",
+    "S-Alias": "FALSIFIED"
+   },
+   "alias_audit_rows": 1706,
+   "alias_prose_initial": 0
+  },
+  "merge_pooled": {
+   "keys": 2,
+   "overlap_refused": "pooled cov: keys overlap"
+  },
+  "v44_side_synthetic": {
+   "channels": 6,
+   "channels_without_q5": 5,
+   "p_new_equals_formula": true,
+   "p_new_two_models": true
+  },
+  "gate_p3_synthetic": {
+   "pass_case": true,
+   "fail_case": [
+    [
+     "INS",
+     "INS01"
+    ]
+   ]
+  }
  }
 }

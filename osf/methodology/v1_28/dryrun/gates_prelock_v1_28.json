@@ -1,0 +1,35 @@
+{
+ "G-P0": {
+  "passed": true
+ },
+ "G-P1": {
+  "passed": true
+ },
+ "G-P2": {
+  "gate": "G-P2",
+  "passed": true,
+  "eligible": 51,
+  "differing_keys": [],
+  "paired_n": 26,
+  "paired_per_category": {
+   "v0.20": 6,
+   "v0.21": 12,
+   "v0.22": 8
+  }
+ },
+ "G-P4_coder_pin": {
+  "passed": true
+ },
+ "G-P5": {
+  "gate": "G-P5",
+  "units": 112,
+  "passed": true,
+  "differing_keys": []
+ },
+ "G-P6": {
+  "gate": "G-P6",
+  "passed": true,
+  "missing": []
+ },
+ "all_passed": true
+}

@@ -20,6 +20,7 @@ calls are missing cells.
 import argparse
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -67,8 +68,9 @@ def load_probes(path=PROBES):
 
 def build_specs(probes):
     """One spec per call: per model, run 1, 2, 3, probes in file order (Paper A section 6.5)."""
-    return [{"call_id": f"{m}|{p['probe_id']}|r{r}", "provider": prov, "model": m, "run": r, "probe_id": p["probe_id"],
-             "substrate": p["substrate"], "prompt": p["prompt"]} for prov, m in PANEL for r in RUNS for p in probes]
+    return [{"call_id": f"{p['substrate']}|{p['probe_id']}|{m}|S0|{r}", "provider": prov, "model": m, "run": r,
+             "probe_id": p["probe_id"], "substrate": p["substrate"], "prompt": p["prompt"], "probe": p}
+            for prov, m in PANEL for r in RUNS for p in probes]     # call_id as Paper A's (r2b)
 
 
 def worst_usd(model):
@@ -197,6 +199,100 @@ def worst_case_run(start=0.0):
             "spend_at_stop_usd": stopped_at[1] if stopped_at else None}
 
 
+MAX_PASSES = 2          # the main pass and one re-run pass (Paper A; v1.26 section 3.3)
+
+
+def load_paper_a():
+    """Paper A's acquire_v1_12.py, SHA-256 checked, as a module: stdlib only at import (the vendor SDKs are imported
+    inside its call functions). Imported only on the --collect path and in the tests (with fake providers)."""
+    if sha256(A_ACQ) != A_ACQ_SHA256:
+        raise Refused("Paper A's acquire_v1_12.py is not the locked file")
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("acquire_v1_12_locked", A_ACQ)
+    mod = importlib.util.module_from_spec(spec)
+    sys.dont_write_bytecode = True
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def bind_paper_a(PA, start_spend, approve80=None, clock=None):
+    """v1.28's windows, cap, pause and starting spend in Paper A's guard. Paper A's call functions, retry policy,
+    served-ID rule, empty-answer re-ask and record layout stay unchanged (section 4.3); prices are Paper A's (Gemini 4
+    Argon at $4 / $20 from 2026-12-01), equal to the prices read for v1.28."""
+    PA.WINDOWS = list(WINDOWS)
+    PA.CAP_USD, PA.PAUSE_USD = CAP, PAUSE_AT
+    PA.GUARD = PA.Guard(spent=start_spend, approved=approve80)
+    if clock is not None:                  # tests only: one clock for the guard, the window rule and the record times
+        PA._utcnow = clock
+        PA._now = lambda: clock().isoformat()
+    return PA
+
+
+def read_jsonl(path):
+    if not Path(path).exists():
+        return []
+    out = []
+    for x in Path(path).read_text(encoding="utf-8").splitlines():
+        if x.strip():
+            try:
+                out.append(json.loads(x))
+            except json.JSONDecodeError:
+                continue
+    return out
+
+
+def run_collection(PA, specs, probes_sha, raw_path=RAW, start=0.0, approve80=None, clock=None, stop_after=None):
+    """The loop: one worker per model in parallel, within a model in spec order (run 1, 2, 3, probes in file order);
+    Paper A's send_call unchanged; before every request v1.28's window, t6 and 72-hour rule (a closed window stops
+    sending: unsent calls are missing cells) and Paper A's guard with v1.28's cap, pause and starting spend; resumable
+    (answered calls are skipped; a call is sent in at most two passes). stop_after: tests only (a simulated crash)."""
+    import threading as _t
+    from collections import Counter
+    from concurrent.futures import ThreadPoolExecutor
+    bind_paper_a(PA, start, approve80, clock)
+    recs = read_jsonl(raw_path)
+    passes = Counter(r["call_id"] for r in recs)
+    done = {r["call_id"] for r in recs if PA.answered(r)}
+    starts = [datetime.fromisoformat(r["started_utc"]) for r in recs if r.get("started_utc")]
+    state = {"first": min(starts) if starts else None, "sent": 0}
+    todo = [s for s in specs if s["call_id"] not in done and passes[s["call_id"]] < MAX_PASSES]
+    lock = _t.Lock()
+    Path(raw_path).parent.mkdir(parents=True, exist_ok=True)
+
+    def one(s):
+        if PA.GUARD.stopped:
+            return
+        now = PA._utcnow()
+        with lock:
+            if stop_after is not None and state["sent"] >= stop_after:
+                PA.GUARD.stopped = "test: simulated stop"
+                return
+            ok, why = window_state(now, state["first"])
+            if not ok:
+                PA.GUARD.stopped = f"window: {why}"
+                return
+            state["first"] = state["first"] or now
+            state["sent"] += 1
+        spec = {"call_id": s["call_id"], "probe": s["probe"], "run": s["run"],
+                "model": {"model_id": s["model"], "provider": s["provider"]}}
+        rec, _stop = PA.send_call(spec, probes_sha, passes[s["call_id"]] + 1)
+        if rec is None:
+            return
+        rec.update(phase="v1.28", paper_a_call_code_sha256=A_ACQ_SHA256)
+        with lock:
+            with open(raw_path, "a", encoding="utf-8") as f:
+                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                f.flush()
+                os.fsync(f.fileno())
+
+    def worker(m):
+        for s in [x for x in todo if x["model"] == m]:
+            one(s)
+    with ThreadPoolExecutor(max_workers=len(PANEL)) as pool:
+        list(pool.map(worker, [m for _p, m in PANEL]))
+    return {"to_send": len(todo), "sent": state["sent"], "stopped": PA.GUARD.stopped, "spent_usd": PA.GUARD.spent}
+
+
 def collect(approve80=False):
     now = datetime.now(timezone.utc)
     prereg_guard()
@@ -214,9 +310,119 @@ def collect(approve80=False):
     _c, passed = check_spend()
     if not passed:
         raise Refused("the R12 situation check has not passed (its record's summary)")
-    guard = Guard(spent=starting_spend(), approved_past_80=approve80)     # the check's spend counts inside the $100
-    raise Refused(f"r2 kit: the --collect path stops here before any import of call code (wiring is open); the guard "
-                  f"would start at ${guard.spent:.2f}")
+    PA = load_paper_a()
+    PA.require_keys()
+    probes = load_probes()
+    out = run_collection(PA, build_specs(probes), sha256(PROBES), RAW, starting_spend(),
+                         "approved past $80 by Pablo (--approve-past-80)" if approve80 else None)
+    print(json.dumps(out, indent=1))
+    return out
+
+
+def block_sockets():
+    """Every new socket, connection or name lookup in this process raises (tests run offline)."""
+    import socket
+
+    def _no(*_a, **_k):
+        raise OSError("network blocked (v1.28 collection test)")
+
+    class _Blocked(socket.socket):
+        def __init__(self, *_a, **_k):
+            raise OSError("network blocked (v1.28 collection test)")
+    socket.socket, socket.create_connection, socket.getaddrinfo = _Blocked, _no, _no
+
+
+def test_collect():
+    """The --collect wiring end to end on fake providers (Paper A's module loaded, its call functions replaced by fakes),
+    every socket blocked, records in a temporary folder. No vendor SDK is imported; no call leaves the machine."""
+    import socket
+    import tempfile
+    block_sockets()
+    try:
+        socket.create_connection(("api.openai.com", 443), timeout=1)
+        blocked = False
+    except OSError:
+        blocked = True
+    tmp = Path(tempfile.mkdtemp(prefix="v128_collect_test_"))
+    probes = load_probes()
+    specs = build_specs(probes)
+    sha = sha256(PROBES)
+    t0 = datetime(2026, 12, 14, 7, 0, tzinfo=timezone.utc)
+
+    def fakes(out_tokens=400, served=None, empty_first=()):
+        seen = set()
+
+        def mk(provider):
+            def f(model_id, prompt, search, system=None):
+                if search or system:
+                    raise AssertionError("S0 only: no tools, no system prompt")
+                key = (model_id, prompt)
+                text = "1. **A brand**: a fit."
+                if key in empty_first and key not in seen:
+                    seen.add(key)
+                    text = ""
+                return {"text": text, "served_model": (served or {}).get(model_id, model_id), "finish_reason": "stop",
+                        "tokens_in": 200, "tokens_out": out_tokens, "tokens_thought": 0, "paused_continued": False,
+                        "search": None}
+            return f
+        return {pv: mk(pv) for pv in ("anthropic", "openai", "google")}
+
+    def fresh(name, dispatch):
+        PA = load_paper_a()
+        PA.CURRENT_DISPATCH = dispatch
+        PA.PAUSE = {"anthropic": 0.0, "openai": 0.0, "google": 0.0}
+        return PA, tmp / f"{name}.jsonl"
+
+    def summary(PA, path, res):
+        recs = read_jsonl(path)
+        ans = [r for r in recs if PA.answered(r)]
+        per = {m: [r["call_id"] for r in recs if r["model_requested"] == m and r.get("pass") == 1] for _p, m in PANEL}
+        order_ok = all(per[m] == [x["call_id"] for x in specs if x["model"] == m][:len(per[m])] for _p, m in PANEL)
+        return {"records": len(recs), "answered": len(ans), "unique_answered": len({r["call_id"] for r in ans}),
+                "per_model": {m: len(v) for m, v in per.items()}, "order_within_model_ok": order_ok,
+                "phase_label": sorted({r["phase"] for r in recs}), "stopped": res["stopped"],
+                "spent_usd": round(res["spent_usd"], 4)}
+    out = {"sockets_blocked": blocked}
+    clock = lambda: t0          # noqa: E731
+    PA, f = fresh("full", fakes())
+    out["full_run"] = summary(PA, f, run_collection(PA, specs, sha, f, 1.0, None, clock))
+    PA, f = fresh("resume", fakes())
+    first = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, clock, stop_after=500))
+    PA, _ = fresh("resume", fakes())
+    out["resume"] = {"first_pass": first, "after_resume": summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, clock))}
+    PA, f = fresh("guard", fakes(out_tokens=MAX_TOKENS))
+    g1 = summary(PA, f, run_collection(PA, specs, sha, f, 2.0, None, clock))
+    spent1 = sum(float(r.get("usd_billed") or 0) for r in read_jsonl(f))
+    PA, _ = fresh("guard", fakes(out_tokens=MAX_TOKENS))
+    g2 = summary(PA, f, run_collection(PA, specs, sha, f, 2.0 + spent1, "test approval", clock))
+    out["guard_worst_case"] = {"first": g1, "after_approval": g2,
+                               "recorded_spend_plus_start_usd": round(2.0 + sum(float(r.get("usd_billed") or 0)
+                                                                             for r in read_jsonl(f)), 2)}
+    served = {"gemini-4-argon": "gemini-4-argon-lite"}
+    PA, f = fresh("served", fakes(served=served))
+    run_collection(PA, specs, sha, f, 0.0, None, clock)
+    PA, _ = fresh("served", fakes(served=served))
+    run_collection(PA, specs, sha, f, 0.0, None, clock)
+    PA, _ = fresh("served", fakes(served=served))
+    out["served_id_mismatch"] = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, clock))
+    out["served_id_mismatch"]["gemini_answered"] = sum(1 for r in read_jsonl(f) if PA.answered(r)
+                                                       and r["model_requested"] == "gemini-4-argon")
+    one = (specs[0]["model"], specs[0]["prompt"])
+    PA, f = fresh("empty", fakes(empty_first={one}))
+    run_collection(PA, specs[:3], sha, f, 0.0, None, clock)
+    r0 = read_jsonl(f)[0]
+    out["empty_answer_reasked"] = {"empty_retry": r0["empty_retry"], "status": r0["status"]}
+    ticks = {"n": 0}
+
+    def late():
+        ticks["n"] += 1
+        return t0 if ticks["n"] <= 20 else t0 + timedelta(hours=73)
+    PA, f = fresh("span", fakes())
+    out["72_hours_after_first_call"] = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, late))
+    PA, f = fresh("outside", fakes())
+    out["outside_windows"] = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None,
+                                                           lambda: datetime(2026, 12, 20, 7, 0, tzinfo=timezone.utc)))
+    return out
 
 
 def dry_run(fake_tokens=(1200, 900)):
@@ -271,7 +477,7 @@ def dry_run(fake_tokens=(1200, 900)):
                                 "stop_after_calls": stopped_at[0] if stopped_at else None,
                                 "spend_at_stop_usd": stopped_at[1] if stopped_at else None},
            "window_checks": cases, "v126_complete_now": v126_complete(datetime.now(timezone.utc))[1],
-           "guard_start_r2": guard_start}
+           "guard_start_r2": guard_start, "collect_wiring_r2b": test_collect()}
     DRY.parent.mkdir(parents=True, exist_ok=True)
     DRY.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(rec, indent=1))
