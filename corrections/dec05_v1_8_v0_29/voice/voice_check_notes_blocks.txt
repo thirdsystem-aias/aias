@@ -1,0 +1,9 @@
+== v1_8/ERRATUM_2026-12-05.md
+  rhythm: {"sentences": 39, "mean_words": 28.5, "cv": 0.7, "flat_runs": "1 of 37 windows", "short_lt10": 2, "long_gt40": 7, "colons": 12, "possible_triads": 6}
+== v0_29/CORRECTION_2026-12-05.md
+  rhythm: {"sentences": 33, "mean_words": 24.6, "cv": 0.73, "flat_runs": "2 of 31 windows", "short_lt10": 3, "long_gt40": 2, "colons": 7, "possible_triads": 1}
+== v1_8/corrections_log_row.md
+  rhythm: {"sentences": 16, "mean_words": 36.1, "cv": 0.64, "flat_runs": "0 of 14 windows", "short_lt10": 1, "long_gt40": 5, "colons": 14, "possible_triads": 3}
+== v0_29/corrections_log_row.md
+  rhythm: {"sentences": 19, "mean_words": 29.6, "cv": 1.1, "flat_runs": "0 of 17 windows", "short_lt10": 5, "long_gt40": 4, "colons": 11, "possible_triads": 2}
+TOTAL HARD: 0

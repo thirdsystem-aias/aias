@@ -1,0 +1,13 @@
+v25_primary_rho_p_n: (0.7411, 3.4e-05, 24)
+v25_primary_ci_verdict_file: (0.3982, 0.9122, 'percentile')
+v26_pooled_rho_p_n: (-0.0002, 0.998173, 88)
+v29_published_C1_C2_C3_verdict: (0.7411, -0.0002, 0.7409, 'CONFIRMED')
+C3_recomputed_from_inherited_4dp: 0.7409
+C3_matches_published: True
+prereg_DISCRIMINANT_EXCLUSIONS: ["v0.17", "v0.19", "v0.20", "v0.21"]
+v26_per_substrate: {'kitchen_knives': (0.04818299392906847, 0.8190915873725648, 25), 'audiophile_headphones': (-0.11634629489488822, 0.6678529525845563, 16), 'skincare': (0.049318863109739416, 0.8231694562430871, 23), 'cosmetics': (None, None, 24)}
+pooled_brands_from_v19_v20_v21: 63 of 88
+literal_exclusion_referent_v016_only: (0.0482, 0.819, 25)
+C3_under_literal_exclusion: 0.6929
+verdict_under_literal_exclusion: CONFIRMED
+v26_cellA_n_and_other_n_verdict_file: (74, 14)
