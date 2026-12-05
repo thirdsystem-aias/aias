@@ -1,0 +1,390 @@
+{
+ "argon": {
+  "batch_central": 2.352,
+  "batch_saving_central": 2.3521,
+  "standard_central": 4.7041,
+  "t4": {
+   "output_tokens_sum": 116678,
+   "records": 90,
+   "thinking_tokens_sum": 0
+  },
+  "t5": {
+   "output_tokens_sum": 110961,
+   "records": 90,
+   "thinking_tokens_sum": 0
+  }
+ },
+ "designs": {
+  "t4_usage|A_batch_cap50": {
+   "answers_central": 13.13,
+   "answers_high": 29.9859,
+   "answers_worst_all_at_cap": 192.16,
+   "arms": 3,
+   "calls": 540,
+   "judge_central": 13.2248,
+   "judge_high": 18.1841,
+   "models": {
+    "claude-fable-5-2": {
+     "calls": 180,
+     "central": 4.6338,
+     "high": 13.8687,
+     "mean_per_call": 0.025743,
+     "mode": "batch",
+     "p90_per_call": 0.070044,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gemini-4-argon": {
+     "calls": 180,
+     "central": 4.7041,
+     "high": 7.1914,
+     "mean_per_call": 0.026134,
+     "mode": "standard",
+     "p90_per_call": 0.03632,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gpt-6-astra": {
+     "calls": 180,
+     "central": 3.7921,
+     "high": 8.9258,
+     "mean_per_call": 0.021067,
+     "mode": "batch",
+     "p90_per_call": 0.04508,
+     "records": 90,
+     "worst_all_at_cap": 73.91
+    }
+   },
+   "runs": 2,
+   "total_central": 26.35,
+   "total_high": 48.17,
+   "windows_est": 3318.0
+  },
+  "t4_usage|A_batch_cap50|two_arms_three_runs": {
+   "answers_central": 13.13,
+   "answers_high": 29.9859,
+   "answers_worst_all_at_cap": 192.16,
+   "arms": 2,
+   "calls": 540,
+   "judge_central": 13.2248,
+   "judge_high": 18.1841,
+   "models": {
+    "claude-fable-5-2": {
+     "calls": 180,
+     "central": 4.6338,
+     "high": 13.8687,
+     "mean_per_call": 0.025743,
+     "mode": "batch",
+     "p90_per_call": 0.070044,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gemini-4-argon": {
+     "calls": 180,
+     "central": 4.7041,
+     "high": 7.1914,
+     "mean_per_call": 0.026134,
+     "mode": "standard",
+     "p90_per_call": 0.03632,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gpt-6-astra": {
+     "calls": 180,
+     "central": 3.7921,
+     "high": 8.9258,
+     "mean_per_call": 0.021067,
+     "mode": "batch",
+     "p90_per_call": 0.04508,
+     "records": 90,
+     "worst_all_at_cap": 73.91
+    }
+   },
+   "runs": 3,
+   "total_central": 26.35,
+   "total_high": 48.17,
+   "windows_est": 3318.0
+  },
+  "t4_usage|B_sync_cap60": {
+   "answers_central": 16.9221,
+   "answers_high": 38.9118,
+   "answers_worst_all_at_cap": 266.07,
+   "arms": 3,
+   "calls": 540,
+   "judge_central": 13.2248,
+   "judge_high": 18.1841,
+   "models": {
+    "claude-fable-5-2": {
+     "calls": 180,
+     "central": 4.6338,
+     "high": 13.8687,
+     "mean_per_call": 0.025743,
+     "mode": "batch",
+     "p90_per_call": 0.070044,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gemini-4-argon": {
+     "calls": 180,
+     "central": 4.7041,
+     "high": 7.1914,
+     "mean_per_call": 0.026134,
+     "mode": "standard",
+     "p90_per_call": 0.03632,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gpt-6-astra": {
+     "calls": 180,
+     "central": 7.5842,
+     "high": 17.8517,
+     "mean_per_call": 0.042134,
+     "mode": "standard",
+     "p90_per_call": 0.09016,
+     "records": 90,
+     "worst_all_at_cap": 147.82
+    }
+   },
+   "runs": 2,
+   "total_central": 30.15,
+   "total_high": 57.1,
+   "windows_est": 3318.0
+  },
+  "t5_usage|A_batch_cap50": {
+   "answers_central": 13.008,
+   "answers_high": 28.5651,
+   "answers_worst_all_at_cap": 192.16,
+   "arms": 3,
+   "calls": 540,
+   "judge_central": 13.2248,
+   "judge_high": 18.1841,
+   "models": {
+    "claude-fable-5-2": {
+     "calls": 180,
+     "central": 4.6655,
+     "high": 12.8027,
+     "mean_per_call": 0.02592,
+     "mode": "batch",
+     "p90_per_call": 0.06466,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gemini-4-argon": {
+     "calls": 180,
+     "central": 4.4754,
+     "high": 6.2821,
+     "mean_per_call": 0.024863,
+     "mode": "standard",
+     "p90_per_call": 0.031728,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gpt-6-astra": {
+     "calls": 180,
+     "central": 3.8671,
+     "high": 9.4802,
+     "mean_per_call": 0.021484,
+     "mode": "batch",
+     "p90_per_call": 0.04788,
+     "records": 90,
+     "worst_all_at_cap": 73.91
+    }
+   },
+   "runs": 2,
+   "total_central": 26.23,
+   "total_high": 46.75,
+   "windows_est": 3318.0
+  },
+  "t5_usage|A_batch_cap50|two_arms_three_runs": {
+   "answers_central": 13.008,
+   "answers_high": 28.5651,
+   "answers_worst_all_at_cap": 192.16,
+   "arms": 2,
+   "calls": 540,
+   "judge_central": 13.2248,
+   "judge_high": 18.1841,
+   "models": {
+    "claude-fable-5-2": {
+     "calls": 180,
+     "central": 4.6655,
+     "high": 12.8027,
+     "mean_per_call": 0.02592,
+     "mode": "batch",
+     "p90_per_call": 0.06466,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gemini-4-argon": {
+     "calls": 180,
+     "central": 4.4754,
+     "high": 6.2821,
+     "mean_per_call": 0.024863,
+     "mode": "standard",
+     "p90_per_call": 0.031728,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gpt-6-astra": {
+     "calls": 180,
+     "central": 3.8671,
+     "high": 9.4802,
+     "mean_per_call": 0.021484,
+     "mode": "batch",
+     "p90_per_call": 0.04788,
+     "records": 90,
+     "worst_all_at_cap": 73.91
+    }
+   },
+   "runs": 3,
+   "total_central": 26.23,
+   "total_high": 46.75,
+   "windows_est": 3318.0
+  },
+  "t5_usage|B_sync_cap60": {
+   "answers_central": 16.8751,
+   "answers_high": 38.0453,
+   "answers_worst_all_at_cap": 266.07,
+   "arms": 3,
+   "calls": 540,
+   "judge_central": 13.2248,
+   "judge_high": 18.1841,
+   "models": {
+    "claude-fable-5-2": {
+     "calls": 180,
+     "central": 4.6655,
+     "high": 12.8027,
+     "mean_per_call": 0.02592,
+     "mode": "batch",
+     "p90_per_call": 0.06466,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gemini-4-argon": {
+     "calls": 180,
+     "central": 4.4754,
+     "high": 6.2821,
+     "mean_per_call": 0.024863,
+     "mode": "standard",
+     "p90_per_call": 0.031728,
+     "records": 90,
+     "worst_all_at_cap": 59.13
+    },
+    "gpt-6-astra": {
+     "calls": 180,
+     "central": 7.7342,
+     "high": 18.9605,
+     "mean_per_call": 0.042968,
+     "mode": "standard",
+     "p90_per_call": 0.09576,
+     "records": 90,
+     "worst_all_at_cap": 147.82
+    }
+   },
+   "runs": 2,
+   "total_central": 30.1,
+   "total_high": 56.23,
+   "windows_est": 3318.0
+  }
+ },
+ "guard_r1": {
+  "A_batch_cap50": {
+   "answers_central": 13.13,
+   "answers_high": 29.9859,
+   "answers_stop_recorded": 31.8159,
+   "cap": 50.0,
+   "headroom_at_answers_central": 18.6859,
+   "headroom_at_answers_high": 1.83,
+   "judge_reserve_min": 18.1841,
+   "pause": 40.0,
+   "pause_reached_if_answers_exceed": 21.8159,
+   "requests_in_flight_at_answers_high": {
+    "claude-fable-5-2": 5,
+    "gemini-4-argon": 5,
+    "gpt-6-astra": 4
+   },
+   "total_central": 26.35,
+   "total_high": 48.17,
+   "worst_case_per_request": {
+    "claude-fable-5-2": 0.32848,
+    "gemini-4-argon": 0.32848,
+    "gpt-6-astra": 0.4106
+   }
+  },
+  "B_sync_cap60": {
+   "answers_central": 16.9221,
+   "answers_high": 38.9118,
+   "answers_stop_recorded": 41.8159,
+   "cap": 60.0,
+   "headroom_at_answers_central": 24.8938,
+   "headroom_at_answers_high": 2.9041,
+   "judge_reserve_min": 18.1841,
+   "pause": 48.0,
+   "pause_reached_if_answers_exceed": 29.8159,
+   "requests_in_flight_at_answers_high": {
+    "claude-fable-5-2": 8,
+    "gemini-4-argon": 8,
+    "gpt-6-astra": 3
+   },
+   "total_central": 30.15,
+   "total_high": 57.1,
+   "worst_case_per_request": {
+    "claude-fable-5-2": 0.32848,
+    "gemini-4-argon": 0.32848,
+    "gpt-6-astra": 0.8212
+   }
+  }
+ },
+ "inputs": {
+  "t5_raw": {
+   "path": "osf/v45/data/t5_raw.jsonl",
+   "phase_b_s0_rows": 270,
+   "sha256": "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3eb",
+   "tag": "v0.45-acquisition-locked"
+  }
+ },
+ "judge_split": {
+  "J1_central": 12.5042,
+  "J1_high": 17.1932,
+  "J2_sample_central": 0.7207,
+  "J2_sample_high": 0.9909,
+  "judge_high": 18.1841,
+  "windows_central": 3318.0
+ },
+ "ledger": {
+  "bundle_with_v1_23_v1_24_and_rows_19_20_24": {
+   "A_batch_cap50": {
+    "left_for_rows_19_20_24": 50.0,
+    "v1_23": 0.0,
+    "v1_24": 0.0,
+    "v1_31_cap": 50.0
+   },
+   "B_sync_cap60": {
+    "left_for_rows_19_20_24": 40.0,
+    "v1_23": 0.0,
+    "v1_24": 0.0,
+    "v1_31_cap": 60.0
+   }
+  },
+  "rule_per_paper": 100.0,
+  "standalone": {
+   "A_batch_cap50": 50.0,
+   "B_sync_cap60": 60.0
+  },
+  "v1_21_assigned_to": "v1.21's own paper",
+  "v1_21_judge_run_planning": 7.99
+ },
+ "t5_recorded_cost": {
+  "claude-fable-5-2": {
+   "recorded_sum": 2.332764,
+   "records": 90
+  },
+  "gemini-4-argon": {
+   "recorded_sum": 2.2377,
+   "records": 90
+  },
+  "gpt-6-astra": {
+   "recorded_sum": 3.86709,
+   "records": 90
+  }
+ }
+}

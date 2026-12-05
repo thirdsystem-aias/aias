@@ -1,0 +1,79 @@
+{
+ "criteria": {
+  "P1": "NULL: each primary FALSIFIED <= 5% and UNDETERMINED <= 10% (every noise level)",
+  "P2": "NULL: each primary CONFIRMED >= 60% (every noise level)",
+  "P3": "P100: each primary FALSIFIED >= 50% and CONFIRMED <= 20% (every noise level)",
+  "P4": "D050P100: each primary CONFIRMED <= 30%, and H21_Same FALSIFIED >= 50% (every noise level)",
+  "P5": "every scenario: median rated units per two-run set >= 30 and >= 3 categories entering in >= 95% of collections",
+  "P6": "every scenario: single-run sets (H21_Same) median rated units >= 20 and testable in >= 90% of collections",
+  "P7": "U100: H21_WP FALSIFIED <= 10% (every noise level)",
+  "P8": "N070: H21_WN UNDETERMINED <= 20% (every noise level)"
+ },
+ "result": {
+  "P1": {
+   "by_noise": {
+    "0.6": true,
+    "1.0": true,
+    "2.0": true
+   },
+   "met_at_every_noise_level": true
+  },
+  "P2": {
+   "by_noise": {
+    "0.6": true,
+    "1.0": true,
+    "2.0": true
+   },
+   "met_at_every_noise_level": true
+  },
+  "P3": {
+   "by_noise": {
+    "0.6": true,
+    "1.0": true,
+    "2.0": false
+   },
+   "met_at_every_noise_level": false
+  },
+  "P4": {
+   "by_noise": {
+    "0.6": false,
+    "1.0": false,
+    "2.0": false
+   },
+   "met_at_every_noise_level": false
+  },
+  "P5": {
+   "by_noise": {
+    "0.6": true,
+    "1.0": true,
+    "2.0": true
+   },
+   "met_at_every_noise_level": true
+  },
+  "P6": {
+   "by_noise": {
+    "0.6": false,
+    "1.0": false,
+    "2.0": false
+   },
+   "met_at_every_noise_level": false
+  },
+  "P7": {
+   "by_noise": {
+    "0.6": true,
+    "1.0": true,
+    "2.0": true
+   },
+   "met_at_every_noise_level": true
+  },
+  "P8": {
+   "by_noise": {
+    "0.6": true,
+    "1.0": true,
+    "2.0": true
+   },
+   "met_at_every_noise_level": true
+  }
+ },
+ "source": "power_preview_v1_31.json"
+}
