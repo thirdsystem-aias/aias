@@ -1,0 +1,26 @@
+{
+  "phase": "v1.12",
+  "step": "coding (section 2.3)",
+  "coder": {
+    "file": "code_t4_v0_42.py",
+    "git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+    "pinned_git_blob": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "pinned_sha256": "d0e4e685b5e3e1d983190726b5e88ef2b841b4589d5802ba67b86e31e4148220",
+    "match": true
+  },
+  "coder_at_v042_tag": {
+    "tag": "v0.42-prereg-r1",
+    "blob_at_tag": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "pinned": "2d36735d512cf9e13b74010ba5a7f655fc7de0bc",
+    "match": true
+  },
+  "raw": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_26/data/v126_raw.jsonl",
+  "raw_sha256": "ecfe12be669496fc443933cccbba5e5664acba6219d1e03d2ddd3a2657b49c32",
+  "raw_lines": 2700,
+  "calls_deduplicated": 2700,
+  "answered_calls_coded": 2700,
+  "mention_rows": 60480,
+  "url_removal": true,
+  "coded_utc": "2026-12-05T14:16:29.833255+00:00"
+}
