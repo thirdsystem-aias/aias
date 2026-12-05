@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""v1.28 draft r0: cost estimate of the Coverage collection on the eight v0.44 industries (arithmetic, not a quote).
+"""v1.28 draft r0 (labels updated at r2): cost estimate of the Coverage collection on the eight v0.44 industries
+(arithmetic, not a quote).
 
 Method = v1.26's `cost_v1_26.py` (locked at tag v1.26-prereg-r1), applied to this design:
   Central = per model, the mean of Paper A's recorded per-call usage at the prices below x calls.
@@ -8,8 +9,9 @@ Method = v1.26's `cost_v1_26.py` (locked at tag v1.26-prereg-r1), applied to thi
 Paper A's raw record is read from git (949be61, SHA-256 checked). Google thinking is billed as output, as v1.26 does.
 Design: 8 industries x (14 CEP probes + 1 control C0) x 3 runs = 360 calls per model; N3 = 1,080 calls.
 Option C3 arm: Claude Opus 5.5 added (360 calls) so that v1.19's sensitivity S-C3 can be run.
-Prices: N3 as read on 2026-12-03 for v1.26 (section 6.1); Claude Opus 5.5 as read on 2026-11-10 for v1.12 (section 6.6),
-NOT re-read for this draft (to be re-read before the lock).
+Prices: N3 as read on 2026-12-03 for v1.26 (section 6.1); Claude Opus 5.5 as read on 2026-11-10 for v1.12 (section 6.6).
+All four were re-read on the vendors' pages on 2026-12-03 at about 3:45 pm CT for v1.28 r1 and are unchanged
+(model_verification_v1_28.json); r2 changed only these labels (review R34 N7), no number.
 Usage: python3 cost_v1_28.py --repo ~/aias --out cost_v1_28.json
 """
 import argparse
@@ -84,11 +86,12 @@ def main():
                 "central_usd": round(sum(x["central_usd"] for x in t), 2),
                 "high_usd": round(sum(x["high_usd"] for x in t), 2),
                 "worst_usd": round(sum(x["worst_usd"] for x in t), 2), "guard_if_every_call_at_cap": guard(ms)}
-    doc = {"phase": "v1.28", "draft": "r0", "paper_a_raw": {"commit": RAW[0], "path": RAW[1], "sha256": sha},
+    doc = {"phase": "v1.28", "draft": "r0; labels r2", "paper_a_raw": {"commit": RAW[0], "path": RAW[1], "sha256": sha},
            "design": {"industries": INDUSTRIES, "probes_per_industry": PROBES_PER_INDUSTRY, "runs": RUNS,
                       "calls_per_model": CALLS_PER_MODEL},
            "prices_note": "N3 prices as read 2026-12-03 (v1.26 section 6.1); Opus 5.5 as read 2026-11-10 (v1.12 "
-                          "section 6.6), not re-read for this draft",
+                          "section 6.6); all four re-read 2026-12-03 about 3:45 pm CT, unchanged "
+                          "(model_verification_v1_28.json)",
            "table": table, "default_N3": total(N3), "option_N3_plus_C3_arm": total(N3 + ["claude-opus-5-5"]),
            "cap_usd": CAP, "pause_usd": PAUSE}
     with open(a.out, "w", encoding="utf-8") as f:

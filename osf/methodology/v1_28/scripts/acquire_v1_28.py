@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
-"""acquire_v1_28.py -- AIAS(TM) v1.28 Coverage collection (draft r1, lane C3b, Thu 2026-12-03). NOT LOCKED.
+"""acquire_v1_28.py -- AIAS(TM) v1.28 Coverage collection (draft r1, lane C3b; r2, lane C8; Thu 2026-12-03). NOT LOCKED.
 
 Collects Paper A's Coverage answers (situation probes) for the eight v0.44 industries on N3, S0: 120 probes x 3 runs x 3
 models = 1,080 calls (pre-registration r1, section 4.3). Paper A's call functions (acquire_v1_12.py, SHA-256 in v1.12's
 lock manifest) are imported unchanged, and ONLY on the --collect path; --dry-run uses fake providers, imports no network
-code and makes no call. In r1 the --collect path stops before any call (wiring is an r2 step, section 13).
+code and makes no call. The --collect path still stops before any call (its wiring is open, section 13).
 
 --collect refuses unless: tag v1.28-prereg-r1 is on origin and anchor/osf_anchor_v1_28.json names its commit; the
 v1.26 completion record anchor/v126_complete_v1_28.json exists, every file it names still has its SHA-256 and its last
 call is in the past; the availability record data/availability_v1_28.json was written within 48 hours; no other
-acquire_v*.py --collect runs; the window is open. Before each request the guard adds that request's worst case (200
-input and 16,384 output tokens at list price) to the recorded spend and the requests in flight and does not send it past
-$100; at $80 of recorded spend it pauses (resume only with --approve-past-80, logged). Unsent calls are missing cells.
+acquire_v*.py --collect runs; the window is open; the R12 situation check's record prereg/situation_check_v1_28.json
+says the check passed. Before each request the guard adds that request's worst case (200 input and 16,384 output
+tokens at list price) to the recorded spend and the requests in flight and does not send it past $100; at $80 of
+recorded spend it pauses (resume only with --approve-past-80, logged). The recorded spend the guard starts from is the
+R12 check's recorded spend (all its rounds) plus, on a resume, the usd_billed of every record already in
+data/v128_raw.jsonl (Paper A's record layout), so the check's cost counts inside the $100 (review R34 NS8). Unsent
+calls are missing cells.
 """
 import argparse
 import hashlib
@@ -32,6 +36,7 @@ JOURNAL = V128 / "data/v128_journal.jsonl"
 ANCHOR = V128 / "anchor/osf_anchor_v1_28.json"
 V126_DONE = V128 / "anchor/v126_complete_v1_28.json"
 AVAIL = V128 / "data/availability_v1_28.json"
+CHECK_RECORD = V128 / "prereg/situation_check_v1_28.json"   # R12 check (spend counted inside the $100)
 DRY = V128 / "dryrun/dry_run_acquire_v1_28.json"
 PREREG_TAG = "v1.28-prereg-r1"
 A_ACQ = ROOT / "osf/methodology/v1_12/scripts/acquire_v1_12.py"
@@ -43,7 +48,7 @@ MAX_TOKENS, WORST_IN = 16384, 200
 CAP, PAUSE_AT = 100.0, 80.0
 WINDOWS = [(datetime(2026, 12, 14, 6, 0, tzinfo=timezone.utc), datetime(2026, 12, 19, 5, 59, 59, tzinfo=timezone.utc)),
            (datetime(2027, 1, 4, 6, 0, tzinfo=timezone.utc), datetime(2027, 1, 9, 5, 59, 59, tzinfo=timezone.utc))]
-T6 = (datetime(2027, 2, 12, tzinfo=timezone.utc), datetime(2027, 2, 16, tzinfo=timezone.utc))
+T6 = (datetime(2027, 2, 12, tzinfo=timezone.utc), datetime(2027, 2, 16, tzinfo=timezone.utc))   # [Feb 12 00:00, Feb 16 00:00) UTC: the days Feb 12 to 15
 SPAN = timedelta(hours=72)
 PAID = re.compile(r"acquire_v[0-9][0-9_.]*\.py\b.*--collect")
 
@@ -147,6 +152,51 @@ def journal_done(path=JOURNAL):
             if x.strip() and json.loads(x).get("status") == "ok"}
 
 
+def check_spend(path=CHECK_RECORD):
+    """(recorded spend of the R12 check over all its rounds, whether the check passed). Refuses if the record is missing."""
+    if not Path(path).exists():
+        raise Refused("the R12 situation check record is missing (the check runs before the lock)")
+    d = json.loads(Path(path).read_text(encoding="utf-8"))
+    spent = sum(float(c["cost_usd"]) for r in d.get("rounds", []) for c in r.get("calls", []))
+    return spent, bool((d.get("summary") or {}).get("check_passed"))
+
+
+def raw_spend(path=RAW):
+    """On a resume: the usd_billed of every record already in the raw file (Paper A's record layout)."""
+    if not Path(path).exists():
+        return 0.0
+    return sum(float(json.loads(x).get("usd_billed") or 0.0)
+               for x in Path(path).read_text(encoding="utf-8").splitlines() if x.strip())
+
+
+def starting_spend(check_path=CHECK_RECORD, raw_path=RAW):
+    """The guard's starting spend (review R34 NS8): the R12 check's recorded spend plus the recorded spend of a resume."""
+    c, _ok = check_spend(check_path)
+    return c + raw_spend(raw_path)
+
+
+def worst_case_run(start=0.0):
+    """Every call ends at the cap; the three workers interleave; pause at $80 (then approved), stop before $100."""
+    specs = build_specs(load_probes())
+    order = [s for trip in zip(*[[x for x in specs if x["model"] == m] for _p, m in PANEL]) for s in trip]
+    g, sent, paused_at, stopped_at = Guard(spent=start), 0, None, None
+    for s in order:
+        d = g.reserve(s["call_id"], s["model"])
+        if d == "PAUSE" and paused_at is None:
+            paused_at = (sent, round(g.spent, 2))
+            g.ok80 = True
+            d = g.reserve(s["call_id"], s["model"])
+        if d == "STOP":
+            stopped_at = (sent, round(g.spent, 2))
+            break
+        g.settle(s["call_id"], worst_usd(s["model"]))
+        sent += 1
+    return {"start_usd": round(start, 2), "pause_after_calls": paused_at[0] if paused_at else None,
+            "spend_at_pause_usd": paused_at[1] if paused_at else None,
+            "stop_after_calls": stopped_at[0] if stopped_at else None,
+            "spend_at_stop_usd": stopped_at[1] if stopped_at else None}
+
+
 def collect(approve80=False):
     now = datetime.now(timezone.utc)
     prereg_guard()
@@ -161,7 +211,12 @@ def collect(approve80=False):
         raise Refused("window closed: " + window_state(now)[1])
     if sha256(A_ACQ) != A_ACQ_SHA256:
         raise Refused("Paper A's acquire_v1_12.py is not the locked file")
-    raise Refused("r1 kit: the --collect path stops here before any import of call code (wiring is an r2 step)")
+    _c, passed = check_spend()
+    if not passed:
+        raise Refused("the R12 situation check has not passed (its record's summary)")
+    guard = Guard(spent=starting_spend(), approved_past_80=approve80)     # the check's spend counts inside the $100
+    raise Refused(f"r2 kit: the --collect path stops here before any import of call code (wiring is open); the guard "
+                  f"would start at ${guard.spent:.2f}")
 
 
 def dry_run(fake_tokens=(1200, 900)):
@@ -190,14 +245,33 @@ def dry_run(fake_tokens=(1200, 900)):
     cases = {t: window_state(datetime.fromisoformat(t))[1] for t in
              ("2026-12-13T23:00:00+00:00", "2026-12-14T06:00:00+00:00", "2026-12-19T06:00:00+00:00",
               "2027-01-05T12:00:00+00:00", "2027-02-13T12:00:00+00:00")}
-    rec = {"phase": "v1.28", "draft": "r1", "mode": "dry-run (fake providers, no network, no model call)",
+    import tempfile
+    tmp = Path(tempfile.mkdtemp(prefix="v128_guard_test_"))
+    fake_check = {"rounds": [{"round": 1, "calls": [{"cost_usd": 0.25}] * 8}], "summary": {"check_passed": True}}
+    (tmp / "check.json").write_text(json.dumps(fake_check), encoding="utf-8")
+    (tmp / "raw.jsonl").write_text("".join(json.dumps({"call_id": f"x{i}", "usd_billed": 0.03}) + "\n"
+                                           for i in range(100)), encoding="utf-8")
+    try:
+        check_spend(tmp / "missing.json")
+        missing = "not refused"
+    except Refused as e:
+        missing = str(e)
+    s_check = starting_spend(tmp / "check.json", tmp / "nothing.jsonl")
+    s_both = starting_spend(tmp / "check.json", tmp / "raw.jsonl")
+    guard_start = {"check_record_missing_refused": missing,
+                   "fake_check_8_calls_at_0.25_usd": round(s_check, 2),
+                   "plus_fake_resume_100_records_at_0.03_usd": round(s_both, 2),
+                   "worst_case_from_check_at_its_cap": worst_case_run(2.00),
+                   "worst_case_from_check_cap_plus_resume": worst_case_run(round(s_both, 2))}
+    rec = {"phase": "v1.28", "draft": "r2", "mode": "dry-run (fake providers, no network, no model call)",
            "specs": len(specs), "per_model": per_model, "per_industry": per_ind, "probes_sha256": sha256(PROBES),
            "fake_tokens_per_call": {"in": tin, "out": tout}, "spend_at_fake_tokens_usd": round(spend, 2),
            "worst_case_guard": {"pause_after_calls": paused_at[0] if paused_at else None,
                                 "spend_at_pause_usd": paused_at[1] if paused_at else None,
                                 "stop_after_calls": stopped_at[0] if stopped_at else None,
                                 "spend_at_stop_usd": stopped_at[1] if stopped_at else None},
-           "window_checks": cases, "v126_complete_now": v126_complete(datetime.now(timezone.utc))[1]}
+           "window_checks": cases, "v126_complete_now": v126_complete(datetime.now(timezone.utc))[1],
+           "guard_start_r2": guard_start}
     DRY.parent.mkdir(parents=True, exist_ok=True)
     DRY.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(rec, indent=1))

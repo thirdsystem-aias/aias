@@ -1,6 +1,6 @@
 {
  "phase": "v1.28",
- "draft": "r1",
+ "draft": "r2",
  "mode": "dry-run, synthetic data only (no v0.44 row, no model call)",
  "python": "3.14.4",
  "numpy": "2.4.4",
@@ -129,6 +129,179 @@
    "79_moderate": {
     "CONFIRMED": 10
    }
-  }
+  },
+  "two_model_panel_through_verdicts": {
+   "panel": {
+    "panel": [
+     "gpt-6-astra",
+     "gemini-4-argon"
+    ],
+    "dropped": [
+     "claude-fable-5-2"
+    ],
+    "replaced": [],
+    "cap": "MARGINAL",
+    "label": "two-model panel (Coverage and identity load both on the two models)",
+    "min_models_naming": 2
+   },
+   "primary_before_cap": {
+    "CONFIRMED": 4,
+    "FALSIFIED": 5,
+    "MARGINAL": 1
+   },
+   "primary_after_cap": {
+    "MARGINAL": 10
+   },
+   "robust_cell_before_to_after": {
+    "moderation beyond Presence -> MARGINAL": 4,
+    "CLEAN NULL -> MARGINAL": 5,
+    "MARGINAL -> MARGINAL": 1
+   },
+   "two_model_null_notes": 12,
+   "note_text": "On a two-model panel the estimate fell in the null band; reported as MARGINAL (two-model panel).",
+   "labels_example": [
+    "two-model panel (Coverage and identity load both on the two models)"
+   ],
+   "fewer_than_two_models": {
+    "panel": {
+     "panel": [
+      "gemini-4-argon"
+     ],
+     "dropped": [
+      "claude-fable-5-2",
+      "gpt-6-astra"
+     ],
+     "replaced": [],
+     "cap": "UNDETERMINED",
+     "label": "fewer than two models",
+     "min_models_naming": null
+    },
+    "verdicts": {
+     "{\"cue_type\": \"UNDETERMINED\", \"primary\": \"UNDETERMINED\", \"robust_cell\": \"UNDETERMINED\"}": 10
+    }
+   }
+  },
+  "p_two_model": {
+   "formula_ok": true,
+   "three_model_default_unchanged": true
+  },
+  "S_IL_float_bit_identical_to_v119_il_from_t4": true,
+  "cov_near_pairs_synthetic": {
+   "exact_equal_pairs": 1,
+   "pairs_closer_than_tol_not_equal": 3,
+   "tol": 1e-09
+  },
+  "S_Cov_ties_synthetic": {
+   "HOT|a": 33.59182949952181,
+   "HOT|b": 33.59182949952181,
+   "HOT|c": 40.0,
+   "INS|a": 50.0,
+   "INS|b": 50.0,
+   "INS|c": 50.0,
+   "INS|d": 51.0
+  },
+  "cov_near_pairs_synthetic_world_79": {
+   "exact_equal_pairs": 0,
+   "pairs_closer_than_tol_not_equal": 0,
+   "tol": 1e-09
+  },
+  "env_record": {
+   "python": "3.14.4",
+   "numpy": "2.4.4",
+   "scipy": "1.17.1",
+   "blas": {
+    "name": "accelerate",
+    "version": "unknown",
+    "found": true
+   },
+   "lapack": {
+    "name": "accelerate",
+    "version": "unknown",
+    "found": true
+   }
+  },
+  "reproduction_rule": {
+   "tol": 0.01,
+   "identical": true,
+   "number_off_by_0.005": true,
+   "number_off_by_0.02": false,
+   "label_differs": false,
+   "key_missing": false
+  },
+  "alias_audit_synthetic": {
+   "summary": {
+    "INS02": {
+     "matches": 3,
+     "prose_initial": 2
+    },
+    "INS05": {
+     "matches": 0,
+     "prose_initial": 0
+    },
+    "INS06": {
+     "matches": 1,
+     "prose_initial": 1
+    },
+    "INS08": {
+     "matches": 4,
+     "prose_initial": 1
+    },
+    "INS09": {
+     "matches": 0,
+     "prose_initial": 0
+    },
+    "INS12": {
+     "matches": 0,
+     "prose_initial": 0
+    },
+    "INS13": {
+     "matches": 3,
+     "prose_initial": 2
+    },
+    "INS14": {
+     "matches": 0,
+     "prose_initial": 0
+    },
+    "INS15": {
+     "matches": 0,
+     "prose_initial": 0
+    }
+   },
+   "s_alias_units": [
+    "INS02",
+    "INS06",
+    "INS13"
+   ],
+   "v044_audit_rows": 11,
+   "v044_audit_fields": [
+    "call_id",
+    "substrate",
+    "unit_id",
+    "brand",
+    "alias",
+    "sentence"
+   ],
+   "common_word_units": [
+    "INS02",
+    "INS06",
+    "INS08",
+    "INS13",
+    "INS15",
+    "GRO11",
+    "QSR07",
+    "QSR09",
+    "APR06",
+    "FAS16"
+   ],
+   "share": 0.25
+  },
+  "odd_char_flag_synthetic": {
+   "answers_flagged": 1,
+   "units": [
+    "QSR01",
+    "QSR03"
+   ]
+  },
+  "hotel_sub_brand_list_units_coded": 0
  }
 }

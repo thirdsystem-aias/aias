@@ -1,11 +1,17 @@
 #!/bin/zsh
 # Stage v1.19's locked scorer, Paper A's locked scorer and v1.19's pinned inputs into a scratch root (read only on
 # the repo: git archive and git cat-file only). Blobs and SHA-256 values copied from v1.19's run log
-# (osf/methodology/v1_19/outputs/run_log_v1_19.txt, section 2). Lane C3b, Thu 2026-12-03.
+# (osf/methodology/v1_19/outputs/run_log_v1_19.txt, section 2). Lane C3b, Thu 2026-12-03; r2 (lane C8, review R34
+# N8): the scratch root is an argument, the script deletes nothing, and the repository is found from this script's
+# own location.
+#   zsh b1_stage_v1_28.sh <new or empty scratch folder>
+#   python3 b1_tie_check_v1_28.py <that folder> <output json>
 set -e
-R=/Users/pablou/aias/_worktrees/_runner_tmp/r1203_ctl_C3b/b1check/root
-rm -rf "$R"; mkdir -p "$R"
-cd /Users/pablou/aias/_worktrees/il-coverage-followup-prereg
+R="$1"
+if [ -z "$R" ]; then echo "usage: $0 <new or empty scratch folder>"; exit 2; fi
+if [ -e "$R" ] && [ -n "$(ls -A "$R" 2>/dev/null)" ]; then echo "REFUSED: $R exists and is not empty"; exit 2; fi
+mkdir -p "$R"
+cd "$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
 git archive 23ba3cd osf/methodology/v1_19 osf/methodology/v1_12 osf/methodology/v1_7/data | tar -x -C "$R"
 bad=0; n=0
 while read c blob sha p; do

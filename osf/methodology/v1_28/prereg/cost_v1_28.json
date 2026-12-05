@@ -1,6 +1,6 @@
 {
  "phase": "v1.28",
- "draft": "r0",
+ "draft": "r0; labels r2",
  "paper_a_raw": {
   "commit": "949be61",
   "path": "osf/methodology/v1_12/data/v112_raw.jsonl",
@@ -12,7 +12,7 @@
   "runs": 3,
   "calls_per_model": 360
  },
- "prices_note": "N3 prices as read 2026-12-03 (v1.26 section 6.1); Opus 5.5 as read 2026-11-10 (v1.12 section 6.6), not re-read for this draft",
+ "prices_note": "N3 prices as read 2026-12-03 (v1.26 section 6.1); Opus 5.5 as read 2026-11-10 (v1.12 section 6.6); all four re-read 2026-12-03 about 3:45 pm CT, unchanged (model_verification_v1_28.json)",
  "table": [
   {
    "model": "claude-fable-5-2",

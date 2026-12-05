@@ -1,6 +1,6 @@
 {
  "phase": "v1.28",
- "draft": "r1",
+ "draft": "r2",
  "probes": 120,
  "cep": 112,
  "control": 8,
@@ -54,5 +54,5 @@
   "osf/v44/registries/fas_fashion_luxury.csv": "d2c15ba30f33785564367d49ee08164a71b572d3ec0e24c45c47eb02543b1b69"
  },
  "lexical_passed": true,
- "probes_sha256": "e6ea979923fc5a90b80e83d55b375e98d573744d609be4a61e0451b7f92c0031"
+ "probes_sha256": "30f22b0351cf2eaec73679adff80dbca450a4b95d49bc76e306103c639888d3b"
 }

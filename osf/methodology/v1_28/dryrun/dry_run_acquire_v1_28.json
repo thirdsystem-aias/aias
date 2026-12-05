@@ -1,6 +1,6 @@
 {
  "phase": "v1.28",
- "draft": "r1",
+ "draft": "r2",
  "mode": "dry-run (fake providers, no network, no model call)",
  "specs": 1080,
  "per_model": {
@@ -18,7 +18,7 @@
   "CVF": 135,
   "FAS": 135
  },
- "probes_sha256": "e6ea979923fc5a90b80e83d55b375e98d573744d609be4a61e0451b7f92c0031",
+ "probes_sha256": "30f22b0351cf2eaec73679adff80dbca450a4b95d49bc76e306103c639888d3b",
  "fake_tokens_per_call": {
   "in": 1200,
   "out": 900
@@ -37,5 +37,24 @@
   "2027-01-05T12:00:00+00:00": "open",
   "2027-02-13T12:00:00+00:00": "inside t6's window"
  },
- "v126_complete_now": "v1.26 completion record missing"
+ "v126_complete_now": "v1.26 completion record missing",
+ "guard_start_r2": {
+  "check_record_missing_refused": "the R12 situation check record is missing (the check runs before the lock)",
+  "fake_check_8_calls_at_0.25_usd": 2.0,
+  "plus_fake_resume_100_records_at_0.03_usd": 5.0,
+  "worst_case_from_check_at_its_cap": {
+   "start_usd": 2.0,
+   "pause_after_calls": 130,
+   "spend_at_pause_usd": 80.34,
+   "stop_after_calls": 162,
+   "spend_at_stop_usd": 99.56
+  },
+  "worst_case_from_check_cap_plus_resume": {
+   "start_usd": 5.0,
+   "pause_after_calls": 125,
+   "spend_at_pause_usd": 80.55,
+   "stop_after_calls": 157,
+   "spend_at_stop_usd": 99.6
+  }
+ }
 }

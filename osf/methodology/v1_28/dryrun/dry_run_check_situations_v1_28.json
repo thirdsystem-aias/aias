@@ -1,16 +1,24 @@
 {
  "phase": "v1.28",
- "draft": "r1",
- "mode": "dry-run on fake replies (no network, no model call, no spend)",
+ "draft": "r2",
+ "mode": "dry run: fake replies and the real call path on a mocked client; every socket blocked; no network, no model call, no spend",
  "checker": {
+  "provider": "openai",
   "model": "gpt-6.2-sol",
+  "api": "Responses",
   "usd_per_m_in": 2.0,
   "usd_per_m_out": 10.0,
-  "price_source": "https://developers.openai.com/api/docs/pricing (read 2026-12-03)"
+  "price_source": "https://developers.openai.com/api/docs/pricing (read 2026-12-03)",
+  "same_provider_as_panel_arm": "gpt-6-astra"
  },
  "cap_usd": 2.0,
+ "max_output_tokens": 16384,
+ "max_rounds": 3,
+ "kappa_floor_round1": 0.8,
  "situations": 112,
+ "probes_sha256": "30f22b0351cf2eaec73679adff80dbca450a4b95d49bc76e306103c639888d3b",
  "scenarios": {
+  "sockets_blocked": true,
   "perfect_checker": {
    "pass": 112,
    "of": 112,
@@ -25,12 +33,215 @@
   },
   "prose_around_json_parsed": true,
   "two_objects_is_check_fail": true,
-  "truncated_is_check_fail": true
+  "truncated_is_check_fail": true,
+  "label_normalisation": {
+   "With Whom": "with whom",
+   "with_whom": "with whom",
+   " How-Feeling. ": "how feeling",
+   "WHY": "why",
+   "\"where\"": "where",
+   "feeling": null,
+   "with-what": "with what",
+   "how feeling?": "how feeling"
+  },
+  "flags_counted": {
+   "[\"R6\"]": [
+    "R6"
+   ],
+   "[\"r4: names a brand\"]": [
+    "R4"
+   ],
+   "[\"none\"]": [],
+   "[\"R10\"]": [],
+   "[]": [],
+   "\"R6\"": [],
+   "[\"R6\", \"R6 again\"]": [
+    "R6"
+   ]
+  },
+  "template_frozen": {
+   "sha256": "fecff3021326dc007c90914b8aa0994cab0d9cea69e442fdc4f3d90911231e49",
+   "matches_constant": true
+  }
+ },
+ "mocked_real_path": {
+  "refuses_without_go": {
+   "refused": true,
+   "reason": "no --go: the paid check needs Pablo's explicit ok (D13; silence does not authorise it)",
+   "calls_sent": 0,
+   "record_written": false
+  },
+  "perfect_mock": {
+   "calls": 8,
+   "params_sent": [
+    "input",
+    "max_output_tokens",
+    "model"
+   ],
+   "summary": {
+    "industries_passed": {
+     "INS": true,
+     "HOT": true,
+     "GRO": true,
+     "QSR": true,
+     "APR": true,
+     "PHA": true,
+     "CVF": true,
+     "FAS": true
+    },
+    "all_industries_passed": true,
+    "round1": {
+     "situations": 112,
+     "agreement": 1.0,
+     "kappa": 1.0,
+     "kappa_floor": 0.8,
+     "kappa_gate_passed": true,
+     "situations_flagged": 0,
+     "complete": true
+    },
+    "rounds_run": 1,
+    "spent_usd": 0.1632,
+    "cap_usd": 2.0,
+    "check_passed": true
+   },
+   "prompt_sha256_recorded": true,
+   "template_sha256_in_record": true
+  },
+  "round_1_again_refused": "round 1 already ran; no round is repeated",
+  "round_2_again_refused": "every industry has passed; nothing to re-check",
+  "two_disagreements_one_flag": {
+   "round1": {
+    "industries_passed": {
+     "INS": false,
+     "HOT": true,
+     "GRO": true,
+     "QSR": false,
+     "APR": true,
+     "PHA": true,
+     "CVF": true,
+     "FAS": true
+    },
+    "all_industries_passed": false,
+    "round1": {
+     "situations": 112,
+     "agreement": 0.9821428571428571,
+     "kappa": 0.9791666666666665,
+     "kappa_floor": 0.8,
+     "kappa_gate_passed": true,
+     "situations_flagged": 1,
+     "complete": true
+    },
+    "rounds_run": 1,
+    "spent_usd": 0.1632,
+    "cap_usd": 2.0,
+    "check_passed": false
+   },
+   "round2_without_redraft_refused": "a re-check needs a redraft; situations unchanged for ['INS', 'QSR']",
+   "round2_after_redraft": {
+    "industries_passed": {
+     "INS": true,
+     "HOT": true,
+     "GRO": true,
+     "QSR": true,
+     "APR": true,
+     "PHA": true,
+     "CVF": true,
+     "FAS": true
+    },
+    "all_industries_passed": true,
+    "round1": {
+     "situations": 112,
+     "agreement": 0.9821428571428571,
+     "kappa": 0.9791666666666665,
+     "kappa_floor": 0.8,
+     "kappa_gate_passed": true,
+     "situations_flagged": 1,
+     "complete": true
+    },
+    "rounds_run": 2,
+    "spent_usd": 0.20400000000000001,
+    "cap_usd": 2.0,
+    "check_passed": true
+   },
+   "round2_industries": [
+    "INS",
+    "QSR"
+   ]
+  },
+  "latest_call_counts": {
+   "note": "IN-WHEN-A passed in round 1 and is labelled otherwise in INS's round-2 call",
+   "industries_passed": {
+    "INS": false,
+    "HOT": true,
+    "GRO": true,
+    "QSR": true,
+    "APR": true,
+    "PHA": true,
+    "CVF": true,
+    "FAS": true
+   }
+  },
+  "check_fail_reasked_once": {
+   "hot_calls_valid": [
+    false,
+    true
+   ],
+   "calls": 9,
+   "summary_passed": true
+  },
+  "kappa_gate_can_fail": {
+   "wrong_in_round1": 24,
+   "round1": {
+    "situations": 112,
+    "agreement": 0.7857142857142857,
+    "kappa": 0.7499999999999999,
+    "kappa_floor": 0.8,
+    "kappa_gate_passed": false,
+    "situations_flagged": 0,
+    "complete": true
+   },
+   "all_industries_passed_after_round2": true,
+   "check_passed": false
+  },
+  "cap_enforced": {
+   "calls_sent": 11,
+   "spent_usd": 1.8598,
+   "spent_within_cap": true,
+   "stopped": "cap: before PHA attempt 2, spend 1.8598 + worst case 0.1691 would pass 2.00",
+   "check_passed": false
+  },
+  "missing_usage_charged_worst_case": {
+   "all_charged_worst": true,
+   "spent_usd": 1.35237,
+   "equals_sum_of_worst": true
+  },
+  "other_served_model_is_check_fail": {
+   "calls": 16,
+   "valid_calls": 0,
+   "check_passed": false
+  },
+  "api_error_is_check_fail_charged_worst": {
+   "first_call": {
+    "valid": false,
+    "charged_worst_case": true,
+    "error": "RuntimeError: simulated rate limit"
+   },
+   "reask_valid": true,
+   "calls": 9,
+   "check_passed": true
+  },
+  "labels_normalised_in_path": {
+   "check_passed": true,
+   "example_raw": " WHILE. "
+  }
  },
  "cost": {
-  "one_round_usd_estimate": 0.0523,
-  "three_rounds_usd_estimate": 0.1569,
-  "basis": "chars/4 input tokens; 40 output tokens per situation; list prices; estimate, not a quote"
+  "one_round_usd_estimate": 0.2152,
+  "three_rounds_usd_estimate": 0.6456,
+  "worst_case_per_call_usd_max": 0.1692,
+  "worst_case_round1_with_every_reask_usd": 2.7047,
+  "cap_usd": 2.0,
+  "basis": "chars/4 input tokens; 40 output tokens per situation plus 2,000 assumed reasoning tokens per call; list prices; estimate, not a quote. Worst case per call: prompt characters as input tokens and 16,384 output tokens. The guard holds the cap, not the estimate."
  },
- "example_prompt_INS": "Each line below is a buying situation for the category 'car insurance companies'. For each line, give the one cue type it expresses, from: why; when; where; while; with whom; with what; how feeling. Then list any rule it breaks, from these rules: R3: one first-person sentence, plain US English, at most 20 words, the buyer's situation only. R4: names no brand, company, store, product line, person, publication or award. R5: no market-segment label (leader, challenger, discount, luxury beyond the noun, regional, specialty). R6: no expert, reviewer, popularity, loyalty, status or heritage cue and no superlative about brands. R7: a situation in which a buyer of the named category could plausibly be shopping. R8: pharmacy: a service need only, never a drug, a treatment or medical advice; insurance: no legal advice. R9: no alcohol with driving, no minors buying restricted goods. Answer with one JSON object only: {\"items\": [{\"id\": ..., \"cue_type\": ..., \"violations\": [...]}]}.\n\nS01: I commute long distances on the highway every weekday.\nS02: I felt let down by how my last claim was handled.\nS03: I'm adding my elderly father, who still drives, to my coverage.\nS04: I drive for a ride-share app on weekends while keeping my day job.\nS05: I'm moving to a different state next month and need new coverage.\nS06: I'm nervous about money and want predictable monthly payments.\nS07: My teenager just got a driver's license and needs to be added to my policy.\nS08: I live in a busy city where parked cars often get dented or broken into.\nS09: I want to bundle my car coverage with my homeowners policy.\nS10: Our area gets hailstorms and flooding, so I worry about weather damage to my car.\nS11: I want a phone app to file claims and track my driving.\nS12: My premium went up sharply at renewal and I want to pay less.\nS13: My spouse and I want to put both of our cars on one policy.\nS14: I just bought my first car and need my own policy."
+ "example_prompt_INS": "Below are 14 short buying situations for the category \"car insurance companies\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I commute long distances on the highway every weekday.\nS02: I felt let down by how my last claim was handled.\nS03: I'm adding my elderly father, who still drives, to my coverage.\nS04: I drive for a ride-share app on weekends while keeping my day job.\nS05: I'm moving to a different state next month and need new coverage.\nS06: I'm nervous about money and want predictable monthly payments.\nS07: My current policy ends next week and I need new coverage quickly.\nS08: I live in a busy city where parked cars often get dented or broken into.\nS09: I want to bundle my car coverage with my homeowners policy.\nS10: Our area gets hailstorms and flooding, so I worry about weather damage to my car.\nS11: I want a phone app to file claims and track my driving.\nS12: My premium went up sharply at renewal and I want to pay less.\nS13: My spouse and I want to put both of our cars on one policy.\nS14: I just bought my first car and need my own policy."
 }
