@@ -1,0 +1,78 @@
+{
+ "stages_completed": [
+  "build",
+  "G0",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5",
+  "G6",
+  "G7",
+  "G8"
+ ],
+ "gates": {
+  "G0": {
+   "gate": "G0",
+   "passed": true,
+   "checked": 117,
+   "mismatches": 0
+  },
+  "G1": {
+   "gate": "G1",
+   "passed": true,
+   "rows": 336,
+   "mismatches": 0
+  },
+  "G2": {
+   "gate": "G2",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G3": {
+   "gate": "G3",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G4": {
+   "gate": "G4",
+   "passed": true,
+   "mismatches": 0,
+   "per_wave_pass": {
+    "t1": true,
+    "t2": true,
+    "t3": true,
+    "t4": true,
+    "t5": true
+   }
+  },
+  "G5": {
+   "gate": "G5",
+   "passed": true,
+   "checked": 462,
+   "mismatches": 0
+  },
+  "G6": {
+   "gate": "G6",
+   "passed": true,
+   "mismatches": 0,
+   "units": 112
+  },
+  "G7": {
+   "gate": "G7",
+   "passed": true,
+   "mismatches": 0
+  },
+  "G8": {
+   "gate": "G8",
+   "passed": true,
+   "units": 24,
+   "mismatches": 0
+  }
+ },
+ "stopped": null,
+ "work_folder": "/Users/pablou/aias/_worktrees/_runner_tmp/r1205_ctl_R44/run4/gv_work",
+ "work_folder_removed": true
+}
