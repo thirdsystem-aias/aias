@@ -617,85 +617,106 @@ def gate_p6(units):
 
 
 def run(stage=None, n_perm=B.N_PERM):
-    """--run: after the lock only. Guards, SCORED_ONCE, gates, loader, scoring, outputs (sections 8 and 9)."""
+    """--run: after the lock only, once. Guards, SCORED_ONCE, the drop decision on cells, gates, loader, scoring, the
+    pooled test with its sensitivities and S-Q, S-IL-N3 and S-Replacement when they apply, the MC flags, and the outputs
+    (verdicts, unit table, alias audit). Sections 6, 8 and 9."""
     t = subprocess.run(["git", "-C", str(ROOT), "ls-remote", "--tags", "origin", PREREG_TAG], capture_output=True,
                        text=True, timeout=60)
     if f"refs/tags/{PREREG_TAG}" not in t.stdout:
         raise SystemExit(f"REFUSED: tag {PREREG_TAG} is not on origin (no lock)")
-    anchor = HERE.parent / "anchor/osf_anchor_v1_28.json"
-    if not anchor.exists():
+    if not (HERE.parent / "anchor/osf_anchor_v1_28.json").exists():
         raise SystemExit("REFUSED: the OSF anchor is missing")
     if OUT.exists() and any(OUT.iterdir()):
         raise SystemExit("REFUSED: outputs/ is not empty (score once)")
     if stage is None or not Path(stage).is_dir():
         raise SystemExit("REFUSED: --stage <folder staged by prereg/b1_stage_v1_28.sh> is needed for the pooled test")
+    v126 = v126_study_verdict()                                   # label (c), refused before any statistic if missing
     raw_path = HERE.parent / "data/v128_raw.jsonl"
     OUT.mkdir(parents=True, exist_ok=True)
     once = {"phase": PHASE_ID, "started_utc": datetime.now(timezone.utc).isoformat(),
             "commit": subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip(),
-            "raw_sha256": sha256(raw_path), "env": env_record(), "pins": V44_PINS}
+            "raw_sha256": sha256(raw_path), "env": env_record(), "pins": V44_PINS, "v126_pin": V126_PIN,
+            "sq_pins": SQ_PINS, "sq_wrapper_pin": SQ_WRAPPER_PIN}
     (OUT / "SCORED_ONCE_v1_28.json").write_text(json.dumps(once, indent=1, default=str) + "\n", encoding="utf-8")
     coder, reg = load_pinned_coder()
     probes = [json.loads(x) for x in (HERE.parent / "prereg/probes_v1_28.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
     raw = [json.loads(x) for x in raw_path.read_text(encoding="utf-8").splitlines() if x.strip()]
-    gates = {"G-P0": sha256(A.__file__) == A_SHA256, "G-P1": sha256(B.__file__) == B_SHA256,
-             "G-P4": {"coder": sha256(Path(coder.__file__)) == CODER_SHA256,
-                      "probes_sent": all(r.get("probes_sha256") == sha256(HERE.parent / "prereg/probes_v1_28.jsonl") for r in raw)}}
-    share = {m: sum(1 for r in raw if r["model_requested"] == m and r.get("status") == "ok") / 360 for m in N3}
-    panel_rec = panel_after_checks(share)
+    rep_file = HERE.parent / "anchor/replacement_v1_28.json"        # written with a DEVIATIONS entry (section 9 rule 5)
+    rep = json.loads(rep_file.read_text(encoding="utf-8")) if rep_file.exists() else None
+    inp_all = load_new(raw, probes, coder, reg, models=N3)
+    panel_rec = drop_decision(inp_all, (rep["replaced"],) if rep else ())
+    pm = panel_rec["panel"]
+    once["panel"] = panel_rec
+    (OUT / "SCORED_ONCE_v1_28.json").write_text(json.dumps(once, indent=1, default=str) + "\n", encoding="utf-8")
     v44p = [json.loads(x) for x in blob_pinned("osf/v44/prereg/probes_v0_44.jsonl").splitlines() if x.strip()]
     rows_b = list(csv.DictReader(io.StringIO(blob_pinned("osf/v44/data/coded/v44_phase_b.csv"))))
     rows_a = list(csv.DictReader(io.StringIO(blob_pinned("osf/v44/data/coded/v44_phase_a.csv"))))
     units_tab = list(csv.DictReader(io.StringIO(blob_pinned("osf/v44/v44_unit_table.csv"))))
     units = [(ind, u["unit_id"]) for ind in reg for u in reg[ind]]
     chan = v44_channels(v44p)
+    gates = gates_prelock(stage)
     gates["G-P3"] = gate_p3(il_exact(rows_b, chan, units, N3, INDUSTRIES), units_tab)
-    gates["G-P6"] = gate_p6(units)
-    if not all(v if isinstance(v, bool) else (v.get("passed", True) and all(x for x in v.values() if isinstance(x, bool)))
-               for v in gates.values()):
+    gates["G-P4_probes_sent"] = {"passed": all(r.get("probes_sha256") == sha256(HERE.parent / "prereg/probes_v1_28.jsonl")
+                                               for r in raw)}
+    if not all(v["passed"] for v in gates.values() if isinstance(v, dict)):
         raise SystemExit(f"STOPPED: a parity gate failed (a DEVIATIONS entry comes first): {json.dumps(gates)[:800]}")
-    pm = panel_rec["panel"]
     il = il_exact(rows_b, chan, units, pm, INDUSTRIES)
+    il_n3 = il_exact(rows_b, chan, units, list(N3), INDUSTRIES)
     P = p_new(rows_a, rows_b, chan, units, pm)
     rel = il_reliability(rows_b, chan, units, pm, INDUSTRIES)
     inp = load_new(raw, probes, coder, reg, models=pm)
     summ = alias_audit_summary(inp["texts"], reg, coder)
-    v126 = None
-    vf = ROOT / "osf/methodology/v1_26/outputs/v126_verdicts.json"
-    if vf.exists():
-        v126 = json.loads(vf.read_text(encoding="utf-8")).get("study_verdict")
-    doc, maps = score_new(inp, il, P, panel_rec, rel, v126, n_perm, il_float_map=il_float(rows_b, chan, units, pm, INDUSTRIES),
-                          il_noq5=il_exact(rows_b, v44_channels(v44p, ("q5",)), units, pm, INDUSTRIES),
-                          alias_units=s_alias_units(summ))
-    tinp, unit_rows, cb, tchan, excl, tunits = trio_inputs(stage)
-    _t, tcov = B.cov_map_for(tinp["ans"], tinp["brands"], tinp["design"]["ceps"], pm, A.FLOOR_FULL)
-    til = il_exact(cb, tchan, tunits, pm, B.TRIO, excluded=excl)
-    tprof = B.excess_profiles(tinp["ans"], tinp["brands"], tinp["design"]["ceps"], tinp["design"], pm)
+    alias_units = s_alias_units(summ)
+    il_fl = il_float(rows_b, chan, units, pm, INDUSTRIES)
+    il_q5 = il_exact(rows_b, v44_channels(v44p, ("q5",)), units, pm, INDUSTRIES)
+    doc, maps = score_new(inp, il, P, panel_rec, rel, v126, n_perm, il_float_map=il_fl, il_noq5=il_q5,
+                          alias_units=alias_units)
+    if len(pm) == 2:
+        o = verdicts(maps["cov"], il_n3, P, maps["se"], panel_rec, rel, v126, n_perm)
+        doc["sensitivities"]["S-IL-N3"] = {"verdicts": o["verdicts"], "n": o["h35"]["n"]}
+    if rep:
+        doc["sensitivities"]["S-Replacement"] = replacement_sensitivity(raw, probes, coder, reg, panel_rec,
+                                                                        rep["replacement"], il_n3, P, rel, v126, n_perm)
+    cov6 = B.cov_map_for(inp["ans"], inp["brands"], inp["design"]["ceps"], pm, 6)[1]
     sei = [B.W.index(w) for w in B.SE_CUES]
-    tse = {k: float(v[0][sei].sum()) for k, v in tprof.items() if v[1] > 0 and B._f(tcov.get(k))}
-    pooled = merge_pooled({"cov": maps["cov"], "il": il, "P": P, "se": maps["se"]},
-                          {"cov": tcov, "il": til, "P": tinp["P"], "se": tse})
-    doc["pooled"] = verdicts(pooled["cov"], pooled["il"], pooled["P"], pooled["se"], panel_rec, rel, v126, n_perm)
-    doc["pooled"]["label"] = "not blind: 26 of its units have public inputs"
-    doc["gates_prelock_repeat"] = gates_prelock(stage)
-    doc.update(gates=gates, mc_alias=summ, mc_oddchar=odd_char_flag(inp["texts"], coder.Matcher(reg)),
-               il_reliability=rel, v126_study_verdict=v126)
-    with open(OUT / "v128_alias_audit.csv", "w", newline="", encoding="utf-8") as f:
+
+    def trio_maps(overrides=None):
+        tinp, _ur, cb, tchan, excl, tunits = trio_inputs(stage, overrides)
+        _t, tcov = B.cov_map_for(tinp["ans"], tinp["brands"], tinp["design"]["ceps"], pm, A.FLOOR_FULL)
+        prof = B.excess_profiles(tinp["ans"], tinp["brands"], tinp["design"]["ceps"], tinp["design"], pm)
+        return {"cov": tcov, "cov6": B.cov_map_for(tinp["ans"], tinp["brands"], tinp["design"]["ceps"], pm, 6)[1],
+                "il": il_exact(cb, tchan, tunits, pm, B.TRIO, excluded=excl),
+                "il_float": B.il_from_t4(cb, tchan, tunits, pm, excl), "P": tinp["P"],
+                "se": {k: float(v[0][sei].sum()) for k, v in prof.items() if v[1] > 0 and B._f(tcov.get(k))}}
+    trio = trio_maps()
+    trio_sq = trio_maps(stage_sq(stage))
+    failed = set(doc["industries_failing_mc_situation"])
+    new = {"cov": maps["cov"], "cov6": {k: v for k, v in cov6.items() if k[0] not in failed}, "il": il, "il_float": il_fl,
+           "il_noq5": il_q5, "P": P, "se": maps["se"]}
+    doc["pooled"] = pooled_block(new, trio, panel_rec, rel, v126, n_perm, trio_sq=trio_sq, alias_units=alias_units)
+    doc.update(gates=gates, mc_flags=mc_flags(raw, inp_all, N3), mc_alias=summ,
+               mc_oddchar=odd_char_flag(inp["texts"], coder.Matcher(reg)), il_reliability=rel, v126_study_verdict=v126)
+    coded = HERE.parent / "data/coded"
+    coded.mkdir(parents=True, exist_ok=True)
+    with open(coded / "v128_alias_audit.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=coder.AUDIT_FIELDS)
         w.writeheader()
         w.writerows(inp["audit"])
+    write_unit_table(unit_table_rows("new", maps["cov"], il, P, maps["se"], alias_units=alias_units)
+                     + unit_table_rows("trio", trio["cov"], trio["il"], trio["P"], trio["se"]), OUT / "v128_unit_table.csv")
     (OUT / "v128_verdicts.json").write_text(json.dumps(doc, indent=1, default=str) + "\n", encoding="utf-8")
     return doc
 
 
 # ------------------------------------------------------------------ r2b: the trio's inputs and the pre-lock gates
-def trio_inputs(stage):
+def trio_inputs(stage, overrides=None):
     """v1.19's own trio inputs through v1.19's locked load_real, on a folder staged by prereg/b1_stage_v1_28.sh (the 18
     blobs of v1.19's run log, SHA-256 checked there). Returns the input dict, Paper A's unit rows, t4's coded Phase B
     rows, t4's channel map, t4's exclusions and the trio units."""
     st = str(Path(stage).resolve())
     paths = {k: (Path(str(v).replace(str(B.ROOT), st)) if isinstance(v, (str, Path)) else v)
              for k, v in B.REAL_PATHS.items()}
+    paths.update(overrides or {})          # S-Q: Paper A's and t4's S-Q tables in place of the locked coding
     tinp, unit_rows, _rec = B.load_real(paths)
     excl, _w = A.t4_excluded(A.read_jsonl(paths["t4_raw"]))
     _ca, cb = A.read_t4_coded(paths["t4_coded"])
@@ -725,6 +746,160 @@ def gates_prelock(stage):
                                and paired_n["per_category"] == {"v0.20": 6, "v0.21": 12, "v0.22": 8})
     g["all_passed"] = all(v["passed"] for v in g.values() if isinstance(v, dict))
     return g
+
+
+# ------------------------------------------------------------------ r2d (review R34 addendum, A2): the rest of the run
+V126_PIN = ("400495f", "osf/methodology/v1_26/outputs/v126_verdicts.json",
+            "0222950ab7ce914c6a01013c265ceea16d4d3a3bc8bc72ba502a820a04be529e")   # v1.26's single scoring run (section 7)
+SQ_PINS = {   # section 8: Paper A's S-Q tables (779da4c) and t4's S-Q coded tables (47f1748); the wrapper is pinned, not run
+    "a_coded": ("779da4c", {"osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv":
+                            "c7b8272c3eba0f90753e15903a9f563d957983d387f00f80989d83505333ebf3",
+                            "osf/methodology/v1_12/sensitivity/coded_SQ/registry_v1_12.json":
+                            "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+                            "osf/methodology/v1_12/sensitivity/coded_SQ/coding_record_v1_12.json":
+                            "ccaa5471d56237ebfa71180f2639fa6a2b379083b81d4b914be9ba7358cc6c6c"}),
+    "a_unit_table": ("779da4c", {"osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv":
+                                 "7f206a3ced7474720facbc9525b539c65ecbb54445a0dbd6894de909658fcab8"}),
+    "a_verdicts": ("779da4c", {"osf/methodology/v1_12/sensitivity/v112_verdicts_SQ.json":
+                               "1900ab7a687c3d44048d1afd45219a0ae38ca8292a5dfb2e42e75e28dd4d4471"}),
+    "t4_coded": ("47f1748", {f"osf/v45/sensitivity/t4_SQ/coded/{k}.csv": v for k, v in {
+        "v19_phase_a": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5",
+        "v19_phase_b": "347b740b23526dc6fc57e46e12468df5960a90bcd1fe3de55161d17670b247e0",
+        "v20_phase_a": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d",
+        "v20_phase_b": "cb1ce3e622d0f9f50e28d2eca6348cc3665f269161ade7bb0bdf55ee5242a7ef",
+        "v21_phase_a": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d",
+        "v21_phase_b": "dce842329236a56d1e62e0ef63758cd3725f0d02ea4c734e585dafd26e5c4028",
+        "v22_phase_a": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+        "v22_phase_b": "eb0eb4ca4997fd8735055f185a4d4b4e10bf73edd3bc19c2893603c443899e68",
+        "v23_phase_a": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e",
+        "v23_phase_b": "1cb1b3c204e470be6dbb96d40bab7f90e6ec8be9b21aa2a1f39ba566c7a9f5a2"}.items()})}
+SQ_WRAPPER_PIN = ("ea38d62", "osf/methodology/v1_12/sensitivity/quotes_v1_12.py",
+                  "c60b41ec8df9e80f241c11ebd4beed421632bd2dc301b7e2226062539316a645")
+TRUNC_RE = re.compile(r"max_tokens|max_output_tokens|length", re.I)
+
+
+def _git_blob(commit, path):
+    return subprocess.run(["git", "-C", str(ROOT), "show", f"{commit}:{path}"], capture_output=True, timeout=120).stdout
+
+
+def v126_study_verdict(reader=_git_blob, pin=V126_PIN):
+    """Label (c): v1.26's study verdict (doc["verdicts"]["overall"], as v1.26's locked scorer writes it), read by blob at
+    the commit of v1.26's single scoring run and SHA-256 checked. Missing or changed: refused, because section 7 records
+    that v1.26 was scored, so "v1.26 not scored" would be false."""
+    commit, path, want = pin
+    data = reader(commit, path)
+    if not data or hashlib.sha256(data).hexdigest() != want:
+        raise SystemExit(f"REFUSED: v1.26's verdict file at {commit} is missing or not the pinned file (label c)")
+    v = (json.loads(data.decode("utf-8")).get("verdicts") or {}).get("overall")
+    if v is None:
+        raise SystemExit("REFUSED: v1.26's verdict file holds no verdicts.overall")
+    return v
+
+
+def stage_sq(stage, reader=_git_blob):
+    """Writes the pinned S-Q tables into <stage>/sq/ (SHA-256 checked) and returns the paths that replace Paper A's coded
+    answers, unit table and verdict file and t4's coded tables in v1.19's load_real (section 6.2, S-Q both sides)."""
+    root = Path(stage) / "sq"
+    out = {}
+    for key, (commit, files) in SQ_PINS.items():
+        sub = root / key
+        sub.mkdir(parents=True, exist_ok=True)
+        for path, want in files.items():
+            data = reader(commit, path)
+            if hashlib.sha256(data).hexdigest() != want:
+                raise SystemExit(f"REFUSED: S-Q file {path} at {commit} is not the pinned file")
+            name = Path(path).name.replace("_SQ", "") if key in ("a_unit_table", "a_verdicts") else Path(path).name
+            (sub / name).write_bytes(data)
+            out[key] = sub / name if key in ("a_unit_table", "a_verdicts") else sub
+    return out
+
+
+def mc_flags(raw, inp, models):
+    """MC_Complete (98% of the 1,080 calls answered as cells: flag only) and MC_Truncation (a model's share of calls that
+    end at the output cap above 5%: flag only), section 6.1."""
+    last = {}
+    for r in raw:
+        last[r["call_id"]] = r
+    cells = inp["cells_per_model"]
+    share = sum(cells.get(m, 0) for m in models) / (360 * len(models))
+    tr = {}
+    for m in models:
+        rs = [r for r in last.values() if r.get("model_requested") == m]
+        k = sum(1 for r in rs if TRUNC_RE.search(str(r.get("finish_reason") or "")))
+        tr[m] = {"share": (k / len(rs)) if rs else None, "flag": bool(rs) and k / len(rs) > 0.05}
+    return {"MC_Complete": {"share": share, "flag": share < 0.98, "per_model": {m: cells.get(m, 0) / 360 for m in models}},
+            "MC_Truncation": tr}
+
+
+def drop_decision(inp_all, replaced=()):
+    """Section 9 rule 1 on cells (missing cells counted as unanswered), then panel_after_checks."""
+    return panel_after_checks({m: inp_all["cells_per_model"].get(m, 0) / 360 for m in N3}, replaced=replaced)
+
+
+def pooled_block(new, trio, panel_rec, rel, v126, n_perm, trio_sq=None, alias_units=()):
+    """The pooled secondary and its sensitivities (section 6.2): S-COI (also without v1.19's trio S-COI units), S-Floor6,
+    S-LOCO (eleven), S-IL-float, S-Cov-ties, S-Alias, S-IL-noq5 and S-Q (the trio part on the S-Q tables, both sides)."""
+    def _pv(n, t, **lab):
+        p = merge_pooled(n, t)
+        o = verdicts(p["cov"], p["il"], p["P"], p["se"], panel_rec, rel, v126, n_perm)
+        return {"verdicts": o["verdicts"], "n": o["h35"]["n"], "labels": o["labels"], **lab}
+    pick = lambda d, keys: {k: d[k] for k in ("cov", "il", "P", "se") if k in d} | keys   # noqa: E731
+    out = {"primary": _pv(pick(new, {}), pick(trio, {}), label="not blind: 26 of its units have public inputs")}
+    trio_coi = {u for u in B.COI_UNITS if u[0] in B.TRIO}
+    out["S-COI"] = _pv(pick(new, {"cov": {k: v for k, v in new["cov"].items() if k[1] not in S_COI_UNITS}}),
+                       pick(trio, {"cov": {k: v for k, v in trio["cov"].items() if k not in trio_coi}}))
+    out["S-Floor6"] = _pv(pick(new, {"cov": new["cov6"]}), pick(trio, {"cov": trio["cov6"]}))
+    for c in list(INDUSTRIES) + list(B.TRIO):
+        out[f"S-LOCO-{c}"] = _pv(pick(new, {"cov": {k: v for k, v in new["cov"].items() if k[0] != c}}),
+                                 pick(trio, {"cov": {k: v for k, v in trio["cov"].items() if k[0] != c}}))
+    out["S-IL-float"] = _pv(pick(new, {"il": new["il_float"]}), pick(trio, {"il": trio["il_float"]}))
+    both = merge_pooled(pick(new, {}), pick(trio, {}))
+    tied = cov_tied({k: v for k, v in both["cov"].items() if B._f(v)})
+    out["S-Cov-ties"] = _pv(pick(new, {"cov": {k: v for k, v in tied.items() if k[0] in INDUSTRIES}}),
+                            pick(trio, {"cov": {k: v for k, v in tied.items() if k[0] in B.TRIO}}))
+    out["S-Alias"] = _pv(pick(new, {"cov": {k: v for k, v in new["cov"].items() if k[1] not in set(alias_units)}}),
+                         pick(trio, {}))
+    if "il_noq5" in new:
+        out["S-IL-noq5"] = _pv(pick(new, {"il": new["il_noq5"]}), pick(trio, {}))
+    if trio_sq is not None:
+        out["S-Q"] = _pv(pick(new, {}), pick(trio_sq, {}), label="trio part on the S-Q tables, both sides")
+    return out
+
+
+def unit_table_rows(set_name, cov, il, P, se, cov_rated=None, alias_units=()):
+    rows = []
+    for k in sorted(set(cov) | set(il)):
+        v = il.get(k) or {}
+        rows.append({"set": set_name, "substrate": k[0], "unit": k[1], "il": v.get("il"), "pi_hat": v.get("pi_hat"),
+                     "il_eligible": bool(v) and 0 < v["pi_hat"] < 1, "cov_star": cov.get(k),
+                     "rated": B._f(cov.get(k)), "P": P.get(k), "se_excess": se.get(k),
+                     "s_coi_unit": k[1] in S_COI_UNITS or k in set(B.COI_UNITS), "s_alias_excluded": k[1] in set(alias_units)})
+    return rows
+
+
+def write_unit_table(rows, path):
+    fields = ["set", "substrate", "unit", "il", "pi_hat", "il_eligible", "cov_star", "rated", "P", "se_excess",
+              "s_coi_unit", "s_alias_excluded"]
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        for r in rows:
+            w.writerow({k: ("" if r.get(k) is None else r.get(k)) for k in fields})
+    return len(rows)
+
+
+def replacement_sensitivity(raw, probes, coder, reg, panel_rec, replacement, il_n3, P, rel, v126, n_perm):
+    """S-Replacement (section 9 rule 5): the replacement's Coverage answers in place of the replaced model's, with the
+    archived N3 identity load; labelled "mixed models". Never part of the primary."""
+    models = tuple(panel_rec["panel"]) + (replacement,)
+    inp = load_new(raw, probes, coder, reg, models=models)
+    rec = dict(panel_rec, panel=list(models), cap=None, label="mixed models")
+    _t, cov = B.cov_map_for(inp["ans"], inp["brands"], inp["design"]["ceps"], list(models), A.FLOOR_FULL)
+    prof = B.excess_profiles(inp["ans"], inp["brands"], inp["design"]["ceps"], inp["design"], list(models))
+    sei = [B.W.index(w) for w in B.SE_CUES]
+    se = {k: float(v[0][sei].sum()) for k, v in prof.items() if v[1] > 0 and B._f(cov.get(k))}
+    o = verdicts(cov, il_n3, P, se, rec, rel, v126, n_perm)
+    return {"verdicts": o["verdicts"], "n": o["h35"]["n"], "labels": o["labels"], "models": list(models)}
 
 
 # ------------------------------------------------------------------ dry run (synthetic only)
@@ -915,6 +1090,56 @@ def dry_run(n_perm=1000, worlds=10):
     tab_bad = [dict(r, pi_hat="0.25") if i == 0 else r for i, r in enumerate(tab_ok)]
     t["gate_p3_synthetic"] = {"pass_case": gate_p3(il159, tab_ok)["passed"],
                               "fail_case": gate_p3(il159, tab_bad)["differing_keys"]}
+    # ---- r2d (review R34 addendum A2): label (c), S-Q staging, MC flags, drop on cells, pooled block, S-Replacement
+    import tempfile
+    fake = json.dumps({"verdicts": {"overall": "FALSIFIED"}}).encode()
+    pin = ("c", "p", hashlib.sha256(fake).hexdigest())
+    lab = v126_study_verdict(reader=lambda c, q: fake, pin=pin)
+    try:
+        v126_study_verdict(reader=lambda c, q: b"", pin=pin)
+        missing = "not refused"
+    except SystemExit as e:
+        missing = str(e)
+    t["v126_label_from_pinned_file"] = {"verdict": lab, "label": v126_label(lab), "missing_file": missing,
+                                        "pin": list(V126_PIN)}
+    tmp = Path(tempfile.mkdtemp(prefix="v128_sq_stage_"))
+    ov = stage_sq(tmp)
+    t["s_q_staging"] = {"overrides": sorted(ov), "files_staged": sum(1 for x in (tmp / "sq").rglob("*") if x.is_file()),
+                        "all_pins_checked": True}
+    raw_t = [dict(r) for r in raw]
+    for r in raw_t[:20]:
+        r["finish_reason"] = "max_tokens"
+    t["mc_flags_synthetic"] = mc_flags(raw_t, inp, N3)
+    raw_d = [dict(r) for r in raw]
+    gem = [r for r in raw_d if r["model_requested"] == N3[2]][:40]
+    for r in gem:
+        r["settings"] = {"temperature": 0.7}
+    inp_d = load_new(raw_d, probes128, coder, reg)
+    t["drop_decision_on_cells"] = {"full": drop_decision(inp)["panel"], "cells_gemini_after_40_bad_settings":
+                                   inp_d["cells_per_model"].get(N3[2]), "after": drop_decision(inp_d)["panel"],
+                                   "cap_after": drop_decision(inp_d)["cap"]}
+    tw, twil, twP, twse = synthetic(45, 0.2, 128811)
+    ren = {"INS": "v0.20", "HOT": "v0.21", "GRO": "v0.22"}
+    keep3 = lambda d: {(ren[k[0]], "T" + k[1]): v for k, v in d.items() if k[0] in ren}   # noqa: E731
+    trio_s = {"cov": keep3(tw), "cov6": keep3(tw), "il": keep3(twil), "il_float": keep3(twil), "P": keep3(twP),
+              "se": keep3(twse)}
+    new_s = {"cov": _maps["cov"], "cov6": _maps["cov"], "il": il_s, "il_float": il_s, "il_noq5": il_s, "P": P_s,
+             "se": _maps["se"]}
+    pb = pooled_block(new_s, trio_s, panel_after_checks({m: 1.0 for m in N3}), {"label": None}, "CONFIRMED", n_perm,
+                      trio_sq=trio_s, alias_units=("INS13",))
+    t["pooled_block_synthetic"] = {"tests": sorted(pb), "n_primary": pb["primary"]["n"],
+                                   "primary": pb["primary"]["verdicts"]["primary"], "s_q": pb["S-Q"]["verdicts"]["primary"]}
+    raw_r = synthetic_raw(probes128, reg, models=N3 + ("gpt-6.2-astra",))
+    rec_r = panel_after_checks({m: 1.0 for m in N3}, replaced=(N3[1],))
+    sr = replacement_sensitivity(raw_r, probes128, coder, reg, rec_r, "gpt-6.2-astra", il_s, P_s, {"label": None},
+                                 "CONFIRMED", n_perm)
+    t["s_replacement_synthetic"] = {"models": sr["models"], "labels": sr["labels"], "n": sr["n"],
+                                    "panel_after_replacement": rec_r["panel"], "cap": rec_r["cap"]}
+    ut = tmp / "unit_table.csv"
+    t["unit_table_synthetic"] = {"rows": write_unit_table(unit_table_rows("new", _maps["cov"], il_s, P_s, _maps["se"])
+                                                          + unit_table_rows("trio", trio_s["cov"], trio_s["il"],
+                                                                            trio_s["P"], trio_s["se"]), ut),
+                                 "header": ut.read_text(encoding="utf-8").splitlines()[0]}
     DRY.parent.mkdir(parents=True, exist_ok=True)
     DRY.write_text(json.dumps(rec, indent=1, default=str) + "\n", encoding="utf-8")
     print(json.dumps(rec, indent=1, default=str))

@@ -91,3 +91,25 @@ No review item was rejected.
 **Re-runs.** All eight offline scripts exit 0. Changed by the new probe file: `probes_v1_28.jsonl`, `.md`, `mc_prelock_v1_28.json`; in the check's dry run the probe SHA-256, the INS example prompt, the cost estimate and the two mocked tests whose spend depends on prompt length (the cap test and the missing-usage test); in the acquisition dry run the probe SHA-256. One fix found by the re-run: r2b's collection tests recorded counts that depend on how the three parallel model workers interleave, so two runs could differ; they now record only order-free results (two consecutive runs byte-identical). The score dry run and every other output are unchanged.
 
 **Still open before a lock:** a review lane on the version that locks; Pablo's call on OPEN 1 (the agency-search limit, as recorded); Pablo's ok on the defaults, D11 and the [proposed] values; the lock-day checks.
+
+## r2d (Sat 2026-12-05, from about 9:13 am CT; same files; review R34's final review of r2 at `90c2b5c`, its addendum, and the control chat's four points; no spend)
+
+**A1, leftovers.** The opening paragraph now says the only paid calls for this draft are the R12 check's 15 ($0.10016); the lock-status title, §14's record and cost-file notes, the summary's check sentence and R10's reuse note (which quoted FA-FEEL-A's removed sentence) are corrected; the lock status and §13 record Pablo's 9:08 am ok of the defaults and of the agency-search limit, and ask that his lock ok say his 8:42 am ok covered both rounds. §6.2's slip now reads "stay in the S-COI analysis (they are not removed)". The Korean-distributor result reads "run, no tie found" (Entry 0, §13).
+
+**A2, the single scoring run produces every registered output** (`score_v1_28.py`), each with a synthetic test in the dry run:
+1. S-Q for the pooled test on both sides: `stage_sq` writes the pinned S-Q tables (Paper A's at `779da4c`, t4's at `47f1748`; 15 files, SHA-256 checked) and `trio_inputs` reads them through v1.19's `load_real` (NS7 in code).
+2. S-IL-N3 when a model drops, S-Replacement when one is replaced (`replacement_sensitivity`, labelled "mixed models"; the replacement is read from `anchor/replacement_v1_28.json`, written with its DEVIATIONS entry).
+3. The pooled test's sensitivities (`pooled_block`): S-COI also without v1.19's trio S-COI units, S-Floor6, eleven S-LOCO, S-IL-float, S-Cov-ties, S-Alias, S-IL-noq5 and S-Q.
+4. `outputs/v128_unit_table.csv` (`unit_table_rows`, `write_unit_table`).
+5. MC_Complete's 98% flag and MC_Truncation's 5% flag (`mc_flags`).
+6. The drop decision counts cells (served ID, settings, window) through the loader (`drop_decision`).
+7. Label (c) reads v1.26's verdict file (`verdicts.overall`, the key v1.26's locked scorer writes) by blob at `400495f`, SHA-256 `0222950ab7ce914c6a01013c265ceea16d4d3a3bc8bc72ba502a820a04be529e`, and refuses if it is missing or changed (`v126_study_verdict`); only the file's hash was computed, its content wasn't opened. §5, §8 and its input table updated.
+8. The alias audit is written to `data/coded/v128_alias_audit.csv`, as §6.1 says.
+
+**Disclosure (control chat point 3).** §12 item 4 discloses that the redraft IN-WHERE-B ("farm", "country") overlaps three insurer names (INS01 State Farm, INS06 Farmers Insurance, INS20 COUNTRY Financial) and why it is kept.
+
+**Agency query (point 4).** Entry 0 records Pablo's acceptance of the agency limit, what the screen covered, and review R34's query and agency-side method for a later study.
+
+**Re-runs.** All eight offline scripts exit 0; the score dry run gains the r2d tests and every earlier test value is unchanged; the other outputs are byte-identical to `90c2b5c`. The Declarations still match v1.26 §10 in 12 of its 15 sentences.
+
+**Still open before a lock:** Pablo's lock ok (with the confirmation on both check rounds and the [proposed] values) and the lock-day checks.

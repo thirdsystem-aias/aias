@@ -380,6 +380,110 @@
      "INS01"
     ]
    ]
+  },
+  "v126_label_from_pinned_file": {
+   "verdict": "FALSIFIED",
+   "label": "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)",
+   "missing_file": "REFUSED: v1.26's verdict file at c is missing or not the pinned file (label c)",
+   "pin": [
+    "400495f",
+    "osf/methodology/v1_26/outputs/v126_verdicts.json",
+    "0222950ab7ce914c6a01013c265ceea16d4d3a3bc8bc72ba502a820a04be529e"
+   ]
+  },
+  "s_q_staging": {
+   "overrides": [
+    "a_coded",
+    "a_unit_table",
+    "a_verdicts",
+    "t4_coded"
+   ],
+   "files_staged": 15,
+   "all_pins_checked": true
+  },
+  "mc_flags_synthetic": {
+   "MC_Complete": {
+    "share": 0.9962962962962963,
+    "flag": false,
+    "per_model": {
+     "claude-fable-5-2": 0.9888888888888889,
+     "gpt-6-astra": 1.0,
+     "gemini-4-argon": 1.0
+    }
+   },
+   "MC_Truncation": {
+    "claude-fable-5-2": {
+     "share": 0.05555555555555555,
+     "flag": true
+    },
+    "gpt-6-astra": {
+     "share": 0.0,
+     "flag": false
+    },
+    "gemini-4-argon": {
+     "share": 0.0,
+     "flag": false
+    }
+   }
+  },
+  "drop_decision_on_cells": {
+   "full": [
+    "claude-fable-5-2",
+    "gpt-6-astra",
+    "gemini-4-argon"
+   ],
+   "cells_gemini_after_40_bad_settings": 320,
+   "after": [
+    "claude-fable-5-2",
+    "gpt-6-astra"
+   ],
+   "cap_after": "MARGINAL"
+  },
+  "pooled_block_synthetic": {
+   "tests": [
+    "S-Alias",
+    "S-COI",
+    "S-Cov-ties",
+    "S-Floor6",
+    "S-IL-float",
+    "S-IL-noq5",
+    "S-LOCO-APR",
+    "S-LOCO-CVF",
+    "S-LOCO-FAS",
+    "S-LOCO-GRO",
+    "S-LOCO-HOT",
+    "S-LOCO-INS",
+    "S-LOCO-PHA",
+    "S-LOCO-QSR",
+    "S-LOCO-v0.20",
+    "S-LOCO-v0.21",
+    "S-LOCO-v0.22",
+    "S-Q",
+    "primary"
+   ],
+   "n_primary": 133,
+   "primary": "FALSIFIED",
+   "s_q": "FALSIFIED"
+  },
+  "s_replacement_synthetic": {
+   "models": [
+    "claude-fable-5-2",
+    "gemini-4-argon",
+    "gpt-6.2-astra"
+   ],
+   "labels": [
+    "mixed models"
+   ],
+   "n": 140,
+   "panel_after_replacement": [
+    "claude-fable-5-2",
+    "gemini-4-argon"
+   ],
+   "cap": "MARGINAL"
+  },
+  "unit_table_synthetic": {
+   "rows": 173,
+   "header": "set,substrate,unit,il,pi_hat,il_eligible,cov_star,rated,P,se_excess,s_coi_unit,s_alias_excluded"
   }
  }
 }
