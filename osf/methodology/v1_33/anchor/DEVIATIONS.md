@@ -1,6 +1,6 @@
 # AIAS v1.33 (proposed): DEVIATIONS
 
-Sentiment Paper B, tone types: does co-mention tone have a typology of its own (Full study list #24). Pre-registration `prereg/PRE_REGISTRATION_v1_33_DRAFT_r2.md` (DRAFT r2, not locked; drafts r0 and r1 beside it; at the lock this line names the locked file). Entries are appended, never edited; each says whether it was written before (ex ante) or after any v1.33 statistic existed on real data.
+Sentiment Paper B, tone types: does co-mention tone have a typology of its own (Full study list #24). Pre-registration `prereg/PRE_REGISTRATION_v1_33.md` (locked Sat 2026-12-05 13:31:01 CST from DRAFT r2, commit `2982fea`; drafts r0 to r2 beside it). Entries are appended, never edited; each says whether it was written before (ex ante) or after any v1.33 statistic existed on real data.
 
 ## Entry 0 (ex ante; DRAFT r0, written Sat 2026-12-05 from 09:13 CST, clock read; completed and dated at the lock)
 
@@ -41,4 +41,20 @@ Sentiment Paper B, tone types: does co-mention tone have a typology of its own (
 
 **Part F (r2), what changed in the rules.** No band, floor, seed, null or statistic changed at r2. r2 wrote down in advance the algorithms R46's recheck found open (S-SPLIT, S-CAP5, the added windows' frames, the bootstrap, R_X's draw order), added gate PG1b and the conditions on the code written after the lock, made the structure reading a description by default (Q9, with r1's cell one word away), and replaced the 0.32 figure with R_T's 95th percentile in the no-lean worlds N0 (0.414), from a rerun of the committed simulation (R_T only). All of it rests on synthetic worlds, v1.21's synthetic fixtures and structure counts; no TONE value exists.
 
-**Part I (r2), the lock's fill-ins.** Pablo's explicit ok for the early lock (choice 3): [PABLO_OK_LOCK]. Q9 setting at the lock: [Q9_SETTING_AT_LOCK]. The lock completes Entry 0 below this part.
+**Part I (r2), the lock's fill-ins.** Pablo's explicit ok for the early lock (choice 3): Sat 2026-12-05 at 1:28 pm CT: Pablo's message 'assuggested', relayed by the control chat, in reply to its 10:55 am questions (lock v1.33 before v1.21's gate, choice 3: yes; Q9: a description). Q9 setting at the lock: DESCRIPTIVE. The lock completes Entry 0 below this part.
+
+**Entry 0, completed at the lock (ex ante; written by the lock script, Sat 2026-12-05 13:31:01 CST, 19:31:01 UTC; no v1.33 statistic exists).**
+
+**Lock.** Locked from DRAFT r2 (commit `2982fea`; SHA-256 `d9018777d432daf1b16b2fd8458e8515259f822a74b5b62feef013a505c7913d`) as `prereg/PRE_REGISTRATION_v1_33.md`, on Pablo's explicit ok for the early lock (choice 3): Sat 2026-12-05 at 1:28 pm CT: Pablo's message 'assuggested', relayed by the control chat, in reply to its 10:55 am questions (lock v1.33 before v1.21's gate, choice 3: yes; Q9: a description). Q9 setting: DESCRIPTIVE. The lock commit, the tag `v1.33-prereg-r1`, the push and the OSF hash check follow this entry; Entry 1 records them with their times and, read afterwards from v1.21's own record, the time v1.21's first judge batch was sent.
+
+**State of v1.21's outputs at the lock** (file listing only, Sat 2026-12-05 13:31:01 CST): in the 6 `osf/methodology/v1_21/` folders of the main checkout and the worktrees, none of judge_raw_v1_21.jsonl, judge_outputs_frozen_v1_21.json, unit_outcomes_t4_v1_21.csv, unit_outcomes_t5_v1_21.csv, stage_j_v1_21.json, values_v1_21.json, exploratory_t1_t3_v1_21.json, v1_21_verdicts.json outside `dryrun/`; U0 files found: 0. As far as the listing shows, TONE has never been computed on a real wave.
+
+**Number re-check** (pre-registration §14.1 item 6): no branch or tag on origin is named v1.33 or v1_33 (git ls-remote, 13:31:01 CST).
+
+**What was seen before the lock.** The full record is pre-registration §12 (r0, r1 and r2) and Parts A to I above. In short: the text of the cited pre-registrations, scorers, reviews and records; data read for structure only (the columns `block`, `set`, `wave`, `category`, `brand`, `model`, `frame`, `channel`, `run_idx`, `answer_id`, `unit_id` and `judged` of v1.15's t4 unit table, for counts; the coded tables' call, brand, model, condition and code columns, for PG3's counts; the column names of v0.45's unit tables); synthetic data only for the simulation and its N0 rerun, v1.21's six test fixtures and the expected-output record, R46's worlds and the parked code's tests. Not read or computed in this study's lanes (C11 and R46), as they record it: any judge reply, valence, S, TONE, contrast, Presence or Consistency value per unit at any wave; any answer or window text; any v1.21 output on a real wave; any v1.26 output; any t5 answer.
+
+**The coordinator's records** (pre-registration §14.1 items 7 and 8), as relayed: Control chat, Sat 2026-12-05: no lane was briefed to open v1.21's real outputs, any t5 answer, or any v1.33 TONE, valence or Presence value. Lane C11 read only t4 structure columns (window counts) for the S-CAP5 oracle and v1.21's synthetic fixtures, and reports reading or computing no real TONE, valence or Presence value. Lane R46's checks used synthetic worlds only. Lane A10 recomputed v1.20's Sentiment values from t3 on Dec 3, and lanes W7b and R31 discussed v1.20 lineage values..
+
+**Kit at the lock.** The r2 kit (`scripts/score_v1_33.py`, SHA-256 `017cc8248691b03a85f91953c0bd67458465745a41ab597588a36f54b9b81e69`; 21 tests) and the expected-output record `dryrun/expected_v1_33.json`; the code still to write follows pre-registration §7, "Code written after the lock" (new files only, pushed and tagged `v1.33-kit-complete` before v1.21's Stage C). Lock manifest: 54 files (`prereg/LOCK_MANIFEST_v1_33.sha256`).
+
+**Verify.** `prereg/verify_lock_v1_33.sh` passed at 13:31:04 CST (manifest, fill-ins, tests).
