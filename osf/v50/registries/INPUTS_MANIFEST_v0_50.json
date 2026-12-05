@@ -1,4 +1,7 @@
 {
+ "dropped_in_r2": [
+  "g_star_crosswalk_v0_50.csv: never built; v1.13 keys v0.20-v0.22 by cell code, so D8 is NOT COMPUTED (DRAFT r2, 2026-12-05)"
+ ],
  "files": [
   {
    "byte_identical_to_source": true,
@@ -54,9 +57,6 @@
   "tag": "v1.22-stage1-scored",
   "used": "verdicts.GB = MARGINAL (the primary verdict; never a sensitivity)"
  },
- "not_yet_frozen": [
-  "g_star_crosswalk_v0_50.csv (v1.13 keys v0.20-v0.22 by cell code; D8 only; lock item)"
- ],
  "study": "v0.50 (#62)",
  "what": "Frozen predictor sources and registries of v0.50 (review R35, S8). The base 3ed9e1d holds none of the predictor files; these copies are byte-identical to the source path at the source commit. Gate V-P3 checks the hashes before any statistic.",
  "written": "2026-12-03, DRAFT r1, lane C9"

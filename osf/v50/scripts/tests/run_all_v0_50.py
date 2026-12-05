@@ -178,7 +178,9 @@ def t_mirror_sentences():
     c = s50.SENT["R2"].replace("lead", "Y")
     d = s50.SENT["R4"].replace("lag", "Y")
     e = s50.SENT["R6"].replace("lead", "Q").replace("lag", "lead").replace("Q", "lag")
-    return a == b and c == d and e == s50.SENT["R7"], {}
+    f = s50.SENT["R1p"].replace("lead", "Y")
+    g = s50.SENT["R3p"].replace("lag", "Y")
+    return a == b and c == d and e == s50.SENT["R7"] and f == g, {}
 
 
 def t_tie_rule():
@@ -291,26 +293,103 @@ def t_scored_once_and_guards():
         g = os.path.join(tmp, "DEV.md")
         with open(g, "w", encoding="utf-8") as fh:
             fh.write("PRIOR_LOOK_GRADE: b\n")
-        grade_b = s50.read_grade(g)
+        grade_b = s50.read_grade(g)[:2]
     return second and refused and grade_b == ("b", False), {"grade_b_without_approval": grade_b}
 
 
-def t_early_level_and_reversion():
-    """S-EarlyLevel reads the level rank of W(2026-10-10) from the same pulls; it differs from L over B."""
+def t_choice14_both_answers():
+    """Choice 14. (i) "early": every test's level is W(2026-10-10), the bridge pairs keep B's level, the clause sits
+    on the bridges and no S-EarlyLevel set runs. (ii) "base": r1's tests, S-EarlyLevel beside them, the clause
+    two-sided. The early level is read from the same pulls and differs from L over B."""
+    res = {}
+    keep = s50.PRIMARY_LEVEL
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root, reg, mocks = make_world(tmp, 0.0, 17)
+            acquire_three(root, mocks)
+            s50.PRIMARY_LEVEL = "early"
+            rc, out, txt = dry_score(root, reg, os.path.join(tmp, "out_i"), B=300)
+            rows = s50.read_csv(os.path.join(tmp, "out_i", "v50_unit_table_DRYRUN.csv"))
+            t = out["tests"]
+            res["i"] = (rc == 0 and t["H62_Lead"]["spec"]["controls"] == ["L_early"]
+                        and t["H62_Bridge_Lead"]["spec"]["controls"] == ["L"]
+                        and t["H62_Legacy_Bridge_Lead"]["spec"]["controls"] == ["L"]
+                        and t["H62_Consistency"]["spec"]["controls"] == ["L_early", "P_new"]
+                        and "S-EarlyLevel" not in out["sensitivities"]
+                        and "four weeks to 7 November 2026" in out["readings"]["H62"]["sentence"]
+                        and "four weeks to 10 October 2026" in out["readings"]["H62_Bridge"]["sentence"]
+                        and out["parity_D1_equals_primary"] and out["primary_level"] == "early")
+            have = sum(1 for r in rows if r["L_early"] != "")
+            differ = sum(1 for r in rows if r["L_early"] != "" and r["L"] != "" and float(r["L_early"]) != float(r["L"]))
+            s50.PRIMARY_LEVEL = "base"
+            rc2, out2, txt2 = dry_score(root, reg, os.path.join(tmp, "out_ii"), B=300)
+            t2 = out2["tests"]
+            res["ii"] = (rc2 == 0 and t2["H62_Lead"]["spec"]["controls"] == ["L"] and "H62_Bridge_Lead" not in t2
+                         and out2["sensitivities"]["S-EarlyLevel"]["H62_Lead"]["spec"]["controls"] == ["L_early"]
+                         and "four weeks to 10 October 2026" in out2["readings"]["H62"]["sentence"])
+    finally:
+        s50.PRIMARY_LEVEL = keep
+    return res["i"] and res["ii"] and have == 112 and differ > 0, dict(res, L_early_defined=have, differs_from_L=differ)
+
+
+def t_two_sided_clause():
+    """(ii): R6, R7 or R8 with a lag CONFIRMED under the other level adds the lag sentence; R3 doesn't."""
+    lead = {"verdict": "UNDETERMINED", "n": 105, "rho": -0.10, "ci90": [-0.26, 0.06], "p_two": 0.3}
+    a = s50.reading(lead, {"verdict": "UNDETERMINED"}, -0.2, two_sided=True, other_lag="CONFIRMED")
+    b = s50.reading({"verdict": "FALSIFIED", "n": 105, "rho": -0.2, "ci90": [-0.35, -0.05], "p_two": 0.04},
+                    {"verdict": "CONFIRMED"}, -0.25, two_sided=True, other_lag="CONFIRMED")
+    c = s50.reading(lead, {"verdict": "UNDETERMINED"}, -0.2, two_sided=False, other_lag="CONFIRMED")
+    k = "The lag direction was stronger under the level control."
+    return a["code"] == "R8" and k in a["sentence"] and k not in b["sentence"] and k not in c["sentence"], {}
+
+
+def t_partly_seen_wording():
+    """A test that met its CONFIRMED rule in a partly-seen run prints R1p or R3p ("met the pre-registered bar"),
+    never R2 or R4 ("short of"); the label comes from Entry 0's PARTLY_SEEN_LABEL line when there is one."""
+    lead = s50.apply_partly_seen({"verdict": "CONFIRMED", "labels": [], "n": 105, "rho": 0.21, "ci90": [0.05, 0.36],
+                                  "p_two": 0.03})
+    r = s50.reading(lead, {"verdict": "FALSIFIED", "labels": []}, 0.2, partly_seen=True)
+    lag = s50.apply_partly_seen({"verdict": "CONFIRMED", "labels": []})
+    r3 = s50.reading({"verdict": "FALSIFIED", "labels": [], "n": 105, "rho": -0.21, "ci90": [-0.36, -0.05],
+                      "p_two": 0.03}, lag, -0.2, partly_seen=True, ps_label="Preview computed before the lock")
     with tempfile.TemporaryDirectory() as tmp:
-        root, reg, mocks = make_world(tmp, 0.0, 17)
-        acquire_three(root, mocks)
-        rc, out, txt = dry_score(root, reg, os.path.join(tmp, "out"), B=300)
-        rows = s50.read_csv(os.path.join(tmp, "out", "v50_unit_table_DRYRUN.csv"))
-    have = sum(1 for r in rows if r["L_early"] != "")
-    differ = sum(1 for r in rows if r["L_early"] != "" and r["L"] != "" and float(r["L_early"]) != float(r["L"]))
-    e = out["sensitivities"]["S-EarlyLevel"]["H62_Lead"]
-    return rc == 0 and have == 112 and differ > 0 and e["spec"]["controls"] == ["L_early"], {"L_early_defined": have,
-                                                                                               "differs_from_L": differ}
+        g = os.path.join(tmp, "DEV.md")
+        with open(g, "w", encoding="utf-8") as fh:
+            fh.write("PRIOR_LOOK_GRADE: b\nPARTLY_SEEN_RUN: approved by Pablo\nPARTLY_SEEN_LABEL: Preview computed before the lock\n")
+        gr = s50.read_grade(g)
+    ok = (r["code"] == "R1p" and "met the pre-registered bar" in r["sentence"] and "short of" not in r["sentence"]
+          and r["sentence"].startswith("Partly seen (3 of 12 outcome weeks): ") and r3["code"] == "R3p"
+          and r3["sentence"].startswith("Preview computed before the lock: ")
+          and gr == ("b", True, "Preview computed before the lock"))
+    return ok, {"codes": (r["code"], r3["code"]), "grade": gr}
+
+
+def t_closure_record():
+    """The scorer reads the closure record: the P_new hash must match, and every entry's status must be
+    deposited, void or not made (deposited needs osf_path and sha256); an empty list is refused."""
+    with tempfile.TemporaryDirectory() as tmp:
+        os.makedirs(os.path.join(tmp, "osf/v50/registries"))
+        os.makedirs(os.path.join(tmp, "osf/v50/anchor"))
+        with open(os.path.join(tmp, s50.PNEW), "w", encoding="utf-8") as fh:
+            fh.write("substrate,unit,P_new\nv0.19,A,50\n")
+        h = s50.sha256(os.path.join(tmp, s50.PNEW))
+        good = [{"name": "Coverage", "status": "deposited", "osf_path": "v43/prereg/x.md", "sha256": "ab"},
+                {"name": "Grounding", "status": "void"}, {"name": "Sentiment", "status": "not made"}]
+        cases = {"ok": (h, good), "hash": ("0" * 64, good), "status": (h, good + [{"name": "X", "status": "planned"}]),
+                 "deposited_no_path": (h, [{"name": "Coverage", "status": "deposited"}]), "empty": (h, [])}
+        got = {}
+        for k, (hh, am) in cases.items():
+            tc.dump_json({"pnew_file_sha256": hh, "amendments": am}, os.path.join(tmp, s50.CLOSURE))
+            got[k] = s50.check_closure_record(tmp)[0]
+        os.remove(os.path.join(tmp, s50.CLOSURE))
+        got["absent"] = s50.check_closure_record(tmp)[0]
+    ok = got == {"ok": True, "hash": False, "status": False, "deposited_no_path": False, "empty": False, "absent": False}
+    return ok, got
 
 
 TESTS = [t_lag_identity, t_readings_table, t_mirror_sentences, t_tie_rule, t_firewall, t_acquire_guards,
-         t_scored_once_and_guards, t_end_to_end_lead_and_lag, t_early_level_and_reversion]
+         t_scored_once_and_guards, t_end_to_end_lead_and_lag, t_choice14_both_answers, t_two_sided_clause,
+         t_partly_seen_wording, t_closure_record]
 
 
 def main():

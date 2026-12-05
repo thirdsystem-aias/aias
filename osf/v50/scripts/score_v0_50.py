@@ -46,7 +46,12 @@ SUBSTRATES = s43.SUBSTRATES
 MIN_N, MIN_N_PART = 60, 30
 SEEDS = {"primary": 500041, "momentum": 500042, "seasonal": 500043, "legacy": 500044,
          "consistency": 500045, "coverage": 500046, "grounding": 500047, "mc": 500048,
-         "descriptive": 500049, "sensitivity": 500050}
+         "descriptive": 500049, "sensitivity": 500050, "bridge": 500051, "legacy_bridge": 500052}
+# Choice 14 (DRAFT r2), fixed at the lock and frozen by the lock manifest: "early" = answer (i), every test's level
+# control is the level over W(2026-10-10) and two bridge pairs keep the level over B; "base" = answer (ii), r1's
+# design with the two-sided level-control clause.
+PRIMARY_LEVEL = "early"
+PS_LABEL = "PARTLY SEEN: meets the CONFIRMED rule"
 OWN_PULLS = ["v50_pull_1", "v50_pull_2", "v50_pull_3"]
 SNAPSHOTS = {"S_Jan": "snapshot_2027-01-01", "S_Feb": "snapshot_2027-02-01",
              "S_Mar": "snapshot_2027-03-01", "S_Apr": "snapshot_2027-04-01"}
@@ -213,7 +218,7 @@ REG = {  # frozen copies (osf/v50/registries/INPUTS_MANIFEST_v0_50.json gives so
     "v113": ("osf/v50/registries/inputs/v1_13_verdicts.json", "896f08d3c00abd0828e01bb775c6f041d10565a413ae5bcc53ef504f29f1cd57"),
 }
 PNEW = "osf/v50/registries/pnew_v0_50.csv"
-CROSSWALK = "osf/v50/registries/inputs/g_star_crosswalk_v0_50.csv"  # lock item (D8 only)
+CROSSWALK = "osf/v50/registries/inputs/g_star_crosswalk_v0_50.csv"  # dropped in r2: never built, D8 NOT COMPUTED
 
 
 def read_csv(p):
@@ -354,41 +359,61 @@ SENT = {
     "R7": "The lag account is not supported at 12 weeks; the data don't establish the lead direction either ({s}).",
     "R8": "At 12 weeks the data support neither account and rule out neither ({s}).",
     "R9": "Too few brands had a measurable change in search interest (n = {n}).",
+    "R1p": "The association was in the lead direction and met the pre-registered bar; under this run's label no CONFIRMED is issued ({s}).",
+    "R3p": "The association was in the lag direction and met the pre-registered bar; under this run's label no CONFIRMED is issued ({s}).",
 }
 
 
-def reading(lead, lag, early, partly_seen=False, void=None, flags=()):
-    """The fixed reading of a pair (s4.2). `early` is the lead test's rho under S-EarlyLevel."""
+OTHER_LABEL = {"L": "the four weeks to 7 November 2026", "L_early": "the four weeks to 10 October 2026"}
+
+
+def reading(lead, lag, early, partly_seen=False, void=None, flags=(), clause=True, other_lag=None,
+            other_label="the four weeks to 10 October 2026", two_sided=False,
+            ps_label="Partly seen (3 of 12 outcome weeks)"):
+    """The fixed reading of a pair (s4.2). `early` is the lead test's rho under the other level control (None
+    prints no second rho when other_label is None); `clause` applies the one-sided level-control clause to R1 and
+    R2; `two_sided` (choice 14 (ii)) adds a sentence when R6, R7 or R8 meets a lag CONFIRMED under the other level
+    (`other_lag`). A test that met its CONFIRMED rule in a partly-seen run prints R1p or R3p."""
     if void:
         return {"code": "R0", "sentence": f"VOID: {void}"}
     n = lead.get("n")
+    nr = False
     if n is None or n < MIN_N:
         code = "R9"
         text = SENT["R9"].format(n=n)
     else:
-        code = READ.get((lead["verdict"], lag["verdict"]))
+        lv = "CONFIRMED" if PS_LABEL in lead.get("labels", []) else lead["verdict"]
+        gv = "CONFIRMED" if PS_LABEL in lag.get("labels", []) else lag["verdict"]
+        code = READ.get((lv, gv))
         if code is None:
-            raise AssertionError(f"impossible pair {lead['verdict']}/{lag['verdict']}")
+            raise AssertionError(f"impossible pair {lv}/{gv}")
+        if code == "R1" and lv != lead["verdict"]:
+            code = "R1p"
+        if code == "R3" and gv != lag["verdict"]:
+            code = "R3p"
         ci = lead.get("ci90") or [None, None]
         s = (f"ρ = {fmt(lead.get('rho'))}, 90% interval {fmt(ci[0])} to {fmt(ci[1])}, two-sided p = "
-             f"{fmt(lead.get('p_two'), 4)}, n = {n}; with the level from the four weeks to 10 October 2026, "
-             f"ρ = {fmt(early)}")
+             f"{fmt(lead.get('p_two'), 4)}, n = {n}")
+        if other_label:
+            s += f"; with the level from {other_label}, ρ = {fmt(early)}"
         text = SENT[code].format(s=s)
-        if (lead["verdict"], lag["verdict"]) == ("CONFIRMED", "UNDETERMINED"):
+        if (lv, gv) == ("CONFIRMED", "UNDETERMINED"):
             text += " The lag-side interval is wide."
-        if (lead["verdict"], lag["verdict"]) == ("UNDETERMINED", "CONFIRMED"):
+        if (lv, gv) == ("UNDETERMINED", "CONFIRMED"):
             text += " The lead-side interval is wide."
-        if code in ("R1", "R2"):
+        if clause and code in ("R1", "R1p", "R2"):
+            nr = early is None or early < 0.10
             if early is None:
                 text += " The level control could not be computed."
             elif early < 0.10:
                 text += " The association was not robust to the level control."
+        if two_sided and code in ("R6", "R7", "R8") and other_lag == "CONFIRMED":
+            text += " The lag direction was stronger under the level control."
     if partly_seen:
-        text = "Partly seen (3 of 12 outcome weeks): " + text
+        text = ps_label + ": " + text
     if flags:
         text += " Flags: " + "; ".join(flags) + "."
-    return {"code": code, "sentence": text, "not_robust_to_level_control": bool(
-        code in ("R1", "R2") and (early is None or early < 0.10))}
+    return {"code": code, "sentence": text, "not_robust_to_level_control": bool(nr)}
 
 
 # ------------------------------------------------------------------ assembly
@@ -437,14 +462,27 @@ def assemble(fw, units, bundles, kinds, pred, primary_dirs, makeup_dirs=None, as
                   "kept": [os.path.basename(d) for d, _, _ in kept], "spacing": spacing, "chain": chain}
 
 
-PAIRS = [  # (lead name, lag name, x, y, controls, seed key)
-    ("H62_Lead", "H62_Lag", "P_new", "Y3", ["L"], "primary"),
-    ("H62_Lead_Mom", "H62_Lag_Mom", "P_new", "Y3", ["L", "M"], "momentum"),
-    ("H62_Lead_SA", "H62_Lag_SA", "P_new", "Y3_SA", ["L"], "seasonal"),
-    ("H62_Legacy_Lead", "H62_Legacy_Lag", "P_t3", "Y3", ["L"], "legacy"),
-]
-PARTS = [("H62_Consistency", "Cs_t4", "Y3", ["L", "P_new"], "consistency"),
-         ("H62_Coverage", "Cov_t4", "Y3", ["L", "P_new"], "coverage")]
+def level_key():
+    """The level control of every v0.50 test except the bridge pairs (choice 14)."""
+    return "L_early" if PRIMARY_LEVEL == "early" else "L"
+
+
+def pairs():  # (lead name, lag name, x, y, controls, seed key)
+    z = level_key()
+    p = [("H62_Lead", "H62_Lag", "P_new", "Y3", [z], "primary"),
+         ("H62_Lead_Mom", "H62_Lag_Mom", "P_new", "Y3", [z, "M"], "momentum"),
+         ("H62_Lead_SA", "H62_Lag_SA", "P_new", "Y3_SA", [z], "seasonal"),
+         ("H62_Legacy_Lead", "H62_Legacy_Lag", "P_t3", "Y3", [z], "legacy")]
+    if PRIMARY_LEVEL == "early":  # the base-window forms, read beside Stage 2 (s4.5)
+        p += [("H62_Bridge_Lead", "H62_Bridge_Lag", "P_new", "Y3", ["L"], "bridge"),
+              ("H62_Legacy_Bridge_Lead", "H62_Legacy_Bridge_Lag", "P_t3", "Y3", ["L"], "legacy_bridge")]
+    return p
+
+
+def parts():
+    z = level_key()
+    return [("H62_Consistency", "Cs_t4", "Y3", [z, "P_new"], "consistency"),
+            ("H62_Coverage", "Cov_t4", "Y3", [z, "P_new"], "coverage")]
 
 
 def slim(st):
@@ -480,10 +518,10 @@ def manipulation_checks(rows, kinds, info, B_perm):
 
 def main_tests(rows, B_perm, B_boot, partly_seen):
     tests = {}
-    for lead_n, lag_n, x, y, zs, key in PAIRS:
+    for lead_n, lag_n, x, y, zs, key in pairs():
         lead, lag = run_pair(rows, x, y, zs, SEEDS[key], None, B_perm, B_boot, MIN_N)
         tests[lead_n], tests[lag_n] = lead, lag
-    for name, x, y, zs, key in PARTS:
+    for name, x, y, zs, key in parts():
         tests[name] = run_one(rows, x, y, zs, SEEDS[key], None, B_perm, B_boot, MIN_N_PART)
     tests["H62_Grounding"] = {"verdict": "NOT IN FORCE", "labels": [], "seed": SEEDS["grounding"],
                               "reason": f"v1.22 GB = {GB_SOURCE['value']} ({GB_SOURCE['key']} at {GB_SOURCE['commit']}, "
@@ -497,7 +535,8 @@ def main_tests(rows, B_perm, B_boot, partly_seen):
 def sensitivities(rows, B_perm, B_boot, main):
     """Seed 500050: the i-th computation (in this order) uses generator [500050, i]; a lag twin shares i."""
     out, i = {}, 0
-    tests_all = [("pair",) + p for p in PAIRS] + [("one",) + p for p in PARTS]
+    tests_all = [("pair",) + p for p in pairs() if p[5] not in ("bridge", "legacy_bridge")] + \
+        [("one",) + p for p in parts()]
 
     def run_set(label, rws, which, swap=None):
         nonlocal i
@@ -526,8 +565,9 @@ def sensitivities(rows, B_perm, B_boot, main):
     run_set("S-Q", sq, "all")
     run_set("S-Defunct", [r for r in rows if not (r["sub"] == "v0.22" and r["cell"] == "D")], "all")
     run_set("S-Topic", [r for r in rows if r.get("kind") == "topic"], "all")
-    run_set("S-EarlyLevel", rows, "presence", swap={"L": "L_early"})
-    out["S-Weighted"] = {ln: weighted_rho(rows, x, y, zs, "L") for ln, _gn, x, y, zs, _k in PAIRS}
+    if PRIMARY_LEVEL == "base":  # under (i) the bridge pairs carry the other level
+        run_set("S-EarlyLevel", rows, "presence", swap={"L": "L_early"})
+    out["S-Weighted"] = {ln: weighted_rho(rows, x, y, zs, "L") for ln, _gn, x, y, zs, _k in pairs()}
     return out
 
 
@@ -544,16 +584,17 @@ def descriptives(rows, B_perm, B_boot, extra):
             o["label"] = label
         return o
 
+    z = level_key()
     d["D1_horizon"] = {}
     for h in (1, 2, 3):
         lab = "predictor measured inside the outcome period" if h == 1 else None
-        d["D1_horizon"][f"{4 * h}w"] = {"level": one(rows, "P_new", f"Y{h}", ["L"], label=lab),
-                                        "momentum": one(rows, "P_new", f"Y{h}", ["L", "M"], label=lab),
-                                        "seasonal": one(rows, "P_new", f"Y{h}_SA", ["L"], label=lab)}
+        d["D1_horizon"][f"{4 * h}w"] = {"level": one(rows, "P_new", f"Y{h}", [z], label=lab),
+                                        "momentum": one(rows, "P_new", f"Y{h}", [z, "M"], label=lab),
+                                        "seasonal": one(rows, "P_new", f"Y{h}_SA", [z], label=lab)}
     d["D2_per_substrate"] = {}
-    for lead_n, _lag, x, y, zs, _k in PAIRS:
+    for lead_n, _lag, x, y, zs, _k in pairs():
         d["D2_per_substrate"][lead_n] = {s: one([r for r in rows if r["sub"] == s], x, y, zs, boot=False) for s in SUBSTRATES}
-    for name, x, y, zs, _k in PARTS:
+    for name, x, y, zs, _k in parts():
         d["D2_per_substrate"][name] = {s: one([r for r in rows if r["sub"] == s], x, y, zs, boot=False) for s in SUBSTRATES}
     d["D3_as_of"] = {}
     for k, (rws, hs) in sorted(extra.get("as_of_rows", {}).items()):
@@ -578,15 +619,16 @@ def descriptives(rows, B_perm, B_boot, extra):
                 o["diff_from_B_ci90"] = [float(np.percentile(diff, 5)), float(np.percentile(diff, 95))] if len(diff) else None
             i += 1
         d["D4_echo"][e.isoformat()] = o
-    d["D5_recall_alone"] = one(rows, "pi_t4", "Y3", ["L"])
-    d["D6_P_new_t5"] = (one(rows, "P_new_t5", "Y3", ["L"], label="predictor measured inside the outcome period")
+    d["D5_recall_alone"] = one(rows, "pi_t4", "Y3", [z])
+    d["D6_P_new_t5"] = (one(rows, "P_new_t5", "Y3", [z], label="predictor measured inside the outcome period")
                         if any(r.get("P_new_t5") is not None for r in rows) else "NOT COMPUTED: v0.45 outputs absent")
-    d["D7_sentiment"] = (one(rows, "TONE_t4", "Y3", ["L", "P_new"],
+    d["D7_sentiment"] = (one(rows, "TONE_t4", "Y3", [z, "P_new"],
                              label="not verdict-bearing: Sentiment's Paper A separability leg failed (v1.20)")
                          if any(r.get("TONE_t4") is not None for r in rows) else "NOT COMPUTED: v1.21 outputs absent")
-    d["D8_grounding"] = (one(rows, "G_t4", "Y3", ["L", "P_new"], label="GB MARGINAL: H62_Grounding not in force")
-                         if any(r.get("G_t4") is not None for r in rows) else "NOT COMPUTED: G* crosswalk absent")
-    d["D9_legacy_consistency"] = one(rows, "Cs_t3", "Y3", ["L", "P_t3"])
+    d["D8_grounding"] = (one(rows, "G_t4", "Y3", [z, "P_new"], label="GB MARGINAL: H62_Grounding not in force")
+                         if any(r.get("G_t4") is not None for r in rows) else
+                         "NOT COMPUTED: no G* crosswalk (v1.13 keys v0.20-v0.22 by cell code; dropped in r2)")
+    d["D9_legacy_consistency"] = one(rows, "Cs_t3", "Y3", [z, "P_t3"])
     terc = {}
     for s in SUBSTRATES:
         rs = [r for r in rows if r["sub"] == s and r.get("P_new") is not None and r.get("Y3") is not None]
@@ -623,7 +665,7 @@ def as_of_rows(fw, units, bundles, pred, d, kind):
 
 # ------------------------------------------------------------------ scoring
 def score(units, bundles, kinds, pred, primary_dirs, fw, B_perm=10000, B_boot=10000, partly_seen=False,
-          makeup=None, snaps=None, design="B", mode="dry-run"):
+          makeup=None, snaps=None, design="B", mode="dry-run", ps_label="Partly seen (3 of 12 outcome weeks)"):
     void = None
     try:
         rows, info = assemble(fw, units, bundles, kinds, pred, primary_dirs, makeup)
@@ -647,15 +689,30 @@ def score(units, bundles, kinds, pred, primary_dirs, fw, B_perm=10000, B_boot=10
             for t in res.values():
                 apply_partly_seen(t)
     readings = {}
-    for lead_n, lag_n, *_ in PAIRS:
-        early = sens["S-EarlyLevel"][lead_n].get("rho")
-        readings[lead_n.replace("_Lead", "") or lead_n] = reading(tests[lead_n], tests[lag_n], early, partly_seen, void, flags)
+    other = {"H62_Lead": "H62_Bridge_Lead", "H62_Legacy_Lead": "H62_Legacy_Bridge_Lead",
+             "H62_Bridge_Lead": "H62_Lead", "H62_Legacy_Bridge_Lead": "H62_Legacy_Lead"}
+    for lead_n, lag_n, x, y, zs, key in pairs():
+        kw = dict(partly_seen=partly_seen, void=void, flags=flags, ps_label=ps_label)
+        if PRIMARY_LEVEL == "base":  # (ii): r1's design, clause two-sided
+            e = sens["S-EarlyLevel"]
+            kw.update(clause=True, two_sided=True, other_lag=e[lag_n].get("verdict"),
+                      other_label=OTHER_LABEL["L_early"])
+            r = reading(tests[lead_n], tests[lag_n], e[lead_n].get("rho"), **kw)
+        elif lead_n in other:  # (i): primary and legacy pairs show the bridge rho; bridges carry the clause
+            o = tests[other[lead_n]]
+            bridge = key in ("bridge", "legacy_bridge")
+            kw.update(clause=bridge, other_label=OTHER_LABEL["L_early"] if bridge else OTHER_LABEL["L"])
+            r = reading(tests[lead_n], tests[lag_n], o.get("rho"), **kw)
+        else:
+            r = reading(tests[lead_n], tests[lag_n], None, clause=False, other_label=None, **kw)
+        readings[lead_n.replace("_Lead", "") or lead_n] = r
     extra = {"as_of_rows": snap_rows}
     desc = descriptives(rows, B_perm, B_boot, extra)
     d1 = desc["D1_horizon"]["12w"]["level"]
     parity_d1 = d1.get("rho") == tests["H62_Lead"].get("rho") and d1.get("n") == tests["H62_Lead"].get("n")
     out = {"study": "v0.50 (#62)", "prereg": "PRE_REGISTRATION_v0_50 (tag v0.50-prereg-r1 at the lock)",
-           "mode": mode, "design": design, "partly_seen": partly_seen, "void": void,
+           "mode": mode, "design": design, "primary_level": PRIMARY_LEVEL, "partly_seen": partly_seen,
+           "partly_seen_label": ps_label if partly_seen else None, "void": void,
            "created_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "B_perm": B_perm, "B_boot": B_boot,
            "pulls_loaded": info["loaded"], "pulls_kept": info["kept"],
            "firewall": {"files_opened": len(fw.opened), "last_week_kept": fw.last_week,
@@ -711,7 +768,7 @@ def gates(root, include_vp4=False):
     g = read_json(os.path.join(root, REG["v113"][0]))["units"]
     res["D8_v113_keys_matched_directly"] = sum(1 for k in pred if v113_key(*k) in g)
     res["D8_crosswalk"] = ("present" if os.path.exists(os.path.join(root, CROSSWALK)) else
-                           "PENDING (lock item): v1.13 keys v0.20-v0.22 by cell code; without it D8 is NOT COMPUTED")
+                           "dropped in r2: v1.13 keys v0.20-v0.22 by cell code, so D8 is NOT COMPUTED")
     res["V-P5"] = firewall_self_test()
     if include_vp4:
         res["V-P4"] = gate_vp4(root)
@@ -769,7 +826,9 @@ def gate_vp4(root):
 
 
 def read_grade(path):
-    grade, approved = None, False
+    """Entry 0's lines: `PRIOR_LOOK_GRADE: a` or `b` (nothing else on the line; the last such line counts),
+    `PARTLY_SEEN_RUN: approved by Pablo`, and optionally `PARTLY_SEEN_LABEL: <text>` (s4.6)."""
+    grade, approved, label = None, False, "Partly seen (3 of 12 outcome weeks)"
     if os.path.exists(path):
         with open(path, encoding="utf-8") as fh:
             for line in fh:
@@ -777,7 +836,35 @@ def read_grade(path):
                     grade = line.split(":", 1)[1].strip().lower()
                 if line.startswith("PARTLY_SEEN_RUN:") and "approved by Pablo" in line:
                     approved = True
-    return grade, approved
+                if line.startswith("PARTLY_SEEN_LABEL:") and line.split(":", 1)[1].strip():
+                    label = line.split(":", 1)[1].strip()
+    return grade, approved, label
+
+
+CLOSURE = "osf/v50/anchor/stage2_amendments_closed_v0_50.json"
+STATUSES = ("deposited", "void", "not made")
+
+
+def check_closure_record(root):
+    """The closure record's content (s3.4, s13): the P_new hash, and every entry's status and deposit fields."""
+    p = os.path.join(root, CLOSURE)
+    if not os.path.exists(p):
+        return False, "closure record absent"
+    try:
+        rec = read_json(p)
+    except Exception as e:  # unreadable is refused
+        return False, f"closure record unreadable: {e}"
+    if rec.get("pnew_file_sha256") != sha256(os.path.join(root, PNEW)):
+        return False, "pnew_file_sha256 differs from registries/pnew_v0_50.csv"
+    am = rec.get("amendments")
+    if not isinstance(am, list) or not am:
+        return False, "no amendments listed"
+    for a in am:
+        if a.get("status") not in STATUSES:
+            return False, f"amendment {a.get('name')!r}: status {a.get('status')!r} is none of {STATUSES}"
+        if a.get("status") == "deposited" and not (a.get("osf_path") and a.get("sha256")):
+            return False, f"amendment {a.get('name')!r}: deposited without osf_path and sha256"
+    return True, "ok"
 
 
 def run_guards(root):
@@ -787,18 +874,18 @@ def run_guards(root):
         raise Refused(f"tag {TAG} is not on origin")
     if not os.path.exists(os.path.join(anchor, "osf_anchor_v0_50.json")):
         raise Refused("osf/v50/anchor/osf_anchor_v0_50.json does not exist")
-    if not (os.path.exists(os.path.join(anchor, "stage2_amendments_closed_v0_50.json"))
-            or os.path.exists(os.path.join(anchor, "stage2_first_pull_on_record_v0_50.json"))):
-        raise Refused("neither the closure record nor the record of Stage 2's first pull exists")
+    ok, why = check_closure_record(root)
+    if not ok and not os.path.exists(os.path.join(anchor, "stage2_first_pull_on_record_v0_50.json")):
+        raise Refused(f"closure record not acceptable ({why}) and Stage 2's first pull is not on record")
     for p in ("osf/v50/outputs/SCORED_ONCE_v0_50.json", "osf/v50/v50_verdicts.json"):
         if os.path.exists(os.path.join(root, p)):
             raise Refused(f"{p} exists: v0.50 is scored once")
-    grade, approved = read_grade(os.path.join(anchor, "DEVIATIONS.md"))
+    grade, approved, label = read_grade(os.path.join(anchor, "DEVIATIONS.md"))
     if grade not in ("a", "b"):
         raise Refused("DEVIATIONS Entry 0 carries no PRIOR_LOOK_GRADE line (a or b)")
     if grade == "b" and not approved:
         raise Refused("grade (b) and no PARTLY_SEEN_RUN approval by Pablo: the study is not run")
-    return grade == "b"
+    return grade == "b", label
 
 
 def scored_once(root, path, design, partly_seen, v43_commit, files):
@@ -871,7 +958,7 @@ def main(argv=None):
             return 0
         # ---- run: the one scoring run
         root = a.root
-        partly_seen = run_guards(root)
+        partly_seen, ps_label = run_guards(root)
         raw50 = os.path.join(root, "osf/v50/data/trends_raw")
         if a.design == "B":
             primary = [os.path.join(raw50, x) for x in OWN_PULLS]
@@ -903,7 +990,7 @@ def main(argv=None):
         pred = load_predictors_real(root)
         fw = Firewall(False, allowed)
         out, rows = score(units, bundles, kinds, pred, primary, fw, 10000, 10000, partly_seen, makeup, snaps,
-                          a.design, mode="run")
+                          a.design, mode="run", ps_label=ps_label)
         out["gates"] = gres
         write_outputs(out, rows, os.path.join(root, "osf/v50/v50_verdicts.json"),
                       os.path.join(root, "osf/v50/v50_unit_table.csv"))
