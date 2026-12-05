@@ -1,0 +1,192 @@
+{
+  "status": "SYNTHETIC dry run; not data; draws lowered and recorded",
+  "draws": {
+    "perm": 199,
+    "shuffle": 49,
+    "boot": 99,
+    "preregistered": false
+  },
+  "scenarios": {
+    "no_generation_effect": {
+      "generator": {
+        "seed": 132901,
+        "gen_corr": 1.0
+      },
+      "seconds": 2.1,
+      "H20_Gen": {
+        "verdict": "CONFIRMED",
+        "reason": null,
+        "rho_G": 0.9617747440273038,
+        "rho_L": 0.9062725306416727,
+        "rho_N": 0.9033613445378151,
+        "rho_B": 0.9048157667714183,
+        "delta_G": -0.056958977,
+        "flags": []
+      },
+      "H20_Retest_Legacy": "CONFIRMED",
+      "H20_Retest_N3": "CONFIRMED",
+      "H20_Gen_Abs": "CONFIRMED",
+      "H20_Gen_J2": "CONFIRMED",
+      "H20_Change_Naming": "CONFIRMED",
+      "MQ7_means": {
+        "L": 0.01102070244103409,
+        "G": -0.012774256460263287,
+        "N": -0.008334762476419134
+      },
+      "study": {
+        "verdict": "CONFIRMED",
+        "case": 4,
+        "label": null,
+        "flags": []
+      }
+    },
+    "independent_orders": {
+      "generator": {
+        "seed": 132902,
+        "gen_corr": 0.0
+      },
+      "seconds": 1.1,
+      "H20_Gen": {
+        "verdict": "FALSIFIED",
+        "reason": null,
+        "rho_G": -0.05296343001261034,
+        "rho_L": 0.8940766550522649,
+        "rho_N": 0.8951830443159923,
+        "rho_B": 0.8946296786500801,
+        "delta_G": 0.947593109,
+        "flags": []
+      },
+      "H20_Retest_Legacy": "CONFIRMED",
+      "H20_Retest_N3": "CONFIRMED",
+      "H20_Gen_Abs": "FALSIFIED",
+      "H20_Gen_J2": null,
+      "H20_Change_Naming": "CONFIRMED",
+      "MQ7_means": {
+        "L": 0.0030576690606556227,
+        "G": -0.015312556296162858,
+        "N": -0.034878691360937436
+      },
+      "study": {
+        "verdict": "FALSIFIED",
+        "case": 4,
+        "label": null,
+        "flags": []
+      }
+    },
+    "moderate_effect": {
+      "generator": {
+        "seed": 132903,
+        "gen_corr": 0.8
+      },
+      "seconds": 1.1,
+      "H20_Gen": {
+        "verdict": "MARGINAL",
+        "reason": "delta between 0.10 and 0.25",
+        "rho_G": 0.74884437596302,
+        "rho_L": 0.8909090909090909,
+        "rho_N": 0.9245283018867925,
+        "rho_B": 0.9075630385563792,
+        "delta_G": 0.158718663,
+        "flags": []
+      },
+      "H20_Retest_Legacy": "CONFIRMED",
+      "H20_Retest_N3": "CONFIRMED",
+      "H20_Gen_Abs": "CONFIRMED",
+      "H20_Gen_J2": null,
+      "H20_Change_Naming": "CONFIRMED",
+      "MQ7_means": {
+        "L": -0.012668963689371857,
+        "G": 0.005597308260746519,
+        "N": 0.0019060454370427445
+      },
+      "study": {
+        "verdict": "MARGINAL",
+        "case": 4,
+        "label": null,
+        "flags": []
+      }
+    },
+    "two_categories": {
+      "generator": {
+        "seed": 132904,
+        "gen_corr": 1.0,
+        "n_cats": 2
+      },
+      "seconds": 0.5,
+      "H20_Gen": {
+        "verdict": "UNDETERMINED",
+        "reason": "floors",
+        "rho_G": 0.8827838827838828,
+        "rho_L": 0.84,
+        "rho_N": 0.9348659003831418,
+        "rho_B": 0.8861644070497523,
+        "delta_G": null,
+        "flags": []
+      },
+      "H20_Retest_Legacy": "UNDETERMINED",
+      "H20_Retest_N3": "UNDETERMINED",
+      "H20_Gen_Abs": "UNDETERMINED",
+      "H20_Gen_J2": null,
+      "H20_Change_Naming": "UNDETERMINED",
+      "MQ7_means": {
+        "L": 0.016235827664399096,
+        "G": 0.02738531309959882,
+        "N": 0.09480803815779186
+      },
+      "study": {
+        "verdict": "UNDETERMINED",
+        "case": 4,
+        "label": null,
+        "flags": []
+      }
+    },
+    "by_design": {
+      "H20_Gen": "UNDETERMINED",
+      "reason": "by design (section 5 precision criterion not met)"
+    },
+    "not_run": {
+      "verdict": "NOT RUN",
+      "case": 1,
+      "label": null,
+      "flags": []
+    },
+    "void_parity": {
+      "verdict": "VOID",
+      "case": 3,
+      "reasons": [
+        "PG1"
+      ],
+      "label": null,
+      "flags": []
+    },
+    "judge_drift_flag": {
+      "verdict": "CONFIRMED",
+      "case": 4,
+      "label": null,
+      "flags": [
+        "judge_run_drift"
+      ]
+    }
+  },
+  "S_SPLIT": {
+    "t3": {
+      "rho_half": 0.9227467811158798,
+      "spearman_brown": 0.9598214285714286,
+      "n": 51
+    },
+    "t4": {
+      "rho_half": 0.9033492822966507,
+      "spearman_brown": 0.9492207139265962,
+      "n": 67
+    }
+  },
+  "S_SPLIT_seconds": 0.0,
+  "words_reached": [
+    "CONFIRMED",
+    "FALSIFIED",
+    "MARGINAL",
+    "NOT RUN",
+    "UNDETERMINED",
+    "VOID"
+  ]
+}

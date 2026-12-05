@@ -1,6 +1,6 @@
 {
   "phase": "v1.32 (proposed)",
-  "status": "DRAFT r0; arithmetic on cited figures only; no model call",
+  "status": "DRAFT r1; arithmetic on cited figures only; no model call",
   "archived_rescoring_usd": 0.0,
   "per_window_usd": 0.004857473,
   "added_windows": {
@@ -18,7 +18,7 @@
     },
     "t4": {
       "n": 30,
-      "source": "same note, table, search off: Paula's Choice 13 + 11, L'Oreal Paris 6"
+      "source": "same note, table, search off: Paula's Choice 13 + 11, L'Or\u00e9al Paris 6"
     },
     "t5": {
       "n": 32,
@@ -26,10 +26,17 @@
     }
   },
   "added_windows_total": 65,
-  "planning_batch_usd": 0.315736,
+  "check_sample_windows": 60,
+  "batch_windows": 125,
+  "planning_batch_usd": 0.607184,
+  "planning_added_only_usd": 0.315736,
+  "requests_per_judge": 132,
+  "worst_case_reserved_usd": 10.15344,
+  "worst_case_source": "review R45 (Sat 2026-12-05), v1.15 batch log: per-request maxima J1 0.0513, J2 0.02562",
+  "program_cap_usd": 100.0,
   "planning_t5_share_usd": 0.155439,
-  "cap_usd": 2.0,
-  "pause_usd": 1.5,
+  "cap_usd": 15.0,
+  "pause_usd": 12.0,
   "alternative_no_batch_usd": 0.0,
   "inputs": {
     "v1_15_spend_usd": 7.514511,
