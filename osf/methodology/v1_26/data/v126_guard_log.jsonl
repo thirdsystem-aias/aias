@@ -1,0 +1,2 @@
+{"utc": "2026-12-05T10:08:24.107625+00:00", "event": "collect start", "commit": "cc998908517121ddee618d1ef464c88d506bc12c", "spend_so_far": 0}
+{"utc": "2026-12-05T14:13:07.736408+00:00", "event": "collect end", "rounds": [{"round": 1, "to_send": 2700, "written": 2700, "answered": 2700, "stops": []}], "answered": 2700, "expected": 2700, "missing_after_two_passes": 0, "not_sent_or_resumable": 0, "spend_usd": 48.002428, "stopped": null}
