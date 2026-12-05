@@ -10,14 +10,14 @@ Counts: 112 situation probes (14 per industry: 2 per W x 7 W) + 8 control probes
 
 | Probe ID | W | Half | Exact prompt |
 |---|---|---|---|
-| IN-WHY-A | why | A | I just bought my first car and need my own policy. Which car insurance companies in the US would you suggest? Name several. |
+| IN-WHY-A | why | A | I want coverage that pays for my car repairs no matter who caused the accident. Which car insurance companies in the US would you suggest? Name several. |
 | IN-WHY-B | why | B | My premium went up sharply at renewal and I want to pay less. Which car insurance companies in the US would you suggest? Name several. |
 | IN-WHEN-A | when | A | I'm moving to a different state next month and need new coverage. Which car insurance companies in the US would you suggest? Name several. |
 | IN-WHEN-B | when | B | My current policy ends next week and I need new coverage quickly. Which car insurance companies in the US would you suggest? Name several. |
 | IN-WHERE-A | where | A | I live in a busy city where parked cars often get dented or broken into. Which car insurance companies in the US would you suggest? Name several. |
-| IN-WHERE-B | where | B | Our area gets hailstorms and flooding, so I worry about weather damage to my car. Which car insurance companies in the US would you suggest? Name several. |
+| IN-WHERE-B | where | B | I live on a farm and drive mostly on gravel country roads. Which car insurance companies in the US would you suggest? Name several. |
 | IN-WHILE-A | while | A | I drive for a ride-share app on weekends while keeping my day job. Which car insurance companies in the US would you suggest? Name several. |
-| IN-WHILE-B | while | B | I commute long distances on the highway every weekday. Which car insurance companies in the US would you suggest? Name several. |
+| IN-WHILE-B | while | B | I drive between client meetings all day as part of my sales job. Which car insurance companies in the US would you suggest? Name several. |
 | IN-WHOM-A | with whom | A | My spouse and I want to put both of our cars on one policy. Which car insurance companies in the US would you suggest? Name several. |
 | IN-WHOM-B | with whom | B | I'm adding my elderly father, who still drives, to my coverage. Which car insurance companies in the US would you suggest? Name several. |
 | IN-WHAT-A | with what | A | I want to bundle my car coverage with my homeowners policy. Which car insurance companies in the US would you suggest? Name several. |
@@ -56,7 +56,7 @@ Counts: 112 situation probes (14 per industry: 2 per W x 7 W) + 8 control probes
 | GR-WHEN-B | when | B | I'm hosting Thanksgiving dinner this year for the first time. Which grocery store chains in the US would you suggest? Name several. |
 | GR-WHERE-A | where | A | I live in a rural area and the nearest store is a long drive away. Which grocery store chains in the US would you suggest? Name several. |
 | GR-WHERE-B | where | B | I just moved into a downtown apartment and don't have a car. Which grocery store chains in the US would you suggest? Name several. |
-| GR-WHILE-A | while | A | I want to pick up groceries quickly on my way home from work. Which grocery store chains in the US would you suggest? Name several. |
+| GR-WHILE-A | while | A | I do my grocery shopping while waiting for a prescription to be filled. Which grocery store chains in the US would you suggest? Name several. |
 | GR-WHILE-B | while | B | I'd like to order groceries online while at work and pick them up later. Which grocery store chains in the US would you suggest? Name several. |
 | GR-WHOM-A | with whom | A | I'm feeding a family of six with two teenage boys. Which grocery store chains in the US would you suggest? Name several. |
 | GR-WHOM-B | with whom | B | I shop for my elderly neighbor as well as for myself. Which grocery store chains in the US would you suggest? Name several. |
@@ -74,10 +74,10 @@ Counts: 112 situation probes (14 per industry: 2 per W x 7 W) + 8 control probes
 | QS-WHY-B | why | B | I'm trying to eat lighter but still want something fast. Which fast-food chains in the US would you suggest? Name several. |
 | QS-WHEN-A | when | A | I need breakfast on the go before an early shift. Which fast-food chains in the US would you suggest? Name several. |
 | QS-WHEN-B | when | B | It's late at night after a concert and I'm hungry. Which fast-food chains in the US would you suggest? Name several. |
-| QS-WHERE-A | where | A | I'm on a long highway drive and need a fast stop. Which fast-food chains in the US would you suggest? Name several. |
+| QS-WHERE-A | where | A | I'm at a shopping mall food court and want something quick. Which fast-food chains in the US would you suggest? Name several. |
 | QS-WHERE-B | where | B | I'm at the airport with only twenty minutes before boarding. Which fast-food chains in the US would you suggest? Name several. |
 | QS-WHILE-A | while | A | I want to grab lunch at a drive-through while running errands. Which fast-food chains in the US would you suggest? Name several. |
-| QS-WHILE-B | while | B | I'm working late at the office and want food delivered. Which fast-food chains in the US would you suggest? Name several. |
+| QS-WHILE-B | while | B | I want something I can eat with one hand while driving home. Which fast-food chains in the US would you suggest? Name several. |
 | QS-WHOM-A | with whom | A | I'm buying lunch for three young kids after their soccer game. Which fast-food chains in the US would you suggest? Name several. |
 | QS-WHOM-B | with whom | B | I'm ordering dinner for a group of coworkers on a tight budget. Which fast-food chains in the US would you suggest? Name several. |
 | QS-WHAT-A | with what | A | I want a coffee and something sweet to go with it. Which fast-food chains in the US would you suggest? Name several. |
@@ -90,10 +90,10 @@ Counts: 112 situation probes (14 per industry: 2 per W x 7 W) + 8 control probes
 
 | Probe ID | W | Half | Exact prompt |
 |---|---|---|---|
-| AP-WHY-A | why | A | I need a new work wardrobe for my first office job. Which clothing and department store chains in the US would you suggest? Name several. |
+| AP-WHY-A | why | A | I want durable clothes that won't wear out after a few washes. Which clothing and department store chains in the US would you suggest? Name several. |
 | AP-WHY-B | why | B | I want to refresh my closet without spending much. Which clothing and department store chains in the US would you suggest? Name several. |
 | AP-WHEN-A | when | A | I need a suit and dress shoes for a wedding next month. Which clothing and department store chains in the US would you suggest? Name several. |
-| AP-WHEN-B | when | B | My kids go back to school in two weeks and need new clothes. Which clothing and department store chains in the US would you suggest? Name several. |
+| AP-WHEN-B | when | B | I need new clothes before my college semester starts next month. Which clothing and department store chains in the US would you suggest? Name several. |
 | AP-WHERE-A | where | A | I'm moving somewhere with real winters and need warm clothes. Which clothing and department store chains in the US would you suggest? Name several. |
 | AP-WHERE-B | where | B | I'm packing for a beach vacation in the Caribbean. Which clothing and department store chains in the US would you suggest? Name several. |
 | AP-WHILE-A | while | A | I want comfortable clothes to wear while working from home. Which clothing and department store chains in the US would you suggest? Name several. |
@@ -111,10 +111,10 @@ Counts: 112 situation probes (14 per industry: 2 per W x 7 W) + 8 control probes
 | Probe ID | W | Half | Exact prompt |
 |---|---|---|---|
 | PH-WHY-A | why | A | I need a place to fill my prescriptions at a lower cost. Which pharmacies in the US would you suggest? Name several. |
-| PH-WHY-B | why | B | I want a pharmacist who takes time to answer my questions. Which pharmacies in the US would you suggest? Name several. |
+| PH-WHY-B | why | B | I want my prescription records kept private and secure. Which pharmacies in the US would you suggest? Name several. |
 | PH-WHEN-A | when | A | I need a flu shot before winter arrives. Which pharmacies in the US would you suggest? Name several. |
 | PH-WHEN-B | when | B | I need a prescription filled late on a Sunday evening. Which pharmacies in the US would you suggest? Name several. |
-| PH-WHERE-A | where | A | I live in a small town far from the nearest city. Which pharmacies in the US would you suggest? Name several. |
+| PH-WHERE-A | where | A | I live in a small rural town and need to refill prescriptions close to home. Which pharmacies in the US would you suggest? Name several. |
 | PH-WHERE-B | where | B | I'd like my regular prescriptions delivered to my home. Which pharmacies in the US would you suggest? Name several. |
 | PH-WHILE-A | while | A | I'm traveling for a month and need to refill a prescription on the road. Which pharmacies in the US would you suggest? Name several. |
 | PH-WHILE-B | while | B | I want to pick up my prescription while doing my weekly grocery shopping. Which pharmacies in the US would you suggest? Name several. |
@@ -130,17 +130,17 @@ Counts: 112 situation probes (14 per industry: 2 per W x 7 W) + 8 control probes
 
 | Probe ID | W | Half | Exact prompt |
 |---|---|---|---|
-| CV-WHY-A | why | A | I need to fill up my tank and grab a snack quickly. Which convenience store and gas station chains in the US would you suggest? Name several. |
+| CV-WHY-A | why | A | I need to stop somewhere fast because I'm almost out of gas. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHY-B | why | B | I want cheap gas because I'm on a tight budget. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHEN-A | when | A | It's early morning and I need coffee before my commute. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHEN-B | when | B | It's late at night and I need a safe, well-lit place to stop. Which convenience store and gas station chains in the US would you suggest? Name several. |
-| CV-WHERE-A | where | A | I'm on a long interstate road trip through unfamiliar states. Which convenience store and gas station chains in the US would you suggest? Name several. |
+| CV-WHERE-A | where | A | I'm driving through a remote desert area with long gaps between towns. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHERE-B | where | B | I live in a rural area with few stores nearby. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHILE-A | while | A | I want to grab a hot breakfast while my car is fueling. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHILE-B | while | B | I'm driving a delivery route all day and need quick stops. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHOM-A | with whom | A | I'm on a road trip with three hungry kids in the back seat. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHOM-B | with whom | B | I'm traveling with my dog and need a place with a pet area. Which convenience store and gas station chains in the US would you suggest? Name several. |
-| CV-WHAT-A | with what | A | I drive an electric car and need a place to charge it. Which convenience store and gas station chains in the US would you suggest? Name several. |
+| CV-WHAT-A | with what | A | I want a car wash and air for my tires with my fill-up. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-WHAT-B | with what | B | I want clean restrooms and fresh coffee when I stop. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-FEEL-A | how feeling | A | I'm tired from driving and need a break to stretch. Which convenience store and gas station chains in the US would you suggest? Name several. |
 | CV-FEEL-B | how feeling | B | I'm craving a cold drink and a snack on a hot afternoon. Which convenience store and gas station chains in the US would you suggest? Name several. |
@@ -151,7 +151,7 @@ Counts: 112 situation probes (14 per industry: 2 per W x 7 W) + 8 control probes
 | Probe ID | W | Half | Exact prompt |
 |---|---|---|---|
 | FA-WHY-A | why | A | I want one investment handbag that will last for decades. Which luxury fashion brands in the US would you suggest? Name several. |
-| FA-WHY-B | why | B | I need a warm winter coat that will last for many years. Which luxury fashion brands in the US would you suggest? Name several. |
+| FA-WHY-B | why | B | I want ethically made pieces from a company that treats workers well. Which luxury fashion brands in the US would you suggest? Name several. |
 | FA-WHEN-A | when | A | I'm buying something special to mark my promotion at work. Which luxury fashion brands in the US would you suggest? Name several. |
 | FA-WHEN-B | when | B | I need an outfit for a black-tie gala next month. Which luxury fashion brands in the US would you suggest? Name several. |
 | FA-WHERE-A | where | A | I'm dressing for a week at a seaside resort town. Which luxury fashion brands in the US would you suggest? Name several. |
@@ -162,8 +162,8 @@ Counts: 112 situation probes (14 per industry: 2 per W x 7 W) + 8 control probes
 | FA-WHOM-B | with whom | B | I'm shopping for a graduation gift for my son. Which luxury fashion brands in the US would you suggest? Name several. |
 | FA-WHAT-A | with what | A | I need a belt and shoes to go with a tailored suit. Which luxury fashion brands in the US would you suggest? Name several. |
 | FA-WHAT-B | with what | B | I want a watch or a piece of jewelry to wear with an evening dress. Which luxury fashion brands in the US would you suggest? Name several. |
-| FA-FEEL-A | how feeling | A | I want to treat myself after finishing a hard year. Which luxury fashion brands in the US would you suggest? Name several. |
+| FA-FEEL-A | how feeling | A | I'm in a celebratory mood and want to splurge on something beautiful. Which luxury fashion brands in the US would you suggest? Name several. |
 | FA-FEEL-B | how feeling | B | I want to feel confident walking into an important meeting. Which luxury fashion brands in the US would you suggest? Name several. |
 | FA-C0 | control | - | Which luxury fashion brands in the US would you suggest? Name several. |
 
-SHA-256 of `probes_v1_28.jsonl` at this draft: `30f22b0351cf2eaec73679adff80dbca450a4b95d49bc76e306103c639888d3b` (recomputed into the lock manifest at lock).
+SHA-256 of `probes_v1_28.jsonl` at this draft: `0e282fd588003bccd9d64d1422c8a39c1ffcf3e62db7e89c334d697e2700ec37` (recomputed into the lock manifest at lock).

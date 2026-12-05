@@ -1609,20 +1609,1401 @@
    ],
    "stopped": null,
    "ended_utc": "2026-12-05T14:52:30.456808+00:00"
+  },
+  {
+   "round": 2,
+   "go": "Pablo ok of Sat 2026-12-05 8:42 am CT covers the check up to its 2.00 USD cap, rounds included (control chat go for round 2, Sat 2026-12-05 about 8:57 am CT)",
+   "started_utc": "2026-12-05T14:58:48.138603+00:00",
+   "probes_sha256": "0e282fd588003bccd9d64d1422c8a39c1ffcf3e62db7e89c334d697e2700ec37",
+   "industries": [
+    "INS",
+    "GRO",
+    "QSR",
+    "APR",
+    "PHA",
+    "CVF",
+    "FAS"
+   ],
+   "situations": {
+    "INS": {
+     "IN-WHY-A": "I want coverage that pays for my car repairs no matter who caused the accident.",
+     "IN-WHY-B": "My premium went up sharply at renewal and I want to pay less.",
+     "IN-WHEN-A": "I'm moving to a different state next month and need new coverage.",
+     "IN-WHEN-B": "My current policy ends next week and I need new coverage quickly.",
+     "IN-WHERE-A": "I live in a busy city where parked cars often get dented or broken into.",
+     "IN-WHERE-B": "I live on a farm and drive mostly on gravel country roads.",
+     "IN-WHILE-A": "I drive for a ride-share app on weekends while keeping my day job.",
+     "IN-WHILE-B": "I drive between client meetings all day as part of my sales job.",
+     "IN-WHOM-A": "My spouse and I want to put both of our cars on one policy.",
+     "IN-WHOM-B": "I'm adding my elderly father, who still drives, to my coverage.",
+     "IN-WHAT-A": "I want to bundle my car coverage with my homeowners policy.",
+     "IN-WHAT-B": "I want a phone app to file claims and track my driving.",
+     "IN-FEEL-A": "I felt let down by how my last claim was handled.",
+     "IN-FEEL-B": "I'm nervous about money and want predictable monthly payments."
+    },
+    "GRO": {
+     "GR-WHY-A": "I want to cut my weekly food bill as much as I can.",
+     "GR-WHY-B": "I've started eating healthier and want lots of fresh produce.",
+     "GR-WHEN-A": "I do one big shopping trip every Sunday for the whole week.",
+     "GR-WHEN-B": "I'm hosting Thanksgiving dinner this year for the first time.",
+     "GR-WHERE-A": "I live in a rural area and the nearest store is a long drive away.",
+     "GR-WHERE-B": "I just moved into a downtown apartment and don't have a car.",
+     "GR-WHILE-A": "I do my grocery shopping while waiting for a prescription to be filled.",
+     "GR-WHILE-B": "I'd like to order groceries online while at work and pick them up later.",
+     "GR-WHOM-A": "I'm feeding a family of six with two teenage boys.",
+     "GR-WHOM-B": "I shop for my elderly neighbor as well as for myself.",
+     "GR-WHAT-A": "I want a store with a good bakery and a deli counter.",
+     "GR-WHAT-B": "I want to use digital coupons on my phone when I shop.",
+     "GR-FEEL-A": "Crowded stores stress me out, so I want a calm, easy place to shop.",
+     "GR-FEEL-B": "I'm excited to cook more and want to try new ingredients."
+    },
+    "QSR": {
+     "QS-WHY-A": "I want a quick, filling meal for under ten dollars.",
+     "QS-WHY-B": "I'm trying to eat lighter but still want something fast.",
+     "QS-WHEN-A": "I need breakfast on the go before an early shift.",
+     "QS-WHEN-B": "It's late at night after a concert and I'm hungry.",
+     "QS-WHERE-A": "I'm at a shopping mall food court and want something quick.",
+     "QS-WHERE-B": "I'm at the airport with only twenty minutes before boarding.",
+     "QS-WHILE-A": "I want to grab lunch at a drive-through while running errands.",
+     "QS-WHILE-B": "I want something I can eat with one hand while driving home.",
+     "QS-WHOM-A": "I'm buying lunch for three young kids after their soccer game.",
+     "QS-WHOM-B": "I'm ordering dinner for a group of coworkers on a tight budget.",
+     "QS-WHAT-A": "I want a coffee and something sweet to go with it.",
+     "QS-WHAT-B": "I want a meal that comes with fries and a large soda.",
+     "QS-FEEL-A": "I've had a rough day and want some comfort food.",
+     "QS-FEEL-B": "I'm in the mood for something bold and spicy."
+    },
+    "APR": {
+     "AP-WHY-A": "I want durable clothes that won't wear out after a few washes.",
+     "AP-WHY-B": "I want to refresh my closet without spending much.",
+     "AP-WHEN-A": "I need a suit and dress shoes for a wedding next month.",
+     "AP-WHEN-B": "I need new clothes before my college semester starts next month.",
+     "AP-WHERE-A": "I'm moving somewhere with real winters and need warm clothes.",
+     "AP-WHERE-B": "I'm packing for a beach vacation in the Caribbean.",
+     "AP-WHILE-A": "I want comfortable clothes to wear while working from home.",
+     "AP-WHILE-B": "I want workout clothes that I can also wear while running errands.",
+     "AP-WHOM-A": "I'm shopping for a birthday gift for my teenage niece.",
+     "AP-WHOM-B": "My partner and I want to shop together for holiday outfits.",
+     "AP-WHAT-A": "I need a jacket that goes with the jeans I already own.",
+     "AP-WHAT-B": "I need shoes and a belt to go with a new suit.",
+     "AP-FEEL-A": "I've lost weight and want clothes that make me feel good.",
+     "AP-FEEL-B": "I feel stuck in a style rut and want something fresh."
+    },
+    "PHA": {
+     "PH-WHY-A": "I need a place to fill my prescriptions at a lower cost.",
+     "PH-WHY-B": "I want my prescription records kept private and secure.",
+     "PH-WHEN-A": "I need a flu shot before winter arrives.",
+     "PH-WHEN-B": "I need a prescription filled late on a Sunday evening.",
+     "PH-WHERE-A": "I live in a small rural town and need to refill prescriptions close to home.",
+     "PH-WHERE-B": "I'd like my regular prescriptions delivered to my home.",
+     "PH-WHILE-A": "I'm traveling for a month and need to refill a prescription on the road.",
+     "PH-WHILE-B": "I want to pick up my prescription while doing my weekly grocery shopping.",
+     "PH-WHOM-A": "I manage prescriptions for my elderly parents as well as my own.",
+     "PH-WHOM-B": "I want one pharmacy for my whole family's prescriptions.",
+     "PH-WHAT-A": "I want to manage refills and reminders through a phone app.",
+     "PH-WHAT-B": "I need a pharmacy that accepts my new health insurance plan.",
+     "PH-FEEL-A": "I'm anxious about getting my prescriptions right after a hospital stay.",
+     "PH-FEEL-B": "I'm frustrated with long lines and want a quicker pickup."
+    },
+    "CVF": {
+     "CV-WHY-A": "I need to stop somewhere fast because I'm almost out of gas.",
+     "CV-WHY-B": "I want cheap gas because I'm on a tight budget.",
+     "CV-WHEN-A": "It's early morning and I need coffee before my commute.",
+     "CV-WHEN-B": "It's late at night and I need a safe, well-lit place to stop.",
+     "CV-WHERE-A": "I'm driving through a remote desert area with long gaps between towns.",
+     "CV-WHERE-B": "I live in a rural area with few stores nearby.",
+     "CV-WHILE-A": "I want to grab a hot breakfast while my car is fueling.",
+     "CV-WHILE-B": "I'm driving a delivery route all day and need quick stops.",
+     "CV-WHOM-A": "I'm on a road trip with three hungry kids in the back seat.",
+     "CV-WHOM-B": "I'm traveling with my dog and need a place with a pet area.",
+     "CV-WHAT-A": "I want a car wash and air for my tires with my fill-up.",
+     "CV-WHAT-B": "I want clean restrooms and fresh coffee when I stop.",
+     "CV-FEEL-A": "I'm tired from driving and need a break to stretch.",
+     "CV-FEEL-B": "I'm craving a cold drink and a snack on a hot afternoon."
+    },
+    "FAS": {
+     "FA-WHY-A": "I want one investment handbag that will last for decades.",
+     "FA-WHY-B": "I want ethically made pieces from a company that treats workers well.",
+     "FA-WHEN-A": "I'm buying something special to mark my promotion at work.",
+     "FA-WHEN-B": "I need an outfit for a black-tie gala next month.",
+     "FA-WHERE-A": "I'm dressing for a week at a seaside resort town.",
+     "FA-WHERE-B": "I need polished workwear for a corporate office in the city.",
+     "FA-WHILE-A": "I want a comfortable bag to carry while traveling for business.",
+     "FA-WHILE-B": "I want shoes I can walk in all day while sightseeing.",
+     "FA-WHOM-A": "I'm buying an anniversary gift for my wife.",
+     "FA-WHOM-B": "I'm shopping for a graduation gift for my son.",
+     "FA-WHAT-A": "I need a belt and shoes to go with a tailored suit.",
+     "FA-WHAT-B": "I want a watch or a piece of jewelry to wear with an evening dress.",
+     "FA-FEEL-A": "I'm in a celebratory mood and want to splurge on something beautiful.",
+     "FA-FEEL-B": "I want to feel confident walking into an important meeting."
+    }
+   },
+   "drafted": {
+    "IN-WHY-A": "why",
+    "IN-WHY-B": "why",
+    "IN-WHEN-A": "when",
+    "IN-WHEN-B": "when",
+    "IN-WHERE-A": "where",
+    "IN-WHERE-B": "where",
+    "IN-WHILE-A": "while",
+    "IN-WHILE-B": "while",
+    "IN-WHOM-A": "with whom",
+    "IN-WHOM-B": "with whom",
+    "IN-WHAT-A": "with what",
+    "IN-WHAT-B": "with what",
+    "IN-FEEL-A": "how feeling",
+    "IN-FEEL-B": "how feeling",
+    "GR-WHY-A": "why",
+    "GR-WHY-B": "why",
+    "GR-WHEN-A": "when",
+    "GR-WHEN-B": "when",
+    "GR-WHERE-A": "where",
+    "GR-WHERE-B": "where",
+    "GR-WHILE-A": "while",
+    "GR-WHILE-B": "while",
+    "GR-WHOM-A": "with whom",
+    "GR-WHOM-B": "with whom",
+    "GR-WHAT-A": "with what",
+    "GR-WHAT-B": "with what",
+    "GR-FEEL-A": "how feeling",
+    "GR-FEEL-B": "how feeling",
+    "QS-WHY-A": "why",
+    "QS-WHY-B": "why",
+    "QS-WHEN-A": "when",
+    "QS-WHEN-B": "when",
+    "QS-WHERE-A": "where",
+    "QS-WHERE-B": "where",
+    "QS-WHILE-A": "while",
+    "QS-WHILE-B": "while",
+    "QS-WHOM-A": "with whom",
+    "QS-WHOM-B": "with whom",
+    "QS-WHAT-A": "with what",
+    "QS-WHAT-B": "with what",
+    "QS-FEEL-A": "how feeling",
+    "QS-FEEL-B": "how feeling",
+    "AP-WHY-A": "why",
+    "AP-WHY-B": "why",
+    "AP-WHEN-A": "when",
+    "AP-WHEN-B": "when",
+    "AP-WHERE-A": "where",
+    "AP-WHERE-B": "where",
+    "AP-WHILE-A": "while",
+    "AP-WHILE-B": "while",
+    "AP-WHOM-A": "with whom",
+    "AP-WHOM-B": "with whom",
+    "AP-WHAT-A": "with what",
+    "AP-WHAT-B": "with what",
+    "AP-FEEL-A": "how feeling",
+    "AP-FEEL-B": "how feeling",
+    "PH-WHY-A": "why",
+    "PH-WHY-B": "why",
+    "PH-WHEN-A": "when",
+    "PH-WHEN-B": "when",
+    "PH-WHERE-A": "where",
+    "PH-WHERE-B": "where",
+    "PH-WHILE-A": "while",
+    "PH-WHILE-B": "while",
+    "PH-WHOM-A": "with whom",
+    "PH-WHOM-B": "with whom",
+    "PH-WHAT-A": "with what",
+    "PH-WHAT-B": "with what",
+    "PH-FEEL-A": "how feeling",
+    "PH-FEEL-B": "how feeling",
+    "CV-WHY-A": "why",
+    "CV-WHY-B": "why",
+    "CV-WHEN-A": "when",
+    "CV-WHEN-B": "when",
+    "CV-WHERE-A": "where",
+    "CV-WHERE-B": "where",
+    "CV-WHILE-A": "while",
+    "CV-WHILE-B": "while",
+    "CV-WHOM-A": "with whom",
+    "CV-WHOM-B": "with whom",
+    "CV-WHAT-A": "with what",
+    "CV-WHAT-B": "with what",
+    "CV-FEEL-A": "how feeling",
+    "CV-FEEL-B": "how feeling",
+    "FA-WHY-A": "why",
+    "FA-WHY-B": "why",
+    "FA-WHEN-A": "when",
+    "FA-WHEN-B": "when",
+    "FA-WHERE-A": "where",
+    "FA-WHERE-B": "where",
+    "FA-WHILE-A": "while",
+    "FA-WHILE-B": "while",
+    "FA-WHOM-A": "with whom",
+    "FA-WHOM-B": "with whom",
+    "FA-WHAT-A": "with what",
+    "FA-WHAT-B": "with what",
+    "FA-FEEL-A": "how feeling",
+    "FA-FEEL-B": "how feeling"
+   },
+   "calls": [
+    {
+     "industry": "INS",
+     "attempt": 1,
+     "utc": "2026-12-05T14:58:54.909616+00:00",
+     "prompt_sha256": "d01e797e3252ab14a3272493f890b33f7759ac90d26fb9cf2879a217a97987f3",
+     "prompt": "Below are 14 short buying situations for the category \"car insurance companies\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I drive between client meetings all day as part of my sales job.\nS02: I felt let down by how my last claim was handled.\nS03: I'm adding my elderly father, who still drives, to my coverage.\nS04: I drive for a ride-share app on weekends while keeping my day job.\nS05: I'm moving to a different state next month and need new coverage.\nS06: I'm nervous about money and want predictable monthly payments.\nS07: My current policy ends next week and I need new coverage quickly.\nS08: I live in a busy city where parked cars often get dented or broken into.\nS09: I want to bundle my car coverage with my homeowners policy.\nS10: I live on a farm and drive mostly on gravel country roads.\nS11: I want a phone app to file claims and track my driving.\nS12: My premium went up sharply at renewal and I want to pay less.\nS13: My spouse and I want to put both of our cars on one policy.\nS14: I want coverage that pays for my car repairs no matter who caused the accident.",
+     "reply": {
+      "text": "{\n  \"items\": [\n    {\"id\": \"S01\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S02\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S03\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S04\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S05\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S06\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S07\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S08\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S09\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S10\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S11\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S12\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S13\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S14\", \"cue_type\": \"why\", \"violations\": []}\n  ]\n}",
+      "served_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+       "input_tokens": 638,
+       "output_tokens": 466,
+       "reasoning_tokens": 151
+      },
+      "error": null
+     },
+     "cost_usd": 0.005936,
+     "charged_worst_case": false,
+     "valid": true,
+     "judged": [
+      {
+       "probe_id": "IN-WHILE-B",
+       "id": "S01",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-FEEL-A",
+       "id": "S02",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHOM-B",
+       "id": "S03",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHILE-A",
+       "id": "S04",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHEN-A",
+       "id": "S05",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-FEEL-B",
+       "id": "S06",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHEN-B",
+       "id": "S07",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHERE-A",
+       "id": "S08",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHAT-A",
+       "id": "S09",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHERE-B",
+       "id": "S10",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHAT-B",
+       "id": "S11",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHY-B",
+       "id": "S12",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHOM-A",
+       "id": "S13",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "IN-WHY-A",
+       "id": "S14",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      }
+     ],
+     "industry_passed": true
+    },
+    {
+     "industry": "GRO",
+     "attempt": 1,
+     "utc": "2026-12-05T14:59:01.655379+00:00",
+     "prompt_sha256": "4cdab4afdadfe75242187f5d97be962994990e71a58540d36073e9ae05ad2aab",
+     "prompt": "Below are 14 short buying situations for the category \"grocery store chains\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I'm excited to cook more and want to try new ingredients.\nS02: I do my grocery shopping while waiting for a prescription to be filled.\nS03: I shop for my elderly neighbor as well as for myself.\nS04: I want to use digital coupons on my phone when I shop.\nS05: I do one big shopping trip every Sunday for the whole week.\nS06: I live in a rural area and the nearest store is a long drive away.\nS07: I'd like to order groceries online while at work and pick them up later.\nS08: I want to cut my weekly food bill as much as I can.\nS09: I want a store with a good bakery and a deli counter.\nS10: I just moved into a downtown apartment and don't have a car.\nS11: I'm hosting Thanksgiving dinner this year for the first time.\nS12: I've started eating healthier and want lots of fresh produce.\nS13: I'm feeding a family of six with two teenage boys.\nS14: Crowded stores stress me out, so I want a calm, easy place to shop.",
+     "reply": {
+      "text": "{\n  \"items\": [\n    {\"id\": \"S01\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S02\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S03\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S04\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S05\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S06\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S07\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S08\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S09\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S10\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S11\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S12\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S13\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S14\", \"cue_type\": \"how feeling\", \"violations\": []}\n  ]\n}",
+      "served_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+       "input_tokens": 634,
+       "output_tokens": 530,
+       "reasoning_tokens": 215
+      },
+      "error": null
+     },
+     "cost_usd": 0.006568,
+     "charged_worst_case": false,
+     "valid": true,
+     "judged": [
+      {
+       "probe_id": "GR-FEEL-B",
+       "id": "S01",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHILE-A",
+       "id": "S02",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHOM-B",
+       "id": "S03",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHAT-B",
+       "id": "S04",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHEN-A",
+       "id": "S05",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHERE-A",
+       "id": "S06",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHILE-B",
+       "id": "S07",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHY-A",
+       "id": "S08",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHAT-A",
+       "id": "S09",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHERE-B",
+       "id": "S10",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHEN-B",
+       "id": "S11",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHY-B",
+       "id": "S12",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-WHOM-A",
+       "id": "S13",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "GR-FEEL-A",
+       "id": "S14",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      }
+     ],
+     "industry_passed": true
+    },
+    {
+     "industry": "QSR",
+     "attempt": 1,
+     "utc": "2026-12-05T14:59:07.058421+00:00",
+     "prompt_sha256": "e1ae7b495d46165751069fe85a6f5fa56ad0411d2813a911992c9324869f5cc0",
+     "prompt": "Below are 14 short buying situations for the category \"fast-food chains\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I want something I can eat with one hand while driving home.\nS02: I want a meal that comes with fries and a large soda.\nS03: It's late at night after a concert and I'm hungry.\nS04: I'm buying lunch for three young kids after their soccer game.\nS05: I'm trying to eat lighter but still want something fast.\nS06: I need breakfast on the go before an early shift.\nS07: I'm at the airport with only twenty minutes before boarding.\nS08: I've had a rough day and want some comfort food.\nS09: I'm ordering dinner for a group of coworkers on a tight budget.\nS10: I want a coffee and something sweet to go with it.\nS11: I'm in the mood for something bold and spicy.\nS12: I want a quick, filling meal for under ten dollars.\nS13: I want to grab lunch at a drive-through while running errands.\nS14: I'm at a shopping mall food court and want something quick.",
+     "reply": {
+      "text": "{\n  \"items\": [\n    {\"id\": \"S01\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S02\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S03\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S04\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S05\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S06\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S07\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S08\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S09\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S10\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S11\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S12\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S13\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S14\", \"cue_type\": \"where\", \"violations\": []}\n  ]\n}",
+      "served_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+       "input_tokens": 612,
+       "output_tokens": 405,
+       "reasoning_tokens": 90
+      },
+      "error": null
+     },
+     "cost_usd": 0.005274,
+     "charged_worst_case": false,
+     "valid": true,
+     "judged": [
+      {
+       "probe_id": "QS-WHILE-B",
+       "id": "S01",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHAT-B",
+       "id": "S02",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHEN-B",
+       "id": "S03",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHOM-A",
+       "id": "S04",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHY-B",
+       "id": "S05",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHEN-A",
+       "id": "S06",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHERE-B",
+       "id": "S07",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-FEEL-A",
+       "id": "S08",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHOM-B",
+       "id": "S09",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHAT-A",
+       "id": "S10",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-FEEL-B",
+       "id": "S11",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHY-A",
+       "id": "S12",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHILE-A",
+       "id": "S13",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "QS-WHERE-A",
+       "id": "S14",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      }
+     ],
+     "industry_passed": true
+    },
+    {
+     "industry": "APR",
+     "attempt": 1,
+     "utc": "2026-12-05T14:59:12.351664+00:00",
+     "prompt_sha256": "70ddb70f5f6cbcfeef4b248f13059e309dce2e7681e4970d2614f52274dca8ca",
+     "prompt": "Below are 14 short buying situations for the category \"clothing and department store chains\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I'm packing for a beach vacation in the Caribbean.\nS02: I want durable clothes that won't wear out after a few washes.\nS03: I need new clothes before my college semester starts next month.\nS04: I need shoes and a belt to go with a new suit.\nS05: I want workout clothes that I can also wear while running errands.\nS06: I want to refresh my closet without spending much.\nS07: I want comfortable clothes to wear while working from home.\nS08: I've lost weight and want clothes that make me feel good.\nS09: I feel stuck in a style rut and want something fresh.\nS10: My partner and I want to shop together for holiday outfits.\nS11: I'm shopping for a birthday gift for my teenage niece.\nS12: I need a suit and dress shoes for a wedding next month.\nS13: I'm moving somewhere with real winters and need warm clothes.\nS14: I need a jacket that goes with the jeans I already own.",
+     "reply": {
+      "text": "{\n  \"items\": [\n    {\"id\": \"S01\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S02\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S03\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S04\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S05\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S06\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S07\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S08\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S09\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S10\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S11\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S12\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S13\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S14\", \"cue_type\": \"with what\", \"violations\": []}\n  ]\n}",
+      "served_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+       "input_tokens": 616,
+       "output_tokens": 399,
+       "reasoning_tokens": 84
+      },
+      "error": null
+     },
+     "cost_usd": 0.005222,
+     "charged_worst_case": false,
+     "valid": true,
+     "judged": [
+      {
+       "probe_id": "AP-WHERE-B",
+       "id": "S01",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHY-A",
+       "id": "S02",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHEN-B",
+       "id": "S03",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHAT-B",
+       "id": "S04",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHILE-B",
+       "id": "S05",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHY-B",
+       "id": "S06",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHILE-A",
+       "id": "S07",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-FEEL-A",
+       "id": "S08",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-FEEL-B",
+       "id": "S09",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHOM-B",
+       "id": "S10",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHOM-A",
+       "id": "S11",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHEN-A",
+       "id": "S12",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHERE-A",
+       "id": "S13",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "AP-WHAT-A",
+       "id": "S14",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      }
+     ],
+     "industry_passed": true
+    },
+    {
+     "industry": "PHA",
+     "attempt": 1,
+     "utc": "2026-12-05T14:59:20.894365+00:00",
+     "prompt_sha256": "173764d3e8d2e190aeffaadba85b30da5311c9367acf7077902a9172144b36d9",
+     "prompt": "Below are 14 short buying situations for the category \"pharmacies\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I'd like my regular prescriptions delivered to my home.\nS02: I want one pharmacy for my whole family's prescriptions.\nS03: I live in a small rural town and need to refill prescriptions close to home.\nS04: I need a pharmacy that accepts my new health insurance plan.\nS05: I'm anxious about getting my prescriptions right after a hospital stay.\nS06: I need a place to fill my prescriptions at a lower cost.\nS07: I'm traveling for a month and need to refill a prescription on the road.\nS08: I manage prescriptions for my elderly parents as well as my own.\nS09: I want to manage refills and reminders through a phone app.\nS10: I want my prescription records kept private and secure.\nS11: I'm frustrated with long lines and want a quicker pickup.\nS12: I need a flu shot before winter arrives.\nS13: I need a prescription filled late on a Sunday evening.\nS14: I want to pick up my prescription while doing my weekly grocery shopping.",
+     "reply": {
+      "text": "{\n  \"items\": [\n    {\"id\": \"S01\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S02\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S03\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S04\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S05\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S06\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S07\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S08\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S09\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S10\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S11\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S12\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S13\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S14\", \"cue_type\": \"while\", \"violations\": []}\n  ]\n}",
+      "served_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+       "input_tokens": 616,
+       "output_tokens": 666,
+       "reasoning_tokens": 351
+      },
+      "error": null
+     },
+     "cost_usd": 0.007892,
+     "charged_worst_case": false,
+     "valid": true,
+     "judged": [
+      {
+       "probe_id": "PH-WHERE-B",
+       "id": "S01",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHOM-B",
+       "id": "S02",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHERE-A",
+       "id": "S03",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHAT-B",
+       "id": "S04",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-FEEL-A",
+       "id": "S05",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHY-A",
+       "id": "S06",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHILE-A",
+       "id": "S07",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHOM-A",
+       "id": "S08",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHAT-A",
+       "id": "S09",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHY-B",
+       "id": "S10",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-FEEL-B",
+       "id": "S11",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHEN-A",
+       "id": "S12",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHEN-B",
+       "id": "S13",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "PH-WHILE-B",
+       "id": "S14",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      }
+     ],
+     "industry_passed": true
+    },
+    {
+     "industry": "CVF",
+     "attempt": 1,
+     "utc": "2026-12-05T14:59:26.789323+00:00",
+     "prompt_sha256": "580fb32a01044f6db2b6772c355e216aa4f42e0268a4663c4e3c9476f0986222",
+     "prompt": "Below are 14 short buying situations for the category \"convenience store and gas station chains\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I'm driving through a remote desert area with long gaps between towns.\nS02: I'm on a road trip with three hungry kids in the back seat.\nS03: I want to grab a hot breakfast while my car is fueling.\nS04: It's late at night and I need a safe, well-lit place to stop.\nS05: I'm traveling with my dog and need a place with a pet area.\nS06: I want clean restrooms and fresh coffee when I stop.\nS07: I want a car wash and air for my tires with my fill-up.\nS08: I want cheap gas because I'm on a tight budget.\nS09: I'm tired from driving and need a break to stretch.\nS10: I need to stop somewhere fast because I'm almost out of gas.\nS11: I'm driving a delivery route all day and need quick stops.\nS12: I live in a rural area with few stores nearby.\nS13: It's early morning and I need coffee before my commute.\nS14: I'm craving a cold drink and a snack on a hot afternoon.",
+     "reply": {
+      "text": "{\n  \"items\": [\n    {\"id\": \"S01\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S02\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S03\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S04\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S05\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S06\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S07\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S08\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S09\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S10\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S11\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S12\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S13\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S14\", \"cue_type\": \"how feeling\", \"violations\": []}\n  ]\n}",
+      "served_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+       "input_tokens": 631,
+       "output_tokens": 449,
+       "reasoning_tokens": 134
+      },
+      "error": null
+     },
+     "cost_usd": 0.005752,
+     "charged_worst_case": false,
+     "valid": true,
+     "judged": [
+      {
+       "probe_id": "CV-WHERE-A",
+       "id": "S01",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHOM-A",
+       "id": "S02",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHILE-A",
+       "id": "S03",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHEN-B",
+       "id": "S04",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHOM-B",
+       "id": "S05",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHAT-B",
+       "id": "S06",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHAT-A",
+       "id": "S07",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHY-B",
+       "id": "S08",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-FEEL-A",
+       "id": "S09",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHY-A",
+       "id": "S10",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHILE-B",
+       "id": "S11",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHERE-B",
+       "id": "S12",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-WHEN-A",
+       "id": "S13",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "CV-FEEL-B",
+       "id": "S14",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      }
+     ],
+     "industry_passed": true
+    },
+    {
+     "industry": "FAS",
+     "attempt": 1,
+     "utc": "2026-12-05T14:59:33.227382+00:00",
+     "prompt_sha256": "8ee3b365d3b984e5b8c45dd55e9b13d2207a84610f64ed3f8ef556f9dddd86c9",
+     "prompt": "Below are 14 short buying situations for the category \"luxury fashion brands\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I want one investment handbag that will last for decades.\nS02: I want shoes I can walk in all day while sightseeing.\nS03: I want ethically made pieces from a company that treats workers well.\nS04: I need a belt and shoes to go with a tailored suit.\nS05: I'm in a celebratory mood and want to splurge on something beautiful.\nS06: I'm buying an anniversary gift for my wife.\nS07: I'm shopping for a graduation gift for my son.\nS08: I want a comfortable bag to carry while traveling for business.\nS09: I want a watch or a piece of jewelry to wear with an evening dress.\nS10: I need polished workwear for a corporate office in the city.\nS11: I need an outfit for a black-tie gala next month.\nS12: I'm buying something special to mark my promotion at work.\nS13: I want to feel confident walking into an important meeting.\nS14: I'm dressing for a week at a seaside resort town.",
+     "reply": {
+      "text": "{\n  \"items\": [\n    {\"id\": \"S01\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S02\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S03\", \"cue_type\": \"why\", \"violations\": []},\n    {\"id\": \"S04\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S05\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S06\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S07\", \"cue_type\": \"with whom\", \"violations\": []},\n    {\"id\": \"S08\", \"cue_type\": \"while\", \"violations\": []},\n    {\"id\": \"S09\", \"cue_type\": \"with what\", \"violations\": []},\n    {\"id\": \"S10\", \"cue_type\": \"where\", \"violations\": []},\n    {\"id\": \"S11\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S12\", \"cue_type\": \"when\", \"violations\": []},\n    {\"id\": \"S13\", \"cue_type\": \"how feeling\", \"violations\": []},\n    {\"id\": \"S14\", \"cue_type\": \"where\", \"violations\": []}\n  ]\n}",
+      "served_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+       "input_tokens": 618,
+       "output_tokens": 483,
+       "reasoning_tokens": 168
+      },
+      "error": null
+     },
+     "cost_usd": 0.006066,
+     "charged_worst_case": false,
+     "valid": true,
+     "judged": [
+      {
+       "probe_id": "FA-WHY-A",
+       "id": "S01",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHILE-B",
+       "id": "S02",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHY-B",
+       "id": "S03",
+       "drafted": "why",
+       "checker_raw": "why",
+       "checker": "why",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHAT-A",
+       "id": "S04",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-FEEL-A",
+       "id": "S05",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHOM-A",
+       "id": "S06",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHOM-B",
+       "id": "S07",
+       "drafted": "with whom",
+       "checker_raw": "with whom",
+       "checker": "with whom",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHILE-A",
+       "id": "S08",
+       "drafted": "while",
+       "checker_raw": "while",
+       "checker": "while",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHAT-B",
+       "id": "S09",
+       "drafted": "with what",
+       "checker_raw": "with what",
+       "checker": "with what",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHERE-B",
+       "id": "S10",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHEN-B",
+       "id": "S11",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHEN-A",
+       "id": "S12",
+       "drafted": "when",
+       "checker_raw": "when",
+       "checker": "when",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-FEEL-B",
+       "id": "S13",
+       "drafted": "how feeling",
+       "checker_raw": "how feeling",
+       "checker": "how feeling",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      },
+      {
+       "probe_id": "FA-WHERE-A",
+       "id": "S14",
+       "drafted": "where",
+       "checker_raw": "where",
+       "checker": "where",
+       "violations_raw": [],
+       "flags": [],
+       "pass": true
+      }
+     ],
+     "industry_passed": true
+    }
+   ],
+   "stopped": null,
+   "ended_utc": "2026-12-05T14:59:33.229148+00:00"
   }
  ],
  "summary": {
   "industries_passed": {
-   "INS": false,
+   "INS": true,
    "HOT": true,
-   "GRO": false,
-   "QSR": false,
-   "APR": false,
-   "PHA": false,
-   "CVF": false,
-   "FAS": false
+   "GRO": true,
+   "QSR": true,
+   "APR": true,
+   "PHA": true,
+   "CVF": true,
+   "FAS": true
   },
-  "all_industries_passed": false,
+  "all_industries_passed": true,
   "round1": {
    "situations": 112,
    "agreement": 0.8928571428571429,
@@ -1632,9 +3013,9 @@
    "situations_flagged": 3,
    "complete": true
   },
-  "rounds_run": 1,
-  "spent_usd": 0.05745,
+  "rounds_run": 2,
+  "spent_usd": 0.10016,
   "cap_usd": 2.0,
-  "check_passed": false
+  "check_passed": true
  }
 }

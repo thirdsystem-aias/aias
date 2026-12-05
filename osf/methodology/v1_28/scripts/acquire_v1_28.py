@@ -382,29 +382,37 @@ def test_collect():
                 "per_model": {m: len(v) for m, v in per.items()}, "order_within_model_ok": order_ok,
                 "phase_label": sorted({r["phase"] for r in recs}), "stopped": res["stopped"],
                 "spent_usd": round(res["spent_usd"], 4)}
-    out = {"sockets_blocked": blocked}
+    out = {"sockets_blocked": blocked,
+           "note": "the three model workers run in parallel, so only order-free results are recorded (byte-stable)"}
     clock = lambda: t0          # noqa: E731
     PA, f = fresh("full", fakes())
     out["full_run"] = summary(PA, f, run_collection(PA, specs, sha, f, 1.0, None, clock))
     PA, f = fresh("resume", fakes())
-    first = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, clock, stop_after=500))
+    r1 = run_collection(PA, specs, sha, f, 0.0, None, clock, stop_after=500)
+    n1 = len(read_jsonl(f))
     PA, _ = fresh("resume", fakes())
-    out["resume"] = {"first_pass": first, "after_resume": summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, clock))}
+    s2 = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, clock))
+    out["resume"] = {"first_pass_records": n1, "first_pass_stopped": r1["stopped"],
+                     "after_resume": {k: s2[k] for k in ("records", "answered", "unique_answered", "order_within_model_ok",
+                                                          "stopped")}}
     PA, f = fresh("guard", fakes(out_tokens=MAX_TOKENS))
-    g1 = summary(PA, f, run_collection(PA, specs, sha, f, 2.0, None, clock))
+    g1 = run_collection(PA, specs, sha, f, 2.0, None, clock)
     spent1 = sum(float(r.get("usd_billed") or 0) for r in read_jsonl(f))
     PA, _ = fresh("guard", fakes(out_tokens=MAX_TOKENS))
-    g2 = summary(PA, f, run_collection(PA, specs, sha, f, 2.0 + spent1, "test approval", clock))
-    out["guard_worst_case"] = {"first": g1, "after_approval": g2,
-                               "recorded_spend_plus_start_usd": round(2.0 + sum(float(r.get("usd_billed") or 0)
-                                                                             for r in read_jsonl(f)), 2)}
+    g2 = run_collection(PA, specs, sha, f, 2.0 + spent1, "test approval", clock)
+    total = 2.0 + sum(float(r.get("usd_billed") or 0) for r in read_jsonl(f))
+    out["guard_worst_case"] = {"paused_at_80": str(g1["stopped"]).startswith("PAUSED") and 80.0 <= 2.0 + spent1 < 81.0,
+                               "stopped_at_cap_after_approval": str(g2["stopped"]).startswith("CAP"),
+                               "recorded_spend_plus_start_within_cap": total <= 100.0,
+                               "calls_between": 160 <= len(read_jsonl(f)) <= 170}
     served = {"gemini-4-argon": "gemini-4-argon-lite"}
     PA, f = fresh("served", fakes(served=served))
     run_collection(PA, specs, sha, f, 0.0, None, clock)
     PA, _ = fresh("served", fakes(served=served))
     run_collection(PA, specs, sha, f, 0.0, None, clock)
     PA, _ = fresh("served", fakes(served=served))
-    out["served_id_mismatch"] = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, clock))
+    s3 = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, clock))
+    out["served_id_mismatch"] = {k: s3[k] for k in ("records", "answered", "unique_answered", "stopped")}
     out["served_id_mismatch"]["gemini_answered"] = sum(1 for r in read_jsonl(f) if PA.answered(r)
                                                        and r["model_requested"] == "gemini-4-argon")
     one = (specs[0]["model"], specs[0]["prompt"])
@@ -418,10 +426,11 @@ def test_collect():
         ticks["n"] += 1
         return t0 if ticks["n"] <= 20 else t0 + timedelta(hours=73)
     PA, f = fresh("span", fakes())
-    out["72_hours_after_first_call"] = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None, late))
+    r4 = run_collection(PA, specs, sha, f, 0.0, None, late)
+    out["72_hours_after_first_call"] = {"stopped": r4["stopped"], "records_below_1080": len(read_jsonl(f)) < 1080}
     PA, f = fresh("outside", fakes())
-    out["outside_windows"] = summary(PA, f, run_collection(PA, specs, sha, f, 0.0, None,
-                                                           lambda: datetime(2026, 12, 20, 7, 0, tzinfo=timezone.utc)))
+    r5 = run_collection(PA, specs, sha, f, 0.0, None, lambda: datetime(2026, 12, 20, 7, 0, tzinfo=timezone.utc))
+    out["outside_windows"] = {"stopped": r5["stopped"], "records": len(read_jsonl(f))}
     return out
 
 

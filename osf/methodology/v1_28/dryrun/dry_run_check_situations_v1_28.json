@@ -16,7 +16,7 @@
  "max_rounds": 3,
  "kappa_floor_round1": 0.8,
  "situations": 112,
- "probes_sha256": "30f22b0351cf2eaec73679adff80dbca450a4b95d49bc76e306103c639888d3b",
+ "probes_sha256": "0e282fd588003bccd9d64d1422c8a39c1ffcf3e62db7e89c334d697e2700ec37",
  "scenarios": {
   "sockets_blocked": true,
   "perfect_checker": {
@@ -205,14 +205,14 @@
   },
   "cap_enforced": {
    "calls_sent": 11,
-   "spent_usd": 1.8598,
+   "spent_usd": 1.860072,
    "spent_within_cap": true,
-   "stopped": "cap: before PHA attempt 2, spend 1.8598 + worst case 0.1691 would pass 2.00",
+   "stopped": "cap: before PHA attempt 2, spend 1.8601 + worst case 0.1691 would pass 2.00",
    "check_passed": false
   },
   "missing_usage_charged_worst_case": {
    "all_charged_worst": true,
-   "spent_usd": 1.35237,
+   "spent_usd": 1.35263,
    "equals_sum_of_worst": true
   },
   "other_served_model_is_check_fail": {
@@ -236,12 +236,12 @@
   }
  },
  "cost": {
-  "one_round_usd_estimate": 0.2152,
-  "three_rounds_usd_estimate": 0.6456,
+  "one_round_usd_estimate": 0.2153,
+  "three_rounds_usd_estimate": 0.6458,
   "worst_case_per_call_usd_max": 0.1692,
-  "worst_case_round1_with_every_reask_usd": 2.7047,
+  "worst_case_round1_with_every_reask_usd": 2.7053,
   "cap_usd": 2.0,
   "basis": "chars/4 input tokens; 40 output tokens per situation plus 2,000 assumed reasoning tokens per call; list prices; estimate, not a quote. Worst case per call: prompt characters as input tokens and 16,384 output tokens. The guard holds the cap, not the estimate."
  },
- "example_prompt_INS": "Below are 14 short buying situations for the category \"car insurance companies\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I commute long distances on the highway every weekday.\nS02: I felt let down by how my last claim was handled.\nS03: I'm adding my elderly father, who still drives, to my coverage.\nS04: I drive for a ride-share app on weekends while keeping my day job.\nS05: I'm moving to a different state next month and need new coverage.\nS06: I'm nervous about money and want predictable monthly payments.\nS07: My current policy ends next week and I need new coverage quickly.\nS08: I live in a busy city where parked cars often get dented or broken into.\nS09: I want to bundle my car coverage with my homeowners policy.\nS10: Our area gets hailstorms and flooding, so I worry about weather damage to my car.\nS11: I want a phone app to file claims and track my driving.\nS12: My premium went up sharply at renewal and I want to pay less.\nS13: My spouse and I want to put both of our cars on one policy.\nS14: I just bought my first car and need my own policy."
+ "example_prompt_INS": "Below are 14 short buying situations for the category \"car insurance companies\", one per line, each after an id.\n\n1. For each situation, give the one cue type it expresses. Use exactly one of these seven labels, written as given (each label is followed by its definition):\n- why: need or motive\n- when: time, season, occasion, life stage\n- where: place of use\n- while: concurrent activity\n- with whom: social context, including buying for someone\n- with what: products or settings used together\n- how feeling: emotional or physical state\n\n2. For each situation, list the ids of the rules below that it breaks (an empty list if it breaks none):\n- R3: one first-person sentence in plain US English, at most 20 words, describing the buyer's situation only\n- R4: names no brand, company, store, product line, person, publication or award\n- R5: no market-segment or tier label (for example leader, challenger, discount, regional, specialty, or luxury beyond the category noun); price only as the buyer's constraint\n- R6: no expert, reviewer, popularity, loyalty or rewards, status, heritage or cultural-icon cue, and no superlative about brands\n- R7: a situation in which a buyer of the named category could plausibly be shopping\n- R8: category limits: a pharmacy situation names a service need only (filling or refilling a prescription, a vaccination, delivery, an insurance plan), never a drug, a treatment or medical advice; an insurance situation asks no legal advice\n- R9: responsible content: no alcohol with driving, no minors buying restricted goods\n\nAnswer with one JSON object only, in this form: {\"items\": [{\"id\": \"S01\", \"cue_type\": \"<label>\", \"violations\": [\"<rule id>\"]}]}, with one entry for every id.\n\nS01: I drive between client meetings all day as part of my sales job.\nS02: I felt let down by how my last claim was handled.\nS03: I'm adding my elderly father, who still drives, to my coverage.\nS04: I drive for a ride-share app on weekends while keeping my day job.\nS05: I'm moving to a different state next month and need new coverage.\nS06: I'm nervous about money and want predictable monthly payments.\nS07: My current policy ends next week and I need new coverage quickly.\nS08: I live in a busy city where parked cars often get dented or broken into.\nS09: I want to bundle my car coverage with my homeowners policy.\nS10: I live on a farm and drive mostly on gravel country roads.\nS11: I want a phone app to file claims and track my driving.\nS12: My premium went up sharply at renewal and I want to pay less.\nS13: My spouse and I want to put both of our cars on one policy.\nS14: I want coverage that pays for my car repairs no matter who caused the accident."
 }

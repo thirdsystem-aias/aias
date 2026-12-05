@@ -18,7 +18,7 @@
   "CVF": 135,
   "FAS": 135
  },
- "probes_sha256": "30f22b0351cf2eaec73679adff80dbca450a4b95d49bc76e306103c639888d3b",
+ "probes_sha256": "0e282fd588003bccd9d64d1422c8a39c1ffcf3e62db7e89c334d697e2700ec37",
  "fake_tokens_per_call": {
   "in": 1200,
   "out": 900
@@ -59,6 +59,7 @@
  },
  "collect_wiring_r2b": {
   "sockets_blocked": true,
+  "note": "the three model workers run in parallel, so only order-free results are recorded (byte-stable)",
   "full_run": {
    "records": 1080,
    "answered": 1080,
@@ -76,89 +77,27 @@
    "spent_usd": 18.424
   },
   "resume": {
-   "first_pass": {
-    "records": 500,
-    "answered": 500,
-    "unique_answered": 500,
-    "per_model": {
-     "claude-fable-5-2": 172,
-     "gpt-6-astra": 155,
-     "gemini-4-argon": 173
-    },
-    "order_within_model_ok": true,
-    "phase_label": [
-     "v1.28"
-    ],
-    "stopped": "test: simulated stop",
-    "spent_usd": 7.9596
-   },
+   "first_pass_records": 500,
+   "first_pass_stopped": "test: simulated stop",
    "after_resume": {
     "records": 1080,
     "answered": 1080,
     "unique_answered": 1080,
-    "per_model": {
-     "claude-fable-5-2": 360,
-     "gpt-6-astra": 360,
-     "gemini-4-argon": 360
-    },
     "order_within_model_ok": true,
-    "phase_label": [
-     "v1.28"
-    ],
-    "stopped": null,
-    "spent_usd": 9.4644
+    "stopped": null
    }
   },
   "guard_worst_case": {
-   "first": {
-    "records": 127,
-    "answered": 127,
-    "unique_answered": 127,
-    "per_model": {
-     "claude-fable-5-2": 49,
-     "gpt-6-astra": 42,
-     "gemini-4-argon": 36
-    },
-    "order_within_model_ok": true,
-    "phase_label": [
-     "v1.28"
-    ],
-    "stopped": "PAUSED: recorded spend $80.51 reached $80; ask Pablo, then resume with --approve-past-80",
-    "spent_usd": 80.5067
-   },
-   "after_approval": {
-    "records": 162,
-    "answered": 162,
-    "unique_answered": 162,
-    "per_model": {
-     "claude-fable-5-2": 66,
-     "gpt-6-astra": 46,
-     "gemini-4-argon": 50
-    },
-    "order_within_model_ok": true,
-    "phase_label": [
-     "v1.28"
-    ],
-    "stopped": "CAP: $99.56 spent + $0.00 in flight + $0.82 worst case would pass $100",
-    "spent_usd": 99.5586
-   },
-   "recorded_spend_plus_start_usd": 99.56
+   "paused_at_80": true,
+   "stopped_at_cap_after_approval": true,
+   "recorded_spend_plus_start_within_cap": true,
+   "calls_between": true
   },
   "served_id_mismatch": {
    "records": 1440,
    "answered": 720,
    "unique_answered": 720,
-   "per_model": {
-    "claude-fable-5-2": 360,
-    "gpt-6-astra": 360,
-    "gemini-4-argon": 360
-   },
-   "order_within_model_ok": true,
-   "phase_label": [
-    "v1.28"
-   ],
    "stopped": null,
-   "spent_usd": 0.0,
    "gemini_answered": 0
   },
   "empty_answer_reasked": {
@@ -166,34 +105,12 @@
    "status": "ok"
   },
   "72_hours_after_first_call": {
-   "records": 5,
-   "answered": 5,
-   "unique_answered": 5,
-   "per_model": {
-    "claude-fable-5-2": 5,
-    "gpt-6-astra": 0,
-    "gemini-4-argon": 0
-   },
-   "order_within_model_ok": true,
-   "phase_label": [
-    "v1.28"
-   ],
    "stopped": "window: more than 72 hours after the first call",
-   "spent_usd": 0.088
+   "records_below_1080": true
   },
   "outside_windows": {
-   "records": 0,
-   "answered": 0,
-   "unique_answered": 0,
-   "per_model": {
-    "claude-fable-5-2": 0,
-    "gpt-6-astra": 0,
-    "gemini-4-argon": 0
-   },
-   "order_within_model_ok": true,
-   "phase_label": [],
    "stopped": "window: outside both windows",
-   "spent_usd": 0.0
+   "records": 0
   }
  }
 }
