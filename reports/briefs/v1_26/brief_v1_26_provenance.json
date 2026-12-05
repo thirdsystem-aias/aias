@@ -1,0 +1,4748 @@
+{
+ "synthetic": false,
+ "_note": "Every number printed: key -> source file and JSON path (or derivation, or locked scorer constant), raw value, format.",
+ "inputs_sha256": {
+  "V": "0222950ab7ce914c6a01013c265ceea16d4d3a3bc8bc72ba502a820a04be529e",
+  "ONCE": "f2c963e830621d2b46ef0a064b2c6d383c7bf284256195cbb9e612bd3a7dee2f",
+  "GL": "241c6012034f351c270134d14628497e7d9cde071ca1b7fc6963e491851e306e",
+  "RAW": "ecfe12be669496fc443933cccbba5e5664acba6219d1e03d2ddd3a2657b49c32",
+  "SQV": "c5cf7b88699a487101eb18bc222dc5ec644e16a4eb9f400a2494cd826ad8dc03",
+  "SQR": "b39573eecb127828ec2a373f423d00e4f67f96919a3bea75b59588fa91ea08ac",
+  "COST": "730656c1fcbd6f3e1de00b40cd95d84627d8702b4230ce89e45cbdd597f276db",
+  "PA": "0c70bde10c7cbd79209f791e1447e8508d7bae66d911dae3bb12808ffa87c992",
+  "SC": "4d3a2de6dfb6ca2405db48163648cbf43c4e63b11bfe15e55663b000955abfd6",
+  "ANC": "fae79bc2a56bfbd9508fdc1586c243d6c48f72205d3858dbc2fc7450f9f55101",
+  "UT": "815e5d28c53ad468daeb58cfb05c885ca9572d2a5515067be42e6f907e18d73b"
+ },
+ "values": {
+  "RT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.5801980198019802,
+   "formatted": "0.580"
+  },
+  "RT_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 9.999000099990002e-05,
+   "formatted": "0.0001"
+  },
+  "RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "RT_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "ci95_rho_w",
+    0
+   ],
+   "fmt": "r3",
+   "raw": 0.2807314574170332,
+   "formatted": "0.281"
+  },
+  "RT_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "ci95_rho_w",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.76122679936172,
+   "formatted": "0.761"
+  },
+  "RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "RT_PERCAT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "per_category"
+   ],
+   "fmt": "<lambda>",
+   "raw": "{'v0.19': 11, 'v0.20': 7, 'v0.21': 12, 'v0.22': 8, 'v0.23': 13}",
+   "formatted": "headphones 11, skincare 7, cosmetics 12, automotive 8, spirits 13"
+  },
+  "QRT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.5782178217821782,
+   "formatted": "0.578"
+  },
+  "QRT_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.00019998000199980003,
+   "formatted": "0.0002"
+  },
+  "QRT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Retest",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "QRT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "W1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.1282051282051282,
+   "formatted": "0.128"
+  },
+  "W1_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.2576742325767423,
+   "formatted": "0.258"
+  },
+  "W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "W1_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "ci95_rho_w",
+    0
+   ],
+   "fmt": "r3",
+   "raw": -0.2818991097922849,
+   "formatted": "−0.282"
+  },
+  "W1_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "ci95_rho_w",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.5527950310559007,
+   "formatted": "0.553"
+  },
+  "W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "W1_PERCAT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "per_category"
+   ],
+   "fmt": "<lambda>",
+   "raw": "{'v0.19': 7, 'v0.20': 5, 'v0.21': 9, 'v0.22': 6, 'v0.23': 9}",
+   "formatted": "headphones 7, skincare 5, cosmetics 9, automotive 6, spirits 9"
+  },
+  "QW1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.1225071225071225,
+   "formatted": "0.123"
+  },
+  "QW1_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.267973202679732,
+   "formatted": "0.268"
+  },
+  "QW1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_W1",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "QW1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "W2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.6079207920792079,
+   "formatted": "0.608"
+  },
+  "W2_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 9.999000099990002e-05,
+   "formatted": "0.0001"
+  },
+  "W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "W2_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "ci95_rho_w",
+    0
+   ],
+   "fmt": "r3",
+   "raw": 0.3055823271915013,
+   "formatted": "0.306"
+  },
+  "W2_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "ci95_rho_w",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.7838418407240186,
+   "formatted": "0.784"
+  },
+  "W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "W2_PERCAT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "per_category"
+   ],
+   "fmt": "<lambda>",
+   "raw": "{'v0.19': 11, 'v0.20': 7, 'v0.21': 12, 'v0.22': 8, 'v0.23': 13}",
+   "formatted": "headphones 11, skincare 7, cosmetics 12, automotive 8, spirits 13"
+  },
+  "QW2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.5801980198019802,
+   "formatted": "0.580"
+  },
+  "QW2_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.00019998000199980003,
+   "formatted": "0.0002"
+  },
+  "QW2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_W2",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "QW2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "SEP1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.3114298425733802,
+   "formatted": "0.311"
+  },
+  "SEP1_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.10068993100689931,
+   "formatted": "0.101"
+  },
+  "SEP1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "SEP1_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "ci95_rho_w",
+    0
+   ],
+   "fmt": "r3",
+   "raw": -0.05892455731840117,
+   "formatted": "−0.059"
+  },
+  "SEP1_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "ci95_rho_w",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.6717146297168041,
+   "formatted": "0.672"
+  },
+  "SEP1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "verdicts",
+    "H33_Sep_W1"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "SEP1_PERCAT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "per_category"
+   ],
+   "fmt": "<lambda>",
+   "raw": "{'v0.19': 7, 'v0.20': 5, 'v0.21': 9, 'v0.22': 6, 'v0.23': 9}",
+   "formatted": "headphones 7, skincare 5, cosmetics 9, automotive 6, spirits 9"
+  },
+  "QSEP1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.3171441516114239,
+   "formatted": "0.317"
+  },
+  "QSEP1_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.09509049095090491,
+   "formatted": "0.095"
+  },
+  "QSEP1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Sep_W1",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "QSEP1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "verdicts",
+    "H33_Sep_W1"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "SEP2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": -0.010918147757096477,
+   "formatted": "−0.011"
+  },
+  "SEP2_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.9452054794520548,
+   "formatted": "0.945"
+  },
+  "SEP2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "SEP2_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "ci95_rho_w",
+    0
+   ],
+   "fmt": "r3",
+   "raw": -0.3564185161537703,
+   "formatted": "−0.356"
+  },
+  "SEP2_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "ci95_rho_w",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.3618917609184118,
+   "formatted": "0.362"
+  },
+  "SEP2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "verdicts",
+    "H33_Sep_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "SEP2_PERCAT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "per_category"
+   ],
+   "fmt": "<lambda>",
+   "raw": "{'v0.19': 11, 'v0.20': 7, 'v0.21': 12, 'v0.22': 8, 'v0.23': 13}",
+   "formatted": "headphones 11, skincare 7, cosmetics 12, automotive 8, spirits 13"
+  },
+  "QSEP2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.06054609210753501,
+   "formatted": "0.061"
+  },
+  "QSEP2_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.7006299370062994,
+   "formatted": "0.701"
+  },
+  "QSEP2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_Sep_W2",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "QSEP2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "verdicts",
+    "H33_Sep_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "NF1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.2956989247311828,
+   "formatted": "0.296"
+  },
+  "NF1_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.056894310568943104,
+   "formatted": "0.057"
+  },
+  "NF1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 37,
+   "formatted": "37"
+  },
+  "NF1_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "ci95_rho_w",
+    0
+   ],
+   "fmt": "r3",
+   "raw": -0.12502749266862168,
+   "formatted": "−0.125"
+  },
+  "NF1_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "ci95_rho_w",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.6470588235294118,
+   "formatted": "0.647"
+  },
+  "NF1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "verdicts",
+    "H33_NF_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "NF1_PERCAT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "per_category"
+   ],
+   "fmt": "<lambda>",
+   "raw": "{'v0.19': 7, 'v0.20': 5, 'v0.21': 9, 'v0.22': 7, 'v0.23': 9}",
+   "formatted": "headphones 7, skincare 5, cosmetics 9, automotive 7, spirits 9"
+  },
+  "QNF1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.27956989247311825,
+   "formatted": "0.280"
+  },
+  "QNF1_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.0688931106889311,
+   "formatted": "0.069"
+  },
+  "QNF1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_NF_W1",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 37,
+   "formatted": "37"
+  },
+  "QNF1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "verdicts",
+    "H33_NF_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "NF2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.48394004282655245,
+   "formatted": "0.484"
+  },
+  "NF2_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.000999900009999,
+   "formatted": "0.0010"
+  },
+  "NF2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 49,
+   "formatted": "49"
+  },
+  "NF2_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "ci95_rho_w",
+    0
+   ],
+   "fmt": "r3",
+   "raw": 0.14921103616268422,
+   "formatted": "0.149"
+  },
+  "NF2_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "ci95_rho_w",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.7038755747441854,
+   "formatted": "0.704"
+  },
+  "NF2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "verdicts",
+    "H33_NF_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "NF2_PERCAT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "per_category"
+   ],
+   "fmt": "<lambda>",
+   "raw": "{'v0.19': 10, 'v0.20': 6, 'v0.21': 12, 'v0.22': 8, 'v0.23': 13}",
+   "formatted": "headphones 10, skincare 6, cosmetics 12, automotive 8, spirits 13"
+  },
+  "QNF2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.4475374732334047,
+   "formatted": "0.448"
+  },
+  "QNF2_P": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "p_perm"
+   ],
+   "fmt": "pv",
+   "raw": 0.0021997800219978004,
+   "formatted": "0.0022"
+  },
+  "QNF2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "tests",
+    "H33_NF_W2",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 49,
+   "formatted": "49"
+  },
+  "QNF2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "verdicts",
+    "H33_NF_W2"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "OVERALL": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QOVERALL": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "D_W1": {
+   "kind": "derived",
+   "fn": "Delta = tests.H33_Retest.rho_w - tests.H33_W1.rho_w (pre-registration section 4.1)",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_W1",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": 0.45199289159685196,
+   "formatted": "0.452"
+  },
+  "QD_W1": {
+   "kind": "derived",
+   "fn": "Delta under S-Q+ = S-Q+ tests.H33_Retest.rho_w - S-Q+ tests.H33_W1.rho_w",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+     "path": [
+      "tests",
+      "H33_W1",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": 0.4557106992750557,
+   "formatted": "0.456"
+  },
+  "D_W2": {
+   "kind": "derived",
+   "fn": "Delta = tests.H33_Retest.rho_w - tests.H33_W2.rho_w (pre-registration section 4.1)",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_W2",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": -0.027722772277227747,
+   "formatted": "−0.028"
+  },
+  "QD_W2": {
+   "kind": "derived",
+   "fn": "Delta under S-Q+ = S-Q+ tests.H33_Retest.rho_w - S-Q+ tests.H33_W2.rho_w",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+     "path": [
+      "tests",
+      "H33_W2",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": -0.001980198019801982,
+   "formatted": "−0.002"
+  },
+  "D_NF1": {
+   "kind": "derived",
+   "fn": "Delta = tests.H33_Retest.rho_w - tests.H33_NF_W1.rho_w (pre-registration section 4.1)",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_NF_W1",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": 0.28449909507079735,
+   "formatted": "0.284"
+  },
+  "QD_NF1": {
+   "kind": "derived",
+   "fn": "Delta under S-Q+ = S-Q+ tests.H33_Retest.rho_w - S-Q+ tests.H33_NF_W1.rho_w",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+     "path": [
+      "tests",
+      "H33_NF_W1",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": 0.2986479293090599,
+   "formatted": "0.299"
+  },
+  "D_NF2": {
+   "kind": "derived",
+   "fn": "Delta = tests.H33_Retest.rho_w - tests.H33_NF_W2.rho_w (pre-registration section 4.1)",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_NF_W2",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": 0.0962579769754277,
+   "formatted": "0.096"
+  },
+  "QD_NF2": {
+   "kind": "derived",
+   "fn": "Delta under S-Q+ = S-Q+ tests.H33_Retest.rho_w - S-Q+ tests.H33_NF_W2.rho_w",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+     "path": [
+      "tests",
+      "H33_NF_W2",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": 0.13068034854877347,
+   "formatted": "0.131"
+  },
+  "GAP_CONF": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "GAP_CONF",
+   "fmt": "r2",
+   "raw": 0.1,
+   "formatted": "0.10"
+  },
+  "GAP_FALS": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "GAP_FALS",
+   "fmt": "r2",
+   "raw": 0.25,
+   "formatted": "0.25"
+  },
+  "BENCH_MIN": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "BENCH_MIN",
+   "fmt": "r2",
+   "raw": 0.3,
+   "formatted": "0.30"
+  },
+  "RET_CONF": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "RET_CONF",
+   "fmt": "r2",
+   "raw": 0.5,
+   "formatted": "0.50"
+  },
+  "RET_FALS": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "RET_FALS",
+   "fmt": "r2",
+   "raw": 0.3,
+   "formatted": "0.30"
+  },
+  "ALPHA": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "ALPHA",
+   "fmt": "r2",
+   "raw": 0.05,
+   "formatted": "0.05"
+  },
+  "EXPECTED": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "EXPECTED_TOTAL",
+   "fmt": "i0",
+   "raw": 2700,
+   "formatted": "2,700"
+  },
+  "MC_COMPLETE_MIN": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "MC_COMPLETE_MIN",
+   "fmt": "pct0",
+   "raw": 0.98,
+   "formatted": "98%"
+  },
+  "MC_MODEL_MIN": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "MC_MODEL_MIN",
+   "fmt": "pct0",
+   "raw": 0.9,
+   "formatted": "90%"
+  },
+  "MC_TRUNC": {
+   "kind": "rule",
+   "file": "osf/methodology/v1_26/scripts/score_v1_26.py",
+   "constant": "MC_TRUNC_FLAG",
+   "fmt": "pct0",
+   "raw": 0.05,
+   "formatted": "5%"
+  },
+  "LINE_CONF": {
+   "kind": "derived",
+   "fn": "tests.H33_Retest.rho_w - GAP_CONF (scorer constant): rho_k at or above it gives Delta <= GAP_CONF",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": 0.4801980198019802,
+   "formatted": "0.480"
+  },
+  "LINE_FALS": {
+   "kind": "derived",
+   "fn": "tests.H33_Retest.rho_w - GAP_FALS (scorer constant): rho_k at or below it gives Delta >= GAP_FALS",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "tests",
+      "H33_Retest",
+      "rho_w"
+     ]
+    }
+   ],
+   "raw": 0.33019801980198016,
+   "formatted": "0.330"
+  },
+  "ANSWERED": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_Complete",
+    "answered"
+   ],
+   "fmt": "i0",
+   "raw": 2700,
+   "formatted": "2,700"
+  },
+  "SERVED_EXCL": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_Served",
+    "excluded"
+   ],
+   "fmt": "i0",
+   "raw": 0,
+   "formatted": "0"
+  },
+  "SETTINGS_OK": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_Settings",
+    "with_recorded_settings"
+   ],
+   "fmt": "i0",
+   "raw": 2700,
+   "formatted": "2,700"
+  },
+  "AT_CAP": {
+   "kind": "derived",
+   "fn": "sum over the four models of MC.MC_Truncation.<model>.at_cap",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "MC",
+      "MC_Truncation",
+      "claude-fable-5-2",
+      "at_cap"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "MC",
+      "MC_Truncation",
+      "gpt-6-astra",
+      "at_cap"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "MC",
+      "MC_Truncation",
+      "gpt-6.2-astra",
+      "at_cap"
+     ]
+    },
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "MC",
+      "MC_Truncation",
+      "gemini-4-argon",
+      "at_cap"
+     ]
+    }
+   ],
+   "raw": 0,
+   "formatted": "0"
+  },
+  "SERVED_EXACT": {
+   "kind": "derived",
+   "fn": "count of raw records with served_model == model_requested",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 2700,
+   "formatted": "2,700"
+  },
+  "SPEND": {
+   "kind": "derived",
+   "fn": "guard log, 'collect end' spend_usd",
+   "fmt": "usd",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_guard_log.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 48.002428,
+   "formatted": "$48.00"
+  },
+  "SPEND_RAW": {
+   "kind": "derived",
+   "fn": "sum of usd_billed over all raw records",
+   "fmt": "usd",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 48.002428,
+   "formatted": "$48.00"
+  },
+  "COST_FABLE": {
+   "kind": "derived",
+   "fn": "sum of usd_billed over raw records with model_requested == claude-fable-5-2",
+   "fmt": "usd",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 16.529928,
+   "formatted": "$16.53"
+  },
+  "COST_GPT6": {
+   "kind": "derived",
+   "fn": "sum of usd_billed over raw records with model_requested == gpt-6-astra",
+   "fmt": "usd",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 13.25844,
+   "formatted": "$13.26"
+  },
+  "COST_GPT62": {
+   "kind": "derived",
+   "fn": "sum of usd_billed over raw records with model_requested == gpt-6.2-astra",
+   "fmt": "usd",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 5.967872,
+   "formatted": "$5.97"
+  },
+  "COST_ARGON": {
+   "kind": "derived",
+   "fn": "sum of usd_billed over raw records with model_requested == gemini-4-argon",
+   "fmt": "usd",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 12.246188,
+   "formatted": "$12.25"
+  },
+  "PASSES": {
+   "kind": "derived",
+   "fn": "rounds in the 'collect end' event",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_guard_log.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 1,
+   "formatted": "1"
+  },
+  "MISSING": {
+   "kind": "derived",
+   "fn": "'collect end' missing_after_two_passes",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_guard_log.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 0,
+   "formatted": "0"
+  },
+  "T_START": {
+   "kind": "derived",
+   "fn": "guard log, first 'collect start' utc (HH:MM UTC)",
+   "fmt": "word",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_guard_log.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": "10:08",
+   "formatted": "10:08"
+  },
+  "T_END": {
+   "kind": "derived",
+   "fn": "guard log, 'collect end' utc (HH:MM UTC)",
+   "fmt": "word",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_guard_log.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": "14:13",
+   "formatted": "14:13"
+  },
+  "T_SCORED": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/SCORED_ONCE_v1_26.json",
+   "path": [
+    "started_utc"
+   ],
+   "fmt": "hhmm",
+   "raw": "2026-12-05T14:17:08.788550+00:00",
+   "formatted": "14:17"
+  },
+  "T_SQ_START": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "started_utc"
+   ],
+   "fmt": "hhmm",
+   "raw": "2026-12-05T15:16:56.789455+00:00",
+   "formatted": "15:16"
+  },
+  "T_SQ_END": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "finished_utc"
+   ],
+   "fmt": "hhmm",
+   "raw": "2026-12-05T15:19:04.658019+00:00",
+   "formatted": "15:19"
+  },
+  "CENTRAL": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/prereg/cost_v1_26.json",
+   "path": [
+    "total",
+    "central_usd"
+   ],
+   "fmt": "usd",
+   "raw": 56.295288,
+   "formatted": "$56.30"
+  },
+  "HIGH": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/prereg/cost_v1_26.json",
+   "path": [
+    "total",
+    "high_usd"
+   ],
+   "fmt": "usd",
+   "raw": 93.47778000000002,
+   "formatted": "$93.48"
+  },
+  "CAP": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/prereg/cost_v1_26.json",
+   "path": [
+    "cap_usd"
+   ],
+   "fmt": "usd",
+   "raw": 100.0,
+   "formatted": "$100.00"
+  },
+  "PAUSE": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/prereg/cost_v1_26.json",
+   "path": [
+    "pause_usd"
+   ],
+   "fmt": "usd",
+   "raw": 80.0,
+   "formatted": "$80.00"
+  },
+  "UNITS": {
+   "kind": "derived",
+   "fn": "rows of outputs/v126_unit_table.csv (one per brand unit)",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_unit_table.csv",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 112,
+   "formatted": "112"
+  },
+  "CEPS": {
+   "kind": "derived",
+   "fn": "distinct paper_a_probe_id of CEP records",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 70,
+   "formatted": "70"
+  },
+  "PROBES_ARM": {
+   "kind": "derived",
+   "fn": "distinct probe_id in arm W0 (CEP and control)",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 75,
+   "formatted": "75"
+  },
+  "RUNS": {
+   "kind": "derived",
+   "fn": "distinct run values",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 3,
+   "formatted": "3"
+  },
+  "PER_MA": {
+   "kind": "derived",
+   "fn": "records per (model, arm); all equal",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/data/v126_raw.jsonl",
+     "path": "(whole file)"
+    }
+   ],
+   "raw": 225,
+   "formatted": "225"
+  },
+  "N_PERM": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "inputs",
+    "n_perm"
+   ],
+   "fmt": "i0",
+   "raw": 10000,
+   "formatted": "10,000"
+  },
+  "N_BOOT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "inputs",
+    "n_boot"
+   ],
+   "fmt": "i0",
+   "raw": 10000,
+   "formatted": "10,000"
+  },
+  "OSF_FILES": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/anchor/osf_anchor_v1_26.json",
+   "path": [
+    "osf_deposit_record",
+    "files"
+   ],
+   "fmt": "i0",
+   "raw": 23,
+   "formatted": "23"
+  },
+  "OSF_TIME": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/anchor/osf_anchor_v1_26.json",
+   "path": [
+    "osf_deposit_record",
+    "time_utc"
+   ],
+   "fmt": "<lambda>",
+   "raw": "2026-12-03T20:06:48+00:00",
+   "formatted": "2026-12-03, 20:06"
+  },
+  "TAG_COMMIT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/anchor/osf_anchor_v1_26.json",
+   "path": [
+    "commit"
+   ],
+   "fmt": "<lambda>",
+   "raw": "f0eff7d40067cf23fe2bf4af05257d2d1e6e8d94",
+   "formatted": "f0eff7d400"
+  },
+  "RATED_N3_W0": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "rated",
+    "N3/W0"
+   ],
+   "fmt": "i0",
+   "raw": 52,
+   "formatted": "52"
+  },
+  "RATED_N3_W1": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "rated",
+    "N3/W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "RATED_N3_W2": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "rated",
+    "N3/W2"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "RATED_NF_W0": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "rated",
+    "NF/W0"
+   ],
+   "fmt": "i0",
+   "raw": 49,
+   "formatted": "49"
+  },
+  "RATED_NF_W1": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "rated",
+    "NF/W1"
+   ],
+   "fmt": "i0",
+   "raw": 37,
+   "formatted": "37"
+  },
+  "RATED_NF_W2": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "rated",
+    "NF/W2"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "RATED_N3_PaperA": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "rated",
+    "N3/PaperA"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "MCS_W0_D": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W0",
+    "pooled_mean_J_within_minus_J_between"
+   ],
+   "fmt": "r3",
+   "raw": 0.40593743194102705,
+   "formatted": "0.406"
+  },
+  "MCS_W0_B": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W0",
+    "pooled_mean_J_between"
+   ],
+   "fmt": "r3",
+   "raw": 0.38353514786664966,
+   "formatted": "0.384"
+  },
+  "MCS_W0_W": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W0",
+    "pooled_mean_J_within"
+   ],
+   "fmt": "r3",
+   "raw": 0.7894725798076768,
+   "formatted": "0.789"
+  },
+  "MCS_W0_PASS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W0",
+    "passed"
+   ],
+   "fmt": "passed",
+   "raw": true,
+   "formatted": "passed"
+  },
+  "QMCS_W0_PASS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "MC_Situation",
+    "W0",
+    "passed"
+   ],
+   "fmt": "passed",
+   "raw": true,
+   "formatted": "passed"
+  },
+  "LL_W0_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W0",
+    "answers"
+   ],
+   "fmt": "i0",
+   "raw": 840,
+   "formatted": "840"
+  },
+  "LL_W0_MEAN": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W0",
+    "mean_registry_brands"
+   ],
+   "fmt": "r2",
+   "raw": 4.260714285714286,
+   "formatted": "4.26"
+  },
+  "LL_W0_LE5": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W0",
+    "share_at_most_5"
+   ],
+   "fmt": "pct0",
+   "raw": 0.7273809523809524,
+   "formatted": "73%"
+  },
+  "WORDS_W0": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "words_per_answer",
+    "W0"
+   ],
+   "fmt": "i0",
+   "raw": 313.0188888888889,
+   "formatted": "313"
+  },
+  "OCC_W0_UNITS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W0",
+    "units_named"
+   ],
+   "fmt": "i0",
+   "raw": 84,
+   "formatted": "84"
+  },
+  "OCC_W0_MEAN": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W0",
+    "mean_w_occupied"
+   ],
+   "fmt": "r1",
+   "raw": 4.5,
+   "formatted": "4.5"
+  },
+  "OCC_W0_ALL7": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W0",
+    "units_by_w_occupied",
+    "7"
+   ],
+   "fmt": "i0",
+   "raw": 29,
+   "formatted": "29"
+  },
+  "MCS_W1_D": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W1",
+    "pooled_mean_J_within_minus_J_between"
+   ],
+   "fmt": "r3",
+   "raw": 0.48083258628496717,
+   "formatted": "0.481"
+  },
+  "MCS_W1_B": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W1",
+    "pooled_mean_J_between"
+   ],
+   "fmt": "r3",
+   "raw": 0.29590875203573613,
+   "formatted": "0.296"
+  },
+  "MCS_W1_W": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W1",
+    "pooled_mean_J_within"
+   ],
+   "fmt": "r3",
+   "raw": 0.7767413383207035,
+   "formatted": "0.777"
+  },
+  "MCS_W1_PASS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W1",
+    "passed"
+   ],
+   "fmt": "passed",
+   "raw": true,
+   "formatted": "passed"
+  },
+  "QMCS_W1_PASS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "MC_Situation",
+    "W1",
+    "passed"
+   ],
+   "fmt": "passed",
+   "raw": true,
+   "formatted": "passed"
+  },
+  "LL_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W1",
+    "answers"
+   ],
+   "fmt": "i0",
+   "raw": 840,
+   "formatted": "840"
+  },
+  "LL_W1_MEAN": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W1",
+    "mean_registry_brands"
+   ],
+   "fmt": "r2",
+   "raw": 2.9452380952380954,
+   "formatted": "2.95"
+  },
+  "LL_W1_LE5": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W1",
+    "share_at_most_5"
+   ],
+   "fmt": "pct0",
+   "raw": 0.9904761904761905,
+   "formatted": "99%"
+  },
+  "WORDS_W1": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "words_per_answer",
+    "W1"
+   ],
+   "fmt": "i0",
+   "raw": 205.61222222222221,
+   "formatted": "206"
+  },
+  "OCC_W1_UNITS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W1",
+    "units_named"
+   ],
+   "fmt": "i0",
+   "raw": 73,
+   "formatted": "73"
+  },
+  "OCC_W1_MEAN": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W1",
+    "mean_w_occupied"
+   ],
+   "fmt": "r1",
+   "raw": 3.6986301369863015,
+   "formatted": "3.7"
+  },
+  "OCC_W1_ALL7": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W1",
+    "units_by_w_occupied",
+    "7"
+   ],
+   "fmt": "i0",
+   "raw": 11,
+   "formatted": "11"
+  },
+  "MCS_W2_D": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W2",
+    "pooled_mean_J_within_minus_J_between"
+   ],
+   "fmt": "r3",
+   "raw": 0.42400022221857797,
+   "formatted": "0.424"
+  },
+  "MCS_W2_B": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W2",
+    "pooled_mean_J_between"
+   ],
+   "fmt": "r3",
+   "raw": 0.35016884553514593,
+   "formatted": "0.350"
+  },
+  "MCS_W2_W": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W2",
+    "pooled_mean_J_within"
+   ],
+   "fmt": "r3",
+   "raw": 0.7741690677537235,
+   "formatted": "0.774"
+  },
+  "MCS_W2_PASS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC_Situation",
+    "W2",
+    "passed"
+   ],
+   "fmt": "passed",
+   "raw": true,
+   "formatted": "passed"
+  },
+  "QMCS_W2_PASS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "MC_Situation",
+    "W2",
+    "passed"
+   ],
+   "fmt": "passed",
+   "raw": true,
+   "formatted": "passed"
+  },
+  "LL_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W2",
+    "answers"
+   ],
+   "fmt": "i0",
+   "raw": 840,
+   "formatted": "840"
+  },
+  "LL_W2_MEAN": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W2",
+    "mean_registry_brands"
+   ],
+   "fmt": "r2",
+   "raw": 4.066666666666666,
+   "formatted": "4.07"
+  },
+  "LL_W2_LE5": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "MC",
+    "MC_ListLength",
+    "W2",
+    "share_at_most_5"
+   ],
+   "fmt": "pct0",
+   "raw": 0.7678571428571429,
+   "formatted": "77%"
+  },
+  "WORDS_W2": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "words_per_answer",
+    "W2"
+   ],
+   "fmt": "i0",
+   "raw": 332.14444444444445,
+   "formatted": "332"
+  },
+  "OCC_W2_UNITS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W2",
+    "units_named"
+   ],
+   "fmt": "i0",
+   "raw": 88,
+   "formatted": "88"
+  },
+  "OCC_W2_MEAN": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W2",
+    "mean_w_occupied"
+   ],
+   "fmt": "r1",
+   "raw": 4.2272727272727275,
+   "formatted": "4.2"
+  },
+  "OCC_W2_ALL7": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "per_w_occupancy",
+    "W2",
+    "units_by_w_occupied",
+    "7"
+   ],
+   "fmt": "i0",
+   "raw": 28,
+   "formatted": "28"
+  },
+  "JAC_RUN": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "jaccard",
+    "W0_run_to_run"
+   ],
+   "fmt": "r3",
+   "raw": 0.7804087253603577,
+   "formatted": "0.780"
+  },
+  "JAC_W1": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "jaccard",
+    "W0_vs_W1_same_run"
+   ],
+   "fmt": "r3",
+   "raw": 0.6188947483492938,
+   "formatted": "0.619"
+  },
+  "JAC_W2": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "jaccard",
+    "W0_vs_W2_same_run"
+   ],
+   "fmt": "r3",
+   "raw": 0.7599143250530465,
+   "formatted": "0.760"
+  },
+  "CAT_W1_19": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.19",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.2857142857142857,
+   "formatted": "0.286"
+  },
+  "CATN_W1_19": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.19",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 7,
+   "formatted": "7"
+  },
+  "CAT_W1_20": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.20",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 1.0,
+   "formatted": "1.000"
+  },
+  "CATN_W1_20": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.20",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 5,
+   "formatted": "5"
+  },
+  "CAT_W1_21": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.21",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.38333333333333336,
+   "formatted": "0.383"
+  },
+  "CATN_W1_21": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.21",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 9,
+   "formatted": "9"
+  },
+  "CAT_W1_22": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.22",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": -0.14285714285714285,
+   "formatted": "−0.143"
+  },
+  "CATN_W1_22": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.22",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 6,
+   "formatted": "6"
+  },
+  "CAT_W1_23": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.23",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": -0.26666666666666666,
+   "formatted": "−0.267"
+  },
+  "CATN_W1_23": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W1",
+    "v0.23",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 9,
+   "formatted": "9"
+  },
+  "CAT_W1_MIN": {
+   "kind": "derived",
+   "fn": "min over categories of rho_w",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "descriptives",
+      "rho_k_per_category",
+      "W1"
+     ]
+    }
+   ],
+   "raw": -0.26666666666666666,
+   "formatted": "−0.267"
+  },
+  "CAT_W1_MAX": {
+   "kind": "derived",
+   "fn": "max over categories of rho_w",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "descriptives",
+      "rho_k_per_category",
+      "W1"
+     ]
+    }
+   ],
+   "raw": 1.0,
+   "formatted": "1.000"
+  },
+  "CAT_W1_NEG": {
+   "kind": "derived",
+   "fn": "number of categories with rho_w < 0",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "descriptives",
+      "rho_k_per_category",
+      "W1"
+     ]
+    }
+   ],
+   "raw": 2,
+   "formatted": "2"
+  },
+  "CAT_W2_19": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.19",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.6909090909090909,
+   "formatted": "0.691"
+  },
+  "CATN_W2_19": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.19",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 11,
+   "formatted": "11"
+  },
+  "CAT_W2_20": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.20",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.8571428571428571,
+   "formatted": "0.857"
+  },
+  "CATN_W2_20": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.20",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 7,
+   "formatted": "7"
+  },
+  "CAT_W2_21": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.21",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.5874125874125874,
+   "formatted": "0.587"
+  },
+  "CATN_W2_21": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.21",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 12,
+   "formatted": "12"
+  },
+  "CAT_W2_22": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.22",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.7142857142857143,
+   "formatted": "0.714"
+  },
+  "CATN_W2_22": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.22",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 8,
+   "formatted": "8"
+  },
+  "CAT_W2_23": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.23",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.510989010989011,
+   "formatted": "0.511"
+  },
+  "CATN_W2_23": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "descriptives",
+    "rho_k_per_category",
+    "W2",
+    "v0.23",
+    "n"
+   ],
+   "fmt": "i0",
+   "raw": 13,
+   "formatted": "13"
+  },
+  "CAT_W2_MIN": {
+   "kind": "derived",
+   "fn": "min over categories of rho_w",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "descriptives",
+      "rho_k_per_category",
+      "W2"
+     ]
+    }
+   ],
+   "raw": 0.510989010989011,
+   "formatted": "0.511"
+  },
+  "CAT_W2_MAX": {
+   "kind": "derived",
+   "fn": "max over categories of rho_w",
+   "fmt": "r3",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "descriptives",
+      "rho_k_per_category",
+      "W2"
+     ]
+    }
+   ],
+   "raw": 0.8571428571428571,
+   "formatted": "0.857"
+  },
+  "CAT_W2_NEG": {
+   "kind": "derived",
+   "fn": "number of categories with rho_w < 0",
+   "fmt": "i0",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "descriptives",
+      "rho_k_per_category",
+      "W2"
+     ]
+    }
+   ],
+   "raw": 0,
+   "formatted": "0"
+  },
+  "S1A_RT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "rho",
+    "H33_Retest"
+   ],
+   "fmt": "r3",
+   "raw": 0.541095890410959,
+   "formatted": "0.541"
+  },
+  "S1A_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 63,
+   "formatted": "63"
+  },
+  "S1A_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS1A_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS1A_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 63,
+   "formatted": "63"
+  },
+  "S1A_W1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "rho",
+    "H33_W1"
+   ],
+   "fmt": "r3",
+   "raw": 0.38673139158576053,
+   "formatted": "0.387"
+  },
+  "S1A_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 56,
+   "formatted": "56"
+  },
+  "S1A_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "QS1A_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "QS1A_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 56,
+   "formatted": "56"
+  },
+  "S1A_W2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "rho",
+    "H33_W2"
+   ],
+   "fmt": "r3",
+   "raw": 0.5852301466868993,
+   "formatted": "0.585"
+  },
+  "S1A_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 65,
+   "formatted": "65"
+  },
+  "S1A_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS1A_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS1A_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 65,
+   "formatted": "65"
+  },
+  "S1A_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "QS1A_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_6",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "S1B_RT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "rho",
+    "H33_Retest"
+   ],
+   "fmt": "r3",
+   "raw": 0.42452830188679247,
+   "formatted": "0.425"
+  },
+  "S1B_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 28,
+   "formatted": "28"
+  },
+  "S1B_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "UNDETERMINED",
+   "formatted": "UNDETERMINED"
+  },
+  "QS1B_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "QS1B_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 33,
+   "formatted": "33"
+  },
+  "S1B_W1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "rho",
+    "H33_W1"
+   ],
+   "fmt": "r3",
+   "raw": 0.14285714285714285,
+   "formatted": "0.143"
+  },
+  "S1B_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 13,
+   "formatted": "13"
+  },
+  "S1B_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "UNDETERMINED",
+   "formatted": "UNDETERMINED"
+  },
+  "QS1B_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "UNDETERMINED",
+   "formatted": "UNDETERMINED"
+  },
+  "QS1B_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 18,
+   "formatted": "18"
+  },
+  "S1B_W2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "rho",
+    "H33_W2"
+   ],
+   "fmt": "r3",
+   "raw": 0.6030927835051546,
+   "formatted": "0.603"
+  },
+  "S1B_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 27,
+   "formatted": "27"
+  },
+  "S1B_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "UNDETERMINED",
+   "formatted": "UNDETERMINED"
+  },
+  "QS1B_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS1B_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 32,
+   "formatted": "32"
+  },
+  "S1B_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "UNDETERMINED",
+   "formatted": "UNDETERMINED"
+  },
+  "QS1B_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S1_floor_28",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "UNDETERMINED",
+   "formatted": "UNDETERMINED"
+  },
+  "S2_RT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "rho",
+    "H33_Retest"
+   ],
+   "fmt": "r3",
+   "raw": 0.6415841584158416,
+   "formatted": "0.642"
+  },
+  "S2_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S2_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS2_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS2_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S2_W1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "rho",
+    "H33_W1"
+   ],
+   "fmt": "r3",
+   "raw": 0.1452991452991453,
+   "formatted": "0.145"
+  },
+  "S2_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S2_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS2_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS2_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S2_W2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "rho",
+    "H33_W2"
+   ],
+   "fmt": "r3",
+   "raw": 0.6613861386138614,
+   "formatted": "0.661"
+  },
+  "S2_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S2_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS2_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS2_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S2_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS2_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S2_equal_weight_null",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "S3_RT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "rho",
+    "H33_Retest"
+   ],
+   "fmt": "r3",
+   "raw": 0.6254676458362202,
+   "formatted": "0.625"
+  },
+  "S3_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S3_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS3_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS3_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S3_W1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "rho",
+    "H33_W1"
+   ],
+   "fmt": "r3",
+   "raw": 0.22422535211267597,
+   "formatted": "0.224"
+  },
+  "S3_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S3_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS3_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS3_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S3_W2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "rho",
+    "H33_W2"
+   ],
+   "fmt": "r3",
+   "raw": 0.6502009145074131,
+   "formatted": "0.650"
+  },
+  "S3_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S3_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS3_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS3_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S3_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS3_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S3_uncentred",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "S4_RT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "rho",
+    "H33_Retest"
+   ],
+   "fmt": "r3",
+   "raw": 0.5574468085106383,
+   "formatted": "0.557"
+  },
+  "S4_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 48,
+   "formatted": "48"
+  },
+  "S4_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS4_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS4_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 48,
+   "formatted": "48"
+  },
+  "S4_W1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "rho",
+    "H33_W1"
+   ],
+   "fmt": "r3",
+   "raw": 0.14285714285714285,
+   "formatted": "0.143"
+  },
+  "S4_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 35,
+   "formatted": "35"
+  },
+  "S4_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS4_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS4_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 35,
+   "formatted": "35"
+  },
+  "S4_W2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "rho",
+    "H33_W2"
+   ],
+   "fmt": "r3",
+   "raw": 0.5957446808510638,
+   "formatted": "0.596"
+  },
+  "S4_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 48,
+   "formatted": "48"
+  },
+  "S4_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS4_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS4_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 48,
+   "formatted": "48"
+  },
+  "S4_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS4_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S4_without_COI_brands",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "S6_RT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "rho",
+    "H33_Retest"
+   ],
+   "fmt": "r3",
+   "raw": 0.9502460685448004,
+   "formatted": "0.950"
+  },
+  "S6_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S6_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS6_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS6_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S6_W1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "rho",
+    "H33_W1"
+   ],
+   "fmt": "r3",
+   "raw": 0.6202441842613616,
+   "formatted": "0.620"
+  },
+  "S6_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S6_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS6_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS6_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S6_W2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "rho",
+    "H33_W2"
+   ],
+   "fmt": "r3",
+   "raw": 0.9288267030617787,
+   "formatted": "0.929"
+  },
+  "S6_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S6_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS6_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS6_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 51,
+   "formatted": "51"
+  },
+  "S6_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS6_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S6_raw_cov_k2",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "S7_RT_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "rho",
+    "H33_Retest"
+   ],
+   "fmt": "r3",
+   "raw": 0.4985754985754986,
+   "formatted": "0.499"
+  },
+  "S7_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S7_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "QS7_RT_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "verdicts",
+    "H33_Retest"
+   ],
+   "fmt": "word",
+   "raw": "MARGINAL",
+   "formatted": "MARGINAL"
+  },
+  "QS7_RT_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "n",
+    "H33_Retest"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S7_W1_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "rho",
+    "H33_W1"
+   ],
+   "fmt": "r3",
+   "raw": 0.1282051282051282,
+   "formatted": "0.128"
+  },
+  "S7_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S7_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS7_W1_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "verdicts",
+    "H33_W1"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS7_W1_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "n",
+    "H33_W1"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S7_W2_RHO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "rho",
+    "H33_W2"
+   ],
+   "fmt": "r3",
+   "raw": 0.6410256410256411,
+   "formatted": "0.641"
+  },
+  "S7_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S7_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS7_W2_V": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "verdicts",
+    "H33_W2"
+   ],
+   "fmt": "word",
+   "raw": "CONFIRMED",
+   "formatted": "CONFIRMED"
+  },
+  "QS7_W2_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "n",
+    "H33_W2"
+   ],
+   "fmt": "i0",
+   "raw": 36,
+   "formatted": "36"
+  },
+  "S7_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "QS7_OV": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/v126_verdicts_SQplus.json",
+   "path": [
+    "sensitivities",
+    "S7_units_rated_in_all_four",
+    "verdicts",
+    "overall"
+   ],
+   "fmt": "word",
+   "raw": "FALSIFIED",
+   "formatted": "FALSIFIED"
+  },
+  "S5_RT_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S5_leave_one_category_out",
+    "range",
+    "H33_Retest",
+    0
+   ],
+   "fmt": "r3",
+   "raw": 0.5615550755939525,
+   "formatted": "0.562"
+  },
+  "S5_RT_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S5_leave_one_category_out",
+    "range",
+    "H33_Retest",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.6191950464396285,
+   "formatted": "0.619"
+  },
+  "S5_W1_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S5_leave_one_category_out",
+    "range",
+    "H33_W1",
+    0
+   ],
+   "fmt": "r3",
+   "raw": -0.004329004329004329,
+   "formatted": "−0.004"
+  },
+  "S5_W1_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S5_leave_one_category_out",
+    "range",
+    "H33_W1",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.3333333333333333,
+   "formatted": "0.333"
+  },
+  "S5_W2_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S5_leave_one_category_out",
+    "range",
+    "H33_W2",
+    0
+   ],
+   "fmt": "r3",
+   "raw": 0.5848101265822785,
+   "formatted": "0.585"
+  },
+  "S5_W2_HI": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S5_leave_one_category_out",
+    "range",
+    "H33_W2",
+    1
+   ],
+   "fmt": "r3",
+   "raw": 0.6625386996904025,
+   "formatted": "0.663"
+  },
+  "S5_W1_MAXCAT": {
+   "kind": "derived",
+   "fn": "category whose omission gives the highest rho_W1",
+   "fmt": "word",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "sensitivities",
+      "S5_leave_one_category_out",
+      "per_left_out_category"
+     ]
+    }
+   ],
+   "raw": "spirits",
+   "formatted": "spirits"
+  },
+  "S5_W1_MINCAT": {
+   "kind": "derived",
+   "fn": "category whose omission gives the lowest rho_W1",
+   "fmt": "word",
+   "inputs": [
+    {
+     "file": "osf/methodology/v1_26/outputs/v126_verdicts.json",
+     "path": [
+      "sensitivities",
+      "S5_leave_one_category_out",
+      "per_left_out_category"
+     ]
+    }
+   ],
+   "raw": "cosmetics",
+   "formatted": "cosmetics"
+  },
+  "SQ_CELLS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "registered_vs_SQplus"
+   ],
+   "fmt": "i0",
+   "raw": 128,
+   "formatted": "128"
+  },
+  "SQ_CELLS_TOTAL": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "cells"
+   ],
+   "fmt": "i0",
+   "raw": 60480,
+   "formatted": "60,480"
+  },
+  "SQ_EXT_ONLY": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "SQ_vs_SQplus_extension_only"
+   ],
+   "fmt": "i0",
+   "raw": 0,
+   "formatted": "0"
+  },
+  "SQ_PA_EXT_ONLY": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "paperA",
+    "SQ_vs_SQplus_extension_only"
+   ],
+   "fmt": "i0",
+   "raw": 0,
+   "formatted": "0"
+  },
+  "SQ_PC": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "brand",
+    "v0.20|Paula's Choice"
+   ],
+   "fmt": "i0",
+   "raw": 95,
+   "formatted": "95"
+  },
+  "SQ_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "brand",
+    "v0.21|L'Oréal Paris"
+   ],
+   "fmt": "i0",
+   "raw": 33,
+   "formatted": "33"
+  },
+  "SQ_DIR": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "direction",
+    "0->1"
+   ],
+   "fmt": "i0",
+   "raw": 128,
+   "formatted": "128"
+  },
+  "SQ_ARM_W0": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "arm",
+    "W0"
+   ],
+   "fmt": "i0",
+   "raw": 45,
+   "formatted": "45"
+  },
+  "SQ_ARM_W1": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "arm",
+    "W1"
+   ],
+   "fmt": "i0",
+   "raw": 27,
+   "formatted": "27"
+  },
+  "SQ_ARM_W2": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "arm",
+    "W2"
+   ],
+   "fmt": "i0",
+   "raw": 56,
+   "formatted": "56"
+  },
+  "SQ_M_ARGON": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "model",
+    "gemini-4-argon"
+   ],
+   "fmt": "i0",
+   "raw": 66,
+   "formatted": "66"
+  },
+  "SQ_M_GPT6": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "model",
+    "gpt-6-astra"
+   ],
+   "fmt": "i0",
+   "raw": 40,
+   "formatted": "40"
+  },
+  "SQ_M_GPT62": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "v126",
+    "by",
+    "model",
+    "gpt-6.2-astra"
+   ],
+   "fmt": "i0",
+   "raw": 22,
+   "formatted": "22"
+  },
+  "SQ_PA_CELLS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "paperA",
+    "registered_vs_SQplus"
+   ],
+   "fmt": "i0",
+   "raw": 41,
+   "formatted": "41"
+  },
+  "SQ_PA_PC": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "paperA",
+    "by",
+    "brand",
+    "v0.20|Paula's Choice"
+   ],
+   "fmt": "i0",
+   "raw": 30,
+   "formatted": "30"
+  },
+  "SQ_PA_LO": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "cells",
+    "paperA",
+    "by",
+    "brand",
+    "v0.21|L'Oréal Paris"
+   ],
+   "fmt": "i0",
+   "raw": 11,
+   "formatted": "11"
+  },
+  "SQ_REPRO_CELLS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "reproduction",
+    "coded_cells_differ"
+   ],
+   "fmt": "i0",
+   "raw": 0,
+   "formatted": "0"
+  },
+  "SQ_REPRO_MAX": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "reproduction",
+    "verdicts",
+    "max_abs_diff"
+   ],
+   "fmt": "r1",
+   "raw": 0.0,
+   "formatted": "0.0"
+  },
+  "SQ_REPRO_N": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "reproduction",
+    "verdicts",
+    "compared"
+   ],
+   "fmt": "i0",
+   "raw": 1485,
+   "formatted": "1,485"
+  },
+  "SQ_U2019": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "counts",
+    "v126",
+    "mapped",
+    "U+2019",
+    "total"
+   ],
+   "fmt": "i0",
+   "raw": 1758,
+   "formatted": "1,758"
+  },
+  "SQ_U2013": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "counts",
+    "v126",
+    "mapped",
+    "U+2013",
+    "total"
+   ],
+   "fmt": "i0",
+   "raw": 185,
+   "formatted": "185"
+  },
+  "SQ_NFC": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "counts",
+    "v126",
+    "changed_by_nfc",
+    "total"
+   ],
+   "fmt": "i0",
+   "raw": 1,
+   "formatted": "1"
+  },
+  "SQ_TEXTS": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "mapped_copies",
+    "SQplus/v126",
+    "texts_changed"
+   ],
+   "fmt": "i0",
+   "raw": 1816,
+   "formatted": "1,816"
+  },
+  "SQ_PA1": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "paper_a_check_1",
+    "pass"
+   ],
+   "fmt": "passed",
+   "raw": true,
+   "formatted": "passed"
+  },
+  "SQ_PA2": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_26/sensitivity/sqplus_record_v1_26.json",
+   "path": [
+    "paper_a_check_2",
+    "SQplus",
+    "pass"
+   ],
+   "fmt": "passed",
+   "raw": true,
+   "formatted": "passed"
+  },
+  "PA_H4_R": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_12/v112_verdicts.json",
+   "path": [
+    "legs",
+    "H4_Reliability",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.47672413793103446,
+   "formatted": "0.477"
+  },
+  "PA_H4_REL": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_12/v112_verdicts.json",
+   "path": [
+    "legs",
+    "H4_Reliability",
+    "transformed"
+   ],
+   "fmt": "r3",
+   "raw": 0.6456509048453006,
+   "formatted": "0.646"
+  },
+  "PA_H3": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_12/v112_verdicts.json",
+   "path": [
+    "legs",
+    "H3_Sep_NamingRate",
+    "rho_w"
+   ],
+   "fmt": "r3",
+   "raw": 0.045567118021088024,
+   "formatted": "0.046"
+  },
+  "PA_VERDICT": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_12/v112_verdicts.json",
+   "path": [
+    "paper_A_verdict",
+    "verdict"
+   ],
+   "fmt": "word",
+   "raw": "PASS",
+   "formatted": "PASS"
+  },
+  "PA_MCS_D": {
+   "kind": "leaf",
+   "file": "osf/methodology/v1_12/v112_verdicts.json",
+   "path": [
+    "MC",
+    "MC_Situation",
+    "pooled_mean_J_within_minus_J_between"
+   ],
+   "fmt": "r3",
+   "raw": 0.40640489987559586,
+   "formatted": "0.406"
+  },
+  "AI_USE": {
+   "kind": "word",
+   "note": "papers/v1_26/v1_26_paper_draft.md, Use of AI tools",
+   "raw": "(text)",
+   "formatted": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it."
+  }
+ },
+ "report_code": "TS-BR-v1.26-r1",
+ "pdf": "reports/briefs/v1_26/TS-BR-v1.26-r1_coverage-holds-when-people-ask-for-the-best-brands-and.pdf",
+ "keys_used_in_text": [
+  "AI_USE",
+  "ANSWERED",
+  "CAT_W1_NEG",
+  "CEPS",
+  "D_W1",
+  "EXPECTED",
+  "GAP_CONF",
+  "GAP_FALS",
+  "LINE_CONF",
+  "LINE_FALS",
+  "LL_W0_MEAN",
+  "LL_W1_MEAN",
+  "NF1_RHO",
+  "NF2_RHO",
+  "QNF2_RHO",
+  "RATED_N3_W0",
+  "RATED_N3_W1",
+  "RT_N",
+  "RT_RHO",
+  "RUNS",
+  "SPEND",
+  "UNITS",
+  "W1_N",
+  "W1_P",
+  "W1_RHO",
+  "W2_N",
+  "W2_RHO"
+ ],
+ "digit_audit": {
+  "checked": 68,
+  "unknown": [],
+  "by_kind": {
+   "provenance value": 66,
+   "chart axis tick": 2
+  },
+  "non_result_tokens_removed": {
+   "code": 1,
+   "versions": 5,
+   "osf": 1,
+   "files": 4,
+   "models": 6,
+   "years": 5,
+   "dates": 2,
+   "tier": 1,
+   "price": 0,
+   "intervals": 1
+  }
+ }
+}
