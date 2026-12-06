@@ -1,0 +1,53 @@
+{
+  "recorded": true,
+  "study": "v0.48",
+  "commit": "6858c6f9bcd23727d49a06e57cd830bcc8e2fff9",
+  "record": "OSF deposit of the v0.48 scoring outputs (the single scoring run)",
+  "osf_project": "ec6wh",
+  "osf_path": "v48/",
+  "approval": "Pablo, Sun 2026-12-06 8:46 am CT: As you suggest",
+  "deposited_by": "control chat, Sun 2026-12-06 8:46-8:47 am CT (14:46:56-14:47:13 UTC)",
+  "verified": "full SHA-256 via the public OSF API, 4/4 (control chat); re-checked by the runner against git show 6858c6f9bcd23727d49a06e57cd830bcc8e2fff9, 4/4 match, Sun 2026-12-06 ~9:15 am CT",
+  "source_files": {
+    "pub.txt": "757131725a73905f2c0996fe94e6c0fd6bff990b866c05fbd6aa1a7194def0f0",
+    "local_sha256.txt": "2c91b72c48de7e5a6894e617b1ce14c9b7483b0a6979351f9d47423d82de13c5"
+  },
+  "files": [
+    {
+      "path": "v48/_scoring_started_v48",
+      "source_commit": "6858c6f9bcd23727d49a06e57cd830bcc8e2fff9",
+      "sha256": "0a12c2d61e5faa34472498c7bbcecac8f18abd0f6bacc21a18e2fa56e355fb76",
+      "size": 108,
+      "osf_date_utc": "2026-12-06T14:46:56",
+      "osf_id": "6b157560e68582083a15199b",
+      "matches_source_commit": true
+    },
+    {
+      "path": "v48/score_run_v48.log",
+      "source_commit": "6858c6f9bcd23727d49a06e57cd830bcc8e2fff9",
+      "sha256": "72be43b1687edaef8970bc57def6c668c917c49d9b4b4f0561801fa4ae48eb8f",
+      "size": 529,
+      "osf_date_utc": "2026-12-06T14:47:03",
+      "osf_id": "6b157567e68582083a1519b0",
+      "matches_source_commit": true
+    },
+    {
+      "path": "v48/v48_brand_table.csv",
+      "source_commit": "6858c6f9bcd23727d49a06e57cd830bcc8e2fff9",
+      "sha256": "4ea4ccdb9b727021b800327170974e0b50a34564f34f301737505eeca0812b85",
+      "size": 28584,
+      "osf_date_utc": "2026-12-06T14:47:07",
+      "osf_id": "6b15756b75255d81ac15194b",
+      "matches_source_commit": true
+    },
+    {
+      "path": "v48/v48_verdicts.json",
+      "source_commit": "6858c6f9bcd23727d49a06e57cd830bcc8e2fff9",
+      "sha256": "95e5ecff9058eacff066ea8a622bccb6152e2c1cb6fd602cd3bb593e33ab8fff",
+      "size": 39605,
+      "osf_date_utc": "2026-12-06T14:47:13",
+      "osf_id": "6b157571e81ab8a41164ed37",
+      "matches_source_commit": true
+    }
+  ]
+}
