@@ -120,3 +120,49 @@ The Entry 1 SHA-256 of `score_v48.py` (`12bbcd2c…`) no longer describes the fi
 `test_kit_v48.py`: 17 of 17 pass.
 
 **Effect on inference.** None. No hypothesis, threshold, seed, panel, probe or decision rule changes. Change 1 can only matter if the coding run returns R_ERR, and it then aligns L5 with the rule N3 already uses.
+
+## Entry 3 (ex ante, Sat 2026-12-05, about 6:15 pm CT (00:15 UTC Sun); after L5 coding, before scoring; no v0.48 statistic exists)
+
+**Type:** ex ante. This is the manual after-run log check that CHOICES C21 and §5.1 (MC_NoOverlap) assign to a DEVIATIONS entry ("the run log is checked afterwards"; "the after-run log check is manual and goes in a DEVIATIONS entry"). It is done before `score_v48.py --run`, which has not been run: `osf/v48/_scoring_started_v48` and `v48_verdicts.json` do not exist. No scored statistic was opened or computed. The check read only the run log, the arming script, and the sidecar's `substrate`, `phase`, `alias` and `timestamp` columns (counts and times). No L5 answer text was read, and no model or API call was made. Approval: Pablo, Sat 2026-12-05, 4:48 pm CT, "As you suggest ok", to the default that the runner does the C21 check, files this entry, the control chat deposits it, and then scoring runs once.
+
+### The rule checked
+
+§5.1 MC_NoOverlap: "no other paid collection on the Mac during L5: the kit refuses to start while one runs, and the run log is checked afterwards." The scorer records only the first half (`kit_check_at_start`) and marks the second as manual. The locked text does not say what the log check must show, so this entry fixes it, before scoring, as three conditions. PASS needs all three.
+
+1. **One run, no restart.** The run log shows one arming, one launch, one clean exit, with no refusal, resume (`--append`) or traceback.
+2. **The kit's one-collection check ran and passed.** The log shows the probe-hash gate result and then calls, with no "another paid collection is running" refusal. The kit ran `other_paid_collections()` (patterns `run_acquisition_v`, `acquire_v0_`, `collect_v0_`, `run_t3_chain`, `run_v0_19.py`, `arm_kit`, `acquire_phase_`, `pull_v`) before the first call, and the arming command did not pass `--skip-overlap-check`.
+3. **Nothing else paid ran on the Mac in the window.** Every one of the 710 sidecar timestamps lies between the log's launch and exit lines, and no other collection's output or sidecar on the Mac carries a timestamp in the window.
+
+### What was checked and the result
+
+The window is the log's `launch 2026-12-03T20:00:01Z` to `exit 0 at 2026-12-03T20:46:16Z` (Dec 3, 2:00 to 2:46 pm CT).
+
+| Check | Result |
+|---|---|
+| Log lines `armed`, `launch`, `exit` | 1, 1, 1; `exit 0`; the arm script starts the kit once and has no `--append` and no `--skip-overlap-check` |
+| `refused`, `append`, `resum`, `Traceback`, `another paid`, `Error` in the log | 0 matches other than the two kit summary lines `Errors:    0` (80 successes, then 30 successes) |
+| Probe-hash gate in the log | `probe-hash gate: 8 of 8 match` |
+| Kit summary line | `substrates_run` v20, v21, v22, v23, v19; `guard_state` running; `spent_usd` 1.99430455; `blocked_calls` 0; `hash_gate` 8/8 (equals `run_summary_v48.json`) |
+| Sidecar rows | 710 (142 per alias, five aliases); v20, v21, v22, v23 150 each, v19 110; first 2026-12-03T20:00:02.695998+00:00, last 2026-12-03T20:46:15.897427+00:00; 710 of 710 inside the log window |
+| Other sidecars with a timestamp in 20:00 to 20:49 UTC (all `*provenance*.csv`, `*sidecar*`, `budget_state*.json` modified after 1:58 pm CT under `~/aias/_worktrees`) | 1 hit: `_runner_tmp/r1203k/dbg/l5/v48_provenance.csv`, a test fixture of the fake L5 folder (fixed one-second steps from 20:00:01, fake costs, different SHA-256, written 4:26 pm CT). It is not a collection and made no call. All other files: 0 rows |
+| Files modified 1:55 to 2:50 pm CT on Dec 3 under `~/aias`, `~/Library/Logs`, `/tmp`, `/private/tmp` (other than the L5 data and log) | Report and OSF-staging work files (builds, receipts, PNGs, notes), and two offline scorer logs (`v1.25` stage 1, 1.6 s; `v1.14` stage 2, 8 s) that call local CSVs and made no provider call. No other collection log, sidecar or response file |
+| Processes matching the kit's paid patterns when checked (Sat 6:10 pm CT) | none (informational; the Dec 3 window cannot be re-observed) |
+
+**Result: PASS (MC_NoOverlap).** Conditions 1, 2 and 3 hold on the numbers above. The limit is the evidence class: a run log and file timestamps show no other paid collection in the window, and the kit's process check was made once at start. A paid call made from outside the Mac, or by a process that left no file, would not appear in them. The check does not cover the coding run (Dec 5, 9:09 to 9:15 am CT, 120 judge calls and 1 probe), which §5.1 does not name.
+
+### Files read (SHA-256)
+
+| File | SHA-256 |
+|---|---|
+| `_runner_tmp/r1203_ctl_L5/L5_run_v48.log` (run log, 74,743 bytes, outside the repo) | `9f879db0927fb576b3a4a23fef3c15ae6dc9440df4a125ba1095f2788737a544` |
+| `_runner_tmp/r1203_ctl_L5/arm_L5_v48.zsh` (arming script, outside the repo) | `979023b912bcb4a67526695134939e30b1a160372dde43ccd4e1349e07da28b8` |
+| `osf/v48/data/v48_provenance.csv` (sidecar, 710 rows; timestamps and counts only) | `36435baebad9e75b2be07dd3eac2de80def2ca06a1582b3a6909f1166b6a7072` |
+| `osf/v48/data/run_summary_v48.json` | `16995818369fbd4203242bc73dc65df32ae2b12020830bf69aa290a1b8c6367b` |
+| `osf/v48/data/budget_state_v48.json` | `e6e712cb074c1039efdf32c95123c26dc68f5396481a813dab8d42130a8a8eb1` |
+| `osf/v48/data/probe_hash_check_v48.json` (gate 8 of 8) | `5b042b4322ba4a87d6f98f2613981c6787c3a03fc11c66242583238e93b9bd29` |
+
+### What did not change
+
+This entry adds text to this file and nothing else. `code_v48.py` (`2f08038b…1455`), `score_v48.py` (`26ec63dd…bceb`), the tests, the 32 locked files, the acquisition and coding data, and every threshold, seed, panel, hypothesis and decision rule are as in Entries 1 and 2. The scorer's `MC_NoOverlap` field will still print "manual (run log), recorded in DEVIATIONS; not checkable here"; this entry is that record. Scoring has not run.
+
+**Effect on inference.** None. A PASS leaves every locked rule and result path as it was. Had the check failed, the failure would have had to be recorded and reported with the L5 round, which the scorer could not have done by itself.
