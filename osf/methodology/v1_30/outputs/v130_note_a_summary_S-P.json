@@ -1,0 +1,3981 @@
+{
+ "context": "S-P",
+ "gates": {
+  "G0": {
+   "gate": "G0",
+   "passed": true,
+   "checked": 117,
+   "mismatches": 0
+  },
+  "G1": {
+   "gate": "G1",
+   "passed": true,
+   "rows": 336,
+   "mismatches": 0
+  },
+  "G2": {
+   "gate": "G2",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G3": {
+   "gate": "G3",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G4": {
+   "gate": "G4",
+   "passed": true,
+   "per_wave": {
+    "t1": {
+     "match": true
+    },
+    "t2": {
+     "match": true
+    },
+    "t3": {
+     "match": true
+    },
+    "t4": {
+     "match": true
+    },
+    "t5": {
+     "match": true
+    }
+   },
+   "mismatches": 0,
+   "_detail_counts_only": {
+    "t1": {
+     "changed": 1,
+     "expected": 1,
+     "wrong_direction": 0,
+     "match": true
+    },
+    "t2": {
+     "changed": 0,
+     "expected": 0,
+     "wrong_direction": 0,
+     "match": true
+    },
+    "t3": {
+     "changed": 2,
+     "expected": 2,
+     "wrong_direction": 0,
+     "match": true
+    },
+    "t4": {
+     "changed": 46,
+     "expected": 46,
+     "wrong_direction": 0,
+     "match": true
+    },
+    "t5": {
+     "changed": 56,
+     "expected": 56,
+     "wrong_direction": 0,
+     "match": true
+    }
+   }
+  },
+  "G5": {
+   "gate": "G5",
+   "passed": true,
+   "checked": 462,
+   "mismatches": 0
+  },
+  "G6": {
+   "gate": "G6",
+   "passed": true,
+   "mismatches": 0,
+   "units": 112
+  },
+  "G7": {
+   "gate": "G7",
+   "passed": true,
+   "mismatches": 0,
+   "failed": [],
+   "synthetic_draws": 200
+  },
+  "G8": {
+   "gate": "G8",
+   "passed": true,
+   "units": 24,
+   "mismatches": 0
+  }
+ },
+ "seen_before_lock": [
+  "S12 merged floor cell ('B0 or B1' to 'B0 or B1'), pooled: 56 of 57 published (v0.34)",
+  "S23 merged floor cell, pooled and per category (v0.41 H_Phantom_LongPersistence, 56/58)",
+  "S34 merged floor cell (v0.42 erratum: 43 of 58 published; 42 of 58 with t4 corrected)",
+  "S45 merged floor cell (v0.45 section 2.8 item 3; paper r1)",
+  "S34 unit-weighted mean of PANEL (+0.046 published; +0.051 with t4 corrected, t3 as published)",
+  "S45 unit-weighted mean of CATEGORY (-0.003, v0.45 paper section 3.2)",
+  "S45 reading under section 4.9 rule 1 and section 5.9 rule 1 (v0.45 H_Stab_Drift CONFIRMED, SR 0.997)",
+  "V32 split and table (functions of v0.32's published counts_A and counts_B)",
+  "Section 5.8 noise widths (index rules v1.0 line 57: a neighbouring figure on P)",
+  "S-P on S45, automotive: recognition part zero (v0.22 Phase A coded tables identical at t4 and t5, by hash)"
+ ],
+ "pairs": {
+  "S12": {
+   "pair": "S12",
+   "kind": "fixed",
+   "units": 112,
+   "boundary_units": 0,
+   "unchanged_units_rule_4": 45,
+   "unchanged_by_category": {
+    "v0.19": 4,
+    "v0.20": 8,
+    "v0.21": 6,
+    "v0.22": 15,
+    "v0.23": 12
+   },
+   "boundary_by_category": {},
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "-425/1512",
+    "display": -0.2810846560846561
+   },
+   "SS": {
+    "pooled": {
+     "SS_C": {
+      "exact": "183125/2916",
+      "display": 62.80006858710563
+     },
+     "SS_D": {
+      "exact": "3186875/2916",
+      "display": 1092.8926611796983
+     },
+     "share_C": {
+      "exact": "293/5392",
+      "display": 0.05433976261127597
+     }
+    },
+    "v0.19": {
+     "SS_C": {
+      "exact": "105625/2916",
+      "display": 36.222565157750346
+     },
+     "SS_D": {
+      "exact": "168125/972",
+      "display": 172.96810699588477
+     },
+     "share_C": {
+      "exact": "169/976",
+      "display": 0.17315573770491804
+     }
+    },
+    "v0.20": {
+     "SS_C": {
+      "exact": "20000/2187",
+      "display": 9.144947416552355
+     },
+     "SS_D": {
+      "exact": "805000/2187",
+      "display": 368.08413351623227
+     },
+     "share_C": {
+      "exact": "4/165",
+      "display": 0.024242424242424242
+     }
+    },
+    "v0.21": {
+     "SS_C": {
+      "exact": "20000/2187",
+      "display": 9.144947416552355
+     },
+     "SS_D": {
+      "exact": "640000/2187",
+      "display": 292.6383173296754
+     },
+     "share_C": {
+      "exact": "1/33",
+      "display": 0.030303030303030304
+     }
+    },
+    "v0.22": {
+     "SS_C": {
+      "exact": "625/486",
+      "display": 1.286008230452675
+     },
+     "SS_D": {
+      "exact": "153125/1458",
+      "display": 105.02400548696845
+     },
+     "share_C": {
+      "exact": "3/248",
+      "display": 0.012096774193548387
+     }
+    },
+    "v0.23": {
+     "SS_C": {
+      "exact": "30625/4374",
+      "display": 7.001600365797897
+     },
+     "SS_D": {
+      "exact": "674375/4374",
+      "display": 154.17809785093735
+     },
+     "share_C": {
+      "exact": "49/1128",
+      "display": 0.04343971631205674
+     }
+    }
+   },
+   "units_beyond_noise_unadjusted": 4,
+   "units_beyond_noise_BH": 0,
+   "expected_unadjusted_under_global_null": {
+    "exact": "67/20",
+    "display": 3.35
+   },
+   "m_unit_tests": 67,
+   "SS_D_null": {
+    "observed": {
+     "exact": "3186875/2916",
+     "display": 1092.8926611796983
+    },
+    "null_mean": {
+     "exact": "2298905/1944",
+     "display": 1182.5643004115227
+    },
+    "null_p95": {
+     "exact": "1440625/972",
+     "display": 1482.124485596708
+    }
+   },
+   "SS_D_null_per_category": {
+    "0": {
+     "null_mean_SS_D": {
+      "exact": "41477/162",
+      "display": 256.0308641975309
+     },
+     "null_p95_SS_D": {
+      "exact": "378125/972",
+      "display": 389.01748971193416
+     },
+     "observed_SS_D": {
+      "exact": "168125/972",
+      "display": 172.96810699588477
+     }
+    },
+    "1": {
+     "null_mean_SS_D": {
+      "exact": "745903/2187",
+      "display": 341.06218564243255
+     },
+     "null_p95_SS_D": {
+      "exact": "365000/729",
+      "display": 500.6858710562414
+     },
+     "observed_SS_D": {
+      "exact": "805000/2187",
+      "display": 368.08413351623227
+     }
+    },
+    "2": {
+     "null_mean_SS_D": {
+      "exact": "5406373/17496",
+      "display": 309.00622999542753
+     },
+     "null_p95_SS_D": {
+      "exact": "118750/243",
+      "display": 488.6831275720165
+     },
+     "observed_SS_D": {
+      "exact": "640000/2187",
+      "display": 292.6383173296754
+     }
+    },
+    "3": {
+     "null_mean_SS_D": {
+      "exact": "54287/324",
+      "display": 167.55246913580248
+     },
+     "null_p95_SS_D": {
+      "exact": "1229375/4374",
+      "display": 281.0642432556013
+     },
+     "observed_SS_D": {
+      "exact": "153125/1458",
+      "display": 105.02400548696845
+     }
+    },
+    "4": {
+     "null_mean_SS_D": {
+      "exact": "105863/972",
+      "display": 108.91255144032922
+     },
+     "null_p95_SS_D": {
+      "exact": "79375/486",
+      "display": 163.3230452674897
+     },
+     "observed_SS_D": {
+      "exact": "674375/4374",
+      "display": 154.17809785093735
+     }
+    }
+   },
+   "reading_rule_1_within_baseline": true,
+   "p_C": {
+    "v0.19": {
+     "exact": "1371/10001",
+     "display": 0.13708629137086292
+    },
+    "v0.20": {
+     "exact": "3813/10001",
+     "display": 0.3812618738126187
+    },
+    "v0.21": {
+     "exact": "4390/10001",
+     "display": 0.43895610438956106
+    },
+    "v0.22": {
+     "exact": "7600/10001",
+     "display": 0.7599240075992401
+    },
+    "v0.23": {
+     "exact": "2318/10001",
+     "display": 0.23177682231776822
+    }
+   },
+   "seed": 130011,
+   "draws": 10000
+  },
+  "S23": {
+   "pair": "S23",
+   "kind": "fixed",
+   "units": 112,
+   "boundary_units": 0,
+   "unchanged_units_rule_4": 39,
+   "unchanged_by_category": {
+    "v0.19": 5,
+    "v0.20": 5,
+    "v0.21": 9,
+    "v0.22": 11,
+    "v0.23": 9
+   },
+   "boundary_by_category": {},
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "-425/1512",
+    "display": -0.2810846560846561
+   },
+   "SS": {
+    "pooled": {
+     "SS_C": {
+      "exact": "456875/4374",
+      "display": 104.45244627343392
+     },
+     "SS_D": {
+      "exact": "5018125/4374",
+      "display": 1147.2622313671695
+     },
+     "share_C": {
+      "exact": "731/8760",
+      "display": 0.08344748858447489
+     }
+    },
+    "v0.19": {
+     "SS_C": {
+      "exact": "625/729",
+      "display": 0.8573388203017832
+     },
+     "SS_D": {
+      "exact": "134375/729",
+      "display": 184.3278463648834
+     },
+     "share_C": {
+      "exact": "1/216",
+      "display": 0.004629629629629629
+     }
+    },
+    "v0.20": {
+     "SS_C": {
+      "exact": "80000/2187",
+      "display": 36.57978966620942
+     },
+     "SS_D": {
+      "exact": "415000/2187",
+      "display": 189.75765889346135
+     },
+     "share_C": {
+      "exact": "16/99",
+      "display": 0.16161616161616163
+     }
+    },
+    "v0.21": {
+     "SS_C": {
+      "exact": "1250/27",
+      "display": 46.2962962962963
+     },
+     "SS_D": {
+      "exact": "128750/243",
+      "display": 529.835390946502
+     },
+     "share_C": {
+      "exact": "9/112",
+      "display": 0.08035714285714286
+     }
+    },
+    "v0.22": {
+     "SS_C": {
+      "exact": "5000/243",
+      "display": 20.5761316872428
+     },
+     "SS_D": {
+      "exact": "95000/729",
+      "display": 130.31550068587106
+     },
+     "share_C": {
+      "exact": "3/22",
+      "display": 0.13636363636363635
+     }
+    },
+    "v0.23": {
+     "SS_C": {
+      "exact": "625/4374",
+      "display": 0.14288980338363055
+     },
+     "SS_D": {
+      "exact": "494375/4374",
+      "display": 113.02583447645176
+     },
+     "share_C": {
+      "exact": "1/792",
+      "display": 0.0012626262626262627
+     }
+    }
+   },
+   "units_beyond_noise_unadjusted": 5,
+   "units_beyond_noise_BH": 0,
+   "expected_unadjusted_under_global_null": {
+    "exact": "73/20",
+    "display": 3.65
+   },
+   "m_unit_tests": 73,
+   "SS_D_null": {
+    "observed": {
+     "exact": "5018125/4374",
+     "display": 1147.2622313671695
+    },
+    "null_mean": {
+     "exact": "19880123/17496",
+     "display": 1136.2667466849566
+    },
+    "null_p95": {
+     "exact": "2096875/1458",
+     "display": 1438.1858710562415
+    }
+   },
+   "SS_D_null_per_category": {
+    "0": {
+     "null_mean_SS_D": {
+      "exact": "1405837/5832",
+      "display": 241.0557270233196
+     },
+     "null_p95_SS_D": {
+      "exact": "265000/729",
+      "display": 363.5116598079561
+     },
+     "observed_SS_D": {
+      "exact": "134375/729",
+      "display": 184.3278463648834
+     }
+    },
+    "1": {
+     "null_mean_SS_D": {
+      "exact": "528215/1944",
+      "display": 271.71553497942386
+     },
+     "null_p95_SS_D": {
+      "exact": "301250/729",
+      "display": 413.2373113854595
+     },
+     "observed_SS_D": {
+      "exact": "415000/2187",
+      "display": 189.75765889346135
+     }
+    },
+    "2": {
+     "null_mean_SS_D": {
+      "exact": "1828283/5832",
+      "display": 313.491598079561
+     },
+     "null_p95_SS_D": {
+      "exact": "128750/243",
+      "display": 529.835390946502
+     },
+     "observed_SS_D": {
+      "exact": "128750/243",
+      "display": 529.835390946502
+     }
+    },
+    "3": {
+     "null_mean_SS_D": {
+      "exact": "1943437/8748",
+      "display": 222.15786465477822
+     },
+     "null_p95_SS_D": {
+      "exact": "246250/729",
+      "display": 337.7914951989026
+     },
+     "observed_SS_D": {
+      "exact": "95000/729",
+      "display": 130.31550068587106
+     }
+    },
+    "4": {
+     "null_mean_SS_D": {
+      "exact": "256159/2916",
+      "display": 87.8460219478738
+     },
+     "null_p95_SS_D": {
+      "exact": "629375/4374",
+      "display": 143.89003200731597
+     },
+     "observed_SS_D": {
+      "exact": "494375/4374",
+      "display": 113.02583447645176
+     }
+    }
+   },
+   "reading_rule_1_within_baseline": true,
+   "p_C": {
+    "v0.19": {
+     "exact": "8630/10001",
+     "display": 0.8629137086291371
+    },
+    "v0.20": {
+     "exact": "2532/10001",
+     "display": 0.25317468253174685
+    },
+    "v0.21": {
+     "exact": "1021/10001",
+     "display": 0.10208979102089791
+    },
+    "v0.22": {
+     "exact": "2193/10001",
+     "display": 0.21927807219278073
+    },
+    "v0.23": {
+     "exact": "1/1",
+     "display": 1.0
+    }
+   },
+   "seed": 130012,
+   "draws": 10000
+  },
+  "S34": {
+   "pair": "S34",
+   "kind": "panel",
+   "units": 112,
+   "boundary_units": 1,
+   "unchanged_units_rule_4": 0,
+   "unchanged_by_category": {},
+   "boundary_by_category": {
+    "v0.20": 1
+   },
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "3425/756",
+    "display": 4.53042328042328
+   },
+   "SS": {
+    "pooled": {
+     "SS_C": {
+      "exact": "52716250/19683",
+      "display": 2678.2629680434893
+     },
+     "SS_D": {
+      "exact": "172583750/19683",
+      "display": 8768.162881674541
+     },
+     "share_C": {
+      "exact": "42173/180240",
+      "display": 0.23398246782068352
+     }
+    },
+    "v0.19": {
+     "SS_C": {
+      "exact": "7425625/6561",
+      "display": 1131.7825026672763
+     },
+     "SS_D": {
+      "exact": "6884375/6561",
+      "display": 1049.2874561804604
+     },
+     "share_C": {
+      "exact": "11881/22896",
+      "display": 0.5189116002795248
+     }
+    },
+    "v0.20": {
+     "SS_C": {
+      "exact": "11730625/39366",
+      "display": 297.9887466341513
+     },
+     "SS_D": {
+      "exact": "90614375/39366",
+      "display": 2301.8435959965454
+     },
+     "share_C": {
+      "exact": "18769/163752",
+      "display": 0.11461844740827593
+     }
+    },
+    "v0.21": {
+     "SS_C": {
+      "exact": "845000/2187",
+      "display": 386.374028349337
+     },
+     "SS_D": {
+      "exact": "22645000/6561",
+      "display": 3451.4555707971344
+     },
+     "share_C": {
+      "exact": "507/5036",
+      "display": 0.10067513899920572
+     }
+    },
+    "v0.22": {
+     "SS_C": {
+      "exact": "6375625/39366",
+      "display": 161.957653812935
+     },
+     "SS_D": {
+      "exact": "19319375/39366",
+      "display": 490.7629680434893
+     },
+     "share_C": {
+      "exact": "10201/41112",
+      "display": 0.24812706752286437
+     }
+    },
+    "v0.23": {
+     "SS_C": {
+      "exact": "1531250/2187",
+      "display": 700.1600365797897
+     },
+     "SS_D": {
+      "exact": "9676250/6561",
+      "display": 1474.8132906569122
+     },
+     "share_C": {
+      "exact": "3675/11416",
+      "display": 0.321916608269096
+     }
+    }
+   }
+  },
+  "S45": {
+   "pair": "S45",
+   "kind": "fixed",
+   "units": 112,
+   "boundary_units": 1,
+   "unchanged_units_rule_4": 37,
+   "unchanged_by_category": {
+    "v0.19": 6,
+    "v0.20": 9,
+    "v0.21": 9,
+    "v0.22": 9,
+    "v0.23": 4
+   },
+   "boundary_by_category": {
+    "v0.19": 1
+   },
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "-50/189",
+    "display": -0.26455026455026454
+   },
+   "SS": {
+    "pooled": {
+     "SS_C": {
+      "exact": "280000/6561",
+      "display": 42.67642127724432
+     },
+     "SS_D": {
+      "exact": "6020000/6561",
+      "display": 917.543057460753
+     },
+     "share_C": {
+      "exact": "2/45",
+      "display": 0.044444444444444446
+     }
+    },
+    "v0.19": {
+     "SS_C": {
+      "exact": "10000/729",
+      "display": 13.717421124828531
+     },
+     "SS_D": {
+      "exact": "430000/6561",
+      "display": 65.5387898186252
+     },
+     "share_C": {
+      "exact": "9/52",
+      "display": 0.17307692307692307
+     }
+    },
+    "v0.20": {
+     "SS_C": {
+      "exact": "5000/243",
+      "display": 20.5761316872428
+     },
+     "SS_D": {
+      "exact": "1585000/6561",
+      "display": 241.57902758725805
+     },
+     "share_C": {
+      "exact": "27/344",
+      "display": 0.07848837209302326
+     }
+    },
+    "v0.21": {
+     "SS_C": {
+      "exact": "5000/19683",
+      "display": 0.2540263171264543
+     },
+     "SS_D": {
+      "exact": "6055000/19683",
+      "display": 307.62587004013614
+     },
+     "share_C": {
+      "exact": "1/1212",
+      "display": 0.0008250825082508251
+     }
+    },
+    "v0.22": {
+     "SS_C": {
+      "exact": "80000/19683",
+      "display": 4.064421074023269
+     },
+     "SS_D": {
+      "exact": "2080000/19683",
+      "display": 105.674947924605
+     },
+     "share_C": {
+      "exact": "1/27",
+      "display": 0.037037037037037035
+     }
+    },
+    "v0.23": {
+     "SS_C": {
+      "exact": "80000/19683",
+      "display": 4.064421074023269
+     },
+     "SS_D": {
+      "exact": "3880000/19683",
+      "display": 197.12442209012855
+     },
+     "share_C": {
+      "exact": "2/99",
+      "display": 0.020202020202020204
+     }
+    }
+   },
+   "units_beyond_noise_unadjusted": 8,
+   "units_beyond_noise_BH": 0,
+   "expected_unadjusted_under_global_null": {
+    "exact": "37/10",
+    "display": 3.7
+   },
+   "m_unit_tests": 74,
+   "SS_D_null": {
+    "observed": {
+     "exact": "6020000/6561",
+     "display": 917.543057460753
+    },
+    "null_mean": {
+     "exact": "26479589/39366",
+     "display": 672.651247269217
+    },
+    "null_p95": {
+     "exact": "17270000/19683",
+     "display": 877.4068993547731
+    }
+   },
+   "SS_D_null_per_category": {
+    "0": {
+     "null_mean_SS_D": {
+      "exact": "103613/1458",
+      "display": 71.06515775034293
+     },
+     "null_p95_SS_D": {
+      "exact": "32500/243",
+      "display": 133.7448559670782
+     },
+     "observed_SS_D": {
+      "exact": "430000/6561",
+      "display": 65.5387898186252
+     }
+    },
+    "1": {
+     "null_mean_SS_D": {
+      "exact": "4128821/19683",
+      "display": 209.76583854087283
+     },
+     "null_p95_SS_D": {
+      "exact": "6700000/19683",
+      "display": 340.39526494944874
+     },
+     "observed_SS_D": {
+      "exact": "1585000/6561",
+      "display": 241.57902758725805
+     }
+    },
+    "2": {
+     "null_mean_SS_D": {
+      "exact": "5501479/39366",
+      "display": 139.75204491185286
+     },
+     "null_p95_SS_D": {
+      "exact": "1520000/6561",
+      "display": 231.67200121932632
+     },
+     "observed_SS_D": {
+      "exact": "6055000/19683",
+      "display": 307.62587004013614
+     }
+    },
+    "3": {
+     "null_mean_SS_D": {
+      "exact": "3045373/39366",
+      "display": 77.36048874663415
+     },
+     "null_p95_SS_D": {
+      "exact": "2620000/19683",
+      "display": 133.10979017426206
+     },
+     "observed_SS_D": {
+      "exact": "2080000/19683",
+      "display": 105.674947924605
+     }
+    },
+    "4": {
+     "null_mean_SS_D": {
+      "exact": "3438772/19683",
+      "display": 174.7077173195143
+     },
+     "null_p95_SS_D": {
+      "exact": "620000/2187",
+      "display": 283.493369913123
+     },
+     "observed_SS_D": {
+      "exact": "3880000/19683",
+      "display": 197.12442209012855
+     }
+    }
+   },
+   "reading_rule_1_within_baseline": false,
+   "p_C": {
+    "v0.19": {
+     "exact": "2493/10001",
+     "display": 0.24927507249275072
+    },
+    "v0.20": {
+     "exact": "1477/10001",
+     "display": 0.1476852314768523
+    },
+    "v0.21": {
+     "exact": "9285/10001",
+     "display": 0.9284071592840716
+    },
+    "v0.22": {
+     "exact": "4377/10001",
+     "display": 0.43765623437656237
+    },
+    "v0.23": {
+     "exact": "6075/10001",
+     "display": 0.6074392560743925
+    }
+   },
+   "seed": 130015,
+   "draws": 10000
+  },
+  "L13": {
+   "pair": "L13",
+   "kind": "fixed",
+   "units": 112,
+   "boundary_units": 0,
+   "unchanged_units_rule_4": 41,
+   "unchanged_by_category": {
+    "v0.19": 6,
+    "v0.20": 8,
+    "v0.21": 10,
+    "v0.22": 9,
+    "v0.23": 8
+   },
+   "boundary_by_category": {},
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "-425/756",
+    "display": -0.5621693121693122
+   },
+   "SS": {
+    "pooled": {
+     "SS_C": {
+      "exact": "269375/2916",
+      "display": 92.37825788751715
+     },
+     "SS_D": {
+      "exact": "3810625/2916",
+      "display": 1306.7986968449932
+     },
+     "share_C": {
+      "exact": "431/6528",
+      "display": 0.06602328431372549
+     }
+    },
+    "v0.19": {
+     "SS_C": {
+      "exact": "15625/324",
+      "display": 48.22530864197531
+     },
+     "SS_D": {
+      "exact": "94375/324",
+      "display": 291.2808641975309
+     },
+     "share_C": {
+      "exact": "25/176",
+      "display": 0.14204545454545456
+     }
+    },
+    "v0.20": {
+     "SS_C": {
+      "exact": "20000/2187",
+      "display": 9.144947416552355
+     },
+     "SS_D": {
+      "exact": "730000/2187",
+      "display": 333.79058070416096
+     },
+     "share_C": {
+      "exact": "2/75",
+      "display": 0.02666666666666667
+     }
+    },
+    "v0.21": {
+     "SS_C": {
+      "exact": "31250/2187",
+      "display": 14.288980338363054
+     },
+     "SS_D": {
+      "exact": "898750/2187",
+      "display": 410.95107453132147
+     },
+     "share_C": {
+      "exact": "25/744",
+      "display": 0.033602150537634407
+     }
+    },
+    "v0.22": {
+     "SS_C": {
+      "exact": "625/54",
+      "display": 11.574074074074074
+     },
+     "SS_D": {
+      "exact": "258125/1458",
+      "display": 177.04046639231825
+     },
+     "share_C": {
+      "exact": "27/440",
+      "display": 0.06136363636363636
+     }
+    },
+    "v0.23": {
+     "SS_C": {
+      "exact": "20000/2187",
+      "display": 9.144947416552355
+     },
+     "SS_D": {
+      "exact": "205000/2187",
+      "display": 93.73571101966164
+     },
+     "share_C": {
+      "exact": "4/45",
+      "display": 0.08888888888888889
+     }
+    }
+   },
+   "units_beyond_noise_unadjusted": 5,
+   "units_beyond_noise_BH": 0,
+   "expected_unadjusted_under_global_null": {
+    "exact": "71/20",
+    "display": 3.55
+   },
+   "m_unit_tests": 71,
+   "SS_D_null": {
+    "observed": {
+     "exact": "3810625/2916",
+     "display": 1306.7986968449932
+    },
+    "null_mean": {
+     "exact": "21131159/17496",
+     "display": 1207.770861911294
+    },
+    "null_p95": {
+     "exact": "495625/324",
+     "display": 1529.7067901234568
+    }
+   },
+   "SS_D_null_per_category": {
+    "0": {
+     "null_mean_SS_D": {
+      "exact": "144041/648",
+      "display": 222.2854938271605
+     },
+     "null_p95_SS_D": {
+      "exact": "1009375/2916",
+      "display": 346.150548696845
+     },
+     "observed_SS_D": {
+      "exact": "94375/324",
+      "display": 291.2808641975309
+     }
+    },
+    "1": {
+     "null_mean_SS_D": {
+      "exact": "1423963/4374",
+      "display": 325.5516689529035
+     },
+     "null_p95_SS_D": {
+      "exact": "1048750/2187",
+      "display": 479.5381801554641
+     },
+     "observed_SS_D": {
+      "exact": "730000/2187",
+      "display": 333.79058070416096
+     }
+    },
+    "2": {
+     "null_mean_SS_D": {
+      "exact": "2813921/8748",
+      "display": 321.66449474165523
+     },
+     "null_p95_SS_D": {
+      "exact": "1198750/2187",
+      "display": 548.1252857796068
+     },
+     "observed_SS_D": {
+      "exact": "898750/2187",
+      "display": 410.95107453132147
+     }
+    },
+    "3": {
+     "null_mean_SS_D": {
+      "exact": "2093005/8748",
+      "display": 239.2552583447645
+     },
+     "null_p95_SS_D": {
+      "exact": "1634375/4374",
+      "display": 373.65683584819385
+     },
+     "observed_SS_D": {
+      "exact": "258125/1458",
+      "display": 177.04046639231825
+     }
+    },
+    "4": {
+     "null_mean_SS_D": {
+      "exact": "433087/4374",
+      "display": 99.01394604481024
+     },
+     "null_p95_SS_D": {
+      "exact": "355000/2187",
+      "display": 162.3228166438043
+     },
+     "observed_SS_D": {
+      "exact": "205000/2187",
+      "display": 93.73571101966164
+     }
+    }
+   },
+   "reading_rule_1_within_baseline": true,
+   "p_C": {
+    "v0.19": {
+     "exact": "715/10001",
+     "display": 0.0714928507149285
+    },
+    "v0.20": {
+     "exact": "6225/10001",
+     "display": 0.6224377562243776
+    },
+    "v0.21": {
+     "exact": "3384/10001",
+     "display": 0.33836616338366166
+    },
+    "v0.22": {
+     "exact": "3805/10001",
+     "display": 0.38046195380461956
+    },
+    "v0.23": {
+     "exact": "1913/10001",
+     "display": 0.1912808719128087
+    }
+   },
+   "seed": 130013,
+   "draws": 10000
+  },
+  "X35": {
+   "pair": "X35",
+   "kind": "span",
+   "units": 112,
+   "boundary_units": 0,
+   "unchanged_units_rule_4": 0,
+   "unchanged_by_category": {},
+   "boundary_by_category": {},
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "1075/252",
+    "display": 4.265873015873016
+   }
+  },
+  "X15": {
+   "pair": "X15",
+   "kind": "span",
+   "units": 112,
+   "boundary_units": 0,
+   "unchanged_units_rule_4": 0,
+   "unchanged_by_category": {},
+   "boundary_by_category": {},
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "100/27",
+    "display": 3.7037037037037037
+   }
+  },
+  "V32": {
+   "pair": "V32",
+   "kind": "panel",
+   "units": 24,
+   "boundary_units": 0,
+   "unchanged_units_rule_4": 0,
+   "unchanged_by_category": {},
+   "boundary_by_category": {},
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "175/108",
+    "display": 1.6203703703703705
+   },
+   "SS": {
+    "pooled": {
+     "SS_C": {
+      "exact": "30625/486",
+      "display": 63.01440329218107
+     },
+     "SS_D": {
+      "exact": "363125/1458",
+      "display": 249.05692729766804
+     },
+     "share_C": {
+      "exact": "21/104",
+      "display": 0.20192307692307693
+     }
+    },
+    "v0.22": {
+     "SS_C": {
+      "exact": "30625/486",
+      "display": 63.01440329218107
+     },
+     "SS_D": {
+      "exact": "363125/1458",
+      "display": 249.05692729766804
+     },
+     "share_C": {
+      "exact": "21/104",
+      "display": 0.20192307692307693
+     }
+    }
+   }
+  }
+ },
+ "units_without_P": [],
+ "differences_from_primary": [
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.19",
+    "Sennheiser"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.20",
+    "Chanel Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.20",
+    "Dior Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.20",
+    "Goop"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.19",
+    "Denon"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.20",
+    "Rhode"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.20",
+    "The Ordinary"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.20",
+    "Tower 28"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.21",
+    "Bobbi Brown"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.21",
+    "Chantecaille"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.21",
+    "Charlotte Tilbury"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.21",
+    "Haus Labs"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.21",
+    "Hourglass"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.21",
+    "Kylie Cosmetics"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.21",
+    "MAC Cosmetics"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.21",
+    "Rare Beauty"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.22",
+    "Hyundai"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.22",
+    "Rolls-Royce"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.23",
+    "S11"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.23",
+    "S15"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.23",
+    "S18"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S12",
+   "unit": [
+    "v0.23",
+    "S19"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.19",
+    "Sennheiser"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.20",
+    "Chanel Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.20",
+    "Dior Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.22",
+    "Mercury"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.19",
+    "Denon"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.19",
+    "Stax"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.20",
+    "Goop"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.20",
+    "Rare Beauty"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.20",
+    "The Ordinary"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.20",
+    "Tower 28"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.21",
+    "Bobbi Brown"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.21",
+    "Chantecaille"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.21",
+    "Giorgio Armani Beauty"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.21",
+    "Haus Labs"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.21",
+    "Hourglass"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.21",
+    "L'Oréal Paris"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.21",
+    "MAC Cosmetics"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.21",
+    "Rare Beauty"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S01"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S06"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S07"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S10"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S11"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S12"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S15"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S18"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S23",
+   "unit": [
+    "v0.23",
+    "S19"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Denon"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Final Audio"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Spirit Torino"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "Chanel Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "Clé de Peau Beauté"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "Dior Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "Lancôme"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Chantecaille"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "CoverGirl"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Milani Cosmetics"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Revlon"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Wet n Wild"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.22",
+    "Fisker"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.22",
+    "Nissan"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.22",
+    "Oldsmobile"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.22",
+    "Plymouth"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.22",
+    "Pontiac"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.22",
+    "Saturn"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S12"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Audio-Technica"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Beyerdynamic"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Dan Clark Audio"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Grado"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "HiFiMan"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Koss"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Meze"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.19",
+    "Sony"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "Drunk Elephant"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "Eucerin"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "Fenty Skin"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "La Roche-Posay"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "Rhode"
+   ],
+   "what": "band move",
+   "primary": 2,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.20",
+    "The Ordinary"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Anastasia Beverly Hills"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Giorgio Armani Beauty"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Haus Labs"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Kylie Cosmetics"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "L'Oréal Paris"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Laura Mercier"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "MAC Cosmetics"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Pat McGrath Labs"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.21",
+    "Tom Ford Beauty"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.22",
+    "Jaguar"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S01"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S03"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S04"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S05"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S07"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S09"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S13"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S16"
+   ],
+   "what": "band move",
+   "primary": 2,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S17"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S18"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S20"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S21"
+   ],
+   "what": "band move",
+   "primary": 2,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S34",
+   "unit": [
+    "v0.23",
+    "S23"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.19",
+    "Audeze"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.19",
+    "Audio-Technica"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.19",
+    "Beyerdynamic"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.20",
+    "Goop"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.20",
+    "Rare Beauty"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.20",
+    "Rhode"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.20",
+    "Tower 28"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.21",
+    "Bobbi Brown"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.21",
+    "Laura Mercier"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.21",
+    "MAC Cosmetics"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.21",
+    "NYX Professional Makeup"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.22",
+    "Chevrolet"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.22",
+    "Jaguar"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S08"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S10"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S11"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S18"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S20"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S24"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.20",
+    "Tower 28"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.22",
+    "Lucid"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.22",
+    "Mercury"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "within noise"
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.19",
+    "Stax"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.20",
+    "Goop"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.20",
+    "Rare Beauty"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.20",
+    "Rhode"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.21",
+    "Charlotte Tilbury"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.21",
+    "Giorgio Armani Beauty"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.21",
+    "Kylie Cosmetics"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.21",
+    "L'Oréal Paris"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.22",
+    "Hyundai"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.22",
+    "Rolls-Royce"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.23",
+    "S01"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.23",
+    "S06"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.23",
+    "S07"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.23",
+    "S10"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "L13",
+   "unit": [
+    "v0.23",
+    "S12"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Denon"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Final Audio"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Spirit Torino"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Chanel Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Clé de Peau Beauté"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Dior Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "La Prairie"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Lancôme"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Chantecaille"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "CoverGirl"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Milani Cosmetics"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Revlon"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Wet n Wild"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.22",
+    "Fisker"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.22",
+    "Mercury"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.22",
+    "Oldsmobile"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.22",
+    "Plymouth"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.22",
+    "Pontiac"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.22",
+    "Saturn"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S12"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S18"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Audeze"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Dan Clark Audio"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Grado"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "HiFiMan"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Koss"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Meze"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.19",
+    "Sony"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Drunk Elephant"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Eucerin"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Fenty Skin"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Goop"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "La Roche-Posay"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Rare Beauty"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Rhode"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "The Ordinary"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.20",
+    "Tower 28"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Anastasia Beverly Hills"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Bobbi Brown"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Giorgio Armani Beauty"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Haus Labs"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Kylie Cosmetics"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "L'Oréal Paris"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "MAC Cosmetics"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "NYX Professional Makeup"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Pat McGrath Labs"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.21",
+    "Tom Ford Beauty"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.22",
+    "Chevrolet"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S01"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S03"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S04"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S05"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S07"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S08"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S09"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S10"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S11"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": -2
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S13"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S16"
+   ],
+   "what": "band move",
+   "primary": 2,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S17"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S21"
+   ],
+   "what": "band move",
+   "primary": 2,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S23"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X35",
+   "unit": [
+    "v0.23",
+    "S24"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Denon"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Final Audio"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Spirit Torino"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "Chanel Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "Clé de Peau Beauté"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "Dior Beauty"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "La Prairie"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "Lancôme"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Chantecaille"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "CoverGirl"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Milani Cosmetics"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Revlon"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Wet n Wild"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Fisker"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Mercury"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Oldsmobile"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Plymouth"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Polestar"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Pontiac"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Saturn"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S07"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S18"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Audeze"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Dan Clark Audio"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Grado"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "HiFiMan"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Koss"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Meze"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Sony"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.19",
+    "Stax"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "Drunk Elephant"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "Eucerin"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "Fenty Skin"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "La Roche-Posay"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "The Ordinary"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.20",
+    "Tower 28"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Anastasia Beverly Hills"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Bobbi Brown"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Charlotte Tilbury"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Haus Labs"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "MAC Cosmetics"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "NYX Professional Makeup"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Pat McGrath Labs"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.21",
+    "Tom Ford Beauty"
+   ],
+   "what": "band move",
+   "primary": -2,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Chevrolet"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Hyundai"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.22",
+    "Rolls-Royce"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S03"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S04"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S05"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S06"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S08"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S09"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S11"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": -2
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S12"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S13"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S16"
+   ],
+   "what": "band move",
+   "primary": 2,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S17"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S21"
+   ],
+   "what": "band move",
+   "primary": 2,
+   "sensitivity": 1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S23"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "X15",
+   "unit": [
+    "v0.23",
+    "S24"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Fisker"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Mercury"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Oldsmobile"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Plymouth"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Polestar"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Pontiac"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Saturn"
+   ],
+   "what": "label",
+   "primary": "",
+   "sensitivity": "no noise test"
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Honda"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Hyundai"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "V32",
+   "unit": [
+    "v0.22",
+    "Lucid"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  }
+ ]
+}

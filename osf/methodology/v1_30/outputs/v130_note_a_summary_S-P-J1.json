@@ -1,0 +1,280 @@
+{
+ "context": "S-P-J1",
+ "gates": {
+  "G0": {
+   "gate": "G0",
+   "passed": true,
+   "checked": 117,
+   "mismatches": 0
+  },
+  "G1": {
+   "gate": "G1",
+   "passed": true,
+   "rows": 336,
+   "mismatches": 0
+  },
+  "G2": {
+   "gate": "G2",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G3": {
+   "gate": "G3",
+   "passed": true,
+   "rows": 224,
+   "mismatches": 0
+  },
+  "G4": {
+   "gate": "G4",
+   "passed": true,
+   "per_wave": {
+    "t1": {
+     "match": true
+    },
+    "t2": {
+     "match": true
+    },
+    "t3": {
+     "match": true
+    },
+    "t4": {
+     "match": true
+    },
+    "t5": {
+     "match": true
+    }
+   },
+   "mismatches": 0,
+   "_detail_counts_only": {
+    "t1": {
+     "changed": 1,
+     "expected": 1,
+     "wrong_direction": 0,
+     "match": true
+    },
+    "t2": {
+     "changed": 0,
+     "expected": 0,
+     "wrong_direction": 0,
+     "match": true
+    },
+    "t3": {
+     "changed": 2,
+     "expected": 2,
+     "wrong_direction": 0,
+     "match": true
+    },
+    "t4": {
+     "changed": 46,
+     "expected": 46,
+     "wrong_direction": 0,
+     "match": true
+    },
+    "t5": {
+     "changed": 56,
+     "expected": 56,
+     "wrong_direction": 0,
+     "match": true
+    }
+   }
+  },
+  "G5": {
+   "gate": "G5",
+   "passed": true,
+   "checked": 462,
+   "mismatches": 0
+  },
+  "G6": {
+   "gate": "G6",
+   "passed": true,
+   "mismatches": 0,
+   "units": 112
+  },
+  "G7": {
+   "gate": "G7",
+   "passed": true,
+   "mismatches": 0,
+   "failed": [],
+   "synthetic_draws": 200
+  },
+  "G8": {
+   "gate": "G8",
+   "passed": true,
+   "units": 24,
+   "mismatches": 0
+  }
+ },
+ "seen_before_lock": [
+  "S12 merged floor cell ('B0 or B1' to 'B0 or B1'), pooled: 56 of 57 published (v0.34)",
+  "S23 merged floor cell, pooled and per category (v0.41 H_Phantom_LongPersistence, 56/58)",
+  "S34 merged floor cell (v0.42 erratum: 43 of 58 published; 42 of 58 with t4 corrected)",
+  "S45 merged floor cell (v0.45 section 2.8 item 3; paper r1)",
+  "S34 unit-weighted mean of PANEL (+0.046 published; +0.051 with t4 corrected, t3 as published)",
+  "S45 unit-weighted mean of CATEGORY (-0.003, v0.45 paper section 3.2)",
+  "S45 reading under section 4.9 rule 1 and section 5.9 rule 1 (v0.45 H_Stab_Drift CONFIRMED, SR 0.997)",
+  "V32 split and table (functions of v0.32's published counts_A and counts_B)",
+  "Section 5.8 noise widths (index rules v1.0 line 57: a neighbouring figure on P)",
+  "S-P on S45, automotive: recognition part zero (v0.22 Phase A coded tables identical at t4 and t5, by hash)"
+ ],
+ "pairs": {
+  "S45": {
+   "pair": "S45",
+   "kind": "fixed",
+   "units": 24,
+   "boundary_units": 0,
+   "unchanged_units_rule_4": 4,
+   "unchanged_by_category": {
+    "v0.23": 4
+   },
+   "boundary_by_category": {},
+   "largest_abs_residual": {
+    "exact": "0/1",
+    "display": 0.0
+   },
+   "unit_weighted_mean_category_part": {
+    "exact": "-100/243",
+    "display": -0.411522633744856
+   },
+   "SS": {
+    "pooled": {
+     "SS_C": {
+      "exact": "80000/19683",
+      "display": 4.064421074023269
+     },
+     "SS_D": {
+      "exact": "3880000/19683",
+      "display": 197.12442209012855
+     },
+     "share_C": {
+      "exact": "2/99",
+      "display": 0.020202020202020204
+     }
+    },
+    "v0.23": {
+     "SS_C": {
+      "exact": "80000/19683",
+      "display": 4.064421074023269
+     },
+     "SS_D": {
+      "exact": "3880000/19683",
+      "display": 197.12442209012855
+     },
+     "share_C": {
+      "exact": "2/99",
+      "display": 0.020202020202020204
+     }
+    }
+   },
+   "units_beyond_noise_unadjusted": 1,
+   "units_beyond_noise_BH": 0,
+   "expected_unadjusted_under_global_null": {
+    "exact": "1/1",
+    "display": 1.0
+   },
+   "m_unit_tests": 20,
+   "SS_D_null": {
+    "observed": {
+     "exact": "3880000/19683",
+     "display": 197.12442209012855
+    },
+    "null_mean": {
+     "exact": "3438772/19683",
+     "display": 174.7077173195143
+    },
+    "null_p95": {
+     "exact": "620000/2187",
+     "display": 283.493369913123
+    }
+   },
+   "SS_D_null_per_category": {
+    "4": {
+     "null_mean_SS_D": {
+      "exact": "3438772/19683",
+      "display": 174.7077173195143
+     },
+     "null_p95_SS_D": {
+      "exact": "620000/2187",
+      "display": 283.493369913123
+     },
+     "observed_SS_D": {
+      "exact": "3880000/19683",
+      "display": 197.12442209012855
+     }
+    }
+   },
+   "reading_rule_1_within_baseline": true,
+   "p_C": {
+    "v0.23": {
+     "exact": "6075/10001",
+     "display": 0.6074392560743925
+    }
+   },
+   "seed": 130015,
+   "draws": 10000
+  }
+ },
+ "units_without_P": [],
+ "differences_from_primary": [
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S08"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S10"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": 1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S11"
+   ],
+   "what": "band move",
+   "primary": 0,
+   "sensitivity": -1
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S18"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S20"
+   ],
+   "what": "band move",
+   "primary": -1,
+   "sensitivity": 0
+  },
+  {
+   "pair": "S45",
+   "unit": [
+    "v0.23",
+    "S24"
+   ],
+   "what": "band move",
+   "primary": 1,
+   "sensitivity": 0
+  }
+ ]
+}

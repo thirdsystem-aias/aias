@@ -1,0 +1,482 @@
+{
+ "context": "S-P-J1",
+ "seen_before_lock": [
+  "S12 merged floor cell ('B0 or B1' to 'B0 or B1'), pooled: 56 of 57 published (v0.34)",
+  "S23 merged floor cell, pooled and per category (v0.41 H_Phantom_LongPersistence, 56/58)",
+  "S34 merged floor cell (v0.42 erratum: 43 of 58 published; 42 of 58 with t4 corrected)",
+  "S45 merged floor cell (v0.45 section 2.8 item 3; paper r1)",
+  "S34 unit-weighted mean of PANEL (+0.046 published; +0.051 with t4 corrected, t3 as published)",
+  "S45 unit-weighted mean of CATEGORY (-0.003, v0.45 paper section 3.2)",
+  "S45 reading under section 4.9 rule 1 and section 5.9 rule 1 (v0.45 H_Stab_Drift CONFIRMED, SR 0.997)",
+  "V32 split and table (functions of v0.32's published counts_A and counts_B)",
+  "Section 5.8 noise widths (index rules v1.0 line 57: a neighbouring figure on P)",
+  "S-P on S45, automotive: recognition part zero (v0.22 Phase A coded tables identical at t4 and t5, by hash)"
+ ],
+ "trending": null,
+ "search_flags": null,
+ "pairs": {
+  "S45": {
+   "severity": {
+    "pooled": {
+     "n": 24,
+     "risers": 1,
+     "fallers": 1,
+     "unchanged": 22,
+     "risers_to_fallers": "1 : 1",
+     "avg_band_move": {
+      "exact": "0/1",
+      "display": 0.0
+     },
+     "mean_abs_band_move": {
+      "exact": "1/12",
+      "display": 0.08333333333333333
+     },
+     "share_two_plus": {
+      "exact": "0/1",
+      "display": 0.0
+     },
+     "changed": 2,
+     "band_sizes": {
+      "start": [
+       7,
+       11,
+       6
+      ],
+      "end": [
+       7,
+       11,
+       6
+      ]
+     },
+     "closed_before_start_registry": 0,
+     "closed_during_span_program_record": "none recorded",
+     "null_percentiles": {
+      "risers": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "0/1",
+        "display": 0.0
+       },
+       "p97_5": {
+        "exact": "2/1",
+        "display": 2.0
+       },
+       "mean": {
+        "exact": "9531/10000",
+        "display": 0.9531
+       }
+      },
+      "fallers": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "0/1",
+        "display": 0.0
+       },
+       "p97_5": {
+        "exact": "2/1",
+        "display": 2.0
+       },
+       "mean": {
+        "exact": "1897/2000",
+        "display": 0.9485
+       }
+      },
+      "changed": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "0/1",
+        "display": 0.0
+       },
+       "p97_5": {
+        "exact": "4/1",
+        "display": 4.0
+       },
+       "mean": {
+        "exact": "2377/1250",
+        "display": 1.9016
+       }
+      },
+      "avg_band_move": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "-1/12",
+        "display": -0.08333333333333333
+       },
+       "p97_5": {
+        "exact": "1/12",
+        "display": 0.08333333333333333
+       },
+       "mean": {
+        "exact": "23/120000",
+        "display": 0.00019166666666666667
+       }
+      },
+      "top": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "5/6",
+        "display": 0.8333333333333334
+       },
+       "p97_5": {
+        "exact": "1/1",
+        "display": 1.0
+       },
+       "mean": {
+        "exact": "268019/280000",
+        "display": 0.9572107142857142
+       }
+      },
+      "bottom": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "3/4",
+        "display": 0.75
+       },
+       "p97_5": {
+        "exact": "1/1",
+        "display": 1.0
+       },
+       "mean": {
+        "exact": "4515389/5040000",
+        "display": 0.8959105158730158
+       }
+      },
+      "bottom_nonzero": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "1/2",
+        "display": 0.5
+       },
+       "p97_5": {
+        "exact": "1/1",
+        "display": 1.0
+       },
+       "mean": {
+        "exact": "828631/1050000",
+        "display": 0.789172380952381
+       }
+      }
+     },
+     "reading_rule_1": "within the baseline"
+    },
+    "v0.23": {
+     "n": 24,
+     "risers": 1,
+     "fallers": 1,
+     "unchanged": 22,
+     "risers_to_fallers": "1 : 1",
+     "avg_band_move": {
+      "exact": "0/1",
+      "display": 0.0
+     },
+     "mean_abs_band_move": {
+      "exact": "1/12",
+      "display": 0.08333333333333333
+     },
+     "share_two_plus": {
+      "exact": "0/1",
+      "display": 0.0
+     },
+     "changed": 2,
+     "band_sizes": {
+      "start": [
+       7,
+       11,
+       6
+      ],
+      "end": [
+       7,
+       11,
+       6
+      ]
+     },
+     "closed_before_start_registry": 0,
+     "closed_during_span_program_record": "none recorded",
+     "null_percentiles": {
+      "risers": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "0/1",
+        "display": 0.0
+       },
+       "p97_5": {
+        "exact": "2/1",
+        "display": 2.0
+       },
+       "mean": {
+        "exact": "9531/10000",
+        "display": 0.9531
+       }
+      },
+      "fallers": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "0/1",
+        "display": 0.0
+       },
+       "p97_5": {
+        "exact": "2/1",
+        "display": 2.0
+       },
+       "mean": {
+        "exact": "1897/2000",
+        "display": 0.9485
+       }
+      },
+      "changed": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "0/1",
+        "display": 0.0
+       },
+       "p97_5": {
+        "exact": "4/1",
+        "display": 4.0
+       },
+       "mean": {
+        "exact": "2377/1250",
+        "display": 1.9016
+       }
+      },
+      "avg_band_move": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "-1/12",
+        "display": -0.08333333333333333
+       },
+       "p97_5": {
+        "exact": "1/12",
+        "display": 0.08333333333333333
+       },
+       "mean": {
+        "exact": "23/120000",
+        "display": 0.00019166666666666667
+       }
+      },
+      "top": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "5/6",
+        "display": 0.8333333333333334
+       },
+       "p97_5": {
+        "exact": "1/1",
+        "display": 1.0
+       },
+       "mean": {
+        "exact": "268019/280000",
+        "display": 0.9572107142857142
+       }
+      },
+      "bottom": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "3/4",
+        "display": 0.75
+       },
+       "p97_5": {
+        "exact": "1/1",
+        "display": 1.0
+       },
+       "mean": {
+        "exact": "4515389/5040000",
+        "display": 0.8959105158730158
+       }
+      },
+      "bottom_nonzero": {
+       "n": 10000,
+       "p2_5": {
+        "exact": "1/2",
+        "display": 0.5
+       },
+       "p97_5": {
+        "exact": "1/1",
+        "display": 1.0
+       },
+       "mean": {
+        "exact": "828631/1050000",
+        "display": 0.789172380952381
+       }
+      }
+     },
+     "reading_rule_1": "within the baseline"
+    }
+   },
+   "persistence": {
+    "v0.23": {
+     "top": {
+      "num": 6,
+      "den": 6,
+      "share": {
+       "exact": "1/1",
+       "display": 1.0
+      },
+      "quartile_size": 6
+     },
+     "bottom": {
+      "num": 6,
+      "den": 7,
+      "share": {
+       "exact": "6/7",
+       "display": 0.8571428571428571
+      },
+      "quartile_size": 7
+     },
+     "bottom_nonzero": {
+      "num": 4,
+      "den": 5,
+      "share": {
+       "exact": "4/5",
+       "display": 0.8
+      },
+      "quartile_size": 5
+     }
+    },
+    "pooled": {
+     "top": {
+      "num": 6,
+      "den": 6,
+      "share": {
+       "exact": "1/1",
+       "display": 1.0
+      }
+     },
+     "bottom": {
+      "num": 6,
+      "den": 7,
+      "share": {
+       "exact": "6/7",
+       "display": 0.8571428571428571
+      }
+     },
+     "bottom_nonzero": {
+      "num": 4,
+      "den": 5,
+      "share": {
+       "exact": "4/5",
+       "display": 0.8
+      }
+     }
+    }
+   },
+   "noise_widths": null,
+   "row_shares": {
+    "pooled": [
+     [
+      {
+       "exact": "6/7",
+       "display": 0.8571428571428571
+      },
+      {
+       "exact": "1/7",
+       "display": 0.14285714285714285
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      }
+     ],
+     [
+      {
+       "exact": "1/11",
+       "display": 0.09090909090909091
+      },
+      {
+       "exact": "10/11",
+       "display": 0.9090909090909091
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      }
+     ],
+     [
+      {
+       "exact": "0/1",
+       "display": 0.0
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      },
+      {
+       "exact": "1/1",
+       "display": 1.0
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      }
+     ],
+     null
+    ],
+    "v0.23": [
+     [
+      {
+       "exact": "6/7",
+       "display": 0.8571428571428571
+      },
+      {
+       "exact": "1/7",
+       "display": 0.14285714285714285
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      }
+     ],
+     [
+      {
+       "exact": "1/11",
+       "display": 0.09090909090909091
+      },
+      {
+       "exact": "10/11",
+       "display": 0.9090909090909091
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      }
+     ],
+     [
+      {
+       "exact": "0/1",
+       "display": 0.0
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      },
+      {
+       "exact": "1/1",
+       "display": 1.0
+      },
+      {
+       "exact": "0/1",
+       "display": 0.0
+      }
+     ],
+     null
+    ]
+   },
+   "replicate_baseline": null
+  }
+ }
+}
