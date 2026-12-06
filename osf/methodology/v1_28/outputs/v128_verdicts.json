@@ -1,0 +1,743 @@
+{
+ "panel": {
+  "panel": [
+   "claude-fable-5-2",
+   "gpt-6-astra",
+   "gemini-4-argon"
+  ],
+  "dropped": [],
+  "replaced": [],
+  "cap": null,
+  "label": null,
+  "min_models_naming": 2
+ },
+ "mc_situation": {
+  "INS": {
+   "passed": true,
+   "pooled_mean_J_within_minus_J_between": 0.29680906869551565,
+   "pooled_mean_J_between": 0.509871243937178,
+   "cells_used": 9
+  },
+  "HOT": {
+   "passed": true,
+   "pooled_mean_J_within_minus_J_between": 0.40493221505126265,
+   "pooled_mean_J_between": 0.42340930674264005,
+   "cells_used": 9
+  },
+  "GRO": {
+   "passed": true,
+   "pooled_mean_J_within_minus_J_between": 0.41427316070173215,
+   "pooled_mean_J_between": 0.41555173221839886,
+   "cells_used": 9
+  },
+  "QSR": {
+   "passed": true,
+   "pooled_mean_J_within_minus_J_between": 0.5101619907022839,
+   "pooled_mean_J_between": 0.33148778368558585,
+   "cells_used": 9
+  },
+  "APR": {
+   "passed": true,
+   "pooled_mean_J_within_minus_J_between": 0.3569882057977296,
+   "pooled_mean_J_between": 0.4248523081856415,
+   "cells_used": 9
+  },
+  "PHA": {
+   "passed": true,
+   "pooled_mean_J_within_minus_J_between": 0.2687531468667001,
+   "pooled_mean_J_between": 0.5703258517361082,
+   "cells_used": 9
+  },
+  "CVF": {
+   "passed": true,
+   "pooled_mean_J_within_minus_J_between": 0.3695923548029776,
+   "pooled_mean_J_between": 0.46746382094367445,
+   "cells_used": 9
+  },
+  "FAS": {
+   "passed": true,
+   "pooled_mean_J_within_minus_J_between": 0.4645752862896059,
+   "pooled_mean_J_between": 0.21491170273221555,
+   "cells_used": 9
+  }
+ },
+ "industries_failing_mc_situation": [],
+ "mc_registry_share": {
+  "INS": {
+   "share": 1.0,
+   "answers": 126,
+   "flag": false
+  },
+  "HOT": {
+   "share": 1.0,
+   "answers": 126,
+   "flag": false
+  },
+  "GRO": {
+   "share": 1.0,
+   "answers": 126,
+   "flag": false
+  },
+  "QSR": {
+   "share": 1.0,
+   "answers": 126,
+   "flag": false
+  },
+  "APR": {
+   "share": 1.0,
+   "answers": 126,
+   "flag": false
+  },
+  "PHA": {
+   "share": 1.0,
+   "answers": 126,
+   "flag": false
+  },
+  "CVF": {
+   "share": 1.0,
+   "answers": 126,
+   "flag": false
+  },
+  "FAS": {
+   "share": 0.9603174603174603,
+   "answers": 126,
+   "flag": false
+  }
+ },
+ "mc_naming_rate": {
+  "rho_w": -0.05600169638222787,
+  "n": 97
+ },
+ "mc_cov_ties": {
+  "exact_equal_pairs": 0,
+  "pairs_closer_than_tol_not_equal": 0,
+  "tol": 1e-09
+ },
+ "rated_units": 97,
+ "primary": {
+  "h35": {
+   "n": 91,
+   "per_category": {
+    "APR": 14,
+    "CVF": 11,
+    "FAS": 15,
+    "GRO": 6,
+    "HOT": 10,
+    "INS": 10,
+    "PHA": 11,
+    "QSR": 14
+   },
+   "eligible_il_units": 115,
+   "primary": {
+    "rho_w": 0.05025367775152524,
+    "p_perm_two_sided": 0.6719328067193281,
+    "n_perm": 10000,
+    "verdict": "FALSIFIED"
+   },
+   "robust": {
+    "partial_rho_given_P": 0.02788887976887996,
+    "p_perm_two_sided": 0.813018698130187,
+    "partial_band": "NULL",
+    "cell": "CLEAN NULL"
+   },
+   "cue_type": {
+    "rho_w": -0.28124426671467634,
+    "p_perm_two_sided": 0.0170982901709829,
+    "n": 91,
+    "verdict": "MARGINAL"
+   }
+  },
+  "verdicts_before_cap": {
+   "primary": "FALSIFIED",
+   "robust_cell": "CLEAN NULL",
+   "cue_type": "MARGINAL"
+  },
+  "verdicts": {
+   "primary": "FALSIFIED",
+   "robust_cell": "CLEAN NULL",
+   "cue_type": "MARGINAL"
+  },
+  "labels": [
+   "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+  ],
+  "notes": {}
+ },
+ "bootstrap": {
+  "n": 91,
+  "rho_w": {
+   "ci95": [
+    -0.17550533778403907,
+    0.2600923913945126
+   ],
+   "n_draws": 10000,
+   "dropped_nonfinite": 0
+  },
+  "partial": {
+   "ci95": [
+    -0.19701844729958073,
+    0.24463443067057405
+   ],
+   "n_draws": 10000,
+   "dropped_nonfinite": 0
+  }
+ },
+ "sensitivities": {
+  "S-COI": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 81,
+   "note": null
+  },
+  "S-Floor6": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 104,
+   "note": null
+  },
+  "S-Cov-ties": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 91,
+   "note": null
+  },
+  "S-LOCO-INS": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 81,
+   "note": null
+  },
+  "S-LOCO-HOT": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 81,
+   "note": null
+  },
+  "S-LOCO-GRO": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 85,
+   "note": null
+  },
+  "S-LOCO-QSR": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 77,
+   "note": null
+  },
+  "S-LOCO-APR": {
+   "verdicts": {
+    "primary": "MARGINAL",
+    "robust_cell": "MARGINAL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 77,
+   "note": null
+  },
+  "S-LOCO-PHA": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 80,
+   "note": null
+  },
+  "S-LOCO-CVF": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 80,
+   "note": null
+  },
+  "S-LOCO-FAS": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 76,
+   "note": null
+  },
+  "S-IL-float": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 91,
+   "note": null
+  },
+  "S-IL-noq5": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 90,
+   "note": null
+  }
+ },
+ "pooled": {
+  "primary": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 117,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ],
+   "label": "not blind: 26 of its units have public inputs"
+  },
+  "S-COI": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 104,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-Floor6": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 139,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-INS": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 107,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-HOT": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 107,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-GRO": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 111,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-QSR": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 103,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-APR": {
+   "verdicts": {
+    "primary": "MARGINAL",
+    "robust_cell": "MARGINAL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 103,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-PHA": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 106,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-CVF": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 106,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-FAS": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 102,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-v0.20": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 111,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-v0.21": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 105,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-LOCO-v0.22": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 109,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-IL-float": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 117,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-Cov-ties": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 117,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-Alias": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 117,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-IL-noq5": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 116,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ]
+  },
+  "S-Q": {
+   "verdicts": {
+    "primary": "FALSIFIED",
+    "robust_cell": "CLEAN NULL",
+    "cue_type": "MARGINAL"
+   },
+   "n": 117,
+   "labels": [
+    "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+   ],
+   "label": "trio part on the S-Q tables, both sides"
+  }
+ },
+ "gates": {
+  "G-P0": {
+   "passed": true
+  },
+  "G-P1": {
+   "passed": true
+  },
+  "G-P2": {
+   "gate": "G-P2",
+   "passed": true,
+   "eligible": 51,
+   "differing_keys": [],
+   "paired_n": 26,
+   "paired_per_category": {
+    "v0.20": 6,
+    "v0.21": 12,
+    "v0.22": 8
+   }
+  },
+  "G-P4_coder_pin": {
+   "passed": true
+  },
+  "G-P5": {
+   "gate": "G-P5",
+   "units": 112,
+   "passed": true,
+   "differing_keys": []
+  },
+  "G-P6": {
+   "gate": "G-P6",
+   "passed": true,
+   "missing": []
+  },
+  "all_passed": true,
+  "G-P3": {
+   "gate": "G-P3",
+   "units": 159,
+   "passed": true,
+   "differing_keys": []
+  },
+  "G-P4_probes_sent": {
+   "passed": true
+  }
+ },
+ "mc_flags": {
+  "MC_Complete": {
+   "share": 1.0,
+   "flag": false,
+   "per_model": {
+    "claude-fable-5-2": 1.0,
+    "gpt-6-astra": 1.0,
+    "gemini-4-argon": 1.0
+   }
+  },
+  "MC_Truncation": {
+   "claude-fable-5-2": {
+    "share": 0.0,
+    "flag": false
+   },
+   "gpt-6-astra": {
+    "share": 0.0,
+    "flag": false
+   },
+   "gemini-4-argon": {
+    "share": 0.0,
+    "flag": false
+   }
+  }
+ },
+ "mc_alias": {
+  "INS02": {
+   "matches": 226,
+   "prose_initial": 14
+  },
+  "INS05": {
+   "matches": 181,
+   "prose_initial": 5
+  },
+  "INS06": {
+   "matches": 20,
+   "prose_initial": 2
+  },
+  "INS08": {
+   "matches": 90,
+   "prose_initial": 1
+  },
+  "INS09": {
+   "matches": 10,
+   "prose_initial": 0
+  },
+  "INS12": {
+   "matches": 198,
+   "prose_initial": 6
+  },
+  "INS13": {
+   "matches": 127,
+   "prose_initial": 7
+  },
+  "INS14": {
+   "matches": 14,
+   "prose_initial": 2
+  },
+  "INS15": {
+   "matches": 0,
+   "prose_initial": 0
+  },
+  "HOT05": {
+   "matches": 106,
+   "prose_initial": 0
+  },
+  "HOT13": {
+   "matches": 58,
+   "prose_initial": 1
+  },
+  "HOT14": {
+   "matches": 0,
+   "prose_initial": 0
+  },
+  "HOT20": {
+   "matches": 0,
+   "prose_initial": 0
+  },
+  "GRO05": {
+   "matches": 168,
+   "prose_initial": 9
+  },
+  "GRO11": {
+   "matches": 91,
+   "prose_initial": 4
+  },
+  "GRO20": {
+   "matches": 0,
+   "prose_initial": 0
+  },
+  "QSR07": {
+   "matches": 81,
+   "prose_initial": 3
+  },
+  "QSR09": {
+   "matches": 45,
+   "prose_initial": 1
+  },
+  "QSR10": {
+   "matches": 22,
+   "prose_initial": 3
+  },
+  "QSR20": {
+   "matches": 11,
+   "prose_initial": 1
+  },
+  "APR02": {
+   "matches": 44,
+   "prose_initial": 0
+  },
+  "APR06": {
+   "matches": 76,
+   "prose_initial": 2
+  },
+  "APR07": {
+   "matches": 27,
+   "prose_initial": 0
+  },
+  "PHA01": {
+   "matches": 410,
+   "prose_initial": 9
+  },
+  "CVF05": {
+   "matches": 303,
+   "prose_initial": 4
+  },
+  "CVF07": {
+   "matches": 5,
+   "prose_initial": 0
+  },
+  "CVF11": {
+   "matches": 206,
+   "prose_initial": 7
+  },
+  "CVF16": {
+   "matches": 0,
+   "prose_initial": 0
+  },
+  "CVF18": {
+   "matches": 7,
+   "prose_initial": 0
+  },
+  "FAS06": {
+   "matches": 117,
+   "prose_initial": 0
+  },
+  "FAS13": {
+   "matches": 3,
+   "prose_initial": 0
+  },
+  "FAS14": {
+   "matches": 9,
+   "prose_initial": 0
+  },
+  "FAS16": {
+   "matches": 35,
+   "prose_initial": 1
+  },
+  "FAS18": {
+   "matches": 105,
+   "prose_initial": 0
+  },
+  "FAS22": {
+   "matches": 0,
+   "prose_initial": 0
+  }
+ },
+ "mc_oddchar": {
+  "answers_flagged": 0,
+  "units": []
+ },
+ "il_reliability": {
+  "pairwise_rho_w": [
+   0.9192686056458511,
+   0.8833743056717002,
+   0.9085890465720827
+  ],
+  "mean": 0.9037439859632114,
+  "spearman_brown_3": 0.9657145408994431,
+  "floor": 0.5,
+  "label": null
+ },
+ "v126_study_verdict": "FALSIFIED"
+}
