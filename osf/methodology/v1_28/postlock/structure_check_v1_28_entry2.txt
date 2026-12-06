@@ -1,0 +1,366 @@
+STAGE /Users/pablou/aias/_worktrees/_runner_tmp/r1206_v128_stage exists=True
+PASS V/anchor/osf_anchor_v1_28.json file exists
+PASS V/data/v128_raw.jsonl file exists
+PASS V/prereg/probes_v1_28.jsonl file exists
+PASS V/outputs absent or empty
+KEYS V/data/v128_raw.jsonl: phase, call_id, substrate, category, probe_id, role, w, half, model_requested, provider, served_model, served_ok, condition, run, pass, prompt, system, text, status, error, finish_reason, input_tokens, output_tokens, thinking_tokens, settings, attempts, empty_retry, paused_continued, billed_attempts, usd_billed, guard_stop, probes_sha256, started_utc, finished_utc, paper_a_call_code_sha256
+ROWS V/data/v128_raw.jsonl: 1080
+PASS V/data/v128_raw.jsonl call_id
+PASS V/data/v128_raw.jsonl probe_id
+PASS V/data/v128_raw.jsonl substrate
+PASS V/data/v128_raw.jsonl model_requested
+PASS V/data/v128_raw.jsonl run
+PASS V/data/v128_raw.jsonl status
+PASS V/data/v128_raw.jsonl text
+PASS V/data/v128_raw.jsonl condition
+PASS V/data/v128_raw.jsonl started_utc
+PASS V/data/v128_raw.jsonl served_ok
+PASS V/data/v128_raw.jsonl settings
+PASS V/data/v128_raw.jsonl probes_sha256
+PASS V/data/v128_raw.jsonl error
+PASS V/data/v128_raw.jsonl finish_reason
+KEYS V/prereg/probes_v1_28.jsonl: probe_id, substrate, category, w, half, role, situation, prompt
+ROWS V/prereg/probes_v1_28.jsonl: 120
+PASS V/prereg/probes_v1_28.jsonl probe_id
+PASS V/prereg/probes_v1_28.jsonl role
+PASS V/prereg/probes_v1_28.jsonl substrate
+PASS V/prereg/probes_v1_28.jsonl w
+PASS V/prereg/probes_v1_28.jsonl half
+KEYS osf/v44/prereg/probes_v0_44.jsonl: substrate, phase, probe_id, frame_id, channel, system, prompt, template_origin, source_script, brand_id, brand, tier
+ROWS osf/v44/prereg/probes_v0_44.jsonl: 207
+PASS osf/v44/prereg/probes_v0_44.jsonl phase
+PASS osf/v44/prereg/probes_v0_44.jsonl channel
+PASS osf/v44/prereg/probes_v0_44.jsonl frame_id
+PASS osf/v44/prereg/probes_v0_44.jsonl substrate
+PASS osf/v44/prereg/probes_v0_44.jsonl probe_id
+HEADER osf/v44/data/coded/v44_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS osf/v44/data/coded/v44_phase_b.csv: 8586
+PASS osf/v44/data/coded/v44_phase_b.csv model
+PASS osf/v44/data/coded/v44_phase_b.csv condition
+PASS osf/v44/data/coded/v44_phase_b.csv substrate
+PASS osf/v44/data/coded/v44_phase_b.csv call_id
+PASS osf/v44/data/coded/v44_phase_b.csv run
+PASS osf/v44/data/coded/v44_phase_b.csv probe_id
+PASS osf/v44/data/coded/v44_phase_b.csv brand
+PASS osf/v44/data/coded/v44_phase_b.csv mentioned
+HEADER osf/v44/data/coded/v44_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS osf/v44/data/coded/v44_phase_a.csv: 477
+PASS osf/v44/data/coded/v44_phase_a.csv model
+PASS osf/v44/data/coded/v44_phase_a.csv condition
+PASS osf/v44/data/coded/v44_phase_a.csv recognized
+PASS osf/v44/data/coded/v44_phase_a.csv substrate
+PASS osf/v44/data/coded/v44_phase_a.csv brand
+HEADER osf/v44/v44_unit_table.csv: industry, unit_id, brand, tier, eligible_rank, pi_hat, phi_b, phi_partition, phi_run_partitions, c_phi, rated, k_claude-fable-5-2, n_claude-fable-5-2, recognized_claude-fable-5-2, k_gpt-6-astra, n_gpt-6-astra, recognized_gpt-6-astra, k_gemini-4-argon, n_gemini-4-argon, recognized_gemini-4-argon
+ROWS osf/v44/v44_unit_table.csv: 159
+PASS osf/v44/v44_unit_table.csv pi_hat
+PASS osf/v44/v44_unit_table.csv substrate or industry (present: industry)
+PASS osf/v44/v44_unit_table.csv unit_id or brand (present: unit_id)
+REGISTRY industries: INS, HOT, GRO, QSR, APR, PHA, CVF, FAS
+REGISTRY units per industry: INS=23, HOT=20, GRO=20, QSR=21, APR=16, PHA=16, CVF=19, FAS=24
+ROWS registry units: 159
+PASS registry all 8 industry codes
+PASS registry units unit_id
+PASS registry units match_rule
+PASS coder AUDIT_FIELDS, Matcher, normalize, compile_unit, strip_urls, dedupe_calls, code_calls
+KEYS osf/methodology/v1_26/outputs/v126_verdicts.json: phase, primary_panel, panels, tests, verdicts, panels_used, MC_Situation, rated, parity_gates, MC, sensitivities, descriptives, inputs
+PASS osf/methodology/v1_26/outputs/v126_verdicts.json verdicts.overall
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl file exists
+PASS <stage>/osf/methodology/v1_12/v112_verdicts.json file exists
+PASS <stage>/osf/methodology/v1_12/v112_unit_table.csv file exists
+PASS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl file exists
+PASS <stage>/osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv file exists
+PASS <stage>/osf/v42/data/t4_raw.jsonl file exists
+PASS <stage>/osf/v42/prereg/probes_v0_42.jsonl file exists
+KEYS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl: phase, call_id, substrate, category, probe_id, role, w, half, model_requested, provider, served_model, served_ok, condition, run, pass, prompt, system, text, status, error, finish_reason, input_tokens, output_tokens, thinking_tokens, settings, attempts, empty_retry, paused_continued, billed_attempts, usd_billed, guard_stop, probes_sha256, started_utc, finished_utc
+ROWS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl: 900
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl call_id
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl model_requested
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl probe_id
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl run
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl substrate
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl status
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl text
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl condition
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl error
+PASS <stage>/osf/methodology/v1_12/data/v112_raw.jsonl served_model
+KEYS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl: probe_id, substrate, category, w, half, role, situation, prompt
+ROWS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl: 75
+PASS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl probe_id
+PASS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl substrate
+PASS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl role
+PASS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl prompt
+PASS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl w
+PASS <stage>/osf/methodology/v1_12/prereg/probes_v1_12.jsonl half
+KEYS <stage>/osf/v42/data/t4_raw.jsonl: call_id, substrate, phase, probe_id, brand_id, frame_id, model_requested, provider, served_model, condition, run, system, prompt, text, status, error, finish_reason, input_tokens, output_tokens, thinking_tokens, tool_use_prompt_tokens, search, paused_continued, attempts, empty_retry, started_utc, finished_utc, mode, usage_parts, cost_usd, batch_id, custom_id
+ROWS <stage>/osf/v42/data/t4_raw.jsonl: 990
+PASS <stage>/osf/v42/data/t4_raw.jsonl call_id
+PASS <stage>/osf/v42/data/t4_raw.jsonl model_requested
+PASS <stage>/osf/v42/data/t4_raw.jsonl condition
+PASS <stage>/osf/v42/data/t4_raw.jsonl phase
+PASS <stage>/osf/v42/data/t4_raw.jsonl run
+PASS <stage>/osf/v42/data/t4_raw.jsonl started_utc
+PASS <stage>/osf/v42/data/t4_raw.jsonl finished_utc
+PASS <stage>/osf/v42/data/t4_raw.jsonl served_model
+PASS <stage>/osf/v42/data/t4_raw.jsonl status
+PASS <stage>/osf/v42/data/t4_raw.jsonl text
+PASS <stage>/osf/v42/data/t4_raw.jsonl error
+KEYS <stage>/osf/v42/prereg/probes_v0_42.jsonl: substrate, phase, probe_id, probe_id_source, brand_id, system, prompt, source_runner, source_artifact, frame_id, channel, frame_load_bearing, brand, cell, cascade_order, spirit_type, tier
+ROWS <stage>/osf/v42/prereg/probes_v0_42.jsonl: 142
+PASS <stage>/osf/v42/prereg/probes_v0_42.jsonl phase
+PASS <stage>/osf/v42/prereg/probes_v0_42.jsonl channel
+PASS <stage>/osf/v42/prereg/probes_v0_42.jsonl substrate
+PASS <stage>/osf/v42/prereg/probes_v0_42.jsonl probe_id
+HEADER <stage>/osf/methodology/v1_12/v112_unit_table.csv: substrate, brand, primary_panel, cov_star, rated, n_b, models_naming, mean_beta, pi_cov, raw_cov_k1, raw_cov_k2, raw_cov_k3, cov_star_A, cov_star_B, cov_star_mid_S8, cov_star_equal_S3, cov_star_N3, cov_star_C3, cov_star_A4, comparator_source, P_comparator, C_star_comparator, pi_hat_N3_S0, t4_mentions_N3_S0, P_t3_legacy
+ROWS <stage>/osf/methodology/v1_12/v112_unit_table.csv: 112
+PASS <stage>/osf/methodology/v1_12/v112_unit_table.csv substrate
+PASS <stage>/osf/methodology/v1_12/v112_unit_table.csv brand
+PASS <stage>/osf/methodology/v1_12/v112_unit_table.csv P_comparator
+PASS <stage>/osf/methodology/v1_12/v112_unit_table.csv cov_star
+HEADER <stage>/osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv: substrate, brand, cell_t1, mean_recall_t1, recall_floor_flag_F, defunct_D, fisker_D4
+ROWS <stage>/osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv: 112
+PASS <stage>/osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv substrate
+PASS <stage>/osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv brand
+PASS <stage>/osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv recall_floor_flag_F
+PASS <stage>/osf/methodology/v1_19/prereg/phantom_roster_v1_19.csv defunct_D
+KEYS <stage>/osf/methodology/v1_12/v112_verdicts.json: phase, prereg, prereg_tag, seeds, draws, panels, primary_panel, models_dropped_section_7_3, parity_gates, comparators, paper_A_verdict, verdicts, legs, MC, delta_fits, gate_repeated_on, analysis_set, sensitivities, verdict_changes_under_sensitivities, descriptives, H5_ranking_source, inputs
+PASS <stage>/osf/methodology/v1_12/v112_verdicts.json panels
+PASS <stage>/osf/methodology/v1_12/v112_verdicts.json primary_panel
+HEADER <stage>/osf/methodology/v1_12/data/coded/v112_mentions.csv: call_id, substrate, probe_id, model, run, brand, mentioned
+ROWS <stage>/osf/methodology/v1_12/data/coded/v112_mentions.csv: 20160
+PASS <stage>/osf/methodology/v1_12/data/coded/v112_mentions.csv call_id
+PASS <stage>/osf/methodology/v1_12/data/coded/v112_mentions.csv brand
+PASS <stage>/osf/methodology/v1_12/data/coded/v112_mentions.csv mentioned
+PASS <stage>/osf/methodology/v1_12/data/coded/v112_mentions.csv run
+PASS <stage>/osf/methodology/v1_12/data/coded/registry_v1_12.json file exists and is a JSON object
+HEADER <stage>/osf/v42/data/coded/v19_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS <stage>/osf/v42/data/coded/v19_phase_a.csv: 48
+PASS <stage>/osf/v42/data/coded/v19_phase_a.csv call_id
+PASS <stage>/osf/v42/data/coded/v19_phase_a.csv substrate
+PASS <stage>/osf/v42/data/coded/v19_phase_a.csv brand
+PASS <stage>/osf/v42/data/coded/v19_phase_a.csv model
+PASS <stage>/osf/v42/data/coded/v19_phase_a.csv condition
+PASS <stage>/osf/v42/data/coded/v19_phase_a.csv run
+PASS <stage>/osf/v42/data/coded/v19_phase_a.csv probe_id
+PASS <stage>/osf/v42/data/coded/v19_phase_a.csv recognized
+HEADER <stage>/osf/v42/data/coded/v19_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS <stage>/osf/v42/data/coded/v19_phase_b.csv: 1728
+PASS <stage>/osf/v42/data/coded/v19_phase_b.csv call_id
+PASS <stage>/osf/v42/data/coded/v19_phase_b.csv substrate
+PASS <stage>/osf/v42/data/coded/v19_phase_b.csv brand
+PASS <stage>/osf/v42/data/coded/v19_phase_b.csv model
+PASS <stage>/osf/v42/data/coded/v19_phase_b.csv condition
+PASS <stage>/osf/v42/data/coded/v19_phase_b.csv run
+PASS <stage>/osf/v42/data/coded/v19_phase_b.csv probe_id
+PASS <stage>/osf/v42/data/coded/v19_phase_b.csv mentioned
+HEADER <stage>/osf/v42/data/coded/v20_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS <stage>/osf/v42/data/coded/v20_phase_a.csv: 72
+PASS <stage>/osf/v42/data/coded/v20_phase_a.csv call_id
+PASS <stage>/osf/v42/data/coded/v20_phase_a.csv substrate
+PASS <stage>/osf/v42/data/coded/v20_phase_a.csv brand
+PASS <stage>/osf/v42/data/coded/v20_phase_a.csv model
+PASS <stage>/osf/v42/data/coded/v20_phase_a.csv condition
+PASS <stage>/osf/v42/data/coded/v20_phase_a.csv run
+PASS <stage>/osf/v42/data/coded/v20_phase_a.csv probe_id
+PASS <stage>/osf/v42/data/coded/v20_phase_a.csv recognized
+HEADER <stage>/osf/v42/data/coded/v20_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS <stage>/osf/v42/data/coded/v20_phase_b.csv: 2592
+PASS <stage>/osf/v42/data/coded/v20_phase_b.csv call_id
+PASS <stage>/osf/v42/data/coded/v20_phase_b.csv substrate
+PASS <stage>/osf/v42/data/coded/v20_phase_b.csv brand
+PASS <stage>/osf/v42/data/coded/v20_phase_b.csv model
+PASS <stage>/osf/v42/data/coded/v20_phase_b.csv condition
+PASS <stage>/osf/v42/data/coded/v20_phase_b.csv run
+PASS <stage>/osf/v42/data/coded/v20_phase_b.csv probe_id
+PASS <stage>/osf/v42/data/coded/v20_phase_b.csv mentioned
+HEADER <stage>/osf/v42/data/coded/v21_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS <stage>/osf/v42/data/coded/v21_phase_a.csv: 72
+PASS <stage>/osf/v42/data/coded/v21_phase_a.csv call_id
+PASS <stage>/osf/v42/data/coded/v21_phase_a.csv substrate
+PASS <stage>/osf/v42/data/coded/v21_phase_a.csv brand
+PASS <stage>/osf/v42/data/coded/v21_phase_a.csv model
+PASS <stage>/osf/v42/data/coded/v21_phase_a.csv condition
+PASS <stage>/osf/v42/data/coded/v21_phase_a.csv run
+PASS <stage>/osf/v42/data/coded/v21_phase_a.csv probe_id
+PASS <stage>/osf/v42/data/coded/v21_phase_a.csv recognized
+HEADER <stage>/osf/v42/data/coded/v21_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS <stage>/osf/v42/data/coded/v21_phase_b.csv: 2592
+PASS <stage>/osf/v42/data/coded/v21_phase_b.csv call_id
+PASS <stage>/osf/v42/data/coded/v21_phase_b.csv substrate
+PASS <stage>/osf/v42/data/coded/v21_phase_b.csv brand
+PASS <stage>/osf/v42/data/coded/v21_phase_b.csv model
+PASS <stage>/osf/v42/data/coded/v21_phase_b.csv condition
+PASS <stage>/osf/v42/data/coded/v21_phase_b.csv run
+PASS <stage>/osf/v42/data/coded/v21_phase_b.csv probe_id
+PASS <stage>/osf/v42/data/coded/v21_phase_b.csv mentioned
+HEADER <stage>/osf/v42/data/coded/v22_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS <stage>/osf/v42/data/coded/v22_phase_a.csv: 72
+PASS <stage>/osf/v42/data/coded/v22_phase_a.csv call_id
+PASS <stage>/osf/v42/data/coded/v22_phase_a.csv substrate
+PASS <stage>/osf/v42/data/coded/v22_phase_a.csv brand
+PASS <stage>/osf/v42/data/coded/v22_phase_a.csv model
+PASS <stage>/osf/v42/data/coded/v22_phase_a.csv condition
+PASS <stage>/osf/v42/data/coded/v22_phase_a.csv run
+PASS <stage>/osf/v42/data/coded/v22_phase_a.csv probe_id
+PASS <stage>/osf/v42/data/coded/v22_phase_a.csv recognized
+HEADER <stage>/osf/v42/data/coded/v22_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS <stage>/osf/v42/data/coded/v22_phase_b.csv: 2592
+PASS <stage>/osf/v42/data/coded/v22_phase_b.csv call_id
+PASS <stage>/osf/v42/data/coded/v22_phase_b.csv substrate
+PASS <stage>/osf/v42/data/coded/v22_phase_b.csv brand
+PASS <stage>/osf/v42/data/coded/v22_phase_b.csv model
+PASS <stage>/osf/v42/data/coded/v22_phase_b.csv condition
+PASS <stage>/osf/v42/data/coded/v22_phase_b.csv run
+PASS <stage>/osf/v42/data/coded/v22_phase_b.csv probe_id
+PASS <stage>/osf/v42/data/coded/v22_phase_b.csv mentioned
+HEADER <stage>/osf/v42/data/coded/v23_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS <stage>/osf/v42/data/coded/v23_phase_a.csv: 72
+PASS <stage>/osf/v42/data/coded/v23_phase_a.csv call_id
+PASS <stage>/osf/v42/data/coded/v23_phase_a.csv substrate
+PASS <stage>/osf/v42/data/coded/v23_phase_a.csv brand
+PASS <stage>/osf/v42/data/coded/v23_phase_a.csv model
+PASS <stage>/osf/v42/data/coded/v23_phase_a.csv condition
+PASS <stage>/osf/v42/data/coded/v23_phase_a.csv run
+PASS <stage>/osf/v42/data/coded/v23_phase_a.csv probe_id
+PASS <stage>/osf/v42/data/coded/v23_phase_a.csv recognized
+HEADER <stage>/osf/v42/data/coded/v23_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS <stage>/osf/v42/data/coded/v23_phase_b.csv: 2592
+PASS <stage>/osf/v42/data/coded/v23_phase_b.csv call_id
+PASS <stage>/osf/v42/data/coded/v23_phase_b.csv substrate
+PASS <stage>/osf/v42/data/coded/v23_phase_b.csv brand
+PASS <stage>/osf/v42/data/coded/v23_phase_b.csv model
+PASS <stage>/osf/v42/data/coded/v23_phase_b.csv condition
+PASS <stage>/osf/v42/data/coded/v23_phase_b.csv run
+PASS <stage>/osf/v42/data/coded/v23_phase_b.csv probe_id
+PASS <stage>/osf/v42/data/coded/v23_phase_b.csv mentioned
+PASS osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv blob at 779da4c matches its pinned SHA-256
+HEADER osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv: call_id, substrate, probe_id, model, run, brand, mentioned
+ROWS osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv: 20160
+PASS osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv call_id
+PASS osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv brand
+PASS osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv mentioned
+PASS osf/methodology/v1_12/sensitivity/coded_SQ/v112_mentions.csv run
+PASS osf/methodology/v1_12/sensitivity/coded_SQ/registry_v1_12.json blob at 779da4c matches its pinned SHA-256
+PASS osf/methodology/v1_12/sensitivity/coded_SQ/registry_v1_12.json JSON object
+PASS osf/methodology/v1_12/sensitivity/coded_SQ/coding_record_v1_12.json blob at 779da4c matches its pinned SHA-256
+PASS osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv blob at 779da4c matches its pinned SHA-256
+HEADER osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv: substrate, brand, primary_panel, cov_star, rated, n_b, models_naming, mean_beta, pi_cov, raw_cov_k1, raw_cov_k2, raw_cov_k3, cov_star_A, cov_star_B, cov_star_mid_S8, cov_star_equal_S3, cov_star_N3, cov_star_C3, cov_star_A4, comparator_source, P_comparator, C_star_comparator, pi_hat_N3_S0, t4_mentions_N3_S0, P_t3_legacy
+ROWS osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv: 112
+PASS osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv substrate
+PASS osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv brand
+PASS osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv P_comparator
+PASS osf/methodology/v1_12/sensitivity/v112_unit_table_SQ.csv cov_star
+PASS osf/methodology/v1_12/sensitivity/v112_verdicts_SQ.json blob at 779da4c matches its pinned SHA-256
+KEYS osf/methodology/v1_12/sensitivity/v112_verdicts_SQ.json: phase, prereg, prereg_tag, seeds, draws, panels, primary_panel, models_dropped_section_7_3, parity_gates, comparators, paper_A_verdict, verdicts, legs, MC, delta_fits, gate_repeated_on, analysis_set, sensitivities, verdict_changes_under_sensitivities, descriptives, H5_ranking_source, inputs
+PASS osf/methodology/v1_12/sensitivity/v112_verdicts_SQ.json panels
+PASS osf/methodology/v1_12/sensitivity/v112_verdicts_SQ.json primary_panel
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv: 48
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_a.csv recognized
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv: 1728
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v19_phase_b.csv mentioned
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv: 72
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_a.csv recognized
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv: 2592
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v20_phase_b.csv mentioned
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv: 72
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_a.csv recognized
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv: 2592
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v21_phase_b.csv mentioned
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv: 72
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_a.csv recognized
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv: 2592
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v22_phase_b.csv mentioned
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv: call_id, substrate, brand, brand_id, model, condition, run, probe_id, label, recognized
+ROWS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv: 72
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_a.csv recognized
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv blob at 47f1748 matches its pinned SHA-256
+HEADER osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv: call_id, substrate, brand, model, condition, run, probe_id, frame_id, mentioned
+ROWS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv: 2592
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv call_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv substrate
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv brand
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv model
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv condition
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv run
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv probe_id
+PASS osf/v45/sensitivity/t4_SQ/coded/v23_phase_b.csv mentioned
+TOTAL PASS 288 FAIL 0
