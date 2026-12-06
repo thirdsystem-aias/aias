@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/pablou/aias/_worktrees/il-coverage-followup-prereg/osf/methodology/v1_28/scripts/score_v1_28.py", line 1171, in <module>
+    main()
+    ~~~~^^
+  File "/Users/pablou/aias/_worktrees/il-coverage-followup-prereg/osf/methodology/v1_28/scripts/score_v1_28.py", line 1160, in main
+    run(a.stage)
+    ~~~^^^^^^^^^
+  File "/Users/pablou/aias/_worktrees/il-coverage-followup-prereg/osf/methodology/v1_28/scripts/score_v1_28.py", line 658, in run
+    gates["G-P3"] = gate_p3(il_exact(rows_b, chan, units, N3, INDUSTRIES), units_tab)
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pablou/aias/_worktrees/il-coverage-followup-prereg/osf/methodology/v1_28/scripts/score_v1_28.py", line 608, in gate_p3
+    pub = {(r["substrate"], r.get("unit_id") or r.get("brand")): float(r["pi_hat"]) for r in unit_rows
+            ~^^^^^^^^^^^^^
+KeyError: 'substrate'

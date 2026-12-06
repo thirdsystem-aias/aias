@@ -605,7 +605,7 @@ def p_new(rows_a, rows_b, chan, units, models):
 
 def gate_p3(il_full, unit_rows, tol=G_P2_TOL):
     """G-P3: pi_hat from v0.44's coded category rows equals v0.44's published pi_hat for every unit (no value written)."""
-    pub = {(r["substrate"], r.get("unit_id") or r.get("brand")): float(r["pi_hat"]) for r in unit_rows
+    pub = {(r.get("substrate") or r["industry"], r.get("unit_id") or r.get("brand")): float(r["pi_hat"]) for r in unit_rows  # DEVIATIONS Entry 2: v0.44 table names the column industry
            if r.get("pi_hat") not in (None, "")}
     bad = sorted(k for k in pub if k not in il_full or abs(il_full[k]["pi_hat"] - pub[k]) > tol)
     return {"gate": "G-P3", "units": len(pub), "passed": not bad and len(pub) == 159, "differing_keys": [list(k) for k in bad[:20]]}
