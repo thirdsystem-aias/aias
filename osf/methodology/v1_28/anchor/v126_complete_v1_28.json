@@ -1,0 +1,20 @@
+{
+ "files": [
+  {
+   "path": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_26/data/v126_raw.jsonl",
+   "sha256": "ecfe12be669496fc443933cccbba5e5664acba6219d1e03d2ddd3a2657b49c32"
+  },
+  {
+   "path": "/Users/pablou/aias/_worktrees/coverage-wording-prereg/osf/methodology/v1_26/data/v126_guard_log.jsonl",
+   "sha256": "241c6012034f351c270134d14628497e7d9cde071ca1b7fc6963e491851e306e"
+  }
+ ],
+ "first_call_utc": "2026-12-05T10:08:24.108047+00:00",
+ "last_call_utc": "2026-12-05T14:13:06.616414+00:00",
+ "calls": 2700,
+ "ok": 2700,
+ "spent_usd": 48.002428,
+ "study": "v1.26 Coverage wording (tag v1.26-prereg-r1)",
+ "data_commit": "coverage-wording-prereg 923fc381 (collection complete); scored at 400495f",
+ "recorded_by": "AIAS runner (coordinator), Sun 2026-12-06 ~00:08 CST, per v1.28 pre-registration section 4 and DEVIATIONS Entry 1 step 5 (format as v1.26's option_b_complete_v1_26.json; key 'files' as acquire_v1_28.v126_complete reads)"
+}

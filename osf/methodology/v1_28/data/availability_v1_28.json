@@ -1,0 +1,44 @@
+{
+ "phase": "v1.28",
+ "section": "pre-registration section 4.2 (panel N3) and v1.26 section 3.2's rule: vendors' pages re-read within 48 hours before the first call",
+ "read_by": "AIAS runner (coordinator), Sun 2026-12-06 just after 06:00 UTC: Google and OpenAI pages fetched with curl on the Mac (server-rendered page source), Anthropic's with curl and the WebFetch tool; quotes are extracts of the fetched text",
+ "read_utc": "2026-12-06T06:07:43+00:00",
+ "read_utc_note": "the Mac's date -u taken immediately after the page fetches",
+ "models": {
+  "claude-fable-5-2": {
+   "provider": "anthropic",
+   "available": true,
+   "page": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "quoted_status": "claude-fable-5-2 | Active | N/A | Not sooner than November 9, 2027"
+  },
+  "gpt-6-astra": {
+   "provider": "openai",
+   "available": true,
+   "page": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+   "quoted_status": "GPT-6 Astra gpt-6-astra \"A reasoning model for complex coding and professional work.\" Price $10 / $50; Snapshots gpt-6-astra; no deprecation or retirement notice",
+   "also_read": [
+    {
+     "page": "https://developers.openai.com/api/docs/deprecations",
+     "quoted_status": "gpt-6-astra not mentioned"
+    }
+   ]
+  },
+  "gemini-4-argon": {
+   "provider": "google",
+   "available": true,
+   "page": "https://aistudio.google.com/docs/deprecations",
+   "quoted_status": "`gemini-4-argon` * October 13, 2026 * December 15, 2026 * `gemini-4-carbon` (`gemini-4-argon` is deprecated. Effective December 15, 2026, API requests will automatically route to `gemini-4-carbon`. ...)",
+   "also_read": [
+    {
+     "page": "https://aistudio.google.com/docs/models/gemini-4-argon",
+     "quoted_status": "Gemini 4 Argon (`gemini-4-argon`) is deprecated. Effective December 15, 2026, it will no longer be available to select in Google AI Studio. API requests to `gemini-4-argon` will automatically route to Gemini 4 Carbon (`gemini-4-carbon`) ..."
+    },
+    {
+     "page": "https://aistudio.google.com/docs/changelog",
+     "quoted_status": "December 1, 2026: Gemini 4 Argon deprecation ... Effective December 15, 2026 ... All API requests to `gemini-4-argon` will automatically route to `gemini-4-carbon` ... ($4.00 per 1M input tokens and $20.00 per 1M output tokens on Standard)"
+    }
+   ],
+   "note": "Unchanged from the lock read (DEVIATIONS Entry 1, option A): served as gemini-4-argon until December 15, 2026; the main window closes 2026-12-09 05:59:59 UTC, before the switch. MC_Served checks every answer's served model ID."
+  }
+ }
+}
