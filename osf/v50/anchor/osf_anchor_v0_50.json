@@ -1,0 +1,306 @@
+{
+  "recorded": true,
+  "commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4",
+  "tag": "v0.50-prereg-r1",
+  "study": "v0.50",
+  "record": "OSF anchor of the v0.50 pre-registration lock (tag v0.50-prereg-r1, tag object 2e9f82e6181416097e6d246c85d13f68ba8a1a65, commit 75637f3c7f138d29dc5c1816c3cec97aae2758c4); receipts for DEVIATIONS Entry 1",
+  "osf_project": "ec6wh",
+  "osf_path": "v50/",
+  "approval": "Locked pre-registration (Pablo approved choices 1-14 Sat 2026-12-05 9:08 am CT); deposit per section 13 and DEVIATIONS Entry 1",
+  "deposited_by": "control chat, Sat 2026-12-05 6:41-6:44 pm CT (00:41:19-00:44:30 UTC Sun), two passes after an OSF 403; no file sent twice",
+  "verified": "full SHA-256 of every file via the public OSF API, 32/32 match (control chat); re-checked by the runner against git show 75637f3c7f138d29dc5c1816c3cec97aae2758c4, Sat 2026-12-05 ~9:10 pm CT",
+  "source_files": {
+    "pub_v050.txt": "c055fc2568d5ea29f08ca313e4950eb299ce131210797b06754dbeebefca3628",
+    "osf_ids_v050.txt": "852509365ec8fb8b90a0bbaf6983958c23cd5fdf42a3dacc628a429d486ded0e"
+  },
+  "files": [
+    {
+      "path": "v50/anchor/DEVIATIONS.md",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "a17f6822143904089ebd9fa19cd7add58e95d1be0919725617e80a7bdbbbac47",
+      "size": 7351,
+      "osf_date_utc": "2026-12-06T00:41:19",
+      "osf_id": "6b14af2f70bbbc1118ffe788",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/CHANGES_r1_to_r2.md",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "835ae6c63854a16d52d779d94b92cb7ae5ec4ad94aac6ce2b6ce691d723838f7",
+      "size": 4223,
+      "osf_date_utc": "2026-12-06T00:41:27",
+      "osf_id": "6b14af37dc23ed6f8de27831",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/LOCK_MANIFEST_v0_50.sha256",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "dce1fca9c03b965dc5b708355e11078c9ec6250da607abe49e71a83d407663b9",
+      "size": 3819,
+      "osf_date_utc": "2026-12-06T00:41:30",
+      "osf_id": "6b14af3ae45ffb24aa5d0305",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/PRE_REGISTRATION_v0_50.md",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "e1f122978a1e33546d642bdf60202cdc497f2b6bdca4db96f93dd31c108e4837",
+      "size": 120627,
+      "osf_date_utc": "2026-12-06T00:41:34",
+      "osf_id": "6b14af3ee45ffb24aa5d0308",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/PRE_REGISTRATION_v0_50_DRAFT_r0.md",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "1826ff60392bf33631dd063bf8f4980fce125eb9489baf09c26bd9d4ad8f232d",
+      "size": 69767,
+      "osf_date_utc": "2026-12-06T00:41:39",
+      "osf_id": "6b14af433c90f49ee25d033d",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/PRE_REGISTRATION_v0_50_DRAFT_r1.md",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "657e7f8e9f4b98eda47a8ddb598c1597479f99208cafb2f2f6217f5995326ec8",
+      "size": 104293,
+      "osf_date_utc": "2026-12-06T00:41:42",
+      "osf_id": "6b14af46dc23ed6f8de27838",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/PRE_REGISTRATION_v0_50_DRAFT_r2.md",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "8528eb05df558cefc7cd16d824ee52beb05b70ffd699acdf8e92a3c73b084169",
+      "size": 116539,
+      "osf_date_utc": "2026-12-06T00:41:45",
+      "osf_id": "6b14af49dc23ed6f8de2783b",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/check_lag_identity_v0_50.json",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "0d6aaa02989f3c04c67e430f3ec63d21ee3d35e1d0603e4e725b113389c5194d",
+      "size": 2065,
+      "osf_date_utc": "2026-12-06T00:41:49",
+      "osf_id": "6b14af4d98a58c7fc45d040f",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/check_lag_identity_v0_50.py",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "cd13c8333de94c10c33eef494103e0588a30a0d528a99d9da9fdd30b78255934",
+      "size": 5058,
+      "osf_date_utc": "2026-12-06T00:41:52",
+      "osf_id": "6b14af504d5da32c8bffe6e3",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/dryrun_v0_50.json",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "433983dddf3728973a07776c5cd587e5578fe51e89d9a73bed95250754ff603a",
+      "size": 21599,
+      "osf_date_utc": "2026-12-06T00:41:55",
+      "osf_id": "6b14af53dc23ed6f8de27841",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/dryrun_v0_50.py",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "484f5e0babddb8bc209edad116075fb480ba5f0461fd4b5461ac1e21285c43e6",
+      "size": 8623,
+      "osf_date_utc": "2026-12-06T00:41:58",
+      "osf_id": "6b14af56dc23ed6f8de27845",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/dryrun_v0_50_r2.json",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "3626c1db5f270a7ef3938047f1ec60e831e21fc2fdbcf7b2ef6ea8e55e741375",
+      "size": 34581,
+      "osf_date_utc": "2026-12-06T00:42:02",
+      "osf_id": "6b14af5ac0ff3e1312ffe602",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/dryrun_v0_50_r2.py",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "0028b89eb5c9eead773c97aceffaf175965d234450ad81e335f7c9d3e7945270",
+      "size": 7079,
+      "osf_date_utc": "2026-12-06T00:42:07",
+      "osf_id": "6b14af5fc0ff3e1312ffe609",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/lock_gates_v0_50.json",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "5c6a51fd5595998b1801c9e56bdeb81f542bd3663b442ac0866db365cd636066",
+      "size": 1394,
+      "osf_date_utc": "2026-12-06T00:42:11",
+      "osf_id": "6b14af63c0ff3e1312ffe60c",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/power_v0_50.json",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "d6033528ec1cbe02303e32f3422b66c97d9f9d78a389ce43cc3cb17ce5b3ea62",
+      "size": 81164,
+      "osf_date_utc": "2026-12-06T00:42:15",
+      "osf_id": "6b14af6752001dba67e27929",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/power_v0_50.py",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "d7229aff35d07b0a6813d5efe0f314aea097207dca81c4df430376a5819cc351",
+      "size": 8078,
+      "osf_date_utc": "2026-12-06T00:42:19",
+      "osf_id": "6b14af6bdc23ed6f8de27862",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/windows_v0_50.json",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "560ae21d023aa550732e8f76f325e0ca2ecc6c5922999a1f28ce62b106b94a4c",
+      "size": 3335,
+      "osf_date_utc": "2026-12-06T00:42:23",
+      "osf_id": "6b14af6f3c90f49ee25d036b",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/prereg/windows_v0_50.py",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "bab3f24f7f5a372f04cf184f9a1ae9f4e16593593a4175ec67a5324c8bb414f5",
+      "size": 3476,
+      "osf_date_utc": "2026-12-06T00:42:27",
+      "osf_id": "6b14af73d53cb22bfdffe715",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/INPUTS_MANIFEST_v0_50.json",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "1c33cb155e870a0befa350cc320b67410e2c8a35dd2835f555cd513fb3d4e875",
+      "size": 6048,
+      "osf_date_utc": "2026-12-06T00:42:34",
+      "osf_id": "6b14af793c90f49ee25d0383",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v112_unit_table.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0",
+      "size": 27211,
+      "osf_date_utc": "2026-12-06T00:42:40",
+      "osf_id": "6b14af80d53cb22bfdffe71c",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v112_unit_table_SQ.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "7f206a3ced7474720facbc9525b539c65ecbb54445a0dbd6894de909658fcab8",
+      "size": 27312,
+      "osf_date_utc": "2026-12-06T00:42:43",
+      "osf_id": "6b14af83f27fd63c5effe770",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v1_13_verdicts.json",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "896f08d3c00abd0828e01bb775c6f041d10565a413ae5bcc53ef504f29f1cd57",
+      "size": 72186,
+      "osf_date_utc": "2026-12-06T00:42:47",
+      "osf_id": "6b14af8752001dba67e2793e",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v42/v19_phase_a.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "f88da1797d6df48b423469d7da3eaac4531c31a5d89cd208ed279b47b17703b5",
+      "size": 5531,
+      "osf_date_utc": "2026-12-06T00:42:52",
+      "osf_id": "6b14af8cdfadb56a6bffe710",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v42/v20_phase_a.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "9193c5fe190ba236e33b64bd9bbb4a1a2cbbf00a905cb4486173a654eb274f5d",
+      "size": 6811,
+      "osf_date_utc": "2026-12-06T00:42:55",
+      "osf_id": "6b14af8fd53cb22bfdffe725",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v42/v21_phase_a.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "d0ec707ccbe8776281e7032ffb27a784b58bed8d2c1e146ec07c1b9d5f3b723d",
+      "size": 7028,
+      "osf_date_utc": "2026-12-06T00:43:57",
+      "osf_id": "6b14afcddc23ed6f8de278c1",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v42/v22_phase_a.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+      "size": 6590,
+      "osf_date_utc": "2026-12-06T00:44:06",
+      "osf_id": "6b14afd6ea204eaf15e27951",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v42/v23_phase_a.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "52a1c9d7a32ab1bd176eb39af68559a3336ec0442bd2ba52a5ef4a464802358e",
+      "size": 5360,
+      "osf_date_utc": "2026-12-06T00:44:09",
+      "osf_id": "6b14afd9dc23ed6f8de278ce",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/inputs/v42/v42_brand_table.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "792e14addb7ad1ef03a147ee16cee56e82cfecd58030d2e8e3cf3e3ea255af7f",
+      "size": 25258,
+      "osf_date_utc": "2026-12-06T00:44:11",
+      "osf_id": "6b14afdb3c90f49ee25d03e3",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/registries/pnew_v0_50.csv",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "75a53322dffaad9654c993d9b00d596318d3497469f58013d535e34c5e2459dc",
+      "size": 3755,
+      "osf_date_utc": "2026-12-06T00:44:15",
+      "osf_id": "6b14afdfe45ffb24aa5d038e",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/scripts/acquire_trends_v0_50.py",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "1e31397e9b5d6eb43624884be45e5ed5834870b9211e24894c3a226f148a7739",
+      "size": 10621,
+      "osf_date_utc": "2026-12-06T00:44:20",
+      "osf_id": "6b14afe4c0ff3e1312ffe720",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/scripts/score_v0_50.py",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "cbe6922c17b381cec27408fb21484e1a693ff417f51c201aba376a45f882f492",
+      "size": 54354,
+      "osf_date_utc": "2026-12-06T00:44:25",
+      "osf_id": "6b14afe952001dba67e279b6",
+      "matches_tagged_commit": true
+    },
+    {
+      "path": "v50/scripts/tests/run_all_v0_50.py",
+      "source_commit": "75637f3c7f138d29dc5c1816c3cec97aae2758c4 (tag v0.50-prereg-r1)",
+      "sha256": "cc35dfa45bd25bbf1d61f5991238e3c8c3ff91d311588460b77720d8e00ed49a",
+      "size": 24625,
+      "osf_date_utc": "2026-12-06T00:44:30",
+      "osf_id": "6b14afee3c90f49ee25d03ef",
+      "matches_tagged_commit": true
+    }
+  ]
+}
