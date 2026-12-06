@@ -1,0 +1,1294 @@
+{
+  "phase": "v0.48",
+  "prereg": "osf/v48/prereg/PRE_REGISTRATION_v0_48.md",
+  "prereg_tag": "v0.48-prereg-r1",
+  "acquisition_tag": "v0.48-L5-acquisition-locked",
+  "seeds": {
+    "H_Overlap_Presence": 480041,
+    "H_Overlap_Index_Presence": 480041,
+    "H_Overlap_Consistency": 480043,
+    "C_Legacy_Continuity": 480044,
+    "descriptives": 480045
+  },
+  "draws": {
+    "permutation": 10000,
+    "bootstrap": 10000
+  },
+  "gates": {
+    "G1_probe_parity": {
+      "gate": "G1",
+      "passed": true,
+      "now": "8/8",
+      "at_acquisition": "8/8"
+    },
+    "G2_call_parity": {
+      "gate": "G2",
+      "passed": true,
+      "files": 32,
+      "differ": []
+    },
+    "G3_t3_parity": {
+      "gate": "P1",
+      "passed": true,
+      "brands_compared": 112,
+      "k_per_model_exact": 112,
+      "pi_hat_exact": 112,
+      "phi_exact": 112,
+      "phi_partition_exact_info": 112,
+      "phi_defined_brands": 83,
+      "locked_table": "osf/v41/v41_three_wave_table.csv",
+      "inputs": "osf/v41/data via score_v41.load_wave (t3 raw)",
+      "problems": []
+    }
+  },
+  "panel": {
+    "L5_retained": [
+      "claude-opus-4-5",
+      "gpt-4o",
+      "gpt-4o-mini",
+      "gemini-2.5-flash-lite"
+    ],
+    "L5_dropped": {
+      "gemini-2.5-flash": [
+        "MC_Served: NOT_SERVED_AS_T3 {'gemini-3.5-flash-lite': 142}"
+      ]
+    },
+    "label": "reduced panel (L4)",
+    "N3_retained": [
+      "claude-fable-5-2",
+      "gpt-6-astra",
+      "gemini-4-argon"
+    ],
+    "missing": {
+      "claude-sonnet-4-5": "Claude Sonnet 4.5, retired; never imputed"
+    }
+  },
+  "manipulation_checks": {
+    "MC_Complete": {
+      "answered": 710,
+      "expected": 710,
+      "per_model": {
+        "claude-opus-4-5": {
+          "answered": 142,
+          "expected": 142
+        },
+        "gpt-4o": {
+          "answered": 142,
+          "expected": 142
+        },
+        "gpt-4o-mini": {
+          "answered": 142,
+          "expected": 142
+        },
+        "gemini-2.5-flash": {
+          "answered": 142,
+          "expected": 142
+        },
+        "gemini-2.5-flash-lite": {
+          "answered": 142,
+          "expected": 142
+        }
+      },
+      "short_cells": []
+    },
+    "MC_Served": {
+      "models": {
+        "claude-opus-4-5": {
+          "slot": "M1",
+          "expected": "claude-opus-4-5-20251101",
+          "answered_calls": 142,
+          "returned_ids": {
+            "claude-opus-4-5-20251101": 142
+          },
+          "verdict": "SERVED_AS_T3"
+        },
+        "gpt-4o": {
+          "slot": "M3",
+          "expected": "gpt-4o-2024-08-06",
+          "answered_calls": 142,
+          "returned_ids": {
+            "gpt-4o-2024-08-06": 142
+          },
+          "verdict": "SERVED_AS_T3"
+        },
+        "gpt-4o-mini": {
+          "slot": "M4",
+          "expected": "gpt-4o-mini-2024-07-18",
+          "answered_calls": 142,
+          "returned_ids": {
+            "gpt-4o-mini-2024-07-18": 142
+          },
+          "verdict": "SERVED_AS_T3"
+        },
+        "gemini-2.5-flash": {
+          "slot": "M5",
+          "expected": "gemini-2.5-flash",
+          "answered_calls": 142,
+          "returned_ids": {
+            "gemini-3.5-flash-lite": 142
+          },
+          "verdict": "NOT_SERVED_AS_T3"
+        },
+        "gemini-2.5-flash-lite": {
+          "slot": "M6",
+          "expected": "gemini-2.5-flash-lite",
+          "answered_calls": 142,
+          "returned_ids": {
+            "gemini-2.5-flash-lite": 142
+          },
+          "verdict": "SERVED_AS_T3"
+        }
+      },
+      "unexpected_aliases": [],
+      "retained": [
+        "claude-opus-4-5",
+        "gpt-4o",
+        "gpt-4o-mini",
+        "gemini-2.5-flash-lite"
+      ]
+    },
+    "MC_Probe_Parity": {
+      "gate": "G1",
+      "passed": true,
+      "now": "8/8",
+      "at_acquisition": "8/8"
+    },
+    "MC_Call_Parity": {
+      "gate": "G2",
+      "passed": true,
+      "files": 32,
+      "differ": []
+    },
+    "MC_Truncation": {
+      "status": "DESCRIPTIVE",
+      "rule": "finish reason in score_v41.TRUNC_REASONS (provider calls, retries included; Gemini 2.5 Flash's counts are a floor); share = truncated / calls, so waves with different call counts (t3's 46 v0.23 open calls per model, an interrupted pass included, vs L5's 24) compare (DEVIATIONS Entry 2)",
+      "cells": {
+        "L5|gemini-2.5-flash-lite|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gemini-2.5-flash|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|claude-opus-4-5|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gpt-4o|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gpt-4o-mini|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gemini-2.5-flash|category": {
+          "calls": 24,
+          "truncated": 3,
+          "share": 0.125
+        },
+        "L5|gpt-4o|category": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|claude-opus-4-5|category": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gemini-2.5-flash-lite|category": {
+          "calls": 24,
+          "truncated": 3,
+          "share": 0.125
+        },
+        "L5|gpt-4o-mini|category": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|claude-opus-4-5|open (v0.23)": {
+          "calls": 24,
+          "truncated": 11,
+          "share": 0.4583333333333333
+        },
+        "L5|gpt-4o|open (v0.23)": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gpt-4o-mini|open (v0.23)": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gemini-2.5-flash|open (v0.23)": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gemini-2.5-flash-lite|open (v0.23)": {
+          "calls": 24,
+          "truncated": 2,
+          "share": 0.08333333333333333
+        },
+        "L5|claude-opus-4-5|category (v0.23)": {
+          "calls": 6,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gpt-4o|category (v0.23)": {
+          "calls": 6,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gpt-4o-mini|category (v0.23)": {
+          "calls": 6,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gemini-2.5-flash|category (v0.23)": {
+          "calls": 6,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "L5|gemini-2.5-flash-lite|category (v0.23)": {
+          "calls": 6,
+          "truncated": 2,
+          "share": 0.3333333333333333
+        },
+        "t3|gemini-2.5-flash-lite|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|claude-opus-4-5|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gpt-4o|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gpt-4o-mini|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gemini-2.5-flash|yes/no": {
+          "calls": 88,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gpt-4o|category": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|claude-opus-4-5|category": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gemini-2.5-flash-lite|category": {
+          "calls": 24,
+          "truncated": 4,
+          "share": 0.16666666666666666
+        },
+        "t3|gpt-4o-mini|category": {
+          "calls": 24,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gemini-2.5-flash|category": {
+          "calls": 24,
+          "truncated": 6,
+          "share": 0.25
+        },
+        "t3|claude-opus-4-5|open (v0.23)": {
+          "calls": 46,
+          "truncated": 18,
+          "share": 0.391304347826087
+        },
+        "t3|gpt-4o|open (v0.23)": {
+          "calls": 46,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gpt-4o-mini|open (v0.23)": {
+          "calls": 46,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gemini-2.5-flash|open (v0.23)": {
+          "calls": 46,
+          "truncated": 46,
+          "share": 1.0
+        },
+        "t3|gemini-2.5-flash-lite|open (v0.23)": {
+          "calls": 46,
+          "truncated": 4,
+          "share": 0.08695652173913043
+        },
+        "t3|claude-opus-4-5|category (v0.23)": {
+          "calls": 6,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gpt-4o|category (v0.23)": {
+          "calls": 6,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gpt-4o-mini|category (v0.23)": {
+          "calls": 6,
+          "truncated": 0,
+          "share": 0.0
+        },
+        "t3|gemini-2.5-flash|category (v0.23)": {
+          "calls": 6,
+          "truncated": 6,
+          "share": 1.0
+        },
+        "t3|gemini-2.5-flash-lite|category (v0.23)": {
+          "calls": 6,
+          "truncated": 2,
+          "share": 0.3333333333333333
+        }
+      }
+    },
+    "MC_Gap": {
+      "t5_S0_median_utc": "2026-12-03T06:48:44.491974+00:00",
+      "L5_median_utc": "2026-12-03T20:01:34.887500+00:00",
+      "days": 0.550583281550926,
+      "flag": false,
+      "rule": "expected <= 14 days; outside, flagged"
+    },
+    "MC_NoOverlap": {
+      "kit_check_at_start": "the kit refuses to start while another paid collection runs; the acquisition ran (run_summary_v48.json present: True)",
+      "after_run_log_check": "manual (run log), recorded in DEVIATIONS; not checkable here"
+    },
+    "MC_Budget": {
+      "acquisition_usd": 1.99430455,
+      "coding_usd": 0.354938,
+      "total_usd": 2.34924255,
+      "pause_usd": 5.0,
+      "hard_stop_usd": 10.0,
+      "pass": true
+    },
+    "MC_Judge": {
+      "requests": {
+        "probe_sent": 1,
+        "recognition_sent": 120,
+        "elaboration_not_sent": 29
+      },
+      "probe_returned_model": "claude-sonnet-5-5",
+      "r_err": 0,
+      "flag": false,
+      "note": "R_ERR is 'not coded' (None) on L5 and t3, as on N3 (code_t4_v0_42.r_level_to_binary): left out of C_P and of |P| (DEVIATIONS Entry 2)",
+      "r_err_L5_overlap": 0,
+      "r_err_t3": 0
+    }
+  },
+  "verdicts": {
+    "H_Overlap_Presence": {
+      "tier": "PRIMARY",
+      "seed": 480041,
+      "n": 112,
+      "rho": 0.83321332020054,
+      "rho_uncentred_v041": 0.8404793108505246,
+      "per_substrate": {
+        "v0.19": {
+          "rho": 0.9176811231910347,
+          "n": 16
+        },
+        "v0.20": {
+          "rho": 0.8391078422721876,
+          "n": 24
+        },
+        "v0.21": {
+          "rho": 0.8801680515806201,
+          "n": 24
+        },
+        "v0.22": {
+          "rho": 0.9618493982806127,
+          "n": 24
+        },
+        "v0.23": {
+          "rho": 0.629649961071361,
+          "n": 24
+        }
+      },
+      "p_perm": 9.999000099990002e-05,
+      "n_perm": 10000,
+      "ci95_rho": [
+        0.7266054701419223,
+        0.8929639680206993
+      ],
+      "delta": 0.029059193121693114,
+      "ci95_delta": [
+        0.0048776455026455015,
+        0.0529100529100529
+      ],
+      "bootstrap": {
+        "rho": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "delta": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "verdict": "CONFIRMED"
+    },
+    "C_Legacy_Continuity": {
+      "tier": "GATE",
+      "seed": 480044,
+      "n": 112,
+      "rho": 0.9589709888530026,
+      "rho_uncentred_v041": 0.9607684412532456,
+      "per_substrate": {
+        "v0.19": {
+          "rho": 0.981845730495309,
+          "n": 16
+        },
+        "v0.20": {
+          "rho": 0.940018818074365,
+          "n": 24
+        },
+        "v0.21": {
+          "rho": 0.946589204277086,
+          "n": 24
+        },
+        "v0.22": {
+          "rho": 0.9624440122822061,
+          "n": 24
+        },
+        "v0.23": {
+          "rho": 0.9801540877508634,
+          "n": 24
+        }
+      },
+      "p_perm": 9.999000099990002e-05,
+      "n_perm": 10000,
+      "ci95_rho": [
+        0.9174410529776678,
+        0.975688523199387
+      ],
+      "delta": 0.0022321428571428575,
+      "ci95_delta": [
+        -0.005580357142857143,
+        0.010053943452380821
+      ],
+      "bootstrap": {
+        "rho": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "delta": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "verdict": "PASS"
+    },
+    "H_Overlap_Index_Presence": {
+      "tier": "SECONDARY",
+      "seed": 480041,
+      "n": 112,
+      "rho": 0.8503451152544057,
+      "rho_uncentred_v041": 0.8568385729731925,
+      "per_substrate": {
+        "v0.19": {
+          "rho": 0.9533052879721606,
+          "n": 16
+        },
+        "v0.20": {
+          "rho": 0.9011939669507556,
+          "n": 24
+        },
+        "v0.21": {
+          "rho": 0.8801680515806201,
+          "n": 24
+        },
+        "v0.22": {
+          "rho": 0.9618493982806127,
+          "n": 24
+        },
+        "v0.23": {
+          "rho": 0.629649961071361,
+          "n": 24
+        }
+      },
+      "p_perm": 9.999000099990002e-05,
+      "n_perm": 10000,
+      "ci95_rho": [
+        0.7493879641756637,
+        0.904769777253654
+      ],
+      "delta": 2.6069223985890635,
+      "ci95_delta": [
+        0.9452160493827144,
+        4.2603615520282165
+      ],
+      "bootstrap": {
+        "rho": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "delta": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "verdict": "CONFIRMED"
+    },
+    "H_Overlap_Consistency": {
+      "tier": "SECONDARY",
+      "seed": 480043,
+      "n": 73,
+      "rho": 0.2146662893419416,
+      "rho_uncentred_v041": 0.2814589689131365,
+      "per_substrate": {
+        "v0.19": {
+          "rho": -0.10703413963653396,
+          "n": 10
+        },
+        "v0.20": {
+          "rho": 0.4604826400807303,
+          "n": 13
+        },
+        "v0.21": {
+          "rho": 0.29195470951708274,
+          "n": 18
+        },
+        "v0.22": {
+          "rho": 0.31138452340643125,
+          "n": 15
+        },
+        "v0.23": {
+          "rho": 0.01233825309587626,
+          "n": 17
+        }
+      },
+      "p_perm": 0.048295170482951705,
+      "n_perm": 10000,
+      "ci95_rho": [
+        -0.044939160708534834,
+        0.4541417332137604
+      ],
+      "delta": -0.18795980873704793,
+      "ci95_delta": [
+        -0.3710620223581625,
+        -0.008307546749865575
+      ],
+      "bootstrap": {
+        "rho": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        },
+        "delta": {
+          "n_draws": 10000,
+          "dropped_nonfinite": 0
+        }
+      },
+      "verdict": "FALSIFIED"
+    }
+  },
+  "splice": {
+    "outcome": "Splice established",
+    "takes_brands_off_watch": true,
+    "categories_with_series_break_label": [],
+    "rule": "section 4.6 (precedence: Not determined > No bridge > Weak bridge > Splice established)"
+  },
+  "descriptives": {
+    "per_category": {
+      "v0.19": {
+        "n": 16,
+        "spearman_pi": 0.9176811231910347,
+        "spearman_P": 0.9533052879721606,
+        "kendall_tau_b_places": 0.8485564113280141,
+        "share_place_within_1": 0.75,
+        "jaccard_top3": 0.6,
+        "jaccard_top5": 1.0,
+        "mean_abs_place_change": 1.0625,
+        "brands_moving_3_or_more": [
+          {
+            "brand": "Grado",
+            "place_L5": 8,
+            "place_N3": 11
+          },
+          {
+            "brand": "Sony",
+            "place_L5": 5,
+            "place_N3": 2
+          }
+        ],
+        "delta_pi": 0.03240740740740742,
+        "delta_P": 4.070216049382713,
+        "series_break_label": false
+      },
+      "v0.20": {
+        "n": 24,
+        "spearman_pi": 0.8391078422721876,
+        "spearman_P": 0.9011939669507556,
+        "kendall_tau_b_places": 0.7854463781305375,
+        "share_place_within_1": 0.4583333333333333,
+        "jaccard_top3": 0.75,
+        "jaccard_top5": 0.6666666666666666,
+        "mean_abs_place_change": 2.25,
+        "brands_moving_3_or_more": [
+          {
+            "brand": "Est\u00e9e Lauder",
+            "place_L5": 10,
+            "place_N3": 16
+          },
+          {
+            "brand": "La Mer",
+            "place_L5": 8,
+            "place_N3": 11
+          },
+          {
+            "brand": "Dior Beauty",
+            "place_L5": 20,
+            "place_N3": 16
+          },
+          {
+            "brand": "Chanel Beauty",
+            "place_L5": 23,
+            "place_N3": 16
+          },
+          {
+            "brand": "Rhode",
+            "place_L5": 14,
+            "place_N3": 6
+          },
+          {
+            "brand": "Glossier",
+            "place_L5": 10,
+            "place_N3": 14
+          },
+          {
+            "brand": "Paula's Choice",
+            "place_L5": 5,
+            "place_N3": 8
+          }
+        ],
+        "delta_pi": 0.014274691358024685,
+        "delta_P": 2.80349794238683,
+        "series_break_label": false
+      },
+      "v0.21": {
+        "n": 24,
+        "spearman_pi": 0.8801680515806201,
+        "spearman_P": 0.8801680515806201,
+        "kendall_tau_b_places": 0.7593318495077562,
+        "share_place_within_1": 0.25,
+        "jaccard_top3": 1.0,
+        "jaccard_top5": 0.6666666666666666,
+        "mean_abs_place_change": 2.7083333333333335,
+        "brands_moving_3_or_more": [
+          {
+            "brand": "MAC Cosmetics",
+            "place_L5": 6,
+            "place_N3": 9
+          },
+          {
+            "brand": "Bobbi Brown",
+            "place_L5": 10,
+            "place_N3": 13
+          },
+          {
+            "brand": "Tom Ford Beauty",
+            "place_L5": 14,
+            "place_N3": 19
+          },
+          {
+            "brand": "Giorgio Armani Beauty",
+            "place_L5": 19,
+            "place_N3": 12
+          },
+          {
+            "brand": "Haus Labs",
+            "place_L5": 14,
+            "place_N3": 11
+          },
+          {
+            "brand": "Pat McGrath Labs",
+            "place_L5": 4,
+            "place_N3": 7
+          },
+          {
+            "brand": "Huda Beauty",
+            "place_L5": 6,
+            "place_N3": 10
+          },
+          {
+            "brand": "Kylie Cosmetics",
+            "place_L5": 14,
+            "place_N3": 18
+          },
+          {
+            "brand": "Anastasia Beverly Hills",
+            "place_L5": 6,
+            "place_N3": 15
+          },
+          {
+            "brand": "Maybelline",
+            "place_L5": 9,
+            "place_N3": 4
+          },
+          {
+            "brand": "e.l.f. Cosmetics",
+            "place_L5": 10,
+            "place_N3": 6
+          }
+        ],
+        "delta_pi": 0.03433641975308641,
+        "delta_P": 2.2890946502057576,
+        "series_break_label": false
+      },
+      "v0.22": {
+        "n": 24,
+        "spearman_pi": 0.9618493982806127,
+        "spearman_P": 0.9618493982806127,
+        "kendall_tau_b_places": 0.8839699243140837,
+        "share_place_within_1": 0.4166666666666667,
+        "jaccard_top3": 0.5,
+        "jaccard_top5": 1.0,
+        "mean_abs_place_change": 1.5416666666666667,
+        "brands_moving_3_or_more": [
+          {
+            "brand": "Cadillac",
+            "place_L5": 12,
+            "place_N3": 8
+          },
+          {
+            "brand": "Ford",
+            "place_L5": 7,
+            "place_N3": 10
+          }
+        ],
+        "delta_pi": 0.009645061728395058,
+        "delta_P": 0.643004115226336,
+        "series_break_label": false
+      },
+      "v0.23": {
+        "n": 24,
+        "spearman_pi": 0.629649961071361,
+        "spearman_P": 0.629649961071361,
+        "kendall_tau_b_places": 0.4795474520876501,
+        "share_place_within_1": 0.08333333333333333,
+        "jaccard_top3": 0.0,
+        "jaccard_top5": 0.375,
+        "mean_abs_place_change": 4.541666666666667,
+        "brands_moving_3_or_more": [
+          {
+            "brand": "Johnnie Walker",
+            "place_L5": 15,
+            "place_N3": 8
+          },
+          {
+            "brand": "Patr\u00f3n",
+            "place_L5": 8,
+            "place_N3": 11
+          },
+          {
+            "brand": "Grey Goose",
+            "place_L5": 3,
+            "place_N3": 8
+          },
+          {
+            "brand": "Bacardi",
+            "place_L5": 15,
+            "place_N3": 18
+          },
+          {
+            "brand": "Jameson",
+            "place_L5": 15,
+            "place_N3": 21
+          },
+          {
+            "brand": "Lagavulin",
+            "place_L5": 15,
+            "place_N3": 8
+          },
+          {
+            "brand": "Clase Azul",
+            "place_L5": 8,
+            "place_N3": 16
+          },
+          {
+            "brand": "Hendrick's",
+            "place_L5": 2,
+            "place_N3": 18
+          },
+          {
+            "brand": "Casamigos",
+            "place_L5": 19,
+            "place_N3": 11
+          },
+          {
+            "brand": "Fortaleza",
+            "place_L5": 7,
+            "place_N3": 1
+          },
+          {
+            "brand": "Nikka",
+            "place_L5": 4,
+            "place_N3": 7
+          },
+          {
+            "brand": "Del Maguey",
+            "place_L5": 1,
+            "place_N3": 4
+          },
+          {
+            "brand": "Fernet-Branca",
+            "place_L5": 19,
+            "place_N3": 14
+          },
+          {
+            "brand": "Redbreast",
+            "place_L5": 8,
+            "place_N3": 3
+          },
+          {
+            "brand": "St. George Spirits",
+            "place_L5": 12,
+            "place_N3": 20
+          }
+        ],
+        "delta_pi": 0.05574845679012345,
+        "delta_P": 3.71656378600823,
+        "series_break_label": false
+      },
+      "pooled": {
+        "n": 112,
+        "rho_pw_pi": 0.83321332020054,
+        "rho_pw_P": 0.8503451152544057,
+        "kendall_tau_b_places": 0.7389839510411841,
+        "share_place_within_1": 0.36607142857142855,
+        "jaccard_top3_mean": 0.5700000000000001,
+        "jaccard_top5_mean": 0.7416666666666666,
+        "mean_abs_place_change": 2.517857142857143,
+        "delta_pi": 0.029059193121693114,
+        "delta_P": 2.6069223985890635,
+        "note": "pooled rho = rho_pw (centred within-substrate ranks); pooled tau_b = per-category tau_b weighted by brand pairs; pooled Jaccard = mean over categories"
+      }
+    },
+    "recognition_share_by_model": {
+      "L5|claude-opus-4-5": 0.9553571428571429,
+      "L5|gpt-4o": 0.9553571428571429,
+      "L5|gpt-4o-mini": 0.9732142857142857,
+      "L5|gemini-2.5-flash": 0.9642857142857143,
+      "L5|gemini-2.5-flash-lite": 0.9642857142857143,
+      "N3|claude-fable-5-2": 0.9732142857142857,
+      "N3|gpt-6-astra": 0.9910714285714286,
+      "N3|gemini-4-argon": 0.9821428571428571
+    },
+    "sensitivities": {
+      "N3_run1_only": {
+        "n": 112,
+        "rho": 0.8049300251642317,
+        "rho_uncentred_v041": 0.8134956139098346,
+        "per_substrate": {
+          "v0.19": {
+            "rho": 0.9024064713745542,
+            "n": 16
+          },
+          "v0.20": {
+            "rho": 0.8543992401735312,
+            "n": 24
+          },
+          "v0.21": {
+            "rho": 0.8507692574581568,
+            "n": 24
+          },
+          "v0.22": {
+            "rho": 0.9565767756597581,
+            "n": 24
+          },
+          "v0.23": {
+            "rho": 0.5316485204869119,
+            "n": 24
+          }
+        },
+        "p_perm": 9.999000099990002e-05,
+        "n_perm": 10000,
+        "ci95_rho": [
+          0.6768907079247651,
+          0.8857085849438188
+        ],
+        "delta": 0.02194940476190476,
+        "ci95_delta": [
+          -0.0024832589285714354,
+          0.04625496031746031
+        ],
+        "bootstrap": {
+          "rho": {
+            "n_draws": 10000,
+            "dropped_nonfinite": 0
+          },
+          "delta": {
+            "n_draws": 10000,
+            "dropped_nonfinite": 0
+          }
+        },
+        "label_by_primary_rule": "CONFIRMED",
+        "same_label_as_primary": true
+      },
+      "S_COI": {
+        "n": 106,
+        "rho": 0.8272051322343663,
+        "rho_uncentred_v041": 0.836071833078383,
+        "per_substrate": {
+          "v0.19": {
+            "rho": 0.9382205884286758,
+            "n": 15
+          },
+          "v0.20": {
+            "rho": 0.8358363342601768,
+            "n": 23
+          },
+          "v0.21": {
+            "rho": 0.8801680515806201,
+            "n": 24
+          },
+          "v0.22": {
+            "rho": 0.9578412908941847,
+            "n": 21
+          },
+          "v0.23": {
+            "rho": 0.6321828870072351,
+            "n": 23
+          }
+        },
+        "p_perm": 9.999000099990002e-05,
+        "n_perm": 10000,
+        "ci95_rho": [
+          0.713627379136053,
+          0.8893737306146495
+        ],
+        "delta": 0.028345562543675748,
+        "ci95_delta": [
+          0.0035366439552760288,
+          0.05350279524807825
+        ],
+        "bootstrap": {
+          "rho": {
+            "n_draws": 10000,
+            "dropped_nonfinite": 0
+          },
+          "delta": {
+            "n_draws": 10000,
+            "dropped_nonfinite": 0
+          }
+        },
+        "label_by_primary_rule": "CONFIRMED",
+        "same_label_as_primary": true,
+        "excluded": [
+          "v0.19 Denon",
+          "v0.20 Eucerin",
+          "v0.22 BMW",
+          "v0.22 Bentley",
+          "v0.22 Chevrolet",
+          "v0.23 Jack Daniel's"
+        ]
+      },
+      "S_Q": {
+        "n": 112,
+        "rho": 0.8367267916845933,
+        "rho_uncentred_v041": 0.8438403664259976,
+        "per_substrate": {
+          "v0.19": {
+            "rho": 0.9176811231910347,
+            "n": 16
+          },
+          "v0.20": {
+            "rho": 0.8521944813301202,
+            "n": 24
+          },
+          "v0.21": {
+            "rho": 0.8821839942532681,
+            "n": 24
+          },
+          "v0.22": {
+            "rho": 0.9618493982806127,
+            "n": 24
+          },
+          "v0.23": {
+            "rho": 0.629649961071361,
+            "n": 24
+          }
+        },
+        "p_perm": 9.999000099990002e-05,
+        "n_perm": 10000,
+        "ci95_rho": [
+          0.7280435807115191,
+          0.8937076305233382
+        ],
+        "delta": 0.03360615079365079,
+        "ci95_delta": [
+          0.011283688822751327,
+          0.05646701388888886
+        ],
+        "bootstrap": {
+          "rho": {
+            "n_draws": 10000,
+            "dropped_nonfinite": 0
+          },
+          "delta": {
+            "n_draws": 10000,
+            "dropped_nonfinite": 0
+          }
+        },
+        "label_by_primary_rule": "CONFIRMED",
+        "same_label_as_primary": true,
+        "L5_phase_b_answers_with_curly_quotes": 41,
+        "L5_cells_changed": [
+          {
+            "substrate": "v0.20",
+            "brand": "Paula's Choice",
+            "model": "gpt-4o",
+            "k": 2,
+            "k_SQ": 4
+          },
+          {
+            "substrate": "v0.20",
+            "brand": "Paula's Choice",
+            "model": "gemini-2.5-flash",
+            "k": 0,
+            "k_SQ": 5
+          }
+        ]
+      },
+      "L5_overlap_vs_published_L6_t3": {
+        "n": 112,
+        "rho": 0.9566135241980648,
+        "rho_uncentred_v041": 0.958508084652397,
+        "per_substrate": {
+          "v0.19": {
+            "rho": 0.9699498717684384,
+            "n": 16
+          },
+          "v0.20": {
+            "rho": 0.9355562636039425,
+            "n": 24
+          },
+          "v0.21": {
+            "rho": 0.9691109205386296,
+            "n": 24
+          },
+          "v0.22": {
+            "rho": 0.9608382176280127,
+            "n": 24
+          },
+          "v0.23": {
+            "rho": 0.956894080075803,
+            "n": 24
+          }
+        },
+        "p_perm": 9.999000099990002e-05,
+        "n_perm": 10000,
+        "ci95_rho": [
+          0.9129534969758283,
+          0.9741118664357988
+        ],
+        "delta": 0.014508928571428574,
+        "ci95_delta": [
+          0.0050843253968254004,
+          0.024057539682539684
+        ],
+        "bootstrap": {
+          "rho": {
+            "n_draws": 10000,
+            "dropped_nonfinite": 0
+          },
+          "delta": {
+            "n_draws": 10000,
+            "dropped_nonfinite": 0
+          }
+        }
+      },
+      "seed": 480045
+    },
+    "dropped_models": {
+      "gemini-2.5-flash": {
+        "answered": 142,
+        "recognition_share": 0.9642857142857143,
+        "mean_pi": 0.20982142857142858,
+        "rho_pw_vs_retained_L5_overlap": {
+          "n": 112,
+          "rho": 0.7284210414894668
+        },
+        "rho_pw_vs_N3_S0": {
+          "n": 112,
+          "rho": 0.7508663986942626
+        },
+        "rho_pw_vs_own_t3": {
+          "n": 112,
+          "rho": 0.6549772409389599
+        }
+      }
+    },
+    "old_series_L5": {
+      "rule": "section 5.4: rounds 1 to 3 recomputed on the retained L5 models; section 4.7: places moved only between rounds on the same panel",
+      "panel": [
+        "claude-opus-4-5",
+        "gpt-4o",
+        "gpt-4o-mini",
+        "gemini-2.5-flash-lite"
+      ],
+      "rounds": {
+        "round1_t1": {
+          "status": "RECOMPUTED",
+          "wave": "t1",
+          "base": "/Users/pablou/aias/_worktrees/option-b-kit/osf",
+          "v23": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v23/data",
+          "completeness": "PASS",
+          "r_err": 0,
+          "L6_parity_with_three_wave_table": {
+            "brands": 112,
+            "differ": [],
+            "passed": true
+          },
+          "inputs_sha256": {
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v23/data/v23_phase_a_scored.json": "042188bc876a969e1f87c22bb77b95d6fb819643be7b9c6304e47d6243b7754c",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v23/data/v23_phase_b_scored.json": "2fd1400891c4aff0707ff58d11d2e055c2ab5242972512888f3c69b742e7c9e6",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v19/phase_a_results.csv": "5206fe70e5a375b5871e8a7067940065e8bb6b5d98b1b9389a54c2eb9a22d6e3",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v19/phase_b_results.csv": "2542f0e8117a44d02e072b56be24d758f63ede35d700dd163852b720d4739075",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v20/phase_a_results.csv": "c8ad6335c982ec95883fffa6c3cb185170b3cdd80b8694377c9fb8afb47d390e",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v20/phase_b_results.csv": "4791113a93b8a25866099fa16ea3a8d14c6f82d6e6c24894609506ad25225828",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v21/phase_a_results.csv": "d470940aa497f55588588536173a128a3394af2a6f0bb6e94825738622167d0d",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v21/phase_b_results.csv": "45e4c3acca67f8c6d6ddfe94bd08215bf6287e4b5af194b81eef47f427440ee1",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v22/phase_a_results.csv": "93c1b147c44b9031bfad3eb5806d50fd26404cf9c9b7cea95f2fd8a7a00c246a",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v22/phase_b_results.csv": "e61dff692ed5eee34a3719067fb07328e4bb3035247c78b703e01d07097fce35"
+          }
+        },
+        "round2_t2": {
+          "status": "RECOMPUTED",
+          "wave": "t2",
+          "base": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data",
+          "v23": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v23",
+          "completeness": "PASS",
+          "r_err": 0,
+          "L6_parity_with_three_wave_table": {
+            "brands": 112,
+            "differ": [],
+            "passed": true
+          },
+          "inputs_sha256": {
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v23/v23_phase_a_scored.json": "8f9ca58f81f4b9c6d1aedc4b3395712ed39071d5d5a27db34aae9f3e132d06b1",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v23/v23_phase_b_scored.json": "f5e7a07e698378d69b08131aa6538748c104fa83e3e4cc4a8f2e2616015dd7cb",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v19/phase_a_results.csv": "ad566fb46f4652bdab790da3a9db1fdadcc883e230d163c722b555a73ffceb42",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v19/phase_b_results.csv": "ba751c6cce5c264d37f4cfc0ca19dc1ef37d68570e0eb2e9b4b70429187b6129",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v20/phase_a_results.csv": "382e22ef8e8b4ee808c413031cb179c7cecd53d3cea37e35d494f53e05efcbf4",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v20/phase_b_results.csv": "504dfc5ace742cb27d0d3a764b617b12cb816f607850d165801b64b68fcc8a78",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v21/phase_a_results.csv": "9bfe8ab018743d2b533b0f1fd8e483a49c738e89091a18cda6ead8c7d0c722d9",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v21/phase_b_results.csv": "f27f4a5f0e2da0b110be2f2e3b85437e391f7354f87ec3e2d9ea5872e6f87ed1",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v22/phase_a_results.csv": "9b8e8d49a1be66107af49bcb93ebfcb715fb2992cf7b7ead32f7f511c88445aa",
+            "/Users/pablou/aias/_worktrees/option-b-kit/osf/v34/data/v22/phase_b_results.csv": "7976de5d76ab5a21729a04bdc3d3f4e12afc7b6e0350dcabcedd99dc329c189a"
+          }
+        },
+        "round3_t3": {
+          "status": "RECOMPUTED",
+          "wave": "t3",
+          "base": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v41/data",
+          "v23": "/Users/pablou/aias/_worktrees/option-b-kit/osf/v41/data/v23",
+          "completeness": "PASS",
+          "r_err": 0,
+          "L6_parity_with_three_wave_table": {
+            "brands": 112,
+            "differ": [],
+            "passed": true
+          },
+          "inputs_sha256": {}
+        }
+      },
+      "places_moved_overlap_vs_round3_L5": {
+        "v0.19": {
+          "n": 16,
+          "mean_abs_place_change": 1.125,
+          "moved_3_or_more": 2
+        },
+        "v0.20": {
+          "n": 24,
+          "mean_abs_place_change": 1.2083333333333333,
+          "moved_3_or_more": 4
+        },
+        "v0.21": {
+          "n": 24,
+          "mean_abs_place_change": 1.625,
+          "moved_3_or_more": 5
+        },
+        "v0.22": {
+          "n": 24,
+          "mean_abs_place_change": 0.8333333333333334,
+          "moved_3_or_more": 0
+        },
+        "v0.23": {
+          "n": 24,
+          "mean_abs_place_change": 1.0,
+          "moved_3_or_more": 2
+        }
+      }
+    }
+  },
+  "inputs_sha256": {
+    "budget_state_v48.json": "e6e712cb074c1039efdf32c95123c26dc68f5396481a813dab8d42130a8a8eb1",
+    "coding/budget_state_coding_v48.json": "94a9d11cc2ad519066dfbd414a7686bdac4a1b156655dded0547cbb57573c3bb",
+    "coding/coding_record_v48.json": "2e4d09adf6e5f759f8560fdfb2e88a79963d924f617d769f43b9dfd4b642b5b8",
+    "coding/v41tee_provenance_coding.csv": "3c08524a30bfa5c37b697d2bdb30eda90e79619ea1312f8884c821ead4a388fe",
+    "coding/v48_provenance_coding.csv": "9be1090109f4fb33b1ff71597ddfadff74bb4b5a69010ec27b829e9abd15c84b",
+    "probe_hash_check_v48.json": "5b042b4322ba4a87d6f98f2613981c6787c3a03fc11c66242583238e93b9bd29",
+    "run_summary_v48.json": "16995818369fbd4203242bc73dc65df32ae2b12020830bf69aa290a1b8c6367b",
+    "v19/_inputs/phase_a_queries_L5.jsonl": "46731388b242310abc02aacbaf19613827fbc0c907cb65b6ebb7cc98503683d0",
+    "v19/_inputs/phase_b_queries_L5.jsonl": "4dd82ef33b94b6a197b128c025ea6639b5353763729a4fd880dc64d0d571a8b5",
+    "v19/phase_a_responses.jsonl": "007e076d0221d3d39017c5e1610b993e169b4557a4ae58650dd45db7a5caf344",
+    "v19/phase_a_results.csv": "7a05728c3c320b71f95dff292f9c3329e6ccb1c38c0f42b4c9fc4163195f6cdb",
+    "v19/phase_b_responses.jsonl": "4b0920188edf3f4b4565e84b8ca6a6153bf42ea4f52e613ca9f66db91ef66e3a",
+    "v19/phase_b_results.csv": "a1e95229806153c4a7acc13e94a80f50db5e75afc0e34a1e151d26f842f6e549",
+    "v20/phase_a_results.csv": "0db815d58224bb30ca6c64c23e0554bc89b96e1900d3cc68ad54d1d45ebcafeb",
+    "v20/phase_b_results.csv": "810afb9baa8eb2a74f7615043fd6eb5867c0edc6d9fbbd843a9cbd822d1635fd",
+    "v21/phase_a_results.csv": "a9da79e8ba054a70dd937b2eba8cd7050d9482e52ded62dc63488687584ff937",
+    "v21/phase_b_results.csv": "4bf808bc018a0b10cc0cfdaca75414321a3fe8e6eec3d49992ba807a99a6c1b8",
+    "v22/phase_a_results.csv": "6963a8c120e8fd7e66f4ea273f660fe7829b32d5dcf583a1daa5c3540321a03b",
+    "v22/phase_b_results.csv": "765efa385dbcb125a1ed11dd7443733748586f13b7423d200c383c5c6f5bc73d",
+    "v23/v23_phase_a_raw.json": "f61d47975f8291351446017d3b40224e2d78a35d9019dd59c786a5833187741c",
+    "v23/v23_phase_a_scored.json": "585be96ac369c4960cf7fdc6b52e10064b21624b31aba22e90e9106f11b9e5a6",
+    "v23/v23_phase_b_raw.json": "c59452550fc9a77b06012bca88aa1738ff8f47a90c2d78bf6c68ff4344b1dae5",
+    "v23/v23_phase_b_scored.json": "9835def48111da2b60c0e32b5cdeed489d6f97a739b048ace5e5f35b0d1a7458",
+    "v48_provenance.csv": "36435baebad9e75b2be07dd3eac2de80def2ca06a1582b3a6909f1166b6a7072",
+    "t5_raw": "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3eb",
+    "t5_coded/v19_phase_a.csv": "070a42ac2d180c27dc1b7ac3a2caaefc107cbab084cb86ff4802d323d19176f8",
+    "t5_coded/v19_phase_b.csv": "fe38797484a309063f45829c59bb426d8b609aa36b96a7cd674e9a23b8f25f61",
+    "t5_coded/v20_phase_a.csv": "a059d1509945ca098e50e39d05bc4971696b69648fd8508879f141fb5f4c445e",
+    "t5_coded/v20_phase_b.csv": "dfd87d5d12c39c4f46548362956d8827ee3f4ca6a0716d6747266a99ae51a6fa",
+    "t5_coded/v21_phase_a.csv": "778f8c510f67638d1865da26b746cf3ec0d74d3d96c2e5b3f9875f26a290c34d",
+    "t5_coded/v21_phase_b.csv": "8d2db644f1a94963bece2ae6e41306c09aa976993ce356ec33541e8ebeb09624",
+    "t5_coded/v22_phase_a.csv": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+    "t5_coded/v22_phase_b.csv": "7149b88ed2eaad73b696300095b6240ce7b02d5ca31ca7b49f618b9d93435996",
+    "t5_coded/v23_phase_a.csv": "a5e31c7d0ed442bfdb565ede3b338e803f1817545de59b61989f070f330ff3be",
+    "t5_coded/v23_phase_b.csv": "5b97dc60444fcf7252f42770f383ad62f743989cb0471906768845c4cccab52f",
+    "t5_coded_SQ/v19_phase_a.csv": "070a42ac2d180c27dc1b7ac3a2caaefc107cbab084cb86ff4802d323d19176f8",
+    "t5_coded_SQ/v19_phase_b.csv": "fe38797484a309063f45829c59bb426d8b609aa36b96a7cd674e9a23b8f25f61",
+    "t5_coded_SQ/v20_phase_a.csv": "a059d1509945ca098e50e39d05bc4971696b69648fd8508879f141fb5f4c445e",
+    "t5_coded_SQ/v20_phase_b.csv": "4ced98fa9e9d0998960364347a85a3a409cb4067e920e851935810fcef0fb627",
+    "t5_coded_SQ/v21_phase_a.csv": "778f8c510f67638d1865da26b746cf3ec0d74d3d96c2e5b3f9875f26a290c34d",
+    "t5_coded_SQ/v21_phase_b.csv": "3cc0a8e5b06917685434c470e5e23e8182c18dd1d6aa20ce3fa23117d62ab95d",
+    "t5_coded_SQ/v22_phase_a.csv": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+    "t5_coded_SQ/v22_phase_b.csv": "7149b88ed2eaad73b696300095b6240ce7b02d5ca31ca7b49f618b9d93435996",
+    "t5_coded_SQ/v23_phase_a.csv": "a5e31c7d0ed442bfdb565ede3b338e803f1817545de59b61989f070f330ff3be",
+    "t5_coded_SQ/v23_phase_b.csv": "5b97dc60444fcf7252f42770f383ad62f743989cb0471906768845c4cccab52f"
+  }
+}

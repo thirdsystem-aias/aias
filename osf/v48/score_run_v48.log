@@ -1,0 +1,6 @@
+wrote /Users/pablou/aias/_worktrees/option-b-kit/osf/v48/v48_verdicts.json
+  H_Overlap_Presence: CONFIRMED rho=0.83321332020054 p=9.999000099990002e-05 n=112
+  C_Legacy_Continuity: PASS rho=0.9589709888530026 p=9.999000099990002e-05 n=112
+  H_Overlap_Index_Presence: CONFIRMED rho=0.8503451152544057 p=9.999000099990002e-05 n=112
+  H_Overlap_Consistency: FALSIFIED rho=0.2146662893419416 p=0.048295170482951705 n=73
+  splice: Splice established; panel reduced panel (L4); N3 ['claude-fable-5-2', 'gpt-6-astra', 'gemini-4-argon']
