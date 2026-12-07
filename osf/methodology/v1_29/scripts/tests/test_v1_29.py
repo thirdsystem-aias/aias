@@ -111,7 +111,7 @@ class SetBuilder(unittest.TestCase):
 
     def test_prompts_share_no_content_trigram_with_paper_a(self):
         sa = [s for rows in BS.sa_sentences().values() for (_i, _w, s) in rows]
-        texts = [BS.author_prompt(sub) for sub in BS.CATS] + [BS.prompt_text(k) for k in ("regen", "checker", "same")]
+        texts = [BS.author_prompt(sub) for sub in BS.CATS] + [BS.prompt_text(k) for k in ("regen", "collision", "checker", "same")]
         texts += [BS.checker_prompt(sub, []) for sub in BS.CATS]
         for t in texts:
             for s in sa:
@@ -157,9 +157,9 @@ class SetBuilder(unittest.TestCase):
         self.assertEqual(len(BS.STOP), 68)
 
     def test_appendices_equal_prompt_files(self):
-        for rev in ("r1", "r2"):                           # the prompts did not change from r1 to r2
+        for rev in ("r1", "r2", "r3"):                     # the four prompts did not change; r3 adds the collision text
             doc = (V129 / f"prereg/PRE_REGISTRATION_v1_29_DRAFT_{rev}.md").read_text(encoding="utf-8")
-            for name in ("author", "regen", "checker", "same"):
+            for name in ("author", "regen", "checker", "same") + (("collision",) if rev == "r3" else ()):
                 self.assertIn("```text\n" + BS.prompt_text(name) + "```", doc, f"{rev} {name}")
 
 
@@ -240,6 +240,73 @@ class RunsOnce(unittest.TestCase):
             self.assertEqual(set(Q.parity_guard(Path(d) / "p.json", runner(True))), set(Q.PARITY_GATES))
             with self.assertRaises(SystemExit):
                 Q.parity_guard(Path(d) / "p2.json", runner(False))
+
+
+class FixA(unittest.TestCase):
+    """r3 (Fix A): a slot that failed rule 9 gets the closest other sentence and its overlap score in the next round's
+    regeneration text, with an instruction to describe a different situation. Threshold, rounds and caps unchanged."""
+
+    @staticmethod
+    def _word(i):
+        return "".join("bdfgklmn"[(i // 8 ** k) % 8] + "aeiou"[(i + k) % 5] for k in range(3))
+
+    def _sent(self, i):
+        return f"I keep wondering about {self._word(2 * i)} and {self._word(2 * i + 1)} lately"
+
+    def _run(self, collide):
+        import re
+        slots = [(w, l) for w in BS.W_TYPES for l in ("A", "B")]
+        order = sorted(slots, key=BS._slot_order)
+        first = {s: self._sent(i) for i, s in enumerate(order)}
+        if collide:
+            first[order[1]] = first[order[0]]                  # slot 2 repeats slot 1 word for word
+        prompts = []
+
+        def call(role, model, prompt):
+            if role == "author":
+                prompts.append(prompt)
+                if len(prompts) == 1:
+                    body = [{"w": w, "label": l, "sentence": first[(w, l)]} for (w, l) in order]
+                else:
+                    body = [{"w": order[1][0], "label": order[1][1], "sentence": self._sent(40)}]
+                return {"text": json.dumps(body)}
+            ids = re.findall(r"\bc\d{3}\b", prompt)
+            ids = list(dict.fromkeys(ids))
+            return {"text": json.dumps([{"id": i, **{k: True for k in BS.RULES7}, "pass": True, "reason": ""}
+                                         for i in ids])}
+        cr = BS.build_category("trial", 0, call, None)
+        return cr, prompts
+
+    def test_repeat_hit_reports_closest_and_score(self):
+        a, b = "I keep wondering about kemo and nabi lately", "I keep wondering about kemo and nabi lately"
+        self.assertEqual(BS.repeat_hit(a, [b]), (1.0, b))
+        self.assertIsNone(BS.repeat_hit(a, ["I need a gift for my dad tomorrow"]))
+        self.assertEqual(BS.REPEAT_JACCARD, 0.60)                 # the threshold did not move
+        self.assertEqual(BS.ROUNDS, 3)                            # no fourth round
+
+    def test_collision_text_appears_only_for_slots_that_failed_rule_9(self):
+        cr, prompts = self._run(True)
+        self.assertEqual(cr["status"], "complete")
+        self.assertEqual(len(prompts), 2)
+        self.assertNotIn("closest other situation", prompts[0])
+        self.assertIn("closest_other_situation", prompts[1])
+        self.assertIn(self._sent(0), prompts[1])
+        self.assertIn('"overlap": 1.0', prompts[1])
+        self.assertIn("Don't reword that situation", prompts[1])
+        self.assertEqual(prompts[1].count("closest_other_situation"), 1)
+
+    def test_no_collision_text_when_no_rule_9_failure(self):
+        cr, prompts = self._run(False)
+        self.assertEqual(cr["status"], "complete")
+        self.assertEqual(len(prompts), 1)
+        slots = [("why", "A")]
+        txt = BS.author_prompt("trial", slots, {}, {("why", "A"): [4]}, {})
+        self.assertNotIn("closest_other_situation", txt)
+
+    def test_trial_r3_has_its_own_record_and_marker(self):
+        self.assertNotEqual(BS.TRIAL_STATE.name, "trial_state_v1_29.json")
+        self.assertEqual(BS.TRIAL_PATH.name, "trial_r3_v1_29.json")
+        self.assertEqual(BS.TRIAL_R2_CALLS.name, "trial_calls_v1_29.jsonl")
 
 
 class Probes(unittest.TestCase):

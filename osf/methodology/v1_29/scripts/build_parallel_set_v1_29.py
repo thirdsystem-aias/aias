@@ -43,6 +43,7 @@ SAME_PATH = POSTLOCK / "same_situation_v1_29.json"
 CALLS_LOG = POSTLOCK / "set_calls_v1_29.jsonl"
 DRY_RUN_PATH = V129 / "dryrun/dry_run_set_v1_29.json"
 PROMPTS = {"author": PREREG / "author_prompt_v1_29.txt", "regen": PREREG / "regen_prompt_v1_29.txt",
+           "collision": PREREG / "regen_collision_prompt_v1_29.txt",
            "checker": PREREG / "checker_prompt_v1_29.txt", "same": PREREG / "same_situation_prompt_v1_29.txt"}
 
 AUTHOR = {"model_id": "gpt-6.2-sol", "provider": "openai"}
@@ -144,6 +145,18 @@ def deterministic(sentence, sub, brand_hit=None):
     return fails
 
 
+def repeat_hit(sentence, others):
+    """r3 (Fix A): the closest earlier sentence and its score (1.0 for an identical one) when rule 9 fires, else None.
+    Same test as `repeated`; the threshold stays 0.60."""
+    n = " ".join(_words(sentence))
+    best = None
+    for o in others:
+        sc = 1.0 if n == " ".join(_words(o)) else jaccard(sentence, o)
+        if (n == " ".join(_words(o)) or sc >= REPEAT_JACCARD) and (best is None or sc > best[0]):
+            best = (sc, o)
+    return best
+
+
 def repeated(sentence, others):
     """Rule 9: identical after normalisation, or content-word Jaccard >= 0.60 with an earlier sentence of the category."""
     n = " ".join(_words(sentence))
@@ -181,15 +194,21 @@ def prompt_text(name):
     return PROMPTS[name].read_text(encoding="utf-8")
 
 
-def author_prompt(sub, open_slots=None, accepted=None, reasons=None):
+def author_prompt(sub, open_slots=None, accepted=None, reasons=None, collisions=None):
     p = prompt_text("author").replace("{NOUN}", NOUN[sub]).replace("{CATEGORY_RULE}", CATEGORY_RULE[sub])
     if open_slots is None:
         return p
     acc = [{"w": w, "label": l, "sentence": s} for (w, l), s in sorted(accepted.items(), key=_slot_order)]
     slots = [{"w": w, "label": l, "rules_not_met": reasons.get((w, l), "not checked")}
              for (w, l) in sorted(open_slots, key=_slot_order)]
-    return (p.rstrip("\n") + "\n" + prompt_text("regen").replace("{ACCEPTED_JSON}", json.dumps(acc))
-            .replace("{SLOTS_JSON}", json.dumps(slots)).replace("{K}", str(len(slots))))
+    out = (p.rstrip("\n") + "\n" + prompt_text("regen").replace("{ACCEPTED_JSON}", json.dumps(acc))
+           .replace("{SLOTS_JSON}", json.dumps(slots)).replace("{K}", str(len(slots))))
+    hits = [{"w": w, "label": l, "closest_other_situation": collisions[(w, l)][1],
+             "overlap": round(collisions[(w, l)][0], 2)}
+            for (w, l) in sorted(open_slots, key=_slot_order) if collisions and (w, l) in collisions]
+    if hits:                                   # r3 (Fix A): only slots that failed rule 9, in the previous round
+        out = out.rstrip("\n") + "\n" + prompt_text("collision").lstrip("\n").replace("{COLLISIONS_JSON}", json.dumps(hits))
+    return out
 
 
 def _slot_order(x):
@@ -294,12 +313,12 @@ def checker_item_passes(v):
 def build_category(sub, ci, call, brand_hit=None):
     """Rounds 1..3 for one category. Returns the category record; status 'complete' or 'failed'."""
     slots = [(w, l) for w in W_TYPES for l in ("A", "B")]
-    accepted, reasons, rounds = {}, {}, []
+    accepted, reasons, rounds, collisions = {}, {}, [], {}
     for rnd in range(1, ROUNDS + 1):
         open_slots = [s for s in slots if s not in accepted]
         if not open_slots:
             break
-        prompt = author_prompt(sub) if rnd == 1 else author_prompt(sub, open_slots, accepted, reasons)
+        prompt = author_prompt(sub) if rnd == 1 else author_prompt(sub, open_slots, accepted, reasons, collisions)
         a = call("author", AUTHOR, prompt)
         arr = extract(a["text"], len(open_slots), {"w", "label", "sentence"})
         got = {}
@@ -316,8 +335,12 @@ def build_category(sub, ci, call, brand_hit=None):
         det, earlier = {}, list(accepted.values())
         for s in sorted(got, key=_slot_order):
             f = deterministic(got[s], sub, brand_hit)
-            if repeated(got[s], earlier):
+            hit = repeat_hit(got[s], earlier)
+            if hit:
                 f.append(9)
+                collisions[s] = hit
+            else:
+                collisions.pop(s, None)
             earlier.append(got[s])
             det[s] = sorted(set(f))
         rng = random.Random(CHECK_SEED + 10 * rnd + ci)
@@ -574,9 +597,10 @@ def real_brand_hit():
 STATE_PATH = POSTLOCK / "set_state_v1_29.json"        # 'started' marker of set building
 SAME_STATE = POSTLOCK / "same_state_v1_29.json"       # 'started' marker of the same-situation check
 TRIAL_OK = PREREG / "trial_ok_v1_29.json"             # Pablo's ok, relayed by the control chat (O2, D11)
-TRIAL_PATH = PREREG / "trial_v1_29.json"
-TRIAL_CALLS = PREREG / "trial_calls_v1_29.jsonl"
-TRIAL_STATE = PREREG / "trial_state_v1_29.json"
+TRIAL_R2_CALLS = PREREG / "trial_calls_v1_29.jsonl"      # the r2 trial (kept; its spend still counts toward the $50 cap)
+TRIAL_PATH = PREREG / "trial_r3_v1_29.json"              # r3: the trial is re-run with Fix A and has its own record and marker
+TRIAL_CALLS = PREREG / "trial_calls_r3_v1_29.jsonl"
+TRIAL_STATE = PREREG / "trial_state_r3_v1_29.json"
 TRIAL_FAIL_SHARE_MAX = 0.20                           # SF4: the trial's decision rule (section 3.1)
 NOUN["trial"], CATEGORY_RULE["trial"], PREFIX["trial"] = "running shoes", "No additional rule applies.", "TR"
 
@@ -705,14 +729,14 @@ def trial_core(dispatch, call_with_retry, brand_hit, ok, trial_path=TRIAL_PATH, 
     if Path(trial_path).exists() or Path(set_path).exists():
         sys.exit("REFUSED: the trial has run, or the real set exists")
     claim_once(state_path, "the pre-lock trial")
-    g = SetGuard(spent=logged_state([calls_log])[0])
+    g = SetGuard(spent=logged_state([TRIAL_R2_CALLS, calls_log])[0])
     g.calls = {"author": MAX_CALLS["author"] - ROUNDS, "checker": MAX_CALLS["checker"] - ROUNDS, "same": MAX_CALLS["same"]}
     call = make_caller(dispatch, call_with_retry, g, appender(calls_log))
     try:
         cr = build_category("trial", 0, call, brand_hit)
     except (GuardStop, Exception) as e:          # noqa: BLE001
         cr = {"status": "failed", "stop": f"{type(e).__name__}: {str(e)[:200]}", "rounds": []}
-    doc = {"phase": "v1.29", "step": "pre-lock trial (O2)", "category": "running shoes", "ok": ok, "record": cr,
+    doc = {"phase": "v1.29", "step": "pre-lock trial, r3 re-run (O2)", "category": "running shoes", "ok": ok, "record": cr,
            "decision": trial_decision(cr), "spend_usd": g.spent, "finished_utc": _utcnow().isoformat(),
            "note": "no S_B sentence is created; the trial's sentences are never used as stimuli"}
     Path(trial_path).write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
