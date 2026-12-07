@@ -74,3 +74,12 @@ Changed blocks in sections 2, 4, 9: 6
 **Part H, the verify step.** `prereg/verify_lock_v1_29.sh` ran at the lock; its result is recorded in Part I.
 
 **Part I, the verify result.** `prereg/verify_lock_v1_29.sh` ran at 18:41:07 CST on Sun 2026-12-06: the manifest's 69 files match; the kit's 30 tests passed (26 at r2, 4 new `FixA` tests; every socket blocked, no key); LOCK CHECK PASSED.
+
+## Entry 2 (ex ante, before the tag, Sun 2026-12-06): what the coordinator and Pablo saw of v1.26, and the go to lock
+
+Type: record. Entry 1 Part E asks for it before the tag. Written by the control chat on Sun 2026-12-06 at about 10:52 pm CT.
+
+- **The coordinator (control chat): seen.** The v1.26 verdict labels and headline statistics printed in the runner's commit messages. Commit `400495f` (the scoring run of Sat 12/5) printed: H33_Retest CONFIRMED, rho_T 0.580; H33_W1 FALSIFIED, 0.128; H33_W2 CONFIRMED, 0.608; study verdict FALSIFIED; Sep_W1 MARGINAL, Sep_W2 CONFIRMED, NF_W1 FALSIFIED, NF_W2 CONFIRMED. Commit `04c3c30` (the S-Q+ re-score) printed 128 v1.26 cells and 41 Paper A cells changed, with one label changed, H33_NF_W2 CONFIRMED to MARGINAL, and the study verdict unchanged. The coordinator read these from about 10:30 am CT on Sat 12/5, after r1 and before r3 and this lock. Not seen: the unit table, the raw answers or any per-unit value. The OSF deposits of Sat 12/5 handled v1.26's files by SHA-256 only.
+- **Pablo: seen.** Asked through the control chat on Sun 2026-12-06, "Had you seen v1.26's results, meaning its verdicts or any of its numbers, before tonight?", he answered "Yes" at 10:49 pm CT. When he saw them isn't recorded; v1.26 was scored on Sat 12/5 at 8:17 am CT.
+- **Effect on this study.** Every band, floor, seed, tier, verdict rule and prediction was fixed in r1 on Thu 12/3, before v1.26's first call (Part E). The changes in r2 answer review R43 and the change in r3 answers the pre-lock trial (`CHANGES_r1_to_r2.md`, `CHANGES_r2_to_r3.md`). Pablo's ok of the defaults D1 to D13 (Sat 12/5, 4:48 pm CT) came after v1.26 was scored. Each of those defaults was written in r1 or r2, which Part E records as drafted without opening v1.26's outputs.
+- **The go to lock now.** Pablo, Sun 2026-12-06, 6:34 pm CT, through the control chat, as typed: "On yoj can bring v1.29 as soon as possible no need to wait unless necessary". The control chat reads this as his ok to lock without waiting for the 24-hour rule. It doesn't record that he read the final text.
