@@ -4,7 +4,7 @@ Draft record, branch `mapa-discriminant-prereg`. Not deposited; nothing here is 
 
 ## Entry 0 (draft): what was seen before the lock
 
-Written Mon 2026-12-07, Mac clock 07:28 CST (lane C14). Each line says what data was opened, by whom, and when. "Seen" means a person or a lane looked at the values, or computed from them, before this study's rules were set.
+Written Mon 2026-12-07, Mac clock 07:28 CST (lane C14); Parts B2 and D added the same morning for r2. Each line says what data was opened, by whom, and when. "Seen" means a person or a lane looked at the values, or computed from them, before this study's rules were set.
 
 **Part A. Data of earlier phases that was seen.**
 
@@ -13,5 +13,9 @@ Written Mon 2026-12-07, Mac clock 07:28 CST (lane C14). Each line says what data
 3. **Nothing from v0.40's answers was used to tune the persona floors.** The persona simulation is still to be run (§8) and will be recorded here when it opens v0.40's generic-probe answers.
 
 **Part B. Synthetic data.** The rule simulation of §8 (`simulate_v49_rules.py`, run Mon 2026-12-07 07:22 to 07:26 CST, seed 490400) uses synthetic data only. Its one real-data anchor is the review's published α_P of 0.92 to 0.94. No file of any phase, no registry and no survey response was read by it.
+
+**Part B2 (r2).** A second synthetic run, for the 23-unit BRAND reading (`simulate_v49_rules.py 300 1000 r2`, Mon 2026-12-07 07:35:52 to about 07:37 CST, seed 490400, output `simulate_v49_rules_r2_out.txt`). No data of any phase was read.
+
+**Part D (r2). BRAND dataset: names only, read Mon 2026-12-07 (07:34:50 to 07:35:21 CST), lane C14.** File: `ResearchBox 1892/Materials/BRAND_dataset.xlsx` (the file v0.28 used), opened from the worktree copy under `external/brand_db/`, read directly as a zip of XML with a short script (`brand_names.py`, scratch folder, not committed); no copy of the data was made apart from a scratch list of brand names and categories (`brand_names_out.txt`, not committed). Exactly what was read: the workbook's file list; all shared strings (loaded into memory, not printed); the banner row and the two header rows (column group labels such as "BRAND 2020", "Brand Familiarity", "Brand Name", "Category"); then the **Brand Name (column B) and Category (column C) of all 597 brand rows**, filtered by a name pattern for the 35 units. **No familiarity or d-prime value of any unit was read.** One slip, disclosed: while locating the header row, a filter printed, for the first two rows only (brands numbered 1 and 2, Amazon and Apple, which are not registry units), the columns headed "Hits" (0.75 and 0.93) and "Brand Value 2020" (200667 and 322999) and the string "#VALUE!" for a logo column. Those are not familiarity or d-prime values and not values of any registry unit. Result: 25 of 35 units appear by name (6 airlines, 19 banks); absent by name: Frontier Airlines, Allegiant, Breeze, Sun Country, TD Bank, BMO, First Citizens, HSBC, UBS, Pinnacle. The count of units with usable values (23) is the one recorded in r0 from the v0.28 join; it was not re-read.
 
 **Part C. To complete before the lock** (see §16 items 4 and 9): the conflict-of-interest screen of the 35 units by the method of v0.62 Part F; the screen of the outside measures; whether v1.11 Paper B had an ethics determination; the v0.40 DEVIATIONS entry that closes the gap in its record of unit ties.

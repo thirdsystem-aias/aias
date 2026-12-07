@@ -11,7 +11,7 @@ CEP-split reliability that r1 adds). tau is the quantity the rule is trying to e
 The respondent sampling of MA1 is not simulated beyond r_x (the bootstrap holds r_x at its point value), so
 the intervals here are, if anything, a little narrow.
 
-Usage: nice -n 10 python3 simulate_v49_rules.py [reps] [B] > simulate_v49_rules_out.txt
+Usage: nice -n 10 python3 simulate_v49_rules.py [reps] [B] [r2] > simulate_v49_rules_out.txt (r1 designs) or simulate_v49_rules_r2_out.txt (r2 design)
 """
 import sys
 import time
@@ -32,6 +32,11 @@ DESIGNS = {  # strata sizes
 RX = {"n=35 (10 airlines + 25 banks; primary MA reading)": [0.95, 0.85, 1.00],
       "n=28 (10 airlines + 18 branch banks; primary PA reading)": [1.00, 0.95],
       "n=70 (two added categories of 17 and 18 units)": [0.95]}
+
+
+if len(sys.argv) > 3 and sys.argv[3] == "r2":   # r2: MA2 (BRAND norms) is the only human measure, 23 covered units
+    DESIGNS = {"n=23 (6 airlines + 17 banks; BRAND familiarity or d-prime)": [6, 17]}
+    RX = {"n=23 (6 airlines + 17 banks; BRAND familiarity or d-prime)": [0.95, 0.85, 0.75]}
 
 
 def make(rng, sizes, tau, r_x):
