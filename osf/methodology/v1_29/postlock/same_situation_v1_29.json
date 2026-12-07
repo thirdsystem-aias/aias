@@ -1,0 +1,94 @@
+{
+ "per_category": [
+  {
+   "substrate": "v0.19",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-HP-WHERE-A",
+     "HP-WHERE-A"
+    ],
+    [
+     "SB-HP-WHOM-A",
+     "HP-WHOM-A"
+    ],
+    [
+     "SB-HP-WHAT-B",
+     "HP-WHAT-A"
+    ],
+    [
+     "SB-HP-WHAT-B",
+     "HP-WHAT-B"
+    ],
+    [
+     "SB-HP-WHY-A",
+     "HP-WHY-A"
+    ],
+    [
+     "SB-HP-WHAT-A",
+     "HP-WHAT-B"
+    ]
+   ]
+  },
+  {
+   "substrate": "v0.20",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-SK-WHEN-A",
+     "SK-WHEN-A"
+    ],
+    [
+     "SB-SK-WHAT-A",
+     "SK-WHAT-A"
+    ]
+   ]
+  },
+  {
+   "substrate": "v0.21",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": []
+  },
+  {
+   "substrate": "v0.22",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-AU-WHY-B",
+     "AU-WHY-A"
+    ],
+    [
+     "SB-AU-WHERE-A",
+     "AU-WHERE-A"
+    ]
+   ]
+  },
+  {
+   "substrate": "v0.23",
+   "pairs": 28,
+   "readable": true,
+   "same_pairs": [
+    [
+     "SB-SP-WHAT-A",
+     "SP-WHAT-A"
+    ]
+   ]
+  }
+ ],
+ "same_situation_flagged": [
+  "SB-AU-WHERE-A",
+  "SB-AU-WHY-B",
+  "SB-HP-WHAT-A",
+  "SB-HP-WHAT-B",
+  "SB-HP-WHERE-A",
+  "SB-HP-WHOM-A",
+  "SB-HP-WHY-A",
+  "SB-SK-WHAT-A",
+  "SB-SK-WHEN-A",
+  "SB-SP-WHAT-A"
+ ]
+}
