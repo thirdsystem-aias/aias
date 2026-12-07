@@ -83,3 +83,19 @@ Type: record. Entry 1 Part E asks for it before the tag. Written by the control 
 - **Pablo: seen.** Asked through the control chat on Sun 2026-12-06, "Had you seen v1.26's results, meaning its verdicts or any of its numbers, before tonight?", he answered "Yes" at 10:49 pm CT. When he saw them isn't recorded; v1.26 was scored on Sat 12/5 at 8:17 am CT.
 - **Effect on this study.** Every band, floor, seed, tier, verdict rule and prediction was fixed in r1 on Thu 12/3, before v1.26's first call (Part E). The changes in r2 answer review R43 and the change in r3 answers the pre-lock trial (`CHANGES_r1_to_r2.md`, `CHANGES_r2_to_r3.md`). Pablo's ok of the defaults D1 to D13 (Sat 12/5, 4:48 pm CT) came after v1.26 was scored. Each of those defaults was written in r1 or r2, which Part E records as drafted without opening v1.26's outputs.
 - **The go to lock now.** Pablo, Sun 2026-12-06, 6:34 pm CT, through the control chat, as typed: "On yoj can bring v1.29 as soon as possible no need to wait unless necessary". The control chat reads this as his ok to lock without waiting for the 24-hour rule. It doesn't record that he read the final text.
+
+## Entry 3 (record, Mon 2026-12-07, about 12:22 am CT): Entry 2 came after the tag
+
+Type: record. Written by the control chat.
+
+Entry 1 Part E asks for Entry 2 "before the tag". The order was different:
+
+- The lock commit `32054458` was made on Sun 2026-12-06 at about 6:41 pm CT.
+- The control chat asked Pablo for his "seen" line shortly after that.
+- The runner tagged `v1.29-prereg-r1` on `32054458` and pushed it at 9:07 pm CT. It was following the control chat's 6:35 pm instruction to tag the lock commit once it was posted, and the control chat hadn't updated that instruction when Entry 2 became a condition.
+- Pablo answered at 10:49 pm CT.
+- The control chat committed Entry 2 at 10:50 pm CT (`c643254`) without first checking whether the tag existed.
+
+So Entry 2 is after the tag. Its content concerns what was seen before the lock. No v1.29 answer and no S_B sentence existed at either time; the pre-lock trials' sentences never enter S_B.
+
+On Pablo's ok (Mon 2026-12-07, 12:20 am CT, "Ok", to keeping the tag and recording the order), the tag stays on `32054458` and isn't moved. `anchor/DEVIATIONS.md` isn't in the lock manifest, and the verify step passes at this head.
