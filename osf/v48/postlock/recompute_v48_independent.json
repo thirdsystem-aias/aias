@@ -1,0 +1,603 @@
+{
+  "script": "osf/v48/postlock/recompute_v48_independent.py",
+  "imports": "stdlib + numpy (RNG, percentile)",
+  "brand_rows": 112,
+  "layer_A_inputs_rebuilt_vs_table": {
+    "pi_N3_S0": "112/112",
+    "phi_N3_S0": "112/112",
+    "P_N3_S0": "112/112",
+    "pi_L5_overlap": "112/112",
+    "phi_L5_overlap": "112/112",
+    "P_L5_overlap": "112/112",
+    "pi_L5_t3": "112/112",
+    "k_v19_v23_cells_from_coded_files": "200/200"
+  },
+  "L5_v23_r_levels_by_model": {
+    "claude-opus-4-5": {
+      "R3": 24
+    },
+    "gpt-4o": {
+      "R3": 24
+    },
+    "gpt-4o-mini": {
+      "R3": 23,
+      "R2": 1
+    },
+    "gemini-2.5-flash": {
+      "R3": 24
+    },
+    "gemini-2.5-flash-lite": {
+      "R3": 17,
+      "R2": 7
+    }
+  },
+  "run_records": {
+    "L5_calls": 710,
+    "L5_calls_per_alias": {
+      "gemini-2.5-flash-lite": 142,
+      "gemini-2.5-flash": 142,
+      "claude-opus-4-5": 142,
+      "gpt-4o": 142,
+      "gpt-4o-mini": 142
+    },
+    "L5_served_ids": {
+      "gemini-2.5-flash-lite": {
+        "gemini-2.5-flash-lite": 142
+      },
+      "gemini-2.5-flash": {
+        "gemini-3.5-flash-lite": 142
+      },
+      "claude-opus-4-5": {
+        "claude-opus-4-5-20251101": 142
+      },
+      "gpt-4o": {
+        "gpt-4o-2024-08-06": 142
+      },
+      "gpt-4o-mini": {
+        "gpt-4o-mini-2024-07-18": 142
+      }
+    },
+    "L5_cost_sum_usd": 1.99430455,
+    "L5_first_call_utc": "2026-12-03T20:00:02.695998+00:00",
+    "L5_last_call_utc": "2026-12-03T20:46:15.897427+00:00",
+    "coding_requests": 121,
+    "coding_requests_by_phase": {
+      "A_judge": 120,
+      "judge_probe": 1
+    },
+    "coding_cost_sum_usd": 0.354938
+  },
+  "tests": {
+    "H_Overlap_Presence": {
+      "n": 112,
+      "rho": 0.83321332020054,
+      "p_perm": 9.999000099990002e-05,
+      "delta": 0.029059193121693118,
+      "per_substrate": {
+        "v0.19": 0.9176811231910347,
+        "v0.20": 0.8391078422721876,
+        "v0.21": 0.8801680515806201,
+        "v0.22": 0.9618493982806127,
+        "v0.23": 0.629649961071361
+      },
+      "ci95_rho": [
+        0.7266054701419223,
+        0.8929639680206993
+      ],
+      "ci95_delta": [
+        0.004877645502645502,
+        0.05291005291005291
+      ],
+      "verdict": "CONFIRMED"
+    },
+    "C_Legacy_Continuity": {
+      "n": 112,
+      "rho": 0.9589709888530026,
+      "p_perm": 9.999000099990002e-05,
+      "delta": 0.002232142857142857,
+      "per_substrate": {
+        "v0.19": 0.981845730495309,
+        "v0.20": 0.940018818074365,
+        "v0.21": 0.946589204277086,
+        "v0.22": 0.9624440122822061,
+        "v0.23": 0.9801540877508634
+      },
+      "ci95_rho": [
+        0.9174410529776678,
+        0.975688523199387
+      ],
+      "ci95_delta": [
+        -0.005580357142857143,
+        0.010053943452380821
+      ],
+      "verdict": "PASS"
+    },
+    "H_Overlap_Index_Presence": {
+      "n": 112,
+      "rho": 0.8503451152544057,
+      "p_perm": 9.999000099990002e-05,
+      "delta": 2.6069223985890635,
+      "per_substrate": {
+        "v0.19": 0.9533052879721606,
+        "v0.20": 0.9011939669507556,
+        "v0.21": 0.8801680515806201,
+        "v0.22": 0.9618493982806127,
+        "v0.23": 0.629649961071361
+      },
+      "ci95_rho": [
+        0.7493879641756637,
+        0.904769777253654
+      ],
+      "ci95_delta": [
+        0.9452160493827143,
+        4.2603615520282165
+      ],
+      "verdict": "CONFIRMED"
+    },
+    "H_Overlap_Consistency": {
+      "n": 73,
+      "rho": 0.2146662893419416,
+      "p_perm": 0.048295170482951705,
+      "delta": -0.18795980873704793,
+      "per_substrate": {
+        "v0.19": -0.10703413963653396,
+        "v0.20": 0.4604826400807303,
+        "v0.21": 0.29195470951708274,
+        "v0.22": 0.31138452340643125,
+        "v0.23": 0.01233825309587626
+      },
+      "ci95_rho": [
+        -0.044939160708534834,
+        0.4541417332137604
+      ],
+      "ci95_delta": [
+        -0.37106202235816244,
+        -0.008307546749865582
+      ],
+      "verdict": "FALSIFIED"
+    }
+  },
+  "splice": "Splice established",
+  "series_break_categories": [],
+  "sensitivities": {
+    "S_COI": {
+      "n": 106,
+      "rho": 0.8272051322343663,
+      "p_perm": 9.999000099990002e-05,
+      "delta": 0.028345562543675748,
+      "per_substrate": {
+        "v0.19": 0.9382205884286758,
+        "v0.20": 0.8358363342601768,
+        "v0.21": 0.8801680515806201,
+        "v0.22": 0.9578412908941847,
+        "v0.23": 0.6321828870072351
+      },
+      "ci95_rho": [
+        0.713627379136053,
+        0.8893737306146495
+      ],
+      "ci95_delta": [
+        0.003536643955276028,
+        0.053502795248078265
+      ]
+    },
+    "N3_run1_only": {
+      "n": 112,
+      "rho": 0.8049300251642317,
+      "p_perm": 9.999000099990002e-05,
+      "delta": 0.02194940476190476,
+      "per_substrate": {
+        "v0.19": 0.9024064713745542,
+        "v0.20": 0.8543992401735312,
+        "v0.21": 0.8507692574581568,
+        "v0.22": 0.9565767756597581,
+        "v0.23": 0.5316485204869119
+      },
+      "ci95_rho": [
+        0.6768907079247651,
+        0.8857085849438188
+      ],
+      "ci95_delta": [
+        -0.0024832589285714328,
+        0.04625496031746031
+      ]
+    }
+  },
+  "robustness_table_order_draws": {
+    "H_Overlap_Presence": {
+      "rho": 0.83321332020054,
+      "p_perm": 9.999000099990002e-05,
+      "ci95_rho": [
+        0.7255756791003722,
+        0.8922019310330477
+      ]
+    },
+    "C_Legacy_Continuity": {
+      "rho": 0.9589709888530026,
+      "p_perm": 9.999000099990002e-05,
+      "ci95_rho": [
+        0.9171953627195616,
+        0.9759415837715115
+      ]
+    },
+    "H_Overlap_Index_Presence": {
+      "rho": 0.8503451152544057,
+      "p_perm": 9.999000099990002e-05,
+      "ci95_rho": [
+        0.7478489348115654,
+        0.9041983060080309
+      ]
+    },
+    "H_Overlap_Consistency": {
+      "rho": 0.2146662893419416,
+      "p_perm": 0.0451954804519548,
+      "ci95_rho": [
+        -0.04737637765467615,
+        0.448812703309824
+      ]
+    }
+  },
+  "comparison": [
+    {
+      "statistic": "H_Overlap_Presence n",
+      "scorer": 112,
+      "independent": 112,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence rho",
+      "scorer": 0.83321332020054,
+      "independent": 0.83321332020054,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence p_perm",
+      "scorer": 9.999000099990002e-05,
+      "independent": 9.999000099990002e-05,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence delta",
+      "scorer": 0.029059193121693114,
+      "independent": 0.029059193121693118,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence ci95_rho lo",
+      "scorer": 0.7266054701419223,
+      "independent": 0.7266054701419223,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence ci95_rho hi",
+      "scorer": 0.8929639680206993,
+      "independent": 0.8929639680206993,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence rho v0.19",
+      "scorer": 0.9176811231910347,
+      "independent": 0.9176811231910347,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence rho v0.20",
+      "scorer": 0.8391078422721876,
+      "independent": 0.8391078422721876,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence rho v0.21",
+      "scorer": 0.8801680515806201,
+      "independent": 0.8801680515806201,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence rho v0.22",
+      "scorer": 0.9618493982806127,
+      "independent": 0.9618493982806127,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence rho v0.23",
+      "scorer": 0.629649961071361,
+      "independent": 0.629649961071361,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Presence verdict",
+      "scorer": "CONFIRMED",
+      "independent": "CONFIRMED",
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity n",
+      "scorer": 112,
+      "independent": 112,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity rho",
+      "scorer": 0.9589709888530026,
+      "independent": 0.9589709888530026,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity p_perm",
+      "scorer": 9.999000099990002e-05,
+      "independent": 9.999000099990002e-05,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity delta",
+      "scorer": 0.0022321428571428575,
+      "independent": 0.002232142857142857,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity ci95_rho lo",
+      "scorer": 0.9174410529776678,
+      "independent": 0.9174410529776678,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity ci95_rho hi",
+      "scorer": 0.975688523199387,
+      "independent": 0.975688523199387,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity rho v0.19",
+      "scorer": 0.981845730495309,
+      "independent": 0.981845730495309,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity rho v0.20",
+      "scorer": 0.940018818074365,
+      "independent": 0.940018818074365,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity rho v0.21",
+      "scorer": 0.946589204277086,
+      "independent": 0.946589204277086,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity rho v0.22",
+      "scorer": 0.9624440122822061,
+      "independent": 0.9624440122822061,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity rho v0.23",
+      "scorer": 0.9801540877508634,
+      "independent": 0.9801540877508634,
+      "match": true
+    },
+    {
+      "statistic": "C_Legacy_Continuity verdict",
+      "scorer": "PASS",
+      "independent": "PASS",
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence n",
+      "scorer": 112,
+      "independent": 112,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence rho",
+      "scorer": 0.8503451152544057,
+      "independent": 0.8503451152544057,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence p_perm",
+      "scorer": 9.999000099990002e-05,
+      "independent": 9.999000099990002e-05,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence delta",
+      "scorer": 2.6069223985890635,
+      "independent": 2.6069223985890635,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence ci95_rho lo",
+      "scorer": 0.7493879641756637,
+      "independent": 0.7493879641756637,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence ci95_rho hi",
+      "scorer": 0.904769777253654,
+      "independent": 0.904769777253654,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence rho v0.19",
+      "scorer": 0.9533052879721606,
+      "independent": 0.9533052879721606,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence rho v0.20",
+      "scorer": 0.9011939669507556,
+      "independent": 0.9011939669507556,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence rho v0.21",
+      "scorer": 0.8801680515806201,
+      "independent": 0.8801680515806201,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence rho v0.22",
+      "scorer": 0.9618493982806127,
+      "independent": 0.9618493982806127,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence rho v0.23",
+      "scorer": 0.629649961071361,
+      "independent": 0.629649961071361,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Index_Presence verdict",
+      "scorer": "CONFIRMED",
+      "independent": "CONFIRMED",
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency n",
+      "scorer": 73,
+      "independent": 73,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency rho",
+      "scorer": 0.2146662893419416,
+      "independent": 0.2146662893419416,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency p_perm",
+      "scorer": 0.048295170482951705,
+      "independent": 0.048295170482951705,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency delta",
+      "scorer": -0.18795980873704793,
+      "independent": -0.18795980873704793,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency ci95_rho lo",
+      "scorer": -0.044939160708534834,
+      "independent": -0.044939160708534834,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency ci95_rho hi",
+      "scorer": 0.4541417332137604,
+      "independent": 0.4541417332137604,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency rho v0.19",
+      "scorer": -0.10703413963653396,
+      "independent": -0.10703413963653396,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency rho v0.20",
+      "scorer": 0.4604826400807303,
+      "independent": 0.4604826400807303,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency rho v0.21",
+      "scorer": 0.29195470951708274,
+      "independent": 0.29195470951708274,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency rho v0.22",
+      "scorer": 0.31138452340643125,
+      "independent": 0.31138452340643125,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency rho v0.23",
+      "scorer": 0.01233825309587626,
+      "independent": 0.01233825309587626,
+      "match": true
+    },
+    {
+      "statistic": "H_Overlap_Consistency verdict",
+      "scorer": "FALSIFIED",
+      "independent": "FALSIFIED",
+      "match": true
+    },
+    {
+      "statistic": "splice outcome",
+      "scorer": "Splice established",
+      "independent": "Splice established",
+      "match": true
+    },
+    {
+      "statistic": "series-break categories",
+      "scorer": "[]",
+      "independent": "[]",
+      "match": true
+    },
+    {
+      "statistic": "sensitivity S_COI n",
+      "scorer": 106,
+      "independent": 106,
+      "match": true
+    },
+    {
+      "statistic": "sensitivity S_COI rho",
+      "scorer": 0.8272051322343663,
+      "independent": 0.8272051322343663,
+      "match": true
+    },
+    {
+      "statistic": "sensitivity S_COI p_perm",
+      "scorer": 9.999000099990002e-05,
+      "independent": 9.999000099990002e-05,
+      "match": true
+    },
+    {
+      "statistic": "sensitivity N3_run1_only n",
+      "scorer": 112,
+      "independent": 112,
+      "match": true
+    },
+    {
+      "statistic": "sensitivity N3_run1_only rho",
+      "scorer": 0.8049300251642317,
+      "independent": 0.8049300251642317,
+      "match": true
+    },
+    {
+      "statistic": "sensitivity N3_run1_only p_perm",
+      "scorer": 9.999000099990002e-05,
+      "independent": 9.999000099990002e-05,
+      "match": true
+    },
+    {
+      "statistic": "L5 calls (sidecar rows)",
+      "scorer": 710,
+      "independent": 710,
+      "match": true
+    },
+    {
+      "statistic": "L5 spend USD (sum of sidecar cost_usd)",
+      "scorer": 1.99430455,
+      "independent": 1.99430455,
+      "match": true
+    },
+    {
+      "statistic": "coding spend USD (sum of coding sidecar cost_usd)",
+      "scorer": 0.354938,
+      "independent": 0.354938,
+      "match": true
+    },
+    {
+      "statistic": "total spend USD",
+      "scorer": 2.34924255,
+      "independent": 2.34924255,
+      "match": true
+    }
+  ],
+  "all_match": true
+}
