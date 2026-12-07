@@ -11,13 +11,6 @@ header-includes: |
   \usepackage{caption}
   \usepackage{titlesec}
   \usepackage{needspace}
-  \usepackage{fancyhdr}
-  \pagestyle{fancy}
-  \fancyhf{}
-  \renewcommand{\headrulewidth}{0pt}
-  \fancyfoot[C]{\thepage}
-  \fancyfoot[R]{\footnotesize Draft r1, December 2026, not submitted}
-  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize Draft r1, December 2026, not submitted}}
   \setstretch{1.36}
   \setlength{\parskip}{8pt}
   \setlength{\parindent}{0pt}
@@ -51,10 +44,8 @@ Third System™ (research entity; data archive and methodology venue)\\[8pt]
 Correspondence: pablou@pablou.com · pablou.com\\
 ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 
-Pre-registration: \texttt{ v0.48-prereg-r1 } (commit \texttt{ f54cd651 }), locked 3 December 2026, 09:19 CT\\
-Deposited on OSF 15:22 to 15:24 UTC; first legacy call 20:00:02 UTC\\[4pt]
-Data and code: OSF \texttt{ec6wh}, \texttt{v48/}\\[6pt]
-\textbf{Draft r1, December 2026, not submitted}\\
+Pre-registration: \texttt{v0.48-prereg-r1} (commit \texttt{f54cd651}; deposited on OSF before the first legacy call)\\
+Data and code: OSF \texttt{ec6wh/v48}\\
 
 \end{center}
 \end{titlepage}
@@ -69,7 +60,7 @@ The two panels ordered the brands alike: the pooled within-category rank correla
 
 **JEL codes:** M31; L86, L15, D83, M37
 
-**Paper status:** Pre-registered confirmatory study with a new legacy-panel collection (tag `v0.48-prereg-r1`, locked 3 December 2026, 09:19 CT, and deposited on OSF before the first legacy call at 20:00:02 UTC; §2.5); scored once (`score_v48.py --run`); deviations in `osf/v48/anchor/DEVIATIONS.md` (Entry 0) and `osf/v48/postlock/DEVIATIONS_continued_v48.md` (Entries 1 to 3). Part of the AIAS measurement programme. Draft r1, not submitted.
+**Paper status:** Pre-registered confirmatory study with a new legacy-panel collection (tag `v0.48-prereg-r1`, locked 3 December 2026, 09:19 CT, and deposited on OSF before the first legacy call at 20:00:02 UTC; §2.5); scored once (`score_v48.py --run`); deviations in `osf/v48/anchor/DEVIATIONS.md` (Entry 0) and `osf/v48/postlock/DEVIATIONS_continued_v48.md` (Entries 1 to 3). Part of the AIAS measurement programme. 
 
 # 1. Introduction
 
