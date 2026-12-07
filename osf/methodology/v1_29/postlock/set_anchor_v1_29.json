@@ -1,0 +1,20 @@
+{
+  "study": "v1.29",
+  "record": "S_B and the probe file deposited on OSF (pre-registration section 3.1; Entry 0 Part H)",
+  "probes_sha256": "38983ce1d679403230bad1616c58342a5be61dd332de3f307346a89c2cc7a548",
+  "parallel_set_sha256": "c4f20fceed957dfa760dc4b8ec83cebb116af3cd7fe5b3d047c6f852d5dc931c",
+  "same_situation_sha256": "40f1b2a4b535dbd0bd0ea9a2711d8d56b6388b96b2b1fdfd46b97985c0711171",
+  "deviations_continued_sha256": "4c57ba3ac7ae59e2d4611289fb662643404e2ac6bd4b231283310e1683d0c535",
+  "source_commit": "c75ec715",
+  "osf_project": "ec6wh",
+  "osf_folder": "methodology/v1_29/postlock/",
+  "osf_ids": {
+    "probes_v1_29.jsonl": "6b16793ee34c4d2d1d64ee7d",
+    "parallel_set_v1_29.json": "6b1679381d42c4da00151990",
+    "same_situation_v1_29.json": "6b1679421d42c4da00151996",
+    "DEVIATIONS_continued_v1_29.md": "6b1679303c6ee303fca16864"
+  },
+  "osf_verified_utc": "2026-12-07T09:16:14+00:00",
+  "verified": "9/9 postlock files: OSF public API sha256 equals the local SHA-256 (AIAS runner, Mon 2026-12-07 3:16 am CT)",
+  "deposited_by": "AIAS runner, Desktop Commander, scripts/osf_upload.py, 09:15:28-09:16:01 UTC"
+}
