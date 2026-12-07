@@ -1,5 +1,5 @@
 {
-  "input": "/Users/pablou/aias/_worktrees/_runner_tmp/r1203_ctl_C2/v40_raw.jsonl",
+  "input": "osf/v40/data/v40_raw.jsonl @ tag v0.40-acquisition-locked",
   "input_sha256": "c43535e3d9f67e2686ea5d3b41f25e7bdc7bc4f980a350d51d06137c4f2d947f",
   "prices_per_token": {
     "claude-fable-5-2": [
@@ -22,43 +22,43 @@
   },
   "designs": {
     "MAIN_S0": {
-      "desc": "P0: 32 v0.40 recommendation probes x 5 runs; personas: 4 x 12 generic probes x 5 runs; search off",
-      "calls": 1200,
+      "desc": "P0: 32 v0.40 recommendation probes x 5 runs; neutral preamble Q0 + 4 personas: 5 x 12 generic probes x 5 runs; search off",
+      "calls": 1380,
       "rows": [
         {
           "model": "claude-fable-5-2",
-          "calls": 400,
+          "calls": 460,
           "usage_records": 96,
           "per_call_central": 0.01725,
           "per_call_high": 0.02214,
-          "central": 6.9,
-          "high": 9.74,
-          "worst_at_cap": 131.39
+          "central": 7.93,
+          "high": 11.2,
+          "worst_at_cap": 151.1
         },
         {
           "model": "gpt-6.2-astra",
-          "calls": 400,
+          "calls": 460,
           "usage_records": 96,
           "per_call_central": 0.01719,
           "per_call_high": 0.04898,
-          "central": 6.87,
-          "high": 21.55,
-          "worst_at_cap": 262.78
+          "central": 7.91,
+          "high": 24.78,
+          "worst_at_cap": 302.2
         },
         {
           "model": "gemini-4-argon",
-          "calls": 400,
+          "calls": 460,
           "usage_records": 96,
           "per_call_central": 0.02131,
           "per_call_high": 0.02583,
-          "central": 8.52,
-          "high": 11.37,
-          "worst_at_cap": 131.39
+          "central": 9.8,
+          "high": 13.07,
+          "worst_at_cap": 151.1
         }
       ],
-      "central": 22.3,
-      "high": 42.66,
-      "worst_at_cap": 525.57
+      "central": 25.64,
+      "high": 49.05,
+      "worst_at_cap": 604.4
     },
     "OPT_S1": {
       "desc": "option: P0 32 probes x 1 run with each provider's own search on",
