@@ -1,0 +1,45 @@
+{
+  "recorded": true,
+  "study": "v1.28",
+  "commit": "dfa10709042ffd20822f14a4e76416cb9ed16be6",
+  "record": "OSF deposit of the v1.28 scoring outputs (the single scoring run via scripts/score_v1_28_entry2.py, DEVIATIONS Entry 2)",
+  "osf_project": "ec6wh",
+  "osf_path": "methodology/v1_28/",
+  "approval": "Pablo, Sun 2026-12-06 9:34 am CT: Yes (re-score plan, panel .1699490)",
+  "deposited_by": "control chat, Sun 2026-12-06 4:59 pm CT (22:59:01-22:59:17 UTC; per-file times not recorded on the panel)",
+  "verified": "full SHA-256 via the public OSF API, 4/4 (control chat, panel .1708218); re-checked by the runner against git show dfa10709042ffd20822f14a4e76416cb9ed16be6, 4/4 match with the runner list .1707135, Sun 2026-12-06 ~6:15 pm CT",
+  "files": [
+    {
+      "path": "methodology/v1_28/data/coded/v128_alias_audit.csv",
+      "source_commit": "dfa10709042ffd20822f14a4e76416cb9ed16be6",
+      "sha256": "180a78e5d8a2778c3e0c24625597d8d7fc507bfb0820b6feed020a4e3c69e776",
+      "size": 493555,
+      "osf_id": "6b15e8b53339c4b442151998",
+      "matches_source_commit": true
+    },
+    {
+      "path": "methodology/v1_28/outputs/SCORED_ONCE_v1_28.json",
+      "source_commit": "dfa10709042ffd20822f14a4e76416cb9ed16be6",
+      "sha256": "ca5946f633233078c3d3d0dcc34722ecb0080fd77982a861997ef645a9cc71d9",
+      "size": 5555,
+      "osf_id": "6b15e8ba2923dd72c4151937",
+      "matches_source_commit": true
+    },
+    {
+      "path": "methodology/v1_28/outputs/v128_unit_table.csv",
+      "source_commit": "dfa10709042ffd20822f14a4e76416cb9ed16be6",
+      "sha256": "3e7bfb4b9b1935f3b5888d4b010cbd49479014106eb0e4da6732c7c494baa0c8",
+      "size": 28911,
+      "osf_id": "6b15e8bf5e911ad5f18d3bb6",
+      "matches_source_commit": true
+    },
+    {
+      "path": "methodology/v1_28/outputs/v128_verdicts.json",
+      "source_commit": "dfa10709042ffd20822f14a4e76416cb9ed16be6",
+      "sha256": "893536bd1437858dfc6c98b49cae1eaad8d2107021cd9f0298c08f9d35b5a864",
+      "size": 14086,
+      "osf_id": "6b15e8c5edb1f190bb8d3be4",
+      "matches_source_commit": true
+    }
+  ]
+}
