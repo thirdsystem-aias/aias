@@ -61,3 +61,9 @@ Decided by the pre-registrant on Sat 2026-11-28: option (d) at 4:57 pm CT, then 
 *Code.* The wrapper's reproduction step and the release scorer's MQ_SQ check (`osf/aias_3_0/scripts/score_aias_3_0.py`, `REPRO_TOL = 0.01`, `REPRO_RULE`) apply the rule of (3); the wrapper also refuses unless this entry and v1.12's Entry 3 are on `origin/v1.19` and `origin/v1.12` and AIAS 3.0's Entry 1 is committed. The change is committed on branch `aias-3.0-scorer` after this entry, with synthetic tests only. No v1.19 file changes: `score_v1_19.py` is imported unchanged and checked against v1.19's lock manifest as before.
 
 *Effect on inference.* None on any published figure: v1.19's paper and verdicts stay as published, and the published values, not the reproduced ones, remain the record. S-Q (Entry 2) is computed, as before, once, by the locked scorer, and compared with the published primary values. The tolerance only decides whether S-Q may run; it changes no hypothesis, band, seed or rule.
+
+## Entry 4 — 2026-12-07 (Mon), about 12:20 am CT (dated cross-note, post-lock; runner). v1.29 (#32b) and the human-authored parallel set.
+
+v1.29 (#32b) uses an AI-written parallel set under Paper A's rules and cue types in place of the human-authored set named here; the human-authored set remains open (v1.29 DEVIATIONS Entry 0, Part F).
+
+*Effect on inference.* None on this study: no locked file, hypothesis, verdict or published figure of this study changes. This note records where the promised human-authored set stands (v1.29 lock tag `v1.29-prereg-r1`, branch `coverage-set-prereg`).
