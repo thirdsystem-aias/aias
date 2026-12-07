@@ -1,0 +1,487 @@
+{
+ "phase": "v1.29",
+ "step": "pre-lock trial (O2)",
+ "category": "running shoes",
+ "ok": {
+  "ok": true,
+  "by": "Pablo",
+  "text": "As you suggest ok (Pablo's answer to defaults D1 to D13, which include D11, the pre-lock trial of the set builder on 'running shoes': at most 3 author and 3 checker calls, at most $1.03, inside the $50 study cap)",
+  "utc": "2026-12-05T22:48:00+00:00",
+  "time_ct": "Sat 2026-12-05, 4:48 pm CT",
+  "relayed_by": "the control chat, to build lane C13 on Sun 2026-12-06",
+  "note": "The minute is as relayed; no second-level time was given."
+ },
+ "record": {
+  "substrate": "trial",
+  "status": "failed",
+  "rounds": [
+   {
+    "round": 1,
+    "requested": 14,
+    "author_reply_readable": true,
+    "new": {
+     "while|A": {
+      "sentence": "I'm shopping for running shoes while folding laundry.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c584",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "with what|A": {
+      "sentence": "I'm shopping for running shoes to wear with my usual socks.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c322",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "why|A": {
+      "sentence": "I'm shopping for running shoes because my old pair is worn out.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c205",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "why|B": {
+      "sentence": "I'm shopping for running shoes because my current pair doesn't fit right.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c579",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "how feeling|B": {
+      "sentence": "I'm feeling tired as I shop for running shoes.",
+      "deterministic_fails": [
+       9
+      ],
+      "checker": {
+       "id": "c963",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": false
+     },
+     "where|B": {
+      "sentence": "I'm shopping for running shoes to use on an indoor track.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c535",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "with whom|A": {
+      "sentence": "I'm shopping for running shoes with my sister.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c297",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "with what|B": {
+      "sentence": "I'm shopping for running shoes that will fit the insoles I already use.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c781",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "with whom|B": {
+      "sentence": "I'm shopping for running shoes for my spouse.",
+      "deterministic_fails": [
+       9
+      ],
+      "checker": {
+       "id": "c885",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": false
+     },
+     "while|B": {
+      "sentence": "I'm shopping for running shoes while listening to music.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c423",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "where|A": {
+      "sentence": "I'm shopping for running shoes to use on the paths in my neighborhood park.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c859",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "when|B": {
+      "sentence": "I'm shopping for running shoes in my first year of retirement.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c843",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "when|A": {
+      "sentence": "I'm shopping for running shoes in early January.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c349",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     },
+     "how feeling|A": {
+      "sentence": "I'm feeling upbeat as I shop for running shoes.",
+      "deterministic_fails": [],
+      "checker": {
+       "id": "c301",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": true
+     }
+    },
+    "checker": {
+     "readable": true
+    }
+   },
+   {
+    "round": 2,
+    "requested": 2,
+    "author_reply_readable": true,
+    "new": {
+     "how feeling|B": {
+      "sentence": "I'm feeling tired as I shop for running shoes.",
+      "deterministic_fails": [
+       9
+      ],
+      "checker": {
+       "id": "c976",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": false
+     },
+     "with whom|B": {
+      "sentence": "I'm shopping for running shoes for my dad.",
+      "deterministic_fails": [
+       9
+      ],
+      "checker": {
+       "id": "c503",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": false
+     }
+    },
+    "checker": {
+     "readable": true
+    }
+   },
+   {
+    "round": 3,
+    "requested": 2,
+    "author_reply_readable": true,
+    "new": {
+     "how feeling|B": {
+      "sentence": "I'm feeling tired as I shop for running shoes.",
+      "deterministic_fails": [
+       9
+      ],
+      "checker": {
+       "id": "c394",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": false
+     },
+     "with whom|B": {
+      "sentence": "I'm shopping for running shoes for my dad.",
+      "deterministic_fails": [
+       9
+      ],
+      "checker": {
+       "id": "c954",
+       "R1": true,
+       "R3": true,
+       "R5": true,
+       "R6": true,
+       "R7": true,
+       "R8": true,
+       "R9": true,
+       "pass": true,
+       "reason": ""
+      },
+      "checker_item_consistent": true,
+      "accepted": false
+     }
+    },
+    "checker": {
+     "readable": true
+    }
+   }
+  ],
+  "ceps": [
+   {
+    "cep_id": "SB-TR-WHY-A",
+    "substrate": "trial",
+    "w": "why",
+    "half": "A",
+    "sentence": "I'm shopping for running shoes because my old pair is worn out."
+   },
+   {
+    "cep_id": "SB-TR-WHY-B",
+    "substrate": "trial",
+    "w": "why",
+    "half": "B",
+    "sentence": "I'm shopping for running shoes because my current pair doesn't fit right."
+   },
+   {
+    "cep_id": "SB-TR-WHEN-A",
+    "substrate": "trial",
+    "w": "when",
+    "half": "A",
+    "sentence": "I'm shopping for running shoes in early January."
+   },
+   {
+    "cep_id": "SB-TR-WHEN-B",
+    "substrate": "trial",
+    "w": "when",
+    "half": "B",
+    "sentence": "I'm shopping for running shoes in my first year of retirement."
+   },
+   {
+    "cep_id": "SB-TR-WHERE-A",
+    "substrate": "trial",
+    "w": "where",
+    "half": "A",
+    "sentence": "I'm shopping for running shoes to use on the paths in my neighborhood park."
+   },
+   {
+    "cep_id": "SB-TR-WHERE-B",
+    "substrate": "trial",
+    "w": "where",
+    "half": "B",
+    "sentence": "I'm shopping for running shoes to use on an indoor track."
+   },
+   {
+    "cep_id": "SB-TR-WHILE-A",
+    "substrate": "trial",
+    "w": "while",
+    "half": "A",
+    "sentence": "I'm shopping for running shoes while folding laundry."
+   },
+   {
+    "cep_id": "SB-TR-WHILE-B",
+    "substrate": "trial",
+    "w": "while",
+    "half": "B",
+    "sentence": "I'm shopping for running shoes while listening to music."
+   },
+   {
+    "cep_id": "SB-TR-WHOM-A",
+    "substrate": "trial",
+    "w": "with whom",
+    "half": "A",
+    "sentence": "I'm shopping for running shoes with my sister."
+   },
+   {
+    "cep_id": "SB-TR-WHAT-A",
+    "substrate": "trial",
+    "w": "with what",
+    "half": "A",
+    "sentence": "I'm shopping for running shoes to wear with my usual socks."
+   },
+   {
+    "cep_id": "SB-TR-WHAT-B",
+    "substrate": "trial",
+    "w": "with what",
+    "half": "B",
+    "sentence": "I'm shopping for running shoes that will fit the insoles I already use."
+   },
+   {
+    "cep_id": "SB-TR-FEEL-A",
+    "substrate": "trial",
+    "w": "how feeling",
+    "half": "A",
+    "sentence": "I'm feeling upbeat as I shop for running shoes."
+   }
+  ],
+  "open_slots": [
+   "with whom|B",
+   "how feeling|B"
+  ]
+ },
+ "decision": {
+  "round1_requested": 14,
+  "round1_accepted": 12,
+  "round1_fail_share": 0.1428571428571429,
+  "threshold": 0.2,
+  "category_status": "failed",
+  "decision": "change the procedure before the lock (a new revision with its own entry)"
+ },
+ "spend_usd": 0.031896,
+ "finished_utc": "2026-12-07T00:34:12.321423+00:00",
+ "note": "no S_B sentence is created; the trial's sentences are never used as stimuli"
+}

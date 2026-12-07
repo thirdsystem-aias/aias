@@ -1,0 +1,27 @@
+{
+ "phase": "v1.29",
+ "purpose": "availability record for the pre-lock trial (section 3.2 guard, 48 h)",
+ "read_by": "build lane C13 (web fetch of public vendor pages; no API call, no key)",
+ "models": {
+  "claude-sonnet-5-5": {
+   "available": true,
+   "read_utc": "2026-12-07T00:33:45+00:00",
+   "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview.md",
+   "quoted": [
+    "Status | Active (latest)",
+    "Retirement | Not sooner than September 28, 2027",
+    "Model ID: `claude-sonnet-5-5`",
+    "Input pricing: $2 / MTok \u00b7 Output pricing: $10 / MTok"
+   ]
+  },
+  "gpt-6.2-sol": {
+   "available": true,
+   "read_utc": "2026-12-07T00:33:45+00:00",
+   "url": "https://developers.openai.com/api/docs/pricing?no_head=1",
+   "quoted": [
+    "| gpt-6.2-sol | $2.00 | $10.00 | $0.10 | $2.50 | $5.00 |  (Standard flagship table)",
+    "no deprecation note for gpt-6.2-sol"
+   ]
+  }
+ }
+}
