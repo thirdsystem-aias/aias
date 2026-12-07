@@ -1,6 +1,6 @@
 # v1.29 DRAFT r2 to DRAFT r3: what changed
 
-Written by lane C13 of the control chat on Sun 2026-12-06 (clock read 18:36 to 18:45 CST), from the r2 trial's record (`prereg/trial_v1_29.json`, SHA-256 `48b93342e02cf042142c953098da4c5f0e3c06675b40c491749ccfaa7c6c29ea`) and the coordinator's message of the same evening. The r3 text is `PRE_REGISTRATION_v1_29_DRAFT_r3.md`. r0, r1 and r2 are unchanged beside it.
+Written by lane C13 of the control chat on Sun 2026-12-06 (clock read 18:36 to 18:41 CST), from the r2 trial's record (`prereg/trial_v1_29.json`, SHA-256 `48b93342e02cf042142c953098da4c5f0e3c06675b40c491749ccfaa7c6c29ea`) and the coordinator's message of the same evening. The r3 text is `PRE_REGISTRATION_v1_29_DRAFT_r3.md`. r0, r1 and r2 are unchanged beside it.
 
 ## Why
 

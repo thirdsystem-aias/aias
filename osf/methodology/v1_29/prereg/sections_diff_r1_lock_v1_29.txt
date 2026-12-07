@@ -1,0 +1,24 @@
+v1.29 section diff (sections 2, 4, 9; paragraphs as lines)
+old: PRE_REGISTRATION_v1_29_DRAFT_r1.md sha256 9d8f8423570f813f67506534de4046e5065676d9d39989ef07045e12ede168f9
+new: PRE_REGISTRATION_v1_29.md sha256 38fe07a77d2a15a0beebe2e52fceac05d04398c54432844061fa51887945221e
+
+=== Section 2: 15 lines old, 15 lines new, 1 changed block(s)
+--- section lines old 10-10, new 10-10 (replace)
+- **Tie rule (new, B4; fixed [...] the previous value exceeds **1e-9** (single [-linkage);-] {+linkage, so a chain of values each within 1e-9 of the next forms one group however wide it is; at these sample sizes and Cov\* scales that can't matter, R43 n5);+} every member of a group takes [...] (the verdict uses the tie rule).
+
+=== Section 4: 68 lines old, 68 lines new, 4 changed block(s)
+--- section lines old 19-19, new 19-19 (replace)
+| H32b_SameUniverse | **DESCRIPTIVE** (r1; §5) [...] ≥ 0.25, MARGINAL otherwise. The scorer [-prints-] {+keeps+} this {+rule's+} label [-beside-] {+inside+} the [-descriptive values, marked "not a verdict".-] {+test's own block of the verdict file (`label_not_a_verdict`), out of the headline, the reading and every summary (r2, R43 SF2).+} |
+--- section lines old 33-34, new 33-34 (replace)
+| **MARGINAL** | Partial agreement: in [...] situations (§5). Δ_A and its interval [-say whether-] {+are printed beside it without a reading:+} the [-loss looks larger than sampling predicts; a positive Δ_A whose interval excludes 0 is reported as a sign-] {+interval's coverage wasn't simulated and it leaves out the draw+} of [-an authoring effect, not as a verdict.-] {+situations, the largest source of error (r2, R43 SF2).+} |
+| **FALSIFIED** | The two sets did not agree at Paper A's bands. Read with §5: {+with **no** authoring effect+} a FALSIFIED primary is expected in about 17% to 23% of collections [-at-] {+in the bivariate model and in 45% to 57% in the simulation built from+} Paper A's [-own within-set reliability with **no** authoring effect (and more often in the less reliable simulated world),-] {+answers,+} so FALSIFIED alone [-does not-] {+doesn't+} show that the author changed the situation [-universe;-] {+universe. Under a strong simulated authoring effect (AUTH 1.0) the primary is FALSIFIED in 89% of collections against 57%+} with [-Δ_A near 0 it reads as "14 situations per category are too few to order brands-] {+none at+} the same [-way across-] {+calibration, so the label separates the+} two [-sets"; with Δ_A clearly positive it reads as "the AI-written set also orders brands differently".-] {+worlds only weakly; that's why the estimate leads (r2, R43 SF3).+} |
+--- section lines old 45-45, new 45-45 (replace)
+- (a) set building fails (§3.1: [...] or a guard refusal during set [-building);-] {+building) or is interrupted (its "started" marker exists without a complete set record; r2, R43 NB2);+}
+--- section lines old 50-50, new 50-50 (replace)
+- (f) a parity gate W-P0 [...] a rule as written (review S7). {+From r2 the gates also run before set building and before collection, which refuse on a failed gate (§3.1, §8), so (f) can only arise at scoring if a gated file changed after the collection.+}
+
+=== Section 9: 4 lines old, 4 lines new, 1 changed block(s)
+--- section lines old 1-1, new 1-1 (replace)
+## 9. Predictions (before any v1.29 answer or S_B sentence [-exists)-] {+exists; written before v1.26 was collected; unchanged since)+}
+
+Changed blocks in sections 2, 4, 9: 6
