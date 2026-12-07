@@ -16,8 +16,8 @@ header-includes: |
   \fancyhf{}
   \renewcommand{\headrulewidth}{0pt}
   \fancyfoot[C]{\thepage}
-  \fancyfoot[R]{\footnotesize r0 draft --- not submitted}
-  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize r0 draft --- not submitted}}
+  \fancyfoot[R]{\footnotesize Draft r1, December 2026, not submitted}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize Draft r1, December 2026, not submitted}}
   \setstretch{1.36}
   \setlength{\parskip}{8pt}
   \setlength{\parindent}{0pt}
@@ -51,10 +51,10 @@ Third System™ (research entity; data archive and methodology venue)\\[8pt]
 Correspondence: pablou@pablou.com · pablou.com\\
 ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 
-Pre-registration: \texttt{ v0.48-prereg-r1 } (commit \texttt{ {{lock_commit}} })\\
-locked and deposited on OSF before the first call of the legacy round\\[4pt]
+Pre-registration: \texttt{ v0.48-prereg-r1 } (commit \texttt{ {{lock_commit}} }), locked 3 December 2026, {{lock_time}} CT\\
+Deposited on OSF {{osf_prereg_utc}} to 15:24 UTC; first legacy call {{first_call}} UTC\\[4pt]
 Data and code: OSF \texttt{ec6wh}, \texttt{v48/}\\[6pt]
-\textbf{Draft r0, December 2026 --- not submitted}\\
+\textbf{Draft r1, December 2026, not submitted}\\
 
 \end{center}
 \end{titlepage}
@@ -63,17 +63,17 @@ Data and code: OSF \texttt{ec6wh}, \texttt{v48/}\\[6pt]
 
 The AI Presence Index ranks 112 brands in five categories on a fixed panel of six 2024 to 2025 language models, and that panel is being retired. Its rules allow a move to current models only through a pre-registered overlap: one round measured on both panels, with the link rule fixed before scoring. This study is that overlap. The current-panel half is the S0 answers of the programme's fifth wave (t₅, three current models). The legacy half is a new round of the same 142 questions on the five legacy models still offered ({{calls}} calls, \${{usd_acq}}), collected {{gap_days}} days later (difference of the median call times). A served-model check found that requests for Gemini 2.5 Flash were answered by {{served_sub}} on all {{served_sub_n}} calls, so that model was dropped and every test ran on a {{panel_label}}.
 
-The two panels ordered the brands alike: the pooled within-category rank correlation of recall Presence was ρ = {{p_rho}} (n = {{p_n}}; permutation p = {{p_p}}; bootstrap 95% interval {{p_lo}} to {{p_hi}}), so the primary hypothesis is **{{p_verdict}}**. The four legacy models also reproduced their own ranking of the third wave, measured on 9 November (ρ = {{c_rho}}; continuity gate **{{c_verdict}}**), so the pre-registered outcome is "{{splice}}". On the Presence score the Index publishes the correlation was {{i_rho}} (**{{i_verdict}}**). Agreement was weakest for premium spirits ({{d_spi_v023}}). The panels did not agree on which brands they name consistently: the rank correlation of the Consistency score φ was {{k_rho}} on {{k_n}} brands (p = {{p_p3}}), below the 0.30 bar, so that secondary hypothesis is **{{k_verdict}}**. Four deviation entries, one with the locked revision and three after it, all written before scoring, are reported. An independent recomputation reproduced the {{rc_n}} recorded statistics checked, exactly.
+The two panels ordered the brands alike: the pooled within-category rank correlation of recall Presence was ρ = {{p_rho}} (n = {{p_n}}; permutation p = {{p_p}}; bootstrap 95% interval {{p_lo}} to {{p_hi}}), so the primary hypothesis is **{{p_verdict}}**. The four legacy models also reproduced their own ranking of the third wave, measured on 9 November (ρ = {{c_rho}}; continuity gate **{{c_verdict}}**), so the pre-registered outcome is "{{splice}}". On the Presence score the Index publishes the correlation was {{i_rho}} (**{{i_verdict}}**). Agreement was weakest for premium spirits ({{d_spi_v023}}). The panels did not agree on which brands they name consistently: the rank correlation of the Consistency score φ was {{k_rho}} on {{k_n}} brands (p = {{p_p3}}), below the 0.30 bar, so that secondary hypothesis is **{{k_verdict}}**. Four deviation entries, one with the locked revision and three after it, all written before scoring, are reported. An independent recomputation reproduced the {{rc_n}} recorded statistics checked, to within $10^{-9}$.
 
 **Keywords:** AI availability; brand availability; AIAS; pre-registration; Ehrenberg-Bass; large language models; panel change; series splice; overlap design; Presence; Consistency
 
-**JEL codes:** M31; L86, D83, M37
+**JEL codes:** M31; L86, L15, D83, M37
 
-**Paper status:** Pre-registered confirmatory study with a new legacy-panel collection (tag `v0.48-prereg-r1`, locked and deposited on OSF before the first legacy call); scored once (`score_v48.py --run`); deviations in `osf/v48/anchor/DEVIATIONS.md` (Entry 0) and `osf/v48/postlock/DEVIATIONS_continued_v48.md` (Entries 1 to 3). Part of the AIAS measurement programme. Draft r0, not submitted.
+**Paper status:** Pre-registered confirmatory study with a new legacy-panel collection (tag `v0.48-prereg-r1`, locked 3 December 2026, {{lock_time}} CT, and deposited on OSF before the first legacy call at {{first_call}} UTC; §2.5); scored once (`score_v48.py --run`); deviations in `osf/v48/anchor/DEVIATIONS.md` (Entry 0) and `osf/v48/postlock/DEVIATIONS_continued_v48.md` (Entries 1 to 3). Part of the AIAS measurement programme. Draft r1, not submitted.
 
 # 1. Introduction
 
-AI Availability, the discoverability and representation of a brand in the outputs of large language models (LLMs), has been proposed as a third measurable layer of brand availability (González Castro, 2026, SSRN 6659000), beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010; Romaniuk & Sharp, 2016). The AIAS programme measures it on five category registries fixed in 2026 (audiophile headphones v0.19, skincare v0.20, cosmetics v0.21, automotive v0.22 and premium spirits v0.23; 112 brand units), each asked the same questions in repeated waves: whether a model recognizes a brand (Phase A) and how often its answers to six open category questions name it (Phase B). Two scores come from these answers: Presence, built on recognition and on the recall rate $\hat\pi$, and Consistency $\varphi$, the agreement of the panel's models about how often to name a brand (Methodology v1.8).
+AI Availability, the discoverability and representation of a brand in the outputs of large language models (LLMs), has been proposed as a third measurable layer of brand availability (González Castro, 2026, SSRN 6659000), beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010; Romaniuk & Sharp, 2022). The AIAS programme measures it on five category registries fixed in 2026 (audiophile headphones v0.19, skincare v0.20, cosmetics v0.21, automotive v0.22 and premium spirits v0.23; 112 brand units), each asked the same questions in repeated waves: whether a model recognizes a brand (Phase A) and how often its answers to six open category questions name it (Phase B). Two scores come from these answers: Presence, built on recognition and on the recall rate $\hat\pi$, and Consistency $\varphi$, the agreement of the panel's models about how often to name a brand (Methodology v1.8).
 
 The first three waves (t₁ to t₃, the last one v0.41 on 9 November 2026) used a fixed panel of six 2024 to 2025 models: Claude Opus 4.5, Claude Sonnet 4.5, GPT-4o, GPT-4o mini, Gemini 2.5 Flash and Gemini 2.5 Flash-Lite. That panel is being retired. On the providers' pages read on 3 December 2026, Claude Sonnet 4.5 had been retired on the provider's own platform on 30 November, Claude Opus 4.5 had been deprecated since 23 November (tentative retirement 22 January 2027), and both GPT-4o snapshots and GPT-4o mini shut down on 14 January 2027; the two Gemini 2.5 models were listed as served until further notice. Later waves (t₄, v0.42; t₅, v0.45) moved to three current models (Claude Fable 5.2, GPT-6 Astra and Gemini 4 Argon; panel N3).
 
@@ -106,7 +106,7 @@ Table: Pre-registered tests (pre-registration §4). $\rho_{pw}$: pooled correlat
 | H_Overlap_Index_Presence | secondary | as the primary, on $P$ | as the primary | {{i_seed}} |
 | H_Overlap_Consistency | secondary | $\rho_{pw}$($\varphi_{L5}$, $\varphi_{N3}$), brands with $\varphi$ defined on both | CONFIRMED: $\rho \geq 0.50$ and $p < 0.05$; FALSIFIED: $\rho < 0.30$; PARTIAL otherwise; UNDETERMINED if $n < 40$ | {{k_seed}} |
 
-**What the Index does (§4.6, §4.7).** The splice is established when the primary is CONFIRMED and the continuity gate passes. The link is ordinal: no numeric mapping between panels; places compare brands within a category on one panel, and "places moved" is computed only between two rounds on the same panel. The overlap round is published on both panels, the legacy series closes at it, and later rounds run on N3. An established splice also counts as the re-measure that takes brands off the Index's Watch list. A category whose Spearman correlation of $\hat\pi$ falls below 0.30 carries a series-break label even when the splice is established. A weak bridge (PARTIAL or MARGINAL) is a labelled series break; a failed one leads to closing the old series and starting a new one.
+**What the Index does (pre-registration §4.6, §4.7).** The splice is established when the primary is CONFIRMED and the continuity gate passes. Decided by the author before the data: the link rule (ordinal; no numeric mapping between panels; places compare brands within a category on one panel, and "places moved" is computed only between two rounds on the same panel) and the Watch rule (an established splice counts as the re-measure that takes brands off Watch; a weaker outcome does not). In the Index rules, Watch is the flag a brand carries from the retirement of a panel model until it is measured again. Proposed in the pre-registration, not adopted by it: closing the legacy series at the overlap round, publishing that round on both panels, running later rounds on N3, and labelling a category whose Spearman correlation of $\hat\pi$ is below 0.30 as a series break, even when the splice is established. A weak bridge (PARTIAL or MARGINAL) was proposed as a labelled series break and a failed one as a proposal to close the old series and start a new one. The pre-registration leaves the date on which the Index rules go live to the author, after scoring (§9).
 
 ## 2.4 Descriptives, sensitivities and checks
 
@@ -116,7 +116,7 @@ Three gates run before any statistic: G1, probe parity (the eight probe artifact
 
 ## 2.5 Order of lock, collection, coding and scoring
 
-The pre-registration was locked on the author's approval on Thursday 3 December 2026 (commit `{{lock_commit}}`, tag `v0.48-prereg-r1`, {{lock_time}} CT) and its {{osf_prereg_files}} locked files were deposited on OSF (`ec6wh`, `v48/`) at {{osf_prereg_utc}} UTC, before any legacy call. The legacy round ran on the same day from {{first_call}} to {{last_call}} UTC, in the order {{rs_order}}: {{calls}} calls, {{per_alias}} per requested model, {{rs_blocked}} blocked by the guard, the probe-hash gate {{g1_acq}}, and \${{usd_acq_x}} recorded. The data were committed and tagged `v0.48-L5-acquisition-locked` (commit `{{acq_commit}}`, {{acq_time}} CT). The coder wrapper and the scorer were committed with their SHA-256 values in a DEVIATIONS entry before any legacy answer was read (Entry 1, revised by Entry 2). Coding ran on 5 December from {{coding_first}} to {{coding_last}} UTC: {{judge_rec}} recognition judge calls and {{judge_probe}} probe that the judge resolves ({{coding_rows}} requests), \${{usd_cod_x}}. Scoring ran once, on {{score_date}} (outputs committed at {{score_time}} CT, commit `{{score_commit}}`), and its {{osf_scored_n}} output files were deposited on OSF on {{osf_scored_time}} UTC. Recorded spend for the study was \${{usd_tot_x}} against an estimate of \$2.41 (central) and \$2.95 (high).
+The pre-registration was locked on the author's approval on Thursday 3 December 2026 (commit `{{lock_commit}}`, tag `v0.48-prereg-r1`, {{lock_time}} CT) and {{osf_prereg_files}} of its {{g2_files}} manifest files (the other {{osf_other_files}} are earlier programme code, already in the repository) were deposited on OSF (`ec6wh`, `v48/`) between {{osf_prereg_utc}} and 15:24 UTC (anchor record `anchor/osf_anchor_v0_48.json`, commit `c0b5db1a`), before any legacy call; the first call was at {{first_call}} UTC. The locked file's own header reads "not deposited"; it states the file's status at the lock, and the deposited copy is byte-identical (SHA-256 {{prereg_sha8}}...). The legacy round ran on the same day from {{first_call}} to {{last_call}} UTC, in the order {{rs_order}}: {{calls}} calls, {{per_alias}} per requested model, {{rs_blocked}} blocked by the guard, the probe-hash gate {{g1_acq}}, and \${{usd_acq_x}} recorded. The data were committed and tagged `v0.48-L5-acquisition-locked` (commit `{{acq_commit}}`, {{acq_time}} CT). The coder wrapper and the scorer were committed with their SHA-256 values in a DEVIATIONS entry before any legacy answer was read (Entry 1, revised by Entry 2). Coding ran on 5 December from {{coding_first}} to {{coding_last}} UTC: {{judge_rec}} recognition judge calls and {{judge_probe}} probe that the judge resolves ({{coding_rows}} requests), \${{usd_cod_x}}. Scoring ran once, on {{score_date}} (outputs committed at {{score_time}} CT, commit `{{score_commit}}`), and its {{osf_scored_n}} output files were deposited on OSF on {{osf_scored_time}} UTC. Recorded spend for the study was \${{usd_tot_x}} against an estimate of \$2.41 (central) and \$2.95 (high).
 
 ## 2.6 Deviations
 
@@ -124,15 +124,15 @@ Four dated entries exist. None changes a hypothesis, threshold, seed, panel, pro
 
 **Entry 0 (ex ante, with the locked revision).** Carries the conflict-of-interest handling of the source registries forward unchanged and defines the S-COI sensitivity (Declarations).
 
-**Entry 1 (ex ante; after the acquisition lock, before any legacy answer was read).** Records the coder wrapper and the scorer with their SHA-256 values and 26 implementation choices that the locked text does not fix (C1 to C26). Among them: all 120 open v0.23 answers are coded, those of the dropped model included, because the locked text budgets 120 and keeps a dropped model's answers for descriptive reporting; the dropped model then enters no test. The judge's "elaboration" field, which no test reads, is not requested ({{elab_possible}} category answers could have triggered it; t₄ and t₅ also skipped it). The entry also fixes the run-once rules, the place and tie rules of the descriptives, the sensitivity definitions and the numbers of draws.
+**Entry 1 (ex ante; after the acquisition lock, before any legacy answer was read).** Records the coder wrapper and the scorer with their SHA-256 values and 26 implementation choices that the locked text does not fix (C1 to C26). Among them: all 120 open v0.23 answers are coded, those of the dropped model included, because the locked text budgets 120 and keeps a dropped model's answers for descriptive reporting; the dropped model then enters no test. The judge's "elaboration" field, which no test reads, is not requested ({{judge_elab}} requests were not sent; t₄ and t₅ also skipped it). The entry also fixes the run-once rules, the place and tie rules of the descriptives, the sensitivity definitions and the numbers of draws.
 
 **Entry 2 (ex ante; before any coding, after an independent code review).** Three changes to the scorer, written before any legacy answer was read: (1) a failed judge call (R_ERR) is "not coded" and leaves both $C_P$ and $|P|$, as on the N3 side, where t₃'s extractor had counted it as recognized (t₁ to t₃ hold no R_ERR code, so no published value changes); (2) the old series of rounds 1 to 3 is recomputed on the retained legacy models, with "places moved" only between the overlap round and round 3 on the legacy panel; (3) truncation counts are reported as shares, because t₃ has 46 open v0.23 calls per model (an interrupted pass included) where the legacy round has 24.
 
-**Entry 3 (ex ante; after coding, before scoring).** The manual run-log part of MC_NoOverlap, fixed as three conditions before it was checked: one run without restart, the kit's one-collection check passed at the start, and nothing else paid ran on the Mac in the window. All three held: one arming, launch and clean exit (20:00:01 to 20:46:16 UTC), {{calls}} of {{calls}} sidecar times inside that window, and no other collection's record with a time in it. The evidence is a run log and file times; a paid call made from elsewhere would not appear in them.
+**Entry 3 (ex ante; after coding, before scoring).** The manual run-log part of MC_NoOverlap, fixed as three conditions before it was checked: one run without restart, the kit's one-collection check passed at the start, and nothing else paid ran on the Mac in the window. All three held: one arming, launch and clean exit (20:00:01 to 20:46:16 UTC), {{calls}} of {{calls}} sidecar times inside that window, and no other collection's record with a time in it (one fake test file excluded). The evidence is a run log and file times; a paid call made from elsewhere would not appear in them.
 
 # 3. Results
 
-All three gates passed: G1 {{g1}}, G2 {{g2_files}} files unchanged, G3 {{g3_pi}} of {{g3_brands}} brands exact. Every legacy call was answered ({{answered}} of 710). Four models were served as at t₃ ({{served_opus}}, {{served_4o}}, {{served_mini}} and {{served_lite}}); every one of the {{served_sub_n}} calls for `gemini-2.5-flash` reported {{served_sub}}. Under §3.2 that model was dropped, so all statistics below are on the **{{panel_label}}**: Claude Opus 4.5, GPT-4o, GPT-4o mini and Gemini 2.5 Flash-Lite, against the three N3 models, all of which t₅ retained.
+All three gates passed: G1 {{g1}}, G2 {{g2_files}} files unchanged, G3 {{g3_pi}} of {{g3_brands}} brands exact. Every legacy call was answered ({{answered}} of 710). Four models were served as at t₃ ({{served_opus}}, {{served_4o}}, {{served_mini}} and {{served_lite}}); every one of the {{served_sub_n}} calls for `gemini-2.5-flash` reported {{served_sub}}. Under pre-registration §3.2 (§2.2 here) that model was dropped, so all statistics below are on the **{{panel_label}}**: Claude Opus 4.5, GPT-4o, GPT-4o mini and Gemini 2.5 Flash-Lite, against the three N3 models, all of which t₅ retained.
 
 ## 3.1 The two panels ordered the brands alike
 
@@ -144,7 +144,7 @@ Across the {{p_n}} brands, the pooled within-category rank correlation of recall
 
 Measured on the same four models, recall at the overlap round correlated with recall at t₃ at $\rho_{pw}$ = {{c_rho}} (p = {{c_p}}; 95% interval {{c_lo}} to {{c_hi}}; Figure 2), between {{c_rho_v020}} (skincare) and {{c_rho_v019}} (headphones) by category, with a mean change of {{c_delta}} (interval {{c_dlo}} to {{c_dhi}}). C_Legacy_Continuity therefore **{{c_verdict}}**: the old models are still the old models for this purpose, and the agreement in §3.1 is not the agreement of two panels that both drifted.
 
-With the primary CONFIRMED and the gate passed, the pre-registered outcome is **{{splice}}** (rule §4.6). No category falls below the 0.30 series-break bar ({{breaks}} categories labelled), and the overlap round counts as the re-measure that takes brands off Watch ({{watch}}). The link is the ordinal splice of §4.7. Places within a category moved little between round 3 and the overlap round on the legacy panel: the mean absolute place change was {{o_mapc_v019}}, {{o_mapc_v020}}, {{o_mapc_v021}}, {{o_mapc_v022}} and {{o_mapc_v023}} places in the five categories (Table 2). The recomputation of rounds 1 to 3 on the four models reproduced v0.41's six-model table for every round before the models were removed (rounds 1, 2 and 3: {{os_round1_t1}}, {{os_round2_t2}}, {{os_round3_t3}}).
+With the primary CONFIRMED and the gate passed, the pre-registered outcome is **{{splice}}** (pre-registration §4.6). No category falls below the 0.30 series-break bar ({{breaks}} categories would carry the proposed label), and the overlap round meets the pre-registered condition for taking brands off Watch. The link is the ordinal splice of pre-registration §4.7. Places within a category moved little between round 3 and the overlap round on the legacy panel: the mean absolute place change was {{o_mapc_v019}}, {{o_mapc_v020}}, {{o_mapc_v021}}, {{o_mapc_v022}} and {{o_mapc_v023}} places in the five categories (Table 2). The recomputation of rounds 1 to 3 on the four models reproduced v0.41's six-model table for every round before the models were removed (rounds 1, 2 and 3: {{os_round1_t1}}, {{os_round2_t2}}, {{os_round3_t3}}).
 
 ![Centred within-category ranks of recall on the four retained legacy models: t₃ (horizontal) against the overlap round (vertical).](../../reports/figs/v48/chart_02_continuity_ranks.pdf){#fig:continuity width=100%}
 
@@ -164,7 +164,7 @@ Table: Agreement by category (pre-registered descriptives, no verdicts). Spearma
 | Automotive (v0.22) | {{d_n_v022}} | {{d_spi_v022}} | {{d_sP_v022}} | {{d_tau_v022}} | {{d_w1_v022}} | {{d_j3_v022}} | {{d_j5_v022}} | {{d_mapc_v022}} | {{d_mov_v022}} | {{o_mapc_v022}} |
 | Premium spirits (v0.23) | {{d_n_v023}} | {{d_spi_v023}} | {{d_sP_v023}} | {{d_tau_v023}} | {{d_w1_v023}} | {{d_j3_v023}} | {{d_j5_v023}} | {{d_mapc_v023}} | {{d_mov_v023}} | {{o_mapc_v023}} |
 
-![Per-category Spearman correlations of recall and of the Index Presence score between the two panels, with the pre-registered bars.](../../reports/figs/v48/chart_03_category_rho.pdf){#fig:index width=100%}
+![Per-category Spearman correlations of recall and of the Index Presence score between the two panels, with the pre-registered series-break bar (0.30).](../../reports/figs/v48/chart_03_category_rho.pdf){#fig:index width=100%}
 
 ## 3.4 The panels disagreed on which brands are named consistently
 
@@ -182,7 +182,7 @@ Each sensitivity analysis re-ran the primary statistic and returned the primary'
 
 ## 3.6 Collection checks
 
-MC_Complete: {{answered}} of 710 calls answered, {{per_alias}} per requested model. MC_Served: four models as at t₃, one dropped (§2.2). MC_Gap: the median call time of the legacy round ({{gap_l5}} UTC) was {{gap_days}} days after t₅'s S0 median ({{gap_t5}} UTC), well inside the 14-day expectation. MC_NoOverlap: passed (Entry 3). MC_Budget: \${{usd_acq}} for the round and \${{usd_cod}} for coding, \${{usd_tot}} in all, below the \$5 pause. MC_Judge: {{judge_rec}} recognition codes and {{r_err}} R_ERR; the judge coded {{r3}} open answers R3 and {{r2}} R2 ({{r2_lite}} of them for Gemini 2.5 Flash-Lite and {{r2_mini}} for GPT-4o mini), and its probe resolved to {{probe_model}}.
+MC_Complete: {{answered}} of 710 calls answered, {{per_alias}} per requested model. MC_Served: four models as at t₃, one dropped (§2.2). MC_Gap: the median call time of the legacy round ({{gap_l5}} UTC) was {{gap_days}} days after t₅'s S0 median ({{gap_t5}} UTC), well inside the 14-day expectation. MC_NoOverlap: passed (Entry 3; one fake test file with a time in the window excluded). MC_Budget: \${{usd_acq}} for the round and \${{usd_cod}} for coding, \${{usd_tot}} in all, below the \$5 pause. MC_Judge: {{judge_rec}} recognition codes and {{r_err}} R_ERR; the judge coded {{r3}} open answers R3 and {{r2}} R2 ({{r2_lite}} of them for Gemini 2.5 Flash-Lite and {{r2_mini}} for GPT-4o mini), and its probe resolved to {{probe_model}}.
 
 MC_Truncation compares answers that ended at the token cap with t₃ (Figure 6). Claude Opus 4.5 ended {{tr_L5_opus_open}} of {{trc_L5_opus_open}} open v0.23 answers at the 2,048-token cap ({{tr_t3_opus_open}} of {{trc_t3_opus_open}} at t₃); Gemini 2.5 Flash-Lite ended {{tr_L5_lite_open}} of {{trc_L5_lite_open}} ({{tr_t3_lite_open}} of {{trc_t3_lite_open}}), {{tr_L5_lite_cat}} of {{trc_L5_lite_cat}} category answers ({{tr_t3_lite_cat}} of {{trc_t3_lite_cat}}) and {{tr_L5_lite_cat23}} of {{trc_L5_lite_cat23}} v0.23 category answers ({{tr_t3_lite_cat23}} of {{trc_t3_lite_cat23}}). The answers given for `gemini-2.5-flash` ended at the cap in {{tr_L5_flash_open}} of {{trc_L5_flash_open}} open answers, where the model served at t₃ had ended {{tr_t3_flash_open}} of {{trc_t3_flash_open}}: another sign that a different model answered. GPT-4o and GPT-4o mini ended no answer at a cap.
 
@@ -194,11 +194,11 @@ Before this paper was written, a separate script (`osf/v48/postlock/recompute_v4
 
 # 4. Discussion
 
-The overlap answered its question. On nearly the same day and the same questions, four of the legacy models and the three current models ordered the 112 Index brands alike ($\rho_{pw}$ = {{p_rho}}), and the legacy models still ordered them as they had at t₃ ({{c_rho}}), so the agreement is between panels and not an artefact of two drifting series. Under the rules fixed before the data, the splice is established: the legacy series closes at this round, the round is published on both panels, later rounds run on N3, and places are compared only within a panel. The Index score itself agreed at {{i_rho}}.
+The overlap answered its question. On nearly the same day and the same questions, four of the legacy models and the three current models ordered the 112 Index brands alike ($\rho_{pw}$ = {{p_rho}}), and the legacy models still ordered them as they had at t₃ ({{c_rho}}), so the agreement is between panels and not an artefact of two drifting series. Under the pre-registered rule the splice condition is met, and places are compared only within a panel (both decided before the data). The pre-registration proposed three consequences for the Index: that the legacy series close at this round, that the round be published on both panels and that later rounds run on N3. After scoring, on 7 December 2026, the author approved applying them at the Index's next update; the pre-registration had left the go-live date to him (§9). The decision note is `osf/v48/postlock/INDEX_DECISION_2026-12-07.md`. The Index score itself agreed at {{i_rho}}.
 
 The agreement was not uniform. In premium spirits the panels shared no top-three brand and places moved by {{d_mapc_v023}} on average, against {{o_mapc_v023}} between two legacy rounds in the same category. The category stays above the 0.30 series-break bar, so the pre-registered rule carries it across; a reader of the Index should still expect premium-spirits places on N3 to differ more from the old series than places in the other four categories.
 
-The secondary Consistency result points the other way. Which brands a panel names consistently did not carry across ($\rho_{pw}$ = {{k_rho}}, FALSIFIED). Part of that may be design: the legacy $\varphi$ rests on one run of four models, the current one on up to three runs of three models with different decoding, and $\varphi$ is a second-order quantity that is noisier than recall. But the test was pre-registered with these designs, and its result is that the Consistency series does not bridge the panel change under this overlap. The splice rule depends on Presence only, as pre-registered; how the Index treats Consistency across the change is a question this study does not settle.
+The secondary Consistency result points the other way. Which brands a panel names consistently did not carry across ($\rho_{pw}$ = {{k_rho}}, FALSIFIED). Part of that may be design: the legacy $\varphi$ rests on one run of four models, the current one on up to three runs of three models with different decoding, and $\varphi$ is a second-order quantity that is noisier than recall. But the test was pre-registered with these designs, and its result is that the Consistency series does not bridge the panel change under this overlap. The splice rule depends on Presence only, as pre-registered, and the splice carries Presence only. Legacy and N3 Consistency did not rank brands alike ($\rho_{pw}$ = {{k_rho}}, {{k_verdict}}), so a $\varphi$ value measured on N3 is not comparable with the legacy $\varphi$ series. The author decided on 7 December 2026, after scoring, that $\varphi$ on N3 starts a new series, and that no places moved on $\varphi$ are computed across the change.
 
 Two facts about the legacy panel matter beyond this study. The served-model check found a request for one model answered by another on every call, which the model name alone would have hidden; and GPT-4o's snapshot ends on 14 January 2027, so this overlap is the last on which the legacy panel can be measured.
 
@@ -212,6 +212,7 @@ Two facts about the legacy panel matter beyond this study. The served-model chec
 6. **Same IDs are not proof of same models.** The served-model check sees only what the interface reports.
 7. **No human check.** Coding, scoring and the run-log check are automated; the run-log check (Entry 3) rests on a log and file times.
 8. **Scope.** One market and language (US English); five categories chosen in May 2026; 16 to 24 brands per category, so per-category figures are imprecise; no multiplicity correction (programme convention).
+9. **What is not claimed.** The study compares how two model panels rank the same brands. It does not test whether either ranking predicts awareness, choice or sales; predictive and behavioural validity are not claimed.
 
 # 6. Future research
 
@@ -237,26 +238,56 @@ During the preparation of this work the author used AI tools (Anthropic's Claude
 
 ## Data and code availability {-}
 
-Materials are at OSF (osf.io/ec6wh), `v48/`. The anchor records list the deposit of the locked pre-registration with its scripts, tests and DEVIATIONS Entry 0 (`prereg/`, `anchor/`; checked before the first legacy call) and of the scoring outputs: the verdict file, the brand table, the run log and the run-once marker. The study folder in the repository also holds the legacy answers and their provenance sidecar (`data/`), the coding record (`data/coding/`), the coder wrapper, scorer and their tests (`scripts/`), DEVIATIONS Entries 1 to 3 and the independent recomputation (`postlock/`). t₅'s answers are in v0.45's deposit (`v45/`) and t₃'s in v0.41's (`v41/`). The code is in the programme's GitHub repository (github.com/thirdsystem-aias/aias) at tags `v0.48-prereg-r1` and `v0.48-L5-acquisition-locked`; the scripts that fill this paper and draw its figures are on the branch `v0.48-paper`.
+Materials are at OSF (osf.io/ec6wh), `v48/`. The anchor records list the deposit of the locked pre-registration with its scripts, tests and DEVIATIONS Entry 0 (`prereg/`, `anchor/`; checked before the first legacy call) and of the scoring outputs: the verdict file, the brand table, the run log and the run-once marker. The study folder in the repository also holds the legacy answers and their provenance sidecar (`data/`), the coding record (`data/coding/`), the coder wrapper, scorer and their tests (`scripts/`), DEVIATIONS Entries 1 to 3, the independent recomputation and the dated Index decision note (`postlock/`). t₅'s answers are in v0.45's deposit (`v45/`) and t₃'s in v0.41's (`v41/`). The code is in the programme's GitHub repository (github.com/thirdsystem-aias/aias) at tags `v0.48-prereg-r1` and `v0.48-L5-acquisition-locked`; the scripts that fill this paper and draw its figures are on the branch `v0.48-paper`.
 
 # References {-}
 
 González Castro, P. U. (2026). *AI Availability: Extending Mental and Physical Availability into Algorithmic Retrieval*. SSRN 6659000.
 
-González Castro, P. U. (2026). *The AIAS™ Presence Measurement Protocol: Methodological Notes on Construct Validity and the Four-Regime Taxonomy*. SSRN 6761698.
+González Castro, P. U. (2026). *The AIAS™ Presence Measurement Protocol: Methodological Notes on Construct Validity and the Four-Regime Taxonomy* (v1.2). SSRN 6761698.
 
-González Castro, P. U. (2026). *The AIAS Presence Measurement Protocol: Phase A Pivot-Validation Specification (v1.3)*. SSRN 6797679.
+González Castro, P. U. (2026). *The AIAS Presence Measurement Protocol: Phase A Pivot-Validation Specification* (v1.3). SSRN 6797679.
 
 González Castro, P. U. (2026). *The AIAS Presence Measurement Protocol v1.4: Recognition × Recall Decomposition and Multi-Component AI Availability*. SSRN 6799479.
 
-González Castro, P. U. (2026). *The AIAS™ Presence Measurement Protocol: Multi-Statistic C2 Specification and Two-Channel Recall Decomposition*. SSRN 6810758.
+González Castro, P. U. (2026). *The AIAS™ Presence Measurement Protocol: Multi-Statistic C2 Specification and Two-Channel Recall Decomposition* (v1.5). SSRN 6810758.
 
-González Castro, P. U. (2026). *Substrate Pre-Screening, Independent Moderator Pathway, and Phantom Brand Persistence Phase B Extension*. SSRN 6816340.
+González Castro, P. U. (2026). *Substrate Pre-Screening, Independent Moderator Pathway, and Phantom Brand Persistence Phase B Extension* (AIAS Methodology v1.6). SSRN 6816340.
 
-González Castro, P. U. (2026). *Consistency Instrument Redesign* (AIAS Methodology v1.8). SSRN 6963359.
+González Castro, P. U. (2026). *The AIAS Presence Measurement Protocol: CPC Consistency: A Pre-Registered Negative Result* (v1.7). SSRN 6878818.
 
-Programme records cited by version (OSF `ec6wh`; github.com/thirdsystem-aias/aias): the five registries and their first wave, v0.19 (SSRN 6809182), v0.20 (SSRN 6811441), v0.21 (SSRN 6815378), v0.22 (SSRN 6829118) and v0.23 (SSRN 6834298); the second wave v0.34 (SSRN 6915458); the third wave v0.41 (SSRN 7685100); the fourth and fifth waves on N3, v0.42 and v0.45; and the v0.62 conflict-of-interest screen.
+González Castro, P. U. (2026). *A Mean-Independent Consistency Instrument for Cross-Model AI Presence: Redesigning CPC on a Quasi-Binomial Dispersion Basis* (AIAS Methodology v1.8). SSRN 6963359.
 
-Romaniuk, J., & Sharp, B. (2016). *How Brands Grow: Part 2*. Oxford University Press.
+González Castro, P. U. (2026). *Two-Component AIAS Composite Calibration: Presence × Consistency* (AIAS Methodology v1.9). Working paper; OSF `ec6wh/methodology/v1_9`.
+
+González Castro, P. U. (2026). *AI Availability as a Third Measurable Layer of Brand Availability: Five-Substrate Empirical Anchoring of the AIAS™ Presence Measurement Protocol* (AIAS 1.0). SSRN 6817841.
+
+González Castro, P. U. (2026). *AI Presence in Audiophile headphones: AIAS v0.19*. SSRN 6809182.
+
+González Castro, P. U. (2026). *AI Presence in Skincare: AIAS v0.20*. SSRN 6811441.
+
+González Castro, P. U. (2026). *AI Presence in Cosmetics: AIAS v0.21*. SSRN 6815378.
+
+González Castro, P. U. (2026). *AIAS™ v0.22: Automotive Substrate: Phantom Brand Persistence on a Heritage-Saturated Category*. SSRN 6829118.
+
+González Castro, P. U. (2026). *AIAS™ v0.23: Premium Spirits Substrate*. SSRN 6834298.
+
+González Castro, P. U. (2026). *CPC Version-Snapshot Stability: A Two-Arm Cross-Generation Test* (v0.32). SSRN 6898581.
+
+González Castro, P. U. (2026). *Provider-Asymmetric CPC: A Pre-Registered Re-Analysis* (v0.33). SSRN 6909019.
+
+González Castro, P. U. (2026). *Two-Wave Temporal Stability of an AI Brand-Recall Consistency Quantity: A Pre-Registered Longitudinal Re-Acquisition Across Five Product Categories* (v0.34). SSRN 6915458.
+
+González Castro, P. U. (2026). *Control-Dependent Verdicts in a Phantom-Brand Consistency Contrast: A Pre-Registered Control-Flip Result on Frozen Multi-Substrate Inputs* (v0.35). SSRN 6921758.
+
+González Castro, P. U. (2026). *Five-Month Stability of AI Brand Consistency and Presence: A Pre-Registered Third Wave on a Retiring Six-Model Panel* (AIAS v0.41). SSRN 7685100; OSF `ec6wh/v41`.
+
+González Castro, P. U. (2026). *Cross-Generation Stability of AI Brand Presence and Consistency: A Pre-Registered Fourth Wave on the Newest Flagship Model of Each Provider* (AIAS v0.42). OSF only: `ec6wh/v42`.
+
+González Castro, P. U. (2026). *Three-Week Stability of AI Brand Presence on the Newest Flagship Models: A Pre-Registered Retest Wave (t5) of the Five-Category Omnibus* (AIAS v0.45). OSF only: `ec6wh/v45`.
+
+González Castro, P. U. (2026). *Does AI Brand Presence Hold Across Languages?* (AIAS v0.62). Source of the conflict-of-interest screen of the 112 registry units (DEVIATIONS Entry 0, Part F); no SSRN ID in the records.
+
+Romaniuk, J., & Sharp, B. (2022). *How Brands Grow, Part 2* (Revised ed.). Oxford University Press.
 
 Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know*. Oxford University Press.

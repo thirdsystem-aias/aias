@@ -55,7 +55,11 @@ function Table(tbl)
   for _, r in ipairs(tbl.head.rows) do table.insert(out, row(r)) end
   table.insert(out, '\\midrule')
   for _, b in ipairs(tbl.bodies) do
-    for _, r in ipairs(b.body) do table.insert(out, row(r)) end
+    for _, r in ipairs(b.body) do
+      table.insert(out, row(r))
+      -- r1: with wrapped p{} columns, add space between body rows so each row label sits with its own first line
+      if nlong > 0 then table.insert(out, '\\addlinespace[4pt]') end
+    end
   end
   table.insert(out, '\\bottomrule')
   table.insert(out, '\\end{tabular}')

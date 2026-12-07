@@ -244,7 +244,7 @@ def chart_06(V):
              "gemini-2.5-flash-lite": "Flash-Lite", "gemini-2.5-flash": "Flash*"}
     qtypes = [("open (v0.23)", "open recognition (v0.23)"), ("category", "category (v0.19 to v0.22)"),
               ("category (v0.23)", "category (v0.23)")]
-    fig, axes = plt.subplots(1, 3, figsize=cs.FIGSIZE["spread"], sharey=True)
+    fig, axes = plt.subplots(1, 3, figsize=(7.5, 4.8), sharey=True)   # r1: taller, so labels print at 6.4 pt or more
     for ax, (q, title) in zip(axes, qtypes):
         xs = list(range(len(models)))
         t3 = [T[f"t3|{m}|{q}"] for m in models]
@@ -253,18 +253,19 @@ def chart_06(V):
                edgecolor=cs.PALETTE["indigo_t2"], lw=0.5, label="t₃ (9 Nov)")
         ax.bar([x + 0.2 for x in xs], [c["share"] for c in l5], 0.38, color=cs.INDIGO, label="overlap round")
         for x, a, b in zip(xs, t3, l5):
-            ax.text(x - 0.2, a["share"] + 0.02, f"{a['truncated']}/{a['calls']}", ha="center", fontsize=5.6,
+            ax.text(x - 0.2, a["share"] + 0.02, f"{a['truncated']}/{a['calls']}", ha="center", fontsize=7.4,
                     color=cs.BLACK, rotation=90, va="bottom")
-            ax.text(x + 0.2, b["share"] + 0.02, f"{b['truncated']}/{b['calls']}", ha="center", fontsize=5.6,
+            ax.text(x + 0.2, b["share"] + 0.02, f"{b['truncated']}/{b['calls']}", ha="center", fontsize=7.4,
                     color=cs.INDIGO, rotation=90, va="bottom")
         ax.set_xticks(xs)
-        ax.set_xticklabels([short[m] for m in models], rotation=35, ha="right", fontsize=7.4)
-        ax.set_title(title, fontsize=8.2, loc="left")
-        ax.set_ylim(0, 1.3)
-        ax.tick_params(labelsize=7.8)
-    axes[0].set_ylabel("share of answers ending at the cap", fontsize=8.4)
-    axes[2].legend(fontsize=7, loc="upper right", frameon=False)
-    fig.subplots_adjust(top=0.70, bottom=0.24, left=0.08, right=0.98, wspace=0.12)
+        ax.set_xticklabels([short[m] for m in models], rotation=35, ha="right", fontsize=8.4)
+        ax.set_title(title, fontsize=9.0, loc="left")
+        ax.set_ylim(0, 1.32)
+        ax.tick_params(labelsize=8.4)
+    axes[0].set_ylabel("share of answers ending at the cap", fontsize=9)
+    h_, l_ = axes[0].get_legend_handles_labels()
+    fig.legend(h_, l_, loc="center", bbox_to_anchor=(0.5, 0.125), ncol=2, fontsize=8.2, frameon=False)   # r1: outside the data
+    fig.subplots_adjust(top=0.70, bottom=0.30, left=0.09, right=0.98, wspace=0.12)
     served = V["manipulation_checks"]["MC_Served"]["models"]["gemini-2.5-flash"]["returned_ids"]
     _header(fig, 6, "Labels: answers at the cap / answers. t₃ has 46 open v0.23 calls per model (an interrupted pass "
                     "included), the overlap round 24.",

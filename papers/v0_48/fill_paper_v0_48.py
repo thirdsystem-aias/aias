@@ -219,6 +219,10 @@ def record_values(d):
     put("osf_prereg_utc", A["osf_deposit_record"]["time_utc"], lambda x: x[11:16], "anchor_prereg",
         "osf_deposit_record/time_utc")
     put("osf_prereg_files", A["osf_deposit_record"]["files"], None, "anchor_prereg", "osf_deposit_record/files")
+    put("osf_other_files", len(A["locked_files"]) - A["osf_deposit_record"]["files"], None, "anchor_prereg",
+        "locked_files (count) minus osf_deposit_record/files")
+    put("prereg_sha8", A["locked_files"]["osf/v48/prereg/PRE_REGISTRATION_v0_48.md"]["sha256"], lambda x: x[:8],
+        "anchor_prereg", "locked_files/osf/v48/prereg/PRE_REGISTRATION_v0_48.md/sha256")
     B = d["anchor_scored"]
     put("score_commit", B["commit"], lambda x: x[:8], "anchor_scored", "commit")
     put("osf_scored_n", len(B["files"]), None, "anchor_scored", "files (count)")
@@ -249,7 +253,11 @@ def coi_paragraph():
     t = FILES["coi"][0].read_text(encoding="utf-8").strip()
     for old, new in (("the pre-registration was locked and deposited before any third-wave call",
                       "the pre-registration was locked and deposited before any legacy-round (L5) call"),
-                     ("Correction (December 3, 2026): a screen", "A screen")):
+                     ("Correction (December 3, 2026): a screen", "A screen"),
+                     # r1 (review S8d): the source record of the AKG to Denon substitution (CLAUDE.md canonical phrasing)
+                     ("is a Samsung subsidiary. Correction (November 10, 2026)",
+                      "is a Samsung subsidiary (v0.19 pre-registration §2.3 and Declaration; v0.19 DEVIATIONS Entry 1). "
+                      "Correction (November 10, 2026)")):
         if t.count(old) != 1:
             sys.exit(f"ERROR: COI source: {old!r} occurs {t.count(old)} times")
         t = t.replace(old, new)
@@ -273,6 +281,13 @@ LITERAL = {
     "Index formula P = 100 (C_P/|P| + 2 pi_hat)/3": "prereg §4.4",
     "retirement and shutdown dates (Nov 30, 2026; Nov 23, 2026; Jan 22, 2027; Jan 14, 2027)": "prereg §1, §3.1",
     "Entry 3 window 20:00:01Z to 20:46:16Z; Entry 1 to 3 dates": "postlock/DEVIATIONS_continued_v48.md",
+    "OSF deposit ends 15:24 UTC (anchor json on OSF 15:24:50Z; 16 files 15:22:19Z to 15:23:25Z); anchor commit c0b5db1a":
+        "public OSF listing check, review R54 (review-v0-48-paper-r0-dec07.md); git show c0b5db1a",
+    "Index decisions of 7 Dec 2026 (Presence-only splice; phi starts a new series on N3)":
+        "osf/v48/postlock/INDEX_DECISION_2026-12-07.md (Pablo, Mon 7 Dec 2026, 2:44 pm CT, via the control chat)",
+    "Watch definition (flag from the retirement of a panel model until the brand is measured again)":
+        "AI Presence Index rules v1.0 draft, docs/sp/01-index-rules-v1.0.md (worktree sp-drafts-v1)",
+    "Index go-live date left to the author after scoring": "prereg §9 Timeline",
 }
 
 
@@ -280,7 +295,7 @@ def main():
     d = load()
     verdict_values(d)
     record_values(d)
-    put("COI", coi_paragraph(), None, "coi", "v0.41 SSRN declaration text, two study-specific changes as in v1.26 §COI")
+    put("COI", coi_paragraph(), None, "coi", "v0.41 SSRN declaration text, three study-specific changes (two as in v1.26 §COI; the v0.19 source record added at r1)")
     tpl = (HERE / "v0_48_paper_template.md").read_text(encoding="utf-8")
     keys = re.findall(r"\{\{(\w+)\}\}", tpl)
     missing = sorted(set(keys) - set(VAL))

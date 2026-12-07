@@ -87,6 +87,7 @@ def main(argv=None):
     ap.add_argument("--source", type=Path, default=PAPER_DIR / "v0_48_paper_draft.md")
     ap.add_argument("--output", type=Path, default=PAPER_DIR / "v0_48_paper.pdf")
     ap.add_argument("--watermark", default=None)
+    ap.add_argument("--log", type=Path, default=None, help="write the pandoc/xelatex log (verbose) to this file")
     a = ap.parse_args(argv)
     if not a.source.exists():
         sys.exit(f"ERROR: source not found: {a.source}")
@@ -104,13 +105,17 @@ def main(argv=None):
     cmd = ["pandoc", str(tmp), "-o", str(a.output), "--pdf-engine=xelatex",
            f"--resource-path={PAPER_DIR}:{a.source.parent}", "--standalone",
            f"--lua-filter={PAPER_DIR / 'tables_as_tabular.lua'}"]
+    if a.log:
+        cmd.append("--verbose")
     print(f"Building: {a.source} -> {a.output}")
     r = subprocess.run(cmd, capture_output=True, text=True, cwd=str(PAPER_DIR))
     tmp.unlink(missing_ok=True)
+    if a.log:
+        a.log.write_text(r.stdout + "\n=== stderr ===\n" + r.stderr, encoding="utf-8")
     if r.returncode != 0:
         print(f"ERROR: pandoc failed (exit {r.returncode})\n{r.stderr}")
         sys.exit(1)
-    missing = sorted(set(re.findall(r"Missing character: There is no (.) ", r.stderr)))
+    missing = sorted(set(re.findall(r"Missing character: There is no (.) ", r.stderr + r.stdout)))
     if missing:
         print(f"WARNING: Carlito glyph gaps (add to UNICODE_SUBS): {missing}")
     if a.watermark:
