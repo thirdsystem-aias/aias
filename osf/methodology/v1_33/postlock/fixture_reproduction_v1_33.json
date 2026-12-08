@@ -1,0 +1,59 @@
+{
+ "record": "v1.33 fixture reproduction of dryrun/expected_v1_33.json (section 7, Oracle)",
+ "command": "python3 osf/methodology/v1_33/scripts/run_v1_33.py --fixture all --check",
+ "run": "2026-12-08 15:20:33 CST",
+ "seconds": 3.0,
+ "tolerance": 1e-09,
+ "draws": {
+  "label": 199,
+  "shuffle": 199,
+  "structure_nulls": 199,
+  "gap_refs": 50
+ },
+ "scorer_sha256": "017cc8248691b03a85f91953c0bd67458465745a41ab597588a36f54b9b81e69",
+ "run_script_sha256": "2ae20f78707f7ab072752c1205726b25dd496de17ab8ec6dc4e5fda7559f2f9e",
+ "n_numbers": 1261,
+ "n_other": 442,
+ "max_abs_diff": 0.0,
+ "mismatches": [],
+ "per_fixture": {
+  "confirmed": {
+   "n_numbers": 239,
+   "n_other": 76,
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  "falsified": {
+   "n_numbers": 231,
+   "n_other": 87,
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  "judge_noise": {
+   "n_numbers": 234,
+   "n_other": 86,
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  "marginal": {
+   "n_numbers": 234,
+   "n_other": 80,
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  "retest_fail": {
+   "n_numbers": 227,
+   "n_other": 81,
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  "two_cats": {
+   "n_numbers": 96,
+   "n_other": 32,
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  }
+ },
+ "passes": true,
+ "expected_sha256": "3d1841074730fb46d76421df3656acf2976b898c0a7c1fc656cb14dc06de2f41"
+}

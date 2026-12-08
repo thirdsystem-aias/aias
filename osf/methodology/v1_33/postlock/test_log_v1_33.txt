@@ -1,0 +1,65 @@
+# v1.33 kit tests, 2026-12-08 15:19:12 CST, Python 3.14.4, numpy 2.4.4, scipy 1.17.1
+# command (repository root): python3 -m unittest discover -v -s osf/methodology/v1_33/scripts/tests -p "test_*.py"
+test_empty_channel_drops_a_category_and_the_fold (test_crossq_v1_33.EdgeCases.test_empty_channel_drops_a_category_and_the_fold) ... ok
+test_fewer_than_three_categories_is_undetermined (test_crossq_v1_33.EdgeCases.test_fewer_than_three_categories_is_undetermined) ... ok
+test_ties_within_a_category (test_crossq_v1_33.EdgeCases.test_ties_within_a_category) ... ok
+test_reversed_fold_one_gives_minus_one_and_tied_folds_do_not_enter (test_crossq_v1_33.HandWorked.test_reversed_fold_one_gives_minus_one_and_tied_folds_do_not_enter) ... ok
+test_rho_matches_independent_implementation (test_crossq_v1_33.HandWorked.test_rho_matches_independent_implementation) ... ok
+test_same_orders_everywhere_give_rho_one (test_crossq_v1_33.HandWorked.test_same_orders_everywhere_give_rho_one) ... ok
+test_partition (test_crossq_v1_33.Parts.test_partition) ... ok
+test_p_matches_independent_loop (test_crossq_v1_33.Permutation.test_p_matches_independent_loop) ... ok
+test_read_and_merge (test_io_v1_33.Added.test_read_and_merge) ... ok
+test_guard (test_io_v1_33.ExactlyOnce.test_guard) ... ok
+test_not_run_record (test_io_v1_33.ExactlyOnce.test_not_run_record) ... ok
+test_files_recorded (test_io_v1_33.Loader.test_files_recorded) ... ok
+test_join_halts_on_unmapped_frame_and_two_frames (test_io_v1_33.Loader.test_join_halts_on_unmapped_frame_and_two_frames) ... ok
+test_pg1_passes_and_detects_changes (test_io_v1_33.Loader.test_pg1_passes_and_detects_changes) ... ok
+test_pg2 (test_io_v1_33.Loader.test_pg2) ... ok
+test_refuses_changed_outcome_table (test_io_v1_33.Loader.test_refuses_changed_outcome_table) ... ok
+test_refuses_changed_unit_table (test_io_v1_33.Loader.test_refuses_changed_unit_table) ... ok
+test_refuses_missing_gate_record (test_io_v1_33.Loader.test_refuses_missing_gate_record) ... ok
+test_refuses_t4_pin_mismatch (test_io_v1_33.Loader.test_refuses_t4_pin_mismatch) ... ok
+test_rows_and_channels (test_io_v1_33.Loader.test_rows_and_channels) ... ok
+test_pins_with_a_reader (test_io_v1_33.PG0.test_pins_with_a_reader) ... ok
+test_failures (test_io_v1_33.PG4.test_failures) ... ok
+test_other_difference_is_listed (test_io_v1_33.PG4.test_other_difference_is_listed) ... ok
+test_touched_rows_only (test_io_v1_33.PG4.test_touched_rows_only) ... ok
+test_cases (test_io_v1_33.PG5.test_cases) ... ok
+test_cases (test_io_v1_33.RunCondition.test_cases) ... ok
+test_end_to_end_then_refuses_second_run (test_run_v1_33.Guard.test_end_to_end_then_refuses_second_run) ... ok
+test_not_run_without_pass_or_decision (test_run_v1_33.Guard.test_not_run_without_pass_or_decision) ... ok
+test_real_scorer_matches_manifest (test_run_v1_33.Guard.test_real_scorer_matches_manifest) ... ok
+test_refuses_missing_tags (test_run_v1_33.Guard.test_refuses_missing_tags) ... ok
+test_refuses_scorer_mismatch (test_run_v1_33.Guard.test_refuses_scorer_mismatch) ... ok
+test_expected_record_reproduced (test_run_v1_33.Oracle.test_expected_record_reproduced) ... ok
+test_cap5 (test_run_v1_33.Pieces.test_cap5) ... ok
+test_compare (test_run_v1_33.Pieces.test_compare) ... ok
+test_local_null_loop_equals_scorer (test_run_v1_33.Pieces.test_local_null_loop_equals_scorer) ... ok
+test_pg1b (test_run_v1_33.Pieces.test_pg1b) ... ok
+test_halves (test_run_v1_33.Split.test_halves) ... ok
+test_bank_equals_channel_comps (test_v1_33.Banks.test_bank_equals_channel_comps) ... ok
+test_map (test_v1_33.ChannelMap.test_map) ... ok
+test_lean_world_confirms (test_v1_33.EndToEndSynthetic.test_lean_world_confirms) ... ok
+test_null_world_does_not_confirm (test_v1_33.EndToEndSynthetic.test_null_world_does_not_confirm) ... ok
+test_exhaustive (test_v1_33.Matrix.test_exhaustive) ... ok
+test_structure_flags (test_v1_33.Matrix.test_structure_flags) ... ok
+test_lean_sign (test_v1_33.RanksAndLean.test_lean_sign) ... ok
+test_nine_decimal_ties (test_v1_33.RanksAndLean.test_nine_decimal_ties) ... ok
+test_uniform_shift_in_one_channel_leaves_leans (test_v1_33.RanksAndLean.test_uniform_shift_in_one_channel_leaves_leans) ... ok
+test_ari (test_v1_33.Structure.test_ari) ... ok
+test_gap_and_silhouette_on_three_blobs (test_v1_33.Structure.test_gap_and_silhouette_on_three_blobs) ... ok
+test_gap_on_one_blob (test_v1_33.Structure.test_gap_on_one_blob) ... ok
+test_continuous_lean_is_not_types (test_v1_33.StructureArm.test_continuous_lean_is_not_types) ... ok
+test_discrete_types_are_found (test_v1_33.StructureArm.test_discrete_types_are_found) ... ok
+test_three_machineries_run (test_v1_33.StructureArm.test_three_machineries_run) ... ok
+test_cases (test_v1_33.StudyVerdict.test_cases) ... ok
+test_crossq_and_sep (test_v1_33.Verdicts.test_crossq_and_sep) ... ok
+test_lean_replication (test_v1_33.Verdicts.test_lean_replication) ... ok
+test_lean_weights (test_v1_33.Verdicts.test_lean_weights) ... ok
+test_noise_guard_and_marginal_reason (test_v1_33.Verdicts.test_noise_guard_and_marginal_reason) ... ok
+test_v119_tiers_loaded_from_tag (test_v1_33.Verdicts.test_v119_tiers_loaded_from_tag) ... ok
+
+----------------------------------------------------------------------
+Ran 58 tests in 9.331s
+
+OK
