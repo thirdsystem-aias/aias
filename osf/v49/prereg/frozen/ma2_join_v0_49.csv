@@ -1,0 +1,36 @@
+unit_id,unit_brand,category,status,brand_row,name_in_brand_file,category_in_brand_file,fam_col,fam24_col,dprime_col
+AA,American Airlines,airline,matched,78,American Airlines,Airlines,H,AJ,Y
+DL,Delta Air Lines,airline,matched,74,Delta,Airlines,H,AJ,Y
+UA,United Airlines,airline,matched,88,United Airlines,Airlines,H,AJ,Y
+WN,Southwest Airlines,airline,matched,128,Southwest Airlines,Airlines,H,AJ,Y
+AS,Alaska Airlines,airline,matched,414,Alaska Airlines,Airlines,H,AJ,Y
+B6,JetBlue,airline,matched,401,Jetblue Airways,Airlines,H,AJ,Y
+F9,Frontier Airlines,airline,absent_by_name,,,,,,
+G4,Allegiant Air,airline,absent_by_name,,,,,,
+MX,Breeze Airways,airline,absent_by_name,,,,,,
+SY,Sun Country Airlines,airline,absent_by_name,,,,,,
+1039502,Chase (JPMorgan Chase),bank,matched,19,Chase,Banking,H,AJ,Y
+1073757,Bank of America,bank,matched,17,Bank of America,Banking,H,AJ,Y
+1120754,Wells Fargo,bank,matched,14,Wells Fargo,Banking,H,AJ,Y
+1951350,Citi,bank,matched,18,Citi,Banking,H,AJ,Y
+1119794,U.S. Bank,bank,matched,76,U.S. Bank,Banking,H,AJ,Y
+2277860,Capital One,bank,matched,56,Capital One,Banking,H,AJ,Y
+2162966,Morgan Stanley,bank,matched,80,Morgan Stanley,Banking,H,AJ,Y
+2380443,Goldman Sachs / Marcus,bank,matched,71,Goldman Sachs,Banking,H,AJ,Y
+1069778,PNC,bank,matched,87,PNC,Banking,H,AJ,Y
+1074156,Truist,bank,matched,504,Truist,Banking,H,AJ,Y
+1238565,TD Bank,bank,absent_by_name,,,,,,
+1026632,Charles Schwab,bank,matched,211,Charles Schwab,Banking,H,AJ,Y
+1070345,Fifth Third,bank,matched,243,Fifth Third Bank,Banking,H,AJ,Y
+1068191,Huntington,bank,matched,391,Huntington,Banking,H,AJ,Y
+1231333,BMO,bank,absent_by_name,,,,,,
+1132449,Citizens,bank,matched,342,Citizens,Banking,H,AJ,Y
+1075612,First Citizens,bank,absent_by_name,,,,,,
+1037003,M&T Bank,bank,matched,386,M&T Bank,Banking,H,AJ,Y
+1275216,American Express,bank,matched,32,American Express,Commercial Services,H,AJ,Y
+1068025,KeyBank,bank,matched,332,KeyBank,Banking,H,AJ,Y
+1562859,Ally,bank,matched,557,Ally,Banking,H,AJ,Y
+1857108,HSBC,bank,absent_by_name,,,,,,
+3242838,Regions,bank,matched,336,Regions Financial Corporation,Banking,H,AJ,Y
+4795461,UBS,bank,absent_by_name,,,,,,
+6073350,Pinnacle,bank,absent_by_name,,,,,,

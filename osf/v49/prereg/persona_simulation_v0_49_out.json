@@ -1,0 +1,538 @@
+{
+  "kind": "v0_49_persona_simulation",
+  "seed": 490300,
+  "reps": 200,
+  "draws": 299,
+  "raw_sha256": "c43535e3d9f67e2686ea5d3b41f25e7bdc7bc4f980a350d51d06137c4f2d947f",
+  "raw_answers_used": 108,
+  "sigma_rank": 0.6884205854667119,
+  "sigma_rank_df": 441,
+  "c": 2.0,
+  "all_or_none_share_observed": 0.9142857142857143,
+  "all_or_none_share_simulated": {
+    "0.75": 0.5194047619047618,
+    "1.0": 0.6414682539682539,
+    "1.5": 0.8099206349206348,
+    "2.0": 0.8974206349206348,
+    "3.0": 0.9540079365079365
+  },
+  "floors": {
+    "floor_P": 0.01,
+    "floor_R": 0.1,
+    "floor_L": 0.1,
+    "tau_star": 1.0,
+    "rho_star": 0.5,
+    "power_presence_scan": [
+      [
+        0.25,
+        0.005
+      ],
+      [
+        0.5,
+        0.115
+      ],
+      [
+        0.75,
+        0.7
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.5,
+        1.0
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        3.0,
+        1.0
+      ]
+    ],
+    "power_rank_scan": [
+      [
+        0.25,
+        0.105
+      ],
+      [
+        0.5,
+        0.905
+      ],
+      [
+        0.75,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.5,
+        1.0
+      ],
+      [
+        2.0,
+        1.0
+      ]
+    ],
+    "null_p99": {
+      "T_P": 0.004238156288156268,
+      "T_L": 0.06643355799180833,
+      "T_R": 0.06725388820524009
+    }
+  },
+  "verdict_shares": {
+    "null": {
+      "H49_Persona_P": {
+        "FALSIFIED": 0.99,
+        "MARGINAL": 0.01
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 1.0
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.01,
+        "UNDETERMINED": 0.99
+      },
+      "H49_Tier_R": {
+        "UNDETERMINED": 1.0
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.005,
+        "MARGINAL": 0.005,
+        "UNDETERMINED": 0.99
+      }
+    },
+    "all_0.25": {
+      "H49_Persona_P": {
+        "FALSIFIED": 0.995,
+        "MARGINAL": 0.005
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 0.995,
+        "MARGINAL": 0.005
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.005,
+        "UNDETERMINED": 0.995
+      },
+      "H49_Tier_R": {
+        "MARGINAL": 0.005,
+        "UNDETERMINED": 0.995
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.005,
+        "UNDETERMINED": 0.995
+      }
+    },
+    "all_0.5": {
+      "H49_Persona_P": {
+        "FALSIFIED": 0.885,
+        "MARGINAL": 0.115
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 1.0
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.115,
+        "UNDETERMINED": 0.885
+      },
+      "H49_Tier_R": {
+        "UNDETERMINED": 1.0
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.105,
+        "MARGINAL": 0.01,
+        "UNDETERMINED": 0.885
+      }
+    },
+    "all_0.75": {
+      "H49_Persona_P": {
+        "FALSIFIED": 0.3,
+        "MARGINAL": 0.7
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 0.98,
+        "MARGINAL": 0.02
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.67,
+        "MARGINAL": 0.03,
+        "UNDETERMINED": 0.3
+      },
+      "H49_Tier_R": {
+        "MARGINAL": 0.02,
+        "UNDETERMINED": 0.98
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.605,
+        "MARGINAL": 0.095,
+        "UNDETERMINED": 0.3
+      }
+    },
+    "all_1.0": {
+      "H49_Persona_P": {
+        "CONFIRMED": 0.19,
+        "MARGINAL": 0.81
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 0.99,
+        "MARGINAL": 0.01
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.98,
+        "MARGINAL": 0.02
+      },
+      "H49_Tier_R": {
+        "FALSIFIED": 0.005,
+        "MARGINAL": 0.005,
+        "UNDETERMINED": 0.99
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.82,
+        "MARGINAL": 0.18
+      }
+    },
+    "all_1.5": {
+      "H49_Persona_P": {
+        "CONFIRMED": 1.0
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 0.005,
+        "FALSIFIED": 0.87,
+        "MARGINAL": 0.125
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.95,
+        "MARGINAL": 0.05
+      },
+      "H49_Tier_R": {
+        "CONFIRMED": 0.005,
+        "FALSIFIED": 0.03,
+        "MARGINAL": 0.095,
+        "UNDETERMINED": 0.87
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.77,
+        "MARGINAL": 0.23
+      }
+    },
+    "all_2.0": {
+      "H49_Persona_P": {
+        "CONFIRMED": 1.0
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 0.215,
+        "FALSIFIED": 0.425,
+        "MARGINAL": 0.36
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.95,
+        "MARGINAL": 0.05
+      },
+      "H49_Tier_R": {
+        "CONFIRMED": 0.035,
+        "FALSIFIED": 0.125,
+        "MARGINAL": 0.415,
+        "UNDETERMINED": 0.425
+      },
+      "H49_Tier_P_logit": {
+        "CONFIRMED": 0.01,
+        "FALSIFIED": 0.745,
+        "MARGINAL": 0.245
+      }
+    },
+    "all_3.0": {
+      "H49_Persona_P": {
+        "CONFIRMED": 1.0
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 0.95,
+        "FALSIFIED": 0.005,
+        "MARGINAL": 0.045
+      },
+      "H49_Tier_P": {
+        "CONFIRMED": 0.01,
+        "FALSIFIED": 0.85,
+        "MARGINAL": 0.14
+      },
+      "H49_Tier_R": {
+        "CONFIRMED": 0.16,
+        "FALSIFIED": 0.09,
+        "MARGINAL": 0.745,
+        "UNDETERMINED": 0.005
+      },
+      "H49_Tier_P_logit": {
+        "CONFIRMED": 0.02,
+        "FALSIFIED": 0.675,
+        "MARGINAL": 0.305
+      }
+    },
+    "challengers_1.0": {
+      "H49_Persona_P": {
+        "CONFIRMED": 0.01,
+        "FALSIFIED": 0.14,
+        "MARGINAL": 0.85
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 0.975,
+        "MARGINAL": 0.025
+      },
+      "H49_Tier_P": {
+        "CONFIRMED": 0.13,
+        "FALSIFIED": 0.17,
+        "MARGINAL": 0.56,
+        "UNDETERMINED": 0.14
+      },
+      "H49_Tier_R": {
+        "MARGINAL": 0.025,
+        "UNDETERMINED": 0.975
+      },
+      "H49_Tier_P_logit": {
+        "CONFIRMED": 0.09,
+        "FALSIFIED": 0.205,
+        "MARGINAL": 0.565,
+        "UNDETERMINED": 0.14
+      }
+    },
+    "challengers_2.0": {
+      "H49_Persona_P": {
+        "CONFIRMED": 1.0
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 0.04,
+        "FALSIFIED": 0.765,
+        "MARGINAL": 0.195
+      },
+      "H49_Tier_P": {
+        "CONFIRMED": 0.99,
+        "MARGINAL": 0.01
+      },
+      "H49_Tier_R": {
+        "CONFIRMED": 0.01,
+        "FALSIFIED": 0.035,
+        "MARGINAL": 0.19,
+        "UNDETERMINED": 0.765
+      },
+      "H49_Tier_P_logit": {
+        "CONFIRMED": 0.99,
+        "MARGINAL": 0.01
+      }
+    },
+    "ceiling_1.0": {
+      "H49_Persona_P": {
+        "FALSIFIED": 0.63,
+        "MARGINAL": 0.37
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 0.97,
+        "MARGINAL": 0.03
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.37,
+        "UNDETERMINED": 0.63
+      },
+      "H49_Tier_R": {
+        "FALSIFIED": 0.015,
+        "MARGINAL": 0.015,
+        "UNDETERMINED": 0.97
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.37,
+        "UNDETERMINED": 0.63
+      }
+    },
+    "ceiling_2.0": {
+      "H49_Persona_P": {
+        "CONFIRMED": 0.875,
+        "MARGINAL": 0.125
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 0.39,
+        "FALSIFIED": 0.21,
+        "MARGINAL": 0.4
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 1.0
+      },
+      "H49_Tier_R": {
+        "CONFIRMED": 0.05,
+        "FALSIFIED": 0.185,
+        "MARGINAL": 0.555,
+        "UNDETERMINED": 0.21
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 1.0
+      }
+    },
+    "opening_1.0": {
+      "H49_Persona_P": {
+        "FALSIFIED": 0.93,
+        "MARGINAL": 0.07
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 0.985,
+        "MARGINAL": 0.015
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.05,
+        "MARGINAL": 0.02,
+        "UNDETERMINED": 0.93
+      },
+      "H49_Tier_R": {
+        "FALSIFIED": 0.005,
+        "MARGINAL": 0.01,
+        "UNDETERMINED": 0.985
+      },
+      "H49_Tier_P_logit": {
+        "CONFIRMED": 0.005,
+        "FALSIFIED": 0.04,
+        "MARGINAL": 0.025,
+        "UNDETERMINED": 0.93
+      }
+    },
+    "rank_0.25": {
+      "H49_Persona_P": {
+        "FALSIFIED": 0.995,
+        "MARGINAL": 0.005
+      },
+      "H49_Persona_R": {
+        "FALSIFIED": 0.895,
+        "MARGINAL": 0.105
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.005,
+        "UNDETERMINED": 0.995
+      },
+      "H49_Tier_R": {
+        "FALSIFIED": 0.04,
+        "MARGINAL": 0.065,
+        "UNDETERMINED": 0.895
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.005,
+        "UNDETERMINED": 0.995
+      }
+    },
+    "rank_0.5": {
+      "H49_Persona_P": {
+        "FALSIFIED": 1.0
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 0.24,
+        "FALSIFIED": 0.095,
+        "MARGINAL": 0.665
+      },
+      "H49_Tier_P": {
+        "UNDETERMINED": 1.0
+      },
+      "H49_Tier_R": {
+        "FALSIFIED": 0.695,
+        "MARGINAL": 0.21,
+        "UNDETERMINED": 0.095
+      },
+      "H49_Tier_P_logit": {
+        "UNDETERMINED": 1.0
+      }
+    },
+    "rank_0.75": {
+      "H49_Persona_P": {
+        "FALSIFIED": 1.0
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 1.0
+      },
+      "H49_Tier_P": {
+        "UNDETERMINED": 1.0
+      },
+      "H49_Tier_R": {
+        "FALSIFIED": 0.81,
+        "MARGINAL": 0.19
+      },
+      "H49_Tier_P_logit": {
+        "UNDETERMINED": 1.0
+      }
+    },
+    "rank_1.0": {
+      "H49_Persona_P": {
+        "FALSIFIED": 0.99,
+        "MARGINAL": 0.01
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 1.0
+      },
+      "H49_Tier_P": {
+        "FALSIFIED": 0.01,
+        "UNDETERMINED": 0.99
+      },
+      "H49_Tier_R": {
+        "FALSIFIED": 0.81,
+        "MARGINAL": 0.19
+      },
+      "H49_Tier_P_logit": {
+        "FALSIFIED": 0.005,
+        "MARGINAL": 0.005,
+        "UNDETERMINED": 0.99
+      }
+    },
+    "rank_1.5": {
+      "H49_Persona_P": {
+        "FALSIFIED": 1.0
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 1.0
+      },
+      "H49_Tier_P": {
+        "UNDETERMINED": 1.0
+      },
+      "H49_Tier_R": {
+        "CONFIRMED": 0.005,
+        "FALSIFIED": 0.805,
+        "MARGINAL": 0.19
+      },
+      "H49_Tier_P_logit": {
+        "UNDETERMINED": 1.0
+      }
+    },
+    "rank_2.0": {
+      "H49_Persona_P": {
+        "FALSIFIED": 1.0
+      },
+      "H49_Persona_R": {
+        "CONFIRMED": 1.0
+      },
+      "H49_Tier_P": {
+        "UNDETERMINED": 1.0
+      },
+      "H49_Tier_R": {
+        "FALSIFIED": 0.8,
+        "MARGINAL": 0.2
+      },
+      "H49_Tier_P_logit": {
+        "UNDETERMINED": 1.0
+      }
+    }
+  },
+  "gate_checks": {
+    "null": {
+      "n_E_median": 35.0,
+      "n_RS_pairs_median_P0": 54.0,
+      "n_RS_pairs_min_P0": 52,
+      "n_RS_pairs_median_Q0": 54.0
+    },
+    "all_3.0": {
+      "n_E_median": 35.0,
+      "n_RS_pairs_median_P0": 55.0,
+      "n_RS_pairs_min_P0": 53,
+      "n_RS_pairs_median_Q0": 55.0
+    }
+  },
+  "power_at_floor_note": "power_presence_scan lists (tau, share of collections with p<0.05 against both baselines)",
+  "script_sha256": "f6c944dc7ed6c288809bb904d81d7075b2fd11f6569e3d69400793f5a2c26b83",
+  "persona_module_sha256": "c6ea7d759eaafdfe5ed7ebb702691a00f7fa4a0f9ac9641066138c3667b2d129",
+  "coding_module_sha256": "9b0d956431e7513c6e40b5bb92c1d7e23df38ef6d6bc6fdab8bb253737538713",
+  "elapsed_seconds": 622.0
+}

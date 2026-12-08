@@ -1,0 +1,645 @@
+{
+  "kind": "v0_49_verdicts",
+  "started_utc": "2026-12-08T14:15:56.980528+00:00",
+  "floors": {
+    "P": 0.01,
+    "R": 0.1,
+    "L": 0.1
+  },
+  "parity_gates": {
+    "D-P0": {
+      "status": "PASS",
+      "pins": 7
+    },
+    "D-P1": {
+      "status": "PASS",
+      "answers_checked": 2821,
+      "mentions_reproduced": 27647,
+      "answers_differing": 0,
+      "mention_rows_in_table": 27647
+    },
+    "D-P2": {
+      "status": "PASS",
+      "calls_checked": 1380,
+      "calls_differing": 0
+    }
+  },
+  "data": {
+    "calls": 1380,
+    "usable_answers": 1380,
+    "unusable_or_missing": 0,
+    "mc_complete": 1.0
+  },
+  "completeness_by_model_condition": {
+    "claude-fable-5-2|P0": 1.0,
+    "claude-fable-5-2|Q0": 1.0,
+    "claude-fable-5-2|Q1": 1.0,
+    "claude-fable-5-2|Q2": 1.0,
+    "claude-fable-5-2|Q3": 1.0,
+    "claude-fable-5-2|Q4": 1.0,
+    "gpt-6.2-astra|P0": 1.0,
+    "gpt-6.2-astra|Q0": 1.0,
+    "gpt-6.2-astra|Q1": 1.0,
+    "gpt-6.2-astra|Q2": 1.0,
+    "gpt-6.2-astra|Q3": 1.0,
+    "gpt-6.2-astra|Q4": 1.0,
+    "gemini-4-carbon|P0": 1.0,
+    "gemini-4-carbon|Q0": 1.0,
+    "gemini-4-carbon|Q1": 1.0,
+    "gemini-4-carbon|Q2": 1.0,
+    "gemini-4-carbon|Q3": 1.0,
+    "gemini-4-carbon|Q4": 1.0
+  },
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3_units_with_both_values": 23,
+    "G5": true,
+    "G3_note": "needs >= 20 units and r_MA2 >= 0.70"
+  },
+  "discriminant": {
+    "H49_Disc_Fam": {
+      "test": "H49_Disc_Fam",
+      "n": 23,
+      "r_x": 0.85,
+      "verdict": "MARGINAL",
+      "detail": {
+        "alpha": 0.961288,
+        "rho_w": 0.876471,
+        "rho_star": 0.969619,
+        "lo": 0.701208,
+        "hi": 1.0797,
+        "gap": 0.060453,
+        "gap_hi": 0.235582
+      },
+      "alpha_P": 0.961288,
+      "unusable_resamples": 0,
+      "at_other_r": {
+        "0.95": {
+          "verdict": "MARGINAL",
+          "rho_star": 0.917168,
+          "lo": 0.663277,
+          "hi": 1.021294,
+          "rho_star_point": 0.917168
+        },
+        "0.75": {
+          "verdict": "MARGINAL",
+          "rho_star": 1.032239,
+          "lo": 0.746493,
+          "hi": 1.149428,
+          "rho_star_point": 1.032239
+        },
+        "0.96": {
+          "verdict": "MARGINAL",
+          "rho_star": 0.912379,
+          "lo": 0.659813,
+          "hi": 1.01596,
+          "rho_star_point": 0.912379
+        }
+      },
+      "AG": 0.060453,
+      "S_v028": {
+        "status": "FALSIFIED",
+        "point_verdict": "FALSIFIED",
+        "n": 23,
+        "rho_w": 0.876471,
+        "abs_rho": 0.876471,
+        "bca_ci_95": [
+          0.5991508121893149,
+          0.9719342277905542
+        ],
+        "abs_interval": [
+          0.5991508121893149,
+          0.9719342277905542
+        ]
+      },
+      "S_v029": {
+        "rho_w": 0.876471,
+        "p": 0.0001,
+        "cell": "NOT CONFIRMED"
+      },
+      "S5_loco": {
+        "0": 0.886573,
+        "1": 0.637748
+      }
+    },
+    "H49_Disc_Rec": {
+      "test": "H49_Disc_Rec",
+      "n": 23,
+      "r_x": 0.85,
+      "verdict": "MARGINAL",
+      "detail": {
+        "alpha": 0.961288,
+        "rho_w": 0.769412,
+        "rho_star": 0.851183,
+        "lo": 0.526542,
+        "hi": 1.004477,
+        "gap": 0.122475,
+        "gap_hi": 0.339389
+      },
+      "alpha_P": 0.961288,
+      "unusable_resamples": 0,
+      "at_other_r": {
+        "0.95": {
+          "verdict": "MARGINAL",
+          "rho_star": 0.805138,
+          "lo": 0.498059,
+          "hi": 0.950141,
+          "rho_star_point": 0.805138
+        },
+        "0.75": {
+          "verdict": "MARGINAL",
+          "rho_star": 0.906153,
+          "lo": 0.560547,
+          "hi": 1.069348,
+          "rho_star_point": 0.906153
+        },
+        "0.54": {
+          "verdict": "UNDETERMINED",
+          "rho_star": null,
+          "lo": null,
+          "hi": null,
+          "rho_star_point": 1.067912
+        }
+      },
+      "AG": 0.122475,
+      "S_v028": {
+        "status": "UNDETERMINED",
+        "point_verdict": "FALSIFIED",
+        "n": 23,
+        "rho_w": 0.769412,
+        "abs_rho": 0.769412,
+        "bca_ci_95": [
+          0.49244934063162843,
+          0.9163169671874313
+        ],
+        "abs_interval": [
+          0.49244934063162843,
+          0.9163169671874313
+        ],
+        "reason": "BCa interval spans all three bands"
+      },
+      "S_v029": {
+        "rho_w": 0.769412,
+        "p": 0.0002,
+        "cell": "NOT CONFIRMED"
+      },
+      "S5_loco": {
+        "0": 0.79951,
+        "1": 0.057977
+      }
+    },
+    "S_Fam24": {
+      "test": "S_Fam24",
+      "n": 23,
+      "r_x": 0.85,
+      "verdict": "MARGINAL",
+      "detail": {
+        "alpha": 0.961288,
+        "rho_w": 0.876471,
+        "rho_star": 0.969619,
+        "lo": 0.701208,
+        "hi": 1.0797,
+        "gap": 0.060453,
+        "gap_hi": 0.235582
+      },
+      "alpha_P": 0.961288,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "H49_Disc_PA": {
+      "test": "H49_Disc_PA",
+      "n": 28,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.967959,
+        "rho_w": -0.118142,
+        "rho_star": -0.120081,
+        "lo": -0.625003,
+        "hi": 0.36173,
+        "gap": 0.794296,
+        "gap_hi": 0.891115
+      },
+      "alpha_P": 0.967959,
+      "unusable_resamples": 0,
+      "at_other_r": {
+        "0.9": {
+          "verdict": "CONFIRMED",
+          "rho_star": -0.126577,
+          "lo": -0.658811,
+          "hi": 0.381297,
+          "rho_star_point": -0.126577
+        },
+        "0.8": {
+          "verdict": "CONFIRMED",
+          "rho_star": -0.134255,
+          "lo": -0.698775,
+          "hi": 0.404426,
+          "rho_star_point": -0.134255
+        }
+      },
+      "AG": 0.794296,
+      "S_v028": {
+        "status": "CONFIRMED",
+        "point_verdict": "CONFIRMED",
+        "n": 28,
+        "rho_w": -0.118142,
+        "abs_rho": 0.118142,
+        "bca_ci_95": [
+          -0.5754762714179916,
+          0.3941812200141936
+        ],
+        "abs_interval": [
+          0.0,
+          0.5754762714179916
+        ]
+      },
+      "S_v029": {
+        "rho_w": -0.118142,
+        "p": 0.580042,
+        "cell": "CONFIRMED"
+      },
+      "S5_loco": {
+        "0": -0.107661,
+        "1": -0.179878
+      }
+    },
+    "S_All35": {
+      "test": "S_All35",
+      "n": 35,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.973026,
+        "rho_w": -0.086444,
+        "rho_star": -0.087634,
+        "lo": -0.496283,
+        "hi": 0.336686,
+        "gap": 0.838955,
+        "gap_hi": 0.903878
+      },
+      "alpha_P": 0.973026,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S8_PA_secondary": {
+      "test": "S8_PA_secondary",
+      "n": 28,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.967959,
+        "rho_w": -0.15371,
+        "rho_star": -0.156234,
+        "lo": -0.622647,
+        "hi": 0.335209,
+        "gap": 0.756492,
+        "gap_hi": 0.891107
+      },
+      "alpha_P": 0.967959,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S9_generic_only": {
+      "test": "S9_generic_only",
+      "n": 28,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.965144,
+        "rho_w": -0.181336,
+        "rho_star": -0.184582,
+        "lo": -0.650085,
+        "hi": 0.295351,
+        "gap": 0.754118,
+        "gap_hi": 0.87862
+      },
+      "alpha_P": 0.965144,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S4_v40_exclusion": {
+      "test": "S4_v40_exclusion",
+      "n": 28,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.969697,
+        "rho_w": -0.113225,
+        "rho_star": -0.11498,
+        "lo": -0.616375,
+        "hi": 0.363433,
+        "gap": 0.817682,
+        "gap_hi": 0.894925
+      },
+      "alpha_P": 0.969697,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S4_v40_exclusion_Fam": {
+      "test": "S4_v40_exclusion_Fam",
+      "n": 23,
+      "r_x": 0.85,
+      "verdict": "MARGINAL",
+      "detail": {
+        "alpha": 0.961593,
+        "rho_w": 0.877131,
+        "rho_star": 0.970196,
+        "lo": 0.701244,
+        "hi": 1.081148,
+        "gap": 0.050241,
+        "gap_hi": 0.224592
+      },
+      "alpha_P": 0.961593,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S_COI_noTD_PA": {
+      "test": "S_COI_noTD_PA",
+      "n": 27,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.969823,
+        "rho_w": -0.074207,
+        "rho_star": -0.075353,
+        "lo": -0.572202,
+        "hi": 0.402966,
+        "gap": 0.838867,
+        "gap_hi": 0.885948
+      },
+      "alpha_P": 0.969823,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S_COI_noTD_Fam": {
+      "test": "S_COI_noTD_Fam",
+      "n": 23,
+      "r_x": 0.85,
+      "verdict": "MARGINAL",
+      "detail": {
+        "alpha": 0.961288,
+        "rho_w": 0.876471,
+        "rho_star": 0.969619,
+        "lo": 0.701208,
+        "hi": 1.0797,
+        "gap": 0.060453,
+        "gap_hi": 0.235582
+      },
+      "alpha_P": 0.961288,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S_COI_noTD_Chase_AmEx_PA": {
+      "test": "S_COI_noTD_Chase_AmEx_PA",
+      "n": 26,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.965811,
+        "rho_w": -0.226382,
+        "rho_star": -0.230354,
+        "lo": -0.675594,
+        "hi": 0.288478,
+        "gap": 0.681145,
+        "gap_hi": 0.865747
+      },
+      "alpha_P": 0.965811,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S_COI_noTD_Chase_AmEx_Fam": {
+      "test": "S_COI_noTD_Chase_AmEx_Fam",
+      "n": 21,
+      "r_x": 0.85,
+      "verdict": "MARGINAL",
+      "detail": {
+        "alpha": 0.956273,
+        "rho_w": 0.841043,
+        "rho_star": 0.932863,
+        "lo": 0.571864,
+        "hi": 1.082777,
+        "gap": 0.071912,
+        "gap_hi": 0.29258
+      },
+      "alpha_P": 0.956273,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S_COI_noAA_DL_PA": {
+      "test": "S_COI_noAA_DL_PA",
+      "n": 26,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.966967,
+        "rho_w": -0.07718,
+        "rho_star": -0.078487,
+        "lo": -0.619504,
+        "hi": 0.424225,
+        "gap": 0.826524,
+        "gap_hi": 0.883852
+      },
+      "alpha_P": 0.966967,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S_COI_noAA_DL_Fam": {
+      "test": "S_COI_noAA_DL_Fam",
+      "n": 21,
+      "r_x": 0.85,
+      "verdict": "MARGINAL",
+      "detail": {
+        "alpha": 0.96217,
+        "rho_w": 0.883637,
+        "rho_star": 0.977099,
+        "lo": 0.700434,
+        "hi": 1.085751,
+        "gap": 0.053606,
+        "gap_hi": 0.227845
+      },
+      "alpha_P": 0.96217,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    },
+    "S2_T3_PA": {
+      "test": "S2_T3_PA",
+      "n": 28,
+      "r_x": 1.0,
+      "verdict": "CONFIRMED",
+      "detail": {
+        "alpha": 0.967959,
+        "rho_w": -0.118142,
+        "rho_star": -0.120081,
+        "lo": -0.625003,
+        "hi": 0.36173,
+        "gap": 0.794296,
+        "gap_hi": 0.891115
+      },
+      "alpha_P": 0.967959,
+      "unusable_resamples": 0,
+      "at_other_r": {}
+    }
+  },
+  "S6_uncentred_spearman": {
+    "Fam": 0.87021,
+    "Rec": 0.629914,
+    "PA": -0.128272
+  },
+  "family_discriminant": {
+    "H49_Disc_Fam": "MARGINAL",
+    "H49_Disc_PA": "CONFIRMED",
+    "family": "MARGINAL"
+  },
+  "H49_Joint": {
+    "r2": 0.893479,
+    "r2_over_alpha": 0.922699,
+    "lo": 0.792704,
+    "hi": 1.038638,
+    "n_usable": 10000,
+    "n_resamples": 10000,
+    "n_units": 19,
+    "verdict": "none (descriptive)",
+    "largest_residuals": [
+      {
+        "unit": "WN",
+        "brand": "Southwest Airlines",
+        "residual_rank": -1.852638
+      },
+      {
+        "unit": "DL",
+        "brand": "Delta Air Lines",
+        "residual_rank": 1.833867
+      },
+      {
+        "unit": "2277860",
+        "brand": "Capital One",
+        "residual_rank": 1.76389
+      },
+      {
+        "unit": "1068025",
+        "brand": "KeyBank",
+        "residual_rank": -1.741941
+      },
+      {
+        "unit": "1120754",
+        "brand": "Wells Fargo",
+        "residual_rank": -1.242367
+      }
+    ]
+  },
+  "persona": {
+    "verdicts": {
+      "H49_Persona_P": "CONFIRMED",
+      "H49_Persona_R": "FALSIFIED",
+      "H49_Tier_P": "CONFIRMED",
+      "H49_Tier_R": "UNDETERMINED",
+      "H49_Tier_P_logit": "CONFIRMED"
+    },
+    "family_persona_moves": "MARGINAL",
+    "family_more_for_challengers": "CONFIRMED",
+    "by_baseline": {
+      "P0": {
+        "H49_Persona_P": {
+          "verdict": "CONFIRMED",
+          "T_P": 0.088379,
+          "p": 0.0001,
+          "n_E": 35
+        },
+        "H49_Persona_R": {
+          "verdict": "FALSIFIED",
+          "T_R": 0.04767,
+          "p": 0.129087,
+          "n_RS_pairs": 94
+        },
+        "H49_Tier_P": {
+          "verdict": "CONFIRMED",
+          "D": 0.114835,
+          "p": 0.0001,
+          "n_leaders": 7,
+          "n_challengers": 28
+        },
+        "H49_Tier_R": {
+          "verdict": "UNDETERMINED",
+          "D": -0.020615,
+          "p": 0.509149,
+          "n_leaders": 7,
+          "n_challengers": 27
+        },
+        "H49_Tier_P_logit": {
+          "verdict": "CONFIRMED",
+          "D": 0.796095,
+          "p": 0.0001
+        }
+      },
+      "Q0": {
+        "H49_Persona_P": {
+          "verdict": "CONFIRMED",
+          "T_P": 0.0902,
+          "p": 0.0001,
+          "n_E": 35
+        },
+        "H49_Persona_R": {
+          "verdict": "FALSIFIED",
+          "T_R": 0.014095,
+          "p": 0.364264,
+          "n_RS_pairs": 99
+        },
+        "H49_Tier_P": {
+          "verdict": "CONFIRMED",
+          "D": 0.110923,
+          "p": 0.0001,
+          "n_leaders": 7,
+          "n_challengers": 28
+        },
+        "H49_Tier_R": {
+          "verdict": "UNDETERMINED",
+          "D": 0.012833,
+          "p": 0.415158,
+          "n_leaders": 7,
+          "n_challengers": 28
+        },
+        "H49_Tier_P_logit": {
+          "verdict": "CONFIRMED",
+          "D": 0.737631,
+          "p": 0.0001
+        }
+      }
+    },
+    "holm_adjusted_p": {
+      "P0|H49_Persona_P": 0.0008,
+      "P0|H49_Persona_R": 0.516348,
+      "P0|H49_Tier_P": 0.0008,
+      "P0|H49_Tier_R": 1.0,
+      "Q0|H49_Persona_P": 0.0008,
+      "Q0|H49_Persona_R": 1.0,
+      "Q0|H49_Tier_P": 0.0008,
+      "Q0|H49_Tier_R": 1.0
+    },
+    "status": "floors set by the persona simulation"
+  },
+  "sensitivities_persona": {
+    "S1_T2_tier_P_vs_P0": {
+      "D": 0.097508,
+      "p": 0.0003
+    }
+  },
+  "descriptive": {
+    "rho_w_R_fam": 0.889542,
+    "rho_w_R_PA": -0.113175,
+    "per_provider_rho_w_fam": {
+      "claude-fable-5-2": 0.779486,
+      "gpt-6.2-astra": 0.872794,
+      "gemini-4-carbon": 0.843034
+    },
+    "per_provider_rho_w_PA": {
+      "claude-fable-5-2": -0.088978,
+      "gpt-6.2-astra": -0.076174,
+      "gemini-4-carbon": -0.180974
+    },
+    "rho_w_XS_share": -0.21519,
+    "C_star": "not computed: Coverage, C* and Grounding are not tested in this study (section 7.6, r5)"
+  },
+  "finished_utc": "2026-12-08T14:16:27.477306+00:00"
+}

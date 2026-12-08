@@ -1,0 +1,43 @@
+{
+  "kind": "v0_49_synthetic_dry_run",
+  "synthetic": true,
+  "seed": 12,
+  "persona_sd": 1.5,
+  "acquire": {
+    "calls_recorded": 1380,
+    "calls_ok": 1380,
+    "mc_complete": 1.0,
+    "g1_ok": true,
+    "spend_usd_collection": 11.4816
+  },
+  "parity_gates": {
+    "D-P0": {
+      "status": "PASS",
+      "pins": 7
+    },
+    "D-P1": {
+      "status": "PASS",
+      "answers_checked": 2821,
+      "mentions_reproduced": 27647,
+      "answers_differing": 0,
+      "mention_rows_in_table": 27647
+    },
+    "D-P2": {
+      "status": "PASS",
+      "calls_checked": 1380,
+      "calls_differing": 0
+    }
+  },
+  "family_discriminant": {
+    "H49_Disc_Fam": "MARGINAL",
+    "H49_Disc_PA": "CONFIRMED",
+    "family": "MARGINAL"
+  },
+  "persona": {
+    "H49_Persona_P": "CONFIRMED",
+    "H49_Persona_R": "FALSIFIED",
+    "H49_Tier_P": "CONFIRMED",
+    "H49_Tier_R": "UNDETERMINED",
+    "H49_Tier_P_logit": "CONFIRMED"
+  }
+}

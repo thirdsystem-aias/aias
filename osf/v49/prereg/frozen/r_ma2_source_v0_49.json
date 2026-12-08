@@ -1,0 +1,27 @@
+{
+  "kind": "v0_49_r_ma2_source",
+  "written": "2026-12-08 (lane C16, draft r5)",
+  "rule": "choice 20 as drafted: the published reliability of the norms if the dataset paper states one; otherwise a pre-set 0.85, with 0.95 and 0.75 as sensitivities. Gate G3 needs r_MA2 >= 0.70.",
+  "paper": {
+    "citation": "Raffaelli, Bocchi, Estes and Adelman 2025, BRAND: Brand recognition and attitude norms database, Behavior Research Methods 57, 17",
+    "url": "https://link.springer.com/article/10.3758/s13428-024-02525-x",
+    "read": "2026-12-08",
+    "what_it_states": "Only two reliability figures, both for LIKING: brand liking r = 0.79 and logo liking r = 0.77, correlations between the familiarity-liking group and the liking-memory group, not Spearman-Brown corrected. It states no reliability for familiarity and none for recognition memory (hits, false alarms, d').",
+    "data_waves": "BRAND 2020 (familiarity, liking and recognition memory with hits, false alarms and d') and BRAND 2024 (familiarity and liking, no memory measure). The draft r4 text 'collected in 2023 and 2024' was wrong and is corrected in r5."
+  },
+  "primary_r_ma2": {"familiarity": 0.85, "recognition_dprime": 0.85, "basis": "no figure for these two measures in the paper, so the pre-set value applies (choice 20)"},
+  "sensitivities": {"high": 0.95, "low": 0.75},
+  "dataset_release_code_evidence": {
+    "status": "SEEN aggregates (recorded in DEVIATIONS Entry 0, Part F). Not the paper; the ResearchBox 1892 R output, BRAND_code_final.pdf, SHA-256 507f6138a0239866ccc01129b1fd2a71070ce2c59888418cf291b84dfeb8eb8c, text extraction by pdftotext -layout. These are correlations over about 500 brands (df 498 in 2020; df 588 in 2024), not over the 25 units; no value of any registry unit was read.",
+    "familiarity_2020": {"male_vs_female_r": 0.9064422, "younger_vs_older_r": 0.9321954, "df": 498},
+    "familiarity_2024": {"male_vs_female_r": 0.8982018, "younger_vs_older_r": 0.9250868, "df": 588},
+    "recognition_hits_minus_fa_2020": {"male_vs_female_r": 0.3986794, "random_split_half_r": 0.3374609, "df": 498},
+    "spearman_brown_full_length": {
+      "familiarity_2020": [0.9509, 0.9649], "familiarity_2024": [0.9464, 0.9611],
+      "recognition_hits_minus_fa_2020": [0.5701, 0.5047]
+    },
+    "reading": "Familiarity is measured more reliably than the pre-set 0.85 (about 0.95 to 0.96 full length), so 0.85 is the cautious side for it. The recognition measure (hits minus false alarms, the raw form of d') is far less reliable than 0.85: about 0.50 to 0.57 full length, which is below gate G3 (0.70). Under the code-derived figure H49_Disc_Rec would be UNDETERMINED by G3; under the pre-set 0.85 it is not. The scorer prints both (sensitivity S-rMA2-code).",
+    "code_derived_values_for_sensitivity": {"familiarity": 0.96, "recognition_dprime": 0.54}
+  },
+  "decision_for_pablo": "Keep the pre-set 0.85 for both measures as the primary (the rule as drafted) and print the code-derived figures as a sensitivity (recommended default), or pre-set the code-derived figures (recognition then fails G3 and H49_Disc_Rec is UNDETERMINED in advance)."
+}

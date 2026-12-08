@@ -153,3 +153,126 @@ def joint_r2(pm, predictors, cat, alpha=None):
     r2 = 1.0 - float((resid ** 2).sum() / (y ** 2).sum())
     a = float(cronbach_alpha(pm, cat)) if alpha is None else alpha
     return r2, r2 / a
+
+
+# ------------------------------------------------------------------------------------------------ r5 additions
+# Everything below was added in r5 (kit freeze): the joint-R2 bootstrap (H49_Joint), the permutation test, and the
+# S-v028 / S-v029 readings printed beside each discriminant verdict. The functions above are unchanged from r1.
+SEED_JOINT = 490035
+SEED_V028 = 490030
+V028_CONFIRMED_BELOW = 0.50
+V028_FALSIFIED_FROM = 0.74
+V029_RHO_BELOW = 0.20
+V029_P_FROM = 0.05
+MIN_N_V028 = 12
+
+
+def _resample_idx(cat, B, rng):
+    cat = np.asarray(cat)
+    n = len(cat)
+    idx = np.empty((B, n), dtype=int)
+    for blk in _blocks(cat):
+        idx[:, blk] = blk[rng.integers(0, len(blk), size=(B, len(blk)))]
+    return idx
+
+
+def joint_r2_bootstrap(pm, predictors, cat, B=10000, rng=None, level=0.95):
+    """H49_Joint (descriptive): R2 / alpha_P of Presence's centred ranks on the centred ranks of the predictors, with a
+    percentile interval from units resampled within category (seed SEED_JOINT in the scorer). Returns a dict with the
+    point value, the interval, and the number of unusable resamples (singular design or alpha <= 0)."""
+    rng = np.random.default_rng(SEED_JOINT) if rng is None else rng
+    pm = np.asarray(pm, dtype=float)
+    preds = [np.asarray(p, dtype=float) for p in predictors]
+    r2, r2a = joint_r2(pm, preds, cat)
+    idx = _resample_idx(cat, B, rng)
+    pmb = pm[idx]
+    y = centred_ranks(presence(pmb), cat)                              # (B, n)
+    X = np.stack([centred_ranks(p[idx], cat) for p in preds], axis=-1)  # (B, n, p)
+    al = cronbach_alpha(pmb, cat)
+    beta = np.einsum("bpn,bn->bp", np.linalg.pinv(X), y)
+    resid = y - np.einsum("bnp,bp->bn", X, beta)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        r2b = 1.0 - (resid ** 2).sum(-1) / (y ** 2).sum(-1)
+        ratio = np.where(al > 0, r2b / al, np.nan)
+    ok = ratio[~np.isnan(ratio)]
+    lo, hi = np.percentile(ok, [100 * (1 - level) / 2, 100 * (1 + level) / 2]) if len(ok) else (np.nan, np.nan)
+    return {"r2": float(r2), "r2_over_alpha": float(r2a), "lo": float(lo), "hi": float(hi),
+            "n_usable": int(len(ok)), "n_resamples": int(B), "n_units": int(len(pm))}
+
+
+def permutation_p(x, y, cat, draws, rng, two_sided=True):
+    """Permutation p value of rho_w: y permuted within category; p = (hits + 1) / (draws + 1)."""
+    x, y, cat = np.asarray(x, float), np.asarray(y, float), np.asarray(cat)
+    obs = float(rho_w(x, y, cat))
+    hits = 0
+    perm = np.arange(len(y))
+    for _ in range(draws):
+        for blk in _blocks(cat):
+            perm[blk] = rng.permutation(blk)
+        s = float(rho_w(x, y[perm], cat))
+        if (abs(s) >= abs(obs) if two_sided else s >= obs):
+            hits += 1
+    return obs, (hits + 1) / (draws + 1)
+
+
+def bca_rho_w(x, y, cat, B=10000, rng=None, alpha=0.05):
+    """BCa interval for rho_w, units resampled within category (v0.28's BCa rule applied to the pooled within-category
+    statistic). Returns (lo, hi) or None."""
+    from scipy.stats import norm
+    rng = np.random.default_rng(SEED_V028) if rng is None else rng
+    x, y, cat = np.asarray(x, float), np.asarray(y, float), np.asarray(cat)
+    n = len(x)
+    theta = float(rho_w(x, y, cat))
+    if not np.isfinite(theta):
+        return None
+    idx = _resample_idx(cat, B, rng)
+    boots = rho_w(x[idx], y[idx], cat)
+    boots = boots[np.isfinite(boots)]
+    if len(boots) < 100:
+        return None
+    prop = float(np.mean(boots < theta))
+    prop = min(max(prop, 1.0 / (len(boots) + 1)), 1.0 - 1.0 / (len(boots) + 1))
+    z0 = norm.ppf(prop)
+    jack = np.empty(n)
+    for i in range(n):
+        keep = np.ones(n, bool)
+        keep[i] = False
+        jack[i] = float(rho_w(x[keep], y[keep], cat[keep]))
+    jbar = np.nanmean(jack)
+    den = 6.0 * (np.nansum((jbar - jack) ** 2) ** 1.5)
+    a = float(np.nansum((jbar - jack) ** 3) / den) if den != 0 else 0.0
+    zlo, zhi = norm.ppf(alpha / 2), norm.ppf(1 - alpha / 2)
+
+    def adj(z):
+        return norm.cdf(z0 + (z0 + z) / (1 - a * (z0 + z)))
+    return float(np.percentile(boots, 100 * adj(zlo))), float(np.percentile(boots, 100 * adj(zhi)))
+
+
+def reading_v028(x, y, cat, B=10000, rng=None):
+    """S-v028: v0.28's bands on the raw |rho_w| (CONFIRMED below 0.50, PARTIAL 0.50 to 0.74, FALSIFIED at 0.74 or above);
+    UNDETERMINED if n < 12 or the BCa interval (mapped to |rho|) spans all three bands."""
+    x, y, cat = np.asarray(x, float), np.asarray(y, float), np.asarray(cat)
+    n = len(x)
+    if n < MIN_N_V028:
+        return {"status": "UNDETERMINED", "reason": f"n < {MIN_N_V028}", "n": n}
+    rho = float(rho_w(x, y, cat))
+    a = abs(rho)
+    point = "CONFIRMED" if a < V028_CONFIRMED_BELOW else ("PARTIAL" if a < V028_FALSIFIED_FROM else "FALSIFIED")
+    ci = bca_rho_w(x, y, cat, B, rng)
+    out = {"status": point, "point_verdict": point, "n": n, "rho_w": rho, "abs_rho": a, "bca_ci_95": None}
+    if ci is not None:
+        lo, hi = ci
+        amin, amax = (0.0, max(abs(lo), abs(hi))) if lo <= 0 <= hi else (min(abs(lo), abs(hi)), max(abs(lo), abs(hi)))
+        out["bca_ci_95"] = [float(lo), float(hi)]
+        out["abs_interval"] = [float(amin), float(amax)]
+        if amin < V028_CONFIRMED_BELOW and amax >= V028_FALSIFIED_FROM:
+            out["status"] = "UNDETERMINED"
+            out["reason"] = "BCa interval spans all three bands"
+    return out
+
+
+def reading_v029(x, y, cat, draws=10000, rng=None):
+    """S-v029: the v0.29-type cell: |rho_w| < 0.20 and permutation p >= 0.05 (printed, never a verdict)."""
+    rng = np.random.default_rng(SEED_V028 + 1) if rng is None else rng
+    rho, p = permutation_p(x, y, cat, draws, rng)
+    return {"rho_w": rho, "p": p, "cell": "CONFIRMED" if (abs(rho) < V029_RHO_BELOW and p >= V029_P_FROM) else "NOT CONFIRMED"}

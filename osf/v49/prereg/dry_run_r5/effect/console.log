@@ -1,0 +1,39 @@
+{
+  "parity_gates": {
+    "D-P0": {
+      "status": "PASS",
+      "pins": 7
+    },
+    "D-P1": {
+      "status": "PASS",
+      "answers_checked": 2821,
+      "mentions_reproduced": 27647,
+      "answers_differing": 0,
+      "mention_rows_in_table": 27647
+    },
+    "D-P2": {
+      "status": "PASS",
+      "calls_checked": 1380,
+      "calls_differing": 0
+    }
+  },
+  "family_discriminant": {
+    "H49_Disc_Fam": "MARGINAL",
+    "H49_Disc_PA": "CONFIRMED",
+    "family": "MARGINAL"
+  },
+  "persona": {
+    "H49_Persona_P": "CONFIRMED",
+    "H49_Persona_R": "FALSIFIED",
+    "H49_Tier_P": "CONFIRMED",
+    "H49_Tier_R": "UNDETERMINED",
+    "H49_Tier_P_logit": "CONFIRMED"
+  },
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3_units_with_both_values": 23,
+    "G5": true,
+    "G3_note": "needs >= 20 units and r_MA2 >= 0.70"
+  }
+}

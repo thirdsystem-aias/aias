@@ -1,0 +1,13 @@
+{
+  "kind": "v0_49_persona_floors",
+  "floor_P": 0.01,
+  "floor_R": 0.1,
+  "floor_L": 0.1,
+  "unit_P": "share of answers (excess shift)",
+  "unit_R": "rank positions",
+  "unit_L": "logits",
+  "simulation_out": "persona_simulation_v0_49_out.json",
+  "simulation_out_sha256": "f33c1b25c9daf8e028602b4e55a9041c272a3d963a3f42161329f6132632ccef",
+  "seed": 490300,
+  "rule": "see simulate_v49_persona.py docstring"
+}

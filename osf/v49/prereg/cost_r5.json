@@ -1,0 +1,27 @@
+{
+  "main_central": 37.53,
+  "main_high": 66.6,
+  "per_model": {
+    "claude-fable-5-2": {
+      "records": 12,
+      "per_call_mean": 0.025450333333333335,
+      "per_call_p90": 0.033694,
+      "central": 11.707153333333334,
+      "high": 17.049164
+    },
+    "gemini-4-carbon": {
+      "records": 12,
+      "per_call_mean": 0.03893566666666667,
+      "per_call_p90": 0.04895240000000001,
+      "central": 17.910406666666667,
+      "high": 24.769914400000008
+    },
+    "gpt-6.2-astra": {
+      "central": 7.91,
+      "high": 24.78
+    }
+  },
+  "length_check_spend": 0.8988,
+  "q0_central": 4.89,
+  "five_vs_three_runs_central": 15.01
+}

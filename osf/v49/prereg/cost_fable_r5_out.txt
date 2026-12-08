@@ -1,0 +1,12 @@
+journal length_check/out/length_check_journal_2026-12-08.jsonl sha256 9e7d6331653bbfff376e169759e4a49713f9cfeae3f6976179346d92f9337112 records 36
+prices length_check/prices_read_2026-12-08.json sha256 9a7e62d7d04ba03e0c4be98e2c0df1d6f3823f75eb685c487b0dc69727e3fe9c
+cost_v0_49.json sha256 3f181f75e466d11014f095e99ea3e154540c0febc879a7055f1cf77c3399e030
+claude-fable-5-2: 12 records, sum $0.3054 (journal check ok), per-call mean $0.02545, p90 $0.03369; 460 calls central $11.71, high $17.05
+gemini-4-carbon: 12 records, sum $0.4672 (journal check ok), per-call mean $0.03894, p90 $0.04895; 460 calls central $17.91, high $24.77
+gpt-6.2-astra: central $7.91, high $24.78 (cost_v0_49.json, unchanged)
+claude-fable-5-2 in r4 (v0.40 usage): central $7.93, high $11.20
+MAIN total (r5): 1380 calls, central $37.53, high $66.60
+MAIN high margin under $100 cap: $33.40; under $80 pause: $13.40
+length check spend $0.8988; MAIN high + length check: $67.50; margin under cap $32.50; under pause $12.50
+mean per-call central $0.02719; Q0 control (180 calls) about $4.89 central; five runs instead of three adds (2/5 of MAIN) $15.01 central
+Fable batch worst case per request (guard): see cost_v0_49.json; per-call worst $0.32848
