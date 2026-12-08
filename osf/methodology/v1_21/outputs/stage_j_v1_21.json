@@ -1,0 +1,6717 @@
+{
+  "phase": "v1.21",
+  "stage": "J",
+  "status": "LOCKED (2026-11-24), tag v1.21-prereg-r1",
+  "prereg": "osf/methodology/v1_21/prereg/PRE_REGISTRATION_v1_21.md",
+  "prereg_tag": "v1.21-prereg-r1",
+  "created_utc": "2026-12-08T21:07:11+00:00",
+  "roles": {
+    "J1": "claude-opus-5-5",
+    "J2": "gpt-6.1-sol"
+  },
+  "seeds": {
+    "unit_order": 121000,
+    "selfcon": 121003,
+    "shuffle": 121010,
+    "H4_perm": 121011,
+    "boot": 121020
+  },
+  "draws": {
+    "perm": 10000,
+    "shuffle": 10000,
+    "boot": 10000,
+    "ci": 0.95,
+    "preregistered": true
+  },
+  "rule": "v1.20 extraction rule (score_v1_20.outcomes, config_v1_20.json)",
+  "JUDGE_FAIL_check": {
+    "per_wave_judge_category": {
+      "t4 J1 v0.19": {
+        "valid": 277,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J1 v0.20": {
+        "valid": 299,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J1 v0.21": {
+        "valid": 374,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J1 v0.22": {
+        "valid": 339,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J1 v0.23": {
+        "valid": 258,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J2 v0.19": {
+        "valid": 277,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J2 v0.20": {
+        "valid": 299,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J2 v0.21": {
+        "valid": 374,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J2 v0.22": {
+        "valid": 339,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t4 J2 v0.23": {
+        "valid": 258,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J1 v0.19": {
+        "valid": 307,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J1 v0.20": {
+        "valid": 329,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J1 v0.21": {
+        "valid": 391,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J1 v0.22": {
+        "valid": 350,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J1 v0.23": {
+        "valid": 250,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J2 v0.19": {
+        "valid": 307,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J2 v0.20": {
+        "valid": 329,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J2 v0.21": {
+        "valid": 391,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J2 v0.22": {
+        "valid": 350,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      },
+      "t5 J2 v0.23": {
+        "valid": 250,
+        "judge_fail": 0,
+        "unjudged": 0,
+        "fail_share": 0.0
+      }
+    },
+    "halt": [],
+    "threshold": 0.02
+  },
+  "S_ref_vs_v1_11_brand_score": {
+    "t4": {
+      "matches_v1_11_brand_score": true,
+      "differences": []
+    },
+    "t5": {
+      "matches_v1_11_brand_score": true,
+      "differences": []
+    }
+  },
+  "H1_t5_Judge_Agreement": {
+    "verdict": "CONFIRMED",
+    "alpha_ordinal": 0.8649496093214262,
+    "windows_judged_by_both": 1627,
+    "brand_rho": {
+      "rho": 0.8886363636363637,
+      "abs_rho": 0.8886363636363637,
+      "n": 72,
+      "units_per_category": {
+        "v0.19": 11,
+        "v0.20": 13,
+        "v0.21": 15,
+        "v0.22": 16,
+        "v0.23": 17
+      },
+      "determinable": true,
+      "ci95": [
+        0.7525962002164575,
+        0.93887873402535
+      ]
+    },
+    "alpha_by_category": {
+      "v0.19": 0.8656086715828468,
+      "v0.20": 0.8245511932695424,
+      "v0.21": 0.8335000781159985,
+      "v0.22": 0.8712389687405353,
+      "v0.23": 0.8941638094474179
+    },
+    "kappa_evaluative": 0.7516397071170158,
+    "confusion_J1_rows_J2_cols": {
+      "-2|-2": 3,
+      "-1|-2": 2,
+      "-1|-1": 38,
+      "-1|0": 2,
+      "0|-1": 4,
+      "0|0": 245,
+      "0|1": 30,
+      "1|0": 93,
+      "1|1": 801,
+      "1|2": 48,
+      "2|1": 34,
+      "2|2": 327
+    },
+    "thresholds": {
+      "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+      "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+    }
+  },
+  "self_consistency": {
+    "t4": {
+      "J1": {
+        "n": 77,
+        "exact_valence_agreement": 0.974025974025974,
+        "alpha_ordinal": 0.9767318782392875,
+        "flag_below_0.90": false
+      },
+      "J2": {
+        "n": 77,
+        "exact_valence_agreement": 0.987012987012987,
+        "alpha_ordinal": 0.9896557498178769,
+        "flag_below_0.90": false
+      }
+    },
+    "t5": {
+      "J1": {
+        "n": 81,
+        "exact_valence_agreement": 0.9753086419753086,
+        "alpha_ordinal": 0.9794829608839101,
+        "flag_below_0.90": false
+      },
+      "J2": {
+        "n": 81,
+        "exact_valence_agreement": 0.9876543209876543,
+        "alpha_ordinal": 0.9876720504673379,
+        "flag_below_0.90": false
+      }
+    }
+  },
+  "precision_at_realised_n": {
+    "n": 72,
+    "true_rho": [
+      0.0,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ],
+    "P_abs_rho_le_0.30": {
+      "0.00": 0.9898613098264821,
+      "0.10": 0.9581358231681392,
+      "0.15": 0.9045362109749163,
+      "0.20": 0.8100970325267387,
+      "0.25": 0.6709642606503401,
+      "0.30": 0.4999997550054679
+    },
+    "method": "Fisher z, Bonett-Wright variance (1 + rho^2/2)/(n - 3)"
+  },
+  "MQ9_identification": {
+    "t4": {
+      "units_at_floor": 70,
+      "outside_main_component": 0,
+      "units": [],
+      "share": 0.0,
+      "flag": false
+    },
+    "t5": {
+      "units_at_floor": 72,
+      "outside_main_component": 0,
+      "units": [],
+      "share": 0.0,
+      "flag": false
+    }
+  },
+  "descriptives": {
+    "t4": {
+      "per_category": {
+        "v0.19": {
+          "answers_with_valid_window": 54,
+          "answers_ge2_valid_brands": 52,
+          "pairs": 672,
+          "tied_pair_share": 0.5907738095238095,
+          "brands": 13,
+          "rated_TONE": 11,
+          "TONE": {
+            "n": 11,
+            "median": -0.08222030059237864,
+            "q25": -0.22966216227968766,
+            "q75": 0.2667270460215607,
+            "min": -0.6449081185504808,
+            "max": 0.7284354556505002
+          }
+        },
+        "v0.20": {
+          "answers_with_valid_window": 54,
+          "answers_ge2_valid_brands": 53,
+          "pairs": 761,
+          "tied_pair_share": 0.5637319316688568,
+          "brands": 17,
+          "rated_TONE": 13,
+          "TONE": {
+            "n": 13,
+            "median": 0.39250094567784155,
+            "q25": 0.05886202076140525,
+            "q75": 0.5044914873044946,
+            "min": -0.5525196867574005,
+            "max": 0.9914195418687629
+          }
+        },
+        "v0.21": {
+          "answers_with_valid_window": 54,
+          "answers_ge2_valid_brands": 54,
+          "pairs": 1245,
+          "tied_pair_share": 0.6369477911646586,
+          "brands": 18,
+          "rated_TONE": 15,
+          "TONE": {
+            "n": 15,
+            "median": 0.0631558031554777,
+            "q25": -0.29740572579074986,
+            "q75": 0.22790913621275766,
+            "min": -0.588052515019462,
+            "max": 1.093978248880076
+          }
+        },
+        "v0.22": {
+          "answers_with_valid_window": 54,
+          "answers_ge2_valid_brands": 54,
+          "pairs": 983,
+          "tied_pair_share": 0.5707019328585962,
+          "brands": 16,
+          "rated_TONE": 14,
+          "TONE": {
+            "n": 14,
+            "median": 0.13255554946462006,
+            "q25": 0.042463703577825744,
+            "q75": 0.1870379634318942,
+            "min": -0.8255080073243246,
+            "max": 1.1184408857435033
+          }
+        },
+        "v0.23": {
+          "answers_with_valid_window": 51,
+          "answers_ge2_valid_brands": 46,
+          "pairs": 739,
+          "tied_pair_share": 0.516914749661705,
+          "brands": 22,
+          "rated_TONE": 17,
+          "TONE": {
+            "n": 17,
+            "median": -0.05915843776259291,
+            "q25": -0.4031162698443622,
+            "q75": 0.6786888354154679,
+            "min": -1.4396988754269355,
+            "max": 1.8849044827077726
+          }
+        }
+      },
+      "mean_u_by_model_J1": {
+        "claude-fable-5-2": {
+          "n": 528,
+          "mean_u": 71.40151515151516
+        },
+        "gemini-4-argon": {
+          "n": 559,
+          "mean_u": 82.64758497316637
+        },
+        "gpt-6-astra": {
+          "n": 458,
+          "mean_u": 69.1593886462882
+        }
+      }
+    },
+    "t5": {
+      "per_category": {
+        "v0.19": {
+          "answers_with_valid_window": 54,
+          "answers_ge2_valid_brands": 54,
+          "pairs": 810,
+          "tied_pair_share": 0.5802469135802469,
+          "brands": 13,
+          "rated_TONE": 11,
+          "TONE": {
+            "n": 11,
+            "median": 0.0369235695207067,
+            "q25": -0.46593397708480844,
+            "q75": 0.44444131915400487,
+            "min": -0.5826051398227563,
+            "max": 0.9210602799116023
+          }
+        },
+        "v0.20": {
+          "answers_with_valid_window": 54,
+          "answers_ge2_valid_brands": 54,
+          "pairs": 905,
+          "tied_pair_share": 0.5767955801104973,
+          "brands": 17,
+          "rated_TONE": 13,
+          "TONE": {
+            "n": 13,
+            "median": -0.05506067502785824,
+            "q25": -0.1884753806385008,
+            "q75": 0.417123202276468,
+            "min": -0.7902763747123025,
+            "max": 0.884856279014386
+          }
+        },
+        "v0.21": {
+          "answers_with_valid_window": 54,
+          "answers_ge2_valid_brands": 54,
+          "pairs": 1333,
+          "tied_pair_share": 0.6151537884471118,
+          "brands": 18,
+          "rated_TONE": 15,
+          "TONE": {
+            "n": 15,
+            "median": 0.03927674103953289,
+            "q25": -0.23275090721135977,
+            "q75": 0.2080245562628572,
+            "min": -0.7417973569309407,
+            "max": 1.2483881742089642
+          }
+        },
+        "v0.22": {
+          "answers_with_valid_window": 54,
+          "answers_ge2_valid_brands": 54,
+          "pairs": 1042,
+          "tied_pair_share": 0.5930902111324377,
+          "brands": 17,
+          "rated_TONE": 16,
+          "TONE": {
+            "n": 16,
+            "median": 0.003302831807271854,
+            "q25": -0.265223348830023,
+            "q75": 0.16233879638607773,
+            "min": -1.0922962631893556,
+            "max": 0.9957340487590163
+          }
+        },
+        "v0.23": {
+          "answers_with_valid_window": 52,
+          "answers_ge2_valid_brands": 41,
+          "pairs": 728,
+          "tied_pair_share": 0.489010989010989,
+          "brands": 20,
+          "rated_TONE": 17,
+          "TONE": {
+            "n": 17,
+            "median": -0.11553347367285033,
+            "q25": -1.073731607933275,
+            "q75": 0.6734628598309403,
+            "min": -2.3930879533776412,
+            "max": 1.9807780340462613
+          }
+        }
+      },
+      "mean_u_by_model_J1": {
+        "claude-fable-5-2": {
+          "n": 577,
+          "mean_u": 71.40381282495667
+        },
+        "gemini-4-argon": {
+          "n": 567,
+          "mean_u": 82.80423280423281
+        },
+        "gpt-6-astra": {
+          "n": 482,
+          "mean_u": 69.60580912863071
+        }
+      }
+    }
+  },
+  "values": {
+    "t4": {
+      "TONE": {
+        "v0.19|Audeze": {
+          "value": -0.2323002997230975,
+          "rated": true,
+          "n_contrib": 31,
+          "main_component": true,
+          "n_comparisons": 169.0
+        },
+        "v0.19|Audio-Technica": {
+          "value": 0.2810831245409519,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 96.0
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -0.5391688250589026,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 154.0
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 0.2273819331907312,
+          "rated": true,
+          "n_contrib": 20,
+          "main_component": true,
+          "n_comparisons": 107.0
+        },
+        "v0.19|Focal": {
+          "value": -0.08222030059237864,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 178.0
+        },
+        "v0.19|Grado": {
+          "value": -1.0665775645644575,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 30.0
+        },
+        "v0.19|HiFiMan": {
+          "value": 0.25237096750216953,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 164.0
+        },
+        "v0.19|Koss": {
+          "value": -0.6449081185504808,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 22.0
+        },
+        "v0.19|Meze": {
+          "value": -0.08532670748850599,
+          "rated": true,
+          "n_contrib": 14,
+          "main_component": true,
+          "n_comparisons": 75.0
+        },
+        "v0.19|Sennheiser": {
+          "value": 0.7284354556505002,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 162.0
+        },
+        "v0.19|Sony": {
+          "value": -0.22702402483627784,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 129.0
+        },
+        "v0.19|Stax": {
+          "value": 0.63076588615717,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 52.0
+        },
+        "v0.19|ZMF Headphones": {
+          "value": 0.7141576887182632,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 6.0
+        },
+        "v0.20|Augustinus Bader": {
+          "value": 0.5044914873044946,
+          "rated": true,
+          "n_contrib": 12,
+          "main_component": true,
+          "n_comparisons": 83.0
+        },
+        "v0.20|Bioderma": {
+          "value": 0.4160764933691334,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 26.0
+        },
+        "v0.20|CeraVe": {
+          "value": 0.35021152203868583,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 179.0
+        },
+        "v0.20|Cetaphil": {
+          "value": 0.4500471599494548,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 102.0
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -0.4607851092937237,
+          "rated": true,
+          "n_contrib": 28,
+          "main_component": true,
+          "n_comparisons": 145.0
+        },
+        "v0.20|Eucerin": {
+          "value": 0.5185573838959749,
+          "rated": true,
+          "n_contrib": 12,
+          "main_component": true,
+          "n_comparisons": 49.0
+        },
+        "v0.20|Fenty Skin": {
+          "value": -0.5525196867574005,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 66.0
+        },
+        "v0.20|Glossier": {
+          "value": 0.39250094567784155,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 30.0
+        },
+        "v0.20|Goop": {
+          "value": -1.647053439873684,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 26.0
+        },
+        "v0.20|La Mer": {
+          "value": 0.7281296365079598,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 66.0
+        },
+        "v0.20|La Prairie": {
+          "value": -2.437831810409588,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 6.0
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.36193572842654426,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 169.0
+        },
+        "v0.20|Paula's Choice": {
+          "value": 0.459514184447385,
+          "rated": true,
+          "n_contrib": 17,
+          "main_component": true,
+          "n_comparisons": 76.0
+        },
+        "v0.20|Rhode": {
+          "value": -0.3617794205452523,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 147.0
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 0.9914195418687629,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 178.0
+        },
+        "v0.20|The Ordinary": {
+          "value": 0.05886202076140525,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 164.0
+        },
+        "v0.20|Tower 28": {
+          "value": -0.7190765642191613,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": -0.10450236428417438,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 18.0
+        },
+        "v0.21|Bobbi Brown": {
+          "value": -0.2745708171883144,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 64.0
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -0.3202406343931853,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 237.0
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 0.17054801121102905,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 223.0
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 1.093978248880076,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 106.0
+        },
+        "v0.21|Haus Labs": {
+          "value": 0.08060699470212128,
+          "rated": true,
+          "n_contrib": 15,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.21|Hourglass": {
+          "value": -0.588052515019462,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 53.0
+        },
+        "v0.21|Huda Beauty": {
+          "value": -0.341849923605142,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 107.0
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": -1.4137838213438907,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 9.0
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": 0.41662164327260787,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 14.0
+        },
+        "v0.21|Laura Mercier": {
+          "value": 0.6055815912104173,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 73.0
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 0.6542715216864213,
+          "rated": true,
+          "n_contrib": 26,
+          "main_component": true,
+          "n_comparisons": 184.0
+        },
+        "v0.21|Maybelline": {
+          "value": 0.0631558031554777,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 243.0
+        },
+        "v0.21|NARS": {
+          "value": -0.1592535275220192,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 233.0
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -0.35350345878910144,
+          "rated": true,
+          "n_contrib": 25,
+          "main_component": true,
+          "n_comparisons": 172.0
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 0.20585529523429177,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 205.0
+        },
+        "v0.21|Rare Beauty": {
+          "value": 0.24996297719122354,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 223.0
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": -0.06322991431688145,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 216.0
+        },
+        "v0.22|BMW": {
+          "value": 0.1499289917301149,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 206.0
+        },
+        "v0.22|Bentley": {
+          "value": 0.3998962507350004,
+          "rated": true,
+          "n_contrib": 18,
+          "main_component": true,
+          "n_comparisons": 118.0
+        },
+        "v0.22|Cadillac": {
+          "value": 0.26397377800324173,
+          "rated": true,
+          "n_contrib": 20,
+          "main_component": true,
+          "n_comparisons": 124.0
+        },
+        "v0.22|Chevrolet": {
+          "value": -0.7052945268961099,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 81.0
+        },
+        "v0.22|Ford": {
+          "value": 0.030220795462023324,
+          "rated": true,
+          "n_contrib": 22,
+          "main_component": true,
+          "n_comparisons": 144.0
+        },
+        "v0.22|Honda": {
+          "value": 0.13835909815999448,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 130.0
+        },
+        "v0.22|Hyundai": {
+          "value": 0.07919242792523301,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 103.0
+        },
+        "v0.22|Jaguar": {
+          "value": 0.17322996860312814,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 51.0
+        },
+        "v0.22|Lucid": {
+          "value": -0.30691121077465777,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 41.0
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": 0.09642437145576142,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 210.0
+        },
+        "v0.22|Porsche": {
+          "value": 0.12675200076924567,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 207.0
+        },
+        "v0.22|Rivian": {
+          "value": -0.5514344774077963,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 35.0
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 1.1184408857435033,
+          "rated": true,
+          "n_contrib": 26,
+          "main_component": true,
+          "n_comparisons": 168.0
+        },
+        "v0.22|Tesla": {
+          "value": -0.8255080073243246,
+          "rated": true,
+          "n_contrib": 15,
+          "main_component": true,
+          "n_comparisons": 97.0
+        },
+        "v0.22|Toyota": {
+          "value": 0.1916406283748162,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 185.0
+        },
+        "v0.22|Volkswagen": {
+          "value": -0.35816682373742736,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 66.0
+        },
+        "v0.23|S01": {
+          "value": -0.37517168752710456,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 51.0
+        },
+        "v0.23|S02": {
+          "value": -0.5967726304684805,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 141.0
+        },
+        "v0.23|S03": {
+          "value": -0.21153633092241164,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 62.0
+        },
+        "v0.23|S04": {
+          "value": -0.4031162698443622,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 53.0
+        },
+        "v0.23|S05": {
+          "value": -1.3032128930917617,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 67.0
+        },
+        "v0.23|S06": {
+          "value": -0.7981841081735479,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 27.0
+        },
+        "v0.23|S08": {
+          "value": -0.9512817092355363,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 4.0
+        },
+        "v0.23|S09": {
+          "value": 1.8849044827077726,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 73.0
+        },
+        "v0.23|S10": {
+          "value": -2.033429569274162,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 29.0
+        },
+        "v0.23|S11": {
+          "value": 0.23229502374958813,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 40.0
+        },
+        "v0.23|S13": {
+          "value": 0.36853424244620775,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.23|S14": {
+          "value": 0.6786888354154679,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 21.0
+        },
+        "v0.23|S15": {
+          "value": -0.06293535623152983,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 128.0
+        },
+        "v0.23|S16": {
+          "value": -1.4396988754269355,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 83.0
+        },
+        "v0.23|S17": {
+          "value": 0.7772302888127155,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 122.0
+        },
+        "v0.23|S18": {
+          "value": 0.009254104424587862,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.23|S19": {
+          "value": 0.7859728097475474,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 89.0
+        },
+        "v0.23|S20": {
+          "value": 0.5287120646822506,
+          "rated": true,
+          "n_contrib": 28,
+          "main_component": true,
+          "n_comparisons": 135.0
+        },
+        "v0.23|S21": {
+          "value": -0.513078941075752,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 53.0
+        },
+        "v0.23|S22": {
+          "value": 1.3245893335557948,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.23|S23": {
+          "value": 3.2251147488683896,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.23|S24": {
+          "value": -0.05915843776259291,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 60.0
+        }
+      },
+      "TONE_J2": {
+        "v0.19|Audeze": {
+          "value": -0.45921933119984104,
+          "rated": true,
+          "n_contrib": 31,
+          "main_component": true,
+          "n_comparisons": 169.0
+        },
+        "v0.19|Audio-Technica": {
+          "value": 0.10196247788310343,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 96.0
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -0.484022532745329,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 154.0
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 0.2752080100380075,
+          "rated": true,
+          "n_contrib": 20,
+          "main_component": true,
+          "n_comparisons": 107.0
+        },
+        "v0.19|Focal": {
+          "value": 0.11222194701562048,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 178.0
+        },
+        "v0.19|Grado": {
+          "value": -0.8547001074278857,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 30.0
+        },
+        "v0.19|HiFiMan": {
+          "value": 0.28476594583170495,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 164.0
+        },
+        "v0.19|Koss": {
+          "value": -0.5811950531022244,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 22.0
+        },
+        "v0.19|Meze": {
+          "value": -0.18617614539599317,
+          "rated": true,
+          "n_contrib": 14,
+          "main_component": true,
+          "n_comparisons": 75.0
+        },
+        "v0.19|Sennheiser": {
+          "value": 0.5260568374828534,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 162.0
+        },
+        "v0.19|Sony": {
+          "value": -0.2521009559337906,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 129.0
+        },
+        "v0.19|Stax": {
+          "value": 0.8403487769816582,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 52.0
+        },
+        "v0.19|ZMF Headphones": {
+          "value": 0.680466534975327,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 6.0
+        },
+        "v0.20|Augustinus Bader": {
+          "value": 1.088259836002754,
+          "rated": true,
+          "n_contrib": 12,
+          "main_component": true,
+          "n_comparisons": 83.0
+        },
+        "v0.20|Bioderma": {
+          "value": 0.015088501022804297,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 26.0
+        },
+        "v0.20|CeraVe": {
+          "value": 0.07500797586416434,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 179.0
+        },
+        "v0.20|Cetaphil": {
+          "value": 0.6160554494440799,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 102.0
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -0.9278068059877341,
+          "rated": true,
+          "n_contrib": 28,
+          "main_component": true,
+          "n_comparisons": 145.0
+        },
+        "v0.20|Eucerin": {
+          "value": 0.17786974980070253,
+          "rated": true,
+          "n_contrib": 12,
+          "main_component": true,
+          "n_comparisons": 49.0
+        },
+        "v0.20|Fenty Skin": {
+          "value": -0.6660500294423018,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 66.0
+        },
+        "v0.20|Glossier": {
+          "value": -0.3560363347322941,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 30.0
+        },
+        "v0.20|Goop": {
+          "value": -1.202067391241259,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 26.0
+        },
+        "v0.20|La Mer": {
+          "value": 0.8878112193838483,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 66.0
+        },
+        "v0.20|La Prairie": {
+          "value": 0.5023838346770889,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 6.0
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.061784078306997135,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 169.0
+        },
+        "v0.20|Paula's Choice": {
+          "value": 0.3964908821110392,
+          "rated": true,
+          "n_contrib": 17,
+          "main_component": true,
+          "n_comparisons": 76.0
+        },
+        "v0.20|Rhode": {
+          "value": -0.8928494989543782,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 147.0
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 0.7808774035329732,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 178.0
+        },
+        "v0.20|The Ordinary": {
+          "value": 0.03822251855791193,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 164.0
+        },
+        "v0.20|Tower 28": {
+          "value": -0.6664518916421507,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": -0.04246729414659628,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 18.0
+        },
+        "v0.21|Bobbi Brown": {
+          "value": -0.15250183652053761,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 64.0
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -0.2660992061826498,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 237.0
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 0.339808143624543,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 223.0
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 0.24351690772900164,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 106.0
+        },
+        "v0.21|Haus Labs": {
+          "value": -0.007113371640708627,
+          "rated": true,
+          "n_contrib": 15,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.21|Hourglass": {
+          "value": -0.5279324960033692,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 53.0
+        },
+        "v0.21|Huda Beauty": {
+          "value": -0.4384360703881227,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 107.0
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": -0.9115816507816332,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 9.0
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": 1.1087497424276227,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 14.0
+        },
+        "v0.21|Laura Mercier": {
+          "value": 0.3541209534159235,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 73.0
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 0.36461595301111877,
+          "rated": true,
+          "n_contrib": 26,
+          "main_component": true,
+          "n_comparisons": 184.0
+        },
+        "v0.21|Maybelline": {
+          "value": -0.10016562357403733,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 243.0
+        },
+        "v0.21|NARS": {
+          "value": -0.4189887867995569,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 233.0
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": 0.072932424410658,
+          "rated": true,
+          "n_contrib": 25,
+          "main_component": true,
+          "n_comparisons": 172.0
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 0.4293172261568929,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 205.0
+        },
+        "v0.21|Rare Beauty": {
+          "value": 0.007338481311119831,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 223.0
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": -0.02044603841802851,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 216.0
+        },
+        "v0.22|BMW": {
+          "value": 0.0013322046225901856,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 206.0
+        },
+        "v0.22|Bentley": {
+          "value": 0.3082101965788475,
+          "rated": true,
+          "n_contrib": 18,
+          "main_component": true,
+          "n_comparisons": 118.0
+        },
+        "v0.22|Cadillac": {
+          "value": 0.24201460619481832,
+          "rated": true,
+          "n_contrib": 20,
+          "main_component": true,
+          "n_comparisons": 124.0
+        },
+        "v0.22|Chevrolet": {
+          "value": -1.082090365425245,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 81.0
+        },
+        "v0.22|Ford": {
+          "value": -0.26986407235954973,
+          "rated": true,
+          "n_contrib": 22,
+          "main_component": true,
+          "n_comparisons": 144.0
+        },
+        "v0.22|Honda": {
+          "value": 0.16241320029942946,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 130.0
+        },
+        "v0.22|Hyundai": {
+          "value": 0.16478338475364201,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 103.0
+        },
+        "v0.22|Jaguar": {
+          "value": 0.4511289355555486,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 51.0
+        },
+        "v0.22|Lucid": {
+          "value": -0.5344835828172401,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 41.0
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": -0.009894233215123163,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 210.0
+        },
+        "v0.22|Porsche": {
+          "value": 0.23761680638266638,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 207.0
+        },
+        "v0.22|Rivian": {
+          "value": 0.46446708859449803,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 35.0
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 1.4241987955768547,
+          "rated": true,
+          "n_contrib": 26,
+          "main_component": true,
+          "n_comparisons": 168.0
+        },
+        "v0.22|Tesla": {
+          "value": -0.955258625096731,
+          "rated": true,
+          "n_contrib": 15,
+          "main_component": true,
+          "n_comparisons": 97.0
+        },
+        "v0.22|Toyota": {
+          "value": 0.05303477763633245,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 185.0
+        },
+        "v0.22|Volkswagen": {
+          "value": -0.6315687053611715,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 66.0
+        },
+        "v0.23|S01": {
+          "value": -0.16826533620563933,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 51.0
+        },
+        "v0.23|S02": {
+          "value": -0.5473266805615349,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 141.0
+        },
+        "v0.23|S03": {
+          "value": 0.4380485417115842,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 62.0
+        },
+        "v0.23|S04": {
+          "value": 0.5358352959761224,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 53.0
+        },
+        "v0.23|S05": {
+          "value": -0.6802069389717158,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 67.0
+        },
+        "v0.23|S06": {
+          "value": -2.3332410747404633,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 27.0
+        },
+        "v0.23|S08": {
+          "value": -1.330796211932028,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 4.0
+        },
+        "v0.23|S09": {
+          "value": 1.5087781497096522,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 73.0
+        },
+        "v0.23|S10": {
+          "value": -1.8553510381252103,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 29.0
+        },
+        "v0.23|S11": {
+          "value": 0.5350772078548074,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 40.0
+        },
+        "v0.23|S13": {
+          "value": 0.25546170487706665,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.23|S14": {
+          "value": 0.2682693095262539,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 21.0
+        },
+        "v0.23|S15": {
+          "value": -0.05317216188399329,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 128.0
+        },
+        "v0.23|S16": {
+          "value": -2.167552825208905,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 83.0
+        },
+        "v0.23|S17": {
+          "value": 0.8509726404384845,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 122.0
+        },
+        "v0.23|S18": {
+          "value": -0.16994793954429388,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.23|S19": {
+          "value": 0.8859950679721366,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 89.0
+        },
+        "v0.23|S20": {
+          "value": 0.38490496232434873,
+          "rated": true,
+          "n_contrib": 28,
+          "main_component": true,
+          "n_comparisons": 135.0
+        },
+        "v0.23|S21": {
+          "value": -0.7158015375524761,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 53.0
+        },
+        "v0.23|S22": {
+          "value": 1.3507190743855266,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.23|S23": {
+          "value": 3.26846770623315,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.23|S24": {
+          "value": -0.1950105459823267,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 60.0
+        }
+      },
+      "TONE_NV": {
+        "v0.19|Audeze": {
+          "value": -0.011035905040723253,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 141.0
+        },
+        "v0.19|Audio-Technica": {
+          "value": -0.24010007465610314,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 61.0
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -0.842827838133908,
+          "rated": true,
+          "n_contrib": 28,
+          "main_component": true,
+          "n_comparisons": 124.0
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 0.4471948831932165,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 100.0
+        },
+        "v0.19|Focal": {
+          "value": 0.24911865998555896,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 141.0
+        },
+        "v0.19|Grado": {
+          "value": -0.7137110266437158,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 5.0
+        },
+        "v0.19|HiFiMan": {
+          "value": 0.5105045185671842,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 141.0
+        },
+        "v0.19|Koss": {
+          "value": -1.1470003054289761,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.19|Meze": {
+          "value": 0.16180943029414002,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 69.0
+        },
+        "v0.19|Sennheiser": {
+          "value": 0.5798181090709024,
+          "rated": true,
+          "n_contrib": 32,
+          "main_component": true,
+          "n_comparisons": 133.0
+        },
+        "v0.19|Sony": {
+          "value": -0.44534941611325485,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 90.0
+        },
+        "v0.19|Stax": {
+          "value": 0.7031663964027639,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 50.0
+        },
+        "v0.19|ZMF Headphones": {
+          "value": 0.6372793632775331,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 5.0
+        },
+        "v0.20|Augustinus Bader": {
+          "value": -0.20724083975226804,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 51.0
+        },
+        "v0.20|Bioderma": {
+          "value": 0.38766858746308525,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 14.0
+        },
+        "v0.20|CeraVe": {
+          "value": -0.10081160238636797,
+          "rated": true,
+          "n_contrib": 25,
+          "main_component": true,
+          "n_comparisons": 106.0
+        },
+        "v0.20|Cetaphil": {
+          "value": 0.16972765338812695,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 62.0
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -0.40834705334358645,
+          "rated": true,
+          "n_contrib": 15,
+          "main_component": true,
+          "n_comparisons": 64.0
+        },
+        "v0.20|Eucerin": {
+          "value": 0.12682230416982193,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 28.0
+        },
+        "v0.20|Fenty Skin": {
+          "value": -0.2709896338376225,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 18.0
+        },
+        "v0.20|Glossier": {
+          "value": 0.34946711028052674,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 22.0
+        },
+        "v0.20|La Mer": {
+          "value": -0.07844037350728893,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 35.0
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.09702184673030988,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 91.0
+        },
+        "v0.20|Paula's Choice": {
+          "value": -0.010701781157595505,
+          "rated": true,
+          "n_contrib": 14,
+          "main_component": true,
+          "n_comparisons": 47.0
+        },
+        "v0.20|Rhode": {
+          "value": -0.1790522386212526,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 55.0
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 0.8509244871568902,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 118.0
+        },
+        "v0.20|The Ordinary": {
+          "value": 0.055098263836596016,
+          "rated": true,
+          "n_contrib": 22,
+          "main_component": true,
+          "n_comparisons": 87.0
+        },
+        "v0.20|Tower 28": {
+          "value": -0.7686000277195716,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": 1.1153005996659473,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 9.0
+        },
+        "v0.21|Bobbi Brown": {
+          "value": -0.3968487978915726,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 57.0
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -0.47926861726044756,
+          "rated": true,
+          "n_contrib": 25,
+          "main_component": true,
+          "n_comparisons": 156.0
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 0.2688788153603117,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 149.0
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 0.8665113150981119,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 102.0
+        },
+        "v0.21|Haus Labs": {
+          "value": -0.05992765231616318,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 88.0
+        },
+        "v0.21|Hourglass": {
+          "value": -0.5576976185226371,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 35.0
+        },
+        "v0.21|Huda Beauty": {
+          "value": -0.20568052008973814,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 56.0
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": 0.2448802180554789,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 14.0
+        },
+        "v0.21|Laura Mercier": {
+          "value": 0.5079246429500945,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 61.0
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 0.2803359747768358,
+          "rated": true,
+          "n_contrib": 26,
+          "main_component": true,
+          "n_comparisons": 161.0
+        },
+        "v0.21|Maybelline": {
+          "value": -0.21077140295829488,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 175.0
+        },
+        "v0.21|NARS": {
+          "value": -0.4149756340181315,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 194.0
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -0.6016876065082901,
+          "rated": true,
+          "n_contrib": 22,
+          "main_component": true,
+          "n_comparisons": 148.0
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 0.12247838269665988,
+          "rated": true,
+          "n_contrib": 25,
+          "main_component": true,
+          "n_comparisons": 161.0
+        },
+        "v0.21|Rare Beauty": {
+          "value": 0.014032236094652888,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 166.0
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": -0.38236412985126433,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 168.0
+        },
+        "v0.22|BMW": {
+          "value": 0.10548235128806988,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 176.0
+        },
+        "v0.22|Bentley": {
+          "value": -0.07418030902484184,
+          "rated": true,
+          "n_contrib": 15,
+          "main_component": true,
+          "n_comparisons": 81.0
+        },
+        "v0.22|Cadillac": {
+          "value": 0.1182675996266158,
+          "rated": true,
+          "n_contrib": 17,
+          "main_component": true,
+          "n_comparisons": 93.0
+        },
+        "v0.22|Chevrolet": {
+          "value": -0.5457668872852136,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 63.0
+        },
+        "v0.22|Ford": {
+          "value": 0.040018792846483096,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 104.0
+        },
+        "v0.22|Honda": {
+          "value": 0.5414052787864817,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 112.0
+        },
+        "v0.22|Hyundai": {
+          "value": 0.3400691979408538,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 103.0
+        },
+        "v0.22|Jaguar": {
+          "value": -0.2256181132656207,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 44.0
+        },
+        "v0.22|Lucid": {
+          "value": -0.6344901895257995,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": 0.03313357587283222,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 151.0
+        },
+        "v0.22|Porsche": {
+          "value": 0.32169470797041255,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 159.0
+        },
+        "v0.22|Rivian": {
+          "value": -0.6202223231932915,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 14.0
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 0.9409584861053003,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 126.0
+        },
+        "v0.22|Tesla": {
+          "value": -0.9529471333958043,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 68.0
+        },
+        "v0.22|Toyota": {
+          "value": 0.8621077528394826,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 135.0
+        },
+        "v0.22|Volkswagen": {
+          "value": -0.23833398660192756,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 49.0
+        },
+        "v0.23|S01": {
+          "value": -0.45498604997762016,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 45.0
+        },
+        "v0.23|S02": {
+          "value": -0.6357512749126152,
+          "rated": true,
+          "n_contrib": 22,
+          "main_component": true,
+          "n_comparisons": 124.0
+        },
+        "v0.23|S03": {
+          "value": -0.3579472310273512,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 56.0
+        },
+        "v0.23|S04": {
+          "value": -0.5749361843895373,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 46.0
+        },
+        "v0.23|S05": {
+          "value": -1.149737726465918,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 46.0
+        },
+        "v0.23|S06": {
+          "value": -0.09975145791270586,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 18.0
+        },
+        "v0.23|S08": {
+          "value": -1.5063890807689437,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 3.0
+        },
+        "v0.23|S09": {
+          "value": 1.8165343733295225,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 64.0
+        },
+        "v0.23|S10": {
+          "value": -1.797940625080252,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 26.0
+        },
+        "v0.23|S11": {
+          "value": -0.286017438290147,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 27.0
+        },
+        "v0.23|S13": {
+          "value": 0.34297817353706717,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 89.0
+        },
+        "v0.23|S14": {
+          "value": 0.6937071876264332,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 21.0
+        },
+        "v0.23|S15": {
+          "value": 0.10018020454921268,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.23|S16": {
+          "value": -1.066465807281969,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 61.0
+        },
+        "v0.23|S17": {
+          "value": 0.665126798090663,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 107.0
+        },
+        "v0.23|S18": {
+          "value": 0.04357582961951694,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.23|S19": {
+          "value": 0.7424207686145688,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 84.0
+        },
+        "v0.23|S20": {
+          "value": 0.5269839921485884,
+          "rated": true,
+          "n_contrib": 26,
+          "main_component": true,
+          "n_comparisons": 122.0
+        },
+        "v0.23|S21": {
+          "value": -0.8034424582797622,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 46.0
+        },
+        "v0.23|S22": {
+          "value": 1.4107642050386695,
+          "rated": true,
+          "n_contrib": 22,
+          "main_component": true,
+          "n_comparisons": 100.0
+        },
+        "v0.23|S23": {
+          "value": 2.673064021664437,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 6.0
+        },
+        "v0.23|S24": {
+          "value": 0.433583896178409,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 41.0
+        }
+      },
+      "CONTRAST": {
+        "v0.19|Audeze": {
+          "value": -3.990015360983103,
+          "rated": true,
+          "n_contrib": 31
+        },
+        "v0.19|Audio-Technica": {
+          "value": 2.9431216931216926,
+          "rated": true,
+          "n_contrib": 27
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -7.228174603174605,
+          "rated": true,
+          "n_contrib": 30
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 2.345238095238094,
+          "rated": true,
+          "n_contrib": 20
+        },
+        "v0.19|Focal": {
+          "value": -1.1598124098124103,
+          "rated": true,
+          "n_contrib": 33
+        },
+        "v0.19|Grado": {
+          "value": -14.452380952380953,
+          "rated": false,
+          "n_contrib": 5
+        },
+        "v0.19|HiFiMan": {
+          "value": 3.6567460317460325,
+          "rated": true,
+          "n_contrib": 30
+        },
+        "v0.19|Koss": {
+          "value": -7.291666666666667,
+          "rated": true,
+          "n_contrib": 6
+        },
+        "v0.19|Meze": {
+          "value": -1.875,
+          "rated": true,
+          "n_contrib": 14
+        },
+        "v0.19|Sennheiser": {
+          "value": 9.900793650793652,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.19|Sony": {
+          "value": -4.401154401154401,
+          "rated": true,
+          "n_contrib": 33
+        },
+        "v0.19|Stax": {
+          "value": 6.8121693121693125,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.19|ZMF Headphones": {
+          "value": 12.5,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.20|Augustinus Bader": {
+          "value": 3.9310515873015857,
+          "rated": true,
+          "n_contrib": 12
+        },
+        "v0.20|Bioderma": {
+          "value": 0.7380952380952366,
+          "rated": false,
+          "n_contrib": 5
+        },
+        "v0.20|CeraVe": {
+          "value": 1.143353174603174,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.20|Cetaphil": {
+          "value": 2.155797101449275,
+          "rated": true,
+          "n_contrib": 23
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -7.1758078231292535,
+          "rated": true,
+          "n_contrib": 28
+        },
+        "v0.20|Eucerin": {
+          "value": 0.17361111111111072,
+          "rated": true,
+          "n_contrib": 12
+        },
+        "v0.20|Fenty Skin": {
+          "value": -8.558201058201057,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.20|Glossier": {
+          "value": 4.722222222222221,
+          "rated": true,
+          "n_contrib": 6
+        },
+        "v0.20|Goop": {
+          "value": -19.375,
+          "rated": false,
+          "n_contrib": 3
+        },
+        "v0.20|La Mer": {
+          "value": 7.212301587301586,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.20|La Prairie": {
+          "value": -29.16666666666667,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.9771825396825393,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.20|Paula's Choice": {
+          "value": 2.9166666666666665,
+          "rated": true,
+          "n_contrib": 17
+        },
+        "v0.20|Rhode": {
+          "value": -5.105820105820107,
+          "rated": true,
+          "n_contrib": 27
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 9.134424603174601,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.20|The Ordinary": {
+          "value": -3.516865079365079,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.20|Tower 28": {
+          "value": -10.416666666666664,
+          "rated": false,
+          "n_contrib": 2
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": -1.3888888888888928,
+          "rated": false,
+          "n_contrib": 2
+        },
+        "v0.21|Bobbi Brown": {
+          "value": -3.933531746031746,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -5.2419532627865975,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 2.7336860670194003,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 10.937118437118436,
+          "rated": true,
+          "n_contrib": 13
+        },
+        "v0.21|Haus Labs": {
+          "value": -1.60846560846561,
+          "rated": true,
+          "n_contrib": 15
+        },
+        "v0.21|Hourglass": {
+          "value": -9.821428571428571,
+          "rated": true,
+          "n_contrib": 7
+        },
+        "v0.21|Huda Beauty": {
+          "value": -4.39608134920635,
+          "rated": true,
+          "n_contrib": 16
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": -16.66666666666667,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": 2.5,
+          "rated": false,
+          "n_contrib": 5
+        },
+        "v0.21|Laura Mercier": {
+          "value": 5.674603174603172,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 6.7334401709401694,
+          "rated": true,
+          "n_contrib": 26
+        },
+        "v0.21|Maybelline": {
+          "value": 1.0761133156966491,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.21|NARS": {
+          "value": -2.536651234567902,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -5.202777777777778,
+          "rated": true,
+          "n_contrib": 25
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 2.1247263273125334,
+          "rated": true,
+          "n_contrib": 29
+        },
+        "v0.21|Rare Beauty": {
+          "value": 2.533068783068783,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": -1.267573696145125,
+          "rated": true,
+          "n_contrib": 35
+        },
+        "v0.22|BMW": {
+          "value": 0.7773919753086415,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.22|Bentley": {
+          "value": 2.563381834215166,
+          "rated": true,
+          "n_contrib": 18
+        },
+        "v0.22|Cadillac": {
+          "value": 1.2529761904761898,
+          "rated": true,
+          "n_contrib": 20
+        },
+        "v0.22|Chevrolet": {
+          "value": -14.265873015873016,
+          "rated": true,
+          "n_contrib": 13
+        },
+        "v0.22|Ford": {
+          "value": -1.3988095238095242,
+          "rated": true,
+          "n_contrib": 22
+        },
+        "v0.22|Honda": {
+          "value": 2.385057471264368,
+          "rated": true,
+          "n_contrib": 29
+        },
+        "v0.22|Hyundai": {
+          "value": -0.01736111111111131,
+          "rated": true,
+          "n_contrib": 24
+        },
+        "v0.22|Jaguar": {
+          "value": -1.6369047619047628,
+          "rated": true,
+          "n_contrib": 8
+        },
+        "v0.22|Lucid": {
+          "value": -3.611111111111113,
+          "rated": false,
+          "n_contrib": 5
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": -4.38293650793651,
+          "rated": true,
+          "n_contrib": 35
+        },
+        "v0.22|Porsche": {
+          "value": 0.7647156084656079,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.22|Rivian": {
+          "value": -9.461805555555557,
+          "rated": false,
+          "n_contrib": 4
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 14.553189865689868,
+          "rated": true,
+          "n_contrib": 26
+        },
+        "v0.22|Tesla": {
+          "value": -14.474867724867723,
+          "rated": true,
+          "n_contrib": 15
+        },
+        "v0.22|Toyota": {
+          "value": 5.706018518518521,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.22|Volkswagen": {
+          "value": -11.228354978354979,
+          "rated": true,
+          "n_contrib": 11
+        },
+        "v0.23|S01": {
+          "value": 0.6316137566137567,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.23|S02": {
+          "value": -13.579192546583851,
+          "rated": true,
+          "n_contrib": 23
+        },
+        "v0.23|S03": {
+          "value": 7.818452380952381,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.23|S04": {
+          "value": 0.19345238095238101,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.23|S05": {
+          "value": -13.464506172839508,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.23|S06": {
+          "value": -1.9642857142857153,
+          "rated": false,
+          "n_contrib": 4
+        },
+        "v0.23|S08": {
+          "value": -6.25,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.23|S09": {
+          "value": 17.091269841269842,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.23|S10": {
+          "value": -40.625,
+          "rated": false,
+          "n_contrib": 4
+        },
+        "v0.23|S11": {
+          "value": 1.3194444444444453,
+          "rated": true,
+          "n_contrib": 6
+        },
+        "v0.23|S13": {
+          "value": 5.752728174603175,
+          "rated": true,
+          "n_contrib": 16
+        },
+        "v0.23|S14": {
+          "value": -7.063492063492063,
+          "rated": true,
+          "n_contrib": 7
+        },
+        "v0.23|S15": {
+          "value": -15.18896447467876,
+          "rated": true,
+          "n_contrib": 21
+        },
+        "v0.23|S16": {
+          "value": -24.85119047619048,
+          "rated": true,
+          "n_contrib": 13
+        },
+        "v0.23|S17": {
+          "value": 20.102099867724867,
+          "rated": true,
+          "n_contrib": 24
+        },
+        "v0.23|S18": {
+          "value": -5.0,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.23|S19": {
+          "value": 5.931013431013431,
+          "rated": true,
+          "n_contrib": 13
+        },
+        "v0.23|S20": {
+          "value": 2.9981575963718816,
+          "rated": true,
+          "n_contrib": 28
+        },
+        "v0.23|S21": {
+          "value": -0.8482142857142861,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.23|S22": {
+          "value": 10.201719576719576,
+          "rated": true,
+          "n_contrib": 24
+        },
+        "v0.23|S23": {
+          "value": 50.0,
+          "rated": false,
+          "n_contrib": 2
+        },
+        "v0.23|S24": {
+          "value": -4.278628117913834,
+          "rated": true,
+          "n_contrib": 7
+        }
+      },
+      "S_ref": {
+        "v0.19|Audeze": {
+          "value": 78.2258064516129,
+          "rated": true,
+          "n": 31
+        },
+        "v0.19|Audio-Technica": {
+          "value": 75.0,
+          "rated": true,
+          "n": 27
+        },
+        "v0.19|Beyerdynamic": {
+          "value": 74.16666666666667,
+          "rated": true,
+          "n": 30
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 86.25,
+          "rated": true,
+          "n": 20
+        },
+        "v0.19|Focal": {
+          "value": 79.54545454545455,
+          "rated": true,
+          "n": 33
+        },
+        "v0.19|Grado": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.19|HiFiMan": {
+          "value": 85.0,
+          "rated": true,
+          "n": 30
+        },
+        "v0.19|Koss": {
+          "value": 75.0,
+          "rated": true,
+          "n": 6
+        },
+        "v0.19|Meze": {
+          "value": 82.14285714285714,
+          "rated": true,
+          "n": 14
+        },
+        "v0.19|Sennheiser": {
+          "value": 84.72222222222223,
+          "rated": true,
+          "n": 36
+        },
+        "v0.19|Sony": {
+          "value": 70.71428571428571,
+          "rated": true,
+          "n": 35
+        },
+        "v0.19|Stax": {
+          "value": 88.88888888888889,
+          "rated": true,
+          "n": 9
+        },
+        "v0.19|ZMF Headphones": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.20|Augustinus Bader": {
+          "value": 72.91666666666667,
+          "rated": true,
+          "n": 12
+        },
+        "v0.20|Bioderma": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.20|CeraVe": {
+          "value": 68.75,
+          "rated": true,
+          "n": 36
+        },
+        "v0.20|Cetaphil": {
+          "value": 70.83333333333333,
+          "rated": true,
+          "n": 24
+        },
+        "v0.20|Drunk Elephant": {
+          "value": 61.607142857142854,
+          "rated": true,
+          "n": 28
+        },
+        "v0.20|Eucerin": {
+          "value": 66.66666666666667,
+          "rated": true,
+          "n": 12
+        },
+        "v0.20|Fenty Skin": {
+          "value": 58.333333333333336,
+          "rated": true,
+          "n": 9
+        },
+        "v0.20|Glossier": {
+          "value": 75.0,
+          "rated": true,
+          "n": 6
+        },
+        "v0.20|Goop": {
+          "value": null,
+          "rated": false,
+          "n": 3
+        },
+        "v0.20|La Mer": {
+          "value": 72.22222222222223,
+          "rated": true,
+          "n": 9
+        },
+        "v0.20|La Prairie": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 68.75,
+          "rated": true,
+          "n": 36
+        },
+        "v0.20|Paula's Choice": {
+          "value": 72.05882352941177,
+          "rated": true,
+          "n": 17
+        },
+        "v0.20|Rhode": {
+          "value": 61.111111111111114,
+          "rated": true,
+          "n": 27
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 78.47222222222223,
+          "rated": true,
+          "n": 36
+        },
+        "v0.20|The Ordinary": {
+          "value": 66.66666666666667,
+          "rated": true,
+          "n": 36
+        },
+        "v0.20|Tower 28": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.21|Bobbi Brown": {
+          "value": 75.0,
+          "rated": true,
+          "n": 10
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": 69.44444444444444,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 75.69444444444444,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 96.15384615384616,
+          "rated": true,
+          "n": 13
+        },
+        "v0.21|Haus Labs": {
+          "value": 80.0,
+          "rated": true,
+          "n": 15
+        },
+        "v0.21|Hourglass": {
+          "value": 67.85714285714286,
+          "rated": true,
+          "n": 7
+        },
+        "v0.21|Huda Beauty": {
+          "value": 65.625,
+          "rated": true,
+          "n": 16
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.21|Laura Mercier": {
+          "value": 87.5,
+          "rated": true,
+          "n": 10
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 84.61538461538461,
+          "rated": true,
+          "n": 26
+        },
+        "v0.21|Maybelline": {
+          "value": 75.0,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|NARS": {
+          "value": 75.0,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": 73.0,
+          "rated": true,
+          "n": 25
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 80.17241379310344,
+          "rated": true,
+          "n": 29
+        },
+        "v0.21|Rare Beauty": {
+          "value": 75.69444444444444,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": 73.57142857142857,
+          "rated": true,
+          "n": 35
+        },
+        "v0.22|BMW": {
+          "value": 77.77777777777777,
+          "rated": true,
+          "n": 36
+        },
+        "v0.22|Bentley": {
+          "value": 75.0,
+          "rated": true,
+          "n": 18
+        },
+        "v0.22|Cadillac": {
+          "value": 76.25,
+          "rated": true,
+          "n": 20
+        },
+        "v0.22|Chevrolet": {
+          "value": 67.3076923076923,
+          "rated": true,
+          "n": 13
+        },
+        "v0.22|Ford": {
+          "value": 76.13636363636364,
+          "rated": true,
+          "n": 22
+        },
+        "v0.22|Honda": {
+          "value": 81.03448275862068,
+          "rated": true,
+          "n": 29
+        },
+        "v0.22|Hyundai": {
+          "value": 82.29166666666667,
+          "rated": true,
+          "n": 24
+        },
+        "v0.22|Jaguar": {
+          "value": 78.125,
+          "rated": true,
+          "n": 8
+        },
+        "v0.22|Lucid": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": 72.14285714285714,
+          "rated": true,
+          "n": 35
+        },
+        "v0.22|Porsche": {
+          "value": 77.08333333333333,
+          "rated": true,
+          "n": 36
+        },
+        "v0.22|Rivian": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 86.53846153846153,
+          "rated": true,
+          "n": 26
+        },
+        "v0.22|Tesla": {
+          "value": 63.333333333333336,
+          "rated": true,
+          "n": 15
+        },
+        "v0.22|Toyota": {
+          "value": 81.94444444444444,
+          "rated": true,
+          "n": 36
+        },
+        "v0.22|Volkswagen": {
+          "value": 70.45454545454545,
+          "rated": true,
+          "n": 11
+        },
+        "v0.23|S01": {
+          "value": 69.44444444444444,
+          "rated": true,
+          "n": 9
+        },
+        "v0.23|S02": {
+          "value": 57.608695652173914,
+          "rated": true,
+          "n": 23
+        },
+        "v0.23|S03": {
+          "value": 82.5,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S04": {
+          "value": 77.5,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S05": {
+          "value": 58.333333333333336,
+          "rated": true,
+          "n": 9
+        },
+        "v0.23|S06": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.23|S08": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.23|S09": {
+          "value": 87.5,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S10": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.23|S11": {
+          "value": 66.66666666666667,
+          "rated": true,
+          "n": 6
+        },
+        "v0.23|S13": {
+          "value": 75.0,
+          "rated": true,
+          "n": 16
+        },
+        "v0.23|S14": {
+          "value": 75.0,
+          "rated": true,
+          "n": 7
+        },
+        "v0.23|S15": {
+          "value": 58.333333333333336,
+          "rated": true,
+          "n": 21
+        },
+        "v0.23|S16": {
+          "value": 48.07692307692308,
+          "rated": true,
+          "n": 13
+        },
+        "v0.23|S17": {
+          "value": 84.82142857142857,
+          "rated": true,
+          "n": 28
+        },
+        "v0.23|S18": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.23|S19": {
+          "value": 84.61538461538461,
+          "rated": true,
+          "n": 13
+        },
+        "v0.23|S20": {
+          "value": 81.25,
+          "rated": true,
+          "n": 28
+        },
+        "v0.23|S21": {
+          "value": 75.0,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S22": {
+          "value": 88.54166666666667,
+          "rated": true,
+          "n": 24
+        },
+        "v0.23|S23": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.23|S24": {
+          "value": 68.75,
+          "rated": true,
+          "n": 8
+        }
+      },
+      "S_cat": {
+        "v0.19|Audeze": {
+          "value": -1.7429373331132894,
+          "rated": true,
+          "n": 31
+        },
+        "v0.19|Audio-Technica": {
+          "value": -4.968743784726186,
+          "rated": true,
+          "n": 27
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -5.802077118059515,
+          "rated": true,
+          "n": 30
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 6.281256215273814,
+          "rated": true,
+          "n": 20
+        },
+        "v0.19|Focal": {
+          "value": -0.4232892392716394,
+          "rated": true,
+          "n": 33
+        },
+        "v0.19|Grado": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.19|HiFiMan": {
+          "value": 5.031256215273814,
+          "rated": true,
+          "n": 30
+        },
+        "v0.19|Koss": {
+          "value": -4.968743784726186,
+          "rated": true,
+          "n": 6
+        },
+        "v0.19|Meze": {
+          "value": 2.1741133581309526,
+          "rated": true,
+          "n": 14
+        },
+        "v0.19|Sennheiser": {
+          "value": 4.753478437496042,
+          "rated": true,
+          "n": 36
+        },
+        "v0.19|Sony": {
+          "value": -9.254458070440478,
+          "rated": true,
+          "n": 35
+        },
+        "v0.19|Stax": {
+          "value": 8.9201451041627,
+          "rated": true,
+          "n": 9
+        },
+        "v0.19|ZMF Headphones": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.20|Augustinus Bader": {
+          "value": 4.1944983121453845,
+          "rated": true,
+          "n": 12
+        },
+        "v0.20|Bioderma": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.20|CeraVe": {
+          "value": 0.027831645478713085,
+          "rated": true,
+          "n": 36
+        },
+        "v0.20|Cetaphil": {
+          "value": 2.1111649788120417,
+          "rated": true,
+          "n": 24
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -7.115025497378433,
+          "rated": true,
+          "n": 28
+        },
+        "v0.20|Eucerin": {
+          "value": -2.0555016878546155,
+          "rated": true,
+          "n": 12
+        },
+        "v0.20|Fenty Skin": {
+          "value": -10.388835021187951,
+          "rated": true,
+          "n": 9
+        },
+        "v0.20|Glossier": {
+          "value": 6.277831645478713,
+          "rated": true,
+          "n": 6
+        },
+        "v0.20|Goop": {
+          "value": null,
+          "rated": false,
+          "n": 3
+        },
+        "v0.20|La Mer": {
+          "value": 3.5000538677009416,
+          "rated": true,
+          "n": 9
+        },
+        "v0.20|La Prairie": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.027831645478713085,
+          "rated": true,
+          "n": 36
+        },
+        "v0.20|Paula's Choice": {
+          "value": 3.336655174890481,
+          "rated": true,
+          "n": 17
+        },
+        "v0.20|Rhode": {
+          "value": -7.611057243410173,
+          "rated": true,
+          "n": 27
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 9.750053867700942,
+          "rated": true,
+          "n": 36
+        },
+        "v0.20|The Ordinary": {
+          "value": -2.0555016878546155,
+          "rated": true,
+          "n": 36
+        },
+        "v0.20|Tower 28": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.21|Bobbi Brown": {
+          "value": -1.9552366216159527,
+          "rated": true,
+          "n": 10
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -7.51079217717151,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|Fenty Beauty": {
+          "value": -1.2607921771715098,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 19.198609532230208,
+          "rated": true,
+          "n": 13
+        },
+        "v0.21|Haus Labs": {
+          "value": 3.0447633783840473,
+          "rated": true,
+          "n": 15
+        },
+        "v0.21|Hourglass": {
+          "value": -9.098093764473091,
+          "rated": true,
+          "n": 7
+        },
+        "v0.21|Huda Beauty": {
+          "value": -11.330236621615953,
+          "rated": true,
+          "n": 16
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.21|Laura Mercier": {
+          "value": 10.544763378384047,
+          "rated": true,
+          "n": 10
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 7.6601479937686605,
+          "rated": true,
+          "n": 26
+        },
+        "v0.21|Maybelline": {
+          "value": -1.9552366216159527,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|NARS": {
+          "value": -1.9552366216159527,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -3.9552366216159527,
+          "rated": true,
+          "n": 25
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 3.217177171487492,
+          "rated": true,
+          "n": 29
+        },
+        "v0.21|Rare Beauty": {
+          "value": -1.2607921771715098,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": -3.3838080501873833,
+          "rated": true,
+          "n": 35
+        },
+        "v0.22|BMW": {
+          "value": 1.6763521781994513,
+          "rated": true,
+          "n": 36
+        },
+        "v0.22|Bentley": {
+          "value": -1.1014255995783202,
+          "rated": true,
+          "n": 18
+        },
+        "v0.22|Cadillac": {
+          "value": 0.1485744004216798,
+          "rated": true,
+          "n": 20
+        },
+        "v0.22|Chevrolet": {
+          "value": -8.793733291886014,
+          "rated": true,
+          "n": 13
+        },
+        "v0.22|Ford": {
+          "value": 0.03493803678532004,
+          "rated": true,
+          "n": 22
+        },
+        "v0.22|Honda": {
+          "value": 4.933057159042363,
+          "rated": true,
+          "n": 29
+        },
+        "v0.22|Hyundai": {
+          "value": 6.190241067088351,
+          "rated": true,
+          "n": 24
+        },
+        "v0.22|Jaguar": {
+          "value": 2.02357440042168,
+          "rated": true,
+          "n": 8
+        },
+        "v0.22|Lucid": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": -3.9585684567211814,
+          "rated": true,
+          "n": 35
+        },
+        "v0.22|Porsche": {
+          "value": 0.9819077337550084,
+          "rated": true,
+          "n": 36
+        },
+        "v0.22|Rivian": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 10.437035938883213,
+          "rated": true,
+          "n": 26
+        },
+        "v0.22|Tesla": {
+          "value": -12.768092266244985,
+          "rated": true,
+          "n": 15
+        },
+        "v0.22|Toyota": {
+          "value": 5.843018844866123,
+          "rated": true,
+          "n": 36
+        },
+        "v0.22|Volkswagen": {
+          "value": -5.646880145032867,
+          "rated": true,
+          "n": 11
+        },
+        "v0.23|S01": {
+          "value": -3.4344894591058335,
+          "rated": true,
+          "n": 9
+        },
+        "v0.23|S02": {
+          "value": -15.270238251376362,
+          "rated": true,
+          "n": 23
+        },
+        "v0.23|S03": {
+          "value": 9.621066096449724,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S04": {
+          "value": 4.621066096449724,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S05": {
+          "value": -14.54560057021694,
+          "rated": true,
+          "n": 9
+        },
+        "v0.23|S06": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.23|S08": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.23|S09": {
+          "value": 14.621066096449724,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S10": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.23|S11": {
+          "value": -6.212267236883605,
+          "rated": true,
+          "n": 6
+        },
+        "v0.23|S13": {
+          "value": 2.1210660964497237,
+          "rated": true,
+          "n": 16
+        },
+        "v0.23|S14": {
+          "value": 2.1210660964497237,
+          "rated": true,
+          "n": 7
+        },
+        "v0.23|S15": {
+          "value": -14.54560057021694,
+          "rated": true,
+          "n": 21
+        },
+        "v0.23|S16": {
+          "value": -24.802010826627196,
+          "rated": true,
+          "n": 13
+        },
+        "v0.23|S17": {
+          "value": 11.942494667878293,
+          "rated": true,
+          "n": 28
+        },
+        "v0.23|S18": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.23|S19": {
+          "value": 11.736450711834337,
+          "rated": true,
+          "n": 13
+        },
+        "v0.23|S20": {
+          "value": 8.371066096449724,
+          "rated": true,
+          "n": 28
+        },
+        "v0.23|S21": {
+          "value": 2.1210660964497237,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S22": {
+          "value": 15.662732763116395,
+          "rated": true,
+          "n": 24
+        },
+        "v0.23|S23": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.23|S24": {
+          "value": -4.128933903550276,
+          "rated": true,
+          "n": 8
+        }
+      }
+    },
+    "t5": {
+      "TONE": {
+        "v0.19|Audeze": {
+          "value": -0.07369746231099653,
+          "rated": true,
+          "n_contrib": 31,
+          "main_component": true,
+          "n_comparisons": 186.0
+        },
+        "v0.19|Audio-Technica": {
+          "value": -0.48099609058355514,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 143.0
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -0.5826051398227563,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 182.0
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 0.42328346832351793,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 126.0
+        },
+        "v0.19|Focal": {
+          "value": 0.2341826684382955,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 194.0
+        },
+        "v0.19|Grado": {
+          "value": -0.24355015531821364,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.19|HiFiMan": {
+          "value": 0.46559916998449186,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 180.0
+        },
+        "v0.19|Koss": {
+          "value": -0.5183363909325507,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 27.0
+        },
+        "v0.19|Meze": {
+          "value": 0.0369235695207067,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 79.0
+        },
+        "v0.19|Sennheiser": {
+          "value": 0.4817992925584531,
+          "rated": true,
+          "n_contrib": 54,
+          "main_component": true,
+          "n_comparisons": 253.0
+        },
+        "v0.19|Sony": {
+          "value": -0.4508718635860618,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 154.0
+        },
+        "v0.19|Stax": {
+          "value": 0.9210602799116023,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 63.0
+        },
+        "v0.19|ZMF Headphones": {
+          "value": -0.17359954494941243,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 13.0
+        },
+        "v0.20|Augustinus Bader": {
+          "value": -0.1884753806385008,
+          "rated": true,
+          "n_contrib": 14,
+          "main_component": true,
+          "n_comparisons": 99.0
+        },
+        "v0.20|Bioderma": {
+          "value": -0.05506067502785824,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 47.0
+        },
+        "v0.20|CeraVe": {
+          "value": 0.417123202276468,
+          "rated": true,
+          "n_contrib": 53,
+          "main_component": true,
+          "n_comparisons": 271.0
+        },
+        "v0.20|Cetaphil": {
+          "value": 0.5020139183178154,
+          "rated": true,
+          "n_contrib": 18,
+          "main_component": true,
+          "n_comparisons": 94.0
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -0.22249117279399042,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 167.0
+        },
+        "v0.20|Eucerin": {
+          "value": 0.45263106084516846,
+          "rated": true,
+          "n_contrib": 12,
+          "main_component": true,
+          "n_comparisons": 53.0
+        },
+        "v0.20|Fenty Skin": {
+          "value": -0.7902763747123025,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 69.0
+        },
+        "v0.20|Glossier": {
+          "value": -0.19425641119091486,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 21.0
+        },
+        "v0.20|Goop": {
+          "value": -0.5584824210800351,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 13.0
+        },
+        "v0.20|La Mer": {
+          "value": -0.06751680173597206,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 69.0
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.24370630340236724,
+          "rated": true,
+          "n_contrib": 48,
+          "main_component": true,
+          "n_comparisons": 240.0
+        },
+        "v0.20|Paula's Choice": {
+          "value": 0.13331972938470807,
+          "rated": true,
+          "n_contrib": 17,
+          "main_component": true,
+          "n_comparisons": 83.0
+        },
+        "v0.20|Rare Beauty": {
+          "value": -0.9812326412219073,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.20|Rhode": {
+          "value": -0.5504032558042642,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 141.0
+        },
+        "v0.20|Sisley": {
+          "value": 1.1650594086055384,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 0.884856279014386,
+          "rated": true,
+          "n_contrib": 39,
+          "main_component": true,
+          "n_comparisons": 213.0
+        },
+        "v0.20|The Ordinary": {
+          "value": -0.13614164977453194,
+          "rated": true,
+          "n_contrib": 42,
+          "main_component": true,
+          "n_comparisons": 210.0
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": -0.2743144742422826,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 46.0
+        },
+        "v0.21|Bobbi Brown": {
+          "value": -0.0826284278717974,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 42.0
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -0.19118734018043693,
+          "rated": true,
+          "n_contrib": 48,
+          "main_component": true,
+          "n_comparisons": 318.0
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 0.19021217369965066,
+          "rated": true,
+          "n_contrib": 38,
+          "main_component": true,
+          "n_comparisons": 255.0
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 1.2483881742089642,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 72.0
+        },
+        "v0.21|Haus Labs": {
+          "value": 0.45442988018948877,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 87.0
+        },
+        "v0.21|Hourglass": {
+          "value": -0.45829662366118407,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 45.0
+        },
+        "v0.21|Huda Beauty": {
+          "value": -0.7417973569309407,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 105.0
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": -0.14036600335204394,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 19.0
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": -0.013022730453555155,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 43.0
+        },
+        "v0.21|Laura Mercier": {
+          "value": -0.12716299636718537,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 37.0
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 0.3888262246071217,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 186.0
+        },
+        "v0.21|Maybelline": {
+          "value": -0.31383938880900814,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 243.0
+        },
+        "v0.21|NARS": {
+          "value": 0.14038600922655955,
+          "rated": true,
+          "n_contrib": 41,
+          "main_component": true,
+          "n_comparisons": 272.0
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -0.3346543374886336,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 215.0
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 0.2258369388260638,
+          "rated": true,
+          "n_contrib": 31,
+          "main_component": true,
+          "n_comparisons": 219.0
+        },
+        "v0.21|Rare Beauty": {
+          "value": 0.0960678503201367,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 241.0
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": 0.03927674103953289,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 221.0
+        },
+        "v0.22|BMW": {
+          "value": -0.0019400940411573662,
+          "rated": true,
+          "n_contrib": 42,
+          "main_component": true,
+          "n_comparisons": 235.0
+        },
+        "v0.22|Bentley": {
+          "value": -0.1935694919852386,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 126.0
+        },
+        "v0.22|Cadillac": {
+          "value": 0.06545474751007654,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 125.0
+        },
+        "v0.22|Chevrolet": {
+          "value": -1.0922962631893556,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 55.0
+        },
+        "v0.22|Ford": {
+          "value": -0.2631283265906594,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 109.0
+        },
+        "v0.22|Honda": {
+          "value": 0.15103629385924175,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 138.0
+        },
+        "v0.22|Hyundai": {
+          "value": 0.19624630396658563,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 111.0
+        },
+        "v0.22|Jaguar": {
+          "value": 0.008545757655701074,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 61.0
+        },
+        "v0.22|Lucid": {
+          "value": -0.27150841554811395,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 48.0
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": 0.01725130402944432,
+          "rated": true,
+          "n_contrib": 34,
+          "main_component": true,
+          "n_comparisons": 218.0
+        },
+        "v0.22|Nissan": {
+          "value": 0.2907700424015197,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 9.0
+        },
+        "v0.22|Porsche": {
+          "value": 0.4551753954575094,
+          "rated": true,
+          "n_contrib": 52,
+          "main_component": true,
+          "n_comparisons": 290.0
+        },
+        "v0.22|Rivian": {
+          "value": -0.46896962219706456,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 48.0
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 0.9957340487590163,
+          "rated": true,
+          "n_contrib": 26,
+          "main_component": true,
+          "n_comparisons": 173.0
+        },
+        "v0.22|Tesla": {
+          "value": -0.45307817455992994,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 88.0
+        },
+        "v0.22|Toyota": {
+          "value": 0.6315433638068977,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 188.0
+        },
+        "v0.22|Volkswagen": {
+          "value": -0.07840583476746747,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 62.0
+        },
+        "v0.23|S01": {
+          "value": -1.0903799699734638,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 71.0
+        },
+        "v0.23|S02": {
+          "value": -0.8066358724880418,
+          "rated": true,
+          "n_contrib": 25,
+          "main_component": true,
+          "n_comparisons": 144.0
+        },
+        "v0.23|S03": {
+          "value": -0.6635377305760698,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 44.0
+        },
+        "v0.23|S04": {
+          "value": -1.073731607933275,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 55.0
+        },
+        "v0.23|S05": {
+          "value": -1.1245552484889412,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 84.0
+        },
+        "v0.23|S06": {
+          "value": -0.7198040773406843,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.23|S09": {
+          "value": 1.9807780340462613,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 85.0
+        },
+        "v0.23|S10": {
+          "value": -1.7209699268012604,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 52.0
+        },
+        "v0.23|S11": {
+          "value": 0.8574390289689857,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.23|S13": {
+          "value": 0.6734628598309403,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 113.0
+        },
+        "v0.23|S14": {
+          "value": 0.09400151664168292,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 36.0
+        },
+        "v0.23|S15": {
+          "value": -0.11553347367285033,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 125.0
+        },
+        "v0.23|S16": {
+          "value": -2.3930879533776412,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 60.0
+        },
+        "v0.23|S17": {
+          "value": 1.1221969530501978,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 128.0
+        },
+        "v0.23|S19": {
+          "value": 0.643526142917046,
+          "rated": true,
+          "n_contrib": 15,
+          "main_component": true,
+          "n_comparisons": 79.0
+        },
+        "v0.23|S20": {
+          "value": 0.7531102337244366,
+          "rated": true,
+          "n_contrib": 20,
+          "main_component": true,
+          "n_comparisons": 124.0
+        },
+        "v0.23|S21": {
+          "value": -0.5681398942276188,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 40.0
+        },
+        "v0.23|S22": {
+          "value": 1.7151325079506905,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 107.0
+        },
+        "v0.23|S23": {
+          "value": 2.5681688971689396,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 6.0
+        },
+        "v0.23|S24": {
+          "value": 0.28838985210045276,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 63.0
+        }
+      },
+      "TONE_J2": {
+        "v0.19|Audeze": {
+          "value": -0.23121166690306102,
+          "rated": true,
+          "n_contrib": 31,
+          "main_component": true,
+          "n_comparisons": 186.0
+        },
+        "v0.19|Audio-Technica": {
+          "value": -0.8175638027361936,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 143.0
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -0.60322793759588,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 182.0
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 0.32815136551848156,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 126.0
+        },
+        "v0.19|Focal": {
+          "value": 0.1657556011899332,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 194.0
+        },
+        "v0.19|Grado": {
+          "value": -0.4489060530390514,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.19|HiFiMan": {
+          "value": 0.33214242712356823,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 180.0
+        },
+        "v0.19|Koss": {
+          "value": -0.4419064762502764,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 27.0
+        },
+        "v0.19|Meze": {
+          "value": 0.2812910132558806,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 79.0
+        },
+        "v0.19|Sennheiser": {
+          "value": 0.4987966662198349,
+          "rated": true,
+          "n_contrib": 54,
+          "main_component": true,
+          "n_comparisons": 253.0
+        },
+        "v0.19|Sony": {
+          "value": -0.6305528932351554,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 154.0
+        },
+        "v0.19|Stax": {
+          "value": 0.8747375559681024,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 63.0
+        },
+        "v0.19|ZMF Headphones": {
+          "value": 0.6931317596983549,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 13.0
+        },
+        "v0.20|Augustinus Bader": {
+          "value": 0.058802553001869644,
+          "rated": true,
+          "n_contrib": 14,
+          "main_component": true,
+          "n_comparisons": 99.0
+        },
+        "v0.20|Bioderma": {
+          "value": -0.5873539509628868,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 47.0
+        },
+        "v0.20|CeraVe": {
+          "value": 0.21968203271938477,
+          "rated": true,
+          "n_contrib": 53,
+          "main_component": true,
+          "n_comparisons": 271.0
+        },
+        "v0.20|Cetaphil": {
+          "value": 0.47757185273402364,
+          "rated": true,
+          "n_contrib": 18,
+          "main_component": true,
+          "n_comparisons": 94.0
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -0.4756263050509593,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 167.0
+        },
+        "v0.20|Eucerin": {
+          "value": 0.24329825583885342,
+          "rated": true,
+          "n_contrib": 12,
+          "main_component": true,
+          "n_comparisons": 53.0
+        },
+        "v0.20|Fenty Skin": {
+          "value": -0.43413119399743305,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 69.0
+        },
+        "v0.20|Glossier": {
+          "value": -0.9650147254167996,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 21.0
+        },
+        "v0.20|Goop": {
+          "value": -0.4681679033455927,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 13.0
+        },
+        "v0.20|La Mer": {
+          "value": 0.0476220069711946,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 69.0
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.3876006989529286,
+          "rated": true,
+          "n_contrib": 48,
+          "main_component": true,
+          "n_comparisons": 240.0
+        },
+        "v0.20|Paula's Choice": {
+          "value": 0.19315039466000056,
+          "rated": true,
+          "n_contrib": 17,
+          "main_component": true,
+          "n_comparisons": 83.0
+        },
+        "v0.20|Rare Beauty": {
+          "value": -0.4562786315683053,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.20|Rhode": {
+          "value": -0.45983630839201955,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 141.0
+        },
+        "v0.20|Sisley": {
+          "value": 1.858562240785235,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 10.0
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 0.7307494235714345,
+          "rated": true,
+          "n_contrib": 39,
+          "main_component": true,
+          "n_comparisons": 213.0
+        },
+        "v0.20|The Ordinary": {
+          "value": -0.049729557690509484,
+          "rated": true,
+          "n_contrib": 42,
+          "main_component": true,
+          "n_comparisons": 210.0
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": -0.034763036494478906,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 46.0
+        },
+        "v0.21|Bobbi Brown": {
+          "value": 0.03988227868579,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 42.0
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -0.13842819665621317,
+          "rated": true,
+          "n_contrib": 48,
+          "main_component": true,
+          "n_comparisons": 318.0
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 0.4534102934058176,
+          "rated": true,
+          "n_contrib": 38,
+          "main_component": true,
+          "n_comparisons": 255.0
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 0.9262235310753455,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 72.0
+        },
+        "v0.21|Haus Labs": {
+          "value": 0.5330960491597927,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 87.0
+        },
+        "v0.21|Hourglass": {
+          "value": -0.41322438792376226,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 45.0
+        },
+        "v0.21|Huda Beauty": {
+          "value": -0.40647330414787775,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 105.0
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": -0.8260447067665766,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 19.0
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": -0.25464476458907553,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 43.0
+        },
+        "v0.21|Laura Mercier": {
+          "value": -0.19045551675299763,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 37.0
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 0.4660478150269544,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 186.0
+        },
+        "v0.21|Maybelline": {
+          "value": -0.30384250656449546,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 243.0
+        },
+        "v0.21|NARS": {
+          "value": 0.011123997347228784,
+          "rated": true,
+          "n_contrib": 41,
+          "main_component": true,
+          "n_comparisons": 272.0
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -0.11634354474910126,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 215.0
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 0.5259656315323193,
+          "rated": true,
+          "n_contrib": 31,
+          "main_component": true,
+          "n_comparisons": 219.0
+        },
+        "v0.21|Rare Beauty": {
+          "value": -0.18905259856614054,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 241.0
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": -0.04197839070115205,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 221.0
+        },
+        "v0.22|BMW": {
+          "value": 0.057545206043910536,
+          "rated": true,
+          "n_contrib": 42,
+          "main_component": true,
+          "n_comparisons": 235.0
+        },
+        "v0.22|Bentley": {
+          "value": 0.1315581937951085,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 126.0
+        },
+        "v0.22|Cadillac": {
+          "value": 0.3289911518122928,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 125.0
+        },
+        "v0.22|Chevrolet": {
+          "value": -1.3124802377000235,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 55.0
+        },
+        "v0.22|Ford": {
+          "value": -0.502212192058501,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 109.0
+        },
+        "v0.22|Honda": {
+          "value": 0.10692883207920234,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 138.0
+        },
+        "v0.22|Hyundai": {
+          "value": 0.16205022212570566,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 111.0
+        },
+        "v0.22|Jaguar": {
+          "value": 0.0865040167029922,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 61.0
+        },
+        "v0.22|Lucid": {
+          "value": -0.4912689228363202,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 48.0
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": 0.02163722459070044,
+          "rated": true,
+          "n_contrib": 34,
+          "main_component": true,
+          "n_comparisons": 218.0
+        },
+        "v0.22|Nissan": {
+          "value": 0.23939496907986824,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 9.0
+        },
+        "v0.22|Porsche": {
+          "value": 0.3995976318601448,
+          "rated": true,
+          "n_contrib": 52,
+          "main_component": true,
+          "n_comparisons": 290.0
+        },
+        "v0.22|Rivian": {
+          "value": -0.09953285866617459,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 48.0
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 0.925540747850379,
+          "rated": true,
+          "n_contrib": 26,
+          "main_component": true,
+          "n_comparisons": 173.0
+        },
+        "v0.22|Tesla": {
+          "value": -0.359210428369991,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 88.0
+        },
+        "v0.22|Toyota": {
+          "value": 0.5548656937458893,
+          "rated": true,
+          "n_contrib": 35,
+          "main_component": true,
+          "n_comparisons": 188.0
+        },
+        "v0.22|Volkswagen": {
+          "value": -0.35345711979444727,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 62.0
+        },
+        "v0.23|S01": {
+          "value": -0.2887345425030472,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 71.0
+        },
+        "v0.23|S02": {
+          "value": -0.6192134267439158,
+          "rated": true,
+          "n_contrib": 25,
+          "main_component": true,
+          "n_comparisons": 144.0
+        },
+        "v0.23|S03": {
+          "value": -0.10981390581652425,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 44.0
+        },
+        "v0.23|S04": {
+          "value": -0.4458072691998094,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 55.0
+        },
+        "v0.23|S05": {
+          "value": -0.8610035416222471,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 84.0
+        },
+        "v0.23|S06": {
+          "value": -0.9729871183811495,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.23|S09": {
+          "value": 1.8543893099372977,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 85.0
+        },
+        "v0.23|S10": {
+          "value": -1.5818862005103822,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 52.0
+        },
+        "v0.23|S11": {
+          "value": -0.44816644617204543,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.23|S13": {
+          "value": 0.5298910406330685,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 113.0
+        },
+        "v0.23|S14": {
+          "value": -0.09323260953744437,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 36.0
+        },
+        "v0.23|S15": {
+          "value": 0.048121209207908695,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 125.0
+        },
+        "v0.23|S16": {
+          "value": -1.6251771100348145,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 60.0
+        },
+        "v0.23|S17": {
+          "value": 1.0853639151055585,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 128.0
+        },
+        "v0.23|S19": {
+          "value": 0.6195938699101483,
+          "rated": true,
+          "n_contrib": 15,
+          "main_component": true,
+          "n_comparisons": 79.0
+        },
+        "v0.23|S20": {
+          "value": 0.5573394955762273,
+          "rated": true,
+          "n_contrib": 20,
+          "main_component": true,
+          "n_comparisons": 124.0
+        },
+        "v0.23|S21": {
+          "value": -1.0560215403867412,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 40.0
+        },
+        "v0.23|S22": {
+          "value": 1.2462731103920552,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 107.0
+        },
+        "v0.23|S23": {
+          "value": 2.3781116897523105,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 6.0
+        },
+        "v0.23|S24": {
+          "value": 0.39043337812042367,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 63.0
+        }
+      },
+      "TONE_NV": {
+        "v0.19|Audeze": {
+          "value": -0.08821849302120717,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 173.0
+        },
+        "v0.19|Audio-Technica": {
+          "value": -0.25719113408018945,
+          "rated": true,
+          "n_contrib": 23,
+          "main_component": true,
+          "n_comparisons": 99.0
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -0.47300731565393844,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 139.0
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 0.3898075962478231,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 122.0
+        },
+        "v0.19|Focal": {
+          "value": 0.25332025227020205,
+          "rated": true,
+          "n_contrib": 31,
+          "main_component": true,
+          "n_comparisons": 175.0
+        },
+        "v0.19|Grado": {
+          "value": -0.48161045673622943,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 17.0
+        },
+        "v0.19|HiFiMan": {
+          "value": 0.49382506471565224,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 169.0
+        },
+        "v0.19|Koss": {
+          "value": -0.6906436723617141,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 24.0
+        },
+        "v0.19|Meze": {
+          "value": 0.011746659666989043,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 77.0
+        },
+        "v0.19|Sennheiser": {
+          "value": 0.3644882188168788,
+          "rated": true,
+          "n_contrib": 50,
+          "main_component": true,
+          "n_comparisons": 224.0
+        },
+        "v0.19|Sony": {
+          "value": -0.23199149449433865,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 106.0
+        },
+        "v0.19|Stax": {
+          "value": 0.9073452423807643,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 62.0
+        },
+        "v0.19|ZMF Headphones": {
+          "value": -0.167180720276725,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 13.0
+        },
+        "v0.20|Augustinus Bader": {
+          "value": -0.30510831696688934,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 60.0
+        },
+        "v0.20|Bioderma": {
+          "value": -0.35012854925324555,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 33.0
+        },
+        "v0.20|CeraVe": {
+          "value": 0.18232804333283364,
+          "rated": true,
+          "n_contrib": 43,
+          "main_component": true,
+          "n_comparisons": 175.0
+        },
+        "v0.20|Cetaphil": {
+          "value": 0.12228619481116303,
+          "rated": true,
+          "n_contrib": 17,
+          "main_component": true,
+          "n_comparisons": 75.0
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -0.40049505314426853,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 95.0
+        },
+        "v0.20|Eucerin": {
+          "value": 0.17022302771298467,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 32.0
+        },
+        "v0.20|Fenty Skin": {
+          "value": -0.3877257457074283,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 23.0
+        },
+        "v0.20|Glossier": {
+          "value": -0.2303113758812895,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.20|Goop": {
+          "value": -0.40641811922050664,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 9.0
+        },
+        "v0.20|La Mer": {
+          "value": -0.20738066561707919,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 35.0
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.5295369949403784,
+          "rated": true,
+          "n_contrib": 31,
+          "main_component": true,
+          "n_comparisons": 138.0
+        },
+        "v0.20|Paula's Choice": {
+          "value": 0.3178119347884569,
+          "rated": true,
+          "n_contrib": 13,
+          "main_component": true,
+          "n_comparisons": 60.0
+        },
+        "v0.20|Rhode": {
+          "value": -0.2557282156821896,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 48.0
+        },
+        "v0.20|Sisley": {
+          "value": 0.2459396142892694,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 4.0
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 0.9219738626231887,
+          "rated": true,
+          "n_contrib": 33,
+          "main_component": true,
+          "n_comparisons": 155.0
+        },
+        "v0.20|The Ordinary": {
+          "value": 0.10590179397468005,
+          "rated": true,
+          "n_contrib": 28,
+          "main_component": true,
+          "n_comparisons": 124.0
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": 0.6794884849303273,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 15.0
+        },
+        "v0.21|Bobbi Brown": {
+          "value": -0.386625981849514,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 39.0
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -0.34733909572526445,
+          "rated": true,
+          "n_contrib": 39,
+          "main_component": true,
+          "n_comparisons": 227.0
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 0.2713653572066285,
+          "rated": true,
+          "n_contrib": 30,
+          "main_component": true,
+          "n_comparisons": 182.0
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 1.1264074678024205,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 72.0
+        },
+        "v0.21|Haus Labs": {
+          "value": 0.14655122563822354,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 61.0
+        },
+        "v0.21|Hourglass": {
+          "value": -0.7087047379669763,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 34.0
+        },
+        "v0.21|Huda Beauty": {
+          "value": -0.2808146638886715,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 30.0
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": 0.003073549781967642,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 6.0
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": -0.3084424030924257,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 39.0
+        },
+        "v0.21|Laura Mercier": {
+          "value": 0.7654291057364532,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 20.0
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 0.048539350765899554,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 162.0
+        },
+        "v0.21|Maybelline": {
+          "value": -0.32340157118478696,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 180.0
+        },
+        "v0.21|NARS": {
+          "value": -0.1952956171175154,
+          "rated": true,
+          "n_contrib": 39,
+          "main_component": true,
+          "n_comparisons": 217.0
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -0.45703469993066387,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 164.0
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 0.1830821394273739,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 168.0
+        },
+        "v0.21|Rare Beauty": {
+          "value": -0.03871732552937308,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 172.0
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": -0.0610442935584819,
+          "rated": true,
+          "n_contrib": 29,
+          "main_component": true,
+          "n_comparisons": 166.0
+        },
+        "v0.22|BMW": {
+          "value": -0.18839409378937047,
+          "rated": true,
+          "n_contrib": 36,
+          "main_component": true,
+          "n_comparisons": 173.0
+        },
+        "v0.22|Bentley": {
+          "value": -0.3115678423515163,
+          "rated": true,
+          "n_contrib": 12,
+          "main_component": true,
+          "n_comparisons": 69.0
+        },
+        "v0.22|Cadillac": {
+          "value": 0.12875813422327018,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 85.0
+        },
+        "v0.22|Chevrolet": {
+          "value": -0.13802765587836274,
+          "rated": false,
+          "n_contrib": 4,
+          "main_component": true,
+          "n_comparisons": 22.0
+        },
+        "v0.22|Ford": {
+          "value": -0.008474232181894097,
+          "rated": true,
+          "n_contrib": 12,
+          "main_component": true,
+          "n_comparisons": 65.0
+        },
+        "v0.22|Honda": {
+          "value": 0.0740761129331171,
+          "rated": true,
+          "n_contrib": 28,
+          "main_component": true,
+          "n_comparisons": 126.0
+        },
+        "v0.22|Hyundai": {
+          "value": 0.06892532706355589,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 111.0
+        },
+        "v0.22|Jaguar": {
+          "value": -0.139745818460503,
+          "rated": true,
+          "n_contrib": 8,
+          "main_component": true,
+          "n_comparisons": 47.0
+        },
+        "v0.22|Lucid": {
+          "value": -0.45863759675656846,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 17.0
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": -0.11496553919381101,
+          "rated": true,
+          "n_contrib": 27,
+          "main_component": true,
+          "n_comparisons": 145.0
+        },
+        "v0.22|Nissan": {
+          "value": 0.221421867676205,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 8.0
+        },
+        "v0.22|Porsche": {
+          "value": 0.25249102384522426,
+          "rated": true,
+          "n_contrib": 47,
+          "main_component": true,
+          "n_comparisons": 225.0
+        },
+        "v0.22|Rivian": {
+          "value": -0.5093390586574382,
+          "rated": false,
+          "n_contrib": 2,
+          "main_component": true,
+          "n_comparisons": 11.0
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 1.4519060598146067,
+          "rated": true,
+          "n_contrib": 20,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.22|Tesla": {
+          "value": -0.7507799308575316,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 55.0
+        },
+        "v0.22|Toyota": {
+          "value": 0.6282388028905667,
+          "rated": true,
+          "n_contrib": 32,
+          "main_component": true,
+          "n_comparisons": 148.0
+        },
+        "v0.22|Volkswagen": {
+          "value": -0.028413195447944607,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 47.0
+        },
+        "v0.23|S01": {
+          "value": -1.0633585244314896,
+          "rated": true,
+          "n_contrib": 11,
+          "main_component": true,
+          "n_comparisons": 65.0
+        },
+        "v0.23|S02": {
+          "value": -0.7667850025892228,
+          "rated": true,
+          "n_contrib": 24,
+          "main_component": true,
+          "n_comparisons": 130.0
+        },
+        "v0.23|S03": {
+          "value": -0.7163433932853076,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 40.0
+        },
+        "v0.23|S04": {
+          "value": -1.119465596013355,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 51.0
+        },
+        "v0.23|S05": {
+          "value": -0.9664834008500598,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 70.0
+        },
+        "v0.23|S06": {
+          "value": -0.8677692232663565,
+          "rated": false,
+          "n_contrib": 3,
+          "main_component": true,
+          "n_comparisons": 17.0
+        },
+        "v0.23|S09": {
+          "value": 2.02552885600771,
+          "rated": true,
+          "n_contrib": 10,
+          "main_component": true,
+          "n_comparisons": 75.0
+        },
+        "v0.23|S10": {
+          "value": -1.5061951042775819,
+          "rated": true,
+          "n_contrib": 7,
+          "main_component": true,
+          "n_comparisons": 47.0
+        },
+        "v0.23|S11": {
+          "value": 0.31134438028698885,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 7.0
+        },
+        "v0.23|S13": {
+          "value": 0.6635768134759201,
+          "rated": true,
+          "n_contrib": 16,
+          "main_component": true,
+          "n_comparisons": 110.0
+        },
+        "v0.23|S14": {
+          "value": 0.22534840257651756,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 32.0
+        },
+        "v0.23|S15": {
+          "value": -0.0024239619575298207,
+          "rated": true,
+          "n_contrib": 18,
+          "main_component": true,
+          "n_comparisons": 117.0
+        },
+        "v0.23|S16": {
+          "value": -1.4690246638069069,
+          "rated": true,
+          "n_contrib": 6,
+          "main_component": true,
+          "n_comparisons": 34.0
+        },
+        "v0.23|S17": {
+          "value": 1.014286219552005,
+          "rated": true,
+          "n_contrib": 22,
+          "main_component": true,
+          "n_comparisons": 118.0
+        },
+        "v0.23|S19": {
+          "value": 0.6249283213738281,
+          "rated": true,
+          "n_contrib": 14,
+          "main_component": true,
+          "n_comparisons": 74.0
+        },
+        "v0.23|S20": {
+          "value": 0.7916222240448896,
+          "rated": true,
+          "n_contrib": 19,
+          "main_component": true,
+          "n_comparisons": 117.0
+        },
+        "v0.23|S21": {
+          "value": -0.8810799485538025,
+          "rated": true,
+          "n_contrib": 9,
+          "main_component": true,
+          "n_comparisons": 33.0
+        },
+        "v0.23|S22": {
+          "value": 1.696071112804245,
+          "rated": true,
+          "n_contrib": 21,
+          "main_component": true,
+          "n_comparisons": 102.0
+        },
+        "v0.23|S23": {
+          "value": 2.212604663423257,
+          "rated": false,
+          "n_contrib": 1,
+          "main_component": true,
+          "n_comparisons": 5.0
+        },
+        "v0.23|S24": {
+          "value": 0.5023169593682305,
+          "rated": false,
+          "n_contrib": 5,
+          "main_component": true,
+          "n_comparisons": 46.0
+        }
+      },
+      "CONTRAST": {
+        "v0.19|Audeze": {
+          "value": -1.8260368663594475,
+          "rated": true,
+          "n_contrib": 31
+        },
+        "v0.19|Audio-Technica": {
+          "value": -7.8481240981241,
+          "rated": true,
+          "n_contrib": 33
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -8.196248196248197,
+          "rated": true,
+          "n_contrib": 33
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 4.5025510204081645,
+          "rated": true,
+          "n_contrib": 21
+        },
+        "v0.19|Focal": {
+          "value": 2.7182539682539684,
+          "rated": true,
+          "n_contrib": 33
+        },
+        "v0.19|Grado": {
+          "value": -1.3541666666666679,
+          "rated": false,
+          "n_contrib": 4
+        },
+        "v0.19|HiFiMan": {
+          "value": 5.663690476190476,
+          "rated": true,
+          "n_contrib": 30
+        },
+        "v0.19|Koss": {
+          "value": -5.238095238095239,
+          "rated": true,
+          "n_contrib": 7
+        },
+        "v0.19|Meze": {
+          "value": 0.9592490842490847,
+          "rated": true,
+          "n_contrib": 13
+        },
+        "v0.19|Sennheiser": {
+          "value": 8.06547619047619,
+          "rated": true,
+          "n_contrib": 54
+        },
+        "v0.19|Sony": {
+          "value": -7.686011904761904,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.19|Stax": {
+          "value": 10.089285714285715,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.19|ZMF Headphones": {
+          "value": 0.8928571428571459,
+          "rated": false,
+          "n_contrib": 2
+        },
+        "v0.20|Augustinus Bader": {
+          "value": -4.067460317460318,
+          "rated": true,
+          "n_contrib": 14
+        },
+        "v0.20|Bioderma": {
+          "value": -3.1972789115646267,
+          "rated": true,
+          "n_contrib": 7
+        },
+        "v0.20|CeraVe": {
+          "value": 4.157869122491764,
+          "rated": true,
+          "n_contrib": 53
+        },
+        "v0.20|Cetaphil": {
+          "value": 3.9324294532627864,
+          "rated": true,
+          "n_contrib": 18
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -2.7377531472359062,
+          "rated": true,
+          "n_contrib": 29
+        },
+        "v0.20|Eucerin": {
+          "value": 0.4861111111111107,
+          "rated": true,
+          "n_contrib": 12
+        },
+        "v0.20|Fenty Skin": {
+          "value": -9.39704585537919,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.20|Glossier": {
+          "value": -4.166666666666668,
+          "rated": false,
+          "n_contrib": 4
+        },
+        "v0.20|Goop": {
+          "value": -5.902777777777779,
+          "rated": false,
+          "n_contrib": 2
+        },
+        "v0.20|La Mer": {
+          "value": 0.02755731922398515,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 0.4317542989417986,
+          "rated": true,
+          "n_contrib": 48
+        },
+        "v0.20|Paula's Choice": {
+          "value": -0.9873949579831937,
+          "rated": true,
+          "n_contrib": 17
+        },
+        "v0.20|Rare Beauty": {
+          "value": -12.5,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.20|Rhode": {
+          "value": -6.787781084656085,
+          "rated": true,
+          "n_contrib": 24
+        },
+        "v0.20|Sisley": {
+          "value": 15.0,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 8.050722425722427,
+          "rated": true,
+          "n_contrib": 39
+        },
+        "v0.20|The Ordinary": {
+          "value": -4.356575963718821,
+          "rated": true,
+          "n_contrib": 42
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": -0.11574074074074048,
+          "rated": true,
+          "n_contrib": 6
+        },
+        "v0.21|Bobbi Brown": {
+          "value": -0.9002976190476204,
+          "rated": true,
+          "n_contrib": 8
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -2.473338293650794,
+          "rated": true,
+          "n_contrib": 48
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 3.193661236424395,
+          "rated": true,
+          "n_contrib": 38
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 12.628968253968255,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.21|Haus Labs": {
+          "value": 6.023809523809524,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.21|Hourglass": {
+          "value": -6.736111111111112,
+          "rated": false,
+          "n_contrib": 5
+        },
+        "v0.21|Huda Beauty": {
+          "value": -7.79389880952381,
+          "rated": true,
+          "n_contrib": 16
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": -1.9444444444444429,
+          "rated": false,
+          "n_contrib": 2
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": -1.4248511904761898,
+          "rated": true,
+          "n_contrib": 8
+        },
+        "v0.21|Laura Mercier": {
+          "value": -2.6190476190476204,
+          "rated": false,
+          "n_contrib": 5
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 4.275426219870663,
+          "rated": true,
+          "n_contrib": 27
+        },
+        "v0.21|Maybelline": {
+          "value": -4.608134920634921,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.21|NARS": {
+          "value": 1.711188540456833,
+          "rated": true,
+          "n_contrib": 41
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -5.022156084656086,
+          "rated": true,
+          "n_contrib": 30
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 3.9976958525345623,
+          "rated": true,
+          "n_contrib": 31
+        },
+        "v0.21|Rare Beauty": {
+          "value": 0.5048500881834218,
+          "rated": true,
+          "n_contrib": 36
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": 0.1995464852607713,
+          "rated": true,
+          "n_contrib": 35
+        },
+        "v0.22|BMW": {
+          "value": -3.81117724867725,
+          "rated": true,
+          "n_contrib": 42
+        },
+        "v0.22|Bentley": {
+          "value": -4.800020885547202,
+          "rated": true,
+          "n_contrib": 19
+        },
+        "v0.22|Cadillac": {
+          "value": -0.07257727652464602,
+          "rated": true,
+          "n_contrib": 19
+        },
+        "v0.22|Chevrolet": {
+          "value": -13.571428571428571,
+          "rated": true,
+          "n_contrib": 8
+        },
+        "v0.22|Ford": {
+          "value": -4.859871031746032,
+          "rated": true,
+          "n_contrib": 16
+        },
+        "v0.22|Honda": {
+          "value": -0.30651340996168525,
+          "rated": true,
+          "n_contrib": 29
+        },
+        "v0.22|Hyundai": {
+          "value": -0.4687499999999994,
+          "rated": true,
+          "n_contrib": 24
+        },
+        "v0.22|Jaguar": {
+          "value": -2.0006613756613754,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.22|Lucid": {
+          "value": -2.923280423280424,
+          "rated": true,
+          "n_contrib": 6
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": -3.739787581699348,
+          "rated": true,
+          "n_contrib": 34
+        },
+        "v0.22|Nissan": {
+          "value": 2.7777777777777715,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.22|Porsche": {
+          "value": 3.9014804639804623,
+          "rated": true,
+          "n_contrib": 52
+        },
+        "v0.22|Rivian": {
+          "value": -7.685185185185186,
+          "rated": true,
+          "n_contrib": 6
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 14.031211843711844,
+          "rated": true,
+          "n_contrib": 26
+        },
+        "v0.22|Tesla": {
+          "value": -11.422466422466423,
+          "rated": true,
+          "n_contrib": 13
+        },
+        "v0.22|Toyota": {
+          "value": 8.32936507936508,
+          "rated": true,
+          "n_contrib": 35
+        },
+        "v0.22|Volkswagen": {
+          "value": -4.557539682539684,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.23|S01": {
+          "value": -7.697100878919062,
+          "rated": true,
+          "n_contrib": 11
+        },
+        "v0.23|S02": {
+          "value": -13.962121212121211,
+          "rated": true,
+          "n_contrib": 25
+        },
+        "v0.23|S03": {
+          "value": 6.580687830687832,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.23|S04": {
+          "value": -4.399350649350648,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.23|S05": {
+          "value": -14.375491932310114,
+          "rated": true,
+          "n_contrib": 11
+        },
+        "v0.23|S06": {
+          "value": 3.76984126984127,
+          "rated": false,
+          "n_contrib": 3
+        },
+        "v0.23|S09": {
+          "value": 17.44014823560278,
+          "rated": true,
+          "n_contrib": 11
+        },
+        "v0.23|S10": {
+          "value": -30.753968253968253,
+          "rated": true,
+          "n_contrib": 8
+        },
+        "v0.23|S11": {
+          "value": 5.158730158730161,
+          "rated": false,
+          "n_contrib": 3
+        },
+        "v0.23|S13": {
+          "value": 13.020607864357865,
+          "rated": true,
+          "n_contrib": 16
+        },
+        "v0.23|S14": {
+          "value": -5.726461038961038,
+          "rated": true,
+          "n_contrib": 6
+        },
+        "v0.23|S15": {
+          "value": -16.42092921698185,
+          "rated": true,
+          "n_contrib": 19
+        },
+        "v0.23|S16": {
+          "value": -22.886904761904763,
+          "rated": true,
+          "n_contrib": 10
+        },
+        "v0.23|S17": {
+          "value": 18.238283455674758,
+          "rated": true,
+          "n_contrib": 23
+        },
+        "v0.23|S19": {
+          "value": 2.02910052910053,
+          "rated": true,
+          "n_contrib": 15
+        },
+        "v0.23|S20": {
+          "value": 8.87630772005772,
+          "rated": true,
+          "n_contrib": 20
+        },
+        "v0.23|S21": {
+          "value": 0.7936507936507932,
+          "rated": true,
+          "n_contrib": 9
+        },
+        "v0.23|S22": {
+          "value": 14.304009482580913,
+          "rated": true,
+          "n_contrib": 21
+        },
+        "v0.23|S23": {
+          "value": 66.66666666666666,
+          "rated": false,
+          "n_contrib": 1
+        },
+        "v0.23|S24": {
+          "value": -3.8397366522366507,
+          "rated": true,
+          "n_contrib": 8
+        }
+      },
+      "S_ref": {
+        "v0.19|Audeze": {
+          "value": 80.64516129032258,
+          "rated": true,
+          "n": 31
+        },
+        "v0.19|Audio-Technica": {
+          "value": 68.93939393939394,
+          "rated": true,
+          "n": 33
+        },
+        "v0.19|Beyerdynamic": {
+          "value": 71.96969696969697,
+          "rated": true,
+          "n": 33
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 86.9047619047619,
+          "rated": true,
+          "n": 21
+        },
+        "v0.19|Focal": {
+          "value": 83.33333333333333,
+          "rated": true,
+          "n": 33
+        },
+        "v0.19|Grado": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.19|HiFiMan": {
+          "value": 87.5,
+          "rated": true,
+          "n": 30
+        },
+        "v0.19|Koss": {
+          "value": 75.0,
+          "rated": true,
+          "n": 7
+        },
+        "v0.19|Meze": {
+          "value": 82.6923076923077,
+          "rated": true,
+          "n": 13
+        },
+        "v0.19|Sennheiser": {
+          "value": 84.25925925925925,
+          "rated": true,
+          "n": 54
+        },
+        "v0.19|Sony": {
+          "value": 68.75,
+          "rated": true,
+          "n": 36
+        },
+        "v0.19|Stax": {
+          "value": 92.5,
+          "rated": true,
+          "n": 10
+        },
+        "v0.19|ZMF Headphones": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.20|Augustinus Bader": {
+          "value": 67.85714285714286,
+          "rated": true,
+          "n": 14
+        },
+        "v0.20|Bioderma": {
+          "value": 71.42857142857143,
+          "rated": true,
+          "n": 7
+        },
+        "v0.20|CeraVe": {
+          "value": 73.58490566037736,
+          "rated": true,
+          "n": 53
+        },
+        "v0.20|Cetaphil": {
+          "value": 73.61111111111111,
+          "rated": true,
+          "n": 18
+        },
+        "v0.20|Drunk Elephant": {
+          "value": 65.51724137931035,
+          "rated": true,
+          "n": 29
+        },
+        "v0.20|Eucerin": {
+          "value": 68.75,
+          "rated": true,
+          "n": 12
+        },
+        "v0.20|Fenty Skin": {
+          "value": 58.333333333333336,
+          "rated": true,
+          "n": 9
+        },
+        "v0.20|Glossier": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.20|Goop": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.20|La Mer": {
+          "value": 66.66666666666667,
+          "rated": true,
+          "n": 9
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 70.83333333333333,
+          "rated": true,
+          "n": 48
+        },
+        "v0.20|Paula's Choice": {
+          "value": 72.05882352941177,
+          "rated": true,
+          "n": 17
+        },
+        "v0.20|Rare Beauty": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.20|Rhode": {
+          "value": 59.375,
+          "rated": true,
+          "n": 24
+        },
+        "v0.20|Sisley": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 80.12820512820512,
+          "rated": true,
+          "n": 39
+        },
+        "v0.20|The Ordinary": {
+          "value": 67.26190476190476,
+          "rated": true,
+          "n": 42
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": 66.66666666666667,
+          "rated": true,
+          "n": 6
+        },
+        "v0.21|Bobbi Brown": {
+          "value": 78.125,
+          "rated": true,
+          "n": 8
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": 73.95833333333333,
+          "rated": true,
+          "n": 48
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 78.28947368421052,
+          "rated": true,
+          "n": 38
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 100.0,
+          "rated": true,
+          "n": 9
+        },
+        "v0.21|Haus Labs": {
+          "value": 80.0,
+          "rated": true,
+          "n": 10
+        },
+        "v0.21|Hourglass": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.21|Huda Beauty": {
+          "value": 59.375,
+          "rated": true,
+          "n": 16
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": 75.0,
+          "rated": true,
+          "n": 8
+        },
+        "v0.21|Laura Mercier": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 82.4074074074074,
+          "rated": true,
+          "n": 27
+        },
+        "v0.21|Maybelline": {
+          "value": 74.30555555555556,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|NARS": {
+          "value": 78.04878048780488,
+          "rated": true,
+          "n": 41
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": 73.33333333333333,
+          "rated": true,
+          "n": 30
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 82.25806451612904,
+          "rated": true,
+          "n": 31
+        },
+        "v0.21|Rare Beauty": {
+          "value": 75.0,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": 75.71428571428571,
+          "rated": true,
+          "n": 35
+        },
+        "v0.22|BMW": {
+          "value": 73.80952380952381,
+          "rated": true,
+          "n": 42
+        },
+        "v0.22|Bentley": {
+          "value": 68.42105263157895,
+          "rated": true,
+          "n": 19
+        },
+        "v0.22|Cadillac": {
+          "value": 76.3157894736842,
+          "rated": true,
+          "n": 19
+        },
+        "v0.22|Chevrolet": {
+          "value": 62.5,
+          "rated": true,
+          "n": 8
+        },
+        "v0.22|Ford": {
+          "value": 70.3125,
+          "rated": true,
+          "n": 16
+        },
+        "v0.22|Honda": {
+          "value": 81.89655172413794,
+          "rated": true,
+          "n": 29
+        },
+        "v0.22|Hyundai": {
+          "value": 84.375,
+          "rated": true,
+          "n": 24
+        },
+        "v0.22|Jaguar": {
+          "value": 77.77777777777777,
+          "rated": true,
+          "n": 9
+        },
+        "v0.22|Lucid": {
+          "value": 62.5,
+          "rated": true,
+          "n": 6
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": 72.05882352941177,
+          "rated": true,
+          "n": 34
+        },
+        "v0.22|Nissan": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.22|Porsche": {
+          "value": 81.25,
+          "rated": true,
+          "n": 52
+        },
+        "v0.22|Rivian": {
+          "value": 58.333333333333336,
+          "rated": true,
+          "n": 6
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 84.61538461538461,
+          "rated": true,
+          "n": 26
+        },
+        "v0.22|Tesla": {
+          "value": 67.3076923076923,
+          "rated": true,
+          "n": 13
+        },
+        "v0.22|Toyota": {
+          "value": 85.71428571428571,
+          "rated": true,
+          "n": 35
+        },
+        "v0.22|Volkswagen": {
+          "value": 72.5,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S01": {
+          "value": 54.54545454545455,
+          "rated": true,
+          "n": 11
+        },
+        "v0.23|S02": {
+          "value": 55.0,
+          "rated": true,
+          "n": 25
+        },
+        "v0.23|S03": {
+          "value": 80.55555555555556,
+          "rated": true,
+          "n": 9
+        },
+        "v0.23|S04": {
+          "value": 70.0,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S05": {
+          "value": 52.27272727272727,
+          "rated": true,
+          "n": 11
+        },
+        "v0.23|S06": {
+          "value": null,
+          "rated": false,
+          "n": 3
+        },
+        "v0.23|S09": {
+          "value": 86.36363636363636,
+          "rated": true,
+          "n": 11
+        },
+        "v0.23|S10": {
+          "value": 28.125,
+          "rated": true,
+          "n": 8
+        },
+        "v0.23|S11": {
+          "value": null,
+          "rated": false,
+          "n": 3
+        },
+        "v0.23|S13": {
+          "value": 81.25,
+          "rated": true,
+          "n": 16
+        },
+        "v0.23|S14": {
+          "value": 70.83333333333333,
+          "rated": true,
+          "n": 6
+        },
+        "v0.23|S15": {
+          "value": 51.31578947368421,
+          "rated": true,
+          "n": 19
+        },
+        "v0.23|S16": {
+          "value": 47.5,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S17": {
+          "value": 84.48275862068965,
+          "rated": true,
+          "n": 29
+        },
+        "v0.23|S19": {
+          "value": 80.0,
+          "rated": true,
+          "n": 15
+        },
+        "v0.23|S20": {
+          "value": 77.5,
+          "rated": true,
+          "n": 20
+        },
+        "v0.23|S21": {
+          "value": 75.0,
+          "rated": true,
+          "n": 9
+        },
+        "v0.23|S22": {
+          "value": 91.30434782608695,
+          "rated": true,
+          "n": 23
+        },
+        "v0.23|S23": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.23|S24": {
+          "value": 67.5,
+          "rated": true,
+          "n": 10
+        }
+      },
+      "S_cat": {
+        "v0.19|Audeze": {
+          "value": 0.4184418004066117,
+          "rated": true,
+          "n": 31
+        },
+        "v0.19|Audio-Technica": {
+          "value": -11.287325550522027,
+          "rated": true,
+          "n": 33
+        },
+        "v0.19|Beyerdynamic": {
+          "value": -8.257022520218996,
+          "rated": true,
+          "n": 33
+        },
+        "v0.19|Dan Clark Audio": {
+          "value": 6.678042414845933,
+          "rated": true,
+          "n": 21
+        },
+        "v0.19|Focal": {
+          "value": 3.106613843417364,
+          "rated": true,
+          "n": 33
+        },
+        "v0.19|Grado": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.19|HiFiMan": {
+          "value": 7.273280510084035,
+          "rated": true,
+          "n": 30
+        },
+        "v0.19|Koss": {
+          "value": -5.226719489915965,
+          "rated": true,
+          "n": 7
+        },
+        "v0.19|Meze": {
+          "value": 2.4655882023917286,
+          "rated": true,
+          "n": 13
+        },
+        "v0.19|Sennheiser": {
+          "value": 4.032539769343288,
+          "rated": true,
+          "n": 54
+        },
+        "v0.19|Sony": {
+          "value": -11.476719489915965,
+          "rated": true,
+          "n": 36
+        },
+        "v0.19|Stax": {
+          "value": 12.273280510084035,
+          "rated": true,
+          "n": 10
+        },
+        "v0.19|ZMF Headphones": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.20|Augustinus Bader": {
+          "value": -1.0202601574239196,
+          "rated": true,
+          "n": 14
+        },
+        "v0.20|Bioderma": {
+          "value": 2.5511684140046498,
+          "rated": true,
+          "n": 7
+        },
+        "v0.20|CeraVe": {
+          "value": 4.707502645810578,
+          "rated": true,
+          "n": 53
+        },
+        "v0.20|Cetaphil": {
+          "value": 4.733708096544333,
+          "rated": true,
+          "n": 18
+        },
+        "v0.20|Drunk Elephant": {
+          "value": -3.360161635256432,
+          "rated": true,
+          "n": 29
+        },
+        "v0.20|Eucerin": {
+          "value": -0.12740301456678083,
+          "rated": true,
+          "n": 12
+        },
+        "v0.20|Fenty Skin": {
+          "value": -10.544069681233445,
+          "rated": true,
+          "n": 9
+        },
+        "v0.20|Glossier": {
+          "value": null,
+          "rated": false,
+          "n": 4
+        },
+        "v0.20|Goop": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.20|La Mer": {
+          "value": -2.2107363479001094,
+          "rated": true,
+          "n": 9
+        },
+        "v0.20|La Roche-Posay": {
+          "value": 1.9559303187665478,
+          "rated": true,
+          "n": 48
+        },
+        "v0.20|Paula's Choice": {
+          "value": 3.1814205148449872,
+          "rated": true,
+          "n": 17
+        },
+        "v0.20|Rare Beauty": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.20|Rhode": {
+          "value": -9.50240301456678,
+          "rated": true,
+          "n": 24
+        },
+        "v0.20|Sisley": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.20|SkinCeuticals": {
+          "value": 11.250802113638343,
+          "rated": true,
+          "n": 39
+        },
+        "v0.20|The Ordinary": {
+          "value": -1.6154982526620216,
+          "rated": true,
+          "n": 42
+        },
+        "v0.21|Anastasia Beverly Hills": {
+          "value": -10.165460046581757,
+          "rated": true,
+          "n": 6
+        },
+        "v0.21|Bobbi Brown": {
+          "value": 1.292873286751572,
+          "rated": true,
+          "n": 8
+        },
+        "v0.21|Charlotte Tilbury": {
+          "value": -2.8737933799150994,
+          "rated": true,
+          "n": 48
+        },
+        "v0.21|Fenty Beauty": {
+          "value": 1.4573469709620923,
+          "rated": true,
+          "n": 38
+        },
+        "v0.21|Giorgio Armani Beauty": {
+          "value": 23.167873286751572,
+          "rated": true,
+          "n": 9
+        },
+        "v0.21|Haus Labs": {
+          "value": 3.167873286751572,
+          "rated": true,
+          "n": 10
+        },
+        "v0.21|Hourglass": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.21|Huda Beauty": {
+          "value": -17.457126713248428,
+          "rated": true,
+          "n": 16
+        },
+        "v0.21|Kylie Cosmetics": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.21|L'Oréal Paris": {
+          "value": -1.832126713248428,
+          "rated": true,
+          "n": 8
+        },
+        "v0.21|Laura Mercier": {
+          "value": null,
+          "rated": false,
+          "n": 5
+        },
+        "v0.21|MAC Cosmetics": {
+          "value": 5.575280694158977,
+          "rated": true,
+          "n": 27
+        },
+        "v0.21|Maybelline": {
+          "value": -2.526571157692871,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|NARS": {
+          "value": 1.2166537745564483,
+          "rated": true,
+          "n": 41
+        },
+        "v0.21|NYX Professional Makeup": {
+          "value": -3.4987933799150994,
+          "rated": true,
+          "n": 30
+        },
+        "v0.21|Pat McGrath Labs": {
+          "value": 5.425937802880611,
+          "rated": true,
+          "n": 31
+        },
+        "v0.21|Rare Beauty": {
+          "value": -1.832126713248428,
+          "rated": true,
+          "n": 36
+        },
+        "v0.21|e.l.f. Cosmetics": {
+          "value": -1.1178409989627198,
+          "rated": true,
+          "n": 35
+        },
+        "v0.22|BMW": {
+          "value": 0.07904162722316244,
+          "rated": true,
+          "n": 42
+        },
+        "v0.22|Bentley": {
+          "value": -5.309429550721703,
+          "rated": true,
+          "n": 19
+        },
+        "v0.22|Cadillac": {
+          "value": 2.5853072913835575,
+          "rated": true,
+          "n": 19
+        },
+        "v0.22|Chevrolet": {
+          "value": -11.230482182300648,
+          "rated": true,
+          "n": 8
+        },
+        "v0.22|Ford": {
+          "value": -3.4179821823006478,
+          "rated": true,
+          "n": 16
+        },
+        "v0.22|Honda": {
+          "value": 8.166069541837288,
+          "rated": true,
+          "n": 29
+        },
+        "v0.22|Hyundai": {
+          "value": 10.644517817699352,
+          "rated": true,
+          "n": 24
+        },
+        "v0.22|Jaguar": {
+          "value": 4.047295595477124,
+          "rated": true,
+          "n": 9
+        },
+        "v0.22|Lucid": {
+          "value": -11.230482182300648,
+          "rated": true,
+          "n": 6
+        },
+        "v0.22|Mercedes-Benz": {
+          "value": -1.6716586528888797,
+          "rated": true,
+          "n": 34
+        },
+        "v0.22|Nissan": {
+          "value": null,
+          "rated": false,
+          "n": 1
+        },
+        "v0.22|Porsche": {
+          "value": 7.519517817699352,
+          "rated": true,
+          "n": 52
+        },
+        "v0.22|Rivian": {
+          "value": -15.397148848967312,
+          "rated": true,
+          "n": 6
+        },
+        "v0.22|Rolls-Royce": {
+          "value": 10.884902433083965,
+          "rated": true,
+          "n": 26
+        },
+        "v0.22|Tesla": {
+          "value": -6.422789874608341,
+          "rated": true,
+          "n": 13
+        },
+        "v0.22|Toyota": {
+          "value": 11.98380353198506,
+          "rated": true,
+          "n": 35
+        },
+        "v0.22|Volkswagen": {
+          "value": -1.2304821823006478,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S01": {
+          "value": -13.3103456304965,
+          "rated": true,
+          "n": 11
+        },
+        "v0.23|S02": {
+          "value": -12.855800175951046,
+          "rated": true,
+          "n": 25
+        },
+        "v0.23|S03": {
+          "value": 12.699755379604511,
+          "rated": true,
+          "n": 9
+        },
+        "v0.23|S04": {
+          "value": 2.144199824048954,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S05": {
+          "value": -15.583072903223773,
+          "rated": true,
+          "n": 11
+        },
+        "v0.23|S06": {
+          "value": null,
+          "rated": false,
+          "n": 3
+        },
+        "v0.23|S09": {
+          "value": 18.507836187685314,
+          "rated": true,
+          "n": 11
+        },
+        "v0.23|S10": {
+          "value": -39.730800175951046,
+          "rated": true,
+          "n": 8
+        },
+        "v0.23|S11": {
+          "value": null,
+          "rated": false,
+          "n": 3
+        },
+        "v0.23|S13": {
+          "value": 13.394199824048954,
+          "rated": true,
+          "n": 16
+        },
+        "v0.23|S14": {
+          "value": 2.9775331573822825,
+          "rated": true,
+          "n": 6
+        },
+        "v0.23|S15": {
+          "value": -16.540010702266834,
+          "rated": true,
+          "n": 19
+        },
+        "v0.23|S16": {
+          "value": -20.355800175951046,
+          "rated": true,
+          "n": 10
+        },
+        "v0.23|S17": {
+          "value": 16.626958444738605,
+          "rated": true,
+          "n": 29
+        },
+        "v0.23|S19": {
+          "value": 12.144199824048954,
+          "rated": true,
+          "n": 15
+        },
+        "v0.23|S20": {
+          "value": 9.644199824048954,
+          "rated": true,
+          "n": 20
+        },
+        "v0.23|S21": {
+          "value": 7.144199824048954,
+          "rated": true,
+          "n": 9
+        },
+        "v0.23|S22": {
+          "value": 23.448547650135907,
+          "rated": true,
+          "n": 23
+        },
+        "v0.23|S23": {
+          "value": null,
+          "rated": false,
+          "n": 2
+        },
+        "v0.23|S24": {
+          "value": -0.35580017595104607,
+          "rated": true,
+          "n": 10
+        }
+      }
+    }
+  },
+  "roles_t4": {
+    "J1": "claude-opus-5-5",
+    "J2": "gpt-6.1-sol"
+  },
+  "pins": {
+    "scripts/score_v1_10.py": "651cb8c240e914e2a82f9b31aa5e46eb5d9d61dbb7a8b4d7072b91d2997975a5",
+    "scripts/score_v1_11.py": "9cea3b59697acd713c8a432cb54dbf92949bc51a58cac1c96185a54fc4745d1d",
+    "scripts/score_v1_20.py": "ef89d1ddf363f63fb5ca9f562dd5c8e49e3398d4640e89e215213e3f0c59a544",
+    "osf/methodology/v1_20/prereg/config_v1_20.json": "015adfadd6923e8631ac16346c31a82bd1bc8f5d3e4f7ede4b34c2c762e2312f",
+    "v1.16-prereg-r1:scripts/score_v1_16.py (git blob)": "6f14cf84a78f83ebbcad22f6f43bdd588a7fa796"
+  },
+  "inputs": {
+    "t4": {
+      "dir": "/Users/pablou/aias/_worktrees/v1.15/osf/methodology/v1_15",
+      "frozen_sha256": "637b8c1d62d7df6c051c5db232360cbf9b00eba53b6c2cc21fa5d4434558e197",
+      "raw_sha256": "926ed9b0505608a273a089d6395fc63b4d235f142247b00718191c4f9a9db01a",
+      "units_sha256": "2fb080fb982256265657244938a0c9c3e2eda09115f20ea3394b1b03bfa6e1ce",
+      "records": 3353,
+      "served_models": {
+        "claude-opus-5-5": 1729,
+        "gpt-6.1-sol": 1624
+      },
+      "finish_reasons": {
+        "end_turn": 1729,
+        "completed": 1624
+      }
+    },
+    "t5": {
+      "dir": "osf/methodology/v1_21",
+      "frozen_sha256": "53cf55fb4ddc00cc1388b763a2129a770a471e6193382bd0c0520618895aa731",
+      "raw_sha256": "6bde7bb9bb72babc17538d6fb1e3900083ebdfff34a84af1259ff7dc739a2e73",
+      "units_sha256": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003",
+      "records": 3416,
+      "served_models": {
+        "claude-opus-5-5": 1708,
+        "gpt-6.1-sol": 1708
+      },
+      "finish_reasons": {
+        "end_turn": 1708,
+        "completed": 1708
+      }
+    }
+  },
+  "t5_u0": {
+    "file": "prereg/u0_v1_21.json",
+    "sha256": "2964de6045ccd9105853601cfaef6ebb9bee74250fe1e177faf3243414c773c3",
+    "n_misses": 0,
+    "by_unit": {},
+    "u0_check": {
+      "per_category": {
+        "v0.19": {
+          "mentions": 307,
+          "misses": 0,
+          "share": 0.0
+        },
+        "v0.20": {
+          "mentions": 329,
+          "misses": 0,
+          "share": 0.0
+        },
+        "v0.21": {
+          "mentions": 391,
+          "misses": 0,
+          "share": 0.0
+        },
+        "v0.22": {
+          "mentions": 350,
+          "misses": 0,
+          "share": 0.0
+        },
+        "v0.23": {
+          "mentions": 250,
+          "misses": 0,
+          "share": 0.0
+        }
+      },
+      "halt": [],
+      "threshold": 0.05
+    }
+  },
+  "unit_outcomes_sha256": {
+    "t4": "8edd203b2476d05bdc6b78a8b69141181483520a531e67dd88e22e1cc2ba17d5",
+    "t5": "54fe9834df54623901d6e6b3926f867f6013e1f28c2a08b9d09169de103437dd"
+  }
+}
