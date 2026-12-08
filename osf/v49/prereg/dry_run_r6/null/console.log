@@ -1,0 +1,53 @@
+{
+  "parity_gates": {
+    "D-P0": {
+      "status": "PASS",
+      "pins": 7
+    },
+    "D-P1": {
+      "status": "PASS",
+      "answers_checked": 2821,
+      "mentions_reproduced": 27647,
+      "answers_differing": 0,
+      "mention_rows_in_table": 27647
+    },
+    "D-P2": {
+      "status": "PASS",
+      "calls_checked": 1380,
+      "calls_differing": 0
+    }
+  },
+  "family_discriminant": {
+    "H49_Disc_Fam": "FALSIFIED",
+    "H49_Disc_PA": "CONFIRMED",
+    "family": "FALSIFIED"
+  },
+  "persona": {
+    "H49_Persona_P": "FALSIFIED",
+    "H49_Persona_R": "FALSIFIED",
+    "H49_Tier_P": "UNDETERMINED",
+    "H49_Tier_R": "UNDETERMINED",
+    "H49_Tier_P_logit": "UNDETERMINED"
+  },
+  "gates": {
+    "G1": true,
+    "G1_discriminant": true,
+    "G1_persona": true,
+    "G1_detail": {
+      "p0_answers_by_model": {
+        "claude-fable-5-2": 160,
+        "gpt-6.2-astra": 160,
+        "gemini-4-carbon": 160
+      },
+      "p0_share_of_planned": 1.0
+    },
+    "G2": true,
+    "G3_units_with_both_values": 23,
+    "G3_fam_r_MA2": 0.85,
+    "G3_rec_r_MA2": 0.54,
+    "G3_fam": true,
+    "G3_rec": false,
+    "G5": true,
+    "G3_note": "needs >= 20 units and r_MA2 >= 0.70, per test"
+  }
+}

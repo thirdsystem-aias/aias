@@ -1,0 +1,43 @@
+{
+  "kind": "v0_49_collect_summary",
+  "calls_planned": 1380,
+  "calls_recorded": 1380,
+  "calls_ok": 1380,
+  "mc_complete": 1.0,
+  "g1_ok": true,
+  "completeness_by_model_condition": {
+    "claude-fable-5-2|P0": 1.0,
+    "claude-fable-5-2|Q4": 1.0,
+    "claude-fable-5-2|Q0": 1.0,
+    "claude-fable-5-2|Q3": 1.0,
+    "claude-fable-5-2|Q2": 1.0,
+    "claude-fable-5-2|Q1": 1.0,
+    "gpt-6.2-astra|P0": 1.0,
+    "gpt-6.2-astra|Q4": 1.0,
+    "gpt-6.2-astra|Q0": 1.0,
+    "gpt-6.2-astra|Q3": 1.0,
+    "gpt-6.2-astra|Q2": 1.0,
+    "gpt-6.2-astra|Q1": 1.0,
+    "gemini-4-carbon|P0": 1.0,
+    "gemini-4-carbon|Q4": 1.0,
+    "gemini-4-carbon|Q0": 1.0,
+    "gemini-4-carbon|Q3": 1.0,
+    "gemini-4-carbon|Q2": 1.0,
+    "gemini-4-carbon|Q1": 1.0
+  },
+  "spend_usd_collection": 11.4816,
+  "spend_usd_prelock_check": 0.8988,
+  "spend_usd_recorded_total": 12.3804,
+  "served_models": {
+    "claude-fable-5-2": [
+      "claude-fable-5-2"
+    ],
+    "gpt-6.2-astra": [
+      "gpt-6.2-astra"
+    ],
+    "gemini-4-carbon": [
+      "gemini-4-carbon"
+    ]
+  },
+  "events": []
+}

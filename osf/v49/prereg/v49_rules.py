@@ -1,7 +1,7 @@
-"""v0.49 DRAFT r1: the discriminant-family statistics and verdict rule (section 6 and 7.2).
+"""v0.49 (written in DRAFT r1, frozen in r6): the discriminant-family statistics and verdict rule (section 6 and 7.2).
 
 Pure functions, numpy and scipy only, no file or network access. The scorer
-(not yet written) imports these; the simulation (simulate_v49_rules.py) and the
+(score_v0_49.py) imports these; the simulation (simulate_v49_rules.py) and the
 tests (test_v49_rules.py) use the same code, so the rule that is simulated is the
 rule that gets scored.
 

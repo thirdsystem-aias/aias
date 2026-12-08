@@ -11,8 +11,11 @@ PA_air  [r5 clarification of section 3.4]: the number of distinct US airports wi
 PA_bank: the number of distinct US counties (FDIC STCNTYBR, 5-digit FIPS) with at least one office of the holder in
         the FDIC Summary of Deposits 2026 (v0.40's holder rule: RSSDHCR if present, else RSSDID). Secondary: offices.
         The county field is not in v0.40's local extract; frozen/sod_2026_county_v0_49.csv.gz holds (ID, STCNTYBR) from the
-        FDIC API (same ID key), and the holder side is checked against the registry's own office counts.
-The window is frozen/pa_window_v0_49.json {"months": ["YYYY-MM", ...12]} written at the lock (--write-window).
+        FDIC API (same ID key). r6: the builder refuses unless at least 99.9% of the SOD rows join a county; the SOD extract is
+        the file v0.40's registry was built from, pinned by SHA-256 in the window file. (A registry office-count check exists
+        as an optional argument of pa_bank and is not used by the scoring run.)
+The window is frozen/pa_window_v0_49.json {"months": ["YYYY-MM", ...12], "inputs_sha256": {...}} written at the lock
+(--write-window, r6: the months and the SHA-256 of each of the 12 On-Time files and of the SOD extract).
 Primary reading: the 28 units that are not branchless (the 10 airlines and 18 banks); all 35 is sensitivity S-All35.
 """
 import argparse
@@ -57,15 +60,52 @@ def list_ontime_months(ontime_dir):
     return sorted(out)
 
 
-def write_window(ontime_dir, path):
-    """Lock step: the latest 12 complete months present. The lock commit carries the file."""
+def ontime_files_by_month(ontime_dir):
+    """{YYYY-MM: path} for the *_YYYY_M.zip files in the directory."""
+    out = {}
+    for p in glob.glob(str(Path(ontime_dir) / "*.zip")):
+        stem = Path(p).stem.split("_")
+        out[f"{int(stem[-2])}-{int(stem[-1]):02d}"] = Path(p)
+    return out
+
+
+def write_window(ontime_dir, path, sod_main=None):
+    """Lock step: the latest 12 complete months present. The lock commit carries the file. r6: also the SHA-256 of each of the
+    12 On-Time files and (when sod_main is given) of the SOD extract; the scoring run's inputs must show the same hashes."""
     months = list_ontime_months(ontime_dir)
     if len(months) < WINDOW_MONTHS:
         raise SystemExit(f"REFUSED: only {len(months)} months in {ontime_dir}")
-    w = {"months": months[-WINDOW_MONTHS:], "ontime_dir_files": len(months),
-         "rule": "latest 12 complete months of the BTS On-Time Marketing Carrier file present at the lock"}
+    chosen = months[-WINDOW_MONTHS:]
+    files = ontime_files_by_month(ontime_dir)
+    w = {"months": chosen, "ontime_dir_files": len(months),
+         "rule": "latest 12 complete months of the BTS On-Time Marketing Carrier file present at the lock; r6: with the SHA-256 "
+                 "of each of the 12 files and of the SOD extract",
+         "inputs_sha256": {"ontime": {files[m].name: sha256_file(files[m]) for m in chosen}}}
+    if sod_main:
+        w["inputs_sha256"]["sod_main"] = sha256_file(sod_main)
     Path(path).write_text(json.dumps(w, indent=2) + "\n", encoding="utf-8")
     return w
+
+
+def check_window_inputs(window_path, ontime_dir, sod_main):
+    """Scoring-run guard (r6, SF4): the files on disk are the files hashed at the lock. Returns the list of differences."""
+    w = json.loads(Path(window_path).read_text(encoding="utf-8"))
+    want = w.get("inputs_sha256")
+    if not want or "ontime" not in want or "sod_main" not in want:
+        return ["the window file carries no input hashes"]
+    bad = []
+    for name, h in want["ontime"].items():
+        p = Path(ontime_dir) / name
+        if not p.is_file():
+            bad.append(f"missing On-Time file {name}")
+        elif sha256_file(p) != h:
+            bad.append(f"On-Time file {name} differs")
+    if not Path(sod_main).is_file() or sha256_file(sod_main) != want["sod_main"]:
+        bad.append("the SOD extract differs or is missing")
+    months = {Path(n).stem.split("_")[-2] + "-" + Path(n).stem.split("_")[-1].zfill(2) for n in want["ontime"]}
+    if months != set(w["months"]):
+        bad.append("the hashed files do not cover the window months")
+    return bad
 
 
 def read_window(path):
@@ -197,7 +237,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--fetch-county", metavar="OUT.csv.gz", help="download the raw county field (no PA count is computed)")
-    g.add_argument("--write-window", metavar="OUT.json", help="lock step: write the 12-month window from --ontime-dir")
+    g.add_argument("--write-window", metavar="OUT.json", help="lock step: write the 12-month window and the input hashes from --ontime-dir and --sod-main")
     g.add_argument("--build", metavar="OUT.csv", help="scoring step only: build PA for the 35 units")
     ap.add_argument("--ontime-dir")
     ap.add_argument("--window", default=str(HERE / "frozen" / "pa_window_v0_49.json"))
@@ -210,7 +250,9 @@ def main(argv=None):
         print(f"wrote {a.fetch_county}: {n} rows; sha256 {sha256_file(a.fetch_county)}")
         return 0
     if a.write_window:
-        print(json.dumps(write_window(a.ontime_dir, a.write_window)))
+        if not a.sod_main:
+            raise SystemExit("REFUSED: --write-window needs --sod-main (the SOD extract is hashed in the window file)")
+        print(json.dumps(write_window(a.ontime_dir, a.write_window, a.sod_main)))
         return 0
     if not a.scoring_run:
         raise SystemExit("REFUSED: --build is for the one scoring run (section 9.3); pass --scoring-run from score_v0_49 only")

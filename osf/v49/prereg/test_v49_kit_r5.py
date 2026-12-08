@@ -1,4 +1,4 @@
-"""Tests for the r5 kit pieces (synthetic data only; the one real input is v0.40's frozen coder in vendor/, hash-checked).
+"""Tests for the kit pieces (r5, extended in r6 for B1 to B2 and SF1 to SF4); synthetic data only; the one real input is v0.40's frozen coder in vendor/, hash-checked).
 Run from this directory:  python3 -m unittest test_v49_kit_r5   (no -I: the tests import sibling modules)."""
 import csv
 import gzip
@@ -485,8 +485,15 @@ class Acquire(unittest.TestCase):
                 ACQ.check_model_reread(write(good_reread(now, read_utc=(now - timedelta(hours=60)).isoformat())), now)
             with self.assertRaises(ACQ.Refused):                     # future timestamp
                 ACQ.check_model_reread(write(good_reread(now, read_utc=(now + timedelta(hours=2)).isoformat())), now)
-            r = good_reread(now)
+            r = good_reread(now)                                     # r6 (B1): a newer flagship is recorded, not acted on
             r["models"]["gpt-6.2-astra"]["locked_model_is_newest_ga"] = False
+            ACQ.check_model_reread(write(r), now)
+            r = good_reread(now)                                     # the field must be present and boolean
+            del r["models"]["gpt-6.2-astra"]["locked_model_is_newest_ga"]
+            with self.assertRaises(ACQ.Refused):
+                ACQ.check_model_reread(write(r), now)
+            r = good_reread(now)
+            r["models"]["gpt-6.2-astra"]["locked_model_is_newest_ga"] = "no"
             with self.assertRaises(ACQ.Refused):
                 ACQ.check_model_reread(write(r), now)
             r = good_reread(now)
@@ -599,19 +606,32 @@ class Scorer(unittest.TestCase):
         self.assertTrue(self.null["gates"]["G1"] and self.null["gates"]["G2"] and self.null["gates"]["G5"])
         self.assertEqual(self.null["gates"]["G3_units_with_both_values"], 23)        # 25 matched, Truist and Ally blank
         self.assertEqual(self.null["data"]["calls"], 1380)
+        self.assertEqual(self.null["data"]["planned_calls"], 1380)                    # r6 (B2): the denominator is the plan
+        self.assertEqual(self.null["data"]["mc_complete"], 1.0)
+        self.assertTrue(self.null["gates"]["G1_discriminant"] and self.null["gates"]["G1_persona"])
+        self.assertTrue(self.null["gates"]["G3_fam"])
+        self.assertFalse(self.null["gates"]["G3_rec"])
 
     def test_discriminant_outputs_present(self):
         d = self.null["discriminant"]
         for k in ("H49_Disc_Fam", "H49_Disc_Rec", "H49_Disc_PA", "S_All35", "S8_PA_secondary", "S9_generic_only", "S4_v40_exclusion",
-                  "S2_T3_PA", "S_COI_noTD_PA", "S_COI_noTD_Chase_AmEx_PA", "S_COI_noAA_DL_PA", "S_COI_noAA_DL_Fam", "S_Fam24"):
+                  "S2_T3_PA", "S2_T3_Fam", "S_COI_noTD_PA", "S_COI_noTD_Chase_AmEx_PA", "S_COI_noAA_DL_PA", "S_COI_noAA_DL_Fam",
+                  "S_COI_noTD_Rec", "S_COI_noTD_Chase_AmEx_Rec", "S_COI_noAA_DL_Rec", "S_Fam24"):
             self.assertIn(k, d, k)
         self.assertEqual(d["H49_Disc_PA"]["n"], 28)
         self.assertEqual(d["S_All35"]["n"], 35)
         self.assertEqual(d["H49_Disc_Fam"]["n"], 23)
         self.assertIn("0.95", d["H49_Disc_Fam"]["at_other_r"])
-        rec = d["H49_Disc_Rec"]["at_other_r"]["0.54"]                       # S-rMA2-code: below G3, so no verdict, but the number is printed
-        self.assertEqual(rec["verdict"], "UNDETERMINED")
-        self.assertIsNotNone(rec["rho_star_point"])
+        self.assertIn("0.96", d["H49_Disc_Fam"]["at_other_r"])                # S-rMA2-code for familiarity
+        rec = d["H49_Disc_Rec"]                                             # r6 (section 3.5): r_MA2 = 0.54 is primary, fails G3
+        self.assertEqual((rec["r_x"], rec["verdict"]), (0.54, "UNDETERMINED"))
+        self.assertIn("G3", rec["reason"])
+        self.assertIsNotNone(rec["rho_w_point"])
+        self.assertIsNotNone(rec["AG"])
+        for r in ("0.85", "0.75"):                                          # numbers without a verdict word
+            self.assertIsNone(rec["at_other_r"][r]["verdict"])
+            self.assertIsNotNone(rec["at_other_r"][r]["rho_star_point"])
+        self.assertEqual(d["H49_Disc_Fam"]["r_x"], 0.85)
         self.assertIn("S_v028", d["H49_Disc_Fam"])
         self.assertIn("S_v029", d["H49_Disc_PA"])
 
@@ -623,10 +643,38 @@ class Scorer(unittest.TestCase):
         self.assertEqual(d["S_COI_noAA_DL_PA"]["n"], 26)
         self.assertEqual(d["S_COI_noTD_PA"]["n"], 27)
         self.assertEqual(d["S_COI_noTD_Chase_AmEx_PA"]["n"], 26)
+        self.assertEqual(d["S_COI_noTD_Rec"]["n"], 23)                      # TD Bank has no BRAND row: the covered set is unchanged
+        self.assertEqual(d["S_COI_noTD_Chase_AmEx_Rec"]["n"], 21)
+        self.assertEqual(d["S_COI_noAA_DL_Rec"]["n"], 21)
 
-    def test_recognition_blocked_by_g3_in_this_synthetic_setup(self):
-        # r_MA2 = 0.85 >= 0.70, so the gate passes and the test has a verdict
-        self.assertIn(self.null["discriminant"]["H49_Disc_Rec"]["verdict"], ("CONFIRMED", "MARGINAL", "FALSIFIED"))
+    def test_recognition_is_undetermined_by_g3_by_design(self):
+        # r6 decision 2: r_MA2 for recognition is the code figure 0.54 < 0.70, so the verdict is UNDETERMINED whatever the data
+        for w in (self.null, self.eff):
+            self.assertEqual(w["discriminant"]["H49_Disc_Rec"]["verdict"], "UNDETERMINED")
+            self.assertEqual(w["discriminant"]["S_COI_noAA_DL_Rec"]["verdict"], "UNDETERMINED")
+
+    def test_s2_t3_bites_on_familiarity_and_not_on_pa(self):
+        d = self.null["discriminant"]
+        self.assertEqual(d["S2_T3_Fam"]["n"], 21)                           # 23 covered units, Morgan Stanley and Schwab out
+        self.assertEqual(d["S2_T3_PA"]["n"], 28)                            # all three holders are branchless: no change
+        self.assertEqual(d["S2_T3_PA"]["detail"], d["H49_Disc_PA"]["detail"])
+        s2 = self.null["sensitivities_persona"]["S2_T3"]
+        base = self.null["sensitivities_persona"]["S_COI_noTD"]
+        for b in ("P0", "Q0"):
+            self.assertLess(s2[b]["n_E"], 35)
+            self.assertIn("tier_P", s2[b])
+            self.assertEqual(base[b]["n_E"], 34)
+
+    def test_coi_sensitivities_cover_the_persona_family(self):
+        sp = self.eff["sensitivities_persona"]
+        for k in ("S_COI_noTD", "S_COI_noTD_Chase_AmEx", "S_COI_noAA_DL"):
+            for b in ("P0", "Q0"):
+                self.assertIn("T_P", sp[k][b])
+                self.assertIn("D", sp[k][b]["tier_P"])
+                self.assertIn("D", sp[k][b]["tier_R"])
+        self.assertEqual(sp["S_COI_noAA_DL"]["P0"]["n_E"], 33)
+        self.assertEqual(sp["S_COI_noAA_DL"]["P0"]["tier_P"]["n_leaders"], 5)       # 7 leaders minus American and Delta
+        self.assertEqual(sp["S_COI_noTD_Chase_AmEx"]["P0"]["tier_P"]["n_leaders"], 6)
 
     def test_persona_null_and_effect(self):
         self.assertEqual(self.null["persona"]["verdicts"]["H49_Persona_P"], "FALSIFIED")
@@ -701,6 +749,101 @@ class Scorer(unittest.TestCase):
         self.assertEqual(S.family("CONFIRMED", "MARGINAL"), "MARGINAL")
         self.assertEqual(S.family("FALSIFIED", "UNDETERMINED"), "FALSIFIED")
         self.assertEqual(S.family("CONFIRMED", "UNDETERMINED"), "UNDETERMINED")
+
+    # ---- r6, B2: gate G1 uses planned calls, and a persona-block shortfall does not touch the discriminant family
+    def _rescore(self, name, drop):
+        """Score the no-effect synthetic world again with the raw records for which drop(record) is True removed."""
+        out = self.tmp / name
+        out.mkdir()
+        world = SY.World(seed=11, persona_sd=0.0)
+        inputs, _truth = DRY.build_inputs(out, world)
+        raw = [json.loads(l) for l in (self.tmp / "null" / "acquire" / "v49_raw.jsonl").read_text().splitlines()]
+        kept = [r for r in raw if not drop(r)]
+        rawp = out / "raw.jsonl"
+        rawp.write_text("".join(json.dumps(r) + "\n" for r in kept), encoding="utf-8")
+        old = S.BRAND_SHA256
+        S.BRAND_SHA256 = S.sha256_file(inputs["brand_xlsx"])
+        try:
+            cfg = dict(inputs, raw=str(rawp), probes=str(HERE / "probes_v0_49.jsonl"), v40_raw=None, v40_mentions=None, out_dir=str(out / "scored"))
+            return S.score(cfg), len(raw) - len(kept)
+        finally:
+            S.BRAND_SHA256 = old
+
+    def test_g1_persona_shortfall_leaves_the_discriminant_family_alone(self):
+        res, n = self._rescore("g1_persona", lambda r: r["model"] == "gpt-6.2-astra" and r["cond"] == "Q3")
+        self.assertEqual(n, 60)
+        self.assertTrue(res["gates"]["G1_discriminant"])
+        self.assertFalse(res["gates"]["G1_persona"])
+        for h, t in res["persona"]["by_baseline"]["P0"].items():
+            self.assertEqual(t["verdict"], "UNDETERMINED", h)               # persona verdicts: UNDETERMINED
+        self.assertEqual(res["persona"]["verdicts"]["H49_Persona_P"], "UNDETERMINED")
+        d = res["discriminant"]
+        self.assertNotIn("gate failed", d["H49_Disc_PA"].get("reason", ""))
+        self.assertNotEqual(d["H49_Disc_PA"]["verdict"], "UNDETERMINED")
+        self.assertNotEqual(d["H49_Disc_Fam"]["verdict"], "UNDETERMINED")
+        self.assertAlmostEqual(res["data"]["mc_complete"], (1380 - 60) / 1380, places=4)   # denominator: planned calls
+
+    def test_g1_discriminant_fails_when_p0_calls_are_missing(self):
+        seen = {"n": 0}
+
+        def drop(r):
+            if r["model"] == "claude-fable-5-2" and r["cond"] == "P0" and seen["n"] < 20:
+                seen["n"] += 1
+                return True
+            return False
+        res, n = self._rescore("g1_p0", drop)
+        self.assertEqual(n, 20)
+        self.assertFalse(res["gates"]["G1_discriminant"])                   # 140 of 160 = 0.875 < 0.90 for one model
+        self.assertEqual(res["discriminant"]["H49_Disc_PA"]["verdict"], "UNDETERMINED")
+        self.assertEqual(res["discriminant"]["H49_Disc_Fam"]["verdict"], "UNDETERMINED")
+
+    def test_g1_discriminant_function(self):
+        ans = [{"model": m, "cond": "P0"} for m in S.MODELS for _ in range(160)]
+        self.assertTrue(S.g1_discriminant(ans)[0])
+        self.assertFalse(S.g1_discriminant(ans[:-10])[0])                   # 470 of 480 = 0.979 < 0.98
+        ans2 = [a for a in ans if a["model"] != "gpt-6.2-astra"] + [{"model": "gpt-6.2-astra", "cond": "P0"}] * 140
+        self.assertFalse(S.g1_discriminant(ans2)[0])                        # 140 of 160 = 0.875 < 0.90
+        self.assertTrue(S.g1_discriminant(ans + [{"model": "gpt-6.2-astra", "cond": "Q0"}] * 400)[0])   # other conditions do not count
+
+    # ---- r6, SF4: the PA inputs are pinned in the window file and checked before scoring
+    def test_window_file_hashes_inputs_and_guard_catches_a_change(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            coder = C.get_coder()
+            SY.synth_ontime(d / "ot", DRY.MONTHS, coder)
+            _t, main, cty = SY.synth_sod(d / "sod", coder)
+            win = d / "w.json"
+            w = BPA.write_window(d / "ot", win, main)
+            self.assertEqual(len(w["inputs_sha256"]["ontime"]), 12)
+            self.assertEqual(w["inputs_sha256"]["sod_main"], BPA.sha256_file(main))
+            self.assertEqual(BPA.read_window(win), DRY.MONTHS[-12:])
+            self.assertEqual(BPA.check_window_inputs(win, d / "ot", main), [])
+            victim = sorted((d / "ot").glob("*.zip"))[-1]
+            victim.write_bytes(victim.read_bytes() + b"x")
+            self.assertTrue(any("differs" in b for b in BPA.check_window_inputs(win, d / "ot", main)))
+            cfg = {"out_dir": str(d / "o"), "window": str(win), "ontime_dir": str(d / "ot"), "sod_main": str(main)}
+            anchor = d / "anchor.json"
+            anchor.write_text("{}")
+            with self.assertRaises(SystemExit):
+                S.check_run_guards(cfg, remote_tags=lambda: ["t"], anchor=anchor)
+            victim.write_bytes(victim.read_bytes()[:-1])                    # restore: the guard passes
+            S.check_run_guards(cfg, remote_tags=lambda: ["t"], anchor=anchor)
+
+    def test_window_without_hashes_is_refused_by_the_guard(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            win = d / "w.json"
+            win.write_text(json.dumps({"months": DRY.MONTHS[-12:]}))
+            self.assertTrue(BPA.check_window_inputs(win, d, d / "none.csv"))
+            anchor = d / "a.json"
+            anchor.write_text("{}")
+            with self.assertRaises(SystemExit):
+                S.check_run_guards({"out_dir": str(d / "o"), "window": str(win), "ontime_dir": str(d), "sod_main": str(d / "none.csv")},
+                                   remote_tags=lambda: ["t"], anchor=anchor)
+
+    def test_write_window_cli_needs_the_sod_extract(self):
+        with self.assertRaises(SystemExit):
+            BPA.main(["--write-window", str(self.tmp / "x.json"), "--ontime-dir", str(self.tmp)])
 
 
 class PersonaSimulation(unittest.TestCase):

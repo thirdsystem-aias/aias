@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """v0.49 acquisition runner (PRE_REGISTRATION section 5.3, 5.6, 11): 3 models x 92 prompts x 5 runs = 1,380 calls.
 
-DRAFT r5 KIT. Written, tested and dry-run in mock mode only. It has never made a real model call. `--collect` refuses
+DRAFT r6 KIT. Written, tested and dry-run in mock mode only. It has never made a real model call. `--collect` refuses
 until every guard below passes; `--mock` runs the whole path on fake providers with every socket blocked and spends nothing.
 
 Modes (exactly one):
@@ -10,8 +10,8 @@ Modes (exactly one):
 
 Guards of --collect (section 5.6, 11.2): the lock tag v0.49-prereg* is on origin; the OSF anchor record exists; t6's completion
 record exists; no other acquire_v*.py --collect runs; the UTC window is open; the model re-read record is less than 48 hours old
-and says each locked model is still the newest generally available flagship of its provider and not retired (pre-first-call
-gate); prices_read_<today>.json with every model read today; the pinned files match their SHA-256; ANTHROPIC_API_KEY,
+and shows each locked model as not retired and still listed under its id (pre-first-call gate; a newer flagship is recorded in
+the record and does not stop the collection); prices_read_<today>.json with every model read today; the pinned files match their SHA-256; ANTHROPIC_API_KEY,
 OPENAI_API_KEY and GOOGLE_API_KEY (or GEMINI_API_KEY) are present in the environment.
 
 Money: hard cap $100 for all v0.49 calls including re-sends and the $0.8988 pre-lock check; before each request (each Fable
@@ -116,8 +116,9 @@ def check_window(now, windows=WINDOWS):
 
 
 def check_model_reread(path, now, locked=MODELS):
-    """Pre-first-call gate (section 5.1): a record made within 48 hours before the first call, listing every locked model with
-    locked_model_is_newest_ga = true and retired = false."""
+    """Pre-first-call gate (section 5.1, r6): a record made within 48 hours before the first call, listing every locked model
+    with retired = false and a boolean locked_model_is_newest_ga. A newer flagship (locked_model_is_newest_ga = false) is
+    recorded and does not stop the collection: the locked model is kept unless it is retired, shut down or no longer served."""
     p = Path(path)
     if not p.is_file():
         raise Refused(f"REFUSED: model re-read record not found: {p}")
@@ -134,8 +135,8 @@ def check_model_reread(path, now, locked=MODELS):
     ms = d.get("models") or {}
     for m in locked:
         e = ms.get(m)
-        if not isinstance(e, dict) or e.get("locked_model_is_newest_ga") is not True or e.get("retired") is not False:
-            raise Refused(f"REFUSED: model re-read does not confirm {m} as the newest generally available flagship, not retired")
+        if not isinstance(e, dict) or e.get("retired") is not False or not isinstance(e.get("locked_model_is_newest_ga"), bool):
+            raise Refused(f"REFUSED: model re-read does not confirm {m} as not retired (or lacks locked_model_is_newest_ga)")
         if not str(e.get("source_url") or "").startswith("https://"):
             raise Refused(f"REFUSED: model re-read has no source_url for {m}")
     return d

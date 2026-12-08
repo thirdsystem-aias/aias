@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""v0.49 scorer (PRE_REGISTRATION sections 6 to 10). DRAFT r5 KIT: tested and dry-run on synthetic data only.
+"""v0.49 scorer (PRE_REGISTRATION sections 6 to 10). DRAFT r6 KIT: tested and dry-run on synthetic data only.
 
 `--run` refuses unless the lock tag v0.49-prereg* is on origin, the anchor record exists and neither
 outputs/SCORED_ONCE_v0_49.json nor outputs/v049_verdicts.json exists; it writes SCORED_ONCE (commit, start time, SHA-256 of the
-raw, BRAND and PA input files) before any statistic (section 9.2). A crash after that is a DEVIATIONS entry, never a silent re-run.
+raw, BRAND and PA input files) before any statistic (section 9.2); it first checks that the PA inputs match the hashes in the
+window file (r6, section 3.4). A crash after that is a DEVIATIONS entry, never a silent re-run.
 `--synthetic-dry-run DIR` runs the same code on synthetic inputs with the guards off and writes to DIR (no real data is read
 except, optionally, v0.40's recorded answers for parity gate D-P1).
 
@@ -35,7 +36,9 @@ COND = P.COND
 SEED_BOOT, DRAWS, B = 490020, 10000, 10000
 R_PRESET = 0.85
 R_SENS = (0.95, 0.75)
-R_CODE = {"fam": 0.96, "rec": 0.54}               # frozen/r_ma2_source_v0_49.json (sensitivity S-rMA2-code)
+R_CODE = {"fam": 0.96, "rec": 0.54}               # frozen/r_ma2_source_v0_49.json (release-code split-half, after Spearman-Brown)
+R_FAM = min(R_PRESET, R_CODE["fam"])               # r6 rule (section 3.5): primary r_MA2 is the smaller of the pre-set 0.85 and the
+R_REC = min(R_PRESET, R_CODE["rec"])               # release-code figure: familiarity 0.85, recognition 0.54 (fails G3: UNDETERMINED)
 R_PA_SENS = (0.9, 0.8)
 LEADERS = {"airline": ["AA", "DL", "UA"], "bank": ["1039502", "1073757", "1120754", "1951350"]}
 T2_EXTRA = ["WN"]                                  # sensitivity S1: top four by share adds Southwest
@@ -79,6 +82,14 @@ def code_records(raw, coder, rule="r1"):
         out.append({"model": r["model"], "cond": r["cond"], "probe_id": r["probe_id"], "category": r["category"],
                     "run": int(r["run"]), "units": coder.units_named(r["text"], r["category"], rule)})
     return out, missing
+
+
+def g1_discriminant(answers, n_planned_p0=480, per_model_planned=160):
+    """G1, discriminant family (r6, B2): at least 98% of the 480 planned P0 calls answered and every model at least 90% of its
+    160 P0 calls. The denominators are planned calls, not records present. Returns (ok, detail)."""
+    p0 = np.array([sum(1 for a in answers if a["cond"] == "P0" and a["model"] == m) for m in MODELS], float)
+    ok = bool(p0.sum() / n_planned_p0 >= 0.98 and (p0 / per_model_planned >= 0.90).all())
+    return ok, {"p0_answers_by_model": {m: int(k) for m, k in zip(MODELS, p0)}, "p0_share_of_planned": f(p0.sum() / n_planned_p0)}
 
 
 def presence_tables(answers, coder, generic_only=False):
@@ -268,14 +279,15 @@ def score(cfg, floors=None):
     cat = np.array([0 if coder.unit_category[u] == "airline" else 1 for u in uid])
     share = np.array([coder.unit_of[u]["share"] for u in uid])
     pm, rm, tot = presence_tables(answers, coder)
-    expected_ok = len(raw)
-    res["data"] = {"calls": len(raw), "usable_answers": len(answers), "unusable_or_missing": n_missing,
-                   "mc_complete": f(len(answers) / expected_ok if expected_ok else 0)}
+    n_planned = len(MODELS) * 5 * 92                  # 1,380 planned calls (r6, B2): the denominator is the plan, not the records present
+    res["data"] = {"calls": len(raw), "planned_calls": n_planned, "usable_answers": len(answers), "unusable_or_missing": n_missing,
+                   "mc_complete": f(len(answers) / n_planned)}
     arr, comp = persona_arrays(answers, coder)
     res["completeness_by_model_condition"] = {f"{MODELS[m]}|{COND[c]}": f(comp[m, c]) for m in range(3) for c in range(6)}
 
     # gates
-    g1 = (len(answers) / expected_ok >= 0.98) and bool((comp >= 0.90).all())
+    g1, g1_detail = g1_discriminant(answers)
+    persona_g1 = bool((comp >= 0.90).all())            # every model at least 90% of its 60 planned answers in each of the six conditions
     g2 = bool(np.isfinite(pm).all())
     join = load_join(cfg["join"])
     ma2 = read_ma2_values(cfg["brand_xlsx"], join)
@@ -283,19 +295,31 @@ def score(cfg, floors=None):
     pa_rows = BPA.build(coder, cfg["ontime_dir"], cfg["window"], cfg["sod_main"], cfg["county"], cfg.get("registry_offices"))
     pa = {r["unit_id"]: r for r in pa_rows}
     g5 = len(pa) == 35
-    res["gates"] = {"G1": g1, "G2": g2, "G3_units_with_both_values": len(both), "G5": g5, "G3_note": "needs >= 20 units and r_MA2 >= 0.70"}
+    res["gates"] = {"G1": g1, "G1_discriminant": g1, "G1_persona": persona_g1, "G1_detail": g1_detail, "G2": g2,
+                    "G3_units_with_both_values": len(both), "G3_fam_r_MA2": R_FAM, "G3_rec_r_MA2": R_REC,
+                    "G3_fam": bool(len(both) >= 20 and R_FAM >= R.R_X_FLOOR), "G3_rec": bool(len(both) >= 20 and R_REC >= R.R_X_FLOOR),
+                    "G5": g5, "G3_note": "needs >= 20 units and r_MA2 >= 0.70, per test"}
     ix = {u: i for i, u in enumerate(uid)}
 
     rng = np.random.default_rng(SEED_BOOT)
     tests, boots = {}, {}
     # RQ1 familiarity and recognition on the covered units (both values)
     cov = np.array([ix[u] for u in both], dtype=int)
-    g3 = len(both) >= 20 and R_PRESET >= R.R_X_FLOOR
-    if g1 and g2 and g3 and len(cov) > 3:
+    g3 = len(both) >= 20 and R_FAM >= R.R_X_FLOOR
+    if g1 and g2 and len(both) >= 20 and len(cov) > 3:
         pmc, catc = pm[cov], cat[cov]
-        for nm, key, rr, code_r in (("H49_Disc_Fam", "fam", R_PRESET, R_CODE["fam"]), ("H49_Disc_Rec", "dprime", R_PRESET, R_CODE["rec"])):
+        # r6 (section 3.5): familiarity at r_MA2 = 0.85 with 0.95, 0.75 and the code figure 0.96 as sensitivities; recognition at
+        # r_MA2 = 0.54 (the code figure), which fails G3, so H49_Disc_Rec is UNDETERMINED by design; its numbers at 0.85 and 0.75
+        # are printed without a verdict word.
+        for nm, key, rr, ex in (("H49_Disc_Fam", "fam", R_FAM, R_SENS + (R_CODE["fam"],)),
+                                ("H49_Disc_Rec", "dprime", R_REC, (R_PRESET, R_SENS[1]))):
             x = np.array([ma2[uid[i]][key] for i in cov], float)
-            t = disc_test(nm, pmc, x, catc, rr, np.random.default_rng(SEED_BOOT), extra_r=R_SENS + (code_r,))
+            t = disc_test(nm, pmc, x, catc, rr, np.random.default_rng(SEED_BOOT), extra_r=ex)
+            if rr < R.R_X_FLOOR:
+                t["reason"] = f"G3: r_MA2 {rr} < {R.R_X_FLOOR} (fixed before any data, section 3.5)"
+                t["rho_w_point"] = f(R.rho_w(R.presence(pmc), x, catc))
+                for v in t["at_other_r"].values():
+                    v["verdict"] = None                      # a printed number, not a verdict
             v028 = R.reading_v028(R.presence(pmc), x, catc, B, np.random.default_rng(R.SEED_V028))
             v029 = R.reading_v029(R.presence(pmc), x, catc, DRAWS, np.random.default_rng(R.SEED_V028 + 1))
             ag = R.agreement_gap(pmc, x, catc)
@@ -307,11 +331,12 @@ def score(cfg, floors=None):
         # S-Fam24
         x24 = np.array([ma2[uid[i]]["fam24"] if ma2[uid[i]]["fam24"] is not None else np.nan for i in cov], float)
         if np.isfinite(x24).all():
-            t = disc_test("S_Fam24", pmc, x24, catc, R_PRESET, np.random.default_rng(SEED_BOOT))
+            t = disc_test("S_Fam24", pmc, x24, catc, R_FAM, np.random.default_rng(SEED_BOOT))
             tests["S_Fam24"] = t
     else:
         for nm in ("H49_Disc_Fam", "H49_Disc_Rec"):
-            tests[nm] = {"test": nm, "verdict": "UNDETERMINED", "reason": f"gate failed: G1={g1} G2={g2} G3(n={len(both)}, r={R_PRESET})"}
+            tests[nm] = {"test": nm, "verdict": "UNDETERMINED",
+                         "reason": f"gate failed: G1={g1} G2={g2} G3(n={len(both)}, r={R_FAM if nm == 'H49_Disc_Fam' else R_REC})"}
     # RQ2 PA, primary 28 units
     p28 = np.array([ix[u] for u in uid if pa[u]["primary28"] and not pa[u]["branchless"]], dtype=int)
     if g1 and g2 and g5:
@@ -336,7 +361,7 @@ def score(cfg, floors=None):
             tests["S4_v40_exclusion"] = disc_test("S4_v40_exclusion", pm4[p28], x, cat[p28], 1.0, np.random.default_rng(SEED_BOOT))
             if len(cov) > 3:
                 xf = np.array([ma2[uid[i]]["fam"] for i in cov], float)
-                tests["S4_v40_exclusion_Fam"] = disc_test("S4_v40_exclusion_Fam", pm4[cov], xf, cat[cov], R_PRESET, np.random.default_rng(SEED_BOOT))
+                tests["S4_v40_exclusion_Fam"] = disc_test("S4_v40_exclusion_Fam", pm4[cov], xf, cat[cov], R_FAM, np.random.default_rng(SEED_BOOT))
         # S-COI on PA and Fam
         for nm, drop in (("S_COI_noTD", COI_DROP_1), ("S_COI_noTD_Chase_AmEx", COI_DROP_2), ("S_COI_noAA_DL", COI_DROP_3)):
             keep = np.array([i for i in p28 if uid[i] not in drop], dtype=int)
@@ -344,9 +369,21 @@ def score(cfg, floors=None):
             keepf = np.array([i for i in cov if uid[i] not in drop], dtype=int)
             if len(keepf) > 3:
                 xf = np.array([ma2[uid[i]]["fam"] for i in keepf], float)
-                tests[nm + "_Fam"] = disc_test(nm + "_Fam", pm[keepf], xf, cat[keepf], R_PRESET, np.random.default_rng(SEED_BOOT))
+                tests[nm + "_Fam"] = disc_test(nm + "_Fam", pm[keepf], xf, cat[keepf], R_FAM, np.random.default_rng(SEED_BOOT))
+                # r6 (SF1): recognition without the flagged units, at the primary r_MA2 (fails G3: numbers at 0.85 printed, no verdict)
+                xr = np.array([ma2[uid[i]]["dprime"] for i in keepf], float)
+                tr_ = disc_test(nm + "_Rec", pm[keepf], xr, cat[keepf], R_REC, np.random.default_rng(SEED_BOOT), extra_r=(R_PRESET,))
+                for v in tr_["at_other_r"].values():
+                    v["verdict"] = None
+                tests[nm + "_Rec"] = tr_
         keep3 = np.array([i for i in p28 if uid[i] not in T3_DROP], dtype=int)
         tests["S2_T3_PA"] = disc_test("S2_T3_PA", pm[keep3], np.array([float(pa[uid[i]]["pa"]) for i in keep3]), cat[keep3], 1.0, np.random.default_rng(SEED_BOOT))
+        # r6 (SF2): the three T3 holders are branchless, so S2 on PA equals the primary reading; it bites on familiarity
+        # (Morgan Stanley and Schwab are among the covered units) and on the tier tests (below).
+        keep3f = np.array([i for i in cov if uid[i] not in T3_DROP], dtype=int)
+        if len(keep3f) > 3:
+            xf3 = np.array([ma2[uid[i]]["fam"] for i in keep3f], float)
+            tests["S2_T3_Fam"] = disc_test("S2_T3_Fam", pm[keep3f], xf3, cat[keep3f], R_FAM, np.random.default_rng(SEED_BOOT))
     else:
         tests["H49_Disc_PA"] = {"test": "H49_Disc_PA", "verdict": "UNDETERMINED", "reason": f"gate failed: G1={g1} G2={g2} G5={g5}"}
     # S6: uncentred Spearman rho (pooled, no category centring), descriptive
@@ -389,7 +426,6 @@ def score(cfg, floors=None):
     nm = [arr["airline"][1], arr["bank"][1]]
     rk = [arr["airline"][2], arr["bank"][2]]
     pers = {}
-    persona_g1 = bool((comp >= 0.90).all())
     for base in ("P0", "Q0"):
         sp = P.persona_stats(nm, rk, base, DRAWS, np.random.default_rng(490040))
         sr = P.persona_stats(nm, rk, base, DRAWS, np.random.default_rng(490041))
@@ -424,6 +460,26 @@ def score(cfg, floors=None):
     lead_t2 = np.array([uid[i] in LEADERS[coder.unit_category[uid[i]]] or uid[i] in T2_EXTRA for i in range(len(uid))])
     t2 = P.tier_contrast(pers["P0"]["_XS"], pers["P0"]["_E"], lead_t2, cat, np.random.default_rng(490042), DRAWS)
     res["sensitivities_persona"] = {"S1_T2_tier_P_vs_P0": {"D": f(t2["D"]), "p": f(t2["p"])}}
+
+    # r6 (SF1, SF2): S-COI and S2 on the persona family. Point values and tier contrasts without the listed units, against both
+    # baselines, same seeds as the primary tests; labelled sensitivities, no verdict word.
+    def persona_without(drop, label):
+        inl = np.array([u in drop for u in uid])
+        out = {}
+        for base in ("P0", "Q0"):
+            E, XS, XR = pers[base]["_E"], pers[base]["_XS"], pers[base]["_XR"]
+            use = E & ~inl
+            use_r = np.isfinite(XR) & ~inl
+            tp_ = P.tier_contrast(XS, use, is_leader, cat, np.random.default_rng(490042), DRAWS)
+            tr_ = P.tier_contrast(np.nan_to_num(XR, nan=0.0), use_r, is_leader, cat, np.random.default_rng(490043), DRAWS)
+            out[base] = {"n_E": int(use.sum()), "T_P": f(XS[use].mean()) if use.any() else None,
+                         "tier_P": {"D": f(tp_["D"]), "p": f(tp_["p"]), "n_leaders": tp_["n_leaders"], "n_challengers": tp_["n_challengers"]},
+                         "n_units_with_R": int(use_r.sum()), "T_R": f(XR[use_r].mean()) if use_r.any() else None,
+                         "tier_R": {"D": f(tr_["D"]), "p": f(tr_["p"]), "n_leaders": tr_["n_leaders"], "n_challengers": tr_["n_challengers"]}}
+        return out
+    for nm_, drop_ in (("S_COI_noTD", COI_DROP_1), ("S_COI_noTD_Chase_AmEx", COI_DROP_2), ("S_COI_noAA_DL", COI_DROP_3)):
+        res["sensitivities_persona"][nm_] = persona_without(drop_, nm_)
+    res["sensitivities_persona"]["S2_T3"] = persona_without(T3_DROP, "S2_T3")
 
     # descriptives (section 7.6); no verdicts
     desc = {}
@@ -485,6 +541,13 @@ def check_run_guards(cfg, remote_tags=None, anchor=None):
         raise SystemExit("REFUSED: no tag v0.49-prereg* on origin")
     if not anchor or not Path(anchor).is_file():
         raise SystemExit("REFUSED: the OSF anchor record does not exist")
+    if cfg.get("window"):
+        import build_pa_v0_49 as BPA
+        if not Path(cfg["window"]).is_file():
+            raise SystemExit("REFUSED: the PA window file does not exist")
+        bad = BPA.check_window_inputs(cfg["window"], cfg["ontime_dir"], cfg["sod_main"])
+        if bad:
+            raise SystemExit("REFUSED: PA inputs differ from the hashes written at the lock (a DEVIATIONS entry comes first): " + "; ".join(bad))
 
 
 def write_scored_once(cfg):
