@@ -1,0 +1,35 @@
+{
+  "months": [
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07"
+  ],
+  "ontime_dir_files": 12,
+  "rule": "latest 12 complete months of the BTS On-Time Marketing Carrier file present at the lock; r6: with the SHA-256 of each of the 12 files and of the SOD extract",
+  "inputs_sha256": {
+    "ontime": {
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2025_8.zip": "ecbf30c1fd69d43db430915daa90a109d8be981461fd13efcc43db0209ea108e",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2025_9.zip": "852dee3ba0dc7ab124440eac58056e27744f79a73ed2c92b3f59dae3eef12d2e",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2025_10.zip": "60e14dd57856474a351b77935f9e004f05d43aaa37e2c0411f05a6a303c8f3ec",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2025_11.zip": "858ba018a0f4bea73b140a4052586b492c3790300f5726851593ab3161d26eba",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2025_12.zip": "5597d2d99bc2c2ca92bad7837effe853cac07126e9447498db7bbfb25b834522",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2026_1.zip": "120ee1cdf2f0958db9a59adb7c275d7ad15aa0910e4daeaf2f2ed70972d3673c",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2026_2.zip": "b4675446c9a7b4073299a9c893c64af0d364a44cb0e1483909457ceac70c582e",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2026_3.zip": "d606ae6cb912eed1757f13e5540a41a8efe753df68285d685c92eb1b6d804b78",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2026_4.zip": "b1562f00f7eec5bcb3bdd5061eae10b0622c8a895ac3f03fdb832bcf258a28c0",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2026_5.zip": "8937678dc8cd5140102a626825e64911833ce80bc3b44d81a83c805779d6d44e",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2026_6.zip": "8344497b06cc052f0122c90d012a2e78d4308a7b3eec3cc105ce9199f02c8960",
+      "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2026_7.zip": "aecb70ee3235499a9c3965a99aa8c15b92d1b93045474c5ac21415ee198555c0"
+    },
+    "sod_main": "52ca390282209b2fbe648704c00f6e81ea7ddad73b2a5b7265f7bbe44f4da1d4"
+  }
+}

@@ -50,7 +50,7 @@
 - **v0.47** — Presence × RS dissociation: when high-rank brands have low Presence and vice versa.
 - **v0.48** — RS regime / typology emergence.
 - **v1.11** — RS typology methodology lock.
-- **v0.49** — RS substrate replication: automotive.
+- **v0.49** — Discriminant validity of AI Presence against BRAND familiarity and recognition and Physical Availability, with a buyer-persona module (#63).
 - **v0.50** — RS × Identity Load.
 - **v0.51** — RS × Discourse-Language carryforward.
 - **v0.52** — Three-way Presence × CPC × RS diagnostic.
