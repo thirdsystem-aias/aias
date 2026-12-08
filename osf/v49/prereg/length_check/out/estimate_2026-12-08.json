@@ -1,0 +1,63 @@
+{
+  "kind": "v0_49_length_check_estimate",
+  "date": "2026-12-08",
+  "calls": 36,
+  "prices_file": "prices_read_2026-12-08.json",
+  "prices_sha256": "9a7e62d7d04ba03e0c4be98e2c0df1d6f3823f75eb685c487b0dc69727e3fe9c",
+  "prices": {
+    "claude-fable-5-2": {
+      "input_usd_per_m": 4.0,
+      "output_usd_per_m": 20.0,
+      "batch": true,
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_date": "2026-12-08"
+    },
+    "gpt-6.2-astra": {
+      "input_usd_per_m": 8.0,
+      "output_usd_per_m": 40.0,
+      "batch": false,
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "read_date": "2026-12-08"
+    },
+    "gemini-4-carbon": {
+      "input_usd_per_m": 4.0,
+      "output_usd_per_m": 20.0,
+      "batch": false,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "read_date": "2026-12-08"
+    }
+  },
+  "raw_usage_sha256": "c43535e3d9f67e2686ea5d3b41f25e7bdc7bc4f980a350d51d06137c4f2d947f",
+  "cost_module_sha256": "b7fabf0b68d27119ff19ae40b756107a12ac6a1bfce5e6fa9e4191b674cba784",
+  "models": [
+    {
+      "model": "claude-fable-5-2",
+      "calls": 12,
+      "usage_records": 96,
+      "central": 0.207,
+      "high": 0.2922,
+      "worst_at_cap": 3.9392
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "calls": 12,
+      "usage_records": 96,
+      "central": 0.2062,
+      "high": 0.6465,
+      "worst_at_cap": 7.8784
+    },
+    {
+      "model": "gemini-4-carbon",
+      "calls": 12,
+      "usage_records": 96,
+      "central": 0.2557,
+      "high": 0.341,
+      "worst_at_cap": 3.9392
+    }
+  ],
+  "central_usd": 0.6689,
+  "high_usd": 1.2797,
+  "worst_at_cap_usd": 15.7569,
+  "cap_usd": 2.0,
+  "high_within_cap": true
+}

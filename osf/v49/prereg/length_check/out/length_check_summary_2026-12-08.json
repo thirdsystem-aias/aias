@@ -1,0 +1,52 @@
+{
+  "kind": "v0_49_length_check_summary",
+  "date": "2026-12-08",
+  "complete": true,
+  "calls_planned": 36,
+  "calls_recorded": 36,
+  "answers": 36,
+  "n_error": 0,
+  "n_empty": 0,
+  "spend_usd": 0.8988,
+  "cap_usd": 2.0,
+  "n_stopped_at_limit": 0,
+  "n_stopped_before_brand": 0,
+  "n_stopped_after_brand": 0,
+  "n_unassessable": 0,
+  "gate": "PASS: no answer stopped at the length limit before naming a brand",
+  "per_model": {
+    "claude-fable-5-2": {
+      "calls": 12,
+      "answers": 12,
+      "stopped_at_limit": 0,
+      "stopped_before_brand": 0,
+      "served_models": [
+        "claude-fable-5-2"
+      ],
+      "spend_usd": 0.3054
+    },
+    "gpt-6.2-astra": {
+      "calls": 12,
+      "answers": 12,
+      "stopped_at_limit": 0,
+      "stopped_before_brand": 0,
+      "served_models": [
+        "gpt-6.2-astra"
+      ],
+      "spend_usd": 0.1262
+    },
+    "gemini-4-carbon": {
+      "calls": 12,
+      "answers": 12,
+      "stopped_at_limit": 0,
+      "stopped_before_brand": 0,
+      "served_models": [
+        "gemini-4-carbon"
+      ],
+      "spend_usd": 0.4672
+    }
+  },
+  "flagged": [],
+  "estimate_high_usd": 1.2797,
+  "estimate_central_usd": 0.6689
+}
