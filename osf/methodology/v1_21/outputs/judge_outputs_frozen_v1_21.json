@@ -1,0 +1,86 @@
+{
+  "phase": "v1.21",
+  "frozen_utc": "2026-12-08T21:06:55.359734+00:00",
+  "dry_run": false,
+  "raw_file": "judge_raw_v1_21.jsonl",
+  "raw_sha256": "6bde7bb9bb72babc17538d6fb1e3900083ebdfff34a84af1259ff7dc739a2e73",
+  "records": 3416,
+  "roles": {
+    "J1": "claude-opus-5-5",
+    "J2": "gpt-6.1-sol"
+  },
+  "batches_file": "batches_v1_21.jsonl",
+  "batches_sha256": "4225bef1c4711b568931bef8b4a5b4ba0754092a0fb9f93390f8a336e61510a8",
+  "plan_sha256": "2a0a9b603b1980774f4c1edfe802881a8c7d6119e08627ac5186303fe514538b",
+  "plan_params": {
+    "e_cap": 36,
+    "j2_e_share": 0.1,
+    "e_half": false,
+    "e_none": false
+  },
+  "units_file": "prereg/units_v1_21.csv",
+  "units_sha256": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003",
+  "u0_file": "prereg/u0_v1_21.json",
+  "u0_sha256": "2964de6045ccd9105853601cfaef6ebb9bee74250fe1e177faf3243414c773c3",
+  "u0_refs": {
+    "raw_ref": "v0.45-acquisition-locked",
+    "raw_commit": "f8c1c76b4b465abac6191f11430b9dc1ade876d1",
+    "coded_ref": "ce9ab6e3",
+    "coded_commit": "ce9ab6e38465cb5c9dd85d334d0a735b5ac8d7e1",
+    "prereg_commit": "2b39fc558597f179f85c3bdf1cb8457d0876e004"
+  },
+  "replacements": [],
+  "spend_usd": 7.484635,
+  "spend_usd_by_mode": {
+    "batch": 7.484635,
+    "sync": 0
+  },
+  "jobs_planned": 3416,
+  "jobs_left": 0,
+  "extraction_rule": "v1.20 (score_v1_20.outcomes; section 5)",
+  "outcomes": {
+    "J1 main": {
+      "VALID": 1627
+    },
+    "J1 repeat": {
+      "VALID": 81
+    },
+    "J2 main": {
+      "VALID": 1627
+    },
+    "J2 repeat": {
+      "VALID": 81
+    }
+  },
+  "outcomes_v1_11_rule": {
+    "J1 main": {
+      "VALID": 1525,
+      "UNJUDGED": 102
+    },
+    "J1 repeat": {
+      "VALID": 72,
+      "UNJUDGED": 9
+    },
+    "J2 main": {
+      "VALID": 1627
+    },
+    "J2 repeat": {
+      "VALID": 81
+    }
+  },
+  "sampling_parameters_sent": [],
+  "served_models": {
+    "claude-opus-5-5": 1708,
+    "gpt-6.1-sol": 1708
+  },
+  "finish_reasons": {
+    "end_turn": 1708,
+    "completed": 1708
+  },
+  "seeds": {
+    "unit_order": 121000,
+    "selfcon": 121003
+  },
+  "judge_script_sha256": "c26ff3324a491038b3fa3ed2d18953c82d46ac546b5b6ab9ce5401ff1ff782e9",
+  "judge_v1_11_sha256": "60b5f24121cc545e15bcb996633f139ed58e5f83fe6e289d667a7d74aaaa8554"
+}

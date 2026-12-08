@@ -1,0 +1,58 @@
+{
+  "phase": "v1.11",
+  "created_utc": "2026-12-08T18:10:57.235414+00:00",
+  "roles": {
+    "J1": "claude-opus-5-5",
+    "J2": "gpt-6.1-sol"
+  },
+  "units_sha256": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003",
+  "calibration": {
+    "calls": {
+      "J1": 200,
+      "J2": 200
+    },
+    "tokens_in_per_char": {
+      "J1": 0.35005973715651134,
+      "J2": 0.22356037065031775
+    },
+    "output_tokens_per_call": {
+      "J1": 81.785,
+      "J2": 47.245
+    }
+  },
+  "params": {
+    "e_cap": 36,
+    "j2_e_share": 0.1,
+    "e_half": false,
+    "e_none": false
+  },
+  "reductions_applied": [],
+  "steps": [
+    {
+      "params": {
+        "e_cap": 36,
+        "j2_e_share": 0.1,
+        "e_half": false,
+        "e_none": false
+      },
+      "calls": 3416,
+      "calls_by_role": {
+        "J1": 1708,
+        "J2": 1708
+      },
+      "tokens_in_by_role": {
+        "J1": 2146334,
+        "J2": 1371020
+      },
+      "tokens_out_by_role": {
+        "J1": 139688.7800000045,
+        "J2": 80694.4600000001
+      },
+      "usd": 7.464048100000011,
+      "usd_with_overhead": 8.583655315000012,
+      "calls_with_overhead": 3929
+    }
+  ],
+  "fits": true,
+  "jobs_sha256": "92fca11a3b910de4936c7c0963d139e8baf53fd0d88e23963f3b47436e8fe8e6"
+}

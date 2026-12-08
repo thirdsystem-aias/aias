@@ -1,0 +1,11 @@
+judge_t5_v1_21.py --dry-run at 2026-12-08T18:06:13+00:00 (no network call, no SDK import)
+unit table units_v1_21.csv: 1627 windows, sha256 9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003
+judges: J1 claude-opus-5-5, J2 gpt-6.1-sol (batch); alternate gemini-4-argon
+calls by phase x judge (before retries): A/J1 1627, A/J2 1627, A2/J1 81, A2/J2 81
+requests with a sampling parameter: 0
+section 12 planning figure at this window count: 7.514511 x 1627 / 1547 = US$7.90 (locked text: US$7.99 at 1644 windows)
+v1.11's planning projection (request characters x tokens per character, 100 + 270 output tokens per call, batch prices): US$14.47; x1.15 overhead US$16.64
+largest worst case per call (request bytes in, 4,096 out, batch price): claude-opus-5-5 $0.0514, gpt-6.1-sol $0.0257
+guard simulation, every call at its worst case, no approval: 2196 calls, $80.01; then PAUSED: recorded spend $80.01 reached $80.00 (the pause threshold); ask Pablo, then resume with --approve-past-pause
+--run now would be: allowed after the origin check of the anchor
+provider SDKs imported: none; nothing sent.
