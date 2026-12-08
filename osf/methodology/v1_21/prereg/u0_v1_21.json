@@ -1,0 +1,174 @@
+{
+  "phase": "v1.21",
+  "kind": "U0 on t5 (no model call, no valence, no P, C* or R)",
+  "created_utc": "2026-12-08T15:07:04+00:00",
+  "prereg_tag": "v1.21-prereg-r1",
+  "refs": {
+    "raw_ref": "v0.45-acquisition-locked",
+    "raw_commit": "f8c1c76b4b465abac6191f11430b9dc1ade876d1",
+    "coded_ref": "ce9ab6e3",
+    "coded_commit": "ce9ab6e38465cb5c9dd85d334d0a735b5ac8d7e1",
+    "prereg_commit": "2b39fc558597f179f85c3bdf1cb8457d0876e004"
+  },
+  "inputs_read": [
+    {
+      "ref": "v0.45-acquisition-locked",
+      "path": "osf/v45/data/t5_raw.jsonl",
+      "git_blob": "6c2f74887c4d6c9fc4166d603fd37fa292fc5d51",
+      "sha256": "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3eb",
+      "bytes": 5354113
+    },
+    {
+      "ref": "ce9ab6e3",
+      "path": "osf/v45/data/coded/v19_phase_b.csv",
+      "git_blob": "5d70e33e61365ba15ff859f91837d4d2dd3c6c4c",
+      "sha256": "fe38797484a309063f45829c59bb426d8b609aa36b96a7cd674e9a23b8f25f61",
+      "bytes": 203365
+    },
+    {
+      "ref": "ce9ab6e3",
+      "path": "osf/v45/data/coded/v20_phase_b.csv",
+      "git_blob": "d748cdab99b6d28f06b969bb7867b12dab951f06",
+      "sha256": "dfd87d5d12c39c4f46548362956d8827ee3f4ca6a0716d6747266a99ae51a6fa",
+      "bytes": 193285
+    },
+    {
+      "ref": "ce9ab6e3",
+      "path": "osf/v45/data/coded/v21_phase_b.csv",
+      "git_blob": "ad76a85c151502796aaf5d225c509a707b0ecab5",
+      "sha256": "8d2db644f1a94963bece2ae6e41306c09aa976993ce356ec33541e8ebeb09624",
+      "bytes": 200953
+    },
+    {
+      "ref": "ce9ab6e3",
+      "path": "osf/v45/data/coded/v22_phase_b.csv",
+      "git_blob": "d509893e117573561337b7cdb129bc8fdb6ecc15",
+      "sha256": "7149b88ed2eaad73b696300095b6240ce7b02d5ca31ca7b49f618b9d93435996",
+      "bytes": 185185
+    },
+    {
+      "ref": "ce9ab6e3",
+      "path": "osf/v45/data/coded/v23_phase_b.csv",
+      "git_blob": "26a53e14e1f40c24be27da2af2f5adf97710a3e5",
+      "sha256": "5b97dc60444fcf7252f42770f383ad62f743989cb0471906768845c4cccab52f",
+      "bytes": 190153
+    }
+  ],
+  "drop_rule_S0": {
+    "served_mismatch": [],
+    "answered_S0": {
+      "gemini-4-argon": 202,
+      "gpt-6-astra": 202,
+      "claude-fable-5-2": 202
+    },
+    "share_S0": {
+      "claude-fable-5-2": 1.0,
+      "gpt-6-astra": 1.0,
+      "gemini-4-argon": 1.0
+    },
+    "dropped_S0": [],
+    "excluded_calls": 0
+  },
+  "scorer_sha256": "d7897dfb9b6e351d51cf0b0237fce81e1d45c91b20c49d50bf1d929091b99b61",
+  "builder": "osf/methodology/v1_21/scripts/u0_t5_v1_21.py",
+  "units_file": {
+    "path": "units_v1_21.csv",
+    "sha256": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003",
+    "rows": 1627
+  },
+  "units": {
+    "windows": 1627,
+    "judged": 1627,
+    "capped_out": 0,
+    "denon_judged": 0
+  },
+  "samples": {
+    "J2_total": 1627,
+    "selfcon": 81
+  },
+  "calls_planned": {
+    "J1": 1708,
+    "J2": 1708
+  },
+  "tokens": {
+    "units": 1627,
+    "request_chars_total": 5839907,
+    "est_tokens_in_total": 1460578,
+    "est_tokens_in_mean": 897.7123540258144,
+    "window_chars_median": 285.0
+  },
+  "per_set": {
+    "F t5 v0.19": {
+      "answers_with_text": 54,
+      "expected_answers": 54,
+      "mentions": 307,
+      "windows": 307,
+      "misses": 0,
+      "miss_share": 0.0,
+      "coded_rows_not_judged": 0,
+      "units_judged": 307,
+      "capped_out": 0,
+      "bare": 1,
+      "at_window_cap": 0
+    },
+    "F t5 v0.20": {
+      "answers_with_text": 54,
+      "expected_answers": 54,
+      "mentions": 329,
+      "windows": 329,
+      "misses": 0,
+      "miss_share": 0.0,
+      "coded_rows_not_judged": 0,
+      "units_judged": 329,
+      "capped_out": 0,
+      "bare": 3,
+      "at_window_cap": 0
+    },
+    "F t5 v0.21": {
+      "answers_with_text": 54,
+      "expected_answers": 54,
+      "mentions": 391,
+      "windows": 391,
+      "misses": 0,
+      "miss_share": 0.0,
+      "coded_rows_not_judged": 0,
+      "units_judged": 391,
+      "capped_out": 0,
+      "bare": 3,
+      "at_window_cap": 0
+    },
+    "F t5 v0.22": {
+      "answers_with_text": 54,
+      "expected_answers": 54,
+      "mentions": 350,
+      "windows": 350,
+      "misses": 0,
+      "miss_share": 0.0,
+      "coded_rows_not_judged": 0,
+      "units_judged": 350,
+      "capped_out": 0,
+      "bare": 5,
+      "at_window_cap": 2
+    },
+    "F t5 v0.23": {
+      "answers_with_text": 54,
+      "expected_answers": 54,
+      "mentions": 250,
+      "windows": 250,
+      "misses": 0,
+      "miss_share": 0.0,
+      "coded_rows_not_judged": 0,
+      "units_judged": 250,
+      "capped_out": 0,
+      "bare": 0,
+      "at_window_cap": 0
+    }
+  },
+  "extraction_misses": [],
+  "window_cap": "none at t5: every window is judged (v1.21 section 4.2; section 16 decision 5)",
+  "seeds": {
+    "window_cap": null,
+    "selfcon": 121003,
+    "unit_order": 121000
+  }
+}
