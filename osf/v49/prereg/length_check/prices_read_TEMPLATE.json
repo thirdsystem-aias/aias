@@ -1,0 +1,26 @@
+{
+  "_note": "TEMPLATE ONLY, never valid. The runner re-reads the vendor pages the same day, then writes prices_read_<YYYY-MM-DD>.json (today's date) with read_date set per model. Values below are the r3 section 11.1 reading of 2026-12-03 (v1.26 section 6.1; Fable batch price from the program list of Nov 10). 'batch' = true means the price is the Message Batches price (the route this script uses for Claude Fable 5.2); false = standard synchronous price.",
+  "models": {
+    "claude-fable-5-2": {
+      "input_usd_per_m": 4.0,
+      "output_usd_per_m": 20.0,
+      "batch": true,
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_date": null
+    },
+    "gpt-6.2-astra": {
+      "input_usd_per_m": 8.0,
+      "output_usd_per_m": 40.0,
+      "batch": false,
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "read_date": null
+    },
+    "gemini-4-argon": {
+      "input_usd_per_m": 4.0,
+      "output_usd_per_m": 20.0,
+      "batch": false,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "read_date": null
+    }
+  }
+}
