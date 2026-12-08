@@ -34,8 +34,8 @@ sys.dont_write_bytecode = True
 TAG_V40 = "v0.40-acquisition-locked"
 CAP_USD = 2.00
 N_CALLS = 36
-MODELS = ["claude-fable-5-2", "gpt-6.2-astra", "gemini-4-argon"]
-PROVIDER = {"claude-fable-5-2": "anthropic", "gpt-6.2-astra": "openai", "gemini-4-argon": "google"}
+MODELS = ["claude-fable-5-2", "gpt-6.2-astra", "gemini-4-carbon"]
+PROVIDER = {"claude-fable-5-2": "anthropic", "gpt-6.2-astra": "openai", "gemini-4-carbon": "google"}
 BATCH_MODELS = {"claude-fable-5-2"}               # Message Batches API, as v0.40's Fable arm
 MAX_OUTPUT_TOKENS = 16384
 WORST_INPUT_EXTRA = 50                            # worst-case input tokens = len(prompt chars) + this (tokens <= chars)
@@ -200,7 +200,10 @@ def make_estimate(prices, prices_sha, prompts, recs, today):
     cv = load_cost_module()
     cv.NOW = {m: (prices[m]["input_usd_per_m"] / 1e6, prices[m]["output_usd_per_m"] / 1e6) for m in MODELS}
     rows, tc, th, tw = [], 0.0, 0.0, 0.0
-    for m_new, m_old in cv.PROXY.items():
+    # cost_v0_49.py is pinned and still keys Google on gemini-4-argon (v0.40's recorded model). The kit now tests
+    # gemini-4-carbon, re-priced from Argon's v0.40 usage (same per-token prices, Google: same Standard rates).
+    proxy = {("gemini-4-carbon" if k == "gemini-4-argon" else k): v for k, v in cv.PROXY.items()}
+    for m_new, m_old in proxy.items():
         rs = [r for r in recs if r.get("arm") == "C" and r.get("kind") == "recommendation" and r.get("status") == "ok"
               and r["model_requested"] == m_old and r["condition"] == "S0"]
         costs = [cv.repriced(r, m_new) for r in rs]
@@ -496,14 +499,14 @@ def run_check(rows, prices, journal_path, A, senders, client, cap=CAP_USD, sleep
 def real_senders(A):
     def mk(fn):
         return lambda model_id, prompt: A._call_with_retry(fn, model_id, prompt, False, None)
-    return {"gpt-6.2-astra": mk(A.call_openai_current), "gemini-4-argon": mk(A.call_google_current)}
+    return {"gpt-6.2-astra": mk(A.call_openai_current), "gemini-4-carbon": mk(A.call_google_current)}
 
 
 # ---------------------------------------------------------------------------------------------- flags and summary
 def to_v40_shape(rec):
     """A journal record in the field names v0.40's assess() reads."""
     return {"call_id": rec["call_id"], "status": rec["status"], "text": rec.get("text", ""), "arm": "C",
-            "slot": {"claude-fable-5-2": "C1", "gpt-6.2-astra": "C2", "gemini-4-argon": "C3"}[rec["model"]],
+            "slot": {"claude-fable-5-2": "C1", "gpt-6.2-astra": "C2", "gemini-4-carbon": "C3"}[rec["model"]],
             "condition": "S0", "model_requested": rec["model"], "provider": PROVIDER[rec["model"]],
             "finish_reason": rec.get("finish_reason"), "output_tokens": rec["usage"]["output_tokens"],
             "thinking_tokens": rec["usage"]["thinking_tokens"]}
@@ -554,7 +557,7 @@ def deviations_text(s):
             f"(AG1 to AG6, BG1 to BG6 of v0.40, byte for byte), each prefixed by one opening drawn from Q0 to Q4 by seed 490301 "
             f"(the same opening for the three models) = {s['calls_planned']} calls; one user turn, no system prompt, search off, no "
             f"temperature, top-p, top-k or reasoning-effort parameter, maximum output 16,384 tokens (v0.40's current arm); "
-            f"Claude Fable 5.2 through the Message Batches API, GPT-6.2 Astra and Gemini 4 Argon synchronously, with v0.40's call "
+            f"Claude Fable 5.2 through the Message Batches API, GPT-6.2 Astra and Gemini 4 Carbon synchronously, with v0.40's call "
             f"functions (vendored, pinned by SHA-256). Calls recorded: {s['calls_recorded']} ({s['n_error']} errors, {s['n_empty']} empty). "
             f"Spend ${s['spend_usd']:.2f} against the $2.00 stop and the estimate (central ${s['estimate_central_usd']}, high ${s['estimate_high_usd']}); "
             f"counted against the $100. Answers that stopped at the length limit: {s['n_stopped_at_limit']}; of these, stopped before "
@@ -665,13 +668,13 @@ def fake_senders(counter, fail_after=None):
                    "tokens_out": 16384 if kind == "limit" else 300, "tokens_thought": 0 if provider == "google" else None}
             return out, 1, None
         return send
-    return {"gpt-6.2-astra": mk("openai"), "gemini-4-argon": mk("google")}
+    return {"gpt-6.2-astra": mk("openai"), "gemini-4-carbon": mk("google")}
 
 
 def fixture_prices(today):
     return {m: {"input_usd_per_m": ip, "output_usd_per_m": op, "batch": m in BATCH_MODELS,
                 "source_url": "https://example.invalid/fixture", "read_date": today}
-            for m, ip, op in (("claude-fable-5-2", 4.0, 20.0), ("gpt-6.2-astra", 8.0, 40.0), ("gemini-4-argon", 4.0, 20.0))}
+            for m, ip, op in (("claude-fable-5-2", 4.0, 20.0), ("gpt-6.2-astra", 8.0, 40.0), ("gemini-4-carbon", 4.0, 20.0))}
 
 
 def dry_run(out_dir, today=None, log=print):

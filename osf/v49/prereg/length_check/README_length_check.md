@@ -1,6 +1,6 @@
 # v0.49 pre-lock length check (kit)
 
-What it is: the small paid check of `PRE_REGISTRATION_v0_49_DRAFT_r3.md` section 5.6 (open item 10 of section 16). 3 models (`claude-fable-5-2` through the Message Batches API as v0.40; `gpt-6.2-astra`; `gemini-4-argon`) x the 12 generic probes (AG1 to AG6, BG1 to BG6 of v0.40, byte for byte), each prefixed by one opening drawn from Q0 to Q4 by seed 490301 (same opening for the three models) = 36 calls. One user turn, no system prompt, search off, no temperature, top-p, top-k or reasoning-effort parameter, maximum output 16,384 tokens (v0.40's current arm); the settings are written into every record.
+What it is: the small paid check of `PRE_REGISTRATION_v0_49_DRAFT_r3.md` section 5.6 (open item 10 of section 16). 3 models (`claude-fable-5-2` through the Message Batches API as v0.40; `gpt-6.2-astra`; `gemini-4-carbon`) x the 12 generic probes (AG1 to AG6, BG1 to BG6 of v0.40, byte for byte), each prefixed by one opening drawn from Q0 to Q4 by seed 490301 (same opening for the three models) = 36 calls. One user turn, no system prompt, search off, no temperature, top-p, top-k or reasoning-effort parameter, maximum output 16,384 tokens (v0.40's current arm); the settings are written into every record.
 
 **Pre-lock and non-acquisition.** It is not part of the 1,380 calls, is scored by nothing and is used in no statistic. Approved by Pablo Mon 2026-12-07, 2:44 pm CT (about $1; stop and report above $2). It refuses to run once any tag `v0.49-prereg*` exists. The kit makes no model call by itself: only `--run` does, and only after the guards pass.
 
@@ -18,7 +18,7 @@ Refuses unless: estimate file from today with high <= $2.00 and made from the sa
 
 ## Provenance (pinned)
 
-`vendor/` holds byte-identical copies of files at git tag `v0.40-acquisition-locked` (`osf/v40/...`): scripts `acquire_v0_40.py` (provider call functions, Fable batch parameters), `budget_v0_40.py`, `stoprule_v0_40.py` (length-stop test `assess`), `score_v0_40.py` (the coder, `code_answer`), registry CSVs and `probes_v0_40.json`. Hashes are in `PINS` of `length_check_v0_49.py`. `cost_v0_49.py` (one level up) is pinned too. v0.40's functions take the model id as a parameter, so no new API client is written; Gemini and GPT-6.2 Astra are called with the same adapters v0.40 used for Gemini 4 Argon and GPT-6 Astra.
+`vendor/` holds byte-identical copies of files at git tag `v0.40-acquisition-locked` (`osf/v40/...`): scripts `acquire_v0_40.py` (provider call functions, Fable batch parameters), `budget_v0_40.py`, `stoprule_v0_40.py` (length-stop test `assess`), `score_v0_40.py` (the coder, `code_answer`), registry CSVs and `probes_v0_40.json`. Hashes are in `PINS` of `length_check_v0_49.py`. `cost_v0_49.py` (one level up) is pinned too. v0.40's functions take the model id as a parameter, so no new API client is written; Gemini and GPT-6.2 Astra are called with the same adapters v0.40 used for Gemini 4 Argon and GPT-6 Astra (Gemini 4 Argon is deprecated; Google routes it to Gemini 4 Carbon from 2026-12-15, same request schema).
 
 ## Flags after the run
 

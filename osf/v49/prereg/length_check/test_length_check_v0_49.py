@@ -141,7 +141,7 @@ class Prices(unittest.TestCase):
     def test_bad_values_refused(self):
         with tempfile.TemporaryDirectory() as d:
             def bad(m):
-                m["gemini-4-argon"]["output_usd_per_m"] = 0
+                m["gemini-4-carbon"]["output_usd_per_m"] = 0
             with self.assertRaises(LC.Refused):
                 LC.load_prices(write_prices(d, mutate=bad), TODAY)
             def nobatch(m):
@@ -154,7 +154,7 @@ class Estimate(unittest.TestCase):
     def test_method(self):
         prices = LC.fixture_prices(TODAY)
         recs = []
-        for old, c in (("claude-fable-5-2", 0.02), ("gpt-6-astra", 0.02), ("gemini-4-argon", 0.02)):
+        for old, c in (("claude-fable-5-2", 0.02), ("gpt-6-astra", 0.02), ("gemini-4-argon", 0.02)):   # recorded v0.40 usage is Argon's
             recs += [synth_rec(old, c * (1 + i / 10)) for i in range(10)]
         est = LC.make_estimate(prices, "x", BP.build_rows(), recs, TODAY)
         self.assertEqual(est["calls"], 36)
@@ -256,7 +256,7 @@ class Cap(unittest.TestCase):
 
     def test_resume_does_not_resend(self):
         prices = LC.fixture_prices(TODAY)
-        rows = [r for r in BP.build_rows() if r["model"] == "gemini-4-argon"]
+        rows = [r for r in BP.build_rows() if r["model"] == "gemini-4-carbon"]
         n = [0]
 
         def sender(model_id, prompt):
@@ -265,10 +265,10 @@ class Cap(unittest.TestCase):
                     "tokens_out": 100, "tokens_thought": 0}, 1, None
         with tempfile.TemporaryDirectory() as d:
             j = LC.Journal(Path(d) / "j.jsonl")
-            LC.run_sync_model(rows[:5], {"gemini-4-argon": sender}, j, prices, LC.Ledger(2.0, j.spend()), lambda s: None, 0, lambda *a: None)
+            LC.run_sync_model(rows[:5], {"gemini-4-carbon": sender}, j, prices, LC.Ledger(2.0, j.spend()), lambda s: None, 0, lambda *a: None)
             todo = [r for r in rows if LC.call_id(r) not in j.done_ids()]
             self.assertEqual(len(todo), 7)
-            LC.run_sync_model(todo, {"gemini-4-argon": sender}, j, prices, LC.Ledger(2.0, j.spend()), lambda s: None, 0, lambda *a: None)
+            LC.run_sync_model(todo, {"gemini-4-carbon": sender}, j, prices, LC.Ledger(2.0, j.spend()), lambda s: None, 0, lambda *a: None)
             self.assertEqual(n[0], 12)
             self.assertEqual(len(j.done_ids()), 12)
             rec = j.records()[0]
@@ -289,8 +289,8 @@ class Flags(unittest.TestCase):
         named = lambda t: 1 if "Brand" in t else 0       # stub coder
         recs = [self._rec("claude-fable-5-2", "thinking aloud only", "max_tokens", 16384),
                 self._rec("gpt-6.2-astra", "Brand A is good, and more", "incomplete:max_output_tokens", 16384),
-                self._rec("gemini-4-argon", "no names", "FinishReason.MAX_TOKENS", 16384),
-                self._rec("gemini-4-argon", "Brand B", "FinishReason.STOP", 200)]
+                self._rec("gemini-4-carbon", "no names", "FinishReason.MAX_TOKENS", 16384),
+                self._rec("gemini-4-carbon", "Brand B", "FinishReason.STOP", 200)]
         s = LC.summarize(recs, SR, named, today=TODAY)
         self.assertEqual(s["n_stopped_at_limit"], 3)
         self.assertEqual(s["n_stopped_before_brand"], 2)

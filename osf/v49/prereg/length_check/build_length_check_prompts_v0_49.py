@@ -10,7 +10,7 @@ The 12 generic probes (tiers AG and BG: AG1..AG6, BG1..BG6) are taken byte for b
 Opening draw (documented, deterministic): rng = random.Random(490301); for each of the 12 probes in file order,
 opening_id = rng.choice(["Q0", "Q1", "Q2", "Q3", "Q4"]) -- ONE call to choice per probe, so the draw depends only on
 the seed and the probe order. The same opening is used for all three models. Prompt = opening sentence + " " + probe.
-Row order: model (claude-fable-5-2, gpt-6.2-astra, gemini-4-argon), then probe in file order.
+Row order: model (claude-fable-5-2, gpt-6.2-astra, gemini-4-carbon), then probe in file order.
 
 Usage: python3 build_length_check_prompts_v0_49.py [--from-git] [--out PATH]
   default reads the vendored copy (vendor/v40/prereg/probes_v0_40.json); --from-git reads the tag with `git show` and
@@ -30,7 +30,7 @@ PROBES_GIT_PATH = "osf/v40/prereg/probes_v0_40.json"
 PROBES_BLOB_SHA256 = "be66270135ee9101fe9fecef6552b1160a17dc1e0cfae42082e673744be9b306"
 VENDORED_PROBES = HERE / "vendor" / "v40" / "prereg" / "probes_v0_40.json"
 SEED = 490301
-MODELS = ["claude-fable-5-2", "gpt-6.2-astra", "gemini-4-argon"]
+MODELS = ["claude-fable-5-2", "gpt-6.2-astra", "gemini-4-carbon"]
 GENERIC_TIERS = ("AG", "BG")
 # section 5.2 of the r3 draft (Q0 neutral; Q1..Q4 personas), verbatim
 OPENINGS = {

@@ -1,0 +1,26 @@
+{
+  "_note": "Prices read 2026-12-08 by the runner from the vendor pages (Anthropic Batch; OpenAI standard; Google standard paid tier).",
+  "models": {
+    "claude-fable-5-2": {
+      "input_usd_per_m": 4.0,
+      "output_usd_per_m": 20.0,
+      "batch": true,
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_date": "2026-12-08"
+    },
+    "gpt-6.2-astra": {
+      "input_usd_per_m": 8.0,
+      "output_usd_per_m": 40.0,
+      "batch": false,
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "read_date": "2026-12-08"
+    },
+    "gemini-4-carbon": {
+      "input_usd_per_m": 4.0,
+      "output_usd_per_m": 20.0,
+      "batch": false,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "read_date": "2026-12-08"
+    }
+  }
+}
