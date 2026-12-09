@@ -1,0 +1,2129 @@
+{
+  "phase": "v1.21",
+  "stage": "C",
+  "status": "LOCKED (2026-11-24), tag v1.21-prereg-r1",
+  "prereg": "osf/methodology/v1_21/prereg/PRE_REGISTRATION_v1_21.md",
+  "prereg_tag": "v1.21-prereg-r1",
+  "created_utc": "2026-12-08T21:28:08+00:00",
+  "roles": {
+    "J1": "claude-opus-5-5",
+    "J2": "gpt-6.1-sol"
+  },
+  "seeds": {
+    "unit_order": 121000,
+    "selfcon": 121003,
+    "shuffle": 121010,
+    "H4_perm": 121011,
+    "boot": 121020
+  },
+  "draws": {
+    "perm": 10000,
+    "shuffle": 10000,
+    "boot": 10000,
+    "ci": 0.95,
+    "preregistered": true
+  },
+  "bands": {
+    "CONFIRMED_max_abs_rho": 0.3,
+    "FALSIFIED_min_abs_rho": 0.5
+  },
+  "VERDICTS": {
+    "H1_t5": "CONFIRMED",
+    "H2_t5": "MARGINAL",
+    "H3_t5": "CONFIRMED",
+    "H4": "CONFIRMED",
+    "H5_t4": "CONFIRMED",
+    "H6_t5": "MARGINAL",
+    "H7_t5": "CONFIRMED"
+  },
+  "verdicts_before_noise_guard": {
+    "H1_t5": "CONFIRMED",
+    "H2_t5": "MARGINAL",
+    "H3_t5": "CONFIRMED",
+    "H4": "CONFIRMED",
+    "H5_t4": "CONFIRMED"
+  },
+  "noise_guard_applied": false,
+  "GATE": "MARGINAL",
+  "CONSEQUENCE": "NOT PASS: Sentiment is reported as not separable from Presence and not as a separate AIAS component. There is no further Sentiment redesign.",
+  "H1_t5_Judge_Agreement": {
+    "verdict": "CONFIRMED",
+    "alpha_ordinal": 0.8649496093214262,
+    "windows_judged_by_both": 1627,
+    "brand_rho": {
+      "rho": 0.8886363636363637,
+      "abs_rho": 0.8886363636363637,
+      "n": 72,
+      "units_per_category": {
+        "v0.19": 11,
+        "v0.20": 13,
+        "v0.21": 15,
+        "v0.22": 16,
+        "v0.23": 17
+      },
+      "determinable": true,
+      "ci95": [
+        0.7525962002164575,
+        0.93887873402535
+      ]
+    },
+    "alpha_by_category": {
+      "v0.19": 0.8656086715828468,
+      "v0.20": 0.8245511932695424,
+      "v0.21": 0.8335000781159985,
+      "v0.22": 0.8712389687405353,
+      "v0.23": 0.8941638094474179
+    },
+    "kappa_evaluative": 0.7516397071170158,
+    "confusion_J1_rows_J2_cols": {
+      "-2|-2": 3,
+      "-1|-2": 2,
+      "-1|-1": 38,
+      "-1|0": 2,
+      "0|-1": 4,
+      "0|0": 245,
+      "0|1": 30,
+      "1|0": 93,
+      "1|1": 801,
+      "1|2": 48,
+      "2|1": 34,
+      "2|2": 327
+    },
+    "thresholds": {
+      "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+      "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+    }
+  },
+  "H2_t5_Sep_Presence": {
+    "rho": 0.38160618556773346,
+    "abs_rho": 0.38160618556773346,
+    "n": 72,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 13,
+      "v0.21": 15,
+      "v0.22": 16,
+      "v0.23": 17
+    },
+    "determinable": true,
+    "ci95": [
+      0.16265387125226663,
+      0.5521879434285812
+    ],
+    "verdict": "MARGINAL"
+  },
+  "H3_t5_Sep_Consistency": {
+    "rho": 0.05117189061642408,
+    "abs_rho": 0.05117189061642408,
+    "n": 71,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 12,
+      "v0.21": 15,
+      "v0.22": 16,
+      "v0.23": 17
+    },
+    "determinable": true,
+    "ci95": [
+      -0.19138264928165358,
+      0.29677282321943876
+    ],
+    "verdict": "CONFIRMED"
+  },
+  "H4_Retest_t4_t5": {
+    "rho": 0.7805486284289277,
+    "abs_rho": 0.7805486284289277,
+    "n": 66,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 12,
+      "v0.21": 13,
+      "v0.22": 14,
+      "v0.23": 16
+    },
+    "determinable": true,
+    "ci95": [
+      0.5835009443264326,
+      0.8776139999921345
+    ],
+    "p_perm": 9.999000099990002e-05,
+    "perm_seed": 121011,
+    "p_shuffle": 9.999000099990002e-05,
+    "shuffled_mean_rho": -0.0009360784883159031,
+    "shuffle_seed": 121010,
+    "verdict": "CONFIRMED"
+  },
+  "H5_t4_Sep_Presence": {
+    "rho": 0.10336271163359051,
+    "abs_rho": 0.10336271163359051,
+    "n": 70,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 13,
+      "v0.21": 15,
+      "v0.22": 14,
+      "v0.23": 17
+    },
+    "determinable": true,
+    "ci95": [
+      -0.16636234625515825,
+      0.33708434240234025
+    ],
+    "verdict": "CONFIRMED"
+  },
+  "H6_t5_Naming_Frequency": {
+    "rho": 0.38160618556773346,
+    "abs_rho": 0.38160618556773346,
+    "n": 72,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 13,
+      "v0.21": 15,
+      "v0.22": 16,
+      "v0.23": 17
+    },
+    "determinable": true,
+    "ci95": [
+      0.16265387125226663,
+      0.5521879434285812
+    ],
+    "verdict": "MARGINAL"
+  },
+  "H7_t5_Self_Preference": {
+    "delta_points": 1.3561236004249322,
+    "n_own_provider": 577,
+    "n_other": 1049,
+    "j1_provider": "anthropic",
+    "mean_diff_own": 1.6897746967071057,
+    "mean_diff_other": 0.3336510962821735,
+    "verdict": "CONFIRMED"
+  },
+  "secondaries": {
+    "CONTRAST": {
+      "H2_t5": {
+        "rho": 0.29646695691517144,
+        "abs_rho": 0.29646695691517144,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.05278593909892819,
+          0.49355990782704934
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H3_t5": {
+        "rho": 0.14843754529955078,
+        "abs_rho": 0.14843754529955078,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.1096767657796115,
+          0.38882999421400183
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4": {
+        "rho": 0.7825436408977556,
+        "abs_rho": 0.7825436408977556,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.5989772384510081,
+          0.8807486833748189
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": 0.0008271891390270962,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "S_ref": {
+      "H2_t5": {
+        "rho": 0.28802414619179084,
+        "abs_rho": 0.28802414619179084,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.04914856404237162,
+          0.4850191736719976
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H3_t5": {
+        "rho": 0.0916373653399444,
+        "abs_rho": 0.0916373653399444,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.14597690506648361,
+          0.3238105198704265
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4": {
+        "rho": 0.8906727119422126,
+        "abs_rho": 0.8906727119422126,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.7583787313795423,
+          0.945610700085689
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": 0.41720298408996925,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "S_cat": {
+      "H2_t5": {
+        "rho": 0.28802414619179084,
+        "abs_rho": 0.28802414619179084,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.04914856404237162,
+          0.4850191736719976
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H3_t5": {
+        "rho": 0.0916373653399444,
+        "abs_rho": 0.0916373653399444,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.14597690506648361,
+          0.3238105198704265
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4": {
+        "rho": 0.8906727119422126,
+        "abs_rho": 0.8906727119422126,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.7583787313795423,
+          0.945610700085689
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": 0.41720298408996925,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "TONE_NV": {
+      "H2_t5": {
+        "rho": 0.3332466050541104,
+        "abs_rho": 0.3332466050541104,
+        "n": 65,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 14,
+          "v0.22": 13,
+          "v0.23": 15
+        },
+        "determinable": true,
+        "ci95": [
+          0.07396906691360157,
+          0.5394067189778154
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5": {
+        "rho": 0.06050605975843332,
+        "abs_rho": 0.06050605975843332,
+        "n": 64,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 11,
+          "v0.21": 14,
+          "v0.22": 13,
+          "v0.23": 15
+        },
+        "determinable": true,
+        "ci95": [
+          -0.20810331343324737,
+          0.32553196855489547
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4": {
+        "rho": 0.8730745532963647,
+        "abs_rho": 0.8730745532963647,
+        "n": 62,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 11,
+          "v0.21": 13,
+          "v0.22": 13,
+          "v0.23": 14
+        },
+        "determinable": true,
+        "ci95": [
+          0.7247465855740504,
+          0.9338842975206612
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": -0.00024343529701012753,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "S_res": {
+      "H2_t5": {
+        "rho": 0.305208931285747,
+        "abs_rho": 0.305208931285747,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.04624478129371222,
+          0.5095728826569403
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5": {
+        "rho": 0.17851567947867028,
+        "abs_rho": 0.17851567947867028,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.06438952555455883,
+          0.4025338338860527
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4": "not defined: S_res exists at t5 only (coefficients fitted at t4)",
+      "t4_fits": {
+        "v0.19": {
+          "n_t4": 11,
+          "fitted": true,
+          "intercept": 80.91824693083498,
+          "slope": -0.01466217163228658
+        },
+        "v0.20": {
+          "n_t4": 13,
+          "fitted": true,
+          "intercept": 69.03249173184606,
+          "slope": -0.004826743224859456
+        },
+        "v0.21": {
+          "n_t4": 15,
+          "fitted": true,
+          "intercept": 85.51122999963326,
+          "slope": -0.1310911974059398
+        },
+        "v0.22": {
+          "n_t4": 14,
+          "fitted": true,
+          "intercept": 65.89679993040815,
+          "slope": 0.15939456623745146
+        },
+        "v0.23": {
+          "n_t4": 17,
+          "fitted": true,
+          "intercept": 61.134481009452685,
+          "slope": 0.22939165439960818
+        }
+      }
+    }
+  },
+  "S_ref_replication_of_v1_20_H2": {
+    "S_ref_H2_t5": {
+      "rho": 0.28802414619179084,
+      "abs_rho": 0.28802414619179084,
+      "n": 72,
+      "units_per_category": {
+        "v0.19": 11,
+        "v0.20": 13,
+        "v0.21": 15,
+        "v0.22": 16,
+        "v0.23": 17
+      },
+      "determinable": true,
+      "ci95": [
+        0.04914856404237162,
+        0.4850191736719976
+      ],
+      "verdict": "CONFIRMED"
+    },
+    "v1_20_H2_per_wave": {
+      "file": "osf/methodology/v1_20/outputs/v1_20_verdicts.json",
+      "sha256": "042ea8435c98e0579b29aa527568cf7078b503d686b8dd8254122fa523fc7ed6",
+      "verdict": "FALSIFIED",
+      "per_wave": {
+        "t1": {
+          "rho": 0.4771413565591314,
+          "n": 55
+        },
+        "t2": {
+          "rho": 0.44774041679209164,
+          "n": 54
+        },
+        "t3": {
+          "rho": 0.501287109373618,
+          "n": 54
+        }
+      }
+    }
+  },
+  "checks": {
+    "Identity_S_cat_equals_S_ref": {
+      "passes": true,
+      "rho_pairs": {
+        "H2_t5": [
+          0.28802414619179084,
+          0.28802414619179084
+        ],
+        "H3_t5": [
+          0.0916373653399444,
+          0.0916373653399444
+        ],
+        "H4": [
+          0.8906727119422126,
+          0.8906727119422126
+        ]
+      }
+    },
+    "MQ6_positive_control_rho_w_n_named_P_S0_t5": {
+      "rho": 0.9977775246644507,
+      "abs_rho": 0.9977775246644507,
+      "n": 85,
+      "units_per_category": {
+        "v0.19": 13,
+        "v0.20": 17,
+        "v0.21": 18,
+        "v0.22": 17,
+        "v0.23": 20
+      },
+      "determinable": true,
+      "ci95": [
+        0.9851379317218456,
+        1.0
+      ]
+    },
+    "MQ7_negative_control": {
+      "shuffled_mean_rho": -0.0009360784883159031,
+      "threshold": 0.2,
+      "flag_list_composition_driven": false
+    },
+    "MQ9_identification": {
+      "t4": {
+        "units_at_floor": 70,
+        "outside_main_component": 0,
+        "units": [],
+        "share": 0.0,
+        "flag": false
+      },
+      "t5": {
+        "units_at_floor": 72,
+        "outside_main_component": 0,
+        "units": [],
+        "share": 0.0,
+        "flag": false
+      }
+    }
+  },
+  "sensitivities": {
+    "SD_without_Denon": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.8886363636363637,
+          "abs_rho": 0.8886363636363637,
+          "n": 72,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 13,
+            "v0.21": 15,
+            "v0.22": 16,
+            "v0.23": 17
+          },
+          "determinable": true,
+          "ci95": [
+            0.7525962002164575,
+            0.93887873402535
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.38160618556773346,
+        "abs_rho": 0.38160618556773346,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.16265387125226663,
+          0.5521879434285812
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.05117189061642408,
+        "abs_rho": 0.05117189061642408,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.19138264928165358,
+          0.29677282321943876
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.7805486284289277,
+        "abs_rho": 0.7805486284289277,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.5835009443264326,
+          0.8776139999921345
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": -0.0009360784883159031,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.10336271163359051,
+        "abs_rho": 0.10336271163359051,
+        "n": 70,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 14,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.16636234625515825,
+          0.33708434240234025
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    },
+    "S-COI_without_Denon_and_five_agency_brands": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8679257207976985,
+        "windows_judged_by_both": 1537,
+        "brand_rho": {
+          "rho": 0.885308056872038,
+          "abs_rho": 0.885308056872038,
+          "n": 67,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 12,
+            "v0.21": 15,
+            "v0.22": 13,
+            "v0.23": 16
+          },
+          "determinable": true,
+          "ci95": [
+            0.7359690118103059,
+            0.9420023669169331
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8209286069526376,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8825347309084688,
+          "v0.23": 0.8990637350600093
+        },
+        "kappa_evaluative": 0.7484487832890674,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 229,
+          "0|1": 25,
+          "1|0": 91,
+          "1|1": 747,
+          "1|2": 44,
+          "2|1": 33,
+          "2|2": 319
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.3520482204850101,
+        "abs_rho": 0.3520482204850101,
+        "n": 67,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 13,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.10737673668157167,
+          0.5400667173264141
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.07148104742788312,
+        "abs_rho": 0.07148104742788312,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 11,
+          "v0.21": 15,
+          "v0.22": 13,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          -0.1944798648938818,
+          0.33665317006387135
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.8169191919191919,
+        "abs_rho": 0.8169191919191919,
+        "n": 61,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 11,
+          "v0.21": 13,
+          "v0.22": 11,
+          "v0.23": 15
+        },
+        "determinable": true,
+        "ci95": [
+          0.6396396396396397,
+          0.9016181229773462
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": 0.0003357715135722298,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.09633047542569893,
+        "abs_rho": 0.09633047542569893,
+        "n": 65,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 11,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          -0.19275380804112904,
+          0.3472176967475475
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    },
+    "SU_uncentred_ranks": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.8947452165957279,
+          "abs_rho": 0.8947452165957279,
+          "n": 72,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 13,
+            "v0.21": 15,
+            "v0.22": 16,
+            "v0.23": 17
+          },
+          "determinable": true,
+          "ci95": [
+            0.7663890054501342,
+            0.9422988548180706
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.4156378966360845,
+        "abs_rho": 0.4156378966360845,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.20961005718831158,
+          0.5772205383695551
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.11274659084065973,
+        "abs_rho": 0.11274659084065973,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.11268015356193058,
+          0.3431105840672875
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.7910791366906476,
+        "abs_rho": 0.7910791366906476,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.6038852494947298,
+          0.8836132518459231
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": 0.04709521687500835,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.15165839112783205,
+        "abs_rho": 0.15165839112783205,
+        "n": 70,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 14,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.10266663779680124,
+          0.37352043091813836
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    },
+    "S_w_pair_weight_1_over_k_minus_1": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.8856060606060606,
+          "abs_rho": 0.8856060606060606,
+          "n": 72,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 13,
+            "v0.21": 15,
+            "v0.22": 16,
+            "v0.23": 17
+          },
+          "determinable": true,
+          "ci95": [
+            0.7418111753371869,
+            0.9407236335642802
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.3367560561882588,
+        "abs_rho": 0.3367560561882588,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.11884539595286522,
+          0.5113596167427868
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.060156268358239,
+        "abs_rho": 0.060156268358239,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.18545722466747117,
+          0.303498698709416
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.7605985037406484,
+        "abs_rho": 0.7605985037406484,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.5541814319396785,
+          0.8714374311516246
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": 0.0003617143246414737,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.13574139238628152,
+        "abs_rho": 0.13574139238628152,
+        "n": 70,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 14,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.14050785764540646,
+          0.3677802046532903
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    },
+    "S_prior_lambda_0.1": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.8886363636363637,
+          "abs_rho": 0.8886363636363637,
+          "n": 72,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 13,
+            "v0.21": 15,
+            "v0.22": 16,
+            "v0.23": 17
+          },
+          "determinable": true,
+          "ci95": [
+            0.7525962002164575,
+            0.93887873402535
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.38160618556773346,
+        "abs_rho": 0.38160618556773346,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.16265387125226663,
+          0.5521879434285812
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.05117189061642408,
+        "abs_rho": 0.05117189061642408,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.19138264928165358,
+          0.29677282321943876
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.7805486284289277,
+        "abs_rho": 0.7805486284289277,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.5835009443264326,
+          0.8776139999921345
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": -0.0008506392548852475,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.10336271163359051,
+        "abs_rho": 0.10336271163359051,
+        "n": 70,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 14,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.16636234625515825,
+          0.33708434240234025
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    },
+    "S_prior_lambda_10": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.8924242424242425,
+          "abs_rho": 0.8924242424242425,
+          "n": 72,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 13,
+            "v0.21": 15,
+            "v0.22": 16,
+            "v0.23": 17
+          },
+          "determinable": true,
+          "ci95": [
+            0.7597835524252997,
+            0.939183987682833
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.3698235244595664,
+        "abs_rho": 0.3698235244595664,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.15349312628688244,
+          0.5391644328457817
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.06250001907349506,
+        "abs_rho": 0.06250001907349506,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.18361958293298963,
+          0.30776157270119847
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.7605985037406484,
+        "abs_rho": 0.7605985037406484,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.5537306813691049,
+          0.864963362779094
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": -0.0004776025491454854,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.129514723010764,
+        "abs_rho": 0.129514723010764,
+        "n": 70,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 14,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.1425905753569009,
+          0.35859153501546775
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    },
+    "S_floor_3": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.8554930411607936,
+          "abs_rho": 0.8554930411607936,
+          "n": 78,
+          "units_per_category": {
+            "v0.19": 12,
+            "v0.20": 14,
+            "v0.21": 17,
+            "v0.22": 16,
+            "v0.23": 19
+          },
+          "determinable": true,
+          "ci95": [
+            0.7017057738686339,
+            0.920745710115893
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.35966894597593324,
+        "abs_rho": 0.35966894597593324,
+        "n": 78,
+        "units_per_category": {
+          "v0.19": 12,
+          "v0.20": 14,
+          "v0.21": 17,
+          "v0.22": 16,
+          "v0.23": 19
+        },
+        "determinable": true,
+        "ci95": [
+          0.12501688014588455,
+          0.5465005238600549
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.05359318898872509,
+        "abs_rho": 0.05359318898872509,
+        "n": 77,
+        "units_per_category": {
+          "v0.19": 12,
+          "v0.20": 13,
+          "v0.21": 17,
+          "v0.22": 16,
+          "v0.23": 19
+        },
+        "determinable": true,
+        "ci95": [
+          -0.18635535975907747,
+          0.29279705439127035
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.7772292502314101,
+        "abs_rho": 0.7772292502314101,
+        "n": 77,
+        "units_per_category": {
+          "v0.19": 12,
+          "v0.20": 14,
+          "v0.21": 16,
+          "v0.22": 16,
+          "v0.23": 19
+        },
+        "determinable": true,
+        "ci95": [
+          0.5998714604634825,
+          0.8638515760528075
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": 0.0005108679186041833,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.2350655747802308,
+        "abs_rho": 0.2350655747802308,
+        "n": 78,
+        "units_per_category": {
+          "v0.19": 12,
+          "v0.20": 15,
+          "v0.21": 16,
+          "v0.22": 16,
+          "v0.23": 19
+        },
+        "determinable": true,
+        "ci95": [
+          -0.01673668307146132,
+          0.4376622779407179
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    },
+    "S_floor_10": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.9233511586452763,
+          "abs_rho": 0.9233511586452763,
+          "n": 55,
+          "units_per_category": {
+            "v0.19": 10,
+            "v0.20": 10,
+            "v0.21": 11,
+            "v0.22": 12,
+            "v0.23": 12
+          },
+          "determinable": true,
+          "ci95": [
+            0.7828886844526219,
+            0.9668218027039287
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.23466473710262786,
+        "abs_rho": 0.23466473710262786,
+        "n": 55,
+        "units_per_category": {
+          "v0.19": 10,
+          "v0.20": 10,
+          "v0.21": 11,
+          "v0.22": 12,
+          "v0.23": 12
+        },
+        "determinable": true,
+        "ci95": [
+          -0.04246220024650168,
+          0.48213786901110434
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.1115242117319049,
+        "abs_rho": 0.1115242117319049,
+        "n": 54,
+        "units_per_category": {
+          "v0.19": 10,
+          "v0.20": 9,
+          "v0.21": 11,
+          "v0.22": 12,
+          "v0.23": 12
+        },
+        "determinable": true,
+        "ci95": [
+          -0.17431263698065422,
+          0.38653927858904846
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.6882845188284519,
+        "abs_rho": 0.6882845188284519,
+        "n": 52,
+        "units_per_category": {
+          "v0.19": 9,
+          "v0.20": 10,
+          "v0.21": 11,
+          "v0.22": 12,
+          "v0.23": 10
+        },
+        "determinable": true,
+        "ci95": [
+          0.40259179870830364,
+          0.8503850385038504
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": -0.000793009836626918,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.04404360830814824,
+        "abs_rho": 0.04404360830814824,
+        "n": 58,
+        "units_per_category": {
+          "v0.19": 9,
+          "v0.20": 10,
+          "v0.21": 14,
+          "v0.22": 13,
+          "v0.23": 12
+        },
+        "determinable": true,
+        "ci95": [
+          -0.2437981797433192,
+          0.3111783257769022
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "CONFIRMED",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "CONFIRMED",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "PASS"
+    },
+    "TONE_J2": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.8886363636363637,
+          "abs_rho": 0.8886363636363637,
+          "n": 72,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 13,
+            "v0.21": 15,
+            "v0.22": 16,
+            "v0.23": 17
+          },
+          "determinable": true,
+          "ci95": [
+            0.7525962002164575,
+            0.93887873402535
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.3287742535020811,
+        "abs_rho": 0.3287742535020811,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.11432709499311265,
+          0.495351262910165
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.07734377360345014,
+        "abs_rho": 0.07734377360345014,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.17717694018721628,
+          0.32592453490393025
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.7496259351620947,
+        "abs_rho": 0.7496259351620947,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.5344803432466141,
+          0.8609161567612293
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": 0.0010577027214522462,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.079701368006624,
+        "abs_rho": 0.079701368006624,
+        "n": 70,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 14,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.18400461632575738,
+          0.31959429342189166
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    },
+    "S-ATT_v1_11_first_attempt_rule": {
+      "H1_t5_Judge_Agreement": {
+        "verdict": "CONFIRMED",
+        "alpha_ordinal": 0.8649496093214262,
+        "windows_judged_by_both": 1627,
+        "brand_rho": {
+          "rho": 0.8886363636363637,
+          "abs_rho": 0.8886363636363637,
+          "n": 72,
+          "units_per_category": {
+            "v0.19": 11,
+            "v0.20": 13,
+            "v0.21": 15,
+            "v0.22": 16,
+            "v0.23": 17
+          },
+          "determinable": true,
+          "ci95": [
+            0.7525962002164575,
+            0.93887873402535
+          ]
+        },
+        "alpha_by_category": {
+          "v0.19": 0.8656086715828468,
+          "v0.20": 0.8245511932695424,
+          "v0.21": 0.8335000781159985,
+          "v0.22": 0.8712389687405353,
+          "v0.23": 0.8941638094474179
+        },
+        "kappa_evaluative": 0.7516397071170158,
+        "confusion_J1_rows_J2_cols": {
+          "-2|-2": 3,
+          "-1|-2": 2,
+          "-1|-1": 38,
+          "-1|0": 2,
+          "0|-1": 4,
+          "0|0": 245,
+          "0|1": 30,
+          "1|0": 93,
+          "1|1": 801,
+          "1|2": 48,
+          "2|1": 34,
+          "2|2": 327
+        },
+        "thresholds": {
+          "CONFIRMED": "alpha >= 0.667 AND brand rho >= 0.80",
+          "FALSIFIED": "alpha < 0.50 OR brand rho < 0.60"
+        }
+      },
+      "H2_t5_Sep_Presence": {
+        "rho": 0.38160618556773346,
+        "abs_rho": 0.38160618556773346,
+        "n": 72,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          0.16265387125226663,
+          0.5521879434285812
+        ],
+        "verdict": "MARGINAL"
+      },
+      "H3_t5_Sep_Consistency": {
+        "rho": 0.05117189061642408,
+        "abs_rho": 0.05117189061642408,
+        "n": 71,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 15,
+          "v0.22": 16,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.19138264928165358,
+          0.29677282321943876
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "H4_Retest_t4_t5": {
+        "rho": 0.7785536159600998,
+        "abs_rho": 0.7785536159600998,
+        "n": 66,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 12,
+          "v0.21": 13,
+          "v0.22": 14,
+          "v0.23": 16
+        },
+        "determinable": true,
+        "ci95": [
+          0.5809859578065422,
+          0.8748754294496939
+        ],
+        "p_perm": 9.999000099990002e-05,
+        "perm_seed": 121011,
+        "p_shuffle": 9.999000099990002e-05,
+        "shuffled_mean_rho": -0.0008591260965795744,
+        "shuffle_seed": 121010,
+        "verdict": "CONFIRMED"
+      },
+      "H5_t4_Sep_Presence": {
+        "rho": 0.11166493746761384,
+        "abs_rho": 0.11166493746761384,
+        "n": 70,
+        "units_per_category": {
+          "v0.19": 11,
+          "v0.20": 13,
+          "v0.21": 15,
+          "v0.22": 14,
+          "v0.23": 17
+        },
+        "determinable": true,
+        "ci95": [
+          -0.16037584922133538,
+          0.3455123608809461
+        ],
+        "verdict": "CONFIRMED"
+      },
+      "verdicts_before_noise_guard": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "verdicts": {
+        "H1_t5": "CONFIRMED",
+        "H2_t5": "MARGINAL",
+        "H3_t5": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5_t4": "CONFIRMED"
+      },
+      "noise_guard_applied": false,
+      "GATE": "MARGINAL"
+    }
+  },
+  "sensitivity_verdict_changes": [
+    {
+      "sensitivity": "S_floor_10",
+      "hypothesis": "H2_t5",
+      "primary": "MARGINAL",
+      "under_sensitivity": "CONFIRMED"
+    },
+    {
+      "sensitivity": "S_floor_10",
+      "hypothesis": "GATE",
+      "primary": "MARGINAL",
+      "under_sensitivity": "PASS"
+    }
+  ],
+  "sensitivity_note": "A sensitivity never changes a verdict or the gate (section 10).",
+  "descriptives": {
+    "R_star_t5": "v1.14 Stage 2's t5 rank table not supplied"
+  },
+  "inputs": {
+    "stage_j_sha256": "2ccca37c146c29f143ecdde06e17a7d090bca1da61536dd17a64d960ccd34077",
+    "t4_stage1_sha256": "4de97fea86fd7c74f990ba4bdecd43c19aa52afc60278676624374a164f68e2f",
+    "t5_presence_sha256": "764503bfa1dff2e621a2bc31e9faf4a6656ac9a9d3b827af485573e746f17806",
+    "t5_rank_table": null,
+    "v45_pins": {
+      "checkout": "/Users/pablou/aias/_worktrees/v0.45",
+      "head": "f6827c7133c93acabc9494a278f553feff0d04aa",
+      "files": {
+        "osf/v45/data/t5_raw.jsonl": {
+          "sha256": "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3eb",
+          "git_blob": "6c2f74887c4d6c9fc4166d603fd37fa292fc5d51",
+          "tag": "v0.45-acquisition-locked"
+        },
+        "osf/v45/data/coded/v19_phase_a.csv": {
+          "sha256": "070a42ac2d180c27dc1b7ac3a2caaefc107cbab084cb86ff4802d323d19176f8",
+          "git_blob": "0a4bf48763b0025193303ac41f63260d6a79fdd9"
+        },
+        "osf/v45/data/coded/v19_phase_b.csv": {
+          "sha256": "fe38797484a309063f45829c59bb426d8b609aa36b96a7cd674e9a23b8f25f61",
+          "git_blob": "5d70e33e61365ba15ff859f91837d4d2dd3c6c4c"
+        },
+        "osf/v45/data/coded/v20_phase_a.csv": {
+          "sha256": "a059d1509945ca098e50e39d05bc4971696b69648fd8508879f141fb5f4c445e",
+          "git_blob": "e7e98bd51fbb9ad8edccb35d66455ee9347a80b8"
+        },
+        "osf/v45/data/coded/v20_phase_b.csv": {
+          "sha256": "dfd87d5d12c39c4f46548362956d8827ee3f4ca6a0716d6747266a99ae51a6fa",
+          "git_blob": "d748cdab99b6d28f06b969bb7867b12dab951f06"
+        },
+        "osf/v45/data/coded/v21_phase_a.csv": {
+          "sha256": "778f8c510f67638d1865da26b746cf3ec0d74d3d96c2e5b3f9875f26a290c34d",
+          "git_blob": "2555b9fb24a21b9a097115ccb5f15e46a40a3de3"
+        },
+        "osf/v45/data/coded/v21_phase_b.csv": {
+          "sha256": "8d2db644f1a94963bece2ae6e41306c09aa976993ce356ec33541e8ebeb09624",
+          "git_blob": "ad76a85c151502796aaf5d225c509a707b0ecab5"
+        },
+        "osf/v45/data/coded/v22_phase_a.csv": {
+          "sha256": "70895b1e3a149446c59eafbac96f50e4e72ff301726317b15c4729cc14efd19a",
+          "git_blob": "f627bddc9342fadb188e0c9339b34dc62bd08928"
+        },
+        "osf/v45/data/coded/v22_phase_b.csv": {
+          "sha256": "7149b88ed2eaad73b696300095b6240ce7b02d5ca31ca7b49f618b9d93435996",
+          "git_blob": "d509893e117573561337b7cdb129bc8fdb6ecc15"
+        },
+        "osf/v45/data/coded/v23_phase_a.csv": {
+          "sha256": "a5e31c7d0ed442bfdb565ede3b338e803f1817545de59b61989f070f330ff3be",
+          "git_blob": "0616505f2e82c44ad750189083fbd095a2b63fc8"
+        },
+        "osf/v45/data/coded/v23_phase_b.csv": {
+          "sha256": "5b97dc60444fcf7252f42770f383ad62f743989cb0471906768845c4cccab52f",
+          "git_blob": "26a53e14e1f40c24be27da2af2f5adf97710a3e5"
+        },
+        "osf/v45/v45_unit_table.csv": {
+          "sha256": "764503bfa1dff2e621a2bc31e9faf4a6656ac9a9d3b827af485573e746f17806",
+          "git_blob": "ae2613131d3ba24a80a7161d409d1bb43f47fa08"
+        }
+      }
+    },
+    "t5_u0_misses": {
+      "n_misses": 0,
+      "units_with_misses": 0
+    }
+  }
+}
