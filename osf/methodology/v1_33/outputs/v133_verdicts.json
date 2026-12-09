@@ -1,0 +1,21 @@
+{
+  "phase": "v1.33",
+  "STUDY_VERDICT": "NOT RUN",
+  "reason": "v1.21 GATE = MARGINAL; no recorded decision to run",
+  "written_utc": "2026-12-09T00:07:01+00:00",
+  "inputs_sha256": {
+    "channel_map_sha256": "40f3e334c1e2727a901f1dd2a64e264ee8d3047611a5f99bb6b263d8f99ba24d",
+    "crossq_sha256": "6d100aff4805a831f71be1b63fde5c8715b5b5f974521ca4e33bde7136a4babf",
+    "io_sha256": "aeef3d691040bcd56e442d8fcab782f9d94c31b6992bc5f45f83f10f7b3565e5",
+    "presence_locked_sha256": "764503bfa1dff2e621a2bc31e9faf4a6656ac9a9d3b827af485573e746f17806",
+    "presence_sq_sha256": "dbe3d00ca6f12ed1a2c78b94fbf7b2ec8bd93b58cb3970621ebc1df66abd251b",
+    "run_script_sha256": "2ae20f78707f7ab072752c1205726b25dd496de17ab8ec6dc4e5fda7559f2f9e",
+    "scorer_sha256": "017cc8248691b03a85f91953c0bd67458465745a41ab597588a36f54b9b81e69",
+    "stage_j_sha256": "2ccca37c146c29f143ecdde06e17a7d090bca1da61536dd17a64d960ccd34077",
+    "unit_outcomes_t4_sha256": "8edd203b2476d05bdc6b78a8b69141181483520a531e67dd88e22e1cc2ba17d5",
+    "unit_outcomes_t5_sha256": "54fe9834df54623901d6e6b3926f867f6013e1f28c2a08b9d09169de103437dd",
+    "units_t4_sha256": "2fb080fb982256265657244938a0c9c3e2eda09115f20ea3394b1b03bfa6e1ce",
+    "units_t5_sha256": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003",
+    "v1_21_verdicts_sha256": "33966ea66b0302882dddfaad2fa84ccd1b2d113780d4604afb12e2a90ab02e93"
+  }
+}
