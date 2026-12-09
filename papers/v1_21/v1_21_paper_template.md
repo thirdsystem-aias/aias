@@ -21,6 +21,20 @@ header-includes: |
   \usepackage{booktabs}
   \usepackage{array}
   \usepackage{longtable}
+  \usepackage{fancyhdr}
+  \pagestyle{fancy}
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \fancyfoot[C]{\thepage}
+  \fancyfoot[R]{\footnotesize\itshape r1\,\textemdash\,internal draft}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize\itshape r1\,\textemdash\,internal draft}}
+  \renewcommand{\topfraction}{0.9}
+  \renewcommand{\bottomfraction}{0.8}
+  \renewcommand{\textfraction}{0.07}
+  \renewcommand{\floatpagefraction}{0.85}
+  \setcounter{topnumber}{3}
+  \setcounter{totalnumber}{4}
+  \setlength{\emergencystretch}{3em}
 ---
 
 \begin{titlepage}
@@ -39,7 +53,7 @@ Third System™ (research entity; data archive and methodology venue)\\[20pt]
 Pre-registration: \texttt{{{PREREG_TAG}}} (commit \texttt{{{PREREG_COMMIT}}}, locked {{LOCK_DATE}})\\
 OSF deposit of the pre-registration: {{OSF_DEPOSIT}}\\[14pt]
 {{SYNTHETIC_BANNER}}
-\fbox{\parbox{0.8\textwidth}{\centering \textbf{DRAFT r0, internal, {{PAPER_DATE}}.} Not deposited, not submitted, not for circulation. Every number is read from the v1.21 output files by \texttt{fill\_paper\_v1\_21.py}.}}
+\fbox{\parbox{0.8\textwidth}{\centering \textbf{DRAFT r1\,\textemdash\,internal draft, {{PAPER_DATE}}.} Not deposited, not submitted, not for circulation. Every number is read from the v1.21 output files and the r1 check files by \texttt{fill\_paper\_v1\_21.py}.}}
 
 \end{center}
 \end{titlepage}
@@ -76,17 +90,25 @@ The judges, prompt and call parameters are v1.11's, unchanged: J1 Claude Opus 5.
 
 ## 2.4 Hypotheses, gate and consequence
 
-Table: Pre-registered hypotheses (v1.21 §6). MARGINAL otherwise; UNDETERMINED with fewer than 20 units or three categories.
-
-| | Tier | Statistic | CONFIRMED iff | FALSIFIED iff |
-|:---|:---------|:--------------------------------------|:-----------------|:-----------------|
-| H1_t5 | Primary | Ordinal $\alpha$ J1 vs J2 on windows; $\rho_w$(TONE$_{J1}$, TONE$_{J2}$) | $\alpha \ge 0.667$ and $\rho \ge 0.80$ | $\alpha < 0.50$ or $\rho < 0.60$ |
-| H2_t5 | Primary | $\lvert\rho_w$(TONE, $P$)$\rvert$ at $t_5$ | $\le 0.30$ | $\ge 0.50$ |
-| H3_t5 | Primary | $\lvert\rho_w$(TONE, $C^*$)$\rvert$ at $t_5$ | $\le 0.30$ | $\ge 0.50$ |
-| H4 | Primary | $\rho_w$(TONE$_{t_4}$, TONE$_{t_5}$), permutation and within-answer shuffle nulls | $\rho \ge 0.50$, both $p < .05$ | $\rho < 0.30$ or a $p \ge .05$ |
-| H5_t4 | Secondary | $\lvert\rho_w$(TONE, $P$)$\rvert$ at $t_4$ (downgrade only) | $\le 0.30$ | $\ge 0.50$ |
-| H6_t5 | Secondary | $\lvert\rho_w$(TONE, $n_{\text{named}}$)$\rvert$ | $\le 0.30$ | $\ge 0.50$ |
-| H7_t5 | Secondary | Self-preference $\Delta$ of J1 | $\lvert\Delta\rvert \le 5$ | $\lvert\Delta\rvert \ge 10$ |
+\begin{table}[htbp]
+\centering
+\small
+\setstretch{1.15}
+\caption{Pre-registered hypotheses (v1.21 §6). MARGINAL otherwise; UNDETERMINED with fewer than 20 units or three categories.}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.085\linewidth}>{\raggedright\arraybackslash}p{0.1\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}@{}}
+\toprule
+ & Tier & Statistic & CONFIRMED iff & FALSIFIED iff \\
+\midrule
+H1\_t5 & Primary & Ordinal $\alpha$ J1 vs J2 on windows; $\rho_w$(TONE$_{J1}$, TONE$_{J2}$) & $\alpha \ge 0.667$ and $\rho \ge 0.80$ & $\alpha < 0.50$ or $\rho < 0.60$ \\
+H2\_t5 & Primary & $\lvert\rho_w$(TONE, $P$)$\rvert$ at $t_5$ & $\le 0.30$ & $\ge 0.50$ \\
+H3\_t5 & Primary & $\lvert\rho_w$(TONE, $C^*$)$\rvert$ at $t_5$ & $\le 0.30$ & $\ge 0.50$ \\
+H4 & Primary & $\rho_w$(TONE$_{t_4}$, TONE$_{t_5}$), permutation and within-answer shuffle nulls & $\rho \ge 0.50$, both $p < .05$ & $\rho < 0.30$ or a $p \ge .05$ \\
+H5\_t4 & Secondary & $\lvert\rho_w$(TONE, $P$)$\rvert$ at $t_4$ (downgrade only) & $\le 0.30$ & $\ge 0.50$ \\
+H6\_t5 & Secondary & $\lvert\rho_w$(TONE, $n_{\text{named}}$)$\rvert$ & $\le 0.30$ & $\ge 0.50$ \\
+H7\_t5 & Secondary & Self-preference $\Delta$ of J1 & $\lvert\Delta\rvert \le 5$ & $\lvert\Delta\rvert \ge 10$ \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 The gate is FAIL if any of H1_t5, H2_t5, H3_t5 or H4 is FALSIFIED; UNDETERMINED if any of them is UNDETERMINED; PASS if all four are CONFIRMED and H5_t4 is not FALSIFIED; MARGINAL otherwise. A noise guard reports H2_t5, H3_t5 and H5_t4 as UNDETERMINED if H1_t5 or H4 is FALSIFIED. This is the last Sentiment redesign: a gate other than PASS reports Sentiment as not separable from Presence, with no further redesign, and no sensitivity or secondary result can change the gate.
 
@@ -122,7 +144,11 @@ Table: Pre-registered rows at $t_5$ (and $t_4$ for H5_t4). $\rho_w$ is the poole
 
 {{H6_TEXT}}
 
-\needspace{16\baselineskip}
+{{H7_TEXT}}
+
+{{RSTAR_TEXT}}
+
+\needspace{8\baselineskip}
 
 ## 4.2 Secondary measures, checks and sensitivities
 
@@ -176,7 +202,11 @@ Table: Exploratory (v1.21 §10, RQ3): described, never tested, never used to cho
 
 # Data and code availability {-}
 
+\sloppy
+
 {{DATA_TEXT}}
+
+\fussy
 
 # Declarations {-}
 

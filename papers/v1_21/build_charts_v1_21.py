@@ -137,8 +137,13 @@ def chart_waves():
     ax.plot([3.4], [V["secondaries"]["S_ref"]["H2_t5"]["rho"]], "o", color=GREY, ms=5, zorder=2)
     ax.plot([3.4], [V["H2_t5_Sep_Presence"]["rho"]], "o", color=INDIGO, ms=6, zorder=3)
     for xi, a, b in zip(x + [3.4], t + [V["H2_t5_Sep_Presence"]["rho"]], s + [V["secondaries"]["S_ref"]["H2_t5"]["rho"]]):
-        ax.text(xi + 0.06, a - 0.012, f"{a:.3f}", color=INDIGO, fontsize=7, va="top")
-        ax.text(xi + 0.06, b + 0.012, f"{b:.3f}", color=GREY, fontsize=7, va="bottom")
+        # r1: the higher value is labelled above its point and the lower below, a fixed 9 pt away, so close pairs
+        # (t1: 0.471 and 0.477) no longer overlap each other or the lines
+        for v, col in ((a, INDIGO), (b, GREY)):
+            up = v >= (b if v is a else a)
+            ax.annotate(f"{v:.3f}", (xi, v), xytext=(0, 9 if up else -9), textcoords="offset points", color=col,
+                        fontsize=7, ha="center", va="bottom" if up else "top", zorder=5,
+                        bbox=dict(boxstyle="square,pad=0.1", fc="white", ec="none", alpha=0.85))
     ax.axvline(2.7, color=LIGHT, lw=0.8)
     ax.text(2.75, 0.04, "confirmatory\nwave", fontsize=7, color=GREY, va="bottom")
     ax.text(1.0, 0.04, "legacy waves, exploratory (described, not tested)", fontsize=7, color=GREY, ha="center", va="bottom")

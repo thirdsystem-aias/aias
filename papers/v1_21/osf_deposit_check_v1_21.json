@@ -1,0 +1,1177 @@
+{
+ "node": "ec6wh",
+ "checked_utc": "2026-12-09T06:13:28+00:00",
+ "files": [
+  {
+   "path": "methodology/v1_21/prereg/LOCK_MANIFEST_v1_21.sha256",
+   "sha256": "8c3fe922ceaaf91bc51df6b339e41112e49ca9db860cfc36bb1f1eca206d9f1d",
+   "size": 3981,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/prereg/LOCK_MANIFEST_v1_21_DRAFT.sha256",
+   "sha256": "908e5c15396593b350a87f3b0ff9bcdfcfcd918fb5b2ef0315a3cc5b34fb3fbe",
+   "size": 3990,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/prereg/PRE_REGISTRATION_v1_21.md",
+   "sha256": "8b9b0e6323febab0345a129e2bf98df1d3fd964e9c2e22a71b0ff6de14dcae39",
+   "size": 58046,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/prereg/PRE_REGISTRATION_v1_21_DRAFT_r1.md",
+   "sha256": "08d6df91b2ecfe1a3128e36e4ffbcf09488d61d59921c9c8357482c6fed4783c",
+   "size": 43115,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/prereg/PRE_REGISTRATION_v1_21_DRAFT_r2.md",
+   "sha256": "303cb6b5fbec92833fd3576bff1dbef440cf9cf17dc9797c88a5ad8597062375",
+   "size": 48069,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/prereg/PRE_REGISTRATION_v1_21_DRAFT_r3.md",
+   "sha256": "489aed7281483567ce3efcde4b1e0cd4ef2054c20ea5950d5bad05a21c8910ff",
+   "size": 56688,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/prereg/u0_v1_21.json",
+   "sha256": "2964de6045ccd9105853601cfaef6ebb9bee74250fe1e177faf3243414c773c3",
+   "size": 4804,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/prereg/units_v1_21.csv",
+   "sha256": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003",
+   "size": 1096429,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/build_fixtures_v1_21.py",
+   "sha256": "6dba84a840df69e1d07d54721d40244d3940fe513c21c1721c7b4eedd54c5302",
+   "size": 7217,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/confirmed/fixture.json",
+   "sha256": "f3bb27e41e4d26036aad3707875c1061517f6fd99400d2249428af46fa37b84c",
+   "size": 136,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/confirmed/presence.csv",
+   "sha256": "f56567261178a11781d0f68ff364ea4423450f04b92f72b7e7b25ce993592f5e",
+   "size": 2939,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/confirmed/unit_outcomes_t4.csv",
+   "sha256": "66738ccf92c57558a79d586cd9b6e33dfc51bd1186b7b20365f1887a47a7937f",
+   "size": 201232,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/confirmed/unit_outcomes_t5.csv",
+   "sha256": "bc6e67e35850f92c399b9806094e8becc8efa6e49c2279f4565ba8b33917b305",
+   "size": 198708,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/falsified/fixture.json",
+   "sha256": "5352c884e3744d76c68c8b6d9eb2634c122c7de5584a3884f94a13e068c33b20",
+   "size": 136,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/falsified/presence.csv",
+   "sha256": "cab30fc897fabb73e3bd5437134bf7747cdfd7cde65bb6f36411f708da44b802",
+   "size": 2948,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/falsified/unit_outcomes_t4.csv",
+   "sha256": "3785c3a265e42f6d45690ef72f9c7b85cc1a434da94b90543adcb38b1eca5dd6",
+   "size": 195934,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/falsified/unit_outcomes_t5.csv",
+   "sha256": "57a61419da30c6de95bd4b6854b1a31393def56f8768692f34cb33a9f9f1d85c",
+   "size": 199731,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/judge_noise/fixture.json",
+   "sha256": "cdcf00452a05f3afbecb36ddae23e809911cd728121bd4d264156bab65121234",
+   "size": 138,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/judge_noise/presence.csv",
+   "sha256": "1edf8819aa0ea637ec6e1dc4465e752a6e4f7b7559c50b0476a6a7d93ac573a8",
+   "size": 2941,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/judge_noise/unit_outcomes_t4.csv",
+   "sha256": "393edf5ad6a212c5b404a5cf5cd56fb3cf28a9800090b79ed91d0e0314e59a96",
+   "size": 204784,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/judge_noise/unit_outcomes_t5.csv",
+   "sha256": "8d9178a887833cafa35237165254ab2c5ce63d293b87c2c5ad72c0971be99996",
+   "size": 203857,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/marginal/fixture.json",
+   "sha256": "f48bbff7c17c5a8a53a59a2a7e8b50f18514f2010e074cb1711b0356c60e68c3",
+   "size": 135,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/marginal/presence.csv",
+   "sha256": "d3c9dc857ae358c9b17af192069997a20ee34bb139b2b2fa55a820ba2c072972",
+   "size": 2950,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/marginal/unit_outcomes_t4.csv",
+   "sha256": "bc154ea261b608beca4b92ce66ff2126b728c1696c9ae3be47d90a445682dfeb",
+   "size": 200680,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/marginal/unit_outcomes_t5.csv",
+   "sha256": "df3caeda0307786136930f1706b89c61364a836265c07d3f15eaffee210e8181",
+   "size": 200995,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/retest_fail/fixture.json",
+   "sha256": "5c24fceef8240f17dbeaa2d7265cc0f06abf080258a87534a3559d74328e3a72",
+   "size": 138,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/retest_fail/presence.csv",
+   "sha256": "63aae2767e76e884de62aed2031deee719e4215b051d387431b8002e4cae15fe",
+   "size": 2947,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/retest_fail/unit_outcomes_t4.csv",
+   "sha256": "88d79494474c7c2064abd63e6a743b20f6f1876b582cce7a875e2c9d3fb1c881",
+   "size": 194156,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/retest_fail/unit_outcomes_t5.csv",
+   "sha256": "ed8c0ea1509f1f8dd931207c2aea6e05acfefa36f2447d77297f64605991ad43",
+   "size": 191816,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/two_cats/fixture.json",
+   "sha256": "4158b98165c463aaeb20cb3ee73ac549ac14ed523b1a7aaffef548f19ea9b808",
+   "size": 135,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/two_cats/presence.csv",
+   "sha256": "5ef2188a7dbf0e4107e733f8d1450a285c77ac51a984bfc170b96747b415dcf1",
+   "size": 1194,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/two_cats/unit_outcomes_t4.csv",
+   "sha256": "ee994a2536462ade935a4f7f25c1aa5efcc300957428f89d5df55156f3f46807",
+   "size": 79415,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/fixtures/two_cats/unit_outcomes_t5.csv",
+   "sha256": "a77408b8e44253fa54959fc9f73b0042a1be098a1f28bd1aa1c8d60b8f563b81",
+   "size": 81629,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/tests/test_score_v1_21.py",
+   "sha256": "d091f4a0b0a83a84aed45d3f0816bceaadf3bc33aa14abed68d5a79899ac97cb",
+   "size": 39946,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/scripts/score_v1_21.py",
+   "sha256": "2792f429952f5db78475bb1b8079ca397bd4e8381daee7ebbd3151fe4394c3e4",
+   "size": 81368,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/scripts/judge_t5_v1_21.py",
+   "sha256": "c26ff3324a491038b3fa3ed2d18953c82d46ac546b5b6ab9ce5401ff1ff782e9",
+   "size": 33940,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/scripts/u0_t5_v1_21.py",
+   "sha256": "d7897dfb9b6e351d51cf0b0237fce81e1d45c91b20c49d50bf1d929091b99b61",
+   "size": 29892,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/anchor/DEVIATIONS.md",
+   "sha256": "3f250f30e467825edbd575ba2bf19442c0ef7f1bcb94852ea7127913e35c7c9d",
+   "size": 5825,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/anchor/git_anchor_v1_21.json",
+   "sha256": "9817cdb3fe988d55aa5774cc18b7cf0ed261b39724130b2004f43b263074d41b",
+   "size": 8236,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/README_DRYRUN.md",
+   "sha256": "30c395e512343e2c886f46aa1137452d8ce4f2bd4b5bcfccab70da6b0939f315",
+   "size": 3685,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/confirmed/stage_j_v1_21.json",
+   "sha256": "4820396499116215e9a79b9ecb926e3fa92f8845aeaca24e6eb5dff3d6b7e1d7",
+   "size": 105174,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/confirmed/unit_outcomes_t4_v1_21.csv",
+   "sha256": "e0449c6d10e1c94f80906494d12be43e5333d5b7b4b9d85eb6d2865868341f42",
+   "size": 201232,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/confirmed/unit_outcomes_t5_v1_21.csv",
+   "sha256": "fb9d7abddf731746a302fde02a1e84effcfec90a9c441b9604112a404d59b1e2",
+   "size": 198708,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/confirmed/v1_21_verdicts.json",
+   "sha256": "6c4312f4be7254f0c5535047b901bf44ec652686f78a3b8fa4a795b7a05d74fe",
+   "size": 51877,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/confirmed/values_v1_21.json",
+   "sha256": "0d2eed9c65bf856d584f3792e1d93498fb774cb3f4a58e506fc765c6b9b3313a",
+   "size": 109567,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/falsified/stage_j_v1_21.json",
+   "sha256": "c5b8afddf2842e4b5232c5d955b74f9af45b4242f54c4bc3b31a83c08c1e2c1c",
+   "size": 105211,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/falsified/unit_outcomes_t4_v1_21.csv",
+   "sha256": "1fd89ae454ecb0ed9741d28a7cd4a3f5c230585bf349268400864540b7b6699a",
+   "size": 195934,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/falsified/unit_outcomes_t5_v1_21.csv",
+   "sha256": "acc7afb90026c8d0499248ff71bf99c70f137dcba311a97c97b52dfde58f8198",
+   "size": 199731,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/falsified/v1_21_verdicts.json",
+   "sha256": "2a00b7861d3ce730d9f2ab580497c367bff137e5b20507dd69eba38171961083",
+   "size": 51218,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/falsified/values_v1_21.json",
+   "sha256": "7c5675da8d31b07697681abf8c16895abb05456f95908996196a12deaf0ba10f",
+   "size": 108993,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/judge_noise/stage_j_v1_21.json",
+   "sha256": "1c42ee3d086240b1531f378f908d754b89668a90ea6be3be35294a4bbe30b4aa",
+   "size": 105559,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/judge_noise/unit_outcomes_t4_v1_21.csv",
+   "sha256": "9c5cd4b8450f3130c71815dc328877f8338564f5bac0ff574ecaeab455bb6613",
+   "size": 204784,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/judge_noise/unit_outcomes_t5_v1_21.csv",
+   "sha256": "5e550d22018a37d0728c881369d1f952298598f47497183e50ed1be59fbb1d7c",
+   "size": 203857,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/judge_noise/v1_21_verdicts.json",
+   "sha256": "59e3d0c040275d6247451440d899a5365c4394ac7d55991964c7700a0fd09357",
+   "size": 55249,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/judge_noise/values_v1_21.json",
+   "sha256": "942446cd4f626f7e4a32548da00e8b1bd7b1c4a77618fafed21cb04e037d7d00",
+   "size": 122549,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/marginal/stage_j_v1_21.json",
+   "sha256": "a6935f965d3e125f1ba8d38aa1173ce6dbcc7b38898a68093a0eb6891f148bcb",
+   "size": 105263,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/marginal/unit_outcomes_t4_v1_21.csv",
+   "sha256": "9566bcae5f743a3af33e9fdfed2fba2876af58fc0d67569b9340c2f52365065c",
+   "size": 200680,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/marginal/unit_outcomes_t5_v1_21.csv",
+   "sha256": "bb783f6efcfab9f33039b8a3dca67c16473c9343ffdcba9950f40547db0ab807",
+   "size": 200995,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/marginal/v1_21_verdicts.json",
+   "sha256": "6152c4d0a2b927dd19b9b51bac1c59bcaba7aa109eeeb592e593700a87e8ec41",
+   "size": 51828,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/marginal/values_v1_21.json",
+   "sha256": "79249225d4334400ac29ea66de6d493e2fbe63eb634e43a4dde831472726ffa1",
+   "size": 109603,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/retest_fail/stage_j_v1_21.json",
+   "sha256": "9249055ac6a152d9d3f24b50f143fbb1352a4395d3bf723cc95c69349884d049",
+   "size": 105078,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/retest_fail/unit_outcomes_t4_v1_21.csv",
+   "sha256": "7f151b03ba97014412067d115aaa6de66514c4d54fcaa7510882b6501a188cbe",
+   "size": 194156,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/retest_fail/unit_outcomes_t5_v1_21.csv",
+   "sha256": "b4b70ad4d479c33eb6515b28705038cc34e6c67d6b905ff9dccd4b5c79e4bdda",
+   "size": 191816,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/retest_fail/v1_21_verdicts.json",
+   "sha256": "5665ac0188b7f604c56c0b5060fc62ed15758fe7a5ce48249f411a444fd37a81",
+   "size": 51531,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/retest_fail/values_v1_21.json",
+   "sha256": "a3fd2117311587cc37c3edf4726ea1d59ef8f87687afc26a303adb9416c07402",
+   "size": 109306,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/two_cats/stage_j_v1_21.json",
+   "sha256": "7b1b56a8734b9a351495f95c3e20f99ffc85067f6247d71e98251aebd93cac6e",
+   "size": 44804,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/two_cats/unit_outcomes_t4_v1_21.csv",
+   "sha256": "8e51dac39d0a15c7c9240dfc54dbb6c814c909718292c6dc9297643766d40fb5",
+   "size": 79415,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/two_cats/unit_outcomes_t5_v1_21.csv",
+   "sha256": "ac97775fff768aa9408f39a26550a5a6c2273f9a6b0e2043def389bc1334895c",
+   "size": 81629,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/two_cats/v1_21_verdicts.json",
+   "sha256": "95fc7730aef6474e240cad860e2c1caef4fc176f1b7b6535ff712a6ea1d8c760",
+   "size": 45404,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/dryrun/two_cats/values_v1_21.json",
+   "sha256": "5d661d9df709ad6fcdaf8d8aad11ae7f51611cad3e343ea304d3d127d4a64098",
+   "size": 88223,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true,
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/judge_tests/test_judge_t5_v1_21.py",
+   "sha256": "e690b686d8feb6da38c74bdeeb298525df99af28e6834e963fac2ee315a83d02",
+   "size": 28105,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/postlock/DEVIATIONS_continued_v1_21.md",
+   "sha256": "15e0e590494214bb44a1fee7a389a6e60a3b52a990a83b9e66f639d7bf94a660",
+   "size": 6000,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/u0_tests/test_u0_t5_v1_21.py",
+   "sha256": "36132c7832c4d40c8c5e2b5acc484a58d5f791794c1ee075da3d2781230be199",
+   "size": 19148,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/data/batches_v1_21.jsonl",
+   "sha256": "4225bef1c4711b568931bef8b4a5b4ba0754092a0fb9f93390f8a336e61510a8",
+   "size": 700252,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/data/dry_run_judge_v1_21.txt",
+   "sha256": "4b70baad9f9b5b116e6304c1c408356cd11fc1c3da7e7510ffb539dfd81ffa88",
+   "size": 1106,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/data/guard_log_v1_21.jsonl",
+   "sha256": "13a4a4b96aadd696f037d2aff39cd8fc9cec695e03d49bb8f8887d4c844d865e",
+   "size": 1674,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/data/judge_raw_v1_21.jsonl",
+   "sha256": "6bde7bb9bb72babc17538d6fb1e3900083ebdfff34a84af1259ff7dc739a2e73",
+   "size": 5161582,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/data/plan_v1_21.json",
+   "sha256": "2a0a9b603b1980774f4c1edfe802881a8c7d6119e08627ac5186303fe514538b",
+   "size": 1264,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/outputs/judge_outputs_frozen_v1_21.json",
+   "sha256": "53cf55fb4ddc00cc1388b763a2129a770a471e6193382bd0c0520618895aa731",
+   "size": 2259,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/outputs/stage_j_v1_21.json",
+   "sha256": "2ccca37c146c29f143ecdde06e17a7d090bca1da61536dd17a64d960ccd34077",
+   "size": 176998,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/outputs/unit_outcomes_t4_v1_21.csv",
+   "sha256": "8edd203b2476d05bdc6b78a8b69141181483520a531e67dd88e22e1cc2ba17d5",
+   "size": 298465,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/outputs/unit_outcomes_t5_v1_21.csv",
+   "sha256": "54fe9834df54623901d6e6b3926f867f6013e1f28c2a08b9d09169de103437dd",
+   "size": 315278,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/outputs/exploratory_t1_t3_v1_21.json",
+   "sha256": "a717b5d83428dc2797a17ba1d3ce1371eb2ff0a8c65167731f01daacc4e8cb55",
+   "size": 54138,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/outputs/v1_21_verdicts.json",
+   "sha256": "33966ea66b0302882dddfaad2fa84ccd1b2d113780d4604afb12e2a90ab02e93",
+   "size": 55747,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_21/outputs/values_v1_21.json",
+   "sha256": "50509e1b5d89a35d3308ce4a8ac6a54f33f2b75f015b387ca114dc237381e859",
+   "size": 113595,
+   "git": {
+    "HEAD": true,
+    "origin/v1.21-u0": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/anchor/DEVIATIONS.md",
+   "sha256": "5bc7ec67938e9b4eedbdf3e8b6816d9a0d1883f09e9f925c472cc0b851569509",
+   "size": 18794,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/anchor/osf_anchor_v1_33.json",
+   "sha256": "659a10be9adeb61f001c465e183716cd42a6d5ed1230477b138e462965155a7f",
+   "size": 6222,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/CHANGES_r0_to_r1.md",
+   "sha256": "5c92b44a3c7e6b6122f97743bbd222b7d6743f87b81b56d382903e32a69eb8ea",
+   "size": 7047,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/CHANGES_r1_to_r2.md",
+   "sha256": "cb7191555a80f8c139fc27887af5ad6f266286f05e4ee49af1c18269369bb332",
+   "size": 6280,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/LOCK_MANIFEST_v1_33.sha256",
+   "sha256": "2e1b78a1a7dd1546a98a0e91681f5ef5a56fd54e59d33f63bc98aa15f8c332eb",
+   "size": 6595,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/PRE_REGISTRATION_v1_33.md",
+   "sha256": "744626e4f0df1b20a845a723ebc6f2e56b9d7c5f184e73b310c277053bce5eb6",
+   "size": 110093,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/PRE_REGISTRATION_v1_33_DRAFT_r0.md",
+   "sha256": "63fa5b1e7f08f46153e509f96a0e3577663500a09b2919060b84348604044275",
+   "size": 72709,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/PRE_REGISTRATION_v1_33_DRAFT_r1.md",
+   "sha256": "8b83164ba96f684d76b408e925862bc23063055088900b43756c852c2335730f",
+   "size": 92796,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/PRE_REGISTRATION_v1_33_DRAFT_r2.md",
+   "sha256": "d9018777d432daf1b16b2fd8458e8515259f822a74b5b62feef013a505c7913d",
+   "size": 109442,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/build_channel_map_v1_33.py",
+   "sha256": "f9a34a45f11f32f9bc7f2cfab759a989107d3a4edad903c1e33afb6e18c77cfd",
+   "size": 2950,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/channel_map_v1_33.json",
+   "sha256": "40f3e334c1e2727a901f1dd2a64e264ee8d3047611a5f99bb6b263d8f99ba24d",
+   "size": 1154,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/coi_copy_v1_33.json",
+   "sha256": "d447b59954ec1608c8caef27c6385f0c25d815309dceb503e66d9b59843e1088",
+   "size": 784,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/copy_coi_v1_33.py",
+   "sha256": "9bf3faa7f71af823d5f45a81908ca7762d9da045fa15269fb6ad08790b71316d",
+   "size": 2722,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/pg3_matcher_v1_33.json",
+   "sha256": "768db92fc086a4df77b3c00dc46ed091796a700a585543368d1d4906617282c7",
+   "size": 7102,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/pg3_matcher_v1_33.py",
+   "sha256": "b5f27084e42b837fbeddf961909fd2d3be1105dbd119204375af8d930548651d",
+   "size": 4021,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/prereg/verify_lock_v1_33.sh",
+   "sha256": "10e937d79ce608942ae966722ec6f6fa2687762cc3ad4f23a4c1256d7f0a5e42",
+   "size": 1314,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/outputs/v133_verdicts.json",
+   "sha256": "20c636849a67d51d68ee5cfcc13e88b8438a9c634266857dc16e685fec2c311d",
+   "size": 1399,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/postlock/KIT_COMPLETE_v1_33.md",
+   "sha256": "9a764e109564376322a9432cdcff33b584926848954cb9682053f107c7ae29c7",
+   "size": 9942,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/postlock/cap5_oracle_v1_33.json",
+   "sha256": "26d001627102cb6b799a572b86bafd3c8349c2bb04eb64dc377162115e382b82",
+   "size": 336,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/postlock/fixture_reproduction_v1_33.json",
+   "sha256": "7f8cc6ddccb9d90b313cd868ca95d841bf30d2b3d7711d2a2e3caf42a6320212",
+   "size": 1359,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/postlock/test_log_v1_33.txt",
+   "sha256": "0cfeb3c356e5ef44d3f88de606c9e443f4a15c72e0c7e0aef84e7162d6530f3e",
+   "size": 5236,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/scripts/crossq_v1_33.py",
+   "sha256": "6d100aff4805a831f71be1b63fde5c8715b5b5f974521ca4e33bde7136a4babf",
+   "size": 6247,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/scripts/io_v1_33.py",
+   "sha256": "aeef3d691040bcd56e442d8fcab782f9d94c31b6992bc5f45f83f10f7b3565e5",
+   "size": 26225,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/scripts/run_v1_33.py",
+   "sha256": "2ae20f78707f7ab072752c1205726b25dd496de17ab8ec6dc4e5fda7559f2f9e",
+   "size": 52157,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/scripts/tests/fixtures_v1_33.py",
+   "sha256": "d55510fb7f64ef0e8e825be8b5c54751fe71243382341f623a4f9fdbb166cee2",
+   "size": 7231,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/scripts/tests/test_crossq_v1_33.py",
+   "sha256": "4a5f62317b63c70ffdf49ec3abffa6584baa51f728d292f8388a238bd623defd",
+   "size": 9268,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/scripts/tests/test_io_v1_33.py",
+   "sha256": "322522d289553aefd51df9b63ddeac11d3cb7401aac62dab6d5f68669c774b02",
+   "size": 12053,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  },
+  {
+   "path": "methodology/v1_33/scripts/tests/test_run_v1_33.py",
+   "sha256": "0b7d9ba0c751110db72f01283f91d7f8776817476b72943ddd12fafbd289c619",
+   "size": 10909,
+   "git": {
+    "origin/sentiment-typology-prereg": true
+   },
+   "match": true
+  }
+ ],
+ "n_files": 113,
+ "n_match": 113,
+ "script_sha256": "f5f7116e7d09eda8132793dc3c63d7dd7e7202483fee09c42f68b70befd99d86"
+}

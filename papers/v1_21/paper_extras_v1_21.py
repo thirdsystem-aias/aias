@@ -1,8 +1,8 @@
 """
-paper_extras_v1_21.py - the r0 draft's added sections (gate reading, H6 note, sensitivities table, predictions,
-exploratory RQ3, consequences, deviations, data availability). Every number is read from a file passed in; the
-only fixed facts are the author's decisions of 8 December 2026 named in CONSEQ/PAPER_B (source: the program's
-control record; marked [DRAFT NOTE] for confirmation).
+paper_extras_v1_21.py - the draft's added sections (gate reading, H6 note, H7 window count, R* descriptive,
+sensitivities table, predictions, exploratory RQ3, consequences, deviations, data availability). Every number is read
+from a file passed in; the only fixed facts are the closures of 8 December 2026 named in PAPER_B (r1: wording from the
+programme's study list, studies #18 to #24).
 """
 
 
@@ -105,22 +105,63 @@ def conseq_text(v133, v133_sha):
             f"SHA-256 (`{v133['inputs_sha256']['v1_21_verdicts_sha256'][:12]}`).")
 
 
-def paper_b_text():
-    return ("Paper B was to compare the judges with students' human labels under its own pre-registration (tag "
-            "`v1.11-paperB-prereg-r1`). No label was read for this paper. On 8 December 2026, after this gate, the author "
-            "closed the remaining Sentiment Paper B studies (programme study list #18 to #20, and #21 to #23: v1.31, "
-            "v1.23 and v1.24, which were never locked or run). Sentiment results (v1.20, v1.21) therefore remain "
-            "AI-judged descriptions, with no human-label validation planned. [DRAFT NOTE: confirm the wording and that "
-            "#18 to #20 are the studies meant; source: the programme's control record of 8 December 2026, 4:54 pm and "
-            "6:03 pm CT.]")
+def paper_b_text(pb):
+    """pb: title and lock date of v1.11 Paper B's pre-registration, read at its tag by the filler."""
+    return (f"Paper B was to compare the judges with students' human labels under its own pre-registration (tag "
+            f"`v1.11-paperB-prereg-r1`, locked {pb['lock_date']}: \"{pb['title']}\"). Its scope is that of study #18 "
+            "of the programme's study list, validation against human-labeled answers. No label was read for this paper. "
+            "On 8 December 2026, after this gate, the remaining Sentiment Paper B studies were closed: #18 to #20 "
+            "(validation against human-labeled answers, agreement between classifiers, stability across model versions) "
+            "closed with this result, and #21 to #23 (sensitivity to sentiment priming, the valence signature of phantom "
+            "brands, an identity-load moderator) closed without ever being locked or run. All six are kept as records. "
+            "Study #24, the sentiment typology (v1.33), was NOT RUN under its own locked rule because this gate was "
+            "MARGINAL (v1.33 §4.4; next paragraph). Sentiment results (v1.20, v1.21) therefore remain AI-judged "
+            "descriptions, with no human-label validation planned.")
 
 
-def dev_text(fz, d, sj_desc):
+def h7_text(chk, d):
+    h7 = d["H7_t5_Self_Preference"]
+    lo = chk["left_out"]
+    n = h7["n_own_provider"] + h7["n_other"]
+    if not lo:
+        return f"H7_t5 counted {n:,} windows, all {chk['stage_j_t5_rows']:,} judged windows."
+    items = "; ".join(f"{x['brand']} ({x['category']}, answer by {x['model']}): {', '.join(x['reasons'])}" for x in lo)
+    return (f"**Window count of H7_t5.** H7_t5 counts {n:,} windows ({h7['n_own_provider']:,} in answers by J1's "
+            f"provider, {h7['n_other']:,} in others), {len(lo)} fewer than the {chk['units_csv_rows']:,} judged. The locked "
+            "rule counts only windows with valid J1 and J2 outputs that both refer to the brand (v1.11's H9, applied by "
+            f"`score_v1_21.h7_t5`). The window left out: {items}. "
+            + ("Its text describes Cadillac's founding \"from the remnants of the Henry Ford Company\", so both judges "
+               "read it as not about Ford. " if len(lo) == 1 and "Henry Ford Company" in (lo[0]["window_text"] or "")
+               else "")
+            + "A check written for this "
+            f"draft (`check_h7_count_v1_21.py`, output `h7_window_count_v1_21.json`) applies the same filter to the Stage J "
+            f"unit outcomes and reproduces the count of {chk['counted_by_filter']:,}. There is no duplicate and no missing "
+            "judge record. The verdict is unchanged.")
+
+
+def rstar_text(rs):
+    r = rs["rho_w_TONE_vs_modal_position"]
+    c = r.get("ci95") or [None, None]
+    return (f"**TONE beside Ranking (descriptive).** The pre-registration lists $\\rho_w$(TONE, $R^*$) at $t_5$, with "
+            "$R^*$ v1.14's modal position, as a descriptive with no gate role (§4.3, §10). Stage C ran without v1.14 "
+            "Stage 2's $t_5$ rank table, so the scorer did not compute it. The table exists (branch `v1.14-stage2`, commit "
+            f"`{rs['rank_table']['commit'][:8]}`, `rank_table_t5_v1_14.csv`, SHA-256 `{rs['rank_table']['sha256'][:12]}`, "
+            "equal to the hash Stage 2 recorded). For this draft $R^*$ was rebuilt from it with v1.14's own rule "
+            f"(lead-item rule, search off, the three retest models, rating floor of six rankable mentions): "
+            f"{rs['R_star_rated']} units were rated. The locked scorer's `sep` then gave $\\rho_w$ = {f3(r['rho'])} "
+            f"[{f3(c[0])}, {f3(c[1])}] on {r['n']} units with both values (`r_star_descriptive_v1_21.py`, output "
+            "`r_star_descriptive_v1_21.json`). As a check, the rebuilt $R^*$ reproduces the 67 units that Stage 2's "
+            "retest used, category by category. Ranking is already reported as part of Presence (v1.16), so this value "
+            "describes how the three measures overlap. It is not a test.")
+
+
+def dev_text(fz, d, entries, rs):
     o11 = fz.get("outcomes_v1_11_rule", {})
     un = sum(v.get("UNJUDGED", 0) for v in o11.values())
     j1m = o11.get("J1 main", {}).get("UNJUDGED", 0)
     satt = d["sensitivities"].get("S-ATT_v1_11_first_attempt_rule", {}).get("H2_t5_Sep_Presence", {})
-    rt = d.get("descriptives", {}).get("R_star_t5")
+    ent = ", ".join(e for e in entries)
+    r = rs["rho_w_TONE_vs_modal_position"]
     return ("**Before the lock (ex ante).** DEVIATIONS Entry 0 records what was read before the drafts and the "
             "conflict-of-interest handling. Entry 1 records the lock (Tuesday 24 November 2026, 10:00 pm CT): the author "
             "approved locking on draft r3 that evening instead of at the scheduled time the next morning, waiving the "
@@ -128,20 +169,39 @@ def dev_text(fz, d, sj_desc):
             "**After the lock, before any data (ex ante).** Entry 2 (Monday 30 November 2026) records two scripts written "
             "after the lock as new files: the $t_5$ unit builder (U0) and the $t_5$ judge run. Neither changes a locked "
             "file or rule; the lock manifest checked 32 of 32 files unchanged before they ran.\n\n"
+            f"**No later entry.** The deviations record holds these entries only ({ent}: `anchor/DEVIATIONS.md` and "
+            "`postlock/DEVIATIONS_continued_v1_21.md`, the same files on OSF; checked 9 December 2026).\n\n"
             f"**Reply rule.** The extraction rule was v1.20's, declared in advance (§5). Under v1.11's stricter rule, "
             f"{un:,} replies would have been unjudged ({j1m:,} of them J1 main-pass replies; frozen judge record, "
-            f"`outcomes_v1_11_rule`). Sensitivity S-ATT (the alternative attempt rule of v1.21 §10; key `S-ATT_v1_11_first_attempt_rule`) gives H2_t5 = {f3(satt.get('rho'))}.\n\n"
-            f"**A pre-registered descriptive not reported.** The correlation of TONE with Ranking's modal position at "
-            f"$t_5$ (§10) was not computed; the scorer records: \"{rt}\". It has no gate role.\n\n"
-            "No ex post deviation entry exists. [DRAFT NOTE: re-check `postlock/DEVIATIONS_continued_v1_21.md` before r1.]")
+            f"`outcomes_v1_11_rule`). Sensitivity S-ATT (the alternative attempt rule of v1.21 §10; key "
+            f"`S-ATT_v1_11_first_attempt_rule`) gives H2_t5 = {f3(satt.get('rho'))}.\n\n"
+            "**A pre-registered descriptive computed after Stage C (ex post).** The scorer recorded \"v1.14 Stage 2's t5 "
+            "rank table not supplied\" for $\\rho_w$(TONE, $R^*$), although the table existed (v1.14 Stage 2 wrote it on "
+            f"{rs['stage2_created_utc'][:10]}). Paper r1 computes it outside the locked scorer's run ($\\rho_w$ = {f3(r['rho'])}, §4.1). "
+            "No verdict file was changed and the value has no gate role. [DRAFT NOTE: this ex post step has no "
+            "DEVIATIONS entry yet; Entry 3 should record it before the paper is deposited.]")
 
 
-def data_text(osf, u0_commit):
-    return (f"Pre-registration, scorer, tests, dry run and anchor record: tag `v1.21-prereg-r1`, OSF {osf} "
-            f"(`methodology/v1_21/`). Unit table, frozen judge record, raw replies, Stage J, Stage C and exploratory outputs: "
-            f"branch `v1.21-u0`, commit `{u0_commit[:8]}`. Paper source, filler, chart builder and checks: branch "
-            "`v1.21-paper`, folder `papers/v1_21/`. [DRAFT NOTE: the OSF deposit of `data/` and `outputs/` was approved "
-            "by the author on 8 December 2026 and runs separately; add its paths when it is done.]")
+def data_text(osf, u0_commit, chk):
+    f21 = [x for x in chk["files"] if x["path"].startswith("methodology/v1_21/")]
+    f33 = [x for x in chk["files"] if x["path"].startswith("methodology/v1_33/")]
+
+    def folders(fs, base):
+        c = {}
+        for x in fs:
+            top = x["path"][len(base):].split("/")[0]
+            c[top] = c.get(top, 0) + 1
+        return ", ".join(f"`{k}/` ({v})" for k, v in sorted(c.items()))
+    outs = ", ".join(f"`{x['path'].split('/')[-1]}`" for x in f21 if x["path"].startswith("methodology/v1_21/outputs/"))
+    return (f"OSF project {osf}, storage folder `methodology/v1_21/` ({len(f21)} files): {folders(f21, 'methodology/v1_21/')}. "
+            f"The `outputs/` folder holds {outs}. "
+            f"The dependent study's records are in `methodology/v1_33/` ({len(f33)} files): "
+            f"{folders(f33, 'methodology/v1_33/')}. The SHA-256 of every deposited file, as OSF reports it, equals that "
+            f"of the same file in git ({chk['n_match']} of {chk['n_files']}; checked {chk['checked_utc'][:10]} by "
+            "`papers/v1_21/osf_check_v1_21.py`). In git: the pre-registration, scorer, tests, dry run and anchor record at "
+            f"tag `v1.21-prereg-r1`; the unit table, judge record, Stage J, Stage C and exploratory outputs on branch "
+            f"`v1.21-u0`, commit `{u0_commit[:8]}`; the paper source, filler, charts and the checks written for this draft "
+            "on branch `v1.21-paper`, folder `papers/v1_21/` (not deposited).")
 
 
 def limit_gate(d):

@@ -1,7 +1,7 @@
 {
   "synthetic": false,
-  "template_sha256": "80c0307539e53201a826cd2b93782d9c437c4ac73397a4ded32691ab4552e0ab",
-  "filler_sha256": "bd3ae14a874bd312c5c99d7b7dde0270aa0e6d82cbf791ac551417b504446ca0",
+  "template_sha256": "502b7a7d98291338c868df3b51eb94a4928b73eb0808ec90cf96b1a4a22abd6b",
+  "filler_sha256": "a0cc0f74a0932ac801f70938b948e1ddf9a6d0320d52a31da97e3c5572722f99",
   "inputs": {
     "verdicts": {
       "path": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
@@ -34,6 +34,22 @@
     "h6_check": {
       "path": "/Users/pablou/aias/_worktrees/v1.21-paper/papers/v1_21/h6_rank_identity_v1_21.json",
       "sha256": "ef6b8cb27fb467a397aa96da78907f19725eb2ebd2314b0aa3e40faf05533fa0"
+    },
+    "h7_window_check": {
+      "path": "/Users/pablou/aias/_worktrees/v1.21-paper/papers/v1_21/h7_window_count_v1_21.json",
+      "sha256": "630bfd90f6edf5b5487d519a270cac8cb46e289e49d21b69f35c2296fa8f0580"
+    },
+    "r_star_descriptive": {
+      "path": "/Users/pablou/aias/_worktrees/v1.21-paper/papers/v1_21/r_star_descriptive_v1_21.json",
+      "sha256": "a2ebe42dfcf07c32d494846cc0112e8375e3693f9ebf2f4097a2e04794f80fbe"
+    },
+    "osf_deposit_check": {
+      "path": "/Users/pablou/aias/_worktrees/v1.21-paper/papers/v1_21/osf_deposit_check_v1_21.json",
+      "sha256": "4df8dc02f8014827115d5e9691141cb5bf37bb62fdcf9bd93693c4be91c85197"
+    },
+    "deviations_postlock": {
+      "path": "/Users/pablou/aias/_worktrees/v1.21-paper/osf/methodology/v1_21/postlock/DEVIATIONS_continued_v1_21.md",
+      "sha256": "15e0e590494214bb44a1fee7a389a6e60a3b52a990a83b9e66f639d7bf94a660"
     }
   },
   "prereg_tag": "v1.21-prereg-r1",

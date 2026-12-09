@@ -1,0 +1,32 @@
+{
+  "what": "H7_t5 window count: judged t5 windows vs windows counted by the locked H7_t5 filter",
+  "rule": "score_v1_21.h7_t5: windows with valid J1 and J2 outputs that both refer to the brand",
+  "units_csv_rows": 1627,
+  "stage_j_t5_rows": 1627,
+  "counted_by_filter": 1626,
+  "counted_in_verdicts": 1626,
+  "left_out": [
+    {
+      "unit_id": "F t5 v0.22::v22|B|q4|gemini-4-argon|S0|1#Ford",
+      "category": "v0.22",
+      "brand": "Ford",
+      "provider": "google",
+      "model": "gemini-4-argon",
+      "reasons": [
+        "J1 refers_to_brand = false",
+        "J2 refers_to_brand = false"
+      ],
+      "window_text": "[...] **Cadillac (USA):** Founded in 1902 from the remnants of the Henry Ford Company, Cadillac was once recognized as \"The Standard of the World.\" It pioneered interchangeable parts and the electric starter. [...]",
+      "J1_reply": "{\"refers_to_brand\": false, \"evaluative\": false, \"mixed\": false, \"valence\": 0, \"evidence\": \"\"}",
+      "J2_reply": "{\"refers_to_brand\":false,\"evaluative\":false,\"mixed\":false,\"valence\":0,\"evidence\":\"\"}"
+    }
+  ],
+  "reproduces_verdict_count": true,
+  "inputs_sha256": {
+    "outputs/unit_outcomes_t5_v1_21.csv": "54fe9834df54623901d6e6b3926f867f6013e1f28c2a08b9d09169de103437dd",
+    "outputs/v1_21_verdicts.json": "33966ea66b0302882dddfaad2fa84ccd1b2d113780d4604afb12e2a90ab02e93",
+    "data/judge_raw_v1_21.jsonl": "6bde7bb9bb72babc17538d6fb1e3900083ebdfff34a84af1259ff7dc739a2e73",
+    "prereg/units_v1_21.csv": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003"
+  },
+  "script_sha256": "55ae16650caec224a3f361439d24aeb4f77360605282ffa5c73480fb02df775a"
+}

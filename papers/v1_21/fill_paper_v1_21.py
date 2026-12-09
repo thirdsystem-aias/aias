@@ -307,17 +307,46 @@ def main(argv=None) -> int:
     h6 = json.loads(h6p.read_text()) if h6p.exists() else None
     if h6: files["h6_check"] = h6p
     ext, exr = X.expl(ex)
-    pbt = X.paper_b_text()
+    # r1: v1.11 Paper B's pre-registration, read at its tag (title and lock date only)
+    months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+              "November", "December"]
+    pbpre = git("show", "v1.11-paperB-prereg-r1:osf/methodology/v1_11/paperB/prereg/PRE_REGISTRATION_v1_11_paperB.md")
+    pbtitle = pbpre.splitlines()[0].lstrip("# ").strip()
+    pbl_m = re.search(r"locked \((\d{4})-(\d{2})-(\d{2})\)", pbpre)
+    pbt = X.paper_b_text({"title": pbtitle, "lock_date": f"{int(pbl_m.group(3))} {months[int(pbl_m.group(2)) - 1]} "
+                                                         f"{pbl_m.group(1)}"})
     pbl = "Sentiment remains AI-judged: the human-label studies were closed with this result."
+    # r1: checks written for this draft (each a script in this folder; outputs recorded in the provenance)
+    h7p, rsp, osp = HERE / "h7_window_count_v1_21.json", HERE / "r_star_descriptive_v1_21.json", \
+        HERE / "osf_deposit_check_v1_21.json"
+    h7chk, rstar, osfchk = (json.loads(p.read_text(encoding="utf-8")) for p in (h7p, rsp, osp))
+    if not h7chk["reproduces_verdict_count"]:
+        sys.exit("REFUSED: the H7 window check does not reproduce the verdict file's count")
+    if rstar["rank_table"]["sha256"] != rstar["rank_table"]["sha256_recorded_by_stage2"]:
+        sys.exit("REFUSED: R* rank table hash differs from Stage 2's record")
+    files.update({"h7_window_check": h7p, "r_star_descriptive": rsp, "osf_deposit_check": osp})
+    dev_heads = re.findall(r"^## (Entry \d+)", git("show", f"{TAG}:osf/methodology/v1_21/anchor/DEVIATIONS.md"), re.M) + \
+        re.findall(r"^## (Entry \d+)", (ROOT / "osf/methodology/v1_21/postlock/DEVIATIONS_continued_v1_21.md")
+                   .read_text(encoding="utf-8"), re.M)
+    files["deviations_postlock"] = ROOT / "osf/methodology/v1_21/postlock/DEVIATIONS_continued_v1_21.md"
+    nums = [h.split()[1] for h in dev_heads]
+    ent = "Entries " + (", ".join(nums[:-1]) + " and " + nums[-1] if len(nums) > 1 else nums[0])
     sref = d["secondaries"]["S_ref"]["H2_t5"]["rho"]
     extra = {"ABSTRACT_EXTRA": (f"On the same wave the first score, re-measured, correlated with Presence at {f3(sref)}, "
                                 f"{'lower' if sref < d['H2_t5_Sep_Presence']['rho'] else 'higher'} than TONE; it has no gate role."),
              "GATE_TEXT": X.gate_text(d), "H6_TEXT": X.h6_text(d, h6), "SENS_ROWS": X.sens_rows(d),
              "PRED_TEXT": X.pred_text(d, v120full), "EXPL_TEXT": ext, "EXPL_ROWS": exr,
              "CONSEQ_TEXT": X.conseq_text(v133, hashlib.sha256(v133raw.encode()).hexdigest()),
-             "DEV_TEXT": X.dev_text(fz, d, None), "LIMIT_GATE": X.limit_gate(d),
-             "DATA_TEXT": X.data_text(locked_texts()["OSF_DEPOSIT"], git("rev-parse", "origin/v1.21-u0").strip())}
-    keys = {**locked_texts(),
+             "DEV_TEXT": X.dev_text(fz, d, [ent], rstar), "LIMIT_GATE": X.limit_gate(d),
+             "H7_TEXT": X.h7_text(h7chk, d), "RSTAR_TEXT": X.rstar_text(rstar),
+             "DATA_TEXT": X.data_text(locked_texts()["OSF_DEPOSIT"], git("rev-parse", "origin/v1.21-u0").strip(),
+                                      osfchk)}
+    lt = locked_texts()
+    # r1: v1.11's COI paragraph stays verbatim; only the source of its section reference is named
+    if lt["COI_TEXT"].count("§5.1") != 1:
+        sys.exit("ERROR: expected one '§5.1' in the COI paragraph")
+    lt["COI_TEXT"] = lt["COI_TEXT"].replace("§5.1", "§5.1 (v1.11)")
+    keys = {**lt,
             "PREREG_TAG": TAG, "PAPER_DATE": date.today().strftime("%-d %B %Y") + (" (synthetic rehearsal)" if synthetic else ""),
             "SYNTHETIC_BANNER": ("\\textbf{SYNTHETIC REHEARSAL BUILD: every result in this document comes from "
                                  "synthetic answers judged by a stub. Not results.}" if synthetic else ""),

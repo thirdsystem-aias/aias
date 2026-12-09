@@ -1,0 +1,45 @@
+{
+  "what": "v1.21 pre-registered descriptive (sections 4.3, 10): rho_w(TONE, R*) at t5; no gate role; computed after Stage C for paper r1; no verdict file changed",
+  "rank_table": {
+    "ref": "origin/v1.14-stage2",
+    "commit": "c3b73d13b112b3f1f298aa75c3a62c60b17df4c6",
+    "path": "osf/methodology/v1_14/outputs/stage2/rank_table_t5_v1_14.csv",
+    "sha256": "64e4509e937b1866480c8eaec5b45dbf0e4fa15e354c003fd594426d2738cef8",
+    "sha256_recorded_by_stage2": "64e4509e937b1866480c8eaec5b45dbf0e4fa15e354c003fd594426d2738cef8"
+  },
+  "stage2_created_utc": "2026-12-03T14:28:15+00:00",
+  "stage2_models_in_retest": [
+    "claude-fable-5-2",
+    "gemini-4-argon",
+    "gpt-6-astra"
+  ],
+  "rows_used": 1619,
+  "R_star_units": 85,
+  "R_star_rated": 73,
+  "TONE_rated_t5": 72,
+  "draws": {
+    "perm": 10000,
+    "shuffle": 10000,
+    "boot": 10000,
+    "ci": 0.95,
+    "preregistered": true
+  },
+  "rho_w_TONE_vs_modal_position": {
+    "rho": 0.4675456755265015,
+    "abs_rho": 0.4675456755265015,
+    "n": 72,
+    "units_per_category": {
+      "v0.19": 11,
+      "v0.20": 13,
+      "v0.21": 15,
+      "v0.22": 16,
+      "v0.23": 17
+    },
+    "determinable": true,
+    "ci95": [
+      0.22744431416533065,
+      0.6387467954013769
+    ]
+  },
+  "script_sha256": "361724aca841444d98232b2aff00689e8b57acf9a260e0952b373b123b0e64cd"
+}

@@ -1,7 +1,7 @@
 ---
 title: "Co-Mention Tone: a Redesigned Sentiment Measure for AI Answers about Brands"
 subtitle: "AIAS™ Methodology v1.21, confirmed blind on the t5 wave"
-date: "8 December 2026"
+date: "9 December 2026"
 mainfont: "Carlito"
 fontsize: 11pt
 geometry: [letterpaper, margin=1in]
@@ -21,6 +21,20 @@ header-includes: |
   \usepackage{booktabs}
   \usepackage{array}
   \usepackage{longtable}
+  \usepackage{fancyhdr}
+  \pagestyle{fancy}
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \fancyfoot[C]{\thepage}
+  \fancyfoot[R]{\footnotesize\itshape r1\,\textemdash\,internal draft}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize\itshape r1\,\textemdash\,internal draft}}
+  \renewcommand{\topfraction}{0.9}
+  \renewcommand{\bottomfraction}{0.8}
+  \renewcommand{\textfraction}{0.07}
+  \renewcommand{\floatpagefraction}{0.85}
+  \setcounter{topnumber}{3}
+  \setcounter{totalnumber}{4}
+  \setlength{\emergencystretch}{3em}
 ---
 
 \begin{titlepage}
@@ -39,7 +53,7 @@ Third System™ (research entity; data archive and methodology venue)\\[20pt]
 Pre-registration: \texttt{v1.21-prereg-r1} (commit \texttt{2b39fc558597}, locked 24 November 2026)\\
 OSF deposit of the pre-registration: https://osf.io/ec6wh/\\[14pt]
 
-\fbox{\parbox{0.8\textwidth}{\centering \textbf{DRAFT r0, internal, 8 December 2026.} Not deposited, not submitted, not for circulation. Every number is read from the v1.21 output files by \texttt{fill\_paper\_v1\_21.py}.}}
+\fbox{\parbox{0.8\textwidth}{\centering \textbf{DRAFT r1\,\textemdash\,internal draft, 9 December 2026.} Not deposited, not submitted, not for circulation. Every number is read from the v1.21 output files and the r1 check files by \texttt{fill\_paper\_v1\_21.py}.}}
 
 \end{center}
 \end{titlepage}
@@ -76,17 +90,25 @@ The judges, prompt and call parameters are v1.11's, unchanged: J1 Claude Opus 5.
 
 ## 2.4 Hypotheses, gate and consequence
 
-Table: Pre-registered hypotheses (v1.21 §6). MARGINAL otherwise; UNDETERMINED with fewer than 20 units or three categories.
-
-| | Tier | Statistic | CONFIRMED iff | FALSIFIED iff |
-|:---|:---------|:--------------------------------------|:-----------------|:-----------------|
-| H1_t5 | Primary | Ordinal $\alpha$ J1 vs J2 on windows; $\rho_w$(TONE$_{J1}$, TONE$_{J2}$) | $\alpha \ge 0.667$ and $\rho \ge 0.80$ | $\alpha < 0.50$ or $\rho < 0.60$ |
-| H2_t5 | Primary | $\lvert\rho_w$(TONE, $P$)$\rvert$ at $t_5$ | $\le 0.30$ | $\ge 0.50$ |
-| H3_t5 | Primary | $\lvert\rho_w$(TONE, $C^*$)$\rvert$ at $t_5$ | $\le 0.30$ | $\ge 0.50$ |
-| H4 | Primary | $\rho_w$(TONE$_{t_4}$, TONE$_{t_5}$), permutation and within-answer shuffle nulls | $\rho \ge 0.50$, both $p < .05$ | $\rho < 0.30$ or a $p \ge .05$ |
-| H5_t4 | Secondary | $\lvert\rho_w$(TONE, $P$)$\rvert$ at $t_4$ (downgrade only) | $\le 0.30$ | $\ge 0.50$ |
-| H6_t5 | Secondary | $\lvert\rho_w$(TONE, $n_{\text{named}}$)$\rvert$ | $\le 0.30$ | $\ge 0.50$ |
-| H7_t5 | Secondary | Self-preference $\Delta$ of J1 | $\lvert\Delta\rvert \le 5$ | $\lvert\Delta\rvert \ge 10$ |
+\begin{table}[htbp]
+\centering
+\small
+\setstretch{1.15}
+\caption{Pre-registered hypotheses (v1.21 §6). MARGINAL otherwise; UNDETERMINED with fewer than 20 units or three categories.}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.085\linewidth}>{\raggedright\arraybackslash}p{0.1\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}@{}}
+\toprule
+ & Tier & Statistic & CONFIRMED iff & FALSIFIED iff \\
+\midrule
+H1\_t5 & Primary & Ordinal $\alpha$ J1 vs J2 on windows; $\rho_w$(TONE$_{J1}$, TONE$_{J2}$) & $\alpha \ge 0.667$ and $\rho \ge 0.80$ & $\alpha < 0.50$ or $\rho < 0.60$ \\
+H2\_t5 & Primary & $\lvert\rho_w$(TONE, $P$)$\rvert$ at $t_5$ & $\le 0.30$ & $\ge 0.50$ \\
+H3\_t5 & Primary & $\lvert\rho_w$(TONE, $C^*$)$\rvert$ at $t_5$ & $\le 0.30$ & $\ge 0.50$ \\
+H4 & Primary & $\rho_w$(TONE$_{t_4}$, TONE$_{t_5}$), permutation and within-answer shuffle nulls & $\rho \ge 0.50$, both $p < .05$ & $\rho < 0.30$ or a $p \ge .05$ \\
+H5\_t4 & Secondary & $\lvert\rho_w$(TONE, $P$)$\rvert$ at $t_4$ (downgrade only) & $\le 0.30$ & $\ge 0.50$ \\
+H6\_t5 & Secondary & $\lvert\rho_w$(TONE, $n_{\text{named}}$)$\rvert$ & $\le 0.30$ & $\ge 0.50$ \\
+H7\_t5 & Secondary & Self-preference $\Delta$ of J1 & $\lvert\Delta\rvert \le 5$ & $\lvert\Delta\rvert \ge 10$ \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 The gate is FAIL if any of H1_t5, H2_t5, H3_t5 or H4 is FALSIFIED; UNDETERMINED if any of them is UNDETERMINED; PASS if all four are CONFIRMED and H5_t4 is not FALSIFIED; MARGINAL otherwise. A noise guard reports H2_t5, H3_t5 and H5_t4 as UNDETERMINED if H1_t5 or H4 is FALSIFIED. This is the last Sentiment redesign: a gate other than PASS reports Sentiment as not separable from Presence, with no further redesign, and no sensitivity or secondary result can change the gate.
 
@@ -131,7 +153,11 @@ The gate reads MARGINAL because one primary row, H2_t5, lies between its lines: 
 
 H6_t5 (TONE against naming frequency) returned 0.382 on 72 units, the same value as H2_t5 to every stored digit. This is not a copying error. On the 72 rated units, the within-category ranks of $n_{named}$ and of $P$ are identical in all 5 categories (a descriptive check written for this draft, `papers/v1_21/check_h6_ranks_v1_21.py`, output `h6_rank_identity_v1_21.json`), so the two rank correlations coincide. On these units Presence at $t_5$ orders brands exactly as the count of answers naming them does, and H6_t5 carries no information beyond H2_t5. The positive control MQ6 (§4.2), computed on all brands with $P$ rather than on rated units only, is just below 1 for the same reason.
 
-\needspace{16\baselineskip}
+**Window count of H7_t5.** H7_t5 counts 1,626 windows (577 in answers by J1's provider, 1,049 in others), 1 fewer than the 1,627 judged. The locked rule counts only windows with valid J1 and J2 outputs that both refer to the brand (v1.11's H9, applied by `score_v1_21.h7_t5`). The window left out: Ford (v0.22, answer by gemini-4-argon): J1 refers_to_brand = false, J2 refers_to_brand = false. Its text describes Cadillac's founding "from the remnants of the Henry Ford Company", so both judges read it as not about Ford. A check written for this draft (`check_h7_count_v1_21.py`, output `h7_window_count_v1_21.json`) applies the same filter to the Stage J unit outcomes and reproduces the count of 1,626. There is no duplicate and no missing judge record. The verdict is unchanged.
+
+**TONE beside Ranking (descriptive).** The pre-registration lists $\rho_w$(TONE, $R^*$) at $t_5$, with $R^*$ v1.14's modal position, as a descriptive with no gate role (§4.3, §10). Stage C ran without v1.14 Stage 2's $t_5$ rank table, so the scorer did not compute it. The table exists (branch `v1.14-stage2`, commit `c3b73d13`, `rank_table_t5_v1_14.csv`, SHA-256 `64e4509e937b`, equal to the hash Stage 2 recorded). For this draft $R^*$ was rebuilt from it with v1.14's own rule (lead-item rule, search off, the three retest models, rating floor of six rankable mentions): 73 units were rated. The locked scorer's `sep` then gave $\rho_w$ = 0.468 [0.227, 0.639] on 72 units with both values (`r_star_descriptive_v1_21.py`, output `r_star_descriptive_v1_21.json`). As a check, the rebuilt $R^*$ reproduces the 67 units that Stage 2's retest used, category by category. Ranking is already reported as part of Presence (v1.16), so this value describes how the three measures overlap. It is not a test.
+
+\needspace{8\baselineskip}
 
 ## 4.2 Secondary measures, checks and sensitivities
 
@@ -188,7 +214,7 @@ Table: Exploratory (v1.21 §10, RQ3): described, never tested, never used to cho
 
 # 5. Human labels and consequences for the programme
 
-Paper B was to compare the judges with students' human labels under its own pre-registration (tag `v1.11-paperB-prereg-r1`). No label was read for this paper. On 8 December 2026, after this gate, the author closed the remaining Sentiment Paper B studies (programme study list #18 to #20, and #21 to #23: v1.31, v1.23 and v1.24, which were never locked or run). Sentiment results (v1.20, v1.21) therefore remain AI-judged descriptions, with no human-label validation planned. [DRAFT NOTE: confirm the wording and that #18 to #20 are the studies meant; source: the programme's control record of 8 December 2026, 4:54 pm and 6:03 pm CT.]
+Paper B was to compare the judges with students' human labels under its own pre-registration (tag `v1.11-paperB-prereg-r1`, locked 11 November 2026: "AIAS v1.11 — Sentiment, Paper B: human-label validation of the AI sentiment judge"). Its scope is that of study #18 of the programme's study list, validation against human-labeled answers. No label was read for this paper. On 8 December 2026, after this gate, the remaining Sentiment Paper B studies were closed: #18 to #20 (validation against human-labeled answers, agreement between classifiers, stability across model versions) closed with this result, and #21 to #23 (sensitivity to sentiment priming, the valence signature of phantom brands, an identity-load moderator) closed without ever being locked or run. All six are kept as records. Study #24, the sentiment typology (v1.33), was NOT RUN under its own locked rule because this gate was MARGINAL (v1.33 §4.4; next paragraph). Sentiment results (v1.20, v1.21) therefore remain AI-judged descriptions, with no human-label validation planned.
 
 **Dependent study.** The typology study v1.33 (tag `v1.33-prereg-r1`), which builds on TONE, recorded its verdict as NOT RUN with the reason "v1.21 GATE = MARGINAL; no recorded decision to run" (`v133_verdicts.json`, SHA-256 `20c636849a67`, branch `sentiment-typology-prereg`). Its inputs record this study's verdict file by SHA-256 (`33966ea66b03`).
 
@@ -198,11 +224,11 @@ Paper B was to compare the judges with students' human labels under its own pre-
 
 **After the lock, before any data (ex ante).** Entry 2 (Monday 30 November 2026) records two scripts written after the lock as new files: the $t_5$ unit builder (U0) and the $t_5$ judge run. Neither changes a locked file or rule; the lock manifest checked 32 of 32 files unchanged before they ran.
 
+**No later entry.** The deviations record holds these entries only (Entries 0, 1 and 2: `anchor/DEVIATIONS.md` and `postlock/DEVIATIONS_continued_v1_21.md`, the same files on OSF; checked 9 December 2026).
+
 **Reply rule.** The extraction rule was v1.20's, declared in advance (§5). Under v1.11's stricter rule, 111 replies would have been unjudged (102 of them J1 main-pass replies; frozen judge record, `outcomes_v1_11_rule`). Sensitivity S-ATT (the alternative attempt rule of v1.21 §10; key `S-ATT_v1_11_first_attempt_rule`) gives H2_t5 = 0.382.
 
-**A pre-registered descriptive not reported.** The correlation of TONE with Ranking's modal position at $t_5$ (§10) was not computed; the scorer records: "v1.14 Stage 2's t5 rank table not supplied". It has no gate role.
-
-No ex post deviation entry exists. [DRAFT NOTE: re-check `postlock/DEVIATIONS_continued_v1_21.md` before r1.]
+**A pre-registered descriptive computed after Stage C (ex post).** The scorer recorded "v1.14 Stage 2's t5 rank table not supplied" for $\rho_w$(TONE, $R^*$), although the table existed (v1.14 Stage 2 wrote it on 2026-12-03). Paper r1 computes it outside the locked scorer's run ($\rho_w$ = 0.468, §4.1). No verdict file was changed and the value has no gate role. [DRAFT NOTE: this ex post step has no DEVIATIONS entry yet; Entry 3 should record it before the paper is deposited.]
 
 # 7. Limitations
 
@@ -210,11 +236,15 @@ The gate statistic sits between its two lines, and its 95% interval [0.163, 0.55
 
 # Data and code availability {-}
 
-Pre-registration, scorer, tests, dry run and anchor record: tag `v1.21-prereg-r1`, OSF https://osf.io/ec6wh/ (`methodology/v1_21/`). Unit table, frozen judge record, raw replies, Stage J, Stage C and exploratory outputs: branch `v1.21-u0`, commit `7b5855c7`. Paper source, filler, chart builder and checks: branch `v1.21-paper`, folder `papers/v1_21/`. [DRAFT NOTE: the OSF deposit of `data/` and `outputs/` was approved by the author on 8 December 2026 and runs separately; add its paths when it is done.]
+\sloppy
+
+OSF project https://osf.io/ec6wh/, storage folder `methodology/v1_21/` (85 files): `anchor/` (2), `data/` (5), `dryrun/` (31), `judge_tests/` (1), `outputs/` (7), `postlock/` (1), `prereg/` (8), `scripts/` (3), `tests/` (26), `u0_tests/` (1). The `outputs/` folder holds `judge_outputs_frozen_v1_21.json`, `stage_j_v1_21.json`, `unit_outcomes_t4_v1_21.csv`, `unit_outcomes_t5_v1_21.csv`, `exploratory_t1_t3_v1_21.json`, `v1_21_verdicts.json`, `values_v1_21.json`. The dependent study's records are in `methodology/v1_33/` (28 files): `anchor/` (2), `outputs/` (1), `postlock/` (4), `prereg/` (14), `scripts/` (7). The SHA-256 of every deposited file, as OSF reports it, equals that of the same file in git (113 of 113; checked 2026-12-09 by `papers/v1_21/osf_check_v1_21.py`). In git: the pre-registration, scorer, tests, dry run and anchor record at tag `v1.21-prereg-r1`; the unit table, judge record, Stage J, Stage C and exploratory outputs on branch `v1.21-u0`, commit `7b5855c7`; the paper source, filler, charts and the checks written for this draft on branch `v1.21-paper`, folder `papers/v1_21/` (not deposited).
+
+\fussy
 
 # Declarations {-}
 
-**Conflict of interest.** The author is Director, Corporate Brand Creative and Governance, at Samsung Electronics America. This study re-analyses answers collected against brand registries fixed in earlier phases; it performs no new brand selection, and each registry carries its source phase's conflict-of-interest handling forward unchanged (the source records are quoted verbatim in DEVIATIONS Entry 0). Two items of record apply. In the automotive registry (v0.22), Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands — Harman International (audio systems), Samsung SDI (battery cells) and Samsung Display (infotainment) — characterized in the source phase as non-competitive, with no brand-level overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). In the audiophile-headphones registry (v0.19), AKG was substituted with Denon before the v0.19 pre-registration lock because AKG's parent, Harman International, is a Samsung subsidiary (v0.19 PRE_REGISTRATION §2.3; v0.19 paper, DEVIATIONS Entry 1). Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Every gate statistic is therefore also reported without Denon (sensitivity SD, §5.1). A string screen of all thirteen registries on 2026-11-10, for Samsung, Harman and the Harman and Sound United brand names listed in DEVIATIONS Entry 0, matched Denon (v0.19) only. Valence judging adds no brand choice and is fully automated against the locked registries and units, and this pre-registration is locked and deposited before any judge call. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
+**Conflict of interest.** The author is Director, Corporate Brand Creative and Governance, at Samsung Electronics America. This study re-analyses answers collected against brand registries fixed in earlier phases; it performs no new brand selection, and each registry carries its source phase's conflict-of-interest handling forward unchanged (the source records are quoted verbatim in DEVIATIONS Entry 0). Two items of record apply. In the automotive registry (v0.22), Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands — Harman International (audio systems), Samsung SDI (battery cells) and Samsung Display (infotainment) — characterized in the source phase as non-competitive, with no brand-level overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). In the audiophile-headphones registry (v0.19), AKG was substituted with Denon before the v0.19 pre-registration lock because AKG's parent, Harman International, is a Samsung subsidiary (v0.19 PRE_REGISTRATION §2.3; v0.19 paper, DEVIATIONS Entry 1). Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Every gate statistic is therefore also reported without Denon (sensitivity SD, §5.1 (v1.11)). A string screen of all thirteen registries on 2026-11-10, for Samsung, Harman and the Harman and Sound United brand names listed in DEVIATIONS Entry 0, matched Denon (v0.19) only. Valence judging adds no brand choice and is fully automated against the locked registries and units, and this pre-registration is locked and deposited before any judge call. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
 
 Cheil Worldwide, a marketing company of the Samsung group in which Samsung Electronics holds 28.43%, or its agency Iris has done advertising, public-relations or search-marketing work for five registry brands: Chevrolet (for GM Korea, 2017), BMW (UK consumer public relations, 2018), Bentley (experiential agency of record in the Americas from 2021), Jack Daniel's (UK digital agency from 2022, since replaced) and Eucerin (search marketing for Beiersdorf from 2024). (Conflict-of-interest screen of v0.62, DEVIATIONS Entry 0, Part F.) As Denon, these five brands stay in every analysis, and every test is also reported without them and Denon (sensitivity S-COI).
 
