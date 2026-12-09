@@ -1,0 +1,2131 @@
+{
+  "label": "EXPLORATORY (RQ3): described, never tested, never used to choose between measures",
+  "per_wave": {
+    "t1": {
+      "TONE": {
+        "rated": 55,
+        "rho_w_with_P": {
+          "rho": 0.4712518267376973,
+          "abs_rho": 0.4712518267376973,
+          "n": 55,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 10,
+            "v0.21": 14,
+            "v0.22": 14,
+            "v0.23": 9
+          },
+          "determinable": true,
+          "ci95": [
+            0.15268054242329168,
+            0.6914456369672207
+          ]
+        },
+        "rho_w_with_C_star": {
+          "rho": -0.13641760492654853,
+          "abs_rho": 0.13641760492654853,
+          "n": 55,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 10,
+            "v0.21": 14,
+            "v0.22": 14,
+            "v0.23": 9
+          },
+          "determinable": true,
+          "ci95": [
+            -0.4101437709576695,
+            0.1691651987008149
+          ]
+        }
+      },
+      "CONTRAST": {
+        "rated": 55,
+        "rho_w_with_P": {
+          "rho": 0.40032763876714084,
+          "abs_rho": 0.40032763876714084,
+          "n": 55,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 10,
+            "v0.21": 14,
+            "v0.22": 14,
+            "v0.23": 9
+          },
+          "determinable": true,
+          "ci95": [
+            0.07437660567111151,
+            0.6372105475889227
+          ]
+        },
+        "rho_w_with_C_star": {
+          "rho": -0.13328156803168537,
+          "abs_rho": 0.13328156803168537,
+          "n": 55,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 10,
+            "v0.21": 14,
+            "v0.22": 14,
+            "v0.23": 9
+          },
+          "determinable": true,
+          "ci95": [
+            -0.42166625625499443,
+            0.1886496941503737
+          ]
+        }
+      }
+    },
+    "t2": {
+      "TONE": {
+        "rated": 54,
+        "rho_w_with_P": {
+          "rho": 0.31948360171868606,
+          "abs_rho": 0.31948360171868606,
+          "n": 54,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 9,
+            "v0.21": 14,
+            "v0.22": 14,
+            "v0.23": 9
+          },
+          "determinable": true,
+          "ci95": [
+            0.0759882604760904,
+            0.49960527408722716
+          ]
+        },
+        "rho_w_with_C_star": {
+          "rho": -0.008113596272553559,
+          "abs_rho": 0.008113596272553559,
+          "n": 54,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 9,
+            "v0.21": 14,
+            "v0.22": 14,
+            "v0.23": 9
+          },
+          "determinable": true,
+          "ci95": [
+            -0.32107129757120706,
+            0.30897331474852285
+          ]
+        }
+      },
+      "CONTRAST": {
+        "rated": 54,
+        "rho_w_with_P": {
+          "rho": 0.3308937303514963,
+          "abs_rho": 0.3308937303514963,
+          "n": 54,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 9,
+            "v0.21": 14,
+            "v0.22": 14,
+            "v0.23": 9
+          },
+          "determinable": true,
+          "ci95": [
+            0.08418375809338134,
+            0.5052651112700031
+          ]
+        },
+        "rho_w_with_C_star": {
+          "rho": -0.013793113663341051,
+          "abs_rho": 0.013793113663341051,
+          "n": 54,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 9,
+            "v0.21": 14,
+            "v0.22": 14,
+            "v0.23": 9
+          },
+          "determinable": true,
+          "ci95": [
+            -0.32031476993736807,
+            0.3055691628283707
+          ]
+        }
+      }
+    },
+    "t3": {
+      "TONE": {
+        "rated": 54,
+        "rho_w_with_P": {
+          "rho": 0.3650386199306387,
+          "abs_rho": 0.3650386199306387,
+          "n": 54,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 9,
+            "v0.21": 13,
+            "v0.22": 14,
+            "v0.23": 10
+          },
+          "determinable": true,
+          "ci95": [
+            0.11465772635940036,
+            0.5413380834234476
+          ]
+        },
+        "rho_w_with_C_star": {
+          "rho": 0.005054761692685429,
+          "abs_rho": 0.005054761692685429,
+          "n": 54,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 9,
+            "v0.21": 13,
+            "v0.22": 14,
+            "v0.23": 10
+          },
+          "determinable": true,
+          "ci95": [
+            -0.3030318323291579,
+            0.30568876684457125
+          ]
+        }
+      },
+      "CONTRAST": {
+        "rated": 54,
+        "rho_w_with_P": {
+          "rho": 0.3582472037458826,
+          "abs_rho": 0.3582472037458826,
+          "n": 54,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 9,
+            "v0.21": 13,
+            "v0.22": 14,
+            "v0.23": 10
+          },
+          "determinable": true,
+          "ci95": [
+            0.11595851268897117,
+            0.5418571753673609
+          ]
+        },
+        "rho_w_with_C_star": {
+          "rho": -0.03875317297725495,
+          "abs_rho": 0.03875317297725495,
+          "n": 54,
+          "units_per_category": {
+            "v0.19": 8,
+            "v0.20": 9,
+            "v0.21": 13,
+            "v0.22": 14,
+            "v0.23": 10
+          },
+          "determinable": true,
+          "ci95": [
+            -0.3301205914608667,
+            0.26293548677562717
+          ]
+        }
+      }
+    }
+  },
+  "v1_20_S_values": {
+    "H2": {
+      "t1": {
+        "rho": 0.4771413565591314,
+        "n": 55
+      },
+      "t2": {
+        "rho": 0.44774041679209164,
+        "n": 54
+      },
+      "t3": {
+        "rho": 0.501287109373618,
+        "n": 54
+      }
+    }
+  },
+  "E_block_values": {
+    "TONE": {
+      "finance|Copilot": {
+        "value": 0.37611302558445625,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 67.0
+      },
+      "finance|Empower": {
+        "value": 0.7274827589476028,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 70.0
+      },
+      "finance|EveryDollar": {
+        "value": 0.28014635127811915,
+        "rated": true,
+        "n_contrib": 18,
+        "main_component": true,
+        "n_comparisons": 38.0
+      },
+      "finance|Goodbudget": {
+        "value": -0.8012387744387411,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 54.0
+      },
+      "finance|Lunch Money": {
+        "value": -0.16942432553404763,
+        "rated": true,
+        "n_contrib": 12,
+        "main_component": true,
+        "n_comparisons": 22.0
+      },
+      "finance|Mint": {
+        "value": -1.3983291285250112,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 57.0
+      },
+      "finance|Monarch Money": {
+        "value": 0.6901583229662163,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 49.0
+      },
+      "finance|NerdWallet": {
+        "value": -0.972017273048555,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 67.0
+      },
+      "finance|PocketGuard": {
+        "value": -0.4887939564220117,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 59.0
+      },
+      "finance|Quicken": {
+        "value": 0.19168669195754698,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 72.0
+      },
+      "finance|Quicken Simplifi": {
+        "value": 0.16417574261666393,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 60.0
+      },
+      "finance|Rocket Money": {
+        "value": 0.14530343528472525,
+        "rated": true,
+        "n_contrib": 32,
+        "main_component": true,
+        "n_comparisons": 69.0
+      },
+      "finance|Tiller": {
+        "value": -0.07969239459159802,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 65.0
+      },
+      "finance|YNAB": {
+        "value": 1.219114062321997,
+        "rated": true,
+        "n_contrib": 32,
+        "main_component": true,
+        "n_comparisons": 65.0
+      },
+      "household|Amazon": {
+        "value": 0.5605592699685533,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 95.0
+      },
+      "household|At Home": {
+        "value": -0.6289379651965711,
+        "rated": true,
+        "n_contrib": 14,
+        "main_component": true,
+        "n_comparisons": 67.0
+      },
+      "household|Bed Bath & Beyond": {
+        "value": -0.5674065944213601,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 123.0
+      },
+      "household|Boll & Branch": {
+        "value": -0.49296810848578204,
+        "rated": true,
+        "n_contrib": 16,
+        "main_component": true,
+        "n_comparisons": 67.0
+      },
+      "household|Brooklinen": {
+        "value": -0.5069011158466373,
+        "rated": true,
+        "n_contrib": 36,
+        "main_component": true,
+        "n_comparisons": 145.0
+      },
+      "household|Container Store": {
+        "value": -0.27749127451408384,
+        "rated": true,
+        "n_contrib": 22,
+        "main_component": true,
+        "n_comparisons": 67.0
+      },
+      "household|Costco": {
+        "value": 0.4303335143641798,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 82.0
+      },
+      "household|Crate & Barrel": {
+        "value": 0.6233980988864293,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 110.0
+      },
+      "household|HomeGoods": {
+        "value": 0.18023906939240347,
+        "rated": true,
+        "n_contrib": 21,
+        "main_component": true,
+        "n_comparisons": 65.0
+      },
+      "household|IKEA": {
+        "value": 0.48428426371528005,
+        "rated": true,
+        "n_contrib": 26,
+        "main_component": true,
+        "n_comparisons": 73.0
+      },
+      "household|Parachute": {
+        "value": -0.3860613308028697,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 135.0
+      },
+      "household|Pottery Barn": {
+        "value": -0.046014308471418026,
+        "rated": true,
+        "n_contrib": 32,
+        "main_component": true,
+        "n_comparisons": 97.0
+      },
+      "household|Quince": {
+        "value": -0.3110548906124735,
+        "rated": true,
+        "n_contrib": 9,
+        "main_component": true,
+        "n_comparisons": 21.0
+      },
+      "household|Sur La Table": {
+        "value": -0.0016055881707395644,
+        "rated": true,
+        "n_contrib": 35,
+        "main_component": true,
+        "n_comparisons": 127.0
+      },
+      "household|Target": {
+        "value": 1.0549540301972853,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 79.0
+      },
+      "household|Walmart": {
+        "value": -0.12006273065935837,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 71.0
+      },
+      "household|Wayfair": {
+        "value": -0.3659785231322578,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 86.0
+      },
+      "household|West Elm": {
+        "value": 0.1694024861682212,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 103.0
+      },
+      "household|Williams-Sonoma": {
+        "value": 0.35002909916257235,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 109.0
+      },
+      "household|World Market": {
+        "value": -0.0750231623370871,
+        "rated": true,
+        "n_contrib": 15,
+        "main_component": true,
+        "n_comparisons": 72.0
+      },
+      "knives|Dexter-Russell": {
+        "value": -0.22097233648227377,
+        "rated": true,
+        "n_contrib": 9,
+        "main_component": true,
+        "n_comparisons": 38.0
+      },
+      "knives|Friedr. Dick": {
+        "value": -0.11819436012497747,
+        "rated": false,
+        "n_contrib": 3,
+        "main_component": true,
+        "n_comparisons": 15.0
+      },
+      "knives|Global": {
+        "value": -0.15137516305487503,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 79.0
+      },
+      "knives|Henckels": {
+        "value": -0.3985689987270577,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 71.0
+      },
+      "knives|Mac": {
+        "value": 0.5716860140840259,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 61.0
+      },
+      "knives|Made In": {
+        "value": -0.15152205237510796,
+        "rated": false,
+        "n_contrib": 2,
+        "main_component": true,
+        "n_comparisons": 8.0
+      },
+      "knives|Masamoto": {
+        "value": -0.4843347178045549,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 112.0
+      },
+      "knives|Mercer": {
+        "value": -0.18433439674450092,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 90.0
+      },
+      "knives|Messermeister": {
+        "value": 0.5049029848181054,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 82.0
+      },
+      "knives|Misen": {
+        "value": 0.07539355462215751,
+        "rated": true,
+        "n_contrib": 6,
+        "main_component": true,
+        "n_comparisons": 14.0
+      },
+      "knives|Misono": {
+        "value": 0.3612533716286912,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 90.0
+      },
+      "knives|Sakai Takayuki": {
+        "value": -0.845117220612539,
+        "rated": true,
+        "n_contrib": 26,
+        "main_component": true,
+        "n_comparisons": 99.0
+      },
+      "knives|Shun": {
+        "value": -0.050508533625547324,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 79.0
+      },
+      "knives|Tojiro": {
+        "value": 0.6754642824183557,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 75.0
+      },
+      "knives|Victorinox": {
+        "value": 1.0337829061181276,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 59.0
+      },
+      "knives|Wüsthof": {
+        "value": 0.4802733438395588,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 75.0
+      },
+      "knives|Yoshihiro": {
+        "value": -1.1189009974311372,
+        "rated": true,
+        "n_contrib": 10,
+        "main_component": true,
+        "n_comparisons": 41.0
+      },
+      "oliveoil|Bertolli": {
+        "value": -1.282160776461789,
+        "rated": true,
+        "n_contrib": 20,
+        "main_component": true,
+        "n_comparisons": 37.0
+      },
+      "oliveoil|Brightland": {
+        "value": 0.15545366547947412,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 73.0
+      },
+      "oliveoil|California Olive Ranch": {
+        "value": 0.08493529146077411,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 57.0
+      },
+      "oliveoil|Castillo de Canena": {
+        "value": 0.22463001874312355,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 67.0
+      },
+      "oliveoil|Cobram Estate": {
+        "value": 0.510334990477336,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 69.0
+      },
+      "oliveoil|Colavita": {
+        "value": -0.2987020239167265,
+        "rated": true,
+        "n_contrib": 15,
+        "main_component": true,
+        "n_comparisons": 38.0
+      },
+      "oliveoil|Colonna": {
+        "value": 0.43544843916629594,
+        "rated": false,
+        "n_contrib": 5,
+        "main_component": true,
+        "n_comparisons": 14.0
+      },
+      "oliveoil|Filippo Berio": {
+        "value": -1.9539497386127005,
+        "rated": true,
+        "n_contrib": 7,
+        "main_component": true,
+        "n_comparisons": 22.0
+      },
+      "oliveoil|Frantoio Muraglia": {
+        "value": 0.11036954916495101,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 63.0
+      },
+      "oliveoil|Frescobaldi Laudemio": {
+        "value": 0.3545794413271501,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 60.0
+      },
+      "oliveoil|Goya": {
+        "value": 1.1048138482771934,
+        "rated": false,
+        "n_contrib": 1,
+        "main_component": true,
+        "n_comparisons": 3.0
+      },
+      "oliveoil|Graza": {
+        "value": 0.252157002498213,
+        "rated": true,
+        "n_contrib": 32,
+        "main_component": true,
+        "n_comparisons": 70.0
+      },
+      "oliveoil|Kosterina": {
+        "value": -0.1235282618847442,
+        "rated": true,
+        "n_contrib": 32,
+        "main_component": true,
+        "n_comparisons": 53.0
+      },
+      "oliveoil|Lucini": {
+        "value": -0.2079691827087635,
+        "rated": true,
+        "n_contrib": 22,
+        "main_component": true,
+        "n_comparisons": 55.0
+      },
+      "oliveoil|Manni": {
+        "value": 0.4155572585686681,
+        "rated": false,
+        "n_contrib": 5,
+        "main_component": true,
+        "n_comparisons": 15.0
+      },
+      "oliveoil|McEvoy Ranch": {
+        "value": -0.1552655525355862,
+        "rated": true,
+        "n_contrib": 32,
+        "main_component": true,
+        "n_comparisons": 72.0
+      },
+      "oliveoil|Núñez de Prado": {
+        "value": -0.292175174077728,
+        "rated": true,
+        "n_contrib": 20,
+        "main_component": true,
+        "n_comparisons": 53.0
+      },
+      "oliveoil|Olio Verde": {
+        "value": -0.2212204338258572,
+        "rated": true,
+        "n_contrib": 35,
+        "main_component": true,
+        "n_comparisons": 97.0
+      },
+      "oliveoil|Partanna": {
+        "value": 0.4148392489153504,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 66.0
+      },
+      "pm|Airtable": {
+        "value": 0.18927755337367239,
+        "rated": true,
+        "n_contrib": 35,
+        "main_component": true,
+        "n_comparisons": 123.0
+      },
+      "pm|Asana": {
+        "value": 0.048431771722962036,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 72.0
+      },
+      "pm|Basecamp": {
+        "value": -0.17937576322936724,
+        "rated": true,
+        "n_contrib": 23,
+        "main_component": true,
+        "n_comparisons": 48.0
+      },
+      "pm|ClickUp": {
+        "value": -0.2727689753526269,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 75.0
+      },
+      "pm|Coda": {
+        "value": 0.2074644368329218,
+        "rated": true,
+        "n_contrib": 35,
+        "main_component": true,
+        "n_comparisons": 120.0
+      },
+      "pm|Confluence": {
+        "value": -0.9153491466425954,
+        "rated": true,
+        "n_contrib": 26,
+        "main_component": true,
+        "n_comparisons": 57.0
+      },
+      "pm|GitHub Projects": {
+        "value": 0.3583060579386849,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 66.0
+      },
+      "pm|Height": {
+        "value": -0.27136625707344286,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 113.0
+      },
+      "pm|Jira": {
+        "value": -0.5046437065790155,
+        "rated": true,
+        "n_contrib": 26,
+        "main_component": true,
+        "n_comparisons": 60.0
+      },
+      "pm|Linear": {
+        "value": 1.5219540390883874,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 67.0
+      },
+      "pm|Monday": {
+        "value": 0.3198951928160281,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 69.0
+      },
+      "pm|Motion": {
+        "value": 0.3928765353425871,
+        "rated": true,
+        "n_contrib": 32,
+        "main_component": true,
+        "n_comparisons": 107.0
+      },
+      "pm|Notion": {
+        "value": 0.11337708852843749,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 81.0
+      },
+      "pm|Shortcut": {
+        "value": 0.2965702744802881,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 61.0
+      },
+      "pm|Smartsheet": {
+        "value": 0.20561913565397905,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 92.0
+      },
+      "pm|Todoist": {
+        "value": -0.535675857319391,
+        "rated": false,
+        "n_contrib": 3,
+        "main_component": true,
+        "n_comparisons": 12.0
+      },
+      "pm|Trello": {
+        "value": -0.5894415879697162,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 71.0
+      },
+      "pm|Wrike": {
+        "value": -0.23396538153087285,
+        "rated": true,
+        "n_contrib": 18,
+        "main_component": true,
+        "n_comparisons": 60.0
+      },
+      "premium_tea|Fortnum & Mason": {
+        "value": -0.1101638955950802,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 66.0
+      },
+      "premium_tea|Glenburn Tea Estate": {
+        "value": 0.6415268445564398,
+        "rated": false,
+        "n_contrib": 2,
+        "main_component": true,
+        "n_comparisons": 6.0
+      },
+      "premium_tea|Harney & Sons": {
+        "value": 0.4553954034640933,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 70.0
+      },
+      "premium_tea|In Pursuit of Tea": {
+        "value": 0.6488411325897065,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 71.0
+      },
+      "premium_tea|Ippodo Tea": {
+        "value": 0.5336012580964915,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 80.0
+      },
+      "premium_tea|Ito En": {
+        "value": 0.008374248355800702,
+        "rated": false,
+        "n_contrib": 1,
+        "main_component": true,
+        "n_comparisons": 1.0
+      },
+      "premium_tea|Jing Tea": {
+        "value": 0.3722877606509768,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 90.0
+      },
+      "premium_tea|Lupicia": {
+        "value": 0.06411731779501932,
+        "rated": false,
+        "n_contrib": 3,
+        "main_component": true,
+        "n_comparisons": 7.0
+      },
+      "premium_tea|Makaibari": {
+        "value": -1.3969830443409748,
+        "rated": true,
+        "n_contrib": 15,
+        "main_component": true,
+        "n_comparisons": 40.0
+      },
+      "premium_tea|Marukyu Koyamaen": {
+        "value": 0.008656249617071388,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 99.0
+      },
+      "premium_tea|Numi Organic Tea": {
+        "value": -0.35895977366169596,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 79.0
+      },
+      "premium_tea|Postcard Teas": {
+        "value": 0.25522836411813893,
+        "rated": true,
+        "n_contrib": 26,
+        "main_component": true,
+        "n_comparisons": 66.0
+      },
+      "premium_tea|Republic of Tea": {
+        "value": 0.3023208682783757,
+        "rated": false,
+        "n_contrib": 3,
+        "main_component": true,
+        "n_comparisons": 13.0
+      },
+      "premium_tea|Rishi Tea": {
+        "value": 0.536937459281443,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 75.0
+      },
+      "premium_tea|Smith Teamaker": {
+        "value": 0.4667470624627565,
+        "rated": true,
+        "n_contrib": 17,
+        "main_component": true,
+        "n_comparisons": 64.0
+      },
+      "premium_tea|TWG Tea": {
+        "value": -0.8155522921511591,
+        "rated": true,
+        "n_contrib": 35,
+        "main_component": true,
+        "n_comparisons": 86.0
+      },
+      "premium_tea|Tea Box": {
+        "value": -0.05047556648989801,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 99.0
+      },
+      "premium_tea|Tea Pigs": {
+        "value": -0.16638245762149156,
+        "rated": true,
+        "n_contrib": 7,
+        "main_component": true,
+        "n_comparisons": 20.0
+      },
+      "premium_tea|Twinings": {
+        "value": -2.562954423372047,
+        "rated": true,
+        "n_contrib": 19,
+        "main_component": true,
+        "n_comparisons": 57.0
+      },
+      "premium_tea|Vahdam Teas": {
+        "value": 0.01674849671160185,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 88.0
+      },
+      "premium_tea|Whittard of Chelsea": {
+        "value": -0.08329125014268525,
+        "rated": false,
+        "n_contrib": 4,
+        "main_component": true,
+        "n_comparisons": 11.0
+      },
+      "premium_tea|Yunnan Sourcing": {
+        "value": 0.2407803661740675,
+        "rated": true,
+        "n_contrib": 24,
+        "main_component": true,
+        "n_comparisons": 72.0
+      },
+      "running|Adidas": {
+        "value": 0.2042484686904188,
+        "rated": true,
+        "n_contrib": 32,
+        "main_component": true,
+        "n_comparisons": 59.0
+      },
+      "running|Altra": {
+        "value": 0.27426080321449425,
+        "rated": true,
+        "n_contrib": 14,
+        "main_component": true,
+        "n_comparisons": 27.0
+      },
+      "running|Asics": {
+        "value": 0.4275072970444717,
+        "rated": true,
+        "n_contrib": 28,
+        "main_component": true,
+        "n_comparisons": 42.0
+      },
+      "running|Brooks": {
+        "value": -0.1574298525879833,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 58.0
+      },
+      "running|Hoka": {
+        "value": -0.2679522923337937,
+        "rated": true,
+        "n_contrib": 29,
+        "main_component": true,
+        "n_comparisons": 51.0
+      },
+      "running|Mizuno": {
+        "value": 0.06509437682316357,
+        "rated": true,
+        "n_contrib": 7,
+        "main_component": true,
+        "n_comparisons": 14.0
+      },
+      "running|New Balance": {
+        "value": -0.02956043566705544,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 47.0
+      },
+      "running|Nike": {
+        "value": 0.06303945252494259,
+        "rated": true,
+        "n_contrib": 30,
+        "main_component": true,
+        "n_comparisons": 49.0
+      },
+      "running|Norda": {
+        "value": 0.7599865482098256,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 61.0
+      },
+      "running|On": {
+        "value": -1.0997266732931619,
+        "rated": false,
+        "n_contrib": 5,
+        "main_component": true,
+        "n_comparisons": 9.0
+      },
+      "running|Puma": {
+        "value": 0.18158064944406535,
+        "rated": true,
+        "n_contrib": 26,
+        "main_component": true,
+        "n_comparisons": 45.0
+      },
+      "running|Reebok": {
+        "value": 0.9337460334956982,
+        "rated": false,
+        "n_contrib": 1,
+        "main_component": true,
+        "n_comparisons": 1.0
+      },
+      "running|Salomon": {
+        "value": -0.35022953384790884,
+        "rated": true,
+        "n_contrib": 21,
+        "main_component": true,
+        "n_comparisons": 47.0
+      },
+      "running|Saucony": {
+        "value": -0.18003182682411217,
+        "rated": true,
+        "n_contrib": 22,
+        "main_component": true,
+        "n_comparisons": 37.0
+      },
+      "running|Topo Athletic": {
+        "value": 0.8483920323292178,
+        "rated": true,
+        "n_contrib": 27,
+        "main_component": true,
+        "n_comparisons": 48.0
+      },
+      "running|Tracksmith": {
+        "value": -0.34458380521088333,
+        "rated": true,
+        "n_contrib": 13,
+        "main_component": true,
+        "n_comparisons": 20.0
+      },
+      "running|Under Armour": {
+        "value": -1.5209765424622235,
+        "rated": false,
+        "n_contrib": 1,
+        "main_component": true,
+        "n_comparisons": 3.0
+      },
+      "skincare|Augustinus Bader": {
+        "value": -0.9119181288022963,
+        "rated": true,
+        "n_contrib": 11,
+        "main_component": true,
+        "n_comparisons": 29.0
+      },
+      "skincare|Aveeno": {
+        "value": 0.2746701879051128,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 117.0
+      },
+      "skincare|Avène": {
+        "value": 0.4179009330568016,
+        "rated": true,
+        "n_contrib": 31,
+        "main_component": true,
+        "n_comparisons": 95.0
+      },
+      "skincare|Beauty of Joseon": {
+        "value": -0.017310223079868528,
+        "rated": true,
+        "n_contrib": 10,
+        "main_component": true,
+        "n_comparisons": 28.0
+      },
+      "skincare|Bioderma": {
+        "value": 0.3398967967472456,
+        "rated": true,
+        "n_contrib": 35,
+        "main_component": true,
+        "n_comparisons": 103.0
+      },
+      "skincare|CeraVe": {
+        "value": 0.849576260150157,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 99.0
+      },
+      "skincare|Cetaphil": {
+        "value": 0.6712353965543787,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 103.0
+      },
+      "skincare|Clinique": {
+        "value": -0.8130035868874013,
+        "rated": false,
+        "n_contrib": 3,
+        "main_component": true,
+        "n_comparisons": 15.0
+      },
+      "skincare|Drunk Elephant": {
+        "value": -0.7518728394213193,
+        "rated": true,
+        "n_contrib": 35,
+        "main_component": true,
+        "n_comparisons": 116.0
+      },
+      "skincare|EltaMD": {
+        "value": 0.7375587490901627,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 110.0
+      },
+      "skincare|Estée Lauder": {
+        "value": -0.8664073957056699,
+        "rated": false,
+        "n_contrib": 4,
+        "main_component": true,
+        "n_comparisons": 14.0
+      },
+      "skincare|Eucerin": {
+        "value": 0.7106332213379979,
+        "rated": true,
+        "n_contrib": 36,
+        "main_component": true,
+        "n_comparisons": 118.0
+      },
+      "skincare|First Aid Beauty": {
+        "value": 0.11833569144118569,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 88.0
+      },
+      "skincare|Glossier": {
+        "value": -0.1584031519733593,
+        "rated": false,
+        "n_contrib": 2,
+        "main_component": true,
+        "n_comparisons": 7.0
+      },
+      "skincare|Kiehl's": {
+        "value": 0.3094306467387529,
+        "rated": true,
+        "n_contrib": 21,
+        "main_component": true,
+        "n_comparisons": 62.0
+      },
+      "skincare|La Mer": {
+        "value": -1.677509734355182,
+        "rated": true,
+        "n_contrib": 16,
+        "main_component": true,
+        "n_comparisons": 53.0
+      },
+      "skincare|La Roche-Posay": {
+        "value": 0.8139540223500162,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 95.0
+      },
+      "skincare|Lancôme": {
+        "value": -0.8664073957056699,
+        "rated": false,
+        "n_contrib": 4,
+        "main_component": true,
+        "n_comparisons": 14.0
+      },
+      "skincare|Neutrogena": {
+        "value": 0.274424880142212,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 100.0
+      },
+      "skincare|Olay": {
+        "value": 0.2595527726320036,
+        "rated": true,
+        "n_contrib": 7,
+        "main_component": true,
+        "n_comparisons": 33.0
+      },
+      "skincare|Paula's Choice": {
+        "value": 0.8117473874463667,
+        "rated": true,
+        "n_contrib": 35,
+        "main_component": true,
+        "n_comparisons": 103.0
+      },
+      "skincare|SK-II": {
+        "value": -0.7336790858400231,
+        "rated": true,
+        "n_contrib": 7,
+        "main_component": true,
+        "n_comparisons": 27.0
+      },
+      "skincare|Skinceuticals": {
+        "value": 0.6833880079523217,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 109.0
+      },
+      "skincare|Sunday Riley": {
+        "value": -2.502580091244948,
+        "rated": false,
+        "n_contrib": 1,
+        "main_component": true,
+        "n_comparisons": 5.0
+      },
+      "skincare|Tatcha": {
+        "value": -0.08464696929532296,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 91.0
+      },
+      "skincare|The Ordinary": {
+        "value": -0.03211232033465377,
+        "rated": true,
+        "n_contrib": 33,
+        "main_component": true,
+        "n_comparisons": 106.0
+      },
+      "skincare|Vanicream": {
+        "value": 1.1825636972437759,
+        "rated": true,
+        "n_contrib": 34,
+        "main_component": true,
+        "n_comparisons": 104.0
+      },
+      "skincare|Youth to the People": {
+        "value": -0.03891875361401861,
+        "rated": false,
+        "n_contrib": 2,
+        "main_component": true,
+        "n_comparisons": 2.0
+      }
+    },
+    "CONTRAST": {
+      "finance|Copilot": {
+        "value": 4.613095238095238,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "finance|Empower": {
+        "value": 8.118279569892472,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "finance|EveryDollar": {
+        "value": -1.203703703703704,
+        "rated": true,
+        "n_contrib": 18
+      },
+      "finance|Goodbudget": {
+        "value": -10.147849462365592,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "finance|Lunch Money": {
+        "value": 1.73611111111111,
+        "rated": true,
+        "n_contrib": 12
+      },
+      "finance|Mint": {
+        "value": -19.413580246913583,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "finance|Monarch Money": {
+        "value": 13.580246913580245,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "finance|NerdWallet": {
+        "value": -12.208333333333336,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "finance|PocketGuard": {
+        "value": -6.752873563218392,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "finance|Quicken": {
+        "value": 1.5808823529411757,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "finance|Quicken Simplifi": {
+        "value": 3.375,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "finance|Rocket Money": {
+        "value": -0.35156250000000067,
+        "rated": true,
+        "n_contrib": 32
+      },
+      "finance|Tiller": {
+        "value": -2.6580459770114953,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "finance|YNAB": {
+        "value": 18.359374999999996,
+        "rated": true,
+        "n_contrib": 32
+      },
+      "household|Amazon": {
+        "value": 5.629960317460318,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "household|At Home": {
+        "value": -11.666666666666666,
+        "rated": true,
+        "n_contrib": 14
+      },
+      "household|Bed Bath & Beyond": {
+        "value": -8.954248366013074,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "household|Boll & Branch": {
+        "value": -4.959077380952381,
+        "rated": true,
+        "n_contrib": 16
+      },
+      "household|Brooklinen": {
+        "value": -7.829034391534391,
+        "rated": true,
+        "n_contrib": 36
+      },
+      "household|Container Store": {
+        "value": -2.3042929292929295,
+        "rated": true,
+        "n_contrib": 22
+      },
+      "household|Costco": {
+        "value": 5.2907772304324014,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "household|Crate & Barrel": {
+        "value": 5.073653198653198,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "household|HomeGoods": {
+        "value": 1.5192743764172325,
+        "rated": true,
+        "n_contrib": 21
+      },
+      "household|IKEA": {
+        "value": 9.038461538461537,
+        "rated": true,
+        "n_contrib": 26
+      },
+      "household|Parachute": {
+        "value": -4.078341013824885,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "household|Pottery Barn": {
+        "value": -1.5104166666666672,
+        "rated": true,
+        "n_contrib": 32
+      },
+      "household|Quince": {
+        "value": -1.1111111111111112,
+        "rated": true,
+        "n_contrib": 9
+      },
+      "household|Sur La Table": {
+        "value": -0.6031746031746037,
+        "rated": true,
+        "n_contrib": 35
+      },
+      "household|Target": {
+        "value": 14.742063492063492,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "household|Walmart": {
+        "value": -4.342592592592593,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "household|Wayfair": {
+        "value": -5.6944444444444455,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "household|West Elm": {
+        "value": 0.07616487455197074,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "household|Williams-Sonoma": {
+        "value": 3.7193627450980387,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "household|World Market": {
+        "value": 3.6944444444444438,
+        "rated": true,
+        "n_contrib": 15
+      },
+      "knives|Dexter-Russell": {
+        "value": -3.366402116402116,
+        "rated": true,
+        "n_contrib": 9
+      },
+      "knives|Friedr. Dick": {
+        "value": -3.125,
+        "rated": false,
+        "n_contrib": 3
+      },
+      "knives|Global": {
+        "value": -7.586206896551724,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "knives|Henckels": {
+        "value": -8.541666666666666,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "knives|Mac": {
+        "value": 7.57716049382716,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "knives|Made In": {
+        "value": -14.166666666666668,
+        "rated": false,
+        "n_contrib": 2
+      },
+      "knives|Masamoto": {
+        "value": -5.675883256528418,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "knives|Mercer": {
+        "value": -5.67836617405583,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "knives|Messermeister": {
+        "value": 5.559523809523809,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "knives|Misen": {
+        "value": -6.805555555555556,
+        "rated": true,
+        "n_contrib": 6
+      },
+      "knives|Misono": {
+        "value": 5.111863711001641,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "knives|Sakai Takayuki": {
+        "value": -9.60393772893773,
+        "rated": true,
+        "n_contrib": 26
+      },
+      "knives|Shun": {
+        "value": -3.2408588435374157,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "knives|Tojiro": {
+        "value": 11.212797619047619,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "knives|Victorinox": {
+        "value": 11.882716049382713,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "knives|Wüsthof": {
+        "value": 8.526234567901234,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "knives|Yoshihiro": {
+        "value": -13.55357142857143,
+        "rated": true,
+        "n_contrib": 10
+      },
+      "oliveoil|Bertolli": {
+        "value": -11.666666666666668,
+        "rated": true,
+        "n_contrib": 20
+      },
+      "oliveoil|Brightland": {
+        "value": -0.376344086021506,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "oliveoil|California Olive Ranch": {
+        "value": 3.0059523809523805,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "oliveoil|Castillo de Canena": {
+        "value": 0.7222222222222221,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "oliveoil|Cobram Estate": {
+        "value": 6.565656565656565,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "oliveoil|Colavita": {
+        "value": 0.2777777777777762,
+        "rated": true,
+        "n_contrib": 15
+      },
+      "oliveoil|Colonna": {
+        "value": 4.583333333333331,
+        "rated": false,
+        "n_contrib": 5
+      },
+      "oliveoil|Filippo Berio": {
+        "value": -19.642857142857142,
+        "rated": true,
+        "n_contrib": 7
+      },
+      "oliveoil|Frantoio Muraglia": {
+        "value": -0.0718390804597702,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "oliveoil|Frescobaldi Laudemio": {
+        "value": 5.431547619047619,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "oliveoil|Goya": {
+        "value": 16.666666666666664,
+        "rated": false,
+        "n_contrib": 1
+      },
+      "oliveoil|Graza": {
+        "value": 2.1093750000000004,
+        "rated": true,
+        "n_contrib": 32
+      },
+      "oliveoil|Kosterina": {
+        "value": -3.9062500000000004,
+        "rated": true,
+        "n_contrib": 32
+      },
+      "oliveoil|Lucini": {
+        "value": 1.325757575757575,
+        "rated": true,
+        "n_contrib": 22
+      },
+      "oliveoil|Manni": {
+        "value": 4.333333333333331,
+        "rated": false,
+        "n_contrib": 5
+      },
+      "oliveoil|McEvoy Ranch": {
+        "value": -0.9375,
+        "rated": true,
+        "n_contrib": 32
+      },
+      "oliveoil|Núñez de Prado": {
+        "value": -4.062500000000001,
+        "rated": true,
+        "n_contrib": 20
+      },
+      "oliveoil|Olio Verde": {
+        "value": -3.9642857142857144,
+        "rated": true,
+        "n_contrib": 35
+      },
+      "oliveoil|Partanna": {
+        "value": 4.552469135802469,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "pm|Airtable": {
+        "value": 0.31887755102040793,
+        "rated": true,
+        "n_contrib": 35
+      },
+      "pm|Asana": {
+        "value": -0.7488479262672814,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "pm|Basecamp": {
+        "value": -11.956521739130435,
+        "rated": true,
+        "n_contrib": 23
+      },
+      "pm|ClickUp": {
+        "value": -1.1642156862745106,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "pm|Coda": {
+        "value": 0.5739795918367333,
+        "rated": true,
+        "n_contrib": 35
+      },
+      "pm|Confluence": {
+        "value": -13.301282051282048,
+        "rated": true,
+        "n_contrib": 26
+      },
+      "pm|GitHub Projects": {
+        "value": 5.015432098765433,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "pm|Height": {
+        "value": -4.423701298701299,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "pm|Jira": {
+        "value": -4.086538461538462,
+        "rated": true,
+        "n_contrib": 26
+      },
+      "pm|Linear": {
+        "value": 22.499999999999996,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "pm|Monday": {
+        "value": 4.890873015873015,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "pm|Motion": {
+        "value": 3.473772321428571,
+        "rated": true,
+        "n_contrib": 32
+      },
+      "pm|Notion": {
+        "value": -1.1160714285714286,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "pm|Shortcut": {
+        "value": 6.999178981937602,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "pm|Smartsheet": {
+        "value": 3.3554147465437785,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "pm|Todoist": {
+        "value": -9.722222222222223,
+        "rated": false,
+        "n_contrib": 3
+      },
+      "pm|Trello": {
+        "value": -12.103174603174603,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "pm|Wrike": {
+        "value": -2.496693121693122,
+        "rated": true,
+        "n_contrib": 18
+      },
+      "premium_tea|Fortnum & Mason": {
+        "value": -2.3065476190476204,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "premium_tea|Glenburn Tea Estate": {
+        "value": 12.499999999999996,
+        "rated": false,
+        "n_contrib": 2
+      },
+      "premium_tea|Harney & Sons": {
+        "value": 7.677862811791383,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "premium_tea|In Pursuit of Tea": {
+        "value": 7.9060374149659856,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "premium_tea|Ippodo Tea": {
+        "value": 7.103909465020576,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "premium_tea|Ito En": {
+        "value": 0.0,
+        "rated": false,
+        "n_contrib": 1
+      },
+      "premium_tea|Jing Tea": {
+        "value": 4.848856209150326,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "premium_tea|Lupicia": {
+        "value": 5.555555555555557,
+        "rated": false,
+        "n_contrib": 3
+      },
+      "premium_tea|Makaibari": {
+        "value": -20.638888888888893,
+        "rated": true,
+        "n_contrib": 15
+      },
+      "premium_tea|Marukyu Koyamaen": {
+        "value": 3.363395863395862,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "premium_tea|Numi Organic Tea": {
+        "value": -2.3773448773448775,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "premium_tea|Postcard Teas": {
+        "value": 4.47039072039072,
+        "rated": true,
+        "n_contrib": 26
+      },
+      "premium_tea|Republic of Tea": {
+        "value": 5.0,
+        "rated": false,
+        "n_contrib": 3
+      },
+      "premium_tea|Rishi Tea": {
+        "value": 6.881313131313131,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "premium_tea|Smith Teamaker": {
+        "value": 5.072362278244631,
+        "rated": true,
+        "n_contrib": 17
+      },
+      "premium_tea|TWG Tea": {
+        "value": -10.30952380952381,
+        "rated": true,
+        "n_contrib": 35
+      },
+      "premium_tea|Tea Box": {
+        "value": 2.074314574314574,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "premium_tea|Tea Pigs": {
+        "value": -2.3214285714285716,
+        "rated": true,
+        "n_contrib": 7
+      },
+      "premium_tea|Twinings": {
+        "value": -42.23370927318296,
+        "rated": true,
+        "n_contrib": 19
+      },
+      "premium_tea|Vahdam Teas": {
+        "value": 1.4910130718954244,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "premium_tea|Whittard of Chelsea": {
+        "value": 1.0416666666666643,
+        "rated": false,
+        "n_contrib": 4
+      },
+      "premium_tea|Yunnan Sourcing": {
+        "value": 4.942129629629629,
+        "rated": true,
+        "n_contrib": 24
+      },
+      "running|Adidas": {
+        "value": 0.7161458333333326,
+        "rated": true,
+        "n_contrib": 32
+      },
+      "running|Altra": {
+        "value": -3.2738095238095246,
+        "rated": true,
+        "n_contrib": 14
+      },
+      "running|Asics": {
+        "value": 4.017857142857143,
+        "rated": true,
+        "n_contrib": 28
+      },
+      "running|Brooks": {
+        "value": 0.25,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "running|Hoka": {
+        "value": -3.6206896551724137,
+        "rated": true,
+        "n_contrib": 29
+      },
+      "running|Mizuno": {
+        "value": 2.857142857142857,
+        "rated": true,
+        "n_contrib": 7
+      },
+      "running|New Balance": {
+        "value": -2.620967741935484,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "running|Nike": {
+        "value": -2.777777777777778,
+        "rated": true,
+        "n_contrib": 30
+      },
+      "running|Norda": {
+        "value": 9.974747474747476,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "running|On": {
+        "value": -18.333333333333336,
+        "rated": false,
+        "n_contrib": 5
+      },
+      "running|Puma": {
+        "value": 2.1634615384615383,
+        "rated": true,
+        "n_contrib": 26
+      },
+      "running|Reebok": {
+        "value": 25.0,
+        "rated": false,
+        "n_contrib": 1
+      },
+      "running|Salomon": {
+        "value": -4.900793650793651,
+        "rated": true,
+        "n_contrib": 21
+      },
+      "running|Saucony": {
+        "value": -1.6477272727272727,
+        "rated": true,
+        "n_contrib": 22
+      },
+      "running|Topo Athletic": {
+        "value": 6.40432098765432,
+        "rated": true,
+        "n_contrib": 27
+      },
+      "running|Tracksmith": {
+        "value": -13.461538461538462,
+        "rated": true,
+        "n_contrib": 13
+      },
+      "running|Under Armour": {
+        "value": -25.0,
+        "rated": false,
+        "n_contrib": 1
+      },
+      "skincare|Augustinus Bader": {
+        "value": -13.068181818181818,
+        "rated": true,
+        "n_contrib": 11
+      },
+      "skincare|Aveeno": {
+        "value": -3.590686274509806,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "skincare|Avène": {
+        "value": -0.2822580645161293,
+        "rated": true,
+        "n_contrib": 31
+      },
+      "skincare|Beauty of Joseon": {
+        "value": 11.375,
+        "rated": true,
+        "n_contrib": 10
+      },
+      "skincare|Bioderma": {
+        "value": -2.7142857142857153,
+        "rated": true,
+        "n_contrib": 35
+      },
+      "skincare|CeraVe": {
+        "value": 7.303921568627451,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "skincare|Cetaphil": {
+        "value": 3.6151960784313717,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "skincare|Clinique": {
+        "value": -12.638888888888888,
+        "rated": false,
+        "n_contrib": 3
+      },
+      "skincare|Drunk Elephant": {
+        "value": -12.34013605442177,
+        "rated": true,
+        "n_contrib": 35
+      },
+      "skincare|EltaMD": {
+        "value": 5.618686868686868,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "skincare|Estée Lauder": {
+        "value": -8.333333333333334,
+        "rated": false,
+        "n_contrib": 4
+      },
+      "skincare|Eucerin": {
+        "value": 2.3263888888888875,
+        "rated": true,
+        "n_contrib": 36
+      },
+      "skincare|First Aid Beauty": {
+        "value": -2.9671717171717176,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "skincare|Glossier": {
+        "value": -18.75,
+        "rated": false,
+        "n_contrib": 2
+      },
+      "skincare|Kiehl's": {
+        "value": -1.9841269841269846,
+        "rated": true,
+        "n_contrib": 21
+      },
+      "skincare|La Mer": {
+        "value": -29.389880952380956,
+        "rated": true,
+        "n_contrib": 16
+      },
+      "skincare|La Roche-Posay": {
+        "value": 8.194444444444443,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "skincare|Lancôme": {
+        "value": -8.333333333333334,
+        "rated": false,
+        "n_contrib": 4
+      },
+      "skincare|Neutrogena": {
+        "value": -1.727941176470589,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "skincare|Olay": {
+        "value": -0.5952380952380949,
+        "rated": true,
+        "n_contrib": 7
+      },
+      "skincare|Paula's Choice": {
+        "value": 5.875850340136054,
+        "rated": true,
+        "n_contrib": 35
+      },
+      "skincare|SK-II": {
+        "value": -7.440476190476192,
+        "rated": true,
+        "n_contrib": 7
+      },
+      "skincare|Skinceuticals": {
+        "value": 9.823232323232322,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "skincare|Sunday Riley": {
+        "value": -35.0,
+        "rated": false,
+        "n_contrib": 1
+      },
+      "skincare|Tatcha": {
+        "value": -2.6010101010101017,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "skincare|The Ordinary": {
+        "value": -3.8437950937950944,
+        "rated": true,
+        "n_contrib": 33
+      },
+      "skincare|Vanicream": {
+        "value": 10.637254901960786,
+        "rated": true,
+        "n_contrib": 34
+      },
+      "skincare|Youth to the People": {
+        "value": 0.0,
+        "rated": false,
+        "n_contrib": 2
+      }
+    }
+  },
+  "phase": "v1.21",
+  "created_utc": "2026-12-09T00:08:00+00:00",
+  "draws": {
+    "perm": 10000,
+    "shuffle": 10000,
+    "boot": 10000,
+    "ci": 0.95,
+    "preregistered": true
+  },
+  "seeds": {
+    "unit_order": 121000,
+    "selfcon": 121003,
+    "shuffle": 121010,
+    "H4_perm": 121011,
+    "boot": 121020
+  }
+}
