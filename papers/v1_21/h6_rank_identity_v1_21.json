@@ -1,0 +1,28 @@
+{
+  "what": "within-category ranks of n_named vs P_S0 on units rated on TONE at t5 with P (descriptive)",
+  "v45_unit_table_sha256": "764503bfa1dff2e621a2bc31e9faf4a6656ac9a9d3b827af485573e746f17806",
+  "units": 72,
+  "per_category": {
+    "v0.19": {
+      "units": 11,
+      "identical_ranks": true
+    },
+    "v0.20": {
+      "units": 13,
+      "identical_ranks": true
+    },
+    "v0.21": {
+      "units": 15,
+      "identical_ranks": true
+    },
+    "v0.22": {
+      "units": 16,
+      "identical_ranks": true
+    },
+    "v0.23": {
+      "units": 17,
+      "identical_ranks": true
+    }
+  },
+  "all_identical": true
+}

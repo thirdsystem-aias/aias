@@ -1,0 +1,48 @@
+{
+  "synthetic": false,
+  "template_sha256": "80c0307539e53201a826cd2b93782d9c437c4ac73397a4ded32691ab4552e0ab",
+  "filler_sha256": "bd3ae14a874bd312c5c99d7b7dde0270aa0e6d82cbf791ac551417b504446ca0",
+  "inputs": {
+    "verdicts": {
+      "path": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+      "sha256": "33966ea66b0302882dddfaad2fa84ccd1b2d113780d4604afb12e2a90ab02e93"
+    },
+    "stage_j": {
+      "path": "osf/methodology/v1_21/outputs/stage_j_v1_21.json",
+      "sha256": "2ccca37c146c29f143ecdde06e17a7d090bca1da61536dd17a64d960ccd34077"
+    },
+    "frozen": {
+      "path": "osf/methodology/v1_21/outputs/judge_outputs_frozen_v1_21.json",
+      "sha256": "53cf55fb4ddc00cc1388b763a2129a770a471e6193382bd0c0520618895aa731"
+    },
+    "raw": {
+      "path": "osf/methodology/v1_21/data/judge_raw_v1_21.jsonl",
+      "sha256": "6bde7bb9bb72babc17538d6fb1e3900083ebdfff34a84af1259ff7dc739a2e73"
+    },
+    "units": {
+      "path": "osf/methodology/v1_21/prereg/units_v1_21.csv",
+      "sha256": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003"
+    },
+    "exploratory": {
+      "path": "osf/methodology/v1_21/outputs/exploratory_t1_t3_v1_21.json",
+      "sha256": "a717b5d83428dc2797a17ba1d3ce1371eb2ff0a8c65167731f01daacc4e8cb55"
+    },
+    "v1_20_verdicts": {
+      "path": "/Users/pablou/aias/_worktrees/v1.21-paper/osf/methodology/v1_20/outputs/v1_20_verdicts.json",
+      "sha256": "042ea8435c98e0579b29aa527568cf7078b503d686b8dd8254122fa523fc7ed6"
+    },
+    "h6_check": {
+      "path": "/Users/pablou/aias/_worktrees/v1.21-paper/papers/v1_21/h6_rank_identity_v1_21.json",
+      "sha256": "ef6b8cb27fb467a397aa96da78907f19725eb2ebd2314b0aa3e40faf05533fa0"
+    }
+  },
+  "prereg_tag": "v1.21-prereg-r1",
+  "prereg_commit": "2b39fc558597",
+  "draws": {
+    "perm": 10000,
+    "shuffle": 10000,
+    "boot": 10000,
+    "ci": 0.95,
+    "preregistered": true
+  }
+}
