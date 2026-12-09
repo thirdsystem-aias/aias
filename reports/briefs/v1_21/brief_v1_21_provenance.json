@@ -1,0 +1,410 @@
+{
+ "_note": "Every number printed in TS-BR-v1.21-r1 and its chart: name -> source file, JSON path, raw value, format. Sources: osf/methodology/v1_21/outputs/ (v1_21_verdicts.json, stage_j_v1_21.json, judge_outputs_frozen_v1_21.json), osf/methodology/v1_21/prereg/units_v1_21.csv, osf/methodology/v1_21/scripts/score_v1_21.py (FLOOR_SENS). No post-lock descriptive is used.",
+ "sources_sha256": {
+  "verdicts": "33966ea66b0302882dddfaad2fa84ccd1b2d113780d4604afb12e2a90ab02e93",
+  "stage_j": "2ccca37c146c29f143ecdde06e17a7d090bca1da61536dd17a64d960ccd34077",
+  "frozen": "53cf55fb4ddc00cc1388b763a2129a770a471e6193382bd0c0520618895aa731",
+  "units": "9e4f8ea54ee8dd3bd050de90bcaaf3abdf148a66068593b0e499daa1173fa003",
+  "scorer": "2792f429952f5db78475bb1b8079ca397bd4e8381daee7ebbd3151fe4394c3e4"
+ },
+ "values": {
+  "ALPHA": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H1_t5_Judge_Agreement",
+    "alpha_ordinal"
+   ],
+   "raw": 0.8649496093214262,
+   "fmt": "r3",
+   "formatted": "0.865"
+  },
+  "WINDOWS": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H1_t5_Judge_Agreement",
+    "windows_judged_by_both"
+   ],
+   "raw": 1627,
+   "fmt": "i0",
+   "formatted": "1,627"
+  },
+  "BRHO": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H1_t5_Judge_Agreement",
+    "brand_rho",
+    "rho"
+   ],
+   "raw": 0.8886363636363637,
+   "fmt": "r3",
+   "formatted": "0.889"
+  },
+  "BRHO_N": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H1_t5_Judge_Agreement",
+    "brand_rho",
+    "n"
+   ],
+   "raw": 72,
+   "fmt": "i0",
+   "formatted": "72"
+  },
+  "ALPHA_MIN": {
+   "kind": "derived",
+   "fn": "number after 'alpha >=' in H1 thresholds.CONFIRMED",
+   "inputs": [
+    "verdicts",
+    "H1_t5_Judge_Agreement.thresholds.CONFIRMED"
+   ],
+   "raw": 0.667,
+   "fmt": "r3",
+   "formatted": "0.667"
+  },
+  "BRHO_MIN": {
+   "kind": "derived",
+   "fn": "number after 'brand rho >=' in H1 thresholds.CONFIRMED",
+   "inputs": [
+    "verdicts",
+    "H1_t5_Judge_Agreement.thresholds.CONFIRMED"
+   ],
+   "raw": 0.8,
+   "fmt": "r2",
+   "formatted": "0.80"
+  },
+  "H4": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H4_Retest_t4_t5",
+    "rho"
+   ],
+   "raw": 0.7805486284289277,
+   "fmt": "r3",
+   "formatted": "0.781"
+  },
+  "H4_N": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H4_Retest_t4_t5",
+    "n"
+   ],
+   "raw": 66,
+   "fmt": "i0",
+   "formatted": "66"
+  },
+  "SHUF": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H4_Retest_t4_t5",
+    "shuffled_mean_rho"
+   ],
+   "raw": -0.0009360784883159031,
+   "fmt": "r3",
+   "formatted": "−0.001"
+  },
+  "H2": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H2_t5_Sep_Presence",
+    "rho"
+   ],
+   "raw": 0.38160618556773346,
+   "fmt": "r3",
+   "formatted": "0.382"
+  },
+  "H2_N": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H2_t5_Sep_Presence",
+    "n"
+   ],
+   "raw": 72,
+   "fmt": "i0",
+   "formatted": "72"
+  },
+  "H2_LO": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H2_t5_Sep_Presence",
+    "ci95",
+    0
+   ],
+   "raw": 0.16265387125226663,
+   "fmt": "r3",
+   "formatted": "0.163"
+  },
+  "H2_HI": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H2_t5_Sep_Presence",
+    "ci95",
+    1
+   ],
+   "raw": 0.5521879434285812,
+   "fmt": "r3",
+   "formatted": "0.552"
+  },
+  "H3": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "H3_t5_Sep_Consistency",
+    "rho"
+   ],
+   "raw": 0.05117189061642408,
+   "fmt": "r3",
+   "formatted": "0.051"
+  },
+  "BAND_LO": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "bands",
+    "CONFIRMED_max_abs_rho"
+   ],
+   "raw": 0.3,
+   "fmt": "r2",
+   "formatted": "0.30"
+  },
+  "BAND_HI": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "bands",
+    "FALSIFIED_min_abs_rho"
+   ],
+   "raw": 0.5,
+   "fmt": "r2",
+   "formatted": "0.50"
+  },
+  "SREF": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "S_ref_replication_of_v1_20_H2",
+    "S_ref_H2_t5",
+    "rho"
+   ],
+   "raw": 0.28802414619179084,
+   "fmt": "r3",
+   "formatted": "0.288"
+  },
+  "V120_T3": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "S_ref_replication_of_v1_20_H2",
+    "v1_20_H2_per_wave",
+    "per_wave",
+    "t3",
+    "rho"
+   ],
+   "raw": 0.501287109373618,
+   "fmt": "r3",
+   "formatted": "0.501"
+  },
+  "F10": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S_floor_10",
+    "H2_t5_Sep_Presence",
+    "rho"
+   ],
+   "raw": 0.23466473710262786,
+   "fmt": "r3",
+   "formatted": "0.235"
+  },
+  "F10_N": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S_floor_10",
+    "H2_t5_Sep_Presence",
+    "n"
+   ],
+   "raw": 55,
+   "fmt": "i0",
+   "formatted": "55"
+  },
+  "F10_FLOOR": {
+   "kind": "derived",
+   "fn": "max(FLOOR_SENS) of the locked scorer (S_floor_10)",
+   "inputs": [
+    "scripts/score_v1_21.py",
+    "FLOOR_SENS"
+   ],
+   "raw": 10,
+   "fmt": "i0",
+   "formatted": "10"
+  },
+  "N_SENS": {
+   "kind": "derived",
+   "fn": "len(verdicts.sensitivities)",
+   "inputs": [
+    "verdicts",
+    "sensitivities"
+   ],
+   "raw": 10,
+   "fmt": "i0",
+   "formatted": "10"
+  },
+  "PAIRS_T5": {
+   "kind": "derived",
+   "fn": "sum of stage_j descriptives.t5.per_category.*.pairs",
+   "inputs": [
+    "stage_j_v1_21.json",
+    "descriptives.t5.per_category.*.pairs"
+   ],
+   "raw": 4818,
+   "fmt": "i0",
+   "formatted": "4,818"
+  },
+  "RATED": {
+   "kind": "derived",
+   "fn": "sum of stage_j descriptives.t5.per_category.*.rated_TONE",
+   "inputs": [
+    "stage_j_v1_21.json",
+    "descriptives.t5.per_category.*.rated_TONE"
+   ],
+   "raw": 72,
+   "fmt": "i0",
+   "formatted": "72"
+  },
+  "BRANDS": {
+   "kind": "derived",
+   "fn": "sum of stage_j descriptives.t5.per_category.*.brands",
+   "inputs": [
+    "stage_j_v1_21.json",
+    "descriptives.t5.per_category.*.brands"
+   ],
+   "raw": 85,
+   "fmt": "i0",
+   "formatted": "85"
+  },
+  "RECORDS": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/judge_outputs_frozen_v1_21.json",
+   "path": [
+    "records"
+   ],
+   "raw": 3416,
+   "fmt": "i0",
+   "formatted": "3,416"
+  },
+  "SPEND": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/judge_outputs_frozen_v1_21.json",
+   "path": [
+    "spend_usd"
+   ],
+   "raw": 7.484635,
+   "fmt": "usd",
+   "formatted": "US$7.48"
+  },
+  "N_MODELS": {
+   "kind": "derived",
+   "fn": "distinct model in units_v1_21.csv where wave == t5",
+   "inputs": [
+    "osf/methodology/v1_21/prereg/units_v1_21.csv",
+    "model"
+   ],
+   "raw": 3,
+   "fmt": "i0",
+   "formatted": "3",
+   "values": [
+    "claude-fable-5-2",
+    "gemini-4-argon",
+    "gpt-6-astra"
+   ]
+  },
+  "N_CATS": {
+   "kind": "derived",
+   "fn": "distinct category in units_v1_21.csv where wave == t5",
+   "inputs": [
+    "osf/methodology/v1_21/prereg/units_v1_21.csv",
+    "category"
+   ],
+   "raw": 5,
+   "fmt": "i0",
+   "formatted": "5",
+   "values": [
+    "v0.19",
+    "v0.20",
+    "v0.21",
+    "v0.22",
+    "v0.23"
+   ]
+  },
+  "SCOI": {
+   "kind": "value",
+   "source": "osf/methodology/v1_21/outputs/v1_21_verdicts.json",
+   "path": [
+    "sensitivities",
+    "S-COI_without_Denon_and_five_agency_brands",
+    "H2_t5_Sep_Presence",
+    "rho"
+   ],
+   "raw": 0.3520482204850101,
+   "fmt": "r3",
+   "formatted": "0.352"
+  },
+  "CHEIL": {
+   "kind": "text",
+   "source": "papers/v1_21/v1_21_paper_draft.md Declarations, Cheil sentence (v1.12 wording), employer's name replaced by 'the employer's group'",
+   "formatted": "Cheil Worldwide, a marketing company of the employer's group, or its agency Iris has done advertising, public-relations or search-marketing work for five registry brands: Chevrolet (for GM Korea, 2017), BMW (UK consumer public relations, 2018), Bentley (experiential agency of record in the Americas from 2021), Jack Daniel's (UK digital agency from 2022, since replaced) and Eucerin (search marketing for Beiersdorf from 2024)."
+  }
+ },
+ "report_code": "TS-BR-v1.21-r1",
+ "pdf": "reports/briefs/v1_21/TS-BR-v1.21-r1_a-redesigned-sentiment-measure-still-leans-toward-the-brands.pdf",
+ "keys_used_in_text": [
+  "ALPHA",
+  "ALPHA_MIN",
+  "BAND_HI",
+  "BAND_LO",
+  "BRANDS",
+  "BRHO",
+  "BRHO_MIN",
+  "BRHO_N",
+  "CHEIL",
+  "F10",
+  "F10_FLOOR",
+  "F10_N",
+  "H2",
+  "H2_HI",
+  "H2_LO",
+  "H2_N",
+  "H3",
+  "H4",
+  "H4_N",
+  "N_CATS",
+  "N_MODELS",
+  "N_SENS",
+  "PAIRS_T5",
+  "RATED",
+  "RECORDS",
+  "SCOI",
+  "SHUF",
+  "SPEND",
+  "SREF",
+  "V120_T3",
+  "WINDOWS"
+ ],
+ "digit_audit": {
+  "checked": 69,
+  "unknown": []
+ }
+}
