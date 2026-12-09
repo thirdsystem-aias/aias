@@ -224,11 +224,11 @@ Paper B was to compare the judges with students' human labels under its own pre-
 
 **After the lock, before any data (ex ante).** Entry 2 (Monday 30 November 2026) records two scripts written after the lock as new files: the $t_5$ unit builder (U0) and the $t_5$ judge run. Neither changes a locked file or rule; the lock manifest checked 32 of 32 files unchanged before they ran.
 
-**No later entry.** The deviations record holds these entries only (Entries 0, 1 and 2: `anchor/DEVIATIONS.md` and `postlock/DEVIATIONS_continued_v1_21.md`, the same files on OSF; checked 9 December 2026).
+**No later entry.** The deviations record holds these entries only (Entries 0, 1, 2 and 3: `anchor/DEVIATIONS.md` and `postlock/DEVIATIONS_continued_v1_21.md`, the same files on OSF; checked 9 December 2026).
 
 **Reply rule.** The extraction rule was v1.20's, declared in advance (§5). Under v1.11's stricter rule, 111 replies would have been unjudged (102 of them J1 main-pass replies; frozen judge record, `outcomes_v1_11_rule`). Sensitivity S-ATT (the alternative attempt rule of v1.21 §10; key `S-ATT_v1_11_first_attempt_rule`) gives H2_t5 = 0.382.
 
-**A pre-registered descriptive computed after Stage C (ex post).** The scorer recorded "v1.14 Stage 2's t5 rank table not supplied" for $\rho_w$(TONE, $R^*$), although the table existed (v1.14 Stage 2 wrote it on 2026-12-03). Paper r1 computes it outside the locked scorer's run ($\rho_w$ = 0.468, §4.1). No verdict file was changed and the value has no gate role. [DRAFT NOTE: this ex post step has no DEVIATIONS entry yet; Entry 3 should record it before the paper is deposited.]
+**A pre-registered descriptive computed after Stage C (ex post).** The scorer recorded "v1.14 Stage 2's t5 rank table not supplied" for $\rho_w$(TONE, $R^*$), although the table existed (v1.14 Stage 2 wrote it on 2026-12-03). Paper r1 computes it outside the locked scorer's run ($\rho_w$ = 0.468, §4.1). No verdict file was changed and the value has no gate role. The computation is recorded as DEVIATIONS Entry 3 (post-lock, descriptive).
 
 # 7. Limitations
 

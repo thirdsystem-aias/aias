@@ -178,8 +178,8 @@ def dev_text(fz, d, entries, rs):
             "**A pre-registered descriptive computed after Stage C (ex post).** The scorer recorded \"v1.14 Stage 2's t5 "
             "rank table not supplied\" for $\\rho_w$(TONE, $R^*$), although the table existed (v1.14 Stage 2 wrote it on "
             f"{rs['stage2_created_utc'][:10]}). Paper r1 computes it outside the locked scorer's run ($\\rho_w$ = {f3(r['rho'])}, §4.1). "
-            "No verdict file was changed and the value has no gate role. [DRAFT NOTE: this ex post step has no "
-            "DEVIATIONS entry yet; Entry 3 should record it before the paper is deposited.]")
+            "No verdict file was changed and the value has no gate role. The computation is recorded as DEVIATIONS "
+            "Entry 3 (post-lock, descriptive).")
 
 
 def data_text(osf, u0_commit, chk):
