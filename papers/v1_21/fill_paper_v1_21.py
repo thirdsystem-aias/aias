@@ -197,9 +197,10 @@ def results_text(d: dict) -> str:
 
 def abstract_result(d: dict) -> str:
     V, g = d["VERDICTS"], d["GATE"]
-    h2 = d["H2_t5_Sep_Presence"]
+    h2, h3 = d["H2_t5_Sep_Presence"], d["H3_t5_Sep_Consistency"]
     core = (f"the judges agreed (H1_t5: {V['H1_t5']}); TONE's within-category correlation with Presence was "
-            f"{f3(h2.get('rho'))} (H2_t5: {V['H2_t5']}), with Consistency H3_t5: {V['H3_t5']}, and its brand order "
+            f"{f3(h2.get('rho'))} (H2_t5: {V['H2_t5']}), with Consistency {f3(h3.get('rho'))} (H3_t5: {V['H3_t5']}), "
+            f"and its brand order "
             f"from $t_4$ to $t_5$ gave H4: {V['H4']}. ")
     if g == "PASS":
         return core + "The gate is PASS: TONE may be reported as the AIAS Sentiment component."
@@ -228,15 +229,19 @@ def checks_text(d: dict, sj: dict) -> str:
             f"$\\rho_w$(S_ref, $P$) = {f3(rep['S_ref_H2_t5'].get('rho'))} at $t_5$, beside v1.20's {v120s}.")
 
 
-def sens_text(d: dict) -> str:
+def sens_text(d: dict, denon_absent: bool = False) -> str:
     ch = d["sensitivity_verdict_changes"]
     n = len(d["sensitivities"])
+    # r2: SD equals the primary by construction when no t5 unit names Denon (checked on the unit table by the filler)
+    sd = d["sensitivities"].get("SD_without_Denon", {}).get("H2_t5_Sep_Presence", {})
+    sd_txt = (" Denon is not among the brands named at $t_5$, so SD equals the primary analysis by construction."
+              if denon_absent and sd.get("rho") == d["H2_t5_Sep_Presence"]["rho"] else "")
     if not ch:
-        return f"**Sensitivities.** None of the {n} pre-registered sensitivities changed a verdict or the gate."
+        return f"**Sensitivities.** None of the {n} pre-registered sensitivities changed a verdict or the gate.{sd_txt}"
     items = "; ".join(f"under {c['sensitivity']}, {c['hypothesis']} reads {c['under_sensitivity']} "
                       f"({c['primary']} in the primary)" for c in ch)
     return (f"**Sensitivities.** Of {n} pre-registered sensitivities, these read differently: {items}. "
-            "A sensitivity never changes a verdict or the gate (v1.21 §10).")
+            f"A sensitivity never changes a verdict or the gate (v1.21 §10).{sd_txt}")
 
 
 def paper_b_text(pb) -> tuple:
@@ -286,6 +291,10 @@ def main(argv=None) -> int:
     fz = json.loads(files["frozen"].read_text(encoding="utf-8"))
     raw = [json.loads(x) for x in files["raw"].read_text(encoding="utf-8").splitlines() if x.strip()]
     fz["units_n"] = f"{sum(1 for _ in files['units'].open(encoding='utf-8')) - 1:,}"
+    import csv
+    with files["units"].open(encoding="utf-8", newline="") as fh:
+        t5_brands = {(r["category"], r["brand"]) for r in csv.DictReader(fh) if r["wave"] == "t5"}
+    denon_absent = bool(t5_brands) and not any(b.lower() == "denon" for _, b in t5_brands)
     pb = json.loads(a.paperB.read_text(encoding="utf-8")) if a.paperB else None
     synthetic = any("SYNTHETIC" in x for x in (d, sj)) or bool(fz.get("dry_run"))
     if json.loads(json.dumps(d.get("draws", {}))).get("preregistered") is False and not synthetic:
@@ -330,6 +339,20 @@ def main(argv=None) -> int:
                    .read_text(encoding="utf-8"), re.M)
     files["deviations_postlock"] = ROOT / "osf/methodology/v1_21/postlock/DEVIATIONS_continued_v1_21.md"
     nums = [h.split()[1] for h in dev_heads]
+    # r2: entries in the deviations files as deposited on OSF at the OSF check (the git version whose SHA-256 equals
+    # the hash OSF reported). Refill after Entry 3 OSF deposit + rerun osf_check_v1_21.py.
+    osf_nums = []
+    for x in osfchk["files"]:
+        if x["path"].startswith("methodology/v1_21/") and x["path"].endswith(("DEVIATIONS.md", "DEVIATIONS_continued_v1_21.md")):
+            gp = "osf/" + x["path"]
+            for c in git("log", "--all", "--format=%H", "--", gp).split():
+                blob = subprocess.run(["git", "-C", str(ROOT), "show", f"{c}:{gp}"], capture_output=True).stdout
+                if hashlib.sha256(blob).hexdigest() == x["sha256"]:
+                    osf_nums += re.findall(r"^## Entry (\d+)", blob.decode("utf-8"), re.M)
+                    break
+            else:
+                sys.exit(f"REFUSED: no git version of {gp} matches the OSF hash")
+    osf_nums = sorted(set(osf_nums), key=int)
     ent = "Entries " + (", ".join(nums[:-1]) + " and " + nums[-1] if len(nums) > 1 else nums[0])
     sref = d["secondaries"]["S_ref"]["H2_t5"]["rho"]
     extra = {"ABSTRACT_EXTRA": (f"On the same wave the first score, re-measured, correlated with Presence at {f3(sref)}, "
@@ -337,7 +360,7 @@ def main(argv=None) -> int:
              "GATE_TEXT": X.gate_text(d), "H6_TEXT": X.h6_text(d, h6), "SENS_ROWS": X.sens_rows(d),
              "PRED_TEXT": X.pred_text(d, v120full), "EXPL_TEXT": ext, "EXPL_ROWS": exr,
              "CONSEQ_TEXT": X.conseq_text(v133, hashlib.sha256(v133raw.encode()).hexdigest()),
-             "DEV_TEXT": X.dev_text(fz, d, [ent], rstar), "LIMIT_GATE": X.limit_gate(d),
+             "DEV_TEXT": X.dev_text(fz, d, [ent], rstar, osfchk, osf_nums, nums), "LIMIT_GATE": X.limit_gate(d),
              "H7_TEXT": X.h7_text(h7chk, d), "RSTAR_TEXT": X.rstar_text(rstar),
              "DATA_TEXT": X.data_text(locked_texts()["OSF_DEPOSIT"], git("rev-parse", "origin/v1.21-u0").strip(),
                                       osfchk)}
@@ -346,6 +369,16 @@ def main(argv=None) -> int:
     if lt["COI_TEXT"].count("§5.1") != 1:
         sys.exit("ERROR: expected one '§5.1' in the COI paragraph")
     lt["COI_TEXT"] = lt["COI_TEXT"].replace("§5.1", "§5.1 (v1.11)")
+    # r2 (independent review): no em dashes in prose; the lock is past, so past tense. Each edit must hit once.
+    for old, new in (("several registry brands — Harman International (audio systems), Samsung SDI (battery cells) "
+                      "and Samsung Display (infotainment) — characterized",
+                      "several registry brands (Harman International: audio systems; Samsung SDI: battery cells; "
+                      "Samsung Display: infotainment), characterized"),
+                     ("and this pre-registration is locked and deposited before any judge call",
+                      "and the pre-registration was locked and deposited before any judge call")):
+        if lt["COI_TEXT"].count(old) != 1:
+            sys.exit(f"ERROR: expected one occurrence of {old[:40]!r} in the COI paragraph")
+        lt["COI_TEXT"] = lt["COI_TEXT"].replace(old, new)
     keys = {**lt,
             "PREREG_TAG": TAG, "PAPER_DATE": date.today().strftime("%-d %B %Y") + (" (synthetic rehearsal)" if synthetic else ""),
             "SYNTHETIC_BANNER": ("\\textbf{SYNTHETIC REHEARSAL BUILD: every result in this document comes from "
@@ -356,7 +389,7 @@ def main(argv=None) -> int:
             "ABSTRACT_RESULT": abstract_result(d), "ABSTRACT_LABEL": pbl,
             "JUDGE_RUN_TEXT": jt, "OUTCOME_ROWS": outcome_rows(fz), "RESULTS_TEXT": results_text(d),
             "HYP_ROWS": hyp_rows(d), "GATE": d["GATE"], "CONSEQUENCE_TEXT": d["CONSEQUENCE"],
-            "SEC_ROWS": sec_rows(d), "CHECKS_TEXT": checks_text(d, sj), "SENS_TEXT": sens_text(d),
+            "SEC_ROWS": sec_rows(d), "CHECKS_TEXT": checks_text(d, sj), "SENS_TEXT": sens_text(d, denon_absent),
             "PAPER_B_TEXT": pbt, "TIED_SHARE": tied, **extra}
     text = TEMPLATE.read_text(encoding="utf-8")
     for k, v in keys.items():

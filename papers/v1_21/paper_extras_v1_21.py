@@ -43,7 +43,7 @@ def h6_text(d, h6):
               "draft, `papers/v1_21/check_h6_ranks_v1_21.py`, output `h6_rank_identity_v1_21.json`), so the two rank "
               "correlations coincide. On these units Presence at $t_5$ orders brands exactly as the count of answers "
               "naming them does, and H6_t5 carries no information beyond H2_t5. The positive control MQ6 "
-              "(§4.2), computed on all brands with $P$ rather than on rated units only, is just below 1 for the same reason.")
+              "(this paper, §4.2), computed on all brands with $P$ rather than on rated units only, is just below 1 for the same reason.")
     return t
 
 
@@ -64,15 +64,15 @@ def pred_text(d, v120):
     p2 = "held" if h4 < h4_120 else "was not borne out"
     p3 = "held" if d["VERDICTS"]["H3_t5"] == "CONFIRMED" else "was not borne out"
     p4 = "held" if lo <= sref <= hi else "was not borne out"
-    return (f"The pre-registration (§14) stated four predictions before any TONE value existed. **P1**, that TONE "
+    return (f"The pre-registration (v1.21 §14) stated four predictions before any TONE value existed. **P1**, that TONE "
             f"correlates positively with Presence but less than S_ref does, {p1}: TONE's $\\rho_w$ was {f3(h2)} and "
             f"S_ref's {f3(sref)}. **P2**, that H4's retest is lower than S's archived $t_1 \\rightarrow t_2$ value "
-            f"({f3(h4_120)}, v1.20), {p2}: TONE's retest was {f3(h4)}. **P3**, H3_t5 CONFIRMED, {p3}. **P4**, that "
+            f"({h4_120:.4f}, v1.20, as the pre-registration quotes it), {p2}: TONE's retest was {f3(h4)}. **P3**, H3_t5 CONFIRMED, {p3}. **P4**, that "
             f"S_ref's H2_t5 lies in the same region as v1.20's H2 values ({f3(lo)} to {f3(hi)}), {p4}: S_ref gave "
             f"{f3(sref)}, {band_word(sref)}.\n\nTaken together, on the confirmatory wave the redesign did not lower the "
             "overlap with Presence below that of the measure it replaced: the failed measure, re-measured on $t_5$, fell "
-            "inside the CONFIRMED band while TONE did not. S_ref has no gate role (§3.4), the consequence clause bars any "
-            "secondary result from turning the verdict into a pass (§8), and one wave cannot say whether S_ref's lower "
+            "inside the CONFIRMED band while TONE did not. S_ref has no gate role (v1.21 §3.4), the consequence clause bars any "
+            "secondary result from turning the verdict into a pass (v1.21 §8), and one wave cannot say whether S_ref's lower "
             "value at $t_5$ is a change in the answers or sampling variation; its earlier values at $t_1$ to $t_3$ were "
             "all above 0.30.")
 
@@ -143,7 +143,7 @@ def rstar_text(rs):
     r = rs["rho_w_TONE_vs_modal_position"]
     c = r.get("ci95") or [None, None]
     return (f"**TONE beside Ranking (descriptive).** The pre-registration lists $\\rho_w$(TONE, $R^*$) at $t_5$, with "
-            "$R^*$ v1.14's modal position, as a descriptive with no gate role (§4.3, §10). Stage C ran without v1.14 "
+            "$R^*$ v1.14's modal position, as a descriptive with no gate role (v1.21 §4.3, §10). Stage C ran without v1.14 "
             "Stage 2's $t_5$ rank table, so the scorer did not compute it. The table exists (branch `v1.14-stage2`, commit "
             f"`{rs['rank_table']['commit'][:8]}`, `rank_table_t5_v1_14.csv`, SHA-256 `{rs['rank_table']['sha256'][:12]}`, "
             "equal to the hash Stage 2 recorded). For this draft $R^*$ was rebuilt from it with v1.14's own rule "
@@ -155,7 +155,19 @@ def rstar_text(rs):
             "describes how the three measures overlap. It is not a test.")
 
 
-def dev_text(fz, d, entries, rs):
+def _date(utc):
+    months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+              "November", "December"]
+    y, m, dd = utc[:10].split("-")
+    return f"{int(dd)} {months[int(m) - 1]} {y}"
+
+
+def dev_text(fz, d, entries, rs, osfchk, osf_entries, all_entries):
+    """osf_entries: entry numbers in the deviations files as the OSF check saw them (hashes match git at that time);
+    all_entries: entry numbers in the files now. Refill after Entry 3 OSF deposit + rerun osf_check_v1_21.py."""
+    osf_ents = (f"{osf_entries[0]} to {osf_entries[-1]}" if len(osf_entries) > 2 else " and ".join(osf_entries))
+    new = [e for e in all_entries if e not in osf_entries]
+    new_ent = " and ".join(new)
     o11 = fz.get("outcomes_v1_11_rule", {})
     un = sum(v.get("UNJUDGED", 0) for v in o11.values())
     j1m = o11.get("J1 main", {}).get("UNJUDGED", 0)
@@ -169,15 +181,19 @@ def dev_text(fz, d, entries, rs):
             "**After the lock, before any data (ex ante).** Entry 2 (Monday 30 November 2026) records two scripts written "
             "after the lock as new files: the $t_5$ unit builder (U0) and the $t_5$ judge run. Neither changes a locked "
             "file or rule; the lock manifest checked 32 of 32 files unchanged before they ran.\n\n"
-            f"**No later entry.** The deviations record holds these entries only ({ent}: `anchor/DEVIATIONS.md` and "
-            "`postlock/DEVIATIONS_continued_v1_21.md`, the same files on OSF; checked 9 December 2026).\n\n"
-            f"**Reply rule.** The extraction rule was v1.20's, declared in advance (§5). Under v1.11's stricter rule, "
-            f"{un:,} replies would have been unjudged ({j1m:,} of them J1 main-pass replies; frozen judge record, "
+            # refill after Entry 3 OSF deposit + rerun osf_check_v1_21.py (the OSF sentence below states the check's date)
+            f"**No other entry.** The deviations record holds {ent} (`anchor/DEVIATIONS.md` and "
+            f"`postlock/DEVIATIONS_continued_v1_21.md`). Entries {osf_ents} are on OSF, as checked "
+            f"{_date(osfchk['checked_utc'])}. Entry {new_ent} goes to OSF with this paper's deposit.\n\n"
+            f"**Reply rule.** The extraction rule was v1.20's, declared in advance (v1.21 §5). Under v1.11's stricter rule "
+            f"alone, {un:,} replies would be unjudged ({j1m:,} of them J1 main-pass replies; frozen judge record, "
             f"`outcomes_v1_11_rule`). Sensitivity S-ATT (the alternative attempt rule of v1.21 §10; key "
-            f"`S-ATT_v1_11_first_attempt_rule`) gives H2_t5 = {f3(satt.get('rho'))}.\n\n"
+            f"`S-ATT_v1_11_first_attempt_rule`) uses v1.11's judgement where it gives one and falls back to v1.20's rule "
+            f"otherwise. So it judges those replies too, and no analysis drops them. Under S-ATT, H2_t5 = "
+            f"{f3(satt.get('rho'))}.\n\n"
             "**A pre-registered descriptive computed after Stage C (ex post).** The scorer recorded \"v1.14 Stage 2's t5 "
             "rank table not supplied\" for $\\rho_w$(TONE, $R^*$), although the table existed (v1.14 Stage 2 wrote it on "
-            f"{rs['stage2_created_utc'][:10]}). Paper r1 computes it outside the locked scorer's run ($\\rho_w$ = {f3(r['rho'])}, §4.1). "
+            f"{rs['stage2_created_utc'][:10]}). This paper computes it outside the locked scorer's run ($\\rho_w$ = {f3(r['rho'])}, this paper, §4.1). "
             "No verdict file was changed and the value has no gate role. The computation is recorded as DEVIATIONS "
             "Entry 3 (post-lock, descriptive).")
 
@@ -196,8 +212,10 @@ def data_text(osf, u0_commit, chk):
     return (f"OSF project {osf}, storage folder `methodology/v1_21/` ({len(f21)} files): {folders(f21, 'methodology/v1_21/')}. "
             f"The `outputs/` folder holds {outs}. "
             f"The dependent study's records are in `methodology/v1_33/` ({len(f33)} files): "
-            f"{folders(f33, 'methodology/v1_33/')}. The SHA-256 of every deposited file, as OSF reports it, equals that "
-            f"of the same file in git ({chk['n_match']} of {chk['n_files']}; checked {chk['checked_utc'][:10]} by "
+            # refill after Entry 3 OSF deposit + rerun osf_check_v1_21.py (the match count is as of that check)
+            f"{folders(f33, 'methodology/v1_33/')}. As of the check on {_date(chk['checked_utc'])}, before DEVIATIONS "
+            f"Entry 3 was written, the SHA-256 of every deposited file, as OSF reports it, equalled that "
+            f"of the same file in git ({chk['n_match']} of {chk['n_files']}; "
             "`papers/v1_21/osf_check_v1_21.py`). In git: the pre-registration, scorer, tests, dry run and anchor record at "
             f"tag `v1.21-prereg-r1`; the unit table, judge record, Stage J, Stage C and exploratory outputs on branch "
             f"`v1.21-u0`, commit `{u0_commit[:8]}`; the paper source, filler, charts and the checks written for this draft "

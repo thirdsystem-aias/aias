@@ -26,8 +26,8 @@ header-includes: |
   \fancyhf{}
   \renewcommand{\headrulewidth}{0pt}
   \fancyfoot[C]{\thepage}
-  \fancyfoot[R]{\footnotesize\itshape r1\,\textemdash\,internal draft}
-  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize\itshape r1\,\textemdash\,internal draft}}
+  \fancyfoot[R]{\footnotesize\itshape r2, internal draft}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize\itshape r2, internal draft}}
   \renewcommand{\topfraction}{0.9}
   \renewcommand{\bottomfraction}{0.8}
   \renewcommand{\textfraction}{0.07}
@@ -53,14 +53,14 @@ Third System™ (research entity; data archive and methodology venue)\\[20pt]
 Pre-registration: \texttt{{{PREREG_TAG}}} (commit \texttt{{{PREREG_COMMIT}}}, locked {{LOCK_DATE}})\\
 OSF deposit of the pre-registration: {{OSF_DEPOSIT}}\\[14pt]
 {{SYNTHETIC_BANNER}}
-\fbox{\parbox{0.8\textwidth}{\centering \textbf{DRAFT r1\,\textemdash\,internal draft, {{PAPER_DATE}}.} Not deposited, not submitted, not for circulation. Every number is read from the v1.21 output files and the r1 check files by \texttt{fill\_paper\_v1\_21.py}.}}
+\fbox{\parbox{0.8\textwidth}{\centering \textbf{DRAFT r2, internal draft, {{PAPER_DATE}}.} Not deposited, not submitted, not for circulation. Every number is read from the v1.21 output files and the check files written for this draft by \texttt{fill\_paper\_v1\_21.py}.}}
 
 \end{center}
 \end{titlepage}
 
 # Abstract {-}
 
-Presence records whether AI answers name a brand. Sentiment should record how the answers describe it. The first AIAS Sentiment score, the mean judged tone of a brand's mention windows, failed its separability gate against Presence at one of three waves ($\lvert\rho_w\rvert$ = {{V120_H2_T3}} at $t_3$, against a falsification line of 0.50). This study replaces it, once, with co-mention tone (TONE): for every pair of brands named in the same answer, the brand whose window the judge rated more warmly wins; a Bradley–Terry fit turns the head-to-heads of a category into one strength per brand. Comparing brands inside one answer holds fixed the answering model, the run, the question and the answer's register, so how often a brand is named changes how many comparisons it has and leaves their direction alone. The measure, the judges, the bands and the gate were locked before any answer of the test wave existed. On the {{T5_WINDOWS}} mention windows of the $t_5$ wave, judged by two models from different providers ({{RECORDS_T5}} stored judge records, recorded spend {{SPEND_T5}}), {{ABSTRACT_RESULT}} {{ABSTRACT_EXTRA}} {{ABSTRACT_LABEL}}
+Presence records whether AI answers name a brand. Sentiment should record how the answers describe it. The first AIAS Sentiment score, the mean judged tone of a brand's mention windows, failed its separability gate against Presence at one of three waves ($\lvert\rho_w\rvert$ = {{V120_H2_T3}} at $t_3$, against a falsification line of 0.50). This study replaces it, once, with co-mention tone (TONE): for every pair of brands named in the same answer, the brand whose window the judge rated more warmly wins; a Bradley–Terry fit turns the head-to-heads of a category into one strength per brand. Comparing brands inside one answer holds fixed the answering model, the run, the question and the answer's register. The design is meant to let how often a brand is named change how many comparisons it has and leave their direction alone. The measure, the judges, the bands and the gate were locked before any answer of the test wave existed. On the {{T5_WINDOWS}} mention windows of the $t_5$ wave, judged by two models from different providers ({{RECORDS_T5}} stored judge records, recorded spend {{SPEND_T5}}), {{ABSTRACT_RESULT}} {{ABSTRACT_EXTRA}} {{ABSTRACT_LABEL}}
 
 **Keywords:** AI availability; brand sentiment; large language models; LLM-as-judge; Bradley–Terry; pre-registration; separability
 
@@ -72,7 +72,7 @@ The AIAS programme adds a component only when it moves independently of the comp
 
 S averages over answers, and that sampling frame lets naming frequency enter S by two routes that have nothing to do with description. All brands in one answer share its register: a warm "best of" answer describes every brand it names more warmly than a terse list does. And the answering models differ in how warmly they write, so a brand's mix of models follows how often each model names it. A third route is substance: models may describe the brands they name most as the best. That route is the question the gate asks, and no redesign should remove it.
 
-TONE removes the first two routes by construction. It compares brands only inside the same answer. A model that writes every window warmly gives warm scores to both members of every pair in that answer, so the direction of each comparison is unchanged. The judge task is unchanged: one window at a time, blind to the other brands, on v1.11's five-point anchored scale. The pairs are formed afterwards.
+TONE is designed to remove the first two routes. It compares brands only inside the same answer. A model that writes every window warmly gives warm scores to both members of every pair in that answer, so the direction of each comparison is unchanged. The judge task is unchanged: one window at a time, blind to the other brands, on v1.11's five-point anchored scale. The pairs are formed afterwards.
 
 # 2. Method
 
@@ -194,7 +194,11 @@ Table: Exploratory (v1.21 §10, RQ3): described, never tested, never used to cho
 
 # 6. Deviations
 
+\sloppy
+
 {{DEV_TEXT}}
+
+\fussy
 
 # 7. Limitations
 
