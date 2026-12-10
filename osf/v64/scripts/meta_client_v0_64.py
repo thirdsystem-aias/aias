@@ -156,6 +156,53 @@ def billing_map(prompt_tokens, completion_tokens, reasoning_tokens, total_tokens
                     + (" + reasoning_tokens (reported outside)" if outside else " (reasoning, if any, is inside it)")}
 
 
+def attempt_paths(out):
+    """Earlier attempts kept beside a record: <stem>.attempt1<suffix>, <stem>.attempt2<suffix>, ... (never deleted)."""
+    from pathlib import Path
+    out = Path(out)
+    ps = [p for p in out.parent.glob(f"{out.stem}.attempt*{out.suffix}") if re.fullmatch(r"\d+", p.name[len(out.stem) + len(".attempt"):-len(out.suffix)])]
+    return sorted(ps, key=lambda p: int(re.search(r"attempt(\d+)", p.name).group(1)))
+
+
+def prior_records(out):
+    """Every earlier record of a check: the kept attempts and a failed record still at `out`. -> (list of dicts, passing)
+    where `passing` is True if the record at `out` is a completed (ok) one: such a record is never overwritten or moved."""
+    from pathlib import Path
+    out = Path(out)
+    recs, passing = [], False
+    for p in attempt_paths(out) + ([out] if out.exists() else []):
+        try:
+            r = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            r = {"unreadable": True, "ok": False, "requests_made": 10 ** 6, "pings": [], "calls_sent": 10 ** 6, "cost_usd": 10 ** 6}
+        recs.append(r)
+        if p == out and r.get("ok") is True:
+            passing = True
+    return recs, passing
+
+
+def keep_failed_record(out):
+    """Rename a failed record at `out` to the next attempt name (it is kept and deposited, never deleted). -> new path or None."""
+    from pathlib import Path
+    out = Path(out)
+    if not out.exists():
+        return None
+    n = len(attempt_paths(out)) + 1
+    dest = out.with_name(f"{out.stem}.attempt{n}{out.suffix}")
+    out.rename(dest)
+    return dest
+
+
+def reasoning_bound_evidence(reasoning_tokens, reasoning_outside):
+    """Section 4.3: evidence that reasoning is bounded by the output cap only from DIRECT evidence in the usage object:
+    reasoning tokens reported above 0 and counted inside completion_tokens. Otherwise 'undetermined'."""
+    if reasoning_tokens and not reasoning_outside:
+        return "evidence: reasoning tokens (%d) are reported and counted inside completion_tokens, which max_completion_tokens bounds" % reasoning_tokens
+    if reasoning_tokens and reasoning_outside:
+        return "reasoning tokens are reported OUTSIDE completion_tokens: not bounded by the output cap; the pre-registrant decides before the lock (section 4.3)"
+    return "undetermined: this ping reports no reasoning tokens above 0, which is no evidence either way; the length check or Meta's documentation decides, recorded before the lock"
+
+
 def usage_fields(body):
     u = body.get("usage") if isinstance(body, dict) else None
     u = u if isinstance(u, dict) else {}

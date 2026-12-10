@@ -91,7 +91,7 @@ class MuseWave:
         part1 = [r for r in raw if r.get("part") == "predictor"]
         self.calls = C.dedupe_calls(part1)
         self.excl = {r["call_id"] for r in self.calls
-                     if C.is_answered(r) and not S.served_ok(r["model_requested"], r.get("served_model"))}
+                     if C.is_answered(r) and r.get("served_model") and not S.served_ok(r["model_requested"], r["served_model"])}
         A, B = C.read_tables(Path(coded_dir))
         models = sorted({r["model"] for r in B})
         if len(models) != 1:

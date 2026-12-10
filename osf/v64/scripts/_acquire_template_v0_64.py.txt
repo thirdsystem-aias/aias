@@ -668,6 +668,8 @@ def main(argv=None):
                 raise Refused(f"--rehearse uses the dummy key only; unset {CFG.KEY_ENV} or set it to the dummy value")
             return collect(a.rehearse, key, data, False, [], workers=a.workers, probes_path=a.probes)
         if a.collect:
+            if a.workers is not None:
+                raise Refused("--workers is for --rehearse only; --collect uses WORKERS of config_v0_64.py (in the lock manifest)")
             key = require_key()
             if data.resolve() != DATA.resolve():
                 raise Refused("--collect writes only to osf/v64/data")

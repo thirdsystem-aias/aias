@@ -422,5 +422,145 @@ class TestR2Reconciliation(unittest.TestCase):
         self.assertIn(CFG.PREREG_TAG.rsplit("-", 1)[0], txt)
 
 
+class TestW40LockGate(unittest.TestCase):
+    """Lane W40: a DEVIATIONS entry after the lock keeps the guards passing; section 4.3's unit test on the usage object
+    recorded at the interface check (skipped until the record exists, so it runs at runbook step d.2)."""
+
+    def test_deviations_entry_after_lock_keeps_guards_passing(self):
+        root = Path(tempfile.mkdtemp())
+        v = root / "osf/v64"
+        for d in ("prereg", "scripts/tests"):
+            (v / d).mkdir(parents=True)
+        (v / "prereg/interface_check_v0_64.json").write_text(json.dumps({"pinned_model_id": "muse-spark-1.3"}))
+        (v / "DEVIATIONS.md").write_text("# v0.64 DEVIATIONS\n\n## Entry 0\n")
+        script = SCRIPTS / "lock_manifest_v0_64.py"
+        env = dict(os.environ, AIAS_ROOT=str(root))
+        self.assertEqual(subprocess.run([sys.executable, str(script)], env=env, capture_output=True).returncode, 0)
+        self.assertNotIn("DEVIATIONS.md", (v / "prereg/LOCK_MANIFEST_v0_64.sha256").read_text())
+        with open(v / "DEVIATIONS.md", "a", encoding="utf-8") as f:
+            f.write("\n## Entry 1. A decision after the lock\n")
+        self.assertEqual(subprocess.run([sys.executable, str(script), "--check"], env=env, capture_output=True).returncode, 0)
+        ACQ.manifest_guard(v / "prereg/LOCK_MANIFEST_v0_64.sha256", root)
+
+    def test_recorded_usage_object(self):
+        p = SCRIPTS.parent / "prereg" / CFG.INTERFACE_NAME
+        if not p.exists():
+            self.skipTest("the interface-check record is made on the day of the lock")
+        rec = json.loads(p.read_text(encoding="utf-8"))
+        u = rec["usage"]
+        for k in ("prompt_tokens", "completion_tokens"):
+            self.assertIsInstance(u.get(k), int, k)
+            self.assertGreater(u[k], 0, k)
+        bm = MC.billing_map(u["prompt_tokens"], u["completion_tokens"], u["reasoning_tokens"], u["total_tokens"])
+        self.assertEqual(bm, rec["billing_map"])
+        cost = BG.usage_cost(bm["billed_input_tokens"], bm["billed_output_tokens"], u["cached_tokens"])
+        self.assertAlmostEqual(cost, rec["cost_usd"], places=12)
+        self.assertGreater(cost, 0.0)
+        self.assertTrue(rec.get("served_model"))
+        self.assertTrue(ACQ.served_ok(CFG.PINNED_MODEL_ID, rec["served_model"]))
+        self.assertTrue((rec.get("answer_text") or "").strip())
+        self.assertEqual(rec.get("search_tool_or_citation_fields"), [])
+        if "response_body" in rec:
+            self.assertEqual(MC.usage_fields(rec["response_body"]), u)
+        q = SCRIPTS.parent / "prereg" / CFG.LENGTH_CHECK_NAME
+        if q.exists():
+            for c in json.loads(q.read_text(encoding="utf-8"))["calls"]:
+                if c.get("result") == "ok":
+                    self.assertGreater(c["usage"]["completion_tokens"] or 0, 0, c["kind"])
+                    self.assertTrue((c.get("text") or "").strip(), c["kind"])
+
+
+class TestW41Attempts(unittest.TestCase):
+    """Lane W41: reasoning evidence only from direct evidence; failed check records are kept and the section 4.3 limits are
+    cumulative over every attempt. No network: MC.get_models and MC.chat are stubbed; ports are never opened."""
+
+    BODY = {"model": "muse-spark-1.3", "choices": [{"message": {"content": "ok"}, "finish_reason": "stop"}],
+            "usage": {"prompt_tokens": 10, "completion_tokens": 5, "total_tokens": 15}}
+
+    def test_reasoning_evidence_only_when_direct(self):
+        self.assertTrue(MC.reasoning_bound_evidence(0, False).startswith("undetermined"))
+        self.assertTrue(MC.reasoning_bound_evidence(None, False).startswith("undetermined"))
+        self.assertTrue(MC.reasoning_bound_evidence(40, False).startswith("evidence"))
+        self.assertIn("OUTSIDE", MC.reasoning_bound_evidence(40, True))
+        import interface_check_v0_64 as IC
+        og, oc = MC.get_models, MC.chat
+        MC.get_models = lambda base, key: (200, {"data": [{"id": "muse-spark-1.3"}]})
+        body = json.loads(json.dumps(self.BODY))
+        body["usage"]["completion_tokens_details"] = {"reasoning_tokens": 0}
+        MC.chat = lambda base, key, model, prompt, timeout=None: (200, body)
+        try:
+            rec, ok = IC.run_check("http://127.0.0.1:4491/v1", DUMMY_KEY)
+        finally:
+            MC.get_models, MC.chat = og, oc
+        self.assertTrue(ok)
+        self.assertTrue(rec["reasoning_bounded_by_output_cap"].startswith("undetermined"))
+        self.assertIsNone(rec["reasoning_counted_inside_completion_tokens"])
+        self.assertIn("response_body", rec)
+
+    def test_interface_limits_are_cumulative_and_failed_record_is_kept(self):
+        import interface_check_v0_64 as IC
+        d = Path(tempfile.mkdtemp())
+        out = d / "interface_check_v0_64.json"
+        failed = {"ok": False, "requests_made": 3, "pings": [{"n": 1, "result": "transient"}, {"n": 2, "result": "transient"}],
+                  "listed_ids": ["muse-spark-1.3"], "cost_usd": None}
+        out.write_text(json.dumps(failed))
+        prior, passing = MC.prior_records(out)
+        self.assertFalse(passing)
+        cum = IC.cumulative(prior)
+        self.assertEqual((cum["list_requests"], cum["pings"]), (1, 2))
+        self.assertIsNone(IC.limit_problem(cum))
+        kept = MC.keep_failed_record(out)
+        self.assertEqual(kept.name, "interface_check_v0_64.attempt1.json")
+        self.assertFalse(out.exists())
+        self.assertEqual(json.loads(kept.read_text()), failed)
+        og, oc = MC.get_models, MC.chat
+        gets, chats = [], []
+        MC.get_models = lambda base, key: gets.append(1) or (200, {"data": []})
+        def chat(base, key, model, prompt, timeout=None):
+            chats.append(1)
+            raise MC.Transient(429, "slow", True)
+        MC.chat = chat
+        try:
+            rec, ok = IC.run_check("http://127.0.0.1:4491/v1", DUMMY_KEY, prior=prior)
+        finally:
+            MC.get_models, MC.chat = og, oc
+        self.assertEqual((len(gets), len(chats), rec["requests_made"], ok), (0, 1, 4, False))   # no second model-list GET; one ping left
+        self.assertTrue(rec["model_list_reused_from_earlier_attempt"])
+        out.write_text(json.dumps(rec))
+        prior2, _ = MC.prior_records(out)
+        self.assertIn("ping", IC.limit_problem(IC.cumulative(prior2)))                            # three pings used in all
+        self.assertEqual(IC.main(["--fake", "http://127.0.0.1:4491/v1", "--out", str(out)]), 2)  # refused before any request
+        self.assertTrue(out.exists())                                                              # and nothing was moved
+        self.assertFalse((d / "interface_check_v0_64.attempt2.json").exists())
+
+    def test_length_limits_are_cumulative_and_completed_record_is_untouched(self):
+        import length_check_v0_64 as LC
+        og, oc = MC.get_models, MC.chat
+        sent = []
+        MC.chat = lambda base, key, model, prompt, timeout=None: sent.append(1) or (200, self.BODY)
+        try:
+            prior = [{"calls_sent": 10, "cost_usd": 0.10}]
+            rec, ok = LC.run_length_check("http://127.0.0.1:4491/v1", DUMMY_KEY, CFG.PINNED_MODEL_ID, prior=prior)
+        finally:
+            MC.chat = oc
+        self.assertEqual(len(sent), 2)                           # 12 in all: only two more calls may be sent
+        self.assertFalse(ok)
+        self.assertEqual(rec["calls_sent"], 12)
+        self.assertEqual(rec["prior_calls_sent"], 10)
+        self.assertIsNone(LC.limit_problem([{"calls_sent": 11, "cost_usd": 0.1}]))
+        self.assertIn("call", LC.limit_problem([{"calls_sent": 12, "cost_usd": 0.1}]))
+        self.assertIn("US$", LC.limit_problem([{"calls_sent": 3, "cost_usd": 0.5}]))
+        d = Path(tempfile.mkdtemp())
+        out = d / "length_check_v0_64.json"
+        done = {"ok": True, "calls_sent": 9, "cost_usd": 0.03}
+        out.write_text(json.dumps(done))
+        self.assertEqual(LC.main(["--fake", "http://127.0.0.1:4491/v1", "--out", str(out)]), 2)
+        self.assertEqual(json.loads(out.read_text()), done)
+        out.write_text(json.dumps({"ok": False, "calls_sent": 12, "cost_usd": 0.05}))
+        self.assertEqual(LC.main(["--fake", "http://127.0.0.1:4491/v1", "--out", str(out)]), 2)
+        self.assertTrue(out.exists())                            # a refused run moves nothing
+        self.assertEqual(MC.attempt_paths(out), [])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

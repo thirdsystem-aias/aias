@@ -2,7 +2,7 @@
 """length_check_v0_64.py -- AIAS(TM) v0.64 "Muse Spark": the NON-STUDY length check (r2).
 
 At most 12 calls before the lock (9 prompts + up to 3 retries after a transient failure), prompts fixed in config:
-three categories outside every registry and outside Samsung product lines (running shoes, suitcases, mattresses);
+three categories outside every registry and outside the declared conflict-of-interest group's product lines (running shoes, suitcases, mattresses);
 for each, one category question (mirrors v0.45 Phase B q1), one brand question (mirrors v0.45 Phase A; Brooks,
 Samsonite, Casper) and one v0.46 OPEN-template choice prompt with brief N. Records usage, latency, finish reason,
 answer length and reasoning-field presence; the texts are stored marked NON-STUDY and are NEVER coded or scored.
@@ -59,12 +59,30 @@ def check_prompts(probes_path=PROBES):
     return out
 
 
-def run_length_check(base, key, model, prompts=None, sleep=time.sleep):
+def cumulative(prior):
+    """Calls and cost already used by earlier attempts (kept records): -> (calls, cost)."""
+    return sum(int(r.get("calls_sent", 0)) for r in prior), sum(float(r.get("cost_usd") or 0.0) for r in prior)
+
+
+def limit_problem(prior):
+    calls, cost = cumulative(prior)
+    if calls >= CFG.LENGTH_CHECK_MAX_CALLS:
+        return f"{calls} call(s) already sent (limit {CFG.LENGTH_CHECK_MAX_CALLS} in all)"
+    if cost >= CFG.LENGTH_CHECK_CAP_USD:
+        return f"US${cost:.4f} already spent (cap US${CFG.LENGTH_CHECK_CAP_USD})"
+    return None
+
+
+def run_length_check(base, key, model, prompts=None, sleep=time.sleep, prior=None):
+    """The limits (12 calls, US$0.50) are cumulative over every attempt: calls and cost of earlier attempts in `prior` count."""
     prompts = prompts or check_prompts()
+    prior_calls, prior_cost = cumulative(prior or [])
     rec = {"phase": CFG.PHASE, "NON_STUDY": True, "never_coded": True, "time_utc": datetime.now(timezone.utc).isoformat(),
            "base_url": base, "model_requested": model, "max_calls": CFG.LENGTH_CHECK_MAX_CALLS,
-           "cost_cap_usd": CFG.LENGTH_CHECK_CAP_USD, "calls": []}
-    sent, spent, ok = 0, 0.0, True
+           "cost_cap_usd": CFG.LENGTH_CHECK_CAP_USD, "calls": [], "attempt": len(prior or []) + 1,
+           "prior_attempts": len(prior or []), "prior_calls_sent": prior_calls, "prior_cost_usd": round(prior_cost, 6),
+           "note": "calls_sent and cost_usd are cumulative over this and every earlier (kept) attempt"}
+    sent, spent, ok = prior_calls, prior_cost, True
     for cat, kind, prompt in prompts:
         item = {"category": cat, "kind": kind, "prompt": prompt, "NON_STUDY": True, "attempts": []}
         done = False
@@ -94,8 +112,8 @@ def run_length_check(base, key, model, prompts=None, sleep=time.sleep):
             item.update(result="ok", http_status=st, served_model=resp.get("model"), finish_reason=MC.finish_reason(resp),
                         latency_s=lat, usage=u, billing_map=bm, cost_usd=cost, answer_chars=len(final),
                         reasoning_field_present=bool(reasoning) or bool(MC.reasoning_locations(resp)),
-                        reasoning_chars=len(reasoning), search_fields=MC.search_fields(resp),
-                        text=final, reasoning_text=reasoning)
+                        reasoning_chars=len(reasoning or ""), search_fields=MC.search_fields(resp),
+                        text=final, reasoning_text=reasoning, response_body=resp)
             item["attempts"].append({"result": "ok"})
             done = True
         rec["calls"].append(item)
@@ -132,11 +150,19 @@ def main(argv=None):
             return 2
         base = CFG.BASE_URL
     out = Path(a.out) if a.out else PREREG_DIR / CFG.LENGTH_CHECK_NAME
-    if out.exists() and a.live:
-        print(f"[v64] REFUSED: {out} exists; nothing was sent.", file=sys.stderr)
+    prior, passing = MC.prior_records(out)
+    if passing:
+        print(f"[v64] REFUSED: {out} holds a completed check; it is never overwritten or moved; nothing was sent.", file=sys.stderr)
         return 2
+    prob = limit_problem(prior)
+    if prob:
+        print(f"[v64] REFUSED: the cumulative limits of section 4.3 are reached: {prob}; failed attempts are kept; nothing was sent.", file=sys.stderr)
+        return 2
+    kept = MC.keep_failed_record(out)
+    if kept:
+        print(f"[v64] earlier failed record kept as {kept.name} (it is deposited with the pre-registration).")
     model = CFG.PINNED_MODEL_ID
-    rec, ok = run_length_check(base, key, model)
+    rec, ok = run_length_check(base, key, model, prior=prior)
     text = json.dumps(rec, indent=2, sort_keys=True, ensure_ascii=False)
     if key in text:
         print("[v64] key hygiene FAIL; not written.", file=sys.stderr)

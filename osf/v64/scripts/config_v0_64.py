@@ -13,7 +13,7 @@ PHASE = "v0.64"
 BASE_URL = "https://api.meta.ai/v1"                  # section 4.3 (to be confirmed by the interface check)
 MODELS_PATH = "/models"                              # GET {base}/models (probable; confirmed by the check)
 CHAT_PATH = "/chat/completions"
-KEY_ENV = "META_API_KEY"                             # section 2.7 MC_KeyHygiene (Meta's docs say MODEL_API_KEY: ignored)
+KEY_ENV = "META_API_KEY"                             # section 2.6 MC_KeyHygiene (Meta's docs say MODEL_API_KEY: ignored)
 MODEL_ID_RE = re.compile(r"^muse-spark-(\d+)\.(\d+)$")   # section 4.3: standard id only; "-contributor", preview, etc. never match
 OUTPUT_CAP = 16384                                   # section 4.4; sent as max_completion_tokens (alias max_tokens; never max_output_tokens)
 OUTPUT_CAP_PARAM = "max_completion_tokens"
@@ -29,8 +29,8 @@ RATE_LIMIT_RETRIES = 6            # extra tries for HTTP 429 with exponential ba
 BACKOFF_BASE_S = 2.0
 BACKOFF_CAP_S = 60.0
 EMPTY_RESENDS = 1                 # an empty answer is re-sent once
-SERVED_RESENDS = 1                # MC_Served: a mismatching served id is excluded and re-sent once (section 2.7)
-WORKERS = 1                       # calls one at a time (review W36 item 13); a different fixed number may be set before the lock from the length check's latency
+SERVED_RESENDS = 1                # MC_Served: a mismatching served id is excluded and re-sent once (section 2.6)
+WORKERS = 1                       # calls one at a time (review W36 item 16a); a different fixed number may be set before the lock from the length check's latency
 RERUN_PASSES = 1                  # "one logged re-run pass inside the window" (section 4.4)
 
 # ---------------------------------------------------------------- design (section 4.2)
@@ -65,7 +65,7 @@ MIN_VALID_NO_SPIRITS = {"H1": 110, "H2": 30, "H3": 49, "H4": 49}
 
 # ---------------------------------------------------------------- budget (section 4.6)
 BUDGET_CAP_USD = 100.0            # hard stop, reservations included
-PAUSE_LEVELS_USD = [20.0, 80.0]   # study pause (proposed) and the programme's outer pause
+PAUSE_LEVELS_USD = [20.0, 80.0]   # study pause and the programme's outer pause
 JUDGE_RESERVE_USD = 1.50          # v0.23 recognition judge incl. a J1 re-run, counted as spent (review W36 item 16)
 WORST_INPUT_TOKENS = 2_000        # section 4.6 guard
 PROJECTION_BLOCK = "M4"

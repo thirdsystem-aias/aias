@@ -10,7 +10,7 @@ Format (as v0.45, plus a header the collection script reads):
     <sha256>  <path relative to the repository root>      (checkable with `shasum -a 256 -c`)
 Listed (draft section 10): every file in osf/v64/prereg/ except the manifest itself (so the pre-registration text, the
 probe file and its SHA-256, the interface-check record, the dry run, the power note, the cost estimate, the G2 record);
-osf/v64/DEVIATIONS.md if it exists (review W36 item 17); the v0.64 scripts and tests; and the files of earlier phases the scripts
+the v0.64 scripts and tests (NOT osf/v64/DEVIATIONS.md: entries are appended after the lock, and its lock-time text is fixed by the tag); and the files of earlier phases the scripts
 import or read (scripts/dependencies_v0_64.txt, one path per line, itself listed; unchanged files at their scored
 or locked versions). Also recorded, as `# frozen_input <sha256>  git:<ref>:<path>` comment lines, the SHA-256 of the frozen
 panel files that are read from git objects and not from the tree: the panel's S-Q t5 tables (tag v0.45-scored), the
@@ -56,9 +56,7 @@ def frozen_lines():
 
 
 def files():
-    out = []
-    if (V64 / "DEVIATIONS.md").exists():
-        out.append(V64 / "DEVIATIONS.md")
+    out = []   # osf/v64/DEVIATIONS.md is NOT listed: entries are appended after the lock (sections 4.7, 5.3); Entry 0 is fixed by the tag
     out += sorted(p for p in (V64 / "prereg").rglob("*") if p.is_file() and p != MANIFEST and not p.name.startswith(".")
                   and p.name != "DESIGN_NOTES.md" and "vendor_pages" not in p.parts)
     for sub in ("scripts", "scripts/tests"):

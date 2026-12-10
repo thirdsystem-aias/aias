@@ -49,19 +49,44 @@ def state_fields(resp):
     return sorted(k for k in (resp if isinstance(resp, dict) else {}) if any(p in str(k).lower() for p in _STATE_KEY_PARTS))
 
 
-def run_check(base, key, now=None):
-    """One model-list GET and at most CFG.INTERFACE_CHECK_MAX_PINGS pings; -> (record, ok). Never contains the key."""
-    n_requests = 0
+def cumulative(prior):
+    """Requests already made by earlier attempts (kept records): -> dict(list_requests, pings, cost, listed_ids)."""
+    lr = sum(max(0, int(r.get("requests_made", 0)) - len(r.get("pings", []))) for r in prior)
+    ids = next((r["listed_ids"] for r in reversed(prior) if r.get("listed_ids")), None)
+    return {"list_requests": lr, "pings": sum(len(r.get("pings", [])) for r in prior),
+            "cost": sum(float(r.get("cost_usd") or 0.0) for r in prior), "listed_ids": ids}
+
+
+def limit_problem(cum):
+    """Section 4.3 limits are cumulative over every attempt: one model-list request, three pings, US$0.25. -> text or None."""
+    if cum["pings"] >= CFG.INTERFACE_CHECK_MAX_PINGS:
+        return f"{cum['pings']} ping(s) already sent (limit {CFG.INTERFACE_CHECK_MAX_PINGS} in all)"
+    if cum["cost"] >= CFG.INTERFACE_CHECK_CAP_USD:
+        return f"US${cum['cost']:.4f} already spent (cap US${CFG.INTERFACE_CHECK_CAP_USD})"
+    if cum["list_requests"] >= 1 and not cum["listed_ids"]:
+        return "the one model-list request was made and returned no usable list; a second needs the pre-registrant's decision and a text change"
+    return None
+
+
+def run_check(base, key, now=None, prior=None):
+    """One model-list GET and at most CFG.INTERFACE_CHECK_MAX_PINGS pings IN ALL (earlier attempts in `prior` count);
+    -> (record, ok). Never contains the key."""
+    cum = cumulative(prior or [])
+    n_requests = cum["list_requests"] + cum["pings"]
     rec = {"phase": CFG.PHASE, "time_utc": (now or datetime.now(timezone.utc)).isoformat(), "base_url": base,
            "requests_made": 0, "pings": [], "output_cap_param_sent": CFG.OUTPUT_CAP_PARAM, "output_cap": CFG.OUTPUT_CAP,
-           "client_sends_state_or_memory": False}
-    try:
-        n_requests += 1
-        st, body = MC.get_models(base, key)
-    except MC.ApiError as e:
-        rec.update(requests_made=n_requests, ok=False, failed_at="models", http_status=e.status, error=e.excerpt)
-        return rec, False
-    ids = MC.listed_ids(body)
+           "client_sends_state_or_memory": False, "attempt": len(prior or []) + 1, "prior_attempts": len(prior or [])}
+    if cum["list_requests"] >= 1:
+        st, ids = None, cum["listed_ids"]      # the one model-list request was made by an earlier attempt: its list is reused
+        rec["model_list_reused_from_earlier_attempt"] = True
+    else:
+        try:
+            n_requests += 1
+            st, body = MC.get_models(base, key)
+        except MC.ApiError as e:
+            rec.update(requests_made=n_requests, ok=False, failed_at="models", http_status=e.status, error=e.excerpt)
+            return rec, False
+        ids = MC.listed_ids(body)
     pinned = MC.pick_model(ids)
     rec.update(models_http_status=st, listed_ids=ids, pinned_model_id=pinned,
                not_pinned_ids=sorted(i for i in ids if i != pinned),
@@ -71,7 +96,7 @@ def run_check(base, key, now=None):
         rec.update(requests_made=n_requests, ok=False, failed_at="models", error=f"{CFG.PINNED_MODEL_ID} is not listed")
         return rec, False
     resp, st2, spent = None, None, 0.0
-    for n in range(1, CFG.INTERFACE_CHECK_MAX_PINGS + 1):
+    for n in range(cum["pings"] + 1, CFG.INTERFACE_CHECK_MAX_PINGS + 1):
         try:
             n_requests += 1
             st2, resp = MC.chat(base, key, pinned, CFG.PING_PROMPT)
@@ -89,19 +114,19 @@ def run_check(base, key, now=None):
     bm = MC.billing_map(u["prompt_tokens"], u["completion_tokens"], u["reasoning_tokens"], u["total_tokens"])
     cost = BG.usage_cost(bm["billed_input_tokens"], bm["billed_output_tokens"], u["cached_tokens"])
     final, reasoning = MC.split_answer(resp)
-    rec.update(requests_made=n_requests, ok=cost <= CFG.INTERFACE_CHECK_CAP_USD, chat_http_status=st2, requested_model=pinned,
+    rec.update(requests_made=n_requests, ok=(cum["cost"] + cost) <= CFG.INTERFACE_CHECK_CAP_USD, chat_http_status=st2, requested_model=pinned,
                served_model=resp.get("model"), finish_reason=MC.finish_reason(resp), answer_text=final[:200],
                usage_field_names=u["names"], usage=u, billing_map=bm, output_cap_param_accepted=CFG.OUTPUT_CAP_PARAM,
                reasoning_tokens_reported=u["reasoning_tokens"] is not None,
-               reasoning_counted_inside_completion_tokens=(None if u["reasoning_tokens"] is None else not bm["reasoning_outside_completion_tokens"]),
-               reasoning_bounded_by_output_cap=("evidence: reasoning tokens are inside completion_tokens, which max_completion_tokens bounds"
-                                                if u["reasoning_tokens"] is not None and not bm["reasoning_outside_completion_tokens"]
-                                                else "NOT SHOWN by this ping: the pre-registrant decides from Meta's documentation and the length check before the lock"),
+               reasoning_counted_inside_completion_tokens=(None if not u["reasoning_tokens"] else not bm["reasoning_outside_completion_tokens"]),
+               reasoning_bounded_by_output_cap=MC.reasoning_bound_evidence(u["reasoning_tokens"], bm["reasoning_outside_completion_tokens"]),
                reasoning_text_locations=MC.reasoning_locations(resp), reasoning_text_present=bool(reasoning),
                reasoning_text_rule="only the final answer text is stored in `text` and coded; reasoning text goes to a separate "
                                    "field (`reasoning_text`) and is never coded",
                server_side_state_fields=state_fields(resp),
-               search_tool_or_citation_fields=MC.search_fields(resp), response_top_level_keys=sorted(resp),
+               server_side_state_note="response top-level keys only; whether the API offers or defaults to server-side conversation state, "
+                                      "memory or request storage is a documentation question, recorded from Meta's pages in model_page_evidence",
+               search_tool_or_citation_fields=MC.search_fields(resp), response_top_level_keys=sorted(resp), response_body=resp,
                cost_usd=cost, cost_cap_usd=CFG.INTERFACE_CHECK_CAP_USD,
                model_page_evidence=None,
                model_page_note="TO BE FILLED BY THE PRE-REGISTRANT BEFORE THE LOCK: URL, date, time and wording of Meta's "
@@ -135,10 +160,18 @@ def main(argv=None):
             return 2
         base = CFG.BASE_URL
     out = Path(a.out) if a.out else PREREG_DIR / CFG.INTERFACE_NAME
-    if out.exists() and a.live:
-        print(f"[v64] REFUSED: {out} exists; a second live check needs a DEVIATIONS entry and a new --out.", file=sys.stderr)
+    prior, passing = MC.prior_records(out)
+    if passing:
+        print(f"[v64] REFUSED: {out} holds a completed check; it is never overwritten or moved; nothing was sent.", file=sys.stderr)
         return 2
-    rec, ok = run_check(base, key)
+    prob = limit_problem(cumulative(prior))
+    if prob:
+        print(f"[v64] REFUSED: the cumulative limits of section 4.3 are reached: {prob}; failed attempts are kept; nothing was sent.", file=sys.stderr)
+        return 2
+    kept = MC.keep_failed_record(out)
+    if kept:
+        print(f"[v64] earlier failed record kept as {kept.name} (it is deposited with the pre-registration).")
+    rec, ok = run_check(base, key, prior=prior)
     text = json.dumps(rec, indent=2, sort_keys=True, ensure_ascii=False)
     if key in text:
         print("[v64] key hygiene FAIL: the record contains the key; not written.", file=sys.stderr)
