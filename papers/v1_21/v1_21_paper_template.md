@@ -26,8 +26,7 @@ header-includes: |
   \fancyhf{}
   \renewcommand{\headrulewidth}{0pt}
   \fancyfoot[C]{\thepage}
-  \fancyfoot[R]{\footnotesize\itshape r2, internal draft}
-  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize\itshape r2, internal draft}}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}}
   \renewcommand{\topfraction}{0.9}
   \renewcommand{\bottomfraction}{0.8}
   \renewcommand{\textfraction}{0.07}
@@ -53,7 +52,6 @@ Third System™ (research entity; data archive and methodology venue)\\[20pt]
 Pre-registration: \texttt{{{PREREG_TAG}}} (commit \texttt{{{PREREG_COMMIT}}}, locked {{LOCK_DATE}})\\
 OSF deposit of the pre-registration: {{OSF_DEPOSIT}}\\[14pt]
 {{SYNTHETIC_BANNER}}
-\fbox{\parbox{0.8\textwidth}{\centering \textbf{DRAFT r2, internal draft, {{PAPER_DATE}}.} Not deposited, not submitted, not for circulation. Every number is read from the v1.21 output files and the check files written for this draft by \texttt{fill\_paper\_v1\_21.py}.}}
 
 \end{center}
 \end{titlepage}

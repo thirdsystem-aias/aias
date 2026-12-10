@@ -1,7 +1,7 @@
 ---
 title: "Co-Mention Tone: a Redesigned Sentiment Measure for AI Answers about Brands"
 subtitle: "AIAS™ Methodology v1.21, confirmed blind on the t5 wave"
-date: "9 December 2026"
+date: "10 December 2026"
 mainfont: "Carlito"
 fontsize: 11pt
 geometry: [letterpaper, margin=1in]
@@ -26,8 +26,7 @@ header-includes: |
   \fancyhf{}
   \renewcommand{\headrulewidth}{0pt}
   \fancyfoot[C]{\thepage}
-  \fancyfoot[R]{\footnotesize\itshape r2, internal draft}
-  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize\itshape r2, internal draft}}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}}
   \renewcommand{\topfraction}{0.9}
   \renewcommand{\bottomfraction}{0.8}
   \renewcommand{\textfraction}{0.07}
@@ -53,7 +52,6 @@ Third System™ (research entity; data archive and methodology venue)\\[20pt]
 Pre-registration: \texttt{v1.21-prereg-r1} (commit \texttt{2b39fc558597}, locked 24 November 2026)\\
 OSF deposit of the pre-registration: https://osf.io/ec6wh/\\[14pt]
 
-\fbox{\parbox{0.8\textwidth}{\centering \textbf{DRAFT r2, internal draft, 9 December 2026.} Not deposited, not submitted, not for circulation. Every number is read from the v1.21 output files and the check files written for this draft by \texttt{fill\_paper\_v1\_21.py}.}}
 
 \end{center}
 \end{titlepage}
@@ -151,11 +149,11 @@ The gate reads MARGINAL because one primary row, H2_t5, lies between its lines: 
 
 ![Within-category rank correlations of TONE and of the secondary measures with Presence ($P$) and Consistency ($C^*$), with 95% bootstrap intervals and the pre-registered bands. Source: `v1_21_verdicts.json`.](figs/chart_02_separability.pdf){#fig:sep width=96%}
 
-H6_t5 (TONE against naming frequency) returned 0.382 on 72 units, the same value as H2_t5 to every stored digit. This is not a copying error. On the 72 rated units, the within-category ranks of $n_{named}$ and of $P$ are identical in all 5 categories (a descriptive check written for this draft, `papers/v1_21/check_h6_ranks_v1_21.py`, output `h6_rank_identity_v1_21.json`), so the two rank correlations coincide. On these units Presence at $t_5$ orders brands exactly as the count of answers naming them does, and H6_t5 carries no information beyond H2_t5. The positive control MQ6 (this paper, §4.2), computed on all brands with $P$ rather than on rated units only, is just below 1 for the same reason.
+H6_t5 (TONE against naming frequency) returned 0.382 on 72 units, the same value as H2_t5 to every stored digit. This is not a copying error. On the 72 rated units, the within-category ranks of $n_{named}$ and of $P$ are identical in all 5 categories (a descriptive check written for this paper, `papers/v1_21/check_h6_ranks_v1_21.py`, output `h6_rank_identity_v1_21.json`), so the two rank correlations coincide. On these units Presence at $t_5$ orders brands exactly as the count of answers naming them does, and H6_t5 carries no information beyond H2_t5. The positive control MQ6 (this paper, §4.2), computed on all brands with $P$ rather than on rated units only, is just below 1 for the same reason.
 
-**Window count of H7_t5.** H7_t5 counts 1,626 windows (577 in answers by J1's provider, 1,049 in others), 1 fewer than the 1,627 judged. The locked rule counts only windows with valid J1 and J2 outputs that both refer to the brand (v1.11's H9, applied by `score_v1_21.h7_t5`). The window left out: Ford (v0.22, answer by gemini-4-argon): J1 refers_to_brand = false, J2 refers_to_brand = false. Its text describes Cadillac's founding "from the remnants of the Henry Ford Company", so both judges read it as not about Ford. A check written for this draft (`check_h7_count_v1_21.py`, output `h7_window_count_v1_21.json`) applies the same filter to the Stage J unit outcomes and reproduces the count of 1,626. There is no duplicate and no missing judge record. The verdict is unchanged.
+**Window count of H7_t5.** H7_t5 counts 1,626 windows (577 in answers by J1's provider, 1,049 in others), 1 fewer than the 1,627 judged. The locked rule counts only windows with valid J1 and J2 outputs that both refer to the brand (v1.11's H9, applied by `score_v1_21.h7_t5`). The window left out: Ford (v0.22, answer by gemini-4-argon): J1 refers_to_brand = false, J2 refers_to_brand = false. Its text describes Cadillac's founding "from the remnants of the Henry Ford Company", so both judges read it as not about Ford. A check written for this paper (`check_h7_count_v1_21.py`, output `h7_window_count_v1_21.json`) applies the same filter to the Stage J unit outcomes and reproduces the count of 1,626. There is no duplicate and no missing judge record. The verdict is unchanged.
 
-**TONE beside Ranking (descriptive).** The pre-registration lists $\rho_w$(TONE, $R^*$) at $t_5$, with $R^*$ v1.14's modal position, as a descriptive with no gate role (v1.21 §4.3, §10). Stage C ran without v1.14 Stage 2's $t_5$ rank table, so the scorer did not compute it. The table exists (branch `v1.14-stage2`, commit `c3b73d13`, `rank_table_t5_v1_14.csv`, SHA-256 `64e4509e937b`, equal to the hash Stage 2 recorded). For this draft $R^*$ was rebuilt from it with v1.14's own rule (lead-item rule, search off, the three retest models, rating floor of six rankable mentions): 73 units were rated. The locked scorer's `sep` then gave $\rho_w$ = 0.468 [0.227, 0.639] on 72 units with both values (`r_star_descriptive_v1_21.py`, output `r_star_descriptive_v1_21.json`). As a check, the rebuilt $R^*$ reproduces the 67 units that Stage 2's retest used, category by category. Ranking is already reported as part of Presence (v1.16), so this value describes how the three measures overlap. It is not a test.
+**TONE beside Ranking (descriptive).** The pre-registration lists $\rho_w$(TONE, $R^*$) at $t_5$, with $R^*$ v1.14's modal position, as a descriptive with no gate role (v1.21 §4.3, §10). Stage C ran without v1.14 Stage 2's $t_5$ rank table, so the scorer did not compute it. The table exists (branch `v1.14-stage2`, commit `c3b73d13`, `rank_table_t5_v1_14.csv`, SHA-256 `64e4509e937b`, equal to the hash Stage 2 recorded). For this paper $R^*$ was rebuilt from it with v1.14's own rule (lead-item rule, search off, the three retest models, rating floor of six rankable mentions): 73 units were rated. The locked scorer's `sep` then gave $\rho_w$ = 0.468 [0.227, 0.639] on 72 units with both values (`r_star_descriptive_v1_21.py`, output `r_star_descriptive_v1_21.json`). As a check, the rebuilt $R^*$ reproduces the 67 units that Stage 2's retest used, category by category. Ranking is already reported as part of Presence (v1.16), so this value describes how the three measures overlap. It is not a test.
 
 \needspace{8\baselineskip}
 
@@ -226,7 +224,7 @@ Paper B was to compare the judges with students' human labels under its own pre-
 
 **After the lock, before any data (ex ante).** Entry 2 (Monday 30 November 2026) records two scripts written after the lock as new files: the $t_5$ unit builder (U0) and the $t_5$ judge run. Neither changes a locked file or rule; the lock manifest checked 32 of 32 files unchanged before they ran.
 
-**No other entry.** The deviations record holds Entries 0, 1, 2 and 3 (`anchor/DEVIATIONS.md` and `postlock/DEVIATIONS_continued_v1_21.md`). Entries 0 to 2 are on OSF, as checked 9 December 2026. Entry 3 goes to OSF with this paper's deposit.
+**No other entry.** The deviations record holds Entries 0, 1, 2 and 3 (`anchor/DEVIATIONS.md` and `postlock/DEVIATIONS_continued_v1_21.md`). Entries 0 to 3 are on OSF, as checked 10 December 2026.
 
 **Reply rule.** The extraction rule was v1.20's, declared in advance (v1.21 §5). Under v1.11's stricter rule alone, 111 replies would be unjudged (102 of them J1 main-pass replies; frozen judge record, `outcomes_v1_11_rule`). Sensitivity S-ATT (the alternative attempt rule of v1.21 §10; key `S-ATT_v1_11_first_attempt_rule`) uses v1.11's judgement where it gives one and falls back to v1.20's rule otherwise. So it judges those replies too, and no analysis drops them. Under S-ATT, H2_t5 = 0.382.
 
@@ -242,7 +240,7 @@ The gate statistic sits between its two lines, and its 95% interval [0.163, 0.55
 
 \sloppy
 
-OSF project https://osf.io/ec6wh/, storage folder `methodology/v1_21/` (85 files): `anchor/` (2), `data/` (5), `dryrun/` (31), `judge_tests/` (1), `outputs/` (7), `postlock/` (1), `prereg/` (8), `scripts/` (3), `tests/` (26), `u0_tests/` (1). The `outputs/` folder holds `judge_outputs_frozen_v1_21.json`, `stage_j_v1_21.json`, `unit_outcomes_t4_v1_21.csv`, `unit_outcomes_t5_v1_21.csv`, `exploratory_t1_t3_v1_21.json`, `v1_21_verdicts.json`, `values_v1_21.json`. The dependent study's records are in `methodology/v1_33/` (28 files): `anchor/` (2), `outputs/` (1), `postlock/` (4), `prereg/` (14), `scripts/` (7). As of the check on 9 December 2026, before DEVIATIONS Entry 3 was written, the SHA-256 of every deposited file, as OSF reports it, equalled that of the same file in git (113 of 113; `papers/v1_21/osf_check_v1_21.py`). In git: the pre-registration, scorer, tests, dry run and anchor record at tag `v1.21-prereg-r1`; the unit table, judge record, Stage J, Stage C and exploratory outputs on branch `v1.21-u0`, commit `7b5855c7`; the paper source, filler, charts and the checks written for this draft on branch `v1.21-paper`, folder `papers/v1_21/` (not deposited).
+OSF project https://osf.io/ec6wh/, storage folder `methodology/v1_21/` (85 files): `anchor/` (2), `data/` (5), `dryrun/` (31), `judge_tests/` (1), `outputs/` (7), `postlock/` (1), `prereg/` (8), `scripts/` (3), `tests/` (26), `u0_tests/` (1). The `outputs/` folder holds `judge_outputs_frozen_v1_21.json`, `stage_j_v1_21.json`, `unit_outcomes_t4_v1_21.csv`, `unit_outcomes_t5_v1_21.csv`, `exploratory_t1_t3_v1_21.json`, `v1_21_verdicts.json`, `values_v1_21.json`. The dependent study's records are in `methodology/v1_33/` (28 files): `anchor/` (2), `outputs/` (1), `postlock/` (4), `prereg/` (14), `scripts/` (7). As of the check on 10 December 2026, the SHA-256 of every deposited file, as OSF reports it, equalled that of the same file in git (113 of 113: the `methodology/v1_21/` files on branch `v1.21-paper`, the `methodology/v1_33/` files on branch `sentiment-typology-prereg`; branch `v1.21-u0` still holds `DEVIATIONS_continued_v1_21.md` as it stood before Entry 3; `papers/v1_21/osf_check_v1_21.py`). In git: the pre-registration, scorer, tests, dry run and anchor record at tag `v1.21-prereg-r1`; the unit table, judge record, Stage J, Stage C and exploratory outputs on branch `v1.21-u0`, commit `7b5855c7`; the paper source, filler, charts and the checks written for this paper on branch `v1.21-paper`, folder `papers/v1_21/` (not deposited).
 
 \fussy
 

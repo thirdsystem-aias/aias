@@ -40,7 +40,7 @@ def h6_text(d, h6):
     if same and h6 and h6.get("all_identical"):
         t += (f"This is not a copying error. On the {h6['units']} rated units, the within-category ranks of $n_{{named}}$ "
               f"and of $P$ are identical in all {len(h6['per_category'])} categories (a descriptive check written for this "
-              "draft, `papers/v1_21/check_h6_ranks_v1_21.py`, output `h6_rank_identity_v1_21.json`), so the two rank "
+              "paper, `papers/v1_21/check_h6_ranks_v1_21.py`, output `h6_rank_identity_v1_21.json`), so the two rank "
               "correlations coincide. On these units Presence at $t_5$ orders brands exactly as the count of answers "
               "naming them does, and H6_t5 carries no information beyond H2_t5. The positive control MQ6 "
               "(this paper, §4.2), computed on all brands with $P$ rather than on rated units only, is just below 1 for the same reason.")
@@ -134,7 +134,7 @@ def h7_text(chk, d):
                "read it as not about Ford. " if len(lo) == 1 and "Henry Ford Company" in (lo[0]["window_text"] or "")
                else "")
             + "A check written for this "
-            f"draft (`check_h7_count_v1_21.py`, output `h7_window_count_v1_21.json`) applies the same filter to the Stage J "
+            f"paper (`check_h7_count_v1_21.py`, output `h7_window_count_v1_21.json`) applies the same filter to the Stage J "
             f"unit outcomes and reproduces the count of {chk['counted_by_filter']:,}. There is no duplicate and no missing "
             "judge record. The verdict is unchanged.")
 
@@ -146,7 +146,7 @@ def rstar_text(rs):
             "$R^*$ v1.14's modal position, as a descriptive with no gate role (v1.21 §4.3, §10). Stage C ran without v1.14 "
             "Stage 2's $t_5$ rank table, so the scorer did not compute it. The table exists (branch `v1.14-stage2`, commit "
             f"`{rs['rank_table']['commit'][:8]}`, `rank_table_t5_v1_14.csv`, SHA-256 `{rs['rank_table']['sha256'][:12]}`, "
-            "equal to the hash Stage 2 recorded). For this draft $R^*$ was rebuilt from it with v1.14's own rule "
+            "equal to the hash Stage 2 recorded). For this paper $R^*$ was rebuilt from it with v1.14's own rule "
             f"(lead-item rule, search off, the three retest models, rating floor of six rankable mentions): "
             f"{rs['R_star_rated']} units were rated. The locked scorer's `sep` then gave $\\rho_w$ = {f3(r['rho'])} "
             f"[{f3(c[0])}, {f3(c[1])}] on {r['n']} units with both values (`r_star_descriptive_v1_21.py`, output "
@@ -181,10 +181,11 @@ def dev_text(fz, d, entries, rs, osfchk, osf_entries, all_entries):
             "**After the lock, before any data (ex ante).** Entry 2 (Monday 30 November 2026) records two scripts written "
             "after the lock as new files: the $t_5$ unit builder (U0) and the $t_5$ judge run. Neither changes a locked "
             "file or rule; the lock manifest checked 32 of 32 files unchanged before they ran.\n\n"
-            # refill after Entry 3 OSF deposit + rerun osf_check_v1_21.py (the OSF sentence below states the check's date)
+            # r3: refilled after the Entry 3 OSF deposit (osf_check_v1_21.py rerun; the sentence states the check's date)
             f"**No other entry.** The deviations record holds {ent} (`anchor/DEVIATIONS.md` and "
             f"`postlock/DEVIATIONS_continued_v1_21.md`). Entries {osf_ents} are on OSF, as checked "
-            f"{_date(osfchk['checked_utc'])}. Entry {new_ent} goes to OSF with this paper's deposit.\n\n"
+            f"{_date(osfchk['checked_utc'])}."
+            + (f" Entry {new_ent} goes to OSF with this paper's deposit." if new_ent else "") + "\n\n"
             f"**Reply rule.** The extraction rule was v1.20's, declared in advance (v1.21 §5). Under v1.11's stricter rule "
             f"alone, {un:,} replies would be unjudged ({j1m:,} of them J1 main-pass replies; frozen judge record, "
             f"`outcomes_v1_11_rule`). Sensitivity S-ATT (the alternative attempt rule of v1.21 §10; key "
@@ -196,6 +197,29 @@ def dev_text(fz, d, entries, rs, osfchk, osf_entries, all_entries):
             f"{rs['stage2_created_utc'][:10]}). This paper computes it outside the locked scorer's run ($\\rho_w$ = {f3(r['rho'])}, this paper, §4.1). "
             "No verdict file was changed and the value has no gate role. The computation is recorded as DEVIATIONS "
             "Entry 3 (post-lock, descriptive).")
+
+
+def _cur(x):
+    """True when OSF equals the branch that holds the current file: v1.21-paper (HEAD) if it has the file, else
+    every branch that has it."""
+    g = x["git"]
+    return g["HEAD"] if "HEAD" in g else (bool(g) and all(g.values()))
+
+
+def _cur_match(chk):
+    n = sum(_cur(x) for x in chk["files"])
+    if n != chk["n_files"]:
+        raise SystemExit(f"REFUSED: only {n} of {chk['n_files']} deposited files match git")
+    return n
+
+
+def _older_note(chk):
+    old = [x["path"].split("/")[-1] for x in chk["files"] if x["git"].get("origin/v1.21-u0") is False]
+    if not old:
+        return ""
+    if old != ["DEVIATIONS_continued_v1_21.md"]:
+        raise SystemExit(f"REFUSED: unexpected files older on v1.21-u0: {old}")
+    return "; branch `v1.21-u0` still holds `DEVIATIONS_continued_v1_21.md` as it stood before Entry 3"
 
 
 def data_text(osf, u0_commit, chk):
@@ -212,13 +236,15 @@ def data_text(osf, u0_commit, chk):
     return (f"OSF project {osf}, storage folder `methodology/v1_21/` ({len(f21)} files): {folders(f21, 'methodology/v1_21/')}. "
             f"The `outputs/` folder holds {outs}. "
             f"The dependent study's records are in `methodology/v1_33/` ({len(f33)} files): "
-            # refill after Entry 3 OSF deposit + rerun osf_check_v1_21.py (the match count is as of that check)
-            f"{folders(f33, 'methodology/v1_33/')}. As of the check on {_date(chk['checked_utc'])}, before DEVIATIONS "
-            f"Entry 3 was written, the SHA-256 of every deposited file, as OSF reports it, equalled that "
-            f"of the same file in git ({chk['n_match']} of {chk['n_files']}; "
+            # r3: refilled after the Entry 3 OSF deposit (match against the branch holding each folder's current files)
+            f"{folders(f33, 'methodology/v1_33/')}. As of the check on {_date(chk['checked_utc'])}, "
+            f"the SHA-256 of every deposited file, as OSF reports it, equalled that "
+            f"of the same file in git ({_cur_match(chk)} of {chk['n_files']}: the `methodology/v1_21/` files on branch "
+            "`v1.21-paper`, the `methodology/v1_33/` files on branch `sentiment-typology-prereg`"
+            + _older_note(chk) + "; "
             "`papers/v1_21/osf_check_v1_21.py`). In git: the pre-registration, scorer, tests, dry run and anchor record at "
             f"tag `v1.21-prereg-r1`; the unit table, judge record, Stage J, Stage C and exploratory outputs on branch "
-            f"`v1.21-u0`, commit `{u0_commit[:8]}`; the paper source, filler, charts and the checks written for this draft "
+            f"`v1.21-u0`, commit `{u0_commit[:8]}`; the paper source, filler, charts and the checks written for this paper "
             "on branch `v1.21-paper`, folder `papers/v1_21/` (not deposited).")
 
 

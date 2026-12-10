@@ -1,6 +1,6 @@
 {
   "synthetic": false,
-  "template_sha256": "5543d6eeb271f3d567cfd20450623b3a9c8020fc4472184b2c15e1a199ff5af0",
+  "template_sha256": "0ca5a56a4721808c9c599a64a48e9601fb89bd5838917a6411f75488036b3f51",
   "filler_sha256": "12f1a398873a81daa164cde52699728f40d589c659645bbbae25bbec0158ef00",
   "inputs": {
     "verdicts": {
@@ -45,7 +45,7 @@
     },
     "osf_deposit_check": {
       "path": "/Users/pablou/aias/_worktrees/v1.21-paper/papers/v1_21/osf_deposit_check_v1_21.json",
-      "sha256": "4df8dc02f8014827115d5e9691141cb5bf37bb62fdcf9bd93693c4be91c85197"
+      "sha256": "51dc1deee5a48e762108f2d01cd3f3c8e196c15e48c3d020531c342323844003"
     },
     "deviations_postlock": {
       "path": "/Users/pablou/aias/_worktrees/v1.21-paper/osf/methodology/v1_21/postlock/DEVIATIONS_continued_v1_21.md",

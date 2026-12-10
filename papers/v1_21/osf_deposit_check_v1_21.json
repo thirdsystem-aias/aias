@@ -1,6 +1,6 @@
 {
  "node": "ec6wh",
- "checked_utc": "2026-12-09T06:13:28+00:00",
+ "checked_utc": "2026-12-10T09:48:46+00:00",
  "files": [
   {
    "path": "methodology/v1_21/prereg/LOCK_MANIFEST_v1_21.sha256",
@@ -780,13 +780,13 @@
   },
   {
    "path": "methodology/v1_21/postlock/DEVIATIONS_continued_v1_21.md",
-   "sha256": "15e0e590494214bb44a1fee7a389a6e60a3b52a990a83b9e66f639d7bf94a660",
-   "size": 6000,
+   "sha256": "27e2e4df55c284835ee88802b8ced433270d945e0a0ec71b135eb8050a7a8870",
+   "size": 8409,
    "git": {
     "HEAD": true,
-    "origin/v1.21-u0": true
+    "origin/v1.21-u0": false
    },
-   "match": true
+   "match": false
   },
   {
    "path": "methodology/v1_21/u0_tests/test_u0_t5_v1_21.py",
@@ -1172,6 +1172,6 @@
   }
  ],
  "n_files": 113,
- "n_match": 113,
+ "n_match": 112,
  "script_sha256": "f5f7116e7d09eda8132793dc3c63d7dd7e7202483fee09c42f68b70befd99d86"
 }
