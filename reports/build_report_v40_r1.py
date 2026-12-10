@@ -38,7 +38,7 @@ from reportlab.pdfgen.canvas import Canvas  # noqa: E402
 
 CHART_DIR = ROOT / "reports/figs/v40/report"
 REPORT_ID = "v0.40 flagship"
-COVER_PHOTO = "v0.40_airlines"
+COVER_PHOTO = "v0.40_airlines-fuselage"
 RUNNING_LABEL = "AIAS™ v0.40 · November 2026"
 CITATION_WHERE = "osf.io/ec6wh (folder v40); thirdsystem.ai"
 PDF_SUBJECT = "Independent measurement for the AI mediation layer."
@@ -93,7 +93,7 @@ def build(output: Path, code: str) -> dict:
         pages.append({"page": len(pages) + 1, "kind": kind, "elements": list(elements), "words": words, "note": note})
         c.showPage()
 
-    # 1 Cover (C2): library photo v0.40_airlines; the AI credit is in the colophon
+    # 1 Cover (C2): library photo v0.40_airlines-fuselage; the AI credit is in the colophon
     g = L.cover_c2(c, t, photo_path=L.pool_photo(t, COVER_PHOTO, cover="C2"), kicker=RUNNING_LABEL,
                    title=C.TITLE, deck=C.DECK, byline="Pablo Ulpiano González Castro · thirdsystem.ai", code=code)
     done("cover C2", g, note=f"photo {COVER_PHOTO}")
@@ -240,7 +240,7 @@ def _drop_unused_helvetica(pdf: Path) -> None:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--code", default="TS-FL-v0.40-r3")
+    ap.add_argument("--code", default="TS-FL-v0.40-r4")
     ap.add_argument("--out-dir", type=Path, default=ROOT / "reports" / "output")
     a = ap.parse_args()
     out = a.out_dir / RC.file_name(a.code, C.TITLE)

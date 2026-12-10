@@ -2258,6 +2258,27 @@
           "since": "2026-11-30",
           "site_commit": "77f3052"
         },
+        "status": "superseded",
+        "held": false
+      },
+      {
+        "code": "TS-FL-v0.40-r4",
+        "type": "FL",
+        "study": "v0.40",
+        "rev": "r4",
+        "title": "Leaders, challengers and ghosts",
+        "date": "2026-12-10",
+        "date_source": "PDF CreationDate 2026-12-10 11:35 CST (local build, branch v0.40-report-r4; not yet on OSF or the website)",
+        "tier": 1,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": null,
+        "repo_path": "reports/output/r4/TS-FL-v0.40-r4_leaders-challengers-and-ghosts.pdf",
+        "osf_path": "v40/reports/TS-FL-v0.40-r4_leaders-challengers-and-ghosts.pdf",
+        "osf_version": null,
+        "sha256": "7cd7f3082ac7c457fc1c8c14e68c04111c18d5bf2668f1d7f0fbbea542f3ab8a",
+        "sha256_source": "local build of branch v0.40-report-r4 (reports/build_report_v40_r1.py --code TS-FL-v0.40-r4 --out-dir reports/output/r4); changes from r3: the cover photo only (fuselage image G-v040-airlines-fuselage replaces G-v040-airlines, whose two front-row seat backs ran into each other), and the report code (closing band, Citation block, PDF Subject/Keywords, file name); pages 2-14 render pixel-identical to r3 at 100 dpi with identical text",
+        "website": null,
         "status": "current",
         "held": false
       }
