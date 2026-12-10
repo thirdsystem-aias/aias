@@ -462,8 +462,10 @@ class TestW40LockGate(unittest.TestCase):
         self.assertEqual(rec.get("search_tool_or_citation_fields"), [])
         if "response_body" in rec:
             self.assertEqual(MC.usage_fields(rec["response_body"]), u)
+        ACQ.interface_guard(CFG.PINNED_MODEL_ID, path=p)          # what --collect will check after the lock
         q = SCRIPTS.parent / "prereg" / CFG.LENGTH_CHECK_NAME
         if q.exists():
+            ACQ.length_check_guard(q)
             for c in json.loads(q.read_text(encoding="utf-8"))["calls"]:
                 if c.get("result") == "ok":
                     self.assertGreater(c["usage"]["completion_tokens"] or 0, 0, c["kind"])

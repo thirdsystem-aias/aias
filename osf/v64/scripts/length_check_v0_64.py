@@ -62,7 +62,9 @@ def check_prompts(probes_path=PROBES):
 
 def cumulative(prior):
     """Calls and cost already used by earlier attempts (kept records): -> (calls, cost)."""
-    return sum(int(r.get("calls_sent", 0)) for r in prior), sum(float(r.get("cost_usd") or 0.0) for r in prior)
+    # calls_sent and cost_usd are cumulative in each record (see "note"): take the largest, do not sum
+    return (max((int(r.get("calls_sent", 0)) for r in prior), default=0),
+            max((float(r.get("cost_usd") or 0.0) for r in prior), default=0.0))
 
 
 def limit_problem(prior):

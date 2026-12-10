@@ -51,7 +51,8 @@ def state_fields(resp):
 
 def cumulative(prior):
     """Requests already made by earlier attempts (kept records): -> dict(list_requests, pings, cost, listed_ids)."""
-    lr = sum(max(0, int(r.get("requests_made", 0)) - len(r.get("pings", []))) for r in prior)
+    total = max((int(r.get("requests_made", 0)) for r in prior), default=0)    # requests_made is cumulative in each record
+    lr = max(0, total - sum(len(r.get("pings", [])) for r in prior))
     ids = next((r["listed_ids"] for r in reversed(prior) if r.get("listed_ids")), None)
     return {"list_requests": lr, "pings": sum(len(r.get("pings", [])) for r in prior),
             "cost": sum(float(r.get("cost_usd") or 0.0) for r in prior), "listed_ids": ids}
