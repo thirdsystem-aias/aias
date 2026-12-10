@@ -42,3 +42,19 @@ Answer. There are no QID ties at pass 3 (nor at pass 1), so nothing is adjudicat
 **Effect on inference.** None. No hypothesis, statistic, band, floor, seed, exclusion, input, scorer or test changes; `anchor/DEVIATIONS.md` and every file of the lock manifest keep their locked bytes. The labels of Part A are reported beside the results.
 
 **Order.** This entry, commit and push on `gb-remaining-prereg`; OSF deposit of this file to `methodology/v1_25/postlock/` by the control chat; then Stage 1.
+
+## Entry 3 (descriptive, ex post, Thu 2026-12-10; after Stage 1)
+
+**Subject:** the AQ4 interval in the locked text: "after 7 days" should read "about 9 days 11 hours after the first pass began". No rule, test, input or verdict changes.
+
+**Type:** descriptive, ex post. Stage 1 ran once on Thu 2026-12-03 (commit `1994664`). Found by the independent review of v1.22 Grounding Paper B (Thu 2026-12-10, item S5), which reports v1.25's results in its §3.12 and noted the error only in that paper.
+
+**Locked text.** `prereg/PRE_REGISTRATION_v1_25.md` at tag `v1.25-prereg-r1` says, in the prediction of H_SDRI_Retest: "Paper A's AQ4 (pass 2, a home-page re-fetch after 7 days) found 0% change among 77 home pages (as v1.22 §15, C11, reports it)"; and in the list of what was seen before the lock: "its AQ4 result (0% change among 77 home pages after 7 days)". Draft r0 carries the same two sentences.
+
+**The record.** Paper A's audit windows: pass 1 started 2026-11-13 07:15:01 UTC (`osf/methodology/v1_13/audit/window_pass1.json`, `start_utc`); pass 2, the AQ4 home-page re-fetch, started 2026-11-22 18:11:45 UTC (`window_pass2.json`, `start_utc`). The interval is 9 days 10 hours 57 minutes (about 9 days 11 hours); the locked text's 7 days is wrong. v1.22's locked pre-registration (C11, §19) states the 0% result among 77 home pages and gives no interval, so the "7 days" does not come from that source either.
+
+**Effect on inference.** None. The interval appears only in a prediction's rationale and in the seen-before-lock list. No hypothesis, statistic, band, floor, seed, input, exclusion or scorer depends on it, and no verdict changes. The AQ4 result itself (0 of 77, 0%) is stated correctly. The locked text and `anchor/DEVIATIONS.md` keep their bytes; this entry records the correct interval.
+
+**Where it is cited.** v1.22 Grounding Paper B §3.12 (final, 10 December 2026) gives the interval from the window files (9 days 11 hours) and says the error is to be recorded in v1.25's deviation log as a dated descriptive entry; this is that entry.
+
+**Order.** This entry, commit and push on `gb-remaining-prereg`; OSF deposit of this file to `methodology/v1_25/postlock/` by the control chat, as a new version of `DEVIATIONS_continued_v1_25.md`.
