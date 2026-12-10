@@ -2393,6 +2393,28 @@
         "status": "current",
         "held": false,
         "note": "Tier 3 brief of the v0.65 cross-cultural identity-load paper (r1, 8c485a5; rebuilt at 344a0a5 with a colon in the PDF Title metadata, page text unchanged), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; shipped on the runner's defaults (Pablo, Nov 30, 2026, 12:02 pm). Review gate record reviews/TS-BR-v0.65-r1/2026-11-30.md. osf_path is the planned location beside the paper in OSF v65/paper/ (osf.io/ec6wh); staged in _runner_tmp/r1130b_v065, not yet deposited."
+      },
+      {
+        "code": "TS-BR-v1.21-r1",
+        "type": "BR",
+        "study": "v1.21",
+        "rev": "r1",
+        "title": "A redesigned Sentiment measure still leans toward the brands AI names most",
+        "date": "2026-12-09",
+        "date_source": "brief build at 1d782d20, Wed Dec 9, 2026; deposited on OSF Thu Dec 10, 2026, 1:45 pm CT",
+        "tier": 3,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": "1d782d20",
+        "repo_path": "reports/briefs/v1_21/TS-BR-v1.21-r1_a-redesigned-sentiment-measure-still-leans-toward-the-brands.pdf",
+        "osf_path": "methodology/v1_21/paper/TS-BR-v1.21-r1_a-redesigned-sentiment-measure-still-leans-toward-the-brands.pdf",
+        "osf_version": null,
+        "sha256": "ac53e7a2853b3009c824ebfc106a519ac082bb26a920c0de11f610ed74b88203",
+        "sha256_source": "local build at 1d782d20, equal to the OSF API sha256 of file 6b1b0134ddc1762c67f0abb0 (checked Dec 10, 2026)",
+        "website": "/studies/v1-21/",
+        "status": "current",
+        "held": false,
+        "note": "Tier 3 brief of the v1.21 Sentiment redesign paper r3 (gate MARGINAL, consequence NOT PASS); deposited beside the paper in OSF methodology/v1_21/paper/ (osf.io/ec6wh); on the v1.21 study page since Dec 10, 2026 (website f8211d3)."
       }
     ]
   }
