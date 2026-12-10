@@ -2411,7 +2411,12 @@
         "osf_version": null,
         "sha256": "ac53e7a2853b3009c824ebfc106a519ac082bb26a920c0de11f610ed74b88203",
         "sha256_source": "local build at 1d782d20, equal to the OSF API sha256 of file 6b1b0134ddc1762c67f0abb0 (checked Dec 10, 2026)",
-        "website": "/studies/v1-21/",
+        "website": {
+          "path": "files/briefs/TS-BR-v1.21-r1.pdf",
+          "sha256": "ac53e7a2853b3009c824ebfc106a519ac082bb26a920c0de11f610ed74b88203",
+          "since": "2026-12-10",
+          "site_commit": "f8211d3"
+        },
         "status": "current",
         "held": false,
         "note": "Tier 3 brief of the v1.21 Sentiment redesign paper r3 (gate MARGINAL, consequence NOT PASS); deposited beside the paper in OSF methodology/v1_21/paper/ (osf.io/ec6wh); on the v1.21 study page since Dec 10, 2026 (website f8211d3)."
