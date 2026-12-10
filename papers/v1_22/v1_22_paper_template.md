@@ -12,7 +12,7 @@ header-includes: |
   \usepackage{titlesec}
   \usepackage{needspace}
   \usepackage{fancyhdr}
-  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize DRAFT, not published}}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}}
   \pagestyle{plain}
   \setstretch{1.36}
   \setlength{\parskip}{8pt}
@@ -52,7 +52,7 @@ before the first answer of the $t_5$ wave existed\\[4pt]
 Stage 1 run: \texttt{v1.22-stage1-scored} (commit \texttt{c0b92d2d24}), run once on 3 December 2026\\[4pt]
 Data and code: OSF \texttt{ec6wh}, \texttt{methodology/v1\_22}\\[20pt]
 
-\textbf{DRAFT, not published.} Section 3.12 reports study v1.25; Section 3.13 (Stage 2) has not run.\\
+Section 3.12 reports study v1.25; Section 3.13 (Stage 2) has not run.\\
 Grounding redesign decided on 10 December 2026 (Section 6).
 
 \end{center}
