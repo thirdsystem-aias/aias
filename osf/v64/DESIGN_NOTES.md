@@ -25,4 +25,4 @@ Lane W35, 2026-12-10. Companion to `prereg/PRE_REGISTRATION_v0_64.md`. Internal;
 
 ## Rules kept
 
-No API call to any provider; no key read, printed or decoded; nothing written to Downloads; v0.38 and v0.39 not used; no tag, no OSF, no main.
+No API call to any provider; no key read, printed or decoded; nothing written to Downloads; no tag, no OSF, no main.
