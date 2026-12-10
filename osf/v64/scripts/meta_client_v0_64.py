@@ -116,6 +116,16 @@ def split_answer(body):
     return c, ("\n".join(reasoning) if reasoning else None)
 
 
+def provider_refusal(body):
+    """A provider-flagged refusal: choices[0].message.refusal when it is a non-empty string (else None). Copied to the raw
+    record's top-level `refusal`, which v0.46's coder reads (is_refusal), so that the call codes NONE and not MISSING."""
+    try:
+        r = body["choices"][0]["message"].get("refusal")
+    except (KeyError, IndexError, TypeError, AttributeError):
+        return None
+    return r if isinstance(r, str) and r.strip() else None
+
+
 def message_text(body):
     return split_answer(body)[0]
 

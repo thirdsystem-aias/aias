@@ -417,6 +417,7 @@ def _record(spec, out, status, err, attempts, empty_retry, ts_start, ts_end, par
                           "total_tokens": u.get("total_tokens")},
         "response_body": out.get("body"),            # the full JSON body (provenance signals); never a header
         "nosearch_fields": out.get("search_fields") or [],
+        "refusal": MC.provider_refusal(out.get("body")),   # choices[0].message.refusal, when present (read by v0.46's coder: NONE)
     }
     rec.update(spec.get("v64") or {})
     rec.update(extra or {})
@@ -494,6 +495,7 @@ class KeyHygiene:
 def make_hygienic_writer(raw_path, stoprule, hyg, log=print):
     """= make_writer, but the line is checked for the key before it is written; a failing line is never written."""
     inner = make_writer(raw_path, stoprule, log)
+    streak = [0]                  # served-id mismatches in a row, within this launch
 
     def write(rec):
         text = json.dumps(rec, ensure_ascii=False)
@@ -505,6 +507,12 @@ def make_hygienic_writer(raw_path, stoprule, hyg, log=print):
         if nosearch_trigger(rec):
             stoprule.trigger(rec, "MC_NoSearch")
             log(f"STOP RULE: {rec.get('model_slot')} paused after {rec['call_id']} (MC_NoSearch: {rec['nosearch_fields']})")
+        streak[0] = streak[0] + 1 if rec.get("status") == "served_mismatch" else 0
+        if streak[0] >= CFG.SERVED_MISMATCH_PAUSE:
+            stoprule.trigger(rec, "MC_Served_streak")
+            streak[0] = 0
+            log(f"STOP RULE: {rec.get('model_slot')} paused after {rec['call_id']} ({CFG.SERVED_MISMATCH_PAUSE} served-id mismatches in a row; "
+                f"the pre-registrant decides; --release-stop-rule continues)")
     return write
 
 

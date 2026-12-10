@@ -562,5 +562,77 @@ class TestW41Attempts(unittest.TestCase):
         self.assertEqual(MC.attempt_paths(out), [])
 
 
+class TestW41Remaining(unittest.TestCase):
+    """Lane W41, second round: served-id streak pause, length-check cap reserve, level-shift direction, provider refusal."""
+
+    def test_five_served_mismatches_in_a_row_pause_m(self):
+        d = Path(tempfile.mkdtemp())
+        sr = ACQ.StopRule(d / "stoprule.jsonl")
+        hyg = ACQ.KeyHygiene(DUMMY_KEY, d / "h.jsonl")
+        write = ACQ.make_hygienic_writer(d / "raw.jsonl", sr, hyg, log=lambda *a, **k: None)
+        n = [0]
+
+        def rec(status):
+            n[0] += 1
+            return {"call_id": f"c{n[0]}", "status": status, "output_tokens": 5, "finish_reason": "stop", "cost_usd": 0.001,
+                    "model_slot": ACQ.SLOT, "model_requested": CFG.PINNED_MODEL_ID, "block": "M1", "thinking_tokens": None,
+                    "text": "x", "nosearch_fields": []}
+        for _ in range(CFG.SERVED_MISMATCH_PAUSE - 1):
+            write(rec("served_mismatch"))
+        self.assertFalse(sr.is_paused(ACQ.SLOT))
+        write(rec("ok"))                                       # the streak is broken
+        for _ in range(CFG.SERVED_MISMATCH_PAUSE - 1):
+            write(rec("served_mismatch"))
+        self.assertFalse(sr.is_paused(ACQ.SLOT))
+        write(rec("served_mismatch"))                          # the fifth in a row
+        self.assertTrue(sr.is_paused(ACQ.SLOT))
+        self.assertIn("MC_Served_streak", (d / "stoprule.jsonl").read_text())
+        self.assertFalse(ACQ.nosearch_terminal(d / "stoprule.jsonl"))   # unlike MC_NoSearch it can be released
+        self.assertEqual(CFG.SERVED_MISMATCH_PAUSE, 5)
+
+    def test_length_check_never_exceeds_its_cap(self):
+        import length_check_v0_64 as LC
+        oc = MC.chat
+        sent = []
+        big = json.loads(json.dumps(TestW41Attempts.BODY))
+        big["usage"] = {"prompt_tokens": 10, "completion_tokens": 16000, "total_tokens": 16010}
+        MC.chat = lambda base, key, model, prompt, timeout=None: sent.append(1) or (200, big)
+        try:
+            rec, ok = LC.run_length_check("http://127.0.0.1:4491/v1", DUMMY_KEY, CFG.PINNED_MODEL_ID)
+        finally:
+            MC.chat = oc
+        self.assertTrue(ok)                                    # an early stop for the reserve is not a failure
+        self.assertLess(len(sent), 9)
+        self.assertLessEqual(rec["cost_usd"], CFG.LENGTH_CHECK_CAP_USD)
+        self.assertIn("stopped_early", rec)
+        self.assertTrue(any(c.get("result") == "not_sent_cost_reserve" for c in rec["calls"]))
+        self.assertGreater(rec["cost_usd"] + BG.worst_case(), CFG.LENGTH_CHECK_CAP_USD)   # it stopped because the next call could not fit
+        p = Path(tempfile.mkdtemp()) / "length_check_v0_64.json"
+        p.write_text(json.dumps(dict(rec, model_requested=CFG.PINNED_MODEL_ID)))
+        self.assertAlmostEqual(ACQ.length_check_guard(p), rec["cost_usd"])                  # the collection guard accepts it
+
+    def test_level_shift_is_x_minus_y_with_its_interval(self):
+        d, ci = SC.level_shift_x_minus_y({"delta": 0.2, "ci95_delta": [0.1, 0.35]})      # v0.42 gives mean(y - x)
+        self.assertEqual(d, -0.2)
+        self.assertEqual(ci, [-0.35, -0.1])
+        self.assertLessEqual(ci[0], d)
+        self.assertLessEqual(d, ci[1])
+        self.assertEqual(SC.level_shift_x_minus_y({}), (None, None))
+
+    def test_provider_refusal_reaches_the_raw_record(self):
+        body = {"model": "muse-spark-1.3", "choices": [{"message": {"content": None, "refusal": "I can't help with that."}, "finish_reason": "stop"}]}
+        self.assertEqual(MC.provider_refusal(body), "I can't help with that.")
+        self.assertIsNone(MC.provider_refusal(TestW41Attempts.BODY))
+        self.assertIsNone(MC.provider_refusal({"choices": [{"message": {"refusal": "  "}}]}))
+        self.assertIsNone(MC.provider_refusal({}))
+        spec = {"call_id": "c1", "substrate": "s", "phase": "b", "probe_id": "p", "brand_id": None, "frame_id": None, "condition": "OPEN",
+                "run": 1, "system": None, "prompt": "q", "v64": {"model": CFG.PINNED_MODEL_ID}}
+        out = {"served_model": CFG.PINNED_MODEL_ID, "text": "", "usage": MC.usage_fields(body), "finish_reason": "stop", "body": body}
+        r = ACQ._record(spec, out, "empty", None, 1, False, "t0", "t1", [], {})
+        self.assertEqual(r["refusal"], "I can't help with that.")
+        out["body"] = TestW41Attempts.BODY
+        self.assertIsNone(ACQ._record(spec, out, "ok", None, 1, False, "t0", "t1", [], {})["refusal"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

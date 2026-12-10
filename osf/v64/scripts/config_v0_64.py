@@ -31,6 +31,7 @@ BACKOFF_CAP_S = 60.0
 EMPTY_RESENDS = 1                 # an empty answer is re-sent once
 SERVED_RESENDS = 1                # MC_Served: a mismatching served id is excluded and re-sent once (section 2.6)
 WORKERS = 1                       # calls one at a time (review W36 item 16a); a different fixed number may be set before the lock from the length check's latency
+SERVED_MISMATCH_PAUSE = 5         # MC_Served: this many served-id mismatches in a row (one launch) pause M until the pre-registrant decides (sections 2.6, 4.7)
 RERUN_PASSES = 1                  # "one logged re-run pass inside the window" (section 4.4)
 
 # ---------------------------------------------------------------- design (section 4.2)

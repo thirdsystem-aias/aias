@@ -1,4 +1,4 @@
-AIAS v0.64 power note (DRAFT r1): H_Muse_Presence_Choice_List (Part 2, LIST) with ONE chooser; no model called, no network.
+AIAS v0.64 power note (r2): H_Muse_Presence_Choice_List (Part 2, LIST) with ONE chooser; no model called, no network.
 Script: osf/v64/scripts/power_onechooser_v0_64.py (v0.46's locked power_analysis_v0_46_stage1.py and precision_sim_v0_46.py from commit 0f63f07b, unchanged, MODELS = 1;
 Fisker-in-Cell-D unit set: 18 cars, 90 units, 180 LIST choices; one-model minimum 150). 400 simulated studies per row, 1000 permutation draws, seed 64046.
 Output: osf/v64/prereg/power_onechooser_out_v0_64.json; the run reproduces the independent W36 review run exactly (all rows identical).

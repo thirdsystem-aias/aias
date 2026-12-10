@@ -168,6 +168,15 @@ def loo_values(w5, cfg, seed, drop=()):
     return out
 
 
+def level_shift_x_minus_y(res):
+    """The text defines the level shift as Delta = mean(x - y). v0.42's presence_test reports mean(y - x) with its bootstrap
+    interval, so the value and the interval are both turned round. -> (delta, [lo, hi]) or (None, None)."""
+    if "delta" not in res:
+        return None, None
+    ci = res.get("ci95_delta")
+    return -res["delta"], ([-ci[1], -ci[0]] if ci is not None else None)
+
+
 def order_agreement(mw, w5, cfg, drop=()):
     """Review W36 item 3. CONFIRMED if rho >= 0.70, p < 0.05 AND rho >= min_j LOO_j - 0.05; FALSIFIED if rho < 0.50;
     MARGINAL otherwise; UNDETERMINED as drafted and if rho_pw is undefined. Bootstrap = 95% percentile."""
@@ -185,7 +194,9 @@ def order_agreement(mw, w5, cfg, drop=()):
     out = {"seed": seed, "model": M, "panel": PAN, "answered_phase_b": mw.answered_B, "mean_within_run_pair_rho_pw": rel1,
            "bootstrap_interval": "95% percentile", "panel_LOO_rho_pw": loo, "min_LOO": min_loo,
            "confirm_floor_min_LOO_minus_0.05": min_loo - 0.05, **res}
-    out["delta_x_minus_y"] = -res["delta"] if "delta" in res else None
+    out.pop("delta", None)
+    out.pop("ci95_delta", None)                    # these are y - x; the reported pair is x - y (section 2.2)
+    out["delta_x_minus_y"], out["ci95_delta_x_minus_y"] = level_shift_x_minus_y(res)
     if mw.answered_B < CFG.ORDER_MIN_PHASE_B_ANSWERED:
         v, why = "UNDETERMINED", f"fewer than {CFG.ORDER_MIN_PHASE_B_ANSWERED} of 90 Phase B calls answered"
     elif not (rel1 >= CFG.ORDER_MIN_RUN_PAIR_RHO):

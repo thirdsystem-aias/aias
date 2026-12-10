@@ -6,7 +6,8 @@ three categories outside every registry and outside the declared conflict-of-int
 for each, one category question (mirrors v0.45 Phase B q1), one brand question (mirrors v0.45 Phase A; Brooks,
 Samsonite, Casper) and one v0.46 OPEN-template choice prompt with brief N. Records usage, latency, finish reason,
 answer length and reasoning-field presence; the texts are stored marked NON-STUDY and are NEVER coded or scored.
-Cost cap US$0.50. Contact with the real API only with --live (META_API_KEY in the environment); --fake URL is
+Cost cap US$0.50, never exceeded: before each send the worst case of that call (2,000 input tokens, output at the cap) is
+reserved, and a call that would take spend plus the reserve above the cap is not sent (the record gives the reason and stays ok). Contact with the real API only with --live (META_API_KEY in the environment); --fake URL is
 localhost only (tests) and must write outside osf/v64/prereg. Pinned model id from config; no other request is made.
 
 Usage:
@@ -87,9 +88,14 @@ def run_length_check(base, key, model, prompts=None, sleep=time.sleep, prior=Non
         item = {"category": cat, "kind": kind, "prompt": prompt, "NON_STUDY": True, "attempts": []}
         done = False
         while not done:
-            if sent >= CFG.LENGTH_CHECK_MAX_CALLS or spent >= CFG.LENGTH_CHECK_CAP_USD:
+            if sent >= CFG.LENGTH_CHECK_MAX_CALLS:
                 item["result"] = "not_sent_limit_reached"
                 ok = False
+                break
+            if spent + BG.worst_case() > CFG.LENGTH_CHECK_CAP_USD:      # reserve the worst case of this call: the cap is never exceeded
+                item["result"] = "not_sent_cost_reserve"
+                rec["stopped_early"] = (f"spend US${spent:.4f} plus the worst case of one call US${BG.worst_case():.4f} "
+                                        f"({CFG.WORST_INPUT_TOKENS} input tokens, output at the cap) would exceed US${CFG.LENGTH_CHECK_CAP_USD}")
                 break
             sent += 1
             t0 = time.time()
