@@ -1,0 +1,157 @@
+{
+ "percentile": 90,
+ "blocks": [
+  {
+   "block": "M1-M3 Phase B S0",
+   "calls": 90,
+   "central": 0.44,
+   "high": 1.36,
+   "stress": 4.07,
+   "providers": [
+    "anthropic",
+    "google",
+    "openai"
+   ],
+   "calls_per_provider": {
+    "anthropic": 90,
+    "google": 90,
+    "openai": 90
+   },
+   "p90_input": 91.20000000000002,
+   "p90_output": 3214.7000000000003
+  },
+  {
+   "block": "M4 Phase A S0",
+   "calls": 112,
+   "central": 0.37,
+   "high": 2.23,
+   "stress": 6.66,
+   "providers": [
+    "anthropic",
+    "google",
+    "openai"
+   ],
+   "calls_per_provider": {
+    "anthropic": 112,
+    "google": 112,
+    "openai": 112
+   },
+   "p90_input": 80.0,
+   "p90_output": 4231.7
+  },
+  {
+   "block": "C1+C3 LIST",
+   "calls": 180,
+   "central": 0.32,
+   "high": 0.97,
+   "stress": 2.74,
+   "providers": [
+    "anthropic",
+    "google",
+    "openai"
+   ],
+   "calls_per_provider": {
+    "anthropic": 180,
+    "google": 180,
+    "openai": 180
+   },
+   "p90_input": 360.0,
+   "p90_output": 1048.1999999999998
+  },
+  {
+   "block": "C2 OPEN",
+   "calls": 72,
+   "central": 0.1,
+   "high": 0.29,
+   "stress": 0.85,
+   "providers": [
+    "anthropic",
+    "google",
+    "openai"
+   ],
+   "calls_per_provider": {
+    "anthropic": 72,
+    "google": 72,
+    "openai": 72
+   },
+   "p90_input": 123.0,
+   "p90_output": 830.9
+  }
+ ],
+ "total_calls": 454,
+ "total": {
+  "central": 1.23,
+  "high": 4.85,
+  "stress": 14.32
+ },
+ "judge_reserve_usd": 1.5,
+ "sources": {
+  "part1": "git v0.45-acquisition-locked:osf/v45/data/t5_raw.jsonl",
+  "part2": "git 33e3fbb0:osf/v46/data/v46_raw.jsonl"
+ },
+ "price_usd_per_m": {
+  "input": 1.25,
+  "cached_input": 0.15,
+  "output": 4.25
+ },
+ "comparison_with_draft": {
+  "central": {
+   "reproduced": [
+    0.44,
+    0.37,
+    0.32,
+    0.1,
+    1.23
+   ],
+   "locked": [
+    0.44,
+    0.37,
+    0.32,
+    0.1,
+    1.23
+   ],
+   "blocks_match": true,
+   "total_diff_usd": 0.0,
+   "total_exact": true
+  },
+  "high": {
+   "reproduced": [
+    1.36,
+    2.23,
+    0.97,
+    0.29,
+    4.85
+   ],
+   "locked": [
+    1.36,
+    2.23,
+    0.97,
+    0.29,
+    4.85
+   ],
+   "blocks_match": true,
+   "total_diff_usd": 0.0,
+   "total_exact": true
+  },
+  "stress": {
+   "reproduced": [
+    4.07,
+    6.66,
+    2.74,
+    0.85,
+    14.32
+   ],
+   "locked": [
+    4.07,
+    6.66,
+    2.74,
+    0.85,
+    14.32
+   ],
+   "blocks_match": true,
+   "total_diff_usd": 0.0,
+   "total_exact": true
+  }
+ },
+ "reproduces_draft": true
+}

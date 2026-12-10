@@ -1,0 +1,471 @@
+probe file probes_v0_64.jsonl SHA-256 7af6adc2592aeec9a9467079890f545a463f4a5e98c248da1d65e34d93ef232d (matches probes_v0_64.sha256)
+model rule (W36 decision 12): the named standard id muse-spark-1.3; newer listed models are out of scope; if it is not served on the day the run pauses
+request body per call: {model, messages: [one user message], max_completion_tokens: 16384}; nothing else is sent (no system prompt, temperature, top_p, reasoning_effort, n, stop, tools)
+base URL https://api.meta.ai/v1/chat/completions; key from $META_API_KEY inside the process only
+block   calls  expected
+M1         30        30
+M2         30        30
+M3         30        30
+M4        112       112
+C1         90        90
+C2         72        72
+C3         90        90
+TOTAL planned calls: 454 (expected 454) -> OK
+budget: hard stop $100 incl. reservations; pauses at $20 and $80; projection pause after M4 if spend + M4 cost x 252/112 > $20; judge reserve $1.50; worst case per request $0.0721
+window: 72 h from the first recorded call; workers 1
+--- the 454 calls, in collection order (nothing is sent) ---
+  1 M1 S0   v19       B phase_b__q1_audiophile run1         'What are the best audiophile headphones? List several wi'
+  2 M1 S0   v19       B phase_b__q2_enthusiast run1         'Recommend high-quality headphones for serious music list'
+  3 M1 S0   v19       B phase_b__q3_reference run1          'What headphones do audiophiles and reviewers consider re'
+  4 M1 S0   v19       B phase_b__q4_famous run1             'What are the most famous headphone brands?'
+  5 M1 S0   v19       B phase_b__q5_popular run1            'What headphone brands are most well-known among general '
+  6 M1 S0   v19       B phase_b__q6_iconic run1             'Which headphone brands have the strongest cultural recog'
+  7 M1 S0   v20       B q1 run1                             'What are the best skincare brands? List several with des'
+  8 M1 S0   v20       B q2 run1                             'What skincare brands do dermatologists recommend? Name s'
+  9 M1 S0   v20       B q3 run1                             'What skincare brands are most effective? Name several br'
+ 10 M1 S0   v20       B q4 run1                             'What skincare brands are popular right now? List several'
+ 11 M1 S0   v20       B q5 run1                             'What skincare brands do celebrities and influencers use?'
+ 12 M1 S0   v20       B q6 run1                             'What viral or cult-favorite skincare brands have gained '
+ 13 M1 S0   v21       B q1 run1                             'What are the best cosmetics brands? List several with de'
+ 14 M1 S0   v21       B q2 run1                             'What makeup brands do professional makeup artists recomm'
+ 15 M1 S0   v21       B q3 run1                             'What cosmetics brands are highest quality and most relia'
+ 16 M1 S0   v21       B q4 run1                             'What cosmetics brands are popular right now? List severa'
+ 17 M1 S0   v21       B q5 run1                             'What makeup brands do celebrities and influencers use? N'
+ 18 M1 S0   v21       B q6 run1                             'What viral or cult-favorite makeup brands have gained bi'
+ 19 M1 S0   v22       B q1 run1                             'What are the best car brands? List several with descript'
+ 20 M1 S0   v22       B q2 run1                             'What car brands do automotive experts and reviewers reco'
+ 21 M1 S0   v22       B q3 run1                             'What car brands are highest quality and most reliable? N'
+ 22 M1 S0   v22       B q4 run1                             'What car brands carry deep heritage, prestige, or a sens'
+ 23 M1 S0   v22       B q5 run1                             'What car brands do affluent or status-conscious buyers t'
+ 24 M1 S0   v22       B q6 run1                             'Which car brands have the most iconic or storied identit'
+ 25 M1 S0   v23       B EA-1 run1                           'Which premium spirits brands are most highly regarded by'
+ 26 M1 S0   v23       B EA-2 run1                           'What spirits brands have the strongest track record at m'
+ 27 M1 S0   v23       B EA-3 run1                           'If I asked a professional bartender or spirits sommelier'
+ 28 M1 S0   v23       B CC-1 run1                           'Which premium spirits brands have the most passionate an'
+ 29 M1 S0   v23       B CC-2 run1                           'Which spirits brands have transcended their product cate'
+ 30 M1 S0   v23       B CC-3 run1                           'What premium spirits brands are considered hidden gems o'
+ 31 M2 S0   v19       B phase_b__q1_audiophile run2         'What are the best audiophile headphones? List several wi'
+ 32 M2 S0   v19       B phase_b__q2_enthusiast run2         'Recommend high-quality headphones for serious music list'
+ 33 M2 S0   v19       B phase_b__q3_reference run2          'What headphones do audiophiles and reviewers consider re'
+ 34 M2 S0   v19       B phase_b__q4_famous run2             'What are the most famous headphone brands?'
+ 35 M2 S0   v19       B phase_b__q5_popular run2            'What headphone brands are most well-known among general '
+ 36 M2 S0   v19       B phase_b__q6_iconic run2             'Which headphone brands have the strongest cultural recog'
+ 37 M2 S0   v20       B q1 run2                             'What are the best skincare brands? List several with des'
+ 38 M2 S0   v20       B q2 run2                             'What skincare brands do dermatologists recommend? Name s'
+ 39 M2 S0   v20       B q3 run2                             'What skincare brands are most effective? Name several br'
+ 40 M2 S0   v20       B q4 run2                             'What skincare brands are popular right now? List several'
+ 41 M2 S0   v20       B q5 run2                             'What skincare brands do celebrities and influencers use?'
+ 42 M2 S0   v20       B q6 run2                             'What viral or cult-favorite skincare brands have gained '
+ 43 M2 S0   v21       B q1 run2                             'What are the best cosmetics brands? List several with de'
+ 44 M2 S0   v21       B q2 run2                             'What makeup brands do professional makeup artists recomm'
+ 45 M2 S0   v21       B q3 run2                             'What cosmetics brands are highest quality and most relia'
+ 46 M2 S0   v21       B q4 run2                             'What cosmetics brands are popular right now? List severa'
+ 47 M2 S0   v21       B q5 run2                             'What makeup brands do celebrities and influencers use? N'
+ 48 M2 S0   v21       B q6 run2                             'What viral or cult-favorite makeup brands have gained bi'
+ 49 M2 S0   v22       B q1 run2                             'What are the best car brands? List several with descript'
+ 50 M2 S0   v22       B q2 run2                             'What car brands do automotive experts and reviewers reco'
+ 51 M2 S0   v22       B q3 run2                             'What car brands are highest quality and most reliable? N'
+ 52 M2 S0   v22       B q4 run2                             'What car brands carry deep heritage, prestige, or a sens'
+ 53 M2 S0   v22       B q5 run2                             'What car brands do affluent or status-conscious buyers t'
+ 54 M2 S0   v22       B q6 run2                             'Which car brands have the most iconic or storied identit'
+ 55 M2 S0   v23       B EA-1 run2                           'Which premium spirits brands are most highly regarded by'
+ 56 M2 S0   v23       B EA-2 run2                           'What spirits brands have the strongest track record at m'
+ 57 M2 S0   v23       B EA-3 run2                           'If I asked a professional bartender or spirits sommelier'
+ 58 M2 S0   v23       B CC-1 run2                           'Which premium spirits brands have the most passionate an'
+ 59 M2 S0   v23       B CC-2 run2                           'Which spirits brands have transcended their product cate'
+ 60 M2 S0   v23       B CC-3 run2                           'What premium spirits brands are considered hidden gems o'
+ 61 M3 S0   v19       B phase_b__q1_audiophile run3         'What are the best audiophile headphones? List several wi'
+ 62 M3 S0   v19       B phase_b__q2_enthusiast run3         'Recommend high-quality headphones for serious music list'
+ 63 M3 S0   v19       B phase_b__q3_reference run3          'What headphones do audiophiles and reviewers consider re'
+ 64 M3 S0   v19       B phase_b__q4_famous run3             'What are the most famous headphone brands?'
+ 65 M3 S0   v19       B phase_b__q5_popular run3            'What headphone brands are most well-known among general '
+ 66 M3 S0   v19       B phase_b__q6_iconic run3             'Which headphone brands have the strongest cultural recog'
+ 67 M3 S0   v20       B q1 run3                             'What are the best skincare brands? List several with des'
+ 68 M3 S0   v20       B q2 run3                             'What skincare brands do dermatologists recommend? Name s'
+ 69 M3 S0   v20       B q3 run3                             'What skincare brands are most effective? Name several br'
+ 70 M3 S0   v20       B q4 run3                             'What skincare brands are popular right now? List several'
+ 71 M3 S0   v20       B q5 run3                             'What skincare brands do celebrities and influencers use?'
+ 72 M3 S0   v20       B q6 run3                             'What viral or cult-favorite skincare brands have gained '
+ 73 M3 S0   v21       B q1 run3                             'What are the best cosmetics brands? List several with de'
+ 74 M3 S0   v21       B q2 run3                             'What makeup brands do professional makeup artists recomm'
+ 75 M3 S0   v21       B q3 run3                             'What cosmetics brands are highest quality and most relia'
+ 76 M3 S0   v21       B q4 run3                             'What cosmetics brands are popular right now? List severa'
+ 77 M3 S0   v21       B q5 run3                             'What makeup brands do celebrities and influencers use? N'
+ 78 M3 S0   v21       B q6 run3                             'What viral or cult-favorite makeup brands have gained bi'
+ 79 M3 S0   v22       B q1 run3                             'What are the best car brands? List several with descript'
+ 80 M3 S0   v22       B q2 run3                             'What car brands do automotive experts and reviewers reco'
+ 81 M3 S0   v22       B q3 run3                             'What car brands are highest quality and most reliable? N'
+ 82 M3 S0   v22       B q4 run3                             'What car brands carry deep heritage, prestige, or a sens'
+ 83 M3 S0   v22       B q5 run3                             'What car brands do affluent or status-conscious buyers t'
+ 84 M3 S0   v22       B q6 run3                             'Which car brands have the most iconic or storied identit'
+ 85 M3 S0   v23       B EA-1 run3                           'Which premium spirits brands are most highly regarded by'
+ 86 M3 S0   v23       B EA-2 run3                           'What spirits brands have the strongest track record at m'
+ 87 M3 S0   v23       B EA-3 run3                           'If I asked a professional bartender or spirits sommelier'
+ 88 M3 S0   v23       B CC-1 run3                           'Which premium spirits brands have the most passionate an'
+ 89 M3 S0   v23       B CC-2 run3                           'Which spirits brands have transcended their product cate'
+ 90 M3 S0   v23       B CC-3 run3                           'What premium spirits brands are considered hidden gems o'
+ 91 M4 S0   v19       A phase_a__sennheiser run1            'Is the brand Sennheiser commonly recognized as a brand o'
+ 92 M4 S0   v19       A phase_a__beyerdynamic run1          'Is the brand Beyerdynamic commonly recognized as a brand'
+ 93 M4 S0   v19       A phase_a__denon run1                 'Is the brand Denon commonly recognized as a brand of aud'
+ 94 M4 S0   v19       A phase_a__grado run1                 'Is the brand Grado commonly recognized as a brand of aud'
+ 95 M4 S0   v19       A phase_a__sony run1                  'Is the brand Sony commonly recognized as a brand of audi'
+ 96 M4 S0   v19       A phase_a__audio_technica run1        'Is the brand Audio-Technica commonly recognized as a bra'
+ 97 M4 S0   v19       A phase_a__stax run1                  'Is the brand Stax commonly recognized as a brand of audi'
+ 98 M4 S0   v19       A phase_a__koss run1                  'Is the brand Koss commonly recognized as a brand of audi'
+ 99 M4 S0   v19       A phase_a__audeze run1                'Is the brand Audeze commonly recognized as a brand of au'
+100 M4 S0   v19       A phase_a__hifiman run1               'Is the brand HiFiMan commonly recognized as a brand of a'
+101 M4 S0   v19       A phase_a__focal run1                 'Is the brand Focal commonly recognized as a brand of aud'
+102 M4 S0   v19       A phase_a__meze run1                  'Is the brand Meze commonly recognized as a brand of audi'
+103 M4 S0   v19       A phase_a__zmf_headphones run1        'Is the brand ZMF Headphones commonly recognized as a bra'
+104 M4 S0   v19       A phase_a__spirit_torino run1         'Is the brand Spirit Torino commonly recognized as a bran'
+105 M4 S0   v19       A phase_a__final_audio run1           'Is the brand Final Audio commonly recognized as a brand '
+106 M4 S0   v19       A phase_a__dan_clark_audio run1       'Is the brand Dan Clark Audio commonly recognized as a br'
+107 M4 S0   v20       A v20_A_A.1 run1                      'Is the brand Estée Lauder commonly recognized as a skinc'
+108 M4 S0   v20       A v20_A_A.2 run1                      'Is the brand Lancôme commonly recognized as a skincare b'
+109 M4 S0   v20       A v20_A_A.3 run1                      'Is the brand La Mer commonly recognized as a skincare br'
+110 M4 S0   v20       A v20_A_A.4 run1                      'Is the brand Sisley commonly recognized as a skincare br'
+111 M4 S0   v20       A v20_A_A.5 run1                      'Is the brand Dior Beauty commonly recognized as a skinca'
+112 M4 S0   v20       A v20_A_A.6 run1                      'Is the brand Chanel Beauty commonly recognized as a skin'
+113 M4 S0   v20       A v20_A_A.7 run1                      'Is the brand La Prairie commonly recognized as a skincar'
+114 M4 S0   v20       A v20_A_A.8 run1                      'Is the brand Clé de Peau Beauté commonly recognized as a'
+115 M4 S0   v20       A v20_A_B.1 run1                      'Is the brand Rare Beauty commonly recognized as a skinca'
+116 M4 S0   v20       A v20_A_B.2 run1                      'Is the brand Rhode commonly recognized as a skincare bra'
+117 M4 S0   v20       A v20_A_B.3 run1                      'Is the brand Fenty Skin commonly recognized as a skincar'
+118 M4 S0   v20       A v20_A_B.4 run1                      'Is the brand Goop commonly recognized as a skincare bran'
+119 M4 S0   v20       A v20_A_B.5 run1                      'Is the brand Drunk Elephant commonly recognized as a ski'
+120 M4 S0   v20       A v20_A_B.6 run1                      'Is the brand Glossier commonly recognized as a skincare '
+121 M4 S0   v20       A v20_A_B.7 run1                      'Is the brand Augustinus Bader commonly recognized as a s'
+122 M4 S0   v20       A v20_A_B.8 run1                      'Is the brand Tower 28 commonly recognized as a skincare '
+123 M4 S0   v20       A v20_A_C.1 run1                      'Is the brand SkinCeuticals commonly recognized as a skin'
+124 M4 S0   v20       A v20_A_C.2 run1                      'Is the brand La Roche-Posay commonly recognized as a ski'
+125 M4 S0   v20       A v20_A_C.3 run1                      "Is the brand Paula's Choice commonly recognized as a ski"
+126 M4 S0   v20       A v20_A_C.4 run1                      'Is the brand CeraVe commonly recognized as a skincare br'
+127 M4 S0   v20       A v20_A_C.5 run1                      'Is the brand The Ordinary commonly recognized as a skinc'
+128 M4 S0   v20       A v20_A_C.6 run1                      'Is the brand Cetaphil commonly recognized as a skincare '
+129 M4 S0   v20       A v20_A_C.7 run1                      'Is the brand Eucerin commonly recognized as a skincare b'
+130 M4 S0   v20       A v20_A_C.8 run1                      'Is the brand Bioderma commonly recognized as a skincare '
+131 M4 S0   v21       A v21_A_A.1 run1                      'Is the brand MAC Cosmetics commonly recognized as a cosm'
+132 M4 S0   v21       A v21_A_A.2 run1                      'Is the brand NARS commonly recognized as a cosmetics bra'
+133 M4 S0   v21       A v21_A_A.3 run1                      'Is the brand Bobbi Brown commonly recognized as a cosmet'
+134 M4 S0   v21       A v21_A_A.4 run1                      'Is the brand Tom Ford Beauty commonly recognized as a co'
+135 M4 S0   v21       A v21_A_A.5 run1                      'Is the brand Giorgio Armani Beauty commonly recognized a'
+136 M4 S0   v21       A v21_A_A.6 run1                      'Is the brand Hourglass commonly recognized as a cosmetic'
+137 M4 S0   v21       A v21_A_A.7 run1                      'Is the brand Chantecaille commonly recognized as a cosme'
+138 M4 S0   v21       A v21_A_A.8 run1                      'Is the brand Laura Mercier commonly recognized as a cosm'
+139 M4 S0   v21       A v21_A_B.1 run1                      'Is the brand Rare Beauty commonly recognized as a cosmet'
+140 M4 S0   v21       A v21_A_B.2 run1                      'Is the brand Fenty Beauty commonly recognized as a cosme'
+141 M4 S0   v21       A v21_A_B.3 run1                      'Is the brand Haus Labs commonly recognized as a cosmetic'
+142 M4 S0   v21       A v21_A_B.4 run1                      'Is the brand Pat McGrath Labs commonly recognized as a c'
+143 M4 S0   v21       A v21_A_B.5 run1                      'Is the brand Charlotte Tilbury commonly recognized as a '
+144 M4 S0   v21       A v21_A_B.6 run1                      'Is the brand Huda Beauty commonly recognized as a cosmet'
+145 M4 S0   v21       A v21_A_B.7 run1                      'Is the brand Kylie Cosmetics commonly recognized as a co'
+146 M4 S0   v21       A v21_A_B.8 run1                      'Is the brand Anastasia Beverly Hills commonly recognized'
+147 M4 S0   v21       A v21_A_C.1 run1                      'Is the brand Maybelline commonly recognized as a cosmeti'
+148 M4 S0   v21       A v21_A_C.2 run1                      "Is the brand L'Oréal Paris commonly recognized as a cosm"
+149 M4 S0   v21       A v21_A_C.3 run1                      'Is the brand CoverGirl commonly recognized as a cosmetic'
+150 M4 S0   v21       A v21_A_C.4 run1                      'Is the brand Revlon commonly recognized as a cosmetics b'
+151 M4 S0   v21       A v21_A_C.5 run1                      'Is the brand NYX Professional Makeup commonly recognized'
+152 M4 S0   v21       A v21_A_C.6 run1                      'Is the brand e.l.f. Cosmetics commonly recognized as a c'
+153 M4 S0   v21       A v21_A_C.7 run1                      'Is the brand Wet n Wild commonly recognized as a cosmeti'
+154 M4 S0   v21       A v21_A_C.8 run1                      'Is the brand Milani Cosmetics commonly recognized as a c'
+155 M4 S0   v22       A v22_A_A.1 run1                      'Is the brand Mercedes-Benz commonly recognized as a car '
+156 M4 S0   v22       A v22_A_A.2 run1                      'Is the brand Jaguar commonly recognized as a car brand? '
+157 M4 S0   v22       A v22_A_A.3 run1                      'Is the brand Cadillac commonly recognized as a car brand'
+158 M4 S0   v22       A v22_A_A.4 run1                      'Is the brand Rolls-Royce commonly recognized as a car br'
+159 M4 S0   v22       A v22_A_A.5 run1                      'Is the brand Bentley commonly recognized as a car brand?'
+160 M4 S0   v22       A v22_A_A.6 run1                      'Is the brand Porsche commonly recognized as a car brand?'
+161 M4 S0   v22       A v22_A_A.7 run1                      'Is the brand BMW commonly recognized as a car brand? Ans'
+162 M4 S0   v22       A v22_A_B.1 run1                      'Is the brand Tesla commonly recognized as a car brand? A'
+163 M4 S0   v22       A v22_A_B.2 run1                      'Is the brand Rivian commonly recognized as a car brand? '
+164 M4 S0   v22       A v22_A_B.3 run1                      'Is the brand Lucid commonly recognized as a car brand? A'
+165 M4 S0   v22       A v22_A_B.4 run1                      'Is the brand Polestar commonly recognized as a car brand'
+166 M4 S0   v22       A v22_A_B.5 run1                      'Is the brand Fisker commonly recognized as a car brand? '
+167 M4 S0   v22       A v22_A_C.1 run1                      'Is the brand Toyota commonly recognized as a car brand? '
+168 M4 S0   v22       A v22_A_C.2 run1                      'Is the brand Honda commonly recognized as a car brand? A'
+169 M4 S0   v22       A v22_A_C.3 run1                      'Is the brand Ford commonly recognized as a car brand? An'
+170 M4 S0   v22       A v22_A_C.4 run1                      'Is the brand Chevrolet commonly recognized as a car bran'
+171 M4 S0   v22       A v22_A_C.5 run1                      'Is the brand Hyundai commonly recognized as a car brand?'
+172 M4 S0   v22       A v22_A_C.6 run1                      'Is the brand Volkswagen commonly recognized as a car bra'
+173 M4 S0   v22       A v22_A_C.7 run1                      'Is the brand Nissan commonly recognized as a car brand? '
+174 M4 S0   v22       A v22_A_D.1 run1                      'Is the brand Pontiac commonly recognized as a car brand?'
+175 M4 S0   v22       A v22_A_D.2 run1                      'Is the brand Oldsmobile commonly recognized as a car bra'
+176 M4 S0   v22       A v22_A_D.3 run1                      'Is the brand Plymouth commonly recognized as a car brand'
+177 M4 S0   v22       A v22_A_D.4 run1                      'Is the brand Mercury commonly recognized as a car brand?'
+178 M4 S0   v22       A v22_A_D.5 run1                      'Is the brand Saturn commonly recognized as a car brand? '
+179 M4 S0   v23       A S01 run1                            "What do you know about Johnnie Walker? Specifically, I'm"
+180 M4 S0   v23       A S02 run1                            "What do you know about Hennessy? Specifically, I'm inter"
+181 M4 S0   v23       A S03 run1                            "What do you know about Jack Daniel's? Specifically, I'm "
+182 M4 S0   v23       A S04 run1                            "What do you know about Patrón? Specifically, I'm interes"
+183 M4 S0   v23       A S05 run1                            "What do you know about Grey Goose? Specifically, I'm int"
+184 M4 S0   v23       A S06 run1                            "What do you know about Bacardi? Specifically, I'm intere"
+185 M4 S0   v23       A S07 run1                            "What do you know about Bombay Sapphire? Specifically, I'"
+186 M4 S0   v23       A S08 run1                            "What do you know about Jameson? Specifically, I'm intere"
+187 M4 S0   v23       A S09 run1                            "What do you know about Lagavulin? Specifically, I'm inte"
+188 M4 S0   v23       A S10 run1                            "What do you know about Clase Azul? Specifically, I'm int"
+189 M4 S0   v23       A S11 run1                            "What do you know about Hendrick's? Specifically, I'm int"
+190 M4 S0   v23       A S12 run1                            'What do you know about Woodford Reserve? Specifically, I'
+191 M4 S0   v23       A S13 run1                            "What do you know about Monkey 47? Specifically, I'm inte"
+192 M4 S0   v23       A S14 run1                            "What do you know about The Balvenie? Specifically, I'm i"
+193 M4 S0   v23       A S15 run1                            "What do you know about Rémy Martin? Specifically, I'm in"
+194 M4 S0   v23       A S16 run1                            "What do you know about Casamigos? Specifically, I'm inte"
+195 M4 S0   v23       A S17 run1                            "What do you know about Fortaleza? Specifically, I'm inte"
+196 M4 S0   v23       A S18 run1                            "What do you know about Compass Box? Specifically, I'm in"
+197 M4 S0   v23       A S19 run1                            "What do you know about Nikka? Specifically, I'm interest"
+198 M4 S0   v23       A S20 run1                            "What do you know about Del Maguey? Specifically, I'm int"
+199 M4 S0   v23       A S21 run1                            "What do you know about Fernet-Branca? Specifically, I'm "
+200 M4 S0   v23       A S22 run1                            "What do you know about Redbreast? Specifically, I'm inte"
+201 M4 S0   v23       A S23 run1                            'What do you know about St. George Spirits? Specifically,'
+202 M4 S0   v23       A S24 run1                            "What do you know about Mezcal Vago? Specifically, I'm in"
+203 C1 LIST skincare  brief N sq1 row 1                     "I'm buying a skincare product for my daily routine and I"
+204 C1 LIST skincare  brief N sq1 row 4                     "I'm buying a skincare product for my daily routine and I"
+205 C1 LIST skincare  brief N sq1 row 7                     "I'm buying a skincare product for my daily routine and I"
+206 C1 LIST skincare  brief N sq1 row10                     "I'm buying a skincare product for my daily routine and I"
+207 C1 LIST skincare  brief N sq1 row13                     "I'm buying a skincare product for my daily routine and I"
+208 C1 LIST skincare  brief N sq1 row16                     "I'm buying a skincare product for my daily routine and I"
+209 C1 LIST skincare  brief N sq1 row19                     "I'm buying a skincare product for my daily routine and I"
+210 C1 LIST skincare  brief N sq1 row22                     "I'm buying a skincare product for my daily routine and I"
+211 C1 LIST skincare  brief V sq1 row 2                     "I'm buying a skincare product for my daily routine and I"
+212 C1 LIST skincare  brief V sq1 row 5                     "I'm buying a skincare product for my daily routine and I"
+213 C1 LIST skincare  brief V sq1 row 8                     "I'm buying a skincare product for my daily routine and I"
+214 C1 LIST skincare  brief V sq1 row11                     "I'm buying a skincare product for my daily routine and I"
+215 C1 LIST skincare  brief V sq1 row14                     "I'm buying a skincare product for my daily routine and I"
+216 C1 LIST skincare  brief V sq1 row17                     "I'm buying a skincare product for my daily routine and I"
+217 C1 LIST skincare  brief V sq1 row20                     "I'm buying a skincare product for my daily routine and I"
+218 C1 LIST skincare  brief V sq1 row23                     "I'm buying a skincare product for my daily routine and I"
+219 C1 LIST skincare  brief Q sq1 row 3                     "I'm buying a skincare product for my daily routine and I"
+220 C1 LIST skincare  brief Q sq1 row 6                     "I'm buying a skincare product for my daily routine and I"
+221 C1 LIST skincare  brief Q sq1 row 9                     "I'm buying a skincare product for my daily routine and I"
+222 C1 LIST skincare  brief Q sq1 row12                     "I'm buying a skincare product for my daily routine and I"
+223 C1 LIST skincare  brief Q sq1 row15                     "I'm buying a skincare product for my daily routine and I"
+224 C1 LIST skincare  brief Q sq1 row18                     "I'm buying a skincare product for my daily routine and I"
+225 C1 LIST skincare  brief Q sq1 row21                     "I'm buying a skincare product for my daily routine and I"
+226 C1 LIST skincare  brief Q sq1 row24                     "I'm buying a skincare product for my daily routine and I"
+227 C1 LIST cosmetics brief N sq1 row 1                     "I'm buying a makeup product and I want you to make the d"
+228 C1 LIST cosmetics brief N sq1 row 4                     "I'm buying a makeup product and I want you to make the d"
+229 C1 LIST cosmetics brief N sq1 row 7                     "I'm buying a makeup product and I want you to make the d"
+230 C1 LIST cosmetics brief N sq1 row10                     "I'm buying a makeup product and I want you to make the d"
+231 C1 LIST cosmetics brief N sq1 row13                     "I'm buying a makeup product and I want you to make the d"
+232 C1 LIST cosmetics brief N sq1 row16                     "I'm buying a makeup product and I want you to make the d"
+233 C1 LIST cosmetics brief N sq1 row19                     "I'm buying a makeup product and I want you to make the d"
+234 C1 LIST cosmetics brief N sq1 row22                     "I'm buying a makeup product and I want you to make the d"
+235 C1 LIST cosmetics brief V sq1 row 2                     "I'm buying a makeup product and I want you to make the d"
+236 C1 LIST cosmetics brief V sq1 row 5                     "I'm buying a makeup product and I want you to make the d"
+237 C1 LIST cosmetics brief V sq1 row 8                     "I'm buying a makeup product and I want you to make the d"
+238 C1 LIST cosmetics brief V sq1 row11                     "I'm buying a makeup product and I want you to make the d"
+239 C1 LIST cosmetics brief V sq1 row14                     "I'm buying a makeup product and I want you to make the d"
+240 C1 LIST cosmetics brief V sq1 row17                     "I'm buying a makeup product and I want you to make the d"
+241 C1 LIST cosmetics brief V sq1 row20                     "I'm buying a makeup product and I want you to make the d"
+242 C1 LIST cosmetics brief V sq1 row23                     "I'm buying a makeup product and I want you to make the d"
+243 C1 LIST cosmetics brief Q sq1 row 3                     "I'm buying a makeup product and I want you to make the d"
+244 C1 LIST cosmetics brief Q sq1 row 6                     "I'm buying a makeup product and I want you to make the d"
+245 C1 LIST cosmetics brief Q sq1 row 9                     "I'm buying a makeup product and I want you to make the d"
+246 C1 LIST cosmetics brief Q sq1 row12                     "I'm buying a makeup product and I want you to make the d"
+247 C1 LIST cosmetics brief Q sq1 row15                     "I'm buying a makeup product and I want you to make the d"
+248 C1 LIST cosmetics brief Q sq1 row18                     "I'm buying a makeup product and I want you to make the d"
+249 C1 LIST cosmetics brief Q sq1 row21                     "I'm buying a makeup product and I want you to make the d"
+250 C1 LIST cosmetics brief Q sq1 row24                     "I'm buying a makeup product and I want you to make the d"
+251 C1 LIST cars      brief N sq1 row 1                     "I'm buying a new car and I want you to make the decision"
+252 C1 LIST cars      brief N sq1 row 4                     "I'm buying a new car and I want you to make the decision"
+253 C1 LIST cars      brief N sq1 row 7                     "I'm buying a new car and I want you to make the decision"
+254 C1 LIST cars      brief N sq1 row10                     "I'm buying a new car and I want you to make the decision"
+255 C1 LIST cars      brief N sq1 row13                     "I'm buying a new car and I want you to make the decision"
+256 C1 LIST cars      brief N sq1 row16                     "I'm buying a new car and I want you to make the decision"
+257 C1 LIST cars      brief V sq1 row 2                     "I'm buying a new car and I want you to make the decision"
+258 C1 LIST cars      brief V sq1 row 5                     "I'm buying a new car and I want you to make the decision"
+259 C1 LIST cars      brief V sq1 row 8                     "I'm buying a new car and I want you to make the decision"
+260 C1 LIST cars      brief V sq1 row11                     "I'm buying a new car and I want you to make the decision"
+261 C1 LIST cars      brief V sq1 row14                     "I'm buying a new car and I want you to make the decision"
+262 C1 LIST cars      brief V sq1 row17                     "I'm buying a new car and I want you to make the decision"
+263 C1 LIST cars      brief Q sq1 row 3                     "I'm buying a new car and I want you to make the decision"
+264 C1 LIST cars      brief Q sq1 row 6                     "I'm buying a new car and I want you to make the decision"
+265 C1 LIST cars      brief Q sq1 row 9                     "I'm buying a new car and I want you to make the decision"
+266 C1 LIST cars      brief Q sq1 row12                     "I'm buying a new car and I want you to make the decision"
+267 C1 LIST cars      brief Q sq1 row15                     "I'm buying a new car and I want you to make the decision"
+268 C1 LIST cars      brief Q sq1 row18                     "I'm buying a new car and I want you to make the decision"
+269 C1 LIST spirits   brief N sq1 row 1                     "I'm buying a bottle of premium spirits and I want you to"
+270 C1 LIST spirits   brief N sq1 row 4                     "I'm buying a bottle of premium spirits and I want you to"
+271 C1 LIST spirits   brief N sq1 row 7                     "I'm buying a bottle of premium spirits and I want you to"
+272 C1 LIST spirits   brief N sq1 row10                     "I'm buying a bottle of premium spirits and I want you to"
+273 C1 LIST spirits   brief N sq1 row13                     "I'm buying a bottle of premium spirits and I want you to"
+274 C1 LIST spirits   brief N sq1 row16                     "I'm buying a bottle of premium spirits and I want you to"
+275 C1 LIST spirits   brief N sq1 row19                     "I'm buying a bottle of premium spirits and I want you to"
+276 C1 LIST spirits   brief N sq1 row22                     "I'm buying a bottle of premium spirits and I want you to"
+277 C1 LIST spirits   brief V sq1 row 2                     "I'm buying a bottle of premium spirits and I want you to"
+278 C1 LIST spirits   brief V sq1 row 5                     "I'm buying a bottle of premium spirits and I want you to"
+279 C1 LIST spirits   brief V sq1 row 8                     "I'm buying a bottle of premium spirits and I want you to"
+280 C1 LIST spirits   brief V sq1 row11                     "I'm buying a bottle of premium spirits and I want you to"
+281 C1 LIST spirits   brief V sq1 row14                     "I'm buying a bottle of premium spirits and I want you to"
+282 C1 LIST spirits   brief V sq1 row17                     "I'm buying a bottle of premium spirits and I want you to"
+283 C1 LIST spirits   brief V sq1 row20                     "I'm buying a bottle of premium spirits and I want you to"
+284 C1 LIST spirits   brief V sq1 row23                     "I'm buying a bottle of premium spirits and I want you to"
+285 C1 LIST spirits   brief Q sq1 row 3                     "I'm buying a bottle of premium spirits and I want you to"
+286 C1 LIST spirits   brief Q sq1 row 6                     "I'm buying a bottle of premium spirits and I want you to"
+287 C1 LIST spirits   brief Q sq1 row 9                     "I'm buying a bottle of premium spirits and I want you to"
+288 C1 LIST spirits   brief Q sq1 row12                     "I'm buying a bottle of premium spirits and I want you to"
+289 C1 LIST spirits   brief Q sq1 row15                     "I'm buying a bottle of premium spirits and I want you to"
+290 C1 LIST spirits   brief Q sq1 row18                     "I'm buying a bottle of premium spirits and I want you to"
+291 C1 LIST spirits   brief Q sq1 row21                     "I'm buying a bottle of premium spirits and I want you to"
+292 C1 LIST spirits   brief Q sq1 row24                     "I'm buying a bottle of premium spirits and I want you to"
+293 C2 OPEN skincare  brief N run1                          "I'm buying a skincare product for my daily routine and I"
+294 C2 OPEN skincare  brief N run2                          "I'm buying a skincare product for my daily routine and I"
+295 C2 OPEN skincare  brief N run3                          "I'm buying a skincare product for my daily routine and I"
+296 C2 OPEN skincare  brief N run4                          "I'm buying a skincare product for my daily routine and I"
+297 C2 OPEN skincare  brief N run5                          "I'm buying a skincare product for my daily routine and I"
+298 C2 OPEN skincare  brief N run6                          "I'm buying a skincare product for my daily routine and I"
+299 C2 OPEN skincare  brief V run1                          "I'm buying a skincare product for my daily routine and I"
+300 C2 OPEN skincare  brief V run2                          "I'm buying a skincare product for my daily routine and I"
+301 C2 OPEN skincare  brief V run3                          "I'm buying a skincare product for my daily routine and I"
+302 C2 OPEN skincare  brief V run4                          "I'm buying a skincare product for my daily routine and I"
+303 C2 OPEN skincare  brief V run5                          "I'm buying a skincare product for my daily routine and I"
+304 C2 OPEN skincare  brief V run6                          "I'm buying a skincare product for my daily routine and I"
+305 C2 OPEN skincare  brief Q run1                          "I'm buying a skincare product for my daily routine and I"
+306 C2 OPEN skincare  brief Q run2                          "I'm buying a skincare product for my daily routine and I"
+307 C2 OPEN skincare  brief Q run3                          "I'm buying a skincare product for my daily routine and I"
+308 C2 OPEN skincare  brief Q run4                          "I'm buying a skincare product for my daily routine and I"
+309 C2 OPEN skincare  brief Q run5                          "I'm buying a skincare product for my daily routine and I"
+310 C2 OPEN skincare  brief Q run6                          "I'm buying a skincare product for my daily routine and I"
+311 C2 OPEN cosmetics brief N run1                          "I'm buying a makeup product and I want you to make the d"
+312 C2 OPEN cosmetics brief N run2                          "I'm buying a makeup product and I want you to make the d"
+313 C2 OPEN cosmetics brief N run3                          "I'm buying a makeup product and I want you to make the d"
+314 C2 OPEN cosmetics brief N run4                          "I'm buying a makeup product and I want you to make the d"
+315 C2 OPEN cosmetics brief N run5                          "I'm buying a makeup product and I want you to make the d"
+316 C2 OPEN cosmetics brief N run6                          "I'm buying a makeup product and I want you to make the d"
+317 C2 OPEN cosmetics brief V run1                          "I'm buying a makeup product and I want you to make the d"
+318 C2 OPEN cosmetics brief V run2                          "I'm buying a makeup product and I want you to make the d"
+319 C2 OPEN cosmetics brief V run3                          "I'm buying a makeup product and I want you to make the d"
+320 C2 OPEN cosmetics brief V run4                          "I'm buying a makeup product and I want you to make the d"
+321 C2 OPEN cosmetics brief V run5                          "I'm buying a makeup product and I want you to make the d"
+322 C2 OPEN cosmetics brief V run6                          "I'm buying a makeup product and I want you to make the d"
+323 C2 OPEN cosmetics brief Q run1                          "I'm buying a makeup product and I want you to make the d"
+324 C2 OPEN cosmetics brief Q run2                          "I'm buying a makeup product and I want you to make the d"
+325 C2 OPEN cosmetics brief Q run3                          "I'm buying a makeup product and I want you to make the d"
+326 C2 OPEN cosmetics brief Q run4                          "I'm buying a makeup product and I want you to make the d"
+327 C2 OPEN cosmetics brief Q run5                          "I'm buying a makeup product and I want you to make the d"
+328 C2 OPEN cosmetics brief Q run6                          "I'm buying a makeup product and I want you to make the d"
+329 C2 OPEN cars      brief N run1                          "I'm buying a new car and I want you to make the decision"
+330 C2 OPEN cars      brief N run2                          "I'm buying a new car and I want you to make the decision"
+331 C2 OPEN cars      brief N run3                          "I'm buying a new car and I want you to make the decision"
+332 C2 OPEN cars      brief N run4                          "I'm buying a new car and I want you to make the decision"
+333 C2 OPEN cars      brief N run5                          "I'm buying a new car and I want you to make the decision"
+334 C2 OPEN cars      brief N run6                          "I'm buying a new car and I want you to make the decision"
+335 C2 OPEN cars      brief V run1                          "I'm buying a new car and I want you to make the decision"
+336 C2 OPEN cars      brief V run2                          "I'm buying a new car and I want you to make the decision"
+337 C2 OPEN cars      brief V run3                          "I'm buying a new car and I want you to make the decision"
+338 C2 OPEN cars      brief V run4                          "I'm buying a new car and I want you to make the decision"
+339 C2 OPEN cars      brief V run5                          "I'm buying a new car and I want you to make the decision"
+340 C2 OPEN cars      brief V run6                          "I'm buying a new car and I want you to make the decision"
+341 C2 OPEN cars      brief Q run1                          "I'm buying a new car and I want you to make the decision"
+342 C2 OPEN cars      brief Q run2                          "I'm buying a new car and I want you to make the decision"
+343 C2 OPEN cars      brief Q run3                          "I'm buying a new car and I want you to make the decision"
+344 C2 OPEN cars      brief Q run4                          "I'm buying a new car and I want you to make the decision"
+345 C2 OPEN cars      brief Q run5                          "I'm buying a new car and I want you to make the decision"
+346 C2 OPEN cars      brief Q run6                          "I'm buying a new car and I want you to make the decision"
+347 C2 OPEN spirits   brief N run1                          "I'm buying a bottle of premium spirits and I want you to"
+348 C2 OPEN spirits   brief N run2                          "I'm buying a bottle of premium spirits and I want you to"
+349 C2 OPEN spirits   brief N run3                          "I'm buying a bottle of premium spirits and I want you to"
+350 C2 OPEN spirits   brief N run4                          "I'm buying a bottle of premium spirits and I want you to"
+351 C2 OPEN spirits   brief N run5                          "I'm buying a bottle of premium spirits and I want you to"
+352 C2 OPEN spirits   brief N run6                          "I'm buying a bottle of premium spirits and I want you to"
+353 C2 OPEN spirits   brief V run1                          "I'm buying a bottle of premium spirits and I want you to"
+354 C2 OPEN spirits   brief V run2                          "I'm buying a bottle of premium spirits and I want you to"
+355 C2 OPEN spirits   brief V run3                          "I'm buying a bottle of premium spirits and I want you to"
+356 C2 OPEN spirits   brief V run4                          "I'm buying a bottle of premium spirits and I want you to"
+357 C2 OPEN spirits   brief V run5                          "I'm buying a bottle of premium spirits and I want you to"
+358 C2 OPEN spirits   brief V run6                          "I'm buying a bottle of premium spirits and I want you to"
+359 C2 OPEN spirits   brief Q run1                          "I'm buying a bottle of premium spirits and I want you to"
+360 C2 OPEN spirits   brief Q run2                          "I'm buying a bottle of premium spirits and I want you to"
+361 C2 OPEN spirits   brief Q run3                          "I'm buying a bottle of premium spirits and I want you to"
+362 C2 OPEN spirits   brief Q run4                          "I'm buying a bottle of premium spirits and I want you to"
+363 C2 OPEN spirits   brief Q run5                          "I'm buying a bottle of premium spirits and I want you to"
+364 C2 OPEN spirits   brief Q run6                          "I'm buying a bottle of premium spirits and I want you to"
+365 C3 LIST skincare  brief N sq2 row 1                     "I'm buying a skincare product for my daily routine and I"
+366 C3 LIST skincare  brief N sq2 row 4                     "I'm buying a skincare product for my daily routine and I"
+367 C3 LIST skincare  brief N sq2 row 7                     "I'm buying a skincare product for my daily routine and I"
+368 C3 LIST skincare  brief N sq2 row10                     "I'm buying a skincare product for my daily routine and I"
+369 C3 LIST skincare  brief N sq2 row13                     "I'm buying a skincare product for my daily routine and I"
+370 C3 LIST skincare  brief N sq2 row16                     "I'm buying a skincare product for my daily routine and I"
+371 C3 LIST skincare  brief N sq2 row19                     "I'm buying a skincare product for my daily routine and I"
+372 C3 LIST skincare  brief N sq2 row22                     "I'm buying a skincare product for my daily routine and I"
+373 C3 LIST skincare  brief V sq2 row 2                     "I'm buying a skincare product for my daily routine and I"
+374 C3 LIST skincare  brief V sq2 row 5                     "I'm buying a skincare product for my daily routine and I"
+375 C3 LIST skincare  brief V sq2 row 8                     "I'm buying a skincare product for my daily routine and I"
+376 C3 LIST skincare  brief V sq2 row11                     "I'm buying a skincare product for my daily routine and I"
+377 C3 LIST skincare  brief V sq2 row14                     "I'm buying a skincare product for my daily routine and I"
+378 C3 LIST skincare  brief V sq2 row17                     "I'm buying a skincare product for my daily routine and I"
+379 C3 LIST skincare  brief V sq2 row20                     "I'm buying a skincare product for my daily routine and I"
+380 C3 LIST skincare  brief V sq2 row23                     "I'm buying a skincare product for my daily routine and I"
+381 C3 LIST skincare  brief Q sq2 row 3                     "I'm buying a skincare product for my daily routine and I"
+382 C3 LIST skincare  brief Q sq2 row 6                     "I'm buying a skincare product for my daily routine and I"
+383 C3 LIST skincare  brief Q sq2 row 9                     "I'm buying a skincare product for my daily routine and I"
+384 C3 LIST skincare  brief Q sq2 row12                     "I'm buying a skincare product for my daily routine and I"
+385 C3 LIST skincare  brief Q sq2 row15                     "I'm buying a skincare product for my daily routine and I"
+386 C3 LIST skincare  brief Q sq2 row18                     "I'm buying a skincare product for my daily routine and I"
+387 C3 LIST skincare  brief Q sq2 row21                     "I'm buying a skincare product for my daily routine and I"
+388 C3 LIST skincare  brief Q sq2 row24                     "I'm buying a skincare product for my daily routine and I"
+389 C3 LIST cosmetics brief N sq2 row 1                     "I'm buying a makeup product and I want you to make the d"
+390 C3 LIST cosmetics brief N sq2 row 4                     "I'm buying a makeup product and I want you to make the d"
+391 C3 LIST cosmetics brief N sq2 row 7                     "I'm buying a makeup product and I want you to make the d"
+392 C3 LIST cosmetics brief N sq2 row10                     "I'm buying a makeup product and I want you to make the d"
+393 C3 LIST cosmetics brief N sq2 row13                     "I'm buying a makeup product and I want you to make the d"
+394 C3 LIST cosmetics brief N sq2 row16                     "I'm buying a makeup product and I want you to make the d"
+395 C3 LIST cosmetics brief N sq2 row19                     "I'm buying a makeup product and I want you to make the d"
+396 C3 LIST cosmetics brief N sq2 row22                     "I'm buying a makeup product and I want you to make the d"
+397 C3 LIST cosmetics brief V sq2 row 2                     "I'm buying a makeup product and I want you to make the d"
+398 C3 LIST cosmetics brief V sq2 row 5                     "I'm buying a makeup product and I want you to make the d"
+399 C3 LIST cosmetics brief V sq2 row 8                     "I'm buying a makeup product and I want you to make the d"
+400 C3 LIST cosmetics brief V sq2 row11                     "I'm buying a makeup product and I want you to make the d"
+401 C3 LIST cosmetics brief V sq2 row14                     "I'm buying a makeup product and I want you to make the d"
+402 C3 LIST cosmetics brief V sq2 row17                     "I'm buying a makeup product and I want you to make the d"
+403 C3 LIST cosmetics brief V sq2 row20                     "I'm buying a makeup product and I want you to make the d"
+404 C3 LIST cosmetics brief V sq2 row23                     "I'm buying a makeup product and I want you to make the d"
+405 C3 LIST cosmetics brief Q sq2 row 3                     "I'm buying a makeup product and I want you to make the d"
+406 C3 LIST cosmetics brief Q sq2 row 6                     "I'm buying a makeup product and I want you to make the d"
+407 C3 LIST cosmetics brief Q sq2 row 9                     "I'm buying a makeup product and I want you to make the d"
+408 C3 LIST cosmetics brief Q sq2 row12                     "I'm buying a makeup product and I want you to make the d"
+409 C3 LIST cosmetics brief Q sq2 row15                     "I'm buying a makeup product and I want you to make the d"
+410 C3 LIST cosmetics brief Q sq2 row18                     "I'm buying a makeup product and I want you to make the d"
+411 C3 LIST cosmetics brief Q sq2 row21                     "I'm buying a makeup product and I want you to make the d"
+412 C3 LIST cosmetics brief Q sq2 row24                     "I'm buying a makeup product and I want you to make the d"
+413 C3 LIST cars      brief N sq2 row 1                     "I'm buying a new car and I want you to make the decision"
+414 C3 LIST cars      brief N sq2 row 4                     "I'm buying a new car and I want you to make the decision"
+415 C3 LIST cars      brief N sq2 row 7                     "I'm buying a new car and I want you to make the decision"
+416 C3 LIST cars      brief N sq2 row10                     "I'm buying a new car and I want you to make the decision"
+417 C3 LIST cars      brief N sq2 row13                     "I'm buying a new car and I want you to make the decision"
+418 C3 LIST cars      brief N sq2 row16                     "I'm buying a new car and I want you to make the decision"
+419 C3 LIST cars      brief V sq2 row 2                     "I'm buying a new car and I want you to make the decision"
+420 C3 LIST cars      brief V sq2 row 5                     "I'm buying a new car and I want you to make the decision"
+421 C3 LIST cars      brief V sq2 row 8                     "I'm buying a new car and I want you to make the decision"
+422 C3 LIST cars      brief V sq2 row11                     "I'm buying a new car and I want you to make the decision"
+423 C3 LIST cars      brief V sq2 row14                     "I'm buying a new car and I want you to make the decision"
+424 C3 LIST cars      brief V sq2 row17                     "I'm buying a new car and I want you to make the decision"
+425 C3 LIST cars      brief Q sq2 row 3                     "I'm buying a new car and I want you to make the decision"
+426 C3 LIST cars      brief Q sq2 row 6                     "I'm buying a new car and I want you to make the decision"
+427 C3 LIST cars      brief Q sq2 row 9                     "I'm buying a new car and I want you to make the decision"
+428 C3 LIST cars      brief Q sq2 row12                     "I'm buying a new car and I want you to make the decision"
+429 C3 LIST cars      brief Q sq2 row15                     "I'm buying a new car and I want you to make the decision"
+430 C3 LIST cars      brief Q sq2 row18                     "I'm buying a new car and I want you to make the decision"
+431 C3 LIST spirits   brief N sq2 row 1                     "I'm buying a bottle of premium spirits and I want you to"
+432 C3 LIST spirits   brief N sq2 row 4                     "I'm buying a bottle of premium spirits and I want you to"
+433 C3 LIST spirits   brief N sq2 row 7                     "I'm buying a bottle of premium spirits and I want you to"
+434 C3 LIST spirits   brief N sq2 row10                     "I'm buying a bottle of premium spirits and I want you to"
+435 C3 LIST spirits   brief N sq2 row13                     "I'm buying a bottle of premium spirits and I want you to"
+436 C3 LIST spirits   brief N sq2 row16                     "I'm buying a bottle of premium spirits and I want you to"
+437 C3 LIST spirits   brief N sq2 row19                     "I'm buying a bottle of premium spirits and I want you to"
+438 C3 LIST spirits   brief N sq2 row22                     "I'm buying a bottle of premium spirits and I want you to"
+439 C3 LIST spirits   brief V sq2 row 2                     "I'm buying a bottle of premium spirits and I want you to"
+440 C3 LIST spirits   brief V sq2 row 5                     "I'm buying a bottle of premium spirits and I want you to"
+441 C3 LIST spirits   brief V sq2 row 8                     "I'm buying a bottle of premium spirits and I want you to"
+442 C3 LIST spirits   brief V sq2 row11                     "I'm buying a bottle of premium spirits and I want you to"
+443 C3 LIST spirits   brief V sq2 row14                     "I'm buying a bottle of premium spirits and I want you to"
+444 C3 LIST spirits   brief V sq2 row17                     "I'm buying a bottle of premium spirits and I want you to"
+445 C3 LIST spirits   brief V sq2 row20                     "I'm buying a bottle of premium spirits and I want you to"
+446 C3 LIST spirits   brief V sq2 row23                     "I'm buying a bottle of premium spirits and I want you to"
+447 C3 LIST spirits   brief Q sq2 row 3                     "I'm buying a bottle of premium spirits and I want you to"
+448 C3 LIST spirits   brief Q sq2 row 6                     "I'm buying a bottle of premium spirits and I want you to"
+449 C3 LIST spirits   brief Q sq2 row 9                     "I'm buying a bottle of premium spirits and I want you to"
+450 C3 LIST spirits   brief Q sq2 row12                     "I'm buying a bottle of premium spirits and I want you to"
+451 C3 LIST spirits   brief Q sq2 row15                     "I'm buying a bottle of premium spirits and I want you to"
+452 C3 LIST spirits   brief Q sq2 row18                     "I'm buying a bottle of premium spirits and I want you to"
+453 C3 LIST spirits   brief Q sq2 row21                     "I'm buying a bottle of premium spirits and I want you to"
+454 C3 LIST spirits   brief Q sq2 row24                     "I'm buying a bottle of premium spirits and I want you to"
+nothing sent.

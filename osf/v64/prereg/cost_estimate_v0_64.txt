@@ -1,0 +1,6 @@
+M1-M3 Phase B S0       90 calls  central   0.44  high   1.36  stress   4.07
+M4 Phase A S0         112 calls  central   0.37  high   2.23  stress   6.66
+C1+C3 LIST            180 calls  central   0.32  high   0.97  stress   2.74
+C2 OPEN                72 calls  central   0.10  high   0.29  stress   0.85
+Muse Spark calls      454 calls  central   1.23  high   4.85  stress  14.32
+reproduces the draft table (every block and the totals 1.23 / 4.85 / 14.32): True; total differences {'central': 0.0, 'high': 0.0, 'stress': 0.0}

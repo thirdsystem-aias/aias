@@ -1,0 +1,16 @@
+AIAS v0.64: Meta developer pages recorded (public GET, no key). Provenance only. Raw copies are kept in a private folder and are not deposited.
+name | URL | UTC time of request | HTTP status | bytes | SHA-256 | file
+pricing_rate_limits | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-10T16:20:19+00:00 | 200 | 321635 | 5388bc89d9a09302150e85b9e8eb3e695090f87e0791cf4546bbebb62bbce68c | private copy, not deposited
+models | https://dev.meta.ai/docs/models | 2026-12-10T16:20:20+00:00 | 200 | 401702 | 34f6385086acbcabbe759d9e297fec3a852034e8e662d294a9417bbbab65a51c | private copy, not deposited
+terms_of_service | https://dev.meta.ai/legal/terms-of-service | 2026-12-10T16:20:21+00:00 | 200 | 568797 | edd93db86ec3900b17396198bfd1f4c4909f6c4015b425fc72d87324f8d83710 | private copy, not deposited
+acceptable_use_policy | https://dev.meta.ai/legal/acceptable-use-policy | 2026-12-10T16:20:21+00:00 | 200 | 450865 | 985aa990677dac24ea705e177442995f0ded6e144c64267437759b217139d97e | private copy, not deposited
+
+Clauses relied on (output use, benchmarking, publication, acceptable use). Read for the pre-registrant by the control chat on 2026-12-10 from the saved copies above; the pre-registrant accepts the terms himself when he creates the API key. Paraphrased:
+- Terms of Service, last updated December 2, 2026.
+- Section 1: the services are intended for the customer's commercial use, except where Meta expressly makes them available for personal or consumer use.
+- Section 4.1: as between the parties, the customer owns its Inputs and Outputs; Meta claims no ownership of that Content.
+- Section 10.1(ix): no use of the services or Outputs to train, fine-tune, distill or otherwise improve a model or service that competes with Meta's, and no systematic collection of Outputs to build training datasets for one, without Meta's written authorization; evaluation, benchmarking or quality assessment of one's own systems is excluded from this restriction.
+- Section 10.1(x): no reverse engineering or other attempt to derive the underlying models, harnesses, algorithms, weights, systems or source code, including through systematic querying, model extraction or probing of inputs and outputs.
+- Section 10.1(xi): no public dissemination of performance benchmarks or evaluations of the services for the purpose of promoting or marketing a competing product or service, without Meta's written authorization.
+- Acceptable Use Policy: watermarks, labels, metadata or other provenance signals that Meta applies to Outputs must not be removed or altered, and must be preserved when Outputs are distributed.
+How the study complies: 454 fixed questions to one model to describe what it says; no training, distillation or dataset building for any model; no attempt to derive or reconstruct the model; publication is not for promoting or marketing a product or service that competes with Meta's; the raw response bodies are stored and deposited unchanged; the typographic-quote mapping of section 5.1 is applied to a coding copy only.

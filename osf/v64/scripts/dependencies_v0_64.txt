@@ -1,0 +1,38 @@
+# Files of earlier phases that the v0.64 scripts import or read (unchanged, at their scored or locked versions); listed in the lock manifest.
+# Traced by logging every file opened during the full offline rehearsal, the tests, the probe build check, the dry run and the cost and power scripts.
+# Sources the fork generator reads from git (osf/v46/scripts/acquire_v0_46.py and score_v0_46.py at 33e3fbb0) and the frozen panel files (git tags) are not files in this tree.
+osf/methodology/v1_10/registries/v0_23_registry_v1_10.json
+osf/v19/acquire_v0_19.py
+osf/v19/panel_registry_v0_19.csv
+osf/v41/scripts/score_v41.py
+osf/v41/v41_three_wave_table.csv
+osf/v42/prereg/probes_v0_42.jsonl
+osf/v42/scripts/budget_v0_42.py
+osf/v42/scripts/code_t4_v0_42.py
+osf/v42/scripts/score_v0_42.py
+osf/v45/prereg/probes_v0_45.jsonl
+osf/v45/scripts/budget_v0_45.py
+osf/v45/scripts/code_t5_v0_45.py
+osf/v45/scripts/score_v0_45.py
+osf/v46/prereg/d7_fisker_v0_46.json
+osf/v46/scripts/build_probes_v0_46.py
+osf/v46/scripts/code_predictors_v0_46.py
+osf/v46/scripts/code_v0_46.py
+osf/v46/scripts/judge_spirits_v0_46.py
+osf/v46/scripts/predictors_v0_46.py
+osf/v46/scripts/ref_v1_14/score_v1_10.py
+osf/v46/scripts/ref_v1_14/score_v1_14.py
+prereg/v0_20_registry.json
+prereg/v0_21_registry.json
+prereg/v0_22_automotive_content.py
+prereg/v0_31_cpc_baseline_content.py
+prereg/v0_33_provider_asymmetry_content.py
+scripts/run_acquisition_v20.py
+scripts/run_acquisition_v21.py
+scripts/run_acquisition_v22.py
+scripts/score_v0_23.py
+scripts/score_v0_31.py
+scripts/score_v20.py
+scripts/score_v21.py
+scripts/score_v22.py
+scripts/score_v33.py

@@ -31,3 +31,7 @@ Untitled*.rtf
 
 # Personal task notes
 tomorrow.md
+
+# --- Added 2026-12-10 ---
+# v0.64: raw copies of Meta developer pages are not redistributed (kept in a private folder; the record keeps URL, time, status, bytes, SHA-256)
+osf/v64/prereg/vendor_pages/
