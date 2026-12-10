@@ -1038,7 +1038,7 @@
    "path": "sensitivities minus verdict_changes"
   },
   "SIL_T1_CHANGES": {
-   "value": "changes no verdict",
+   "value": "gives the same reading for every test",
    "file": "osf/methodology/v1_22/outputs/stage1_supplement/v122_stage1_supplement.json",
    "path": "S-IL-t1.verdict_changes"
   },
@@ -1098,7 +1098,7 @@
    "path": "v045_check.compared_values"
   },
   "V125_COI_CHANGES": {
-   "value": "changes no verdict",
+   "value": "gives the same reading for every test",
    "file": "osf/methodology/v1_25/outputs/stage1/v125_verdicts.json",
    "path": "verdict_changes_under_sensitivities"
   },

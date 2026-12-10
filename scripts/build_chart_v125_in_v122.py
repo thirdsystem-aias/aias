@@ -73,13 +73,13 @@ def main():
     a2.set_ylabel("units whose indicator changed", fontsize=8.6)
     a2.set_title("units changed, per indicator", fontsize=8.6, loc="left")
     bc.header(fig, "SDRI and its eight indicators at the first and third audit passes, 20 days apart",
-              "Brand units with an own site, categories with at least 5 units; i1 to i5 own site, i6 to i8 Wikidata and Wikipedia")
+              "Units with an own domain, categories with at least 5 units; i1 to i5 own site, i6 to i8 Wikidata and Wikipedia")
     fig.subplots_adjust(top=0.71, bottom=0.25, left=0.09, right=0.98, wspace=0.32)
     t = T["H_SDRI_Retest"]
     bc.save(fig, "chart_10_sdri_passes",
             f"H_SDRI_Retest: {t['verdict']}; site: {T['H_SDRI_Retest_site']['verdict']}; "
             f"knowledge graph: {T['H_SDRI_Retest_kg']['verdict']} "
-            f"({'S-COI changes none' if not V['verdict_changes_under_sensitivities'] else 'S-COI changes a verdict'})")
+            f"({'S-COI: the same reading for every test' if not V['verdict_changes_under_sensitivities'] else 'S-COI: a test reads differently'})")
 
 
 if __name__ == "__main__":

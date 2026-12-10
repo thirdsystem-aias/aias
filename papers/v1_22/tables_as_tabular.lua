@@ -13,8 +13,8 @@
 -- smaller than the other tables; with wrapped columns it fits at the tables' normal size.
 local FIXED = {
   ["Pre-registered hypotheses, quoted"] = {nil, nil, 0.33, 0.19, 0.17},
-  ["Pre-registered tests and bands"] = {nil, nil, 0.27, 0.13, 0.12, 0.13},   -- v1.22: Table 1 at the tables' normal size
-  ["Pre-registered sensitivity analyses that change"] = {0.30, 0.64},   -- v1.22: the verdict-change table
+  ["Pre-registered tests and bands"] = {nil, nil, 0.22, 0.19, 0.11, 0.14},   -- v1.22: Table 1 at the tables' normal size (r1: CONFIRMED wider for the direction rule)
+  ["Pre-registered sensitivity analyses under which"] = {0.27, 0.69},   -- v1.22: the sensitivity-readings table
 }
 
 local function render(blocks)

@@ -269,7 +269,8 @@ def main():
         "verdict_changes[*].GB[0] == PASS (count)")
     put("SENS_PASS_LIST", ", ".join(lab_pass[:-1]) + " and " + lab_pass[-1] if len(lab_pass) > 1 else "".join(lab_pass),
         "S1", "verdict_changes[*].GB[0] == PASS")
-    put("SIL_T1_CHANGES", "changes no verdict" if not J["SUP"]["S-IL-t1"]["verdict_changes"] else "changes verdicts",
+    put("SIL_T1_CHANGES", "gives the same reading for every test" if not J["SUP"]["S-IL-t1"]["verdict_changes"]
+        else "gives a different reading for at least one test",
         "SUP", "S-IL-t1.verdict_changes")
     put("SIL_T1_UNITS", str(J["SUP"]["S-IL-t1"]["units"]), "SUP", "S-IL-t1.units")
     put("T5C_N", str(J["T5C"]["v045_check"]["compared_values"]), "T5C", "v045_check.compared_values")
@@ -320,7 +321,8 @@ def main():
     put("V125_NPERM", f"{nperm.pop():,}", "V125", "tests[*].n_perm")
     put("V125_NBOOT", f"{nboot.pop():,}", "V125", "tests[*].ci90.draws")
     vc = W["verdict_changes_under_sensitivities"]
-    put("V125_COI_CHANGES", "changes no verdict" if not vc else "changes " + ", ".join(map(str, vc)), "V125",
+    put("V125_COI_CHANGES", "gives the same reading for every test" if not vc
+        else "gives a different reading for " + ", ".join(map(str, vc)), "V125",
         "verdict_changes_under_sensitivities")
     dc = W["D_Change"]
     put("DC_UNITS", str(dc["units_in_both"]), "V125", "D_Change.units_in_both")

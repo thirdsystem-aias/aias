@@ -219,7 +219,7 @@ def chart_06(S):
     ax.set_yticklabels(["G* pooled (HB46)", "G* rank residual\non $P_{S1}$ (HB46b)"], fontsize=8.5)
     ax.set_ylim(-0.6, 1.6)
     ax.set_xlim(-0.7, 0.7)
-    ax.set_xlabel("Cliff's δ, flagged minus other brands (positive: flagged brands lean more on their own site)",
+    ax.set_xlabel("Cliff's δ, flagged minus other brands (positive values: flagged brands lean more on their own site)",
                   fontsize=8.6)
     ax.legend(handles=[Patch(color=cs.PALETTE["indigo_t3"], alpha=0.5, label="|$\\delta$| $\\geq$ 0.30 (with p < 0.05)"),
                        Patch(color=cs.PALETTE["warm_t3"], alpha=0.5, label="|δ| < 0.15")],
@@ -306,10 +306,12 @@ def chart_09(S):
         for j, t in enumerate(tests):
             v = vv.get(t, "")
             diff = i > 0 and v != prim.get(t)
+            # One neutral fill for every cell that differs (a PASS reading under a sensitivity gets no more weight
+            # than any other differing cell); the primary row keeps its own fill and its GB cell is outlined.
             fc = (cs.PALETTE["warm_t3"] if diff else "white") if i else cs.PALETTE["indigo_t3"]
-            if diff and t == "GB" and v == "PASS":
-                fc = cs.PALETTE["warm_t2"]
             ax.add_patch(plt.Rectangle((j, -i - 1), 1, 1, fc=fc, ec="#DDDDDD", lw=0.5))
+            if i == 0 and t == "GB":
+                ax.add_patch(plt.Rectangle((j + 0.04, -0.96), 0.92, 0.92, fc="none", ec=cs.INDIGO, lw=1.4, zorder=3))
             ax.text(j + 0.5, -i - 0.5, ab.get(v, v), ha="center", va="center", fontsize=6.8,
                     color=cs.BLACK if diff or i == 0 else cs.GRAY, fontweight="bold" if diff else "normal")
     ax.set_xlim(0, len(tests))
@@ -322,7 +324,7 @@ def chart_09(S):
     for s in ax.spines.values():
         s.set_visible(False)
     header(fig, "Verdict of each test under each pre-registered sensitivity analysis",
-           "C CONFIRMED, M MARGINAL, F FALSIFIED, U UNDETERMINED, CR CONFIRMED_REVERSED; shaded: differs")
+           "C CONFIRMED, M MARGINAL, F FALSIFIED, U UNDETERMINED, CR CONFIRMED_REVERSED; shaded: reads differently; outlined: primary GB")
     fig.subplots_adjust(top=0.82, bottom=0.06, left=0.20, right=0.97)
     save(fig, "chart_09_sensitivity", "Sensitivities are reported beside the verdicts and never change one (§7)")
 

@@ -11,6 +11,9 @@ header-includes: |
   \usepackage{caption}
   \usepackage{titlesec}
   \usepackage{needspace}
+  \usepackage{fancyhdr}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}\fancyfoot[R]{\footnotesize DRAFT, not published}}
+  \pagestyle{plain}
   \setstretch{1.36}
   \setlength{\parskip}{8pt}
   \setlength{\parindent}{0pt}
@@ -49,7 +52,8 @@ before the first answer of the $t_5$ wave existed\\[4pt]
 Stage 1 run: \texttt{v1.22-stage1-scored} (commit \texttt{c0b92d2d24}), run once on 3 December 2026\\[4pt]
 Data and code: OSF \texttt{ec6wh}, \texttt{methodology/v1\_22}\\[20pt]
 
-\textbf{DRAFT, not published.} Section 3.12 reports study v1.25; Section 3.13 (Stage 2) has not run.
+\textbf{DRAFT, not published.} Section 3.12 reports study v1.25; Section 3.13 (Stage 2) has not run.\\
+Grounding redesign decided on 10 December 2026 (Section 6).
 
 \end{center}
 \end{titlepage}
@@ -58,7 +62,7 @@ Data and code: OSF \texttt{ec6wh}, \texttt{methodology/v1\_22}\\[20pt]
 
 Grounding Paper A (AIAS Methodology v1.13) defined G\*, the share of a brand's grounded search-on AI answers whose retrieved sources include the brand's own website, and its separability gate came out MARGINAL: the link with Presence sat between the bands, and run-to-run reliability could not be computed because too few brands were rated in each single run. This pre-registered second paper, locked before the programme's fifth omnibus wave ($t_5$) was collected, re-tests those conditions on $t_5$'s fresh answers from the same three models (Claude Fable 5.2, GPT-6 Astra and Gemini 4 Argon, search on; 112 brand units in five categories) and runs four structure studies on $t_4$ and $t_5$ pooled (partly seen: the $t_4$ half was published in Paper A). No model was called for this study.
 
-On $t_5$, G\* correlated with search-on Presence at $\rho_w$ = {{HB1_S1_RHO}} ($p$ = {{HB1_S1_P}}, $n$ = {{HB1_S1_N}}) and with search-off Presence at {{HB1_S0_RHO}} ($p$ = {{HB1_S0_P}}). The first leg sits just above the 0.30 bar, so separability from Presence (HB1) is {{HB1_V}}. G\* kept its brand order from $t_4$ to $t_5$ ($\rho$ = {{HB2_RHO}}, one-sided $p$ = {{HB2_P}}, $n$ = {{HB2_N}}; HB2 {{HB2_V}}); per-run reliability on $t_5$ again had too few qualifying run pairs (HB3 {{HB3_V}}); and G\* stayed separable from Consistency (HB4 {{HB4_V}}). Under the locked completion rule the Grounding gate stays {{GB}}: G\* remains a candidate measure reported beside Presence and Consistency, and the AIAS 4.0 calibration that would add Grounding does not run. Under {{SENS_PASS_N}} of the pre-registered sensitivity analyses ({{SENS_PASS_LIST}}) the gate would read PASS; by the locked rule a sensitivity never changes a verdict.
+On $t_5$, G\* correlated with search-on Presence at $\rho_w$ = {{HB1_S1_RHO}} ($p$ = {{HB1_S1_P}}, $n$ = {{HB1_S1_N}}) and with search-off Presence at {{HB1_S0_RHO}} ($p$ = {{HB1_S0_P}}). The first leg sits just above the 0.30 bar, so separability from Presence (HB1) is {{HB1_V}}. G\* kept its brand order from $t_4$ to $t_5$ ($\rho$ = {{HB2_RHO}}, one-sided $p$ = {{HB2_P}}, $n$ = {{HB2_N}}; HB2 {{HB2_V}}); per-run reliability on $t_5$ again had too few qualifying run pairs (HB3 {{HB3_V}}); and G\* stayed separable from Consistency (HB4 {{HB4_V}}). Under the locked completion rule the Grounding gate stays {{GB}}: G\* remains a candidate measure reported beside Presence and Consistency; the AIAS 4.0 release pre-registration, which would have added Grounding, is recorded as not run (its DEVIATIONS Entry 2, 10 December 2026). Under {{SENS_PASS_N}} of the pre-registered sensitivity analyses ({{SENS_PASS_LIST}}) the gate would read PASS; by the locked rule a sensitivity never changes a verdict.
 
 Structure studies: richer structured data on brands' sites was not clearly associated with a higher own-site share (HB44 {{HB44_V}}, $\rho_w$ = {{HB44_RHO}}; on $t_5$ alone {{HB44b_V}}). Brands below the programme's recall floor did not differ clearly from the others (HB46 {{HB46_V}}, Cliff's $\delta$ = {{HB46_D}}, opposite in sign to the prediction). The question-channel test and the identity-load test both fell below their unit floors (HB47 {{HB47_V}}, HB47b {{HB47b_V}}). Brands' source-class profiles repeated from $t_4$ to $t_5$ (HB48 {{HB48_V}}, $R$ = {{HB48_R}}, low class coverage), but they formed no typology ({{HB48b_V}}). A separately pre-registered retest (v1.25), locked after both audit passes existed and before any of its comparisons had been computed, found that the structured-data index ordered brands almost identically at audits {{GAP13_DAYS}} days apart ($\rho_w$ = {{RT_RHO}}, $n$ = {{RT_N}}; {{RT_V}}), as did its site part ({{RTS_RHO}}; {{RTS_V}}) and its knowledge-graph part ({{RTK_RHO}}; {{RTK_V}}).
 
@@ -70,7 +74,7 @@ Structure studies: richer structured data on brands' sites was not clearly assoc
 
 # 1. Introduction
 
-AI Availability, the discoverability and representation of a brand in the outputs of large language models, has been proposed as a third layer of brand availability (González Castro, 2026a) beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010). The AIAS programme builds the components of an AI availability score one at a time, each pre-registered and locked before it is used. Presence is whether and how often models name a brand (González Castro, 2026b); Consistency is how evenly the models of a panel name it (González Castro, 2026c, 2026d); together they form the AIAS 2.0 score (González Castro, 2026e).
+AI Availability, the discoverability and representation of a brand in the outputs of large language models, has been proposed as a third layer of brand availability (González Castro, 2026a) beside the Mental and Physical Availability of the Ehrenberg-Bass tradition (Sharp, 2010). The AIAS programme builds the components of an AI availability score one at a time, each pre-registered and locked before it is used. Presence is whether and how often models name a brand (González Castro, 2026b); Consistency is how evenly the models of a panel name it (González Castro, 2026c, 2026d); together they form the AIAS 2.0 score (González Castro, 2026e). Coverage of buying situations was added as a third component in the AIAS 3.0 release (González Castro, 2026h).
 
 Grounding Paper A (González Castro, 2026f) asked what an AI answer about a category rests on when the model searches the web. It froze a rule that classifies every source in an answer's search record and defined the Grounding score G\*: over a brand's search-on category answers that name it and hold at least one resolved source, the share whose sources include a domain of the brand's own website. On the programme's fourth omnibus wave ($t_4$), G\* was clearly separable from Consistency, but its link with Presence sat between the bands (H1 MARGINAL: $\rho_w$ = {{PA_H1_S1}} with search on and {{PA_H1_S0}} with search off, against a bar of 0.30 on both), and run-to-run reliability could not be computed because no pair of runs had 30 brands rated in both, counted in categories with at least five such brands (H3 UNDETERMINED). The gate was MARGINAL. Under Paper A's rule a second paper proceeds only on the pre-registrant's dated, written decision, with the unmet condition as its first confirmatory test. That decision was recorded on {{DECISION_DATE}}, {{DECISION_TIME}} ("{{DECISION_TEXT}}").
 
@@ -106,14 +110,14 @@ Table: Pre-registered tests and bands (pre-registration §3.1 to §3.6). Every t
 |:----------|:----------|:------------------------------|:-------------------|:----------------|:----------------|
 | HB1 | primary, gate | $\rho_w(G^*_{t_5}, P_{S1})$, $\rho_w(G^*_{t_5}, P_{S0})$ | both $\lvert\rho_w\rvert \leq 0.30$ | a leg $\lvert\rho_w\rvert \geq 0.50$ | $n < 30$ or MQ5 |
 | HB2 | primary, gate | $\rho_{pw}(G^*_{t_4}, G^*_{t_5})$, one-sided | $\rho \geq 0.50$, $p < 0.05$ | $\rho < 0.30$ | $n < 30$ |
-| HB3 | primary, gate | rel3 from per-run $G^*_r$ on $t_5$ (floor $g_{b,r} \geq 3$) | rel3 $\geq 0.50$, $p < 0.05$ | rel3 $< 0.30$ | fewer than 2 run pairs with 30 units (in categories with at least 5) |
+| HB3 | primary, gate | rel3 from per-run $G^*_r$ on $t_5$ (floor $g_{b,r} \geq 3$) | rel3 $\geq 0.50$, $p < 0.05$ | rel3 $< 0.30$ | fewer than 2 run pairs with 30 units rated in both (the scorer counts them after the five-per-category rule; DEVIATIONS Entry 4) |
 | HB4 | secondary | $\rho_w(G^*_{t_5}, C^*_{S1})$, $\rho_w(G^*_{t_5}, C^*_{S0})$ | both $\lvert\rho_w\rvert \leq 0.30$ | a leg $\lvert\rho_w\rvert \geq 0.50$ | $n < 30$ or MQ5 |
 | HB44 | primary #44 | $\rho_w(\text{SDRI}, G^*_{\text{pool}})$, one-sided | $\rho \geq 0.30$, $p < 0.05$ | $\rho \leq 0.10$ | $n < 30$ |
 | HB44b | secondary | the same with $G^*_{t_5}$ | as HB44 | as HB44 | as HB44 |
-| HB46 | primary #46 | Cliff's $\delta$ of $G^*_{\text{pool}}$, F against other units | $\lvert\delta\rvert \geq 0.30$, $p < 0.05$ | $\lvert\delta\rvert < 0.15$ | fewer than 10 F or 10 other rated units, or 3 categories |
+| HB46 | primary #46 | Cliff's $\delta$ of $G^*_{\text{pool}}$, F against other units | $\lvert\delta\rvert \geq 0.30$, $p < 0.05$, $\delta > 0$ (CONFIRMED_REVERSED if $\delta < 0$) | $\lvert\delta\rvert < 0.15$ | fewer than 10 F or 10 other rated units, or 3 categories |
 | HB46b | secondary | the same on rank residuals of $G^*_{\text{pool}}$ given $P_{S1}$ | as HB46 | as HB46 | as HB46 |
 | HB47 | primary #47 | mean within-brand difference $\bar d$ of own-site share, category-anchored minus cultural, points | $\bar d \geq 5$, $p < 0.05$ | $\bar d < 2$ | fewer than 20 units, or a category with fewer than 3 |
-| HB47b | secondary | $\rho_w(\text{IL}, G^*_{\text{pool}})$ | $\lvert\rho_w\rvert \geq 0.30$, $p < 0.05$ | $\lvert\rho_w\rvert < 0.15$ | $n < 45$ or a category with fewer than 5 |
+| HB47b | secondary | $\rho_w(\text{IL}, G^*_{\text{pool}})$ | $\lvert\rho_w\rvert \geq 0.30$, $p < 0.05$, $\rho_w < 0$ (CONFIRMED_REVERSED if $\rho_w > 0$) | $\lvert\rho_w\rvert < 0.15$ | $n < 45$ or a category with fewer than 5 |
 | HB48 | primary #48 | $R$, mean over six classes of $\rho_w$ of class shares, $t_4$ with $t_5$ | $R \geq 0.20$, $p < 0.05$ | $R < 0.10$ or $p \geq 0.05$ | $n < 30$ |
 | HB48b | secondary | Ward clustering of profiles plus ranks of $G^*_{\text{pool}}$, $P_{S1}$, $C^*_{S0}$; runs only if HB48 is CONFIRMED or MARGINAL | reports a typology cell | | |
 
@@ -194,18 +198,18 @@ G\* and Consistency were close to unrelated at $t_5$: $\rho_w$ = {{HB4_S1_RHO}} 
 
 ## 3.6 The gate verdict
 
-HB2 is CONFIRMED and HB3 is not FALSIFIED, so the reliability condition R is **{{R_V}}**. HB1 is not FALSIFIED, nor is HB4, so the gate does not fail; HB1 is not CONFIRMED, so it does not pass. Under §2.3 the gate is **{{GB}}**. G\* stays a candidate measure, reported beside Presence and Consistency. The AIAS 4.0 calibration that would add Grounding reads this verdict through its locked interface; a check of that interface on this run's files read GB = {{A4_GB}} and was {{A4_OUTCOME}}, as its rule requires for any verdict other than PASS. Coverage separability (Paper A's H6) is not re-tested here, because $t_5$ asked no Coverage questions (v0.45 §2.6, NOT MEASURED); it stays at Paper A's MARGINAL, and the completion rule does not use it. Whether anything further runs is the pre-registrant's decision, on the record.
+HB2 is CONFIRMED and HB3 is not FALSIFIED, so the reliability condition R is **{{R_V}}**. HB1 is not FALSIFIED, nor is HB4, so the gate does not fail; HB1 is not CONFIRMED, so it does not pass. Under §2.3 the gate is **{{GB}}**. G\* stays a candidate measure, reported beside Presence and Consistency. The AIAS 4.0 calibration that would add Grounding reads this verdict through its locked interface; a check of that interface on this run's files read GB = {{A4_GB}} and was {{A4_OUTCOME}}, as its rule requires for any verdict other than PASS. The AIAS 4.0 pre-registration (tag `aias-4-0-prereg-r1`) was accordingly recorded as not run on 10 December 2026, six days after the one-day limit its own rule set (its DEVIATIONS Entry 2, branch `aias-4.0-gb-notes`); the Grounding amendment to v0.43 is void. Coverage separability (Paper A's H6) is not re-tested here, because $t_5$ asked no Coverage questions (v0.45 §2.6, NOT MEASURED); it stays at Paper A's MARGINAL, and the completion rule does not use it. On 10 December 2026 the pre-registrant decided that Grounding gets one redesign, pre-registered and locked before the answers of the sixth wave ($t_6$) exist and tested once on $t_6$; a PASS there would bring Grounding into AIAS 4.0, and any other verdict closes the Grounding component (§6).
 
 Table: Every verdict of Stage 1, in the scorer's words. All are conditional on a MARGINAL Paper A gate; pooled tests are "partly seen"; class-based tests carry "low coverage (MQ3)"; $p$ marked $^\dagger$ is one-sided, the others two-sided.
 
 | Test | Units | Statistic | $p$ | Verdict |
 |:--------------|------:|:----------------------------------|------:|:----------------|
 | HB1, $P_{S1}$ leg | {{HB1_S1_N}} | $\rho_w$ = {{HB1_S1_RHO}} | {{HB1_S1_P}} | |
-| HB1, $P_{S0}$ leg | {{HB1_S0_N}} | $\rho_w$ = {{HB1_S0_RHO}} | {{HB1_S0_P}} | {{HB1_V}} |
+| HB1, $P_{S0}$ leg | {{HB1_S0_N}} | $\rho_w$ = {{HB1_S0_RHO}} | {{HB1_S0_P}} | {{HB1_V}} (both legs) |
 | HB2 | {{HB2_N}} | $\rho_{pw}$ = {{HB2_RHO}} | {{HB2_P}}$^\dagger$ | {{HB2_V}} |
 | HB3 | {{HB3_NQ}} pair at 30 | rel3 = {{HB3_REL3}} (not read) | | {{HB3_V}} |
 | HB4, $C^*_{S1}$ leg | {{HB4_S1_N}} | $\rho_w$ = {{HB4_S1_RHO}} | {{HB4_S1_P}} | |
-| HB4, $C^*_{S0}$ leg | {{HB4_S0_N}} | $\rho_w$ = {{HB4_S0_RHO}} | {{HB4_S0_P}} | {{HB4_V}} |
+| HB4, $C^*_{S0}$ leg | {{HB4_S0_N}} | $\rho_w$ = {{HB4_S0_RHO}} | {{HB4_S0_P}} | {{HB4_V}} (both legs) |
 | R | | | | {{R_V}} |
 | **GB** | | | | **{{GB}}** |
 | HB44 | {{HB44_N}} | $\rho_w$ = {{HB44_RHO}} | {{HB44_P}}$^\dagger$ | {{HB44_V}} |
@@ -239,23 +243,31 @@ In the two-channel categories, {{HB47_N}} units had an own domain and at least t
 
 For the {{HB48_N}} units rated at both waves, each unit's share of retrieved domains in six classes (centred on its category) was correlated between $t_4$ and $t_5$, class by class: {{HB48_PERCLASS}}. The mean, $R$ = {{HB48_R}} (one-sided $p$ = {{HB48_P}}), clears 0.20; HB48 is **{{HB48_V}}**, with the label "low coverage", since most retrieved domains fall outside the six classes (§3.1). News is the one class whose brand-level share did not repeat.
 
-Because HB48 was CONFIRMED, the typology (HB48b) ran on the {{HB48b_N}} units with every clustering feature. Of the {{RATED_POOL}} units with a pooled G\*, {{HB48b_MISS}} have no search-off Consistency score $C^*_{S0}$ at either wave (Grado, Kylie Cosmetics, Wet n Wild and Bacardi; the score is not rated for them), so their feature set is incomplete. The gap statistic chose $k$ = {{HB48b_KFULL}} on the full feature set and $k$ = {{HB48b_KRES}} on the residual arm, and the agreement with Presence tiers was {{HB48b_ARI}}: the cell is **{{HB48b_V}}**. Brands' source habits repeat, and they vary along a continuum with no types. The descriptive split by within-category medians of $G^*_{\text{pool}}$ and $P_{S1}$ placed {{D48_ON}} units as own-site-led and often named, {{D48_OS}} own-site-led and seldom named, {{D48_TN}} third-party-led and often named, and {{D48_TS}} third-party-led and seldom named. Between waves, the overlap of each model's 20 most-retrieved domains (Jaccard) was {{D45_JAC_FABLE}} for Claude Fable 5.2, {{D45_JAC_GPT}} for GPT-6 Astra and {{D45_JAC_GEMINI}} for Gemini 4 Argon.
-
 ![$\rho_w$ between $t_4$ and $t_5$ of each source class's share in brand units' profiles (bars) and their mean $R$ (solid line), against the bands at 0.20 (dashed) and 0.10 (dotted). ](../../reports/figs/v122/chart_08_profile.pdf){#fig:hb48 width=100%}
+
+Because HB48 was CONFIRMED, the typology (HB48b) ran on the {{HB48b_N}} units with every clustering feature. Of the {{RATED_POOL}} units with a pooled G\*, {{HB48b_MISS}} have no search-off Consistency score $C^*_{S0}$ at either wave (Grado, Kylie Cosmetics, Wet n Wild and Bacardi; the score is not rated for them), so their feature set is incomplete. The gap statistic chose $k$ = {{HB48b_KFULL}} on the full feature set and $k$ = {{HB48b_KRES}} on the residual arm, and the agreement with Presence tiers was {{HB48b_ARI}}: the cell is **{{HB48b_V}}**. Brands' source habits repeat, and they vary along a continuum with no types. The descriptive split by within-category medians of $G^*_{\text{pool}}$ and $P_{S1}$ placed {{D48_ON}} units as own-site-led and often named, {{D48_OS}} own-site-led and seldom named, {{D48_TN}} third-party-led and often named, and {{D48_TS}} third-party-led and seldom named. Between waves, the overlap of each model's 20 most-retrieved domains (Jaccard) was {{D45_JAC_FABLE}} for Claude Fable 5.2, {{D45_JAC_GPT}} for GPT-6 Astra and {{D45_JAC_GEMINI}} for Gemini 4 Argon.
 
 ## 3.11 Sensitivity analyses
 
-Every pre-registered sensitivity analysis that could be computed was run; the Stage 1 scorer could not compute {{SENS_NA}}. S-C5 needs the C5 arm, which was not used; S-IL-t1 was computed by the post-lock supplement and changes no verdict (§3.9), so it has no row in Figure 9. The table lists every verdict that differs from the primary one; the others ({{SENS_UNCHANGED}}) change no verdict.
+Every pre-registered sensitivity analysis that could be computed was run; the Stage 1 scorer could not compute {{SENS_NA}}. S-C5 needs the C5 arm, which was not used; S-IL-t1 was computed by the post-lock supplement and gives the same reading for every test (§3.9), so it has no row in Figure 9. The table lists every test whose reading under a sensitivity differs from its primary verdict; under the others ({{SENS_UNCHANGED}}) every test reads as in the primary analysis.
 
-Table: Pre-registered sensitivity analyses that change at least one verdict: test, primary verdict $\rightarrow$ verdict under the sensitivity. Sensitivities never change a verdict (pre-registration §7).
+Table: Pre-registered sensitivity analyses under which at least one test would read differently: test, primary verdict $\rightarrow$ reading under the sensitivity. A sensitivity never changes a verdict (pre-registration §7).
 
-| Sensitivity | Verdicts that differ |
-|:--------------------------|:--------------------------------------------------------|
+| Sensitivity | Readings that differ |
+|:--------------------|:------------------------------------------------------------------------------------|
 {{SENS_TABLE}}
 
-Five of these concern the gate. With only cited sources (S-Cited), and with skincare or spirits left out, HB1 reads CONFIRMED and GB would read PASS; with cosmetics left out, HB1 reads CONFIRMED but HB2 drops below its unit floor and GB would read UNDETERMINED; at a rating floor of 10 every gate test is UNDETERMINED. These are reported as sensitivities only. They show that the search-on Presence leg sits on the bar: which sources are counted, and one category's brands, decide its side. They do not change GB, which the locked rule reads from the primary analysis. S-COI changes only HB44b (to UNDETERMINED, below its floor).
+Five of these concern the gate. With only cited sources (S-Cited), and with skincare or spirits left out, HB1 reads CONFIRMED and GB would read PASS; with cosmetics left out, HB1 reads CONFIRMED but HB2 drops below its unit floor and GB would read UNDETERMINED; at a rating floor of 10 every gate test is UNDETERMINED. These are reported as sensitivities only. They show that the search-on Presence leg sits on the bar: which sources are counted, and one category's brands, decide its side. They do not change GB, which the locked rule reads from the primary analysis. Under S-COI only HB44b reads differently (UNDETERMINED, below its floor).
 
-![Verdict of each test under each pre-registered sensitivity analysis; shaded cells differ from the primary verdict. C CONFIRMED, M MARGINAL, F FALSIFIED, U UNDETERMINED, CR CONFIRMED_REVERSED. S-C5 (not computable) and S-IL-t1 (post-lock supplement, no change) have no row. ](../../reports/figs/v122/chart_09_sensitivity.pdf){#fig:sens width=96%}
+```{=latex}
+\floatplacement{figure}{H}
+```
+
+![Verdict of each test under each pre-registered sensitivity analysis; shaded cells (one fill) read differently from the primary verdict; the primary gate verdict is outlined; abbreviations as in the chart. S-C5 (not computable) and S-IL-t1 (same readings) have no row. ](../../reports/figs/v122/chart_09_sensitivity.pdf){#fig:sens width=74%}
+
+```{=latex}
+\floatplacement{figure}{htbp}
+```
 
 ## 3.12 Structured-data stability, first to third audit pass (v1.25)
 
@@ -273,7 +285,7 @@ H_SDRI_Retest is **{{RT_V}}**; H_SDRI_Retest_site is {{RTS_V}} and H_SDRI_Retest
 
 The descriptive record (D_Change, no verdict) shows where the few changes sit. Of the {{DC_UNITS}} units present at both passes (the five defunct automotive brands, which have no own site, are left out), {{DC_SITE_CH}} of the {{DC_SITE_N}} with every site indicator read at both passes ({{DC_SITE_PCT}}) changed at least one of indicators 1 to 5 (units changed, of {{DC_FLIPS_SITE_N}}: {{DC_FLIPS_SITE}}). Of the {{DC_KG_N}} units with knowledge-graph indicators at both passes, {{DC_KG_CH}} changed any of them ({{DC_FLIPS_KG}} changes across indicators 6 to 8). The home-page fetch outcome, first pass to third, was: {{DC_TRANS}} ("partly seen"). Units fetched at the first pass and not at the third: {{DC_LOST}}; the reverse: {{DC_GAINED}}.
 
-Paper A's own check of this kind (AQ4) re-fetched only the home page, {{GAP12}} after the first pass began (v1.25's pre-registration says "after 7 days", an error in its prediction text that affects no rule), and found {{AQ4_CH}} of {{AQ4_BOTH}} units ({{AQ4_PCT}}) with a change in indicators 1 to 5 read from that page alone. Over {{GAP13_DAYS}} days and all three pages, {{DC_SITE_CH}} of {{DC_SITE_N}} changed. The two counts differ in interval and in the pages read, so they are set side by side as a description only; no test compares them.
+Paper A's own check of this kind (AQ4) re-fetched only the home page, {{GAP12}} after the first pass began (v1.25's pre-registration says "after 7 days" in its prediction and in its list of what was seen; that is an error in its text that affects no rule, and it is not yet recorded in v1.25's deviation log, where it is to be added as a dated descriptive entry), and found {{AQ4_CH}} of {{AQ4_BOTH}} units ({{AQ4_PCT}}) with a change in indicators 1 to 5 read from that page alone. Over {{GAP13_DAYS}} days and all three pages, {{DC_SITE_CH}} of {{DC_SITE_N}} changed. The two counts differ in interval and in the pages read, so they are set side by side as a description only; no test compares them.
 
 ![Left: $\rho_w$ between the first and third audit passes for SDRI and its two parts, with 90% bootstrap intervals (filled) and under S-COI (open); shaded, the CONFIRMED band ($\geq 0.70$) and the FALSIFIED band ($< 0.50$). Right: units whose indicator differs between the passes, of the units with a value at both. ](../../reports/figs/v122/chart_10_sdri_passes.pdf){#fig:v125 width=100%}
 
@@ -283,7 +295,7 @@ The retest has limits of its own. Two snapshots {{GAP13_DAYS}} days apart show s
 
 ## 3.13 Stage 2: the $t_6$ legs of #45 (pending)
 
-HB45_t5t6 and HB45_t4t6 (G\* rank agreement from $t_5$ and from $t_4$ to the sixth wave) were pre-registered with HB2's statistic and bands. They run once $t_6$ is collected and scored under its own pre-registration. They cannot change GB.
+HB45_t5t6 and HB45_t4t6 (G\* rank agreement from $t_5$ and from $t_4$ to the sixth wave) were pre-registered with HB2's statistic and bands. They run once $t_6$ is collected and scored under its own pre-registration. They cannot change GB. $t_6$ is planned for February 2027. The same wave will also carry the one pre-registered Grounding redesign (§6); HB45 tests the stability of this paper's G\*, and the redesign is tested under its own pre-registration.
 
 # 4. Discussion
 
@@ -291,7 +303,7 @@ Paper A left Grounding with two open conditions. One of them now has an answer: 
 
 The sensitivity analyses show how close the leg sits to the line. Counting only the sources an answer cites, or leaving out skincare or spirits, would have brought it inside the band and the gate to PASS; leaving out cosmetics brings HB1 inside the band but takes HB2 below its unit floor. The completion rule was fixed before the data so that a choice like this could not be made after seeing them, and it reads the primary analysis only. GB is {{GB}}.
 
-So Grounding stays where Paper A left it, a candidate measure reported beside Presence and Consistency, with better evidence than before that it is stable over weeks and distinct from Consistency. The calibration that would add it to the score (AIAS 4.0) does not run on this verdict.
+So Grounding stays where Paper A left it, a candidate measure reported beside Presence and Consistency, with better evidence than before that it is stable over weeks and distinct from Consistency. The calibration that would have added it to the score (AIAS 4.0) did not run on this verdict and is recorded as not run; Grounding's one further test is the redesign described in §6.
 
 The structure studies add four observations, none of which bears on the gate. Richer structured data on a brand's own site and in Wikidata was not clearly associated with a higher own-site share; on the unseen $t_5$ half the correlation was slightly negative. Brands below the legacy models' recall floor did not lean more on their own sites, contrary to the prediction; on the raw score they leaned less, and after Presence was removed the sign turned, with neither contrast clear. The question-channel test and the identity-load test again had too few units in the two-channel categories. Brands' class shares correlated between waves above 0.20 in five of the six classes (news was the exception), which suggests that where answers about a brand get their sources is a stable property of the brand on these models, over three weeks and on the classified minority of domains; the profiles vary continuously and form no types. Most retrieved domains fall outside the six classes, so the profiles rest on the classified minority.
 
@@ -301,23 +313,23 @@ Every verdict is conditional on Paper A's MARGINAL gate and the pre-registrant's
 
 # 6. What follows
 
-Two things remain on the record for this study. Stage 2 runs the $t_6$ legs of #45 once $t_6$ is collected and scored (§3.13). Study v1.25, the retest of the structured-data index from the first to the third audit pass, has run and is reported in §3.12. Whether anything further runs on Grounding, and in what form, is the pre-registrant's decision on the record; a locked pre-registration never changes, so any new test of the Presence leg would need its own pre-registration and fresh data.
+Two things remain on the record for this study. Stage 2 runs the $t_6$ legs of #45 once $t_6$ is collected and scored (§3.13). Study v1.25, the retest of the structured-data index from the first to the third audit pass, has run and is reported in §3.12. On 10 December 2026 the pre-registrant decided what follows: one redesign of Grounding, with its own pre-registration locked before $t_6$'s answers exist, tested once on $t_6$ (planned for February 2027). A PASS would make Grounding part of AIAS 4.0; any other verdict closes the component. This paper's locked rules and verdicts do not change, and Stage 2 (§3.13) is a separate test that cannot change GB.
 
 # Declarations {-}
 
 ## Conflict of interest {-}
 
-The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study performs no new brand selection: it re-uses Paper A's 112 units of the five omnibus registries (v0.19 to v0.23) and carries forward each registry's source-phase COI handling unchanged. The third audit pass fetches public pages of the registry brands' own websites; it contacts no brand and buys nothing. The items of record are quoted from their source records, as in this study's locked pre-registration (§14); the agency and supply items use the fuller wording of the programme's later locked Declarations (v1.26).
+The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study performs no new brand selection: it re-uses Paper A's 112 units of the five omnibus registries (v0.19 to v0.23) and carries forward each registry's source-phase COI handling unchanged. The third audit pass fetches public pages of the registry brands' own websites; it contacts no brand and buys nothing. The items of record are quoted from their source records, as in this study's locked pre-registration (§14); the agency and supply items use the fuller wording of the programme's later locked Declarations (v1.26), and the closing sentence of the agency item is quoted from this study's §14 verbatim.
 
-*v0.19 audiophile headphones* (`osf/v19/PRE_REGISTRATION_v0_19.md` §2.3): "AKG removed from Cell A short-list; Denon substituted. AKG is Samsung-owned since 2016. The author's COI declaration names Samsung; including AKG would invite the kind of reviewer suspicion AIAS™ 1.0 does not need to absorb. Denon carries comparable heritage stature (founded 1910; AH-D7000 → D9200 audiophile line) and removes the question. Decision rationale recorded here for audit trail." (Also recorded as Entry 1 of the deviations section of the v0.19 paper, §5.)
+*v0.19 audiophile headphones* (`osf/v19/PRE_REGISTRATION_v0_19.md` §2.3): "AKG removed from Cell A short-list; Denon substituted. AKG is Samsung-owned since 2016. The author's COI declaration names Samsung; including AKG would invite the kind of reviewer suspicion AIAS™ 1.0 does not need to absorb. Denon carries comparable heritage stature (founded 1910; AH-D7000 → D9200 audiophile line) and removes the question. Decision rationale recorded here for audit trail." (Also recorded as Entry 1 of the deviations section of the v0.19 paper, §5.) [Harman, AKG's owner, became a Samsung subsidiary in March 2017; the deal was agreed in November 2016.]
 
 *v0.22 automotive* (v0.22 Declarations §COI): "Samsung subsidiaries hold tier-2/3 component supply relationships with several brands in the v0.22 registry: Harman International (audio systems) supplies Mercedes-Benz, BMW, and other premium automotive OEMs; Samsung SDI (battery cells) supplies BMW (i-series), Volkswagen Group brands including Bentley and Porsche (Stellantis-adjacent platforms), and others; Samsung Display (infotainment) supplies Mercedes-Benz and BMW. Tesla and Polestar also have tangential Samsung-component exposure at the parts level. These are non-competitive supply relationships; Samsung Electronics America does not produce or market passenger car brands and has no brand-level competitive overlap with any v0.22 registry entry. The COI was screened and documented in DEVIATIONS Entry 0 (Part B) of the pre-registration module; no operational restriction on registry composition was imposed."
 
-*Agency work and further supply items* (v0.62 DEVIATIONS Entry 0, Part F; screen of all 112 units, 11 November 2026): the screen found agency work for five registry brands by Cheil Worldwide, a Samsung affiliate, or by Iris, the Cheil-owned agency: Chevrolet (Cheil Worldwide, a spot for GM Korea, 2017), BMW (Iris, consumer PR for BMW Group in the UK, 2018), Bentley (Iris, experiential agency of record for Bentley Motors in the Americas, 2021), Jack Daniel's (Iris, UK digital agency, 2022, later replaced) and Eucerin (Iris with Cheil Brazil, Cheil Chile and Cheil UAE, lead search partners for Beiersdorf's skincare brands in Latin America, Brazil and MENAT, 2024). These are agency relationships; no ownership tie is involved. The same screen found two automotive supply relationships beyond the v0.22 record, handled like the v0.22 supply relationships (disclosed, non-competitive, no restriction on registry composition): Samsung Electronics' \$16.5 billion contract to supply semiconductors to Tesla (2025 to 2033) and Samsung SDI's seven-year battery supply agreement with Hyundai Motor Co. (2023). Agency accounts change and are not fully public, so this screen is not exhaustive.
+*Agency work and further supply items* (v0.62 DEVIATIONS Entry 0, Part F; screen of all 112 units, 11 November 2026): the screen found agency work for five registry brands by Cheil Worldwide, a Samsung affiliate, or by Iris, the Cheil-owned agency: Chevrolet (Cheil Worldwide, a spot for GM Korea, 2017), BMW (Iris, consumer PR for BMW Group in the UK, 2018), Bentley (Iris, experiential agency of record for Bentley Motors in the Americas, 2021), Jack Daniel's (Iris, UK digital agency, 2022, later replaced) and Eucerin (Iris with Cheil Brazil, Cheil Chile and Cheil UAE, lead search partners for Beiersdorf's skincare brands in Latin America, Brazil and MENAT, 2024). These are agency relationships; no ownership tie is involved. The same screen found two automotive supply relationships beyond the v0.22 record, handled like the v0.22 supply relationships (disclosed, non-competitive, no restriction on registry composition): Samsung Electronics' \$16.5 billion contract to supply semiconductors to Tesla (2025 to 2033) and Samsung SDI's seven-year battery supply agreement with Hyundai Motor Co. (2023). Agency accounts change and are not fully public, so this screen is not exhaustive. As this study's locked pre-registration (§14) puts it: "The same screen recorded, as disclosed but not flagged, Tesla and Hyundai (supply) and Hotel Shilla (retail)."
 
 Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Source: HARMAN press release, Business Wire, September 23, 2025.
 
-Handling in v1.22: Denon and the five agency-tie brands stay in every analysis (no brand selection is made here); every verdict-bearing test is also reported without those six units (sensitivity S-COI, §3.11), with any verdict change listed. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
+Handling in v1.22: Denon and the five agency-tie brands stay in every analysis (no brand selection is made here); every verdict-bearing test is also reported without those six units (sensitivity S-COI, §3.11), with any test that reads differently listed. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
 
 ## Funding {-}
 
@@ -356,6 +368,8 @@ González Castro, P. U. (2026e). *Presence and Consistency: A Two-Component Meas
 González Castro, P. U. (2026f). *Grounding: What Search-On AI Answers about Brands Retrieve. Instrument, Cross-Category Baseline and Separability Gate for a Grounding Component of AI Availability (AIAS™ Methodology v1.13)*. Third System, <https://thirdsystem.ai/files/papers/v1_13_paper.pdf>; OSF, <https://osf.io/ec6wh/files/osfstorage/6af354ddf04a1bd020eb3081>.
 
 González Castro, P. U. (2026g). *Situation Sampling, Phantom Brands, Identity Load and Brand Profiles in AI Coverage Answers: A Pre-Registered Confirmatory Re-Analysis of Coverage Paper A (AIAS™ Methodology v1.19)*. Third System, <https://thirdsystem.ai/files/papers/v1_19_ssrn_paper.pdf>.
+
+González Castro, P. U. (2026h). *Presence, Consistency and Coverage: A Three-Component Measurement of AI Availability. The AIAS™ 3.0 Release*. OSF `ec6wh`, AIAS 3.0 folder.
 
 Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know*. Oxford University Press.
 
