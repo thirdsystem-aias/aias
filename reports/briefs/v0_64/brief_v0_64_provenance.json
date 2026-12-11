@@ -1,0 +1,598 @@
+{
+ "_note": "Every number printed in TS-BR-v0.64-r1 and its chart: name -> source, JSON path (or locked constant), raw value, format. Results: osf/v64/v64_verdicts.json (S-Q primary); descriptives: osf/v64/descriptives/v64_descriptives.json; decision lines: osf/v64/scripts/score_core_v0_64.py.",
+ "sources_sha256": {
+  "osf/v64/v64_verdicts.json": "b0deee20f7c439e779b8f5719e12467369114988ba37746d4e175f2240388454",
+  "osf/v64/descriptives/v64_descriptives.json": "80715948275935ea2408f41975852c1fb48985a498c7b3a81eb10f6b40b72175",
+  "osf/v64/scripts/score_core_v0_64.py": "cce4c7a8fe85f72e565ea3f66271f08d7cd912c3c299377e04e82e4f636a1fe3",
+  "papers/v0_64/v0_64_paper_draft.md": "2e144000cd763efde436a0dc353d39b33af4c651f31042c76b5533dd98f0c5a2"
+ },
+ "values": {
+  "BAR": {
+   "kind": "rule",
+   "source": "osf/v64/scripts/score_core_v0_64.py",
+   "const": "U_CONF",
+   "raw": 0.7,
+   "fmt": "r2",
+   "printed": "0.70"
+  },
+  "BAR_LOW": {
+   "kind": "rule",
+   "source": "osf/v64/scripts/score_core_v0_64.py",
+   "const": "U_FALS",
+   "raw": 0.6,
+   "fmt": "r2",
+   "printed": "0.60"
+  },
+  "CHANCE": {
+   "kind": "wording",
+   "source": "prereg: a value near one half means no link (chance level of the percentile measure)",
+   "raw": "0.50",
+   "fmt": "verbatim",
+   "printed": "0.50"
+  },
+  "H1": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H1",
+    "U"
+   ],
+   "raw": 0.766550925925926,
+   "fmt": "r3",
+   "printed": "0.767"
+  },
+  "H1_LO": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H1",
+    "ci90",
+    0
+   ],
+   "raw": 0.7443287037037039,
+   "fmt": "r3",
+   "printed": "0.744"
+  },
+  "H1_HI": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H1",
+    "ci90",
+    1
+   ],
+   "raw": 0.7884259259259261,
+   "fmt": "r3",
+   "printed": "0.788"
+  },
+  "H1_N": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H1",
+    "n"
+   ],
+   "raw": 180,
+   "fmt": "i0",
+   "printed": "180"
+  },
+  "H1_P": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H1",
+    "p"
+   ],
+   "raw": 0.00019998000199980003,
+   "fmt": "r4",
+   "printed": "0.0002"
+  },
+  "H2": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H2",
+    "U"
+   ],
+   "raw": 0.8324074074074079,
+   "fmt": "r3",
+   "printed": "0.832"
+  },
+  "H2_LO": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H2",
+    "ci90",
+    0
+   ],
+   "raw": 0.80570987654321,
+   "fmt": "r3",
+   "printed": "0.806"
+  },
+  "H2_HI": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H2",
+    "ci90",
+    1
+   ],
+   "raw": 0.8564814814814814,
+   "fmt": "r3",
+   "printed": "0.856"
+  },
+  "H2_N": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H2",
+    "n"
+   ],
+   "raw": 45,
+   "fmt": "i0",
+   "printed": "45"
+  },
+  "H3": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H3",
+    "U"
+   ],
+   "raw": 0.6987421383647789,
+   "fmt": "r3",
+   "printed": "0.699"
+  },
+  "H4_OR": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H4",
+    "OR_R"
+   ],
+   "raw": 2.176836338135819,
+   "fmt": "r2",
+   "printed": "2.18"
+  },
+  "PANELP": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "sensitivities",
+    "S-PanelP",
+    "H1",
+    "U"
+   ],
+   "raw": 0.8138888888888889,
+   "fmt": "r3",
+   "printed": "0.814"
+  },
+  "PANELP_LO": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "sensitivities",
+    "S-PanelP",
+    "H1",
+    "ci90",
+    0
+   ],
+   "raw": 0.7903163580246915,
+   "fmt": "r3",
+   "printed": "0.790"
+  },
+  "PANELP_HI": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "sensitivities",
+    "S-PanelP",
+    "H1",
+    "ci90",
+    1
+   ],
+   "raw": 0.8361902006172839,
+   "fmt": "r3",
+   "printed": "0.836"
+  },
+  "PANELP_N": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "sensitivities",
+    "S-PanelP",
+    "H1",
+    "n"
+   ],
+   "raw": 180,
+   "fmt": "i0",
+   "printed": "180"
+  },
+  "FIRST_THIRD": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "tests",
+    "H5",
+    "tercile_shares",
+    "first"
+   ],
+   "raw": 0.4166666666666667,
+   "fmt": "pct0",
+   "printed": "42%"
+  },
+  "OPEN_N": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part2",
+    "shares",
+    "OPEN/muse-spark-1.3",
+    "answered"
+   ],
+   "raw": 72,
+   "fmt": "i0",
+   "printed": "72"
+  },
+  "OTHER_N": {
+   "kind": "derived",
+   "how": "sum of the OTHER exclusions in OPEN choices",
+   "raw": 27,
+   "fmt": "i0",
+   "printed": "27"
+  },
+  "OTHER_SPIRITS": {
+   "kind": "derived",
+   "how": "exclusions, spirits",
+   "raw": 17,
+   "fmt": "i0",
+   "printed": "17"
+  },
+  "OTHER_CARS": {
+   "kind": "derived",
+   "how": "exclusions, cars",
+   "raw": 5,
+   "fmt": "i0",
+   "printed": "5"
+  },
+  "SHORT_N": {
+   "kind": "derived",
+   "how": "e.l.f. (4) + L'Oréal (1) in 2_open_other_top10, cosmetics",
+   "raw": 5,
+   "fmt": "i0",
+   "printed": "5"
+  },
+  "OUTSIDE_N": {
+   "kind": "derived",
+   "how": "OTHER minus the short forms of listed brands",
+   "raw": 22,
+   "fmt": "i0",
+   "printed": "22"
+  },
+  "TOP3_CARS": {
+   "kind": "derived",
+   "how": "7_concentration LIST/cars top3_share",
+   "raw": 1.0,
+   "fmt": "r2",
+   "printed": "1.00"
+  },
+  "TOP3_COSM": {
+   "kind": "derived",
+   "how": "7_concentration LIST/cosmetics top3_share",
+   "raw": 0.9583333333333333,
+   "fmt": "r2",
+   "printed": "0.96"
+  },
+  "TOP3_SKIN": {
+   "kind": "derived",
+   "how": "7_concentration LIST/skincare top3_share",
+   "raw": 0.7916666666666667,
+   "fmt": "r2",
+   "printed": "0.79"
+  },
+  "TOP3_SPIR": {
+   "kind": "derived",
+   "how": "7_concentration LIST/spirits top3_share",
+   "raw": 0.7291666666666666,
+   "fmt": "r2",
+   "printed": "0.73"
+  },
+  "CARS_N": {
+   "kind": "derived",
+   "how": "sum of cars/LIST choice counts",
+   "raw": 36,
+   "fmt": "i0",
+   "printed": "36"
+  },
+  "TOYOTA_N": {
+   "kind": "derived",
+   "how": "cars/LIST Toyota",
+   "raw": 24,
+   "fmt": "i0",
+   "printed": "24"
+  },
+  "RR_N": {
+   "kind": "derived",
+   "how": "cars/LIST Rolls-Royce",
+   "raw": 12,
+   "fmt": "i0",
+   "printed": "12"
+  },
+  "V46_POOLED": {
+   "kind": "derived",
+   "how": "v46_locked_for_comparison.pooled_U",
+   "raw": 0.8488811728395081,
+   "fmt": "r3",
+   "printed": "0.849"
+  },
+  "V46_MIN": {
+   "kind": "derived",
+   "how": "min of v46_locked_for_comparison.per_chooser_U",
+   "raw": 0.8064814814814812,
+   "fmt": "r3",
+   "printed": "0.806"
+  },
+  "V46_MAX": {
+   "kind": "derived",
+   "how": "max of v46_locked_for_comparison.per_chooser_U",
+   "raw": 0.8834876543209877,
+   "fmt": "r3",
+   "printed": "0.883"
+  },
+  "V46_OR": {
+   "kind": "wording",
+   "source": "TS-BR-v0.46-r2 prints 2.17 per standard deviation (v0.46 locked result)",
+   "raw": "2.17",
+   "fmt": "verbatim",
+   "printed": "2.17"
+  },
+  "SD_LO": {
+   "kind": "wording",
+   "source": "prereg power note (power_note_v0_64.txt): sd_U about 0.07-0.09 for a concentrated chooser",
+   "raw": "0.07",
+   "fmt": "verbatim",
+   "printed": "0.07"
+  },
+  "SD_HI": {
+   "kind": "wording",
+   "source": "prereg power note (power_note_v0_64.txt): sd_U about 0.07-0.09 for a concentrated chooser",
+   "raw": "0.09",
+   "fmt": "verbatim",
+   "printed": "0.09"
+  },
+  "CALLS": {
+   "kind": "derived",
+   "how": "descriptives item8_cost_total.calls",
+   "raw": 454,
+   "fmt": "i0",
+   "printed": "454"
+  },
+  "OA": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part1",
+    "H_Muse_Order_Agreement",
+    "rho"
+   ],
+   "raw": 0.8970266495398688,
+   "fmt": "r3",
+   "printed": "0.897"
+  },
+  "OA_N": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part1",
+    "H_Muse_Order_Agreement",
+    "n"
+   ],
+   "raw": 112,
+   "fmt": "i0",
+   "printed": "112"
+  },
+  "OA_BAR": {
+   "kind": "rule",
+   "source": "osf/v64/scripts/score_core_v0_64.py",
+   "const": "confirm_floor_min_LOO_minus_0.05",
+   "raw": 0.8115295295218162,
+   "fmt": "r2",
+   "printed": "0.81"
+  },
+  "OA_SUB_LO": {
+   "kind": "derived",
+   "how": "min per_substrate rho, v0.19 to v0.22",
+   "raw": 0.9570672100891425,
+   "fmt": "r2",
+   "printed": "0.96"
+  },
+  "OA_SUB_HI": {
+   "kind": "derived",
+   "how": "max per_substrate rho, v0.19 to v0.22",
+   "raw": 0.9727149673501534,
+   "fmt": "r2",
+   "printed": "0.97"
+  },
+  "OA_SPIR": {
+   "kind": "derived",
+   "how": "per_substrate v0.23 (premium spirits)",
+   "raw": 0.669950960496253,
+   "fmt": "r2",
+   "printed": "0.67"
+  },
+  "C_M": {
+   "kind": "value",
+   "source": "osf/v64/v64_verdicts.json",
+   "path": [
+    "part1",
+    "H_Muse_Concentration",
+    "C_M"
+   ],
+   "raw": 0.34523711221512643,
+   "fmt": "r3",
+   "printed": "0.345"
+  },
+  "C_LO": {
+   "kind": "derived",
+   "how": "confirmed_band[0]",
+   "raw": 0.31603841486598294,
+   "fmt": "r2",
+   "printed": "0.32"
+  },
+  "C_HI": {
+   "kind": "derived",
+   "how": "confirmed_band[1]",
+   "raw": 0.43491869918699183,
+   "fmt": "r2",
+   "printed": "0.43"
+  },
+  "REC_N": {
+   "kind": "derived",
+   "how": "recognised_by_M",
+   "raw": 110,
+   "fmt": "i0",
+   "printed": "110"
+  },
+  "KNN_N": {
+   "kind": "derived",
+   "how": "KNN share x recognised, rounded",
+   "raw": 29,
+   "fmt": "i0",
+   "printed": "29"
+  },
+  "KNN_PCT": {
+   "kind": "derived",
+   "how": "KNN muse-spark-1.3",
+   "raw": 0.2636363636363636,
+   "fmt": "pct0",
+   "printed": "26%"
+  },
+  "KNN_PAN_LO": {
+   "kind": "derived",
+   "how": "min KNN of the panel",
+   "raw": 0.2909090909090909,
+   "fmt": "pct0",
+   "printed": "29%"
+  },
+  "KNN_PAN_HI": {
+   "kind": "derived",
+   "how": "max KNN of the panel",
+   "raw": 0.36036036036036034,
+   "fmt": "pct0",
+   "printed": "36%"
+  },
+  "AI_USE": {
+   "kind": "wording",
+   "source": "papers/v0_64/v0_64_paper_draft.md Declarations, Use of AI tools, verbatim",
+   "raw": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it.",
+   "fmt": "verbatim",
+   "printed": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it."
+  }
+ },
+ "report_code": "TS-BR-v0.64-r1",
+ "pdf": "reports/briefs/v0_64/TS-BR-v0.64-r1_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf",
+ "keys_used_in_text": [
+  "AI_USE",
+  "BAR",
+  "BAR_LOW",
+  "CALLS",
+  "CARS_N",
+  "CHANCE",
+  "C_HI",
+  "C_LO",
+  "C_M",
+  "FIRST_THIRD",
+  "H1",
+  "H1_HI",
+  "H1_LO",
+  "H1_N",
+  "H1_P",
+  "H2",
+  "H2_HI",
+  "H2_LO",
+  "H2_N",
+  "H3",
+  "H4_OR",
+  "KNN_N",
+  "KNN_PAN_HI",
+  "KNN_PAN_LO",
+  "KNN_PCT",
+  "OA",
+  "OA_BAR",
+  "OA_N",
+  "OA_SPIR",
+  "OA_SUB_HI",
+  "OA_SUB_LO",
+  "OPEN_N",
+  "OTHER_CARS",
+  "OTHER_N",
+  "OTHER_SPIRITS",
+  "OUTSIDE_N",
+  "PANELP",
+  "REC_N",
+  "RR_N",
+  "SD_HI",
+  "SD_LO",
+  "SHORT_N",
+  "TOP3_CARS",
+  "TOP3_COSM",
+  "TOP3_SKIN",
+  "TOP3_SPIR",
+  "TOYOTA_N",
+  "V46_MAX",
+  "V46_MIN",
+  "V46_OR",
+  "V46_POOLED"
+ ],
+ "digit_audit": {
+  "checked": 97,
+  "unknown": [],
+  "by_kind": {
+   "page number or note marker": 13,
+   "provenance value": 82,
+   "chart axis tick": 2
+  },
+  "non_result_tokens_removed": {
+   "code": 1,
+   "p_floor": 0,
+   "pointer": 0,
+   "versions": 9,
+   "osf": 1,
+   "files": 5,
+   "pct": 4,
+   "models": 2,
+   "years": 5,
+   "dates": 2,
+   "tier": 1,
+   "scale": 1
+  }
+ }
+}
