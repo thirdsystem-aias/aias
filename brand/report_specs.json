@@ -2393,6 +2393,28 @@
         "status": "current",
         "held": false,
         "note": "Tier 3 brief of the v0.65 cross-cultural identity-load paper (r1, 8c485a5; rebuilt at 344a0a5 with a colon in the PDF Title metadata, page text unchanged), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; shipped on the runner's defaults (Pablo, Nov 30, 2026, 12:02 pm). Review gate record reviews/TS-BR-v0.65-r1/2026-11-30.md. osf_path is the planned location beside the paper in OSF v65/paper/ (osf.io/ec6wh); staged in _runner_tmp/r1130b_v065, not yet deposited."
+      },
+      {
+        "code": "TS-BR-v0.64-r1",
+        "type": "BR",
+        "study": "v0.64",
+        "rev": "r1",
+        "title": "Asked to pick one brand for a buyer, Meta's Muse Spark model chose the brands it names most",
+        "date": "2026-12-10",
+        "date_source": "PDF CreationDate 2026-12-10 (not yet deposited or published)",
+        "tier": 3,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": "19cd289",
+        "repo_path": "reports/briefs/v0_64/TS-BR-v0.64-r1_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf",
+        "osf_path": "v64/paper/TS-BR-v0.64-r1_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf",
+        "osf_version": null,
+        "sha256": "6559dedfaf1c611e17369c2abbcc211acefe1506fea975d58924dcd5158c1bf5",
+        "sha256_source": "local build at 19cd289 (reports/briefs/v0_64/TS-BR-v0.64-r1_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf)",
+        "website": null,
+        "status": "current",
+        "held": false,
+        "note": "Tier 3 brief of the v0.64 Muse Spark paper (named to chosen and Presence repetition on one model), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; built by lane W48 from v64_verdicts.json (S-Q primary). osf_path is the planned location beside the paper in OSF v64/paper/ (osf.io/ec6wh); not yet deposited."
       }
     ]
   }
