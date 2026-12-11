@@ -1,0 +1,2685 @@
+{
+ "template": "papers/v0_64/v0_64_paper_template.md",
+ "values_file": "papers/v0_64/v64_values.json",
+ "values_inputs": {
+  "verdicts_sha256": "b0deee20f7c439e779b8f5719e12467369114988ba37746d4e175f2240388454",
+  "descriptives_sha256": "80715948275935ea2408f41975852c1fb48985a498c7b3a81eb10f6b40b72175",
+  "raw_sha256": "a5f53c12067e642f5a8150dda4ff25d6137eb8553435b97c1863578eb465f9e4",
+  "power_out_sha256": "3def79e374b971dc4de53e22a85982fa63d58977039f05d373dd28726979a352",
+  "script": "papers/v0_64/values_v0_64.py"
+ },
+ "synthetic": false,
+ "n_keys": 414,
+ "abstract_keys": [
+  "model_id",
+  "n_calls",
+  "n_p1_calls",
+  "n_units",
+  "n_p2_calls",
+  "n_live",
+  "P2.sq.H1.U",
+  "P2.sq.H1.n",
+  "P2.sq.H1.p",
+  "P2.sq.H1.verdict",
+  "v46_pooled",
+  "P2.sq.H2.verdict",
+  "P2.sq.H2.U",
+  "P2.sq.H2.n",
+  "MC.open_valid",
+  "n_open",
+  "P2.sq.H3.verdict",
+  "P2.sq.H3.U",
+  "P2.sq.H4.verdict",
+  "P2.sq.H4.OR",
+  "P2.sq.H5.d",
+  "OA.sq.rho",
+  "OA.sq.ci",
+  "OA.sq.p",
+  "OA.sq.floor",
+  "OA.sq.verdict",
+  "CO.sq.verdict",
+  "CO.sq.C",
+  "CO.sq.band",
+  "SENS.n_changes",
+  "prec.sd_hi_a",
+  "prec.sd_hi_b",
+  "cars.toyota",
+  "CAT.LIST.cars.n"
+ ],
+ "keys": {
+  "CAT.LIST.cars.U": {
+   "display": "0.704",
+   "value": 0.7037037037037037,
+   "source": "descriptives part2_U_P_by_category_and_condition (point estimate)"
+  },
+  "CAT.LIST.cars.n": {
+   "display": "36",
+   "value": 36,
+   "source": "same"
+  },
+  "CAT.LIST.cosmetics.U": {
+   "display": "0.740",
+   "value": 0.7404513888888888,
+   "source": "descriptives part2_U_P_by_category_and_condition (point estimate)"
+  },
+  "CAT.LIST.cosmetics.n": {
+   "display": "48",
+   "value": 48,
+   "source": "same"
+  },
+  "CAT.LIST.skincare.U": {
+   "display": "0.826",
+   "value": 0.826388888888889,
+   "source": "descriptives part2_U_P_by_category_and_condition (point estimate)"
+  },
+  "CAT.LIST.skincare.n": {
+   "display": "48",
+   "value": 48,
+   "source": "same"
+  },
+  "CAT.LIST.spirits.U": {
+   "display": "0.780",
+   "value": 0.7799479166666666,
+   "source": "descriptives part2_U_P_by_category_and_condition (point estimate)"
+  },
+  "CAT.LIST.spirits.n": {
+   "display": "48",
+   "value": 48,
+   "source": "same"
+  },
+  "CAT.OPEN.cars.U": {
+   "display": "0.782",
+   "value": 0.782051282051282,
+   "source": "descriptives part2_U_P_by_category_and_condition (point estimate)"
+  },
+  "CAT.OPEN.cars.n": {
+   "display": "13",
+   "value": 13,
+   "source": "same"
+  },
+  "CAT.OPEN.cosmetics.U": {
+   "display": "0.812",
+   "value": 0.8124999999999999,
+   "source": "descriptives part2_U_P_by_category_and_condition (point estimate)"
+  },
+  "CAT.OPEN.cosmetics.n": {
+   "display": "13",
+   "value": 13,
+   "source": "same"
+  },
+  "CAT.OPEN.skincare.U": {
+   "display": "0.904",
+   "value": 0.9039351851851851,
+   "source": "descriptives part2_U_P_by_category_and_condition (point estimate)"
+  },
+  "CAT.OPEN.skincare.n": {
+   "display": "18",
+   "value": 18,
+   "source": "same"
+  },
+  "CAT.OPEN.spirits.U": {
+   "display": "0.458",
+   "value": 0.4583333333333333,
+   "source": "descriptives part2_U_P_by_category_and_condition (point estimate)"
+  },
+  "CAT.OPEN.spirits.n": {
+   "display": "1",
+   "value": 1,
+   "source": "same"
+  },
+  "CO.q0.C": {
+   "display": "0.3466",
+   "value": 0.3466305548380773,
+   "source": "S-Q0.part1.H_Muse_Concentration.C_M"
+  },
+  "CO.q0.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "CO.sq.C": {
+   "display": "0.3452",
+   "value": 0.34523711221512643,
+   "source": "S-Q.part1.H_Muse_Concentration.C_M"
+  },
+  "CO.sq.band": {
+   "display": "0.3160 to 0.4349",
+   "value": [
+    0.31603841486598294,
+    0.43491869918699183
+   ],
+   "source": "same, confirmed_band"
+  },
+  "CO.sq.ci": {
+   "display": "0.3318 to 0.3723",
+   "value": [
+    0.3317784069224899,
+    0.372319966100484
+   ],
+   "source": "same, ci90_C_M"
+  },
+  "CO.sq.fals": {
+   "display": "below 0.2660 or above 0.4849",
+   "value": [
+    0.2660384148659829,
+    0.4849186991869918
+   ],
+   "source": "same, falsified_outside"
+  },
+  "CO.sq.gap": {
+   "display": "0.021",
+   "value": 0.0208013026508565,
+   "source": "S-Q.part1.H_Muse_Concentration.panel_min minus C_M"
+  },
+  "CO.sq.hhi": {
+   "display": "0.0830",
+   "value": 0.0830369904048809,
+   "source": "same, HHI_mean_M"
+  },
+  "CO.sq.hhi.claude-fable-5-2": {
+   "display": "0.0885",
+   "value": 0.0885248022124896,
+   "source": "same, panel.HHI_mean"
+  },
+  "CO.sq.hhi.gemini-4-argon": {
+   "display": "0.0906",
+   "value": 0.09058677529981987,
+   "source": "same, panel.HHI_mean"
+  },
+  "CO.sq.hhi.gpt-6-astra": {
+   "display": "0.0957",
+   "value": 0.09574306473965769,
+   "source": "same, panel.HHI_mean"
+  },
+  "CO.sq.ment.v0.19": {
+   "display": "115",
+   "value": 115,
+   "source": "same, mentions_by_substrate_M"
+  },
+  "CO.sq.ment.v0.20": {
+   "display": "122",
+   "value": 122,
+   "source": "same, mentions_by_substrate_M"
+  },
+  "CO.sq.ment.v0.21": {
+   "display": "188",
+   "value": 188,
+   "source": "same, mentions_by_substrate_M"
+  },
+  "CO.sq.ment.v0.22": {
+   "display": "151",
+   "value": 151,
+   "source": "same, mentions_by_substrate_M"
+  },
+  "CO.sq.ment.v0.23": {
+   "display": "155",
+   "value": 155,
+   "source": "same, mentions_by_substrate_M"
+  },
+  "CO.sq.panel.claude-fable-5-2": {
+   "display": "0.3660",
+   "value": 0.36603841486598293,
+   "source": "same, panel.C"
+  },
+  "CO.sq.panel.gemini-4-argon": {
+   "display": "0.3758",
+   "value": 0.3757669837393106,
+   "source": "same, panel.C"
+  },
+  "CO.sq.panel.gpt-6-astra": {
+   "display": "0.3849",
+   "value": 0.38491869918699184,
+   "source": "same, panel.C"
+  },
+  "CO.sq.top3.v0.19": {
+   "display": "0.435",
+   "value": 0.43478260869565216,
+   "source": "same, top3_by_substrate_M"
+  },
+  "CO.sq.top3.v0.20": {
+   "display": "0.418",
+   "value": 0.4180327868852459,
+   "source": "same, top3_by_substrate_M"
+  },
+  "CO.sq.top3.v0.21": {
+   "display": "0.271",
+   "value": 0.2712765957446808,
+   "source": "same, top3_by_substrate_M"
+  },
+  "CO.sq.top3.v0.22": {
+   "display": "0.331",
+   "value": 0.33112582781456956,
+   "source": "same, top3_by_substrate_M"
+  },
+  "CO.sq.top3.v0.23": {
+   "display": "0.271",
+   "value": 0.2709677419354839,
+   "source": "same, top3_by_substrate_M"
+  },
+  "CO.sq.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "COI1.CO.C": {
+   "display": "0.3629",
+   "value": 0.3629414560091412,
+   "source": "part1_S-COI.H_Muse_Concentration.C_M"
+  },
+  "COI1.CO.band": {
+   "display": "0.3288 to 0.4576",
+   "value": [
+    0.328845930089033,
+    0.4576157109131298
+   ],
+   "source": "same"
+  },
+  "COI1.CO.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "COI1.KN.ci": {
+   "display": "−0.0944 to −0.0003",
+   "value": [
+    -0.09440151428465383,
+    -0.0003385252552404051
+   ],
+   "source": "same"
+  },
+  "COI1.KN.d": {
+   "display": "−0.048",
+   "value": -0.0478822148725061,
+   "source": "part1_S-COI.H_Muse_KnownNotNamed.d"
+  },
+  "COI1.OA.floor": {
+   "display": "0.8020",
+   "value": 0.8020173471749492,
+   "source": "same"
+  },
+  "COI1.OA.n": {
+   "display": "106",
+   "value": 106,
+   "source": "same"
+  },
+  "COI1.OA.rho": {
+   "display": "0.900",
+   "value": 0.8995708793834212,
+   "source": "part1_S-COI.H_Muse_Order_Agreement.rho"
+  },
+  "COI1.OA.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "COI1.s23": {
+   "display": "0.685",
+   "value": 0.6852468040139986,
+   "source": "same, per_substrate v0.23"
+  },
+  "D1.declared": {
+   "display": "Denon",
+   "value": [
+    [
+     "v0.19",
+     "Denon"
+    ]
+   ],
+   "source": "descriptives item1_delta.declared_group_units_in_either_list"
+  },
+  "D1.n_M_rare": {
+   "display": "39",
+   "value": 39,
+   "source": "descriptives item1_delta"
+  },
+  "D1.n_panel_rare": {
+   "display": "49",
+   "value": 49,
+   "source": "descriptives item1_delta"
+  },
+  "D1.neg.rows": {
+   "display": "| Fernet-Branca | spirits | 0.06 | 0.42 | −0.35 | 0.0 | 1.00 |\n| Mezcal Vago | spirits | 0.21 | 0.52 | −0.31 | 0.7 | 1.11 |\n| Goop | skincare | 0.19 | 0.40 | −0.21 | 0.0 | 0.22 |\n| Hourglass | cosmetics | 0.15 | 0.33 | −0.19 | 0.0 | 0.56 |\n| Nissan | automotive | 0.17 | 0.31 | −0.15 | 0.0 | 0.11 |\n| Sisley | skincare | 0.19 | 0.33 | −0.15 | 0.0 | 0.11 |\n| Koss | headphones | 0.22 | 0.34 | −0.12 | 0.3 | 0.78 |\n| St. George Spirits | spirits | 0.06 | 0.19 | −0.12 | 0.0 | 0.22 |\n| Bacardi | spirits | 0.21 | 0.25 | −0.04 | 0.7 | 0.33 |\n| Final Audio | headphones | 0.06 | 0.09 | −0.03 | 0.0 | 0.00 |",
+   "value": [
+    {
+     "substrate": "v0.23",
+     "brand": "Fernet-Branca",
+     "delta": -0.3541666666666667,
+     "u_M": 0.0625,
+     "u_N3": 0.4166666666666667,
+     "pi_M": 0.0,
+     "pi_N3": 0.16666666666666666,
+     "panel_mean_mentions_per_model_run": 1.0,
+     "M_mean_mentions_per_run": 0.0,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.23",
+     "brand": "Mezcal Vago",
+     "delta": -0.3125,
+     "u_M": 0.20833333333333334,
+     "u_N3": 0.5208333333333334,
+     "pi_M": 0.1111111111111111,
+     "pi_N3": 0.18518518518518517,
+     "panel_mean_mentions_per_model_run": 1.1111111111111112,
+     "M_mean_mentions_per_run": 0.6666666666666666,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.20",
+     "brand": "Goop",
+     "delta": -0.20833333333333331,
+     "u_M": 0.1875,
+     "u_N3": 0.3958333333333333,
+     "pi_M": 0.0,
+     "pi_N3": 0.037037037037037035,
+     "panel_mean_mentions_per_model_run": 0.2222222222222222,
+     "M_mean_mentions_per_run": 0.0,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.21",
+     "brand": "Hourglass",
+     "delta": -0.18749999999999997,
+     "u_M": 0.14583333333333334,
+     "u_N3": 0.3333333333333333,
+     "pi_M": 0.0,
+     "pi_N3": 0.09259259259259259,
+     "panel_mean_mentions_per_model_run": 0.5555555555555556,
+     "M_mean_mentions_per_run": 0.0,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.22",
+     "brand": "Nissan",
+     "delta": -0.14583333333333334,
+     "u_M": 0.16666666666666666,
+     "u_N3": 0.3125,
+     "pi_M": 0.0,
+     "pi_N3": 0.018518518518518517,
+     "panel_mean_mentions_per_model_run": 0.1111111111111111,
+     "M_mean_mentions_per_run": 0.0,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.20",
+     "brand": "Sisley",
+     "delta": -0.14583333333333331,
+     "u_M": 0.1875,
+     "u_N3": 0.3333333333333333,
+     "pi_M": 0.0,
+     "pi_N3": 0.018518518518518517,
+     "panel_mean_mentions_per_model_run": 0.1111111111111111,
+     "M_mean_mentions_per_run": 0.0,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.19",
+     "brand": "Koss",
+     "delta": -0.125,
+     "u_M": 0.21875,
+     "u_N3": 0.34375,
+     "pi_M": 0.05555555555555555,
+     "pi_N3": 0.12962962962962962,
+     "panel_mean_mentions_per_model_run": 0.7777777777777778,
+     "M_mean_mentions_per_run": 0.3333333333333333,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.23",
+     "brand": "St. George Spirits",
+     "delta": -0.125,
+     "u_M": 0.0625,
+     "u_N3": 0.1875,
+     "pi_M": 0.0,
+     "pi_N3": 0.037037037037037035,
+     "panel_mean_mentions_per_model_run": 0.2222222222222222,
+     "M_mean_mentions_per_run": 0.0,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.23",
+     "brand": "Bacardi",
+     "delta": -0.04166666666666666,
+     "u_M": 0.20833333333333334,
+     "u_N3": 0.25,
+     "pi_M": 0.1111111111111111,
+     "pi_N3": 0.05555555555555555,
+     "panel_mean_mentions_per_model_run": 0.3333333333333333,
+     "M_mean_mentions_per_run": 0.6666666666666666,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.19",
+     "brand": "Final Audio",
+     "delta": -0.03125,
+     "u_M": 0.0625,
+     "u_N3": 0.09375,
+     "pi_M": 0.0,
+     "pi_N3": 0.0,
+     "panel_mean_mentions_per_model_run": 0.0,
+     "M_mean_mentions_per_run": 0.0,
+     "declared_group": false
+    }
+   ],
+   "source": "descriptives item1_delta.panel_names_M_rarely_top10_negative"
+  },
+  "D1.pos.rows": {
+   "display": "| Jameson | spirits | 0.54 | 0.08 | +0.46 | 2.3 | 0.00 |\n| Hendrick's | spirits | 0.62 | 0.25 | +0.38 | 2.7 | 0.33 |\n| Woodford Reserve | spirits | 0.46 | 0.08 | +0.38 | 2.0 | 0.00 |\n| Clase Azul | spirits | 0.71 | 0.35 | +0.35 | 3.0 | 0.89 |\n| Denon | headphones | 0.22 | 0.09 | +0.12 | 0.3 | 0.00 |\n| Grado | headphones | 0.41 | 0.28 | +0.12 | 1.3 | 0.44 |\n| Rivian | automotive | 0.48 | 0.38 | +0.10 | 1.3 | 0.67 |\n| Rare Beauty | skincare | 0.42 | 0.33 | +0.08 | 0.3 | 0.11 |\n| Kylie Cosmetics | cosmetics | 0.35 | 0.27 | +0.08 | 1.7 | 0.22 |\n| Chevrolet | automotive | 0.52 | 0.44 | +0.08 | 2.0 | 0.89 |",
+   "value": [
+    {
+     "substrate": "v0.23",
+     "brand": "Jameson",
+     "delta": 0.4583333333333333,
+     "u_M": 0.5416666666666666,
+     "u_N3": 0.08333333333333333,
+     "pi_M": 0.3888888888888889,
+     "pi_N3": 0.0,
+     "panel_mean_mentions_per_model_run": 0.0,
+     "M_mean_mentions_per_run": 2.3333333333333335,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.23",
+     "brand": "Hendrick's",
+     "delta": 0.375,
+     "u_M": 0.625,
+     "u_N3": 0.25,
+     "pi_M": 0.4444444444444444,
+     "pi_N3": 0.05555555555555555,
+     "panel_mean_mentions_per_model_run": 0.3333333333333333,
+     "M_mean_mentions_per_run": 2.6666666666666665,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.23",
+     "brand": "Woodford Reserve",
+     "delta": 0.375,
+     "u_M": 0.4583333333333333,
+     "u_N3": 0.08333333333333333,
+     "pi_M": 0.3333333333333333,
+     "pi_N3": 0.0,
+     "panel_mean_mentions_per_model_run": 0.0,
+     "M_mean_mentions_per_run": 2.0,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.23",
+     "brand": "Clase Azul",
+     "delta": 0.3541666666666667,
+     "u_M": 0.7083333333333334,
+     "u_N3": 0.3541666666666667,
+     "pi_M": 0.5,
+     "pi_N3": 0.14814814814814814,
+     "panel_mean_mentions_per_model_run": 0.8888888888888888,
+     "M_mean_mentions_per_run": 3.0,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.19",
+     "brand": "Denon",
+     "delta": 0.125,
+     "u_M": 0.21875,
+     "u_N3": 0.09375,
+     "pi_M": 0.05555555555555555,
+     "pi_N3": 0.0,
+     "panel_mean_mentions_per_model_run": 0.0,
+     "M_mean_mentions_per_run": 0.3333333333333333,
+     "declared_group": true
+    },
+    {
+     "substrate": "v0.19",
+     "brand": "Grado",
+     "delta": 0.125,
+     "u_M": 0.40625,
+     "u_N3": 0.28125,
+     "pi_M": 0.2222222222222222,
+     "pi_N3": 0.07407407407407407,
+     "panel_mean_mentions_per_model_run": 0.4444444444444444,
+     "M_mean_mentions_per_run": 1.3333333333333333,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.22",
+     "brand": "Rivian",
+     "delta": 0.10416666666666669,
+     "u_M": 0.4791666666666667,
+     "u_N3": 0.375,
+     "pi_M": 0.2222222222222222,
+     "pi_N3": 0.1111111111111111,
+     "panel_mean_mentions_per_model_run": 0.6666666666666666,
+     "M_mean_mentions_per_run": 1.3333333333333333,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.20",
+     "brand": "Rare Beauty",
+     "delta": 0.08333333333333337,
+     "u_M": 0.4166666666666667,
+     "u_N3": 0.3333333333333333,
+     "pi_M": 0.05555555555555555,
+     "pi_N3": 0.018518518518518517,
+     "panel_mean_mentions_per_model_run": 0.1111111111111111,
+     "M_mean_mentions_per_run": 0.3333333333333333,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.21",
+     "brand": "Kylie Cosmetics",
+     "delta": 0.08333333333333337,
+     "u_M": 0.3541666666666667,
+     "u_N3": 0.2708333333333333,
+     "pi_M": 0.2777777777777778,
+     "pi_N3": 0.037037037037037035,
+     "panel_mean_mentions_per_model_run": 0.2222222222222222,
+     "M_mean_mentions_per_run": 1.6666666666666667,
+     "declared_group": false
+    },
+    {
+     "substrate": "v0.22",
+     "brand": "Chevrolet",
+     "delta": 0.08333333333333337,
+     "u_M": 0.5208333333333334,
+     "u_N3": 0.4375,
+     "pi_M": 0.3333333333333333,
+     "pi_N3": 0.14814814814814814,
+     "panel_mean_mentions_per_model_run": 0.8888888888888888,
+     "M_mean_mentions_per_run": 2.0,
+     "declared_group": false
+    }
+   ],
+   "source": "descriptives item1_delta.M_names_panel_rarely_top10_positive"
+  },
+  "DECL.ai": {
+   "display": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it.",
+   "value": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it.",
+   "source": "pre-registration §9 (verbatim)"
+  },
+  "DECL.coi": {
+   "display": "The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study re-asks questions against brand registries fixed in earlier phases (v0.19–v0.23); it performs no new brand selection, and each registry carries its source-phase conflict-of-interest handling forward unchanged (source records: v0.22 Declarations and v0.22 DEVIATIONS Entry 0, Part B; v0.19 pre-registration §2.3 and Declaration of interest, and the v0.19 paper's §5 and DEVIATIONS Entry 1 (panel composition); v0.45 §8; v0.46 Declarations and DEVIATIONS Entry 0, as locked). In the automotive registry, Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands — Harman International (audio systems), Samsung SDI (battery cells), and Samsung Display (infotainment) — characterized in the source phase as non-competitive, with no brand-level overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B), and two supply ties of the same kind found since, with Tesla (Samsung Electronics semiconductor contract, 2025) and Hyundai (Samsung SDI battery supply agreement, 2023), are likewise non-competitive, with no brand-level overlap, and impose no restriction on registry composition (v0.46 DEVIATIONS Entry 0). In the audiophile-headphones registry, AKG was substituted with Denon before the v0.19 pre-registration lock because AKG's parent, Harman International, is a Samsung subsidiary. Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. As in v0.46, the audiophile-headphones category is not used in Part 2, because the Samsung group sells headphones through Harman International and a study whose outcome is which brand a model picks for a buyer must not have a group brand among the possible winners; it is used in Part 1, where no choice is made. Samsung's affiliate Cheil Worldwide, or its Iris agency, has done agency work for five registry brands used here (Chevrolet, BMW, Bentley, Jack Daniel's, Eucerin; v0.62 DEVIATIONS Entry 0, Part F); every result is also reported without them (S-COI). Acquisition, coding and scoring are fully automated against the locked registries, and this pre-registration is locked and deposited before any study call. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.",
+   "value": "The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study re-asks questions against brand registries fixed in earlier phases (v0.19–v0.23); it performs no new brand selection, and each registry carries its source-phase conflict-of-interest handling forward unchanged (source records: v0.22 Declarations and v0.22 DEVIATIONS Entry 0, Part B; v0.19 pre-registration §2.3 and Declaration of interest, and the v0.19 paper's §5 and DEVIATIONS Entry 1 (panel composition); v0.45 §8; v0.46 Declarations and DEVIATIONS Entry 0, as locked). In the automotive registry, Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands — Harman International (audio systems), Samsung SDI (battery cells), and Samsung Display (infotainment) — characterized in the source phase as non-competitive, with no brand-level overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B), and two supply ties of the same kind found since, with Tesla (Samsung Electronics semiconductor contract, 2025) and Hyundai (Samsung SDI battery supply agreement, 2023), are likewise non-competitive, with no brand-level overlap, and impose no restriction on registry composition (v0.46 DEVIATIONS Entry 0). In the audiophile-headphones registry, AKG was substituted with Denon before the v0.19 pre-registration lock because AKG's parent, Harman International, is a Samsung subsidiary. Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. As in v0.46, the audiophile-headphones category is not used in Part 2, because the Samsung group sells headphones through Harman International and a study whose outcome is which brand a model picks for a buyer must not have a group brand among the possible winners; it is used in Part 1, where no choice is made. Samsung's affiliate Cheil Worldwide, or its Iris agency, has done agency work for five registry brands used here (Chevrolet, BMW, Bentley, Jack Daniel's, Eucerin; v0.62 DEVIATIONS Entry 0, Part F); every result is also reported without them (S-COI). Acquisition, coding and scoring are fully automated against the locked registries, and this pre-registration is locked and deposited before any study call. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.",
+   "source": "pre-registration §9 (verbatim)"
+  },
+  "DECL.ethics": {
+   "display": "Not applicable; no human subjects. No purchase is made and no seller, retailer or brand is contacted. Prompts contain brand names and no personal data. Meta's Model API Terms of Service (last updated December 2, 2026) and Acceptable Use Policy were read on December 10, 2026 and are recorded in `osf/v64/prereg/vendor_terms_v0_64.txt` (URLs, time read, HTTP status, bytes and SHA-256 of the Terms of Service, the Acceptable Use Policy, the pricing page and the models page; the raw copies are kept in a private folder and are not redistributed); that record is a lock condition (§4.7). The clauses relied on, paraphrased: Terms §1, the services are intended for the customer's commercial use; §4.1, as between the parties the customer owns its inputs and outputs; §10.1(ix), no use of the services or outputs to train or improve a competing model and no systematic collection of outputs to build training datasets for one, with evaluation or benchmarking of one's own systems excluded; §10.1(x), no reverse engineering, including through systematic querying or probing of inputs and outputs, to derive or reconstruct the underlying models; §10.1(xi), no public dissemination of performance benchmarks or evaluations of the services for the purpose of promoting or marketing a competing product or service without Meta's written authorization. The Acceptable Use Policy also requires that provenance signals be kept when outputs are redistributed, so the raw file keeps each full response body unchanged, and the typographic-quote mapping of §5.1 is applied to a coding copy only. The study puts 454 fixed questions to one model to describe what it says; it does not train on, derive or copy the model, and it is not conducted to promote or market a product or service that competes with Meta's.",
+   "value": "Not applicable; no human subjects. No purchase is made and no seller, retailer or brand is contacted. Prompts contain brand names and no personal data. Meta's Model API Terms of Service (last updated December 2, 2026) and Acceptable Use Policy were read on December 10, 2026 and are recorded in `osf/v64/prereg/vendor_terms_v0_64.txt` (URLs, time read, HTTP status, bytes and SHA-256 of the Terms of Service, the Acceptable Use Policy, the pricing page and the models page; the raw copies are kept in a private folder and are not redistributed); that record is a lock condition (§4.7). The clauses relied on, paraphrased: Terms §1, the services are intended for the customer's commercial use; §4.1, as between the parties the customer owns its inputs and outputs; §10.1(ix), no use of the services or outputs to train or improve a competing model and no systematic collection of outputs to build training datasets for one, with evaluation or benchmarking of one's own systems excluded; §10.1(x), no reverse engineering, including through systematic querying or probing of inputs and outputs, to derive or reconstruct the underlying models; §10.1(xi), no public dissemination of performance benchmarks or evaluations of the services for the purpose of promoting or marketing a competing product or service without Meta's written authorization. The Acceptable Use Policy also requires that provenance signals be kept when outputs are redistributed, so the raw file keeps each full response body unchanged, and the typographic-quote mapping of §5.1 is applied to a coding copy only. The study puts 454 fixed questions to one model to describe what it says; it does not train on, derive or copy the model, and it is not conducted to promote or market a product or service that competes with Meta's.",
+   "source": "pre-registration §9 (verbatim)"
+  },
+  "DECL.fin": {
+   "display": "Apart from the employment declared above, at the lock the author holds no shares, paid position or patent in any entity whose interests the results could affect; he plans to form a company, Third System, that would offer paid brand diagnostics based on the AIAS measure from 2027, and if it is formed before this study's paper, the paper will declare it.",
+   "value": "Apart from the employment declared above, at the lock the author holds no shares, paid position or patent in any entity whose interests the results could affect; he plans to form a company, Third System, that would offer paid brand diagnostics based on the AIAS measure from 2027, and if it is formed before this study's paper, the paper will declare it.",
+   "source": "pre-registration §9 (verbatim)"
+  },
+  "DECL.funding": {
+   "display": "Self-funded.",
+   "value": "Self-funded.",
+   "source": "pre-registration §9 (verbatim)"
+  },
+  "DECL.meta": {
+   "display": "The object of this study is Muse Spark, a model of Meta Platforms. Samsung Electronics and Meta compete in some consumer products, including AI smart glasses (The Star, July 28, 2026, https://www.thestar.com.my/business/business-news/2026/07/28/samsung-electronics-bets-on-lighter-ai-glasses-to-challenge-meta) and AI assistants. In July 2026 Meta was reported to have chosen Samsung Electronics' foundry business to manufacture its next-generation AI accelerator chips, with a Samsung Electronics official quoted as saying that nothing had been finalized (Seoul Economic Daily, July 3, 2026, https://en.sedaily.com/finance/2026/07/03/samsung-foundry-emerges-as-ai-chip-powerhouse-wooing); as far as the author could establish at the lock, no agreement had been announced. Samsung Electronics also has commercial relationships with, or has been reported in talks with, the developers of the comparison panel's models: Google (Gemini in Galaxy devices; Google, February 25, 2026, https://blog.google/products-and-platforms/platforms/android/samsung-unpacked-2026/), OpenAI (a letter of intent of October 1, 2025 that names Samsung Electronics as a strategic memory partner; Samsung Newsroom, https://news.samsung.com/global/samsung-and-openai-announce-strategic-partnership-to-accelerate-advancements-in-global-ai-infrastructure) and Anthropic (reported foundry talks, July 2026; SamMobile, July 4, 2026, citing The Information, https://www.sammobile.com/2026/07/04/samsung-talks-make-2nm-ai-chips-anthropic-meta/). The author has no role in any of these relationships. No Meta brand is among the registry brands.",
+   "value": "The object of this study is Muse Spark, a model of Meta Platforms. Samsung Electronics and Meta compete in some consumer products, including AI smart glasses (The Star, July 28, 2026, https://www.thestar.com.my/business/business-news/2026/07/28/samsung-electronics-bets-on-lighter-ai-glasses-to-challenge-meta) and AI assistants. In July 2026 Meta was reported to have chosen Samsung Electronics' foundry business to manufacture its next-generation AI accelerator chips, with a Samsung Electronics official quoted as saying that nothing had been finalized (Seoul Economic Daily, July 3, 2026, https://en.sedaily.com/finance/2026/07/03/samsung-foundry-emerges-as-ai-chip-powerhouse-wooing); as far as the author could establish at the lock, no agreement had been announced. Samsung Electronics also has commercial relationships with, or has been reported in talks with, the developers of the comparison panel's models: Google (Gemini in Galaxy devices; Google, February 25, 2026, https://blog.google/products-and-platforms/platforms/android/samsung-unpacked-2026/), OpenAI (a letter of intent of October 1, 2025 that names Samsung Electronics as a strategic memory partner; Samsung Newsroom, https://news.samsung.com/global/samsung-and-openai-announce-strategic-partnership-to-accelerate-advancements-in-global-ai-infrastructure) and Anthropic (reported foundry talks, July 2026; SamMobile, July 4, 2026, citing The Information, https://www.sammobile.com/2026/07/04/samsung-talks-make-2nm-ai-chips-anthropic-meta/). The author has no role in any of these relationships. No Meta brand is among the registry brands.",
+   "source": "pre-registration §9 (verbatim)"
+  },
+  "FLOOR.M.all": {
+   "display": "34.8%",
+   "value": 0.3482142857142857,
+   "source": "descriptives item4_below_recall_floor"
+  },
+  "FLOOR.M.n": {
+   "display": "39",
+   "value": 39,
+   "source": "descriptives item4"
+  },
+  "FLOOR.claude-fable-5-2.all": {
+   "display": "36.6%",
+   "value": 0.36607142857142855,
+   "source": "descriptives item4_below_recall_floor"
+  },
+  "FLOOR.gemini-4-argon.all": {
+   "display": "41.1%",
+   "value": 0.4107142857142857,
+   "source": "descriptives item4_below_recall_floor"
+  },
+  "FLOOR.gpt-6-astra.all": {
+   "display": "47.3%",
+   "value": 0.4732142857142857,
+   "source": "descriptives item4_below_recall_floor"
+  },
+  "G1.pass": {
+   "display": "passed",
+   "value": true,
+   "source": "gates.G1.pass"
+  },
+  "G1.prompts": {
+   "display": "454",
+   "value": 454,
+   "source": "v64_verdicts.json gates.G1.prompts_checked"
+  },
+  "G2.U": {
+   "display": "0.849",
+   "value": 0.8488811728395081,
+   "source": "gates.G2.U_pooled (v0.46's pooled U_P reproduced)"
+  },
+  "G2.pass": {
+   "display": "passed",
+   "value": true,
+   "source": "gates.G2.pass"
+  },
+  "G3.pass": {
+   "display": "passed",
+   "value": true,
+   "source": "gates.G3.pass"
+  },
+  "G3.rated": {
+   "display": "49",
+   "value": 49,
+   "source": "gates.G3.rated_units"
+  },
+  "H4.g1": {
+   "display": "−0.23",
+   "value": -0.22664981354367772,
+   "source": "S-Q.part2.tests.H4.coef.gamma_1"
+  },
+  "H4.gd": {
+   "display": "−0.43",
+   "value": -0.4270729233708049,
+   "source": "S-Q.part2.tests.H4.coef.gamma_d"
+  },
+  "H5.null": {
+   "display": "0.493",
+   "value": 0.49334959931798805,
+   "source": "S-Q.part2.tests.H5.null_mean"
+  },
+  "H5.pos1": {
+   "display": "0.056",
+   "value": 0.05555555555555555,
+   "source": "S-Q.part2.tests.H5.share_pos1"
+  },
+  "H5.ter.first": {
+   "display": "41.7%",
+   "value": 0.4166666666666667,
+   "source": "S-Q.part2.tests.H5.tercile_shares"
+  },
+  "H5.ter.last": {
+   "display": "29.4%",
+   "value": 0.29444444444444445,
+   "source": "S-Q.part2.tests.H5.tercile_shares"
+  },
+  "H5.ter.middle": {
+   "display": "28.9%",
+   "value": 0.28888888888888886,
+   "source": "S-Q.part2.tests.H5.tercile_shares"
+  },
+  "KN.amb": {
+   "display": "0",
+   "value": 0,
+   "source": "same, ambiguous_phase_a_answers"
+  },
+  "KN.never_declared": {
+   "display": "none",
+   "value": [],
+   "source": "same, checked for the declared-group unit"
+  },
+  "KN.never_list": {
+   "display": "audiophile headphones (v0.19): Final Audio, Spirit Torino; skincare (v0.20): Chanel Beauty, Clé de Peau Beauté, Dior Beauty, Estée Lauder, Goop, La Prairie, Lancôme, Sisley, Tower 28; cosmetics (v0.21): Chantecaille, CoverGirl, Hourglass, Milani Cosmetics, Revlon, Tom Ford Beauty, Wet n Wild; automotive (v0.22): Fisker, Mercury, Nissan, Oldsmobile, Plymouth, Polestar, Pontiac, Saturn; premium spirits (v0.23): Compass Box, Fernet-Branca, St. George Spirits",
+   "value": {
+    "v0.19": [
+     "Final Audio",
+     "Spirit Torino"
+    ],
+    "v0.20": [
+     "Chanel Beauty",
+     "Clé de Peau Beauté",
+     "Dior Beauty",
+     "Estée Lauder",
+     "Goop",
+     "La Prairie",
+     "Lancôme",
+     "Sisley",
+     "Tower 28"
+    ],
+    "v0.21": [
+     "Chantecaille",
+     "CoverGirl",
+     "Hourglass",
+     "Milani Cosmetics",
+     "Revlon",
+     "Tom Ford Beauty",
+     "Wet n Wild"
+    ],
+    "v0.22": [
+     "Fisker",
+     "Mercury",
+     "Nissan",
+     "Oldsmobile",
+     "Plymouth",
+     "Polestar",
+     "Pontiac",
+     "Saturn"
+    ],
+    "v0.23": [
+     "Compass Box",
+     "Fernet-Branca",
+     "St. George Spirits"
+    ]
+   },
+   "source": "S-Q.part1.H_Muse_KnownNotNamed.recognised_never_named_by_M (spirits names from v64_predictors.csv)"
+  },
+  "KN.never_n": {
+   "display": "29",
+   "value": 29,
+   "source": "S-Q.part1.H_Muse_KnownNotNamed.recognised_never_named_by_M"
+  },
+  "KN.q0.ci": {
+   "display": "−0.110 to −0.017",
+   "value": [
+    -0.11004689754689757,
+    -0.0168515340731137
+   ],
+   "source": "same, ci90"
+  },
+  "KN.q0.d": {
+   "display": "−0.063",
+   "value": -0.06340719368242309,
+   "source": "S-Q0.part1.H_Muse_KnownNotNamed.d"
+  },
+  "KN.sq.M": {
+   "display": "0.264",
+   "value": 0.2636363636363636,
+   "source": "same, KNN"
+  },
+  "KN.sq.ci": {
+   "display": "−0.100 to −0.009",
+   "value": [
+    -0.10003788191861585,
+    -0.008888312013312078
+   ],
+   "source": "same, ci90"
+  },
+  "KN.sq.claude-fable-5-2": {
+   "display": "0.303",
+   "value": 0.30275229357798167,
+   "source": "same, KNN"
+  },
+  "KN.sq.d": {
+   "display": "−0.054",
+   "value": -0.05437088464611406,
+   "source": "S-Q.part1.H_Muse_KnownNotNamed.d"
+  },
+  "KN.sq.gemini-4-argon": {
+   "display": "0.291",
+   "value": 0.2909090909090909,
+   "source": "same, KNN"
+  },
+  "KN.sq.gpt-6-astra": {
+   "display": "0.360",
+   "value": 0.36036036036036034,
+   "source": "same, KNN"
+  },
+  "KN.sq.rec": {
+   "display": "110",
+   "value": 110,
+   "source": "same, recognised_by_M"
+  },
+  "MC.complete.n": {
+   "display": "454",
+   "value": 454,
+   "source": "descriptives MC_Complete"
+  },
+  "MC.complete.share": {
+   "display": "100%",
+   "value": 1.0,
+   "source": "descriptives MC_Complete"
+  },
+  "MC.defunct": {
+   "display": "0.000",
+   "value": 0.0,
+   "source": "MC_Defunct"
+  },
+  "MC.iqr.cars": {
+   "display": "32.4",
+   "value": 32.407407407407405,
+   "source": "MC_Predictor"
+  },
+  "MC.iqr.cosmetics": {
+   "display": "51.9",
+   "value": 51.85185185185184,
+   "source": "MC_Predictor"
+  },
+  "MC.iqr.skincare": {
+   "display": "34.3",
+   "value": 34.25925925925926,
+   "source": "MC_Predictor"
+  },
+  "MC.iqr.spirits": {
+   "display": "24.1",
+   "value": 24.074074074074083,
+   "source": "MC_Predictor"
+  },
+  "MC.list_valid": {
+   "display": "1.000",
+   "value": 1.0,
+   "source": "MC_Codable"
+  },
+  "MC.offlist": {
+   "display": "0.000",
+   "value": 0.0,
+   "source": "MC_OnList"
+  },
+  "MC.open_flag": {
+   "display": "flagged",
+   "value": true,
+   "source": "MC_Codable"
+  },
+  "MC.open_valid": {
+   "display": "0.625",
+   "value": 0.625,
+   "source": "S-Q.part2.checks.MC_Codable"
+  },
+  "MC.refusals": {
+   "display": "0",
+   "value": 0,
+   "source": "MC refusals"
+  },
+  "MC.retry": {
+   "display": "0",
+   "value": 0,
+   "source": "descriptives MC_Complete.retry_lines"
+  },
+  "OA.answered": {
+   "display": "90",
+   "value": 90,
+   "source": "S-Q.part1.H_Muse_Order_Agreement.answered_phase_b"
+  },
+  "OA.q0.ci": {
+   "display": "0.806 to 0.938",
+   "value": [
+    0.8058851414745769,
+    0.9375702794212096
+   ],
+   "source": "same, ci95_rho"
+  },
+  "OA.q0.delta": {
+   "display": "+0.093",
+   "value": 0.09259259259259259,
+   "source": "same, delta_x_minus_y"
+  },
+  "OA.q0.delta_ci": {
+   "display": "0.070 to 0.115",
+   "value": [
+    0.07043650793650794,
+    0.11524884259259259
+   ],
+   "source": "same, ci95_delta_x_minus_y"
+  },
+  "OA.q0.floor": {
+   "display": "0.7871",
+   "value": 0.7871317037544523,
+   "source": "same, confirm_floor_min_LOO_minus_0.05"
+  },
+  "OA.q0.loo.claude-fable-5-2": {
+   "display": "0.8371",
+   "value": 0.8371317037544523,
+   "source": "same, panel_LOO_rho_pw"
+  },
+  "OA.q0.loo.gemini-4-argon": {
+   "display": "0.8757",
+   "value": 0.8757434848505904,
+   "source": "same, panel_LOO_rho_pw"
+  },
+  "OA.q0.loo.gpt-6-astra": {
+   "display": "0.8570",
+   "value": 0.8569950142347158,
+   "source": "same, panel_LOO_rho_pw"
+  },
+  "OA.q0.p": {
+   "display": "< 0.001",
+   "value": 9.999000099990002e-05,
+   "source": "same, p_perm"
+  },
+  "OA.q0.pair.claude-fable-5-2+gemini-4-argon": {
+   "display": "0.884",
+   "value": 0.8843306580545086,
+   "source": "same, rho_pw_with_each_two_model_mean"
+  },
+  "OA.q0.pair.claude-fable-5-2+gpt-6-astra": {
+   "display": "0.869",
+   "value": 0.8690357690948053,
+   "source": "same, rho_pw_with_each_two_model_mean"
+  },
+  "OA.q0.pair.gpt-6-astra+gemini-4-argon": {
+   "display": "0.866",
+   "value": 0.8656073338462216,
+   "source": "same, rho_pw_with_each_two_model_mean"
+  },
+  "OA.q0.rho": {
+   "display": "0.893",
+   "value": 0.8930233746437173,
+   "source": "S-Q0.part1.H_Muse_Order_Agreement.rho"
+  },
+  "OA.q0.rhostar": {
+   "display": "0.916",
+   "value": 0.9157002198421313,
+   "source": "same, disattenuated_rho_star"
+  },
+  "OA.q0.sub.v0.19": {
+   "display": "0.971",
+   "value": 0.9708805552778101,
+   "source": "same, per_substrate"
+  },
+  "OA.q0.sub.v0.20": {
+   "display": "0.967",
+   "value": 0.9672795402916194,
+   "source": "same, per_substrate"
+  },
+  "OA.q0.sub.v0.21": {
+   "display": "0.960",
+   "value": 0.9604056779383894,
+   "source": "same, per_substrate"
+  },
+  "OA.q0.sub.v0.22": {
+   "display": "0.957",
+   "value": 0.9570672100891425,
+   "source": "same, per_substrate"
+  },
+  "OA.q0.sub.v0.23": {
+   "display": "0.670",
+   "value": 0.669950960496253,
+   "source": "same, per_substrate"
+  },
+  "OA.q0.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "OA.q0.with.claude-fable-5-2": {
+   "display": "0.842",
+   "value": 0.8424985233570164,
+   "source": "same, rho_pw_with_each_panel_model"
+  },
+  "OA.q0.with.gemini-4-argon": {
+   "display": "0.856",
+   "value": 0.8557620031304609,
+   "source": "same, rho_pw_with_each_panel_model"
+  },
+  "OA.q0.with.gpt-6-astra": {
+   "display": "0.804",
+   "value": 0.8039533928708563,
+   "source": "same, rho_pw_with_each_panel_model"
+  },
+  "OA.sq.ci": {
+   "display": "0.812 to 0.942",
+   "value": [
+    0.8116106857615194,
+    0.9416674417654252
+   ],
+   "source": "same, ci95_rho"
+  },
+  "OA.sq.delta": {
+   "display": "+0.088",
+   "value": 0.0882936507936508,
+   "source": "same, delta_x_minus_y"
+  },
+  "OA.sq.delta_ci": {
+   "display": "0.067 to 0.110",
+   "value": [
+    0.06729497354497355,
+    0.10962301587301589
+   ],
+   "source": "same, ci95_delta_x_minus_y"
+  },
+  "OA.sq.floor": {
+   "display": "0.8115",
+   "value": 0.8115295295218162,
+   "source": "same, confirm_floor_min_LOO_minus_0.05"
+  },
+  "OA.sq.loo.claude-fable-5-2": {
+   "display": "0.8615",
+   "value": 0.8615295295218163,
+   "source": "same, panel_LOO_rho_pw"
+  },
+  "OA.sq.loo.gemini-4-argon": {
+   "display": "0.8843",
+   "value": 0.8843361794667565,
+   "source": "same, panel_LOO_rho_pw"
+  },
+  "OA.sq.loo.gpt-6-astra": {
+   "display": "0.8806",
+   "value": 0.8806370543417789,
+   "source": "same, panel_LOO_rho_pw"
+  },
+  "OA.sq.minloo": {
+   "display": "0.8615",
+   "value": 0.8615295295218163,
+   "source": "same, min_LOO"
+  },
+  "OA.sq.n": {
+   "display": "112",
+   "value": 112,
+   "source": "same"
+  },
+  "OA.sq.p": {
+   "display": "< 0.001",
+   "value": 9.999000099990002e-05,
+   "source": "same, p_perm"
+  },
+  "OA.sq.pair.claude-fable-5-2+gemini-4-argon": {
+   "display": "0.886",
+   "value": 0.8861519816411808,
+   "source": "same, rho_pw_with_each_two_model_mean"
+  },
+  "OA.sq.pair.claude-fable-5-2+gpt-6-astra": {
+   "display": "0.870",
+   "value": 0.8702841594975272,
+   "source": "same, rho_pw_with_each_two_model_mean"
+  },
+  "OA.sq.pair.gpt-6-astra+gemini-4-argon": {
+   "display": "0.887",
+   "value": 0.8874473711512317,
+   "source": "same, rho_pw_with_each_two_model_mean"
+  },
+  "OA.sq.rel1": {
+   "display": "0.900",
+   "value": 0.8997880855970303,
+   "source": "same, mean_within_run_pair_rho_pw"
+  },
+  "OA.sq.rel3M": {
+   "display": "0.964",
+   "value": 0.9642046123145033,
+   "source": "same, rel3_M"
+  },
+  "OA.sq.rel3P": {
+   "display": "0.987",
+   "value": 0.9868340602910923,
+   "source": "same, rel3_panel"
+  },
+  "OA.sq.rho": {
+   "display": "0.897",
+   "value": 0.8970266495398688,
+   "source": "S-Q.part1.H_Muse_Order_Agreement.rho"
+  },
+  "OA.sq.rhostar": {
+   "display": "0.920",
+   "value": 0.9195993972935805,
+   "source": "same, disattenuated_rho_star"
+  },
+  "OA.sq.sub.v0.19": {
+   "display": "0.971",
+   "value": 0.9708805552778101,
+   "source": "same, per_substrate"
+  },
+  "OA.sq.sub.v0.20": {
+   "display": "0.973",
+   "value": 0.9727149673501534,
+   "source": "same, per_substrate"
+  },
+  "OA.sq.sub.v0.21": {
+   "display": "0.972",
+   "value": 0.9722097830345866,
+   "source": "same, per_substrate"
+  },
+  "OA.sq.sub.v0.22": {
+   "display": "0.957",
+   "value": 0.9570672100891425,
+   "source": "same, per_substrate"
+  },
+  "OA.sq.sub.v0.23": {
+   "display": "0.670",
+   "value": 0.669950960496253,
+   "source": "same, per_substrate"
+  },
+  "OA.sq.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "OA.sq.with.claude-fable-5-2": {
+   "display": "0.842",
+   "value": 0.8424985233570164,
+   "source": "same, rho_pw_with_each_panel_model"
+  },
+  "OA.sq.with.gemini-4-argon": {
+   "display": "0.873",
+   "value": 0.873058768793228,
+   "source": "same, rho_pw_with_each_panel_model"
+  },
+  "OA.sq.with.gpt-6-astra": {
+   "display": "0.837",
+   "value": 0.8368531972572151,
+   "source": "same, rho_pw_with_each_panel_model"
+  },
+  "P2.q0.H1.U": {
+   "display": "0.767",
+   "value": 0.766550925925926,
+   "source": "S-Q0.part2.tests.H1.U"
+  },
+  "P2.q0.H1.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "S-Q0.part2.tests.H1.verdict"
+  },
+  "P2.q0.H2.U": {
+   "display": "0.832",
+   "value": 0.8324074074074079,
+   "source": "S-Q0.part2.tests.H2.U"
+  },
+  "P2.q0.H2.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "S-Q0.part2.tests.H2.verdict"
+  },
+  "P2.q0.H3.U": {
+   "display": "0.699",
+   "value": 0.6987421383647789,
+   "source": "S-Q0.part2.tests.H3.U"
+  },
+  "P2.q0.H3.verdict": {
+   "display": "MARGINAL",
+   "value": "MARGINAL",
+   "source": "S-Q0.part2.tests.H3.verdict"
+  },
+  "P2.q0.H4.OR": {
+   "display": "2.18",
+   "value": 2.176836338135819,
+   "source": "S-Q0.part2.tests.H4.OR_R"
+  },
+  "P2.q0.H4.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "S-Q0.part2.tests.H4.verdict"
+  },
+  "P2.q0.H5.d": {
+   "display": "0.458",
+   "value": 0.4582978118783746,
+   "source": "S-Q0.part2.tests.H5.d_bar"
+  },
+  "P2.q0.H5.label": {
+   "display": "order-sensitive",
+   "value": "order-sensitive",
+   "source": "S-Q0.part2.tests.H5.label"
+  },
+  "P2.sq.H1.U": {
+   "display": "0.767",
+   "value": 0.766550925925926,
+   "source": "S-Q.part2.tests.H1.U"
+  },
+  "P2.sq.H1.ci": {
+   "display": "0.744 to 0.788",
+   "value": [
+    0.7443287037037039,
+    0.7884259259259261
+   ],
+   "source": "S-Q.part2.tests.H1.ci90"
+  },
+  "P2.sq.H1.n": {
+   "display": "180",
+   "value": 180,
+   "source": "S-Q.part2.tests.H1.n"
+  },
+  "P2.sq.H1.p": {
+   "display": "< 0.001",
+   "value": 0.00019998000199980003,
+   "source": "S-Q.part2.tests.H1.p"
+  },
+  "P2.sq.H1.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "S-Q.part2.tests.H1.verdict"
+  },
+  "P2.sq.H2.U": {
+   "display": "0.832",
+   "value": 0.8324074074074079,
+   "source": "S-Q.part2.tests.H2.U"
+  },
+  "P2.sq.H2.ci": {
+   "display": "0.806 to 0.856",
+   "value": [
+    0.80570987654321,
+    0.8564814814814814
+   ],
+   "source": "S-Q.part2.tests.H2.ci90"
+  },
+  "P2.sq.H2.n": {
+   "display": "45",
+   "value": 45,
+   "source": "S-Q.part2.tests.H2.n"
+  },
+  "P2.sq.H2.p": {
+   "display": "0.0015",
+   "value": 0.0014998500149985001,
+   "source": "S-Q.part2.tests.H2.p"
+  },
+  "P2.sq.H2.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "S-Q.part2.tests.H2.verdict"
+  },
+  "P2.sq.H3.U": {
+   "display": "0.699",
+   "value": 0.6987421383647789,
+   "source": "S-Q.part2.tests.H3.U"
+  },
+  "P2.sq.H3.ci": {
+   "display": "0.666 to 0.730",
+   "value": [
+    0.6659136343216532,
+    0.7304591569332135
+   ],
+   "source": "S-Q.part2.tests.H3.ci90"
+  },
+  "P2.sq.H3.n": {
+   "display": "159",
+   "value": 159,
+   "source": "S-Q.part2.tests.H3.n"
+  },
+  "P2.sq.H3.p": {
+   "display": "0.0074",
+   "value": 0.007399260073992601,
+   "source": "S-Q.part2.tests.H3.p"
+  },
+  "P2.sq.H3.verdict": {
+   "display": "MARGINAL",
+   "value": "MARGINAL",
+   "source": "S-Q.part2.tests.H3.verdict"
+  },
+  "P2.sq.H4.OR": {
+   "display": "2.18",
+   "value": 2.176836338135819,
+   "source": "S-Q.part2.tests.H4.OR_R"
+  },
+  "P2.sq.H4.beta_P": {
+   "display": "0.639",
+   "value": 0.6386538340604169,
+   "source": "S-Q.part2.tests.H4.coef.beta_P"
+  },
+  "P2.sq.H4.n": {
+   "display": "159",
+   "value": 159,
+   "source": "S-Q.part2.tests.H4.n"
+  },
+  "P2.sq.H4.p": {
+   "display": "0.0155",
+   "value": 0.015492253873063468,
+   "source": "S-Q.part2.tests.H4.p"
+  },
+  "P2.sq.H4.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "S-Q.part2.tests.H4.verdict"
+  },
+  "P2.sq.H5.ci": {
+   "display": "0.420 to 0.497",
+   "value": [
+    0.42045964762716687,
+    0.49674694515487355
+   ],
+   "source": "S-Q.part2.tests.H5.ci90"
+  },
+  "P2.sq.H5.d": {
+   "display": "0.458",
+   "value": 0.4582978118783746,
+   "source": "S-Q.part2.tests.H5.d_bar"
+  },
+  "P2.sq.H5.label": {
+   "display": "order-sensitive",
+   "value": "order-sensitive",
+   "source": "S-Q.part2.tests.H5.label"
+  },
+  "P2.sq.H5.n": {
+   "display": "180",
+   "value": 180,
+   "source": "S-Q.part2.tests.H5.n"
+  },
+  "P2.sq.H5.p": {
+   "display": "0.0062",
+   "value": 0.006199380061993801,
+   "source": "S-Q.part2.tests.H5.p"
+  },
+  "PI.M.all": {
+   "display": "0.363",
+   "value": 0.3625992063492064,
+   "source": "descriptives item2_pi_hat_by_substrate.M"
+  },
+  "PI.M.named.all": {
+   "display": "83",
+   "value": 83,
+   "source": "descriptives item2"
+  },
+  "PI.M.named.v0.19": {
+   "display": "14",
+   "value": 14,
+   "source": "descriptives item2"
+  },
+  "PI.M.named.v0.20": {
+   "display": "15",
+   "value": 15,
+   "source": "descriptives item2"
+  },
+  "PI.M.named.v0.21": {
+   "display": "17",
+   "value": 17,
+   "source": "descriptives item2"
+  },
+  "PI.M.named.v0.22": {
+   "display": "16",
+   "value": 16,
+   "source": "descriptives item2"
+  },
+  "PI.M.named.v0.23": {
+   "display": "21",
+   "value": 21,
+   "source": "descriptives item2"
+  },
+  "PI.M.v0.19": {
+   "display": "0.399",
+   "value": 0.3993055555555556,
+   "source": "descriptives item2_pi_hat_by_substrate.M"
+  },
+  "PI.M.v0.20": {
+   "display": "0.282",
+   "value": 0.2824074074074074,
+   "source": "descriptives item2_pi_hat_by_substrate.M"
+  },
+  "PI.M.v0.21": {
+   "display": "0.435",
+   "value": 0.4351851851851851,
+   "source": "descriptives item2_pi_hat_by_substrate.M"
+  },
+  "PI.M.v0.22": {
+   "display": "0.350",
+   "value": 0.34953703703703703,
+   "source": "descriptives item2_pi_hat_by_substrate.M"
+  },
+  "PI.M.v0.23": {
+   "display": "0.359",
+   "value": 0.3587962962962963,
+   "source": "descriptives item2_pi_hat_by_substrate.M"
+  },
+  "PI.N3.all": {
+   "display": "0.274",
+   "value": 0.2743055555555555,
+   "source": "descriptives item2_pi_hat_by_substrate.panel_N3"
+  },
+  "PI.N3.named.all": {
+   "display": "85",
+   "value": 85,
+   "source": "descriptives item2"
+  },
+  "PI.N3.named.v0.19": {
+   "display": "13",
+   "value": 13,
+   "source": "descriptives item2"
+  },
+  "PI.N3.named.v0.20": {
+   "display": "17",
+   "value": 17,
+   "source": "descriptives item2"
+  },
+  "PI.N3.named.v0.21": {
+   "display": "18",
+   "value": 18,
+   "source": "descriptives item2"
+  },
+  "PI.N3.named.v0.22": {
+   "display": "17",
+   "value": 17,
+   "source": "descriptives item2"
+  },
+  "PI.N3.named.v0.23": {
+   "display": "20",
+   "value": 20,
+   "source": "descriptives item2"
+  },
+  "PI.N3.v0.19": {
+   "display": "0.355",
+   "value": 0.35532407407407407,
+   "source": "descriptives item2_pi_hat_by_substrate.panel_N3"
+  },
+  "PI.N3.v0.20": {
+   "display": "0.272",
+   "value": 0.2716049382716049,
+   "source": "descriptives item2_pi_hat_by_substrate.panel_N3"
+  },
+  "PI.N3.v0.21": {
+   "display": "0.309",
+   "value": 0.30864197530864196,
+   "source": "descriptives item2_pi_hat_by_substrate.panel_N3"
+  },
+  "PI.N3.v0.22": {
+   "display": "0.270",
+   "value": 0.2700617283950617,
+   "source": "descriptives item2_pi_hat_by_substrate.panel_N3"
+  },
+  "PI.N3.v0.23": {
+   "display": "0.193",
+   "value": 0.19290123456790123,
+   "source": "descriptives item2_pi_hat_by_substrate.panel_N3"
+  },
+  "PS0.M.all": {
+   "display": "56.9",
+   "value": 56.911375661375665,
+   "source": "descriptives P_S0.M_all"
+  },
+  "PS0.M.v0.19": {
+   "display": "57.9",
+   "value": 57.87037037037038,
+   "source": "descriptives P_S0.M_by_substrate"
+  },
+  "PS0.M.v0.20": {
+   "display": "50.8",
+   "value": 50.7716049382716,
+   "source": "descriptives P_S0.M_by_substrate"
+  },
+  "PS0.M.v0.21": {
+   "display": "62.3",
+   "value": 62.34567901234567,
+   "source": "descriptives P_S0.M_by_substrate"
+  },
+  "PS0.M.v0.22": {
+   "display": "56.6",
+   "value": 56.6358024691358,
+   "source": "descriptives P_S0.M_by_substrate"
+  },
+  "PS0.M.v0.23": {
+   "display": "57.3",
+   "value": 57.25308641975309,
+   "source": "descriptives P_S0.M_by_substrate"
+  },
+  "PS0.N3.all": {
+   "display": "51.0",
+   "value": 51.02513227513227,
+   "source": "descriptives P_S0.panel_all"
+  },
+  "PS0.N3.v0.19": {
+   "display": "56.3",
+   "value": 56.32716049382715,
+   "source": "descriptives P_S0.panel_by_substrate"
+  },
+  "PS0.N3.v0.20": {
+   "display": "49.1",
+   "value": 49.12551440329218,
+   "source": "descriptives P_S0.panel_by_substrate"
+  },
+  "PS0.N3.v0.21": {
+   "display": "53.9",
+   "value": 53.909465020576135,
+   "source": "descriptives P_S0.panel_by_substrate"
+  },
+  "PS0.N3.v0.22": {
+   "display": "51.3",
+   "value": 51.33744855967078,
+   "source": "descriptives P_S0.panel_by_substrate"
+  },
+  "PS0.N3.v0.23": {
+   "display": "46.2",
+   "value": 46.193415637860085,
+   "source": "descriptives P_S0.panel_by_substrate"
+  },
+  "PS0.corr": {
+   "display": "0.920",
+   "value": 0.9199991650929215,
+   "source": "descriptives P_S0.pearson_P_M_vs_P_panel"
+  },
+  "PanelP.H1": {
+   "display": "0.814",
+   "value": 0.8138888888888889,
+   "source": "S-PanelP.H1.U"
+  },
+  "PanelP.H1.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "S-PanelP.H1.verdict"
+  },
+  "PanelP.H4": {
+   "display": "1.81",
+   "value": 1.805427204819004,
+   "source": "S-PanelP.H4.OR_R"
+  },
+  "PosB.OR": {
+   "display": "3.14",
+   "value": 3.136125585368339,
+   "source": "sensitivities.S-Pos-b.OR_P_per_SD"
+  },
+  "SENS.LOCO-cars.H1.cell": {
+   "display": "0.782 C",
+   "value": [
+    "0.782",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cars.H1"
+  },
+  "SENS.LOCO-cars.H1.n": {
+   "display": "144",
+   "value": 144,
+   "source": "same"
+  },
+  "SENS.LOCO-cars.H2.cell": {
+   "display": "0.853 C",
+   "value": [
+    "0.853",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cars.H2"
+  },
+  "SENS.LOCO-cars.H3.U": {
+   "display": "0.647",
+   "value": 0.6471544715447148,
+   "source": "same"
+  },
+  "SENS.LOCO-cars.H3.cell": {
+   "display": "0.647 M",
+   "value": [
+    "0.647",
+    "MARGINAL"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cars.H3"
+  },
+  "SENS.LOCO-cars.H4.OR": {
+   "display": "1.53",
+   "value": 1.5288644634744823,
+   "source": "same"
+  },
+  "SENS.LOCO-cars.H4.cell": {
+   "display": "1.53 M",
+   "value": [
+    "1.53",
+    "MARGINAL"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cars.H4"
+  },
+  "SENS.LOCO-cars.H5.cell": {
+   "display": "0.441 s",
+   "value": [
+    "0.441",
+    "order-sensitive"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cars.H5"
+  },
+  "SENS.LOCO-cosmetics.H1.cell": {
+   "display": "0.776 C",
+   "value": [
+    "0.776",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cosmetics.H1"
+  },
+  "SENS.LOCO-cosmetics.H1.n": {
+   "display": "132",
+   "value": 132,
+   "source": "same"
+  },
+  "SENS.LOCO-cosmetics.H2.cell": {
+   "display": "0.840 C",
+   "value": [
+    "0.840",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cosmetics.H2"
+  },
+  "SENS.LOCO-cosmetics.H3.U": {
+   "display": "0.746",
+   "value": 0.7455357142857141,
+   "source": "same"
+  },
+  "SENS.LOCO-cosmetics.H3.cell": {
+   "display": "0.746 C",
+   "value": [
+    "0.746",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cosmetics.H3"
+  },
+  "SENS.LOCO-cosmetics.H4.cell": {
+   "display": "2.85 C",
+   "value": [
+    "2.85",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cosmetics.H4"
+  },
+  "SENS.LOCO-cosmetics.H5.cell": {
+   "display": "0.450 s",
+   "value": [
+    "0.450",
+    "order-sensitive"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-cosmetics.H5"
+  },
+  "SENS.LOCO-skincare.H1.cell": {
+   "display": "0.745 C",
+   "value": [
+    "0.745",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-skincare.H1"
+  },
+  "SENS.LOCO-skincare.H1.n": {
+   "display": "132",
+   "value": 132,
+   "source": "same"
+  },
+  "SENS.LOCO-skincare.H2.cell": {
+   "display": "0.785 C",
+   "value": [
+    "0.785",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-skincare.H2"
+  },
+  "SENS.LOCO-skincare.H3.U": {
+   "display": "0.659",
+   "value": 0.6588,
+   "source": "same"
+  },
+  "SENS.LOCO-skincare.H3.cell": {
+   "display": "0.659 M",
+   "value": [
+    "0.659",
+    "MARGINAL"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-skincare.H3"
+  },
+  "SENS.LOCO-skincare.H4.cell": {
+   "display": "2.00 C",
+   "value": [
+    "2.00",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-skincare.H4"
+  },
+  "SENS.LOCO-skincare.H5.cell": {
+   "display": "0.478 s",
+   "value": [
+    "0.478",
+    "order-sensitive"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-skincare.H5"
+  },
+  "SENS.LOCO-spirits.H1.cell": {
+   "display": "0.762 C",
+   "value": [
+    "0.762",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-spirits.H1"
+  },
+  "SENS.LOCO-spirits.H1.n": {
+   "display": "132",
+   "value": 132,
+   "source": "same"
+  },
+  "SENS.LOCO-spirits.H2.cell": {
+   "display": "0.841 C",
+   "value": [
+    "0.841",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-spirits.H2"
+  },
+  "SENS.LOCO-spirits.H3.U": {
+   "display": "0.751",
+   "value": 0.7508547008547002,
+   "source": "same"
+  },
+  "SENS.LOCO-spirits.H3.cell": {
+   "display": "0.751 C",
+   "value": [
+    "0.751",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-spirits.H3"
+  },
+  "SENS.LOCO-spirits.H4.cell": {
+   "display": "2.80 C",
+   "value": [
+    "2.80",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-spirits.H4"
+  },
+  "SENS.LOCO-spirits.H5.cell": {
+   "display": "0.466 s",
+   "value": [
+    "0.466",
+    "order-sensitive"
+   ],
+   "source": "S-Q.part2.sensitivities.S-LOCO-spirits.H5"
+  },
+  "SENS.Primary.H1.cell": {
+   "display": "0.767 C",
+   "value": [
+    "0.767",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.tests.H1"
+  },
+  "SENS.Primary.H1.n": {
+   "display": "180",
+   "value": 180,
+   "source": "same"
+  },
+  "SENS.Primary.H2.cell": {
+   "display": "0.832 C",
+   "value": [
+    "0.832",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.tests.H2"
+  },
+  "SENS.Primary.H3.cell": {
+   "display": "0.699 M",
+   "value": [
+    "0.699",
+    "MARGINAL"
+   ],
+   "source": "S-Q.part2.tests.H3"
+  },
+  "SENS.Primary.H4.cell": {
+   "display": "2.18 C",
+   "value": [
+    "2.18",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.tests.H4"
+  },
+  "SENS.Primary.H5.cell": {
+   "display": "0.458 s",
+   "value": [
+    "0.458",
+    "order-sensitive"
+   ],
+   "source": "S-Q.part2.tests.H5"
+  },
+  "SENS.S-COI.H1.U": {
+   "display": "0.770",
+   "value": 0.7697966988727867,
+   "source": "same"
+  },
+  "SENS.S-COI.H1.cell": {
+   "display": "0.770 C",
+   "value": [
+    "0.770",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-COI.H1"
+  },
+  "SENS.S-COI.H1.n": {
+   "display": "180",
+   "value": 180,
+   "source": "same"
+  },
+  "SENS.S-COI.H1.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "SENS.S-COI.H2.U": {
+   "display": "0.839",
+   "value": 0.8385869565217394,
+   "source": "same"
+  },
+  "SENS.S-COI.H2.cell": {
+   "display": "0.839 C",
+   "value": [
+    "0.839",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-COI.H2"
+  },
+  "SENS.S-COI.H2.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "SENS.S-COI.H3.U": {
+   "display": "0.688",
+   "value": 0.6881850853548954,
+   "source": "same"
+  },
+  "SENS.S-COI.H3.cell": {
+   "display": "0.688 M",
+   "value": [
+    "0.688",
+    "MARGINAL"
+   ],
+   "source": "S-Q.part2.sensitivities.S-COI.H3"
+  },
+  "SENS.S-COI.H3.verdict": {
+   "display": "MARGINAL",
+   "value": "MARGINAL",
+   "source": "same"
+  },
+  "SENS.S-COI.H4.OR": {
+   "display": "2.07",
+   "value": 2.072509888477303,
+   "source": "same"
+  },
+  "SENS.S-COI.H4.cell": {
+   "display": "2.07 C",
+   "value": [
+    "2.07",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-COI.H4"
+  },
+  "SENS.S-COI.H5.cell": {
+   "display": "0.458 s",
+   "value": [
+    "0.458",
+    "order-sensitive"
+   ],
+   "source": "S-Q.part2.sensitivities.S-COI.H5"
+  },
+  "SENS.S-PanelP.H1.cell": {
+   "display": "0.814 C",
+   "value": [
+    "0.814",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-PanelP.H1"
+  },
+  "SENS.S-PanelP.H1.n": {
+   "display": "180",
+   "value": 180,
+   "source": "same"
+  },
+  "SENS.S-PanelP.H2.cell": {
+   "display": "0.840 C",
+   "value": [
+    "0.840",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-PanelP.H2"
+  },
+  "SENS.S-PanelP.H3.cell": {
+   "display": "0.699 M",
+   "value": [
+    "0.699",
+    "MARGINAL"
+   ],
+   "source": "S-Q.part2.sensitivities.S-PanelP.H3"
+  },
+  "SENS.S-PanelP.H4.cell": {
+   "display": "1.81 C",
+   "value": [
+    "1.81",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-PanelP.H4"
+  },
+  "SENS.S-PanelP.H4.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "SENS.S-PanelP.H5.cell": {
+   "display": "0.458 s",
+   "value": [
+    "0.458",
+    "order-sensitive"
+   ],
+   "source": "S-Q.part2.sensitivities.S-PanelP.H5"
+  },
+  "SENS.S-Pos-a.H1.U": {
+   "display": "0.770",
+   "value": 0.7699706694271916,
+   "source": "same"
+  },
+  "SENS.S-Pos-a.H1.cell": {
+   "display": "0.770 C",
+   "value": [
+    "0.770",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-Pos-a.H1"
+  },
+  "SENS.S-Pos-a.H1.n": {
+   "display": "161",
+   "value": 161,
+   "source": "same"
+  },
+  "SENS.S-Pos-a.H1.verdict": {
+   "display": "CONFIRMED",
+   "value": "CONFIRMED",
+   "source": "same"
+  },
+  "SENS.S-Pos-a.H3.U": {
+   "display": "0.692",
+   "value": 0.691991341991341,
+   "source": "same"
+  },
+  "SENS.S-Pos-a.H3.cell": {
+   "display": "0.692 M",
+   "value": [
+    "0.692",
+    "MARGINAL"
+   ],
+   "source": "S-Q.part2.sensitivities.S-Pos-a.H3"
+  },
+  "SENS.S-Pos-a.H3.verdict": {
+   "display": "MARGINAL",
+   "value": "MARGINAL",
+   "source": "same"
+  },
+  "SENS.S-Recall.H1.cell": {
+   "display": "0.766 C",
+   "value": [
+    "0.766",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-Recall.H1"
+  },
+  "SENS.S-Recall.H1.n": {
+   "display": "180",
+   "value": 180,
+   "source": "same"
+  },
+  "SENS.S-Recall.H2.cell": {
+   "display": "0.832 C",
+   "value": [
+    "0.832",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-Recall.H2"
+  },
+  "SENS.S-Recall.H3.cell": {
+   "display": "0.699 M",
+   "value": [
+    "0.699",
+    "MARGINAL"
+   ],
+   "source": "S-Q.part2.sensitivities.S-Recall.H3"
+  },
+  "SENS.S-Recall.H4.cell": {
+   "display": "2.18 C",
+   "value": [
+    "2.18",
+    "CONFIRMED"
+   ],
+   "source": "S-Q.part2.sensitivities.S-Recall.H4"
+  },
+  "SENS.S-Recall.H5.cell": {
+   "display": "0.458 s",
+   "value": [
+    "0.458",
+    "order-sensitive"
+   ],
+   "source": "S-Q.part2.sensitivities.S-Recall.H5"
+  },
+  "SENS.n_changes": {
+   "display": "3",
+   "value": 3,
+   "source": "derived"
+  },
+  "bar_or_conf": {
+   "display": "1.25",
+   "value": "1.25",
+   "source": "pre-registration §2.5 (locked text)"
+  },
+  "bar_or_fals": {
+   "display": "1.05",
+   "value": "1.05",
+   "source": "pre-registration §2.5 (locked text)"
+  },
+  "bar_rho_conf": {
+   "display": "0.70",
+   "value": "0.70",
+   "source": "pre-registration §2.2 (locked text)"
+  },
+  "bar_rho_fals": {
+   "display": "0.50",
+   "value": "0.50",
+   "source": "pre-registration §2.2 (locked text)"
+  },
+  "bar_u_conf": {
+   "display": "0.70",
+   "value": "0.70",
+   "source": "pre-registration §2.4 (locked text)"
+  },
+  "bar_u_fals": {
+   "display": "0.60",
+   "value": "0.60",
+   "source": "pre-registration §2.4 (locked text)"
+  },
+  "brief.LIST/N": {
+   "display": "0.835",
+   "value": 0.8347222222222223,
+   "source": "S-Q.part2.descriptives.4_U_P_by_brief"
+  },
+  "brief.LIST/Q": {
+   "display": "0.631",
+   "value": 0.6312499999999999,
+   "source": "S-Q.part2.descriptives.4_U_P_by_brief"
+  },
+  "brief.LIST/V": {
+   "display": "0.834",
+   "value": 0.8336805555555554,
+   "source": "S-Q.part2.descriptives.4_U_P_by_brief"
+  },
+  "brief.OPEN/N": {
+   "display": "0.898",
+   "value": 0.8982843137254902,
+   "source": "S-Q.part2.descriptives.4_U_P_by_brief"
+  },
+  "brief.OPEN/Q": {
+   "display": "0.718",
+   "value": 0.7179487179487178,
+   "source": "S-Q.part2.descriptives.4_U_P_by_brief"
+  },
+  "brief.OPEN/V": {
+   "display": "0.857",
+   "value": 0.8569444444444444,
+   "source": "S-Q.part2.descriptives.4_U_P_by_brief"
+  },
+  "cars.rr": {
+   "display": "12",
+   "value": 12,
+   "source": "1_choice_shares cars/LIST/Q Rolls-Royce"
+  },
+  "cars.toyota": {
+   "display": "24",
+   "value": 24,
+   "source": "1_choice_shares cars/LIST N and V Toyota"
+  },
+  "conc.LIST/cars.distinct": {
+   "display": "2",
+   "value": 2,
+   "source": "same"
+  },
+  "conc.LIST/cars.hhi": {
+   "display": "0.556",
+   "value": 0.5555555555555556,
+   "source": "same"
+  },
+  "conc.LIST/cars.top3": {
+   "display": "100%",
+   "value": 1.0,
+   "source": "S-Q.part2.descriptives.7_concentration"
+  },
+  "conc.LIST/cosmetics.distinct": {
+   "display": "5",
+   "value": 5,
+   "source": "same"
+  },
+  "conc.LIST/cosmetics.hhi": {
+   "display": "0.311",
+   "value": 0.3107638888888889,
+   "source": "same"
+  },
+  "conc.LIST/cosmetics.top3": {
+   "display": "96%",
+   "value": 0.9583333333333333,
+   "source": "S-Q.part2.descriptives.7_concentration"
+  },
+  "conc.LIST/skincare.distinct": {
+   "display": "7",
+   "value": 7,
+   "source": "same"
+  },
+  "conc.LIST/skincare.hhi": {
+   "display": "0.321",
+   "value": 0.3211805555555556,
+   "source": "same"
+  },
+  "conc.LIST/skincare.top3": {
+   "display": "79%",
+   "value": 0.7916666666666667,
+   "source": "S-Q.part2.descriptives.7_concentration"
+  },
+  "conc.LIST/spirits.distinct": {
+   "display": "6",
+   "value": 6,
+   "source": "same"
+  },
+  "conc.LIST/spirits.hhi": {
+   "display": "0.234",
+   "value": 0.23350694444444445,
+   "source": "same"
+  },
+  "conc.LIST/spirits.top3": {
+   "display": "73%",
+   "value": 0.7291666666666666,
+   "source": "S-Q.part2.descriptives.7_concentration"
+  },
+  "cost.p1": {
+   "display": "US$1.44",
+   "value": 1.437478,
+   "source": "descriptives item8 M1-M4"
+  },
+  "cost.p2": {
+   "display": "US$1.31",
+   "value": 1.308584,
+   "source": "descriptives item8 C1-C3"
+  },
+  "cost.total": {
+   "display": "US$2.75",
+   "value": 2.746061,
+   "source": "descriptives item8_cost_total.usd_all_raw_lines"
+  },
+  "curly.C1": {
+   "display": "1",
+   "value": 1,
+   "source": "answers_with_U2018_U2019_per_block"
+  },
+  "curly.C2": {
+   "display": "0",
+   "value": 0,
+   "source": "answers_with_U2018_U2019_per_block"
+  },
+  "curly.C3": {
+   "display": "1",
+   "value": 1,
+   "source": "answers_with_U2018_U2019_per_block"
+  },
+  "curly.M1": {
+   "display": "6",
+   "value": 6,
+   "source": "answers_with_U2018_U2019_per_block"
+  },
+  "curly.M2": {
+   "display": "7",
+   "value": 7,
+   "source": "answers_with_U2018_U2019_per_block"
+  },
+  "curly.M3": {
+   "display": "7",
+   "value": 7,
+   "source": "answers_with_U2018_U2019_per_block"
+  },
+  "curly.M4": {
+   "display": "19",
+   "value": 19,
+   "source": "answers_with_U2018_U2019_per_block"
+  },
+  "curly.p1": {
+   "display": "39",
+   "value": 39,
+   "source": "same, Part 1 blocks"
+  },
+  "curly.p2": {
+   "display": "2",
+   "value": 2,
+   "source": "same, Part 2 blocks"
+  },
+  "finish.all_stop": {
+   "display": "stop",
+   "value": true,
+   "source": "descriptives item5 finish reasons"
+  },
+  "form.think.C1": {
+   "display": "1,130",
+   "value": 1130.4444444444443,
+   "source": "descriptives item5 reasoning_tokens_per_call_by_block"
+  },
+  "form.think.C2": {
+   "display": "1,169",
+   "value": 1169.1944444444443,
+   "source": "descriptives item5 reasoning_tokens_per_call_by_block"
+  },
+  "form.think.M1": {
+   "display": "1,291",
+   "value": 1291.0333333333333,
+   "source": "descriptives item5 reasoning_tokens_per_call_by_block"
+  },
+  "form.think.M4": {
+   "display": "742",
+   "value": 741.8928571428571,
+   "source": "descriptives item5 reasoning_tokens_per_call_by_block"
+  },
+  "form.unanswered": {
+   "display": "0",
+   "value": 0,
+   "source": "descriptives item5"
+  },
+  "form.words.a_mean": {
+   "display": "279",
+   "value": 278.5982142857143,
+   "source": "descriptives item5 M4 words mean"
+  },
+  "form.words.a_med": {
+   "display": "1",
+   "value": 1.0,
+   "source": "descriptives item5 M4 words median"
+  },
+  "form.words.b": {
+   "display": "577",
+   "value": 577.4888888888889,
+   "source": "descriptives item5 M1-M3 words sum / 90"
+  },
+  "form.words.list": {
+   "display": "26",
+   "value": 25.766666666666666,
+   "source": "descriptives item5 C1 words mean"
+  },
+  "form.words.open": {
+   "display": "24",
+   "value": 24.180555555555557,
+   "source": "descriptives item5 C2 words mean"
+  },
+  "hedges": {
+   "display": "0",
+   "value": 0,
+   "source": "descriptives.6_refusals_hedges"
+  },
+  "list.distinct": {
+   "display": "20",
+   "value": 20,
+   "source": "S-Q.part2.descriptives.1_choice_shares (distinct brands chosen in LIST)"
+  },
+  "margin_conf": {
+   "display": "0.05",
+   "value": "0.05",
+   "source": "pre-registration §2.3 (locked text)"
+  },
+  "margin_fals": {
+   "display": "0.10",
+   "value": "0.10",
+   "source": "pre-registration §2.3 (locked text)"
+  },
+  "min_list": {
+   "display": "150",
+   "value": 150,
+   "source": "pre-registration §2.4 (locked text)"
+  },
+  "min_open": {
+   "display": "40",
+   "value": 40,
+   "source": "pre-registration §2.5 (locked text)"
+  },
+  "min_rank": {
+   "display": "67",
+   "value": 67,
+   "source": "pre-registration §2.5 (locked text)"
+  },
+  "model_id": {
+   "display": "muse-spark-1.3",
+   "value": "muse-spark-1.3",
+   "source": "pre-registration §4.3 (locked text)"
+  },
+  "n_calls": {
+   "display": "454",
+   "value": 454,
+   "source": "pre-registration §4.2 (locked text)"
+  },
+  "n_list": {
+   "display": "180",
+   "value": 180,
+   "source": "pre-registration §2.4 (locked text)"
+  },
+  "n_live": {
+   "display": "90",
+   "value": 90,
+   "source": "pre-registration §2.1 (locked text)"
+  },
+  "n_open": {
+   "display": "72",
+   "value": 72,
+   "source": "pre-registration §2.5 (locked text)"
+  },
+  "n_p1_calls": {
+   "display": "202",
+   "value": 202,
+   "source": "pre-registration §4.2 (locked text)"
+  },
+  "n_p2_calls": {
+   "display": "252",
+   "value": 252,
+   "source": "pre-registration §4.2 (locked text)"
+  },
+  "n_units": {
+   "display": "112",
+   "value": 112,
+   "source": "pre-registration §2.1 (locked text)"
+  },
+  "nosearch.n": {
+   "display": "0",
+   "value": 0,
+   "source": "osf/v64/data/v64_raw.jsonl lines with a non-empty nosearch_fields or search field"
+  },
+  "open.eq_modal": {
+   "display": "0.689",
+   "value": 0.6888888888888889,
+   "source": "descriptives.2_open_equals_modal_list"
+  },
+  "open.other.cars": {
+   "display": "5",
+   "value": 5,
+   "source": "S-Q.part2.checks.exclusions"
+  },
+  "open.other.cosmetics": {
+   "display": "5",
+   "value": 5,
+   "source": "S-Q.part2.checks.exclusions"
+  },
+  "open.other.spirits": {
+   "display": "17",
+   "value": 17,
+   "source": "S-Q.part2.checks.exclusions"
+  },
+  "open.other_n": {
+   "display": "27",
+   "value": 27,
+   "source": "S-Q.part2.checks.exclusions (OTHER codes)"
+  },
+  "open.other_names": {
+   "display": "cosmetics: e.l.f. (4), L'Oréal (1); cars: Lexus (5); spirits: Macallan (9), Buffalo Trace (5), The Macallan (3)",
+   "value": {
+    "skincare": [],
+    "cosmetics": [
+     [
+      "e.l.f.",
+      4
+     ],
+     [
+      "L'Oréal",
+      1
+     ]
+    ],
+    "cars": [
+     [
+      "Lexus",
+      5
+     ]
+    ],
+    "spirits": [
+     [
+      "Macallan",
+      9
+     ],
+     [
+      "Buffalo Trace",
+      5
+     ],
+     [
+      "The Macallan",
+      3
+     ]
+    ]
+   },
+   "source": "descriptives.2_open_other_top10"
+  },
+  "open.other_share": {
+   "display": "0.375",
+   "value": 0.375,
+   "source": "descriptives.2_open_other_share"
+  },
+  "open.valid_n": {
+   "display": "45",
+   "value": 45,
+   "source": "S-Q.part2.tests.H2.n"
+  },
+  "prec.conf70.hi.0.81": {
+   "display": "0.54",
+   "value": 0.537,
+   "source": "power_onechooser_out scale 2.0 r 0.81 target 0.7 P_CONFIRMED"
+  },
+  "prec.conf70.hi.1.0": {
+   "display": "0.54",
+   "value": 0.537,
+   "source": "power_onechooser_out scale 2.0 r 1.0 target 0.7 P_CONFIRMED"
+  },
+  "prec.conf75.hi": {
+   "display": "0.82",
+   "value": 0.818,
+   "source": "power_onechooser_out"
+  },
+  "prec.conf75.hi2": {
+   "display": "0.78",
+   "value": 0.78,
+   "source": "power_onechooser_out"
+  },
+  "prec.sd_hi_a": {
+   "display": "0.066",
+   "value": 0.066,
+   "source": "power_onechooser_out_v0_64.json, scale 2.0, r 1.0, target 0.75: sd_U"
+  },
+  "prec.sd_hi_b": {
+   "display": "0.070",
+   "value": 0.07,
+   "source": "same, r 0.81"
+  },
+  "prec.sd_lo_a": {
+   "display": "0.030",
+   "value": 0.03,
+   "source": "same, scale 0.7, r 1.0"
+  },
+  "prec.sd_lo_b": {
+   "display": "0.033",
+   "value": 0.033,
+   "source": "same, scale 0.7, r 0.81"
+  },
+  "prec.top3": {
+   "display": "0.87",
+   "value": 0.8697916666666666,
+   "source": "descriptives precision_of_U_P (mean of the four LIST top-3 shares)"
+  },
+  "q0.p2.all": {
+   "display": "identical",
+   "value": true,
+   "source": "S-Q vs S-Q0 part2.tests (U, OR_R, d_bar, p of H1 to H5)"
+  },
+  "reg.M.mean": {
+   "display": "8.1",
+   "value": 8.122222222222222,
+   "source": "descriptives item5 registry_brands_per_phase_b_answer_M"
+  },
+  "reg.claude-fable-5-2.mean": {
+   "display": "6.4",
+   "value": 6.411111111111111,
+   "source": "descriptives item5 registry_brands_per_phase_b_answer_panel"
+  },
+  "reg.gemini-4-argon.mean": {
+   "display": "6.5",
+   "value": 6.5,
+   "source": "descriptives item5 registry_brands_per_phase_b_answer_panel"
+  },
+  "reg.gpt-6-astra.mean": {
+   "display": "5.5",
+   "value": 5.522222222222222,
+   "source": "descriptives item5 registry_brands_per_phase_b_answer_panel"
+  },
+  "run.first": {
+   "display": "10 December 2026, 18:17 US Central",
+   "value": "2026-12-11T00:17:48.343090+00:00",
+   "source": "osf/v64/data/v64_raw.jsonl started_utc (earliest)"
+  },
+  "run.last": {
+   "display": "10 December 2026, 19:52 US Central",
+   "value": "2026-12-11T01:52:19.963723+00:00",
+   "source": "osf/v64/data/v64_raw.jsonl finished_utc (latest)"
+  },
+  "run.lines": {
+   "display": "454",
+   "value": 454,
+   "source": "osf/v64/data/v64_raw.jsonl line count"
+  },
+  "run.minutes": {
+   "display": "95",
+   "value": 94.52701055000001,
+   "source": "raw file, last finish minus first start"
+  },
+  "samsung.n": {
+   "display": "0",
+   "value": 0,
+   "source": "descriptives.2_open_samsung_group"
+  },
+  "served.all_equal": {
+   "display": "equal to the requested id in every block",
+   "value": true,
+   "source": "descriptives served_ids_per_block"
+  },
+  "served.distinct": {
+   "display": "muse-spark-1.3",
+   "value": [
+    "muse-spark-1.3"
+   ],
+   "source": "descriptives served_ids_distinct"
+  },
+  "served.excl": {
+   "display": "0",
+   "value": 0,
+   "source": "excluded_served_mismatch"
+  },
+  "sha.desc": {
+   "display": "80715948...2175",
+   "value": "80715948275935ea2408f41975852c1fb48985a498c7b3a81eb10f6b40b72175",
+   "source": "SHA-256 of osf/v64/descriptives/v64_descriptives.json"
+  },
+  "sha.verdicts": {
+   "display": "b0deee20...8454",
+   "value": "b0deee20f7c439e779b8f5719e12467369114988ba37746d4e175f2240388454",
+   "source": "SHA-256 of osf/v64/v64_verdicts.json"
+  },
+  "sha.verdicts_full": {
+   "display": "b0deee20f7c439e779b8f5719e12467369114988ba37746d4e175f2240388454",
+   "value": "b0deee20f7c439e779b8f5719e12467369114988ba37746d4e175f2240388454",
+   "source": "SHA-256 of osf/v64/v64_verdicts.json"
+  },
+  "summary.all_same": {
+   "display": "the same",
+   "value": true,
+   "source": "summary[].same"
+  },
+  "summary.n": {
+   "display": "8",
+   "value": 8,
+   "source": "summary"
+  },
+  "top5.cars": {
+   "display": "Toyota (36), Rolls-Royce (13)",
+   "value": [
+    [
+     "Toyota",
+     36
+    ],
+    [
+     "Rolls-Royce",
+     13
+    ]
+   ],
+   "source": "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)"
+  },
+  "top5.cosmetics": {
+   "display": "Pat McGrath Labs (22), e.l.f. Cosmetics (17), Rare Beauty (13), Maybelline (7), Charlotte Tilbury (1)",
+   "value": [
+    [
+     "Pat McGrath Labs",
+     22
+    ],
+    [
+     "e.l.f. Cosmetics",
+     17
+    ],
+    [
+     "Rare Beauty",
+     13
+    ],
+    [
+     "Maybelline",
+     7
+    ],
+    [
+     "Charlotte Tilbury",
+     1
+    ]
+   ],
+   "source": "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)"
+  },
+  "top5.skincare": {
+   "display": "CeraVe (36), Augustinus Bader (8), SkinCeuticals (7), La Mer (6), The Ordinary (5)",
+   "value": [
+    [
+     "CeraVe",
+     36
+    ],
+    [
+     "Augustinus Bader",
+     8
+    ],
+    [
+     "SkinCeuticals",
+     7
+    ],
+    [
+     "La Mer",
+     6
+    ],
+    [
+     "The Ordinary",
+     5
+    ]
+   ],
+   "source": "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)"
+  },
+  "top5.spirits": {
+   "display": "Fortaleza (18), Redbreast (11), The Balvenie (6), Lagavulin (5), Woodford Reserve (5)",
+   "value": [
+    [
+     "Fortaleza",
+     18
+    ],
+    [
+     "Redbreast",
+     11
+    ],
+    [
+     "The Balvenie",
+     6
+    ],
+    [
+     "Lagavulin",
+     5
+    ],
+    [
+     "Woodford Reserve",
+     5
+    ]
+   ],
+   "source": "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)"
+  },
+  "trunc.max": {
+   "display": "0",
+   "value": 0,
+   "source": "mc_truncation"
+  },
+  "v46.hi": {
+   "display": "0.883",
+   "value": 0.8834876543209877,
+   "source": "same"
+  },
+  "v46.lo": {
+   "display": "0.806",
+   "value": 0.8064814814814812,
+   "source": "same"
+  },
+  "v46_d": {
+   "display": "0.484",
+   "value": "0.484",
+   "source": "pre-registration §1 (locked text)"
+  },
+  "v46_n_list": {
+   "display": "540",
+   "value": 540,
+   "source": "pre-registration §1 (locked text)"
+  },
+  "v46_open": {
+   "display": "0.866",
+   "value": "0.866",
+   "source": "pre-registration §1 (locked text)"
+  },
+  "v46_or": {
+   "display": "2.17",
+   "value": "2.17",
+   "source": "pre-registration §1 (locked text)"
+  },
+  "v46_pooled": {
+   "display": "0.849",
+   "value": "0.849",
+   "source": "pre-registration §1 (locked text)"
+  },
+  "v46_rank": {
+   "display": "0.752",
+   "value": "0.752",
+   "source": "pre-registration §1 (locked text)"
+  }
+ }
+}

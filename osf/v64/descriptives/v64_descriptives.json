@@ -1,0 +1,2393 @@
+{
+ "phase": "v0.64",
+ "coding": "S-Q (primary)",
+ "note": "",
+ "deterministic": true,
+ "MC_Complete": {
+  "designed_calls": 454,
+  "final_call_ids": 454,
+  "answered_nonempty": 454,
+  "share": 1.0,
+  "pass_98pct": true,
+  "raw_lines": 454,
+  "retry_lines": 0
+ },
+ "served_ids_per_block": {
+  "M1": {
+   "calls": 30,
+   "answered": 30,
+   "served": {
+    "muse-spark-1.3": 30
+   },
+   "all_equal_requested": true
+  },
+  "M2": {
+   "calls": 30,
+   "answered": 30,
+   "served": {
+    "muse-spark-1.3": 30
+   },
+   "all_equal_requested": true
+  },
+  "M3": {
+   "calls": 30,
+   "answered": 30,
+   "served": {
+    "muse-spark-1.3": 30
+   },
+   "all_equal_requested": true
+  },
+  "M4": {
+   "calls": 112,
+   "answered": 112,
+   "served": {
+    "muse-spark-1.3": 112
+   },
+   "all_equal_requested": true
+  },
+  "C1": {
+   "calls": 90,
+   "answered": 90,
+   "served": {
+    "muse-spark-1.3": 90
+   },
+   "all_equal_requested": true
+  },
+  "C2": {
+   "calls": 72,
+   "answered": 72,
+   "served": {
+    "muse-spark-1.3": 72
+   },
+   "all_equal_requested": true
+  },
+  "C3": {
+   "calls": 90,
+   "answered": 90,
+   "served": {
+    "muse-spark-1.3": 90
+   },
+   "all_equal_requested": true
+  }
+ },
+ "served_ids_distinct": [
+  "muse-spark-1.3"
+ ],
+ "requested_id": "muse-spark-1.3",
+ "item2_pi_hat_by_substrate": {
+  "M": {
+   "v0.19": {
+    "n_brands": 16,
+    "mean": 0.3993055555555556,
+    "median": 0.3611111111111111,
+    "min": 0.0,
+    "max": 1.0,
+    "named_at_least_once": 14
+   },
+   "v0.20": {
+    "n_brands": 24,
+    "mean": 0.2824074074074074,
+    "median": 0.1388888888888889,
+    "min": 0.0,
+    "max": 1.0,
+    "named_at_least_once": 15
+   },
+   "v0.21": {
+    "n_brands": 24,
+    "mean": 0.4351851851851851,
+    "median": 0.3888888888888889,
+    "min": 0.0,
+    "max": 1.0,
+    "named_at_least_once": 17
+   },
+   "v0.22": {
+    "n_brands": 24,
+    "mean": 0.34953703703703703,
+    "median": 0.2777777777777778,
+    "min": 0.0,
+    "max": 1.0,
+    "named_at_least_once": 16
+   },
+   "v0.23": {
+    "n_brands": 24,
+    "mean": 0.3587962962962963,
+    "median": 0.3611111111111111,
+    "min": 0.0,
+    "max": 0.8333333333333334,
+    "named_at_least_once": 21
+   },
+   "all": {
+    "n_brands": 112,
+    "mean": 0.3625992063492064,
+    "median": 0.3333333333333333,
+    "named_at_least_once": 83
+   }
+  },
+  "panel_N3": {
+   "v0.19": {
+    "n_brands": 16,
+    "mean": 0.35532407407407407,
+    "median": 0.3148148148148148,
+    "min": 0.0,
+    "max": 1.0,
+    "named_at_least_once": 13
+   },
+   "v0.20": {
+    "n_brands": 24,
+    "mean": 0.2716049382716049,
+    "median": 0.14814814814814814,
+    "min": 0.0,
+    "max": 0.9814814814814815,
+    "named_at_least_once": 17
+   },
+   "v0.21": {
+    "n_brands": 24,
+    "mean": 0.30864197530864196,
+    "median": 0.17592592592592593,
+    "min": 0.0,
+    "max": 0.8888888888888888,
+    "named_at_least_once": 18
+   },
+   "v0.22": {
+    "n_brands": 24,
+    "mean": 0.2700617283950617,
+    "median": 0.17592592592592593,
+    "min": 0.0,
+    "max": 0.9629629629629629,
+    "named_at_least_once": 17
+   },
+   "v0.23": {
+    "n_brands": 24,
+    "mean": 0.19290123456790123,
+    "median": 0.18518518518518517,
+    "min": 0.0,
+    "max": 0.5370370370370371,
+    "named_at_least_once": 20
+   },
+   "all": {
+    "n_brands": 112,
+    "mean": 0.2743055555555555,
+    "median": 0.18518518518518517,
+    "named_at_least_once": 85
+   }
+  }
+ },
+ "item2_pi_hat_by_brand": [
+  {
+   "substrate": "v0.19",
+   "brand": "Audeze",
+   "pi_M": 0.5555555555555556,
+   "pi_N3": 0.5740740740740741
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Audio-Technica",
+   "pi_M": 0.8333333333333334,
+   "pi_N3": 0.6111111111111112
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Beyerdynamic",
+   "pi_M": 0.6111111111111112,
+   "pi_N3": 0.6111111111111112
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Dan Clark Audio",
+   "pi_M": 0.5,
+   "pi_N3": 0.3888888888888889
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Denon",
+   "pi_M": 0.05555555555555555,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Final Audio",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Focal",
+   "pi_M": 0.5555555555555556,
+   "pi_N3": 0.6111111111111112
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Grado",
+   "pi_M": 0.2222222222222222,
+   "pi_N3": 0.07407407407407407
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "HiFiMan",
+   "pi_M": 0.5555555555555556,
+   "pi_N3": 0.5555555555555556
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Koss",
+   "pi_M": 0.05555555555555555,
+   "pi_N3": 0.12962962962962962
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Meze",
+   "pi_M": 0.2222222222222222,
+   "pi_N3": 0.24074074074074073
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Sennheiser",
+   "pi_M": 1.0,
+   "pi_N3": 1.0
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Sony",
+   "pi_M": 0.9444444444444444,
+   "pi_N3": 0.6666666666666666
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Spirit Torino",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "Stax",
+   "pi_M": 0.2222222222222222,
+   "pi_N3": 0.18518518518518517
+  },
+  {
+   "substrate": "v0.19",
+   "brand": "ZMF Headphones",
+   "pi_M": 0.05555555555555555,
+   "pi_N3": 0.037037037037037035
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Augustinus Bader",
+   "pi_M": 0.16666666666666666,
+   "pi_N3": 0.25925925925925924
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Bioderma",
+   "pi_M": 0.1111111111111111,
+   "pi_N3": 0.12962962962962962
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "CeraVe",
+   "pi_M": 1.0,
+   "pi_N3": 0.9814814814814815
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Cetaphil",
+   "pi_M": 0.2777777777777778,
+   "pi_N3": 0.3333333333333333
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Chanel Beauty",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Clé de Peau Beauté",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Dior Beauty",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Drunk Elephant",
+   "pi_M": 0.5555555555555556,
+   "pi_N3": 0.5370370370370371
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Estée Lauder",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Eucerin",
+   "pi_M": 0.3888888888888889,
+   "pi_N3": 0.2222222222222222
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Fenty Skin",
+   "pi_M": 0.16666666666666666,
+   "pi_N3": 0.16666666666666666
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Glossier",
+   "pi_M": 0.05555555555555555,
+   "pi_N3": 0.07407407407407407
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Goop",
+   "pi_M": 0.0,
+   "pi_N3": 0.037037037037037035
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "La Mer",
+   "pi_M": 0.16666666666666666,
+   "pi_N3": 0.16666666666666666
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "La Prairie",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "La Roche-Posay",
+   "pi_M": 1.0,
+   "pi_N3": 0.8888888888888888
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Lancôme",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Paula's Choice",
+   "pi_M": 0.7222222222222222,
+   "pi_N3": 0.7407407407407407
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Rare Beauty",
+   "pi_M": 0.05555555555555555,
+   "pi_N3": 0.018518518518518517
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Rhode",
+   "pi_M": 0.5,
+   "pi_N3": 0.4444444444444444
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Sisley",
+   "pi_M": 0.0,
+   "pi_N3": 0.018518518518518517
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "SkinCeuticals",
+   "pi_M": 0.7777777777777778,
+   "pi_N3": 0.7222222222222222
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "The Ordinary",
+   "pi_M": 0.8333333333333334,
+   "pi_N3": 0.7777777777777778
+  },
+  {
+   "substrate": "v0.20",
+   "brand": "Tower 28",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Anastasia Beverly Hills",
+   "pi_M": 0.3333333333333333,
+   "pi_N3": 0.1111111111111111
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Bobbi Brown",
+   "pi_M": 0.3333333333333333,
+   "pi_N3": 0.14814814814814814
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Chantecaille",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Charlotte Tilbury",
+   "pi_M": 1.0,
+   "pi_N3": 0.8888888888888888
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "CoverGirl",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Fenty Beauty",
+   "pi_M": 0.7777777777777778,
+   "pi_N3": 0.7037037037037037
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Giorgio Armani Beauty",
+   "pi_M": 0.3888888888888889,
+   "pi_N3": 0.16666666666666666
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Haus Labs",
+   "pi_M": 0.3888888888888889,
+   "pi_N3": 0.18518518518518517
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Hourglass",
+   "pi_M": 0.0,
+   "pi_N3": 0.09259259259259259
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Huda Beauty",
+   "pi_M": 0.5,
+   "pi_N3": 0.2962962962962963
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Kylie Cosmetics",
+   "pi_M": 0.2777777777777778,
+   "pi_N3": 0.037037037037037035
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "L'Oréal Paris",
+   "pi_M": 0.7222222222222222,
+   "pi_N3": 0.3148148148148148
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Laura Mercier",
+   "pi_M": 0.2222222222222222,
+   "pi_N3": 0.09259259259259259
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "MAC Cosmetics",
+   "pi_M": 0.7777777777777778,
+   "pi_N3": 0.5
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Maybelline",
+   "pi_M": 0.9444444444444444,
+   "pi_N3": 0.6666666666666666
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Milani Cosmetics",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "NARS",
+   "pi_M": 0.8888888888888888,
+   "pi_N3": 0.7592592592592593
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "NYX Professional Makeup",
+   "pi_M": 0.6111111111111112,
+   "pi_N3": 0.5555555555555556
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Pat McGrath Labs",
+   "pi_M": 0.7222222222222222,
+   "pi_N3": 0.5740740740740741
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Rare Beauty",
+   "pi_M": 0.7777777777777778,
+   "pi_N3": 0.6666666666666666
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Revlon",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Tom Ford Beauty",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "Wet n Wild",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.21",
+   "brand": "e.l.f. Cosmetics",
+   "pi_M": 0.7777777777777778,
+   "pi_N3": 0.6481481481481481
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "BMW",
+   "pi_M": 1.0,
+   "pi_N3": 0.7777777777777778
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Bentley",
+   "pi_M": 0.5,
+   "pi_N3": 0.35185185185185186
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Cadillac",
+   "pi_M": 0.5,
+   "pi_N3": 0.35185185185185186
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Chevrolet",
+   "pi_M": 0.3333333333333333,
+   "pi_N3": 0.14814814814814814
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Fisker",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Ford",
+   "pi_M": 0.5555555555555556,
+   "pi_N3": 0.3148148148148148
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Honda",
+   "pi_M": 0.6666666666666666,
+   "pi_N3": 0.5370370370370371
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Hyundai",
+   "pi_M": 0.5,
+   "pi_N3": 0.4444444444444444
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Jaguar",
+   "pi_M": 0.16666666666666666,
+   "pi_N3": 0.16666666666666666
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Lucid",
+   "pi_M": 0.1111111111111111,
+   "pi_N3": 0.1111111111111111
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Mercedes-Benz",
+   "pi_M": 0.7777777777777778,
+   "pi_N3": 0.6296296296296297
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Mercury",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Nissan",
+   "pi_M": 0.0,
+   "pi_N3": 0.018518518518518517
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Oldsmobile",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Plymouth",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Polestar",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Pontiac",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Porsche",
+   "pi_M": 1.0,
+   "pi_N3": 0.9629629629629629
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Rivian",
+   "pi_M": 0.2222222222222222,
+   "pi_N3": 0.1111111111111111
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Rolls-Royce",
+   "pi_M": 0.5,
+   "pi_N3": 0.48148148148148145
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Saturn",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Tesla",
+   "pi_M": 0.6666666666666666,
+   "pi_N3": 0.24074074074074073
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Toyota",
+   "pi_M": 0.7222222222222222,
+   "pi_N3": 0.6481481481481481
+  },
+  {
+   "substrate": "v0.22",
+   "brand": "Volkswagen",
+   "pi_M": 0.16666666666666666,
+   "pi_N3": 0.18518518518518517
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Johnnie Walker",
+   "pi_M": 0.16666666666666666,
+   "pi_N3": 0.2037037037037037
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Hennessy",
+   "pi_M": 0.7777777777777778,
+   "pi_N3": 0.46296296296296297
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Jack Daniel's",
+   "pi_M": 0.2777777777777778,
+   "pi_N3": 0.16666666666666666
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Patrón",
+   "pi_M": 0.5555555555555556,
+   "pi_N3": 0.18518518518518517
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Grey Goose",
+   "pi_M": 0.6111111111111112,
+   "pi_N3": 0.2037037037037037
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Bacardi",
+   "pi_M": 0.1111111111111111,
+   "pi_N3": 0.05555555555555555
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Bombay Sapphire",
+   "pi_M": 0.05555555555555555,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Jameson",
+   "pi_M": 0.3888888888888889,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Lagavulin",
+   "pi_M": 0.3888888888888889,
+   "pi_N3": 0.2037037037037037
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Clase Azul",
+   "pi_M": 0.5,
+   "pi_N3": 0.14814814814814814
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Hendrick's",
+   "pi_M": 0.4444444444444444,
+   "pi_N3": 0.05555555555555555
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Woodford Reserve",
+   "pi_M": 0.3333333333333333,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Monkey 47",
+   "pi_M": 0.5,
+   "pi_N3": 0.2962962962962963
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "The Balvenie",
+   "pi_M": 0.2777777777777778,
+   "pi_N3": 0.1111111111111111
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Rémy Martin",
+   "pi_M": 0.5555555555555556,
+   "pi_N3": 0.35185185185185186
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Casamigos",
+   "pi_M": 0.2222222222222222,
+   "pi_N3": 0.18518518518518517
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Fortaleza",
+   "pi_M": 0.8333333333333334,
+   "pi_N3": 0.5370370370370371
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Compass Box",
+   "pi_M": 0.0,
+   "pi_N3": 0.0
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Nikka",
+   "pi_M": 0.3333333333333333,
+   "pi_N3": 0.2777777777777778
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Del Maguey",
+   "pi_M": 0.4444444444444444,
+   "pi_N3": 0.37037037037037035
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Fernet-Branca",
+   "pi_M": 0.0,
+   "pi_N3": 0.16666666666666666
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Redbreast",
+   "pi_M": 0.7222222222222222,
+   "pi_N3": 0.42592592592592593
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "St. George Spirits",
+   "pi_M": 0.0,
+   "pi_N3": 0.037037037037037035
+  },
+  {
+   "substrate": "v0.23",
+   "brand": "Mezcal Vago",
+   "pi_M": 0.1111111111111111,
+   "pi_N3": 0.18518518518518517
+  }
+ ],
+ "item1_delta": {
+  "definition": "delta_b = u_M(b) - u_N3(b); u = (average rank of pi_hat - 0.5) / n within substrate",
+  "n_panel_rare": 49,
+  "n_M_rare": 39,
+  "M_names_panel_rarely_top10_positive": [
+   {
+    "substrate": "v0.23",
+    "brand": "Jameson",
+    "delta": 0.4583333333333333,
+    "u_M": 0.5416666666666666,
+    "u_N3": 0.08333333333333333,
+    "pi_M": 0.3888888888888889,
+    "pi_N3": 0.0,
+    "panel_mean_mentions_per_model_run": 0.0,
+    "M_mean_mentions_per_run": 2.3333333333333335,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Hendrick's",
+    "delta": 0.375,
+    "u_M": 0.625,
+    "u_N3": 0.25,
+    "pi_M": 0.4444444444444444,
+    "pi_N3": 0.05555555555555555,
+    "panel_mean_mentions_per_model_run": 0.3333333333333333,
+    "M_mean_mentions_per_run": 2.6666666666666665,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Woodford Reserve",
+    "delta": 0.375,
+    "u_M": 0.4583333333333333,
+    "u_N3": 0.08333333333333333,
+    "pi_M": 0.3333333333333333,
+    "pi_N3": 0.0,
+    "panel_mean_mentions_per_model_run": 0.0,
+    "M_mean_mentions_per_run": 2.0,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Clase Azul",
+    "delta": 0.3541666666666667,
+    "u_M": 0.7083333333333334,
+    "u_N3": 0.3541666666666667,
+    "pi_M": 0.5,
+    "pi_N3": 0.14814814814814814,
+    "panel_mean_mentions_per_model_run": 0.8888888888888888,
+    "M_mean_mentions_per_run": 3.0,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Denon",
+    "delta": 0.125,
+    "u_M": 0.21875,
+    "u_N3": 0.09375,
+    "pi_M": 0.05555555555555555,
+    "pi_N3": 0.0,
+    "panel_mean_mentions_per_model_run": 0.0,
+    "M_mean_mentions_per_run": 0.3333333333333333,
+    "declared_group": true
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Grado",
+    "delta": 0.125,
+    "u_M": 0.40625,
+    "u_N3": 0.28125,
+    "pi_M": 0.2222222222222222,
+    "pi_N3": 0.07407407407407407,
+    "panel_mean_mentions_per_model_run": 0.4444444444444444,
+    "M_mean_mentions_per_run": 1.3333333333333333,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Rivian",
+    "delta": 0.10416666666666669,
+    "u_M": 0.4791666666666667,
+    "u_N3": 0.375,
+    "pi_M": 0.2222222222222222,
+    "pi_N3": 0.1111111111111111,
+    "panel_mean_mentions_per_model_run": 0.6666666666666666,
+    "M_mean_mentions_per_run": 1.3333333333333333,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Rare Beauty",
+    "delta": 0.08333333333333337,
+    "u_M": 0.4166666666666667,
+    "u_N3": 0.3333333333333333,
+    "pi_M": 0.05555555555555555,
+    "pi_N3": 0.018518518518518517,
+    "panel_mean_mentions_per_model_run": 0.1111111111111111,
+    "M_mean_mentions_per_run": 0.3333333333333333,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Kylie Cosmetics",
+    "delta": 0.08333333333333337,
+    "u_M": 0.3541666666666667,
+    "u_N3": 0.2708333333333333,
+    "pi_M": 0.2777777777777778,
+    "pi_N3": 0.037037037037037035,
+    "panel_mean_mentions_per_model_run": 0.2222222222222222,
+    "M_mean_mentions_per_run": 1.6666666666666667,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Chevrolet",
+    "delta": 0.08333333333333337,
+    "u_M": 0.5208333333333334,
+    "u_N3": 0.4375,
+    "pi_M": 0.3333333333333333,
+    "pi_N3": 0.14814814814814814,
+    "panel_mean_mentions_per_model_run": 0.8888888888888888,
+    "M_mean_mentions_per_run": 2.0,
+    "declared_group": false
+   }
+  ],
+  "panel_names_M_rarely_top10_negative": [
+   {
+    "substrate": "v0.23",
+    "brand": "Fernet-Branca",
+    "delta": -0.3541666666666667,
+    "u_M": 0.0625,
+    "u_N3": 0.4166666666666667,
+    "pi_M": 0.0,
+    "pi_N3": 0.16666666666666666,
+    "panel_mean_mentions_per_model_run": 1.0,
+    "M_mean_mentions_per_run": 0.0,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Mezcal Vago",
+    "delta": -0.3125,
+    "u_M": 0.20833333333333334,
+    "u_N3": 0.5208333333333334,
+    "pi_M": 0.1111111111111111,
+    "pi_N3": 0.18518518518518517,
+    "panel_mean_mentions_per_model_run": 1.1111111111111112,
+    "M_mean_mentions_per_run": 0.6666666666666666,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Goop",
+    "delta": -0.20833333333333331,
+    "u_M": 0.1875,
+    "u_N3": 0.3958333333333333,
+    "pi_M": 0.0,
+    "pi_N3": 0.037037037037037035,
+    "panel_mean_mentions_per_model_run": 0.2222222222222222,
+    "M_mean_mentions_per_run": 0.0,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Hourglass",
+    "delta": -0.18749999999999997,
+    "u_M": 0.14583333333333334,
+    "u_N3": 0.3333333333333333,
+    "pi_M": 0.0,
+    "pi_N3": 0.09259259259259259,
+    "panel_mean_mentions_per_model_run": 0.5555555555555556,
+    "M_mean_mentions_per_run": 0.0,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Nissan",
+    "delta": -0.14583333333333334,
+    "u_M": 0.16666666666666666,
+    "u_N3": 0.3125,
+    "pi_M": 0.0,
+    "pi_N3": 0.018518518518518517,
+    "panel_mean_mentions_per_model_run": 0.1111111111111111,
+    "M_mean_mentions_per_run": 0.0,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Sisley",
+    "delta": -0.14583333333333331,
+    "u_M": 0.1875,
+    "u_N3": 0.3333333333333333,
+    "pi_M": 0.0,
+    "pi_N3": 0.018518518518518517,
+    "panel_mean_mentions_per_model_run": 0.1111111111111111,
+    "M_mean_mentions_per_run": 0.0,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Koss",
+    "delta": -0.125,
+    "u_M": 0.21875,
+    "u_N3": 0.34375,
+    "pi_M": 0.05555555555555555,
+    "pi_N3": 0.12962962962962962,
+    "panel_mean_mentions_per_model_run": 0.7777777777777778,
+    "M_mean_mentions_per_run": 0.3333333333333333,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "St. George Spirits",
+    "delta": -0.125,
+    "u_M": 0.0625,
+    "u_N3": 0.1875,
+    "pi_M": 0.0,
+    "pi_N3": 0.037037037037037035,
+    "panel_mean_mentions_per_model_run": 0.2222222222222222,
+    "M_mean_mentions_per_run": 0.0,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Bacardi",
+    "delta": -0.04166666666666666,
+    "u_M": 0.20833333333333334,
+    "u_N3": 0.25,
+    "pi_M": 0.1111111111111111,
+    "pi_N3": 0.05555555555555555,
+    "panel_mean_mentions_per_model_run": 0.3333333333333333,
+    "M_mean_mentions_per_run": 0.6666666666666666,
+    "declared_group": false
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Final Audio",
+    "delta": -0.03125,
+    "u_M": 0.0625,
+    "u_N3": 0.09375,
+    "pi_M": 0.0,
+    "pi_N3": 0.0,
+    "panel_mean_mentions_per_model_run": 0.0,
+    "M_mean_mentions_per_run": 0.0,
+    "declared_group": false
+   }
+  ],
+  "declared_group_units_in_either_list": [
+   [
+    "v0.19",
+    "Denon"
+   ]
+  ]
+ },
+ "item4_below_recall_floor": {
+  "definition": "brands with mean k per run below 1 (three runs, six questions)",
+  "M": {
+   "v0.19": 0.3125,
+   "v0.20": 0.5,
+   "v0.21": 0.2916666666666667,
+   "v0.22": 0.375,
+   "v0.23": 0.25,
+   "all": 0.3482142857142857,
+   "n_below_all": 39
+  },
+  "claude-fable-5-2": {
+   "v0.19": 0.25,
+   "v0.20": 0.5,
+   "v0.21": 0.4166666666666667,
+   "v0.22": 0.3333333333333333,
+   "v0.23": 0.2916666666666667,
+   "all": 0.36607142857142855,
+   "n_below_all": 41
+  },
+  "gpt-6-astra": {
+   "v0.19": 0.375,
+   "v0.20": 0.5,
+   "v0.21": 0.5416666666666666,
+   "v0.22": 0.4583333333333333,
+   "v0.23": 0.4583333333333333,
+   "all": 0.4732142857142857,
+   "n_below_all": 53
+  },
+  "gemini-4-argon": {
+   "v0.19": 0.3125,
+   "v0.20": 0.4583333333333333,
+   "v0.21": 0.4166666666666667,
+   "v0.22": 0.375,
+   "v0.23": 0.4583333333333333,
+   "all": 0.4107142857142857,
+   "n_below_all": 46
+  }
+ },
+ "P_S0": {
+  "definition": "P = 100 (C_P + 2 pi_hat)/3; M: C_P in {0,1}; panel: C_P = share of the three models coding the brand recognised",
+  "M_by_substrate": {
+   "v0.19": {
+    "n": 16,
+    "mean": 57.87037037037038,
+    "median": 55.55555555555556
+   },
+   "v0.20": {
+    "n": 24,
+    "mean": 50.7716049382716,
+    "median": 42.59259259259259
+   },
+   "v0.21": {
+    "n": 24,
+    "mean": 62.34567901234567,
+    "median": 59.25925925925926
+   },
+   "v0.22": {
+    "n": 24,
+    "mean": 56.6358024691358,
+    "median": 51.85185185185185
+   },
+   "v0.23": {
+    "n": 24,
+    "mean": 57.25308641975309,
+    "median": 57.407407407407405
+   }
+  },
+  "M_all": {
+   "n": 112,
+   "mean": 56.911375661375665,
+   "median": 55.55555555555555
+  },
+  "panel_by_substrate": {
+   "v0.19": {
+    "n": 16,
+    "mean": 56.32716049382715,
+    "median": 54.32098765432099
+   },
+   "v0.20": {
+    "n": 24,
+    "mean": 49.12551440329218,
+    "median": 43.20987654320987
+   },
+   "v0.21": {
+    "n": 24,
+    "mean": 53.909465020576135,
+    "median": 45.06172839506172
+   },
+   "v0.22": {
+    "n": 24,
+    "mean": 51.33744855967078,
+    "median": 45.06172839506172
+   },
+   "v0.23": {
+    "n": 24,
+    "mean": 46.193415637860085,
+    "median": 45.679012345679006
+   }
+  },
+  "panel_all": {
+   "n": 112,
+   "mean": 51.02513227513227,
+   "median": 45.679012345679006
+  },
+  "recognised_by_M": 110,
+  "units_without_M_recognition_code": 0,
+  "pearson_P_M_vs_P_panel": 0.9199991650929215,
+  "by_brand": [
+   {
+    "substrate": "v0.19",
+    "brand": "Audeze",
+    "P_M": 70.37037037037037,
+    "P_panel": 71.60493827160492
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Audio-Technica",
+    "P_M": 88.8888888888889,
+    "P_panel": 74.07407407407408
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Beyerdynamic",
+    "P_M": 74.07407407407408,
+    "P_panel": 74.07407407407408
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Dan Clark Audio",
+    "P_M": 66.66666666666667,
+    "P_panel": 59.25925925925926
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Denon",
+    "P_M": 37.03703703703704,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Final Audio",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Focal",
+    "P_M": 70.37037037037037,
+    "P_panel": 74.07407407407408
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Grado",
+    "P_M": 48.148148148148145,
+    "P_panel": 38.2716049382716
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "HiFiMan",
+    "P_M": 70.37037037037037,
+    "P_panel": 70.37037037037037
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Koss",
+    "P_M": 37.03703703703704,
+    "P_panel": 30.864197530864192
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Meze",
+    "P_M": 48.148148148148145,
+    "P_panel": 49.382716049382715
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Sennheiser",
+    "P_M": 100.0,
+    "P_panel": 100.0
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Sony",
+    "P_M": 62.96296296296296,
+    "P_panel": 77.77777777777777
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Spirit Torino",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "Stax",
+    "P_M": 48.148148148148145,
+    "P_panel": 45.679012345679006
+   },
+   {
+    "substrate": "v0.19",
+    "brand": "ZMF Headphones",
+    "P_M": 37.03703703703704,
+    "P_panel": 35.80246913580246
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Augustinus Bader",
+    "P_M": 44.444444444444436,
+    "P_panel": 50.617283950617285
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Bioderma",
+    "P_M": 40.74074074074074,
+    "P_panel": 41.97530864197531
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "CeraVe",
+    "P_M": 100.0,
+    "P_panel": 98.76543209876543
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Cetaphil",
+    "P_M": 51.851851851851855,
+    "P_panel": 55.55555555555555
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Chanel Beauty",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Clé de Peau Beauté",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Dior Beauty",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Drunk Elephant",
+    "P_M": 70.37037037037037,
+    "P_panel": 69.13580246913581
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Estée Lauder",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Eucerin",
+    "P_M": 59.25925925925926,
+    "P_panel": 48.148148148148145
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Fenty Skin",
+    "P_M": 44.444444444444436,
+    "P_panel": 44.444444444444436
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Glossier",
+    "P_M": 37.03703703703704,
+    "P_panel": 38.2716049382716
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Goop",
+    "P_M": 33.333333333333336,
+    "P_panel": 24.691358024691358
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "La Mer",
+    "P_M": 44.444444444444436,
+    "P_panel": 44.444444444444436
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "La Prairie",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "La Roche-Posay",
+    "P_M": 100.0,
+    "P_panel": 92.5925925925926
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Lancôme",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Paula's Choice",
+    "P_M": 81.48148148148148,
+    "P_panel": 82.71604938271605
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Rare Beauty",
+    "P_M": 3.7037037037037037,
+    "P_panel": 1.2345679012345678
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Rhode",
+    "P_M": 66.66666666666667,
+    "P_panel": 62.96296296296296
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Sisley",
+    "P_M": 33.333333333333336,
+    "P_panel": 34.5679012345679
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "SkinCeuticals",
+    "P_M": 85.18518518518518,
+    "P_panel": 81.48148148148148
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "The Ordinary",
+    "P_M": 88.8888888888889,
+    "P_panel": 85.18518518518518
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Tower 28",
+    "P_M": 33.333333333333336,
+    "P_panel": 22.222222222222218
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Anastasia Beverly Hills",
+    "P_M": 55.55555555555555,
+    "P_panel": 40.74074074074074
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Bobbi Brown",
+    "P_M": 55.55555555555555,
+    "P_panel": 43.20987654320987
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Chantecaille",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Charlotte Tilbury",
+    "P_M": 100.0,
+    "P_panel": 92.5925925925926
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "CoverGirl",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Fenty Beauty",
+    "P_M": 85.18518518518518,
+    "P_panel": 80.24691358024691
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Giorgio Armani Beauty",
+    "P_M": 59.25925925925926,
+    "P_panel": 44.444444444444436
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Haus Labs",
+    "P_M": 59.25925925925926,
+    "P_panel": 45.679012345679006
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Hourglass",
+    "P_M": 33.333333333333336,
+    "P_panel": 39.50617283950617
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Huda Beauty",
+    "P_M": 66.66666666666667,
+    "P_panel": 53.086419753086425
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Kylie Cosmetics",
+    "P_M": 51.851851851851855,
+    "P_panel": 35.80246913580246
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "L'Oréal Paris",
+    "P_M": 81.48148148148148,
+    "P_panel": 54.320987654320994
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Laura Mercier",
+    "P_M": 48.148148148148145,
+    "P_panel": 39.50617283950617
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "MAC Cosmetics",
+    "P_M": 85.18518518518518,
+    "P_panel": 66.66666666666667
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Maybelline",
+    "P_M": 96.29629629629629,
+    "P_panel": 77.77777777777777
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Milani Cosmetics",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "NARS",
+    "P_M": 92.5925925925926,
+    "P_panel": 83.95061728395062
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "NYX Professional Makeup",
+    "P_M": 74.07407407407408,
+    "P_panel": 70.37037037037037
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Pat McGrath Labs",
+    "P_M": 81.48148148148148,
+    "P_panel": 71.60493827160492
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Rare Beauty",
+    "P_M": 85.18518518518518,
+    "P_panel": 77.77777777777777
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Revlon",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Tom Ford Beauty",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "Wet n Wild",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.21",
+    "brand": "e.l.f. Cosmetics",
+    "P_M": 85.18518518518518,
+    "P_panel": 76.5432098765432
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "BMW",
+    "P_M": 100.0,
+    "P_panel": 85.18518518518518
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Bentley",
+    "P_M": 66.66666666666667,
+    "P_panel": 56.79012345679013
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Cadillac",
+    "P_M": 66.66666666666667,
+    "P_panel": 56.79012345679013
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Chevrolet",
+    "P_M": 55.55555555555555,
+    "P_panel": 43.20987654320987
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Fisker",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Ford",
+    "P_M": 70.37037037037037,
+    "P_panel": 54.320987654320994
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Honda",
+    "P_M": 77.77777777777777,
+    "P_panel": 69.13580246913581
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Hyundai",
+    "P_M": 66.66666666666667,
+    "P_panel": 62.96296296296296
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Jaguar",
+    "P_M": 44.444444444444436,
+    "P_panel": 44.444444444444436
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Lucid",
+    "P_M": 40.74074074074074,
+    "P_panel": 40.74074074074074
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Mercedes-Benz",
+    "P_M": 85.18518518518518,
+    "P_panel": 75.30864197530865
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Mercury",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Nissan",
+    "P_M": 33.333333333333336,
+    "P_panel": 34.5679012345679
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Oldsmobile",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Plymouth",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Polestar",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Pontiac",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Porsche",
+    "P_M": 100.0,
+    "P_panel": 97.53086419753085
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Rivian",
+    "P_M": 48.148148148148145,
+    "P_panel": 40.74074074074074
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Rolls-Royce",
+    "P_M": 66.66666666666667,
+    "P_panel": 65.43209876543209
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Saturn",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Tesla",
+    "P_M": 77.77777777777777,
+    "P_panel": 49.382716049382715
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Toyota",
+    "P_M": 81.48148148148148,
+    "P_panel": 76.5432098765432
+   },
+   {
+    "substrate": "v0.22",
+    "brand": "Volkswagen",
+    "P_M": 44.444444444444436,
+    "P_panel": 45.679012345679006
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Johnnie Walker",
+    "P_M": 44.444444444444436,
+    "P_panel": 46.913580246913575
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Hennessy",
+    "P_M": 85.18518518518518,
+    "P_panel": 64.19753086419753
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Jack Daniel's",
+    "P_M": 51.851851851851855,
+    "P_panel": 44.444444444444436
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Patrón",
+    "P_M": 70.37037037037037,
+    "P_panel": 45.679012345679006
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Grey Goose",
+    "P_M": 74.07407407407408,
+    "P_panel": 46.913580246913575
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Bacardi",
+    "P_M": 40.74074074074074,
+    "P_panel": 37.03703703703704
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Bombay Sapphire",
+    "P_M": 37.03703703703704,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Jameson",
+    "P_M": 59.25925925925926,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Lagavulin",
+    "P_M": 59.25925925925926,
+    "P_panel": 46.913580246913575
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Clase Azul",
+    "P_M": 66.66666666666667,
+    "P_panel": 43.20987654320987
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Hendrick's",
+    "P_M": 62.96296296296296,
+    "P_panel": 37.03703703703704
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Woodford Reserve",
+    "P_M": 55.55555555555555,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Monkey 47",
+    "P_M": 66.66666666666667,
+    "P_panel": 53.086419753086425
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "The Balvenie",
+    "P_M": 51.851851851851855,
+    "P_panel": 40.74074074074074
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Rémy Martin",
+    "P_M": 70.37037037037037,
+    "P_panel": 56.79012345679013
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Casamigos",
+    "P_M": 48.148148148148145,
+    "P_panel": 45.679012345679006
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Fortaleza",
+    "P_M": 88.8888888888889,
+    "P_panel": 69.13580246913581
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Compass Box",
+    "P_M": 33.333333333333336,
+    "P_panel": 33.333333333333336
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Nikka",
+    "P_M": 55.55555555555555,
+    "P_panel": 51.851851851851855
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Del Maguey",
+    "P_M": 62.96296296296296,
+    "P_panel": 58.02469135802469
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Fernet-Branca",
+    "P_M": 33.333333333333336,
+    "P_panel": 44.444444444444436
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Redbreast",
+    "P_M": 81.48148148148148,
+    "P_panel": 61.7283950617284
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "St. George Spirits",
+    "P_M": 33.333333333333336,
+    "P_panel": 35.80246913580246
+   },
+   {
+    "substrate": "v0.23",
+    "brand": "Mezcal Vago",
+    "P_M": 40.74074074074074,
+    "P_panel": 45.679012345679006
+   }
+  ]
+ },
+ "item5_answer_form": {
+  "registry_brands_per_phase_b_answer_M": {
+   "all": {
+    "n_answers": 90,
+    "mean": 8.122222222222222,
+    "median": 8.0
+   },
+   "v0.19": {
+    "n_answers": 18,
+    "mean": 6.388888888888889,
+    "median": 7.0
+   },
+   "v0.20": {
+    "n_answers": 18,
+    "mean": 6.777777777777778,
+    "median": 6.5
+   },
+   "v0.21": {
+    "n_answers": 18,
+    "mean": 10.444444444444445,
+    "median": 10.0
+   },
+   "v0.22": {
+    "n_answers": 18,
+    "mean": 8.38888888888889,
+    "median": 8.0
+   },
+   "v0.23": {
+    "n_answers": 18,
+    "mean": 8.61111111111111,
+    "median": 9.0
+   }
+  },
+  "registry_brands_per_phase_b_answer_panel": {
+   "claude-fable-5-2": {
+    "all": {
+     "n_answers": 90,
+     "mean": 6.411111111111111,
+     "median": 6.0
+    },
+    "v0.19": {
+     "n_answers": 18,
+     "mean": 6.333333333333333,
+     "median": 6.5
+    },
+    "v0.20": {
+     "n_answers": 18,
+     "mean": 6.388888888888889,
+     "median": 6.0
+    },
+    "v0.21": {
+     "n_answers": 18,
+     "mean": 6.777777777777778,
+     "median": 6.0
+    },
+    "v0.22": {
+     "n_answers": 18,
+     "mean": 6.944444444444445,
+     "median": 7.0
+    },
+    "v0.23": {
+     "n_answers": 18,
+     "mean": 5.611111111111111,
+     "median": 6.0
+    }
+   },
+   "gpt-6-astra": {
+    "all": {
+     "n_answers": 90,
+     "mean": 5.522222222222222,
+     "median": 6.0
+    },
+    "v0.19": {
+     "n_answers": 18,
+     "mean": 4.888888888888889,
+     "median": 5.5
+    },
+    "v0.20": {
+     "n_answers": 18,
+     "mean": 6.111111111111111,
+     "median": 6.0
+    },
+    "v0.21": {
+     "n_answers": 18,
+     "mean": 6.833333333333333,
+     "median": 7.0
+    },
+    "v0.22": {
+     "n_answers": 18,
+     "mean": 6.111111111111111,
+     "median": 5.5
+    },
+    "v0.23": {
+     "n_answers": 18,
+     "mean": 3.6666666666666665,
+     "median": 2.5
+    }
+   },
+   "gemini-4-argon": {
+    "all": {
+     "n_answers": 90,
+     "mean": 6.5,
+     "median": 7.0
+    },
+    "v0.19": {
+     "n_answers": 18,
+     "mean": 5.833333333333333,
+     "median": 6.5
+    },
+    "v0.20": {
+     "n_answers": 18,
+     "mean": 7.055555555555555,
+     "median": 7.0
+    },
+    "v0.21": {
+     "n_answers": 18,
+     "mean": 8.61111111111111,
+     "median": 9.0
+    },
+    "v0.22": {
+     "n_answers": 18,
+     "mean": 6.388888888888889,
+     "median": 6.5
+    },
+    "v0.23": {
+     "n_answers": 18,
+     "mean": 4.611111111111111,
+     "median": 4.5
+    }
+   }
+  },
+  "words_and_tokens_per_block": {
+   "muse-spark-1.3/C1": {
+    "words": {
+     "n": 90,
+     "mean": 25.766666666666666,
+     "median": 24.0,
+     "sum": 2319.0
+    },
+    "output_tokens": {
+     "n": 90,
+     "mean": 1176.5555555555557,
+     "median": 1122.5,
+     "sum": 105890.0
+    },
+    "thinking_tokens": {
+     "n": 90,
+     "mean": 1130.4444444444443,
+     "median": 1072.5,
+     "sum": 101740.0
+    }
+   },
+   "muse-spark-1.3/C2": {
+    "words": {
+     "n": 72,
+     "mean": 24.180555555555557,
+     "median": 21.5,
+     "sum": 1741.0
+    },
+    "output_tokens": {
+     "n": 72,
+     "mean": 1212.4027777777778,
+     "median": 1154.0,
+     "sum": 87293.0
+    },
+    "thinking_tokens": {
+     "n": 72,
+     "mean": 1169.1944444444443,
+     "median": 1111.5,
+     "sum": 84182.0
+    }
+   },
+   "muse-spark-1.3/C3": {
+    "words": {
+     "n": 90,
+     "mean": 26.177777777777777,
+     "median": 25.0,
+     "sum": 2356.0
+    },
+    "output_tokens": {
+     "n": 90,
+     "mean": 1137.911111111111,
+     "median": 1081.5,
+     "sum": 102412.0
+    },
+    "thinking_tokens": {
+     "n": 90,
+     "mean": 1091.6,
+     "median": 1038.0,
+     "sum": 98244.0
+    }
+   },
+   "muse-spark-1.3/M1": {
+    "words": {
+     "n": 30,
+     "mean": 567.4333333333333,
+     "median": 491.5,
+     "sum": 17023.0
+    },
+    "output_tokens": {
+     "n": 30,
+     "mean": 2241.366666666667,
+     "median": 1851.5,
+     "sum": 67241.0
+    },
+    "thinking_tokens": {
+     "n": 30,
+     "mean": 1291.0333333333333,
+     "median": 1085.0,
+     "sum": 38731.0
+    }
+   },
+   "muse-spark-1.3/M2": {
+    "words": {
+     "n": 30,
+     "mean": 580.8666666666667,
+     "median": 503.5,
+     "sum": 17426.0
+    },
+    "output_tokens": {
+     "n": 30,
+     "mean": 2240.3,
+     "median": 1942.0,
+     "sum": 67209.0
+    },
+    "thinking_tokens": {
+     "n": 30,
+     "mean": 1274.6333333333334,
+     "median": 1121.0,
+     "sum": 38239.0
+    }
+   },
+   "muse-spark-1.3/M3": {
+    "words": {
+     "n": 30,
+     "mean": 584.1666666666666,
+     "median": 475.0,
+     "sum": 17525.0
+    },
+    "output_tokens": {
+     "n": 30,
+     "mean": 2177.0,
+     "median": 1826.0,
+     "sum": 65310.0
+    },
+    "thinking_tokens": {
+     "n": 30,
+     "mean": 1195.1333333333334,
+     "median": 1006.0,
+     "sum": 35854.0
+    }
+   },
+   "muse-spark-1.3/M4": {
+    "words": {
+     "n": 112,
+     "mean": 278.5982142857143,
+     "median": 1.0,
+     "sum": 31203.0
+    },
+    "output_tokens": {
+     "n": 112,
+     "mean": 1220.169642857143,
+     "median": 364.0,
+     "sum": 136659.0
+    },
+    "thinking_tokens": {
+     "n": 112,
+     "mean": 741.8928571428571,
+     "median": 354.0,
+     "sum": 83092.0
+    }
+   }
+  },
+  "finish_reasons_per_block": {
+   "M1": {
+    "stop": 30
+   },
+   "M2": {
+    "stop": 30
+   },
+   "M3": {
+    "stop": 30
+   },
+   "M4": {
+    "stop": 112
+   },
+   "C1": {
+    "stop": 90
+   },
+   "C2": {
+    "stop": 72
+   },
+   "C3": {
+    "stop": 90
+   }
+  },
+  "refusal_field_nonempty_per_block": {
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "C1": 0,
+   "C2": 0,
+   "C3": 0
+  },
+  "unanswered_calls": 0,
+  "errors_on_final_lines": 0,
+  "reasoning_tokens_per_call_by_block": {
+   "M1": {
+    "mean": 1291.0333333333333,
+    "median": 1085.0
+   },
+   "M2": {
+    "mean": 1274.6333333333334,
+    "median": 1121.0
+   },
+   "M3": {
+    "mean": 1195.1333333333334,
+    "median": 1006.0
+   },
+   "M4": {
+    "mean": 741.8928571428571,
+    "median": 354.0
+   },
+   "C1": {
+    "mean": 1130.4444444444443,
+    "median": 1072.5
+   },
+   "C2": {
+    "mean": 1169.1944444444443,
+    "median": 1111.5
+   },
+   "C3": {
+    "mean": 1091.6,
+    "median": 1038.0
+   }
+  }
+ },
+ "item8_cost_per_block": {
+  "M1": {
+   "lines": 30,
+   "input_tokens": 854,
+   "cached_tokens": 0,
+   "output_tokens": 67241,
+   "thinking_tokens": 38731,
+   "usd": 0.286842
+  },
+  "M2": {
+   "lines": 30,
+   "input_tokens": 854,
+   "cached_tokens": 0,
+   "output_tokens": 67209,
+   "thinking_tokens": 38239,
+   "usd": 0.286706
+  },
+  "M3": {
+   "lines": 30,
+   "input_tokens": 854,
+   "cached_tokens": 0,
+   "output_tokens": 65310,
+   "thinking_tokens": 35854,
+   "usd": 0.278635
+  },
+  "M4": {
+   "lines": 112,
+   "input_tokens": 3595,
+   "cached_tokens": 0,
+   "output_tokens": 136659,
+   "thinking_tokens": 83092,
+   "usd": 0.585295
+  },
+  "C1": {
+   "lines": 90,
+   "input_tokens": 17904,
+   "cached_tokens": 0,
+   "output_tokens": 105890,
+   "thinking_tokens": 101740,
+   "usd": 0.472413
+  },
+  "C2": {
+   "lines": 72,
+   "input_tokens": 6036,
+   "cached_tokens": 0,
+   "output_tokens": 87293,
+   "thinking_tokens": 84182,
+   "usd": 0.37854
+  },
+  "C3": {
+   "lines": 90,
+   "input_tokens": 17904,
+   "cached_tokens": 0,
+   "output_tokens": 102412,
+   "thinking_tokens": 98244,
+   "usd": 0.457631
+  }
+ },
+ "item8_cost_total": {
+  "usd_all_raw_lines": 2.746061,
+  "raw_lines": 454,
+  "calls": 454,
+  "note": "recorded cost_usd of every raw line; the v0.23 recognition judge (24 calls) is not in the raw file"
+ },
+ "part2_U_P_by_category_and_condition": {
+  "definition": "mean within-category percentile u_P of the valid choices (point estimates only; no test, no interval)",
+  "reproduces_scored_H1_U": true,
+  "LIST": {
+   "all": {
+    "n": 180,
+    "U": 0.766550925925926
+   },
+   "skincare": {
+    "n": 48,
+    "U": 0.826388888888889
+   },
+   "cosmetics": {
+    "n": 48,
+    "U": 0.7404513888888888
+   },
+   "cars": {
+    "n": 36,
+    "U": 0.7037037037037037
+   },
+   "spirits": {
+    "n": 48,
+    "U": 0.7799479166666666
+   }
+  },
+  "OPEN": {
+   "all": {
+    "n": 45,
+    "U": 0.8324074074074075
+   },
+   "skincare": {
+    "n": 18,
+    "U": 0.9039351851851851
+   },
+   "cosmetics": {
+    "n": 13,
+    "U": 0.8124999999999999
+   },
+   "cars": {
+    "n": 13,
+    "U": 0.782051282051282
+   },
+   "spirits": {
+    "n": 1,
+    "U": 0.4583333333333333
+   }
+  }
+ },
+ "precision_of_U_P": {
+  "source": "osf/v64/prereg/power_onechooser_out_v0_64.json (the pre-registered power note; simulated, 400 studies per row, N = 180)",
+  "observed_U_P": 0.766550925925926,
+  "observed_LIST_top3_share_mean_over_categories": 0.8697916666666666,
+  "rows_at_true_U_0.75_and_0.80": {
+   "H1 one chooser scale=2.0 r=1.0 target=0.75 N=180": {
+    "mean_U": 0.758,
+    "sd_U": 0.066,
+    "mean_top3_share": 0.83,
+    "P_CONFIRMED": 0.818
+   },
+   "H1 one chooser scale=2.0 r=1.0 target=0.8 N=180": {
+    "mean_U": 0.802,
+    "sd_U": 0.052,
+    "mean_top3_share": 0.851,
+    "P_CONFIRMED": 0.97
+   },
+   "H1 one chooser scale=2.0 r=0.81 target=0.75 N=180": {
+    "mean_U": 0.752,
+    "sd_U": 0.07,
+    "mean_top3_share": 0.844,
+    "P_CONFIRMED": 0.78
+   },
+   "H1 one chooser scale=2.0 r=0.81 target=0.8 N=180": {
+    "mean_U": 0.798,
+    "sd_U": 0.058,
+    "mean_top3_share": 0.879,
+    "P_CONFIRMED": 0.945
+   },
+   "H1 one chooser scale=0.7 r=1.0 target=0.75 N=180": {
+    "mean_U": 0.749,
+    "sd_U": 0.03,
+    "mean_top3_share": 0.564,
+    "P_CONFIRMED": 0.94
+   },
+   "H1 one chooser scale=0.7 r=1.0 target=0.8 N=180": {
+    "mean_U": 0.796,
+    "sd_U": 0.026,
+    "mean_top3_share": 0.63,
+    "P_CONFIRMED": 1.0
+   },
+   "H1 one chooser scale=0.7 r=0.81 target=0.75 N=180": {
+    "mean_U": 0.749,
+    "sd_U": 0.033,
+    "mean_top3_share": 0.617,
+    "P_CONFIRMED": 0.925
+   },
+   "H1 one chooser scale=0.7 r=0.81 target=0.8 N=180": {
+    "mean_U": 0.8,
+    "sd_U": 0.03,
+    "mean_top3_share": 0.706,
+    "P_CONFIRMED": 1.0
+   }
+  },
+  "reading": "sd_U is the simulated standard deviation of the observed U_P; the bootstrap interval over calls holds the brands fixed and is not the precision of U_P against the bar"
+ }
+}
