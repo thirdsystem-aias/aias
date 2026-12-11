@@ -517,8 +517,8 @@
    "printed": "During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it."
   }
  },
- "report_code": "TS-BR-v0.64-r1",
- "pdf": "reports/briefs/v0_64/TS-BR-v0.64-r1_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf",
+ "report_code": "TS-BR-v0.64-r2",
+ "pdf": "reports/briefs/v0_64/TS-BR-v0.64-r2_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf",
  "keys_used_in_text": [
   "AI_USE",
   "BAR",
@@ -531,13 +531,9 @@
   "C_M",
   "FIRST_THIRD",
   "H1",
-  "H1_HI",
-  "H1_LO",
   "H1_N",
   "H1_P",
   "H2",
-  "H2_HI",
-  "H2_LO",
   "H2_N",
   "H3",
   "H4_OR",
@@ -573,11 +569,11 @@
   "V46_POOLED"
  ],
  "digit_audit": {
-  "checked": 97,
+  "checked": 98,
   "unknown": [],
   "by_kind": {
    "page number or note marker": 13,
-   "provenance value": 82,
+   "provenance value": 83,
    "chart axis tick": 2
   },
   "non_result_tokens_removed": {
@@ -587,9 +583,9 @@
    "versions": 9,
    "osf": 1,
    "files": 5,
-   "pct": 4,
+   "pct": 0,
    "models": 2,
-   "years": 5,
+   "years": 6,
    "dates": 2,
    "tier": 1,
    "scale": 1

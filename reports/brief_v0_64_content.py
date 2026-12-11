@@ -5,7 +5,7 @@ labels. Every number is a {KEY} placeholder filled by reports/build_brief_v0_64.
 Forked from reports/brief_v0_65_content.py; the opening follows the v0.46 brief (TS-BR-v0.46-r2).
 """
 
-TITLE = "Asked to pick one brand for a buyer, Meta's Muse Spark model chose the brands it names most"
+TITLE = "Asked to pick one brand for a buyer, Meta's Muse Spark model leaned toward the brands it names most"
 KICKER = "BRIEF · FROM NAMED TO CHOSEN, ONE MODEL"
 RUNNING_LABEL = "AIAS™ v0.64 · DECEMBER 2026"
 
@@ -17,9 +17,9 @@ STANDFIRST = ("Handed a buyer's decision and the full list of a category, Meta's
 
 NUMBERS = [
     {"value": "{H1}", "unit": "", "label": "Chance a chosen brand outranks a random listed brand on Presence",
-     "source": "90% interval {H1_LO} to {H1_HI}; {BAR} needed"},
+     "source": "{BAR} needed; simulated spread about {SD_LO} to {SD_HI}"},
     {"value": "{H2}", "unit": "", "label": "The same for free choices, with no list shown",
-     "source": "{H2_N} valid choices; 90% interval {H2_LO} to {H2_HI}"},
+     "source": "{H2_N} valid choices; {BAR} needed"},
     {"value": "{OA}", "unit": "", "label": "Agreement of its brand order with the earlier panel's",
      "source": "{OA_N} brands; {OA_BAR} needed"},
 ]
@@ -48,23 +48,23 @@ SECTIONS = [
         "study's lists: {OUTSIDE_N} named brands outside them ({OTHER_SPIRITS} in premium spirits, {OTHER_CARS} in "
         "cars), and {SHORT_N} used a short form of a listed brand (e.l.f. four times, L'Oréal once) that the locked "
         "coder doesn't map.",
-        "Choices piled up on a few brands. In cars, all {CARS_N} list choices went to Toyota ({TOYOTA_N}) or "
+        "In cars, all {CARS_N} list choices went to Toyota ({TOYOTA_N}) or "
         "Rolls-Royce ({RR_N}). The share of list choices that went to the three most chosen brands was "
         "{TOP3_CARS} in cars, {TOP3_COSM} in cosmetics, {TOP3_SKIN} in skincare and {TOP3_SPIR} in premium spirits.",
-        "Next to Presence, where a brand sits in Muse Spark's own lists (its Ranking) multiplied the odds of "
+        "At the same Presence, where a brand sits in Muse Spark's own lists (its Ranking) multiplied the odds of "
         "a pick by {H4_OR} per standard deviation (v0.46 found {V46_OR}). Ranking alone scored {H3}, just under "
         "the {BAR} bar, so that result counts as marginal. List order mattered: {FIRST_THIRD} of the choices came "
         "from the first third of the list.",
         "On how it names brands, Muse Spark ordered the {OA_N} brands much as the earlier panel did: {OA}, against "
         "a bar of {OA_BAR}. Agreement was {OA_SUB_LO} to {OA_SUB_HI} in headphones, skincare, cosmetics and cars, "
-        "and {OA_SPIR} in premium spirits. Its naming was as concentrated as the panel's ({C_M}, inside the plan's "
+        "and {OA_SPIR} in premium spirits. Its naming was about as concentrated as the panel's ({C_M}, inside the plan's "
         "band of {C_LO} to {C_HI}). It recognized {REC_N} of the brands, and {KNN_N} of those ({KNN_PCT}) never "
         "appeared in its open answers, against {KNN_PAN_LO} to {KNN_PAN_HI} for the panel (no verdict was set).",
     ]),
     ("How firm it is", [
-        "One model, one version and one day. With one chooser and choices this concentrated, the plan's "
+        "This is one model version on one day. With one chooser and choices this concentrated, the plan's "
         "simulation puts the spread of the list-choice score at about {SD_LO} to {SD_HI} near the bar, so {H1} sits "
-        "about one spread above {BAR}. Another run could land closer to the bar or farther from it.",
+        "about one spread above {BAR}.",
         "The v0.46 study found the same direction on three models from Anthropic, OpenAI and Google: {V46_POOLED} "
         "together and {V46_MIN} to {V46_MAX} for single models, all scored on that study's own three-model Presence. "
         "Scored on that same Presence, Muse Spark's list choice is {PANELP}, inside that range. The study sets no "
@@ -85,8 +85,8 @@ SECTIONS = [
 ]
 
 NOTES_P2 = [
-    "Data: one collection after the plan was locked; the brands are those of five registries fixed in earlier "
-    "studies (headphones were not used for choices). Intervals are 90% bootstrap intervals. The choice scores "
+    "Data: one collection after the plan was locked, on five registries fixed in earlier "
+    "studies (headphones were not used for choices). The choice scores "
     "are on the study's primary coding; the unmapped coding gives the same verdict on every test.",
     "Pre-registered at tag v0.64-prereg-r3, locked and deposited on OSF before the first call: osf.io/ec6wh, "
     "folder v64. Study page: thirdsystem.ai/studies/v0-64/.",
@@ -98,8 +98,7 @@ SOURCE_LINE = ("Every number in this brief is read by code from the study's verd
 DISCLOSURES = {
     "conflicts_of_interest": (
         "The author is employed by a consumer-electronics company; it and its affiliates are named in the paper's "
-        "Declarations. The model's developer competes with that company in some consumer products; no brand of "
-        "that developer is among those studied. The headphones registry includes a group brand (Denon), so "
+        "Declarations. The model's developer competes with that company in some consumer products and was reported in July 2026 to have picked its foundry business for AI chips (not final, per a company official). The company also has ties or reported talks with the panel's developers. The author has no role in any of these, and no Meta brand is among those studied. The headphones registry includes a group brand (Denon), so "
         "headphones were used only for how the model names brands and not for choices. In cars, group subsidiaries "
         "supply components (tier 2/3) to several registry brands, and supply ties of the same kind with Tesla and "
         "Hyundai were found since. A marketing company of the group (Cheil Worldwide) or its agency Iris has worked "

@@ -3,7 +3,7 @@
 
 Insight (Indigo): every choice score of Muse Spark lies above the 0.70 line the plan set (dashed); the zone under
 0.60 (not holding) is shaded #E4E4E4. Rows: choices from the list on Muse Spark's own Presence, the same choices
-scored on v0.46's three-model Presence, and free choices. Every plotted value (score, 90% interval, n) is read from
+scored on v0.46's three-model Presence, and free choices. Every plotted value (score, n) is read from
 v64_verdicts.json through reports/brief_v0_64_values.py; the lines come from the locked scorer's constants.
 
 Run from the worktree root:  AIAS_ROOT=$PWD ~/aias/venv/bin/python scripts/build_chart_brief_v0_64.py
@@ -43,8 +43,8 @@ def build():
     fig.text(0.0, 0.985, "Chance that the chosen brand outranks a random listed brand on Presence",
              fontsize=10, fontweight="bold", color=INK, ha="left", va="top")
     fig.text(0.0, 0.885, f"Each score lies above the {v.vals['BAR']} line the plan set; {v.vals['CHANCE']} would be chance.", fontsize=9, color=INDIGO, ha="left", va="top")
-    fig.text(0.0, 0.0, "Source: Third System™, AIAS™ v0.64, v64_verdicts.json. Dots: score; bars: 90% intervals; "
-             "choices in brackets.", fontsize=6.5, color=GREY, ha="left",
+    fig.text(0.0, 0.0, "Source: Third System™, AIAS™ v0.64, v64_verdicts.json. Dots: score; choices in brackets. "
+             f"With one chooser the simulated spread near the bar is about {v.vals['SD_LO']} to {v.vals['SD_HI']}.", fontsize=6.5, color=GREY, ha="left",
              va="bottom")
     ax = fig.add_axes([0.27, 0.21, 0.53, 0.53])
     xmin, xmax = 0.5, 1.0
@@ -55,8 +55,6 @@ def build():
     for i, r in enumerate(rows):
         y = n - i
         under = False
-        ax.plot(r["ci90"], [y, y], color=INDIGO, linewidth=3.0, alpha=0.25 if under else 0.45, zorder=2,
-                solid_capstyle="butt")
         ax.scatter([r["rho"]], [y], s=34, zorder=3, color=PAPER if under else INDIGO, edgecolor=INDIGO,
                    linewidth=1.2)
         ax.text(r["rho"], y + 0.22, v.vals[r["key"]], fontsize=7.0, color=INDIGO, ha="center", va="bottom",
@@ -67,7 +65,7 @@ def build():
             raise SystemExit(f"chart n for {r['key']} differs from the printed value")
         ax.text(xmin - 0.01, y, f"{r['label']} ({v.vals[nk]})", fontsize=7.2, color=INK, ha="right",
                 va="center", clip_on=False)
-        used += [(r["key"], "rho", r["rho"]), (r["key"], "ci90", r["ci90"]), (r["key"], "n", r["n"])]
+        used += [(r["key"], "rho", r["rho"]), (r["key"], "n", r["n"])]
     ax.set_xlim(xmin, xmax)
     ax.set_ylim(0.4, n + 0.75)
     ax.set_yticks([])
