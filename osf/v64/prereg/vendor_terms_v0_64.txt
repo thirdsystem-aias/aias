@@ -1,9 +1,9 @@
 AIAS v0.64: Meta developer pages recorded (public GET, no key). Provenance only. Raw copies are kept in a private folder and are not deposited.
 name | URL | UTC time of request | HTTP status | bytes | SHA-256 | file
-pricing_rate_limits | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-10T16:20:19+00:00 | 200 | 321635 | 5388bc89d9a09302150e85b9e8eb3e695090f87e0791cf4546bbebb62bbce68c | private copy, not deposited
-models | https://dev.meta.ai/docs/models | 2026-12-10T16:20:20+00:00 | 200 | 401702 | 34f6385086acbcabbe759d9e297fec3a852034e8e662d294a9417bbbab65a51c | private copy, not deposited
-terms_of_service | https://dev.meta.ai/legal/terms-of-service | 2026-12-10T16:20:21+00:00 | 200 | 568797 | edd93db86ec3900b17396198bfd1f4c4909f6c4015b425fc72d87324f8d83710 | private copy, not deposited
-acceptable_use_policy | https://dev.meta.ai/legal/acceptable-use-policy | 2026-12-10T16:20:21+00:00 | 200 | 450865 | 985aa990677dac24ea705e177442995f0ded6e144c64267437759b217139d97e | private copy, not deposited
+pricing_rate_limits | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-11T00:03:23+00:00 | 200 | 321635 | b76044022d6e63e5519389be28f18b24574005bf6fff1614ccbaf55b09024874 | private copy, not deposited
+models | https://dev.meta.ai/docs/models | 2026-12-11T00:03:24+00:00 | 200 | 401702 | 1420f48513e1ed59dfaa68234ea88d191be6c570dd224abc1b49462b85f37276 | private copy, not deposited
+terms_of_service | https://dev.meta.ai/legal/terms-of-service | 2026-12-11T00:03:25+00:00 | 200 | 568796 | f693ec5f04950858fbb664d8aa2ed3a9f3f0985802aa95d584df1302c1b6773b | private copy, not deposited
+acceptable_use_policy | https://dev.meta.ai/legal/acceptable-use-policy | 2026-12-11T00:03:25+00:00 | 200 | 450864 | 6efd1e92b7e3b7513ab97d520e5e548d2b6b541226d019c10c7e83353fa3f06b | private copy, not deposited
 
 Clauses relied on (output use, benchmarking, publication, acceptable use). Read for the pre-registrant by the control chat on 2026-12-10 from the saved copies above; the pre-registrant accepts the terms himself when he creates the API key. Paraphrased:
 - Terms of Service, last updated December 2, 2026.

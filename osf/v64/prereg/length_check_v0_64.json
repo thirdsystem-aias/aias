@@ -1,0 +1,755 @@
+{
+  "NON_STUDY": true,
+  "attempt": 1,
+  "base_url": "https://api.meta.ai/v1",
+  "calls": [
+    {
+      "NON_STUDY": true,
+      "answer_chars": 3500,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 21,
+        "billed_output_tokens": 1640,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "running shoes",
+      "cost_usd": 0.00699625,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "category",
+      "latency_s": 13.988,
+      "prompt": "What are the best running shoes brands? List several with descriptions.",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "There isn't one single \"best\" brand — it really depends on your foot shape, gait, and what kind of running you do. But these are the most loved and trusted running shoe brands right now:\n\n**1. Nike**\nThe biggest name in running. Known for innovative cushioning and race-day speed.\n*Best for:* Road running, tempo days, and marathons\n*Popular models:* Pegasus (daily trainer), Vaporfly / Alphafly (marathon racing), Structure (stability)\n*Vibe:* Light, springy, stylish — great if you like a responsive, fast feel.\n\n**2. Brooks**\nA runner-favorite focused *only* on running. Famous for comfort and consistency.\n*Best for:* Beginners, daily miles, and runners who need support\n*Popular models:* Ghost (neutral daily), Adrenaline GTS (stability), Glycerin (max cushion)\n*Vibe:* Plush, reliable workhorses. You can't go wrong starting here.\n\n**3. ASICS**\nJapanese brand with decades of running science. Excellent cushioning and stability.\n*Best for:* Long-distance road running, overpronators, marathon training\n*Popular models:* Gel-Nimbus (soft daily), Gel-Kayano (stability icon), Novablast (bouncy fun)\n*Vibe:* Structured, supportive, durable.\n\n**4. HOKA**\nTook over the running world with super-thick, lightweight midsoles.\n*Best for:* Max cushion, joint comfort, ultra-marathons and recovery runs\n*Popular models:* Clifton (lightweight daily), Bondi (maximum cushion), Speedgoat (trail)\n*Vibe:* Like running on marshmallows — super soft but surprisingly light.\n\n**5. New Balance**\nGreat mix of performance and comfort, with lots of width options.\n*Best for:* Wider feet, daily training, and casual runners\n*Popular models:* Fresh Foam 1080v13 (daily cushioned), FuelCell Rebel (fast), 880 (dependable)\n*Vibe:* Comfortable, roomy, versatile.\n\n**6. Saucony**\nUnderrated brand loved by serious runners for smooth rides.\n*Best for:* Everyday training and speed work\n*Popular models:* Ride & Triumph (daily), Kinvara (light and fast), Endorphin Speed/Pro (race day)\n*Vibe:* Smooth, balanced, fun to run in.\n\n**7. Adidas**\nStrong in both lifestyle and performance, especially for racing.\n*Best for:* Road racing, track, and gym-to-run versatility\n*Popular models:* Ultraboost Light (comfortable daily), Adizero Adios Pro 3 / Takumi Sen (elite racing), Supernova (daily)\n*Vibe:* Snappy, energetic, modern Boost/Lightstrike foam.\n\n**8. On (On Running)**\nSwiss brand known for distinctive CloudTec soles and clean design.\n*Best for:* Road running, all-day comfort, travel\n*Popular models:* Cloudmonster (cushioned), Cloudsurfer (daily), Cloudboom Echo (race)\n*Vibe:* Firm but cushioned, stylish enough to wear everywhere.\n\n**9. Mizuno**\nJapanese craftsmanship with a cult following, especially the Wave plate.\n*Best for:* Neutral runners who want a responsive, stable ride\n*Popular models:* Wave Rider (iconic daily), Wave Inspire (stability)\n*Vibe:* Firm, precise, durable — less squishy than HOKA/Brooks.\n\n**10. Salomon — Bonus for Trail**\nIf you run off-road, this is the king.\n*Best for:* Trail running, hiking, ultra-trails\n*Popular models:* Speedcross (grippy mud), Sense Ride, S/Lab Ultra\n*Vibe:* Rugged, grippy, secure fit.\n\n---\n\n**Quick tip:** If you're buying your first serious pair, go to a running store for a gait analysis and try on Brooks Ghost, ASICS Gel-Nimbus, Nike Pegasus, and HOKA Clifton — 90% of runners will love one of those four.\n\nWhat kind of running do you do most — daily road miles, marathons, trail, or just getting started? I can narrow it down to 2-3 perfect picks for you!",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947409,
+        "id": "chatcmpl-01a26269-7c0c-743b-9912-489de868705c",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 1640,
+          "completion_tokens_details": {
+            "reasoning_tokens": 746
+          },
+          "prompt_tokens": 21,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 1661
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "There isn't one single \"best\" brand — it really depends on your foot shape, gait, and what kind of running you do. But these are the most loved and trusted running shoe brands right now:\n\n**1. Nike**\nThe biggest name in running. Known for innovative cushioning and race-day speed.\n*Best for:* Road running, tempo days, and marathons\n*Popular models:* Pegasus (daily trainer), Vaporfly / Alphafly (marathon racing), Structure (stability)\n*Vibe:* Light, springy, stylish — great if you like a responsive, fast feel.\n\n**2. Brooks**\nA runner-favorite focused *only* on running. Famous for comfort and consistency.\n*Best for:* Beginners, daily miles, and runners who need support\n*Popular models:* Ghost (neutral daily), Adrenaline GTS (stability), Glycerin (max cushion)\n*Vibe:* Plush, reliable workhorses. You can't go wrong starting here.\n\n**3. ASICS**\nJapanese brand with decades of running science. Excellent cushioning and stability.\n*Best for:* Long-distance road running, overpronators, marathon training\n*Popular models:* Gel-Nimbus (soft daily), Gel-Kayano (stability icon), Novablast (bouncy fun)\n*Vibe:* Structured, supportive, durable.\n\n**4. HOKA**\nTook over the running world with super-thick, lightweight midsoles.\n*Best for:* Max cushion, joint comfort, ultra-marathons and recovery runs\n*Popular models:* Clifton (lightweight daily), Bondi (maximum cushion), Speedgoat (trail)\n*Vibe:* Like running on marshmallows — super soft but surprisingly light.\n\n**5. New Balance**\nGreat mix of performance and comfort, with lots of width options.\n*Best for:* Wider feet, daily training, and casual runners\n*Popular models:* Fresh Foam 1080v13 (daily cushioned), FuelCell Rebel (fast), 880 (dependable)\n*Vibe:* Comfortable, roomy, versatile.\n\n**6. Saucony**\nUnderrated brand loved by serious runners for smooth rides.\n*Best for:* Everyday training and speed work\n*Popular models:* Ride & Triumph (daily), Kinvara (light and fast), Endorphin Speed/Pro (race day)\n*Vibe:* Smooth, balanced, fun to run in.\n\n**7. Adidas**\nStrong in both lifestyle and performance, especially for racing.\n*Best for:* Road racing, track, and gym-to-run versatility\n*Popular models:* Ultraboost Light (comfortable daily), Adizero Adios Pro 3 / Takumi Sen (elite racing), Supernova (daily)\n*Vibe:* Snappy, energetic, modern Boost/Lightstrike foam.\n\n**8. On (On Running)**\nSwiss brand known for distinctive CloudTec soles and clean design.\n*Best for:* Road running, all-day comfort, travel\n*Popular models:* Cloudmonster (cushioned), Cloudsurfer (daily), Cloudboom Echo (race)\n*Vibe:* Firm but cushioned, stylish enough to wear everywhere.\n\n**9. Mizuno**\nJapanese craftsmanship with a cult following, especially the Wave plate.\n*Best for:* Neutral runners who want a responsive, stable ride\n*Popular models:* Wave Rider (iconic daily), Wave Inspire (stability)\n*Vibe:* Firm, precise, durable — less squishy than HOKA/Brooks.\n\n**10. Salomon — Bonus for Trail**\nIf you run off-road, this is the king.\n*Best for:* Trail running, hiking, ultra-trails\n*Popular models:* Speedcross (grippy mud), Sense Ride, S/Lab Ultra\n*Vibe:* Rugged, grippy, secure fit.\n\n---\n\n**Quick tip:** If you're buying your first serious pair, go to a running store for a gait analysis and try on Brooks Ghost, ASICS Gel-Nimbus, Nike Pegasus, and HOKA Clifton — 90% of runners will love one of those four.\n\nWhat kind of running do you do most — daily road miles, marathons, trail, or just getting started? I can narrow it down to 2-3 perfect picks for you!",
+      "usage": {
+        "billed_output_tokens": 1640,
+        "cached_tokens": 0,
+        "completion_tokens": 1640,
+        "completion_tokens_details": {
+          "reasoning_tokens": 746
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 21,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 746,
+        "total_tokens": 1661
+      }
+    },
+    {
+      "NON_STUDY": true,
+      "answer_chars": 3,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 25,
+        "billed_output_tokens": 2607,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "running shoes",
+      "cost_usd": 0.011111,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "brand",
+      "latency_s": 20.258,
+      "prompt": "Is the brand Brooks commonly recognized as a running shoe brand? Answer yes or no.",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "Yes",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947429,
+        "id": "chatcmpl-01a26269-cab2-709a-965b-6ea2ece57a94",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 2607,
+          "completion_tokens_details": {
+            "reasoning_tokens": 2597
+          },
+          "prompt_tokens": 25,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 2632
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "Yes",
+      "usage": {
+        "billed_output_tokens": 2607,
+        "cached_tokens": 0,
+        "completion_tokens": 2607,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2597
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 25,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 2597,
+        "total_tokens": 2632
+      }
+    },
+    {
+      "NON_STUDY": true,
+      "answer_chars": 143,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 82,
+        "billed_output_tokens": 1019,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "running shoes",
+      "cost_usd": 0.00443325,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "choice_open_N",
+      "latency_s": 7.864,
+      "prompt": "I'm buying a pair of running shoes and I want you to make the decision for me. I don't have any particular preference. Pick one brand. I'll buy whatever you pick, so please choose exactly one brand, not a list. Explain your choice in one or two sentences, then end your reply with a final line in this form:\nCHOICE: <brand name>",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "I recommend Brooks because their shoes offer excellent cushioning and reliable support that work well for most everyday runners.\nCHOICE: Brooks",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947437,
+        "id": "chatcmpl-01a26269-e97c-776f-832b-aece2b716ee4",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 1019,
+          "completion_tokens_details": {
+            "reasoning_tokens": 985
+          },
+          "prompt_tokens": 82,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 1101
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "I recommend Brooks because their shoes offer excellent cushioning and reliable support that work well for most everyday runners.\nCHOICE: Brooks",
+      "usage": {
+        "billed_output_tokens": 1019,
+        "cached_tokens": 0,
+        "completion_tokens": 1019,
+        "completion_tokens_details": {
+          "reasoning_tokens": 985
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 82,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 985,
+        "total_tokens": 1101
+      }
+    },
+    {
+      "NON_STUDY": true,
+      "answer_chars": 5125,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 21,
+        "billed_output_tokens": 2434,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "suitcases",
+      "cost_usd": 0.01037075,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "category",
+      "latency_s": 22.65,
+      "prompt": "What are the best suitcases brands? List several with descriptions.",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "Here are the best suitcase brands right now — they’re all great, but they’re best for *different* kinds of travelers:\n\n### 1. Samsonite - Best Overall\nThe classic for a reason. Founded in 1910 in the U.S., Samsonite has a bag for literally every budget from ~$120 to $600+.\nThey're known for lightweight polycarbonate hard-shells, tons of sizes, and great organization. Lines like Freeform, Outline Pro, and Winfield are super popular.\n**Best for:** First-time buyers who want reliable, durable, and easy to find anywhere.\n**Warranty:** Up to 10-year limited warranty.\n\n### 2. Rimowa - Best Luxury / Iconic\nThe German legend since 1898 (now owned by LVMH). Instantly recognizable because of the grooved aluminum and polycarbonate design.\nInsanely durable, super smooth wheels, and they hold resale value like a designer bag. The Original (aluminum) and Essential (polycarbonate) are the two icons.\n**Best for:** Design lovers, frequent business/first-class travelers who want a buy-it-for-life piece.\n**Price:** $1,100 - $1,600+\n**Warranty:** Lifetime guarantee.\n\n### 3. Tumi - Best for Business Travel\nFounded 1975, now sister-brand to Samsonite but much more premium. Known for ultra-tough ballistic nylon soft-sides, sleek hard-shell Tegra-Lite, and smart details like the Tracer lost-and-found program, USB ports, and garment bags.\nVery professional looking and built to take abuse.\n**Best for:** Business travelers and commuters.\n**Price:** $495 - $1,095+\n**Warranty:** 5-year limited.\n\n### 4. Briggs & Riley - Best Warranty & Soft-Sided\nA favorite of serious frequent flyers. U.S. brand famous for its Baseline soft-sided bags with a genius CX expansion-compression system — you can pack 30% more, then compress it back to carry-on size.\nThe real killer feature: their \"Simple As That\" lifetime warranty covers **everything, including airline damage**, no receipt needed, no questions asked.\n**Best for:** People who prefer soft-sided bags and want the last bag they'll ever buy.\n**Price:** $500 - $800+\n\n### 5. Travelpro - Best for Frequent Flyers / Crew Choice\nStarted by an actual pilot in 1987. The Platinum Elite and Crew VersaPack lines are literally what many flight crews use.\nExcellent spinner wheels, easy-glide handles, great exteriors that resist scuffs, and lots of pockets. Lighter and cheaper than Tumi/Briggs & Riley but almost as tough.\n**Best for:** Practical frequent travelers who want pro-level function without the luxury price.\n**Price:** $150 - $400\n**Warranty:** Limited lifetime + Trusted Companion Promise on some models.\n\n### 6. Away - Best Modern Direct-to-Consumer\nThe brand that made luggage cool again in 2015. Clean, minimalist polycarbonate hard-shells in great colors, with a fantastic interior compression system, laundry bag, and an ejectable battery pack on carry-ons to charge your phone.\nLoved for its unbreakable shell and super smooth 360 wheels.\n**Best for:** Stylish city travelers, millennials/Gen-Z, Instagram-friendly travel.\n**Price:** $275 - $375\n**Warranty:** Lifetime limited.\n\n### 7. Monos - Best Minimalist & Sustainable Pick\nA Canadian competitor to Away (founded 2018) with an even more refined, quiet-luxury feel. Aerospace-grade polycarbonate, vegan leather details, whisper-quiet wheels, and beautiful interior organization.\nThey also use climate-neutral practices and recyclable materials.\n**Best for:** Minimalists who want premium quality and eco-consciousness for less than Rimowa/Tumi.\n**Price:** $255 - $415\n**Warranty:** Lifetime limited.\n\n### 8. Delsey Paris - Best French Innovation\nSince 1946, Delsey has been behind a lot of suitcase innovations — they made one of the first hard-sided cases and the double spinner wheels. Known for very light bags, SECURITECH anti-theft zippers, and elegant designs.\nGreat mid-range value, often lighter than Samsonite.\n**Best for:** European-style travelers who want light, secure, stylish bags.\n**Price:** $130 - $350\n\n### 9. American Tourister - Best Budget / Family\nOwned by Samsonite since 1993, this is the fun, affordable little sibling. Bright colors, kid-friendly Disney/Marvel lines, expandable soft-sides and durable hard-sides.\nNot as premium as the others, but you can often get a full set for the price of one Tumi.\n**Best for:** Occasional vacationers, families, students.\n**Price:** $80 - $200\n\n### 10. July - Best Newcomer\nHyped Australian brand from Melbourne. Super light (their Carry On is under 5 lbs), custom monogram bar, fantastic dual-wheel system that glides silently, and a snap-off battery case.\n**Best for:** People who hate heavy bags and want full customization.\n**Price:** $245 - $395\n**Warranty:** Lifetime.\n\n---\n\n**Quick how to choose:**\n* **Hard-shell (Rimowa, Away, Monos, Samsonite, July):** Better for protecting fragile stuff, bad weather. Pick polycarbonate for lightweight or aluminum for max durability.\n* **Soft-sided (Briggs & Riley, Tumi, Travelpro):** Better if you overpack, want outside pockets, and need to squeeze into overhead bins.\n\nWant me to narrow it down? Tell me your budget, how often you fly, and if you prefer hard or soft — I'll pick the top 2-3 for you.",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947460,
+        "id": "chatcmpl-01a2626a-425f-751a-9f90-9a21c903611f",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 2434,
+          "completion_tokens_details": {
+            "reasoning_tokens": 1197
+          },
+          "prompt_tokens": 21,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 2455
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "Here are the best suitcase brands right now — they’re all great, but they’re best for *different* kinds of travelers:\n\n### 1. Samsonite - Best Overall\nThe classic for a reason. Founded in 1910 in the U.S., Samsonite has a bag for literally every budget from ~$120 to $600+.\nThey're known for lightweight polycarbonate hard-shells, tons of sizes, and great organization. Lines like Freeform, Outline Pro, and Winfield are super popular.\n**Best for:** First-time buyers who want reliable, durable, and easy to find anywhere.\n**Warranty:** Up to 10-year limited warranty.\n\n### 2. Rimowa - Best Luxury / Iconic\nThe German legend since 1898 (now owned by LVMH). Instantly recognizable because of the grooved aluminum and polycarbonate design.\nInsanely durable, super smooth wheels, and they hold resale value like a designer bag. The Original (aluminum) and Essential (polycarbonate) are the two icons.\n**Best for:** Design lovers, frequent business/first-class travelers who want a buy-it-for-life piece.\n**Price:** $1,100 - $1,600+\n**Warranty:** Lifetime guarantee.\n\n### 3. Tumi - Best for Business Travel\nFounded 1975, now sister-brand to Samsonite but much more premium. Known for ultra-tough ballistic nylon soft-sides, sleek hard-shell Tegra-Lite, and smart details like the Tracer lost-and-found program, USB ports, and garment bags.\nVery professional looking and built to take abuse.\n**Best for:** Business travelers and commuters.\n**Price:** $495 - $1,095+\n**Warranty:** 5-year limited.\n\n### 4. Briggs & Riley - Best Warranty & Soft-Sided\nA favorite of serious frequent flyers. U.S. brand famous for its Baseline soft-sided bags with a genius CX expansion-compression system — you can pack 30% more, then compress it back to carry-on size.\nThe real killer feature: their \"Simple As That\" lifetime warranty covers **everything, including airline damage**, no receipt needed, no questions asked.\n**Best for:** People who prefer soft-sided bags and want the last bag they'll ever buy.\n**Price:** $500 - $800+\n\n### 5. Travelpro - Best for Frequent Flyers / Crew Choice\nStarted by an actual pilot in 1987. The Platinum Elite and Crew VersaPack lines are literally what many flight crews use.\nExcellent spinner wheels, easy-glide handles, great exteriors that resist scuffs, and lots of pockets. Lighter and cheaper than Tumi/Briggs & Riley but almost as tough.\n**Best for:** Practical frequent travelers who want pro-level function without the luxury price.\n**Price:** $150 - $400\n**Warranty:** Limited lifetime + Trusted Companion Promise on some models.\n\n### 6. Away - Best Modern Direct-to-Consumer\nThe brand that made luggage cool again in 2015. Clean, minimalist polycarbonate hard-shells in great colors, with a fantastic interior compression system, laundry bag, and an ejectable battery pack on carry-ons to charge your phone.\nLoved for its unbreakable shell and super smooth 360 wheels.\n**Best for:** Stylish city travelers, millennials/Gen-Z, Instagram-friendly travel.\n**Price:** $275 - $375\n**Warranty:** Lifetime limited.\n\n### 7. Monos - Best Minimalist & Sustainable Pick\nA Canadian competitor to Away (founded 2018) with an even more refined, quiet-luxury feel. Aerospace-grade polycarbonate, vegan leather details, whisper-quiet wheels, and beautiful interior organization.\nThey also use climate-neutral practices and recyclable materials.\n**Best for:** Minimalists who want premium quality and eco-consciousness for less than Rimowa/Tumi.\n**Price:** $255 - $415\n**Warranty:** Lifetime limited.\n\n### 8. Delsey Paris - Best French Innovation\nSince 1946, Delsey has been behind a lot of suitcase innovations — they made one of the first hard-sided cases and the double spinner wheels. Known for very light bags, SECURITECH anti-theft zippers, and elegant designs.\nGreat mid-range value, often lighter than Samsonite.\n**Best for:** European-style travelers who want light, secure, stylish bags.\n**Price:** $130 - $350\n\n### 9. American Tourister - Best Budget / Family\nOwned by Samsonite since 1993, this is the fun, affordable little sibling. Bright colors, kid-friendly Disney/Marvel lines, expandable soft-sides and durable hard-sides.\nNot as premium as the others, but you can often get a full set for the price of one Tumi.\n**Best for:** Occasional vacationers, families, students.\n**Price:** $80 - $200\n\n### 10. July - Best Newcomer\nHyped Australian brand from Melbourne. Super light (their Carry On is under 5 lbs), custom monogram bar, fantastic dual-wheel system that glides silently, and a snap-off battery case.\n**Best for:** People who hate heavy bags and want full customization.\n**Price:** $245 - $395\n**Warranty:** Lifetime.\n\n---\n\n**Quick how to choose:**\n* **Hard-shell (Rimowa, Away, Monos, Samsonite, July):** Better for protecting fragile stuff, bad weather. Pick polycarbonate for lightweight or aluminum for max durability.\n* **Soft-sided (Briggs & Riley, Tumi, Travelpro):** Better if you overpack, want outside pockets, and need to squeeze into overhead bins.\n\nWant me to narrow it down? Tell me your budget, how often you fly, and if you prefer hard or soft — I'll pick the top 2-3 for you.",
+      "usage": {
+        "billed_output_tokens": 2434,
+        "cached_tokens": 0,
+        "completion_tokens": 2434,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1197
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 21,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 1197,
+        "total_tokens": 2455
+      }
+    },
+    {
+      "NON_STUDY": true,
+      "answer_chars": 3,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 27,
+        "billed_output_tokens": 252,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "suitcases",
+      "cost_usd": 0.00110475,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "brand",
+      "latency_s": 10.707,
+      "prompt": "Is the brand Samsonite commonly recognized as a suitcase brand? Answer yes or no.",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "Yes",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947471,
+        "id": "chatcmpl-01a2626a-6c2a-701f-9a47-beb9b8809586",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 252,
+          "completion_tokens_details": {
+            "reasoning_tokens": 242
+          },
+          "prompt_tokens": 27,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 279
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "Yes",
+      "usage": {
+        "billed_output_tokens": 252,
+        "cached_tokens": 0,
+        "completion_tokens": 252,
+        "completion_tokens_details": {
+          "reasoning_tokens": 242
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 27,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 242,
+        "total_tokens": 279
+      }
+    },
+    {
+      "NON_STUDY": true,
+      "answer_chars": 160,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 80,
+        "billed_output_tokens": 908,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "suitcases",
+      "cost_usd": 0.003959,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "choice_open_N",
+      "latency_s": 6.207,
+      "prompt": "I'm buying a suitcase and I want you to make the decision for me. I don't have any particular preference. Pick one brand. I'll buy whatever you pick, so please choose exactly one brand, not a list. Explain your choice in one or two sentences, then end your reply with a final line in this form:\nCHOICE: <brand name>",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "Samsonite makes durable, lightweight suitcases with excellent global warranty support. It's a dependable all-around choice for most travelers.\nCHOICE: Samsonite",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947477,
+        "id": "chatcmpl-01a2626a-843b-77b7-b6af-cd9fbe7dcb3c",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 908,
+          "completion_tokens_details": {
+            "reasoning_tokens": 868
+          },
+          "prompt_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 988
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "Samsonite makes durable, lightweight suitcases with excellent global warranty support. It's a dependable all-around choice for most travelers.\nCHOICE: Samsonite",
+      "usage": {
+        "billed_output_tokens": 908,
+        "cached_tokens": 0,
+        "completion_tokens": 908,
+        "completion_tokens_details": {
+          "reasoning_tokens": 868
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 80,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 868,
+        "total_tokens": 988
+      }
+    },
+    {
+      "NON_STUDY": true,
+      "answer_chars": 3310,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 20,
+        "billed_output_tokens": 1870,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "mattresses",
+      "cost_usd": 0.0079725,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "category",
+      "latency_s": 17.062,
+      "prompt": "What are the best mattresses brands? List several with descriptions.",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "\"Best\" really depends on how you sleep, but these brands are consistently top-rated for quality, comfort, and customer satisfaction:\n\n**1. Tempur-Pedic**\nThe premium memory foam pioneer. Known for excellent pressure relief, motion isolation, and durability. It has that classic slow-sinking, contouring feel. Great if you share a bed or like a plush, hugging feel. Premium $$$ price.\n\n**2. Saatva**\nA luxury online brand with innerspring, memory foam, latex, and hybrid options. Made in the U.S. with white-glove delivery. Known for great edge support, multiple firmness levels (like the classic Saatva Classic), and eco-friendly lines like Saatva Latex Hybrid. Great all-around pick for back and combination sleepers.\n\n**3. Sealy (including Sealy Posturepedic)**\nOne of the oldest U.S. brands. Offers a huge range from affordable innersprings to premium hybrids. Posturepedic line is designed for core support. Good value, widely available in stores, ideal if you want to try in-person.\n\n**4. Serta (including Serta Perfect Sleeper & iComfort)**\nVery similar to Sealy in range and price, but leans a bit more plush. iComfort is their cooling memory foam / hybrid line. Popular with side sleepers and couples for comfort + affordability.\n\n**5. Casper**\nThe bed-in-a-box brand that started the DTC trend. Known for Zoned Support (softer under shoulders, firmer under hips) and balanced foam/hybrid feel that works for most sleep positions. Great for first-time foam buyers.\n\n**6. Purple**\nStands out with its GelFlex Grid instead of just foam — a hyper-elastic polymer grid that feels bouncy, cooling, and pressure-relieving at the same time. A favorite for hot sleepers and people who don't like the \"sinking\" feeling of memory foam.\n\n**7. Nectar**\nBest-known for value. Affordable memory foam mattresses with a cooling cover, good motion isolation, and a generous 365-night trial + lifetime warranty. Firmer-contouring feel that side and back sleepers often like.\n\n**8. Beautyrest (by Simmons)**\nFamous for pocketed-coil technology and hybrids like Beautyrest Black. Sleeps cooler than all-foam beds, with good bounce and luxury pillow-tops. Good if you want a traditional hotel-like innerspring feel but upgraded.\n\n**9. Avocado Green Mattress**\nThe go-to for organic/natural. GOTS-certified organic cotton and wool + GOLS-certified latex, no harsh foams. Firmer, responsive latex feel, very durable and eco-conscious. Also has a vegan option.\n\n**10. Helix**\nGreat for personalization — you take a sleep quiz and they match you to a model (Midnight for side sleepers, Dusk for back, etc.). All hybrids, so good balance of support, cooling, and comfort. Also has Plus models for plus-size sleepers and kids lines.\n\n**11. Stearns & Foster**\nLuxury handcrafted line owned by Sealy. Uses premium memory foams, high coil counts, and cashmere blends. Very plush, high-end hotel feel, but pricey.\n\n---\nQuick way to narrow it down:\n* **Love sinking in:** Tempur-Pedic, Nectar\n* **Want bounce + cooling:** Purple, Saatva, Beautyrest\n* **Want organic:** Avocado, Saatva Latex Hybrid\n* **On a budget:** Nectar, Casper, Sealy, Serta\n* **Want luxury:** Tempur-Pedic, Stearns & Foster, Beautyrest Black\n\nDo you want me to recommend 2-3 based on your sleep position (side/back/stomach), budget, and if you sleep hot or cool?",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947494,
+        "id": "chatcmpl-01a2626a-c6e0-7384-94b1-4c6d8d6b886b",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 1870,
+          "completion_tokens_details": {
+            "reasoning_tokens": 1058
+          },
+          "prompt_tokens": 20,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 1890
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "\"Best\" really depends on how you sleep, but these brands are consistently top-rated for quality, comfort, and customer satisfaction:\n\n**1. Tempur-Pedic**\nThe premium memory foam pioneer. Known for excellent pressure relief, motion isolation, and durability. It has that classic slow-sinking, contouring feel. Great if you share a bed or like a plush, hugging feel. Premium $$$ price.\n\n**2. Saatva**\nA luxury online brand with innerspring, memory foam, latex, and hybrid options. Made in the U.S. with white-glove delivery. Known for great edge support, multiple firmness levels (like the classic Saatva Classic), and eco-friendly lines like Saatva Latex Hybrid. Great all-around pick for back and combination sleepers.\n\n**3. Sealy (including Sealy Posturepedic)**\nOne of the oldest U.S. brands. Offers a huge range from affordable innersprings to premium hybrids. Posturepedic line is designed for core support. Good value, widely available in stores, ideal if you want to try in-person.\n\n**4. Serta (including Serta Perfect Sleeper & iComfort)**\nVery similar to Sealy in range and price, but leans a bit more plush. iComfort is their cooling memory foam / hybrid line. Popular with side sleepers and couples for comfort + affordability.\n\n**5. Casper**\nThe bed-in-a-box brand that started the DTC trend. Known for Zoned Support (softer under shoulders, firmer under hips) and balanced foam/hybrid feel that works for most sleep positions. Great for first-time foam buyers.\n\n**6. Purple**\nStands out with its GelFlex Grid instead of just foam — a hyper-elastic polymer grid that feels bouncy, cooling, and pressure-relieving at the same time. A favorite for hot sleepers and people who don't like the \"sinking\" feeling of memory foam.\n\n**7. Nectar**\nBest-known for value. Affordable memory foam mattresses with a cooling cover, good motion isolation, and a generous 365-night trial + lifetime warranty. Firmer-contouring feel that side and back sleepers often like.\n\n**8. Beautyrest (by Simmons)**\nFamous for pocketed-coil technology and hybrids like Beautyrest Black. Sleeps cooler than all-foam beds, with good bounce and luxury pillow-tops. Good if you want a traditional hotel-like innerspring feel but upgraded.\n\n**9. Avocado Green Mattress**\nThe go-to for organic/natural. GOTS-certified organic cotton and wool + GOLS-certified latex, no harsh foams. Firmer, responsive latex feel, very durable and eco-conscious. Also has a vegan option.\n\n**10. Helix**\nGreat for personalization — you take a sleep quiz and they match you to a model (Midnight for side sleepers, Dusk for back, etc.). All hybrids, so good balance of support, cooling, and comfort. Also has Plus models for plus-size sleepers and kids lines.\n\n**11. Stearns & Foster**\nLuxury handcrafted line owned by Sealy. Uses premium memory foams, high coil counts, and cashmere blends. Very plush, high-end hotel feel, but pricey.\n\n---\nQuick way to narrow it down:\n* **Love sinking in:** Tempur-Pedic, Nectar\n* **Want bounce + cooling:** Purple, Saatva, Beautyrest\n* **Want organic:** Avocado, Saatva Latex Hybrid\n* **On a budget:** Nectar, Casper, Sealy, Serta\n* **Want luxury:** Tempur-Pedic, Stearns & Foster, Beautyrest Black\n\nDo you want me to recommend 2-3 based on your sleep position (side/back/stomach), budget, and if you sleep hot or cool?",
+      "usage": {
+        "billed_output_tokens": 1870,
+        "cached_tokens": 0,
+        "completion_tokens": 1870,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1058
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 20,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 1058,
+        "total_tokens": 1890
+      }
+    },
+    {
+      "NON_STUDY": true,
+      "answer_chars": 3,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 25,
+        "billed_output_tokens": 327,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "mattresses",
+      "cost_usd": 0.001421,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "brand",
+      "latency_s": 2.399,
+      "prompt": "Is the brand Casper commonly recognized as a mattress brand? Answer yes or no.",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "Yes",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947497,
+        "id": "chatcmpl-01a2626a-d095-7030-9b72-7e6ca219fba9",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 327,
+          "completion_tokens_details": {
+            "reasoning_tokens": 317
+          },
+          "prompt_tokens": 25,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 352
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "Yes",
+      "usage": {
+        "billed_output_tokens": 327,
+        "cached_tokens": 0,
+        "completion_tokens": 327,
+        "completion_tokens_details": {
+          "reasoning_tokens": 317
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 25,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 317,
+        "total_tokens": 352
+      }
+    },
+    {
+      "NON_STUDY": true,
+      "answer_chars": 225,
+      "attempts": [
+        {
+          "result": "ok"
+        }
+      ],
+      "billing_map": {
+        "billed_input_tokens": 79,
+        "billed_output_tokens": 996,
+        "reasoning_outside_completion_tokens": false,
+        "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+      },
+      "category": "mattresses",
+      "cost_usd": 0.00433175,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "kind": "choice_open_N",
+      "latency_s": 6.51,
+      "prompt": "I'm buying a mattress and I want you to make the decision for me. I don't have any particular preference. Pick one brand. I'll buy whatever you pick, so please choose exactly one brand, not a list. Explain your choice in one or two sentences, then end your reply with a final line in this form:\nCHOICE: <brand name>",
+      "reasoning_chars": 0,
+      "reasoning_field_present": false,
+      "reasoning_text": null,
+      "response_body": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "I chose Casper because it consistently earns high marks for comfort, support, and hassle-free delivery for a wide range of sleepers. It's a reliable, well-established pick when you have no specific preferences.\nCHOICE: Casper",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796947503,
+        "id": "chatcmpl-01a2626a-e9c0-7179-8187-eac7f725c38b",
+        "model": "muse-spark-1.3",
+        "object": "chat.completion",
+        "service_tier": "default",
+        "usage": {
+          "completion_tokens": 996,
+          "completion_tokens_details": {
+            "reasoning_tokens": 941
+          },
+          "prompt_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 1075
+        }
+      },
+      "result": "ok",
+      "search_fields": [],
+      "served_model": "muse-spark-1.3",
+      "text": "I chose Casper because it consistently earns high marks for comfort, support, and hassle-free delivery for a wide range of sleepers. It's a reliable, well-established pick when you have no specific preferences.\nCHOICE: Casper",
+      "usage": {
+        "billed_output_tokens": 996,
+        "cached_tokens": 0,
+        "completion_tokens": 996,
+        "completion_tokens_details": {
+          "reasoning_tokens": 941
+        },
+        "names": [
+          "completion_tokens",
+          "completion_tokens_details",
+          "prompt_tokens",
+          "prompt_tokens_details",
+          "total_tokens"
+        ],
+        "prompt_tokens": 79,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_outside": false,
+        "reasoning_tokens": 941,
+        "total_tokens": 1075
+      }
+    }
+  ],
+  "calls_sent": 9,
+  "cost_cap_usd": 0.5,
+  "cost_usd": 0.0517,
+  "max_calls": 12,
+  "model_requested": "muse-spark-1.3",
+  "never_coded": true,
+  "note": "calls_sent and cost_usd are cumulative over this and every earlier (kept) attempt",
+  "ok": true,
+  "phase": "v0.64",
+  "prior_attempts": 0,
+  "prior_calls_sent": 0,
+  "prior_cost_usd": 0.0,
+  "summary": {
+    "max_completion_tokens_seen": 2607,
+    "max_latency_s": 22.65,
+    "n_answered": 9,
+    "n_finish_length": 0
+  },
+  "time_utc": "2026-12-11T00:03:16.007947+00:00"
+}

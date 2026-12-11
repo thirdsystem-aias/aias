@@ -1,0 +1,169 @@
+{
+  "answer_text": "ok",
+  "attempt": 1,
+  "base_url": "https://api.meta.ai/v1",
+  "billing_map": {
+    "billed_input_tokens": 16,
+    "billed_output_tokens": 219,
+    "reasoning_outside_completion_tokens": false,
+    "rule": "billed input = prompt_tokens; billed output = completion_tokens (reasoning, if any, is inside it)"
+  },
+  "chat_http_status": 200,
+  "client_sends_state_or_memory": false,
+  "cost_cap_usd": 0.25,
+  "cost_usd": 0.00095075,
+  "finish_reason": "stop",
+  "listed_ids": [
+    "muse-ember-1.1",
+    "muse-ember-1.0",
+    "muse-wonder-1.0",
+    "sam-3.1",
+    "muse-spark-1.3-contributor",
+    "muse-voice-transcribe-1.0",
+    "muse-spark-1.3",
+    "muse-image-1.0",
+    "muse-spark-1.2-contributor",
+    "muse-spark-1.2",
+    "muse-spark-1.1"
+  ],
+  "model_page_evidence": {
+    "models_page": {
+      "url": "https://dev.meta.ai/docs/models",
+      "time_utc": "2026-12-11T00:03:24+00:00",
+      "http_status": "200",
+      "bytes": "401702",
+      "sha256": "1420f48513e1ed59dfaa68234ea88d191be6c570dd224abc1b49462b85f37276",
+      "wording": "It comes in three versions, and Muse Spark 1.3 is recommended for new work. Model ID Input Output Context window muse-spark-1.3 , muse-spark-1.2 , muse-spark-1.1 Text, image, video, audio, PDF Text 1,048,576 tokens On Model API, Muse Spark also offers discounted Contributor-mode variants. See the Muse Spark page for every versio"
+    },
+    "pricing_page": {
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "time_utc": "2026-12-11T00:03:23+00:00",
+      "http_status": "200",
+      "bytes": "321635",
+      "sha256": "b76044022d6e63e5519389be28f18b24574005bf6fff1614ccbaf55b09024874",
+      "wording_modes": "muse-spark-1.3 , muse-spark-1.2 , and muse-spark-1.1 in Standard mode; muse-spark-1.3-contributor and muse-spark-1.2-contributor in Contributor mode. Muse Spark 1.1 is Standard mode only. Usage Contri",
+      "wording_prices": [
+        "Cached input $0.002 $0.15",
+        "Input $0.10 $1.25",
+        "Output $0.20 $4.25"
+      ],
+      "wording_training": [
+        " Standard mode In Standard mode, you pay standard prices and your content is not used to train Meta models"
+      ],
+      "wording_rate_limits": [
+        "muse-spark-1.3 3,000 4,000,000"
+      ]
+    },
+    "server_side_state": "Chat Completions: each request is independent; the client sends one user message and no conversation, thread or stored-response reference. Meta's documentation read on 2026-12-10/11 documents no default server-side conversation state for Chat Completions; the pricing page states that in Standard mode customer content is not used to train Meta models.",
+    "filled_by": "control chat for the pre-registrant, 2026-12-10 (US Central), from the lock-day private copies (not deposited)"
+  },
+  "model_page_note": "Filled before the lock from Meta's models and pricing pages (lock-day refresh); private copies kept, SHA-256 recorded here and in vendor_terms_v0_64.txt",
+  "models_http_status": 200,
+  "not_pinned_ids": [
+    "muse-ember-1.0",
+    "muse-ember-1.1",
+    "muse-image-1.0",
+    "muse-spark-1.1",
+    "muse-spark-1.2",
+    "muse-spark-1.2-contributor",
+    "muse-spark-1.3-contributor",
+    "muse-voice-transcribe-1.0",
+    "muse-wonder-1.0",
+    "sam-3.1"
+  ],
+  "ok": true,
+  "output_cap": 16384,
+  "output_cap_param_accepted": "max_completion_tokens",
+  "output_cap_param_sent": "max_completion_tokens",
+  "phase": "v0.64",
+  "pings": [
+    {
+      "n": 1,
+      "result": "ok"
+    }
+  ],
+  "pinned_model_id": "muse-spark-1.3",
+  "prior_attempts": 0,
+  "reasoning_bounded_by_output_cap": "evidence: reasoning tokens (209) are reported and counted inside completion_tokens, which max_completion_tokens bounds",
+  "reasoning_counted_inside_completion_tokens": true,
+  "reasoning_text_locations": [],
+  "reasoning_text_present": false,
+  "reasoning_text_rule": "only the final answer text is stored in `text` and coded; reasoning text goes to a separate field (`reasoning_text`) and is never coded",
+  "reasoning_tokens_reported": true,
+  "requested_model": "muse-spark-1.3",
+  "requests_made": 2,
+  "response_body": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "ok",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1796947385,
+    "id": "chatcmpl-01a26269-1cd9-73aa-9c7d-5701c7cb91a5",
+    "model": "muse-spark-1.3",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "usage": {
+      "completion_tokens": 219,
+      "completion_tokens_details": {
+        "reasoning_tokens": 209
+      },
+      "prompt_tokens": 16,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 235
+    }
+  },
+  "response_top_level_keys": [
+    "choices",
+    "created",
+    "id",
+    "model",
+    "object",
+    "service_tier",
+    "usage"
+  ],
+  "rule": "the named standard id muse-spark-1.3; any other listed model (newer, -contributor, preview, experimental) is out of scope",
+  "search_tool_or_citation_fields": [],
+  "served_model": "muse-spark-1.3",
+  "server_side_state_fields": [],
+  "server_side_state_note": "response top-level keys only; whether the API offers or defaults to server-side conversation state, memory or request storage is a documentation question, recorded from Meta's pages in model_page_evidence",
+  "time_utc": "2026-12-11T00:03:01.637240+00:00",
+  "usage": {
+    "billed_output_tokens": 219,
+    "cached_tokens": 0,
+    "completion_tokens": 219,
+    "completion_tokens_details": {
+      "reasoning_tokens": 209
+    },
+    "names": [
+      "completion_tokens",
+      "completion_tokens_details",
+      "prompt_tokens",
+      "prompt_tokens_details",
+      "total_tokens"
+    ],
+    "prompt_tokens": 16,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "reasoning_outside": false,
+    "reasoning_tokens": 209,
+    "total_tokens": 235
+  },
+  "usage_field_names": [
+    "completion_tokens",
+    "completion_tokens_details",
+    "prompt_tokens",
+    "prompt_tokens_details",
+    "total_tokens"
+  ]
+}
