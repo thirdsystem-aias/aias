@@ -2412,9 +2412,31 @@
         "sha256": "6559dedfaf1c611e17369c2abbcc211acefe1506fea975d58924dcd5158c1bf5",
         "sha256_source": "local build at 19cd289 (reports/briefs/v0_64/TS-BR-v0.64-r1_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf)",
         "website": null,
+        "status": "superseded",
+        "held": false,
+        "note": "Tier 3 brief of the v0.64 Muse Spark paper (named to chosen and Presence repetition on one model), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; built by lane W48 from v64_verdicts.json (S-Q primary). osf_path is the planned location beside the paper in OSF v64/paper/ (osf.io/ec6wh); not yet deposited. Never released: not deposited on OSF or published on the site. Superseded on 2026-12-11 by TS-BR-v0.64-r2 before release."
+      },
+      {
+        "code": "TS-BR-v0.64-r2",
+        "type": "BR",
+        "study": "v0.64",
+        "rev": "r2",
+        "title": "Asked to pick one brand for a buyer, Meta's Muse Spark model leaned toward the brands it names most",
+        "date": "2026-12-11",
+        "date_source": "PDF CreationDate 2026-12-11",
+        "tier": 3,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": "577bfea",
+        "repo_path": "reports/briefs/v0_64/TS-BR-v0.64-r2_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf",
+        "osf_path": "v64/paper/TS-BR-v0.64-r2_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf",
+        "osf_version": null,
+        "sha256": "0ab91140176a4887ec35c65c462af067bd843239fcfdb6ba4655f0f5d395f5bd",
+        "sha256_source": "local build at 577bfea (reports/briefs/v0_64/TS-BR-v0.64-r2_asked-to-pick-one-brand-for-a-buyer-metas-muse-spark-model.pdf)",
+        "website": null,
         "status": "current",
         "held": false,
-        "note": "Tier 3 brief of the v0.64 Muse Spark paper (named to chosen and Presence repetition on one model), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; built by lane W48 from v64_verdicts.json (S-Q primary). osf_path is the planned location beside the paper in OSF v64/paper/ (osf.io/ec6wh); not yet deposited."
+        "note": "Tier 3 brief of the v0.64 Muse Spark paper, built by lane W48 and corrected by the control chat before release: no bootstrap intervals quoted as precision (pre-registration sections 2.4 and 8), title softened, disclosure completed from pre-registration section 9 in generic words. First released version of this brief."
       }
     ]
   }
