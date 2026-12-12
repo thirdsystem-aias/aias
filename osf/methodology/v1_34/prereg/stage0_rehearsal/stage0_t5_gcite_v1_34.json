@@ -4759,7 +4759,7 @@
   "text": 44
  },
  "rehearsal": true,
- "score_v1_34_sha256": "1a8cae5f77adad7dabce88f94354988489647591f12bc1759aa16d8e2324bdc7",
+ "score_v1_34_sha256": "34ed11b68a5a032dffbdeb0b191c461d4998b7a363ce22c86d77f3c0e7ce49c3",
  "scorer_sha256": "f2afe835fc4d731e0c84fc3156d7571bc5785a8d756b983d44c5ac83ff31b8ee",
  "served_ids": {
   "claude-fable-5-2": [
@@ -5922,5 +5922,6 @@
    ]
   }
  },
+ "units_sha256": "55eabb5bb63dc26a226cc01e687b54aefe61f8efb6fba108c02e0e3272a117dc",
  "v113_scorer_sha256": "fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641"
 }

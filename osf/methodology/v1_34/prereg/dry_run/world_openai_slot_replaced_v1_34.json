@@ -191,7 +191,7 @@
   ],
   "hg3_t6_models": [
    "claude-fable-5-2",
-   "gpt-6.2-astra"
+   "gpt-6.3-astra"
   ],
   "mode": "provider-slot retest",
   "t5": [
@@ -200,7 +200,7 @@
   ],
   "t6": [
    "claude-fable-5-2",
-   "gpt-6.2-astra"
+   "gpt-6.3-astra"
   ]
  },
  "rated_t6": 51,
@@ -517,7 +517,7 @@
   ],
   "models6": [
    "claude-fable-5-2",
-   "gpt-6.2-astra"
+   "gpt-6.3-astra"
   ],
   "n_cov": 60,
   "own_cap": 1.0,

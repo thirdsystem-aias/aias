@@ -5,7 +5,7 @@
  "method": "within-category ranks with scipy.stats.rankdata, centred per category, pooled Pearson; separability and retest bands re-coded; the retest band uses the scorer's p",
  "passed": true,
  "phase": "v1.34",
- "score_v1_34_sha256": "1a8cae5f77adad7dabce88f94354988489647591f12bc1759aa16d8e2324bdc7",
+ "score_v1_34_sha256": "34ed11b68a5a032dffbdeb0b191c461d4998b7a363ce22c86d77f3c0e7ce49c3",
  "tolerance_rho_retest": 1e-09,
  "tolerance_rho_separability": 5.0000001e-05,
  "worlds": 3200,
