@@ -44,6 +44,22 @@ def git(*a, check=True, raw=False):
     return r.stdout if raw else r.stdout.strip()
 
 
+def t6_started():
+    """True if a t6 raw file exists in any checkout of this repository (git worktree list) or a ref matching t6's acquisition,
+    collected, raw or scored tags exists locally or on origin (v1.34's Stage 0 guard, mirrored)."""
+    import re
+    roots = [ROOT]
+    wl = git("worktree", "list", "--porcelain", check=False) or ""
+    roots += [Path(l.split(" ", 1)[1]) for l in wl.splitlines() if l.startswith("worktree ")]
+    if any(glob.glob(str(r / g)) for r in roots for g in T6_RAW_GLOBS):
+        return True
+    refs = (git("for-each-ref", "--format=%(refname:short)", check=False) or "").splitlines()
+    remote = (git("ls-remote", "--refs", "origin", check=False) or "").splitlines()
+    names = refs + [l.split("\t")[-1].replace("refs/tags/", "").replace("refs/heads/", "") for l in remote]
+    pat = re.compile(r"^(v0\.47|t6)[-_].*(acquisition|collected|raw|scored)")
+    return any(pat.match(n) for n in names)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     ap.add_argument("--dry-run", action="store_true")
@@ -52,7 +68,7 @@ def main(argv=None):
     if a.ref and not a.dry_run:
         sys.exit("--ref is for testing and needs --dry-run")
     ref = a.ref or TAG
-    after_t6 = any(glob.glob(str(ROOT / g)) for g in T6_RAW_GLOBS)
+    after_t6 = t6_started()
     remote = git("ls-remote", "origin", f"refs/tags/{TAG}*") or ""
     commit = git("rev-parse", f"{ref}^{{commit}}")
     if not a.ref:

@@ -13,7 +13,7 @@ Modelled on v1.34's lock_manifest_v1_34.py. Format:
     # frozen_input <sha256>  git:<ref>:<path>          (archived inputs read from git objects, config.FROZEN_INPUTS)
     <sha256>  <path relative to the repository root>   (checkable with `shasum -a 256 -c`)
 Listed: every file in osf/aias_4_0_calibration/prereg/ except the manifest, the scripts and tests, the decision record, and the
-files named in scripts/dependencies_aias_4_0_calibration.txt. Not listed: the anchor file (written after the deposit), the
+files named in scripts/dependencies_aias_4_0_calibration.txt. Not listed (upload set): earlier revisions of the pre-registration (config UPLOAD_EXCLUDE; recorded as `# upload_excluded` header lines), the anchor file (written after the deposit), the
 outputs folder (written after the lock), __pycache__.
 """
 import hashlib
@@ -54,13 +54,16 @@ def header_lines():
         if r.returncode:
             raise SystemExit(f"[aias-4-0-cal] cannot read {path} at {ref}")
         out.append(f"# frozen_input {hashlib.sha256(r.stdout).hexdigest()}  git:{ref}:{path}\n")
+    for name in CFG.UPLOAD_EXCLUDE:
+        out.append(f"# upload_excluded  {name}  (earlier revision, kept in git history, not in the upload set)\n")
     return out
 
 
 def files():
     pre = ROOT / CFG.PREREG_DIR
     out = sorted(p for p in pre.rglob("*") if p.is_file() and p != MANIFEST and not p.name.startswith(".")
-                 and p.name != CFG.FORBIDDEN_NAME and "__pycache__" not in p.parts)
+                 and p.name != CFG.FORBIDDEN_NAME and "__pycache__" not in p.parts
+                 and p.name not in CFG.UPLOAD_EXCLUDE)
     sc = ROOT / CFG.SCRIPTS_DIR
     for sub in (sc, sc / "tests"):
         out += sorted(p for p in sub.iterdir() if p.is_file() and p.suffix in (".py", ".txt", ".sh"))

@@ -1,7 +1,6 @@
 {
-  "go": false,
   "lock_go": null,
-  "go_note": "No lock go has been given. The lock needs the pre-registrant's explicit go with no open item (pre-registration section 12); this record then gains a dated lock-day entry.",
+  "lock_go_note": "No lock go has been given. The lock needs the pre-registrant's explicit go with no open item (pre-registration section 12); this record then gains a dated lock-day entry.",
   "decisions": [
     {
       "date": "2026-12-10",
@@ -94,5 +93,5 @@
     "MARGINAL, FAIL or UNDETERMINED": "No AIAS 4.0 release; Grounding closed as a separate part, reported beside Presence; AIAS 3.0 stays the current version.",
     "NOT RUN": "No AIAS 4.0 release; Grounding 'not tested'; nothing closes; AIAS 3.0 stays the current version."
   },
-  "consequence_source": "osf/aias_4_0_calibration/prereg/PRE_REGISTRATION_aias_4_0_calibration_r2.md section 4.1"
+  "consequence_source": "osf/aias_4_0_calibration/prereg/the locking revision of the pre-registration (r3 DRAFT at present), section 4.1"
 }

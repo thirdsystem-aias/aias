@@ -54,9 +54,11 @@ V134_STAGE1_PATH = "osf/methodology/v1_34/stage1/stage1_v1_34.json"
 V134_UNIT_FILE = "osf/methodology/v1_34/stage1/stage1_units_v1_34.csv"
 V134_UNIT_COLUMNS = ("substrate", "unit", "G_star_cite", "c_b", "o_b", "rated",
                      "P_S0", "P_S1", "Cstar_S0", "Cstar_S1")
-V134_PREREG_TAG = "v1.34-prereg-rN"        # VERIFY AT LOCK: N = the revision that locks
-V134_STAGE1_COMMIT = None                  # VERIFY AT LOCK: the commit the Stage 1 files are read from
-V134_UNIT_SHA = None                       # VERIFY AT LOCK: SHA-256 of stage1_units_v1_34.csv at that commit
+V134_PREREG_TAG = "v1.34-prereg-rN"        # VERIFY AT LOCK: N = the revision that locks (also required on the command line)
+V134_LOCK_MANIFEST = "osf/methodology/v1_34/prereg/LOCK_MANIFEST_v1_34.sha256"
+V134_SCORER_PATH = "osf/methodology/v1_34/scripts/score_v1_34.py"
+MISSING_STAGE1_READS_NOT_RUN = True        # decision D2 pending: False makes a missing Stage 1 file a refusal
+REQUIRE_UNITS_SHA = False                  # decision D4 pending: True requires v1.34 to record units_sha256
 V134_LABELS = ("model changed", "one provider", "reduced panel", "P6 arm", "Stage 0 late")
 V134_STAGE1_RHO_DP = 4                     # v1.34 writes rho_w rounded to 4 decimals in its JSON
 STAGE1_RHO_TOL = 5.0e-5 + 1e-12            # so PG2 compares a recomputed rho_w to the JSON within the rounding
@@ -74,7 +76,6 @@ K2_MAX = 0.95
 K3_MARGIN = 5.0
 FACTOR_NOT_RATED = 0.5
 PARITY_TOL = 1e-9
-RECOMPUTE_TOL = 0.01
 
 # ---- outcomes ----
 GR_WORDS = ("PASS", "MARGINAL", "FAIL", "UNDETERMINED", "NOT RUN")
@@ -87,6 +88,8 @@ WHERE_RECORDED = {
 }
 
 HEADLINES = {
+    "PCC_CLOSED": ("Grounding passed its one-time test on a third wave of answers but was tied to {part} on the released scores, "
+                   "so it is closed as a separate part and reported beside Presence. AIAS 3.0 stays the current version."),
     "PASS": ("On the newest models, AI Availability is measured on four components, Presence, Consistency, Coverage and "
              "Grounding, reported side by side. Grounding is the share of the sources an AI answer cites for a brand that "
              "sit on the brand's own website. It passed a one-time test on a third wave of answers from two providers. "
@@ -97,5 +100,11 @@ HEADLINES = {
 }
 NO_COMPOSITE_SENTENCE = ("No combination of the four scores both adds information to Presence and keeps each part separate, "
                          "so AIAS 4.0 reports four scores side by side.")
-CANDIDATE_SENTENCE = ("One combined score ({cand}) passed the calibration's constraints on one wave of answers; it is reported "
-                      "as a candidate and is not adopted until a wave that re-measures every part confirms it.")
+CANDIDATE_SENTENCE = ("One combined score ({cand}) passed the calibration's constraints on the release profile (three t\u2084-week "
+                      "scores and Grounding from t\u2086); it is reported as a candidate and is not adopted until a wave that "
+                      "re-measures every part confirms it.")
+
+PCC_PART_NAMES = {"PCC1_P": "Presence", "PCC2_C_star": "Consistency", "PCC3_Cov_star": "Coverage"}
+# earlier revisions of the pre-registration: kept in git history, left out of the upload set (N11)
+UPLOAD_EXCLUDE = ("PRE_REGISTRATION_aias_4_0_calibration_r0.md", "PRE_REGISTRATION_aias_4_0_calibration_r1.md",
+                       "PRE_REGISTRATION_aias_4_0_calibration_r2.md")

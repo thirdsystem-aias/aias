@@ -58,7 +58,7 @@ class Routing(unittest.TestCase):
         self.assertEqual((r["row"], r["released"], r["aias_4_0"], r["writes_profile"]), ("PASS", True, CFG.RELEASE, True))
         r = S.route("PASS", "FALSIFIED")
         self.assertEqual((r["row"], r["released"], r["aias_4_0"], r["headline_key"]),
-                         ("PASS_PCC_FALSIFIED", False, CFG.NO_RELEASE, "CLOSED"))
+                         ("PASS_PCC_FALSIFIED", False, CFG.NO_RELEASE, "PCC_CLOSED"))
         for w in ("MARGINAL", "FAIL", "UNDETERMINED"):
             r = S.route(w)
             self.assertEqual((r["row"], r["released"], r["headline_key"], r["runs_pcc"]), (w, False, "CLOSED", False))
@@ -247,7 +247,7 @@ class Manifest(unittest.TestCase):
 
     def test_header_lines_read_git(self):
         h = LM.header_lines()
-        self.assertEqual(len(h), len(CFG.PINNED_BLOBS) + len(CFG.FROZEN_INPUTS))
+        self.assertEqual(len(h), len(CFG.PINNED_BLOBS) + len(CFG.FROZEN_INPUTS) + len(CFG.UPLOAD_EXCLUDE))
         self.assertTrue(all(x.startswith("# ") for x in h))
 
 
@@ -405,6 +405,138 @@ class RehearsalEndToEnd(unittest.TestCase):
         (self.d / "op.json").write_text(json.dumps(doc), encoding="utf-8")
         with self.assertRaises(S.Refused):
             S.run(ROOT, self.d / "op.json", self.d / "u.csv", self.d / "o3")
+
+
+class R3Mechanics(unittest.TestCase):
+    """r3: D-S at 106 units (B1), reading v1.34's files at a commit (B2), and the smaller review items."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.d = Path(tempfile.mkdtemp())
+        (cls.d / "u.csv").write_bytes(REHEARSAL)
+        prof = S.read_profile(ROOT)
+        cls.g6 = S.parse_units(REHEARSAL, S.read_coder_keys(ROOT), set(prof["units"]))
+        cls.prof = prof
+        (cls.d / "s1.json").write_text(json.dumps(W.stage1_doc_from_units(A, cls.g6, prof)), encoding="utf-8")
+        cls.res = S.run(ROOT, cls.d / "s1.json", cls.d / "u.csv", cls.d / "o")
+
+    def test_d_s_reads_candidate_composite_at_106_units(self):          # B1
+        ds = self.res["table"]["D_S"]
+        self.assertEqual((ds["excluded_units"], ds["analysis_units"]), (6, 106))
+        self.assertEqual(ds["calibration_outcome"], "CANDIDATE COMPOSITE")
+        self.assertEqual(ds["candidates"]["ADD4"]["n"], 106)
+        self.assertTrue(ds["candidates"]["ADD4"]["K2_4"])
+        self.assertLess(ds["candidates"]["ADD4"]["rho_w_A_P"], 0.95)
+        self.assertLess(ds["pcc_legs"]["PCC3_Cov_star"]["n"], 30)       # the Coverage leg falls below the floor
+
+    def test_primary_still_needs_the_full_analysis_set(self):
+        self.assertEqual(self.res["table"]["calibration"]["candidates"]["ADD4"]["n"], 112)
+
+    def test_not_rated_reasons(self):                                   # S8
+        rows = (self.d / "o" / "aias_4_0_calibration_profile.csv").read_text(encoding="utf-8").splitlines()
+        reasons = {}
+        for r in __import__("csv").DictReader(rows):
+            reasons[r["G_not_rated_reason"]] = reasons.get(r["G_not_rated_reason"], 0) + 1
+        self.assertEqual(reasons.get("no own domain"), 5)               # the five defunct automotive brands
+        self.assertNotIn("no cited answer", reasons)
+
+    def test_blank_o_b_stays_none(self):
+        self.assertTrue(all(v["o_b"] is None for k, v in self.g6.items() if k[0] == "v0.22" and k[1].startswith("D.")))
+
+    def test_non_integer_counts_refuse(self):                           # N6
+        ck, units = S.read_coder_keys(ROOT), self.prof["units"]
+        lines = REHEARSAL.decode("utf-8").splitlines()
+        f = lines[1].split(",")
+        f[3] = "x"
+        with self.assertRaises(S.Refused):
+            S.parse_units(("\n".join([lines[0], ",".join(f)] + lines[2:]) + "\n").encode(), ck, set(units))
+
+    def test_profile_spelling_of_a_unit_is_refused(self):               # N6
+        with self.assertRaises(S.Refused):
+            S.unit_key("v0.19", "Audeze", S.read_coder_keys(ROOT))
+
+    def test_pg2_accepts_v134_own_legs(self):                           # S9 (W57 probe 3, seen t5 data)
+        l3 = json.loads(S.git_show(ROOT, "4f5d5a16", "osf/methodology/v1_34/prereg/l3/l3_archived_counts_v1_34_out.json"))["t5"]
+        doc = {"GR": "PASS", "labels": ["reduced panel"],
+               "results": {"rated_t6": 44, "HG1": l3["HG1_like"], "HG2": l3["HG2_like"], "HG4": l3["HG4_like"]}}
+        recs, ok = S.parity(A, doc, self.g6, self.prof, S.read_unit_table(ROOT), self.prof["units"])
+        self.assertTrue(ok, recs["PG2"])
+        for v in recs["PG2"]["legs"].values():
+            if isinstance(v, dict):
+                self.assertLessEqual(abs(v["recomputed"] - v["stage1"]), CFG.STAGE1_RHO_TOL)
+
+    def test_pg2_matches_legs_by_condition(self):                       # S9
+        doc = json.loads((self.d / "s1.json").read_text(encoding="utf-8"))
+        doc["results"]["HG1"]["legs"].reverse()
+        recs, ok = S.parity(A, doc, self.g6, self.prof, S.read_unit_table(ROOT), self.prof["units"])
+        self.assertTrue(ok)
+
+    def test_mq_row_compares_with_the_literal_table(self):              # N4
+        self.assertTrue(self.res["checks"]["MQ_Row"]["equals_table_selection"])
+        self.assertEqual(S.ROWS_TABLE[("PASS", "FALSIFIED")], ("PASS_PCC_FALSIFIED", False))
+
+    def test_unknown_label_is_flagged(self):                            # N5
+        doc = json.loads((self.d / "s1.json").read_text(encoding="utf-8"))
+        doc["labels"] = ["reduced panel", "surprise"]
+        (self.d / "lab.json").write_text(json.dumps(doc), encoding="utf-8")
+        res = S.run(ROOT, self.d / "lab.json", self.d / "u.csv", self.d / "o_lab")
+        self.assertEqual(res["checks"]["MQ_Labels"]["unknown"], ["surprise"])
+
+    def test_pcc_closed_headline_names_the_part(self):                  # S3
+        d = Path(tempfile.mkdtemp())
+        s1, units = W.build(ROOT, "pass_pcc_falsified", d / "w")
+        res = S.run(ROOT, s1, units, d / "o")
+        self.assertIn("Presence", res["record"]["headline"])
+        self.assertIn("passed its one-time test", res["record"]["headline"])
+        self.assertIn("three t\u2084-week scores", CFG.CANDIDATE_SENTENCE)
+
+    def test_decision_record_has_lock_go_only(self):                    # S5
+        rec = json.loads((ROOT / CFG.DECISION_FILE).read_text(encoding="utf-8"))
+        self.assertNotIn("go", rec)
+        self.assertIn("lock_go", rec)
+        self.assertIsNone(rec["lock_go"])
+
+    def test_verify_stage1_doc(self):                                   # B2
+        ok = S.verify_stage1_doc({"GR": "PASS", "prereg_tag": "t", "score_v1_34_sha256": "abc"}, "t", "abc")
+        self.assertTrue(ok["checked"])
+        with self.assertRaises(S.Refused):
+            S.verify_stage1_doc({"GR": "PASS", "prereg_tag": "x", "score_v1_34_sha256": "abc"}, "t", "abc")
+        with self.assertRaises(S.Refused):
+            S.verify_stage1_doc({"GR": "PASS", "prereg_tag": "t", "score_v1_34_sha256": "zzz"}, "t", "abc")
+        with self.assertRaises(S.Refused):
+            S.verify_stage1_doc({"GR": "PASS", "prereg_tag": "t", "score_v1_34_sha256": "abc", "units_sha256": "q"}, "t", "abc", "r")
+        self.assertFalse(S.verify_stage1_doc({"GR": "NOT RUN"}, "t", "abc")["checked"])
+
+    def test_run_from_ref_logs_ref_blob_and_sha(self):                  # B2 (git mechanics on real v1.34 r3 commits)
+        d = Path(tempfile.mkdtemp())
+        res = S.run_from_ref(ROOT, "4f5d5a16", "3b1b4cdb", d / "o", stage1_path="osf/methodology/v1_34/none.json",
+                             units_path=CFG.REHEARSAL_PATH)
+        prov = json.loads((d / "o" / "aias_4_0_calibration_inputs.json").read_text(encoding="utf-8"))["v134_read_at"]
+        self.assertEqual(prov["files"]["units"]["sha256"], CFG.REHEARSAL_SHA)
+        self.assertEqual(len(prov["files"]["units"]["blob"]), 40)
+        self.assertFalse(prov["files"]["stage1"]["present"])
+        self.assertEqual(res["row"]["row"], "NOT_RUN")               # D2 pending: a missing Stage 1 file still reads NOT RUN
+
+    def test_ref_must_descend_from_the_tag_and_be_on_origin(self):      # B2
+        d = Path(tempfile.mkdtemp())
+        with self.assertRaises(S.Refused):
+            S.run_from_ref(ROOT, "c79f4f5d", "3b1b4cdb", d / "o", units_path=CFG.REHEARSAL_PATH)
+        with self.assertRaises(S.Refused):
+            S.run_from_ref(ROOT, "nonexistent-ref", "3b1b4cdb", d / "o2")
+
+    def test_missing_stage1_refusal_slot(self):                         # D2 slots in with one config line
+        old = CFG.MISSING_STAGE1_READS_NOT_RUN
+        CFG.MISSING_STAGE1_READS_NOT_RUN = False
+        try:
+            with self.assertRaises(S.Refused):
+                S.read_stage1(Path(tempfile.mkdtemp()) / "none.json")
+        finally:
+            CFG.MISSING_STAGE1_READS_NOT_RUN = old
+
+    def test_upload_set_leaves_out_earlier_revisions(self):             # N11
+        listed = LM.files()
+        self.assertFalse(any(p.endswith(("_r0.md", "_r1.md", "_r2.md")) for p in listed))
+        self.assertTrue(any(p.endswith("_r3.md") for p in listed))
 
 if __name__ == "__main__":
     unittest.main()

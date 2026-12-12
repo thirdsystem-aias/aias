@@ -71,7 +71,7 @@ def build(root, name, folder):
         if cv1 is not None:
             c1[key] = cv1
         s_short, bid = inv[key]
-        rows.append([s_short, f"{s_short}|{bid}", "" if g is None else repr(g), c_b, o_b, int(rated),
+        rows.append([s_short, f"{s_short}|{bid}", "" if g is None else repr(g), c_b, "" if not has_domain else o_b, int(rated),
                      "" if pv0 is None else repr(pv0), "" if pv1 is None else repr(pv1),
                      "" if cv0 is None else repr(cv0), "" if cv1 is None else repr(cv1)])
 
