@@ -1,0 +1,8 @@
+def _batch_message_out(spec, m, client, ledger):
+    """t5's _batch_message_out (_batch_message_out_base, unchanged) plus the S0 trace of the first message (r4)."""
+    out, parts, note = _batch_message_out_base(spec, m, client, ledger)
+    if spec["condition"] == "S0":
+        out["s0_trace"] = trace_of_message(m)
+    return out, parts, note
+
+

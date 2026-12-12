@@ -1,5 +1,5 @@
 """Run every t6 (provisional v0.47) unit test (system Python with numpy). Usage: python3 osf/t6_draft/scripts/tests/run_all_v0_47.py
-(run as a script: v0.42's coder re-executes this file with a HOME shim when the worktree is not ~/aias).
+(run as a script: v0.42's coder re-executes this file with a HOME shim when the worktree is not the main checkout).
 No network: every provider call is stubbed."""
 import os
 import sys

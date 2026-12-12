@@ -1,0 +1,205 @@
+# ----------------------------------------------------------------- t6 collection guards (r4, section 4.4)
+# New in t6; the call functions above are t5's, unchanged. Each guard reads fields the call functions already return.
+SNAP = re.compile(r"-(\d{4}-\d{2}-\d{2}|\d{8})$")
+DATA_DIR = RAW_PATH.parent
+MANIFEST_PATH = ROOT / "osf" / "v47" / "prereg" / "LOCK_MANIFEST_v0_47.sha256"
+KEY_HYGIENE_PATH = DATA_DIR / "t6_key_hygiene_v0_47.json"
+KEY_VARS = ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "GOOGLE_API_KEY", "GEMINI_API_KEY")
+SERVED_STREAK = 5                  # served-ID failures in a row that pause a model (MC_Served)
+CAP_MARKERS = ("max_tokens", "max_output_tokens", "length")
+
+
+def served_ok(req, served):
+    """The served-ID rule of v0.42 (and v0.45's status script): the requested ID, with or without a `models/` prefix,
+    or the requested ID plus a dated snapshot suffix (-YYYYMMDD or -YYYY-MM-DD)."""
+    if not served:
+        return True
+    s = served[len("models/"):] if served.startswith("models/") else served
+    return s == req or (s.startswith(req) and bool(SNAP.fullmatch(s[len(req):])))
+
+
+def hit_cap(finish_reason):
+    """True if the answer stopped at the output limit: Anthropic max_tokens, Google FinishReason.MAX_TOKENS, OpenAI
+    incomplete:max_output_tokens."""
+    fr = str(finish_reason or "").lower()
+    return fr == "length" or any(m in fr for m in CAP_MARKERS if m != "length")
+
+
+def trigger_path(model, data_dir=None):
+    return Path(DATA_DIR if data_dir is None else data_dir) / f"t6_guard_{model}.json"
+
+
+class GuardState:
+    """Per-process guard state: models tripped in this run and served-ID streaks. A trip also writes a trigger file
+    (no answer text), which blocks the next --collect until it is cleared with --clear-guard and a note."""
+
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.tripped = {}
+        self.streak = {}
+
+    def reset(self):
+        with self.lock:
+            self.tripped.clear()
+            self.streak.clear()
+
+
+GUARD = GuardState()
+
+
+def guard_trip(model, reason, call_id=None, data_dir=None, log=print):
+    with GUARD.lock:
+        first = model not in GUARD.tripped
+        GUARD.tripped.setdefault(model, reason)
+    if first:
+        p = trigger_path(model, data_dir)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps({"model": model, "reason": reason, "call_id": call_id,
+                                 "utc": datetime.now(timezone.utc).isoformat()}, indent=1) + "\n", encoding="utf-8")
+        log(f"GUARD TRIPPED for {model}: {reason} ({call_id}); trigger file {p.name}")
+    return first
+
+
+def guard_tripped(model):
+    return model in GUARD.tripped
+
+
+def pending_triggers(data_dir=None):
+    d = Path(DATA_DIR if data_dir is None else data_dir)
+    return sorted(p for p in d.glob("t6_guard_*.json") if "cleared" not in p.name) if d.exists() else []
+
+
+def clear_guard(model, note, data_dir=None):
+    """Record the pre-registrant's decision to resume a model: the trigger file is renamed, not deleted."""
+    p = trigger_path(model, data_dir)
+    if not p.exists():
+        sys.exit(f"no trigger file for {model}: {p}")
+    if not (note or "").strip():
+        sys.exit("--clear-guard needs --guard-note (who, when, why)")
+    rec = json.loads(p.read_text(encoding="utf-8"))
+    rec["cleared_utc"] = datetime.now(timezone.utc).isoformat()
+    rec["note"] = note
+    q = p.with_name(f"t6_guard_cleared_{model}_{rec['cleared_utc'][:19].replace(':', '')}.json")
+    q.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
+    p.unlink()
+    return q
+
+
+def trigger_guard():
+    """--collect refuses while any trigger file is uncleared."""
+    t = pending_triggers()
+    if t:
+        sys.exit("REFUSED: guard trigger file(s) not cleared: " + ", ".join(p.name for p in t)
+                 + " (decide, then --clear-guard MODEL --guard-note NOTE)")
+    return True
+
+
+def trace_of_message(m):
+    """S0 trace (MC_NoSearch) on one Anthropic message: a server_tool_use or web_search_tool_result block, a citation on
+    a text block, or a non-zero usage.server_tool_use.web_search_requests."""
+    for b in (getattr(m, "content", None) or []):
+        t = getattr(b, "type", None)
+        if t in ("server_tool_use", "web_search_tool_result") or (t == "text" and getattr(b, "citations", None)):
+            return True
+    u = getattr(getattr(m, "usage", None), "server_tool_use", None)
+    return int(getattr(u, "web_search_requests", None) or 0) > 0
+
+
+def trace_of_out(out):
+    """S0 trace on a synchronous call's output: a billed search (OpenAI web_search_call items; Google queries or
+    grounding chunks) or any recorded query, source or citation."""
+    s = out.get("search") or {}
+    return bool(int(out.get("billed_searches") or 0) or s.get("queries") or s.get("sources") or s.get("citations"))
+
+
+def _traced(fn):
+    def wrapped(model_id, prompt, search, system=None):
+        out = fn(model_id, prompt, search, system)
+        if not search:
+            out["s0_trace"] = trace_of_out(out)
+        return out
+    wrapped.__name__ = fn.__name__
+    wrapped.__wrapped__ = fn
+    return wrapped
+
+
+def scan_for_keys(text, env=None):
+    """Names of the key variables whose value (8 characters or more) appears in `text`. Returns names only."""
+    env = os.environ if env is None else env
+    return sorted(v for v in KEY_VARS if len(env.get(v) or "") >= 8 and env[v] in text)
+
+
+def key_hygiene_report(files=None, env=None, out_path=None):
+    """MC_KeyHygiene: scan every file written under osf/v47/data for the exact key strings; write pass/fail only."""
+    env = os.environ if env is None else env
+    files = sorted(p for p in DATA_DIR.glob("*") if p.is_file() and p != KEY_HYGIENE_PATH) if files is None else list(files)
+    bad = [p.name for p in files if scan_for_keys(p.read_text(encoding="utf-8", errors="replace"), env)]
+    rec = {"utc": datetime.now(timezone.utc).isoformat(), "keys_checked": sum(1 for v in KEY_VARS if len(env.get(v) or "") >= 8),
+           "files_checked": [p.name for p in files], "files_with_a_key": bad, "result": "FAIL" if bad else "pass"}
+    Path(KEY_HYGIENE_PATH if out_path is None else out_path).write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
+    return rec
+
+
+def lock_guard(manifest=None, root=None):
+    """Every file in the lock manifest must equal its recorded SHA-256 on disk (no locked file changed after the tag)."""
+    manifest, root = Path(MANIFEST_PATH if manifest is None else manifest), Path(ROOT if root is None else root)
+    if not manifest.exists():
+        sys.exit(f"REFUSED: lock manifest missing: {manifest}")
+    n, bad = 0, []
+    for line in manifest.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        h, p = line.split(None, 1)
+        p = p.strip()
+        f = root / p
+        n += 1
+        if not f.exists() or hashlib.sha256(f.read_bytes()).hexdigest() != h:
+            bad.append(p)
+    if bad:
+        sys.exit("REFUSED: locked file(s) differ from the manifest: " + ", ".join(bad[:8]))
+    return n
+
+
+def guard_after_write(rec, data_dir=None, log=print):
+    """Apply guards (a) length limit, (b) S0 trace and (c) served-ID streak to one written record."""
+    m, g = rec.get("model_requested"), rec.get("guard") or {}
+    if g.get("empty_at_cap"):
+        guard_trip(m, "empty answer at the length limit (finish reason " + str(rec.get("finish_reason")) + ")",
+                   rec.get("call_id"), data_dir, log)
+    if g.get("s0_trace"):
+        guard_trip(m, "search, tool, citation or grounding trace in an S0 answer (MC_NoSearch)", rec.get("call_id"), data_dir, log)
+    with GUARD.lock:
+        if rec.get("status") == "served_mismatch":
+            GUARD.streak[m] = GUARD.streak.get(m, 0) + 1
+            hit = GUARD.streak[m] >= SERVED_STREAK
+        else:
+            if rec.get("status") == "ok":
+                GUARD.streak[m] = 0
+            hit = False
+    if hit:
+        guard_trip(m, f"{SERVED_STREAK} answers in a row served by an ID that is not the requested model (MC_Served)",
+                   rec.get("call_id"), data_dir, log)
+
+
+def mismatch_counts(raw_path):
+    c = Counter()
+    p = Path(raw_path)
+    if p.exists():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            try:
+                r = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if r.get("status") == "served_mismatch":
+                c[r["call_id"]] += 1
+    return c
+
+
+def v1_34_on_origin(tag, exec_fn=subprocess.run):
+    """git ls-remote for study v1.34's pre-registration tag (read-only). True or False; None if git failed."""
+    r = exec_fn(["git", "ls-remote", "--tags", "origin", f"refs/tags/{tag}*"], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        return None
+    return f"refs/tags/{tag}" in r.stdout
+
+

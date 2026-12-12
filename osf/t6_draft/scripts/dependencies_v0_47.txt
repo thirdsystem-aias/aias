@@ -1,0 +1,24 @@
+# Files of earlier phases that the t6 (v0.47) scripts and tests import or read, one path per line. Unchanged files at their
+# locked or scored versions; each is listed in the lock manifest with its SHA-256 and recorded in the anchor with its git blob.
+# t5 (v0.45) code: the fork source and what the t6 scorer and coder import
+osf/v45/scripts/acquire_v0_45.py
+osf/v45/scripts/budget_v0_45.py
+osf/v45/scripts/score_v0_45.py
+osf/v45/scripts/code_t5_v0_45.py
+osf/v45/scripts/reestimate_t4_v0_45.py
+osf/v45/scripts/cost_estimate_v0_45.py
+osf/v45/scripts/tests/make_synthetic_t5.py
+osf/v45/sensitivity/quotes_v0_45.py
+osf/v45/data/judge_parity_J1_v0_45.json
+# t4 (v0.42) code and inputs: the certified coder (git blob 2d36735d...), the scorer functions, the probe file
+osf/v42/scripts/budget_v0_42.py
+osf/v42/scripts/code_t4_v0_42.py
+osf/v42/scripts/score_v0_42.py
+osf/v42/scripts/tests/make_synthetic_t4.py
+osf/v42/prereg/probes_v0_42.jsonl
+# legacy waves t1-t3 and the v0.23 judge prompt
+osf/v41/scripts/score_v41.py
+osf/v41/v41_three_wave_table.csv
+osf/v41/data/v23/v23_phase_a_scored.json
+scripts/score_v0_23.py
+scripts/score_v0_31.py

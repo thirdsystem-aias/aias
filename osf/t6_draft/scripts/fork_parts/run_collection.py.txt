@@ -1,0 +1,44 @@
+def _run_groups(todo, ledger, senders, write):
+    groups = [[s for s in todo if s["model"]["model_id"] == m["model_id"]] for m in ALL_MODELS]
+    groups = [(g, senders[g[0]["model"]["mode"]]) for g in groups if g]
+    if not groups:
+        return []
+    with ThreadPoolExecutor(max_workers=len(groups)) as pool:
+        return list(pool.map(lambda gr: gr[1](gr[0], ledger, write), groups))
+
+
+def run_collection(specs, ledger, raw_path, senders, log=print, write=None):
+    """Blocks in order; within a block one worker per model in parallel (senders[mode](specs, ledger, write)).
+    r4: after a block's pass, an answer served by an ID that failed the served-ID rule (status served_mismatch, one line)
+    is re-sent once (MC_Served). After the projection block, pause if spend + 2 x that block's cost > cap (unless
+    approved). Returns 'done' | 'pause' | 'stop'. A model whose guard tripped returns 'pause' from its sender."""
+    done = done_ids(raw_path)
+    write = write or make_writer(raw_path, log)
+    started = blocks_started(raw_path)    # blocks with any raw line before this invocation sent anything
+
+    for bi, block in enumerate(BLOCKS):
+        todo = [s for s in specs if s["block"] == bi and s["call_id"] not in done]
+        if todo:
+            log(f"block {BLOCK_LABELS[bi]} {block} {BLOCK_PANEL[bi]}: {len(todo)} calls to send; {ledger.summary()}")
+            res = _run_groups(todo, ledger, senders, write)
+            if not any(st in res for st in ("stop", "pause")):
+                mm = mismatch_counts(raw_path)
+                now = done_ids(raw_path)
+                redo = [s for s in todo if s["call_id"] not in now and mm.get(s["call_id"]) == 1]
+                if redo:
+                    log(f"block {BLOCK_LABELS[bi]}: {len(redo)} answer(s) served by another ID re-sent once")
+                    res = _run_groups(redo, ledger, senders, write)
+            for st in ("stop", "pause"):
+                if st in res:
+                    log(f"HALT ({st}) in block {BLOCK_LABELS[bi]}: {ledger.summary()}")
+                    return st
+        # The projection rule is applied once, when block B-S1 run 1 is complete and no later block has started; a
+        # resumed run whose later blocks already have lines passed it (or had it approved) earlier (C26).
+        if block == PROJECTION_BLOCK and not ledger.approved("projection") and not (started & set(BLOCK_KEYS[bi + 1:])):
+            bc = block_cost(raw_path, block)
+            proj = ledger.spent() + 2 * bc
+            if any(s["block"] > bi and s["call_id"] not in done for s in specs) and proj > ledger.cap:
+                ledger.halt("pause", f"projection: spend ${ledger.spent():.2f} + 2 x block cost ${bc:.2f} = ${proj:.2f} > ${ledger.cap:.0f}")
+                log(f"PAUSE (projection) after block {BLOCK_LABELS[bi]}: {ledger.summary()}")
+                return "pause"
+    return "done"

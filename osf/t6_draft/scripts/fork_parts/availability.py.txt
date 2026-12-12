@@ -1,0 +1,34 @@
+def availability_guard(path=None, log=print, origin_check=None):
+    """Section 4.3 (MC_Available): refuse unless the availability record (vendor model and deprecation pages read the
+    day before the window opens) marks every N3 (PANEL) model as available. An extra arm (EXTRA_ARMS) not marked
+    available is dropped and logged, never refused. Study v1.34's pre-registration tag is RECORD-ONLY (r4, decision D1):
+    the record must carry the field `v1_34_prereg` with a tag and a boolean `on_origin`; false is accepted and logged
+    and never moves t6's start; MC_Available reports it. `origin_check(tag)` (default: git ls-remote) re-reads the
+    origin at collection and logs a difference from the record. Returns the dropped extra-arm IDs."""
+    path = Path(AVAILABILITY_PATH if path is None else path)
+    if not path.exists():
+        sys.exit(f"REFUSED: availability record missing: {path}")
+    rec = json.loads(path.read_text(encoding="utf-8"))
+    models = (rec.get("models") or {})
+    bad = [m["model_id"] for m in PANEL if not (models.get(m["model_id"]) or {}).get("available")]
+    if bad:
+        sys.exit("REFUSED: not recorded as available: " + ", ".join(bad) + " (replacement rule, section 4.3)")
+    dep = rec.get("v1_34_prereg")
+    if not (isinstance(dep, dict) and dep.get("tag") and isinstance(dep.get("on_origin"), bool)):
+        sys.exit("REFUSED: availability record lacks the field v1_34_prereg with a tag and a boolean on_origin "
+                 "(record-only field, t6 r4 section 4.3)")
+    log(f"study v1.34 pre-registration tag {dep['tag']}: on_origin {dep['on_origin']} in the record (record only; "
+        f"t6 collects on schedule either way)")
+    now = (origin_check or v1_34_on_origin)(dep["tag"])
+    if now is not None and now != dep["on_origin"]:
+        log(f"note: origin now shows on_origin {now} for {dep['tag']}, the record says {dep['on_origin']} (logged only)")
+    dropped = [m["model_id"] for m in EXTRA_ARMS if not (models.get(m["model_id"]) or {}).get("available")]
+    for d in dropped:
+        log(f"extra arm {d} not recorded as available: dropped (section 4.3)")
+    return dropped
+
+def models_reverified_guard():
+    """MODELS TODO: refuse to collect until the locked revision records the pre-registration vendor re-check."""
+    if not MODELS_REVERIFIED:
+        sys.exit("REFUSED: " + MODELS_TODO)
+    return True

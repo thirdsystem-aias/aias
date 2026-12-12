@@ -1,0 +1,34 @@
+def collect(approve_past_80=None, approve_projection=None):
+    global DEADLINE
+    other_collection_guard()
+    trigger_guard()
+    models_reverified_guard()
+    window_open_guard()
+    dropped = availability_guard()
+    commit = prereg_guard()
+    n_locked = lock_guard()
+    print(f"prereg guard passed: {PREREG_TAG} -> {commit}; {n_locked} locked files equal the manifest; "
+          f"no other paid collection running")
+    require_keys()
+    DEADLINE = collection_deadline(RAW_PATH)
+    print(f"collection window: no new request after {DEADLINE.isoformat()}")
+    ledger = BG.Ledger(RAW_PATH, STATE_PATH)
+    if approve_past_80:
+        ledger.approve("past_80", approve_past_80)
+    if approve_projection:
+        ledger.approve("projection", approve_projection)
+    specs = build_specs(load_probes(), drop=dropped)
+    write = make_writer(RAW_PATH)
+    GUARD.reset()
+    try:
+        n = recover_batches(specs, ledger, write, BATCH_LOG, RAW_PATH)
+        if n:
+            print(f"recovered {n} batch(es) left in flight by an earlier run; budget {ledger.summary()}")
+        print(f"{len(specs)} specs, {len(done_ids())} already done; budget {ledger.summary()}")
+        st = run_collection(specs, ledger, RAW_PATH, {"batch": partial(run_anthropic_batch, journal=BATCH_LOG),
+                                                      "standard": run_sync}, write=write)
+        print("result:", st, ledger.summary())
+    finally:
+        rep = key_hygiene_report()
+        print(f"MC_KeyHygiene: {rep['result']} ({len(rep['files_checked'])} files, {rep['keys_checked']} keys checked)")
+    return {"done": 0, "pause": 5, "stop": 6}[st]

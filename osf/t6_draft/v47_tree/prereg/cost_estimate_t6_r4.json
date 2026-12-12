@@ -1,0 +1,312 @@
+{
+  "t6_price_date": "2027-02-12T12:00:00+00:00",
+  "judge_reserve_usd": 2.5,
+  "ratios": {
+    "central": 1.827,
+    "high": 1.895,
+    "source": "osf/v49/prereg/cost_carbon_r4_out.txt at v0.49-prereg-r1 (commit 781d72ea); 12 search-off Carbon calls"
+  },
+  "prices": {
+    "gpt-6.3-astra": {
+      "standard": [
+        8.0,
+        40.0
+      ],
+      "batch": [
+        4.0,
+        20.0
+      ]
+    },
+    "claude-opus-5-5": {
+      "standard": [
+        4.0,
+        20.0
+      ],
+      "batch": [
+        2.0,
+        10.0
+      ]
+    },
+    "gemini-4-carbon": {
+      "standard": [
+        4.0,
+        20.0
+      ]
+    }
+  },
+  "bases": {
+    "t5": {
+      "raw_sha256": "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3eb",
+      "lines": 876,
+      "blocks": [
+        {
+          "block": "1 B-S0 run 1",
+          "calls": 90,
+          "central": 3.43887796,
+          "high": 7.291169291999999,
+          "google_central": 1.36929996,
+          "google_high": 1.9855612919999992,
+          "cum_central": 5.93887796,
+          "cum_high": 9.791169292
+        },
+        {
+          "block": "2 B-S0 run 2",
+          "calls": 90,
+          "central": 3.4258322399999996,
+          "high": 7.291169291999999,
+          "google_central": 1.37960424,
+          "google_high": 1.9855612919999992,
+          "cum_central": 9.3647102,
+          "cum_high": 17.082338584
+        },
+        {
+          "block": "3 B-S0 run 3",
+          "calls": 90,
+          "central": 3.4234217,
+          "high": 7.291169291999999,
+          "google_central": 1.3393737,
+          "google_high": 1.9855612919999992,
+          "cum_central": 12.7881319,
+          "cum_high": 24.373507875999998
+        },
+        {
+          "block": "4 A-S0 run 1",
+          "calls": 336,
+          "central": 8.660852424,
+          "high": 10.711228510399998,
+          "google_central": 1.7128344240000002,
+          "google_high": 2.1588816304000003,
+          "cum_central": 21.448984324,
+          "cum_high": 35.084736386399996
+        },
+        {
+          "block": "5 B-S1 run 1",
+          "calls": 60,
+          "central": 18.555543999999998,
+          "high": 40.00632240000003,
+          "google_central": 0.0,
+          "google_high": 0.0,
+          "cum_central": 40.004528324,
+          "cum_high": 75.09105878640003
+        },
+        {
+          "block": "6 B-S1 run 2",
+          "calls": 60,
+          "central": 17.326582000000002,
+          "high": 40.00632240000003,
+          "google_central": 0.0,
+          "google_high": 0.0,
+          "cum_central": 57.331110324,
+          "cum_high": 115.09738118640006
+        },
+        {
+          "block": "7 B-S1 run 3",
+          "calls": 60,
+          "central": 17.696122,
+          "high": 40.00632240000003,
+          "google_central": 0.0,
+          "google_high": 0.0,
+          "cum_central": 75.027232324,
+          "cum_high": 155.1037035864001
+        },
+        {
+          "block": "4x extra arms B-S0 x3",
+          "calls": 180,
+          "central": 4.260054,
+          "high": 10.812641399999995,
+          "google_central": 0.0,
+          "google_high": 0.0,
+          "gpt63_central": 3.0936719999999998,
+          "gpt63_high": 7.611278399999996,
+          "opus_central": 1.166382,
+          "opus_high": 3.201362999999999,
+          "cum_central": 79.287286324,
+          "cum_high": 165.91634498640008
+        }
+      ],
+      "guard": {
+        "central": {
+          "total": 79.287286324,
+          "n3_total": 72.527232324,
+          "pause_80_in_block": null,
+          "hard_stop_100_in_block": null,
+          "after_block_5": 40.004528324,
+          "projected_after_block_5": 77.115616324,
+          "projection_pauses": false,
+          "n3_overrun_pct_that_puts_the_80_pause_inside_block_7": 6.86,
+          "kept_if_stopped_at_100": [
+            "1 B-S0 run 1",
+            "2 B-S0 run 2",
+            "3 B-S0 run 3",
+            "4 A-S0 run 1",
+            "5 B-S1 run 1",
+            "6 B-S1 run 2",
+            "7 B-S1 run 3",
+            "4x extra arms B-S0 x3"
+          ]
+        },
+        "high": {
+          "total": 165.91634498640008,
+          "n3_total": 152.6037035864001,
+          "pause_80_in_block": "6 B-S1 run 2",
+          "hard_stop_100_in_block": "6 B-S1 run 2",
+          "after_block_5": 75.09105878640003,
+          "projected_after_block_5": 155.1037035864001,
+          "projection_pauses": true,
+          "n3_overrun_pct_that_puts_the_80_pause_inside_block_7": -49.21,
+          "kept_if_stopped_at_100": [
+            "1 B-S0 run 1",
+            "2 B-S0 run 2",
+            "3 B-S0 run 3",
+            "4 A-S0 run 1",
+            "5 B-S1 run 1"
+          ]
+        }
+      }
+    },
+    "t4": {
+      "raw_sha256": "f3109091f51af7899098d83a1d7b2080a26a06824caa5f6fc0486f3d6196d4bf",
+      "lines": 990,
+      "blocks": [
+        {
+          "block": "1 B-S0 run 1",
+          "calls": 90,
+          "central": 3.45434632,
+          "high": 7.570177098,
+          "google_central": 1.40342832,
+          "google_high": 2.2714462980000008,
+          "cum_central": 5.95434632,
+          "cum_high": 10.070177098
+        },
+        {
+          "block": "2 B-S0 run 2",
+          "calls": 90,
+          "central": 3.4204540800000003,
+          "high": 7.570177098,
+          "google_central": 1.4415760800000004,
+          "google_high": 2.2714462980000008,
+          "cum_central": 9.3748004,
+          "cum_high": 17.640354196
+        },
+        {
+          "block": "3 B-S0 run 3",
+          "calls": 90,
+          "central": 3.53137068,
+          "high": 7.570177098,
+          "google_central": 1.45217268,
+          "google_high": 2.2714462980000008,
+          "cum_central": 12.90617108,
+          "cum_high": 25.210531294
+        },
+        {
+          "block": "4 A-S0 run 1",
+          "calls": 336,
+          "central": 8.511853584,
+          "high": 10.804770134400002,
+          "google_central": 1.7221155840000002,
+          "google_high": 2.1791262944000005,
+          "cum_central": 21.418024664,
+          "cum_high": 36.0153014284
+        },
+        {
+          "block": "5 B-S1 run 1",
+          "calls": 60,
+          "central": 16.36976,
+          "high": 38.43628800000003,
+          "google_central": 0.0,
+          "google_high": 0.0,
+          "cum_central": 37.787784664,
+          "cum_high": 74.45158942840004
+        },
+        {
+          "block": "6 B-S1 run 2",
+          "calls": 60,
+          "central": 17.022114,
+          "high": 38.43628800000003,
+          "google_central": 0.0,
+          "google_high": 0.0,
+          "cum_central": 54.809898664,
+          "cum_high": 112.88787742840007
+        },
+        {
+          "block": "7 B-S1 run 3",
+          "calls": 60,
+          "central": 17.719744,
+          "high": 38.43628800000003,
+          "google_central": 0.0,
+          "google_high": 0.0,
+          "cum_central": 72.529642664,
+          "cum_high": 151.3241654284001
+        },
+        {
+          "block": "4x extra arms B-S0 x3",
+          "calls": 180,
+          "central": 4.192124000000001,
+          "high": 10.633570199999998,
+          "google_central": 0.0,
+          "google_high": 0.0,
+          "gpt63_central": 3.0336720000000006,
+          "gpt63_high": 7.161263999999998,
+          "opus_central": 1.158452,
+          "opus_high": 3.4723062000000002,
+          "cum_central": 76.721766664,
+          "cum_high": 161.95773562840012
+        }
+      ],
+      "guard": {
+        "central": {
+          "total": 76.721766664,
+          "n3_total": 70.029642664,
+          "pause_80_in_block": null,
+          "hard_stop_100_in_block": null,
+          "after_block_5": 37.787784664,
+          "projected_after_block_5": 70.527304664,
+          "projection_pauses": false,
+          "n3_overrun_pct_that_puts_the_80_pause_inside_block_7": 10.67,
+          "kept_if_stopped_at_100": [
+            "1 B-S0 run 1",
+            "2 B-S0 run 2",
+            "3 B-S0 run 3",
+            "4 A-S0 run 1",
+            "5 B-S1 run 1",
+            "6 B-S1 run 2",
+            "7 B-S1 run 3",
+            "4x extra arms B-S0 x3"
+          ]
+        },
+        "high": {
+          "total": 161.95773562840012,
+          "n3_total": 148.8241654284001,
+          "pause_80_in_block": "6 B-S1 run 2",
+          "hard_stop_100_in_block": "6 B-S1 run 2",
+          "after_block_5": 74.45158942840004,
+          "projected_after_block_5": 151.3241654284001,
+          "projection_pauses": true,
+          "n3_overrun_pct_that_puts_the_80_pause_inside_block_7": -47.93,
+          "kept_if_stopped_at_100": [
+            "1 B-S0 run 1",
+            "2 B-S0 run 2",
+            "3 B-S0 run 3",
+            "4 A-S0 run 1",
+            "5 B-S1 run 1"
+          ]
+        }
+      }
+    }
+  },
+  "designs": {
+    "r4 t5 basis: N3 (Carbon S0 only) + extra arms, block 4x last": {
+      "central": 79.287286324,
+      "high": 165.91634498640008
+    },
+    "r4 t4 basis: N3 (Carbon S0 only) + extra arms, block 4x last": {
+      "central": 76.721766664,
+      "high": 161.95773562840012
+    }
+  },
+  "source_scripts": [
+    "osf/v47/scripts/cost_t6_r4.py",
+    "osf/v45/scripts/reestimate_t4_v0_45.py",
+    "osf/v47/scripts/budget_v0_47.py"
+  ]
+}

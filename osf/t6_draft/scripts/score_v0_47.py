@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-score_v0_47.py -- AIAS(TM) v0.47 (provisional number): t6 wave scorer, DRAFT for pre-registration r3 (NOT LOCKED).
+score_v0_47.py -- AIAS(TM) v0.47 (provisional number): t6 wave scorer, DRAFT for pre-registration r4 (NOT LOCKED).
 t4 -> t6 three-month stability, the t4/t5/t6 series, the extra-arm descriptives and the Google-slot descriptives
-(t6 r3 sections 2 and 5).
+(t6 r4 sections 2 and 5).
 
 Google's slot (r3 sections 2.1 and 4.3, decision of 2026-12-12): gemini-4-argon (t4, t5) is deprecated and requests
 to it route to gemini-4-carbon from 2026-12-15, so t6's third N3 model is gemini-4-carbon. r3 reads the PROVIDER SLOT
@@ -14,7 +14,11 @@ rule excludes it as a mismatch); the original IDs stay in `slot_actual_*` fields
 search-on (S1) calls are not made at t6 (budget decision R2-D), so (gemini-4-argon, S1) is short at t6 and v0.42's 90%
 drop rule retains Claude Fable 5.2 and GPT-6 Astra for every S1 test (label "reduced panel"). Presence S0, Consistency
 and the series run on the three slots. A sensitivity without the slot (two models) is descriptive. The Grounding leg is
-not computed here: v1.22's HB45_t4t6 is the same test and its verdict is carried (v0.45 section 2.6 precedent).
+not computed here: v1.22's HB45_t4t6 is the same test and its verdict is carried (v0.45 section 2.6 precedent), labelled
+with the panel it was computed on, from v1.22's `v122_stage2.json` only, with its SHA-256 stored.
+r4 additions: the brand table (`v47_brand_table.csv`, the file v1.13 reads), S-COI (the six disclosed-relationship units
+left out, descriptive), the series sensitivity on the two unchanged models, the legacy t1-t3 descriptive, `--j1`,
+`--component`, and the availability record is REQUIRED by --run.
 
 A fork by import: osf/v45/scripts/score_v0_45.py (t5's locked scorer, and through it v0.42's functions) is imported
 UNCHANGED and never edited. What is re-stated here, and why:
@@ -38,7 +42,7 @@ Tests (r1 section 2; thresholds = t5's):
                                        paired bootstrap (seed 470045), descriptive.
   Component legs            seed 470046 (Coverage, Sentiment: NOT MEASURED without locked scores); Grounding: carried
                             from v1.22 Stage 2 HB45_t4t6 (--v122-grounding); Ranking: NOT RETESTED at t6.
-Modes: --synthetic T4DIR T6DIR [--t5-dir T5DIR] (output T6DIR/_score) | --run (refuses unless tags v0.47-prereg-r1
+Modes: --synthetic T4DIR T6DIR [--t5-dir T5DIR] (output T6DIR/_score) | --run (refuses unless the lock tag
 and v0.47-acquisition-locked are on origin). [T5-PENDING]: the t5 inputs (carried H_Stab_Presence, unit table for G4)
 are supplied by path.
 """
@@ -60,15 +64,17 @@ sys.path.insert(0, str(V45_SCRIPTS))
 import score_v0_45 as V        # noqa: E402  (t5's locked scorer, unchanged)
 import budget_v0_47 as BG      # noqa: E402  (prices GPT-6.2 Astra; v0.45's table would cost it at $0)
 import numpy as np             # noqa: E402
+import acquire_v0_47 as AQ     # noqa: E402  (the one place the lock tag is written)
 
 S, C, ROOT = V.S, V.C, V.ROOT
 NAN = float("nan")
 PHASE_ID = "v0.47"
-PREREG_TAG = "v0.47-prereg-r1"          # provisional number
+PREREG_TAG = AQ.PREREG_TAG                # the lock tag, as acquire_v0_47.py names it (one constant)
+PREREG_TEXT = "osf/v47/prereg/PRE_REGISTRATION_v0_47.md"
 ACQ_TAG = "v0.47-acquisition-locked"
 MODELS = list(V.MODELS)
-EXTRA_ARMS = ["gpt-6.2-astra", "claude-opus-5-5"]
-ARM_PARTNER = {"gpt-6.2-astra": "gpt-6-astra", "claude-opus-5-5": "claude-fable-5-2"}   # r1 section 2.9 item 2
+EXTRA_ARMS = ["gpt-6.3-astra", "claude-opus-5-5"]
+ARM_PARTNER = {"gpt-6.3-astra": "gpt-6-astra", "claude-opus-5-5": "claude-fable-5-2"}   # section 2.9 item 2
 ARM_EXPECTED_CALLS = 90                  # Phase B x S0 x 3 runs
 SLOT_REPLACEMENT = {"gemini-4-carbon": "gemini-4-argon"}      # r3 section 4.3: t6's Google slot and the model it replaces
 REPLACED_BY = {old: new for new, old in SLOT_REPLACEMENT.items()}
@@ -77,7 +83,10 @@ SLOT_ID = "gemini-4-argon"                                    # the slot's model
 SLOT_EXPECTED_CALLS = 202                # 90 (B S0) + 112 (A S0); Google's S1 calls are not made (R2-D)
 T6_EXPECTED_CALLS = 3 * 202 + 2 * 90     # 786: three slots in S0, two models in S1
 SLOT_LABEL = ("model changed (Google slot): gemini-4-argon at t4 and t5, gemini-4-carbon at t6; the slot is compared "
-              "across waves as the provider slot (study v1.34 D3; r3 sections 2.1 and 4.3)")
+              "across waves as the provider slot (study v1.34 D3; sections 2.1 and 4.3)")
+COI_BRANDS = ("chevrolet", "bmw", "bentley", "jack daniel", "eucerin", "denon")   # S-COI: disclosed relationships (section 8)
+COI_KEYS = {("v0.23", "S03")}          # Jack Daniel's is registry unit S03 (v0.23); its probes name it in the prompt text
+PRIMARY_V122 = "v122_stage2.json"       # the only file accepted as the carried Grounding verdict
 SEEDS = {"H_Stab3m_Presence": 470041, "H_Stab3m_Consistency": 470043, "H_Stab3m_Search_Presence": 470044,
          "descriptives": 470045, "components": 470046, "H_Series_Presence": 470047}
 GAP_DAYS = {"t4": (75, 110), "t5": (55, 90)}
@@ -306,7 +315,7 @@ def extra_arms(raw6, A6, B6, brands, w4, w6, w5=None):
         if arm in SLOT_REPLACEMENT:
             compare = [w for w in (w4, w5) if w is not None]
         else:
-            compare = [w6, w4] if arm == "gpt-6.2-astra" else [w6]
+            compare = [w6, w4] if arm == "gpt-6.3-astra" else [w6]
         cont = {}
         for w in compare:
             if (partner, "S0") in w.excl:
@@ -374,23 +383,49 @@ def mc_complete_t6_panel(raw6):
             "panel": T6_N3, "rule": f"share >= {S.COMPLETE_SHARE}, flag only"}
 
 
-def grounding_carried(path):
-    """Grounding leg (r3 section 2.7, decision of 2026-12-12): study v1.22's HB45_t4t6 is the same test (t4 -> t6, G*), and
-    t6 carries v1.22's verdict, as t5 carried v1.22's HB2 (v0.45 section 2.6). t6 computes no Grounding test; the carried
-    object is stored as given with its SHA-256. Without it: NOT MEASURED."""
+def _find_key(o, key):
+    if isinstance(o, dict):
+        if key in o:
+            return o[key]
+        for v in o.values():
+            r = _find_key(v, key)
+            if r is not None:
+                return r
+    elif isinstance(o, list):
+        for v in o:
+            r = _find_key(v, key)
+            if r is not None:
+                return r
+    return None
+
+
+def grounding_carried(path, commit=None):
+    """Grounding leg (section 2.7): study v1.22's HB45_t4t6 is the same test (t4 -> t6, G*), and t6 carries v1.22's
+    verdict, as t5 carried v1.22's HB2 (v0.45 section 2.6). Only v1.22's `v122_stage2.json` is accepted (any other file name
+    is refused); its SHA-256 and the commit it was read at are stored. When the carried object's t6 panel holds two
+    models the carried verdict is labelled "reduced panel at t6" (r4, S2). Without it: NOT MEASURED."""
     if not path:
         return {"verdict": "NOT MEASURED", "reason": "v1.22 Stage 2 HB45_t4t6 not supplied; t6 computes no Grounding test",
                 "owner": "study v1.22 Stage 2, HB45_t4t6 (seed 122452)"}
+    if Path(path).name != PRIMARY_V122:
+        raise Halt(f"the carried Grounding verdict must be v1.22's {PRIMARY_V122}, not {Path(path).name}")
     raw = Path(path).read_bytes()
     obj = json.loads(raw.decode("utf-8"))
-    return {"verdict": "CARRIED", "owner": "study v1.22 Stage 2, HB45_t4t6 (seed 122452)", "carried": obj,
-            "inputs_sha256": hashlib.sha256(raw).hexdigest(),
-            "rule": "one test, one owner (v0.45 section 2.6 precedent; t6 r3 section 2.7); no t6 seed is used"}
+    panel = _find_key(obj, "t6_panel")
+    out = {"verdict": "CARRIED", "owner": "study v1.22 Stage 2, HB45_t4t6 (seed 122452)", "carried": obj,
+           "inputs_sha256": hashlib.sha256(raw).hexdigest(), "read_at_commit": commit,
+           "rule": "one test, one owner (v0.45 section 2.6 precedent; section 2.7); no t6 seed is used"}
+    if isinstance(panel, list) and len(panel) == 2:
+        out["panel_label"] = ("reduced panel at t6: G*_t6 on Claude Fable 5.2 and GPT-6 Astra, G*_t4 on three models; "
+                              "a like-for-like two-model retest is requested from study v1.34's lane")
+    elif isinstance(panel, list):
+        out["panel_label"] = f"t6 panel of the carried test: {panel}"
+    return out
 
 
 def availability_check(record):
     """MC_Available / MC_Judge (r1 section 2.8) from the availability record written on 2027-02-11; r3 adds the check that
-    study v1.34's pre-registration tag is on origin (v1.34 decision D4), recorded in the record's v1_34_prereg field."""
+    study v1.34's pre-registration tag and whether it is on origin are RECORDED (v1.34 decision D4; record only, r4 decision D1)."""
     if not record:
         return {"pass": None, "note": "availability record not supplied"}
     models = record.get("models") or {}
@@ -399,16 +434,117 @@ def availability_check(record):
     judge = (models.get("claude-sonnet-5-5") or {}).get("available")
     dep = record.get("v1_34_prereg") or {}
     return {"pass": not [m for m in T6_N3 if m in missing], "not_available": missing,
+            "v1_34_prereg": {"tag": dep.get("tag"), "on_origin": dep.get("on_origin"),
+                             "note": "record only (D1): t6 collected on schedule whatever this field says"},
             "v1_34_tag_on_origin": bool(dep.get("tag") and dep.get("on_origin") is True),
             "extra_arms_dropped": [m for m in EXTRA_ARMS if m in missing], "MC_Judge_active": judge}
 
 
+def coi_units(brands):
+    """The units whose brand has a disclosed relationship (section 8): Chevrolet, BMW, Bentley, Jack Daniel's, Eucerin, Denon."""
+    return [k for k in brands if k in COI_KEYS or any(s in k[1].lower() for s in COI_BRANDS)]
+
+
+def _drop(d, units):
+    return {k: v for k, v in d.items() if k not in set(units)}
+
+
+def s_coi(w4, w5, w6, cfg, brands):
+    """S-COI (descriptive, section 2.9 item 5): every Presence result also without the disclosed-relationship units
+    (112 - 6 = 106). Same models, seeds and tests as the primary results; no verdict; the primary result stays primary."""
+    drop = coi_units(brands)
+    out = {"label": "sensitivity S-COI: units with a disclosed relationship left out (section 8); descriptive, no verdict",
+           "units_left_out": [list(k) for k in drop], "n_units": len(brands) - len(drop)}
+    for name, cond in (("H_Stab3m_Presence", "S0"), ("H_Stab3m_Search_Presence", "S1")):
+        ms = V.common_models(w4, w6, cond)
+        if len(ms) < 2:
+            out[name] = {"note": "fewer than two models retained"}
+            continue
+        x, y = _drop(S.pi_hat(w4.D, ms, cond), drop), _drop(S.pi_hat(w6.D, ms, cond), drop)
+        r = S.presence_test(x, y, SEEDS[name], cfg)
+        out[name] = {"models": ms, "seed": SEEDS[name], **{k: r.get(k) for k in ("n", "rho", "p_perm", "ci95_rho") if k in r}}
+    if w5 is not None:
+        ms = common3((w4, w5, w6), "S0")
+        if len(ms) >= 2:
+            ps = [_drop(S.pi_hat(w.D, ms, "S0"), drop) for w in (w4, w5, w6)]
+            seed = SEEDS["H_Series_Presence"]
+            out["H_Series_Presence"] = {"models": ms, "seed": seed,
+                                        "rho45": S.presence_test(ps[0], ps[1], seed, cfg).get("rho"),
+                                        "rho46": S.presence_test(ps[0], ps[2], seed, cfg).get("rho"),
+                                        "rho56": S.presence_test(ps[1], ps[2], seed, cfg).get("rho")}
+    return out
+
+
+def series_sensitivity(w4, w5, w6, cfg):
+    """Section 2.9 item 4 (S3): the series on the two models that did not change (Claude Fable 5.2, GPT-6 Astra): rho45,
+    rho46, rho56 and the decay (seed 470045), and rho45 in S1 on the same two models. Descriptive."""
+    ms = [m for m in common3((w4, w5, w6), "S0") if m != SLOT_ID] if w5 is not None else []
+    out = {"label": "sensitivity: Google's slot left out (the two models that did not change); descriptive, no verdict",
+           "seed": SEEDS["descriptives"], "models": ms}
+    if w5 is None or len(ms) < 2:
+        return {**out, "note": "t5 not supplied or fewer than two models: not computed"}
+    ps = [S.pi_hat(w.D, ms, "S0") for w in (w4, w5, w6)]
+    sd = SEEDS["descriptives"]
+    r = {n: S.presence_test(a, b, sd, cfg).get("rho") for n, a, b in
+         (("rho45", ps[0], ps[1]), ("rho46", ps[0], ps[2]), ("rho56", ps[1], ps[2]))}
+    out["S0"] = {**r, "decay_rho45_minus_rho46": r["rho45"] - r["rho46"]}
+    s1 = [m for m in ms if (m, "S1") not in w4.excl and (m, "S1") not in w5.excl]
+    if len(s1) >= 2:
+        out["S1"] = {"models": s1, "rho45": S.presence_test(S.pi_hat(w4.D, s1, "S1"), S.pi_hat(w5.D, s1, "S1"), sd, cfg).get("rho")}
+    return out
+
+
+def legacy_descriptive(w4, w6, models=None, table=None):
+    """Section 2.9 item 3: rho_pw of pi (S0) at t6 with the legacy panel's pi at t1, t2 and t3 (osf/v41/v41_three_wave_table.csv),
+    beside the t3 -> t4 generation contrast. Different models: descriptive only."""
+    table = Path(table or ROOT / "osf/v41/v41_three_wave_table.csv")
+    leg = {}
+    for r in csv.DictReader(open(table, newline="", encoding="utf-8")):
+        leg.setdefault(r["wave"], {})[(r["substrate"], r["brand"])] = float(r["pi_hat"]) if r["pi_hat"] not in ("", "nan") else NAN
+    ms = models or V.common_models(w4, w6, "S0")
+    p6, p4 = S.pi_hat(w6.D, ms, "S0"), S.pi_hat(w4.D, ms, "S0")
+    out = {"label": "legacy waves t1-t3 (different models; descriptive only)", "models_t6": ms}
+    for w in ("t1", "t2", "t3"):
+        if w not in leg:
+            out[f"t6_vs_{w}"] = {"note": "wave not in the table"}
+            continue
+        keys, a, b, g = S.pair_arrays(p6, leg[w])
+        out[f"t6_vs_{w}"] = {"n": len(keys), "rho_pw": S.rho_pw(a, b, g) if len(keys) >= 3 else NAN}
+    if "t3" in leg:
+        keys, a, b, g = S.pair_arrays(leg["t3"], p4)
+        out["t3_vs_t4_generation_contrast"] = {"n": len(keys), "rho_pw": S.rho_pw(a, b, g) if len(keys) >= 3 else NAN}
+    return out
+
+
+def brand_rows_t6(w6, t3):
+    """The brand table (B8): v0.42's brand_rows on the slot view of t6, so v1.13's N3 comparator inputs
+    (pi_N3_<c>, phi_N3_<c>, phi_partition_N3_<c>) read t6 as they read t4. Google's slot has no S1 calls, so the S1 N3
+    columns are computed on the two models that were asked (Fable and GPT-6 Astra); the S0 columns hold all three."""
+    rows = S.brand_rows(w6.D, t3, w6.excl)
+    s1 = [m for m in S.PANELS["N3"] if m != SLOT_ID]
+    p, ph = S.pi_hat(w6.D, s1, "S1"), S.phi_panel(w6.D, s1, "S1")
+    for r in rows:
+        k = (r["substrate"], r["brand"])
+        r["pi_N3_S1"], r["phi_N3_S1"], r["phi_partition_N3_S1"] = p[k], ph[k][0], ph[k][1]
+    return rows
+
+
+def file_at_tag_equal(path, tag, rel):
+    """True if the file on disk equals `rel` at git tag `tag` (read-only)."""
+    r = subprocess.run(["git", "-C", str(ROOT), "show", f"{tag}:{rel}"], capture_output=True)
+    return r.returncode == 0 and r.stdout == Path(path).read_bytes()
+
+
 # =========================================================================== orchestration
-def score(t4, t6, cfg, t5=None, extras=None, enforce=True):
+def score(t4, t6, cfg, t5=None, extras=None, enforce=True, brand=False, require_availability=False):
     """t4, t6, t5: (raw, A, B); t5 may be None. extras: t4_brand_table (G3), t5_unit_table (G4), carried45 (v0.45's
     H_Stab_Presence dict), components {name: (f4, f6, gate)}, v23_t4_successor, availability."""
     extras = extras or {}
     brands = V.brands_list()
+    if require_availability:
+        av = availability_check(extras.get("availability"))
+        if av.get("pass") is not True:
+            raise Halt(f"the availability record is required and must show every N3 model available: {av}")
     w4, w6 = V.Wave(*t4, brands, "t4"), V.Wave(*slot_view(t6), brands, "t6")
     w5 = V.Wave(*t5, brands, "t5") if t5 is not None else None
     parity = V.mc_probe_parity(w6)
@@ -427,13 +563,13 @@ def score(t4, t6, cfg, t5=None, extras=None, enforce=True):
     hyps["H_Series_Presence"] = h_series(w4, w5, w6, cfg, hyps["H_Stab3m_Presence"], extras.get("carried45"))
     slot_changed = any(r.get("model_requested") in SLOT_REPLACEMENT for r in t6[0])
     if slot_changed:
-        for name, h in hyps.items():               # "model changed (Google slot)" on every verdict the slot touches
-            if name == "H_Stab3m_Search_Presence" and SLOT_ID not in (h.get("models") or []):
-                continue
-            h["slot_label"] = SLOT_LABEL
+        for name, h in hyps.items():               # "model changed (Google slot)" on every verdict the slot is part of (N11)
+            ms = h.get("models") or V.common_models(w4, w6, h.get("condition", "S0"))
+            if SLOT_ID in ms and h.get("verdict") != "UNDETERMINED":
+                h["slot_label"] = SLOT_LABEL
     parts = {"Presence": {"verdict_from": "H_Stab3m_Presence"}, "Consistency": {"verdict_from": "H_Stab3m_Consistency"},
              "Ranking": {"verdict": "NOT RETESTED", "reason": "v1.14's H3 used t5; t6 stores the S0 category answers (section 2.7)"}}
-    parts["Grounding"] = grounding_carried(extras.get("grounding_carried"))
+    parts["Grounding"] = grounding_carried(extras.get("grounding_carried"), extras.get("grounding_commit"))
     for name in ("Coverage", "Sentiment"):
         f4, f6, gate = (extras.get("components") or {}).get(name, (None, None, None))
         parts[name] = component_leg(name, f4, f6, gate, cfg, brands, SEEDS["components"])
@@ -466,9 +602,12 @@ def score(t4, t6, cfg, t5=None, extras=None, enforce=True):
     desc["extra_arms"] = extra_arms(t6[0], t6[1], t6[2], brands, w4, w6, w5)
     desc["slot_reading"] = slot_reading(w4, w6, cfg) if slot_changed else {
         "note": "Google's slot is unchanged at t6 (the series panel's own model); no slot reading"}
+    desc["S_COI"] = s_coi(w4, w5, w6, cfg, brands)
+    desc["series_sensitivity"] = series_sensitivity(w4, w5, w6, cfg)
+    desc["legacy_t1_t3"] = legacy_descriptive(w4, w6)
     desc["disattenuated_rho_S0"] = relabel(V.disattenuated(hyps["H_Stab3m_Presence"], d46), {"t5": "t6"})
-    out = {"phase": PHASE_ID, "status": "DRAFT scorer (r3); not locked",
-           "prereg": "osf/t6_draft/prereg/PRE_REGISTRATION_t6_r3.md", "prereg_tag": PREREG_TAG,
+    out = {"phase": PHASE_ID, "status": "DRAFT scorer (r4); not locked",
+           "prereg": PREREG_TEXT, "prereg_tag": PREREG_TAG, "inputs_sha256": extras.get("inputs_sha256") or {},
            "seeds": SEEDS, "draws": {"permutation": cfg.n_perm, "bootstrap": cfg.n_boot},
            "models_excluded": {w.name: sorted(f"{m}|{c}" for m, c in w.excl) for w in (w4, w5, w6) if w is not None},
            "manipulation_checks_t6": mcs, "verdicts": hyps, "parts": parts, "descriptives": desc}
@@ -482,13 +621,19 @@ def score(t4, t6, cfg, t5=None, extras=None, enforce=True):
             r[n], r[n.replace("phi_", "phi_partition_")] = v[k][0], v[k][1]
         r["P_t4_S0"], r["P_t6_S0"] = P4.get(k), P6.get(k)
         rows.append(r)
+    if brand:
+        return out, rows, brand_rows_t6(w6, extras.get("t3_table") or S.load_t3_table())
     return out, rows
 
 
-def write_outputs(out, rows, dest):
+def write_outputs(out, rows, dest, brand_rows=None):
     dest = Path(dest)
     dest.mkdir(parents=True, exist_ok=True)
     S.write_outputs(out, rows, dest / "v47_verdicts.json", dest / "v47_unit_table.csv")
+    if brand_rows is not None:
+        tmp = dest / "_unused_verdicts.json"
+        S.write_outputs({}, brand_rows, tmp, dest / "v47_brand_table.csv")
+        tmp.unlink()
 
 
 def main():
@@ -503,15 +648,35 @@ def main():
     ap.add_argument("--t4-dir")
     ap.add_argument("--t6-dir", help="--run: t6_raw.jsonl + coded/")
     ap.add_argument("--t4-brand-table")
-    ap.add_argument("--availability")
+    ap.add_argument("--availability", help="the availability record; REQUIRED by --run (section 5.2)")
+    ap.add_argument("--j1", help="the J1 record of the successor v0.23 judge (judge_parity_J1_v0_45.json): its t4 codes keep the judge constant")
+    ap.add_argument("--v122-commit", help="the commit of study v1.22's repository the carried verdict was read at (stored)")
+    ap.add_argument("--component", action="append", default=[], metavar="NAME=T4CSV,T6CSV,GATE",
+                    help="Coverage or Sentiment component files and gate; without one the leg is NOT MEASURED")
     ap.add_argument("--draws", type=int, default=None, help="tests only")
     a = ap.parse_args()
     cfg = S.Cfg(*(a.draws,) * 2) if a.draws else S.Cfg()
-    extras = {"t5_unit_table": a.t5_unit_table, "t4_brand_table": a.t4_brand_table, "grounding_carried": a.v122_grounding}
+    extras = {"t5_unit_table": a.t5_unit_table, "t4_brand_table": a.t4_brand_table, "grounding_carried": a.v122_grounding,
+              "grounding_commit": a.v122_commit, "inputs_sha256": {}}
+    sha = lambda f: hashlib.sha256(Path(f).read_bytes()).hexdigest()
     if a.t5_verdicts:
         extras["carried45"] = json.load(open(a.t5_verdicts, encoding="utf-8"))["verdicts"]["H_Stab_Presence"]
+        extras["inputs_sha256"]["v45_verdicts"] = sha(a.t5_verdicts)
+    if a.t5_unit_table:
+        extras["inputs_sha256"]["v45_unit_table"] = sha(a.t5_unit_table)
     if a.availability:
         extras["availability"] = json.load(open(a.availability, encoding="utf-8"))
+        extras["inputs_sha256"]["availability"] = sha(a.availability)
+    if a.j1:
+        j1 = json.load(open(a.j1, encoding="utf-8"))
+        extras["v23_t4_successor"] = j1.get("t4_codes") if j1.get("verdict", {}).get("pass") else None
+        extras["inputs_sha256"]["j1"] = sha(a.j1)
+    comps = {}
+    for spec in a.component:
+        name, rest = spec.split("=", 1)
+        f4, f6, gate = rest.split(",")
+        comps[name] = (f4, f6, gate)
+    extras["components"] = comps
     t5 = V.load_dir(a.t5_dir, "t5_raw.jsonl") if a.t5_dir else None
     if a.run:
         if a.draws:
@@ -521,8 +686,11 @@ def main():
         if f"refs/tags/{PREREG_TAG}" not in r.stdout or f"refs/tags/{ACQ_TAG}" not in r.stdout:
             print(f"[v47] REFUSED: {PREREG_TAG} and {ACQ_TAG} must be on origin", file=sys.stderr)
             return 3
-        if not (a.t4_dir and a.t6_dir and a.t4_brand_table):
-            ap.error("--run needs --t4-dir, --t6-dir and --t4-brand-table")
+        if not (a.t4_dir and a.t6_dir and a.t4_brand_table and a.availability):
+            ap.error("--run needs --t4-dir, --t6-dir, --t4-brand-table and --availability")
+        if a.t5_verdicts and not file_at_tag_equal(a.t5_verdicts, "v0.45-scoring-locked", "osf/v45/v45_verdicts.json"):
+            print("[v47] REFUSED: --t5-verdicts is not v45_verdicts.json at v0.45-scoring-locked", file=sys.stderr)
+            return 3
         dest = ROOT / "osf/v47"
         if (dest / "v47_verdicts.json").exists():
             print("[v47] REFUSED: scored once already (osf/v47/v47_verdicts.json exists)", file=sys.stderr)
@@ -532,11 +700,12 @@ def main():
         d4, d6 = Path(a.synthetic[0]).resolve(), Path(a.synthetic[1]).resolve()
         dest = d6 / "_score"
     try:
-        out, rows = score(V.load_dir(d4, "t4_raw.jsonl"), V.load_dir(d6, "t6_raw.jsonl"), cfg, t5=t5, extras=extras)
+        out, rows, brand_rows = score(V.load_dir(d4, "t4_raw.jsonl"), V.load_dir(d6, "t6_raw.jsonl"), cfg, t5=t5,
+                                      extras=extras, brand=True, require_availability=a.run)
     except Halt as e:
         print(f"[v47] HALT: {e}", file=sys.stderr)
         return 4
-    write_outputs(out, rows, dest)
+    write_outputs(out, rows, dest, brand_rows)
     for k, v in out["verdicts"].items():
         print(f"  {k}: {v['verdict']}")
     return 0

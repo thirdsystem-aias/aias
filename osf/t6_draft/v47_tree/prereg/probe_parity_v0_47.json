@@ -1,0 +1,21 @@
+{
+  "what": "probe file parity: the t6 probe file is a byte copy of t4's and t5's",
+  "files": {
+    "osf/v42/prereg/probes_v0_42.jsonl": {
+      "sha256": "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa",
+      "bytes": 57058,
+      "lines": 142
+    },
+    "osf/v45/prereg/probes_v0_45.jsonl": {
+      "sha256": "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa",
+      "bytes": 57058,
+      "lines": 142
+    },
+    "osf/v47/prereg/probes_v0_47.jsonl": {
+      "sha256": "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa",
+      "bytes": 57058,
+      "lines": 142
+    }
+  },
+  "identical": true
+}

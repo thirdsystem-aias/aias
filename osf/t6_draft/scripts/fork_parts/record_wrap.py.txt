@@ -1,0 +1,21 @@
+def _record(spec, out, status, err, attempts, empty_retry, ts_start, ts_end, parts, extra=None):
+    """t5's record builder (_record_base, unchanged) plus the r4 guard fields. An S0 answer with a search trace gets
+    status "s0_trace", and an answer served by an ID that fails the served-ID rule gets status "served_mismatch"; neither
+    is an answered call (done_ids), so the collection pass re-sends a served mismatch once and an S0 trace is excluded.
+    `guard` holds booleans only: capped, empty_at_cap, s0_trace, served_ok."""
+    out = out or {}
+    model, cond = spec["model"]["model_id"], spec["condition"]
+    capped = hit_cap(out.get("finish_reason"))
+    has_text = bool((out.get("text") or "").strip())
+    trace = bool(out.get("s0_trace")) and cond == "S0"
+    bad_served = bool(out.get("served_model")) and not served_ok(model, out.get("served_model"))
+    if status == "ok" and trace:
+        status = "s0_trace"
+    elif status == "ok" and bad_served:
+        status = "served_mismatch"
+    rec = _record_base(spec, out, status, err, attempts, empty_retry, ts_start, ts_end, parts, extra)
+    rec["guard"] = {"capped": capped, "empty_at_cap": bool(capped and not has_text and out), "s0_trace": trace,
+                    "served_ok": not bad_served}
+    return rec
+
+

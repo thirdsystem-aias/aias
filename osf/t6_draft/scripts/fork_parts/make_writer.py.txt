@@ -1,0 +1,21 @@
+def make_writer(raw_path, log=print):
+    """Thread-safe append of one raw line (fsynced), with a one-line log. r4: a line that holds one of the key strings
+    is refused before it is written (MC_KeyHygiene), and every written record passes the guards."""
+    raw_path.parent.mkdir(parents=True, exist_ok=True)
+    lock = threading.Lock()
+
+    def write(rec):
+        line = json.dumps(rec, ensure_ascii=False) + "\n"
+        hit = scan_for_keys(line)
+        if hit:
+            sys.exit("REFUSED: a record holds an API key string (" + ", ".join(hit) + "); nothing written")
+        with lock:
+            with open(raw_path, "a", encoding="utf-8") as f:
+                f.write(line)
+                f.flush()
+                os.fsync(f.fileno())
+        s = rec.get("search") or {}
+        log(f"  {rec['call_id']} {rec['status']} out={rec['output_tokens']} fr={rec['finish_reason']} "
+            f"${rec['cost_usd']:.4f}" + (f" searches={s.get('n_searches')}" if rec["condition"] == "S1" else ""))
+        guard_after_write(rec, raw_path.parent, log)
+    return write

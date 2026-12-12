@@ -1,0 +1,306 @@
+#!/usr/bin/env python3
+"""Tests (r4) for the lock-day files of t6: lock manifest and upload scan, anchor writer, availability writer, ping (stubbed),
+scaffold, code driver, vendor-terms script, S-Q wrapper, cost reproduction. No network, no model call; temporary directories only."""
+import hashlib
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SCR = HERE.parent
+ROOT = HERE.parents[3]
+D = ROOT / "osf/t6_draft"
+sys.path.insert(0, str(SCR))
+sys.path.insert(0, str(D / "lock"))
+sys.path.insert(0, str(D / "sensitivity"))
+import acquire_v0_47 as AQ              # noqa: E402
+import lock_manifest_v0_47 as LM        # noqa: E402
+import gpt63_interface_ping_v0_47 as PG  # noqa: E402
+import scaffold_v0_47 as SF             # noqa: E402
+import write_availability_v0_47 as WA   # noqa: E402
+
+PY = sys.executable
+_ENV = {k: v for k, v in os.environ.items() if not k.endswith("_API_KEY")}
+
+
+def run(args, env=None, cwd=None):
+    return subprocess.run([PY, *map(str, args)], capture_output=True, text=True, env={**_ENV, **(env or {})}, cwd=cwd, timeout=120)
+
+
+class TestUploadScan(unittest.TestCase):
+    def folder(self, files):
+        t = tempfile.TemporaryDirectory()
+        self.addCleanup(t.cleanup)
+        for name, text in files.items():
+            p = Path(t.name) / name
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(text, encoding="utf-8")
+        return t.name
+
+    def test_clean_folder_is_clean(self):
+        d = self.folder({"PRE_REGISTRATION_v0_47.md": "Design text. " + LM._EMPLOYER + " appears only in this file.\n",
+                         "CHANGES_r3_r4.md": "Changes listed.\n", "x.json": "{}"})
+        self.assertEqual(LM.upload_problems(d), [])
+
+    def test_each_rule_fires(self):
+        cases = {
+            "DESIGN_NOTES.md": "x",
+            "vendor_pages/a.txt": "x",
+            "page.html": "<p>x</p>",
+            "a.md": "see " + "v0." + "38 here",
+            "b.md": "see " + "v0." + "39 here",
+            "c.md": "at " + "/" + "Users" + "/someone/file",
+            "d.md": "the " + "control" + " chat said",
+            "e.md": "lane W" + "52 wrote",
+            "f.md": "the runner did",
+            "g.md": "employer " + LM._EMPLOYER,
+            "h.txt": "OPENAI_API_KEY=" + "abcdefghijklmnop1234",
+            "i.txt": "token sk-" + "a" * 24,
+        }
+        for name, text in cases.items():
+            d = self.folder({name: text})
+            hits = LM.upload_problems(d)
+            self.assertTrue(hits, f"{name} not flagged")
+            for secret in ("abcdefghijklmnop", "someone", "aaaaaaaa"):
+                self.assertTrue(all(secret not in h for h in hits), "a hit repeats the matched text")
+
+    def test_cli_exit_codes(self):
+        bad = self.folder({"a.md": "the " + "control" + " chat said"})
+        good = self.folder({"a.md": "fine"})
+        self.assertEqual(run([SCR / "lock_manifest_v0_47.py", "--check-upload", bad]).returncode, 1)
+        self.assertEqual(run([SCR / "lock_manifest_v0_47.py", "--check-upload", good]).returncode, 0)
+
+    def test_manifest_needs_the_ping_record(self):
+        self.assertTrue(str(LM.PING).endswith("gpt63_interface_ping_v0_47.json"))
+        self.assertEqual(LM.LOCK_TAG, AQ.PREREG_TAG)
+
+    def test_dependency_paths_exist(self):
+        for line in (SCR / "dependencies_v0_47.txt").read_text().splitlines():
+            if line.strip() and not line.startswith("#"):
+                self.assertTrue((ROOT / line.strip()).exists(), line)
+        self.assertNotIn("v39_raw", (SCR / "dependencies_v0_47.txt").read_text())
+
+
+class TestAnchor(unittest.TestCase):
+    def test_tag_constant_matches_acquire(self):
+        import re
+        src = (D / "lock/write_anchor_v0_47.py").read_text()
+        self.assertEqual(re.search(r'^TAG = "([^"]+)"', src, re.M).group(1), AQ.PREREG_TAG)
+        self.assertIn("2d36735d512cf9e13b74010ba5a7f655fc7de0bc", src)
+
+    def test_ref_needs_dry_run(self):
+        r = run([D / "lock/write_anchor_v0_47.py", "--ref", "HEAD"])
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("--dry-run", r.stderr)
+
+    def test_refuses_when_raw_exists(self):
+        with tempfile.TemporaryDirectory() as t:
+            (Path(t) / "osf/v47/data").mkdir(parents=True)
+            (Path(t) / "osf/v47/data/t6_raw.jsonl").write_text("{}\n")
+            r = run([D / "lock/write_anchor_v0_47.py", "--dry-run"], env={"AIAS_ROOT": t})
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("must precede every t6 call", r.stderr)
+
+
+class TestAvailabilityWriter(unittest.TestCase):
+    ALL = {m: True for m in WA.ALL}
+
+    def test_record_only_field_false_is_written(self):
+        rec = WA.build(self.ALL, "v1.34-prereg-r2", origin=lambda t: False, now="2027-02-11T10:00:00Z")
+        self.assertIs(rec["v1_34_prereg"]["on_origin"], False)
+        self.assertTrue(rec["pass"])
+
+    def test_n3_missing_fails_pass(self):
+        st = dict(self.ALL, **{"gemini-4-carbon": False})
+        self.assertFalse(WA.build(st, "t", origin=lambda t: True)["pass"])
+
+    def test_every_model_must_be_stated(self):
+        with self.assertRaises(SystemExit):
+            WA.build({"gpt-6-astra": True}, "t", origin=lambda t: True)
+
+    def test_origin_failure_refuses(self):
+        with self.assertRaises(SystemExit):
+            WA.build(self.ALL, "t", origin=lambda t: None)
+
+    def test_record_is_accepted_by_the_acquire_guard(self):
+        rec = WA.build(self.ALL, "v1.34-prereg-r2", origin=lambda t: False)
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t) / "a.json"
+            p.write_text(json.dumps(rec))
+            logs = []
+            dropped = AQ.availability_guard(p, log=logs.append, origin_check=lambda tag: False)
+            self.assertEqual(dropped, [])
+            self.assertTrue(any("record only" in l for l in logs))
+
+
+class FakeModels:
+    def __init__(self, ids):
+        self.ids = ids
+
+    def list(self):
+        return [type("M", (), {"id": i})() for i in self.ids]
+
+
+class FakeClient:
+    def __init__(self, ids):
+        self.models = FakeModels(ids)
+
+
+def fake_out(served="gpt-6.3-astra", trace=False):
+    return {"text": "ready", "served_model": served, "finish_reason": "completed", "tokens_in": 20, "tokens_out": 30,
+            "tokens_thought": 25, "billed_searches": 0, "tool_trace": [] if not trace else [{"type": "web_search_call"}],
+            "usage": {"input_tokens": 20, "output_tokens": 30}}
+
+
+class TestPing(unittest.TestCase):
+    def test_plan_is_capped(self):
+        p = PG.plan()
+        self.assertLessEqual(p["worst_case_total_usd"], PG.CAP_USD)
+        self.assertLessEqual(p["pings"], 3)
+        self.assertEqual(PG.MODEL, "gpt-6.3-astra")
+
+    def test_stub_run_writes_a_record_and_refuses_overwrite(self):
+        with tempfile.TemporaryDirectory() as t:
+            rec = Path(t) / "ping.json"
+            res = PG.run(FakeClient(["gpt-6.3-astra", "gpt-6-astra"]), lambda *a, **k: fake_out(), rec, log=lambda *_: None)
+            self.assertTrue(rec.exists())
+            self.assertTrue(res["models_list"]["model_listed"])
+            self.assertEqual(len(res["pings"]), PG.plan()["pings"])
+            self.assertLessEqual(res["total_cost_usd"], PG.CAP_USD)
+            self.assertTrue(res["verdict"]["served_as_requested"])
+            self.assertNotIn("sk-", rec.read_text())
+            with self.assertRaises(SystemExit):
+                PG.run(FakeClient(["gpt-6.3-astra"]), lambda *a, **k: fake_out(), rec, log=lambda *_: None)
+
+    def test_not_listed_sends_no_ping(self):
+        calls = []
+        with tempfile.TemporaryDirectory() as t:
+            res = PG.run(FakeClient(["gpt-6-astra"]), lambda *a, **k: calls.append(1) or fake_out(), Path(t) / "p.json", log=lambda *_: None)
+        self.assertEqual(calls, [])
+        self.assertFalse(res["verdict"]["all_of_it"])
+
+    def test_served_other_model_is_flagged(self):
+        with tempfile.TemporaryDirectory() as t:
+            res = PG.run(FakeClient(["gpt-6.3-astra"]), lambda *a, **k: fake_out(served="gpt-6-astra"), Path(t) / "p.json", log=lambda *_: None)
+        self.assertFalse(res["verdict"]["served_as_requested"])
+
+    def test_error_stops_and_is_recorded(self):
+        def boom(*a, **k):
+            raise RuntimeError("x")
+        with tempfile.TemporaryDirectory() as t:
+            res = PG.run(FakeClient(["gpt-6.3-astra"]), boom, Path(t) / "p.json", log=lambda *_: None)
+        self.assertEqual(res["stopped"], "error")
+        self.assertEqual(len(res["pings"]), 1)
+
+    def test_main_needs_a_key_for_run(self):
+        r = run([SCR / "gpt63_interface_ping_v0_47.py", "--run"])
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("OPENAI_API_KEY", r.stderr)
+
+
+class TestScaffold(unittest.TestCase):
+    def test_plan_has_no_excluded_or_duplicate_files(self):
+        pl = SF.plan()
+        names = [s.name for s, _ in pl]
+        self.assertNotIn("cost_t6_draft.py", names)
+        self.assertNotIn("cost_t6_r2.py", names)
+        self.assertEqual(len({d for _, d in pl}), len(pl))
+        dests = {d.relative_to(ROOT).as_posix() for _, d in pl}
+        for need in ("osf/v47/scripts/acquire_v0_47.py", "osf/v47/scripts/score_v0_47.py", "osf/v47/scripts/code_t6_v0_47.py",
+                     "osf/v47/scripts/lock_manifest_v0_47.py", "osf/v47/scripts/dependencies_v0_47.txt",
+                     "osf/v47/lock/write_anchor_v0_47.py", "osf/v47/lock/osf_verify_v0_47.py", "osf/v47/lock/status_v0_47.py",
+                     "osf/v47/lock/write_availability_v0_47.py", "osf/v47/sensitivity/quotes_v0_47.py",
+                     "osf/v47/prereg/probes_v0_47.jsonl", "osf/v47/prereg/cost_estimate_t6_r4.json",
+                     "osf/v47/prereg/vendor_terms_v0_47.txt" if (D / "v47_tree/prereg/vendor_terms_v0_47.txt").exists() else "osf/v47/LOCK_STEPS.md",
+                     "osf/v47/anchor/DEVIATIONS.md", "osf/v47/prereg/availability_template_v0_47.json",
+                     "osf/v47/scripts/vendor_terms_v0_47.py"):
+            self.assertIn(need, dests)
+
+    def test_scaffold_into_a_temp_root_and_refuse_twice(self):
+        with tempfile.TemporaryDirectory() as t:
+            shutil_tree = Path(t) / "osf"
+            import shutil
+            shutil.copytree(D, Path(t) / "osf/t6_draft", ignore=shutil.ignore_patterns("__pycache__"))
+            (Path(t) / "osf/t6_draft/prereg").mkdir(exist_ok=True)
+            r = run([D / "scripts/scaffold_v0_47.py"], env={"AIAS_ROOT": t})
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertTrue((Path(t) / "osf/v47/scripts/acquire_v0_47.py").exists())
+            self.assertEqual(hashlib.sha256((Path(t) / "osf/v47/scripts/acquire_v0_47.py").read_bytes()).hexdigest(),
+                             hashlib.sha256((D / "scripts/acquire_v0_47.py").read_bytes()).hexdigest())
+            self.assertFalse((Path(t) / "osf/v47/scripts/cost_t6_r2.py").exists())
+            self.assertTrue((Path(t) / "osf/v47/prereg/PRE_REGISTRATION_v0_47.md").exists())
+            self.assertEqual(run([D / "scripts/scaffold_v0_47.py"], env={"AIAS_ROOT": t}).returncode, 3)
+
+    def test_scaffolded_files_keep_the_same_depth(self):
+        for sub in ("scripts", "lock", "sensitivity"):
+            self.assertEqual((D / sub).relative_to(ROOT).parts[:2], ("osf", "t6_draft"))
+            self.assertEqual(len((D / sub).relative_to(ROOT).parts), len(Path("osf/v47") .joinpath(sub).parts))
+
+
+class TestCodeDriver(unittest.TestCase):
+    def test_tag_and_paths(self):
+        import code_t6_v0_47 as K6
+        self.assertEqual(K6.PREREG_TAG, AQ.PREREG_TAG)
+        self.assertEqual(K6.JUDGE, "claude-sonnet-5-5")
+        self.assertTrue(K6.J1_PATH.exists())
+        self.assertTrue(K6.j1_names("claude-sonnet-5-5"))
+        self.assertFalse(K6.j1_names("claude-sonnet-4-6"))
+
+    def test_blob_pin_is_checked(self):
+        import code_t6_v0_47 as K6
+        ok, blob = K6.K5.coder_blob_ok()
+        self.assertTrue(ok, blob)
+
+    def test_refuses_the_real_file_before_the_lock(self):
+        import code_t6_v0_47 as K6
+        calls = []
+        old = K6.tag_on_origin
+        K6.tag_on_origin = lambda tag=K6.PREREG_TAG: calls.append(tag) or False
+        real = K6.REAL_RAW
+        try:
+            rc = K6.main(["--code", str(real), "/tmp/never_written"])
+        finally:
+            K6.tag_on_origin = old
+        self.assertEqual(rc, 3)
+        self.assertFalse(Path("/tmp/never_written").exists())
+
+
+class TestVendorTermsScript(unittest.TestCase):
+    def test_pages_and_names(self):
+        import vendor_terms_v0_47 as VT
+        text = (SCR / "vendor_terms_v0_47.py").read_text()
+        self.assertNotIn("Meta", text)
+        self.assertNotIn("v64", text)
+        names = [n for n, _ in VT.PAGES]
+        for need in ("anthropic_commercial_terms", "anthropic_usage_policy", "openai_service_terms", "google_gemini_api_terms"):
+            self.assertIn(need, names)
+
+    def test_refuses_private_dir_inside_repo(self):
+        with tempfile.TemporaryDirectory() as t:
+            r = run([SCR / "vendor_terms_v0_47.py", "--out-dir", t, "--private-dir", ROOT / "osf/t6_draft/_priv"])
+            self.assertEqual(r.returncode, 2)
+            self.assertIn("inside the repository", r.stderr)
+
+
+class TestSQAndCost(unittest.TestCase):
+    def test_sq_refuses_before_primary_run(self):
+        import quotes_v0_47 as QS
+        rc = QS.main(["--t4-dir", "a", "--t5-dir", "b", "--t6-dir", "c", "--j1", "d", "--availability", "e"])
+        self.assertEqual(rc, 3)
+
+    def test_sq_normalise_maps_only_the_two_quotes(self):
+        import quotes_v0_47 as QS
+        self.assertEqual(QS.Q.normalise("Paula’s ‘x‘ ′ é"), "Paula's 'x' ′ é")
+
+    def test_cost_estimate_headline_matches_the_file(self):
+        j = json.loads((D / "v47_tree/prereg/cost_estimate_t6_r4.json").read_text())
+        d = j["designs"]["r4 t5 basis: N3 (Carbon S0 only) + extra arms, block 4x last"]
+        self.assertEqual((round(d["central"], 2), round(d["high"], 2)), (79.29, 165.92))
+
+
+if __name__ == "__main__":
+    unittest.main()

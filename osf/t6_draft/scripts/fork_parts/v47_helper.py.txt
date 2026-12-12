@@ -1,0 +1,6 @@
+def _v47(rel):
+    """Read-only input of the t6 lock tree: osf/v47/<rel> once the scaffold has run, else the draft tree
+    osf/t6_draft/v47_tree/<rel> (the same file before the scaffold). Outputs never use this."""
+    p = ROOT / "osf" / "v47" / rel
+    d = ROOT / "osf" / "t6_draft" / "v47_tree" / rel
+    return p if p.exists() or not d.exists() else d
