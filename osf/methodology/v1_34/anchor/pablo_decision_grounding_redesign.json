@@ -21,6 +21,13 @@
       "decision": "As you suggest, for the build of the scorer (lane W51): (1) if only one provider's model is common to t5 and t6 for HG3, run on that one, label the result, and read a PASS as MARGINAL (r1 section 3.6); (2) if the AIAS 4.0 calibration pre-registration cannot lock by 2027-02-11, it locks after GR is known and says so, and GR stays unchanged (r1 section 6); (3) compute no three-provider S-Cited values at t5, because Google's grounded answers are not analysed (D2).",
       "rule": "r1 section 3.6 and section 6 (the drafter's proposals, accepted: 'As you suggest'); D2 of 2026-12-12, 8:03 am CT",
       "recorded": "2026-12-12, pre-registration r2 build (before the lock; no t6 answer exists)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:40 am CT",
+      "decision": "As suggested, on L11 to L13. (L11) Section 8's power paragraph is restated from the scorer's own statistic, the within-category rank rho_w, re-simulated with the actual scoring functions (n 44 rated, overlap 38, at least 400 worlds per cell); the 0.10 tolerance of section 9.6 is unchanged and the 40-world calibration batch is rerun against the restated section 8. (L12) The held-back RP1 (t5 half) and RP2 tests are turned on as a code check on archived t5 data only; they reproduce v1.22's published three-provider S-Cited and Stage 1 verdicts, and this study reports no statistic from Google's grounded answers (this clarifies decision (3) of 8:38 am). (L13) Sections 3.5 and 3.6 stay as coded: one common model across waves gives the provider-slot retest labelled 'model changed' and a PASS stays a PASS; one usable provider at t6 gives the label 'one provider' and a PASS reads MARGINAL.",
+      "rule": "r2 sections 3.5, 3.6, 8, 9.4 and 9.6 as amended; relayed by the control chat",
+      "recorded": "2026-12-12, pre-registration r2 amended (before the lock; no t6 answer exists)"
     }
   ],
   "consequence": {

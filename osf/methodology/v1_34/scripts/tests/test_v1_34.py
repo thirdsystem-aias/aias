@@ -3,8 +3,8 @@ one-provider rule, the consequence row against the text, Stage 0's guard, the Go
 loader and the counts, RP1 parity against v1.13 S2 (t4) and v0.45's component_leg (S1), the lock manifest and the P6 stub.
 Offline. Data-dependent tests skip unless AIAS_V42_DIR / AIAS_V45_DIR point at the archived folders.
 
-The t5 three-provider S-Cited reproduction (v1.22 HB1, HB2, HB4) is NOT run: it needs Google's t5 records, and the 12 December
-decision D2 computes no three-provider S-Cited value at t5. It is kept behind AIAS_RP1_T5_THREE_PROVIDER=1 for a decision-holder."""
+The t5 three-provider reproduction (RP1 t5 half and RP2) runs as a code check on archived data, by the decision of 2026-12-12,
+11:40 am CT; it compares verdict labels with v1.22's published ones and reports no statistic from Google's grounded answers."""
 import itertools
 import json
 import os
@@ -110,6 +110,15 @@ class TestPanelLogic(unittest.TestCase):
         r = SC.panel_logic(list(self.P5), self.P5, list(p6), p6, ("a", "b", "c"))
         self.assertEqual(r["labels"], [CFG.LABEL_ONE_PROVIDER])
         self.assertEqual(r["m5"], ["claude-fable-5-2"])
+
+    def test_l13_labels_and_gate(self):
+        """Pre-registrant's confirmation of 2026-12-12, 11:40 am CT: 'model changed' leaves a PASS a PASS; 'one provider' reads MARGINAL."""
+        p6 = {"claude-fable-5-2": "anthropic", "gpt-6-2": "openai"}
+        lab = SC.panel_logic(list(self.P5), self.P5, list(p6), p6, ("a", "b", "c"))["labels"]
+        self.assertEqual(SC.gate(C, C, C, C, C, one_provider=CFG.LABEL_ONE_PROVIDER in lab), "PASS")
+        p1 = {"claude-fable-5-2": "anthropic"}
+        lab = SC.panel_logic(list(self.P5), self.P5, list(p1), p1, ("a", "b", "c"))["labels"]
+        self.assertEqual(SC.gate(C, C, C, C, C, one_provider=CFG.LABEL_ONE_PROVIDER in lab), M)
 
     def test_reduced_panel_label(self):
         r = SC.panel_logic(list(self.P5), self.P5, list(self.P5), self.P5, ("a", "b"))
@@ -296,10 +305,16 @@ class TestParity(unittest.TestCase):
             for g, v in zip(got, vals):
                 self.assertAlmostEqual(g, v, delta=1e-12, msg=h)
 
-    @unittest.skipUnless(os.environ.get("AIAS_RP1_T5_THREE_PROVIDER") == "1",
-                         "decision D2: no three-provider S-Cited value is computed at t5")
-    def test_rp1_t5_three_provider_s_cited(self):
-        self.fail("needs Google's t5 records; held back by decision D2 (12 December 2026)")
+    def test_rp1_t5_and_rp2_code_check(self):
+        """RP1 (t5 half) and RP2 as a code check: v1.22's own imported functions on the archived t4 and t5 data give v1.22's
+        published S-Cited verdicts (HB1, HB2, HB4, with HB3 and GB) and its published Stage 1 verdicts. No Google statistic is
+        reported by this study; the check compares verdict labels only (pre-registration sections 3.3 and 9.4)."""
+        import parity_t5_v1_34 as PT
+        out = PT.run(V42, V45)
+        self.assertTrue(all(out["inputs_equal_published"].values()), out["inputs_equal_published"])
+        self.assertTrue(out["RP1_t5_S_Cited"]["equal"], out["RP1_t5_S_Cited"])
+        self.assertTrue(out["RP1_t5_S_Cited"]["HB1_HB2_HB4_equal"])
+        self.assertTrue(out["RP2_stage1"]["equal"], out["RP2_stage1"])
 
     def test_s1_component_leg_seed(self):
         """HG3's retest is v1.22's retest_leg, which is v0.45's component_leg: the unit test on the seed."""

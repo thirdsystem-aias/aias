@@ -33,6 +33,7 @@ STAGE1_NAME = "stage1_v1_34.json"
 DRY_RUN_DIR = f"{PREREG_DIR}/dry_run"
 DRY_RUN_RECORD = "dry_run_v1_34.json"
 CALIBRATION_RECORD = "calibration_v1_34.json"
+POWER_RESTATED = f"{PREREG_DIR}/power_note/power_sim_scorer_v1_34_r2_out.json"   # section 8 as restated at r2
 VENDOR_TERMS = f"{PREREG_DIR}/vendor_terms_v1_34.txt"
 P6_SPEC = f"{SCRIPTS_DIR}/p6_arm_spec_v1_34.txt"
 # Archived data folders (never written into a committed file; given by the person running the stage)

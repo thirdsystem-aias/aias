@@ -29,7 +29,6 @@ import world_v1_34 as W  # noqa: E402
 
 A = SC.A
 REPO = SC.REPO
-DIAG_WORLDS = 400
 
 
 # =========================================================================== the thirteen worlds
@@ -183,34 +182,42 @@ def run_cal_world(args):
             "verdicts": {h: v[h] for h in ("HG1", "HG2", "HG3")}, "core": core, "GR": res["GR"]}
 
 
+def restated_reference(rp, rr):
+    """Section 8 as restated at r2: the PASS share of the scorer's own statistic, 400 worlds per cell (power_note/
+    power_sim_scorer_v1_34_r2.py), for the calibration cell with these parameters."""
+    doc = json.loads((REPO / CFG.POWER_RESTATED).read_text(encoding="utf-8"))
+    for c in doc["cells"]:
+        if c["grid"] == "calibration" and abs(c["rho_G_P"] - rp) < 1e-9 and abs(c["rho_retest"] - rr) < 1e-9:
+            return c, doc
+    raise SystemExit(f"REFUSED: no restated section 8 cell for rho_P {rp} and retest {rr}")
+
+
 def run_calibration(out_dir, jobs=4):
     n_perm = CFG.N_PERM_CALIBRATION
     args = [(c, rp, rr, w, n_perm, False) for c, rp, rr in CFG.cal_cells() for w in range(CFG.CAL_WORLDS)]
-    dargs = [(c, rp, rr, w, 200, True) for c, rp, rr in CFG.cal_cells() for w in range(DIAG_WORLDS)]
     with Pool(jobs) as p:
         rows = p.map(run_cal_world, args)
-        drows = p.map(run_cal_world, dargs)
     cells = []
     for c, rp, rr in CFG.cal_cells():
         rs = [r for r in rows if r["cell"] == c]
         obs = {k: sum(r["core"] == k for r in rs) / len(rs) for k in (CFG.PASS, CFG.FAIL, CFG.M)}
-        ref = reference_shares(CFG.CAL_N_RATED, CFG.CAL_N_OVERLAP, rp, rr)
+        ref_c, ref_doc = restated_reference(rp, rr)
+        ref = {"PASS": ref_c["PASS"], "FAIL": ref_c["FAIL"], "MARGINAL": ref_c["MARGINAL"]}
+        r1 = reference_shares(CFG.CAL_N_RATED, CFG.CAL_N_OVERLAP, rp, rr)
         diff = {"PASS": obs[CFG.PASS] - ref["PASS"], "FAIL": obs[CFG.FAIL] - ref["FAIL"],
                 "MARGINAL": obs[CFG.M] - ref["MARGINAL"]}
         mc_se = math.sqrt(max(ref["PASS"] * (1 - ref["PASS"]), 1e-9) / len(rs))
-        ds = [r for r in drows if r["cell"] == c]
-        dshare = {k: sum(r["core"] == k for r in ds) / len(ds) for k in (CFG.PASS, CFG.FAIL, CFG.M)}
         cells.append({"cell": c, "rho_G_P": rp, "rho_retest": rr, "worlds": len(rs),
                       "observed": {"PASS": obs[CFG.PASS], "FAIL": obs[CFG.FAIL], "MARGINAL": obs[CFG.M]},
-                      "section_8_design": ref, "difference": diff, "monte_carlo_se_of_pass_share": round(mc_se, 3),
+                      "section_8_restated": ref, "section_8_r1_pearson_for_lineage": r1, "difference": diff,
+                      "monte_carlo_se_of_pass_share": round(mc_se, 3),
                       "within_tolerance": abs(diff["PASS"]) <= CFG.CAL_TOLERANCE,
-                      "diagnostic_scorer_statistic": {"worlds": len(ds), "draws": 200, "PASS": dshare[CFG.PASS],
-                                                      "FAIL": dshare[CFG.FAIL], "MARGINAL": dshare[CFG.M],
-                                                      "note": "not part of the batch; extra worlds through the same code"},
                       "seeds": [CFG.cal_seed(c, 0), CFG.cal_seed(c, CFG.CAL_WORLDS - 1)]})
     doc = {"phase": CFG.PHASE_ID, "kind": "calibration batch (section 9.6)", "draws": n_perm,
            "tolerance_on_pass_share": CFG.CAL_TOLERANCE, "n_rated": CFG.CAL_N_RATED, "n_overlap": CFG.CAL_N_OVERLAP,
-           "reference": "section 8's simulation, 20,000 replicates, seed 134080, HG4 and HG3b ignored",
+           "reference": f"section 8 as restated at r2: the scorer's own statistic, {ref_doc['worlds_per_cell']} worlds per cell "
+                        f"({CFG.POWER_RESTATED}); HG4 and HG3b ignored",
+           "restated_reference_scorer_sha256": ref_doc["score_v1_34_sha256"],
            "score_v1_34_sha256": SC.sha256_file(SC.__file__), "cells": cells,
            "all_within_tolerance": all(c["within_tolerance"] for c in cells)}
     out = Path(out_dir)
@@ -237,9 +244,8 @@ def main(argv=None):
         d = run_calibration(a.out, a.jobs)
         for c in d["cells"]:
             print(f"cell {c['cell']} rho_P {c['rho_G_P']:.2f} retest {c['rho_retest']:.1f}: observed PASS {c['observed']['PASS']:.3f} "
-                  f"vs section 8 {c['section_8_design']['PASS']:.3f} (diff {c['difference']['PASS']:+.3f}) "
-                  f"{'ok' if c['within_tolerance'] else 'OUTSIDE 0.10'}; scorer's own share over {c['diagnostic_scorer_statistic']['worlds']} extra worlds "
-                  f"{c['diagnostic_scorer_statistic']['PASS']:.3f}")
+                  f"vs restated section 8 {c['section_8_restated']['PASS']:.3f} (diff {c['difference']['PASS']:+.3f}) "
+                  f"{'ok' if c['within_tolerance'] else 'OUTSIDE 0.10'}")
         bad |= not d["all_within_tolerance"]
     return 1 if bad else 0
 
