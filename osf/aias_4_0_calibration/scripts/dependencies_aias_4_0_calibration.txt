@@ -1,0 +1,4 @@
+# Files of the working tree that the scripts read or import and that the lock manifest lists (one path per line).
+# The scorer reads archived inputs from git objects at the pinned refs of config_aias_4_0_calibration.py; those are hashed in
+# the manifest header as frozen inputs and need no entry here. v1.34's Stage 1 outputs are read at run time, after the lock.
+osf/aias_4_0_calibration/anchor/DEVIATIONS.md

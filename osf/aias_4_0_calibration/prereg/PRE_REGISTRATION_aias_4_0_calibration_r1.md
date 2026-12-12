@@ -1,0 +1,430 @@
+# AIAS™ 4.0 calibration: how Grounding (G\*_cite) enters the AIAS score if study v1.34 returns PASS, and what is published on every other outcome: pre-registration (analysis plan)
+
+AIAS™ Measurement Program, Third System™.
+
+**r1 DRAFT.**
+Not locked, not tagged, not deposited, not published.
+
+r0 was written on Sat 2026-12-12 (US Central) by the AIAS runner (lane W54) for the control chat. r1 is written the same day, after the pre-registrant decided the nine choices of r0 at 14:20 CT. r0 stays in the folder for lineage and is not edited. The decisions that this plan rests on are those of Thu 2026-12-10, 12:03 am CT (one Grounding redesign, tested once on t₆; a PASS makes G\*_cite eligible for AIAS 4.0, anything else closes Grounding), Thu 2026-12-10, 12:05 am CT (Win rate and Accuracy are INACTIVE candidate parts), Sat 2026-12-12, 8:38 am CT (if this plan cannot lock by 2027-02-11, it locks after GR is known and says so, and GR stays unchanged), and Sat 2026-12-12, 14:20 CT (the nine decisions of §9). This file is the "AIAS 4.0 calibration pre-registration" that study v1.34 names in its §6 and calls P8 in its decision record. No model was called for r1, nothing was spent, and no t₆ answer exists (t₆'s first call is not before Fri 2027-02-12 06:00 UTC). The one computation of r0 ran offline on archived data and costs $0 (§7); the scorer, its tests and its dry run (§12) make no call either.
+
+r1 cannot lock. It locks only on the pre-registrant's explicit go with no open item (§12), as v0.64's lock did. No clause of this text starts a lock after an interval.
+
+Pablo Ulpiano González Castro
+School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
+Third System™ (research entity; data archive and methodology venue)
+Correspondence: pablou@pablou.com · pablou.com
+ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
+
+**Study:** The admission rule for Grounding in AIAS 4.0, fixed before t₆ exists. It states what happens to the Grounding score G\*_cite (the cited own-site share of study v1.34) when v1.34's gate GR reads PASS: its scale, direction, rating rule, units, missing-data rules, the way it sits beside Presence, Consistency and Coverage, a pre-calibration separability check, and a calibration table that is reported and not adopted. It also states what is published when GR reads anything else: no AIAS 4.0 release.
+**Design:** no collection and no model call. The data are v1.34's frozen Stage 1 values for t₆, the AIAS 3.0 release as published, and the released Coverage score. Everything is computed once, by a scorer written to this text and tested on synthetic worlds before the lock (§12).
+**What it fixes:** (i) the rule that admits G\*_cite after a PASS; (ii) one row of consequences for each v1.34 outcome, with a release only on the PASS row; (iii) the status of Win rate and Accuracy; (iv) the release record and the checks before release.
+**What it does not do:** it does not re-test Grounding (v1.34 owns every Grounding test), does not claim validity against a behavioural outcome, does not score Win rate or Accuracy, and does not change any locked study.
+**Budget:** $0. No paid call of any kind.
+**Programme position:** the second lock that v1.34 §6 requires before t₆'s answers exist. The locked AIAS 4.0 release pre-registration (`aias-4-0-prereg-r1`) stays unrun and unchanged, as its DEVIATIONS Entry 2 records.
+**Lock target:** git tag `aias-4-0-calibration-prereg-r1` on branch `aias-4-0-calibration-prereg`, pushed to `origin`, with a registration and an anchor file (§12). Lock order: t₆, then v1.34, then this plan, all before Fri 2027-02-12 06:00 UTC (§8). The lock steps start no later than Thu 2027-02-11, 6 pm CT.
+**Pre-registrant:** Pablo Ulpiano González Castro
+**Collection window:** none of its own. t₆'s window is Fri 2027-02-12 06:00 UTC to 2027-02-15 05:59:59 UTC (t₆ r3 header).
+
+---
+
+## §0 Plain summary
+
+Study v1.34 will test one thing, once: whether a brand's own website shows up among the sources that two AI providers cite when they answer with search on, and whether that share (G\*_cite) is separate from Presence and Consistency and holds from t₅ to t₆. If it passes, Grounding becomes eligible for AIAS 4.0. This plan says, before anyone has seen t₆, what eligible means.
+
+It means this. Grounding enters as a fourth reading, on its own 0 to 100 scale, exactly as v1.34 computes it: the share of a brand's cited sources, in the answers that name the brand, that sit on the brand's own website. Higher means more of that share. It sits beside Presence, Consistency and Coverage and gets no weight in any headline number, because AIAS has no headline number. A brand with too few cited answers shows "not rated", never zero. Before the release, we check that Grounding is still separate from the three released scores on the same brands, and if any pair is strongly tied (|ρ| of 0.50 or more on at least 30 brands), the PASS turns into a FAIL. We also run the calibration the programme always runs, to see whether any simple combination of the four scores would behave. We report it. We don't adopt it, for the reason AIAS 3.0 gave: Coverage has no second wave.
+
+If v1.34 reads anything but PASS, there is no AIAS 4.0 release. Grounding is closed as a separate part (or recorded as not tested, if v1.34 never ran), AIAS 3.0 stays the current version, the t₆ re-measurement of the released parts is reported in t₆'s own paper, and the Grounding record goes in v1.34's paper. The name AIAS 4.0 is kept for the next part that passes its gate. The same holds when a PASS is turned into a FAIL by the check above. The pre-registrant decided this on 2026-12-12 at 14:20 CT (§9, decision 1).
+
+Win rate and Accuracy stay inactive candidates. Nothing is computed for them here.
+
+The plan is written now so that nobody can shape it after seeing t₆. One check was computed on archived data to see what the plan would be working with, and it's declared "seen" (§7). No rule below was tuned on it.
+
+---
+
+## §1 Context and lineage
+
+### 1.1 Status, scope and lineage
+
+| Field | Value |
+|---|---|
+| PHASE_ID | AIAS 4.0 calibration (no phase number; the study list takes it as an AIAS release document) |
+| PHASE_TYPE | release pre-registration: an admission rule, a pre-calibration check, a declared calibration and a release record. No collection, no model call, no spend. |
+| Branch | `aias-4-0-calibration-prereg`, from `origin/main` at `c79f4f5d` |
+| Status | r1 DRAFT, unlocked (r1 cannot lock; §12); r0 kept for lineage |
+| Decision records | AIAS 4.0 DEVIATIONS Entry 2 (commit `c7322d9c`); v1.34 §6 and its decision record (`osf/methodology/v1_34/anchor/pablo_decision_grounding_redesign.json` at `96c8d040`); the decisions of 2026-12-10 12:05 am CT, 2026-12-12 8:38 am CT and 2026-12-12 14:20 CT quoted in the header (§9 lists them), recorded in `anchor/pablo_decision_aias_4_0_calibration.json` |
+| In scope | G\*_cite's admission, scale, direction, units, missing data and placement in the profile; the pre-calibration check of v1.16 §8 as v1.34 §6 restates it; the four-score calibration table; the outcome rows; the release record |
+| Not in scope | Any Grounding test (v1.34 owns HG1 to HG4, HG3b and GR); v1.22 Stage 2; t₆'s own legs; Win rate and Accuracy; Sentiment; Ranking (reported within Presence, v1.16 §8); a predictive leg for Grounding (§9, decision 7) |
+
+**Lineage.** AIAS 1.0 (Presence, SSRN 6817841) → AIAS 2.0 (Consistency, no composite) → AIAS 3.0 (Coverage; release pre-registration `aias-3-0-prereg-r1` at `2545427`, data lock `aias-3-0-data-locked` at `9b1bd3b4`; class A; a candidate composite reported and not adopted) → Grounding Paper A (v1.13, gate MARGINAL) → Paper B (v1.22, GB MARGINAL at `c0b92d2d`) → AIAS 4.0 release pre-registration (`aias-4-0-prereg-r1`, locked, never run) → v1.34 (one redesign, G\*_cite, tested once on t₆) → this plan.
+
+### 1.2 Three records this plan sits between
+
+**v1.34 §6 (the consequence clause), read at `96c8d040`.** PASS: "G\*_cite becomes eligible for AIAS 4.0 under its calibration pre-registration", which "runs under a new AIAS 4.0 calibration pre-registration (P8)"; before any calibration that combines Grounding with another part, that part's separability from the frozen G\*_cite values is computed on the same units under the single-estimate bands, and a FALSIFIED result turns the PASS into FAIL. FAIL, MARGINAL or UNDETERMINED: Grounding is closed as a separate part, reported beside Presence, with no further redesign. NOT RUN: nothing closes. The same section fixes the timing: this plan must lock before t₆'s answers exist, and if it can't lock by Thu 2027-02-11, 6 pm CT, it locks after GR is known and says so in its header.
+
+**The locked AIAS 4.0 release pre-registration, read at `c7322d9c`.** It registers a release with Grounding as G\*_t4 (three providers, retrieved set, t₄ week), conditional on v1.22's GB = PASS. GB read MARGINAL, so by its MQ_Gate it is not run (Entry 2). Its machinery is the template for this plan: the calibration grid (§4.3 there), constraints K1_4 to K3_4 (§4.4), the "reported, not adopted" default (§4.6), the Preview-style joint test (§5.2), the wording rules W1 to W11 (§6.3), the reproduction tolerances R1 and the output-field rules R3 (§2.1). This plan reuses a rule only where §2 to §6 below restate it. Nothing in the locked file changes.
+
+**AIAS 3.0's release, read at `aias-3-0-data-locked`.** Its score set is P, C\* and Cov\* for 112 units, in `osf/aias_3_0/outputs/aias_3_0_profile.csv` (SHA-256 `4dfbc915a229ef3a43313577dd111999c28252385d8db50e2f849e09d7fb77af`). Its calibration found a candidate composite and did not adopt it (`composite.adopted` false). This plan carries that score set unchanged.
+
+### 1.3 What t₆ gives this plan (t₆ r3, branch `t6-prep-r2`, commit `c62d5292`, read-only)
+
+t₆ repeats t₅'s design three months after t₄: 142 probes, the five omnibus registries (112 brand units), the series panel with Gemini 4 Carbon in Google's slot (labelled "model changed (Google slot)"), 786 calls in blocks 1 to 7 plus 180 extra-arm calls in block 4x, last. Google's search-on calls are not made (decision R2-D, 2026-12-12), so the search-on answers that G\*_cite reads come from two models, Claude Fable 5.2 and GPT-6 Astra. t₆ collects no Coverage. Window: first call not before Fri 2027-02-12 06:00 UTC, no request after 2027-02-15 05:59:59 UTC. Its availability record of 2027-02-11 carries v1.34's tag and the acquisition script refuses without it. Every t₆ clause quoted here carries **[VERIFY AT LOCK]** against t₆'s locked text.
+
+### 1.4 Readings settled by the pre-registrant's decisions of 2026-12-12, 14:20 CT
+
+1. **Release numbers (decision 1).** The roadmap's release rule (decision of Thu 2026-11-12, 6:57 am) reads "releases follow the parts actually measured: AIAS 3.0 = the next part that passes its gate, AIAS 4.0 = the second", and the programme constitution binds the version number to the measurement surface. r0 wrote a three-component AIAS 4.0 for every outcome but PASS. That reading came from the control chat's instruction to the drafting lane, and the pre-registrant had not decided it. It conflicted with the rule above, because an AIAS 4.0 without Grounding adds no measured part. The pre-registrant settled it at 14:20 CT on 2026-12-12: the name AIAS 4.0 is kept for the next part that passes its gate, so on any outcome other than PASS there is no AIAS 4.0 release. §4 is written that way and r0's three-component release is removed.
+2. **Two AIAS 4.0 documents.** The locked `aias-4-0-prereg-r1` and this plan share a name and nothing else. The locked one reads G\*_t4 and v1.22's GB and is never run. This plan reads G\*_cite,t₆ and v1.34's GR. The release record (§6) names which one governs, so no reader mixes them.
+3. **Waves.** AIAS 3.0's scores are from the t₄ week. G\*_cite is from t₆, three months later. The profile therefore pairs two waves for every unit, and Coverage is cross-time in any design because t₆ collects none. The within-wave legs (G\*_cite against P and C\* at t₆) are v1.34's, and they are carried as issued (§3.1).
+
+---
+
+## §2 What "eligible" turns into: the admission rule
+
+Everything in this section is fixed before t₆ exists. It runs only if v1.34's GR is PASS and the pre-calibration check of §3.2 does not turn it into FAIL. Under any other result, §4 applies and nothing in §2 and §3 is computed.
+
+### 2.1 Trigger (E1)
+
+The scorer reads GR from v1.34's Stage 1 output (`osf/methodology/v1_34/stage1/stage1_v1_34.json`, from `STAGE1_DIR` and `STAGE1_NAME` of v1.34's config at `96c8d040`, at v1.34's Stage 1 commit **[VERIFY AT LOCK]** against v1.34's locked config), together with its labels and its Stage 1 commit. Only the word PASS admits Grounding. v1.34's own rules already read "one provider" as MARGINAL (its §3.6), so a PASS that reaches this plan can carry only these labels, printed beside every Grounding number: "model changed", "reduced panel", "P6 arm". A label changes no rule below.
+
+### 2.2 The Grounding score (E2): G\*_cite,t₆, frozen
+
+| Item | Rule |
+|---|---|
+| Definition | v1.34 §2.2, imported unchanged: G\*_cite = 100 · o_b / c_b over the search-on (S1) category answers of the brand's category in t₆, all runs pooled, on the Anthropic and OpenAI models only. c_b counts answers that name the brand and carry at least one cited URL that resolves to a class other than `unresolved`; o_b counts those whose resolved cited domains include a domain in the brand's own-domain list D_b. |
+| Source of the values | The per-unit values of v1.34's Stage 1 (G\*_cite, c_b, o_b, rated flag, per unit), frozen at v1.34's Stage 1 commit and read with `git show`. This plan recomputes no Grounding value. v1.34's lane is adding the per-unit file; §14 item O1 gives the expected schema and the lock-day check. |
+| Scale | 0 to 100, as computed. No rescaling, no standardising, no rank transform in the score. Ranks appear only inside ρ_w. |
+| Direction | Higher means a larger share of a brand's cited sources, in answers that name it, sit on its own website. 100 means every cited source in every such answer is the brand's own. Higher is not "better": it describes where an answer rests. The scorer asserts the orientation before any statistic (as v0.64's G3 asserts R\*'s). |
+| Rated | iff c_b is at least 6 and the brand has a D_b. The five defunct automotive brands have no D_b and are never rated. |
+| Units | The 112 brand units of the five omnibus registries (v0.19 16; v0.20 to v0.23 24 each), keyed as AIAS 3.0's profile keys them (substrate, `coder_key` of v1.13's `brand_domains_v1_13.csv`). No unit added, dropped or renamed. |
+| Display | Full precision stored; one decimal shown. |
+
+### 2.3 The profile (E3): four scores side by side
+
+For each of the 112 units, one row with: P, C\* and Cov\* exactly as AIAS 3.0 released them (values from its profile file at the data-lock commit, read and hash-checked, never recomputed; P defined for all 112, C\* rated for 70, Cov\* rated for 51), and G\*_cite,t₆ with its c_b, o_b and rated flag. The columns carry their waves: three from the t₄ week, one from t₆. Descriptive columns of the t₆ re-measurement of P and C\* (as t₆'s scorer issues them, with t₆'s labels) sit beside them and enter nothing (§9, decision 2).
+
+There is no AIAS headline number. Presence stays the anchor of the profile (P is defined for every unit), and no part is weighted, ranked or averaged into another in the profile.
+
+### 2.4 Combination rule (E4): none adopted
+
+AIAS 2.0 and AIAS 3.0 each looked for a combined score and adopted none. This plan does the same, in two steps.
+
+1. **Weight.** Grounding gets no weight. The profile has none to give.
+2. **Calibration table (a declared calibration; it tests no hypothesis).** Two candidates are computed once and printed whatever the outcome: **ADD4** (the mean of the rated scores among P, C\*, Cov\*, G\*_cite; P is always present) and **MOD4** (P · Π over C\*, Cov\*, G\*_cite of (0.5 + 0.5 · X/100), with factor 0.5 for a part not rated). They are the two composite forms of the locked AIAS 4.0 text (§4.3 there), with every score as released: Cov\* as AIAS 3.0 released it (its unadopted SHRINK variant is not a released score), and G\*_cite at FLOOR only (c_b at least 6; no SHRINK variant, because it needs per-unit counts that v1.34 may not write; the locked AIAS 4.0 scorer's N30 shows the cost of that dependency). A candidate passes if it meets all three constraints of §3.3. A candidate that passes is reported as a candidate and is not adopted, for AIAS 3.0's reason and the locked AIAS 4.0 text's (§4.6 there): Coverage has no second wave, so no candidate that contains it can be confirmed on re-measured data.
+
+MOD4 gives a rated zero and a NOT RATED part the same factor, 0.5, because 0.5 + 0.5 · 0/100 = 0.5. That is declared here so that nobody reads it as a finding.
+
+### 2.5 Missing data (E5)
+
+- **NOT RATED** is never imputed and never shown as zero. The row says "not rated" with the reason: fewer than six cited answers (c_b below 6), no own domain (no D_b), or no answer naming the brand.
+- **A rated zero is a value.** It shows as 0.0 and counts in every statistic.
+- In ADD4 a NOT RATED part drops out of the mean. In MOD4 it takes factor 0.5 (§2.4).
+- A statistic needs 30 units, 5 units in each category it uses and 3 categories (R5 of the locked AIAS 4.0 text); below that the value is printed, labelled "below the floor, descriptive", and the reading is UNDETERMINED.
+- Expected rated count: the archive shows 41 units rated at t₄ and 44 at t₅ on the two providers (v1.34 §1.5). The plan sets no minimum of its own, because v1.34's gate already needs 30 rated units for a PASS.
+
+### 2.6 Name and wording (E6)
+
+The part is called "Grounding" in prose, defined at first use as "the share of the sources an AI answer cites for a brand that sit on the brand's own website", and written G\*_cite in tables. It is never called G\*, which is v1.13's retrieved-set score and a different estimand (v1.34 §2.4). Wording rules W5 to W9 of the locked AIAS 4.0 text carry over: Grounding is a "released component", never "validated"; no unregistered statistic stands in a confirmatory sentence; sensitivities and descriptives never change a row of §4. First prominent mentions carry ™ after "Third System" and "AIAS", once per document.
+
+---
+
+## §3 The pre-calibration check and the calibration table
+
+### 3.1 What is carried, and what is computed here
+
+v1.34 already tests G\*_cite against the t₆ values of Presence (HG1, both conditions), Consistency (HG2, both conditions) and Coverage (HG4, downgrade only). Those results are carried as issued, printed beside this plan's rows, and never recomputed with other settings. A PASS needs HG1 and HG2 CONFIRMED and HG4 not FALSIFIED, so the within-wave pairs cannot be FALSIFIED in a PASS.
+
+### 3.2 The pre-calibration check (PCC): the clause of v1.16 §8
+
+v1.16 §8 and v1.34 §6 require, before any calibration that combines Grounding with another part, that part's ρ_w with the frozen Grounding values on the same units, read against the single-estimate bands. This plan computes it on the release profile, which is the pairing the calibration uses.
+
+| Leg | x | y | Notes |
+|---|---|---|---|
+| PCC1 | G\*_cite,t₆ (frozen) | P, AIAS 3.0 profile | cross-wave (t₆ and t₄ week) |
+| PCC2 | G\*_cite,t₆ (frozen) | C\*, AIAS 3.0 profile | cross-wave |
+| PCC3 | G\*_cite,t₆ (frozen) | Cov\*, AIAS 3.0 profile | cross-time, as HG4 is |
+
+Statistic: ρ_w of v1.13 (`rho_w`, `sep_leg`, imported by git blob `7ac062d998fb7f3c3c38d8138af7bab041b2ab58`, SHA-256 `fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641`): within-category average ranks centred on each category's mean rank, Pearson over the pooled centred ranks, categories with fewer than 5 units in the pair dropped. Units: pairwise complete. Bands (v1.10's single-estimate bands as v1.13 reads them): CONFIRMED |ρ_w| at most 0.30; FALSIFIED |ρ_w| of 0.50 or more with at least 30 units; MARGINAL between; UNDETERMINED below 30 units. No permutation draw, no bootstrap draw, no seed: the verdict reads the band and the floor only.
+
+**PCC rule.** If any of PCC1 to PCC3 is FALSIFIED, the PASS turns into FAIL for this plan and the FAIL row of §4 applies (v1.34 §6, "the next row applies"). Any other reading leaves the PASS in place, and every leg is printed with its label and n. A leg below the floor is UNDETERMINED and changes nothing.
+
+**Parity gates (before any PCC statistic; any failure refuses and is logged first).**
+
+- **PG1.** The frozen per-unit G\*_cite,t₆ values reproduce v1.34's Stage 1 rated count, its MQ5 reading and every unit's rated flag.
+- **PG2.** v1.34's HG1, HG2 and HG4 ρ_w values, recomputed from the frozen values and t₆'s comparators with the same functions, equal Stage 1's within 10⁻⁹ (the tolerance rule R1(b) of the locked AIAS 4.0 text).
+- **PG3.** AIAS 3.0's profile file equals its SHA-256; its Cov\* equals v1.12's `cov_star_N3` for the 51 rated units within 10⁻⁹ (as AIAS 3.0's MQ_Parity did); 112 keys join 1:1 with v1.13's `coder_key` map.
+
+### 3.3 The calibration table (declared; reported whatever it reads)
+
+Candidates ADD4 and MOD4 (§2.4). Constraints, from the locked AIAS 4.0 text §4.4, each on the release profile:
+
+- **K1_4 (separation).** |ρ_w(G\*_cite, P)|, |ρ_w(G\*_cite, C\*)| and |ρ_w(G\*_cite, Cov\*)| each at most 0.50 (these are PCC1 to PCC3; the value is read once; a leg with no value fails K1_4, and a leg below the floor is read at its value and printed with its label).
+- **K2_4 (adds information).** |ρ_w(A, P)| at most 0.95 over all 112 units, where A is the candidate's score.
+- **K3_4 (no windfall).** The mean of A over units with one or two N3 search-off recall mentions at t₄, minus its mean over units with none, is at most the same difference in P plus 5 points. Mention counts: column `t4_mentions_N3_S0` of v1.12's unit table at `949be61` (SHA-256 `06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0`).
+
+Outcome: **NO COMPOSITE** (no candidate meets all three), or **CANDIDATE COMPOSITE** (one or both do), each "not adopted". Fixed sentences (from the locked AIAS 4.0 text, W1):
+
+- NO COMPOSITE: "No combination of the four scores both adds information to Presence and keeps each part separate, so AIAS 4.0 reports four scores side by side."
+- CANDIDATE COMPOSITE: "One combined score ([candidate]) passed the calibration's constraints on one wave of answers; it is reported as a candidate and is not adopted until a wave that re-measures every part confirms it."
+
+Output fields name the candidate they describe (R3 of the locked text): `composite.selected` is null under NO COMPOSITE, and the smallest |ρ_w(A, P)| of the two candidates is printed as `composite.min_abs_rho_A_P` with its candidate named. No field is called `best`. With two candidates there is no selection rule and no tie order.
+
+### 3.4 Descriptives (no verdict, no class)
+
+D-J (decision 5): the joint statistic of the locked AIAS 4.0 text §5.2 (G\*_cite's centred ranks regressed on those of P, C\* and Cov\*, R²_adj and R_adj) on the units rated on all four, computed and printed with n, categories and the floor reading; no band is read and no class follows. D-S: S-COI, PCC and the calibration table without the brands of the declared relationships of §11, printed beside the primary. D-W: v1.34's within-wave legs as issued. D-P: P and C\* as re-measured at t₆ beside the released columns, with t₆'s labels.
+
+---
+
+## §4 What happens on every v1.34 outcome
+
+Read GR from v1.34's Stage 1 output (E1) and apply exactly one row. The row is chosen mechanically, before any chart or text, and written to the release record (§6). AIAS 4.0 is released on the first row only (§9, decision 1).
+
+### 4.1 The rows
+
+| GR (v1.34 §5) | This plan runs | Grounding | AIAS 4.0 | Where the record goes |
+|---|---|---|---|---|
+| **PASS** and PCC not FALSIFIED | §2 and §3 | admitted as the fourth component, as G\*_cite,t₆, with v1.34's labels | **released**: Presence, Consistency, Coverage and Grounding side by side; calibration table reported, not adopted | the AIAS 4.0 paper, report and website entry: the v1.34 verdicts, the PCC legs, the calibration table, the labels, the limits of §10 |
+| **PASS** and any PCC leg FALSIFIED | PCC (§3.2) only, then stops | closed as a separate part (v1.34 §6, FAIL row) | **no AIAS 4.0 release**; AIAS 3.0 stays the current version | t₆'s own paper (the re-measurement); v1.34's paper (the closure, naming the PCC leg that turned the PASS, with v1.34's PASS and every statistic) |
+| **MARGINAL** | nothing about Grounding | closed as a separate part; reported beside Presence; G\* and G\*_cite remain descriptions | **no AIAS 4.0 release**; AIAS 3.0 stays the current version | t₆'s own paper (the re-measurement); v1.34's paper (the v1.34 verdicts and labels, with the prominence of a pass, v1.16 §8 wording) |
+| **FAIL** | as MARGINAL | as MARGINAL | as MARGINAL | as MARGINAL |
+| **UNDETERMINED** | as MARGINAL | as MARGINAL (v1.34 §6: a floor shortfall at t₆ is a result) | as MARGINAL | as MARGINAL, with the cause (floor, MQ5 or empty provider slots) |
+| **NOT RUN** (t₆ never collected, or v1.34 never scored) | nothing | "not tested"; nothing closes (v1.34 §6) | **no AIAS 4.0 release**; nothing is released | t₆'s own paper if t₆ ran; v1.34's paper carries the NOT RUN record with its date, and the pre-registrant decides what follows for Grounding |
+
+If v1.34's Stage 1 file does not exist, the row is NOT RUN. If it exists and cannot be read (invalid JSON, no GR word among the five, or a hash that differs from the record), the scorer refuses (MQ_Gate) and writes nothing.
+
+### 4.2 What a non-release row publishes
+
+On every row but the first:
+
+1. **No AIAS 4.0 release.** No AIAS 4.0 paper, report, website entry or version number is produced from this plan. The name AIAS 4.0 is kept for the next part that passes its gate (§9, decision 1).
+2. **The t₆ re-measurement** of the released parts is reported in t₆'s own paper, as t₆'s scorer issues it and with its labels. This plan recomputes none of it.
+3. **The Grounding record** (the closure, or "not tested") goes in v1.34's paper. A closed Grounding is "reported beside Presence": G\*_cite and G\* are described as descriptions of Presence-adjacent behaviour, with no component status.
+4. **AIAS 3.0 stays the current version.** Its profile file and hash are unchanged, and nothing is recomputed. No calibration table is produced (the three-score calibration is AIAS 3.0's, as published).
+5. **The scorer's output** on these rows is the inputs record, the checks record, the row record and the release record, with `released` false and `where_recorded` naming the two papers. A PASS turned into FAIL also carries the PCC record. No profile and no table are written.
+
+### 4.3 Fixed sentences (locked before any outcome exists)
+
+- **Four-component headline (first row only).** "On the newest models, AI Availability is measured on four components, Presence, Consistency, Coverage and Grounding, reported side by side. Grounding is the share of the sources an AI answer cites for a brand that sit on the brand's own website. It passed a one-time test on a third wave of answers from two providers. It is a released component, and it isn't validated."
+- **Closure statement (v1.34's paper; PASS turned into FAIL, MARGINAL, FAIL, UNDETERMINED).** "Grounding was tested once on a third wave of answers and didn't pass. It is closed as a separate part and reported beside Presence. AIAS 3.0 stays the current version."
+- **Not-run statement (v1.34's paper).** "Grounding was not tested. AIAS 3.0 stays the current version."
+- **Labels.** Every Grounding sentence on the first row carries v1.34's labels ("model changed", "reduced panel", "P6 arm") where they apply, and the sentence "Grounding's first gate was MARGINAL and was completed on a redesigned score, tested once on a later wave, by a rule fixed in advance" (the W10 of the locked text, reworded for G\*_cite). The words "validated", "confirmed construct" and "predicts" never appear beside Grounding.
+- **Prominence.** A closed Grounding is published at the prominence of a pass inside v1.34's paper: same page, same figure size, same abstract line (v1.16 §8).
+
+---
+
+## §5 Parts held inactive
+
+- **Win rate and Accuracy** are INACTIVE candidate parts, by the pre-registrant's decision of Thu 2026-12-10, 12:05 am CT. This plan names no scale, no rating rule, no leg and no slot for either, computes nothing for either, and never reads a value of either. No pre-calibration check includes them (their legs are INACTIVE and carry no verdict, as v1.34 §4.4 says). If either becomes active, it needs its own gate and its own calibration pre-registration, and nothing here pre-empts it. Their release status is "candidate, inactive".
+- **Sentiment** has no locked score on t₆'s answers and is outside this plan, as it is outside the locked AIAS 4.0 text (§1.4 there).
+- **Ranking** is reported as part of Presence (v1.16 §8) and has no leg.
+
+---
+
+## §6 Release record
+
+### 6.1 Files
+
+All under `osf/aias_4_0_calibration/` on the release branch, written once each (a run refuses to overwrite). Paths use the repository's own folders.
+
+| File | Content | Written when |
+|---|---|---|
+| `outputs/aias_4_0_calibration_inputs.json` | every input read: ref, git blob, SHA-256, rows read; GR word and v1.34's Stage 1 commit | before any statistic |
+| `outputs/aias_4_0_calibration_checks.json` | MQ and PG records (§6.2) | before any statistic |
+| `outputs/aias_4_0_calibration_row.json` | the §4 row applied, with GR, labels, PCC status and where the record goes | after the PCC record |
+| `outputs/aias_4_0_calibration_profile.csv` | 112 rows; P, C\*, Cov\* (t₄ week), G\*_cite,t₆, c_b, o_b, rated flag and reason, t₆'s P and C\* as descriptive columns (first row only) | after the row |
+| `outputs/aias_4_0_calibration_pcc.json` | PCC1 to PCC3 (every PASS), before the row is chosen | after the checks |
+| `outputs/aias_4_0_calibration_table.json` | ADD4 and MOD4, K1_4 to K3_4, outcome, W1 sentence, D-J, D-S, D-W (first row only; D-P is in the profile) | after the profile |
+| `outputs/aias_4_0_release_record.json` | the row, `released`, the fixed sentence, where the record goes, every file above with SHA-256, the time and the commit | last |
+| `anchor/DEVIATIONS.md` | Entry 0 (ex ante), then dated entries | at the lock, then as needed |
+
+On the first row, the release paper, the Third System brand-format report and the website entry are built from `papers/aias_4_0/` and `reports/` under the programme's ship sequence (CLAUDE.md, step order and website update). The existing pre-build there reads G\*_t4 and the locked text's placeholders and must be retargeted (§14, O3, left open until release time). On every other row nothing is built from this plan: t₆'s paper and v1.34's paper carry the records of §4.2.
+
+### 6.2 Checks before release (each halts unless marked)
+
+| Id | Check |
+|---|---|
+| MQ_Lock | tag `aias-4-0-calibration-prereg-r1` on origin, anchor file, manifest unchanged; also the tags of v1.34 and t₆ named in the record |
+| MQ_Gate | GR read from v1.34's Stage 1 file at its commit, hash-checked; refuses any Grounding statistic unless GR is PASS; a missing file reads NOT RUN and an unreadable file refuses (§4.1) |
+| MQ_Inputs | every input read with `git show` at its commit; blob and SHA-256 logged and equal to the pins of §12 |
+| MQ_Join | 112 keys join 1:1 across AIAS 3.0's profile, v1.13's `coder_key` map and the frozen Grounding values |
+| PG1 to PG3 | §3.2 |
+| MQ_Blind | the lock tag's time precedes t₆'s first recorded call, and no output of this plan exists before the lock; otherwise the plan is labelled "registered after GR" (§8.2) and a DEVIATIONS entry records it (does not halt) |
+| MQ_Concurrent | no acquisition script or paid job is running (R4 of the locked text; does not alter anything) |
+| MQ_Row | the row applied equals the row the plan's table selects from GR and PCC (a test compares the two) |
+| MQ_Wording | the voice check (book voice v1.4) gives 0 HARD findings on every public text, outside quoted source text; the employer is named only in the conflict-of-interest declaration; no local path and no private name in any committed file |
+| MQ_Visual | page-by-page visual layout inspection of the rendered report before commit, tag or deposit (CLAUDE.md, pre-flight discipline) |
+| MQ_Version | AIAS 4.0 appears as a release only on the first row (§9, decision 1); every other row's record says "no AIAS 4.0 release" and "AIAS 3.0 stays the current version" |
+
+---
+
+## §7 Calibration checks computed now from archived data (SEEN)
+
+**What was run.** `prereg/seen_checks/seen_checks_aias_4_0_calibration.py` (SHA-256 `ad1ddb2b9bbf6593473b41128b30095051ddb00e291a9e460488cb4cd2704be7`) wrote `seen_checks_aias_4_0_calibration_out.json` (SHA-256 `7bed7f52ab95b4fdfa3fe559543099d9e18b75a8713eca3c44ff62c6d0ff46e6`; a second run reproduced it byte for byte). It makes no model call, no network call and no random draw (no permutation, no bootstrap, so no seed). Inputs, each pinned and hash-checked by the script before use: v1.13's scorer (blob `7ac062d9…`, SHA-256 `fee2e553…8641`, for `rho_w` and `sep_leg`); AIAS 3.0's profile at `9b1bd3b4`; v1.34's Stage 0 rehearsal file at `96c8d040` (per-unit G\*_cite at t₅ on the two providers; SHA-256 `6ff56755…4832`); v1.13's `brand_domains_v1_13.csv` (blob `1143a404…`, for the unit keys).
+
+**Declared seen.** These values were computed before this text was fixed. They come from t₅, the wave that v1.34 has already seen (v1.34 §1.5 declares the same data seen), and no rule in §2 to §6 was set or changed because of them. They are descriptive and never enter a row of §4.
+
+| Check | Result (t₅ values on two providers; profile scores from the t₄ week) |
+|---|---|
+| D1 Units rated on G\*_cite,t₅ | 44 of 112 (v0.19 9, v0.20 9, v0.21 11, v0.22 5, v0.23 10). Reproduces v1.34 §1.5's 44. |
+| D1 Share of rated units at zero | 0.636 (28 of 44), the figure of v1.34's MQ5 (limit 0.80) |
+| D1 Spread of G\*_cite,t₅ among rated units | min 0.0, quartiles 0.0 / 0.0 / 7.2, max 28.6, mean 5.0, SD 7.9; c_b among rated: min 6, median 13.5, max 32 |
+| D2 Spread of the released scores, same units | P (n 112): mean 51.0, SD 19.0. C\* (n 70): mean 91.7, SD 9.3. Cov\* (n 51): mean 23.0, SD 8.7, max 50. |
+| D3 ρ_w, G\*_cite,t₅ against P (AIAS 3.0) | 0.151 on 44 units in 5 categories (band reading: CONFIRMED) |
+| D3 ρ_w against C\* | 0.088 on 43 units (CONFIRMED) |
+| D3 ρ_w against Cov\* | −0.389 on 30 units in 4 categories (v0.22 dropped, 4 units; MARGINAL). Reproduces v1.34 §1.5's HG4-type value, −0.389 on 30. |
+| D4 Units rated on all four scores | 34 (v0.19 9, v0.20 6, v0.21 8, v0.22 4, v0.23 7); 30 after v0.22 drops under the 5-unit rule; the 30-unit floor is met by exactly that margin |
+
+**What the plan takes from these, and what it doesn't.**
+
+- The structure of E4 (side by side, no weight, composite reported and not adopted) was fixed from the precedent of AIAS 2.0 and 3.0 and the locked AIAS 4.0 text before D2 was computed. D2 shows why a mean of raw 0 to 100 scores would barely move with Grounding (its SD is 7.9 against 19.0 for Presence), which is a reason the calibration table is a report and not a release rule. It changes no choice.
+- D4 shows the four-score overlap sitting at the floor, so the joint statistic (D-J) is a descriptive here and not a test with bands. That was the plan's choice before D4 was computed, and the pre-registrant confirmed it (§9, decision 5).
+- D3 shows the Coverage leg is the one nearest a band edge, at the floor in n. At t₆ it can read UNDETERMINED or MARGINAL, and neither moves a PASS. Only FALSIFIED does (§3.2).
+- No t₄ per-unit G\*_cite exists in the archive in a file (v1.34's L3 output holds aggregates); the t₄ values were not recomputed here.
+
+---
+
+## §8 Order of events, lock order and the lock-after-GR fallback
+
+### 8.1 Lock order
+
+1. **t₆ locks first** (its own revision, with its filled §9.1 values, 24 hours after the filled text reaches the pre-registrant unless he holds; tag `v0.47-prereg-rN` on `v0.47`, the number provisional). v1.34 and this plan pin t₆'s locked text and tag.
+2. **v1.34 locks second** (tag `v1.34-prereg-r1`; target the week of Mon 2027-01-11). t₆'s availability record of 2027-02-11 carries v1.34's tag, and t₆'s acquisition script refuses without it (t₆ r3 §1.2 item 6).
+3. **This plan locks third** (tag `aias-4-0-calibration-prereg-r1`; target the week of Mon 2027-01-18 (§9, decision 8), after v1.34's tag exists, because §12 pins v1.34's tag, its config and its Stage 1 file name).
+
+All three before Fri 2027-02-12 06:00 UTC (= midnight at the end of Thu 2027-02-11, CT; t₆'s earliest first call). The lock steps of this plan start no later than Thu 2027-02-11, 6 pm CT. Each lock needs the pre-registrant's explicit go and no open item, and none locks by the passing of time.
+
+### 8.2 If this plan cannot lock by 2027-02-11, 6 pm CT (the fallback; decided 2026-12-12, 8:38 am CT)
+
+v1.34 runs as locked and GR stays unchanged. This plan then locks after GR is known and says so in its header ("registered after GR; blind to its own outcome, not blind to GR"). The consequences, fixed now:
+
+- GR is an input to this plan, so the plan was never blind to it. What stays blind is every output of §2 and §3: the profile with Grounding, the PCC legs, the calibration table. None may exist before the lock (MQ_Blind).
+- If GR is not PASS when the lock happens, only §4 and §5 to §6 matter, and the lock is a record: no release follows and no Grounding statistic is computed.
+- The rules of §2 and §3 are the ones in this text, locked unchanged. The fallback allows a lock after GR and forbids changing a rule because GR is known. If a rule changes, the plan says so in a DEVIATIONS entry with its reason and does not use "pre-registered" for that rule.
+
+### 8.3 After the lock
+
+| Step | What | Date (planning figures; the first two are fixed by t₆) |
+|---|---|---|
+| 1 | t₆ availability record, including v1.34's tag | Thu 2027-02-11 |
+| 2 | t₆ first call not before; window closes | Fri 2027-02-12 06:00 UTC; Mon 2027-02-15 05:59:59 UTC |
+| 3 | t₆ acquisition-locked tag, coding, scoring | after the window |
+| 4 | v1.34 Stage 1 (GR issued) | after t₆'s scored commit is on origin |
+| 5 | this plan's single run (checks, row, profile, PCC, table) | right after GR, one run per file |
+| 6 | on the first row only: release paper, report, website entry, deposit | after the run and the visual pre-flight; no date fixed (§9, decision 9) |
+
+OSF project `ec6wh` turns read-only on 2027-02-19; outputs written after that go to the programme's Zenodo route (v1.34 §14; **[VERIFY AT LOCK]** the live registration once, as v1.34 does).
+
+---
+
+## §9 Decisions of the pre-registrant
+
+The nine choices of r0 were put to the pre-registrant, who decided them on Sat 2026-12-12, 14:20 CT ("Ok"). Each is recorded below as decided, with its date and time, and in `anchor/pablo_decision_aias_4_0_calibration.json` (same format as v1.34's `pablo_decision_grounding_redesign.json`).
+
+Decisions already taken and carried: the one-redesign rule and the consequence clause (2026-12-10, 12:03 am CT); Win rate and Accuracy INACTIVE (2026-12-10, 12:05 am CT); lock after GR if this plan can't lock by 2027-02-11 (2026-12-12, 8:38 am CT); Google's grounded answers not analysed (v1.34 D2); no automatic lock (v0.64 §11 item 3).
+
+**Decisions of 2026-12-12, 14:20 CT.**
+
+1. **Name and release (decision 1, 2026-12-12, 14:20 CT).** Keep the AIAS 4.0 name for the next part that passes its gate. On any outcome other than PASS (including a PASS turned into FAIL by a FALSIFIED pre-calibration leg) there is no AIAS 4.0 release: the t₆ re-measurement is reported in t₆'s own paper, the Grounding closure or "not tested" record goes in v1.34's paper, and AIAS 3.0 stays the current version. (§1.4, §4.)
+2. **Profile (decision 2, 2026-12-12, 14:20 CT).** AIAS 3.0's released P, C\* and Cov\* plus G\*_cite,t₆, with t₆'s re-measured P and C\* as descriptive columns. (§2.3.)
+3. **Combination (decision 3, 2026-12-12, 14:20 CT).** ADD4 and MOD4 are computed and reported; neither is adopted. (§2.4, §3.3.)
+4. **Scale display (decision 4, 2026-12-12, 14:20 CT).** Raw values only: 0 to 100 as computed, with no percentile column. (§2.2.)
+5. **Joint statistic (decision 5, 2026-12-12, 14:20 CT).** R_adj is a descriptive, with no bands. (§3.4.)
+6. **NOT RUN (decision 6, 2026-12-12, 14:20 CT).** Nothing is released; Grounding is "not tested". (§4.1.)
+7. **Predictive leg (decision 7, 2026-12-12, 14:20 CT).** No predictive leg for Grounding. (§1.1.)
+8. **Lock timing (decision 8, 2026-12-12, 14:20 CT).** Lock target the week of 2027-01-18, before 2027-02-12; the fallback of 2026-12-12, 8:38 am stands (§8.2).
+9. **Release date (decision 9, 2026-12-12, 14:20 CT).** No release date is fixed. (§8.3.)
+
+**[VERIFY AT LOCK] slots (kept to the minimum).** (a) t₆'s locked tag, text and record fields, against §1.3; (b) v1.34's locked tag, config, Stage 1 file name, per-unit file name and columns, and the keys of its Stage 1 legs, against §2.1 and §14 O1; (c) the deposit route and live registration (§8.3); (d) the AI-use statement, byte for byte against v1.22 Paper B's final (§11). Vendor terms are carried by v1.34's lock-day record and are not repeated here.
+
+---
+
+## §10 Limitations
+
+1. **Two waves in one profile.** Three scores are from the t₄ week and Grounding from t₆, three months and a changed Google slot later. Every pairing is cross-wave, and Coverage is cross-time in any design.
+2. **Two providers.** G\*_cite rests on the Anthropic and OpenAI models. A model-specific citing habit moves it more than it moved the three-provider G\*. Google's grounded answers are not analysed (v1.34 §3.3).
+3. **A thin score.** At t₅, 64% of rated units sat at zero, the rated maximum was 28.6, and 44 of 112 units were rated (§7). The profile shows many "not rated" and many zeros, and the report says so beside the figure.
+4. **Small overlap.** The four-score overlap sat at the 30-unit floor at t₅ (§7). The joint statistic is a descriptive and the PCC legs may read UNDETERMINED.
+5. **No behavioural validity.** A PASS makes G\*_cite eligible. It doesn't establish validity against an outcome (v1.34 §13 item 7).
+6. **The calibration is a report.** Coverage has no second wave, so no composite is adopted, and the table is read as a description of one wave.
+7. **Chosen after seeing data.** v1.34's redesign was chosen after t₄ and t₅ were seen (v1.34 §13 item 9). This plan's own rules were written before t₆ and after §7's t₅ values were computed; §7 says what it did and didn't take from them.
+8. **Search tools and vendor terms change.** The vendor-terms record is v1.34's, taken at its lock.
+9. **Bands without p-values.** The PCC reads effect-size bands and floors only. A leg near a band edge at about 30 units is a noisy reading, and the report prints n beside it.
+
+---
+
+## §11 Declarations
+
+**Conflict of interest.** The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This plan selects no brands and makes no collection. It reads the registries fixed in v0.19 to v0.23, and each carries its source-phase conflict-of-interest handling forward unchanged (source records: v0.22 Declarations and v0.22 DEVIATIONS Entry 0, Part B; v0.19 pre-registration §2.3 and Declaration, and v0.19 DEVIATIONS Entry 1; v0.64 §9, which this paragraph conforms to). In the automotive registry, Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands: Harman International (audio systems), Samsung SDI (battery cells) and Samsung Display (infotainment). They were characterized in the source phase as non-competitive, with no brand-level overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). Two supply ties of the same kind found since, with Tesla (Samsung Electronics semiconductor contract, 2025) and Hyundai (Samsung SDI battery supply agreement, 2023), are likewise non-competitive, with no brand-level overlap, and impose no restriction on registry composition (v0.46 DEVIATIONS Entry 0). In the audiophile-headphones registry, AKG was substituted with Denon before the v0.19 pre-registration lock, because AKG's parent, Harman International, has been a Samsung subsidiary since 2016. Correction (November 10, 2026): Denon, which replaced AKG, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo, so the v0.19 registry includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Samsung's affiliate Cheil Worldwide, or its agency Iris, has done agency work for five registry brands: Chevrolet, BMW, Bentley, Jack Daniel's and Eucerin (v0.62 DEVIATIONS Entry 0, Part F). All of these brands stay in every analysis as locked, and the sensitivity D-S (§3.4) reports the profile, the PCC and the calibration table without Denon and the five agency brands. The relationships of the author's employer with the developers of the models in the panel (Google, OpenAI and Anthropic) are those recorded in v0.64 §9 with its sources, carried unchanged; the author has no role in any of them. Acquisition, coding and scoring are automated against locked registries, and this plan is locked and deposited before any t₆ answer exists. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
+
+**Financial interests.** A Third System company is planned, and it would offer paid brand diagnostics based on the AIAS measure. A PASS adds a part to the measure that company would sell, and the author declares that interest. The consequence clause (v1.34 §6) and this plan's rules were fixed before t₆'s answers exist for that reason.
+
+**Funding.** Self-funded.
+
+**Ethics.** Not applicable; no human subjects. This plan makes no model call, collects no data and contacts no seller, brand or person.
+
+**Vendor terms.** The Gemini API Additional Terms, section "Grounding with Google Search" (effective 2026-03-23), are the reason Google's grounded answers are not analysed in v1.34, so they are not analysed here. The terms of the Anthropic and OpenAI search tools are recorded at v1.34's lock (`osf/methodology/v1_34/prereg/vendor_terms_v1_34.txt`, a lock condition of that study). This plan fetches no vendor page.
+
+**Use of AI tools.** *[Carried verbatim from v1.22 Paper B final at lock; the lock-day check compares the text byte for byte.]* **[VERIFY AT LOCK]** During the preparation of this work the author used AI tools (Anthropic's Claude) to assist with study design, analysis and writing. The author reviewed and edited all content and takes full responsibility for it.
+
+---
+
+## §12 Lock procedure and files
+
+The lock follows v0.64-prereg-r3 §10 and v1.34 §14. It starts only on the pre-registrant's explicit go with no open item. No clause locks the plan by the passing of time.
+
+**Files that must exist and be committed before the tag.**
+
+1. This file at its final revision, with the header changed from "r1 DRAFT" to the locked revision.
+2. `scripts/score_aias_4_0_calibration.py` (the single scorer), `scripts/config_aias_4_0_calibration.py` (every threshold, pin, file name, label and fixed sentence in one place, no logic), `scripts/world_aias_4_0_calibration.py` and `scripts/dryrun_aias_4_0_calibration.py` (synthetic worlds and the dry run), `scripts/dependencies_aias_4_0_calibration.txt` and `scripts/tests/test_aias_4_0_calibration.py`. All are built at r1. At r1 the tests number 30 and all pass. They include the reproduction of §7's seen checks (to four decimals, and to 1e-9 against the committed seen output), the routing table over all five GR words with the PASS turned into FAIL case and the refusals, the ADD4, MOD4 and R_adj arithmetic, the pins, the manifest checks and the dry run. The scorer imports no random generator and draws nothing.
+3. A dry run on eight synthetic worlds, each with its expected row written before the run (`EXPECTED` in `dryrun_aias_4_0_calibration.py`): PASS (released, seven files); PASS turned into FAIL by PCC1 (no release, five files); MARGINAL, FAIL, UNDETERMINED, and NOT RUN with no Stage 1 file (no release, four files each); an unreadable Stage 1 file (refused, no file); and a per-unit file whose rated count differs from Stage 1's by one (refused at PG1, inputs and checks records only). At r1 all eight match, and the record is `prereg/dry_run/dryrun_aias_4_0_calibration.json`. The unit keys in the worlds come from AIAS 3.0's released profile; every Grounding value, t₆ value and Stage 1 value is synthetic. A test checks that the row the scorer applies equals the row the text selects (MQ_Row). The worlds are re-run on v1.34's real per-unit schema at lock (§14, O1).
+4. `prereg/seen_checks/` (script and output of §7, present at r0) and `anchor/DEVIATIONS.md` Entry 0.
+5. A pins record listing, for every input, its ref, git blob and SHA-256 (below).
+6. `scripts/lock_manifest_aias_4_0_calibration.py` and `scripts/write_anchor_aias_4_0_calibration.py` (modelled on v1.34's and v0.64's; built at r1), with `--check` and a check of the upload folder: no design notes, no vendor-page copies, no held-study name, no local user-folder path, no key-like string.
+7. `anchor/pablo_decision_aias_4_0_calibration.json` with the dated decisions of §9 (present at r1 with `go` false; the lock-day go is added at the lock).
+8. `prereg/LOCK_MANIFEST_aias_4_0_calibration.sha256` listing every file above with its SHA-256.
+
+**Pins (hashed in the manifest as frozen inputs).**
+
+| Input | Ref | Pin |
+|---|---|---|
+| v1.13 scorer | blob `7ac062d998fb7f3c3c38d8138af7bab041b2ab58` | SHA-256 `fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641` |
+| v1.13 `brand_domains_v1_13.csv` | blob `1143a404b00861a215ae848a164d3066658ceccc` | SHA-256 `38198fdfa92ccff58dbba3fcc2e06930310a8df55d5933c9ca6d77646f9a855a` |
+| AIAS 3.0 profile | tag `aias-3-0-data-locked`, commit `9b1bd3b4c15374bfb5fa7e6cd07260197aa857e2` | SHA-256 `4dfbc915a229ef3a43313577dd111999c28252385d8db50e2f849e09d7fb77af` |
+| v1.12 unit table | commit `949be61` | SHA-256 `06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0` |
+| v1.34 pre-registration, config, scorer, Stage 1 output | tag `v1.34-prereg-r1` and Stage 1 commit **[VERIFY AT LOCK]** | blobs and hashes from v1.34's lock manifest |
+| t₆ pre-registration and scored commit | tag `v0.47-prereg-rN` **[VERIFY AT LOCK]** | blobs and hashes from t₆'s lock manifest |
+
+**Order.** Pins checked; scorer, tests and dry run passed; manifest built; deposit uploaded and checked against the manifest, file by file; anchor written; commit; tag `aias-4-0-calibration-prereg-r1`; push of branch and tag. Deposit route: OSF `ec6wh` until it turns read-only on 2027-02-19 (v1.34 §14), the registration confirmed on the day. No model call runs at any step.
+
+## §13 Deviations
+
+After the lock, a change to any rule, band, floor, pin or clause needs a new revision of this file and a new explicit go. A change made after t₆'s first call is a deviation recorded in `anchor/DEVIATIONS.md` with its date, its reason and its effect on each row. Nothing is restarted by the passing of time, and a deviation never changes a result already computed. A published correction gets a corrections-log row the same day (as the locked AIAS 4.0 text, §14).
+
+## §14 Open items and conflicts
+
+**Open items.**
+
+- **O1. Per-unit values from v1.34.** v1.34's lane is adding a Stage 1 per-unit output. At the r1 fetch, `origin/grounding-redesign-prereg` was still at `96c8d040`, whose Stage 1 code (`run_stage1`) writes verdicts, legs, MQ records and sensitivities and no per-unit t₆ values, so no file name or column list could be read. The scorer therefore expects this schema, kept in `config_aias_4_0_calibration.py` (`V134_UNIT_FILE`, `V134_UNIT_COLUMNS`) and **[VERIFY AT LOCK]** against v1.34's r3 and locked config: file `osf/methodology/v1_34/stage1/g_star_cite_t6_v1_34.csv`, columns `substrate`, `brand_id`, `c_b`, `o_b`, `G_star_cite`, `rated`, `P_S0_t6`, `P_S1_t6`, `C_star_S0_t6`, `C_star_S1_t6`. Unit keys are read in v1.34's form (`v20`, `A.1`, mapped through v1.13's `brand_domains_v1_13.csv`) or in the profile's form (`v0.20`, `coder_key`). PG2 also assumes that Stage 1's `results` holds `rated_t6` and `HG1`, `HG2` with `legs` (S1 leg first, then S0 leg, each with `rho_w`), and optionally `HG4`; the reading of `GR` accepts a string or a dict. If any of this differs at the lock, the config and the reader are edited in one revision, and the dry run is re-run on the real schema before the lock. The scorer refuses on a missing column rather than guess.
+- **O2. Scorer, tests, dry run and manifest tools.** Closed at r1 (§12 items 2, 3 and 6).
+- **O3. The release pre-build** in `papers/aias_4_0/` reads G\*_t4 and the locked text's keys. It must be retargeted to this plan's outputs, and its draft-source guard re-pointed at this tag. Left open until release time, and needed only on the first row of §4.1. Nothing under `papers/aias_4_0/` is touched here.
+- **O4. t₆'s dependents table** (t₆ r3 §1.1) names the locked AIAS 4.0 and not this plan. That is harmless, because t₆'s gate requires only v1.34's tag, but t₆'s revision that locks should list this plan so that nobody reads it as missing.
+- **O5, O6, O7.** Closed by decisions 1, 7 and 9 (§9): the release name, no predictive leg, no release date.
+
+**Conflicts and tensions with other records.**
+
+1. **The numbering rule.** Resolved by decision 1 (§9): the name AIAS 4.0 is kept for the next part that passes its gate, and no non-PASS outcome releases an AIAS 4.0. Logged in the change log (§16).
+2. **The locked AIAS 4.0 text.** It reads G\*_t4 on three providers in one week, and its calibration selects by a t₅ retest that includes Coverage held fixed. This plan reads G\*_cite,t₆ on two providers across waves and has no selection step. The locked text stays unrun and unchanged; the two never run together.
+3. **v1.34's Stage 1 output** lacks per-unit values until v1.34's r3 (O1).
+4. **t₆ r3.** Search-on comparators at t₆ come from two models, and t₆ collects no Coverage; both are consistent with this plan, which carries v1.34's legs as issued and treats Coverage as cross-time.
+5. **Storage.** OSF `ec6wh` turns read-only on 2027-02-19, so every output written after that day uses the Zenodo route (§8.3).
+
+---
+
+## §15 What was read (repository records only; refs at the time of reading)
+
+v1.34 pre-registration at `96c8d040` (branch `grounding-redesign-prereg`, tip at 12:17 CT on 2026-12-12; whole file, with §1.5, §3.6, §4.4, §5, §6, §9, §14 and §16 read for this plan), its decision record and its scorer's Stage 0 and Stage 1 code; t₆'s pre-registration r3 at `c62d5292` (branch `t6-prep-r2`; header, §1.1, §1.2, §2.1, §4.2, §4.5, §8) and r2 at `d4aca911`; the locked AIAS 4.0 pre-registration (tag `aias-4-0-prereg-r1`, commit `fffb9f86`; read at `c7322d9c`, whole file) and its DEVIATIONS Entries 0 to 2; AIAS 3.0's profile and calibration output at `aias-3-0-data-locked`; v1.16 §8 at `v1.16-prereg-r1` (`5afa7d6c`); v0.64 at `v0.64-prereg-r3` (`c5583f1b`, whole file); the programme constitution (`program-docs:CLAUDE.md`, "Version-numbering discipline", build and lock rules) and the roadmap's "Release names" note. For r1 also: v1.34's `config_v1_34.py`, `lock_manifest_v1_34.py` and `write_anchor_v1_34.py` and its Stage 1 code at the same commit (as models for the config, the lock tools and the reader), and a re-fetch of v1.34's branch (tip still `96c8d040`, no r3). No t₆ answer exists and none was read. No model was called, nothing was spent, and nothing was tagged, deposited or published.
+
+## §16 Change log
+
+- **r0** (2026-12-12, lane W54; branch `aias-4-0-calibration-prereg`). First draft. Seen checks of §7 added with their script and output. Kept unedited in this folder for lineage.
+- **r1** (2026-12-12, lane W54; same branch). The pre-registrant decided the nine choices of r0 at 14:20 CT on 2026-12-12 (§9, `anchor/pablo_decision_aias_4_0_calibration.json`). Changes: (1) Conflict 1, the numbering rule against a three-component AIAS 4.0, is resolved: the name AIAS 4.0 is kept for the next part that passes its gate, and every outcome but PASS (a PASS turned into FAIL included) is "no AIAS 4.0 release", with the t₆ re-measurement in t₆'s paper, the Grounding record in v1.34's paper and AIAS 3.0 current. §0, §1.4, §4 (rows, §4.2, §4.3), §6, §8, §9, §12 and §14 rewritten for this, and r0's three-component release removed. (2) A correction: r0 described the three-component release as following an instruction given for the draft. That instruction came from the control chat to the drafting lane, and the pre-registrant had not decided it. Every such attribution is removed. (3) The Stage 1 path of §2.1 is corrected to `osf/methodology/v1_34/stage1/stage1_v1_34.json` (from v1.34's config). (4) The order of outputs of §6.1 changes so that the PCC record precedes the row (the row depends on it), and a Stage 1 file that exists but cannot be read now refuses, where r0 read it as NOT RUN (a missing file still reads NOT RUN). (5) K1_4 gets one sentence on a leg with no value. (6) Built: config, scorer, world builder, dry run, tests (30, all pass), lock manifest tool with `--check` and `--check-upload`, anchor writer, dependencies file, decision record. (7) O1 restated with the expected per-unit schema and a lock-day check; O2, O5, O6 and O7 closed; O3 left open for release time. No locked file is changed.
+
+**Reference.** None cited beyond the programme's own records.

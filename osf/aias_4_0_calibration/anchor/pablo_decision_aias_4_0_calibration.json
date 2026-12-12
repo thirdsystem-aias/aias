@@ -1,0 +1,97 @@
+{
+  "go": false,
+  "go_note": "No lock go has been given. The lock needs the pre-registrant's explicit go with no open item (pre-registration section 12); this record then gains a dated lock-day entry.",
+  "decisions": [
+    {
+      "date": "2026-12-10",
+      "time": "12:03 am CT",
+      "decision": "One Grounding redesign, tested once on t6. A PASS makes G*_cite eligible for AIAS 4.0; anything else closes Grounding.",
+      "rule": "v1.34 section 6",
+      "recorded": "carried from v1.34's decision record"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "12:05 am CT",
+      "decision": "Win rate and Accuracy are INACTIVE candidate parts.",
+      "rule": "pre-registration section 5",
+      "recorded": "carried"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "8:38 am CT",
+      "decision": "If this plan cannot lock by 2027-02-11, it locks after GR is known and says so; GR stays unchanged.",
+      "rule": "pre-registration section 8.2",
+      "recorded": "carried"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 1. Keep the AIAS 4.0 name for the next part that passes its gate. On any outcome other than PASS (including a PASS turned into FAIL by a FALSIFIED pre-calibration leg) there is no AIAS 4.0 release: the t6 re-measurement is reported in t6's own paper, the Grounding closure or 'not tested' record goes in v1.34's paper, and AIAS 3.0 stays the current version.",
+      "rule": "pre-registration sections 1.4, 4.1, 4.2",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT (reply 'Ok')"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 2. Profile: AIAS 3.0's released P, C* and Cov* plus G*_cite,t6, with t6's re-measured P and C* as descriptive columns.",
+      "rule": "pre-registration section 2.3",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 3. ADD4 and MOD4 are computed and reported; neither is adopted.",
+      "rule": "pre-registration sections 2.4, 3.3",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 4. Raw values only (0 to 100 as computed; no percentile column).",
+      "rule": "pre-registration section 2.2",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 5. The joint statistic R_adj is descriptive, with no bands.",
+      "rule": "pre-registration section 3.4",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 6. NOT RUN: nothing is released; Grounding is 'not tested'.",
+      "rule": "pre-registration section 4.1",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 7. No predictive leg for Grounding.",
+      "rule": "pre-registration section 1.1 (not in scope)",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 8. Lock target the week of 2027-01-18, before 2027-02-12; the fallback of 2026-12-12, 8:38 am CT stands.",
+      "rule": "pre-registration sections 8.1, 8.2",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:20 CT",
+      "decision": "Decision 9. No release date is fixed.",
+      "rule": "pre-registration section 8.3",
+      "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    }
+  ],
+  "consequence": {
+    "PASS and no PCC leg FALSIFIED": "AIAS 4.0 is released with four components side by side; the calibration table is reported and nothing in it is adopted.",
+    "PASS and a PCC leg FALSIFIED": "No AIAS 4.0 release; Grounding closed as a separate part; AIAS 3.0 stays the current version.",
+    "MARGINAL, FAIL or UNDETERMINED": "No AIAS 4.0 release; Grounding closed as a separate part, reported beside Presence; AIAS 3.0 stays the current version.",
+    "NOT RUN": "No AIAS 4.0 release; Grounding 'not tested'; nothing closes; AIAS 3.0 stays the current version."
+  },
+  "consequence_source": "osf/aias_4_0_calibration/prereg/PRE_REGISTRATION_aias_4_0_calibration_r1.md section 4.1"
+}

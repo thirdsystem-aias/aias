@@ -1,0 +1,186 @@
+{
+ "all_match": true,
+ "label": "dry run on synthetic worlds; no model call, no spend",
+ "worlds": {
+  "fail": {
+   "expected": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "FAIL"
+   },
+   "match": true,
+   "observed": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "FAIL"
+   }
+  },
+  "marginal": {
+   "expected": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "MARGINAL"
+   },
+   "match": true,
+   "observed": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "MARGINAL"
+   }
+  },
+  "not_run": {
+   "expected": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "NOT_RUN"
+   },
+   "match": true,
+   "observed": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "NOT_RUN"
+   }
+  },
+  "parity_fail": {
+   "expected": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json"
+    ],
+    "released": false,
+    "row": "REFUSED"
+   },
+   "match": true,
+   "observed": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json"
+    ],
+    "reason": "a parity gate failed; the checks record is written and nothing else",
+    "released": false,
+    "row": "REFUSED"
+   }
+  },
+  "pass": {
+   "expected": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_pcc.json",
+     "aias_4_0_calibration_profile.csv",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_calibration_table.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": true,
+    "row": "PASS"
+   },
+   "match": true,
+   "observed": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_pcc.json",
+     "aias_4_0_calibration_profile.csv",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_calibration_table.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": true,
+    "row": "PASS"
+   }
+  },
+  "pass_pcc_falsified": {
+   "expected": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_pcc.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "PASS_PCC_FALSIFIED"
+   },
+   "match": true,
+   "observed": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_pcc.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "PASS_PCC_FALSIFIED"
+   }
+  },
+  "undetermined": {
+   "expected": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "UNDETERMINED"
+   },
+   "match": true,
+   "observed": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "UNDETERMINED"
+   }
+  },
+  "unreadable_stage1": {
+   "expected": {
+    "files": [],
+    "released": false,
+    "row": "REFUSED"
+   },
+   "match": true,
+   "observed": {
+    "files": [],
+    "reason": "v1.34 Stage 1 file is unreadable",
+    "released": false,
+    "row": "REFUSED"
+   }
+  }
+ }
+}

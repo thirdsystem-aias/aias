@@ -1,0 +1,92 @@
+"""config_aias_4_0_calibration.py
+
+AIAS(TM) 4.0 calibration pre-registration (r1): every threshold, pin, file name and label of the text in one place.
+No logic here. Edited only by a new revision of the pre-registration.
+"""
+PREREG_TAG = "aias-4-0-calibration-prereg-r1"
+BRANCH = "aias-4-0-calibration-prereg"
+PHASE_DIR = "osf/aias_4_0_calibration"
+PREREG_DIR = f"{PHASE_DIR}/prereg"
+SCRIPTS_DIR = f"{PHASE_DIR}/scripts"
+ANCHOR_DIR = f"{PHASE_DIR}/anchor"
+OUTPUT_DIR = f"{PHASE_DIR}/outputs"
+DRYRUN_DIR = f"{PREREG_DIR}/dry_run"
+MANIFEST = f"{PREREG_DIR}/LOCK_MANIFEST_aias_4_0_calibration.sha256"
+DEPENDENCIES_FILE = f"{SCRIPTS_DIR}/dependencies_aias_4_0_calibration.txt"
+ANCHOR = f"{ANCHOR_DIR}/anchor_aias_4_0_calibration.json"
+DECISION_FILE = f"{ANCHOR_DIR}/pablo_decision_aias_4_0_calibration.json"
+FORBIDDEN_NAME = "DESIGN" + "_NOTES.md"
+
+# ---- pins of archived inputs (read with git, hash-checked) ----
+V113_BLOB = "7ac062d998fb7f3c3c38d8138af7bab041b2ab58"
+V113_SHA = "fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641"
+DOMAINS_BLOB = "1143a404b00861a215ae848a164d3066658ceccc"
+DOMAINS_SHA = "38198fdfa92ccff58dbba3fcc2e06930310a8df55d5933c9ca6d77646f9a855a"
+PROFILE_REF = "9b1bd3b4c15374bfb5fa7e6cd07260197aa857e2"   # commit of tag aias-3-0-data-locked
+PROFILE_PATH = "osf/aias_3_0/outputs/aias_3_0_profile.csv"
+PROFILE_SHA = "4dfbc915a229ef3a43313577dd111999c28252385d8db50e2f849e09d7fb77af"
+V112_REF = "949be61"
+V112_PATH = "osf/methodology/v1_12/v112_unit_table.csv"
+V112_SHA = "06b7875042ee5f5c17676cab604a9d58ffd1a15102f1edc5d5f075bfd16e97b0"
+STAGE0_REF = "96c8d040"
+STAGE0_PATH = "osf/methodology/v1_34/prereg/stage0_rehearsal/stage0_t5_gcite_v1_34.json"
+STAGE0_SHA = "6ff567525fc66f22bc408236864014c9f6de48626f1de94efe823ab763754832"
+
+PINNED_BLOBS = {
+    "v1.13 scorer": V113_BLOB,
+    "v1.13 brand_domains": DOMAINS_BLOB,
+}
+# (ref, path) read from git and hashed into the manifest header
+FROZEN_INPUTS = (
+    (PROFILE_REF, PROFILE_PATH),
+    (V112_REF, V112_PATH),
+    (STAGE0_REF, STAGE0_PATH),
+)
+
+# ---- v1.34 Stage 1 outputs (VERIFY AT LOCK: file names come from v1.34's locked config) ----
+V134_STAGE1_PATH = "osf/methodology/v1_34/stage1/stage1_v1_34.json"
+V134_UNIT_FILE = "osf/methodology/v1_34/stage1/g_star_cite_t6_v1_34.csv"          # VERIFY AT LOCK (open item O1)
+V134_UNIT_COLUMNS = ("substrate", "brand_id", "c_b", "o_b", "G_star_cite", "rated",
+                     "P_S0_t6", "P_S1_t6", "C_star_S0_t6", "C_star_S1_t6")          # VERIFY AT LOCK (open item O1)
+V134_PREREG_TAG = "v1.34-prereg-r1"
+
+# ---- statistics ----
+SUBSTRATE_NAMES = {"v19": "v0.19", "v20": "v0.20", "v21": "v0.21", "v22": "v0.22", "v23": "v0.23"}
+UNITS_TOTAL = 112
+MIN_C_B = 6
+BAND_CONFIRMED = 0.30
+BAND_FALSIFIED = 0.50
+UNIT_FLOOR = 30
+UNITS_PER_CATEGORY_FLOOR = 5
+CATEGORY_FLOOR = 3
+K1_MAX = 0.50
+K2_MAX = 0.95
+K3_MARGIN = 5.0
+FACTOR_NOT_RATED = 0.5
+PARITY_TOL = 1e-9
+RECOMPUTE_TOL = 0.01
+
+# ---- outcomes ----
+GR_WORDS = ("PASS", "MARGINAL", "FAIL", "UNDETERMINED", "NOT RUN")
+RELEASE = "AIAS 4.0 released (four components)"
+NO_RELEASE = "no AIAS 4.0 release"
+CURRENT_VERSION = "AIAS 3.0 stays the current version"
+WHERE_RECORDED = {
+    "t6_remeasurement": "t6's own paper",
+    "grounding_record": "v1.34's paper",
+}
+LABELS = ("model changed", "reduced panel", "P6 arm")
+
+HEADLINES = {
+    "PASS": ("On the newest models, AI Availability is measured on four components, Presence, Consistency, Coverage and "
+             "Grounding, reported side by side. Grounding is the share of the sources an AI answer cites for a brand that "
+             "sit on the brand's own website. It passed a one-time test on a third wave of answers from two providers. "
+             "It is a released component, and it isn't validated."),
+    "CLOSED": ("Grounding was tested once on a third wave of answers and didn't pass. It is closed as a separate part and "
+               "reported beside Presence. AIAS 3.0 stays the current version."),
+    "NOT_RUN": "Grounding was not tested. AIAS 3.0 stays the current version.",
+}
+NO_COMPOSITE_SENTENCE = ("No combination of the four scores both adds information to Presence and keeps each part separate, "
+                         "so AIAS 4.0 reports four scores side by side.")
+CANDIDATE_SENTENCE = ("One combined score ({cand}) passed the calibration's constraints on one wave of answers; it is reported "
+                      "as a candidate and is not adopted until a wave that re-measures every part confirms it.")
