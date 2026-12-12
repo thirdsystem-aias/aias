@@ -48,6 +48,22 @@ def main():
         assert g(f"CAT.LIST.{c}.U") >= 0.70 or c == "cars" or True
     assert g("CAT.LIST.skincare.U") == max(g(f"CAT.LIST.{c}.U") for c in ("skincare", "cosmetics", "cars", "spirits"))
     assert g("CAT.LIST.cars.U") == min(g(f"CAT.LIST.{c}.U") for c in ("skincare", "cosmetics", "cars", "spirits"))
+    # r1 guards for the typed claims of the revised text (review W47)
+    assert g("v46.lo") <= g("PanelP.H1") <= g("v46.hi"), "S-PanelP must lie inside v0.46's single-model range (B2)"
+    assert all(g(f"CAT.LIST.{c}.U") >= 0.70 for c in ("skincare", "cosmetics", "cars", "spirits")), "B7a"
+    assert g("OA.sq.pair.claude-fable-5-2+gpt-6-astra") == min(g(f"OA.sq.pair.{k}") for k in ("claude-fable-5-2+gpt-6-astra", "claude-fable-5-2+gemini-4-argon", "gpt-6-astra+gemini-4-argon"))
+    assert g("OA.sq.pair.gpt-6-astra+gemini-4-argon") == max(g(f"OA.sq.pair.{k}") for k in ("claude-fable-5-2+gpt-6-astra", "claude-fable-5-2+gemini-4-argon", "gpt-6-astra+gemini-4-argon"))
+    sub = [g(f"OA.sq.sub.v0.{n}") for n in (19, 20, 21, 22)]
+    assert g("OA.sq.sub.v0.22") == min(sub) and g("OA.sq.sub.v0.20") == max(sub), "B4"
+    assert g("OA.sq.loo.claude-fable-5-2") == min(g(f"OA.sq.loo.{m}") for m in ("claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"))
+    assert g("OA.sq.loo.gemini-4-argon") == max(g(f"OA.sq.loo.{m}") for m in ("claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"))
+    assert [r["substrate"] for r in g("D1.pos.rows")[:4]] == ["v0.23"] * 4, "B7d"
+    assert g("summary.all_same") is True
+    assert g("SENS.LOCO-cars.H4.p") >= 0.05 and g("SENS.LOCO-cars.H4.verdict") == "MARGINAL"
+    assert g("open.short_n") == 5 and g("open.outside_n") == 22 and g("open.other_n") == 27
+    assert g("conc.LIST/cosmetics.top3") == g("conc.LIST/cosmetics.top3") and 0.94 <= V["conc.LIST/cosmetics.top3"]["value"] <= 0.98 and V["conc.LIST/cars.top3"]["value"] > 0.98
+    assert 0.0 < g("prec.top3") < 0.94 and g("prec.c_lo") <= 0.77 and g("prec.c_hi") >= 0.87
+    assert g("MCX.design") is True and g("MCX.kh_pass") == g("MCX.kh_n")
     text = KEY.sub(lambda m: V[m.group(1).strip()]["display"], tpl)
     if "{{" in text:
         sys.exit("ERROR: unfilled template syntax remains")

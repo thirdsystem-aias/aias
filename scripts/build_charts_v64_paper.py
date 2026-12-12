@@ -29,7 +29,8 @@ OUT = ROOT / "reports/figs/v64/paper"
 INDIGO, IRIS, LAVENDER, GREY, LIGHT, FAIL, INK = "#37237B", "#908EC5", "#BBB9DD", "#6E6E6E", "#CCCCCC", "#E4E4E4", "#1A1A1A"
 SOURCE = ("Source: AIAS™ v0.64, osf/v64/v64_verdicts.json (score_v0_64.py --run, one run, 10 Dec 2026); pre-registration "
           "v0.64-prereg-r3 (OSF ec6wh/v64).\nModel: muse-spark-1.3 through Meta's API, not the Muse agent. Comparators: v0.45 (panel), "
-          "v0.46 (SSRN, OSF ec6wh/v46). Third System™")
+          "v0.46 (Stage 2 report r2; OSF ec6wh/v46-stage2). Third System™")
+SOURCE_NO46 = SOURCE.replace(" Comparators: v0.45 (panel), v0.46 (Stage 2 report r2; OSF ec6wh/v46-stage2).", " Comparator: v0.45 (panel).")
 MODELS = ["claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"]
 MNAME = {"claude-fable-5-2": "Claude Fable 5.2", "gpt-6-astra": "GPT-6 Astra", "gemini-4-argon": "Gemini 4 Argon"}
 LBOX = dict(facecolor="white", edgecolor="none", pad=0.8, alpha=0.9)
@@ -43,11 +44,11 @@ def d(key):
     return VALUES[key]["display"]
 
 
-def header(fig, title, subtitle, rule_y=0.845):
+def header(fig, title, subtitle, rule_y=0.845, source=None):
     fig.text(0.02, 0.985, title, fontsize=12, fontweight="bold", color=INK, ha="left", va="top")
     fig.text(0.02, 0.937, subtitle, fontsize=8.5, color=GREY, ha="left", va="top")
     fig.add_artist(plt.Line2D([0.02, 0.98], [rule_y, rule_y], color=INDIGO, linewidth=0.8))
-    fig.text(0.02, 0.012, SOURCE, fontsize=6.3, color=GREY, fontstyle="italic", ha="left", va="bottom")
+    fig.text(0.02, 0.012, source or SOURCE, fontsize=6.3, color=GREY, fontstyle="italic", ha="left", va="bottom")
 
 
 def save(fig, name):
@@ -70,27 +71,33 @@ def vline(ax, x, y1, label):
 
 
 def fig1_part2():
-    fig, ax = plt.subplots(figsize=(7.5, 4.3))
-    fig.subplots_adjust(left=0.30, right=0.95, top=0.72, bottom=0.25)
+    fig, ax = plt.subplots(figsize=(7.5, 4.8))
+    fig.subplots_adjust(left=0.30, right=0.95, top=0.72, bottom=0.22)
     header(fig, "Choice-weighted percentile of Muse Spark's choices, by test",
-           "Ū (0.50 is chance) with its 90% bootstrap interval over calls, which is not the precision of Ū against the bar (§3.2). Dashed lines:\n"
-           "0.60 and 0.70; grey zone below 0.60. Grey diamonds: v0.46's pooled Ū on three models and, in the first row, its three single-model\n"
-           "values (descriptive; the pre-registration sets no test between the studies).", rule_y=0.82)
-    rows = [("H1", "List choice, own P\n(primary; n = %s)" % d("P2.sq.H1.n")), ("H2", "Open choice, own P\n(n = %s valid)" % d("P2.sq.H2.n")),
+           "Ū (0.50 is chance) with its 90% bootstrap interval over calls, which is not the precision of Ū against the bar (§3.2).\n"
+           "Dashed lines: 0.60 and 0.70; grey zone below 0.60. Muse Spark's points use its own P and R*, except the S-PanelP row\n"
+           "(v0.46's three-model P). Grey diamonds: v0.46's values on that P (single models in the S-PanelP row). Descriptive only.", rule_y=0.80)
+    rows = [("H1", "List choice, own P\n(primary; n = %s)" % d("P2.sq.H1.n")), ("PP", "List choice, v0.46's P\n(S-PanelP; n = %s)" % d("P2.sq.H1.n")),
+            ("H2", "Open choice, own P\n(n = %s valid)" % d("P2.sq.H2.n")),
             ("H3", "List choice, own R*\n(n = %s on rated units)" % d("P2.sq.H3.n"))]
-    comp = {"H1": float(d("v46_pooled")), "H2": float(d("v46_open")), "H3": float(d("v46_rank"))}
+    comp = {"H1": None, "PP": float(d("v46_pooled")), "H2": float(d("v46_open")), "H3": float(d("v46_rank"))}
     ax.axvspan(0.40, 0.60, color=FAIL, zorder=0, linewidth=0)
     top = len(rows) - 0.45
     vline(ax, 0.60, top, "0.60")
     vline(ax, 0.70, top, "0.70")
     for i, (H, lab) in enumerate(rows[::-1]):
         y = i
-        lo, hi = v(f"P2.sq.{H}.ci")
-        ax.plot([lo, hi], [y, y], color=IRIS, linewidth=2.4, solid_capstyle="round", zorder=3)
-        ax.scatter([v(f"P2.sq.{H}.U")], [y], s=52, color=INDIGO, zorder=4)
-        ax.text(hi + 0.012, y, f"{d(f'P2.sq.{H}.U')}  {d(f'P2.sq.{H}.verdict')}", fontsize=8, color=INK, va="center", ha="left", bbox=LBOX, zorder=5)
-        ax.scatter([comp[H]], [y + 0.22], s=34, marker="D", color="white", edgecolor=GREY, linewidth=1.0, zorder=4)
-        if H == "H1":
+        if H == "PP":
+            ax.scatter([v("PanelP.H1")], [y], s=52, color=INDIGO, zorder=4)
+            ax.text(v("PanelP.H1") + 0.012, y, f"{d('PanelP.H1')}  {d('PanelP.H1.verdict')}", fontsize=8, color=INK, va="center", ha="left", bbox=LBOX, zorder=5)
+        else:
+            lo, hi = v(f"P2.sq.{H}.ci")
+            ax.plot([lo, hi], [y, y], color=IRIS, linewidth=2.4, solid_capstyle="round", zorder=3)
+            ax.scatter([v(f"P2.sq.{H}.U")], [y], s=52, color=INDIGO, zorder=4)
+            ax.text(hi + 0.012, y, f"{d(f'P2.sq.{H}.U')}  {d(f'P2.sq.{H}.verdict')}", fontsize=8, color=INK, va="center", ha="left", bbox=LBOX, zorder=5)
+        if comp[H] is not None:
+            ax.scatter([comp[H]], [y + 0.22], s=34, marker="D", color="white", edgecolor=GREY, linewidth=1.0, zorder=4)
+        if H == "PP":
             for m in ("claude-fable-5-2", "gemini-4-carbon", "gpt-6.2-astra"):
                 ax.scatter([v(f"v46.{m}")], [y + 0.22], s=16, marker="D", color=LIGHT, edgecolor=GREY, linewidth=0.5, zorder=3)
     ax.set_yticks(range(len(rows)))
@@ -99,7 +106,7 @@ def fig1_part2():
     ax.set_ylim(-0.6, len(rows) - 0.3)
     ax.set_xlabel("Ū (choice-weighted AUC of the chosen brand's within-category percentile)", fontsize=8.5, color=INK)
     h = [plt.Line2D([], [], marker="o", color=INDIGO, linestyle="", markersize=6, label="Muse Spark (this study)"),
-         plt.Line2D([], [], marker="D", markerfacecolor="white", markeredgecolor=GREY, linestyle="", markersize=5, label="v0.46, three models pooled (descriptive)")]
+         plt.Line2D([], [], marker="D", markerfacecolor="white", markeredgecolor=GREY, linestyle="", markersize=5, label="v0.46, on its three-model P (descriptive)")]
     ax.legend(handles=h, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2, fontsize=7.5, frameon=False)
     clean(ax)
     save(fig, "fig_01_part2_tests")
@@ -111,7 +118,7 @@ def fig2_part1():
     header(fig, "Agreement of Muse Spark's brand order with the v0.45 panel",
            "Pooled within-substrate rank correlation ρpw of recall Presence over the 112 brands (S-Q), with the 95% bootstrap interval for the\n"
            "primary test. Dashed lines: 0.50, 0.70 and the third condition (smallest yardstick value minus 0.05); grey zone below 0.50.\n"
-           "Yardstick rows: each panel model against the mean of the other two.", rule_y=0.82)
+           "Yardstick rows: each panel model against the mean of the other two.", rule_y=0.82, source=SOURCE_NO46)
     ax.axvspan(0.30, 0.50, color=FAIL, zorder=0, linewidth=0)
     rowsl = []
     rowsl.append(("Muse Spark, panel mean of three\n(primary test)", v("OA.sq.rho"), v("OA.sq.ci"), True))

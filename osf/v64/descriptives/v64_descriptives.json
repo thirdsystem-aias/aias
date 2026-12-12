@@ -1884,6 +1884,149 @@
    }
   ]
  },
+ "item3_recognition_share_by_model_and_substrate": {
+  "definition": "share of a substrate's brands that the model's Phase A answers code recognised (S-Q coding)",
+  "M": {
+   "v0.19": {
+    "n": 16,
+    "recognised": 15,
+    "share": 0.9375
+   },
+   "v0.20": {
+    "n": 24,
+    "recognised": 23,
+    "share": 0.9583333333333334
+   },
+   "v0.21": {
+    "n": 24,
+    "recognised": 24,
+    "share": 1.0
+   },
+   "v0.22": {
+    "n": 24,
+    "recognised": 24,
+    "share": 1.0
+   },
+   "v0.23": {
+    "n": 24,
+    "recognised": 24,
+    "share": 1.0
+   },
+   "all": {
+    "n": 112,
+    "recognised": 110,
+    "share": 0.9821428571428571
+   }
+  },
+  "panel_models": {
+   "claude-fable-5-2": {
+    "v0.19": {
+     "n": 16,
+     "recognised": 15,
+     "share": 0.9375
+    },
+    "v0.20": {
+     "n": 24,
+     "recognised": 22,
+     "share": 0.9166666666666666
+    },
+    "v0.21": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "v0.22": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "v0.23": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "all": {
+     "n": 112,
+     "recognised": 109,
+     "share": 0.9732142857142857
+    }
+   },
+   "gpt-6-astra": {
+    "v0.19": {
+     "n": 16,
+     "recognised": 16,
+     "share": 1.0
+    },
+    "v0.20": {
+     "n": 24,
+     "recognised": 23,
+     "share": 0.9583333333333334
+    },
+    "v0.21": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "v0.22": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "v0.23": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "all": {
+     "n": 112,
+     "recognised": 111,
+     "share": 0.9910714285714286
+    }
+   },
+   "gemini-4-argon": {
+    "v0.19": {
+     "n": 16,
+     "recognised": 16,
+     "share": 1.0
+    },
+    "v0.20": {
+     "n": 24,
+     "recognised": 22,
+     "share": 0.9166666666666666
+    },
+    "v0.21": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "v0.22": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "v0.23": {
+     "n": 24,
+     "recognised": 24,
+     "share": 1.0
+    },
+    "all": {
+     "n": 112,
+     "recognised": 110,
+     "share": 0.9821428571428571
+    }
+   }
+  },
+  "M_not_recognised": [
+   {
+    "substrate": "v0.19",
+    "brand": "Sony"
+   },
+   {
+    "substrate": "v0.20",
+    "brand": "Rare Beauty"
+   }
+  ]
+ },
  "item5_answer_form": {
   "registry_brands_per_phase_b_answer_M": {
    "all": {
@@ -2333,6 +2476,42 @@
     "U": 0.4583333333333333
    }
   }
+ },
+ "section_2_4_rho_pw_P_vs_list_choice_share": {
+  "definition": "Pearson correlation of within-category average ranks (centred on each category's mean rank) of Muse Spark's own P and of the unit's share of the category's LIST choices, pooled over categories; descriptive, no test",
+  "rho_pw": 0.3901038823237442,
+  "n_units": 90,
+  "n_list_choices": 180
+ },
+ "section_2_2_panel_pairwise_rho_pw": {
+  "definition": "rho_pw of pi_hat (S0, three runs) between each pair of the panel's three models at t5, S-Q coding (the quantity whose range section 2.5 quotes as already above 0.70)",
+  "pairs": {
+   "claude-fable-5-2 vs gpt-6-astra": 0.8480571952197854,
+   "claude-fable-5-2 vs gemini-4-argon": 0.8377082434529636,
+   "gpt-6-astra vs gemini-4-argon": 0.8728975519164826
+  },
+  "min": 0.8377082434529636,
+  "max": 0.8728975519164826
+ },
+ "manipulation_checks_extra": {
+  "MC_Design_every_live_unit_once_at_every_position_in_each_square": true,
+  "MC_Design_category_square_cells": {
+   "cars/square1": 18,
+   "cars/square2": 18,
+   "cosmetics/square1": 24,
+   "cosmetics/square2": 24,
+   "skincare/square1": 24,
+   "skincare/square2": 24,
+   "spirits/square1": 24,
+   "spirits/square2": 24
+  },
+  "MC_KeyHygiene": {
+   "checks": 25,
+   "passed": 25
+  },
+  "events_in_v64_events_jsonl": [
+   "day_of_model_check"
+  ]
  },
  "precision_of_U_P": {
   "source": "osf/v64/prereg/power_onechooser_out_v0_64.json (the pre-registered power note; simulated, 400 studies per row, N = 180)",

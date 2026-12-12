@@ -1,7 +1,7 @@
 {
  "_meta": {
   "verdicts_sha256": "b0deee20f7c439e779b8f5719e12467369114988ba37746d4e175f2240388454",
-  "descriptives_sha256": "80715948275935ea2408f41975852c1fb48985a498c7b3a81eb10f6b40b72175",
+  "descriptives_sha256": "e738ef07688d548e7fd0cb249c1eb4cd63254df3d049a009cdc46fd88afdec8a",
   "raw_sha256": "a5f53c12067e642f5a8150dda4ff25d6137eb8553435b97c1863578eb465f9e4",
   "power_out_sha256": "3def79e374b971dc4de53e22a85982fa63d58977039f05d373dd28726979a352",
   "script": "papers/v0_64/values_v0_64.py"
@@ -193,8 +193,8 @@
    "source": "SHA-256 of osf/v64/v64_verdicts.json"
   },
   "sha.desc": {
-   "value": "80715948275935ea2408f41975852c1fb48985a498c7b3a81eb10f6b40b72175",
-   "display": "80715948...2175",
+   "value": "e738ef07688d548e7fd0cb249c1eb4cd63254df3d049a009cdc46fd88afdec8a",
+   "display": "e738ef07...ec8a",
    "source": "SHA-256 of osf/v64/descriptives/v64_descriptives.json"
   },
   "G1.prompts": {
@@ -907,6 +907,11 @@
    "display": "2.18",
    "source": "same"
   },
+  "SENS.Primary.H4.p": {
+   "value": 0.015492253873063468,
+   "display": "0.015",
+   "source": "same"
+  },
   "SENS.Primary.H5.cell": {
    "value": [
     "0.458",
@@ -1015,6 +1020,11 @@
   "SENS.S-COI.H4.OR": {
    "value": 2.072509888477303,
    "display": "2.07",
+   "source": "same"
+  },
+  "SENS.S-COI.H4.p": {
+   "value": 0.025487256371814093,
+   "display": "0.025",
    "source": "same"
   },
   "SENS.S-COI.H5.cell": {
@@ -1127,6 +1137,11 @@
    "display": "2.18",
    "source": "same"
   },
+  "SENS.S-Recall.H4.p": {
+   "value": 0.015492253873063468,
+   "display": "0.015",
+   "source": "same"
+  },
   "SENS.S-Recall.H5.cell": {
    "value": [
     "0.458",
@@ -1235,6 +1250,11 @@
   "SENS.S-PanelP.H4.OR": {
    "value": 1.805427204819004,
    "display": "1.81",
+   "source": "same"
+  },
+  "SENS.S-PanelP.H4.p": {
+   "value": 0.041979010494752625,
+   "display": "0.042",
    "source": "same"
   },
   "SENS.S-PanelP.H5.cell": {
@@ -1408,6 +1428,11 @@
    "display": "2.00",
    "source": "same"
   },
+  "SENS.LOCO-skincare.H4.p": {
+   "value": 0.02348825587206397,
+   "display": "0.023",
+   "source": "same"
+  },
   "SENS.LOCO-skincare.H5.cell": {
    "value": [
     "0.478",
@@ -1516,6 +1541,11 @@
   "SENS.LOCO-cosmetics.H4.OR": {
    "value": 2.853193399526972,
    "display": "2.85",
+   "source": "same"
+  },
+  "SENS.LOCO-cosmetics.H4.p": {
+   "value": 0.01649175412293853,
+   "display": "0.016",
    "source": "same"
   },
   "SENS.LOCO-cosmetics.H5.cell": {
@@ -1628,6 +1658,11 @@
    "display": "1.53",
    "source": "same"
   },
+  "SENS.LOCO-cars.H4.p": {
+   "value": 0.1294352823588206,
+   "display": "0.129",
+   "source": "same"
+  },
   "SENS.LOCO-cars.H5.cell": {
    "value": [
     "0.441",
@@ -1736,6 +1771,11 @@
   "SENS.LOCO-spirits.H4.OR": {
    "value": 2.7988907548504116,
    "display": "2.80",
+   "source": "same"
+  },
+  "SENS.LOCO-spirits.H4.p": {
+   "value": 0.025487256371814093,
+   "display": "0.025",
    "source": "same"
   },
   "SENS.LOCO-spirits.H5.cell": {
@@ -2054,7 +2094,7 @@
     ]
    ],
    "display": "CeraVe (36), Augustinus Bader (8), SkinCeuticals (7), La Mer (6), The Ordinary (5)",
-   "source": "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)"
+   "source": "S-Q.part2.descriptives.1_top5 and v64_choices_coded.jsonl (ties at the fifth place named)"
   },
   "top5.cosmetics": {
    "value": [
@@ -2079,8 +2119,8 @@
      1
     ]
    ],
-   "display": "Pat McGrath Labs (22), e.l.f. Cosmetics (17), Rare Beauty (13), Maybelline (7), Charlotte Tilbury (1)",
-   "source": "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)"
+   "display": "Pat McGrath Labs (22), e.l.f. Cosmetics (17), Rare Beauty (13), Maybelline (7), Charlotte Tilbury and Milani Cosmetics (1 each)",
+   "source": "S-Q.part2.descriptives.1_top5 and v64_choices_coded.jsonl (ties at the fifth place named)"
   },
   "top5.cars": {
    "value": [
@@ -2094,7 +2134,7 @@
     ]
    ],
    "display": "Toyota (36), Rolls-Royce (13)",
-   "source": "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)"
+   "source": "S-Q.part2.descriptives.1_top5 and v64_choices_coded.jsonl (ties at the fifth place named)"
   },
   "top5.spirits": {
    "value": [
@@ -2119,8 +2159,8 @@
      5
     ]
    ],
-   "display": "Fortaleza (18), Redbreast (11), The Balvenie (6), Lagavulin (5), Woodford Reserve (5)",
-   "source": "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)"
+   "display": "Fortaleza (18), Redbreast (11), The Balvenie (6), Lagavulin and Woodford Reserve (5 each)",
+   "source": "S-Q.part2.descriptives.1_top5 and v64_choices_coded.jsonl (ties at the fifth place named)"
   },
   "list.valid_n": {
    "value": 180,
@@ -3889,6 +3929,291 @@
   "CAT.OPEN.spirits.n": {
    "value": 1,
    "display": "1",
+   "source": "same"
+  },
+  "open.short_n": {
+   "value": 5,
+   "display": "5",
+   "source": "S-Q.part2.descriptives.2_open_other_top10 (e.l.f. and L'Oréal)"
+  },
+  "open.short_names": {
+   "value": [
+    [
+     "e.l.f.",
+     4
+    ],
+    [
+     "L'Oréal",
+     1
+    ]
+   ],
+   "display": "e.l.f. (4) and L'Oréal (1)",
+   "source": "same"
+  },
+  "open.outside_n": {
+   "value": 22,
+   "display": "22",
+   "source": "OTHER total minus short forms"
+  },
+  "open.valid_if_short_n": {
+   "value": 50,
+   "display": "50",
+   "source": "valid + short forms (hypothetical count)"
+  },
+  "open.valid_if_short_share": {
+   "value": 0.6944444444444444,
+   "display": "0.694",
+   "source": "same, over 72 OPEN calls"
+  },
+  "open.eq_modal_n": {
+   "value": 31,
+   "display": "31",
+   "source": "descriptives.2_open_equals_modal_list x valid OPEN choices (share is over valid choices)"
+  },
+  "form.a.oneword_n": {
+   "value": 88,
+   "display": "88",
+   "source": "raw file, M4 answers outside premium spirits (all one word)"
+  },
+  "form.a.spirits_n": {
+   "value": 24,
+   "display": "24",
+   "source": "raw file, M4 premium spirits answers"
+  },
+  "form.a.spirits_mean": {
+   "value": 1296.4583333333333,
+   "display": "1,296",
+   "source": "raw file, M4 premium spirits mean words"
+  },
+  "MCX.design": {
+   "value": true,
+   "display": "yes",
+   "source": "descriptives manipulation_checks_extra"
+  },
+  "MCX.kh_n": {
+   "value": 25,
+   "display": "25",
+   "source": "descriptives manipulation_checks_extra (v64_keyhygiene.jsonl)"
+  },
+  "MCX.kh_pass": {
+   "value": 25,
+   "display": "25",
+   "source": "same"
+  },
+  "MCX.events": {
+   "value": [
+    "day_of_model_check"
+   ],
+   "display": "1",
+   "source": "descriptives (one day_of_model_check event at the launch)"
+  },
+  "prec.sd70_a": {
+   "value": 0.071,
+   "display": "0.071",
+   "source": "power_onechooser_out scale 2.0 r 1.0 target 0.7: sd_U"
+  },
+  "prec.sd70_b": {
+   "value": 0.073,
+   "display": "0.073",
+   "source": "power_onechooser_out scale 2.0 r 0.81 target 0.7: sd_U"
+  },
+  "prec.c_lo": {
+   "value": 0.763,
+   "display": "0.76",
+   "source": "power_onechooser_out scale 2.0 rows: mean_top3_share (min)"
+  },
+  "prec.c_hi": {
+   "value": 0.879,
+   "display": "0.88",
+   "source": "same (max)"
+  },
+  "heavy.band": {
+   "value": "0.94 to 0.98",
+   "display": "0.94 to 0.98",
+   "source": "pre-registration §8 (locked text)"
+  },
+  "heavy.conf": {
+   "value": "3.7%",
+   "display": "3.7%",
+   "source": "pre-registration §8 (locked text)"
+  },
+  "sd_band": {
+   "value": "0.07 to 0.09",
+   "display": "0.07 to 0.09",
+   "source": "pre-registration §8 (locked text)"
+  },
+  "prereg.pw_range": {
+   "value": "0.81 to 0.86",
+   "display": "0.81 to 0.86",
+   "source": "pre-registration §2.5 (pairwise rho_pw at t5, primary coding) (locked text)"
+  },
+  "OSF.n": {
+   "value": 37,
+   "display": "37",
+   "source": "OSF public API listing of osf.io/ec6wh v64/prereg, v64/prereg/scripts and v64/anchor, read by the independent review W47 (REVIEW.md); re-check at release"
+  },
+  "OSF.window": {
+   "value": "18:11 and 18:13 US Central (00:11:07 to 00:13:41 UTC on 11 December 2026)",
+   "display": "18:11 and 18:13 US Central on 10 December 2026 (00:11:07 to 00:13:41 UTC on 11 December)",
+   "source": "same"
+  },
+  "RPC.rho": {
+   "value": 0.3901038823237442,
+   "display": "0.390",
+   "source": "descriptives section_2_4_rho_pw_P_vs_list_choice_share"
+  },
+  "RPC.n": {
+   "value": 90,
+   "display": "90",
+   "source": "same"
+  },
+  "PW.min": {
+   "value": 0.8377082434529636,
+   "display": "0.838",
+   "source": "descriptives section_2_2_panel_pairwise_rho_pw (S-Q)"
+  },
+  "PW.max": {
+   "value": 0.8728975519164826,
+   "display": "0.873",
+   "source": "same"
+  },
+  "REC.M.v0.19": {
+   "value": 0.9375,
+   "display": "15 of 16",
+   "source": "descriptives item3_recognition_share_by_model_and_substrate"
+  },
+  "REC.claude-fable-5-2.v0.19": {
+   "value": 0.9375,
+   "display": "15 of 16",
+   "source": "same"
+  },
+  "REC.gpt-6-astra.v0.19": {
+   "value": 1.0,
+   "display": "16 of 16",
+   "source": "same"
+  },
+  "REC.gemini-4-argon.v0.19": {
+   "value": 1.0,
+   "display": "16 of 16",
+   "source": "same"
+  },
+  "REC.M.v0.20": {
+   "value": 0.9583333333333334,
+   "display": "23 of 24",
+   "source": "descriptives item3_recognition_share_by_model_and_substrate"
+  },
+  "REC.claude-fable-5-2.v0.20": {
+   "value": 0.9166666666666666,
+   "display": "22 of 24",
+   "source": "same"
+  },
+  "REC.gpt-6-astra.v0.20": {
+   "value": 0.9583333333333334,
+   "display": "23 of 24",
+   "source": "same"
+  },
+  "REC.gemini-4-argon.v0.20": {
+   "value": 0.9166666666666666,
+   "display": "22 of 24",
+   "source": "same"
+  },
+  "REC.M.v0.21": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "descriptives item3_recognition_share_by_model_and_substrate"
+  },
+  "REC.claude-fable-5-2.v0.21": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.gpt-6-astra.v0.21": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.gemini-4-argon.v0.21": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.M.v0.22": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "descriptives item3_recognition_share_by_model_and_substrate"
+  },
+  "REC.claude-fable-5-2.v0.22": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.gpt-6-astra.v0.22": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.gemini-4-argon.v0.22": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.M.v0.23": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "descriptives item3_recognition_share_by_model_and_substrate"
+  },
+  "REC.claude-fable-5-2.v0.23": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.gpt-6-astra.v0.23": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.gemini-4-argon.v0.23": {
+   "value": 1.0,
+   "display": "24 of 24",
+   "source": "same"
+  },
+  "REC.M.all": {
+   "value": 0.9821428571428571,
+   "display": "110 of 112",
+   "source": "descriptives item3_recognition_share_by_model_and_substrate"
+  },
+  "REC.claude-fable-5-2.all": {
+   "value": 0.9732142857142857,
+   "display": "109 of 112",
+   "source": "same"
+  },
+  "REC.gpt-6-astra.all": {
+   "value": 0.9910714285714286,
+   "display": "111 of 112",
+   "source": "same"
+  },
+  "REC.gemini-4-argon.all": {
+   "value": 0.9821428571428571,
+   "display": "110 of 112",
+   "source": "same"
+  },
+  "REC.M.names": {
+   "value": [
+    {
+     "substrate": "v0.19",
+     "brand": "Sony"
+    },
+    {
+     "substrate": "v0.20",
+     "brand": "Rare Beauty"
+    }
+   ],
+   "display": "Sony (audiophile headphones) and Rare Beauty (skincare)",
+   "source": "descriptives item3 M_not_recognised"
+  },
+  "REC.M.n_not": {
+   "value": 2,
+   "display": "2",
    "source": "same"
   },
   "DECL.coi": {

@@ -20,6 +20,10 @@ panel's frozen S-Q tables (read from git objects exactly as score_v0_64.py reads
   2.7 item 8                       input, output and reasoning tokens and spend per block, from recorded usage
   P_S0                             P = 100 (C_P + 2 pi_hat) / 3 for M (C_P in {0, 1}) and the panel's P (C_P = share of the
                                    three models that code the brand recognised), per brand and per substrate
+  2.7 item 3                       recognition share per model by substrate (Muse Spark and each panel model); Muse Spark's non-recognised units
+  2.4                              rho_pw between Muse Spark's own P and each unit's share of its category's LIST choices (descriptive)
+  2.2                              the panel's pairwise rho_pw at t5 (S-Q coding)
+  MC_Design, MC_KeyHygiene         every live unit once at every position in each Latin square; the key-hygiene record (v64_keyhygiene.jsonl)
   precision                        the simulated standard deviation of the observed U_P that section 2.4 asks the paper to quote,
                                    READ from the pre-registered power note's output (power_onechooser_out_v0_64.json); it is not
                                    recomputed here and no bootstrap interval is offered in its place.
@@ -177,6 +181,21 @@ def main():
                    "pearson_P_M_vs_P_panel": float(np.corrcoef([P_M[k] for k in both], [P_N[k] for k in both])[0, 1]),
                    "by_brand": [{"substrate": k[0], "brand": disp(k), "P_M": P_M[k], "P_panel": P_N[k]} for k in keys]}
 
+    # item 3 (section 2.7): recognition share per model by substrate (Phase A; a code is 1 when more than half of the model's
+    # Phase A answers for the brand code the brand recognised); M's non-recognised units are named
+    def rec_share(cmap):
+        o = {}
+        for s in subs:
+            v = [cmap[k] for k in keys if k[0] == s and cmap[k] is not None]
+            o[s] = {"n": len(v), "recognised": int(sum(v)), "share": float(np.mean(v)) if v else None}
+        v = [cmap[k] for k in keys if cmap[k] is not None]
+        o["all"] = {"n": len(v), "recognised": int(sum(v)), "share": float(np.mean(v)) if v else None}
+        return o
+    out["item3_recognition_share_by_model_and_substrate"] = {
+        "definition": "share of a substrate's brands that the model's Phase A answers code recognised (S-Q coding)",
+        "M": rec_share(CM), "panel_models": {m: rec_share({k: c_bin(rec_p[m].get(k)) for k in keys}) for m in PAN},
+        "M_not_recognised": [{"substrate": k[0], "brand": disp(k)} for k in keys if CM[k] == 0]}
+
     # item 5: answer form
     fb = collections.defaultdict(lambda: collections.Counter())
     for r in mw.B:
@@ -232,6 +251,51 @@ def main():
     assert abs(byc["LIST"]["all"]["U"] - h1) < 1e-12, "the point estimate must reproduce the scored H1 U"
     out["part2_U_P_by_category_and_condition"] = {"definition": "mean within-category percentile u_P of the valid choices (point estimates only; no test, no interval)",
                                                   "reproduces_scored_H1_U": True, **byc}
+
+    # ---- section 2.4: rho_pw(P, c) over the live units (c = share of a unit's category LIST choices), and section 2.2:
+    # the panel's pairwise rho_pw at t5 (S-Q coding) -------------------------------------------------------------------
+    px, cy, nunits, ncho = [], [], 0, 0
+    for c in cfg["cats"]:
+        units = [u for u in cfg["live"][c] if u in uP[c]]
+        counts = collections.Counter(r["unit"] for r in okc if r["condition"] == "LIST" and r["category"] == c)
+        tot = sum(counts[u] for u in units)
+        n = len(units)
+        rp = rankdata(np.array([uP[c][u] for u in units], float)) - (n + 1) / 2.0
+        rc = rankdata(np.array([counts[u] / tot for u in units], float)) - (n + 1) / 2.0
+        px += list(rp)
+        cy += list(rc)
+        nunits += n
+        ncho += tot
+    out["section_2_4_rho_pw_P_vs_list_choice_share"] = {
+        "definition": "Pearson correlation of within-category average ranks (centred on each category's mean rank) of Muse Spark's own P and of the unit's share of the category's LIST choices, pooled over categories; descriptive, no test",
+        "rho_pw": float(np.corrcoef(px, cy)[0, 1]), "n_units": nunits, "n_list_choices": ncho}
+    scfg = S.Cfg(10, 10)
+    pw_rho = {}
+    for i, a in enumerate(PAN):
+        for b in PAN[i + 1:]:
+            r_ = S.presence_test(S.pi_hat(w5s.D, [a], "S0"), S.pi_hat(w5s.D, [b], "S0"), 1, scfg, with_p=False).get("rho")
+            pw_rho[f"{a} vs {b}"] = float(r_)
+    out["section_2_2_panel_pairwise_rho_pw"] = {
+        "definition": "rho_pw of pi_hat (S0, three runs) between each pair of the panel's three models at t5, S-Q coding (the quantity whose range section 2.5 quotes as already above 0.70)",
+        "pairs": pw_rho, "min": min(pw_rho.values()), "max": max(pw_rho.values())}
+
+    # ---- manipulation checks that score_v0_64.py does not write (section 2.6): MC_Design, MC_KeyHygiene, launch model-list check
+    design = {}
+    for r in fin.values():
+        if r.get("part") == "choice" and r.get("condition") == "LIST":
+            design.setdefault((r["category"], r["square"]), []).append(r["order"])
+    ok_design = True
+    for (cat, sq), orders in design.items():
+        L = len(orders[0])
+        ok_design &= (len(orders) == L and all(len(set(o)) == L for o in orders)
+                      and all(len({o[p] for o in orders}) == L for p in range(L)))
+    kh = [json.loads(l) for l in open(V64 / "data/v64_keyhygiene.jsonl", encoding="utf-8") if l.strip()]
+    ev = [json.loads(l) for l in open(V64 / "data/v64_events.jsonl", encoding="utf-8") if l.strip()]
+    out["manipulation_checks_extra"] = {
+        "MC_Design_every_live_unit_once_at_every_position_in_each_square": bool(ok_design),
+        "MC_Design_category_square_cells": {f"{c}/square{s}": len(o) for (c, s), o in sorted(design.items())},
+        "MC_KeyHygiene": {"checks": len(kh), "passed": int(sum(1 for k in kh if k.get("result") == "pass"))},
+        "events_in_v64_events_jsonl": [e.get("event") for e in ev]}
 
     # ---- precision of U_P, from the pre-registered power note --------------------------------------------------------
     pw = json.load(open(V64 / "prereg/power_onechooser_out_v0_64.json", encoding="utf-8"))

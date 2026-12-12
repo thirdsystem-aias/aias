@@ -66,6 +66,7 @@ def money(x):
 ver = json.loads(VER.read_text(encoding="utf-8"))
 des = json.loads(DES.read_text(encoding="utf-8"))
 pw = json.loads(POW.read_text(encoding="utf-8"))
+CODED = [json.loads(l) for l in open(ROOT / "osf/v64/data/coded/v64_choices_coded.jsonl", encoding="utf-8") if l.strip()]
 NAMES = {}
 with open(PRED, encoding="utf-8") as f:
     for r in csv.DictReader(f):
@@ -234,6 +235,7 @@ def main():
                 put(f"SENS.{nm}.{H}.U", r["U"], num(r["U"]), "same")
             if H == "H4":
                 put(f"SENS.{nm}.H4.OR", r["OR_R"], num(r["OR_R"], 2), "same")
+                put(f"SENS.{nm}.H4.p", r["p"], num(r["p"], 3), "same")
     put("PosB.beta", sens["S-Pos-b"]["coef"]["beta_P"], num(sens["S-Pos-b"]["coef"]["beta_P"]), "sensitivities.S-Pos-b.coef.beta_P")
     put("PosB.OR", sens["S-Pos-b"]["OR_P_per_SD"], num(sens["S-Pos-b"]["OR_P_per_SD"], 2), "sensitivities.S-Pos-b.OR_P_per_SD")
     # verdict changes across sensitivities
@@ -271,7 +273,22 @@ def main():
     top5 = d["1_top5"]
     for c in CATS:
         rows = top5[f"{c}/muse-spark-1.3"]
-        put(f"top5.{c}", rows, ", ".join(f"{b} ({n})" for b, n in rows), "S-Q.part2.descriptives.1_top5 (LIST and OPEN valid choices together)")
+        # ties at the fifth place are named (review W47, N7): counts re-read from the coded choices, checked against 1_top5
+        import collections as _co
+        SUBOF = {"skincare": "v0.20", "cosmetics": "v0.21", "cars": "v0.22", "spirits": "v0.23"}
+        cnt = _co.Counter(dn(SUBOF[c], r["unit"]) for r in CODED if r["code"] == "VALID" and r["category"] == c)
+        assert [n for _, n in rows] == [n for _, n in sorted(cnt.items(), key=lambda x: (-x[1], x[0]))[:len(rows)]], c
+        floor_n = rows[-1][1]
+        groups = {}
+        for b_, n_ in cnt.items():
+            if n_ >= floor_n:
+                groups.setdefault(n_, []).append(b_)
+        parts = []
+        for n_ in sorted(groups, reverse=True):
+            names = sorted(groups[n_])
+            parts.append(f"{names[0]} ({n_})" if len(names) == 1 else " and ".join(names) + f" ({n_} each)")
+        disp5 = ", ".join(parts)
+        put(f"top5.{c}", rows, disp5, "S-Q.part2.descriptives.1_top5 and v64_choices_coded.jsonl (ties at the fifth place named)")
     lst = [x for k, x in d["1_choice_shares"].items() if "/LIST/" in k]
     put("list.valid_n", sum(lst), str(sum(lst)), "S-Q.part2.descriptives.1_choice_shares (LIST)")
     put("list.distinct", len({k.split("/")[-1] + k.split("/")[0] for k in d["1_choice_shares"] if "/LIST/" in k}), str(len({k.split('/')[-1] + k.split('/')[0] for k in d['1_choice_shares'] if '/LIST/' in k})),
@@ -451,6 +468,69 @@ def main():
             x = bc[cond][c]
             put(f"CAT.{cond}.{c}.U", x["U"], num(x["U"]), "descriptives part2_U_P_by_category_and_condition (point estimate)")
             put(f"CAT.{cond}.{c}.n", x["n"], str(x["n"]), "same")
+    # ---------------------------------------------------------------- r1 additions (review W47)
+    # OTHER choices: short forms of registry units versus brands outside the registry
+    oth = des_v = None
+    sv = ver["S-Q"]["part2"]
+    oth = sv["descriptives"]["2_open_other_top10"]
+    shorts = [(b, n) for c in CATS for (b, n) in oth.get(c, []) if b.replace("’", "'") in ("e.l.f.", "L'Oréal")]
+    n_short = sum(n for _, n in shorts)
+    n_oth_all = sum(sv["checks"]["exclusions"].get(f"OPEN/muse-spark-1.3/{c}/OTHER", 0) for c in CATS)
+    assert sum(n for c in CATS for _, n in oth.get(c, [])) == n_oth_all, "top-10 lists must cover every OTHER choice"
+    put("open.short_n", n_short, str(n_short), "S-Q.part2.descriptives.2_open_other_top10 (e.l.f. and L'Oréal)")
+    put("open.short_names", shorts, " and ".join(f"{b} ({n})" for b, n in shorts), "same")
+    put("open.outside_n", n_oth_all - n_short, str(n_oth_all - n_short), "OTHER total minus short forms")
+    n_v = V["open.valid_n"]["value"]
+    put("open.valid_if_short_n", n_v + n_short, str(n_v + n_short), "valid + short forms (hypothetical count)")
+    put("open.valid_if_short_share", (n_v + n_short) / 72, num((n_v + n_short) / 72), "same, over 72 OPEN calls")
+    put("open.eq_modal_n", round(V["open.eq_modal"]["value"] * n_v), str(round(V["open.eq_modal"]["value"] * n_v)),
+        "descriptives.2_open_equals_modal_list x valid OPEN choices (share is over valid choices)")
+    # answer-form statistics for Phase A
+    a_rows = [r for r in raw if r.get("block") == "M4"]
+    wd = lambda r: len((r.get("text") or "").split())  # noqa: E731
+    yn = [r for r in a_rows if r["substrate"] != "v23"]
+    sp = [wd(r) for r in a_rows if r["substrate"] == "v23"]
+    assert all(wd(r) == 1 for r in yn)
+    put("form.a.oneword_n", len(yn), str(len(yn)), "raw file, M4 answers outside premium spirits (all one word)")
+    put("form.a.spirits_n", len(sp), str(len(sp)), "raw file, M4 premium spirits answers")
+    put("form.a.spirits_mean", sum(sp) / len(sp), f"{sum(sp) / len(sp):,.0f}", "raw file, M4 premium spirits mean words")
+    # manipulation checks written by the descriptives script
+    mx = des["manipulation_checks_extra"]
+    put("MCX.design", mx["MC_Design_every_live_unit_once_at_every_position_in_each_square"], "yes" if mx["MC_Design_every_live_unit_once_at_every_position_in_each_square"] else "NO", "descriptives manipulation_checks_extra")
+    put("MCX.kh_n", mx["MC_KeyHygiene"]["checks"], str(mx["MC_KeyHygiene"]["checks"]), "descriptives manipulation_checks_extra (v64_keyhygiene.jsonl)")
+    put("MCX.kh_pass", mx["MC_KeyHygiene"]["passed"], str(mx["MC_KeyHygiene"]["passed"]), "same")
+    put("MCX.events", mx["events_in_v64_events_jsonl"], str(len(mx["events_in_v64_events_jsonl"])), "descriptives (one day_of_model_check event at the launch)")
+    # precision rows at a true 0.70 and the concentrated range
+    for r_, lab in (("1.0", "a"), ("0.81", "b")):
+        x = pw[f"H1 one chooser scale=2.0 r={r_} target=0.7 N=180"]["sd_U"]
+        put(f"prec.sd70_{lab}", x, num(x), f"power_onechooser_out scale 2.0 r {r_} target 0.7: sd_U")
+    t3 = [v["mean_top3_share"] for k, v in pw.items() if "scale=2.0" in k]
+    put("prec.c_lo", min(t3), num(min(t3), 2), "power_onechooser_out scale 2.0 rows: mean_top3_share (min)")
+    put("prec.c_hi", max(t3), num(max(t3), 2), "same (max)")
+    const("heavy.band", "0.94 to 0.98", None, "8")
+    const("heavy.conf", "3.7%", None, "8")
+    const("sd_band", "0.07 to 0.09", None, "8")
+    const("prereg.pw_range", "0.81 to 0.86", None, "2.5 (pairwise rho_pw at t5, primary coding)")
+    put("OSF.n", 37, "37", "OSF public API listing of osf.io/ec6wh v64/prereg, v64/prereg/scripts and v64/anchor, read by the independent review W47 (REVIEW.md); re-check at release")
+    put("OSF.window", "18:11 and 18:13 US Central (00:11:07 to 00:13:41 UTC on 11 December 2026)", "18:11 and 18:13 US Central on 10 December 2026 (00:11:07 to 00:13:41 UTC on 11 December)", "same")
+    # S3: items the pre-registration says are reported alongside
+    rp = des["section_2_4_rho_pw_P_vs_list_choice_share"]
+    put("RPC.rho", rp["rho_pw"], num(rp["rho_pw"]), "descriptives section_2_4_rho_pw_P_vs_list_choice_share")
+    put("RPC.n", rp["n_units"], str(rp["n_units"]), "same")
+    pwr = des["section_2_2_panel_pairwise_rho_pw"]
+    put("PW.min", pwr["min"], num(pwr["min"]), "descriptives section_2_2_panel_pairwise_rho_pw (S-Q)")
+    put("PW.max", pwr["max"], num(pwr["max"]), "same")
+    rc = des["item3_recognition_share_by_model_and_substrate"]
+    for s in SUBS + ["all"]:
+        x = rc["M"][s]
+        put(f"REC.M.{s}", x["share"], f"{x['recognised']} of {x['n']}", "descriptives item3_recognition_share_by_model_and_substrate")
+        for m in MODELS:
+            x = rc["panel_models"][m][s]
+            put(f"REC.{m}.{s}", x["share"], f"{x['recognised']} of {x['n']}", "same")
+    SUBLAB = {"v0.19": "audiophile headphones", "v0.20": "skincare", "v0.21": "cosmetics", "v0.22": "automotive", "v0.23": "premium spirits"}
+    nr = rc["M_not_recognised"]
+    put("REC.M.names", nr, " and ".join(f"{x['brand']} ({SUBLAB[x['substrate']]})" for x in nr), "descriptives item3 M_not_recognised")
+    put("REC.M.n_not", len(nr), str(len(nr)), "same")
     # Declarations, carried verbatim from pre-registration section 9
     import re
     pre_txt = (ROOT / "osf/v64/prereg/PRE_REGISTRATION_v0_64.md").read_text(encoding="utf-8")
