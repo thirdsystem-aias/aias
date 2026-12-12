@@ -7,7 +7,7 @@ Not locked.
 
 Written as r0 on Sat 2026-12-12 (about 06:15 CT) by the AIAS runner from the pre-registrant's decision of Thu 2026-12-10, 12:03 am CT, "(a) one Grounding redesign, pre-registered and locked before t6's answers exist, tested once on t6 (PASS → AIAS 4.0; anything else closes Grounding beside Presence)". The same decision is recorded in AIAS 4.0 DEVIATIONS Entry 2 (commit `c7322d9c`, branch `aias-4.0-gb-notes`): "Grounding gets one redesign, pre-registered and locked before the t6 wave's answers exist and tested once on t6; a PASS makes it AIAS 4.0, anything else closes Grounding. That redesign will have its own pre-registration; this one stays locked and unrun." This file is that pre-registration. Revised to r1 on Sat 2026-12-12 (lane W50) by applying the independent review of r0 (lane W49: 4 blocking items, 16 to fix before the lock, 13 nits) and the pre-registrant's decisions on it of 2026-12-12, 08:03 CT (§17), and by closing, from archived data and the locked functions, the open items of r0 that need no collection (§18).
 
-Revised to r2 on Sat 2026-12-12 (lane W51) by building the scorer, its tests, the dry run, the calibration batch and a rehearsal of Stage 0 from §9, and by reconciling §7, §9, §14 and §18 with that code (§20 lists each change). The code follows r1 in every threshold, bar, seed, count, test and decision. Two points where the built code and the text do not meet are open for the pre-registrant (L11 and L12 in §18), and one reading of the decision of 2026-12-12, 08:38 CT is recorded as a question (L13).
+Revised to r2 on Sat 2026-12-12 (lane W51) by building the scorer, its tests, the dry run, the calibration batch and a rehearsal of Stage 0 from §9, and by reconciling §7, §9, §14 and §18 with that code (§20 lists each change). The code follows r1 in every threshold, bar, seed, count, test and decision. Amended the same day after the pre-registrant's decisions of 11:40 am CT on L11 to L13: §8 is restated from the scorer's own statistic, the code check of RP1 and RP2 on archived t₅ data runs, and §3.5 and §3.6 stand as coded (§17, §20). One point stays open: the calibration batch against the restated §8 has one cell outside the tolerance (L11).
 
 r0 cannot lock. r2 locks only on the pre-registrant's explicit go with no open item (§14, §17), as v0.64's lock did. No clause of this text starts a lock after an interval. No t₆ answer exists (t₆'s first call is not before Fri 2027-02-12 06:00 UTC; t₆ draft r1, tag `t6-prep-r2`, commit `1fc2a4b0`). No model was called for r0 or r1, nothing was spent, and nothing was tagged, deposited or published. The archived-data computations of §1.5 and §8 cost $0 and used no network.
 
@@ -326,11 +326,11 @@ UNDETERMINED closes Grounding in the same way as FAIL: a floor shortfall at t₆
 
 ## §8 Power of GR (what the planned sample can and cannot show)
 
-The sample is fixed by the archive: 44 units rated on G\*_cite at t₅ and 38 rated at both t₄ and t₅, so t₆ is expected to give about 41 to 44 rated units and about 38 in the retest. The calculation is synthetic and uses no study data (`osf/methodology/v1_34/prereg/power_note/joint_pass_sim_v1_34.py`, seed 134080; the first form of the simulation was written for the review of r0).
+The sample is fixed by the archive: 44 units rated on G\*_cite at t₅ and 38 rated at both t₄ and t₅, so t₆ is expected to give about 41 to 44 rated units and about 38 in the retest. The calculation is synthetic and uses no study data. It was restated at r2 (amended 2026-12-12) with the study's own scoring functions: `osf/methodology/v1_34/prereg/power_note/power_sim_scorer_v1_34_r2.py`, 400 worlds per cell, 1,000 permutation draws, 44 rated units with t₅'s category composition and 38 in the overlap, streams spawned from the registered seed 134080. Each world goes through the scorer's `evaluate`, so HG1 to HG3 are v0.42's within-category centred rank correlation ρ_w with permutation p-values, as they will be scored. The first form of the simulation (`joint_pass_sim_v1_34.py`, kept beside it for lineage) used Pearson correlations. The r1 figures came from that Pearson approximation, which overstated the power of the rank statistic.
 
-At n = 44 with 38 units in the retest, the probability of GR = PASS is 0.85, 0.79, 0.62 and 0.36 when the true ρ with Presence is 0, 0.10, 0.20 and 0.30 and the true retest ρ is 0.76. With a true retest ρ of 0.60 the figures are 0.69, 0.64, 0.50 and 0.30. The probability of FAIL is at most 0.10 in each of these cells, and the remainder is MARGINAL (0.15 to 0.60). At n = 41 the PASS figures are 0.82, 0.76, 0.60 and 0.35 (retest 0.76), and 0.67, 0.63, 0.49 and 0.30 (retest 0.60). The one-sided permutation p-value for ρ = 0.50 at n = 30 is 0.0022, so the p < 0.05 condition of CONFIRMED binds little once the unit floor is met; the band of 0.50 is what binds.
+With a true retest ρ of 0.76, the probability of GR = PASS is 0.70, 0.73, 0.57 and 0.37 when the true ρ with Presence is 0, 0.10, 0.20 and 0.30. With a true retest ρ of 0.60 the figures are 0.48, 0.46, 0.40 and 0.21. Each figure carries a Monte Carlo standard error of about 0.025, so the small rise from 0 to 0.10 is noise. The probability of FAIL is 0.01, 0.02, 0.06 and 0.12 at a retest ρ of 0.76, and 0.10, 0.08, 0.07 and 0.17 at 0.60. The remainder is MARGINAL (0.26 to 0.62). The figures are for n = 44 with 38 units in the retest; r1's figures for n = 41 are dropped, since L3 fixes the sample. The one-sided permutation p-value for ρ = 0.50 at n = 30 is 0.0022, so the p < 0.05 condition of CONFIRMED binds little once the unit floor is met; the band of 0.50 is what binds.
 
-Reading: a true separation of 0.20 or less gives a PASS about half of the time or more. A MARGINAL result is likely when the true ρ with Presence is 0.20 to 0.30, and it closes Grounding under §6 even though no test falsified separability. The design accepts that: the bands and the closure rule were fixed by Paper A and Paper B, and the study does not widen them after seeing the L3 values.
+Reading: a true separation of 0.20 or less gives a PASS about half of the time or more when the retest is strong, and less than half when it is 0.60. A MARGINAL result is likely when the true ρ with Presence is 0.20 to 0.30, and it closes Grounding under §6 even though no test falsified separability. The design accepts that: the bands and the closure rule were fixed by Paper A and Paper B, and the study does not widen them after seeing the L3 values.
 
 ---
 
@@ -347,6 +347,7 @@ All under `osf/methodology/v1_34/scripts/`.
 | `config_v1_34.py` | every threshold, seed, pin, file name, the thirteen worlds with their expected GR, and the frozen archived inputs; no logic |
 | `score_v1_34.py` | the scorer: loader, G\*_cite, HG1 to HG4, HG3b, GR, the consequence row, every sensitivity of §7, the quality checks, Stage 0 and Stage 1, the guards |
 | `world_v1_34.py`, `dryrun_v1_34.py` | the record-level synthetic worlds, the dry run of §9.5 and the calibration batch of §9.6 |
+| `parity_t5_v1_34.py` | the code check of RP1 (t₅ half) and RP2 on archived data (§9.4) |
 | `lock_manifest_v1_34.py` | the manifest writer with `--check` and `--check-upload` (§14) |
 | `write_anchor_v1_34.py` | the anchor writer (§14), modelled on v0.64's |
 | `dependencies_v1_34.txt` | the files of earlier studies that the scripts import or read, which the manifest lists |
@@ -377,7 +378,7 @@ Two functions are this study's own copies with the panel as a parameter. `exclud
 
 ### 9.3 Tests
 
-`tests/test_v1_34.py` holds 42 tests, all green. Three need the archived v0.42 and v0.45 folders (`AIAS_V42_DIR`, `AIAS_V45_DIR`) and are skipped without them; one is held back by decision D2 (§9.4, RP1 on the t₅ three-provider set). The tests cover:
+`tests/test_v1_34.py` holds 43 tests, all green, with none skipped when the archived v0.42 and v0.45 folders are given (`AIAS_V42_DIR`, `AIAS_V45_DIR`); four need those folders and skip without them. The tests cover:
 
 1. The pins of §9.1 all match, and the config constants equal the imported ones (permutations, floor, seeds, the S2 seed 113009).
 2. S1: v1.22's `retest_leg` at seed 450046 equals v0.45's component-leg statistic for the same inputs, and at seed 134003 it returns this study's seed.
@@ -390,12 +391,14 @@ Two functions are this study's own copies with the panel as a parameter. `exclud
 9. Stage 0's guard with a planted t₆ file, a planted v0.47 file and planted refs, and with the real refs and tree.
 10. S-TwoModelPC at M = 3 reproduces v1.13's `p_t4` and `c_star_t4` on the t₄ data, to 9 places, on the brand table before the 2026-11-25 erratum (more than 300 values).
 11. The lock manifest's `--check-upload` and the P6 stub's refusal.
+12. The labels of §3.5 and §3.6 against the gate (the confirmation of 2026-12-12, 11:40 am CT): "model changed" leaves a PASS a PASS, and "one provider" reads MARGINAL.
+13. RP1 (t₅ half) and RP2, as a code check (§9.4).
 
 ### 9.4 Parity gates
 
 - **RP0 and the t₄ half of RP1.** On the t₄ three-provider data, through v1.22's `load_wave_real` and v1.13's `gate_statistics` at seed 113009 with no bootstrap, the four ρ_w of v1.13's S2 (cited field, search on) are reproduced to 1e-12: Presence 0.19615339478231963 and 0.31517271024981486, Consistency −0.0390199486285854 and −0.07513306359768175.
 - **RP1 on the L3 counts.** Stage 0's rehearsal reproduces the L3 output file `osf/methodology/v1_34/prereg/l3/l3_archived_counts_v1_34_out.json` bit for bit (SHA-256 `25b10f172d8abf18e1efa9b22996512f83fda4d4157a158d1c2015c64d5dcae1`), and its MQ2, MQ-C and MQ5 values and its two HG1-like and HG2-like legs equal L3's (§9.6a).
-- **RP2 and the t₅ half of RP1, not run.** Reproducing v1.22's Stage 1 verdicts for the S-Cited legs (HB1, HB2, HB4) needs Google's t₅ records, which decision D2 of 2026-12-12 puts out of this study ("compute no three-provider S-Cited values at t₅"). The test exists and refuses to run without a flag that only the pre-registrant sets. The standing parity of the imported functions at t₄ above is the gate that was run. Recorded as L12.
+- **RP2 and the t₅ half of RP1, run as a code check.** By the pre-registrant's decision of 2026-12-12, 11:40 am CT, `parity_t5_v1_34.py` reruns v1.22's own imported functions on the archived t₄ and t₅ data of the three-provider panel and compares the verdict labels with the ones v1.22 published. They reproduce v1.22's published S-Cited verdicts (HB1, HB2 and HB4 CONFIRMED, HB3 UNDETERMINED, GB PASS) and its published Stage 1 verdicts (HB1 MARGINAL, HB2 CONFIRMED, HB3 UNDETERMINED, HB4 CONFIRMED, GB MARGINAL, and the others), with 10,000 permutation draws and the published seeds, on inputs whose SHA-256 equal the published ones. The check is of the code only. This study reports no statistic from Google's grounded answers: the record `prereg/dry_run/rp_parity_t5_v1_34.json` holds verdict labels and nothing computed there enters any v1.34 verdict, sensitivity or table, which is consistent with §3.3 and with decision D2 (no three-provider S-Cited value is analysed or reported at t₅).
 
 ### 9.5 Dry run: thirteen synthetic worlds
 
@@ -421,20 +424,20 @@ Two readings fixed in the code, both inside r1's wording. World 134105 reads MAR
 
 ### 9.6 Calibration batch
 
-Eight cells (HG1's true ρ with Presence at 0, 0.15, 0.30 and 0.40, each crossed with retest ρ of 0.4 and 0.7), 40 worlds per cell, seeds 134200 + 40c + w, 1,000 permutation draws per test, 44 rated units with t₅'s category composition and 38 in the overlap. Each world is built at the level of the unit map (G\*_cite at both waves) with the cell's true correlations, scored by `evaluate`, and the PASS share per cell is compared with the share of §8's simulation at the same parameters. HG3b and HG4 are not simulated, as in §8 (PASS here means HG1 to HG3 all CONFIRMED).
+Eight cells (HG1's true ρ with Presence at 0, 0.15, 0.30 and 0.40, each crossed with retest ρ of 0.4 and 0.7), 40 worlds per cell, seeds 134200 + 40c + w, 1,000 permutation draws per test, 44 rated units with t₅'s category composition and 38 in the overlap. Each world is built at the level of the unit map (G\*_cite at both waves) with the cell's true correlations, scored by `evaluate`, and the PASS share per cell is compared with the PASS share of §8's simulation at the same parameters, as restated at r2 from the scorer's own statistic (400 worlds per cell, `power_sim_scorer_v1_34_r2_out.json`). HG3b and HG4 are not simulated, as in §8 (PASS here means HG1 to HG3 all CONFIRMED). The tolerance of 0.10 is unchanged.
 
-| Cell | ρ with P | retest ρ | Observed PASS share | §8 share | Difference | Within 0.10 |
+| Cell | ρ with P | retest ρ | Observed PASS share | Restated §8 share | Difference | Within 0.10 |
 |---|---|---|---|---|---|---|
-| 0 | 0.00 | 0.4 | 0.100 | 0.201 | −0.101 | no |
-| 1 | 0.00 | 0.7 | 0.700 | 0.828 | −0.128 | no |
-| 2 | 0.15 | 0.4 | 0.125 | 0.171 | −0.046 | yes |
-| 3 | 0.15 | 0.7 | 0.575 | 0.703 | −0.128 | no |
-| 4 | 0.30 | 0.4 | 0.075 | 0.086 | −0.011 | yes |
-| 5 | 0.30 | 0.7 | 0.450 | 0.357 | +0.093 | yes |
-| 6 | 0.40 | 0.4 | 0.075 | 0.033 | +0.042 | yes |
-| 7 | 0.40 | 0.7 | 0.125 | 0.138 | −0.013 | yes |
+| 0 | 0.00 | 0.4 | 0.100 | 0.172 | −0.072 | yes |
+| 1 | 0.00 | 0.7 | 0.700 | 0.640 | +0.060 | yes |
+| 2 | 0.15 | 0.4 | 0.125 | 0.110 | +0.015 | yes |
+| 3 | 0.15 | 0.7 | 0.575 | 0.547 | +0.027 | yes |
+| 4 | 0.30 | 0.4 | 0.075 | 0.077 | −0.003 | yes |
+| 5 | 0.30 | 0.7 | 0.450 | 0.320 | +0.130 | no |
+| 6 | 0.40 | 0.4 | 0.075 | 0.025 | +0.050 | yes |
+| 7 | 0.40 | 0.7 | 0.125 | 0.177 | −0.052 | yes |
 
-Three of eight cells fall outside the tolerance of 0.10, so under r1's rule the batch stops the lock. The text is unchanged and the code is unchanged; this is recorded as L11 (§18). A diagnostic, reported and not part of the rule, ran 400 extra worlds per cell and gives the scorer's own PASS shares of 0.140, 0.670, 0.110, 0.595, 0.062, 0.330, 0.035 and 0.203. The 40-world batch tracks those within its Monte Carlo error (about 0.07), and the gap to §8 is systematic. §8's simulation draws bivariate-normal Pearson correlations, while the scorer's HG1 to HG3 statistic is v0.42's within-category centred rank correlation with a permutation p-value, which has less power and a wider spread at n = 44. §8's own note says a rank statistic on real ranks differs. The reading that follows is one for the pre-registrant: either §8's figures are restated from the scorer's own shares, or the tolerance is changed, or the batch is run against a rank-based reference. None is done here.
+Against r1's Pearson figures three cells were outside (cells 0, 1 and 3, by 0.10 to 0.13). Against the restated §8 seven of eight cells are within 0.10 and cell 5 is outside by 0.130. A batch of 40 worlds has a Monte Carlo standard error of about 0.07 on a share near 0.4, so the cell sits at about 1.8 standard errors. Under the rule above the batch stops the lock. Neither the tolerance, the seeds nor the text were changed in response. This is recorded as L11 (§18).
 
 ### 9.6a Stage 0 rehearsal
 
@@ -565,6 +568,7 @@ This study's sensitivity S-COI (§7) computes the gate without the brands of the
 | 2026-12-10, 12:03 am CT | Grounding gets one redesign study (G\*_cite, this study). PASS makes it eligible for AIAS 4.0 under a calibration pre-registration; a non-PASS result closes Grounding as a separate part; a study never run leaves the question open. | AIAS 4.0 DEVIATIONS Entry 2, commit `c7322d9c` |
 | 2026-12-12, 8:03 am CT | r0 never locks by the passing of time; the lock needs an explicit go (D1). Google's grounded answers are not analysed (D2). A shortage of common models gives the provider-slot retest, labelled (D3). The lock-slip rule is kept, with the availability-record check (D4). NOT RUN closes nothing (D5). Block order is t₆'s decision, recorded as a request (D6). L9 dropped (D7). Economist article identified (D8). Deposit route per the programme's convention (D9). L3 informs only the go (D10). G\*_cite with every choice written out, and the sources-based model drop (P1). Version number v1.34 (P2). Retest t₅ → t₆ is primary; per-run reliability is downgrade only (P4). HG4's input is pinned (P5). The P6 arm is Anthropic and OpenAI only, re-estimated (P6). P3, P7 and P8 accepted. | Pablo's decisions of that date, recorded in `osf/methodology/v1_34/anchor/pablo_decision_grounding_redesign.json` |
 | 2026-12-12, 8:38 am CT | "As you suggest" on the three proposals of r1. (1) If only one provider's model is common to t₅ and t₆ for HG3, run on that one, label the result, and read a PASS as MARGINAL (§3.6). (2) If the calibration pre-registration cannot lock by 2027-02-11, it locks after GR is known and says so, and GR stays unchanged (§6). (3) No three-provider S-Cited value is computed at t₅ and Google's grounded answers are not analysed (D2). | Recorded in `osf/methodology/v1_34/anchor/pablo_decision_grounding_redesign.json`, with the three consequence rows of §6 |
+| 2026-12-12, 11:40 am CT | "As suggested" on L11 to L13. §8 is restated from the scorer's own statistic and the tolerance of §9.6 stays at 0.10 (L11). RP1 (t₅ half) and RP2 run as a code check on archived data, with no Google statistic reported (L12). §3.5 and §3.6 stand as coded: one common model gives the provider-slot retest labelled "model changed" with a PASS kept, and one usable provider at t₆ gives "one provider" with a PASS read as MARGINAL (L13). | Recorded in `osf/methodology/v1_34/anchor/pablo_decision_grounding_redesign.json` |
 | r2, this revision | The wording changes listed in §20 are reconciliations with the code, with no change of threshold, bar, seed, count, test or verdict rule. Three open points are recorded as L11 to L13 (§18). | §20 |
 
 ---
@@ -582,9 +586,9 @@ This study's sensitivity S-COI (§7) computes the gate without the brands of the
 | L7 t₆'s locked text | Open; depends on t₆'s r2 and its lock; every quoted t₆ clause carries [VERIFY AT LOCK] |
 | L8 declarations | Conformed to v1.22 Paper B and v0.64 §9 (§16); AI-use text checked at lock |
 | L9 | Dropped (D7) |
-| L11 calibration batch | Open. Three of eight cells differ from §8 by more than 0.10 (§9.6). Rule of §9.6: the lock stops. Options for the pre-registrant: restate §8 from the scorer's own PASS shares, change the tolerance, or use a rank-based reference. No change made |
-| L12 RP2 and the t₅ half of RP1 | Open. Both need Google's t₅ records, which D2 puts out of the study. The test is written and held behind a flag (§9.4) |
-| L13 reading of decision 1 | Open question. The decision of 8:38 am reads "if only one provider's model is common to t₅ and t₆ for HG3, run on that one, label the result, and read a PASS as MARGINAL". The code follows §3.5 and §3.6 as written: one common model gives the provider-slot retest labelled "model changed" with PASS kept (world 134109), and only a single kept t₆ provider gives "one provider" with PASS read as MARGINAL (world 134110). Which reading is meant needs the pre-registrant's word |
+| L11 calibration batch | Open. §8 restated from the scorer's own statistic (§8). The batch against the restated §8 has seven of eight cells within 0.10 and cell 5 outside by 0.130 (§9.6). Rule of §9.6: the lock stops. Tolerance, seeds and text unchanged. Needs the pre-registrant's word |
+| L12 RP2 and the t₅ half of RP1 | Closed. Run as a code check on archived data and equal to v1.22's published verdicts (§9.4) |
+| L13 reading of decision 1 | Closed by the confirmation of 2026-12-12, 11:40 am CT: §3.5 and §3.6 stand as coded (§17) |
 | L10 Economist input | Closed (§1.4) |
 | Not computed | The S-Cited legs at t₅ on the three-provider set, which D2 puts out of this study. The S-TwoModelPC function is tested at M = 3 on the t₄ data (§9.3); its values for t₆ need t₆'s records |
 
@@ -605,6 +609,7 @@ v0.64-prereg-r3 (§9 to §11); v1.13 pre-registration, scorer and verdicts; v1.1
 - **r2** (this revision; lane W51). Builds the scorer, tests, dry run, calibration batch and Stage 0 rehearsal of §9 and closes L4 for those parts. No threshold, bar, seed, count, test, verdict rule or decision of r1 changed.
   - *Added:* §9.1 file and pin tables, §9.2 guards in detail, §9.3 test list, §9.4 parity results, §9.5 results column, §9.6 calibration table, §9.6a rehearsal values, §9.7 P6 arm; the decision of 2026-12-12, 8:38 am CT in §17; open items L11 to L13.
   - *Text changed to follow the code:* (1) §7 S-House now says what the code does, the three house-portal units left out, where r1 said house matches counted as own-site hits, which the primary already does. (2) §7 S-m now names the denominator m_b, where r1 said "m smoothing". (3) §7 S-Q now describes the typographic-quote coding with the S-Q tables on both sides, which is §2.3 choice 5 and the review's S11, where r1's row said "units at the question level". (4) §9.3 item 5 counted 3⁵ = 243 rows; verdicts take four values, so the gate test has 4⁵ = 1,024 rows. (5) §9.5 states how world 134111 builds "one S1 run plus the arm". (6) §9.1 names the HG1 to HG3 functions as v1.22's `sep_test` and `retest_leg` and adds the pins of v1.13's source-class and brand-domain files and of the v0.42 coder and scorer. (7) §14 adds the manifest, anchor and dependencies tools.
-  - *Not changed, open for the pre-registrant:* the calibration tolerance against §8 (L11), the t₅ three-provider parity (L12) and the reading of decision 1 (L13).
+  - *Open for the pre-registrant at r2 as first written:* the calibration tolerance against §8 (L11), the t₅ three-provider parity (L12) and the reading of decision 1 (L13). The next entry settles L12 and L13 and part of L11.
+- **r2 amended (2026-12-12): L11 to L13 per the pre-registrant's decisions.** (L11) §8 restated from the scorer's own statistic with 400 worlds per cell (new `power_sim_scorer_v1_34_r2.py`, old script kept); the sentence on the Pearson approximation added; r1's n = 41 figures dropped. §9.6's tolerance of 0.10 unchanged; the batch rerun against the restated §8 shows cell 5 outside by 0.130, so L11 stays open. (L12) `parity_t5_v1_34.py` added and the held-back test turned on as a code check; RP1 (t₅ half) and RP2 reproduce v1.22's published verdicts; §9.4 says no Google statistic is reported. (L13) §3.5 and §3.6 unchanged; the confirmation recorded in §17 and in the decision record; one test added. Dry run (13 of 13) and tests (43) rerun. No threshold, bar, seed, count, test or verdict rule changed.
 
 **Reference.** The Economist (2026, December 3). Marketers are rethinking advertising for the AI age.
