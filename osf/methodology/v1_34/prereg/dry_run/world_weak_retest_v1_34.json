@@ -1,0 +1,506 @@
+{
+ "GR_before_labels": "FAIL",
+ "HG1": {
+  "legs": [
+   {
+    "below_n_floor": false,
+    "ci90": [
+     -0.2585,
+     0.2889
+    ],
+    "condition": "S1",
+    "dropped_substrates": {},
+    "n": 51,
+    "p": 0.9493,
+    "per_substrate": {
+     "v19": 8,
+     "v20": 10,
+     "v21": 11,
+     "v22": 13,
+     "v23": 9
+    },
+    "rho_w": 0.0096
+   },
+   {
+    "below_n_floor": false,
+    "ci90": [
+     -0.2587,
+     0.2806
+    ],
+    "condition": "S0",
+    "dropped_substrates": {},
+    "n": 51,
+    "p": 0.9097,
+    "per_substrate": {
+     "v19": 8,
+     "v20": 10,
+     "v21": 11,
+     "v22": 13,
+     "v23": 9
+    },
+    "rho_w": 0.017
+   }
+  ],
+  "verdict": "CONFIRMED"
+ },
+ "HG2": {
+  "legs": [
+   {
+    "below_n_floor": false,
+    "ci90": [
+     -0.2968,
+     0.1021
+    ],
+    "condition": "S1",
+    "dropped_substrates": {},
+    "n": 51,
+    "p": 0.4996,
+    "per_substrate": {
+     "v19": 8,
+     "v20": 10,
+     "v21": 11,
+     "v22": 13,
+     "v23": 9
+    },
+    "rho_w": -0.1075
+   },
+   {
+    "below_n_floor": false,
+    "ci90": [
+     -0.2885,
+     0.096
+    ],
+    "condition": "S0",
+    "dropped_substrates": {},
+    "n": 51,
+    "p": 0.4258,
+    "per_substrate": {
+     "v19": 8,
+     "v20": 10,
+     "v21": 11,
+     "v22": 13,
+     "v23": 9
+    },
+    "rho_w": -0.1255
+   }
+  ],
+  "verdict": "CONFIRMED"
+ },
+ "HG3": {
+  "ci95": [
+   -0.0600724633022253,
+   0.592659823965269
+  ],
+  "n": 38,
+  "n_perm": 10000,
+  "p_perm_one_sided": 0.046495350464953504,
+  "rho_pw": 0.2997375349244566,
+  "seed": 134003,
+  "verdict": "FALSIFIED"
+ },
+ "HG3b": {
+  "n_qualifying_pairs": 0,
+  "p": null,
+  "pairs": [
+   {
+    "n": 24,
+    "pair": [
+     1,
+     2
+    ],
+    "qualifies": false,
+    "rho_w": 0.1864
+   },
+   {
+    "n": 25,
+    "pair": [
+     1,
+     3
+    ],
+    "qualifies": false,
+    "rho_w": 0.4299
+   },
+   {
+    "n": 24,
+    "pair": [
+     2,
+     3
+    ],
+    "qualifies": false,
+    "rho_w": 0.571
+   }
+  ],
+  "rel1": null,
+  "rel3": null,
+  "verdict": "UNDETERMINED"
+ },
+ "HG4": {
+  "label": "cross-time: Coverage comes from its own collection",
+  "legs": [
+   {
+    "below_n_floor": true,
+    "ci90": [
+     -0.0068,
+     0.6645
+    ],
+    "condition": "Cov*",
+    "dropped_substrates": {},
+    "n": 29,
+    "p": 0.0649,
+    "per_substrate": {
+     "v19": 5,
+     "v20": 7,
+     "v21": 5,
+     "v22": 7,
+     "v23": 5
+    },
+    "rho_w": 0.3953
+   }
+  ],
+  "verdict": "UNDETERMINED"
+ },
+ "MQ5": {
+  "failed": false,
+  "flat_substrates": [],
+  "n_rated": 51,
+  "zero_share": 0.2549019607843137
+ },
+ "consequence_row": "FAIL, MARGINAL or UNDETERMINED",
+ "expected_GR": "FAIL",
+ "extra_checks": [
+  "zero reads of Google source fields (a read raises)"
+ ],
+ "google_source_reads": 0,
+ "got_GR": "FAIL",
+ "labels": [],
+ "match": true,
+ "panel": {
+  "hg3_t5_models": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "hg3_t6_models": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "mode": "common panel",
+  "t5": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "t6": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ]
+ },
+ "rated_t6": 51,
+ "seconds": 65.6,
+ "seed": 134104,
+ "sensitivities": {
+  "S-COI": {
+   "GR": "FAIL",
+   "labels": [],
+   "n_rated": 48,
+   "rho": {
+    "HG1": [
+     0.0888,
+     0.109
+    ],
+    "HG2": [
+     -0.0256,
+     -0.0538
+    ]
+   },
+   "rho_hg3": 0.22187933362305576,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "FALSIFIED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Floor10": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 33,
+   "rho": {
+    "HG1": [
+     0.1478,
+     0.1405
+    ],
+    "HG2": [
+     -0.1405,
+     -0.2126
+    ]
+   },
+   "rho_hg3": 0.44946421283677257,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Floor3": {
+   "GR": "FAIL",
+   "labels": [],
+   "n_rated": 87,
+   "rho": {
+    "HG1": [
+     0.148,
+     0.0951
+    ],
+    "HG2": [
+     0.0007,
+     -0.0338
+    ]
+   },
+   "rho_hg3": 0.16194301676432518,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "FALSIFIED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "CONFIRMED"
+   }
+  },
+  "S-House": {
+   "GR": "MARGINAL",
+   "labels": [],
+   "n_rated": 49,
+   "rho": {
+    "HG1": [
+     0.0012,
+     0.0035
+    ],
+    "HG2": [
+     -0.1571,
+     -0.1838
+    ]
+   },
+   "rho_hg3": 0.36740499152280726,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "MARGINAL",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-LOCO": {
+   "v19": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED"
+   },
+   "v20": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED"
+   },
+   "v21": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED"
+   },
+   "v22": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED"
+   },
+   "v23": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED"
+   }
+  },
+  "S-ModelChanged": {
+   "GR": "FAIL",
+   "labels": [],
+   "n_rated": 51,
+   "note": "HG3 as the provider-slot retest (each wave's whole kept panel pooled)",
+   "rho": {
+    "HG1": [
+     0.0096,
+     0.017
+    ],
+    "HG2": [
+     -0.1075,
+     -0.1255
+    ]
+   },
+   "rho_hg3": 0.2997375349244566,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "FALSIFIED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Sources": {
+   "GR": "FAIL",
+   "labels": [],
+   "n_rated": 51,
+   "rho": {
+    "HG1": [
+     -0.0696,
+     -0.039
+    ],
+    "HG2": [
+     -0.1508,
+     -0.2036
+    ]
+   },
+   "rho_hg3": 0.2576381669009693,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "FALSIFIED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Text": {
+   "GR": "FAIL",
+   "labels": [],
+   "n_rated": 51,
+   "rho": {
+    "HG1": [
+     0.0096,
+     0.017
+    ],
+    "HG2": [
+     -0.1075,
+     -0.1255
+    ]
+   },
+   "rho_hg3": 0.2997375349244566,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "FALSIFIED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Uncentred": {
+   "GR": "MARGINAL",
+   "labels": [],
+   "n_rated": 51,
+   "rho": {
+    "HG1": [
+     0.0858,
+     0.0927
+    ],
+    "HG2": [
+     -0.0222,
+     -0.0389
+    ]
+   },
+   "rho_hg3": 0.3337,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "MARGINAL",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-m": {
+   "GR": "FAIL",
+   "labels": [],
+   "n_rated": 51,
+   "rho": {
+    "HG1": [
+     -0.0276,
+     -0.0287
+    ],
+    "HG2": [
+     -0.0871,
+     -0.0987
+    ]
+   },
+   "rho_hg3": 0.28398416780223884,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "FALSIFIED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "_not_available": [
+   "S-TwoModelPC",
+   "S-P6arm",
+   "S-Q"
+  ],
+  "_verdict_changes": {
+   "S-Floor10": {
+    "HG1": [
+     "UNDETERMINED",
+     "CONFIRMED"
+    ],
+    "HG2": [
+     "UNDETERMINED",
+     "CONFIRMED"
+    ],
+    "HG3": [
+     "UNDETERMINED",
+     "FALSIFIED"
+    ]
+   },
+   "S-Floor3": {
+    "HG4": [
+     "CONFIRMED",
+     "UNDETERMINED"
+    ]
+   },
+   "S-House": {
+    "HG3": [
+     "MARGINAL",
+     "FALSIFIED"
+    ]
+   },
+   "S-Uncentred": {
+    "HG3": [
+     "MARGINAL",
+     "FALSIFIED"
+    ]
+   }
+  }
+ },
+ "verdicts": {
+  "HG1": "CONFIRMED",
+  "HG2": "CONFIRMED",
+  "HG3": "FALSIFIED",
+  "HG3b": "UNDETERMINED",
+  "HG4": "UNDETERMINED"
+ },
+ "world": "weak_retest",
+ "world_parameters": {
+  "arm": false,
+  "boost_top": 0.0,
+  "clump": false,
+  "cov_rho": 0.0,
+  "google5": "gemini-4-argon",
+  "google6": "gemini-4-argon",
+  "models5": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "models6": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "n_cov": 60,
+  "own_cap": 1.0,
+  "own_center": -1.7,
+  "own_slope": 2.4,
+  "pop_a": -1.5,
+  "pop_a6": null,
+  "pop_b": 1.0,
+  "retest": 0.15,
+  "rho_gc": 0.0,
+  "rho_gp": 0.0,
+  "share": 0.93,
+  "share6": {}
+ }
+}

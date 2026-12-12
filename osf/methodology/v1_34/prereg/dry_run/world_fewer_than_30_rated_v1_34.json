@@ -1,0 +1,489 @@
+{
+ "GR_before_labels": "UNDETERMINED",
+ "HG1": {
+  "legs": [
+   {
+    "below_n_floor": true,
+    "ci90": [
+     -0.0909,
+     0.9459
+    ],
+    "condition": "S1",
+    "dropped_substrates": {
+     "v19": 2,
+     "v22": 2,
+     "v23": 3
+    },
+    "n": 10,
+    "p": 0.0629,
+    "per_substrate": {
+     "v20": 5,
+     "v21": 5
+    },
+    "rho_w": 0.6583
+   },
+   {
+    "below_n_floor": true,
+    "ci90": [
+     0.0344,
+     1.0
+    ],
+    "condition": "S0",
+    "dropped_substrates": {
+     "v19": 2,
+     "v22": 2,
+     "v23": 3
+    },
+    "n": 10,
+    "p": 0.0397,
+    "per_substrate": {
+     "v20": 5,
+     "v21": 5
+    },
+    "rho_w": 0.7089
+   }
+  ],
+  "verdict": "UNDETERMINED"
+ },
+ "HG2": {
+  "legs": [
+   {
+    "below_n_floor": true,
+    "ci90": [
+     -0.4054,
+     0.3388
+    ],
+    "condition": "S1",
+    "dropped_substrates": {
+     "v19": 2,
+     "v22": 2,
+     "v23": 3
+    },
+    "n": 10,
+    "p": 0.9785,
+    "per_substrate": {
+     "v20": 5,
+     "v21": 5
+    },
+    "rho_w": -0.0253
+   },
+   {
+    "below_n_floor": true,
+    "ci90": [
+     -0.2825,
+     0.8235
+    ],
+    "condition": "S0",
+    "dropped_substrates": {
+     "v19": 2,
+     "v22": 2,
+     "v23": 3
+    },
+    "n": 10,
+    "p": 0.569,
+    "per_substrate": {
+     "v20": 5,
+     "v21": 5
+    },
+    "rho_w": 0.2279
+   }
+  ],
+  "verdict": "UNDETERMINED"
+ },
+ "HG3": {
+  "ci95": [
+   1.0,
+   1.0
+  ],
+  "n": 7,
+  "n_perm": 10000,
+  "p_perm_one_sided": 0.12438756124387561,
+  "rho_pw": 1.0,
+  "seed": 134003,
+  "verdict": "UNDETERMINED"
+ },
+ "HG3b": {
+  "n_qualifying_pairs": 0,
+  "p": null,
+  "pairs": [
+   {
+    "n": 0,
+    "pair": [
+     1,
+     2
+    ],
+    "qualifies": false,
+    "rho_w": null
+   },
+   {
+    "n": 0,
+    "pair": [
+     1,
+     3
+    ],
+    "qualifies": false,
+    "rho_w": null
+   },
+   {
+    "n": 0,
+    "pair": [
+     2,
+     3
+    ],
+    "qualifies": false,
+    "rho_w": null
+   }
+  ],
+  "rel1": null,
+  "rel3": null,
+  "verdict": "UNDETERMINED"
+ },
+ "HG4": {
+  "label": "cross-time: Coverage comes from its own collection",
+  "legs": [
+   {
+    "below_n_floor": true,
+    "ci90": null,
+    "condition": "Cov*",
+    "dropped_substrates": {
+     "v19": 1,
+     "v20": 3,
+     "v21": 4,
+     "v22": 1,
+     "v23": 2
+    },
+    "n": 0,
+    "p": null,
+    "per_substrate": {},
+    "rho_w": null
+   }
+  ],
+  "verdict": "UNDETERMINED"
+ },
+ "MQ5": {
+  "failed": false,
+  "flat_substrates": [],
+  "n_rated": 17,
+  "zero_share": 0.35294117647058826
+ },
+ "consequence_row": "FAIL, MARGINAL or UNDETERMINED",
+ "expected_GR": "UNDETERMINED",
+ "extra_checks": [
+  "zero reads of Google source fields (a read raises)"
+ ],
+ "google_source_reads": 0,
+ "got_GR": "UNDETERMINED",
+ "labels": [],
+ "match": true,
+ "panel": {
+  "hg3_t5_models": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "hg3_t6_models": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "mode": "common panel",
+  "t5": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "t6": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ]
+ },
+ "rated_t6": 17,
+ "seconds": 47.2,
+ "seed": 134106,
+ "sensitivities": {
+  "S-COI": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 16,
+   "rho": {
+    "HG1": [
+     0.6,
+     0.7
+    ],
+    "HG2": [
+     -0.9,
+     -0.4
+    ]
+   },
+   "rho_hg3": 1.0,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Floor10": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 6,
+   "rho": {
+    "HG1": [
+     null,
+     null
+    ],
+    "HG2": [
+     null,
+     null
+    ]
+   },
+   "rho_hg3": null,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Floor3": {
+   "GR": "MARGINAL",
+   "labels": [],
+   "n_rated": 45,
+   "rho": {
+    "HG1": [
+     -0.0749,
+     -0.0083
+    ],
+    "HG2": [
+     0.2621,
+     0.4188
+    ]
+   },
+   "rho_hg3": 0.8689181382593061,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "MARGINAL",
+    "HG3": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-House": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 17,
+   "rho": {
+    "HG1": [
+     0.6583,
+     0.7089
+    ],
+    "HG2": [
+     -0.0253,
+     0.2279
+    ]
+   },
+   "rho_hg3": 1.0,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-LOCO": {
+   "v19": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED"
+   },
+   "v20": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED"
+   },
+   "v21": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED"
+   },
+   "v22": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED"
+   },
+   "v23": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED"
+   }
+  },
+  "S-ModelChanged": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 17,
+   "note": "HG3 as the provider-slot retest (each wave's whole kept panel pooled)",
+   "rho": {
+    "HG1": [
+     0.6583,
+     0.7089
+    ],
+    "HG2": [
+     -0.0253,
+     0.2279
+    ]
+   },
+   "rho_hg3": 1.0,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Sources": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 17,
+   "rho": {
+    "HG1": [
+     0.55,
+     0.6
+    ],
+    "HG2": [
+     -0.1,
+     0.3
+    ]
+   },
+   "rho_hg3": 1.0,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Text": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 17,
+   "rho": {
+    "HG1": [
+     0.6583,
+     0.7089
+    ],
+    "HG2": [
+     -0.0253,
+     0.2279
+    ]
+   },
+   "rho_hg3": 1.0,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-Uncentred": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 17,
+   "rho": {
+    "HG1": [
+     0.6583,
+     0.7089
+    ],
+    "HG2": [
+     -0.0253,
+     0.2279
+    ]
+   },
+   "rho_hg3": 1.0,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-m": {
+   "GR": "UNDETERMINED",
+   "labels": [],
+   "n_rated": 17,
+   "rho": {
+    "HG1": [
+     0.5064,
+     0.557
+    ],
+    "HG2": [
+     -0.1266,
+     0.1266
+    ]
+   },
+   "rho_hg3": 1.0,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "_not_available": [
+   "S-TwoModelPC",
+   "S-P6arm",
+   "S-Q"
+  ],
+  "_verdict_changes": {
+   "S-Floor3": {
+    "HG1": [
+     "CONFIRMED",
+     "UNDETERMINED"
+    ],
+    "HG2": [
+     "MARGINAL",
+     "UNDETERMINED"
+    ],
+    "HG3": [
+     "CONFIRMED",
+     "UNDETERMINED"
+    ]
+   }
+  }
+ },
+ "verdicts": {
+  "HG1": "UNDETERMINED",
+  "HG2": "UNDETERMINED",
+  "HG3": "UNDETERMINED",
+  "HG3b": "UNDETERMINED",
+  "HG4": "UNDETERMINED"
+ },
+ "world": "fewer_than_30_rated",
+ "world_parameters": {
+  "arm": false,
+  "boost_top": 0.0,
+  "clump": false,
+  "cov_rho": 0.0,
+  "google5": "gemini-4-argon",
+  "google6": "gemini-4-argon",
+  "models5": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "models6": [
+   "claude-fable-5-2",
+   "gpt-6-astra"
+  ],
+  "n_cov": 60,
+  "own_cap": 1.0,
+  "own_center": -1.7,
+  "own_slope": 2.4,
+  "pop_a": -2.6,
+  "pop_a6": null,
+  "pop_b": 1.0,
+  "retest": 0.98,
+  "rho_gc": 0.0,
+  "rho_gp": 0.0,
+  "share": 0.93,
+  "share6": {}
+ }
+}

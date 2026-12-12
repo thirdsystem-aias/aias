@@ -1,0 +1,281 @@
+{
+ "all_match": true,
+ "draws": 10000,
+ "kind": "dry run, thirteen worlds (section 9.5)",
+ "phase": "v1.34",
+ "score_v1_34_sha256": "060bb3109606468b155dcda012d9f1dc0472945dd77e83c279cd43cbf455ff28",
+ "scorer_sha256": "f2afe835fc4d731e0c84fc3156d7571bc5785a8d756b983d44c5ac83ff31b8ee",
+ "world_generator_sha256": "8cbaf032450b77ccbe2ae6eb7f7e3bbea1e6b5d4f9c3b5d11bce0e8dcfc1ee6a",
+ "worlds": [
+  {
+   "expected_GR": "PASS",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)"
+   ],
+   "got_GR": "PASS",
+   "labels": [],
+   "match": true,
+   "rated_t6": 50,
+   "seconds": 65.2,
+   "seed": 134101,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   },
+   "world": "null"
+  },
+  {
+   "expected_GR": "FAIL",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)"
+   ],
+   "got_GR": "FAIL",
+   "labels": [],
+   "match": true,
+   "rated_t6": 60,
+   "seconds": 67.5,
+   "seed": 134102,
+   "verdicts": {
+    "HG1": "FALSIFIED",
+    "HG2": "CONFIRMED",
+    "HG3": "CONFIRMED",
+    "HG3b": "CONFIRMED",
+    "HG4": "UNDETERMINED"
+   },
+   "world": "tied_to_presence"
+  },
+  {
+   "expected_GR": "FAIL",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)"
+   ],
+   "got_GR": "FAIL",
+   "labels": [],
+   "match": true,
+   "rated_t6": 48,
+   "seconds": 65.6,
+   "seed": 134103,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "FALSIFIED",
+    "HG3": "CONFIRMED",
+    "HG3b": "CONFIRMED",
+    "HG4": "UNDETERMINED"
+   },
+   "world": "tied_to_consistency"
+  },
+  {
+   "expected_GR": "FAIL",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)"
+   ],
+   "got_GR": "FAIL",
+   "labels": [],
+   "match": true,
+   "rated_t6": 51,
+   "seconds": 65.6,
+   "seed": 134104,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "FALSIFIED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   },
+   "world": "weak_retest"
+  },
+  {
+   "expected_GR": "MARGINAL",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)"
+   ],
+   "got_GR": "MARGINAL",
+   "labels": [],
+   "match": true,
+   "rated_t6": 58,
+   "seconds": 71.8,
+   "seed": 134105,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "MARGINAL",
+    "HG3": "MARGINAL",
+    "HG3b": "UNDETERMINED",
+    "HG4": "CONFIRMED"
+   },
+   "world": "retest_040"
+  },
+  {
+   "expected_GR": "UNDETERMINED",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)"
+   ],
+   "got_GR": "UNDETERMINED",
+   "labels": [],
+   "match": true,
+   "rated_t6": 17,
+   "seconds": 47.2,
+   "seed": 134106,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "UNDETERMINED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   },
+   "world": "fewer_than_30_rated"
+  },
+  {
+   "expected_GR": "UNDETERMINED",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)"
+   ],
+   "got_GR": "UNDETERMINED",
+   "labels": [],
+   "match": true,
+   "rated_t6": 52,
+   "seconds": 71.1,
+   "seed": 134107,
+   "verdicts": {
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
+    "HG3": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   },
+   "world": "mq5_fails"
+  },
+  {
+   "expected_GR": "PASS",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)",
+    "comparator panel holds gemini-4-carbon: True"
+   ],
+   "got_GR": "PASS",
+   "labels": [],
+   "match": true,
+   "rated_t6": 61,
+   "seconds": 72.4,
+   "seed": 134108,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "CONFIRMED"
+   },
+   "world": "gemini_4_carbon_slot"
+  },
+  {
+   "expected_GR": "PASS",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)",
+    "label 'model changed': True; HG3 mode: provider-slot retest"
+   ],
+   "got_GR": "PASS",
+   "labels": [
+    "model changed"
+   ],
+   "match": true,
+   "rated_t6": 65,
+   "seconds": 74.7,
+   "seed": 134109,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "CONFIRMED",
+    "HG3b": "CONFIRMED",
+    "HG4": "CONFIRMED"
+   },
+   "world": "openai_slot_replaced"
+  },
+  {
+   "expected_GR": "MARGINAL",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)",
+    "label 'one provider' and PASS lowered to MARGINAL: True"
+   ],
+   "got_GR": "MARGINAL",
+   "labels": [
+    "one provider"
+   ],
+   "match": true,
+   "rated_t6": 75,
+   "seconds": 78.1,
+   "seed": 134110,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "CONFIRMED",
+    "HG3b": "CONFIRMED",
+    "HG4": "MARGINAL"
+   },
+   "world": "one_provider"
+  },
+  {
+   "expected_GR": "PASS",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)",
+    "S-P6arm differs from the primary: True"
+   ],
+   "got_GR": "PASS",
+   "labels": [],
+   "match": true,
+   "rated_t6": 59,
+   "seconds": 81.4,
+   "seed": 134111,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "CONFIRMED"
+   },
+   "world": "p6_arm"
+  },
+  {
+   "expected_GR": "MARGINAL",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)",
+    "HG4 FALSIFIED with HG1 to HG3 CONFIRMED: True"
+   ],
+   "got_GR": "MARGINAL",
+   "labels": [],
+   "match": true,
+   "rated_t6": 58,
+   "seconds": 72.7,
+   "seed": 134112,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "FALSIFIED"
+   },
+   "world": "hg4_falsified"
+  },
+  {
+   "expected_GR": "MARGINAL",
+   "extra_checks": [
+    "zero reads of Google source fields (a read raises)",
+    "HG3b FALSIFIED with HG1 to HG3 CONFIRMED: True"
+   ],
+   "got_GR": "MARGINAL",
+   "labels": [],
+   "match": true,
+   "rated_t6": 106,
+   "seconds": 71.9,
+   "seed": 134113,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "CONFIRMED",
+    "HG3": "CONFIRMED",
+    "HG3b": "FALSIFIED",
+    "HG4": "CONFIRMED"
+   },
+   "world": "hg3b_falsified"
+  }
+ ]
+}
