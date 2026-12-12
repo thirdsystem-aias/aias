@@ -1,0 +1,183 @@
+{
+ "D1_scale_t5": {
+  "G_star_cite_distribution": {
+   "max": 28.5714,
+   "mean": 4.978679545454546,
+   "median": 0.0,
+   "min": 0.0,
+   "n": 44,
+   "q25": 0.0,
+   "q75": 7.1875,
+   "sd": 7.888557274408741
+  },
+  "c_b_among_rated": {
+   "max": 32.0,
+   "mean": 13.977272727272727,
+   "median": 13.5,
+   "min": 6.0,
+   "n": 44,
+   "q25": 7.75,
+   "q75": 18.0,
+   "sd": 7.11109452118703
+  },
+  "note": "G*_cite,t5 on the Anthropic and OpenAI answers, v1.34 Stage 0 rehearsal file",
+  "per_category": {
+   "v0.19": {
+    "at_zero": 3,
+    "rated": 9,
+    "units": 16
+   },
+   "v0.20": {
+    "at_zero": 6,
+    "rated": 9,
+    "units": 24
+   },
+   "v0.21": {
+    "at_zero": 7,
+    "rated": 11,
+    "units": 24
+   },
+   "v0.22": {
+    "at_zero": 5,
+    "rated": 5,
+    "units": 24
+   },
+   "v0.23": {
+    "at_zero": 7,
+    "rated": 10,
+    "units": 24
+   }
+  },
+  "rated": 44,
+  "share_at_zero": 0.6363636363636364
+ },
+ "D2_spread": {
+  "C_star_AIAS_3_0": {
+   "max": 100.0,
+   "mean": 91.70854616127725,
+   "median": 94.53601953601954,
+   "min": 53.39105339105339,
+   "n": 70,
+   "q25": 88.60970524573466,
+   "q75": 97.61904761904762,
+   "sd": 9.341847982214992
+  },
+  "Cov_star_AIAS_3_0": {
+   "max": 50.0,
+   "mean": 22.977015696064626,
+   "median": 22.370847814216717,
+   "min": 3.519035986882929,
+   "n": 51,
+   "q25": 16.47551451450292,
+   "q75": 27.338375447798704,
+   "sd": 8.742717122076357
+  },
+  "G_star_cite_t5": {
+   "max": 28.5714,
+   "mean": 4.978679545454546,
+   "median": 0.0,
+   "min": 0.0,
+   "n": 44,
+   "q25": 0.0,
+   "q75": 7.1875,
+   "sd": 7.888557274408741
+  },
+  "P_AIAS_3_0": {
+   "max": 100.0,
+   "mean": 50.9589947089947,
+   "median": 45.679012345679006,
+   "min": 0.0,
+   "n": 112,
+   "q25": 34.5679012345679,
+   "q75": 65.43209876543209,
+   "sd": 18.963789823418153
+  }
+ },
+ "D3_cross_wave_legs": {
+  "label": "cross-wave and descriptive: G*_cite at t5 against the scores AIAS 3.0 released for the t4 week; bands of v1.13 (0.30, 0.50) read for orientation only",
+  "legs": {
+   "C_star": {
+    "band_label_single_leg": "CONFIRMED",
+    "below_n_floor": false,
+    "dropped_substrates": {},
+    "n": 43,
+    "n_substrates": 5,
+    "per_substrate": {
+     "v0.19": 9,
+     "v0.20": 9,
+     "v0.21": 10,
+     "v0.22": 5,
+     "v0.23": 10
+    },
+    "rho_w": 0.08771133873838059
+   },
+   "Cov_star": {
+    "band_label_single_leg": "MARGINAL",
+    "below_n_floor": false,
+    "dropped_substrates": {
+     "v0.22": 4
+    },
+    "n": 30,
+    "n_substrates": 4,
+    "per_substrate": {
+     "v0.19": 9,
+     "v0.20": 6,
+     "v0.21": 8,
+     "v0.23": 7
+    },
+    "rho_w": -0.38860305280819646
+   },
+   "P": {
+    "band_label_single_leg": "CONFIRMED",
+    "below_n_floor": false,
+    "dropped_substrates": {},
+    "n": 44,
+    "n_substrates": 5,
+    "per_substrate": {
+     "v0.19": 9,
+     "v0.20": 9,
+     "v0.21": 11,
+     "v0.22": 5,
+     "v0.23": 10
+    },
+    "rho_w": 0.1506950318226641
+   }
+  },
+  "p_values": "not computed (no permutation draws)"
+ },
+ "D4_overlap_t5": {
+  "G_and_Cov_per_category": {
+   "v0.19": 9,
+   "v0.20": 6,
+   "v0.21": 8,
+   "v0.22": 4,
+   "v0.23": 7
+  },
+  "G_and_Cov_rated": 34,
+  "G_and_P_and_C_and_Cov_rated": 34,
+  "G_rated": 44,
+  "categories_with_5_or_more": 4,
+  "four_score_per_category": {
+   "v0.19": 9,
+   "v0.20": 6,
+   "v0.21": 8,
+   "v0.22": 4,
+   "v0.23": 7
+  },
+  "meets_unit_floor_30": true
+ },
+ "draws": {
+  "bootstrap": 0,
+  "permutation": 0
+ },
+ "label": "SEEN descriptive checks, computed before the plan was fixed; nothing here is a verdict and no rule of the pre-registration was tuned on these values",
+ "pins": {
+  "profile_ref": "9b1bd3b4c15374bfb5fa7e6cd07260197aa857e2",
+  "profile_sha256": "4dfbc915a229ef3a43313577dd111999c28252385d8db50e2f849e09d7fb77af",
+  "stage0_ref": "96c8d040",
+  "stage0_sha256": "6ff567525fc66f22bc408236864014c9f6de48626f1de94efe823ab763754832",
+  "v113_scorer_blob": "7ac062d998fb7f3c3c38d8138af7bab041b2ab58",
+  "v113_scorer_sha256": "fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641"
+ },
+ "units": 112
+}
