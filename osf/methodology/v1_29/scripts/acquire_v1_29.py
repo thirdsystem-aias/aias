@@ -51,14 +51,14 @@ PAID_COLLECTION = re.compile(r"acquire_v[0-9][0-9_.]*\.py\b.*--collect")
 PANEL = [
     {"model_id": "claude-fable-5-2", "provider": "anthropic"},
     {"model_id": "gpt-6-astra", "provider": "openai"},
-    {"model_id": "gemini-4-argon", "provider": "google"},
+    {"model_id": "gemini-4-carbon", "provider": "google"},
 ]
 RUNS = [1, 2, 3]
 ARMS = ["P0", "P1", "C0"]
 N_PROBES, EXPECTED_TOTAL, MAX_PASSES = 145, 1305, 2
 ORDER_SEED = 129100
-PRICES = {"claude-fable-5-2": (8.0, 40.0), "gemini-4-argon": (4.0, 20.0),
-          "gpt-6-astra": (10.0, 50.0)}         # US$ per 1M tokens in / out, vendor pages read 2026-12-03 (v1.26 record)
+PRICES = {"claude-fable-5-2": (8.0, 40.0), "gemini-4-carbon": (4.0, 20.0),
+          "gpt-6-astra": (10.0, 50.0)}         # US$ per 1M tokens in / out, vendor pages read 2026-12-03 (v1.26 record); Google row: Carbon, Standard, Entry PL-3
 CAP_USD, PAUSE_USD = 50.0, 48.0
 IN_WORST, OUT_WORST = 200, 16384
 # section 6.2: the guards (lock tag, OSF anchor, set anchor, queue record, no other paid collection, availability
@@ -443,7 +443,7 @@ def collect_core(specs, probes_sha, dispatch, call_with_retry, served_ok, pause,
 
 # ------------------------------------------------------------------ dry run (no network)
 def fake_dispatch(tokens_out=None):
-    tokens_out = tokens_out or {"claude-fable-5-2": 638, "gemini-4-argon": 1069, "gpt-6-astra": 393}
+    tokens_out = tokens_out or {"claude-fable-5-2": 638, "gemini-4-carbon": 1069, "gpt-6-astra": 393}
 
     def make(provider):
         def call(model_id, prompt, search, system=None):

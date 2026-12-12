@@ -34,3 +34,49 @@ SHA-256 (frozen; any change after this entry is a new pre-registration):
 | `postlock/set_calls_v1_29.jsonl` | `4c437c6ef862aee1f4fff949b4519439cc0fde0dcd7db417fc0407f408274459` |
 
 Next, in order (Entry 0 Part H): OSF deposit of `postlock/` with SHA-256 verified, `postlock/set_anchor_v1_29.json` (probe file SHA-256 and OSF verification time), then the queue record and `--collect`. Effect on inference: none; the set is fixed before any answer exists.
+
+## Entry PL-3 (ex ante, Sat 2026-12-12, drafted 14:36 CST = 20:36 UTC, decided 16:42 CST = 22:42 UTC, written 16:49 CST = 22:49 UTC by the clock): Gemini 4 Argon is redirected to Gemini 4 Carbon from Dec 15; Carbon takes Google's slot
+
+Type: ex ante, before any collection call. The first collection call is not before Sat 2026-12-19 06:00 UTC.
+
+What happened. Google's deprecations page lists `gemini-4-argon` with a shutdown date of December 15, 2026 and the recommended replacement `gemini-4-carbon`. Its text: "API requests to `gemini-4-argon` will automatically route to `gemini-4-carbon` at Gemini 4 Carbon rates." The model page for Argon says the same. Carbon has been generally available since November 10, 2026, and its Standard rates match Argon's ($4.00 in, $20.00 out per million tokens, thinking tokens billed as output). The pages were read on 2026-12-12 at about 19:22 UTC (record `vendor_pages_t6_r2.txt` on branch `t6-prep-r2`, with URL, HTTP status and SHA-256 per page). They were not read again for this entry, and no model was called. Before this entry, v1.29's availability record held no Google entry.
+
+Which rule applies. §3.2 and §13 rule 3 send a model retired or redirected before or during the window to v0.45 §4.3's replacement rule, with an entry before the replacement's first call. Applied as written:
+
+1. Clause 1 is met. Google's page shows the ID shut down on December 15, before the first call of the window (Dec 19). After that date a request to `gemini-4-argon` would be served by Carbon, which MC_Served does not accept (the served ID must equal the requested ID or be a dated snapshot of it). Calls sent under the Argon ID would be billed and then excluded.
+2. Clause 2 names the replacement: the one the vendor names on its deprecation page, `gemini-4-carbon`. Carbon is asked v1.29's design exactly: the same 145 probes, three runs, S0 with no tools, no system prompt, no temperature, top-p, top-k or reasoning-effort parameter, 16,384 output tokens, synchronous, the same order and seeds.
+3. Clause 3 keeps Carbon's answers out of any test that compares a wave with Paper A's recorded Gemini 4 Argon answers. In v1.29 that is H32b_Retest (P0 against Paper A's answers).
+4. Clause 4: Carbon's price is read on Google's pricing page (Standard, $4.00 / $20.00) and goes into the price table before its first call.
+5. Clause 5: this entry comes before Carbon's first call, the lock manifest is refreshed, the changed files are re-deposited on OSF, and Pablo is told before the first call. The script change is limited to the panel entry and the price table.
+
+Cost with Carbon in the slot (estimate, no model call). v0.49 r4 measured Carbon against Argon on search-off calls: 1.827 on the per-call mean and 1.895 on the 90th percentile (12 Carbon calls, `osf/v49/prereg/cost_carbon_r4_out.txt` at tag `v0.49-prereg-r1`). v1.29 sends no search-on call, so the ratios match its condition, but they come from 12 calls on other probes. Applied to v1.26's Argon usage: Carbon central $17.16 (Argon $9.39), high $22.50 (Argon $11.87). Collection central $37.10; high $51.14. Spend recorded so far: $0.2202 (set building $0.1883, first trial $0.0319; the r3 trial's $0.0268 sits in a file the guard doesn't read). Central total with spend: $37.32, $10.68 under the pause. High total with spend: $51.36, $3.36 over the pause and $1.36 over the cap. High without the 10% re-send allowance: $46.71, $1.29 under the pause. The locked formula (collection high plus set building at its worst, $6.02) gives $57.16. Carbon's per-call guard reservation stays $0.3285 (same price).
+
+Effect on inference. Pablo decided on Sat 2026-12-12 at 16:42 CST (22:42 UTC):
+
+1. Gemini 4 Carbon takes Google's slot under the replacement rule (§3.2, §13 rule 3, v0.45 §4.3).
+2. Carbon's answers enter H32b_Parallel (P0 against P1, same model, same session). The verdict file flags them "Google slot filled by replacement". H32b_Retest, and any other analysis that compares with Paper A's recorded Argon answers, runs on Claude Fable 5.2 and GPT-6 Astra only. It's labelled reduced panel and falls under §4.4's drop rule: CONFIRMED becomes MARGINAL, and FALSIFIED and MARGINAL stand.
+3. Only the locked acquisition script's panel entry and price row change, plus Carbon in the availability record's model list. The files are listed below. The tests were re-run and the lock manifest refreshed. The changed files are deposited on OSF before Dec 19.
+4. The $48 pause and the $50 cap stay unchanged. At the high estimate the pause falls in the re-send pass, after all 1,305 first sends (after runs 1, 2 and 3 the spend is $15.72, $31.21 and $46.71 at the high estimate). Missing re-send cells are handled by §4.4 and MC_Complete; this is not VOID.
+
+Files changed. All paths are under `osf/methodology/v1_29/`. SHA-256 before and after:
+
+| File | Before | After |
+|---|---|---|
+| `scripts/acquire_v1_29.py` | `e4be852324b0d45856d7772ab41111247543efb2dfd12c426eca2d9a107e542a` | `f9417620cfb91d44123c985efe7f75ad38cdaff7a9b3136f6bc0712ebd6c0806` |
+| `data/availability_v1_29.json` | `7fa4168f45d63c3d0757677c5515bd59cf3378b82cacaafb6c16f1d31b41ea0f` | `46e7fb8b746b828f284067d0710806501586c1c4e48c7ecfcc3fb25940c0bf20` |
+| `dryrun/dry_run_acquire_v1_29.json` | `b0fea2214970856fce91247ba48cb5cc5c2f98fd4e88d40f305bf8eabf707a88` | `28bdcaf07b6ca64fdb84a287e3295ae8311967394d977e21b2f01c4f124fcf12` |
+| `prereg/LOCK_MANIFEST_v1_29.sha256` | `0e9d1bb640acc03b0c648dab45c25910a9dac6e74892a1959851f3a7e6bef6d6` | `7ab38e25ca335176230852eedf34eeab81877bcbba6515ea410a4444aebd2828` |
+| `postlock/DEVIATIONS_continued_v1_29.md` | `4c57ba3ac7ae59e2d4611289fb662643404e2ac6bd4b231283310e1683d0c535` | this file, with this entry; its hash is in the deposit record |
+
+What changed in each:
+
+- `scripts/acquire_v1_29.py`: the Google entry of `PANEL` reads `gemini-4-carbon` (was `gemini-4-argon`); the `PRICES` row for it reads `(4.0, 20.0)`, the same rates, with a comment naming this entry; the dry run's fake token table carries the same key (1069 output tokens, the value it had for Argon), because it is indexed by the panel's IDs. Nothing else in the script changed.
+- `data/availability_v1_29.json`: an entry for `gemini-4-carbon` with `available` false, no read time, no URL and no quoted text. The record is filled in the 48 hours before the first collection call (§3.2), so the guard refuses until then. Fable 5.2 and GPT-6 Astra have no entry yet either, for the same reason.
+- `dryrun/dry_run_acquire_v1_29.json`: regenerated by `acquire_v1_29.py --dry-run`. The only difference is the model key in `per_model`. 1,305 specs, 435 per model, spend at the fake token counts $29.3895, and the guard's pause after 74 calls at $48.5239, as before.
+- `prereg/LOCK_MANIFEST_v1_29.sha256`: the three lines for the files above carry the new hashes; the other 66 lines are unchanged.
+
+Tests. The v1.29 test file (`scripts/tests/test_v1_29.py`) ran with every socket blocked and no key: 30 tests, OK, after the change. `shasum -a 256 -c` on the refreshed manifest passes.
+
+What this entry doesn't change. The scorer (`scripts/score_v1_29.py`) is not changed. As locked, it names `gemini-4-argon` in its model list and panel, so it would not count answers requested under `gemini-4-carbon`, and it has no flag for a replaced slot. Decision 2 therefore isn't applied by the locked scorer yet. A change that applies it needs its own entry, before collection starts or before scoring, and isn't made here. The collection step doesn't depend on it.
+
+Deposit. The lock deposit held `prereg/` and `anchor/` (37 files). The refreshed manifest and this file replace their earlier copies on OSF `ec6wh` under `methodology/v1_29/`. The script, the availability record and the dry-run record weren't in the lock deposit (the manifest holds their hashes) and are deposited beside them under `scripts/`, `data/` and `dryrun/`. Every file's SHA-256 is checked against the public OSF API before Dec 19, and the deposit is recorded.

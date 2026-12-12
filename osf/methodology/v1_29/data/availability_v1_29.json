@@ -22,6 +22,13 @@
     "| gpt-6.2-sol | $2.00 | $10.00 | $0.10 | $2.50 | $5.00 |  (Standard flagship table)",
     "no deprecation note for gpt-6.2-sol"
    ]
+  },
+  "gemini-4-carbon": {
+   "available": false,
+   "read_utc": null,
+   "url": null,
+   "quoted": [],
+   "note": "Entry PL-3: Google slot of the collection panel. Not read yet; filled in the 48 h before the first collection call (section 3.2), with the page read and its time."
   }
  }
 }
