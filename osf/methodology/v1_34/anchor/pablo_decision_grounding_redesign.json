@@ -14,6 +14,19 @@
       "decision": "Continue with the recommended defaults D1 to D10 and P1 to P9 of the independent review of r0. Google's grounded answers are not analysed. The lock needs an explicit go with no open item; no automatic lock.",
       "rule": "v0.64 section 11 item 3",
       "recorded": "2026-12-12, pre-registration r1 (before the lock; no t6 answer exists)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "8:38 am CT",
+      "decision": "As you suggest, for the build of the scorer (lane W51): (1) if only one provider's model is common to t5 and t6 for HG3, run on that one, label the result, and read a PASS as MARGINAL (r1 section 3.6); (2) if the AIAS 4.0 calibration pre-registration cannot lock by 2027-02-11, it locks after GR is known and says so, and GR stays unchanged (r1 section 6); (3) compute no three-provider S-Cited values at t5, because Google's grounded answers are not analysed (D2).",
+      "rule": "r1 section 3.6 and section 6 (the drafter's proposals, accepted: 'As you suggest'); D2 of 2026-12-12, 8:03 am CT",
+      "recorded": "2026-12-12, pre-registration r2 build (before the lock; no t6 answer exists)"
     }
-  ]
+  ],
+  "consequence": {
+    "PASS": "G*_cite becomes eligible for AIAS 4.0 under its calibration pre-registration. That calibration runs under a new AIAS 4.0 calibration pre-registration (P8): the locked `aias-4-0-prereg-r1` stays unrun and reads only v1.22's GB, per its Entry 2. Before any calibration that combines Grounding with another part, that part's separability from the frozen G*_cite values is computed on the same units under the single-estimate bands. A FALSIFIED result there turns the PASS into FAIL and the next row applies (as v1.16 §8). A Grounding Paper B on G*_cite may be pre-registered later.",
+    "FAIL, MARGINAL or UNDETERMINED": "Grounding is closed as a separate AIAS part. It is reported beside Presence (P3), G* and G*_cite remain available as descriptions, and there is no further Grounding redesign: no new Grounding statistic, no re-run of this study with other settings, and no sensitivity, secondary result or later wave that turns this verdict into a PASS. The result is published with the prominence of a pass (v1.16 §8 wording).",
+    "NOT RUN": "Nothing closes. The study records NOT RUN with the date, and the pre-registrant decides what follows. Every verdict already computed on t₆ binds."
+  },
+  "consequence_source": "PRE_REGISTRATION_v1_34.md section 6, fixed before the lock; the scorer reads these rows (score_v1_34.consequence). A change to the section needs a new revision and a new go."
 }
