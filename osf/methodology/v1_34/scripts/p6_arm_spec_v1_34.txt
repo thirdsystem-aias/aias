@@ -1,0 +1,22 @@
+v1.34 P6 contingent arm: specification (pre-registration section 5, r2 wording).
+
+Status: NOT CODED. The arm cannot be coded until the t6 pre-registration locks, because its probe wording, run counts and file
+names come from that lock. This file records what the arm must do. p6_arm_v1_34.py is a stub that refuses to run.
+
+What the arm is
+  An optional extra set of t6 search-on (S1) runs, collected only if the t6 pre-registration provides it, that supply calls to
+  G*_cite when t6's own S1 runs fall short of the answered-90-percent rule. It exists to make world 134111 (p6_arm) meaningful.
+
+Rules the future code must follow
+  1. Same selection as the primary: provider in {anthropic, openai} before any source field is read; Google records are
+     never selected or parsed.
+  2. Same field: search.citations. Same rating floor (c_b >= 6, a D_b present), same five-per-category drop, same MQ rules.
+  3. The primary verdict is computed on t6's own S1 runs only. The arm enters only as sensitivity S-P6arm, which pools the arm's
+     answered calls with the primary's. S-P6arm must be reported beside the primary and cannot replace it.
+  4. The arm's records carry the same t6 reference pattern as the primary, so Stage 0's guard sees them. Stage 0 stays frozen
+     before any t6 record exists.
+  5. The arm adds no hypothesis, threshold, bar or seed. It uses the seeds of section 3.7.
+  6. If the arm's calls and the primary's disagree on a verdict, the primary governs and the disagreement is reported.
+
+Open until the t6 lock: file names, run counts, the arm's identifier in the t6 records, and its loader in score_v1_34.py
+(load_arm_answers currently reads nothing and reports NOT RUN).
