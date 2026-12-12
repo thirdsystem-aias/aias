@@ -23,6 +23,8 @@ WORLDS = {
     "not_run":            {"gr": None, "coupling": 0.0, "world_seed": 4106},          # Stage 1 file absent
     "unreadable_stage1":  {"gr": "GARBAGE", "coupling": 0.0, "world_seed": 4107},     # not JSON: refused
     "parity_fail":        {"gr": "PASS", "coupling": 0.0, "world_seed": 4108},        # rated count off by one: refused
+    "not_run_file":       {"gr": "NOT RUN", "coupling": 0.0, "world_seed": 4109},     # v1.34's own NOT RUN record
+    "one_provider_pass":  {"gr": "PASS", "coupling": 0.0, "world_seed": 4110},        # PASS with 'one provider': refused
 }
 
 
@@ -31,12 +33,16 @@ def build(root, name, folder):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     if spec["gr"] is None:
-        return folder / "stage1.json", folder / "units.csv"
+        return folder / "stage1.json", folder / "stage1_units_v1_34.csv"
+    if spec["gr"] == "NOT RUN":
+        (folder / "stage1.json").write_text(json.dumps({"GR": "NOT RUN", "status": "NOT RUN"}), encoding="utf-8")
+        return folder / "stage1.json", folder / "stage1_units_v1_34.csv"
     if spec["gr"] == "GARBAGE":
         (folder / "stage1.json").write_text("{not json", encoding="utf-8")
-        return folder / "stage1.json", folder / "units.csv"
+        return folder / "stage1.json", folder / "stage1_units_v1_34.csv"
     A = S.load_v113(root)
     prof = S.read_profile(root)
+    inv = {(CFG.SUBSTRATE_NAMES[s], ck): (s, b) for (s, b), ck in S.read_coder_keys(root).items()}
     rng = random.Random(spec["world_seed"])
     k = spec["coupling"]
     rows, G, p0, p1, c0, c1 = [], {}, {}, {}, {}, {}
@@ -64,21 +70,42 @@ def build(root, name, folder):
             c0[key] = cv0
         if cv1 is not None:
             c1[key] = cv1
-        rows.append([substrate, brand, c_b, o_b, "" if g is None else repr(g), int(rated),
+        s_short, bid = inv[key]
+        rows.append([s_short, f"{s_short}|{bid}", "" if g is None else repr(g), c_b, o_b, int(rated),
                      "" if pv0 is None else repr(pv0), "" if pv1 is None else repr(pv1),
                      "" if cv0 is None else repr(cv0), "" if cv1 is None else repr(cv1)])
 
     def leg(y):
-        return {"rho_w": A.sep_leg(G, y, seed=0, n_perm=0, n_boot=0, centred=True, sided="two")["rho_w"]}
+        L = A.sep_leg(G, y, seed=0, n_perm=0, n_boot=0, centred=True, sided="two")
+        return {"n": L["n"], "rho_w": round(L["rho_w"], CFG.V134_STAGE1_RHO_DP)}     # v1.34 writes rho_w to 4 decimals
     n_rated = len(G) + (1 if name == "parity_fail" else 0)
-    stage1 = {"GR": spec["gr"], "labels": ["model changed"] if spec["gr"] == "PASS" else [],
+    stage1 = {"GR": spec["gr"], "labels": (["one provider", "reduced panel"] if name == "one_provider_pass" else ["model changed", "reduced panel"]) if spec["gr"] == "PASS" else ["reduced panel"],
               "results": {"rated_t6": n_rated,
                           "HG1": {"verdict": "CONFIRMED", "legs": [leg(p1), leg(p0)]},
                           "HG2": {"verdict": "CONFIRMED", "legs": [leg(c1), leg(c0)]},
                           "HG4": {"verdict": "MARGINAL", "legs": [leg(prof["Cov"])]}}}
     (folder / "stage1.json").write_text(json.dumps(stage1, indent=1, sort_keys=True), encoding="utf-8")
-    with open(folder / "units.csv", "w", newline="", encoding="utf-8") as f:
+    with open(folder / "stage1_units_v1_34.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(CFG.V134_UNIT_COLUMNS)
         w.writerows(rows)
-    return folder / "stage1.json", folder / "units.csv"
+    return folder / "stage1.json", folder / "stage1_units_v1_34.csv"
+
+
+def stage1_doc_from_units(A, g6, profile, gr="PASS", labels=("model changed", "reduced panel")):
+    """A Stage 1 JSON document in the shape v1.34 r3 writes (GR and labels at top level; results.rated_t6, HG1, HG2 legs in the
+    order S1 then S0, HG4), with every leg computed from a per-unit table by the scorer's own functions. Used to run the
+    calibration end to end on a real per-unit table (the t5 rehearsal copy) as if it were t6's."""
+    G = {k: v["G"] for k, v in g6.items() if v["G"] is not None}
+
+    def leg(y, cond):
+        L = A.sep_leg(G, y, seed=0, n_perm=0, n_boot=0, centred=True, sided="two")
+        return {"condition": cond, "n": L["n"], "rho_w": round(L["rho_w"], CFG.V134_STAGE1_RHO_DP)}
+
+    def col(c):
+        return {k: v[c] for k, v in g6.items() if v[c] is not None}
+    return {"GR": gr, "labels": list(labels), "status": "RUN",
+            "results": {"rated_t6": len(G),
+                        "HG1": {"verdict": "CONFIRMED", "legs": [leg(col("P_S1"), "S1"), leg(col("P_S0"), "S0")]},
+                        "HG2": {"verdict": "CONFIRMED", "legs": [leg(col("C_S1"), "S1"), leg(col("C_S0"), "S0")]},
+                        "HG4": {"verdict": "MARGINAL", "legs": [leg(profile["Cov"], "Cov*")]}}}

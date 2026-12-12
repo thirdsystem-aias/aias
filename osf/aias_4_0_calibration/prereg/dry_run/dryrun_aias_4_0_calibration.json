@@ -71,6 +71,43 @@
     "row": "NOT_RUN"
    }
   },
+  "not_run_file": {
+   "expected": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "NOT_RUN"
+   },
+   "match": true,
+   "observed": {
+    "files": [
+     "aias_4_0_calibration_checks.json",
+     "aias_4_0_calibration_inputs.json",
+     "aias_4_0_calibration_row.json",
+     "aias_4_0_release_record.json"
+    ],
+    "released": false,
+    "row": "NOT_RUN"
+   }
+  },
+  "one_provider_pass": {
+   "expected": {
+    "files": [],
+    "released": false,
+    "row": "REFUSED"
+   },
+   "match": true,
+   "observed": {
+    "files": [],
+    "reason": "a PASS carrying the label 'one provider' contradicts v1.34 section 3.6 (read as MARGINAL)",
+    "released": false,
+    "row": "REFUSED"
+   }
+  },
   "parity_fail": {
    "expected": {
     "files": [

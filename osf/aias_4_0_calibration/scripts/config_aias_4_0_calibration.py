@@ -32,6 +32,11 @@ STAGE0_REF = "96c8d040"
 STAGE0_PATH = "osf/methodology/v1_34/prereg/stage0_rehearsal/stage0_t5_gcite_v1_34.json"
 STAGE0_SHA = "6ff567525fc66f22bc408236864014c9f6de48626f1de94efe823ab763754832"
 
+# rehearsal copy of the t5 table (v1.34 r3), used by the tests as the end-to-end fixture
+REHEARSAL_REF = "4f5d5a16"
+REHEARSAL_PATH = "osf/methodology/v1_34/prereg/stage0_rehearsal/stage0_t5_units_v1_34.csv"
+REHEARSAL_SHA = "55eabb5bb63dc26a226cc01e687b54aefe61f8efb6fba108c02e0e3272a117dc"
+
 PINNED_BLOBS = {
     "v1.13 scorer": V113_BLOB,
     "v1.13 brand_domains": DOMAINS_BLOB,
@@ -41,15 +46,20 @@ FROZEN_INPUTS = (
     (PROFILE_REF, PROFILE_PATH),
     (V112_REF, V112_PATH),
     (STAGE0_REF, STAGE0_PATH),
+    (REHEARSAL_REF, REHEARSAL_PATH),
 )
 
-# ---- v1.34 Stage 1 outputs (VERIFY AT LOCK: file names come from v1.34's locked config) ----
+# ---- v1.34 r3 per-unit table (pre-registration v1.34 section 9.1; config_v1_34 STAGE1_DIR, STAGE1_UNITS_NAME) ----
 V134_STAGE1_PATH = "osf/methodology/v1_34/stage1/stage1_v1_34.json"
-V134_UNIT_FILE = "osf/methodology/v1_34/stage1/g_star_cite_t6_v1_34.csv"          # VERIFY AT LOCK (open item O1)
-V134_UNIT_COLUMNS = ("substrate", "brand_id", "c_b", "o_b", "G_star_cite", "rated",
-                     "P_S0_t6", "P_S1_t6", "C_star_S0_t6", "C_star_S1_t6")          # VERIFY AT LOCK (open item O1)
-V134_PREREG_TAG = "v1.34-prereg-r1"
-
+V134_UNIT_FILE = "osf/methodology/v1_34/stage1/stage1_units_v1_34.csv"
+V134_UNIT_COLUMNS = ("substrate", "unit", "G_star_cite", "c_b", "o_b", "rated",
+                     "P_S0", "P_S1", "Cstar_S0", "Cstar_S1")
+V134_PREREG_TAG = "v1.34-prereg-rN"        # VERIFY AT LOCK: N = the revision that locks
+V134_STAGE1_COMMIT = None                  # VERIFY AT LOCK: the commit the Stage 1 files are read from
+V134_UNIT_SHA = None                       # VERIFY AT LOCK: SHA-256 of stage1_units_v1_34.csv at that commit
+V134_LABELS = ("model changed", "one provider", "reduced panel", "P6 arm", "Stage 0 late")
+V134_STAGE1_RHO_DP = 4                     # v1.34 writes rho_w rounded to 4 decimals in its JSON
+STAGE1_RHO_TOL = 5.0e-5 + 1e-12            # so PG2 compares a recomputed rho_w to the JSON within the rounding
 # ---- statistics ----
 SUBSTRATE_NAMES = {"v19": "v0.19", "v20": "v0.20", "v21": "v0.21", "v22": "v0.22", "v23": "v0.23"}
 UNITS_TOTAL = 112
@@ -75,7 +85,6 @@ WHERE_RECORDED = {
     "t6_remeasurement": "t6's own paper",
     "grounding_record": "v1.34's paper",
 }
-LABELS = ("model changed", "reduced panel", "P6 arm")
 
 HEADLINES = {
     "PASS": ("On the newest models, AI Availability is measured on four components, Presence, Consistency, Coverage and "

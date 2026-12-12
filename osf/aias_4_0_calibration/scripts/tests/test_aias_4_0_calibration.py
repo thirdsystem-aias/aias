@@ -258,5 +258,153 @@ class Text(unittest.TestCase):
         self.assertNotIn("validated.", CFG.HEADLINES["PASS"].replace("isn't validated.", ""))
 
 
+
+REHEARSAL = S.git_show(ROOT, CFG.REHEARSAL_REF, CFG.REHEARSAL_PATH)
+
+
+class SchemaGuard(unittest.TestCase):
+    """The guard of the per-unit table (v1.34 r3 section 9.1 columns): stops on a missing column, a unit count other than 112, a
+    unit key that does not match the registry, a duplicate, a bad rated flag or a rated unit with no value."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.ck = S.read_coder_keys(ROOT)
+        cls.units = set(S.read_profile(ROOT)["units"])
+        cls.lines = REHEARSAL.decode("utf-8").splitlines()
+
+    def parse(self, lines):
+        return S.parse_units(("\n".join(lines) + "\n").encode("utf-8"), self.ck, self.units)
+
+    def test_rehearsal_pin_and_parse(self):
+        self.assertEqual(S.sha256(REHEARSAL), CFG.REHEARSAL_SHA)
+        self.assertEqual(self.lines[0], ",".join(CFG.V134_UNIT_COLUMNS))
+        g = self.parse(self.lines)
+        self.assertEqual(len(g), 112)
+        self.assertEqual(sum(v["rated"] for v in g.values()), 44)
+
+    def test_missing_column(self):
+        head = self.lines[0].replace("Cstar_S1", "Cstar_X")
+        with self.assertRaises(S.Refused):
+            self.parse([head] + self.lines[1:])
+
+    def test_unit_count(self):
+        with self.assertRaises(S.Refused):
+            self.parse(self.lines[:-1])
+
+    def test_key_not_in_registry(self):
+        rows = list(self.lines)
+        rows[1] = rows[1].replace("v19|Sennheiser", "v19|Nobody")
+        with self.assertRaises(S.Refused):
+            self.parse(rows)
+
+    def test_key_prefix_mismatch(self):
+        rows = list(self.lines)
+        rows[1] = rows[1].replace("v19|Sennheiser", "v20|Sennheiser", 1)
+        with self.assertRaises(S.Refused):
+            self.parse(rows)
+
+    def test_duplicate_unit(self):
+        rows = list(self.lines)
+        rows[2] = rows[1]
+        with self.assertRaises(S.Refused):
+            self.parse(rows)
+
+    def test_rated_without_value_and_bad_flag(self):
+        rows = list(self.lines)
+        f = rows[1].split(",")
+        f[2] = ""
+        rows[1] = ",".join(f)
+        with self.assertRaises(S.Refused):
+            self.parse(rows)
+        f = self.lines[1].split(",")
+        f[5] = "yes"
+        rows = list(self.lines)
+        rows[1] = ",".join(f)
+        with self.assertRaises(S.Refused):
+            self.parse(rows)
+
+    def test_non_numeric(self):
+        f = self.lines[1].split(",")
+        f[6] = "abc"
+        rows = list(self.lines)
+        rows[1] = ",".join(f)
+        with self.assertRaises(S.Refused):
+            self.parse(rows)
+
+
+class RehearsalEndToEnd(unittest.TestCase):
+    """The whole calibration on v1.34 r3's rehearsal copy of the t5 per-unit table, read as if it were t6's. The Stage 1 document is
+    built from the table by the scorer's own functions (world_aias_4_0_calibration.stage1_doc_from_units)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.d = Path(tempfile.mkdtemp())
+        (cls.d / "u.csv").write_bytes(REHEARSAL)
+        prof = S.read_profile(ROOT)
+        g6 = S.parse_units(REHEARSAL, S.read_coder_keys(ROOT), set(prof["units"]))
+        (cls.d / "s1.json").write_text(json.dumps(W.stage1_doc_from_units(A, g6, prof)), encoding="utf-8")
+        cls.res = S.run(ROOT, cls.d / "s1.json", cls.d / "u.csv", cls.d / "o")
+        cls.g6, cls.prof = g6, prof
+
+    def test_row_and_parity(self):
+        c = self.res["checks"]
+        self.assertEqual(self.res["row"]["row"], "PASS")
+        self.assertTrue(c["PG1"]["ok"] and c["PG2"]["ok"] and c["PG3"]["ok"])
+        self.assertEqual(c["PG1"]["rated_unit_file"], 44)
+
+    def test_zero_mass_facts(self):
+        z = self.res["table"]["D_Z"]
+        self.assertEqual((z["rated"], z["at_zero"]), (44, 28))
+        self.assertAlmostEqual(z["share_at_zero"], 0.6364, places=4)
+
+    def test_pcc_equals_seen_values(self):
+        L = self.res["pcc"]["legs"]
+        self.assertAlmostEqual(L["PCC1_P"]["rho_w"], 0.1507, places=4)
+        self.assertAlmostEqual(L["PCC3_Cov_star"]["rho_w"], -0.3886, places=4)
+        self.assertEqual(self.res["pcc"]["pcc"], "NOT FALSIFIED")
+
+    def test_calibration_reads_and_does_not_adopt(self):
+        c = self.res["table"]["calibration"]
+        self.assertFalse(c["adopted"])
+        self.assertTrue(c["candidates"]["ADD4"]["passes_all"])
+        self.assertFalse(c["candidates"]["MOD4"]["K2_4"])
+        self.assertEqual(c["outcome"], "CANDIDATE COMPOSITE")
+
+    def test_zero_read_as_not_rated_does_not_move_the_outcome(self):
+        t = self.res["table"]
+        self.assertEqual(t["D_Z"]["calibration_zero_read_as_not_rated"]["outcome"], t["calibration"]["outcome"])
+
+    def test_add4_penalises_rated_zero_and_mod4_does_not(self):
+        sh = self.res["table"]["D_Z"]["shift_when_G_enters"]
+        self.assertLess(sh["ADD4"]["rated_zero"]["mean_shift"], -10)
+        self.assertEqual(sh["MOD4"]["rated_zero"]["mean_shift"], 0.0)
+        self.assertEqual(sh["ADD4"]["not_rated"]["mean_shift"], 0.0)
+
+    def test_d_s_leaves_out_six_units(self):
+        self.assertEqual(self.res["table"]["D_S"]["excluded_units"], 6)
+
+    def test_score_distribution(self):
+        G = [v["G"] for v in self.g6.values() if v["G"] is not None]
+        self.assertEqual((len(G), sum(x == 0 for x in G)), (44, 28))
+        self.assertAlmostEqual(max(G), 28.5714, places=4)
+
+    def test_profile_rows(self):
+        rows = (self.d / "o" / "aias_4_0_calibration_profile.csv").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(len(rows), 113)
+
+    def test_pg2_catches_a_changed_leg(self):
+        doc = json.loads((self.d / "s1.json").read_text(encoding="utf-8"))
+        doc["results"]["HG1"]["legs"][0]["n"] += 1
+        (self.d / "bad.json").write_text(json.dumps(doc), encoding="utf-8")
+        with self.assertRaises(S.Refused):
+            S.run(ROOT, self.d / "bad.json", self.d / "u.csv", self.d / "o2")
+
+    def test_pass_with_one_provider_refused(self):
+        doc = json.loads((self.d / "s1.json").read_text(encoding="utf-8"))
+        doc["labels"] = ["one provider", "reduced panel"]
+        (self.d / "op.json").write_text(json.dumps(doc), encoding="utf-8")
+        with self.assertRaises(S.Refused):
+            S.run(ROOT, self.d / "op.json", self.d / "u.csv", self.d / "o3")
+
 if __name__ == "__main__":
     unittest.main()

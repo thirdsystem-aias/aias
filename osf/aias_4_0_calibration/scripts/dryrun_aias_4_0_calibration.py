@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """dryrun_aias_4_0_calibration.py
 
-Dry run on synthetic worlds, one per outcome of section 4.1 plus the two refusals. Each world's expected result is written
+Dry run on synthetic worlds, one per outcome of section 4.1 plus the refusals. Each world's expected result is written
 here, in EXPECTED, before the run; the run compares and records. No model call, no spend, no network call.
 
     python3 dryrun_aias_4_0_calibration.py [--write]     (--write stores prereg/dry_run/dryrun_aias_4_0_calibration.json)
@@ -32,6 +32,8 @@ EXPECTED = {
     "undetermined": {"row": "UNDETERMINED", "released": False, "files": sorted(CORE)},
     "not_run": {"row": "NOT_RUN", "released": False, "files": sorted(CORE)},
     "unreadable_stage1": {"row": "REFUSED", "released": False, "files": []},
+    "not_run_file": {"row": "NOT_RUN", "released": False, "files": sorted(CORE)},
+    "one_provider_pass": {"row": "REFUSED", "released": False, "files": []},
     "parity_fail": {"row": "REFUSED", "released": False,
                     "files": ["aias_4_0_calibration_checks.json", "aias_4_0_calibration_inputs.json"]},
 }

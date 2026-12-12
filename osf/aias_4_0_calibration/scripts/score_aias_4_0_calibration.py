@@ -135,10 +135,48 @@ def read_coder_keys(root):
             for r in csv.DictReader(io.StringIO(b.decode("utf-8")))}
 
 
+def read_brand_names(root):
+    """(profile substrate, coder_key) -> the registry's display name (v1.13 brand_domains), for the D-S exclusions."""
+    b = git_blob(root, CFG.DOMAINS_BLOB)
+    if sha256(b) != CFG.DOMAINS_SHA:
+        raise Refused("brand_domains_v1_13.csv SHA-256 differs from the pin")
+    return {(CFG.SUBSTRATE_NAMES[r["substrate"].strip()], r["coder_key"].strip()): r["brand"].strip()
+            for r in csv.DictReader(io.StringIO(b.decode("utf-8")))}
+
+
+def zero_mass(A, units, P, C, Cov, G, mentions, pcc_res):
+    """D-Z (descriptive, no verdict, changes no bar and no row): what the mass of G*_cite at exactly zero does to the four-score
+    calibration. Reports the zero share, the shift of ADD4 and MOD4 that G causes for rated zeros, rated positives and unrated
+    units, and the calibration with rated zeros read as NOT RATED (K1_4 as in the primary)."""
+    Gr = {k: v for k, v in G.items() if v is not None}
+    n_zero = sum(1 for v in Gr.values() if v == 0)
+    out = {"rated": len(Gr), "at_zero": n_zero, "share_at_zero": (n_zero / len(Gr)) if Gr else None,
+           "v1_34_MQ5_limit": 0.80, "shift_when_G_enters": {}}
+    for name, fn in (("ADD4", add4), ("MOD4", mod4)):
+        groups = {"rated_zero": [], "rated_positive": [], "not_rated": []}
+        for k in units:
+            if P.get(k) is None:
+                continue
+            with_g = fn(P.get(k), C.get(k), Cov.get(k), Gr.get(k))
+            without = fn(P.get(k), C.get(k), Cov.get(k), None)
+            g = Gr.get(k)
+            grp = "not_rated" if g is None else ("rated_zero" if g == 0 else "rated_positive")
+            groups[grp].append(with_g - without)
+        out["shift_when_G_enters"][name] = {g: {"n": len(v), "mean_shift": (sum(v) / len(v)) if v else None}
+                                            for g, v in groups.items()}
+    Gpos = {k: (None if v == 0 else v) for k, v in G.items()}
+    cz = calibration(A, units, P, C, Cov, Gpos, mentions, pcc_res)
+    out["calibration_zero_read_as_not_rated"] = {"outcome": cz["outcome"], "K1_from_primary_PCC": True,
+                                                 "candidates": cz["candidates"]}
+    return out
+
+
 def unit_key(substrate, brand_id, ckey):
     """v1.34 names a unit ('v20', 'A.1'); the profile names it ('v0.20', coder_key). Both spellings are read."""
     if substrate.startswith("v0."):
         return (substrate, brand_id)
+    if substrate not in CFG.SUBSTRATE_NAMES or (substrate, brand_id) not in ckey:
+        raise Refused(f"unit key ({substrate}, {brand_id}) is not in the registry")
     return (CFG.SUBSTRATE_NAMES[substrate], ckey[(substrate, brand_id)])
 
 
@@ -146,32 +184,62 @@ def _num(s):
     s = (s or "").strip()
     if s == "" or s.lower() in ("none", "nan", "null"):
         return None
-    return float(s)
+    try:
+        v = float(s)
+    except ValueError:
+        raise Refused("a non-numeric value in the per-unit file")
+    if v != v or v in (float("inf"), float("-inf")):
+        raise Refused("a non-finite value in the per-unit file")
+    return v
 
 
-def read_g6(path, ckey):
-    """v1.34's frozen per-unit file for t6 (O1; columns in config, VERIFY AT LOCK). Returns per-unit dicts."""
-    path = Path(path)
-    if not path.exists():
-        raise Refused("v1.34 per-unit file for t6 is missing")
-    raw = path.read_bytes()
+def parse_units(raw, ckey, expected_units=None):
+    """v1.34 r3's per-unit table (columns of config.V134_UNIT_COLUMNS). The schema guard stops on: a missing column; a unit count
+    other than 112; a unit that does not match the registry (substrate column against the unit key's prefix, unit absent from
+    v1.13's brand-domains map, or absent from AIAS 3.0's profile); a duplicate unit; a rated flag that is not 0 or 1; a rated unit
+    with no G*_cite value; a non-numeric value. Extra columns are ignored. Returns per-unit dicts keyed as the profile keys them."""
     rows = list(csv.DictReader(io.StringIO(raw.decode("utf-8"))))
     if not rows:
         raise Refused("v1.34 per-unit file is empty")
     missing = [c for c in CFG.V134_UNIT_COLUMNS if c not in rows[0]]
     if missing:
         raise Refused(f"v1.34 per-unit file lacks columns: {missing}")
+    if len(rows) != CFG.UNITS_TOTAL:
+        raise Refused(f"v1.34 per-unit file holds {len(rows)} units, not {CFG.UNITS_TOTAL}")
     out = {}
     for r in rows:
-        k = unit_key(r["substrate"].strip(), r["brand_id"].strip(), ckey)
+        sub, unit = r["substrate"].strip(), r["unit"].strip()
+        pre, _, brand_id = unit.partition("|")
+        if not brand_id or pre != sub:
+            raise Refused("a unit key does not match its substrate column")
+        k = unit_key(sub, brand_id, ckey)
+        if expected_units is not None and k not in expected_units:
+            raise Refused("a unit is not in AIAS 3.0's profile")
         if k in out:
             raise Refused("duplicate unit in v1.34 per-unit file")
-        rated = str(r["rated"]).strip().lower() in ("1", "true", "yes")
+        flag = (r["rated"] or "").strip()
+        if flag not in ("0", "1"):
+            raise Refused("rated flag is not 0 or 1")
+        rated = flag == "1"
+        g = _num(r["G_star_cite"])
+        if rated and g is None:
+            raise Refused("a rated unit has no G*_cite value")
         out[k] = {"c_b": int(float(r["c_b"] or 0)), "o_b": int(float(r["o_b"] or 0)), "rated": rated,
-                  "G": _num(r["G_star_cite"]) if rated else None,
-                  "P_S0": _num(r["P_S0_t6"]), "P_S1": _num(r["P_S1_t6"]),
-                  "C_S0": _num(r["C_star_S0_t6"]), "C_S1": _num(r["C_star_S1_t6"])}
-    return out, sha256(raw)
+                  "G": g if rated else None,
+                  "P_S0": _num(r["P_S0"]), "P_S1": _num(r["P_S1"]),
+                  "C_S0": _num(r["Cstar_S0"]), "C_S1": _num(r["Cstar_S1"])}
+    return out
+
+
+def read_g6(path, ckey, expected_units=None):
+    """v1.34 r3's Stage 1 per-unit table for t6 (stage1/stage1_units_v1_34.csv), read through the schema guard."""
+    path = Path(path)
+    if not path.exists():
+        raise Refused("v1.34 per-unit file for t6 is missing")
+    raw = path.read_bytes()
+    if CFG.V134_UNIT_SHA is not None and sha256(raw) != CFG.V134_UNIT_SHA:
+        raise Refused("v1.34 per-unit file SHA-256 differs from the pin")
+    return parse_units(raw, ckey, expected_units), sha256(raw)
 
 
 def read_stage1(path):
@@ -368,16 +436,18 @@ def parity(A, stage1, g6, profile, unit_table, units):
             continue
         for i, col in enumerate(cols):
             y = {k: v[col] for k, v in g6.items() if v[col] is not None}
-            mine = A.sep_leg(G, y, seed=0, n_perm=0, n_boot=0, centred=True, sided="two")["rho_w"]
-            theirs = legs[i].get("rho_w")
-            good = mine is not None and theirs is not None and abs(mine - theirs) <= CFG.PARITY_TOL
+            ml = A.sep_leg(G, y, seed=0, n_perm=0, n_boot=0, centred=True, sided="two")
+            mine, theirs = ml["rho_w"], legs[i].get("rho_w")
+            good = (mine is not None and theirs is not None and abs(mine - theirs) <= CFG.STAGE1_RHO_TOL
+                    and ml["n"] == legs[i].get("n"))
             pg2["ok"] = pg2["ok"] and good
             pg2["legs"][f"{hg}_{col}"] = {"recomputed": mine, "stage1": theirs, "ok": good}
     hg4 = (res.get("HG4") or {}).get("legs")
     if hg4:
-        mine = A.sep_leg(G, profile["Cov"], seed=0, n_perm=0, n_boot=0, centred=True, sided="two")["rho_w"]
-        theirs = hg4[0].get("rho_w")
-        good = mine is not None and theirs is not None and abs(mine - theirs) <= CFG.PARITY_TOL
+        ml = A.sep_leg(G, profile["Cov"], seed=0, n_perm=0, n_boot=0, centred=True, sided="two")
+        mine, theirs = ml["rho_w"], hg4[0].get("rho_w")
+        good = (mine is not None and theirs is not None and abs(mine - theirs) <= CFG.STAGE1_RHO_TOL
+                and ml["n"] == hg4[0].get("n"))
         pg2["ok"] = pg2["ok"] and good
         pg2["legs"]["HG4"] = {"recomputed": mine, "stage1": theirs, "ok": good}
     else:
@@ -408,9 +478,11 @@ def run(root, stage1_path, units_path, out_dir, release_mode=False, now=None):
     pcc_res = None
     prof = ckey = g6 = None
     if gr == "PASS":
+        if "one provider" in labels:
+            raise Refused("a PASS carrying the label 'one provider' contradicts v1.34 section 3.6 (read as MARGINAL)")
         prof = read_profile(root)
         ckey = read_coder_keys(root)
-        g6, g6_sha = read_g6(units_path, ckey)
+        g6, g6_sha = read_g6(units_path, ckey, set(prof["units"]))
         inputs["v134_unit_file"] = {"sha256": g6_sha}
         unit_table = read_unit_table(root)
         recs, ok = parity(A, stage1, g6, prof, unit_table, prof["units"])
@@ -453,7 +525,8 @@ def run(root, stage1_path, units_path, out_dir, release_mode=False, now=None):
                  "D_J": radj(A, G, prof["P"], prof["C"], prof["Cov"]),
                  "D_W": {h: (stage1.get("results") or {}).get(h) for h in ("HG1", "HG2", "HG4")},
                  "labels": labels, "adopted": False}
-        excl = {k for k in units if norm_name(k[1]) in EXCLUDE_D_S}
+        names = read_brand_names(root)
+        excl = {k for k in units if norm_name(names.get(k, k[1])) in EXCLUDE_D_S}
         keep = [k for k in units if k not in excl]
         Gs = {k: G[k] for k in keep}
         sub = {"excluded_units": len(excl),
@@ -467,6 +540,7 @@ def run(root, stage1_path, units_path, out_dir, release_mode=False, now=None):
                                                                       {k: v for k, v in prof["C"].items() if k not in excl},
                                                                       {k: v for k, v in prof["Cov"].items() if k not in excl}))["outcome"]}
         table["D_S"] = sub
+        table["D_Z"] = zero_mass(A, units, prof["P"], prof["C"], prof["Cov"], G, ut["mentions"], pcc_res)
         files["table"] = write_once(out_dir / "aias_4_0_calibration_table.json", jdump(table))
     record = {"row": row["row"], "aias_4_0": row["aias_4_0"], "released": row["released"], "headline": CFG.HEADLINES[row["headline_key"]],
               "where_recorded": where_recorded(row), "files_sha256": files,
