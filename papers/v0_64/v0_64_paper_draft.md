@@ -1,7 +1,7 @@
 ---
 title: "From Named to Chosen on Meta's Muse Spark"
 subtitle: "A Pre-Registered Repetition of the Presence Wave (v0.45) and the Named-to-Chosen Study (v0.46) on One Model (AIAS™ v0.64)"
-date: "December 2026"
+date: "12 December 2026"
 mainfont: "Carlito"
 fontsize: 11pt
 geometry: [letterpaper, margin=1in]
@@ -13,11 +13,8 @@ header-includes: |
   \usepackage{needspace}
   \usepackage{xcolor}
   \usepackage{fancyhdr}
-  \pagestyle{fancy}
-  \fancyhf{}
-  \fancyhead[C]{\small\textcolor{gray}{r1 DRAFT, for the author's review, not for circulation}}
-  \fancyfoot[C]{\thepage}
-  \renewcommand{\headrulewidth}{0pt}
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\thepage}}
+  \pagestyle{plain}
   \captionsetup{justification=raggedright,singlelinecheck=false}
   \setstretch{1.36}
   \setlength{\parskip}{8pt}
@@ -54,9 +51,9 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 
 Pre-registration: \texttt{v0.64-prereg-r3} (commit \texttt{c5583f1b}), locked on 10 December 2026\\
 Data and code: OSF \texttt{ec6wh}, \texttt{v64}\\[4pt]
-December 2026\\[14pt]
+12 December 2026\\[14pt]
 
-\fbox{\parbox{0.8\textwidth}{\centering\textbf{r1 DRAFT.} For the author's review. Not for circulation.}}
+Final version, locked on 12 December 2026 (tag \texttt{v0.64-paper-locked})
 
 \end{center}
 \end{titlepage}
@@ -69,7 +66,7 @@ Meta sells an AI agent, Muse, that can shop for a person and pay through Link by
 
 **JEL codes:** M31; L86; L15; D83; M37
 
-**Paper status:** r1 DRAFT (December 2026), revised from r0 after an independent review and written for the author's review from the single scoring run. Pre-registered confirmatory study (tag `v0.64-prereg-r3`, commit `c5583f1b`, locked on 10 December 2026 at 18:10 US Central); collected on 10 December 2026 (commit `3217ec04`, tag `v0.64-acquisition-locked`); coded (commit `38552980`); scored once (commit `525df6a7`). Deviations are recorded in `osf/v64/DEVIATIONS.md` (Entries 0, 1 and 2; §4). Part of the AIAS measurement programme.
+**Paper status:** Final version (12 December 2026), locked at the tag `v0.64-paper-locked`, written from the single scoring run and revised after an independent review. Pre-registered confirmatory study (tag `v0.64-prereg-r3`, commit `c5583f1b`, locked on 10 December 2026 at 18:10 US Central); collected on 10 December 2026 (commit `3217ec04`, tag `v0.64-acquisition-locked`); coded (commit `38552980`); scored once (commit `525df6a7`). Deviations are recorded in `osf/v64/DEVIATIONS.md` (Entries 0, 1 and 2; §4). Part of the AIAS measurement programme.
 
 # 1. Introduction and lineage
 
@@ -404,7 +401,7 @@ During the preparation of this work the author used AI tools (Anthropic's Claude
 
 ## Data and code availability {-}
 
-The locked pre-registration, probe file, scripts, interface and length-check records and the anchor file are deposited at OSF (osf.io/ec6wh), `v64/prereg`, `v64/prereg/scripts` and `v64/anchor`. The raw answers (`osf/v64/data/v64_raw.jsonl`, with each full response body kept unchanged so that any provenance signal stays with the data), the coded tables (`osf/v64/data/coded/`, with the unmapped coding in `coded/q0/`), the verdict file (`osf/v64/v64_verdicts.json`, SHA-256 `b0deee20f7c439e779b8f5719e12467369114988ba37746d4e175f2240388454`), the descriptives (`osf/v64/descriptives/v64_descriptives.json`, SHA-256 `e738ef07...ec8a`) and the deviations record are in the repository (github.com/thirdsystem-aias/aias); the raw answers, coded tables, verdict file and Entries 0 and 1 are at the tags and commits `v0.64-prereg-r3` (`c5583f1b`), `v0.64-acquisition-locked` (`3217ec04`), the coding commit `38552980` and the scored commit `525df6a7`; their OSF deposits are in `v64/data`, `v64/scoring` and `v64/DEVIATIONS.md`. Entry 2 is on the branch `v0.64` (commit `4df31f86`). The descriptives script and its output are not at those tags: they first appear on the branch `v0.64-paper` (commit `0de278a5`), an earlier implementation of items 1, 2 and 4 and of P_S0 with the same values is on the branch `v0.64-descriptives` (commit `990c1132`), and the script and output are to be deposited in OSF `v64/descriptives`. The panel data are v0.45's coded tables (OSF `ec6wh`, `v45`; tags `v0.45-scoring-locked` and `v0.45-scored`) and v0.46's predictors and results (OSF `ec6wh`, `v46-stage1-lock`; commit `33e3fbb0`). The paper's values file, its provenance record and the figure script are in `papers/v0_64/` and `scripts/`.
+The locked pre-registration, probe file, scripts, interface and length-check records and the anchor file are deposited at OSF (osf.io/ec6wh), `v64/prereg`, `v64/prereg/scripts` and `v64/anchor`. The raw answers (`osf/v64/data/v64_raw.jsonl`, with each full response body kept unchanged so that any provenance signal stays with the data), the coded tables (`osf/v64/data/coded/`, with the unmapped coding in `coded/q0/`), the verdict file (`osf/v64/v64_verdicts.json`, SHA-256 `b0deee20f7c439e779b8f5719e12467369114988ba37746d4e175f2240388454`), the descriptives (`osf/v64/descriptives/v64_descriptives.json`, SHA-256 `e738ef07...ec8a`) and the deviations record are in the repository (github.com/thirdsystem-aias/aias); the raw answers, coded tables, verdict file and Entries 0 and 1 are at the tags and commits `v0.64-prereg-r3` (`c5583f1b`), `v0.64-acquisition-locked` (`3217ec04`), the coding commit `38552980` and the scored commit `525df6a7`; their OSF deposits are in `v64/data`, `v64/scoring` and `v64/DEVIATIONS.md`. Entry 2 is on the branch `v0.64` (commit `4df31f86`). `DEVIATIONS.md` with Entry 2 is deposited in OSF `v64` (12 December 2026). The descriptives script and its output are not at those tags: they first appear on the branch `v0.64-paper` (commit `0de278a5`), an earlier implementation of items 1, 2 and 4 and of P_S0 with the same values is on the branch `v0.64-descriptives` (commit `990c1132`), and the script (SHA-256 `11e77976d4b49073b485f0cec69e30091742e88fe51fe059b801e127f20edb1d`) and the output (SHA-256 `e738ef07688d548e7fd0cb249c1eb4cd63254df3d049a009cdc46fd88afdec8a`) are deposited in OSF `v64/descriptives` (12 December 2026). The brief TS-BR-v0.64-r2 and this paper are in OSF `v64/paper`. The panel data are v0.45's coded tables (OSF `ec6wh`, `v45`; tags `v0.45-scoring-locked` and `v0.45-scored`) and v0.46's predictors and results (OSF `ec6wh`, `v46-stage1-lock`; commit `33e3fbb0`). The paper's values file, its provenance record and the figure script are in `papers/v0_64/` and `scripts/`.
 
 # References {-}
 
