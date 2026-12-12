@@ -1,0 +1,19 @@
+{
+  "go": true,
+  "decisions": [
+    {
+      "date": "2026-12-10",
+      "time": "12:03 am CT",
+      "decision": "GROUNDING REDESIGN: one study (G*_cite). PASS makes G*_cite eligible for AIAS 4.0 under a calibration pre-registration. Non-PASS closes Grounding as a separate part. A study never run leaves the question open.",
+      "rule": "AIAS 4.0 DEVIATIONS Entry 2, commit c7322d9c",
+      "recorded": "2026-12-12, pre-registration r1 (before the lock; no t6 answer exists)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "8:03 am CT",
+      "decision": "Continue with the recommended defaults D1 to D10 and P1 to P9 of the independent review of r0. Google's grounded answers are not analysed. The lock needs an explicit go with no open item; no automatic lock.",
+      "rule": "v0.64 section 11 item 3",
+      "recorded": "2026-12-12, pre-registration r1 (before the lock; no t6 answer exists)"
+    }
+  ]
+}
