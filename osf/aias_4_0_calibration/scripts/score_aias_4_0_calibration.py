@@ -7,8 +7,8 @@ config_aias_4_0_calibration.py.
 
 What it does, in this order (pre-registration sections 2 to 6):
   1. reads GR (and its labels) from v1.34's Stage 1 file, read with git at --v134-ref (a commit on origin that descends from
-     v1.34's lock tag), with the Stage 1 document's tag and scorer hash checked against v1.34's lock manifest; a missing file
-     reads as NOT RUN (decision D2 pending), an unreadable file refuses;
+     v1.34's lock tag), with the Stage 1 document's tag, scorer hash and table hash (units_sha256) checked against v1.34's lock manifest and
+     the table; a missing or unreadable file refuses, and NOT RUN is read only from v1.34's own NOT RUN record (decision D2);
   2. checks every pinned input (git blob or SHA-256) and writes the inputs and checks records;
   3. if GR is PASS: reads v1.34's frozen per-unit values, runs the parity gates PG1 to PG3 and the pre-calibration
      check PCC1 to PCC3 against AIAS 3.0's released P, C* and Cov*;
@@ -169,7 +169,8 @@ def zero_mass(A, units, P, C, Cov, G, mentions, pcc_res):
     Gpos = {k: (None if v == 0 else v) for k, v in G.items()}
     cz = calibration(A, units, P, C, Cov, Gpos, mentions, pcc_res)
     out["calibration_zero_read_as_not_rated"] = {"outcome": cz["outcome"], "K1_from_primary_PCC": True,
-                                                 "candidates": cz["candidates"]}
+                                                 "candidates": cz["candidates"], "add3_comparison": cz["add3_comparison"],
+                                                 "add4_caveat": cz["add4_caveat"]}
     return out
 
 
@@ -244,13 +245,11 @@ def read_g6(path, ckey, expected_units=None):
 
 
 def read_stage1(path):
-    """Returns (GR word, labels, doc, sha256, reason). A missing file reads NOT RUN while config.MISSING_STAGE1_READS_NOT_RUN is
-    true (decision D2 pending); an unreadable one refuses (MQ_Gate)."""
+    """Returns (GR word, labels, doc, sha256, reason). A missing or unreadable file refuses (MQ_Gate, decision D2). NOT RUN is read
+    only from v1.34's own NOT RUN record, whose GR word is 'NOT RUN'; the reason is then None."""
     path = Path(path)
     if not path.exists():
-        if not CFG.MISSING_STAGE1_READS_NOT_RUN:
-            raise Refused("v1.34 Stage 1 file is missing")
-        return "NOT RUN", [], None, None, "v1.34 Stage 1 file missing"
+        raise Refused("v1.34 Stage 1 file is missing")
     raw = path.read_bytes()
     try:
         doc = json.loads(raw.decode("utf-8"))
@@ -271,8 +270,9 @@ def read_stage1(path):
 
 def verify_stage1_doc(doc, tag, scorer_sha, units_sha=None):
     """B2: the Stage 1 document names the tag it ran under and the scorer it ran with (both compared with v1.34's lock). A v1.34
-    NOT RUN record carries neither and is not checked. If the document records the table's SHA-256 (`units_sha256`, decision D4),
-    it must equal the table's. Returns the record of what was checked; raises Refused on a mismatch."""
+    NOT RUN record carries neither and is not checked. Any other document must record the table's SHA-256 (`units_sha256`,
+    decision D4) and it must equal the table's; a document without the key, or a missing table, refuses. Returns the record of
+    what was checked; raises Refused on a mismatch."""
     rec = {"checked": False}
     if not isinstance(doc, dict) or doc.get("GR") == "NOT RUN":
         return rec
@@ -282,7 +282,11 @@ def verify_stage1_doc(doc, tag, scorer_sha, units_sha=None):
         raise Refused("Stage 1 score_v1_34_sha256 differs from v1.34's lock manifest")
     rec = {"checked": True, "prereg_tag": doc.get("prereg_tag"), "score_v1_34_sha256": doc.get("score_v1_34_sha256"),
            "units_sha256_recorded": doc.get("units_sha256")}
-    if doc.get("units_sha256") is not None and units_sha is not None and doc["units_sha256"] != units_sha:
+    if doc.get("units_sha256") is None:
+        raise Refused("Stage 1 does not record units_sha256")
+    if units_sha is None:
+        raise Refused("v1.34 per-unit file is missing, so units_sha256 cannot be checked")
+    if doc["units_sha256"] != units_sha:
         raise Refused("the per-unit table SHA-256 differs from the one Stage 1 recorded")
     return rec
 
@@ -315,38 +319,62 @@ def mod4(p, c, cov, g):
     return a
 
 
+def _k2_k3(A, a, units, P, mentions):
+    """K2_4 and K3_4 for a combined score `a` (dict unit -> value) against Presence, over the analysis set `units`."""
+    a = {k: v for k, v in a.items() if v is not None}
+    keys = sorted(k for k in a if k in P)
+    rho = A.rho_w([a[k] for k in keys], [P[k] for k in keys], [k[0] for k in keys]) if len(keys) >= 3 else None
+    k2 = rho is not None and abs(rho) <= CFG.K2_MAX and len(keys) == len(units)
+
+    def mean(sel):
+        v = [a[k] for k in units if k in a and mentions.get(k) in sel]
+        return sum(v) / len(v) if v else None
+
+    def mean_p(sel):
+        v = [P[k] for k in units if k in P and mentions.get(k) in sel]
+        return sum(v) / len(v) if v else None
+    ma1, ma0, mp1, mp0 = mean((1, 2)), mean((0,)), mean_p((1, 2)), mean_p((0,))
+    if None in (ma1, ma0, mp1, mp0):
+        diff_a = diff_p = None
+        k3 = False
+    else:
+        diff_a, diff_p = ma1 - ma0, mp1 - mp0
+        k3 = diff_a <= diff_p + CFG.K3_MARGIN
+    return {"a": a, "keys": keys, "rho": rho, "k2": k2, "k3": k3, "diff_a": diff_a, "diff_p": diff_p}
+
+
+def add3_comparison(A, units, P, C, Cov, mentions, add4_values):
+    """D1 (decided 2026-12-12, 16:42 CT): the same average over the three released parts only (ADD3), with K2_4 and K3_4, and the
+    weighted correlation of ADD4 with ADD3. Descriptive; it changes no bar and no row. ADD3 passes when it meets K2_4 and K3_4
+    (K1_4 concerns Grounding and does not apply)."""
+    r = _k2_k3(A, {k: add4(P.get(k), C.get(k), Cov.get(k), None) for k in units}, units, P, mentions)
+    both = sorted(k for k in r["a"] if add4_values.get(k) is not None and k in P)
+    rho43 = (A.rho_w([add4_values[k] for k in both], [r["a"][k] for k in both], [k[0] for k in both])
+             if len(both) >= 3 else None)
+    passes = bool(r["k2"] and r["k3"])
+    return {"rho_w_A_P": r["rho"], "n": len(r["keys"]), "K2_4": r["k2"], "K3_4": r["k3"],
+            "windfall_diff_A": r["diff_a"], "windfall_diff_P": r["diff_p"], "passes_K2_K3": passes,
+            "rho_w_ADD4_ADD3": rho43, "n_ADD4_ADD3": len(both)}
+
+
 def calibration(A, units, P, C, Cov, G, mentions, pcc_res):
-    """ADD4 and MOD4 with K1_4 to K3_4. Reported, never adopted."""
+    """ADD4 and MOD4 with K1_4 to K3_4, the ADD3 comparison and the ADD4 caveat (D1). Reported, never adopted."""
     Gr = {k: v for k, v in G.items() if v is not None}
     k1 = all(v["rho_w"] is not None and abs(v["rho_w"]) <= CFG.K1_MAX for v in pcc_res["legs"].values())
     cands = {}
+    vals = {}
     for name, fn in (("ADD4", add4), ("MOD4", mod4)):
-        a = {k: fn(P.get(k), C.get(k), Cov.get(k), Gr.get(k)) for k in units}
-        a = {k: v for k, v in a.items() if v is not None}
-        keys = sorted(k for k in a if k in P)
-        rho = A.rho_w([a[k] for k in keys], [P[k] for k in keys], [k[0] for k in keys]) if len(keys) >= 3 else None
-        k2 = rho is not None and abs(rho) <= CFG.K2_MAX and len(keys) == len(units)
-
-        def mean(sel):
-            v = [a[k] for k in units if k in a and mentions.get(k) in sel]
-            return sum(v) / len(v) if v else None
-
-        def mean_p(sel):
-            v = [P[k] for k in units if k in P and mentions.get(k) in sel]
-            return sum(v) / len(v) if v else None
-        ma1, ma0, mp1, mp0 = mean((1, 2)), mean((0,)), mean_p((1, 2)), mean_p((0,))
-        if None in (ma1, ma0, mp1, mp0):
-            diff_a = diff_p = None
-            k3 = False
-        else:
-            diff_a, diff_p = ma1 - ma0, mp1 - mp0
-            k3 = diff_a <= diff_p + CFG.K3_MARGIN
-        cands[name] = {"rho_w_A_P": rho, "n": len(keys), "K1_4": k1, "K2_4": k2, "K3_4": k3,
-                       "windfall_diff_A": diff_a, "windfall_diff_P": diff_p, "passes_all": bool(k1 and k2 and k3)}
+        r = _k2_k3(A, {k: fn(P.get(k), C.get(k), Cov.get(k), Gr.get(k)) for k in units}, units, P, mentions)
+        vals[name] = r["a"]
+        cands[name] = {"rho_w_A_P": r["rho"], "n": len(r["keys"]), "K1_4": k1, "K2_4": r["k2"], "K3_4": r["k3"],
+                       "windfall_diff_A": r["diff_a"], "windfall_diff_P": r["diff_p"], "passes_all": bool(k1 and r["k2"] and r["k3"])}
+    add3 = add3_comparison(A, units, P, C, Cov, mentions, vals["ADD4"])
+    caveat = CFG.ADD4_CAVEAT.format(verdict=CFG.ADD4_CAVEAT_PASSES if add3["passes_K2_K3"] else CFG.ADD4_CAVEAT_FAILS)
+    cands["ADD4"]["caveat"] = caveat
     passing = sorted(n for n, v in cands.items() if v["passes_all"])
     names = sorted(cands, key=lambda n: (abs(cands[n]["rho_w_A_P"]) if cands[n]["rho_w_A_P"] is not None else 9.0, n))
-    out = {"candidates": cands, "outcome": "CANDIDATE COMPOSITE" if passing else "NO COMPOSITE",
-           "passing_candidates": passing, "adopted": False, "composite": {"selected": None},
+    out = {"candidates": cands, "add3_comparison": add3, "add4_caveat": caveat,
+           "outcome": "CANDIDATE COMPOSITE" if passing else "NO COMPOSITE", "passing_candidates": passing, "adopted": False, "composite": {"selected": None},
            "min_abs_rho_A_P": {"candidate": names[0], "value": abs(cands[names[0]]["rho_w_A_P"])
                                if cands[names[0]]["rho_w_A_P"] is not None else None}}
     out["sentence"] = (CFG.CANDIDATE_SENTENCE.format(cand=" and ".join(passing)) if passing else CFG.NO_COMPOSITE_SENTENCE)
@@ -510,7 +538,8 @@ def d_s(A, units, excl, P, C, Cov, G, mentions):
     cal = calibration(A, keep, P2, C2, Cov2, G2, mentions, pc)
     return {"excluded_units": len(excl), "analysis_units": len(keep), "pcc": pc["pcc"],
             "pcc_legs": {k: {"rho_w": v["rho_w"], "n": v["n"], "reading": v["reading"]} for k, v in pc["legs"].items()},
-            "calibration_outcome": cal["outcome"], "candidates": cal["candidates"]}
+            "calibration_outcome": cal["outcome"], "candidates": cal["candidates"],
+            "add3_comparison": cal["add3_comparison"], "add4_caveat": cal["add4_caveat"]}
 
 
 def _head(root):
@@ -572,9 +601,9 @@ def run(root, stage1_path, units_path, out_dir, release_mode=False, now=None, pr
         ckey = read_coder_keys(root)
         g6, g6_sha = read_g6(units_path, ckey, set(prof["units"]))
         inputs["v134_unit_file"] = {"sha256": g6_sha}
-        if CFG.REQUIRE_UNITS_SHA and (stage1 or {}).get("units_sha256") is None:
-            raise Refused("Stage 1 does not record units_sha256 and the plan requires it")
-        if (stage1 or {}).get("units_sha256") is not None and stage1["units_sha256"] != g6_sha:
+        if stage1.get("units_sha256") is None:
+            raise Refused("Stage 1 does not record units_sha256")
+        if stage1["units_sha256"] != g6_sha:
             raise Refused("the per-unit table SHA-256 differs from the one Stage 1 recorded")
         unit_table = read_unit_table(root)
         recs, ok = parity(A, stage1, g6, prof, unit_table, prof["units"])
@@ -641,6 +670,8 @@ def run(root, stage1_path, units_path, out_dir, release_mode=False, now=None, pr
               "commit": _head(root), "draws": {"permutation": 0, "bootstrap": 0}}
     if table is not None:
         record["calibration_outcome"] = table["calibration"]["outcome"]
+        record["add4_caveat"] = table["calibration"]["add4_caveat"]
+        record["add3_comparison"] = table["calibration"]["add3_comparison"]
     write_once(out_dir / "aias_4_0_release_record.json", jdump(record))
     return {"row": row, "pcc": pcc_res, "table": table, "checks": checks, "record": record}
 
@@ -650,11 +681,11 @@ def _git(root, *a):
     return subprocess.run(["git", "-C", str(root), *a], capture_output=True, text=True)
 
 
-def run_from_ref(root, ref, tag, out_dir, release_mode=False, stage1_path=None, units_path=None, manifest_path=None,
-                 scorer_path=None, now=None):
+def fetch_from_ref(root, ref, tag, stage1_path=None, units_path=None, manifest_path=None, scorer_path=None):
     """Both v1.34 Stage 1 files are read with `git show` at `ref`, a commit on origin that descends from v1.34's lock tag. Ref,
-    blob and SHA-256 of both are logged in the inputs record. The Stage 1 document's prereg_tag and score_v1_34_sha256 are
-    checked against v1.34's lock manifest at the tag."""
+    blob and SHA-256 of both are logged in the provenance record. The Stage 1 document's prereg_tag, score_v1_34_sha256 and
+    units_sha256 are checked against v1.34's lock manifest at the tag and the table. Returns (tmp folder, provenance); a missing
+    Stage 1 file is left missing and `run` refuses it."""
     root = Path(root)
     stage1_path, units_path = stage1_path or CFG.V134_STAGE1_PATH, units_path or CFG.V134_UNIT_FILE
     manifest_path, scorer_path = manifest_path or CFG.V134_LOCK_MANIFEST, scorer_path or CFG.V134_SCORER_PATH
@@ -693,6 +724,13 @@ def run_from_ref(root, ref, tag, out_dir, release_mode=False, stage1_path=None, 
             raise Refused("v1.34's lock manifest does not list its scorer")
         prov["stage1_doc_check"] = verify_stage1_doc(doc, tag, scorer_sha,
                                                      sha256(got["units"]) if "units" in got else None)
+    return tmp, prov
+
+
+def run_from_ref(root, ref, tag, out_dir, release_mode=False, stage1_path=None, units_path=None, manifest_path=None,
+                 scorer_path=None, now=None):
+    """fetch_from_ref, then run on the fetched files with the provenance written to the inputs record."""
+    tmp, prov = fetch_from_ref(root, ref, tag, stage1_path, units_path, manifest_path, scorer_path)
     return run(root, tmp / "stage1", tmp / "units", out_dir, release_mode, now, provenance=prov)
 
 

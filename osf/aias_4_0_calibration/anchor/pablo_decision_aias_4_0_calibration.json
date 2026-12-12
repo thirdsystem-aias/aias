@@ -85,6 +85,34 @@
       "decision": "Decision 9. No release date is fixed.",
       "rule": "pre-registration section 8.3",
       "recorded": "pre-registrant's decision of 2026-12-12, 14:20 CT"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:42 CT",
+      "decision": "Decision D1. Keep E5, ADD4, MOD4 and D-Z as locked. Add an ADD3 comparison row (K2_4 and K3_4 on P, C*, Cov*, and rho_w(ADD4, ADD3)) and a fixed caveat printed in the table JSON, in the release record and beside any ADD4 figure; its [passes / doesn't pass] slot is filled at run time from the computed ADD3 result. Both additions are declared in section 7.3 as made after the t5 rehearsal was seen, with the t5 values shown.",
+      "rule": "pre-registration sections 2.4, 3.3, 7.2, 7.3",
+      "recorded": "pre-registrant's decision of 2026-12-12, 16:42 CT (approval of the four calibration defaults)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:42 CT",
+      "decision": "Decision D2. A missing Stage 1 file refuses. NOT RUN is read only from v1.34's own NOT RUN record. The switch MISSING_STAGE1_READS_NOT_RUN is removed; the dry-run world with no file expects REFUSED.",
+      "rule": "pre-registration sections 2.1, 4.1, 6.2",
+      "recorded": "pre-registrant's decision of 2026-12-12, 16:42 CT (approval of the four calibration defaults)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:42 CT",
+      "decision": "Decision D3. O1's run-time checks and O3 are post-lock steps and no longer count as open items at the lock. O4 is handed over to t6's r4 through its own lane.",
+      "rule": "pre-registration sections 12, 14",
+      "recorded": "pre-registrant's decision of 2026-12-12, 16:42 CT (approval of the four calibration defaults)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:42 CT",
+      "decision": "Decision D4. v1.34's lane adds units_sha256 to its Stage 1 JSON and writes the table first. The scorer always requires it and refuses a document without it or with a different hash. The switch REQUIRE_UNITS_SHA is removed.",
+      "rule": "pre-registration sections 2.1, 2.2, 6.2",
+      "recorded": "pre-registrant's decision of 2026-12-12, 16:42 CT (approval of the four calibration defaults)"
     }
   ],
   "consequence": {

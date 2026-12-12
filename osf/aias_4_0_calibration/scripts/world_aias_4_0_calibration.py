@@ -20,7 +20,9 @@ WORLDS = {
     "marginal":           {"gr": "MARGINAL", "coupling": 0.0, "world_seed": 4103},
     "fail":               {"gr": "FAIL", "coupling": 0.0, "world_seed": 4104},
     "undetermined":       {"gr": "UNDETERMINED", "coupling": 0.0, "world_seed": 4105},
-    "not_run":            {"gr": None, "coupling": 0.0, "world_seed": 4106},          # Stage 1 file absent
+    "stage1_missing":     {"gr": None, "coupling": 0.0, "world_seed": 4106},          # Stage 1 file absent: refused (D2)
+    "units_sha_missing":  {"gr": "PASS", "coupling": 0.0, "world_seed": 4111},        # PASS without units_sha256: refused (D4)
+    "units_sha_differs":  {"gr": "PASS", "coupling": 0.0, "world_seed": 4112},        # units_sha256 not the table's: refused (D4)
     "unreadable_stage1":  {"gr": "GARBAGE", "coupling": 0.0, "world_seed": 4107},     # not JSON: refused
     "parity_fail":        {"gr": "PASS", "coupling": 0.0, "world_seed": 4108},        # rated count off by one: refused
     "not_run_file":       {"gr": "NOT RUN", "coupling": 0.0, "world_seed": 4109},     # v1.34's own NOT RUN record
@@ -84,15 +86,18 @@ def build(root, name, folder):
                           "HG1": {"verdict": "CONFIRMED", "legs": [leg(p1), leg(p0)]},
                           "HG2": {"verdict": "CONFIRMED", "legs": [leg(c1), leg(c0)]},
                           "HG4": {"verdict": "MARGINAL", "legs": [leg(prof["Cov"])]}}}
-    (folder / "stage1.json").write_text(json.dumps(stage1, indent=1, sort_keys=True), encoding="utf-8")
-    with open(folder / "stage1_units_v1_34.csv", "w", newline="", encoding="utf-8") as f:
+    with open(folder / "stage1_units_v1_34.csv", "w", newline="", encoding="utf-8") as f:       # the table first (D4)
         w = csv.writer(f, lineterminator="\n")
         w.writerow(CFG.V134_UNIT_COLUMNS)
         w.writerows(rows)
+    if name != "units_sha_missing":
+        stage1["units_sha256"] = ("0" * 64 if name == "units_sha_differs"
+                                  else S.sha256((folder / "stage1_units_v1_34.csv").read_bytes()))
+    (folder / "stage1.json").write_text(json.dumps(stage1, indent=1, sort_keys=True), encoding="utf-8")
     return folder / "stage1.json", folder / "stage1_units_v1_34.csv"
 
 
-def stage1_doc_from_units(A, g6, profile, gr="PASS", labels=("model changed", "reduced panel")):
+def stage1_doc_from_units(A, g6, profile, gr="PASS", labels=("model changed", "reduced panel"), units_sha256=None):
     """A Stage 1 JSON document in the shape v1.34 r3 writes (GR and labels at top level; results.rated_t6, HG1, HG2 legs in the
     order S1 then S0, HG4), with every leg computed from a per-unit table by the scorer's own functions. Used to run the
     calibration end to end on a real per-unit table (the t5 rehearsal copy) as if it were t6's."""
@@ -104,8 +109,11 @@ def stage1_doc_from_units(A, g6, profile, gr="PASS", labels=("model changed", "r
 
     def col(c):
         return {k: v[c] for k, v in g6.items() if v[c] is not None}
-    return {"GR": gr, "labels": list(labels), "status": "RUN",
+    doc = {"GR": gr, "labels": list(labels), "status": "RUN",
             "results": {"rated_t6": len(G),
                         "HG1": {"verdict": "CONFIRMED", "legs": [leg(col("P_S1"), "S1"), leg(col("P_S0"), "S0")]},
                         "HG2": {"verdict": "CONFIRMED", "legs": [leg(col("C_S1"), "S1"), leg(col("C_S0"), "S0")]},
                         "HG4": {"verdict": "MARGINAL", "legs": [leg(profile["Cov"], "Cov*")]}}}
+    if units_sha256 is not None:
+        doc["units_sha256"] = units_sha256
+    return doc

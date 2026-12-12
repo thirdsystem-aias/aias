@@ -57,8 +57,6 @@ V134_UNIT_COLUMNS = ("substrate", "unit", "G_star_cite", "c_b", "o_b", "rated",
 V134_PREREG_TAG = "v1.34-prereg-rN"        # VERIFY AT LOCK: N = the revision that locks (also required on the command line)
 V134_LOCK_MANIFEST = "osf/methodology/v1_34/prereg/LOCK_MANIFEST_v1_34.sha256"
 V134_SCORER_PATH = "osf/methodology/v1_34/scripts/score_v1_34.py"
-MISSING_STAGE1_READS_NOT_RUN = True        # decision D2 pending: False makes a missing Stage 1 file a refusal
-REQUIRE_UNITS_SHA = False                  # decision D4 pending: True requires v1.34 to record units_sha256
 V134_LABELS = ("model changed", "one provider", "reduced panel", "P6 arm", "Stage 0 late")
 V134_STAGE1_RHO_DP = 4                     # v1.34 writes rho_w rounded to 4 decimals in its JSON
 STAGE1_RHO_TOL = 5.0e-5 + 1e-12            # so PG2 compares a recomputed rho_w to the JSON within the rounding
@@ -108,3 +106,11 @@ PCC_PART_NAMES = {"PCC1_P": "Presence", "PCC2_C_star": "Consistency", "PCC3_Cov_
 # earlier revisions of the pre-registration: kept in git history, left out of the upload set (N11)
 UPLOAD_EXCLUDE = ("PRE_REGISTRATION_aias_4_0_calibration_r0.md", "PRE_REGISTRATION_aias_4_0_calibration_r1.md",
                        "PRE_REGISTRATION_aias_4_0_calibration_r2.md")
+
+
+# D1 (decided 2026-12-12, 16:42 CT): the fixed caveat printed beside every ADD4 figure. The slot is filled at run time from the
+# ADD3 result computed on the same analysis set: ADD3 passes when it meets K2_4 and K3_4.
+ADD4_CAVEAT = ("ADD4 averages the parts each brand is rated on, each on its own 0 to 100 scale. Grounding sits far lower on its "
+               "scale than the other parts, so a brand rated on Grounding scores lower than an unrated brand with the same other "
+               "scores. The same average without Grounding {verdict} these constraints.")
+ADD4_CAVEAT_PASSES, ADD4_CAVEAT_FAILS = "passes", "doesn't pass"

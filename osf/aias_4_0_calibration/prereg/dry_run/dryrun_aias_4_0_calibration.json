@@ -48,29 +48,6 @@
     "row": "MARGINAL"
    }
   },
-  "not_run": {
-   "expected": {
-    "files": [
-     "aias_4_0_calibration_checks.json",
-     "aias_4_0_calibration_inputs.json",
-     "aias_4_0_calibration_row.json",
-     "aias_4_0_release_record.json"
-    ],
-    "released": false,
-    "row": "NOT_RUN"
-   },
-   "match": true,
-   "observed": {
-    "files": [
-     "aias_4_0_calibration_checks.json",
-     "aias_4_0_calibration_inputs.json",
-     "aias_4_0_calibration_row.json",
-     "aias_4_0_release_record.json"
-    ],
-    "released": false,
-    "row": "NOT_RUN"
-   }
-  },
   "not_run_file": {
    "expected": {
     "files": [
@@ -182,6 +159,20 @@
     "row": "PASS_PCC_FALSIFIED"
    }
   },
+  "stage1_missing": {
+   "expected": {
+    "files": [],
+    "released": false,
+    "row": "REFUSED"
+   },
+   "match": true,
+   "observed": {
+    "files": [],
+    "reason": "v1.34 Stage 1 file is missing",
+    "released": false,
+    "row": "REFUSED"
+   }
+  },
   "undetermined": {
    "expected": {
     "files": [
@@ -203,6 +194,34 @@
     ],
     "released": false,
     "row": "UNDETERMINED"
+   }
+  },
+  "units_sha_differs": {
+   "expected": {
+    "files": [],
+    "released": false,
+    "row": "REFUSED"
+   },
+   "match": true,
+   "observed": {
+    "files": [],
+    "reason": "the per-unit table SHA-256 differs from the one Stage 1 recorded",
+    "released": false,
+    "row": "REFUSED"
+   }
+  },
+  "units_sha_missing": {
+   "expected": {
+    "files": [],
+    "released": false,
+    "row": "REFUSED"
+   },
+   "match": true,
+   "observed": {
+    "files": [],
+    "reason": "Stage 1 does not record units_sha256",
+    "released": false,
+    "row": "REFUSED"
    }
   },
   "unreadable_stage1": {

@@ -84,7 +84,10 @@ class Routing(unittest.TestCase):
 
     def test_stage1_reading(self):
         d = Path(tempfile.mkdtemp())
-        self.assertEqual(S.read_stage1(d / "none.json")[0], "NOT RUN")
+        with self.assertRaises(S.Refused):                                   # D2: a missing file refuses
+            S.read_stage1(d / "none.json")
+        (d / "nr.json").write_text(json.dumps({"GR": "NOT RUN", "status": "NOT RUN"}), encoding="utf-8")
+        self.assertEqual(S.read_stage1(d / "nr.json")[0], "NOT RUN")             # only v1.34's own record reads NOT RUN
         (d / "bad.json").write_text("{x", encoding="utf-8")
         with self.assertRaises(S.Refused):
             S.read_stage1(d / "bad.json")
@@ -342,7 +345,8 @@ class RehearsalEndToEnd(unittest.TestCase):
         (cls.d / "u.csv").write_bytes(REHEARSAL)
         prof = S.read_profile(ROOT)
         g6 = S.parse_units(REHEARSAL, S.read_coder_keys(ROOT), set(prof["units"]))
-        (cls.d / "s1.json").write_text(json.dumps(W.stage1_doc_from_units(A, g6, prof)), encoding="utf-8")
+        (cls.d / "s1.json").write_text(json.dumps(W.stage1_doc_from_units(A, g6, prof, units_sha256=S.sha256(REHEARSAL))),
+                                    encoding="utf-8")
         cls.res = S.run(ROOT, cls.d / "s1.json", cls.d / "u.csv", cls.d / "o")
         cls.g6, cls.prof = g6, prof
 
@@ -417,7 +421,8 @@ class R3Mechanics(unittest.TestCase):
         prof = S.read_profile(ROOT)
         cls.g6 = S.parse_units(REHEARSAL, S.read_coder_keys(ROOT), set(prof["units"]))
         cls.prof = prof
-        (cls.d / "s1.json").write_text(json.dumps(W.stage1_doc_from_units(A, cls.g6, prof)), encoding="utf-8")
+        (cls.d / "s1.json").write_text(json.dumps(W.stage1_doc_from_units(A, cls.g6, prof, units_sha256=S.sha256(REHEARSAL))),
+                                    encoding="utf-8")
         cls.res = S.run(ROOT, cls.d / "s1.json", cls.d / "u.csv", cls.d / "o")
 
     def test_d_s_reads_candidate_composite_at_106_units(self):          # B1
@@ -497,25 +502,31 @@ class R3Mechanics(unittest.TestCase):
         self.assertIsNone(rec["lock_go"])
 
     def test_verify_stage1_doc(self):                                   # B2
-        ok = S.verify_stage1_doc({"GR": "PASS", "prereg_tag": "t", "score_v1_34_sha256": "abc"}, "t", "abc")
+        good = {"GR": "PASS", "prereg_tag": "t", "score_v1_34_sha256": "abc", "units_sha256": "r"}
+        ok = S.verify_stage1_doc(good, "t", "abc", "r")
         self.assertTrue(ok["checked"])
         with self.assertRaises(S.Refused):
-            S.verify_stage1_doc({"GR": "PASS", "prereg_tag": "x", "score_v1_34_sha256": "abc"}, "t", "abc")
+            S.verify_stage1_doc(dict(good, prereg_tag="x"), "t", "abc", "r")
         with self.assertRaises(S.Refused):
-            S.verify_stage1_doc({"GR": "PASS", "prereg_tag": "t", "score_v1_34_sha256": "zzz"}, "t", "abc")
-        with self.assertRaises(S.Refused):
-            S.verify_stage1_doc({"GR": "PASS", "prereg_tag": "t", "score_v1_34_sha256": "abc", "units_sha256": "q"}, "t", "abc", "r")
+            S.verify_stage1_doc(dict(good, score_v1_34_sha256="zzz"), "t", "abc", "r")
+        with self.assertRaises(S.Refused):                                   # D4: differs
+            S.verify_stage1_doc(dict(good, units_sha256="q"), "t", "abc", "r")
+        with self.assertRaises(S.Refused):                                   # D4: absent
+            S.verify_stage1_doc({k: v for k, v in good.items() if k != "units_sha256"}, "t", "abc", "r")
+        with self.assertRaises(S.Refused):                                   # D4: table missing
+            S.verify_stage1_doc(good, "t", "abc", None)
         self.assertFalse(S.verify_stage1_doc({"GR": "NOT RUN"}, "t", "abc")["checked"])
 
     def test_run_from_ref_logs_ref_blob_and_sha(self):                  # B2 (git mechanics on real v1.34 r3 commits)
         d = Path(tempfile.mkdtemp())
-        res = S.run_from_ref(ROOT, "4f5d5a16", "3b1b4cdb", d / "o", stage1_path="osf/methodology/v1_34/none.json",
-                             units_path=CFG.REHEARSAL_PATH)
-        prov = json.loads((d / "o" / "aias_4_0_calibration_inputs.json").read_text(encoding="utf-8"))["v134_read_at"]
+        tmp, prov = S.fetch_from_ref(ROOT, "4f5d5a16", "3b1b4cdb", stage1_path="osf/methodology/v1_34/none.json",
+                                     units_path=CFG.REHEARSAL_PATH)
         self.assertEqual(prov["files"]["units"]["sha256"], CFG.REHEARSAL_SHA)
         self.assertEqual(len(prov["files"]["units"]["blob"]), 40)
         self.assertFalse(prov["files"]["stage1"]["present"])
-        self.assertEqual(res["row"]["row"], "NOT_RUN")               # D2 pending: a missing Stage 1 file still reads NOT RUN
+        with self.assertRaises(S.Refused):                           # D2: a missing Stage 1 file refuses
+            S.run_from_ref(ROOT, "4f5d5a16", "3b1b4cdb", d / "o", stage1_path="osf/methodology/v1_34/none.json",
+                           units_path=CFG.REHEARSAL_PATH)
 
     def test_ref_must_descend_from_the_tag_and_be_on_origin(self):      # B2
         d = Path(tempfile.mkdtemp())
@@ -524,14 +535,57 @@ class R3Mechanics(unittest.TestCase):
         with self.assertRaises(S.Refused):
             S.run_from_ref(ROOT, "nonexistent-ref", "3b1b4cdb", d / "o2")
 
-    def test_missing_stage1_refusal_slot(self):                         # D2 slots in with one config line
-        old = CFG.MISSING_STAGE1_READS_NOT_RUN
-        CFG.MISSING_STAGE1_READS_NOT_RUN = False
-        try:
-            with self.assertRaises(S.Refused):
-                S.read_stage1(Path(tempfile.mkdtemp()) / "none.json")
-        finally:
-            CFG.MISSING_STAGE1_READS_NOT_RUN = old
+    def test_no_switches_remain(self):                                  # D2, D4: one pipeline, no toggles
+        self.assertFalse(hasattr(CFG, "MISSING_STAGE1_READS_NOT_RUN"))
+        self.assertFalse(hasattr(CFG, "REQUIRE_UNITS_SHA"))
+
+    def test_units_sha256_required_on_a_pass(self):                     # D4, synthetic documents
+        doc = json.loads((self.d / "s1.json").read_text(encoding="utf-8"))
+        self.assertEqual(doc["units_sha256"], S.sha256(REHEARSAL))
+        del doc["units_sha256"]
+        (self.d / "nosha.json").write_text(json.dumps(doc), encoding="utf-8")
+        with self.assertRaises(S.Refused):
+            S.run(ROOT, self.d / "nosha.json", self.d / "u.csv", self.d / "o_nosha")
+        doc["units_sha256"] = "0" * 64
+        (self.d / "badsha.json").write_text(json.dumps(doc), encoding="utf-8")
+        with self.assertRaises(S.Refused):
+            S.run(ROOT, self.d / "badsha.json", self.d / "u.csv", self.d / "o_badsha")
+
+    def test_add3_values_on_the_rehearsal_table(self):                  # D1
+        c = self.res["table"]["calibration"]
+        a3 = c["add3_comparison"]
+        self.assertEqual(a3["n"], 112)
+        self.assertAlmostEqual(a3["rho_w_A_P"], 0.813, delta=0.002)
+        self.assertTrue(a3["K2_4"] and a3["K3_4"] and a3["passes_K2_K3"])
+        self.assertTrue(0.0 < a3["rho_w_ADD4_ADD3"] < 1.0)
+        self.assertEqual(a3["n_ADD4_ADD3"], 112)
+
+    def test_add4_caveat_in_table_candidates_record_and_descriptives(self):   # D1
+        t = self.res["table"]
+        want = CFG.ADD4_CAVEAT.format(verdict="passes")
+        self.assertTrue(want.endswith("The same average without Grounding passes these constraints."))
+        self.assertEqual(t["calibration"]["add4_caveat"], want)
+        self.assertEqual(t["calibration"]["candidates"]["ADD4"]["caveat"], want)
+        self.assertEqual(t["D_S"]["add4_caveat"], t["D_S"]["candidates"]["ADD4"]["caveat"])
+        self.assertEqual(t["D_Z"]["calibration_zero_read_as_not_rated"]["candidates"]["ADD4"]["caveat"],
+                         t["D_Z"]["calibration_zero_read_as_not_rated"]["add4_caveat"])
+        rec = json.loads((self.d / "o" / "aias_4_0_release_record.json").read_text(encoding="utf-8"))
+        self.assertEqual(rec["add4_caveat"], want)
+        self.assertEqual(rec["add3_comparison"], t["calibration"]["add3_comparison"])
+        tj = json.loads((self.d / "o" / "aias_4_0_calibration_table.json").read_text(encoding="utf-8"))
+        self.assertEqual(tj["calibration"]["add4_caveat"], want)
+
+    def test_caveat_slot_reads_doesnt_pass_when_add3_fails(self):       # D1, both ways
+        keys = sorted(self.prof["units"])
+        P = {k: float(i % 7) for i, k in enumerate(keys)}
+        C = {k: P[k] for k in keys}
+        Cov = {k: P[k] for k in keys}
+        ment = {k: (1 if i % 2 else 0) for i, k in enumerate(keys)}
+        a3 = S.add3_comparison(A, keys, P, C, Cov, ment, {k: P[k] for k in keys})
+        self.assertFalse(a3["passes_K2_K3"])                         # ADD3 equals P, so rho_w is 1
+        cal = S.calibration(A, keys, P, C, Cov, {}, ment, {"legs": {}})
+        self.assertTrue(cal["add4_caveat"].endswith("The same average without Grounding doesn't pass these constraints."))
+        self.assertEqual(cal["candidates"]["ADD4"]["caveat"], cal["add4_caveat"])
 
     def test_upload_set_leaves_out_earlier_revisions(self):             # N11
         listed = LM.files()
