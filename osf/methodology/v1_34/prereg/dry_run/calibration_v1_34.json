@@ -1,18 +1,18 @@
 {
- "all_within_tolerance": false,
+ "all_within_tolerance": true,
  "cells": [
   {
    "cell": 0,
    "difference": {
-    "FAIL": 0.0625,
-    "MARGINAL": 0.009999999999999953,
-    "PASS": -0.07249999999999998
+    "FAIL": 0.03250000000000003,
+    "MARGINAL": 0.012499999999999956,
+    "PASS": -0.044999999999999984
    },
-   "monte_carlo_se_of_pass_share": 0.06,
+   "monte_carlo_se_of_pass_share": 0.019,
    "observed": {
-    "FAIL": 0.425,
-    "MARGINAL": 0.475,
-    "PASS": 0.1
+    "FAIL": 0.395,
+    "MARGINAL": 0.4775,
+    "PASS": 0.1275
    },
    "rho_G_P": 0.0,
    "rho_retest": 0.4,
@@ -26,25 +26,22 @@
     "MARGINAL": 0.465,
     "PASS": 0.1725
    },
-   "seeds": [
-    134200,
-    134239
-   ],
+   "seeds": "SeedSequence(134600, spawn_key=(0, w)), w = 0 to 399",
    "within_tolerance": true,
-   "worlds": 40
+   "worlds": 400
   },
   {
    "cell": 1,
    "difference": {
-    "FAIL": 0.039999999999999994,
-    "MARGINAL": -0.1,
-    "PASS": 0.05999999999999994
+    "FAIL": -0.010000000000000002,
+    "MARGINAL": 0.017500000000000016,
+    "PASS": -0.007500000000000062
    },
-   "monte_carlo_se_of_pass_share": 0.076,
+   "monte_carlo_se_of_pass_share": 0.024,
    "observed": {
-    "FAIL": 0.075,
-    "MARGINAL": 0.225,
-    "PASS": 0.7
+    "FAIL": 0.025,
+    "MARGINAL": 0.3425,
+    "PASS": 0.6325
    },
    "rho_G_P": 0.0,
    "rho_retest": 0.7,
@@ -58,25 +55,22 @@
     "MARGINAL": 0.325,
     "PASS": 0.64
    },
-   "seeds": [
-    134240,
-    134279
-   ],
+   "seeds": "SeedSequence(134600, spawn_key=(1, w)), w = 0 to 399",
    "within_tolerance": true,
-   "worlds": 40
+   "worlds": 400
   },
   {
    "cell": 2,
    "difference": {
-    "FAIL": 0.04249999999999998,
-    "MARGINAL": -0.05749999999999994,
-    "PASS": 0.015
+    "FAIL": -0.0050000000000000044,
+    "MARGINAL": -0.022499999999999964,
+    "PASS": 0.02750000000000001
    },
-   "monte_carlo_se_of_pass_share": 0.049,
+   "monte_carlo_se_of_pass_share": 0.016,
    "observed": {
-    "FAIL": 0.425,
-    "MARGINAL": 0.45,
-    "PASS": 0.125
+    "FAIL": 0.3775,
+    "MARGINAL": 0.485,
+    "PASS": 0.1375
    },
    "rho_G_P": 0.15,
    "rho_retest": 0.4,
@@ -90,25 +84,22 @@
     "MARGINAL": 0.5075,
     "PASS": 0.11
    },
-   "seeds": [
-    134280,
-    134319
-   ],
+   "seeds": "SeedSequence(134600, spawn_key=(2, w)), w = 0 to 399",
    "within_tolerance": true,
-   "worlds": 40
+   "worlds": 400
   },
   {
    "cell": 3,
    "difference": {
-    "FAIL": 0.0175,
-    "MARGINAL": -0.044999999999999984,
-    "PASS": 0.02749999999999997
+    "FAIL": 0.0049999999999999975,
+    "MARGINAL": -0.02749999999999997,
+    "PASS": 0.022499999999999964
    },
-   "monte_carlo_se_of_pass_share": 0.079,
+   "monte_carlo_se_of_pass_share": 0.025,
    "observed": {
-    "FAIL": 0.05,
-    "MARGINAL": 0.375,
-    "PASS": 0.575
+    "FAIL": 0.0375,
+    "MARGINAL": 0.3925,
+    "PASS": 0.57
    },
    "rho_G_P": 0.15,
    "rho_retest": 0.7,
@@ -122,25 +113,22 @@
     "MARGINAL": 0.42,
     "PASS": 0.5475
    },
-   "seeds": [
-    134320,
-    134359
-   ],
+   "seeds": "SeedSequence(134600, spawn_key=(3, w)), w = 0 to 399",
    "within_tolerance": true,
-   "worlds": 40
+   "worlds": 400
   },
   {
    "cell": 4,
    "difference": {
-    "FAIL": -0.0025000000000000022,
+    "FAIL": 0.025000000000000022,
     "MARGINAL": 0.0050000000000000044,
-    "PASS": -0.0025000000000000022
+    "PASS": -0.03
    },
-   "monte_carlo_se_of_pass_share": 0.042,
+   "monte_carlo_se_of_pass_share": 0.013,
    "observed": {
-    "FAIL": 0.425,
+    "FAIL": 0.4525,
     "MARGINAL": 0.5,
-    "PASS": 0.075
+    "PASS": 0.0475
    },
    "rho_G_P": 0.3,
    "rho_retest": 0.4,
@@ -154,25 +142,22 @@
     "MARGINAL": 0.495,
     "PASS": 0.0775
    },
-   "seeds": [
-    134360,
-    134399
-   ],
+   "seeds": "SeedSequence(134600, spawn_key=(4, w)), w = 0 to 399",
    "within_tolerance": true,
-   "worlds": 40
+   "worlds": 400
   },
   {
    "cell": 5,
    "difference": {
-    "FAIL": -0.0625,
-    "MARGINAL": -0.0675,
-    "PASS": 0.13
+    "FAIL": 0.012499999999999997,
+    "MARGINAL": 0.0,
+    "PASS": -0.012500000000000011
    },
-   "monte_carlo_se_of_pass_share": 0.074,
+   "monte_carlo_se_of_pass_share": 0.023,
    "observed": {
-    "FAIL": 0.05,
-    "MARGINAL": 0.5,
-    "PASS": 0.45
+    "FAIL": 0.125,
+    "MARGINAL": 0.5675,
+    "PASS": 0.3075
    },
    "rho_G_P": 0.3,
    "rho_retest": 0.7,
@@ -186,25 +171,22 @@
     "MARGINAL": 0.5675,
     "PASS": 0.32
    },
-   "seeds": [
-    134400,
-    134439
-   ],
-   "within_tolerance": false,
-   "worlds": 40
+   "seeds": "SeedSequence(134600, spawn_key=(5, w)), w = 0 to 399",
+   "within_tolerance": true,
+   "worlds": 400
   },
   {
    "cell": 6,
    "difference": {
-    "FAIL": -0.022499999999999964,
-    "MARGINAL": -0.027500000000000024,
-    "PASS": 0.049999999999999996
+    "FAIL": 0.01750000000000007,
+    "MARGINAL": -0.04250000000000004,
+    "PASS": 0.025
    },
-   "monte_carlo_se_of_pass_share": 0.025,
+   "monte_carlo_se_of_pass_share": 0.008,
    "observed": {
-    "FAIL": 0.5,
-    "MARGINAL": 0.425,
-    "PASS": 0.075
+    "FAIL": 0.54,
+    "MARGINAL": 0.41,
+    "PASS": 0.05
    },
    "rho_G_P": 0.4,
    "rho_retest": 0.4,
@@ -218,25 +200,22 @@
     "MARGINAL": 0.4525,
     "PASS": 0.025
    },
-   "seeds": [
-    134440,
-    134479
-   ],
+   "seeds": "SeedSequence(134600, spawn_key=(6, w)), w = 0 to 399",
    "within_tolerance": true,
-   "worlds": 40
+   "worlds": 400
   },
   {
    "cell": 7,
    "difference": {
-    "FAIL": -0.095,
-    "MARGINAL": 0.14749999999999996,
-    "PASS": -0.05249999999999999
+    "FAIL": 0.0,
+    "MARGINAL": -0.022499999999999964,
+    "PASS": 0.02250000000000002
    },
-   "monte_carlo_se_of_pass_share": 0.06,
+   "monte_carlo_se_of_pass_share": 0.019,
    "observed": {
-    "FAIL": 0.15,
-    "MARGINAL": 0.725,
-    "PASS": 0.125
+    "FAIL": 0.245,
+    "MARGINAL": 0.555,
+    "PASS": 0.2
    },
    "rho_G_P": 0.4,
    "rho_retest": 0.7,
@@ -250,12 +229,9 @@
     "MARGINAL": 0.5775,
     "PASS": 0.1775
    },
-   "seeds": [
-    134480,
-    134519
-   ],
+   "seeds": "SeedSequence(134600, spawn_key=(7, w)), w = 0 to 399",
    "within_tolerance": true,
-   "worlds": 40
+   "worlds": 400
   }
  ],
  "draws": 1000,

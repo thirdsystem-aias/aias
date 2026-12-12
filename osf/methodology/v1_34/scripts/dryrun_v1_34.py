@@ -152,11 +152,14 @@ def calibration_units(rng, units, l3):
 
 def run_cal_world(args):
     cell, rp, rr, w, n_perm, diag = args
-    seed = CFG.cal_seed(cell, w)
+    seed = CFG.cal_seed(cell, w) if diag != "cal400" else CFG.SEED_CAL400
     units = A.load_brand_domains()
     l3 = json.loads((REPO / CFG.L3_OUT).read_text(encoding="utf-8"))
     # diagnostic worlds (not part of the batch) draw from streams spawned off the power-note seed; the batch uses its own seeds
-    rng = np.random.default_rng(np.random.SeedSequence(CFG.SEED_POWER_NOTE, spawn_key=(cell, w)) if diag else seed)
+    if diag == "cal400":
+        rng = np.random.default_rng(np.random.SeedSequence(CFG.SEED_CAL400, spawn_key=(cell, w)))
+    else:
+        rng = np.random.default_rng(np.random.SeedSequence(CFG.SEED_POWER_NOTE, spawn_key=(cell, w)) if diag else seed)
     ks = calibration_units(rng, units, l3)
     n = len(ks)
     Sg = np.eye(5)
@@ -194,7 +197,7 @@ def restated_reference(rp, rr):
 
 def run_calibration(out_dir, jobs=4):
     n_perm = CFG.N_PERM_CALIBRATION
-    args = [(c, rp, rr, w, n_perm, False) for c, rp, rr in CFG.cal_cells() for w in range(CFG.CAL_WORLDS)]
+    args = [(c, rp, rr, w, n_perm, "cal400") for c, rp, rr in CFG.cal_cells() for w in range(CFG.CAL_WORLDS_FULL)]
     with Pool(jobs) as p:
         rows = p.map(run_cal_world, args)
     cells = []
@@ -212,7 +215,7 @@ def run_calibration(out_dir, jobs=4):
                       "section_8_restated": ref, "section_8_r1_pearson_for_lineage": r1, "difference": diff,
                       "monte_carlo_se_of_pass_share": round(mc_se, 3),
                       "within_tolerance": abs(diff["PASS"]) <= CFG.CAL_TOLERANCE,
-                      "seeds": [CFG.cal_seed(c, 0), CFG.cal_seed(c, CFG.CAL_WORLDS - 1)]})
+                      "seeds": f"SeedSequence({CFG.SEED_CAL400}, spawn_key=({c}, w)), w = 0 to {CFG.CAL_WORLDS_FULL - 1}"})
     doc = {"phase": CFG.PHASE_ID, "kind": "calibration batch (section 9.6)", "draws": n_perm,
            "tolerance_on_pass_share": CFG.CAL_TOLERANCE, "n_rated": CFG.CAL_N_RATED, "n_overlap": CFG.CAL_N_OVERLAP,
            "reference": f"section 8 as restated at r2: the scorer's own statistic, {ref_doc['worlds_per_cell']} worlds per cell "

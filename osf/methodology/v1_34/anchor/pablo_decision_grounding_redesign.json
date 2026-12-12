@@ -28,6 +28,13 @@
       "decision": "As suggested, on L11 to L13. (L11) Section 8's power paragraph is restated from the scorer's own statistic, the within-category rank rho_w, re-simulated with the actual scoring functions (n 44 rated, overlap 38, at least 400 worlds per cell); the 0.10 tolerance of section 9.6 is unchanged and the 40-world calibration batch is rerun against the restated section 8. (L12) The held-back RP1 (t5 half) and RP2 tests are turned on as a code check on archived t5 data only; they reproduce v1.22's published three-provider S-Cited and Stage 1 verdicts, and this study reports no statistic from Google's grounded answers (this clarifies decision (3) of 8:38 am). (L13) Sections 3.5 and 3.6 stay as coded: one common model across waves gives the provider-slot retest labelled 'model changed' and a PASS stays a PASS; one usable provider at t6 gives the label 'one provider' and a PASS reads MARGINAL.",
       "rule": "r2 sections 3.5, 3.6, 8, 9.4 and 9.6 as amended; relayed by the control chat",
       "recorded": "2026-12-12, pre-registration r2 amended (before the lock; no t6 answer exists)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:02 pm CT",
+      "decision": "As suggested, on L11. The section 9.6 calibration batch runs at 400 worlds per cell, with a fresh seed (134600, world streams SeedSequence(134600, spawn_key=(c, w))) recorded in the config and checked unused in every ref. The tolerance stays 0.10 and the restated section 8 stays as it is. The 40-world result stays on record (file and text), because with 40 worlds per cell the standard error is about 0.07, so a 0.10 tolerance over 8 cells fails by chance about three times in four.",
+      "rule": "r2 section 9.6 as amended; relayed by the control chat",
+      "recorded": "2026-12-12, pre-registration r2 amended (before the lock; no t6 answer exists)"
     }
   ],
   "consequence": {

@@ -1,0 +1,270 @@
+{
+ "all_within_tolerance": false,
+ "cells": [
+  {
+   "cell": 0,
+   "difference": {
+    "FAIL": 0.0625,
+    "MARGINAL": 0.009999999999999953,
+    "PASS": -0.07249999999999998
+   },
+   "monte_carlo_se_of_pass_share": 0.06,
+   "observed": {
+    "FAIL": 0.425,
+    "MARGINAL": 0.475,
+    "PASS": 0.1
+   },
+   "rho_G_P": 0.0,
+   "rho_retest": 0.4,
+   "section_8_r1_pearson_for_lineage": {
+    "FAIL": 0.23745,
+    "MARGINAL": 0.5620499999999999,
+    "PASS": 0.2005
+   },
+   "section_8_restated": {
+    "FAIL": 0.3625,
+    "MARGINAL": 0.465,
+    "PASS": 0.1725
+   },
+   "seeds": [
+    134200,
+    134239
+   ],
+   "within_tolerance": true,
+   "worlds": 40
+  },
+  {
+   "cell": 1,
+   "difference": {
+    "FAIL": 0.039999999999999994,
+    "MARGINAL": -0.1,
+    "PASS": 0.05999999999999994
+   },
+   "monte_carlo_se_of_pass_share": 0.076,
+   "observed": {
+    "FAIL": 0.075,
+    "MARGINAL": 0.225,
+    "PASS": 0.7
+   },
+   "rho_G_P": 0.0,
+   "rho_retest": 0.7,
+   "section_8_r1_pearson_for_lineage": {
+    "FAIL": 0.00235,
+    "MARGINAL": 0.16975000000000004,
+    "PASS": 0.8279
+   },
+   "section_8_restated": {
+    "FAIL": 0.035,
+    "MARGINAL": 0.325,
+    "PASS": 0.64
+   },
+   "seeds": [
+    134240,
+    134279
+   ],
+   "within_tolerance": true,
+   "worlds": 40
+  },
+  {
+   "cell": 2,
+   "difference": {
+    "FAIL": 0.04249999999999998,
+    "MARGINAL": -0.05749999999999994,
+    "PASS": 0.015
+   },
+   "monte_carlo_se_of_pass_share": 0.049,
+   "observed": {
+    "FAIL": 0.425,
+    "MARGINAL": 0.45,
+    "PASS": 0.125
+   },
+   "rho_G_P": 0.15,
+   "rho_retest": 0.4,
+   "section_8_r1_pearson_for_lineage": {
+    "FAIL": 0.24415,
+    "MARGINAL": 0.58485,
+    "PASS": 0.171
+   },
+   "section_8_restated": {
+    "FAIL": 0.3825,
+    "MARGINAL": 0.5075,
+    "PASS": 0.11
+   },
+   "seeds": [
+    134280,
+    134319
+   ],
+   "within_tolerance": true,
+   "worlds": 40
+  },
+  {
+   "cell": 3,
+   "difference": {
+    "FAIL": 0.0175,
+    "MARGINAL": -0.044999999999999984,
+    "PASS": 0.02749999999999997
+   },
+   "monte_carlo_se_of_pass_share": 0.079,
+   "observed": {
+    "FAIL": 0.05,
+    "MARGINAL": 0.375,
+    "PASS": 0.575
+   },
+   "rho_G_P": 0.15,
+   "rho_retest": 0.7,
+   "section_8_r1_pearson_for_lineage": {
+    "FAIL": 0.0106,
+    "MARGINAL": 0.28635000000000005,
+    "PASS": 0.70305
+   },
+   "section_8_restated": {
+    "FAIL": 0.0325,
+    "MARGINAL": 0.42,
+    "PASS": 0.5475
+   },
+   "seeds": [
+    134320,
+    134359
+   ],
+   "within_tolerance": true,
+   "worlds": 40
+  },
+  {
+   "cell": 4,
+   "difference": {
+    "FAIL": -0.0025000000000000022,
+    "MARGINAL": 0.0050000000000000044,
+    "PASS": -0.0025000000000000022
+   },
+   "monte_carlo_se_of_pass_share": 0.042,
+   "observed": {
+    "FAIL": 0.425,
+    "MARGINAL": 0.5,
+    "PASS": 0.075
+   },
+   "rho_G_P": 0.3,
+   "rho_retest": 0.4,
+   "section_8_r1_pearson_for_lineage": {
+    "FAIL": 0.30885,
+    "MARGINAL": 0.6052,
+    "PASS": 0.08595
+   },
+   "section_8_restated": {
+    "FAIL": 0.4275,
+    "MARGINAL": 0.495,
+    "PASS": 0.0775
+   },
+   "seeds": [
+    134360,
+    134399
+   ],
+   "within_tolerance": true,
+   "worlds": 40
+  },
+  {
+   "cell": 5,
+   "difference": {
+    "FAIL": -0.0625,
+    "MARGINAL": -0.0675,
+    "PASS": 0.13
+   },
+   "monte_carlo_se_of_pass_share": 0.074,
+   "observed": {
+    "FAIL": 0.05,
+    "MARGINAL": 0.5,
+    "PASS": 0.45
+   },
+   "rho_G_P": 0.3,
+   "rho_retest": 0.7,
+   "section_8_r1_pearson_for_lineage": {
+    "FAIL": 0.09445,
+    "MARGINAL": 0.54845,
+    "PASS": 0.3571
+   },
+   "section_8_restated": {
+    "FAIL": 0.1125,
+    "MARGINAL": 0.5675,
+    "PASS": 0.32
+   },
+   "seeds": [
+    134400,
+    134439
+   ],
+   "within_tolerance": false,
+   "worlds": 40
+  },
+  {
+   "cell": 6,
+   "difference": {
+    "FAIL": -0.022499999999999964,
+    "MARGINAL": -0.027500000000000024,
+    "PASS": 0.049999999999999996
+   },
+   "monte_carlo_se_of_pass_share": 0.025,
+   "observed": {
+    "FAIL": 0.5,
+    "MARGINAL": 0.425,
+    "PASS": 0.075
+   },
+   "rho_G_P": 0.4,
+   "rho_retest": 0.4,
+   "section_8_r1_pearson_for_lineage": {
+    "FAIL": 0.4613,
+    "MARGINAL": 0.5062,
+    "PASS": 0.0325
+   },
+   "section_8_restated": {
+    "FAIL": 0.5225,
+    "MARGINAL": 0.4525,
+    "PASS": 0.025
+   },
+   "seeds": [
+    134440,
+    134479
+   ],
+   "within_tolerance": true,
+   "worlds": 40
+  },
+  {
+   "cell": 7,
+   "difference": {
+    "FAIL": -0.095,
+    "MARGINAL": 0.14749999999999996,
+    "PASS": -0.05249999999999999
+   },
+   "monte_carlo_se_of_pass_share": 0.06,
+   "observed": {
+    "FAIL": 0.15,
+    "MARGINAL": 0.725,
+    "PASS": 0.125
+   },
+   "rho_G_P": 0.4,
+   "rho_retest": 0.7,
+   "section_8_r1_pearson_for_lineage": {
+    "FAIL": 0.2907,
+    "MARGINAL": 0.5709,
+    "PASS": 0.1384
+   },
+   "section_8_restated": {
+    "FAIL": 0.245,
+    "MARGINAL": 0.5775,
+    "PASS": 0.1775
+   },
+   "seeds": [
+    134480,
+    134519
+   ],
+   "within_tolerance": true,
+   "worlds": 40
+  }
+ ],
+ "draws": 1000,
+ "kind": "calibration batch (section 9.6)",
+ "n_overlap": 38,
+ "n_rated": 44,
+ "phase": "v1.34",
+ "reference": "section 8 as restated at r2: the scorer's own statistic, 400 worlds per cell (osf/methodology/v1_34/prereg/power_note/power_sim_scorer_v1_34_r2_out.json); HG4 and HG3b ignored",
+ "restated_reference_scorer_sha256": "060bb3109606468b155dcda012d9f1dc0472945dd77e83c279cd43cbf455ff28",
+ "score_v1_34_sha256": "060bb3109606468b155dcda012d9f1dc0472945dd77e83c279cd43cbf455ff28",
+ "tolerance_on_pass_share": 0.1
+}

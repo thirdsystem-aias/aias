@@ -33,6 +33,7 @@ STAGE1_NAME = "stage1_v1_34.json"
 DRY_RUN_DIR = f"{PREREG_DIR}/dry_run"
 DRY_RUN_RECORD = "dry_run_v1_34.json"
 CALIBRATION_RECORD = "calibration_v1_34.json"
+CALIBRATION_RECORD_40 = "calibration_40worlds_v1_34.json"   # the first batch (40 worlds per cell), kept on record
 POWER_RESTATED = f"{PREREG_DIR}/power_note/power_sim_scorer_v1_34_r2_out.json"   # section 8 as restated at r2
 VENDOR_TERMS = f"{PREREG_DIR}/vendor_terms_v1_34.txt"
 P6_SPEC = f"{SCRIPTS_DIR}/p6_arm_spec_v1_34.txt"
@@ -71,6 +72,8 @@ SEED_COMPONENT_LEG = 450046                         # v0.45 component_leg's fixe
 WORLD_SEEDS = tuple(range(134101, 134114))          # one per dry-run world
 CAL_BASE, CAL_STRIDE, CAL_WORLDS, CAL_CELLS = 134200, 40, 40, 8
 CAL_TOLERANCE = 0.10
+SEED_CAL400 = 134600                               # r2 amended (12:02 CT): the batch at 400 worlds per cell; world seeds are SeedSequence(SEED_CAL400, spawn_key=(c, w)); checked unused in every ref
+CAL_WORLDS_FULL = 400
 CAL_N_RATED, CAL_N_OVERLAP = 44, 38                 # section 8's headline cell
 CAL_RHO_P = (0.0, 0.15, 0.30, 0.40)
 CAL_RHO_R = (0.4, 0.7)
