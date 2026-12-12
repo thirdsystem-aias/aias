@@ -3,20 +3,22 @@
  "draws": 10000,
  "kind": "dry run, thirteen worlds (section 9.5)",
  "phase": "v1.34",
- "score_v1_34_sha256": "060bb3109606468b155dcda012d9f1dc0472945dd77e83c279cd43cbf455ff28",
+ "score_v1_34_sha256": "1a8cae5f77adad7dabce88f94354988489647591f12bc1759aa16d8e2324bdc7",
  "scorer_sha256": "f2afe835fc4d731e0c84fc3156d7571bc5785a8d756b983d44c5ac83ff31b8ee",
- "world_generator_sha256": "8cbaf032450b77ccbe2ae6eb7f7e3bbea1e6b5d4f9c3b5d11bce0e8dcfc1ee6a",
+ "world_generator_sha256": "fcab9c44af77a8993827bb9761864eab5e2a739563af21fb73ae2d7321de98d6",
  "worlds": [
   {
    "expected_GR": "PASS",
    "extra_checks": [
-    "zero reads of Google source fields (a read raises)"
+    "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "PASS",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 50,
-   "seconds": 101.1,
+   "rated_t6": 40,
    "seed": 134101,
    "verdicts": {
     "HG1": "CONFIRMED",
@@ -30,19 +32,21 @@
   {
    "expected_GR": "FAIL",
    "extra_checks": [
-    "zero reads of Google source fields (a read raises)"
+    "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "FAIL",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 60,
-   "seconds": 103.7,
+   "rated_t6": 49,
    "seed": 134102,
    "verdicts": {
     "HG1": "FALSIFIED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED",
-    "HG3b": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
     "HG4": "UNDETERMINED"
    },
    "world": "tied_to_presence"
@@ -50,19 +54,21 @@
   {
    "expected_GR": "FAIL",
    "extra_checks": [
-    "zero reads of Google source fields (a read raises)"
+    "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "FAIL",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 48,
-   "seconds": 101.9,
+   "rated_t6": 40,
    "seed": 134103,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "FALSIFIED",
     "HG3": "CONFIRMED",
-    "HG3b": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
     "HG4": "UNDETERMINED"
    },
    "world": "tied_to_consistency"
@@ -70,16 +76,18 @@
   {
    "expected_GR": "FAIL",
    "extra_checks": [
-    "zero reads of Google source fields (a read raises)"
+    "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "FAIL",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 51,
-   "seconds": 101.6,
+   "rated_t6": 43,
    "seed": 134104,
    "verdicts": {
-    "HG1": "CONFIRMED",
+    "HG1": "MARGINAL",
     "HG2": "CONFIRMED",
     "HG3": "FALSIFIED",
     "HG3b": "UNDETERMINED",
@@ -90,33 +98,37 @@
   {
    "expected_GR": "MARGINAL",
    "extra_checks": [
-    "zero reads of Google source fields (a read raises)"
+    "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "MARGINAL",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 58,
-   "seconds": 101.7,
+   "rated_t6": 54,
    "seed": 134105,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "MARGINAL",
     "HG3": "MARGINAL",
     "HG3b": "UNDETERMINED",
-    "HG4": "CONFIRMED"
+    "HG4": "UNDETERMINED"
    },
    "world": "retest_040"
   },
   {
    "expected_GR": "UNDETERMINED",
    "extra_checks": [
-    "zero reads of Google source fields (a read raises)"
+    "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "UNDETERMINED",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
    "rated_t6": 17,
-   "seconds": 65.4,
    "seed": 134106,
    "verdicts": {
     "HG1": "UNDETERMINED",
@@ -130,19 +142,21 @@
   {
    "expected_GR": "UNDETERMINED",
    "extra_checks": [
-    "zero reads of Google source fields (a read raises)"
+    "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "UNDETERMINED",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 52,
-   "seconds": 101.5,
+   "rated_t6": 50,
    "seed": 134107,
    "verdicts": {
     "HG1": "UNDETERMINED",
     "HG2": "UNDETERMINED",
-    "HG3": "CONFIRMED",
-    "HG3b": "UNDETERMINED",
+    "HG3": "MARGINAL",
+    "HG3b": "CONFIRMED",
     "HG4": "UNDETERMINED"
    },
    "world": "mq5_fails"
@@ -151,20 +165,22 @@
    "expected_GR": "PASS",
    "extra_checks": [
     "zero reads of Google source fields (a read raises)",
-    "comparator panel holds gemini-4-carbon: True"
+    "comparator panel holds gemini-4-carbon: True",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "PASS",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 61,
-   "seconds": 103.5,
+   "rated_t6": 52,
    "seed": 134108,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED",
     "HG3b": "UNDETERMINED",
-    "HG4": "CONFIRMED"
+    "HG4": "UNDETERMINED"
    },
    "world": "gemini_4_carbon_slot"
   },
@@ -172,22 +188,23 @@
    "expected_GR": "PASS",
    "extra_checks": [
     "zero reads of Google source fields (a read raises)",
-    "label 'model changed': True; HG3 mode: provider-slot retest"
+    "label 'model changed': True; HG3 mode: provider-slot retest",
+    "label 'reduced panel' on the S1 comparators: True"
    ],
    "got_GR": "PASS",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
    "match": true,
-   "rated_t6": 65,
-   "seconds": 95.8,
+   "rated_t6": 51,
    "seed": 134109,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED",
-    "HG3b": "CONFIRMED",
-    "HG4": "CONFIRMED"
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
    },
    "world": "openai_slot_replaced"
   },
@@ -195,22 +212,23 @@
    "expected_GR": "MARGINAL",
    "extra_checks": [
     "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True",
     "label 'one provider' and PASS lowered to MARGINAL: True"
    ],
    "got_GR": "MARGINAL",
    "labels": [
-    "one provider"
+    "one provider",
+    "reduced panel"
    ],
    "match": true,
-   "rated_t6": 75,
-   "seconds": 88.7,
+   "rated_t6": 71,
    "seed": 134110,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED",
     "HG3b": "CONFIRMED",
-    "HG4": "MARGINAL"
+    "HG4": "CONFIRMED"
    },
    "world": "one_provider"
   },
@@ -218,20 +236,23 @@
    "expected_GR": "PASS",
    "extra_checks": [
     "zero reads of Google source fields (a read raises)",
-    "S-P6arm differs from the primary: True"
+    "label 'reduced panel' on the S1 comparators: True",
+    "S-P6arm (without the arm) differs from the primary: True; label 'P6 arm' on the primary: True"
    ],
    "got_GR": "PASS",
-   "labels": [],
+   "labels": [
+    "P6 arm",
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 59,
-   "seconds": 91.8,
+   "rated_t6": 60,
    "seed": 134111,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED",
     "HG3b": "UNDETERMINED",
-    "HG4": "CONFIRMED"
+    "HG4": "UNDETERMINED"
    },
    "world": "p6_arm"
   },
@@ -239,13 +260,15 @@
    "expected_GR": "MARGINAL",
    "extra_checks": [
     "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True",
     "HG4 FALSIFIED with HG1 to HG3 CONFIRMED: True"
    ],
    "got_GR": "MARGINAL",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 58,
-   "seconds": 83.3,
+   "rated_t6": 54,
    "seed": 134112,
    "verdicts": {
     "HG1": "CONFIRMED",
@@ -260,13 +283,15 @@
    "expected_GR": "MARGINAL",
    "extra_checks": [
     "zero reads of Google source fields (a read raises)",
+    "label 'reduced panel' on the S1 comparators: True",
     "HG3b FALSIFIED with HG1 to HG3 CONFIRMED: True"
    ],
    "got_GR": "MARGINAL",
-   "labels": [],
+   "labels": [
+    "reduced panel"
+   ],
    "match": true,
-   "rated_t6": 106,
-   "seconds": 94.2,
+   "rated_t6": 97,
    "seed": 134113,
    "verdicts": {
     "HG1": "CONFIRMED",

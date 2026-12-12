@@ -5,40 +5,42 @@
    {
     "below_n_floor": false,
     "ci90": [
-     -0.3178,
-     0.1687
+     -0.0981,
+     0.3995
     ],
     "condition": "S1",
-    "dropped_substrates": {},
-    "n": 65,
-    "p": 0.5819,
-    "per_substrate": {
-     "v19": 6,
-     "v20": 14,
-     "v21": 18,
-     "v22": 13,
-     "v23": 14
+    "dropped_substrates": {
+     "v19": 4
     },
-    "rho_w": -0.0764
+    "n": 47,
+    "p": 0.3448,
+    "per_substrate": {
+     "v20": 14,
+     "v21": 14,
+     "v22": 8,
+     "v23": 11
+    },
+    "rho_w": 0.1532
    },
    {
     "below_n_floor": false,
     "ci90": [
-     -0.374,
-     0.0926
+     -0.1759,
+     0.3495
     ],
     "condition": "S0",
-    "dropped_substrates": {},
-    "n": 65,
-    "p": 0.2876,
-    "per_substrate": {
-     "v19": 6,
-     "v20": 14,
-     "v21": 18,
-     "v22": 13,
-     "v23": 14
+    "dropped_substrates": {
+     "v19": 4
     },
-    "rho_w": -0.1501
+    "n": 47,
+    "p": 0.5877,
+    "per_substrate": {
+     "v20": 14,
+     "v21": 14,
+     "v22": 8,
+     "v23": 11
+    },
+    "rho_w": 0.0867
    }
   ],
   "verdict": "CONFIRMED"
@@ -48,134 +50,138 @@
    {
     "below_n_floor": false,
     "ci90": [
-     -0.1545,
-     0.3155
+     -0.3937,
+     0.119
     ],
     "condition": "S1",
-    "dropped_substrates": {},
-    "n": 65,
-    "p": 0.5399,
-    "per_substrate": {
-     "v19": 6,
-     "v20": 14,
-     "v21": 18,
-     "v22": 13,
-     "v23": 14
+    "dropped_substrates": {
+     "v19": 4
     },
-    "rho_w": 0.0875
+    "n": 47,
+    "p": 0.3266,
+    "per_substrate": {
+     "v20": 14,
+     "v21": 14,
+     "v22": 8,
+     "v23": 11
+    },
+    "rho_w": -0.1596
    },
    {
     "below_n_floor": false,
     "ci90": [
-     -0.1524,
-     0.304
+     -0.0913,
+     0.4717
     ],
     "condition": "S0",
-    "dropped_substrates": {},
-    "n": 65,
-    "p": 0.5556,
-    "per_substrate": {
-     "v19": 6,
-     "v20": 14,
-     "v21": 18,
-     "v22": 13,
-     "v23": 14
+    "dropped_substrates": {
+     "v19": 4
     },
-    "rho_w": 0.0839
+    "n": 44,
+    "p": 0.2087,
+    "per_substrate": {
+     "v20": 14,
+     "v21": 12,
+     "v22": 8,
+     "v23": 10
+    },
+    "rho_w": 0.2116
    }
   ],
   "verdict": "CONFIRMED"
  },
  "HG3": {
   "ci95": [
-   0.6720553013034043,
-   0.9497962563313436
+   0.384119854582826,
+   0.8638096571988224
   ],
-  "n": 45,
+  "n": 41,
   "n_perm": 10000,
   "p_perm_one_sided": 9.999000099990002e-05,
-  "rho_pw": 0.8706469787959428,
+  "rho_pw": 0.7012464594076894,
   "seed": 134003,
   "verdict": "CONFIRMED"
  },
  "HG3b": {
-  "n_qualifying_pairs": 3,
-  "p": 0.0001,
+  "n_qualifying_pairs": 0,
+  "p": null,
   "pairs": [
    {
-    "n": 31,
+    "n": 21,
     "pair": [
      1,
      2
     ],
-    "qualifies": true,
-    "rho_w": 0.6645
+    "qualifies": false,
+    "rho_w": 0.5998
    },
    {
-    "n": 31,
+    "n": 24,
     "pair": [
      1,
      3
     ],
-    "qualifies": true,
-    "rho_w": 0.439
+    "qualifies": false,
+    "rho_w": 0.6029
    },
    {
-    "n": 31,
+    "n": 24,
     "pair": [
      2,
      3
     ],
-    "qualifies": true,
-    "rho_w": 0.4805
+    "qualifies": false,
+    "rho_w": 0.6134
    }
   ],
-  "rel1": 0.528,
-  "rel3": 0.7704,
-  "verdict": "CONFIRMED"
+  "rel1": null,
+  "rel3": null,
+  "verdict": "UNDETERMINED"
  },
  "HG4": {
   "label": "cross-time: Coverage comes from its own collection",
   "legs": [
    {
-    "below_n_floor": false,
+    "below_n_floor": true,
     "ci90": [
-     -0.4413,
-     0.2579
+     -0.5131,
+     0.3374
     ],
     "condition": "Cov*",
     "dropped_substrates": {
-     "v19": 4
+     "v19": 3,
+     "v22": 4
     },
-    "n": 33,
-    "p": 0.6243,
+    "n": 24,
+    "p": 0.7872,
     "per_substrate": {
-     "v20": 11,
+     "v20": 8,
      "v21": 10,
-     "v22": 6,
      "v23": 6
     },
-    "rho_w": -0.1026
+    "rho_w": -0.0657
    }
   ],
-  "verdict": "CONFIRMED"
+  "verdict": "UNDETERMINED"
  },
  "MQ5": {
   "failed": false,
   "flat_substrates": [],
-  "n_rated": 65,
-  "zero_share": 0.2153846153846154
+  "n_rated": 51,
+  "zero_share": 0.3333333333333333
  },
  "consequence_row": "PASS",
  "expected_GR": "PASS",
  "extra_checks": [
   "zero reads of Google source fields (a read raises)",
-  "label 'model changed': True; HG3 mode: provider-slot retest"
+  "label 'model changed': True; HG3 mode: provider-slot retest",
+  "label 'reduced panel' on the S1 comparators: True"
  ],
  "google_source_reads": 0,
  "got_GR": "PASS",
  "labels": [
-  "model changed"
+  "model changed",
+  "reduced panel"
  ],
  "match": true,
  "panel": {
@@ -197,27 +203,27 @@
    "gpt-6.2-astra"
   ]
  },
- "rated_t6": 65,
- "seconds": 95.8,
+ "rated_t6": 51,
  "seed": 134109,
  "sensitivities": {
   "S-COI": {
    "GR": "PASS",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
-   "n_rated": 62,
+   "n_rated": 50,
    "rho": {
     "HG1": [
-     -0.0813,
-     -0.1737
+     0.153,
+     0.1052
     ],
     "HG2": [
-     0.0822,
-     0.0837
+     -0.186,
+     0.2115
     ]
    },
-   "rho_hg3": 0.8775659389097779,
+   "rho_hg3": 0.6975403374072882,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
@@ -229,20 +235,21 @@
   "S-Floor10": {
    "GR": "UNDETERMINED",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
-   "n_rated": 29,
+   "n_rated": 27,
    "rho": {
     "HG1": [
-     0.3196,
-     0.2577
+     -0.137,
+     -0.1995
     ],
     "HG2": [
-     0.2732,
-     0.2423
+     -0.1923,
+     0.2455
     ]
    },
-   "rho_hg3": 0.8974358974358975,
+   "rho_hg3": 0.657043992793687,
    "verdicts": {
     "HG1": "UNDETERMINED",
     "HG2": "UNDETERMINED",
@@ -254,20 +261,21 @@
   "S-Floor3": {
    "GR": "PASS",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
-   "n_rated": 89,
+   "n_rated": 79,
    "rho": {
     "HG1": [
-     0.0429,
-     0.0068
+     0.0361,
+     -0.0009
     ],
     "HG2": [
-     0.0628,
-     0.0725
+     -0.0842,
+     0.1097
     ]
    },
-   "rho_hg3": 0.8587920567089483,
+   "rho_hg3": 0.5655077638960743,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
@@ -279,26 +287,27 @@
   "S-House": {
    "GR": "PASS",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
-   "n_rated": 63,
+   "n_rated": 49,
    "rho": {
     "HG1": [
-     -0.0804,
-     -0.1598
+     0.1152,
+     0.0627
     ],
     "HG2": [
-     0.1155,
-     0.104
+     -0.1219,
+     0.1938
     ]
    },
-   "rho_hg3": 0.9008288269837026,
+   "rho_hg3": 0.7105487762106866,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED",
     "HG3b": "UNDETERMINED",
-    "HG4": "CONFIRMED"
+    "HG4": "UNDETERMINED"
    }
   },
   "S-LOCO": {
@@ -311,7 +320,7 @@
     "HG2": "CONFIRMED"
    },
    "v21": {
-    "HG1": "CONFIRMED",
+    "HG1": "MARGINAL",
     "HG2": "CONFIRMED"
    },
    "v22": {
@@ -323,24 +332,24 @@
     "HG2": "CONFIRMED"
    }
   },
-  "S-ModelChanged": {
+  "S-Sources": {
    "GR": "PASS",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
-   "n_rated": 65,
-   "note": "HG3 as the provider-slot retest (each wave's whole kept panel pooled)",
+   "n_rated": 51,
    "rho": {
     "HG1": [
-     -0.0764,
-     -0.1501
+     0.1882,
+     0.041
     ],
     "HG2": [
-     0.0875,
-     0.0839
+     -0.0733,
+     0.2696
     ]
    },
-   "rho_hg3": 0.8706469787959428,
+   "rho_hg3": 0.7372159090909091,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
@@ -349,48 +358,49 @@
     "HG4": "UNDETERMINED"
    }
   },
-  "S-Sources": {
+  "S-Text": {
    "GR": "PASS",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
-   "n_rated": 65,
+   "n_rated": 51,
    "rho": {
     "HG1": [
-     -0.0825,
-     -0.1592
+     0.1532,
+     0.0867
     ],
     "HG2": [
-     0.153,
-     0.1287
+     -0.1596,
+     0.2116
     ]
    },
-   "rho_hg3": 0.894458247918977,
+   "rho_hg3": 0.7012464594076894,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED",
     "HG3b": "UNDETERMINED",
-    "HG4": "CONFIRMED"
+    "HG4": "UNDETERMINED"
    }
   },
-  "S-Text": {
+  "S-TwoModelPC": {
    "GR": "PASS",
    "labels": [
     "model changed"
    ],
-   "n_rated": 65,
+   "n_rated": 51,
    "rho": {
     "HG1": [
-     -0.0764,
-     -0.1501
+     0.1532,
+     0.1934
     ],
     "HG2": [
-     0.0875,
-     0.0839
+     -0.1596,
+     0.0538
     ]
    },
-   "rho_hg3": 0.8706469787959428,
+   "rho_hg3": 0.7012464594076894,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
@@ -402,69 +412,60 @@
   "S-Uncentred": {
    "GR": "MARGINAL",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
-   "n_rated": 65,
+   "n_rated": 51,
    "rho": {
     "HG1": [
-     0.0654,
-     0.0014
+     0.2339,
+     0.1731
     ],
     "HG2": [
-     0.2076,
-     0.2045
+     -0.0499,
+     0.2893
     ]
    },
-   "rho_hg3": 0.888,
+   "rho_hg3": 0.7523,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED (band only, p not computed)",
-    "HG3b": "CONFIRMED",
-    "HG4": "CONFIRMED"
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
    }
   },
   "S-m": {
    "GR": "PASS",
    "labels": [
-    "model changed"
+    "model changed",
+    "reduced panel"
    ],
-   "n_rated": 65,
+   "n_rated": 51,
    "rho": {
     "HG1": [
-     -0.0736,
-     -0.145
+     0.1493,
+     0.0854
     ],
     "HG2": [
-     0.0962,
-     0.0944
+     -0.1477,
+     0.201
     ]
    },
-   "rho_hg3": 0.8722460720618195,
+   "rho_hg3": 0.6973103290545396,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "CONFIRMED",
     "HG3": "CONFIRMED",
     "HG3b": "UNDETERMINED",
-    "HG4": "CONFIRMED"
+    "HG4": "UNDETERMINED"
    }
   },
   "_not_available": [
-   "S-TwoModelPC",
    "S-P6arm",
    "S-Q"
   ],
   "_verdict_changes": {
-   "S-COI": {
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ],
-    "HG4": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ]
-   },
    "S-Floor10": {
     "HG1": [
      "UNDETERMINED",
@@ -477,63 +478,17 @@
     "HG3": [
      "UNDETERMINED",
      "CONFIRMED"
-    ],
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ],
-    "HG4": [
-     "UNDETERMINED",
-     "CONFIRMED"
     ]
    },
    "S-Floor3": {
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ]
-   },
-   "S-House": {
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ]
-   },
-   "S-ModelChanged": {
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ],
     "HG4": [
-     "UNDETERMINED",
-     "CONFIRMED"
+     "CONFIRMED",
+     "UNDETERMINED"
     ]
    },
-   "S-Sources": {
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ]
-   },
-   "S-Text": {
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ],
-    "HG4": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ]
-   },
-   "S-Uncentred": {
-    "HG3": [
-     "CONFIRMED (band only, p not computed)",
-     "CONFIRMED"
-    ]
-   },
-   "S-m": {
-    "HG3b": [
-     "UNDETERMINED",
+   "S-LOCO:v21": {
+    "HG1": [
+     "MARGINAL",
      "CONFIRMED"
     ]
    }
@@ -543,13 +498,15 @@
   "HG1": "CONFIRMED",
   "HG2": "CONFIRMED",
   "HG3": "CONFIRMED",
-  "HG3b": "CONFIRMED",
-  "HG4": "CONFIRMED"
+  "HG3b": "UNDETERMINED",
+  "HG4": "UNDETERMINED"
  },
  "world": "openai_slot_replaced",
  "world_parameters": {
   "arm": false,
   "boost_top": 0.0,
+  "c_scale": 1.3,
+  "c_slope": 1.6,
   "clump": false,
   "cov_rho": 0.0,
   "google5": "gemini-4-argon",
@@ -566,6 +523,7 @@
   "own_cap": 1.0,
   "own_center": -1.7,
   "own_slope": 2.4,
+  "pi_noise": 0.2,
   "pop_a": -1.5,
   "pop_a6": null,
   "pop_b": 1.0,

@@ -5,40 +5,42 @@
    {
     "below_n_floor": false,
     "ci90": [
-     -0.393,
-     0.1975
+     -0.1095,
+     0.4822
     ],
     "condition": "S1",
-    "dropped_substrates": {},
-    "n": 48,
-    "p": 0.5357,
-    "per_substrate": {
-     "v19": 9,
-     "v20": 13,
-     "v21": 7,
-     "v22": 10,
-     "v23": 9
+    "dropped_substrates": {
+     "v23": 3
     },
-    "rho_w": -0.1017
+    "n": 37,
+    "p": 0.2673,
+    "per_substrate": {
+     "v19": 6,
+     "v20": 9,
+     "v21": 9,
+     "v22": 13
+    },
+    "rho_w": 0.2141
    },
    {
     "below_n_floor": false,
     "ci90": [
-     -0.2076,
-     0.3434
+     -0.1691,
+     0.479
     ],
     "condition": "S0",
-    "dropped_substrates": {},
-    "n": 48,
-    "p": 0.6618,
-    "per_substrate": {
-     "v19": 9,
-     "v20": 13,
-     "v21": 7,
-     "v22": 10,
-     "v23": 9
+    "dropped_substrates": {
+     "v23": 3
     },
-    "rho_w": 0.0723
+    "n": 37,
+    "p": 0.3758,
+    "per_substrate": {
+     "v19": 6,
+     "v20": 9,
+     "v21": 9,
+     "v22": 13
+    },
+    "rho_w": 0.1727
    }
   ],
   "verdict": "CONFIRMED"
@@ -48,91 +50,93 @@
    {
     "below_n_floor": false,
     "ci90": [
-     0.465,
-     0.8511
+     0.026,
+     0.6207
     ],
     "condition": "S1",
-    "dropped_substrates": {},
-    "n": 48,
-    "p": 0.0001,
-    "per_substrate": {
-     "v19": 9,
-     "v20": 13,
-     "v21": 7,
-     "v22": 10,
-     "v23": 9
+    "dropped_substrates": {
+     "v23": 3
     },
-    "rho_w": 0.6994
+    "n": 37,
+    "p": 0.0483,
+    "per_substrate": {
+     "v19": 6,
+     "v20": 9,
+     "v21": 9,
+     "v22": 13
+    },
+    "rho_w": 0.3752
    },
    {
     "below_n_floor": false,
     "ci90": [
-     0.6206,
-     0.9209
+     0.4369,
+     0.8296
     ],
     "condition": "S0",
-    "dropped_substrates": {},
-    "n": 48,
+    "dropped_substrates": {
+     "v23": 3
+    },
+    "n": 34,
     "p": 0.0001,
     "per_substrate": {
-     "v19": 9,
-     "v20": 13,
-     "v21": 7,
-     "v22": 10,
-     "v23": 9
+     "v19": 6,
+     "v20": 9,
+     "v21": 8,
+     "v22": 11
     },
-    "rho_w": 0.8194
+    "rho_w": 0.7123
    }
   ],
   "verdict": "FALSIFIED"
  },
  "HG3": {
   "ci95": [
-   0.45436066274148695,
-   0.9400268407983721
+   0.39294086386613825,
+   0.9387285212890398
   ],
-  "n": 38,
+  "n": 35,
   "n_perm": 10000,
   "p_perm_one_sided": 9.999000099990002e-05,
-  "rho_pw": 0.790128348729371,
+  "rho_pw": 0.7670927993262329,
   "seed": 134003,
   "verdict": "CONFIRMED"
  },
  "HG3b": {
-  "n_qualifying_pairs": 3,
-  "p": 0.0001,
+  "n_qualifying_pairs": 0,
+  "p": null,
   "pairs": [
    {
-    "n": 32,
+    "n": 14,
     "pair": [
      1,
      2
     ],
-    "qualifies": true,
-    "rho_w": 0.6812
+    "qualifies": false,
+    "rho_w": 0.765
    },
    {
-    "n": 31,
+    "n": 17,
     "pair": [
      1,
      3
     ],
-    "qualifies": true,
-    "rho_w": 0.7346
+    "qualifies": false,
+    "rho_w": 0.6491
    },
    {
-    "n": 32,
+    "n": 14,
     "pair": [
      2,
      3
     ],
-    "qualifies": true,
-    "rho_w": 0.6652
+    "qualifies": false,
+    "rho_w": 0.7123
    }
   ],
-  "rel1": 0.6937,
-  "rel3": 0.8717,
-  "verdict": "CONFIRMED"
+  "rel1": null,
+  "rel3": null,
+  "verdict": "UNDETERMINED"
  },
  "HG4": {
   "label": "cross-time: Coverage comes from its own collection",
@@ -140,22 +144,22 @@
    {
     "below_n_floor": true,
     "ci90": [
-     -0.3177,
-     0.5823
+     -0.6568,
+     0.3213
     ],
     "condition": "Cov*",
     "dropped_substrates": {
-     "v19": 2,
-     "v21": 4
+     "v19": 4,
+     "v23": 2
     },
     "n": 19,
-    "p": 0.5325,
+    "p": 0.3688,
     "per_substrate": {
-     "v20": 7,
-     "v22": 7,
-     "v23": 5
+     "v20": 5,
+     "v21": 8,
+     "v22": 6
     },
-    "rho_w": 0.1699
+    "rho_w": -0.2546
    }
   ],
   "verdict": "UNDETERMINED"
@@ -163,17 +167,20 @@
  "MQ5": {
   "failed": false,
   "flat_substrates": [],
-  "n_rated": 48,
-  "zero_share": 0.25
+  "n_rated": 40,
+  "zero_share": 0.275
  },
  "consequence_row": "FAIL, MARGINAL or UNDETERMINED",
  "expected_GR": "FAIL",
  "extra_checks": [
-  "zero reads of Google source fields (a read raises)"
+  "zero reads of Google source fields (a read raises)",
+  "label 'reduced panel' on the S1 comparators: True"
  ],
  "google_source_reads": 0,
  "got_GR": "FAIL",
- "labels": [],
+ "labels": [
+  "reduced panel"
+ ],
  "match": true,
  "panel": {
   "hg3_t5_models": [
@@ -194,25 +201,26 @@
    "gpt-6-astra"
   ]
  },
- "rated_t6": 48,
- "seconds": 101.9,
+ "rated_t6": 40,
  "seed": 134103,
  "sensitivities": {
   "S-COI": {
    "GR": "FAIL",
-   "labels": [],
-   "n_rated": 45,
+   "labels": [
+    "reduced panel"
+   ],
+   "n_rated": 37,
    "rho": {
     "HG1": [
-     -0.0943,
-     0.0669
+     0.1557,
+     0.1527
     ],
     "HG2": [
-     0.7423,
-     0.8274
+     0.3342,
+     0.7151
     ]
    },
-   "rho_hg3": 0.7382464600823782,
+   "rho_hg3": 0.6598379227191058,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "FALSIFIED",
@@ -222,23 +230,25 @@
    }
   },
   "S-Floor10": {
-   "GR": "FAIL",
-   "labels": [],
-   "n_rated": 36,
+   "GR": "UNDETERMINED",
+   "labels": [
+    "reduced panel"
+   ],
+   "n_rated": 25,
    "rho": {
     "HG1": [
-     -0.2279,
-     -0.0831
+     0.1192,
+     0.1737
     ],
     "HG2": [
-     0.5818,
-     0.7373
+     0.4642,
+     0.6498
     ]
    },
-   "rho_hg3": 0.7921180343813394,
+   "rho_hg3": 0.8641183965859368,
    "verdicts": {
-    "HG1": "CONFIRMED",
-    "HG2": "FALSIFIED",
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED",
     "HG3": "UNDETERMINED",
     "HG3b": "UNDETERMINED",
     "HG4": "UNDETERMINED"
@@ -246,42 +256,46 @@
   },
   "S-Floor3": {
    "GR": "FAIL",
-   "labels": [],
-   "n_rated": 77,
+   "labels": [
+    "reduced panel"
+   ],
+   "n_rated": 64,
    "rho": {
     "HG1": [
-     0.0438,
-     0.151
+     0.1781,
+     0.144
     ],
     "HG2": [
-     0.7188,
-     0.6277
+     0.3358,
+     0.5246
     ]
    },
-   "rho_hg3": 0.7381567073100137,
+   "rho_hg3": 0.692537082343477,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "FALSIFIED",
     "HG3": "CONFIRMED",
     "HG3b": "UNDETERMINED",
-    "HG4": "CONFIRMED"
+    "HG4": "MARGINAL"
    }
   },
   "S-House": {
    "GR": "FAIL",
-   "labels": [],
-   "n_rated": 46,
+   "labels": [
+    "reduced panel"
+   ],
+   "n_rated": 39,
    "rho": {
     "HG1": [
-     -0.0811,
-     0.0997
+     0.2475,
+     0.1255
     ],
     "HG2": [
-     0.6904,
-     0.8243
+     0.3879,
+     0.7306
     ]
    },
-   "rho_hg3": 0.8031598125727829,
+   "rho_hg3": 0.7471615481691772,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "FALSIFIED",
@@ -293,64 +307,42 @@
   "S-LOCO": {
    "v19": {
     "HG1": "CONFIRMED",
-    "HG2": "FALSIFIED"
+    "HG2": "UNDETERMINED"
    },
    "v20": {
-    "HG1": "CONFIRMED",
-    "HG2": "FALSIFIED"
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED"
    },
    "v21": {
-    "HG1": "CONFIRMED",
-    "HG2": "FALSIFIED"
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED"
    },
    "v22": {
-    "HG1": "CONFIRMED",
-    "HG2": "FALSIFIED"
+    "HG1": "UNDETERMINED",
+    "HG2": "UNDETERMINED"
    },
    "v23": {
     "HG1": "CONFIRMED",
     "HG2": "FALSIFIED"
    }
   },
-  "S-ModelChanged": {
-   "GR": "FAIL",
-   "labels": [],
-   "n_rated": 48,
-   "note": "HG3 as the provider-slot retest (each wave's whole kept panel pooled)",
-   "rho": {
-    "HG1": [
-     -0.1017,
-     0.0723
-    ],
-    "HG2": [
-     0.6994,
-     0.8194
-    ]
-   },
-   "rho_hg3": 0.790128348729371,
-   "verdicts": {
-    "HG1": "CONFIRMED",
-    "HG2": "FALSIFIED",
-    "HG3": "CONFIRMED",
-    "HG3b": "UNDETERMINED",
-    "HG4": "UNDETERMINED"
-   }
-  },
   "S-Sources": {
    "GR": "FAIL",
-   "labels": [],
-   "n_rated": 48,
+   "labels": [
+    "reduced panel"
+   ],
+   "n_rated": 40,
    "rho": {
     "HG1": [
-     -0.1156,
-     0.0755
+     0.0991,
+     0.0283
     ],
     "HG2": [
-     0.7182,
-     0.7815
+     0.4855,
+     0.6543
     ]
    },
-   "rho_hg3": 0.6687467549246293,
+   "rho_hg3": 0.7146190928667875,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "FALSIFIED",
@@ -361,19 +353,44 @@
   },
   "S-Text": {
    "GR": "FAIL",
-   "labels": [],
-   "n_rated": 48,
+   "labels": [
+    "reduced panel"
+   ],
+   "n_rated": 40,
    "rho": {
     "HG1": [
-     -0.1017,
-     0.0723
+     0.2141,
+     0.1727
     ],
     "HG2": [
-     0.6994,
-     0.8194
+     0.3752,
+     0.7123
     ]
    },
-   "rho_hg3": 0.790128348729371,
+   "rho_hg3": 0.7670927993262329,
+   "verdicts": {
+    "HG1": "CONFIRMED",
+    "HG2": "FALSIFIED",
+    "HG3": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
+    "HG4": "UNDETERMINED"
+   }
+  },
+  "S-TwoModelPC": {
+   "GR": "FAIL",
+   "labels": [],
+   "n_rated": 40,
+   "rho": {
+    "HG1": [
+     0.2141,
+     0.1695
+    ],
+    "HG2": [
+     0.3752,
+     0.6368
+    ]
+   },
+   "rho_hg3": 0.7670927993262329,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "FALSIFIED",
@@ -384,42 +401,46 @@
   },
   "S-Uncentred": {
    "GR": "FAIL",
-   "labels": [],
-   "n_rated": 48,
+   "labels": [
+    "reduced panel"
+   ],
+   "n_rated": 40,
    "rho": {
     "HG1": [
-     0.0175,
-     0.1726
+     0.3364,
+     0.3015
     ],
     "HG2": [
-     0.7319,
-     0.8389
+     0.4721,
+     0.7423
     ]
    },
-   "rho_hg3": 0.8304,
+   "rho_hg3": 0.8128,
    "verdicts": {
-    "HG1": "CONFIRMED",
+    "HG1": "MARGINAL",
     "HG2": "FALSIFIED",
     "HG3": "CONFIRMED (band only, p not computed)",
-    "HG3b": "CONFIRMED",
+    "HG3b": "UNDETERMINED",
     "HG4": "UNDETERMINED"
    }
   },
   "S-m": {
    "GR": "FAIL",
-   "labels": [],
-   "n_rated": 48,
+   "labels": [
+    "reduced panel"
+   ],
+   "n_rated": 40,
    "rho": {
     "HG1": [
-     -0.1115,
-     0.0661
+     0.1914,
+     0.1612
     ],
     "HG2": [
-     0.7006,
-     0.8059
+     0.3651,
+     0.7151
     ]
    },
-   "rho_hg3": 0.7816890606254525,
+   "rho_hg3": 0.7817095248764384,
    "verdicts": {
     "HG1": "CONFIRMED",
     "HG2": "FALSIFIED",
@@ -429,70 +450,69 @@
    }
   },
   "_not_available": [
-   "S-TwoModelPC",
    "S-P6arm",
    "S-Q"
   ],
   "_verdict_changes": {
-   "S-COI": {
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ]
-   },
    "S-Floor10": {
-    "HG3": [
+    "HG1": [
      "UNDETERMINED",
      "CONFIRMED"
     ],
-    "HG3b": [
+    "HG2": [
+     "UNDETERMINED",
+     "FALSIFIED"
+    ],
+    "HG3": [
      "UNDETERMINED",
      "CONFIRMED"
     ]
    },
    "S-Floor3": {
-    "HG3b": [
-     "UNDETERMINED",
-     "CONFIRMED"
-    ],
     "HG4": [
-     "CONFIRMED",
+     "MARGINAL",
      "UNDETERMINED"
     ]
    },
-   "S-House": {
-    "HG3b": [
+   "S-LOCO:v19": {
+    "HG2": [
      "UNDETERMINED",
-     "CONFIRMED"
+     "FALSIFIED"
     ]
    },
-   "S-ModelChanged": {
-    "HG3b": [
+   "S-LOCO:v20": {
+    "HG1": [
      "UNDETERMINED",
      "CONFIRMED"
+    ],
+    "HG2": [
+     "UNDETERMINED",
+     "FALSIFIED"
     ]
    },
-   "S-Sources": {
-    "HG3b": [
+   "S-LOCO:v21": {
+    "HG1": [
      "UNDETERMINED",
      "CONFIRMED"
+    ],
+    "HG2": [
+     "UNDETERMINED",
+     "FALSIFIED"
     ]
    },
-   "S-Text": {
-    "HG3b": [
+   "S-LOCO:v22": {
+    "HG1": [
      "UNDETERMINED",
      "CONFIRMED"
+    ],
+    "HG2": [
+     "UNDETERMINED",
+     "FALSIFIED"
     ]
    },
    "S-Uncentred": {
-    "HG3": [
-     "CONFIRMED (band only, p not computed)",
-     "CONFIRMED"
-    ]
-   },
-   "S-m": {
-    "HG3b": [
-     "UNDETERMINED",
+    "HG1": [
+     "MARGINAL",
      "CONFIRMED"
     ]
    }
@@ -502,13 +522,15 @@
   "HG1": "CONFIRMED",
   "HG2": "FALSIFIED",
   "HG3": "CONFIRMED",
-  "HG3b": "CONFIRMED",
+  "HG3b": "UNDETERMINED",
   "HG4": "UNDETERMINED"
  },
  "world": "tied_to_consistency",
  "world_parameters": {
   "arm": false,
   "boost_top": 0.0,
+  "c_scale": 2.0,
+  "c_slope": 2.0,
   "clump": false,
   "cov_rho": 0.0,
   "google5": "gemini-4-argon",
@@ -525,11 +547,12 @@
   "own_cap": 1.0,
   "own_center": -1.7,
   "own_slope": 2.4,
+  "pi_noise": 0.2,
   "pop_a": -1.5,
   "pop_a6": null,
   "pop_b": 1.0,
   "retest": 0.98,
-  "rho_gc": 0.85,
+  "rho_gc": 0.99,
   "rho_gp": 0.0,
   "share": 0.93,
   "share6": {}

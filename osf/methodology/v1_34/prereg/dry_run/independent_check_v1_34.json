@@ -1,0 +1,13 @@
+{
+ "kind": "independent implementation check (section 9.6)",
+ "max_abs_rho_difference": 0.0,
+ "max_abs_rho_difference_separability_legs_reported_to_4_decimals": 4.961240310080717e-05,
+ "method": "within-category ranks with scipy.stats.rankdata, centred per category, pooled Pearson; separability and retest bands re-coded; the retest band uses the scorer's p",
+ "passed": true,
+ "phase": "v1.34",
+ "score_v1_34_sha256": "1a8cae5f77adad7dabce88f94354988489647591f12bc1759aa16d8e2324bdc7",
+ "tolerance_rho_retest": 1e-09,
+ "tolerance_rho_separability": 5.0000001e-05,
+ "worlds": 3200,
+ "worlds_with_different_verdicts": 0
+}
