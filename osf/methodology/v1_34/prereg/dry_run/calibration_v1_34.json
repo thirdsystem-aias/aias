@@ -3,20 +3,12 @@
  "cells": [
   {
    "cell": 0,
-   "diagnostic_scorer_statistic": {
-    "FAIL": 0.3525,
-    "MARGINAL": 0.5075,
-    "PASS": 0.14,
-    "draws": 200,
-    "note": "not part of the batch; extra worlds through the same code",
-    "worlds": 400
-   },
    "difference": {
-    "FAIL": 0.18755,
-    "MARGINAL": -0.08704999999999996,
-    "PASS": -0.1005
+    "FAIL": 0.0625,
+    "MARGINAL": 0.009999999999999953,
+    "PASS": -0.07249999999999998
    },
-   "monte_carlo_se_of_pass_share": 0.063,
+   "monte_carlo_se_of_pass_share": 0.06,
    "observed": {
     "FAIL": 0.425,
     "MARGINAL": 0.475,
@@ -24,34 +16,31 @@
    },
    "rho_G_P": 0.0,
    "rho_retest": 0.4,
-   "section_8_design": {
+   "section_8_r1_pearson_for_lineage": {
     "FAIL": 0.23745,
     "MARGINAL": 0.5620499999999999,
     "PASS": 0.2005
+   },
+   "section_8_restated": {
+    "FAIL": 0.3625,
+    "MARGINAL": 0.465,
+    "PASS": 0.1725
    },
    "seeds": [
     134200,
     134239
    ],
-   "within_tolerance": false,
+   "within_tolerance": true,
    "worlds": 40
   },
   {
    "cell": 1,
-   "diagnostic_scorer_statistic": {
-    "FAIL": 0.025,
-    "MARGINAL": 0.305,
-    "PASS": 0.67,
-    "draws": 200,
-    "note": "not part of the batch; extra worlds through the same code",
-    "worlds": 400
-   },
    "difference": {
-    "FAIL": 0.07264999999999999,
-    "MARGINAL": 0.055249999999999966,
-    "PASS": -0.1279
+    "FAIL": 0.039999999999999994,
+    "MARGINAL": -0.1,
+    "PASS": 0.05999999999999994
    },
-   "monte_carlo_se_of_pass_share": 0.06,
+   "monte_carlo_se_of_pass_share": 0.076,
    "observed": {
     "FAIL": 0.075,
     "MARGINAL": 0.225,
@@ -59,34 +48,31 @@
    },
    "rho_G_P": 0.0,
    "rho_retest": 0.7,
-   "section_8_design": {
+   "section_8_r1_pearson_for_lineage": {
     "FAIL": 0.00235,
     "MARGINAL": 0.16975000000000004,
     "PASS": 0.8279
+   },
+   "section_8_restated": {
+    "FAIL": 0.035,
+    "MARGINAL": 0.325,
+    "PASS": 0.64
    },
    "seeds": [
     134240,
     134279
    ],
-   "within_tolerance": false,
+   "within_tolerance": true,
    "worlds": 40
   },
   {
    "cell": 2,
-   "diagnostic_scorer_statistic": {
-    "FAIL": 0.3975,
-    "MARGINAL": 0.4925,
-    "PASS": 0.11,
-    "draws": 200,
-    "note": "not part of the batch; extra worlds through the same code",
-    "worlds": 400
-   },
    "difference": {
-    "FAIL": 0.18084999999999998,
-    "MARGINAL": -0.13484999999999997,
-    "PASS": -0.04600000000000001
+    "FAIL": 0.04249999999999998,
+    "MARGINAL": -0.05749999999999994,
+    "PASS": 0.015
    },
-   "monte_carlo_se_of_pass_share": 0.06,
+   "monte_carlo_se_of_pass_share": 0.049,
    "observed": {
     "FAIL": 0.425,
     "MARGINAL": 0.45,
@@ -94,10 +80,15 @@
    },
    "rho_G_P": 0.15,
    "rho_retest": 0.4,
-   "section_8_design": {
+   "section_8_r1_pearson_for_lineage": {
     "FAIL": 0.24415,
     "MARGINAL": 0.58485,
     "PASS": 0.171
+   },
+   "section_8_restated": {
+    "FAIL": 0.3825,
+    "MARGINAL": 0.5075,
+    "PASS": 0.11
    },
    "seeds": [
     134280,
@@ -108,20 +99,12 @@
   },
   {
    "cell": 3,
-   "diagnostic_scorer_statistic": {
-    "FAIL": 0.03,
-    "MARGINAL": 0.375,
-    "PASS": 0.595,
-    "draws": 200,
-    "note": "not part of the batch; extra worlds through the same code",
-    "worlds": 400
-   },
    "difference": {
-    "FAIL": 0.039400000000000004,
-    "MARGINAL": 0.08864999999999995,
-    "PASS": -0.12805
+    "FAIL": 0.0175,
+    "MARGINAL": -0.044999999999999984,
+    "PASS": 0.02749999999999997
    },
-   "monte_carlo_se_of_pass_share": 0.072,
+   "monte_carlo_se_of_pass_share": 0.079,
    "observed": {
     "FAIL": 0.05,
     "MARGINAL": 0.375,
@@ -129,34 +112,31 @@
    },
    "rho_G_P": 0.15,
    "rho_retest": 0.7,
-   "section_8_design": {
+   "section_8_r1_pearson_for_lineage": {
     "FAIL": 0.0106,
     "MARGINAL": 0.28635000000000005,
     "PASS": 0.70305
+   },
+   "section_8_restated": {
+    "FAIL": 0.0325,
+    "MARGINAL": 0.42,
+    "PASS": 0.5475
    },
    "seeds": [
     134320,
     134359
    ],
-   "within_tolerance": false,
+   "within_tolerance": true,
    "worlds": 40
   },
   {
    "cell": 4,
-   "diagnostic_scorer_statistic": {
-    "FAIL": 0.46,
-    "MARGINAL": 0.4775,
-    "PASS": 0.0625,
-    "draws": 200,
-    "note": "not part of the batch; extra worlds through the same code",
-    "worlds": 400
-   },
    "difference": {
-    "FAIL": 0.11614999999999998,
-    "MARGINAL": -0.10519999999999996,
-    "PASS": -0.010950000000000001
+    "FAIL": -0.0025000000000000022,
+    "MARGINAL": 0.0050000000000000044,
+    "PASS": -0.0025000000000000022
    },
-   "monte_carlo_se_of_pass_share": 0.044,
+   "monte_carlo_se_of_pass_share": 0.042,
    "observed": {
     "FAIL": 0.425,
     "MARGINAL": 0.5,
@@ -164,10 +144,15 @@
    },
    "rho_G_P": 0.3,
    "rho_retest": 0.4,
-   "section_8_design": {
+   "section_8_r1_pearson_for_lineage": {
     "FAIL": 0.30885,
     "MARGINAL": 0.6052,
     "PASS": 0.08595
+   },
+   "section_8_restated": {
+    "FAIL": 0.4275,
+    "MARGINAL": 0.495,
+    "PASS": 0.0775
    },
    "seeds": [
     134360,
@@ -178,20 +163,12 @@
   },
   {
    "cell": 5,
-   "diagnostic_scorer_statistic": {
-    "FAIL": 0.115,
-    "MARGINAL": 0.555,
-    "PASS": 0.33,
-    "draws": 200,
-    "note": "not part of the batch; extra worlds through the same code",
-    "worlds": 400
-   },
    "difference": {
-    "FAIL": -0.04445,
-    "MARGINAL": -0.04844999999999999,
-    "PASS": 0.09290000000000004
+    "FAIL": -0.0625,
+    "MARGINAL": -0.0675,
+    "PASS": 0.13
    },
-   "monte_carlo_se_of_pass_share": 0.076,
+   "monte_carlo_se_of_pass_share": 0.074,
    "observed": {
     "FAIL": 0.05,
     "MARGINAL": 0.5,
@@ -199,34 +176,31 @@
    },
    "rho_G_P": 0.3,
    "rho_retest": 0.7,
-   "section_8_design": {
+   "section_8_r1_pearson_for_lineage": {
     "FAIL": 0.09445,
     "MARGINAL": 0.54845,
     "PASS": 0.3571
+   },
+   "section_8_restated": {
+    "FAIL": 0.1125,
+    "MARGINAL": 0.5675,
+    "PASS": 0.32
    },
    "seeds": [
     134400,
     134439
    ],
-   "within_tolerance": true,
+   "within_tolerance": false,
    "worlds": 40
   },
   {
    "cell": 6,
-   "diagnostic_scorer_statistic": {
-    "FAIL": 0.51,
-    "MARGINAL": 0.455,
-    "PASS": 0.035,
-    "draws": 200,
-    "note": "not part of the batch; extra worlds through the same code",
-    "worlds": 400
-   },
    "difference": {
-    "FAIL": 0.03870000000000001,
-    "MARGINAL": -0.0812,
-    "PASS": 0.042499999999999996
+    "FAIL": -0.022499999999999964,
+    "MARGINAL": -0.027500000000000024,
+    "PASS": 0.049999999999999996
    },
-   "monte_carlo_se_of_pass_share": 0.028,
+   "monte_carlo_se_of_pass_share": 0.025,
    "observed": {
     "FAIL": 0.5,
     "MARGINAL": 0.425,
@@ -234,10 +208,15 @@
    },
    "rho_G_P": 0.4,
    "rho_retest": 0.4,
-   "section_8_design": {
+   "section_8_r1_pearson_for_lineage": {
     "FAIL": 0.4613,
     "MARGINAL": 0.5062,
     "PASS": 0.0325
+   },
+   "section_8_restated": {
+    "FAIL": 0.5225,
+    "MARGINAL": 0.4525,
+    "PASS": 0.025
    },
    "seeds": [
     134440,
@@ -248,20 +227,12 @@
   },
   {
    "cell": 7,
-   "diagnostic_scorer_statistic": {
-    "FAIL": 0.2075,
-    "MARGINAL": 0.59,
-    "PASS": 0.2025,
-    "draws": 200,
-    "note": "not part of the batch; extra worlds through the same code",
-    "worlds": 400
-   },
    "difference": {
-    "FAIL": -0.14070000000000002,
-    "MARGINAL": 0.15410000000000001,
-    "PASS": -0.013399999999999995
+    "FAIL": -0.095,
+    "MARGINAL": 0.14749999999999996,
+    "PASS": -0.05249999999999999
    },
-   "monte_carlo_se_of_pass_share": 0.055,
+   "monte_carlo_se_of_pass_share": 0.06,
    "observed": {
     "FAIL": 0.15,
     "MARGINAL": 0.725,
@@ -269,10 +240,15 @@
    },
    "rho_G_P": 0.4,
    "rho_retest": 0.7,
-   "section_8_design": {
+   "section_8_r1_pearson_for_lineage": {
     "FAIL": 0.2907,
     "MARGINAL": 0.5709,
     "PASS": 0.1384
+   },
+   "section_8_restated": {
+    "FAIL": 0.245,
+    "MARGINAL": 0.5775,
+    "PASS": 0.1775
    },
    "seeds": [
     134480,
@@ -287,7 +263,8 @@
  "n_overlap": 38,
  "n_rated": 44,
  "phase": "v1.34",
- "reference": "section 8's simulation, 20,000 replicates, seed 134080, HG4 and HG3b ignored",
+ "reference": "section 8 as restated at r2: the scorer's own statistic, 400 worlds per cell (osf/methodology/v1_34/prereg/power_note/power_sim_scorer_v1_34_r2_out.json); HG4 and HG3b ignored",
+ "restated_reference_scorer_sha256": "060bb3109606468b155dcda012d9f1dc0472945dd77e83c279cd43cbf455ff28",
  "score_v1_34_sha256": "060bb3109606468b155dcda012d9f1dc0472945dd77e83c279cd43cbf455ff28",
  "tolerance_on_pass_share": 0.1
 }

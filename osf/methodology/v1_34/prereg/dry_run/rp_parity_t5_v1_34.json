@@ -1,0 +1,74 @@
+{
+ "RP1_t5_S_Cited": {
+  "HB1_HB2_HB4_equal": true,
+  "equal": true,
+  "got": {
+   "GB": "PASS",
+   "HB1": "CONFIRMED",
+   "HB2": "CONFIRMED",
+   "HB3": "UNDETERMINED",
+   "HB4": "CONFIRMED",
+   "HB44": "FALSIFIED",
+   "HB44b": "MARGINAL",
+   "HB46": "FALSIFIED",
+   "HB46b": "MARGINAL",
+   "HB47": "UNDETERMINED",
+   "HB47b": "UNDETERMINED",
+   "HB48": "CONFIRMED"
+  },
+  "published": {
+   "GB": "PASS",
+   "HB1": "CONFIRMED",
+   "HB2": "CONFIRMED",
+   "HB3": "UNDETERMINED",
+   "HB4": "CONFIRMED",
+   "HB44": "FALSIFIED",
+   "HB44b": "MARGINAL",
+   "HB46": "FALSIFIED",
+   "HB46b": "MARGINAL",
+   "HB47": "UNDETERMINED",
+   "HB47b": "UNDETERMINED",
+   "HB48": "CONFIRMED"
+  }
+ },
+ "RP2_stage1": {
+  "equal": true,
+  "got": {
+   "GB": "MARGINAL",
+   "HB1": "MARGINAL",
+   "HB2": "CONFIRMED",
+   "HB3": "UNDETERMINED",
+   "HB4": "CONFIRMED",
+   "HB44": "MARGINAL",
+   "HB44b": "FALSIFIED",
+   "HB46": "MARGINAL",
+   "HB46b": "MARGINAL",
+   "HB47": "UNDETERMINED",
+   "HB47b": "UNDETERMINED",
+   "HB48": "CONFIRMED",
+   "HB48b": "UNSTRUCTURED"
+  },
+  "published": {
+   "GB": "MARGINAL",
+   "HB1": "MARGINAL",
+   "HB2": "CONFIRMED",
+   "HB3": "UNDETERMINED",
+   "HB4": "CONFIRMED",
+   "HB44": "MARGINAL",
+   "HB44b": "FALSIFIED",
+   "HB46": "MARGINAL",
+   "HB46b": "MARGINAL",
+   "HB47": "UNDETERMINED",
+   "HB47b": "UNDETERMINED",
+   "HB48": "CONFIRMED",
+   "HB48b": "UNSTRUCTURED"
+  }
+ },
+ "draws": 10000,
+ "inputs_equal_published": {
+  "t4": true,
+  "t5": true
+ },
+ "note": "code check on archived three-provider t5 data; no Google statistic is reported by v1.34 (pre-registration sections 3.3 and 9.4)",
+ "score_v1_34_sha256": "060bb3109606468b155dcda012d9f1dc0472945dd77e83c279cd43cbf455ff28"
+}
