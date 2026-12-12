@@ -1,22 +1,27 @@
-v1.34 P6 contingent arm: specification (pre-registration section 5, r2 wording).
+v1.34 P6 contingent arm: specification (pre-registration sections 9.7 and 11, r3 wording).
 
-Status: NOT CODED. The arm cannot be coded until the t6 pre-registration locks, because its probe wording, run counts and file
-names come from that lock. This file records what the arm must do. p6_arm_v1_34.py is a stub that refuses to run.
+Status: NOT CODED. The arm's runner cannot be coded until the t6 pre-registration locks, because its probe wording, call
+identifiers, run counts and file names come from that lock. This file records what the arm must do. p6_arm_v1_34.py is a stub
+that refuses to run. score_v1_34.py already reads the arm's records and coded tables when they are given
+(--p6-arm-raw and --p6-arm-coded).
 
 What the arm is
-  An optional extra set of t6 search-on (S1) runs, collected only if the t6 pre-registration provides it, that supply calls to
-  G*_cite when t6's own S1 runs fall short of the answered-90-percent rule. It exists to make world 134111 (p6_arm) meaningful.
+  A contingent set of search-on (S1) calls, Anthropic and OpenAI models only. It sends every block 5 to 7 call that t6 left
+  unsent because t6's budget guard paused or stopped and the pause was not released. Its answers enter G*_cite for HG1 to HG3b
+  together with t6's own, and a result that used the arm carries the label "P6 arm". Sensitivity S-P6arm is the same evaluation
+  without the arm's answers. (At r1 the arm was described as descriptive, with entry only through S-P6arm. No decision recorded
+  that change; r3 restores the arm as the pre-registrant accepted it on 2026-12-12 at 8:03 am CT.)
 
 Rules the future code must follow
-  1. Same selection as the primary: provider in {anthropic, openai} before any source field is read; Google records are
-     never selected or parsed.
+  1. Same selection as the primary: provider in {anthropic, openai} before any source field is read. The arm has no Google
+     call, and no Google record is ever selected or parsed.
   2. Same field: search.citations. Same rating floor (c_b >= 6, a D_b present), same five-per-category drop, same MQ rules.
-  3. The primary verdict is computed on t6's own S1 runs only. The arm enters only as sensitivity S-P6arm, which pools the arm's
-     answered calls with the primary's. S-P6arm must be reported beside the primary and cannot replace it.
-  4. The arm's records carry the same t6 reference pattern as the primary, so Stage 0's guard sees them. Stage 0 stays frozen
-     before any t6 record exists.
-  5. The arm adds no hypothesis, threshold, bar or seed. It uses the seeds of section 3.7.
-  6. If the arm's calls and the primary's disagree on a verdict, the primary governs and the disagreement is reported.
+  3. Its own cap of 100 USD and its own pause at 80 USD of its own spend (counted apart from t6's); it does not resume after
+     the pause. It runs after t6's window closes.
+  4. Its raw answers are coded by v0.42's coder (the same coder as t6's) before Stage 1. Stage 1 reads the arm's raw file and
+     coded tables, marks each arm record (_source = P6) and pools them with t6's for G*_cite, P and C*.
+  5. The arm adds no hypothesis, threshold, bar or seed. It uses the seeds of section 3.7. A partial run is never used for
+     HG3b: HG3b is computed on the runs that are whole.
+  6. Its records carry the t6 reference pattern, so Stage 0's guard sees them. Stage 0 stays frozen before any t6 record exists.
 
-Open until the t6 lock: file names, run counts, the arm's identifier in the t6 records, and its loader in score_v1_34.py
-(load_arm_answers currently reads nothing and reports NOT RUN).
+Open until the t6 lock: file names, call identifiers, run counts, the arm's identifier in the t6 records, and its runner.

@@ -1,4 +1,4 @@
-"""v1.34 r2 tests: pins, config against the imported constants, the gate over every verdict combination, panel logic and the
+"""v1.34 r3 tests: pins, config against the imported constants, the gate over every verdict combination, panel logic and the
 one-provider rule, the consequence row against the text, Stage 0's guard, the Google-never-read fixtures, unit tests of the
 loader and the counts, RP1 parity against v1.13 S2 (t4) and v0.45's component_leg (S1), the lock manifest and the P6 stub.
 Offline. Data-dependent tests skip unless AIAS_V42_DIR / AIAS_V45_DIR point at the archived folders.
@@ -14,6 +14,9 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
+
+import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
@@ -28,6 +31,7 @@ V4 = (C, M, F, U)
 REPO = SC.REPO
 V42 = os.environ.get(CFG.ENV_V42)
 V45 = os.environ.get(CFG.ENV_V45)
+T5_TABLE = "osf/methodology/v1_22/data/t5_brand_table_v1_22.csv"
 
 
 def oracle(hg1, hg2, hg3, hg3b, hg4):
@@ -120,9 +124,15 @@ class TestPanelLogic(unittest.TestCase):
         lab = SC.panel_logic(list(self.P5), self.P5, list(p1), p1, ("a", "b", "c"))["labels"]
         self.assertEqual(SC.gate(C, C, C, C, C, one_provider=CFG.LABEL_ONE_PROVIDER in lab), M)
 
-    def test_reduced_panel_label(self):
+    def test_reduced_panel_label_is_constant_on_s1_comparators(self):
+        """R2-D: t6 collects no Google search-on call, so the S1 comparators are always built from two providers and every
+        primary result carries the label; S-TwoModelPC (the same models for both conditions) does not add it."""
         r = SC.panel_logic(list(self.P5), self.P5, list(self.P5), self.P5, ("a", "b"))
-        self.assertIn(CFG.LABEL_REDUCED_PANEL, r["labels"])
+        self.assertNotIn(CFG.LABEL_REDUCED_PANEL, r["labels"])
+        inp, _ = W.make_world(A.load_brand_domains(), 134101)
+        self.assertEqual(SC.evaluate(inp, n_perm=100, brief=True, with_hg3b=False)["labels"], [CFG.LABEL_REDUCED_PANEL])
+        two = SC.evaluate(inp, n_perm=100, brief=True, opts={"comp": "two"}, with_hg3b=False)
+        self.assertNotIn(CFG.LABEL_REDUCED_PANEL, two["labels"])
 
     def test_no_panel(self):
         r = SC.panel_logic(list(self.P5), self.P5, [], {}, ())
@@ -181,6 +191,91 @@ class TestStage0Guard(unittest.TestCase):
     def test_real_refs_and_tree_hold_no_t6(self):
         self.assertEqual(SC.t6_hits(strict=False), [])
 
+    def test_t6_hits_scans_every_worktree(self):
+        with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
+            (Path(d2) / "osf/t6/data").mkdir(parents=True)
+            (Path(d2) / "osf/t6/data/t6_raw.jsonl").write_text("{}\n")
+            with mock.patch.object(SC, "worktree_roots", return_value=[Path(d1), Path(d2)]):
+                self.assertEqual(len(SC.t6_hits(ref_names=[])), 1)
+                with self.assertRaises(SC.Refused):
+                    SC.guard_no_t6(ref_names=[])
+        roots = SC.worktree_roots()
+        self.assertIn(REPO.resolve(), [r.resolve() for r in roots])
+
+    def test_stage0_clock(self):
+        before = SC.parse_utc("2027-02-12T05:59:59Z")
+        at = SC.parse_utc("2027-02-12T06:00:00Z")
+        self.assertTrue(SC.guard_stage0_clock(now=before))
+        with self.assertRaises(SC.Refused):
+            SC.guard_stage0_clock(now=at)
+        self.assertTrue(SC.guard_stage0_clock(now=at, late=True))
+
+    def test_stage0_doc_refusals(self):
+        rel = f"{CFG.STAGE0_DIR}/{CFG.STAGE0_NAME}"
+        good = {"rehearsal": False, "score_v1_34_sha256": "abc"}
+        self.assertTrue(SC.check_stage0_doc(good, rel, "abc"))
+        for doc, r, sha in (({"rehearsal": True, "score_v1_34_sha256": "abc"}, rel, "abc"), ({"score_v1_34_sha256": "abc"}, rel, "abc"),
+                            (good, f"{CFG.STAGE0_REHEARSAL_DIR}/{CFG.STAGE0_NAME}", "abc"), (good, rel, "different")):
+            with self.assertRaises(SC.Refused):
+                SC.check_stage0_doc(doc, r, sha)
+
+    def test_stage0_commit_time_before_first_t6_call(self):
+        first = "2027-02-13T12:00:00Z"
+        ok = SC.check_stage0_time({}, "2027-02-10T09:00:00-06:00", first)
+        self.assertTrue(ok["on_time"])
+        with self.assertRaises(SC.Refused):
+            SC.check_stage0_time({}, "2027-02-14T09:00:00+00:00", first)
+        with self.assertRaises(SC.Refused):
+            SC.check_stage0_time({"late": True}, "2027-02-14T09:00:00+00:00", first)
+        late = SC.check_stage0_time({"late": True, "RP1_L3_file_reproduced": {"identical": True}}, "2027-02-14T09:00:00+00:00", first)
+        self.assertEqual(late["label"], CFG.LABEL_STAGE0_LATE)
+
+    def test_inputs_are_checked_against_the_tag(self):
+        """A t6 input must equal the git object at the pinned ref: an edited or stale copy is refused."""
+        with tempfile.TemporaryDirectory() as d:
+            repo = Path(d)
+            run = lambda *a: subprocess.run(["git", "-C", d, *a], check=True, capture_output=True)
+            run("init", "-q")
+            run("config", "user.email", "t@example.org")
+            run("config", "user.name", "t")
+            (repo / "osf").mkdir()
+            f = repo / "osf" / "t6_raw.jsonl"
+            f.write_text('{"a": 1}\n')
+            run("add", "-A")
+            run("commit", "-q", "-m", "x")
+            run("tag", "t6-acquisition-locked")
+            self.assertEqual(SC.check_files_at_ref([f], "t6-acquisition-locked", repo), 1)
+            with self.assertRaises(SC.Refused):
+                SC.check_files_at_ref([f], "no-such-tag", repo)
+            f.write_text('{"a": 2}\n')
+            with self.assertRaises(SC.Refused):
+                SC.check_files_at_ref([f], "t6-acquisition-locked", repo)
+
+    def test_stage1_refuses_wrong_or_unpinned_t6_tag(self):
+        with mock.patch.object(SC, "guard_lock", return_value="c" * 40):
+            with mock.patch.object(CFG, "T6_ACQ_TAG", None), mock.patch.object(CFG, "T6_SCORED_COMMIT", None):
+                with self.assertRaises(SC.Refused):
+                    SC.guard_stage1("/nonexistent", "0" * 40, "t6-acquisition-locked", tempfile.gettempdir())
+            with mock.patch.object(CFG, "T6_ACQ_TAG", "t6-acquisition-locked"), mock.patch.object(CFG, "T6_SCORED_COMMIT", "d" * 40):
+                with self.assertRaises(SC.Refused):
+                    SC.guard_stage1("/nonexistent", "0" * 40, "some-other-tag", tempfile.gettempdir())
+
+    def test_not_run_record(self):
+        with tempfile.TemporaryDirectory() as d:
+            ns = type("N", (), {"out": d})()
+            with mock.patch.object(SC, "list_refs", return_value=[]):
+                with self.assertRaises(SC.Refused):
+                    SC.run_not_run(ns, today="2027-03-30")
+                out = SC.run_not_run(ns, today="2027-03-31")
+            doc = json.loads(Path(out).read_text(encoding="utf-8"))
+            self.assertEqual(doc["GR"], CFG.NOT_RUN)
+            self.assertEqual(doc["consequence"], SC.consequence(CFG.NOT_RUN))
+        with tempfile.TemporaryDirectory() as d:
+            ns = type("N", (), {"out": d})()
+            with mock.patch.object(SC, "list_refs", return_value=["t6-acquisition-locked"]):
+                with self.assertRaises(SC.Refused):
+                    SC.run_not_run(ns, today="2027-04-02")
+
     def test_stage1_refuses_without_lock_or_t6_tag(self):
         if SC.S.tag_commit_on_origin(CFG.PREREG_TAG):
             self.skipTest("the pre-registration tag is on origin")
@@ -212,7 +307,9 @@ class TestLoaderAndCounts(unittest.TestCase):
         self.assertNotIn(W.CARBON, inp["t6"]["kept"])
         self.assertEqual(meta["google_reads"], 0)
         res = SC.evaluate(inp, n_perm=100, brief=True, with_hg3b=False)
-        self.assertNotIn(CFG.LABEL_REDUCED_PANEL, res["labels"])
+        self.assertIn(CFG.LABEL_REDUCED_PANEL, res["labels"])
+        self.assertIn(W.CARBON, inp["t6"]["comparator_models"]["S0"])       # Google's search-off answers set the S0 comparators
+        self.assertNotIn(W.CARBON, inp["t6"]["comparator_models"]["S1"])    # no search-on Google answer is used
 
     def test_g_from_counts_equals_gstar(self):
         w = self.inp["t6"]["w"]
@@ -262,25 +359,27 @@ class TestLoaderAndCounts(unittest.TestCase):
         a = SC.evaluate(self.inp, n_perm=200, brief=True)
         b = SC.evaluate(self.inp, n_perm=200, brief=True)
         self.assertEqual(a, b)
-        self.assertEqual(a["labels"], [])
+        self.assertEqual(a["labels"], [CFG.LABEL_REDUCED_PANEL])
 
     def test_sensitivity_specs(self):
         specs = SC.sensitivity_specs(self.inp)
-        for need in ("S-Sources", "S-COI", "S-House", "S-Floor3", "S-Floor10", "S-m", "S-Uncentred", "S-Text", "S-ModelChanged"):
+        for need in ("S-Sources", "S-COI", "S-House", "S-Floor3", "S-Floor10", "S-m", "S-Uncentred", "S-Text"):
             self.assertIn(need, specs)
         self.assertEqual(specs["S-Floor3"]["floor"], 3)
         self.assertEqual(specs["S-Floor10"]["floor"], 10)
-        self.assertNotIn("S-P6arm", specs)                       # no arm input in the null world
+        self.assertNotIn("S-P6arm", specs)                       # no arm in the null world
+        self.assertNotIn("S-ModelChanged", specs)
         inp, _ = W.make_world(self.units, 134111, arm=True)
-        self.assertIn("S-P6arm", SC.sensitivity_specs(inp))
-        self.assertIn(CFG.LABEL_P6, SC.evaluate(inp, n_perm=100, brief=True, opts={"arm": True}, with_hg3b=False)["labels"])
+        self.assertIn("S-P6arm", SC.sensitivity_specs(inp))      # "without the arm"
+        self.assertIn(CFG.LABEL_P6, SC.evaluate(inp, n_perm=100, brief=True, with_hg3b=False)["labels"])
 
     def test_sensitivity_run_lists_unavailable(self):
         base = SC.evaluate(self.inp, n_perm=100, with_hg3b=False)
         out = SC.run_sensitivities(self.inp, base, n_perm=100)
         self.assertIn("S-LOCO", out)
-        self.assertIn("S-TwoModelPC", out["_not_available"])      # needs the real coded tables
-        for k in ("S-Sources", "S-Uncentred", "S-ModelChanged"):
+        self.assertIn("S-TwoModelPC", out)                         # the world carries coded tables
+        self.assertIn("S-P6arm", out["_not_available"])           # no arm in this world
+        for k in ("S-Sources", "S-Uncentred"):
             self.assertIn(k, out)
 
 
@@ -317,21 +416,84 @@ class TestParity(unittest.TestCase):
         self.assertTrue(out["RP2_stage1"]["equal"], out["RP2_stage1"])
 
     def test_s1_component_leg_seed(self):
-        """HG3's retest is v1.22's retest_leg, which is v0.45's component_leg: the unit test on the seed."""
-        SCv45 = S.load_v045()
-        self.assertEqual(SCv45.COMPONENT_LEG_SEED if hasattr(SCv45, "COMPONENT_LEG_SEED") else CFG.SEED_COMPONENT_LEG,
-                         CFG.SEED_COMPONENT_LEG)
+        """HG3's retest is v1.22's retest_leg, which is v0.45's component_leg. v0.45's hb2_retest, called at its gate, equals
+        retest_leg at the component-leg seed (450046) on n, rho_pw, the permutation p, the interval and the seed; the statistic does not depend on the seed."""
         units = A.load_brand_domains()
-        import numpy as np
         rng = np.random.default_rng(5)
         keys = [k for k, u in units.items() if u["status"] == "RESOLVED"][:60]
         gA = {k: float(rng.uniform(0, 30)) for k in keys}
         gB = {k: v + float(rng.normal(0, 5)) for k, v in gA.items()}
-        r1 = S.retest_leg(gA, gB, units, CFG.SEED_COMPONENT_LEG, 300, 0, ())
+        SCv45 = S.load_v045()
+        r0 = S.hb2_retest(gA, gB, units, 300, 300, gate="PASS")
+        r1 = S.retest_leg(gA, gB, units, 450046, 300, 300, ())
+        r0 = dict(r0)
+        for k in ("n", "rho_pw", "p_perm_one_sided", "ci95", "seed"):
+            self.assertEqual(r0[k], r1[k], k)
+        self.assertEqual(CFG.SEED_COMPONENT_LEG, 450046)
         r2 = S.retest_leg(gA, gB, units, CFG.SEEDS["HG3"], 300, 0, ())
         self.assertEqual(r2["seed"], CFG.SEEDS["HG3"])
-        self.assertEqual(r1["seed"], CFG.SEED_COMPONENT_LEG)
         self.assertAlmostEqual(r1["rho_pw"], r2["rho_pw"], places=12)          # the statistic does not depend on the seed
+
+    def test_comparators_from_coded_tables_equal_v42_brand_table_t4(self):
+        """B1: P and C* are computed in the scorer, with v0.42's pi_hat and phi_panel, from the coded tables. On t4 the computed
+        pi, phi and partition columns equal v42_brand_table.csv exactly, and P and C* equal v1.13's p_t4 and c_star_t4."""
+        import csv
+        units = A.load_brand_domains()
+        recs = A.read_jsonl(str(Path(V42) / "data/t4_raw.jsonl"))
+        ca, cb = S.read_coded(str(Path(V42) / "data/coded"))
+        panel = tuple(A.PANELS["N3"])
+        ex = SC.excluded_calls(recs, panel)
+        self.assertEqual(ex, A.t4_excluded(recs))                                 # S4: the parameterised function equals v1.13's
+        cols = SC.pi_phi_columns(ca, cb, units, {"S0": list(panel), "S1": list(panel)}, ex)
+        rows = {(r["substrate"], r["brand"]): r for r in csv.DictReader(open(Path(V42) / "v42_brand_table.csv", encoding="utf-8"))}
+        n = 0
+        for cond in ("S0", "S1"):
+            for k, u in units.items():
+                r = rows[(A.CODER_SUB[u["substrate"]], u["coder_key"])]
+                pi, phi, part = cols[cond][k]
+                self.assertEqual(part, r[f"phi_partition_N3_{cond}"], (cond, k))
+                for got, cell in ((pi, r[f"pi_N3_{cond}"]), (phi, r[f"phi_N3_{cond}"])):
+                    if cell == "":
+                        self.assertTrue(got is None or got != got, (cond, k))
+                    else:
+                        self.assertEqual(float(cell), float(got), (cond, k))
+                        n += 1
+        self.assertGreater(n, 300)
+        bt = A.read_csv(str(Path(V42) / "v42_brand_table.csv"))
+        pc = SC.pc_from_coded(ca, cb, units, {"S0": list(panel), "S1": list(panel)}, ex)
+        self.assertEqual(pc["phi_max"], {"S0": 9.0, "S1": 9.0})
+        for cond in ("S0", "S1"):
+            P = A.p_t4(bt, ca, units, cond, panel, ex)
+            Cm = A.c_star_t4(bt, cb, units, cond, panel, ex)
+            for k in units:
+                for a_, b_ in ((P[k], pc["P"][cond][k]), (Cm[k], pc["C"][cond][k])):
+                    self.assertEqual(a_ is None, b_ is None, (cond, k))
+                    if a_ is not None:
+                        self.assertAlmostEqual(a_, b_, places=9)
+
+    @unittest.skipUnless(os.path.exists(str(REPO / T5_TABLE)),
+                         "t5 brand table missing")
+    def test_comparators_from_coded_tables_equal_t5_brand_table(self):
+        import csv
+        units = A.load_brand_domains()
+        recs = A.read_jsonl(str(Path(V45) / "data/t5_raw.jsonl"))
+        ca, cb = S.read_coded(str(Path(V45) / "data/coded"))
+        panel = tuple(A.PANELS["N3"])
+        ex = SC.excluded_calls(recs, panel)
+        cols = SC.pi_phi_columns(ca, cb, units, {"S0": list(panel), "S1": list(panel)}, ex)
+        rows = {(r["substrate"], r["brand"]): r
+                for r in csv.DictReader(open(REPO / T5_TABLE, encoding="utf-8"))}
+        n = 0
+        for cond in ("S0", "S1"):
+            for k, u in units.items():
+                r = rows[(A.CODER_SUB[u["substrate"]], u["coder_key"])]
+                pi, phi, part = cols[cond][k]
+                self.assertEqual(part, r[f"phi_partition_N3_{cond}"], (cond, k))
+                for got, cell in ((pi, r[f"pi_N3_{cond}"]), (phi, r[f"phi_N3_{cond}"])):
+                    if cell != "":
+                        self.assertEqual(float(cell), float(got), (cond, k))
+                        n += 1
+        self.assertGreater(n, 300)
 
     def test_two_model_pc_m3_matches_comparators(self):
         """S-TwoModelPC's own computation with M = 3 (the t4 panel N3) reproduces v1.13's comparators from the raw coded rows
@@ -341,7 +503,9 @@ class TestParity(unittest.TestCase):
         ca, cb = S.read_coded(str(Path(V42) / "data/coded"))
         bt = A.read_csv(str(Path(V42) / "v42_brand_table.csv"))
         panel = tuple(A.PANELS["N3"])
-        P, Cm, ex = SC.comparators(recs, ca, cb, bt, units, panel)
+        ex = SC.excluded_calls(recs, panel)
+        P = {c: A.p_t4(bt, ca, units, c, panel, ex) for c in ("S0", "S1")}
+        Cm = {c: A.c_star_t4(bt, cb, units, c, panel, ex) for c in ("S0", "S1")}
         t = SC.two_model_pc(ca, cb, units, panel, ex)
         self.assertEqual(t["phi_max"], 9.0)
         n = 0
@@ -394,6 +558,271 @@ class TestP6Stub(unittest.TestCase):
         self.assertEqual(r.returncode, 2)
         self.assertIn("not coded", r.stderr)
         self.assertTrue((HERE.parent / "p6_arm_spec_v1_34.txt").exists())
+
+class TestSlotRule(unittest.TestCase):
+    """Section 3.2 / S2: two models in one provider slot."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.units, cls.classes = A.load_brand_domains(), A.load_classes()
+        cls.keys = sorted(cls.units)
+        cls.idx = {k: i for i, k in enumerate(cls.keys)}
+
+    def _wave(self, drop_first_to=None, drop_second_to=None):
+        rng = np.random.default_rng(7)
+        n = len(self.keys)
+        pi, q = np.full(n, 0.3), np.full(n, 0.4)
+        recs, coded, _, _, _ = W.gen_records(rng, self.units, self.keys, self.idx, pi, q, (W.FABLE, W.GPT6, W.GPT62), W.ARGON,
+                                             {"default": 0.93}, "t6")
+        def keep(model, limit):
+            if limit is None:
+                return recs, coded
+            seen, out_r = 0, []
+            for r in recs:
+                if r["model_requested"] == model and r["condition"] == "S1" and r["phase"] == "B":
+                    seen += 1
+                    if seen > limit:
+                        continue
+                out_r.append(r)
+            ids = {r["call_id"] for r in out_r}
+            return out_r, [c for c in coded if c["call_id"] in ids]
+        r1, c1 = keep(W.GPT6, drop_first_to)
+        recs, coded = r1, c1
+        r2, c2 = keep(W.GPT62, drop_second_to)
+        return r2, c2
+
+    def test_one_model_with_81_of_90_is_used(self):
+        recs, coded = self._wave(drop_first_to=40)
+        w = SC.load_answers(recs, [c for c in coded if c["condition"] == "S1"], self.units, self.classes)
+        self.assertIn(W.GPT62, w["kept"])
+        self.assertNotIn(W.GPT6, w["kept"])
+        self.assertNotIn("openai-slot", w["kept"])
+        self.assertEqual(w["slot_rule"]["openai"]["used"], W.GPT62)
+
+    def test_both_complete_pooled_under_the_slot_with_label(self):
+        recs, coded = self._wave()
+        w = SC.load_answers(recs, [c for c in coded if c["condition"] == "S1"], self.units, self.classes)
+        self.assertIn("openai-slot", w["kept"])
+        pl = SC.panel_logic([W.FABLE, W.GPT6], {W.FABLE: "anthropic", W.GPT6: "openai"}, w["kept"], w["providers"])
+        self.assertIn(CFG.LABEL_MODEL_CHANGED, pl["labels"])
+
+    def test_neither_complete_pooled_under_the_slot(self):
+        recs, coded = self._wave(drop_first_to=40, drop_second_to=40)
+        w = SC.load_answers(recs, [c for c in coded if c["condition"] == "S1"], self.units, self.classes)
+        self.assertEqual(w["slot_rule"]["openai"]["used"], "openai-slot")
+
+    def test_label_added_only_when_a_slot_model_differs(self):
+        P5 = {W.FABLE: "anthropic", W.GPT6: "openai"}
+        self.assertEqual(SC.panel_logic(list(P5), P5, list(P5), P5)["labels"], [])
+        p6 = {W.FABLE: "anthropic", "openai-slot": "openai"}
+        self.assertEqual(SC.panel_logic(list(P5), P5, list(p6), p6)["labels"], [CFG.LABEL_MODEL_CHANGED])
+
+
+class TestSchemaGuard(unittest.TestCase):
+    """B1: a missing input, or fewer than 30 G*_cite-rated units with a finite comparator, is a schema failure, not a result."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.units = A.load_brand_domains()
+        cls.keys = [k for k, u in cls.units.items() if u["status"] == "RESOLVED"]
+
+    def test_guard_counts(self):
+        g = {k: 5.0 for k in self.keys[:40]}
+        comp = {c: {k: 1.0 for k in self.keys[:40]} for c in ("S0", "S1")}
+        got = SC.schema_guard(self.units, g, comp, comp)
+        self.assertTrue(all(v == 40 for v in got.values()))
+        with self.assertRaises(SC.SchemaFailure):
+            SC.schema_guard(self.units, {k: 5.0 for k in self.keys[:29]}, comp, comp)
+        thin = {c: {k: (1.0 if i < 29 else None) for i, k in enumerate(self.keys[:40])} for c in ("S0", "S1")}
+        with self.assertRaises(SC.SchemaFailure):
+            SC.schema_guard(self.units, g, comp, thin)
+
+    def test_draft_column_names_trigger_the_guard(self):
+        """A fixture with t6's draft column names (not v0.42's coded-table schema) is a schema failure."""
+        draft_b = [{"call": "x", "category": "v0.19", "brand_name": "b", "model_id": "m", "cond": "S1", "run_no": 1, "hit": 1}]
+        with self.assertRaises(SC.SchemaFailure):
+            SC.check_columns(draft_b, CFG.CODED_B_COLUMNS, "the t6 Phase B coded table")
+        with self.assertRaises(SC.SchemaFailure):
+            SC.check_columns([], CFG.CODED_A_COLUMNS, "the t6 Phase A coded table")
+        good = [{c: 0 for c in CFG.CODED_B_COLUMNS}]
+        SC.check_columns(good, CFG.CODED_B_COLUMNS, "x")
+        with self.assertRaises(SC.SchemaFailure):
+            SC.check_columns([{"call_id": "x"}], CFG.RAW_COLUMNS, "the t6 raw record")
+
+    def test_missing_input_is_a_schema_failure(self):
+        with mock.patch.object(SC, "guard_stage1", return_value=("c" * 40, "2027-02-01T00:00:00Z")):
+            ns = type("N", (), dict(out=tempfile.gettempdir(), stage0="/nonexistent", stage0_commit="0" * 40, t6_tag="t",
+                                    t6_raw="/nonexistent", t6_coded="/nonexistent", cov="/nonexistent"))()
+            with self.assertRaises(SC.SchemaFailure):
+                SC.run_stage1(ns)
+
+
+class TestSeparabilityFixtures(unittest.TestCase):
+    """S4: hand-built fixtures for the unit floor and the per-category drop."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.units = A.load_brand_domains()
+        cls.by = {c: [k for k, u in cls.units.items() if u["status"] == "RESOLVED" and k[0] == c] for c in A.SUBSTRATES}
+
+    def _maps(self, sizes):
+        rng = np.random.default_rng(3)
+        keys = [k for c, n in zip(A.SUBSTRATES, sizes) for k in self.by[c][:n]]
+        g = {k: float(rng.uniform(0, 60)) for k in keys}
+        p = {k: g[k] + float(rng.normal(0, 15)) for k in keys}
+        return g, p, keys
+
+    def test_category_with_four_paired_units_is_dropped(self):
+        g, p, keys = self._maps([4, 8, 8, 8, 8])
+        r = S.sep_test(g, {'S0': p, 'S1': p}, 134001, 200, 0, True, (), False)
+        leg = r["legs"][0]
+        self.assertEqual(leg["n"], 32)
+        self.assertEqual(list(leg["dropped_substrates"]), [A.SUBSTRATES[0]])
+
+    def test_twenty_nine_units_read_undetermined(self):
+        g, p, keys = self._maps([6, 6, 6, 6, 5])
+        r = S.sep_test(g, {'S0': p, 'S1': p}, 134001, 200, 0, True, (), False)
+        self.assertEqual(r["verdict"], U)
+        self.assertTrue(r["legs"][0]["below_n_floor"])
+
+    def test_retest_keeps_a_four_unit_category(self):
+        g, p, keys = self._maps([4, 8, 8, 8, 8])
+        r = S.retest_leg(g, p, self.units, CFG.SEEDS["HG3"], 200, 0, ())
+        self.assertEqual(r["n"], 36)                         # HG3 drops no category: all 36 units enter
+
+
+class TestDescriptiveOutputs(unittest.TestCase):
+    """S3: the call-time interval, the t4 -> t6 retest and the served-ID comparison."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.units = A.load_brand_domains()
+        cls.inp, _ = W.make_world(cls.units, 134101)
+
+    def test_median_started(self):
+        recs = [{"started_utc": f"2026-12-0{d}T00:00:00Z"} for d in (1, 3, 9)]
+        self.assertEqual(SC.median_started(recs), "2026-12-03T00:00:00Z")
+        recs.append({"started_utc": "2026-12-11T00:00:00Z"})
+        self.assertEqual(SC.median_started(recs), "2026-12-06T00:00:00Z")
+        self.assertIsNone(SC.median_started([]))
+
+    def test_t4_to_t6_retest_uses_the_reserved_seed(self):
+        self.assertEqual(CFG.SEED_RETEST_T4T6, 134006)
+        r = SC.descriptive_retest(self.inp["t5"], self.inp["t6"], self.units, CFG.SEED_RETEST_T4T6, 200, 0)
+        self.assertEqual(r["seed"], 134006)
+        self.assertIn("rho_pw", r)
+
+    def test_served_id_comparison(self):
+        out = SC.served_check({"m1": ["a"], "m2": ["b"]}, {"m1": ["a"], "m2": ["c"], "m3": ["d"]})
+        self.assertTrue(out["m1"]["same"])
+        self.assertFalse(out["m2"]["same"])
+        self.assertFalse(out["m3"]["same"])
+
+    def test_stage0_freezes_t4_and_median_time(self):
+        w = self.inp["t5"]
+        self.assertIn("median_s1_call_utc", SC.wave_bundle(
+            {"kept": w["models"], "providers": w["providers"], "served": {}, "answered": {}, "dropped": [], "cat": [
+                {"started_utc": "2026-12-01T00:00:00Z"}]}, {"cite": {}}))
+
+
+class TestTwoModelPCM2(unittest.TestCase):
+    """N15: S-TwoModelPC at M = 2 (phi_max = 12)."""
+
+    def test_m2_phi_max_and_range(self):
+        units = A.load_brand_domains()
+        inp, _ = W.make_world(units, 134101)
+        two = inp["t6"]["two"]
+        self.assertEqual(len(two["models"]), 2)
+        self.assertEqual(two["phi_max"], 12.0)
+        self.assertEqual(two["label"], CFG.LABEL_REDUCED_PANEL)
+        vals = [v for c in ("S0", "S1") for v in two["C"][c].values() if v is not None]
+        self.assertTrue(vals and all(0.0 <= v <= 100.0 for v in vals))
+        self.assertTrue(any(v is not None for v in two["P"]["S1"].values()))
+
+
+class TestDecisionRecord(unittest.TestCase):
+    def test_keys(self):
+        doc = json.loads((REPO / CFG.DECISION_FILE).read_text(encoding="utf-8"))
+        self.assertIn("redesign_go", doc)
+        self.assertIn("lock_go", doc)
+        self.assertNotIn("go", doc)
+        self.assertIsNone(doc["lock_go"])
+        code = "\n".join(p.read_text(encoding="utf-8") for p in HERE.parent.glob("*.py"))
+        self.assertNotRegex(code, r"""\[["']go["']\]""")
+
+    def test_no_internal_process_names_in_deposited_files(self):
+        bad = ("lane W49", "lane W50", "lane W51", "the AIAS runner", "relayed by the control chat")
+        files = list((REPO / CFG.PREREG_DIR).rglob("*")) + list(HERE.parent.rglob("*.py")) + [REPO / CFG.DECISION_FILE]
+        for p in files:
+            if p.is_file() and p.suffix in (".md", ".py", ".json", ".txt"):
+                if p == Path(__file__).resolve():
+                    continue
+                t = p.read_text(encoding="utf-8")
+                for b in bad:
+                    self.assertNotIn(b, t, f"{p.name}: {b}")
+
+
+class TestManifestRecords(unittest.TestCase):
+    def test_write_mode_needs_vendor_and_model_slot_records(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(len(LM.missing_records(d)), 2)
+            (Path(d) / CFG.PREREG_DIR).mkdir(parents=True)
+            (Path(d) / CFG.VENDOR_TERMS).write_text("x")
+            self.assertEqual([Path(m).name for m in LM.missing_records(d)], [Path(CFG.MODEL_SLOTS).name])
+            (Path(d) / CFG.MODEL_SLOTS).write_text("x")
+            self.assertEqual(LM.missing_records(d), [])
+
+    def test_header_lists_t4_frozen_inputs(self):
+        self.assertTrue(set(CFG.FROZEN_INPUTS_T4) <= set(tuple(CFG.FROZEN_INPUTS) + tuple(CFG.FROZEN_INPUTS_T4)))
+        self.assertTrue(CFG.FROZEN_INPUTS_T4)
+
+
+class TestUnitTable(unittest.TestCase):
+    """The per-unit output files (Stage 0 at t5, Stage 1 at t6): 112 rows with G*_cite, c_b, o_b, the rated flag, P and C*."""
+
+    def _check(self, rows, units, rated_expected=None):
+        self.assertEqual(len(rows), 112)
+        self.assertEqual([r["unit"] for r in rows], [SC.key_str(k) for k in units])
+        for r in rows:
+            self.assertEqual(r["rated"], int(r["G_star_cite"] is not None))
+            if r["G_star_cite"] is not None:
+                self.assertGreaterEqual(r["c_b"], CFG.FLOOR_C)
+                self.assertIsNotNone(r["o_b"])
+                self.assertAlmostEqual(r["G_star_cite"], 100.0 * r["o_b"] / r["c_b"], places=9)
+        if rated_expected is not None:
+            self.assertEqual(sum(r["rated"] for r in rows), rated_expected)
+
+    def test_world_rows_and_file(self):
+        units = A.load_brand_domains()
+        inp, _ = W.make_world(units, 134101)
+        t6 = inp["t6"]
+        rows = SC.unit_rows(units, t6["sets"]["cite"], t6["kept"], t6["P"], t6["C"])
+        self.assertEqual(sum(r["P_S1"] is not None for r in rows) > 50, True)
+        self._check(rows, units)
+        with tempfile.TemporaryDirectory() as d:
+            p = SC.write_unit_rows(Path(d) / CFG.STAGE1_UNITS_NAME, rows)
+            lines = p.read_text(encoding="utf-8").splitlines()
+        self.assertEqual(lines[0], ",".join(CFG.UNIT_TABLE_COLUMNS))
+        self.assertEqual(len(lines), 113)
+
+    @unittest.skipUnless(V42 and V45, "AIAS_V42_DIR and AIAS_V45_DIR not set")
+    def test_rehearsal_data_t4_and_t5(self):
+        units, classes = A.load_brand_domains(), A.load_classes()
+        for wave, root in (("t5", V45), ("t4", V42)):
+            recs = A.read_jsonl(str(Path(root) / f"data/{wave}_raw.jsonl"))
+            ca, cb = S.read_coded(str(Path(root) / "data/coded"))
+            w, counts, g = SC.t5_values(recs, cb, units, classes)
+            panel = tuple(A.PANELS["N3"])
+            ex = SC.excluded_calls(recs, panel)
+            pc = SC.pc_from_coded(ca, cb, units, {"S0": list(panel), "S1": list(panel)}, ex)
+            rows = SC.unit_rows(units, w["sets"]["cite"], w["kept"], pc["P"], pc["C"])
+            self._check(rows, units, sum(_f for _f in (SC._f(v) for v in g["cite"].values())))
+            self.assertTrue(any(r["P_S0"] is not None and r["Cstar_S1"] is not None for r in rows), wave)
+
+    @unittest.skipUnless(V42 and V45, "AIAS_V42_DIR and AIAS_V45_DIR not set")
+    def test_stage0_rehearsal_writes_the_unit_table(self):
+        self.assertTrue(hasattr(CFG, "STAGE0_UNITS_NAME"))
+        self.assertTrue(SC.unit_rows and SC.write_unit_rows)
 
 
 if __name__ == "__main__":

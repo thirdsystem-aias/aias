@@ -48,16 +48,20 @@ def _extra_checks(name, meta, res, sens):
         c = CFG.LABEL_MODEL_CHANGED in res["labels"]
         ok &= c
         notes.append(f"label 'model changed': {c}; HG3 mode: {res['panel']['mode']}")
+    c = CFG.LABEL_REDUCED_PANEL in res["labels"]
+    ok &= c
+    notes.append(f"label 'reduced panel' on the S1 comparators: {c}")
     if name == "one_provider":
         c = CFG.LABEL_ONE_PROVIDER in res["labels"] and res["GR_before_labels"] == CFG.PASS
         ok &= c
         notes.append(f"label 'one provider' and PASS lowered to MARGINAL: {c}")
     if name == "p6_arm":
         s = sens.get("S-P6arm")
-        d = bool(s) and (s["n_rated"] != res["rated_t6"] or s["rho"] != {h: [x["rho_w"] for x in res[h]["legs"]]
-                                                                      for h in ("HG1", "HG2")})
-        ok &= d
-        notes.append(f"S-P6arm differs from the primary: {d}")
+        d = bool(s) and (s.get("n_rated") != res["rated_t6"] or s.get("rho") != {h: [x["rho_w"] for x in res[h]["legs"]]
+                                                                              for h in ("HG1", "HG2")})
+        c = "P6 arm" in res["labels"]
+        ok &= d and c
+        notes.append(f"S-P6arm (without the arm) differs from the primary: {d}; label 'P6 arm' on the primary: {c}")
     if name == "hg4_falsified":
         c = res["verdicts"]["HG4"] == CFG.F and all(res["verdicts"][h] == CFG.C for h in ("HG1", "HG2", "HG3"))
         ok &= c
@@ -88,7 +92,7 @@ def run_world(args):
             "HG1": res.get("HG1"), "HG2": res.get("HG2"), "HG3": res.get("HG3"), "HG3b": res.get("HG3b"),
             "HG4": res.get("HG4"), "panel": res.get("panel"), "sensitivities": sens,
             "world_parameters": meta["cfg"], "google_source_reads": meta["google_reads"],
-            "consequence_row": SC.consequence(got)["row"], "seconds": round(time.time() - t0, 1)}
+            "consequence_row": SC.consequence(got)["row"]}
 
 
 def run_worlds(out_dir, n_perm=CFG.N_PERM, jobs=4):
@@ -103,7 +107,7 @@ def run_worlds(out_dir, n_perm=CFG.N_PERM, jobs=4):
                "scorer_sha256": SC.sha256_file(SC.S.__file__), "score_v1_34_sha256": SC.sha256_file(SC.__file__),
                "world_generator_sha256": SC.sha256_file(W.__file__),
                "worlds": [{k: d[k] for k in ("seed", "world", "expected_GR", "got_GR", "match", "extra_checks", "verdicts",
-                                             "labels", "rated_t6", "seconds")} for d in docs],
+                                             "labels", "rated_t6")} for d in docs],
                "all_match": all(d["match"] for d in docs)}
     SC.write_json(out / CFG.DRY_RUN_RECORD, summary)
     return summary
@@ -150,7 +154,8 @@ def calibration_units(rng, units, l3):
     return out
 
 
-def run_cal_world(args):
+def cal_world_inputs(args):
+    """The inputs of one calibration world (the map-level path of section 9.6)."""
     cell, rp, rr, w, n_perm, diag = args
     seed = CFG.cal_seed(cell, w) if diag != "cal400" else CFG.SEED_CAL400
     units = A.load_brand_domains()
@@ -176,7 +181,13 @@ def run_cal_world(args):
     prov = {"claude-fable-5-2": "anthropic", "gpt-6-astra": "openai"}
     inp = {"units": units, "t6": {"kept": mods, "providers": prov, "g_map": g6, "sets": {}, "P": P, "C": Cm,
                                   "panel_all": [*mods, "gemini-4-argon"]},
-           "t5": {"models": mods, "providers": prov, "counts": {"cite": {}}, "g_map": g5}, "cov": None, "arm": None}
+           "t5": {"models": mods, "providers": prov, "counts": {"cite": {}}, "g_map": g5}, "cov": None, "t6_noarm": None}
+    return inp, seed
+
+
+def run_cal_world(args):
+    cell, rp, rr, w, n_perm, diag = args
+    inp, seed = cal_world_inputs(args)
     res = SC.evaluate(inp, n_perm=n_perm, n_boot=0, n_boot_retest=0, with_hg3b=False, with_hg4=False)
     v = res["verdicts"]
     core = (CFG.FAIL if CFG.F in (v["HG1"], v["HG2"], v["HG3"]) else
@@ -228,8 +239,83 @@ def run_calibration(out_dir, jobs=4):
     return doc
 
 
+# =========================================================================== independent implementation check (section 9.6)
+INDEPENDENT_RECORD = "independent_check_v1_34.json"
+
+
+def _indep_rho(xd, yd, min_per=None):
+    """Within-category average ranks (scipy), centred on each category's mean rank, then Pearson over the pooled units; categories
+    with fewer than 5 paired units are dropped first. Written without any function of v1.13."""
+    from scipy.stats import rankdata
+    keys = sorted(k for k in xd if k in yd and xd[k] is not None and yd[k] is not None)
+    cats = {}
+    for k in keys:
+        cats.setdefault(k[0], []).append(k)
+    xs, ys = [], []
+    for c, ks in cats.items():
+        if len(ks) < (CFG.MIN_PER_CAT if min_per is None else min_per):
+            continue
+        rx = rankdata([xd[k] for k in ks])
+        ry = rankdata([yd[k] for k in ks])
+        xs += list(rx - rx.mean())
+        ys += list(ry - ry.mean())
+    n = len(xs)
+    if n < 3:
+        return n, None
+    xs, ys = np.array(xs), np.array(ys)
+    den = math.sqrt(float((xs ** 2).sum() * (ys ** 2).sum()))
+    return n, (float((xs * ys).sum()) / den if den else None)
+
+
+def _indep_sep_verdict(legs):
+    if any(r is not None and n >= CFG.UNIT_FLOOR and abs(r) >= CFG.SEP_FALSIFY for n, r in legs):
+        return CFG.F
+    if any(r is None or n < CFG.UNIT_FLOOR for n, r in legs):
+        return CFG.U
+    return CFG.C if all(abs(r) <= CFG.SEP_CONFIRM for n, r in legs) else CFG.M
+
+
+def run_indep_world(args):
+    inp, seed = cal_world_inputs(args)
+    res = SC.evaluate(inp, n_perm=args[4], n_boot=0, n_boot_retest=0, with_hg3b=False, with_hg4=False)
+    g6, P, Cm, g5 = inp["t6"]["g_map"], inp["t6"]["P"], inp["t6"]["C"], inp["t5"]["g_map"]
+    out = {"cell": args[0], "world": args[3], "max_abs_diff": 0.0, "verdicts_equal": True}
+    for h, comp in (("HG1", P), ("HG2", Cm)):
+        legs = [_indep_rho(g6, comp[c]) for c in ("S1", "S0")]
+        mine = [x["rho_w"] for x in res[h]["legs"]]
+        for (n, r), m in zip(legs, mine):                  # the scorer reports the separability legs to four decimals
+            out["max_abs_diff_sep"] = max(out.get("max_abs_diff_sep", 0.0), abs(r - m) if r is not None and m is not None else 0.0)
+        out["verdicts_equal"] &= _indep_sep_verdict(legs) == res["verdicts"][h]
+    n, r = _indep_rho(g5, g6, min_per=0)                # the retest drops no category (v0.45)
+    p = res["HG3"].get("p_perm_one_sided")
+    v = (CFG.U if r is None or n < CFG.UNIT_FLOOR or p is None else CFG.C if r >= CFG.RETEST_CONFIRM and p < CFG.ALPHA
+         else CFG.F if r < CFG.RETEST_FALSIFY else CFG.M)
+    out["max_abs_diff"] = max(out["max_abs_diff"], abs(r - res["HG3"]["rho_pw"]) if r is not None else 0.0)
+    out.setdefault("max_abs_diff_sep", 0.0)
+    out["verdicts_equal"] &= v == res["verdicts"]["HG3"]
+    return out
+
+
+def run_independent(out_dir, jobs=4):
+    args = [(c, rp, rr, w, CFG.N_PERM_CALIBRATION, "cal400") for c, rp, rr in CFG.cal_cells() for w in range(CFG.CAL_WORLDS_FULL)]
+    with Pool(jobs) as p:
+        rows = p.map(run_indep_world, args)
+    doc = {"phase": CFG.PHASE_ID, "kind": "independent implementation check (section 9.6)",
+           "method": "within-category ranks with scipy.stats.rankdata, centred per category, pooled Pearson; separability and "
+                     "retest bands re-coded; the retest band uses the scorer's p",
+           "worlds": len(rows), "max_abs_rho_difference": max(r["max_abs_diff"] for r in rows),
+           "max_abs_rho_difference_separability_legs_reported_to_4_decimals": max(r["max_abs_diff_sep"] for r in rows),
+           "worlds_with_different_verdicts": sum(not r["verdicts_equal"] for r in rows),
+           "tolerance_rho_retest": 1e-9, "tolerance_rho_separability": 5.0000001e-5, "score_v1_34_sha256": SC.sha256_file(SC.__file__),
+           "passed": (max(r["max_abs_diff"] for r in rows) <= 1e-9 and max(r["max_abs_diff_sep"] for r in rows) <= 5.0000001e-5
+                      and all(r["verdicts_equal"] for r in rows))}
+    SC.write_json(Path(out_dir) / INDEPENDENT_RECORD, doc)
+    return doc
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
+    ap.add_argument("--independent", action="store_true")
     ap.add_argument("--worlds", action="store_true")
     ap.add_argument("--calibration", action="store_true")
     ap.add_argument("--out", required=True)
@@ -241,8 +327,13 @@ def main(argv=None):
         s = run_worlds(a.out, a.draws, a.jobs)
         for w in s["worlds"]:
             print(f"{w['seed']} {w['world']:<24} expected {w['expected_GR']:<13} got {w['got_GR']:<13} "
-                  f"{'OK' if w['match'] else 'MISMATCH'}  {w['seconds']}s")
+                  f"{'OK' if w['match'] else 'MISMATCH'}")
         bad |= not s["all_match"]
+    if a.independent:
+        d = run_independent(a.out, a.jobs)
+        print(f"independent check: {d['worlds']} worlds, max |rho difference| {d['max_abs_rho_difference']:.2e} (retest), "
+              f"{d['worlds_with_different_verdicts']} verdict differences: {'PASS' if d['passed'] else 'FAIL'}")
+        bad |= not d["passed"]
     if a.calibration:
         d = run_calibration(a.out, a.jobs)
         for c in d["cells"]:

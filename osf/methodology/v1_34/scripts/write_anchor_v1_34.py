@@ -2,13 +2,15 @@
 """
 write_anchor_v1_34.py -- AIAS(TM) v1.34: write osf/methodology/v1_34/anchor/osf_anchor_v1_34.json after the lock tag is pushed.
 
-Adapted from write_anchor_v0_64.py (v0.64). Records the tag (object, peeled commit, tree, tagger date, the
-remote refs), every locked file (SHA-256 from osf/v64/prereg/LOCK_MANIFEST_v0_64.sha256, checked on disk AND at the tag,
+Adapted from write_anchor_v0_64.py (v0.64). Written after the lock commit and tag are pushed (lock order, section 14, step 7).
+Records the tag (object, peeled commit, tree, tagger date, the
+remote refs), every locked file (SHA-256 from this study's LOCK_MANIFEST_v1_34.sha256, checked on disk AND at the tag,
 plus its git blob at the tag), the pinned-blob and frozen-input lines of the manifest, and the pins of config_v1_34.PINNED_TAG_BLOBS. Stage 1 refuses
 unless this file names the commit of the tag on origin.
 Refuses if: the tag is not on origin; origin's tag object or peeled commit differs from the local tag; a manifested file
-differs on disk or at the tag; a pinned tag blob at the tag is not its pin; any t6 raw file exists (the anchor must
-precede every t6 record). Writes only the anchor file. Network: `git ls-remote` (read-only). No model is called.
+differs on disk or at the tag; a pinned tag blob at the tag is not its pin; any t6 record exists in any checkout of the
+repository or on origin (the same check as Stage 0's guard; the anchor must precede every t6 record).
+--registration URL records the pre-registration's address on OSF (project ec6wh); the deposit routes are recorded beside it. Writes only the anchor file. Network: `git ls-remote` (read-only). No model is called.
 
 --dry-run prints instead of writing. --ref REV (with --dry-run, testing only) reads blobs at REV, skips the origin checks and
 marks the record TEST_ONLY. AIAS_ROOT overrides the repository root.
@@ -44,15 +46,18 @@ def git(*a, check=True, raw=False):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--registration", default=None, help="the pre-registration's OSF address (required unless --dry-run)")
     ap.add_argument("--ref", default=None, help="testing only (with --dry-run): read blobs at this revision")
     a = ap.parse_args(argv)
     if a.ref and not a.dry_run:
         sys.exit("--ref is for testing and needs --dry-run")
     ref = a.ref or TAG
-    import glob
-    hits = [h for g in CFG.T6_RAW_GLOBS for h in glob.glob(str(ROOT / g))]
+    if not a.dry_run and not a.registration:
+        sys.exit("REFUSED: --registration URL is required (the pre-registration's OSF address is recorded in the anchor)")
+    import score_v1_34 as SC
+    hits = SC.t6_hits(strict=not a.dry_run)
     if hits:
-        sys.exit(f"REFUSED: {len(hits)} t6 raw file(s) exist: the anchor must precede every t6 record")
+        sys.exit(f"REFUSED: {len(hits)} t6 record(s) exist: the anchor must precede every t6 record")
     remote = git("ls-remote", "origin", f"refs/tags/{TAG}*") or ""
     commit = git("rev-parse", f"{ref}^{{commit}}")
     if not a.ref:
@@ -100,7 +105,10 @@ def main(argv=None):
         "remote_tag_refs": remote,
         "recorded_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "repository": git("remote", "get-url", "origin", check=False),
+        "registration": a.registration,
         "osf_deposit": "https://osf.io/ec6wh/ (osfstorage: methodology/v1_34/prereg, methodology/v1_34/scripts, methodology/v1_34/anchor)",
+        "deposit_routes": {"prereg_anchor_stage0": "OSF project ec6wh",
+                           "stage1": f"OSF project ec6wh before {CFG.STAGE1_OSF_UNTIL}; Zenodo on or after it"},
         "manifest_header_lines": header, "locked_files": files, "pins": pins,
         "stage1": {"exists_at_anchor": False, "command": "score_v1_34.py --stage 1 (refuses unless this file names the tag's commit)"},
     }

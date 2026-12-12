@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""score_v1_34.py -- AIAS(TM) v1.34 Grounding redesign scorer (pre-registration r2 DRAFT, 2026-12-12). No model is called.
+"""score_v1_34.py -- AIAS(TM) v1.34 Grounding redesign scorer (pre-registration r3 DRAFT, 2026-12-12). No model is called.
 
 G*_cite is v1.13's own-site share G* computed on the sources an answer CITES (search.citations) in place of the sources the
 search tool retrieved, on the Anthropic and OpenAI models' search-on answers only. Everything shared with earlier studies is
@@ -13,13 +13,17 @@ through `retest_leg` from the tag v0.45-prereg-r1 (bytes checked against the tag
   * the consequence row (read from the decision record), the sensitivities of section 7 and the quality checks;
   * Stage 0 (t5 values on the archived data, refused once any t6 record exists) and Stage 1 (refused before the lock and
     before Stage 0's output is on origin).
-The P6 contingent arm is NOT coded here (it can only be written once t6 locks): p6_arm_v1_34.py refuses to run.
+P and C* at t6 are computed here from t6's coded tables with v0.42's pi_hat and phi_panel (pc_from_coded). The P6 contingent arm's
+runner is NOT coded (it can only be written once t6 locks: p6_arm_v1_34.py refuses to run); Stage 1 reads its raw file and coded
+tables when they are given and pools them into the primary.
 
 Usage
   python3 score_v1_34.py --check-pins
-  python3 score_v1_34.py --stage 0 --rehearsal --t5-raw F --t5-coded DIR --t5-brand-table F [--t5-coded-sq DIR]
-                         [--v42 DIR --v45 DIR --v112 DIR]   (the three folders reproduce the L3 file, gate RP1)
-  python3 score_v1_34.py --stage 1 --t6-raw F --t6-coded DIR --t6-brand-table F --stage0 F --stage0-commit SHA --cov F ...
+  python3 score_v1_34.py --stage 0 [--rehearsal | --late] --t5-raw F --t5-coded DIR --t5-brand-table F [--t5-coded-sq DIR]
+                         --t4-raw F --t4-coded DIR [--v42 DIR --v45 DIR --v112 DIR]   (the three folders reproduce the L3 file, RP1)
+  python3 score_v1_34.py --stage 1 --t6-raw F --t6-coded DIR --t6-tag TAG --stage0 F --stage0-commit SHA --cov F
+                         [--p6-arm-raw F --p6-arm-coded DIR] [--t6-coded-sq DIR]
+  python3 score_v1_34.py --stage 1 --not-run       (writes the NOT RUN record, on or after 2027-03-31 with no t6 tag)
 """
 from __future__ import annotations
 
@@ -136,21 +140,45 @@ def comparator_panel(records):
 
 def load_answers(records, coded_b, units, classes, coded_b_sq=None):
     """One wave's G*_cite inputs from its raw records. Returns the kept panel, the four answer sets (cited, sources, cited text
-    where the URL list is empty, and cited with the S-Q names), MQ2 on sources, MQ-C on citations and the per-model counts."""
+    where the URL list is empty, and cited with the S-Q names), MQ2 on sources, MQ-C on citations and the per-model counts.
+    Two models in one provider slot (a replacement during the window; section 3.2): the one that answered at least 81 of the
+    slot's 90 calls is used; if both or neither did, their answers are pooled under one slot name ("<provider>-slot"), which
+    differs from t5's model ID and so carries the label "model changed" (section 3.5)."""
     recs_two = A.dedupe_calls(split_providers(records))
     providers = {r["model_requested"]: r["provider"] for r in recs_two}
-    panel = tuple(sorted({r["model_requested"] for r in recs_two if r.get("condition") == "S1" and r.get("phase") == "B"
-                          and A.is_answered(r)}))
-    per_provider = collections.Counter(providers[m] for m in panel)
-    if any(n > 1 for n in per_provider.values()):
-        raise Refused(f"REFUSED: more than one model for a provider slot among the S1 records: {panel}")
-    named = A.named_index(coded_b, units)
-    cat = A.select_calls(recs_two, panel, "S1", "B")
+    panel_raw = tuple(sorted({r["model_requested"] for r in recs_two if r.get("condition") == "S1" and r.get("phase") == "B"
+                              and A.is_answered(r)}))
+    cat_all = A.select_calls(recs_two, panel_raw, "S1", "B")
+    n_ans = {m: sum(r["model_requested"] == m for r in cat_all) for m in panel_raw}
+    by_prov = collections.defaultdict(list)
+    for m in panel_raw:
+        by_prov[providers[m]].append(m)
+    slot_of, panel, slot_note = {}, [], {}
+    floor_n = CFG.ANSWERED_MIN * CFG.S1_CALLS_PER_MODEL
+    for prov in sorted(by_prov):
+        ms = by_prov[prov]
+        good = [m for m in ms if n_ans[m] >= floor_n]
+        if len(ms) == 1:
+            panel.append(ms[0])
+        elif len(good) == 1:
+            panel.append(good[0])
+            slot_note[prov] = {"rule": "the one model with at least 81 of 90 answered calls", "used": good[0], "models": ms}
+        else:
+            slot = f"{prov}-slot"
+            for m in ms:
+                slot_of[m] = slot
+            panel.append(slot)
+            providers[slot] = prov
+            slot_note[prov] = {"rule": "pooled under the slot (both or neither model reached 81 of 90)", "used": slot, "models": ms}
+    panel = tuple(sorted(panel))
+    cat = [dict(r, model_requested=slot_of.get(r["model_requested"], r["model_requested"])) for r in cat_all
+           if slot_of.get(r["model_requested"], r["model_requested"]) in panel]
     for r in [r for r in recs_two if r.get("condition") == "S1" and A.is_answered(r)]:       # MQ1: every record parses
         A.answer_sources(r, classes, set(), A.PRIMARY_FIELD)
         A.answer_sources(r, classes, set(), A.CITED_FIELD)
+    named = A.named_index(coded_b, units)
     answered = {m: sum(r["model_requested"] == m for r in cat) for m in panel}
-    dropped = [m for m in panel if answered[m] < CFG.ANSWERED_MIN * CFG.S1_CALLS_PER_MODEL]
+    dropped = [m for m in panel if answered[m] < floor_n]
     src = A.build_answers(cat, named, units, classes)
     cit = A.build_answers(cat, named, units, classes, A.CITED_FIELD)
     txt = A.build_answers(cat, named, units, classes, A.CITED_FIELD, with_text_urls=True)
@@ -166,6 +194,7 @@ def load_answers(records, coded_b, units, classes, coded_b_sq=None):
     sets = {k: [a for a in v if a["model"] in kept] for k, v in sets.items()}
     return {"panel": list(panel), "kept": kept, "dropped": dropped, "answered": answered, "providers": providers,
             "mq2": mq2, "mqc": mqc, "sets": sets, "cat": [r for r in cat if r["model_requested"] in kept],
+            "slot_rule": slot_note,
             "served": {m: sorted({str(r.get("served_model")) for r in cat if r["model_requested"] == m}) for m in panel}}
 
 
@@ -234,25 +263,73 @@ def comparators(records, coded_a, coded_b, brand_table_rows, units, panel):
     return P, Cm, excluded
 
 
-def two_model_pc(coded_a, coded_b, units, models, excluded):
-    """S-TwoModelPC: P and C* on the same two models as G*_cite. v0.42's own pi_hat and phi_panel on `models` (loaded with
-    v0.45, bytes pinned); v1.13's constants rescaled to M = len(models): C_P / M and phi_max = F M / (M - 1) with F = 6."""
+class SchemaFailure(Refused):
+    """A missing input or a table the comparators cannot be built from: a schema failure, never a result (section 5)."""
+
+
+def load_v045_checked():
+    """v1.22's load_v045 (v0.45's scorer by tag blob), and v0.42's scorer as cached beside it checked against its pin."""
     SC = S.load_v045()
-    S42 = SC.S
-    coded_a = [dict(r, run=int(r["run"])) for r in coded_a]          # v0.42's Data keys runs as integers; the csv rows hold text
-    coded_b = [dict(r, run=int(r["run"])) for r in coded_b]
-    byc = A._by_coder(units)
+    want = CFG.PINNED_TAG_BLOBS[("v0.42-prereg-r1", "osf/v42/scripts/score_v0_42.py")]
+    got = blob_id(Path(SC.S.__file__).read_bytes())
+    if got != want:
+        raise Refused(f"REFUSED: v0.42's scorer as loaded is blob {got}, not the pinned {want}")
+    return SC
+
+
+def check_columns(rows, required, name):
+    if not rows:
+        raise SchemaFailure(f"SCHEMA FAILURE: {name} has no rows")
+    miss = [c for c in required if c not in rows[0]]
+    if miss:
+        raise SchemaFailure(f"SCHEMA FAILURE: {name} lacks the column(s) {', '.join(miss)}: not a result, the input is wrong")
+
+
+def _typed(rows):
+    return [dict(r, run=int(r["run"])) for r in rows]
+
+
+def t6_comparator_models(records):
+    """The models behind P and C* (section 2.3 choice 4, R2-D). S0: every model with an answered search-off record, Google's
+    included (a search-off answer is not a grounded result). S1: the Anthropic and OpenAI models with answered S1 Phase B records
+    ("reduced panel"); t6 collects no Google search-on call and none is analysed. Reads call metadata only."""
+    recs = A.dedupe_calls(records)
+    s0 = sorted({r["model_requested"] for r in recs if r.get("condition") == "S0" and A.is_answered(r)})
+    s1 = sorted({r["model_requested"] for r in recs if r.get("condition") == "S1" and r.get("phase") == "B" and A.is_answered(r)
+                 and r.get("provider") in CFG.PROVIDERS})
+    return {"S0": s0, "S1": s1}
+
+
+def pi_phi_columns(coded_a, coded_b, units, models_by_cond, excluded):
+    """pi_hat, phi and the phi partition per unit and condition: v0.42's own pi_hat and phi_panel (loaded through v0.45, bytes
+    pinned) on the models of each condition, on v0.42's Data over the coded Phase B rows with the excluded calls dropped. These are
+    the columns pi_N3_<c>, phi_N3_<c> and phi_partition_N3_<c> of v0.42's brand table when the models are N3."""
+    S42 = load_v045_checked().S
     brands = [(A.CODER_SUB[u["substrate"]], u["coder_key"]) for u in units.values()]
-    Dd = S42.Data(brands, coded_a, coded_b, excluded=frozenset(excluded))
-    Mm = len(models)
-    if Mm < 2:
-        return None
-    phi_max = CFG.TWO_MODEL_FRAMES * Mm / (Mm - 1)
-    P, Cm = {}, {}
-    for cond in ("S0", "S1"):
-        pi = S42.pi_hat(Dd, list(models), cond)
-        ph = S42.phi_panel(Dd, list(models), cond)
-        rec = {}
+    Dd = S42.Data(brands, _typed(coded_a), _typed(coded_b), excluded=frozenset(excluded))
+    out = {}
+    for cond, models in models_by_cond.items():
+        pi, ph = S42.pi_hat(Dd, list(models), cond), S42.phi_panel(Dd, list(models), cond)
+        out[cond] = {k: (pi[(A.CODER_SUB[u["substrate"]], u["coder_key"])],) + tuple(ph[(A.CODER_SUB[u["substrate"]], u["coder_key"])][:2])
+                     for k, u in units.items()}
+    return out
+
+
+def pc_from_coded(coded_a, coded_b, units, models_by_cond, excluded):
+    """P and C* in S0 and S1 from the coded tables, each condition on its own models: P = 100 (C_P / M + 2 pi_hat) / 3 with C_P / M
+    the recognised share over the coded S0 Phase A rows of the condition's M models, and C* = 100 (1 - phi / phi_max) with
+    phi_max = F M / (M - 1), F = 6 (9 for M = 3, 12 for M = 2), 100 where v0.42's partition is saturated, only with at least 6
+    mentions (v1.13's rules, rescaled to M)."""
+    for cond, ms in models_by_cond.items():
+        if len(ms) < 2:
+            raise SchemaFailure(f"SCHEMA FAILURE: fewer than two models for the {cond} comparators: {list(ms)}")
+    cols = pi_phi_columns(coded_a, coded_b, units, models_by_cond, excluded)
+    byc = A._by_coder(units)
+    P, Cm, phi_max = {}, {}, {}
+    for cond, models in models_by_cond.items():
+        Mm = len(models)
+        phi_max[cond] = CFG.TWO_MODEL_FRAMES * Mm / (Mm - 1)
+        rec, ment = {}, {}
         for r in coded_a:
             if r["condition"] != A.RECOGNITION_CONDITION or r["model"] not in models or r["call_id"] in excluded:
                 continue
@@ -263,7 +340,6 @@ def two_model_pc(coded_a, coded_b, units, models, excluded):
                 t = rec.setdefault(k, [0, 0])
                 t[0] += int(r["recognized"])
                 t[1] += 1
-        ment = {}
         for r in coded_b:
             if r["condition"] != cond or r["model"] not in models or r["call_id"] in excluded:
                 continue
@@ -271,17 +347,37 @@ def two_model_pc(coded_a, coded_b, units, models, excluded):
             if k is not None and int(r["run"]) in A.T4_RUNS:
                 ment[k] = ment.get(k, 0) + int(r["mentioned"])
         P[cond], Cm[cond] = {}, {}
-        for k, u in units.items():
-            ck = (A.CODER_SUB[u["substrate"]], u["coder_key"])
-            p = pi.get(ck)
+        for k in units:
+            p, phi, part = cols[cond][k]
             P[cond][k] = (100.0 * (rec[k][0] / rec[k][1] + 2.0 * p) / 3.0) if (k in rec and rec[k][1] and p is not None
                                                                               and _f(p)) else None
-            phi, part, _ = ph[ck]
             phi_v = 0.0 if part == "saturated" else (phi if part == "defined" and phi is not None else None)
-            Cm[cond][k] = (100.0 * (1.0 - phi_v / phi_max)
+            Cm[cond][k] = (100.0 * (1.0 - phi_v / phi_max[cond])
                            if phi_v is not None and ment.get(k, 0) >= A.C_STAR_MIN_MENTIONS else None)
-    # C_P / M above uses the recognised share over the coded S0 Phase A rows of `models` (M models), as v1.13's C_P / 3 does
-    return {"P": P, "C": Cm, "models": list(models), "phi_max": phi_max, "label": CFG.LABEL_REDUCED_PANEL}
+    return {"P": P, "C": Cm, "models": {c: list(m) for c, m in models_by_cond.items()}, "phi_max": phi_max, "columns": cols}
+
+
+def two_model_pc(coded_a, coded_b, units, models, excluded):
+    """S-TwoModelPC: P and C* on the same models as G*_cite for both conditions (labelled "reduced panel")."""
+    if len(models) < 2:
+        return None
+    r = pc_from_coded(coded_a, coded_b, units, {"S0": list(models), "S1": list(models)}, excluded)
+    return {"P": r["P"], "C": r["C"], "models": list(models), "phi_max": r["phi_max"]["S0"], "label": CFG.LABEL_REDUCED_PANEL}
+
+
+def schema_guard(units, g_cite, P, Cm):
+    """Stage 1's guard (B1): fewer than 30 G*_cite-rated units with a finite comparator in any of the four comparator maps is a
+    schema failure, not a result."""
+    need = CFG.SCHEMA_MIN_RATED_WITH_COMPARATOR
+    got = {}
+    for nm, comp in (("P", P), ("C*", Cm)):
+        for cond in ("S0", "S1"):
+            got[f"{nm}_{cond}"] = sum(1 for k in units if _f(g_cite.get(k)) and _f((comp.get(cond) or {}).get(k)))
+    bad = {k: v for k, v in got.items() if v < need}
+    if bad:
+        raise SchemaFailure("SCHEMA FAILURE: fewer than 30 G*_cite-rated units carry a finite comparator (" +
+                            ", ".join(f"{k}: {v}" for k, v in sorted(bad.items())) + "): not a result, the input is wrong")
+    return got
 
 
 # =========================================================================== panel logic (section 3.5, 3.6)
@@ -305,8 +401,6 @@ def panel_logic(models5, providers5, models6, providers6, panel_all6=()):
         labels.append(CFG.LABEL_MODEL_CHANGED)
     if len(models6) == 1:
         labels.append(CFG.LABEL_ONE_PROVIDER)
-    if panel_all6 and len(panel_all6) != 3:
-        labels.append(CFG.LABEL_REDUCED_PANEL)
     return {"mode": mode, "m5": m5, "m6": m6, "labels": labels, "reason": None}
 
 
@@ -353,7 +447,7 @@ def _leg_brief(x):
 
 def retest_uncentred(gA, gB, units, exclude=()):
     """S-Uncentred for HG3: v0.42's uncentred pooled rho on the units rated at both waves (a value and a band read only)."""
-    SC = S.load_v045()
+    SC = load_v045_checked()
     bk = S.v045_brand_key(units)
     inv = {v: k for k, v in bk.items()}
     keys = [inv[b] for b in SC.brands_list() if b in inv and inv[b] not in exclude and _f(gA.get(inv[b]))
@@ -380,8 +474,8 @@ def evaluate(inp, n_perm=CFG.N_PERM, n_boot=CFG.N_BOOT_SEP, n_boot_retest=CFG.N_
              with_hg3=True, with_hg4=True, brief=False):
     """HG1-HG4, HG3b and GR for one choice of options.
     inp = {units, t6: {kept, providers, sets, P, C, [two, sq], panel_all, g_map?}, t5: {models, providers, counts, ...},
-           cov: {unit: Cov*} or None, arm: [answers] or None}.
-    opts: field ('cite' | 'src' | 'text' | 'cite_sq'), floor, denominator, centred, exclude, comp ('two' | 'sq'), arm."""
+           cov: {unit: Cov*} or None, t6_noarm: the t6 bundle without the P6 arm's answers, or None}.
+    opts: field ('cite' | 'src' | 'text' | 'cite_sq'), floor, denominator, centred, exclude, comp ('two' | 'sq')."""
     o = opts or {}
     units, t6, t5 = inp["units"], inp["t6"], inp["t5"]
     field, floor, den = o.get("field", "cite"), o.get("floor", CFG.FLOOR_C), o.get("denominator", "g")
@@ -389,22 +483,20 @@ def evaluate(inp, n_perm=CFG.N_PERM, n_boot=CFG.N_BOOT_SEP, n_boot_retest=CFG.N_
     kept = list(t6["kept"])
     res = {"options": {k: (len(v) if k == "exclude" else v) for k, v in o.items()}}
     pl = panel_logic(t5["models"], t5["providers"], kept, t6["providers"], t6.get("panel_all", ()))
-    if o.get("slot_retest") and pl["mode"] == "common panel":      # S-ModelChanged: each wave's whole kept panel, no restriction
-        provs6 = {t6["providers"][m] for m in kept}
-        pl = dict(pl, mode="provider-slot retest", m5=[m for m in t5["models"] if t5["providers"][m] in provs6], m6=kept)
     res["panel"] = {"t5": t5["models"], "t6": kept, "mode": pl["mode"], "hg3_t5_models": pl["m5"],
                     "hg3_t6_models": pl["m6"]}
-    res["labels"] = list(pl["labels"]) + ([CFG.LABEL_P6] if o.get("arm") else [])
+    res["labels"] = (list(pl["labels"]) + ([CFG.LABEL_P6] if inp.get("t6_noarm") is not None else [])
+                     + ([CFG.LABEL_REDUCED_PANEL] if o.get("comp") != "two" else []))
     if pl["mode"] == "none":
         res["verdicts"] = {h: U for h in ("HG1", "HG2", "HG3", "HG3b", "HG4")}
         res["GR"] = gate(U, U, U, U, U, no_panel=True)
         res["note"] = "both provider slots empty: every test UNDETERMINED"
         return res
-    if "g_map" in t6 and not o.get("arm") and field == "cite":
+    if "g_map" in t6 and field == "cite":
         g6 = t6["g_map"]
         ans = None
     else:
-        ans = list(t6["sets"][field]) + (list(inp.get("arm") or []) if o.get("arm") else [])
+        ans = list(t6["sets"][field])
         g6, _ = S.gstar(ans, units, floor, den)
     res["rated_t6"] = sum(_f(v) for k, v in g6.items() if k not in ex)
     mq5 = A.mq5_degenerate({k: v for k, v in g6.items() if k not in ex})
@@ -491,14 +583,13 @@ def sensitivity_specs(inp):
             "S-Floor3": {"floor": CFG.FLOOR_SENS[0]}, "S-Floor10": {"floor": CFG.FLOOR_SENS[1]},
             "S-m": {"denominator": "m"},
             "S-Uncentred": {"centred": False},
-            "S-Text": {"field": "text"},
-            "S-ModelChanged": {"slot_retest": True}}
+            "S-Text": {"field": "text"}}
     if t6.get("two"):
         spec["S-TwoModelPC"] = {"comp": "two"}
     if t6["sets"].get("cite_sq") is not None and t6.get("sq") and (t5.get("counts") or {}).get("cite_sq") is not None:
         spec["S-Q"] = {"field": "cite_sq", "comp": "sq"}
-    if inp.get("arm"):
-        spec["S-P6arm"] = {"arm": True}
+    if inp.get("t6_noarm") is not None:
+        spec["S-P6arm"] = {"noarm": True}                  # "without the arm": t6's own answers only (section 11)
     return spec
 
 
@@ -509,11 +600,10 @@ def run_sensitivities(inp, base, n_perm=CFG.N_PERM):
     spec = sensitivity_specs(inp)
     for name, o in spec.items():
         o = dict(o)
-        if o.pop("slot_retest", False):
-            r = evaluate(inp, n_perm, 0, CFG.N_BOOT_RETEST, {"slot_retest": True}, with_hg3b=False, with_hg4=False, brief=True)
-            out[name] = dict(r, note="HG3 as the provider-slot retest (each wave's whole kept panel pooled)")
-            continue
-        r = evaluate(inp, n_perm, 0, CFG.N_BOOT_RETEST, o, with_hg3b=name in ("S-P6arm", "S-Uncentred"),
+        use = inp
+        if o.pop("noarm", False):
+            use = dict(inp, t6=inp["t6_noarm"], t6_noarm=None)
+        r = evaluate(use, n_perm, 0, CFG.N_BOOT_RETEST, o, with_hg3b=name in ("S-P6arm", "S-Uncentred"),
                      with_hg4=name not in ("S-Text", "S-Q"), brief=True)
         out[name] = r
     loco = {}
@@ -524,7 +614,7 @@ def run_sensitivities(inp, base, n_perm=CFG.N_PERM):
         loco[cat] = {h: loco[cat][h] for h in ("HG1", "HG2")}
     out["S-LOCO"] = loco
     all_names = ("S-Sources", "S-COI", "S-House", "S-Floor3", "S-Floor10", "S-m", "S-TwoModelPC", "S-Uncentred", "S-LOCO",
-                 "S-Text", "S-P6arm", "S-ModelChanged", "S-Q")
+                 "S-Text", "S-P6arm", "S-Q")
     out["_not_available"] = [n for n in all_names if n not in out]
     changes = {}
     for name, s in out.items():
@@ -533,6 +623,8 @@ def run_sensitivities(inp, base, n_perm=CFG.N_PERM):
         rows = s.items() if name == "S-LOCO" else [(None, s.get("verdicts"))]
         for sub, vv in rows:
             for h, x in (vv or {}).items():
+                if "band only" in str(x):                    # S-Uncentred's HG3 is a band read with no p-value (not a verdict)
+                    continue
                 if base["verdicts"].get(h) is not None and x != base["verdicts"][h]:
                     changes.setdefault(name if sub is None else f"{name}:{sub}", {})[h] = [x, base["verdicts"][h]]
     out["_verdict_changes"] = changes
@@ -576,17 +668,20 @@ def list_refs(strict=True):
     return sorted(names)
 
 
+def worktree_roots():
+    """Every checkout of this repository, the main one and each linked worktree (git worktree list)."""
+    out = git("worktree", "list", "--porcelain") or b""
+    roots = [Path(ln.split(" ", 1)[1]) for ln in out.decode().splitlines() if ln.startswith("worktree ")]
+    return roots or [REPO]
+
+
 def t6_hits(roots=None, ref_names=None, strict=True):
-    """Evidence that a t6 record exists: a raw file under t6's data folders (this tree, or a sibling worktree) or a t6 ref."""
-    import fnmatch  # noqa: F401
-    roots = [Path(r) for r in (roots if roots is not None else [REPO])]
+    """Evidence that a t6 record exists: a raw file under t6's data folders in any checkout of this repository, or a t6 ref."""
+    roots = [Path(r) for r in (roots if roots is not None else worktree_roots())]
     hits = []
     for rt in roots:
         for pat in CFG.T6_RAW_GLOBS:
             hits += [str(p) for p in rt.glob(pat)]
-    if roots == [REPO]:
-        for pat in CFG.T6_RAW_GLOBS:
-            hits += [str(p) for p in REPO.parent.glob(f"*/{pat}")]
     names = ref_names if ref_names is not None else list_refs(strict)
     hits += [f"ref:{n}" for n in names if re.match(CFG.T6_REF_REGEX, n)]
     return sorted(set(hits))
@@ -601,6 +696,25 @@ def guard_no_t6(roots=None, ref_names=None, strict=True):
     return True
 
 
+def utc_now():
+    return datetime.now(timezone.utc)
+
+
+def parse_utc(v):
+    t = datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+
+
+def guard_stage0_clock(now=None, late=False):
+    """Stage 0 is due before t6's first call. At or after the opening of t6's window it refuses unless it runs as the labelled
+    late Stage 0 (section 10)."""
+    now = now or utc_now()
+    if now >= parse_utc(CFG.T6_FIRST_CALL_UTC) and not late:
+        raise Refused(f"REFUSED: it is {now:%Y-%m-%dT%H:%M:%SZ}, at or after {CFG.T6_FIRST_CALL_UTC}; "
+                      "Stage 0 now runs only as the labelled late Stage 0 (--late)")
+    return True
+
+
 def guard_lock():
     commit = S.tag_commit_on_origin(CFG.PREREG_TAG)
     if not commit:
@@ -611,17 +725,66 @@ def guard_lock():
     return commit
 
 
+def check_stage0_doc(st0, rel, locked_scorer_sha):
+    """What Stage 1 accepts as Stage 0: an official file (not a rehearsal) at the official path, written by the locked scorer."""
+    if st0.get("rehearsal") is not False:
+        raise Refused("REFUSED: the Stage 0 file is a rehearsal or carries no rehearsal flag; Stage 1 reads the official Stage 0 only.")
+    if rel != f"{CFG.STAGE0_DIR}/{CFG.STAGE0_NAME}":
+        raise Refused(f"REFUSED: the Stage 0 file is at {rel}, not at {CFG.STAGE0_DIR}/{CFG.STAGE0_NAME}.")
+    if st0.get("score_v1_34_sha256") != locked_scorer_sha:
+        raise Refused("REFUSED: the Stage 0 file was not written by the locked scorer (its recorded SHA-256 differs).")
+    return True
+
+
+def check_stage0_time(st0, stage0_commit_time, first_call):
+    """Stage 0's commit precedes t6's first call. The exception is a Stage 0 labelled late whose run reproduced the L3 file bit
+    for bit (section 10)."""
+    t0, t1 = parse_utc(stage0_commit_time), parse_utc(first_call)
+    if t0 < t1:
+        return {"on_time": True, "stage0_commit_time": stage0_commit_time, "t6_first_call": first_call}
+    if st0.get("late") is True and (st0.get("RP1_L3_file_reproduced") or {}).get("identical") is True:
+        return {"on_time": False, "label": CFG.LABEL_STAGE0_LATE, "stage0_commit_time": stage0_commit_time,
+                "t6_first_call": first_call}
+    raise Refused(f"REFUSED: Stage 0 was committed at {stage0_commit_time}, not before t6's first call at {first_call}, "
+                  "and it is not a labelled late Stage 0 that reproduced the L3 file.")
+
+
+def check_files_at_ref(files, ref, repo=None):
+    """Each file equals the git object at `ref` (t6's raw record at its acquisition-locked tag, its coded tables at its scored
+    commit), so that a stale or edited copy is refused."""
+    repo = Path(repo or REPO).resolve()
+    n = 0
+    for f in files:
+        try:
+            rel = Path(f).resolve().relative_to(repo).as_posix()
+        except ValueError:
+            raise Refused(f"REFUSED: {Path(f).name} is not inside the repository, so it cannot be an object at {ref}.")
+        r = subprocess.run(["git", "-C", str(repo), "show", f"{ref}:{rel}"], capture_output=True)
+        if r.returncode or sha256_bytes(r.stdout) != sha256_file(f):
+            raise Refused(f"REFUSED: {rel} is not the object at {ref}.")
+        n += 1
+    return n
+
+
 def guard_stage1(stage0_file, stage0_commit, t6_tag, out_dir):
-    """Stage 1 refuses before the lock, before t6 is acquisition-locked on origin, before Stage 0's output is on origin with its
-    SHA-256 and if its output folder is not empty. All checked before any t6 file is opened."""
+    """Stage 1 refuses before the lock; unless t6's pinned acquisition-locked tag is the one named and is on origin; unless Stage 0
+    is the official file at the official path, written by the locked scorer, committed after the lock commit at a commit that is
+    on origin with its recorded SHA-256; and if its output folder is not empty. Returns the lock commit and Stage 0's commit time."""
     commit = guard_lock()
-    if not t6_tag or not S.tag_commit_on_origin(t6_tag):
-        raise Refused(f"REFUSED: t6's tag {t6_tag!r} is not on origin (t6 not acquisition-locked).")
+    if not CFG.T6_ACQ_TAG or not CFG.T6_SCORED_COMMIT:
+        raise Refused("REFUSED: t6's acquisition tag and scored commit are not pinned in the config (a lock-day item).")
+    if t6_tag != CFG.T6_ACQ_TAG or not S.tag_commit_on_origin(t6_tag):
+        raise Refused(f"REFUSED: t6's tag {t6_tag!r} is not the pinned {CFG.T6_ACQ_TAG!r} on origin (t6 not acquisition-locked).")
     rel = Path(stage0_file).resolve().relative_to(REPO).as_posix()
+    st0 = json.loads(Path(stage0_file).read_text(encoding="utf-8"))
+    locked = git("show", f"{commit}:{CFG.SCRIPTS_DIR}/score_v1_34.py")
+    check_stage0_doc(st0, rel, sha256_bytes(locked) if locked else None)
     rec = (REPO / (rel + ".sha256")).read_text(encoding="utf-8").split()[0] if (REPO / (rel + ".sha256")).exists() else None
     blob = git("show", f"{stage0_commit}:{rel}") if stage0_commit else None
     if rec is None or blob is None or sha256_bytes(blob) != rec or sha256_file(stage0_file) != rec:
         raise Refused("REFUSED: Stage 0's output is not committed at the named commit with the recorded SHA-256.")
+    if subprocess.run(["git", "merge-base", "--is-ancestor", commit, stage0_commit], cwd=str(REPO)).returncode:
+        raise Refused("REFUSED: Stage 0's commit does not come after the lock commit.")
     head = subprocess.run(["git", "ls-remote", "origin", f"refs/heads/{CFG.BRANCH}"], cwd=str(REPO), capture_output=True)
     h = head.stdout.decode().split("\t")[0].strip() if head.returncode == 0 else ""
     if not h or subprocess.run(["git", "merge-base", "--is-ancestor", stage0_commit, h], cwd=str(REPO)).returncode:
@@ -629,10 +792,29 @@ def guard_stage1(stage0_file, stage0_commit, t6_tag, out_dir):
     out = Path(out_dir)
     if out.exists() and any(out.iterdir()):
         raise Refused(f"REFUSED: {out} is not empty (Stage 1 runs once).")
-    return commit
+    tm = (git("show", "-s", "--format=%cI", stage0_commit) or b"").decode().strip()
+    return commit, tm
 
 
 # =========================================================================== Stage 0: t5 values on the archived data (section 10)
+def median_started(recs):
+    """The median started_utc of the answered S1 category calls (section 4.3: the t5 to t6 interval), as an ISO time."""
+    ts = sorted(parse_utc(r["started_utc"]) for r in recs if r.get("started_utc"))
+    if not ts:
+        return None
+    n = len(ts)
+    mid = ts[n // 2] if n % 2 else ts[n // 2 - 1] + (ts[n // 2] - ts[n // 2 - 1]) / 2
+    return mid.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def wave_bundle(w, counts):
+    """A frozen earlier wave as Stage 1 reads it: models, providers, per-model counts of the cited field, served IDs and the
+    median call time."""
+    return {"models": w["kept"], "providers": {m: w["providers"][m] for m in w["kept"]},
+            "counts": {"cite": counts_to_json(counts["cite"])}, "served_ids": w["served"], "answered": w["answered"],
+            "dropped": w["dropped"], "median_s1_call_utc": median_started(w["cat"])}
+
+
 def t5_values(records, coded_b, units, classes, coded_b_sq=None):
     """The frozen t5 quantities: per-model counts for each evidence field and the pooled G* maps on the kept panel."""
     w = load_answers(records, coded_b, units, classes, coded_b_sq)
@@ -647,16 +829,36 @@ def t5_bundle(w, counts):
             "counts": {fld: counts_to_json(c) for fld, c in counts.items()}}
 
 
-def t6_bundle(records, coded_b, units, classes, P, Cm, panel_all=None, coded_b_sq=None, extra=None):
-    """t6's inputs to evaluate(): the loaded answers (Anthropic and OpenAI only) and the comparators as given."""
-    w = load_answers(records, coded_b, units, classes, coded_b_sq)
-    t6 = {"kept": w["kept"], "providers": {m: w["providers"][m] for m in w["kept"]}, "sets": w["sets"], "P": P, "C": Cm,
-          "panel_all": list(panel_all if panel_all is not None else comparator_panel(records)), "w": w}
-    t6.update(extra or {})
-    return t6
+def unit_rows(units, answers, models, P, Cm):
+    """The per-unit table (section 9.1): for each of the 112 units G*_cite, c_b (answers with a resolved source naming the unit),
+    o_b (those on the unit's own site, empty without a D_b), the rated flag and the comparators P and C* in S0 and S1, as the
+    scorer computed them. Reads the maps already computed; no statistic is added."""
+    counts = unit_counts(answers, units)
+    g = g_from_counts(counts, models, units)
+    rows = []
+    for k, u in units.items():
+        c = sum(counts[m][k][1] for m in models if m in counts and k in counts[m])
+        o = [counts[m][k][0] for m in models if m in counts and k in counts[m]]
+        o_b = None if u["status"] != "RESOLVED" else sum((x or 0) for x in o)
+        rows.append({"substrate": k[0], "unit": key_str(k), "G_star_cite": g[k], "c_b": c, "o_b": o_b, "rated": int(_f(g[k])),
+                     "P_S0": (P.get("S0") or {}).get(k), "P_S1": (P.get("S1") or {}).get(k),
+                     "Cstar_S0": (Cm.get("S0") or {}).get(k), "Cstar_S1": (Cm.get("S1") or {}).get(k)})
+    return rows
 
 
-def build_stage0(raw, coded_dir, brand_table, units, classes, coded_dir_sq=None, label=None):
+def write_unit_rows(path, rows):
+    import csv
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as fh:
+        wr = csv.writer(fh, lineterminator="\n")
+        wr.writerow(CFG.UNIT_TABLE_COLUMNS)
+        for r in rows:
+            wr.writerow(["" if r[c] is None else (repr(float(r[c])) if isinstance(r[c], float) else r[c])
+                         for c in CFG.UNIT_TABLE_COLUMNS])
+    return Path(path)
+
+
+def build_stage0(raw, coded_dir, brand_table, units, classes, coded_dir_sq=None, label=None, t4_raw=None, t4_coded=None):
     """G*_cite at t5 on the Anthropic and OpenAI answers: per-unit, per-model counts for the four evidence fields, the two-provider
     panel, MQ records and the comparators P and C* (as t5's archive gives them, for the cross-check against L3)."""
     records = A.read_jsonl(raw)
@@ -669,7 +871,12 @@ def build_stage0(raw, coded_dir, brand_table, units, classes, coded_dir_sq=None,
     P, Cm, excluded = comparators(records, coded_a, coded_b, btab, units, panel_all)
     gc = g["cite"]
     mq5 = A.mq5_degenerate(gc)
+    t4 = None
+    if t4_raw:
+        w4, counts4, _ = t5_values(A.read_jsonl(t4_raw), S.read_coded(t4_coded)[1], units, classes, None)
+        t4 = wave_bundle(w4, counts4)
     return {"phase": CFG.PHASE_ID, "stage": 0, "label": label, "rehearsal": label is not None,
+            "late": False, "t4": t4, "median_s1_call_utc": median_started(w["cat"]),
             "scorer_sha256": sha256_file(S.__file__), "v113_scorer_sha256": sha256_file(A.__file__),
             "score_v1_34_sha256": sha256_file(__file__),
             "inputs_sha256": {"raw": sha256_file(raw), "brand_table": sha256_file(brand_table),
@@ -734,14 +941,18 @@ def write_json(path, doc):
     Path(path).write_text(json.dumps(S._jsonable(doc), indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
-def check_frozen(raw, coded_dir, coded_dir_sq=None):
-    """The archived t5 files equal the git objects at their frozen refs (so a stale or edited copy is refused)."""
+def check_frozen(raw, coded_dir, coded_dir_sq=None, t4_raw=None, t4_coded=None):
+    """The archived t5 (and t4) files equal the git objects at their frozen refs (so a stale or edited copy is refused)."""
     pairs = [(raw, "osf/v45/data/t5_raw.jsonl")]
     pairs += [(Path(coded_dir) / n, f"osf/v45/data/coded/{n}") for n in sorted(os.listdir(coded_dir)) if n.endswith(".csv")]
     if coded_dir_sq:
         pairs += [(Path(coded_dir_sq) / n, f"osf/v45/sensitivity/out/coded_t5/{n}") for n in sorted(os.listdir(coded_dir_sq))
                   if n.endswith(".csv")]
-    want = {path: ref for ref, path in CFG.FROZEN_INPUTS}
+    if t4_raw:
+        pairs += [(t4_raw, "osf/v42/data/t4_raw.jsonl")]
+    if t4_coded:
+        pairs += [(Path(t4_coded) / n, f"osf/v42/data/coded/{n}") for n in sorted(os.listdir(t4_coded)) if n.endswith(".csv")]
+    want = {path: ref for ref, path in CFG.FROZEN_INPUTS + CFG.FROZEN_INPUTS_T4}
     checked = 0
     for f, path in pairs:
         ref = want.get(path)
@@ -754,26 +965,41 @@ def check_frozen(raw, coded_dir, coded_dir_sq=None):
 
 def run_stage0(a):
     units, classes = A.load_brand_domains(), A.load_classes()
-    n_frozen = check_frozen(a.t5_raw, a.t5_coded, a.t5_coded_sq)
-    rehearsal = bool(a.rehearsal)
-    guard_no_t6(strict=not rehearsal)
+    n_frozen = check_frozen(a.t5_raw, a.t5_coded, a.t5_coded_sq, a.t4_raw, a.t4_coded)
+    rehearsal, late = bool(a.rehearsal), bool(a.late)
+    if rehearsal and late:
+        raise Refused("REFUSED: a rehearsal is never late.")
+    if not (a.t4_raw and a.t4_coded):
+        raise Refused("REFUSED: Stage 0 freezes the t4 values too (--t4-raw and --t4-coded).")
+    if late:
+        if not (a.v42 and a.v45 and a.v112):
+            raise Refused("REFUSED: a late Stage 0 must reproduce the L3 file, so --v42, --v45 and --v112 are required.")
+    else:
+        guard_stage0_clock(late=False) if not rehearsal else None
+        guard_no_t6(strict=not rehearsal)
     if not rehearsal:
         guard_lock()
     out_dir = Path(a.out or (REPO / (CFG.STAGE0_REHEARSAL_DIR if rehearsal else CFG.STAGE0_DIR)))
     if out_dir.exists() and any(out_dir.iterdir()):
         raise Refused(f"REFUSED: {out_dir} is not empty (Stage 0 runs once; a rehearsal needs a fresh folder).")
     label = ("REHEARSAL on the archived t5 wave, run before the lock; not the official Stage 0 (a lock step); "
-             "nothing here is a verdict of the study") if rehearsal else None
-    doc = build_stage0(a.t5_raw, a.t5_coded, a.t5_brand_table, units, classes, a.t5_coded_sq, label)
+             "nothing here is a verdict of the study") if rehearsal else (CFG.LABEL_STAGE0_LATE if late else None)
+    doc = build_stage0(a.t5_raw, a.t5_coded, a.t5_brand_table, units, classes, a.t5_coded_sq, label, a.t4_raw, a.t4_coded)
+    doc["late"] = late
     l3 = json.loads((REPO / CFG.L3_OUT).read_text(encoding="utf-8"))
     doc["frozen_inputs_checked"] = n_frozen
     doc["cross_check_L3"] = crosscheck_l3(doc, units, l3)
     if a.v42 and a.v45 and a.v112:
         doc["RP1_L3_file_reproduced"] = run_l3_reproduction(a.v42, a.v45, a.v112)
+    if late and not (doc.get("RP1_L3_file_reproduced") or {}).get("identical"):
+        raise Refused("REFUSED: the late Stage 0 did not reproduce the L3 file bit for bit.")
     doc["pins"] = {k: {"blob": v["blob"], "sha256": v.get("sha256")} for k, v in PINS.items()}
     out = out_dir / CFG.STAGE0_NAME
     write_json(out, strip_runtime(doc))
-    (out_dir / CFG.STAGE0_SHA_NAME).write_text(sha256_file(out) + "  " + CFG.STAGE0_NAME + "\n", encoding="utf-8")
+    rt = doc["_runtime"]
+    ut = write_unit_rows(out_dir / CFG.STAGE0_UNITS_NAME, unit_rows(units, rt["w"]["sets"]["cite"], rt["w"]["kept"], rt["P"], rt["C"]))
+    (out_dir / CFG.STAGE0_SHA_NAME).write_text(sha256_file(out) + "  " + CFG.STAGE0_NAME + "\n"
+                                               + sha256_file(ut) + "  " + CFG.STAGE0_UNITS_NAME + "\n", encoding="utf-8")
     return doc, out
 
 
@@ -788,65 +1014,124 @@ def read_cov(path, units):
     return A.ranking_map(src, units), src
 
 
-def build_t6(raw, coded_dir, brand_table, units, classes, coded_dir_sq=None, brand_table_sq=None, arm_raw=None):
-    records = A.read_jsonl(raw)
-    coded_a, coded_b = S.read_coded(coded_dir)
-    coded_b_sq = S.read_coded(coded_dir_sq)[1] if coded_dir_sq else None
-    w = load_answers(records, coded_b, units, classes, coded_b_sq)
-    panel_all = comparator_panel(records)
-    btab = A.read_csv(brand_table)
-    P, Cm, excluded = comparators(records, coded_a, coded_b, btab, units, panel_all)
-    t6 = {"kept": w["kept"], "providers": {m: w["providers"][m] for m in w["kept"]}, "sets": w["sets"], "P": P, "C": Cm,
-          "panel_all": list(panel_all), "w": w}
+def _t6_from(records, coded_a, coded_b, units, classes, sq=None):
+    """t6's bundle: the answers (Anthropic and OpenAI only), and P and C* computed from the coded tables with v0.42's pi_hat and
+    phi_panel (S0 on every model with an answered search-off record, S1 on the Anthropic and OpenAI models)."""
+    w = load_answers(records, coded_b, units, classes, sq[1] if sq else None)
+    cm = t6_comparator_models(records)
+    excluded = excluded_calls(records, set(cm["S0"]) | set(cm["S1"]))
+    pc = pc_from_coded(coded_a, coded_b, units, cm, excluded)
+    t6 = {"kept": w["kept"], "providers": {m: w["providers"][m] for m in w["kept"]}, "sets": w["sets"], "P": pc["P"], "C": pc["C"],
+          "panel_all": sorted(set(cm["S0"]) | set(cm["S1"])), "comparator_models": cm, "w": w}
     if len(w["kept"]) >= 2:
         t6["two"] = two_model_pc(coded_a, coded_b, units, w["kept"], excluded)
-    if coded_dir_sq and brand_table_sq:
-        a_sq, b_sq = S.read_coded(coded_dir_sq)
-        Psq, Csq, _ = comparators(records, a_sq, b_sq, A.read_csv(brand_table_sq), units, panel_all)
-        t6["sq"] = {"P": Psq, "C": Csq}
-    arm = None
-    if arm_raw:
-        arm = load_arm_answers(A.read_jsonl(arm_raw), coded_b, units, classes, w["kept"])
-    return t6, arm
+    if sq:
+        cm_sq = t6_comparator_models(records)
+        pc_sq = pc_from_coded(sq[0], sq[1], units, cm_sq, excluded)
+        t6["sq"] = {"P": pc_sq["P"], "C": pc_sq["C"]}
+    return t6
 
 
-def load_arm_answers(records, coded_b, units, classes, kept):
-    """The P6 arm's search-on answers (Anthropic and OpenAI only), scored as t6's own: cited field, same naming, same panel."""
-    recs = A.dedupe_calls(split_providers(records))
-    cat = A.select_calls(recs, tuple(kept), "S1", "B")
-    named = A.named_index(coded_b, units)
-    out = A.build_answers(cat, named, units, classes, A.CITED_FIELD)
-    for a in out:
-        a["source"] = "P6"
-    return out
+def build_t6(raw, coded_dir, units, classes, coded_dir_sq=None, arm_raw=None, arm_coded=None):
+    """t6's inputs, with the P6 arm pooled into the primary when it ran (section 11). Returns (primary, without_the_arm or None).
+    The S-Q tables carry no arm rows, so S-Q is not computed when the arm ran."""
+    records = A.read_jsonl(raw)
+    coded_a, coded_b = S.read_coded(coded_dir)
+    check_columns(coded_a, CFG.CODED_A_COLUMNS, "the t6 Phase A coded table")
+    check_columns(coded_b, CFG.CODED_B_COLUMNS, "the t6 Phase B coded table")
+    check_columns(records, CFG.RAW_COLUMNS, "the t6 raw record")
+    sq = S.read_coded(coded_dir_sq) if coded_dir_sq else None
+    if bool(arm_raw) != bool(arm_coded):
+        raise SchemaFailure("SCHEMA FAILURE: the P6 arm needs both its raw records and its coded tables, or neither")
+    if not arm_raw:
+        return _t6_from(records, coded_a, coded_b, units, classes, sq), None
+    arm_records = [dict(r, _source="P6") for r in A.read_jsonl(arm_raw)]
+    _, arm_b = S.read_coded(arm_coded)
+    check_columns(arm_b, CFG.CODED_B_COLUMNS, "the P6 arm's coded table")
+    primary = _t6_from(records + arm_records, coded_a, coded_b + arm_b, units, classes, None)
+    return primary, _t6_from(records, coded_a, coded_b, units, classes, sq)
+
+
+def descriptive_retest(wave, t6, units, seed, n_perm, n_boot):
+    """The retest of G*_cite between a frozen earlier wave and t6 on the panel of section 3.5: reported, never part of GR."""
+    pl = panel_logic(wave["models"], wave["providers"], t6["kept"], t6["providers"])
+    if pl["mode"] == "none" or not pl["m5"] or not pl["m6"]:
+        return {"verdict": U, "reason": "no common provider slot"}
+    ga = g_from_counts(counts_from_json_if_needed(wave["counts"]["cite"]), pl["m5"], units)
+    gb = g_from_counts(unit_counts(t6["sets"]["cite"], units), pl["m6"], units)
+    return dict(S.retest_leg(ga, gb, units, seed, n_perm, n_boot, ()), labels=pl["labels"], panel={"t_early": pl["m5"], "t6": pl["m6"]})
+
+
+def served_check(early_served, t6_served):
+    """MQ-S: served model IDs at t6 against the earlier wave's, per model."""
+    return {m: {"early": early_served.get(m), "t6": t6_served.get(m), "same": early_served.get(m) == t6_served.get(m)}
+            for m in sorted(set(early_served) | set(t6_served))}
 
 
 def not_run_doc(date):
     return {"phase": CFG.PHASE_ID, "stage": 1, "status": CFG.NOT_RUN, "date": date, "GR": CFG.NOT_RUN,
-            "consequence": consequence(CFG.NOT_RUN), "note": "t6 was never collected: nothing closes (section 6)"}
+            "consequence": consequence(CFG.NOT_RUN),
+            "note": f"no t6 acquisition-locked tag on origin by {CFG.NEVER_COLLECTED_DATE}: nothing closes (section 6)"}
+
+
+def run_not_run(a, today=None):
+    """Writes the NOT RUN record: only on or after the never-collected date, and only if no t6 acquisition-locked tag exists."""
+    today = today or utc_now().strftime("%Y-%m-%d")
+    if today < CFG.NEVER_COLLECTED_DATE:
+        raise Refused(f"REFUSED: {today} is before {CFG.NEVER_COLLECTED_DATE}; t6 is not yet 'never collected'.")
+    tags = [n for n in list_refs() if re.match(CFG.T6_REF_REGEX, n) and CFG.T6_STAGE1_TAG_HINT in n]
+    if tags:
+        raise Refused(f"REFUSED: a t6 acquisition-locked tag exists on origin ({tags[0]}); this is not NOT RUN.")
+    out = Path(a.out or (REPO / CFG.STAGE1_DIR)) / CFG.STAGE1_NAME
+    if out.exists():
+        raise Refused(f"REFUSED: {out} exists.")
+    write_json(out, not_run_doc(today))
+    return out
 
 
 def run_stage1(a):
     units, classes = A.load_brand_domains(), A.load_classes()
     out_dir = Path(a.out or (REPO / CFG.STAGE1_DIR))
-    guard_stage1(a.stage0, a.stage0_commit, a.t6_tag, out_dir)
+    commit, st0_time = guard_stage1(a.stage0, a.stage0_commit, a.t6_tag, out_dir)
+    need = {"--t6-raw": a.t6_raw, "--t6-coded": a.t6_coded, "--cov": a.cov, "--stage0": a.stage0}
+    miss = [k for k, v in need.items() if not v or not Path(v).exists()]
+    if miss:
+        raise SchemaFailure(f"SCHEMA FAILURE: missing input(s) {', '.join(miss)}: not a result")
+    coded_files = sorted(Path(a.t6_coded).glob("*.csv"))
+    check_files_at_ref([a.t6_raw], CFG.T6_ACQ_TAG)
+    check_files_at_ref(coded_files, CFG.T6_SCORED_COMMIT)
     st0 = json.loads(Path(a.stage0).read_text(encoding="utf-8"))
-    t6, arm = build_t6(a.t6_raw, a.t6_coded, a.t6_brand_table, units, classes, a.t6_coded_sq, a.t6_brand_table_sq, a.p6_arm_raw)
+    t6_records = A.read_jsonl(a.t6_raw)
+    first_call = min(r["started_utc"] for r in t6_records if r.get("started_utc"))
+    timing = check_stage0_time(st0, st0_time, first_call)
+    t6, noarm = build_t6(a.t6_raw, a.t6_coded, units, classes, a.t6_coded_sq, a.p6_arm_raw, a.p6_arm_coded)
+    g_cite, _ = S.gstar(t6["sets"]["cite"], units, CFG.FLOOR_C, "g")
+    guard_counts = schema_guard(units, g_cite, t6["P"], t6["C"])
     cov, cov_src = read_cov(a.cov, units)
     t5 = {"models": st0["models"], "providers": st0["providers"], "counts": st0["counts"]}
-    inp = {"units": units, "t6": t6, "t5": t5, "cov": cov, "arm": arm}
+    inp = {"units": units, "t6": t6, "t5": t5, "cov": cov, "t6_noarm": noarm}
     base = evaluate(inp)
     sens = run_sensitivities(inp, base)
+    t6_median = median_started(t6["w"]["cat"])
+    days = lambda a_, b_: round((parse_utc(b_) - parse_utc(a_)).total_seconds() / 86400.0, 2) if a_ and b_ else None
     doc = {"phase": CFG.PHASE_ID, "stage": 1, "status": "RUN", "prereg_tag": CFG.PREREG_TAG, "GR": base["GR"],
-           "labels": base["labels"], "consequence": consequence(base["GR"]), "results": base, "sensitivities": sens,
+           "labels": base["labels"] + ([CFG.LABEL_STAGE0_LATE] if not timing["on_time"] else []),
+           "consequence": consequence(base["GR"]), "results": base, "sensitivities": sens,
            "MQ": mq_block(t6["w"], units, classes, t6["sets"]["cite"]),
+           "schema_guard_rated_with_comparator": guard_counts, "stage0_timing": timing,
+           "intervals_days": {"t5_to_t6": days(st0.get("median_s1_call_utc"), t6_median),
+                              "t4_to_t6": days((st0.get("t4") or {}).get("median_s1_call_utc"), t6_median),
+                              "median_t6_s1_call_utc": t6_median},
+           "retest_t4_t6_descriptive": (descriptive_retest(st0["t4"], t6, units, CFG.SEED_RETEST_T4T6, CFG.N_PERM,
+                                                           CFG.N_BOOT_RETEST) if st0.get("t4") else None),
+           "served_ids_t6_against_t5": served_check(st0.get("served_ids") or {}, t6["w"]["served"]),
            "seeds": CFG.SEEDS, "draws": {"permutation": CFG.N_PERM, "bootstrap_sep": CFG.N_BOOT_SEP,
                                          "bootstrap_retest": CFG.N_BOOT_RETEST},
            "coverage_input": {k: cov_src[k] for k in ("sha256", "verdicts_sha256", "rated_units", "column")},
            "stage0_sha256": sha256_file(a.stage0), "scorer_sha256": sha256_file(S.__file__),
-           "score_v1_34_sha256": sha256_file(__file__),
-           "t6_inputs_sha256": {"raw": sha256_file(a.t6_raw), "brand_table": sha256_file(a.t6_brand_table)}}
+           "score_v1_34_sha256": sha256_file(__file__), "t6_inputs_sha256": {"raw": sha256_file(a.t6_raw)}}
     write_json(out_dir / CFG.STAGE1_NAME, doc)
+    write_unit_rows(out_dir / CFG.STAGE1_UNITS_NAME, unit_rows(units, t6["sets"]["cite"], t6["kept"], t6["P"], t6["C"]))
     return doc
 
 
@@ -866,10 +1151,13 @@ def main(argv=None):
     ap.add_argument("--t6-raw")
     ap.add_argument("--t6-coded")
     ap.add_argument("--t6-coded-sq")
-    ap.add_argument("--t6-brand-table")
-    ap.add_argument("--t6-brand-table-sq")
     ap.add_argument("--t6-tag")
     ap.add_argument("--p6-arm-raw")
+    ap.add_argument("--p6-arm-coded")
+    ap.add_argument("--late", action="store_true", help="Stage 0 run after t6's window opened: labelled, must reproduce the L3 file")
+    ap.add_argument("--not-run", action="store_true", help="Stage 1: write the NOT RUN record (no t6 tag by the never-collected date)")
+    ap.add_argument("--t4-raw")
+    ap.add_argument("--t4-coded")
     ap.add_argument("--stage0")
     ap.add_argument("--stage0-commit")
     ap.add_argument("--cov")
@@ -880,6 +1168,9 @@ def main(argv=None):
     if a.stage == 0:
         doc, out = run_stage0(a)
         print(f"wrote {out} (rated {doc['rated']['cite']}; L3 cross-check all_equal={doc['cross_check_L3']['all_equal']})")
+        return 0
+    if a.stage == 1 and a.not_run:
+        print(f"wrote {run_not_run(a)}")
         return 0
     if a.stage == 1:
         doc = run_stage1(a)

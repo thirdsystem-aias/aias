@@ -8,7 +8,7 @@ lock). The specification is in p6_arm_spec_v1_34.txt. No model is called and no 
 import sys
 
 MESSAGE = ("REFUSED: the P6 contingent arm is not coded. It needs the locked t6 pre-registration; "
-           "see p6_arm_spec_v1_34.txt. Stage 1 reports S-P6arm as NOT RUN until then.")
+           "see p6_arm_spec_v1_34.txt. Stage 1 runs without the arm (and reports no P6 arm label) until its records exist.")
 
 
 def main(argv=None):

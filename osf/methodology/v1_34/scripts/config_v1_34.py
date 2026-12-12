@@ -7,7 +7,7 @@ v1.22 modules it must equal. No model is called. Nothing here reads a path outsi
 passed on the command line (or through the environment variables named below).
 """
 PHASE_ID = "v1.34"
-PREREG_TAG = "v1.34-prereg-r1"
+PREREG_TAG = "v1.34-prereg-r1"                  # set to v1.34-prereg-rN (N = the revision that locks) in the locking commit
 BRANCH = "grounding-redesign-prereg"
 PHASE_DIR = "osf/methodology/v1_34"
 
@@ -30,12 +30,16 @@ STAGE0_NAME = "stage0_t5_gcite_v1_34.json"
 STAGE0_SHA_NAME = "stage0_t5_gcite_v1_34.json.sha256"
 STAGE1_DIR = f"{PHASE_DIR}/stage1"
 STAGE1_NAME = "stage1_v1_34.json"
+STAGE0_UNITS_NAME = "stage0_t5_units_v1_34.csv"          # per-unit table at t5 (section 9.1)
+STAGE1_UNITS_NAME = "stage1_units_v1_34.csv"            # per-unit table at t6 (section 9.1)
+UNIT_TABLE_COLUMNS = ("substrate", "unit", "G_star_cite", "c_b", "o_b", "rated", "P_S0", "P_S1", "Cstar_S0", "Cstar_S1")
 DRY_RUN_DIR = f"{PREREG_DIR}/dry_run"
 DRY_RUN_RECORD = "dry_run_v1_34.json"
 CALIBRATION_RECORD = "calibration_v1_34.json"
 CALIBRATION_RECORD_40 = "calibration_40worlds_v1_34.json"   # the first batch (40 worlds per cell), kept on record
 POWER_RESTATED = f"{PREREG_DIR}/power_note/power_sim_scorer_v1_34_r2_out.json"   # section 8 as restated at r2
 VENDOR_TERMS = f"{PREREG_DIR}/vendor_terms_v1_34.txt"
+MODEL_SLOTS = f"{PREREG_DIR}/model_slots_v1_34.txt"        # the model-slot record of section 3.2 (written at lock)
 P6_SPEC = f"{SCRIPTS_DIR}/p6_arm_spec_v1_34.txt"
 # Archived data folders (never written into a committed file; given by the person running the stage)
 ENV_V42, ENV_V45, ENV_V112 = "AIAS_V42_DIR", "AIAS_V45_DIR", "AIAS_V112_DIR"
@@ -65,6 +69,7 @@ N_PERM_CALIBRATION = 1_000                          # calibration batch (v1.22 s
 
 # ----------------------------------------------------------------------------- seeds (section 3.7)
 SEEDS = {"HG1": 134001, "HG2": 134002, "HG3": 134003, "HG4": 134004, "HG3b": 134005}
+SEED_RETEST_T4T6 = 134006                           # r3: the descriptive t4 -> t6 retest (section 4.3), one of the reserved seeds
 SEED_BOOTSTRAP = 113008                             # imported from v1.13 (report only)
 SEED_POWER_NOTE = 134080
 SEED_S2_PARITY = 113009                             # v1.13 S2's seed (RP1, no bootstrap)
@@ -157,6 +162,25 @@ FROZEN_INPUTS = (
     [("v0.45-acquisition-locked", "osf/v45/data/t5_raw.jsonl")]
     + [("v0.45-scoring-locked", f"osf/v45/data/coded/v{n}_phase_{ph}.csv") for n in (19, 20, 21, 22, 23) for ph in ("a", "b")]
     + [("v0.45-scored", f"osf/v45/sensitivity/out/coded_t5/v{n}_phase_{ph}.csv") for n in (19, 20, 21, 22, 23) for ph in ("a", "b")]
-    + [(V112_COMMIT, "osf/methodology/v1_12/v112_unit_table.csv"), (V112_COMMIT, "osf/methodology/v1_12/v112_verdicts.json")]
+    + [(V112_COMMIT, "osf/methodology/v1_12/v112_unit_table.csv"), (V112_COMMIT, "osf/methodology/v1_12/v112_verdicts.json"),
+       ("49efc473a63f415b9ae3eaa86811ca62fd81b91a", "osf/methodology/v1_12/scripts/score_v1_12.py")]    # v1.12's scorer at v1.12-prereg-r1 (read by the L3 file and read_cov)
 )
 T5_RAW_SHA256 = "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3eb"
+
+# ----------------------------------------------------------------------------- r3: clocks, tags, the P6 arm, schema guard
+T6_FIRST_CALL_UTC = "2027-02-12T06:00:00Z"           # t6's window opens; Stage 0 is due before it (section 10)
+NEVER_COLLECTED_DATE = "2027-03-31"                  # no t6 acquisition-locked tag on origin by this date: NOT RUN (section 6)
+T6_ACQ_TAG = None                                    # t6's acquisition-locked tag name: pinned here at lock (lock-day list)
+T6_SCORED_COMMIT = None                              # t6's scored commit for its coded tables: pinned here at lock
+LABEL_STAGE0_LATE = "Stage 0 late"
+SCHEMA_MIN_RATED_WITH_COMPARATOR = 30                # fewer is a schema failure, never a result (section 5)
+CODED_A_COLUMNS = ("call_id", "substrate", "brand", "model", "condition", "run", "recognized")
+CODED_B_COLUMNS = ("call_id", "substrate", "brand", "model", "condition", "run", "mentioned")
+RAW_COLUMNS = ("call_id", "phase", "model_requested", "provider", "served_model", "condition", "run", "started_utc")
+P6_CAP_USD, P6_PAUSE_USD = 100.0, 80.0               # the arm's own cap and pause, on its own spend (section 11)
+FROZEN_INPUTS_T4 = (
+    [("v0.42-acquisition-locked", "osf/v42/data/t4_raw.jsonl")]
+    + [("v0.42-scoring-locked", f"osf/v42/data/coded/v{n}_phase_{ph}.csv") for n in (19, 20, 21, 22, 23) for ph in ("a", "b")]
+)
+
+STAGE1_OSF_UNTIL = "2027-02-19"                       # Stage 1 deposit route: OSF ec6wh before, Zenodo on or after (section 14)
