@@ -2,12 +2,14 @@
 
 AIAS™ Measurement Program, Third System™.
 
-**r1 DRAFT.**
+**r2 DRAFT.**
 Not locked.
 
 Written as r0 on Sat 2026-12-12 (about 06:15 CT) by the AIAS runner from the pre-registrant's decision of Thu 2026-12-10, 12:03 am CT, "(a) one Grounding redesign, pre-registered and locked before t6's answers exist, tested once on t6 (PASS → AIAS 4.0; anything else closes Grounding beside Presence)". The same decision is recorded in AIAS 4.0 DEVIATIONS Entry 2 (commit `c7322d9c`, branch `aias-4.0-gb-notes`): "Grounding gets one redesign, pre-registered and locked before the t6 wave's answers exist and tested once on t6; a PASS makes it AIAS 4.0, anything else closes Grounding. That redesign will have its own pre-registration; this one stays locked and unrun." This file is that pre-registration. Revised to r1 on Sat 2026-12-12 (lane W50) by applying the independent review of r0 (lane W49: 4 blocking items, 16 to fix before the lock, 13 nits) and the pre-registrant's decisions on it of 2026-12-12, 08:03 CT (§17), and by closing, from archived data and the locked functions, the open items of r0 that need no collection (§18).
 
-r0 cannot lock. r1 locks only on the pre-registrant's explicit go with no open item (§14, §17), as v0.64's lock did. No clause of this text starts a lock after an interval. No t₆ answer exists (t₆'s first call is not before Fri 2027-02-12 06:00 UTC; t₆ draft r1, tag `t6-prep-r2`, commit `1fc2a4b0`). No model was called for r0 or r1, nothing was spent, and nothing was tagged, deposited or published. The archived-data computations of §1.5 and §8 cost $0 and used no network.
+Revised to r2 on Sat 2026-12-12 (lane W51) by building the scorer, its tests, the dry run, the calibration batch and a rehearsal of Stage 0 from §9, and by reconciling §7, §9, §14 and §18 with that code (§20 lists each change). The code follows r1 in every threshold, bar, seed, count, test and decision. Two points where the built code and the text do not meet are open for the pre-registrant (L11 and L12 in §18), and one reading of the decision of 2026-12-12, 08:38 CT is recorded as a question (L13).
+
+r0 cannot lock. r2 locks only on the pre-registrant's explicit go with no open item (§14, §17), as v0.64's lock did. No clause of this text starts a lock after an interval. No t₆ answer exists (t₆'s first call is not before Fri 2027-02-12 06:00 UTC; t₆ draft r1, tag `t6-prep-r2`, commit `1fc2a4b0`). No model was called for r0 or r1, nothing was spent, and nothing was tagged, deposited or published. The archived-data computations of §1.5 and §8 cost $0 and used no network.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -309,16 +311,16 @@ UNDETERMINED closes Grounding in the same way as FAIL: a floor shortfall at t₆
 |---|---|
 | S-Sources | HG1 to HG3 with G\* on `sources` for the same two models (the v1.13 and v1.22 instrument), to show what the cited set changes |
 | S-COI | HG1 to HG3 with the own-site match set excluding the brands of the related groups declared in §16 (v0.22's list, carried), to show the result without the declared relationships |
-| S-House | HG1 and HG3 with house-domain matches counted as own-site hits (v1.13's S-House rule) |
+| S-House | HG1 to HG3 with the three house-portal units left out (v1.13's `HOUSE_PORTAL_UNITS`, v1.22's S-House rule). The primary already counts house-domain matches as own-site hits, so the sensitivity removes the units where that rule bites |
 | S-Floor3, S-Floor10 | the floor c_b at 3 and at 10 instead of 6 |
-| S-m | G\*_cite with the `m` smoothing of v1.22's S-m rule |
+| S-m | G\*_cite with the denominator m_b (answers that name the brand) in place of c_b (answers whose cited set resolves for the brand), v1.22's S-m rule |
 | S-TwoModelPC | P and C\* recomputed on the same two models as G\*_cite. v1.13's constants (C_STAR_DIVISOR = 9.0 and C_P/3, which assume three models) are rescaled to two models, and the result carries the label "reduced panel". Needed because P and C\* follow t₆'s locked definitions on t₆'s panel, which may hold Google's search-off answers (§2.3, choice 4) |
 | S-Uncentred | HG3 on raw ρ over all units, without centring |
 | S-LOCO | HG1 and HG2 leaving each category out in turn |
 | S-Text | G\*_cite on the cited text of the answer instead of the URL list (N4), only where the URL field is empty; report only |
 | S-P6arm | HG1 to HG3b with the P6 arm's extra search-on runs added (§11), for the Anthropic and OpenAI models. Absent if the arm does not run |
-| S-ModelChanged | HG3 on the provider-slot retest when the common panel is complete too, to show the size of the label |
-| S-Q | the same HG1 and HG2 on units at the question level (30 questions per category), with the categories mapped on both sides of the unit join (S11) |
+| S-ModelChanged | HG3 on the provider-slot retest (each wave's whole kept panel) when the common panel is complete too, to show the size of the label |
+| S-Q | HG1 and HG2 with the brand names coded from the answer text with typographic quotes (§2.3, choice 5), the names and the comparators P and C\* both taken from the S-Q tables on both sides of the unit join (S11). The categories are mapped on both sides |
 
 ---
 
@@ -332,57 +334,115 @@ Reading: a true separation of 0.20 or less gives a PASS about half of the time o
 
 ---
 
-## §9 Scorer, tests, parity gates and dry run (specified here; built and run in r2)
+## §9 Scorer, tests, parity gates and dry run (built and run in r2)
 
-The scorer, its tests and the dry run are not part of r1. r2 builds them from this section, and nothing is locked until they pass.
+r2 builds the scorer, its tests and the dry run from this section. Nothing is locked, tagged, deposited or published, no model was called, and no t₆ record exists. Everything below ran offline on archived data and synthetic files.
 
-### 9.1 Scorer
+### 9.1 Files
 
-`scripts/score_v1_34.py` imports v1.22's `score_v1_22.py` (SHA-256 `f2afe835fc4d731e0c84fc3156d7571bc5785a8d756b983d44c5ac83ff31b8ee`) and v1.13's `score_v1_13.py` (SHA-256 `fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641`) by file hash and refuses to run on any other hash. It adds only the following: a loader for t₆'s answered records that filters by `provider` before any source field is parsed; G\*_cite as v1.22's `gstar` on `citations`; the panel from t₆'s records (v1.22 Stage 2's `load_wave_real` with `panel="from_records"`); the provider-slot retest with its label; the gate order of §5; and the two guards of §10. It has no network code, no model call and no environment-variable read other than the guard files.
+All under `osf/methodology/v1_34/scripts/`.
 
-### 9.2 Stage 0 guard
+| File | Role |
+|---|---|
+| `config_v1_34.py` | every threshold, seed, pin, file name, the thirteen worlds with their expected GR, and the frozen archived inputs; no logic |
+| `score_v1_34.py` | the scorer: loader, G\*_cite, HG1 to HG4, HG3b, GR, the consequence row, every sensitivity of §7, the quality checks, Stage 0 and Stage 1, the guards |
+| `world_v1_34.py`, `dryrun_v1_34.py` | the record-level synthetic worlds, the dry run of §9.5 and the calibration batch of §9.6 |
+| `lock_manifest_v1_34.py` | the manifest writer with `--check` and `--check-upload` (§14) |
+| `write_anchor_v1_34.py` | the anchor writer (§14), modelled on v0.64's |
+| `dependencies_v1_34.txt` | the files of earlier studies that the scripts import or read, which the manifest lists |
+| `p6_arm_v1_34.py`, `p6_arm_spec_v1_34.txt` | the P6 arm: a specification and a stub that refuses to run (§9.7) |
+| `tests/test_v1_34.py` | the tests of §9.3 and §9.4 |
 
-Stage 0 refuses to run if any t₆ record exists on disk or on origin, so that Stage 0's output cannot see t₆'s data. Stage 1 refuses to run before the Stage 0 output is on origin with its SHA-256 (§10).
+`score_v1_34.py` verifies by git blob and SHA-256, before it imports anything, the files of earlier studies it uses, and refuses to run if any differs:
 
-### 9.3 Unit tests
+| File | Git blob | SHA-256 |
+|---|---|---|
+| v1.13 `score_v1_13.py` | `7ac062d998fb7f3c3c38d8138af7bab041b2ab58` | `fee2e5530030730ca964bb080840db4ca3b66b68b8c1d1ae3bb988dbd17a8641` |
+| v1.22 `score_v1_22.py` | `223dc68f9b2baef3e9a3377d65770fc234c89b67` | `f2afe835fc4d731e0c84fc3156d7571bc5785a8d756b983d44c5ac83ff31b8ee` |
+| v1.13 `source_classes_v1_13.md` | `8787a7d2d7014e90c76b801fb453e94e277e4148` | `dbc8b9efa1a4a4aa39e48a7249f02feccb514d22e48382b2102b551a006dd2c7` |
+| v1.13 `brand_domains_v1_13.csv` | `1143a404b00861a215ae848a164d3066658ceccc` | `38198fdfa92ccff58dbba3fcc2e06930310a8df55d5933c9ca6d77646f9a855a` |
+| v0.45 `score_v0_45.py` at `v0.45-prereg-r1` | `d69748ab9c3e33601a2f7c4ad5e955831b03f41a` | read from the tag |
+| v0.42 `code_t4_v0_42.py` at `v0.42-prereg-r1` | `2d36735d512cf9e13b74010ba5a7f655fc7de0bc` | read from the tag |
+| v0.42 `score_v0_42.py` at `v0.42-prereg-r1` | `934f09ae69300cb13bdde56c7964b7b2cc7700b9` | read from the tag |
 
-1. v1.22's `retest_leg` called with seed 450046 on the t₄ and t₅ inputs equals v0.45's `component_leg` output for the same inputs (S1), and with seed 134003 it returns this study's seed in its output.
-2. A Google record in the input, in any search condition, is never read: the loader is tested with a fixture whose Google `sources` and `citations` fields raise on access, and with a `gemini-4-carbon` fixture, and the output is identical to the run without those records.
-3. The provider-slot retest labels "model changed" when the model ID of a slot differs between waves, and leaves no label when both slots agree.
-4. The five-per-category drop, the floors of §4.5 and the NOT RATED rules of §3.6 on hand-built fixtures with known answers.
-5. The gate of §5 over every combination of the five test verdicts (3 × 3 × 3 × 3 × 3 = 243 rows) against a table written by hand in the test file.
-6. The consequence clause of §6 returns the right text for PASS, FAIL, MARGINAL, UNDETERMINED and NOT RUN.
-7. The one-provider rule of §3.6.
+It adds only the following: a loader that selects the Anthropic and OpenAI records by `provider` before any source field is read (a Google record's `search` field is never touched); G\*_cite as v1.22's `gstar` on `citations`; the panel from t₆'s own records; the provider-slot retest with its labels; the gate order of §5; and the guards of §9.2. HG1 and HG2 call v1.22's `sep_test` and HG3 calls v1.22's `retest_leg` (which calls v0.45's `rho_pw`, `perm_p_within` and `bootstrap`), unchanged. The code has no network call, no model call and no environment-variable read other than the folder variables of the data-dependent runs and the repository-root override. The one network action is a read-only `git ls-remote`.
+
+Two functions are this study's own copies with the panel as a parameter. `excluded_calls` is v1.13's `t4_excluded` with the panel passed in, since v1.13's hard-codes the series panel and its Gemini 4 Argon ID (§3.4). `two_model_pc` computes S-TwoModelPC with v0.42's `pi_hat` and `phi_panel` (loaded through v0.45), C_P/M and the constant φ_max = F M / (M − 1) with F = 6, which is 9 for M = 3 and 12 for M = 2.
+
+### 9.2 Guards
+
+- **Stage 0** refuses if a t₆ raw file exists in this tree or in a sibling worktree (`osf/v47/data/*raw*`, `osf/t6/data/*raw*`, `osf/t6_*/data/*raw*`), or if a ref on origin or locally matches `^(v0\.47|t6)[-_].*(acquisition|collected|raw|scored)`. The refs `t6-prep-r2` and `t6-prereg-draft` do not match. An unreachable origin refuses. Outside a rehearsal it also refuses unless the pre-registration tag is on origin and the anchor file names its commit.
+- **Stage 1** refuses before the lock, before t₆'s acquisition-locked tag is on origin, before Stage 0's output is committed at a named commit with its recorded SHA-256 and that commit is an ancestor of origin's branch head, and if its output folder is not empty. All of this is checked before any t₆ file is opened.
+- **Frozen inputs.** Stage 0 first checks that its archived inputs (t₅'s raw file by SHA-256, the coded tables at their tags and v1.12's unit table and verdicts; the list is `FROZEN_INPUTS` in the config) equal the git objects at their tags, and refuses on any difference.
+
+### 9.3 Tests
+
+`tests/test_v1_34.py` holds 42 tests, all green. Three need the archived v0.42 and v0.45 folders (`AIAS_V42_DIR`, `AIAS_V45_DIR`) and are skipped without them; one is held back by decision D2 (§9.4, RP1 on the t₅ three-provider set). The tests cover:
+
+1. The pins of §9.1 all match, and the config constants equal the imported ones (permutations, floor, seeds, the S2 seed 113009).
+2. S1: v1.22's `retest_leg` at seed 450046 equals v0.45's component-leg statistic for the same inputs, and at seed 134003 it returns this study's seed.
+3. A Google record is never read: a fixture whose `search` access raises passes through the loader untouched, and a `gemini-4-carbon` fixture, where Google still enters P and C\* and never G\*_cite, scores with zero reads.
+4. The panel logic and its labels ("model changed", "one provider", "reduced panel"), and the no-panel case.
+5. The five-per-category drop, the floors of §4.5 and the NOT RATED rules on hand-built fixtures; `g_from_counts` equals v1.22's `gstar` to 12 places on a synthetic world.
+6. The gate of §5 over every combination of the five verdicts. Each verdict takes four values (CONFIRMED, MARGINAL, FALSIFIED, UNDETERMINED), so the table has 4⁵ = 1,024 rows, compared with an oracle written independently of the code, plus hand-written spot rows.
+7. The consequence clause of §6: each returned row is found verbatim in this text, and a missing row refuses.
+8. The one-provider rule of §3.6 (PASS reads MARGINAL, every other value is unchanged).
+9. Stage 0's guard with a planted t₆ file, a planted v0.47 file and planted refs, and with the real refs and tree.
+10. S-TwoModelPC at M = 3 reproduces v1.13's `p_t4` and `c_star_t4` on the t₄ data, to 9 places, on the brand table before the 2026-11-25 erratum (more than 300 values).
+11. The lock manifest's `--check-upload` and the P6 stub's refusal.
 
 ### 9.4 Parity gates
 
-- **RP0.** The scorer reproduces v1.13's published verdicts at t₄ on the three-provider data, bit for bit, through the imported functions (the program's standard gate for an imported scorer).
-- **RP1.** The published MQ2 counts of the two providers equal the L3 counts (75 and 86 of 90 at t₄; 78 and 84 of 90 at t₅), and Stage 0's output reproduces the L3 output file `osf/methodology/v1_34/prereg/l3/l3_archived_counts_v1_34_out.json` bit for bit. A per-unit S2 or S-Cited record from earlier studies does not exist and Google's records cannot be re-analysed (§3.3), so RP1 cannot be stated as a per-unit comparison.
-- **RP2.** v1.22's published Stage 1 verdicts for Paper B are reproduced from the archived inputs through the same imports.
+- **RP0 and the t₄ half of RP1.** On the t₄ three-provider data, through v1.22's `load_wave_real` and v1.13's `gate_statistics` at seed 113009 with no bootstrap, the four ρ_w of v1.13's S2 (cited field, search on) are reproduced to 1e-12: Presence 0.19615339478231963 and 0.31517271024981486, Consistency −0.0390199486285854 and −0.07513306359768175.
+- **RP1 on the L3 counts.** Stage 0's rehearsal reproduces the L3 output file `osf/methodology/v1_34/prereg/l3/l3_archived_counts_v1_34_out.json` bit for bit (SHA-256 `25b10f172d8abf18e1efa9b22996512f83fda4d4157a158d1c2015c64d5dcae1`), and its MQ2, MQ-C and MQ5 values and its two HG1-like and HG2-like legs equal L3's (§9.6a).
+- **RP2 and the t₅ half of RP1, not run.** Reproducing v1.22's Stage 1 verdicts for the S-Cited legs (HB1, HB2, HB4) needs Google's t₅ records, which decision D2 of 2026-12-12 puts out of this study ("compute no three-provider S-Cited values at t₅"). The test exists and refuses to run without a flag that only the pre-registrant sets. The standing parity of the imported functions at t₄ above is the gate that was run. Recorded as L12.
 
 ### 9.5 Dry run: thirteen synthetic worlds
 
-The dry run uses synthetic t₆ files only, written to a private folder and deleted after the run. Each world has one expected verdict, written here before the dry run exists. A world that returns another verdict stops the lock.
+Each world is a set of synthetic t₅ and t₆ records built in `world_v1_34.py` from its seed, run through the scorer's own loader and `evaluate`, with 10,000 permutation draws. Google's records are `GoogleRecord` objects whose `search` field raises when read. Each world had one expected verdict, written in r1 and unchanged. All thirteen match. The record is in `prereg/dry_run/` (`dry_run_v1_34.json` and one file per world).
 
-| Seed | World | Expected GR |
-|---|---|---|
-| 134101 | null: G\*_cite unrelated to P and C\*, retest ρ near 0.75 | PASS |
-| 134102 | G\*_cite tied to Presence (|ρ_w| near 0.6) | FAIL |
-| 134103 | G\*_cite tied to Consistency (|ρ_w| near 0.6) | FAIL |
-| 134104 | weak retest (ρ near 0.1) | FAIL |
-| 134105 | retest ρ near 0.40, others separable | MARGINAL |
-| 134106 | fewer than 30 units rated | UNDETERMINED |
-| 134107 | MQ5 fails (more than 80% of units at zero) | UNDETERMINED |
-| 134108 | Gemini 4 Carbon slot: Google S1 records present and never read | PASS, with zero reads of Google source fields |
-| 134109 | OpenAI slot replaced by GPT-6.2 Astra (one common model, provider-slot retest) | PASS, with the label "model changed" |
-| 134110 | one provider only | MARGINAL (PASS lowered by the one-provider rule) |
-| 134111 | P6 arm run (one S1 run plus the arm) | PASS, with S-P6arm differing from the primary |
-| 134112 | HG4 FALSIFIED, others pass | MARGINAL |
-| 134113 | HG3b FALSIFIED, others pass | MARGINAL |
+| Seed | World | Expected GR | Got |
+|---|---|---|---|
+| 134101 | null: G\*_cite unrelated to P and C\*, retest ρ near 0.75 | PASS | PASS |
+| 134102 | G\*_cite tied to Presence | FAIL | FAIL (HG1 FALSIFIED) |
+| 134103 | G\*_cite tied to Consistency | FAIL | FAIL |
+| 134104 | weak retest (ρ near 0.1) | FAIL | FAIL (HG3 FALSIFIED) |
+| 134105 | retest ρ near 0.40, others separable | MARGINAL | MARGINAL |
+| 134106 | fewer than 30 units rated | UNDETERMINED | UNDETERMINED |
+| 134107 | MQ5 fails | UNDETERMINED | UNDETERMINED (HG1, HG2 UNDETERMINED, HG3 CONFIRMED) |
+| 134108 | Gemini 4 Carbon slot: Google S1 records present and never read | PASS, zero reads | PASS, 0 reads |
+| 134109 | OpenAI slot replaced by GPT-6.2 Astra (one common model, provider-slot retest) | PASS, label "model changed" | PASS, label "model changed" |
+| 134110 | one provider only | MARGINAL (PASS lowered by the one-provider rule) | MARGINAL, label "one provider" (GR was PASS before the label) |
+| 134111 | P6 arm run (one S1 run plus the arm) | PASS, S-P6arm differing from the primary | PASS, S-P6arm differs (59 rated units against 61 with the arm) |
+| 134112 | HG4 FALSIFIED, others pass | MARGINAL | MARGINAL |
+| 134113 | HG3b FALSIFIED, others pass | MARGINAL | MARGINAL |
+
+Two readings fixed in the code, both inside r1's wording. World 134105 reads MARGINAL on HG2 as well as HG3 in the run, which the expected verdict allows. World 134111 builds "one S1 run plus the arm" as t₆'s own runs 1 and 2 whole and run 3 cut to 24 of 30 calls per model (84 answered, which clears the 90% rule), with the arm supplying the rest of run 3; a single-run reading would drop both models under the answered-90% rule.
 
 ### 9.6 Calibration batch
 
-Eight cells (HG1's true ρ with Presence at 0, 0.15, 0.30 and 0.40, each crossed with retest ρ of 0.4 and 0.7; v1.22 §11.1's design), 40 worlds per cell, seeds 134200 + 40c + w. The batch checks that the observed verdict shares track §8's figures within Monte Carlo error. A cell outside a tolerance of 0.10 stops the lock.
+Eight cells (HG1's true ρ with Presence at 0, 0.15, 0.30 and 0.40, each crossed with retest ρ of 0.4 and 0.7), 40 worlds per cell, seeds 134200 + 40c + w, 1,000 permutation draws per test, 44 rated units with t₅'s category composition and 38 in the overlap. Each world is built at the level of the unit map (G\*_cite at both waves) with the cell's true correlations, scored by `evaluate`, and the PASS share per cell is compared with the share of §8's simulation at the same parameters. HG3b and HG4 are not simulated, as in §8 (PASS here means HG1 to HG3 all CONFIRMED).
+
+| Cell | ρ with P | retest ρ | Observed PASS share | §8 share | Difference | Within 0.10 |
+|---|---|---|---|---|---|---|
+| 0 | 0.00 | 0.4 | 0.100 | 0.201 | −0.101 | no |
+| 1 | 0.00 | 0.7 | 0.700 | 0.828 | −0.128 | no |
+| 2 | 0.15 | 0.4 | 0.125 | 0.171 | −0.046 | yes |
+| 3 | 0.15 | 0.7 | 0.575 | 0.703 | −0.128 | no |
+| 4 | 0.30 | 0.4 | 0.075 | 0.086 | −0.011 | yes |
+| 5 | 0.30 | 0.7 | 0.450 | 0.357 | +0.093 | yes |
+| 6 | 0.40 | 0.4 | 0.075 | 0.033 | +0.042 | yes |
+| 7 | 0.40 | 0.7 | 0.125 | 0.138 | −0.013 | yes |
+
+Three of eight cells fall outside the tolerance of 0.10, so under r1's rule the batch stops the lock. The text is unchanged and the code is unchanged; this is recorded as L11 (§18). A diagnostic, reported and not part of the rule, ran 400 extra worlds per cell and gives the scorer's own PASS shares of 0.140, 0.670, 0.110, 0.595, 0.062, 0.330, 0.035 and 0.203. The 40-world batch tracks those within its Monte Carlo error (about 0.07), and the gap to §8 is systematic. §8's simulation draws bivariate-normal Pearson correlations, while the scorer's HG1 to HG3 statistic is v0.42's within-category centred rank correlation with a permutation p-value, which has less power and a wider spread at n = 44. §8's own note says a rank statistic on real ranks differs. The reading that follows is one for the pre-registrant: either §8's figures are restated from the scorer's own shares, or the tolerance is changed, or the batch is run against a rank-based reference. None is done here.
+
+### 9.6a Stage 0 rehearsal
+
+Stage 0 ran once as a rehearsal on the archived t₅ wave (`prereg/stage0_rehearsal/`, labelled as a rehearsal in its own file; not the official Stage 0, which is a lock step run after the tag). Kept panel: Claude Fable 5.2 (Anthropic) and GPT-6 Astra (OpenAI), none dropped, 90 answered S1 category calls each. Rated units: 44 on G\*_cite (44 on `sources`, 44 on the cited text, 45 on the S-Q coding). MQ5 on G\*_cite: 0.6364 of rated units at zero, with the flat category v22, not failed. MQ-C: 78 and 84 of 90 answers carry a cited URL. The comparator panel for P and C\* is the three models of the archive. The cross-check against L3 is equal on every item, the L3 output file is reproduced bit for bit, and 21 frozen inputs were checked against their git objects. The rehearsal file's SHA-256 is `6ff567525fc66f22bc408236864014c9f6de48626f1de94efe823ab763754832`; it changes whenever a script changes, so the official Stage 0 will carry its own.
+
+### 9.7 The P6 arm
+
+The arm cannot be coded until t₆'s pre-registration locks, because its file names, run counts and record identifier come from that lock. `p6_arm_spec_v1_34.txt` records what the arm must do (the same provider selection and field as the primary, entry only through S-P6arm, no new seed, threshold or test), and `p6_arm_v1_34.py` is a stub that refuses to run. Stage 1 reports S-P6arm as NOT RUN until the arm's loader exists. The synthetic arm of world 134111 uses a loader of the dry run's own.
 
 ---
 
@@ -449,8 +509,8 @@ The lock follows v0.64-prereg-r3 §10 and §11. It starts only on Pablo's explic
 
 **Files that must exist and be committed before the tag:**
 
-1. This file at its final revision, with the header changed from "r1 DRAFT" to the locked revision.
-2. `scripts/score_v1_34.py`, its tests, the dry-run record and the calibration record (§9), all passing.
+1. This file at its final revision, with the header changed from "r2 DRAFT" to the locked revision.
+2. `scripts/score_v1_34.py` and the other files of §9.1, its tests, the dry-run record and the calibration record (§9), all passing. The lock manifest `prereg/LOCK_MANIFEST_v1_34.sha256` is written by `scripts/lock_manifest_v1_34.py`, which lists every file of `prereg/` except itself (with the dry-run and Stage 0 rehearsal records), the scripts and tests, the decision record and the files of `dependencies_v1_34.txt`, and carries one `# pinned_blob` line per pin of §9.1 and one `# frozen_input` line per archived input. `--check` rebuilds it and compares; `--check-upload DIR` refuses a folder that holds a design-notes file, a vendor-pages folder, a held-study name, a local user-folder path or a key-like string. A second tool, `scripts/write_anchor_v1_34.py`, refuses unless the tag is on origin with the same object and commit, every manifested file matches on disk and at the tag, every pinned blob matches, and no t₆ raw file exists.
 3. The seed check: each seed of §3.7 absent as an integer from every ref (`git grep -I -w` with the strict pattern over all refs), recorded in the lock note.
 4. `osf/methodology/v1_34/prereg/vendor_terms_v1_34.txt` (§3.3).
 5. The model-slot record of §3.2 (model IDs, pages, times read).
@@ -458,7 +518,7 @@ The lock follows v0.64-prereg-r3 §10 and §11. It starts only on Pablo's explic
 7. The anchor file `osf/methodology/v1_34/anchor/osf_anchor_v1_34.json`, written after the external deposit (below).
 8. A manifest listing every file above with its SHA-256.
 
-**Dependencies, with exact blobs.** The imported scorers (§9.1), v0.45's `component_leg`, `rho_pw`, `perm_p_within` and `bootstrap` at `v0.45-prereg-r1` (`f827d9d7`), the released Coverage file (§4.4), and t₆'s locked pre-registration with its commit. Each is named with its blob SHA-256 in the manifest, and the lock stops if a dependency's hash differs.
+**Dependencies, with exact blobs.** The imported scorers and files of §9.1, v0.45's `component_leg`, `rho_pw`, `perm_p_within` and `bootstrap` at `v0.45-prereg-r1` (`f827d9d7`), the released Coverage file (§4.4), and t₆'s locked pre-registration with its commit. Each is named with its blob in the manifest, and the lock stops if a dependency's hash differs. The config names the tag `v1.34-prereg-r1`; if the locking revision takes another number (see Order below), the config's tag name changes in the same commit.
 
 **Deposit and anchor (D9).** The study is anchored externally before t₆'s first call. The route follows the programme's deposit convention (recorded 2026-11-25, 7:31 pm CT): OSF project `ec6wh` until it turns read-only on 2027-02-19, and Zenodo for the Stage 0 and Stage 1 outputs after that (a private-draft test passed, record 24624703). One live registration is still to be confirmed on the day **[VERIFY AT LOCK]**. The deposit's content is checked against the manifest after upload, file by file, before the tag is pushed.
 
@@ -504,7 +564,8 @@ This study's sensitivity S-COI (§7) computes the gate without the brands of the
 |---|---|---|
 | 2026-12-10, 12:03 am CT | Grounding gets one redesign study (G\*_cite, this study). PASS makes it eligible for AIAS 4.0 under a calibration pre-registration; a non-PASS result closes Grounding as a separate part; a study never run leaves the question open. | AIAS 4.0 DEVIATIONS Entry 2, commit `c7322d9c` |
 | 2026-12-12, 8:03 am CT | r0 never locks by the passing of time; the lock needs an explicit go (D1). Google's grounded answers are not analysed (D2). A shortage of common models gives the provider-slot retest, labelled (D3). The lock-slip rule is kept, with the availability-record check (D4). NOT RUN closes nothing (D5). Block order is t₆'s decision, recorded as a request (D6). L9 dropped (D7). Economist article identified (D8). Deposit route per the programme's convention (D9). L3 informs only the go (D10). G\*_cite with every choice written out, and the sources-based model drop (P1). Version number v1.34 (P2). Retest t₅ → t₆ is primary; per-run reliability is downgrade only (P4). HG4's input is pinned (P5). The P6 arm is Anthropic and OpenAI only, re-estimated (P6). P3, P7 and P8 accepted. | Pablo's decisions of that date, recorded in `osf/methodology/v1_34/anchor/pablo_decision_grounding_redesign.json` |
-| r1, this revision | One-provider rule (a PASS reads MARGINAL, labelled) and the P8 fallback wording are the drafter's proposals. | §3.6 and §6, for Pablo's decision |
+| 2026-12-12, 8:38 am CT | "As you suggest" on the three proposals of r1. (1) If only one provider's model is common to t₅ and t₆ for HG3, run on that one, label the result, and read a PASS as MARGINAL (§3.6). (2) If the calibration pre-registration cannot lock by 2027-02-11, it locks after GR is known and says so, and GR stays unchanged (§6). (3) No three-provider S-Cited value is computed at t₅ and Google's grounded answers are not analysed (D2). | Recorded in `osf/methodology/v1_34/anchor/pablo_decision_grounding_redesign.json`, with the three consequence rows of §6 |
+| r2, this revision | The wording changes listed in §20 are reconciliations with the code, with no change of threshold, bar, seed, count, test or verdict rule. Three open points are recorded as L11 to L13 (§18). | §20 |
 
 ---
 
@@ -515,16 +576,19 @@ This study's sensitivity S-COI (§7) computes the gate without the brands of the
 | L1 decisions | Recorded (§17) |
 | L2 version number | v1.34. No tag or branch of that name exists locally or on origin (checked 2026-12-12; the tags run to v1.33) |
 | L3 archived counts | Closed, seen (§1.5; computed by `osf/methodology/v1_34/prereg/l3/l3_archived_counts_v1_34.py`) |
-| L4 scorer, tests, dry run, calibration | Open; specified in §9; built in r2 |
+| L4 scorer, tests, dry run, calibration | Closed in r2 for the scorer, the tests (42), the dry run (13 of 13) and the Stage 0 rehearsal (§9). The calibration batch is built and run, and three of its eight cells are outside the tolerance (L11) |
 | L5 vendor pages and prices | Open; lock-day reads (§3.3, §11) |
 | L6 HG4 input | Closed (§4.4) |
 | L7 t₆'s locked text | Open; depends on t₆'s r2 and its lock; every quoted t₆ clause carries [VERIFY AT LOCK] |
 | L8 declarations | Conformed to v1.22 Paper B and v0.64 §9 (§16); AI-use text checked at lock |
 | L9 | Dropped (D7) |
+| L11 calibration batch | Open. Three of eight cells differ from §8 by more than 0.10 (§9.6). Rule of §9.6: the lock stops. Options for the pre-registrant: restate §8 from the scorer's own PASS shares, change the tolerance, or use a rank-based reference. No change made |
+| L12 RP2 and the t₅ half of RP1 | Open. Both need Google's t₅ records, which D2 puts out of the study. The test is written and held behind a flag (§9.4) |
+| L13 reading of decision 1 | Open question. The decision of 8:38 am reads "if only one provider's model is common to t₅ and t₆ for HG3, run on that one, label the result, and read a PASS as MARGINAL". The code follows §3.5 and §3.6 as written: one common model gives the provider-slot retest labelled "model changed" with PASS kept (world 134109), and only a single kept t₆ provider gives "one provider" with PASS read as MARGINAL (world 134110). Which reading is meant needs the pre-registrant's word |
 | L10 Economist input | Closed (§1.4) |
-| Not computed | The S-Cited legs at t₅ on the three-provider set, which D2 puts out of this study; the S-TwoModelPC legs at t₄ and t₅, which need the r2 scorer |
+| Not computed | The S-Cited legs at t₅ on the three-provider set, which D2 puts out of this study. The S-TwoModelPC function is tested at M = 3 on the t₄ data (§9.3); its values for t₆ need t₆'s records |
 
-Seeds of §3.7 were checked at r1 with `git grep -I -w` using the strict pattern; the lock repeats the check over all refs.
+Seeds of §3.7 were checked at r1 with `git grep -I -w` using the strict pattern; the lock repeats the check over all refs. The r2 files use the seeds of §3.7 as written in the config and add no integer.
 
 ---
 
@@ -537,6 +601,10 @@ v0.64-prereg-r3 (§9 to §11); v1.13 pre-registration, scorer and verdicts; v1.1
 ## §20 Change log
 
 - **r0** (runner; commit `3072ea12`; old path `osf/grounding_redesign_draft/prereg/PRE_REGISTRATION_grounding_redesign_DRAFT_r0.md`). First draft.
-- **r1** (this revision). Applies the independent review of r0 and Pablo's decisions of 2026-12-12: no automatic lock; Google excluded from analysis with the consequences of §3 and §7; Gemini 4 Argon deprecation recorded; G\*_cite with every choice written out; HG3 through `retest_leg` with a unit test; HG3b and HG4 as downgrade-only checks; HG4's input pinned; the P6 arm widened and re-costed; the power paragraph of §8; the thirteen dry-run worlds of §9.5; the lock procedure of §14; declarations conformed to §16's sources; L3 computed and declared seen. The path moved to `osf/methodology/v1_34/prereg/PRE_REGISTRATION_v1_34.md`.
+- **r1** (lane W50; commit `0cabca58`). Applies the independent review of r0 and Pablo's decisions of 2026-12-12: no automatic lock; Google excluded from analysis with the consequences of §3 and §7; Gemini 4 Argon deprecation recorded; G\*_cite with every choice written out; HG3 through `retest_leg` with a unit test; HG3b and HG4 as downgrade-only checks; HG4's input pinned; the P6 arm widened and re-costed; the power paragraph of §8; the thirteen dry-run worlds of §9.5; the lock procedure of §14; declarations conformed to §16's sources; L3 computed and declared seen. The path moved to `osf/methodology/v1_34/prereg/PRE_REGISTRATION_v1_34.md`.
+- **r2** (this revision; lane W51). Builds the scorer, tests, dry run, calibration batch and Stage 0 rehearsal of §9 and closes L4 for those parts. No threshold, bar, seed, count, test, verdict rule or decision of r1 changed.
+  - *Added:* §9.1 file and pin tables, §9.2 guards in detail, §9.3 test list, §9.4 parity results, §9.5 results column, §9.6 calibration table, §9.6a rehearsal values, §9.7 P6 arm; the decision of 2026-12-12, 8:38 am CT in §17; open items L11 to L13.
+  - *Text changed to follow the code:* (1) §7 S-House now says what the code does, the three house-portal units left out, where r1 said house matches counted as own-site hits, which the primary already does. (2) §7 S-m now names the denominator m_b, where r1 said "m smoothing". (3) §7 S-Q now describes the typographic-quote coding with the S-Q tables on both sides, which is §2.3 choice 5 and the review's S11, where r1's row said "units at the question level". (4) §9.3 item 5 counted 3⁵ = 243 rows; verdicts take four values, so the gate test has 4⁵ = 1,024 rows. (5) §9.5 states how world 134111 builds "one S1 run plus the arm". (6) §9.1 names the HG1 to HG3 functions as v1.22's `sep_test` and `retest_leg` and adds the pins of v1.13's source-class and brand-domain files and of the v0.42 coder and scorer. (7) §14 adds the manifest, anchor and dependencies tools.
+  - *Not changed, open for the pre-registrant:* the calibration tolerance against §8 (L11), the t₅ three-provider parity (L12) and the reading of decision 1 (L13).
 
 **Reference.** The Economist (2026, December 3). Marketers are rethinking advertising for the AI age.
