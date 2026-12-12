@@ -995,9 +995,11 @@ def run_stage0(a):
         raise Refused("REFUSED: the late Stage 0 did not reproduce the L3 file bit for bit.")
     doc["pins"] = {k: {"blob": v["blob"], "sha256": v.get("sha256")} for k, v in PINS.items()}
     out = out_dir / CFG.STAGE0_NAME
-    write_json(out, strip_runtime(doc))
     rt = doc["_runtime"]
+    # r3 amendment: the per-unit table is written first, and the JSON records its SHA-256 as units_sha256
     ut = write_unit_rows(out_dir / CFG.STAGE0_UNITS_NAME, unit_rows(units, rt["w"]["sets"]["cite"], rt["w"]["kept"], rt["P"], rt["C"]))
+    doc["units_sha256"] = sha256_file(ut)
+    write_json(out, strip_runtime(doc))
     (out_dir / CFG.STAGE0_SHA_NAME).write_text(sha256_file(out) + "  " + CFG.STAGE0_NAME + "\n"
                                                + sha256_file(ut) + "  " + CFG.STAGE0_UNITS_NAME + "\n", encoding="utf-8")
     return doc, out
@@ -1059,7 +1061,13 @@ def descriptive_retest(wave, t6, units, seed, n_perm, n_boot):
         return {"verdict": U, "reason": "no common provider slot"}
     ga = g_from_counts(counts_from_json_if_needed(wave["counts"]["cite"]), pl["m5"], units)
     gb = g_from_counts(unit_counts(t6["sets"]["cite"], units), pl["m6"], units)
-    return dict(S.retest_leg(ga, gb, units, seed, n_perm, n_boot, ()), labels=pl["labels"], panel={"t_early": pl["m5"], "t6": pl["m6"]})
+    out = dict(S.retest_leg(ga, gb, units, seed, n_perm, n_boot, ()), labels=pl["labels"], panel={"t_early": pl["m5"], "t6": pl["m6"]})
+    # r3 amendment: t4's frozen values are already on the two kept models, so with the same two at t6 the retest is like for like
+    out["like_for_like_two_model"] = bool(pl["mode"] == "common panel" and not pl["labels"] and len(pl["m6"]) == 2)
+    out["description"] = ("like-for-like two-model retest (same two models at t4 and t6); descriptive, no verdict"
+                          if out["like_for_like_two_model"] else
+                          "descriptive retest on the panel of section 3.5 (not like for like); no verdict")
+    return out
 
 
 def served_check(early_served, t6_served):
@@ -1130,8 +1138,9 @@ def run_stage1(a):
            "coverage_input": {k: cov_src[k] for k in ("sha256", "verdicts_sha256", "rated_units", "column")},
            "stage0_sha256": sha256_file(a.stage0), "scorer_sha256": sha256_file(S.__file__),
            "score_v1_34_sha256": sha256_file(__file__), "t6_inputs_sha256": {"raw": sha256_file(a.t6_raw)}}
+    ut = write_unit_rows(out_dir / CFG.STAGE1_UNITS_NAME, unit_rows(units, t6["sets"]["cite"], t6["kept"], t6["P"], t6["C"]))
+    doc["units_sha256"] = sha256_file(ut)
     write_json(out_dir / CFG.STAGE1_NAME, doc)
-    write_unit_rows(out_dir / CFG.STAGE1_UNITS_NAME, unit_rows(units, t6["sets"]["cite"], t6["kept"], t6["P"], t6["C"]))
     return doc
 
 

@@ -23,8 +23,8 @@ import score_v1_34 as SC  # noqa: E402
 A = SC.A
 SUBS = A.SUBSTRATES
 FABLE, GPT6, ARGON = "claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"
-CARBON, GPT62 = "gemini-4-carbon", "gpt-6.2-astra"
-PROVIDER = {FABLE: "anthropic", GPT6: "openai", GPT62: "openai", ARGON: "google", CARBON: "google"}
+CARBON, GPT63 = "gemini-4-carbon", "gpt-6.3-astra"
+PROVIDER = {FABLE: "anthropic", GPT6: "openai", GPT63: "openai", ARGON: "google", CARBON: "google"}
 QUESTIONS_PER_SUB, RUNS = 6, (1, 2, 3)
 
 
@@ -205,7 +205,7 @@ WORLD_PARAMS = {
     "fewer_than_30_rated": dict(pop_a=-2.6),
     "mq5_fails": dict(own_center=-8.0, boost_top=0.10),
     "gemini_4_carbon_slot": dict(google6=CARBON),
-    "openai_slot_replaced": dict(models6=(FABLE, GPT62)),
+    "openai_slot_replaced": dict(models6=(FABLE, GPT63)),
     "one_provider": dict(share6={GPT6: 0.05}, pop_a=0.3),
     "p6_arm": dict(arm=True),
     "hg4_falsified": dict(cov_rho=0.95, n_cov=100),

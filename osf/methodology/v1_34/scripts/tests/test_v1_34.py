@@ -572,7 +572,7 @@ class TestSlotRule(unittest.TestCase):
         rng = np.random.default_rng(7)
         n = len(self.keys)
         pi, q = np.full(n, 0.3), np.full(n, 0.4)
-        recs, coded, _, _, _ = W.gen_records(rng, self.units, self.keys, self.idx, pi, q, (W.FABLE, W.GPT6, W.GPT62), W.ARGON,
+        recs, coded, _, _, _ = W.gen_records(rng, self.units, self.keys, self.idx, pi, q, (W.FABLE, W.GPT6, W.GPT63), W.ARGON,
                                              {"default": 0.93}, "t6")
         def keep(model, limit):
             if limit is None:
@@ -588,16 +588,16 @@ class TestSlotRule(unittest.TestCase):
             return out_r, [c for c in coded if c["call_id"] in ids]
         r1, c1 = keep(W.GPT6, drop_first_to)
         recs, coded = r1, c1
-        r2, c2 = keep(W.GPT62, drop_second_to)
+        r2, c2 = keep(W.GPT63, drop_second_to)
         return r2, c2
 
     def test_one_model_with_81_of_90_is_used(self):
         recs, coded = self._wave(drop_first_to=40)
         w = SC.load_answers(recs, [c for c in coded if c["condition"] == "S1"], self.units, self.classes)
-        self.assertIn(W.GPT62, w["kept"])
+        self.assertIn(W.GPT63, w["kept"])
         self.assertNotIn(W.GPT6, w["kept"])
         self.assertNotIn("openai-slot", w["kept"])
-        self.assertEqual(w["slot_rule"]["openai"]["used"], W.GPT62)
+        self.assertEqual(w["slot_rule"]["openai"]["used"], W.GPT63)
 
     def test_both_complete_pooled_under_the_slot_with_label(self):
         recs, coded = self._wave()
@@ -711,6 +711,16 @@ class TestDescriptiveOutputs(unittest.TestCase):
         r = SC.descriptive_retest(self.inp["t5"], self.inp["t6"], self.units, CFG.SEED_RETEST_T4T6, 200, 0)
         self.assertEqual(r["seed"], 134006)
         self.assertIn("rho_pw", r)
+        self.assertTrue(r["like_for_like_two_model"])
+        self.assertEqual(r["labels"], [])
+        self.assertEqual(len(r["panel"]["t6"]), 2)
+        self.assertIn("like-for-like two-model retest", r["description"])
+
+    def test_retest_is_not_called_like_for_like_when_a_slot_changed(self):
+        inp, _ = W.make_world(self.units, 134109, **W.WORLD_PARAMS["openai_slot_replaced"])
+        r = SC.descriptive_retest(inp["t5"], inp["t6"], self.units, CFG.SEED_RETEST_T4T6, 200, 0)
+        self.assertFalse(r["like_for_like_two_model"])
+        self.assertIn("model changed", r["labels"])
 
     def test_served_id_comparison(self):
         out = SC.served_check({"m1": ["a"], "m2": ["b"]}, {"m1": ["a"], "m2": ["c"], "m3": ["d"]})
@@ -820,9 +830,42 @@ class TestUnitTable(unittest.TestCase):
             self.assertTrue(any(r["P_S0"] is not None and r["Cstar_S1"] is not None for r in rows), wave)
 
     @unittest.skipUnless(V42 and V45, "AIAS_V42_DIR and AIAS_V45_DIR not set")
-    def test_stage0_rehearsal_writes_the_unit_table(self):
-        self.assertTrue(hasattr(CFG, "STAGE0_UNITS_NAME"))
-        self.assertTrue(SC.unit_rows and SC.write_unit_rows)
+    def test_stage0_rehearsal_writes_the_unit_table_first_and_records_its_hash(self):
+        import argparse
+        order = []
+        real_rows, real_json = SC.write_unit_rows, SC.write_json
+        def spy_rows(p, rows):
+            order.append("table")
+            return real_rows(p, rows)
+        def spy_json(p, doc):
+            order.append("json")
+            return real_json(p, doc)
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "s0"
+            a = argparse.Namespace(
+                t5_raw=str(Path(V45) / "data/t5_raw.jsonl"), t5_coded=str(Path(V45) / "data/coded"),
+                t5_coded_sq=str(Path(V45) / "sensitivity/out/coded_t5"), t5_brand_table=str(REPO / T5_TABLE),
+                t4_raw=str(Path(V42) / "data/t4_raw.jsonl"), t4_coded=str(Path(V42) / "data/coded"),
+                rehearsal=True, late=False, out=str(out), v42=None, v45=None, v112=None)
+            with mock.patch.object(SC, "write_unit_rows", spy_rows), mock.patch.object(SC, "write_json", spy_json):
+                SC.run_stage0(a)
+            self.assertEqual(order, ["table", "json"])
+            doc = json.loads((out / CFG.STAGE0_NAME).read_text(encoding="utf-8"))
+            self.assertEqual(doc["units_sha256"], SC.sha256_file(out / CFG.STAGE0_UNITS_NAME))
+            self.assertIn(doc["units_sha256"], (out / CFG.STAGE0_SHA_NAME).read_text(encoding="utf-8"))
+
+    def test_stage1_writes_the_table_before_the_json_and_records_its_hash(self):
+        import inspect
+        src = inspect.getsource(SC.run_stage1)
+        i_tab, i_hash, i_json = (src.index("write_unit_rows("), src.index('doc["units_sha256"] = sha256_file('),
+                                 src.index("write_json(out_dir / CFG.STAGE1_NAME"))
+        self.assertLess(i_tab, i_hash)
+        self.assertLess(i_hash, i_json)
+
+    def test_committed_rehearsal_json_hash_equals_the_table_hash(self):
+        d = REPO / CFG.STAGE0_REHEARSAL_DIR
+        doc = json.loads((d / CFG.STAGE0_NAME).read_text(encoding="utf-8"))
+        self.assertEqual(doc["units_sha256"], SC.sha256_file(d / CFG.STAGE0_UNITS_NAME))
 
 
 if __name__ == "__main__":
