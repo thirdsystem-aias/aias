@@ -15,6 +15,8 @@ the locked t5 cost code at tag v0.45-prereg-r1) and changes what r2 changes:
                   free monthly queries ignored) unchanged. The r2 estimate.
   (2) Block order: 4x (the two extra arms) after block 7 (study v1.34's request D6).
   (3) Options for the budget (r2 section 4.5 / 11), each with its cost and its effect on the locked dependents.
+  r3 (2026-12-12): Pablo chose R2-D (Google search-on calls dropped, Google S0 kept); the first design in the JSON
+  ("D6 r3") is that design and `blocks_r3` / `guard_r3` hold its blocks and guard. Outputs for r3: cost_estimate_t6_r3.json/.txt.
 The r1 figures for the N3 pair, GPT-6.2 Astra (proxy) and Claude Opus 5.5 are unchanged (cost_t6_draft.py).
 Usage: python3 osf/t6_draft/scripts/cost_t6_r2.py [--json OUT] [--txt OUT]
 """
@@ -192,14 +194,28 @@ def main(argv=None):
              f"${totals(build(est, gpt, o, 'B'))[0] - totals(build(est, gpt, o, 'B', 1.0, ['google_s1']))[0]:.2f} central / "
              f"${totals(build(est, gpt, o, 'B'))[1] - totals(build(est, gpt, o, 'B', 1.0, ['google_s1']))[1]:.2f} high")
     text = "\n".join(L) + "\n"
-    print(text, end="")
-    designs = {"D5 r2: N3 (Carbon) + extra arms, 4x last, Method B": {"central": totals(rows)[0], "high": totals(rows)[1]},
+    print(text, end="")   # r3 block is appended below
+    rd = build(est, gpt, o, "B", 1.0, ["google_s1"])
+    gd_d = guard(rd)
+    L2 = ["\n== r3 DESIGN (decided 2026-12-12, R2-D): Google's search-on calls dropped, Google's S0 calls kept; block 4x last; Method B"]
+    for r in rd:
+        L2.append(f"  {r['block']:22s} {r['calls']:4d}  ${r['central']:6.2f} / ${r['high']:6.2f}   cum "
+                  f"${r['cum_central']:6.2f} / ${r['cum_high']:6.2f}   (Google ${r['google_central']:.2f} / ${r['google_high']:.2f})")
+    for lvl, v in gd_d.items():
+        L2.append(f"  {lvl}: total ${v['total']:.2f}; $80 pause in block {v['pause_80_in_block']}; $100 reached in block "
+                  f"{v['hard_stop_100_in_block']}; after block 5 ${v['after_block_5']:.2f}, projected ${v['projected_after_block_5']:.2f} -> "
+                  f"{'PAUSE' if v['projection_pauses'] else 'no pause'}")
+    L2.append(f"  calls {sum(r['calls'] for r in rd)}; the Carbon search-on ratio does not enter (no Carbon search-on call)")
+    text = text + "\n".join(L2) + "\n"
+    print("\n".join(L2))
+    designs = {"D6 r3: N3 with Carbon S0 only (R2-D) + extra arms, 4x last, Method B": {"central": totals(rd)[0], "high": totals(rd)[1]},
+               "D5 r2: N3 (Carbon) + extra arms, 4x last, Method B": {"central": totals(rows)[0], "high": totals(rows)[1]},
                "Method A (v1.34's method), whole Google line x ratio": {"central": totals(ga)[0], "high": totals(ga)[1]},
                "r1 as drafted (Argon)": {"central": r1c, "high": r1h}}
     res = {"t6_price_date": R1.T6_DATE, "judge_reserve_usd": RESERVE, "ratios": {"central": RATIO_CENTRAL, "high": RATIO_HIGH,
            "source": "osf/v49/prereg/cost_carbon_r4_out.txt at v0.49-prereg-r1 (commit 781d72ea); 12 search-off Carbon calls"},
            "search_on_ratio": "unmeasured; Method B carries the S0 ratio to the token part of S1 and keeps the search fee",
-           "search_fee_per_query_usd": SEARCH_FEE, "designs": designs, "blocks_r2": rows, "guard_r2": gd,
+           "search_fee_per_query_usd": SEARCH_FEE, "designs": designs, "blocks_r2": rows, "guard_r2": gd, "blocks_r3": rd, "guard_r3": gd_d,
            "google_cells_argon": gs, "options": results,
            "s1_ratio_sensitivity": {str(k): {"central": v[0], "high": v[1]} for k, v in sens.items()},
            "source_scripts": ["osf/t6_draft/scripts/cost_t6_draft.py", "osf/v45/scripts/reestimate_t4_v0_45.py",

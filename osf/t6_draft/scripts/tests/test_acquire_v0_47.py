@@ -117,13 +117,21 @@ class TestDesign(unittest.TestCase):
     def setUp(self):
         self.specs = AQ.build_specs(AQ.load_probes())
 
-    def test_matrix_1056_and_counts(self):
-        self.assertEqual(len(self.specs), 1056)
-        self.assertEqual(AQ.EXPECTED_TOTAL, 1056)
+    def test_matrix_966_and_counts(self):
+        """r3 (decision R2-D): Google's slot is asked in S0 only, so 876 - 90 + 180 = 966 calls."""
+        self.assertEqual(len(self.specs), 966)
+        self.assertEqual(AQ.EXPECTED_TOTAL, 966)
         by = {m: sum(1 for s in self.specs if s["model"]["model_id"] == m) for m in N3 + ARMS}
-        self.assertEqual(by, {"claude-fable-5-2": 292, "gpt-6-astra": 292, "gemini-4-carbon": 292,
+        self.assertEqual(by, {"claude-fable-5-2": 292, "gpt-6-astra": 292, "gemini-4-carbon": 202,
                               "gpt-6.2-astra": 90, "claude-opus-5-5": 90})
-        self.assertEqual(len([s for s in self.specs if s["model"]["model_id"] in N3]), 876)
+        self.assertEqual(len([s for s in self.specs if s["model"]["model_id"] in N3]), 786)
+        self.assertEqual(AQ.NO_S1, {"gemini-4-carbon"})
+        self.assertEqual([s for s in self.specs if s["model"]["model_id"] == "gemini-4-carbon" and s["condition"] == "S1"], [])
+        self.assertEqual(sum(1 for s in self.specs if s["model"]["model_id"] == "gemini-4-carbon"
+                             and s["condition"] == "S0"), 202)          # Phase B x 3 runs (90) + Phase A (112)
+        for lab in ("5", "6", "7"):
+            self.assertEqual({s["model"]["model_id"] for s in self.specs if AQ.BLOCK_LABELS[s["block"]] == lab},
+                             {"claude-fable-5-2", "gpt-6-astra"})
 
     def test_panel_and_arms_and_modes(self):
         self.assertEqual([m["model_id"] for m in AQ.PANEL], N3)
@@ -157,7 +165,7 @@ class TestDesign(unittest.TestCase):
 
     def test_drop_extra_arm_only(self):
         sp = AQ.build_specs(AQ.load_probes(), drop=["gpt-6.2-astra"])
-        self.assertEqual(len(sp), 966)
+        self.assertEqual(len(sp), 876)
         self.assertNotIn("gpt-6.2-astra", {s["model"]["model_id"] for s in sp})
         with self.assertRaises(SystemExit):
             AQ.build_specs(AQ.load_probes(), drop=["gpt-6-astra"])
@@ -300,20 +308,30 @@ class TestGuards(Base):
         with self.assertRaises(SystemExit):
             AQ.availability_guard(p)
         allm = {m: {"available": True} for m in N3 + ARMS}
-        p.write_text(json.dumps({"models": {**allm, "gemini-4-carbon": {"available": False}}}))
+        v134 = {"tag": "v1.34-prereg-rN", "on_origin": True}      # v1.34 decision D4 (r3)
+        p.write_text(json.dumps({"models": {**allm, "gemini-4-carbon": {"available": False}}, "v1_34_prereg": v134}))
         with self.assertRaises(SystemExit) as cm:
             AQ.availability_guard(p, log=lambda *a: None)
         self.assertIn("gemini-4-carbon", str(cm.exception))
         only_argon = {m: {"available": True} for m in ["claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"] + ARMS}
-        p.write_text(json.dumps({"models": only_argon}))                # Argon marked available does not stand in for Carbon
+        p.write_text(json.dumps({"models": only_argon, "v1_34_prereg": v134}))                # Argon marked available does not stand in for Carbon
         with self.assertRaises(SystemExit):
             AQ.availability_guard(p, log=lambda *a: None)
-        p.write_text(json.dumps({"models": {**allm, "claude-opus-5-5": {"available": False}}}))
+        p.write_text(json.dumps({"models": {**allm, "claude-opus-5-5": {"available": False}}, "v1_34_prereg": v134}))
         logs = []
         self.assertEqual(AQ.availability_guard(p, log=logs.append), ["claude-opus-5-5"])
         self.assertIn("dropped", logs[0])
-        p.write_text(json.dumps({"models": allm}))
+        p.write_text(json.dumps({"models": allm, "v1_34_prereg": v134}))
         self.assertEqual(AQ.availability_guard(p, log=lambda *a: None), [])
+        # v1.34's tag must be recorded as on origin (decision D4): missing, untagged or not on origin refuses
+        for bad in (None, {"tag": "v1.34-prereg-rN"}, {"tag": "v1.34-prereg-rN", "on_origin": False}, {"on_origin": True}):
+            rec = {"models": allm}
+            if bad is not None:
+                rec["v1_34_prereg"] = bad
+            p.write_text(json.dumps(rec))
+            with self.assertRaises(SystemExit) as cm:
+                AQ.availability_guard(p, log=lambda *a: None)
+            self.assertIn("v1.34", str(cm.exception))
 
     def test_collect_refused_by_models_todo_before_any_network(self):
         with mock.patch.object(AQ, "other_collection_guard", return_value=[1]), \
@@ -349,15 +367,16 @@ class TestCollection(Base):
         runners = {"batch": self.runner(lambda s: 0.05), "standard": self.runner(lambda s: 0.05)}
         self.assertEqual(AQ.run_collection(self._specs(), self.ledger(), self.raw, runners, log=lambda *a: None), "done")
         lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
-        self.assertEqual(len(lines), 1056)
+        self.assertEqual(len(lines), 966)
         self.assertEqual(sum(1 for r in lines if r["model_requested"] in ARMS), 180)
+        self.assertEqual([r for r in lines if r["model_requested"] == "gemini-4-carbon" and r["condition"] == "S1"], [])
         self.assertEqual([r["block"] for r in lines], sorted(r["block"] for r in lines))
         self.assertEqual(AQ.run_collection(self._specs(), self.ledger(), self.raw, runners, log=lambda *a: None), "done")
-        self.assertEqual(len(self.raw.read_text().splitlines()), 1056)
+        self.assertEqual(len(self.raw.read_text().splitlines()), 966)
 
     def test_projection_pause_cuts_the_arms_not_a_search_on_run(self):
         """r2 block order: at a projection pause (after search-on run 1) the extra arms have not started."""
-        cost = lambda s: 0.40 if s["condition"] == "S1" else 0.01
+        cost = lambda s: 0.60 if s["condition"] == "S1" else 0.01
         L = self.ledger(pause_at=1000)
         with mock.patch.object(BG, "record_cost", side_effect=lambda r: r.get("cost_usd", 0.0)):
             st = AQ.run_collection(self._specs(), L, self.raw, {"batch": self.runner(cost), "standard": self.runner(cost)},
@@ -367,7 +386,7 @@ class TestCollection(Base):
         lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
         self.assertEqual(sum(1 for r in lines if r["model_requested"] in ARMS), 0)
         self.assertEqual({(r["phase"], r["condition"], r["run"]) for r in lines if r["condition"] == "S1"}, {("B", "S1", 1)})
-        self.assertEqual(sum(1 for r in lines if r["condition"] == "S1"), 90)        # run 1 whole
+        self.assertEqual(sum(1 for r in lines if r["condition"] == "S1"), 60)        # run 1 whole (Fable and GPT-6 Astra)
 
     def test_arms_run_last_and_resume_still_applies_the_projection(self):
         cost = lambda s: 0.01
@@ -384,14 +403,14 @@ class TestCollection(Base):
         for run in (1, 2, 3):
             self.write({"phase": "B", "condition": "S0", "run": run, "model_requested": "claude-fable-5-2"})
         self.write({"phase": "A", "condition": "S0", "run": 1, "model_requested": "gpt-6-astra"})
-        self.write({"phase": "B", "condition": "S1", "run": 1, "model_requested": "gemini-4-carbon"})
+        self.write({"phase": "B", "condition": "S1", "run": 1, "model_requested": "gpt-6-astra"})
         started = AQ.blocks_started(self.raw)
         self.assertEqual(started & set(AQ.BLOCK_KEYS[AQ.BLOCKS.index(("B", "S1", 1)) + 1:]), set())    # nothing later has started
         self.write({"phase": "B", "condition": "S0", "run": 1, "model_requested": "gpt-6.2-astra"})
         self.assertIn(("B", "S0", 1, "X"), AQ.blocks_started(self.raw))
 
     def test_resumed_run_after_block_5_applies_projection_once(self):
-        cost = lambda s: 0.40 if s["condition"] == "S1" else 0.01
+        cost = lambda s: 0.60 if s["condition"] == "S1" else 0.01
         L = self.ledger(pause_at=1000)
         with mock.patch.object(BG, "record_cost", side_effect=lambda r: r.get("cost_usd", 0.0)):
             runners = {"batch": self.runner(cost), "standard": self.runner(cost)}
@@ -416,7 +435,7 @@ class TestCollection(Base):
         runners = {"batch": self.runner(lambda s: 0.01), "standard": self.runner(lambda s: 0.01)}
         AQ.run_collection(self._specs(drop=["claude-opus-5-5"]), self.ledger(), self.raw, runners, log=lambda *a: None)
         lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
-        self.assertEqual(len(lines), 966)
+        self.assertEqual(len(lines), 876)
         self.assertNotIn("claude-opus-5-5", {r["model_requested"] for r in lines})
 
     def test_opus_batch_path_with_fake_client(self):
