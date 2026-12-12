@@ -104,7 +104,7 @@ class TestPanelLogic(unittest.TestCase):
         self.assertEqual(r["labels"], [])
 
     def test_one_slot_replaced_model_changed(self):
-        p6 = {"claude-fable-5-2": "anthropic", "gpt-6-2": "openai"}
+        p6 = {"claude-fable-5-2": "anthropic", "gpt-6-3-astra": "openai"}
         r = SC.panel_logic(list(self.P5), self.P5, list(p6), p6, ("a", "b", "c"))
         self.assertEqual(r["mode"], "provider-slot retest")
         self.assertEqual(r["labels"], [CFG.LABEL_MODEL_CHANGED])
@@ -117,7 +117,7 @@ class TestPanelLogic(unittest.TestCase):
 
     def test_l13_labels_and_gate(self):
         """Pre-registrant's confirmation of 2026-12-12, 11:40 am CT: 'model changed' leaves a PASS a PASS; 'one provider' reads MARGINAL."""
-        p6 = {"claude-fable-5-2": "anthropic", "gpt-6-2": "openai"}
+        p6 = {"claude-fable-5-2": "anthropic", "gpt-6-3-astra": "openai"}
         lab = SC.panel_logic(list(self.P5), self.P5, list(p6), p6, ("a", "b", "c"))["labels"]
         self.assertEqual(SC.gate(C, C, C, C, C, one_provider=CFG.LABEL_ONE_PROVIDER in lab), "PASS")
         p1 = {"claude-fable-5-2": "anthropic"}
