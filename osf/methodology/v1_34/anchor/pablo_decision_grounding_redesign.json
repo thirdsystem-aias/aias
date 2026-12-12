@@ -1,5 +1,8 @@
 {
-  "go": true,
+  "redesign_go": true,
+  "redesign_go_date": "2026-12-10, 12:03 am CT (the decision recorded below as the first entry)",
+  "lock_go": null,
+  "lock_go_note": "to be set with the lock-day go (date, time, the revision and the commit it applies to); null until then",
   "decisions": [
     {
       "date": "2026-12-10",
@@ -18,7 +21,7 @@
     {
       "date": "2026-12-12",
       "time": "8:38 am CT",
-      "decision": "As you suggest, for the build of the scorer (lane W51): (1) if only one provider's model is common to t5 and t6 for HG3, run on that one, label the result, and read a PASS as MARGINAL (r1 section 3.6); (2) if the AIAS 4.0 calibration pre-registration cannot lock by 2027-02-11, it locks after GR is known and says so, and GR stays unchanged (r1 section 6); (3) compute no three-provider S-Cited values at t5, because Google's grounded answers are not analysed (D2).",
+      "decision": "As you suggest, for the build of the scorer: (1) if only one provider's model is common to t5 and t6 for HG3, run on that one, label the result, and read a PASS as MARGINAL (r1 section 3.6); (2) if the AIAS 4.0 calibration pre-registration cannot lock by 2027-02-11, it locks after GR is known and says so, and GR stays unchanged (r1 section 6); (3) compute no three-provider S-Cited values at t5, because Google's grounded answers are not analysed (D2).",
       "rule": "r1 section 3.6 and section 6 (the drafter's proposals, accepted: 'As you suggest'); D2 of 2026-12-12, 8:03 am CT",
       "recorded": "2026-12-12, pre-registration r2 build (before the lock; no t6 answer exists)"
     },
@@ -26,15 +29,29 @@
       "date": "2026-12-12",
       "time": "11:40 am CT",
       "decision": "As suggested, on L11 to L13. (L11) Section 8's power paragraph is restated from the scorer's own statistic, the within-category rank rho_w, re-simulated with the actual scoring functions (n 44 rated, overlap 38, at least 400 worlds per cell); the 0.10 tolerance of section 9.6 is unchanged and the 40-world calibration batch is rerun against the restated section 8. (L12) The held-back RP1 (t5 half) and RP2 tests are turned on as a code check on archived t5 data only; they reproduce v1.22's published three-provider S-Cited and Stage 1 verdicts, and this study reports no statistic from Google's grounded answers (this clarifies decision (3) of 8:38 am). (L13) Sections 3.5 and 3.6 stay as coded: one common model across waves gives the provider-slot retest labelled 'model changed' and a PASS stays a PASS; one usable provider at t6 gives the label 'one provider' and a PASS reads MARGINAL.",
-      "rule": "r2 sections 3.5, 3.6, 8, 9.4 and 9.6 as amended; relayed by the control chat",
+      "rule": "r2 sections 3.5, 3.6, 8, 9.4 and 9.6 as amended",
       "recorded": "2026-12-12, pre-registration r2 amended (before the lock; no t6 answer exists)"
     },
     {
       "date": "2026-12-12",
       "time": "12:02 pm CT",
-      "decision": "As suggested, on L11. The section 9.6 calibration batch runs at 400 worlds per cell, with a fresh seed (134600, world streams SeedSequence(134600, spawn_key=(c, w))) recorded in the config and checked unused in every ref. The tolerance stays 0.10 and the restated section 8 stays as it is. The 40-world result stays on record (file and text), because with 40 worlds per cell the standard error is about 0.07, so a 0.10 tolerance over 8 cells fails by chance about three times in four.",
-      "rule": "r2 section 9.6 as amended; relayed by the control chat",
+      "decision": "As suggested, on L11. The section 9.6 calibration batch runs at 400 worlds per cell, with a fresh seed (134600, world streams SeedSequence(134600, spawn_key=(c, w))) recorded in the config and checked unused in every ref. The tolerance stays 0.10 and the restated section 8 stays as it is. The 40-world result stays on record (file and text), because with 40 worlds per cell the standard error is about 0.07, so a 0.10 tolerance over 8 cells fails by chance about three times in five (0.63).",
+      "rule": "r2 section 9.6 as amended",
       "recorded": "2026-12-12, pre-registration r2 amended (before the lock; no t6 answer exists)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "1:59 pm CT",
+      "decision": "t6's decision R2-D: t6 collects no Google search-on call. In v1.34 the S1 comparators are built from the Anthropic and OpenAI models and labelled 'reduced panel'; the S0 comparators use t6's full panel, Google's search-off answers included. This study parses no Google search-on record.",
+      "rule": "t6's decision record (R2-D); r3 header, sections 0, 2.3, 3.3, 13 and 16",
+      "recorded": "2026-12-12, pre-registration r3 (before the lock; no t6 answer exists)"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "2:01 pm CT",
+      "decision": "'Ok': the independent lock-gate review of r2 is applied with its defaults. B1: P and C* are computed in the scorer from t6's coded tables with v0.42's pi_hat and phi_panel, with a schema guard. B2: resolved by R2-D. B3: the P6 arm is restored as accepted at 8:03 am CT: its answers enter G*_cite for HG1 to HG3b, S-P6arm reads 'without the arm', the arm has its own 100 USD cap and its own pause at 80 USD, runs after t6's window closes and is coded by v0.42's coder before Stage 1; r1 had made the arm descriptive without a recorded decision, and r3 restores it. B4: the lock order of v0.64 section 10, the anchor written after the push. S2 defaults: two models in one slot, the one with at least 81 of its 90 answered calls, else pooled under the slot and labelled 'model changed'; a late Stage 0 runs from the archived data with the locked code, reproduces the L3 file and is labelled 'Stage 0 late'; 'never collected' means no t6 acquisition-locked tag on origin by 2027-03-31 (NOT RUN); a refusal fixed by correcting an input reruns once with a DEVIATIONS entry, and any other refusal reads UNDETERMINED. S5: the calibration batch is a reproducibility check and a 0.10 tolerance over 8 cells at 40 worlds each fails by chance about three times in five (0.63); an independent implementation check is added. S8: seed 134003 stays, with the seed check defined as 'not used as a seed or constant in the code, configuration or seed records of another ref; coincidences in data files are listed'.",
+      "rule": "r3 sections 2.3, 3.2, 3.7, 9.2, 9.6, 9.7, 10, 11, 14 and 18",
+      "recorded": "2026-12-12, pre-registration r3 (before the lock; no t6 answer exists)"
     }
   ],
   "consequence": {

@@ -1,5 +1,5 @@
 """Synthetic check for the v1.34 pre-registration (section 8): joint probability that GR reads PASS.
-Adapted from the independent review's script (lane W49, 2026-12-12); cells set to the unit counts of L3.
+Adapted from the independent review's script (2026-12-12); cells set to the unit counts of L3.
 Bivariate/multivariate normal, Pearson r (as v1.22 section 8; a rank statistic on real ranks differs).
 No program data are read. Seed 134080. HG1: both |r(G,P_S1)|,|r(G,P_S0)| <= 0.30 (FALSIFIED if any >= 0.50);
 HG2: both |r(G,C)| <= 0.30; HG3: r(G5,G6) >= 0.50 (FALSIFIED < 0.30), p<0.05 one-sided is non-binding at
