@@ -43,6 +43,17 @@ def add_arms(wave, arms=(("gpt-6-astra", "gpt-6.2-astra"), ("claude-fable-5-2", 
     return raw2, A, B2
 
 
+def carbonize(wave, served=None):
+    """Google's slot as t6 collects it (r2 section 4.3): every gemini-4-argon line and coded row of the wave becomes
+    gemini-4-carbon (call id, requested and served ID, coded model). `served` overrides the served ID."""
+    old, new = "gemini-4-argon", "gemini-4-carbon"
+    raw, A, B = wave
+    fix = lambda r, key: {**r, key: new, "call_id": r["call_id"].replace(f"|{old}|", f"|{new}|")} if r.get(key) == old else r
+    raw2 = [fix(r, "model_requested") for r in raw]
+    raw2 = [{**r, "served_model": (served or new)} if r["model_requested"] == new and r.get("served_model") else r for r in raw2]
+    return raw2, [fix(r, "model") for r in A], [fix(r, "model") for r in B]
+
+
 def j(x):
     return json.dumps(x, sort_keys=True, default=str)
 
@@ -58,6 +69,9 @@ class Base(unittest.TestCase):
         cls.t6 = add_arms(MS.wave(lambda m, c, r: MS.noisy(b[m], m, c, r, 6), cls.tmp / "t6", "t6", T6_T0))
         shuf = {m: MS.M4.shuffled(b[m], 11) for m in MS.MODELS}
         cls.t6_shuf = add_arms(MS.wave(lambda m, c, r: MS.noisy(shuf[m], m, c, r, 6), cls.tmp / "t6x", "t6", T6_T0))
+        cls.t6c = add_arms(carbonize(MS.wave(lambda m, c, r: MS.noisy(b[m], m, c, r, 6), cls.tmp / "t6c", "t6", T6_T0)))
+        cls.t6c_bad_served = carbonize(MS.wave(lambda m, c, r: MS.noisy(b[m], m, c, r, 6), cls.tmp / "t6cb", "t6", T6_T0),
+                                       served="gemini-4-neon")
         cls.t6_drop1 = MS.wave(lambda m, c, r: MS.noisy(b[m], m, c, r, 6), cls.tmp / "t6d", "t6", T6_T0,
                                fail=lambda s: s["model"] == GEM and s["condition"] == "S0")
         cls.t5_drop2 = MS.wave(lambda m, c, r: MS.noisy(b[m], m, c, r, 5), cls.tmp / "t5d", "t5", T5_T0,
@@ -96,6 +110,101 @@ class TestEquivalenceWithT5Scorer(Base):
                                     "H_Series_Presence": 470047})
         self.assertNotIn(470042, SC.SEEDS.values())
         self.assertEqual((V.STAB_CONF, V.STAB_FALS, V.PHI_CONF, V.PHI_FALS, V.PHI_N), (0.70, 0.50, 0.50, 0.30, 40))
+
+
+class TestCarbonSlot(Base):
+    """r2 section 4.3: Google's slot at t6 is gemini-4-carbon (gemini-4-argon at t4 and t5 is deprecated). Under v0.45
+    section 4.3 rule 3 the replacement enters no t4 -> t6 test."""
+
+    def test_constants(self):
+        self.assertEqual(SC.T6_N3, [FAB, GPT, "gemini-4-carbon"])
+        self.assertEqual(SC.SLOT_REPLACEMENT, {"gemini-4-carbon": "gemini-4-argon"})
+        self.assertEqual(SC.MODELS, [FAB, GPT, GEM])          # v0.42's series panel, imported unchanged
+
+    def test_replacement_enters_no_test_reduced_panel(self):
+        out, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5)
+        v = out["verdicts"]
+        self.assertEqual(v["H_Stab3m_Presence"]["models"], [FAB, GPT])
+        self.assertEqual(v["H_Stab3m_Presence"]["panel"], "reduced panel")
+        self.assertEqual(v["H_Stab3m_Presence"]["verdict"], "CONFIRMED")
+        self.assertEqual(v["H_Stab3m_Search_Presence"]["models"], [FAB, GPT])
+        self.assertEqual(v["H_Stab3m_Consistency"]["verdict"], "UNDETERMINED")          # phi needs all three N3 models
+        self.assertIn("three", v["H_Stab3m_Consistency"]["reason"])
+        self.assertEqual(v["H_Series_Presence"]["models"], [FAB, GPT])
+        for k, h in v.items():
+            self.assertIn("Google's slot changed", h["slot_label"], k)
+        self.assertNotIn("gemini-4-carbon", json.dumps({k: h.get("models") for k, h in v.items()}))
+
+    def test_n3_pair_results_equal_the_run_without_google_at_t6(self):
+        a, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5)
+        b, _ = SC.score(self.t4, self.t6_drop1, CFG, t5=self.t5)       # Argon's S0 failed: the same two-model panel in S0
+        self.assertEqual(a["verdicts"]["H_Stab3m_Presence"]["rho"], b["verdicts"]["H_Stab3m_Presence"]["rho"])
+
+    def test_slot_descriptives(self):
+        out, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5)
+        d = out["descriptives"]
+        car = d["extra_arms"]["gemini-4-carbon"]
+        self.assertEqual((car["answered"], car["expected"], car["role"]), (292, 292, "slot replacement (N3 at t6)"))
+        self.assertEqual(car["served"], ["gemini-4-carbon"])
+        self.assertEqual(sorted(car["continuity_rho_pw"]), ["gemini-4-argon@t4", "gemini-4-argon@t5"])
+        self.assertGreater(car["continuity_rho_pw"]["gemini-4-argon@t4"]["rho"], 0.5)      # same base map, noisy waves
+        self.assertIn("reliability", car)
+        sr = d["slot_reading"]
+        self.assertEqual(sr["label"], "model changed (Google slot)")
+        self.assertEqual((sr["t4_models"], sr["t6_models"]), (SC.MODELS, SC.T6_N3))
+        self.assertEqual(sr["seed"], 470045)
+        self.assertGreater(sr["presence"]["rho"], 0.5)
+        self.assertEqual(sr["presence"]["n"], 112)
+        self.assertIn("rho", sr["consistency"])
+        self.assertNotIn("verdict", sr)
+        self.assertNotIn("verdict", sr["presence"])
+
+    def test_unit_table_carries_t6s_own_panel_columns(self):
+        out, rows = SC.score(self.t4, self.t6c, CFG, t5=self.t5)
+        for col in ("pi_t6_slotpanel_S0", "pi_t6_slotpanel_S1", "phi_t6_slotpanel_S0", "phi_partition_t6_slotpanel_S0"):
+            self.assertIn(col, rows[0], col)
+        self.assertTrue(any(r["phi_partition_t6_slotpanel_S0"] == "defined" for r in rows))
+        d = self.tmp / "slotout"
+        SC.write_outputs(out, rows, d)
+        hdr = next(csv.reader(open(d / "v47_unit_table.csv", newline="")))
+        self.assertIn("pi_t6_slotpanel_S1", hdr)
+        _, rows_plain = SC.score(self.t4, self.t6, CFG, t5=self.t5)
+        self.assertNotIn("pi_t6_slotpanel_S0", rows_plain[0])      # no slot columns when Google's slot is unchanged
+
+    def test_no_slot_reading_when_google_is_unchanged(self):
+        out, _ = SC.score(self.t4, self.t6, CFG, t5=self.t5)
+        self.assertIn("unchanged", out["descriptives"]["slot_reading"]["note"])
+        self.assertNotIn("slot_label", out["verdicts"]["H_Stab3m_Presence"])
+        self.assertNotIn("gemini-4-carbon", out["descriptives"]["extra_arms"] and
+                         [k for k, v in out["descriptives"]["extra_arms"].items() if v.get("answered")])
+
+    def test_mc_complete_on_t6s_own_panel(self):
+        out, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5)
+        mcs = out["manipulation_checks_t6"]
+        mine = mcs["MC_Complete_t6_panel"]
+        self.assertEqual((mine["answered"], mine["expected"], mine["pass"]), (876, 876, True))
+        self.assertEqual(mine["panel"], SC.T6_N3)
+        self.assertFalse(mcs["MC_Complete"]["pass"])             # v0.42's own count names Argon: 584 of 876, by construction
+
+    def test_served_id_must_equal_the_requested_id(self):
+        out, _ = SC.score(self.t4, self.t6c_bad_served, CFG, t5=self.t5)
+        car = out["descriptives"]["extra_arms"]["gemini-4-carbon"]
+        self.assertEqual(car["answered"], 0)                      # served gemini-4-neon for gemini-4-carbon: excluded
+        self.assertGreater(car["served_mismatch"], 0)
+        self.assertFalse(out["manipulation_checks_t6"]["MC_Complete_t6_panel"]["pass"])
+        self.assertTrue(SC.S.served_ok("gemini-4-carbon", "models/gemini-4-carbon"))
+        self.assertTrue(SC.S.served_ok("gemini-4-carbon", "gemini-4-carbon-2027-01-15"))
+        self.assertFalse(SC.S.served_ok("gemini-4-carbon", "gemini-4-argon"))
+
+    def test_availability_names_carbon_not_argon(self):
+        ok = {"models": {m: {"available": True} for m in SC.T6_N3 + SC.EXTRA_ARMS + ["claude-sonnet-5-5"]}}
+        a = SC.availability_check(ok)
+        self.assertTrue(a["pass"])
+        self.assertEqual(a["not_available"], [])
+        argon = {"models": {m: {"available": True} for m in SC.MODELS + SC.EXTRA_ARMS}}
+        b = SC.availability_check(argon)
+        self.assertFalse(b["pass"])
+        self.assertIn("gemini-4-carbon", b["not_available"])
 
 
 class TestT6Scoring(Base):
@@ -204,7 +313,7 @@ class TestT6Scoring(Base):
             SC.score(self.t4, (raw2, A, B), CFG)
 
     def test_availability_and_relabel(self):
-        rec = {"models": {m: {"available": True} for m in SC.MODELS + ["claude-sonnet-5-5"]}}
+        rec = {"models": {m: {"available": True} for m in SC.T6_N3 + ["claude-sonnet-5-5"]}}
         a = SC.availability_check(rec)
         self.assertTrue(a["pass"])
         self.assertEqual(a["extra_arms_dropped"], SC.EXTRA_ARMS)

@@ -1,0 +1,42 @@
+t6 price date 2027-02-12; judge reserve $2.50; Carbon/Argon ratio 1.827 central, 1.895 high (v0.49 r4, search-off only; search-on unmeasured)
+t4 raw re-priced on its own dates: $67.4551 recorded, max line diff 0.00e+00
+
+== reproduction of the r1 estimate (Argon rates, 4x before block 5) and of study v1.34's Carbon figures
+  r1 as drafted (Argon): $77.62 central / $161.45 high (r1 text: $77.62 / $161.45)
+  Method A, ratio on the whole Google line, r1 order: $82.90 / $170.16 (study v1.34 section 11: $82.91 / $170.15)
+
+== r2 estimate: Method B (token part x ratio, search fee unchanged), block 4x last; cumulative incl. reserve
+  1 B-S0 run 1             90  $  3.45 / $  7.57   cum $  5.95 / $ 10.07   (Google $1.40 / $2.27)
+  2 B-S0 run 2             90  $  3.42 / $  7.57   cum $  9.37 / $ 17.64   (Google $1.44 / $2.27)
+  3 B-S0 run 3             90  $  3.53 / $  7.57   cum $ 12.91 / $ 25.21   (Google $1.45 / $2.27)
+  4 A-S0 run 1            336  $  8.51 / $ 10.80   cum $ 21.42 / $ 36.02   (Google $1.72 / $2.18)
+  5 B-S1 run 1             90  $ 18.17 / $ 41.33   cum $ 39.58 / $ 77.34   (Google $1.80 / $2.89)
+  6 B-S1 run 2             90  $ 18.75 / $ 41.32   cum $ 58.33 / $118.66   (Google $1.72 / $2.88)
+  7 B-S1 run 3             90  $ 19.43 / $ 41.37   cum $ 77.76 / $160.03   (Google $1.71 / $2.94)
+  4x extra arms B-S0 x3   180  $  4.73 / $  9.40   cum $ 82.49 / $169.43   (Google $0.00 / $0.00)
+  central: total $82.49; $80 pause in block 4x extra arms B-S0 x3; $100 reached in block None; after block 5 $39.58, projected $75.92 -> no pause
+  high: total $169.43; $80 pause in block 6 B-S1 run 2; $100 reached in block 6 B-S1 run 2; after block 5 $77.34, projected $159.99 -> PAUSE
+  Method A, block 4x last: $82.90 / $170.16 (same total as r1 order; only the order differs)
+
+== Google line at Argon rates (r1): S0 $3.29, S1 $3.09 (of which search fees $0.50, 36 grounding queries at $0.014); total $6.39
+  1 B-S0 run 1    30 calls  Argon $0.77 / $1.20  searches 0  thinking tokens 0
+  2 B-S0 run 2    30 calls  Argon $0.79 / $1.20  searches 0  thinking tokens 0
+  3 B-S0 run 3    30 calls  Argon $0.79 / $1.20  searches 0  thinking tokens 0
+  4 A-S0 run 1   112 calls  Argon $0.94 / $1.15  searches 0  thinking tokens 0
+  5 B-S1 run 1    30 calls  Argon $1.07 / $1.66  searches 13  thinking tokens 290
+  6 B-S1 run 2    30 calls  Argon $1.03 / $1.66  searches 13  thinking tokens 95
+  7 B-S1 run 3    30 calls  Argon $1.00 / $1.66  searches 10  thinking tokens 91
+  Carbon, Method B: $11.25 / $17.70
+
+== search-on ratio sensitivity (Method B; S0 ratio held at the measured value)
+  S1 token ratio = 1.0 x measured: $82.49 / $169.43; $80 pause in 4x extra arms B-S0 x3 (central)
+  S1 token ratio = 1.5 x measured: $84.85 / $173.38; $80 pause in 7 B-S1 run 3 (central)
+  S1 token ratio = 2.0 x measured: $87.21 / $177.33; $80 pause in 7 B-S1 run 3 (central)
+
+== options (Method B, block 4x last; central / high incl. reserve; first block reaching $80 at central)
+  R2-A keep the design (pause $80, cap $100); block 4x last               1056 calls  $  82.49 / $ 169.43   pause: 4x extra arms B-S0 x3 (central), 6 B-S1 run 2 (high); $100 at high in 6 B-S1 run 2
+  R2-B drop GPT-6.2 Astra's arm (keep Claude Opus 5.5's)                   966 calls  $  79.45 / $ 162.27   pause: None (central), 6 B-S1 run 2 (high); $100 at high in 6 B-S1 run 2
+  R2-C drop both extra arms (t5's design on the t6 panel)                  876 calls  $  77.76 / $ 160.03   pause: None (central), 6 B-S1 run 2 (high); $100 at high in 6 B-S1 run 2
+  R2-D drop Google's search-on calls (blocks 5-7, 90 Carbon calls)         966 calls  $  77.25 / $ 160.73   pause: None (central), 6 B-S1 run 2 (high); $100 at high in 6 B-S1 run 2
+  R2-E R2-C and R2-D together                                              786 calls  $  72.53 / $ 151.32   pause: None (central), 6 B-S1 run 2 (high); $100 at high in 6 B-S1 run 2
+  saved by dropping Google's search-on calls: $5.23 central / $8.71 high

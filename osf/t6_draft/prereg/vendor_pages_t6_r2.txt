@@ -1,0 +1,56 @@
+t6 pre-registration r2 (provisional v0.47): Google pages read for Gemini 4 Carbon, Argon's deprecation and Carbon's price.
+Read 2026-12-12 at about 19:22 UTC (1:22 pm US Central) by lane W52 with curl (HTTP GET, public pages, no sign-in, no API key,
+no model call). The raw page copies stay in a private folder and are not redistributed; each line gives the URL, the HTTP
+status, the byte count, the SHA-256 of the bytes received and the clauses relied on. The Google Terms for the Gemini API
+were not re-read here; study v1.34 section 3.3 carries the reading of the grounding terms.
+
+1. https://aistudio.google.com/docs/deprecations
+   HTTP 200, 61,385 bytes, SHA-256 9648da1ab7f5ed2c772de75f6afe31ea54746d030f78e9025d0926e323f26988
+   Table "Gemini 4 models": `gemini-4-argon` | release October 13, 2026 | shutdown December 15, 2026 | recommended replacement
+   `gemini-4-carbon` ("`gemini-4-argon` is deprecated. Effective December 15, 2026, API requests will automatically route to
+   `gemini-4-carbon`. Consider `gemini-4-neon` for faster responses."). Same table: `gemini-4-carbon` | November 10, 2026 | "No
+   shutdown date announced". Callout above the table: "`gemini-4-argon` is deprecated. Effective December 15, 2026, it will no
+   longer be available to select in Google AI Studio. API requests to `gemini-4-argon` will automatically route to
+   `gemini-4-carbon` at Gemini 4 Carbon rates."
+
+2. https://aistudio.google.com/docs/changelog
+   HTTP 200, 127,718 bytes, SHA-256 b4131b2843005f103b0504cff3798a57a72089f053efe5ade384adb607d4890f
+   November 10, 2026: "Gemini 4 Carbon (`gemini-4-carbon`) generally available (GA)". December 1, 2026: "Gemini 4 Argon
+   deprecation ... Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio. All API
+   requests to `gemini-4-argon` will automatically route to `gemini-4-carbon` at Gemini 4 Carbon rates ... Both models share the
+   same API schema and rate limits ... Standard, Batch, Flex, and Priority rates also match ($4.00 per 1M input tokens and $20.00
+   per 1M output tokens on Standard). `gemini-4-carbon` can spend more thinking tokens on complex tasks ...". December 1, 2026:
+   the introductory pricing period of Carbon and Argon "ended on November 30, 2026"; Standard paid-tier rates "$4.00 per 1M input
+   tokens, $20.00 per 1M output tokens (including thinking tokens)".
+
+3. https://aistudio.google.com/docs/models/gemini-4-carbon
+   HTTP 200, 49,089 bytes, SHA-256 b1c9dca86fcbfa941f6bba5256df34bb380c0dd177300e4b2cdcf0aa4c19d7f8
+   Versions: "Stable: `gemini-4-carbon`"; latest update "November 2026"; "Grounding with Google Search" supported; "Batch API"
+   supported; "most capable reasoning model".
+
+4. https://aistudio.google.com/docs/models/gemini-4-argon
+   HTTP 200, 50,589 bytes, SHA-256 a5a6e389f43b62a7aaf85fcab4b9db744b87020347723a202ec1a90d84f4cc56
+   "Gemini 4 Argon (`gemini-4-argon`) is a deprecated Gemini 4 frontier reasoning model. Starting December 15, 2026, API requests
+   automatically route to Gemini 4 Carbon."
+
+5. https://aistudio.google.com/docs/pricing
+   HTTP 200, 159,279 bytes, SHA-256 5db04a6dad33e889a5dcf1a554a95abe68a0a628a18cd928d6d83d564ba5af47
+   Section "Gemini 4 Carbon", Standard, paid tier, per 1M tokens: input $4.00, output (including thinking tokens) $20.00, cached
+   input $0.20 (implicit caching only); "Grounding with Google Search": 5,000 free search requests per month (shared across all
+   Gemini 3 and newer models), then $14 per 1,000 requests, subject to a daily cap of 1,500 requests per day; "A customer-submitted
+   request to Gemini may result in one or more queries to Google Search. You will be charged for each individual search query
+   performed." Batch tab: input $2.00, output $10.00, no grounding row. Note: "Every token the model processes is counted and
+   billed, including thinking tokens and internal tool system instructions and function declarations when using grounding."
+
+6. https://aistudio.google.com/docs/whats-new-gemini-4-carbon
+   HTTP 200, 65,818 bytes, SHA-256 4add364bb06a4448ce2d7462f147af0eff539eae7bc1d9b4aadb55a6bb17338a
+   Section "Migrate from Gemini 4 Argon": "Gemini 4 Argon (`gemini-4-argon`) is deprecated. Effective December 15, 2026, all API
+   requests to `gemini-4-argon` will automatically route to `gemini-4-carbon`. Standard, Batch, Flex, and Priority rates match.
+   Upgrading requires no request schema changes."
+
+Earlier reads that this record supersedes for Google's slot: t6 r1 section 4.3 (2026-11-30) read ai.google.dev pages whose newest
+changelog entry was October 30, 2026, and a Google Cloud page for Carbon ("available to verified enterprise customers in select
+regions"). The Gemini API's own changelog carries the November 10, 2026 general-availability entry. v1.28's availability record
+(2026-12-06 06:07:43 UTC) quotes the same deprecation row and routing text from the same host.
+Direct requests: v0.49's pre-lock length check (2026-12-08, 12 Carbon calls, `osf/v49/prereg/length_check/`, tag
+`v0.49-prereg-r1`) recorded `served_model` "gemini-4-carbon" for every call requested as `gemini-4-carbon`.

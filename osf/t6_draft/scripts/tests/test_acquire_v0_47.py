@@ -26,7 +26,7 @@ import _fork_v0_47 as F             # noqa: E402
 ROOT = HERE.parents[3]
 T5_LOCKED = "f827d9d7eff6f756c3a10bfae886d9d624d2f958"      # tag v0.45-prereg-r1
 PROBES_SHA = "7aa246ee1b28a9bf4f55b8a5c124f099a75bb4ca029c0e42bf2ba1459c6323aa"
-N3 = ["claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"]
+N3 = ["claude-fable-5-2", "gpt-6-astra", "gemini-4-carbon"]    # r2: Google's slot (gemini-4-argon is deprecated)
 ARMS = ["gpt-6.2-astra", "claude-opus-5-5"]
 OPUS = AQ.EXTRA_ARMS[1]
 
@@ -121,31 +121,35 @@ class TestDesign(unittest.TestCase):
         self.assertEqual(len(self.specs), 1056)
         self.assertEqual(AQ.EXPECTED_TOTAL, 1056)
         by = {m: sum(1 for s in self.specs if s["model"]["model_id"] == m) for m in N3 + ARMS}
-        self.assertEqual(by, {"claude-fable-5-2": 292, "gpt-6-astra": 292, "gemini-4-argon": 292,
+        self.assertEqual(by, {"claude-fable-5-2": 292, "gpt-6-astra": 292, "gemini-4-carbon": 292,
                               "gpt-6.2-astra": 90, "claude-opus-5-5": 90})
         self.assertEqual(len([s for s in self.specs if s["model"]["model_id"] in N3]), 876)
 
     def test_panel_and_arms_and_modes(self):
         self.assertEqual([m["model_id"] for m in AQ.PANEL], N3)
         self.assertEqual([m["mode"] for m in AQ.PANEL], ["batch", "standard", "standard"])
+        self.assertEqual([m["provider"] for m in AQ.PANEL], ["anthropic", "openai", "google"])
+        self.assertNotIn("gemini-4-argon", [m["model_id"] for m in AQ.ALL_MODELS])        # deprecated, routes to Carbon
         self.assertEqual([(m["model_id"], m["provider"], m["mode"]) for m in AQ.EXTRA_ARMS],
                          [("gpt-6.2-astra", "openai", "standard"), ("claude-opus-5-5", "anthropic", "batch")])
 
     def test_block_order_and_4x_scope(self):
         blocks = [s["block"] for s in self.specs]
         self.assertEqual(blocks, sorted(blocks))
-        self.assertEqual(AQ.BLOCK_LABELS, ["1", "2", "3", "4", "4x-1", "4x-2", "4x-3", "5", "6", "7"])
+        self.assertEqual(AQ.BLOCK_LABELS, ["1", "2", "3", "4", "5", "6", "7", "4x-1", "4x-2", "4x-3"])
         arms = [s for s in self.specs if s["model"]["model_id"] in ARMS]
         self.assertEqual({(s["phase"], s["condition"]) for s in arms}, {("B", "S0")})
         self.assertEqual({AQ.BLOCK_LABELS[s["block"]] for s in arms}, {"4x-1", "4x-2", "4x-3"})
         self.assertEqual(sorted({s["run"] for s in arms}), [1, 2, 3])
         n3_in_4x = [s for s in self.specs if AQ.BLOCK_PANEL[s["block"]] == "X" and s["model"]["model_id"] in N3]
         self.assertEqual(n3_in_4x, [])
-        # 4x comes after the brand block and before every search-on block (section 4.2)
-        last_a = max(i for i, s in enumerate(self.specs) if s["phase"] == "A")
-        first_s1 = min(i for i, s in enumerate(self.specs) if s["condition"] == "S1")
+        # r2 (study v1.34's D6): 4x comes after every search-on block, so a budget stop cannot cut a search-on run
+        last_s1 = max(i for i, s in enumerate(self.specs) if s["condition"] == "S1")
         idx = [i for i, s in enumerate(self.specs) if s["model"]["model_id"] in ARMS]
-        self.assertTrue(last_a < min(idx) and max(idx) < first_s1)
+        self.assertTrue(last_s1 < min(idx))
+        self.assertEqual(len(idx), 180)
+        self.assertEqual(AQ.BLOCK_KEYS[-3:], [("B", "S0", 1, "X"), ("B", "S0", 2, "X"), ("B", "S0", 3, "X")])
+        self.assertEqual(len(set(AQ.BLOCK_KEYS)), len(AQ.BLOCK_KEYS))          # every block has its own key
         n3_blocks = [b for b, p in zip(AQ.BLOCKS, AQ.BLOCK_PANEL) if p == "N3"]
         self.assertEqual(n3_blocks, [("B", "S0", 1), ("B", "S0", 2), ("B", "S0", 3), ("A", "S0", 1),
                                      ("B", "S1", 1), ("B", "S1", 2), ("B", "S1", 3)])      # = t5's BLOCKS
@@ -178,7 +182,7 @@ class TestDesign(unittest.TestCase):
 
     def test_models_todo_present(self):
         self.assertFalse(AQ.MODELS_REVERIFIED)
-        self.assertEqual(AQ.MODELS_VERIFIED_ON, "2026-11-30")
+        self.assertEqual(AQ.MODELS_VERIFIED_ON, {"gemini-4-carbon": "2026-12-12", "others": "2026-11-30"})
         self.assertIn("re-verify from vendor docs at pre-registration", AQ.MODELS_TODO)
         self.assertIn("MODELS TODO", (HERE.parent / "acquire_v0_47.py").read_text())
 
@@ -219,7 +223,7 @@ class TestFork(unittest.TestCase):
                      "send_call", "anthropic_params", "parse_anthropic_blocks", "_record", "_batch_message_out",
                      "_anthropic_billed_searches", "run_sync", "_finish_batch", "recover_batches", "collection_deadline",
                      "past_deadline", "other_collection_guard", "prereg_guard", "done_ids", "block_cost",
-                     "blocks_started", "make_writer", "_searches_in", "open_batches", "written_batch_requests",
+                     "make_writer", "_searches_in", "open_batches", "written_batch_requests",
                      "load_probes", "call_id", "_invoke", "require_keys", "confirm_no_sampling_params"):
             self.assertEqual(fn_src(self.mine, name), fn_src(self.v45, name), name)
         self.assertEqual(AQ.S1_ANTHROPIC, {"type": "web_search_20250305", "name": "web_search", "max_uses": 5,
@@ -232,6 +236,7 @@ class TestFork(unittest.TestCase):
         self.assertEqual(fn_src(self.mine, "window_open_guard").replace("t6 window", "t5 window"),
                          fn_src(self.v45, "window_open_guard"))
         rc = (fn_src(self.mine, "run_collection").replace("for m in ALL_MODELS]", "for m in PANEL]")
+              .replace("set(BLOCK_KEYS[bi + 1:])", "set(BLOCKS[bi + 1:])")
               .replace("{BLOCK_LABELS[bi]} {block} {BLOCK_PANEL[bi]}:", "{bi + 1} {block}:")
               .replace("{BLOCK_LABELS[bi]}", "{bi + 1}"))
         self.assertEqual(rc, fn_src(self.v45, "run_collection"))
@@ -262,6 +267,8 @@ class TestBudget(Base):
         self.assertEqual(BG.prices("claude-fable-5-2", "batch", when), (4.0, 20.0))
         self.assertEqual(BG.prices("gpt-6-astra", "standard", when), (10.0, 50.0))
         self.assertEqual(BG.prices("gemini-4-argon", "standard", when), (4.0, 20.0))
+        self.assertEqual(BG.prices("gemini-4-carbon", "standard", when), (4.0, 20.0))     # Google's pricing page, 2026-12-12
+        self.assertEqual(BG.PROVIDER["gemini-4-carbon"], "google")
         self.assertEqual((BG.PAUSE_AT_USD, BG.BUDGET_CAP_USD, BG.JUDGE_RESERVE_USD), (80.0, 100.0, 2.50))
 
     def test_gpt62_costed_here_but_free_under_t5_table(self):
@@ -293,10 +300,14 @@ class TestGuards(Base):
         with self.assertRaises(SystemExit):
             AQ.availability_guard(p)
         allm = {m: {"available": True} for m in N3 + ARMS}
-        p.write_text(json.dumps({"models": {**allm, "gemini-4-argon": {"available": False}}}))
+        p.write_text(json.dumps({"models": {**allm, "gemini-4-carbon": {"available": False}}}))
         with self.assertRaises(SystemExit) as cm:
             AQ.availability_guard(p, log=lambda *a: None)
-        self.assertIn("gemini-4-argon", str(cm.exception))
+        self.assertIn("gemini-4-carbon", str(cm.exception))
+        only_argon = {m: {"available": True} for m in ["claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"] + ARMS}
+        p.write_text(json.dumps({"models": only_argon}))                # Argon marked available does not stand in for Carbon
+        with self.assertRaises(SystemExit):
+            AQ.availability_guard(p, log=lambda *a: None)
         p.write_text(json.dumps({"models": {**allm, "claude-opus-5-5": {"available": False}}}))
         logs = []
         self.assertEqual(AQ.availability_guard(p, log=logs.append), ["claude-opus-5-5"])
@@ -344,7 +355,8 @@ class TestCollection(Base):
         self.assertEqual(AQ.run_collection(self._specs(), self.ledger(), self.raw, runners, log=lambda *a: None), "done")
         self.assertEqual(len(self.raw.read_text().splitlines()), 1056)
 
-    def test_arms_collected_before_the_projection_pause(self):
+    def test_projection_pause_cuts_the_arms_not_a_search_on_run(self):
+        """r2 block order: at a projection pause (after search-on run 1) the extra arms have not started."""
         cost = lambda s: 0.40 if s["condition"] == "S1" else 0.01
         L = self.ledger(pause_at=1000)
         with mock.patch.object(BG, "record_cost", side_effect=lambda r: r.get("cost_usd", 0.0)):
@@ -353,8 +365,42 @@ class TestCollection(Base):
         self.assertEqual(st, "pause")
         self.assertIn("projection", L.halt_reason)
         lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
-        self.assertEqual(sum(1 for r in lines if r["model_requested"] in ARMS), 180)
-        self.assertNotIn(("B", "S1", 2), {(r["phase"], r["condition"], r["run"]) for r in lines})
+        self.assertEqual(sum(1 for r in lines if r["model_requested"] in ARMS), 0)
+        self.assertEqual({(r["phase"], r["condition"], r["run"]) for r in lines if r["condition"] == "S1"}, {("B", "S1", 1)})
+        self.assertEqual(sum(1 for r in lines if r["condition"] == "S1"), 90)        # run 1 whole
+
+    def test_arms_run_last_and_resume_still_applies_the_projection(self):
+        cost = lambda s: 0.01
+        L = self.ledger(pause_at=1000)
+        runners = {"batch": self.runner(cost), "standard": self.runner(cost)}
+        with mock.patch.object(BG, "record_cost", side_effect=lambda r: r.get("cost_usd", 0.0)):
+            self.assertEqual(AQ.run_collection(self._specs(), L, self.raw, runners, log=lambda *a: None), "done")
+        lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
+        self.assertEqual([r["model_requested"] in ARMS for r in lines], sorted(r["model_requested"] in ARMS for r in lines))
+
+    def test_blocks_started_keeps_block_4x_apart_from_blocks_1_to_3(self):
+        """The t5 identity (phase, condition, run) would make a resumed run see 4x's keys in blocks 1-3's lines and skip
+        the projection rule; the panel tag fixes that."""
+        for run in (1, 2, 3):
+            self.write({"phase": "B", "condition": "S0", "run": run, "model_requested": "claude-fable-5-2"})
+        self.write({"phase": "A", "condition": "S0", "run": 1, "model_requested": "gpt-6-astra"})
+        self.write({"phase": "B", "condition": "S1", "run": 1, "model_requested": "gemini-4-carbon"})
+        started = AQ.blocks_started(self.raw)
+        self.assertEqual(started & set(AQ.BLOCK_KEYS[AQ.BLOCKS.index(("B", "S1", 1)) + 1:]), set())    # nothing later has started
+        self.write({"phase": "B", "condition": "S0", "run": 1, "model_requested": "gpt-6.2-astra"})
+        self.assertIn(("B", "S0", 1, "X"), AQ.blocks_started(self.raw))
+
+    def test_resumed_run_after_block_5_applies_projection_once(self):
+        cost = lambda s: 0.40 if s["condition"] == "S1" else 0.01
+        L = self.ledger(pause_at=1000)
+        with mock.patch.object(BG, "record_cost", side_effect=lambda r: r.get("cost_usd", 0.0)):
+            runners = {"batch": self.runner(cost), "standard": self.runner(cost)}
+            self.assertEqual(AQ.run_collection(self._specs(), L, self.raw, runners, log=lambda *a: None), "pause")
+            L2 = self.ledger(pause_at=1000)                                   # a new invocation, nothing approved
+            self.assertEqual(AQ.run_collection(self._specs(), L2, self.raw, runners, log=lambda *a: None), "pause")
+            L3 = self.ledger(pause_at=1000)
+            L3.approve("projection", "test")
+            self.assertIn(AQ.run_collection(self._specs(), L3, self.raw, runners, log=lambda *a: None), ("done", "stop"))
 
     def test_hard_stop_never_exceeded(self):
         cost = lambda s: 0.30
