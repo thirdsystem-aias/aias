@@ -8,7 +8,7 @@ author: >-
   \textit{Third System™ (research entity; data archive and methodology venue)} \\[0.4em]
   Correspondence: \texttt{pablou@pablou.com} · \texttt{pablou.com} \\
   ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}
-date: "May 2026 (revised 3 December 2026)"
+date: "May 2026 (revised 14 December 2026)"
 mainfont: Carlito
 fontsize: 11pt
 linkcolor: black
@@ -72,13 +72,13 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\par
 
 \vfill
 
-{\fontsize{11}{14}\selectfont May 2026 (revised 3 December 2026)}
+{\fontsize{11}{14}\selectfont May 2026 (revised 14 December 2026)}
 
 \vspace{0.8cm}
 
 \begin{minipage}{0.86\textwidth}
 \small\setlength{\parskip}{4pt}
-\textbf{Revision note (3 December 2026).} This version differs from the May 2026 version as follows. The Phase B mention counts in Sections 3.2 and 3.4 are corrected to the locked data file that the scoring script and the figures use (\texttt{phase\_b\_results.csv}, commit c56ea8b): 166 mentions in total, not 165, and eight of the sixteen per-brand category-anchored counts. Four Phase B prompts in Section 2.4 are now given as they were sent. No verdict, case table or figure changes. The Declaration of interest carries a correction dated November 10, 2026, a statement on the use of AI tools is added, and Section 5, Entry 1 now describes the Harman acquisition in the words of Section 2.2. Sections 2.2, 5 and 6 describe the AKG to Denon substitution as it was understood in May 2026. Added limitation: a dated note of 13 November 2026 (OSF \texttt{ec6wh/v19/LIMITATION\_NOTE\_2026-11-13.md}) records that one of the six models, Gemini 2.5 Flash, often reached its answer-length limit before naming any brand. In headphones none of its answers to the open buying questions named a brand, in this study or in the two later rounds (v0.34, v0.41), so its zeros here come from cut-off answers, not from leaving brands out. The published results are unchanged.
+\textbf{Revision note (14 December 2026).} This version differs from the May 2026 version as follows. The Phase B mention counts in Sections 3.2 and 3.4 are corrected to the locked data file that the scoring script and the figures use (\texttt{phase\_b\_results.csv}, commit c56ea8b): 166 mentions in total, not 165, and eight of the sixteen per-brand category-anchored counts. Four Phase B prompts in Section 2.4 are now given as they were sent. No verdict, case table or figure changes. The Declaration of interest carries a correction dated November 10, 2026, a statement on the use of AI tools is added, and Section 5, Entry 1 now describes the Harman acquisition in the words of Section 2.2. Sections 2.2, 5 and 6 describe the AKG to Denon substitution as it was understood in May 2026. Added limitation: a dated note of 13 November 2026 (OSF \texttt{ec6wh/v19/LIMITATION\_NOTE\_2026-11-13.md}) records that one of the six models, Gemini 2.5 Flash, often reached its answer-length limit before naming any brand. In headphones none of its answers to the open buying questions named a brand, in this study or in the two later rounds (v0.34, v0.41), so its zeros here come from cut-off answers, not from leaving brands out. The published results are unchanged. The two references to the author's employer in Sections 2.2 and 5 now point to the Declarations; this is a wording change only and no number changes.
 \end{minipage}
 
 \vspace{0.3cm}
@@ -128,7 +128,7 @@ If H_C3 holds and the substrate is adequate, both cells should exhibit Phase A m
 
 ## 2.2 Brand registry and reference panel
 
-The locked registry holds 16 brands (8 per cell, n = 16; C1 floor n $\geq$ 12). The original draft included AKG in Cell A; AKG was substituted with Denon in the locked registry to avoid potential brand-confounding given the author's Samsung Electronics America employment (Samsung acquired AKG's parent Harman International in 2017). The substitution was made before pre-registration lock and is documented in the panel registry at `osf/v19/panel_registry_v0_19.csv`.
+The locked registry holds 16 brands (8 per cell, n = 16; C1 floor n $\geq$ 12). The original draft included AKG in Cell A; AKG was substituted with Denon in the locked registry to avoid potential brand-confounding because AKG's parent company, Harman International, has been part of the author's employer's group since 2017 (see Declarations). The substitution was made before pre-registration lock and is documented in the panel registry at `osf/v19/panel_registry_v0_19.csv`.
 
 **Cell A_Heritage:** Sennheiser, Beyerdynamic, Denon, Grado, Sony, Audio-Technica, Stax, Koss.
 
@@ -302,7 +302,7 @@ Four limits qualify the v0.19 verdicts:
 
 The DEVIATIONS protocol carries forward from v0.16 / v0.17 / v0.18. v0.19 introduces a new Rule 4 (within-cell C2 variance failure routes H_C3 to UNDETERMINED) as part of the pre-registration, locked ex-ante at commit `2cbd36c`. No DEVIATIONS entries were opened during Phase A or Phase B acquisition.
 
-**Entry 1 (panel composition, pre-acquisition; pre-registered).** The original substrate draft included AKG in Cell A_Heritage as a long-canonical audiophile anchor. AKG was substituted with Denon in the locked registry to avoid potential brand-confounding given the author's Samsung Electronics America employment (Samsung acquired AKG's parent Harman International in 2017). The substitution preserves Cell A_Heritage's eight-brand composition and the cell's substantive Heritage classification (Denon's audiophile-headphone product line predates the 2008 threshold). The substitution was made before pre-registration lock and is documented in the panel registry at `osf/v19/panel_registry_v0_19.csv`. The substitution is recorded here for completeness of the DEVIATIONS trail; it did not require Rule invocation because it occurred prior to lock.
+**Entry 1 (panel composition, pre-acquisition; pre-registered).** The original substrate draft included AKG in Cell A_Heritage as a long-canonical audiophile anchor. AKG was substituted with Denon in the locked registry to avoid potential brand-confounding because AKG's parent company, Harman International, has been part of the author's employer's group since 2017 (see Declarations). The substitution preserves Cell A_Heritage's eight-brand composition and the cell's substantive Heritage classification (Denon's audiophile-headphone product line predates the 2008 threshold). The substitution was made before pre-registration lock and is documented in the panel registry at `osf/v19/panel_registry_v0_19.csv`. The substitution is recorded here for completeness of the DEVIATIONS trail; it did not require Rule invocation because it occurred prior to lock.
 
 **Rule 4 invocation (in scope, post-Phase-A scoring).** Phase A scoring confirmed Cell A_Heritage modal share = 0.500 (boundary failure) and Cell B_Boutique modal share = 0.875 (saturated failure). Per Rule 4, H_C3 routes to UNDETERMINED without computing per-cell $\rho$. The substrate's substantive failure to expose C3 is preserved as a methodological finding; panel is not substituted. The Cell A_Heritage boundary case is documented for AIAS™ 1.0 C2 operationalization refinement (§4.1). Full entry deposited at `osf/v19/DEVIATIONS.md`. Lock state: pre-reg tag `v0.19-prereg-r1` unchanged.
 
