@@ -10,7 +10,312 @@
   "prereg": "4811bfa1acce638cd61f5aa92e2efe72dee71a7b806e95ba0106a60386cf7b69",
   "check": "7f7099d2eadc0267e123ee6d849897e2e8625f5ea0d5a30e21ac4f5ea39b3fe7",
   "anchor": "ba03c229cb10b43d0a3bdac03a441e855cf70b411b6cb71815d1042474446193",
-  "manifest": "dba78a025e85cd4f9ffdd57f1c30d2303826303a1a8f465057375e71df54f223"
+  "manifest": "dba78a025e85cd4f9ffdd57f1c30d2303826303a1a8f465057375e71df54f223",
+  "entry3": "8198d8761c05d629979965d80b4f3d48f9908031cd3d9bfd98de9513978064f6"
+ },
+ "entry3": {
+  "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+  "sha256": "8198d8761c05d629979965d80b4f3d48f9908031cd3d9bfd98de9513978064f6",
+  "origin": "branch il-coverage-followup-prereg, commit d76496b2 (byte-identical copy)",
+  "rows": [
+   {
+    "set": "new",
+    "variant": "S-COI",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 81,
+    "rho_w": -0.15296210437024718,
+    "p": 0.24287571242875713,
+    "word": "MARGINAL",
+    "source": "rows/0/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-Floor6",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 104,
+    "rho_w": -0.2643939594404477,
+    "p": 0.014598540145985401,
+    "word": "MARGINAL",
+    "source": "rows/1/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-Cov-ties",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 91,
+    "rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL",
+    "source": "rows/2/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-LOCO-INS",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 81,
+    "rho_w": -0.2547538875750199,
+    "p": 0.0365963403659634,
+    "word": "MARGINAL",
+    "source": "rows/3/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-LOCO-HOT",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 81,
+    "rho_w": -0.2679980641958144,
+    "p": 0.029597040295970403,
+    "word": "MARGINAL",
+    "source": "rows/4/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-LOCO-GRO",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 85,
+    "rho_w": -0.2762492110317719,
+    "p": 0.0184981501849815,
+    "word": "MARGINAL",
+    "source": "rows/5/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-LOCO-QSR",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 77,
+    "rho_w": -0.20336274189054546,
+    "p": 0.1146885311468853,
+    "word": "MARGINAL",
+    "source": "rows/6/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-LOCO-APR",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 77,
+    "rho_w": -0.3017628465602199,
+    "p": 0.016998300169983,
+    "word": "CONFIRMED_REVERSED",
+    "source": "rows/7/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-LOCO-PHA",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 80,
+    "rho_w": -0.2454265973234578,
+    "p": 0.0463953604639536,
+    "word": "MARGINAL",
+    "source": "rows/8/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-LOCO-CVF",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 80,
+    "rho_w": -0.2802064386696604,
+    "p": 0.022897710228977103,
+    "word": "MARGINAL",
+    "source": "rows/9/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-LOCO-FAS",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 76,
+    "rho_w": -0.44178154070651227,
+    "p": 9.999000099990002e-05,
+    "word": "CONFIRMED_REVERSED",
+    "source": "rows/10/corrected"
+   },
+   {
+    "set": "new",
+    "variant": "S-Alias",
+    "in_verdict_file": false,
+    "locked_word": null,
+    "n": 91,
+    "rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL",
+    "source": "rows/11/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-COI",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 104,
+    "rho_w": -0.13326983618084542,
+    "p": 0.252974702529747,
+    "word": "FALSIFIED",
+    "source": "rows/12/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-Floor6",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 139,
+    "rho_w": -0.1894182934777506,
+    "p": 0.04559544045595441,
+    "word": "MARGINAL",
+    "source": "rows/13/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-INS",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 107,
+    "rho_w": -0.2085752101527371,
+    "p": 0.0580941905809419,
+    "word": "MARGINAL",
+    "source": "rows/14/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-HOT",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 107,
+    "rho_w": -0.219697825428677,
+    "p": 0.044495550444955505,
+    "word": "MARGINAL",
+    "source": "rows/15/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-GRO",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 111,
+    "rho_w": -0.22904921483468021,
+    "p": 0.029197080291970802,
+    "word": "MARGINAL",
+    "source": "rows/16/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-QSR",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 103,
+    "rho_w": -0.16050575876871054,
+    "p": 0.1616838316168383,
+    "word": "MARGINAL",
+    "source": "rows/17/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-APR",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 103,
+    "rho_w": -0.24104602056058708,
+    "p": 0.032596740325967405,
+    "word": "MARGINAL",
+    "source": "rows/18/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-PHA",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 106,
+    "rho_w": -0.19975621488919998,
+    "p": 0.0760923907609239,
+    "word": "MARGINAL",
+    "source": "rows/19/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-CVF",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 106,
+    "rho_w": -0.2287940399269168,
+    "p": 0.039396060393960604,
+    "word": "MARGINAL",
+    "source": "rows/20/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-FAS",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 102,
+    "rho_w": -0.35124481720760226,
+    "p": 0.000999900009999,
+    "word": "CONFIRMED_REVERSED",
+    "source": "rows/21/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-v0.20",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 111,
+    "rho_w": -0.24270115479171414,
+    "p": 0.0231976802319768,
+    "word": "MARGINAL",
+    "source": "rows/22/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-v0.21",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 105,
+    "rho_w": -0.2575925776864954,
+    "p": 0.022097790220977902,
+    "word": "MARGINAL",
+    "source": "rows/23/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-LOCO-v0.22",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 109,
+    "rho_w": -0.2445915859055596,
+    "p": 0.020897910208979104,
+    "word": "MARGINAL",
+    "source": "rows/24/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-Cov-ties",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 117,
+    "rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL",
+    "source": "rows/25/corrected"
+   },
+   {
+    "set": "pooled",
+    "variant": "S-Alias",
+    "in_verdict_file": true,
+    "locked_word": "MARGINAL",
+    "n": 117,
+    "rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL",
+    "source": "rows/26/corrected"
+   }
+  ]
  },
  "values": {
   "COI": {
@@ -132,6 +437,144 @@
    "value": 28,
    "file": "osf/methodology/v1_28/anchor/osf_anchor_v1_28.json",
    "key": "files (count)"
+  },
+  "e3_commit": {
+   "text": "778878a",
+   "value": "778878a01febc287b0108f2abc61b0b7b9822945",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "run/commit"
+  },
+  "e3_end": {
+   "text": "21:36",
+   "value": "2026-12-13T21:36:54.914033+00:00",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "run/finished_utc"
+  },
+  "e3_json_sha": {
+   "text": "8198d876",
+   "value": "8198d8761c05d629979965d80b4f3d48f9908031cd3d9bfd98de9513978064f6",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "SHA-256 of the file"
+  },
+  "e3_new_S_LOCO_APR_n": {
+   "text": "77",
+   "value": 77,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/7/corrected/n"
+  },
+  "e3_new_S_LOCO_APR_p": {
+   "text": "0.017",
+   "value": 0.016998300169983,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/7/corrected/p"
+  },
+  "e3_new_S_LOCO_APR_rho": {
+   "text": "−0.302",
+   "value": -0.3017628465602199,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/7/corrected/statistic_rho_w"
+  },
+  "e3_new_S_LOCO_APR_word": {
+   "text": "CONFIRMED_REVERSED",
+   "value": "CONFIRMED_REVERSED",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/7/corrected/word"
+  },
+  "e3_new_S_LOCO_FAS_n": {
+   "text": "76",
+   "value": 76,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/10/corrected/n"
+  },
+  "e3_new_S_LOCO_FAS_p": {
+   "text": "0.0001",
+   "value": 9.999000099990002e-05,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/10/corrected/p"
+  },
+  "e3_new_S_LOCO_FAS_rho": {
+   "text": "−0.442",
+   "value": -0.44178154070651227,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/10/corrected/statistic_rho_w"
+  },
+  "e3_new_S_LOCO_FAS_word": {
+   "text": "CONFIRMED_REVERSED",
+   "value": "CONFIRMED_REVERSED",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/10/corrected/word"
+  },
+  "e3_pooled_S_COI_n": {
+   "text": "104",
+   "value": 104,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/12/corrected/n"
+  },
+  "e3_pooled_S_COI_p": {
+   "text": "0.253",
+   "value": 0.252974702529747,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/12/corrected/p"
+  },
+  "e3_pooled_S_COI_rho": {
+   "text": "−0.133",
+   "value": -0.13326983618084542,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/12/corrected/statistic_rho_w"
+  },
+  "e3_pooled_S_COI_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/12/corrected/word"
+  },
+  "e3_pooled_S_LOCO_FAS_n": {
+   "text": "102",
+   "value": 102,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/21/corrected/n"
+  },
+  "e3_pooled_S_LOCO_FAS_p": {
+   "text": "0.0010",
+   "value": 0.000999900009999,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/21/corrected/p"
+  },
+  "e3_pooled_S_LOCO_FAS_rho": {
+   "text": "−0.351",
+   "value": -0.35124481720760226,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/21/corrected/statistic_rho_w"
+  },
+  "e3_pooled_S_LOCO_FAS_word": {
+   "text": "CONFIRMED_REVERSED",
+   "value": "CONFIRMED_REVERSED",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows/21/corrected/word"
+  },
+  "e3_rows": {
+   "text": "27",
+   "value": 27,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows (count)"
+  },
+  "e3_same": {
+   "text": "23",
+   "value": 23,
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "rows with word_changed false (count)"
+  },
+  "e3_script_sha": {
+   "text": "1d4e5494",
+   "value": "1d4e54949db54b9fa894da86abd4cbb766977687abad43e184149dfa86a40011",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "script/sha256"
+  },
+  "e3_start": {
+   "text": "21:29",
+   "value": "2026-12-13T21:29:56.240811+00:00",
+   "file": "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json",
+   "key": "run/started_utc"
   },
   "eligible": {
    "text": "115",
@@ -642,12 +1085,6 @@
    "value": 90,
    "file": "osf/methodology/v1_28/outputs/v128_verdicts.json",
    "key": "sensitivities/S-IL-noq5/n"
-  },
-  "s_S_LOCO_APR_cue_type": {
-   "text": "MARGINAL",
-   "value": "MARGINAL",
-   "file": "osf/methodology/v1_28/outputs/v128_verdicts.json",
-   "key": "sensitivities/S-LOCO-APR/verdicts/cue_type"
   },
   "s_S_LOCO_APR_n": {
    "text": "77",

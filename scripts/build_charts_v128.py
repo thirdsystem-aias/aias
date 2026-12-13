@@ -33,8 +33,10 @@ cs.setup()
 
 D = ROOT / "osf/methodology/v1_28/outputs"
 VERDICTS, TABLE = D / "v128_verdicts.json", D / "v128_unit_table.csv"
+ENTRY3 = ROOT / "osf/methodology/v1_28/postlock/correction_entry3_v1_28.json"
 SHA = {VERDICTS: "893536bd1437858dfc6c98b49cae1eaad8d2107021cd9f0298c08f9d35b5a864",
-       TABLE: "3e7bfb4b9b1935f3b5888d4b010cbd49479014106eb0e4da6732c7c494baa0c8"}
+       TABLE: "3e7bfb4b9b1935f3b5888d4b010cbd49479014106eb0e4da6732c7c494baa0c8",
+       ENTRY3: "8198d8761c05d629979965d80b4f3d48f9908031cd3d9bfd98de9513978064f6"}
 OUT = ROOT / "reports/figs/v128"
 TAG = "v1.28-prereg-r1"
 IND = ["INS", "HOT", "GRO", "QSR", "APR", "PHA", "CVF", "FAS"]
@@ -42,6 +44,8 @@ IND_NAME = {"INS": "car insurance", "HOT": "hotels", "GRO": "grocery", "QSR": "f
             "PHA": "pharmacies", "CVF": "convenience/fuel", "FAS": "luxury fashion"}
 IND_COL = dict(zip(IND, ["indigo", "warm", "teal", "blue", "green_t1", "magenta", "yellow", "indigo_t2"]))
 SOURCE = "Source: AIAS™ Methodology v1.28 | pre-registration " + TAG + " | outputs/v128_verdicts.json | Third System™"
+SOURCE_E3 = ("Source: AIAS™ Methodology v1.28 | pre-registration " + TAG
+             + " | outputs/v128_verdicts.json, postlock/correction_entry3_v1_28.json | Third System™")
 SOURCE_TABLE = ("Source: AIAS™ Methodology v1.28 | pre-registration " + TAG
                 + " | outputs/v128_verdicts.json, outputs/v128_unit_table.csv | Third System™")
 r3 = lambda x: f"{x:.3f}"
@@ -90,7 +94,7 @@ def _save(fig, key, verdict):
     _, _, _, vy, sy = cs._compute_positions(fig)
     fig.text(cs.LEFT_X, vy, verdict, fontsize=cs.FONT_SIZES["verdict"], color=cs.INDIGO, fontstyle="italic",
              ha="left", va="bottom")
-    fig.text(cs.LEFT_X, sy, SOURCE_TABLE if key in (1, 3) else SOURCE, fontsize=cs.FONT_SIZES["source"], color=cs.GRAY, fontstyle="italic",
+    fig.text(cs.LEFT_X, sy, SOURCE_TABLE if key in (1, 3) else SOURCE_E3 if key == 4 else SOURCE, fontsize=cs.FONT_SIZES["source"], color=cs.GRAY, fontstyle="italic",
              ha="left", va="bottom")
     OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / f"{NAMES[key]}.pdf", **cs.SAVEFIG_PARAMS)
@@ -192,14 +196,26 @@ def chart_03(V, rows):
 
 
 VCOL = {"FALSIFIED": "gray_light", "CLEAN NULL": "gray_light", "MARGINAL": "warm_t3", "CONFIRMED": "indigo_t3",
+        "CONFIRMED_REVERSED": "indigo_t3",
         "UNDETERMINED": "white"}
-SHORT = {"FALSIFIED": "FALS.", "CLEAN NULL": "CLEAN NULL", "MARGINAL": "MARG.", "UNDETERMINED": "UNDET."}
+SHORT = {"FALSIFIED": "FALS.", "CLEAN NULL": "CLEAN NULL", "MARGINAL": "MARG.", "UNDETERMINED": "UNDET.",
+         "CONFIRMED_REVERSED": "CONF. REV."}
 
 
-def chart_04(V):
+def chart_04(V, E3):
     new = {"as registered": {"verdicts": V["primary"]["verdicts"], "n": V["primary"]["h35"]["n"]},
            **V["sensitivities"]}
     pooled = {"as registered": V["pooled"]["primary"], **{k: v for k, v in V["pooled"].items() if k != "primary"}}
+    # DEVIATIONS Entry 3: the corrected cue-type cell of each row the correction re-ran (outlined); every other cell is
+    # the verdict file's. A corrected row's n must equal the n printed for the row (asserted).
+    corr = {}
+    for row in E3["rows"]:
+        src = new if row["set"] == "new" else pooled
+        if row["variant"] not in src:
+            continue  # the new-unit S-Alias row has no row in the verdict file (no unit removed)
+        if src[row["variant"]]["n"] != row["corrected"]["n"]:
+            sys.exit(f"ERROR: Entry 3 n differs from the printed n for {row['set']} {row['variant']}")
+        corr[(row["set"], row["variant"])] = row["corrected"]["word"]
     rows = list(new) + [k for k in pooled if k not in new]
     cols = [("new", "primary"), ("new", "robust_cell"), ("new", "cue_type"),
             ("pooled", "primary"), ("pooled", "robust_cell"), ("pooled", "cue_type")]
@@ -213,8 +229,13 @@ def chart_04(V):
                 ax.text(x, y, "—", ha="center", va="center", fontsize=7, color=cs.GRAY)
                 continue
             w = src[r]["verdicts"][t]
+            fixed = t == "cue_type" and (s, r) in corr
+            if fixed:
+                w = corr[(s, r)]
             ax.add_patch(plt.Rectangle((x - 0.47, y - 0.42), 0.94, 0.84, color=cs.PALETTE[VCOL.get(w, "white")],
                                        ec="white", lw=0.5))
+            if fixed:
+                ax.add_patch(plt.Rectangle((x - 0.47, y - 0.42), 0.94, 0.84, fill=False, ec=cs.INDIGO, lw=1.3, zorder=4))
             ax.text(x, y, SHORT.get(w, w), ha="center", va="center", fontsize=6.6, color=cs.BLACK)
         for s, x0 in (("new", 3.0), ("pooled", 6.4)):
             src = new if s == "new" else pooled
@@ -233,8 +254,8 @@ def chart_04(V):
     ax.tick_params(length=0)
     fig.subplots_adjust(top=0.86, bottom=0.08, left=0.17, right=0.99)
     _header(fig, 4, "Each row re-runs the locked h35() on a subset or variant; sensitivities never change a verdict.",
-            "Dash: variant not defined for that set (S-Alias removed no new unit; S-LOCO of a trio category, S-Q: pooled only).")
-    _save(fig, 4, f"v1.28 verdict file: keys sensitivities and pooled; label on every verdict: {V['primary']['labels'][0]}")
+            "Dash: variant not defined for that set. Outlined cue-type cells: corrected rows of DEVIATIONS Entry 3 (the variant's own units).")
+    _save(fig, 4, f"v1.28 verdict file (keys sensitivities and pooled) and Entry 3 correction; label on every verdict: {V['primary']['labels'][0]}")
 
 
 def chart_05(V):
@@ -282,7 +303,7 @@ def main():
     chart_01(V, rows)
     chart_02(V)
     chart_03(V, rows)
-    chart_04(V)
+    chart_04(V, json.loads(ENTRY3.read_text()))
     chart_05(V)
 
 

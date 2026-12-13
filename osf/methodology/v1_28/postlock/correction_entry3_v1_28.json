@@ -1,0 +1,1658 @@
+{
+ "study": "v1.28",
+ "prereg_tag": "v1.28-prereg-r1",
+ "entry": "postlock/DEVIATIONS_continued_v1_28.md Entry 3",
+ "approval": "Pablo, Sun 2026-12-13, 2:59 pm CT (20:59 UTC)",
+ "kind": "post-scoring, labelled correction of the cue-type rows of five sensitivities; the published verdict file stays the record (pre-registration section 8)",
+ "rule": "Mode corrected, for S-COI, S-Floor6, S-Cov-ties, S-LOCO and S-Alias only: the variant's units are applied to every input of h35, as v1.19's score_b does. The units the variant removes leave identity load, P and the excess profiles (drop_keys), and se is taken from the profiles of the units that the variant's Cov* map rates (for S-Floor6, rated at floor 6). Each variant's Cov* map is the locked scorer's. Mode locked passes identity load, P and se whole, as the locked scorer did.",
+ "script": {
+  "path": "postlock/correction_entry3_v1_28.py",
+  "sha256": "1d4e54949db54b9fa894da86abd4cbb766977687abad43e184149dfa86a40011"
+ },
+ "run": {
+  "started_utc": "2026-12-13T21:29:56.240811+00:00",
+  "finished_utc": "2026-12-13T21:36:54.914033+00:00",
+  "commit": "778878a01febc287b0108f2abc61b0b7b9822945",
+  "env": {
+   "python": "3.14.4",
+   "numpy": "2.4.4",
+   "scipy": "1.17.1",
+   "blas": {
+    "name": "accelerate",
+    "version": "unknown",
+    "found": true
+   },
+   "lapack": {
+    "name": "accelerate",
+    "version": "unknown",
+    "found": true
+   }
+  }
+ },
+ "locked_inputs_sha256": {
+  "scripts/score_v1_28.py": "582e8f5e594ea367939736518ad66a6fa5a74d45317b53d8bec0fd4b04885a41",
+  "scripts/score_v1_28_entry2.py": "3b46f07e380c4b22b651565034fca6b28ae9634381918447116c0b5032b73d21",
+  "prereg/PRE_REGISTRATION_v1_28.md": "4811bfa1acce638cd61f5aa92e2efe72dee71a7b806e95ba0106a60386cf7b69",
+  "prereg/probes_v1_28.jsonl": "0e282fd588003bccd9d64d1422c8a39c1ffcf3e62db7e89c334d697e2700ec37",
+  "prereg/b1_stage_v1_28.sh": "8fbf7fb3738e394f077fac09d1d93f9adf3151cb875e78e414d63845cb216efe",
+  "data/v128_raw.jsonl": "b1b0496b8f9d62a5b1e30c6c1be9b84d94c2a34c2142b2c430c71669ab8692c5",
+  "outputs/SCORED_ONCE_v1_28.json": "ca5946f633233078c3d3d0dcc34722ecb0080fd77982a861997ef645a9cc71d9",
+  "outputs/v128_verdicts.json": "893536bd1437858dfc6c98b49cae1eaad8d2107021cd9f0298c08f9d35b5a864",
+  "outputs/v128_unit_table.csv": "3e7bfb4b9b1935f3b5888d4b010cbd49479014106eb0e4da6732c7c494baa0c8",
+  "../v1_12/scripts/score_v1_12.py": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+  "../v1_19/scripts/score_v1_19.py": "7bbf6b1cc22aa26ed2892c07cab930c4497515c06b54261c5b3365c19b2c4242"
+ },
+ "stage_check": {
+  "files": 18,
+  "mismatches": [],
+  "passed": true
+ },
+ "seeds": {
+  "H35_IL_Coverage": 119351,
+  "H35_IL_Robust": 119352,
+  "H35_IL_CueType": 119353
+ },
+ "n_perm": 10000,
+ "bands": {
+  "conf": 0.3,
+  "fals": 0.15,
+  "alpha": 0.05,
+  "n_floor": 45,
+  "min_categories": 3,
+  "min_units_per_category": 5,
+  "cue_type_sign": "CONFIRMED if rho_w > 0 (the prediction), CONFIRMED_REVERSED if rho_w < 0"
+ },
+ "parity": {
+  "passed": true,
+  "rule": "exact: every word, count and number identical (stricter than the registered reproduction tolerance of 0.01, section 8)",
+  "a": {
+   "passed": true,
+   "rows_checked": 27,
+   "rows_in_verdict_file": 26,
+   "failed": [],
+   "checks": "cue-type word and n as in the verdict file; cue-type statistic, p and n equal to the registered cue-type test (new: verdict file primary.h35.cue_type; pooled: the pooled primary rebuilt here, whose words, n and labels match the verdict file)"
+  },
+  "b": {
+   "passed": true,
+   "rows_checked": 26,
+   "failed": [],
+   "inputs_failed": [],
+   "verdict_file_rows_not_rebuilt": [],
+   "inputs": {
+    "panel": true,
+    "industries_failing_mc_situation": true,
+    "rated_units": true,
+    "mc_cov_ties": true,
+    "il_reliability": true,
+    "v126_study_verdict": true,
+    "s_alias_units": true,
+    "registered_test_new_bit_for_bit": true,
+    "registered_test_pooled_words_n_labels": true
+   },
+   "checks": "primary word, robust cell and n (labels and note where the file has them) as in the verdict file; recorded inputs rebuilt; registered test reproduced bit for bit"
+  },
+  "locked_mode_rows": [
+   {
+    "row": "new S-COI",
+    "in_verdict_file": true,
+    "n": 81,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-Floor6",
+    "in_verdict_file": true,
+    "n": 104,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-Cov-ties",
+    "in_verdict_file": true,
+    "n": 91,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-LOCO-INS",
+    "in_verdict_file": true,
+    "n": 81,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-LOCO-HOT",
+    "in_verdict_file": true,
+    "n": 81,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-LOCO-GRO",
+    "in_verdict_file": true,
+    "n": 85,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-LOCO-QSR",
+    "in_verdict_file": true,
+    "n": 77,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-LOCO-APR",
+    "in_verdict_file": true,
+    "n": 77,
+    "verdicts": {
+     "primary": "MARGINAL",
+     "robust_cell": "MARGINAL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-LOCO-PHA",
+    "in_verdict_file": true,
+    "n": 80,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-LOCO-CVF",
+    "in_verdict_file": true,
+    "n": 80,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-LOCO-FAS",
+    "in_verdict_file": true,
+    "n": 76,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "new S-Alias",
+    "in_verdict_file": false,
+    "n": 91,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.28124426671467634,
+     "p_perm_two_sided": 0.0170982901709829,
+     "n": 91,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-COI",
+    "in_verdict_file": true,
+    "n": 104,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-Floor6",
+    "in_verdict_file": true,
+    "n": 139,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-INS",
+    "in_verdict_file": true,
+    "n": 107,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-HOT",
+    "in_verdict_file": true,
+    "n": 107,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-GRO",
+    "in_verdict_file": true,
+    "n": 111,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-QSR",
+    "in_verdict_file": true,
+    "n": 103,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-APR",
+    "in_verdict_file": true,
+    "n": 103,
+    "verdicts": {
+     "primary": "MARGINAL",
+     "robust_cell": "MARGINAL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-PHA",
+    "in_verdict_file": true,
+    "n": 106,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-CVF",
+    "in_verdict_file": true,
+    "n": 106,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-FAS",
+    "in_verdict_file": true,
+    "n": 102,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-v0.20",
+    "in_verdict_file": true,
+    "n": 111,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-v0.21",
+    "in_verdict_file": true,
+    "n": 105,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-LOCO-v0.22",
+    "in_verdict_file": true,
+    "n": 109,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-Cov-ties",
+    "in_verdict_file": true,
+    "n": 117,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   },
+   {
+    "row": "pooled S-Alias",
+    "in_verdict_file": true,
+    "n": 117,
+    "verdicts": {
+     "primary": "FALSIFIED",
+     "robust_cell": "CLEAN NULL",
+     "cue_type": "MARGINAL"
+    },
+    "cue_type": {
+     "rho_w": -0.23390823402039432,
+     "p_perm_two_sided": 0.024397560243975602,
+     "n": 117,
+     "verdict": "MARGINAL"
+    }
+   }
+  ]
+ },
+ "registered": {
+  "new": {
+   "n": 91,
+   "statistic_rho_w": -0.28124426671467634,
+   "p": 0.0170982901709829,
+   "word": "MARGINAL",
+   "primary_n": 91
+  },
+  "pooled": {
+   "n": 117,
+   "statistic_rho_w": -0.23390823402039432,
+   "p": 0.024397560243975602,
+   "word": "MARGINAL",
+   "primary_n": 117
+  }
+ },
+ "invariance": {
+  "passed": true,
+  "rows": 27,
+  "differing": []
+ },
+ "rows": [
+  {
+   "set": "new",
+   "variant": "S-COI",
+   "family": "S-COI",
+   "in_verdict_file": true,
+   "primary_n": 81,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 81,
+    "statistic_rho_w": -0.15296210437024718,
+    "p": 0.24287571242875713,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 12,
+   "cue_units_dropped": [
+    "GRO|GRO01",
+    "HOT|HOT03",
+    "HOT|HOT05",
+    "INS|INS13",
+    "PHA|PHA06",
+    "QSR|QSR02",
+    "QSR|QSR06",
+    "QSR|QSR08",
+    "QSR|QSR09",
+    "QSR|QSR13"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-Floor6",
+   "family": "S-Floor6",
+   "in_verdict_file": true,
+   "primary_n": 104,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 104,
+    "statistic_rho_w": -0.2643939594404477,
+    "p": 0.014598540145985401,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 0,
+   "cue_units_dropped": [],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [
+    "CVF|CVF15",
+    "FAS|FAS11",
+    "FAS|FAS14",
+    "GRO|GRO15",
+    "INS|INS06",
+    "INS|INS07",
+    "INS|INS09",
+    "INS|INS10",
+    "INS|INS22",
+    "PHA|PHA11",
+    "QSR|QSR10",
+    "QSR|QSR15",
+    "QSR|QSR20"
+   ],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-Cov-ties",
+   "family": "S-Cov-ties",
+   "in_verdict_file": true,
+   "primary_n": 91,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 0,
+   "cue_units_dropped": [],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-LOCO-INS",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 81,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 81,
+    "statistic_rho_w": -0.2547538875750199,
+    "p": 0.0365963403659634,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 23,
+   "cue_units_dropped": [
+    "INS|INS02",
+    "INS|INS03",
+    "INS|INS04",
+    "INS|INS05",
+    "INS|INS08",
+    "INS|INS11",
+    "INS|INS12",
+    "INS|INS13",
+    "INS|INS17",
+    "INS|INS19"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-LOCO-HOT",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 81,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 81,
+    "statistic_rho_w": -0.2679980641958144,
+    "p": 0.029597040295970403,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 20,
+   "cue_units_dropped": [
+    "HOT|HOT01",
+    "HOT|HOT02",
+    "HOT|HOT03",
+    "HOT|HOT04",
+    "HOT|HOT05",
+    "HOT|HOT06",
+    "HOT|HOT07",
+    "HOT|HOT09",
+    "HOT|HOT11",
+    "HOT|HOT13"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-LOCO-GRO",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 85,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 85,
+    "statistic_rho_w": -0.2762492110317719,
+    "p": 0.0184981501849815,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 20,
+   "cue_units_dropped": [
+    "GRO|GRO01",
+    "GRO|GRO02",
+    "GRO|GRO04",
+    "GRO|GRO07",
+    "GRO|GRO09",
+    "GRO|GRO11"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-LOCO-QSR",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 77,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 77,
+    "statistic_rho_w": -0.20336274189054546,
+    "p": 0.1146885311468853,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 21,
+   "cue_units_dropped": [
+    "QSR|QSR01",
+    "QSR|QSR02",
+    "QSR|QSR03",
+    "QSR|QSR04",
+    "QSR|QSR05",
+    "QSR|QSR06",
+    "QSR|QSR07",
+    "QSR|QSR08",
+    "QSR|QSR09",
+    "QSR|QSR11",
+    "QSR|QSR12",
+    "QSR|QSR13",
+    "QSR|QSR16",
+    "QSR|QSR17"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-LOCO-APR",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 77,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 77,
+    "statistic_rho_w": -0.3017628465602199,
+    "p": 0.016998300169983,
+    "word": "CONFIRMED_REVERSED",
+    "word_before_cap": "CONFIRMED_REVERSED",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 16,
+   "cue_units_dropped": [
+    "APR|APR01",
+    "APR|APR02",
+    "APR|APR03",
+    "APR|APR04",
+    "APR|APR05",
+    "APR|APR06",
+    "APR|APR07",
+    "APR|APR08",
+    "APR|APR10",
+    "APR|APR11",
+    "APR|APR12",
+    "APR|APR14",
+    "APR|APR15",
+    "APR|APR16"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": true
+  },
+  {
+   "set": "new",
+   "variant": "S-LOCO-PHA",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 80,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 80,
+    "statistic_rho_w": -0.2454265973234578,
+    "p": 0.0463953604639536,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 16,
+   "cue_units_dropped": [
+    "PHA|PHA01",
+    "PHA|PHA02",
+    "PHA|PHA03",
+    "PHA|PHA04",
+    "PHA|PHA05",
+    "PHA|PHA06",
+    "PHA|PHA07",
+    "PHA|PHA09",
+    "PHA|PHA10",
+    "PHA|PHA14",
+    "PHA|PHA16"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-LOCO-CVF",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 80,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 80,
+    "statistic_rho_w": -0.2802064386696604,
+    "p": 0.022897710228977103,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 19,
+   "cue_units_dropped": [
+    "CVF|CVF01",
+    "CVF|CVF02",
+    "CVF|CVF03",
+    "CVF|CVF04",
+    "CVF|CVF05",
+    "CVF|CVF08",
+    "CVF|CVF09",
+    "CVF|CVF11",
+    "CVF|CVF12",
+    "CVF|CVF13",
+    "CVF|CVF17"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "new",
+   "variant": "S-LOCO-FAS",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 76,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 76,
+    "statistic_rho_w": -0.44178154070651227,
+    "p": 9.999000099990002e-05,
+    "word": "CONFIRMED_REVERSED",
+    "word_before_cap": "CONFIRMED_REVERSED",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 24,
+   "cue_units_dropped": [
+    "FAS|FAS01",
+    "FAS|FAS02",
+    "FAS|FAS03",
+    "FAS|FAS04",
+    "FAS|FAS05",
+    "FAS|FAS06",
+    "FAS|FAS07",
+    "FAS|FAS08",
+    "FAS|FAS10",
+    "FAS|FAS12",
+    "FAS|FAS15",
+    "FAS|FAS16",
+    "FAS|FAS18",
+    "FAS|FAS21",
+    "FAS|FAS24"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": true
+  },
+  {
+   "set": "new",
+   "variant": "S-Alias",
+   "family": "S-Alias",
+   "in_verdict_file": false,
+   "primary_n": 91,
+   "locked_word": null,
+   "locked_run": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 91,
+    "statistic_rho_w": -0.28124426671467634,
+    "p": 0.0170982901709829,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 0,
+   "cue_units_dropped": [],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-COI",
+   "family": "S-COI",
+   "in_verdict_file": true,
+   "primary_n": 104,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 104,
+    "statistic_rho_w": -0.13326983618084542,
+    "p": 0.252974702529747,
+    "word": "FALSIFIED",
+    "word_before_cap": "FALSIFIED",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 16,
+   "cue_units_dropped": [
+    "GRO|GRO01",
+    "HOT|HOT03",
+    "HOT|HOT05",
+    "INS|INS13",
+    "PHA|PHA06",
+    "QSR|QSR02",
+    "QSR|QSR06",
+    "QSR|QSR08",
+    "QSR|QSR09",
+    "QSR|QSR13",
+    "v0.20|Eucerin",
+    "v0.22|BMW",
+    "v0.22|Chevrolet"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": true
+  },
+  {
+   "set": "pooled",
+   "variant": "S-Floor6",
+   "family": "S-Floor6",
+   "in_verdict_file": true,
+   "primary_n": 139,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 139,
+    "statistic_rho_w": -0.1894182934777506,
+    "p": 0.04559544045595441,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 0,
+   "cue_units_dropped": [],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [
+    "CVF|CVF15",
+    "FAS|FAS11",
+    "FAS|FAS14",
+    "GRO|GRO15",
+    "INS|INS06",
+    "INS|INS07",
+    "INS|INS09",
+    "INS|INS10",
+    "INS|INS22",
+    "PHA|PHA11",
+    "QSR|QSR10",
+    "QSR|QSR15",
+    "QSR|QSR20",
+    "v0.20|Augustinus Bader",
+    "v0.20|Bioderma",
+    "v0.20|Drunk Elephant",
+    "v0.20|La Mer",
+    "v0.21|Anastasia Beverly Hills",
+    "v0.21|Giorgio Armani Beauty",
+    "v0.21|Huda Beauty",
+    "v0.22|Porsche",
+    "v0.22|Tesla"
+   ],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-INS",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 107,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 107,
+    "statistic_rho_w": -0.2085752101527371,
+    "p": 0.0580941905809419,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 23,
+   "cue_units_dropped": [
+    "INS|INS02",
+    "INS|INS03",
+    "INS|INS04",
+    "INS|INS05",
+    "INS|INS08",
+    "INS|INS11",
+    "INS|INS12",
+    "INS|INS13",
+    "INS|INS17",
+    "INS|INS19"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-HOT",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 107,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 107,
+    "statistic_rho_w": -0.219697825428677,
+    "p": 0.044495550444955505,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 20,
+   "cue_units_dropped": [
+    "HOT|HOT01",
+    "HOT|HOT02",
+    "HOT|HOT03",
+    "HOT|HOT04",
+    "HOT|HOT05",
+    "HOT|HOT06",
+    "HOT|HOT07",
+    "HOT|HOT09",
+    "HOT|HOT11",
+    "HOT|HOT13"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-GRO",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 111,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 111,
+    "statistic_rho_w": -0.22904921483468021,
+    "p": 0.029197080291970802,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 20,
+   "cue_units_dropped": [
+    "GRO|GRO01",
+    "GRO|GRO02",
+    "GRO|GRO04",
+    "GRO|GRO07",
+    "GRO|GRO09",
+    "GRO|GRO11"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-QSR",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 103,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 103,
+    "statistic_rho_w": -0.16050575876871054,
+    "p": 0.1616838316168383,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 21,
+   "cue_units_dropped": [
+    "QSR|QSR01",
+    "QSR|QSR02",
+    "QSR|QSR03",
+    "QSR|QSR04",
+    "QSR|QSR05",
+    "QSR|QSR06",
+    "QSR|QSR07",
+    "QSR|QSR08",
+    "QSR|QSR09",
+    "QSR|QSR11",
+    "QSR|QSR12",
+    "QSR|QSR13",
+    "QSR|QSR16",
+    "QSR|QSR17"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-APR",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 103,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 103,
+    "statistic_rho_w": -0.24104602056058708,
+    "p": 0.032596740325967405,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 16,
+   "cue_units_dropped": [
+    "APR|APR01",
+    "APR|APR02",
+    "APR|APR03",
+    "APR|APR04",
+    "APR|APR05",
+    "APR|APR06",
+    "APR|APR07",
+    "APR|APR08",
+    "APR|APR10",
+    "APR|APR11",
+    "APR|APR12",
+    "APR|APR14",
+    "APR|APR15",
+    "APR|APR16"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-PHA",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 106,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 106,
+    "statistic_rho_w": -0.19975621488919998,
+    "p": 0.0760923907609239,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 16,
+   "cue_units_dropped": [
+    "PHA|PHA01",
+    "PHA|PHA02",
+    "PHA|PHA03",
+    "PHA|PHA04",
+    "PHA|PHA05",
+    "PHA|PHA06",
+    "PHA|PHA07",
+    "PHA|PHA09",
+    "PHA|PHA10",
+    "PHA|PHA14",
+    "PHA|PHA16"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-CVF",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 106,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 106,
+    "statistic_rho_w": -0.2287940399269168,
+    "p": 0.039396060393960604,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 19,
+   "cue_units_dropped": [
+    "CVF|CVF01",
+    "CVF|CVF02",
+    "CVF|CVF03",
+    "CVF|CVF04",
+    "CVF|CVF05",
+    "CVF|CVF08",
+    "CVF|CVF09",
+    "CVF|CVF11",
+    "CVF|CVF12",
+    "CVF|CVF13",
+    "CVF|CVF17"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-FAS",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 102,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 102,
+    "statistic_rho_w": -0.35124481720760226,
+    "p": 0.000999900009999,
+    "word": "CONFIRMED_REVERSED",
+    "word_before_cap": "CONFIRMED_REVERSED",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 24,
+   "cue_units_dropped": [
+    "FAS|FAS01",
+    "FAS|FAS02",
+    "FAS|FAS03",
+    "FAS|FAS04",
+    "FAS|FAS05",
+    "FAS|FAS06",
+    "FAS|FAS07",
+    "FAS|FAS08",
+    "FAS|FAS10",
+    "FAS|FAS12",
+    "FAS|FAS15",
+    "FAS|FAS16",
+    "FAS|FAS18",
+    "FAS|FAS21",
+    "FAS|FAS24"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": true
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-v0.20",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 111,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 111,
+    "statistic_rho_w": -0.24270115479171414,
+    "p": 0.0231976802319768,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 24,
+   "cue_units_dropped": [
+    "v0.20|Cetaphil",
+    "v0.20|Eucerin",
+    "v0.20|La Roche-Posay",
+    "v0.20|Paula's Choice",
+    "v0.20|SkinCeuticals",
+    "v0.20|The Ordinary"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-v0.21",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 105,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 105,
+    "statistic_rho_w": -0.2575925776864954,
+    "p": 0.022097790220977902,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 24,
+   "cue_units_dropped": [
+    "v0.21|Bobbi Brown",
+    "v0.21|Charlotte Tilbury",
+    "v0.21|Fenty Beauty",
+    "v0.21|L'Or\u00e9al Paris",
+    "v0.21|Laura Mercier",
+    "v0.21|MAC Cosmetics",
+    "v0.21|Maybelline",
+    "v0.21|NARS",
+    "v0.21|NYX Professional Makeup",
+    "v0.21|Pat McGrath Labs",
+    "v0.21|Rare Beauty",
+    "v0.21|e.l.f. Cosmetics"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-LOCO-v0.22",
+   "family": "S-LOCO",
+   "in_verdict_file": true,
+   "primary_n": 109,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 109,
+    "statistic_rho_w": -0.2445915859055596,
+    "p": 0.020897910208979104,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 24,
+   "cue_units_dropped": [
+    "v0.22|BMW",
+    "v0.22|Chevrolet",
+    "v0.22|Ford",
+    "v0.22|Honda",
+    "v0.22|Hyundai",
+    "v0.22|Mercedes-Benz",
+    "v0.22|Toyota",
+    "v0.22|Volkswagen"
+   ],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-Cov-ties",
+   "family": "S-Cov-ties",
+   "in_verdict_file": true,
+   "primary_n": 117,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 0,
+   "cue_units_dropped": [],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  },
+  {
+   "set": "pooled",
+   "variant": "S-Alias",
+   "family": "S-Alias",
+   "in_verdict_file": true,
+   "primary_n": 117,
+   "locked_word": "MARGINAL",
+   "locked_run": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL"
+   },
+   "corrected": {
+    "n": 117,
+    "statistic_rho_w": -0.23390823402039432,
+    "p": 0.024397560243975602,
+    "word": "MARGINAL",
+    "word_before_cap": "MARGINAL",
+    "labels": [
+     "conditional on v1.26's FALSIFIED study verdict (Coverage wording and retest)"
+    ],
+    "note": null
+   },
+   "units_removed_by_variant": 0,
+   "cue_units_dropped": [],
+   "cue_units_dropped_by_category_floor": [],
+   "cue_units_added": [],
+   "word_changed": false
+  }
+ ],
+ "alias_units": [],
+ "not_part_of_this_correction": {
+  "S-IL-float": "replaces identity load for every test, so its cue-type row already ran on its own units",
+  "S-IL-noq5": "replaces identity load (eligibility recomputed on five questions) for every test; same",
+  "S-Q": "replaces the pooled test's trio part as a whole (Cov*, identity load, P and se); same",
+  "registered tests": "the primary, partial and cue-type tests on the registered units are unchanged"
+ }
+}

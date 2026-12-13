@@ -27,6 +27,9 @@ FILES = {
     "check": (S / "prereg/situation_check_v1_28.json", None),  # the pre-lock R12 situation check (prereg §4.2)
     "anchor": (S / "anchor/osf_anchor_v1_28.json", None),  # OSF anchor record of the lock deposit
     "manifest": (S / "prereg/LOCK_MANIFEST_v1_28.sha256", None),
+    # DEVIATIONS Entry 3: the one-off correction of five sensitivities' cue-type rows (branch il-coverage-followup-prereg,
+    # commit d76496b2); a byte-identical copy sits here so the filler can check it
+    "entry3": (S / "postlock/correction_entry3_v1_28.json", "8198d8761c05d629979965d80b4f3d48f9908031cd3d9bfd98de9513978064f6"),
 }
 MANIFEST = S / "prereg/LOCK_MANIFEST_v1_28.sha256"
 
@@ -185,10 +188,42 @@ def collection(d):
         sys.exit("ERROR: the two scoring runs read different raw files")
 
 
+E3_ROWS = []
+
+
+def entry3(d):
+    """Entry 3 values, every one read from postlock/correction_entry3_v1_28.json (SHA-256 checked in load())."""
+    E = d["entry3"]
+    rows = E["rows"]
+    if not (E["parity"]["passed"] and E["invariance"]["passed"] and E["stage_check"]["passed"]):
+        sys.exit("ERROR: Entry 3 parity, invariance or stage check not passed")
+    put("e3_rows", len(rows), None, "entry3", "rows (count)")
+    put("e3_same", sum(not r["word_changed"] for r in rows), None, "entry3", "rows with word_changed false (count)")
+    changed = sorted((r["set"], r["variant"]) for r in rows if r["word_changed"])
+    if changed != sorted([("new", "S-LOCO-APR"), ("new", "S-LOCO-FAS"), ("pooled", "S-COI"), ("pooled", "S-LOCO-FAS")]):
+        sys.exit(f"ERROR: unexpected changed rows {changed}")
+    put("e3_script_sha", E["script"]["sha256"], lambda x: x[:8], "entry3", "script/sha256")
+    put("e3_start", E["run"]["started_utc"], lambda x: x[11:16], "entry3", "run/started_utc")
+    put("e3_end", E["run"]["finished_utc"], lambda x: x[11:16], "entry3", "run/finished_utc")
+    put("e3_commit", E["run"]["commit"], lambda x: x[:7], "entry3", "run/commit")
+    put("e3_json_sha", hashlib.sha256(FILES["entry3"][0].read_bytes()).hexdigest(), lambda x: x[:8], "entry3",
+        "SHA-256 of the file")
+    pf = lambda x: f"{x:.4f}" if x < 0.001 else f3(x)
+    for i, row in enumerate(rows):
+        k = f"e3_{row['set']}_{row['variant'].replace('-', '_').replace('.', '')}"
+        c = row["corrected"]
+        for name, key, fmt in (("n", "n", None), ("rho", "statistic_rho_w", f3), ("p", "p", pf), ("word", "word", None)):
+            put(f"{k}_{name}", c[key], fmt, "entry3", f"rows/{i}/corrected/{key}")
+        E3_ROWS.append({"set": row["set"], "variant": row["variant"], "in_verdict_file": row["in_verdict_file"],
+                        "locked_word": row["locked_word"], "n": c["n"], "rho_w": c["statistic_rho_w"], "p": c["p"],
+                        "word": c["word"], "source": f"rows/{i}/corrected"})
+
+
 def main():
     d = load()
     values(d)
     collection(d)
+    entry3(d)
     put("COI", coi_paragraph(), None, "prereg", "§10 Declarations, **Conflict of interest.** paragraph (verbatim)")
     tpl = (HERE / "v1_28_paper_template.md").read_text(encoding="utf-8")
     keys = re.findall(r"\{\{(\w+)\}\}", tpl)
@@ -200,6 +235,9 @@ def main():
     used = sorted(set(keys))
     prov = {"synthetic": False, "template": "papers/v1_28/v1_28_paper_template.md",
             "files_sha256": {k: hashlib.sha256(p.read_bytes()).hexdigest() for k, (p, _) in FILES.items()},
+            "entry3": {"file": str(FILES["entry3"][0].relative_to(ROOT)), "sha256": FILES["entry3"][1],
+                       "origin": "branch il-coverage-followup-prereg, commit d76496b2 (byte-identical copy)",
+                       "rows": E3_ROWS},
             "values": {k: PROV[k] for k in used}}
     (HERE / "v1_28_paper_draft_provenance.json").write_text(json.dumps(prov, indent=1, ensure_ascii=False) + "\n")
     print(f"filled {len(keys)} placeholders ({len(used)} distinct values); unused values: {len(set(VAL) - set(used))}")
