@@ -8,7 +8,7 @@ Copy map (byte copies; hidden files and __pycache__ skipped):
   osf/t6_draft/sensitivity/**    -> osf/v47/sensitivity/
   osf/t6_draft/v47_tree/**       -> osf/v47/**               (prereg/, anchor/, data/ files that are part of the lock)
   osf/t6_draft/prereg/PRE_REGISTRATION_t6_r5.md -> osf/v47/prereg/PRE_REGISTRATION_v0_47.md
-  osf/t6_draft/prereg/CHANGES_r2_r3.md, CHANGES_r3_r4.md, CHANGES_r4_r5.md -> osf/v47/prereg/
+  osf/t6_draft/prereg/CHANGES_r0_r1.md ... CHANGES_r4_r5.md (all five) -> osf/v47/prereg/
   osf/t6_draft/LOCK_STEPS.md     -> osf/v47/prereg/LOCK_STEPS.md
 Refuses if osf/v47 exists. --dry-run lists the copies. AIAS_ROOT overrides the repository root (tests).
 """
@@ -23,6 +23,8 @@ DRAFT = "osf/t6_draft"
 DEST = "osf/v47"
 EXCLUDE_NAMES = {"cost_t6_draft.py", "cost_t6_r2.py", ".DS_Store"}
 SINGLE = [("prereg/PRE_REGISTRATION_t6_r5.md", "prereg/PRE_REGISTRATION_v0_47.md"),
+          ("prereg/CHANGES_r0_r1.md", "prereg/CHANGES_r0_r1.md"),
+          ("prereg/CHANGES_r1_r2.md", "prereg/CHANGES_r1_r2.md"),
           ("prereg/CHANGES_r2_r3.md", "prereg/CHANGES_r2_r3.md"),
           ("prereg/CHANGES_r3_r4.md", "prereg/CHANGES_r3_r4.md"),
           ("prereg/CHANGES_r4_r5.md", "prereg/CHANGES_r4_r5.md"),

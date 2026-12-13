@@ -95,8 +95,9 @@ spend >= $80 until approved (--approve-past-80); after block B-S1 run 1, pause i
 Window: no request before 2027-02-12 06:00 UTC (Fri Feb 12, 00:00 US Central); no new request after the earlier of 72
 hours from the first recorded call and 2027-02-15 05:59:59 UTC. One paid collection at a time.
 Availability: refuses unless osf/v47/data/t6_availability_v0_47.json marks every N3 model available and carries the field
-v1_34_prereg (a tag and a boolean on_origin; false is accepted and logged: record only); an extra arm not marked
-available is dropped and logged.
+v1_34_prereg (a boolean on_origin and the tags found by the pattern refs/tags/v1.34-prereg-r*; false is accepted and
+logged: record only); an extra arm not marked available is dropped and logged. The start-of-collection origin check uses
+the same matching function as the availability writer and is written to osf/v47/data/t6_v1_34_start_check_v0_47.json.
 Guards (r4): length limit (an empty answer at the cap stops the model, trigger file), MC_NoSearch (an S0 answer with a
 search trace is excluded and stops the model), MC_Served (a served-ID failure is re-sent once, five in a row stop the
 model), MC_KeyHygiene (key strings never written; pass/fail report), lock check (every file in the lock manifest equals

@@ -4,7 +4,7 @@ def collect(approve_past_80=None, approve_projection=None):
     stopped = trigger_guard() or []
     models_reverified_guard()
     window_open_guard()
-    dropped = availability_guard()
+    dropped = availability_guard(check_path=START_CHECK_PATH)
     commit = prereg_guard()
     n_locked = lock_guard()
     print(f"prereg guard passed: {PREREG_TAG} -> {commit}; {n_locked} locked files equal the manifest; "

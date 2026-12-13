@@ -147,7 +147,7 @@ def main(argv=None):
     ap.add_argument("--txt", default=None)
     a = ap.parse_args(argv)
     res = {"t6_price_date": T6_DATE, "judge_reserve_usd": BG.JUDGE_RESERVE_USD,
-           "ratios": {"central": RATIO_CENTRAL, "high": RATIO_HIGH, "source": "osf/v49/prereg/cost_carbon_r4_out.txt at v0.49-prereg-r1 (commit 781d72ea); 12 search-off Carbon calls"},
+           "ratios": {"central": RATIO_CENTRAL, "high": RATIO_HIGH, "source": "osf/v49/prereg/cost_carbon_r4_out.txt at v0.49-prereg-r1 (commit 40628432); 12 search-off Carbon calls"},
            "prices": {GPT_ARM: BG.TOKEN_PRICES[GPT_ARM], OPUS_ARM: BG.TOKEN_PRICES[OPUS_ARM],
                       "gemini-4-carbon": BG.TOKEN_PRICES["gemini-4-carbon"]}, "bases": {}, "designs": {}}
     L = [f"t6 price date {T6_DATE[:10]}; judge reserve ${BG.JUDGE_RESERVE_USD:.2f}; Carbon/Argon ratio {RATIO_CENTRAL} central, "

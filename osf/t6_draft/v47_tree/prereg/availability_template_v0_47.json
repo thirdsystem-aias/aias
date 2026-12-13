@@ -2,13 +2,15 @@
   "_note": "Shape of osf/v47/data/t6_availability_v0_47.json, which is written by lock/write_availability_v0_47.py on 2027-02-11 and never by hand.",
   "recorded_utc": "<UTC time>",
   "models": {
-    "claude-fable-5-2": {"available": "<true|false>", "listed_utc": "<UTC time>"},
-    "gpt-6-astra": {"available": "<true|false>", "listed_utc": "<UTC time>"},
-    "gemini-4-carbon": {"available": "<true|false>", "listed_utc": "<UTC time>"},
-    "gpt-6.3-astra": {"available": "<true|false>", "listed_utc": "<UTC time>"},
-    "claude-opus-5-5": {"available": "<true|false>", "listed_utc": "<UTC time>"},
-    "claude-sonnet-5-5": {"available": "<true|false>", "listed_utc": "<UTC time>"}
+    "claude-fable-5-2": {"available": "<true|false>", "listed_utc": "<UTC time>", "page_url": "<URL of the vendor page read>", "quoted_status": "<status line quoted from it>"},
+    "gpt-6-astra": {"available": "<true|false>", "listed_utc": "<UTC time>", "page_url": "<URL>", "quoted_status": "<text>"},
+    "gemini-4-carbon": {"available": "<true|false>", "listed_utc": "<UTC time>", "page_url": "<URL>", "quoted_status": "<text>"},
+    "gpt-6.3-astra": {"available": "<true|false>", "listed_utc": "<UTC time>", "page_url": "<URL>", "quoted_status": "<text>"},
+    "claude-opus-5-5": {"available": "<true|false>", "listed_utc": "<UTC time>", "page_url": "<URL>", "quoted_status": "<text>"},
+    "claude-sonnet-5-5": {"available": "<true|false>", "listed_utc": "<UTC time>", "page_url": "<URL>", "quoted_status": "<text>"}
   },
-  "v1_34_prereg": {"tag": "<tag>", "on_origin": "<true|false>"},
-  "pass": "<true when the three series-panel models are available>"
+  "v1_34_prereg": {"tag": "<the last tag found, or null>", "tags_found": ["<every tag matching refs/tags/v1.34-prereg-r*>"], "pattern": "refs/tags/v1.34-prereg-r*", "on_origin": "<true if any tag is found, else false; record only>"},
+  "models_list_checked": {"anthropic": "<true|false>", "openai": "<true|false>", "google": "<true|false>"},
+  "pass": "<true when the three series-panel models are available>",
+  "note": "<fixed text: v1_34_prereg is record only>"
 }

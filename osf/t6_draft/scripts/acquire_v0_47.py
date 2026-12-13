@@ -26,8 +26,9 @@ spend >= $80 until approved (--approve-past-80); after block B-S1 run 1, pause i
 Window: no request before 2027-02-12 06:00 UTC (Fri Feb 12, 00:00 US Central); no new request after the earlier of 72
 hours from the first recorded call and 2027-02-15 05:59:59 UTC. One paid collection at a time.
 Availability: refuses unless osf/v47/data/t6_availability_v0_47.json marks every N3 model available and carries the field
-v1_34_prereg (a tag and a boolean on_origin; false is accepted and logged: record only); an extra arm not marked
-available is dropped and logged.
+v1_34_prereg (a boolean on_origin and the tags found by the pattern refs/tags/v1.34-prereg-r*; false is accepted and
+logged: record only); an extra arm not marked available is dropped and logged. The start-of-collection origin check uses
+the same matching function as the availability writer and is written to osf/v47/data/t6_v1_34_start_check_v0_47.json.
 Guards (r4): length limit (an empty answer at the cap stops the model, trigger file), MC_NoSearch (an S0 answer with a
 search trace is excluded and stops the model), MC_Served (a served-ID failure is re-sent once, five in a row stop the
 model), MC_KeyHygiene (key strings never written; pass/fail report), lock check (every file in the lock manifest equals
@@ -538,12 +539,51 @@ def final_call_ids(raw_path):
     return out
 
 
-def v1_34_on_origin(tag, exec_fn=subprocess.run):
-    """git ls-remote for study v1.34's pre-registration tag (read-only). True or False; None if git failed."""
-    r = exec_fn(["git", "ls-remote", "--tags", "origin", f"refs/tags/{tag}*"], cwd=ROOT, capture_output=True, text=True)
+V1_34_PATTERN = "refs/tags/v1.34-prereg-r*"                  # study v1.34 sets N of its tag in its locking commit (S7)
+V1_34_TAG_RE = re.compile(r"refs/tags/(v1\.34-prereg-r[0-9A-Za-z._-]*?)(\^\{\})?")
+START_CHECK_PATH = DATA_DIR / "t6_v1_34_start_check_v0_47.json"
+
+
+def match_v1_34_tags(ls_remote_stdout):
+    """The ONE matching rule for study v1.34's pre-registration tag, shared by the availability writer and by the
+    start-of-collection check: every tag `v1.34-prereg-r<suffix>` that `git ls-remote --tags origin` lists (a peeled
+    `^{}` line counts as its tag). Returns the sorted tag names; empty when none."""
+    found = set()
+    for line in ls_remote_stdout.splitlines():
+        ref = line.split("\t", 1)[-1].strip()
+        m = V1_34_TAG_RE.fullmatch(ref)
+        if m:
+            found.add(m.group(1))
+    return sorted(found)
+
+
+def v1_34_tags_on_origin(exec_fn=subprocess.run, root=None):
+    """git ls-remote (read-only) for every study v1.34 pre-registration tag on origin. A list (empty if none); None if git failed."""
+    r = exec_fn(["git", "ls-remote", "--tags", "origin", V1_34_PATTERN], cwd=ROOT if root is None else root,
+                capture_output=True, text=True)
     if r.returncode != 0:
         return None
-    return f"refs/tags/{tag}" in r.stdout
+    return match_v1_34_tags(r.stdout)
+
+
+def v1_34_field(tags):
+    """The record-only field of the availability record: every tag found, the one shown as `tag` (the last in sort order,
+    None if none), and on_origin (true if any tag is on origin)."""
+    return {"tag": tags[-1] if tags else None, "tags_found": list(tags), "pattern": V1_34_PATTERN, "on_origin": bool(tags)}
+
+
+def write_start_check(tags, record_on_origin, path=None, now=None):
+    """Append this invocation's origin check to the small start-check record (r5c, S7). Written before any call is sent;
+    the completion record cites it. Never blocks."""
+    p = Path(START_CHECK_PATH if path is None else path)
+    rec = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"pattern": V1_34_PATTERN, "checks": []}
+    rec["checks"].append({"utc": now or datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                          "origin_check_ok": tags is not None, "tags_found": tags, "on_origin": (bool(tags) if tags is not None else None),
+                          "record_on_origin": record_on_origin,
+                          "same_as_record": (bool(tags) == record_on_origin) if tags is not None else None})
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
+    return rec
 
 
 def _now():
@@ -616,13 +656,15 @@ def window_open_guard(now=None):
     return True
 
 
-def availability_guard(path=None, log=print, origin_check=None):
+def availability_guard(path=None, log=print, origin_check=None, check_path=None):
     """Section 4.3 (MC_Available): refuse unless the availability record (vendor model and deprecation pages read the
     day before the window opens) marks every N3 (PANEL) model as available. An extra arm (EXTRA_ARMS) not marked
     available is dropped and logged, never refused. Study v1.34's pre-registration tag is RECORD-ONLY (r4, decision D1):
-    the record must carry the field `v1_34_prereg` with a tag and a boolean `on_origin`; false is accepted and logged
-    and never moves t6's start; MC_Available reports it. `origin_check(tag)` (default: git ls-remote) re-reads the
-    origin at collection and logs a difference from the record. Returns the dropped extra-arm IDs."""
+    the record must carry the field `v1_34_prereg` with a boolean `on_origin` and a tag or a `tags_found` list; false is accepted and logged
+    and never moves t6's start; MC_Available reports it. `origin_check()` (default: git ls-remote on the pattern
+    refs/tags/v1.34-prereg-r*, the same matching function the availability writer uses) re-reads the origin at
+    collection, logs a difference from the record and, when `check_path` is given, appends the check to the start-check
+    record (r5c, S7). Returns the dropped extra-arm IDs."""
     path = Path(AVAILABILITY_PATH if path is None else path)
     if not path.exists():
         sys.exit(f"REFUSED: availability record missing: {path}")
@@ -632,14 +674,19 @@ def availability_guard(path=None, log=print, origin_check=None):
     if bad:
         sys.exit("REFUSED: not recorded as available: " + ", ".join(bad) + " (replacement rule, section 4.3)")
     dep = rec.get("v1_34_prereg")
-    if not (isinstance(dep, dict) and dep.get("tag") and isinstance(dep.get("on_origin"), bool)):
-        sys.exit("REFUSED: availability record lacks the field v1_34_prereg with a tag and a boolean on_origin "
-                 "(record-only field, t6 r4 section 4.3)")
-    log(f"study v1.34 pre-registration tag {dep['tag']}: on_origin {dep['on_origin']} in the record (record only; "
+    if not (isinstance(dep, dict) and isinstance(dep.get("on_origin"), bool)
+            and (dep.get("tag") or isinstance(dep.get("tags_found"), list))):
+        sys.exit("REFUSED: availability record lacks the field v1_34_prereg with a boolean on_origin and a tag or a "
+                 "tags_found list (record-only field, t6 r4 section 4.3)")
+    shown = dep.get("tags_found") if dep.get("tags_found") is not None else dep.get("tag")
+    log(f"study v1.34 pre-registration tag(s) {shown}: on_origin {dep['on_origin']} in the record (record only; "
         f"t6 collects on schedule either way)")
-    now = (origin_check or v1_34_on_origin)(dep["tag"])
+    tags = (origin_check or v1_34_tags_on_origin)()
+    now = None if tags is None else bool(tags)
     if now is not None and now != dep["on_origin"]:
-        log(f"note: origin now shows on_origin {now} for {dep['tag']}, the record says {dep['on_origin']} (logged only)")
+        log(f"note: origin now shows on_origin {now} ({tags}), the record says {dep['on_origin']} (logged only)")
+    if check_path is not None:
+        write_start_check(tags, dep["on_origin"], check_path)
     dropped = [m["model_id"] for m in EXTRA_ARMS if not (models.get(m["model_id"]) or {}).get("available")]
     for d in dropped:
         log(f"extra arm {d} not recorded as available: dropped (section 4.3)")
@@ -1303,7 +1350,7 @@ def collect(approve_past_80=None, approve_projection=None):
     stopped = trigger_guard() or []
     models_reverified_guard()
     window_open_guard()
-    dropped = availability_guard()
+    dropped = availability_guard(check_path=START_CHECK_PATH)
     commit = prereg_guard()
     n_locked = lock_guard()
     print(f"prereg guard passed: {PREREG_TAG} -> {commit}; {n_locked} locked files equal the manifest; "

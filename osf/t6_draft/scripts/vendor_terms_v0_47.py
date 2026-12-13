@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """
-vendor_terms_v0_47.py -- AIAS v0.47 (t6): record the public terms pages of the three vendors (lock-day step).
+vendor_terms_v0_47.py -- AIAS v0.47 (t6): record the public terms pages of the three vendors and the model, pricing and
+deprecation pages behind sections 4.3 and 4.5 (lock-day step).
 
 Plain public GETs: no key, no cookie, no account, no model call. The raw copy of each page goes to a PRIVATE folder
 (default: a folder named v47_vendor_pages in the user's home folder, outside the repository); the vendors' pages are not redistributed. The
 repository record osf/v47/prereg/vendor_terms_v0_47.txt keeps the URL, the UTC time of the request, the HTTP status, the
-byte count and the SHA-256 of each page, with the file column reading "private copy, not deposited".
+byte count and the SHA-256 of each page, with the file column reading "private copy, not deposited". It holds 20 pages:
+the six terms pages; Google's six pages of section 4.3; Anthropic's models, deprecations and pricing pages; and OpenAI's
+GPT-6.3 Astra, GPT-6 Astra, models, pricing and deprecations pages (sections 4.3 and 4.5).
 
 The clauses relied on are written by hand under the table. A re-run of this script (needs --refresh when the record
-exists) rewrites the table and keeps everything from the first blank line on (the clause list) exactly as it is.
+exists) rewrites the table and keeps everything from the first blank line on (the clause list) exactly as it is. Run it again on 2027-02-11 with --refresh for the availability record if the pages changed.
 
 Usage: python3 osf/v47/scripts/vendor_terms_v0_47.py [--private-dir DIR] [--out-dir DIR] [--refresh]
 """
@@ -29,6 +32,22 @@ PAGES = [("anthropic_commercial_terms", "https://www.anthropic.com/legal/commerc
          ("openai_usage_policies", "https://openai.com/policies/usage-policies"),
          ("openai_service_terms", "https://openai.com/policies/service-terms"),
          ("google_gemini_api_terms", "https://ai.google.dev/gemini-api/terms")]
+# Pages behind sections 4.3 (panel and availability) and 4.5 (prices): the same plain public GETs.
+MODEL_PAGES = [("google_deprecations", "https://aistudio.google.com/docs/deprecations"),
+               ("google_changelog", "https://aistudio.google.com/docs/changelog"),
+               ("google_model_gemini_4_carbon", "https://aistudio.google.com/docs/models/gemini-4-carbon"),
+               ("google_model_gemini_4_argon", "https://aistudio.google.com/docs/models/gemini-4-argon"),
+               ("google_pricing", "https://aistudio.google.com/docs/pricing"),
+               ("google_whats_new_gemini_4_carbon", "https://aistudio.google.com/docs/whats-new-gemini-4-carbon"),
+               ("anthropic_models_fable_5_2", "https://platform.claude.com/docs/en/models/fable-5-2/overview"),
+               ("anthropic_deprecations", "https://platform.claude.com/docs/en/about-claude/model-deprecations"),
+               ("anthropic_pricing", "https://platform.claude.com/docs/about-claude/pricing"),
+               ("openai_model_gpt_6_3_astra", "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"),
+               ("openai_model_gpt_6_astra", "https://developers.openai.com/docs/models/gpt-6-astra"),
+               ("openai_models", "https://developers.openai.com/api/docs/models"),
+               ("openai_pricing", "https://developers.openai.com/api/docs/pricing"),
+               ("openai_deprecations", "https://developers.openai.com/api/docs/deprecations")]
+ALL_PAGES = PAGES + MODEL_PAGES
 # Read at the lock: Anthropic Commercial Terms and Usage Policy; OpenAI terms, usage policies and service terms (web search,
 # data use); Google Gemini API Additional Terms (Grounding with Google Search is not used at t6; paid-tier data use).
 # The URLs are checked at the lock: a page that moved is recorded with its status and its replacement added by hand.
@@ -73,7 +92,7 @@ def main():
         pass
     priv.mkdir(parents=True, exist_ok=True)
     lines = list(HEADER)
-    for name, url in PAGES:
+    for name, url in ALL_PAGES:
         t = datetime.now(timezone.utc).isoformat(timespec="seconds")
         status, body = fetch(url)
         (priv / f"{name}.html").write_bytes(body)

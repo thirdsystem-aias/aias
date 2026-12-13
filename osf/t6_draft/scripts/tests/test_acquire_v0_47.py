@@ -337,7 +337,7 @@ class TestGuards(Base):
             AQ.availability_guard(p)
         allm = {m: {"available": True} for m in N3 + ARMS}
         v134 = {"tag": "v1.34-prereg-rN", "on_origin": True}
-        chk = lambda tag: True
+        chk = lambda: ["v1.34-prereg-r2"]
         p.write_text(json.dumps({"models": {**allm, "gemini-4-carbon": {"available": False}}, "v1_34_prereg": v134}))
         with self.assertRaises(SystemExit) as cm:
             AQ.availability_guard(p, log=lambda *a: None, origin_check=chk)
@@ -361,7 +361,7 @@ class TestGuards(Base):
                     {"v1_34_prereg": {"tag": "v1.34-prereg-rN", "on_origin": True}}):
             p.write_text(json.dumps({"models": allm, **rec}))
             logs = []
-            self.assertEqual(AQ.availability_guard(p, log=logs.append, origin_check=lambda tag: False), [])
+            self.assertEqual(AQ.availability_guard(p, log=logs.append, origin_check=lambda: []), [])
             self.assertTrue(any("record only" in x for x in logs))
         self.assertTrue(any("origin now shows" in x for x in logs))             # a difference from the record is logged
         for bad in (None, {"tag": "v1.34-prereg-rN"}, {"on_origin": False}, {"tag": "x", "on_origin": "yes"}):
@@ -370,19 +370,51 @@ class TestGuards(Base):
                 rec["v1_34_prereg"] = bad
             p.write_text(json.dumps(rec))
             with self.assertRaises(SystemExit) as cm:
-                AQ.availability_guard(p, log=lambda *a: None, origin_check=lambda tag: True)
+                AQ.availability_guard(p, log=lambda *a: None, origin_check=lambda: ["v1.34-prereg-r2"])
             self.assertIn("v1_34_prereg", str(cm.exception))
 
-    def test_v134_origin_check_uses_ls_remote(self):
+    def test_v134_origin_check_matches_the_pattern_and_records_every_tag(self):
+        """S7: one matching function for the writer and the start check; the pattern, not a guessed tag string."""
         calls = []
 
         def runner(cmd, **kw):
             calls.append(cmd)
-            return NS(returncode=0, stdout="abc\trefs/tags/v1.34-prereg-rN\nabc\trefs/tags/v1.34-prereg-rN^{}\n")
-        self.assertTrue(AQ.v1_34_on_origin("v1.34-prereg-rN", exec_fn=runner))
-        self.assertEqual(calls[0][:5], ["git", "ls-remote", "--tags", "origin", "refs/tags/v1.34-prereg-rN*"])
-        self.assertFalse(AQ.v1_34_on_origin("v1.34-prereg-rN", exec_fn=lambda c, **k: NS(returncode=0, stdout="")))
-        self.assertIsNone(AQ.v1_34_on_origin("v1.34-prereg-rN", exec_fn=lambda c, **k: NS(returncode=2, stdout="")))
+            return NS(returncode=0, stdout="abc\trefs/tags/v1.34-prereg-r3\nabc\trefs/tags/v1.34-prereg-r3^{}\n"
+                                           "def\trefs/tags/v1.34-prereg-r1\nxyz\trefs/tags/v1.34-prereg-r1x-other-thing-not\n")
+        tags = AQ.v1_34_tags_on_origin(exec_fn=runner)
+        self.assertEqual(calls[0][:5], ["git", "ls-remote", "--tags", "origin", "refs/tags/v1.34-prereg-r*"])
+        self.assertEqual(tags, ["v1.34-prereg-r1", "v1.34-prereg-r1x-other-thing-not", "v1.34-prereg-r3"])
+        f = AQ.v1_34_field(tags)
+        self.assertTrue(f["on_origin"])
+        self.assertEqual(f["tag"], "v1.34-prereg-r3")
+        self.assertEqual(f["tags_found"], tags)
+        self.assertEqual(AQ.v1_34_tags_on_origin(exec_fn=lambda c, **k: NS(returncode=0, stdout="")), [])
+        self.assertFalse(AQ.v1_34_field([])["on_origin"])
+        self.assertIsNone(AQ.v1_34_tags_on_origin(exec_fn=lambda c, **k: NS(returncode=2, stdout="")))
+        self.assertEqual(AQ.match_v1_34_tags("a\trefs/tags/v1.35-prereg-r1\nb\trefs/tags/v1.34-stage1-scored\n"), [])
+
+    def test_start_check_record_is_written_by_the_guard_and_never_blocks(self):
+        p = Path(self.tmp.name) / "avail2.json"
+        allm = {m: {"available": True} for m in N3 + ARMS}
+        rec = {"models": allm, "v1_34_prereg": AQ.v1_34_field(["v1.34-prereg-r2"])}
+        p.write_text(json.dumps(rec))
+        chk = Path(self.tmp.name) / "start_check.json"
+        # the origin shows the tag: one check recorded, same as the record
+        self.assertEqual(AQ.availability_guard(p, log=lambda *a: None, origin_check=lambda: ["v1.34-prereg-r2"], check_path=chk), [])
+        c = json.loads(chk.read_text())["checks"]
+        self.assertEqual((len(c), c[0]["tags_found"], c[0]["on_origin"], c[0]["same_as_record"]), (1, ["v1.34-prereg-r2"], True, True))
+        # a second invocation appends; a git failure is recorded as not checked and does not block
+        self.assertEqual(AQ.availability_guard(p, log=lambda *a: None, origin_check=lambda: None, check_path=chk), [])
+        c = json.loads(chk.read_text())["checks"]
+        self.assertEqual(len(c), 2)
+        self.assertFalse(c[1]["origin_check_ok"])
+        # a record with no tag found (on_origin false, empty list) is accepted
+        p.write_text(json.dumps({"models": allm, "v1_34_prereg": AQ.v1_34_field([])}))
+        self.assertEqual(AQ.availability_guard(p, log=lambda *a: None, origin_check=lambda: [], check_path=chk), [])
+        c = json.loads(chk.read_text())["checks"]
+        self.assertEqual((c[2]["on_origin"], c[2]["record_on_origin"], c[2]["same_as_record"]), (False, False, True))
+        self.assertEqual(AQ.START_CHECK_PATH.name, "t6_v1_34_start_check_v0_47.json")
+        self.assertIn("check_path=START_CHECK_PATH", inspect.getsource(AQ.collect))
 
     def test_collect_refused_by_models_todo_before_any_network(self):
         with mock.patch.object(AQ, "other_collection_guard", return_value=[1]), \

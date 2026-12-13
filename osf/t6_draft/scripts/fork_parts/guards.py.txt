@@ -218,11 +218,50 @@ def final_call_ids(raw_path):
     return out
 
 
-def v1_34_on_origin(tag, exec_fn=subprocess.run):
-    """git ls-remote for study v1.34's pre-registration tag (read-only). True or False; None if git failed."""
-    r = exec_fn(["git", "ls-remote", "--tags", "origin", f"refs/tags/{tag}*"], cwd=ROOT, capture_output=True, text=True)
+V1_34_PATTERN = "refs/tags/v1.34-prereg-r*"                  # study v1.34 sets N of its tag in its locking commit (S7)
+V1_34_TAG_RE = re.compile(r"refs/tags/(v1\.34-prereg-r[0-9A-Za-z._-]*?)(\^\{\})?")
+START_CHECK_PATH = DATA_DIR / "t6_v1_34_start_check_v0_47.json"
+
+
+def match_v1_34_tags(ls_remote_stdout):
+    """The ONE matching rule for study v1.34's pre-registration tag, shared by the availability writer and by the
+    start-of-collection check: every tag `v1.34-prereg-r<suffix>` that `git ls-remote --tags origin` lists (a peeled
+    `^{}` line counts as its tag). Returns the sorted tag names; empty when none."""
+    found = set()
+    for line in ls_remote_stdout.splitlines():
+        ref = line.split("\t", 1)[-1].strip()
+        m = V1_34_TAG_RE.fullmatch(ref)
+        if m:
+            found.add(m.group(1))
+    return sorted(found)
+
+
+def v1_34_tags_on_origin(exec_fn=subprocess.run, root=None):
+    """git ls-remote (read-only) for every study v1.34 pre-registration tag on origin. A list (empty if none); None if git failed."""
+    r = exec_fn(["git", "ls-remote", "--tags", "origin", V1_34_PATTERN], cwd=ROOT if root is None else root,
+                capture_output=True, text=True)
     if r.returncode != 0:
         return None
-    return f"refs/tags/{tag}" in r.stdout
+    return match_v1_34_tags(r.stdout)
+
+
+def v1_34_field(tags):
+    """The record-only field of the availability record: every tag found, the one shown as `tag` (the last in sort order,
+    None if none), and on_origin (true if any tag is on origin)."""
+    return {"tag": tags[-1] if tags else None, "tags_found": list(tags), "pattern": V1_34_PATTERN, "on_origin": bool(tags)}
+
+
+def write_start_check(tags, record_on_origin, path=None, now=None):
+    """Append this invocation's origin check to the small start-check record (r5c, S7). Written before any call is sent;
+    the completion record cites it. Never blocks."""
+    p = Path(START_CHECK_PATH if path is None else path)
+    rec = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"pattern": V1_34_PATTERN, "checks": []}
+    rec["checks"].append({"utc": now or datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                          "origin_check_ok": tags is not None, "tags_found": tags, "on_origin": (bool(tags) if tags is not None else None),
+                          "record_on_origin": record_on_origin,
+                          "same_as_record": (bool(tags) == record_on_origin) if tags is not None else None})
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
+    return rec
 
 

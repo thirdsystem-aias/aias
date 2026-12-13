@@ -44,14 +44,17 @@ def main():
     print("approvals:", json.dumps(L.state().get("approvals") or {}))
     trig = sorted(p.name for p in AQ.RAW_PATH.parent.glob("t6_guard_*.json"))
     print("guard trigger files (a model stays stopped until --clear-guard):", trig or "none")
+    extra = {m["model_id"] for m in AQ.EXTRA_ARMS}
+
+    def block_of(r):                     # the panel tag keeps block 4x (extra arms) apart from blocks 1 to 3
+        return AQ.BLOCK_KEYS.index((r["phase"], r["condition"], r["run"], "X" if r["model_requested"] in extra else "N3"))
     by = defaultdict(Counter)
     for r in lines:
-        by[(AQ.BLOCKS.index((r["phase"], r["condition"], r["run"])) + 1, r["model_requested"])][r["status"]] += 1
+        by[(block_of(r), r["model_requested"])][r["status"]] += 1
     done = AQ.done_ids()
     for (b, m), c in sorted(by.items()):
-        ans = sum(1 for r in {x["call_id"] for x in lines if x["model_requested"] == m
-                              and AQ.BLOCKS.index((x["phase"], x["condition"], x["run"])) + 1 == b} if r in done)
-        print(f"  block {b} {AQ.BLOCKS[b - 1]} {m:17s} lines {sum(c.values()):4d} answered {ans:4d} {dict(c)}")
+        ans = sum(1 for r in {x["call_id"] for x in lines if x["model_requested"] == m and block_of(x) == b} if r in done)
+        print(f"  block {AQ.BLOCK_LABELS[b]} {AQ.BLOCKS[b]} {m:17s} lines {sum(c.values()):4d} answered {ans:4d} {dict(c)}")
     jr = [json.loads(l) for l in AQ.BATCH_LOG.read_text().splitlines()] if AQ.BATCH_LOG.exists() else []
     created = [e for e in jr if e["event"] == "created"]
     print(f"batches created: {len(created)}; open (in flight or left by a stopped run): "

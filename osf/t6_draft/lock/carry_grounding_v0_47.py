@@ -4,11 +4,11 @@
 Study v1.22 Stage 2 needs t6's scored outputs, so t6's single scoring run writes Grounding as PENDING. After Stage 2 has run,
 this script writes the carried verdict as its own record, osf/v47/data/v47_grounding_carried.json, once. It refuses unless
   1. the tag `v1.22-stage2-scored` is on origin (`git ls-remote`), and its commit is present locally;
-  2. the file given (`--stage2-file`, named `v122_stage2.json`) is byte-equal to `outputs/stage2/v122_stage2.json` at that commit.
+  2. the file given (`--stage2-file`, named `v122_stage2.json`) is byte-equal to `osf/methodology/v1_22/outputs/stage2/v122_stage2.json` at that commit.
 It stores the SHA-256, the tag and the commit, the carried object, and the reduced-panel label (the scorer's own rule: a t6
 panel of two models in the carried object). The record is written once and never overwritten. No model call.
 
-Usage: python3 osf/v47/lock/carry_grounding_v0_47.py --stage2-file PATH [--path-in-repo outputs/stage2/v122_stage2.json] [--dry-run]
+Usage: python3 osf/v47/lock/carry_grounding_v0_47.py --stage2-file PATH [--path-in-repo osf/methodology/v1_22/outputs/stage2/v122_stage2.json] [--dry-run]
 """
 import argparse
 import datetime
@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(os.environ.get("AIAS_ROOT", str(Path(__file__).resolve().parents[3])))
 sys.path.insert(0, str(ROOT / "osf/v47/scripts"))
 TAG = "v1.22-stage2-scored"
-PATH_IN_REPO = "outputs/stage2/v122_stage2.json"
+PATH_IN_REPO = "osf/methodology/v1_22/outputs/stage2/v122_stage2.json"
 OUT = ROOT / "osf/v47/data/v47_grounding_carried.json"
 
 
@@ -56,6 +56,8 @@ def file_at_commit(commit, path, root=ROOT):
 
 def build_record(stage2_file, root=ROOT, now=None, path_in_repo=PATH_IN_REPO, label_fn=None):
     p = Path(stage2_file)
+    if not p.is_file():
+        raise SystemExit(f"REFUSED: --stage2-file {p} does not exist or is not a file")
     if p.name != "v122_stage2.json":
         raise SystemExit(f"REFUSED: the carried file must be v122_stage2.json, not {p.name}")
     commit = tag_commit_on_origin(root)

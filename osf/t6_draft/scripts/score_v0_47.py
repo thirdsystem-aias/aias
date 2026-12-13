@@ -41,9 +41,9 @@ Tests (r1 section 2; thresholds = t5's):
                                        without t5 or with < 2 models common to all three waves. Decay rho45 - rho46,
                                        paired bootstrap (seed 470045), descriptive.
   Component legs            seed 470046 (Coverage, Sentiment: NOT MEASURED without locked scores); Grounding: PENDING at
-                            t6's single run, carried afterwards from v1.22 Stage 2 HB45_t4t6 (--v122-grounding); Ranking: NOT RETESTED at t6.
+                            t6's single run, carried afterwards from v1.22 Stage 2 HB45_t4t6 by lock/carry_grounding_v0_47.py (the only route); Ranking: NOT RETESTED at t6.
 Modes: --synthetic T4DIR T6DIR [--t5-dir T5DIR] (output T6DIR/_score) | --run (refuses unless the lock tag
-and v0.47-acquisition-locked are on origin). [T5-PENDING]: the t5 inputs (carried H_Stab_Presence, unit table for G4)
+and v0.47-acquisition-locked are on origin). The t5 inputs (carried H_Stab_Presence, unit table for G4)
 are supplied by path; --run requires all of them, the J1 record included.
 """
 import argparse
@@ -62,7 +62,7 @@ V45_SCRIPTS = HERE.parents[1] / "v45" / "scripts"
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(V45_SCRIPTS))
 import score_v0_45 as V        # noqa: E402  (t5's locked scorer, unchanged)
-import budget_v0_47 as BG      # noqa: E402  (prices GPT-6.2 Astra; v0.45's table would cost it at $0)
+import budget_v0_47 as BG      # noqa: E402  (prices GPT-6.3 Astra; v0.45's table would cost it at $0)
 import numpy as np             # noqa: E402
 import acquire_v0_47 as AQ     # noqa: E402  (the one place the lock tag is written)
 
@@ -90,6 +90,7 @@ PRIMARY_V122 = "v122_stage2.json"       # the only file accepted as the carried 
 SEEDS = {"H_Stab3m_Presence": 470041, "H_Stab3m_Consistency": 470043, "H_Stab3m_Search_Presence": 470044,
          "descriptives": 470045, "components": 470046, "H_Series_Presence": 470047}
 GAP_DAYS = {"t4": (75, 110), "t5": (55, 90)}
+PING_COST_USD = 0.000984                 # the three S0 pings of the GPT-6.3 Astra interface check (section 4.5), reported in MC_Budget
 
 
 class Halt(RuntimeError):
@@ -260,10 +261,10 @@ def _num_eq(want, got):
 
 
 def t5_parity(w4, w5, unit_table):
-    """Gate G4 [T5-PENDING] (r1 section 5.3): pi (common t4/t5 panel, S0 and S1) and phi (N3, S0) recomputed here from
+    """Gate G4 (r1 section 5.3): pi (common t4/t5 panel, S0 and S1) and phi (N3, S0) recomputed here from
     v0.45's coded t5 tables equal v0.45's scored unit table (v45_unit_table.csv) exactly."""
     if unit_table is None:
-        return {"pass": None, "note": "v0.45 unit table not supplied [T5-PENDING]"}
+        return {"pass": None, "note": "v0.45 unit table not supplied"}
     rows = {(r["substrate"], r["brand"]): r for r in csv.DictReader(open(unit_table, newline="", encoding="utf-8"))}
     bad = []
     for c in ("S0", "S1"):
@@ -283,7 +284,7 @@ def t5_parity(w4, w5, unit_table):
 def extra_arms(raw6, A6, B6, brands, w4, w6, w5=None):
     """Descriptives (r1 section 2.9 item 2; r2 section 4.3): per extra arm AND per slot replacement (Carbon), completeness,
     served IDs, pi_hat (S0, Phase B), run-pair reliability, and provider continuity rho_pw with its partner: an extra arm
-    with its N3 partner at t6 (and, for GPT-6.2 Astra, at t4); the replacement with the model it replaces at t4 and t5
+    with its N3 partner at t6 (and, for GPT-6.3 Astra, with GPT-6 Astra at t4); the replacement with the model it replaces at t4 and t5
     (v0.45 section 4.3 rule 3)."""
     arms = EXTRA_ARMS + list(SLOT_REPLACEMENT)
     calls = [r for r in C.dedupe_calls(raw6) if r.get("model_requested") in arms]
@@ -403,7 +404,9 @@ def grounding_carried(path, commit=None):
     """Grounding leg (section 2.7): study v1.22's HB45_t4t6 is the same test (t4 -> t6, G*), and t6 carries v1.22's
     verdict (v0.45 section 2.6 sets the same rule). Only v1.22's `v122_stage2.json` is accepted (any other file name
     is refused); its SHA-256 and the commit it was read at are stored. When the carried object's t6 panel holds two
-    models the carried verdict is labelled "reduced panel at t6" (r4, S2). Without it: PENDING (r5): the one-time carry after v1.22 Stage 2 writes the record."""
+    models the carried verdict is labelled "reduced panel at t6" (r4, S2). The scorer itself always calls this without a
+    file, so it writes PENDING (r5): lock/carry_grounding_v0_47.py is the only route to a carried record, and it
+    uses this function for the label only, after its own tag, commit and byte checks."""
     if not path:
         return {"verdict": "PENDING", "reason": "carried from study v1.22 Stage 2 (HB45_t4t6) after t6's single scoring run: "
                 "Stage 2 needs t6's scored outputs, so the verdict cannot exist when t6 scores; t6 computes no Grounding test",
@@ -418,7 +421,7 @@ def grounding_carried(path, commit=None):
            "rule": "one test, one owner (v0.45 section 2.6 precedent; section 2.7); no t6 seed is used"}
     if isinstance(panel, list) and len(panel) == 2:
         out["panel_label"] = ("reduced panel at t6: G*_t6 on Claude Fable 5.2 and GPT-6 Astra, G*_t4 on three models; "
-                              "a like-for-like two-model retest is requested from study v1.34's lane")
+                              "a like-for-like two-model retest is requested of study v1.34")
     elif isinstance(panel, list):
         out["panel_label"] = f"t6 panel of the carried test: {panel}"
     return out
@@ -530,6 +533,18 @@ def brand_rows_t6(w6, t3):
     return rows
 
 
+def load_dir_hashed(d, raw_name, label, sink):
+    """V.load_dir, and the SHA-256 of every file it reads (the raw file and each coded table that exists) into `sink`
+    under "<label>/<relative path>" (section 5.2)."""
+    out = V.load_dir(d, raw_name)
+    d = Path(d)
+    files = [d / raw_name] + [d / "coded" / f"{raw}_phase_{ph}.csv" for raw in C.SUB_MAP for ph in ("a", "b")]
+    for f in files:
+        if f.exists():
+            sink[f"{label}/{f.relative_to(d).as_posix()}"] = hashlib.sha256(f.read_bytes()).hexdigest()
+    return out
+
+
 def file_at_tag_equal(path, tag, rel):
     """True if the file on disk equals `rel` at git tag `tag` (read-only)."""
     r = subprocess.run(["git", "-C", str(ROOT), "show", f"{tag}:{rel}"], capture_output=True)
@@ -566,11 +581,11 @@ def score(t4, t6, cfg, t5=None, extras=None, enforce=True, brand=False, require_
     if slot_changed:
         for name, h in hyps.items():               # "model changed (Google slot)" on every verdict the slot is part of (N11)
             ms = h.get("models") or V.common_models(w4, w6, h.get("condition", "S0"))
-            if SLOT_ID in ms and h.get("verdict") != "UNDETERMINED":
+            if SLOT_ID in ms:
                 h["slot_label"] = SLOT_LABEL
     parts = {"Presence": {"verdict_from": "H_Stab3m_Presence"}, "Consistency": {"verdict_from": "H_Stab3m_Consistency"},
              "Ranking": {"verdict": "NOT RETESTED", "reason": "v1.14's H3 used t5; t6 stores the S0 category answers (section 2.7)"}}
-    parts["Grounding"] = grounding_carried(extras.get("grounding_carried"), extras.get("grounding_commit"))
+    parts["Grounding"] = grounding_carried(None)            # always PENDING here; the carry script is the only route (section 2.7)
     for name in ("Coverage", "Sentiment"):
         f4, f6, gate = (extras.get("components") or {}).get(name, (None, None, None))
         parts[name] = component_leg(name, f4, f6, gate, cfg, brands, SEEDS["components"])
@@ -594,7 +609,9 @@ def score(t4, t6, cfg, t5=None, extras=None, enforce=True, brand=False, require_
                 "MC_Served_change": {"t4_t6": relabel(served_with_slot(w4, w6, t6[0]), {"t5": "t6"}),
                                      "t5_t6": relabel(served_with_slot(w5, w6, t6[0]), {"t4": "t5", "t5": "t6"}) if w5 is not None else None},
                 "MC_Budget": {"t6_calls_usd": round(sum(BG.record_cost(r) for r in t6[0]), 4),
-                              "judge_reserve_usd": BG.JUDGE_RESERVE_USD, "cap_usd": BG.BUDGET_CAP_USD}})
+                              "judge_reserve_usd": BG.JUDGE_RESERVE_USD, "cap_usd": BG.BUDGET_CAP_USD,
+                              "interface_ping_usd": PING_COST_USD,
+                              "interface_ping_note": "GPT-6.3 Astra interface ping of 2026-12-12 (record gpt63_interface_ping_v0_47.json), paid before the lock; not part of t6_calls_usd"}})
     d46 = V.descriptives(w4, w6)
     desc = {"t4_t6": relabel(d46, {"t5": "t6"})}
     if w5 is not None:
@@ -645,13 +662,11 @@ def main():
     ap.add_argument("--t5-dir", help="t5_raw.jsonl + coded/ (synthetic, or v0.45's locked outputs); REQUIRED by --run")
     ap.add_argument("--t5-unit-table", help="v0.45's v45_unit_table.csv (gate G4); REQUIRED by --run")
     ap.add_argument("--t5-verdicts", help="v0.45's v45_verdicts.json (carried rho45); REQUIRED by --run")
-    ap.add_argument("--v122-grounding", help="v1.22 Stage 2's HB45_t4t6 verdict (JSON) to carry as t6's Grounding leg")
     ap.add_argument("--t4-dir")
     ap.add_argument("--t6-dir", help="--run: t6_raw.jsonl + coded/")
     ap.add_argument("--t4-brand-table")
     ap.add_argument("--availability", help="the availability record; REQUIRED by --run (section 5.2)")
     ap.add_argument("--j1", help="the J1 record of the successor v0.23 judge (judge_parity_J1_v0_45.json): its t4 codes keep the judge constant; REQUIRED by --run, which refuses a record whose verdict.pass is not true")
-    ap.add_argument("--v122-commit", help="the commit of study v1.22's repository the carried verdict was read at (stored)")
     ap.add_argument("--component", action="append", default=[], metavar="NAME=T4CSV,T6CSV,GATE",
                     help="Coverage or Sentiment component files and gate; without one the leg is NOT MEASURED")
     ap.add_argument("--draws", type=int, default=None, help="tests only")
@@ -672,8 +687,7 @@ def main():
             print("[v47] REFUSED: the J1 record does not show verdict.pass true; t4's v0.23 codes would come from two judges",
                   file=sys.stderr)
             return 3
-    extras = {"t5_unit_table": a.t5_unit_table, "t4_brand_table": a.t4_brand_table, "grounding_carried": a.v122_grounding,
-              "grounding_commit": a.v122_commit, "inputs_sha256": {}}
+    extras = {"t5_unit_table": a.t5_unit_table, "t4_brand_table": a.t4_brand_table, "inputs_sha256": {}}
     sha = lambda f: hashlib.sha256(Path(f).read_bytes()).hexdigest()
     if a.t5_verdicts:
         extras["carried45"] = json.load(open(a.t5_verdicts, encoding="utf-8"))["verdicts"]["H_Stab_Presence"]
@@ -695,7 +709,9 @@ def main():
         f4, f6, gate = rest.split(",")
         comps[name] = (f4, f6, gate)
     extras["components"] = comps
-    t5 = V.load_dir(a.t5_dir, "t5_raw.jsonl") if a.t5_dir else None
+    t5 = load_dir_hashed(a.t5_dir, "t5_raw.jsonl", "t5", extras["inputs_sha256"]) if a.t5_dir else None
+    if a.t4_brand_table:
+        extras["inputs_sha256"]["t4_brand_table"] = sha(a.t4_brand_table)
     if a.run:
         if a.draws:
             ap.error("--draws is for tests only")
@@ -716,7 +732,8 @@ def main():
         d4, d6 = Path(a.synthetic[0]).resolve(), Path(a.synthetic[1]).resolve()
         dest = d6 / "_score"
     try:
-        out, rows, brand_rows = score(V.load_dir(d4, "t4_raw.jsonl"), V.load_dir(d6, "t6_raw.jsonl"), cfg, t5=t5,
+        out, rows, brand_rows = score(load_dir_hashed(d4, "t4_raw.jsonl", "t4", extras["inputs_sha256"]),
+                                      load_dir_hashed(d6, "t6_raw.jsonl", "t6", extras["inputs_sha256"]), cfg, t5=t5,
                                       extras=extras, brand=True, require_availability=a.run)
     except Halt as e:
         print(f"[v47] HALT: {e}", file=sys.stderr)

@@ -98,7 +98,7 @@ def main(argv=None):
         "remote_tag_refs": remote,
         "recorded_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "repository": git("remote", "get-url", "origin", check=False),
-        "osf_deposit": "https://osf.io/ec6wh/ (osfstorage: v47/prereg with its scripts/, lock/ and sensitivity/ subfolders and LOCK_STEPS.md; v47/anchor)",
+        "osf_deposit": "https://osf.io/ec6wh/ (osfstorage: v47/prereg with its scripts/, lock/ and sensitivity/ subfolders, LOCK_STEPS.md and the five CHANGES files; v47/anchor)",
         "locked_files": files, "frozen_inputs": frozen,
         "coder_pin": {"path": CODER, "git_blob": coder_blob},
         "fork_source": {"tag": "v0.45-prereg-r1", "commit": FORK_SOURCE, "path": "osf/v45/scripts/acquire_v0_45.py"},

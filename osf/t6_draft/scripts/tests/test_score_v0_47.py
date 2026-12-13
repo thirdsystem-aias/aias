@@ -244,14 +244,20 @@ class TestCarbonSlot(Base):
         self.assertFalse(b["pass"])
         self.assertIn("gemini-4-carbon", b["not_available"])
 
-    def test_grounding_leg_is_carried_from_v122_and_not_computed(self):
+    def test_grounding_leg_is_pending_at_scoring_and_carried_only_by_the_carry_function(self):
         d = self.tmp / "g122"
         d.mkdir(exist_ok=True)
         f = d / "v122_stage2.json"
         f.write_text(json.dumps({"HB45_t4t6": {"verdict": "CONFIRMED", "rho": 0.61, "seed": 122452,
                                                "t6_panel": ["claude-fable-5-2", "gpt-6-astra"]}}))
-        out, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5, extras={"grounding_carried": f, "grounding_commit": "abc1234"})
-        g = out["parts"]["Grounding"]
+        # S5: the scorer has no route for a carried verdict: a file in extras is ignored, and the CLI has no such option
+        out0, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5, extras={"grounding_carried": f, "grounding_commit": "abc1234"})
+        self.assertEqual(out0["parts"]["Grounding"]["verdict"], "PENDING")
+        import subprocess
+        h = subprocess.run([sys.executable, str(HERE.parent / "score_v0_47.py"), "--help"], capture_output=True, text=True).stdout
+        self.assertNotIn("--v122-grounding", h)
+        self.assertNotIn("--v122-commit", h)
+        g = SC.grounding_carried(f, "abc1234")                 # the function the carry script uses for the label
         self.assertEqual(g["verdict"], "CARRIED")
         self.assertEqual(g["carried"]["HB45_t4t6"]["seed"], 122452)
         self.assertEqual(len(g["inputs_sha256"]), 64)
@@ -263,7 +269,7 @@ class TestCarbonSlot(Base):
         other = d / "hb45_t4t6.json"
         other.write_text(f.read_text())
         with self.assertRaises(SC.Halt):
-            SC.score(self.t4, self.t6c, CFG, t5=self.t5, extras={"grounding_carried": other})
+            SC.grounding_carried(other)
         # a locked component score for Grounding is ignored: the leg has one owner
         out2, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5, extras={"components": {"Grounding": (f, f, "PASS")}})
         self.assertEqual(out2["parts"]["Grounding"]["verdict"], "PENDING")
@@ -375,6 +381,32 @@ class TestR4Outputs(Base):
         self.assertNotIn("slot_label", one["H_Stab3m_Presence"])
         self.assertNotIn("slot_label", one["H_Stab3m_Search_Presence"])
 
+    def test_every_verdict_with_the_slot_carries_the_label_undetermined_included(self):
+        out, _ = SC.score(self.t4, self.t6c, CFG, t5=None)             # no t5: the series verdict is UNDETERMINED
+        h = out["verdicts"]["H_Series_Presence"]
+        self.assertEqual(h["verdict"], "UNDETERMINED")
+        self.assertIn("model changed (Google slot)", h["slot_label"])
+
+    def test_inputs_sha256_covers_every_file_load_dir_reads(self):
+        import hashlib
+        sink = {}
+        d = self.tmp / "t6c"
+        out = SC.load_dir_hashed(d, "t6_raw.jsonl", "t6", sink)
+        self.assertEqual(len(out), 3)
+        self.assertIn("t6/t6_raw.jsonl", sink)
+        coded = [k for k in sink if k.startswith("t6/coded/")]
+        self.assertGreaterEqual(len(coded), 2)
+        for k, v in sink.items():
+            self.assertEqual(v, hashlib.sha256((d / k[len("t6/"):]).read_bytes()).hexdigest(), k)
+        on_disk = sorted(str(p.relative_to(d)) for p in (d / "coded").glob("*.csv"))
+        self.assertEqual(sorted(k[len("t6/"):] for k in coded), on_disk)        # every coded table that exists is hashed
+
+    def test_mc_budget_reports_the_interface_ping(self):
+        out, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5)
+        b = out["manipulation_checks_t6"]["MC_Budget"]
+        self.assertEqual(b["interface_ping_usd"], 0.000984)
+        self.assertIn("2026-12-12", b["interface_ping_note"])
+
     def test_run_requires_the_availability_record(self):
         with self.assertRaises(SC.Halt):
             SC.score(self.t4, self.t6c, CFG, t5=self.t5, require_availability=True)
@@ -423,7 +455,7 @@ class TestR4Outputs(Base):
     def test_j1_and_component_options_are_in_the_cli(self):
         import subprocess
         h = subprocess.run([sys.executable, str(HERE.parent / "score_v0_47.py"), "--help"], capture_output=True, text=True).stdout
-        for opt in ("--j1", "--component", "--v122-commit", "--availability"):
+        for opt in ("--j1", "--component", "--availability"):
             self.assertIn(opt, h)
 
 

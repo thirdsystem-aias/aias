@@ -13,10 +13,11 @@ Format (checkable with `shasum -a 256 -c`):
     <sha256>  <path relative to the repository root>
 Listed: every file in osf/v47/prereg/ except the manifest itself (the locking text, the probe file and its parity record, the
 cost estimate, the dry run, the availability template, the vendor-terms record, the GPT-6.3 Astra interface record, the
-CHANGES files); the v0.47 scripts, fork parts and tests; the sensitivity script; the dependency list (scripts/dependencies_v0_47.txt,
-itself listed) and the files it names. NOT listed: osf/v47/anchor/DEVIATIONS.md (entries are appended after the lock; its lock-time
-text is fixed by the tag), osf/v47/data (written after the lock), osf/v47/lock (helpers), __pycache__. acquire_v0_47.py --collect
-checks every listed file against its recorded SHA-256 on disk (lock_guard).
+CHANGES files); the v0.47 scripts, fork parts and tests; the lock helpers (osf/v47/lock, so the anchor and the lock guard hash
+them); the sensitivity script; the dependency list (scripts/dependencies_v0_47.txt, itself listed) and the files it names.
+NOT listed: osf/v47/anchor/DEVIATIONS.md (entries are appended after the lock; its lock-time text is fixed by the tag),
+osf/v47/data (written after the lock), __pycache__. acquire_v0_47.py --collect checks every listed file against its recorded
+SHA-256 on disk (lock_guard).
 `--check-upload` is the pre-deposit scan: no DESIGN_NOTES.md, no vendor-pages folder or saved vendor page, none of the held-study
 names, no local user-folder path, no internal process name, no key-like string,
 and the employer's name only in the locking text's declaration (it must not appear in any other deposited file). It names the file
@@ -60,7 +61,7 @@ def frozen_lines():
 def files():
     out = sorted(p for p in (V47 / "prereg").rglob("*") if p.is_file() and p != MANIFEST and not p.name.startswith(".")
                  and p.name != "DESIGN_NOTES.md" and "vendor_pages" not in p.parts)
-    for sub in ("scripts", "scripts/fork_parts", "scripts/tests", "sensitivity", "sensitivity/tests"):
+    for sub in ("scripts", "scripts/fork_parts", "scripts/tests", "lock", "sensitivity", "sensitivity/tests"):
         d = V47 / sub
         if d.exists():
             out += sorted(p for p in d.iterdir() if p.is_file() and p.suffix in (".py", ".txt", ".sh"))
