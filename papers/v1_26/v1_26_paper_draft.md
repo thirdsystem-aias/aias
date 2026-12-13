@@ -46,9 +46,7 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 
 Pre-registration: \texttt{v1.26-prereg-r1} (commit \texttt{f0eff7d400}), locked on 3 December 2026 and deposited on OSF\\
 (\texttt{ec6wh}, \texttt{methodology/v1\_26/}) before the first v1.26 call\\[4pt]
-Collection: 5 December 2026, 10:08 to 14:13 UTC; scored once, 14:17 UTC the same day\\[20pt]
-
-\textbf{DRAFT, not published.}
+Collection: 5 December 2026, 10:08 to 14:13 UTC; scored once, 14:17 UTC the same day\\
 
 \end{center}
 \end{titlepage}
