@@ -1,0 +1,101 @@
+{
+  "what": "OSF deposit of the files changed by post-lock Entries PL-3 and PL-4 (Gemini 4 Argon redirected to Gemini 4 Carbon)",
+  "study": "v1.29",
+  "prereg_tag": "v1.29-prereg-r1",
+  "source_commit": "b5257827c9f50ac44933cbe386fca9319bc50170",
+  "osf_node": "ec6wh",
+  "osf_folder": "methodology/v1_29/",
+  "uploaded_utc": "2026-12-13T00:55Z",
+  "staged_with": "git archive at source_commit",
+  "checks_before_upload": [
+    "SHA-256 of every staged file equals the source commit's",
+    "no local paths, held-study names or key-like strings",
+    "no secret value found in any staged file",
+    "uploader dry run listed 6 new files and 2 updates"
+  ],
+  "verified": "SHA-256 of every file read back from the public OSF API equals the staged file",
+  "approval": "the pre-registrant approved this deposit on 2026-12-12 at 16:42 CT (PL-3) and 18:40 CT (PL-4)",
+  "before_first_call": "yes; the first collection call is not before 2026-12-19T06:00:00Z",
+  "files": [
+    {
+      "path": "osf/methodology/v1_29/data/availability_v1_29.json",
+      "osf_path": "methodology/v1_29/data/availability_v1_29.json",
+      "sha256": "46e7fb8b746b828f284067d0710806501586c1c4e48c7ecfcc3fb25940c0bf20",
+      "bytes": 1186,
+      "osf_id": "6b1ded04be0a1cc4f51bbc8b",
+      "osf_modified_utc": "2026-12-13T00:55:32",
+      "action": "new",
+      "entry": "PL-3"
+    },
+    {
+      "path": "osf/methodology/v1_29/dryrun/dry_run_acquire_v1_29.json",
+      "osf_path": "methodology/v1_29/dryrun/dry_run_acquire_v1_29.json",
+      "sha256": "28bdcaf07b6ca64fdb84a287e3295ae8311967394d977e21b2f01c4f124fcf12",
+      "bytes": 907,
+      "osf_id": "6b1ded091d06bbf5216cdc08",
+      "osf_modified_utc": "2026-12-13T00:55:38",
+      "action": "new",
+      "entry": "PL-3"
+    },
+    {
+      "path": "osf/methodology/v1_29/dryrun/dry_run_score_v1_29.json",
+      "osf_path": "methodology/v1_29/dryrun/dry_run_score_v1_29.json",
+      "sha256": "35dfd89a59dd1f8493f8bbdfe2532dae6319e0ece48b7212da4f4cdf432952d7",
+      "bytes": 2000,
+      "osf_id": "6b1ded0e6fb5688e367c8d02",
+      "osf_modified_utc": "2026-12-13T00:55:42",
+      "action": "new",
+      "entry": "PL-4"
+    },
+    {
+      "path": "osf/methodology/v1_29/postlock/DEVIATIONS_continued_v1_29.md",
+      "osf_path": "methodology/v1_29/postlock/DEVIATIONS_continued_v1_29.md",
+      "sha256": "01d79cd6855f2b0670815734221c62810baae008cc65d6cd90d98635d895667f",
+      "bytes": 18106,
+      "osf_id": "6b1679303c6ee303fca16864",
+      "osf_modified_utc": "2026-12-13T00:55:45",
+      "action": "overwrite (OSF keeps the earlier version)",
+      "entry": "PL-3, PL-4"
+    },
+    {
+      "path": "osf/methodology/v1_29/prereg/LOCK_MANIFEST_v1_29.sha256",
+      "osf_path": "methodology/v1_29/prereg/LOCK_MANIFEST_v1_29.sha256",
+      "sha256": "8c22e047bbe274f930de5445d7d142f94f6cde802108538d2dd03d42c2af13cd",
+      "bytes": 8266,
+      "osf_id": "6b1650d406d5b3238615194b",
+      "osf_modified_utc": "2026-12-13T00:55:49",
+      "action": "overwrite (OSF keeps the earlier version)",
+      "entry": "PL-3, PL-4"
+    },
+    {
+      "path": "osf/methodology/v1_29/scripts/acquire_v1_29.py",
+      "osf_path": "methodology/v1_29/scripts/acquire_v1_29.py",
+      "sha256": "f9417620cfb91d44123c985efe7f75ad38cdaff7a9b3136f6bc0712ebd6c0806",
+      "bytes": 29351,
+      "osf_id": "6b1ded1afde4592bdf1bbde8",
+      "osf_modified_utc": "2026-12-13T00:55:54",
+      "action": "new",
+      "entry": "PL-3"
+    },
+    {
+      "path": "osf/methodology/v1_29/scripts/score_v1_29.py",
+      "osf_path": "methodology/v1_29/scripts/score_v1_29.py",
+      "sha256": "76d73d3d1c06b537cf59413b1b8c5ddadbe8e744392304ce0d3f98bc8ca7cdf8",
+      "bytes": 66549,
+      "osf_id": "6b1ded1dfde4592bdf1bbdfc",
+      "osf_modified_utc": "2026-12-13T00:55:57",
+      "action": "new",
+      "entry": "PL-4"
+    },
+    {
+      "path": "osf/methodology/v1_29/scripts/tests/test_v1_29.py",
+      "osf_path": "methodology/v1_29/scripts/tests/test_v1_29.py",
+      "sha256": "e5185a904a5af1c8695f0506ab4a74664da3cffb405fff1d5ab13afe6bd4a058",
+      "bytes": 29667,
+      "osf_id": "6b1ded228392b07cc67c8bb8",
+      "osf_modified_utc": "2026-12-13T00:56:02",
+      "action": "new",
+      "entry": "PL-4"
+    }
+  ]
+}
