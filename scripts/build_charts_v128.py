@@ -42,6 +42,8 @@ IND_NAME = {"INS": "car insurance", "HOT": "hotels", "GRO": "grocery", "QSR": "f
             "PHA": "pharmacies", "CVF": "convenience/fuel", "FAS": "luxury fashion"}
 IND_COL = dict(zip(IND, ["indigo", "warm", "teal", "blue", "green_t1", "magenta", "yellow", "indigo_t2"]))
 SOURCE = "Source: AIAS™ Methodology v1.28 | pre-registration " + TAG + " | outputs/v128_verdicts.json | Third System™"
+SOURCE_TABLE = ("Source: AIAS™ Methodology v1.28 | pre-registration " + TAG
+                + " | outputs/v128_verdicts.json, outputs/v128_unit_table.csv | Third System™")
 r3 = lambda x: f"{x:.3f}"
 
 
@@ -88,7 +90,7 @@ def _save(fig, key, verdict):
     _, _, _, vy, sy = cs._compute_positions(fig)
     fig.text(cs.LEFT_X, vy, verdict, fontsize=cs.FONT_SIZES["verdict"], color=cs.INDIGO, fontstyle="italic",
              ha="left", va="bottom")
-    fig.text(cs.LEFT_X, sy, SOURCE, fontsize=cs.FONT_SIZES["source"], color=cs.GRAY, fontstyle="italic",
+    fig.text(cs.LEFT_X, sy, SOURCE_TABLE if key in (1, 3) else SOURCE, fontsize=cs.FONT_SIZES["source"], color=cs.GRAY, fontstyle="italic",
              ha="left", va="bottom")
     OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / f"{NAMES[key]}.pdf", **cs.SAVEFIG_PARAMS)
@@ -138,8 +140,8 @@ def chart_01(V, rows):
     scatter(ax, ranked(rows, "il", "cov_star"))
     ax.set_xlabel("identity load, rank within industry (centred)", fontsize=9)
     ax.set_ylabel("Cov*, rank within industry (centred)", fontsize=9)
-    _box(ax, f"ρ_w = {r3(pr['rho_w'])}, n = {h['n']}\npermutation p = {r3(pr['p_perm_two_sided'])}\n"
-             f"bootstrap 95%: {r3(ci[0])} to {r3(ci[1])}", x=0.97, y=0.03, ha="right", va="bottom")
+    _box(ax, f"$\\rho_{{w}}$ = {r3(pr['rho_w'])}, n = {h['n']}\npermutation p = {r3(pr['p_perm_two_sided'])}\n"
+             f"bootstrap 95%:\n{r3(ci[0])} to {r3(ci[1])}", x=1.03, y=0.0, ha="left", va="bottom")
     fig.subplots_adjust(top=0.80, bottom=0.14, left=0.10, right=0.78)
     _header(fig, 1, f"{h['n']} brands rated on Cov* and identity-load eligible, eight industries; panel N3.",
             "Positive identity load: named more often in cultural than in category questions (v0.44 answers).")
@@ -149,7 +151,7 @@ def chart_01(V, rows):
 
 def chart_02(V):
     h, b = V["primary"]["h35"], V["bootstrap"]
-    items = [("ρ_w(IL, Cov*), primary", h["primary"]["rho_w"], b["rho_w"]["ci95"]),
+    items = [("$\\rho_{w}$(IL, Cov*), primary", h["primary"]["rho_w"], b["rho_w"]["ci95"]),
              ("partial ρ(IL, Cov* | P), robust", h["robust"]["partial_rho_given_P"], b["partial"]["ci95"])]
     fig, ax = plt.subplots(figsize=cs.FIGSIZE["hero_short"])
     ax.axvspan(-0.15, 0.15, color=cs.PALETTE["gray_light"], alpha=0.45, zorder=0)
@@ -159,7 +161,8 @@ def chart_02(V):
         y = len(items) - i
         ax.plot(c, [y, y], color=cs.INDIGO, lw=1.6, zorder=2)
         ax.scatter([v], [y], s=46, color=cs.INDIGO, zorder=3)
-        ax.text(v, y + 0.2, f"{r3(v)}  [{r3(c[0])}, {r3(c[1])}]", fontsize=7.6, color=cs.INDIGO, ha="center")
+        ax.text(v, y + 0.2, f"{r3(v)}  [{r3(c[0])}, {r3(c[1])}]", fontsize=7.6, color=cs.INDIGO, ha="center",
+                bbox=dict(fc="white", ec="none", pad=1.2), zorder=4)
     ax.set_yticks([2, 1])
     ax.set_yticklabels([i[0] for i in items], fontsize=8.2)
     ax.set_ylim(0.4, 2.7)
@@ -169,7 +172,7 @@ def chart_02(V):
     ax.tick_params(labelsize=8.5)
     fig.subplots_adjust(top=0.70, bottom=0.22, left=0.30, right=0.97)
     _header(fig, 2, f"n = {b['n']}; {b['rho_w']['n_draws']:,} within-industry bootstrap draws (descriptive).",
-            "Gray: |ρ| < 0.15 (null band). Indigo: |ρ| ≥ 0.30 (with p < 0.05, a confirmation).")
+            "Gray: |ρ| < 0.15 (null band). Indigo: |ρ| at least 0.30 (a confirmation if negative, with p < 0.05).")
     _save(fig, 2, f"H35_IL_Robust: partial band {h['robust']['partial_band']}, cell "
                   f"{V['primary']['verdicts']['robust_cell']}; p = {r3(h['robust']['p_perm_two_sided'])}")
 
@@ -180,12 +183,12 @@ def chart_03(V, rows):
     scatter(ax, ranked(rows, "il", "se_excess"))
     ax.set_xlabel("identity load, rank within industry (centred)", fontsize=9)
     ax.set_ylabel("excess share in with-whom and how-feeling situations,\nrank within industry (centred)", fontsize=9)
-    _box(ax, f"ρ_w = {r3(c['rho_w'])}, n = {c['n']}\npermutation p = {r3(c['p_perm_two_sided'])}",
-         x=0.97, y=0.03, ha="right", va="bottom")
+    _box(ax, f"$\\rho_{{w}}$ = {r3(c['rho_w'])}, n = {c['n']}\npermutation p = {r3(c['p_perm_two_sided'])}",
+         x=1.03, y=0.0, ha="left", va="bottom")
     fig.subplots_adjust(top=0.80, bottom=0.14, left=0.12, right=0.78)
     _header(fig, 3, "Excess: observed share of a brand's mentions in the four situations minus the situation-blind share.",
             "Predicted sign: positive (culture-led brands lean towards social and emotional situations).")
-    _save(fig, 3, f"H35_IL_CueType: {V['primary']['verdicts']['cue_type']} (|ρ_w| between 0.15 and 0.30)")
+    _save(fig, 3, f"H35_IL_CueType: {V['primary']['verdicts']['cue_type']} (|$\\rho_{{w}}$| between 0.15 and 0.30)")
 
 
 VCOL = {"FALSIFIED": "gray_light", "CLEAN NULL": "gray_light", "MARGINAL": "warm_t3", "CONFIRMED": "indigo_t3",
@@ -239,9 +242,9 @@ def chart_05(V):
     fig, (a1, a2) = plt.subplots(1, 2, figsize=cs.FIGSIZE["spread"], gridspec_kw=dict(width_ratios=[2.2, 1]))
     xs = list(range(len(IND)))
     a1.bar([x - 0.2 for x in xs], [M[i]["pooled_mean_J_within_minus_J_between"] for i in IND], 0.38,
-           color=cs.INDIGO, label="mean J_within − J_between (pass ≥ 0.10)")
+           color=cs.INDIGO, label="mean $J_{within} - J_{between}$ (pass: at least 0.10)")
     a1.bar([x + 0.2 for x in xs], [M[i]["pooled_mean_J_between"] for i in IND], 0.38,
-           color=cs.PALETTE["indigo_t3"], label="mean J_between (pass ≤ 0.60)")
+           color=cs.PALETTE["indigo_t3"], label="mean $J_{between}$ (pass: at most 0.60)")
     a1.axhline(0.10, color=cs.INDIGO, lw=0.8, ls=":")
     a1.axhline(0.60, color=cs.WARM, lw=0.8, ls="--")
     a1.set_xticks(xs)
@@ -260,7 +263,7 @@ def chart_05(V):
     a2.set_xticks(range(5))
     a2.set_xticklabels(labs, rotation=35, ha="right", fontsize=7.4)
     a2.set_ylim(0, 1.12)
-    a2.set_ylabel("ρ_w of identity load between runs", fontsize=8.6)
+    a2.set_ylabel("$\\rho_{w}$ of identity load between runs", fontsize=8.6)
     a2.tick_params(labelsize=8)
     fig.subplots_adjust(top=0.78, bottom=0.25, left=0.08, right=0.98, wspace=0.32)
     _header(fig, 5, "Left: Paper A's situation rule per industry. Right: MC_IL_Reliability (floor 0.50, dashed).",

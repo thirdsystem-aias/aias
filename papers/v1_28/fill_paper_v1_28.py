@@ -24,6 +24,9 @@ FILES = {
     "collect": (S / "data/v128_collect_log.json", None),
     "attempt1": (S / "outputs_attempt1_20261206/SCORED_ONCE_v1_28.json", None),
     "prereg": (S / "prereg/PRE_REGISTRATION_v1_28.md", None),  # hash checked against the lock manifest below
+    "check": (S / "prereg/situation_check_v1_28.json", None),  # the pre-lock R12 situation check (prereg §4.2)
+    "anchor": (S / "anchor/osf_anchor_v1_28.json", None),  # OSF anchor record of the lock deposit
+    "manifest": (S / "prereg/LOCK_MANIFEST_v1_28.sha256", None),
 }
 MANIFEST = S / "prereg/LOCK_MANIFEST_v1_28.sha256"
 
@@ -36,7 +39,14 @@ def coi_paragraph():
     if not want or hashlib.sha256(p.read_bytes()).hexdigest() != want[0]:
         sys.exit("ERROR: the pre-registration is not the locked file")
     m = re.search(r"^\*\*Conflict of interest\.\*\* (.+)$", p.read_text(encoding="utf-8"), re.M)
-    return m.group(1).strip().replace("$", r"\$")  # a literal dollar sign, never TeX math
+    coi = m.group(1).strip()
+    # The one adaptation the programme has used before (v1.26 changed only "before any v1.26 call"): the pre-registration's
+    # own present-tense reference to itself becomes a past reference in the paper. Nothing else in the paragraph changes.
+    old, new = "this pre-registration is locked and deposited before any v1.28 call", \
+        "the pre-registration was locked and deposited before any v1.28 call"
+    if coi.count(old) != 1:
+        sys.exit("ERROR: the COI paragraph does not contain the expected locked phrase")
+    return coi.replace(old, new).replace("$", r"\$")  # a literal dollar sign, never TeX math
 IND = ["INS", "HOT", "GRO", "QSR", "APR", "PHA", "CVF", "FAS"]
 COMMON = ["INS02", "INS06", "INS08", "INS13", "INS15", "GRO11", "QSR07", "QSR09", "APR06", "FAS16"]  # prereg §6.2
 VAL, PROV = {}, {}
@@ -64,7 +74,7 @@ def load():
     for k, (p, h) in FILES.items():
         if h and hashlib.sha256(p.read_bytes()).hexdigest() != h:
             sys.exit(f"ERROR: {p} is not the recorded file (SHA-256)")
-        if p.suffix == ".md":
+        if p.suffix in (".md", ".sha256"):
             continue
         docs[k] = [json.loads(l) for l in p.open()] if p.suffix == ".jsonl" else json.loads(p.read_text())
     return docs
@@ -130,6 +140,10 @@ def values(d):
     top = max(shares, key=shares.get)
     put("alias_max_share", shares[top], pct, "verdicts", f"mc_alias/{top} prose_initial/matches (max over the §6.2 list)")
     put("alias_max_unit", top, None, "verdicts", "mc_alias (unit with the largest share)")
+    names = {"INS06": "Farmers Insurance"}  # the registry's name for the unit (v0.44 INS registry; checked below)
+    if top not in names:
+        sys.exit(f"ERROR: no registry name recorded for the top common-word unit {top}")
+    put("alias_max_name", names[top], None, "verdicts", "mc_alias (name of the unit with the largest share)")
     put("alias_excluded", sum(s > 0.25 for s in shares.values()), None, "verdicts", "mc_alias (units above 25%)")
     return d
 
@@ -152,6 +166,11 @@ def collection(d):
     put("last_call", max(r["finished_utc"] for r in raw), lambda x: x[11:16], "raw", "max finished_utc")
     put("calls_usd", sum(float(r["usd_billed"]) for r in raw), usd, "raw", "sum usd_billed")
     put("spent_usd", d["collect"]["spent_usd"], usd, "collect", "spent_usd")
+    put("check_calls", sum(len(x["calls"]) for x in d["check"]["rounds"]), None, "check", "rounds/calls (summed over the two rounds)")
+    put("check_usd", d["check"]["summary"]["spent_usd"], usd, "check", "summary/spent_usd")
+    put("deposit_files", len(d["anchor"]["files"]), None, "anchor", "files (count)")
+    put("manifest_files", len([l for l in FILES["manifest"][0].read_text().splitlines() if l.strip()]), None, "manifest",
+        "non-empty lines (one per locked file)")
     put("run2_utc", d["scored"]["started_utc"], lambda x: x[:10] + " " + x[11:16], "scored", "started_utc")
     put("run2_commit", d["scored"]["commit"], lambda x: x[:7], "scored", "commit")
     put("wrapper_sha", d["scored"]["env"]["deviation_entry2"]["wrapper_sha256"], lambda x: x[:8], "scored",
