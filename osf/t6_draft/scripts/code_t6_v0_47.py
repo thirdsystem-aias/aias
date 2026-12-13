@@ -22,7 +22,7 @@ sys.path.insert(0, str(ROOT / "osf/v45/scripts"))
 import code_t5_v0_45 as K5      # noqa: E402  (imports v0.42's coder unchanged)
 
 C = K5.C
-PREREG_TAG = "v0.47-prereg-r4"          # = acquire_v0_47.PREREG_TAG (a test checks it)
+PREREG_TAG = "v0.47-prereg-r5"          # = acquire_v0_47.PREREG_TAG (a test checks it)
 REAL_RAW = ROOT / "osf/v47/data/t6_raw.jsonl"
 PROBES_PATH = ROOT / "osf/v47/prereg/probes_v0_47.jsonl"
 DEFAULT_OUT = ROOT / "osf/v47/data/coded"

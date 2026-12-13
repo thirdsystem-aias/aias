@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Verify an OSF deposit against local files by SHA-256 (read-only; osf/v47/LOCK_STEPS.md steps 7 and 11).
-Copied unchanged in code from osf/v45/lock/osf_verify_v0_47.py (names and examples only changed).
+"""Verify an OSF deposit against local files by SHA-256 (read-only; osf/v47/prereg/LOCK_STEPS.md step 8).
+Same code as study v0.45's verifier (names and examples only changed).
 
 Usage: python3 osf_verify_v0_47.py LOCAL_DIR OSF_PATH [--ignore PREFIX]   e.g. osf/v47/prereg v47/prereg --ignore scripts/
        python3 osf_verify_v0_47.py --list OSF_PATH                          (list what OSF holds there, read-only)

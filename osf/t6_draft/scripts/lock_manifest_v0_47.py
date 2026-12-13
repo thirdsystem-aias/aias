@@ -34,7 +34,7 @@ ROOT = Path(os.environ.get("AIAS_ROOT", str(HERE.parents[2])))
 V47 = ROOT / "osf/v47"
 MANIFEST = V47 / "prereg/LOCK_MANIFEST_v0_47.sha256"
 DEPS_FILE = V47 / "scripts/dependencies_v0_47.txt"
-LOCK_TAG = "v0.47-prereg-r4"
+LOCK_TAG = "v0.47-prereg-r5"
 PING = "prereg/gpt63_interface_ping_v0_47.json"
 LOCKING_TEXT = "PRE_REGISTRATION_v0_47.md"
 FROZEN = [("v0.42-acquisition-locked", "osf/v42/data/t4_raw.jsonl")] + \
@@ -117,6 +117,9 @@ def upload_problems(d):
 def build():
     if not (V47 / PING).exists():
         raise SystemExit(f"[v47] the GPT-6.3 Astra interface record is missing: {V47 / PING} (run the ping first, section 4.3)")
+    if not (V47 / "prereg/vendor_terms_v0_47.txt").exists():
+        raise SystemExit(f"[v47] the vendor-terms record is missing: {V47 / 'prereg/vendor_terms_v0_47.txt'} "
+                         "(run scripts/vendor_terms_v0_47.py on lock day, step 0 item 2)")
     body = "".join(f"{hashlib.sha256((ROOT / p).read_bytes()).hexdigest()}  {p}\n" for p in files())
     return f"# lock_tag: {LOCK_TAG}\n" + "".join(frozen_lines()) + body
 

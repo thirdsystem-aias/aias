@@ -12,7 +12,7 @@ def run_collection(specs, ledger, raw_path, senders, log=print, write=None):
     r4: after a block's pass, an answer served by an ID that failed the served-ID rule (status served_mismatch, one line)
     is re-sent once (MC_Served). After the projection block, pause if spend + 2 x that block's cost > cap (unless
     approved). Returns 'done' | 'pause' | 'stop'. A model whose guard tripped returns 'pause' from its sender."""
-    done = done_ids(raw_path)
+    done = done_ids(raw_path) | final_call_ids(raw_path)     # S7: a call with two served-ID failures or an S0 trace is final
     write = write or make_writer(raw_path, log)
     started = blocks_started(raw_path)    # blocks with any raw line before this invocation sent anything
 

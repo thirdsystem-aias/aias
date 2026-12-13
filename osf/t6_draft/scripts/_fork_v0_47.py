@@ -118,14 +118,16 @@ Modes:
 PANEL_HEAD = '''# MODELS TODO (r4 -> lock): Google's slot (gemini-4-carbon) as read on Google's own pages on 2026-12-12
 # (section 4.3); GPT-6.3 Astra from the decision of 2026-12-12; the other IDs as read on the vendors' pages on 2026-11-30 (r1) and, for the N3 pair, in v1.28's
 # availability record of 2026-12-06. All are re-verified from vendor docs at pre-registration (vendor re-check
-# planned near 2027-02-05); set MODELS_REVERIFIED = True, with the date and pages, only in the revision that locks.
+# planned near 2027-02-05); lock/set_models_reverified_v0_47.py sets MODELS_REVERIFIED = True, with the date and pages, as the step before the manifest.
 # --collect refuses until then.
+# >>> MODELS_BLOCK (replaced by lock/set_models_reverified_v0_47.py at the lock; nothing else edits it)
 MODELS_VERIFIED_ON = {"gemini-4-carbon": "2026-12-12", "gpt-6.3-astra": "decision of 2026-12-12 (page re-read at the lock)",
                       "others": "2026-11-30"}
 MODELS_REVERIFIED = False
 MODELS_TODO = ("TODO: model IDs (PANEL, EXTRA_ARMS) and prices (budget_v0_47.py): Google as read 2026-12-12, GPT-6.3 "
                "Astra from the decision of 2026-12-12, the rest as read 2026-11-30; re-verify from vendor docs at the "
                "lock (vendor re-check near 2027-02-05) and for the availability record (2027-02-11)")
+# <<< MODELS_BLOCK
 PANEL = ['''
 
 EXTRA = '''    {"model_id": "gemini-4-carbon", "provider": "google", "mode": "standard"},   # replaces gemini-4-argon (deprecated)
@@ -281,7 +283,7 @@ ACQ_REPS = [
      'FEASIBILITY_PATH = ROOT / "osf" / "v47" / "prereg" / "feasibility_not_run_v0_47.json"'),
     ('ANCHOR_PATH = ROOT / "osf" / "v45" / "anchor" / "osf_anchor_v0_45.json"',
      'ANCHOR_PATH = ROOT / "osf" / "v47" / "anchor" / "osf_anchor_v0_47.json"'),
-    ('PREREG_TAG = "v0.45-prereg-r1"', 'PREREG_TAG = "v0.47-prereg-r4"   # the tag of the locking revision (r4 unless a later revision locks)'),
+    ('PREREG_TAG = "v0.45-prereg-r1"', 'PREREG_TAG = "v0.47-prereg-r5"   # the tag of the locking revision (r5, the locking revision)'),
     ("PANEL = [\n", PANEL_HEAD + "\n"),
     ('    {"model_id": "gemini-4-argon", "provider": "google", "mode": "standard"},\n]\n', EXTRA),
     ('BLOCKS = [("B", "S0", 1), ("B", "S0", 2), ("B", "S0", 3), ("A", "S0", 1), ("B", "S1", 1), ("B", "S1", 2), ("B", "S1", 3)]',

@@ -178,7 +178,7 @@ class TestDesign(unittest.TestCase):
         self.assertTrue(str(AQ.RAW_PATH).endswith("osf/v47/data/t6_raw.jsonl"))
         self.assertTrue(str(AQ.ANCHOR_PATH).endswith("osf/v47/anchor/osf_anchor_v0_47.json"))
         self.assertTrue(str(AQ.BATCH_LOG).endswith("osf/v47/data/t6_batches.jsonl"))
-        self.assertEqual(AQ.PREREG_TAG, "v0.47-prereg-r4")
+        self.assertEqual(AQ.PREREG_TAG, "v0.47-prereg-r5")
         self.assertNotIn("v0.47-prereg-r1", (HERE.parent / "acquire_v0_47.py").read_text())
         tz = AQ.timezone.utc
         self.assertEqual(AQ.WINDOW_START, AQ.datetime(2027, 2, 12, 6, 0, 0, tzinfo=tz))
@@ -190,11 +190,25 @@ class TestDesign(unittest.TestCase):
         self.assertEqual((AQ.CURRENT_MAX_TOKENS, AQ.MAX_ATTEMPTS, AQ.EMPTY_RESENDS), (16384, 3, 1))
 
     def test_models_todo_present(self):
-        self.assertFalse(AQ.MODELS_REVERIFIED)
-        self.assertEqual(AQ.MODELS_VERIFIED_ON["gemini-4-carbon"], "2026-12-12")
-        self.assertEqual(AQ.MODELS_VERIFIED_ON["others"], "2026-11-30")
-        self.assertIn("re-verify from vendor docs at the lock", AQ.MODELS_TODO)
+        if not AQ.MODELS_REVERIFIED:
+            self.assertEqual(AQ.MODELS_VERIFIED_ON["gemini-4-carbon"], "2026-12-12")
+            self.assertEqual(AQ.MODELS_VERIFIED_ON["others"], "2026-11-30")
+            self.assertIn("re-verify from vendor docs at the lock", AQ.MODELS_TODO)
+        else:
+            self.assertTrue(AQ.MODELS_TODO.startswith("DONE:"))
+            self.assertTrue(all(len(v) == 10 for v in AQ.MODELS_VERIFIED_ON.values()))
         self.assertIn("MODELS TODO", (HERE.parent / "acquire_v0_47.py").read_text())
+
+    def test_final_calls_are_never_resent(self):
+        with tempfile.TemporaryDirectory() as t:
+            raw = Path(t) / "raw.jsonl"
+            rows = [{"call_id": "a", "status": "served_mismatch"}, {"call_id": "a", "status": "served_mismatch"},
+                    {"call_id": "b", "status": "served_mismatch"},
+                    {"call_id": "c", "status": "s0_trace"}, {"call_id": "d", "status": "ok", "text": "x"}]
+            raw.write_text("\n".join(json.dumps(r) for r in rows) + "\n")
+            self.assertEqual(AQ.final_call_ids(raw), {"a", "c"})
+        src = (HERE.parent / "acquire_v0_47.py").read_text()
+        self.assertIn("done = done_ids(raw_path) | final_call_ids(raw_path)", src)
 
     def test_dry_run_sends_nothing(self):
         def boom(*a, **k):
@@ -744,7 +758,7 @@ class TestR4Guards(Base):
     def test_the_lock_tag_is_one_constant(self):
         import score_v0_47 as SC
         self.assertEqual(SC.PREREG_TAG, AQ.PREREG_TAG)
-        self.assertEqual(AQ.PREREG_TAG, "v0.47-prereg-r4")
+        self.assertEqual(AQ.PREREG_TAG, "v0.47-prereg-r5")
 
 
 if __name__ == "__main__":

@@ -266,7 +266,8 @@ class TestCarbonSlot(Base):
             SC.score(self.t4, self.t6c, CFG, t5=self.t5, extras={"grounding_carried": other})
         # a locked component score for Grounding is ignored: the leg has one owner
         out2, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5, extras={"components": {"Grounding": (f, f, "PASS")}})
-        self.assertEqual(out2["parts"]["Grounding"]["verdict"], "NOT MEASURED")
+        self.assertEqual(out2["parts"]["Grounding"]["verdict"], "PENDING")
+        self.assertIn("carried from study v1.22 Stage 2", out2["parts"]["Grounding"]["reason"])
         self.assertIn("v1.22", out2["parts"]["Grounding"]["owner"])
         self.assertEqual(out2["parts"]["Coverage"]["verdict"], "NOT MEASURED")
 
@@ -275,11 +276,11 @@ class TestR4Outputs(Base):
     """r4 additions: brand table, S-COI, series sensitivity, legacy descriptive, slot label rule, required availability."""
 
     def test_the_lock_tag_and_text_names(self):
-        self.assertEqual(SC.PREREG_TAG, "v0.47-prereg-r4")
+        self.assertEqual(SC.PREREG_TAG, "v0.47-prereg-r5")
         self.assertEqual(SC.PREREG_TEXT, "osf/v47/prereg/PRE_REGISTRATION_v0_47.md")
         out, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5)
         self.assertEqual(out["prereg"], SC.PREREG_TEXT)
-        self.assertEqual(out["prereg_tag"], "v0.47-prereg-r4")
+        self.assertEqual(out["prereg_tag"], "v0.47-prereg-r5")
 
     def test_brand_table_has_the_columns_v113_reads(self):
         out, rows, brand = SC.score(self.t4, self.t6c, CFG, t5=self.t5, brand=True)
@@ -391,6 +392,33 @@ class TestR4Outputs(Base):
         self.assertFalse(SC.file_at_tag_equal(f, "v0.45-scoring-locked", "osf/v45/v45_verdicts.json"))
         out, _ = SC.score(self.t4, self.t6c, CFG, t5=self.t5, extras={"inputs_sha256": {"v45_verdicts": "0" * 64}})
         self.assertEqual(out["inputs_sha256"], {"v45_verdicts": "0" * 64})
+
+    def _run_cli(self, *args):
+        import subprocess
+        return subprocess.run([sys.executable, str(HERE.parent / "score_v0_47.py"), "--run", *args],
+                              capture_output=True, text=True)
+
+    def test_run_requires_every_input_including_j1_and_the_t5_files(self):
+        full = {"--t4-dir": "a", "--t6-dir": "b", "--t4-brand-table": "c", "--availability": "d",
+                "--j1": "e", "--t5-dir": "f", "--t5-unit-table": "g", "--t5-verdicts": "h"}
+        for drop in full:
+            args = []
+            for k, v in full.items():
+                if k != drop:
+                    args += [k, v]
+            r = self._run_cli(*args)
+            self.assertEqual(r.returncode, 2, drop)
+            self.assertIn(drop, r.stderr.split("missing:")[-1], drop)
+
+    def test_run_refuses_a_j1_record_that_did_not_pass(self):
+        j1 = self.tmp / "j1_fail.json"
+        j1.write_text(json.dumps({"verdict": {"pass": False}, "t4_codes": {}}))
+        args = ["--t4-dir", "a", "--t6-dir", "b", "--t4-brand-table", "c", "--availability", "d",
+                "--j1", str(j1), "--t5-dir", "f", "--t5-unit-table", "g", "--t5-verdicts", "h"]
+        r = self._run_cli(*args)
+        self.assertEqual(r.returncode, 3)
+        self.assertIn("REFUSED", r.stderr)
+        self.assertIn("J1", r.stderr)
 
     def test_j1_and_component_options_are_in_the_cli(self):
         import subprocess

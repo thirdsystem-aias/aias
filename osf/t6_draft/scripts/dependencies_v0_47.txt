@@ -22,3 +22,19 @@ osf/v41/v41_three_wave_table.csv
 osf/v41/data/v23/v23_phase_a_scored.json
 scripts/score_v0_23.py
 scripts/score_v0_31.py
+# the coder's and the scorer's imports and reads (traced by running a synthetic coding and scoring pass, as v0.64 did)
+osf/v45/prereg/probes_v0_45.jsonl
+osf/v19/acquire_v0_19.py
+osf/v19/panel_registry_v0_19.csv
+scripts/score_v33.py
+scripts/run_acquisition_v20.py
+scripts/run_acquisition_v21.py
+scripts/run_acquisition_v22.py
+scripts/score_v20.py
+scripts/score_v21.py
+scripts/score_v22.py
+prereg/v0_20_registry.json
+prereg/v0_21_registry.json
+prereg/v0_22_automotive_content.py
+prereg/v0_31_cpc_baseline_content.py
+prereg/v0_33_provider_asymmetry_content.py

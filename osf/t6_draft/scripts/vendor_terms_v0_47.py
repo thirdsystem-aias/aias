@@ -3,14 +3,14 @@
 vendor_terms_v0_47.py -- AIAS v0.47 (t6): record the public terms pages of the three vendors (lock-day step).
 
 Plain public GETs: no key, no cookie, no account, no model call. The raw copy of each page goes to a PRIVATE folder
-(default: ~/ThirdSystem_private/v47_vendor_pages, outside the repository); the vendors' pages are not redistributed. The
+(default: a folder named v47_vendor_pages in the user's home folder, outside the repository); the vendors' pages are not redistributed. The
 repository record osf/v47/prereg/vendor_terms_v0_47.txt keeps the URL, the UTC time of the request, the HTTP status, the
 byte count and the SHA-256 of each page, with the file column reading "private copy, not deposited".
 
 The clauses relied on are written by hand under the table. A re-run of this script (needs --refresh when the record
 exists) rewrites the table and keeps everything from the first blank line on (the clause list) exactly as it is.
 
-Usage: python3 vendor_terms_v0_64.py [--private-dir DIR] [--out-dir DIR] [--refresh]
+Usage: python3 osf/v47/scripts/vendor_terms_v0_47.py [--private-dir DIR] [--out-dir DIR] [--refresh]
 """
 import argparse
 import hashlib

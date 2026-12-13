@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write osf/v47/anchor/osf_anchor_v0_47.json after the lock tag is pushed (osf/v47/LOCK_STEPS.md step 6).
+"""Write osf/v47/anchor/osf_anchor_v0_47.json after the lock tag is pushed (osf/v47/prereg/LOCK_STEPS.md step 6).
 
 Adapted from osf/v45/lock/write_anchor_v0_45.py and osf/v64/scripts/write_anchor_v0_64.py. Records the tag (object, peeled
 commit, tree, tagger date, the remote refs), every locked file (SHA-256 from prereg/LOCK_MANIFEST_v0_47.sha256, checked on
@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(os.environ.get("AIAS_ROOT", str(Path(__file__).resolve().parents[3])))
-TAG = "v0.47-prereg-r4"          # = acquire_v0_47.PREREG_TAG (a test checks it)
+TAG = "v0.47-prereg-r5"          # = acquire_v0_47.PREREG_TAG (a test checks it)
 MANIFEST = "osf/v47/prereg/LOCK_MANIFEST_v0_47.sha256"
 OUT = ROOT / "osf/v47/anchor/osf_anchor_v0_47.json"
 RAW = ROOT / "osf/v47/data/t6_raw.jsonl"
@@ -98,7 +98,7 @@ def main(argv=None):
         "remote_tag_refs": remote,
         "recorded_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "repository": git("remote", "get-url", "origin", check=False),
-        "osf_deposit": "https://osf.io/ec6wh/ (osfstorage: v47/prereg, v47/anchor)",
+        "osf_deposit": "https://osf.io/ec6wh/ (osfstorage: v47/prereg with its scripts/, lock/ and sensitivity/ subfolders and LOCK_STEPS.md; v47/anchor)",
         "locked_files": files, "frozen_inputs": frozen,
         "coder_pin": {"path": CODER, "git_blob": coder_blob},
         "fork_source": {"tag": "v0.45-prereg-r1", "commit": FORK_SOURCE, "path": "osf/v45/scripts/acquire_v0_45.py"},

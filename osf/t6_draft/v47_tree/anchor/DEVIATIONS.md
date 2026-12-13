@@ -14,7 +14,7 @@ v0.45 §4.3 rule 3 keeps a replacement model out of every t₄ → t₆ test. Th
 
 ## Entry 2 (ex ante, written with the locking revision): Google's search-on calls are not made (D15)
 
-Budget decision R2-D (2026-12-12): Gemini 4 Carbon is asked in the search-off condition S0 only (202 calls); the search-on tests use Claude Fable 5.2 and GPT-6 Astra and carry the label "reduced panel". Effect on inference: `H_Stab3m_Search_Presence` and the series test on search-on answers run on two models at t₆ and three at t₄; the label travels with each verdict.
+Budget decision R2-D (2026-12-12): Gemini 4 Carbon is asked in the search-off condition S0 only (202 calls); the search-on tests use Claude Fable 5.2 and GPT-6 Astra and carry the label "reduced panel". Effect on inference: `H_Stab3m_Search_Presence` runs on Claude Fable 5.2 and GPT-6 Astra at both waves (the models common to t₄ and t₆), and no series test runs on search-on answers (the S1 ρ₄₅ in §2.9 item 4 is descriptive). Only study v1.22's carried Grounding verdict has three models at t₄ against two at t₆, and it carries the label "reduced panel at t6".
 
 ## Entry 3 (ex ante, written with the locking revision): availability record carries study v1.34's tag, record only (D17, D1)
 

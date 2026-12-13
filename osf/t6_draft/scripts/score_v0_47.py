@@ -40,11 +40,11 @@ Tests (r1 section 2; thresholds = t5's):
                                        CONFIRMED all >= 0.70 and all p < 0.05; FALSIFIED any < 0.50; UNDETERMINED
                                        without t5 or with < 2 models common to all three waves. Decay rho45 - rho46,
                                        paired bootstrap (seed 470045), descriptive.
-  Component legs            seed 470046 (Coverage, Sentiment: NOT MEASURED without locked scores); Grounding: carried
-                            from v1.22 Stage 2 HB45_t4t6 (--v122-grounding); Ranking: NOT RETESTED at t6.
+  Component legs            seed 470046 (Coverage, Sentiment: NOT MEASURED without locked scores); Grounding: PENDING at
+                            t6's single run, carried afterwards from v1.22 Stage 2 HB45_t4t6 (--v122-grounding); Ranking: NOT RETESTED at t6.
 Modes: --synthetic T4DIR T6DIR [--t5-dir T5DIR] (output T6DIR/_score) | --run (refuses unless the lock tag
 and v0.47-acquisition-locked are on origin). [T5-PENDING]: the t5 inputs (carried H_Stab_Presence, unit table for G4)
-are supplied by path.
+are supplied by path; --run requires all of them, the J1 record included.
 """
 import argparse
 import collections
@@ -401,11 +401,12 @@ def _find_key(o, key):
 
 def grounding_carried(path, commit=None):
     """Grounding leg (section 2.7): study v1.22's HB45_t4t6 is the same test (t4 -> t6, G*), and t6 carries v1.22's
-    verdict, as t5 carried v1.22's HB2 (v0.45 section 2.6). Only v1.22's `v122_stage2.json` is accepted (any other file name
+    verdict (v0.45 section 2.6 sets the same rule). Only v1.22's `v122_stage2.json` is accepted (any other file name
     is refused); its SHA-256 and the commit it was read at are stored. When the carried object's t6 panel holds two
-    models the carried verdict is labelled "reduced panel at t6" (r4, S2). Without it: NOT MEASURED."""
+    models the carried verdict is labelled "reduced panel at t6" (r4, S2). Without it: PENDING (r5): the one-time carry after v1.22 Stage 2 writes the record."""
     if not path:
-        return {"verdict": "NOT MEASURED", "reason": "v1.22 Stage 2 HB45_t4t6 not supplied; t6 computes no Grounding test",
+        return {"verdict": "PENDING", "reason": "carried from study v1.22 Stage 2 (HB45_t4t6) after t6's single scoring run: "
+                "Stage 2 needs t6's scored outputs, so the verdict cannot exist when t6 scores; t6 computes no Grounding test",
                 "owner": "study v1.22 Stage 2, HB45_t4t6 (seed 122452)"}
     if Path(path).name != PRIMARY_V122:
         raise Halt(f"the carried Grounding verdict must be v1.22's {PRIMARY_V122}, not {Path(path).name}")
@@ -641,21 +642,36 @@ def main():
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--synthetic", nargs=2, metavar=("T4DIR", "T6DIR"))
     g.add_argument("--run", action="store_true")
-    ap.add_argument("--t5-dir", help="t5_raw.jsonl + coded/ (synthetic, or v0.45's locked outputs) [T5-PENDING]")
-    ap.add_argument("--t5-unit-table", help="v0.45's v45_unit_table.csv (gate G4) [T5-PENDING]")
-    ap.add_argument("--t5-verdicts", help="v0.45's v45_verdicts.json (carried rho45) [T5-PENDING]")
+    ap.add_argument("--t5-dir", help="t5_raw.jsonl + coded/ (synthetic, or v0.45's locked outputs); REQUIRED by --run")
+    ap.add_argument("--t5-unit-table", help="v0.45's v45_unit_table.csv (gate G4); REQUIRED by --run")
+    ap.add_argument("--t5-verdicts", help="v0.45's v45_verdicts.json (carried rho45); REQUIRED by --run")
     ap.add_argument("--v122-grounding", help="v1.22 Stage 2's HB45_t4t6 verdict (JSON) to carry as t6's Grounding leg")
     ap.add_argument("--t4-dir")
     ap.add_argument("--t6-dir", help="--run: t6_raw.jsonl + coded/")
     ap.add_argument("--t4-brand-table")
     ap.add_argument("--availability", help="the availability record; REQUIRED by --run (section 5.2)")
-    ap.add_argument("--j1", help="the J1 record of the successor v0.23 judge (judge_parity_J1_v0_45.json): its t4 codes keep the judge constant")
+    ap.add_argument("--j1", help="the J1 record of the successor v0.23 judge (judge_parity_J1_v0_45.json): its t4 codes keep the judge constant; REQUIRED by --run, which refuses a record whose verdict.pass is not true")
     ap.add_argument("--v122-commit", help="the commit of study v1.22's repository the carried verdict was read at (stored)")
     ap.add_argument("--component", action="append", default=[], metavar="NAME=T4CSV,T6CSV,GATE",
                     help="Coverage or Sentiment component files and gate; without one the leg is NOT MEASURED")
     ap.add_argument("--draws", type=int, default=None, help="tests only")
     a = ap.parse_args()
     cfg = S.Cfg(*(a.draws,) * 2) if a.draws else S.Cfg()
+    if a.run:
+        need = {"--t4-dir": a.t4_dir, "--t6-dir": a.t6_dir, "--t4-brand-table": a.t4_brand_table, "--availability": a.availability,
+                "--j1": a.j1, "--t5-dir": a.t5_dir, "--t5-unit-table": a.t5_unit_table, "--t5-verdicts": a.t5_verdicts}
+        missing = [k for k, v in need.items() if not v]
+        if missing:
+            ap.error("--run needs " + ", ".join(need) + " (missing: " + ", ".join(missing) + ")")
+        try:
+            j1_pass = bool(json.load(open(a.j1, encoding="utf-8")).get("verdict", {}).get("pass"))
+        except (OSError, ValueError) as e:
+            print(f"[v47] REFUSED: the J1 record cannot be read ({e})", file=sys.stderr)
+            return 3
+        if not j1_pass:
+            print("[v47] REFUSED: the J1 record does not show verdict.pass true; t4's v0.23 codes would come from two judges",
+                  file=sys.stderr)
+            return 3
     extras = {"t5_unit_table": a.t5_unit_table, "t4_brand_table": a.t4_brand_table, "grounding_carried": a.v122_grounding,
               "grounding_commit": a.v122_commit, "inputs_sha256": {}}
     sha = lambda f: hashlib.sha256(Path(f).read_bytes()).hexdigest()
@@ -667,9 +683,11 @@ def main():
     if a.availability:
         extras["availability"] = json.load(open(a.availability, encoding="utf-8"))
         extras["inputs_sha256"]["availability"] = sha(a.availability)
+    j1_ok = None
     if a.j1:
         j1 = json.load(open(a.j1, encoding="utf-8"))
-        extras["v23_t4_successor"] = j1.get("t4_codes") if j1.get("verdict", {}).get("pass") else None
+        j1_ok = bool(j1.get("verdict", {}).get("pass"))
+        extras["v23_t4_successor"] = j1.get("t4_codes") if j1_ok else None
         extras["inputs_sha256"]["j1"] = sha(a.j1)
     comps = {}
     for spec in a.component:
@@ -686,8 +704,6 @@ def main():
         if f"refs/tags/{PREREG_TAG}" not in r.stdout or f"refs/tags/{ACQ_TAG}" not in r.stdout:
             print(f"[v47] REFUSED: {PREREG_TAG} and {ACQ_TAG} must be on origin", file=sys.stderr)
             return 3
-        if not (a.t4_dir and a.t6_dir and a.t4_brand_table and a.availability):
-            ap.error("--run needs --t4-dir, --t6-dir, --t4-brand-table and --availability")
         if a.t5_verdicts and not file_at_tag_equal(a.t5_verdicts, "v0.45-scoring-locked", "osf/v45/v45_verdicts.json"):
             print("[v47] REFUSED: --t5-verdicts is not v45_verdicts.json at v0.45-scoring-locked", file=sys.stderr)
             return 3

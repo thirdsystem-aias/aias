@@ -8,6 +8,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -22,6 +23,8 @@ import lock_manifest_v0_47 as LM        # noqa: E402
 import gpt63_interface_ping_v0_47 as PG  # noqa: E402
 import scaffold_v0_47 as SF             # noqa: E402
 import write_availability_v0_47 as WA   # noqa: E402
+import set_models_reverified_v0_47 as SM  # noqa: E402
+import write_completion_v0_47 as WC     # noqa: E402
 
 PY = sys.executable
 _ENV = {k: v for k, v in os.environ.items() if not k.endswith("_API_KEY")}
@@ -74,6 +77,16 @@ class TestUploadScan(unittest.TestCase):
         self.assertEqual(run([SCR / "lock_manifest_v0_47.py", "--check-upload", bad]).returncode, 1)
         self.assertEqual(run([SCR / "lock_manifest_v0_47.py", "--check-upload", good]).returncode, 0)
 
+    def test_manifest_needs_the_vendor_terms_record(self):
+        with tempfile.TemporaryDirectory() as t:
+            v = Path(t)
+            (v / "prereg").mkdir()
+            (v / LM.PING).write_text("{}")
+            with mock.patch.object(LM, "V47", v):
+                with self.assertRaises(SystemExit) as cm:
+                    LM.build()
+            self.assertIn("vendor-terms", str(cm.exception))
+
     def test_manifest_needs_the_ping_record(self):
         self.assertTrue(str(LM.PING).endswith("gpt63_interface_ping_v0_47.json"))
         self.assertEqual(LM.LOCK_TAG, AQ.PREREG_TAG)
@@ -108,26 +121,39 @@ class TestAnchor(unittest.TestCase):
 
 class TestAvailabilityWriter(unittest.TestCase):
     ALL = {m: True for m in WA.ALL}
+    PG = {m: f"https://vendor.example/{m}" for m in WA.ALL}
+    QT = {m: "listed as available" for m in WA.ALL}
+
+    def build(self, st, tag="t", **kw):
+        return WA.build(st, tag, pages=kw.pop("pages", self.PG), quotes=kw.pop("quotes", self.QT), **kw)
+
+    def test_every_model_needs_a_page_and_a_quote(self):
+        for kw in ({"pages": {}}, {"quotes": {}}, {"quotes": dict(self.QT, **{"gpt-6-astra": ""})}):
+            with self.assertRaises(SystemExit):
+                self.build(self.ALL, origin=lambda t: True, **kw)
+        rec = self.build(self.ALL, origin=lambda t: True)
+        self.assertEqual(rec["models"]["gpt-6-astra"]["page_url"], "https://vendor.example/gpt-6-astra")
+        self.assertEqual(rec["models"]["gpt-6-astra"]["quoted_status"], "listed as available")
 
     def test_record_only_field_false_is_written(self):
-        rec = WA.build(self.ALL, "v1.34-prereg-r2", origin=lambda t: False, now="2027-02-11T10:00:00Z")
+        rec = self.build(self.ALL, "v1.34-prereg-r2", origin=lambda t: False, now="2027-02-11T10:00:00Z")
         self.assertIs(rec["v1_34_prereg"]["on_origin"], False)
         self.assertTrue(rec["pass"])
 
     def test_n3_missing_fails_pass(self):
         st = dict(self.ALL, **{"gemini-4-carbon": False})
-        self.assertFalse(WA.build(st, "t", origin=lambda t: True)["pass"])
+        self.assertFalse(self.build(st, origin=lambda t: True)["pass"])
 
     def test_every_model_must_be_stated(self):
         with self.assertRaises(SystemExit):
-            WA.build({"gpt-6-astra": True}, "t", origin=lambda t: True)
+            self.build({"gpt-6-astra": True}, origin=lambda t: True)
 
     def test_origin_failure_refuses(self):
         with self.assertRaises(SystemExit):
-            WA.build(self.ALL, "t", origin=lambda t: None)
+            self.build(self.ALL, origin=lambda t: None)
 
     def test_record_is_accepted_by_the_acquire_guard(self):
-        rec = WA.build(self.ALL, "v1.34-prereg-r2", origin=lambda t: False)
+        rec = self.build(self.ALL, "v1.34-prereg-r2", origin=lambda t: False)
         with tempfile.TemporaryDirectory() as t:
             p = Path(t) / "a.json"
             p.write_text(json.dumps(rec))
@@ -202,6 +228,62 @@ class TestPing(unittest.TestCase):
         self.assertIn("OPENAI_API_KEY", r.stderr)
 
 
+class TestModelsSetter(unittest.TestCase):
+    SRC = ("x = 1\n# >>> MODELS_BLOCK (note)\nMODELS_VERIFIED_ON = {}\nMODELS_REVERIFIED = False\nMODELS_TODO = (\"TODO\")\n"
+           "# <<< MODELS_BLOCK\ny = 2\n")
+
+    def test_apply_sets_true_with_date_and_pages(self):
+        out = SM.apply(self.SRC, "2027-02-05", "vendor model pages A; B; deprecation page C")
+        self.assertIn("MODELS_REVERIFIED = True", out)
+        self.assertIn('"others": "2027-02-05"', out)
+        self.assertIn("DONE:", out)
+        self.assertIn("vendor model pages A", out)
+        self.assertTrue(out.startswith("x = 1\n") and out.endswith("y = 2\n"))
+        compile(out.replace("# >>>", "#").replace("# <<<", "#"), "x", "exec")
+
+    def test_apply_refuses_bad_input(self):
+        for date, pages in (("5 Feb", "long enough page list"), ("2027-02-05", "short")):
+            with self.assertRaises(SystemExit):
+                SM.apply(self.SRC, date, pages)
+        with self.assertRaises(SystemExit):
+            SM.apply("no markers", "2027-02-05", "long enough page list")
+
+    def test_the_real_fork_source_has_one_block_and_applies(self):
+        text = (SCR / "_fork_v0_47.py").read_text()
+        out = SM.apply(text, "2027-02-05", "the vendors' model pages; the deprecation pages")
+        self.assertEqual(out.count("# >>> MODELS_BLOCK"), 1)
+
+
+import budget_v0_47 as BG_      # noqa: E402
+BG_JR = BG_.JUDGE_RESERVE_USD
+
+
+class TestCompletionRecord(unittest.TestCase):
+    def test_record_from_a_raw_file(self):
+        with tempfile.TemporaryDirectory() as t:
+            raw = Path(t) / "t6_raw.jsonl"
+            rows = [{"call_id": f"c{i}", "model_requested": "m1", "status": "ok", "text": "x", "error": None, "input_tokens": 100, "output_tokens": 50,
+                     "started_utc": f"2027-02-12T06:0{i}:00Z", "finished_utc": f"2027-02-12T06:0{i}:30Z"} for i in range(4)]
+            raw.write_text("\n".join(json.dumps(r) for r in rows) + "\n")
+            (Path(t) / "t6_guard_m2.json").write_text("{}")
+            rec = WC.build_record(raw, Path(t) / "state.json", "v0.47-acquisition-locked", {"m1": 4, "m2": 4}, 8, now="2027-02-14T00:00:00Z")
+            self.assertEqual(rec["raw"]["lines"], 4)
+            self.assertEqual(rec["raw"]["sha256"], hashlib.sha256(raw.read_bytes()).hexdigest())
+            self.assertEqual(rec["first_call_started_utc"], "2027-02-12T06:00:00Z")
+            self.assertEqual(rec["last_call_finished_utc"], "2027-02-12T06:03:30Z")
+            self.assertEqual(rec["answered_by_model"], {"m1": 4})
+            self.assertEqual(rec["models_with_guard_trigger"], ["m2"])
+            self.assertEqual(rec["models_below_90_percent_answered"], ["m2"])
+            self.assertEqual(rec["spend_usd"], 0.0)               # unknown model ids cost nothing in the ledger
+            self.assertAlmostEqual(rec["spend_with_judge_reserve_usd"], BG_JR, places=6)
+
+    def test_refuses_without_raw_and_writes_once(self):
+        with self.assertRaises(SystemExit):
+            WC.build_record("/nonexistent/raw.jsonl", "/nonexistent/s.json", "t", {}, 0)
+        self.assertEqual(WC.OUT.name, "t6_completion_v0_47.json")
+        self.assertIn("refuse", Path(WC.__file__).read_text().lower())
+
+
 class TestScaffold(unittest.TestCase):
     def test_plan_has_no_excluded_or_duplicate_files(self):
         pl = SF.plan()
@@ -215,7 +297,8 @@ class TestScaffold(unittest.TestCase):
                      "osf/v47/lock/write_anchor_v0_47.py", "osf/v47/lock/osf_verify_v0_47.py", "osf/v47/lock/status_v0_47.py",
                      "osf/v47/lock/write_availability_v0_47.py", "osf/v47/sensitivity/quotes_v0_47.py",
                      "osf/v47/prereg/probes_v0_47.jsonl", "osf/v47/prereg/cost_estimate_t6_r4.json",
-                     "osf/v47/prereg/vendor_terms_v0_47.txt" if (D / "v47_tree/prereg/vendor_terms_v0_47.txt").exists() else "osf/v47/LOCK_STEPS.md",
+                     "osf/v47/prereg/LOCK_STEPS.md", "osf/v47/lock/set_models_reverified_v0_47.py",
+                     "osf/v47/lock/write_completion_v0_47.py",
                      "osf/v47/anchor/DEVIATIONS.md", "osf/v47/prereg/availability_template_v0_47.json",
                      "osf/v47/scripts/vendor_terms_v0_47.py"):
             self.assertIn(need, dests)

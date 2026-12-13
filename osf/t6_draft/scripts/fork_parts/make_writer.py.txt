@@ -8,6 +8,8 @@ def make_writer(raw_path, log=print):
         line = json.dumps(rec, ensure_ascii=False) + "\n"
         hit = scan_for_keys(line)
         if hit:
+            log(f"  {rec.get('call_id')} KEY STRING IN RECORD, line refused; the billed call cost ${rec.get('cost_usd') or 0:.4f} "
+                f"({rec.get('model_requested')}, in={rec.get('input_tokens')}, out={rec.get('output_tokens')})")
             sys.exit("REFUSED: a record holds an API key string (" + ", ".join(hit) + "); nothing written")
         with lock:
             with open(raw_path, "a", encoding="utf-8") as f:

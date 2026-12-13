@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Write the availability record of t6 (osf/v47/LOCK_STEPS.md step 12, on 2027-02-11, after reading the vendors' model and
+"""Write the availability record of t6 (osf/v47/prereg/LOCK_STEPS.md step 10, on 2027-02-11, after reading the vendors' model and
 deprecation pages). No model call; one read-only `git ls-remote`.
 
 The pre-registrant states, for each of the six models, whether the vendor's pages list it as available at that time
-(`--model ID=yes|no`, all six required: the three N3 models, the two extra arms and the judge). The script adds the UTC time,
+(`--model ID=yes|no`, all six required: the three N3 models, the two extra arms and the judge). Each model's vendor page
+URL (`--page ID=URL`) and the status line quoted from it (`--quote ID=TEXT`) are recorded beside the state; both are
+required for every model (the pages themselves are not deposited). The script adds the UTC time,
 asks origin whether study v1.34's pre-registration tag is there (the tag is given with --v1-34-tag) and writes
 osf/v47/data/t6_availability_v0_47.json, refusing to overwrite. The v1.34 field is record only (decision D1): `on_origin` false
 is written as false; t6 collects on schedule either way. `pass` is true when the three N3 models are available.
@@ -32,15 +34,20 @@ def on_origin(tag):
     return f"refs/tags/{tag}" in r.stdout
 
 
-def build(states, tag, origin=on_origin, now=None):
+def build(states, tag, origin=on_origin, now=None, pages=None, quotes=None):
     miss = [m for m in ALL if m not in states]
     if miss:
         raise SystemExit("REFUSED: state every model: missing " + ", ".join(miss))
+    pages, quotes = pages or {}, quotes or {}
+    miss = [m for m in ALL if not pages.get(m) or not quotes.get(m)]
+    if miss:
+        raise SystemExit("REFUSED: give --page and --quote for every model: missing " + ", ".join(miss))
     t = now or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     o = origin(tag)
     if o is None:
         raise SystemExit("REFUSED: git ls-remote failed; the on_origin field cannot be recorded")
-    return {"recorded_utc": t, "models": {m: {"available": bool(states[m]), "listed_utc": t} for m in ALL},
+    return {"recorded_utc": t, "models": {m: {"available": bool(states[m]), "listed_utc": t, "page_url": pages[m], "quoted_status": quotes[m]}
+                       for m in ALL},
             "v1_34_prereg": {"tag": tag, "on_origin": bool(o)},
             "pass": all(states[m] for m in N3),
             "note": "v1_34_prereg is record only: t6 collects on schedule whatever on_origin says (pre-registration section 4.3)"}
@@ -49,6 +56,8 @@ def build(states, tag, origin=on_origin, now=None):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", action="append", default=[], metavar="ID=yes|no")
+    ap.add_argument("--page", action="append", default=[], metavar="ID=URL")
+    ap.add_argument("--quote", action="append", default=[], metavar="ID=TEXT")
     ap.add_argument("--v1-34-tag", required=True)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
@@ -58,7 +67,14 @@ def main(argv=None):
         if v not in ("yes", "no") or k not in ALL:
             raise SystemExit(f"REFUSED: bad --model {s!r}; one of {ALL} = yes|no")
         states[k] = v == "yes"
-    rec = build(states, a.v1_34_tag)
+    pages, quotes = {}, {}
+    for opt, dest in ((a.page, pages), (a.quote, quotes)):
+        for s in opt:
+            k, _, v = s.partition("=")
+            if k not in ALL or not v.strip():
+                raise SystemExit(f"REFUSED: bad option {s!r}; ID=value with an ID from {ALL}")
+            dest[k] = v.strip()
+    rec = build(states, a.v1_34_tag, pages=pages, quotes=quotes)
     text = json.dumps(rec, indent=2) + "\n"
     if a.dry_run:
         print(text)

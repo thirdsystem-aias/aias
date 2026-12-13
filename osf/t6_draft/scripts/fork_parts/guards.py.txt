@@ -195,6 +195,22 @@ def mismatch_counts(raw_path):
     return c
 
 
+def final_call_ids(raw_path):
+    """Calls that are not sent again in any invocation (S7): two served-ID failures, or an S0 answer with a search or tool
+    trace (excluded; it is not re-sent, also not after --clear-guard)."""
+    out = {cid for cid, n in mismatch_counts(raw_path).items() if n >= 2}
+    p = Path(raw_path)
+    if p.exists():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            try:
+                r = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if r.get("status") == "s0_trace":
+                out.add(r["call_id"])
+    return out
+
+
 def v1_34_on_origin(tag, exec_fn=subprocess.run):
     """git ls-remote for study v1.34's pre-registration tag (read-only). True or False; None if git failed."""
     r = exec_fn(["git", "ls-remote", "--tags", "origin", f"refs/tags/{tag}*"], cwd=ROOT, capture_output=True, text=True)

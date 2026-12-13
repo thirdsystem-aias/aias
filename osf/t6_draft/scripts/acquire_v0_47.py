@@ -78,19 +78,21 @@ RAW_PATH = ROOT / "osf" / "v47" / "data" / "t6_raw.jsonl"
 STATE_PATH = ROOT / "osf" / "v47" / "data" / "t6_budget_state.json"
 FEASIBILITY_PATH = ROOT / "osf" / "v47" / "prereg" / "feasibility_not_run_v0_47.json"   # never written
 ANCHOR_PATH = ROOT / "osf" / "v47" / "anchor" / "osf_anchor_v0_47.json"
-PREREG_TAG = "v0.47-prereg-r4"   # the tag of the locking revision (r4 unless a later revision locks)
+PREREG_TAG = "v0.47-prereg-r5"   # the tag of the locking revision (r5, the locking revision)
 
 # MODELS TODO (r4 -> lock): Google's slot (gemini-4-carbon) as read on Google's own pages on 2026-12-12
 # (section 4.3); GPT-6.3 Astra from the decision of 2026-12-12; the other IDs as read on the vendors' pages on 2026-11-30 (r1) and, for the N3 pair, in v1.28's
 # availability record of 2026-12-06. All are re-verified from vendor docs at pre-registration (vendor re-check
-# planned near 2027-02-05); set MODELS_REVERIFIED = True, with the date and pages, only in the revision that locks.
+# planned near 2027-02-05); lock/set_models_reverified_v0_47.py sets MODELS_REVERIFIED = True, with the date and pages, as the step before the manifest.
 # --collect refuses until then.
+# >>> MODELS_BLOCK (replaced by lock/set_models_reverified_v0_47.py at the lock; nothing else edits it)
 MODELS_VERIFIED_ON = {"gemini-4-carbon": "2026-12-12", "gpt-6.3-astra": "decision of 2026-12-12 (page re-read at the lock)",
                       "others": "2026-11-30"}
 MODELS_REVERIFIED = False
 MODELS_TODO = ("TODO: model IDs (PANEL, EXTRA_ARMS) and prices (budget_v0_47.py): Google as read 2026-12-12, GPT-6.3 "
                "Astra from the decision of 2026-12-12, the rest as read 2026-11-30; re-verify from vendor docs at the "
                "lock (vendor re-check near 2027-02-05) and for the availability record (2027-02-11)")
+# <<< MODELS_BLOCK
 PANEL = [
     {"model_id": "claude-fable-5-2", "provider": "anthropic", "mode": "batch"},
     {"model_id": "gpt-6-astra", "provider": "openai", "mode": "standard"},
@@ -509,6 +511,22 @@ def mismatch_counts(raw_path):
             if r.get("status") == "served_mismatch":
                 c[r["call_id"]] += 1
     return c
+
+
+def final_call_ids(raw_path):
+    """Calls that are not sent again in any invocation (S7): two served-ID failures, or an S0 answer with a search or tool
+    trace (excluded; it is not re-sent, also not after --clear-guard)."""
+    out = {cid for cid, n in mismatch_counts(raw_path).items() if n >= 2}
+    p = Path(raw_path)
+    if p.exists():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            try:
+                r = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if r.get("status") == "s0_trace":
+                out.add(r["call_id"])
+    return out
 
 
 def v1_34_on_origin(tag, exec_fn=subprocess.run):
@@ -1200,6 +1218,8 @@ def make_writer(raw_path, log=print):
         line = json.dumps(rec, ensure_ascii=False) + "\n"
         hit = scan_for_keys(line)
         if hit:
+            log(f"  {rec.get('call_id')} KEY STRING IN RECORD, line refused; the billed call cost ${rec.get('cost_usd') or 0:.4f} "
+                f"({rec.get('model_requested')}, in={rec.get('input_tokens')}, out={rec.get('output_tokens')})")
             sys.exit("REFUSED: a record holds an API key string (" + ", ".join(hit) + "); nothing written")
         with lock:
             with open(raw_path, "a", encoding="utf-8") as f:
@@ -1227,7 +1247,7 @@ def run_collection(specs, ledger, raw_path, senders, log=print, write=None):
     r4: after a block's pass, an answer served by an ID that failed the served-ID rule (status served_mismatch, one line)
     is re-sent once (MC_Served). After the projection block, pause if spend + 2 x that block's cost > cap (unless
     approved). Returns 'done' | 'pause' | 'stop'. A model whose guard tripped returns 'pause' from its sender."""
-    done = done_ids(raw_path)
+    done = done_ids(raw_path) | final_call_ids(raw_path)     # S7: a call with two served-ID failures or an S0 trace is final
     write = write or make_writer(raw_path, log)
     started = blocks_started(raw_path)    # blocks with any raw line before this invocation sent anything
 

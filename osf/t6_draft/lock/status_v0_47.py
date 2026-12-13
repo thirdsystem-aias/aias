@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only status of the v0.47 (t6) collection (osf/v47/LOCK_STEPS.md steps 9-10). Adapted from
+"""Read-only status of the v0.47 (t6) collection (osf/v47/prereg/LOCK_STEPS.md step 12). Adapted from
 osf/v45/lock/status_v0_45.py: module names, the guard report and the served-ID counts. No model call, no write.
 
 Prints: whether an acquire_v*.py --collect process runs; the window deadline; spend from the recorded usage (the same
