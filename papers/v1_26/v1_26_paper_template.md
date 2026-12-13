@@ -311,7 +311,7 @@ During the preparation of this work the author used AI tools (Anthropic's Claude
 
 ## Data and code availability {-}
 
-The locked pre-registration, its lock manifest, the deviation log's anchor file, the probes, the cost and power records, and the scorer and collection scripts with their tests are deposited at OSF (osf.io/ec6wh), `methodology/v1_26/`, deposited before the first v1.26 call. The raw answers with their usage records, the coded mention tables, the verdict file (`outputs/v126_verdicts.json`), the unit table, the continued deviation log, the S-Q+ files (`sensitivity/`) and this paper with the scripts that fill it and draw its figures are to be deposited on OSF in the same folder; until then they are on branch `v1.26-paper` of the programme's repository (github.com/thirdsystem-aias/aias). Paper A's answers and files are in its deposit, `methodology/v1_12/`.
+The locked pre-registration, its lock manifest, the deviation log's anchor file, the probes, the cost and power records, and the scorer and collection scripts with their tests are deposited at OSF (osf.io/ec6wh), `methodology/v1_26/`, deposited before the first v1.26 call. The rest of the study is in the same folder: the raw answers with their usage records and the coded mention tables (`data/`), the verdict file (`outputs/v126_verdicts.json`) and the unit table (`outputs/`), the continued deviation log (`postlock/`), the S-Q+ files (`sensitivity/`), this paper with its brief and the scripts that fill and build them (`paper/`), and the scripts and PDFs of its figures (`figures/`). Paper A's answers and files are in its deposit, `methodology/v1_12/`.
 
 # References {-}
 
