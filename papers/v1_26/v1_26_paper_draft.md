@@ -297,6 +297,10 @@ The author is Director, Corporate Brand Creative and Governance at Samsung Elect
 
 Handling in v1.26 (pre-registration §10 and DEVIATIONS Entry 0, Part B): Denon and the five agency-tie brands stay in every analysis; every primary test is also reported without them (sensitivity S4, §3.9), which changes no verdict. Headphone situations stay inside audiophile listening, no question sentence names a brand, and brands outside the registries are not scored. Source of the Denon correction: HARMAN press release, Business Wire, September 23, 2025.
 
+## Financial interests {-}
+
+Apart from the employment declared above, when this paper was written the author held no shares, paid position or patent in any entity whose interests the results could affect; he plans to form a company, Third System, that would offer paid brand diagnostics based on the AIAS measure from 2027.
+
 ## Funding {-}
 
 Self-funded. The collection cost $48.00 in model calls, under the study's pre-registered cap of $100.00.
