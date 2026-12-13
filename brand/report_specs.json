@@ -2393,6 +2393,33 @@
         "status": "current",
         "held": false,
         "note": "Tier 3 brief of the v0.65 cross-cultural identity-load paper (r1, 8c485a5; rebuilt at 344a0a5 with a colon in the PDF Title metadata, page text unchanged), in the brief format approved by Pablo Nov 22, 2026, 10:47 am; shipped on the runner's defaults (Pablo, Nov 30, 2026, 12:02 pm). Review gate record reviews/TS-BR-v0.65-r1/2026-11-30.md. osf_path is the planned location beside the paper in OSF v65/paper/ (osf.io/ec6wh); staged in _runner_tmp/r1130b_v065, not yet deposited."
+      },
+      {
+        "code": "TS-BR-v1.26-r1",
+        "type": "BR",
+        "study": "v1.26",
+        "rev": "r1",
+        "title": "Coverage holds when people ask for the best brands and breaks when they ask for five",
+        "date": "2026-12-05",
+        "date_source": "brief build at b4f04808, Sat Dec 5, 2026 (independent-review fixes); deposited on OSF Sun Dec 13, 2026, ~10:30 am CT",
+        "tier": 3,
+        "design": "v2",
+        "git_tag": null,
+        "git_commit": "b4f04808",
+        "repo_path": "reports/briefs/v1_26/TS-BR-v1.26-r1_coverage-holds-when-people-ask-for-the-best-brands-and.pdf",
+        "osf_path": "methodology/v1_26/paper/TS-BR-v1.26-r1_coverage-holds-when-people-ask-for-the-best-brands-and.pdf",
+        "osf_version": null,
+        "sha256": "995a46920ff9d52e7f03cf2ed5717a2e82103a38c1a650fa72f46f80fb3618f4",
+        "sha256_source": "local build at b4f04808, equal to the OSF API sha256 of file 6b1ec76ee85fa3aaec1bbc67 (checked Dec 13, 2026)",
+        "website": {
+          "path": "files/briefs/TS-BR-v1.26-r1.pdf",
+          "sha256": "995a46920ff9d52e7f03cf2ed5717a2e82103a38c1a650fa72f46f80fb3618f4",
+          "since": "2026-12-13",
+          "site_commit": "49018ed"
+        },
+        "status": "current",
+        "held": false,
+        "note": "Tier 3 brief of the v1.26 Coverage Paper B paper (wording study; tag v1.26-paper-locked at 938e85d7); deposited beside the paper in OSF methodology/v1_26/paper/ (osf.io/ec6wh); on the v1.26 study page since Dec 13, 2026 (website 49018ed)."
       }
     ]
   }
