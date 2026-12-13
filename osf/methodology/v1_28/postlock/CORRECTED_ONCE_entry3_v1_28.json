@@ -1,0 +1,34 @@
+{
+ "study": "v1.28",
+ "entry": "postlock/DEVIATIONS_continued_v1_28.md Entry 3",
+ "approval": "Pablo, Sun 2026-12-13, 2:59 pm CT (20:59 UTC)",
+ "status": "completed",
+ "started_utc": "2026-12-13T21:29:56.240811+00:00",
+ "commit": "778878a01febc287b0108f2abc61b0b7b9822945",
+ "changes_under_v1_28_at_start": [],
+ "script": {
+  "path": "postlock/correction_entry3_v1_28.py",
+  "sha256": "1d4e54949db54b9fa894da86abd4cbb766977687abad43e184149dfa86a40011"
+ },
+ "locked_inputs_sha256": {
+  "scripts/score_v1_28.py": "582e8f5e594ea367939736518ad66a6fa5a74d45317b53d8bec0fd4b04885a41",
+  "scripts/score_v1_28_entry2.py": "3b46f07e380c4b22b651565034fca6b28ae9634381918447116c0b5032b73d21",
+  "prereg/PRE_REGISTRATION_v1_28.md": "4811bfa1acce638cd61f5aa92e2efe72dee71a7b806e95ba0106a60386cf7b69",
+  "prereg/probes_v1_28.jsonl": "0e282fd588003bccd9d64d1422c8a39c1ffcf3e62db7e89c334d697e2700ec37",
+  "prereg/b1_stage_v1_28.sh": "8fbf7fb3738e394f077fac09d1d93f9adf3151cb875e78e414d63845cb216efe",
+  "data/v128_raw.jsonl": "b1b0496b8f9d62a5b1e30c6c1be9b84d94c2a34c2142b2c430c71669ab8692c5",
+  "outputs/SCORED_ONCE_v1_28.json": "ca5946f633233078c3d3d0dcc34722ecb0080fd77982a861997ef645a9cc71d9",
+  "outputs/v128_verdicts.json": "893536bd1437858dfc6c98b49cae1eaad8d2107021cd9f0298c08f9d35b5a864",
+  "outputs/v128_unit_table.csv": "3e7bfb4b9b1935f3b5888d4b010cbd49479014106eb0e4da6732c7c494baa0c8",
+  "../v1_12/scripts/score_v1_12.py": "f7689898fdc68715f207ffc0c1e335a0264aefcce0b2836d1fd5e79624709d20",
+  "../v1_19/scripts/score_v1_19.py": "7bbf6b1cc22aa26ed2892c07cab930c4497515c06b54261c5b3365c19b2c4242"
+ },
+ "stage_check": {
+  "files": 18,
+  "mismatches": [],
+  "passed": true
+ },
+ "finished_utc": "2026-12-13T21:36:54.914033+00:00",
+ "output": "postlock/correction_entry3_v1_28.json",
+ "output_sha256": "8198d8761c05d629979965d80b4f3d48f9908031cd3d9bfd98de9513978064f6"
+}
