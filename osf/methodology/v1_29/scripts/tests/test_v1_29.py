@@ -428,5 +428,137 @@ class EndToEnd(unittest.TestCase):
         self.assertAlmostEqual(doc["sensitivities"]["S8_SQ_both_sides"]["benchmark_v119_SQ_rel"], 0.42883409905265446)
 
 
+class GoogleReplacement(unittest.TestCase):
+    """Entry PL-4: gemini-4-carbon fills Google's slot. Synthetic records only (no model, no coder). The Carbon run is
+    the end-to-end synthetic run with the Google records renamed, so every P0 against P1 statistic must equal the
+    Argon run's, and the Paper A comparisons must drop to the other two models."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(HERE))
+        import e2e_synthetic_v1_29 as E
+        cls.tmp = tempfile.TemporaryDirectory()
+        base = Path(cls.tmp.name)
+        cls.doc_argon, _n, _s = E.run(base / "argon")
+        saved = S.B.split_codes
+        S.B.split_codes = lambda: [0, 2, 4, 6]
+        try:
+            rp, probes_path, _n = E.build_inputs(base / "carbon")
+            d = base / "carbon"
+            raw = [json.loads(x) for x in rp.read_text().splitlines()]
+            for i, r in enumerate(raw):
+                if r["model_requested"] == S.GEM4:
+                    r["call_id"] = r["call_id"].replace(S.GEM4, S.GEM4_REPL)
+                    r["model_requested"] = S.GEM4_REPL
+                    r["served_model"] = S.GEM4_REPL + ("-20261220" if i % 2 else "")     # id or a dated snapshot of it
+            rp.write_text("".join(json.dumps(r) + "\n" for r in raw))
+            with open(d / "coded/v112_mentions.csv", newline="") as f:
+                ment = list(csv.DictReader(f))
+            for m in ment:
+                if m["model"] == S.GEM4:
+                    m["call_id"] = m["call_id"].replace(S.GEM4, S.GEM4_REPL)
+                    m["model"] = S.GEM4_REPL
+            with open(d / "coded/v112_mentions.csv", "w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=S.A.MENTION_FIELDS)
+                w.writeheader()
+                w.writerows(ment)
+            rec = json.loads((d / "coded/coding_record_v1_29.json").read_text())
+            rec["raw_sha256"] = S.sha256_file(rp)
+            (d / "coded/coding_record_v1_29.json").write_text(json.dumps(rec))
+            cls.doc_carbon = S.score(rp, d / "coded", d / "_score", n_perm=199, n_boot=199, probes_path=probes_path,
+                                     set_path=d / "set.json", set_anchor_path=d / "set_anchor.json", locked_h32=False,
+                                     coded_sq_dir=d / "coded")
+        finally:
+            S.B.split_codes = saved
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.tmp.cleanup()
+
+    def test_flag_written_only_with_carbon_records(self):
+        self.assertEqual(self.doc_carbon["google_slot"], "filled by replacement")
+        self.assertIn(S.GEM4_REPL, self.doc_carbon["google_slot_note"])
+        self.assertNotIn("google_slot", self.doc_argon)           # Argon-requested records: the locked output
+
+    def test_carbon_answers_are_kept_and_counted(self):
+        mc = self.doc_carbon["MC"]
+        self.assertEqual(mc["MC_Served"]["excluded"], 0)            # the id and its dated snapshot both pass
+        self.assertAlmostEqual(mc["MC_Complete"]["share"], 1.0)
+        self.assertEqual(mc["MC_Complete"]["dropped_per_arm"], {"P0": [], "P1": []})
+        self.assertEqual(mc["MC_Truncation"][S.GEM4]["answered"], self.doc_argon["MC"]["MC_Truncation"][S.GEM4]["answered"])
+        self.assertFalse(self.doc_carbon["VOID"]["void"])
+
+    def test_p0_against_p1_tests_use_the_full_panel_and_match(self):
+        a, c = self.doc_argon, self.doc_carbon
+        for k in ("H32b_Parallel", "H32b_SameUniverse", "H32b_Sep_Naming", "H32b_Sep_Presence"):
+            self.assertEqual(c["panels_used"][k], S.PANEL_N3, k)
+            self.assertEqual(c["verdicts"][k], a["verdicts"][k], k)
+        for k in ("H32b_Parallel", "H32b_Sep_Naming", "H32b_Sep_Presence"):
+            self.assertEqual(c["tests"][k]["rho_w"], a["tests"][k]["rho_w"], k)
+            self.assertEqual(c["tests"][k]["n"], a["tests"][k]["n"], k)
+        self.assertEqual(c["tests"]["H32b_SameUniverse"]["delta_a"], a["tests"]["H32b_SameUniverse"]["delta_a"])
+
+    def test_retest_runs_on_the_reduced_panel_and_is_capped(self):
+        a, c = self.doc_argon, self.doc_carbon
+        self.assertEqual(a["panels_used"]["H32b_Retest"], S.PANEL_N3)
+        self.assertEqual(c["panels_used"]["H32b_Retest"], [S.FABLE, S.GPT6])
+        self.assertEqual(a["verdicts"]["H32b_Retest"], "CONFIRMED")      # the synthetic P0 is Paper A's answers
+        self.assertEqual(c["verdicts"]["H32b_Retest"], "MARGINAL")        # CONFIRMED becomes MARGINAL (X7)
+        self.assertIn("reduced panel", c["tests"]["H32b_Retest"]["reduced_panel"])
+        self.assertNotIn("reduced_panel", a["tests"]["H32b_Retest"])
+
+    def test_paper_a_blocks_of_the_sensitivities_are_capped(self):
+        def retest_labels(sens):
+            out = {}
+            for name, blk in sens.items():
+                if not isinstance(blk, dict):
+                    continue
+                if name.startswith("S5"):
+                    for cat, b in blk["per_left_out_category"].items():
+                        out[f"{name}/{cat}"] = b.get("H32b_Retest")
+                elif "H32b_Retest" in blk:
+                    out[name] = blk["H32b_Retest"]
+            return out
+        a = retest_labels(self.doc_argon["sensitivities"])
+        c = retest_labels(self.doc_carbon["sensitivities"])
+        self.assertEqual(sorted(a), sorted(c))
+        self.assertGreaterEqual(len(c), 8)
+        for k, v in c.items():
+            self.assertNotEqual(v, "CONFIRMED", k)
+            if a[k] == "CONFIRMED":
+                # the cap gives MARGINAL; on two models "both name the brand" rates fewer units, so a block that
+                # drops units can fall under the locked n floor (UNDETERMINED)
+                self.assertIn(v, ("MARGINAL", "UNDETERMINED"), k)
+            else:
+                self.assertEqual(v, a[k], k)
+        self.assertEqual(self.doc_carbon["sensitivities"]["S8_SQ_both_sides"]["verdicts"]["H32b_Retest"], "MARGINAL")
+        for k in ("S1_floor_6", "S2_equal_weight_null", "S3_uncentred", "S6_raw_cov_k2", "S10_as_locked_ranking"):
+            self.assertEqual(c[k], "MARGINAL", k)                    # the blocks that keep every unit
+
+    def test_served_check_runs_on_the_requested_id(self):
+        probes = [p for p in S.load_probes(V129 / "dryrun/probes_v1_29_dryrun.jsonl")
+                  if p["arm"] == "P0" and p["role"] == "CEP"][:4]
+        cases = [(S.GEM4_REPL, S.GEM4_REPL + "-20261220", True), (S.GEM4_REPL, S.GEM4, False),
+                 (S.GEM4, S.GEM4, True), (S.GEM4, S.GEM4_REPL, False)]
+
+        def arms_of(chosen):
+            raw, rows = [], []
+            for p, (req, srv, _ok) in zip(probes, chosen):
+                cid = f"{p['probe_id']}|{req}"
+                raw.append({"call_id": cid, "probe_id": p["probe_id"], "substrate": p["substrate"], "model_requested": req,
+                            "served_model": srv, "condition": "S0", "run": 1, "text": "answer", "status": "ok",
+                            "error": None, "finish_reason": "stop"})
+                rows.append({"call_id": cid, "mentioned": 1, "brand": "x"})
+            return S.build_arms(raw, rows, probes)
+        arms = arms_of(cases)
+        self.assertEqual(len(arms["served_mismatch"]), 2)
+        self.assertEqual(sorted(x["requested"] for x in arms["served_mismatch"]), sorted([S.GEM4_REPL, S.GEM4]))
+        self.assertEqual(arms["answered"][(S.GEM4, "P0")], 2)       # both accepted records sit in Google's slot
+        self.assertTrue(arms["google_replaced"])
+        only_argon = arms_of([cases[2]] * 1)
+        self.assertFalse(only_argon["google_replaced"])
+        self.assertEqual(only_argon["answered"][(S.GEM4, "P0")], 1)
+
+
 if __name__ == "__main__":
     unittest.main()

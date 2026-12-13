@@ -101,6 +101,18 @@ VENDOR_MANIFEST = V129 / "prereg/VENDORED_v1_29.json"
 FABLE, GPT6, GEM4 = "claude-fable-5-2", "gpt-6-astra", "gemini-4-argon"
 MODELS = [FABLE, GPT6, GEM4]
 PANEL_N3 = [FABLE, GPT6, GEM4]
+# Entry PL-4: gemini-4-argon is redirected to gemini-4-carbon from 2026-12-15 (Entry PL-3). Records requested under the
+# replacement ID are analysed in Google's slot (keyed under GEM4, the slot key); the served-ID check runs on the ID
+# that was requested. When such records exist the slot is a replacement: Paper A's recorded Argon answers are not
+# compared with Carbon's, so the Retest blocks run on the other two models (reduced panel).
+GEM4_REPL = "gemini-4-carbon"
+REQUESTED_IDS = MODELS + [GEM4_REPL]
+GOOGLE_SLOT_FLAG = "filled by replacement"
+
+
+def slot(model_id):
+    """The panel slot an ID fills: the replacement's answers are keyed under Google's slot key."""
+    return GEM4 if model_id == GEM4_REPL else model_id
 ARMS = ["P0", "P1"]
 CALLS_PER_ARM_MODEL = 210                    # 70 CEP probes x 3 runs
 EXPECTED_TOTAL = 1305
@@ -395,7 +407,7 @@ def _panel(dropped, *arms):
 
 def analyse(arm_ans, designs, brands, paper_a_ans=None, P_map=None, ctl=None, n_perm=A.N_PERM, n_boot=A.N_BOOT,
             dropped=None, tie=True, codes=None, with_boot=True, locked_h32=False, n_perm_h32=None, gap_fals=None,
-            mode=SAME_UNIVERSE_MODE):
+            mode=SAME_UNIVERSE_MODE, google_replaced=False):
     """arm_ans: {'P0': answers keyed (sub, model, Paper A CEP ID, run), 'P1': keyed by S_B CEP ID}; designs: {'P0':
     Paper A's design, 'P1': S_B's design}; paper_a_ans: Paper A's answers (H32b_Retest; None skips it); P_map: Paper A's
     P_comparator (H32b_Sep_Presence; None skips it); ctl: the shared C0 answers (MC_Situation; None skips it)."""
@@ -403,6 +415,12 @@ def analyse(arm_ans, designs, brands, paper_a_ans=None, P_map=None, ctl=None, n_
     doc = {"phase": PHASE_ID, "panel_full": PANEL_N3, "tests": {}, "verdicts": {}, "panels_used": {}, "tie_rule": tie,
            "same_universe_mode": mode, "gap_edges": {"confirmed": GAP_CONF, "falsified": GAP_FALS
                                                      if gap_fals is None else gap_fals}}
+    if google_replaced:                                  # Entry PL-4
+        doc["google_slot"] = GOOGLE_SLOT_FLAG
+        doc["google_slot_note"] = (f"The slot key {GEM4} in panels and per-model blocks holds the answers requested "
+                                   f"under {GEM4_REPL}. Paper A's recorded {GEM4} answers are compared only on the "
+                                   "reduced panel (the other two models): H32b_Retest and the Paper A columns of the "
+                                   "sensitivities.")
     cache = {}
 
     def cs_of(models, arm):
@@ -448,11 +466,14 @@ def analyse(arm_ans, designs, brands, paper_a_ans=None, P_map=None, ctl=None, n_
             doc["v119_h32_as_locked"][a] = {k: h.get(k) for k in ("splits_meeting_n_floor", "median_r", "rel_median",
                                                                   "rel_p10", "p_perm_one_sided", "verdict")}
     if paper_a_ans is not None:
-        pT = _panel(dropped, "P0")
+        pT = [m for m in _panel(dropped, "P0") if not (google_replaced and m == GEM4)]
         U["H32b_Retest"] = pT
         T["H32b_Retest"] = rho_t(cs_of(pT, "PaperA")[0], cs_of(pT, "P0")[0], SEEDS["H32b_Retest"], "one", n_perm,
                                  n_boot, tie=tie)
         V["H32b_Retest"] = cap_reduced_panel(verdict_h4_bands(T["H32b_Retest"]), len(pT))
+        if google_replaced:
+            T["H32b_Retest"]["reduced_panel"] = ("reduced panel: Google slot filled by replacement; Paper A's "
+                                                 "recorded Argon answers are not compared with the replacement's")
     p1 = _panel(dropped, "P1")
     U["H32b_Sep_Naming"] = p1
     c1, pi1 = cs_of(p1, "P1")
@@ -645,14 +666,16 @@ def build_arms(raw_records, mention_rows, probes, drop_ids=()):
             named[r["call_id"]].add(r["brand"])
     calls = A.dedupe_calls([r for r in raw_records if r.get("call_id") not in set(drop_ids)])
     out = {"cep": {a: {} for a in ARMS}, "ctl": {}, "answered": collections.Counter(), "outside_design": [],
-           "served_mismatch": [], "answered_not_coded": [], "design_calls": []}
+           "served_mismatch": [], "answered_not_coded": [], "design_calls": [], "google_replaced": False}
     for r in calls:
         cid, p = r["call_id"], pmap.get(r.get("probe_id"))
-        if (p is None or r.get("model_requested") not in MODELS or r.get("run") not in (1, 2, 3)
+        if (p is None or r.get("model_requested") not in REQUESTED_IDS or r.get("run") not in (1, 2, 3)
                 or (r.get("condition") or "S0") != "S0" or p["substrate"] != r.get("substrate")):
             out["outside_design"].append(cid)
             continue
         out["design_calls"].append(r)
+        if r["model_requested"] == GEM4_REPL:
+            out["google_replaced"] = True                 # Entry PL-4: records requested under the replacement exist
         if not A.is_answered(r):
             continue
         if not A.served_ok(r["model_requested"], r.get("served_model")):
@@ -662,7 +685,7 @@ def build_arms(raw_records, mention_rows, probes, drop_ids=()):
         if cid not in coded:
             out["answered_not_coded"].append(cid)
             continue
-        m, run, sub = r["model_requested"], int(r["run"]), p["substrate"]
+        m, run, sub = slot(r["model_requested"]), int(r["run"]), p["substrate"]
         out["answered"][(m, p["arm"])] += 1
         if p["role"] == "CEP":
             key = p["paper_a_probe_id"] if p["arm"] == "P0" else p["cep_id"]
@@ -682,7 +705,7 @@ def mc_checks(arms, brands, designs, panel_of):
     dc = arms["design_calls"]
     trunc = {}
     for m in MODELS:
-        mine = [r for r in dc if r["model_requested"] == m and A.is_answered(r)]
+        mine = [r for r in dc if slot(r["model_requested"]) == m and A.is_answered(r)]
         k = sum(A._truncated(r) for r in mine)
         trunc[m] = {"answered": len(mine), "at_cap": k, "share": k / len(mine) if mine else NAN,
                     "flagged": bool(mine) and k / len(mine) > MC_TRUNC_FLAG}
@@ -736,7 +759,10 @@ def unit_keys(registry, names_by_sub):
     return sorted(keys)
 
 
-def _prim(cs0, cs1, rel0, rel1, csA=None, n_perm=A.N_PERM, centred=True, tie=True, gap_fals=None):
+def _prim(cs0, cs1, rel0, rel1, csA=None, n_perm=A.N_PERM, centred=True, tie=True, gap_fals=None, cs0T=None,
+          nT=None):
+    """cs0T, nT (Entry PL-4): P0's map on the reduced panel and the models on it, when the Google slot is a
+    replacement; the Retest column then compares Paper A with P0 on that panel and takes the drop rule's cap."""
     t = rho_t(cs0, cs1, SEEDS["H32b_Parallel"], "one", n_perm, 0, centred, tie)
     out = {"rho_S": t["rho_w"], "n": t["n"], "p": t.get("p_perm"), "H32b_Parallel": verdict_h4_bands(t)}
     e, d = delta_a(t["rho_w"], rel0, rel1)
@@ -745,39 +771,59 @@ def _prim(cs0, cs1, rel0, rel1, csA=None, n_perm=A.N_PERM, centred=True, tie=Tru
           "delta_a": d}
     out["H32b_SameUniverse"] = verdict_same_universe(out["H32b_Parallel"], su, gap_fals)
     if csA is not None:
-        tt = rho_t(csA, cs0, SEEDS["H32b_Retest"], "one", n_perm, 0, centred, tie)
-        out.update(rho_T=tt["rho_w"], n_T=tt["n"], H32b_Retest=verdict_h4_bands(tt))
+        tt = rho_t(csA, cs0 if cs0T is None else cs0T, SEEDS["H32b_Retest"], "one", n_perm, 0, centred, tie)
+        vT = verdict_h4_bands(tt)
+        out.update(rho_T=tt["rho_w"], n_T=tt["n"], H32b_Retest=vT if nT is None else cap_reduced_panel(vT, nT))
     return out
 
 
 def sensitivities(arm_ans, designs, brands, paper_a_ans, panel, doc, registry, flagged_ceps=(), sq=None,
-                  n_perm=A.N_PERM, gap_fals=None):
+                  n_perm=A.N_PERM, gap_fals=None, google_replaced=False):
     """S1 to S12 on the panel the drop rule left. Each block reports statistics and labels by the primary rules; a label
     differing from the main one is listed under 'changed'. rel~ is recomputed where the sensitivity changes the half
     maps (S2, S4, S5, S8, S10, S11, S12) and kept from the main analysis otherwise (S1, S3, S6, S7: section 7)."""
-    def maps(arm, **kw):
+    rp = [m for m in panel if not (google_replaced and m == GEM4)]      # Entry PL-4: the Paper A columns' panel
+
+    def maps(arm, pnl=None, **kw):
         ans = paper_a_ans if arm == "PaperA" else arm_ans[arm]
         ceps = designs["P0"]["ceps"] if arm == "PaperA" else designs[arm]["ceps"]
-        return cov_maps(ans, brands, ceps, panel, **kw)[0]
+        return cov_maps(ans, brands, ceps, pnl or panel, **kw)[0]
+
+    def rt_of(mm, **kw):
+        """(Paper A's map, P0's map on the same panel, models on it) for a Retest column; unchanged unless the Google
+        slot is a replacement."""
+        if not google_replaced:
+            return mm["PaperA"], None, None
+        return maps("PaperA", rp, **kw), maps("P0", rp, **kw), len(rp)
+
+    def keep_u(d, pred):
+        return None if d is None else {u: v for u, v in d.items() if pred(u)}
     base = {a: maps(a) for a in ("P0", "P1", "PaperA")}
+    baseRT = rt_of(base)
+    baseRT_maps = {"P0": baseRT[1], "PaperA": baseRT[0]}
     su = doc["tests"]["H32b_SameUniverse"]
     rel0, rel1 = su["P0"]["rel"], su["P1"]["rel"]
     out = {}
     for f in A.FLOOR_SENS:
         m = {a: maps(a, floor=f) for a in base}
-        out[f"S1_floor_{f}"] = _prim(m["P0"], m["P1"], rel0, rel1, m["PaperA"], n_perm, gap_fals=gap_fals)
+        rt = rt_of(m, floor=f)
+        out[f"S1_floor_{f}"] = _prim(m["P0"], m["P1"], rel0, rel1, rt[0], n_perm, gap_fals=gap_fals, cs0T=rt[1],
+                                     nT=rt[2])
     m = {a: maps(a, null="equal") for a in base}
+    rt = rt_of(m, null="equal")
     r = [split_rel(arm_ans[a], brands, designs[a], panel, True, null="equal")["rel"] for a in ARMS]
-    out["S2_equal_weight_null"] = _prim(m["P0"], m["P1"], r[0], r[1], m["PaperA"], n_perm, gap_fals=gap_fals)
-    out["S3_uncentred"] = _prim(base["P0"], base["P1"], rel0, rel1, base["PaperA"], n_perm, centred=False,
-                                gap_fals=gap_fals)
+    out["S2_equal_weight_null"] = _prim(m["P0"], m["P1"], r[0], r[1], rt[0], n_perm, gap_fals=gap_fals, cs0T=rt[1],
+                                        nT=rt[2])
+    out["S3_uncentred"] = _prim(base["P0"], base["P1"], rel0, rel1, baseRT[0], n_perm, centred=False,
+                                gap_fals=gap_fals, cs0T=baseRT[1], nT=baseRT[2])
 
     def without(keys, name):
         drop = set(keys)
         keep = {(c, b) for c in brands for b in brands[c]} - drop
         rr = [split_rel(arm_ans[a], brands, designs[a], panel, True, keep=keep)["rel"] for a in ARMS]
         out[name] = dict(_prim(*[{u: v for u, v in base[a].items() if u not in drop} for a in ("P0", "P1")], rr[0], rr[1],
-                               {u: v for u, v in base["PaperA"].items() if u not in drop}, n_perm, gap_fals=gap_fals),
+                               keep_u(baseRT[0], lambda u: u not in drop), n_perm, gap_fals=gap_fals,
+                               cs0T=keep_u(baseRT[1], lambda u: u not in drop), nT=baseRT[2]),
                          units_removed=[list(k) for k in sorted(drop)])
     coi = unit_keys(registry, COI_DISPLAY)
     without(coi, "S4_without_COI_brands")
@@ -788,7 +834,8 @@ def sensitivities(arm_ans, designs, brands, paper_a_ans, panel, doc, registry, f
         keep = {(c, b) for c in brands for b in brands[c]} - drop
         rr = [split_rel(arm_ans[a], brands, designs[a], panel, True, keep=keep)["rel"] for a in ARMS]
         s5[cat] = _prim(*[{u: v for u, v in base[a].items() if u[0] != cat} for a in ("P0", "P1")], rr[0], rr[1],
-                        {u: v for u, v in base["PaperA"].items() if u[0] != cat}, n_perm, gap_fals=gap_fals)
+                        keep_u(baseRT[0], lambda u: u[0] != cat), n_perm, gap_fals=gap_fals,
+                        cs0T=keep_u(baseRT[1], lambda u: u[0] != cat), nT=baseRT[2])
     out["S5_leave_one_category_out"] = {"per_left_out_category": s5, "range": {
         k: [min(v[k] for v in s5.values() if _finite(v[k])), max(v[k] for v in s5.values() if _finite(v[k]))]
         if any(_finite(v[k]) for v in s5.values()) else None for k in ("rho_S", "rho_T", "delta_a")}}
@@ -797,7 +844,14 @@ def sensitivities(arm_ans, designs, brands, paper_a_ans, panel, doc, registry, f
         ans = paper_a_ans if a == "PaperA" else arm_ans[a]
         ceps = designs["P0"]["ceps"] if a == "PaperA" else designs[a]["ceps"]
         raw[a] = {u: A.raw_cov(ans, u[0], u[1], panel, ceps[u[0]], k=2) for u, v in base[a].items() if v is not None}
-    out["S6_raw_cov_k2"] = _prim(raw["P0"], raw["P1"], rel0, rel1, raw["PaperA"], n_perm, gap_fals=gap_fals)
+    rawT = None
+    if google_replaced:
+        rawT = {a: {u: A.raw_cov(paper_a_ans if a == "PaperA" else arm_ans[a], u[0], u[1], rp,
+                                 (designs["P0"] if a == "PaperA" else designs[a])["ceps"][u[0]], k=2)
+                    for u, v in baseRT_maps[a].items() if v is not None} for a in ("P0", "PaperA")}
+    out["S6_raw_cov_k2"] = _prim(raw["P0"], raw["P1"], rel0, rel1, raw["PaperA"] if rawT is None else rawT["PaperA"],
+                                 n_perm, gap_fals=gap_fals, cs0T=None if rawT is None else rawT["P0"],
+                                 nT=baseRT[2])
     if flagged_ceps:
         ceps1 = {s: [c for c in designs["P1"]["ceps"][s] if c not in set(flagged_ceps)] for s in designs["P1"]["ceps"]}
         tab = A.coverage_table(arm_ans["P1"], brands, ceps1, panel, "rasch")
@@ -813,7 +867,8 @@ def sensitivities(arm_ans, designs, brands, paper_a_ans, panel, doc, registry, f
     out["S9_split0_only"] = _prim(base["P0"], base["P1"], su["P0"]["split0_rel"], su["P1"]["split0_rel"], None, n_perm,
                                   gap_fals=gap_fals)
     rl = [split_rel(arm_ans[a], brands, designs[a], panel, False)["rel"] for a in ARMS]
-    s10 = _prim(base["P0"], base["P1"], rl[0], rl[1], base["PaperA"], n_perm, tie=False, gap_fals=gap_fals)
+    s10 = _prim(base["P0"], base["P1"], rl[0], rl[1], baseRT[0], n_perm, tie=False, gap_fals=gap_fals, cs0T=baseRT[1],
+                nT=baseRT[2])
     out["S10_as_locked_ranking"] = s10
     keepS = set(tie_pair(base["P0"], base["P1"])[0])
     rr = [split_rel(arm_ans[a], brands, designs[a], panel, True, keep=keepS)["rel"] for a in ARMS]
@@ -986,7 +1041,8 @@ def score(raw_path, coded_dir, out_dir, n_perm=A.N_PERM, n_boot=A.N_BOOT, probes
     dropped = mc["MC_Complete"]["dropped_per_arm"]
     gap_fals = GAP_FALS
     doc = analyse(arms["cep"], designs, brands, pa_ans, p_map(), arms["ctl"], n_perm, n_boot, dropped, True,
-                  locked_h32=locked_h32, gap_fals=gap_fals, mode=SAME_UNIVERSE_MODE)
+                  locked_h32=locked_h32, gap_fals=gap_fals, mode=SAME_UNIVERSE_MODE,
+                  google_replaced=arms["google_replaced"])
     doc["simulation_acceptance"] = ((_read_json(SIM_PATH) or {}).get("acceptance") or {}).get("mode")
     if n_boot_delta != N_BOOT_DELTA and "bootstrap" in doc["tests"]["H32b_SameUniverse"]:
         doc["tests"]["H32b_SameUniverse"]["bootstrap_note"] = f"draws reduced to {n_boot_delta} (tests only)"
@@ -999,7 +1055,7 @@ def score(raw_path, coded_dir, out_dir, n_perm=A.N_PERM, n_boot=A.N_BOOT, probes
         sq = sq_block(raw_path, coded_sq_dir, probes, designs, panel_of("P1"), n_perm, gap_fals)
     pan = doc["panels_used"]["H32b_Parallel"]
     doc["sensitivities"] = sensitivities(arms["cep"], designs, brands, pa_ans, pan, doc, registry, flagged, sq, n_perm,
-                                         gap_fals)
+                                         gap_fals, google_replaced=arms["google_replaced"])
     doc["descriptives"] = descriptives(arms, designs, brands, doc, pan, n_perm)
     doc["descriptives"]["set_record"] = {k: (set_doc or {}).get(k) for k in
                                          ("mc_setrules_agreement", "mc_overlap", "mc_leak", "same_situation",
@@ -1045,7 +1101,8 @@ def sq_block(raw_path, coded_sq_dir, probes, designs, panel, n_perm, gap_fals):
     arms = build_arms(raw, rows, probes)
     pa_sq, brands, _ = paper_a_inputs(A_SQ_DIR / "coded_SQ")
     d = analyse(arms["cep"], designs, brands, pa_sq, p_map(A_SQ_DIR / "v112_unit_table_SQ.csv"), arms["ctl"], n_perm, 0,
-                None, True, with_boot=False, gap_fals=gap_fals, mode=SAME_UNIVERSE_MODE)
+                None, True, with_boot=False, gap_fals=gap_fals, mode=SAME_UNIVERSE_MODE,
+                google_replaced=arms["google_replaced"])
     bench = json.loads((A_SQ_DIR / "v119_verdicts_SQ.json").read_text(encoding="utf-8"))["H32_SetSampling"]
     return {"verdicts": d["verdicts"], "rho": {k: (v.get("rho_w") if isinstance(v, dict) and "rho_w" in v else None)
                                                for k, v in d["tests"].items()},

@@ -8,7 +8,7 @@
   6
  ],
  "raw_records": 1305,
- "seconds": 25.6,
+ "seconds": 17.2,
  "verdicts": {
   "H32b_Parallel": "CONFIRMED",
   "H32b_SameUniverse": "DESCRIPTIVE",
@@ -81,5 +81,5 @@
    "lapack": "accelerate"
   }
  },
- "scorer_sha256": "0bf2e875afcd5c29a711babe01ab2d21d7166b5f3e3ec05e435e938078949a9b"
+ "scorer_sha256": "76d73d3d1c06b537cf59413b1b8c5ddadbe8e744392304ce0d3f98bc8ca7cdf8"
 }

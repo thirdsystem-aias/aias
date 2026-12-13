@@ -80,3 +80,48 @@ Tests. The v1.29 test file (`scripts/tests/test_v1_29.py`) ran with every socket
 What this entry doesn't change. The scorer (`scripts/score_v1_29.py`) is not changed. As locked, it names `gemini-4-argon` in its model list and panel, so it would not count answers requested under `gemini-4-carbon`, and it has no flag for a replaced slot. Decision 2 therefore isn't applied by the locked scorer yet. A change that applies it needs its own entry, before collection starts or before scoring, and isn't made here. The collection step doesn't depend on it.
 
 Deposit. The lock deposit held `prereg/` and `anchor/` (37 files). The refreshed manifest and this file replace their earlier copies on OSF `ec6wh` under `methodology/v1_29/`. The script, the availability record and the dry-run record weren't in the lock deposit (the manifest holds their hashes) and are deposited beside them under `scripts/`, `data/` and `dryrun/`. Every file's SHA-256 is checked against the public OSF API before Dec 19, and the deposit is recorded.
+
+## Entry PL-4 (ex ante, Sat 2026-12-12, decided 18:40 CST = Sun 2026-12-13 00:40 UTC, written 18:55 CST = 00:55 UTC by the clock): the scorer applies decision 2 of Entry PL-3, so Gemini 4 Carbon's answers are read in Google's slot
+
+Type: ex ante, before any collection call. The first collection call is not before Sat 2026-12-19 06:00 UTC. No model was called and no page was read for this entry.
+
+Decision. Pablo approved this change to the scorer on Sat 2026-12-12 at 18:40 CST (Sun 2026-12-13 00:40 UTC). It carries out decision 2 of Entry PL-3, which that entry could not apply: its last paragraph said the locked scorer wasn't changed and that the change needed its own entry.
+
+Why. The locked scorer names `gemini-4-argon` in its model list and panel (`MODELS`, `PANEL_N3`). A record requested under `gemini-4-carbon` is outside that list, so `build_arms` would have set every Carbon answer aside as outside the design. MC_Complete would then have found no Google answers in either arm, put Google in `dropped_per_arm`, and every test would have run on two models, with CONFIRMED capped to MARGINAL everywhere. The scorer also had no flag for a replaced slot, and it would have compared Paper A's recorded Argon answers with whatever sat in the Google slot.
+
+What changed, in `scripts/score_v1_29.py` only (plus the tests and records listed below):
+
+1. `GEM4_REPL = "gemini-4-carbon"` is the replacement ID for Google's slot. `build_arms` accepts records requested under it and keys them under the Google slot (`slot()`); Argon-requested records are accepted as before.
+2. The served-ID check runs on the ID that was requested: `gemini-4-carbon`, or a dated snapshot of it, passes for a Carbon-requested record; an Argon-requested record is judged against `gemini-4-argon` as before, so a call sent under the Argon ID and served by Carbon is still excluded under MC_Served.
+3. Carbon counts in every P0 against P1 comparison: H32b_Parallel, H32b_SameUniverse and the Sep tests use the full panel of three, with Carbon in Google's slot. Their code and numbers are unchanged for the same answers.
+4. When Carbon-requested records exist, H32b_Retest and the Paper A columns of the sensitivities (S1 to S6, S10, S12 and the Paper A side of S8) run on Claude Fable 5.2 and GPT-6 Astra only, with P0 taken on the same two models. Under §4.4's drop rule (`cap_reduced_panel`, unchanged) CONFIRMED becomes MARGINAL; FALSIFIED and MARGINAL stand; the test block carries the label "reduced panel".
+5. The verdict file writes `google_slot: "filled by replacement"` when Carbon-requested records exist, with a short note that the slot key in panels and per-model blocks holds Carbon's answers. Nothing is written when no such record exists.
+
+What doesn't change. No bar, band, floor, threshold, seed, count, tie rule or verdict rule moves, and nothing in the coder, the parity gates or the acquisition script. The rule "at least 2 of the panel's models name the brand" keeps its text; on the two-model reduced panel it reads "both", as the scorer's header already says. A consequence the entry states in advance: on two models fewer units are rated, so a sensitivity block that removes units can fall under the locked n floor and read UNDETERMINED (it did in some blocks of the synthetic run).
+
+Effect on inference. H32b_Parallel and the other P0 against P1 tests are read on three models with Carbon in Google's slot. H32b_Retest is read on two and can't read CONFIRMED. Nothing is decided from any v1.29 answer, because none exists.
+
+Files changed. All paths are under `osf/methodology/v1_29/`. SHA-256 before (at commit 845ffa06) and after:
+
+| File | Before | After |
+|---|---|---|
+| `scripts/score_v1_29.py` | `0bf2e875afcd5c29a711babe01ab2d21d7166b5f3e3ec05e435e938078949a9b` | `76d73d3d1c06b537cf59413b1b8c5ddadbe8e744392304ce0d3f98bc8ca7cdf8` |
+| `scripts/tests/test_v1_29.py` | `b930c94ecdd23122f38fa39f763b3146c36a6fe88fe7dcb0062956678fe9cdc5` | `e5185a904a5af1c8695f0506ab4a74664da3cffb405fff1d5ab13afe6bd4a058` |
+| `dryrun/dry_run_score_v1_29.json` | `382ba9d25be9a0a2787cc7bbce2358b90ff468a5029170e0d05e6c2fceb6e973` | `35dfd89a59dd1f8493f8bbdfe2532dae6319e0ece48b7212da4f4cdf432952d7` |
+| `prereg/LOCK_MANIFEST_v1_29.sha256` | `7ab38e25ca335176230852eedf34eeab81877bcbba6515ea410a4444aebd2828` | `8c22e047bbe274f930de5445d7d142f94f6cde802108538d2dd03d42c2af13cd` |
+| `postlock/DEVIATIONS_continued_v1_29.md` | `ce22e2287b2abbd3104df89eb3cb51944a4201246abbc41c14f6aba73c80d053` | this file, with this entry; its hash is in the deposit record |
+
+The dry-run record of the scorer was regenerated by `tests/e2e_synthetic_v1_29.py`: every verdict and statistic equals the earlier record, and only the run time and the scorer's SHA-256 differ. The acquisition script and its dry-run record are unchanged since Entry PL-3.
+
+Tests. `tests/test_v1_29.py` gains class `GoogleReplacement` (six tests, synthetic records, every socket blocked, no key). It runs the end-to-end synthetic scoring twice, once as before (Argon-requested) and once with the Google records renamed to `gemini-4-carbon` (half of them served as a dated snapshot), and checks:
+
+- the flag is written for the Carbon run and absent for the Argon run;
+- Carbon's answers are kept: no MC_Served exclusion, MC_Complete 1.0, no model dropped, no VOID;
+- the P0 against P1 tests use three models and give the same verdicts, ρ and n as the Argon run;
+- H32b_Retest uses `[claude-fable-5-2, gpt-6-astra]`, reads MARGINAL where the Argon run reads CONFIRMED, and carries the label;
+- every Paper A block of the sensitivities, nested S5 and S8 included, is capped (none reads CONFIRMED; blocks that keep all units read MARGINAL);
+- the served-ID check on four records: Carbon served as Carbon or its snapshot passes, Carbon served as Argon is excluded, Argon served as Argon passes, Argon served as Carbon is excluded.
+
+Result: 36 tests (the 30 of Entry PL-3 plus these six), OK. `prereg/verify_lock_v1_29.sh` passes with the refreshed manifest (69 files). The acquisition dry run is unchanged.
+
+Deposit. The scorer, the tests, the score dry-run record, the manifest and this file are deposited on OSF `ec6wh` under `methodology/v1_29/` before Dec 19, with each SHA-256 checked against the public OSF API, and the deposit is recorded.
