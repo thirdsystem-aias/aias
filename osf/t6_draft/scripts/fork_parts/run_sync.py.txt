@@ -1,12 +1,13 @@
 def run_sync(specs, ledger, write, sender=None, sleep=time.sleep):
-    """Send `specs` (one model, one block) one at a time under the budget guard. Returns 'done' | 'pause' | 'stop'.
-    t5's loop plus the r4 guard check: a model with a tripped guard sends nothing more ('pause')."""
+    """Send `specs` (one model, one block) one at a time under the budget guard. Returns 'done' | 'pause' | 'stop' | 'model_stopped'.
+    t5's loop plus the r4 guard check: a model with a tripped guard sends nothing more ('model_stopped'; the other models
+    go on, r5 P2)."""
     sender = sender or send_call
     for s in specs:
         if past_deadline(ledger):
             return "stop"
         if guard_tripped(s["model"]["model_id"]):
-            return "pause"
+            return "model_stopped"
         while True:
             # C28: a synchronous call may bill 1 + EMPTY_RESENDS requests (an empty answer is re-sent)
             st, tok = ledger.reserve((1 + EMPTY_RESENDS) * BG.worst_case(s["model"]["model_id"], s["condition"], "standard"))

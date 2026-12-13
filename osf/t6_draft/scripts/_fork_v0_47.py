@@ -97,10 +97,12 @@ hours from the first recorded call and 2027-02-15 05:59:59 UTC. One paid collect
 Availability: refuses unless osf/v47/data/t6_availability_v0_47.json marks every N3 model available and carries the field
 v1_34_prereg (a tag and a boolean on_origin; false is accepted and logged: record only); an extra arm not marked
 available is dropped and logged.
-Guards (r4): length limit (an empty answer at the cap pauses the model, trigger file), MC_NoSearch (an S0 answer with a
-search trace is excluded and pauses the model), MC_Served (a served-ID failure is re-sent once, five in a row pause the
+Guards (r4): length limit (an empty answer at the cap stops the model, trigger file), MC_NoSearch (an S0 answer with a
+search trace is excluded and stops the model), MC_Served (a served-ID failure is re-sent once, five in a row stop the
 model), MC_KeyHygiene (key strings never written; pass/fail report), lock check (every file in the lock manifest equals
-its recorded SHA-256 on disk). A trigger file blocks --collect until --clear-guard MODEL --guard-note NOTE.
+its recorded SHA-256 on disk). A guard trip stops only that model for the rest of the wave (trigger file; the other
+models continue); --collect skips a model with an uncleared trigger file and lists it; a model restarts only with
+--clear-guard MODEL --guard-note NOTE.
 
 Output (append-only, one JSON line per attempt, resumable): osf/v47/data/t6_raw.jsonl
 Budget state (approvals): osf/v47/data/t6_budget_state.json; batch journal: osf/v47/data/t6_batches.jsonl
@@ -108,10 +110,10 @@ Budget state (approvals): osf/v47/data/t6_budget_state.json; batch journal: osf/
 Modes:
   --dry-run       build specs, print the call matrix and the cost estimate, send nothing
   --collect       refused unless MODELS_REVERIFIED, the lock tag on origin AND osf/v47/anchor/osf_anchor_v0_47.json names
-                  that tag's commit, the manifest files equal, inside the window, with the availability record, no
-                  uncleared trigger file, and while no other paid collection runs; exit 0 done, 5 paused ($80,
-                  projection or a guard), 6 stopped ($100 or window)
-  --clear-guard MODEL --guard-note NOTE   record the decision to resume a paused model
+                  that tag's commit, the manifest files equal, inside the window, with the availability record, and
+                  while no other paid collection runs (a model with an uncleared trigger file is skipped and listed);
+                  exit 0 done, 5 paused ($80 or projection), 6 stopped ($100 or window), 7 done with a model stopped by a guard
+  --clear-guard MODEL --guard-note NOTE   record the decision to resume a stopped model
   (--feasibility is refused: t6 sends no call before its lock)
 """'''
 
@@ -265,7 +267,7 @@ ACQ_REPS = [
      """        if past_deadline(ledger):
             return "stop"
         if guard_tripped(pending[0][0]["model"]["model_id"]):
-            return "pause"
+            return "model_stopped"
         model_id, cond = pending[0][0]["model"]["model_id"], pending[0][0]["condition"]"""),
     ("""    a = ap.parse_args()
     if sum([a.dry_run, a.feasibility, a.collect]) != 1:""",

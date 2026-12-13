@@ -25,12 +25,14 @@ r5 DRAFT. This text is not locked. r5 applies the second-pass review of r4 (B1 t
 - N4 (held-study numbers as split string literals in four files) is left as it is, as in the v0.64 precedent; the upload scan passes.
 - The tag constant is `v0.47-prereg-r5` in every file, with the agreement test.
 
-## Waiting for the pre-registrant
+## Decisions of 2026-12-12, 6:40 pm US Central (part b of r5)
 
-- **P1.** The projection pause after block 5 ends the run (the default written in §4.5 and LOCK_STEPS step 12).
-- **P2.** A guard trip: the code pauses the whole run; the text says it stops that model. Both stay as they are until decided.
-- **P3.** The one-time Grounding carry script after v1.22 Stage 2.
-- **P4.** Recording the $80 approval with the decision D7 note when collection starts.
+The pre-registrant approved the four defaults. They are recorded in §11 and applied as follows.
+
+- **P1.** At a projection stop the run ends after block 5; blocks 6, 7 and 4x are not collected (§4.5, LOCK_STEPS step 12). The text was already written this way; the decision is now recorded.
+- **P2.** A guard trip stops only that model for the rest of the wave and the others continue. `--collect` skips the models with an uncleared trigger file, runs the rest and lists the stopped models (exit code 7 when otherwise complete); a model restarts only with `--clear-guard` naming it plus a written note. The sender now returns `model_stopped` and `run_collection` leaves the model out of every later block. §4.4, §2.8 and LOCK_STEPS step 12 say so. Tests: a trip on one model leaves the others running; clear-guard restarts only the named model.
+- **P3.** `lock/carry_grounding_v0_47.py` writes `osf/v47/data/v47_grounding_carried.json` once, after v1.22 Stage 2; it refuses unless the commit tagged `v1.22-stage2-scored` is on origin and the file equals `outputs/stage2/v122_stage2.json` at that commit, and stores the SHA-256, the commit and the reduced-panel label (§2.7, §4.6, §6, LOCK_STEPS step 15). Tests use a throwaway origin.
+- **P4.** `lock/record_approval_v0_47.py` records the $80 approval with the decision D7 note once, before the first call (LOCK_STEPS step 11a, §4.5); it refuses after any raw line exists and never records the projection approval. The $100 stop is unchanged. Tests included.
 
 ## Checks
 

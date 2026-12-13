@@ -25,6 +25,8 @@ import scaffold_v0_47 as SF             # noqa: E402
 import write_availability_v0_47 as WA   # noqa: E402
 import set_models_reverified_v0_47 as SM  # noqa: E402
 import write_completion_v0_47 as WC     # noqa: E402
+import carry_grounding_v0_47 as CG   # noqa: E402
+import record_approval_v0_47 as RA   # noqa: E402
 
 PY = sys.executable
 _ENV = {k: v for k, v in os.environ.items() if not k.endswith("_API_KEY")}
@@ -284,6 +286,93 @@ class TestCompletionRecord(unittest.TestCase):
         self.assertIn("refuse", Path(WC.__file__).read_text().lower())
 
 
+class TestGroundingCarry(unittest.TestCase):
+    def setUp(self):
+        self.t = tempfile.TemporaryDirectory()
+        self.addCleanup(self.t.cleanup)
+        t = Path(self.t.name)
+        g = lambda *a, cwd=None: subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True)
+        g("init", "-q", "--bare", str(t / "origin.git"))
+        g("clone", "-q", str(t / "origin.git"), str(t / "w"))
+        self.w = t / "w"
+        for k, v in (("user.email", "a@b"), ("user.name", "t")):
+            g("config", k, v, cwd=self.w)
+        (self.w / "outputs/stage2").mkdir(parents=True)
+        self.body = json.dumps({"verdict": "CONFIRMED", "t6_panel": ["claude-fable-5-2", "gpt-6-astra"]}).encode()
+        (self.w / "outputs/stage2/v122_stage2.json").write_bytes(self.body)
+        g("add", "-A", cwd=self.w)
+        g("commit", "-q", "-m", "stage2", cwd=self.w)
+        self.g = g
+        self.file = t / "v122_stage2.json"
+        self.file.write_bytes(self.body)
+
+    def tag_and_push(self):
+        self.g("tag", "-a", "v1.22-stage2-scored", "-m", "x", cwd=self.w)
+        self.g("push", "-q", "origin", "v1.22-stage2-scored", cwd=self.w)
+
+    def test_refuses_without_the_tag_on_origin(self):
+        self.g("tag", "-a", "v1.22-stage2-scored", "-m", "x", cwd=self.w)                  # local only
+        with self.assertRaises(SystemExit) as cm:
+            CG.build_record(self.file, root=self.w)
+        self.assertIn("not on origin", str(cm.exception))
+
+    def test_writes_the_record_with_the_label_when_the_file_equals_the_commit(self):
+        self.tag_and_push()
+        head = self.g("rev-parse", "HEAD", cwd=self.w).stdout if False else subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=self.w, capture_output=True, text=True).stdout.strip()
+        rec = CG.build_record(self.file, root=self.w, now="2027-03-01T00:00:00Z",
+                              label_fn=lambda o: "reduced panel at t6" if len(o["t6_panel"]) == 2 else None)
+        self.assertEqual(rec["commit"], head)
+        self.assertEqual(rec["tag"], "v1.22-stage2-scored")
+        self.assertEqual(rec["sha256"], hashlib.sha256(self.body).hexdigest())
+        self.assertEqual(rec["panel_label"], "reduced panel at t6")
+        self.assertEqual(rec["verdict"], "CARRIED")
+
+    def test_scorer_label_is_used_by_default(self):
+        self.tag_and_push()
+        rec = CG.build_record(self.file, root=self.w)
+        self.assertIn("reduced panel at t6", rec["panel_label"])
+
+    def test_refuses_a_file_that_differs_or_has_another_name(self):
+        self.tag_and_push()
+        self.file.write_bytes(self.body + b" ")
+        with self.assertRaises(SystemExit) as cm:
+            CG.build_record(self.file, root=self.w)
+        self.assertIn("differs", str(cm.exception))
+        other = Path(self.t.name) / "other.json"
+        other.write_bytes(self.body)
+        with self.assertRaises(SystemExit):
+            CG.build_record(other, root=self.w)
+
+    def test_written_once(self):
+        src = Path(CG.__file__).read_text()
+        self.assertIn("the carry is written once", src)
+        self.assertEqual(CG.OUT.name, "v47_grounding_carried.json")
+
+
+class TestApprovalWriter(unittest.TestCase):
+    def test_records_once_before_the_first_call(self):
+        with tempfile.TemporaryDirectory() as t:
+            raw, st = Path(t) / "raw.jsonl", Path(t) / "state.json"
+            ap = RA.record(raw, st)
+            self.assertIn("D7", ap["past_80"]["note"])
+            self.assertEqual(json.loads(st.read_text())["approvals"]["past_80"]["note"], RA.NOTE)
+            self.assertNotIn("projection", json.loads(st.read_text())["approvals"])      # the projection pause stays unapproved
+            with self.assertRaises(SystemExit):
+                RA.record(raw, st)                                                        # once
+
+    def test_refuses_after_the_first_call_and_dry_run_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as t:
+            raw, st = Path(t) / "raw.jsonl", Path(t) / "state.json"
+            RA.record(raw, st, dry_run=True)
+            self.assertFalse(st.exists())
+            raw.write_text('{"call_id": "c"}\n')
+            with self.assertRaises(SystemExit) as cm:
+                RA.record(raw, st)
+            self.assertIn("first call", str(cm.exception))
+            self.assertFalse(st.exists())
+
+
 class TestScaffold(unittest.TestCase):
     def test_plan_has_no_excluded_or_duplicate_files(self):
         pl = SF.plan()
@@ -298,7 +387,7 @@ class TestScaffold(unittest.TestCase):
                      "osf/v47/lock/write_availability_v0_47.py", "osf/v47/sensitivity/quotes_v0_47.py",
                      "osf/v47/prereg/probes_v0_47.jsonl", "osf/v47/prereg/cost_estimate_t6_r4.json",
                      "osf/v47/prereg/LOCK_STEPS.md", "osf/v47/lock/set_models_reverified_v0_47.py",
-                     "osf/v47/lock/write_completion_v0_47.py",
+                     "osf/v47/lock/write_completion_v0_47.py", "osf/v47/lock/carry_grounding_v0_47.py", "osf/v47/lock/record_approval_v0_47.py",
                      "osf/v47/anchor/DEVIATIONS.md", "osf/v47/prereg/availability_template_v0_47.json",
                      "osf/v47/scripts/vendor_terms_v0_47.py"):
             self.assertIn(need, dests)

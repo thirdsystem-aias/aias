@@ -1,7 +1,7 @@
 def collect(approve_past_80=None, approve_projection=None):
     global DEADLINE
     other_collection_guard()
-    trigger_guard()
+    stopped = trigger_guard() or []
     models_reverified_guard()
     window_open_guard()
     dropped = availability_guard()
@@ -20,6 +20,8 @@ def collect(approve_past_80=None, approve_projection=None):
     specs = build_specs(load_probes(), drop=dropped)
     write = make_writer(RAW_PATH)
     GUARD.reset()
+    for m in stopped:
+        GUARD.tripped[m] = "uncleared trigger file from an earlier invocation"
     try:
         n = recover_batches(specs, ledger, write, BATCH_LOG, RAW_PATH)
         if n:
@@ -31,4 +33,7 @@ def collect(approve_past_80=None, approve_projection=None):
     finally:
         rep = key_hygiene_report()
         print(f"MC_KeyHygiene: {rep['result']} ({len(rep['files_checked'])} files, {rep['keys_checked']} keys checked)")
-    return {"done": 0, "pause": 5, "stop": 6}[st]
+    left = stopped_models()
+    if left:
+        print("MODELS STOPPED BY A GUARD (not collected; restart each with --clear-guard MODEL --guard-note NOTE): " + ", ".join(left))
+    return 7 if (st == "done" and left) else {"done": 0, "pause": 5, "stop": 6}[st]

@@ -31,7 +31,7 @@ def trigger_path(model, data_dir=None):
 
 class GuardState:
     """Per-process guard state: models tripped in this run and served-ID streaks. A trip also writes a trigger file
-    (no answer text), which blocks the next --collect until it is cleared with --clear-guard and a note."""
+    (no answer text), which keeps that model stopped for the rest of the wave (the others go on) until it is cleared with --clear-guard and a note."""
 
     def __init__(self):
         self.lock = threading.Lock()
@@ -85,13 +85,20 @@ def clear_guard(model, note, data_dir=None):
     return q
 
 
+def stopped_models(data_dir=None):
+    """Models with an uncleared trigger file (P2, decision of 2026-12-12 18:40 US Central)."""
+    return [p.name[len("t6_guard_"):-len(".json")] for p in pending_triggers(data_dir)]
+
+
 def trigger_guard():
-    """--collect refuses while any trigger file is uncleared."""
-    t = pending_triggers()
+    """--collect does not refuse for a trigger file: a model with an uncleared trigger stays stopped for the rest of the
+    wave and the other models go on. Returns the stopped models (listed by --collect). A model restarts only with
+    --clear-guard naming it, plus a written note."""
+    t = stopped_models()
     if t:
-        sys.exit("REFUSED: guard trigger file(s) not cleared: " + ", ".join(p.name for p in t)
-                 + " (decide, then --clear-guard MODEL --guard-note NOTE)")
-    return True
+        print("STOPPED MODELS (uncleared trigger file; skipped, the others continue): " + ", ".join(t)
+              + " (restart one with --clear-guard MODEL --guard-note NOTE)")
+    return t
 
 
 def trace_of_message(m):

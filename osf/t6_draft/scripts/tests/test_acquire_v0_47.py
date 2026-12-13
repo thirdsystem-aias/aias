@@ -256,7 +256,7 @@ class TestFork(unittest.TestCase):
 
     def test_changed_functions_differ_only_as_listed(self):
         self.assertEqual(fn_src(self.mine, "run_anthropic_batch").replace('f"v47-', 'f"v45-').replace(
-            '        if guard_tripped(pending[0][0]["model"]["model_id"]):\n            return "pause"\n', ""),
+            '        if guard_tripped(pending[0][0]["model"]["model_id"]):\n            return "model_stopped"\n', ""),
             fn_src(self.v45, "run_anthropic_batch"))
         self.assertEqual(fn_src(self.mine, "window_open_guard").replace("t6 window", "t5 window"),
                          fn_src(self.v45, "window_open_guard"))
@@ -265,7 +265,7 @@ class TestFork(unittest.TestCase):
         self.assertEqual(fn_src(self.mine, "_batch_message_out_base").replace("def _batch_message_out_base", "def _batch_message_out"),
                          fn_src(self.v45, "_batch_message_out"))
         # run_sync, run_anthropic_batch and run_collection gain only the guard checks / the re-send pass
-        guard_line = ast.dump(ast.parse('if guard_tripped(s["model"]["model_id"]):\n    return "pause"').body[0])
+        guard_line = ast.dump(ast.parse('if guard_tripped(s["model"]["model_id"]):\n    return "model_stopped"').body[0])
         mine_rs = ast.parse(fn_src(self.mine, "run_sync")).body[0]
         loop = [n for n in mine_rs.body if isinstance(n, ast.For)][0]
         self.assertEqual(ast.dump(loop.body[1]), guard_line)
@@ -424,6 +424,35 @@ class TestCollection(Base):
         self.assertEqual([r["block"] for r in lines], sorted(r["block"] for r in lines))
         self.assertEqual(AQ.run_collection(self._specs(), self.ledger(), self.raw, runners, log=lambda *a: None), "done")
         self.assertEqual(len(self.raw.read_text().splitlines()), 966)
+
+    def test_a_trip_on_one_model_leaves_the_others_running(self):
+        AQ.GUARD.reset()
+        self.addCleanup(AQ.GUARD.reset)
+        base = self.runner(lambda s: 0.01)
+
+        def standard(specs, ledger, write):
+            if specs[0]["model"]["model_id"] == "gpt-6-astra":
+                write_first = base(specs[:1], ledger, write)
+                AQ.GUARD.tripped["gpt-6-astra"] = "test trip"
+                return "model_stopped"
+            return base(specs, ledger, write)
+        logs = []
+        st = AQ.run_collection(self._specs(), self.ledger(), self.raw, {"batch": base, "standard": standard}, log=logs.append)
+        self.assertEqual(st, "done")
+        lines = [json.loads(x) for x in self.raw.read_text().splitlines()]
+        by = {}
+        for r in lines:
+            by[r["model_requested"]] = by.get(r["model_requested"], 0) + 1
+        self.assertEqual(by["gpt-6-astra"], 1)                                   # one answer, then nothing in any later block
+        for m in ("claude-fable-5-2", "gemini-4-carbon", "gpt-6.3-astra", "claude-opus-5-5"):
+            self.assertEqual(by[m], sum(1 for s in self._specs() if s["model"]["model_id"] == m), m)
+        self.assertTrue(any("MODEL STOPPED" in str(x) and "gpt-6-astra" in str(x) for x in logs))
+
+    def test_collect_skips_a_model_with_an_uncleared_trigger_file(self):
+        src = (HERE.parent / "acquire_v0_47.py").read_text()
+        self.assertIn("stopped = trigger_guard() or []", src)
+        self.assertIn("GUARD.tripped[m] =", src)
+        self.assertIn("7 if (st == \"done\" and left)", src)
 
     def test_projection_pause_cuts_the_arms_not_a_search_on_run(self):
         """r2 block order: at a projection pause (after search-on run 1) the extra arms have not started."""
@@ -587,7 +616,7 @@ class TestR4Guards(Base):
         w = AQ.make_writer(self.raw, log=lambda *a: None)
         with mock.patch.object(AQ, "DATA_DIR", self.data):
             st = AQ.run_sync(sp, self.ledger(), w, sender=sender)
-        self.assertEqual(st, "pause")
+        self.assertEqual(st, "model_stopped")
         self.assertEqual(len(sent), 1)
 
     def test_s0_trace_is_excluded_and_pauses(self):
@@ -713,17 +742,22 @@ class TestR4Guards(Base):
         with self.assertRaises(SystemExit):
             AQ.lock_guard(root / "missing.sha256", root)
 
-    def test_trigger_file_blocks_collect_until_cleared_with_a_note(self):
+    def test_trigger_file_stops_only_that_model_until_cleared_with_a_note(self):
         with mock.patch.object(AQ, "DATA_DIR", self.data):
             AQ.guard_trip("gpt-6-astra", "test", "c1", self.data, log=lambda *a: None)
-            with self.assertRaises(SystemExit) as cm:
-                AQ.trigger_guard()
-            self.assertIn("t6_guard_gpt-6-astra.json", str(cm.exception))
+            AQ.guard_trip("gemini-4-carbon", "test", "c2", self.data, log=lambda *a: None)
+            self.assertEqual(AQ.trigger_guard(), ["gemini-4-carbon", "gpt-6-astra"])      # listed, not refused
             with self.assertRaises(SystemExit):
                 AQ.clear_guard("gpt-6-astra", " ", self.data)
+            with self.assertRaises(SystemExit):
+                AQ.clear_guard("claude-fable-5-2", "note", self.data)                      # no trigger file for that model
             q = AQ.clear_guard("gpt-6-astra", "Pablo, test", self.data)
             self.assertTrue(q.exists() and not AQ.trigger_path("gpt-6-astra", self.data).exists())
-            self.assertTrue(AQ.trigger_guard())
+            self.assertTrue(AQ.trigger_path("gemini-4-carbon", self.data).exists())        # only the named model restarts
+            self.assertEqual(AQ.trigger_guard(), ["gemini-4-carbon"])
+            AQ.clear_guard("gemini-4-carbon", "Pablo, test", self.data)
+            self.assertEqual(AQ.trigger_guard(), [])
+        AQ.GUARD.reset()
 
     def test_collect_guard_order(self):
         """Guards run in a fixed order; each refusal comes before the next guard (and before any network call)."""

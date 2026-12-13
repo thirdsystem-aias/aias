@@ -28,10 +28,12 @@ hours from the first recorded call and 2027-02-15 05:59:59 UTC. One paid collect
 Availability: refuses unless osf/v47/data/t6_availability_v0_47.json marks every N3 model available and carries the field
 v1_34_prereg (a tag and a boolean on_origin; false is accepted and logged: record only); an extra arm not marked
 available is dropped and logged.
-Guards (r4): length limit (an empty answer at the cap pauses the model, trigger file), MC_NoSearch (an S0 answer with a
-search trace is excluded and pauses the model), MC_Served (a served-ID failure is re-sent once, five in a row pause the
+Guards (r4): length limit (an empty answer at the cap stops the model, trigger file), MC_NoSearch (an S0 answer with a
+search trace is excluded and stops the model), MC_Served (a served-ID failure is re-sent once, five in a row stop the
 model), MC_KeyHygiene (key strings never written; pass/fail report), lock check (every file in the lock manifest equals
-its recorded SHA-256 on disk). A trigger file blocks --collect until --clear-guard MODEL --guard-note NOTE.
+its recorded SHA-256 on disk). A guard trip stops only that model for the rest of the wave (trigger file; the other
+models continue); --collect skips a model with an uncleared trigger file and lists it; a model restarts only with
+--clear-guard MODEL --guard-note NOTE.
 
 Output (append-only, one JSON line per attempt, resumable): osf/v47/data/t6_raw.jsonl
 Budget state (approvals): osf/v47/data/t6_budget_state.json; batch journal: osf/v47/data/t6_batches.jsonl
@@ -39,10 +41,10 @@ Budget state (approvals): osf/v47/data/t6_budget_state.json; batch journal: osf/
 Modes:
   --dry-run       build specs, print the call matrix and the cost estimate, send nothing
   --collect       refused unless MODELS_REVERIFIED, the lock tag on origin AND osf/v47/anchor/osf_anchor_v0_47.json names
-                  that tag's commit, the manifest files equal, inside the window, with the availability record, no
-                  uncleared trigger file, and while no other paid collection runs; exit 0 done, 5 paused ($80,
-                  projection or a guard), 6 stopped ($100 or window)
-  --clear-guard MODEL --guard-note NOTE   record the decision to resume a paused model
+                  that tag's commit, the manifest files equal, inside the window, with the availability record, and
+                  while no other paid collection runs (a model with an uncleared trigger file is skipped and listed);
+                  exit 0 done, 5 paused ($80 or projection), 6 stopped ($100 or window), 7 done with a model stopped by a guard
+  --clear-guard MODEL --guard-note NOTE   record the decision to resume a stopped model
   (--feasibility is refused: t6 sends no call before its lock)
 """
 import argparse
@@ -349,7 +351,7 @@ def trigger_path(model, data_dir=None):
 
 class GuardState:
     """Per-process guard state: models tripped in this run and served-ID streaks. A trip also writes a trigger file
-    (no answer text), which blocks the next --collect until it is cleared with --clear-guard and a note."""
+    (no answer text), which keeps that model stopped for the rest of the wave (the others go on) until it is cleared with --clear-guard and a note."""
 
     def __init__(self):
         self.lock = threading.Lock()
@@ -403,13 +405,20 @@ def clear_guard(model, note, data_dir=None):
     return q
 
 
+def stopped_models(data_dir=None):
+    """Models with an uncleared trigger file (P2, decision of 2026-12-12 18:40 US Central)."""
+    return [p.name[len("t6_guard_"):-len(".json")] for p in pending_triggers(data_dir)]
+
+
 def trigger_guard():
-    """--collect refuses while any trigger file is uncleared."""
-    t = pending_triggers()
+    """--collect does not refuse for a trigger file: a model with an uncleared trigger stays stopped for the rest of the
+    wave and the other models go on. Returns the stopped models (listed by --collect). A model restarts only with
+    --clear-guard naming it, plus a written note."""
+    t = stopped_models()
     if t:
-        sys.exit("REFUSED: guard trigger file(s) not cleared: " + ", ".join(p.name for p in t)
-                 + " (decide, then --clear-guard MODEL --guard-note NOTE)")
-    return True
+        print("STOPPED MODELS (uncleared trigger file; skipped, the others continue): " + ", ".join(t)
+              + " (restart one with --clear-guard MODEL --guard-note NOTE)")
+    return t
 
 
 def trace_of_message(m):
@@ -950,7 +959,7 @@ def run_anthropic_batch(specs, ledger, write, client=None, poll=None, sleep=time
         if past_deadline(ledger):
             return "stop"
         if guard_tripped(pending[0][0]["model"]["model_id"]):
-            return "pause"
+            return "model_stopped"
         model_id, cond = pending[0][0]["model"]["model_id"], pending[0][0]["condition"]
         st, k, tok = ledger.fit(BG.worst_case(model_id, cond, "batch"), len(pending))
         if st == "wait":
@@ -1039,14 +1048,15 @@ def _finish_batch(batch_id, ids, client, ledger, write, ts_start, poll, sleep):
 
 
 def run_sync(specs, ledger, write, sender=None, sleep=time.sleep):
-    """Send `specs` (one model, one block) one at a time under the budget guard. Returns 'done' | 'pause' | 'stop'.
-    t5's loop plus the r4 guard check: a model with a tripped guard sends nothing more ('pause')."""
+    """Send `specs` (one model, one block) one at a time under the budget guard. Returns 'done' | 'pause' | 'stop' | 'model_stopped'.
+    t5's loop plus the r4 guard check: a model with a tripped guard sends nothing more ('model_stopped'; the other models
+    go on, r5 P2)."""
     sender = sender or send_call
     for s in specs:
         if past_deadline(ledger):
             return "stop"
         if guard_tripped(s["model"]["model_id"]):
-            return "pause"
+            return "model_stopped"
         while True:
             # C28: a synchronous call may bill 1 + EMPTY_RESENDS requests (an empty answer is re-sent)
             st, tok = ledger.reserve((1 + EMPTY_RESENDS) * BG.worst_case(s["model"]["model_id"], s["condition"], "standard"))
@@ -1246,20 +1256,25 @@ def run_collection(specs, ledger, raw_path, senders, log=print, write=None):
     """Blocks in order; within a block one worker per model in parallel (senders[mode](specs, ledger, write)).
     r4: after a block's pass, an answer served by an ID that failed the served-ID rule (status served_mismatch, one line)
     is re-sent once (MC_Served). After the projection block, pause if spend + 2 x that block's cost > cap (unless
-    approved). Returns 'done' | 'pause' | 'stop'. A model whose guard tripped returns 'pause' from its sender."""
+    approved). Returns 'done' | 'pause' | 'stop'. A model whose guard tripped returns 'model_stopped' from its sender and
+    is left out of every later block; the other models go on (r5 P2)."""
     done = done_ids(raw_path) | final_call_ids(raw_path)     # S7: a call with two served-ID failures or an S0 trace is final
     write = write or make_writer(raw_path, log)
+    reported = set()
     started = blocks_started(raw_path)    # blocks with any raw line before this invocation sent anything
 
     for bi, block in enumerate(BLOCKS):
-        todo = [s for s in specs if s["block"] == bi and s["call_id"] not in done]
+        todo = [s for s in specs if s["block"] == bi and s["call_id"] not in done and s["model"]["model_id"] not in GUARD.tripped]
+        for m in sorted(set(GUARD.tripped) - reported):
+            log(f"MODEL STOPPED for the rest of the wave: {m} ({GUARD.tripped[m]}); the other models continue")
+            reported.add(m)
         if todo:
             log(f"block {BLOCK_LABELS[bi]} {block} {BLOCK_PANEL[bi]}: {len(todo)} calls to send; {ledger.summary()}")
             res = _run_groups(todo, ledger, senders, write)
             if not any(st in res for st in ("stop", "pause")):
                 mm = mismatch_counts(raw_path)
                 now = done_ids(raw_path)
-                redo = [s for s in todo if s["call_id"] not in now and mm.get(s["call_id"]) == 1]
+                redo = [s for s in todo if s["call_id"] not in now and mm.get(s["call_id"]) == 1 and s["model"]["model_id"] not in GUARD.tripped]
                 if redo:
                     log(f"block {BLOCK_LABELS[bi]}: {len(redo)} answer(s) served by another ID re-sent once")
                     res = _run_groups(redo, ledger, senders, write)
@@ -1267,6 +1282,9 @@ def run_collection(specs, ledger, raw_path, senders, log=print, write=None):
                 if st in res:
                     log(f"HALT ({st}) in block {BLOCK_LABELS[bi]}: {ledger.summary()}")
                     return st
+            for m in sorted(set(GUARD.tripped) - reported):
+                log(f"MODEL STOPPED for the rest of the wave: {m} ({GUARD.tripped[m]}); the other models continue")
+                reported.add(m)
         # The projection rule is applied once, when block B-S1 run 1 is complete and no later block has started; a
         # resumed run whose later blocks already have lines passed it (or had it approved) earlier (C26).
         if block == PROJECTION_BLOCK and not ledger.approved("projection") and not (started & set(BLOCK_KEYS[bi + 1:])):
@@ -1282,7 +1300,7 @@ def run_collection(specs, ledger, raw_path, senders, log=print, write=None):
 def collect(approve_past_80=None, approve_projection=None):
     global DEADLINE
     other_collection_guard()
-    trigger_guard()
+    stopped = trigger_guard() or []
     models_reverified_guard()
     window_open_guard()
     dropped = availability_guard()
@@ -1301,6 +1319,8 @@ def collect(approve_past_80=None, approve_projection=None):
     specs = build_specs(load_probes(), drop=dropped)
     write = make_writer(RAW_PATH)
     GUARD.reset()
+    for m in stopped:
+        GUARD.tripped[m] = "uncleared trigger file from an earlier invocation"
     try:
         n = recover_batches(specs, ledger, write, BATCH_LOG, RAW_PATH)
         if n:
@@ -1312,7 +1332,10 @@ def collect(approve_past_80=None, approve_projection=None):
     finally:
         rep = key_hygiene_report()
         print(f"MC_KeyHygiene: {rep['result']} ({len(rep['files_checked'])} files, {rep['keys_checked']} keys checked)")
-    return {"done": 0, "pause": 5, "stop": 6}[st]
+    left = stopped_models()
+    if left:
+        print("MODELS STOPPED BY A GUARD (not collected; restart each with --clear-guard MODEL --guard-note NOTE): " + ", ".join(left))
+    return 7 if (st == "done" and left) else {"done": 0, "pause": 5, "stop": 6}[st]
 
 
 def main():

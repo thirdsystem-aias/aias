@@ -11,20 +11,25 @@ def run_collection(specs, ledger, raw_path, senders, log=print, write=None):
     """Blocks in order; within a block one worker per model in parallel (senders[mode](specs, ledger, write)).
     r4: after a block's pass, an answer served by an ID that failed the served-ID rule (status served_mismatch, one line)
     is re-sent once (MC_Served). After the projection block, pause if spend + 2 x that block's cost > cap (unless
-    approved). Returns 'done' | 'pause' | 'stop'. A model whose guard tripped returns 'pause' from its sender."""
+    approved). Returns 'done' | 'pause' | 'stop'. A model whose guard tripped returns 'model_stopped' from its sender and
+    is left out of every later block; the other models go on (r5 P2)."""
     done = done_ids(raw_path) | final_call_ids(raw_path)     # S7: a call with two served-ID failures or an S0 trace is final
     write = write or make_writer(raw_path, log)
+    reported = set()
     started = blocks_started(raw_path)    # blocks with any raw line before this invocation sent anything
 
     for bi, block in enumerate(BLOCKS):
-        todo = [s for s in specs if s["block"] == bi and s["call_id"] not in done]
+        todo = [s for s in specs if s["block"] == bi and s["call_id"] not in done and s["model"]["model_id"] not in GUARD.tripped]
+        for m in sorted(set(GUARD.tripped) - reported):
+            log(f"MODEL STOPPED for the rest of the wave: {m} ({GUARD.tripped[m]}); the other models continue")
+            reported.add(m)
         if todo:
             log(f"block {BLOCK_LABELS[bi]} {block} {BLOCK_PANEL[bi]}: {len(todo)} calls to send; {ledger.summary()}")
             res = _run_groups(todo, ledger, senders, write)
             if not any(st in res for st in ("stop", "pause")):
                 mm = mismatch_counts(raw_path)
                 now = done_ids(raw_path)
-                redo = [s for s in todo if s["call_id"] not in now and mm.get(s["call_id"]) == 1]
+                redo = [s for s in todo if s["call_id"] not in now and mm.get(s["call_id"]) == 1 and s["model"]["model_id"] not in GUARD.tripped]
                 if redo:
                     log(f"block {BLOCK_LABELS[bi]}: {len(redo)} answer(s) served by another ID re-sent once")
                     res = _run_groups(redo, ledger, senders, write)
@@ -32,6 +37,9 @@ def run_collection(specs, ledger, raw_path, senders, log=print, write=None):
                 if st in res:
                     log(f"HALT ({st}) in block {BLOCK_LABELS[bi]}: {ledger.summary()}")
                     return st
+            for m in sorted(set(GUARD.tripped) - reported):
+                log(f"MODEL STOPPED for the rest of the wave: {m} ({GUARD.tripped[m]}); the other models continue")
+                reported.add(m)
         # The projection rule is applied once, when block B-S1 run 1 is complete and no later block has started; a
         # resumed run whose later blocks already have lines passed it (or had it approved) earlier (C26).
         if block == PROJECTION_BLOCK and not ledger.approved("projection") and not (started & set(BLOCK_KEYS[bi + 1:])):
