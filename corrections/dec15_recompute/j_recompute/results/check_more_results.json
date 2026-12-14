@@ -1,0 +1,178 @@
+{
+  "published|float": {
+    "v1.7": {
+      "A01_pooled_abs_rho": 0.7663522893480326,
+      "n": 38,
+      "rho_v0.20": 0.9390418473114205,
+      "rho_v0.21": 0.8458149779735683,
+      "rho_v0.22": 0.6367667248993573,
+      "A08_defined_share": 0.5671641791044776,
+      "A09_rho_cv_meanr": -0.7663176854351752
+    },
+    "v0.37": {
+      "D01_pooled_rho_il_phi": -0.008056996072772264,
+      "n": 53
+    },
+    "v0.42": {
+      "F04_rho_pw": 0.30415408165758184,
+      "n": 73,
+      "per_substrate": {
+        "v0.19": 0.4924034903808523,
+        "v0.20": 0.05745887923526984,
+        "v0.21": 0.04910989261733167,
+        "v0.22": 0.8085867620751341,
+        "v0.23": 0.3120402539125647
+      },
+      "label_from_rho": "MARGINAL (or CONFIRMED if >= 0.50 and p < .05)"
+    },
+    "v1.8_labels": {
+      "B01_abs_rho_cv_mu": 0.6822887846481872,
+      "B01_n": 55,
+      "H_CV_Reproduces": "CONFIRMED",
+      "pooled_197": 0.09068336683203118,
+      "H_MeanIndependent": "CONFIRMED",
+      "gain": 29,
+      "coverage_full": true,
+      "contains": true,
+      "H_LowRecallDefined": "CONFIRMED",
+      "rho_phi_J_scored": -0.4025454211840846,
+      "n_discordant": 9,
+      "H_PositionalDissociation_as_scored": "CONFIRMED",
+      "n_phantom_defined": 29,
+      "H_PhantomSignature": "NULL",
+      "H_GradedRecognition": "FORWARD-SPEC (fixed by design; no data path)"
+    }
+  },
+  "published|ties": {
+    "v1.7": {
+      "A01_pooled_abs_rho": 0.7636624670496267,
+      "n": 38,
+      "rho_v0.20": 0.9390418473114205,
+      "rho_v0.21": 0.8445429609366921,
+      "rho_v0.22": 0.6367667248993573,
+      "A08_defined_share": 0.5671641791044776,
+      "A09_rho_cv_meanr": -0.7636624670496267
+    },
+    "v0.37": {
+      "D01_pooled_rho_il_phi": -0.0025700639074538872,
+      "n": 53
+    },
+    "v0.42": {
+      "F04_rho_pw": 0.30426264995718716,
+      "n": 73,
+      "per_substrate": {
+        "v0.19": 0.4924034903808523,
+        "v0.20": 0.05745887923526984,
+        "v0.21": 0.04791158406600865,
+        "v0.22": 0.8085867620751341,
+        "v0.23": 0.3134618366850312
+      },
+      "label_from_rho": "MARGINAL (or CONFIRMED if >= 0.50 and p < .05)"
+    },
+    "v1.8_labels": {
+      "B01_abs_rho_cv_mu": 0.6838737489259755,
+      "B01_n": 55,
+      "H_CV_Reproduces": "CONFIRMED",
+      "pooled_197": 0.10545782519016647,
+      "H_MeanIndependent": "CONFIRMED",
+      "gain": 29,
+      "coverage_full": true,
+      "contains": true,
+      "H_LowRecallDefined": "CONFIRMED",
+      "rho_phi_J_scored": -0.39695383080811275,
+      "n_discordant": 9,
+      "H_PositionalDissociation_as_scored": "CONFIRMED",
+      "n_phantom_defined": 29,
+      "H_PhantomSignature": "NULL",
+      "H_GradedRecognition": "FORWARD-SPEC (fixed by design; no data path)"
+    }
+  },
+  "recode|float": {
+    "v1.7": {
+      "A01_pooled_abs_rho": 0.7678211458134053,
+      "n": 38,
+      "rho_v0.20": 0.9390418473114205,
+      "rho_v0.21": 0.8458149779735683,
+      "rho_v0.22": 0.6367667248993573,
+      "A08_defined_share": 0.5671641791044776,
+      "A09_rho_cv_meanr": -0.767787121216193
+    },
+    "v0.37": {
+      "D01_pooled_rho_il_phi": -0.010798647957597454,
+      "n": 53
+    },
+    "v0.42": {
+      "F04_rho_pw": 0.30558036105574166,
+      "n": 73,
+      "per_substrate": {
+        "v0.19": 0.4924034903808523,
+        "v0.20": 0.06629870680992675,
+        "v0.21": 0.04910989261733167,
+        "v0.22": 0.8085867620751341,
+        "v0.23": 0.3120402539125647
+      },
+      "label_from_rho": "MARGINAL (or CONFIRMED if >= 0.50 and p < .05)"
+    },
+    "v1.8_labels": {
+      "B01_abs_rho_cv_mu": 0.6829782671263602,
+      "B01_n": 55,
+      "H_CV_Reproduces": "CONFIRMED",
+      "pooled_197": 0.09022814419317696,
+      "H_MeanIndependent": "CONFIRMED",
+      "gain": 29,
+      "coverage_full": true,
+      "contains": true,
+      "H_LowRecallDefined": "CONFIRMED",
+      "rho_phi_J_scored": -0.39497430882069334,
+      "n_discordant": 9,
+      "H_PositionalDissociation_as_scored": "CONFIRMED",
+      "n_phantom_defined": 29,
+      "H_PhantomSignature": "NULL",
+      "H_GradedRecognition": "FORWARD-SPEC (fixed by design; no data path)"
+    }
+  },
+  "recode|ties": {
+    "v1.7": {
+      "A01_pooled_abs_rho": 0.7651325401461464,
+      "n": 38,
+      "rho_v0.20": 0.9390418473114205,
+      "rho_v0.21": 0.8445429609366921,
+      "rho_v0.22": 0.6367667248993573,
+      "A08_defined_share": 0.5671641791044776,
+      "A09_rho_cv_meanr": -0.7651325401461464
+    },
+    "v0.37": {
+      "D01_pooled_rho_il_phi": -0.006011045787954833,
+      "n": 53
+    },
+    "v0.42": {
+      "F04_rho_pw": 0.3056894384681236,
+      "n": 73,
+      "per_substrate": {
+        "v0.19": 0.4924034903808523,
+        "v0.20": 0.06629870680992675,
+        "v0.21": 0.04791158406600865,
+        "v0.22": 0.8085867620751341,
+        "v0.23": 0.3134618366850312
+      },
+      "label_from_rho": "MARGINAL (or CONFIRMED if >= 0.50 and p < .05)"
+    },
+    "v1.8_labels": {
+      "B01_abs_rho_cv_mu": 0.684563592775151,
+      "B01_n": 55,
+      "H_CV_Reproduces": "CONFIRMED",
+      "pooled_197": 0.10500233568192456,
+      "H_MeanIndependent": "CONFIRMED",
+      "gain": 29,
+      "coverage_full": true,
+      "contains": true,
+      "H_LowRecallDefined": "CONFIRMED",
+      "rho_phi_J_scored": -0.3893942949293705,
+      "n_discordant": 9,
+      "H_PositionalDissociation_as_scored": "CONFIRMED",
+      "n_phantom_defined": 29,
+      "H_PhantomSignature": "NULL",
+      "H_GradedRecognition": "FORWARD-SPEC (fixed by design; no data path)"
+    }
+  }
+}

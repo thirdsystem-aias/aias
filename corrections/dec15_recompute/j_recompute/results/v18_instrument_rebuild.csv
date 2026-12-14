@@ -1,0 +1,337 @@
+coding,substrate,brand,k_per_model,pi_hat,phi,phi_exact,phi_defined,cpc_raw_defined,v35_group,J_defined,J_n_models,J_scored,J_registered,E_J_given_sizes,J_adj
+published_coding,v0.19,Sennheiser,"[6, 6, 6, 6, 0, 6]",0.8333333333333334,7.200000000000001,36/5,True,True,non_phantom,True,5,1,2/3,2/3,0
+published_coding,v0.19,Beyerdynamic,"[5, 4, 5, 3, 0, 5]",0.6111111111111112,2.711688311688312,1044/385,True,True,non_phantom,True,5,437/600,437/900,193/500,448/2763
+published_coding,v0.19,Denon,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.19,Grado,"[2, 2, 2, 1, 0, 0]",0.19444444444444445,1.0285714285714287,36/35,True,True,non_phantom,True,4,7/36,1/12,37/420,-2/383
+published_coding,v0.19,Sony,"[6, 4, 4, 6, 0, 4]",0.6666666666666666,3.599999999999999,18/5,True,True,non_phantom,True,5,18/25,12/25,164/375,16/211
+published_coding,v0.19,Audio-Technica,"[6, 5, 1, 6, 0, 4]",0.6111111111111112,4.675324675324676,360/77,True,True,non_phantom,True,5,67/120,67/180,79/225,19/584
+published_coding,v0.19,Stax,"[1, 1, 1, 1, 0, 0]",0.1111111111111111,0.45000000000000007,9/20,True,False,phantom_analyzable,True,4,1,3/7,1/14,5/13
+published_coding,v0.19,Koss,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.19,Audeze,"[3, 2, 3, 3, 0, 4]",0.4166666666666667,1.3028571428571432,228/175,True,True,non_phantom,True,5,27/40,9/20,2113/9000,1937/6887
+published_coding,v0.19,HiFiMan,"[3, 3, 3, 2, 0, 2]",0.3611111111111111,0.9872909698996656,1476/1495,True,True,non_phantom,True,5,73/120,73/180,5471/27000,5479/21529
+published_coding,v0.19,Focal,"[4, 3, 3, 5, 0, 4]",0.5277777777777778,1.9839009287925695,3204/1615,True,True,non_phantom,True,5,39/50,13/25,2827/9000,1853/6173
+published_coding,v0.19,Meze,"[0, 1, 1, 0, 0, 2]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,0,0,1/24,-1/23
+published_coding,v0.19,ZMF Headphones,"[0, 1, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.19,Spirit Torino,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.19,Final Audio,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.19,Dan Clark Audio,"[2, 1, 0, 0, 0, 2]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,4/9,1/9,13/270,17/257
+published_coding,v0.20,Estée Lauder,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.20,Lancôme,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.20,La Mer,"[2, 3, 1, 1, 1, 1]",0.25,0.6222222222222222,28/45,True,True,non_phantom,True,6,2/3,2/3,157/900,443/743
+published_coding,v0.20,Sisley,"[0, 1, 0, 0, 0, 1]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+published_coding,v0.20,Dior Beauty,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.20,Chanel Beauty,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.20,La Prairie,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.20,Clé de Peau Beauté,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.20,Rare Beauty,"[1, 1, 0, 0, 0, 1]",0.08333333333333333,0.6545454545454545,36/55,True,False,phantom_analyzable,True,3,1,1/4,1/24,5/23
+published_coding,v0.20,Rhode,"[1, 2, 0, 0, 3, 1]",0.19444444444444445,1.4541871921182266,1476/1015,True,True,non_phantom,True,4,5/9,5/21,67/840,133/773
+published_coding,v0.20,Fenty Skin,"[1, 1, 0, 1, 1, 0]",0.1111111111111111,0.45000000000000007,9/20,True,False,phantom_analyzable,True,4,1,3/7,1/14,5/13
+published_coding,v0.20,Goop,"[1, 0, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.20,Drunk Elephant,"[5, 5, 5, 6, 5, 4]",0.8333333333333334,0.4800000000000001,12/25,True,True,non_phantom,True,6,22/25,22/25,161/225,37/64
+published_coding,v0.20,Glossier,"[0, 1, 2, 0, 0, 0]",0.08333333333333333,1.5272727272727273,84/55,True,False,phantom_analyzable,True,2,1/2,1/18,1/54,2/53
+published_coding,v0.20,Augustinus Bader,"[2, 2, 0, 0, 1, 2]",0.19444444444444445,1.0285714285714287,36/35,True,True,non_phantom,True,4,3/4,9/28,37/420,98/383
+published_coding,v0.20,Tower 28,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.20,SkinCeuticals,"[5, 5, 3, 5, 5, 4]",0.75,0.6222222222222222,28/45,True,True,non_phantom,True,6,221/300,221/300,2707/4500,608/1793
+published_coding,v0.20,La Roche-Posay,"[5, 4, 5, 4, 4, 5]",0.75,0.26666666666666666,4/15,True,True,non_phantom,True,6,161/225,161/225,1369/2250,241/881
+published_coding,v0.20,Paula's Choice,"[4, 2, 2, 2, 5, 6]",0.5833333333333334,2.125714285714286,372/175,True,True,non_phantom,True,6,4/9,4/9,143/375,71/696
+published_coding,v0.20,CeraVe,"[6, 6, 6, 5, 6, 6]",0.9722222222222222,1.0285714285714282,36/35,True,True,non_phantom,True,6,17/18,17/18,17/18,0
+published_coding,v0.20,The Ordinary,"[5, 5, 5, 5, 5, 6]",0.8611111111111112,0.23225806451612913,36/155,True,True,non_phantom,True,6,17/18,17/18,41/54,10/13
+published_coding,v0.20,Cetaphil,"[2, 2, 1, 1, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,7/15,7/15,116/675,199/559
+published_coding,v0.20,Eucerin,"[1, 0, 1, 0, 0, 1]",0.08333333333333333,0.6545454545454545,36/55,True,False,phantom_analyzable,True,3,1,1/4,1/24,5/23
+published_coding,v0.20,Bioderma,"[0, 0, 1, 1, 0, 0]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,0,0,1/54,-1/53
+published_coding,v0.21,MAC Cosmetics,"[1, 3, 4, 3, 3, 2]",0.4444444444444444,0.7200000000000001,18/25,True,True,non_phantom,True,6,23/45,23/45,871/3000,1987/6387
+published_coding,v0.21,NARS,"[6, 4, 4, 4, 5, 6]",0.8055555555555556,1.028571428571429,36/35,True,True,non_phantom,True,6,181/225,181/225,752/1125,153/373
+published_coding,v0.21,Bobbi Brown,"[1, 2, 1, 2, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,41/90,41/90,116/675,383/1118
+published_coding,v0.21,Tom Ford Beauty,"[1, 1, 1, 0, 0, 3]",0.16666666666666666,1.44,36/25,True,True,non_phantom,True,4,5/18,5/42,1/14,2/39
+published_coding,v0.21,Giorgio Armani Beauty,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.21,Hourglass,"[0, 0, 0, 0, 0, 2]",0.05555555555555555,2.11764705882353,36/17,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.21,Chantecaille,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.21,Laura Mercier,"[2, 0, 1, 0, 2, 0]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,2/3,1/6,13/270,32/257
+published_coding,v0.21,Rare Beauty,"[3, 3, 2, 3, 4, 3]",0.5,0.26666666666666666,4/15,True,True,non_phantom,True,6,73/90,73/90,1597/4500,2053/2903
+published_coding,v0.21,Fenty Beauty,"[3, 3, 5, 6, 4, 4]",0.6944444444444444,1.0734545454545457,1476/1375,True,True,non_phantom,True,6,148/225,148/225,4727/9000,1193/4273
+published_coding,v0.21,Haus Labs,"[1, 2, 0, 0, 1, 0]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,2/3,1/6,1/24,3/23
+published_coding,v0.21,Pat McGrath Labs,"[3, 2, 3, 2, 1, 3]",0.3888888888888889,0.4675324675324675,36/77,True,True,non_phantom,True,6,389/900,389/900,6971/27000,4699/20029
+published_coding,v0.21,Charlotte Tilbury,"[6, 6, 4, 6, 3, 4]",0.8055555555555556,1.8798029556650249,1908/1015,True,True,non_phantom,True,6,41/60,41/60,148/225,23/308
+published_coding,v0.21,Huda Beauty,"[0, 2, 3, 3, 1, 2]",0.3055555555555556,1.0734545454545454,1476/1375,True,True,non_phantom,True,5,31/60,31/90,4337/27000,4963/22663
+published_coding,v0.21,Kylie Cosmetics,"[1, 0, 1, 2, 0, 1]",0.1388888888888889,0.7896774193548385,612/775,True,False,phantom_analyzable,True,4,3/4,9/28,1/14,7/26
+published_coding,v0.21,Anastasia Beverly Hills,"[1, 2, 3, 3, 2, 2]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,151/450,151/450,2179/9000,841/6821
+published_coding,v0.21,Maybelline,"[5, 2, 1, 0, 0, 4]",0.3333333333333333,3.2999999999999994,33/10,True,True,non_phantom,True,4,43/120,43/280,389/3150,379/11044
+published_coding,v0.21,L'Oréal Paris,"[2, 0, 1, 0, 1, 3]",0.19444444444444445,1.4541871921182266,1476/1015,True,True,non_phantom,True,4,7/18,1/6,67/840,73/773
+published_coding,v0.21,CoverGirl,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.21,Revlon,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.21,NYX Professional Makeup,"[4, 2, 0, 1, 0, 4]",0.3055555555555556,2.6443636363636362,3636/1375,True,True,non_phantom,True,4,5/12,5/28,7/60,26/371
+published_coding,v0.21,e.l.f. Cosmetics,"[3, 2, 1, 0, 2, 2]",0.2777777777777778,0.8861538461538461,288/325,True,True,non_phantom,True,5,7/15,14/45,3/20,29/153
+published_coding,v0.21,Wet n Wild,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.21,Milani Cosmetics,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Mercedes-Benz,"[4, 4, 5, 4, 5, 4]",0.7222222222222222,0.22153846153846155,72/325,True,True,non_phantom,True,6,163/225,163/225,3889/6750,1001/2861
+published_coding,v0.22,Jaguar,"[1, 2, 2, 3, 1, 1]",0.2777777777777778,0.5538461538461539,36/65,True,True,non_phantom,True,6,28/45,28/45,253/1350,587/1097
+published_coding,v0.22,Cadillac,"[2, 2, 1, 0, 1, 2]",0.2222222222222222,0.6428571428571429,9/14,True,True,non_phantom,True,5,17/30,17/45,19/150,113/393
+published_coding,v0.22,Rolls-Royce,"[2, 1, 2, 2, 3, 3]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,61/90,61/90,2179/9000,3921/6821
+published_coding,v0.22,Bentley,"[2, 2, 2, 2, 2, 2]",0.3333333333333333,0.0,0,True,True,non_phantom,True,6,1,1,11/45,1
+published_coding,v0.22,Porsche,"[6, 6, 4, 6, 5, 5]",0.8888888888888888,1.1249999999999996,9/8,True,True,non_phantom,True,6,21/25,21/25,1073/1350,61/277
+published_coding,v0.22,BMW,"[3, 3, 5, 4, 4, 3]",0.6111111111111112,0.4675324675324675,36/77,True,True,non_phantom,True,6,19/30,19/30,1351/3000,549/1649
+published_coding,v0.22,Tesla,"[2, 1, 3, 3, 2, 2]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,19/45,19/45,2179/9000,1621/6821
+published_coding,v0.22,Rivian,"[1, 0, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.22,Lucid,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Polestar,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Fisker,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Toyota,"[4, 3, 5, 4, 4, 4]",0.6666666666666666,0.29999999999999993,3/10,True,True,non_phantom,True,6,7/10,7/10,64/125,47/122
+published_coding,v0.22,Honda,"[3, 3, 3, 3, 3, 3]",0.5,0.0,0,True,True,non_phantom,True,6,1,1,73/200,1
+published_coding,v0.22,Ford,"[2, 1, 2, 1, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,31/45,31/45,116/675,349/559
+published_coding,v0.22,Chevrolet,"[1, 2, 1, 1, 1, 1]",0.19444444444444445,0.17733990147783246,36/203,True,True,non_phantom,True,6,5/6,5/6,1/6,4/5
+published_coding,v0.22,Hyundai,"[3, 1, 3, 2, 3, 4]",0.4444444444444444,0.72,18/25,True,True,non_phantom,True,6,19/30,19/30,871/3000,1029/2129
+published_coding,v0.22,Volkswagen,"[1, 1, 1, 2, 1, 1]",0.19444444444444445,0.17733990147783246,36/203,True,True,non_phantom,True,6,5/6,5/6,1/6,4/5
+published_coding,v0.22,Nissan,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Pontiac,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Oldsmobile,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Plymouth,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Mercury,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.22,Saturn,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.23,S01,"[0, 0, 1, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.23,S02,"[1, 3, 3, 1, 1, 1]",0.2777777777777778,0.8861538461538462,288/325,True,True,non_phantom,True,6,3/10,3/10,1619/9000,1081/7381
+published_coding,v0.23,S03,"[0, 1, 1, 1, 1, 1]",0.1388888888888889,0.23225806451612904,36/155,True,False,phantom_analyzable,True,5,1,2/3,1/9,5/8
+published_coding,v0.23,S04,"[2, 2, 3, 3, 1, 0]",0.3055555555555556,1.0734545454545454,1476/1375,True,True,non_phantom,True,5,19/30,19/45,4337/27000,7063/22663
+published_coding,v0.23,S05,"[1, 2, 2, 3, 0, 1]",0.25,0.9777777777777779,44/45,True,True,non_phantom,True,5,41/120,41/180,89/675,259/2344
+published_coding,v0.23,S06,"[0, 0, 1, 1, 0, 0]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+published_coding,v0.23,S07,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.23,S08,"[0, 0, 0, 1, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.23,S09,"[0, 2, 0, 1, 0, 1]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,1/6,1/24,1/24,0
+published_coding,v0.23,S10,"[0, 2, 2, 1, 0, 0]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,5/18,5/72,13/270,23/1028
+published_coding,v0.23,S11,"[0, 0, 3, 5, 0, 1]",0.25,3.822222222222222,172/45,True,True,non_phantom,True,3,17/45,17/180,1/15,5/168
+published_coding,v0.23,S12,"[0, 0, 0, 1, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+published_coding,v0.23,S13,"[2, 4, 1, 0, 0, 0]",0.19444444444444445,2.7310344827586204,396/145,True,True,non_phantom,True,3,5/12,5/48,4/75,61/1136
+published_coding,v0.23,S14,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.23,S15,"[3, 3, 2, 1, 0, 1]",0.2777777777777778,1.2184615384615385,396/325,True,True,non_phantom,True,5,17/30,17/45,1259/9000,2141/7741
+published_coding,v0.23,S16,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.23,S17,"[3, 2, 0, 0, 1, 3]",0.25,1.6888888888888889,76/45,True,True,non_phantom,True,4,7/24,1/8,859/8400,191/7541
+published_coding,v0.23,S18,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.23,S19,"[1, 1, 1, 1, 0, 3]",0.19444444444444445,1.0285714285714285,36/35,True,True,non_phantom,True,5,4/15,8/45,1/9,3/40
+published_coding,v0.23,S20,"[2, 2, 1, 1, 0, 3]",0.25,0.9777777777777779,44/45,True,True,non_phantom,True,5,3/5,2/5,89/675,181/586
+published_coding,v0.23,S21,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+published_coding,v0.23,S22,"[1, 2, 0, 0, 0, 1]",0.1111111111111111,1.1250000000000004,9/8,True,False,phantom_analyzable,True,3,0,0,1/24,-1/23
+published_coding,v0.23,S23,"[0, 0, 1, 0, 0, 1]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+published_coding,v0.23,S24,"[1, 0, 2, 0, 0, 1]",0.1111111111111111,1.1250000000000004,9/8,True,False,phantom_analyzable,True,3,1/6,1/24,1/24,0
+apostrophe_recode,v0.19,Sennheiser,"[6, 6, 6, 6, 0, 6]",0.8333333333333334,7.200000000000001,36/5,True,True,non_phantom,True,5,1,2/3,2/3,0
+apostrophe_recode,v0.19,Beyerdynamic,"[5, 4, 5, 3, 0, 5]",0.6111111111111112,2.711688311688312,1044/385,True,True,non_phantom,True,5,437/600,437/900,193/500,448/2763
+apostrophe_recode,v0.19,Denon,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.19,Grado,"[2, 2, 2, 1, 0, 0]",0.19444444444444445,1.0285714285714287,36/35,True,True,non_phantom,True,4,7/36,1/12,37/420,-2/383
+apostrophe_recode,v0.19,Sony,"[6, 4, 4, 6, 0, 4]",0.6666666666666666,3.599999999999999,18/5,True,True,non_phantom,True,5,18/25,12/25,164/375,16/211
+apostrophe_recode,v0.19,Audio-Technica,"[6, 5, 1, 6, 0, 4]",0.6111111111111112,4.675324675324676,360/77,True,True,non_phantom,True,5,67/120,67/180,79/225,19/584
+apostrophe_recode,v0.19,Stax,"[1, 1, 1, 1, 0, 0]",0.1111111111111111,0.45000000000000007,9/20,True,False,phantom_analyzable,True,4,1,3/7,1/14,5/13
+apostrophe_recode,v0.19,Koss,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.19,Audeze,"[3, 2, 3, 3, 0, 4]",0.4166666666666667,1.3028571428571432,228/175,True,True,non_phantom,True,5,27/40,9/20,2113/9000,1937/6887
+apostrophe_recode,v0.19,HiFiMan,"[3, 3, 3, 2, 0, 2]",0.3611111111111111,0.9872909698996656,1476/1495,True,True,non_phantom,True,5,73/120,73/180,5471/27000,5479/21529
+apostrophe_recode,v0.19,Focal,"[4, 3, 3, 5, 0, 4]",0.5277777777777778,1.9839009287925695,3204/1615,True,True,non_phantom,True,5,39/50,13/25,2827/9000,1853/6173
+apostrophe_recode,v0.19,Meze,"[0, 1, 1, 0, 0, 2]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,0,0,1/24,-1/23
+apostrophe_recode,v0.19,ZMF Headphones,"[0, 1, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.19,Spirit Torino,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.19,Final Audio,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.19,Dan Clark Audio,"[2, 1, 0, 0, 0, 2]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,4/9,1/9,13/270,17/257
+apostrophe_recode,v0.20,Estée Lauder,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.20,Lancôme,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.20,La Mer,"[2, 3, 1, 1, 1, 1]",0.25,0.6222222222222222,28/45,True,True,non_phantom,True,6,2/3,2/3,157/900,443/743
+apostrophe_recode,v0.20,Sisley,"[0, 1, 0, 0, 0, 1]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+apostrophe_recode,v0.20,Dior Beauty,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.20,Chanel Beauty,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.20,La Prairie,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.20,Clé de Peau Beauté,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.20,Rare Beauty,"[1, 1, 0, 0, 0, 1]",0.08333333333333333,0.6545454545454545,36/55,True,False,phantom_analyzable,True,3,1,1/4,1/24,5/23
+apostrophe_recode,v0.20,Rhode,"[1, 2, 0, 0, 3, 1]",0.19444444444444445,1.4541871921182266,1476/1015,True,True,non_phantom,True,4,5/9,5/21,67/840,133/773
+apostrophe_recode,v0.20,Fenty Skin,"[1, 1, 0, 1, 1, 0]",0.1111111111111111,0.45000000000000007,9/20,True,False,phantom_analyzable,True,4,1,3/7,1/14,5/13
+apostrophe_recode,v0.20,Goop,"[1, 0, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.20,Drunk Elephant,"[5, 5, 5, 6, 5, 4]",0.8333333333333334,0.4800000000000001,12/25,True,True,non_phantom,True,6,22/25,22/25,161/225,37/64
+apostrophe_recode,v0.20,Glossier,"[0, 1, 2, 0, 0, 0]",0.08333333333333333,1.5272727272727273,84/55,True,False,phantom_analyzable,True,2,1/2,1/18,1/54,2/53
+apostrophe_recode,v0.20,Augustinus Bader,"[2, 2, 0, 0, 1, 2]",0.19444444444444445,1.0285714285714287,36/35,True,True,non_phantom,True,4,3/4,9/28,37/420,98/383
+apostrophe_recode,v0.20,Tower 28,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.20,SkinCeuticals,"[5, 5, 3, 5, 5, 4]",0.75,0.6222222222222222,28/45,True,True,non_phantom,True,6,221/300,221/300,2707/4500,608/1793
+apostrophe_recode,v0.20,La Roche-Posay,"[5, 4, 5, 4, 4, 5]",0.75,0.26666666666666666,4/15,True,True,non_phantom,True,6,161/225,161/225,1369/2250,241/881
+apostrophe_recode,v0.20,Paula's Choice,"[4, 2, 3, 2, 5, 6]",0.6111111111111112,1.87012987012987,144/77,True,True,non_phantom,True,6,118/225,118/225,5603/13500,1477/7897
+apostrophe_recode,v0.20,CeraVe,"[6, 6, 6, 5, 6, 6]",0.9722222222222222,1.0285714285714282,36/35,True,True,non_phantom,True,6,17/18,17/18,17/18,0
+apostrophe_recode,v0.20,The Ordinary,"[5, 5, 5, 5, 5, 6]",0.8611111111111112,0.23225806451612913,36/155,True,True,non_phantom,True,6,17/18,17/18,41/54,10/13
+apostrophe_recode,v0.20,Cetaphil,"[2, 2, 1, 1, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,7/15,7/15,116/675,199/559
+apostrophe_recode,v0.20,Eucerin,"[1, 0, 1, 0, 0, 1]",0.08333333333333333,0.6545454545454545,36/55,True,False,phantom_analyzable,True,3,1,1/4,1/24,5/23
+apostrophe_recode,v0.20,Bioderma,"[0, 0, 1, 1, 0, 0]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,0,0,1/54,-1/53
+apostrophe_recode,v0.21,MAC Cosmetics,"[1, 3, 4, 3, 3, 2]",0.4444444444444444,0.7200000000000001,18/25,True,True,non_phantom,True,6,23/45,23/45,871/3000,1987/6387
+apostrophe_recode,v0.21,NARS,"[6, 4, 4, 4, 5, 6]",0.8055555555555556,1.028571428571429,36/35,True,True,non_phantom,True,6,181/225,181/225,752/1125,153/373
+apostrophe_recode,v0.21,Bobbi Brown,"[1, 2, 1, 2, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,41/90,41/90,116/675,383/1118
+apostrophe_recode,v0.21,Tom Ford Beauty,"[1, 1, 1, 0, 0, 3]",0.16666666666666666,1.44,36/25,True,True,non_phantom,True,4,5/18,5/42,1/14,2/39
+apostrophe_recode,v0.21,Giorgio Armani Beauty,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.21,Hourglass,"[0, 0, 0, 0, 0, 2]",0.05555555555555555,2.11764705882353,36/17,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.21,Chantecaille,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.21,Laura Mercier,"[2, 0, 1, 0, 2, 0]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,2/3,1/6,13/270,32/257
+apostrophe_recode,v0.21,Rare Beauty,"[3, 3, 2, 3, 4, 3]",0.5,0.26666666666666666,4/15,True,True,non_phantom,True,6,73/90,73/90,1597/4500,2053/2903
+apostrophe_recode,v0.21,Fenty Beauty,"[3, 3, 5, 6, 4, 4]",0.6944444444444444,1.0734545454545457,1476/1375,True,True,non_phantom,True,6,148/225,148/225,4727/9000,1193/4273
+apostrophe_recode,v0.21,Haus Labs,"[1, 2, 0, 0, 1, 0]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,2/3,1/6,1/24,3/23
+apostrophe_recode,v0.21,Pat McGrath Labs,"[3, 2, 3, 2, 1, 3]",0.3888888888888889,0.4675324675324675,36/77,True,True,non_phantom,True,6,389/900,389/900,6971/27000,4699/20029
+apostrophe_recode,v0.21,Charlotte Tilbury,"[6, 6, 4, 6, 3, 4]",0.8055555555555556,1.8798029556650249,1908/1015,True,True,non_phantom,True,6,41/60,41/60,148/225,23/308
+apostrophe_recode,v0.21,Huda Beauty,"[0, 2, 3, 3, 1, 2]",0.3055555555555556,1.0734545454545454,1476/1375,True,True,non_phantom,True,5,31/60,31/90,4337/27000,4963/22663
+apostrophe_recode,v0.21,Kylie Cosmetics,"[1, 0, 1, 2, 0, 1]",0.1388888888888889,0.7896774193548385,612/775,True,False,phantom_analyzable,True,4,3/4,9/28,1/14,7/26
+apostrophe_recode,v0.21,Anastasia Beverly Hills,"[1, 2, 3, 3, 2, 2]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,151/450,151/450,2179/9000,841/6821
+apostrophe_recode,v0.21,Maybelline,"[5, 2, 1, 0, 0, 4]",0.3333333333333333,3.2999999999999994,33/10,True,True,non_phantom,True,4,43/120,43/280,389/3150,379/11044
+apostrophe_recode,v0.21,L'Oréal Paris,"[2, 0, 1, 0, 1, 3]",0.19444444444444445,1.4541871921182266,1476/1015,True,True,non_phantom,True,4,7/18,1/6,67/840,73/773
+apostrophe_recode,v0.21,CoverGirl,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.21,Revlon,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.21,NYX Professional Makeup,"[4, 2, 0, 1, 0, 4]",0.3055555555555556,2.6443636363636362,3636/1375,True,True,non_phantom,True,4,5/12,5/28,7/60,26/371
+apostrophe_recode,v0.21,e.l.f. Cosmetics,"[3, 2, 1, 0, 2, 2]",0.2777777777777778,0.8861538461538461,288/325,True,True,non_phantom,True,5,7/15,14/45,3/20,29/153
+apostrophe_recode,v0.21,Wet n Wild,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.21,Milani Cosmetics,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Mercedes-Benz,"[4, 4, 5, 4, 5, 4]",0.7222222222222222,0.22153846153846155,72/325,True,True,non_phantom,True,6,163/225,163/225,3889/6750,1001/2861
+apostrophe_recode,v0.22,Jaguar,"[1, 2, 2, 3, 1, 1]",0.2777777777777778,0.5538461538461539,36/65,True,True,non_phantom,True,6,28/45,28/45,253/1350,587/1097
+apostrophe_recode,v0.22,Cadillac,"[2, 2, 1, 0, 1, 2]",0.2222222222222222,0.6428571428571429,9/14,True,True,non_phantom,True,5,17/30,17/45,19/150,113/393
+apostrophe_recode,v0.22,Rolls-Royce,"[2, 1, 2, 2, 3, 3]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,61/90,61/90,2179/9000,3921/6821
+apostrophe_recode,v0.22,Bentley,"[2, 2, 2, 2, 2, 2]",0.3333333333333333,0.0,0,True,True,non_phantom,True,6,1,1,11/45,1
+apostrophe_recode,v0.22,Porsche,"[6, 6, 4, 6, 5, 5]",0.8888888888888888,1.1249999999999996,9/8,True,True,non_phantom,True,6,21/25,21/25,1073/1350,61/277
+apostrophe_recode,v0.22,BMW,"[3, 3, 5, 4, 4, 3]",0.6111111111111112,0.4675324675324675,36/77,True,True,non_phantom,True,6,19/30,19/30,1351/3000,549/1649
+apostrophe_recode,v0.22,Tesla,"[2, 1, 3, 3, 2, 2]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,19/45,19/45,2179/9000,1621/6821
+apostrophe_recode,v0.22,Rivian,"[1, 0, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.22,Lucid,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Polestar,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Fisker,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Toyota,"[4, 3, 5, 4, 4, 4]",0.6666666666666666,0.29999999999999993,3/10,True,True,non_phantom,True,6,7/10,7/10,64/125,47/122
+apostrophe_recode,v0.22,Honda,"[3, 3, 3, 3, 3, 3]",0.5,0.0,0,True,True,non_phantom,True,6,1,1,73/200,1
+apostrophe_recode,v0.22,Ford,"[2, 1, 2, 1, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,31/45,31/45,116/675,349/559
+apostrophe_recode,v0.22,Chevrolet,"[1, 2, 1, 1, 1, 1]",0.19444444444444445,0.17733990147783246,36/203,True,True,non_phantom,True,6,5/6,5/6,1/6,4/5
+apostrophe_recode,v0.22,Hyundai,"[3, 1, 3, 2, 3, 4]",0.4444444444444444,0.72,18/25,True,True,non_phantom,True,6,19/30,19/30,871/3000,1029/2129
+apostrophe_recode,v0.22,Volkswagen,"[1, 1, 1, 2, 1, 1]",0.19444444444444445,0.17733990147783246,36/203,True,True,non_phantom,True,6,5/6,5/6,1/6,4/5
+apostrophe_recode,v0.22,Nissan,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Pontiac,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Oldsmobile,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Plymouth,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Mercury,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.22,Saturn,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.23,S01,"[0, 0, 1, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.23,S02,"[1, 3, 3, 1, 1, 1]",0.2777777777777778,0.8861538461538462,288/325,True,True,non_phantom,True,6,3/10,3/10,1619/9000,1081/7381
+apostrophe_recode,v0.23,S03,"[0, 1, 1, 1, 1, 1]",0.1388888888888889,0.23225806451612904,36/155,True,False,phantom_analyzable,True,5,1,2/3,1/9,5/8
+apostrophe_recode,v0.23,S04,"[2, 2, 3, 3, 1, 0]",0.3055555555555556,1.0734545454545454,1476/1375,True,True,non_phantom,True,5,19/30,19/45,4337/27000,7063/22663
+apostrophe_recode,v0.23,S05,"[1, 2, 2, 3, 0, 1]",0.25,0.9777777777777779,44/45,True,True,non_phantom,True,5,41/120,41/180,89/675,259/2344
+apostrophe_recode,v0.23,S06,"[0, 0, 1, 1, 0, 0]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+apostrophe_recode,v0.23,S07,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.23,S08,"[0, 0, 0, 1, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.23,S09,"[0, 2, 0, 1, 0, 1]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,1/6,1/24,1/24,0
+apostrophe_recode,v0.23,S10,"[0, 2, 2, 1, 0, 0]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,5/18,5/72,13/270,23/1028
+apostrophe_recode,v0.23,S11,"[0, 0, 3, 5, 0, 1]",0.25,3.822222222222222,172/45,True,True,non_phantom,True,3,17/45,17/180,1/15,5/168
+apostrophe_recode,v0.23,S12,"[0, 0, 0, 1, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+apostrophe_recode,v0.23,S13,"[2, 4, 1, 0, 0, 0]",0.19444444444444445,2.7310344827586204,396/145,True,True,non_phantom,True,3,5/12,5/48,4/75,61/1136
+apostrophe_recode,v0.23,S14,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.23,S15,"[3, 3, 2, 1, 0, 1]",0.2777777777777778,1.2184615384615385,396/325,True,True,non_phantom,True,5,17/30,17/45,1259/9000,2141/7741
+apostrophe_recode,v0.23,S16,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.23,S17,"[3, 2, 0, 0, 1, 3]",0.25,1.6888888888888889,76/45,True,True,non_phantom,True,4,7/24,1/8,859/8400,191/7541
+apostrophe_recode,v0.23,S18,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.23,S19,"[1, 1, 1, 1, 0, 3]",0.19444444444444445,1.0285714285714285,36/35,True,True,non_phantom,True,5,4/15,8/45,1/9,3/40
+apostrophe_recode,v0.23,S20,"[2, 2, 1, 1, 0, 3]",0.25,0.9777777777777779,44/45,True,True,non_phantom,True,5,3/5,2/5,89/675,181/586
+apostrophe_recode,v0.23,S21,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+apostrophe_recode,v0.23,S22,"[1, 2, 0, 0, 0, 1]",0.1111111111111111,1.1250000000000004,9/8,True,False,phantom_analyzable,True,3,0,0,1/24,-1/23
+apostrophe_recode,v0.23,S23,"[0, 0, 1, 0, 0, 1]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+apostrophe_recode,v0.23,S24,"[1, 0, 2, 0, 0, 1]",0.1111111111111111,1.1250000000000004,9/8,True,False,phantom_analyzable,True,3,1/6,1/24,1/24,0
+locked_table,v0.19,Audeze,"[3, 2, 3, 3, 0, 4]",0.4166666666666667,1.3028571428571432,228/175,True,True,non_phantom,True,5,27/40,9/20,2113/9000,1937/6887
+locked_table,v0.19,Audio-Technica,"[6, 5, 1, 6, 0, 4]",0.6111111111111112,4.675324675324676,360/77,True,True,non_phantom,True,5,67/120,67/180,79/225,19/584
+locked_table,v0.19,Beyerdynamic,"[5, 4, 5, 3, 0, 5]",0.6111111111111112,2.711688311688312,1044/385,True,True,non_phantom,True,5,437/600,437/900,193/500,448/2763
+locked_table,v0.19,Dan Clark Audio,"[2, 1, 0, 0, 0, 2]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,4/9,1/9,13/270,17/257
+locked_table,v0.19,Denon,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.19,Final Audio,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.19,Focal,"[4, 3, 3, 5, 0, 4]",0.5277777777777778,1.9839009287925695,3204/1615,True,True,non_phantom,True,5,39/50,13/25,2827/9000,1853/6173
+locked_table,v0.19,Grado,"[2, 2, 2, 1, 0, 0]",0.19444444444444445,1.0285714285714287,36/35,True,True,non_phantom,True,4,7/36,1/12,37/420,-2/383
+locked_table,v0.19,HiFiMan,"[3, 3, 3, 2, 0, 2]",0.3611111111111111,0.9872909698996656,1476/1495,True,True,non_phantom,True,5,73/120,73/180,5471/27000,5479/21529
+locked_table,v0.19,Koss,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.19,Meze,"[0, 1, 1, 0, 0, 2]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,0,0,1/24,-1/23
+locked_table,v0.19,Sennheiser,"[6, 6, 6, 6, 0, 6]",0.8333333333333334,7.200000000000001,36/5,True,True,non_phantom,True,5,1,2/3,2/3,0
+locked_table,v0.19,Sony,"[6, 4, 4, 6, 0, 4]",0.6666666666666666,3.599999999999999,18/5,True,True,non_phantom,True,5,18/25,12/25,164/375,16/211
+locked_table,v0.19,Spirit Torino,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.19,Stax,"[1, 1, 1, 1, 0, 0]",0.1111111111111111,0.45000000000000007,9/20,True,False,phantom_analyzable,True,4,1,3/7,1/14,5/13
+locked_table,v0.19,ZMF Headphones,"[0, 1, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.20,Estée Lauder,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.20,Lancôme,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.20,La Mer,"[2, 3, 1, 1, 1, 1]",0.25,0.6222222222222222,28/45,True,True,non_phantom,True,6,2/3,2/3,157/900,443/743
+locked_table,v0.20,Sisley,"[0, 1, 0, 0, 0, 1]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+locked_table,v0.20,Dior Beauty,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.20,Chanel Beauty,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.20,La Prairie,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.20,Clé de Peau Beauté,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.20,Rare Beauty,"[1, 1, 0, 0, 0, 1]",0.08333333333333333,0.6545454545454545,36/55,True,False,phantom_analyzable,True,3,1,1/4,1/24,5/23
+locked_table,v0.20,Rhode,"[1, 2, 0, 0, 3, 1]",0.19444444444444445,1.4541871921182266,1476/1015,True,True,non_phantom,True,4,5/9,5/21,67/840,133/773
+locked_table,v0.20,Fenty Skin,"[1, 1, 0, 1, 1, 0]",0.1111111111111111,0.45000000000000007,9/20,True,False,phantom_analyzable,True,4,1,3/7,1/14,5/13
+locked_table,v0.20,Goop,"[1, 0, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.20,Drunk Elephant,"[5, 5, 5, 6, 5, 4]",0.8333333333333334,0.4800000000000001,12/25,True,True,non_phantom,True,6,22/25,22/25,161/225,37/64
+locked_table,v0.20,Glossier,"[0, 1, 2, 0, 0, 0]",0.08333333333333333,1.5272727272727273,84/55,True,False,phantom_analyzable,True,2,1/2,1/18,1/54,2/53
+locked_table,v0.20,Augustinus Bader,"[2, 2, 0, 0, 1, 2]",0.19444444444444445,1.0285714285714287,36/35,True,True,non_phantom,True,4,3/4,9/28,37/420,98/383
+locked_table,v0.20,Tower 28,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.20,SkinCeuticals,"[5, 5, 3, 5, 5, 4]",0.75,0.6222222222222222,28/45,True,True,non_phantom,True,6,221/300,221/300,2707/4500,608/1793
+locked_table,v0.20,La Roche-Posay,"[5, 4, 5, 4, 4, 5]",0.75,0.26666666666666666,4/15,True,True,non_phantom,True,6,161/225,161/225,1369/2250,241/881
+locked_table,v0.20,Paula's Choice,"[4, 2, 2, 2, 5, 6]",0.5833333333333334,2.125714285714286,372/175,True,True,non_phantom,True,6,4/9,4/9,143/375,71/696
+locked_table,v0.20,CeraVe,"[6, 6, 6, 5, 6, 6]",0.9722222222222222,1.0285714285714282,36/35,True,True,non_phantom,True,6,17/18,17/18,17/18,0
+locked_table,v0.20,The Ordinary,"[5, 5, 5, 5, 5, 6]",0.8611111111111112,0.23225806451612913,36/155,True,True,non_phantom,True,6,17/18,17/18,41/54,10/13
+locked_table,v0.20,Cetaphil,"[2, 2, 1, 1, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,7/15,7/15,116/675,199/559
+locked_table,v0.20,Eucerin,"[1, 0, 1, 0, 0, 1]",0.08333333333333333,0.6545454545454545,36/55,True,False,phantom_analyzable,True,3,1,1/4,1/24,5/23
+locked_table,v0.20,Bioderma,"[0, 0, 1, 1, 0, 0]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,0,0,1/54,-1/53
+locked_table,v0.21,MAC Cosmetics,"[1, 3, 4, 3, 3, 2]",0.4444444444444444,0.7200000000000001,18/25,True,True,non_phantom,True,6,23/45,23/45,871/3000,1987/6387
+locked_table,v0.21,NARS,"[6, 4, 4, 4, 5, 6]",0.8055555555555556,1.028571428571429,36/35,True,True,non_phantom,True,6,181/225,181/225,752/1125,153/373
+locked_table,v0.21,Bobbi Brown,"[1, 2, 1, 2, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,41/90,41/90,116/675,383/1118
+locked_table,v0.21,Tom Ford Beauty,"[1, 1, 1, 0, 0, 3]",0.16666666666666666,1.44,36/25,True,True,non_phantom,True,4,5/18,5/42,1/14,2/39
+locked_table,v0.21,Giorgio Armani Beauty,"[0, 0, 0, 0, 0, 1]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.21,Hourglass,"[0, 0, 0, 0, 0, 2]",0.05555555555555555,2.11764705882353,36/17,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.21,Chantecaille,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.21,Laura Mercier,"[2, 0, 1, 0, 2, 0]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,2/3,1/6,13/270,32/257
+locked_table,v0.21,Rare Beauty,"[3, 3, 2, 3, 4, 3]",0.5,0.26666666666666666,4/15,True,True,non_phantom,True,6,73/90,73/90,1597/4500,2053/2903
+locked_table,v0.21,Fenty Beauty,"[3, 3, 5, 6, 4, 4]",0.6944444444444444,1.0734545454545457,1476/1375,True,True,non_phantom,True,6,148/225,148/225,4727/9000,1193/4273
+locked_table,v0.21,Haus Labs,"[1, 2, 0, 0, 1, 0]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,2/3,1/6,1/24,3/23
+locked_table,v0.21,Pat McGrath Labs,"[3, 2, 3, 2, 1, 3]",0.3888888888888889,0.4675324675324675,36/77,True,True,non_phantom,True,6,389/900,389/900,6971/27000,4699/20029
+locked_table,v0.21,Charlotte Tilbury,"[6, 6, 4, 6, 3, 4]",0.8055555555555556,1.8798029556650249,1908/1015,True,True,non_phantom,True,6,41/60,41/60,148/225,23/308
+locked_table,v0.21,Huda Beauty,"[0, 2, 3, 3, 1, 2]",0.3055555555555556,1.0734545454545454,1476/1375,True,True,non_phantom,True,5,31/60,31/90,4337/27000,4963/22663
+locked_table,v0.21,Kylie Cosmetics,"[1, 0, 1, 2, 0, 1]",0.1388888888888889,0.7896774193548385,612/775,True,False,phantom_analyzable,True,4,3/4,9/28,1/14,7/26
+locked_table,v0.21,Anastasia Beverly Hills,"[1, 2, 3, 3, 2, 2]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,151/450,151/450,2179/9000,841/6821
+locked_table,v0.21,Maybelline,"[5, 2, 1, 0, 0, 4]",0.3333333333333333,3.2999999999999994,33/10,True,True,non_phantom,True,4,43/120,43/280,389/3150,379/11044
+locked_table,v0.21,L'Oréal Paris,"[2, 0, 1, 0, 1, 3]",0.19444444444444445,1.4541871921182266,1476/1015,True,True,non_phantom,True,4,7/18,1/6,67/840,73/773
+locked_table,v0.21,CoverGirl,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.21,Revlon,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.21,NYX Professional Makeup,"[4, 2, 0, 1, 0, 4]",0.3055555555555556,2.6443636363636362,3636/1375,True,True,non_phantom,True,4,5/12,5/28,7/60,26/371
+locked_table,v0.21,e.l.f. Cosmetics,"[3, 2, 1, 0, 2, 2]",0.2777777777777778,0.8861538461538461,288/325,True,True,non_phantom,True,5,7/15,14/45,3/20,29/153
+locked_table,v0.21,Wet n Wild,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.21,Milani Cosmetics,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Mercedes-Benz,"[4, 4, 5, 4, 5, 4]",0.7222222222222222,0.22153846153846155,72/325,True,True,non_phantom,True,6,163/225,163/225,3889/6750,1001/2861
+locked_table,v0.22,Jaguar,"[1, 2, 2, 3, 1, 1]",0.2777777777777778,0.5538461538461539,36/65,True,True,non_phantom,True,6,28/45,28/45,253/1350,587/1097
+locked_table,v0.22,Cadillac,"[2, 2, 1, 0, 1, 2]",0.2222222222222222,0.6428571428571429,9/14,True,True,non_phantom,True,5,17/30,17/45,19/150,113/393
+locked_table,v0.22,Rolls-Royce,"[2, 1, 2, 2, 3, 3]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,61/90,61/90,2179/9000,3921/6821
+locked_table,v0.22,Bentley,"[2, 2, 2, 2, 2, 2]",0.3333333333333333,0.0,0,True,True,non_phantom,True,6,1,1,11/45,1
+locked_table,v0.22,Porsche,"[6, 6, 4, 6, 5, 5]",0.8888888888888888,1.1249999999999996,9/8,True,True,non_phantom,True,6,21/25,21/25,1073/1350,61/277
+locked_table,v0.22,BMW,"[3, 3, 5, 4, 4, 3]",0.6111111111111112,0.4675324675324675,36/77,True,True,non_phantom,True,6,19/30,19/30,1351/3000,549/1649
+locked_table,v0.22,Tesla,"[2, 1, 3, 3, 2, 2]",0.3611111111111111,0.40936454849498327,612/1495,True,True,non_phantom,True,6,19/45,19/45,2179/9000,1621/6821
+locked_table,v0.22,Rivian,"[1, 0, 0, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.22,Lucid,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Polestar,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Fisker,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Toyota,"[4, 3, 5, 4, 4, 4]",0.6666666666666666,0.29999999999999993,3/10,True,True,non_phantom,True,6,7/10,7/10,64/125,47/122
+locked_table,v0.22,Honda,"[3, 3, 3, 3, 3, 3]",0.5,0.0,0,True,True,non_phantom,True,6,1,1,73/200,1
+locked_table,v0.22,Ford,"[2, 1, 2, 1, 1, 1]",0.2222222222222222,0.25714285714285723,9/35,True,True,non_phantom,True,6,31/45,31/45,116/675,349/559
+locked_table,v0.22,Chevrolet,"[1, 2, 1, 1, 1, 1]",0.19444444444444445,0.17733990147783246,36/203,True,True,non_phantom,True,6,5/6,5/6,1/6,4/5
+locked_table,v0.22,Hyundai,"[3, 1, 3, 2, 3, 4]",0.4444444444444444,0.72,18/25,True,True,non_phantom,True,6,19/30,19/30,871/3000,1029/2129
+locked_table,v0.22,Volkswagen,"[1, 1, 1, 2, 1, 1]",0.19444444444444445,0.17733990147783246,36/203,True,True,non_phantom,True,6,5/6,5/6,1/6,4/5
+locked_table,v0.22,Nissan,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Pontiac,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Oldsmobile,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Plymouth,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Mercury,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.22,Saturn,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.23,S01,"[0, 0, 1, 0, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.23,S02,"[1, 3, 3, 1, 1, 1]",0.2777777777777778,0.8861538461538462,288/325,True,True,non_phantom,True,6,3/10,3/10,1619/9000,1081/7381
+locked_table,v0.23,S03,"[0, 1, 1, 1, 1, 1]",0.1388888888888889,0.23225806451612904,36/155,True,False,phantom_analyzable,True,5,1,2/3,1/9,5/8
+locked_table,v0.23,S04,"[2, 2, 3, 3, 1, 0]",0.3055555555555556,1.0734545454545454,1476/1375,True,True,non_phantom,True,5,19/30,19/45,4337/27000,7063/22663
+locked_table,v0.23,S05,"[1, 2, 2, 3, 0, 1]",0.25,0.9777777777777779,44/45,True,True,non_phantom,True,5,41/120,41/180,89/675,259/2344
+locked_table,v0.23,S06,"[0, 0, 1, 1, 0, 0]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+locked_table,v0.23,S07,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.23,S08,"[0, 0, 0, 1, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.23,S09,"[0, 2, 0, 1, 0, 1]",0.1111111111111111,1.1250000000000002,9/8,True,False,phantom_analyzable,True,3,1/6,1/24,1/24,0
+locked_table,v0.23,S10,"[0, 2, 2, 1, 0, 0]",0.1388888888888889,1.3470967741935482,1044/775,True,False,phantom_analyzable,True,3,5/18,5/72,13/270,23/1028
+locked_table,v0.23,S11,"[0, 0, 3, 5, 0, 1]",0.25,3.822222222222222,172/45,True,True,non_phantom,True,3,17/45,17/180,1/15,5/168
+locked_table,v0.23,S12,"[0, 0, 0, 1, 0, 0]",0.027777777777777776,1.028571428571429,36/35,True,False,phantom_analyzable,False,,,,,
+locked_table,v0.23,S13,"[2, 4, 1, 0, 0, 0]",0.19444444444444445,2.7310344827586204,396/145,True,True,non_phantom,True,3,5/12,5/48,4/75,61/1136
+locked_table,v0.23,S14,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.23,S15,"[3, 3, 2, 1, 0, 1]",0.2777777777777778,1.2184615384615385,396/325,True,True,non_phantom,True,5,17/30,17/45,1259/9000,2141/7741
+locked_table,v0.23,S16,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.23,S17,"[3, 2, 0, 0, 1, 3]",0.25,1.6888888888888889,76/45,True,True,non_phantom,True,4,7/24,1/8,859/8400,191/7541
+locked_table,v0.23,S18,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.23,S19,"[1, 1, 1, 1, 0, 3]",0.19444444444444445,1.0285714285714285,36/35,True,True,non_phantom,True,5,4/15,8/45,1/9,3/40
+locked_table,v0.23,S20,"[2, 2, 1, 1, 0, 3]",0.25,0.9777777777777779,44/45,True,True,non_phantom,True,5,3/5,2/5,89/675,181/586
+locked_table,v0.23,S21,"[0, 0, 0, 0, 0, 0]",0.0,,,False,False,phantom_excluded,False,,,,,
+locked_table,v0.23,S22,"[1, 2, 0, 0, 0, 1]",0.1111111111111111,1.1250000000000004,9/8,True,False,phantom_analyzable,True,3,0,0,1/24,-1/23
+locked_table,v0.23,S23,"[0, 0, 1, 0, 0, 1]",0.05555555555555555,0.847058823529412,72/85,True,False,phantom_analyzable,True,2,1,1/9,1/54,5/53
+locked_table,v0.23,S24,"[1, 0, 2, 0, 0, 1]",0.1111111111111111,1.1250000000000004,9/8,True,False,phantom_analyzable,True,3,1/6,1/24,1/24,0

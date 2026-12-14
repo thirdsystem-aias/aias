@@ -1,0 +1,239 @@
+source,path,published,ties_only,apostrophe_only,combined,same_in_all
+v17,/H_CPC_Defined/verdict,"""FALSIFIED""","""FALSIFIED""","""FALSIFIED""","""FALSIFIED""",yes
+v17,/H_CPC_Dissociates/verdict,"""FALSIFIED""","""FALSIFIED""","""FALSIFIED""","""FALSIFIED""",yes
+v17,/H_CPC_PhantomNull/verdict,"""CONFIRM""","""CONFIRM""","""CONFIRM""","""CONFIRM""",yes
+v17,/H_CPC_PhantomNull/phantoms[0]/cpc_status,"""N/A""","""N/A""","""N/A""","""N/A""",yes
+v17,/H_CPC_PhantomNull/phantoms[1]/cpc_status,"""N/A""","""N/A""","""N/A""","""N/A""",yes
+v17,/H_CPC_PhantomNull/phantoms[2]/cpc_status,"""N/A""","""N/A""","""N/A""","""N/A""",yes
+v17,/H_CPC_PhantomNull/phantoms[3]/cpc_status,"""N/A""","""N/A""","""N/A""","""N/A""",yes
+v17,/H_CPC_PhantomNull/phantoms[4]/cpc_status,"""N/A""","""N/A""","""N/A""","""N/A""",yes
+v18,/reconciliation_gate/passed,true,true,true,true,yes
+v18,/secondary_per_channel/status,"""diagnostic only; not gating; reported alongside the channel-agnostic primary""","""diagnostic only; not gating; reported alongside the channel-agnostic primary""","""diagnostic only; not gating; reported alongside the channel-agnostic primary""","""diagnostic only; not gating; reported alongside the channel-agnostic primary""",yes
+v18,/verdicts/H_CV_Reproduces/verdict,"""CONFIRMED (|rho| >= 0.50)""","""CONFIRMED (|rho| >= 0.50)""","""CONFIRMED (|rho| >= 0.50)""","""CONFIRMED (|rho| >= 0.50)""",yes
+v18,/verdicts/H_MeanIndependent/verdict,"""CONFIRMED (|rho| <= 0.50)""","""CONFIRMED (|rho| <= 0.50)""","""CONFIRMED (|rho| <= 0.50)""","""CONFIRMED (|rho| <= 0.50)""",yes
+v18,/verdicts/H_MeanIndependent/make_or_break,true,true,true,true,yes
+v18,/verdicts/H_MeanIndependent/escalation_triggered,false,false,false,false,yes
+v18,/verdicts/H_LowRecallDefined/verdict,"""CONFIRMED (full recovery; 100% phi-defined among >=1-surfacing AND phi-defined strictly contains CV-CPC_raw-defined AND non-empty low-recall gain)""","""CONFIRMED (full recovery; 100% phi-defined among >=1-surfacing AND phi-defined strictly contains CV-CPC_raw-defined AND non-empty low-recall gain)""","""CONFIRMED (full recovery; 100% phi-defined among >=1-surfacing AND phi-defined strictly contains CV-CPC_raw-defined AND non-empty low-recall gain)""","""CONFIRMED (full recovery; 100% phi-defined among >=1-surfacing AND phi-defined strictly contains CV-CPC_raw-defined AND non-empty low-recall gain)""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_nonempty,true,true,true,true,yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[0]/substrate,"""v0.19""","""v0.19""","""v0.19""","""v0.19""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[0]/brand,"""Dan Clark Audio""","""Dan Clark Audio""","""Dan Clark Audio""","""Dan Clark Audio""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[1]/substrate,"""v0.19""","""v0.19""","""v0.19""","""v0.19""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[1]/brand,"""Meze""","""Meze""","""Meze""","""Meze""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[2]/substrate,"""v0.19""","""v0.19""","""v0.19""","""v0.19""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[2]/brand,"""Stax""","""Stax""","""Stax""","""Stax""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[3]/substrate,"""v0.19""","""v0.19""","""v0.19""","""v0.19""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[3]/brand,"""ZMF Headphones""","""ZMF Headphones""","""ZMF Headphones""","""ZMF Headphones""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[4]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[4]/brand,"""Est\u00e9e Lauder""","""Est\u00e9e Lauder""","""Est\u00e9e Lauder""","""Est\u00e9e Lauder""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[5]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[5]/brand,"""Sisley""","""Sisley""","""Sisley""","""Sisley""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[6]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[6]/brand,"""Rare Beauty""","""Rare Beauty""","""Rare Beauty""","""Rare Beauty""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[7]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[7]/brand,"""Fenty Skin""","""Fenty Skin""","""Fenty Skin""","""Fenty Skin""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[8]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[8]/brand,"""Goop""","""Goop""","""Goop""","""Goop""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[9]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[9]/brand,"""Glossier""","""Glossier""","""Glossier""","""Glossier""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[10]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[10]/brand,"""Tower 28""","""Tower 28""","""Tower 28""","""Tower 28""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[11]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[11]/brand,"""Eucerin""","""Eucerin""","""Eucerin""","""Eucerin""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[12]/substrate,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[12]/brand,"""Bioderma""","""Bioderma""","""Bioderma""","""Bioderma""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[13]/substrate,"""v0.21""","""v0.21""","""v0.21""","""v0.21""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[13]/brand,"""Giorgio Armani Beauty""","""Giorgio Armani Beauty""","""Giorgio Armani Beauty""","""Giorgio Armani Beauty""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[14]/substrate,"""v0.21""","""v0.21""","""v0.21""","""v0.21""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[14]/brand,"""Hourglass""","""Hourglass""","""Hourglass""","""Hourglass""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[15]/substrate,"""v0.21""","""v0.21""","""v0.21""","""v0.21""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[15]/brand,"""Laura Mercier""","""Laura Mercier""","""Laura Mercier""","""Laura Mercier""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[16]/substrate,"""v0.21""","""v0.21""","""v0.21""","""v0.21""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[16]/brand,"""Haus Labs""","""Haus Labs""","""Haus Labs""","""Haus Labs""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[17]/substrate,"""v0.21""","""v0.21""","""v0.21""","""v0.21""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[17]/brand,"""Kylie Cosmetics""","""Kylie Cosmetics""","""Kylie Cosmetics""","""Kylie Cosmetics""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[18]/substrate,"""v0.22""","""v0.22""","""v0.22""","""v0.22""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[18]/brand,"""Rivian""","""Rivian""","""Rivian""","""Rivian""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[19]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[19]/brand,"""S01""","""S01""","""S01""","""S01""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[20]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[20]/brand,"""S03""","""S03""","""S03""","""S03""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[21]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[21]/brand,"""S06""","""S06""","""S06""","""S06""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[22]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[22]/brand,"""S08""","""S08""","""S08""","""S08""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[23]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[23]/brand,"""S09""","""S09""","""S09""","""S09""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[24]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[24]/brand,"""S10""","""S10""","""S10""","""S10""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[25]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[25]/brand,"""S12""","""S12""","""S12""","""S12""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[26]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[26]/brand,"""S22""","""S22""","""S22""","""S22""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[27]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[27]/brand,"""S23""","""S23""","""S23""","""S23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[28]/substrate,"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_LowRecallDefined/stat/gain_brands[28]/brand,"""S24""","""S24""","""S24""","""S24""",yes
+v18,/verdicts/H_LowRecallDefined/stat/coverage_full,true,true,true,true,yes
+v18,/verdicts/H_LowRecallDefined/stat/phi_contains_cv_raw,true,true,true,true,yes
+v18,/verdicts/H_LowRecallDefined/stat/saturation_breaks_containment,false,false,false,false,yes
+v18,/verdicts/H_GradedRecognition/verdict,"""FORWARD-SPEC (frozen data not re-scorable)""","""FORWARD-SPEC (frozen data not re-scorable)""","""FORWARD-SPEC (frozen data not re-scorable)""","""FORWARD-SPEC (frozen data not re-scorable)""",yes
+v18,/verdicts/H_GradedRecognition/stat/status,"""FORWARD-SPEC""","""FORWARD-SPEC""","""FORWARD-SPEC""","""FORWARD-SPEC""",yes
+v18,/verdicts/H_PositionalDissociation/verdict,"""CONFIRMED (non-redundant + discordants exist)""","""CONFIRMED (non-redundant + discordants exist)""","""CONFIRMED (non-redundant + discordants exist)""","""CONFIRMED (non-redundant + discordants exist)""",yes
+v18,/verdicts/H_PositionalDissociation/stat/j_substrates[0],"""v0.19""","""v0.19""","""v0.19""","""v0.19""",yes
+v18,/verdicts/H_PositionalDissociation/stat/j_substrates[1],"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v18,/verdicts/H_PositionalDissociation/stat/j_substrates[2],"""v0.21""","""v0.21""","""v0.21""","""v0.21""",yes
+v18,/verdicts/H_PositionalDissociation/stat/j_substrates[3],"""v0.22""","""v0.22""","""v0.22""","""v0.22""",yes
+v18,/verdicts/H_PositionalDissociation/stat/j_substrates[4],"""v0.23""","""v0.23""","""v0.23""","""v0.23""",yes
+v18,/verdicts/H_PhantomSignature/verdict,"""NULL""","""NULL""","""NULL""","""NULL""",yes
+v37,/reconciliation_gate/passed,true,true,true,true,yes
+v37,/verdicts/H_IL_Consistency/verdict,"""FALSIFIED""","""FALSIFIED""","""FALSIFIED""","""FALSIFIED""",yes
+v37,/verdicts/H_IL_Consistency/primary_band_raw,"""FALSIFIED""","""FALSIFIED""","""FALSIFIED""","""FALSIFIED""",yes
+v37,/verdicts/H_IL_Consistency/headline_cell,"""CLEAN-NULL""","""CLEAN-NULL""","""CLEAN-NULL""","""CLEAN-NULL""",yes
+v37,/verdicts/H_IL_Consistency/stat/seed_sensitive_at_alpha,false,false,false,false,yes
+v37,/verdicts/H_IL_Consistency/stat/predicted_sign,"""rho>0 (IL up -> consistency down)""","""rho>0 (IL up -> consistency down)""","""rho>0 (IL up -> consistency down)""","""rho>0 (IL up -> consistency down)""",yes
+v37,/verdicts/H_IL_Consistency/loso/per_drop[0]/dropped,"""v0.20""","""v0.20""","""v0.20""","""v0.20""",yes
+v37,/verdicts/H_IL_Consistency/loso/per_drop[1]/dropped,"""v0.21""","""v0.21""","""v0.21""","""v0.21""",yes
+v37,/verdicts/H_IL_Consistency/loso/per_drop[2]/dropped,"""v0.22""","""v0.22""","""v0.22""","""v0.22""",yes
+v37,/verdicts/H_IL_Consistency/loso/nonsurvival,true,true,true,true,yes
+v37,/verdicts/H_IL_Consistency/loso/downgrade,null,null,null,null,yes
+v37,/verdicts/H_IL_Consistency/realized_n/per_substrate/v0.20/fragile,false,false,false,false,yes
+v37,/verdicts/H_IL_Consistency/realized_n/per_substrate/v0.21/fragile,false,false,false,false,yes
+v37,/verdicts/H_IL_Consistency/realized_n/per_substrate/v0.22/fragile,false,false,false,false,yes
+v37,/verdicts/H_IL_Consistency/realized_n/il_direct_source_sha256,"""a09d00b8144a6e028b0bfe4d3fb7a7f42fa4597843377c457bd171ea697b0a99""","""a09d00b8144a6e028b0bfe4d3fb7a7f42fa4597843377c457bd171ea697b0a99""","""3931c0122c5ebcc6dde4ae914613ce59e2ee129c4e1a62eba2e9445a7048f06b""","""3931c0122c5ebcc6dde4ae914613ce59e2ee129c4e1a62eba2e9445a7048f06b""",NO
+v37,/verdicts/H_IL_Consistency/realized_n/il_direct_reconciliation,"""verified-against-baseline-bit-for-bit""","""verified-against-baseline-bit-for-bit""","""first-run-baseline-to-be-recorded""","""first-run-baseline-to-be-recorded""",NO
+v37,/verdicts/H_IL_Presence_Robustness/verdict,"""partial_NULL""","""partial_NULL""","""partial_NULL""","""partial_NULL""",yes
+v37,/verdicts/H_IL_Presence_Robustness/role,"""SECONDARY (robustness; not a gate). Feeds the verdict-matrix cell.""","""SECONDARY (robustness; not a gate). Feeds the verdict-matrix cell.""","""SECONDARY (robustness; not a gate). Feeds the verdict-matrix cell.""","""SECONDARY (robustness; not a gate). Feeds the verdict-matrix cell.""",yes
+v37,/verdicts/H_IL_Presence_Robustness/stat/seed_sensitive_at_alpha,false,false,false,false,yes
+v37,/verdicts/H_IL_Presence_Robustness/stat/method,"""4-var Spearman rank-correlation-matrix inversion (r2 single locked computation)""","""4-var Spearman rank-correlation-matrix inversion (r2 single locked computation)""","""4-var Spearman rank-correlation-matrix inversion (r2 single locked computation)""","""4-var Spearman rank-correlation-matrix inversion (r2 single locked computation)""",yes
+v37,/verdicts/H_IL_Cross_Substrate/verdict,"""DESCRIPTIVE (N=3 substrates; no inferential claim)""","""DESCRIPTIVE (N=3 substrates; no inferential claim)""","""DESCRIPTIVE (N=3 substrates; no inferential claim)""","""DESCRIPTIVE (N=3 substrates; no inferential claim)""",yes
+v37,/verdicts/H_IL_t2_Stability/verdict,"""DESCRIPTIVE (walled; no confirmatory threshold)""","""DESCRIPTIVE (walled; no confirmatory threshold)""","""DESCRIPTIVE (walled; no confirmatory threshold)""","""DESCRIPTIVE (walled; no confirmatory threshold)""",yes
+v37,/verdicts/SUPPLEMENTARY_IL_CVCPC/role,"""SUPPLEMENTARY-ILLUSTRATIVE \u2014 non-gating (touches no verdict)""","""SUPPLEMENTARY-ILLUSTRATIVE \u2014 non-gating (touches no verdict)""","""SUPPLEMENTARY-ILLUSTRATIVE \u2014 non-gating (touches no verdict)""","""SUPPLEMENTARY-ILLUSTRATIVE \u2014 non-gating (touches no verdict)""",yes
+core,/v41/verdicts/H_Phi_LongHorizon/tier,"""PRIMARY""","""PRIMARY""","""PRIMARY""","""PRIMARY""",yes
+core,/v41/verdicts/H_Phi_LongHorizon/verdict,"""CONFIRMED""","""CONFIRMED""","""CONFIRMED""","""CONFIRMED""",yes
+core,/v41/verdicts/H_Presence_LongHorizon/tier,"""PRIMARY""","""PRIMARY""","""PRIMARY""","""PRIMARY""",yes
+core,/v41/verdicts/H_Presence_LongHorizon/verdict,"""CONFIRMED""","""CONFIRMED""","""CONFIRMED""","""CONFIRMED""",yes
+core,/v41/verdicts/H_Horizon_Decay/tier,"""SECONDARY""","""SECONDARY""","""SECONDARY""","""SECONDARY""",yes
+core,/v41/verdicts/H_Horizon_Decay/phi/verdict,"""MARGINAL""","""MARGINAL""","""MARGINAL""","""MARGINAL""",yes
+core,/v41/verdicts/H_Horizon_Decay/pi_hat/verdict,"""MARGINAL""","""MARGINAL""","""MARGINAL""","""MARGINAL""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/phi/t1_t2/statistic,"""pooled Spearman""","""pooled Spearman""","""pooled Spearman""","""pooled Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/phi/t2_t3/statistic,"""pooled Spearman""","""pooled Spearman""","""pooled Spearman""","""pooled Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/phi/t1_t3/statistic,"""pooled Spearman""","""pooled Spearman""","""pooled Spearman""","""pooled Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/pi_hat/t1_t2/statistic,"""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/pi_hat/t2_t3/statistic,"""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/pi_hat/t1_t3/statistic,"""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/J/t1_t2/statistic,"""pooled Spearman""","""pooled Spearman""","""pooled Spearman""","""pooled Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/J/t2_t3/statistic,"""pooled Spearman""","""pooled Spearman""","""pooled Spearman""","""pooled Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/J/t1_t3/statistic,"""pooled Spearman""","""pooled Spearman""","""pooled Spearman""","""pooled Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/C_P/t1_t2/statistic,"""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/C_P/t2_t3/statistic,"""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""",yes
+core,/v41/verdicts/H_Horizon_Decay/reported_alongside/C_P/t1_t3/statistic,"""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""","""pooled within-substrate-rank Spearman""",yes
+core,/v41/verdicts/H_Drift_Dissociation/tier,"""SECONDARY""","""SECONDARY""","""SECONDARY""","""SECONDARY""",yes
+core,/v41/verdicts/H_Drift_Dissociation/verdict,"""CONFIRMED""","""CONFIRMED""","""CONFIRMED""","""CONFIRMED""",yes
+core,/v41/verdicts/H_Phantom_LongPersistence/tier,"""TERTIARY (descriptive)""","""TERTIARY (descriptive)""","""TERTIARY (descriptive)""","""TERTIARY (descriptive)""",yes
+core,/v41/verdicts/H_Phantom_LongPersistence/verdict,"""DESCRIPTIVE""","""DESCRIPTIVE""","""DESCRIPTIVE""","""DESCRIPTIVE""",yes
+core,/v41/verdicts/H_Phantom_LongPersistence/v0_34_reference_t1_t2,"""56/57""","""56/57""","""56/57""","""56/57""",yes
+core,/v19_stage1/candidates[0]/t1/K1/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[0]/t1/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[0]/t1/K3/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[0]/t2/K1/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[0]/t2/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[0]/t2/K3/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[0]/passes_all,false,false,false,false,yes
+core,/v19_stage1/candidates[1]/t1/K1/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[1]/t1/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[1]/t1/K3/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[1]/t2/K1/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[1]/t2/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[1]/t2/K3/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[1]/passes_all,false,false,false,false,yes
+core,/v19_stage1/candidates[2]/t1/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[2]/t1/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[2]/t1/K3/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[2]/t2/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[2]/t2/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[2]/t2/K3/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[2]/passes_all,false,false,false,false,yes
+core,/v19_stage1/candidates[3]/t1/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[3]/t1/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[3]/t1/K3/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[3]/t2/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[3]/t2/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[3]/t2/K3/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[3]/passes_all,false,false,false,false,yes
+core,/v19_stage1/candidates[4]/t1/K1/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[4]/t1/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[4]/t1/K3/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[4]/t2/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[4]/t2/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[4]/t2/K3/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[4]/passes_all,false,false,false,false,yes
+core,/v19_stage1/candidates[5]/t1/K1/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[5]/t1/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[5]/t1/K3/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[5]/t2/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[5]/t2/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[5]/t2/K3/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[5]/passes_all,false,false,false,false,yes
+core,/v19_stage1/candidates[6]/t1/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[6]/t1/K2/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[6]/t1/K3/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[6]/t2/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[6]/t2/K2/pass,true,true,true,true,yes
+core,/v19_stage1/candidates[6]/t2/K3/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[6]/passes_all,false,false,false,false,yes
+core,/v19_stage1/candidates[7]/t1/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[7]/t1/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[7]/t1/K3/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[7]/t2/K1/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[7]/t2/K2/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[7]/t2/K3/pass,false,false,false,false,yes
+core,/v19_stage1/candidates[7]/passes_all,false,false,false,false,yes
+core,/v19_stage1/selected,null,null,null,null,yes
+core,/v19_stage2/verdicts/H_Presence_Score_Reliability/tier,"""PRIMARY""","""PRIMARY""","""PRIMARY""","""PRIMARY""",yes
+core,/v19_stage2/verdicts/H_Presence_Score_Reliability/verdict,"""CONFIRMED""","""CONFIRMED""","""CONFIRMED""","""CONFIRMED""",yes
+core,/v19_stage2/verdicts/H_Dissociation_t3/tier,"""PRIMARY""","""PRIMARY""","""PRIMARY""","""PRIMARY""",yes
+core,/v19_stage2/verdicts/H_Dissociation_t3/verdict,"""CONFIRMED""","""CONFIRMED""","""CONFIRMED""","""CONFIRMED""",yes
+core,/v19_stage2/verdicts/H_Consistency_Reliability/tier,"""PRIMARY""","""PRIMARY""","""PRIMARY""","""PRIMARY""",yes
+core,/v19_stage2/verdicts/H_Consistency_Reliability/verdict,"""CONFIRMED""","""CONFIRMED""","""CONFIRMED""","""CONFIRMED""",yes
+core,/v19_stage2/verdicts/H_NoComposite_t3/tier,"""SECONDARY (descriptive)""","""SECONDARY (descriptive)""","""SECONDARY (descriptive)""","""SECONDARY (descriptive)""",yes
+core,/v19_stage2/verdicts/H_NoComposite_t3/verdict,"""DESCRIPTIVE""","""DESCRIPTIVE""","""DESCRIPTIVE""","""DESCRIPTIVE""",yes
+core,/v19_stage2/constraints_t3/K1/pass,true,true,true,true,yes
+core,/v19_stage2/constraints_t3/K2/pass,false,false,false,false,yes
+core,/v19_stage2/constraints_t3/K3/pass,true,true,true,true,yes
+v42,/manipulation_checks/MC_Complete/pass,true,true,true,true,yes
+v42,/manipulation_checks/MC_Served/pass,true,true,true,true,yes
+v42,/manipulation_checks/MC_Window/pass,true,true,true,true,yes
+v42,/manipulation_checks/MC_Parity/passed,true,true,true,true,yes
+v42,/verdicts/H_Gen_Presence/tier,"""PRIMARY""","""PRIMARY""","""PRIMARY""","""PRIMARY""",yes
+v42,/verdicts/H_Gen_Presence/panel_used,"""N3""","""N3""","""N3""","""N3""",yes
+v42,/verdicts/H_Gen_Presence/models[0],"""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""",yes
+v42,/verdicts/H_Gen_Presence/models[1],"""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""",yes
+v42,/verdicts/H_Gen_Presence/models[2],"""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""",yes
+v42,/verdicts/H_Gen_Presence/substituted,false,false,false,false,yes
+v42,/verdicts/H_Gen_Presence/verdict,"""CONFIRMED""","""CONFIRMED""","""CONFIRMED""","""CONFIRMED""",yes
+v42,/verdicts/H_Gen_Presence/reported_alongside/variants/N3_S1/models[0],"""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""",yes
+v42,/verdicts/H_Gen_Presence/reported_alongside/variants/N3_S1/models[1],"""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""",yes
+v42,/verdicts/H_Gen_Presence/reported_alongside/variants/N3_S1/models[2],"""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""",yes
+v42,/verdicts/H_Gen_Presence/reported_alongside/variants/N3_S1/reduced_panel,false,false,false,false,yes
+v42,/verdicts/H_Gen_Presence/reported_alongside/variants/N3_S1/verdict_if_primary,"""CONFIRMED""","""CONFIRMED""","""CONFIRMED""","""CONFIRMED""",yes
+v42,/verdicts/H_Gen_Phi/tier,"""SECONDARY""","""SECONDARY""","""SECONDARY""","""SECONDARY""",yes
+v42,/verdicts/H_Gen_Phi/panel_used,"""N3""","""N3""","""N3""","""N3""",yes
+v42,/verdicts/H_Gen_Phi/models[0],"""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""",yes
+v42,/verdicts/H_Gen_Phi/models[1],"""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""",yes
+v42,/verdicts/H_Gen_Phi/models[2],"""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""",yes
+v42,/verdicts/H_Gen_Phi/substituted,false,false,false,false,yes
+v42,/verdicts/H_Gen_Phi/verdict,"""MARGINAL""","""MARGINAL""","""MARGINAL""","""MARGINAL""",yes
+v42,/verdicts/H_Gen_Phi/reported_alongside/mean_independence_S0/N3/flag_ge_0_50,false,false,false,false,yes
+v42,/verdicts/H_Gen_Phi/reported_alongside/partition_counts/N3_S0/models[0],"""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""",yes
+v42,/verdicts/H_Gen_Phi/reported_alongside/partition_counts/N3_S0/models[1],"""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""",yes
+v42,/verdicts/H_Gen_Phi/reported_alongside/partition_counts/N3_S0/models[2],"""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""",yes
+v42,/verdicts/H_Gen_Phi/reported_alongside/partition_counts/N3_S1/models[0],"""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""",yes
+v42,/verdicts/H_Gen_Phi/reported_alongside/partition_counts/N3_S1/models[1],"""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""",yes
+v42,/verdicts/H_Gen_Phi/reported_alongside/partition_counts/N3_S1/models[2],"""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""",yes
+v42,/verdicts/H_Search_Presence/tier,"""SECONDARY""","""SECONDARY""","""SECONDARY""","""SECONDARY""",yes
+v42,/verdicts/H_Search_Presence/question,"""two-sided; labels, no confirm/falsify""","""two-sided; labels, no confirm/falsify""","""two-sided; labels, no confirm/falsify""","""two-sided; labels, no confirm/falsify""",yes
+v42,/verdicts/H_Search_Presence/models[0],"""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""","""claude-fable-5-2""",yes
+v42,/verdicts/H_Search_Presence/models[1],"""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""","""gpt-6-astra""",yes
+v42,/verdicts/H_Search_Presence/models[2],"""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""","""gemini-4-argon""",yes
+v42,/verdicts/H_Search_Presence/reduced_panel,false,false,false,false,yes
+v42,/verdicts/H_Search_Presence/label,"""search-robust""","""search-robust""","""search-robust""","""search-robust""",yes

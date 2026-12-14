@@ -1,0 +1,248 @@
+{
+  "three_wave_reproduction": {
+    "rows": 336,
+    "mismatches": [],
+    "max_abs_diff_phi": 0.0,
+    "max_abs_diff_J": 0.0
+  },
+  "published|float": {
+    "v0.41": {
+      "E01_phi_retest_t2_t3": 0.6806643811207408,
+      "E01_n": 80,
+      "E05_loso_min": 0.6371540981959121,
+      "E06_loso_max": 0.7296036617198862,
+      "presence_per_substrate_t2_t3": {
+        "v0.19": 0.9439504065480042,
+        "v0.20": 0.9411548284163881,
+        "v0.21": 0.9413869294719631,
+        "v0.22": 0.9764816297124751,
+        "v0.23": 0.9268276971279107
+      },
+      "E09_D_phi": 0.01850728472877161,
+      "D_phi_parts": [
+        0.6563074188904829,
+        0.6378001341617113,
+        80
+      ],
+      "E12_D_recall": 0.0023009439905746776,
+      "E15_drift_rho": 0.03239999371046976,
+      "E16_drift_p_two_sided": 0.7773222677732227,
+      "E17_baseline_t2": 0.15148228106230816,
+      "E18_phantom_retained": [
+        56,
+        58
+      ]
+    },
+    "v1.9_stage2_and_aias2": {
+      "C05_presence_retest_t2_t3": 0.9542888066830918,
+      "C05_n": 112,
+      "C13_noComposite_rho_A_P_t3": 0.969272869350446,
+      "C03_dissociation_t3": 0.18949782059932604,
+      "C03_n": 54,
+      "C07_cstar_retest_t2_t3": 0.6473238536507431,
+      "C07_n": 52,
+      "C01_coupling_t1": 0.07293925573105668,
+      "C01_n": 55,
+      "C02_coupling_t2": 0.08153268408519941,
+      "C02_n": 54,
+      "C04_presence_retest_t1_t2": 0.9695933242098346,
+      "C06_cstar_retest_t1_t2": 0.7357486264955685,
+      "C06_n": 53,
+      "rated": [
+        55,
+        54,
+        54
+      ],
+      "presence_p_perm": 9.999000099990002e-05,
+      "frame_null": {
+        "p_frame": 0.008099190080991902,
+        "null_mean": 0.43783685713432124,
+        "null_p95": 0.5849157274563637,
+        "draws": 10000
+      },
+      "H_Presence_Score_Reliability": "CONFIRMED",
+      "H_Consistency_Reliability": "CONFIRMED",
+      "H_Dissociation_t3": "CONFIRMED"
+    }
+  },
+  "published|ties": {
+    "v0.41": {
+      "E01_phi_retest_t2_t3": 0.6862990522181636,
+      "E01_n": 80,
+      "E05_loso_min": 0.6447172852013858,
+      "E06_loso_max": 0.7321008889435819,
+      "presence_per_substrate_t2_t3": {
+        "v0.19": 0.9439504065480042,
+        "v0.20": 0.9411548284163881,
+        "v0.21": 0.9413869294719631,
+        "v0.22": 0.9764816297124751,
+        "v0.23": 0.9268276971279107
+      },
+      "E09_D_phi": 0.011137746044888264,
+      "D_phi_parts": [
+        0.6528710958096462,
+        0.6417333497647579,
+        80
+      ],
+      "E12_D_recall": 0.0023009439905746776,
+      "E15_drift_rho": 0.025525093316078072,
+      "E16_drift_p_two_sided": 0.8242175782421758,
+      "E17_baseline_t2": 0.15831730945394573,
+      "E18_phantom_retained": [
+        56,
+        58
+      ]
+    },
+    "v1.9_stage2_and_aias2": {
+      "C05_presence_retest_t2_t3": 0.9542888066830918,
+      "C05_n": 112,
+      "C13_noComposite_rho_A_P_t3": 0.969272869350446,
+      "C03_dissociation_t3": 0.18949782059932604,
+      "C03_n": 54,
+      "C07_cstar_retest_t2_t3": 0.6484240698019686,
+      "C07_n": 52,
+      "C01_coupling_t1": 0.07160186619735828,
+      "C01_n": 55,
+      "C02_coupling_t2": 0.08156131381069764,
+      "C02_n": 54,
+      "C04_presence_retest_t1_t2": 0.9695933242098346,
+      "C06_cstar_retest_t1_t2": 0.7396797266130979,
+      "C06_n": 53,
+      "rated": [
+        55,
+        54,
+        54
+      ],
+      "presence_p_perm": 9.999000099990002e-05,
+      "frame_null": {
+        "p_frame": 0.007599240075992401,
+        "null_mean": 0.43761072129891515,
+        "null_p95": 0.5850617092239146,
+        "draws": 10000
+      },
+      "H_Presence_Score_Reliability": "CONFIRMED",
+      "H_Consistency_Reliability": "CONFIRMED",
+      "H_Dissociation_t3": "CONFIRMED"
+    }
+  },
+  "recode|float": {
+    "v0.41": {
+      "E01_phi_retest_t2_t3": 0.6726941959121875,
+      "E01_n": 80,
+      "E05_loso_min": 0.6265755639357802,
+      "E06_loso_max": 0.7310478540280585,
+      "presence_per_substrate_t2_t3": {
+        "v0.19": 0.9439504065480042,
+        "v0.20": 0.9418235788866034,
+        "v0.21": 0.9501892944910781,
+        "v0.22": 0.9764816297124751,
+        "v0.23": 0.9268276971279107
+      },
+      "E09_D_phi": 0.02690964714296118,
+      "D_phi_parts": [
+        0.6561783192390498,
+        0.6292686720960886,
+        80
+      ],
+      "E12_D_recall": 0.0012069674172197065,
+      "E15_drift_rho": 0.02328811094163423,
+      "E16_drift_p_two_sided": 0.8397160283971603,
+      "E17_baseline_t2": 0.15148228106230816,
+      "E18_phantom_retained": [
+        56,
+        58
+      ]
+    },
+    "v1.9_stage2_and_aias2": {
+      "C05_presence_retest_t2_t3": 0.9563998617269933,
+      "C05_n": 112,
+      "C13_noComposite_rho_A_P_t3": 0.9692788819120703,
+      "C03_dissociation_t3": 0.18874173353619883,
+      "C03_n": 54,
+      "C07_cstar_retest_t2_t3": 0.6473238536507431,
+      "C07_n": 52,
+      "C01_coupling_t1": 0.07293925573105668,
+      "C01_n": 55,
+      "C02_coupling_t2": 0.08153268408519941,
+      "C02_n": 54,
+      "C04_presence_retest_t1_t2": 0.9695933242098346,
+      "C06_cstar_retest_t1_t2": 0.7357486264955685,
+      "C06_n": 53,
+      "rated": [
+        55,
+        54,
+        54
+      ],
+      "presence_p_perm": 9.999000099990002e-05,
+      "frame_null": {
+        "p_frame": 0.007699230076992301,
+        "null_mean": 0.4392055408812731,
+        "null_p95": 0.5854723012196705,
+        "draws": 10000
+      },
+      "H_Presence_Score_Reliability": "CONFIRMED",
+      "H_Consistency_Reliability": "CONFIRMED",
+      "H_Dissociation_t3": "CONFIRMED"
+    }
+  },
+  "recode|ties": {
+    "v0.41": {
+      "E01_phi_retest_t2_t3": 0.6782083892288616,
+      "E01_n": 80,
+      "E05_loso_min": 0.6339146357856913,
+      "E06_loso_max": 0.733568829382274,
+      "presence_per_substrate_t2_t3": {
+        "v0.19": 0.9439504065480042,
+        "v0.20": 0.9418235788866034,
+        "v0.21": 0.9501892944910781,
+        "v0.22": 0.9764816297124751,
+        "v0.23": 0.9268276971279107
+      },
+      "E09_D_phi": 0.020043458437645323,
+      "D_phi_parts": [
+        0.6527300437751915,
+        0.6326865853375462,
+        80
+      ],
+      "E12_D_recall": 0.0012069674172197065,
+      "E15_drift_rho": 0.017629536688205806,
+      "E16_drift_p_two_sided": 0.8755124487551245,
+      "E17_baseline_t2": 0.15831730945394573,
+      "E18_phantom_retained": [
+        56,
+        58
+      ]
+    },
+    "v1.9_stage2_and_aias2": {
+      "C05_presence_retest_t2_t3": 0.9563998617269933,
+      "C05_n": 112,
+      "C13_noComposite_rho_A_P_t3": 0.9692788819120703,
+      "C03_dissociation_t3": 0.18874173353619883,
+      "C03_n": 54,
+      "C07_cstar_retest_t2_t3": 0.6484240698019686,
+      "C07_n": 52,
+      "C01_coupling_t1": 0.07160186619735828,
+      "C01_n": 55,
+      "C02_coupling_t2": 0.08156131381069764,
+      "C02_n": 54,
+      "C04_presence_retest_t1_t2": 0.9695933242098346,
+      "C06_cstar_retest_t1_t2": 0.7396797266130979,
+      "C06_n": 53,
+      "rated": [
+        55,
+        54,
+        54
+      ],
+      "presence_p_perm": 9.999000099990002e-05,
+      "frame_null": {
+        "p_frame": 0.007699230076992301,
+        "null_mean": 0.4389784742908947,
+        "null_p95": 0.5853124959193301,
+        "draws": 10000
+      },
+      "H_Presence_Score_Reliability": "CONFIRMED",
+      "H_Consistency_Reliability": "CONFIRMED",
+      "H_Dissociation_t3": "CONFIRMED"
+    }
+  }
+}

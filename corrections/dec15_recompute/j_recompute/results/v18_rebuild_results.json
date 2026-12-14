@@ -1,0 +1,435 @@
+{
+  "inputs": {
+    "osf/v19/phase_b_results.csv": "8293c2962f942960779747e1c16c9a6c8eb050af",
+    "osf/v20/phase_b_results.csv": "9ed9ffeba2cd78b6e9cfcb551738cd93e2b957de",
+    "osf/v21/phase_b_results.csv": "70c008262a1acee4dddcae72490d533e80e2463c",
+    "osf/v22/phase_b_results.csv": "8e9cab2fb3a096684685f836fef29d4256ff1fa2",
+    "osf/v23/data/v23_phase_b_scored.json": "2e8561aaf63cb6725638f42802293a0035f6dee8",
+    "osf/v34/data/v19/phase_b_results.csv": "19b3390783d9fa394bc950948912a04b204ed6c7",
+    "osf/v34/data/v20/phase_b_results.csv": "121bb0978697a58c32932d3f139d73736a4e1077",
+    "osf/v34/data/v21/phase_b_results.csv": "c81091aae983000f26a59f9cb67000831888c2a7",
+    "osf/v34/data/v22/phase_b_results.csv": "e55110bbc6af3ced43cbcabeb624df800fbdce70",
+    "osf/v34/data/v23/v23_phase_b_scored.json": "b4ba62325bada5a3baece4a4fe89a1cdee771d02",
+    "osf/v35/data/v35_phantom_roster.csv": "9d8fc603e1f6bf63938e30dab0506107ab779e77"
+  },
+  "reproduction": {
+    "units_compared": 112,
+    "mismatches": [],
+    "max_abs_diff_J": 0.0,
+    "max_abs_diff_phi": 0.0,
+    "locked_rho_phi_J": -0.4025454211840846,
+    "locked_n_discordant": 9,
+    "locked_pooled_phi_mu": 0.09068336683203117
+  },
+  "recode_changes": [
+    {
+      "unit": "v0.20 Paula's Choice",
+      "k_published": [
+        4,
+        2,
+        2,
+        2,
+        5,
+        6
+      ],
+      "k_recoded": [
+        4,
+        2,
+        3,
+        2,
+        5,
+        6
+      ],
+      "J_scored": [
+        "4/9",
+        "118/225"
+      ],
+      "J_registered": [
+        "4/9",
+        "118/225"
+      ],
+      "J_adj": [
+        "71/696",
+        "1477/7897"
+      ]
+    }
+  ],
+  "published_coding__float": {
+    "n_units": 112,
+    "n_phi_defined": 84,
+    "n_J": 74,
+    "n_low_recall": 29,
+    "n_saturated": 0,
+    "rho_phi_Jscored": -0.4025454211840846,
+    "p_phi_Jscored": 0.0003771818623575618,
+    "rho_Jscored_mu": 0.19448779112525763,
+    "p_Jscored_mu": 0.09682177838445556,
+    "rho_Jreg_mu": 0.7342863767027638,
+    "p_Jreg_mu": 9.733398645226971e-14,
+    "rho_phi_Jreg_raw": -0.5313488572202276,
+    "rho_phi_Jadj": -0.7443092298680051,
+    "p_phi_Jadj": 2.9620564081093156e-14,
+    "rho_Jadj_mu": 0.3101682425748812,
+    "contingency_fires_registered": true,
+    "contingency_fires_scored": false,
+    "n_discordant_Jscored": 9,
+    "discordant_per_framing_Jscored": {
+      "v0.34": 9,
+      "v0.35": 9,
+      "v0.36": 1
+    },
+    "n_discordant_Jadj": 3,
+    "discordant_per_framing_Jadj": {
+      "v0.34": 2,
+      "v0.35": 2,
+      "v0.36": 1
+    },
+    "discordant_Jadj_units": [
+      [
+        "v0.19",
+        "Focal"
+      ],
+      [
+        "v0.20",
+        "Bioderma"
+      ],
+      [
+        "v0.21",
+        "Laura Mercier"
+      ]
+    ],
+    "verdict_as_scored": "CONFIRMED",
+    "registered_test_rho": -0.7443092298680051,
+    "verdict_registered": "FALSIFIED (redundant)",
+    "rho_phi_mu_84": -0.08232812314127262,
+    "rho_phi_mu_29": 0.10723587176680571,
+    "pooled_197": 0.09068336683203118,
+    "p_pooled_197": 0.2050427918905931,
+    "n_pooled": 197,
+    "pooled_standardised": -0.054422763484753486,
+    "two_wave_phi": {
+      "rho": 0.6453869683902722,
+      "p": 4.502021032477755e-11,
+      "n": 83
+    }
+  },
+  "published_coding__ties": {
+    "n_units": 112,
+    "n_phi_defined": 84,
+    "n_J": 74,
+    "n_low_recall": 29,
+    "n_saturated": 0,
+    "rho_phi_Jscored": -0.39695383080811275,
+    "p_phi_Jscored": 0.0004624121517339885,
+    "rho_Jscored_mu": 0.194218622299818,
+    "p_Jscored_mu": 0.0972936615735314,
+    "rho_Jreg_mu": 0.7342102012204181,
+    "p_Jreg_mu": 9.819790321338222e-14,
+    "rho_phi_Jreg_raw": -0.5262776153931237,
+    "rho_phi_Jadj": -0.7440899902042603,
+    "p_phi_Jadj": 3.04193629757833e-14,
+    "rho_Jadj_mu": 0.30826054471974784,
+    "contingency_fires_registered": true,
+    "contingency_fires_scored": false,
+    "n_discordant_Jscored": 9,
+    "discordant_per_framing_Jscored": {
+      "v0.34": 9,
+      "v0.35": 9,
+      "v0.36": 1
+    },
+    "n_discordant_Jadj": 3,
+    "discordant_per_framing_Jadj": {
+      "v0.34": 2,
+      "v0.35": 2,
+      "v0.36": 1
+    },
+    "discordant_Jadj_units": [
+      [
+        "v0.19",
+        "Focal"
+      ],
+      [
+        "v0.20",
+        "Bioderma"
+      ],
+      [
+        "v0.21",
+        "Laura Mercier"
+      ]
+    ],
+    "verdict_as_scored": "CONFIRMED",
+    "registered_test_rho": -0.7440899902042603,
+    "verdict_registered": "FALSIFIED (redundant)",
+    "rho_phi_mu_84": -0.06474171041782638,
+    "rho_phi_mu_29": 0.10744168579743403,
+    "pooled_197": 0.10545782519016647,
+    "p_pooled_197": 0.14024820209138866,
+    "n_pooled": 197,
+    "pooled_standardised": -0.03939491605111291,
+    "two_wave_phi": {
+      "rho": 0.6416909536724014,
+      "p": 6.289092535268236e-11,
+      "n": 83
+    }
+  },
+  "published_coding__exact": {
+    "rho_phi_Jscored": -0.3969538308081127,
+    "rho_Jreg_mu": 0.7342102012204179,
+    "rho_phi_Jadj": -0.7440899902042603,
+    "rho_Jscored_mu": 0.194218622299818,
+    "rho_phi_Jreg_raw": -0.5262776153931236,
+    "rho_phi_mu_84": -0.06474171041782636
+  },
+  "apostrophe_recode__float": {
+    "n_units": 112,
+    "n_phi_defined": 84,
+    "n_J": 74,
+    "n_low_recall": 29,
+    "n_saturated": 0,
+    "rho_phi_Jscored": -0.3949743088206933,
+    "p_phi_Jscored": 0.0004965725335383624,
+    "rho_Jscored_mu": 0.1989016791375548,
+    "p_Jscored_mu": 0.08933656716714133,
+    "rho_Jreg_mu": 0.7363595731150648,
+    "p_Jreg_mu": 7.6438377222925e-14,
+    "rho_phi_Jreg_raw": -0.5264889139624201,
+    "rho_phi_Jadj": -0.740161050921477,
+    "p_phi_Jadj": 4.878578143538186e-14,
+    "rho_Jadj_mu": 0.3152862406430833,
+    "contingency_fires_registered": true,
+    "contingency_fires_scored": false,
+    "n_discordant_Jscored": 9,
+    "discordant_per_framing_Jscored": {
+      "v0.34": 9,
+      "v0.35": 9,
+      "v0.36": 1
+    },
+    "n_discordant_Jadj": 3,
+    "discordant_per_framing_Jadj": {
+      "v0.34": 2,
+      "v0.35": 2,
+      "v0.36": 1
+    },
+    "discordant_Jadj_units": [
+      [
+        "v0.19",
+        "Focal"
+      ],
+      [
+        "v0.20",
+        "Bioderma"
+      ],
+      [
+        "v0.21",
+        "Laura Mercier"
+      ]
+    ],
+    "verdict_as_scored": "CONFIRMED",
+    "registered_test_rho": -0.740161050921477,
+    "verdict_registered": "FALSIFIED (redundant)",
+    "rho_phi_mu_84": -0.0828840396861186,
+    "rho_phi_mu_29": 0.10723587176680571,
+    "pooled_197": 0.09022814419317696,
+    "p_pooled_197": 0.20733524883280224,
+    "n_pooled": 197,
+    "pooled_standardised": -0.054896844599139884,
+    "two_wave_phi": {
+      "rho": 0.6452081762699652,
+      "p": 4.575893939817857e-11,
+      "n": 83
+    }
+  },
+  "apostrophe_recode__ties": {
+    "n_units": 112,
+    "n_phi_defined": 84,
+    "n_J": 74,
+    "n_low_recall": 29,
+    "n_saturated": 0,
+    "rho_phi_Jscored": -0.3893942949293706,
+    "p_phi_Jscored": 0.0006056325368685105,
+    "rho_Jscored_mu": 0.1986400625604879,
+    "p_Jscored_mu": 0.08976710935105478,
+    "rho_Jreg_mu": 0.7362834093521439,
+    "p_Jreg_mu": 7.712310614364359e-14,
+    "rho_phi_Jreg_raw": -0.5214008314965392,
+    "rho_phi_Jadj": -0.7399399354812917,
+    "p_phi_Jadj": 5.00874736337801e-14,
+    "rho_Jadj_mu": 0.3133786845527402,
+    "contingency_fires_registered": true,
+    "contingency_fires_scored": false,
+    "n_discordant_Jscored": 9,
+    "discordant_per_framing_Jscored": {
+      "v0.34": 9,
+      "v0.35": 9,
+      "v0.36": 1
+    },
+    "n_discordant_Jadj": 3,
+    "discordant_per_framing_Jadj": {
+      "v0.34": 2,
+      "v0.35": 2,
+      "v0.36": 1
+    },
+    "discordant_Jadj_units": [
+      [
+        "v0.19",
+        "Focal"
+      ],
+      [
+        "v0.20",
+        "Bioderma"
+      ],
+      [
+        "v0.21",
+        "Laura Mercier"
+      ]
+    ],
+    "verdict_as_scored": "CONFIRMED",
+    "registered_test_rho": -0.7399399354812917,
+    "verdict_registered": "FALSIFIED (redundant)",
+    "rho_phi_mu_84": -0.06529800539450333,
+    "rho_phi_mu_29": 0.10744168579743403,
+    "pooled_197": 0.10500233568192456,
+    "p_pooled_197": 0.14197886597647705,
+    "n_pooled": 197,
+    "pooled_standardised": -0.03986931988909123,
+    "two_wave_phi": {
+      "rho": 0.6415012773060672,
+      "p": 6.397136739163336e-11,
+      "n": 83
+    }
+  },
+  "apostrophe_recode__exact": {
+    "rho_phi_Jscored": -0.38939429492937055,
+    "rho_Jreg_mu": 0.7362834093521438,
+    "rho_phi_Jadj": -0.7399399354812917,
+    "rho_Jscored_mu": 0.1986400625604879,
+    "rho_phi_Jreg_raw": -0.5214008314965389,
+    "rho_phi_mu_84": -0.06529800539450333
+  },
+  "locked_table__float": {
+    "n_units": 112,
+    "n_phi_defined": 84,
+    "n_J": 74,
+    "n_low_recall": 29,
+    "n_saturated": 0,
+    "rho_phi_Jscored": -0.4025454211840846,
+    "p_phi_Jscored": 0.0003771818623575618,
+    "rho_Jscored_mu": 0.19448779112525763,
+    "p_Jscored_mu": 0.09682177838445556,
+    "rho_Jreg_mu": 0.7342863767027638,
+    "p_Jreg_mu": 9.733398645226971e-14,
+    "rho_phi_Jreg_raw": -0.5313488572202276,
+    "rho_phi_Jadj": -0.7443092298680051,
+    "p_phi_Jadj": 2.9620564081093156e-14,
+    "rho_Jadj_mu": 0.3101682425748812,
+    "contingency_fires_registered": true,
+    "contingency_fires_scored": false,
+    "n_discordant_Jscored": 9,
+    "discordant_per_framing_Jscored": {
+      "v0.34": 9,
+      "v0.35": 9,
+      "v0.36": 1
+    },
+    "n_discordant_Jadj": 3,
+    "discordant_per_framing_Jadj": {
+      "v0.34": 2,
+      "v0.35": 2,
+      "v0.36": 1
+    },
+    "discordant_Jadj_units": [
+      [
+        "v0.19",
+        "Focal"
+      ],
+      [
+        "v0.20",
+        "Bioderma"
+      ],
+      [
+        "v0.21",
+        "Laura Mercier"
+      ]
+    ],
+    "verdict_as_scored": "CONFIRMED",
+    "registered_test_rho": -0.7443092298680051,
+    "verdict_registered": "FALSIFIED (redundant)",
+    "rho_phi_mu_84": -0.08232812314127262,
+    "rho_phi_mu_29": 0.10723587176680571,
+    "pooled_197": 0.09068336683203115,
+    "p_pooled_197": 0.2050427918905931,
+    "n_pooled": 197,
+    "pooled_standardised": -0.054422763484753486,
+    "two_wave_phi": {
+      "rho": 0.6453869683902722,
+      "p": 4.502021032477755e-11,
+      "n": 83
+    }
+  },
+  "locked_table__ties": {
+    "n_units": 112,
+    "n_phi_defined": 84,
+    "n_J": 74,
+    "n_low_recall": 29,
+    "n_saturated": 0,
+    "rho_phi_Jscored": -0.39695383080811275,
+    "p_phi_Jscored": 0.0004624121517339885,
+    "rho_Jscored_mu": 0.194218622299818,
+    "p_Jscored_mu": 0.0972936615735314,
+    "rho_Jreg_mu": 0.7342102012204181,
+    "p_Jreg_mu": 9.819790321338222e-14,
+    "rho_phi_Jreg_raw": -0.5262776153931237,
+    "rho_phi_Jadj": -0.7440899902042603,
+    "p_phi_Jadj": 3.04193629757833e-14,
+    "rho_Jadj_mu": 0.30826054471974784,
+    "contingency_fires_registered": true,
+    "contingency_fires_scored": false,
+    "n_discordant_Jscored": 9,
+    "discordant_per_framing_Jscored": {
+      "v0.34": 9,
+      "v0.35": 9,
+      "v0.36": 1
+    },
+    "n_discordant_Jadj": 3,
+    "discordant_per_framing_Jadj": {
+      "v0.34": 2,
+      "v0.35": 2,
+      "v0.36": 1
+    },
+    "discordant_Jadj_units": [
+      [
+        "v0.19",
+        "Focal"
+      ],
+      [
+        "v0.20",
+        "Bioderma"
+      ],
+      [
+        "v0.21",
+        "Laura Mercier"
+      ]
+    ],
+    "verdict_as_scored": "CONFIRMED",
+    "registered_test_rho": -0.7440899902042603,
+    "verdict_registered": "FALSIFIED (redundant)",
+    "rho_phi_mu_84": -0.06474171041782638,
+    "rho_phi_mu_29": 0.10744168579743403,
+    "pooled_197": 0.10545782519016644,
+    "p_pooled_197": 0.14024820209138988,
+    "n_pooled": 197,
+    "pooled_standardised": -0.039394916051112894,
+    "two_wave_phi": {
+      "rho": 0.6416909536724014,
+      "p": 6.289092535268236e-11,
+      "n": 83
+    }
+  },
+  "locked_table__exact": {
+    "rho_phi_Jscored": -0.39695383080811275,
+    "rho_Jreg_mu": 0.7342102012204179,
+    "rho_phi_Jadj": -0.7440899902042603,
+    "rho_Jscored_mu": 0.194218622299818,
+    "rho_phi_Jreg_raw": -0.5262776153931235,
+    "rho_phi_mu_84": -0.06474171041782636
+  }
+}

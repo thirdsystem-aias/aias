@@ -1,0 +1,15 @@
+# Input folders read from the base tag (aias-2-0-data-locked). One git pathspec per line.
+# Only studies the recompute uses are named. The scripts read nothing else under osf/.
+osf/v19
+osf/v20
+osf/v21
+osf/v22
+osf/v23
+osf/v30
+osf/v33
+osf/v34
+osf/v35
+osf/v37
+osf/v41
+osf/methodology/v1_7
+osf/methodology/v1_9

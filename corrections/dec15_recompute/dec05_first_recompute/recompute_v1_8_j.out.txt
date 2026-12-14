@@ -1,0 +1,38 @@
+n_units: 112
+n_phi_defined: 84
+n_J_defined: 74
+n_readings_differ: 41
+naming_count_distribution: {2: 5, 3: 12, 4: 11, 5: 16, 6: 30}
+published_verdict: CONFIRMED (non-redundant + discordants exist)
+published_rho_phi_J: -0.4025454211840846
+published_n_discordant: 9
+rho_phi_Jimpl_float: -0.4025454211840846
+rho_phi_Jimpl_exact: -0.39695383080811275
+rho_Jimpl_mu_float: 0.19448779112525763
+p_Jimpl_mu_float: 0.09682177838445556
+rho_Jimpl_mu_exact: 0.194218622299818
+rho_Jdef_mu_float: 0.7342863767027638
+p_Jdef_mu_float: 9.733398645226971e-14
+rho_Jdef_mu_exact: 0.7342102012204179
+rho_phi_Jadj_float: -0.7443092298680051
+p_phi_Jadj_float: 2.9620564081093156e-14
+rho_phi_Jadj_exact: -0.7440899902042603
+rho_Jadj_mu_exact: 0.30826054471974784
+rho_phi_Jdef_float: -0.5313488572202276
+rho_phi_Jdef_exact: -0.5262776153931235
+contingency_fires_under_definition: True
+contingency_fires_under_implementation: False
+verdict_under_definition: FALSIFIED (|rho| > 0.70, redundant)
+rho_phi_mu_84_float: -0.08232812314127262
+rho_phi_mu_84_exact: -0.06474171041782636
+distinct_phi_float: 52
+distinct_phi_exact: 43
+unit_Sisley: {'k': [0, 1, 0, 0, 0, 1], 'n': 2, 'J_impl': '1', 'J_def': '1/9', 'E': '1/54', 'J_adj': '5/53 = 0.094340'}
+unit_Audeze: {'k': [3, 2, 3, 3, 0, 4], 'n': 5, 'J_impl': '27/40', 'J_def': '9/20', 'E': '2113/9000', 'J_adj': '1937/6887 = 0.281255'}
+unit_Stax: {'k': [1, 1, 1, 1, 0, 0], 'n': 4, 'J_impl': '1', 'J_def': '3/7', 'E': '1/14', 'J_adj': '5/13 = 0.384615'}
+unit_Honda: {'k': [3, 3, 3, 3, 3, 3], 'n': 6, 'J_impl': '1', 'J_def': '1', 'E': '73/200', 'J_adj': '1 = 1.000000'}
+n_low_recall_v036: 29
+rho_phi_mu_29_float: 0.10723587176680571
+rho_phi_mu_29_exact: 0.10744168579743403
+pooled_standardised_rho_phi_mu_float: -0.054422763484753486
+pooled_standardised_rho_phi_mu_exact: -0.039394916051112894

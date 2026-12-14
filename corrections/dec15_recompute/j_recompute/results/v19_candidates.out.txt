@@ -1,0 +1,77 @@
+reproduction {'max_abs_diff': 5.551115123125783e-16, 'at': 'C_phi+FLOOR+MOD retest_A', 'selected_locked': None, 'selected_mine': None}
+published|float|J_scored selected: None label changes: {}
+    C_phi+FLOOR+ADD K1_t1=0.0729 K1_t2=0.0815 K2_t1=0.9712 K2_t2=0.9750 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9617 retest_C=0.7357 False
+    C_phi+FLOOR+MOD K1_t1=0.0729 K1_t2=0.0815 K2_t1=0.9886 K2_t2=0.9916 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9710 retest_C=0.7357 False
+    C_phi+SHRINK+ADD K1_t1=0.7146 K1_t2=0.7732 K2_t1=0.9504 K2_t2=0.9718 dA_t1=14.1681 dP_t1=2.3148 dA_t2=15.0070 dP_t2=2.6681 retest_A=0.9608 retest_C=0.8822 False
+    C_phi+SHRINK+MOD K1_t1=0.7146 K1_t2=0.7732 K2_t1=0.9884 K2_t2=0.9932 dA_t1=10.3953 dP_t1=2.3148 dA_t2=10.4467 dP_t2=2.6681 retest_A=0.9733 retest_C=0.8822 False
+    C_phiJ+FLOOR+ADD K1_t1=0.4556 K1_t2=0.5297 K2_t1=0.9774 K2_t2=0.9776 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9676 retest_C=0.8675 False
+    C_phiJ+FLOOR+MOD K1_t1=0.4556 K1_t2=0.5297 K2_t1=0.9922 K2_t2=0.9972 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9703 retest_C=0.8675 False
+    C_phiJ+SHRINK+ADD K1_t1=0.5244 K1_t2=0.5007 K2_t1=0.9439 K2_t2=0.9463 dA_t1=13.9318 dP_t1=2.3148 dA_t2=14.2911 dP_t2=2.6681 retest_A=0.9379 retest_C=0.8076 False
+    C_phiJ+SHRINK+MOD K1_t1=0.5244 K1_t2=0.5007 K2_t1=0.9913 K2_t2=0.9951 dA_t1=10.3077 dP_t1=2.3148 dA_t2=10.2460 dP_t2=2.6681 retest_A=0.9743 retest_C=0.8076 False
+published|float|J_registered selected: None label changes: {'C_phiJ+SHRINK+ADD': {'t2_K1': (False, True)}, 'C_phiJ+SHRINK+MOD': {'t2_K1': (False, True)}}
+    C_phiJ+FLOOR+ADD K1_t1=0.4805 K1_t2=0.5846 K2_t1=0.9671 K2_t2=0.9773 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9607 retest_C=0.8706 False
+    C_phiJ+FLOOR+MOD K1_t1=0.4805 K1_t2=0.5846 K2_t1=0.9929 K2_t2=0.9964 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9695 retest_C=0.8706 False
+    C_phiJ+SHRINK+ADD K1_t1=0.5248 K1_t2=0.4120 K2_t1=0.9288 K2_t2=0.9157 dA_t1=12.7413 dP_t1=2.3148 dA_t2=13.1215 dP_t2=2.6681 retest_A=0.9397 retest_C=0.8295 False
+    C_phiJ+SHRINK+MOD K1_t1=0.5248 K1_t2=0.4120 K2_t1=0.9903 K2_t2=0.9969 dA_t1=9.8668 dP_t1=2.3148 dA_t2=9.8128 dP_t2=2.6681 retest_A=0.9726 retest_C=0.8295 False
+published|float|J_registered_adj selected: None label changes: {'C_phiJ+FLOOR+ADD': {'t1_K2': (False, True), 't2_K1': (False, True)}, 'C_phiJ+FLOOR+MOD': {'t2_K1': (False, True)}, 'C_phiJ+SHRINK+ADD': {'t1_K1': (False, True), 't2_K1': (False, True)}, 'C_phiJ+SHRINK+MOD': {'t1_K1': (False, True), 't2_K1': (False, True)}}
+    C_phiJ+FLOOR+ADD K1_t1=0.0940 K1_t2=0.1872 K2_t1=0.9421 K2_t2=0.9582 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9575 retest_C=0.8521 False
+    C_phiJ+FLOOR+MOD K1_t1=0.0940 K1_t2=0.1872 K2_t1=0.9849 K2_t2=0.9922 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9674 retest_C=0.8521 False
+    C_phiJ+SHRINK+ADD K1_t1=0.1114 K1_t2=0.0164 K2_t1=0.9032 K2_t2=0.9006 dA_t1=12.7104 dP_t1=2.3148 dA_t2=13.0808 dP_t2=2.6681 retest_A=0.9360 retest_C=0.7722 False
+    C_phiJ+SHRINK+MOD K1_t1=0.1114 K1_t2=0.0164 K2_t1=0.9878 K2_t2=0.9925 dA_t1=9.8554 dP_t1=2.3148 dA_t2=9.7991 dP_t2=2.6681 retest_A=0.9710 retest_C=0.7722 False
+published|ties|J_scored selected: None label changes: {}
+    C_phi+FLOOR+ADD K1_t1=0.0716 K1_t2=0.0816 K2_t1=0.9712 K2_t2=0.9750 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9622 retest_C=0.7397 False
+    C_phi+FLOOR+MOD K1_t1=0.0716 K1_t2=0.0816 K2_t1=0.9886 K2_t2=0.9916 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9710 retest_C=0.7397 False
+    C_phi+SHRINK+ADD K1_t1=0.7146 K1_t2=0.7732 K2_t1=0.9504 K2_t2=0.9718 dA_t1=14.1681 dP_t1=2.3148 dA_t2=15.0070 dP_t2=2.6681 retest_A=0.9608 retest_C=0.8822 False
+    C_phi+SHRINK+MOD K1_t1=0.7146 K1_t2=0.7732 K2_t1=0.9884 K2_t2=0.9932 dA_t1=10.3953 dP_t1=2.3148 dA_t2=10.4467 dP_t2=2.6681 retest_A=0.9733 retest_C=0.8822 False
+    C_phiJ+FLOOR+ADD K1_t1=0.4556 K1_t2=0.5297 K2_t1=0.9774 K2_t2=0.9776 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9676 retest_C=0.8675 False
+    C_phiJ+FLOOR+MOD K1_t1=0.4556 K1_t2=0.5297 K2_t1=0.9922 K2_t2=0.9972 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9703 retest_C=0.8675 False
+    C_phiJ+SHRINK+ADD K1_t1=0.5244 K1_t2=0.5007 K2_t1=0.9439 K2_t2=0.9463 dA_t1=13.9318 dP_t1=2.3148 dA_t2=14.2911 dP_t2=2.6681 retest_A=0.9379 retest_C=0.8076 False
+    C_phiJ+SHRINK+MOD K1_t1=0.5244 K1_t2=0.5007 K2_t1=0.9913 K2_t2=0.9951 dA_t1=10.3077 dP_t1=2.3148 dA_t2=10.2460 dP_t2=2.6681 retest_A=0.9743 retest_C=0.8076 False
+published|ties|J_registered selected: None label changes: {'C_phiJ+SHRINK+ADD': {'t2_K1': (False, True)}, 'C_phiJ+SHRINK+MOD': {'t2_K1': (False, True)}}
+    C_phiJ+FLOOR+ADD K1_t1=0.4805 K1_t2=0.5846 K2_t1=0.9671 K2_t2=0.9773 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9607 retest_C=0.8706 False
+    C_phiJ+FLOOR+MOD K1_t1=0.4805 K1_t2=0.5846 K2_t1=0.9929 K2_t2=0.9964 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9695 retest_C=0.8706 False
+    C_phiJ+SHRINK+ADD K1_t1=0.5248 K1_t2=0.4120 K2_t1=0.9288 K2_t2=0.9157 dA_t1=12.7413 dP_t1=2.3148 dA_t2=13.1215 dP_t2=2.6681 retest_A=0.9397 retest_C=0.8295 False
+    C_phiJ+SHRINK+MOD K1_t1=0.5248 K1_t2=0.4120 K2_t1=0.9903 K2_t2=0.9969 dA_t1=9.8668 dP_t1=2.3148 dA_t2=9.8128 dP_t2=2.6681 retest_A=0.9726 retest_C=0.8295 False
+published|ties|J_registered_adj selected: None label changes: {'C_phiJ+FLOOR+ADD': {'t1_K2': (False, True), 't2_K1': (False, True)}, 'C_phiJ+FLOOR+MOD': {'t2_K1': (False, True)}, 'C_phiJ+SHRINK+ADD': {'t1_K1': (False, True), 't2_K1': (False, True)}, 'C_phiJ+SHRINK+MOD': {'t1_K1': (False, True), 't2_K1': (False, True)}}
+    C_phiJ+FLOOR+ADD K1_t1=0.0940 K1_t2=0.1872 K2_t1=0.9421 K2_t2=0.9582 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9575 retest_C=0.8521 False
+    C_phiJ+FLOOR+MOD K1_t1=0.0940 K1_t2=0.1872 K2_t1=0.9849 K2_t2=0.9922 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9674 retest_C=0.8521 False
+    C_phiJ+SHRINK+ADD K1_t1=0.1114 K1_t2=0.0164 K2_t1=0.9032 K2_t2=0.9006 dA_t1=12.7104 dP_t1=2.3148 dA_t2=13.0808 dP_t2=2.6681 retest_A=0.9360 retest_C=0.7722 False
+    C_phiJ+SHRINK+MOD K1_t1=0.1114 K1_t2=0.0164 K2_t1=0.9878 K2_t2=0.9925 dA_t1=9.8554 dP_t1=2.3148 dA_t2=9.7991 dP_t2=2.6681 retest_A=0.9710 retest_C=0.7722 False
+recode|float|J_scored selected: None label changes: {}
+    C_phi+FLOOR+ADD K1_t1=0.0729 K1_t2=0.0815 K2_t1=0.9716 K2_t2=0.9750 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9623 retest_C=0.7357 False
+    C_phi+FLOOR+MOD K1_t1=0.0729 K1_t2=0.0815 K2_t1=0.9886 K2_t2=0.9916 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9710 retest_C=0.7357 False
+    C_phi+SHRINK+ADD K1_t1=0.7183 K1_t2=0.7732 K2_t1=0.9504 K2_t2=0.9718 dA_t1=14.1681 dP_t1=2.3148 dA_t2=15.0070 dP_t2=2.6681 retest_A=0.9608 retest_C=0.8852 False
+    C_phi+SHRINK+MOD K1_t1=0.7183 K1_t2=0.7732 K2_t1=0.9884 K2_t2=0.9932 dA_t1=10.3953 dP_t1=2.3148 dA_t2=10.4467 dP_t2=2.6681 retest_A=0.9733 retest_C=0.8852 False
+    C_phiJ+FLOOR+ADD K1_t1=0.4556 K1_t2=0.5297 K2_t1=0.9774 K2_t2=0.9776 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9676 retest_C=0.8675 False
+    C_phiJ+FLOOR+MOD K1_t1=0.4556 K1_t2=0.5297 K2_t1=0.9922 K2_t2=0.9972 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9703 retest_C=0.8675 False
+    C_phiJ+SHRINK+ADD K1_t1=0.5259 K1_t2=0.5007 K2_t1=0.9439 K2_t2=0.9463 dA_t1=13.9318 dP_t1=2.3148 dA_t2=14.2911 dP_t2=2.6681 retest_A=0.9379 retest_C=0.8127 False
+    C_phiJ+SHRINK+MOD K1_t1=0.5259 K1_t2=0.5007 K2_t1=0.9913 K2_t2=0.9951 dA_t1=10.3077 dP_t1=2.3148 dA_t2=10.2460 dP_t2=2.6681 retest_A=0.9743 retest_C=0.8127 False
+recode|float|J_registered selected: None label changes: {'C_phiJ+SHRINK+ADD': {'t2_K1': (False, True)}, 'C_phiJ+SHRINK+MOD': {'t2_K1': (False, True)}}
+    C_phiJ+FLOOR+ADD K1_t1=0.4854 K1_t2=0.5846 K2_t1=0.9671 K2_t2=0.9773 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9607 retest_C=0.8721 False
+    C_phiJ+FLOOR+MOD K1_t1=0.4854 K1_t2=0.5846 K2_t1=0.9929 K2_t2=0.9964 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9695 retest_C=0.8721 False
+    C_phiJ+SHRINK+ADD K1_t1=0.5270 K1_t2=0.4120 K2_t1=0.9288 K2_t2=0.9157 dA_t1=12.7413 dP_t1=2.3148 dA_t2=13.1215 dP_t2=2.6681 retest_A=0.9397 retest_C=0.8336 False
+    C_phiJ+SHRINK+MOD K1_t1=0.5270 K1_t2=0.4120 K2_t1=0.9903 K2_t2=0.9969 dA_t1=9.8668 dP_t1=2.3148 dA_t2=9.8128 dP_t2=2.6681 retest_A=0.9726 retest_C=0.8336 False
+recode|float|J_registered_adj selected: None label changes: {'C_phiJ+FLOOR+ADD': {'t1_K2': (False, True), 't2_K1': (False, True)}, 'C_phiJ+FLOOR+MOD': {'t2_K1': (False, True)}, 'C_phiJ+SHRINK+ADD': {'t1_K1': (False, True), 't2_K1': (False, True)}, 'C_phiJ+SHRINK+MOD': {'t1_K1': (False, True), 't2_K1': (False, True)}}
+    C_phiJ+FLOOR+ADD K1_t1=0.0871 K1_t2=0.1872 K2_t1=0.9425 K2_t2=0.9582 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9581 retest_C=0.8491 False
+    C_phiJ+FLOOR+MOD K1_t1=0.0871 K1_t2=0.1872 K2_t1=0.9849 K2_t2=0.9922 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9674 retest_C=0.8491 False
+    C_phiJ+SHRINK+ADD K1_t1=0.1121 K1_t2=0.0164 K2_t1=0.9034 K2_t2=0.9006 dA_t1=12.7104 dP_t1=2.3148 dA_t2=13.0808 dP_t2=2.6681 retest_A=0.9362 retest_C=0.7722 False
+    C_phiJ+SHRINK+MOD K1_t1=0.1121 K1_t2=0.0164 K2_t1=0.9878 K2_t2=0.9925 dA_t1=9.8554 dP_t1=2.3148 dA_t2=9.7991 dP_t2=2.6681 retest_A=0.9710 retest_C=0.7722 False
+recode|ties|J_scored selected: None label changes: {}
+    C_phi+FLOOR+ADD K1_t1=0.0716 K1_t2=0.0816 K2_t1=0.9716 K2_t2=0.9750 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9628 retest_C=0.7397 False
+    C_phi+FLOOR+MOD K1_t1=0.0716 K1_t2=0.0816 K2_t1=0.9886 K2_t2=0.9916 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9710 retest_C=0.7397 False
+    C_phi+SHRINK+ADD K1_t1=0.7183 K1_t2=0.7732 K2_t1=0.9504 K2_t2=0.9718 dA_t1=14.1681 dP_t1=2.3148 dA_t2=15.0070 dP_t2=2.6681 retest_A=0.9608 retest_C=0.8852 False
+    C_phi+SHRINK+MOD K1_t1=0.7183 K1_t2=0.7732 K2_t1=0.9884 K2_t2=0.9932 dA_t1=10.3953 dP_t1=2.3148 dA_t2=10.4467 dP_t2=2.6681 retest_A=0.9733 retest_C=0.8852 False
+    C_phiJ+FLOOR+ADD K1_t1=0.4556 K1_t2=0.5297 K2_t1=0.9774 K2_t2=0.9776 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9676 retest_C=0.8675 False
+    C_phiJ+FLOOR+MOD K1_t1=0.4556 K1_t2=0.5297 K2_t1=0.9922 K2_t2=0.9972 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9703 retest_C=0.8675 False
+    C_phiJ+SHRINK+ADD K1_t1=0.5259 K1_t2=0.5007 K2_t1=0.9439 K2_t2=0.9463 dA_t1=13.9318 dP_t1=2.3148 dA_t2=14.2911 dP_t2=2.6681 retest_A=0.9379 retest_C=0.8127 False
+    C_phiJ+SHRINK+MOD K1_t1=0.5259 K1_t2=0.5007 K2_t1=0.9913 K2_t2=0.9951 dA_t1=10.3077 dP_t1=2.3148 dA_t2=10.2460 dP_t2=2.6681 retest_A=0.9743 retest_C=0.8127 False
+recode|ties|J_registered selected: None label changes: {'C_phiJ+SHRINK+ADD': {'t2_K1': (False, True)}, 'C_phiJ+SHRINK+MOD': {'t2_K1': (False, True)}}
+    C_phiJ+FLOOR+ADD K1_t1=0.4854 K1_t2=0.5846 K2_t1=0.9671 K2_t2=0.9773 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9607 retest_C=0.8721 False
+    C_phiJ+FLOOR+MOD K1_t1=0.4854 K1_t2=0.5846 K2_t1=0.9929 K2_t2=0.9964 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9695 retest_C=0.8721 False
+    C_phiJ+SHRINK+ADD K1_t1=0.5270 K1_t2=0.4120 K2_t1=0.9288 K2_t2=0.9157 dA_t1=12.7413 dP_t1=2.3148 dA_t2=13.1215 dP_t2=2.6681 retest_A=0.9397 retest_C=0.8336 False
+    C_phiJ+SHRINK+MOD K1_t1=0.5270 K1_t2=0.4120 K2_t1=0.9903 K2_t2=0.9969 dA_t1=9.8668 dP_t1=2.3148 dA_t2=9.8128 dP_t2=2.6681 retest_A=0.9726 retest_C=0.8336 False
+recode|ties|J_registered_adj selected: None label changes: {'C_phiJ+FLOOR+ADD': {'t1_K2': (False, True), 't2_K1': (False, True)}, 'C_phiJ+FLOOR+MOD': {'t2_K1': (False, True)}, 'C_phiJ+SHRINK+ADD': {'t1_K1': (False, True), 't2_K1': (False, True)}, 'C_phiJ+SHRINK+MOD': {'t1_K1': (False, True), 't2_K1': (False, True)}}
+    C_phiJ+FLOOR+ADD K1_t1=0.0871 K1_t2=0.1872 K2_t1=0.9425 K2_t2=0.9582 dA_t1=2.3148 dP_t1=2.3148 dA_t2=2.6681 dP_t2=2.6681 retest_A=0.9581 retest_C=0.8491 False
+    C_phiJ+FLOOR+MOD K1_t1=0.0871 K1_t2=0.1872 K2_t1=0.9849 K2_t2=0.9922 dA_t1=1.1574 dP_t1=2.3148 dA_t2=1.3341 dP_t2=2.6681 retest_A=0.9674 retest_C=0.8491 False
+    C_phiJ+SHRINK+ADD K1_t1=0.1121 K1_t2=0.0164 K2_t1=0.9034 K2_t2=0.9006 dA_t1=12.7104 dP_t1=2.3148 dA_t2=13.0808 dP_t2=2.6681 retest_A=0.9362 retest_C=0.7722 False
+    C_phiJ+SHRINK+MOD K1_t1=0.1121 K1_t2=0.0164 K2_t1=0.9878 K2_t2=0.9925 dA_t1=9.8554 dP_t1=2.3148 dA_t2=9.7991 dP_t2=2.6681 retest_A=0.9710 retest_C=0.7722 False

@@ -1,0 +1,6 @@
+t1 v0.20: rows 36; rows with U+2018/2019 anywhere 5; responses newly naming "Paula's Choice" after re-code: 1 [('gpt-4o', 'q3')]
+t1 v0.21: rows 36; rows with U+2018/2019 anywhere 5; responses newly naming "L'Oréal Paris" after re-code: 0 []
+t2 v0.20: rows 36; rows with U+2018/2019 anywhere 7; responses newly naming "Paula's Choice" after re-code: 0 []
+t2 v0.21: rows 36; rows with U+2018/2019 anywhere 5; responses newly naming "L'Oréal Paris" after re-code: 0 []
+t3 v0.20: rows 36; rows with U+2018/2019 anywhere 5; responses newly naming "Paula's Choice" after re-code: 1 [('gpt-4o-mini', 'q6')]
+t3 v0.21: rows 36; rows with U+2018/2019 anywhere 5; responses newly naming "L'Oréal Paris" after re-code: 1 [('gpt-4o', 'q1')]
