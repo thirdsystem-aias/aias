@@ -312,10 +312,10 @@ class TestR4Outputs(Base):
     def test_brand_table_is_readable_by_v113(self):
         import importlib.util
         import subprocess
-        r = subprocess.run(["git", "-C", str(ROOT), "show", "v1.13:osf/methodology/v1_13/scripts/score_v1_13.py"],
+        r = subprocess.run(["git", "-C", str(ROOT), "show", "v1.13-prereg-r1:osf/methodology/v1_13/scripts/score_v1_13.py"],
                            capture_output=True, text=True)
         if r.returncode != 0:
-            self.skipTest("tag v1.13 not available")
+            self.skipTest("tag v1.13-prereg-r1 not available")
         f = self.tmp / "score_v1_13_ref.py"
         f.write_text(r.stdout)
         spec = importlib.util.spec_from_file_location("score_v1_13_ref", f)
