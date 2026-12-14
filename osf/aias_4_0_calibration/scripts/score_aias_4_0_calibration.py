@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """score_aias_4_0_calibration.py
 
-AIAS(TM) 4.0 calibration pre-registration (r3): the single scorer. Standard library only. No model call, no network call,
+AIAS(TM) 4.0 calibration pre-registration (r4): the single scorer. Standard library only. No model call, no network call,
 no random draw (no permutation, no bootstrap, so no seed). Every threshold, pin and sentence is read from
 config_aias_4_0_calibration.py.
 
@@ -270,7 +270,9 @@ def read_stage1(path):
 
 def verify_stage1_doc(doc, tag, scorer_sha, units_sha=None):
     """B2: the Stage 1 document names the tag it ran under and the scorer it ran with (both compared with v1.34's lock). A v1.34
-    NOT RUN record carries neither and is not checked. Any other document must record the table's SHA-256 (`units_sha256`,
+    NOT RUN record carries neither and is not checked. v1.34's UNDETERMINED record of a Stage 1 refusal or a lock slip (`status`
+    REFUSED or LOCK SLIP, v1.34 section 10) is checked for the tag and the scorer and has no per-unit table: it must record no
+    `units_sha256`, and a table beside it refuses. Any other document must record the table's SHA-256 (`units_sha256`,
     decision D4) and it must equal the table's; a document without the key, or a missing table, refuses. Returns the record of
     what was checked; raises Refused on a mismatch."""
     rec = {"checked": False}
@@ -282,6 +284,10 @@ def verify_stage1_doc(doc, tag, scorer_sha, units_sha=None):
         raise Refused("Stage 1 score_v1_34_sha256 differs from v1.34's lock manifest")
     rec = {"checked": True, "prereg_tag": doc.get("prereg_tag"), "score_v1_34_sha256": doc.get("score_v1_34_sha256"),
            "units_sha256_recorded": doc.get("units_sha256")}
+    if doc.get("GR") == "UNDETERMINED" and doc.get("status") in CFG.V134_NO_TABLE_STATUSES:
+        if doc.get("units_sha256") is not None or units_sha is not None:
+            raise Refused("a v1.34 REFUSED or LOCK SLIP record has no per-unit table, but one is recorded or present")
+        return dict(rec, status=doc["status"], table="none (v1.34 section 10)")
     if doc.get("units_sha256") is None:
         raise Refused("Stage 1 does not record units_sha256")
     if units_sha is None:

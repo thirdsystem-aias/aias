@@ -517,6 +517,29 @@ class R3Mechanics(unittest.TestCase):
             S.verify_stage1_doc(good, "t", "abc", None)
         self.assertFalse(S.verify_stage1_doc({"GR": "NOT RUN"}, "t", "abc")["checked"])
 
+    def test_v134_refused_and_lock_slip_records(self):                 # v1.34 section 10: no table, tag and scorer checked
+        for status in CFG.V134_NO_TABLE_STATUSES:
+            doc = {"phase": "v1.34", "stage": 1, "status": status, "GR": "UNDETERMINED", "prereg_tag": "t",
+                   "score_v1_34_sha256": "abc", "reason_text": "x"}
+            rec = S.verify_stage1_doc(doc, "t", "abc", None)
+            self.assertTrue(rec["checked"])
+            self.assertEqual(rec["status"], status)
+            for bad in (dict(doc, prereg_tag="x"), dict(doc, score_v1_34_sha256="zzz")):
+                with self.assertRaises(S.Refused):
+                    S.verify_stage1_doc(bad, "t", "abc", None)
+            with self.assertRaises(S.Refused):                           # a table beside the record
+                S.verify_stage1_doc(doc, "t", "abc", "r")
+            with self.assertRaises(S.Refused):                           # a recorded units_sha256
+                S.verify_stage1_doc(dict(doc, units_sha256="r"), "t", "abc", "r")
+        with self.assertRaises(S.Refused):                               # a scored UNDETERMINED still needs its table
+            S.verify_stage1_doc({"GR": "UNDETERMINED", "status": "RUN", "prereg_tag": "t", "score_v1_34_sha256": "abc"},
+                                "t", "abc", None)
+        d = Path(tempfile.mkdtemp())
+        (d / "u.json").write_text(json.dumps({"GR": "UNDETERMINED", "status": "LOCK SLIP", "prereg_tag": "t",
+                                              "score_v1_34_sha256": "abc"}), encoding="utf-8")
+        res = S.run(ROOT, d / "u.json", d / "none.csv", d / "o")
+        self.assertEqual((res["row"]["row"], res["row"]["released"]), ("UNDETERMINED", False))
+
     def test_run_from_ref_logs_ref_blob_and_sha(self):                  # B2 (git mechanics on real v1.34 r3 commits)
         d = Path(tempfile.mkdtemp())
         tmp, prov = S.fetch_from_ref(ROOT, "4f5d5a16", "3b1b4cdb", stage1_path="osf/methodology/v1_34/none.json",
@@ -589,8 +612,8 @@ class R3Mechanics(unittest.TestCase):
 
     def test_upload_set_leaves_out_earlier_revisions(self):             # N11
         listed = LM.files()
-        self.assertFalse(any(p.endswith(("_r0.md", "_r1.md", "_r2.md")) for p in listed))
-        self.assertTrue(any(p.endswith("_r3.md") for p in listed))
+        self.assertFalse(any(p.endswith(("_r0.md", "_r1.md", "_r2.md", "_r3.md")) for p in listed))
+        self.assertTrue(any(p.endswith("_r4.md") for p in listed))
 
 if __name__ == "__main__":
     unittest.main()
