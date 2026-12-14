@@ -6,49 +6,49 @@ Reason: a final check of r4 found five blocking items, six items to fix and sixt
 
 ## Proposed default, waiting for the pre-registrant's go
 
-- **B3. A refusal of this plan's own scorer after v1.34 reads PASS.** `prereg/PRE_REGISTRATION_aias_4_0_calibration_r5.md:202` (new paragraph in §4.1), `scripts/score_aias_4_0_calibration.py:817` (every refusal is appended to `refusals_aias_4_0_calibration.log`). If another consequence is preferred, only the last sentences of the paragraph change.
+- **B3. A refusal of this plan's own scorer after v1.34 reads PASS.** `prereg/PRE_REGISTRATION_aias_4_0_calibration_r5.md:202` (new paragraph in §4.1), `scripts/score_aias_4_0_calibration.py:820` (every refusal is appended to `refusals_aias_4_0_calibration.log`). If another consequence is preferred, only the last sentences of the paragraph change.
 - **B4. The sentence for a test that was not scored, and the status and cause in the row record.** Text `:217` and `:218` (§4.3), `scripts/config_aias_4_0_calibration.py:109` and `:113` (`CLOSED_NOT_SCORED`, `V134_STATUS_CAUSE`), `scripts/score_aias_4_0_calibration.py:452` and `:473` (`route`, `v134_status` in the row record). The wording needs the pre-registrant's go.
 
 The manifest tool refuses to write while either mark is in the text.
 
 ## Blocking
 
-1. **B1.** Text `:421` and `:422` (§11): the Denon correction reads word for word as the v0.19 Declaration, including its clause on the one affiliated brand in the headphones registry; the Tesla and Hyundai handling carries "non-competitive" and "two automotive supply relationships beyond the v0.22 record"; the v0.19 source is Entry 1 of the deviations section of the v0.19 paper (§5). `anchor/DEVIATIONS.md:10`: the carry-forward names the same sources.
-2. **B2.** `scripts/config_aias_4_0_calibration.py:58` to `:69` (`V134_LOCK_COMMIT`, `V134_PREREG_PATH`, `T6_LOCK_TAG`, `T6_PREREG_PATH`, lock-day `FROZEN_INPUTS`), `scripts/score_aias_4_0_calibration.py:807` (`check_v134_tag`), `scripts/lock_manifest_aias_4_0_calibration.py:130` (`lock_day_problems`). Text `:465` and `:469` (the two pin rows), `:399` (slot (b)), `:455` (new §12 item 9).
-3. **B5.** `scripts/score_aias_4_0_calibration.py:584` (`manifest_at`), `:610` (`lock_check` with `ok`), `:602` (`mq_blind`), `:573` (`concurrent_hits`), `:674` to `:677` (the run halts when MQ_Lock fails), `:820` (`main` always makes the release checks; the `--release` switch is removed). Text `:257`, `:262` and `:263` (the three rows) and `:270` (the sentence under the table).
+1. **B1.** Text `:422` and `:423` (§11): the Denon correction reads word for word as the v0.19 Declaration, including its clause on the one affiliated brand in the headphones registry; the Tesla and Hyundai handling carries "non-competitive" and "two automotive supply relationships beyond the v0.22 record"; the v0.19 source is Entry 1 of the deviations section of the v0.19 paper (§5). `anchor/DEVIATIONS.md:10`: the carry-forward names the same sources.
+2. **B2.** `scripts/config_aias_4_0_calibration.py:58` to `:69` (`V134_LOCK_COMMIT`, `V134_PREREG_PATH`, `T6_LOCK_TAG`, `T6_PREREG_PATH`, lock-day `FROZEN_INPUTS`), `scripts/score_aias_4_0_calibration.py:810` (`check_v134_tag`), `scripts/lock_manifest_aias_4_0_calibration.py:130` (`lock_day_problems`). Text `:466` and `:470` (the two pin rows), `:400` (slot (b)), `:456` (new §12 item 9).
+3. **B5.** `scripts/score_aias_4_0_calibration.py:584` (`manifest_at`), `:610` (`lock_check` with `ok`), `:602` (`mq_blind`), `:573` (`concurrent_hits`), `:674` to `:677` (the run halts when MQ_Lock fails), `:823` (`main` always makes the release checks; the `--release` switch is removed). Text `:258`, `:263` and `:264` (the three rows) and `:271` (the sentence under the table).
 
 ## Should fix
 
-4. **S1.** Text `:68`, `:70` and `:72` (§1.3 follows t₆ r5), `:487` (O4 closed).
-5. **S2.** `scripts/score_aias_4_0_calibration.py:744` (`fetch_from_ref`: each Stage 1 file committed exactly once after v1.34's tag; the two commits and the commit time are logged). Text `:242` and `:258`.
-6. **S3.** `scripts/config_aias_4_0_calibration.py:121` (`CANDIDATE_SENTENCE_TWO`). Text `:175`.
+4. **S1.** Text `:68`, `:70` and `:72` (§1.3 follows t₆ r5), `:488` (O4 closed).
+5. **S2.** `scripts/score_aias_4_0_calibration.py:747` (`fetch_from_ref`: each Stage 1 file committed exactly once after v1.34's tag; the two commits and the commit time are logged). Text `:243` and `:259`.
+6. **S3.** `scripts/config_aias_4_0_calibration.py:126` (`CANDIDATE_SENTENCE_TWO`). Text `:175`.
 7. **S4.** `scripts/score_aias_4_0_calibration.py:392`: `min_abs_rho_A_P` is written under `composite`.
-8. **S5.** Internal process names removed from text `:88`, `:396`, `:397`, `:487` and `:494` and from `anchor/pablo_decision_aias_4_0_calibration.json:106` and `:113`; the test comment at `scripts/tests/test_aias_4_0_calibration.py:463`. `scripts/lock_manifest_aias_4_0_calibration.py:90` (`upload_problems` flags an earlier revision and an internal process name). Text `:266` (MQ_Wording) and `:471` (the upload folder is a staging copy of the manifest's files and the anchor, without r0 to r4).
+8. **S5.** Internal process names removed from text `:88`, `:397`, `:398`, `:488` and `:495` and from `anchor/pablo_decision_aias_4_0_calibration.json:106` and `:113`; the test comment at `scripts/tests/test_aias_4_0_calibration.py:463`. `scripts/lock_manifest_aias_4_0_calibration.py:90` (`upload_problems` flags an earlier revision and an internal process name). Text `:267` (MQ_Wording) and `:472` (the upload folder is a staging copy of the manifest's files and the anchor, without r0 to r4).
 9. **S6.** `scripts/config_aias_4_0_calibration.py:114` (`W10_SENTENCE`), `scripts/score_aias_4_0_calibration.py:730` (the first row's record carries the labels and the sentence). Text `:221`.
 
 ## Nits
 
-10. **N1.** Text `:308`: MOD4's SD reads 8.2.
+10. **N1.** Text `:309`: MOD4's SD reads 8.2.
 11. **N2.** Stale markers: text `:8` (the revisions are in order and "for any revision"), `scripts/config_aias_4_0_calibration.py:3`, `anchor/DEVIATIONS.md:12`, `anchor/pablo_decision_aias_4_0_calibration.json:124`.
 12. **N3.** Text `:97`: the orientation check is named (PG1).
-13. **N4.** Text `:468`: pins row for v1.34's Stage 0 rehearsal JSON.
-14. **N5.** `scripts/config_aias_4_0_calibration.py:124` (`EXCLUDE_D_S` moved from the scorer).
-15. **N6.** `scripts/tests/test_aias_4_0_calibration.py:765`: the config's bands and floors equal v1.13's.
-16. **N7.** `scripts/tests/test_aias_4_0_calibration.py:761`: a table beside a NOT RUN record refuses.
-17. **N8.** Text `:502`: §15 lists what r5 read.
+13. **N4.** Text `:469`: pins row for v1.34's Stage 0 rehearsal JSON.
+14. **N5.** `scripts/config_aias_4_0_calibration.py:129` (`EXCLUDE_D_S` moved from the scorer).
+15. **N6.** `scripts/tests/test_aias_4_0_calibration.py:779`: the config's bands and floors equal v1.13's.
+16. **N7.** `scripts/tests/test_aias_4_0_calibration.py:775`: a table beside a NOT RUN record refuses.
+17. **N8.** Text `:503`: §15 lists what r5 read.
 18. **N9.** Text `:88`: the keys read.
-19. **N10.** Text `:88` and `:258`; `scripts/score_aias_4_0_calibration.py:293` to `:297` (a RUN record whose `lock_reading` is not "in time" refuses); test at `scripts/tests/test_aias_4_0_calibration.py:769`.
-20. **N12.** Text `:429`: the financial-interests paragraph follows v1.34 r5, with a lock-day verification mark.
-21. **N15.** `scripts/tests/test_aias_4_0_calibration.py:776` (K1_4 false branches) and `:788` (K3_4 at the margin).
-22. **N16.** Text `:276`: a clause says the seen script's docstring cites r0's numbering and is left as it was.
+19. **N10.** Text `:88` and `:259`; `scripts/score_aias_4_0_calibration.py:293` to `:297` (a RUN record whose `lock_reading` is not "in time" refuses); test at `scripts/tests/test_aias_4_0_calibration.py:783`.
+20. **N12.** Text `:430`: the financial-interests paragraph follows v1.34 r5, with a lock-day verification mark.
+21. **N15.** `scripts/tests/test_aias_4_0_calibration.py:790` (K1_4 false branches) and `:802` (K3_4 at the margin).
+22. **N16.** Text `:277`: a clause says the seen script's docstring cites r0's numbering and is left as it was.
 
-## Open item added
+## Continuity sentences
 
-23. **N11.** Text `:486` (O9): whether the first-row release carries AIAS 3.0's headline, class and bridge sentences is left to the pre-registrant before the lock. r5 does not decide it.
+23. **N11.** Applied as a rule, to conform to the locked parent text (C4, "Continuity"). Text `:222` (new bullet in §4.3 quoting AIAS 3.0's class, W11 headline and W2 bridge sentence verbatim) and `:487` (O9 closed, with the rule). `scripts/config_aias_4_0_calibration.py:118` to `:120` (`W11_CLASS`, `W11_HEADLINE`, `W2_BRIDGE_SENTENCE`), `scripts/score_aias_4_0_calibration.py:731` to `:733` (the first row's release record carries the three), `scripts/tests/test_aias_4_0_calibration.py:684` (the record equals AIAS 3.0's published values at `aias-3-0-data-locked` and both sentences are in the text; no other row carries them). The locked AIAS 4.0 text names the two sentences by their AIAS 3.0 rules and does not quote them, so the source of the wording is AIAS 3.0's §6.2 and §6.3 and its data-locked values file.
 
 ## Version bump
 
-24. `prereg/PRE_REGISTRATION_aias_4_0_calibration_r5.md` is new beside r4, which is kept. Text `:5`, `:10`, `:53`, `:447` (header, status row, lock-file list) and `:448` and `:449` (71 tests become 85, the dry run is unchanged). `scripts/config_aias_4_0_calibration.py:128` (r4 joins `UPLOAD_EXCLUDE`), `scripts/tests/test_aias_4_0_calibration.py:613` (the upload-set test expects r5), `scripts/score_aias_4_0_calibration.py:4` (docstring), `anchor/DEVIATIONS.md:3`, `:11`, `:13` (Entry 0 says r5, the upload set is r0 to r4, and a bullet lists the two proposed defaults). Text `:518` is the change-log entry.
+24. `prereg/PRE_REGISTRATION_aias_4_0_calibration_r5.md` is new beside r4, which is kept. Text `:5`, `:10`, `:53`, `:448` (header, status row, lock-file list) and `:449` and `:450` (71 tests become 86, the dry run is unchanged). `scripts/config_aias_4_0_calibration.py:133` (r4 joins `UPLOAD_EXCLUDE`), `scripts/tests/test_aias_4_0_calibration.py:613` (the upload-set test expects r5), `scripts/score_aias_4_0_calibration.py:4` (docstring), `anchor/DEVIATIONS.md:3`, `:11`, `:13` (Entry 0 says r5, the upload set is r0 to r4, and a bullet lists the two proposed defaults). Text `:519` is the change-log entry.
 
 ## Left out
 
@@ -57,4 +57,4 @@ The manifest tool refuses to write while either mark is in the text.
 
 ## Not changed
 
-No bar, band, floor or rule of an outcome row changed. The dry-run record (`prereg/dry_run/dryrun_aias_4_0_calibration.json`) and the seen-checks output are byte-identical on rerun, and every value of §7.2 reproduces. The first row's release record gains `labels` and `w10_sentence`, and a row record for v1.34's REFUSED or LOCK SLIP record gains `v134_status` and `cause`; no committed record contains either.
+No bar, band, floor or rule of an outcome row changed. The dry-run record (`prereg/dry_run/dryrun_aias_4_0_calibration.json`) and the seen-checks output are byte-identical on rerun, and every value of §7.2 reproduces. The first row's release record gains `labels`, `w10_sentence`, `w11_class`, `w11_headline` and `w2_bridge_sentence`, and a row record for v1.34's REFUSED or LOCK SLIP record gains `v134_status` and `cause`; no committed record contains either.

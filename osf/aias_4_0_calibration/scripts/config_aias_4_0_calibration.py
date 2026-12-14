@@ -113,6 +113,11 @@ HEADLINES = {
 V134_STATUS_CAUSE = {"REFUSED": "a Stage 1 refusal", "LOCK SLIP": "a lock slip"}
 W10_SENTENCE = ("Grounding's first gate was MARGINAL and was completed on a redesigned score, tested once on a later wave, by a "
                 "rule fixed in advance.")
+# C4 (continuity) of the locked AIAS 4.0 text: AIAS 3.0's class, headline (its W11) and bridge sentence (its W2), verbatim as 3.0 publishes
+# them (aias-3-0-prereg-r1 section 6.2 and 6.3; aias-3-0-data-locked, osf/aias_3_0/outputs/aias_3_0_values.json: CLASS, HEADLINE, CAL_BRIDGE_SENTENCE)
+W11_CLASS = "A"
+W11_HEADLINE = ("On the newest models, AI Availability is measured on three separable components — Presence, Consistency and Coverage — reported side by side, from one week of answers.")
+W2_BRIDGE_SENTENCE = ("AIAS 3.0 publishes its scores on the newest-models panel. On it, Presence keeps the brand order of AIAS 2.0's panel (ρ = 0.828, n = 112; 0.827 with the apostrophe correction), and Consistency keeps it only partly (ρ = 0.310, n = 73; 0.304 corrected); Consistency levels are not comparable with AIAS 2.0's published values, because the scale's maximum depends on the number of models.")
 NO_COMPOSITE_SENTENCE = ("No combination of the four scores both adds information to Presence and keeps each part separate, "
                          "so AIAS 4.0 reports four scores side by side.")
 CANDIDATE_SENTENCE = ("One combined score ({cand}) passed the calibration's constraints on the release profile (three t\u2084-week "

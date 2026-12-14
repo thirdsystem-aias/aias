@@ -678,6 +678,20 @@ class R5Review(unittest.TestCase):
         self.assertIn("reduced panel", res["record"]["labels"])
         res2 = S.run(ROOT, *W.build(ROOT, "fail", d / "w2"), d / "o2")
         self.assertNotIn("w10_sentence", res2["record"])
+        for k in ("w11_class", "w11_headline", "w2_bridge_sentence"):             # N11 / C4
+            self.assertNotIn(k, res2["record"])
+
+    def test_first_row_carries_aias_3_0_w11_and_w2_verbatim(self):         # N11, C4 of the locked AIAS 4.0 text
+        d = Path(tempfile.mkdtemp())
+        res = S.run(ROOT, *W.build(ROOT, "pass", d / "w"), d / "o")
+        rec = res["record"]
+        v = json.loads(S.git_show(ROOT, CFG.PROFILE_REF, "osf/aias_3_0/outputs/aias_3_0_values.json"))["values"]
+        self.assertEqual(rec["w11_class"], v["CLASS"])
+        self.assertEqual(rec["w11_headline"], v["HEADLINE"])
+        self.assertEqual(rec["w2_bridge_sentence"], v["CAL_BRIDGE_SENTENCE"])
+        text = (ROOT / CFG.PREREG_DIR / "PRE_REGISTRATION_aias_4_0_calibration_r5.md").read_text(encoding="utf-8")
+        self.assertIn("W11", text)                                   # the headline holds em dashes, so the text cites it
+        self.assertIn(CFG.W2_BRIDGE_SENTENCE, text)
 
     def test_blind_and_concurrent_readings(self):
         self.assertTrue(S.mq_blind("2027-01-20T10:00:00-06:00", "2027-02-12T06:00:05Z"))
