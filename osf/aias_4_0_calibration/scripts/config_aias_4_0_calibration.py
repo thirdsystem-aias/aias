@@ -1,6 +1,6 @@
 """config_aias_4_0_calibration.py
 
-AIAS(TM) 4.0 calibration pre-registration (r1): every threshold, pin, file name and label of the text in one place.
+AIAS(TM) 4.0 calibration pre-registration: every threshold, pin, file name and label of the text in one place.
 No logic here. Edited only by a new revision of the pre-registration.
 """
 PREREG_TAG = "aias-4-0-calibration-prereg-r1"
@@ -41,8 +41,8 @@ PINNED_BLOBS = {
     "v1.13 scorer": V113_BLOB,
     "v1.13 brand_domains": DOMAINS_BLOB,
 }
-# (ref, path) read from git and hashed into the manifest header
-FROZEN_INPUTS = (
+# (ref, path) read from git and hashed into the manifest header (the lock-day inputs of v1.34 and t6 are added below)
+FROZEN_INPUTS_BASE = (
     (PROFILE_REF, PROFILE_PATH),
     (V112_REF, V112_PATH),
     (STAGE0_REF, STAGE0_PATH),
@@ -55,8 +55,18 @@ V134_UNIT_FILE = "osf/methodology/v1_34/stage1/stage1_units_v1_34.csv"
 V134_UNIT_COLUMNS = ("substrate", "unit", "G_star_cite", "c_b", "o_b", "rated",
                      "P_S0", "P_S1", "Cstar_S0", "Cstar_S1")
 V134_PREREG_TAG = "v1.34-prereg-rN"        # VERIFY AT LOCK: N = the revision that locks (also required on the command line)
+V134_LOCK_COMMIT = None                     # VERIFY AT LOCK: the commit that V134_PREREG_TAG names, set in this plan's locking commit
 V134_LOCK_MANIFEST = "osf/methodology/v1_34/prereg/LOCK_MANIFEST_v1_34.sha256"
 V134_SCORER_PATH = "osf/methodology/v1_34/scripts/score_v1_34.py"
+V134_PREREG_PATH = "osf/methodology/v1_34/prereg/PRE_REGISTRATION_v1_34.md"
+V134_CONFIG_PATH = "osf/methodology/v1_34/scripts/config_v1_34.py"
+T6_LOCK_TAG = None                          # VERIFY AT LOCK: t6's lock tag (v0.47-prereg-rN, the number provisional)
+T6_PREREG_PATH = "osf/v47/prereg/PRE_REGISTRATION_v0_47.md"   # VERIFY AT LOCK against t6's locked text
+# frozen inputs added on the lock day (lock order t6, v1.34, this plan): v1.34's locked text, config, scorer and lock manifest at
+# its lock commit, and t6's locked text at its lock tag (section 12, pins)
+FROZEN_INPUTS = FROZEN_INPUTS_BASE + (
+    tuple((V134_LOCK_COMMIT, path) for path in (V134_PREREG_PATH, V134_CONFIG_PATH, V134_SCORER_PATH, V134_LOCK_MANIFEST))
+    if V134_LOCK_COMMIT else ()) + (((T6_LOCK_TAG, T6_PREREG_PATH),) if T6_LOCK_TAG else ())
 V134_LABELS = ("model changed", "one provider", "reduced panel", "P6 arm", "Stage 0 late")
 V134_STAGE1_RHO_DP = 4                     # v1.34 writes rho_w rounded to 4 decimals in its JSON
 STAGE1_RHO_TOL = 5.0e-5 + 1e-12            # so PG2 compares a recomputed rho_w to the JSON within the rounding
@@ -96,17 +106,28 @@ HEADLINES = {
     "CLOSED": ("Grounding was tested once on a third wave of answers and didn't pass. It is closed as a separate part and "
                "reported beside Presence. AIAS 3.0 stays the current version."),
     "NOT_RUN": "Grounding was not tested. AIAS 3.0 stays the current version.",
+    "CLOSED_NOT_SCORED": ("Grounding's one-time test on a third wave of answers was not scored ({cause}, recorded by v1.34), so it "
+                          "reads UNDETERMINED. It is closed as a separate part and reported beside Presence. AIAS 3.0 stays the "
+                          "current version."),
 }
+V134_STATUS_CAUSE = {"REFUSED": "a Stage 1 refusal", "LOCK SLIP": "a lock slip"}
+W10_SENTENCE = ("Grounding's first gate was MARGINAL and was completed on a redesigned score, tested once on a later wave, by a "
+                "rule fixed in advance.")
 NO_COMPOSITE_SENTENCE = ("No combination of the four scores both adds information to Presence and keeps each part separate, "
                          "so AIAS 4.0 reports four scores side by side.")
 CANDIDATE_SENTENCE = ("One combined score ({cand}) passed the calibration's constraints on the release profile (three t\u2084-week "
                       "scores and Grounding from t\u2086); it is reported as a candidate and is not adopted until a wave that "
                       "re-measures every part confirms it.")
+CANDIDATE_SENTENCE_TWO = ("Two combined scores ({cand}) passed the calibration's constraints on the release profile (three "
+                          "t\u2084-week scores and Grounding from t\u2086); they are reported as candidates and are not adopted "
+                          "until a wave that re-measures every part confirms them.")
+EXCLUDE_D_S = ("denon", "chevrolet", "bmw", "bentley", "jackdaniels", "eucerin")   # declared relationships, section 11
 
 PCC_PART_NAMES = {"PCC1_P": "Presence", "PCC2_C_star": "Consistency", "PCC3_Cov_star": "Coverage"}
 # earlier revisions of the pre-registration: kept in git history, left out of the upload set (N11)
 UPLOAD_EXCLUDE = ("PRE_REGISTRATION_aias_4_0_calibration_r0.md", "PRE_REGISTRATION_aias_4_0_calibration_r1.md",
-                       "PRE_REGISTRATION_aias_4_0_calibration_r2.md", "PRE_REGISTRATION_aias_4_0_calibration_r3.md")
+                       "PRE_REGISTRATION_aias_4_0_calibration_r2.md", "PRE_REGISTRATION_aias_4_0_calibration_r3.md",
+                       "PRE_REGISTRATION_aias_4_0_calibration_r4.md")
 
 
 # D1 (decided 2026-12-12, 16:42 CT): the fixed caveat printed beside every ADD4 figure. The slot is filled at run time from the

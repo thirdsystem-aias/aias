@@ -103,14 +103,14 @@
     {
       "date": "2026-12-12",
       "time": "16:42 CT",
-      "decision": "Decision D3. O1's run-time checks and O3 are post-lock steps and no longer count as open items at the lock. O4 is handed over to t6's r4 through its own lane.",
+      "decision": "Decision D3. O1's run-time checks and O3 are post-lock steps and no longer count as open items at the lock. O4 is handed over to t6, whose r5 section 1.1 now lists this plan.",
       "rule": "pre-registration sections 12, 14",
       "recorded": "pre-registrant's decision of 2026-12-12, 16:42 CT (approval of the four calibration defaults)"
     },
     {
       "date": "2026-12-12",
       "time": "16:42 CT",
-      "decision": "Decision D4. v1.34's lane adds units_sha256 to its Stage 1 JSON and writes the table first. The scorer always requires it and refuses a document without it or with a different hash. The switch REQUIRE_UNITS_SHA is removed.",
+      "decision": "Decision D4. v1.34 adds units_sha256 to its Stage 1 JSON and writes the table first. The scorer always requires it and refuses a document without it or with a different hash. The switch REQUIRE_UNITS_SHA is removed.",
       "rule": "pre-registration sections 2.1, 2.2, 6.2",
       "recorded": "pre-registrant's decision of 2026-12-12, 16:42 CT (approval of the four calibration defaults)"
     }
@@ -121,5 +121,5 @@
     "MARGINAL, FAIL or UNDETERMINED": "No AIAS 4.0 release; Grounding closed as a separate part, reported beside Presence; AIAS 3.0 stays the current version.",
     "NOT RUN": "No AIAS 4.0 release; Grounding 'not tested'; nothing closes; AIAS 3.0 stays the current version."
   },
-  "consequence_source": "osf/aias_4_0_calibration/prereg/the locking revision of the pre-registration (r3 DRAFT at present), section 4.1"
+  "consequence_source": "osf/aias_4_0_calibration/prereg/the locking revision of the pre-registration, section 4.1"
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """score_aias_4_0_calibration.py
 
-AIAS(TM) 4.0 calibration pre-registration (r4): the single scorer. Standard library only. No model call, no network call,
+AIAS(TM) 4.0 calibration pre-registration (r5): the single scorer. Standard library only. No model call, no network call,
 no random draw (no permutation, no bootstrap, so no seed). Every threshold, pin and sentence is read from
 config_aias_4_0_calibration.py.
 
@@ -38,7 +38,7 @@ sys.path.insert(0, str(HERE))
 import config_aias_4_0_calibration as CFG  # noqa: E402
 
 DEFAULT_ROOT = Path(os.environ.get("AIAS_ROOT", str(HERE.parents[2])))
-EXCLUDE_D_S = ("denon", "chevrolet", "bmw", "bentley", "jackdaniels", "eucerin")   # declared relationships, section 11
+EXCLUDE_D_S = CFG.EXCLUDE_D_S   # declared relationships, section 11 (config)
 
 
 class Refused(Exception):
@@ -277,6 +277,8 @@ def verify_stage1_doc(doc, tag, scorer_sha, units_sha=None):
     what was checked; raises Refused on a mismatch."""
     rec = {"checked": False}
     if not isinstance(doc, dict) or doc.get("GR") == "NOT RUN":
+        if units_sha is not None:
+            raise Refused("v1.34's NOT RUN record has no per-unit table, but one is present")
         return rec
     if doc.get("prereg_tag") != tag:
         raise Refused("Stage 1 prereg_tag differs from the v1.34 tag")
@@ -288,6 +290,11 @@ def verify_stage1_doc(doc, tag, scorer_sha, units_sha=None):
         if doc.get("units_sha256") is not None or units_sha is not None:
             raise Refused("a v1.34 REFUSED or LOCK SLIP record has no per-unit table, but one is recorded or present")
         return dict(rec, status=doc["status"], table="none (v1.34 section 10)")
+    lr = doc.get("lock_reading")
+    if isinstance(lr, dict):                    # N10: v1.34 writes a RUN record only when its own lock reading is in time
+        if lr.get("result") != "in time":
+            raise Refused("Stage 1 lock_reading is not 'in time', which contradicts v1.34 section 10")
+        rec["lock_reading"] = lr
     if doc.get("units_sha256") is None:
         raise Refused("Stage 1 does not record units_sha256")
     if units_sha is None:
@@ -380,10 +387,14 @@ def calibration(A, units, P, C, Cov, G, mentions, pcc_res):
     passing = sorted(n for n, v in cands.items() if v["passes_all"])
     names = sorted(cands, key=lambda n: (abs(cands[n]["rho_w_A_P"]) if cands[n]["rho_w_A_P"] is not None else 9.0, n))
     out = {"candidates": cands, "add3_comparison": add3, "add4_caveat": caveat,
-           "outcome": "CANDIDATE COMPOSITE" if passing else "NO COMPOSITE", "passing_candidates": passing, "adopted": False, "composite": {"selected": None},
-           "min_abs_rho_A_P": {"candidate": names[0], "value": abs(cands[names[0]]["rho_w_A_P"])
-                               if cands[names[0]]["rho_w_A_P"] is not None else None}}
-    out["sentence"] = (CFG.CANDIDATE_SENTENCE.format(cand=" and ".join(passing)) if passing else CFG.NO_COMPOSITE_SENTENCE)
+           "outcome": "CANDIDATE COMPOSITE" if passing else "NO COMPOSITE", "passing_candidates": passing, "adopted": False,
+           "composite": {"selected": None,
+                         "min_abs_rho_A_P": {"candidate": names[0], "value": abs(cands[names[0]]["rho_w_A_P"])
+                                             if cands[names[0]]["rho_w_A_P"] is not None else None}}}
+    if not passing:
+        out["sentence"] = CFG.NO_COMPOSITE_SENTENCE
+    else:
+        out["sentence"] = (CFG.CANDIDATE_SENTENCE if len(passing) == 1 else CFG.CANDIDATE_SENTENCE_TWO).format(cand=" and ".join(passing))
     return out
 
 
@@ -438,8 +449,10 @@ def radj(A, G, P, C, Cov):
 
 
 # ---------------------------------------------------------------- routing
-def route(gr, pcc_verdict=None):
-    """The one row of section 4.1. gr must be one of the five words; pcc_verdict is read only when gr is PASS."""
+def route(gr, pcc_verdict=None, status=None):
+    """The one row of section 4.1. gr must be one of the five words; pcc_verdict is read only when gr is PASS. status is v1.34's
+    record status: an UNDETERMINED record of a Stage 1 refusal or a lock slip keeps the UNDETERMINED row and takes the sentence
+    for a test that was not scored."""
     if gr not in CFG.GR_WORDS:
         raise Refused("GR is not one of the five words")
     base = {"gr": gr}
@@ -455,6 +468,10 @@ def route(gr, pcc_verdict=None):
     if gr == "NOT RUN":
         return dict(base, row="NOT_RUN", grounding="not tested; nothing closes", aias_4_0=CFG.NO_RELEASE, released=False,
                     headline_key="NOT_RUN", runs_calibration=False, writes_profile=False, runs_pcc=False)
+    if gr == "UNDETERMINED" and status in CFG.V134_NO_TABLE_STATUSES:
+        return dict(base, row=gr, grounding="closed as a separate part, reported beside Presence (no test was scored)",
+                    aias_4_0=CFG.NO_RELEASE, released=False, headline_key="CLOSED_NOT_SCORED", v134_status=status,
+                    cause=CFG.V134_STATUS_CAUSE[status], runs_calibration=False, writes_profile=False, runs_pcc=False)
     return dict(base, row=gr, grounding="closed as a separate part, reported beside Presence", aias_4_0=CFG.NO_RELEASE,
                 released=False, headline_key="CLOSED", runs_calibration=False, writes_profile=False, runs_pcc=False)
 
@@ -553,34 +570,64 @@ def _head(root):
     return r.stdout.strip() or None
 
 
+def concurrent_hits(ps_text):
+    return [ln.strip()[:60] for ln in ps_text.splitlines() if ("run_acquisition" in ln or "acquire_" in ln) and "grep" not in ln]
+
+
 def concurrent_check():
-    """MQ_Concurrent (non-halting): no acquisition script is running."""
+    """MQ_Concurrent (records; does not halt): no acquisition script is running."""
     r = subprocess.run(["ps", "-axo", "command"], capture_output=True, text=True)
-    hits = [ln.strip()[:60] for ln in r.stdout.splitlines() if ("run_acquisition" in ln or "acquire_" in ln) and "grep" not in ln]
+    hits = concurrent_hits(r.stdout)
     return {"running_acquisition_processes": len(hits), "ok": not hits}
 
 
+def manifest_at(root, ref, manifest=None):
+    """Every file the lock manifest at `ref` lists equals its line, read as git objects at `ref` (so a DEVIATIONS entry written
+    after the lock changes nothing here). Returns the list of problems (empty when the manifest holds)."""
+    manifest = manifest or CFG.MANIFEST
+    m = subprocess.run(["git", "-C", str(root), "show", f"{ref}:{manifest}"], capture_output=True)
+    if m.returncode:
+        return [f"the lock manifest is not at {ref}"]
+    probs = []
+    for ln in m.stdout.decode("utf-8").splitlines():
+        if not ln.strip() or ln.startswith("#"):
+            continue
+        h, path = ln.split(None, 1)
+        b = subprocess.run(["git", "-C", str(root), "show", f"{ref}:{path.strip()}"], capture_output=True)
+        if b.returncode or sha256(b.stdout) != h:
+            probs.append(f"{path.strip()} differs from the manifest at {ref}")
+    return probs
+
+
+def mq_blind(tag_date, first_call):
+    """MQ_Blind: True when this plan's tag date precedes t6's first call; None when either time is missing."""
+    if not tag_date or not first_call:
+        return None
+    fmt = lambda x: datetime.datetime.fromisoformat(x.replace("Z", "+00:00"))
+    return fmt(tag_date) < fmt(first_call)
+
+
 def lock_check(root, stage1=None):
-    """MQ_Lock and MQ_Blind (release mode only). The tags of t6 are checked by hand on release day."""
+    """MQ_Lock (halts) and MQ_Blind (records). The tags of t6 are checked by hand on release day."""
     def tag_on_origin(tag):
         r = subprocess.run(["git", "-C", str(root), "ls-remote", "--tags", "origin", tag], capture_output=True, text=True)
         return bool(r.stdout.strip())
-    out = {"checked": True, "tag": CFG.PREREG_TAG, "tag_on_origin": tag_on_origin(CFG.PREREG_TAG),
-           "anchor_file_exists": (Path(root) / CFG.ANCHOR).exists(), "t6_tags": "checked by hand on release day"}
+    commit = _git(root, "rev-parse", "--verify", f"{CFG.PREREG_TAG}^{{commit}}").stdout.strip() or None
+    anchor = Path(root) / CFG.ANCHOR
     try:
-        import lock_manifest_aias_4_0_calibration as LM
-        out["manifest_matches_rebuild"] = (Path(root) / CFG.MANIFEST).read_text(encoding="utf-8") == LM.build()
-    except Exception as e:       # a failed rebuild is reported and never hidden
-        out["manifest_matches_rebuild"] = f"not checked: {type(e).__name__}"
+        anchor_commit = json.loads(anchor.read_text(encoding="utf-8")).get("commit") if anchor.exists() else None
+    except ValueError:
+        anchor_commit = None
+    probs = manifest_at(root, CFG.PREREG_TAG) if commit else ["this plan's tag does not resolve"]
+    out = {"checked": True, "tag": CFG.PREREG_TAG, "tag_commit": commit, "tag_on_origin": tag_on_origin(CFG.PREREG_TAG),
+           "anchor_names_tag_commit": bool(commit) and anchor_commit == commit, "manifest_at_tag_problems": probs,
+           "t6_tags": "checked by hand on release day"}
+    out["ok"] = bool(out["tag_on_origin"] and out["anchor_names_tag_commit"] and not probs)
     r = subprocess.run(["git", "-C", str(root), "for-each-ref", "--format=%(taggerdate:iso-strict)", f"refs/tags/{CFG.PREREG_TAG}"],
                        capture_output=True, text=True)
     tag_date = r.stdout.strip() or None
     first = ((stage1 or {}).get("stage0_timing") or {}).get("t6_first_call")
-    blind = None
-    if tag_date and first:
-        fmt = lambda x: datetime.datetime.fromisoformat(x.replace("Z", "+00:00"))
-        blind = fmt(tag_date) < fmt(first)
-    out["MQ_Blind"] = {"tag_date": tag_date, "t6_first_call": first, "locked_before_first_call": blind,
+    out["MQ_Blind"] = {"tag_date": tag_date, "t6_first_call": first, "locked_before_first_call": mq_blind(tag_date, first),
                        "note": "if not true, the plan is labelled registered after GR (section 8.2); this does not halt"}
     return out
 
@@ -619,12 +666,14 @@ def run(root, stage1_path, units_path, out_dir, release_mode=False, now=None, pr
             write_once(out_dir / "aias_4_0_calibration_checks.json", jdump(checks))
             raise Refused("a parity gate failed; the checks record is written and nothing else")
         pcc_res = pcc(A, {k: v["G"] for k, v in g6.items()}, prof["P"], prof["C"], prof["Cov"])
-    row = route(gr, pcc_res["pcc"] if pcc_res else None)
+    row = route(gr, pcc_res["pcc"] if pcc_res else None, stage1.get("status") if isinstance(stage1, dict) else None)
     want = ROWS_TABLE[(gr, pcc_res["pcc"] if pcc_res else None)]
     checks["MQ_Row"] = {"row": row["row"], "equals_table_selection": (row["row"], row["released"]) == want}
     if not checks["MQ_Row"]["equals_table_selection"]:
         raise Refused("the routing code disagrees with the table of section 4.1")
     checks["MQ_Lock"] = lock_check(root, stage1) if release_mode else {"checked": False, "note": "dry run or test"}
+    if release_mode and not checks["MQ_Lock"]["ok"]:
+        raise Refused("MQ_Lock: this plan's tag, anchor or manifest does not hold")
     checks["MQ_Concurrent"] = concurrent_check() if release_mode else {"checked": False, "note": "dry run or test"}
     files["inputs"] = write_once(out_dir / "aias_4_0_calibration_inputs.json", jdump(inputs))
     files["checks"] = write_once(out_dir / "aias_4_0_calibration_checks.json", jdump(checks))
@@ -670,10 +719,15 @@ def run(root, stage1_path, units_path, out_dir, release_mode=False, now=None, pr
     if row["headline_key"] == "PCC_CLOSED":
         parts = [CFG.PCC_PART_NAMES[k] for k, v in pcc_res["legs"].items() if v["reading"] == "FALSIFIED"]
         headline = headline.format(part=" and ".join(parts))
+    if row["headline_key"] == "CLOSED_NOT_SCORED":
+        headline = headline.format(cause=row["cause"])
     record = {"row": row["row"], "aias_4_0": row["aias_4_0"], "released": row["released"], "headline": headline,
               "where_recorded": where_recorded(row), "files_sha256": files,
               "time_utc": (now or datetime.datetime.now(datetime.timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ"),
               "commit": _head(root), "draws": {"permutation": 0, "bootstrap": 0}}
+    if row["released"]:
+        record["labels"] = labels
+        record["w10_sentence"] = CFG.W10_SENTENCE
     if table is not None:
         record["calibration_outcome"] = table["calibration"]["outcome"]
         record["add4_caveat"] = table["calibration"]["add4_caveat"]
@@ -717,6 +771,16 @@ def fetch_from_ref(root, ref, tag, stage1_path=None, units_path=None, manifest_p
         prov["files"][key] = {"path": path, "present": True, "blob": _git(root, "rev-parse", f"{full}:{path}").stdout.strip(),
                               "sha256": sha256(r.stdout)}
     if "stage1" in got:
+        hist = {}
+        for key, path in (("stage1", stage1_path), ("units", units_path)):
+            if key in got:
+                hist[key] = _git(root, "log", "--format=%H %cI", f"{tag}^{{commit}}..{full}", "--", path).stdout.split("\n")
+                hist[key] = [h for h in hist[key] if h.strip()]
+        if any(len(v) != 1 for v in hist.values()):
+            raise Refused("a v1.34 Stage 1 file was committed more than once after v1.34's tag")
+        prov["stage1_commit"], prov["stage1_commit_time"] = hist["stage1"][0].split()
+        if "units" in hist:
+            prov["units_commit"] = hist["units"][0].split()[0]
         try:
             doc = json.loads(got["stage1"].decode("utf-8"))
         except (ValueError, UnicodeDecodeError):
@@ -740,18 +804,33 @@ def run_from_ref(root, ref, tag, out_dir, release_mode=False, stage1_path=None, 
     return run(root, tmp / "stage1", tmp / "units", out_dir, release_mode, now, provenance=prov)
 
 
+def check_v134_tag(root, tag, cfg=None):
+    """The v1.34 tag on the command line is the one this plan pinned at its lock, and it names the pinned commit."""
+    cfg = cfg or CFG
+    if tag != cfg.V134_PREREG_TAG or tag.endswith("rN") or not cfg.V134_LOCK_COMMIT:
+        raise Refused("the v1.34 tag on the command line is not the tag this plan pinned at its lock")
+    if _git(root, "rev-parse", "--verify", f"{tag}^{{commit}}").stdout.strip() != cfg.V134_LOCK_COMMIT:
+        raise Refused("v1.34's tag does not name the commit this plan pinned at its lock")
+    return True
+
+
+REFUSAL_LOG = f"{CFG.PHASE_DIR}/refusals_aias_4_0_calibration.log"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[1])
     ap.add_argument("--root", default=str(DEFAULT_ROOT))
     ap.add_argument("--v134-ref", required=True, help="a commit on origin that descends from v1.34's lock tag")
-    ap.add_argument("--v134-tag", default=CFG.V134_PREREG_TAG, help="v1.34's lock tag (v1.34-prereg-rN)")
+    ap.add_argument("--v134-tag", default=CFG.V134_PREREG_TAG, help="v1.34's lock tag (v1.34-prereg-rN, as pinned in the config)")
     ap.add_argument("--out", default=None)
-    ap.add_argument("--release", action="store_true", help="also run the release-day checks (MQ_Lock, MQ_Blind, MQ_Concurrent)")
     a = ap.parse_args()
     root = Path(a.root)
     try:
-        res = run_from_ref(root, a.v134_ref, a.v134_tag, a.out or root / CFG.OUTPUT_DIR, release_mode=a.release)
+        check_v134_tag(root, a.v134_tag)
+        res = run_from_ref(root, a.v134_ref, a.v134_tag, a.out or root / CFG.OUTPUT_DIR, release_mode=True)
     except Refused as e:
+        with open(root / REFUSAL_LOG, "a", encoding="utf-8") as fh:
+            fh.write(f"{datetime.datetime.now(datetime.timezone.utc):%Y-%m-%dT%H:%M:%SZ}\t{e}\n")
         print(f"REFUSED: {e}")
         sys.exit(2)
     print(json.dumps({"row": res["row"]["row"], "aias_4_0": res["row"]["aias_4_0"]}, indent=1))

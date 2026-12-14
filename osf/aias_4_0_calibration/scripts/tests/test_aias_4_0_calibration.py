@@ -460,7 +460,7 @@ class R3Mechanics(unittest.TestCase):
         with self.assertRaises(S.Refused):
             S.unit_key("v0.19", "Audeze", S.read_coder_keys(ROOT))
 
-    def test_pg2_accepts_v134_own_legs(self):                           # S9 (W57 probe 3, seen t5 data)
+    def test_pg2_accepts_v134_own_legs(self):                           # S9 (review probe 3, seen t5 data)
         l3 = json.loads(S.git_show(ROOT, "4f5d5a16", "osf/methodology/v1_34/prereg/l3/l3_archived_counts_v1_34_out.json"))["t5"]
         doc = {"GR": "PASS", "labels": ["reduced panel"],
                "results": {"rated_t6": 44, "HG1": l3["HG1_like"], "HG2": l3["HG2_like"], "HG4": l3["HG4_like"]}}
@@ -612,8 +612,187 @@ class R3Mechanics(unittest.TestCase):
 
     def test_upload_set_leaves_out_earlier_revisions(self):             # N11
         listed = LM.files()
-        self.assertFalse(any(p.endswith(("_r0.md", "_r1.md", "_r2.md", "_r3.md")) for p in listed))
-        self.assertTrue(any(p.endswith("_r4.md") for p in listed))
+        texts = [p for p in listed if "/PRE_REGISTRATION_" in p]
+        self.assertFalse(any(p.endswith(("_r0.md", "_r1.md", "_r2.md", "_r3.md", "_r4.md")) for p in texts))
+        self.assertTrue(any(p.endswith("_r5.md") for p in texts))
+
+
+class R5Review(unittest.TestCase):
+    """Final pre-lock review of r4: tag pin, not-scored sentence, two candidates, output paths, W10, lock checks, upload scan."""
+
+    def _git(self, repo, *a, env=None):
+        import os
+        import subprocess
+        e = dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@example.invalid", GIT_COMMITTER_NAME="t",
+                 GIT_COMMITTER_EMAIL="t@example.invalid", **(env or {}))
+        r = subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True, env=e)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        return r.stdout.strip()
+
+    def test_v134_tag_must_be_the_pinned_one(self):
+        import types
+        tag, commit = "aias-4-0-prereg-r1", S._git(ROOT, "rev-parse", "aias-4-0-prereg-r1^{commit}").stdout.strip()
+        good = types.SimpleNamespace(V134_PREREG_TAG=tag, V134_LOCK_COMMIT=commit)
+        self.assertTrue(S.check_v134_tag(ROOT, tag, good))
+        for cfg, t in ((good, "v1.34-prereg-r9"), (types.SimpleNamespace(V134_PREREG_TAG=tag, V134_LOCK_COMMIT="0" * 40), tag),
+                       (types.SimpleNamespace(V134_PREREG_TAG="v1.34-prereg-rN", V134_LOCK_COMMIT=None), "v1.34-prereg-rN")):
+            with self.assertRaises(S.Refused):
+                S.check_v134_tag(ROOT, t, cfg)
+
+    def test_not_scored_records_take_their_own_sentence(self):
+        d = Path(tempfile.mkdtemp())
+        for status, cause in CFG.V134_STATUS_CAUSE.items():
+            (d / "s.json").write_text(json.dumps({"GR": "UNDETERMINED", "status": status, "prereg_tag": "t",
+                                                  "score_v1_34_sha256": "abc"}), encoding="utf-8")
+            res = S.run(ROOT, d / "s.json", d / "none.csv", d / ("o_" + status.replace(" ", "_")))
+            self.assertEqual((res["row"]["row"], res["row"]["released"]), ("UNDETERMINED", False))
+            self.assertIn(f"was not scored ({cause}", res["record"]["headline"])
+            self.assertNotIn("was tested once", res["record"]["headline"])
+            self.assertEqual(res["row"]["v134_status"], status)
+        r = S.route("UNDETERMINED", None, "RUN")
+        self.assertEqual(r["headline_key"], "CLOSED")
+
+    def test_two_passing_candidates_get_the_plural_sentence(self):
+        keys = sorted(S.read_profile(ROOT)["units"])
+        x = 12345
+        vals = []
+        for _ in range(4 * len(keys)):
+            x = (1103515245 * x + 12345) % (2 ** 31)
+            vals.append(100.0 * x / 2 ** 31)
+        P = {k: vals[i] for i, k in enumerate(keys)}
+        C = {k: vals[len(keys) + i] for i, k in enumerate(keys)}
+        Cov = {k: vals[2 * len(keys) + i] for i, k in enumerate(keys)}
+        G = {k: vals[3 * len(keys) + i] for i, k in enumerate(keys)}
+        ment = {k: i % 3 for i, k in enumerate(keys)}
+        cal = S.calibration(A, keys, P, C, Cov, G, ment, {"legs": {"x": {"rho_w": 0.1}}})
+        self.assertEqual(cal["passing_candidates"], ["ADD4", "MOD4"])
+        self.assertTrue(cal["sentence"].startswith("Two combined scores (ADD4 and MOD4) passed"))
+        self.assertIn("min_abs_rho_A_P", cal["composite"])
+        self.assertNotIn("min_abs_rho_A_P", cal)
+
+    def test_pass_record_carries_labels_and_w10(self):
+        d = Path(tempfile.mkdtemp())
+        s1, units = W.build(ROOT, "pass", d / "w")
+        res = S.run(ROOT, s1, units, d / "o")
+        self.assertEqual(res["record"]["w10_sentence"], CFG.W10_SENTENCE)
+        self.assertIn("reduced panel", res["record"]["labels"])
+        res2 = S.run(ROOT, *W.build(ROOT, "fail", d / "w2"), d / "o2")
+        self.assertNotIn("w10_sentence", res2["record"])
+
+    def test_blind_and_concurrent_readings(self):
+        self.assertTrue(S.mq_blind("2027-01-20T10:00:00-06:00", "2027-02-12T06:00:05Z"))
+        self.assertFalse(S.mq_blind("2027-02-20T10:00:00-06:00", "2027-02-12T06:00:05Z"))
+        self.assertIsNone(S.mq_blind(None, "2027-02-12T06:00:05Z"))
+        self.assertIsNone(S.mq_blind("2027-01-20T10:00:00-06:00", None))
+        self.assertEqual(len(S.concurrent_hits("python3 acquire_v0_47.py --collect\nvim notes\ngrep acquire_\n")), 1)
+
+    def test_manifest_is_read_at_the_tag(self):
+        import hashlib
+        repo = Path(tempfile.mkdtemp())
+        self._git(repo, "init", "-q")
+        (repo / "a.txt").write_text("one\n", encoding="utf-8")
+        (repo / "DEV.md").write_text("entry 0\n", encoding="utf-8")
+        body = "".join(f"{hashlib.sha256((repo / n).read_bytes()).hexdigest()}  {n}\n" for n in ("a.txt", "DEV.md"))
+        (repo / "M.sha256").write_text("# header\n" + body, encoding="utf-8")
+        self._git(repo, "add", ".")
+        self._git(repo, "commit", "-q", "-m", "lock")
+        self._git(repo, "tag", "-a", "lock-tag", "-m", "lock")
+        self.assertEqual(S.manifest_at(repo, "lock-tag", "M.sha256"), [])
+        (repo / "DEV.md").write_text("entry 0\nentry 1 (after the lock)\n", encoding="utf-8")   # a later DEVIATIONS entry
+        self.assertEqual(S.manifest_at(repo, "lock-tag", "M.sha256"), [])
+        (repo / "a.txt").write_text("changed\n", encoding="utf-8")
+        self._git(repo, "commit", "-q", "-am", "edit after the lock")
+        self.assertEqual(len(S.manifest_at(repo, "HEAD", "M.sha256")), 2)
+        self.assertEqual(S.manifest_at(repo, "lock-tag", "M.sha256"), [])
+
+    def test_lock_day_problems(self):
+        import types
+        probs = LM.lock_day_problems()
+        for want in ("V134_PREREG_TAG is still the placeholder", "V134_LOCK_COMMIT is not set", "T6_LOCK_TAG is not set",
+                     "the text before the change log does not read as locked (DRAFT or cannot lock)",
+                     "the decision record holds no lock-day go"):
+            self.assertIn(want, probs)
+        commit = S._git(ROOT, "rev-parse", "aias-4-0-prereg-r1^{commit}").stdout.strip()
+        cfg = types.SimpleNamespace(V134_PREREG_TAG="aias-4-0-prereg-r1", V134_LOCK_COMMIT=commit, T6_LOCK_TAG="x",
+                                    DECISION_FILE=CFG.DECISION_FILE)
+        text = "# T\n\n**r5.** Locked.\n\n## §0 Plain summary\n"
+        self.assertEqual(LM.lock_day_problems(cfg, text, {"lock_go": {"date": "2027-01-20"}}), [])
+        self.assertEqual(len(LM.lock_day_problems(cfg, text + "x **[VERIFY AT LOCK]**\n", {"lock_go": {"date": "d"}})), 1)
+
+    def test_upload_scan_flags_earlier_revisions_and_internal_names(self):
+        d = Path(tempfile.mkdtemp())
+        (d / CFG.UPLOAD_EXCLUDE[0]).write_text("old text\n", encoding="utf-8")
+        (d / "notes.md").write_text("handed to the " + "la" + "ne of another study\n", encoding="utf-8")
+        (d / "ok.md").write_text("wording rules W1 to W11 and a plane\n", encoding="utf-8")
+        probs = LM.upload_problems(d)
+        self.assertEqual(len(probs), 2, probs)
+        self.assertTrue(any("earlier revision" in q for q in probs))
+        self.assertTrue(any("internal process name" in q for q in probs))
+
+    def test_stage1_files_committed_once_and_logged(self):
+        repo = Path(tempfile.mkdtemp())
+        self._git(repo, "init", "-q")
+        mpath, spath = CFG.V134_LOCK_MANIFEST, CFG.V134_SCORER_PATH
+        (repo / Path(spath).parent).mkdir(parents=True)
+        (repo / spath).write_text("scorer\n", encoding="utf-8")
+        ssha = S.sha256((repo / spath).read_bytes())
+        (repo / Path(mpath).parent).mkdir(parents=True, exist_ok=True)
+        (repo / mpath).write_text(f"{ssha}  {spath}\n", encoding="utf-8")
+        self._git(repo, "add", ".")
+        self._git(repo, "commit", "-q", "-m", "v1.34 lock")
+        self._git(repo, "tag", "-a", "v1.34-prereg-r9", "-m", "lock")
+        (repo / Path(CFG.V134_UNIT_FILE).parent).mkdir(parents=True)
+        (repo / CFG.V134_UNIT_FILE).write_bytes(REHEARSAL)
+        doc = {"GR": "MARGINAL", "status": "RUN", "prereg_tag": "v1.34-prereg-r9", "score_v1_34_sha256": ssha,
+               "units_sha256": S.sha256(REHEARSAL)}
+        (repo / CFG.V134_STAGE1_PATH).write_text(json.dumps(doc), encoding="utf-8")
+        self._git(repo, "add", ".")
+        self._git(repo, "commit", "-q", "-m", "Stage 1")
+        self._git(repo, "update-ref", "refs/remotes/origin/main", "HEAD")
+        tmp, prov = S.fetch_from_ref(repo, "HEAD", "v1.34-prereg-r9")
+        self.assertEqual(prov["stage1_commit"], self._git(repo, "rev-parse", "HEAD"))
+        doc["GR"] = "PASS"                                              # a second version of the Stage 1 file
+        (repo / CFG.V134_STAGE1_PATH).write_text(json.dumps(doc), encoding="utf-8")
+        self._git(repo, "commit", "-q", "-am", "Stage 1 again")
+        self._git(repo, "update-ref", "refs/remotes/origin/main", "HEAD")
+        with self.assertRaises(S.Refused):
+            S.fetch_from_ref(repo, "HEAD", "v1.34-prereg-r9")
+
+    def test_not_run_record_with_a_table_refuses(self):
+        with self.assertRaises(S.Refused):
+            S.verify_stage1_doc({"GR": "NOT RUN", "status": "NOT RUN"}, "t", "abc", "r")
+
+    def test_v113_bands_and_floors_equal_the_config(self):
+        self.assertEqual((A.SEP_CONFIRM, A.SEP_FALSIFY, A.FLOOR_UNITS, A.MIN_UNITS_PER_SUB),
+                         (CFG.BAND_CONFIRMED, CFG.BAND_FALSIFIED, CFG.UNIT_FLOOR, CFG.UNITS_PER_CATEGORY_FLOOR))
+
+    def test_lock_reading_must_read_in_time(self):                      # N10
+        good = {"GR": "PASS", "prereg_tag": "t", "score_v1_34_sha256": "abc", "units_sha256": "r"}
+        self.assertTrue(S.verify_stage1_doc(dict(good, lock_reading={"result": "in time"}), "t", "abc", "r")["checked"])
+        self.assertTrue(S.verify_stage1_doc(good, "t", "abc", "r")["checked"])
+        with self.assertRaises(S.Refused):
+            S.verify_stage1_doc(dict(good, lock_reading={"result": "slip"}), "t", "abc", "r")
+
+    def test_k1_false_branches(self):                                   # N15
+        keys = sorted(S.read_profile(ROOT)["units"])
+        P = {k: float(i % 50) for i, k in enumerate(keys)}
+        ment = {k: i % 3 for i, k in enumerate(keys)}
+        for leg in ({"rho_w": None}, {"rho_w": CFG.K1_MAX + 0.01}):
+            cal = S.calibration(A, keys, P, dict(P), dict(P), {}, ment, {"legs": {"x": leg}})
+            self.assertFalse(cal["candidates"]["ADD4"]["K1_4"])
+            self.assertFalse(cal["candidates"]["MOD4"]["K1_4"])
+            self.assertEqual(cal["passing_candidates"], [])
+        cal = S.calibration(A, keys, P, dict(P), dict(P), {}, ment, {"legs": {"x": {"rho_w": CFG.K1_MAX}}})
+        self.assertTrue(cal["candidates"]["ADD4"]["K1_4"])
+
+    def test_k3_margin_edge(self):                                      # N15
+        keys = sorted(S.read_profile(ROOT)["units"])
+        P = {k: float((i * 7) % 61) for i, k in enumerate(keys)}
+        ment = {k: i % 3 for i, k in enumerate(keys)}
+        for d, want in ((CFG.K3_MARGIN + 0.01, False), (CFG.K3_MARGIN - 0.01, True)):
+            a = {k: P[k] + (d if ment[k] in (1, 2) else 0.0) for k in keys}
+            self.assertEqual(S._k2_k3(A, a, keys, P, ment)["k3"], want)
+
 
 if __name__ == "__main__":
     unittest.main()

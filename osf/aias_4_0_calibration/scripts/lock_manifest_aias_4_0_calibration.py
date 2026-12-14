@@ -79,6 +79,10 @@ def files():
 
 # built from parts so that this file does not contain them
 _FORBIDDEN_TEXT = ("v0." + "38", "v0." + "39", "v0_" + "38", "v0_" + "39", "/" + "Users" + "/")
+# internal process names, built from parts so that this file does not contain them; the wording rules W1 to W11 of the locked
+# AIAS 4.0 text are not matched
+_INTERNAL = re.compile(r"\b" + "la" + r"nes?\b|\b" + "run" + r"ners?\b|\bco" + r"ordinators?\b|con" + r"trol chat|"
+                       r"\bW(?:1[2-9]|[2-9][0-9]|[0-9]{3})\b", re.I)
 _KEY_LIKE = re.compile(r"\b(?:sk|pk|rk)-[A-Za-z0-9_\-]{16,}|\bAKIA[0-9A-Z]{16}\b|\bgh[pousr]_[A-Za-z0-9]{30,}|\bAIza[0-9A-Za-z_\-]{30,}"
                        r"|Bearer\s+[A-Za-z0-9._\-]{20,}|API_KEY\s*[=:]\s*[\"']?[A-Za-z0-9_\-]{12,}")
 
@@ -95,6 +99,8 @@ def upload_problems(d):
             continue
         if p.name == CFG.FORBIDDEN_NAME:
             out.append(f"{rel}: design-notes file")
+        if p.name in CFG.UPLOAD_EXCLUDE:
+            out.append(f"{rel}: earlier revision, left out of the upload set")
         if p.parent.name == "vendor_pages" or p.name in ("terms_of_service.html", "acceptable_use_policy.html",
                                                           "pricing_rate_limits.html", "models.html"):
             out.append(f"{rel}: saved copy of a vendor page")
@@ -110,6 +116,48 @@ def upload_problems(d):
         for m in _KEY_LIKE.finditer(text):
             out.append(f"{rel}: key-like string ({m.group(0)[:3]}...)")
             break
+        if _INTERNAL.search(text):
+            out.append(f"{rel}: internal process name")
+    return out
+
+
+def current_prereg():
+    pre = ROOT / CFG.PREREG_DIR
+    cur = [q for q in sorted(pre.glob("PRE_REGISTRATION_aias_4_0_calibration_r*.md")) if q.name not in CFG.UPLOAD_EXCLUDE]
+    return cur[0] if len(cur) == 1 else None
+
+
+def lock_day_problems(cfg=None, text=None, decision=None):
+    """Checked before the manifest is written on the lock day: v1.34's tag and lock commit and t6's lock tag are pinned in the
+    config, the pinned tag names the pinned commit, the text reads as locked (no DRAFT, no "cannot lock", no [VERIFY AT LOCK]
+    left), and the decision record holds the lock-day go. Returns a list of problems; empty when the lock may proceed."""
+    cfg = cfg or CFG
+    out = []
+    if cfg.V134_PREREG_TAG.endswith("rN"):
+        out.append("V134_PREREG_TAG is still the placeholder")
+    if not cfg.V134_LOCK_COMMIT:
+        out.append("V134_LOCK_COMMIT is not set")
+    else:
+        r = _git("rev-parse", "--verify", f"{cfg.V134_PREREG_TAG}^{{commit}}")
+        if r.stdout.decode().strip() != cfg.V134_LOCK_COMMIT:
+            out.append("V134_PREREG_TAG does not name V134_LOCK_COMMIT")
+    if not cfg.T6_LOCK_TAG:
+        out.append("T6_LOCK_TAG is not set")
+    if text is None:
+        cur = current_prereg()
+        text = cur.read_text(encoding="utf-8") if cur else ""
+    head = text.split("\n## §16", 1)[0]          # the whole text before the change log, which keeps the old revisions' words
+    if not text:
+        out.append("no single current pre-registration file")
+    if re.search(r"\bDRAFT\b", head) or "cannot lock" in head:
+        out.append("the text before the change log does not read as locked (DRAFT or cannot lock)")
+    if "[VERIFY AT LOCK]" in text:
+        out.append(f"{text.count('[VERIFY AT LOCK]')} [VERIFY AT LOCK] mark(s) left in the text")
+    if decision is None:
+        dp = ROOT / cfg.DECISION_FILE
+        decision = __import__("json").loads(dp.read_text(encoding="utf-8")) if dp.exists() else {}
+    if not decision.get("lock_go"):
+        out.append("the decision record holds no lock-day go")
     return out
 
 
@@ -139,6 +187,12 @@ def main(argv):
             return 1
         print(f"[aias-4-0-cal] manifest matches ({built.count(chr(10))} lines)")
         return 0
+    probs = lock_day_problems()
+    if probs:
+        for q in probs:
+            print(f"[aias-4-0-cal] LOCK-DAY PROBLEM: {q}")
+        print("[aias-4-0-cal] manifest not written")
+        return 1
     MANIFEST.write_text(built, encoding="utf-8")
     print(f"[aias-4-0-cal] wrote {MANIFEST.relative_to(ROOT)} ({built.count(chr(10))} lines)")
     return 0
