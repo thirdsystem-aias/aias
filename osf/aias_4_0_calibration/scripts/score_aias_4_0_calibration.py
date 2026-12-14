@@ -731,6 +731,7 @@ def run(root, stage1_path, units_path, out_dir, release_mode=False, now=None, pr
         record["w11_class"] = CFG.W11_CLASS               # C4: AIAS 3.0's class, headline (W11) and bridge sentence (W2), verbatim
         record["w11_headline"] = CFG.W11_HEADLINE
         record["w2_bridge_sentence"] = CFG.W2_BRIDGE_SENTENCE
+        record["w2_bridge_note"] = CFG.W2_BRIDGE_NOTE
     if table is not None:
         record["calibration_outcome"] = table["calibration"]["outcome"]
         record["add4_caveat"] = table["calibration"]["add4_caveat"]

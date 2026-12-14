@@ -678,7 +678,7 @@ class R5Review(unittest.TestCase):
         self.assertIn("reduced panel", res["record"]["labels"])
         res2 = S.run(ROOT, *W.build(ROOT, "fail", d / "w2"), d / "o2")
         self.assertNotIn("w10_sentence", res2["record"])
-        for k in ("w11_class", "w11_headline", "w2_bridge_sentence"):             # N11 / C4
+        for k in ("w11_class", "w11_headline", "w2_bridge_sentence", "w2_bridge_note"):   # N11 / C4
             self.assertNotIn(k, res2["record"])
 
     def test_first_row_carries_aias_3_0_w11_and_w2_verbatim(self):         # N11, C4 of the locked AIAS 4.0 text
@@ -692,6 +692,19 @@ class R5Review(unittest.TestCase):
         text = (ROOT / CFG.PREREG_DIR / "PRE_REGISTRATION_aias_4_0_calibration_r5.md").read_text(encoding="utf-8")
         self.assertIn("W11", text)                                   # the headline holds em dashes, so the text cites it
         self.assertIn(CFG.W2_BRIDGE_SENTENCE, text)
+        self.assertEqual(rec["w2_bridge_note"], CFG.W2_BRIDGE_NOTE)
+        self.assertIn(CFG.W2_BRIDGE_NOTE, text)
+
+    def test_w2_note_values_are_the_combined_values_of_record(self):   # values of record from 2026-12-15
+        import csv as _csv
+        import io as _io
+        rows = {r["id"]: r for r in _csv.DictReader(_io.StringIO(
+            S.git_show(ROOT, CFG.W2_RECOMPUTE_REF, CFG.W2_RECOMPUTE_PATH).decode("utf-8")))}
+        for rid, (val, n) in CFG.W2_RECOMPUTE_ROWS.items():
+            self.assertEqual(f"{float(rows[rid]['combined']):.3f}", val)
+            self.assertIn(f"n = {n}", rows[rid]["statistic"])
+            self.assertIn(f"= {val} for", CFG.W2_BRIDGE_NOTE)
+            self.assertIn(f"(n = {n})", CFG.W2_BRIDGE_NOTE)
 
     def test_blind_and_concurrent_readings(self):
         self.assertTrue(S.mq_blind("2027-01-20T10:00:00-06:00", "2027-02-12T06:00:05Z"))

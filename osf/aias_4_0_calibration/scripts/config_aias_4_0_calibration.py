@@ -37,6 +37,12 @@ REHEARSAL_REF = "4f5d5a16"
 REHEARSAL_PATH = "osf/methodology/v1_34/prereg/stage0_rehearsal/stage0_t5_units_v1_34.csv"
 REHEARSAL_SHA = "55eabb5bb63dc26a226cc01e687b54aefe61f8efb6fba108c02e0e3272a117dc"
 
+# the values of record of AIAS 3.0's bridge sentence from 2026-12-15 (AIAS 2.0 addendum, recompute table rows F01 and F04,
+# column combined); VERIFY AT LOCK: the commit where the corrections are posted
+W2_RECOMPUTE_REF = "f46f9fa5"
+W2_RECOMPUTE_PATH = "osf/aias_2_0/ADDENDUM_2026-12-15_recompute.csv"
+W2_RECOMPUTE_ROWS = {"F01": ("0.827", "112"), "F04": ("0.306", "73")}
+
 PINNED_BLOBS = {
     "v1.13 scorer": V113_BLOB,
     "v1.13 brand_domains": DOMAINS_BLOB,
@@ -47,6 +53,7 @@ FROZEN_INPUTS_BASE = (
     (V112_REF, V112_PATH),
     (STAGE0_REF, STAGE0_PATH),
     (REHEARSAL_REF, REHEARSAL_PATH),
+    (W2_RECOMPUTE_REF, W2_RECOMPUTE_PATH),
 )
 
 # ---- v1.34 r3 per-unit table (pre-registration v1.34 section 9.1; config_v1_34 STAGE1_DIR, STAGE1_UNITS_NAME) ----
@@ -117,6 +124,7 @@ W10_SENTENCE = ("Grounding's first gate was MARGINAL and was completed on a rede
 # them (aias-3-0-prereg-r1 section 6.2 and 6.3; aias-3-0-data-locked, osf/aias_3_0/outputs/aias_3_0_values.json: CLASS, HEADLINE, CAL_BRIDGE_SENTENCE)
 W11_CLASS = "A"
 W11_HEADLINE = ("On the newest models, AI Availability is measured on three separable components — Presence, Consistency and Coverage — reported side by side, from one week of answers.")
+W2_BRIDGE_NOTE = ("Note (December 15, 2026): under the corrections of December 15, 2026 (scores equal in exact arithmetic share a rank, and a brand name written with a typographic apostrophe counts as named in both waves), the values of record are ρ = 0.827 for Presence (n = 112) and ρ = 0.306 for Consistency (n = 73). Both verdicts are unchanged, so the sentence's wording stands.")
 W2_BRIDGE_SENTENCE = ("AIAS 3.0 publishes its scores on the newest-models panel. On it, Presence keeps the brand order of AIAS 2.0's panel (ρ = 0.828, n = 112; 0.827 with the apostrophe correction), and Consistency keeps it only partly (ρ = 0.310, n = 73; 0.304 corrected); Consistency levels are not comparable with AIAS 2.0's published values, because the scale's maximum depends on the number of models.")
 NO_COMPOSITE_SENTENCE = ("No combination of the four scores both adds information to Presence and keeps each part separate, "
                          "so AIAS 4.0 reports four scores side by side.")
