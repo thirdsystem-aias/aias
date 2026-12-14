@@ -2,7 +2,7 @@
 
 AIAS™ Measurement Program, Third System™.
 
-**r5 DRAFT.**
+**r6 DRAFT.**
 Not locked.
 
 Written as r0 on Sat 2026-12-12 (about 06:15 CT) from the pre-registrant's decision of Thu 2026-12-10, 12:03 am CT, "(a) one Grounding redesign, pre-registered and locked before t6's answers exist, tested once on t6 (PASS → AIAS 4.0; anything else closes Grounding beside Presence)". The same decision is recorded in AIAS 4.0 DEVIATIONS Entry 2 (commit `c7322d9c`, branch `aias-4.0-gb-notes`): "Grounding gets one redesign, pre-registered and locked before the t6 wave's answers exist and tested once on t6; a PASS makes it AIAS 4.0, anything else closes Grounding. That redesign will have its own pre-registration; this one stays locked and unrun." This file is that pre-registration. Revised to r1 on Sat 2026-12-12 by applying the independent review of r0 (4 blocking items, 16 to fix before the lock, 13 nits) and the pre-registrant's decisions on it of 2026-12-12, 08:03 CT (§17), and by closing, from archived data and the locked functions, the open items of r0 that need no collection (§18).
@@ -15,7 +15,9 @@ Revised to r4 on Sun 2026-12-13 by applying the independent final check of r3 (5
 
 Revised to r5 on Sun 2026-12-13 by applying the independent re-check of r4 (1 blocking item, 1 item to fix before the lock, 8 nits; `CHANGES_r4_r5.md` lists every item). The P6 arm's coded tables are now checked at their own tag, `v1.34-p6-coding-locked`, and its raw file at `v1.34-p6-acquisition-locked`; the lock-slip reading takes the last successful entry of t₆'s start-of-collection check before t₆'s first call, with the anchor's time as the fallback and the check read at t₆'s acquisition-locked tag or else at its scored tag. No threshold, bar, band, test, verdict rule or consequence clause changed.
 
-No revision locks by itself. r5 locks only on the pre-registrant's explicit go with no open item (§14, §17), as v0.64's lock did. No clause of this text starts a lock after an interval. No t₆ answer exists (t₆'s first call is not before Fri 2027-02-12 06:00 UTC; t₆ r5, branch `t6-prep-r2`, commit `52cd05fd`, not locked). No model was called for any revision, nothing was spent, and nothing was tagged, deposited or published. The archived-data computations of §1.5 and §8 cost $0 and used no network.
+Revised to r6 on Sun 2026-12-13 by applying the independent re-check of r5 (4 nits; `CHANGES_r5_r6.md` lists each). The lock-day check now names the line it refuses on, §14 item 1 no longer repeats the header's status word, and two wording and reference slips are fixed. No threshold, bar, band, test, verdict rule or consequence clause changed, and the scorer and every committed record are unchanged.
+
+No revision locks by itself. r6 locks only on the pre-registrant's explicit go with no open item (§14, §17), as v0.64's lock did. No clause of this text starts a lock after an interval. No t₆ answer exists (t₆'s first call is not before Fri 2027-02-12 06:00 UTC; t₆ r5, branch `t6-prep-r2`, commit `52cd05fd`, not locked). No model was called for any revision, nothing was spent, and nothing was tagged, deposited or published. The archived-data computations of §1.5 and §8 cost $0 and used no network.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -58,7 +60,7 @@ The choice was made after seeing data, and §1.5 declares what was seen. Compute
 | PHASE_ID | v1.34, subject to the Full study list |
 | PHASE_TYPE | methodology study: one redesigned Grounding instrument scored once on t₆ (provisional v0.47), with t₅ (v0.45) archived as the retest's first wave; no paid model call of its own (the P6 arm is the one contingent spend) |
 | Branch | `grounding-redesign-prereg`, from `v1.22-paper` at `976972f6` (Grounding Paper B final; holds v1.22's locked pre-registration, its scorer with SHA-256 `f2afe835…b31b8ee`, and its Stage 1 outputs) |
-| Status | r5 DRAFT. Not locked (§14) |
+| Status | r6 DRAFT. Not locked (§14) |
 | Decision record | The pre-registrant, Thu 2026-12-10, 12:03 am CT; AIAS 4.0 DEVIATIONS Entry 2 (`c7322d9c`); anchor file `osf/methodology/v1_34/anchor/pablo_decision_grounding_redesign.json`; decisions of 2026-12-12 and 2026-12-13 in §17 |
 | In scope | One instrument (G\*_cite), its gate (HG1 to HG3, with HG3b and HG4 as downgrade-only checks), its consequence clause |
 | Not in scope | The structure studies #44 to #48 (v1.22); v1.22 Stage 2 (HB45 on G\*, separate and unchanged); t₆'s own component legs (on G\*, separate); any second candidate instrument; v1.25 (the SDRI retest, CONFIRMED at ρ_w 0.987 on 77 units; v1.25 DEVIATIONS Entry 3), which feeds no test here |
@@ -559,7 +561,7 @@ The lock follows v0.64-prereg-r3 §10 and §11. It starts only on the pre-regist
 
 **Files that must exist and be committed before the tag:**
 
-1. This file at its final revision, with the DRAFT header and the Status row of §1.1 changed to the locked revision.
+1. This file at its final revision, with the header and the Status row of §1.1 naming the locked revision.
 2. `scripts/score_v1_34.py` and the other files of §9.1, its tests, and the dry-run, calibration and independent-check records (§9), all passing. The lock manifest `prereg/LOCK_MANIFEST_v1_34.sha256` is written by `scripts/lock_manifest_v1_34.py`, which refuses to write unless the vendor-terms record and the model-slot record exist, and unless `PREREG_TAG`, the revision named in this file's header and t₆'s three pins (`T6_ACQ_TAG`, `T6_SCORED_TAG`, `T6_LOCK_TAG`) are set and agree. It lists every file of `prereg/` except itself (with the dry-run and Stage 0 rehearsal records), the scripts and tests, the decision record, and the files of `dependencies_v1_34.txt`: the four file pins of §9.1 (v1.13's and v1.22's scorers, the source-class file and the brand-domains file) and the other files of earlier studies that the scripts read. Its header carries 3 `# pinned_blob` lines (the tag pins of §9.1: v0.45's scorer, v0.42's coder and v0.42's scorer) and one `# frozen_input` line per archived input (`FROZEN_INPUTS` and `FROZEN_INPUTS_T4`: t₅'s and t₄'s raw files and coded tables, the S-Q tables, and v1.12's unit table, verdicts and scorer) and one for t₆'s locked pre-registration (`T6_LOCK_TAG`). `--check` rebuilds it and compares; `--check-upload DIR` refuses a folder that holds a design-notes file, a vendor-pages folder, a held-study name, a local user-folder path or a key-like string. A second tool, `scripts/write_anchor_v1_34.py`, refuses unless the tag is on origin with the same object and commit, every manifested file matches on disk and at the tag, every pinned blob matches, and no t₆ record exists in any checkout.
 3. The seed check: each seed of §3.7 is not used as a seed or constant in the code, configuration or seed records of another ref (`git grep -I -w` over all refs), and coincidences in data files are listed. It is recorded in the lock note.
 4. `osf/methodology/v1_34/prereg/vendor_terms_v1_34.txt` (§3.3).
@@ -698,5 +700,8 @@ v0.64-prereg-r3 (§9 to §11); v1.13 pre-registration, scorer and verdicts; v1.1
   - *Item to fix before the lock.* R2: the lock reading takes the last successful entry of t₆'s start-of-collection check before t₆'s first call, with the anchor's `recorded_utc` as the fallback; the check is read at t₆'s acquisition-locked tag or else at its scored tag (§10, §9.3 item 20).
   - *Nits.* R3 to R10 as in `CHANGES_r4_r5.md`.
   - *Reruns.* The tests (118), the dry run (13 of 13), the 400-world calibration batch (8 of 8 within 0.10), the independent check, the RP parity check and the Stage 0 rehearsal were rerun on the r5 scorer. Their records carry the new scorer SHA-256 and are otherwise as at r4.
+- **r6** (2026-12-13, on the independent re-check of r5; `CHANGES_r5_r6.md` lists each item). No threshold, bar, band, test, verdict rule or consequence clause changed. The scorer and the committed records are unchanged.
+  - *Nits.* Q1: a scanner test token is split so the phrase never stands whole in a committed file. Q2: §14 item 1 reads "with the header and the Status row of §1.1 naming the locked revision", and `lock_day_problems` names the line it refuses on (the header, the Status row or §14 item 1). Q3: a line reference in `CHANGES_r4_r5.md` points at `run_stage1`. Q4: `CHANGES_r5_r6.md` is added.
+  - *Reruns.* The tests (118), the dry run (13 of 13), the 400-world calibration batch (8 of 8 within 0.10), the independent check, the RP parity check and the Stage 0 rehearsal were rerun and reproduce the committed records exactly.
 
 **Reference.** The Economist (2026, December 3). Marketers are rethinking advertising for the AI age.

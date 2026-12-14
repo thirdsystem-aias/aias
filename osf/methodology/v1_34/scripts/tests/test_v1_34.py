@@ -766,7 +766,7 @@ class TestDecisionRecord(unittest.TestCase):
     def test_the_scanner_finds_neutral_tokens(self):
         for token in ("la" "ne X12", "the AIAS ru" "nner", "relayed by the con" "trol chat"):
             self.assertTrue(any(b.search(f"text {token} text") for b in self.BAD_NAMES), token)
-        for fine in ("a lane of traffic", "a runner", "control chat"):
+        for fine in ("a lane of traffic", "a runner", "con" "trol chat"):
             self.assertFalse(any(b.search(fine) for b in self.BAD_NAMES), fine)
 
     def test_no_internal_process_names_in_deposited_files(self):
@@ -1383,6 +1383,12 @@ class TestLockDayAndFrozenInputs(unittest.TestCase):
         late = "# T\n\n**r4.**\nLocked.\n\n" + "x\n" * 2000 + "| Status | r4 DRAFT. Not locked (s14) |\n"       # the old window of 3,000 characters missed this
         self.assertTrue(LM.lock_day_problems(late, "v1.34-prereg-r4", self._cfg()))
         self.assertTrue(LM.lock_day_problems(locked + "1. This file, with the DRAFT header changed.\n", "v1.34-prereg-r4", self._cfg()))
+        status = "# T\n\n**r4.**\nLocked.\n\n## §1\n| Status | r4 DRAFT. Not locked (s14) |\n"
+        self.assertEqual([p.split(" does not")[0] for p in LM.lock_day_problems(status, "v1.34-prereg-r4", self._cfg())], ["the Status row of §1.1"])
+        item1 = locked + "\n## §14\n1. This file at its final revision, with the DRAFT header changed.\n"
+        self.assertEqual([p.split(" does not")[0] for p in LM.lock_day_problems(item1, "v1.34-prereg-r4", self._cfg())], ["section 14 item 1"])
+        both = "# T\n\n**r4 DRAFT.**\nNot locked.\n\n## §1\n| Status | r4 DRAFT. Not locked (s14) |\n"
+        self.assertEqual([p.split(" does not")[0] for p in LM.lock_day_problems(both, "v1.34-prereg-r4", self._cfg())], ["the header", "the Status row of §1.1"])
         self.assertEqual(LM.lock_day_problems(locked + "\n## §20 Change log\n- r0 old path ..._DRAFT_r0.md\n", "v1.34-prereg-r4", self._cfg()), [])
         self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-r4", self._cfg(T6_SCORED_TAG=None)))
         self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-r4", self._cfg(T6_LOCK_TAG=None)))

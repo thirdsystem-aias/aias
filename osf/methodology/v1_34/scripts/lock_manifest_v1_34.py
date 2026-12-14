@@ -136,8 +136,20 @@ def lock_day_problems(prereg_text=None, tag=None, cfg=None):
     else:
         head = text.split("\n## §20", 1)[0]          # the whole text before the change log (which holds the old r0 path with DRAFT)
         locked = re.search(r"\*\*r%s\b[^*\n]*\.\*\*" % m.group(1), head)
-        if "Not locked" in head or re.search(r"\bDRAFT\b", head) or not locked:
-            out.append(f"the header does not read as locked revision r{m.group(1)} (it must name r{m.group(1)}, without DRAFT or Not locked)")
+        hits = []                                       # where DRAFT or Not locked still stands, named once each
+        in_header = True
+        for i, ln in enumerate(head.splitlines(), 1):
+            if ln.startswith("## "):
+                in_header = False
+            if "Not locked" in ln or re.search(r"\bDRAFT\b", ln):
+                where = ("the header" if in_header else "the Status row of §1.1" if ln.startswith("| Status")
+                         else "section 14 item 1" if ln.startswith("1. This file") else f"line {i}")
+                if where not in hits:
+                    hits.append(where)
+        for where in hits:
+            out.append(f"{where} does not read as locked revision r{m.group(1)} (it must name r{m.group(1)}, without DRAFT or Not locked)")
+        if not locked and "the header" not in hits:
+            out.append(f"the header does not name locked revision r{m.group(1)}")
     for name in ("T6_ACQ_TAG", "T6_SCORED_TAG", "T6_LOCK_TAG"):
         if not getattr(cfg, name, None):
             out.append(f"{name} is not pinned in the config")
