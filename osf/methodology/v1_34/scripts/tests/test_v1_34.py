@@ -1,4 +1,4 @@
-"""v1.34 r4 tests: pins, config against the imported constants, the gate over every verdict combination, panel logic and the
+"""v1.34 r5 tests: pins, config against the imported constants, the gate over every verdict combination, panel logic and the
 one-provider rule, the consequence row against the text, Stage 0's guard, the Google-never-read fixtures, unit tests of the
 loader and the counts, RP1 parity against v1.13 S2 (t4) and v0.45's component_leg (S1), the lock manifest and the P6 stub.
 Offline. Data-dependent tests skip unless AIAS_V42_DIR / AIAS_V45_DIR point at the archived folders.
@@ -760,16 +760,24 @@ class TestDecisionRecord(unittest.TestCase):
         code = "\n".join(p.read_text(encoding="utf-8") for p in HERE.parent.glob("*.py"))
         self.assertNotRegex(code, r"""\[["']go["']\]""")
 
+    BAD_NAMES = (re.compile(r"\bla" r"ne\s+[A-Z]\d+\b"), re.compile(r"\bthe AIAS ru" r"nner\b"),
+                 re.compile(r"relayed by the con" r"trol chat"))
+
+    def test_the_scanner_finds_neutral_tokens(self):
+        for token in ("la" "ne X12", "the AIAS ru" "nner", "relayed by the con" "trol chat"):
+            self.assertTrue(any(b.search(f"text {token} text") for b in self.BAD_NAMES), token)
+        for fine in ("a lane of traffic", "a runner", "control chat"):
+            self.assertFalse(any(b.search(fine) for b in self.BAD_NAMES), fine)
+
     def test_no_internal_process_names_in_deposited_files(self):
-        bad = ("la" + "ne W49", "la" + "ne W50", "la" + "ne W51", "the AIAS ru" + "nner", "relayed by the con" + "trol chat")
         files = list((REPO / CFG.PREREG_DIR).rglob("*")) + list(HERE.parent.rglob("*.py")) + [REPO / CFG.DECISION_FILE]
         for p in files:
             if p.is_file() and p.suffix in (".md", ".py", ".json", ".txt"):
                 if p == Path(__file__).resolve():
                     continue
-                t = p.read_text(encoding="utf-8")
-                for b in bad:
-                    self.assertNotIn(b, t, f"{p.name}: {b}")
+                body = p.read_text(encoding="utf-8")
+                for b in self.BAD_NAMES:
+                    self.assertIsNone(b.search(body), f"{p.name}: {b.pattern}")
 
 
 class TestManifestRecords(unittest.TestCase):
@@ -902,49 +910,111 @@ class TestB3ScoredTag(unittest.TestCase):
     def test_refuses_when_the_scored_tag_is_not_on_origin(self):
         with tempfile.TemporaryDirectory() as d:
             work, git = _throwaway_repo(d, ["v0.47-acquisition-locked"])
-            sc = {"checks": [{"tags_found": [CFG.PREREG_TAG]}]}
             with mock.patch.object(S, "git", git), mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), \
                     mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"):
                 with self.assertRaisesRegex(SC.Refused, "scored tag"):
-                    SC.guard_t6_pins("v0.47-acquisition-locked", sc)
+                    SC.guard_t6_pins("v0.47-acquisition-locked")
 
     def test_passes_with_both_tags_on_a_throwaway_origin(self):
         with tempfile.TemporaryDirectory() as d:
             work, git = _throwaway_repo(d, ["v0.47-acquisition-locked", "v0.47-scoring-locked"])
-            sc = {"checks": [{"tags_found": [CFG.PREREG_TAG]}]}
             with mock.patch.object(S, "git", git), mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), \
                     mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"):
-                self.assertTrue(SC.guard_t6_pins("v0.47-acquisition-locked", sc))
+                self.assertTrue(SC.guard_t6_pins("v0.47-acquisition-locked"))
 
     def test_refuses_when_the_acquisition_tag_is_missing_or_unnamed(self):
         with tempfile.TemporaryDirectory() as d:
             work, git = _throwaway_repo(d, ["v0.47-scoring-locked"])
-            sc = {"checks": [{"tags_found": [CFG.PREREG_TAG]}]}
             with mock.patch.object(S, "git", git), mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), \
                     mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"):
                 with self.assertRaisesRegex(SC.Refused, "acquisition"):
-                    SC.guard_t6_pins("v0.47-acquisition-locked", sc)
+                    SC.guard_t6_pins("v0.47-acquisition-locked")
                 with self.assertRaises(SC.Refused):
-                    SC.guard_t6_pins("another-tag", sc)
+                    SC.guard_t6_pins("another-tag")
 
 
-class TestS5StartCheck(unittest.TestCase):
-    """B2 / S5: the first entry of t6's start-of-collection check must list this study's tag."""
+class TestR2LockReading(unittest.TestCase):
+    """R2: the lock reading. The last successful entry of t6's start-of-collection check before t6's first call decides for the tag;
+    a failed origin check counts for neither; the anchor must precede the first call."""
+    T = CFG.PREREG_TAG
+    FIRST = "2027-02-12T06:00:00Z"
+    ANCHOR = "2027-02-01T00:00:00Z"
 
-    def test_first_entry_decides(self):
-        tag = CFG.PREREG_TAG
-        self.assertTrue(SC.start_check_lists_tag({"checks": [{"tags_found": [tag]}, {"tags_found": []}]}, tag))
-        self.assertFalse(SC.start_check_lists_tag({"checks": [{"tags_found": []}, {"tags_found": [tag]}]}, tag))
-        self.assertFalse(SC.start_check_lists_tag({"checks": []}, tag))
-        self.assertFalse(SC.start_check_lists_tag(None, tag))
+    @staticmethod
+    def _e(utc, ok=True, tags=None):
+        return {"utc": utc, "origin_check_ok": ok, "tags_found": tags}
 
-    def test_stage1_refuses_without_the_tag_in_the_start_check(self):
+    def _read(self, entries, anchor=None):
+        return SC.lock_reading({"checks": entries}, self.FIRST, anchor or self.ANCHOR, self.T)
+
+    def test_a_failed_first_entry_followed_by_a_listing_entry_is_in_time(self):
+        self.assertEqual(self._read([self._e("2027-02-12T05:00:00+00:00", False, None),
+                                     self._e("2027-02-12T05:30:00+00:00", True, [self.T])]), "in time")
+
+    def test_only_failed_entries_leave_the_anchor_to_decide(self):
+        self.assertEqual(self._read([self._e("2027-02-12T05:00:00+00:00", False, None)]), "in time")
+        self.assertEqual(self._read([]), "in time")
+        self.assertEqual(SC.lock_reading(None, self.FIRST, self.ANCHOR, self.T), "in time")
+
+    def test_a_successful_entry_before_the_first_call_without_the_tag_is_a_slip(self):
+        self.assertEqual(self._read([self._e("2027-02-12T05:00:00+00:00", True, [])]), "slip")
+        self.assertEqual(self._read([self._e("2027-02-12T05:00:00+00:00", True, ["v1.34-prereg-r3"])]), "slip")
+
+    def test_the_last_successful_entry_before_the_first_call_decides(self):
+        self.assertEqual(self._read([self._e("2027-02-12T04:00:00+00:00", True, []),
+                                     self._e("2027-02-12T05:00:00+00:00", True, [self.T])]), "in time")
+        self.assertEqual(self._read([self._e("2027-02-12T04:00:00+00:00", True, [self.T]),
+                                     self._e("2027-02-12T05:00:00+00:00", True, [])]), "slip")
+
+    def test_an_entry_written_after_the_first_call_does_not_change_a_slip(self):
+        self.assertEqual(self._read([self._e("2027-02-12T05:00:00+00:00", True, []),
+                                     self._e("2027-02-12T07:00:00+00:00", True, [self.T])]), "slip")
+
+    def test_an_anchor_written_after_the_first_call_is_a_slip(self):
+        listing = [self._e("2027-02-12T05:00:00+00:00", True, [self.T])]
+        self.assertEqual(self._read(listing, anchor="2027-02-12T06:30:00Z"), "slip")
+        self.assertEqual(self._read(listing, anchor="2027-02-12T06:00:00Z"), "slip")
+        self.assertEqual(SC.lock_reading({"checks": listing}, self.FIRST, None, self.T), "slip")
+
+    def _repo_with_commits(self, d):
+        work, git = _throwaway_repo(d, ["v0.47-acquisition-locked"])
+        return work
+
+    def test_a_check_missing_at_both_tags_refuses_and_names_the_file(self):
         with tempfile.TemporaryDirectory() as d:
-            work, git = _throwaway_repo(d, ["v0.47-acquisition-locked", "v0.47-scoring-locked"])
-            with mock.patch.object(S, "git", git), mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), \
-                    mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"):
-                with self.assertRaisesRegex(SC.Refused, "start-of-collection"):
-                    SC.guard_t6_pins("v0.47-acquisition-locked", {"checks": [{"tags_found": []}]})
+            work = self._repo_with_commits(d)
+            run = lambda *a: subprocess.run(["git", "-C", str(work), *a], check=True, capture_output=True)
+            run("tag", "v0.47-scoring-locked")
+            with mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"), \
+                    mock.patch.object(CFG, "T6_START_CHECK_PATH", "osf/v47/data/start_check.json"):
+                with self.assertRaisesRegex(SC.Refused, "osf/v47/data/start_check.json"):
+                    SC.read_start_check_at_tags(work)
+
+    def test_the_check_is_read_at_the_scored_tag_when_it_is_not_at_the_acquisition_tag(self):
+        with tempfile.TemporaryDirectory() as d:
+            work = self._repo_with_commits(d)
+            run = lambda *a: subprocess.run(["git", "-C", str(work), *a], check=True, capture_output=True)
+            rel = "osf/v47/data/start_check.json"
+            (work / rel).parent.mkdir(parents=True, exist_ok=True)
+            (work / rel).write_text(json.dumps({"checks": [self._e("2027-02-12T05:00:00+00:00", True, [self.T])]}))
+            run("add", "-A")
+            run("commit", "-q", "-m", "check")
+            run("tag", "v0.47-scoring-locked")
+            with mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"), \
+                    mock.patch.object(CFG, "T6_START_CHECK_PATH", rel):
+                doc, ref = SC.read_start_check_at_tags(work)
+            self.assertEqual(ref, "v0.47-scoring-locked")
+            self.assertEqual(self._read(doc["checks"]), "in time")
+            run("tag", "-f", "v0.47-acquisition-locked")                  # now the check is also at the acquisition tag
+            with mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"), \
+                    mock.patch.object(CFG, "T6_START_CHECK_PATH", rel):
+                self.assertEqual(SC.read_start_check_at_tags(work)[1], "v0.47-acquisition-locked")
+
+    def test_stage1_reads_the_lock_before_the_stage_0_time(self):
+        import inspect
+        src = inspect.getsource(SC.run_stage1)
+        self.assertLess(src.index("lock_reading("), src.index("check_stage0_time("))
+        self.assertLess(src.index("first_call = first_call_of("), src.index("lock_reading("))
 
 
 class TestB4S0Comparators(unittest.TestCase):
@@ -1130,13 +1200,19 @@ class TestS4Undetermined(unittest.TestCase):
             with self.assertRaises(SC.Refused):
                 SC.run_undetermined(self._ns(d, "refused"), log_path=log)
 
-    def test_lock_slip_needs_a_start_check_without_the_tag(self):
+    def test_lock_slip_needs_a_slipped_lock_reading(self):
+        first, anchor = "2027-02-12T06:00:00Z", "2027-02-01T00:00:00Z"
+        ent = lambda tags: {"checks": [{"utc": "2027-02-12T05:00:00+00:00", "origin_check_ok": True, "tags_found": tags}]}
         with tempfile.TemporaryDirectory() as d:
-            ok = {"checks": [{"tags_found": [CFG.PREREG_TAG]}]}
             with self.assertRaises(SC.Refused):
-                SC.run_undetermined(self._ns(d, "lock-slip"), start_check=ok)
-            slipped = {"checks": [{"tags_found": []}]}
-            out = SC.run_undetermined(self._ns(d, "lock-slip"), start_check=slipped)
+                SC.run_undetermined(self._ns(d, "lock-slip"), start_check=ent([CFG.PREREG_TAG]), first_call=first, anchor_utc=anchor)
+            with self.assertRaises(SC.Refused):                      # no --t6-raw and no first call given
+                SC.run_undetermined(self._ns(d, "lock-slip"), start_check=ent([]))
+            out = SC.run_undetermined(self._ns(d, "lock-slip"), start_check=ent([]), first_call=first, anchor_utc=anchor)
+            self.assertEqual(json.loads(Path(out).read_text(encoding="utf-8"))["status"], "LOCK SLIP")
+        with tempfile.TemporaryDirectory() as d:                      # a late anchor is a slip although the check lists the tag
+            out = SC.run_undetermined(self._ns(d, "lock-slip"), start_check=ent([CFG.PREREG_TAG]), first_call=first,
+                                      anchor_utc="2027-02-12T07:00:00Z")
             self.assertEqual(json.loads(Path(out).read_text(encoding="utf-8"))["status"], "LOCK SLIP")
 
 
@@ -1212,6 +1288,86 @@ class TestS7ArmProvenance(unittest.TestCase):
                     SC.run_stage1(ns)
 
 
+class TestR1ArmTwoTags(unittest.TestCase):
+    """R1: the arm's raw file is read at its acquisition tag, its coded tables at its coding tag, committed later."""
+
+    def _arm_repo(self, d, coding_tag=True):
+        work, git = _throwaway_repo(d, [])
+        run = lambda *a: subprocess.run(["git", "-C", str(work), *a], check=True, capture_output=True)
+        raw_rel, coded_rel = CFG.P6_ARM_RAW_PATH, f"{CFG.P6_ARM_CODED_DIR}/arm_a.csv"
+        (work / raw_rel).parent.mkdir(parents=True, exist_ok=True)
+        (work / raw_rel).write_text('{"a": 1}\n')
+        run("add", "-A")
+        run("commit", "-q", "-m", "raw")
+        run("tag", CFG.P6_ARM_TAG)
+        run("push", "-q", "origin", f"refs/tags/{CFG.P6_ARM_TAG}")
+        (work / coded_rel).parent.mkdir(parents=True, exist_ok=True)
+        (work / coded_rel).write_text("call_id,x\n1,2\n")             # coded after the raw file was tagged
+        run("add", "-A")
+        run("commit", "-q", "-m", "coded")
+        if coding_tag:
+            run("tag", CFG.P6_ARM_CODED_TAG)
+            run("push", "-q", "origin", f"refs/tags/{CFG.P6_ARM_CODED_TAG}")
+        raw, coded = Path(d) / "arm_raw.jsonl", Path(d) / "arm_coded"
+        coded.mkdir()
+        raw.write_text('{"a": 1}\n')
+        (coded / "arm_a.csv").write_text("call_id,x\n1,2\n")
+        return work, git, raw, coded
+
+    def test_the_two_tags_are_distinct_and_outside_the_prereg_pattern(self):
+        self.assertNotEqual(CFG.P6_ARM_TAG, CFG.P6_ARM_CODED_TAG)
+        for tag in (CFG.P6_ARM_TAG, CFG.P6_ARM_CODED_TAG):
+            self.assertFalse(re.match(r"v1\.34-prereg-r", tag))
+
+    def test_raw_at_the_first_tag_and_coded_tables_at_the_second_pass(self):
+        with tempfile.TemporaryDirectory() as d:
+            work, git, raw, coded = self._arm_repo(d)
+            with mock.patch.object(S, "git", git):
+                SC.check_p6_arm(raw, coded, work)
+
+    def test_a_missing_coding_tag_refuses(self):
+        with tempfile.TemporaryDirectory() as d:
+            work, git, raw, coded = self._arm_repo(d, coding_tag=False)
+            with mock.patch.object(S, "git", git):
+                with self.assertRaisesRegex(SC.Refused, "coding-locked"):
+                    SC.check_p6_arm(raw, coded, work)
+
+    def test_comparing_the_coded_tables_at_the_first_tag_refuses(self):
+        with tempfile.TemporaryDirectory() as d:
+            work, git, raw, coded = self._arm_repo(d)
+            with mock.patch.object(S, "git", git), mock.patch.object(CFG, "P6_ARM_CODED_TAG", CFG.P6_ARM_TAG):
+                with self.assertRaisesRegex(SC.Refused, "is not the object"):
+                    SC.check_p6_arm(raw, coded, work)
+
+    def test_an_edited_coded_table_refuses(self):
+        with tempfile.TemporaryDirectory() as d:
+            work, git, raw, coded = self._arm_repo(d)
+            (coded / "arm_a.csv").write_text("call_id,x\n1,3\n")
+            with mock.patch.object(S, "git", git):
+                with self.assertRaisesRegex(SC.Refused, "is not the object"):
+                    SC.check_p6_arm(raw, coded, work)
+
+    def test_only_one_of_the_two_arm_arguments_refuses_cleanly(self):
+        with self.assertRaises(SC.SchemaFailure):
+            SC.check_p6_arm("x.jsonl", None)
+        with self.assertRaises(SC.SchemaFailure):
+            SC.check_p6_arm(None, "dir")
+        with tempfile.TemporaryDirectory() as d:
+            raw, coded = Path(d) / "raw.jsonl", Path(d) / "coded"
+            raw.write_text("{}\n")
+            coded.mkdir()
+            (Path(d) / "cov.csv").write_text("x")
+            (Path(d) / "s0.json").write_text("{}")
+            for arm_raw, arm_coded in ((str(raw), None), (None, str(coded))):
+                ns = type("N", (), dict(out=str(Path(d) / "out"), stage0=str(Path(d) / "s0.json"), stage0_commit="0" * 40, t6_tag="t",
+                                        t6_raw=str(raw), t6_coded=str(coded), cov=str(Path(d) / "cov.csv"), p6_arm_raw=arm_raw,
+                                        p6_arm_coded=arm_coded, t6_coded_sq=None))()
+                with mock.patch.object(SC, "guard_stage1", return_value=("c" * 40, "2027-02-01T00:00:00Z")), \
+                        mock.patch.object(SC, "check_named_files_at_ref", return_value=1):
+                    with self.assertRaises(SC.SchemaFailure):
+                        SC.run_stage1(ns)
+
+
 class TestLockDayAndFrozenInputs(unittest.TestCase):
     """N8 and decision 4: the writer checks that the tag, the header and t6's pins agree; t6's locked text joins the frozen inputs."""
 
@@ -1224,6 +1380,10 @@ class TestLockDayAndFrozenInputs(unittest.TestCase):
         self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-r5", self._cfg()))             # header names r4, tag names r5
         self.assertTrue(LM.lock_day_problems("# T\n\n**r4 DRAFT.**\nNot locked.\n", "v1.34-prereg-r4", self._cfg()))
         self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-rN", self._cfg()))
+        late = "# T\n\n**r4.**\nLocked.\n\n" + "x\n" * 2000 + "| Status | r4 DRAFT. Not locked (s14) |\n"       # the old window of 3,000 characters missed this
+        self.assertTrue(LM.lock_day_problems(late, "v1.34-prereg-r4", self._cfg()))
+        self.assertTrue(LM.lock_day_problems(locked + "1. This file, with the DRAFT header changed.\n", "v1.34-prereg-r4", self._cfg()))
+        self.assertEqual(LM.lock_day_problems(locked + "\n## §20 Change log\n- r0 old path ..._DRAFT_r0.md\n", "v1.34-prereg-r4", self._cfg()), [])
         self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-r4", self._cfg(T6_SCORED_TAG=None)))
         self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-r4", self._cfg(T6_LOCK_TAG=None)))
 

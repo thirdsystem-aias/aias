@@ -1,4 +1,4 @@
-v1.34 P6 contingent arm: specification (pre-registration sections 9.7 and 11, r4 wording).
+v1.34 P6 contingent arm: specification (pre-registration sections 9.7 and 11, r5 wording).
 
 Status: NOT CODED. The arm's collection script cannot be coded until the t6 pre-registration locks, because its probe wording, call
 identifiers, run counts and file names come from that lock. This file records what the arm must do. p6_arm_v1_34.py is a stub
@@ -30,8 +30,9 @@ Rules the future code must follow
      for every kept model (the scorer's whole_runs).
   7. Provenance. The arm's script is a fork of t6's locked acquisition script at t6's lock tag, with only the call list, the file names
      and the ledger changed (calls, decoding and guards as t6's). It is tested and recorded in a dated DEVIATIONS entry before its first
-     call. Its raw file is committed and tagged v1.34-p6-acquisition-locked (a name outside v1.34-prereg-r*) before coding. Stage 1 checks
-     --p6-arm-raw and --p6-arm-coded against that tag, as it checks t6's files.
+     call. Its raw file is committed and tagged v1.34-p6-acquisition-locked before coding, and its coded tables are committed and tagged
+     v1.34-p6-coding-locked before Stage 1 (both names outside v1.34-prereg-r*). Stage 1 checks --p6-arm-raw at the first tag and
+     --p6-arm-coded at the second, as it checks t6's files at t6's two tags.
   8. Its records carry the t6 reference pattern, so Stage 0's guard sees them. Stage 0 stays frozen before any t6 record exists.
 
 Open until the t6 lock: file names, call identifiers, run counts, the arm's identifier in the t6 records, and its collection script.

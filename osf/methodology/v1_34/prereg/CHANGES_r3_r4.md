@@ -8,7 +8,7 @@ r4 is still a draft, with no lock. The revision applies the independent final ch
 - **B2** The lock-slip rule is keyed to t₆'s first call. t₆'s start-of-collection check decides, the availability record is record only, the anchor counts as part of the lock, and no other tag matching `v1.34-prereg-r*` is pushed. §14's Timeline and §10 item 1 say that steps 1 to 7 end before t₆'s first call. Stage 1 refuses unless the first entry of that check lists the tag (S5).
 - **B3** Stage 1 pins t₆'s scored tag name (`T6_SCORED_TAG`, `v0.47-scoring-locked` in t₆ r5) in place of a commit, refuses unless that tag and t₆'s acquisition-locked tag are on origin, and reads t₆'s coded tables at the scored tag. §3.1, §9.2 and §14 item 8 follow.
 - **B4** The S0 comparators P and C\* use the models with an answered search-off Phase A record, so t₆'s block 4x arms never enter (§2.3 choice 4, §3.1). Test added.
-- **B5** The v0.19 bullet of §16 conforms to the corrected v0.19 record: the parent of AKG in the author's employer's group since 2017, the correction of November 10, 2026 (Denon owned by Harman International since September 23, 2025, so the registry includes one brand of the author's employer's group), and the corrected record superseding the year in the v0.19 pre-registration.
+- **B5** The v0.19 bullet of §16 conforms to the corrected v0.19 record.
 
 ## Items to fix before the lock
 

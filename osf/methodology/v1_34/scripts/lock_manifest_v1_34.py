@@ -134,9 +134,9 @@ def lock_day_problems(prereg_text=None, tag=None, cfg=None):
     if not m:
         out.append(f"PREREG_TAG {tag!r} is not of the form v1.34-prereg-rN")
     else:
-        head = text[:3000]
+        head = text.split("\n## §20", 1)[0]          # the whole text before the change log (which holds the old r0 path with DRAFT)
         locked = re.search(r"\*\*r%s\b[^*\n]*\.\*\*" % m.group(1), head)
-        if "Not locked" in head or "DRAFT" in head or not locked:
+        if "Not locked" in head or re.search(r"\bDRAFT\b", head) or not locked:
             out.append(f"the header does not read as locked revision r{m.group(1)} (it must name r{m.group(1)}, without DRAFT or Not locked)")
     for name in ("T6_ACQ_TAG", "T6_SCORED_TAG", "T6_LOCK_TAG"):
         if not getattr(cfg, name, None):

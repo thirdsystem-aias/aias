@@ -179,6 +179,7 @@ T6_RAW_PATH = "osf/v47/data/t6_raw.jsonl"            # [VERIFY AT LOCK] t6 r5 se
 T6_CODED_DIR = "osf/v47/data/coded"                  # [VERIFY AT LOCK] t6's coded tables, compared by this folder at T6_SCORED_TAG
 T6_START_CHECK_PATH = "osf/v47/data/t6_v1_34_start_check_v0_47.json"   # [VERIFY AT LOCK] which t6 ref holds it (read at T6_ACQ_TAG)
 P6_ARM_TAG = "v1.34-p6-acquisition-locked"           # the arm's raw file is committed and tagged under this name before coding (outside v1.34-prereg-r*)
+P6_ARM_CODED_TAG = "v1.34-p6-coding-locked"          # the arm's coded tables are committed and tagged under this name before Stage 1 (outside v1.34-prereg-r*)
 P6_ARM_RAW_PATH = "osf/methodology/v1_34/p6_arm/p6_arm_raw_v1_34.jsonl"
 P6_ARM_CODED_DIR = "osf/methodology/v1_34/p6_arm/coded"
 CATEGORY_CALLS_PER_RUN = 30                          # 30 category questions per run and model: a run is whole when all 30 were sent

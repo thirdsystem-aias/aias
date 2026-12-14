@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""score_v1_34.py -- AIAS(TM) v1.34 Grounding redesign scorer (pre-registration r4 DRAFT, 2026-12-13). No model is called.
+"""score_v1_34.py -- AIAS(TM) v1.34 Grounding redesign scorer (pre-registration r5 DRAFT, 2026-12-13). No model is called.
 
 G*_cite is v1.13's own-site share G* computed on the sources an answer CITES (search.citations) in place of the sources the
 search tool retrieved, on the Anthropic and OpenAI models' search-on answers only. Everything shared with earlier studies is
@@ -783,6 +783,19 @@ def check_named_files_at_ref(pairs, ref, repo=None):
     return n
 
 
+def check_p6_arm(arm_raw, arm_coded, repo=None):
+    """S7 / R1: the arm's raw file is the object at its acquisition tag and its coded tables are the objects at its coding tag
+    (two tags, as t6's files are read at t6's two tags). Both arguments are needed, or neither is given."""
+    if not (arm_raw and arm_coded):
+        raise SchemaFailure("SCHEMA FAILURE: the P6 arm needs both its raw records and its coded tables, or neither")
+    for tag in (CFG.P6_ARM_TAG, CFG.P6_ARM_CODED_TAG):
+        if not S.tag_commit_on_origin(tag):
+            raise Refused(f"REFUSED: the P6 arm's tag {tag!r} is not on origin, so its records are not checked.")
+    check_named_files_at_ref([(arm_raw, CFG.P6_ARM_RAW_PATH)], CFG.P6_ARM_TAG, repo)
+    check_named_files_at_ref([(f, f"{CFG.P6_ARM_CODED_DIR}/{f.name}") for f in sorted(Path(arm_coded).glob("*.csv"))],
+                             CFG.P6_ARM_CODED_TAG, repo)
+
+
 def read_start_check(ref=None, repo=None):
     """t6's start-of-collection check (t6 r5 section 1.2 item 6) as the git object at `ref` (its acquisition-locked tag; which t6 ref
     holds it is a lock-day confirmation). Returns the parsed JSON or None when absent."""
@@ -797,36 +810,65 @@ def read_start_check(ref=None, repo=None):
         return None
 
 
-def start_check_lists_tag(doc, tag=None):
-    """S5 / B2: the FIRST entry of t6's start-of-collection check lists this study's tag (the check that decides the lock slip)."""
+def read_start_check_at_tags(repo=None):
+    """R2: t6's start-of-collection check, read at t6's acquisition-locked tag or, if it is not there, at t6's scored tag. Returns
+    (document, the tag it was read at). A check missing at both tags is an input to correct and refuses, naming the file."""
+    for ref in (CFG.T6_ACQ_TAG, CFG.T6_SCORED_TAG):
+        if ref:
+            doc = read_start_check(ref, repo)
+            if doc is not None:
+                return doc, ref
+    raise Refused(f"REFUSED: t6's start-of-collection check ({CFG.T6_START_CHECK_PATH}) is missing at t6's acquisition-locked tag "
+                  f"({CFG.T6_ACQ_TAG}) and at its scored tag ({CFG.T6_SCORED_TAG}): an input to correct.")
+
+
+def lock_reading(check_doc, first_call, anchor_utc, tag=None):
+    """Section 10. The anchor must precede t6's first call. The start-of-collection check decides on the tag: the last entry
+    written before the first call whose origin check succeeded lists the tag, or the lock slipped. A failed origin check
+    counts for neither; with no entry that counts, the anchor's own check of the tag on origin stands.
+    Returns "in time" or "slip"."""
     tag = tag or CFG.PREREG_TAG
-    checks = (doc or {}).get("checks") or []
-    return bool(checks) and tag in (checks[0].get("tags_found") or [])
+    t1 = parse_utc(first_call)
+    if not anchor_utc or parse_utc(anchor_utc) >= t1:
+        return "slip"
+    ok = [c for c in ((check_doc or {}).get("checks") or [])
+          if c.get("origin_check_ok") is True and c.get("utc") and parse_utc(c["utc"]) < t1]
+    return "slip" if ok and tag not in (ok[-1].get("tags_found") or []) else "in time"
 
 
-def guard_t6_pins(t6_tag, start_check=None):
-    """t6's two tag names are pinned in the config, the named acquisition tag is the pinned one, both tags are on origin, and the
-    first entry of t6's start-of-collection check lists this study's tag (B3, S5, section 10)."""
+def anchor_recorded_utc():
+    """The anchor file's recorded_utc (None when the anchor is missing or carries none)."""
+    p = REPO / CFG.ANCHOR
+    if not p.exists():
+        return None
+    return json.loads(p.read_text(encoding="utf-8")).get("recorded_utc")
+
+
+def first_call_of(raw_path):
+    """t6's first call: the earliest started_utc in t6's raw file."""
+    recs = A.read_jsonl(raw_path)
+    return min(r["started_utc"] for r in recs if r.get("started_utc"))
+
+
+def guard_t6_pins(t6_tag):
+    """t6's two tag names are pinned in the config, the named acquisition tag is the pinned one, and both tags are on origin
+    (B3, section 10). The lock reading (R2) follows in Stage 1, once t6's first call is known."""
     if not CFG.T6_ACQ_TAG or not CFG.T6_SCORED_TAG:
         raise Refused("REFUSED: t6's acquisition-locked tag and scored tag are not pinned in the config (a lock-day item).")
     if t6_tag != CFG.T6_ACQ_TAG or not S.tag_commit_on_origin(t6_tag):
         raise Refused(f"REFUSED: t6's tag {t6_tag!r} is not the pinned {CFG.T6_ACQ_TAG!r} on origin (t6 not acquisition-locked).")
     if not S.tag_commit_on_origin(CFG.T6_SCORED_TAG):
         raise Refused(f"REFUSED: t6's scored tag {CFG.T6_SCORED_TAG!r} is not on origin (t6 not scored), so its coded tables cannot be read.")
-    sc = start_check if start_check is not None else read_start_check(t6_tag)
-    if not start_check_lists_tag(sc):
-        raise Refused(f"REFUSED: the first entry of t6's start-of-collection check does not list {CFG.PREREG_TAG}: the lock was not in time "
-                      "(section 10, lock slip).")
     return True
 
 
-def guard_stage1(stage0_file, stage0_commit, t6_tag, out_dir, start_check=None):
+def guard_stage1(stage0_file, stage0_commit, t6_tag, out_dir):
     """Stage 1 refuses before the lock; unless t6's pinned acquisition-locked tag is the one named and is on origin, and t6's pinned
-    scored tag is on origin; unless the first entry of t6's start-of-collection check lists this study's tag; unless Stage 0
+    scored tag is on origin; unless Stage 0
     is the official file at the official path, written by the locked scorer, committed after the lock commit at a commit that is
     on origin with its recorded SHA-256; and if its output folder is not empty. Returns the lock commit and Stage 0's commit time."""
     commit = guard_lock()
-    guard_t6_pins(t6_tag, start_check)
+    guard_t6_pins(t6_tag)
     rel = Path(stage0_file).resolve().relative_to(REPO).as_posix()
     st0 = json.loads(Path(stage0_file).read_text(encoding="utf-8"))
     locked = git("show", f"{commit}:{CFG.SCRIPTS_DIR}/score_v1_34.py")
@@ -1184,10 +1226,11 @@ def undetermined_doc(reason, text):
             "note": "no per-unit table and no units_sha256: no test was scored (section 10)"}
 
 
-def run_undetermined(a, start_check=None, log_path=None):
+def run_undetermined(a, start_check=None, log_path=None, first_call=None, anchor_utc=None):
     """`--stage 1 --undetermined refused|lock-slip` (S4): writes stage1/stage1_v1_34.json once, GR UNDETERMINED, status REFUSED or
     LOCK SLIP, the refusal text, prereg_tag and the scorer's SHA-256, no table. 'refused' needs a logged Stage 1 refusal;
-    'lock-slip' needs t6's start-of-collection check, whose first entry does not list this study's tag."""
+    'lock-slip' needs the lock reading of section 10 to be a slip (t6's raw file via --t6-raw, t6's start-of-collection check and the
+    anchor's time)."""
     reason = a.undetermined
     if reason not in UNDETERMINED_REASONS:
         raise Refused("REFUSED: --undetermined takes refused or lock-slip.")
@@ -1201,10 +1244,18 @@ def run_undetermined(a, start_check=None, log_path=None):
             raise Refused("REFUSED: no logged Stage 1 refusal supports an UNDETERMINED record.")
         text = lines[-1].split("\t", 1)[-1]
     else:
-        sc = start_check if start_check is not None else read_start_check()
-        if sc is None or start_check_lists_tag(sc):
-            raise Refused("REFUSED: t6's start-of-collection check is missing or lists this study's tag, so the lock did not slip.")
-        text = f"the first entry of t6's start-of-collection check does not list {CFG.PREREG_TAG}"
+        if first_call is None:
+            raw = getattr(a, "t6_raw", None)
+            if not raw or not Path(raw).is_file():
+                raise Refused("REFUSED: --undetermined lock-slip needs --t6-raw, t6's raw file.")
+            check_named_files_at_ref([(raw, CFG.T6_RAW_PATH)], CFG.T6_ACQ_TAG)
+            first_call = first_call_of(raw)
+        sc = start_check if start_check is not None else read_start_check_at_tags()[0]
+        anchor_utc = anchor_utc if anchor_utc is not None else anchor_recorded_utc()
+        if lock_reading(sc, first_call, anchor_utc) != "slip":
+            raise Refused("REFUSED: the lock reading of section 10 is in time, so the lock did not slip.")
+        text = (f"the lock was not in time: t6's start-of-collection check or the anchor's time shows {CFG.PREREG_TAG} "
+                f"was not on origin before t6's first call at {first_call}")
     write_json(out, undetermined_doc(reason, text))
     return out
 
@@ -1220,15 +1271,14 @@ def run_stage1(a):
     coded_files = sorted(Path(a.t6_coded).glob("*.csv"))
     check_named_files_at_ref([(a.t6_raw, CFG.T6_RAW_PATH)], CFG.T6_ACQ_TAG)
     check_named_files_at_ref([(f, f"{CFG.T6_CODED_DIR}/{f.name}") for f in coded_files], CFG.T6_SCORED_TAG)
-    if a.p6_arm_raw or a.p6_arm_coded:                    # S7: the arm's files are objects at the arm's own tag
-        if not S.tag_commit_on_origin(CFG.P6_ARM_TAG):
-            raise Refused(f"REFUSED: the P6 arm's tag {CFG.P6_ARM_TAG!r} is not on origin, so its records are not checked.")
-        arm_files = sorted(Path(a.p6_arm_coded).glob("*.csv")) if a.p6_arm_coded else []
-        check_named_files_at_ref([(a.p6_arm_raw, CFG.P6_ARM_RAW_PATH)] + [(f, f"{CFG.P6_ARM_CODED_DIR}/{f.name}") for f in arm_files],
-                                 CFG.P6_ARM_TAG)
+    if a.p6_arm_raw or a.p6_arm_coded:                    # S7, R1: the arm's raw file at its acquisition tag, its coded tables at its coding tag
+        check_p6_arm(a.p6_arm_raw, a.p6_arm_coded)
     st0 = json.loads(Path(a.stage0).read_text(encoding="utf-8"))
-    t6_records = A.read_jsonl(a.t6_raw)
-    first_call = min(r["started_utc"] for r in t6_records if r.get("started_utc"))
+    first_call = first_call_of(a.t6_raw)
+    check_doc, check_ref = read_start_check_at_tags()     # R2: t6's raw file is verified at its acquisition tag above
+    if lock_reading(check_doc, first_call, anchor_recorded_utc()) == "slip":
+        raise Refused(f"REFUSED: the lock was not in time (section 10, lock slip): t6's start-of-collection check, read at {check_ref}, "
+                      f"or the anchor's time, shows {CFG.PREREG_TAG} was not on origin before t6's first call at {first_call}.")
     timing = check_stage0_time(st0, st0_time, first_call)
     t6, noarm = build_t6(a.t6_raw, a.t6_coded, units, classes, a.t6_coded_sq, a.p6_arm_raw, a.p6_arm_coded)
     g_cite, _ = S.gstar(t6["sets"]["cite"], units, CFG.FLOOR_C, "g")
@@ -1256,6 +1306,7 @@ def run_stage1(a):
            "seeds": CFG.SEEDS, "draws": {"permutation": CFG.N_PERM, "bootstrap_sep": CFG.N_BOOT_SEP,
                                          "bootstrap_retest": CFG.N_BOOT_RETEST},
            "coverage_input": {k: cov_src[k] for k in ("sha256", "verdicts_sha256", "rated_units", "column")},
+           "lock_reading": {"result": "in time", "start_check_read_at": check_ref},
            "stage0_sha256": sha256_file(a.stage0), "scorer_sha256": sha256_file(S.__file__),
            "score_v1_34_sha256": sha256_file(__file__), "t6_inputs_sha256": {"raw": sha256_file(a.t6_raw)}}
     ut = write_unit_rows(out_dir / CFG.STAGE1_UNITS_NAME, unit_rows(units, t6["sets"]["cite"], t6["kept"], t6["P"], t6["C"]))
