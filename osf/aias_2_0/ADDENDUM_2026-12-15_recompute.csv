@@ -2,7 +2,7 @@ id,statistic,study,published_as_printed,nov30_corrected,reproduced_published,tie
 A01,"CV-CPC with Presence, pooled |rho|, n = 38",v1.7,0.766,none,0.7664,0.7637,0.7678,0.7651,yes,-0.0012,scorer + data at v1.7-prereg-r3 / aias-2-0-data-locked (94f6618),yes,yes,yes,yes,0.7663523,0.7636625,0.7678211,0.7651325
 A02,"  95% interval, lower",v1.7,0.601,none,0.6014,0.5974,0.6052,0.5995,yes,-0.0019,scorer + data at v1.7-prereg-r3 / aias-2-0-data-locked (94f6618),yes,yes,yes,yes,0.6013849,0.5974064,0.6051945,0.5994895
 A03,"  95% interval, upper",v1.7,0.885,none,0.8848,0.8829,0.8853,0.8827,yes,-0.0022,scorer + data at v1.7-prereg-r3 / aias-2-0-data-locked (94f6618),yes,yes,yes,no,0.8848460,0.8828818,0.8853083,0.8826849
-A04,  p value,v1.7,2.0e-8,none,2.04e-08,2.45e-08,1.85e-08,2.22e-08,yes,,scorer + data at v1.7-prereg-r3 / aias-2-0-data-locked (94f6618),yes,no,no,no,2.042379e-08,2.449652e-08,1.847446e-08,2.218577e-08
+A04,  p value,v1.7,2.0e-8,none,2.04e-08,2.45e-08,1.85e-08,2.22e-08,yes,,scorer + data at v1.7-prereg-r3 / aias-2-0-data-locked (94f6618),yes,yes,yes,yes,2.042379e-08,2.449652e-08,1.847446e-08,2.218577e-08
 A05,"  per-category rho, v0.20",v1.7,0.939,none,0.9390,0.9390,0.9390,0.9390,no,+0.0000,scorer + data at v1.7-prereg-r3 / aias-2-0-data-locked (94f6618),yes,no,no,no,0.9390418,0.9390418,0.9390418,0.9390418
 A06,"  per-category rho, v0.21",v1.7,0.846,none,0.8458,0.8445,0.8458,0.8445,yes,-0.0013,scorer + data at v1.7-prereg-r3 / aias-2-0-data-locked (94f6618),yes,yes,yes,no,0.8458150,0.8445430,0.8458150,0.8445430
 A07,"  per-category rho, v0.22",v1.7,0.637,none,0.6368,0.6368,0.6368,0.6368,no,+0.0000,scorer + data at v1.7-prereg-r3 / aias-2-0-data-locked (94f6618),yes,no,no,no,0.6367667,0.6367667,0.6367667,0.6367667

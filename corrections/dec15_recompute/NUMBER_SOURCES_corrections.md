@@ -79,3 +79,7 @@ The README carries the note's values of record: 0.065 (RC B03), 0.685 (RC B01), 
 ## 5. v1.9 note
 
 -0.40 (the paper's quotation of -0.403, p. 4), eight candidates and the outcome "no composite" come from JR J01 and J46. Dates are those of the posted notes.
+
+## 6. Flag columns of the recompute table
+
+The four flag columns of `recompute.csv` come from the seven-decimal columns, compared at the printed precision of each row. Row A04 is printed in scientific notation (2.0e-8), so it is compared at one mantissa decimal: the four runs give 2.0e-8, 2.4e-8 (ties only), 1.8e-8 (apostrophe only) and 2.2e-8 (both), and all three move flags read yes. Totals over the 106 rows: 50 move at printed precision, 39 with ties alone, 35 with the apostrophe re-code alone. No posted text states these totals.

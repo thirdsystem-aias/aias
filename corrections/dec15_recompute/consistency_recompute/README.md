@@ -35,7 +35,7 @@ Nothing outside the listed folders is read.
 
 ## Outputs
 
-`results/recompute.csv` (106 rows, one per statistic) and `results/labels.csv`. The four value columns (`reproduced_published`, `ties_only`, `apostrophe_only`, `combined`) are rounded to the printed precision of the row (four decimals for most rows); the four `*_7dp` columns at the end give the same values to seven decimals, and the flag columns (`reproduces_at_printed_precision`, `moves_at_printed_precision`, `ties_moves_printed`, `apos_moves_printed`) are computed from those seven-decimal values, so a value near a rounding boundary is rounded once. Rerunning from this branch reproduces both byte for byte. The one known difference in raw scorer output is v1.8's `v1_8_verdicts.json`, whose pooled value differs in the 17th decimal place between runs (summation order); no CSV is affected.
+`results/recompute.csv` (106 rows, one per statistic) and `results/labels.csv`. The four value columns (`reproduced_published`, `ties_only`, `apostrophe_only`, `combined`) are rounded to the printed precision of the row (four decimals for most rows); the four `*_7dp` columns at the end give the same values to seven decimals, and the flag columns (`reproduces_at_printed_precision`, `moves_at_printed_precision`, `ties_moves_printed`, `apos_moves_printed`) are computed from those seven-decimal values, so a value near a rounding boundary is rounded once; a row printed in scientific notation (A04) is compared at its printed mantissa digits. Rerunning from this branch reproduces both byte for byte. The one known difference in raw scorer output is v1.8's `v1_8_verdicts.json`, whose pooled value differs in the 17th decimal place between runs (summation order); no CSV is affected.
 
 ## Run
 

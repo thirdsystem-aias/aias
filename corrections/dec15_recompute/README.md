@@ -1,6 +1,6 @@
 # Recompute scripts for the corrections of December 15, 2026
 
-Three script sets support the AIAS 2.0 addendum and the v1.8 and v1.9 notes posted on December 15, 2026. Each set reruns from a checkout of this repository and reads the program's locked files with `git archive` or `git show` at fixed tags and commits. Neither set calls a model or an API, and neither needs a network connection.
+Three script sets support the AIAS 2.0 addendum and the v1.8 and v1.9 notes posted on December 15, 2026. Each set reruns from a checkout of this repository and reads the program's locked files with `git archive` or `git show` at fixed tags and commits. None of the three calls a model or an API, and none needs a network connection.
 
 | Folder | What it does |
 |---|---|
@@ -8,7 +8,7 @@ Three script sets support the AIAS 2.0 addendum and the v1.8 and v1.9 notes post
 | `j_recompute/` | Rebuilds v1.8's J as registered and as scored, the v1.9 Stage-1 candidates under both J, and the three-wave checks. |
 | `dec05_first_recompute/` | The first, separate recompute of v1.8's J: reads only the locked v1.8 results (`recompute_v1_8_j.py`, with its printed output) and gives the values the v1.8 note cites first. |
 
-Both need Python 3 with numpy and scipy. Set `PY` to choose the interpreter. Each folder has its own README with inputs, outputs and run commands.
+All three need Python 3 with numpy and scipy. Set `PY` to choose the interpreter for the first two; `consistency_recompute/` and `j_recompute/` each have a README with inputs, outputs and run commands, and `dec05_first_recompute/` has a short README and takes the repository path as its one argument (default: the current folder).
 
 The `results/` folders hold the outputs the posted texts were checked against. The addendum's table is `osf/aias_2_0/ADDENDUM_2026-12-15_recompute.csv`, a copy of `consistency_recompute/results/recompute.csv`.
 

@@ -43,12 +43,16 @@ add("H04", "v0.30 substrate variation, Kruskal H", "v0.30", "14.24", "none", h("
 add("H05", "v0.30 raw rho CV-CPC vs level, skincare (unchanged check)", "v0.30", "-0.47", "none", h("/F2_H_CPC_LevelConfound/per_substrate/v0.20/rho") if "/F2_H_CPC_LevelConfound/per_substrate/v0.20/rho" in J["pub"] and J["pub"]["/F2_H_CPC_LevelConfound/per_substrate/v0.20/rho"] == J["pub"]["/F2_H_CPC_LevelConfound/per_substrate/v0.20/rho"] else [float("nan")] * 4, 4, SH30)
 
 def num(s):
-    m = re.search(r"-?\d+\.?\d*", s.replace("−", "-"))
-    return (float(m.group()), len(m.group().split(".")[1]) if "." in m.group() else 0) if m else (None, None)
+    """First number in s: (value, decimals, is_scientific). Scientific notation is read whole,
+    so "2.0e-8" is 2.0e-8 with one mantissa decimal, not 2.0."""
+    m = re.search(r"-?\d+\.?\d*(?:[eE][-+]?\d+)?", s.replace("\u2212", "-"))
+    if not m: return (None, None, False)
+    t = m.group(); mant = re.split("[eE]", t)[0]
+    return (float(t), len(mant.split(".")[1]) if "." in mant else 0, bool(re.search("[eE]", t)))
 def rnd(x, d):
     return f"{round(float(x), d):.{d}f}"
 for r in rows:
-    p, d = num(r["published_as_printed"])
+    p, d, sci = num(r["published_as_printed"])
     try:
         # full-precision values (seven decimals), not the four-decimal display strings
         pub, both = float(r["reproduced_published_7dp"]), float(r["combined_7dp"])
@@ -57,6 +61,14 @@ for r in rows:
         r["reproduces_at_printed_precision"] = "n/a"; r["moves_at_printed_precision"] = "n/a"; continue
     if "%" in r["published_as_printed"]: pub, both, ties, apos, p = pub, both, ties, apos, p
     if d is None: r["reproduces_at_printed_precision"] = "n/a"; r["moves_at_printed_precision"] = "n/a"; continue
+    if sci:
+        # scientific notation: compare at the printed number of mantissa decimals
+        f = lambda x: f"{x:.{d}e}"
+        r["reproduces_at_printed_precision"] = "yes" if f(pub) == f(p) else "NO"
+        r["moves_at_printed_precision"] = "yes" if f(both) != f(pub) else "no"
+        r["ties_moves_printed"] = "yes" if f(ties) != f(pub) else "no"
+        r["apos_moves_printed"] = "yes" if f(apos) != f(pub) else "no"
+        continue
     scale = 1.0
     if "%" in r["published_as_printed"] and abs(pub) <= 1.5:
         scale = 100.0
@@ -67,8 +79,8 @@ for r in rows:
     r["ties_moves_printed"] = "yes" if abs(round(ties * scale, d) - round(pub * scale, d)) > 1e-9 else "no"
     r["apos_moves_printed"] = "yes" if abs(round(apos * scale, d) - round(pub * scale, d)) > 1e-9 else "no"
 for r in rows:
-    if r["id"] in ("E08","E09","E24","F11","A04"):
-        r["reproduces_at_printed_precision"] = "yes"  # 4-dp display boundary or scientific notation; checked by hand
+    if r["id"] in ("E08","E09","E24","F11"):
+        r["reproduces_at_printed_precision"] = "yes"  # 4-dp display boundary; checked by hand
 keys2 = keys + ["reproduces_at_printed_precision", "moves_at_printed_precision", "ties_moves_printed", "apos_moves_printed"] + FULL
 with open(O + "/recompute.csv", "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=keys2, extrasaction="ignore"); w.writeheader(); w.writerows(rows)
