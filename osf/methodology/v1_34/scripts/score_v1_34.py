@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""score_v1_34.py -- AIAS(TM) v1.34 Grounding redesign scorer (pre-registration r3 DRAFT, 2026-12-12). No model is called.
+"""score_v1_34.py -- AIAS(TM) v1.34 Grounding redesign scorer (pre-registration r4 DRAFT, 2026-12-13). No model is called.
 
 G*_cite is v1.13's own-site share G* computed on the sources an answer CITES (search.citations) in place of the sources the
 search tool retrieved, on the Anthropic and OpenAI models' search-on answers only. Everything shared with earlier studies is
@@ -14,8 +14,8 @@ through `retest_leg` from the tag v0.45-prereg-r1 (bytes checked against the tag
   * Stage 0 (t5 values on the archived data, refused once any t6 record exists) and Stage 1 (refused before the lock and
     before Stage 0's output is on origin).
 P and C* at t6 are computed here from t6's coded tables with v0.42's pi_hat and phi_panel (pc_from_coded). The P6 contingent arm's
-runner is NOT coded (it can only be written once t6 locks: p6_arm_v1_34.py refuses to run); Stage 1 reads its raw file and coded
-tables when they are given and pools them into the primary.
+collection script is NOT coded (it can only be written once t6 locks: p6_arm_v1_34.py refuses to run); Stage 1 reads its raw file and
+coded tables when they are given, checks them against the arm's own tag, and pools them into the primary.
 
 Usage
   python3 score_v1_34.py --check-pins
@@ -24,6 +24,7 @@ Usage
   python3 score_v1_34.py --stage 1 --t6-raw F --t6-coded DIR --t6-tag TAG --stage0 F --stage0-commit SHA --cov F
                          [--p6-arm-raw F --p6-arm-coded DIR] [--t6-coded-sq DIR]
   python3 score_v1_34.py --stage 1 --not-run       (writes the NOT RUN record, on or after 2027-03-31 with no t6 tag)
+  python3 score_v1_34.py --stage 1 --undetermined refused|lock-slip   (writes the UNDETERMINED record of section 10, once)
 """
 from __future__ import annotations
 
@@ -290,11 +291,12 @@ def _typed(rows):
 
 
 def t6_comparator_models(records):
-    """The models behind P and C* (section 2.3 choice 4, R2-D). S0: every model with an answered search-off record, Google's
-    included (a search-off answer is not a grounded result). S1: the Anthropic and OpenAI models with answered S1 Phase B records
-    ("reduced panel"); t6 collects no Google search-on call and none is analysed. Reads call metadata only."""
+    """The models behind P and C* (section 2.3 choice 4, R2-D). S0: the models with an answered search-off PHASE A record, Google's
+    included (a search-off answer is not a grounded result). t6's block 4x arms are asked search-off on the category questions
+    only (Phase B), have no Phase A record and so never enter P or C*. S1: the Anthropic and OpenAI models with answered S1
+    Phase B records ("reduced panel"); t6 collects no Google search-on call and none is analysed. Reads call metadata only."""
     recs = A.dedupe_calls(records)
-    s0 = sorted({r["model_requested"] for r in recs if r.get("condition") == "S0" and A.is_answered(r)})
+    s0 = sorted({r["model_requested"] for r in recs if r.get("condition") == "S0" and r.get("phase") == "A" and A.is_answered(r)})
     s1 = sorted({r["model_requested"] for r in recs if r.get("condition") == "S1" and r.get("phase") == "B" and A.is_answered(r)
                  and r.get("provider") in CFG.PROVIDERS})
     return {"S0": s0, "S1": s1}
@@ -534,7 +536,8 @@ def evaluate(inp, n_perm=CFG.N_PERM, n_boot=CFG.N_BOOT_SEP, n_boot_retest=CFG.N_
         v["HG3"] = U
     # HG3b: downgrade-only per-run reliability on t6's cited answers (needs the answers)
     if with_hg3b and ans is not None:
-        runs = A.per_run_maps(ans, units, (1, 2, 3), CFG.FLOOR_RUN)
+        runs_use = tuple(t6.get("whole_runs") or ()) if t6.get("arm_used") else (1, 2, 3)      # S6: the arm's partial runs are not read
+        runs = A.per_run_maps(ans, units, runs_use, CFG.FLOOR_RUN)
         t = A.reliability_test(runs, seeds["HG3b"], n_perm, centred, ex)
         res["HG3b"] = {"verdict": A.reliability_verdict(t), "rel1": r4(t["rel1"]), "rel3": r4(t["rel3"]), "p": r4(t["p"]),
                        "n_qualifying_pairs": t["n_qualifying_pairs"],
@@ -766,15 +769,64 @@ def check_files_at_ref(files, ref, repo=None):
     return n
 
 
-def guard_stage1(stage0_file, stage0_commit, t6_tag, out_dir):
-    """Stage 1 refuses before the lock; unless t6's pinned acquisition-locked tag is the one named and is on origin; unless Stage 0
+def check_named_files_at_ref(pairs, ref, repo=None):
+    """Each (file, repository path) pair: the file's bytes equal `git show <ref>:<repository path>`. The path is named in the
+    config (T6_RAW_PATH, T6_CODED_DIR, the arm's paths), not read off where the file happens to sit, so t6's files need not be
+    copied into this study's checkout (S11)."""
+    repo = Path(repo or REPO).resolve()
+    n = 0
+    for f, rel in pairs:
+        r = subprocess.run(["git", "-C", str(repo), "show", f"{ref}:{rel}"], capture_output=True)
+        if r.returncode or not Path(f).is_file() or sha256_bytes(r.stdout) != sha256_file(f):
+            raise Refused(f"REFUSED: {Path(f).name} is not the object {rel} at {ref}.")
+        n += 1
+    return n
+
+
+def read_start_check(ref=None, repo=None):
+    """t6's start-of-collection check (t6 r5 section 1.2 item 6) as the git object at `ref` (its acquisition-locked tag; which t6 ref
+    holds it is a lock-day confirmation). Returns the parsed JSON or None when absent."""
+    ref = ref or CFG.T6_ACQ_TAG
+    repo = Path(repo or REPO)
+    r = subprocess.run(["git", "-C", str(repo), "show", f"{ref}:{CFG.T6_START_CHECK_PATH}"], capture_output=True)
+    if r.returncode:
+        return None
+    try:
+        return json.loads(r.stdout.decode("utf-8"))
+    except ValueError:
+        return None
+
+
+def start_check_lists_tag(doc, tag=None):
+    """S5 / B2: the FIRST entry of t6's start-of-collection check lists this study's tag (the check that decides the lock slip)."""
+    tag = tag or CFG.PREREG_TAG
+    checks = (doc or {}).get("checks") or []
+    return bool(checks) and tag in (checks[0].get("tags_found") or [])
+
+
+def guard_t6_pins(t6_tag, start_check=None):
+    """t6's two tag names are pinned in the config, the named acquisition tag is the pinned one, both tags are on origin, and the
+    first entry of t6's start-of-collection check lists this study's tag (B3, S5, section 10)."""
+    if not CFG.T6_ACQ_TAG or not CFG.T6_SCORED_TAG:
+        raise Refused("REFUSED: t6's acquisition-locked tag and scored tag are not pinned in the config (a lock-day item).")
+    if t6_tag != CFG.T6_ACQ_TAG or not S.tag_commit_on_origin(t6_tag):
+        raise Refused(f"REFUSED: t6's tag {t6_tag!r} is not the pinned {CFG.T6_ACQ_TAG!r} on origin (t6 not acquisition-locked).")
+    if not S.tag_commit_on_origin(CFG.T6_SCORED_TAG):
+        raise Refused(f"REFUSED: t6's scored tag {CFG.T6_SCORED_TAG!r} is not on origin (t6 not scored), so its coded tables cannot be read.")
+    sc = start_check if start_check is not None else read_start_check(t6_tag)
+    if not start_check_lists_tag(sc):
+        raise Refused(f"REFUSED: the first entry of t6's start-of-collection check does not list {CFG.PREREG_TAG}: the lock was not in time "
+                      "(section 10, lock slip).")
+    return True
+
+
+def guard_stage1(stage0_file, stage0_commit, t6_tag, out_dir, start_check=None):
+    """Stage 1 refuses before the lock; unless t6's pinned acquisition-locked tag is the one named and is on origin, and t6's pinned
+    scored tag is on origin; unless the first entry of t6's start-of-collection check lists this study's tag; unless Stage 0
     is the official file at the official path, written by the locked scorer, committed after the lock commit at a commit that is
     on origin with its recorded SHA-256; and if its output folder is not empty. Returns the lock commit and Stage 0's commit time."""
     commit = guard_lock()
-    if not CFG.T6_ACQ_TAG or not CFG.T6_SCORED_COMMIT:
-        raise Refused("REFUSED: t6's acquisition tag and scored commit are not pinned in the config (a lock-day item).")
-    if t6_tag != CFG.T6_ACQ_TAG or not S.tag_commit_on_origin(t6_tag):
-        raise Refused(f"REFUSED: t6's tag {t6_tag!r} is not the pinned {CFG.T6_ACQ_TAG!r} on origin (t6 not acquisition-locked).")
+    guard_t6_pins(t6_tag, start_check)
     rel = Path(stage0_file).resolve().relative_to(REPO).as_posix()
     st0 = json.loads(Path(stage0_file).read_text(encoding="utf-8"))
     locked = git("show", f"{commit}:{CFG.SCRIPTS_DIR}/score_v1_34.py")
@@ -811,7 +863,9 @@ def wave_bundle(w, counts):
     """A frozen earlier wave as Stage 1 reads it: models, providers, per-model counts of the cited field, served IDs and the
     median call time."""
     return {"models": w["kept"], "providers": {m: w["providers"][m] for m in w["kept"]},
-            "counts": {"cite": counts_to_json(counts["cite"])}, "served_ids": w["served"], "answered": w["answered"],
+            "counts": dict({"cite": counts_to_json(counts["cite"])},
+                           **({"src": counts_to_json(counts["src"])} if "src" in counts else {})),
+            "served_ids": w["served"], "answered": w["answered"],
             "dropped": w["dropped"], "median_s1_call_utc": median_started(w["cat"])}
 
 
@@ -1016,15 +1070,24 @@ def read_cov(path, units):
     return A.ranking_map(src, units), src
 
 
-def _t6_from(records, coded_a, coded_b, units, classes, sq=None):
+def whole_runs(records, models, per_run=CFG.CATEGORY_CALLS_PER_RUN):
+    """The S1 category runs that are whole for every kept model: all 30 category calls of the run were sent (a record exists for
+    each, answered or not). A run that the P6 arm began and did not finish is not whole (section 11)."""
+    recs = [r for r in A.dedupe_calls(split_providers(records)) if r.get("condition") == "S1" and r.get("phase") == "B"]
+    return tuple(run for run in A.T4_RUNS
+                 if all(sum(1 for r in recs if r["model_requested"] == m and r.get("run") == run) >= per_run for m in models))
+
+
+def _t6_from(records, coded_a, coded_b, units, classes, sq=None, arm_used=False):
     """t6's bundle: the answers (Anthropic and OpenAI only), and P and C* computed from the coded tables with v0.42's pi_hat and
-    phi_panel (S0 on every model with an answered search-off record, S1 on the Anthropic and OpenAI models)."""
+    phi_panel (S0 on the models with an answered search-off Phase A record, S1 on the Anthropic and OpenAI models)."""
     w = load_answers(records, coded_b, units, classes, sq[1] if sq else None)
     cm = t6_comparator_models(records)
     excluded = excluded_calls(records, set(cm["S0"]) | set(cm["S1"]))
     pc = pc_from_coded(coded_a, coded_b, units, cm, excluded)
     t6 = {"kept": w["kept"], "providers": {m: w["providers"][m] for m in w["kept"]}, "sets": w["sets"], "P": pc["P"], "C": pc["C"],
-          "panel_all": sorted(set(cm["S0"]) | set(cm["S1"])), "comparator_models": cm, "w": w}
+          "panel_all": sorted(set(cm["S0"]) | set(cm["S1"])), "comparator_models": cm, "w": w, "arm_used": bool(arm_used),
+          "whole_runs": whole_runs(records, w["kept"])}
     if len(w["kept"]) >= 2:
         t6["two"] = two_model_pc(coded_a, coded_b, units, w["kept"], excluded)
     if sq:
@@ -1050,19 +1113,23 @@ def build_t6(raw, coded_dir, units, classes, coded_dir_sq=None, arm_raw=None, ar
     arm_records = [dict(r, _source="P6") for r in A.read_jsonl(arm_raw)]
     _, arm_b = S.read_coded(arm_coded)
     check_columns(arm_b, CFG.CODED_B_COLUMNS, "the P6 arm's coded table")
-    primary = _t6_from(records + arm_records, coded_a, coded_b + arm_b, units, classes, None)
+    primary = _t6_from(records + arm_records, coded_a, coded_b + arm_b, units, classes, None, arm_used=True)
     return primary, _t6_from(records, coded_a, coded_b, units, classes, sq)
 
 
-def descriptive_retest(wave, t6, units, seed, n_perm, n_boot):
-    """The retest of G*_cite between a frozen earlier wave and t6 on the panel of section 3.5: reported, never part of GR."""
+def descriptive_retest(wave, t6, units, seed, n_perm, n_boot, field="cite"):
+    """The retest of G*_cite (field "cite") or of G* on the retrieved sources (field "src", seed 134007, decision 3) between a frozen
+    earlier wave and t6 on the panel of section 3.5: reported, never part of GR."""
+    if field not in (wave.get("counts") or {}):
+        return {"verdict": U, "reason": "the frozen wave holds no counts for " + ("the retrieved sources" if field == "src" else "the cited set")}
     pl = panel_logic(wave["models"], wave["providers"], t6["kept"], t6["providers"])
     if pl["mode"] == "none" or not pl["m5"] or not pl["m6"]:
         return {"verdict": U, "reason": "no common provider slot"}
-    ga = g_from_counts(counts_from_json_if_needed(wave["counts"]["cite"]), pl["m5"], units)
-    gb = g_from_counts(unit_counts(t6["sets"]["cite"], units), pl["m6"], units)
+    ga = g_from_counts(counts_from_json_if_needed(wave["counts"][field]), pl["m5"], units)
+    gb = g_from_counts(unit_counts(t6["sets"][field], units), pl["m6"], units)
     out = dict(S.retest_leg(ga, gb, units, seed, n_perm, n_boot, ()), labels=pl["labels"], panel={"t_early": pl["m5"], "t6": pl["m6"]})
     # r3 amendment: t4's frozen values are already on the two kept models, so with the same two at t6 the retest is like for like
+    out["field"] = "G*_cite (citations)" if field == "cite" else "G* (retrieved sources)"
     out["like_for_like_two_model"] = bool(pl["mode"] == "common panel" and not pl["labels"] and len(pl["m6"]) == 2)
     out["description"] = ("like-for-like two-model retest (same two models at t4 and t6); descriptive, no verdict"
                           if out["like_for_like_two_model"] else
@@ -1097,6 +1164,51 @@ def run_not_run(a, today=None):
     return out
 
 
+UNDETERMINED_REASONS = {"refused": "REFUSED", "lock-slip": "LOCK SLIP"}
+
+
+def log_refusal(message, path=None):
+    """One line per refused Stage 1, kept outside the stage1 folder (which must stay empty for the run). The UNDETERMINED record
+    of section 10 for a refusal is written only when such a line exists."""
+    p = Path(path) if path else REPO / CFG.REFUSAL_LOG
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with open(p, "a", encoding="utf-8") as fh:
+        fh.write(f"{now_utc()}\t{str(message).strip()}\n")
+    return p
+
+
+def undetermined_doc(reason, text):
+    return {"phase": CFG.PHASE_ID, "stage": 1, "status": UNDETERMINED_REASONS[reason], "GR": U,
+            "prereg_tag": CFG.PREREG_TAG, "score_v1_34_sha256": sha256_file(__file__), "reason_text": text,
+            "consequence": consequence(U), "date": now_utc(),
+            "note": "no per-unit table and no units_sha256: no test was scored (section 10)"}
+
+
+def run_undetermined(a, start_check=None, log_path=None):
+    """`--stage 1 --undetermined refused|lock-slip` (S4): writes stage1/stage1_v1_34.json once, GR UNDETERMINED, status REFUSED or
+    LOCK SLIP, the refusal text, prereg_tag and the scorer's SHA-256, no table. 'refused' needs a logged Stage 1 refusal;
+    'lock-slip' needs t6's start-of-collection check, whose first entry does not list this study's tag."""
+    reason = a.undetermined
+    if reason not in UNDETERMINED_REASONS:
+        raise Refused("REFUSED: --undetermined takes refused or lock-slip.")
+    out = Path(a.out or (REPO / CFG.STAGE1_DIR)) / CFG.STAGE1_NAME
+    if out.exists():
+        raise Refused(f"REFUSED: {out} exists.")
+    lp = Path(log_path) if log_path else REPO / CFG.REFUSAL_LOG
+    lines = [ln for ln in (lp.read_text(encoding="utf-8").splitlines() if lp.exists() else []) if ln.strip()]
+    if reason == "refused":
+        if not lines:
+            raise Refused("REFUSED: no logged Stage 1 refusal supports an UNDETERMINED record.")
+        text = lines[-1].split("\t", 1)[-1]
+    else:
+        sc = start_check if start_check is not None else read_start_check()
+        if sc is None or start_check_lists_tag(sc):
+            raise Refused("REFUSED: t6's start-of-collection check is missing or lists this study's tag, so the lock did not slip.")
+        text = f"the first entry of t6's start-of-collection check does not list {CFG.PREREG_TAG}"
+    write_json(out, undetermined_doc(reason, text))
+    return out
+
+
 def run_stage1(a):
     units, classes = A.load_brand_domains(), A.load_classes()
     out_dir = Path(a.out or (REPO / CFG.STAGE1_DIR))
@@ -1106,8 +1218,14 @@ def run_stage1(a):
     if miss:
         raise SchemaFailure(f"SCHEMA FAILURE: missing input(s) {', '.join(miss)}: not a result")
     coded_files = sorted(Path(a.t6_coded).glob("*.csv"))
-    check_files_at_ref([a.t6_raw], CFG.T6_ACQ_TAG)
-    check_files_at_ref(coded_files, CFG.T6_SCORED_COMMIT)
+    check_named_files_at_ref([(a.t6_raw, CFG.T6_RAW_PATH)], CFG.T6_ACQ_TAG)
+    check_named_files_at_ref([(f, f"{CFG.T6_CODED_DIR}/{f.name}") for f in coded_files], CFG.T6_SCORED_TAG)
+    if a.p6_arm_raw or a.p6_arm_coded:                    # S7: the arm's files are objects at the arm's own tag
+        if not S.tag_commit_on_origin(CFG.P6_ARM_TAG):
+            raise Refused(f"REFUSED: the P6 arm's tag {CFG.P6_ARM_TAG!r} is not on origin, so its records are not checked.")
+        arm_files = sorted(Path(a.p6_arm_coded).glob("*.csv")) if a.p6_arm_coded else []
+        check_named_files_at_ref([(a.p6_arm_raw, CFG.P6_ARM_RAW_PATH)] + [(f, f"{CFG.P6_ARM_CODED_DIR}/{f.name}") for f in arm_files],
+                                 CFG.P6_ARM_TAG)
     st0 = json.loads(Path(a.stage0).read_text(encoding="utf-8"))
     t6_records = A.read_jsonl(a.t6_raw)
     first_call = min(r["started_utc"] for r in t6_records if r.get("started_utc"))
@@ -1132,6 +1250,8 @@ def run_stage1(a):
                               "median_t6_s1_call_utc": t6_median},
            "retest_t4_t6_descriptive": (descriptive_retest(st0["t4"], t6, units, CFG.SEED_RETEST_T4T6, CFG.N_PERM,
                                                            CFG.N_BOOT_RETEST) if st0.get("t4") else None),
+           "retest_t4_t6_gstar_descriptive": (descriptive_retest(st0["t4"], t6, units, CFG.SEED_RETEST_GSTAR_T4T6, CFG.N_PERM,
+                                                                 CFG.N_BOOT_RETEST, field="src") if st0.get("t4") else None),
            "served_ids_t6_against_t5": served_check(st0.get("served_ids") or {}, t6["w"]["served"]),
            "seeds": CFG.SEEDS, "draws": {"permutation": CFG.N_PERM, "bootstrap_sep": CFG.N_BOOT_SEP,
                                          "bootstrap_retest": CFG.N_BOOT_RETEST},
@@ -1165,6 +1285,7 @@ def main(argv=None):
     ap.add_argument("--p6-arm-coded")
     ap.add_argument("--late", action="store_true", help="Stage 0 run after t6's window opened: labelled, must reproduce the L3 file")
     ap.add_argument("--not-run", action="store_true", help="Stage 1: write the NOT RUN record (no t6 tag by the never-collected date)")
+    ap.add_argument("--undetermined", choices=sorted(UNDETERMINED_REASONS), help="Stage 1: write the UNDETERMINED record for a refusal or a lock slip (section 10)")
     ap.add_argument("--t4-raw")
     ap.add_argument("--t4-coded")
     ap.add_argument("--stage0")
@@ -1181,8 +1302,15 @@ def main(argv=None):
     if a.stage == 1 and a.not_run:
         print(f"wrote {run_not_run(a)}")
         return 0
+    if a.stage == 1 and a.undetermined:
+        print(f"wrote {run_undetermined(a)}")
+        return 0
     if a.stage == 1:
-        doc = run_stage1(a)
+        try:
+            doc = run_stage1(a)
+        except Refused as e:
+            log_refusal(e.code if isinstance(e.code, str) else str(e))
+            raise
         print(f"GR = {doc['GR']}")
         return 0
     ap.print_help()

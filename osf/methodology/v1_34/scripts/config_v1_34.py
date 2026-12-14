@@ -70,6 +70,7 @@ N_PERM_CALIBRATION = 1_000                          # calibration batch (v1.22 s
 # ----------------------------------------------------------------------------- seeds (section 3.7)
 SEEDS = {"HG1": 134001, "HG2": 134002, "HG3": 134003, "HG4": 134004, "HG3b": 134005}
 SEED_RETEST_T4T6 = 134006                           # r3: the descriptive t4 -> t6 retest (section 4.3), one of the reserved seeds
+SEED_RETEST_GSTAR_T4T6 = 134007                     # r4 (decision 3): the descriptive t4 -> t6 retest of G* on `sources`, the like-for-like retest t6 asks for
 SEED_BOOTSTRAP = 113008                             # imported from v1.13 (report only)
 SEED_POWER_NOTE = 134080
 SEED_S2_PARITY = 113009                             # v1.13 S2's seed (RP1, no bootstrap)
@@ -171,7 +172,17 @@ T5_RAW_SHA256 = "457ba68b4918670b2dee9a508c2e83bf5b2dad18477dd638aa0a1037b682a3e
 T6_FIRST_CALL_UTC = "2027-02-12T06:00:00Z"           # t6's window opens; Stage 0 is due before it (section 10)
 NEVER_COLLECTED_DATE = "2027-03-31"                  # no t6 acquisition-locked tag on origin by this date: NOT RUN (section 6)
 T6_ACQ_TAG = None                                    # t6's acquisition-locked tag name: pinned here at lock (lock-day list)
-T6_SCORED_COMMIT = None                              # t6's scored commit for its coded tables: pinned here at lock
+T6_SCORED_TAG = None                                 # t6's scored tag (its coded tables): pinned here at lock (v0.47-scoring-locked in t6 r5)
+T6_LOCK_TAG = None                                   # t6's lock tag: its locked pre-registration joins the manifest as a frozen input (lock order: t6, v1.34, calibration)
+T6_PREREG_PATH = "osf/v47/prereg/PRE_REGISTRATION_v0_47.md"     # [VERIFY AT LOCK] against t6's locked text
+T6_RAW_PATH = "osf/v47/data/t6_raw.jsonl"            # [VERIFY AT LOCK] t6 r5 section 1.2 item 3: t6's raw file, compared by this path at T6_ACQ_TAG
+T6_CODED_DIR = "osf/v47/data/coded"                  # [VERIFY AT LOCK] t6's coded tables, compared by this folder at T6_SCORED_TAG
+T6_START_CHECK_PATH = "osf/v47/data/t6_v1_34_start_check_v0_47.json"   # [VERIFY AT LOCK] which t6 ref holds it (read at T6_ACQ_TAG)
+P6_ARM_TAG = "v1.34-p6-acquisition-locked"           # the arm's raw file is committed and tagged under this name before coding (outside v1.34-prereg-r*)
+P6_ARM_RAW_PATH = "osf/methodology/v1_34/p6_arm/p6_arm_raw_v1_34.jsonl"
+P6_ARM_CODED_DIR = "osf/methodology/v1_34/p6_arm/coded"
+CATEGORY_CALLS_PER_RUN = 30                          # 30 category questions per run and model: a run is whole when all 30 were sent
+REFUSAL_LOG = f"{PHASE_DIR}/stage1_refusals_v1_34.log"    # one line per refused Stage 1 (outside the stage1 folder, which must stay empty)
 LABEL_STAGE0_LATE = "Stage 0 late"
 SCHEMA_MIN_RATED_WITH_COMPARATOR = 30                # fewer is a schema failure, never a result (section 5)
 CODED_A_COLUMNS = ("call_id", "substrate", "brand", "model", "condition", "run", "recognized")
@@ -182,5 +193,11 @@ FROZEN_INPUTS_T4 = (
     [("v0.42-acquisition-locked", "osf/v42/data/t4_raw.jsonl")]
     + [("v0.42-scoring-locked", f"osf/v42/data/coded/v{n}_phase_{ph}.csv") for n in (19, 20, 21, 22, 23) for ph in ("a", "b")]
 )
+
+def frozen_inputs_all():
+    """FROZEN_INPUTS and FROZEN_INPUTS_T4, plus (once pinned in the locking commit) t6's locked pre-registration as a git object."""
+    extra = [(T6_LOCK_TAG, T6_PREREG_PATH)] if T6_LOCK_TAG else []
+    return tuple(FROZEN_INPUTS) + tuple(FROZEN_INPUTS_T4) + tuple(extra)
+
 
 STAGE1_OSF_UNTIL = "2027-02-19"                       # Stage 1 deposit route: OSF ec6wh before, Zenodo on or after (section 14)

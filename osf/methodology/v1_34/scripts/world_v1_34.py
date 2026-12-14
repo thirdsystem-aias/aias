@@ -181,7 +181,7 @@ def make_world(units, seed, **kw):
     classes = A.load_classes()
     w5, counts5, _ = SC.t5_values(r5, c5, units, classes)
     if cfg["arm"]:                       # t6 left runs 2 and 3 of the search-on calls unsent; the arm sent them
-        t6, noarm = SC._t6_from(r6 + ra, a6, c6 + ca, units, classes), SC._t6_from(r6, a6, c6, units, classes)
+        t6, noarm = SC._t6_from(r6 + ra, a6, c6 + ca, units, classes, None, arm_used=True), SC._t6_from(r6, a6, c6, units, classes)
     else:
         t6, noarm = SC._t6_from(r6, a6, c6, units, classes), None
     cov = None

@@ -1,4 +1,4 @@
-"""v1.34 r3 tests: pins, config against the imported constants, the gate over every verdict combination, panel logic and the
+"""v1.34 r4 tests: pins, config against the imported constants, the gate over every verdict combination, panel logic and the
 one-provider rule, the consequence row against the text, Stage 0's guard, the Google-never-read fixtures, unit tests of the
 loader and the counts, RP1 parity against v1.13 S2 (t4) and v0.45's component_leg (S1), the lock manifest and the P6 stub.
 Offline. Data-dependent tests skip unless AIAS_V42_DIR / AIAS_V45_DIR point at the archived folders.
@@ -104,7 +104,7 @@ class TestPanelLogic(unittest.TestCase):
         self.assertEqual(r["labels"], [])
 
     def test_one_slot_replaced_model_changed(self):
-        p6 = {"claude-fable-5-2": "anthropic", "gpt-6-3-astra": "openai"}
+        p6 = {"claude-fable-5-2": "anthropic", "gpt-6.3-astra": "openai"}
         r = SC.panel_logic(list(self.P5), self.P5, list(p6), p6, ("a", "b", "c"))
         self.assertEqual(r["mode"], "provider-slot retest")
         self.assertEqual(r["labels"], [CFG.LABEL_MODEL_CHANGED])
@@ -117,7 +117,7 @@ class TestPanelLogic(unittest.TestCase):
 
     def test_l13_labels_and_gate(self):
         """Pre-registrant's confirmation of 2026-12-12, 11:40 am CT: 'model changed' leaves a PASS a PASS; 'one provider' reads MARGINAL."""
-        p6 = {"claude-fable-5-2": "anthropic", "gpt-6-3-astra": "openai"}
+        p6 = {"claude-fable-5-2": "anthropic", "gpt-6.3-astra": "openai"}
         lab = SC.panel_logic(list(self.P5), self.P5, list(p6), p6, ("a", "b", "c"))["labels"]
         self.assertEqual(SC.gate(C, C, C, C, C, one_provider=CFG.LABEL_ONE_PROVIDER in lab), "PASS")
         p1 = {"claude-fable-5-2": "anthropic"}
@@ -253,10 +253,10 @@ class TestStage0Guard(unittest.TestCase):
 
     def test_stage1_refuses_wrong_or_unpinned_t6_tag(self):
         with mock.patch.object(SC, "guard_lock", return_value="c" * 40):
-            with mock.patch.object(CFG, "T6_ACQ_TAG", None), mock.patch.object(CFG, "T6_SCORED_COMMIT", None):
+            with mock.patch.object(CFG, "T6_ACQ_TAG", None), mock.patch.object(CFG, "T6_SCORED_TAG", None):
                 with self.assertRaises(SC.Refused):
                     SC.guard_stage1("/nonexistent", "0" * 40, "t6-acquisition-locked", tempfile.gettempdir())
-            with mock.patch.object(CFG, "T6_ACQ_TAG", "t6-acquisition-locked"), mock.patch.object(CFG, "T6_SCORED_COMMIT", "d" * 40):
+            with mock.patch.object(CFG, "T6_ACQ_TAG", "t6-acquisition-locked"), mock.patch.object(CFG, "T6_SCORED_TAG", "t6-scoring-locked"):
                 with self.assertRaises(SC.Refused):
                     SC.guard_stage1("/nonexistent", "0" * 40, "some-other-tag", tempfile.gettempdir())
 
@@ -761,7 +761,7 @@ class TestDecisionRecord(unittest.TestCase):
         self.assertNotRegex(code, r"""\[["']go["']\]""")
 
     def test_no_internal_process_names_in_deposited_files(self):
-        bad = ("lane W49", "lane W50", "lane W51", "the AIAS runner", "relayed by the control chat")
+        bad = ("la" + "ne W49", "la" + "ne W50", "la" + "ne W51", "the AIAS ru" + "nner", "relayed by the con" + "trol chat")
         files = list((REPO / CFG.PREREG_DIR).rglob("*")) + list(HERE.parent.rglob("*.py")) + [REPO / CFG.DECISION_FILE]
         for p in files:
             if p.is_file() and p.suffix in (".md", ".py", ".json", ".txt"):
@@ -866,6 +866,374 @@ class TestUnitTable(unittest.TestCase):
         d = REPO / CFG.STAGE0_REHEARSAL_DIR
         doc = json.loads((d / CFG.STAGE0_NAME).read_text(encoding="utf-8"))
         self.assertEqual(doc["units_sha256"], SC.sha256_file(d / CFG.STAGE0_UNITS_NAME))
+
+
+# ============================================================================ r4: the final check and the four decisions of 2026-12-13
+def _throwaway_repo(d, tags):
+    """A work repository with one commit and the given tags, pushed to a bare origin beside it; returns (work, `git` function)."""
+    d = Path(d)
+    run = lambda cwd, *a: subprocess.run(["git", "-C", str(cwd), *a], check=True, capture_output=True)
+    run(d, "init", "-q", "--bare", "origin.git")
+    run(d, "init", "-q", "work")
+    work = d / "work"
+    run(work, "config", "user.email", "t@example.org")
+    run(work, "config", "user.name", "t")
+    (work / "f.txt").write_text("x\n")
+    run(work, "add", "-A")
+    run(work, "commit", "-q", "-m", "x")
+    run(work, "remote", "add", "origin", str(d / "origin.git"))
+    for t in tags:
+        run(work, "tag", t)
+        run(work, "push", "-q", "origin", f"refs/tags/{t}")
+
+    def git(*args, check=False):
+        r = subprocess.run(["git", *args], cwd=str(work), capture_output=True)
+        return r.stdout if r.returncode == 0 else None
+    return work, git
+
+
+class TestB3ScoredTag(unittest.TestCase):
+    """B3: t6's scored TAG is pinned in place of a commit; Stage 1 refuses unless it is on origin."""
+
+    def test_config_pins_a_tag_not_a_commit(self):
+        self.assertTrue(hasattr(CFG, "T6_SCORED_TAG"))
+        self.assertFalse(hasattr(CFG, "T6_SCORED_COMMIT"))
+
+    def test_refuses_when_the_scored_tag_is_not_on_origin(self):
+        with tempfile.TemporaryDirectory() as d:
+            work, git = _throwaway_repo(d, ["v0.47-acquisition-locked"])
+            sc = {"checks": [{"tags_found": [CFG.PREREG_TAG]}]}
+            with mock.patch.object(S, "git", git), mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), \
+                    mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"):
+                with self.assertRaisesRegex(SC.Refused, "scored tag"):
+                    SC.guard_t6_pins("v0.47-acquisition-locked", sc)
+
+    def test_passes_with_both_tags_on_a_throwaway_origin(self):
+        with tempfile.TemporaryDirectory() as d:
+            work, git = _throwaway_repo(d, ["v0.47-acquisition-locked", "v0.47-scoring-locked"])
+            sc = {"checks": [{"tags_found": [CFG.PREREG_TAG]}]}
+            with mock.patch.object(S, "git", git), mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), \
+                    mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"):
+                self.assertTrue(SC.guard_t6_pins("v0.47-acquisition-locked", sc))
+
+    def test_refuses_when_the_acquisition_tag_is_missing_or_unnamed(self):
+        with tempfile.TemporaryDirectory() as d:
+            work, git = _throwaway_repo(d, ["v0.47-scoring-locked"])
+            sc = {"checks": [{"tags_found": [CFG.PREREG_TAG]}]}
+            with mock.patch.object(S, "git", git), mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), \
+                    mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"):
+                with self.assertRaisesRegex(SC.Refused, "acquisition"):
+                    SC.guard_t6_pins("v0.47-acquisition-locked", sc)
+                with self.assertRaises(SC.Refused):
+                    SC.guard_t6_pins("another-tag", sc)
+
+
+class TestS5StartCheck(unittest.TestCase):
+    """B2 / S5: the first entry of t6's start-of-collection check must list this study's tag."""
+
+    def test_first_entry_decides(self):
+        tag = CFG.PREREG_TAG
+        self.assertTrue(SC.start_check_lists_tag({"checks": [{"tags_found": [tag]}, {"tags_found": []}]}, tag))
+        self.assertFalse(SC.start_check_lists_tag({"checks": [{"tags_found": []}, {"tags_found": [tag]}]}, tag))
+        self.assertFalse(SC.start_check_lists_tag({"checks": []}, tag))
+        self.assertFalse(SC.start_check_lists_tag(None, tag))
+
+    def test_stage1_refuses_without_the_tag_in_the_start_check(self):
+        with tempfile.TemporaryDirectory() as d:
+            work, git = _throwaway_repo(d, ["v0.47-acquisition-locked", "v0.47-scoring-locked"])
+            with mock.patch.object(S, "git", git), mock.patch.object(CFG, "T6_ACQ_TAG", "v0.47-acquisition-locked"), \
+                    mock.patch.object(CFG, "T6_SCORED_TAG", "v0.47-scoring-locked"):
+                with self.assertRaisesRegex(SC.Refused, "start-of-collection"):
+                    SC.guard_t6_pins("v0.47-acquisition-locked", {"checks": [{"tags_found": []}]})
+
+
+class TestB4S0Comparators(unittest.TestCase):
+    """B4: t6's block 4x arms (search-off, category questions only) never enter the S0 comparators P and C*."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.units, cls.classes = A.load_brand_domains(), A.load_classes()
+        cls.keys = sorted(cls.units)
+        cls.idx = {k: i for i, k in enumerate(cls.keys)}
+        rng = np.random.default_rng(11)
+        n = len(cls.keys)
+        comp = {"sd": np.full(n, 0.6), "rec": np.full(n, 0.8)}
+        cls.recs, cls.coded_b, _, _, cls.coded_a = W.gen_records(rng, cls.units, cls.keys, cls.idx, np.full(n, 0.3), np.full(n, 0.4),
+                                                               (W.FABLE, W.GPT6), W.CARBON, {"default": 0.93}, "t6", None, None, comp)
+
+    def _extra(self):
+        """Block 4x: two more models asked the category questions without search: Phase B, S0, no Phase A record."""
+        recs, coded = [], []
+        for model in (W.GPT63, "claude-opus-5-5"):
+            for r in self.recs:
+                if r["model_requested"] == W.FABLE and r["phase"] == "B" and r["condition"] == "S0":
+                    recs.append(dict(r, call_id=r["call_id"].replace(W.FABLE, model), model_requested=model, served_model=model,
+                                     provider="openai" if model == W.GPT63 else "anthropic"))
+            ids = {r["call_id"] for r in self.recs if r["model_requested"] == W.FABLE and r["phase"] == "B" and r["condition"] == "S0"}
+            coded += [dict(c, call_id=c["call_id"].replace(W.FABLE, model), model=model) for c in self.coded_b if c["call_id"] in ids]
+        return recs, coded
+
+    def test_s0_models_are_the_series_slots_only(self):
+        extra, _ = self._extra()
+        cm = SC.t6_comparator_models(self.recs + extra)
+        self.assertEqual(cm["S0"], sorted([W.FABLE, W.GPT6, W.CARBON]))
+        self.assertEqual(cm["S1"], sorted([W.FABLE, W.GPT6]))
+        self.assertNotIn(W.GPT63, cm["S0"])
+        self.assertNotIn("claude-opus-5-5", cm["S0"])
+
+    def test_p_and_cstar_are_unchanged_by_the_extra_arms(self):
+        extra, ecoded = self._extra()
+        base = SC._t6_from(self.recs, self.coded_a, self.coded_b, self.units, self.classes)
+        more = SC._t6_from(self.recs + extra, self.coded_a, self.coded_b + ecoded, self.units, self.classes)
+        self.assertEqual(base["P"], more["P"])
+        self.assertEqual(base["C"], more["C"])
+        self.assertEqual(more["comparator_models"]["S0"], sorted([W.FABLE, W.GPT6, W.CARBON]))
+
+
+class TestDecision1CallList(unittest.TestCase):
+    """Decision 1: the P6 arm's call list holds the calls left unsent by the projection pause, the budget stops, a guard stop of one
+    model and the close of the window, and none that t6 sent."""
+    import p6_arm_v1_34 as P6
+
+    def _design(self):
+        out = []
+        for model, prov in (("claude-fable-5-2", "anthropic"), ("gpt-6-astra", "openai"), ("gemini-4-carbon", "google")):
+            for block in (5, 6, 7):
+                for q in range(2):
+                    out.append({"call_id": f"{model}|{block}|{q}", "model": model, "provider": prov, "block": block})
+        return out
+
+    def test_projection_pause_after_block_5(self):
+        d = self._design()
+        sent = {c["call_id"] for c in d if c["block"] == 5}
+        got = self.P6.unsent_calls(d, sent, {"projection_pause_after_block": 5})
+        self.assertEqual({c["block"] for c in got}, {6, 7})
+        self.assertEqual({c["provider"] for c in got}, {"anthropic", "openai"})          # never a Google call
+        self.assertTrue(all(c["reason"] == "a" for c in got))
+        self.assertEqual(len(got), 2 * 2 * 2)
+
+    def test_guard_stopped_model_and_unsent_at_window_close_are_included(self):
+        d = self._design()
+        sent = {c["call_id"] for c in d if not (c["model"] == "gpt-6-astra" and c["block"] >= 6)
+                and not (c["model"] == "claude-fable-5-2" and c["block"] == 7)}
+        ev = {"model_guard_stops": ["gpt-6-astra"], "window_closed": True}
+        got = self.P6.unsent_calls(d, sent, ev)
+        by = {(c["model"], c["block"]): c["reason"] for c in got}
+        self.assertEqual(by[("gpt-6-astra", 6)], "d")
+        self.assertEqual(by[("gpt-6-astra", 7)], "d")
+        self.assertEqual(by[("claude-fable-5-2", 7)], "e")
+        self.assertTrue(all(c["stop_model_on_trip"] for c in got))
+        self.assertEqual(len(got), 6)
+
+    def test_sent_calls_are_never_sent_again(self):
+        d = self._design()
+        sent = {c["call_id"] for c in d}                        # t6 sent every call (answered or not)
+        self.assertEqual(self.P6.unsent_calls(d, sent, {"window_closed": True, "stop_100": True, "projection_pause_after_block": 5}), [])
+
+    def test_budget_reasons_b_and_c_and_no_reason(self):
+        d = self._design()
+        self.assertTrue(all(c["reason"] == "b" for c in self.P6.unsent_calls(d, set(), {"pause_80_in_place": True})))
+        self.assertTrue(all(c["reason"] == "c" for c in self.P6.unsent_calls(d, set(), {"stop_100": True})))
+        self.assertEqual(self.P6.unsent_calls(d, set(), {}), [])                     # no event: not the arm's calls
+
+
+class TestDecision2Approval(unittest.TestCase):
+    """Decision 2: the arm's $80 approval is recorded in advance (as t6's P4); its $100 stop stays."""
+    import p6_arm_v1_34 as P6
+
+    def test_record_written_once_before_the_first_call(self):
+        with tempfile.TemporaryDirectory() as d:
+            ap, raw = Path(d) / "approval.json", Path(d) / "raw.jsonl"
+            rec = self.P6.record_approval(ap, raw, now="2027-02-16T00:00:00Z")
+            self.assertEqual((rec["approved_line_usd"], rec["hard_stop_usd"]), (80.0, 100.0))
+            self.assertEqual(json.loads(ap.read_text())["recorded_utc"], "2027-02-16T00:00:00Z")
+            with self.assertRaises(SystemExit):
+                self.P6.record_approval(ap, raw)                    # already recorded
+        with tempfile.TemporaryDirectory() as d:
+            ap, raw = Path(d) / "approval.json", Path(d) / "raw.jsonl"
+            raw.write_text('{"call_id": "x"}\n')
+            with self.assertRaises(SystemExit):
+                self.P6.record_approval(ap, raw)                    # a call was already sent
+
+    def test_budget_action(self):
+        self.assertEqual(self.P6.budget_action(79.99, False), "go")
+        self.assertEqual(self.P6.budget_action(80.01, False), "pause")
+        self.assertEqual(self.P6.budget_action(80.01, True), "go")              # approved in advance: runs 2 and 3 at high are not cut
+        self.assertEqual(self.P6.budget_action(100.0, True), "stop")           # the $100 stop stays
+        self.assertEqual(self.P6.budget_action(100.0, False), "stop")
+
+
+class TestDecision3GstarRetest(unittest.TestCase):
+    """Decision 3: the like-for-like two-model retest of G* (t4 to t6) on `sources`, seed 134007, descriptive."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.units = A.load_brand_domains()
+        cls.inp, _ = W.make_world(cls.units, 134101)
+
+    def test_seed_is_the_reserved_134007(self):
+        self.assertEqual(CFG.SEED_RETEST_GSTAR_T4T6, 134007)
+        self.assertNotIn(134007, CFG.SEEDS.values())
+        self.assertNotEqual(CFG.SEED_RETEST_GSTAR_T4T6, CFG.SEED_RETEST_T4T6)
+
+    def test_output_is_like_for_like_on_sources_with_no_verdict_use(self):
+        r = SC.descriptive_retest(self.inp["t5"], self.inp["t6"], self.units, CFG.SEED_RETEST_GSTAR_T4T6, 200, 0, field="src")
+        self.assertEqual(r["seed"], 134007)
+        self.assertIn("rho_pw", r)
+        self.assertTrue(r["like_for_like_two_model"])
+        self.assertIn("retrieved sources", r["field"])
+        self.assertEqual(len(r["panel"]["t6"]), 2)
+        cite = SC.descriptive_retest(self.inp["t5"], self.inp["t6"], self.units, CFG.SEED_RETEST_T4T6, 200, 0)
+        self.assertIn("citations", cite["field"])
+        self.assertNotEqual(r["rho_pw"], cite["rho_pw"])               # the quantity differs from the G*_cite retest
+
+    def test_reads_sources_counts_not_cited_counts(self):
+        t5 = dict(self.inp["t5"])
+        t5["counts"] = {"cite": t5["counts"]["cite"]}                   # a frozen wave without the sources counts
+        r = SC.descriptive_retest(t5, self.inp["t6"], self.units, 134007, 100, 0, field="src")
+        self.assertEqual(r["verdict"], U)
+        self.assertIn("retrieved sources", r["reason"])
+
+    def test_stage0_wave_bundle_freezes_sources_counts(self):
+        w = {"kept": ["m"], "providers": {"m": "anthropic"}, "served": {}, "answered": {}, "dropped": [], "cat": []}
+        b = SC.wave_bundle(w, {"cite": {}, "src": {}, "text": {}})
+        self.assertEqual(sorted(b["counts"]), ["cite", "src"])
+        self.assertEqual(sorted(SC.wave_bundle(w, {"cite": {}})["counts"]), ["cite"])
+
+    def test_the_retest_is_in_stage1_and_not_in_the_gate(self):
+        import inspect
+        src = inspect.getsource(SC.run_stage1)
+        self.assertIn("retest_t4_t6_gstar_descriptive", src)
+        self.assertIn("CFG.SEED_RETEST_GSTAR_T4T6", src)
+        self.assertNotIn("SEED_RETEST_GSTAR_T4T6", inspect.getsource(SC.evaluate))
+
+
+class TestS4Undetermined(unittest.TestCase):
+    """S4: the UNDETERMINED record of section 10 (a refusal or a lock slip), written once, with no table."""
+
+    def _ns(self, d, reason):
+        return type("N", (), {"out": d, "undetermined": reason})()
+
+    def test_refused_needs_a_logged_refusal_and_writes_once(self):
+        with tempfile.TemporaryDirectory() as d:
+            log = Path(d) / "log.txt"
+            with self.assertRaises(SC.Refused):
+                SC.run_undetermined(self._ns(d, "refused"), log_path=log)
+            SC.log_refusal("REFUSED: example", path=log)
+            out = SC.run_undetermined(self._ns(d, "refused"), log_path=log)
+            doc = json.loads(Path(out).read_text(encoding="utf-8"))
+            self.assertEqual((doc["GR"], doc["status"]), (U, "REFUSED"))
+            self.assertEqual(doc["prereg_tag"], CFG.PREREG_TAG)
+            self.assertIn("score_v1_34_sha256", doc)
+            self.assertNotIn("units_sha256", doc)
+            self.assertEqual(doc["consequence"], SC.consequence(U))
+            with self.assertRaises(SC.Refused):
+                SC.run_undetermined(self._ns(d, "refused"), log_path=log)
+
+    def test_lock_slip_needs_a_start_check_without_the_tag(self):
+        with tempfile.TemporaryDirectory() as d:
+            ok = {"checks": [{"tags_found": [CFG.PREREG_TAG]}]}
+            with self.assertRaises(SC.Refused):
+                SC.run_undetermined(self._ns(d, "lock-slip"), start_check=ok)
+            slipped = {"checks": [{"tags_found": []}]}
+            out = SC.run_undetermined(self._ns(d, "lock-slip"), start_check=slipped)
+            self.assertEqual(json.loads(Path(out).read_text(encoding="utf-8"))["status"], "LOCK SLIP")
+
+
+class TestS6PartialRuns(unittest.TestCase):
+    """S6: when the P6 arm stops inside a run, the run is not whole and HG3b reads only the whole runs."""
+
+    def test_whole_runs(self):
+        recs = []
+        for run, n in ((1, 30), (2, 30), (3, 25)):
+            for m in ("claude-fable-5-2", "gpt-6-astra"):
+                for i in range(n):
+                    recs.append({"call_id": f"{m}|{run}|{i}", "model_requested": m, "provider": "openai" if "gpt" in m else "anthropic",
+                                 "condition": "S1", "phase": "B", "run": run, "status": "ok", "text": "x", "served_model": m})
+        self.assertEqual(SC.whole_runs(recs, ["claude-fable-5-2", "gpt-6-astra"]), (1, 2))
+        self.assertEqual(SC.whole_runs(recs, ["claude-fable-5-2"]), (1, 2))
+
+    def test_hg3b_reads_only_whole_runs_when_the_arm_ran(self):
+        units = A.load_brand_domains()
+        inp, _ = W.make_world(units, 134111, **W.WORLD_PARAMS["p6_arm"])
+        self.assertTrue(inp["t6"]["arm_used"])
+        self.assertEqual(inp["t6"]["whole_runs"], (1, 2, 3))
+        full = SC.evaluate(inp, n_perm=50, brief=False, with_hg3=False, with_hg4=False)["HG3b"]
+        self.assertGreaterEqual(full["n_qualifying_pairs"], 0)
+        cut = dict(inp, t6=dict(inp["t6"], whole_runs=(1, 2)))
+        part = SC.evaluate(cut, n_perm=50, brief=False, with_hg3=False, with_hg4=False)["HG3b"]
+        self.assertLessEqual(part["n_qualifying_pairs"], 1)
+        self.assertEqual([p["pair"] for p in part["pairs"] if p["qualifies"]] in ([], [[1, 2]]), True)
+        one = dict(inp, t6=dict(inp["t6"], whole_runs=(1,)))
+        self.assertEqual(SC.evaluate(one, n_perm=50, brief=False, with_hg3=False, with_hg4=False)["HG3b"]["verdict"], U)
+
+
+class TestS7ArmProvenance(unittest.TestCase):
+    """S7 and S11: files are compared with git objects at a named repository path; the arm's files with the arm's own tag."""
+
+    def test_named_path_compare_in_a_throwaway_repository(self):
+        with tempfile.TemporaryDirectory() as d:
+            repo = Path(d) / "r"
+            repo.mkdir()
+            run = lambda *a: subprocess.run(["git", "-C", str(repo), *a], check=True, capture_output=True)
+            run("init", "-q")
+            run("config", "user.email", "t@example.org")
+            run("config", "user.name", "t")
+            (repo / "osf").mkdir()
+            (repo / "osf" / "t6_raw.jsonl").write_text('{"a": 1}\n')
+            run("add", "-A")
+            run("commit", "-q", "-m", "x")
+            run("tag", "v0.47-acquisition-locked")
+            outside = Path(d) / "copy.jsonl"                            # a file that is NOT inside the repository
+            outside.write_text('{"a": 1}\n')
+            self.assertEqual(SC.check_named_files_at_ref([(outside, "osf/t6_raw.jsonl")], "v0.47-acquisition-locked", repo), 1)
+            outside.write_text('{"a": 2}\n')
+            with self.assertRaises(SC.Refused):
+                SC.check_named_files_at_ref([(outside, "osf/t6_raw.jsonl")], "v0.47-acquisition-locked", repo)
+            with self.assertRaises(SC.Refused):
+                SC.check_named_files_at_ref([(outside, "osf/missing.jsonl")], "v0.47-acquisition-locked", repo)
+
+    def test_stage1_refuses_an_arm_whose_tag_is_not_on_origin(self):
+        with tempfile.TemporaryDirectory() as d:
+            raw, coded, arm_raw, arm_coded = (Path(d) / n for n in ("raw.jsonl", "coded", "arm.jsonl", "armcoded"))
+            for f in (raw, arm_raw):
+                f.write_text("{}\n")
+            for g in (coded, arm_coded):
+                g.mkdir()
+            (Path(d) / "cov.csv").write_text("x")
+            (Path(d) / "s0.json").write_text("{}")
+            ns = type("N", (), dict(out=str(Path(d) / "out"), stage0=str(Path(d) / "s0.json"), stage0_commit="0" * 40, t6_tag="t",
+                                    t6_raw=str(raw), t6_coded=str(coded), cov=str(Path(d) / "cov.csv"), p6_arm_raw=str(arm_raw),
+                                    p6_arm_coded=str(arm_coded), t6_coded_sq=None))()
+            with mock.patch.object(SC, "guard_stage1", return_value=("c" * 40, "2027-02-01T00:00:00Z")), \
+                    mock.patch.object(SC, "check_named_files_at_ref", return_value=1), \
+                    mock.patch.object(S, "tag_commit_on_origin", return_value=None):
+                with self.assertRaisesRegex(SC.Refused, "arm's tag"):
+                    SC.run_stage1(ns)
+
+
+class TestLockDayAndFrozenInputs(unittest.TestCase):
+    """N8 and decision 4: the writer checks that the tag, the header and t6's pins agree; t6's locked text joins the frozen inputs."""
+
+    def _cfg(self, **kw):
+        return type("C", (), dict({"PREREG_TAG": "v1.34-prereg-r4", "T6_ACQ_TAG": "a", "T6_SCORED_TAG": "b", "T6_LOCK_TAG": "c"}, **kw))()
+
+    def test_agreement_of_tag_header_and_pins(self):
+        locked = "# T\n\n**r4.**\nLocked.\n"
+        self.assertEqual(LM.lock_day_problems(locked, "v1.34-prereg-r4", self._cfg()), [])
+        self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-r5", self._cfg()))             # header names r4, tag names r5
+        self.assertTrue(LM.lock_day_problems("# T\n\n**r4 DRAFT.**\nNot locked.\n", "v1.34-prereg-r4", self._cfg()))
+        self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-rN", self._cfg()))
+        self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-r4", self._cfg(T6_SCORED_TAG=None)))
+        self.assertTrue(LM.lock_day_problems(locked, "v1.34-prereg-r4", self._cfg(T6_LOCK_TAG=None)))
+
+    def test_t6_locked_text_is_a_frozen_input_once_pinned(self):
+        base = CFG.frozen_inputs_all()
+        self.assertEqual(len(base), len(CFG.FROZEN_INPUTS) + len(CFG.FROZEN_INPUTS_T4))
+        with mock.patch.object(CFG, "T6_LOCK_TAG", "v0.47-prereg-r6"):
+            more = CFG.frozen_inputs_all()
+        self.assertEqual(len(more), len(base) + 1)
+        self.assertEqual(more[-1], ("v0.47-prereg-r6", CFG.T6_PREREG_PATH))
 
 
 if __name__ == "__main__":

@@ -3,9 +3,9 @@
  "draws": 10000,
  "kind": "dry run, thirteen worlds (section 9.5)",
  "phase": "v1.34",
- "score_v1_34_sha256": "34ed11b68a5a032dffbdeb0b191c461d4998b7a363ce22c86d77f3c0e7ce49c3",
+ "score_v1_34_sha256": "2ec2d9a4e16145854fdc733b464aa1392f5485b8a6d25f9a49d296b9aa154470",
  "scorer_sha256": "f2afe835fc4d731e0c84fc3156d7571bc5785a8d756b983d44c5ac83ff31b8ee",
- "world_generator_sha256": "71b05228bc9898a4412cd93d095bb549d56f763479b034c2e7bc2f38d5b35fe1",
+ "world_generator_sha256": "4858807adada5092f3166cae5ac123f549c948512ae03a915cae4e953d7b7161",
  "worlds": [
   {
    "expected_GR": "PASS",

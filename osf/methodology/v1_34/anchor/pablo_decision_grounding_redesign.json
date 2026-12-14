@@ -57,6 +57,13 @@
       "date": "2026-12-12",
       "time": "4:42 pm CT",
       "decision": "A small amendment to r3 is approved. The per-unit table is written before the JSON file in Stage 0 and Stage 1, and the JSON records its SHA-256 as units_sha256. The t4 to t6 descriptive retest at seed 134006 is labelled the like-for-like two-model retest, because t4's frozen values are already on Claude Fable 5.2 and GPT-6 Astra. The P6 arm runs after t6's window with its own cap and never counts in t6's ledger. If this study's tag is not on origin on 2027-02-11, t6 still collects and records on_origin false, and the Lock slip rule applies. GPT-6.3 Astra replaces the GPT-6.2 Astra mention. No bar, band, seed, count, test result or consequence clause changes."
+    },
+    {
+      "date": "2026-12-13",
+      "time": "not recorded",
+      "decision": "Four decisions on the independent final check of r3. (1) The P6 arm also sends the calls of a model stopped by one of t6's guards (t6's P2) and the calls left unsent when t6's window closed, under t6's own guards. (2) The arm's 80 USD approval is recorded in advance, as t6 does with its P4, and the arm keeps its 100 USD stop. (3) The like-for-like two-model retest of G* (t4 to t6) that t6's D5 asks for is added, at reserved seed 134007; it is descriptive and enters no verdict. (4) Lock order: t6, then v1.34, then the AIAS 4.0 calibration; v1.34's locking commit pins t6's final tag names and includes t6's locked pre-registration as a frozen input in the manifest.",
+      "rule": "r4 sections 3.7, 4.3, 9.7, 11 and 14",
+      "recorded": "2026-12-13, pre-registration r4 (before the lock; no t6 answer exists)"
     }
   ],
   "consequence": {

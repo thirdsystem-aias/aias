@@ -1,27 +1,37 @@
-v1.34 P6 contingent arm: specification (pre-registration sections 9.7 and 11, r3 wording).
+v1.34 P6 contingent arm: specification (pre-registration sections 9.7 and 11, r4 wording).
 
-Status: NOT CODED. The arm's runner cannot be coded until the t6 pre-registration locks, because its probe wording, call
+Status: NOT CODED. The arm's collection script cannot be coded until the t6 pre-registration locks, because its probe wording, call
 identifiers, run counts and file names come from that lock. This file records what the arm must do. p6_arm_v1_34.py is a stub
-that refuses to run. score_v1_34.py already reads the arm's records and coded tables when they are given
-(--p6-arm-raw and --p6-arm-coded).
+that refuses to run; it already holds the two pure rules below (the call list and the approval record), which are tested.
+score_v1_34.py already reads the arm's records and coded tables when they are given (--p6-arm-raw and --p6-arm-coded).
 
 What the arm is
-  A contingent set of search-on (S1) calls, Anthropic and OpenAI models only. It sends every block 5 to 7 call that t6 left
-  unsent because t6's budget guard paused or stopped and the pause was not released. Its answers enter G*_cite for HG1 to HG3b
-  together with t6's own, and a result that used the arm carries the label "P6 arm". Sensitivity S-P6arm is the same evaluation
-  without the arm's answers. (At r1 the arm was described as descriptive, with entry only through S-P6arm. No decision recorded
-  that change; r3 restores the arm as the pre-registrant accepted it on 2026-12-12 at 8:03 am CT.)
+  A contingent set of search-on (S1) calls, Anthropic and OpenAI models only. It sends the block 5 to 7 calls that t6 left unsent
+  for one of the reasons of section 11 (the calls of t6's design that have no record in t6's raw file at its acquisition-locked
+  tag): (a) t6's projection pause after block 5; (b) t6's $80 pause, if it stayed in place; (c) t6's $100 stop; (d) a stop of one
+  model by one of t6's collection guards that was not cleared within t6's window; (e) the close of t6's window. Calls that t6 sent and
+  that stayed unanswered, and calls that t6's guards made final, are not sent again. Its answers enter G*_cite for HG1 to HG3b together
+  with t6's own, and a result that used the arm carries the label "P6 arm". Sensitivity S-P6arm is the same evaluation without the arm's
+  answers. (At r1 the arm was described as descriptive, with entry only through S-P6arm. No decision recorded that change; r3 restored
+  the arm as the pre-registrant accepted it on 2026-12-12 at 8:03 am CT.)
 
 Rules the future code must follow
   1. Same selection as the primary: provider in {anthropic, openai} before any source field is read. The arm has no Google
      call, and no Google record is ever selected or parsed.
   2. Same field: search.citations. Same rating floor (c_b >= 6, a D_b present), same five-per-category drop, same MQ rules.
-  3. Its own cap of 100 USD and its own pause at 80 USD of its own spend (counted apart from t6's); it does not resume after
-     the pause. It runs after t6's window closes.
-  4. Its raw answers are coded by v0.42's coder (the same coder as t6's) before Stage 1. Stage 1 reads the arm's raw file and
+  3. Its own cap of 100 USD (a hard stop) and its own 80 USD line on its own spend (counted apart from t6's). The arm records its
+     approval of the 80 USD line before its first call, as t6 does with its P4 (record_approval in p6_arm_v1_34.py: written once, refused
+     after any raw line exists). It runs after t6's window closes.
+  4. Calls are sent under t6's own collection guards. A guard that trips in the arm stops that model for the rest of the arm.
+  5. Its raw answers are coded by v0.42's coder (the same coder as t6's) before Stage 1. Stage 1 reads the arm's raw file and
      coded tables, marks each arm record (_source = P6) and pools them with t6's for G*_cite, P and C*.
-  5. The arm adds no hypothesis, threshold, bar or seed. It uses the seeds of section 3.7. A partial run is never used for
-     HG3b: HG3b is computed on the runs that are whole.
-  6. Its records carry the t6 reference pattern, so Stage 0's guard sees them. Stage 0 stays frozen before any t6 record exists.
+  6. The arm adds no hypothesis, threshold, bar or seed. It uses the seeds of section 3.7. If the arm stops before a run is whole, the
+     answers it collected still enter G*_cite under the 90% rule of section 2.3, choice 1, and HG3b reads only the runs that are whole
+     for every kept model (the scorer's whole_runs).
+  7. Provenance. The arm's script is a fork of t6's locked acquisition script at t6's lock tag, with only the call list, the file names
+     and the ledger changed (calls, decoding and guards as t6's). It is tested and recorded in a dated DEVIATIONS entry before its first
+     call. Its raw file is committed and tagged v1.34-p6-acquisition-locked (a name outside v1.34-prereg-r*) before coding. Stage 1 checks
+     --p6-arm-raw and --p6-arm-coded against that tag, as it checks t6's files.
+  8. Its records carry the t6 reference pattern, so Stage 0's guard sees them. Stage 0 stays frozen before any t6 record exists.
 
-Open until the t6 lock: file names, call identifiers, run counts, the arm's identifier in the t6 records, and its runner.
+Open until the t6 lock: file names, call identifiers, run counts, the arm's identifier in the t6 records, and its collection script.

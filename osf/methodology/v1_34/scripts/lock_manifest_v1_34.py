@@ -10,7 +10,8 @@ lock_manifest_v1_34.py -- AIAS(TM) v1.34: write / check the lock manifest. No mo
 Modelled on v0.64's lock_manifest_v0_64.py (git show v0.64-prereg-r3:osf/v64/scripts/lock_manifest_v0_64.py). Format:
     # pinned_blob <git blob>  git:<tag>:<path>        (the pins of config_v1_34.PINNED_TAG_BLOBS, read from git)
     # frozen_input <sha256>  git:<ref>:<path>          (archived inputs read from git objects: config_v1_34.FROZEN_INPUTS, the
-                                                       t5 raw record and its coded tables, and FROZEN_INPUTS_T4, the t4 ones)
+                                                       t5 raw record and its coded tables, FROZEN_INPUTS_T4, the t4 ones, and
+                                                       t6's locked pre-registration once T6_LOCK_TAG is pinned)
     <sha256>  <path relative to the repository root>   (checkable with `shasum -a 256 -c`)
 Listed (pre-registration section 14): every file in osf/methodology/v1_34/prereg/ except the manifest itself (the text, the L3
 record, the power note, the dry-run and calibration records, the Stage 0 rehearsal, the vendor-terms record), the v1.34 scripts and
@@ -55,7 +56,7 @@ def header_lines():
         if r.stdout.strip() != blob:
             raise SystemExit(f"[v134] {tag}:{path} is {r.stdout.strip() or 'missing'}, not the pinned {blob}")
         out.append(f"# pinned_blob {blob}  git:{tag}:{path}\n")
-    for ref, path in tuple(CFG.FROZEN_INPUTS) + tuple(CFG.FROZEN_INPUTS_T4):
+    for ref, path in CFG.frozen_inputs_all():
         out.append(f"# frozen_input {hashlib.sha256(_git_blob(ref, path)).hexdigest()}  git:{ref}:{path}\n")
     return out
 
@@ -121,6 +122,28 @@ def missing_records(root=None):
     return [p for p in (CFG.VENDOR_TERMS, CFG.MODEL_SLOTS) if not (root / p).exists()]
 
 
+def lock_day_problems(prereg_text=None, tag=None, cfg=None):
+    """Checks made before the manifest is written (lock order, section 14): the tag name in the config, the revision named in the
+    text's header and the tag about to be pushed agree (N8), t6's two tag names and its lock tag are pinned (decision 4, B3, S3).
+    Returns a list of problems; empty when the lock-day settings are consistent."""
+    cfg = cfg or CFG
+    tag = tag or cfg.PREREG_TAG
+    text = prereg_text if prereg_text is not None else (ROOT / cfg.PREREG_FILE).read_text(encoding="utf-8")
+    out = []
+    m = re.fullmatch(r"v1\.34-prereg-r(\d+)", tag)
+    if not m:
+        out.append(f"PREREG_TAG {tag!r} is not of the form v1.34-prereg-rN")
+    else:
+        head = text[:3000]
+        locked = re.search(r"\*\*r%s\b[^*\n]*\.\*\*" % m.group(1), head)
+        if "Not locked" in head or "DRAFT" in head or not locked:
+            out.append(f"the header does not read as locked revision r{m.group(1)} (it must name r{m.group(1)}, without DRAFT or Not locked)")
+    for name in ("T6_ACQ_TAG", "T6_SCORED_TAG", "T6_LOCK_TAG"):
+        if not getattr(cfg, name, None):
+            out.append(f"{name} is not pinned in the config")
+    return out
+
+
 def build():
     body = "".join(f"{hashlib.sha256((ROOT / p).read_bytes()).hexdigest()}  {p}\n" for p in files())
     return "".join(header_lines()) + body
@@ -138,6 +161,10 @@ def main(argv=None):
         miss = missing_records()
         if miss:
             print("REFUSED: the manifest is written after " + " and ".join(Path(m).name for m in miss) + " exist (lock order, section 14)")
+            return 1
+        bad = lock_day_problems()
+        if bad:
+            print("REFUSED: " + "; ".join(bad) + " (lock order: t6, then v1.34, then the calibration; section 14)")
             return 1
     text = build()
     if "--check" in argv:

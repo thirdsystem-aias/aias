@@ -5,11 +5,13 @@
                  written in config_v1_34.WORLDS before this file existed. Record-level worlds: raw records for t5 (Stage 0) and
                  t6 (Stage 1) run through the whole scorer. A world that returns another GR stops the lock (exit 1).
   --calibration  the calibration batch of section 9.6: eight cells (true rho of G*_cite with Presence at 0, 0.15, 0.30, 0.40, each
-                 crossed with a retest rho of 0.4 and 0.7), 40 worlds per cell, seeds 134200 + 40 c + w, at the headline sample of
-                 section 8 (44 rated units, 38 in the retest). The worlds are written at the level of the per-unit maps, the form
-                 in which section 8's figures are simulated, and go through the scorer's evaluate() from the maps on. The observed
-                 PASS share on HG1 to HG3 (section 8 ignores HG3b and HG4) is set against the same cell simulated at section 8's
-                 design (20,000 replicates, seed 134080). A cell more than 0.10 away stops the lock (exit 1).
+                 crossed with a retest rho of 0.4 and 0.7), 400 worlds per cell, world streams SeedSequence(134600, spawn_key=(c, w)),
+                 at the headline sample of section 8 (44 rated units, 38 in the retest). The worlds are written at the level of the
+                 per-unit maps, the form in which section 8's figures are simulated, and go through the scorer's evaluate() from the
+                 maps on. The observed PASS share on HG1 to HG3 (section 8 ignores HG3b and HG4) is set against the same cell as
+                 restated at r2 from the scorer's own statistic (power_sim_scorer_v1_34_r2_out.json, 400 worlds per cell, seed
+                 134080). A cell more than 0.10 away stops the lock (exit 1).
+  --independent  the independent implementation check of section 9.6 over the calibration worlds.
 """
 import argparse
 import json
