@@ -77,3 +77,13 @@ An independent final check of r5 (two blocking items, nine should-fix items, twe
 ### Checks
 
 The tests pass (counts in the report), the dry run still reads 966 of 966 calls with `MODELS_REVERIFIED=False` and the cost estimate is unchanged ($79.29 central, $165.92 high on t₅'s usage); the voice check shows 0 HARD on the changed public texts and `--check-upload` is clean on every deposit folder of a simulated scaffold.
+
+## Part d of r5 (2026-12-13): five small fixes from the re-check of part c
+
+The tag constant stays `v0.47-prereg-r5`. Nothing else changed: no hypothesis, threshold, test, seed, panel, probe or decision rule.
+
+- **R1.** `lock_manifest_v0_47.py --check-upload DIR --data-mode` is the upload scan with a data mode for raw model-answer files (a .jsonl file with "raw" in its name). In that mode, and for those files only, the employer-name rule and the generic local-path rules are skipped, because verbatim answers can name the employer or hold a path and cannot be edited. Key-like strings, held-study names, internal process names and the author's own home path are still refused, in both modes; every other file in the folder gets the normal scan. LOCK_STEPS step 16 uses the mode for `osf/v47/data` and says why. Three new tests.
+- **R2.** The sentence in the `vendor_terms_v0_47.py` docstring that asked for a re-run with `--refresh` on 2027-02-11 is gone. Nothing needs it: the availability record of 2027-02-11 carries its own page URLs and quoted status lines, and a re-run would rewrite the locked vendor-terms record and make the lock guard refuse `--collect`.
+- **R3.** LOCK_STEPS step 0 item 7 now lists §5.2's sentence that quotes the scorer's status string among the text edits of lock day.
+- **R4.** LOCK_STEPS step 14 sets `INPUTS="$HOME/t6_inputs"`, a folder outside the repository, and every command in the step uses `"$INPUTS"`, so the scratch folder is outside the repository as the text says.
+- **R5.** LOCK_STEPS step 0 item 5 now names §1.2's opening sentence (the lock-gate check of study v1.34 r2) beside the §1.1 rows.

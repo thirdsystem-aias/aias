@@ -87,6 +87,34 @@ class TestUploadScan(unittest.TestCase):
         self.assertEqual(run([SCR / "lock_manifest_v0_47.py", "--check-upload", bad]).returncode, 1)
         self.assertEqual(run([SCR / "lock_manifest_v0_47.py", "--check-upload", good]).returncode, 0)
 
+    def test_data_mode_relaxes_two_rules_for_raw_answer_files(self):
+        emp = {"t6_raw.jsonl": '{"answer": "I work with ' + LM._EMPLOYER + ' phones"}\n'}
+        path = {"t6_raw.jsonl": '{"answer": "see ' + "/" + "home" + '/user/x"}\n'}
+        for files in (emp, path):
+            d = self.folder(files)
+            self.assertTrue(LM.upload_problems(d), "normal mode must refuse")
+            self.assertEqual(LM.upload_problems(d, data_mode=True), [])
+        d = self.folder(emp)
+        self.assertEqual(run([SCR / "lock_manifest_v0_47.py", "--check-upload", d]).returncode, 1)
+        self.assertEqual(run([SCR / "lock_manifest_v0_47.py", "--check-upload", d, "--data-mode"]).returncode, 0)
+
+    def test_data_mode_is_for_raw_answer_files_only(self):
+        d = self.folder({"t6_completion.json": "employer " + LM._EMPLOYER, "notes.md": "at " + "/" + "home" + "/x"})
+        self.assertEqual(len(LM.upload_problems(d, data_mode=True)), 2)
+
+    def test_data_mode_keeps_the_other_rules(self):
+        cases = {
+            "key": '{"a": "token sk-' + "a" * 24 + '"}\n',
+            "held": '{"a": "see ' + "v0." + '38 here"}\n',
+            "own_home": '{"a": "at ' + LM._OWN_HOME + '/file"}\n',
+        }
+        for name, text in cases.items():
+            d = self.folder({"t6_raw.jsonl": text})
+            for mode in (False, True):
+                hits = LM.upload_problems(d, data_mode=mode)
+                self.assertTrue(hits, f"{name} not flagged (data_mode={mode})")
+                self.assertTrue(all("aaaaaaaa" not in h for h in hits))
+
     def test_manifest_needs_the_vendor_terms_record(self):
         with tempfile.TemporaryDirectory() as t:
             v = Path(t)

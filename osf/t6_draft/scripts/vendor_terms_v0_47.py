@@ -11,7 +11,7 @@ the six terms pages; Google's six pages of section 4.3; Anthropic's models, depr
 GPT-6.3 Astra, GPT-6 Astra, models, pricing and deprecations pages (sections 4.3 and 4.5).
 
 The clauses relied on are written by hand under the table. A re-run of this script (needs --refresh when the record
-exists) rewrites the table and keeps everything from the first blank line on (the clause list) exactly as it is. Run it again on 2027-02-11 with --refresh for the availability record if the pages changed.
+exists) rewrites the table and keeps everything from the first blank line on (the clause list) exactly as it is.
 
 Usage: python3 osf/v47/scripts/vendor_terms_v0_47.py [--private-dir DIR] [--out-dir DIR] [--refresh]
 """
