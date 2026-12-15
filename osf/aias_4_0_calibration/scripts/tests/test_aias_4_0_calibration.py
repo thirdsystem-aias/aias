@@ -613,8 +613,8 @@ class R3Mechanics(unittest.TestCase):
     def test_upload_set_leaves_out_earlier_revisions(self):             # N11
         listed = LM.files()
         texts = [p for p in listed if "/PRE_REGISTRATION_" in p]
-        self.assertFalse(any(p.endswith(("_r0.md", "_r1.md", "_r2.md", "_r3.md", "_r4.md")) for p in texts))
-        self.assertTrue(any(p.endswith("_r5.md") for p in texts))
+        self.assertFalse(any(p.endswith(("_r0.md", "_r1.md", "_r2.md", "_r3.md", "_r4.md", "_r5.md")) for p in texts))
+        self.assertTrue(any(p.endswith("_r6.md") for p in texts))
 
 
 class R5Review(unittest.TestCase):
@@ -689,7 +689,7 @@ class R5Review(unittest.TestCase):
         self.assertEqual(rec["w11_class"], v["CLASS"])
         self.assertEqual(rec["w11_headline"], v["HEADLINE"])
         self.assertEqual(rec["w2_bridge_sentence"], v["CAL_BRIDGE_SENTENCE"])
-        text = (ROOT / CFG.PREREG_DIR / "PRE_REGISTRATION_aias_4_0_calibration_r5.md").read_text(encoding="utf-8")
+        text = (ROOT / CFG.PREREG_DIR / "PRE_REGISTRATION_aias_4_0_calibration_r6.md").read_text(encoding="utf-8")
         self.assertIn("W11", text)                                   # the headline holds em dashes, so the text cites it
         self.assertIn(CFG.W2_BRIDGE_SENTENCE, text)
         self.assertEqual(rec["w2_bridge_note"], CFG.W2_BRIDGE_NOTE)

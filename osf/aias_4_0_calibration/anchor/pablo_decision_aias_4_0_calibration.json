@@ -113,6 +113,24 @@
       "decision": "Decision D4. v1.34 adds units_sha256 to its Stage 1 JSON and writes the table first. The scorer always requires it and refuses a document without it or with a different hash. The switch REQUIRE_UNITS_SHA is removed.",
       "rule": "pre-registration sections 2.1, 2.2, 6.2",
       "recorded": "pre-registrant's decision of 2026-12-12, 16:42 CT (approval of the four calibration defaults)"
+    },
+    {
+      "date": "2026-12-14",
+      "decision": "Decision D5. The rule for a refusal of this plan's own scorer after v1.34 reads PASS (the new paragraph of section 4.1 and the refusal log) is accepted as proposed, with no change of wording.",
+      "rule": "pre-registration section 4.1",
+      "recorded": "pre-registrant's decision of 2026-12-14 (acceptance of the three proposed defaults)"
+    },
+    {
+      "date": "2026-12-14",
+      "decision": "Decision D6. The fixed sentence for a Grounding test that was not scored (section 4.3), with the status and cause in the row record, is accepted as proposed, with no change of wording.",
+      "rule": "pre-registration section 4.3",
+      "recorded": "pre-registrant's decision of 2026-12-14 (acceptance of the three proposed defaults)"
+    },
+    {
+      "date": "2026-12-14",
+      "decision": "Decision D7. The dated note beside AIAS 3.0's bridge sentence (section 4.3) is accepted as proposed, with no change of wording.",
+      "rule": "pre-registration section 4.3",
+      "recorded": "pre-registrant's decision of 2026-12-14 (acceptance of the three proposed defaults)"
     }
   ],
   "consequence": {

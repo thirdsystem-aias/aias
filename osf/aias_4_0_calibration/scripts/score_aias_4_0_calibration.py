@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """score_aias_4_0_calibration.py
 
-AIAS(TM) 4.0 calibration pre-registration (r5): the single scorer. Standard library only. No model call, no network call,
+AIAS(TM) 4.0 calibration pre-registration (r6): the single scorer. Standard library only. No model call, no network call,
 no random draw (no permutation, no bootstrap, so no seed). Every threshold, pin and sentence is read from
 config_aias_4_0_calibration.py.
 

@@ -140,7 +140,7 @@ PCC_PART_NAMES = {"PCC1_P": "Presence", "PCC2_C_star": "Consistency", "PCC3_Cov_
 # earlier revisions of the pre-registration: kept in git history, left out of the upload set (N11)
 UPLOAD_EXCLUDE = ("PRE_REGISTRATION_aias_4_0_calibration_r0.md", "PRE_REGISTRATION_aias_4_0_calibration_r1.md",
                        "PRE_REGISTRATION_aias_4_0_calibration_r2.md", "PRE_REGISTRATION_aias_4_0_calibration_r3.md",
-                       "PRE_REGISTRATION_aias_4_0_calibration_r4.md")
+                       "PRE_REGISTRATION_aias_4_0_calibration_r4.md", "PRE_REGISTRATION_aias_4_0_calibration_r5.md")
 
 
 # D1 (decided 2026-12-12, 16:42 CT): the fixed caveat printed beside every ADD4 figure. The slot is filled at run time from the
