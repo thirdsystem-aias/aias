@@ -23,12 +23,118 @@
     "no deprecation note for gpt-6.2-sol"
    ]
   },
+  "claude-fable-5-2": {
+   "provider": "anthropic",
+   "available": true,
+   "read_utc": "2026-12-17T15:08:59+00:00",
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+   "quoted": [
+    "API model name | Current state | Deprecated | Tentative retirement date: claude-fable-5-2 | Active | N/A | Not sooner than November 9, 2027",
+    "Models overview (https://platform.claude.com/docs/en/about-claude/models/overview.md): Claude API ID `claude-fable-5-2`; Pricing $8 / input MTok, $40 / output MTok"
+   ],
+   "note": "N3 panel; price matches the script's PRICES row (8.0, 40.0). The HTML version of the deprecations page was fetched too (page 1)."
+  },
+  "gpt-6-astra": {
+   "provider": "openai",
+   "available": true,
+   "read_utc": "2026-12-17T15:08:59+00:00",
+   "url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+   "quoted": [
+    "GPT-6 Astra / gpt-6-astra / A reasoning model for complex coding and professional work.",
+    "Text tokens, per 1M tokens: Input $10.00 / Output $50.00",
+    "Snapshots: gpt-6-astra; no deprecation or retirement notice on the page",
+    "Deprecations page (https://developers.openai.com/api/docs/deprecations): gpt-6-astra not mentioned (no GPT-6 entry)"
+   ],
+   "note": "N3 panel; price matches the script's PRICES row (10.0, 50.0)."
+  },
   "gemini-4-carbon": {
-   "available": false,
-   "read_utc": null,
-   "url": null,
-   "quoted": [],
-   "note": "Entry PL-3: Google slot of the collection panel. Not read yet; filled in the 48 h before the first collection call (section 3.2), with the page read and its time."
+   "provider": "google",
+   "available": true,
+   "read_utc": "2026-12-17T15:08:59+00:00",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "quoted": [
+    "Gemini 4 models: `gemini-4-carbon` | November 10, 2026 | No shutdown date announced",
+    "Deprecated models: `gemini-4-argon` | October 13, 2026 | December 15, 2026 | `gemini-4-carbon` (`gemini-4-argon` is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from existing projects automatically route to `gemini-4-carbon`. New projects cannot call `gemini-4-argon`. ...)",
+    "Model page (https://aistudio.google.com/docs/models/gemini-4-carbon): Versions \"Stable: `gemini-4-carbon`\"; Latest update \"November 2026\"; no deprecation or shutdown notice",
+    "Pricing page (https://aistudio.google.com/docs/pricing), Gemini 4 Carbon, Standard, Paid Tier per 1M tokens in USD: Input price $4.00; Output price (including thinking tokens) $20.00; \"Gemini 4 Carbon is not available on the Free tier.\"",
+    "Changelog (https://aistudio.google.com/docs/changelog): December 15, 2026 entry, Argon's deprecation takes effect and its requests route to `gemini-4-carbon` at Gemini 4 Carbon rates; newest entry December 16, 2026 (no Carbon change)"
+   ],
+   "note": "Entry PL-3: Google slot of the collection panel, replacing gemini-4-argon under the replacement rule; price matches the script's PRICES row (4.0, 20.0)."
   }
+ },
+ "collection_read": {
+  "section": "pre-registration section 3.2 (models used, re-read within 48 h before the first collection call) and DEVIATIONS Entry PL-3 (Gemini 4 Carbon in Google's slot)",
+  "read_by": "control chat (coordinator), Thu 2026-12-17: curl on the Mac (HTTP GET, public pages, no sign-in, no API key, no model call); quotes are extracts of the fetched text; Google's pages were served as Markdown-style page source; raw page copies kept privately and not redistributed",
+  "fetch_started_utc": "2026-12-17T15:08:57+00:00",
+  "read_utc": "2026-12-17T15:08:59+00:00",
+  "read_utc_note": "the Mac's date -u taken immediately after the page fetches",
+  "first_call_not_before_utc": "2026-12-19T06:00:00+00:00",
+  "guard_accepts_until_utc": "2026-12-19T15:08:59+00:00",
+  "guard_note": "the 48 h guard accepts this read until the time above; a --collect started or resumed later needs a fresh read added here first",
+  "pages": [
+   {
+    "n": 1,
+    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "http": 200,
+    "bytes": 482028,
+    "sha256": "28c498c4adc4e0882d90a9e84ae1e414b6ec9d8466577de0032abbc13321af83"
+   },
+   {
+    "n": 2,
+    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+    "http": 200,
+    "bytes": 14471,
+    "sha256": "352de7be83c9cbd4b8bc36bbc8ef49fbd4529e205a0b08351170160320575307"
+   },
+   {
+    "n": 3,
+    "url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+    "http": 200,
+    "bytes": 20341,
+    "sha256": "57505ce0eb87786ead641509463d41dd3efa67cd68ed53a6d1bc58dd0b2cc0fd"
+   },
+   {
+    "n": 4,
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+    "http": 200,
+    "bytes": 502156,
+    "sha256": "ea4e424a7414b5ae3a22d350b7451cadcabe6de134fa84e3d164522a5275f301"
+   },
+   {
+    "n": 5,
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "http": 200,
+    "bytes": 450865,
+    "sha256": "04719d92e4a2d46889f7d1c7aab8b321f1c84c02111ae4ddccb72e494704ee62"
+   },
+   {
+    "n": 6,
+    "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+    "http": 200,
+    "bytes": 8859,
+    "sha256": "82b1fa6e576499a847c70c137182bf3ea4bf0bd4d7720de697d33b07089fe120"
+   },
+   {
+    "n": 7,
+    "url": "https://aistudio.google.com/docs/deprecations",
+    "http": 200,
+    "bytes": 27468,
+    "sha256": "50b168a7aea8fdb185f281d8662b8fc0a91463c9f9987ab48a5fc7e14e969a60"
+   },
+   {
+    "n": 8,
+    "url": "https://aistudio.google.com/docs/pricing",
+    "http": 200,
+    "bytes": 119179,
+    "sha256": "20dbf3e997e12910b4d4d0fa51d8c12715ec8c2401e0e78d7e22b0a01d0fec37"
+   },
+   {
+    "n": 9,
+    "url": "https://aistudio.google.com/docs/changelog",
+    "http": 200,
+    "bytes": 91290,
+    "sha256": "85abc1a4f447446a42ef98b06a7a28466006d8da9a72e15d0946c8cdd55bbe4f"
+   }
+  ]
  }
 }
