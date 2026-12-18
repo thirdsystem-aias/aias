@@ -1,0 +1,34 @@
+{
+  "what": "OSF deposit of the filled availability record (pre-registration section 3.2; Entry PL-3), read within 48 hours before the first collection call",
+  "study": "v1.29",
+  "prereg_tag": "v1.29-prereg-r1",
+  "source_commit": "18417319",
+  "osf_node": "ec6wh",
+  "osf_folder": "methodology/v1_29/data/",
+  "uploaded_utc": "2026-12-18T13:34:40Z",
+  "staged_with": "git show at source_commit",
+  "checks_before_upload": [
+    "SHA-256 of the staged file equals the source commit's",
+    "no local paths, held-study names or key-like strings",
+    "uploader dry run listed 1 update"
+  ],
+  "verified": "SHA-256 read back from the public OSF API and of the downloaded file equals the staged file",
+  "approval": "the pre-registrant approved this upload on 2026-12-18 at 07:34 CT (\"Continue\", in reply to the upload question)",
+  "before_first_call": "yes; the first collection call is not before 2026-12-19T06:00:00Z",
+  "files": [
+    {
+      "path": "osf/methodology/v1_29/data/availability_v1_29.json",
+      "osf_path": "methodology/v1_29/data/availability_v1_29.json",
+      "sha256": "0b2a6b109cf8d344cce7bea41228a475a6e2e2f15b96ddff8645edf5b532091b",
+      "sha256_before": "46e7fb8b746b828f284067d0710806501586c1c4e48c7ecfcc3fb25940c0bf20",
+      "bytes": 6568,
+      "osf_id": "6b1ded04be0a1cc4f51bbc8b",
+      "osf_version": 2,
+      "osf_modified_utc": "2026-12-18T13:34:40",
+      "action": "update",
+      "entry": "section 3.2 and PL-3"
+    }
+  ],
+  "read_utc_of_the_record": "2026-12-17T15:08:59+00:00",
+  "guard_accepts_until_utc": "2026-12-19T15:08:59+00:00"
+}
