@@ -355,7 +355,7 @@ A search-on arm of the same questions and an agent-level test of the Muse agent 
 
 # Declarations {-}
 
-The declaration texts below are carried verbatim from section 9 of the locked pre-registration (tag `v0.64-prereg-r3`); section numbers inside them refer to the pre-registration.
+The declaration texts below are carried verbatim from section 9 of the locked pre-registration (tag `v0.64-prereg-r3`), except the Financial interests paragraph, which was updated on 19 December 2026; section numbers inside them refer to the pre-registration.
 
 ## Conflict of interest {-}
 
