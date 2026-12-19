@@ -1,0 +1,1263 @@
+{
+ "synthetic": false,
+ "template": "papers/v1_29/v1_29_paper_template.md",
+ "files_sha256": {
+  "verdicts": "4eb46e5956e743ee3a272d1bbe933b558f5feade5541d6bd777567c2a516a207",
+  "table": "617ee1291f563056b71a0d9edd40c31a0473ceed0de9cf4c02c092b64cfd1f53",
+  "scored": "1db58651c29af73796c8adba4d8b0404f341e3b4e4d727daaf4e99ddf276717c",
+  "raw": "3a5774dcce27a8140fc1d5481b00de5bc928f04a8ec2a85d8cf8554f194a0585",
+  "guard": "b9e96e413641a0d358bb3d81b6ce634061d6627eaa844e1e44522fe8e28de138",
+  "prereg": "38fe07a77d2a15a0beebe2e52fceac05d04398c54432844061fa51887945221e",
+  "manifest": "8c22e047bbe274f930de5445d7d142f94f6cde802108538d2dd03d42c2af13cd",
+  "anchor": "c42188009fb01c16d8b416573ef67bda6ae90b72f0142a13c1f21c0c0e01d666",
+  "precision": "82a2c3768faded771763339b9b183c2b113402ea148b96b4f68b7d14abf96c49",
+  "sim": "ff4d079e0d183afc76100485f1e1339a4913ba63b166633ec7b15f4a72ef7d00",
+  "trial1": "48b93342e02cf042142c953098da4c5f0e3c06675b40c491749ccfaa7c6c29ea",
+  "trial2": "4195fa4942d6400fdf80e4b4f36fce2f3e4792ec13fb325e58f48f852addb750",
+  "setrec": "c4f20fceed957dfa760dc4b8ec83cebb116af3cd7fe5b3d047c6f852d5dc931c",
+  "setcalls": "4c437c6ef862aee1f4fff949b4519439cc0fde0dcd7db417fc0407f408274459",
+  "same": "40f1b2a4b535dbd0bd0ea9a2711d8d56b6388b96b2b1fdfd46b97985c0711171",
+  "bfree": "b7aacc619ffe6529a619472dc407a699a83ac8eca262bff8c633946cb7e9ca13",
+  "osfdep": "67821632c296b159e567cfbd7be4a95b3bf78b9bc25e260731f64d5dae1229e1",
+  "v119": "bf363060e4e90aed81c918544f561b43f387b5e41ef20d08d4844dc2d2176776"
+ },
+ "values": {
+  "COI": {
+   "text": "The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study re-acquires measurements against brand registries fixed in earlier phases (v0.19–v0.23); it performs no new brand selection, and each registry carries its source-phase conflict-of-interest handling forward unchanged. Three items of record apply. In the automotive registry, Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands: Harman International (audio systems), Samsung SDI (battery cells), and Samsung Display (infotainment). The source phase characterized them as non-competitive, with no brand-level overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). In the audiophile-headphones registry, AKG was substituted with Denon before the v0.19 pre-registration lock because AKG's parent, Harman International, is a Samsung subsidiary. Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. A screen of the 112 registry units, recorded in v0.62 DEVIATIONS Entry 0, Part F (November 11, 2026), found agency work for five registry brands by Cheil Worldwide, a Samsung affiliate, or by Iris, the Cheil-owned agency: Chevrolet (Cheil Worldwide, a spot for GM Korea, 2017), BMW (Iris, consumer PR for BMW Group in the UK, 2018), Bentley (Iris, experiential agency of record for Bentley Motors in the Americas, 2021), Jack Daniel's (Iris, UK digital agency, 2022, later replaced) and Eucerin (Iris with Cheil Brazil, Cheil Chile and Cheil UAE, lead search partners for Beiersdorf's skincare brands in Latin America, Brazil and MENAT, 2024). These are agency relationships, not ownership. The same screen found two automotive supply relationships beyond the v0.22 record, handled like the v0.22 supply relationships (disclosed, non-competitive, no restriction on registry composition): Samsung Electronics' \\$16.5 billion contract to supply semiconductors to Tesla (2025 to 2033) and Samsung SDI's seven-year battery supply agreement with Hyundai Motor Co. (2023). Agency accounts change and are not fully public, so this screen is not exhaustive. Situation authoring, acquisition, coding, and scoring are fully automated against the locked registries, situation authoring from the locked prompt with no input from the author; the pre-registration was locked and deposited before any v1.29 call; and the author's affiliation played no role in registry construction, acquisition, scoring, or the resulting verdicts. Samsung Electronics had no role in the design, conduct, analysis, or reporting of this work. <!-- [voice:answer-move] -->",
+   "value": "The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study re-acquires measurements against brand registries fixed in earlier phases (v0.19–v0.23); it performs no new brand selection, and each registry carries its source-phase conflict-of-interest handling forward unchanged. Three items of record apply. In the automotive registry, Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands: Harman International (audio systems), Samsung SDI (battery cells), and Samsung Display (infotainment). The source phase characterized them as non-competitive, with no brand-level overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B). In the audiophile-headphones registry, AKG was substituted with Denon before the v0.19 pre-registration lock because AKG's parent, Harman International, is a Samsung subsidiary. Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. A screen of the 112 registry units, recorded in v0.62 DEVIATIONS Entry 0, Part F (November 11, 2026), found agency work for five registry brands by Cheil Worldwide, a Samsung affiliate, or by Iris, the Cheil-owned agency: Chevrolet (Cheil Worldwide, a spot for GM Korea, 2017), BMW (Iris, consumer PR for BMW Group in the UK, 2018), Bentley (Iris, experiential agency of record for Bentley Motors in the Americas, 2021), Jack Daniel's (Iris, UK digital agency, 2022, later replaced) and Eucerin (Iris with Cheil Brazil, Cheil Chile and Cheil UAE, lead search partners for Beiersdorf's skincare brands in Latin America, Brazil and MENAT, 2024). These are agency relationships, not ownership. The same screen found two automotive supply relationships beyond the v0.22 record, handled like the v0.22 supply relationships (disclosed, non-competitive, no restriction on registry composition): Samsung Electronics' \\$16.5 billion contract to supply semiconductors to Tesla (2025 to 2033) and Samsung SDI's seven-year battery supply agreement with Hyundai Motor Co. (2023). Agency accounts change and are not fully public, so this screen is not exhaustive. Situation authoring, acquisition, coding, and scoring are fully automated against the locked registries, situation authoring from the locked prompt with no input from the author; the pre-registration was locked and deposited before any v1.29 call; and the author's affiliation played no role in registry construction, acquisition, scoring, or the resulting verdicts. Samsung Electronics had no role in the design, conduct, analysis, or reporting of this work. <!-- [voice:answer-move] -->",
+   "file": "osf/methodology/v1_29/prereg/PRE_REGISTRATION_v1_29.md",
+   "key": "section 10 Declarations, **Conflict of interest.** paragraph (verbatim; one tense change, noted in NOTES)"
+  },
+  "N_hi": {
+   "text": "0.408",
+   "value": 0.4076907453849689,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Naming/ci95_rho_w/1"
+  },
+  "N_lo": {
+   "text": "−0.309",
+   "value": -0.3089609068891788,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Naming/ci95_rho_w/0"
+  },
+  "N_n": {
+   "text": "45",
+   "value": 45,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Naming/n"
+  },
+  "N_p": {
+   "text": "0.963",
+   "value": 0.962903709629037,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Naming/p_perm"
+  },
+  "P_hi": {
+   "text": "0.751",
+   "value": 0.7508928180480398,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Presence/ci95_rho_w/1"
+  },
+  "P_lo": {
+   "text": "0.123",
+   "value": 0.12334950932250068,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Presence/ci95_rho_w/0"
+  },
+  "P_p": {
+   "text": "0.004",
+   "value": 0.0037996200379962005,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Presence/p_perm"
+  },
+  "SENS_TABLE": {
+   "text": "table of the cells recorded as sens_* entries",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/*"
+  },
+  "T_hi": {
+   "text": "0.878",
+   "value": 0.8782608695652174,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Retest/ci95_rho_w/1"
+  },
+  "T_lo": {
+   "text": "0.048",
+   "value": 0.04817842799770512,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Retest/ci95_rho_w/0"
+  },
+  "T_n": {
+   "text": "30",
+   "value": 30,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Retest/n"
+  },
+  "T_ncat": {
+   "text": "4",
+   "value": 4,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Retest/n_categories"
+  },
+  "T_p": {
+   "text": "0.007",
+   "value": 0.0071992800719928,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Retest/p_perm"
+  },
+  "anchor_files": {
+   "text": "37",
+   "value": 37,
+   "file": "osf/methodology/v1_29/anchor/osf_anchor_v1_29.json",
+   "key": "files (count)"
+  },
+  "author_calls": {
+   "text": "10",
+   "value": 10,
+   "file": "osf/methodology/v1_29/postlock/set_calls_v1_29.jsonl",
+   "key": "done lines with role author (count)"
+  },
+  "bf_runs": {
+   "text": "725",
+   "value": 725,
+   "file": "osf/methodology/v1_29/postlock/mc_brandfree_v1_29.json",
+   "key": "detector_runs"
+  },
+  "bv_a_C": {
+   "text": "23.2",
+   "value": 23.2,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows_r1_extra[n 51, true 0.429]/share_pct/CONFIRMED"
+  },
+  "bv_a_F": {
+   "text": "23.1",
+   "value": 23.1,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows_r1_extra[n 51, true 0.429]/share_pct/FALSIFIED"
+  },
+  "bv_a_M": {
+   "text": "53.7",
+   "value": 53.7,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows_r1_extra[n 51, true 0.429]/share_pct/MARGINAL"
+  },
+  "bv_a_true": {
+   "text": "0.429",
+   "value": 0.429,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows_r1_extra[n 51, true 0.429]/true_spearman"
+  },
+  "bv_b_C": {
+   "text": "32.1",
+   "value": 32.1,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows[n 51, true 0.459]/share_pct/CONFIRMED"
+  },
+  "bv_b_F": {
+   "text": "17.4",
+   "value": 17.4,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows[n 51, true 0.459]/share_pct/FALSIFIED"
+  },
+  "bv_b_M": {
+   "text": "50.5",
+   "value": 50.5,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows[n 51, true 0.459]/share_pct/MARGINAL"
+  },
+  "bv_b_true": {
+   "text": "0.459",
+   "value": 0.459,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows[n 51, true 0.459]/true_spearman"
+  },
+  "calls": {
+   "text": "1,305",
+   "value": 1305,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/MC_Complete/expected"
+  },
+  "calls_ok": {
+   "text": "1,305",
+   "value": 1305,
+   "file": "osf/methodology/v1_29/data/v129_raw.jsonl",
+   "key": "count of status == ok"
+  },
+  "calls_usd": {
+   "text": "32.47",
+   "value": 32.469346,
+   "file": "osf/methodology/v1_29/data/v129_raw.jsonl",
+   "key": "sum usd_billed"
+  },
+  "checker_calls": {
+   "text": "10",
+   "value": 10,
+   "file": "osf/methodology/v1_29/postlock/set_calls_v1_29.jsonl",
+   "key": "done lines with role checker (count)"
+  },
+  "ci_hi": {
+   "text": "0.380",
+   "value": 0.3799134856316515,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/ci95_rho_w/1"
+  },
+  "ci_lo": {
+   "text": "−0.322",
+   "value": -0.32166072431882614,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/ci95_rho_w/0"
+  },
+  "complete": {
+   "text": "100.0",
+   "value": 1.0,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/MC_Complete/share"
+  },
+  "d_draws": {
+   "text": "1932",
+   "value": 1932,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/bootstrap/draws"
+  },
+  "d_hi": {
+   "text": "0.805",
+   "value": 0.8048843550975333,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/bootstrap/ci90_delta_a/1"
+  },
+  "d_lo": {
+   "text": "0.167",
+   "value": 0.16746939292168098,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/bootstrap/ci90_delta_a/0"
+  },
+  "d_req": {
+   "text": "2000",
+   "value": 2000,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/bootstrap/draws_requested"
+  },
+  "defunct": {
+   "text": "0.000",
+   "value": 0.0,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P0/MC_Defunct/share_naming_any"
+  },
+  "delta": {
+   "text": "0.514",
+   "value": 0.5137538686942527,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/delta_a"
+  },
+  "exp_hi": {
+   "text": "0.663",
+   "value": 0.6633008188451892,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/bootstrap/ci90_rho_exp/1"
+  },
+  "exp_lo": {
+   "text": "0.301",
+   "value": 0.3009035503037836,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/bootstrap/ci90_rho_exp/0"
+  },
+  "fa_auth": {
+   "text": "89",
+   "value": 0.89,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_AUTH_1.0/H32b_Parallel/FALSIFIED"
+  },
+  "fa_biv_hi": {
+   "text": "23",
+   "value": 23.1,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows_r1_extra[n 51, true 0.429]/share_pct/FALSIFIED"
+  },
+  "fa_biv_lo": {
+   "text": "17",
+   "value": 17.4,
+   "file": "osf/methodology/v1_29/prereg/precision_v1_29.json",
+   "key": "rows[n 51, true 0.459]/share_pct/FALSIFIED"
+  },
+  "fa_sim_hi": {
+   "text": "57",
+   "value": 0.57,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_U0.../H32b_Parallel/FALSIFIED"
+  },
+  "fa_sim_lo": {
+   "text": "45",
+   "value": 0.45,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k2.0_U0.../H32b_Parallel/FALSIFIED"
+  },
+  "first_call": {
+   "text": "06:04",
+   "value": "2026-12-19T06:04:54.242846+00:00",
+   "file": "osf/methodology/v1_29/data/v129_raw.jsonl",
+   "key": "min started_utc"
+  },
+  "jw0_max": {
+   "text": "0.491",
+   "value": 0.4909547859547861,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_w_jaccard_A_vs_B/P0 (max)"
+  },
+  "jw0_min": {
+   "text": "0.258",
+   "value": 0.25788199454866123,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_w_jaccard_A_vs_B/P0 (min)"
+  },
+  "jw1_max": {
+   "text": "0.772",
+   "value": 0.7715343915343916,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_w_jaccard_A_vs_B/P1 (max)"
+  },
+  "jw1_min": {
+   "text": "0.443",
+   "value": 0.44280743947410617,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_w_jaccard_A_vs_B/P1 (min)"
+  },
+  "label_nv": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/label_not_a_verdict"
+  },
+  "last_call": {
+   "text": "08:56",
+   "value": "2026-12-19T08:56:58.684579+00:00",
+   "file": "osf/methodology/v1_29/data/v129_raw.jsonl",
+   "key": "max finished_utc"
+  },
+  "ll0": {
+   "text": "4.45",
+   "value": 4.450793650793651,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P0/MC_ListLength/mean_registry_brands"
+  },
+  "ll1": {
+   "text": "5.24",
+   "value": 5.23968253968254,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P1/MC_ListLength/mean_registry_brands"
+  },
+  "manifest_files": {
+   "text": "69",
+   "value": 69,
+   "file": "osf/methodology/v1_29/prereg/LOCK_MANIFEST_v1_29.sha256",
+   "key": "non-empty lines"
+  },
+  "ms0_b": {
+   "text": "0.366",
+   "value": 0.36625174578206726,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC_Situation/P0/pooled_mean_J_between"
+  },
+  "ms0_d": {
+   "text": "0.422",
+   "value": 0.42218000764968605,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC_Situation/P0/pooled_mean_J_within_minus_J_between"
+  },
+  "ms1_b": {
+   "text": "0.588",
+   "value": 0.587604044540756,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC_Situation/P1/pooled_mean_J_between"
+  },
+  "ms1_d": {
+   "text": "0.218",
+   "value": 0.21771955585780034,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC_Situation/P1/pooled_mean_J_within_minus_J_between"
+  },
+  "n": {
+   "text": "42",
+   "value": 42,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/n"
+  },
+  "n_changed": {
+   "text": "11",
+   "value": 11,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/changed (count)"
+  },
+  "n_sens_fals": {
+   "text": "9",
+   "value": 9,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "count of the listed variants whose primary word is FALSIFIED"
+  },
+  "n_sens_rows": {
+   "text": "11",
+   "value": 11,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "count of rows listed in Table 4 (variants other than the registered analysis)"
+  },
+  "n_v019": {
+   "text": "9",
+   "value": 9,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/per_category/v0.19"
+  },
+  "n_v020": {
+   "text": "6",
+   "value": 6,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/per_category/v0.20"
+  },
+  "n_v021": {
+   "text": "9",
+   "value": 9,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/per_category/v0.21"
+  },
+  "n_v022": {
+   "text": "5",
+   "value": 5,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/per_category/v0.22"
+  },
+  "n_v023": {
+   "text": "13",
+   "value": 13,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/per_category/v0.23"
+  },
+  "ncat": {
+   "text": "5",
+   "value": 5,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/n_categories"
+  },
+  "numpy": {
+   "text": "2.4.4",
+   "value": "2.4.4",
+   "file": "osf/methodology/v1_29/outputs/SCORED_ONCE_v1_29.json",
+   "key": "environment/numpy"
+  },
+  "osf_end": {
+   "text": "13:54",
+   "value": "2026-12-19T13:54:04Z",
+   "file": "osf/methodology/v1_29/postlock/osf_deposit_results_v1_29.json",
+   "key": "uploaded_utc/end"
+  },
+  "osf_files": {
+   "text": "16",
+   "value": 16,
+   "file": "osf/methodology/v1_29/postlock/osf_deposit_results_v1_29.json",
+   "key": "files (count)"
+  },
+  "osf_start": {
+   "text": "13:52",
+   "value": "2026-12-19T13:52:59Z",
+   "file": "osf/methodology/v1_29/postlock/osf_deposit_results_v1_29.json",
+   "key": "uploaded_utc/start"
+  },
+  "p": {
+   "text": "0.459",
+   "value": 0.45915408459154083,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/p_perm"
+  },
+  "pa_pct": {
+   "text": "93.8",
+   "value": 93.75,
+   "file": "osf/methodology/v1_19/outputs/v119_verdicts.json",
+   "key": "H32_SetSampling/paper_A_split_percentile"
+  },
+  "panel_dropped": {
+   "text": "0",
+   "value": 0,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/MC_Complete/dropped_per_arm (distinct models)"
+  },
+  "pm_astra": {
+   "text": "−0.336",
+   "value": -0.3362276468112388,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_model_rho_P0_P1/gpt-6-astra/rho_w_P0_P1"
+  },
+  "pm_astra_n": {
+   "text": "36",
+   "value": 36,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_model_rho_P0_P1/gpt-6-astra/n"
+  },
+  "pm_carbon": {
+   "text": "0.105",
+   "value": 0.1051511830358568,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_model_rho_P0_P1/gemini-4-argon/rho_w_P0_P1"
+  },
+  "pm_carbon_n": {
+   "text": "39",
+   "value": 39,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_model_rho_P0_P1/gemini-4-argon/n"
+  },
+  "pm_fable": {
+   "text": "0.255",
+   "value": 0.2546624062881496,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_model_rho_P0_P1/claude-fable-5-2/rho_w_P0_P1"
+  },
+  "pm_fable_n": {
+   "text": "36",
+   "value": 36,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/per_model_rho_P0_P1/claude-fable-5-2/n"
+  },
+  "pos0": {
+   "text": "0.927",
+   "value": 0.9266261197088692,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P0/MC_Positive/rho_w_raw_cov_pi_cov"
+  },
+  "pos1": {
+   "text": "0.917",
+   "value": 0.9165215223845071,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P1/MC_Positive/rho_w_raw_cov_pi_cov"
+  },
+  "prereg_sha": {
+   "text": "38fe07a7",
+   "value": "38fe07a77d2a15a0beebe2e52fceac05d04398c54432844061fa51887945221e",
+   "file": "osf/methodology/v1_29/prereg/PRE_REGISTRATION_v1_29.md",
+   "key": "SHA-256 of the file (equals the lock manifest's)"
+  },
+  "python": {
+   "text": "3.14.4",
+   "value": "3.14.4 (v3.14.4:23116f998f6, Apr  7 2026, 09:45:22) [Clang 17.0.0 (clang-1700.6.4.2)]",
+   "file": "osf/methodology/v1_29/outputs/SCORED_ONCE_v1_29.json",
+   "key": "environment/python"
+  },
+  "rated_p0": {
+   "text": "52",
+   "value": 52,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "rated/P0"
+  },
+  "rated_p1": {
+   "text": "45",
+   "value": 45,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "rated/P1"
+  },
+  "raw_sha": {
+   "text": "3a5774dc",
+   "value": "3a5774dcce27a8140fc1d5481b00de5bc928f04a8ec2a85d8cf8554f194a0585",
+   "file": "osf/methodology/v1_29/outputs/SCORED_ONCE_v1_29.json",
+   "key": "raw_sha256"
+  },
+  "rc_v019": {
+   "text": "−0.339",
+   "value": -0.33903175181040524,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/rho_S_per_category/v0.19/rho_w"
+  },
+  "rc_v020": {
+   "text": "−0.257",
+   "value": -0.2571428571428571,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/rho_S_per_category/v0.20/rho_w"
+  },
+  "rc_v021": {
+   "text": "−0.183",
+   "value": -0.18333333333333332,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/rho_S_per_category/v0.21/rho_w"
+  },
+  "rc_v022": {
+   "text": "−0.564",
+   "value": -0.5642880936468347,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/rho_S_per_category/v0.22/rho_w"
+  },
+  "rc_v023": {
+   "text": "0.264",
+   "value": 0.26373626373626374,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/rho_S_per_category/v0.23/rho_w"
+  },
+  "rel_p0": {
+   "text": "0.482",
+   "value": 0.48163768280754266,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/P0/rel"
+  },
+  "rel_p1": {
+   "text": "0.594",
+   "value": 0.594450549768367,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/P1/rel"
+  },
+  "rel_v119": {
+   "text": "0.459",
+   "value": 0.4591821036556353,
+   "file": "osf/methodology/v1_19/outputs/v119_verdicts.json",
+   "key": "H32_SetSampling/rel_median"
+  },
+  "rel_v119_sq": {
+   "text": "0.429",
+   "value": 0.42883409905265446,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S8_SQ_both_sides/benchmark_v119_SQ_rel"
+  },
+  "rho": {
+   "text": "0.021",
+   "value": 0.021325364068621455,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Parallel/rho_w"
+  },
+  "rho_N": {
+   "text": "0.009",
+   "value": 0.009339578410577,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Naming/rho_w"
+  },
+  "rho_P": {
+   "text": "0.494",
+   "value": 0.49399242959696127,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Sep_Presence/rho_w"
+  },
+  "rho_T": {
+   "text": "0.521",
+   "value": 0.520891364902507,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_Retest/rho_w"
+  },
+  "rho_exp": {
+   "text": "0.535",
+   "value": 0.5350792327628742,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "tests/H32b_SameUniverse/rho_exp"
+  },
+  "rp0_v019": {
+   "text": "11",
+   "value": 11,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.19: non-empty cov_star_P0 (count)"
+  },
+  "rp0_v020": {
+   "text": "7",
+   "value": 7,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.20: non-empty cov_star_P0 (count)"
+  },
+  "rp0_v021": {
+   "text": "12",
+   "value": 12,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.21: non-empty cov_star_P0 (count)"
+  },
+  "rp0_v022": {
+   "text": "9",
+   "value": 9,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.22: non-empty cov_star_P0 (count)"
+  },
+  "rp0_v023": {
+   "text": "13",
+   "value": 13,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.23: non-empty cov_star_P0 (count)"
+  },
+  "rp1_v019": {
+   "text": "9",
+   "value": 9,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.19: non-empty cov_star_P1 (count)"
+  },
+  "rp1_v020": {
+   "text": "8",
+   "value": 8,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.20: non-empty cov_star_P1 (count)"
+  },
+  "rp1_v021": {
+   "text": "10",
+   "value": 10,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.21: non-empty cov_star_P1 (count)"
+  },
+  "rp1_v022": {
+   "text": "5",
+   "value": 5,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.22: non-empty cov_star_P1 (count)"
+  },
+  "rp1_v023": {
+   "text": "13",
+   "value": 13,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "v0.23: non-empty cov_star_P1 (count)"
+  },
+  "rs0_max": {
+   "text": "1.000",
+   "value": 1.0,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P0/MC_RegistryShare/*/share_naming_registry_brand (max)"
+  },
+  "rs0_min": {
+   "text": "0.944",
+   "value": 0.9444444444444444,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P0/MC_RegistryShare/*/share_naming_registry_brand (min)"
+  },
+  "rs1_max": {
+   "text": "1.000",
+   "value": 1.0,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P1/MC_RegistryShare/*/share_naming_registry_brand (max)"
+  },
+  "rs1_min": {
+   "text": "0.960",
+   "value": 0.9603174603174603,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P1/MC_RegistryShare/*/share_naming_registry_brand (min)"
+  },
+  "run_commit": {
+   "text": "cb59002e",
+   "value": "cb59002e9c6bc19d357c8aa2115bd951627433ba",
+   "file": "osf/methodology/v1_29/outputs/SCORED_ONCE_v1_29.json",
+   "key": "commit"
+  },
+  "run_utc": {
+   "text": "09:22",
+   "value": "2026-12-19T09:22:46.882173+00:00",
+   "file": "osf/methodology/v1_29/outputs/SCORED_ONCE_v1_29.json",
+   "key": "started_utc"
+  },
+  "s5_hi": {
+   "text": "0.100",
+   "value": 0.10027859475822071,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S5_leave_one_category_out/range/rho_S/1"
+  },
+  "s5_lo": {
+   "text": "−0.280",
+   "value": -0.28035212058005676,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S5_leave_one_category_out/range/rho_S/0"
+  },
+  "s5_v023_n": {
+   "text": "29",
+   "value": 29,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S5_leave_one_category_out/per_left_out_category/v0.23/n"
+  },
+  "s_floor28_n": {
+   "text": "25",
+   "value": 25,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_28/n"
+  },
+  "s_rawcov_rho": {
+   "text": "0.651",
+   "value": 0.6506381042809826,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S6_raw_cov_k2/rho_S"
+  },
+  "same_calls": {
+   "text": "5",
+   "value": 5,
+   "file": "osf/methodology/v1_29/postlock/set_calls_v1_29.jsonl",
+   "key": "done lines with role same (count)"
+  },
+  "same_flagged": {
+   "text": "10",
+   "value": 10,
+   "file": "osf/methodology/v1_29/postlock/same_situation_v1_29.json",
+   "key": "same_situation_flagged (count)"
+  },
+  "same_pairs": {
+   "text": "11",
+   "value": 11,
+   "file": "osf/methodology/v1_29/postlock/same_situation_v1_29.json",
+   "key": "per_category/*/same_pairs (count)"
+  },
+  "scipy": {
+   "text": "1.17.1",
+   "value": "1.17.1",
+   "file": "osf/methodology/v1_29/outputs/SCORED_ONCE_v1_29.json",
+   "key": "environment/scipy"
+  },
+  "served_exact": {
+   "text": "1,305",
+   "value": 1305,
+   "file": "osf/methodology/v1_29/data/v129_raw.jsonl",
+   "key": "count of ok rows with served_model == model_requested"
+  },
+  "served_excl": {
+   "text": "0",
+   "value": 0,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/MC_Served/excluded"
+  },
+  "set_usd": {
+   "text": "0.19",
+   "value": 0.1883,
+   "file": "osf/methodology/v1_29/postlock/set_calls_v1_29.jsonl",
+   "key": "sum usd of done lines"
+  },
+  "setrules_n": {
+   "text": "160",
+   "value": 160,
+   "file": "osf/methodology/v1_29/postlock/parallel_set_v1_29.json",
+   "key": "mc_setrules_agreement/n"
+  },
+  "settings_n": {
+   "text": "1,305",
+   "value": 1305,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/MC_Settings/with_recorded_settings"
+  },
+  "sim_a10_C": {
+   "text": "0",
+   "value": 0.0,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_AUTH_1.0/H32b_Parallel/CONFIRMED"
+  },
+  "sim_a10_F": {
+   "text": "89",
+   "value": 0.89,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_AUTH_1.0/H32b_Parallel/FALSIFIED"
+  },
+  "sim_a10_M": {
+   "text": "11",
+   "value": 0.11,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_AUTH_1.0/H32b_Parallel/MARGINAL"
+  },
+  "sim_a5_C": {
+   "text": "0",
+   "value": 0.0,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_AUTH_0.5/H32b_Parallel/CONFIRMED"
+  },
+  "sim_a5_F": {
+   "text": "86",
+   "value": 0.86,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_AUTH_0.5/H32b_Parallel/FALSIFIED"
+  },
+  "sim_a5_M": {
+   "text": "14",
+   "value": 0.14,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_AUTH_0.5/H32b_Parallel/MARGINAL"
+  },
+  "sim_u1_C": {
+   "text": "3",
+   "value": 0.03,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_U0_no_authoring_effect/H32b_Parallel/CONFIRMED"
+  },
+  "sim_u1_F": {
+   "text": "57",
+   "value": 0.57,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_U0_no_authoring_effect/H32b_Parallel/FALSIFIED"
+  },
+  "sim_u1_M": {
+   "text": "40",
+   "value": 0.4,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k1.0_U0_no_authoring_effect/H32b_Parallel/MARGINAL"
+  },
+  "sim_u2_C": {
+   "text": "9",
+   "value": 0.09,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k2.0_U0_no_authoring_effect/H32b_Parallel/CONFIRMED"
+  },
+  "sim_u2_F": {
+   "text": "45",
+   "value": 0.45,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k2.0_U0_no_authoring_effect/H32b_Parallel/FALSIFIED"
+  },
+  "sim_u2_M": {
+   "text": "46",
+   "value": 0.46,
+   "file": "osf/methodology/v1_29/dryrun/sim_v1_29.json",
+   "key": "scenarios/c2.5_k2.0_U0_no_authoring_effect/H32b_Parallel/MARGINAL"
+  },
+  "spent_usd": {
+   "text": "32.69",
+   "value": 32.689542,
+   "file": "osf/methodology/v1_29/data/v129_guard_log.jsonl",
+   "key": "last line (collect end) spend_usd"
+  },
+  "sq_rho_N": {
+   "text": "0.048",
+   "value": 0.04800017066757689,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S8_SQ_both_sides/rho/H32b_Sep_Naming"
+  },
+  "sq_rho_P": {
+   "text": "0.561",
+   "value": 0.5607481633262804,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S8_SQ_both_sides/rho/H32b_Sep_Presence"
+  },
+  "sq_word_P": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S8_SQ_both_sides/verdicts/H32b_Sep_Presence"
+  },
+  "sq_word_par": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S8_SQ_both_sides/verdicts/H32b_Parallel"
+  },
+  "trial1_acc": {
+   "text": "12",
+   "value": 12,
+   "file": "osf/methodology/v1_29/prereg/trial_v1_29.json",
+   "key": "decision/round1_accepted"
+  },
+  "trial2_acc": {
+   "text": "13",
+   "value": 13,
+   "file": "osf/methodology/v1_29/prereg/trial_r3_v1_29.json",
+   "key": "decision/round1_accepted"
+  },
+  "u_all": {
+   "text": "112",
+   "value": 112,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "rows (count)"
+  },
+  "u_v019": {
+   "text": "16",
+   "value": 16,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "rows with substrate v0.19 (count)"
+  },
+  "u_v020": {
+   "text": "24",
+   "value": 24,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "rows with substrate v0.20 (count)"
+  },
+  "u_v021": {
+   "text": "24",
+   "value": 24,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "rows with substrate v0.21 (count)"
+  },
+  "u_v022": {
+   "text": "24",
+   "value": 24,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "rows with substrate v0.22 (count)"
+  },
+  "u_v023": {
+   "text": "24",
+   "value": 24,
+   "file": "osf/methodology/v1_29/outputs/v129_unit_table.csv",
+   "key": "rows with substrate v0.23 (count)"
+  },
+  "verdict": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "verdicts/H32b_Parallel"
+  },
+  "wd0": {
+   "text": "334",
+   "value": 334.05396825396826,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P0/MC_ListLength/words_per_answer"
+  },
+  "wd1": {
+   "text": "286",
+   "value": 285.5809523809524,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "MC/per_arm/P1/MC_ListLength/words_per_answer"
+  },
+  "wo_astra": {
+   "text": "0.206",
+   "value": 0.20559046052628965,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/rho_S_without_GPT6_Astra/rho_w"
+  },
+  "wo_astra_n": {
+   "text": "32",
+   "value": 32,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "descriptives/rho_S_without_GPT6_Astra/n"
+  }
+ },
+ "table_cells": {
+  "sens_S1_floor_6_n": {
+   "text": "49",
+   "value": 49,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_6/n"
+  },
+  "sens_S1_floor_6_rho": {
+   "text": "0.029",
+   "value": 0.029328937831479142,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_6/rho_S"
+  },
+  "sens_S1_floor_6_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_6/H32b_Parallel"
+  },
+  "sens_S1_floor_6_delta": {
+   "text": "0.506",
+   "value": 0.505750294931395,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_6/delta_a"
+  },
+  "sens_S1_floor_28_n": {
+   "text": "25",
+   "value": 25,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_28/n"
+  },
+  "sens_S1_floor_28_rho": {
+   "text": "0.023",
+   "value": 0.023102813516434378,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_28/rho_S"
+  },
+  "sens_S1_floor_28_word": {
+   "text": "UNDETERMINED",
+   "value": "UNDETERMINED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_28/H32b_Parallel"
+  },
+  "sens_S1_floor_28_delta": {
+   "text": "0.512",
+   "value": 0.5119764192464398,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S1_floor_28/delta_a"
+  },
+  "sens_S2_equal_weight_null_n": {
+   "text": "42",
+   "value": 42,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S2_equal_weight_null/n"
+  },
+  "sens_S2_equal_weight_null_rho": {
+   "text": "0.119",
+   "value": 0.11881274266803384,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S2_equal_weight_null/rho_S"
+  },
+  "sens_S2_equal_weight_null_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S2_equal_weight_null/H32b_Parallel"
+  },
+  "sens_S2_equal_weight_null_delta": {
+   "text": "0.407",
+   "value": 0.4071126678287372,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S2_equal_weight_null/delta_a"
+  },
+  "sens_S3_uncentred_n": {
+   "text": "42",
+   "value": 42,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S3_uncentred/n"
+  },
+  "sens_S3_uncentred_rho": {
+   "text": "0.221",
+   "value": 0.2213704363041072,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S3_uncentred/rho_S"
+  },
+  "sens_S3_uncentred_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S3_uncentred/H32b_Parallel"
+  },
+  "sens_S3_uncentred_delta": {
+   "text": "0.314",
+   "value": 0.313708796458767,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S3_uncentred/delta_a"
+  },
+  "sens_S4_without_COI_brands_n": {
+   "text": "36",
+   "value": 36,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S4_without_COI_brands/n"
+  },
+  "sens_S4_without_COI_brands_rho": {
+   "text": "0.042",
+   "value": 0.04180085917725842,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S4_without_COI_brands/rho_S"
+  },
+  "sens_S4_without_COI_brands_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S4_without_COI_brands/H32b_Parallel"
+  },
+  "sens_S4_without_COI_brands_delta": {
+   "text": "0.510",
+   "value": 0.5104500776081891,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S4_without_COI_brands/delta_a"
+  },
+  "sens_S6_raw_cov_k2_n": {
+   "text": "42",
+   "value": 42,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S6_raw_cov_k2/n"
+  },
+  "sens_S6_raw_cov_k2_rho": {
+   "text": "0.651",
+   "value": 0.6506381042809826,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S6_raw_cov_k2/rho_S"
+  },
+  "sens_S6_raw_cov_k2_word": {
+   "text": "CONFIRMED",
+   "value": "CONFIRMED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S6_raw_cov_k2/H32b_Parallel"
+  },
+  "sens_S6_raw_cov_k2_delta": {
+   "text": "−0.116",
+   "value": -0.1155588715181084,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S6_raw_cov_k2/delta_a"
+  },
+  "sens_S8_SQ_both_sides_rho": {
+   "text": "0.040",
+   "value": 0.039604247556011274,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S8_SQ_both_sides/rho/H32b_Parallel"
+  },
+  "sens_S8_SQ_both_sides_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S8_SQ_both_sides/verdicts/H32b_Parallel"
+  },
+  "sens_S8_SQ_both_sides_delta": {
+   "text": "0.464",
+   "value": 0.4644822503621016,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S8_SQ_both_sides/delta_a"
+  },
+  "sens_S9_split0_only_n": {
+   "text": "42",
+   "value": 42,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S9_split0_only/n"
+  },
+  "sens_S9_split0_only_rho": {
+   "text": "0.021",
+   "value": 0.021325364068621455,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S9_split0_only/rho_S"
+  },
+  "sens_S9_split0_only_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S9_split0_only/H32b_Parallel"
+  },
+  "sens_S9_split0_only_delta": {
+   "text": "0.652",
+   "value": 0.6523297961032222,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S9_split0_only/delta_a"
+  },
+  "sens_S10_as_locked_ranking_n": {
+   "text": "42",
+   "value": 42,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S10_as_locked_ranking/n"
+  },
+  "sens_S10_as_locked_ranking_rho": {
+   "text": "0.021",
+   "value": 0.021325364068621455,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S10_as_locked_ranking/rho_S"
+  },
+  "sens_S10_as_locked_ranking_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S10_as_locked_ranking/H32b_Parallel"
+  },
+  "sens_S10_as_locked_ranking_delta": {
+   "text": "0.512",
+   "value": 0.5121140825525161,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S10_as_locked_ranking/delta_a"
+  },
+  "sens_S11_rel_on_rho_S_units_n": {
+   "text": "42",
+   "value": 42,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S11_rel_on_rho_S_units/n"
+  },
+  "sens_S11_rel_on_rho_S_units_rho": {
+   "text": "0.021",
+   "value": 0.021325364068621455,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S11_rel_on_rho_S_units/rho_S"
+  },
+  "sens_S11_rel_on_rho_S_units_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S11_rel_on_rho_S_units/H32b_Parallel"
+  },
+  "sens_S11_rel_on_rho_S_units_delta": {
+   "text": "0.541",
+   "value": 0.5411583928240331,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S11_rel_on_rho_S_units/delta_a"
+  },
+  "sens_S12_without_section10_brands_n": {
+   "text": "36",
+   "value": 36,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S12_without_section10_brands/n"
+  },
+  "sens_S12_without_section10_brands_rho": {
+   "text": "0.042",
+   "value": 0.04180085917725842,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S12_without_section10_brands/rho_S"
+  },
+  "sens_S12_without_section10_brands_word": {
+   "text": "FALSIFIED",
+   "value": "FALSIFIED",
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S12_without_section10_brands/H32b_Parallel"
+  },
+  "sens_S12_without_section10_brands_delta": {
+   "text": "0.527",
+   "value": 0.5271348569822829,
+   "file": "osf/methodology/v1_29/outputs/v129_verdicts.json",
+   "key": "sensitivities/S12_without_section10_brands/delta_a"
+  }
+ }
+}
