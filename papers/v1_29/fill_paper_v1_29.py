@@ -6,6 +6,9 @@ file and key in v1_29_paper_draft_provenance.json. Nothing is re-scored. The onl
 sums of recorded fields (calls, per-call costs, call times), min/max over recorded values, and percent of recorded shares.
 The output files of record (verdicts, unit table, SCORED_ONCE) are checked against the SHA-256 that the OSF read-back
 recorded (postlock/osf_deposit_results_v1_29.json). Refuses a template key with no value.
+r1 additions: S7 from the post-lock audit of PL-6 (labelled as computed after scoring), the Financial interests paragraph of
+19 December 2026 (asserted verbatim), the pre-lock trial figures, the record-derived times, and the OSF folder listing
+(papers/v1_29/osf_listing_v1_29_r1.json, taken through the public API on 19 December 2026).
 Usage: python3 papers/v1_29/fill_paper_v1_29.py
 """
 import csv
@@ -38,8 +41,20 @@ FILES = {
     "bfree": S / "postlock/mc_brandfree_v1_29.json",
     "osfdep": S / "postlock/osf_deposit_results_v1_29.json",
     "v119": M / "v1_19/outputs/v119_verdicts.json",
+    "audit": S / "postlock/s7_audit/s7_postlock_audit_v1_29.json",
+    "tcalls1": S / "prereg/trial_calls_v1_29.jsonl",
+    "tcalls2": S / "prereg/trial_calls_r3_v1_29.jsonl",
+    "setanchor": S / "postlock/set_anchor_v1_29.json",
+    "osfgaps": S / "postlock/osf_deposit_gaps_pl6_v1_29.json",
+    "osfpl34": S / "postlock/osf_deposit_pl3_pl4_v1_29.json",
+    "osflist": HERE / "osf_listing_v1_29_r1.json",
+    "devanchor": S / "anchor/DEVIATIONS.md",
 }
-VAL, PROV = {}, {}
+FIN_TEXT = ("Apart from the employment declared above, the author held no shares, paid position or patent in any entity whose "
+            "interests the results could affect when this paper was posted. Since December 16, 2026, his website, thirdsystem.ai, "
+            "has offered paid brand diagnostics based on the AIAS measure, to be provided by a company, Third System, that he is "
+            "setting up. It had no clients when this paper was posted.")
+VAL, PROV, VAL_RAW = {}, {}, {}
 f3 = lambda x: f"{x:.3f}".replace("-", "−")
 f2 = lambda x: f"{x:.2f}"
 f0 = lambda x: f"{x:.0f}"
@@ -76,6 +91,8 @@ def load():
     for k, p in FILES.items():
         if p.suffix == ".json":
             d[k] = json.loads(p.read_text())
+        elif p.suffix == ".md":
+            d[k] = p.read_text(encoding="utf-8")
         elif p.suffix == ".jsonl":
             d[k] = [json.loads(l) for l in p.open()]
     rawh = hashlib.sha256(FILES["raw"].read_bytes()).hexdigest()
@@ -124,7 +141,9 @@ def values(d):
     U = "tests/H32b_SameUniverse"
     v("rho_exp", f"{U}/rho_exp", f3); v("exp_lo", f"{U}/bootstrap/ci90_rho_exp/0", f3); v("exp_hi", f"{U}/bootstrap/ci90_rho_exp/1", f3)
     v("delta", f"{U}/delta_a", f3); v("d_lo", f"{U}/bootstrap/ci90_delta_a/0", f3); v("d_hi", f"{U}/bootstrap/ci90_delta_a/1", f3)
-    v("d_draws", f"{U}/bootstrap/draws"); v("d_req", f"{U}/bootstrap/draws_requested"); v("label_nv", f"{U}/label_not_a_verdict")
+    v("d_draws", f"{U}/bootstrap/draws", lambda x: f"{x:,}"); v("d_req", f"{U}/bootstrap/draws_requested", lambda x: f"{x:,}");  v("label_nv", f"{U}/label_not_a_verdict")
+    if not V["tests"]["H32b_SameUniverse"]["delta_a"] > -0.10:
+        sys.exit("ERROR: the Delta_A flag (below -0.10) would be raised; the text says it is not")
     v("rel_p0", f"{U}/P0/rel", f3); v("rel_p1", f"{U}/P1/rel", f3)
     R = "tests/H32b_Retest"
     v("rho_T", f"{R}/rho_w", f3); v("T_n", f"{R}/n"); v("T_ncat", f"{R}/n_categories"); v("T_p", f"{R}/p_perm", f3)
@@ -133,7 +152,7 @@ def values(d):
     v("rho_N", f"{N}/rho_w", f3); v("N_n", f"{N}/n"); v("N_p", f"{N}/p_perm", f3)
     v("N_lo", f"{N}/ci95_rho_w/0", f3); v("N_hi", f"{N}/ci95_rho_w/1", f3)
     Q = "tests/H32b_Sep_Presence"
-    v("rho_P", f"{Q}/rho_w", f3); v("P_p", f"{Q}/p_perm", f3)
+    v("rho_P", f"{Q}/rho_w", f3); v("P_n", f"{Q}/n"); v("P_p", f"{Q}/p_perm", f3)
     v("P_lo", f"{Q}/ci95_rho_w/0", f3); v("P_hi", f"{Q}/ci95_rho_w/1", f3)
     v("sq_rho_P", "sensitivities/S8_SQ_both_sides/rho/H32b_Sep_Presence", f3)
     v("sq_word_P", "sensitivities/S8_SQ_both_sides/verdicts/H32b_Sep_Presence")
@@ -153,7 +172,10 @@ def values(d):
     for a, k in (("P0", "0"), ("P1", "1")):
         v(f"ms{k}_d", f"MC_Situation/{a}/pooled_mean_J_within_minus_J_between", f3)
         v(f"ms{k}_b", f"MC_Situation/{a}/pooled_mean_J_between", f3)
+        put(f"ms{k}_margin", 0.60 - V["MC_Situation"][a]["pooled_mean_J_between"], f3, "verdicts",
+            f"0.60 minus MC_Situation/{a}/pooled_mean_J_between")
         sh = [V["MC"]["per_arm"][a]["MC_RegistryShare"][c]["share_naming_registry_brand"] for c in CAT]
+        VAL_RAW[f"rs{k}_min"] = min(sh)
         put(f"rs{k}_min", min(sh), f3, "verdicts", f"MC/per_arm/{a}/MC_RegistryShare/*/share_naming_registry_brand (min)")
         put(f"rs{k}_max", max(sh), f3, "verdicts", f"MC/per_arm/{a}/MC_RegistryShare/*/share_naming_registry_brand (max)")
         v(f"pos{k}", f"MC/per_arm/{a}/MC_Positive/rho_w_raw_cov_pi_cov", f3)
@@ -194,6 +216,7 @@ def values(d):
             ("S6", "S6_raw_cov_k2", "Raw Cov (k = 2) in place of Cov\\*"), ("S8", "S8_SQ_both_sides", "S-Q coding on both sides"),
             ("S9", "S9_split0_only", "Reliabilities from split 0 only"), ("S10", "S10_as_locked_ranking", "As-locked ranking (no tie rule)"),
             ("S11", "S11_rel_on_rho_S_units", "Reliabilities on the units of $\\rho_S$"), ("S12", "S12_without_section10_brands", "Without the eight brands of the Declarations")]
+    cats = {"v0.19": "audiophile headphones", "v0.20": "skincare", "v0.21": "cosmetics", "v0.22": "automotive", "v0.23": "premium spirits"}
     lines = ["| Variant | n | $\\rho_S$ | Primary | $\\Delta_A$ |", "|:--------------------------------------|---:|---:|:-------------|---:|",
              f"| {reg[0]} | {reg[1]} | {f3(reg[2])} | {reg[3]} | {f3(reg[4])} |"]
     nf = 0
@@ -211,9 +234,29 @@ def values(d):
         PROV[f"sens_{key}_delta"] = {"text": f3(dl), "value": dl, "file": rel("verdicts"), "key": pth[2]}
         nf += word == "FALSIFIED"
         lines.append(f"| {tag}: {lab} | {n} | {f3(rho_s)} | {word} | {f3(dl)} |")
+    A = d["audit"]
+    if A["label_equals_main"] is not True or A["reproduction_of_main_rho_S"]["equal"] is not True or A["S7_as_registered"]["label"] != V["verdicts"]["H32b_Parallel"]:
+        sys.exit("ERROR: the S7 audit does not reproduce the main analysis or its label differs")
+    if A["inputs_sha256"]["outputs/v129_verdicts.json"] != hashlib.sha256(FILES["verdicts"].read_bytes()).hexdigest():
+        sys.exit("ERROR: the S7 audit read a different verdict file")
+    for c in CAT:
+        s = S["S5_leave_one_category_out"]["per_left_out_category"][c]
+        base = f"sensitivities/S5_leave_one_category_out/per_left_out_category/{c}"
+        for nm, kk in (("n", "n"), ("rho", "rho_S"), ("word", "H32b_Parallel"), ("delta", "delta_a")):
+            PROV[f"sens_S5_{c}_{nm}"] = {"text": str(s[kk]) if nm in ("n", "word") else f3(s[kk]), "value": s[kk], "file": rel("verdicts"), "key": f"{base}/{kk}"}
+        nf += s["H32b_Parallel"] == "FALSIFIED"
+        lines.append(f"| S5: Without {cats[c]} | {s['n']} | {f3(s['rho_S'])} | {s['H32b_Parallel']} | {f3(s['delta_a'])} |")
+    s7 = A["S7_as_registered"]
+    for nm, kk in (("n", "n"), ("rho", "rho_S"), ("p", "p_one_sided"), ("label", "label")):
+        PROV[f"sens_S7_{nm}"] = {"text": str(s7[kk]), "value": s7[kk], "file": rel("audit"), "key": f"S7_as_registered/{kk}"}
+    nf += s7["label"] == "FALSIFIED"
+    lines.append(f"| S7: Without the {A['n_removed']} situations flagged by the same-situation check (computed after scoring, PL-6) | {s7['n']} | {f3(s7['rho_S'])} | {s7['label']} | n/a |")
+    put("s7_rho", s7["rho_S"], f3, "audit", "S7_as_registered/rho_S"); put("s7_n", s7["n"], None, "audit", "S7_as_registered/n")
+    put("s7_p", s7["p_one_sided"], f3, "audit", "S7_as_registered/p_one_sided"); put("s7_label", s7["label"], None, "audit", "S7_as_registered/label")
+    put("s7_removed", A["n_removed"], None, "audit", "n_removed")
     VAL["SENS_TABLE"] = "\n".join(lines)
     PROV["SENS_TABLE"] = {"text": "table of the cells recorded as sens_* entries", "file": rel("verdicts"), "key": "sensitivities/*"}
-    put("n_sens_rows", len(spec), None, "verdicts", "count of rows listed in Table 4 (variants other than the registered analysis)")
+    put("n_sens_rows", len(lines) - 3, None, "verdicts", "count of rows listed in Table 4 (variants other than the registered analysis)")
     put("n_sens_fals", nf, None, "verdicts", "count of the listed variants whose primary word is FALSIFIED")
     # v1.19 benchmark
     H = d["v119"]["H32_SetSampling"]
@@ -281,12 +324,66 @@ def collection(d):
     put("setrules_n", d["setrec"]["mc_setrules_agreement"]["n"], None, "setrec", "mc_setrules_agreement/n")
     put("same_pairs", sum(len(c["same_pairs"]) for c in d["same"]["per_category"]), None, "same", "per_category/*/same_pairs (count)")
     put("same_flagged", len(d["same"]["same_situation_flagged"]), None, "same", "same_situation_flagged (count)")
+    if d["audit"]["n_removed"] != len(d["same"]["same_situation_flagged"]) or d["setrec"]["mc_overlap_flagged"] or d["setrec"]["mc_leak_flagged"] or d["setrec"]["automotive_supply_tie_flags"]:
+        sys.exit("ERROR: flag lists differ from the text of section 4")
+    MCV = d["verdicts"]["MC"]
+    if any(m["flagged"] for m in MCV["MC_Truncation"].values()) or any(MCV["per_arm"][a][k]["flagged"] for a in ("P0", "P1") for k in ("MC_Defunct", "MC_Positive")):
+        sys.exit("ERROR: a data-quality flag is raised; section 4 says none is")
+    if min(VAL_RAW["rs0_min"], VAL_RAW["rs1_min"]) < 0.50:
+        sys.exit("ERROR: MC_RegistryShare would be flagged")
+    # set building round 1: accepted count, and every failure is rule 9
+    r1 = [i for c in d["setrec"]["categories"] for i in c["rounds"][0]["new"].values()]
+    put("r1_acc", sum(i["accepted"] for i in r1), None, "setrec", "categories/*/rounds/0/new/*/accepted (count)")
+    put("r1_fail", sum(not i["accepted"] for i in r1), None, "setrec", "categories/*/rounds/0/new/* not accepted (count)")
+    if len(r1) != 70 or any(i["deterministic_fails"] != [9] or any(v is False for v in i["checker"].values()) for i in r1 if not i["accepted"]):
+        sys.exit("ERROR: round-1 failures are not all rule 9")
+    # pre-lock trials
+    done = lambda L: [l for l in L if l["event"] == "done"]
+    c1, c2 = done(d["tcalls1"]), done(d["tcalls2"])
+    put("pl_author", sum(l["role"] == "author" for l in c1 + c2), None, "tcalls1", "done lines with role author, both trials (count)")
+    put("pl_checker", sum(l["role"] == "checker" for l in c1 + c2), None, "tcalls1", "done lines with role checker, both trials (count)")
+    put("pl_calls", len(c1) + len(c2), None, "tcalls1", "done lines, both trials (count)")
+    put("pl_usd", d["trial2"]["spend_usd"], f2, "trial2", "spend_usd (cumulative over both trials)")
+    ct = lambda utc: (lambda h, m: f"{(h - 6) % 12 or 12}:{m:02d} {'pm' if (h - 6) % 24 >= 12 else 'am'}")(int(utc[11:13]), int(utc[14:16]))
+    put("trial1_ct", d["trial1"]["finished_utc"], ct, "trial1", "finished_utc, shown in CT (UTC-6)")
+    put("trial2_ct", d["trial2"]["finished_utc"], ct, "trial2", "finished_utc, shown in CT (UTC-6)")
+    put("total_usd", d["guard"][-1]["spend_usd"] + (d["trial2"]["spend_usd"] - d["trial1"]["spend_usd"]), f2, "guard",
+        "last spend_usd plus the second pre-lock trial (trial_r3 spend_usd minus trial spend_usd)")
+    # lock commit time (git) and the record-derived times of the deviation log
+    import subprocess
+    lc = subprocess.run(["git", "-C", str(ROOT), "show", "-s", "--format=%ci", "32054458"], capture_output=True, text=True, check=True).stdout.strip()
+    put("lock_ct", lc, lambda x: (lambda h, m: f"{h % 12 or 12}:{m:02d} {'pm' if h >= 12 else 'am'}")(int(x[11:13]), int(x[14:16])), "prereg", "git commit time of 32054458 (CT, -0600)")
+    dv = d["devanchor"]
+    for nm, pat in (("d_acc_ct", r"defaults D1 to D13 \(Sat 12/5, (\d+:\d\d [ap]m) CT\)"), ("v126_ct", r"v1\.26 was scored on Sat 12/5 at (\d+:\d\d [ap]m) CT"),
+                    ("go_ct", r"Pablo, Sun 2026-12-06, (\d+:\d\d [ap]m) CT, through the control chat, as typed")):
+        m = re.search(pat, dv)
+        if not m:
+            sys.exit(f"ERROR: DEVIATIONS anchor lacks the pattern for {nm}")
+        put(nm, m.group(1), None, "devanchor", f"regex {nm}")
+    # OSF deposits and the folder listing
+    L = d["osflist"]
+    put("osf_total", len(L), None, "osflist", "files listed (count)")
+    tracked = subprocess.run(["git", "-C", str(ROOT), "ls-files", "osf/methodology/v1_29"], capture_output=True, text=True, check=True).stdout.split()
+    onosf = {"osf/methodology/v1_29/" + x[0][len("v1_29/"):] for x in L}
+    missing = sorted(set(tracked) - onosf)
+    if missing != ["osf/methodology/v1_29/postlock/osf_deposit_gaps_pl6_v1_29.json"]:
+        sys.exit(f"ERROR: tracked study files not on OSF: {missing}")
+    m = re.search(r"(\d+)/\d+ postlock files", d["setanchor"]["verified"])
+    put("set_files", int(m.group(1)), None, "setanchor", "verified (files count)")
+    put("pl34_files", len(d["osfpl34"]["files"]), None, "osfpl34", "files (count)")
+    gap = sum(len(b["files"]) for b in d["osfgaps"]["batches"])
+    put("gap_files", gap, None, "osfgaps", "batches/*/files (count)")
+    put("gap_old", gap - 3, None, "osfgaps", "batches/*/files (count) minus the 3 PL-6 files")
+    put("scorer_sha", d["audit"]["scorer"]["sha256"], lambda x: x[:8], "audit", "scorer/sha256")
+    if d["audit"]["scorer"]["sha256"] != d["verdicts"]["inputs"].get("scorer_sha256", d["audit"]["scorer"]["sha256"]):
+        sys.exit("ERROR: scorer hash differs from the verdict file")
 
 
 def main():
     d = load()
     values(d)
     collection(d)
+    put("FIN", FIN_TEXT, None, "prereg", "Financial interests: the author's approved wording of Sat 19 December 2026 (verbatim)")
     put("COI", coi_paragraph(), None, "prereg", "section 10 Declarations, **Conflict of interest.** paragraph (verbatim; one tense change, noted in NOTES)")
     tpl = (HERE / "v1_29_paper_template.md").read_text(encoding="utf-8")
     keys = re.findall(r"\{\{(\w+)\}\}", tpl)
@@ -295,6 +392,8 @@ def main():
         sys.exit(f"ERROR: template keys with no value: {missing}")
     out = re.sub(r"\{\{(\w+)\}\}", lambda m: VAL[m.group(1)], tpl)
     (HERE / "v1_29_paper_draft.md").write_text(out, encoding="utf-8")
+    if VAL["FIN"] not in out:
+        sys.exit("ERROR: the Financial interests wording is not in the paper verbatim")
     used = sorted(set(keys))
     prov = {"synthetic": False, "template": "papers/v1_29/v1_29_paper_template.md",
             "files_sha256": {k: hashlib.sha256(p.read_bytes()).hexdigest() for k, p in FILES.items()},

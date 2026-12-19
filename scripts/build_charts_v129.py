@@ -115,7 +115,7 @@ def chart_01(V, rows):
     lo, hi = h["ci95_rho_w"]
     _box(ax, f"$\\rho_{{S}}$ = {r3(h['rho_w'])}, n = {h['n']}\none-sided p = {r3(h['p_perm'])}\nbootstrap 95%:\n{r3(lo)} to {r3(hi)}")
     fig.subplots_adjust(top=0.80, bottom=0.14, left=0.10, right=0.78)
-    _header(fig, 1, f"{h['n']} brands rated on both sets, {h['n_categories']} categories; panel N3, one session.",
+    _header(fig, 1, f"{h['n']} brands rated on both sets, {h['n_categories']} categories; panel N3 (Google slot: Gemini 4 Carbon), one session.",
             "Ranks are for display; the tests use the tie rule of the pre-registration (§2).")
     _save(fig, 1, f"H32b_Parallel (primary): {V['verdicts']['H32b_Parallel']}", SOURCE_TABLE)
 
@@ -125,8 +125,10 @@ def chart_02(V):
     items = [("$\\rho_{S}$ observed\n(95% bootstrap interval)", h["rho_w"], h["ci95_rho_w"]),
              ("$\\rho_{\\mathrm{exp}}$ from within-set reliability\n(90% bootstrap interval)", u["rho_exp"], u["bootstrap"]["ci90_rho_exp"])]
     fig, ax = plt.subplots(figsize=cs.FIGSIZE["hero_short"])
-    ax.axvspan(-0.6, 0.30, color=cs.PALETTE["gray_light"], alpha=0.40, zorder=0)
-    ax.axvspan(0.50, 1.0, color=cs.PALETTE["indigo_t3"], alpha=0.35, zorder=0)
+    # Paper A's bands apply to rho_S only (the top row); rho_exp has no p-value and no band
+    ax.axvspan(-0.6, 0.30, ymin=0.4583, ymax=1.0, color=cs.PALETTE["gray_light"], alpha=0.40, zorder=0)
+    ax.axvspan(0.50, 1.0, ymin=0.4583, ymax=1.0, color=cs.PALETTE["indigo_t3"], alpha=0.35, zorder=0)
+    ax.axhline(1.5, color=cs.PALETTE["gray_light"], lw=0.6, zorder=1)
     for i, (lab, v, c) in enumerate(items):
         y = len(items) - i
         ax.plot(c, [y, y], color=cs.INDIGO, lw=1.6, zorder=2)
@@ -142,9 +144,8 @@ def chart_02(V):
     ax.tick_params(labelsize=8.5)
     fig.subplots_adjust(top=0.70, bottom=0.22, left=0.33, right=0.97)
     _header(fig, 2, f"n = {h['n']}; bootstrap draws within category (descriptive intervals).",
-            "Gray: below Paper A's 0.30 edge (FALSIFIED side). Indigo tint: 0.50 and above (CONFIRMED side, with p < 0.05).")
-    _save(fig, 2, f"H32b_Parallel: {V['verdicts']['H32b_Parallel']}; $\\Delta_A$ = {r3(u['delta_a'])} "
-                  f"(90% {r3(u['bootstrap']['ci90_delta_a'][0])} to {r3(u['bootstrap']['ci90_delta_a'][1])}), descriptive, no verdict")
+            "Shading behind the top row only: Paper A's bands for $\\rho_S$ (gray below 0.30; indigo tint from 0.50). The second row has no band.")
+    _save(fig, 2, f"H32b_Parallel: {V['verdicts']['H32b_Parallel']}; $\\rho_{{\\mathrm{{exp}}}}$ is descriptive, with no verdict")
 
 
 def chart_03(V):
@@ -170,7 +171,7 @@ def chart_03(V):
     fig.subplots_adjust(top=0.70, bottom=0.22, left=0.20, right=0.80)
     _header(fig, 3, "Each dot is one balanced split of a set's 14 situations per category; the bar is the median.",
             "Reliability: median $r$ stepped up by Spearman-Brown, $2r/(1+r)$. Descriptive.")
-    _save(fig, 3, "H32b_SameUniverse: descriptive only; the pre-registered rule's label is kept inside the test's block of the verdict file")
+    _save(fig, 3, "H32b_SameUniverse: descriptive only, no verdict")
 
 
 def main():
