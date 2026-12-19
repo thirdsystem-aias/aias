@@ -125,3 +125,13 @@ Tests. `tests/test_v1_29.py` gains class `GoogleReplacement` (six tests, synthet
 Result: 36 tests (the 30 of Entry PL-3 plus these six), OK. `prereg/verify_lock_v1_29.sh` passes with the refreshed manifest (69 files). The acquisition dry run is unchanged.
 
 Deposit. The scorer, the tests, the score dry-run record, the manifest and this file are deposited on OSF `ec6wh` under `methodology/v1_29/` before Dec 19, with each SHA-256 checked against the public OSF API, and the deposit is recorded.
+
+## Entry PL-5 (ex post record, Sat 2026-12-19, written 03:22 CST = 09:22 UTC by the clock): one refused launch before the collection, and the collection's completion
+
+Type: ex post record of an operational event. Nothing in the locked design, data or analysis changes.
+
+What happened. At 06:02:11 UTC the coordinator launched `acquire_v1_29.py --collect` wrapped in `caffeinate`, to keep the Mac awake. The no-other-collection guard (section 6.2) refused at once, because the wrapper's own command line names the collection script. The refusal came after the prereg guard and before every other guard, so no request was sent, no spend was recorded, and no guard-log or raw file was written. At 06:04:39 UTC the coordinator relaunched with the script under `nohup` and `caffeinate` watching its process by number, so no other command line named the script. Every guard passed, the parity gates W-P0 to W-P3 passed (`data/parity_precollect_v1_29.json`), and the guard log records "collect start" at 06:04:54 UTC.
+
+Completion. Round 1 sent 1,305 requests and 1,304 were answered; round 2 re-sent the one unanswered Gemini 4 Carbon request, and it was answered. All 1,305 cells are answered, with none missing after the two passes. Every answered call was served under the requested model ID (Claude Fable 5.2 435, GPT-6 Astra 435, Gemini 4 Carbon 435), and no answer is empty. The guard log's "collect end" records spend of $32.689542, including the $0.220196 of set building and the first trial, under the $48 pause and the $50 cap, with no stop. The first request started at 06:04:54 UTC and the last finished at 08:56:58 UTC, inside the window and the 72-hour span.
+
+Files written by the collection: `data/v129_raw.jsonl` (1,306 records), `data/v129_guard_log.jsonl`, `data/parity_precollect_v1_29.json`. The queue record `data/queue_clear_v1_29.json` names a local path and stays out of the deposit.
