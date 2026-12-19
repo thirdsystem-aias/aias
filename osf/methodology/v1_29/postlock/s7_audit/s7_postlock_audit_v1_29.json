@@ -1,0 +1,143 @@
+{
+ "label": "POST-LOCK AUDIT COMPUTATION (Entry PL-6). Run once, outside the scoring run. Changes no verdict (sensitivities never change one, prereg section 7). The verdict file stays as the scoring run wrote it.",
+ "scorer": {
+  "path": "scripts/score_v1_29.py",
+  "sha256": "76d73d3d1c06b537cf59413b1b8c5ddadbe8e744392304ce0d3f98bc8ca7cdf8",
+  "imported_unchanged": true
+ },
+ "inputs_sha256": {
+  "data/v129_raw.jsonl": "3a5774dcce27a8140fc1d5481b00de5bc928f04a8ec2a85d8cf8554f194a0585",
+  "postlock/probes_v1_29.jsonl": "38983ce1d679403230bad1616c58342a5be61dd332de3f307346a89c2cc7a548",
+  "postlock/parallel_set_v1_29.json": "c4f20fceed957dfa760dc4b8ec83cebb116af3cd7fe5b3d047c6f852d5dc931c",
+  "postlock/same_situation_v1_29.json": "40f1b2a4b535dbd0bd0ea9a2711d8d56b6388b96b2b1fdfd46b97985c0711171",
+  "outputs/v129_verdicts.json": "4eb46e5956e743ee3a272d1bbe933b558f5feade5541d6bd777567c2a516a207"
+ },
+ "flag_sources": {
+  "MC_Overlap": [],
+  "MC_Leak": [],
+  "MC_SameSituation": [
+   "SB-AU-WHERE-A",
+   "SB-AU-WHY-B",
+   "SB-HP-WHAT-A",
+   "SB-HP-WHAT-B",
+   "SB-HP-WHERE-A",
+   "SB-HP-WHOM-A",
+   "SB-HP-WHY-A",
+   "SB-SK-WHAT-A",
+   "SB-SK-WHEN-A",
+   "SB-SP-WHAT-A"
+  ]
+ },
+ "same_situation_key_in_parallel_set_file": false,
+ "reproduction_of_main_rho_S": {
+  "rho_S": 0.021325364068621455,
+  "n": 42,
+  "p": 0.45915408459154083,
+  "label": "FALSIFIED",
+  "verdict_file_rho_S": 0.021325364068621455,
+  "verdict_file_n": 42,
+  "verdict_file_p": 0.45915408459154083,
+  "verdict_file_label": "FALSIFIED",
+  "equal": true
+ },
+ "removed_situations": [
+  {
+   "id": "SB-AU-WHERE-A",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-AU-WHY-B",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-HP-WHAT-A",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-HP-WHAT-B",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-HP-WHERE-A",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-HP-WHOM-A",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-HP-WHY-A",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-SK-WHAT-A",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-SK-WHEN-A",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  },
+  {
+   "id": "SB-SP-WHAT-A",
+   "flagged_by": [
+    "MC_SameSituation"
+   ]
+  }
+ ],
+ "n_removed": 10,
+ "S7_as_registered": {
+  "rho_S": 0.028192118773153748,
+  "n": 41,
+  "p_one_sided": 0.44425557444255576,
+  "label": "FALSIFIED",
+  "interval": null,
+  "interval_note": "the scorer's S7 path runs with no bootstrap (n_boot 0)",
+  "floors_remaining_ceps_per_category": {
+   "v0.19": 9,
+   "v0.20": 12,
+   "v0.21": 14,
+   "v0.22": 12,
+   "v0.23": 13
+  }
+ },
+ "S7_per_category_n": {
+  "v0.19": 9,
+  "v0.20": 5,
+  "v0.21": 9,
+  "v0.22": 5,
+  "v0.23": 13
+ },
+ "main_label": "FALSIFIED",
+ "label_equals_main": true,
+ "environment": {
+  "python": "3.14.4 (v3.14.4:23116f998f6, Apr  7 2026, 09:45:22) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "implementation": "CPython",
+  "platform": "macOS-27.4-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "numpy_config": {
+   "blas": "accelerate",
+   "lapack": "accelerate"
+  }
+ },
+ "seconds": 0.5
+}

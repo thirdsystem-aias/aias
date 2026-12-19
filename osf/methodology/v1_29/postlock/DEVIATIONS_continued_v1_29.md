@@ -135,3 +135,22 @@ What happened. At 06:02:11 UTC the coordinator launched `acquire_v1_29.py --coll
 Completion. Round 1 sent 1,305 requests and 1,304 were answered; round 2 re-sent the one unanswered Gemini 4 Carbon request, and it was answered. All 1,305 cells are answered, with none missing after the two passes. Every answered call was served under the requested model ID (Claude Fable 5.2 435, GPT-6 Astra 435, Gemini 4 Carbon 435), and no answer is empty. The guard log's "collect end" records spend of $32.689542, including the $0.220196 of set building and the first trial, under the $48 pause and the $50 cap, with no stop. The first request started at 06:04:54 UTC and the last finished at 08:56:58 UTC, inside the window and the 72-hour span.
 
 Files written by the collection: `data/v129_raw.jsonl` (1,306 records), `data/v129_guard_log.jsonl`, `data/parity_precollect_v1_29.json`. The queue record `data/queue_clear_v1_29.json` names a local path and stays out of the deposit.
+
+## Entry PL-6 (ex post record, Sat 2026-12-19, found by a fresh review of the paper draft and written 10:15 CST = 16:15 UTC by the clock): sensitivity S7 never ran as registered, and a post-lock audit computation of it
+
+Type: ex post record of a scorer gap and a post-lock audit computation. Nothing in the locked design, data, verdicts or analysis changes. Recorded on Pablo's go of Sat 2026-12-19 (question card, about 10:05 CST): record S7 as PL-6 and put PL-6, the recomputation script and its output on OSF.
+
+What §7 registered. S7 removes the S_B situations flagged by MC_Overlap, MC_Leak or MC_SameSituation, sets the rating floor to 1 times the remaining situations of the category (Paper A's floor rule), and reports ρ_S only. Like every sensitivity, it never changes a verdict.
+
+What the scorer did. `score_v1_29.py` reads the flag lists only from `postlock/parallel_set_v1_29.json`, which holds `mc_overlap_flagged` and `mc_leak_flagged` (both empty). The same-situation check wrote its flags to `postlock/same_situation_v1_29.json` (Entry PL-2), and the scorer never opens that file. So the scoring run found no flagged situation, `outputs/v129_verdicts.json` reports `S7_without_flagged_SB_CEPs` as "no S_B CEP flagged; same as the main analysis", and `set_record.same_situation` is null. The scorer's tests passed because the dry run builds its set file by merging the two files, so the flags were present there and absent in the real run.
+
+What S7 should have removed. Ten of the 70 S_B situations, flagged by MC_SameSituation (11 pairs): SB-AU-WHERE-A, SB-AU-WHY-B, SB-HP-WHAT-A, SB-HP-WHAT-B, SB-HP-WHERE-A, SB-HP-WHOM-A, SB-HP-WHY-A, SB-SK-WHAT-A, SB-SK-WHEN-A and SB-SP-WHAT-A. MC_Overlap and MC_Leak flagged none.
+
+The audit. `postlock/s7_audit/s7_postlock_audit_v1_29.py` imports the locked scorer unchanged and reads only locked inputs. It records each input's SHA-256, first reproduces the main H32b_Parallel result through the scorer's own code path and asserts it equals the verdict file (ρ_S 0.021325, n 42, one-sided p 0.459154, FALSIFIED; all equal), then runs the scorer's S7 block with the union of the three flag lists, each situation listed with the check that flagged it. It ran once, on Sat 2026-12-19 at 10:14 CST, with no network and no model call, and wrote `postlock/s7_audit/s7_postlock_audit_v1_29.json`. Result: ρ_S 0.028192, n 41, one-sided p 0.444256, FALSIFIED, the same label as the main analysis. The scorer's S7 path runs without a bootstrap, so there is no interval. Files and SHA-256:
+
+- `postlock/s7_audit/s7_postlock_audit_v1_29.py`: `fa150f15710d365ec7e537994e9cdb3a5d94e273498641928534abbd4a6ba4a0`
+- `postlock/s7_audit/s7_postlock_audit_v1_29.json`: `4087ef718ac9cb7d2512108dc2479fc47556e71f21963f1aeb7acbb81d4c50ff`
+
+What changes. No verdict, because sensitivities never change one. `outputs/v129_verdicts.json` and the scorer stay as the scoring run wrote them. The paper reports S7 from this audit and labels it post-lock.
+
+A related gap. The deposited unit table's P0 column is the three-model panel, while H32b_Retest's ρ_T uses the two-model panel of Entries PL-3 and PL-4, so ρ_T can be reproduced by running the scorer on the deposited files but not from the unit table.
