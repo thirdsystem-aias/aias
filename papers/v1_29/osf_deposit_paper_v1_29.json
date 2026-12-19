@@ -1,0 +1,194 @@
+{
+  "what": "OSF deposit of the v1.29 paper (PDF, source, template, filling script, provenance, build script, OSF listing) and its figures with the scripts that draw them",
+  "study": "v1.29",
+  "osf_node": "ec6wh",
+  "osf_folders": [
+    "methodology/v1_29/paper",
+    "methodology/v1_29/figures"
+  ],
+  "source_commit": "0c215bec2bf8b7c8b54a9d4884f3119801ad8757",
+  "paper_pdf": {
+    "pages": 22,
+    "sha256": "f0fa7da814a333da6a54e3fbb4f005855c0ae3e27b341559ce37003398da90c8"
+  },
+  "reviews": "fresh-session review of r0 (6 Blocking, 16 Should-fix, 18 Nits, all resolved) and its re-check of r1 (ready to publish after two edits, both made in r2)",
+  "approval": "Pablo's go on Sat 2026-12-19 (question card): publish the paper the way v1.26 and v1.28 were: GitHub, OSF paper and figures, then the website's v1.29 study page after Monday's update; SSRN decided after the pause ends on 31 January 2027",
+  "checks_before_upload": "dry run listed 13 new files and no update; no local paths in the staged files",
+  "uploaded_utc": {
+    "start": "2026-12-19T17:13:05Z",
+    "end": "2026-12-19T17:14:07Z"
+  },
+  "readback_checked_utc": "2026-12-19T17:14:22Z",
+  "files": [
+    {
+      "osf_path": "methodology/v1_29/figures/build_charts_v129.py",
+      "sha256": "e66cc082356084ac0cdce8e670996d7779930a0a2b460cf34d97daa284d23046",
+      "bytes": 9829,
+      "osf": {
+        "osf_file_id": "6b26bb2b64a9e0f98c1eb9c5",
+        "bytes": 9829,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:15.626134",
+        "sha256": "e66cc082356084ac0cdce8e670996d7779930a0a2b460cf34d97daa284d23046"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/figures/chart_01_cov_ranks.pdf",
+      "sha256": "40002b501fc1f65a201195d3dac6f14185f8c25874964caa34bbe9995b4ee26b",
+      "bytes": 46829,
+      "osf": {
+        "osf_file_id": "6b26bb2fab3de3996c00d61b",
+        "bytes": 46829,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:19.547462",
+        "sha256": "40002b501fc1f65a201195d3dac6f14185f8c25874964caa34bbe9995b4ee26b"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/figures/chart_02_estimates.pdf",
+      "sha256": "d99f6ae470cd3c3d809709dbb4850b47a960f97a703623b71c3f2af425f8e888",
+      "bytes": 45333,
+      "osf": {
+        "osf_file_id": "6b26bb354fab120ae91ebb05",
+        "bytes": 45333,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:25.913920",
+        "sha256": "d99f6ae470cd3c3d809709dbb4850b47a960f97a703623b71c3f2af425f8e888"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/figures/chart_03_splits.pdf",
+      "sha256": "fdf19113f670d919d77e84dc935a77ac34488401d3d8a01b491278c29c21f43f",
+      "bytes": 46635,
+      "osf": {
+        "osf_file_id": "6b26bb3aec84dbe0fb1eba91",
+        "bytes": 46635,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:30.268576",
+        "sha256": "fdf19113f670d919d77e84dc935a77ac34488401d3d8a01b491278c29c21f43f"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/figures/chart_style.py",
+      "sha256": "b3cff78a59029e1975ca55fde3a216d80d125ba12b53e7168c9b6456e71c8bfc",
+      "bytes": 9236,
+      "osf": {
+        "osf_file_id": "6b26bb3da29724ac4400d6a7",
+        "bytes": 9236,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:33.667354",
+        "sha256": "b3cff78a59029e1975ca55fde3a216d80d125ba12b53e7168c9b6456e71c8bfc"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/paper/build_paper_v1_29.py",
+      "sha256": "c820f76b589f5753a0eeaed888a5da9ac8f8121ba9e0796859bf5d70eabe26d2",
+      "bytes": 5094,
+      "osf": {
+        "osf_file_id": "6b26bb4423cb1b09d31ebbb3",
+        "bytes": 5094,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:40.568164",
+        "sha256": "c820f76b589f5753a0eeaed888a5da9ac8f8121ba9e0796859bf5d70eabe26d2"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/paper/fill_paper_v1_29.py",
+      "sha256": "712f858ba2c9798731eb3ab665831f70551cbc9828176d072a71b9453362bf04",
+      "bytes": 29022,
+      "osf": {
+        "osf_file_id": "6b26bb476d1eaea5c900d5fb",
+        "bytes": 29022,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:43.563898",
+        "sha256": "712f858ba2c9798731eb3ab665831f70551cbc9828176d072a71b9453362bf04"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/paper/osf_listing_v1_29_r1.json",
+      "sha256": "ac23ed97b9f260206bbe6d377cf868e4fd2c2401d0c70debe3151d0b0867cbc0",
+      "bytes": 10183,
+      "osf": {
+        "osf_file_id": "6b26bb4c6d1eaea5c900d5ff",
+        "bytes": 10183,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:48.195658",
+        "sha256": "ac23ed97b9f260206bbe6d377cf868e4fd2c2401d0c70debe3151d0b0867cbc0"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/paper/tables_as_tabular.lua",
+      "sha256": "01bd46901eec024dbc672badda7ff7e6b97ec0b27d4109f8a1745f750b58fa55",
+      "bytes": 2778,
+      "osf": {
+        "osf_file_id": "6b26bb4f64a9e0f98c1eba4a",
+        "bytes": 2778,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:51.879482",
+        "sha256": "01bd46901eec024dbc672badda7ff7e6b97ec0b27d4109f8a1745f750b58fa55"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/paper/v1_29_paper.pdf",
+      "sha256": "f0fa7da814a333da6a54e3fbb4f005855c0ae3e27b341559ce37003398da90c8",
+      "bytes": 224984,
+      "osf": {
+        "osf_file_id": "6b26bb536d1eaea5c900d606",
+        "bytes": 224984,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:55.570792",
+        "sha256": "f0fa7da814a333da6a54e3fbb4f005855c0ae3e27b341559ce37003398da90c8"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/paper/v1_29_paper_draft.md",
+      "sha256": "6d838fa635d133ae64db89ecbc61cb29e19a8471a7f565d7278189d1c5905f73",
+      "bytes": 56165,
+      "osf": {
+        "osf_file_id": "6b26bb5764a9e0f98c1eba56",
+        "bytes": 56165,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:13:59.996342",
+        "sha256": "6d838fa635d133ae64db89ecbc61cb29e19a8471a7f565d7278189d1c5905f73"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/paper/v1_29_paper_draft_provenance.json",
+      "sha256": "bc7abc9f15eef9068ebb613620a996691d90d136f5d4c2fb021bfe2c6920b11f",
+      "bytes": 56993,
+      "osf": {
+        "osf_file_id": "6b26bb5ce2225be1301eba30",
+        "bytes": 56993,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:14:04.087500",
+        "sha256": "bc7abc9f15eef9068ebb613620a996691d90d136f5d4c2fb021bfe2c6920b11f"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/paper/v1_29_paper_template.md",
+      "sha256": "022210c9ef26283a092c58b88dc5a24b3f405a57b5750e2a291b10f507738acb",
+      "bytes": 53295,
+      "osf": {
+        "osf_file_id": "6b26bb5f2ffe29363ca4e1b7",
+        "bytes": 53295,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T17:14:07.206557",
+        "sha256": "022210c9ef26283a092c58b88dc5a24b3f405a57b5750e2a291b10f507738acb"
+      },
+      "readback_match": true
+    }
+  ],
+  "all_readback_match": true
+}
