@@ -367,7 +367,7 @@ The declaration texts below are carried verbatim from section 9 of the locked pr
 
 ## Financial interests {-}
 
-{{v:DECL.fin}}
+Apart from the employment declared above, the author held no shares, paid position or patent in any entity whose interests the results could affect when this paper was posted. Since December 16, 2026, his website, thirdsystem.ai, has offered paid brand diagnostics based on the AIAS measure, to be provided by a company, Third System, that he is setting up. It had no clients when this paper was posted.
 
 ## Funding {-}
 

@@ -385,7 +385,7 @@ The object of this study is Muse Spark, a model of Meta Platforms. Samsung Elect
 
 ## Financial interests {-}
 
-Apart from the employment declared above, at the lock the author holds no shares, paid position or patent in any entity whose interests the results could affect; he plans to form a company, Third System, that would offer paid brand diagnostics based on the AIAS measure from 2027, and if it is formed before this study's paper, the paper will declare it.
+Apart from the employment declared above, the author held no shares, paid position or patent in any entity whose interests the results could affect when this paper was posted. Since December 16, 2026, his website, thirdsystem.ai, has offered paid brand diagnostics based on the AIAS measure, to be provided by a company, Third System, that he is setting up. It had no clients when this paper was posted.
 
 ## Funding {-}
 
