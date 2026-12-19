@@ -1,0 +1,18 @@
+{
+  "phase": "v1.29",
+  "commit": "cb59002e9c6bc19d357c8aa2115bd951627433ba",
+  "started_utc": "2026-12-19T09:22:46.882173+00:00",
+  "raw_sha256": "3a5774dcce27a8140fc1d5481b00de5bc928f04a8ec2a85d8cf8554f194a0585",
+  "environment": {
+    "python": "3.14.4 (v3.14.4:23116f998f6, Apr  7 2026, 09:45:22) [Clang 17.0.0 (clang-1700.6.4.2)]",
+    "implementation": "CPython",
+    "platform": "macOS-27.4-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "numpy_config": {
+      "blas": "accelerate",
+      "lapack": "accelerate"
+    }
+  }
+}
