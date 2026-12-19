@@ -53,7 +53,8 @@ Pre-registration: \texttt{v0.64-prereg-r3} (commit \texttt{c5583f1b}), locked on
 Data and code: OSF \texttt{ec6wh}, \texttt{v64}\\[4pt]
 12 December 2026\\[14pt]
 
-Final version, locked on 12 December 2026 (tag \texttt{v0.64-paper-locked})
+Final version, locked on 12 December 2026 (tag \texttt{v0.64-paper-locked})\\[4pt]
+Financial interests paragraph updated on 19 December 2026.
 
 \end{center}
 \end{titlepage}
@@ -66,7 +67,7 @@ Meta sells an AI agent, Muse, that can shop for a person and pay through Link by
 
 **JEL codes:** M31; L86; L15; D83; M37
 
-**Paper status:** Final version (12 December 2026), locked at the tag `v0.64-paper-locked`, written from the single scoring run and revised after an independent review. Pre-registered confirmatory study (tag `v0.64-prereg-r3`, commit `c5583f1b`, locked on 10 December 2026 at 18:10 US Central); collected on 10 December 2026 (commit `3217ec04`, tag `v0.64-acquisition-locked`); coded (commit `38552980`); scored once (commit `525df6a7`). Deviations are recorded in `osf/v64/DEVIATIONS.md` (Entries 0, 1 and 2; §4). Part of the AIAS measurement programme.
+**Paper status:** Final version (12 December 2026), locked at the tag `v0.64-paper-locked`, written from the single scoring run and revised after an independent review. Financial interests paragraph updated on 19 December 2026. Pre-registered confirmatory study (tag `v0.64-prereg-r3`, commit `c5583f1b`, locked on 10 December 2026 at 18:10 US Central); collected on 10 December 2026 (commit `3217ec04`, tag `v0.64-acquisition-locked`); coded (commit `38552980`); scored once (commit `525df6a7`). Deviations are recorded in `osf/v64/DEVIATIONS.md` (Entries 0, 1 and 2; §4). Part of the AIAS measurement programme.
 
 # 1. Introduction and lineage
 
