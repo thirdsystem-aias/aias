@@ -1,0 +1,227 @@
+{
+  "what": "OSF deposit of v1.29's raw answers, coded files, scoring outputs and the post-lock record with Entry PL-5",
+  "study": "v1.29",
+  "prereg_tag": "v1.29-prereg-r1",
+  "source_commit": "7d8e19e02b18fb47db35241fea64cfce1aefb287",
+  "osf_node": "ec6wh",
+  "osf_folder": "methodology/v1_29",
+  "uploaded_utc": {
+    "start": "2026-12-19T13:52:59Z",
+    "end": "2026-12-19T13:54:04Z"
+  },
+  "staged_with": "the 16 files changed on the branch after commit 429080eb, copied byte for byte from source_commit; nothing else staged",
+  "checks_before_upload": "branch pushed to origin first (cc718d37..7d8e19e0); dry run listed 15 new files and 1 update (postlock/DEVIATIONS_continued_v1_29.md)",
+  "verified": "read back through the OSF API at 2026-12-19T13:54:49Z; SHA-256 and byte count match for all 16 files",
+  "approval": "Pablo's go in chat on Sat 2026-12-19 at 07:51 CST ('Continue', in reply to the question to push the branch and upload the raw answers, scoring outputs and PL-5)",
+  "files": [
+    {
+      "osf_path": "methodology/v1_29/data/coded/coding_record_v1_12.json",
+      "sha256": "78816683a134ed2ea198e5ff50d91404bd5a6b6c2a0c594b3ae3183c03715435",
+      "bytes": 992,
+      "osf": {
+        "osf_file_id": "6b268c42f3cc5973a69d910d",
+        "bytes": 992,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:06.184718",
+        "sha256": "78816683a134ed2ea198e5ff50d91404bd5a6b6c2a0c594b3ae3183c03715435"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/coded/coding_record_v1_29.json",
+      "sha256": "33c5923aab7bc1fddd38cd904ee0be6e43cb8102688dd2344ab58d821c400317",
+      "bytes": 1400,
+      "osf": {
+        "osf_file_id": "6b268c455569e0c1e99d914a",
+        "bytes": 1400,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:09.964378",
+        "sha256": "33c5923aab7bc1fddd38cd904ee0be6e43cb8102688dd2344ab58d821c400317"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/coded/registry_v1_12.json",
+      "sha256": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+      "bytes": 3252,
+      "osf": {
+        "osf_file_id": "6b268c48eb7218577d00d61c",
+        "bytes": 3252,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:12.790699",
+        "sha256": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/coded/v112_mentions.csv",
+      "sha256": "5afb9223ef99d0b772ad4075a7e96ba8d6e517e0a43e35d66e21d19eb437a8ae",
+      "bytes": 2638350,
+      "osf": {
+        "osf_file_id": "6b268c4c05d65eed08070acf",
+        "bytes": 2638350,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:16.777624",
+        "sha256": "5afb9223ef99d0b772ad4075a7e96ba8d6e517e0a43e35d66e21d19eb437a8ae"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/coded_SQ/coding_record_v1_12.json",
+      "sha256": "b6340cc9a4ed4a3e301a5966ca6619ad2ae19ab9890c91e4fc4b5e4bc46c58f1",
+      "bytes": 995,
+      "osf": {
+        "osf_file_id": "6b268c51e8392b6196e2ba00",
+        "bytes": 995,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:21.366728",
+        "sha256": "b6340cc9a4ed4a3e301a5966ca6619ad2ae19ab9890c91e4fc4b5e4bc46c58f1"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/coded_SQ/coding_record_v1_29.json",
+      "sha256": "eeb2a781f9e46cd5cdd62ee05f6594f3b5a1d3943e22aecb5178150371799a34",
+      "bytes": 1406,
+      "osf": {
+        "osf_file_id": "6b268c54f7871bd0cca4e24d",
+        "bytes": 1406,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:24.973489",
+        "sha256": "eeb2a781f9e46cd5cdd62ee05f6594f3b5a1d3943e22aecb5178150371799a34"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/coded_SQ/registry_v1_12.json",
+      "sha256": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843",
+      "bytes": 3252,
+      "osf": {
+        "osf_file_id": "6b268c582455b1955a070ad8",
+        "bytes": 3252,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:28.465428",
+        "sha256": "5cb33c898a57a8655ff8f858a0baa6ff981eba835fb7aed7bb6eeb2bce032843"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/coded_SQ/v112_mentions.csv",
+      "sha256": "58b3e948a6570232327f6a32427e47a2291d26ae35d8870cfcec966d7d7e3389",
+      "bytes": 2638350,
+      "osf": {
+        "osf_file_id": "6b268c5be4d131e32c1eba0f",
+        "bytes": 2638350,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:31.452939",
+        "sha256": "58b3e948a6570232327f6a32427e47a2291d26ae35d8870cfcec966d7d7e3389"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/parity_precollect_v1_29.json",
+      "sha256": "c25f976fe1c2b7a138aa9b60b535febd05dec9d83c86851d9978251e37937d5a",
+      "bytes": 1872,
+      "osf": {
+        "osf_file_id": "6b268c5ed4c298066b1eba8f",
+        "bytes": 1872,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:35.025646",
+        "sha256": "c25f976fe1c2b7a138aa9b60b535febd05dec9d83c86851d9978251e37937d5a"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/v129_guard_log.jsonl",
+      "sha256": "b9e96e413641a0d358bb3d81b6ce634061d6627eaa844e1e44522fe8e28de138",
+      "bytes": 526,
+      "osf": {
+        "osf_file_id": "6b268c630d32d72ca2a4e1cd",
+        "bytes": 526,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:39.462181",
+        "sha256": "b9e96e413641a0d358bb3d81b6ce634061d6627eaa844e1e44522fe8e28de138"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/v129_raw.jsonl",
+      "sha256": "3a5774dcce27a8140fc1d5481b00de5bc928f04a8ec2a85d8cf8554f194a0585",
+      "bytes": 4582735,
+      "osf": {
+        "osf_file_id": "6b268c6692539d3a7500d696",
+        "bytes": 4582735,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:42.460782",
+        "sha256": "3a5774dcce27a8140fc1d5481b00de5bc928f04a8ec2a85d8cf8554f194a0585"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/data/v129_raw_SQ.jsonl",
+      "sha256": "3668d3785c7afa72da42e5dd9e6cc0abd74f90e9ec2204a65836fa3e6d8cce9d",
+      "bytes": 4578227,
+      "osf": {
+        "osf_file_id": "6b268c6ad4c298066b1eba99",
+        "bytes": 4578227,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:46.493025",
+        "sha256": "3668d3785c7afa72da42e5dd9e6cc0abd74f90e9ec2204a65836fa3e6d8cce9d"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/outputs/SCORED_ONCE_v1_29.json",
+      "sha256": "1db58651c29af73796c8adba4d8b0404f341e3b4e4d727daaf4e99ddf276717c",
+      "bytes": 583,
+      "osf": {
+        "osf_file_id": "6b268c7005d65eed08070adb",
+        "bytes": 583,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:52.858053",
+        "sha256": "1db58651c29af73796c8adba4d8b0404f341e3b4e4d727daaf4e99ddf276717c"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/outputs/v129_unit_table.csv",
+      "sha256": "617ee1291f563056b71a0d9edd40c31a0473ceed0de9cf4c02c092b64cfd1f53",
+      "bytes": 4194,
+      "osf": {
+        "osf_file_id": "6b268c735569e0c1e99d9166",
+        "bytes": 4194,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:55.927397",
+        "sha256": "617ee1291f563056b71a0d9edd40c31a0473ceed0de9cf4c02c092b64cfd1f53"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/outputs/v129_verdicts.json",
+      "sha256": "4eb46e5956e743ee3a272d1bbe933b558f5feade5541d6bd777567c2a516a207",
+      "bytes": 75875,
+      "osf": {
+        "osf_file_id": "6b268c7705d65eed08070aed",
+        "bytes": 75875,
+        "version": 1,
+        "date_modified_utc": "2026-12-19T13:53:59.978072",
+        "sha256": "4eb46e5956e743ee3a272d1bbe933b558f5feade5541d6bd777567c2a516a207"
+      },
+      "readback_match": true
+    },
+    {
+      "osf_path": "methodology/v1_29/postlock/DEVIATIONS_continued_v1_29.md",
+      "sha256": "f8c88682a249e63bc2f10f0d78fe5ebc35a4458118ad2b5cb841af55813c8005",
+      "bytes": 20008,
+      "osf": {
+        "osf_file_id": "6b1679303c6ee303fca16864",
+        "bytes": 20008,
+        "version": 3,
+        "date_modified_utc": "2026-12-19T13:54:04.386815",
+        "sha256": "f8c88682a249e63bc2f10f0d78fe5ebc35a4458118ad2b5cb841af55813c8005"
+      },
+      "readback_match": true
+    }
+  ],
+  "all_readback_match": true
+}
