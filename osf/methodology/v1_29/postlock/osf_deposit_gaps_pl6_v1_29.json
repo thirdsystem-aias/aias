@@ -1,0 +1,264 @@
+{
+  "what": "OSF deposit of the 15 v1.29 files that were on GitHub but not on OSF (set builder, probe builder, simulation script and records, dry-run records, a test, three deposit records), and of post-lock Entry PL-6 with its S7 audit script and output",
+  "study": "v1.29",
+  "osf_node": "ec6wh",
+  "osf_folder": "methodology/v1_29",
+  "source_commit": "69c0b2031a1abc2e0b93ba2183a0fbd6a7959172",
+  "approval": "Pablo's go on Sat 2026-12-19 (question card, about 10:05 CST): upload all 15 to the same paths; record S7 as PL-6 and put PL-6, the recomputation script and its output on OSF",
+  "batches": [
+    {
+      "uploaded_utc": {
+        "start": "2026-12-19T16:13:49Z",
+        "end": "2026-12-19T16:14:29Z"
+      },
+      "note": "first attempt: 8 of 15 uploaded and read back; OSF then refused the token (HTTP 401) for the remaining 7, which a dry run 2 minutes later showed was cleared; nothing was retried blind",
+      "files": [
+        {
+          "osf_path": "methodology/v1_29/anchor/osf_anchor_v1_29.json",
+          "sha256": "c42188009fb01c16d8b416573ef67bda6ae90b72f0142a13c1f21c0c0e01d666",
+          "bytes": 14248,
+          "osf": {
+            "osf_file_id": "6b26ad452a0e6b63491eb9fa",
+            "bytes": 14248,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:13:57.331216",
+            "sha256": "c42188009fb01c16d8b416573ef67bda6ae90b72f0142a13c1f21c0c0e01d666"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/dryrun/dry_run_set_v1_29.json",
+          "sha256": "5cc59d0edce7a49053d8b833a9726f227c4384a4b3ccb45d5fd20d72d95010e9",
+          "bytes": 5034,
+          "osf": {
+            "osf_file_id": "6b26ad48bc58a30dd71eb9cd",
+            "bytes": 5034,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:14:00.269378",
+            "sha256": "5cc59d0edce7a49053d8b833a9726f227c4384a4b3ccb45d5fd20d72d95010e9"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/dryrun/parallel_set_v1_29_dryrun.json",
+          "sha256": "13b7de94da2c6faddf78bd43ebc6e2c57c33650109e019543f68a89a46031b66",
+          "bytes": 76286,
+          "osf": {
+            "osf_file_id": "6b26ad4c28e9babf9100d626",
+            "bytes": 76286,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:14:04.255194",
+            "sha256": "13b7de94da2c6faddf78bd43ebc6e2c57c33650109e019543f68a89a46031b66"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/dryrun/probes_v1_29_dryrun.jsonl",
+          "sha256": "f300b02ae2c321a5312039128c84306f5f58e3ffca01e1982ce8e42bd4e6c3fe",
+          "bytes": 67455,
+          "osf": {
+            "osf_file_id": "6b26ad4f55865100a1a4e1d8",
+            "bytes": 67455,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:14:07.338083",
+            "sha256": "f300b02ae2c321a5312039128c84306f5f58e3ffca01e1982ce8e42bd4e6c3fe"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/dryrun/sim_calibration_dec03/sim_cal2_dec03.json",
+          "sha256": "46b225e11c8c2cf78465983fd2eee159469f0720d9c807563538a049fb6a6589",
+          "bytes": 11964,
+          "osf": {
+            "osf_file_id": "6b26ad55dd1924f539a4e286",
+            "bytes": 11964,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:14:13.590997",
+            "sha256": "46b225e11c8c2cf78465983fd2eee159469f0720d9c807563538a049fb6a6589"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/dryrun/sim_calibration_dec03/sim_cal_dec03.json",
+          "sha256": "def4a3e7161bc415019d3f36d1fa7f3edd7f2f860aeabb31276175b8b4cd4990",
+          "bytes": 11490,
+          "osf": {
+            "osf_file_id": "6b26ad59f22f88076300d72e",
+            "bytes": 11490,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:14:17.745964",
+            "sha256": "def4a3e7161bc415019d3f36d1fa7f3edd7f2f860aeabb31276175b8b4cd4990"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/dryrun/sim_calibration_dec03/sim_smoke_dec03.json",
+          "sha256": "d570c43b9a977dd9129206da10442ed418beb5c1215f1c8c4cb1fdd93083fc50",
+          "bytes": 8884,
+          "osf": {
+            "osf_file_id": "6b26ad5f672b4d9ccc00d5ef",
+            "bytes": 8884,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:14:23.704224",
+            "sha256": "d570c43b9a977dd9129206da10442ed418beb5c1215f1c8c4cb1fdd93083fc50"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/dryrun/sim_v1_29.json",
+          "sha256": "ff4d079e0d183afc76100485f1e1339a4913ba63b166633ec7b15f4a72ef7d00",
+          "bytes": 11560,
+          "osf": {
+            "osf_file_id": "6b26ad642a0e6b63491eba35",
+            "bytes": 11560,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:14:28.050666",
+            "sha256": "ff4d079e0d183afc76100485f1e1339a4913ba63b166633ec7b15f4a72ef7d00"
+          },
+          "readback_match": true
+        }
+      ]
+    },
+    {
+      "uploaded_utc": {
+        "start": "2026-12-19T16:16:07Z",
+        "end": "2026-12-19T16:16:58Z"
+      },
+      "note": "the remaining 7, plus PL-6 (DEVIATIONS_continued_v1_29.md, now version 4) and postlock/s7_audit/",
+      "files": [
+        {
+          "osf_path": "methodology/v1_29/postlock/DEVIATIONS_continued_v1_29.md",
+          "sha256": "419b3fcbfd56ec2570d4c2e0e3172926cf39b2cdd1a6d1aa0db0a494e9034cb0",
+          "bytes": 23248,
+          "osf": {
+            "osf_file_id": "6b1679303c6ee303fca16864",
+            "bytes": 23248,
+            "version": 4,
+            "date_modified_utc": "2026-12-19T16:16:16.839737",
+            "sha256": "419b3fcbfd56ec2570d4c2e0e3172926cf39b2cdd1a6d1aa0db0a494e9034cb0"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/postlock/osf_deposit_availability_v1_29.json",
+          "sha256": "655b667bf149df003117e980d7616d2b229091b09c66295bc6701fdf17cf4a76",
+          "bytes": 1583,
+          "osf": {
+            "osf_file_id": "6b26add43a5fc53b3500d68f",
+            "bytes": 1583,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:20.216680",
+            "sha256": "655b667bf149df003117e980d7616d2b229091b09c66295bc6701fdf17cf4a76"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/postlock/osf_deposit_pl3_pl4_v1_29.json",
+          "sha256": "c45ae055f3cfd0721e0d32230ab4fe4c3d7965da4b952f7dcbd1e5f27c96a1cb",
+          "bytes": 4225,
+          "osf": {
+            "osf_file_id": "6b26add93a5fc53b3500d69b",
+            "bytes": 4225,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:25.231096",
+            "sha256": "c45ae055f3cfd0721e0d32230ab4fe4c3d7965da4b952f7dcbd1e5f27c96a1cb"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/postlock/osf_deposit_results_v1_29.json",
+          "sha256": "67821632c296b159e567cfbd7be4a95b3bf78b9bc25e260731f64d5dae1229e1",
+          "bytes": 8765,
+          "osf": {
+            "osf_file_id": "6b26addc6284412b3d1eba3f",
+            "bytes": 8765,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:28.888774",
+            "sha256": "67821632c296b159e567cfbd7be4a95b3bf78b9bc25e260731f64d5dae1229e1"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/postlock/s7_audit/s7_postlock_audit_v1_29.json",
+          "sha256": "4087ef718ac9cb7d2512108dc2479fc47556e71f21963f1aeb7acbb81d4c50ff",
+          "bytes": 3258,
+          "osf": {
+            "osf_file_id": "6b26ade33a5fc53b3500d69f",
+            "bytes": 3258,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:35.978771",
+            "sha256": "4087ef718ac9cb7d2512108dc2479fc47556e71f21963f1aeb7acbb81d4c50ff"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/postlock/s7_audit/s7_postlock_audit_v1_29.py",
+          "sha256": "fa150f15710d365ec7e537994e9cdb3a5d94e273498641928534abbd4a6ba4a0",
+          "bytes": 6287,
+          "osf": {
+            "osf_file_id": "6b26ade896fd2fd3a1a4e183",
+            "bytes": 6287,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:40.416606",
+            "sha256": "fa150f15710d365ec7e537994e9cdb3a5d94e273498641928534abbd4a6ba4a0"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/scripts/build_parallel_set_v1_29.py",
+          "sha256": "411d32b3042dfea1e80d736d724672e2a389bb3b2e7e2553db86d9cd37782796",
+          "bytes": 42127,
+          "osf": {
+            "osf_file_id": "6b26adec3a5fc53b3500d6a8",
+            "bytes": 42127,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:44.835852",
+            "sha256": "411d32b3042dfea1e80d736d724672e2a389bb3b2e7e2553db86d9cd37782796"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/scripts/build_probes_v1_29.py",
+          "sha256": "6e6d9a7fc8edbdf290e5f94d9ce811a3d07c419b9e7a9c6abae96a9380542ea9",
+          "bytes": 5310,
+          "osf": {
+            "osf_file_id": "6b26adf190dab03b81321531",
+            "bytes": 5310,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:49.702235",
+            "sha256": "6e6d9a7fc8edbdf290e5f94d9ce811a3d07c419b9e7a9c6abae96a9380542ea9"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/scripts/simulate_v1_29.py",
+          "sha256": "88cfbeb3c91919b1a5607765cbaf0c41863a723929192bc7547510c1607954b8",
+          "bytes": 13007,
+          "osf": {
+            "osf_file_id": "6b26adf63a5fc53b3500d6ad",
+            "bytes": 13007,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:54.100647",
+            "sha256": "88cfbeb3c91919b1a5607765cbaf0c41863a723929192bc7547510c1607954b8"
+          },
+          "readback_match": true
+        },
+        {
+          "osf_path": "methodology/v1_29/scripts/tests/e2e_synthetic_v1_29.py",
+          "sha256": "2301bb9d7517eb503762f3b87b7a0b54bf086c2e8ace48dd4dd1a299adb471e2",
+          "bytes": 5997,
+          "osf": {
+            "osf_file_id": "6b26adfa96fd2fd3a1a4e199",
+            "bytes": 5997,
+            "version": 1,
+            "date_modified_utc": "2026-12-19T16:16:58.888976",
+            "sha256": "2301bb9d7517eb503762f3b87b7a0b54bf086c2e8ace48dd4dd1a299adb471e2"
+          },
+          "readback_match": true
+        }
+      ]
+    }
+  ],
+  "verified": "read back through the OSF API after each batch; SHA-256 and byte count match for all 18 files",
+  "all_readback_match": true
+}
