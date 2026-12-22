@@ -1,20 +1,19 @@
 sampling params in call_anthropic_current / anthropic_params: none (temperature/top_p/top_k not sent)
 block                   claude-fable-5-2       gpt-6-astra   gemini-4-carbon  total
-1. Phase AY S0 run 1                    256               256               256    768
-2. Phase AO S0 run 1                    108               108               108    324
+1. Phase AY S0 run 1                    428               428               428   1284
 
-probe file: probes_ia_DRYRUN.jsonl
-TOTAL calls: 1092 (expected 1092) -> OK
-probes by arm: {('AY', 'registry'): 88, ('AY', 'obscure'): 48, ('AY', 'invented'): 120, ('AO', 'obscure'): 12, ('AO', 'invented'): 72, ('AO', 'registry'): 24}
-by model: {'claude-fable-5-2': 364, 'gpt-6-astra': 364, 'gemini-4-carbon': 364}  modes: {'claude-fable-5-2': 'batch', 'gpt-6-astra': 'standard', 'gemini-4-carbon': 'standard'}
-by condition: {'S0': 1092}  by phase: {'AY': 768, 'AO': 324}
+probe file: probes_ia.jsonl
+TOTAL calls: 1284 (expected 1284) -> OK
+probes by arm: {('invented', 'coined'): 120, ('invented', 'plausible'): 120, ('obscure', 'na'): 100, ('registry', 'na'): 88}
+by model: {'claude-fable-5-2': 428, 'gpt-6-astra': 428, 'gemini-4-carbon': 428}  modes: {'claude-fable-5-2': 'batch', 'gpt-6-astra': 'standard', 'gemini-4-carbon': 'standard'}
+by condition: {'S0': 1284}  by phase: {'AY': 1284}
 
 worst-case reservation per request (USD; input/output/searches at the practical bounds of budget_v0_45.WORST):
   claude-fable-5-2  batch    S0 0.336  S1 1.028
   gpt-6-astra       standard S0 0.839  S1 2.419
   gemini-4-carbon   standard S0 0.336  S1 1.068
-budget: pause at $60, hard stop at $100; judge reserve $4.00; no projection rule
-cost estimate (cost_estimate_ia.json, all model costs): central $40.54, high $51.58
-window: first call not before 2027-01-11T06:00:00+00:00; no new request after the earlier of 72 h from the first call and 2027-01-16T05:59:59+00:00
+budget: pause at $40, hard stop at $60; judge reserve $0.00; no projection rule
+cost estimate (cost_estimate_ia.json, all model costs): central $1.37, high $2.69
+window: first call not before 2026-12-22T12:00:00+00:00; no new request after the earlier of 72 h from the first call and 2027-01-05T05:59:59+00:00
 availability record required before --collect: osf/instrument_accuracy/data/ia_availability.json
 nothing sent.

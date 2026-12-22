@@ -22,7 +22,7 @@ DEPS = ("osf/v19/acquire_v0_19.py osf/v19/panel_registry_v0_19.csv osf/v42/scrip
 
 
 def build():
-    fs = [p for p in K.PREREG.iterdir() if p.is_file() and p != MANIFEST and not p.name.startswith(".")]
+    fs = [p for p in K.PREREG.iterdir() if p.is_file() and p != MANIFEST and "DRYRUN" not in p.name and not p.name.startswith(".")]
     fs += list((K.IA / "scripts").glob("*.py")) + list((K.IA / "scripts/tests").glob("*.py"))
     names = sorted(p.relative_to(K.ROOT).as_posix() for p in fs) + DEPS
     return "".join(f"{hashlib.sha256((K.ROOT / n).read_bytes()).hexdigest()}  {n}\n" for n in names)
@@ -35,7 +35,7 @@ if __name__ == "__main__":
         print("manifest up to date" if same else "manifest DIFFERS")
         sys.exit(0 if same else 1)
     if a == ["--anchor"]:
-        from sample_ia import lock_commit
+        from lock_ia import lock_commit
         commit = lock_commit()
         if MANIFEST.read_text(encoding="utf-8") != build():
             sys.exit("REFUSED: manifest differs from the files")

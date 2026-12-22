@@ -1,13 +1,8 @@
-per call AO claude-fable-5-2               n= 24 central $0.08444 high $0.10234
-per call AO gemini-4-carbon (from Argon)   n= 24 central $0.06934 high $0.08774
-per call AO gpt-6-astra                    n= 24 central $0.19535 high $0.23951
-per call AY claude-fable-5-2               n= 88 central $0.00193 high $0.00417
-per call AY gemini-4-carbon (from Argon)   n= 88 central $0.00055 high $0.00066
-per call AY gpt-6-astra                    n= 88 central $0.00072 high $0.00146
-invented  120 closed +  72 open names,  576 calls: $25.52 / $31.69
-obscure    48 closed +  12 open names,  180 calls: $4.34 / $5.46
-registry   88 closed +  24 open names,  336 calls: $8.66 / $10.86
-Part A calls $38.53 / $48.01
-recognition judge, 324 answers: $0.94 / $1.41
-optional model coder, 120 answers: $1.08 / $2.16
-TOTAL central $40.54, high $51.58; pause $60, stop $100
+claude-fable-5-2  per call $0.00193 / $0.00417 / $0.02417 (central / high / stress; n=88)
+gemini-4-carbon   per call $0.00055 / $0.00066 / $0.02066 (central / high / stress; n=88)
+gpt-6-astra       per call $0.00072 / $0.00146 / $0.05146 (central / high / stress; n=88)
+invented  240 names,  720 calls: $0.77 / $1.51
+obscure   100 names,  300 calls: $0.32 / $0.63
+registry   88 names,  264 calls: $0.28 / $0.55
+TOTAL 428 names, 1284 calls: central $1.37, high $2.69, stress $41.21
+pause $40, hard stop $60; the most the guard holds at once is $35.92, so nothing is held back while spend is under $24.08

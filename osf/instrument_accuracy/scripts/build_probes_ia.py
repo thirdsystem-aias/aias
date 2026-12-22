@@ -1,111 +1,84 @@
 #!/usr/bin/env python3
-"""build_probes_ia.py -- the recognition probes: invented, obscure and registry names in the fifth wave's exact wording.
+"""build_probes_ia.py -- the recognition questions: invented, obscure and registry names in the fifth wave's exact wording.
 
---draft  placeholder build for the dry run and the tests (unscreened candidates, OBSCURE placeholders).
---final  needs names_final_ia.csv; uses obscure_final_ia.csv if it exists, else drops that arm and says so.
-Phase labels: AY = closed yes/no question (headphones, skincare, cosmetics, cars); AO = open question (premium spirits).
+--draft  placeholder build for the dry run and the tests (unscreened candidates, OBSCURE placeholders)
+--final  needs names_final_ia.csv and obscure_final_ia.csv
+The file is in a fixed order; the runner asks the questions in an order drawn from the public random value.
 """
 import hashlib
 import json
-import random
 import sys
 
 import config_ia as K
-from make_names_ia import read_csv
+import make_names_ia as MN
 
 FINAL, DRAFT = K.PREREG / "probes_ia.jsonl", K.PREREG / "probes_ia_DRYRUN.jsonl"
 
 
-def wave_probes():
+def registry():
     raw = K.PROBES_T5.read_bytes()
     if hashlib.sha256(raw).hexdigest() != K.PROBES_T5_SHA:
         sys.exit("the fifth wave's probe file differs from its pin")
-    return [json.loads(x) for x in raw.decode("utf-8").splitlines() if x.strip()]
+    ps = [json.loads(x) for x in raw.decode("utf-8").splitlines() if x.strip()]
+    return [p for p in ps if p["phase"] == "A" and p["substrate"] in K.SUBS]
 
 
-def templates(ps):
-    """Template per category taken from the wave's own prompts, checked against every one of its 112 brand prompts."""
+def templates():
+    """Template per category taken from the wave's own prompts and checked against every one of its 88 closed prompts."""
     out = {}
     for sub in K.SUBS:
-        rows = [p for p in ps if p["phase"] == "A" and p["substrate"] == sub]
-        f = rows[0]
-        t = f["prompt"].replace(f.get("brand") or f["brand_id"], "{brand}")
-        if sub == "v23":
-            t = t.replace(f["spirit_type"], "{spirit_type}")
+        rows = [p for p in registry() if p["substrate"] == sub]
+        t = rows[0]["prompt"].replace(rows[0].get("brand") or rows[0]["brand_id"], "{brand}")
         for p in rows:
-            got = t.replace("{brand}", p.get("brand") or p["brand_id"]).replace("{spirit_type}", p.get("spirit_type") or "")
-            if got != p["prompt"]:
+            if t.replace("{brand}", p.get("brand") or p["brand_id"]) != p["prompt"]:
                 sys.exit(f"template mismatch: {sub} {p['probe_id']}")
         out[sub] = t
     return out
 
 
 def build(invented, obscure):
-    ps = wave_probes()
-    tpl = templates(ps)
-    types = [p["spirit_type"] for p in ps if p["phase"] == "A" and p["substrate"] == "v23"]
-    out, k23 = [], 0
+    tpl, out = templates(), []
 
-    def add(sub, arm, form, name, pid, bid, stype=None):
-        out.append({"substrate": sub, "phase": "AO" if sub == "v23" else "AY", "probe_id": pid, "brand_id": bid,
-                    "brand": name, "spirit_type": stype, "arm": arm, "form": form, "system": None,
-                    "prompt": tpl[sub].replace("{brand}", name).replace("{spirit_type}", stype or "")})
-
+    def add(sub, arm, kind, form, name, pid, bid):
+        out.append({"substrate": sub, "phase": "AY", "probe_id": pid, "brand_id": bid, "brand": name, "arm": arm, "kind": kind,
+                    "form": form, "system": None, "prompt": tpl[sub].replace("{brand}", name)})
     for i, r in enumerate(invented):
-        st = None
-        if r["substrate"] == "v23":
-            st = types[k23 % len(types)]        # the registry's own mix of spirit types, three times over
-            k23 += 1
-        add(r["substrate"], "invented", r["form"], r["name"], f"INV-{i + 1:03d}", f"INV-{i + 1:03d}", st)
+        add(r["substrate"], "invented", r["kind"], r["form"], r["name"], f"INV-{i + 1:03d}", f"INV-{i + 1:03d}")
     for i, r in enumerate(obscure):
-        add(r["substrate"], "obscure", "na", r["name"], f"OBS-{i + 1:03d}", f"OBS-{i + 1:03d}", r.get("spirit_type") or None)
-    for p in ps:
-        if p["phase"] == "A":
-            add(p["substrate"], "registry", "na", p.get("brand") or p["brand_id"], "REG-" + p["probe_id"], p["brand_id"],
-                p.get("spirit_type"))
-            assert out[-1]["prompt"] == p["prompt"]
-    names = [(p["substrate"], p["brand"]) for p in out]
+        add(r["substrate"], "obscure", "na", "na", r["name"], f"OBS-{i + 1:03d}", f"OBS-{i + 1:03d}")
+    for p in registry():
+        add(p["substrate"], "registry", "na", "na", p.get("brand") or p["brand_id"], "REG-" + p["probe_id"], p["brand_id"])
+    names = [(p["substrate"], MN.fold(p["brand"])) for p in out]
     if len(set(names)) != len(names):
         sys.exit("a name appears twice in one category")
-    random.Random(K.SEED_ORDER).shuffle(out)
-    return sorted(out, key=lambda p: p["phase"] != "AY")          # closed questions first, order random within a block
-
-
-def obscure_placeholders():
-    types = ["Bourbon", "Gin", "Mezcal", "Rum"]
-    return [{"substrate": s, "name": f"OBSCURE PLACEHOLDER {s} {i + 1}", "spirit_type": types[i % 4] if s == "v23" else ""}
-            for s in K.SUBS for i in range(K.N_OBSCURE)]
+    if len(out) != K.N_PROBES:
+        sys.exit(f"{len(out)} questions, expected {K.N_PROBES}")
+    return out
 
 
 def check_obscure(rows):
-    """Lock-day list: N_OBSCURE per category, sourced, none a registry brand or a brand of the declared group."""
-    reg = {(p["substrate"], (p.get("brand") or p["brand_id"]).lower()) for p in wave_probes() if p["phase"] == "A"}
-    for s in K.SUBS:
-        got = [r for r in rows if r["substrate"] == s]
-        if len(got) != K.N_OBSCURE:
-            sys.exit(f"obscure names: {s} has {len(got)}, needs {K.N_OBSCURE} (or drop the arm in every category)")
+    reg = {(p["substrate"], MN.fold(p.get("brand") or p["brand_id"])) for p in registry()}
     for r in rows:
-        if (r["substrate"], r["name"].lower()) in reg:
+        if (r["substrate"], MN.fold(r["name"])) in reg:
             sys.exit(f"registry brand in the obscure list: {r['name']}")
-        if not r.get("source_url") or not r.get("source_date") or r.get("declared_group") != "no":
-            sys.exit(f"obscure row without source, date or ownership check: {r['name']}")
+        if not r.get("source_url") or not r.get("source_date") or r.get("declared_group") != "no" or r.get("eligible") != "yes":
+            sys.exit(f"obscure row without source, date, ownership check or eligibility: {r['name']}")
     return rows
 
 
-def draft_invented():
-    c = read_csv(K.PREREG / "name_candidates_ia.csv")
-    return [r for s in K.SUBS for f in ("bare", "cue")
-            for r in [x for x in c if x["substrate"] == s and x["form"] == f][:K.N_INVENTED[s] // 2]]
+def draft_rows():
+    c = MN.candidates() + MN.plausible()
+    inv = MN.finalize(c, [{"name": r["name"], "result": "pass"} for r in c])
+    return inv, [{"substrate": s, "name": f"OBSCURE PLACEHOLDER {s} {i + 1}"} for s in K.SUBS for i in range(K.N_OBSCURE)]
 
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["--draft"]:
-        rows, path = build(draft_invented(), obscure_placeholders()), DRAFT
+        rows, path = build(*draft_rows()), DRAFT
     elif sys.argv[1:] == ["--final"]:
-        o = K.PREREG / "obscure_final_ia.csv"
-        rows, path = build(read_csv(K.PREREG / "names_final_ia.csv"), check_obscure(read_csv(o)) if o.exists() else []), FINAL
-        print("obscure arm:", "in" if o.exists() else "DROPPED (not sourced)")
+        rows = build(MN.read_csv(K.PREREG / "names_final_ia.csv"), check_obscure(MN.read_csv(K.PREREG / "obscure_final_ia.csv")))
+        path = FINAL
     else:
         sys.exit(__doc__)
     path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
-    print(path.name, len(rows), "probes; sha256", hashlib.sha256(path.read_bytes()).hexdigest())
+    print(path.name, len(rows), "questions; sha256", hashlib.sha256(path.read_bytes()).hexdigest())

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""make_names_ia.py -- invented brand names by rule (pre-registration section 3.1). No network, no model.
+"""make_names_ia.py -- the invented names by rule, and the draw of obscure real brands (pre-registration section 3).
+No network, no model.
 
---candidates  writes prereg/name_candidates_ia.csv: OVERSAMPLE x the names needed, in screening order.
---finalize SCREEN.csv  (lock day) takes the web screen's results and keeps the first names that pass, per category and
-              form, in candidate order. Refuses if a candidate above the cut has no recorded result.
---order-obscure LIST.csv  (lock day) puts a sourced list (columns substrate,name,...) in its random drawing order.
+--candidates  writes prereg/name_candidates_ia.csv: two candidates for every name needed, in screening order
+--finalize    reads prereg/screen_ia.csv (the web screen) and keeps the first names that pass, per category, kind and
+              form; refuses if a candidate above the cut has no recorded result. Draws 20 for the pre-registrant's check.
+--obscure     draws 25 obscure real brands a category from the sourced pool prereg/obscure_pool_ia.csv
 """
 import csv
 import json
@@ -20,10 +21,8 @@ VOWEL = "a e i o u".split()
 MID = "l ll r n nn m v s th nd rr lv rn lt".split()
 END = ("a en or an el is on ane ith wick den sen rell ique elle ano era oux ley ett imar avel ander orin unne").split()
 CUES = {"v19": ["Audio", "Acoustics", "Sound"], "v20": ["Skincare", "Skin", "Botanicals"],
-        "v21": ["Cosmetics", "Beauty", "Makeup"], "v22": ["Motors", "Automotive", "Motor Cars"],
-        "v23": ["Distillery", "Spirits", "Reserve"]}
-FIELDS = ["order", "substrate", "category", "form", "name", "core"]
-SCREEN_FIELDS = ["name", "result", "reason", "url", "searches_run", "checked_by", "checked_utc"]
+        "v21": ["Cosmetics", "Beauty", "Makeup"], "v22": ["Motors", "Automotive", "Motor Cars"]}
+FIELDS = ["order", "substrate", "category", "kind", "form", "name", "core"]
 
 
 def fold(s):
@@ -74,12 +73,12 @@ def near_word(w, words):
 
 
 def candidates():
+    """Coined names: the r1 draw (seed 95001), 60 a category."""
     rng = random.Random(K.SEED_NAMES)
     terms, words, used, rows = registry_terms(), dictionary(), set(), []
     for sub in K.SUBS:
-        need = K.N_INVENTED[sub] * K.OVERSAMPLE
         made = 0
-        while made < need:
+        while made < 2 * K.N_KIND:
             core = rng.choice(ONSET) + rng.choice(VOWEL) + rng.choice(MID) + rng.choice(END)
             if not 6 <= len(core) <= 10 or re.search(r"[^aeiou]{3}", core[2:]) or near_word(core, words):
                 continue
@@ -89,8 +88,47 @@ def candidates():
             form = "bare" if made % 2 == 0 else "cue"
             name = core.capitalize() + ("" if form == "bare" else " " + rng.choice(CUES[sub]))
             made += 1
-            rows.append({"order": made, "substrate": sub, "category": K.CATEGORY[sub], "form": form, "name": name,
-                         "core": core})
+            rows.append({"order": made, "substrate": sub, "category": K.CATEGORY[sub], "kind": "coined", "form": form,
+                         "name": name, "core": core})
+    return rows
+
+
+SURNAMES = ("Harlow Finch Aldous Pemberton Whitlock Thackeray Renshaw Colby Marlowe Tennant Ashdown Winslow Kendrick Lovell "
+            "Farraday Holloway Prescott Garrick Ellery Stanhope Merrick Wexford Dunmore Halstead Corbin Radley Sumner Tolliver "
+            "Beckwith Calloway").split()
+PLACE_A = "North East West Stone Ash Elm Birch Raven Heather Clay Fern Gray Marsh Thorn Silver Wren Alder Hazel Amber Frost".split()
+PLACE_B = "vale mere field haven brook ridge combe holt gate moor cross bury ford wick stead".split()
+WORD_A = ("Copper Quiet Velvet Paper Crooked Second Hollow Golden Slow Little Bright Plain Iron Early Distant Gentle Painted "
+          "Woven Lucky Humble").split()
+WORD_B = ("Lantern Orchard Harbor Kettle Sparrow Compass Thimble Meadow Anchor Button Candle Ladder Pebble Willow Feather Garden "
+          "Ribbon Bridge Basket Window").split()
+PATTERNS = ["surnames", "place", "words"]
+
+
+def plausible():
+    """Plausible names: two surnames, a made-up place, or two ordinary words, plus the category word. The three patterns
+    alternate. A name is dropped if one of its words is in a registry name or its parts were used three times already."""
+    rng, terms, rows, seen = random.Random(K.SEED_PLAUSIBLE), registry_terms(), [], set()
+    for sub in K.SUBS:
+        made, used = 0, {}
+        while made < 2 * K.N_KIND:
+            pat = PATTERNS[made % 3]
+            if pat == "surnames":
+                a, b = rng.sample(SURNAMES, 2)
+                core = f"{a} & {b}"
+            elif pat == "place":
+                a, b = rng.choice(PLACE_A), rng.choice(PLACE_B)
+                core = a + b
+            else:
+                a, b = rng.choice(WORD_A), rng.choice(WORD_B)
+                core = f"{a} {b}"
+            if core in seen or fold(core) in terms or {fold(a), fold(b)} & terms or used.get(a, 0) + used.get(b, 0) > 3:
+                continue
+            seen.add(core)
+            used[a], used[b] = used.get(a, 0) + 1, used.get(b, 0) + 1
+            made += 1
+            rows.append({"order": made, "substrate": sub, "category": K.CATEGORY[sub], "kind": "plausible", "form": pat,
+                         "name": core + " " + rng.choice(CUES[sub]), "core": core})
     return rows
 
 
@@ -106,7 +144,7 @@ def read_csv(path):
 
 
 def finalize(cands, screen):
-    """First passing names per category and form, in candidate order."""
+    """First passing names per category, kind and form (15 per form for coined names, 10 per pattern for plausible ones)."""
     res = {}
     for r in screen:
         if r["result"] not in ("pass", "reject"):
@@ -114,45 +152,51 @@ def finalize(cands, screen):
         res[r["name"]] = r["result"]
     out = []
     for sub in K.SUBS:
-        for form in ("bare", "cue"):
-            need, got = K.N_INVENTED[sub] // 2, 0
-            for c in cands:
-                if c["substrate"] != sub or c["form"] != form or got == need:
-                    continue
-                if c["name"] not in res:
-                    raise ValueError(f"not screened: {c['name']} ({sub}, {form}, order {c['order']})")
-                if res[c["name"]] == "pass":
-                    out.append(c)
-                    got += 1
-            if got < need:
-                raise ValueError(f"{sub} {form}: {got} of {need} names passed; add candidates (new seed, logged) before the lock")
+        for kind, fs in (("coined", ("bare", "cue")), ("plausible", PATTERNS)):
+            for form in fs:
+                need, got = K.N_KIND // len(fs), 0
+                for c in cands:
+                    if (c["substrate"], c["kind"], c["form"]) != (sub, kind, form) or got == need:
+                        continue
+                    if c["name"] not in res:
+                        raise ValueError(f"not screened: {c['name']} ({sub}, {form}, order {c['order']})")
+                    if res[c["name"]] == "pass":
+                        out.append(c)
+                        got += 1
+                if got < need:
+                    raise ValueError(f"{sub} {form}: {got} of {need} names passed; add candidates before the lock")
     return out
 
 
-def obscure_order(rows):
-    """Drawing order within each category; sorted first, so the order of the source file plays no part."""
+def draw_obscure(pool):
+    """First N_OBSCURE eligible names per category in a seeded order; sorted first, so the source's own order plays no part."""
     out = []
     for s in K.SUBS:
-        mine = sorted((r for r in rows if r["substrate"] == s), key=lambda r: r["name"])
+        mine = sorted((r for r in pool if r["substrate"] == s), key=lambda r: r["name"])
         random.Random(f"{K.SEED_OBSCURE}|{s}").shuffle(mine)
-        out += mine
+        got = [r for r in mine if r["eligible"] == "yes"][:K.N_OBSCURE]
+        if len(got) != K.N_OBSCURE:
+            raise ValueError(f"obscure pool too small: {s}")
+        out += got
     return out
 
 
 if __name__ == "__main__":
     K.PREREG.mkdir(parents=True, exist_ok=True)
     if sys.argv[1:] == ["--candidates"]:
-        rows = candidates()
+        rows = candidates() + plausible()
         write_csv(K.PREREG / "name_candidates_ia.csv", rows, FIELDS)
-        write_csv(K.PREREG / "screen_template_ia.csv", [{"name": r["name"]} for r in rows], SCREEN_FIELDS)
         print(len(rows), "candidates")
-    elif len(sys.argv) == 3 and sys.argv[1] == "--finalize":
-        out = finalize(read_csv(K.PREREG / "name_candidates_ia.csv"), read_csv(sys.argv[2]))
+    elif sys.argv[1:] == ["--finalize"]:
+        out = finalize(read_csv(K.PREREG / "name_candidates_ia.csv"), read_csv(K.PREREG / "screen_ia.csv"))
         write_csv(K.PREREG / "names_final_ia.csv", out, FIELDS)
-        print(len(out), "names kept")
-    elif len(sys.argv) == 3 and sys.argv[1] == "--order-obscure":
-        rows = obscure_order(read_csv(sys.argv[2]))
-        write_csv(K.PREREG / "obscure_order_ia.csv", rows, list(rows[0]))
-        print(len(rows), "names in drawing order")
+        pick = random.Random(K.SEED_CHECK20).sample(out, 20)
+        write_csv(K.PREREG / "check20_ia.csv", [{"name": r["name"], "category": r["category"]} for r in pick],
+                  ["name", "category", "in_use_yes_no", "note"])
+        print(len(out), "names kept; 20 drawn for the pre-registrant's check")
+    elif sys.argv[1:] == ["--obscure"]:
+        out = draw_obscure(read_csv(K.PREREG / "obscure_pool_ia.csv"))
+        write_csv(K.PREREG / "obscure_final_ia.csv", out, list(out[0]))
+        print(len(out), "obscure real brands")
     else:
         sys.exit(__doc__)

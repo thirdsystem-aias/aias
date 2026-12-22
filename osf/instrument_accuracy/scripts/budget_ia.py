@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """budget_ia.py -- the fifth wave's price table and spend ledger (budget_v0_45.py, imported unchanged) plus the price of
-Gemini 4 Carbon and this study's reserve and pause. Prices are re-read on the vendors' pages before the lock."""
+Gemini 4 Carbon and this study's limits (no judge is used, so nothing is reserved). Prices read again on 2026-12-22."""
 import sys
 
 import config_ia as K
@@ -13,7 +13,7 @@ _B.PROVIDER["gemini-4-carbon"] = "google"
 # Google's pricing page, read 2026-12-12 (record vendor_pages_t6_r2.txt, branch t6-prep-r2, commit bcbc4e23)
 _B.TOKEN_PRICES["gemini-4-carbon"] = {"standard": (4.0, 20.0)}
 PROVIDER, TOKEN_PRICES = _B.PROVIDER, _B.TOKEN_PRICES
-BUDGET_CAP_USD, PAUSE_AT_USD, JUDGE_RESERVE_USD = 100.0, 60.0, 4.0
+BUDGET_CAP_USD, PAUSE_AT_USD, JUDGE_RESERVE_USD = 60.0, 40.0, 0.0   # hard stop $60 in total (the pre-registrant's limit, 2026-12-22)
 
 
 class Ledger(_B.Ledger):
