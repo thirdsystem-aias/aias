@@ -1,0 +1,67 @@
+{
+ "by_category": {
+  "all": {
+   "machine_named": 909,
+   "class_1": 1,
+   "class_2": 8,
+   "class_3": 7,
+   "class_4": 3,
+   "doubtful_finds_class_6": 0,
+   "missed_share": 0.00980392156862745,
+   "missed_share_upper": 0.020474137931034482
+  },
+  "v19": {
+   "machine_named": 157,
+   "class_1": 0,
+   "class_2": 3,
+   "class_3": 0,
+   "class_4": 2,
+   "doubtful_finds_class_6": 0,
+   "missed_share": 0.01875,
+   "missed_share_upper": 0.030864197530864196
+  },
+  "v20": {
+   "machine_named": 221,
+   "class_1": 0,
+   "class_2": 1,
+   "class_3": 0,
+   "class_4": 1,
+   "doubtful_finds_class_6": 0,
+   "missed_share": 0.0045045045045045045,
+   "missed_share_upper": 0.008968609865470852
+  },
+  "v21": {
+   "machine_named": 215,
+   "class_1": 1,
+   "class_2": 3,
+   "class_3": 7,
+   "class_4": 0,
+   "doubtful_finds_class_6": 0,
+   "missed_share": 0.0182648401826484,
+   "missed_share_upper": 0.048672566371681415
+  },
+  "v22": {
+   "machine_named": 214,
+   "class_1": 0,
+   "class_2": 1,
+   "class_3": 0,
+   "class_4": 0,
+   "doubtful_finds_class_6": 0,
+   "missed_share": 0.004651162790697674,
+   "missed_share_upper": 0.004651162790697674
+  },
+  "v23": {
+   "machine_named": 102,
+   "class_1": 0,
+   "class_2": 0,
+   "class_3": 0,
+   "class_4": 0,
+   "doubtful_finds_class_6": 0,
+   "missed_share": 0.0,
+   "missed_share_upper": 0.0
+  }
+ },
+ "rule": "MET: upper share at most 0.05 overall and in every category; NOT MET: lower share above it anywhere; else BETWEEN",
+ "result": "MET",
+ "answers": 180
+}
