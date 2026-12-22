@@ -1,0 +1,9 @@
+{
+ "source": "drand quicknet",
+ "url": "https://api.drand.sh/52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971/public/35050510",
+ "deposit_utc": "2026-12-22T15:44:52Z",
+ "round": 35050510,
+ "randomness": "88a2572389f68ad8d496eba0f121559a979e96ad3b83106caf440c49bb7284f0",
+ "signature": "b06145fddc23407c978de6e3f4d104e773399b720f6747257cc0aefbeec43d943c3b028f199d0220bdc20b78925a9f10",
+ "drawn_utc": "2026-12-22T15:55:34.883315+00:00"
+}
