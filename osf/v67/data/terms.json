@@ -3403,8 +3403,8 @@
    ]
   },
   "failed_runs": 0,
-  "term": "/g/11fqbj4xsj",
-  "kind": "topic",
+  "term": null,
+  "kind": "none",
   "suggestion": {
    "q": "/g/11fqbj4xsj",
    "title": "Wingstop",
@@ -3414,7 +3414,9 @@
    "mid": "/g/11fqbj4xsj"
   },
   "source": "new",
-  "settled": "DEVIATIONS Entry 2"
+  "settled": "DEVIATIONS Entry 2",
+  "removed_topic": "/g/11fqbj4xsj",
+  "reason": "The topic type is a single restaurant in Raymondville, Texas: a place."
  },
  "CHN20": {
   "asked": {
@@ -5324,8 +5326,8 @@
    ]
   },
   "failed_runs": 0,
-  "term": "/g/1ymzd9hj4",
-  "kind": "topic",
+  "term": null,
+  "kind": "none",
   "suggestion": {
    "q": "/g/1ymzd9hj4",
    "title": "Church's",
@@ -5335,7 +5337,9 @@
    "mid": "/g/1ymzd9hj4"
   },
   "source": "new",
-  "settled": "DEVIATIONS Entry 2"
+  "settled": "DEVIATIONS Entry 2",
+  "removed_topic": "/g/1ymzd9hj4",
+  "reason": "The topic is Church’s, type Fashion brand: another product."
  },
  "CHN48": {
   "asked": {
@@ -5385,8 +5389,8 @@
    ]
   },
   "failed_runs": 0,
-  "term": "/g/1tfjghk9",
-  "kind": "topic",
+  "term": null,
+  "kind": "none",
   "suggestion": {
    "q": "/g/1tfjghk9",
    "title": "Krispy Krunchy Chicken",
@@ -5396,7 +5400,9 @@
    "mid": "/g/1tfjghk9"
   },
   "source": "new",
-  "settled": "DEVIATIONS Entry 2"
+  "settled": "DEVIATIONS Entry 2",
+  "removed_topic": "/g/1tfjghk9",
+  "reason": "The topic type is a single restaurant in Baltimore, Maryland: a place."
  },
  "CHN49": {
   "asked": {
