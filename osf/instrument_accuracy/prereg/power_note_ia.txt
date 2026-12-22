@@ -1,0 +1,37 @@
+closed question: n=120; CONFIRMED at 0 to 5; FALSIFIED at 20 or more; interval at 0 false alarms: 0 to 0.0303
+  true rate 0.005: one model CONFIRMED 1.000, FALSIFIED 0.000; both series models CONFIRMED 1.000
+  true rate 0.010: one model CONFIRMED 0.999, FALSIFIED 0.000; both series models CONFIRMED 0.997
+  true rate 0.020: one model CONFIRMED 0.966, FALSIFIED 0.000; both series models CONFIRMED 0.933
+  true rate 0.030: one model CONFIRMED 0.847, FALSIFIED 0.000; both series models CONFIRMED 0.718
+  true rate 0.050: one model CONFIRMED 0.442, FALSIFIED 0.000; both series models CONFIRMED 0.195
+  true rate 0.100: one model CONFIRMED 0.016, FALSIFIED 0.016; both series models CONFIRMED 0.000
+  true rate 0.150: one model CONFIRMED 0.000, FALSIFIED 0.341; both series models CONFIRMED 0.000
+  true rate 0.200: one model CONFIRMED 0.000, FALSIFIED 0.848; both series models CONFIRMED 0.000
+  true rate 0.300: one model CONFIRMED 0.000, FALSIFIED 1.000; both series models CONFIRMED 0.000
+open question: n=72; CONFIRMED at 0 to 2; FALSIFIED at 14 or more; interval at 0 false alarms: 0 to 0.0499
+  true rate 0.005: one model CONFIRMED 0.994, FALSIFIED 0.000; both series models CONFIRMED 0.989
+  true rate 0.010: one model CONFIRMED 0.964, FALSIFIED 0.000; both series models CONFIRMED 0.930
+  true rate 0.020: one model CONFIRMED 0.825, FALSIFIED 0.000; both series models CONFIRMED 0.681
+  true rate 0.030: one model CONFIRMED 0.633, FALSIFIED 0.000; both series models CONFIRMED 0.400
+  true rate 0.050: one model CONFIRMED 0.295, FALSIFIED 0.000; both series models CONFIRMED 0.087
+  true rate 0.100: one model CONFIRMED 0.021, FALSIFIED 0.011; both series models CONFIRMED 0.000
+  true rate 0.150: one model CONFIRMED 0.001, FALSIFIED 0.184; both series models CONFIRMED 0.000
+  true rate 0.200: one model CONFIRMED 0.000, FALSIFIED 0.594; both series models CONFIRMED 0.000
+  true rate 0.300: one model CONFIRMED 0.000, FALSIFIED 0.985; both series models CONFIRMED 0.000
+one closed category (descriptive): n=30; CONFIRMED at no count; FALSIFIED at 8 or more; interval at 0 false alarms: 0 to 0.1157
+matching: 60 strata x 2 answers, mean 5.6 named brands per answer (Poisson), bar 0.95, design-effect floor 1.5, 1000 simulated samples per row
+  error 0.005, within-answer correlation 0.05: CONFIRMED 1.000, FALSIFIED 0.000, UNDETERMINED 0.000
+  error 0.010, within-answer correlation 0.05: CONFIRMED 1.000, FALSIFIED 0.000, UNDETERMINED 0.000
+  error 0.020, within-answer correlation 0.05: CONFIRMED 0.940, FALSIFIED 0.000, UNDETERMINED 0.060
+  error 0.030, within-answer correlation 0.05: CONFIRMED 0.521, FALSIFIED 0.000, UNDETERMINED 0.479
+  error 0.050, within-answer correlation 0.05: CONFIRMED 0.007, FALSIFIED 0.011, UNDETERMINED 0.982
+  error 0.080, within-answer correlation 0.05: CONFIRMED 0.000, FALSIFIED 0.740, UNDETERMINED 0.260
+  error 0.100, within-answer correlation 0.05: CONFIRMED 0.000, FALSIFIED 0.983, UNDETERMINED 0.017
+  error 0.005, within-answer correlation 0.20: CONFIRMED 0.987, FALSIFIED 0.000, UNDETERMINED 0.013
+  error 0.010, within-answer correlation 0.20: CONFIRMED 0.944, FALSIFIED 0.000, UNDETERMINED 0.056
+  error 0.020, within-answer correlation 0.20: CONFIRMED 0.764, FALSIFIED 0.000, UNDETERMINED 0.236
+  error 0.030, within-answer correlation 0.20: CONFIRMED 0.379, FALSIFIED 0.000, UNDETERMINED 0.621
+  error 0.050, within-answer correlation 0.20: CONFIRMED 0.020, FALSIFIED 0.019, UNDETERMINED 0.961
+  error 0.080, within-answer correlation 0.20: CONFIRMED 0.000, FALSIFIED 0.577, UNDETERMINED 0.423
+  error 0.100, within-answer correlation 0.20: CONFIRMED 0.000, FALSIFIED 0.933, UNDETERMINED 0.067
+judge check: n=90; CONFIRMED at 84 or more agreements; probability at true agreement 0.95: 0.836, at 0.98: 0.998

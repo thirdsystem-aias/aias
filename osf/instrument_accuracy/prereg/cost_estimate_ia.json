@@ -1,0 +1,43 @@
+{
+ "arms": {
+  "invented": {
+   "closed_names": 120,
+   "open_names": 72,
+   "calls": 576,
+   "central": 25.5217,
+   "high": 31.6863
+  },
+  "obscure": {
+   "closed_names": 48,
+   "open_names": 12,
+   "calls": 180,
+   "central": 4.3432,
+   "high": 5.4572
+  },
+  "registry": {
+   "closed_names": 88,
+   "open_names": 24,
+   "calls": 336,
+   "central": 8.6609,
+   "high": 10.8641
+  }
+ },
+ "part_a_calls": {
+  "central": 38.5258,
+  "high": 48.0077
+ },
+ "judge": {
+  "answers": 324,
+  "central": 0.9385,
+  "high": 1.4077
+ },
+ "model_coder_optional": {
+  "answers": 120,
+  "central": 1.08,
+  "high": 2.16
+ },
+ "total": {
+  "central": 40.54,
+  "high": 51.58
+ }
+}
