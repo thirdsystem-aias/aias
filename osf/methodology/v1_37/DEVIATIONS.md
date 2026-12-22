@@ -18,3 +18,7 @@ No new brand selection. The 112 product units and the 159 service units are thos
 - The review proposed its own list of short forms, drawn up after looking at these answers. It isn't used.
 - v1.36 had no tag and no result on 2026-12-22 when this was written.
 - No pair of brands was formed on a real answer by the drafter or the reviewer.
+
+## Entry 2: v1.36 ran before this lock (December 22, 2026)
+
+The name-matching check v1.36 was run once on December 22, 2026, before this registration was locked. It read the answers of the fourth and fifth waves of the five consumer categories, counted listed name forms and gave misses by category (cosmetics 7.5 percent, all 2.2 percent). It computed nothing on which brands are named together. No outcome of this study had been computed. The registration was not changed because of it.
