@@ -1,0 +1,263 @@
+{
+ "size": {
+  "synthetic": true,
+  "world": "size",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 1.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.8247464794655215,
+  "H2": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H2_rel": 0.008999397969706315,
+  "H2_rel_same_questions": 0.2152040364522328,
+  "brands_in_H2": 95.0,
+  "H3": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 0.9976261282424408
+ },
+ "models": {
+  "synthetic": true,
+  "world": "models",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 1.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.9070224567248248,
+  "H2": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H2_rel": -0.002434734685822936,
+  "H2_rel_same_questions": 0.16782537250493437,
+  "brands_in_H2": 119.0,
+  "H3": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 0.9968075211212772
+ },
+ "lists": {
+  "synthetic": true,
+  "world": "lists",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 0.92,
+   "MARGINAL": 0.08,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.7587865103229928,
+  "H2": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H2_rel": 0.018238126893770877,
+  "H2_rel_same_questions": 0.21823145781824715,
+  "brands_in_H2": 119.5,
+  "H3": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 1.0006718768090583
+ },
+ "shelf": {
+  "synthetic": true,
+  "world": "shelf",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 1.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.8844524625581158,
+  "H2": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H2_rel": 0.014170118745871303,
+  "H2_rel_same_questions": 0.40615775229981754,
+  "brands_in_H2": 148.0,
+  "H3": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 1.000988674456916
+ },
+ "missed": {
+  "synthetic": true,
+  "world": "missed",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 1.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.8201269508652378,
+  "H2": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.02,
+   "FALSIFIED": 0.975,
+   "UNDETERMINED": 0.005
+  },
+  "H2_rel": 0.023360422794569454,
+  "H2_rel_same_questions": 0.19419298632409857,
+  "brands_in_H2": 92.0,
+  "H3": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 1.0012940875689185
+ },
+ "question": {
+  "synthetic": true,
+  "world": "question",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 0.14,
+   "MARGINAL": 0.86,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.6467524811216632,
+  "H2": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H2_rel": 0.00814446680657974,
+  "H2_rel_same_questions": 0.6541014546819599,
+  "brands_in_H2": 128.0,
+  "H3": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 1.0,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 0.9996660810189244
+ },
+ "clubs_weak": {
+  "synthetic": true,
+  "world": "clubs_weak",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 0.925,
+   "MARGINAL": 0.075,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.775403572686487,
+  "H2": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.015,
+   "FALSIFIED": 0.985,
+   "UNDETERMINED": 0.0
+  },
+  "H2_rel": 0.137289318119999,
+  "H2_rel_same_questions": 0.3980980852939775,
+  "brands_in_H2": 104.0,
+  "H3": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.78,
+   "FALSIFIED": 0.22,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 1.2406852676061089
+ },
+ "clubs_medium": {
+  "synthetic": true,
+  "world": "clubs_medium",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 0.04,
+   "MARGINAL": 0.95,
+   "FALSIFIED": 0.01,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.5927700494737206,
+  "H2": {
+   "CONFIRMED": 0.225,
+   "MARGINAL": 0.735,
+   "FALSIFIED": 0.04,
+   "UNDETERMINED": 0.0
+  },
+  "H2_rel": 0.4383009039042951,
+  "H2_rel_same_questions": 0.7085592399332062,
+  "brands_in_H2": 126.0,
+  "H3": {
+   "CONFIRMED": 0.995,
+   "MARGINAL": 0.005,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 1.730010674856607
+ },
+ "clubs_strong": {
+  "synthetic": true,
+  "world": "clubs_strong",
+  "worlds": 200,
+  "permutations": 199,
+  "H1": {
+   "CONFIRMED": 0.0,
+   "MARGINAL": 0.625,
+   "FALSIFIED": 0.375,
+   "UNDETERMINED": 0.0
+  },
+  "H1_median_r2": 0.41788032632276945,
+  "H2": {
+   "CONFIRMED": 0.9,
+   "MARGINAL": 0.1,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H2_rel": 0.607135718597243,
+  "H2_rel_same_questions": 0.8450944598868194,
+  "brands_in_H2": 150.0,
+  "H3": {
+   "CONFIRMED": 1.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 0.0,
+   "UNDETERMINED": 0.0
+  },
+  "H3_ratio": 2.1350015383998753
+ }
+}
