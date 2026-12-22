@@ -24,3 +24,9 @@ Every change after the lock gets an entry with its date, whether it was made bef
 ## Contingencies declared before any call
 
 Using one of these is logged here before its effect: a series model retired or served by another model (§3.5); an invented name found to be in use after collection (§5.3); a pause at $40 (§3.6).
+
+## Collection notes (December 22, 2026, before scoring)
+
+- The collection ended "done" with 1,402 of 1,404 answers. Two calls to Gemini 4 Carbon failed with connection timeouts and were not asked again. That model is reported apart and does not enter the test.
+- Spend was $4.37, above the high estimate of $2.95, because Gemini 4 Carbon cost $2.37. The pause at $40 and the stop at $60 were not reached.
+- The recheck draw returned no names, so no name was searched again and the recheck file holds its header only.
