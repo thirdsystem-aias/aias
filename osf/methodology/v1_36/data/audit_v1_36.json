@@ -1,0 +1,341 @@
+{
+ "corrected": {
+  "by_category": {
+   "all": {
+    "machine_named": 6191,
+    "class_1": 8,
+    "class_2": 133,
+    "class_3": 57,
+    "class_4": 5,
+    "doubtful_finds_class_6": 25,
+    "missed_share": 0.0222678458622868,
+    "missed_share_upper": 0.03174851423209259
+   },
+   "v19": {
+    "machine_named": 1162,
+    "class_1": 0,
+    "class_2": 7,
+    "class_3": 0,
+    "class_4": 0,
+    "doubtful_finds_class_6": 17,
+    "missed_share": 0.005988023952095809,
+    "missed_share_upper": 0.005988023952095809
+   },
+   "v20": {
+    "machine_named": 1285,
+    "class_1": 0,
+    "class_2": 1,
+    "class_3": 0,
+    "class_4": 3,
+    "doubtful_finds_class_6": 8,
+    "missed_share": 0.0007776049766718507,
+    "missed_share_upper": 0.0031031807602792862
+   },
+   "v21": {
+    "machine_named": 1492,
+    "class_1": 2,
+    "class_2": 119,
+    "class_3": 50,
+    "class_4": 1,
+    "doubtful_finds_class_6": 0,
+    "missed_share": 0.0750154990700558,
+    "missed_share_upper": 0.10336538461538461
+   },
+   "v22": {
+    "machine_named": 1361,
+    "class_1": 0,
+    "class_2": 1,
+    "class_3": 0,
+    "class_4": 1,
+    "doubtful_finds_class_6": 0,
+    "missed_share": 0.0007342143906020558,
+    "missed_share_upper": 0.001467351430667645
+   },
+   "v23": {
+    "machine_named": 891,
+    "class_1": 6,
+    "class_2": 5,
+    "class_3": 7,
+    "class_4": 0,
+    "doubtful_finds_class_6": 0,
+    "missed_share": 0.012195121951219513,
+    "missed_share_upper": 0.019801980198019802
+   }
+  },
+  "rule": "MET: upper share at most 0.05 overall and in every category; NOT MET: lower share above it anywhere; else BETWEEN",
+  "result": "NOT MET",
+  "figures_published": {
+   "below_floor_t4": 48,
+   "below_floor_t4_on_market": 42,
+   "still_below_t5": 46,
+   "newly_below_t5": 3,
+   "of_those_recognized_by_all_three": 45,
+   "rho_t4_t5": 0.9679599036424819,
+   "rho_t3_t4": 0.8273557953122223
+  },
+  "figures_with_misses_added": {
+   "below_floor_t4": 47,
+   "below_floor_t4_on_market": 41,
+   "still_below_t5": 46,
+   "newly_below_t5": 3,
+   "of_those_recognized_by_all_three": 44,
+   "rho_t4_t5": 0.9648246497195031,
+   "rho_t3_t4": 0.8153689748681979
+  },
+  "figures_upper": {
+   "below_floor_t4": 47,
+   "below_floor_t4_on_market": 41,
+   "still_below_t5": 46,
+   "newly_below_t5": 3,
+   "of_those_recognized_by_all_three": 44,
+   "rho_t4_t5": 0.9651354413430838,
+   "rho_t3_t4": 0.8124107105556674
+  },
+  "third_wave_misses": 9,
+  "brands_that_move": [
+   {
+    "wave": "t4",
+    "category": "cosmetics",
+    "brand": "Giorgio Armani Beauty",
+    "before": 0.24074074074074073,
+    "after": 0.3888888888888889
+   },
+   {
+    "wave": "t4",
+    "category": "cosmetics",
+    "brand": "NYX Professional Makeup",
+    "before": 0.46296296296296297,
+    "after": 0.6481481481481481
+   },
+   {
+    "wave": "t4",
+    "category": "cosmetics",
+    "brand": "e.l.f. Cosmetics",
+    "before": 0.6481481481481481,
+    "after": 0.8333333333333334
+   },
+   {
+    "wave": "t5",
+    "category": "headphones",
+    "brand": "ZMF Headphones",
+    "before": 0.037037037037037035,
+    "after": 0.1111111111111111
+   },
+   {
+    "wave": "t5",
+    "category": "cosmetics",
+    "brand": "Giorgio Armani Beauty",
+    "before": 0.16666666666666666,
+    "after": 0.3888888888888889
+   },
+   {
+    "wave": "t5",
+    "category": "cosmetics",
+    "brand": "NYX Professional Makeup",
+    "before": 0.5555555555555556,
+    "after": 0.6666666666666666
+   },
+   {
+    "wave": "t5",
+    "category": "cosmetics",
+    "brand": "e.l.f. Cosmetics",
+    "before": 0.6481481481481481,
+    "after": 0.8148148148148148
+   },
+   {
+    "wave": "t5",
+    "category": "premium spirits",
+    "brand": "Bacardi",
+    "before": 0.05555555555555555,
+    "after": 0.1111111111111111
+   }
+  ],
+  "no_longer_below_floor_t4": [
+   "Mezcal Vago"
+  ]
+ },
+ "original": {
+  "by_category": {
+   "all": {
+    "machine_named": 6089,
+    "class_1": 110,
+    "class_2": 133,
+    "class_3": 57,
+    "class_4": 5,
+    "doubtful_finds_class_6": 25,
+    "missed_share": 0.03837650031585597,
+    "missed_share_upper": 0.04770096965905536
+   },
+   "v19": {
+    "machine_named": 1162,
+    "class_1": 0,
+    "class_2": 7,
+    "class_3": 0,
+    "class_4": 0,
+    "doubtful_finds_class_6": 17,
+    "missed_share": 0.005988023952095809,
+    "missed_share_upper": 0.005988023952095809
+   },
+   "v20": {
+    "machine_named": 1208,
+    "class_1": 77,
+    "class_2": 1,
+    "class_3": 0,
+    "class_4": 3,
+    "doubtful_finds_class_6": 8,
+    "missed_share": 0.060653188180404355,
+    "missed_share_upper": 0.06283941039565555
+   },
+   "v21": {
+    "machine_named": 1467,
+    "class_1": 27,
+    "class_2": 119,
+    "class_3": 50,
+    "class_4": 1,
+    "doubtful_finds_class_6": 0,
+    "missed_share": 0.09051456912585244,
+    "missed_share_upper": 0.11838942307692307
+   },
+   "v22": {
+    "machine_named": 1361,
+    "class_1": 0,
+    "class_2": 1,
+    "class_3": 0,
+    "class_4": 1,
+    "doubtful_finds_class_6": 0,
+    "missed_share": 0.0007342143906020558,
+    "missed_share_upper": 0.001467351430667645
+   },
+   "v23": {
+    "machine_named": 891,
+    "class_1": 6,
+    "class_2": 5,
+    "class_3": 7,
+    "class_4": 0,
+    "doubtful_finds_class_6": 0,
+    "missed_share": 0.012195121951219513,
+    "missed_share_upper": 0.019801980198019802
+   }
+  },
+  "rule": "MET: upper share at most 0.05 overall and in every category; NOT MET: lower share above it anywhere; else BETWEEN",
+  "result": "none: the rule applies to the corrected coding only",
+  "figures_published": {
+   "below_floor_t4": 49,
+   "below_floor_t4_on_market": 43,
+   "still_below_t5": 47,
+   "newly_below_t5": 3,
+   "of_those_recognized_by_all_three": 46,
+   "rho_t4_t5": 0.9678552638523944,
+   "rho_t3_t4": 0.8284919892883064
+  },
+  "figures_with_misses_added": {
+   "below_floor_t4": 47,
+   "below_floor_t4_on_market": 41,
+   "still_below_t5": 46,
+   "newly_below_t5": 3,
+   "of_those_recognized_by_all_three": 44,
+   "rho_t4_t5": 0.9648246497195031,
+   "rho_t3_t4": 0.8153689748681979
+  },
+  "figures_upper": {
+   "below_floor_t4": 47,
+   "below_floor_t4_on_market": 41,
+   "still_below_t5": 46,
+   "newly_below_t5": 3,
+   "of_those_recognized_by_all_three": 44,
+   "rho_t4_t5": 0.9651354413430838,
+   "rho_t3_t4": 0.8124107105556674
+  },
+  "third_wave_misses": 9,
+  "brands_that_move": [
+   {
+    "wave": "t4",
+    "category": "skincare",
+    "brand": "Paula's Choice",
+    "before": 0.3148148148148148,
+    "after": 0.7592592592592593
+   },
+   {
+    "wave": "t4",
+    "category": "cosmetics",
+    "brand": "Giorgio Armani Beauty",
+    "before": 0.24074074074074073,
+    "after": 0.3888888888888889
+   },
+   {
+    "wave": "t4",
+    "category": "cosmetics",
+    "brand": "L'Oréal Paris",
+    "before": 0.09259259259259259,
+    "after": 0.2037037037037037
+   },
+   {
+    "wave": "t4",
+    "category": "cosmetics",
+    "brand": "NYX Professional Makeup",
+    "before": 0.46296296296296297,
+    "after": 0.6481481481481481
+   },
+   {
+    "wave": "t4",
+    "category": "cosmetics",
+    "brand": "e.l.f. Cosmetics",
+    "before": 0.6481481481481481,
+    "after": 0.8333333333333334
+   },
+   {
+    "wave": "t5",
+    "category": "headphones",
+    "brand": "ZMF Headphones",
+    "before": 0.037037037037037035,
+    "after": 0.1111111111111111
+   },
+   {
+    "wave": "t5",
+    "category": "skincare",
+    "brand": "Paula's Choice",
+    "before": 0.3148148148148148,
+    "after": 0.7407407407407407
+   },
+   {
+    "wave": "t5",
+    "category": "cosmetics",
+    "brand": "Giorgio Armani Beauty",
+    "before": 0.16666666666666666,
+    "after": 0.3888888888888889
+   },
+   {
+    "wave": "t5",
+    "category": "cosmetics",
+    "brand": "L'Oréal Paris",
+    "before": 0.14814814814814814,
+    "after": 0.3148148148148148
+   },
+   {
+    "wave": "t5",
+    "category": "cosmetics",
+    "brand": "NYX Professional Makeup",
+    "before": 0.5555555555555556,
+    "after": 0.6666666666666666
+   },
+   {
+    "wave": "t5",
+    "category": "cosmetics",
+    "brand": "e.l.f. Cosmetics",
+    "before": 0.6481481481481481,
+    "after": 0.8148148148148148
+   },
+   {
+    "wave": "t5",
+    "category": "premium spirits",
+    "brand": "Bacardi",
+    "before": 0.05555555555555555,
+    "after": 0.1111111111111111
+   }
+  ],
+  "no_longer_below_floor_t4": [
+   "L'Oréal Paris",
+   "Mezcal Vago"
+  ]
+ }
+}
