@@ -1,0 +1,47 @@
+category,unit_id,brand,size_rank,size_measure,estimate,scored_before,agency_tie,aliases,match_rule,source_url,note
+CAR,CAR01,Toyota,1,"US vehicle sales in units, 2025",0,1,0,Toyota,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR02,Ford,2,"US vehicle sales in units, 2025",0,1,0,Ford,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR03,Chevrolet,3,"US vehicle sales in units, 2025",0,1,1,Chevrolet|Chevy,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR04,Honda,4,"US vehicle sales in units, 2025",0,1,0,Honda,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR05,Hyundai,5,"US vehicle sales in units, 2025",0,1,0,Hyundai,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR06,Nissan,6,"US vehicle sales in units, 2025",0,1,0,Nissan,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR07,Kia,7,"US vehicle sales in units, 2025",0,0,0,Kia,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR08,GMC,8,"US vehicle sales in units, 2025",0,0,0,GMC,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR09,Subaru,9,"US vehicle sales in units, 2025",0,0,0,Subaru,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR10,Jeep,10,"US vehicle sales in units, 2025",0,0,0,Jeep,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR11,Tesla,11,"US vehicle sales in units, 2025",1,1,0,Tesla,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR12,Ram,12,"US vehicle sales in units, 2025",0,0,0,Ram|RAM,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,Common word; case-sensitive.
+CAR,CAR13,Mazda,13,"US vehicle sales in units, 2025",0,0,0,Mazda,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR14,BMW,14,"US vehicle sales in units, 2025",0,1,1,BMW,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR15,Lexus,15,"US vehicle sales in units, 2025",0,0,0,Lexus,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR16,Mercedes-Benz,16,"US vehicle sales in units, 2025",0,1,0,Mercedes-Benz|Mercedes,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,"Source reports retail sales only, vans apart."
+CAR,CAR17,Volkswagen,17,"US vehicle sales in units, 2025",0,1,0,Volkswagen|VW,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR18,Buick,18,"US vehicle sales in units, 2025",0,0,0,Buick,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR19,Cadillac,19,"US vehicle sales in units, 2025",0,1,0,Cadillac,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR20,Audi,20,"US vehicle sales in units, 2025",0,0,0,Audi,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR21,Acura,21,"US vehicle sales in units, 2025",0,0,0,Acura,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR22,Chrysler,22,"US vehicle sales in units, 2025",0,0,0,Chrysler,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR23,Volvo,23,"US vehicle sales in units, 2025",0,0,0,Volvo,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR24,Lincoln,24,"US vehicle sales in units, 2025",0,0,0,Lincoln,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR25,Land Rover,25,"US vehicle sales in units, 2025",1,0,0,Land Rover|Range Rover,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,Range Rover vehicles are counted in the source's Land Rover row.
+CAR,CAR26,Dodge,26,"US vehicle sales in units, 2025",0,0,0,Dodge,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,Common word; case-sensitive.
+CAR,CAR27,Mitsubishi,27,"US vehicle sales in units, 2025",0,0,0,Mitsubishi,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR28,Genesis,28,"US vehicle sales in units, 2025",0,0,0,Genesis,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,Common word; case-sensitive.
+CAR,CAR29,Porsche,29,"US vehicle sales in units, 2025",0,1,0,Porsche,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR30,Infiniti,30,"US vehicle sales in units, 2025",0,0,0,Infiniti,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR31,Rivian,31,"US vehicle sales in units, 2025",1,1,0,Rivian,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR32,Mini,32,"US vehicle sales in units, 2025",0,0,1,Mini|MINI,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,Common word; case-sensitive.
+CAR,CAR33,Lucid,33,"US vehicle sales in units, 2025",1,1,0,Lucid,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,Common word; case-sensitive.
+CAR,CAR34,Jaguar,34,"US vehicle sales in units, 2025",1,1,0,Jaguar,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR35,Polestar,35,"US vehicle sales in units, 2025",1,1,0,Polestar,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR36,Alfa Romeo,36,"US vehicle sales in units, 2025",0,0,0,Alfa Romeo,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR37,Maserati,37,"US vehicle sales in units, 2025",1,0,0,Maserati,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR38,Ferrari,38,"US vehicle sales in units, 2025",1,0,0,Ferrari,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR39,Bentley,39,"US vehicle sales in units, 2025",1,1,1,Bentley,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR40,Lamborghini,40,"US vehicle sales in units, 2025",1,0,0,Lamborghini,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR41,VinFast,41,"US vehicle sales in units, 2025",1,0,0,VinFast,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR42,Aston Martin,42,"US vehicle sales in units, 2025",1,0,0,Aston Martin,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR43,Rolls-Royce,43,"US vehicle sales in units, 2025",1,1,0,Rolls-Royce|Rolls Royce,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
+CAR,CAR44,Lotus,44,"US vehicle sales in units, 2025",1,0,0,Lotus,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,Common word; case-sensitive.
+CAR,CAR45,Fiat,45,"US vehicle sales in units, 2025",0,0,0,Fiat|FIAT,cs,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,Common word; case-sensitive.
+CAR,CAR46,McLaren,46,"US vehicle sales in units, 2025",1,0,0,McLaren,ci,https://www.tvb.org/wp-content/uploads/2026/04/AutomotiveNews_AutoSales_FY25.pdf,
