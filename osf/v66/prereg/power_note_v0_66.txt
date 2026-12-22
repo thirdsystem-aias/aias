@@ -1,0 +1,20 @@
+n=280 invented names; CONFIRMED at 0 to 18; FALSIFIED at 39 or more; upper end at 0: 0.0131, at 18: 0.0997
+  true rate 0.01: one model CONFIRMED 1.000, FALSIFIED 0.000; both series models CONFIRMED 1.000, either FALSIFIED 0.000
+  true rate 0.02: one model CONFIRMED 1.000, FALSIFIED 0.000; both series models CONFIRMED 1.000, either FALSIFIED 0.000
+  true rate 0.03: one model CONFIRMED 0.999, FALSIFIED 0.000; both series models CONFIRMED 0.998, either FALSIFIED 0.000
+  true rate 0.04: one model CONFIRMED 0.981, FALSIFIED 0.000; both series models CONFIRMED 0.963, either FALSIFIED 0.000
+  true rate 0.05: one model CONFIRMED 0.888, FALSIFIED 0.000; both series models CONFIRMED 0.789, either FALSIFIED 0.000
+  true rate 0.06: one model CONFIRMED 0.676, FALSIFIED 0.000; both series models CONFIRMED 0.458, either FALSIFIED 0.000
+  true rate 0.08: one model CONFIRMED 0.197, FALSIFIED 0.001; both series models CONFIRMED 0.039, either FALSIFIED 0.001
+  true rate 0.10: one model CONFIRMED 0.024, FALSIFIED 0.022; both series models CONFIRMED 0.001, either FALSIFIED 0.043
+  true rate 0.12: one model CONFIRMED 0.001, FALSIFIED 0.182; both series models CONFIRMED 0.000, either FALSIFIED 0.332
+  true rate 0.15: one model CONFIRMED 0.000, FALSIFIED 0.717; both series models CONFIRMED 0.000, either FALSIFIED 0.920
+  true rate 0.20: one model CONFIRMED 0.000, FALSIFIED 0.997; both series models CONFIRMED 0.000, either FALSIFIED 1.000
+  true rate 0.30: one model CONFIRMED 0.000, FALSIFIED 1.000; both series models CONFIRMED 0.000, either FALSIFIED 1.000
+half the names at each rate:
+  coined 0.00, plausible 0.05: one model CONFIRMED 1.000
+  coined 0.00, plausible 0.10: one model CONFIRMED 0.894
+  coined 0.00, plausible 0.15: one model CONFIRMED 0.283
+  coined 0.02, plausible 0.20: one model CONFIRMED 0.005
+one kind alone (descriptive), n=140: interval at 0: 0 to 0.0260; at 6: 0.0159 to 0.0909
+obscure brands per model, n=100 (descriptive): interval at 50: 0.398 to 0.602

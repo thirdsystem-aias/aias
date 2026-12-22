@@ -1,0 +1,19 @@
+sampling params in call_anthropic_current / anthropic_params: none (temperature/top_p/top_k not sent)
+block                   claude-fable-5-2       gpt-6-astra   gemini-4-carbon  total
+1. Phase AY S0 run 1                    468               468               468   1404
+
+probe file: probes_v0_66.jsonl
+TOTAL calls: 1404 (expected 1404) -> OK
+probes by arm: {('invented', 'coined'): 140, ('invented', 'plausible'): 140, ('obscure', 'na'): 100, ('registry', 'na'): 88}
+by model: {'claude-fable-5-2': 468, 'gpt-6-astra': 468, 'gemini-4-carbon': 468}  modes: {'claude-fable-5-2': 'batch', 'gpt-6-astra': 'standard', 'gemini-4-carbon': 'standard'}
+by condition: {'S0': 1404}  by phase: {'AY': 1404}
+
+worst-case reservation per request (USD; input/output/searches at the practical bounds of budget_v0_45.WORST):
+  claude-fable-5-2  batch    S0 0.336  S1 1.028
+  gpt-6-astra       standard S0 0.839  S1 2.419
+  gemini-4-carbon   standard S0 0.336  S1 1.068
+budget: pause at $40, hard stop at $60; judge reserve $0.00; no projection rule
+cost estimate (cost_estimate_v0_66.json, all model costs): central $1.50, high $2.95
+window: first call not before 2026-12-22T12:00:00+00:00; no new request after the earlier of 72 h from the first call and 2027-01-05T05:59:59+00:00
+availability record required before --collect: osf/v66/data/v66_availability.json
+nothing sent.

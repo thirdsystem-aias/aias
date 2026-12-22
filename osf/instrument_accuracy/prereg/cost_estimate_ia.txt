@@ -1,8 +1,0 @@
-claude-fable-5-2  per call $0.00193 / $0.00417 / $0.02417 (central / high / stress; n=88)
-gemini-4-carbon   per call $0.00055 / $0.00066 / $0.02066 (central / high / stress; n=88)
-gpt-6-astra       per call $0.00072 / $0.00146 / $0.05146 (central / high / stress; n=88)
-invented  240 names,  720 calls: $0.77 / $1.51
-obscure   100 names,  300 calls: $0.32 / $0.63
-registry   88 names,  264 calls: $0.28 / $0.55
-TOTAL 428 names, 1284 calls: central $1.37, high $2.69, stress $41.21
-pause $40, hard stop $60; the most the guard holds at once is $35.92, so nothing is held back while spend is under $24.08
