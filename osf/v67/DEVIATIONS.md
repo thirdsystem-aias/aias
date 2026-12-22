@@ -54,3 +54,13 @@ As the record rules for earlier studies. Supply ties are disclosed and do not re
 ## Entry 1: allowance on the lock day (December 22, 2026)
 
 Read with the free account call before the lock: 1,000 searches left on the author's plan. Three main pulls fit (234 needed) and are used. No change to the registration. Before the lock, the control session applied the reviewer's three last fixes and marked two more agency ties (Starbucks, Burger King), so the test without tied units leaves out 11; no second reviewer read those last edits.
+
+## Entry 2: search topics settled again from the saved replies (December 22, 2026, before any search volume was requested)
+
+**What went wrong.** The locked look-up step reads a topic's identifier from the field `mid`. The live replies carry it in the field `q` (for example `/m/0h5xl4x` for Kia). No topic could therefore be chosen: of the 78 new look-ups, 60 fell back to the plain name and 18 ambiguous names were left without a term. The tests had passed because their simulated replies had the field `mid`.
+
+**What was done.** `postlock/resettle_terms.py` copies the identifier into the expected field and calls the locked selection functions unchanged, in the locked order of names, on the saved replies. No request was sent. The first file is kept as `data/terms_as_run.json`. Result: 89 topics (18 of them from the archived list), 5 plain names (GMC, Jeep, Mazda, Acura, Bojangles) and 2 names without a term (Lincoln, Mini).
+
+**Topics removed by the registered rule** (title or type names a single model, another product, a place or a person): Church's Chicken (the topic is a fashion brand), Wingstop and Krispy Krunchy Chicken (each topic is a single restaurant). They have no term and leave the search tests. With Lincoln and Mini, five units have no search series.
+
+**What had been seen.** Titles and types of topics only. No search volume had been requested, and no statistic of this study had been computed. The registration, its rules, the scorer and the locked scripts are unchanged.
