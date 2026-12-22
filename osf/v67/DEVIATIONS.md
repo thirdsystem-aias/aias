@@ -50,3 +50,7 @@ Cars: Mazda, Acura, Land Rover, Mitsubishi, Infiniti, VinFast, Lotus. Chains: th
 ### Handling
 
 As the record rules for earlier studies. Supply ties are disclosed and do not restrict the registry, since no Samsung company sells cars or fast food. Agency ties are disclosed, and question 2 is also reported without the 11 units that have one: Chevrolet, BMW, Bentley, Mini, Little Caesars, KFC, Popeyes, Pizza Hut, Domino's, Starbucks and Burger King. Scoring is automatic, and no brand is contacted.
+
+## Entry 1: allowance on the lock day (December 22, 2026)
+
+Read with the free account call before the lock: 1,000 searches left on the author's plan. Three main pulls fit (234 needed) and are used. No change to the registration. Before the lock, the control session applied the reviewer's three last fixes and marked two more agency ties (Starbucks, Burger King), so the test without tied units leaves out 11; no second reviewer read those last edits.
