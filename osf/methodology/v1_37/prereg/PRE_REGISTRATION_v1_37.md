@@ -113,7 +113,7 @@ Between the bars the result is MARGINAL. Point estimates decide, unrounded.
 | Falsified | Falsified, made by the question | The question sets the rivals | Don't read AI rivals from one set of questions |
 | Falsified | Falsified, no repeatable clubs | Neither account works | No claim about rivals from these data |
 
-The last row is unlikely to occur. It is kept for completeness. A MARGINAL or UNDETERMINED result on either test leaves the two to be reported apart, with no joint claim.
+The last row is unlikely to occur. It is kept for completeness. A MARGINAL or UNDETERMINED result on either test leaves the two to be reported apart, with no joint claim. A falsified H2, under either label, rules out strong clubs only: weak ones read falsified in 98% of made-up worlds. MARGINAL is what medium clubs mostly give, so it is never read as "no clubs". Every report says both.
 
 **Expectation, stated so it can be wrong.** H1 between the bars or below, H2 below 0.50 with the label "made by the question", and H3 confirmed.
 
