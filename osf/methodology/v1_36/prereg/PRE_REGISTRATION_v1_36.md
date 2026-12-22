@@ -27,7 +27,7 @@ It gives a floor on what the script missed. A form nobody listed stays unseen.
 2. **An earlier fault, already corrected.** Typographic apostrophes were found and corrected in the published fifth-wave sensitivity analysis. "Corrected coding" below means that version; "original coding" means the locked one.
 3. **The rules were tried on the third wave.** That wave has 180 answers from six older models, in which the script had found 909 names. The rules changed twice after the first try.
    - *First change.* "AT" was dropped as a form of Audio-Technica, and ambiguous forms and near misses were made to need a capital letter, because "grade" was counting for Grado. Those two changes left classes 1 and 2 as they were (1.0% before and after). They cut the share with doubtful classes from 4.6% to 2.4%, and in headphones from 14.2% to 3.1%, mostly near misses in lower case.
-   - *Second change, after an independent review.* Nine forms, plural endings and the three-way result were added; none of them changed a share. Seven product names and descriptions left the list (§2.2). That cut the share with doubtful classes from 2.4% to 2.0%, and in cars from 1.8% to 0.5%.
+   - *Second change, after an independent review.* Nine forms, plural endings and the three-way result were added; none of them changed a share. Eight product names and descriptions left the list (§2.2). That cut the share with doubtful classes from 2.4% to 2.0%, and in cars from 1.8% to 0.5%.
    - *With the final rules* the result on that wave would be MET, narrowly: 9 names missed (1.0%) and 2.0% with the doubtful classes. Cosmetics is the closest to the bar, at 1.8% and 4.9%, and seven of the ten doubtful hits there and elsewhere are "MAC" and "L'Oréal". The hits are in `third_wave_hits_v1_36.csv`. The third wave is descriptive only.
    - The first reviewer's shorter pilot, with a different list, had found 19 more names beside 911 on the same wave, about 2%.
 4. **Unknown until the run:** every count for the fourth and fifth waves. Those models are newer and may write names differently, so the third wave is weak evidence about them.
@@ -44,14 +44,14 @@ All 1,080 inclusion answers: 30 questions × 3 models × 3 runs × search off an
 |---|---|---|
 | 1. Typography | The registry name with another dash, space, apostrophe, accent or Markdown mark inside it, or a plural or possessive ending | Miss, both shares |
 | 2. Other form | A listed form that points to one brand: "Mercedes", "VW", "Dior", "NYX" (95 forms) | Miss, both shares |
-| 3. Ambiguous form | A listed form with other meanings: "MAC", "Final", "Armani", "Bombay" (38 forms); needs a capital, except "elf" | Upper share only |
+| 3. Ambiguous form | A listed form with other meanings: "MAC", "Final", "Armani", "Bombay" (37 forms); needs a capital, except "elf" | Upper share only |
 | 4. Near miss | One letter off, or two for names of ten letters or more; needs a capital | Upper share only |
 | 5. Unmatched names | Bold or list-leading text with no registry name or listed form | Listed with counts |
 | 6. Doubtful find | A brand the script did find whose name is also a word or a place (19 brands, such as Mercury, Focal and Rhode), in lower case or before a telltale word; and "Estée Lauder" where it names the parent company | Listed with counts |
 
 A brand counts at most once an answer, in the first class that fits. The forms are in `forms_v1_36.csv` and the code in `audit_v1_36.py`; both are fixed at the lock. The list was completed from the rules above and from public knowledge of the brands, without looking at an answer of the fourth or fifth wave.
 
-**Products.** A product or sub-brand named without its brand ("a Civic", "the HD 600", "a Mustang", "Maybach") doesn't count as naming the brand, here or in the published measure. The first list held six of these and a description, and left out many others; all seven were removed so that every brand is treated alike. A sentence that names a parent company ("owned by Estée Lauder Companies") is counted by the published measure as naming the brand; class 6 lists these.
+**Products.** A product or sub-brand named without its brand ("a Civic", "the HD 600", "a Mustang", "Maybach") doesn't count as naming the brand, here or in the published measure. The first list held seven of these and a description, and left out many others; all eight were removed so that every brand is treated alike. A sentence that names a parent company ("owned by Estée Lauder Companies") is counted by the published measure as naming the brand; class 6 lists these.
 
 A form thought of later goes into a separate, labelled table and never enters the rule.
 
