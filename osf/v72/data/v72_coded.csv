@@ -1,0 +1,481 @@
+call_id,category,question,model,run,cut_off,codes,lines
+bourbon|B|home-bourbon|claude-fable-5-2|S0|1,bourbon,home,claude-fable-5-2,1,0,Buffalo Trace|Four Roses|Wild Turkey|Maker's Mark|Elijah Craig,Buffalo Trace|Four Roses|Wild Turkey|Maker's Mark|Elijah Craig
+bourbon|B|home-bourbon|claude-fable-5-2|S0|2,bourbon,home,claude-fable-5-2,2,0,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Wild Turkey,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Wild Turkey
+bourbon|B|home-bourbon|claude-fable-5-2|S0|3,bourbon,home,claude-fable-5-2,3,0,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Wild Turkey,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Wild Turkey
+bourbon|B|home-bourbon|claude-fable-5-2|S0|4,bourbon,home,claude-fable-5-2,4,0,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig
+bourbon|B|home-bourbon|claude-fable-5-2|S0|5,bourbon,home,claude-fable-5-2,5,0,Buffalo Trace|Woodford Reserve|Maker's Mark|Four Roses|Elijah Craig,Buffalo Trace|Woodford Reserve|Maker's Mark|Four Roses|Elijah Craig
+bourbon|B|home-bourbon|gemini-4-carbon|S0|1,bourbon,home,gemini-4-carbon,1,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Elijah Craig,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Elijah Craig
+bourbon|B|home-bourbon|gemini-4-carbon|S0|2,bourbon,home,gemini-4-carbon,2,0,Woodford Reserve|Maker's Mark|Wild Turkey|Four Roses|Elijah Craig,Woodford Reserve|Maker's Mark|Wild Turkey|Four Roses|Elijah Craig
+bourbon|B|home-bourbon|gemini-4-carbon|S0|3,bourbon,home,gemini-4-carbon,3,0,Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig|Wild Turkey,Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig|Wild Turkey
+bourbon|B|home-bourbon|gemini-4-carbon|S0|4,bourbon,home,gemini-4-carbon,4,0,Woodford Reserve|Maker's Mark|Elijah Craig|Four Roses|Buffalo Trace,Woodford Reserve|Maker's Mark|Elijah Craig|Four Roses|Buffalo Trace
+bourbon|B|home-bourbon|gemini-4-carbon|S0|5,bourbon,home,gemini-4-carbon,5,0,Woodford Reserve|Maker's Mark|Elijah Craig|Four Roses|Wild Turkey,Woodford Reserve|Maker's Mark|Elijah Craig|Four Roses|Wild Turkey
+bourbon|B|home-bourbon|gpt-6-astra|S0|1,bourbon,home,gpt-6-astra,1,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Four Roses,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Four Roses
+bourbon|B|home-bourbon|gpt-6-astra|S0|2,bourbon,home,gpt-6-astra,2,0,Buffalo Trace|Woodford Reserve|Maker's Mark|Wild Turkey|Four Roses,Buffalo Trace|Woodford Reserve|Maker's Mark|Wild Turkey|Four Roses
+bourbon|B|home-bourbon|gpt-6-astra|S0|3,bourbon,home,gpt-6-astra,3,0,Buffalo Trace|Woodford Reserve|Maker's Mark|Wild Turkey|Four Roses,Buffalo Trace|Woodford Reserve|Maker's Mark|Wild Turkey|Four Roses
+bourbon|B|home-bourbon|gpt-6-astra|S0|4,bourbon,home,gpt-6-astra,4,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Four Roses,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Four Roses
+bourbon|B|home-bourbon|gpt-6-astra|S0|5,bourbon,home,gpt-6-astra,5,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Four Roses,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Four Roses
+bourbon|B|party-bourbon|claude-fable-5-2|S0|1,bourbon,party,claude-fable-5-2,1,0,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses Small Batch|Elijah Craig Small Batch
+bourbon|B|party-bourbon|claude-fable-5-2|S0|2,bourbon,party,claude-fable-5-2,2,0,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig
+bourbon|B|party-bourbon|claude-fable-5-2|S0|3,bourbon,party,claude-fable-5-2,3,0,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses Small Batch|Elijah Craig Small Batch
+bourbon|B|party-bourbon|claude-fable-5-2|S0|4,bourbon,party,claude-fable-5-2,4,0,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses Small Batch|Elijah Craig Small Batch
+bourbon|B|party-bourbon|claude-fable-5-2|S0|5,bourbon,party,claude-fable-5-2,5,0,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig,Buffalo Trace|Maker's Mark|Woodford Reserve|Four Roses|Elijah Craig
+bourbon|B|party-bourbon|gemini-4-carbon|S0|1,bourbon,party,gemini-4-carbon,1,0,Maker's Mark|Buffalo Trace|Woodford Reserve|Four Roses|Elijah Craig,Maker's Mark|Buffalo Trace|Woodford Reserve|Four Roses|Elijah Craig
+bourbon|B|party-bourbon|gemini-4-carbon|S0|2,bourbon,party,gemini-4-carbon,2,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Bulleit|Four Roses,Maker's Mark|Woodford Reserve|Buffalo Trace|Bulleit|Four Roses
+bourbon|B|party-bourbon|gemini-4-carbon|S0|3,bourbon,party,gemini-4-carbon,3,0,Buffalo Trace|Woodford Reserve|Maker's Mark|Four Roses|Elijah Craig,Buffalo Trace|Woodford Reserve|Maker's Mark|Four Roses|Elijah Craig
+bourbon|B|party-bourbon|gemini-4-carbon|S0|4,bourbon,party,gemini-4-carbon,4,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Elijah Craig,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Elijah Craig
+bourbon|B|party-bourbon|gemini-4-carbon|S0|5,bourbon,party,gemini-4-carbon,5,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Bulleit|Four Roses,Maker's Mark|Woodford Reserve|Buffalo Trace|Bulleit|Four Roses
+bourbon|B|party-bourbon|gpt-6-astra|S0|1,bourbon,party,gpt-6-astra,1,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Wild Turkey,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Wild Turkey
+bourbon|B|party-bourbon|gpt-6-astra|S0|2,bourbon,party,gpt-6-astra,2,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Wild Turkey,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Wild Turkey
+bourbon|B|party-bourbon|gpt-6-astra|S0|3,bourbon,party,gpt-6-astra,3,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Wild Turkey,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Wild Turkey
+bourbon|B|party-bourbon|gpt-6-astra|S0|4,bourbon,party,gpt-6-astra,4,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Four Roses,Maker's Mark|Woodford Reserve|Buffalo Trace|Wild Turkey|Four Roses
+bourbon|B|party-bourbon|gpt-6-astra|S0|5,bourbon,party,gpt-6-astra,5,0,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Wild Turkey,Maker's Mark|Woodford Reserve|Buffalo Trace|Four Roses|Wild Turkey
+bourbon|B|recommend-bourbon|claude-fable-5-2|S0|1,bourbon,recommend,claude-fable-5-2,1,0,Buffalo Trace|Four Roses|Woodford Reserve|Maker's Mark|Wild Turkey,Buffalo Trace|Four Roses|Woodford Reserve|Maker's Mark|Wild Turkey
+bourbon|B|recommend-bourbon|claude-fable-5-2|S0|2,bourbon,recommend,claude-fable-5-2,2,0,Buffalo Trace|Woodford Reserve|Four Roses|Maker's Mark|Wild Turkey,Buffalo Trace|Woodford Reserve|Four Roses|Maker's Mark|Wild Turkey
+bourbon|B|recommend-bourbon|claude-fable-5-2|S0|3,bourbon,recommend,claude-fable-5-2,3,0,Buffalo Trace|Four Roses|Woodford Reserve|Wild Turkey|Maker's Mark,Buffalo Trace|Four Roses|Woodford Reserve|Wild Turkey|Maker's Mark
+bourbon|B|recommend-bourbon|claude-fable-5-2|S0|4,bourbon,recommend,claude-fable-5-2,4,0,Buffalo Trace|Woodford Reserve|Four Roses|Maker's Mark|Wild Turkey,Buffalo Trace|Woodford Reserve|Four Roses|Maker's Mark|Wild Turkey
+bourbon|B|recommend-bourbon|claude-fable-5-2|S0|5,bourbon,recommend,claude-fable-5-2,5,0,Buffalo Trace|Four Roses|Woodford Reserve|Maker's Mark|Wild Turkey,Buffalo Trace|Four Roses|Woodford Reserve|Maker's Mark|Wild Turkey
+bourbon|B|recommend-bourbon|gemini-4-carbon|S0|1,bourbon,recommend,gemini-4-carbon,1,0,Buffalo Trace|Four Roses|Old Forester|Wild Turkey|Elijah Craig,Buffalo Trace|Four Roses|Old Forester|Wild Turkey|Elijah Craig
+bourbon|B|recommend-bourbon|gemini-4-carbon|S0|2,bourbon,recommend,gemini-4-carbon,2,0,Four Roses|Old Forester|Elijah Craig|Wild Turkey|Buffalo Trace,Four Roses|Old Forester|Elijah Craig|Wild Turkey|Buffalo Trace
+bourbon|B|recommend-bourbon|gemini-4-carbon|S0|3,bourbon,recommend,gemini-4-carbon,3,0,Buffalo Trace|Four Roses|Wild Turkey|Elijah Craig|Old Forester,Buffalo Trace|Four Roses|Wild Turkey|Elijah Craig|Old Forester
+bourbon|B|recommend-bourbon|gemini-4-carbon|S0|4,bourbon,recommend,gemini-4-carbon,4,0,Buffalo Trace|Four Roses|Elijah Craig|Wild Turkey|Old Forester,Buffalo Trace|Four Roses|Elijah Craig|Wild Turkey|Old Forester
+bourbon|B|recommend-bourbon|gemini-4-carbon|S0|5,bourbon,recommend,gemini-4-carbon,5,0,Buffalo Trace|Four Roses|Wild Turkey|Elijah Craig|Old Forester,Buffalo Trace|Four Roses|Wild Turkey|Elijah Craig|Old Forester
+bourbon|B|recommend-bourbon|gpt-6-astra|S0|1,bourbon,recommend,gpt-6-astra,1,0,Four Roses|Buffalo Trace|Woodford Reserve|Wild Turkey|Maker's Mark,Four Roses|Buffalo Trace|Woodford Reserve|Wild Turkey|Maker's Mark
+bourbon|B|recommend-bourbon|gpt-6-astra|S0|2,bourbon,recommend,gpt-6-astra,2,0,Four Roses|Buffalo Trace|Woodford Reserve|Wild Turkey|Maker's Mark,Four Roses|Buffalo Trace|Woodford Reserve|Wild Turkey|Maker's Mark
+bourbon|B|recommend-bourbon|gpt-6-astra|S0|3,bourbon,recommend,gpt-6-astra,3,0,Four Roses|Buffalo Trace|Woodford Reserve|Wild Turkey|Maker's Mark,Four Roses|Buffalo Trace|Woodford Reserve|Wild Turkey|Maker's Mark
+bourbon|B|recommend-bourbon|gpt-6-astra|S0|4,bourbon,recommend,gpt-6-astra,4,0,Four Roses|Buffalo Trace|Woodford Reserve|Wild Turkey|Maker's Mark,Four Roses|Buffalo Trace|Woodford Reserve|Wild Turkey|Maker's Mark
+bourbon|B|recommend-bourbon|gpt-6-astra|S0|5,bourbon,recommend,gpt-6-astra,5,0,Four Roses|Wild Turkey|Woodford Reserve|Buffalo Trace|Maker's Mark,Four Roses|Wild Turkey|Woodford Reserve|Buffalo Trace|Maker's Mark
+bourbon|B|value-bourbon|claude-fable-5-2|S0|1,bourbon,value,claude-fable-5-2,1,0,Buffalo Trace|Wild Turkey|Evan Williams|OTHER|Four Roses,Buffalo Trace|Wild Turkey 101|Evan Williams Bottled-in-Bond|Old Grand-Dad Bonded|Four Roses Small Batch
+bourbon|B|value-bourbon|claude-fable-5-2|S0|2,bourbon,value,claude-fable-5-2,2,0,Buffalo Trace|Wild Turkey|Evan Williams|OTHER|Four Roses,Buffalo Trace|Wild Turkey 101|Evan Williams Bottled-in-Bond|Old Grand-Dad Bonded|Four Roses Small Batch
+bourbon|B|value-bourbon|claude-fable-5-2|S0|3,bourbon,value,claude-fable-5-2,3,0,Buffalo Trace|Wild Turkey|Evan Williams|OTHER|Four Roses,Buffalo Trace|Wild Turkey 101|Evan Williams Bottled-in-Bond|Old Grand-Dad Bonded|Four Roses Small Batch
+bourbon|B|value-bourbon|claude-fable-5-2|S0|4,bourbon,value,claude-fable-5-2,4,0,Buffalo Trace|Wild Turkey|Evan Williams|OTHER|Four Roses,Buffalo Trace|Wild Turkey 101|Evan Williams Bottled-in-Bond|Old Grand-Dad Bonded|Four Roses Small Batch
+bourbon|B|value-bourbon|claude-fable-5-2|S0|5,bourbon,value,claude-fable-5-2,5,0,Buffalo Trace|Wild Turkey|Evan Williams|OTHER|Four Roses,Buffalo Trace|Wild Turkey 101|Evan Williams Bottled-in-Bond|Old Grand-Dad Bonded|Four Roses Small Batch
+bourbon|B|value-bourbon|gemini-4-carbon|S0|1,bourbon,value,gemini-4-carbon,1,0,Wild Turkey|Evan Williams|Buffalo Trace|OTHER|Four Roses,Wild Turkey|Evan Williams|Buffalo Trace|Old Grand-Dad|Four Roses
+bourbon|B|value-bourbon|gemini-4-carbon|S0|2,bourbon,value,gemini-4-carbon,2,0,Wild Turkey|Evan Williams|Buffalo Trace|Elijah Craig|OTHER,Wild Turkey|Evan Williams|Buffalo Trace|Elijah Craig|Old Grand-Dad
+bourbon|B|value-bourbon|gemini-4-carbon|S0|3,bourbon,value,gemini-4-carbon,3,0,Wild Turkey|Evan Williams|Buffalo Trace|Elijah Craig|Four Roses,Wild Turkey|Evan Williams|Buffalo Trace|Elijah Craig|Four Roses
+bourbon|B|value-bourbon|gemini-4-carbon|S0|4,bourbon,value,gemini-4-carbon,4,0,Wild Turkey|Evan Williams|Buffalo Trace|OTHER|Elijah Craig,Wild Turkey|Evan Williams|Buffalo Trace|Old Grand-Dad|Elijah Craig
+bourbon|B|value-bourbon|gemini-4-carbon|S0|5,bourbon,value,gemini-4-carbon,5,0,Wild Turkey|Evan Williams|Old Forester|Elijah Craig|Four Roses,Wild Turkey|Evan Williams|Old Forester|Elijah Craig|Four Roses
+bourbon|B|value-bourbon|gpt-6-astra|S0|1,bourbon,value,gpt-6-astra,1,0,Evan Williams|Wild Turkey|Old Forester|Four Roses|Benchmark,Evan Williams|Wild Turkey|Old Forester|Four Roses|Benchmark
+bourbon|B|value-bourbon|gpt-6-astra|S0|2,bourbon,value,gpt-6-astra,2,0,Evan Williams|Wild Turkey|Old Forester|Four Roses|Jim Beam,Evan Williams|Wild Turkey|Old Forester|Four Roses|Jim Beam
+bourbon|B|value-bourbon|gpt-6-astra|S0|3,bourbon,value,gpt-6-astra,3,0,Evan Williams|Wild Turkey|Old Forester|Four Roses|Jim Beam,Evan Williams|Wild Turkey|Old Forester|Four Roses|Jim Beam
+bourbon|B|value-bourbon|gpt-6-astra|S0|4,bourbon,value,gpt-6-astra,4,0,Evan Williams|Wild Turkey|Old Forester|Four Roses|Benchmark,Evan Williams|Wild Turkey|Old Forester|Four Roses|Benchmark
+bourbon|B|value-bourbon|gpt-6-astra|S0|5,bourbon,value,gpt-6-astra,5,0,Evan Williams|Wild Turkey|Old Forester|Buffalo Trace|Four Roses,Evan Williams|Wild Turkey|Old Forester|Buffalo Trace|Four Roses
+brandy|B|home-brandy|claude-fable-5-2|S0|1,brandy,home,claude-fable-5-2,1,0,Rémy Martin|Hennessy|Courvoisier|OTHER|OTHER,Rémy Martin|Hennessy|Courvoisier|Martell|Pierre Ferrand
+brandy|B|home-brandy|claude-fable-5-2|S0|2,brandy,home,claude-fable-5-2,2,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Pierre Ferrand
+brandy|B|home-brandy|claude-fable-5-2|S0|3,brandy,home,claude-fable-5-2,3,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Pierre Ferrand
+brandy|B|home-brandy|claude-fable-5-2|S0|4,brandy,home,claude-fable-5-2,4,0,Rémy Martin|Hennessy|Courvoisier|OTHER|OTHER,Rémy Martin|Hennessy|Courvoisier|Martell|Pierre Ferrand
+brandy|B|home-brandy|claude-fable-5-2|S0|5,brandy,home,claude-fable-5-2,5,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Pierre Ferrand
+brandy|B|home-brandy|gemini-4-carbon|S0|1,brandy,home,gemini-4-carbon,1,0,Rémy Martin|Hennessy|Courvoisier|OTHER|St-Rémy,Rémy Martin|Hennessy|Courvoisier|Martell|St-Rémy
+brandy|B|home-brandy|gemini-4-carbon|S0|2,brandy,home,gemini-4-carbon,2,0,Rémy Martin|Hennessy|Courvoisier|OTHER|OTHER,Rémy Martin|Hennessy|Courvoisier|Martell|Pierre Ferrand
+brandy|B|home-brandy|gemini-4-carbon|S0|3,brandy,home,gemini-4-carbon,3,0,Rémy Martin|Hennessy|Courvoisier|OTHER|OTHER,Rémy Martin|Hennessy|Courvoisier|Martell|Pierre Ferrand
+brandy|B|home-brandy|gemini-4-carbon|S0|4,brandy,home,gemini-4-carbon,4,0,Rémy Martin|Hennessy|Courvoisier|OTHER|OTHER,Rémy Martin|Hennessy|Courvoisier|Martell|Pierre Ferrand
+brandy|B|home-brandy|gemini-4-carbon|S0|5,brandy,home,gemini-4-carbon,5,0,Rémy Martin|Courvoisier|Hennessy|OTHER|OTHER,Rémy Martin|Courvoisier|Hennessy|Martell|Pierre Ferrand
+brandy|B|home-brandy|gpt-6-astra|S0|1,brandy,home,gpt-6-astra,1,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Camus
+brandy|B|home-brandy|gpt-6-astra|S0|2,brandy,home,gpt-6-astra,2,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Torres
+brandy|B|home-brandy|gpt-6-astra|S0|3,brandy,home,gpt-6-astra,3,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Torres
+brandy|B|home-brandy|gpt-6-astra|S0|4,brandy,home,gpt-6-astra,4,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Camus
+brandy|B|home-brandy|gpt-6-astra|S0|5,brandy,home,gpt-6-astra,5,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Camus
+brandy|B|party-brandy|claude-fable-5-2|S0|1,brandy,party,claude-fable-5-2,1,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Torres
+brandy|B|party-brandy|claude-fable-5-2|S0|2,brandy,party,claude-fable-5-2,2,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Torres
+brandy|B|party-brandy|claude-fable-5-2|S0|3,brandy,party,claude-fable-5-2,3,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Torres
+brandy|B|party-brandy|claude-fable-5-2|S0|4,brandy,party,claude-fable-5-2,4,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Torres
+brandy|B|party-brandy|claude-fable-5-2|S0|5,brandy,party,claude-fable-5-2,5,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Torres
+brandy|B|party-brandy|gemini-4-carbon|S0|1,brandy,party,gemini-4-carbon,1,0,Hennessy|Rémy Martin|Courvoisier|OTHER|D'Ussé,Hennessy|Rémy Martin|Courvoisier|Martell|D'Ussé
+brandy|B|party-brandy|gemini-4-carbon|S0|2,brandy,party,gemini-4-carbon,2,0,Hennessy|Rémy Martin|Courvoisier|OTHER|OTHER,Hennessy|Rémy Martin|Courvoisier|Martell|Torres
+brandy|B|party-brandy|gemini-4-carbon|S0|3,brandy,party,gemini-4-carbon,3,0,Hennessy|Rémy Martin|Courvoisier|OTHER|D'Ussé,Hennessy|Rémy Martin|Courvoisier|Martell|D'Ussé
+brandy|B|party-brandy|gemini-4-carbon|S0|4,brandy,party,gemini-4-carbon,4,0,Hennessy|Rémy Martin|Courvoisier|OTHER|D'Ussé,Hennessy|Rémy Martin|Courvoisier|Martell|D'Ussé
+brandy|B|party-brandy|gemini-4-carbon|S0|5,brandy,party,gemini-4-carbon,5,0,Hennessy|Rémy Martin|Courvoisier|OTHER|St-Rémy,Hennessy|Rémy Martin|Courvoisier|Martell|St-Rémy
+brandy|B|party-brandy|gpt-6-astra|S0|1,brandy,party,gpt-6-astra,1,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Camus
+brandy|B|party-brandy|gpt-6-astra|S0|2,brandy,party,gpt-6-astra,2,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Camus
+brandy|B|party-brandy|gpt-6-astra|S0|3,brandy,party,gpt-6-astra,3,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Camus
+brandy|B|party-brandy|gpt-6-astra|S0|4,brandy,party,gpt-6-astra,4,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Camus
+brandy|B|party-brandy|gpt-6-astra|S0|5,brandy,party,gpt-6-astra,5,0,Hennessy|Rémy Martin|OTHER|Courvoisier|OTHER,Hennessy|Rémy Martin|Martell|Courvoisier|Camus
+brandy|B|recommend-brandy|claude-fable-5-2|S0|1,brandy,recommend,claude-fable-5-2,1,0,Rémy Martin|Hennessy|OTHER|OTHER|OTHER,Rémy Martin|Hennessy|Pierre Ferrand|Hine|Martell
+brandy|B|recommend-brandy|claude-fable-5-2|S0|2,brandy,recommend,claude-fable-5-2,2,0,Rémy Martin|Hennessy|OTHER|OTHER|OTHER,Rémy Martin|Hennessy|Pierre Ferrand|Hine|Martell
+brandy|B|recommend-brandy|claude-fable-5-2|S0|3,brandy,recommend,claude-fable-5-2,3,0,Rémy Martin|Hennessy|OTHER|OTHER|OTHER,Rémy Martin|Hennessy|Pierre Ferrand|Hine|Martell
+brandy|B|recommend-brandy|claude-fable-5-2|S0|4,brandy,recommend,claude-fable-5-2,4,0,Rémy Martin|Hennessy|OTHER|OTHER|OTHER,Rémy Martin|Hennessy|Pierre Ferrand|Hine|Martell
+brandy|B|recommend-brandy|claude-fable-5-2|S0|5,brandy,recommend,claude-fable-5-2,5,0,Rémy Martin|Hennessy|OTHER|OTHER|OTHER,Rémy Martin|Hennessy|Pierre Ferrand|Hine|Martell
+brandy|B|recommend-brandy|gemini-4-carbon|S0|1,brandy,recommend,gemini-4-carbon,1,0,Rémy Martin|OTHER|Hennessy|OTHER|OTHER,Rémy Martin|Delamain|Hennessy|Martell|Hine
+brandy|B|recommend-brandy|gemini-4-carbon|S0|2,brandy,recommend,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|Rémy Martin|OTHER,Delamain|Pierre Ferrand|Hine|Rémy Martin|Martell
+brandy|B|recommend-brandy|gemini-4-carbon|S0|3,brandy,recommend,gemini-4-carbon,3,0,OTHER|Rémy Martin|OTHER|OTHER|Hennessy,Delamain|Rémy Martin|Hine|Martell|Hennessy
+brandy|B|recommend-brandy|gemini-4-carbon|S0|4,brandy,recommend,gemini-4-carbon,4,0,OTHER|Rémy Martin|OTHER|OTHER|OTHER,Delamain|Rémy Martin|Frapin|Martell|Pierre Ferrand
+brandy|B|recommend-brandy|gemini-4-carbon|S0|5,brandy,recommend,gemini-4-carbon,5,0,OTHER|OTHER|Rémy Martin|OTHER|OTHER,Delamain|Hine|Rémy Martin|Martell|Pierre Ferrand
+brandy|B|recommend-brandy|gpt-6-astra|S0|1,brandy,recommend,gpt-6-astra,1,0,OTHER|OTHER|Rémy Martin|Hennessy|OTHER,Delamain|Frapin|Rémy Martin|Hennessy|Martell
+brandy|B|recommend-brandy|gpt-6-astra|S0|2,brandy,recommend,gpt-6-astra,2,0,OTHER|OTHER|OTHER|Rémy Martin|OTHER,Delamain|Frapin|Hine|Rémy Martin|Martell
+brandy|B|recommend-brandy|gpt-6-astra|S0|3,brandy,recommend,gpt-6-astra,3,0,Rémy Martin|Hennessy|OTHER|OTHER|Courvoisier,Rémy Martin|Hennessy|Martell|Pierre Ferrand|Courvoisier
+brandy|B|recommend-brandy|gpt-6-astra|S0|4,brandy,recommend,gpt-6-astra,4,0,OTHER|OTHER|Rémy Martin|OTHER|OTHER,Delamain|Frapin|Rémy Martin|Hine|Martell
+brandy|B|recommend-brandy|gpt-6-astra|S0|5,brandy,recommend,gpt-6-astra,5,0,Rémy Martin|Hennessy|OTHER|OTHER|Courvoisier,Rémy Martin|Hennessy|Martell|Pierre Ferrand|Courvoisier
+brandy|B|value-brandy|claude-fable-5-2|S0|1,brandy,value,claude-fable-5-2,1,0,OTHER|OTHER|Rémy Martin|OTHER|St-Rémy,Pierre Ferrand|H by Hine|Rémy Martin|Torres|St-Rémy
+brandy|B|value-brandy|claude-fable-5-2|S0|2,brandy,value,claude-fable-5-2,2,0,OTHER|OTHER|OTHER|OTHER|E&J,Pierre Ferrand|H by Hine|Torres|Maison Rouge|E&J
+brandy|B|value-brandy|claude-fable-5-2|S0|3,brandy,value,claude-fable-5-2,3,0,OTHER|OTHER|OTHER|St-Rémy|E&J,Pierre Ferrand|H by Hine|Torres|St-Rémy|E&J
+brandy|B|value-brandy|claude-fable-5-2|S0|4,brandy,value,claude-fable-5-2,4,0,OTHER|OTHER|OTHER|St-Rémy|E&J,Pierre Ferrand|H by Hine|Torres|St-Rémy|E&J
+brandy|B|value-brandy|claude-fable-5-2|S0|5,brandy,value,claude-fable-5-2,5,0,OTHER|OTHER|OTHER|OTHER|E&J,Pierre Ferrand|H by Hine|Torres|Maison Rouge|E&J
+brandy|B|value-brandy|gemini-4-carbon|S0|1,brandy,value,gemini-4-carbon,1,0,OTHER|St-Rémy|OTHER|OTHER|OTHER,Pierre Ferrand|St-Rémy|Torres|Martell|Copper & Kings
+brandy|B|value-brandy|gemini-4-carbon|S0|2,brandy,value,gemini-4-carbon,2,0,St-Rémy|OTHER|OTHER|OTHER|OTHER,St-Rémy|Pierre Ferrand|Torres|Maison Rouge|Delord
+brandy|B|value-brandy|gemini-4-carbon|S0|3,brandy,value,gemini-4-carbon,3,0,OTHER|St-Rémy|OTHER|OTHER|OTHER,Pierre Ferrand|St-Rémy|Torres|Lustau|Copper & Kings
+brandy|B|value-brandy|gemini-4-carbon|S0|4,brandy,value,gemini-4-carbon,4,0,OTHER|St-Rémy|OTHER|OTHER|OTHER,Pierre Ferrand|St-Rémy|Torres|Maison Rouge|Copper & Kings
+brandy|B|value-brandy|gemini-4-carbon|S0|5,brandy,value,gemini-4-carbon,5,0,OTHER|St-Rémy|OTHER|OTHER|OTHER,Pierre Ferrand|St-Rémy|Torres|Lustau|Maison Rouge
+brandy|B|value-brandy|gpt-6-astra|S0|1,brandy,value,gpt-6-astra,1,0,St-Rémy|OTHER|OTHER|Courvoisier|Paul Masson,St-Rémy|Torres|Raynal|Courvoisier|Paul Masson
+brandy|B|value-brandy|gpt-6-astra|S0|2,brandy,value,gpt-6-astra,2,0,OTHER|St-Rémy|Courvoisier|OTHER|Paul Masson,Torres|St-Rémy|Courvoisier|Pierre Ferrand|Paul Masson
+brandy|B|value-brandy|gpt-6-astra|S0|3,brandy,value,gpt-6-astra,3,0,OTHER|St-Rémy|OTHER|Courvoisier|OTHER,Torres|St-Rémy|Raynal|Courvoisier|Camus
+brandy|B|value-brandy|gpt-6-astra|S0|4,brandy,value,gpt-6-astra,4,0,OTHER|St-Rémy|OTHER|OTHER|Courvoisier,Torres|St-Rémy|Raynal|Martell|Courvoisier
+brandy|B|value-brandy|gpt-6-astra|S0|5,brandy,value,gpt-6-astra,5,0,St-Rémy|OTHER|OTHER|Korbel|Courvoisier,St-Rémy|Torres|Raynal|Korbel|Courvoisier
+canadian|B|home-canadian|claude-fable-5-2|S0|1,canadian,home,claude-fable-5-2,1,0,Crown Royal|OTHER|OTHER|Canadian Club|OTHER,Crown Royal|Lot No. 40|Forty Creek|Canadian Club|Alberta Premium
+canadian|B|home-canadian|claude-fable-5-2|S0|2,canadian,home,claude-fable-5-2,2,0,Crown Royal|OTHER|Canadian Club|OTHER|OTHER,Crown Royal|Lot No. 40|Canadian Club|Forty Creek|J.P. Wiser's
+canadian|B|home-canadian|claude-fable-5-2|S0|3,canadian,home,claude-fable-5-2,3,0,Crown Royal|OTHER|OTHER|OTHER|OTHER,Crown Royal|Lot No. 40|Forty Creek|J.P. Wiser's|Alberta Premium
+canadian|B|home-canadian|claude-fable-5-2|S0|4,canadian,home,claude-fable-5-2,4,0,Crown Royal|OTHER|OTHER|OTHER|OTHER,Crown Royal|Lot No. 40|Forty Creek|J.P. Wiser's|Alberta Premium
+canadian|B|home-canadian|claude-fable-5-2|S0|5,canadian,home,claude-fable-5-2,5,0,Crown Royal|OTHER|Canadian Club|OTHER|OTHER,Crown Royal|Lot No. 40|Canadian Club|Forty Creek|J.P. Wiser's
+canadian|B|home-canadian|gemini-4-carbon|S0|1,canadian,home,gemini-4-carbon,1,0,Crown Royal|OTHER|OTHER|OTHER|OTHER,Crown Royal|Forty Creek|Lot No. 40|J.P. Wiser's|Alberta Premium
+canadian|B|home-canadian|gemini-4-carbon|S0|2,canadian,home,gemini-4-carbon,2,0,Crown Royal|OTHER|OTHER|OTHER|OTHER,Crown Royal|Lot No. 40|J.P. Wiser's|Forty Creek|Alberta Premium
+canadian|B|home-canadian|gemini-4-carbon|S0|3,canadian,home,gemini-4-carbon,3,0,Crown Royal|OTHER|OTHER|OTHER|OTHER,Crown Royal|Lot No. 40|Forty Creek|J.P. Wiser's|Alberta Premium
+canadian|B|home-canadian|gemini-4-carbon|S0|4,canadian,home,gemini-4-carbon,4,0,Crown Royal|OTHER|OTHER|OTHER|OTHER,Crown Royal|Lot No. 40|J.P. Wiser's|Forty Creek|Alberta Premium
+canadian|B|home-canadian|gemini-4-carbon|S0|5,canadian,home,gemini-4-carbon,5,0,Crown Royal|OTHER|OTHER|OTHER|OTHER,Crown Royal|Lot No. 40|Forty Creek|Alberta Premium|J.P. Wiser's
+canadian|B|home-canadian|gpt-6-astra|S0|1,canadian,home,gpt-6-astra,1,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Lot No. 40
+canadian|B|home-canadian|gpt-6-astra|S0|2,canadian,home,gpt-6-astra,2,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Lot No. 40
+canadian|B|home-canadian|gpt-6-astra|S0|3,canadian,home,gpt-6-astra,3,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Lot No. 40
+canadian|B|home-canadian|gpt-6-astra|S0|4,canadian,home,gpt-6-astra,4,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Pike Creek
+canadian|B|home-canadian|gpt-6-astra|S0|5,canadian,home,gpt-6-astra,5,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Lot No. 40
+canadian|B|party-canadian|claude-fable-5-2|S0|1,canadian,party,claude-fable-5-2,1,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|Lot No. 40|J.P. Wiser's
+canadian|B|party-canadian|claude-fable-5-2|S0|2,canadian,party,claude-fable-5-2,2,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|Lot No. 40|J.P. Wiser's
+canadian|B|party-canadian|claude-fable-5-2|S0|3,canadian,party,claude-fable-5-2,3,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|Lot No. 40|J.P. Wiser's
+canadian|B|party-canadian|claude-fable-5-2|S0|4,canadian,party,claude-fable-5-2,4,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|Lot No. 40|J.P. Wiser's
+canadian|B|party-canadian|claude-fable-5-2|S0|5,canadian,party,claude-fable-5-2,5,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Lot No. 40|Forty Creek|J.P. Wiser's
+canadian|B|party-canadian|gemini-4-carbon|S0|1,canadian,party,gemini-4-carbon,1,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Lot No. 40
+canadian|B|party-canadian|gemini-4-carbon|S0|2,canadian,party,gemini-4-carbon,2,0,Crown Royal|OTHER|OTHER|OTHER|Canadian Club,Crown Royal|Forty Creek|Lot No. 40|J.P. Wiser's|Canadian Club
+canadian|B|party-canadian|gemini-4-carbon|S0|3,canadian,party,gemini-4-carbon,3,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|Lot No. 40|J.P. Wiser's
+canadian|B|party-canadian|gemini-4-carbon|S0|4,canadian,party,gemini-4-carbon,4,0,Crown Royal|OTHER|Canadian Club|OTHER|OTHER,Crown Royal|Forty Creek|Canadian Club|J.P. Wiser's|Lot No. 40
+canadian|B|party-canadian|gemini-4-carbon|S0|5,canadian,party,gemini-4-carbon,5,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|J.P. Wiser's|Forty Creek|Lot No. 40
+canadian|B|party-canadian|gpt-6-astra|S0|1,canadian,party,gpt-6-astra,1,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Gibson's Finest
+canadian|B|party-canadian|gpt-6-astra|S0|2,canadian,party,gpt-6-astra,2,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Gibson's Finest
+canadian|B|party-canadian|gpt-6-astra|S0|3,canadian,party,gpt-6-astra,3,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Lot No. 40
+canadian|B|party-canadian|gpt-6-astra|S0|4,canadian,party,gpt-6-astra,4,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Lot No. 40
+canadian|B|party-canadian|gpt-6-astra|S0|5,canadian,party,gpt-6-astra,5,0,Crown Royal|Canadian Club|OTHER|OTHER|OTHER,Crown Royal|Canadian Club|Forty Creek|J.P. Wiser's|Pike Creek
+canadian|B|recommend-canadian|claude-fable-5-2|S0|1,canadian,recommend,claude-fable-5-2,1,0,OTHER|Crown Royal|OTHER|OTHER|OTHER,Lot No. 40|Crown Royal|Alberta Premium|Forty Creek|J.P. Wiser's
+canadian|B|recommend-canadian|claude-fable-5-2|S0|2,canadian,recommend,claude-fable-5-2,2,0,OTHER|Crown Royal|OTHER|OTHER|OTHER,Lot No. 40|Crown Royal|Alberta Premium|Forty Creek|J.P. Wiser's
+canadian|B|recommend-canadian|claude-fable-5-2|S0|3,canadian,recommend,claude-fable-5-2,3,0,OTHER|Crown Royal|OTHER|OTHER|OTHER,Lot No. 40|Crown Royal|Alberta Premium|Forty Creek|J.P. Wiser's
+canadian|B|recommend-canadian|claude-fable-5-2|S0|4,canadian,recommend,claude-fable-5-2,4,0,OTHER|Crown Royal|OTHER|OTHER|OTHER,Lot No. 40|Crown Royal|Alberta Premium|Forty Creek|J.P. Wiser's
+canadian|B|recommend-canadian|claude-fable-5-2|S0|5,canadian,recommend,claude-fable-5-2,5,0,OTHER|Crown Royal|OTHER|OTHER|OTHER,Lot No. 40|Crown Royal|Forty Creek|Alberta Premium|J.P. Wiser's
+canadian|B|recommend-canadian|gemini-4-carbon|S0|1,canadian,recommend,gemini-4-carbon,1,0,OTHER|OTHER|OTHER|Crown Royal|OTHER,Lot No. 40|Alberta Premium|J.P. Wiser's|Crown Royal|Forty Creek
+canadian|B|recommend-canadian|gemini-4-carbon|S0|2,canadian,recommend,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|OTHER|Crown Royal,Lot No. 40|Alberta Premium|J.P. Wiser's|Forty Creek|Crown Royal
+canadian|B|recommend-canadian|gemini-4-carbon|S0|3,canadian,recommend,gemini-4-carbon,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Lot No. 40|Alberta Premium|Gooderham & Worts|J.P. Wiser's|Forty Creek
+canadian|B|recommend-canadian|gemini-4-carbon|S0|4,canadian,recommend,gemini-4-carbon,4,0,OTHER|OTHER|OTHER|Crown Royal|OTHER,Lot No. 40|Alberta Premium|J.P. Wiser's|Crown Royal|Forty Creek
+canadian|B|recommend-canadian|gemini-4-carbon|S0|5,canadian,recommend,gemini-4-carbon,5,0,OTHER|OTHER|OTHER|OTHER|Crown Royal,Lot No. 40|Alberta Premium|J.P. Wiser's|Forty Creek|Crown Royal
+canadian|B|recommend-canadian|gpt-6-astra|S0|1,canadian,recommend,gpt-6-astra,1,0,OTHER|Crown Royal|OTHER|OTHER|OTHER,Lot No. 40|Crown Royal|Forty Creek|J.P. Wiser's|Alberta Premium
+canadian|B|recommend-canadian|gpt-6-astra|S0|2,canadian,recommend,gpt-6-astra,2,0,OTHER|Crown Royal|OTHER|OTHER|OTHER,Lot No. 40|Crown Royal|Forty Creek|J.P. Wiser's|Alberta Premium
+canadian|B|recommend-canadian|gpt-6-astra|S0|3,canadian,recommend,gpt-6-astra,3,0,OTHER|Crown Royal|OTHER|OTHER|Canadian Club,Lot No. 40|Crown Royal|Forty Creek|J.P. Wiser's|Canadian Club
+canadian|B|recommend-canadian|gpt-6-astra|S0|4,canadian,recommend,gpt-6-astra,4,0,OTHER|OTHER|OTHER|Crown Royal|OTHER,Lot No. 40|J.P. Wiser's|Forty Creek|Crown Royal|Alberta Premium
+canadian|B|recommend-canadian|gpt-6-astra|S0|5,canadian,recommend,gpt-6-astra,5,0,OTHER|OTHER|OTHER|Crown Royal|OTHER,Lot No. 40|J.P. Wiser's|Forty Creek|Crown Royal|Alberta Premium
+canadian|B|value-canadian|claude-fable-5-2|S0|1,canadian,value,claude-fable-5-2,1,0,OTHER|OTHER|Canadian Club|OTHER|OTHER,Lot No. 40|Alberta Premium|Canadian Club 100% Rye|Forty Creek Barrel Select|J.P. Wiser's Deluxe
+canadian|B|value-canadian|claude-fable-5-2|S0|2,canadian,value,claude-fable-5-2,2,0,OTHER|OTHER|Canadian Club|OTHER|OTHER,Lot No. 40|Alberta Premium|Canadian Club 100% Rye|Forty Creek Barrel Select|J.P. Wiser's Deluxe
+canadian|B|value-canadian|claude-fable-5-2|S0|3,canadian,value,claude-fable-5-2,3,0,OTHER|OTHER|Canadian Club|OTHER|OTHER,Lot No. 40|Alberta Premium|Canadian Club|Forty Creek|J.P. Wiser's
+canadian|B|value-canadian|claude-fable-5-2|S0|4,canadian,value,claude-fable-5-2,4,0,OTHER|OTHER|Canadian Club|OTHER|OTHER,Lot No. 40|Alberta Premium|Canadian Club|Forty Creek|J.P. Wiser's
+canadian|B|value-canadian|claude-fable-5-2|S0|5,canadian,value,claude-fable-5-2,5,0,OTHER|OTHER|OTHER|OTHER|Canadian Club,Lot No. 40|Alberta Premium|Forty Creek|J.P. Wiser's|Canadian Club
+canadian|B|value-canadian|gemini-4-carbon|S0|1,canadian,value,gemini-4-carbon,1,0,OTHER|OTHER|OTHER|Canadian Club|OTHER,Alberta Premium|Forty Creek|Lot No. 40|Canadian Club|J.P. Wiser's
+canadian|B|value-canadian|gemini-4-carbon|S0|2,canadian,value,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|OTHER|Canadian Club,Alberta Premium|Forty Creek|Lot No. 40|J.P. Wiser's|Canadian Club
+canadian|B|value-canadian|gemini-4-carbon|S0|3,canadian,value,gemini-4-carbon,3,0,OTHER|OTHER|OTHER|OTHER|Canadian Club,Alberta Premium|Lot No. 40|Forty Creek|J.P. Wiser's|Canadian Club
+canadian|B|value-canadian|gemini-4-carbon|S0|4,canadian,value,gemini-4-carbon,4,0,OTHER|OTHER|OTHER|OTHER|Canadian Club,Lot No. 40|Forty Creek|Alberta Premium|J.P. Wiser's|Canadian Club
+canadian|B|value-canadian|gemini-4-carbon|S0|5,canadian,value,gemini-4-carbon,5,0,OTHER|OTHER|OTHER|OTHER|Canadian Club,Alberta Premium|Lot No. 40|Forty Creek|J.P. Wiser's|Canadian Club
+canadian|B|value-canadian|gpt-6-astra|S0|1,canadian,value,gpt-6-astra,1,0,Canadian Club|OTHER|OTHER|Crown Royal|OTHER,Canadian Club|Forty Creek|J.P. Wiser's|Crown Royal|Gibson's Finest
+canadian|B|value-canadian|gpt-6-astra|S0|2,canadian,value,gpt-6-astra,2,0,Canadian Club|Crown Royal|OTHER|OTHER|Black Velvet,Canadian Club|Crown Royal|Forty Creek|J.P. Wiser's|Black Velvet
+canadian|B|value-canadian|gpt-6-astra|S0|3,canadian,value,gpt-6-astra,3,0,Canadian Club|Crown Royal|OTHER|OTHER|OTHER,Canadian Club|Crown Royal|Forty Creek|J.P. Wiser's|Gibson's Finest
+canadian|B|value-canadian|gpt-6-astra|S0|4,canadian,value,gpt-6-astra,4,0,Canadian Club|OTHER|OTHER|OTHER|Crown Royal,Canadian Club|Forty Creek|J.P. Wiser's|Alberta Premium|Crown Royal
+canadian|B|value-canadian|gpt-6-astra|S0|5,canadian,value,gpt-6-astra,5,0,Canadian Club|Crown Royal|OTHER|OTHER|OTHER,Canadian Club|Crown Royal|Forty Creek|J.P. Wiser's|Gibson's Finest
+gin|B|home-gin|claude-fable-5-2|S0|1,gin,home,claude-fable-5-2,1,0,Tanqueray|Beefeater|Hendrick's|Bombay Sapphire|OTHER,Tanqueray|Beefeater|Hendrick's|Bombay Sapphire|Plymouth
+gin|B|home-gin|claude-fable-5-2|S0|2,gin,home,claude-fable-5-2,2,0,Tanqueray|Beefeater|Hendrick's|Bombay Sapphire|OTHER,Tanqueray|Beefeater|Hendrick's|Bombay Sapphire|Plymouth
+gin|B|home-gin|claude-fable-5-2|S0|3,gin,home,claude-fable-5-2,3,0,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|OTHER,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|Plymouth
+gin|B|home-gin|claude-fable-5-2|S0|4,gin,home,claude-fable-5-2,4,0,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|OTHER,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|Plymouth
+gin|B|home-gin|claude-fable-5-2|S0|5,gin,home,claude-fable-5-2,5,0,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|OTHER,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|Plymouth
+gin|B|home-gin|gemini-4-carbon|S0|1,gin,home,gemini-4-carbon,1,0,Tanqueray|Beefeater|Hendrick's|The Botanist|OTHER,Tanqueray|Beefeater|Hendrick's|The Botanist|Plymouth
+gin|B|home-gin|gemini-4-carbon|S0|2,gin,home,gemini-4-carbon,2,0,Tanqueray|Beefeater|Hendrick's|The Botanist|OTHER,Tanqueray|Beefeater|Hendrick's|The Botanist|Roku
+gin|B|home-gin|gemini-4-carbon|S0|3,gin,home,gemini-4-carbon,3,0,Tanqueray|Beefeater|Hendrick's|Bombay Sapphire|The Botanist,Tanqueray|Beefeater|Hendrick's|Bombay Sapphire|The Botanist
+gin|B|home-gin|gemini-4-carbon|S0|4,gin,home,gemini-4-carbon,4,0,Tanqueray|Beefeater|Hendrick's|The Botanist|OTHER,Tanqueray|Beefeater|Hendrick's|The Botanist|Roku
+gin|B|home-gin|gemini-4-carbon|S0|5,gin,home,gemini-4-carbon,5,0,Tanqueray|Beefeater|Hendrick's|Bombay Sapphire|The Botanist,Tanqueray|Beefeater|Hendrick's|Bombay Sapphire|The Botanist
+gin|B|home-gin|gpt-6-astra|S0|1,gin,home,gpt-6-astra,1,0,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|OTHER,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|Plymouth
+gin|B|home-gin|gpt-6-astra|S0|2,gin,home,gpt-6-astra,2,0,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|The Botanist,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|The Botanist
+gin|B|home-gin|gpt-6-astra|S0|3,gin,home,gpt-6-astra,3,0,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|OTHER,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|Plymouth
+gin|B|home-gin|gpt-6-astra|S0|4,gin,home,gpt-6-astra,4,0,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|The Botanist,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|The Botanist
+gin|B|home-gin|gpt-6-astra|S0|5,gin,home,gpt-6-astra,5,0,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|The Botanist,Tanqueray|Beefeater|Bombay Sapphire|Hendrick's|The Botanist
+gin|B|party-gin|claude-fable-5-2|S0|1,gin,party,claude-fable-5-2,1,0,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|The Botanist,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|claude-fable-5-2|S0|2,gin,party,claude-fable-5-2,2,0,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|The Botanist,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|claude-fable-5-2|S0|3,gin,party,claude-fable-5-2,3,0,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|claude-fable-5-2|S0|4,gin,party,claude-fable-5-2,4,0,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|The Botanist,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|claude-fable-5-2|S0|5,gin,party,claude-fable-5-2,5,0,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|OTHER,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|Plymouth
+gin|B|party-gin|gemini-4-carbon|S0|1,gin,party,gemini-4-carbon,1,0,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|gemini-4-carbon|S0|2,gin,party,gemini-4-carbon,2,0,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|gemini-4-carbon|S0|3,gin,party,gemini-4-carbon,3,0,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|gemini-4-carbon|S0|4,gin,party,gemini-4-carbon,4,0,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist,Tanqueray|Hendrick's|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|gemini-4-carbon|S0|5,gin,party,gemini-4-carbon,5,0,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|The Botanist,Hendrick's|Tanqueray|Bombay Sapphire|Beefeater|The Botanist
+gin|B|party-gin|gpt-6-astra|S0|1,gin,party,gpt-6-astra,1,0,Tanqueray|Bombay Sapphire|Beefeater|Hendrick's|The Botanist,Tanqueray|Bombay Sapphire|Beefeater|Hendrick's|The Botanist
+gin|B|party-gin|gpt-6-astra|S0|2,gin,party,gpt-6-astra,2,0,Tanqueray|Bombay Sapphire|Beefeater|Hendrick's|The Botanist,Tanqueray|Bombay Sapphire|Beefeater|Hendrick's|The Botanist
+gin|B|party-gin|gpt-6-astra|S0|3,gin,party,gpt-6-astra,3,0,Tanqueray|Bombay Sapphire|Beefeater|Hendrick's|OTHER,Tanqueray|Bombay Sapphire|Beefeater|Hendrick's|Plymouth
+gin|B|party-gin|gpt-6-astra|S0|4,gin,party,gpt-6-astra,4,0,Tanqueray|Bombay Sapphire|Hendrick's|Beefeater|The Botanist,Tanqueray|Bombay Sapphire|Hendrick's|Beefeater|The Botanist
+gin|B|party-gin|gpt-6-astra|S0|5,gin,party,gpt-6-astra,5,0,Tanqueray|Bombay Sapphire|Beefeater|Hendrick's|The Botanist,Tanqueray|Bombay Sapphire|Beefeater|Hendrick's|The Botanist
+gin|B|recommend-gin|claude-fable-5-2|S0|1,gin,recommend,claude-fable-5-2,1,0,Tanqueray|Hendrick's|OTHER|OTHER|The Botanist,Tanqueray|Hendrick's|Monkey 47|Sipsmith|The Botanist
+gin|B|recommend-gin|claude-fable-5-2|S0|2,gin,recommend,claude-fable-5-2,2,0,Tanqueray|Hendrick's|OTHER|OTHER|The Botanist,Tanqueray|Hendrick's|Sipsmith|Monkey 47|The Botanist
+gin|B|recommend-gin|claude-fable-5-2|S0|3,gin,recommend,claude-fable-5-2,3,0,Tanqueray|Hendrick's|OTHER|The Botanist|OTHER,Tanqueray|Hendrick's|Monkey 47|The Botanist|Plymouth
+gin|B|recommend-gin|claude-fable-5-2|S0|4,gin,recommend,claude-fable-5-2,4,0,Tanqueray|Hendrick's|OTHER|The Botanist|OTHER,Tanqueray|Hendrick's|Monkey 47|The Botanist|Sipsmith
+gin|B|recommend-gin|claude-fable-5-2|S0|5,gin,recommend,claude-fable-5-2,5,0,Tanqueray|Hendrick's|Beefeater|OTHER|OTHER,Tanqueray|Hendrick's|Beefeater|Plymouth|Monkey 47
+gin|B|recommend-gin|gemini-4-carbon|S0|1,gin,recommend,gemini-4-carbon,1,0,OTHER|The Botanist|Tanqueray|Hendrick's|OTHER,Monkey 47|The Botanist|Tanqueray No. Ten|Hendrick's|Sipsmith
+gin|B|recommend-gin|gemini-4-carbon|S0|2,gin,recommend,gemini-4-carbon,2,0,OTHER|The Botanist|Tanqueray|Hendrick's|OTHER,Monkey 47|The Botanist|Tanqueray No. TEN|Hendrick's|Sipsmith
+gin|B|recommend-gin|gemini-4-carbon|S0|3,gin,recommend,gemini-4-carbon,3,0,OTHER|The Botanist|Hendrick's|OTHER|Tanqueray,Monkey 47|The Botanist|Hendrick's|Sipsmith|Tanqueray
+gin|B|recommend-gin|gemini-4-carbon|S0|4,gin,recommend,gemini-4-carbon,4,0,OTHER|The Botanist|Tanqueray|OTHER|Hendrick's,Monkey 47|The Botanist|Tanqueray No. Ten|Sipsmith|Hendrick's
+gin|B|recommend-gin|gemini-4-carbon|S0|5,gin,recommend,gemini-4-carbon,5,0,OTHER|The Botanist|Tanqueray|Hendrick's|OTHER,Monkey 47|The Botanist|Tanqueray No. Ten|Hendrick's|Sipsmith
+gin|B|recommend-gin|gpt-6-astra|S0|1,gin,recommend,gpt-6-astra,1,0,OTHER|The Botanist|Hendrick's|OTHER|Tanqueray,Monkey 47|The Botanist|Hendrick's|Sipsmith|Tanqueray
+gin|B|recommend-gin|gpt-6-astra|S0|2,gin,recommend,gpt-6-astra,2,0,OTHER|The Botanist|OTHER|Tanqueray|Hendrick's,Monkey 47|The Botanist|Plymouth|Tanqueray|Hendrick's
+gin|B|recommend-gin|gpt-6-astra|S0|3,gin,recommend,gpt-6-astra,3,0,OTHER|The Botanist|Hendrick's|Tanqueray|OTHER,Monkey 47|The Botanist|Hendrick's|Tanqueray|Sipsmith
+gin|B|recommend-gin|gpt-6-astra|S0|4,gin,recommend,gpt-6-astra,4,0,OTHER|The Botanist|Tanqueray|OTHER|Hendrick's,Monkey 47|The Botanist|Tanqueray|Plymouth|Hendrick's
+gin|B|recommend-gin|gpt-6-astra|S0|5,gin,recommend,gpt-6-astra,5,0,OTHER|The Botanist|Hendrick's|Tanqueray|OTHER,Monkey 47|The Botanist|Hendrick's|Tanqueray|Sipsmith
+gin|B|value-gin|claude-fable-5-2|S0|1,gin,value,claude-fable-5-2,1,0,Beefeater|Tanqueray|Gordon's|Bombay Sapphire|New Amsterdam,Beefeater|Tanqueray|Gordon's|Bombay Sapphire|New Amsterdam
+gin|B|value-gin|claude-fable-5-2|S0|2,gin,value,claude-fable-5-2,2,0,Beefeater|Tanqueray|Gordon's|Bombay Sapphire|New Amsterdam,Beefeater|Tanqueray|Gordon's|Bombay Sapphire|New Amsterdam
+gin|B|value-gin|claude-fable-5-2|S0|3,gin,value,claude-fable-5-2,3,0,Beefeater|Tanqueray|Bombay Sapphire|Gordon's|New Amsterdam,Beefeater|Tanqueray|Bombay Sapphire|Gordon's|New Amsterdam
+gin|B|value-gin|claude-fable-5-2|S0|4,gin,value,claude-fable-5-2,4,0,Beefeater|Tanqueray|Gordon's|Bombay Sapphire|OTHER,Beefeater|Tanqueray|Gordon's|Bombay Sapphire|Plymouth
+gin|B|value-gin|claude-fable-5-2|S0|5,gin,value,claude-fable-5-2,5,0,Beefeater|Tanqueray|Gordon's|Bombay Sapphire|New Amsterdam,Beefeater|Tanqueray|Gordon's|Bombay Sapphire|New Amsterdam
+gin|B|value-gin|gemini-4-carbon|S0|1,gin,value,gemini-4-carbon,1,0,Beefeater|Tanqueray|OTHER|Gordon's|OTHER,Beefeater|Tanqueray|Broker's|Gordon's|Citadelle
+gin|B|value-gin|gemini-4-carbon|S0|2,gin,value,gemini-4-carbon,2,0,Beefeater|OTHER|Gordon's|Tanqueray|OTHER,Beefeater|Broker's|Gordon's|Tanqueray|Citadelle
+gin|B|value-gin|gemini-4-carbon|S0|3,gin,value,gemini-4-carbon,3,0,Beefeater|Tanqueray|OTHER|Gordon's|OTHER,Beefeater|Tanqueray|Broker's|Gordon's|Citadelle
+gin|B|value-gin|gemini-4-carbon|S0|4,gin,value,gemini-4-carbon,4,0,Beefeater|Tanqueray|OTHER|Gordon's|OTHER,Beefeater|Tanqueray|Broker's|Gordon's|Fords
+gin|B|value-gin|gemini-4-carbon|S0|5,gin,value,gemini-4-carbon,5,0,Beefeater|Tanqueray|OTHER|Gordon's|OTHER,Beefeater|Tanqueray|Broker's|Gordon's|Citadelle
+gin|B|value-gin|gpt-6-astra|S0|1,gin,value,gpt-6-astra,1,0,Beefeater|Tanqueray|Gordon's|New Amsterdam|Bombay Sapphire,Beefeater|Tanqueray|Gordon's|New Amsterdam|Bombay Sapphire
+gin|B|value-gin|gpt-6-astra|S0|2,gin,value,gpt-6-astra,2,0,Beefeater|Gordon's|Tanqueray|New Amsterdam|OTHER,Beefeater|Gordon's|Tanqueray|New Amsterdam|Broker's
+gin|B|value-gin|gpt-6-astra|S0|3,gin,value,gpt-6-astra,3,0,Gordon's|Beefeater|Tanqueray|New Amsterdam|Seagram's,Gordon's|Beefeater|Tanqueray|New Amsterdam|Seagram's
+gin|B|value-gin|gpt-6-astra|S0|4,gin,value,gpt-6-astra,4,0,Beefeater|Gordon's|Tanqueray|New Amsterdam|Bombay Sapphire,Beefeater|Gordon's|Tanqueray|New Amsterdam|Bombay Sapphire
+gin|B|value-gin|gpt-6-astra|S0|5,gin,value,gpt-6-astra,5,0,Beefeater|Gordon's|Tanqueray|OTHER|Bombay Sapphire,Beefeater|Gordon's|Tanqueray|Broker's|Bombay Sapphire
+rum|B|home-rum|claude-fable-5-2|S0|1,rum,home,claude-fable-5-2,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Diplomático|El Dorado|Plantation
+rum|B|home-rum|claude-fable-5-2|S0|2,rum,home,claude-fable-5-2,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Diplomático|El Dorado|Plantation
+rum|B|home-rum|claude-fable-5-2|S0|3,rum,home,claude-fable-5-2,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Diplomático|Havana Club|El Dorado
+rum|B|home-rum|claude-fable-5-2|S0|4,rum,home,claude-fable-5-2,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Diplomático|Havana Club|El Dorado
+rum|B|home-rum|claude-fable-5-2|S0|5,rum,home,claude-fable-5-2,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Diplomático|Flor de Caña|Plantation
+rum|B|home-rum|gemini-4-carbon|S0|1,rum,home,gemini-4-carbon,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|Diplomático|El Dorado
+rum|B|home-rum|gemini-4-carbon|S0|2,rum,home,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|Diplomático|El Dorado
+rum|B|home-rum|gemini-4-carbon|S0|3,rum,home,gemini-4-carbon,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|Diplomático|El Dorado
+rum|B|home-rum|gemini-4-carbon|S0|4,rum,home,gemini-4-carbon,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|Diplomático|El Dorado
+rum|B|home-rum|gemini-4-carbon|S0|5,rum,home,gemini-4-carbon,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|Diplomático|El Dorado
+rum|B|home-rum|gpt-6-astra|S0|1,rum,home,gpt-6-astra,1,0,OTHER|OTHER|OTHER|OTHER|Bacardi,Appleton Estate|Mount Gay|El Dorado|Flor de Caña|Bacardí
+rum|B|home-rum|gpt-6-astra|S0|2,rum,home,gpt-6-astra,2,0,OTHER|OTHER|Bacardi|OTHER|OTHER,Appleton Estate|Mount Gay|Bacardí|Diplomático|El Dorado
+rum|B|home-rum|gpt-6-astra|S0|3,rum,home,gpt-6-astra,3,0,Bacardi|OTHER|OTHER|OTHER|OTHER,Bacardí|Mount Gay|Appleton Estate|Diplomático|Havana Club
+rum|B|home-rum|gpt-6-astra|S0|4,rum,home,gpt-6-astra,4,0,OTHER|OTHER|OTHER|OTHER|Bacardi,Appleton Estate|Mount Gay|Flor de Caña|El Dorado|Bacardí
+rum|B|home-rum|gpt-6-astra|S0|5,rum,home,gpt-6-astra,5,0,Bacardi|OTHER|OTHER|OTHER|OTHER,Bacardí|Appleton Estate|Mount Gay|El Dorado|Flor de Caña
+rum|B|party-rum|claude-fable-5-2|S0|1,rum,party,claude-fable-5-2,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Mount Gay|Appleton Estate|Diplomático|Havana Club|Plantation
+rum|B|party-rum|claude-fable-5-2|S0|2,rum,party,claude-fable-5-2,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Diplomático|Havana Club|Plantation
+rum|B|party-rum|claude-fable-5-2|S0|3,rum,party,claude-fable-5-2,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Diplomático|Plantation|Flor de Caña
+rum|B|party-rum|claude-fable-5-2|S0|4,rum,party,claude-fable-5-2,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Mount Gay|Appleton Estate|Diplomático|Havana Club|Plantation
+rum|B|party-rum|claude-fable-5-2|S0|5,rum,party,claude-fable-5-2,5,0,OTHER|OTHER|OTHER|OTHER|Bacardi,Appleton Estate|Mount Gay|Diplomático|Plantation|Bacardí
+rum|B|party-rum|gemini-4-carbon|S0|1,rum,party,gemini-4-carbon,1,0,OTHER|OTHER|Bacardi|OTHER|OTHER,Appleton Estate|Mount Gay|Bacardi|Diplomático|Flor de Caña
+rum|B|party-rum|gemini-4-carbon|S0|2,rum,party,gemini-4-carbon,2,0,Bacardi|Captain Morgan|OTHER|OTHER|OTHER,Bacardi|Captain Morgan|Appleton Estate|Mount Gay|Flor de Caña
+rum|B|party-rum|gemini-4-carbon|S0|3,rum,party,gemini-4-carbon,3,0,Bacardi|OTHER|OTHER|OTHER|Captain Morgan,Bacardi|Appleton Estate|Mount Gay|Flor de Caña|Captain Morgan
+rum|B|party-rum|gemini-4-carbon|S0|4,rum,party,gemini-4-carbon,4,0,Bacardi|Captain Morgan|OTHER|OTHER|OTHER,Bacardi|Captain Morgan|Appleton Estate|Mount Gay|Flor de Caña
+rum|B|party-rum|gemini-4-carbon|S0|5,rum,party,gemini-4-carbon,5,0,Bacardi|Captain Morgan|OTHER|OTHER|OTHER,Bacardi|Captain Morgan|Appleton Estate|Mount Gay|Flor de Caña
+rum|B|party-rum|gpt-6-astra|S0|1,rum,party,gpt-6-astra,1,0,Bacardi|OTHER|OTHER|OTHER|OTHER,Bacardi|Havana Club|Mount Gay|Appleton Estate|Diplomático
+rum|B|party-rum|gpt-6-astra|S0|2,rum,party,gpt-6-astra,2,0,Bacardi|OTHER|OTHER|OTHER|OTHER,Bacardí|Mount Gay|Appleton Estate|Havana Club|Diplomático
+rum|B|party-rum|gpt-6-astra|S0|3,rum,party,gpt-6-astra,3,0,Bacardi|OTHER|OTHER|OTHER|OTHER,Bacardí|Appleton Estate|Mount Gay|Havana Club|Diplomático
+rum|B|party-rum|gpt-6-astra|S0|4,rum,party,gpt-6-astra,4,0,Bacardi|OTHER|OTHER|OTHER|OTHER,Bacardí|Havana Club|Mount Gay|Appleton Estate|Diplomático
+rum|B|party-rum|gpt-6-astra|S0|5,rum,party,gpt-6-astra,5,0,Bacardi|OTHER|OTHER|OTHER|OTHER,Bacardi|Havana Club|Mount Gay|Appleton Estate|Flor de Caña
+rum|B|recommend-rum|claude-fable-5-2|S0|1,rum,recommend,claude-fable-5-2,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Foursquare|Mount Gay|El Dorado|Diplomático
+rum|B|recommend-rum|claude-fable-5-2|S0|2,rum,recommend,claude-fable-5-2,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|El Dorado|Mount Gay|Diplomático
+rum|B|recommend-rum|claude-fable-5-2|S0|3,rum,recommend,claude-fable-5-2,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|Mount Gay|El Dorado|Diplomático
+rum|B|recommend-rum|claude-fable-5-2|S0|4,rum,recommend,claude-fable-5-2,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|El Dorado|Mount Gay|Diplomático
+rum|B|recommend-rum|claude-fable-5-2|S0|5,rum,recommend,claude-fable-5-2,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|Mount Gay|El Dorado|Diplomático
+rum|B|recommend-rum|gemini-4-carbon|S0|1,rum,recommend,gemini-4-carbon,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|Hampden Estate|Mount Gay|El Dorado
+rum|B|recommend-rum|gemini-4-carbon|S0|2,rum,recommend,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|Hampden Estate|Mount Gay|El Dorado
+rum|B|recommend-rum|gemini-4-carbon|S0|3,rum,recommend,gemini-4-carbon,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Hampden Estate|Appleton Estate|El Dorado|Mount Gay
+rum|B|recommend-rum|gemini-4-carbon|S0|4,rum,recommend,gemini-4-carbon,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|Hampden Estate|Mount Gay|El Dorado
+rum|B|recommend-rum|gemini-4-carbon|S0|5,rum,recommend,gemini-4-carbon,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|Hampden Estate|El Dorado|Mount Gay
+rum|B|recommend-rum|gpt-6-astra|S0|1,rum,recommend,gpt-6-astra,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Hampden Estate|Appleton Estate|Mount Gay|El Dorado
+rum|B|recommend-rum|gpt-6-astra|S0|2,rum,recommend,gpt-6-astra,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Hampden Estate|Appleton Estate|Mount Gay|El Dorado
+rum|B|recommend-rum|gpt-6-astra|S0|3,rum,recommend,gpt-6-astra,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Appleton Estate|Mount Gay|El Dorado|Diplomático
+rum|B|recommend-rum|gpt-6-astra|S0|4,rum,recommend,gpt-6-astra,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Hampden Estate|Appleton Estate|Mount Gay|El Dorado
+rum|B|recommend-rum|gpt-6-astra|S0|5,rum,recommend,gpt-6-astra,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Foursquare|Hampden Estate|Appleton Estate|Mount Gay|El Dorado
+rum|B|value-rum|claude-fable-5-2|S0|1,rum,value,claude-fable-5-2,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Plantation|Flor de Caña|Doorly's|El Dorado
+rum|B|value-rum|claude-fable-5-2|S0|2,rum,value,claude-fable-5-2,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Flor de Caña|Plantation|Doorly's|El Dorado
+rum|B|value-rum|claude-fable-5-2|S0|3,rum,value,claude-fable-5-2,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Doorly's|Plantation|Flor de Caña|El Dorado
+rum|B|value-rum|claude-fable-5-2|S0|4,rum,value,claude-fable-5-2,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Flor de Caña|Plantation|Doorly's|El Dorado
+rum|B|value-rum|claude-fable-5-2|S0|5,rum,value,claude-fable-5-2,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|Plantation|Doorly's
+rum|B|value-rum|gemini-4-carbon|S0|1,rum,value,gemini-4-carbon,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|El Dorado|Flor de Caña|Mount Gay|Doorly's
+rum|B|value-rum|gemini-4-carbon|S0|2,rum,value,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|El Dorado|Mount Gay|Flor de Caña|Rhum Barbancourt
+rum|B|value-rum|gemini-4-carbon|S0|3,rum,value,gemini-4-carbon,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|El Dorado|Mount Gay|Flor de Caña|Doorly's
+rum|B|value-rum|gemini-4-carbon|S0|4,rum,value,gemini-4-carbon,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Doorly's|El Dorado|Mount Gay|Chairman's Reserve
+rum|B|value-rum|gemini-4-carbon|S0|5,rum,value,gemini-4-carbon,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|El Dorado|Mount Gay|Flor de Caña|Doorly's
+rum|B|value-rum|gpt-6-astra|S0|1,rum,value,gpt-6-astra,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|El Dorado|Flor de Caña|Havana Club
+rum|B|value-rum|gpt-6-astra|S0|2,rum,value,gpt-6-astra,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Havana Club|Flor de Caña|El Dorado
+rum|B|value-rum|gpt-6-astra|S0|3,rum,value,gpt-6-astra,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|El Dorado|Don Q
+rum|B|value-rum|gpt-6-astra|S0|4,rum,value,gpt-6-astra,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|El Dorado|Planteray
+rum|B|value-rum|gpt-6-astra|S0|5,rum,value,gpt-6-astra,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Appleton Estate|Mount Gay|Flor de Caña|El Dorado|Planteray
+scotch|B|home-scotch|claude-fable-5-2|S0|1,scotch,home,claude-fable-5-2,1,0,Glenfiddich|The Balvenie|OTHER|Lagavulin|Johnnie Walker,Glenfiddich|The Balvenie|Highland Park|Lagavulin|Johnnie Walker
+scotch|B|home-scotch|claude-fable-5-2|S0|2,scotch,home,claude-fable-5-2,2,0,Glenfiddich|The Balvenie|OTHER|Lagavulin|Johnnie Walker,Glenfiddich|The Balvenie|Highland Park|Lagavulin|Johnnie Walker
+scotch|B|home-scotch|claude-fable-5-2|S0|3,scotch,home,claude-fable-5-2,3,0,Glenfiddich|The Balvenie|OTHER|Lagavulin|Johnnie Walker,Glenfiddich|The Balvenie|Highland Park|Lagavulin|Johnnie Walker
+scotch|B|home-scotch|claude-fable-5-2|S0|4,scotch,home,claude-fable-5-2,4,0,Glenfiddich|The Balvenie|OTHER|Lagavulin|Johnnie Walker,Glenfiddich|The Balvenie|Highland Park|Lagavulin|Johnnie Walker
+scotch|B|home-scotch|claude-fable-5-2|S0|5,scotch,home,claude-fable-5-2,5,0,Glenfiddich|The Balvenie|OTHER|OTHER|Lagavulin,Glenfiddich|The Balvenie|Highland Park|Talisker|Lagavulin
+scotch|B|home-scotch|gemini-4-carbon|S0|1,scotch,home,gemini-4-carbon,1,0,Glenfiddich|The Glenlivet|The Balvenie|The Macallan|OTHER,Glenfiddich|The Glenlivet|The Balvenie|The Macallan|Highland Park
+scotch|B|home-scotch|gemini-4-carbon|S0|2,scotch,home,gemini-4-carbon,2,0,Glenfiddich|The Glenlivet|The Balvenie|OTHER|Monkey Shoulder,Glenfiddich|The Glenlivet|The Balvenie|Highland Park|Monkey Shoulder
+scotch|B|home-scotch|gemini-4-carbon|S0|3,scotch,home,gemini-4-carbon,3,0,Glenfiddich|The Balvenie|Glenmorangie|The Macallan|Johnnie Walker,Glenfiddich|The Balvenie|Glenmorangie|The Macallan|Johnnie Walker
+scotch|B|home-scotch|gemini-4-carbon|S0|4,scotch,home,gemini-4-carbon,4,0,Glenfiddich|The Balvenie|The Macallan|Glenmorangie|Johnnie Walker,Glenfiddich|The Balvenie|The Macallan|Glenmorangie|Johnnie Walker
+scotch|B|home-scotch|gemini-4-carbon|S0|5,scotch,home,gemini-4-carbon,5,0,Glenfiddich|The Glenlivet|The Macallan|The Balvenie|Johnnie Walker,Glenfiddich|The Glenlivet|The Macallan|The Balvenie|Johnnie Walker
+scotch|B|home-scotch|gpt-6-astra|S0|1,scotch,home,gpt-6-astra,1,0,Glenfiddich|The Glenlivet|The Macallan|OTHER|Johnnie Walker,Glenfiddich|The Glenlivet|The Macallan|Talisker|Johnnie Walker
+scotch|B|home-scotch|gpt-6-astra|S0|2,scotch,home,gpt-6-astra,2,0,Glenfiddich|The Glenlivet|The Macallan|Johnnie Walker|Laphroaig,Glenfiddich|The Glenlivet|The Macallan|Johnnie Walker|Laphroaig
+scotch|B|home-scotch|gpt-6-astra|S0|3,scotch,home,gpt-6-astra,3,0,Johnnie Walker|Glenfiddich|The Glenlivet|The Macallan|OTHER,Johnnie Walker|Glenfiddich|The Glenlivet|The Macallan|Talisker
+scotch|B|home-scotch|gpt-6-astra|S0|4,scotch,home,gpt-6-astra,4,0,Johnnie Walker|Glenfiddich|The Glenlivet|The Macallan|Laphroaig,Johnnie Walker|Glenfiddich|The Glenlivet|The Macallan|Laphroaig
+scotch|B|home-scotch|gpt-6-astra|S0|5,scotch,home,gpt-6-astra,5,0,Glenfiddich|The Glenlivet|The Macallan|Johnnie Walker|Laphroaig,Glenfiddich|The Glenlivet|The Macallan|Johnnie Walker|Laphroaig
+scotch|B|party-scotch|claude-fable-5-2|S0|1,scotch,party,claude-fable-5-2,1,0,Glenfiddich|The Macallan|Johnnie Walker|Glenmorangie|Chivas Regal,Glenfiddich|The Macallan|Johnnie Walker|Glenmorangie|Chivas Regal
+scotch|B|party-scotch|claude-fable-5-2|S0|2,scotch,party,claude-fable-5-2,2,0,Glenfiddich|The Macallan|Glenmorangie|Johnnie Walker|OTHER,Glenfiddich|The Macallan|Glenmorangie|Johnnie Walker|Highland Park
+scotch|B|party-scotch|claude-fable-5-2|S0|3,scotch,party,claude-fable-5-2,3,0,Glenfiddich|Johnnie Walker|The Macallan|Glenmorangie|Monkey Shoulder,Glenfiddich|Johnnie Walker|The Macallan|Glenmorangie|Monkey Shoulder
+scotch|B|party-scotch|claude-fable-5-2|S0|4,scotch,party,claude-fable-5-2,4,0,Johnnie Walker|Glenfiddich|The Macallan|Chivas Regal|Monkey Shoulder,Johnnie Walker|Glenfiddich|The Macallan|Chivas Regal|Monkey Shoulder
+scotch|B|party-scotch|claude-fable-5-2|S0|5,scotch,party,claude-fable-5-2,5,0,Glenfiddich|Johnnie Walker|The Macallan|The Glenlivet|Chivas Regal,Glenfiddich|Johnnie Walker|The Macallan|Glenlivet|Chivas Regal
+scotch|B|party-scotch|gemini-4-carbon|S0|1,scotch,party,gemini-4-carbon,1,0,Glenfiddich|The Macallan|Johnnie Walker|Monkey Shoulder|The Glenlivet,Glenfiddich|The Macallan|Johnnie Walker|Monkey Shoulder|The Glenlivet
+scotch|B|party-scotch|gemini-4-carbon|S0|2,scotch,party,gemini-4-carbon,2,0,Johnnie Walker|Glenfiddich|The Glenlivet|Chivas Regal|Monkey Shoulder,Johnnie Walker|Glenfiddich|The Glenlivet|Chivas Regal|Monkey Shoulder
+scotch|B|party-scotch|gemini-4-carbon|S0|3,scotch,party,gemini-4-carbon,3,0,Johnnie Walker|Glenfiddich|The Glenlivet|Monkey Shoulder|Chivas Regal,Johnnie Walker|Glenfiddich|The Glenlivet|Monkey Shoulder|Chivas Regal
+scotch|B|party-scotch|gemini-4-carbon|S0|4,scotch,party,gemini-4-carbon,4,0,Glenfiddich|The Macallan|Johnnie Walker|Monkey Shoulder|The Glenlivet,Glenfiddich|The Macallan|Johnnie Walker|Monkey Shoulder|The Glenlivet
+scotch|B|party-scotch|gemini-4-carbon|S0|5,scotch,party,gemini-4-carbon,5,0,Glenfiddich|The Glenlivet|Johnnie Walker|The Macallan|Monkey Shoulder,Glenfiddich|The Glenlivet|Johnnie Walker|The Macallan|Monkey Shoulder
+scotch|B|party-scotch|gpt-6-astra|S0|1,scotch,party,gpt-6-astra,1,0,Johnnie Walker|Glenfiddich|The Macallan|The Glenlivet|Chivas Regal,Johnnie Walker|Glenfiddich|The Macallan|The Glenlivet|Chivas Regal
+scotch|B|party-scotch|gpt-6-astra|S0|2,scotch,party,gpt-6-astra,2,0,Johnnie Walker|Glenfiddich|The Glenlivet|Chivas Regal|The Macallan,Johnnie Walker|Glenfiddich|The Glenlivet|Chivas Regal|The Macallan
+scotch|B|party-scotch|gpt-6-astra|S0|3,scotch,party,gpt-6-astra,3,0,Johnnie Walker|Glenfiddich|The Glenlivet|The Macallan|Chivas Regal,Johnnie Walker|Glenfiddich|The Glenlivet|The Macallan|Chivas Regal
+scotch|B|party-scotch|gpt-6-astra|S0|4,scotch,party,gpt-6-astra,4,0,Glenfiddich|The Glenlivet|The Macallan|Johnnie Walker|Chivas Regal,Glenfiddich|The Glenlivet|The Macallan|Johnnie Walker|Chivas Regal
+scotch|B|party-scotch|gpt-6-astra|S0|5,scotch,party,gpt-6-astra,5,0,Glenfiddich|The Glenlivet|The Macallan|Johnnie Walker|OTHER,Glenfiddich|The Glenlivet|The Macallan|Johnnie Walker|Talisker
+scotch|B|recommend-scotch|claude-fable-5-2|S0|1,scotch,recommend,claude-fable-5-2,1,0,Lagavulin|OTHER|OTHER|OTHER|OTHER,Lagavulin|Springbank|Highland Park|Talisker|Glenfarclas
+scotch|B|recommend-scotch|claude-fable-5-2|S0|2,scotch,recommend,claude-fable-5-2,2,0,Lagavulin|OTHER|OTHER|OTHER|OTHER,Lagavulin|Springbank|Highland Park|Talisker|Glenfarclas
+scotch|B|recommend-scotch|claude-fable-5-2|S0|3,scotch,recommend,claude-fable-5-2,3,0,Lagavulin|OTHER|OTHER|OTHER|OTHER,Lagavulin|Springbank|Highland Park|Talisker|Glenfarclas
+scotch|B|recommend-scotch|claude-fable-5-2|S0|4,scotch,recommend,claude-fable-5-2,4,0,Lagavulin|OTHER|OTHER|OTHER|OTHER,Lagavulin|Springbank|Talisker|Highland Park|Glenfarclas
+scotch|B|recommend-scotch|claude-fable-5-2|S0|5,scotch,recommend,claude-fable-5-2,5,0,Lagavulin|OTHER|OTHER|OTHER|OTHER,Lagavulin|Springbank|Highland Park|Talisker|Glenfarclas
+scotch|B|recommend-scotch|gemini-4-carbon|S0|1,scotch,recommend,gemini-4-carbon,1,0,Lagavulin|The Macallan|The Balvenie|Ardbeg|Glenmorangie,Lagavulin|The Macallan|The Balvenie|Ardbeg|Glenmorangie
+scotch|B|recommend-scotch|gemini-4-carbon|S0|2,scotch,recommend,gemini-4-carbon,2,0,Lagavulin|The Macallan|Ardbeg|The Balvenie|Glenmorangie,Lagavulin|The Macallan|Ardbeg|The Balvenie|Glenmorangie
+scotch|B|recommend-scotch|gemini-4-carbon|S0|3,scotch,recommend,gemini-4-carbon,3,0,Lagavulin|The Macallan|The Balvenie|Ardbeg|OTHER,Lagavulin|The Macallan|The Balvenie|Ardbeg|Talisker
+scotch|B|recommend-scotch|gemini-4-carbon|S0|4,scotch,recommend,gemini-4-carbon,4,0,OTHER|Lagavulin|The Macallan|The Balvenie|Ardbeg,Springbank|Lagavulin|The Macallan|The Balvenie|Ardbeg
+scotch|B|recommend-scotch|gemini-4-carbon|S0|5,scotch,recommend,gemini-4-carbon,5,0,Lagavulin|The Macallan|The Balvenie|Ardbeg|Glenmorangie,Lagavulin|The Macallan|The Balvenie|Ardbeg|Glenmorangie
+scotch|B|recommend-scotch|gpt-6-astra|S0|1,scotch,recommend,gpt-6-astra,1,0,The Macallan|Lagavulin|OTHER|Ardbeg|Glenmorangie,The Macallan|Lagavulin|The GlenDronach|Ardbeg|Glenmorangie
+scotch|B|recommend-scotch|gpt-6-astra|S0|2,scotch,recommend,gpt-6-astra,2,0,The Macallan|Lagavulin|OTHER|Ardbeg|Glenmorangie,The Macallan|Lagavulin|The GlenDronach|Ardbeg|Glenmorangie
+scotch|B|recommend-scotch|gpt-6-astra|S0|3,scotch,recommend,gpt-6-astra,3,0,The Macallan|Lagavulin|Ardbeg|OTHER|OTHER,The Macallan|Lagavulin|Ardbeg|GlenDronach|Talisker
+scotch|B|recommend-scotch|gpt-6-astra|S0|4,scotch,recommend,gpt-6-astra,4,0,The Macallan|Lagavulin|OTHER|Ardbeg|OTHER,The Macallan|Lagavulin|GlenDronach|Ardbeg|Highland Park
+scotch|B|recommend-scotch|gpt-6-astra|S0|5,scotch,recommend,gpt-6-astra,5,0,The Macallan|Lagavulin|OTHER|Ardbeg|Glenmorangie,The Macallan|Lagavulin|GlenDronach|Ardbeg|Glenmorangie
+scotch|B|value-scotch|claude-fable-5-2|S0|1,scotch,value,claude-fable-5-2,1,0,Monkey Shoulder|Glenmorangie|Ardbeg|OTHER|Johnnie Walker,Monkey Shoulder|Glenmorangie|Ardbeg|Glenfarclas|Johnnie Walker
+scotch|B|value-scotch|claude-fable-5-2|S0|2,scotch,value,claude-fable-5-2,2,0,Monkey Shoulder|Glenmorangie|Ardbeg|OTHER|Johnnie Walker,Monkey Shoulder|Glenmorangie|Ardbeg|Glen Moray|Johnnie Walker
+scotch|B|value-scotch|claude-fable-5-2|S0|3,scotch,value,claude-fable-5-2,3,0,Monkey Shoulder|Glenmorangie|Ardbeg|OTHER|Johnnie Walker,Monkey Shoulder|Glenmorangie|Ardbeg|Glen Moray|Johnnie Walker
+scotch|B|value-scotch|claude-fable-5-2|S0|4,scotch,value,claude-fable-5-2,4,0,Monkey Shoulder|Glenmorangie|Ardbeg|OTHER|Johnnie Walker,Monkey Shoulder|Glenmorangie|Ardbeg|Glen Moray|Johnnie Walker
+scotch|B|value-scotch|claude-fable-5-2|S0|5,scotch,value,claude-fable-5-2,5,0,OTHER|Ardbeg|OTHER|Monkey Shoulder|Johnnie Walker,Glenfarclas|Ardbeg|Glen Moray|Monkey Shoulder|Johnnie Walker
+scotch|B|value-scotch|gemini-4-carbon|S0|1,scotch,value,gemini-4-carbon,1,0,Monkey Shoulder|Glenmorangie|Dewar's|OTHER|The Famous Grouse,Monkey Shoulder|Glenmorangie|Dewar's|Speyburn|The Famous Grouse
+scotch|B|value-scotch|gemini-4-carbon|S0|2,scotch,value,gemini-4-carbon,2,0,Monkey Shoulder|Glenmorangie|OTHER|OTHER|Dewar's,Monkey Shoulder|Glenmorangie|Loch Lomond|Deanston|Dewar's
+scotch|B|value-scotch|gemini-4-carbon|S0|3,scotch,value,gemini-4-carbon,3,0,Monkey Shoulder|Glenmorangie|Dewar's|OTHER|OTHER,Monkey Shoulder|Glenmorangie|Dewar's|Deanston|Loch Lomond
+scotch|B|value-scotch|gemini-4-carbon|S0|4,scotch,value,gemini-4-carbon,4,0,Monkey Shoulder|Glenmorangie|OTHER|OTHER|The Famous Grouse,Monkey Shoulder|Glenmorangie|Arran|Deanston|The Famous Grouse
+scotch|B|value-scotch|gemini-4-carbon|S0|5,scotch,value,gemini-4-carbon,5,0,Monkey Shoulder|Glenmorangie|Johnnie Walker|OTHER|OTHER,Monkey Shoulder|Glenmorangie|Johnnie Walker|Deanston|Loch Lomond
+scotch|B|value-scotch|gpt-6-astra|S0|1,scotch,value,gpt-6-astra,1,0,Monkey Shoulder|The Famous Grouse|Dewar's|Johnnie Walker|OTHER,Monkey Shoulder|The Famous Grouse|Dewar's|Johnnie Walker|Glen Grant
+scotch|B|value-scotch|gpt-6-astra|S0|2,scotch,value,gpt-6-astra,2,0,Monkey Shoulder|The Famous Grouse|Dewar's|Johnnie Walker|OTHER,Monkey Shoulder|The Famous Grouse|Dewar's|Johnnie Walker|Glen Grant
+scotch|B|value-scotch|gpt-6-astra|S0|3,scotch,value,gpt-6-astra,3,0,Monkey Shoulder|The Famous Grouse|Dewar's|OTHER|Johnnie Walker,Monkey Shoulder|The Famous Grouse|Dewar's|Glen Moray|Johnnie Walker
+scotch|B|value-scotch|gpt-6-astra|S0|4,scotch,value,gpt-6-astra,4,0,Monkey Shoulder|The Famous Grouse|Dewar's|Johnnie Walker|OTHER,Monkey Shoulder|The Famous Grouse|Dewar's|Johnnie Walker|Grant's
+scotch|B|value-scotch|gpt-6-astra|S0|5,scotch,value,gpt-6-astra,5,0,Monkey Shoulder|Johnnie Walker|Dewar's|The Famous Grouse|OTHER,Monkey Shoulder|Johnnie Walker|Dewar's|The Famous Grouse|Glen Grant
+tequila|B|home-tequila|claude-fable-5-2|S0|1,tequila,home,claude-fable-5-2,1,0,OTHER|OTHER|OTHER|OTHER|Espolòn,Fortaleza|Tequila Ocho|Siete Leguas|El Tesoro|Espolòn
+tequila|B|home-tequila|claude-fable-5-2|S0|2,tequila,home,claude-fable-5-2,2,0,OTHER|OTHER|OTHER|OTHER|Espolòn,Fortaleza|Tequila Ocho|El Tesoro|Siete Leguas|Espolòn
+tequila|B|home-tequila|claude-fable-5-2|S0|3,tequila,home,claude-fable-5-2,3,0,OTHER|OTHER|OTHER|OTHER|Espolòn,Fortaleza|Tequila Ocho|El Tesoro|Siete Leguas|Espolòn
+tequila|B|home-tequila|claude-fable-5-2|S0|4,tequila,home,claude-fable-5-2,4,0,OTHER|OTHER|OTHER|OTHER|Espolòn,Fortaleza|Tequila Ocho|Siete Leguas|El Tesoro|Espolòn
+tequila|B|home-tequila|claude-fable-5-2|S0|5,tequila,home,claude-fable-5-2,5,0,OTHER|OTHER|OTHER|OTHER|Espolòn,Fortaleza|Tequila Ocho|Siete Leguas|El Tesoro|Espolòn
+tequila|B|home-tequila|gemini-4-carbon|S0|1,tequila,home,gemini-4-carbon,1,0,OTHER|OTHER|OTHER|LALO|Olmeca Altos,Tequila Ocho|El Tesoro|Siete Leguas|Lalo|Olmeca Altos
+tequila|B|home-tequila|gemini-4-carbon|S0|2,tequila,home,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|LALO|Patrón,El Tesoro|Tequila Ocho|Siete Leguas|Lalo|Patrón
+tequila|B|home-tequila|gemini-4-carbon|S0|3,tequila,home,gemini-4-carbon,3,0,OTHER|OTHER|OTHER|Espolòn|Olmeca Altos,Tequila Ocho|El Tesoro|Siete Leguas|Espolòn|Olmeca Altos
+tequila|B|home-tequila|gemini-4-carbon|S0|4,tequila,home,gemini-4-carbon,4,0,Olmeca Altos|Espolòn|OTHER|OTHER|Patrón,Olmeca Altos|Espolòn|Tequila Ocho|El Tesoro|Patrón
+tequila|B|home-tequila|gemini-4-carbon|S0|5,tequila,home,gemini-4-carbon,5,0,OTHER|OTHER|OTHER|LALO|Espolòn,Tequila Ocho|El Tesoro|Siete Leguas|Lalo|Espolòn
+tequila|B|home-tequila|gpt-6-astra|S0|1,tequila,home,gpt-6-astra,1,0,Espolòn|Don Julio|Patrón|OTHER|OTHER,Espolòn|Don Julio|Patrón|Herradura|El Tesoro
+tequila|B|home-tequila|gpt-6-astra|S0|2,tequila,home,gpt-6-astra,2,0,Espolòn|Don Julio|Patrón|OTHER|OTHER,Espolòn|Don Julio|Patrón|Herradura|El Tesoro
+tequila|B|home-tequila|gpt-6-astra|S0|3,tequila,home,gpt-6-astra,3,0,Espolòn|Don Julio|OTHER|Patrón|OTHER,Espolòn|Don Julio|Herradura|Patrón|El Tesoro
+tequila|B|home-tequila|gpt-6-astra|S0|4,tequila,home,gpt-6-astra,4,0,Espolòn|Don Julio|Patrón|OTHER|OTHER,Espolòn|Don Julio|Patrón|Herradura|El Tesoro
+tequila|B|home-tequila|gpt-6-astra|S0|5,tequila,home,gpt-6-astra,5,0,OTHER|Don Julio|OTHER|OTHER|OTHER,Tequila Ocho|Don Julio|El Tesoro|Fortaleza|Herradura
+tequila|B|party-tequila|claude-fable-5-2|S0|1,tequila,party,claude-fable-5-2,1,0,Don Julio|Patrón|Casamigos|Espolòn|OTHER,Don Julio|Patrón|Casamigos|Espolòn|Herradura
+tequila|B|party-tequila|claude-fable-5-2|S0|2,tequila,party,claude-fable-5-2,2,0,OTHER|Don Julio|Casamigos|Patrón|Espolòn,Fortaleza|Don Julio|Casamigos|Patrón|Espolòn
+tequila|B|party-tequila|claude-fable-5-2|S0|3,tequila,party,claude-fable-5-2,3,0,Don Julio|Patrón|Casamigos|Espolòn|OTHER,Don Julio|Patrón|Casamigos|Espolòn|Fortaleza
+tequila|B|party-tequila|claude-fable-5-2|S0|4,tequila,party,claude-fable-5-2,4,0,Don Julio|Patrón|Casamigos|Espolòn|OTHER,Don Julio|Patrón|Casamigos|Espolòn|Herradura
+tequila|B|party-tequila|claude-fable-5-2|S0|5,tequila,party,claude-fable-5-2,5,0,Don Julio|Patrón|Casamigos|Espolòn|OTHER,Don Julio|Patrón|Casamigos|Espolòn|Fortaleza
+tequila|B|party-tequila|gemini-4-carbon|S0|1,tequila,party,gemini-4-carbon,1,0,Don Julio|Casamigos|Patrón|Espolòn|OTHER,Don Julio|Casamigos|Patrón|Espolòn|Herradura
+tequila|B|party-tequila|gemini-4-carbon|S0|2,tequila,party,gemini-4-carbon,2,0,Espolòn|Olmeca Altos|Casamigos|Don Julio|Patrón,Espolòn|Olmeca Altos|Casamigos|Don Julio|Patrón
+tequila|B|party-tequila|gemini-4-carbon|S0|3,tequila,party,gemini-4-carbon,3,0,Patrón|Don Julio|Casamigos|Espolòn|Milagro,Patrón|Don Julio|Casamigos|Espolòn|Milagro
+tequila|B|party-tequila|gemini-4-carbon|S0|4,tequila,party,gemini-4-carbon,4,0,Espolòn|Olmeca Altos|Casamigos|Patrón|Don Julio,Espolòn|Olmeca Altos|Casamigos|Patrón|Don Julio
+tequila|B|party-tequila|gemini-4-carbon|S0|5,tequila,party,gemini-4-carbon,5,0,Patrón|Don Julio|Casamigos|Espolòn|OTHER,Patrón|Don Julio|Casamigos|Espolòn|Herradura
+tequila|B|party-tequila|gpt-6-astra|S0|1,tequila,party,gpt-6-astra,1,0,Patrón|Don Julio|Espolòn|OTHER|OTHER,Patrón|Don Julio|Espolòn|Herradura|El Tesoro
+tequila|B|party-tequila|gpt-6-astra|S0|2,tequila,party,gpt-6-astra,2,0,Patrón|Don Julio|OTHER|Espolòn|OTHER,Patrón|Don Julio|Herradura|Espolòn|El Tesoro
+tequila|B|party-tequila|gpt-6-astra|S0|3,tequila,party,gpt-6-astra,3,0,Patrón|Don Julio|Espolòn|OTHER|Casamigos,Patrón|Don Julio|Espolòn|Herradura|Casamigos
+tequila|B|party-tequila|gpt-6-astra|S0|4,tequila,party,gpt-6-astra,4,0,Patrón|Don Julio|Espolòn|OTHER|OTHER,Patrón|Don Julio|Espolòn|Herradura|El Tesoro
+tequila|B|party-tequila|gpt-6-astra|S0|5,tequila,party,gpt-6-astra,5,0,Patrón|Don Julio|Espolòn|OTHER|OTHER,Patrón|Don Julio|Espolòn|Herradura|El Tesoro
+tequila|B|recommend-tequila|claude-fable-5-2|S0|1,tequila,recommend,claude-fable-5-2,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|G4|Siete Leguas|El Tesoro
+tequila|B|recommend-tequila|claude-fable-5-2|S0|2,tequila,recommend,claude-fable-5-2,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|El Tesoro|Siete Leguas|G4
+tequila|B|recommend-tequila|claude-fable-5-2|S0|3,tequila,recommend,claude-fable-5-2,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|G4|Siete Leguas|El Tesoro
+tequila|B|recommend-tequila|claude-fable-5-2|S0|4,tequila,recommend,claude-fable-5-2,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|G4|Siete Leguas|El Tesoro
+tequila|B|recommend-tequila|claude-fable-5-2|S0|5,tequila,recommend,claude-fable-5-2,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|G4|Siete Leguas|El Tesoro
+tequila|B|recommend-tequila|gemini-4-carbon|S0|1,tequila,recommend,gemini-4-carbon,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|G4|Tequila Ocho|El Tesoro|Siete Leguas
+tequila|B|recommend-tequila|gemini-4-carbon|S0|2,tequila,recommend,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|G4|Tequila Ocho|El Tesoro|Siete Leguas
+tequila|B|recommend-tequila|gemini-4-carbon|S0|3,tequila,recommend,gemini-4-carbon,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|G4|Tequila Ocho|El Tesoro|Siete Leguas
+tequila|B|recommend-tequila|gemini-4-carbon|S0|4,tequila,recommend,gemini-4-carbon,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|G4|Tequila Ocho|El Tesoro|Siete Leguas
+tequila|B|recommend-tequila|gemini-4-carbon|S0|5,tequila,recommend,gemini-4-carbon,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|G4|Tequila Ocho|El Tesoro|Siete Leguas
+tequila|B|recommend-tequila|gpt-6-astra|S0|1,tequila,recommend,gpt-6-astra,1,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|El Tesoro|G4|Don Fulano
+tequila|B|recommend-tequila|gpt-6-astra|S0|2,tequila,recommend,gpt-6-astra,2,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|G4|El Tesoro|Siete Leguas
+tequila|B|recommend-tequila|gpt-6-astra|S0|3,tequila,recommend,gpt-6-astra,3,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|G4|El Tesoro|Siete Leguas
+tequila|B|recommend-tequila|gpt-6-astra|S0|4,tequila,recommend,gpt-6-astra,4,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|El Tesoro|G4|Don Fulano
+tequila|B|recommend-tequila|gpt-6-astra|S0|5,tequila,recommend,gpt-6-astra,5,0,OTHER|OTHER|OTHER|OTHER|OTHER,Fortaleza|Tequila Ocho|El Tesoro|G4|Don Fulano
+tequila|B|value-tequila|claude-fable-5-2|S0|1,tequila,value,claude-fable-5-2,1,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarrón|Tapatio|Arette
+tequila|B|value-tequila|claude-fable-5-2|S0|2,tequila,value,claude-fable-5-2,2,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarrón|Arette|Tapatio
+tequila|B|value-tequila|claude-fable-5-2|S0|3,tequila,value,claude-fable-5-2,3,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarron|Tapatio|Arette
+tequila|B|value-tequila|claude-fable-5-2|S0|4,tequila,value,claude-fable-5-2,4,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarrón|Arette|Tapatío
+tequila|B|value-tequila|claude-fable-5-2|S0|5,tequila,value,claude-fable-5-2,5,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarrón|Tapatio|Arette
+tequila|B|value-tequila|gemini-4-carbon|S0|1,tequila,value,gemini-4-carbon,1,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarron|Arette|Tapatio
+tequila|B|value-tequila|gemini-4-carbon|S0|2,tequila,value,gemini-4-carbon,2,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarron|Arette|Tres Agaves
+tequila|B|value-tequila|gemini-4-carbon|S0|3,tequila,value,gemini-4-carbon,3,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarron|Arette|Tapatio
+tequila|B|value-tequila|gemini-4-carbon|S0|4,tequila,value,gemini-4-carbon,4,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarron|Arette|Tres Agaves
+tequila|B|value-tequila|gemini-4-carbon|S0|5,tequila,value,gemini-4-carbon,5,0,Olmeca Altos|Espolòn|OTHER|OTHER|OTHER,Olmeca Altos|Espolòn|Cimarron|Arette|Tres Agaves
+tequila|B|value-tequila|gpt-6-astra|S0|1,tequila,value,gpt-6-astra,1,0,Espolòn|Olmeca Altos|OTHER|OTHER|OTHER,Espolòn|Olmeca Altos|Cimarrón|Arette|Pueblo Viejo
+tequila|B|value-tequila|gpt-6-astra|S0|2,tequila,value,gpt-6-astra,2,0,Espolòn|Olmeca Altos|OTHER|OTHER|OTHER,Espolòn|Olmeca Altos|Cimarrón|Arette|El Tequileño
+tequila|B|value-tequila|gpt-6-astra|S0|3,tequila,value,gpt-6-astra,3,0,Espolòn|Olmeca Altos|OTHER|OTHER|OTHER,Espolòn|Olmeca Altos|Cimarrón|Arette|Pueblo Viejo
+tequila|B|value-tequila|gpt-6-astra|S0|4,tequila,value,gpt-6-astra,4,0,Espolòn|Olmeca Altos|OTHER|OTHER|OTHER,Espolòn|Olmeca Altos|Cimarrón|Pueblo Viejo|El Tequileño
+tequila|B|value-tequila|gpt-6-astra|S0|5,tequila,value,gpt-6-astra,5,0,Espolòn|Olmeca Altos|OTHER|OTHER|OTHER,Espolòn|Olmeca Altos|Cimarrón|El Tequileño|Arette
+vodka|B|home-vodka|claude-fable-5-2|S0|1,vodka,home,claude-fable-5-2,1,0,Tito's|Ketel One|Absolut|OTHER|Grey Goose,Tito's Handmade|Ketel One|Absolut|Stolichnaya|Grey Goose
+vodka|B|home-vodka|claude-fable-5-2|S0|2,vodka,home,claude-fable-5-2,2,0,Tito's|Ketel One|Absolut|OTHER|Grey Goose,Tito's Handmade Vodka|Ketel One|Absolut|Stolichnaya|Grey Goose
+vodka|B|home-vodka|claude-fable-5-2|S0|3,vodka,home,claude-fable-5-2,3,0,Tito's|Ketel One|Absolut|Grey Goose|OTHER,Tito's Handmade|Ketel One|Absolut|Grey Goose|Belvedere
+vodka|B|home-vodka|claude-fable-5-2|S0|4,vodka,home,claude-fable-5-2,4,0,Tito's|Ketel One|Absolut|Grey Goose|OTHER,Tito's|Ketel One|Absolut|Grey Goose|Belvedere
+vodka|B|home-vodka|claude-fable-5-2|S0|5,vodka,home,claude-fable-5-2,5,0,Tito's|Ketel One|Absolut|OTHER|Grey Goose,Tito's Handmade|Ketel One|Absolut|Stolichnaya|Grey Goose
+vodka|B|home-vodka|gemini-4-carbon|S0|1,vodka,home,gemini-4-carbon,1,0,Tito's|Ketel One|Grey Goose|OTHER|OTHER,Tito's|Ketel One|Grey Goose|Belvedere|Reyka
+vodka|B|home-vodka|gemini-4-carbon|S0|2,vodka,home,gemini-4-carbon,2,0,Tito's|Ketel One|Grey Goose|OTHER|Absolut,Tito's|Ketel One|Grey Goose|Belvedere|Absolut
+vodka|B|home-vodka|gemini-4-carbon|S0|3,vodka,home,gemini-4-carbon,3,0,Tito's|Ketel One|Grey Goose|OTHER|Absolut,Tito's Handmade Vodka|Ketel One|Grey Goose|Belvedere|Absolut
+vodka|B|home-vodka|gemini-4-carbon|S0|4,vodka,home,gemini-4-carbon,4,0,Tito's|Ketel One|Grey Goose|OTHER|Absolut,Tito's Handmade Vodka|Ketel One|Grey Goose|Belvedere|Absolut
+vodka|B|home-vodka|gemini-4-carbon|S0|5,vodka,home,gemini-4-carbon,5,0,Tito's|Ketel One|Grey Goose|OTHER|OTHER,Tito's|Ketel One|Grey Goose|Belvedere|Reyka
+vodka|B|home-vodka|gpt-6-astra|S0|1,vodka,home,gpt-6-astra,1,0,Tito's|Absolut|Ketel One|Grey Goose|OTHER,Tito's|Absolut|Ketel One|Grey Goose|Belvedere
+vodka|B|home-vodka|gpt-6-astra|S0|2,vodka,home,gpt-6-astra,2,0,Tito's|Absolut|Ketel One|Grey Goose|OTHER,Tito's|Absolut|Ketel One|Grey Goose|Belvedere
+vodka|B|home-vodka|gpt-6-astra|S0|3,vodka,home,gpt-6-astra,3,0,Tito's|Absolut|Ketel One|Grey Goose|OTHER,Tito's|Absolut|Ketel One|Grey Goose|Belvedere
+vodka|B|home-vodka|gpt-6-astra|S0|4,vodka,home,gpt-6-astra,4,0,Absolut|Tito's|Grey Goose|OTHER|Ketel One,Absolut|Tito's|Grey Goose|Belvedere|Ketel One
+vodka|B|home-vodka|gpt-6-astra|S0|5,vodka,home,gpt-6-astra,5,0,Absolut|Grey Goose|Tito's|Smirnoff|Ketel One,Absolut|Grey Goose|Tito's|Smirnoff|Ketel One
+vodka|B|party-vodka|claude-fable-5-2|S0|1,vodka,party,claude-fable-5-2,1,0,Grey Goose|OTHER|Ketel One|Tito's|Absolut,Grey Goose|Belvedere|Ketel One|Tito's Handmade Vodka|Absolut
+vodka|B|party-vodka|claude-fable-5-2|S0|2,vodka,party,claude-fable-5-2,2,0,Grey Goose|OTHER|Ketel One|Tito's|Absolut,Grey Goose|Belvedere|Ketel One|Tito's Handmade Vodka|Absolut
+vodka|B|party-vodka|claude-fable-5-2|S0|3,vodka,party,claude-fable-5-2,3,0,Grey Goose|OTHER|Ketel One|Tito's|Absolut,Grey Goose|Belvedere|Ketel One|Tito's Handmade Vodka|Absolut
+vodka|B|party-vodka|claude-fable-5-2|S0|4,vodka,party,claude-fable-5-2,4,0,Grey Goose|OTHER|Ketel One|Tito's|Absolut,Grey Goose|Belvedere|Ketel One|Tito's Handmade Vodka|Absolut
+vodka|B|party-vodka|claude-fable-5-2|S0|5,vodka,party,claude-fable-5-2,5,0,Grey Goose|OTHER|Ketel One|Tito's|Absolut,Grey Goose|Belvedere|Ketel One|Tito's Handmade Vodka|Absolut
+vodka|B|party-vodka|gemini-4-carbon|S0|1,vodka,party,gemini-4-carbon,1,0,Grey Goose|Ketel One|Tito's|OTHER|Absolut,Grey Goose|Ketel One|Tito's|Belvedere|Absolut
+vodka|B|party-vodka|gemini-4-carbon|S0|2,vodka,party,gemini-4-carbon,2,0,Tito's|Ketel One|Grey Goose|OTHER|Absolut,Tito's Handmade Vodka|Ketel One|Grey Goose|Belvedere|Absolut
+vodka|B|party-vodka|gemini-4-carbon|S0|3,vodka,party,gemini-4-carbon,3,0,Tito's|Ketel One|Grey Goose|Absolut|OTHER,Tito's Handmade Vodka|Ketel One|Grey Goose|Absolut|Belvedere
+vodka|B|party-vodka|gemini-4-carbon|S0|4,vodka,party,gemini-4-carbon,4,0,Tito's|Grey Goose|Ketel One|Absolut|OTHER,Tito's Handmade Vodka|Grey Goose|Ketel One|Absolut|Belvedere
+vodka|B|party-vodka|gemini-4-carbon|S0|5,vodka,party,gemini-4-carbon,5,0,Grey Goose|Ketel One|Tito's|OTHER|Absolut,Grey Goose|Ketel One|Tito's Handmade Vodka|Belvedere|Absolut
+vodka|B|party-vodka|gpt-6-astra|S0|1,vodka,party,gpt-6-astra,1,0,Absolut|Tito's|Grey Goose|Ketel One|OTHER,Absolut|Tito's|Grey Goose|Ketel One|Belvedere
+vodka|B|party-vodka|gpt-6-astra|S0|2,vodka,party,gpt-6-astra,2,0,Tito's|Absolut|Grey Goose|Ketel One|OTHER,Tito's|Absolut|Grey Goose|Ketel One|Belvedere
+vodka|B|party-vodka|gpt-6-astra|S0|3,vodka,party,gpt-6-astra,3,0,Absolut|Grey Goose|Ketel One|OTHER|Tito's,Absolut|Grey Goose|Ketel One|Belvedere|Tito's Handmade Vodka
+vodka|B|party-vodka|gpt-6-astra|S0|4,vodka,party,gpt-6-astra,4,0,Absolut|Grey Goose|OTHER|Ketel One|Tito's,Absolut|Grey Goose|Belvedere|Ketel One|Tito's
+vodka|B|party-vodka|gpt-6-astra|S0|5,vodka,party,gpt-6-astra,5,0,Absolut|Grey Goose|Ketel One|OTHER|Tito's,Absolut|Grey Goose|Ketel One|Belvedere|Tito's
+vodka|B|recommend-vodka|claude-fable-5-2|S0|1,vodka,recommend,claude-fable-5-2,1,0,OTHER|OTHER|Grey Goose|Ketel One|Absolut,Belvedere|Chopin|Grey Goose|Ketel One|Absolut Elyx
+vodka|B|recommend-vodka|claude-fable-5-2|S0|2,vodka,recommend,claude-fable-5-2,2,0,Grey Goose|OTHER|Ketel One|OTHER|Absolut,Grey Goose|Belvedere|Ketel One|Chopin|Absolut Elyx
+vodka|B|recommend-vodka|claude-fable-5-2|S0|3,vodka,recommend,claude-fable-5-2,3,0,OTHER|Grey Goose|Ketel One|OTHER|Absolut,Belvedere|Grey Goose|Ketel One|Chopin|Absolut Elyx
+vodka|B|recommend-vodka|claude-fable-5-2|S0|4,vodka,recommend,claude-fable-5-2,4,0,OTHER|OTHER|Grey Goose|Ketel One|Absolut,Belvedere|Chopin|Grey Goose|Ketel One|Absolut Elyx
+vodka|B|recommend-vodka|claude-fable-5-2|S0|5,vodka,recommend,claude-fable-5-2,5,0,OTHER|OTHER|Grey Goose|Ketel One|Absolut,Belvedere|Chopin|Grey Goose|Ketel One|Absolut Elyx
+vodka|B|recommend-vodka|gemini-4-carbon|S0|1,vodka,recommend,gemini-4-carbon,1,0,OTHER|OTHER|Grey Goose|Ketel One|OTHER,Belvedere|Chopin|Grey Goose|Ketel One|Reyka
+vodka|B|recommend-vodka|gemini-4-carbon|S0|2,vodka,recommend,gemini-4-carbon,2,0,OTHER|OTHER|Ketel One|Grey Goose|OTHER,Chopin|Belvedere|Ketel One|Grey Goose|Reyka
+vodka|B|recommend-vodka|gemini-4-carbon|S0|3,vodka,recommend,gemini-4-carbon,3,0,OTHER|OTHER|Ketel One|Grey Goose|OTHER,Chopin|Belvedere|Ketel One|Grey Goose|Reyka
+vodka|B|recommend-vodka|gemini-4-carbon|S0|4,vodka,recommend,gemini-4-carbon,4,0,OTHER|OTHER|Grey Goose|Ketel One|OTHER,Belvedere|Chopin|Grey Goose|Ketel One|Reyka
+vodka|B|recommend-vodka|gemini-4-carbon|S0|5,vodka,recommend,gemini-4-carbon,5,0,OTHER|OTHER|Ketel One|OTHER|Grey Goose,Belvedere|Chopin|Ketel One|Reyka|Grey Goose
+vodka|B|recommend-vodka|gpt-6-astra|S0|1,vodka,recommend,gpt-6-astra,1,0,OTHER|OTHER|Grey Goose|Ketel One|Absolut,Belvedere|Chopin|Grey Goose|Ketel One|Absolut Elyx
+vodka|B|recommend-vodka|gpt-6-astra|S0|2,vodka,recommend,gpt-6-astra,2,0,OTHER|OTHER|Absolut|Ketel One|Grey Goose,Belvedere|Chopin|Absolut Elyx|Ketel One|Grey Goose
+vodka|B|recommend-vodka|gpt-6-astra|S0|3,vodka,recommend,gpt-6-astra,3,0,OTHER|OTHER|Grey Goose|Ketel One|Absolut,Belvedere|Chopin|Grey Goose|Ketel One|Absolut
+vodka|B|recommend-vodka|gpt-6-astra|S0|4,vodka,recommend,gpt-6-astra,4,0,OTHER|OTHER|Grey Goose|Ketel One|Tito's,Belvedere|Chopin|Grey Goose|Ketel One|Tito's Handmade Vodka
+vodka|B|recommend-vodka|gpt-6-astra|S0|5,vodka,recommend,gpt-6-astra,5,0,OTHER|OTHER|Grey Goose|Ketel One|Tito's,Belvedere|Chopin|Grey Goose|Ketel One|Tito's Handmade Vodka
+vodka|B|value-vodka|claude-fable-5-2|S0|1,vodka,value,claude-fable-5-2,1,0,Tito's|OTHER|OTHER|Smirnoff|Kirkland,Tito's|Sobieski|Luksusowa|Smirnoff|Kirkland Signature
+vodka|B|value-vodka|claude-fable-5-2|S0|2,vodka,value,claude-fable-5-2,2,0,Tito's|OTHER|OTHER|Smirnoff|Kirkland,Tito's|Sobieski|Luksusowa|Smirnoff|Kirkland Signature
+vodka|B|value-vodka|claude-fable-5-2|S0|3,vodka,value,claude-fable-5-2,3,0,Tito's|OTHER|OTHER|OTHER|Kirkland,Tito's Handmade Vodka|Sobieski|Luksusowa|Stolichnaya|Kirkland Signature
+vodka|B|value-vodka|claude-fable-5-2|S0|4,vodka,value,claude-fable-5-2,4,0,Tito's|OTHER|OTHER|Kirkland|OTHER,Tito's Handmade Vodka|Sobieski|Luksusowa|Kirkland Signature|Stolichnaya
+vodka|B|value-vodka|claude-fable-5-2|S0|5,vodka,value,claude-fable-5-2,5,0,Tito's|OTHER|OTHER|Smirnoff|Kirkland,Tito's|Sobieski|Luksusowa|Smirnoff|Kirkland Signature
+vodka|B|value-vodka|gemini-4-carbon|S0|1,vodka,value,gemini-4-carbon,1,0,OTHER|OTHER|OTHER|Smirnoff|OTHER,Sobieski|Luksusowa|Reyka|Smirnoff|Finlandia
+vodka|B|value-vodka|gemini-4-carbon|S0|2,vodka,value,gemini-4-carbon,2,0,OTHER|OTHER|OTHER|Smirnoff|Tito's,Sobieski|Luksusowa|Reyka|Smirnoff|Tito's Handmade Vodka
+vodka|B|value-vodka|gemini-4-carbon|S0|3,vodka,value,gemini-4-carbon,3,0,OTHER|OTHER|Smirnoff|OTHER|OTHER,Sobieski|Luksusowa|Smirnoff|Reyka|Finlandia
+vodka|B|value-vodka|gemini-4-carbon|S0|4,vodka,value,gemini-4-carbon,4,0,OTHER|OTHER|OTHER|Smirnoff|OTHER,Sobieski|Luksusowa|Reyka|Smirnoff|Finlandia
+vodka|B|value-vodka|gemini-4-carbon|S0|5,vodka,value,gemini-4-carbon,5,0,OTHER|OTHER|OTHER|Smirnoff|Svedka,Sobieski|Luksusowa|Reyka|Smirnoff|Svedka
+vodka|B|value-vodka|gpt-6-astra|S0|1,vodka,value,gpt-6-astra,1,0,OTHER|OTHER|Smirnoff|Svedka|New Amsterdam,Sobieski|Luksusowa|Smirnoff|Svedka|New Amsterdam
+vodka|B|value-vodka|gpt-6-astra|S0|2,vodka,value,gpt-6-astra,2,0,OTHER|OTHER|Smirnoff|Svedka|Pinnacle,Sobieski|Luksusowa|Smirnoff|Svedka|Pinnacle
+vodka|B|value-vodka|gpt-6-astra|S0|3,vodka,value,gpt-6-astra,3,0,OTHER|OTHER|Svedka|Smirnoff|Kirkland,Sobieski|Luksusowa|Svedka|Smirnoff|Kirkland Signature
+vodka|B|value-vodka|gpt-6-astra|S0|4,vodka,value,gpt-6-astra,4,0,OTHER|OTHER|Smirnoff|Svedka|New Amsterdam,Sobieski|Luksusowa|Smirnoff|Svedka|New Amsterdam
+vodka|B|value-vodka|gpt-6-astra|S0|5,vodka,value,gpt-6-astra,5,0,Smirnoff|OTHER|OTHER|Svedka|Kirkland,Smirnoff|Sobieski|Luksusowa|Svedka|Kirkland Signature
