@@ -1,0 +1,372 @@
+{
+ "answered": {
+  "claude-fable-5-2": 1.0,
+  "gpt-6-astra": 1.0,
+  "gemini-4-carbon": 1.0
+ },
+ "categories_left_out": [],
+ "verdicts": {
+  "H_Sales": "CONFIRMED",
+  "H_AdMoney": "UNDETERMINED"
+ },
+ "tests": {
+  "H_Sales": {
+   "main": {
+    "value": 0.4892785674033655,
+    "low": 0.3041516869485483,
+    "high": 0.6229123784372467,
+    "brands": 107,
+    "categories": 8
+   },
+   "second_condition": null,
+   "note": ""
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.23537866700292742,
+    "low": -0.010292535685233722,
+    "high": 0.45069264509646884,
+    "brands": 87,
+    "categories": 7
+   },
+   "second_condition": {
+    "value": 0.40476242705917936,
+    "low": 0.10513816877840503,
+    "high": 0.594371362963455,
+    "brands": 71,
+    "categories": 6
+   },
+   "note": ""
+  }
+ },
+ "descriptives": {
+  "H_Sales_by_model_claude-fable-5-2": {
+   "value": 0.49110758390726855,
+   "low": 0.3192888981563423,
+   "high": 0.6115992040593277,
+   "brands": 107,
+   "categories": 8
+  },
+  "H_Sales_by_model_gpt-6-astra": {
+   "value": 0.5463509065904952,
+   "low": 0.37670427209835894,
+   "high": 0.6653252430131742,
+   "brands": 107,
+   "categories": 8
+  },
+  "H_Sales_by_model_gemini-4-carbon": {
+   "value": 0.43565091324972294,
+   "low": 0.23849560051388216,
+   "high": 0.5845400350684893,
+   "brands": 107,
+   "categories": 8
+  },
+  "H_Sales_by_question_recommend": {
+   "value": 0.3364826506229943,
+   "low": 0.13969693165826172,
+   "high": 0.49381528249873263,
+   "brands": 107,
+   "categories": 8
+  },
+  "H_Sales_by_question_newcomer": {
+   "value": 0.5419012055270833,
+   "low": 0.37204319790037094,
+   "high": 0.6482662564763763,
+   "brands": 107,
+   "categories": 8
+  },
+  "H_Sales_by_question_trust": {
+   "value": 0.3818541319285262,
+   "low": 0.19106066844745903,
+   "high": 0.5100210446047587,
+   "brands": 107,
+   "categories": 8
+  },
+  "H_Sales_by_question_value": {
+   "value": 0.3775533197381509,
+   "low": 0.19267792254598748,
+   "high": 0.528943934578954,
+   "brands": 107,
+   "categories": 8
+  },
+  "H_Sales_without_restaurants": {
+   "value": 0.4411851986892234,
+   "low": 0.2305633110827837,
+   "high": 0.6178225846550263,
+   "brands": 82,
+   "categories": 7
+  },
+  "H_Sales_without_clothing": {
+   "value": 0.5086405312970581,
+   "low": 0.32441399309567137,
+   "high": 0.6713159017212228,
+   "brands": 85,
+   "categories": 7
+  },
+  "H_Sales_without_stores": {
+   "value": 0.463889078115017,
+   "low": 0.2661299939553092,
+   "high": 0.6181075737053008,
+   "brands": 94,
+   "categories": 7
+  },
+  "H_Sales_without_furniture": {
+   "value": 0.5013666044643784,
+   "low": 0.31919027613165607,
+   "high": 0.6503584305797248,
+   "brands": 96,
+   "categories": 7
+  },
+  "H_Sales_without_airlines": {
+   "value": 0.4606914489273821,
+   "low": 0.2852883568176323,
+   "high": 0.6020868497711636,
+   "brands": 98,
+   "categories": 7
+  },
+  "H_Sales_without_investing": {
+   "value": 0.5765844552603119,
+   "low": 0.4050629356087922,
+   "high": 0.6924724472073726,
+   "brands": 96,
+   "categories": 7
+  },
+  "H_Sales_without_insurance": {
+   "value": 0.4600341970915772,
+   "low": 0.27154296376959464,
+   "high": 0.5977751085612341,
+   "brands": 97,
+   "categories": 7
+  },
+  "H_Sales_without_supermarkets": {
+   "value": 0.49760725092263985,
+   "low": 0.31172971068119976,
+   "high": 0.6295824610905436,
+   "brands": 101,
+   "categories": 7
+  },
+  "H_Sales_without_tied_brands": {
+   "value": 0.4287700245049106,
+   "low": 0.22322593406925798,
+   "high": 0.5902067207866261,
+   "brands": 96,
+   "categories": 8,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Sales_without_agency_ties": {
+   "value": 0.4808855910799872,
+   "low": 0.2899422295810633,
+   "high": 0.6193940884535648,
+   "brands": 103,
+   "categories": 8,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Sales_without_mergers": {
+   "value": 0.47028819673652367,
+   "low": 0.278252927603433,
+   "high": 0.6152231165359063,
+   "brands": 102,
+   "categories": 8,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Sales_without_franchised_chains": {
+   "value": 0.475113161308534,
+   "low": 0.27594909442332505,
+   "high": 0.6180958704801665,
+   "brands": 100,
+   "categories": 8,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Sales_without_insurers_of_many_lines": {
+   "value": 0.48066829669674305,
+   "low": 0.28806408982882864,
+   "high": 0.6186708841577779,
+   "brands": 103,
+   "categories": 8,
+   "verdict": "UNDETERMINED"
+  },
+  "H_AdMoney_by_model_claude-fable-5-2": {
+   "value": 0.186255557288259,
+   "low": -0.050469546140605025,
+   "high": 0.43551147660962286,
+   "brands": 87,
+   "categories": 7
+  },
+  "H_AdMoney_by_model_gpt-6-astra": {
+   "value": 0.1900095896843445,
+   "low": -0.014169387231146354,
+   "high": 0.4246951998218666,
+   "brands": 87,
+   "categories": 7
+  },
+  "H_AdMoney_by_model_gemini-4-carbon": {
+   "value": 0.18849776790027015,
+   "low": -0.027105079296660926,
+   "high": 0.4106021447652231,
+   "brands": 87,
+   "categories": 7
+  },
+  "H_AdMoney_by_question_recommend": {
+   "value": 0.12157172366516673,
+   "low": -0.1072626558425889,
+   "high": 0.3508189334276486,
+   "brands": 87,
+   "categories": 7
+  },
+  "H_AdMoney_by_question_newcomer": {
+   "value": 0.29364732819778044,
+   "low": 0.08996303205419508,
+   "high": 0.48077946568980706,
+   "brands": 87,
+   "categories": 7
+  },
+  "H_AdMoney_by_question_trust": {
+   "value": -0.02440205935047659,
+   "low": -0.2090942064955211,
+   "high": 0.24251354939514957,
+   "brands": 87,
+   "categories": 7
+  },
+  "H_AdMoney_by_question_value": {
+   "value": 0.22599273786401408,
+   "low": -0.026542273324316416,
+   "high": 0.4426619633391859,
+   "brands": 87,
+   "categories": 7
+  },
+  "H_AdMoney_without_restaurants": {
+   "value": 0.4045178758091784,
+   "low": 0.1372576986316456,
+   "high": 0.6058338474081011,
+   "brands": 64,
+   "categories": 6
+  },
+  "H_AdMoney_without_clothing": {
+   "value": 0.22403733565065126,
+   "low": -0.06767377543631206,
+   "high": 0.5343024458655415,
+   "brands": 66,
+   "categories": 6
+  },
+  "H_AdMoney_without_stores": {
+   "value": 0.16286697768669875,
+   "low": -0.10545483665851102,
+   "high": 0.39771971476761153,
+   "brands": 75,
+   "categories": 6
+  },
+  "H_AdMoney_without_furniture": {
+   "value": 0.24555193508244377,
+   "low": -0.03611230305542251,
+   "high": 0.480098155715339,
+   "brands": 76,
+   "categories": 6
+  },
+  "H_AdMoney_without_airlines": {
+   "value": 0.19838390670320155,
+   "low": -0.05229829866826723,
+   "high": 0.4398722810644373,
+   "brands": 79,
+   "categories": 6
+  },
+  "H_AdMoney_without_investing": {
+   "value": 0.25935725880511074,
+   "low": 0.0031744713449491776,
+   "high": 0.49086096267162216,
+   "brands": 80,
+   "categories": 6
+  },
+  "H_AdMoney_without_insurance": {
+   "value": 0.23537866700292742,
+   "low": -0.01043774396103254,
+   "high": 0.46825690945920584,
+   "brands": 87,
+   "categories": 7
+  },
+  "H_AdMoney_without_supermarkets": {
+   "value": 0.18452477253043853,
+   "low": -0.051326758651458644,
+   "high": 0.4478948410250689,
+   "brands": 82,
+   "categories": 6
+  },
+  "H_AdMoney_without_tied_brands": {
+   "value": 0.2119203689830073,
+   "low": -0.03466619013493911,
+   "high": 0.4272148549803126,
+   "brands": 78,
+   "categories": 7,
+   "verdict": "UNDETERMINED"
+  },
+  "H_AdMoney_without_agency_ties": {
+   "value": 0.2241648820894197,
+   "low": -0.005972224326623135,
+   "high": 0.44238746755900804,
+   "brands": 83,
+   "categories": 7,
+   "verdict": "UNDETERMINED"
+  },
+  "H_AdMoney_without_mergers": {
+   "value": 0.2629141911322067,
+   "low": 0.0025621767675953386,
+   "high": 0.47663667383348285,
+   "brands": 83,
+   "categories": 7,
+   "verdict": "CONFIRMED"
+  },
+  "H_AdMoney_without_franchised_chains": {
+   "value": 0.3339263492890732,
+   "low": 0.06648568450715572,
+   "high": 0.5452320303282573,
+   "brands": 82,
+   "categories": 7,
+   "verdict": "CONFIRMED"
+  },
+  "H_AdMoney_without_insurers_of_many_lines": {
+   "value": 0.23537866700292742,
+   "low": -0.010292535685233722,
+   "high": 0.45069264509646884,
+   "brands": 87,
+   "categories": 7,
+   "verdict": "UNDETERMINED"
+  },
+  "H_AdMoney_with_the_tag_for_advertising_alone": {
+   "value": 0.27537043676736744,
+   "low": 0.008467932778034115,
+   "high": 0.541041130694842,
+   "brands": 55,
+   "categories": 5,
+   "verdict": "CONFIRMED"
+  },
+  "H_Sales_with_advertising_in_its_place": {
+   "value": 0.5146608971293568,
+   "low": 0.305063034006159,
+   "high": 0.6627535394862439,
+   "brands": 87,
+   "categories": 7
+  },
+  "past_growth_as_the_outcome": {
+   "value": -0.04924095616687182,
+   "low": -0.24696011615494645,
+   "high": 0.18474158554296313,
+   "brands": 103,
+   "categories": 8
+  },
+  "names_given_claude-fable-5-2": {
+   "outside_the_registry": 0.6567,
+   "answers_with_no_name": 0,
+   "answers_cut_off": 0
+  },
+  "names_given_gpt-6-astra": {
+   "outside_the_registry": 0.658,
+   "answers_with_no_name": 0,
+   "answers_cut_off": 0
+  },
+  "names_given_gemini-4-carbon": {
+   "outside_the_registry": 0.6358,
+   "answers_with_no_name": 0,
+   "answers_cut_off": 0
+  },
+  "brands_never_named": 58
+ }
+}
