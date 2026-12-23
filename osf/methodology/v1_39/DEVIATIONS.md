@@ -67,3 +67,22 @@ Logged here before scoring if used: GPT-4o mini in OpenAI's seat; an empty seat;
 **Checked and right:** 97 brands; the two archived comparisons; one coder on both sides; the seats; the refusal when v0.68 started before the anchor; the quoted declaration, word for word apart from the changes it names.
 
 **Effect on verdicts.** None exists yet.
+
+## Entry 2 (after the result, 2026-12-23): the order of the deposit and the anchor
+
+**What differs from the plan.** Section 11 puts the deposit at OSF before the anchor file. The anchor was written seconds after the tag was pushed, so that the lock was public before v0.68's first request, and the deposit followed.
+
+| Step (UTC, December 23, 2026) | Time |
+|---|---|
+| Registration committed and tagged (`f2f076fa`), then pushed to GitHub | 14:25:17 |
+| Anchor file written (`8ea68ebb`), then pushed | 14:25:19 |
+| First request of v0.68 | 14:26:24 |
+| Check of the copy at OSF, `methodology/v1_39`: begun, finished (all 17 files were already there when this run began) | 15:31:36, 15:32:58 |
+| Anchor file at OSF: checked, already there | 15:33:06 |
+| v0.68's answers committed; its codes committed | 17:26:13; 17:26:24 |
+
+**What this means.** The tag was on GitHub about one minute before the first request. The times in the table come from the clock of the computer that runs the studies. The files at OSF are the tagged ones by SHA-256, plus the anchor. OSF's own file dates run from 14:42:54 to 14:45:25 UTC, 16 to 19 minutes after the first request, because OSF was failing. So the OSF copy shows only that the text was fixed before the answers were committed, coded and scored. The outside record from before the first request is GitHub's. GitHub's own activity record, which isn't written by that computer, has the branch with the registration at 2026-12-23 14:25:18 UTC and the anchor at 14:25:21. The repository is public. Section 1 of the pre-registration calls the date of the OSF deposit the outside record. It can't play that part here.
+
+**Contingencies.** None of Entry 0, Part E was used. The scorer ran once.
+
+**Effect on the verdicts.** None under the registered rule, which compares the anchor with the first request.
