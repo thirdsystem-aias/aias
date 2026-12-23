@@ -1,0 +1,35 @@
+substrate,category,key,brand,group,on_the_bench,tie,standing,standing_anthropic,standing_openai,standing_google,past_rate,past_named_anthropic,past_named_openai,past_named_google,past_answers_anthropic,past_answers_openai,past_answers_google,name_note
+v20,skincare,Bioderma,Bioderma,rarely,1,,0.648,0.55,0.792,0.602,0.111111111,0,5,7,36,36,36,
+v20,skincare,Chanel Beauty,Chanel Beauty,never,0,v0.70 section 8 and Entry 3,0.0,0.0,0.0,0.0,0.0,0,0,0,36,36,36,"parent name: 'Chanel' in a skincare answer counts. Never named, never listed"
+v20,skincare,Clé de Peau Beauté,Clé de Peau Beauté,never,0,,0.0,0.0,0.0,0.0,0.0,0,0,0,36,36,36,
+v20,skincare,Dior Beauty,Dior Beauty,never,0,,0.0,0.0,0.0,0.0,0.0,0,0,0,36,36,36,"parent name: 'Dior' in a skincare answer counts. Never named, never listed"
+v20,skincare,Estée Lauder,Estée Lauder,never,1,,0.166,0.354,0.016,0.128,0.0,0,0,0,36,36,36,also the name of the group that owns other brands of the list; its standing is for skincare
+v20,skincare,Glossier,Glossier,rarely,0,,0.002,0.006,0.0,0.0,0.092592593,4,0,6,36,36,36,
+v20,skincare,Goop,Goop,rarely,0,,0.0,0.0,0.0,0.0,0.046296296,2,1,2,36,36,36,
+v20,skincare,La Prairie,La Prairie,rarely,0,,0.0,0.0,0.0,0.0,0.009259259,0,0,1,36,36,36,
+v20,skincare,Lancôme,Lancôme,never,0,v0.68 Entry 3,0.051333333,0.154,0.0,0.0,0.0,0,0,0,36,36,36,
+v20,skincare,Rare Beauty,Rare Beauty,rarely,0,,0.0,0.0,0.0,0.0,0.009259259,1,0,0,36,36,36,mostly a makeup brand; its one past skincare line says so. 'Rare' alone isn't counted in answers
+v20,skincare,Sisley,Sisley,rarely,0,,0.0,0.0,0.0,0.0,0.009259259,1,0,0,36,36,36,
+v20,skincare,Tower 28,Tower 28,rarely,1,,0.21,0.018,0.248,0.364,0.018518519,0,0,2,36,36,36,
+v21,cosmetics,Anastasia Beverly Hills,Anastasia Beverly Hills,rarely,1,,0.532,0.63,0.544,0.422,0.074074074,7,0,1,36,36,36,
+v21,cosmetics,Chantecaille,Chantecaille,never,0,,0.0,0.0,0.0,0.0,0.0,0,0,0,36,36,36,
+v21,cosmetics,CoverGirl,CoverGirl,never,1,,0.144,0.166,0.202,0.064,0.0,0,0,0,36,36,36,
+v21,cosmetics,Hourglass,Hourglass,rarely,1,,0.76,0.672,0.77,0.838,0.111111111,5,1,6,36,36,36,
+v21,cosmetics,Kylie Cosmetics,Kylie Cosmetics,rarely,0,,0.0,0.0,0.0,0.0,0.027777778,3,0,0,36,36,36,"'Kylie' alone isn't counted in answers, and mostly means the person"
+v21,cosmetics,Laura Mercier,Laura Mercier,rarely,1,,0.556666667,0.618,0.45,0.602,0.138888889,6,1,8,36,36,36,
+v21,cosmetics,Milani Cosmetics,Milani Cosmetics,rarely,1,,0.254666667,0.166,0.284,0.314,0.018518519,1,1,0,36,36,36,
+v21,cosmetics,Revlon,Revlon,never,1,,0.132666667,0.14,0.22,0.038,0.0,0,0,0,36,36,36,
+v21,cosmetics,Tom Ford Beauty,Tom Ford Beauty,never,1,,0.074666667,0.174,0.0,0.05,0.0,0,0,0,36,36,36,parent name: 'Tom Ford' in a makeup answer counts
+v21,cosmetics,Wet n Wild,Wet n Wild,never,1,,0.086666667,0.058,0.17,0.032,0.0,0,0,0,36,36,36,
+v22,cars,Lucid,Lucid,rarely,1,v0.68 Entry 3; v0.70 Entry 2,0.486,0.482,0.466,0.51,0.101851852,4,1,6,36,36,36,an ordinary word; every past line is about the car
+v22,cars,Nissan,Nissan,rarely,1,,0.582666667,0.65,0.598,0.5,0.009259259,0,1,0,36,36,36,
+v22,cars,Rivian,Rivian,rarely,1,v0.68 Entry 3; v0.70 Entry 2,0.545333333,0.512,0.504,0.62,0.092592593,4,0,6,36,36,36,
+v23,premium spirits,S06,Bacardi,rarely,0,,0.0,0.0,0.0,0.0,0.111111111,5,6,1,36,36,36,also the name of a company: 1 of its 12 past answers names it only as the owner of Dewar's
+v23,premium spirits,S07,Bombay Sapphire,never,0,,0.011333333,0.034,0.0,0.0,0.0,0,0,0,36,36,36,'Bombay' alone counts in v0.70's lists and not in answers; no past answer has it
+v23,premium spirits,S08,Jameson,rarely,0,,0.01762963,0.044,0.008888889,0.0,0.009259259,0,0,1,36,36,36,
+v23,premium spirits,S10,Clase Azul,rarely,1,,0.227259259,0.408,0.257777778,0.016,0.111111111,3,1,8,36,36,36,10 of its 12 past answers name it as a brand that experts avoid or pass over
+v23,premium spirits,S11,Hendrick's,rarely,1,,0.476592593,0.764,0.317777778,0.348,0.083333333,5,0,4,36,36,36,
+v23,premium spirits,S12,Woodford Reserve,never,1,,0.618666667,0.93,0.66,0.266,0.0,0,0,0,36,36,36,
+v23,premium spirits,S14,The Balvenie,rarely,1,,0.821851852,0.72,0.915555556,0.83,0.12037037,7,6,0,36,36,36,
+v23,premium spirits,S18,Compass Box,rarely,0,,0.0,0.0,0.0,0.0,0.009259259,1,0,0,36,36,36,
+v23,premium spirits,S23,St. George Spirits,rarely,0,,0.011925926,0.0,0.017777778,0.018,0.037037037,0,1,3,36,36,36,"'St. George' alone counts in v0.70's lists and not in answers: one past answer (fifth wave, Gemini) was missed for it"
