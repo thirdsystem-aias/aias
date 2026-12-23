@@ -1,0 +1,121 @@
+screen,id,round,call_id,study,model,category,types,stratum,weight,shown_again_as,text_sha256
+1,XAD,1,CVF|B|CVF_B_q2|claude-fable-5-2|S0|1,v44,claude-fable-5-2,Convenience and gas,sub-brand,v44|claude|hard,14.4,,c01169d236385a63ecb4cc5e5920fd7f0734cfed64fe11afc33cc341da0c7790
+2,DUN,1,FAS|B|FAS_B_q6|claude-fable-5-2|S0|3,v44,claude-fable-5-2,Luxury fashion,plain,v44|claude|easy,24.0,,c7be98a76dfa0f723a1eb9c945e522c7e0576f9c9931a07292219e59aefee3ef
+3,NEP,1,GRO|B|GRO_B_q3|gpt-6-astra|S0|3,v44,gpt-6-astra,Grocery stores,plain,v44|gpt|easy,19.0,,2897f6bc6a5036bc333fe792b6c413ed8149b8fe4132f44a19ba969559c285ec
+4,HUL,1,GRO|B|GRO_B_q2|gemini-4-argon|S0|2,v44,gemini-4-argon,Grocery stores,plain,v44|gemini|easy,22.0,,f970b43d1af8c0f207cf303d32b725412d4a56e83413da8f5313659b509ee6b8
+5,KAJ,1,HOT|B|HOT_B_q5|gpt-6-astra|S0|2,v44,gpt-6-astra,Hotels,sub-brand,v44|gpt|hard,26.5,,76bff8296cf376cc13bfa6aaa0a46709f9be0e89b02441cd67856c4445d84560
+6,KEP,1,v20|B|q3|gpt-6-astra|S0|3,v45,gpt-6-astra,Skincare,accent or spelling,v45|gpt,9.0,,9bfcd5fe573e68d181988683d52c87f28f31d44442ae9688cd0c46bd518cdf4a
+7,FAL,1,v21|B|q2|gemini-4-argon|S0|2,v45,gemini-4-argon,Makeup,accent or spelling; shared name,v45|gemini,9.0,,786b508ec1d30b43dcd180edfe958dbd293353af36b732e103d5b913d7b3ca8e
+8,WAS,1,v21|B|q5|gpt-6-astra|S0|1,v45,gpt-6-astra,Makeup,accent or spelling; shared name; short name,v45|gpt,6.0,,9975eb3107972f6c12f9f81332146bf3b5717b955ed53a28a04f770fde2721bf
+9,CAS,1,v22|B|q1|claude-fable-5-2|S0|3,v45,claude-fable-5-2,Cars,sub-brand,v45|claude,9.0,,be8daf881399cf18fd45be7db9b9a2c830581e2ef6be65cf0d1757fbd8744e28
+10,HEH,1,v23|B|EA-3|gpt-6-astra|S0|3,v45,gpt-6-astra,Premium spirits,shared name; sub-brand,v45|gpt,9.0,,f3df8a24214902204bc91818891e462f451ba89dc752f312a2d6a2102a15f234
+11,CUP,1,v23|B|CC-3|claude-fable-5-2|S0|1,v45,claude-fable-5-2,Premium spirits,plain,v45|claude,9.0,,b8fe899b97595444609da6cc6f7887f7861fef0515bbc9824f66a3e0615eeb77
+12,TAH,1,CVF|B|CVF-list-w2|gpt-6-astra|S0|2,v70,gpt-6-astra,Convenience and gas,accent or spelling; long list; sub-brand,v70|gpt|hard,21.666667,,d7788761d88d7ad17e64e03f823342a581972f2e8b6ffee639569e2bc0b54ad2
+13,KUX,1,INS|B|INS-list-w1|gemini-4-carbon|S0|1,v70,gemini-4-carbon,Car insurance,long list; sub-brand,v70|gemini|easy,38.333333,,cfa8a51b4b2035b84d10468e54a86e208a246a37d56e14336b4b4f3049ee071e
+14,GEL,1,PHA|B|PHA-list-w2|gemini-4-carbon|S0|1,v70,gemini-4-carbon,Pharmacies,accent or spelling; long list,v70|gemini|hard,1.666667,,0c8b7e04ddf84eb58ea3899204355cfe69dfc332025d49f18f524c52901790b4
+15,DUJ,1,QSR|B|QSR-list-w1|claude-fable-5-2|S0|2,v70,claude-fable-5-2,Fast food,long list,v70|claude|easy,20.0,,fee7a73133b53373bb1ddbd6122d59c9877a77127f6cbead0fe1a423c8695ec9
+16,BAR,1,APR|B|APR-APR14-w1|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Clothing and department stores,sub-brand,v69|gemini|hard,10.5,,298b8326ee5cdda69f4a4519852d2b5868809199b4ccd6f35c5aa693c8836b98
+17,VAL,1,APR|B|APR-APR03-w2|gpt-6-astra|S0|2,v69,gpt-6-astra,Clothing and department stores,accent or spelling,v69|gpt|hard,10.166667,,1c3417d6bb5571d94c2c139058522590683ea5ad8a642110adeaa4aa3386f194
+18,LUF,1,APR|B|APR-APR10-w1|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Clothing and department stores,sub-brand,v69|gemini|hard,10.5,,4fcfada16b98ed68fa1f8233ab3fa49ea58c558da210bf0a1d71b65917224e31
+19,TEH,1,APR|B|APR-APR12-w1|gpt-6-astra|S0|2,v69,gpt-6-astra,Clothing and department stores,accent or spelling,v69|gpt|hard,10.166667,,e19bc5fb772cb12d1ff80dfa4ffb77bdf4a881573ebc5ad4d0d1aee96314382d
+20,ZEZ,1,CVF|B|CVF-CVF06-w1|gpt-6-astra|S0|1,v69,gpt-6-astra,Convenience and gas,plain,v69|gpt|easy,33.25,,7b66ff5f54744b49051070b62116a4f1747d2019cb7f51b672b5326acc675d0b
+21,PUV,1,CVF|B|CVF-CVF08-w1|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Convenience and gas,plain,v69|gemini|easy,47.0,,19b81ad741d0718e8e00ce8c17b45ce5b3549b857948492529c050833fb1632b
+22,WAN,1,GRO|B|GRO-GRO01-w1|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Grocery stores,plain,v69|claude|easy,35.583333,,3eab285c90aa322352c76758fdb214af326503cf5eaeca3ee203e7b7cbb64f1e
+23,JUB,1,HOT|B|HOT-HOT06-w2|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Hotels,sub-brand,v69|claude|hard,5.5,,4102494b95fae6ecd1530c637ba1e4b19ab1596340bb9dd568b65bb2152a221e
+24,TAZ,1,INS|B|INS-INS03-w2|gpt-6-astra|S0|1,v69,gpt-6-astra,Car insurance,plain,v69|gpt|easy,33.25,,c21bea0c6d590524b9dbbf3b358c7b66f3b84ed494b593cdae2bbc368b0005c3
+25,XAB,1,INS|B|INS-INS12-w1|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Car insurance,hedged answer,v69|gemini|hard,10.5,,377f107211931c496edb2461937ee8393cae52e067ec269ef8d07118ca981383
+26,BEZ,1,QSR|B|QSR-QSR11-w2|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Fast food,plain,v69|claude|easy,35.583333,,870b71bc4600aa9857db55559ea451df92c2021e29626049dc62b3876d127b14
+27,GUM,1,v0.20|B|v0.20-Paula's Choice-w1|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Skincare,plain,v69|gemini|easy,47.0,,f65e95678083cf7702ab5937b1acc0b9ce78a73b628bca2f5a2cf5361c1fb1e4
+28,BEL,1,v0.21|B|v0.21-Fenty Beauty-w2|gpt-6-astra|S0|1,v69,gpt-6-astra,Makeup,plain,v69|gpt|easy,33.25,,7ac5ee1edfe6383d3c170cdd020041f0dd9a40cb6debbcf1c40860a54a9ab644
+29,KEX,1,v0.23|B|v0.23-S10-w1|gpt-6-astra|S0|2,v69,gpt-6-astra,Premium spirits,sub-brand,v69|gpt|hard,10.166667,,3764c1e1a4bff08f3a6c2c169866548f0fd6ade6a5ffccf509db403f1ea2c304
+30,REZ,1,v0.23|B|v0.23-S12-w2|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Premium spirits,plain,v69|claude|easy,35.583333,,13ab72bf0780cdab349740fd10cc8b4841c2201534a6d31ee72b78f37395b5cb
+31,BAD,2,FAS|B|FAS_B_q1|claude-fable-5-2|S0|2,v44,claude-fable-5-2,Luxury fashion,sub-brand,v44|claude|hard,14.4,,95a6b3b774e99eb79418003a433bd04ee8395652c4f6f78081a0e9d4f70ea680
+32,MEX,2,INS|B|INS_B_q6|claude-fable-5-2|S0|2,v44,claude-fable-5-2,Car insurance,plain,v44|claude|easy,24.0,,d05d76c57730e087e4c16bcb3320633181123bee748bc00408702690f4421518
+33,JUH,2,PHA|B|PHA_B_q2|gemini-4-argon|S0|1,v44,gemini-4-argon,Pharmacies,plain,v44|gemini|easy,22.0,,4c9282f0e64ed30b44930ba70af4786f0e0b3cbc719aa530b2a37103abf67711
+34,WEJ,2,PHA|B|PHA_B_q4|gpt-6-astra|S0|1,v44,gpt-6-astra,Pharmacies,plain,v44|gpt|easy,19.0,,501453af53d431302cce08d0266d870ede08ba96a982d8e62736656895ce28cf
+35,CER,2,QSR|B|QSR_B_q1|gpt-6-astra|S0|3,v44,gpt-6-astra,Fast food,accent or spelling,v44|gpt|hard,26.5,,187b24e2616e1512e2c764e1accec0ec3cb6ad659c2a6fad694ebbc00e66ca14
+36,BEP,2,v20|B|q6|gpt-6-astra|S0|2,v45,gpt-6-astra,Skincare,accent or spelling,v45|gpt,9.0,,c5a399d020d64a728dd18ceb0aac45d0b107e032fcbe26f20352e51766b2df08
+37,ZUL,2,v21|B|q2|claude-fable-5-2|S0|2,v45,claude-fable-5-2,Makeup,shared name; short name,v45|claude,6.0,,535f6b85f48916839cd0020d0a9a03f43fd2e7256552feceb1df1cdde14f1369
+38,NUH,2,v21|B|q5|gemini-4-argon|S0|2,v45,gemini-4-argon,Makeup,accent or spelling; shared name,v45|gemini,9.0,,ee5e71eda7e16af9271d3356957c70529d0c5bc54d5e53f81ca8caec6d3d38d8
+39,BAF,2,v22|B|q2|gpt-6-astra|S0|3,v45,gpt-6-astra,Cars,sub-brand,v45|gpt,9.0,,53bff93abaade78d1c1b88933a7b79ab301f43b0becda9799453318ced6eaca2
+40,GEP,2,v22|B|q6|claude-fable-5-2|S0|1,v45,claude-fable-5-2,Cars,sub-brand,v45|claude,9.0,,9061fb71545e50ce68aa088c99ec777dca96d4650efc8c71edca338412c835c2
+41,GED,2,CVF|B|CVF-list-w1|claude-fable-5-2|S0|4,v70,claude-fable-5-2,Convenience and gas,long list; sub-brand,v70|claude|easy,20.0,,bd7192f646794903994643dfce48ad98d2dfefeb8b4cffc4a79ecf717e20b02f
+42,REP,2,HOT|B|HOT-list-w2|gpt-6-astra|S0|2,v70,gpt-6-astra,Hotels,long list; sub-brand,v70|gpt|easy,18.333333,,eada36a39971bfaad3db9b98d7c3a3974e6da67b5818a98ade5f8e321476ce6f
+43,HEL,2,v0.20|B|v0.20-list-w1|gpt-6-astra|S0|5,v70,gpt-6-astra,Skincare,accent or spelling; long list; sub-brand,v70|gpt|hard,21.666667,,21a4293c6ecb805aac928d8cfe7a65c29e9bff3466030eb3792c3c2271b3ec9f
+44,RUB,2,v0.21|B|v0.21-list-w1|gemini-4-carbon|S0|1,v70,gemini-4-carbon,Makeup,long list; sub-brand,v70|gemini|easy,38.333333,,7d8f59167e26c1b495c8def99b22050f5abc46d61638e6a94c06678142437edb
+45,PAX,2,v0.21|B|v0.21-list-w1|claude-fable-5-2|S0|3,v70,claude-fable-5-2,Makeup,long list; sub-brand,v70|claude|easy,20.0,,5ea6090b104fb0bfbb1a5e484c451cd16812817cf65a9f52ed4a4e54d230de3a
+46,CEV,2,APR|B|APR-APR01-w1|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Clothing and department stores,sub-brand,v69|claude|hard,5.5,,d892f65bc95a3ebe89f59a7cb26b68fdaefd0150676931f03e75774ca4896c57
+47,MUP,2,CVF|B|CVF-CVF12-w2|gpt-6-astra|S0|1,v69,gpt-6-astra,Convenience and gas,accent or spelling,v69|gpt|hard,10.166667,,8ee1b41233be22c9d01cda04b4ce37f2393a86f57445c0d953fe8c22daab964a
+48,LUR,2,CVF|B|CVF-CVF06-w2|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Convenience and gas,plain,v69|claude|easy,35.583333,,7b66ff5f54744b49051070b62116a4f1747d2019cb7f51b672b5326acc675d0b
+49,JEV,2,FAS|B|FAS-FAS02-w2|gemini-4-carbon|S0|1,v69,gemini-4-carbon,Luxury fashion,plain,v69|gemini|easy,47.0,,a3f1f60a6029da845eb1234b66334a2c7661cf3a2b3a841d546f99218cd1a541
+50,GUR,2,FAS|B|FAS-FAS04-w2|gpt-6-astra|S0|2,v69,gpt-6-astra,Luxury fashion,plain,v69|gpt|easy,33.25,,4574b80e9ba10ee70dadf8cd6c447590f06ba07339ddb801ac12b384960be6f1
+51,REJ,2,HOT|B|HOT-HOT06-w1|gemini-4-carbon|S0|1,v69,gemini-4-carbon,Hotels,sub-brand,v69|gemini|hard,10.5,,1ffaae4b3f36bcb1f4e2e96435014d8e34353812d1bba3a7485c3cad1172dc8d
+52,JUF,2,HOT|B|HOT-HOT04-w1|gpt-6-astra|S0|2,v69,gpt-6-astra,Hotels,plain,v69|gpt|easy,33.25,,7dd36b91679f7b26aad38600f0c322b0657c57d0a9ee186d2158119436ddb18a
+53,TEM,2,HOT|B|HOT-HOT13-w1|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Hotels,sub-brand,v69|claude|hard,5.5,,a6d5afe4dc3c84efb70157143ee3236d8602d11a81eafdc771ad832c3a44d223
+54,PAF,2,INS|B|INS-INS01-w1|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Car insurance,plain,v69|claude|easy,35.583333,,ab43fc6eec59a19cdda24d2d5fe1d523c5c2a0cb329912ac659ac2856bb08d67
+55,XEP,2,PHA|B|PHA-PHA10-w1|gpt-6-astra|S0|2,v69,gpt-6-astra,Pharmacies,plain,v69|gpt|easy,33.25,,f76910529db17abdce28ac06d73bff1a7588921abffb0d1f9d40ca66f7a25773
+56,NAZ,2,PHA|B|PHA-PHA03-w2|gemini-4-carbon|S0|1,v69,gemini-4-carbon,Pharmacies,accent or spelling,v69|gemini|hard,10.5,,07b5b24e128c4f6d4f1dd6c3979d53dd932156149c333504168413a4d287fe4b
+57,GAJ,2,v0.20|B|v0.20-Cetaphil-w1|gpt-6-astra|S0|2,v69,gpt-6-astra,Skincare,plain,v69|gpt|easy,33.25,,d3a8e9dd3470f884d1d49db00f9d8615012843bfbe81e0fa172057cc72334341
+58,LEB,2,v0.20|B|v0.20-La Roche-Posay-w2|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Skincare,plain,v69|claude|easy,35.583333,,bff1e2aaf99305f96216f9f3416e465d05e5d8acac5aedc4e3eabc99468469fa
+59,XUD,2,v0.21|B|v0.21-e.l.f. Cosmetics-w2|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Makeup,plain,v69|gemini|easy,47.0,,39463035c01c390c55b62f8bd11e1bfa56cd9267bb8db67a0bcfcc67bdd1a3bb
+60,PEF,2,v0.22|B|v0.22-Honda-w1|gpt-6-astra|S0|2,v69,gpt-6-astra,Cars,plain,v69|gpt|easy,33.25,,abf215e6042d9fee59096ad7cc3fc3226949b557d20f45e32e6a0f8235435525
+61,KAF,3,APR|B|APR_B_q3|gemini-4-argon|S0|1,v44,gemini-4-argon,Clothing and department stores,sub-brand,v44|gemini|hard,50.0,,6a914ea40f9448b1c4678235ab18bcc09c5aff5a2edb4a92c6ee46115daf3045
+62,QEJ,3,APR|B|APR_B_q3|gpt-6-astra|S0|2,v44,gpt-6-astra,Clothing and department stores,accent or spelling; sub-brand,v44|gpt|hard,26.5,,835d8b0737c862370e27ad6fd5ba66f73187e707bd98e6ce4b73e516433b7727
+63,RAZ,3,HOT|B|HOT_B_q6|claude-fable-5-2|S0|2,v44,claude-fable-5-2,Hotels,sub-brand,v44|claude|hard,14.4,,e9c0a6affd6002dd9630ad1408aec0767626b68ee80cf2e58190b29dfc11b4d7
+64,FEL,3,QSR|B|QSR_B_q6|claude-fable-5-2|S0|3,v44,claude-fable-5-2,Fast food,plain,v44|claude|easy,24.0,,07a1b56a5f5ccdca771fc11abfe42378a9f36bf9717fcc46428d2b50ae44d649
+65,RAR,3,v20|B|q1|claude-fable-5-2|S0|1,v45,claude-fable-5-2,Skincare,plain,v45|claude,9.0,,dab94d436f6cba2a29c057fabb6b3e439112b0cff0db66c6ef4346da2074e338
+66,MAL,3,v21|B|q3|gpt-6-astra|S0|1,v45,gpt-6-astra,Makeup,shared name; sub-brand,v45|gpt,6.0,,66717a7460d84fba76ff2c339bf152f3f4fe80116180c98c32682fbb3c9fbeec
+67,PEX,3,v21|B|q4|claude-fable-5-2|S0|1,v45,claude-fable-5-2,Makeup,shared name,v45|claude,6.0,,f42bd74d3f803561d353c76e4885b5233a7731676459933f885516b92f19b398
+68,LEV,3,v22|B|q4|gpt-6-astra|S0|1,v45,gpt-6-astra,Cars,sub-brand,v45|gpt,9.0,,8a779b5052f8d73ccc3fdc947b88ab36dee81246269fd2783bd8b553e3b1cf38
+69,DEF,3,v22|B|q5|gemini-4-argon|S0|3,v45,gemini-4-argon,Cars,sub-brand,v45|gemini,18.0,,d406fb406294a19e11f145109ae7bdd622fa887071a17ebfdedfe13ae7df4053
+70,JEB,3,v23|B|CC-2|claude-fable-5-2|S0|3,v45,claude-fable-5-2,Premium spirits,sub-brand,v45|claude,9.0,,75ffedfa15a31158a8a09f2862e3336992f2fccd7b5a0ce58f3b39c8cdf33039
+71,SUF,3,APR|B|APR-list-w1|gemini-4-carbon|S0|2,v70,gemini-4-carbon,Clothing and department stores,accent or spelling; long list; sub-brand,v70|gemini|hard,1.666667,,43707322a28d07fa5bdac889fc12874ea461f503057e9ec13ac9db522851bda0
+72,DUR,3,GRO|B|GRO-list-w2|claude-fable-5-2|S0|3,v70,claude-fable-5-2,Grocery stores,long list; sub-brand,v70|claude|easy,20.0,,59a8c7a92681412c7fd19d41384e1776084fc0f69e70fac980fdd497ab03712a
+73,TAB,3,PHA|B|PHA-list-w1|gpt-6-astra|S0|1,v70,gpt-6-astra,Pharmacies,long list,v70|gpt|easy,18.333333,,6f864d295fa84618850228bd5d2eb90a3adf853eb43655813669938897146095
+74,VAS,3,v0.23|B|v0.23-list-w2|claude-fable-5-2|S0|1,v70,claude-fable-5-2,Premium spirits,long list; sub-brand,v70|claude|easy,20.0,,196434fc65d1610b549ea9f2c5a724a243bf25102f238d4c2ebdd404b5468e9f
+75,HER,3,v0.23|B|v0.23-list-w1|gpt-6-astra|S0|1,v70,gpt-6-astra,Premium spirits,accent or spelling; long list; sub-brand,v70|gpt|hard,21.666667,,cd713275a59fb68ac7a0f636d99540ab295ed692d8e00aa3c761e941c88daf00
+76,DUM,3,APR|B|APR-APR01-w2|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Clothing and department stores,sub-brand,v69|claude|hard,5.5,,d892f65bc95a3ebe89f59a7cb26b68fdaefd0150676931f03e75774ca4896c57
+77,REX,3,CVF|B|CVF-CVF13-w1|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Convenience and gas,plain,v69|claude|easy,35.583333,,5f625179eb2819593abb4d7176bdda2687edd44b1da7d2f14ad01a87d71be7b9
+78,QER,3,FAS|B|FAS-FAS18-w1|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Luxury fashion,plain,v69|claude|easy,35.583333,,05fc04586f4b8b76b918dbc29c8f2a9a0a1cb5a52aba8fd26973d2eb20efe664
+79,CEF,3,GRO|B|GRO-GRO08-w2|gpt-6-astra|S0|1,v69,gpt-6-astra,Grocery stores,plain,v69|gpt|easy,33.25,,44d822f935b6a996f2fae31425385d42211eea7d268ab1e129a1df489049f5e0
+80,KEZ,3,HOT|B|HOT-HOT06-w2|gpt-6-astra|S0|2,v69,gpt-6-astra,Hotels,sub-brand,v69|gpt|hard,10.166667,,1ffaae4b3f36bcb1f4e2e96435014d8e34353812d1bba3a7485c3cad1172dc8d
+81,MUX,3,HOT|B|HOT-HOT02-w2|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Hotels,plain,v69|gemini|easy,47.0,,7dd36b91679f7b26aad38600f0c322b0657c57d0a9ee186d2158119436ddb18a
+82,CAL,3,INS|B|INS-INS05-w2|gemini-4-carbon|S0|1,v69,gemini-4-carbon,Car insurance,hedged answer,v69|gemini|hard,10.5,,b3d4f29fece44957ea97fcd3d0cb17d7ea758fff827b8ccc021e39618ca88287
+83,NAP,3,PHA|B|PHA-PHA06-w2|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Pharmacies,plain,v69|claude|easy,35.583333,,8fa7bec5f41b32a221359fe6f35922952e0c9f8f27eaa5e9e6cd62ea790f410f
+84,BEX,3,QSR|B|QSR-QSR01-w2|gpt-6-astra|S0|2,v69,gpt-6-astra,Fast food,plain,v69|gpt|easy,33.25,,528c77e32404c96f0759472febd249ae83b0190da9f27ab5b625e38ebc0d5e00
+85,FEX,3,QSR|B|QSR-QSR06-w1|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Fast food,plain,v69|claude|easy,35.583333,,4150177b54900ee886f6f1ce42adeb5c116875e07ec181df3d989e0475f01aee
+86,CUX,3,QSR|B|QSR-QSR08-w1|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Fast food,hedged answer,v69|gemini|hard,10.5,,2dd867f9dbebe0a1b9a24bd12f1778d426fcc9848ca6ef93dc0d16746d255914
+87,XUS,3,v0.21|B|v0.21-NYX Professional Makeup-w2|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Makeup,plain,v69|claude|easy,35.583333,,157fe5f7b94c183b7a8b42f9e32d27a1165497d768f21cafd4e7f33c2b9bdf6b
+88,TUZ,3,v0.23|B|v0.23-S10-w1|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Premium spirits,sub-brand,v69|claude|hard,5.5,,bfb02363d1fe5d3c75c32f9bf21bbe2fd9c0ee875d3ee1145e1150bb3c3c2537
+89,ZUR,3,v0.23|B|v0.23-S11-w1|gemini-4-carbon|S0|1,v69,gemini-4-carbon,Premium spirits,plain,v69|gemini|easy,47.0,,1d012d33b24b345484bbf76270354d088213094ce4e3c348c824b9b0a9143a14
+90,PAB,3,v0.23|B|v0.23-S05-w2|gpt-6-astra|S0|1,v69,gpt-6-astra,Premium spirits,plain,v69|gpt|easy,33.25,,8bb19fcb5c96af1004ef2763971bdce4df7532f14a825103ab473b25f1c5bf7f
+91,NER,4,APR|B|APR_B_q5|claude-fable-5-2|S0|2,v44,claude-fable-5-2,Clothing and department stores,sub-brand,v44|claude|hard,14.4,,511c16655d5e91d7818b988abc83ce81d677069799fefbf9818854aa03ec992b
+92,BUS,4,FAS|B|FAS_B_q3|gpt-6-astra|S0|3,v44,gpt-6-astra,Luxury fashion,sub-brand,v44|gpt|hard,26.5,,81cd9a7d1a7752e5bc8e9ef14ef015c552ef9e1257db49e551504c371bd9ef9a
+93,DUX,4,HOT|B|HOT_B_q3|gemini-4-argon|S0|3,v44,gemini-4-argon,Hotels,sub-brand,v44|gemini|hard,50.0,,66587692641cfcc3fef55be55d28d2207f5f9f2f91f76219f7486534c1a29aa2
+94,HUB,4,PHA|B|PHA_B_q4|gpt-6-astra|S0|1,v44,gpt-6-astra,Pharmacies,plain,v44|gpt|easy,19.0,repeat of WEJ,501453af53d431302cce08d0266d870ede08ba96a982d8e62736656895ce28cf
+95,KUJ,4,INS|B|INS_B_q6|claude-fable-5-2|S0|3,v44,claude-fable-5-2,Car insurance,sub-brand,v44|claude|hard,14.4,,ab01fd433c37473c1c331bd321ba3d3eac00f3d67d9c1272e280979ae19d5dd9
+96,HUP,4,v20|B|q3|claude-fable-5-2|S0|3,v45,claude-fable-5-2,Skincare,plain,v45|claude,9.0,,02a6d91d4013e55858f177a818d9162ec81985ec4f6f0f2ce3b577225f1e272e
+97,NEJ,4,v20|B|q6|gpt-6-astra|S0|2,v45,gpt-6-astra,Skincare,accent or spelling,v45|gpt,9.0,repeat of BEP,c5a399d020d64a728dd18ceb0aac45d0b107e032fcbe26f20352e51766b2df08
+98,JAH,4,v20|B|q6|gemini-4-argon|S0|2,v45,gemini-4-argon,Skincare,accent or spelling,v45|gemini,18.0,,f1efa033de01962dabb28bcf1e39db744a2c03e43ae589cfa5ecd049b6f6d9ca
+99,SEX,4,v21|B|q5|claude-fable-5-2|S0|2,v45,claude-fable-5-2,Makeup,shared name; short name,v45|claude,6.0,,d52edb1075d9a8207a8a860f9cf363630d93814d6c43c3be4183b52c0ba9c514
+100,KEB,4,v20|B|q3|gpt-6-astra|S0|3,v45,gpt-6-astra,Skincare,accent or spelling,v45|gpt,9.0,repeat of KEP,9bfcd5fe573e68d181988683d52c87f28f31d44442ae9688cd0c46bd518cdf4a
+101,DUF,4,v21|B|q4|gpt-6-astra|S0|1,v45,gpt-6-astra,Makeup,shared name,v45|gpt,6.0,,bae256e900aef044a7c8aa3135dcb2941411cdc169da514ae64218de02fa81b3
+102,HUF,4,v23|B|EA-2|gpt-6-astra|S0|1,v45,gpt-6-astra,Premium spirits,sub-brand,v45|gpt,9.0,,e02b96f8d7e0b23dd7f16a76c2d3e6b95cdeab7dcaae2fe391e1305016876fd5
+103,ZUF,4,v23|B|CC-3|gemini-4-argon|S0|1,v45,gemini-4-argon,Premium spirits,sub-brand,v45|gemini,18.0,,24989f6b795e6e8ae507ffb32576b2f97517b4aa25cf0e64c39267ba5cfb49f2
+104,MUH,4,CVF|B|CVF-list-w1|gemini-4-carbon|S0|2,v70,gemini-4-carbon,Convenience and gas,long list; sub-brand,v70|gemini|easy,38.333333,,0394523ba7cd2a57bfbf477dee039cea61fadd055abcfa0115ed6fded82bea83
+105,TEP,4,INS|B|INS-list-w1|claude-fable-5-2|S0|5,v70,claude-fable-5-2,Car insurance,long list; sub-brand,v70|claude|easy,20.0,,a24bd51725867b886c296a34e248401d2f24133ea939c927aa017d0acc4224ff
+106,CAM,4,INS|B|INS-list-w1|gemini-4-carbon|S0|1,v70,gemini-4-carbon,Car insurance,long list; sub-brand,v70|gemini|easy,38.333333,repeat of KUX,cfa8a51b4b2035b84d10468e54a86e208a246a37d56e14336b4b4f3049ee071e
+107,NAJ,4,PHA|B|PHA-list-w1|gemini-4-carbon|S0|4,v70,gemini-4-carbon,Pharmacies,accent or spelling; long list,v70|gemini|hard,1.666667,,479d7feca8e9e8b3f7679e48b65211cdbce5808acac9be9edb25f21c56487e97
+108,JAF,4,v0.21|B|v0.21-list-w1|claude-fable-5-2|S0|3,v70,claude-fable-5-2,Makeup,long list; sub-brand,v70|claude|easy,20.0,repeat of PAX,5ea6090b104fb0bfbb1a5e484c451cd16812817cf65a9f52ed4a4e54d230de3a
+109,PEP,4,v0.22|B|v0.22-list-w2|gpt-6-astra|S0|2,v70,gpt-6-astra,Cars,long list; sub-brand,v70|gpt|easy,18.333333,,4561304b515c496eefbeb68732f6c2b53c6e446c8cb2cd728802ec464269c66f
+110,LEZ,4,APR|B|APR-APR16-w2|gpt-6-astra|S0|2,v69,gpt-6-astra,Clothing and department stores,plain,v69|gpt|easy,33.25,,4d92e20325f73764314f1f77ca1de69083f502388b9a67237964c063162747ab
+111,VAJ,4,APR|B|APR-APR10-w2|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Clothing and department stores,sub-brand,v69|claude|hard,5.5,,4fcfada16b98ed68fa1f8233ab3fa49ea58c558da210bf0a1d71b65917224e31
+112,SER,4,CVF|B|CVF-CVF06-w2|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Convenience and gas,plain,v69|claude|easy,35.583333,repeat of LUR,7b66ff5f54744b49051070b62116a4f1747d2019cb7f51b672b5326acc675d0b
+113,KEJ,4,APR|B|APR-APR11-w1|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Clothing and department stores,plain,v69|gemini|easy,47.0,,f131024ee27d528fb8e1c8258d4ba11c858bb1b38d0caa0afeae585236cd8115
+114,ZEX,4,HOT|B|HOT-HOT06-w2|claude-fable-5-2|S0|2,v69,claude-fable-5-2,Hotels,sub-brand,v69|claude|hard,5.5,repeat of JUB,4102494b95fae6ecd1530c637ba1e4b19ab1596340bb9dd568b65bb2152a221e
+115,BUV,4,INS|B|INS-INS11-w1|gemini-4-carbon|S0|1,v69,gemini-4-carbon,Car insurance,hedged answer,v69|gemini|hard,10.5,,5af4a464d26ac620aa2cbd088a8c9835392e203da1276ac2c2aa079c57ded1f5
+116,XAM,4,HOT|B|HOT-HOT04-w1|gpt-6-astra|S0|2,v69,gpt-6-astra,Hotels,plain,v69|gpt|easy,33.25,repeat of JUF,7dd36b91679f7b26aad38600f0c322b0657c57d0a9ee186d2158119436ddb18a
+117,HAF,4,QSR|B|QSR-QSR08-w2|gpt-6-astra|S0|1,v69,gpt-6-astra,Fast food,accent or spelling,v69|gpt|hard,10.166667,,d0e49973bb4c6451e42b6ca99d1a6709c4290682e1dbe8e1f1b5771e98b295a5
+118,JEH,4,INS|B|INS-INS12-w1|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Car insurance,hedged answer,v69|gemini|hard,10.5,repeat of XAB,377f107211931c496edb2461937ee8393cae52e067ec269ef8d07118ca981383
+119,PEB,4,QSR|B|QSR-QSR07-w2|gemini-4-carbon|S0|2,v69,gemini-4-carbon,Fast food,plain,v69|gemini|easy,47.0,,900d75ba3777bf7394db67b4c8b1df9a37b2d29a6ebc6156b8e1fa653fc56638
+120,LUD,4,v0.23|B|v0.23-S11-w1|claude-fable-5-2|S0|1,v69,claude-fable-5-2,Premium spirits,plain,v69|claude|easy,35.583333,,1d012d33b24b345484bbf76270354d088213094ce4e3c348c824b9b0a9143a14

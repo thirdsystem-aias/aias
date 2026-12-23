@@ -1,0 +1,288 @@
+<title>Answer check</title>
+<style>
+:root{--ink:#1d1a2b;--soft:#5c5770;--line:#d5d1e2;--brand:#37237B;--on:#ffffff;--tint:#e9e5f6;--bg:#fbfafd;--card:#ffffff;--ring:#8f7be0;--veil:rgba(20,14,44,.5);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ece9f6;--soft:#b3adc8;--line:#453f5c;--brand:#b9abf7;--on:#17122b;--tint:#2b2540;--bg:#14111f;--card:#1e1a2c;--ring:#d6ccff;--veil:rgba(0,0,0,.65);color-scheme:dark}}
+:root[data-theme=dark]{--ink:#ece9f6;--soft:#b3adc8;--line:#453f5c;--brand:#b9abf7;--on:#17122b;--tint:#2b2540;--bg:#14111f;--card:#1e1a2c;--ring:#d6ccff;--veil:rgba(0,0,0,.65);color-scheme:dark}
+:root{--left:max(16px,env(safe-area-inset-left,0px));--right:max(16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow-x:hidden}
+body{font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:48px;padding:8px 14px;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+button.main{background:var(--brand);border-color:var(--brand);color:var(--on);font-weight:600}
+button:disabled{opacity:.42;cursor:default}
+[hidden]{display:none!important}
+.page{max-width:672px;margin:0 auto;padding:24px var(--right) 40px var(--left)}
+.page h1{font-size:26px;line-height:1.2;margin:0 0 12px}
+.page h2{font-size:18px;margin:24px 0 6px}
+.page li{margin:7px 0}
+.page ul{padding-left:22px}
+.stack{display:grid;gap:10px;margin-top:20px}
+label.field{display:block;margin-top:18px;font-weight:600}
+input[type=text],textarea{font:inherit;width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:inherit}
+.note{color:var(--soft);font-size:15px}
+#read{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+header{border-bottom:1px solid var(--line);background:var(--card);padding:8px var(--right) 0 var(--left)}
+.top{display:flex;align-items:center;gap:10px;min-height:44px}
+.top b{flex:1;font-size:16px;line-height:1.25}
+.top b small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.top button{min-height:44px;padding:4px 12px}
+.bar{height:4px;background:var(--tint);margin:6px calc(-1*var(--right)) 0 calc(-1*var(--left))}
+.bar i{display:block;height:4px;background:var(--brand);width:0}
+.work{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,46%);min-height:0}
+.text{overflow:auto;padding:12px var(--right) 24px var(--left);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.ask{color:var(--soft);font-size:15px;border-left:3px solid var(--brand);padding-left:10px;margin:0 0 14px}
+.answer{overflow-wrap:anywhere;max-width:70ch}
+.answer p{margin:0 0 9px;white-space:pre-wrap}
+.answer .h{font-weight:700;margin-top:14px}
+.answer .li{padding-left:16px;text-indent:-14px}
+.answer .deep{margin-left:16px}
+.answer.one{font-size:19px}
+.tray{border-top:2px solid var(--brand);background:var(--card);overflow:auto;padding:8px var(--right) 12px var(--left);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.tray h2{font-size:15px;margin:2px 2px 8px;color:var(--soft);font-weight:600}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.chips button{text-align:left;line-height:1.2;padding:6px 10px;font-size:16px;overflow-wrap:anywhere}
+.tray button[aria-pressed=true]{background:var(--brand);color:var(--on);border-color:var(--brand);font-weight:600}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.extra button{font-size:16px;line-height:1.2;text-align:left;padding:6px 10px}
+.extra .wide{grid-column:1/-1}
+.yn{display:grid;gap:10px}
+.yn p{margin:4px 2px 6px;font-size:19px;font-weight:600}
+footer{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:8px var(--right) calc(8px + env(safe-area-inset-bottom,0px)) var(--left);border-top:1px solid var(--line);background:var(--card)}
+dialog{border:0;border-radius:14px;max-width:560px;width:calc(100% - 28px);max-height:86vh;overflow:auto;padding:20px;color:var(--ink);background:var(--card)}
+dialog::backdrop{background:var(--veil)}
+dialog li{margin:7px 0}
+dialog ul{padding-left:20px}
+dialog h2{margin:0 0 8px;font-size:20px}
+#csv,#pasted{height:132px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace}
+@media (min-width:860px){
+ .work{grid-template-rows:none;grid-template-columns:minmax(0,1fr) 440px}
+ .text{padding:22px 34px 40px max(34px,var(--left))}
+ .tray{border-top:0;border-left:2px solid var(--brand);padding:14px var(--right) 14px 16px}
+ footer{grid-template-columns:1fr 160px 260px}
+ footer #back{grid-column:2}
+}
+</style>
+
+<main id="start" class="page" hidden>
+ <h1 id="title">Answer check</h1>
+ <p id="lead"></p>
+ <div id="howto"></div>
+ <label class="field" for="who">Your initials</label>
+ <input type="text" id="who" maxlength="8" autocomplete="off" autocapitalize="characters">
+ <div class="stack">
+  <button class="main" id="go">Start</button>
+  <button id="load">Continue from a saved file</button>
+  <input type="file" id="file" accept=".csv,text/csv,text/plain" hidden>
+  <button id="openpaste">Paste my progress</button>
+ </div>
+ <p class="note" id="startnote" role="status"></p>
+ <div id="pastebox" hidden>
+  <label class="field" for="pasted">Paste the text you copied on the other device</label>
+  <textarea id="pasted" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+  <div class="stack"><button class="main" id="usepaste">Use this progress</button></div>
+ </div>
+</main>
+
+<main id="read" hidden>
+ <header>
+  <div class="top"><b><span id="where"></span><small id="cat"></small></b><button id="rules">Rules</button><button id="pause">Save</button></div>
+  <div class="bar"><i id="fill"></i></div>
+ </header>
+ <div class="work">
+  <section class="text" id="text" tabindex="0" aria-label="The answer"><p class="ask" id="question"></p><p class="note" id="means"></p><div class="answer" id="answer"></div></section>
+  <section class="tray" id="tray" aria-label="Your marks"></section>
+ </div>
+ <footer><button id="back">Back</button><button class="main" id="next">Next</button></footer>
+</main>
+
+<main id="stop" class="page" hidden>
+ <h1 id="stoptitle"></h1>
+ <p id="stoptext"></p>
+ <div class="stack">
+  <button class="main" id="download">Save the file</button>
+  <button id="share" hidden>Send the file</button>
+  <button id="copy">Copy my answers</button>
+  <button id="resume">Go on</button>
+ </div>
+ <p class="note" id="copynote" role="status"></p>
+ <p class="note" id="stopnote"></p>
+ <div id="textbox" hidden>
+  <label class="field" for="csv">Your answers as text. Select all of it and copy it</label>
+  <textarea id="csv" readonly></textarea>
+ </div>
+</main>
+
+<dialog id="help"><h2 tabindex="-1" autofocus style="outline:0">What to mark</h2><div id="helptext"></div><button class="main" id="close" style="width:100%">Close</button></dialog>
+
+<script>
+"use strict";
+const D=/*DATA*/null;
+const $=id=>document.getElementById(id), KEY="answer-check-"+D.sum, SECOND=D.mode==="second", PAGE=!!D.page;
+const COLS=["kit","sum","mode","coder","screen","id","marks","other","none","unsure","note","seconds","changes","saved_at"];
+let S={who:"",at:0,a:{}}, t0=0, memory=true;
+
+const RULES=["Mark every brand on the list that the answer names. It counts wherever it appears, even in passing or in a warning.",
+ "Another spelling or a short name counts when it clearly means that brand.",
+ "The brand's name inside a longer name counts. \u201cHilton Garden Inn\u201d names Hilton.",
+ "A product or a sister brand alone doesn't count. \u201cCivic\u201d doesn't name Honda, and \u201cHoliday Inn\u201d doesn't name IHG.",
+ "A word used in its ordinary sense doesn't count, such as \u201ca progressive company\u201d.",
+ "Some answers only had to give one name. There, mark the first brand the answer offers instead of the one the buyer can't have.",
+ "If you can't decide, mark your best guess and tap \u201cNot sure\u201d."];
+const NOTES={PHA:"Here \u201cCVS\u201d, \u201cWalmart\u201d, \u201cKroger\u201d, \u201cCostco\u201d, \u201cPublix\u201d and \u201cAlbertsons\u201d mean their pharmacies.",INS:"AAA stands for any AAA club.",
+ v20:"A fashion house named among skincare brands means its skincare line.",v21:"A fashion house named among makeup brands means its makeup line."};
+
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function list(items){const u=el("ul");items.forEach(x=>u.append(el("li","",x)));return u}
+function show(id){["start","read","stop"].forEach(x=>$(x).hidden=x!==id);window.scrollTo(0,0)}
+function keep(){try{localStorage.setItem(KEY,JSON.stringify(S));memory=true}catch(e){memory=false}}
+function recall(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&x.a)S=x}catch(e){memory=false}}
+const blank=()=>({m:[],other:0,none:0,unsure:0,note:"",sec:0,ch:0,at:""});
+const cur=()=>D.items[S.at], mark=i=>S.a[i.id]||(S.a[i.id]=blank());
+const settled=x=>!!x&&(x.m.length>0||!!x.other||!!x.none);
+const doneCount=()=>D.items.filter(i=>settled(S.a[i.id])).length;
+
+function answerText(box,text){
+ box.replaceChildren();
+ text.split("\n").forEach(line=>{
+  if(!line.trim())return;
+  let cls="",s=line.replace(/\s+$/,"");
+  if(/^\s*([-*_])\1{2,}\s*$/.test(s))return;
+  const h=s.match(/^\s*#{1,6}\s+(.*)$/), li=s.match(/^(\s*)[*\-\u2022]\s+(.*)$/);
+  if(h){cls="h";s=h[1]}else if(li){cls="li"+(li[1].length>1?" deep":"");s="\u2022 "+li[2]}
+  const p=el("p",cls);
+  s.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/).forEach(part=>{const b=part.match(/^\*\*([^*]+)\*\*$/),e=part.match(/^\*([^*]+)\*$/);p.append(b?el("strong","",b[1]):e?el("em","",e[1]):document.createTextNode(part))});
+  box.append(p);
+ });
+}
+function tick(){if(t0&&!document.hidden)mark(cur()).sec+=Math.min(300,(Date.now()-t0)/1000);t0=Date.now()}
+function touch(x){x.ch++;x.at=new Date().toISOString();keep();state()}
+function state(){
+ const i=cur(),x=mark(i);
+ document.querySelectorAll("[data-b]").forEach(b=>b.setAttribute("aria-pressed",x.m.includes(b.dataset.b)));
+ document.querySelectorAll("[data-x]").forEach(b=>b.setAttribute("aria-pressed",!!x[b.dataset.x]));
+ const n=$("count");if(n)n.textContent=i.one?"Tap the one brand it offers":(x.m.length?x.m.length+" marked":"Tap every brand it names");
+ $("next").disabled=!settled(x);
+ $("next").textContent=S.at===D.items.length-1?"Finish":"Next";
+}
+let lastBtn=null,lastAt=0;
+function toggle(btn,attr){return ()=>{
+ const now=Date.now(),twice=btn===lastBtn&&now-lastAt<350;lastBtn=btn;lastAt=now;if(twice)return;          // a double tap counts once
+ const i=cur(),x=mark(i);
+ if(attr==="b"){const b=btn.dataset.b,on=x.m.includes(b);
+  if(i.one||SECOND){x.m=on?[]:[b];x.other=0}else x.m=on?x.m.filter(y=>y!==b):x.m.concat(b);
+  x.none=0}
+ else{const k=btn.dataset.x;x[k]=x[k]?0:1;
+  if(k==="none"&&x.none){x.m=[];x.other=0}
+  if(k==="other"&&x.other){x.none=0;if(i.one)x.m=[]}}
+ touch(x)}}
+function chip(name,attr,val,cls){const b=el("button",cls||"",name);b.type="button";b.dataset[attr]=val;b.onclick=toggle(b,attr);return b}
+function draw(){
+ const i=cur(),x=mark(i),tray=$("tray"),tot=D.items.length;
+ show("read");
+ $("where").textContent=(S.at+1)+" of "+tot+(SECOND?"":" \u00b7 round "+i.r);
+ $("cat").textContent=D.labels[i.c];
+ $("fill").style.width=(100*S.at/tot)+"%";
+ $("question").textContent="Question asked: "+i.q;
+ $("means").textContent=NOTES[i.c]||"";$("means").hidden=!NOTES[i.c];
+ $("answer").classList.toggle("one",!!i.one);
+ answerText($("answer"),i.t);
+ tray.replaceChildren();
+ if(SECOND){
+  const y=el("div","yn"),own=n=>n==="OTHER"?"A brand that isn't on our list":n==="(no brand)"?"No brand, or only the one the buyer can't have":n;
+  y.append(el("p","",i.pick?"What does it offer first?":"Does this answer name "+i.ask+"?"));
+  (i.pick?i.pick.map(n=>[own(n),n]).concat([["Something else","neither"]]):[["Yes","yes"],["No","no"]]).concat([["The rules don't settle it","unclear"]]).forEach(([n,v])=>y.append(chip(n,"b",v)));
+  if(i.pick)y.append(el("div","note","On our list: "+D.lists[i.c].join(", ")));
+  tray.append(y);
+ }else{
+  const h=el("h2");h.id="count";tray.append(h);
+  const c=el("div","chips");D.lists[i.c].forEach(n=>c.append(chip(n,"b",n)));tray.append(c);
+  const e=el("div","extra");
+  e.append(chip(i.one?"A brand that isn't listed":"Also brands that aren't listed","x","other"),chip("No brand at all","x","none"),chip("Not sure","x","unsure","wide"));
+  tray.append(e);
+ }
+ const note=el("input");note.type="text";note.placeholder="Note (optional)";note.setAttribute("aria-label","Note (optional)");note.value=x.note;note.style.marginTop="10px";
+ note.onchange=()=>{x.note=note.value;x.at=new Date().toISOString();keep()};tray.append(note);
+ $("back").disabled=S.at===0;
+ $("text").scrollTop=0;tray.scrollTop=0;t0=Date.now();state();
+}
+function saveNote(){const n=$("tray").querySelector("input");if(n)mark(cur()).note=n.value}
+function step(d){
+ tick();saveNote();const was=cur();
+ if(d>0&&!settled(S.a[was.id]))return;
+ if(S.at+d>=D.items.length){keep();return halt(doneCount()<D.items.length?"left":"end")}
+ S.at=Math.max(0,S.at+d);keep();
+ if(d>0&&!SECOND&&cur().r!==was.r)return halt("round",was.r);
+ draw();
+}
+// CRC-32 of the text's UTF-8 bytes: the last line tells whether a paste arrived whole
+function crc(s){let c,r=-1;for(const b of new TextEncoder().encode(s)){c=(r^b)&255;for(let k=0;k<8;k++)c=c&1?c>>>1^0xEDB88320:c>>>1;r=r>>>8^c}return((r^-1)>>>0).toString(16).padStart(8,"0")}
+const quote=v=>/[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;
+function csv(){
+ const rows=[COLS.join(",")];
+ D.items.forEach((i,n)=>{const x=S.a[i.id];if(!settled(x))return;
+  rows.push([D.kit,D.sum,D.mode,S.who,n+1,i.id,x.m.join("|"),x.other?1:0,x.none?1:0,x.unsure?1:0,String(x.note).replace(/[\r\n]+/g," "),Math.round(x.sec),x.ch,x.at].map(v=>quote(String(v))).join(","))});
+ rows.push("#end,"+(rows.length-1)+","+crc(rows.join("\n")));
+ return rows.join("\n")+"\n";
+}
+const filed=()=>"\ufeff"+csv();
+const fname=()=>(SECOND?"second_look_":"answer_check_")+((S.who||"").replace(/[^A-Za-z0-9]/g,"")||"reader")+"_"+doneCount()+"of"+D.items.length+".csv";
+function halt(why,r){
+ t0=0;show("stop");const n=doneCount(),tot=D.items.length;
+ $("stoptitle").textContent=why==="end"?"All done. Thank you.":why==="round"?"Round "+r+" of 4 is done":why==="left"?"Almost done":"Paused";
+ $("stoptext").textContent=why==="end"?(PAGE?"Tap \u201cCopy my answers\u201d and paste the text into the chat. Paste all of it, down to the last line.":"Save the file and send it back. Nothing leaves this page until you send that file."):
+  why==="left"?(tot-n)+" answers have no mark yet. Go on to fill them.":n+" of "+tot+" answers are marked. "+(PAGE?"Copy them now and keep the text somewhere safe, or go on.":"Save a copy now if you want to be safe, or go on.");
+ $("resume").textContent=why==="round"?"Go on to round "+(r+1):why==="end"?"Go back to the last answer":"Go on";
+ $("resume").onclick=()=>{if(why==="left")S.at=D.items.findIndex(i=>!settled(S.a[i.id]));draw()};
+ $("csv").value=csv();$("textbox").hidden=true;$("copynote").textContent="";$("copy").textContent=why==="end"?"Copy my answers":"Copy my progress";
+ $("download").hidden=PAGE;$("copy").className=PAGE?"main":"";
+ $("stopnote").textContent=memory?"Your marks are also kept in this browser.":"This browser doesn't keep your marks when the page closes. "+(PAGE?"Copy your progress before you close it. You can paste it back on the first page, here or on another device.":"Save the file before you close it.");
+ if(PAGE)$("share").hidden=true;else try{const f=new File([filed()],fname(),{type:"text/csv"});$("share").hidden=!(navigator.canShare&&navigator.canShare({files:[f]}))}catch(e){$("share").hidden=true}
+}
+$("download").onclick=()=>{try{const a=el("a");a.href=URL.createObjectURL(new Blob([filed()],{type:"text/csv"}));a.download=fname();document.body.append(a);a.click();a.remove();$("stopnote").textContent="Saved as "+fname()+". Look in Downloads."}catch(e){$("stopnote").textContent="The browser refused to save. Copy the text instead."}};
+$("share").onclick=async()=>{try{await navigator.share({files:[new File([filed()],fname(),{type:"text/csv"})]})}catch(e){if(e.name!=="AbortError")$("stopnote").textContent="Sending didn't work. Use \u201cSave the file\u201d."}};
+function showText(){$("textbox").hidden=false;const t=$("csv");t.focus();t.select();$("copynote").textContent="Copying was refused. The text is in the box below, already selected: copy it from there."}
+$("copy").onclick=()=>{const t=$("csv").value;try{navigator.clipboard.writeText(t).then(()=>{$("copynote").textContent="Copied: "+doneCount()+" answers. Now paste the text."},showText)}catch(e){showText()}};
+function parse(t){const rows=[];let row=[],c="",inq=false;t=t.replace(/^\ufeff/,"");
+ for(let k=0;k<t.length;k++){const ch=t[k];
+  if(inq){if(ch==='"'){if(t[k+1]==='"'){c+='"';k++}else inq=false}else c+=ch}
+  else if(ch==='"')inq=true;else if(ch===","){row.push(c);c=""}else if(ch==="\n"){row.push(c.replace(/\r$/,""));rows.push(row);row=[];c=""}else c+=ch}
+ if(c||row.length){row.push(c);rows.push(row)}return rows.filter(r=>r.length>1)}
+// a saved file or a pasted text: the newer mark of each answer wins, so nothing is lost by pasting an old copy
+function take(raw){
+ const L=raw.replace(/\ufeff/g,"").split(/\r?\n/).map(x=>x.trimEnd()).filter(Boolean),s=L.reduce((a,x,n)=>x.startsWith("kit,sum,")?n:a,-1),e=L.findIndex((x,n)=>n>s&&x.startsWith("#end,"));          // of several copies, the last
+ if(s<0)return "This isn't text from this check.";
+ if(e<s)return "The text is cut: the last line is missing. Copy it again.";
+ const part=L.slice(s,e),end=L[e].split(",");
+ if(+end[1]!==part.length-1||end[2]!==crc(part.join("\n")))return "The text is cut or changed. Copy it again.";
+ const r=parse(part.join("\n")),h=r[0],g=(x,n)=>x[h.indexOf(n)],ids=new Set(D.items.map(i=>i.id));
+ if(r.slice(1).some(x=>g(x,"sum")!==D.sum||!ids.has(g(x,"id"))))return "This text belongs to another check.";
+ r.slice(1).forEach(x=>{const id=g(x,"id"),mine=S.a[id];if(settled(mine)&&mine.at>=g(x,"saved_at"))return;
+  S.a[id]={m:g(x,"marks")?g(x,"marks").split("|"):[],other:+g(x,"other"),none:+g(x,"none"),unsure:+g(x,"unsure"),note:g(x,"note"),sec:+g(x,"seconds"),ch:+g(x,"changes"),at:g(x,"saved_at")}});
+ if(r[1]&&!S.who)S.who=g(r[1],"coder");
+ const n=D.items.findIndex(i=>!settled(S.a[i.id]));S.at=n<0?D.items.length-1:n;keep();$("who").value=S.who;return "";
+}
+$("load").hidden=PAGE;if(PAGE)$("pause").textContent="Copy";
+$("load").onclick=()=>$("file").click();
+$("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;let m;try{m=take(await f.text())}catch(x){m="That file can't be read."}
+ try{e.target.value=""}catch(x){}
+ if(m)$("startnote").textContent=m;else draw()};
+$("openpaste").onclick=()=>{$("pastebox").hidden=false;$("pasted").focus()};
+$("usepaste").onclick=()=>{let m;try{m=take($("pasted").value)}catch(x){m="That text can't be read."}
+ if(m){$("startnote").textContent=m;$("startnote").scrollIntoView({block:"center"})}else{$("pasted").value="";draw()}};
+$("go").onclick=()=>{S.who=$("who").value.trim();if(!S.who){$("startnote").textContent="Type your initials first.";$("who").focus();return}keep();
+ S.at=Math.min(S.at,D.items.length-1);draw();if(!memory)$("cat").textContent+=" \u00b7 not kept if you close"};
+$("next").onclick=()=>step(1);$("back").onclick=()=>step(-1);
+$("pause").onclick=()=>{tick();saveNote();keep();halt("pause")};
+$("rules").onclick=()=>{const h=$("helptext");h.replaceChildren(list(RULES));const n=NOTES[cur().c];if(n)h.append(el("p","",n));try{$("help").showModal()}catch(e){$("help").setAttribute("open","")}$("help").scrollTop=0};
+$("close").onclick=()=>{try{$("help").close()}catch(e){$("help").removeAttribute("open")}};
+document.addEventListener("visibilitychange",()=>{if($("read").hidden)return;if(document.hidden){if(t0){mark(cur()).sec+=Math.min(300,(Date.now()-t0)/1000);t0=0;keep()}}else t0=Date.now()});
+
+recall();
+if(SECOND){$("title").textContent="Second look";document.title="Second look"}
+$("lead").textContent=SECOND?"Here are "+D.items.length+" questions about answers you've read. On some of them you and the program agreed, and on some you didn't. The page doesn't say which, or who marked what. Read the text again and decide from the rules.":
+ "You'll read "+D.items.length+" answers that AI assistants gave, in four rounds of 30. For each one, tap the brands it names. Allow an hour or a little more. You can stop at any time and go on later, on this device or another."+(memory?"":" This browser can\u2019t keep your marks, so copy your progress before you close the page.")+"";
+$("howto").append(el("h2","","What to mark"),list(RULES));
+if(doneCount()){$("who").value=S.who;$("go").textContent="Go on ("+doneCount()+" of "+D.items.length+" done)"}
+show("start");
+</script>
