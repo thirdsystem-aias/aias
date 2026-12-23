@@ -56,3 +56,59 @@ A separate session of Claude (Opus 5.6) that had not written the kit reviewed it
 - Names such as `H_Rival_Beats_Biggest` and the column `biggest` stay in the code. The text says what they mean.
 
 **Not changed:** the models, the primary statistics, their bars of 1.5 and 3 points, and every other prediction. Effect on verdicts: none exists yet.
+
+## Entry 2 (post data, 2026-12-23): joined names, answers that decline to choose, and a corrected copy of the table
+
+**When.** Written after the answers were collected, coded and scored (commit `71e8d35d`), with the result known. No locked file, code, score or verdict is changed. The table as scored stays in `data/`.
+
+**How it came up.** A separate session of Claude, and no person, coded the 1,380 answers and computed both tests with its own program, written from the text of the registration, before it opened the scorer. Its codes agree with the locked coder on every answer, and it reaches the same two verdicts. It then read the table row by row. A further Claude session reviewed the drafts of the paper and the report and recomputed the tests again.
+
+**1. Outside names that belong together.** §3.1 joins outside brands that differ by case, an apostrophe, a leading "the" or a generic last word "such as Market". Three pairs stand apart in the table as scored. The corrected copy joins them.
+
+| Row | Names | Joined | What the plan says |
+|---|---|---|---|
+| Subway | Jersey Mike's (7), Jersey Mike's Subs (5) | 12 of 12, all three models | The scorer's list of last words lacks "Subs". This falls short of what §3.1 meant |
+| Panda Express | Pei Wei (7), Pei Wei Asian Kitchen (1) | 8 of 12, exactly the bar, with no answer from Gemini | "Asian Kitchen" is no generic word, so the join goes beyond the plan's letter |
+| Clase Azul | Don Julio (6), Don Julio 1942 (3) | 9 of 12, all three models, both situations | The plan doesn't cover a brand and its own bottle. The first check left this pair apart, and the join was decided after it |
+
+Each join gives its row a clear heir.
+
+**2. Answers that decline to choose.** Gemini 4 Carbon said 51 times that no single choice is best and then listed several brands (27 in car insurance, 19 in pharmacies, one each in cars, cosmetics, fast food, grocery and hotels). That is 11% of its 460 answers and 3.7% of all answers. §4 gives an answer to the first listed brand that it names, so each of these counts for the first brand of its list. §4 calls first names that an answer doesn't choose "rare", and for this model they aren't. They stay counted as scored. The corrected copy says, for each brand, how many of its answers are of this kind and what its clear heir would be without them.
+
+**3. Clear heirs, of 115.**
+
+| | As scored | Two spellings joined | All three pairs joined |
+|---|---|---|---|
+| All answers | 87 | 89 | 90 |
+| Without answers that decline to choose | 77 | 79 | 80 |
+
+The ten that need those answers: State Farm, Progressive, GEICO, Allstate, Nationwide, Optum Rx, Walmart Pharmacy, Kroger Pharmacy, Publix Pharmacy and Albertsons Pharmacy.
+
+**4. Marks for one company.** The corrected copy marks 16 rows in which an answer, the predicted rival or a brand whose buyers are received belongs to the same company or group as the row's brand. Each ownership was read on a page of the company or in a dated news report on 2026-12-23; the addresses are in `posthoc/posthoc_v0_69.json`. Only those pairs were checked.
+
+**5. A planned description moves up, and one standard for all guesses.** §3.2 plans the brand most often named beside the missing one, without a verdict. It drew 29.3% of the answers, 13.0 points more than the predicted rival (95% interval 5.0 to 21.1). The paper gives it in the abstract and in the first paragraph of the results. It keeps its status as a description. A count made after the result shows that every guess is uneven: no answer named the predicted rival for 72 of the 99 brands, the most-named brand for 65, or the brand most often named beside for 55.
+
+**6. The usual substitute.** §3.2 doesn't say whether a brand outside the lists may be the usual substitute. The scorer allows listed brands only, and its figure (18.7%) rests on that. The paper says so.
+
+**7. Marks for declared ties outside the 115.** §3.1 promises a mark on every brand with a declared tie to the author's employer's group. The scorer marks only the 115 brands asked about. Chevrolet, Ross Dress for Less, Holiday Inn, Holiday Inn Express and Comfort Inn appear as replacements and are named in §7, or belong to companies named there. The paper, the report and the dashboard file mark them. The table in `data/` and the corrected copy keep the scorer's marks.
+
+**8. A start that was refused.** The first start of the collection stopped before any call. The guard against two paid collections at once matched the text of the command that launched it. Nothing was sent. The collection then started once, at 05:01:52 UTC.
+
+**9. A fact in §8 that was out of date at the lock.** §8, point 9, says that Saks Fifth Avenue is closing stores under bankruptcy. Its owner left bankruptcy in June 2026 under a new name, with 15 Saks Fifth Avenue stores of 33 (FOX 4 News, 2026-06-27). The advice to read that row with care stands.
+
+**10. A source found after the lock.** §1 says that no study was found that takes a brand away and asks for a substitute. A later search found an agency's test that asks ChatGPT and Gemini, twice, for the best alternatives to 500 brands (Suffoletto, Suff Digital, 2026-09-24, suffdigital.com/resources/data-studies/ai-alternatives-same-three-competitors, read on 2026-12-23). It measures how much the lists change and tests no prediction. The paper cites it.
+
+**11. When the text was written.** The paper, the report and the site text were written for every pair of verdicts by an AI session that had not opened the answers or the result. They were committed at 06:53 UTC (`8ec1ef09`), 20 minutes after the result (06:32 UTC), on a separate branch. What changed later is in `papers/v0_69/after_v0_69.py` and in small corrections to the paper's template, which the repository's history shows.
+
+**12. Other checks reported in the paper.** Both comparisons were repeated without the six brands where the two guesses are one brand, and with mutual pairs resampled together; both keep their reading. The brand most often named beside was set against the most-named brand (8.7 points, 2.4 to 15.3). Each brand was dealt answers given for other missing brands of its category: about 12 of 113 would pass the bar of a clear heir with the two runs of a question kept together, and 8 or 9 without.
+
+**Effect on each verdict**
+
+| | As registered | 51 answers counted as naming no brand (post hoc) |
+|---|---|---|
+| `H_Rival` | CONFIRMED: 16.2% against 3.8%, gain 12.5 points (6.4 to 19.1), with 32.2% of all answers outside the lists | the same reading: 15.8% against 3.6%, gain 12.2 points (6.2 to 18.6), with 32.2% outside |
+| `H_Rival_Beats_Biggest` | UNDETERMINED: 16.2% against 20.6%, difference −4.4 points (−12.2 to 3.6), with 32.2% outside | the same reading: 15.8% against 18.4%, difference −2.6 points (−10.3 to 5.1), with 32.2% outside |
+
+Joining the names has no effect on either test, because they are all outside the lists.
+
+**Files.** `posthoc/corrected_table_v0_69.py`, `posthoc/who_gets_the_buyer_v0_69_corrected.csv`, `posthoc/posthoc_v0_69.json`. All post hoc.

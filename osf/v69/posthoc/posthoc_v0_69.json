@@ -1,0 +1,216 @@
+{
+ "note": "Post hoc, 23 December 2026. No registered result changes.",
+ "heirs": {
+  "as_scored": 87,
+  "spellings_joined": 89,
+  "all_joined": 90,
+  "as_scored_without_declined": 77,
+  "joined_without_declined": 80,
+  "rows_changed_by_joining": [
+   "Clase Azul",
+   "Subway",
+   "Panda Express"
+  ],
+  "rows_that_need_declined_answers": [
+   "State Farm",
+   "Progressive",
+   "GEICO",
+   "Allstate",
+   "Nationwide",
+   "Optum Rx",
+   "Walmart Pharmacy",
+   "Kroger Pharmacy",
+   "Publix Pharmacy",
+   "Albertsons Pharmacy"
+  ]
+ },
+ "declined": {
+  "answers": 51,
+  "by_model": {
+   "gemini-4-carbon": 51
+  },
+  "by_category": {
+   "grocery": 1,
+   "hotels": 1,
+   "car insurance": 27,
+   "pharmacies": 19,
+   "fast food": 1,
+   "cosmetics": 1,
+   "cars": 1
+  }
+ },
+ "rival_hits": {
+  "answers_naming_the_rival": 193,
+  "brands_never": 72,
+  "brands_where_the_rival_is_the_clear_heir": 14,
+  "their_answers": 159,
+  "pairs": [
+   "Honda to Toyota",
+   "Toyota to Honda",
+   "Rémy Martin to Hennessy",
+   "Starbucks to Dunkin'",
+   "Dunkin' to Starbucks",
+   "Burger King to McDonald's",
+   "JCPenney to Kohl's",
+   "CVS Pharmacy to Walgreens",
+   "7-Eleven to Circle K",
+   "Circle K to 7-Eleven",
+   "Love's to Pilot Flying J",
+   "Pilot Flying J to Love's",
+   "Louis Vuitton to Gucci",
+   "Tiffany & Co. to Cartier"
+  ]
+ },
+ "guesses": {
+  "predicted_rival": {
+   "answers": 193,
+   "brands_never": 72,
+   "brands_with_8_or_more": 14,
+   "answers_from_those": 159
+  },
+  "most_named": {
+   "answers": 245,
+   "brands_never": 65,
+   "brands_with_8_or_more": 20,
+   "answers_from_those": 194
+  },
+  "beside": {
+   "answers": 348,
+   "brands_never": 55,
+   "brands_with_8_or_more": 27,
+   "answers_from_those": 286
+  },
+  "beside_is_most_named": 61,
+  "beside_minus_most_named": {
+   "est": 0.08670033670033671,
+   "lo": 0.02356902356902357,
+   "hi": 0.15319865319865322
+  }
+ },
+ "most_common_heirs": [
+  [
+   "car insurance",
+   "State Farm",
+   6
+  ],
+  [
+   "pharmacies",
+   "CVS Pharmacy",
+   6
+  ],
+  [
+   "grocery",
+   "Kroger",
+   3
+  ]
+ ],
+ "declined_as_no_brand": {
+  "brands": 99,
+  "share_rival": 0.15824915824915825,
+  "share_rival_elsewhere": 0.03647945301985705,
+  "share_biggest": 0.1843434343434343,
+  "lift": {
+   "est": 0.1217697052293012,
+   "lo": 0.06209110859679041,
+   "hi": 0.18609287469451616
+  },
+  "rival_minus_biggest": {
+   "est": -0.02609427609427606,
+   "lo": -0.1026936026936027,
+   "hi": 0.05050505050505058
+  },
+  "reads_as": [
+   "CONFIRMED",
+   "UNDETERMINED"
+  ]
+ },
+ "without_the_six_brands_where_both_guesses_agree": {
+  "brands": 93,
+  "share_rival": 0.1514336917562724,
+  "share_rival_elsewhere": 0.03182306293865433,
+  "share_biggest": 0.19802867383512543,
+  "lift": {
+   "est": 0.11961062881761805,
+   "lo": 0.06167733644044128,
+   "hi": 0.18243953390794776
+  },
+  "rival_minus_biggest": {
+   "est": -0.04659498207885304,
+   "lo": -0.12544802867383517,
+   "hi": 0.03673835125448022
+  },
+  "reads_as": [
+   "CONFIRMED",
+   "UNDETERMINED"
+  ]
+ },
+ "mutual_pairs_resampled_together": {
+  "groups": 73,
+  "lift": [
+   0.04697828493575915,
+   0.21094591314581967
+  ],
+  "rival_minus_biggest": [
+   -0.15416888297872341,
+   0.06559149610136444
+  ]
+ },
+ "owners": {
+  "Hyundai and Kia": {
+   "company": "Hyundai Motor holds 35.17% of Kia",
+   "source": "https://worldwide.kia.com/int/company/ir/info/shareholders"
+  },
+  "La Roche-Posay and CeraVe": {
+   "company": "L'Oréal",
+   "source": "https://loreal-finance.com/en/annual-report-2022/global-brands"
+  },
+  "SkinCeuticals and La Roche-Posay": {
+   "company": "L'Oréal",
+   "source": "https://loreal-finance.com/en/annual-report-2022/global-brands"
+  },
+  "L'Oréal Paris and Maybelline": {
+   "company": "L'Oréal",
+   "source": "https://loreal-finance.com/en/annual-report-2022/global-brands"
+  },
+  "Redbreast and Green Spot": {
+   "company": "Pernod Ricard",
+   "source": "https://pernod-ricard.com/en/brands/green-spot"
+  },
+  "Del Maguey and Monkey 47": {
+   "company": "Pernod Ricard",
+   "source": "https://pernod-ricard.com/en/brands/del-maguey"
+  },
+  "Albertsons and Safeway": {
+   "company": "Albertsons Companies",
+   "source": "https://www.albertsonscompanies.com/newsroom/press-releases/news-details/2026/Albertsons-Companies-Advances-the-ACI-Edge-with-New-Regional-Operating-Model-and-Merch-United/default.aspx"
+  },
+  "Popeyes and Burger King": {
+   "company": "Restaurant Brands International",
+   "source": "https://www.newswire.ca/news-releases/restaurant-brands-international-inc-reports-third-quarter-2026-results-844957387.html"
+  },
+  "T.J. Maxx and Marshalls": {
+   "company": "TJX Companies",
+   "source": "https://tjx.com/company"
+  },
+  "Gap and Old Navy": {
+   "company": "Gap Inc.",
+   "source": "https://www.sec.gov/Archives/edgar/data/39911/000162828026018573/gap-20260131.htm"
+  },
+  "Saks Fifth Avenue and Neiman Marcus": {
+   "company": "Exemplar Luxury Group, formerly Saks Global",
+   "source": "https://www.fox4news.com/news/saks-global-comes-out-bankruptcy-new-name-fewer-stores.amp"
+  },
+  "Cartier and Van Cleef & Arpels": {
+   "company": "Richemont",
+   "source": "https://www.richemont.com/our-maisons/"
+  },
+  "Louis Vuitton and Dior": {
+   "company": "LVMH",
+   "source": "https://www.lvmh.com/houses/fashion-leather-goods/"
+  },
+  "Prada and Miu Miu": {
+   "company": "1913 Group, formerly Prada Group",
+   "source": "https://www.marketing-interactive.com/prada-owner-rebrands-as-1913-group"
+  }
+ }
+}
