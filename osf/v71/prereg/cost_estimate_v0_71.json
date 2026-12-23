@@ -1,0 +1,73 @@
+{
+ "rows": [
+  {
+   "model": "claude-fable-5-2",
+   "mode": "batch",
+   "calls": 432,
+   "input_tokens": 70,
+   "output_tokens": {
+    "low": 100,
+    "expected": 200,
+    "high": 500
+   },
+   "usd_per_million": [
+    4.0,
+    20.0
+   ],
+   "usd": {
+    "low": 0.98,
+    "expected": 1.85,
+    "high": 4.44
+   }
+  },
+  {
+   "model": "gpt-6-astra",
+   "mode": "standard",
+   "calls": 432,
+   "input_tokens": 70,
+   "output_tokens": {
+    "low": 100,
+    "expected": 250,
+    "high": 700
+   },
+   "usd_per_million": [
+    10.0,
+    50.0
+   ],
+   "usd": {
+    "low": 2.46,
+    "expected": 5.7,
+    "high": 15.42
+   }
+  },
+  {
+   "model": "gemini-4-carbon",
+   "mode": "standard",
+   "calls": 432,
+   "input_tokens": 70,
+   "output_tokens": {
+    "low": 400,
+    "expected": 850,
+    "high": 1800
+   },
+   "usd_per_million": [
+    4.0,
+    20.0
+   ],
+   "usd": {
+    "low": 3.58,
+    "expected": 7.46,
+    "high": 15.67
+   }
+  }
+ ],
+ "total": {
+  "low": 7.02,
+  "expected": 15.02,
+  "high": 35.54,
+  "central": 15.02
+ },
+ "pause_usd": 38.0,
+ "hard_stop_usd": 42.0,
+ "most_held_at_once_usd": 14.43
+}

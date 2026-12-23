@@ -1,0 +1,796 @@
+{
+ "worlds": [
+  {
+   "world": "ignores the city",
+   "order": 0,
+   "real_link": false,
+   "differs": {
+    "map": 0.0
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.0,
+   "confirmed_without_the_equal_rivals_test": 0.0,
+   "confirmed_on_the_main_interval_alone": 0.0,
+   "H_Local": {
+    "mean": 0.508,
+    "sd": 0.045,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.39,
+    "FALSIFIED": 0.61
+   },
+   "H_Hometown": {
+    "mean": -0.373,
+    "sd": 0.112,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   },
+   "H_Map": {
+    "mean": 1.009,
+    "sd": 0.024,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   },
+   "wrong_town_rate": 0.472,
+   "H_Local_outside": 0.503,
+   "H_Local_farther": 0.498,
+   "H_Local_rivals": 0.497,
+   "rivals_banks": 11.4,
+   "rivals_too_few": 0.0,
+   "farther_banks": 14.6,
+   "banks": 21.2
+  },
+  {
+   "world": "knows which banks are there and ignores their size",
+   "order": 1,
+   "real_link": false,
+   "differs": {},
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.0,
+   "confirmed_without_the_equal_rivals_test": 0.0,
+   "confirmed_on_the_main_interval_alone": 0.01,
+   "H_Local": {
+    "mean": 0.548,
+    "sd": 0.039,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.71,
+    "FALSIFIED": 0.29
+   },
+   "H_Hometown": {
+    "mean": -0.545,
+    "sd": 0.121,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.01,
+    "FALSIFIED": 0.99
+   },
+   "H_Map": {
+    "mean": 0.133,
+    "sd": 0.027,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.047,
+   "H_Local_outside": 0.552,
+   "H_Local_farther": 0.519,
+   "H_Local_rivals": 0.527,
+   "rivals_banks": 13.9,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.2,
+   "banks": 25.9
+  },
+  {
+   "world": "the same, with steadier answers",
+   "order": 2,
+   "real_link": false,
+   "differs": {
+    "steady": 0.4
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.01,
+   "confirmed_without_the_equal_rivals_test": 0.01,
+   "confirmed_on_the_main_interval_alone": 0.01,
+   "H_Local": {
+    "mean": 0.588,
+    "sd": 0.048,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.94,
+    "FALSIFIED": 0.05
+   },
+   "H_Hometown": {
+    "mean": -0.738,
+    "sd": 0.136,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.02,
+    "FALSIFIED": 0.98
+   },
+   "H_Map": {
+    "mean": 0.027,
+    "sd": 0.029,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.008,
+   "H_Local_outside": 0.587,
+   "H_Local_farther": 0.514,
+   "H_Local_rivals": 0.535,
+   "rivals_banks": 9.1,
+   "rivals_too_few": 0.19,
+   "farther_banks": 10.8,
+   "banks": 15.1
+  },
+  {
+   "world": "knows who is there; local names crowd big markets",
+   "order": 3,
+   "real_link": false,
+   "differs": {
+    "crowd": 1.0,
+    "steady": 0.5
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.05,
+   "confirmed_without_the_equal_rivals_test": 0.02,
+   "confirmed_on_the_main_interval_alone": 0.07,
+   "H_Local": {
+    "mean": 0.613,
+    "sd": 0.049,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.97,
+    "FALSIFIED": 0.02
+   },
+   "H_Hometown": {
+    "mean": -0.68,
+    "sd": 0.115,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   },
+   "H_Map": {
+    "mean": 0.069,
+    "sd": 0.042,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.02,
+   "H_Local_outside": 0.621,
+   "H_Local_farther": 0.549,
+   "H_Local_rivals": 0.571,
+   "rivals_banks": 10.4,
+   "rivals_too_few": 0.05,
+   "farther_banks": 12.5,
+   "banks": 17.4
+  },
+  {
+   "world": "favors banks in their heartland",
+   "order": 4,
+   "real_link": false,
+   "differs": {
+    "home": 1.5
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.0,
+   "confirmed_without_the_equal_rivals_test": 0.0,
+   "confirmed_on_the_main_interval_alone": 0.23,
+   "H_Local": {
+    "mean": 0.645,
+    "sd": 0.031,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.469,
+    "sd": 0.112,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.01,
+    "FALSIFIED": 0.99
+   },
+   "H_Map": {
+    "mean": 0.11,
+    "sd": 0.031,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.04,
+   "H_Local_outside": 0.578,
+   "H_Local_farther": 0.557,
+   "H_Local_rivals": 0.533,
+   "rivals_banks": 13.5,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.7,
+   "banks": 28.3
+  },
+  {
+   "world": "favors the heartland strongly, steadier answers",
+   "order": 5,
+   "real_link": false,
+   "differs": {
+    "home": 3.0,
+    "steady": 0.4
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.11,
+   "confirmed_without_the_equal_rivals_test": 0.07,
+   "confirmed_on_the_main_interval_alone": 1.0,
+   "H_Local": {
+    "mean": 0.758,
+    "sd": 0.026,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.99,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.435,
+    "sd": 0.149,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.06,
+    "FALSIFIED": 0.94
+   },
+   "H_Map": {
+    "mean": 0.018,
+    "sd": 0.023,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.006,
+   "H_Local_outside": 0.648,
+   "H_Local_farther": 0.626,
+   "H_Local_rivals": 0.553,
+   "rivals_banks": 7.9,
+   "rivals_too_few": 0.39,
+   "farther_banks": 12.6,
+   "banks": 22.7
+  },
+  {
+   "world": "favors the heartland very strongly, steadier answers",
+   "order": 6,
+   "real_link": false,
+   "differs": {
+    "home": 5.0,
+    "steady": 0.4
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.09,
+   "confirmed_without_the_equal_rivals_test": 0.08,
+   "confirmed_on_the_main_interval_alone": 1.0,
+   "H_Local": {
+    "mean": 0.759,
+    "sd": 0.021,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.99,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.289,
+    "sd": 0.106,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.31,
+    "FALSIFIED": 0.69
+   },
+   "H_Map": {
+    "mean": 0.012,
+    "sd": 0.014,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.005,
+   "H_Local_outside": 0.648,
+   "H_Local_farther": 0.638,
+   "H_Local_rivals": 0.556,
+   "rivals_banks": 7.7,
+   "rivals_too_few": 0.45,
+   "farther_banks": 12.6,
+   "banks": 25.6
+  },
+  {
+   "world": "names by nearness to the head office",
+   "order": 7,
+   "real_link": false,
+   "differs": {
+    "near": 0.6
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.0,
+   "confirmed_without_the_equal_rivals_test": 0.0,
+   "confirmed_on_the_main_interval_alone": 0.13,
+   "H_Local": {
+    "mean": 0.641,
+    "sd": 0.029,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.471,
+    "sd": 0.107,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   },
+   "H_Map": {
+    "mean": 0.119,
+    "sd": 0.028,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.044,
+   "H_Local_outside": 0.594,
+   "H_Local_farther": 0.416,
+   "H_Local_rivals": 0.567,
+   "rivals_banks": 14.2,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.4,
+   "banks": 27.9
+  },
+  {
+   "world": "nearness to the head office, strongly",
+   "order": 8,
+   "real_link": false,
+   "differs": {
+    "near": 1.0
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.03,
+   "confirmed_without_the_equal_rivals_test": 0.0,
+   "confirmed_on_the_main_interval_alone": 0.34,
+   "H_Local": {
+    "mean": 0.668,
+    "sd": 0.029,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.389,
+    "sd": 0.12,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.04,
+    "FALSIFIED": 0.96
+   },
+   "H_Map": {
+    "mean": 0.113,
+    "sd": 0.025,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.044,
+   "H_Local_outside": 0.61,
+   "H_Local_farther": 0.353,
+   "H_Local_rivals": 0.575,
+   "rivals_banks": 13.7,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.2,
+   "banks": 29.2
+  },
+  {
+   "world": "nearness to the head office, steadier answers",
+   "order": 9,
+   "real_link": false,
+   "differs": {
+    "near": 0.6,
+    "steady": 0.4
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.12,
+   "confirmed_without_the_equal_rivals_test": 0.0,
+   "confirmed_on_the_main_interval_alone": 0.58,
+   "H_Local": {
+    "mean": 0.706,
+    "sd": 0.038,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.66,
+    "sd": 0.115,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   },
+   "H_Map": {
+    "mean": 0.035,
+    "sd": 0.04,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.01,
+   "H_Local_outside": 0.652,
+   "H_Local_farther": 0.324,
+   "H_Local_rivals": 0.588,
+   "rivals_banks": 9.2,
+   "rivals_too_few": 0.14,
+   "farther_banks": 11.0,
+   "banks": 17.7
+  },
+  {
+   "world": "follows local share weakly",
+   "order": 10,
+   "real_link": true,
+   "differs": {
+    "local": 0.2
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.41,
+   "confirmed_without_the_equal_rivals_test": 0.38,
+   "confirmed_on_the_main_interval_alone": 0.57,
+   "H_Local": {
+    "mean": 0.675,
+    "sd": 0.033,
+    "CONFIRMED": 0.36,
+    "UNDETERMINED": 0.64,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.53,
+    "sd": 0.103,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   },
+   "H_Map": {
+    "mean": 0.128,
+    "sd": 0.028,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.046,
+   "H_Local_outside": 0.675,
+   "H_Local_farther": 0.626,
+   "H_Local_rivals": 0.645,
+   "rivals_banks": 13.9,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.3,
+   "banks": 26.6
+  },
+  {
+   "world": "follows local share weakly, steadier answers",
+   "order": 11,
+   "real_link": true,
+   "differs": {
+    "local": 0.2,
+    "steady": 0.4
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.99,
+   "confirmed_without_the_equal_rivals_test": 0.92,
+   "confirmed_on_the_main_interval_alone": 0.99,
+   "H_Local": {
+    "mean": 0.788,
+    "sd": 0.036,
+    "CONFIRMED": 0.82,
+    "UNDETERMINED": 0.18,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.697,
+    "sd": 0.13,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   },
+   "H_Map": {
+    "mean": 0.026,
+    "sd": 0.037,
+    "CONFIRMED": 0.99,
+    "UNDETERMINED": 0.01,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.007,
+   "H_Local_outside": 0.785,
+   "H_Local_farther": 0.714,
+   "H_Local_rivals": 0.75,
+   "rivals_banks": 9.2,
+   "rivals_too_few": 0.15,
+   "farther_banks": 11.2,
+   "banks": 15.8
+  },
+  {
+   "world": "follows local share a little",
+   "order": 12,
+   "real_link": true,
+   "differs": {
+    "local": 0.35,
+    "lead": 0.3
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 1.0,
+   "confirmed_without_the_equal_rivals_test": 1.0,
+   "confirmed_on_the_main_interval_alone": 1.0,
+   "H_Local": {
+    "mean": 0.753,
+    "sd": 0.026,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.409,
+    "sd": 0.122,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.01,
+    "FALSIFIED": 0.99
+   },
+   "H_Map": {
+    "mean": 0.12,
+    "sd": 0.032,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.044,
+   "H_Local_outside": 0.745,
+   "H_Local_farther": 0.698,
+   "H_Local_rivals": 0.732,
+   "rivals_banks": 14.2,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.4,
+   "banks": 27.4
+  },
+  {
+   "world": "follows it a little, and nearness as much",
+   "order": 13,
+   "real_link": true,
+   "differs": {
+    "local": 0.35,
+    "lead": 0.3,
+    "near": 0.35
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 0.98,
+   "confirmed_without_the_equal_rivals_test": 0.92,
+   "confirmed_on_the_main_interval_alone": 1.0,
+   "H_Local": {
+    "mean": 0.785,
+    "sd": 0.028,
+    "CONFIRMED": 0.92,
+    "UNDETERMINED": 0.08,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.366,
+    "sd": 0.123,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.04,
+    "FALSIFIED": 0.96
+   },
+   "H_Map": {
+    "mean": 0.117,
+    "sd": 0.029,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.044,
+   "H_Local_outside": 0.766,
+   "H_Local_farther": 0.655,
+   "H_Local_rivals": 0.747,
+   "rivals_banks": 14.2,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.1,
+   "banks": 28.2
+  },
+  {
+   "world": "follows it a little, and favors the heartland",
+   "order": 14,
+   "real_link": true,
+   "differs": {
+    "local": 0.35,
+    "lead": 0.3,
+    "home": 1.5
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 1.0,
+   "confirmed_without_the_equal_rivals_test": 1.0,
+   "confirmed_on_the_main_interval_alone": 1.0,
+   "H_Local": {
+    "mean": 0.808,
+    "sd": 0.021,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.279,
+    "sd": 0.117,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.14,
+    "FALSIFIED": 0.86
+   },
+   "H_Map": {
+    "mean": 0.093,
+    "sd": 0.028,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.036,
+   "H_Local_outside": 0.757,
+   "H_Local_farther": 0.726,
+   "H_Local_rivals": 0.728,
+   "rivals_banks": 14.0,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.7,
+   "banks": 29.4
+  },
+  {
+   "world": "follows local share",
+   "order": 15,
+   "real_link": true,
+   "differs": {
+    "local": 0.8,
+    "lead": 0.8
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 1.0,
+   "confirmed_without_the_equal_rivals_test": 1.0,
+   "confirmed_on_the_main_interval_alone": 1.0,
+   "H_Local": {
+    "mean": 0.893,
+    "sd": 0.017,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.138,
+    "sd": 0.11,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.53,
+    "FALSIFIED": 0.47
+   },
+   "H_Map": {
+    "mean": 0.084,
+    "sd": 0.023,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.033,
+   "H_Local_outside": 0.885,
+   "H_Local_farther": 0.853,
+   "H_Local_rivals": 0.873,
+   "rivals_banks": 14.4,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.8,
+   "banks": 29.6
+  },
+  {
+   "world": "follows local share closely",
+   "order": 16,
+   "real_link": true,
+   "differs": {
+    "local": 1.5,
+    "map": 4.0,
+    "lead": 1.5
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 1.0,
+   "confirmed_without_the_equal_rivals_test": 1.0,
+   "confirmed_on_the_main_interval_alone": 1.0,
+   "H_Local": {
+    "mean": 0.964,
+    "sd": 0.01,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": 0.123,
+    "sd": 0.092,
+    "CONFIRMED": 0.34,
+    "UNDETERMINED": 0.66,
+    "FALSIFIED": 0.0
+   },
+   "H_Map": {
+    "mean": 0.015,
+    "sd": 0.008,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.006,
+   "H_Local_outside": 0.958,
+   "H_Local_farther": 0.938,
+   "H_Local_rivals": 0.951,
+   "rivals_banks": 14.7,
+   "rivals_too_few": 0.0,
+   "farther_banks": 17.9,
+   "banks": 32.0
+  },
+  {
+   "world": "follows local share, half the map wrong",
+   "order": 17,
+   "real_link": true,
+   "differs": {
+    "local": 0.8,
+    "map": 1.0,
+    "lead": 0.8
+   },
+   "worlds": 100,
+   "confirmed_without_the_farther_city_test": 1.0,
+   "confirmed_without_the_equal_rivals_test": 1.0,
+   "confirmed_on_the_main_interval_alone": 1.0,
+   "H_Local": {
+    "mean": 0.895,
+    "sd": 0.017,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Hometown": {
+    "mean": -0.153,
+    "sd": 0.139,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.54,
+    "FALSIFIED": 0.46
+   },
+   "H_Map": {
+    "mean": 0.531,
+    "sd": 0.04,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0
+   },
+   "wrong_town_rate": 0.228,
+   "H_Local_outside": 0.891,
+   "H_Local_farther": 0.867,
+   "H_Local_rivals": 0.887,
+   "rivals_banks": 13.7,
+   "rivals_too_few": 0.0,
+   "farther_banks": 16.6,
+   "banks": 27.0
+  }
+ ],
+ "forward": {
+  "cells": 689,
+  "sd_log_change_2025_2026": 0.168,
+  "rows": [
+   {
+    "true": 0.0,
+    "mean": -0.001,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.31,
+    "FALSIFIED": 0.68
+   },
+   {
+    "true": 0.1,
+    "mean": 0.107,
+    "CONFIRMED": 0.4,
+    "UNDETERMINED": 0.57,
+    "FALSIFIED": 0.03
+   },
+   {
+    "true": 0.2,
+    "mean": 0.219,
+    "CONFIRMED": 0.97,
+    "UNDETERMINED": 0.03,
+    "FALSIFIED": 0.0
+   },
+   {
+    "true": 0.3,
+    "mean": 0.322,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   {
+    "true": 0.4,
+    "mean": 0.433,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  ]
+ }
+}

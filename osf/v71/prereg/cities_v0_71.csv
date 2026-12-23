@@ -1,0 +1,72 @@
+city,place,state,county_fips,metro,offices,banks
+0,"Huntsville, Alabama",AL,01089,26620,103,35
+1,"Anchorage, Alaska",AK,02020,11260,28,4
+2,"Phoenix, Arizona",AZ,04013,38060,615,52
+3,"Little Rock, Arkansas",AR,05119,30780,174,33
+4,"Los Angeles, California",CA,06037,31080,1385,88
+5,"Denver, Colorado",CO,08031,19740,161,43
+6,"Bridgeport, Connecticut",CT,09120,14860,60,16
+7,"Wilmington, Delaware",DE,10003,37980,121,21
+8,"Washington, DC",DC,11001,47900,172,30
+9,"Jacksonville, Florida",FL,12031,27260,151,27
+10,"Atlanta, Georgia",GA,13121,12060,241,44
+11,"Honolulu, Hawaii",HI,15003,46520,145,13
+12,"Boise, Idaho",ID,16001,14260,105,21
+13,"Chicago, Illinois",IL,17031,16980,1109,80
+14,"Indianapolis, Indiana",IN,18097,26900,168,25
+15,"Des Moines, Iowa",IA,19153,19780,131,38
+16,"Wichita, Kansas",KS,20173,48620,150,38
+17,"Louisville, Kentucky",KY,21111,31140,194,28
+18,"New Orleans, Louisiana",LA,22071,35380,73,20
+19,"Portland, Maine",ME,23005,38860,114,19
+20,"Baltimore, Maryland",MD,24510,12580,90,18
+21,"Boston, Massachusetts",MA,25025,14460,192,29
+22,"Detroit, Michigan",MI,26163,19820,233,15
+23,"Minneapolis, Minnesota",MN,27053,33460,253,63
+24,"Jackson, Mississippi",MS,28049,27140,60,16
+25,"Kansas City, Missouri",MO,29095,28140,168,43
+26,"Billings, Montana",MT,30111,13740,45,11
+27,"Omaha, Nebraska",NE,31055,36540,159,42
+28,"Las Vegas, Nevada",NV,32003,29820,262,37
+29,"Manchester, New Hampshire",NH,33011,31700,91,24
+30,"Newark, New Jersey",NJ,34013,35620,186,31
+31,"Albuquerque, New Mexico",NM,35001,10740,103,25
+32,"New York City, New York",NY,36005 36047 36061 36081 36085,35620,1381,98
+33,"Charlotte, North Carolina",NC,37119,16740,244,34
+34,"Fargo, North Dakota",ND,38017,22020,74,28
+35,"Columbus, Ohio",OH,39049,18140,274,34
+36,"Oklahoma City, Oklahoma",OK,40109,36420,228,60
+37,"Portland, Oregon",OR,41051,38900,111,19
+38,"Philadelphia, Pennsylvania",PA,42101,37980,240,34
+39,"Providence, Rhode Island",RI,44007,39300,127,15
+40,"Charleston, South Carolina",SC,45019,16700,127,31
+41,"Sioux Falls, South Dakota",SD,46099,43620,81,25
+42,"Nashville, Tennessee",TN,47037,34980,208,35
+43,"Houston, Texas",TX,48201,26420,849,82
+44,"Salt Lake City, Utah",UT,49035,41620,199,52
+45,"Burlington, Vermont",VT,50007,15540,54,12
+46,"Virginia Beach, Virginia",VA,51810,47260,62,16
+47,"Seattle, Washington",WA,53033,42660,408,36
+48,"Charleston, West Virginia",WV,54039,16620,49,13
+49,"Milwaukee, Wisconsin",WI,55079,33340,197,27
+50,"Cheyenne, Wyoming",WY,56021,16940,31,18
+51,"San Diego, California",CA,06073,41740,430,41
+52,"San Antonio, Texas",TX,48029,41700,263,47
+53,"Miami, Florida",FL,12086,33100,581,57
+54,"Buffalo, New York",NY,36029,15380,199,19
+55,"Pittsburgh, Pennsylvania",PA,42003,38300,350,29
+56,"Rockford, Illinois",IL,17201,40420,62,18
+57,"Cleveland, Ohio",OH,39035,17410,330,26
+58,"Columbus, Georgia",GA,13215,17980,29,11
+59,"Raleigh, North Carolina",NC,37183,39580,240,36
+60,"Grand Rapids, Michigan",MI,26081,24340,147,24
+61,"Trenton, New Jersey",NJ,34021,45940,98,21
+62,"Richmond, Virginia",VA,51760,40060,36,16
+63,"Worcester, Massachusetts",MA,25027,49340,188,26
+64,"Memphis, Tennessee",TN,47157,32820,201,33
+65,"St. Louis, Missouri",MO,29510 29189,41180,359,54
+66,"Fort Wayne, Indiana",IN,18003,23060,85,24
+67,"Madison, Wisconsin",WI,55025,31540,124,33
+68,"Rochester, Minnesota",MN,27109,40340,45,19
+69,"Lexington, Kentucky",KY,21067,30460,113,30
+70,"Cedar Rapids, Iowa",IA,19113,16300,67,25
