@@ -1,0 +1,182 @@
+{
+ "worlds_per_row": 300,
+ "bootstrap_draws": 500,
+ "rows": [
+  {
+   "world": "Size decides, the predicted rival gets nothing extra",
+   "share_rival": 0.063,
+   "share_rival_elsewhere": 0.063,
+   "share_biggest": 0.294,
+   "H_Rival": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.073,
+    "FALSIFIED": 0.927
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Size decides, the rival gets a small push",
+   "share_rival": 0.088,
+   "share_rival_elsewhere": 0.064,
+   "share_biggest": 0.292,
+   "H_Rival": {
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 0.66,
+    "FALSIFIED": 0.14
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Size decides, the rival gets a clear push",
+   "share_rival": 0.119,
+   "share_rival_elsewhere": 0.066,
+   "share_biggest": 0.289,
+   "H_Rival": {
+    "CONFIRMED": 0.98,
+    "UNDETERMINED": 0.02,
+    "FALSIFIED": 0.0
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Size decides, the rival gets a strong push",
+   "share_rival": 0.206,
+   "share_rival_elsewhere": 0.069,
+   "share_biggest": 0.271,
+   "H_Rival": {
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.19,
+    "FALSIFIED": 0.81
+   }
+  },
+  {
+   "world": "Size decides, no push, and the models share their odd likings",
+   "share_rival": 0.064,
+   "share_rival_elsewhere": 0.063,
+   "share_biggest": 0.296,
+   "H_Rival": {
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.237,
+    "FALSIFIED": 0.753
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Size decides, clear push, 60% of answers outside the lists",
+   "share_rival": 0.056,
+   "share_rival_elsewhere": 0.031,
+   "share_biggest": 0.134,
+   "H_Rival": {
+    "CONFIRMED": 0.88,
+    "UNDETERMINED": 0.093,
+    "FALSIFIED": 0.027
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Size decides, no push, 60% outside",
+   "share_rival": 0.031,
+   "share_rival_elsewhere": 0.03,
+   "share_biggest": 0.14,
+   "H_Rival": {
+    "CONFIRMED": 0.007,
+    "UNDETERMINED": 0.04,
+    "FALSIFIED": 0.953
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Size decides, clear push, 90% outside in spirits and 20 to 70% elsewhere",
+   "share_rival": 0.069,
+   "share_rival_elsewhere": 0.038,
+   "share_biggest": 0.173,
+   "H_Rival": {
+    "CONFIRMED": 0.917,
+    "UNDETERMINED": 0.063,
+    "FALSIFIED": 0.02
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Size matters little, no push",
+   "share_rival": 0.087,
+   "share_rival_elsewhere": 0.087,
+   "share_biggest": 0.151,
+   "H_Rival": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.117,
+    "FALSIFIED": 0.883
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.02,
+    "FALSIFIED": 0.98
+   }
+  },
+  {
+   "world": "Size matters little, a clear push",
+   "share_rival": 0.17,
+   "share_rival_elsewhere": 0.09,
+   "share_biggest": 0.142,
+   "H_Rival": {
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 0.4,
+    "UNDETERMINED": 0.6,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Size matters little, a strong push",
+   "share_rival": 0.294,
+   "share_rival_elsewhere": 0.093,
+   "share_biggest": 0.131,
+   "H_Rival": {
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Rival_Beats_Biggest": {
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  }
+ ]
+}
