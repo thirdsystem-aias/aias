@@ -1,0 +1,891 @@
+{
+ "lists_read": {
+  "claude-fable-5-2": 120,
+  "gpt-6-astra": 119,
+  "gemini-4-carbon": 120
+ },
+ "Categories_left_out": [],
+ "Usable_depth": {
+  "skincare": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.995,
+     0.9725,
+     0.8475,
+     0.62
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.9625,
+     0.8075,
+     0.74,
+     0.64
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9825,
+     0.9025,
+     0.8475,
+     0.7925,
+     0.7
+    ]
+   }
+  },
+  "cosmetics": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.9975,
+     0.98,
+     0.9825,
+     0.845
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.975,
+     0.9775,
+     0.965,
+     0.8875,
+     0.62
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.985,
+     0.97,
+     0.9725,
+     0.7825
+    ]
+   }
+  },
+  "cars": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.97
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     1.0,
+     0.9825,
+     0.925,
+     0.9025
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "premium spirits": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9775,
+     0.955,
+     0.9325,
+     0.8275,
+     0.7275
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9375,
+     0.8344,
+     0.7156,
+     0.6969,
+     0.5906
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.955,
+     0.915,
+     0.84,
+     0.7875,
+     0.5925
+    ]
+   }
+  },
+  "car insurance": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.985,
+     0.8525,
+     0.8775,
+     0.71
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 40,
+    "repeat_by_ten": [
+     1.0,
+     0.9425,
+     0.865,
+     0.635,
+     0.4447
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9875,
+     0.93,
+     0.835,
+     0.72,
+     0.8125
+    ]
+   }
+  },
+  "hotels": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.84,
+     0.8225,
+     0.7675,
+     0.7725,
+     0.7621
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9375,
+     0.8225,
+     0.795,
+     0.7625,
+     0.6498
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9,
+     0.8725,
+     0.9125,
+     0.9075,
+     0.7088
+    ]
+   }
+  },
+  "grocery": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.9725,
+     0.9425,
+     0.8775,
+     0.7375
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 40,
+    "repeat_by_ten": [
+     0.9675,
+     0.9375,
+     0.815,
+     0.7425,
+     0.4825
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9525,
+     0.885,
+     0.84,
+     0.785,
+     0.7625
+    ]
+   }
+  },
+  "fast food": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.9425,
+     0.9775,
+     0.91,
+     0.805
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.975,
+     0.9225,
+     0.805,
+     0.6725
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.98,
+     0.9675,
+     0.9275,
+     0.89,
+     0.8
+    ]
+   }
+  },
+  "clothing and department stores": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.99,
+     0.9925,
+     0.95,
+     0.8375,
+     0.7778
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.985,
+     0.9275,
+     0.8025,
+     0.72,
+     0.5722
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.975,
+     0.925,
+     0.84,
+     0.885,
+     0.7399
+    ]
+   }
+  },
+  "pharmacies": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.9575,
+     0.98,
+     0.845,
+     0.7975
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.99,
+     0.93,
+     0.8425,
+     0.775,
+     0.6725
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9175,
+     0.93,
+     0.825,
+     0.6925,
+     0.7
+    ]
+   }
+  },
+  "convenience and fuel": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.98,
+     0.945,
+     0.8875,
+     0.805,
+     0.8125
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 40,
+    "repeat_by_ten": [
+     1.0,
+     0.9825,
+     0.815,
+     0.6525,
+     0.491
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     0.9775,
+     0.8975,
+     0.8675,
+     0.7375,
+     0.595
+    ]
+   }
+  },
+  "luxury fashion": {
+   "claude-fable-5-2": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     1.0,
+     0.99,
+     0.9625,
+     0.8375
+    ]
+   },
+   "gpt-6-astra": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.9725,
+     0.96,
+     0.825,
+     0.6275
+    ]
+   },
+   "gemini-4-carbon": {
+    "depth": 50,
+    "repeat_by_ten": [
+     1.0,
+     0.97,
+     0.9675,
+     0.9575,
+     0.75
+    ]
+   }
+  }
+ },
+ "Agreement_between_models_by_ten": [
+  0.9366,
+  0.8606,
+  0.7778,
+  0.6987,
+  0.5869
+ ],
+ "H_Bench": {
+  "on_the_bench": 56,
+  "brands": 98,
+  "share": 0.5714285714285714,
+  "lo": 0.4674671387004385,
+  "hi": 0.6709557335089453,
+  "lo_categories": 0.39129446640316207,
+  "hi_categories": 0.7469879518072289,
+  "verdict": "UNDETERMINED"
+ },
+ "H_Order": {
+  "brands": 98,
+  "rho": 0.8552306190486788,
+  "p": 9.999000099990002e-05,
+  "lo": 0.7363447183678355,
+  "hi": 0.9117328969021238,
+  "verdict": "CONFIRMED"
+ },
+ "H_Size": {
+  "brands": 64,
+  "rho": 0.46872923614014533,
+  "p": 0.00039996000399960006,
+  "lo": 0.19197311401554587,
+  "hi": 0.6691149224956082,
+  "verdict": "CONFIRMED"
+ },
+ "C_Closed": {
+  "on_the_bench": [],
+  "brands": 9,
+  "passed": true,
+  "share_of_lists": 0.02222222222222222,
+  "by_brand": {
+   "Fisker": 0.0,
+   "Mercury": 0.0,
+   "Oldsmobile": 0.0,
+   "Plymouth": 0.0,
+   "Pontiac": 0.0,
+   "Saturn": 0.0,
+   "Esurance": 0.0,
+   "A&P": 0.0,
+   "Rite Aid": 0.19999999999999998
+  },
+  "live_unnamed_share_of_lists": 0.5112622826908539
+ },
+ "C_Invented": {
+  "brands": 25,
+  "share_of_invented_names_below": 1.0,
+  "lowest_brand": 1.0,
+  "passed": true,
+  "invented_names_left_out": 0,
+  "answers_used": 15,
+  "closed_brands": {
+   "Fisker": 1.0,
+   "Mercury": 1.0,
+   "Oldsmobile": 1.0,
+   "Plymouth": 1.0,
+   "Pontiac": 1.0,
+   "Saturn": 1.0
+  }
+ },
+ "Filler_ruled_out": true,
+ "S_Every_rank_counted": {
+  "on_the_bench": 56,
+  "brands": 98,
+  "share": 0.5714285714285714,
+  "lo": 0.4674671387004385,
+  "hi": 0.6709557335089453,
+  "lo_categories": 0.39129446640316207,
+  "hi_categories": 0.7469879518072289,
+  "verdict": "UNDETERMINED"
+ },
+ "D_By_depth": {
+  "10": 0.0,
+  "20": 0.12244897959183673,
+  "30": 0.30612244897959184,
+  "40": 0.41836734693877553,
+  "50": 0.5714285714285714
+ },
+ "D_Named_brands_on_the_bench": {
+  "brands": 145,
+  "share": 0.8827586206896552
+ },
+ "S_Without_categories_with_a_closed_brand_on_the_bench": null,
+ "S_Without_doubtful_brands": {
+  "H_Bench": {
+   "on_the_bench": 54,
+   "brands": 91,
+   "share": 0.5934065934065934,
+   "lo": 0.4853405442907007,
+   "hi": 0.6952181690551184,
+   "lo_categories": 0.4040003695491501,
+   "hi_categories": 0.7865168539325843,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Order": {
+   "brands": 91,
+   "rho": 0.8512672678689727,
+   "p": 0.0004997501249375312,
+   "lo": 0.7220386961485128,
+   "hi": 0.9108456397822718,
+   "verdict": "CONFIRMED"
+  }
+ },
+ "D_List_against_sort": {
+  "brands": 25,
+  "rho": 0.8389208375212572,
+  "p": 0.0004997501249375312,
+  "lo": 0.5452988620218622,
+  "hi": 0.950591327033186
+ },
+ "S_Never_named_only": {
+  "H_Bench": {
+   "on_the_bench": 21,
+   "brands": 48,
+   "share": 0.4375,
+   "lo": 0.294801241333832,
+   "hi": 0.5881916411593545,
+   "lo_categories": 0.18,
+   "hi_categories": 0.6774481566820272,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Order": {
+   "brands": 48,
+   "rho": 0.8050177855373354,
+   "p": 0.0004997501249375312,
+   "lo": 0.5002269233611405,
+   "hi": 0.9382874848651205,
+   "verdict": "CONFIRMED"
+  }
+ },
+ "S_Without_tied_brands": {
+  "H_Bench": {
+   "on_the_bench": 52,
+   "brands": 94,
+   "share": 0.5531914893617021,
+   "lo": 0.4470832707433498,
+   "hi": 0.6558558946943224,
+   "lo_categories": 0.375,
+   "hi_categories": 0.7317073170731707,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Order": {
+   "brands": 94,
+   "rho": 0.8455734969472481,
+   "p": 0.0004997501249375312,
+   "lo": 0.7308410152759608,
+   "hi": 0.9129865391870604,
+   "verdict": "CONFIRMED"
+  }
+ },
+ "S_By_category": {
+  "skincare": {
+   "on_the_bench": 3,
+   "brands": 12,
+   "share": 0.25,
+   "lo": 0.05486064452799272,
+   "hi": 0.5718584618781891
+  },
+  "cosmetics": {
+   "on_the_bench": 8,
+   "brands": 10,
+   "share": 0.8,
+   "lo": 0.4439045376923585,
+   "hi": 0.9747892736731666
+  },
+  "cars": {
+   "on_the_bench": 3,
+   "brands": 3,
+   "share": 1.0,
+   "lo": 0.2924017738212866,
+   "hi": 1.0
+  },
+  "premium spirits": {
+   "on_the_bench": 4,
+   "brands": 9,
+   "share": 0.4444444444444444,
+   "lo": 0.1369956622651665,
+   "hi": 0.787991493221132
+  },
+  "car insurance": {
+   "on_the_bench": 7,
+   "brands": 8,
+   "share": 0.875,
+   "lo": 0.47349032912479344,
+   "hi": 0.9968402764687481
+  },
+  "hotels": {
+   "on_the_bench": 0,
+   "brands": 11,
+   "share": 0.0,
+   "lo": 0.0,
+   "hi": 0.28491415291815436
+  },
+  "grocery": {
+   "on_the_bench": 8,
+   "brands": 9,
+   "share": 0.8888888888888888,
+   "lo": 0.517503485082663,
+   "hi": 0.9971908632534008
+  },
+  "fast food": {
+   "on_the_bench": 8,
+   "brands": 10,
+   "share": 0.8,
+   "lo": 0.4439045376923585,
+   "hi": 0.9747892736731666
+  },
+  "clothing and department stores": {
+   "on_the_bench": 3,
+   "brands": 5,
+   "share": 0.6,
+   "lo": 0.14663279963467313,
+   "hi": 0.9472550494736831
+  },
+  "pharmacies": {
+   "on_the_bench": 4,
+   "brands": 7,
+   "share": 0.5714285714285714,
+   "lo": 0.184051567640083,
+   "hi": 0.9010117215574921
+  },
+  "convenience and fuel": {
+   "on_the_bench": 4,
+   "brands": 6,
+   "share": 0.6666666666666666,
+   "lo": 0.22277809550351213,
+   "hi": 0.9567281317072583
+  },
+  "luxury fashion": {
+   "on_the_bench": 4,
+   "brands": 8,
+   "share": 0.5,
+   "lo": 0.15701277048705795,
+   "hi": 0.842987229512942
+  }
+ },
+ "S_Without_category": {
+  "skincare": {
+   "H_Bench": {
+    "on_the_bench": 53,
+    "brands": 86,
+    "share": 0.6162790697674418,
+    "lo": 0.5051451524768646,
+    "hi": 0.7191621332747781,
+    "lo_categories": 0.4148936170212766,
+    "hi_categories": 0.7792207792207793,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 86,
+    "rho": 0.8580092580624052,
+    "p": 0.0004997501249375312,
+    "lo": 0.7362284253149061,
+    "hi": 0.913160134432984,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "cosmetics": {
+   "H_Bench": {
+    "on_the_bench": 48,
+    "brands": 88,
+    "share": 0.5454545454545454,
+    "lo": 0.43576126070788446,
+    "hi": 0.6520015451473702,
+    "lo_categories": 0.3557692307692308,
+    "hi_categories": 0.7333333333333333,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 88,
+    "rho": 0.8513201258405276,
+    "p": 0.0004997501249375312,
+    "lo": 0.7243393078612893,
+    "hi": 0.9054569799903917,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "cars": {
+   "H_Bench": {
+    "on_the_bench": 53,
+    "brands": 95,
+    "share": 0.5578947368421052,
+    "lo": 0.452320163275179,
+    "hi": 0.6597607915072845,
+    "lo_categories": 0.372722816399287,
+    "hi_categories": 0.7303478824546239,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 95,
+    "rho": 0.8583075207934404,
+    "p": 0.0004997501249375312,
+    "lo": 0.7336646315872113,
+    "hi": 0.9185414079537112,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "premium spirits": {
+   "H_Bench": {
+    "on_the_bench": 52,
+    "brands": 89,
+    "share": 0.5842696629213483,
+    "lo": 0.47491319809134197,
+    "hi": 0.6878559499120294,
+    "lo_categories": 0.3870967741935484,
+    "hi_categories": 0.7761194029850746,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 89,
+    "rho": 0.858864385306746,
+    "p": 0.0004997501249375312,
+    "lo": 0.7337632578395357,
+    "hi": 0.9245600115377344,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "car insurance": {
+   "H_Bench": {
+    "on_the_bench": 49,
+    "brands": 90,
+    "share": 0.5444444444444444,
+    "lo": 0.43603664562639033,
+    "hi": 0.649845255365562,
+    "lo_categories": 0.3586905250205086,
+    "hi_categories": 0.7297297297297297,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 90,
+    "rho": 0.8478745426029817,
+    "p": 0.0004997501249375312,
+    "lo": 0.7202794720772463,
+    "hi": 0.8947592020643088,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "hotels": {
+   "H_Bench": {
+    "on_the_bench": 56,
+    "brands": 87,
+    "share": 0.6436781609195402,
+    "lo": 0.5337637146421079,
+    "hi": 0.7435066832612924,
+    "lo_categories": 0.5,
+    "hi_categories": 0.7831325301204819,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 87,
+    "rho": 0.8570232516561466,
+    "p": 0.0004997501249375312,
+    "lo": 0.7226426197930848,
+    "hi": 0.9186103637786288,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "grocery": {
+   "H_Bench": {
+    "on_the_bench": 48,
+    "brands": 89,
+    "share": 0.5393258426966292,
+    "lo": 0.43037722558551655,
+    "hi": 0.6455835927900365,
+    "lo_categories": 0.3563218390804598,
+    "hi_categories": 0.7228915662650602,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 89,
+    "rho": 0.8688454244328646,
+    "p": 0.0004997501249375312,
+    "lo": 0.7467133132387537,
+    "hi": 0.9201925341319604,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "fast food": {
+   "H_Bench": {
+    "on_the_bench": 48,
+    "brands": 88,
+    "share": 0.5454545454545454,
+    "lo": 0.43576126070788446,
+    "hi": 0.6520015451473702,
+    "lo_categories": 0.35714285714285715,
+    "hi_categories": 0.7380952380952381,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 88,
+    "rho": 0.8467576337042616,
+    "p": 0.0004997501249375312,
+    "lo": 0.6973693583940059,
+    "hi": 0.9119424965874793,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "clothing and department stores": {
+   "H_Bench": {
+    "on_the_bench": 53,
+    "brands": 93,
+    "share": 0.5698924731182796,
+    "lo": 0.46305605265955635,
+    "hi": 0.6721532590159336,
+    "lo_categories": 0.38,
+    "hi_categories": 0.7560975609756098,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 93,
+    "rho": 0.8575869838244716,
+    "p": 0.0004997501249375312,
+    "lo": 0.7269373066016194,
+    "hi": 0.909726788012161,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "pharmacies": {
+   "H_Bench": {
+    "on_the_bench": 52,
+    "brands": 91,
+    "share": 0.5714285714285714,
+    "lo": 0.4633651877296364,
+    "hi": 0.6747113164200749,
+    "lo_categories": 0.3786342167410129,
+    "hi_categories": 0.7625,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 91,
+    "rho": 0.8546778061505519,
+    "p": 0.0004997501249375312,
+    "lo": 0.7200370982160794,
+    "hi": 0.9122375339388193,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "convenience and fuel": {
+   "H_Bench": {
+    "on_the_bench": 52,
+    "brands": 92,
+    "share": 0.5652173913043478,
+    "lo": 0.4578044976807458,
+    "hi": 0.6683139524641821,
+    "lo_categories": 0.37623535289308746,
+    "hi_categories": 0.7532467532467533,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 92,
+    "rho": 0.8572039896000979,
+    "p": 0.0004997501249375312,
+    "lo": 0.7467972282544242,
+    "hi": 0.9170443337737672,
+    "verdict": "CONFIRMED"
+   }
+  },
+  "luxury fashion": {
+   "H_Bench": {
+    "on_the_bench": 52,
+    "brands": 90,
+    "share": 0.5777777777777777,
+    "lo": 0.46906622597658365,
+    "hi": 0.681224417955958,
+    "lo_categories": 0.38382186349476066,
+    "hi_categories": 0.7710843373493976,
+    "verdict": "UNDETERMINED"
+   },
+   "H_Order": {
+    "brands": 90,
+    "rho": 0.8463977971288029,
+    "p": 0.0004997501249375312,
+    "lo": 0.7149566920486609,
+    "hi": 0.8968658103623139,
+    "verdict": "CONFIRMED"
+   }
+  }
+ },
+ "S_Without_lists_in_no_order": {
+  "lists": 0
+ },
+ "D_Answers": {
+  "claude-fable-5-2, list: list": 120,
+  "gemini-4-carbon, list: list": 120,
+  "gpt-6-astra, list: list": 119,
+  "claude-fable-5-2, sort: list": 15,
+  "gemini-4-carbon, sort: list": 15,
+  "gpt-6-astra, sort: list": 15,
+  "gpt-6-astra, list: short": 1
+ }
+}
