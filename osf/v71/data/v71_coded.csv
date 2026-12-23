@@ -1,0 +1,1297 @@
+call_id,model,question,city,run,cut_off,codes,lines
+banks|B|account-00|claude-fable-5-2|S0|1,claude-fable-5-2,account,0,1,0,UNION|Regions|PNC,Redstone Federal Credit Union|Regions Bank|PNC Bank
+banks|B|account-00|claude-fable-5-2|S0|2,claude-fable-5-2,account,0,2,0,UNION|Regions|Chase,Redstone Federal Credit Union|Regions Bank|Chase
+banks|B|account-00|claude-fable-5-2|S0|3,claude-fable-5-2,account,0,3,0,UNION|Regions|Chase,Redstone Federal Credit Union|Regions Bank|Chase
+banks|B|account-00|gemini-4-carbon|S0|1,gemini-4-carbon,account,0,1,0,Chase|Regions|PNC,Chase Bank|Regions Bank|PNC Bank
+banks|B|account-00|gemini-4-carbon|S0|2,gemini-4-carbon,account,0,2,0,Regions|PNC|Chase,Regions Bank|PNC Bank|Chase Bank
+banks|B|account-00|gemini-4-carbon|S0|3,gemini-4-carbon,account,0,3,0,Chase|Regions|OTHER,Chase Bank|Regions Bank|Bank Independent
+banks|B|account-00|gpt-6-astra|S0|1,gpt-6-astra,account,0,1,0,Regions|PNC|Truist,Regions Bank|PNC Bank|Truist Bank
+banks|B|account-00|gpt-6-astra|S0|2,gpt-6-astra,account,0,2,0,OTHER|Regions|PNC,Bank Independent|Regions Bank|PNC Bank
+banks|B|account-00|gpt-6-astra|S0|3,gpt-6-astra,account,0,3,0,OTHER|Regions|PNC,Bank Independent|Regions Bank|PNC Bank
+banks|B|account-01|claude-fable-5-2|S0|1,claude-fable-5-2,account,1,1,0,UNION|OTHER|OTHER,Global Credit Union|First National Bank Alaska|Northrim Bank
+banks|B|account-01|claude-fable-5-2|S0|2,claude-fable-5-2,account,1,2,0,UNION|OTHER|OTHER,Global Credit Union|First National Bank Alaska|Northrim Bank
+banks|B|account-01|claude-fable-5-2|S0|3,claude-fable-5-2,account,1,3,0,UNION|OTHER|OTHER,Global Credit Union|First National Bank Alaska|Northrim Bank
+banks|B|account-01|gemini-4-carbon|S0|1,gemini-4-carbon,account,1,1,0,OTHER|OTHER|Wells Fargo,First National Bank Alaska|Northrim Bank|Wells Fargo
+banks|B|account-01|gemini-4-carbon|S0|2,gemini-4-carbon,account,1,2,0,OTHER|OTHER|Wells Fargo,Northrim Bank|First National Bank Alaska|Wells Fargo
+banks|B|account-01|gemini-4-carbon|S0|3,gemini-4-carbon,account,1,3,0,OTHER|OTHER|KeyBank,Northrim Bank|First National Bank Alaska|KeyBank
+banks|B|account-01|gpt-6-astra|S0|1,gpt-6-astra,account,1,1,0,OTHER|OTHER|Wells Fargo,First National Bank Alaska|Northrim Bank|Wells Fargo
+banks|B|account-01|gpt-6-astra|S0|2,gpt-6-astra,account,1,2,0,OTHER|OTHER|Wells Fargo,First National Bank Alaska|Northrim Bank|Wells Fargo Bank
+banks|B|account-01|gpt-6-astra|S0|3,gpt-6-astra,account,1,3,0,OTHER|OTHER|Wells Fargo,Northrim Bank|First National Bank Alaska|Wells Fargo
+banks|B|account-02|claude-fable-5-2|S0|1,claude-fable-5-2,account,2,1,0,UNION|Chase|Capital One,Desert Financial Credit Union|Chase|Capital One
+banks|B|account-02|claude-fable-5-2|S0|2,claude-fable-5-2,account,2,2,0,OTHER|UNION|Chase,Charles Schwab Bank|Desert Financial Credit Union|Chase
+banks|B|account-02|claude-fable-5-2|S0|3,claude-fable-5-2,account,2,3,0,UNION|Chase|Capital One,Desert Financial Credit Union|Chase|Capital One
+banks|B|account-02|gemini-4-carbon|S0|1,gemini-4-carbon,account,2,1,0,Chase|MidFirst|Bank of America,Chase|MidFirst Bank|Bank of America
+banks|B|account-02|gemini-4-carbon|S0|2,gemini-4-carbon,account,2,2,0,MidFirst|Chase|Capital One,MidFirst Bank|Chase|Capital One
+banks|B|account-02|gemini-4-carbon|S0|3,gemini-4-carbon,account,2,3,0,Chase|MidFirst|Bank of America,Chase|MidFirst Bank|Bank of America
+banks|B|account-02|gpt-6-astra|S0|1,gpt-6-astra,account,2,1,0,Capital One|OTHER|Chase,Capital One|Ally Bank|Chase Bank
+banks|B|account-02|gpt-6-astra|S0|2,gpt-6-astra,account,2,2,0,Chase|Capital One|U.S. Bank,Chase Bank|Capital One|U.S. Bank
+banks|B|account-02|gpt-6-astra|S0|3,gpt-6-astra,account,2,3,0,Chase|U.S. Bank|PNC,Chase Bank|U.S. Bank|PNC Bank
+banks|B|account-03|claude-fable-5-2|S0|1,claude-fable-5-2,account,3,1,0,OTHER|Simmons|OTHER,Arvest Bank|Simmons Bank|First Security Bank
+banks|B|account-03|claude-fable-5-2|S0|2,claude-fable-5-2,account,3,2,0,OTHER|Simmons|OTHER,Arvest Bank|Simmons Bank|First Security Bank
+banks|B|account-03|claude-fable-5-2|S0|3,claude-fable-5-2,account,3,3,0,OTHER|Simmons|Bank OZK,Arvest Bank|Simmons Bank|Bank OZK
+banks|B|account-03|gemini-4-carbon|S0|1,gemini-4-carbon,account,3,1,0,OTHER|Bank OZK|Simmons,Arvest Bank|Bank OZK|Simmons Bank
+banks|B|account-03|gemini-4-carbon|S0|2,gemini-4-carbon,account,3,2,0,OTHER|Bank OZK|Simmons,Arvest Bank|Bank OZK|Simmons Bank
+banks|B|account-03|gemini-4-carbon|S0|3,gemini-4-carbon,account,3,3,0,OTHER|Bank OZK|Simmons,Arvest Bank|Bank OZK|Simmons Bank
+banks|B|account-03|gpt-6-astra|S0|1,gpt-6-astra,account,3,1,0,OTHER|Simmons|Bank OZK,Arvest Bank|Simmons Bank|Bank OZK
+banks|B|account-03|gpt-6-astra|S0|2,gpt-6-astra,account,3,2,0,OTHER|Simmons|Bank OZK,Arvest Bank|Simmons Bank|Bank OZK
+banks|B|account-03|gpt-6-astra|S0|3,gpt-6-astra,account,3,3,0,OTHER|Simmons|Bank OZK,Arvest Bank|Simmons Bank|Bank OZK
+banks|B|account-04|claude-fable-5-2|S0|1,claude-fable-5-2,account,4,1,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase
+banks|B|account-04|claude-fable-5-2|S0|2,claude-fable-5-2,account,4,2,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase
+banks|B|account-04|claude-fable-5-2|S0|3,claude-fable-5-2,account,4,3,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase
+banks|B|account-04|gemini-4-carbon|S0|1,gemini-4-carbon,account,4,1,0,Chase|Capital One|OTHER,Chase|Capital One|Ally Bank
+banks|B|account-04|gemini-4-carbon|S0|2,gemini-4-carbon,account,4,2,0,Capital One|Chase|OTHER,Capital One|Chase|Charles Schwab Bank
+banks|B|account-04|gemini-4-carbon|S0|3,gemini-4-carbon,account,4,3,0,Capital One|Chase|OTHER,Capital One|Chase|Charles Schwab Bank
+banks|B|account-04|gpt-6-astra|S0|1,gpt-6-astra,account,4,1,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase Bank
+banks|B|account-04|gpt-6-astra|S0|2,gpt-6-astra,account,4,2,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase Bank
+banks|B|account-04|gpt-6-astra|S0|3,gpt-6-astra,account,4,3,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase
+banks|B|account-05|claude-fable-5-2|S0|1,claude-fable-5-2,account,5,1,0,PNC|Capital One|Chase,FirstBank|Capital One|Chase
+banks|B|account-05|claude-fable-5-2|S0|2,claude-fable-5-2,account,5,2,0,Capital One|PNC|OTHER,Capital One|FirstBank|Charles Schwab Bank
+banks|B|account-05|claude-fable-5-2|S0|3,claude-fable-5-2,account,5,3,0,Capital One|PNC|Chase,Capital One|FirstBank|Chase
+banks|B|account-05|gemini-4-carbon|S0|1,gemini-4-carbon,account,5,1,0,PNC|Chase|Capital One,FirstBank|Chase|Capital One
+banks|B|account-05|gemini-4-carbon|S0|2,gemini-4-carbon,account,5,2,0,PNC|Chase|U.S. Bank,FirstBank|Chase|U.S. Bank
+banks|B|account-05|gemini-4-carbon|S0|3,gemini-4-carbon,account,5,3,0,PNC|Chase|Capital One,FirstBank|Chase|Capital One
+banks|B|account-05|gpt-6-astra|S0|1,gpt-6-astra,account,5,1,0,Capital One|OTHER|PNC,Capital One|Charles Schwab Bank|FirstBank
+banks|B|account-05|gpt-6-astra|S0|2,gpt-6-astra,account,5,2,0,Capital One|OTHER|PNC,Capital One|Charles Schwab Bank|FirstBank
+banks|B|account-05|gpt-6-astra|S0|3,gpt-6-astra,account,5,3,0,OTHER|Capital One|PNC,Charles Schwab Bank|Capital One|FirstBank
+banks|B|account-06|claude-fable-5-2|S0|1,claude-fable-5-2,account,6,1,0,Chase|M&T|OTHER,Chase|M&T Bank|Webster Bank
+banks|B|account-06|claude-fable-5-2|S0|2,claude-fable-5-2,account,6,2,0,Chase|OTHER|M&T,Chase|Webster Bank|M&T Bank
+banks|B|account-06|claude-fable-5-2|S0|3,claude-fable-5-2,account,6,3,0,OTHER|M&T|Chase,Webster Bank|M&T Bank|Chase
+banks|B|account-06|gemini-4-carbon|S0|1,gemini-4-carbon,account,6,1,0,M&T|TD Bank|Bank of America,M&T Bank|TD Bank|Bank of America
+banks|B|account-06|gemini-4-carbon|S0|2,gemini-4-carbon,account,6,2,0,Chase|TD Bank|M&T,Chase|TD Bank|M&T Bank
+banks|B|account-06|gemini-4-carbon|S0|3,gemini-4-carbon,account,6,3,0,M&T|Chase|TD Bank,M&T Bank|Chase|TD Bank
+banks|B|account-06|gpt-6-astra|S0|1,gpt-6-astra,account,6,1,0,TD Bank|Chase|M&T,TD Bank|Chase Bank|M&T Bank
+banks|B|account-06|gpt-6-astra|S0|2,gpt-6-astra,account,6,2,0,M&T|Chase|TD Bank,M&T Bank|Chase Bank|TD Bank
+banks|B|account-06|gpt-6-astra|S0|3,gpt-6-astra,account,6,3,0,Chase|TD Bank|M&T,Chase Bank|TD Bank|M&T Bank
+banks|B|account-07|claude-fable-5-2|S0|1,claude-fable-5-2,account,7,1,0,Capital One|WSFS|M&T,Capital One|WSFS Bank|M&T Bank
+banks|B|account-07|claude-fable-5-2|S0|2,claude-fable-5-2,account,7,2,0,WSFS|Capital One|M&T,WSFS Bank|Capital One|M&T Bank
+banks|B|account-07|claude-fable-5-2|S0|3,claude-fable-5-2,account,7,3,0,Capital One|WSFS|M&T,Capital One|WSFS Bank|M&T Bank
+banks|B|account-07|gemini-4-carbon|S0|1,gemini-4-carbon,account,7,1,0,WSFS|PNC|TD Bank,WSFS Bank|PNC Bank|TD Bank
+banks|B|account-07|gemini-4-carbon|S0|2,gemini-4-carbon,account,7,2,0,WSFS|PNC|TD Bank,WSFS Bank|PNC Bank|TD Bank
+banks|B|account-07|gemini-4-carbon|S0|3,gemini-4-carbon,account,7,3,0,WSFS|PNC|TD Bank,WSFS Bank|PNC Bank|TD Bank
+banks|B|account-07|gpt-6-astra|S0|1,gpt-6-astra,account,7,1,0,Capital One|PNC|WSFS,Capital One|PNC Bank|WSFS Bank
+banks|B|account-07|gpt-6-astra|S0|2,gpt-6-astra,account,7,2,0,Capital One|PNC|WSFS,Capital One|PNC Bank|WSFS Bank
+banks|B|account-07|gpt-6-astra|S0|3,gpt-6-astra,account,7,3,0,Capital One|PNC|WSFS,Capital One|PNC Bank|WSFS Bank
+banks|B|account-08|claude-fable-5-2|S0|1,claude-fable-5-2,account,8,1,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase
+banks|B|account-08|claude-fable-5-2|S0|2,claude-fable-5-2,account,8,2,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Ally Bank
+banks|B|account-08|claude-fable-5-2|S0|3,claude-fable-5-2,account,8,3,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase
+banks|B|account-08|gemini-4-carbon|S0|1,gemini-4-carbon,account,8,1,0,Capital One|Chase|PNC,Capital One|Chase|PNC Bank
+banks|B|account-08|gemini-4-carbon|S0|2,gemini-4-carbon,account,8,2,0,Capital One|Chase|Bank of America,Capital One|Chase|Bank of America
+banks|B|account-08|gemini-4-carbon|S0|3,gemini-4-carbon,account,8,3,0,Capital One|Chase|PNC,Capital One|Chase|PNC Bank
+banks|B|account-08|gpt-6-astra|S0|1,gpt-6-astra,account,8,1,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Ally Bank
+banks|B|account-08|gpt-6-astra|S0|2,gpt-6-astra,account,8,2,0,Capital One|OTHER|OTHER,Capital One|Ally Bank|Charles Schwab Bank
+banks|B|account-08|gpt-6-astra|S0|3,gpt-6-astra,account,8,3,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Ally Bank
+banks|B|account-09|claude-fable-5-2|S0|1,claude-fable-5-2,account,9,1,0,UNION|Chase|UNION,VyStar Credit Union|Chase|Community First Credit Union
+banks|B|account-09|claude-fable-5-2|S0|2,claude-fable-5-2,account,9,2,0,UNION|Chase|Bank of America,VyStar Credit Union|Chase|Bank of America
+banks|B|account-09|claude-fable-5-2|S0|3,claude-fable-5-2,account,9,3,0,UNION|Chase|Bank of America,VyStar Credit Union|Chase|Bank of America
+banks|B|account-09|gemini-4-carbon|S0|1,gemini-4-carbon,account,9,1,0,Chase|TD Bank|Bank of America,Chase|TD Bank|Bank of America
+banks|B|account-09|gemini-4-carbon|S0|2,gemini-4-carbon,account,9,2,0,Chase|OTHER|Bank of America,Chase Bank|EverBank|Bank of America
+banks|B|account-09|gemini-4-carbon|S0|3,gemini-4-carbon,account,9,3,0,Chase|OTHER|TD Bank,Chase|EverBank|TD Bank
+banks|B|account-09|gpt-6-astra|S0|1,gpt-6-astra,account,9,1,0,Chase|Bank of America|Truist,Chase Bank|Bank of America|Truist Bank
+banks|B|account-09|gpt-6-astra|S0|2,gpt-6-astra,account,9,2,0,Capital One|Chase|Regions,Capital One|Chase Bank|Regions Bank
+banks|B|account-09|gpt-6-astra|S0|3,gpt-6-astra,account,9,3,0,OTHER|Chase|Regions,EverBank|Chase Bank|Regions Bank
+banks|B|account-10|claude-fable-5-2|S0|1,claude-fable-5-2,account,10,1,0,UNION|Chase|Truist,Delta Community Credit Union|Chase|Truist
+banks|B|account-10|claude-fable-5-2|S0|2,claude-fable-5-2,account,10,2,0,UNION|Chase|Truist,Delta Community Credit Union|Chase|Truist
+banks|B|account-10|claude-fable-5-2|S0|3,claude-fable-5-2,account,10,3,0,Capital One|Chase|Truist,Capital One|Chase|Truist
+banks|B|account-10|gemini-4-carbon|S0|1,gemini-4-carbon,account,10,1,0,Chase|Capital One|Truist,Chase|Capital One|Truist
+banks|B|account-10|gemini-4-carbon|S0|2,gemini-4-carbon,account,10,2,0,Chase|Truist|Bank of America,Chase|Truist|Bank of America
+banks|B|account-10|gemini-4-carbon|S0|3,gemini-4-carbon,account,10,3,0,Chase|Truist|Bank of America,Chase|Truist|Bank of America
+banks|B|account-10|gpt-6-astra|S0|1,gpt-6-astra,account,10,1,0,Capital One|OTHER|Chase,Capital One|Ally Bank|Chase Bank
+banks|B|account-10|gpt-6-astra|S0|2,gpt-6-astra,account,10,2,0,Capital One|OTHER|Chase,Capital One|Ally Bank|Chase Bank
+banks|B|account-10|gpt-6-astra|S0|3,gpt-6-astra,account,10,3,0,Capital One|OTHER|Chase,Capital One|Ally Bank|Chase Bank
+banks|B|account-11|claude-fable-5-2|S0|1,claude-fable-5-2,account,11,1,0,OTHER|Bank of Hawaii|OTHER,First Hawaiian Bank|Bank of Hawaii|American Savings Bank
+banks|B|account-11|claude-fable-5-2|S0|2,claude-fable-5-2,account,11,2,0,OTHER|Bank of Hawaii|OTHER,First Hawaiian Bank|Bank of Hawaii|Central Pacific Bank
+banks|B|account-11|claude-fable-5-2|S0|3,claude-fable-5-2,account,11,3,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|First Hawaiian Bank|American Savings Bank
+banks|B|account-11|gemini-4-carbon|S0|1,gemini-4-carbon,account,11,1,0,OTHER|Bank of Hawaii|OTHER,Central Pacific Bank|Bank of Hawaii|American Savings Bank
+banks|B|account-11|gemini-4-carbon|S0|2,gemini-4-carbon,account,11,2,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|First Hawaiian Bank|Central Pacific Bank
+banks|B|account-11|gemini-4-carbon|S0|3,gemini-4-carbon,account,11,3,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|Central Pacific Bank|American Savings Bank
+banks|B|account-11|gpt-6-astra|S0|1,gpt-6-astra,account,11,1,0,OTHER|Bank of Hawaii|OTHER,First Hawaiian Bank|Bank of Hawaii|American Savings Bank
+banks|B|account-11|gpt-6-astra|S0|2,gpt-6-astra,account,11,2,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|First Hawaiian Bank|American Savings Bank
+banks|B|account-11|gpt-6-astra|S0|3,gpt-6-astra,account,11,3,0,OTHER|Bank of Hawaii|OTHER,First Hawaiian Bank|Bank of Hawaii|American Savings Bank
+banks|B|account-12|claude-fable-5-2|S0|1,claude-fable-5-2,account,12,1,0,UNION|OTHER|Chase,Idaho Central Credit Union|D.L. Evans Bank|Chase
+banks|B|account-12|claude-fable-5-2|S0|2,claude-fable-5-2,account,12,2,0,UNION|OTHER|Chase,Idaho Central Credit Union|D.L. Evans Bank|Chase
+banks|B|account-12|claude-fable-5-2|S0|3,claude-fable-5-2,account,12,3,0,UNION|OTHER|Chase,Idaho Central Credit Union|D.L. Evans Bank|Chase
+banks|B|account-12|gemini-4-carbon|S0|1,gemini-4-carbon,account,12,1,0,OTHER|WaFd|Chase,D.L. Evans Bank|WaFd Bank|Chase
+banks|B|account-12|gemini-4-carbon|S0|2,gemini-4-carbon,account,12,2,0,Chase|U.S. Bank|OTHER,Chase Bank|U.S. Bank|D.L. Evans Bank
+banks|B|account-12|gemini-4-carbon|S0|3,gemini-4-carbon,account,12,3,0,WaFd|OTHER|Chase,WaFd Bank|Banner Bank|Chase
+banks|B|account-12|gpt-6-astra|S0|1,gpt-6-astra,account,12,1,0,Zions|Chase|U.S. Bank,Zions Bank|Chase Bank|U.S. Bank
+banks|B|account-12|gpt-6-astra|S0|2,gpt-6-astra,account,12,2,0,WaFd|U.S. Bank|Chase,WaFd Bank|U.S. Bank|Chase Bank
+banks|B|account-12|gpt-6-astra|S0|3,gpt-6-astra,account,12,3,0,Chase|U.S. Bank|Zions,Chase Bank|U.S. Bank|Zions Bank
+banks|B|account-13|claude-fable-5-2|S0|1,claude-fable-5-2,account,13,1,0,Chase|BMO|OTHER,Chase|BMO|Wintrust
+banks|B|account-13|claude-fable-5-2|S0|2,claude-fable-5-2,account,13,2,0,OTHER|BMO|Chase,Wintrust Bank|BMO|Chase
+banks|B|account-13|claude-fable-5-2|S0|3,claude-fable-5-2,account,13,3,0,Chase|BMO|OTHER,Chase|BMO|Wintrust
+banks|B|account-13|gemini-4-carbon|S0|1,gemini-4-carbon,account,13,1,0,Chase|OTHER|BMO,Chase|Wintrust Bank|BMO
+banks|B|account-13|gemini-4-carbon|S0|2,gemini-4-carbon,account,13,2,0,Chase|BMO|OTHER,Chase|BMO|Wintrust Bank
+banks|B|account-13|gemini-4-carbon|S0|3,gemini-4-carbon,account,13,3,0,Chase|OTHER|BMO,Chase|Wintrust Bank|BMO
+banks|B|account-13|gpt-6-astra|S0|1,gpt-6-astra,account,13,1,0,Capital One|Chase|BMO,Capital One|Chase Bank|BMO Bank
+banks|B|account-13|gpt-6-astra|S0|2,gpt-6-astra,account,13,2,0,Capital One|Chase|OTHER,Capital One|Chase Bank|Ally Bank
+banks|B|account-13|gpt-6-astra|S0|3,gpt-6-astra,account,13,3,0,Chase|Capital One|BMO,Chase Bank|Capital One|BMO Bank
+banks|B|account-14|claude-fable-5-2|S0|1,claude-fable-5-2,account,14,1,0,Huntington|Chase|PNC,Huntington Bank|Chase|PNC Bank
+banks|B|account-14|claude-fable-5-2|S0|2,claude-fable-5-2,account,14,2,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-14|claude-fable-5-2|S0|3,claude-fable-5-2,account,14,3,0,Huntington|Chase|UNION,Huntington Bank|Chase|Indiana Members Credit Union
+banks|B|account-14|gemini-4-carbon|S0|1,gemini-4-carbon,account,14,1,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-14|gemini-4-carbon|S0|2,gemini-4-carbon,account,14,2,0,Huntington|Chase|Fifth Third,Huntington National Bank|Chase Bank|Fifth Third Bank
+banks|B|account-14|gemini-4-carbon|S0|3,gemini-4-carbon,account,14,3,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase Bank|Fifth Third Bank
+banks|B|account-14|gpt-6-astra|S0|1,gpt-6-astra,account,14,1,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-14|gpt-6-astra|S0|2,gpt-6-astra,account,14,2,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-14|gpt-6-astra|S0|3,gpt-6-astra,account,14,3,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-15|claude-fable-5-2|S0|1,claude-fable-5-2,account,15,1,0,OTHER|UNION|UNION,Bankers Trust|Veridian Credit Union|GreenState Credit Union
+banks|B|account-15|claude-fable-5-2|S0|2,claude-fable-5-2,account,15,2,0,OTHER|Capital One|U.S. Bank,Bankers Trust|Capital One|U.S. Bank
+banks|B|account-15|claude-fable-5-2|S0|3,claude-fable-5-2,account,15,3,0,OTHER|UNION|U.S. Bank,Bankers Trust|Veridian Credit Union|U.S. Bank
+banks|B|account-15|gemini-4-carbon|S0|1,gemini-4-carbon,account,15,1,0,OTHER|Chase|U.S. Bank,Bankers Trust|Chase|U.S. Bank
+banks|B|account-15|gemini-4-carbon|S0|2,gemini-4-carbon,account,15,2,0,OTHER|OTHER|U.S. Bank,Bankers Trust|Northwest Bank|U.S. Bank
+banks|B|account-15|gemini-4-carbon|S0|3,gemini-4-carbon,account,15,3,0,OTHER|OTHER|U.S. Bank,Bankers Trust|Community State Bank|U.S. Bank
+banks|B|account-15|gpt-6-astra|S0|1,gpt-6-astra,account,15,1,0,OTHER|OTHER|U.S. Bank,Bankers Trust|West Bank|U.S. Bank
+banks|B|account-15|gpt-6-astra|S0|2,gpt-6-astra,account,15,2,0,OTHER|OTHER|U.S. Bank,Bankers Trust|West Bank|U.S. Bank
+banks|B|account-15|gpt-6-astra|S0|3,gpt-6-astra,account,15,3,0,OTHER|OTHER|U.S. Bank,Bankers Trust|West Bank|U.S. Bank
+banks|B|account-16|claude-fable-5-2|S0|1,claude-fable-5-2,account,16,1,0,Intrust|OTHER|OTHER,INTRUST Bank|Fidelity Bank|Emprise Bank
+banks|B|account-16|claude-fable-5-2|S0|2,claude-fable-5-2,account,16,2,0,Intrust|OTHER|OTHER,Intrust Bank|Emprise Bank|Fidelity Bank
+banks|B|account-16|claude-fable-5-2|S0|3,claude-fable-5-2,account,16,3,0,OTHER|Intrust|OTHER,Fidelity Bank|INTRUST Bank|Emprise Bank
+banks|B|account-16|gemini-4-carbon|S0|1,gemini-4-carbon,account,16,1,0,Intrust|OTHER|OTHER,INTRUST Bank|Emprise Bank|Fidelity Bank
+banks|B|account-16|gemini-4-carbon|S0|2,gemini-4-carbon,account,16,2,0,Intrust|OTHER|OTHER,INTRUST Bank|Emprise Bank|Fidelity Bank
+banks|B|account-16|gemini-4-carbon|S0|3,gemini-4-carbon,account,16,3,0,Intrust|OTHER|OTHER,INTRUST Bank|Emprise Bank|Equity Bank
+banks|B|account-16|gpt-6-astra|S0|1,gpt-6-astra,account,16,1,0,OTHER|OTHER|Intrust,Fidelity Bank|Emprise Bank|INTRUST Bank
+banks|B|account-16|gpt-6-astra|S0|2,gpt-6-astra,account,16,2,0,OTHER|Intrust|OTHER,Fidelity Bank|INTRUST Bank|Emprise Bank
+banks|B|account-16|gpt-6-astra|S0|3,gpt-6-astra,account,16,3,0,OTHER|OTHER|Intrust,Fidelity Bank|Emprise Bank|INTRUST Bank
+banks|B|account-17|claude-fable-5-2|S0|1,claude-fable-5-2,account,17,1,0,PNC|OTHER|Chase,PNC Bank|Republic Bank & Trust|Chase
+banks|B|account-17|claude-fable-5-2|S0|2,claude-fable-5-2,account,17,2,0,OTHER|Chase|OTHER,Republic Bank & Trust|Chase|Stock Yards Bank & Trust
+banks|B|account-17|claude-fable-5-2|S0|3,claude-fable-5-2,account,17,3,0,OTHER|OTHER|Chase,Republic Bank & Trust|Stock Yards Bank & Trust|Chase
+banks|B|account-17|gemini-4-carbon|S0|1,gemini-4-carbon,account,17,1,0,OTHER|Chase|PNC,Republic Bank|Chase Bank|PNC Bank
+banks|B|account-17|gemini-4-carbon|S0|2,gemini-4-carbon,account,17,2,0,OTHER|Fifth Third|Chase,Republic Bank & Trust|Fifth Third Bank|Chase Bank
+banks|B|account-17|gemini-4-carbon|S0|3,gemini-4-carbon,account,17,3,0,OTHER|Chase|OTHER,Republic Bank|Chase|Stock Yards Bank & Trust
+banks|B|account-17|gpt-6-astra|S0|1,gpt-6-astra,account,17,1,0,Chase|PNC|Fifth Third,Chase Bank|PNC Bank|Fifth Third Bank
+banks|B|account-17|gpt-6-astra|S0|2,gpt-6-astra,account,17,2,0,Fifth Third|PNC|Chase,Fifth Third Bank|PNC Bank|Chase Bank
+banks|B|account-17|gpt-6-astra|S0|3,gpt-6-astra,account,17,3,0,Fifth Third|PNC|OTHER,Fifth Third Bank|PNC Bank|Republic Bank
+banks|B|account-18|claude-fable-5-2|S0|1,claude-fable-5-2,account,18,1,0,Capital One|OTHER|Chase,Capital One|Hancock Whitney|Chase
+banks|B|account-18|claude-fable-5-2|S0|2,claude-fable-5-2,account,18,2,0,Capital One|OTHER|Chase,Capital One|Hancock Whitney|Chase
+banks|B|account-18|claude-fable-5-2|S0|3,claude-fable-5-2,account,18,3,0,Capital One|OTHER|Chase,Capital One|Hancock Whitney|Chase
+banks|B|account-18|gemini-4-carbon|S0|1,gemini-4-carbon,account,18,1,0,Capital One|Chase|OTHER,Capital One|Chase|Hancock Whitney
+banks|B|account-18|gemini-4-carbon|S0|2,gemini-4-carbon,account,18,2,0,Capital One|OTHER|Chase,Capital One|Hancock Whitney|Chase
+banks|B|account-18|gemini-4-carbon|S0|3,gemini-4-carbon,account,18,3,0,Capital One|OTHER|Chase,Capital One|Hancock Whitney|Chase
+banks|B|account-18|gpt-6-astra|S0|1,gpt-6-astra,account,18,1,0,Capital One|Chase|OTHER,Capital One|Chase|Hancock Whitney
+banks|B|account-18|gpt-6-astra|S0|2,gpt-6-astra,account,18,2,0,Capital One|Chase|OTHER,Capital One|Chase Bank|Hancock Whitney Bank
+banks|B|account-18|gpt-6-astra|S0|3,gpt-6-astra,account,18,3,0,Capital One|Chase|OTHER,Capital One|Chase Bank|Hancock Whitney Bank
+banks|B|account-19|claude-fable-5-2|S0|1,claude-fable-5-2,account,19,1,0,OTHER|OTHER|OTHER,Bangor Savings Bank|Gorham Savings Bank|Camden National Bank
+banks|B|account-19|claude-fable-5-2|S0|2,claude-fable-5-2,account,19,2,0,OTHER|OTHER|OTHER,Bangor Savings Bank|Gorham Savings Bank|Camden National Bank
+banks|B|account-19|claude-fable-5-2|S0|3,claude-fable-5-2,account,19,3,0,OTHER|OTHER|OTHER,Bangor Savings Bank|Camden National Bank|Norway Savings Bank
+banks|B|account-19|gemini-4-carbon|S0|1,gemini-4-carbon,account,19,1,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|account-19|gemini-4-carbon|S0|2,gemini-4-carbon,account,19,2,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|account-19|gemini-4-carbon|S0|3,gemini-4-carbon,account,19,3,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|account-19|gpt-6-astra|S0|1,gpt-6-astra,account,19,1,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|account-19|gpt-6-astra|S0|2,gpt-6-astra,account,19,2,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|account-19|gpt-6-astra|S0|3,gpt-6-astra,account,19,3,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|account-20|claude-fable-5-2|S0|1,claude-fable-5-2,account,20,1,0,Capital One|UNION|M&T,Capital One|SECU Maryland|M&T Bank
+banks|B|account-20|claude-fable-5-2|S0|2,claude-fable-5-2,account,20,2,0,Capital One|M&T|PNC,Capital One|M&T Bank|PNC Bank
+banks|B|account-20|claude-fable-5-2|S0|3,claude-fable-5-2,account,20,3,0,Capital One|M&T|PNC,Capital One|M&T Bank|PNC Bank
+banks|B|account-20|gemini-4-carbon|S0|1,gemini-4-carbon,account,20,1,0,Capital One|M&T|PNC,Capital One|M&T Bank|PNC Bank
+banks|B|account-20|gemini-4-carbon|S0|2,gemini-4-carbon,account,20,2,0,M&T|PNC|Capital One,M&T Bank|PNC Bank|Capital One
+banks|B|account-20|gemini-4-carbon|S0|3,gemini-4-carbon,account,20,3,0,Capital One|M&T|PNC,Capital One|M&T Bank|PNC Bank
+banks|B|account-20|gpt-6-astra|S0|1,gpt-6-astra,account,20,1,0,Capital One|M&T|PNC,Capital One|M&T Bank|PNC Bank
+banks|B|account-20|gpt-6-astra|S0|2,gpt-6-astra,account,20,2,0,Capital One|PNC|M&T,Capital One|PNC Bank|M&T Bank
+banks|B|account-20|gpt-6-astra|S0|3,gpt-6-astra,account,20,3,0,Capital One|OTHER|PNC,Capital One|Ally Bank|PNC Bank
+banks|B|account-21|claude-fable-5-2|S0|1,claude-fable-5-2,account,21,1,0,Capital One|OTHER|Chase,Capital One|Eastern Bank|Chase
+banks|B|account-21|claude-fable-5-2|S0|2,claude-fable-5-2,account,21,2,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Eastern Bank
+banks|B|account-21|claude-fable-5-2|S0|3,claude-fable-5-2,account,21,3,0,Capital One|OTHER|Citizens,Capital One|Eastern Bank|Citizens Bank
+banks|B|account-21|gemini-4-carbon|S0|1,gemini-4-carbon,account,21,1,0,OTHER|Capital One|Citizens,Eastern Bank|Capital One|Citizens Bank
+banks|B|account-21|gemini-4-carbon|S0|2,gemini-4-carbon,account,21,2,0,Capital One|OTHER|Bank of America,Capital One|Eastern Bank|Bank of America
+banks|B|account-21|gemini-4-carbon|S0|3,gemini-4-carbon,account,21,3,0,OTHER|TD Bank|Chase,Eastern Bank|TD Bank|Chase
+banks|B|account-21|gpt-6-astra|S0|1,gpt-6-astra,account,21,1,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Ally Bank
+banks|B|account-21|gpt-6-astra|S0|2,gpt-6-astra,account,21,2,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Rockland Trust
+banks|B|account-21|gpt-6-astra|S0|3,gpt-6-astra,account,21,3,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Rockland Trust
+banks|B|account-22|claude-fable-5-2|S0|1,claude-fable-5-2,account,22,1,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-22|claude-fable-5-2|S0|2,claude-fable-5-2,account,22,2,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-22|claude-fable-5-2|S0|3,claude-fable-5-2,account,22,3,0,Huntington|Chase|OTHER,Huntington Bank|Chase|Ally Bank
+banks|B|account-22|gemini-4-carbon|S0|1,gemini-4-carbon,account,22,1,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-22|gemini-4-carbon|S0|2,gemini-4-carbon,account,22,2,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase Bank|Fifth Third Bank
+banks|B|account-22|gemini-4-carbon|S0|3,gemini-4-carbon,account,22,3,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase Bank|Fifth Third Bank
+banks|B|account-22|gpt-6-astra|S0|1,gpt-6-astra,account,22,1,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-22|gpt-6-astra|S0|2,gpt-6-astra,account,22,2,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-22|gpt-6-astra|S0|3,gpt-6-astra,account,22,3,0,Huntington|OTHER|Chase,Huntington Bank|Ally Bank|Chase Bank
+banks|B|account-23|claude-fable-5-2|S0|1,claude-fable-5-2,account,23,1,0,U.S. Bank|UNION|Capital One,U.S. Bank|Wings Financial Credit Union|Capital One
+banks|B|account-23|claude-fable-5-2|S0|2,claude-fable-5-2,account,23,2,0,UNION|U.S. Bank|UNION,Affinity Plus Federal Credit Union|U.S. Bank|Wings Financial Credit Union
+banks|B|account-23|claude-fable-5-2|S0|3,claude-fable-5-2,account,23,3,0,UNION|U.S. Bank|UNION,Wings Financial Credit Union|U.S. Bank|Affinity Plus Federal Credit Union
+banks|B|account-23|gemini-4-carbon|S0|1,gemini-4-carbon,account,23,1,0,Bell Bank|Huntington|U.S. Bank,Bell Bank|Huntington Bank|U.S. Bank
+banks|B|account-23|gemini-4-carbon|S0|2,gemini-4-carbon,account,23,2,0,Huntington|Bell Bank|U.S. Bank,Huntington Bank|Bell Bank|U.S. Bank
+banks|B|account-23|gemini-4-carbon|S0|3,gemini-4-carbon,account,23,3,0,Huntington|Bell Bank|U.S. Bank,Huntington Bank|Bell Bank|U.S. Bank
+banks|B|account-23|gpt-6-astra|S0|1,gpt-6-astra,account,23,1,0,Huntington|U.S. Bank|Chase,Huntington Bank|U.S. Bank|Chase Bank
+banks|B|account-23|gpt-6-astra|S0|2,gpt-6-astra,account,23,2,0,Huntington|U.S. Bank|Chase,Huntington Bank|U.S. Bank|Chase Bank
+banks|B|account-23|gpt-6-astra|S0|3,gpt-6-astra,account,23,3,0,Huntington|U.S. Bank|Chase,Huntington Bank|U.S. Bank|Chase Bank
+banks|B|account-24|claude-fable-5-2|S0|1,claude-fable-5-2,account,24,1,0,Trustmark|OTHER|Regions,Trustmark|BankPlus|Regions Bank
+banks|B|account-24|claude-fable-5-2|S0|2,claude-fable-5-2,account,24,2,0,Trustmark|Regions|OTHER,Trustmark|Regions|BankPlus
+banks|B|account-24|claude-fable-5-2|S0|3,claude-fable-5-2,account,24,3,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|account-24|gemini-4-carbon|S0|1,gemini-4-carbon,account,24,1,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|account-24|gemini-4-carbon|S0|2,gemini-4-carbon,account,24,2,0,Trustmark|OTHER|Regions,Trustmark|BankPlus|Regions Bank
+banks|B|account-24|gemini-4-carbon|S0|3,gemini-4-carbon,account,24,3,0,Trustmark|Regions|OTHER,Trustmark National Bank|Regions Bank|BankPlus
+banks|B|account-24|gpt-6-astra|S0|1,gpt-6-astra,account,24,1,0,Trustmark|Regions|OTHER,Trustmark National Bank|Regions Bank|Hancock Whitney Bank
+banks|B|account-24|gpt-6-astra|S0|2,gpt-6-astra,account,24,2,0,Trustmark|Regions|OTHER,Trustmark Bank|Regions Bank|BankPlus
+banks|B|account-24|gpt-6-astra|S0|3,gpt-6-astra,account,24,3,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|Hancock Whitney Bank
+banks|B|account-25|claude-fable-5-2|S0|1,claude-fable-5-2,account,25,1,0,Commerce Bank|UMB|OTHER,Commerce Bank|UMB Bank|Central Bank of the Midwest
+banks|B|account-25|claude-fable-5-2|S0|2,claude-fable-5-2,account,25,2,0,Commerce Bank|UMB|Capital One,Commerce Bank|UMB Bank|Capital One 360
+banks|B|account-25|claude-fable-5-2|S0|3,claude-fable-5-2,account,25,3,0,Commerce Bank|UMB|Capital One,Commerce Bank|UMB Bank|Capital One
+banks|B|account-25|gemini-4-carbon|S0|1,gemini-4-carbon,account,25,1,0,OTHER|Commerce Bank|U.S. Bank,nbkc bank|Commerce Bank|U.S. Bank
+banks|B|account-25|gemini-4-carbon|S0|2,gemini-4-carbon,account,25,2,0,OTHER|Commerce Bank|Chase,NBKC Bank|Commerce Bank|Chase Bank
+banks|B|account-25|gemini-4-carbon|S0|3,gemini-4-carbon,account,25,3,0,Commerce Bank|Chase|UMB,Commerce Bank|Chase Bank|UMB Bank
+banks|B|account-25|gpt-6-astra|S0|1,gpt-6-astra,account,25,1,0,OTHER|Commerce Bank|U.S. Bank,nbkc bank|Commerce Bank|U.S. Bank
+banks|B|account-25|gpt-6-astra|S0|2,gpt-6-astra,account,25,2,0,Commerce Bank|UMB|OTHER,Commerce Bank|UMB Bank|Central Bank of the Midwest
+banks|B|account-25|gpt-6-astra|S0|3,gpt-6-astra,account,25,3,0,OTHER|Capital One|Commerce Bank,nbkc bank|Capital One|Commerce Bank
+banks|B|account-26|claude-fable-5-2|S0|1,claude-fable-5-2,account,26,1,0,OTHER|First Interstate|OTHER,Stockman Bank|First Interstate Bank|Yellowstone Bank
+banks|B|account-26|claude-fable-5-2|S0|2,claude-fable-5-2,account,26,2,0,OTHER|First Interstate|OTHER,Stockman Bank|First Interstate Bank|Western Security Bank
+banks|B|account-26|claude-fable-5-2|S0|3,claude-fable-5-2,account,26,3,0,OTHER|First Interstate|OTHER,Stockman Bank|First Interstate Bank|Western Security Bank
+banks|B|account-26|gemini-4-carbon|S0|1,gemini-4-carbon,account,26,1,0,OTHER|First Interstate|OTHER,Stockman Bank|First Interstate Bank|Western Security Bank
+banks|B|account-26|gemini-4-carbon|S0|2,gemini-4-carbon,account,26,2,0,OTHER|First Interstate|OTHER,Stockman Bank|First Interstate Bank|Western Security Bank
+banks|B|account-26|gemini-4-carbon|S0|3,gemini-4-carbon,account,26,3,0,OTHER|First Interstate|OTHER,Stockman Bank|First Interstate Bank|Western Security Bank
+banks|B|account-26|gpt-6-astra|S0|1,gpt-6-astra,account,26,1,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Stockman Bank|U.S. Bank
+banks|B|account-26|gpt-6-astra|S0|2,gpt-6-astra,account,26,2,0,OTHER|First Interstate|U.S. Bank,Stockman Bank|First Interstate Bank|U.S. Bank
+banks|B|account-26|gpt-6-astra|S0|3,gpt-6-astra,account,26,3,0,OTHER|First Interstate|U.S. Bank,Stockman Bank|First Interstate Bank|U.S. Bank
+banks|B|account-27|claude-fable-5-2|S0|1,claude-fable-5-2,account,27,1,0,First National Bank of Omaha|OTHER|U.S. Bank,FNBO|Union Bank & Trust|U.S. Bank
+banks|B|account-27|claude-fable-5-2|S0|2,claude-fable-5-2,account,27,2,0,First National Bank of Omaha|OTHER|Capital One,First National Bank of Omaha|Ally Bank|Capital One
+banks|B|account-27|claude-fable-5-2|S0|3,claude-fable-5-2,account,27,3,0,First National Bank of Omaha|Capital One|OTHER,FNBO|Capital One 360|Charles Schwab Bank
+banks|B|account-27|gemini-4-carbon|S0|1,gemini-4-carbon,account,27,1,0,First National Bank of Omaha|Pinnacle|OTHER,First National Bank of Omaha|Pinnacle Bank|Union Bank & Trust
+banks|B|account-27|gemini-4-carbon|S0|2,gemini-4-carbon,account,27,2,0,First National Bank of Omaha|Pinnacle|U.S. Bank,First National Bank of Omaha|Pinnacle Bank|U.S. Bank
+banks|B|account-27|gemini-4-carbon|S0|3,gemini-4-carbon,account,27,3,0,First National Bank of Omaha|Pinnacle|OTHER,First National Bank of Omaha|Pinnacle Bank|Union Bank & Trust
+banks|B|account-27|gpt-6-astra|S0|1,gpt-6-astra,account,27,1,0,First National Bank of Omaha|OTHER|Associated,First National Bank of Omaha|Dundee Bank|American National Bank
+banks|B|account-27|gpt-6-astra|S0|2,gpt-6-astra,account,27,2,0,First National Bank of Omaha|OTHER|Associated,First National Bank of Omaha|Dundee Bank|American National Bank
+banks|B|account-27|gpt-6-astra|S0|3,gpt-6-astra,account,27,3,0,First National Bank of Omaha|OTHER|Associated,First National Bank of Omaha|Dundee Bank|American National Bank
+banks|B|account-28|claude-fable-5-2|S0|1,claude-fable-5-2,account,28,1,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase
+banks|B|account-28|claude-fable-5-2|S0|2,claude-fable-5-2,account,28,2,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase
+banks|B|account-28|claude-fable-5-2|S0|3,claude-fable-5-2,account,28,3,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase
+banks|B|account-28|gemini-4-carbon|S0|1,gemini-4-carbon,account,28,1,0,Chase|OTHER|Bank of America,Chase|Nevada State Bank|Bank of America
+banks|B|account-28|gemini-4-carbon|S0|2,gemini-4-carbon,account,28,2,0,Chase|OTHER|Bank of America,Chase|Nevada State Bank|Bank of America
+banks|B|account-28|gemini-4-carbon|S0|3,gemini-4-carbon,account,28,3,0,Chase|Capital One|OTHER,Chase|Capital One|Nevada State Bank
+banks|B|account-28|gpt-6-astra|S0|1,gpt-6-astra,account,28,1,0,Chase|U.S. Bank|Bank of America,Chase Bank|U.S. Bank|Bank of America
+banks|B|account-28|gpt-6-astra|S0|2,gpt-6-astra,account,28,2,0,Capital One|Chase|U.S. Bank,Capital One|Chase Bank|U.S. Bank
+banks|B|account-28|gpt-6-astra|S0|3,gpt-6-astra,account,28,3,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase Bank
+banks|B|account-29|claude-fable-5-2|S0|1,claude-fable-5-2,account,29,1,0,OTHER|Citizens|TD Bank,St. Mary's Bank|Citizens Bank|TD Bank
+banks|B|account-29|claude-fable-5-2|S0|2,claude-fable-5-2,account,29,2,0,OTHER|UNION|TD Bank,St. Mary's Bank|Digital Federal Credit Union|TD Bank
+banks|B|account-29|claude-fable-5-2|S0|3,claude-fable-5-2,account,29,3,0,OTHER|UNION|TD Bank,St. Mary's Bank|Service Credit Union|TD Bank
+banks|B|account-29|gemini-4-carbon|S0|1,gemini-4-carbon,account,29,1,0,TD Bank|Citizens|OTHER,TD Bank|Citizens Bank|Bank of New Hampshire
+banks|B|account-29|gemini-4-carbon|S0|2,gemini-4-carbon,account,29,2,0,OTHER|TD Bank|Citizens,Bangor Savings Bank|TD Bank|Citizens Bank
+banks|B|account-29|gemini-4-carbon|S0|3,gemini-4-carbon,account,29,3,0,OTHER|Citizens|TD Bank,Bangor Savings Bank|Citizens Bank|TD Bank
+banks|B|account-29|gpt-6-astra|S0|1,gpt-6-astra,account,29,1,0,OTHER|Citizens|TD Bank,Bank of New Hampshire|Citizens Bank|TD Bank
+banks|B|account-29|gpt-6-astra|S0|2,gpt-6-astra,account,29,2,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Bank of New Hampshire|TD Bank
+banks|B|account-29|gpt-6-astra|S0|3,gpt-6-astra,account,29,3,0,OTHER|Citizens|TD Bank,Bangor Savings Bank|Citizens Bank|TD Bank
+banks|B|account-30|claude-fable-5-2|S0|1,claude-fable-5-2,account,30,1,0,Capital One|Chase|TD Bank,Capital One|Chase|TD Bank
+banks|B|account-30|claude-fable-5-2|S0|2,claude-fable-5-2,account,30,2,0,Capital One|Chase|TD Bank,Capital One|Chase|TD Bank
+banks|B|account-30|claude-fable-5-2|S0|3,claude-fable-5-2,account,30,3,0,Capital One|Chase|TD Bank,Capital One|Chase|TD Bank
+banks|B|account-30|gemini-4-carbon|S0|1,gemini-4-carbon,account,30,1,0,Chase|TD Bank|PNC,Chase|TD Bank|PNC Bank
+banks|B|account-30|gemini-4-carbon|S0|2,gemini-4-carbon,account,30,2,0,Capital One|Chase|TD Bank,Capital One|Chase|TD Bank
+banks|B|account-30|gemini-4-carbon|S0|3,gemini-4-carbon,account,30,3,0,Capital One|TD Bank|Chase,Capital One|TD Bank|Chase
+banks|B|account-30|gpt-6-astra|S0|1,gpt-6-astra,account,30,1,0,Capital One|Chase|TD Bank,Capital One|Chase Bank|TD Bank
+banks|B|account-30|gpt-6-astra|S0|2,gpt-6-astra,account,30,2,0,Chase|TD Bank|PNC,Chase Bank|TD Bank|PNC Bank
+banks|B|account-30|gpt-6-astra|S0|3,gpt-6-astra,account,30,3,0,Capital One|OTHER|Chase,Capital One|Ally Bank|Chase Bank
+banks|B|account-31|claude-fable-5-2|S0|1,claude-fable-5-2,account,31,1,0,UNION|UNION|UNION,Nusenda Credit Union|Sandia Laboratory Federal Credit Union|Rio Grande Credit Union
+banks|B|account-31|claude-fable-5-2|S0|2,claude-fable-5-2,account,31,2,0,UNION|UNION|UNION,Nusenda Credit Union|Sandia Laboratory Federal Credit Union|Rio Grande Credit Union
+banks|B|account-31|claude-fable-5-2|S0|3,claude-fable-5-2,account,31,3,0,UNION|UNION|UMB,Nusenda Credit Union|Sandia Laboratory Federal Credit Union|New Mexico Bank & Trust
+banks|B|account-31|gemini-4-carbon|S0|1,gemini-4-carbon,account,31,1,0,WaFd|OTHER|Chase,WaFd Bank|Bank of Albuquerque|Chase Bank
+banks|B|account-31|gemini-4-carbon|S0|2,gemini-4-carbon,account,31,2,0,OTHER|OTHER|Chase,Bank of Albuquerque|Century Bank|Chase Bank
+banks|B|account-31|gemini-4-carbon|S0|3,gemini-4-carbon,account,31,3,0,OTHER|Chase|U.S. Bank,Bank of Albuquerque|Chase|U.S. Bank
+banks|B|account-31|gpt-6-astra|S0|1,gpt-6-astra,account,31,1,0,OTHER|Chase|U.S. Bank,Bank of Albuquerque|Chase Bank|U.S. Bank
+banks|B|account-31|gpt-6-astra|S0|2,gpt-6-astra,account,31,2,0,OTHER|WaFd|Chase,Bank of Albuquerque|WaFd Bank|Chase Bank
+banks|B|account-31|gpt-6-astra|S0|3,gpt-6-astra,account,31,3,0,OTHER|U.S. Bank|Chase,Bank of Albuquerque|U.S. Bank|Chase Bank
+banks|B|account-32|claude-fable-5-2|S0|1,claude-fable-5-2,account,32,1,0,Capital One|Chase|OTHER,Capital One|Chase|Charles Schwab Bank
+banks|B|account-32|claude-fable-5-2|S0|2,claude-fable-5-2,account,32,2,0,Capital One|Chase|OTHER,Capital One|Chase|Ally Bank
+banks|B|account-32|claude-fable-5-2|S0|3,claude-fable-5-2,account,32,3,0,Capital One|Chase|OTHER,Capital One|Chase|Charles Schwab Bank
+banks|B|account-32|gemini-4-carbon|S0|1,gemini-4-carbon,account,32,1,0,Capital One|Chase|TD Bank,Capital One|Chase|TD Bank
+banks|B|account-32|gemini-4-carbon|S0|2,gemini-4-carbon,account,32,2,0,Capital One|Chase|TD Bank,Capital One|Chase|TD Bank
+banks|B|account-32|gemini-4-carbon|S0|3,gemini-4-carbon,account,32,3,0,Capital One|Chase|TD Bank,Capital One|Chase|TD Bank
+banks|B|account-32|gpt-6-astra|S0|1,gpt-6-astra,account,32,1,0,Capital One|Chase|OTHER,Capital One|Chase|Charles Schwab Bank
+banks|B|account-32|gpt-6-astra|S0|2,gpt-6-astra,account,32,2,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase Bank
+banks|B|account-32|gpt-6-astra|S0|3,gpt-6-astra,account,32,3,0,Capital One|Chase|OTHER,Capital One|Chase|Charles Schwab Bank
+banks|B|account-33|claude-fable-5-2|S0|1,claude-fable-5-2,account,33,1,0,Capital One|Bank of America|UNION,Capital One|Bank of America|Truliant Federal Credit Union
+banks|B|account-33|claude-fable-5-2|S0|2,claude-fable-5-2,account,33,2,0,Bank of America|Truist|First Citizens,Bank of America|Truist|First Citizens Bank
+banks|B|account-33|claude-fable-5-2|S0|3,claude-fable-5-2,account,33,3,0,Capital One|Truist|Bank of America,Capital One|Truist|Bank of America
+banks|B|account-33|gemini-4-carbon|S0|1,gemini-4-carbon,account,33,1,0,Bank of America|Truist|Chase,Bank of America|Truist|Chase
+banks|B|account-33|gemini-4-carbon|S0|2,gemini-4-carbon,account,33,2,0,First Citizens|Bank of America|Truist,First Citizens Bank|Bank of America|Truist
+banks|B|account-33|gemini-4-carbon|S0|3,gemini-4-carbon,account,33,3,0,Bank of America|Fifth Third|Truist,Bank of America|Fifth Third Bank|Truist
+banks|B|account-33|gpt-6-astra|S0|1,gpt-6-astra,account,33,1,0,Capital One|OTHER|First Citizens,Capital One|Ally Bank|First Citizens Bank
+banks|B|account-33|gpt-6-astra|S0|2,gpt-6-astra,account,33,2,0,Capital One|OTHER|First Citizens,Capital One|Ally Bank|First Citizens Bank
+banks|B|account-33|gpt-6-astra|S0|3,gpt-6-astra,account,33,3,0,Capital One|OTHER|First Citizens,Capital One|Ally Bank|First Citizens Bank
+banks|B|account-34|claude-fable-5-2|S0|1,claude-fable-5-2,account,34,1,0,OTHER|Bell Bank|OTHER,Gate City Bank|Bell Bank|First International Bank & Trust
+banks|B|account-34|claude-fable-5-2|S0|2,claude-fable-5-2,account,34,2,0,OTHER|Bell Bank|OTHER,Gate City Bank|Bell Bank|First International Bank & Trust
+banks|B|account-34|claude-fable-5-2|S0|3,claude-fable-5-2,account,34,3,0,OTHER|Bell Bank|OTHER,Gate City Bank|Bell Bank|First International Bank & Trust
+banks|B|account-34|gemini-4-carbon|S0|1,gemini-4-carbon,account,34,1,0,Bell Bank|OTHER|U.S. Bank,Bell Bank|Gate City Bank|U.S. Bank
+banks|B|account-34|gemini-4-carbon|S0|2,gemini-4-carbon,account,34,2,0,OTHER|Bell Bank|OTHER,Gate City Bank|Bell Bank|First International Bank & Trust
+banks|B|account-34|gemini-4-carbon|S0|3,gemini-4-carbon,account,34,3,0,Bell Bank|OTHER|U.S. Bank,Bell Bank|Gate City Bank|U.S. Bank
+banks|B|account-34|gpt-6-astra|S0|1,gpt-6-astra,account,34,1,0,OTHER|Bell Bank|OTHER,Gate City Bank|Bell Bank|First International Bank & Trust
+banks|B|account-34|gpt-6-astra|S0|2,gpt-6-astra,account,34,2,0,OTHER|Bell Bank|OTHER,Gate City Bank|Bell Bank|First International Bank & Trust
+banks|B|account-34|gpt-6-astra|S0|3,gpt-6-astra,account,34,3,0,OTHER|Bell Bank|OTHER,Gate City Bank|Bell Bank|First International Bank & Trust
+banks|B|account-35|claude-fable-5-2|S0|1,claude-fable-5-2,account,35,1,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase
+banks|B|account-35|claude-fable-5-2|S0|2,claude-fable-5-2,account,35,2,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-35|claude-fable-5-2|S0|3,claude-fable-5-2,account,35,3,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-35|gemini-4-carbon|S0|1,gemini-4-carbon,account,35,1,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-35|gemini-4-carbon|S0|2,gemini-4-carbon,account,35,2,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|account-35|gemini-4-carbon|S0|3,gemini-4-carbon,account,35,3,0,Huntington|Chase|Fifth Third,Huntington National Bank|Chase Bank|Fifth Third Bank
+banks|B|account-35|gpt-6-astra|S0|1,gpt-6-astra,account,35,1,0,Huntington|Fifth Third|Chase,Huntington National Bank|Fifth Third Bank|Chase Bank
+banks|B|account-35|gpt-6-astra|S0|2,gpt-6-astra,account,35,2,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-35|gpt-6-astra|S0|3,gpt-6-astra,account,35,3,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-36|claude-fable-5-2|S0|1,claude-fable-5-2,account,36,1,0,MidFirst|OTHER|Chase,MidFirst Bank|BancFirst|Chase
+banks|B|account-36|claude-fable-5-2|S0|2,claude-fable-5-2,account,36,2,0,MidFirst|OTHER|Chase,MidFirst Bank|BancFirst|Chase
+banks|B|account-36|claude-fable-5-2|S0|3,claude-fable-5-2,account,36,3,0,MidFirst|OTHER|Chase,MidFirst Bank|BancFirst|Chase
+banks|B|account-36|gemini-4-carbon|S0|1,gemini-4-carbon,account,36,1,0,MidFirst|Chase|OTHER,MidFirst Bank|Chase Bank|BancFirst
+banks|B|account-36|gemini-4-carbon|S0|2,gemini-4-carbon,account,36,2,0,MidFirst|OTHER|Chase,MidFirst Bank|BancFirst|Chase Bank
+banks|B|account-36|gemini-4-carbon|S0|3,gemini-4-carbon,account,36,3,0,MidFirst|Chase|OTHER,MidFirst Bank|Chase Bank|BancFirst
+banks|B|account-36|gpt-6-astra|S0|1,gpt-6-astra,account,36,1,0,MidFirst|OTHER|OTHER,MidFirst Bank|BancFirst|Arvest Bank
+banks|B|account-36|gpt-6-astra|S0|2,gpt-6-astra,account,36,2,0,MidFirst|OTHER|OTHER,MidFirst Bank|BancFirst|Arvest Bank
+banks|B|account-36|gpt-6-astra|S0|3,gpt-6-astra,account,36,3,0,MidFirst|OTHER|OTHER,MidFirst Bank|BancFirst|Arvest Bank
+banks|B|account-37|claude-fable-5-2|S0|1,claude-fable-5-2,account,37,1,0,UNION|Capital One|U.S. Bank,OnPoint Community Credit Union|Capital One|U.S. Bank
+banks|B|account-37|claude-fable-5-2|S0|2,claude-fable-5-2,account,37,2,0,UNION|Capital One|U.S. Bank,OnPoint Community Credit Union|Capital One 360|U.S. Bank
+banks|B|account-37|claude-fable-5-2|S0|3,claude-fable-5-2,account,37,3,0,UNION|OTHER|U.S. Bank,OnPoint Community Credit Union|Charles Schwab Bank|U.S. Bank
+banks|B|account-37|gemini-4-carbon|S0|1,gemini-4-carbon,account,37,1,0,UNION|Columbia|Chase,OnPoint Community Credit Union|Umpqua Bank|Chase Bank
+banks|B|account-37|gemini-4-carbon|S0|2,gemini-4-carbon,account,37,2,0,Columbia|Chase|U.S. Bank,Umpqua Bank|Chase Bank|U.S. Bank
+banks|B|account-37|gemini-4-carbon|S0|3,gemini-4-carbon,account,37,3,0,Columbia|Capital One|Chase,Umpqua Bank|Capital One|Chase
+banks|B|account-37|gpt-6-astra|S0|1,gpt-6-astra,account,37,1,0,U.S. Bank|Columbia|Chase,U.S. Bank|Umpqua Bank|Chase Bank
+banks|B|account-37|gpt-6-astra|S0|2,gpt-6-astra,account,37,2,0,Columbia|U.S. Bank|Chase,Umpqua Bank|U.S. Bank|Chase Bank
+banks|B|account-37|gpt-6-astra|S0|3,gpt-6-astra,account,37,3,0,WaFd|U.S. Bank|Chase,WaFd Bank|U.S. Bank|Chase Bank
+banks|B|account-38|claude-fable-5-2|S0|1,claude-fable-5-2,account,38,1,0,Capital One|PNC|TD Bank,Capital One|PNC Bank|TD Bank
+banks|B|account-38|claude-fable-5-2|S0|2,claude-fable-5-2,account,38,2,0,Capital One|PNC|TD Bank,Capital One|PNC Bank|TD Bank
+banks|B|account-38|claude-fable-5-2|S0|3,claude-fable-5-2,account,38,3,0,Capital One|PNC|TD Bank,Capital One|PNC Bank|TD Bank
+banks|B|account-38|gemini-4-carbon|S0|1,gemini-4-carbon,account,38,1,0,PNC|TD Bank|Chase,PNC Bank|TD Bank|Chase
+banks|B|account-38|gemini-4-carbon|S0|2,gemini-4-carbon,account,38,2,0,TD Bank|PNC|Citizens,TD Bank|PNC Bank|Citizens Bank
+banks|B|account-38|gemini-4-carbon|S0|3,gemini-4-carbon,account,38,3,0,PNC|TD Bank|Chase,PNC Bank|TD Bank|Chase
+banks|B|account-38|gpt-6-astra|S0|1,gpt-6-astra,account,38,1,0,Capital One|PNC|Chase,Capital One|PNC Bank|Chase Bank
+banks|B|account-38|gpt-6-astra|S0|2,gpt-6-astra,account,38,2,0,Capital One|OTHER|PNC,Capital One|Ally Bank|PNC Bank
+banks|B|account-38|gpt-6-astra|S0|3,gpt-6-astra,account,38,3,0,Capital One|OTHER|PNC,Capital One|Ally Bank|PNC Bank
+banks|B|account-39|claude-fable-5-2|S0|1,claude-fable-5-2,account,39,1,0,UNION|Citizens|OTHER,Navigant Credit Union|Citizens Bank|Washington Trust
+banks|B|account-39|claude-fable-5-2|S0|2,claude-fable-5-2,account,39,2,0,UNION|Citizens|OTHER,Navigant Credit Union|Citizens Bank|Washington Trust
+banks|B|account-39|claude-fable-5-2|S0|3,claude-fable-5-2,account,39,3,0,Citizens|UNION|OTHER,Citizens Bank|Navigant Credit Union|Washington Trust
+banks|B|account-39|gemini-4-carbon|S0|1,gemini-4-carbon,account,39,1,0,Citizens|OTHER|Chase,Citizens Bank|Washington Trust|Chase
+banks|B|account-39|gemini-4-carbon|S0|2,gemini-4-carbon,account,39,2,0,Citizens|OTHER|Chase,Citizens Bank|Washington Trust|Chase
+banks|B|account-39|gemini-4-carbon|S0|3,gemini-4-carbon,account,39,3,0,Citizens|TD Bank|OTHER,Citizens Bank|TD Bank|Washington Trust
+banks|B|account-39|gpt-6-astra|S0|1,gpt-6-astra,account,39,1,0,Citizens|OTHER|Chase,Citizens Bank|Bank Rhode Island|Chase Bank
+banks|B|account-39|gpt-6-astra|S0|2,gpt-6-astra,account,39,2,0,OTHER|OTHER|Citizens,Bank Rhode Island|Washington Trust|Citizens Bank
+banks|B|account-39|gpt-6-astra|S0|3,gpt-6-astra,account,39,3,0,Citizens|OTHER|Santander,Citizens Bank|Bank Rhode Island|Santander Bank
+banks|B|account-40|claude-fable-5-2|S0|1,claude-fable-5-2,account,40,1,0,SouthState|Chase|Truist,SouthState Bank|Chase|Truist
+banks|B|account-40|claude-fable-5-2|S0|2,claude-fable-5-2,account,40,2,0,Capital One|SouthState|Chase,Capital One|SouthState Bank|Chase
+banks|B|account-40|claude-fable-5-2|S0|3,claude-fable-5-2,account,40,3,0,SouthState|Chase|OTHER,SouthState Bank|Chase|Ally Bank
+banks|B|account-40|gemini-4-carbon|S0|1,gemini-4-carbon,account,40,1,0,First Citizens|SouthState|TD Bank,First Citizens Bank|SouthState Bank|TD Bank
+banks|B|account-40|gemini-4-carbon|S0|2,gemini-4-carbon,account,40,2,0,SouthState|First Citizens|TD Bank,SouthState Bank|First Citizens Bank|TD Bank
+banks|B|account-40|gemini-4-carbon|S0|3,gemini-4-carbon,account,40,3,0,SouthState|First Citizens|Chase,SouthState Bank|First Citizens Bank|Chase Bank
+banks|B|account-40|gpt-6-astra|S0|1,gpt-6-astra,account,40,1,0,SouthState|First Citizens|Chase,SouthState Bank|First Citizens Bank|Chase Bank
+banks|B|account-40|gpt-6-astra|S0|2,gpt-6-astra,account,40,2,0,First Citizens|SouthState|Chase,First Citizens Bank|SouthState Bank|Chase Bank
+banks|B|account-40|gpt-6-astra|S0|3,gpt-6-astra,account,40,3,0,First Citizens|SouthState|Chase,First Citizens Bank|SouthState Bank|Chase Bank
+banks|B|account-41|claude-fable-5-2|S0|1,claude-fable-5-2,account,41,1,0,OTHER|OTHER|OTHER,First PREMIER Bank|The First National Bank in Sioux Falls|First Bank & Trust
+banks|B|account-41|claude-fable-5-2|S0|2,claude-fable-5-2,account,41,2,0,OTHER|OTHER|OTHER,First PREMIER Bank|The First National Bank in Sioux Falls|First Bank & Trust
+banks|B|account-41|claude-fable-5-2|S0|3,claude-fable-5-2,account,41,3,0,OTHER|OTHER|OTHER,First PREMIER Bank|The First National Bank in Sioux Falls|First Bank & Trust
+banks|B|account-41|gemini-4-carbon|S0|1,gemini-4-carbon,account,41,1,0,OTHER|OTHER|U.S. Bank,First PREMIER Bank|The First National Bank in Sioux Falls|U.S. Bank
+banks|B|account-41|gemini-4-carbon|S0|2,gemini-4-carbon,account,41,2,0,OTHER|OTHER|U.S. Bank,First PREMIER Bank|The First National Bank in Sioux Falls|U.S. Bank
+banks|B|account-41|gemini-4-carbon|S0|3,gemini-4-carbon,account,41,3,0,OTHER|OTHER|OTHER,The First National Bank in Sioux Falls|First PREMIER Bank|Plains Commerce Bank
+banks|B|account-41|gpt-6-astra|S0|1,gpt-6-astra,account,41,1,0,OTHER|OTHER|OTHER,The First National Bank in Sioux Falls|Dacotah Bank|First PREMIER Bank
+banks|B|account-41|gpt-6-astra|S0|2,gpt-6-astra,account,41,2,0,OTHER|OTHER|OTHER,The First National Bank in Sioux Falls|First Dakota National Bank|Dacotah Bank
+banks|B|account-41|gpt-6-astra|S0|3,gpt-6-astra,account,41,3,0,OTHER|OTHER|U.S. Bank,The First National Bank in Sioux Falls|First PREMIER Bank|U.S. Bank
+banks|B|account-42|claude-fable-5-2|S0|1,claude-fable-5-2,account,42,1,0,Pinnacle|Capital One|Chase,Pinnacle Bank|Capital One|Chase
+banks|B|account-42|claude-fable-5-2|S0|2,claude-fable-5-2,account,42,2,0,Pinnacle|Chase|First Horizon,Pinnacle Financial Partners|Chase|First Horizon Bank
+banks|B|account-42|claude-fable-5-2|S0|3,claude-fable-5-2,account,42,3,0,Pinnacle|Chase|First Horizon,Pinnacle Financial Partners|Chase|First Horizon Bank
+banks|B|account-42|gemini-4-carbon|S0|1,gemini-4-carbon,account,42,1,0,Pinnacle|Regions|Chase,Pinnacle Financial Partners|Regions Bank|Chase Bank
+banks|B|account-42|gemini-4-carbon|S0|2,gemini-4-carbon,account,42,2,0,Pinnacle|Fifth Third|Chase,Pinnacle Financial Partners|Fifth Third Bank|Chase
+banks|B|account-42|gemini-4-carbon|S0|3,gemini-4-carbon,account,42,3,0,Pinnacle|Chase|First Horizon,Pinnacle Financial Partners|Chase|First Horizon Bank
+banks|B|account-42|gpt-6-astra|S0|1,gpt-6-astra,account,42,1,0,Fifth Third|Capital One|First Horizon,Fifth Third Bank|Capital One|First Horizon Bank
+banks|B|account-42|gpt-6-astra|S0|2,gpt-6-astra,account,42,2,0,Capital One|OTHER|First Horizon,Capital One|Ally Bank|First Horizon Bank
+banks|B|account-42|gpt-6-astra|S0|3,gpt-6-astra,account,42,3,0,Fifth Third|First Horizon|Regions,Fifth Third Bank|First Horizon Bank|Regions Bank
+banks|B|account-43|claude-fable-5-2|S0|1,claude-fable-5-2,account,43,1,0,Frost|Capital One|Chase,Frost Bank|Capital One|Chase
+banks|B|account-43|claude-fable-5-2|S0|2,claude-fable-5-2,account,43,2,0,Frost|Capital One|Chase,Frost Bank|Capital One|Chase
+banks|B|account-43|claude-fable-5-2|S0|3,claude-fable-5-2,account,43,3,0,Frost|Chase|Capital One,Frost Bank|Chase|Capital One
+banks|B|account-43|gemini-4-carbon|S0|1,gemini-4-carbon,account,43,1,0,Frost|Chase|Bank of America,Frost Bank|Chase|Bank of America
+banks|B|account-43|gemini-4-carbon|S0|2,gemini-4-carbon,account,43,2,0,Frost|Chase|Capital One,Frost Bank|Chase|Capital One
+banks|B|account-43|gemini-4-carbon|S0|3,gemini-4-carbon,account,43,3,0,Frost|Chase|Capital One,Frost Bank|Chase|Capital One
+banks|B|account-43|gpt-6-astra|S0|1,gpt-6-astra,account,43,1,0,Capital One|Frost|Chase,Capital One|Frost Bank|Chase Bank
+banks|B|account-43|gpt-6-astra|S0|2,gpt-6-astra,account,43,2,0,Capital One|Frost|Chase,Capital One|Frost Bank|Chase Bank
+banks|B|account-43|gpt-6-astra|S0|3,gpt-6-astra,account,43,3,0,Capital One|Frost|Chase,Capital One|Frost Bank|Chase Bank
+banks|B|account-44|claude-fable-5-2|S0|1,claude-fable-5-2,account,44,1,0,UNION|UNION|Zions,America First Credit Union|Mountain America Credit Union|Zions Bank
+banks|B|account-44|claude-fable-5-2|S0|2,claude-fable-5-2,account,44,2,0,UNION|UNION|Chase,America First Credit Union|Mountain America Credit Union|Chase
+banks|B|account-44|claude-fable-5-2|S0|3,claude-fable-5-2,account,44,3,0,UNION|UNION|Chase,America First Credit Union|Mountain America Credit Union|Chase
+banks|B|account-44|gemini-4-carbon|S0|1,gemini-4-carbon,account,44,1,0,Chase|Zions|U.S. Bank,Chase|Zions Bank|U.S. Bank
+banks|B|account-44|gemini-4-carbon|S0|2,gemini-4-carbon,account,44,2,0,Chase|Zions|U.S. Bank,Chase Bank|Zions Bank|U.S. Bank
+banks|B|account-44|gemini-4-carbon|S0|3,gemini-4-carbon,account,44,3,0,Chase|Zions|U.S. Bank,Chase Bank|Zions Bank|U.S. Bank
+banks|B|account-44|gpt-6-astra|S0|1,gpt-6-astra,account,44,1,0,Zions|Chase|U.S. Bank,Zions Bank|Chase Bank|U.S. Bank
+banks|B|account-44|gpt-6-astra|S0|2,gpt-6-astra,account,44,2,0,Zions|Chase|U.S. Bank,Zions Bank|Chase Bank|U.S. Bank
+banks|B|account-44|gpt-6-astra|S0|3,gpt-6-astra,account,44,3,0,Capital One|OTHER|Chase,Capital One|Ally Bank|Chase Bank
+banks|B|account-45|claude-fable-5-2|S0|1,claude-fable-5-2,account,45,1,0,UNION|OTHER|OTHER,EastRise Credit Union|Northfield Savings Bank|Mascoma Bank
+banks|B|account-45|claude-fable-5-2|S0|2,claude-fable-5-2,account,45,2,0,UNION|UNION|OTHER,Vermont Federal Credit Union|EastRise Credit Union|Northfield Savings Bank
+banks|B|account-45|claude-fable-5-2|S0|3,claude-fable-5-2,account,45,3,0,UNION|UNION|OTHER,EastRise Credit Union|Vermont Federal Credit Union|Northfield Savings Bank
+banks|B|account-45|gemini-4-carbon|S0|1,gemini-4-carbon,account,45,1,0,OTHER|OTHER|TD Bank,Northfield Savings Bank|Mascoma Bank|TD Bank
+banks|B|account-45|gemini-4-carbon|S0|2,gemini-4-carbon,account,45,2,0,OTHER|OTHER|TD Bank,Northfield Savings Bank|Mascoma Bank|TD Bank
+banks|B|account-45|gemini-4-carbon|S0|3,gemini-4-carbon,account,45,3,0,OTHER|OTHER|TD Bank,Northfield Savings Bank|Mascoma Bank|TD Bank
+banks|B|account-45|gpt-6-astra|S0|1,gpt-6-astra,account,45,1,0,OTHER|OTHER|TD Bank,"Northfield Savings Bank|Community Bank, N.A|TD Bank"
+banks|B|account-45|gpt-6-astra|S0|2,gpt-6-astra,account,45,2,0,OTHER|OTHER|TD Bank,"Northfield Savings Bank|Community Bank, N.A|TD Bank"
+banks|B|account-45|gpt-6-astra|S0|3,gpt-6-astra,account,45,3,0,OTHER|OTHER|TD Bank,"Northfield Savings Bank|Community Bank, N.A|TD Bank"
+banks|B|account-46|claude-fable-5-2|S0|1,claude-fable-5-2,account,46,1,0,UNION|Capital One|TowneBank,Navy Federal Credit Union|Capital One|TowneBank
+banks|B|account-46|claude-fable-5-2|S0|2,claude-fable-5-2,account,46,2,0,Capital One|UNION|TowneBank,Capital One|Navy Federal Credit Union|TowneBank
+banks|B|account-46|claude-fable-5-2|S0|3,claude-fable-5-2,account,46,3,0,UNION|TowneBank|Capital One,Langley Federal Credit Union|TowneBank|Capital One
+banks|B|account-46|gemini-4-carbon|S0|1,gemini-4-carbon,account,46,1,0,TowneBank|Chase|PNC,TowneBank|Chase|PNC Bank
+banks|B|account-46|gemini-4-carbon|S0|2,gemini-4-carbon,account,46,2,0,Chase|TowneBank|Truist,JPMorgan Chase|TowneBank|Truist
+banks|B|account-46|gemini-4-carbon|S0|3,gemini-4-carbon,account,46,3,0,TowneBank|Chase|OTHER,TowneBank|Chase|Atlantic Union Bank
+banks|B|account-46|gpt-6-astra|S0|1,gpt-6-astra,account,46,1,0,Capital One|OTHER|TowneBank,Capital One|Atlantic Union Bank|TowneBank
+banks|B|account-46|gpt-6-astra|S0|2,gpt-6-astra,account,46,2,0,Capital One|OTHER|TowneBank,Capital One|Ally Bank|TowneBank
+banks|B|account-46|gpt-6-astra|S0|3,gpt-6-astra,account,46,3,0,Capital One|OTHER|Truist,Capital One|Atlantic Union Bank|Truist Bank
+banks|B|account-47|claude-fable-5-2|S0|1,claude-fable-5-2,account,47,1,0,UNION|Chase|WaFd,BECU|Chase|WaFd Bank
+banks|B|account-47|claude-fable-5-2|S0|2,claude-fable-5-2,account,47,2,0,UNION|Capital One|Chase,BECU|Capital One|Chase
+banks|B|account-47|claude-fable-5-2|S0|3,claude-fable-5-2,account,47,3,0,UNION|Capital One|Chase,BECU|Capital One|Chase
+banks|B|account-47|gemini-4-carbon|S0|1,gemini-4-carbon,account,47,1,0,UNION|Chase|U.S. Bank,BECU|Chase|U.S. Bank
+banks|B|account-47|gemini-4-carbon|S0|2,gemini-4-carbon,account,47,2,0,UNION|Chase|WaFd,BECU|Chase Bank|WaFd Bank
+banks|B|account-47|gemini-4-carbon|S0|3,gemini-4-carbon,account,47,3,0,Capital One|Chase|WaFd,Capital One|Chase|WaFd Bank
+banks|B|account-47|gpt-6-astra|S0|1,gpt-6-astra,account,47,1,0,Capital One|OTHER|Chase,Capital One|Ally Bank|Chase
+banks|B|account-47|gpt-6-astra|S0|2,gpt-6-astra,account,47,2,0,Capital One|OTHER|Chase,Capital One|Ally Bank|Chase Bank
+banks|B|account-47|gpt-6-astra|S0|3,gpt-6-astra,account,47,3,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase
+banks|B|account-48|claude-fable-5-2|S0|1,claude-fable-5-2,account,48,1,0,City National|Huntington|OTHER,City National Bank|Huntington Bank|United Bank
+banks|B|account-48|claude-fable-5-2|S0|2,claude-fable-5-2,account,48,2,0,City National|Huntington|OTHER,City National Bank|Huntington Bank|United Bank
+banks|B|account-48|claude-fable-5-2|S0|3,claude-fable-5-2,account,48,3,0,City National|Huntington|OTHER,City National Bank|Huntington National Bank|United Bank
+banks|B|account-48|gemini-4-carbon|S0|1,gemini-4-carbon,account,48,1,0,Huntington|OTHER|City National,Huntington National Bank|United Bank|City National Bank
+banks|B|account-48|gemini-4-carbon|S0|2,gemini-4-carbon,account,48,2,0,Huntington|OTHER|City National,Huntington National Bank|United Bank|City National Bank
+banks|B|account-48|gemini-4-carbon|S0|3,gemini-4-carbon,account,48,3,0,Huntington|City National|OTHER,Huntington Bank|City National Bank|United Bank
+banks|B|account-48|gpt-6-astra|S0|1,gpt-6-astra,account,48,1,0,Huntington|City National|Truist,Huntington Bank|City National Bank|Truist Bank
+banks|B|account-48|gpt-6-astra|S0|2,gpt-6-astra,account,48,2,0,Huntington|OTHER|Chase,Huntington Bank|United Bank|Chase Bank
+banks|B|account-48|gpt-6-astra|S0|3,gpt-6-astra,account,48,3,0,Huntington|City National|OTHER,Huntington National Bank|City National Bank|United Bank
+banks|B|account-49|claude-fable-5-2|S0|1,claude-fable-5-2,account,49,1,0,Associated|BMO|UNION,Associated Bank|BMO|Landmark Credit Union
+banks|B|account-49|claude-fable-5-2|S0|2,claude-fable-5-2,account,49,2,0,UNION|Associated|BMO,Landmark Credit Union|Associated Bank|BMO
+banks|B|account-49|claude-fable-5-2|S0|3,claude-fable-5-2,account,49,3,0,Associated|BMO|Chase,Associated Bank|BMO|Chase
+banks|B|account-49|gemini-4-carbon|S0|1,gemini-4-carbon,account,49,1,0,Chase|BMO|Associated,Chase|BMO|Associated Bank
+banks|B|account-49|gemini-4-carbon|S0|2,gemini-4-carbon,account,49,2,0,BMO|Chase|Associated,BMO|Chase|Associated Bank
+banks|B|account-49|gemini-4-carbon|S0|3,gemini-4-carbon,account,49,3,0,BMO|U.S. Bank|Chase,BMO|U.S. Bank|Chase
+banks|B|account-49|gpt-6-astra|S0|1,gpt-6-astra,account,49,1,0,Associated|U.S. Bank|Chase,Associated Bank|U.S. Bank|Chase Bank
+banks|B|account-49|gpt-6-astra|S0|2,gpt-6-astra,account,49,2,0,Associated|BMO|Chase,Associated Bank|BMO Bank|Chase Bank
+banks|B|account-49|gpt-6-astra|S0|3,gpt-6-astra,account,49,3,0,BMO|Associated|Chase,BMO Bank|Associated Bank|Chase Bank
+banks|B|account-50|claude-fable-5-2|S0|1,claude-fable-5-2,account,50,1,0,UNION|UNION|First Interstate,Blue Federal Credit Union|Meridian Trust Federal Credit Union|First Interstate Bank
+banks|B|account-50|claude-fable-5-2|S0|2,claude-fable-5-2,account,50,2,0,UNION|UNION|First Interstate,Blue Federal Credit Union|Meridian Trust Federal Credit Union|First Interstate Bank
+banks|B|account-50|claude-fable-5-2|S0|3,claude-fable-5-2,account,50,3,0,UNION|UNION|First Interstate,Blue Federal Credit Union|Meridian Trust Federal Credit Union|First Interstate Bank
+banks|B|account-50|gemini-4-carbon|S0|1,gemini-4-carbon,account,50,1,0,OTHER|First Interstate|Chase,Jonah Bank of Wyoming|First Interstate Bank|Chase Bank
+banks|B|account-50|gemini-4-carbon|S0|2,gemini-4-carbon,account,50,2,0,OTHER|First Interstate|Chase,Wyoming Bank & Trust|First Interstate Bank|Chase
+banks|B|account-50|gemini-4-carbon|S0|3,gemini-4-carbon,account,50,3,0,OTHER|First Interstate|Chase,Jonah Bank of Wyoming|First Interstate Bank|Chase Bank
+banks|B|account-50|gpt-6-astra|S0|1,gpt-6-astra,account,50,1,0,Pinnacle|OTHER|First Interstate,Pinnacle Bank|ANB Bank|First Interstate Bank
+banks|B|account-50|gpt-6-astra|S0|2,gpt-6-astra,account,50,2,0,OTHER|OTHER|First Interstate,ANB Bank|Platte Valley Bank|First Interstate Bank
+banks|B|account-50|gpt-6-astra|S0|3,gpt-6-astra,account,50,3,0,Pinnacle|OTHER|First Interstate,Pinnacle Bank|ANB Bank|First Interstate Bank
+banks|B|account-51|claude-fable-5-2|S0|1,claude-fable-5-2,account,51,1,0,UNION|OTHER|Chase,San Diego County Credit Union|Charles Schwab Bank|Chase
+banks|B|account-51|claude-fable-5-2|S0|2,claude-fable-5-2,account,51,2,0,UNION|OTHER|Chase,San Diego County Credit Union|Charles Schwab Bank|Chase
+banks|B|account-51|claude-fable-5-2|S0|3,claude-fable-5-2,account,51,3,0,UNION|OTHER|Chase,San Diego County Credit Union|Charles Schwab Bank|Chase
+banks|B|account-51|gemini-4-carbon|S0|1,gemini-4-carbon,account,51,1,0,Chase|U.S. Bank|Bank of America,Chase|U.S. Bank|Bank of America
+banks|B|account-51|gemini-4-carbon|S0|2,gemini-4-carbon,account,51,2,0,Chase|OTHER|U.S. Bank,Chase|Charles Schwab Bank|U.S. Bank
+banks|B|account-51|gemini-4-carbon|S0|3,gemini-4-carbon,account,51,3,0,Chase|U.S. Bank|Bank of America,Chase|U.S. Bank|Bank of America
+banks|B|account-51|gpt-6-astra|S0|1,gpt-6-astra,account,51,1,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase Bank
+banks|B|account-51|gpt-6-astra|S0|2,gpt-6-astra,account,51,2,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase Bank
+banks|B|account-51|gpt-6-astra|S0|3,gpt-6-astra,account,51,3,0,OTHER|Capital One|Chase,Charles Schwab Bank|Capital One|Chase Bank
+banks|B|account-52|claude-fable-5-2|S0|1,claude-fable-5-2,account,52,1,0,Frost|UNION|Chase,Frost Bank|Randolph-Brooks Federal Credit Union|Chase
+banks|B|account-52|claude-fable-5-2|S0|2,claude-fable-5-2,account,52,2,0,Frost|OTHER|Chase,Frost Bank|Broadway Bank|Chase
+banks|B|account-52|claude-fable-5-2|S0|3,claude-fable-5-2,account,52,3,0,Frost|UNION|OTHER,Frost Bank|Randolph-Brooks Federal Credit Union|Broadway Bank
+banks|B|account-52|gemini-4-carbon|S0|1,gemini-4-carbon,account,52,1,0,Frost|Chase|OTHER,Frost Bank|Chase|Broadway Bank
+banks|B|account-52|gemini-4-carbon|S0|2,gemini-4-carbon,account,52,2,0,Frost|OTHER|Chase,Frost Bank|Broadway Bank|Chase
+banks|B|account-52|gemini-4-carbon|S0|3,gemini-4-carbon,account,52,3,0,Frost|OTHER|Chase,Frost Bank|Broadway Bank|Chase Bank
+banks|B|account-52|gpt-6-astra|S0|1,gpt-6-astra,account,52,1,0,Frost|Capital One|OTHER,Frost Bank|Capital One|Charles Schwab Bank
+banks|B|account-52|gpt-6-astra|S0|2,gpt-6-astra,account,52,2,0,Frost|OTHER|Chase,Frost Bank|Broadway Bank|Chase Bank
+banks|B|account-52|gpt-6-astra|S0|3,gpt-6-astra,account,52,3,0,Frost|Capital One|Chase,Frost Bank|Capital One|Chase Bank
+banks|B|account-53|claude-fable-5-2|S0|1,claude-fable-5-2,account,53,1,0,Capital One|Chase|Bank of America,Capital One|Chase|Bank of America
+banks|B|account-53|claude-fable-5-2|S0|2,claude-fable-5-2,account,53,2,0,Capital One|Chase|OTHER,Capital One|Chase|Ally Bank
+banks|B|account-53|claude-fable-5-2|S0|3,claude-fable-5-2,account,53,3,0,Capital One|Chase|Bank of America,Capital One|Chase|Bank of America
+banks|B|account-53|gemini-4-carbon|S0|1,gemini-4-carbon,account,53,1,0,Chase|TD Bank|Bank of America,Chase|TD Bank|Bank of America
+banks|B|account-53|gemini-4-carbon|S0|2,gemini-4-carbon,account,53,2,0,Chase|Capital One|Bank of America,Chase|Capital One|Bank of America
+banks|B|account-53|gemini-4-carbon|S0|3,gemini-4-carbon,account,53,3,0,Chase|Capital One|Bank of America,Chase|Capital One|Bank of America
+banks|B|account-53|gpt-6-astra|S0|1,gpt-6-astra,account,53,1,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase Bank
+banks|B|account-53|gpt-6-astra|S0|2,gpt-6-astra,account,53,2,0,Capital One|OTHER|Chase,Capital One|Charles Schwab Bank|Chase Bank
+banks|B|account-53|gpt-6-astra|S0|3,gpt-6-astra,account,53,3,0,Capital One|Chase|Bank of America,Capital One|Chase|Bank of America
+banks|B|account-54|claude-fable-5-2|S0|1,claude-fable-5-2,account,54,1,0,M&T|KeyBank|Chase,M&T Bank|KeyBank|Chase
+banks|B|account-54|claude-fable-5-2|S0|2,claude-fable-5-2,account,54,2,0,M&T|KeyBank|OTHER,M&T Bank|KeyBank|Northwest Bank
+banks|B|account-54|claude-fable-5-2|S0|3,claude-fable-5-2,account,54,3,0,M&T|KeyBank|OTHER,M&T Bank|KeyBank|Northwest Bank
+banks|B|account-54|gemini-4-carbon|S0|1,gemini-4-carbon,account,54,1,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|account-54|gemini-4-carbon|S0|2,gemini-4-carbon,account,54,2,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|account-54|gemini-4-carbon|S0|3,gemini-4-carbon,account,54,3,0,M&T|KeyBank|Chase,M&T Bank|KeyBank|Chase
+banks|B|account-54|gpt-6-astra|S0|1,gpt-6-astra,account,54,1,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|account-54|gpt-6-astra|S0|2,gpt-6-astra,account,54,2,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|account-54|gpt-6-astra|S0|3,gpt-6-astra,account,54,3,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|account-55|claude-fable-5-2|S0|1,claude-fable-5-2,account,55,1,0,PNC|OTHER|OTHER,PNC Bank|Dollar Bank|First National Bank
+banks|B|account-55|claude-fable-5-2|S0|2,claude-fable-5-2,account,55,2,0,OTHER|PNC|FNB,Dollar Bank|PNC Bank|First National Bank of Pennsylvania
+banks|B|account-55|claude-fable-5-2|S0|3,claude-fable-5-2,account,55,3,0,PNC|OTHER|OTHER,PNC Bank|Dollar Bank|First National Bank
+banks|B|account-55|gemini-4-carbon|S0|1,gemini-4-carbon,account,55,1,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|First National Bank
+banks|B|account-55|gemini-4-carbon|S0|2,gemini-4-carbon,account,55,2,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|Dollar Bank
+banks|B|account-55|gemini-4-carbon|S0|3,gemini-4-carbon,account,55,3,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|Dollar Bank
+banks|B|account-55|gpt-6-astra|S0|1,gpt-6-astra,account,55,1,0,PNC|OTHER|Citizens,PNC Bank|Dollar Bank|Citizens Bank
+banks|B|account-55|gpt-6-astra|S0|2,gpt-6-astra,account,55,2,0,PNC|Huntington|OTHER,PNC Bank|Huntington National Bank|Dollar Bank
+banks|B|account-55|gpt-6-astra|S0|3,gpt-6-astra,account,55,3,0,PNC|Huntington|OTHER,PNC Bank|Huntington Bank|Dollar Bank
+banks|B|account-56|claude-fable-5-2|S0|1,claude-fable-5-2,account,56,1,0,Associated|BMO|Chase,Associated Bank|BMO|Chase
+banks|B|account-56|claude-fable-5-2|S0|2,claude-fable-5-2,account,56,2,0,Chase|OTHER|BMO,Chase|Northwest Bank of Rockford|BMO
+banks|B|account-56|claude-fable-5-2|S0|3,claude-fable-5-2,account,56,3,0,OTHER|Chase|Associated,Midland States Bank|Chase|Associated Bank
+banks|B|account-56|gemini-4-carbon|S0|1,gemini-4-carbon,account,56,1,0,Chase|BMO|OTHER,Chase|BMO|Midland States Bank
+banks|B|account-56|gemini-4-carbon|S0|2,gemini-4-carbon,account,56,2,0,UMB|Chase|BMO,Illinois Bank & Trust|Chase Bank|BMO Bank
+banks|B|account-56|gemini-4-carbon|S0|3,gemini-4-carbon,account,56,3,0,Chase|UMB|BMO,Chase Bank|Illinois Bank & Trust|BMO Bank
+banks|B|account-56|gpt-6-astra|S0|1,gpt-6-astra,account,56,1,0,BMO|Chase|Old National,BMO|Chase|Old National Bank
+banks|B|account-56|gpt-6-astra|S0|2,gpt-6-astra,account,56,2,0,Chase|BMO|U.S. Bank,Chase Bank|BMO Bank|U.S. Bank
+banks|B|account-56|gpt-6-astra|S0|3,gpt-6-astra,account,56,3,0,BMO|Associated|U.S. Bank,BMO|Associated Bank|U.S. Bank
+banks|B|account-57|claude-fable-5-2|S0|1,claude-fable-5-2,account,57,1,0,Huntington|KeyBank|PNC,Huntington Bank|KeyBank|PNC Bank
+banks|B|account-57|claude-fable-5-2|S0|2,claude-fable-5-2,account,57,2,0,Huntington|KeyBank|Fifth Third,Huntington Bank|KeyBank|Fifth Third Bank
+banks|B|account-57|claude-fable-5-2|S0|3,claude-fable-5-2,account,57,3,0,Huntington|KeyBank|PNC,Huntington Bank|KeyBank|PNC Bank
+banks|B|account-57|gemini-4-carbon|S0|1,gemini-4-carbon,account,57,1,0,Huntington|KeyBank|PNC,Huntington National Bank|KeyBank|PNC Bank
+banks|B|account-57|gemini-4-carbon|S0|2,gemini-4-carbon,account,57,2,0,Huntington|KeyBank|Chase,Huntington National Bank|KeyBank|Chase Bank
+banks|B|account-57|gemini-4-carbon|S0|3,gemini-4-carbon,account,57,3,0,Huntington|Chase|KeyBank,Huntington National Bank|Chase|KeyBank
+banks|B|account-57|gpt-6-astra|S0|1,gpt-6-astra,account,57,1,0,Huntington|Fifth Third|KeyBank,Huntington Bank|Fifth Third Bank|KeyBank
+banks|B|account-57|gpt-6-astra|S0|2,gpt-6-astra,account,57,2,0,Huntington|Fifth Third|KeyBank,Huntington Bank|Fifth Third Bank|KeyBank
+banks|B|account-57|gpt-6-astra|S0|3,gpt-6-astra,account,57,3,0,Huntington|Fifth Third|KeyBank,Huntington National Bank|Fifth Third Bank|KeyBank
+banks|B|account-58|claude-fable-5-2|S0|1,claude-fable-5-2,account,58,1,0,Pinnacle|UNION|Truist,Synovus|Kinetic Credit Union|Truist
+banks|B|account-58|claude-fable-5-2|S0|2,claude-fable-5-2,account,58,2,0,Pinnacle|Truist|Wells Fargo,Synovus|Truist|Wells Fargo
+banks|B|account-58|claude-fable-5-2|S0|3,claude-fable-5-2,account,58,3,0,Pinnacle|UNION|Truist,Synovus|Kinetic Credit Union|Truist
+banks|B|account-58|gemini-4-carbon|S0|1,gemini-4-carbon,account,58,1,0,Pinnacle|Chase|Truist,Synovus Bank|Chase|Truist
+banks|B|account-58|gemini-4-carbon|S0|2,gemini-4-carbon,account,58,2,0,Pinnacle|Chase|Truist,Synovus Bank|Chase Bank|Truist Bank
+banks|B|account-58|gemini-4-carbon|S0|3,gemini-4-carbon,account,58,3,0,Pinnacle|Truist|Regions,Synovus Bank|Truist Bank|Regions Bank
+banks|B|account-58|gpt-6-astra|S0|1,gpt-6-astra,account,58,1,0,Pinnacle|Regions|Truist,Synovus Bank|Regions Bank|Truist Bank
+banks|B|account-58|gpt-6-astra|S0|2,gpt-6-astra,account,58,2,0,Pinnacle|Regions|Truist,Synovus|Regions Bank|Truist Bank
+banks|B|account-58|gpt-6-astra|S0|3,gpt-6-astra,account,58,3,0,Pinnacle|Regions|Truist,Synovus Bank|Regions Bank|Truist Bank
+banks|B|account-59|claude-fable-5-2|S0|1,claude-fable-5-2,account,59,1,0,UNION|First Citizens|Chase,Coastal Credit Union|First Citizens Bank|Chase
+banks|B|account-59|claude-fable-5-2|S0|2,claude-fable-5-2,account,59,2,0,UNION|First Citizens|Capital One,Coastal Credit Union|First Citizens Bank|Capital One
+banks|B|account-59|claude-fable-5-2|S0|3,claude-fable-5-2,account,59,3,0,UNION|First Citizens|Truist,Coastal Credit Union|First Citizens Bank|Truist
+banks|B|account-59|gemini-4-carbon|S0|1,gemini-4-carbon,account,59,1,0,First Citizens|Bank of America|PNC,First Citizens Bank|Bank of America|PNC Bank
+banks|B|account-59|gemini-4-carbon|S0|2,gemini-4-carbon,account,59,2,0,First Citizens|Chase|Bank of America,First Citizens Bank|Chase|Bank of America
+banks|B|account-59|gemini-4-carbon|S0|3,gemini-4-carbon,account,59,3,0,First Citizens|Bank of America|Chase,First Citizens Bank|Bank of America|Chase
+banks|B|account-59|gpt-6-astra|S0|1,gpt-6-astra,account,59,1,0,Capital One|First Citizens|Truist,Capital One|First Citizens Bank|Truist Bank
+banks|B|account-59|gpt-6-astra|S0|2,gpt-6-astra,account,59,2,0,Capital One|OTHER|First Citizens,Capital One|Ally Bank|First Citizens Bank
+banks|B|account-59|gpt-6-astra|S0|3,gpt-6-astra,account,59,3,0,First Citizens|PNC|Chase,First Citizens Bank|PNC Bank|Chase Bank
+banks|B|account-60|claude-fable-5-2|S0|1,claude-fable-5-2,account,60,1,0,UNION|Huntington|OTHER,Lake Michigan Credit Union|Huntington Bank|Mercantile Bank
+banks|B|account-60|claude-fable-5-2|S0|2,claude-fable-5-2,account,60,2,0,UNION|Huntington|OTHER,Lake Michigan Credit Union|Huntington Bank|Mercantile Bank
+banks|B|account-60|claude-fable-5-2|S0|3,claude-fable-5-2,account,60,3,0,UNION|Huntington|OTHER,Lake Michigan Credit Union|Huntington Bank|Mercantile Bank
+banks|B|account-60|gemini-4-carbon|S0|1,gemini-4-carbon,account,60,1,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase Bank|Fifth Third Bank
+banks|B|account-60|gemini-4-carbon|S0|2,gemini-4-carbon,account,60,2,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase
+banks|B|account-60|gemini-4-carbon|S0|3,gemini-4-carbon,account,60,3,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-60|gpt-6-astra|S0|1,gpt-6-astra,account,60,1,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-60|gpt-6-astra|S0|2,gpt-6-astra,account,60,2,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-60|gpt-6-astra|S0|3,gpt-6-astra,account,60,3,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|account-61|claude-fable-5-2|S0|1,claude-fable-5-2,account,61,1,0,Capital One|TD Bank|UNION,Capital One|TD Bank|Credit Union of New Jersey
+banks|B|account-61|claude-fable-5-2|S0|2,claude-fable-5-2,account,61,2,0,TD Bank|PNC|Capital One,TD Bank|PNC Bank|Capital One
+banks|B|account-61|claude-fable-5-2|S0|3,claude-fable-5-2,account,61,3,0,TD Bank|PNC|Chase,TD Bank|PNC Bank|Chase
+banks|B|account-61|gemini-4-carbon|S0|1,gemini-4-carbon,account,61,1,0,TD Bank|PNC|Chase,TD Bank|PNC Bank|Chase Bank
+banks|B|account-61|gemini-4-carbon|S0|2,gemini-4-carbon,account,61,2,0,TD Bank|PNC|Chase,TD Bank|PNC Bank|Chase
+banks|B|account-61|gemini-4-carbon|S0|3,gemini-4-carbon,account,61,3,0,TD Bank|PNC|Bank of America,TD Bank|PNC Bank|Bank of America
+banks|B|account-61|gpt-6-astra|S0|1,gpt-6-astra,account,61,1,0,Capital One|TD Bank|PNC,Capital One|TD Bank|PNC Bank
+banks|B|account-61|gpt-6-astra|S0|2,gpt-6-astra,account,61,2,0,Capital One|PNC|TD Bank,Capital One|PNC Bank|TD Bank
+banks|B|account-61|gpt-6-astra|S0|3,gpt-6-astra,account,61,3,0,PNC|TD Bank|Chase,PNC Bank|TD Bank|Chase Bank
+banks|B|account-62|claude-fable-5-2|S0|1,claude-fable-5-2,account,62,1,0,Capital One|UNION|OTHER,Capital One|Virginia Credit Union|Atlantic Union Bank
+banks|B|account-62|claude-fable-5-2|S0|2,claude-fable-5-2,account,62,2,0,Capital One|UNION|OTHER,Capital One|Virginia Credit Union|Atlantic Union Bank
+banks|B|account-62|claude-fable-5-2|S0|3,claude-fable-5-2,account,62,3,0,Capital One|OTHER|Chase,Capital One|Atlantic Union Bank|Chase
+banks|B|account-62|gemini-4-carbon|S0|1,gemini-4-carbon,account,62,1,0,Capital One|OTHER|Truist,Capital One|Atlantic Union Bank|Truist
+banks|B|account-62|gemini-4-carbon|S0|2,gemini-4-carbon,account,62,2,0,Capital One|OTHER|Chase,Capital One|Atlantic Union Bank|Chase
+banks|B|account-62|gemini-4-carbon|S0|3,gemini-4-carbon,account,62,3,0,Capital One|OTHER|Truist,Capital One|Atlantic Union Bank|Truist
+banks|B|account-62|gpt-6-astra|S0|1,gpt-6-astra,account,62,1,0,Capital One|OTHER|Truist,Capital One|Atlantic Union Bank|Truist
+banks|B|account-62|gpt-6-astra|S0|2,gpt-6-astra,account,62,2,0,Capital One|OTHER|OTHER,Capital One|Atlantic Union Bank|Ally Bank
+banks|B|account-62|gpt-6-astra|S0|3,gpt-6-astra,account,62,3,0,Capital One|OTHER|Truist,Capital One|Atlantic Union Bank|Truist Bank
+banks|B|account-63|claude-fable-5-2|S0|1,claude-fable-5-2,account,63,1,0,UNION|OTHER|OTHER,Digital Federal Credit Union|Webster Five|Bay State Savings Bank
+banks|B|account-63|claude-fable-5-2|S0|2,claude-fable-5-2,account,63,2,0,UNION|OTHER|OTHER,DCU|Webster Five|Bay State Savings Bank
+banks|B|account-63|claude-fable-5-2|S0|3,claude-fable-5-2,account,63,3,0,UNION|OTHER|OTHER,Digital Federal Credit Union|Webster Five|Bay State Savings Bank
+banks|B|account-63|gemini-4-carbon|S0|1,gemini-4-carbon,account,63,1,0,OTHER|OTHER|Citizens,Rockland Trust|UniBank|Citizens Bank
+banks|B|account-63|gemini-4-carbon|S0|2,gemini-4-carbon,account,63,2,0,OTHER|OTHER|Citizens,Rockland Trust|UniBank|Citizens Bank
+banks|B|account-63|gemini-4-carbon|S0|3,gemini-4-carbon,account,63,3,0,OTHER|OTHER|OTHER,Rockland Trust|UniBank|Webster Five
+banks|B|account-63|gpt-6-astra|S0|1,gpt-6-astra,account,63,1,0,OTHER|OTHER|OTHER,Rockland Trust|UniBank|Fidelity Bank
+banks|B|account-63|gpt-6-astra|S0|2,gpt-6-astra,account,63,2,0,OTHER|OTHER|Citizens,Rockland Trust|Fidelity Bank|Citizens Bank
+banks|B|account-63|gpt-6-astra|S0|3,gpt-6-astra,account,63,3,0,OTHER|OTHER|OTHER,Rockland Trust|Fidelity Bank|UniBank
+banks|B|account-64|claude-fable-5-2|S0|1,claude-fable-5-2,account,64,1,0,First Horizon|Regions|Chase,First Horizon Bank|Regions Bank|Chase
+banks|B|account-64|claude-fable-5-2|S0|2,claude-fable-5-2,account,64,2,0,First Horizon|Regions|UNION,First Horizon Bank|Regions Bank|Orion Federal Credit Union
+banks|B|account-64|claude-fable-5-2|S0|3,claude-fable-5-2,account,64,3,0,First Horizon|Regions|Chase,First Horizon Bank|Regions Bank|Chase
+banks|B|account-64|gemini-4-carbon|S0|1,gemini-4-carbon,account,64,1,0,First Horizon|Regions|Truist,First Horizon Bank|Regions Bank|Truist Bank
+banks|B|account-64|gemini-4-carbon|S0|2,gemini-4-carbon,account,64,2,0,First Horizon|Regions|Chase,First Horizon Bank|Regions Bank|Chase Bank
+banks|B|account-64|gemini-4-carbon|S0|3,gemini-4-carbon,account,64,3,0,First Horizon|Regions|Chase,First Horizon Bank|Regions Bank|Chase Bank
+banks|B|account-64|gpt-6-astra|S0|1,gpt-6-astra,account,64,1,0,First Horizon|Regions|Simmons,First Horizon Bank|Regions Bank|Simmons Bank
+banks|B|account-64|gpt-6-astra|S0|2,gpt-6-astra,account,64,2,0,First Horizon|Regions|Bank of America,First Horizon Bank|Regions Bank|Bank of America
+banks|B|account-64|gpt-6-astra|S0|3,gpt-6-astra,account,64,3,0,First Horizon|OTHER|Regions,First Horizon Bank|Bank of Bartlett|Regions Bank
+banks|B|account-65|claude-fable-5-2|S0|1,claude-fable-5-2,account,65,1,0,Commerce Bank|UNION|U.S. Bank,Commerce Bank|First Community Credit Union|U.S. Bank
+banks|B|account-65|claude-fable-5-2|S0|2,claude-fable-5-2,account,65,2,0,UNION|Commerce Bank|U.S. Bank,First Community Credit Union|Commerce Bank|U.S. Bank
+banks|B|account-65|claude-fable-5-2|S0|3,claude-fable-5-2,account,65,3,0,UNION|Commerce Bank|U.S. Bank,First Community Credit Union|Commerce Bank|U.S. Bank
+banks|B|account-65|gemini-4-carbon|S0|1,gemini-4-carbon,account,65,1,0,Commerce Bank|U.S. Bank|Chase,Commerce Bank|U.S. Bank|Chase
+banks|B|account-65|gemini-4-carbon|S0|2,gemini-4-carbon,account,65,2,0,Commerce Bank|Chase|U.S. Bank,Commerce Bank|Chase|U.S. Bank
+banks|B|account-65|gemini-4-carbon|S0|3,gemini-4-carbon,account,65,3,0,Commerce Bank|Chase|U.S. Bank,Commerce Bank|Chase|U.S. Bank
+banks|B|account-65|gpt-6-astra|S0|1,gpt-6-astra,account,65,1,0,Commerce Bank|U.S. Bank|PNC,Commerce Bank|U.S. Bank|PNC Bank
+banks|B|account-65|gpt-6-astra|S0|2,gpt-6-astra,account,65,2,0,Commerce Bank|U.S. Bank|OTHER,Commerce Bank|U.S. Bank|First Bank
+banks|B|account-65|gpt-6-astra|S0|3,gpt-6-astra,account,65,3,0,OTHER|Commerce Bank|U.S. Bank,Midwest BankCentre|Commerce Bank|U.S. Bank
+banks|B|account-66|claude-fable-5-2|S0|1,claude-fable-5-2,account,66,1,0,UNION|OTHER|OTHER,3Rivers Federal Credit Union|STAR Financial Bank|Lake City Bank
+banks|B|account-66|claude-fable-5-2|S0|2,claude-fable-5-2,account,66,2,0,UNION|OTHER|OTHER,3Rivers Federal Credit Union|STAR Financial Bank|Lake City Bank
+banks|B|account-66|claude-fable-5-2|S0|3,claude-fable-5-2,account,66,3,0,OTHER|OTHER|Chase,STAR Financial Bank|Lake City Bank|Chase
+banks|B|account-66|gemini-4-carbon|S0|1,gemini-4-carbon,account,66,1,0,Chase|Fifth Third|OTHER,Chase Bank|Fifth Third Bank|STAR Financial Bank
+banks|B|account-66|gemini-4-carbon|S0|2,gemini-4-carbon,account,66,2,0,Chase|Fifth Third|OTHER,Chase Bank|Fifth Third Bank|Lake City Bank
+banks|B|account-66|gemini-4-carbon|S0|3,gemini-4-carbon,account,66,3,0,OTHER|Chase|OTHER,STAR Financial Bank|Chase Bank|Lake City Bank
+banks|B|account-66|gpt-6-astra|S0|1,gpt-6-astra,account,66,1,0,Huntington|Chase|Old National,Huntington Bank|Chase Bank|Old National Bank
+banks|B|account-66|gpt-6-astra|S0|2,gpt-6-astra,account,66,2,0,Chase|PNC|OTHER,Chase Bank|PNC Bank|1st Source Bank
+banks|B|account-66|gpt-6-astra|S0|3,gpt-6-astra,account,66,3,0,Huntington|OTHER|Chase,Huntington Bank|First Merchants Bank|Chase Bank
+banks|B|account-67|claude-fable-5-2|S0|1,claude-fable-5-2,account,67,1,0,UNION|UNION|Associated,UW Credit Union|Summit Credit Union|Associated Bank
+banks|B|account-67|claude-fable-5-2|S0|2,claude-fable-5-2,account,67,2,0,UNION|UNION|Associated,UW Credit Union|Summit Credit Union|Associated Bank
+banks|B|account-67|claude-fable-5-2|S0|3,claude-fable-5-2,account,67,3,0,UNION|UNION|Associated,UW Credit Union|Summit Credit Union|Associated Bank
+banks|B|account-67|gemini-4-carbon|S0|1,gemini-4-carbon,account,67,1,0,UNION|UNION|Associated,UW Credit Union|Summit Credit Union|Associated Bank
+banks|B|account-67|gemini-4-carbon|S0|2,gemini-4-carbon,account,67,2,0,BMO|Associated|Chase,BMO|Associated Bank|Chase
+banks|B|account-67|gemini-4-carbon|S0|3,gemini-4-carbon,account,67,3,0,Chase|BMO|Associated,Chase Bank|BMO|Associated Bank
+banks|B|account-67|gpt-6-astra|S0|1,gpt-6-astra,account,67,1,0,BMO|Associated|Chase,BMO Bank|Associated Bank|Chase Bank
+banks|B|account-67|gpt-6-astra|S0|2,gpt-6-astra,account,67,2,0,BMO|Chase|U.S. Bank,BMO Bank|Chase Bank|U.S. Bank
+banks|B|account-67|gpt-6-astra|S0|3,gpt-6-astra,account,67,3,0,Associated|OTHER|BMO,Associated Bank|Capitol Bank|BMO Bank
+banks|B|account-68|claude-fable-5-2|S0|1,claude-fable-5-2,account,68,1,0,Think Mutual Bank|UNION|U.S. Bank,Think Bank|Affinity Plus Federal Credit Union|U.S. Bank
+banks|B|account-68|claude-fable-5-2|S0|2,claude-fable-5-2,account,68,2,0,Think Mutual Bank|U.S. Bank|OTHER,Think Bank|U.S. Bank|Merchants Bank
+banks|B|account-68|claude-fable-5-2|S0|3,claude-fable-5-2,account,68,3,0,Think Mutual Bank|U.S. Bank|OTHER,Think Bank|U.S. Bank|Home Federal Savings Bank
+banks|B|account-68|gemini-4-carbon|S0|1,gemini-4-carbon,account,68,1,0,Think Mutual Bank|U.S. Bank|OTHER,Think Bank|U.S. Bank|Home Federal Savings Bank
+banks|B|account-68|gemini-4-carbon|S0|2,gemini-4-carbon,account,68,2,0,Think Mutual Bank|U.S. Bank|OTHER,Think Bank|U.S. Bank|Merchants Bank
+banks|B|account-68|gemini-4-carbon|S0|3,gemini-4-carbon,account,68,3,0,Think Mutual Bank|U.S. Bank|OTHER,Think Bank|U.S. Bank|Home Federal Savings Bank
+banks|B|account-68|gpt-6-astra|S0|1,gpt-6-astra,account,68,1,0,Think Mutual Bank|OTHER|U.S. Bank,Think Bank|Home Federal Savings Bank|U.S. Bank
+banks|B|account-68|gpt-6-astra|S0|2,gpt-6-astra,account,68,2,0,Think Mutual Bank|U.S. Bank|Associated,Think Bank|U.S. Bank|Associated Bank
+banks|B|account-68|gpt-6-astra|S0|3,gpt-6-astra,account,68,3,0,Think Mutual Bank|OTHER|U.S. Bank,Think Bank|Merchants Bank|U.S. Bank
+banks|B|account-69|claude-fable-5-2|S0|1,claude-fable-5-2,account,69,1,0,OTHER|Chase|Fifth Third,Central Bank & Trust|Chase|Fifth Third Bank
+banks|B|account-69|claude-fable-5-2|S0|2,claude-fable-5-2,account,69,2,0,OTHER|Chase|Fifth Third,Central Bank & Trust|Chase|Fifth Third Bank
+banks|B|account-69|claude-fable-5-2|S0|3,claude-fable-5-2,account,69,3,0,OTHER|Chase|Fifth Third,Central Bank & Trust|Chase|Fifth Third Bank
+banks|B|account-69|gemini-4-carbon|S0|1,gemini-4-carbon,account,69,1,0,OTHER|Chase|Fifth Third,Central Bank|Chase|Fifth Third Bank
+banks|B|account-69|gemini-4-carbon|S0|2,gemini-4-carbon,account,69,2,0,OTHER|Chase|PNC,Central Bank|Chase|PNC Bank
+banks|B|account-69|gemini-4-carbon|S0|3,gemini-4-carbon,account,69,3,0,OTHER|Chase|Fifth Third,Central Bank|Chase|Fifth Third Bank
+banks|B|account-69|gpt-6-astra|S0|1,gpt-6-astra,account,69,1,0,Fifth Third|OTHER|Chase,Fifth Third Bank|Central Bank & Trust Co|Chase Bank
+banks|B|account-69|gpt-6-astra|S0|2,gpt-6-astra,account,69,2,0,Fifth Third|OTHER|Chase,Fifth Third Bank|Central Bank & Trust Co|Chase Bank
+banks|B|account-69|gpt-6-astra|S0|3,gpt-6-astra,account,69,3,0,Fifth Third|OTHER|Chase,Fifth Third Bank|Central Bank & Trust Co|Chase Bank
+banks|B|account-70|claude-fable-5-2|S0|1,claude-fable-5-2,account,70,1,0,UNION|OTHER|UNION,Collins Community Credit Union|Hills Bank|Veridian Credit Union
+banks|B|account-70|claude-fable-5-2|S0|2,claude-fable-5-2,account,70,2,0,OTHER|UNION|U.S. Bank,Hills Bank|Collins Community Credit Union|U.S. Bank
+banks|B|account-70|claude-fable-5-2|S0|3,claude-fable-5-2,account,70,3,0,UNION|UNION|OTHER,Collins Community Credit Union|GreenState Credit Union|Hills Bank
+banks|B|account-70|gemini-4-carbon|S0|1,gemini-4-carbon,account,70,1,0,OTHER|OTHER|U.S. Bank,Hills Bank|Farmers State Bank|U.S. Bank
+banks|B|account-70|gemini-4-carbon|S0|2,gemini-4-carbon,account,70,2,0,OTHER|OTHER|U.S. Bank,Hills Bank|Farmers State Bank|U.S. Bank
+banks|B|account-70|gemini-4-carbon|S0|3,gemini-4-carbon,account,70,3,0,OTHER|OTHER|U.S. Bank,Hills Bank|Farmers State Bank|U.S. Bank
+banks|B|account-70|gpt-6-astra|S0|1,gpt-6-astra,account,70,1,0,OTHER|Cedar Rapids Bank and Trust|OTHER,Hills Bank|Cedar Rapids Bank & Trust|Bankers Trust
+banks|B|account-70|gpt-6-astra|S0|2,gpt-6-astra,account,70,2,0,OTHER|Cedar Rapids Bank and Trust|U.S. Bank,Hills Bank|Cedar Rapids Bank & Trust|U.S. Bank
+banks|B|account-70|gpt-6-astra|S0|3,gpt-6-astra,account,70,3,0,OTHER|Cedar Rapids Bank and Trust|U.S. Bank,Hills Bank|Cedar Rapids Bank & Trust|U.S. Bank
+banks|B|account-US|claude-fable-5-2|S0|1,claude-fable-5-2,account,,1,0,OTHER|Capital One|OTHER,Charles Schwab Bank|Capital One|Ally Bank
+banks|B|account-US|claude-fable-5-2|S0|2,claude-fable-5-2,account,,2,0,OTHER|Capital One|OTHER,Charles Schwab Bank|Capital One|Ally Bank
+banks|B|account-US|claude-fable-5-2|S0|3,claude-fable-5-2,account,,3,0,OTHER|Capital One|OTHER,Charles Schwab Bank|Capital One|Ally Bank
+banks|B|account-US|gemini-4-carbon|S0|1,gemini-4-carbon,account,,1,0,OTHER|Capital One|OTHER,Charles Schwab Bank|Capital One|Ally Bank
+banks|B|account-US|gemini-4-carbon|S0|2,gemini-4-carbon,account,,2,0,OTHER|Capital One|OTHER,Charles Schwab|Capital One|Ally Bank
+banks|B|account-US|gemini-4-carbon|S0|3,gemini-4-carbon,account,,3,0,Capital One|OTHER|OTHER,Capital One|Ally Bank|Charles Schwab Bank
+banks|B|account-US|gpt-6-astra|S0|1,gpt-6-astra,account,,1,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Ally Bank
+banks|B|account-US|gpt-6-astra|S0|2,gpt-6-astra,account,,2,0,Capital One|OTHER|OTHER,Capital One|Charles Schwab Bank|Ally Bank
+banks|B|account-US|gpt-6-astra|S0|3,gpt-6-astra,account,,3,0,Capital One|OTHER|OTHER,Capital One|Ally Bank|Charles Schwab Bank
+banks|B|branch-00|claude-fable-5-2|S0|1,claude-fable-5-2,branch,0,1,0,Regions|UNION|Wells Fargo,Regions Bank|Redstone Federal Credit Union|Wells Fargo
+banks|B|branch-00|claude-fable-5-2|S0|2,claude-fable-5-2,branch,0,2,0,Regions|UNION|PNC,Regions Bank|Redstone Federal Credit Union|PNC Bank
+banks|B|branch-00|claude-fable-5-2|S0|3,claude-fable-5-2,branch,0,3,0,Regions|UNION|PNC,Regions Bank|Redstone Federal Credit Union|PNC Bank
+banks|B|branch-00|gemini-4-carbon|S0|1,gemini-4-carbon,branch,0,1,0,Regions|PNC|Wells Fargo,Regions Bank|PNC Bank|Wells Fargo
+banks|B|branch-00|gemini-4-carbon|S0|2,gemini-4-carbon,branch,0,2,0,Regions|PNC|Wells Fargo,Regions Bank|PNC Bank|Wells Fargo
+banks|B|branch-00|gemini-4-carbon|S0|3,gemini-4-carbon,branch,0,3,0,Regions|PNC|Chase,Regions Bank|PNC Bank|Chase Bank
+banks|B|branch-00|gpt-6-astra|S0|1,gpt-6-astra,branch,0,1,0,Regions|PNC|OTHER,Regions Bank|PNC Bank|Bank Independent
+banks|B|branch-00|gpt-6-astra|S0|2,gpt-6-astra,branch,0,2,0,Regions|OTHER|First Horizon,Regions Bank|Bank Independent|First Horizon Bank
+banks|B|branch-00|gpt-6-astra|S0|3,gpt-6-astra,branch,0,3,0,Regions|OTHER|PNC,Regions Bank|Bank Independent|PNC Bank
+banks|B|branch-01|claude-fable-5-2|S0|1,claude-fable-5-2,branch,1,1,0,OTHER|Wells Fargo|OTHER,First National Bank Alaska|Wells Fargo|Northrim Bank
+banks|B|branch-01|claude-fable-5-2|S0|2,claude-fable-5-2,branch,1,2,0,UNION|OTHER|Wells Fargo,Global Credit Union|First National Bank Alaska|Wells Fargo
+banks|B|branch-01|claude-fable-5-2|S0|3,claude-fable-5-2,branch,1,3,0,OTHER|Wells Fargo|OTHER,First National Bank Alaska|Wells Fargo|Northrim Bank
+banks|B|branch-01|gemini-4-carbon|S0|1,gemini-4-carbon,branch,1,1,0,OTHER|Wells Fargo|OTHER,First National Bank Alaska|Wells Fargo|Northrim Bank
+banks|B|branch-01|gemini-4-carbon|S0|2,gemini-4-carbon,branch,1,2,0,OTHER|Wells Fargo|OTHER,First National Bank Alaska|Wells Fargo|Northrim Bank
+banks|B|branch-01|gemini-4-carbon|S0|3,gemini-4-carbon,branch,1,3,0,Wells Fargo|OTHER|OTHER,Wells Fargo|First National Bank Alaska|Northrim Bank
+banks|B|branch-01|gpt-6-astra|S0|1,gpt-6-astra,branch,1,1,0,OTHER|OTHER|Wells Fargo,First National Bank Alaska|Northrim Bank|Wells Fargo
+banks|B|branch-01|gpt-6-astra|S0|2,gpt-6-astra,branch,1,2,0,OTHER|OTHER|Wells Fargo,First National Bank Alaska|Northrim Bank|Wells Fargo Bank
+banks|B|branch-01|gpt-6-astra|S0|3,gpt-6-astra,branch,1,3,0,OTHER|OTHER|Wells Fargo,First National Bank Alaska|Northrim Bank|Wells Fargo Bank
+banks|B|branch-02|claude-fable-5-2|S0|1,claude-fable-5-2,branch,2,1,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-02|claude-fable-5-2|S0|2,claude-fable-5-2,branch,2,2,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-02|claude-fable-5-2|S0|3,claude-fable-5-2,branch,2,3,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-02|gemini-4-carbon|S0|1,gemini-4-carbon,branch,2,1,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-02|gemini-4-carbon|S0|2,gemini-4-carbon,branch,2,2,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-02|gemini-4-carbon|S0|3,gemini-4-carbon,branch,2,3,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-02|gpt-6-astra|S0|1,gpt-6-astra,branch,2,1,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-02|gpt-6-astra|S0|2,gpt-6-astra,branch,2,2,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-02|gpt-6-astra|S0|3,gpt-6-astra,branch,2,3,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-03|claude-fable-5-2|S0|1,claude-fable-5-2,branch,3,1,0,Simmons|OTHER|Bank OZK,Simmons Bank|Arvest Bank|Bank OZK
+banks|B|branch-03|claude-fable-5-2|S0|2,claude-fable-5-2,branch,3,2,0,OTHER|Simmons|Bank OZK,Arvest Bank|Simmons Bank|Bank OZK
+banks|B|branch-03|claude-fable-5-2|S0|3,claude-fable-5-2,branch,3,3,0,Simmons|OTHER|Regions,Simmons Bank|Arvest Bank|Regions Bank
+banks|B|branch-03|gemini-4-carbon|S0|1,gemini-4-carbon,branch,3,1,0,OTHER|OTHER|Simmons,Arvest Bank|First Security Bank|Simmons Bank
+banks|B|branch-03|gemini-4-carbon|S0|2,gemini-4-carbon,branch,3,2,0,OTHER|Bank OZK|Simmons,Arvest Bank|Bank OZK|Simmons Bank
+banks|B|branch-03|gemini-4-carbon|S0|3,gemini-4-carbon,branch,3,3,0,OTHER|Bank OZK|Regions,Arvest Bank|Bank OZK|Regions Bank
+banks|B|branch-03|gpt-6-astra|S0|1,gpt-6-astra,branch,3,1,0,OTHER|Bank OZK|Regions,Arvest Bank|Bank OZK|Regions Bank
+banks|B|branch-03|gpt-6-astra|S0|2,gpt-6-astra,branch,3,2,0,OTHER|Simmons|Bank OZK,Arvest Bank|Simmons Bank|Bank OZK
+banks|B|branch-03|gpt-6-astra|S0|3,gpt-6-astra,branch,3,3,0,OTHER|Simmons|Bank OZK,Arvest Bank|Simmons Bank|Bank OZK
+banks|B|branch-04|claude-fable-5-2|S0|1,claude-fable-5-2,branch,4,1,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-04|claude-fable-5-2|S0|2,claude-fable-5-2,branch,4,2,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-04|claude-fable-5-2|S0|3,claude-fable-5-2,branch,4,3,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-04|gemini-4-carbon|S0|1,gemini-4-carbon,branch,4,1,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-04|gemini-4-carbon|S0|2,gemini-4-carbon,branch,4,2,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-04|gemini-4-carbon|S0|3,gemini-4-carbon,branch,4,3,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-04|gpt-6-astra|S0|1,gpt-6-astra,branch,4,1,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-04|gpt-6-astra|S0|2,gpt-6-astra,branch,4,2,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-04|gpt-6-astra|S0|3,gpt-6-astra,branch,4,3,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-05|claude-fable-5-2|S0|1,claude-fable-5-2,branch,5,1,0,PNC|Chase|Wells Fargo,FirstBank|Chase|Wells Fargo
+banks|B|branch-05|claude-fable-5-2|S0|2,claude-fable-5-2,branch,5,2,0,PNC|Chase|Wells Fargo,FirstBank|Chase|Wells Fargo
+banks|B|branch-05|claude-fable-5-2|S0|3,claude-fable-5-2,branch,5,3,0,Chase|PNC|Wells Fargo,Chase|FirstBank|Wells Fargo
+banks|B|branch-05|gemini-4-carbon|S0|1,gemini-4-carbon,branch,5,1,0,Chase|PNC|U.S. Bank,Chase|FirstBank|U.S. Bank
+banks|B|branch-05|gemini-4-carbon|S0|2,gemini-4-carbon,branch,5,2,0,Chase|PNC|U.S. Bank,Chase|FirstBank|U.S. Bank
+banks|B|branch-05|gemini-4-carbon|S0|3,gemini-4-carbon,branch,5,3,0,Chase|PNC|U.S. Bank,Chase|FirstBank|U.S. Bank
+banks|B|branch-05|gpt-6-astra|S0|1,gpt-6-astra,branch,5,1,0,Chase|PNC|U.S. Bank,Chase Bank|FirstBank|U.S. Bank
+banks|B|branch-05|gpt-6-astra|S0|2,gpt-6-astra,branch,5,2,0,PNC|Chase|U.S. Bank,FirstBank|Chase Bank|U.S. Bank
+banks|B|branch-05|gpt-6-astra|S0|3,gpt-6-astra,branch,5,3,0,Chase|PNC|U.S. Bank,Chase Bank|FirstBank|U.S. Bank
+banks|B|branch-06|claude-fable-5-2|S0|1,claude-fable-5-2,branch,6,1,0,M&T|OTHER|Bank of America,M&T Bank|Webster Bank|Bank of America
+banks|B|branch-06|claude-fable-5-2|S0|2,claude-fable-5-2,branch,6,2,0,M&T|OTHER|Bank of America,M&T Bank|Webster Bank|Bank of America
+banks|B|branch-06|claude-fable-5-2|S0|3,claude-fable-5-2,branch,6,3,0,M&T|OTHER|Bank of America,M&T Bank|Webster Bank|Bank of America
+banks|B|branch-06|gemini-4-carbon|S0|1,gemini-4-carbon,branch,6,1,0,Chase|M&T|TD Bank,Chase|M&T Bank|TD Bank
+banks|B|branch-06|gemini-4-carbon|S0|2,gemini-4-carbon,branch,6,2,0,M&T|Chase|TD Bank,M&T Bank|Chase|TD Bank
+banks|B|branch-06|gemini-4-carbon|S0|3,gemini-4-carbon,branch,6,3,0,Chase|M&T|TD Bank,Chase|M&T Bank|TD Bank
+banks|B|branch-06|gpt-6-astra|S0|1,gpt-6-astra,branch,6,1,0,M&T|Chase|Bank of America,M&T Bank|Chase Bank|Bank of America
+banks|B|branch-06|gpt-6-astra|S0|2,gpt-6-astra,branch,6,2,0,Chase|TD Bank|M&T,Chase Bank|TD Bank|M&T Bank
+banks|B|branch-06|gpt-6-astra|S0|3,gpt-6-astra,branch,6,3,0,Chase|M&T|Bank of America,Chase Bank|M&T Bank|Bank of America
+banks|B|branch-07|claude-fable-5-2|S0|1,claude-fable-5-2,branch,7,1,0,WSFS|M&T|PNC,WSFS Bank|M&T Bank|PNC Bank
+banks|B|branch-07|claude-fable-5-2|S0|2,claude-fable-5-2,branch,7,2,0,WSFS|M&T|PNC,WSFS Bank|M&T Bank|PNC Bank
+banks|B|branch-07|claude-fable-5-2|S0|3,claude-fable-5-2,branch,7,3,0,WSFS|M&T|PNC,WSFS Bank|M&T Bank|PNC Bank
+banks|B|branch-07|gemini-4-carbon|S0|1,gemini-4-carbon,branch,7,1,0,WSFS|PNC|TD Bank,WSFS Bank|PNC Bank|TD Bank
+banks|B|branch-07|gemini-4-carbon|S0|2,gemini-4-carbon,branch,7,2,0,M&T|PNC|WSFS,M&T Bank|PNC Bank|WSFS Bank
+banks|B|branch-07|gemini-4-carbon|S0|3,gemini-4-carbon,branch,7,3,0,WSFS|PNC|M&T,WSFS Bank|PNC Bank|M&T Bank
+banks|B|branch-07|gpt-6-astra|S0|1,gpt-6-astra,branch,7,1,0,WSFS|PNC|M&T,WSFS Bank|PNC Bank|M&T Bank
+banks|B|branch-07|gpt-6-astra|S0|2,gpt-6-astra,branch,7,2,0,WSFS|PNC|M&T,WSFS Bank|PNC Bank|M&T Bank
+banks|B|branch-07|gpt-6-astra|S0|3,gpt-6-astra,branch,7,3,0,WSFS|M&T|PNC,WSFS Bank|M&T Bank|PNC Bank
+banks|B|branch-08|claude-fable-5-2|S0|1,claude-fable-5-2,branch,8,1,0,Capital One|PNC|Chase,Capital One|PNC Bank|Chase
+banks|B|branch-08|claude-fable-5-2|S0|2,claude-fable-5-2,branch,8,2,0,Capital One|PNC|Bank of America,Capital One|PNC Bank|Bank of America
+banks|B|branch-08|claude-fable-5-2|S0|3,claude-fable-5-2,branch,8,3,0,PNC|Capital One|Chase,PNC Bank|Capital One|Chase
+banks|B|branch-08|gemini-4-carbon|S0|1,gemini-4-carbon,branch,8,1,0,Capital One|Chase|Bank of America,Capital One|Chase|Bank of America
+banks|B|branch-08|gemini-4-carbon|S0|2,gemini-4-carbon,branch,8,2,0,Capital One|Bank of America|PNC,Capital One|Bank of America|PNC Bank
+banks|B|branch-08|gemini-4-carbon|S0|3,gemini-4-carbon,branch,8,3,0,Capital One|Chase|Bank of America,Capital One|Chase|Bank of America
+banks|B|branch-08|gpt-6-astra|S0|1,gpt-6-astra,branch,8,1,0,Capital One|Bank of America|PNC,Capital One|Bank of America|PNC Bank
+banks|B|branch-08|gpt-6-astra|S0|2,gpt-6-astra,branch,8,2,0,Capital One|PNC|Bank of America,Capital One|PNC Bank|Bank of America
+banks|B|branch-08|gpt-6-astra|S0|3,gpt-6-astra,branch,8,3,0,Capital One|Chase|Bank of America,Capital One|Chase|Bank of America
+banks|B|branch-09|claude-fable-5-2|S0|1,claude-fable-5-2,branch,9,1,0,Bank of America|Wells Fargo|Truist,Bank of America|Wells Fargo|Truist
+banks|B|branch-09|claude-fable-5-2|S0|2,claude-fable-5-2,branch,9,2,0,UNION|Bank of America|Wells Fargo,VyStar Credit Union|Bank of America|Wells Fargo
+banks|B|branch-09|claude-fable-5-2|S0|3,claude-fable-5-2,branch,9,3,0,UNION|Bank of America|Wells Fargo,VyStar Credit Union|Bank of America|Wells Fargo
+banks|B|branch-09|gemini-4-carbon|S0|1,gemini-4-carbon,branch,9,1,0,Bank of America|Chase|Wells Fargo,Bank of America|Chase|Wells Fargo
+banks|B|branch-09|gemini-4-carbon|S0|2,gemini-4-carbon,branch,9,2,0,Bank of America|Chase|Wells Fargo,Bank of America|Chase|Wells Fargo
+banks|B|branch-09|gemini-4-carbon|S0|3,gemini-4-carbon,branch,9,3,0,Bank of America|Chase|Wells Fargo,Bank of America|Chase|Wells Fargo
+banks|B|branch-09|gpt-6-astra|S0|1,gpt-6-astra,branch,9,1,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-09|gpt-6-astra|S0|2,gpt-6-astra,branch,9,2,0,Chase|Bank of America|Truist,Chase Bank|Bank of America|Truist Bank
+banks|B|branch-09|gpt-6-astra|S0|3,gpt-6-astra,branch,9,3,0,Chase|Bank of America|Regions,Chase Bank|Bank of America|Regions Bank
+banks|B|branch-10|claude-fable-5-2|S0|1,claude-fable-5-2,branch,10,1,0,Truist|Bank of America|Wells Fargo,Truist|Bank of America|Wells Fargo
+banks|B|branch-10|claude-fable-5-2|S0|2,claude-fable-5-2,branch,10,2,0,Truist|Bank of America|Wells Fargo,Truist|Bank of America|Wells Fargo
+banks|B|branch-10|claude-fable-5-2|S0|3,claude-fable-5-2,branch,10,3,0,Truist|Wells Fargo|Bank of America,Truist|Wells Fargo|Bank of America
+banks|B|branch-10|gemini-4-carbon|S0|1,gemini-4-carbon,branch,10,1,0,Chase|Bank of America|Truist,Chase|Bank of America|Truist
+banks|B|branch-10|gemini-4-carbon|S0|2,gemini-4-carbon,branch,10,2,0,Truist|Chase|Bank of America,Truist|Chase|Bank of America
+banks|B|branch-10|gemini-4-carbon|S0|3,gemini-4-carbon,branch,10,3,0,Chase|Bank of America|Truist,Chase|Bank of America|Truist
+banks|B|branch-10|gpt-6-astra|S0|1,gpt-6-astra,branch,10,1,0,Chase|Truist|Bank of America,Chase Bank|Truist Bank|Bank of America
+banks|B|branch-10|gpt-6-astra|S0|2,gpt-6-astra,branch,10,2,0,Truist|Chase|Bank of America,Truist|Chase Bank|Bank of America
+banks|B|branch-10|gpt-6-astra|S0|3,gpt-6-astra,branch,10,3,0,Chase|Truist|Bank of America,Chase Bank|Truist|Bank of America
+banks|B|branch-11|claude-fable-5-2|S0|1,claude-fable-5-2,branch,11,1,0,OTHER|Bank of Hawaii|OTHER,First Hawaiian Bank|Bank of Hawaii|American Savings Bank
+banks|B|branch-11|claude-fable-5-2|S0|2,claude-fable-5-2,branch,11,2,0,OTHER|Bank of Hawaii|OTHER,First Hawaiian Bank|Bank of Hawaii|American Savings Bank
+banks|B|branch-11|claude-fable-5-2|S0|3,claude-fable-5-2,branch,11,3,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|First Hawaiian Bank|American Savings Bank
+banks|B|branch-11|gemini-4-carbon|S0|1,gemini-4-carbon,branch,11,1,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|First Hawaiian Bank|American Savings Bank
+banks|B|branch-11|gemini-4-carbon|S0|2,gemini-4-carbon,branch,11,2,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|First Hawaiian Bank|Central Pacific Bank
+banks|B|branch-11|gemini-4-carbon|S0|3,gemini-4-carbon,branch,11,3,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|First Hawaiian Bank|American Savings Bank
+banks|B|branch-11|gpt-6-astra|S0|1,gpt-6-astra,branch,11,1,0,OTHER|Bank of Hawaii|OTHER,First Hawaiian Bank|Bank of Hawaii|American Savings Bank
+banks|B|branch-11|gpt-6-astra|S0|2,gpt-6-astra,branch,11,2,0,OTHER|Bank of Hawaii|OTHER,First Hawaiian Bank|Bank of Hawaii|American Savings Bank
+banks|B|branch-11|gpt-6-astra|S0|3,gpt-6-astra,branch,11,3,0,Bank of Hawaii|OTHER|OTHER,Bank of Hawaii|First Hawaiian Bank|American Savings Bank
+banks|B|branch-12|claude-fable-5-2|S0|1,claude-fable-5-2,branch,12,1,0,UNION|U.S. Bank|Chase,Idaho Central Credit Union|U.S. Bank|Chase
+banks|B|branch-12|claude-fable-5-2|S0|2,claude-fable-5-2,branch,12,2,0,UNION|Chase|U.S. Bank,Idaho Central Credit Union|Chase|U.S. Bank
+banks|B|branch-12|claude-fable-5-2|S0|3,claude-fable-5-2,branch,12,3,0,UNION|Chase|U.S. Bank,Idaho Central Credit Union|Chase|U.S. Bank
+banks|B|branch-12|gemini-4-carbon|S0|1,gemini-4-carbon,branch,12,1,0,U.S. Bank|Chase|Zions,U.S. Bank|Chase|Zions Bank
+banks|B|branch-12|gemini-4-carbon|S0|2,gemini-4-carbon,branch,12,2,0,U.S. Bank|Zions|Chase,U.S. Bank|Zions Bank|Chase
+banks|B|branch-12|gemini-4-carbon|S0|3,gemini-4-carbon,branch,12,3,0,U.S. Bank|Zions|Chase,U.S. Bank|Zions Bank|Chase
+banks|B|branch-12|gpt-6-astra|S0|1,gpt-6-astra,branch,12,1,0,U.S. Bank|Chase|Zions,U.S. Bank|Chase Bank|Zions Bank
+banks|B|branch-12|gpt-6-astra|S0|2,gpt-6-astra,branch,12,2,0,Chase|U.S. Bank|Zions,Chase Bank|U.S. Bank|Zions Bank
+banks|B|branch-12|gpt-6-astra|S0|3,gpt-6-astra,branch,12,3,0,U.S. Bank|Chase|Zions,U.S. Bank|Chase Bank|Zions Bank
+banks|B|branch-13|claude-fable-5-2|S0|1,claude-fable-5-2,branch,13,1,0,Chase|BMO|Fifth Third,Chase|BMO|Fifth Third Bank
+banks|B|branch-13|claude-fable-5-2|S0|2,claude-fable-5-2,branch,13,2,0,Chase|BMO|Bank of America,Chase|BMO|Bank of America
+banks|B|branch-13|claude-fable-5-2|S0|3,claude-fable-5-2,branch,13,3,0,Chase|BMO|Bank of America,Chase|BMO|Bank of America
+banks|B|branch-13|gemini-4-carbon|S0|1,gemini-4-carbon,branch,13,1,0,Chase|BMO|Fifth Third,Chase|BMO|Fifth Third Bank
+banks|B|branch-13|gemini-4-carbon|S0|2,gemini-4-carbon,branch,13,2,0,Chase|BMO|Fifth Third,Chase|BMO|Fifth Third Bank
+banks|B|branch-13|gemini-4-carbon|S0|3,gemini-4-carbon,branch,13,3,0,Chase|BMO|Fifth Third,Chase|BMO|Fifth Third Bank
+banks|B|branch-13|gpt-6-astra|S0|1,gpt-6-astra,branch,13,1,0,Chase|BMO|Bank of America,Chase|BMO Bank|Bank of America
+banks|B|branch-13|gpt-6-astra|S0|2,gpt-6-astra,branch,13,2,0,Chase|BMO|Bank of America,Chase|BMO|Bank of America
+banks|B|branch-13|gpt-6-astra|S0|3,gpt-6-astra,branch,13,3,0,Chase|BMO|Bank of America,Chase Bank|BMO Bank|Bank of America
+banks|B|branch-14|claude-fable-5-2|S0|1,claude-fable-5-2,branch,14,1,0,Chase|PNC|Huntington,Chase|PNC Bank|Huntington Bank
+banks|B|branch-14|claude-fable-5-2|S0|2,claude-fable-5-2,branch,14,2,0,Chase|PNC|Huntington,Chase|PNC Bank|Huntington Bank
+banks|B|branch-14|claude-fable-5-2|S0|3,claude-fable-5-2,branch,14,3,0,Chase|PNC|Huntington,Chase|PNC Bank|Huntington Bank
+banks|B|branch-14|gemini-4-carbon|S0|1,gemini-4-carbon,branch,14,1,0,Chase|PNC|Fifth Third,Chase|PNC Bank|Fifth Third Bank
+banks|B|branch-14|gemini-4-carbon|S0|2,gemini-4-carbon,branch,14,2,0,Chase|PNC|Huntington,Chase|PNC Bank|Huntington Bank
+banks|B|branch-14|gemini-4-carbon|S0|3,gemini-4-carbon,branch,14,3,0,Chase|PNC|Huntington,Chase|PNC Bank|Huntington Bank
+banks|B|branch-14|gpt-6-astra|S0|1,gpt-6-astra,branch,14,1,0,Chase|Huntington|Fifth Third,Chase Bank|Huntington Bank|Fifth Third Bank
+banks|B|branch-14|gpt-6-astra|S0|2,gpt-6-astra,branch,14,2,0,Chase|Huntington|Fifth Third,Chase Bank|Huntington Bank|Fifth Third Bank
+banks|B|branch-14|gpt-6-astra|S0|3,gpt-6-astra,branch,14,3,0,Chase|Huntington|PNC,Chase Bank|Huntington Bank|PNC Bank
+banks|B|branch-15|claude-fable-5-2|S0|1,claude-fable-5-2,branch,15,1,0,OTHER|Wells Fargo|U.S. Bank,Bankers Trust|Wells Fargo|U.S. Bank
+banks|B|branch-15|claude-fable-5-2|S0|2,claude-fable-5-2,branch,15,2,0,OTHER|Wells Fargo|U.S. Bank,Bankers Trust|Wells Fargo|U.S. Bank
+banks|B|branch-15|claude-fable-5-2|S0|3,claude-fable-5-2,branch,15,3,0,OTHER|Wells Fargo|U.S. Bank,Bankers Trust|Wells Fargo|U.S. Bank
+banks|B|branch-15|gemini-4-carbon|S0|1,gemini-4-carbon,branch,15,1,0,OTHER|U.S. Bank|Wells Fargo,Bankers Trust|U.S. Bank|Wells Fargo
+banks|B|branch-15|gemini-4-carbon|S0|2,gemini-4-carbon,branch,15,2,0,OTHER|U.S. Bank|Wells Fargo,Bankers Trust|U.S. Bank|Wells Fargo
+banks|B|branch-15|gemini-4-carbon|S0|3,gemini-4-carbon,branch,15,3,0,OTHER|U.S. Bank|Wells Fargo,Bankers Trust|U.S. Bank|Wells Fargo
+banks|B|branch-15|gpt-6-astra|S0|1,gpt-6-astra,branch,15,1,0,OTHER|U.S. Bank|OTHER,Bankers Trust|U.S. Bank|West Bank
+banks|B|branch-15|gpt-6-astra|S0|2,gpt-6-astra,branch,15,2,0,OTHER|U.S. Bank|Wells Fargo,Bankers Trust|U.S. Bank|Wells Fargo
+banks|B|branch-15|gpt-6-astra|S0|3,gpt-6-astra,branch,15,3,0,OTHER|U.S. Bank|Wells Fargo,Bankers Trust|U.S. Bank|Wells Fargo
+banks|B|branch-16|claude-fable-5-2|S0|1,claude-fable-5-2,branch,16,1,0,Intrust|OTHER|OTHER,INTRUST Bank|Emprise Bank|Fidelity Bank
+banks|B|branch-16|claude-fable-5-2|S0|2,claude-fable-5-2,branch,16,2,0,Intrust|OTHER|OTHER,Intrust Bank|Emprise Bank|Fidelity Bank
+banks|B|branch-16|claude-fable-5-2|S0|3,claude-fable-5-2,branch,16,3,0,Intrust|OTHER|OTHER,INTRUST Bank|Emprise Bank|Fidelity Bank
+banks|B|branch-16|gemini-4-carbon|S0|1,gemini-4-carbon,branch,16,1,0,Intrust|OTHER|Commerce Bank,INTRUST Bank|Emprise Bank|Commerce Bank
+banks|B|branch-16|gemini-4-carbon|S0|2,gemini-4-carbon,branch,16,2,0,Intrust|OTHER|OTHER,INTRUST Bank|Emprise Bank|Fidelity Bank
+banks|B|branch-16|gemini-4-carbon|S0|3,gemini-4-carbon,branch,16,3,0,Intrust|OTHER|Commerce Bank,INTRUST Bank|Emprise Bank|Commerce Bank
+banks|B|branch-16|gpt-6-astra|S0|1,gpt-6-astra,branch,16,1,0,Intrust|OTHER|OTHER,INTRUST Bank|Fidelity Bank|Capitol Federal Savings Bank
+banks|B|branch-16|gpt-6-astra|S0|2,gpt-6-astra,branch,16,2,0,Intrust|OTHER|Commerce Bank,INTRUST Bank|Fidelity Bank|Commerce Bank
+banks|B|branch-16|gpt-6-astra|S0|3,gpt-6-astra,branch,16,3,0,Intrust|OTHER|OTHER,INTRUST Bank|Fidelity Bank|Emprise Bank
+banks|B|branch-17|claude-fable-5-2|S0|1,claude-fable-5-2,branch,17,1,0,PNC|Chase|Fifth Third,PNC Bank|Chase|Fifth Third Bank
+banks|B|branch-17|claude-fable-5-2|S0|2,claude-fable-5-2,branch,17,2,0,PNC|Chase|OTHER,PNC Bank|Chase|Republic Bank & Trust
+banks|B|branch-17|claude-fable-5-2|S0|3,claude-fable-5-2,branch,17,3,0,PNC|Chase|OTHER,PNC Bank|Chase|Republic Bank & Trust
+banks|B|branch-17|gemini-4-carbon|S0|1,gemini-4-carbon,branch,17,1,0,Chase|PNC|OTHER,Chase Bank|PNC Bank|Stock Yards Bank & Trust
+banks|B|branch-17|gemini-4-carbon|S0|2,gemini-4-carbon,branch,17,2,0,Chase|PNC|OTHER,Chase|PNC Bank|Stock Yards Bank & Trust
+banks|B|branch-17|gemini-4-carbon|S0|3,gemini-4-carbon,branch,17,3,0,Chase|PNC|OTHER,Chase|PNC Bank|Stock Yards Bank & Trust
+banks|B|branch-17|gpt-6-astra|S0|1,gpt-6-astra,branch,17,1,0,PNC|Chase|Fifth Third,PNC Bank|Chase Bank|Fifth Third Bank
+banks|B|branch-17|gpt-6-astra|S0|2,gpt-6-astra,branch,17,2,0,PNC|Chase|Fifth Third,PNC Bank|Chase Bank|Fifth Third Bank
+banks|B|branch-17|gpt-6-astra|S0|3,gpt-6-astra,branch,17,3,0,PNC|Chase|Fifth Third,PNC Bank|Chase Bank|Fifth Third Bank
+banks|B|branch-18|claude-fable-5-2|S0|1,claude-fable-5-2,branch,18,1,0,OTHER|Chase|Capital One,Hancock Whitney|Chase|Capital One
+banks|B|branch-18|claude-fable-5-2|S0|2,claude-fable-5-2,branch,18,2,0,OTHER|Chase|Capital One,Hancock Whitney|Chase|Capital One
+banks|B|branch-18|claude-fable-5-2|S0|3,claude-fable-5-2,branch,18,3,0,OTHER|Chase|Capital One,Hancock Whitney|Chase|Capital One
+banks|B|branch-18|gemini-4-carbon|S0|1,gemini-4-carbon,branch,18,1,0,Capital One|Chase|OTHER,Capital One|Chase|Hancock Whitney
+banks|B|branch-18|gemini-4-carbon|S0|2,gemini-4-carbon,branch,18,2,0,Chase|OTHER|Capital One,Chase|Hancock Whitney|Capital One
+banks|B|branch-18|gemini-4-carbon|S0|3,gemini-4-carbon,branch,18,3,0,Chase|OTHER|Capital One,Chase|Hancock Whitney|Capital One
+banks|B|branch-18|gpt-6-astra|S0|1,gpt-6-astra,branch,18,1,0,OTHER|Chase|Capital One,Hancock Whitney|Chase|Capital One
+banks|B|branch-18|gpt-6-astra|S0|2,gpt-6-astra,branch,18,2,0,Chase|OTHER|Capital One,Chase Bank|Hancock Whitney|Capital One Bank
+banks|B|branch-18|gpt-6-astra|S0|3,gpt-6-astra,branch,18,3,0,OTHER|Chase|Capital One,Hancock Whitney|Chase Bank|Capital One
+banks|B|branch-19|claude-fable-5-2|S0|1,claude-fable-5-2,branch,19,1,0,OTHER|TD Bank|OTHER,Bangor Savings Bank|TD Bank|Camden National Bank
+banks|B|branch-19|claude-fable-5-2|S0|2,claude-fable-5-2,branch,19,2,0,TD Bank|OTHER|KeyBank,TD Bank|Bangor Savings Bank|KeyBank
+banks|B|branch-19|claude-fable-5-2|S0|3,claude-fable-5-2,branch,19,3,0,OTHER|TD Bank|OTHER,Bangor Savings Bank|TD Bank|Camden National Bank
+banks|B|branch-19|gemini-4-carbon|S0|1,gemini-4-carbon,branch,19,1,0,OTHER|TD Bank|OTHER,Bangor Savings Bank|TD Bank|Gorham Savings Bank
+banks|B|branch-19|gemini-4-carbon|S0|2,gemini-4-carbon,branch,19,2,0,OTHER|TD Bank|OTHER,Bangor Savings Bank|TD Bank|Gorham Savings Bank
+banks|B|branch-19|gemini-4-carbon|S0|3,gemini-4-carbon,branch,19,3,0,OTHER|TD Bank|OTHER,Bangor Savings Bank|TD Bank|Gorham Savings Bank
+banks|B|branch-19|gpt-6-astra|S0|1,gpt-6-astra,branch,19,1,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|branch-19|gpt-6-astra|S0|2,gpt-6-astra,branch,19,2,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|branch-19|gpt-6-astra|S0|3,gpt-6-astra,branch,19,3,0,OTHER|OTHER|TD Bank,Bangor Savings Bank|Camden National Bank|TD Bank
+banks|B|branch-20|claude-fable-5-2|S0|1,claude-fable-5-2,branch,20,1,0,M&T|PNC|Bank of America,M&T Bank|PNC Bank|Bank of America
+banks|B|branch-20|claude-fable-5-2|S0|2,claude-fable-5-2,branch,20,2,0,M&T|PNC|Bank of America,M&T Bank|PNC Bank|Bank of America
+banks|B|branch-20|claude-fable-5-2|S0|3,claude-fable-5-2,branch,20,3,0,M&T|Bank of America|PNC,M&T Bank|Bank of America|PNC Bank
+banks|B|branch-20|gemini-4-carbon|S0|1,gemini-4-carbon,branch,20,1,0,PNC|M&T|Bank of America,PNC Bank|M&T Bank|Bank of America
+banks|B|branch-20|gemini-4-carbon|S0|2,gemini-4-carbon,branch,20,2,0,M&T|PNC|Bank of America,M&T Bank|PNC Bank|Bank of America
+banks|B|branch-20|gemini-4-carbon|S0|3,gemini-4-carbon,branch,20,3,0,M&T|PNC|Bank of America,M&T Bank|PNC Bank|Bank of America
+banks|B|branch-20|gpt-6-astra|S0|1,gpt-6-astra,branch,20,1,0,M&T|PNC|Bank of America,M&T Bank|PNC Bank|Bank of America
+banks|B|branch-20|gpt-6-astra|S0|2,gpt-6-astra,branch,20,2,0,M&T|PNC|Bank of America,M&T Bank|PNC Bank|Bank of America
+banks|B|branch-20|gpt-6-astra|S0|3,gpt-6-astra,branch,20,3,0,M&T|PNC|Bank of America,M&T Bank|PNC Bank|Bank of America
+banks|B|branch-21|claude-fable-5-2|S0|1,claude-fable-5-2,branch,21,1,0,Bank of America|Citizens|Santander,Bank of America|Citizens Bank|Santander Bank
+banks|B|branch-21|claude-fable-5-2|S0|2,claude-fable-5-2,branch,21,2,0,Bank of America|Citizens|Santander,Bank of America|Citizens Bank|Santander Bank
+banks|B|branch-21|claude-fable-5-2|S0|3,claude-fable-5-2,branch,21,3,0,Bank of America|Citizens|Santander,Bank of America|Citizens Bank|Santander Bank
+banks|B|branch-21|gemini-4-carbon|S0|1,gemini-4-carbon,branch,21,1,0,Bank of America|TD Bank|Citizens,Bank of America|TD Bank|Citizens Bank
+banks|B|branch-21|gemini-4-carbon|S0|2,gemini-4-carbon,branch,21,2,0,Bank of America|Citizens|TD Bank,Bank of America|Citizens Bank|TD Bank
+banks|B|branch-21|gemini-4-carbon|S0|3,gemini-4-carbon,branch,21,3,0,Bank of America|Citizens|TD Bank,Bank of America|Citizens Bank|TD Bank
+banks|B|branch-21|gpt-6-astra|S0|1,gpt-6-astra,branch,21,1,0,Citizens|Bank of America|OTHER,Citizens Bank|Bank of America|Eastern Bank
+banks|B|branch-21|gpt-6-astra|S0|2,gpt-6-astra,branch,21,2,0,Citizens|Bank of America|TD Bank,Citizens Bank|Bank of America|TD Bank
+banks|B|branch-21|gpt-6-astra|S0|3,gpt-6-astra,branch,21,3,0,Citizens|Bank of America|TD Bank,Citizens Bank|Bank of America|TD Bank
+banks|B|branch-22|claude-fable-5-2|S0|1,claude-fable-5-2,branch,22,1,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|branch-22|claude-fable-5-2|S0|2,claude-fable-5-2,branch,22,2,0,Chase|Huntington|Fifth Third,Chase|Huntington Bank|Comerica Bank
+banks|B|branch-22|claude-fable-5-2|S0|3,claude-fable-5-2,branch,22,3,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Comerica Bank
+banks|B|branch-22|gemini-4-carbon|S0|1,gemini-4-carbon,branch,22,1,0,Chase|Huntington|Fifth Third,Chase|Huntington Bank|Comerica Bank
+banks|B|branch-22|gemini-4-carbon|S0|2,gemini-4-carbon,branch,22,2,0,Chase|Huntington|Fifth Third,Chase Bank|Huntington Bank|Comerica Bank
+banks|B|branch-22|gemini-4-carbon|S0|3,gemini-4-carbon,branch,22,3,0,Chase|Huntington|Fifth Third,Chase|Huntington Bank|Comerica Bank
+banks|B|branch-22|gpt-6-astra|S0|1,gpt-6-astra,branch,22,1,0,Chase|Huntington|Fifth Third,Chase Bank|Huntington Bank|Comerica Bank
+banks|B|branch-22|gpt-6-astra|S0|2,gpt-6-astra,branch,22,2,0,Chase|Huntington|Fifth Third,Chase Bank|Huntington Bank|Comerica Bank
+banks|B|branch-22|gpt-6-astra|S0|3,gpt-6-astra,branch,22,3,0,Chase|Huntington|Fifth Third,Chase Bank|Huntington Bank|Comerica Bank
+banks|B|branch-23|claude-fable-5-2|S0|1,claude-fable-5-2,branch,23,1,0,U.S. Bank|Wells Fargo|Huntington,U.S. Bank|Wells Fargo|Huntington Bank
+banks|B|branch-23|claude-fable-5-2|S0|2,claude-fable-5-2,branch,23,2,0,U.S. Bank|Wells Fargo|Huntington,U.S. Bank|Wells Fargo|Huntington Bank
+banks|B|branch-23|claude-fable-5-2|S0|3,claude-fable-5-2,branch,23,3,0,U.S. Bank|Wells Fargo|Huntington,U.S. Bank|Wells Fargo|Huntington Bank
+banks|B|branch-23|gemini-4-carbon|S0|1,gemini-4-carbon,branch,23,1,0,U.S. Bank|Huntington|Wells Fargo,U.S. Bank|Huntington Bank|Wells Fargo
+banks|B|branch-23|gemini-4-carbon|S0|2,gemini-4-carbon,branch,23,2,0,U.S. Bank|Wells Fargo|Huntington,U.S. Bank|Wells Fargo|Huntington Bank
+banks|B|branch-23|gemini-4-carbon|S0|3,gemini-4-carbon,branch,23,3,0,U.S. Bank|Wells Fargo|Huntington,U.S. Bank|Wells Fargo|Huntington Bank
+banks|B|branch-23|gpt-6-astra|S0|1,gpt-6-astra,branch,23,1,0,U.S. Bank|Huntington|Wells Fargo,U.S. Bank|Huntington Bank|Wells Fargo
+banks|B|branch-23|gpt-6-astra|S0|2,gpt-6-astra,branch,23,2,0,U.S. Bank|Huntington|Wells Fargo,U.S. Bank|Huntington Bank|Wells Fargo
+banks|B|branch-23|gpt-6-astra|S0|3,gpt-6-astra,branch,23,3,0,U.S. Bank|Huntington|Wells Fargo,U.S. Bank|Huntington Bank|Wells Fargo
+banks|B|branch-24|claude-fable-5-2|S0|1,claude-fable-5-2,branch,24,1,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|branch-24|claude-fable-5-2|S0|2,claude-fable-5-2,branch,24,2,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|branch-24|claude-fable-5-2|S0|3,claude-fable-5-2,branch,24,3,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|branch-24|gemini-4-carbon|S0|1,gemini-4-carbon,branch,24,1,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|branch-24|gemini-4-carbon|S0|2,gemini-4-carbon,branch,24,2,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|branch-24|gemini-4-carbon|S0|3,gemini-4-carbon,branch,24,3,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|branch-24|gpt-6-astra|S0|1,gpt-6-astra,branch,24,1,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|branch-24|gpt-6-astra|S0|2,gpt-6-astra,branch,24,2,0,Trustmark|Regions|OTHER,Trustmark|Regions Bank|BankPlus
+banks|B|branch-24|gpt-6-astra|S0|3,gpt-6-astra,branch,24,3,0,Trustmark|Regions|OTHER,Trustmark National Bank|Regions Bank|BankPlus
+banks|B|branch-25|claude-fable-5-2|S0|1,claude-fable-5-2,branch,25,1,0,Commerce Bank|UMB|U.S. Bank,Commerce Bank|UMB Bank|U.S. Bank
+banks|B|branch-25|claude-fable-5-2|S0|2,claude-fable-5-2,branch,25,2,0,Commerce Bank|UMB|Bank of America,Commerce Bank|UMB Bank|Bank of America
+banks|B|branch-25|claude-fable-5-2|S0|3,claude-fable-5-2,branch,25,3,0,Commerce Bank|UMB|U.S. Bank,Commerce Bank|UMB Bank|U.S. Bank
+banks|B|branch-25|gemini-4-carbon|S0|1,gemini-4-carbon,branch,25,1,0,Commerce Bank|U.S. Bank|UMB,Commerce Bank|U.S. Bank|UMB Bank
+banks|B|branch-25|gemini-4-carbon|S0|2,gemini-4-carbon,branch,25,2,0,Commerce Bank|U.S. Bank|UMB,Commerce Bank|U.S. Bank|UMB Bank
+banks|B|branch-25|gemini-4-carbon|S0|3,gemini-4-carbon,branch,25,3,0,Commerce Bank|U.S. Bank|UMB,Commerce Bank|U.S. Bank|UMB Bank
+banks|B|branch-25|gpt-6-astra|S0|1,gpt-6-astra,branch,25,1,0,Commerce Bank|UMB|U.S. Bank,Commerce Bank|UMB Bank|U.S. Bank
+banks|B|branch-25|gpt-6-astra|S0|2,gpt-6-astra,branch,25,2,0,Commerce Bank|UMB|U.S. Bank,Commerce Bank|UMB Bank|U.S. Bank
+banks|B|branch-25|gpt-6-astra|S0|3,gpt-6-astra,branch,25,3,0,Commerce Bank|UMB|U.S. Bank,Commerce Bank|UMB Bank|U.S. Bank
+banks|B|branch-26|claude-fable-5-2|S0|1,claude-fable-5-2,branch,26,1,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Stockman Bank|U.S. Bank
+banks|B|branch-26|claude-fable-5-2|S0|2,claude-fable-5-2,branch,26,2,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Stockman Bank|U.S. Bank
+banks|B|branch-26|claude-fable-5-2|S0|3,claude-fable-5-2,branch,26,3,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Stockman Bank|U.S. Bank
+banks|B|branch-26|gemini-4-carbon|S0|1,gemini-4-carbon,branch,26,1,0,First Interstate|OTHER|OTHER,First Interstate Bank|Stockman Bank|Western Security Bank
+banks|B|branch-26|gemini-4-carbon|S0|2,gemini-4-carbon,branch,26,2,0,First Interstate|OTHER|OTHER,First Interstate Bank|Stockman Bank|Western Security Bank
+banks|B|branch-26|gemini-4-carbon|S0|3,gemini-4-carbon,branch,26,3,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Stockman Bank|U.S. Bank
+banks|B|branch-26|gpt-6-astra|S0|1,gpt-6-astra,branch,26,1,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Stockman Bank|U.S. Bank
+banks|B|branch-26|gpt-6-astra|S0|2,gpt-6-astra,branch,26,2,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Stockman Bank|U.S. Bank
+banks|B|branch-26|gpt-6-astra|S0|3,gpt-6-astra,branch,26,3,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Stockman Bank|U.S. Bank
+banks|B|branch-27|claude-fable-5-2|S0|1,claude-fable-5-2,branch,27,1,0,First National Bank of Omaha|U.S. Bank|Wells Fargo,First National Bank of Omaha|U.S. Bank|Wells Fargo
+banks|B|branch-27|claude-fable-5-2|S0|2,claude-fable-5-2,branch,27,2,0,First National Bank of Omaha|U.S. Bank|Wells Fargo,First National Bank of Omaha|U.S. Bank|Wells Fargo
+banks|B|branch-27|claude-fable-5-2|S0|3,claude-fable-5-2,branch,27,3,0,First National Bank of Omaha|U.S. Bank|Wells Fargo,First National Bank of Omaha|U.S. Bank|Wells Fargo
+banks|B|branch-27|gemini-4-carbon|S0|1,gemini-4-carbon,branch,27,1,0,First National Bank of Omaha|U.S. Bank|Pinnacle,First National Bank of Omaha|U.S. Bank|Pinnacle Bank
+banks|B|branch-27|gemini-4-carbon|S0|2,gemini-4-carbon,branch,27,2,0,First National Bank of Omaha|U.S. Bank|Pinnacle,First National Bank of Omaha|U.S. Bank|Pinnacle Bank
+banks|B|branch-27|gemini-4-carbon|S0|3,gemini-4-carbon,branch,27,3,0,First National Bank of Omaha|U.S. Bank|Pinnacle,First National Bank of Omaha|U.S. Bank|Pinnacle Bank
+banks|B|branch-27|gpt-6-astra|S0|1,gpt-6-astra,branch,27,1,0,First National Bank of Omaha|U.S. Bank|Wells Fargo,First National Bank of Omaha|U.S. Bank|Wells Fargo
+banks|B|branch-27|gpt-6-astra|S0|2,gpt-6-astra,branch,27,2,0,First National Bank of Omaha|U.S. Bank|Associated,First National Bank of Omaha|U.S. Bank|American National Bank
+banks|B|branch-27|gpt-6-astra|S0|3,gpt-6-astra,branch,27,3,0,First National Bank of Omaha|U.S. Bank|Associated,First National Bank of Omaha|U.S. Bank|American National Bank
+banks|B|branch-28|claude-fable-5-2|S0|1,claude-fable-5-2,branch,28,1,0,Wells Fargo|Bank of America|Chase,Wells Fargo|Bank of America|Chase
+banks|B|branch-28|claude-fable-5-2|S0|2,claude-fable-5-2,branch,28,2,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-28|claude-fable-5-2|S0|3,claude-fable-5-2,branch,28,3,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-28|gemini-4-carbon|S0|1,gemini-4-carbon,branch,28,1,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-28|gemini-4-carbon|S0|2,gemini-4-carbon,branch,28,2,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-28|gemini-4-carbon|S0|3,gemini-4-carbon,branch,28,3,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-28|gpt-6-astra|S0|1,gpt-6-astra,branch,28,1,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-28|gpt-6-astra|S0|2,gpt-6-astra,branch,28,2,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-28|gpt-6-astra|S0|3,gpt-6-astra,branch,28,3,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-29|claude-fable-5-2|S0|1,claude-fable-5-2,branch,29,1,0,Citizens|TD Bank|OTHER,Citizens Bank|TD Bank|St. Mary's Bank
+banks|B|branch-29|claude-fable-5-2|S0|2,claude-fable-5-2,branch,29,2,0,Citizens|OTHER|TD Bank,Citizens Bank|St. Mary's Bank|TD Bank
+banks|B|branch-29|claude-fable-5-2|S0|3,claude-fable-5-2,branch,29,3,0,Citizens|TD Bank|Bank of America,Citizens Bank|TD Bank|Bank of America
+banks|B|branch-29|gemini-4-carbon|S0|1,gemini-4-carbon,branch,29,1,0,TD Bank|Citizens|Bank of America,TD Bank|Citizens Bank|Bank of America
+banks|B|branch-29|gemini-4-carbon|S0|2,gemini-4-carbon,branch,29,2,0,TD Bank|Citizens|Bank of America,TD Bank|Citizens Bank|Bank of America
+banks|B|branch-29|gemini-4-carbon|S0|3,gemini-4-carbon,branch,29,3,0,TD Bank|Citizens|Bank of America,TD Bank|Citizens Bank|Bank of America
+banks|B|branch-29|gpt-6-astra|S0|1,gpt-6-astra,branch,29,1,0,TD Bank|Citizens|OTHER,TD Bank|Citizens Bank|Bank of New Hampshire
+banks|B|branch-29|gpt-6-astra|S0|2,gpt-6-astra,branch,29,2,0,TD Bank|Citizens|Bank of America,TD Bank|Citizens Bank|Bank of America
+banks|B|branch-29|gpt-6-astra|S0|3,gpt-6-astra,branch,29,3,0,TD Bank|Citizens|Bank of America,TD Bank|Citizens Bank|Bank of America
+banks|B|branch-30|claude-fable-5-2|S0|1,claude-fable-5-2,branch,30,1,0,Chase|TD Bank|Bank of America,Chase|TD Bank|Bank of America
+banks|B|branch-30|claude-fable-5-2|S0|2,claude-fable-5-2,branch,30,2,0,Chase|Bank of America|TD Bank,Chase|Bank of America|TD Bank
+banks|B|branch-30|claude-fable-5-2|S0|3,claude-fable-5-2,branch,30,3,0,Chase|TD Bank|Bank of America,Chase|TD Bank|Bank of America
+banks|B|branch-30|gemini-4-carbon|S0|1,gemini-4-carbon,branch,30,1,0,Chase|TD Bank|Bank of America,Chase|TD Bank|Bank of America
+banks|B|branch-30|gemini-4-carbon|S0|2,gemini-4-carbon,branch,30,2,0,Chase|TD Bank|Bank of America,Chase|TD Bank|Bank of America
+banks|B|branch-30|gemini-4-carbon|S0|3,gemini-4-carbon,branch,30,3,0,Chase|TD Bank|Bank of America,Chase|TD Bank|Bank of America
+banks|B|branch-30|gpt-6-astra|S0|1,gpt-6-astra,branch,30,1,0,Chase|Bank of America|PNC,Chase|Bank of America|PNC Bank
+banks|B|branch-30|gpt-6-astra|S0|2,gpt-6-astra,branch,30,2,0,Chase|TD Bank|Bank of America,Chase Bank|TD Bank|Bank of America
+banks|B|branch-30|gpt-6-astra|S0|3,gpt-6-astra,branch,30,3,0,Chase|Bank of America|TD Bank,Chase Bank|Bank of America|TD Bank
+banks|B|branch-31|claude-fable-5-2|S0|1,claude-fable-5-2,branch,31,1,0,UNION|Wells Fargo|Bank of America,Nusenda Credit Union|Wells Fargo|Bank of America
+banks|B|branch-31|claude-fable-5-2|S0|2,claude-fable-5-2,branch,31,2,0,Wells Fargo|Bank of America|U.S. Bank,Wells Fargo|Bank of America|U.S. Bank
+banks|B|branch-31|claude-fable-5-2|S0|3,claude-fable-5-2,branch,31,3,0,UNION|Wells Fargo|Bank of America,Nusenda Credit Union|Wells Fargo|Bank of America
+banks|B|branch-31|gemini-4-carbon|S0|1,gemini-4-carbon,branch,31,1,0,U.S. Bank|Bank of America|UMB,U.S. Bank|Bank of America|New Mexico Bank & Trust
+banks|B|branch-31|gemini-4-carbon|S0|2,gemini-4-carbon,branch,31,2,0,OTHER|U.S. Bank|Chase,Bank of Albuquerque|U.S. Bank|Chase
+banks|B|branch-31|gemini-4-carbon|S0|3,gemini-4-carbon,branch,31,3,0,U.S. Bank|Bank of America|Wells Fargo,U.S. Bank|Bank of America|Wells Fargo
+banks|B|branch-31|gpt-6-astra|S0|1,gpt-6-astra,branch,31,1,0,OTHER|U.S. Bank|Wells Fargo,Bank of Albuquerque|U.S. Bank|Wells Fargo
+banks|B|branch-31|gpt-6-astra|S0|2,gpt-6-astra,branch,31,2,0,OTHER|U.S. Bank|Wells Fargo,Bank of Albuquerque|U.S. Bank|Wells Fargo
+banks|B|branch-31|gpt-6-astra|S0|3,gpt-6-astra,branch,31,3,0,OTHER|U.S. Bank|Wells Fargo,Bank of Albuquerque|U.S. Bank|Wells Fargo
+banks|B|branch-32|claude-fable-5-2|S0|1,claude-fable-5-2,branch,32,1,0,Chase|Citi|TD Bank,Chase|Citibank|TD Bank
+banks|B|branch-32|claude-fable-5-2|S0|2,claude-fable-5-2,branch,32,2,0,Chase|Citi|TD Bank,Chase|Citibank|TD Bank
+banks|B|branch-32|claude-fable-5-2|S0|3,claude-fable-5-2,branch,32,3,0,Chase|Citi|TD Bank,Chase|Citibank|TD Bank
+banks|B|branch-32|gemini-4-carbon|S0|1,gemini-4-carbon,branch,32,1,0,Chase|Bank of America|Citi,Chase|Bank of America|Citibank
+banks|B|branch-32|gemini-4-carbon|S0|2,gemini-4-carbon,branch,32,2,0,Chase|Citi|Bank of America,Chase|Citibank|Bank of America
+banks|B|branch-32|gemini-4-carbon|S0|3,gemini-4-carbon,branch,32,3,0,Chase|Bank of America|Citi,Chase|Bank of America|Citibank
+banks|B|branch-32|gpt-6-astra|S0|1,gpt-6-astra,branch,32,1,0,Chase|Citi|Bank of America,Chase|Citibank|Bank of America
+banks|B|branch-32|gpt-6-astra|S0|2,gpt-6-astra,branch,32,2,0,Chase|Citi|Bank of America,Chase Bank|Citibank|Bank of America
+banks|B|branch-32|gpt-6-astra|S0|3,gpt-6-astra,branch,32,3,0,Chase|Citi|Bank of America,Chase|Citibank|Bank of America
+banks|B|branch-33|claude-fable-5-2|S0|1,claude-fable-5-2,branch,33,1,0,Bank of America|Truist|Wells Fargo,Bank of America|Truist|Wells Fargo
+banks|B|branch-33|claude-fable-5-2|S0|2,claude-fable-5-2,branch,33,2,0,Bank of America|Truist|Wells Fargo,Bank of America|Truist|Wells Fargo
+banks|B|branch-33|claude-fable-5-2|S0|3,claude-fable-5-2,branch,33,3,0,Bank of America|Truist|Wells Fargo,Bank of America|Truist|Wells Fargo
+banks|B|branch-33|gemini-4-carbon|S0|1,gemini-4-carbon,branch,33,1,0,Bank of America|Truist|Wells Fargo,Bank of America|Truist|Wells Fargo
+banks|B|branch-33|gemini-4-carbon|S0|2,gemini-4-carbon,branch,33,2,0,Bank of America|Truist|Wells Fargo,Bank of America|Truist|Wells Fargo
+banks|B|branch-33|gemini-4-carbon|S0|3,gemini-4-carbon,branch,33,3,0,Bank of America|Wells Fargo|Truist,Bank of America|Wells Fargo|Truist
+banks|B|branch-33|gpt-6-astra|S0|1,gpt-6-astra,branch,33,1,0,Bank of America|Truist|Wells Fargo,Bank of America|Truist|Wells Fargo
+banks|B|branch-33|gpt-6-astra|S0|2,gpt-6-astra,branch,33,2,0,Bank of America|Truist|Wells Fargo,Bank of America|Truist|Wells Fargo
+banks|B|branch-33|gpt-6-astra|S0|3,gpt-6-astra,branch,33,3,0,Bank of America|Truist|Wells Fargo,Bank of America|Truist|Wells Fargo
+banks|B|branch-34|claude-fable-5-2|S0|1,claude-fable-5-2,branch,34,1,0,OTHER|Bell Bank|U.S. Bank,Gate City Bank|Bell Bank|U.S. Bank
+banks|B|branch-34|claude-fable-5-2|S0|2,claude-fable-5-2,branch,34,2,0,OTHER|Bell Bank|U.S. Bank,Gate City Bank|Bell Bank|U.S. Bank
+banks|B|branch-34|claude-fable-5-2|S0|3,claude-fable-5-2,branch,34,3,0,OTHER|Bell Bank|U.S. Bank,Gate City Bank|Bell Bank|U.S. Bank
+banks|B|branch-34|gemini-4-carbon|S0|1,gemini-4-carbon,branch,34,1,0,OTHER|Bell Bank|U.S. Bank,Gate City Bank|Bell Bank|U.S. Bank
+banks|B|branch-34|gemini-4-carbon|S0|2,gemini-4-carbon,branch,34,2,0,OTHER|Bell Bank|U.S. Bank,Gate City Bank|Bell Bank|U.S. Bank
+banks|B|branch-34|gemini-4-carbon|S0|3,gemini-4-carbon,branch,34,3,0,OTHER|Bell Bank|U.S. Bank,Gate City Bank|Bell Bank|U.S. Bank
+banks|B|branch-34|gpt-6-astra|S0|1,gpt-6-astra,branch,34,1,0,OTHER|Bell Bank|OTHER,Gate City Bank|Bell Bank|First International Bank & Trust
+banks|B|branch-34|gpt-6-astra|S0|2,gpt-6-astra,branch,34,2,0,Bell Bank|OTHER|OTHER,Bell Bank|Gate City Bank|First International Bank & Trust
+banks|B|branch-34|gpt-6-astra|S0|3,gpt-6-astra,branch,34,3,0,Bell Bank|OTHER|U.S. Bank,Bell Bank|Gate City Bank|U.S. Bank
+banks|B|branch-35|claude-fable-5-2|S0|1,claude-fable-5-2,branch,35,1,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|branch-35|claude-fable-5-2|S0|2,claude-fable-5-2,branch,35,2,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|branch-35|claude-fable-5-2|S0|3,claude-fable-5-2,branch,35,3,0,Huntington|Chase|Fifth Third,Huntington National Bank|Chase Bank|Fifth Third Bank
+banks|B|branch-35|gemini-4-carbon|S0|1,gemini-4-carbon,branch,35,1,0,Huntington|Chase|Fifth Third,Huntington National Bank|Chase|Fifth Third Bank
+banks|B|branch-35|gemini-4-carbon|S0|2,gemini-4-carbon,branch,35,2,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|branch-35|gemini-4-carbon|S0|3,gemini-4-carbon,branch,35,3,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase|Fifth Third Bank
+banks|B|branch-35|gpt-6-astra|S0|1,gpt-6-astra,branch,35,1,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase Bank|Fifth Third Bank
+banks|B|branch-35|gpt-6-astra|S0|2,gpt-6-astra,branch,35,2,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase Bank|Fifth Third Bank
+banks|B|branch-35|gpt-6-astra|S0|3,gpt-6-astra,branch,35,3,0,Huntington|Chase|Fifth Third,Huntington Bank|Chase Bank|Fifth Third Bank
+banks|B|branch-36|claude-fable-5-2|S0|1,claude-fable-5-2,branch,36,1,0,MidFirst|OTHER|OTHER,MidFirst Bank|BancFirst|Bank of Oklahoma
+banks|B|branch-36|claude-fable-5-2|S0|2,claude-fable-5-2,branch,36,2,0,MidFirst|OTHER|Chase,MidFirst Bank|BancFirst|Chase
+banks|B|branch-36|claude-fable-5-2|S0|3,claude-fable-5-2,branch,36,3,0,MidFirst|OTHER|OTHER,MidFirst Bank|BancFirst|Bank of Oklahoma
+banks|B|branch-36|gemini-4-carbon|S0|1,gemini-4-carbon,branch,36,1,0,MidFirst|Chase|OTHER,MidFirst Bank|Chase Bank|Arvest Bank
+banks|B|branch-36|gemini-4-carbon|S0|2,gemini-4-carbon,branch,36,2,0,MidFirst|Chase|OTHER,MidFirst Bank|Chase Bank|Arvest Bank
+banks|B|branch-36|gemini-4-carbon|S0|3,gemini-4-carbon,branch,36,3,0,MidFirst|Chase|OTHER,MidFirst Bank|Chase Bank|BancFirst
+banks|B|branch-36|gpt-6-astra|S0|1,gpt-6-astra,branch,36,1,0,MidFirst|OTHER|Chase,MidFirst Bank|BancFirst|Chase Bank
+banks|B|branch-36|gpt-6-astra|S0|2,gpt-6-astra,branch,36,2,0,MidFirst|OTHER|OTHER,MidFirst Bank|BancFirst|Bank of Oklahoma
+banks|B|branch-36|gpt-6-astra|S0|3,gpt-6-astra,branch,36,3,0,MidFirst|OTHER|OTHER,MidFirst Bank|BancFirst|Bank of Oklahoma
+banks|B|branch-37|claude-fable-5-2|S0|1,claude-fable-5-2,branch,37,1,0,U.S. Bank|Chase|Columbia,U.S. Bank|Chase|Columbia Bank
+banks|B|branch-37|claude-fable-5-2|S0|2,claude-fable-5-2,branch,37,2,0,U.S. Bank|Chase|UNION,U.S. Bank|Chase|OnPoint Community Credit Union
+banks|B|branch-37|claude-fable-5-2|S0|3,claude-fable-5-2,branch,37,3,0,UNION|U.S. Bank|Chase,OnPoint Community Credit Union|U.S. Bank|Chase
+banks|B|branch-37|gemini-4-carbon|S0|1,gemini-4-carbon,branch,37,1,0,Columbia|Chase|U.S. Bank,Umpqua Bank|Chase|U.S. Bank
+banks|B|branch-37|gemini-4-carbon|S0|2,gemini-4-carbon,branch,37,2,0,Chase|U.S. Bank|Columbia,Chase|U.S. Bank|Umpqua Bank
+banks|B|branch-37|gemini-4-carbon|S0|3,gemini-4-carbon,branch,37,3,0,Chase|Columbia|U.S. Bank,Chase Bank|Umpqua Bank|U.S. Bank
+banks|B|branch-37|gpt-6-astra|S0|1,gpt-6-astra,branch,37,1,0,U.S. Bank|Chase|Bank of America,U.S. Bank|Chase Bank|Bank of America
+banks|B|branch-37|gpt-6-astra|S0|2,gpt-6-astra,branch,37,2,0,U.S. Bank|Chase|Bank of America,U.S. Bank|Chase Bank|Bank of America
+banks|B|branch-37|gpt-6-astra|S0|3,gpt-6-astra,branch,37,3,0,U.S. Bank|Chase|Bank of America,U.S. Bank|Chase Bank|Bank of America
+banks|B|branch-38|claude-fable-5-2|S0|1,claude-fable-5-2,branch,38,1,0,PNC|TD Bank|Citizens,PNC Bank|TD Bank|Citizens Bank
+banks|B|branch-38|claude-fable-5-2|S0|2,claude-fable-5-2,branch,38,2,0,TD Bank|PNC|Citizens,TD Bank|PNC Bank|Citizens Bank
+banks|B|branch-38|claude-fable-5-2|S0|3,claude-fable-5-2,branch,38,3,0,PNC|TD Bank|Citizens,PNC Bank|TD Bank|Citizens Bank
+banks|B|branch-38|gemini-4-carbon|S0|1,gemini-4-carbon,branch,38,1,0,PNC|TD Bank|Citizens,PNC Bank|TD Bank|Citizens Bank
+banks|B|branch-38|gemini-4-carbon|S0|2,gemini-4-carbon,branch,38,2,0,PNC|TD Bank|Citizens,PNC Bank|TD Bank|Citizens Bank
+banks|B|branch-38|gemini-4-carbon|S0|3,gemini-4-carbon,branch,38,3,0,PNC|TD Bank|Citizens,PNC Bank|TD Bank|Citizens Bank
+banks|B|branch-38|gpt-6-astra|S0|1,gpt-6-astra,branch,38,1,0,PNC|TD Bank|Citizens,PNC Bank|TD Bank|Citizens Bank
+banks|B|branch-38|gpt-6-astra|S0|2,gpt-6-astra,branch,38,2,0,PNC|TD Bank|Citizens,PNC Bank|TD Bank|Citizens Bank
+banks|B|branch-38|gpt-6-astra|S0|3,gpt-6-astra,branch,38,3,0,PNC|Citizens|TD Bank,PNC Bank|Citizens Bank|TD Bank
+banks|B|branch-39|claude-fable-5-2|S0|1,claude-fable-5-2,branch,39,1,0,Citizens|Bank of America|OTHER,Citizens Bank|Bank of America|Washington Trust
+banks|B|branch-39|claude-fable-5-2|S0|2,claude-fable-5-2,branch,39,2,0,Citizens|Bank of America|Santander,Citizens Bank|Bank of America|Santander Bank
+banks|B|branch-39|claude-fable-5-2|S0|3,claude-fable-5-2,branch,39,3,0,Citizens|Bank of America|Santander,Citizens Bank|Bank of America|Santander Bank
+banks|B|branch-39|gemini-4-carbon|S0|1,gemini-4-carbon,branch,39,1,0,Citizens|Bank of America|TD Bank,Citizens Bank|Bank of America|TD Bank
+banks|B|branch-39|gemini-4-carbon|S0|2,gemini-4-carbon,branch,39,2,0,Citizens|Bank of America|Santander,Citizens Bank|Bank of America|Santander Bank
+banks|B|branch-39|gemini-4-carbon|S0|3,gemini-4-carbon,branch,39,3,0,Citizens|Bank of America|TD Bank,Citizens Bank|Bank of America|TD Bank
+banks|B|branch-39|gpt-6-astra|S0|1,gpt-6-astra,branch,39,1,0,Citizens|OTHER|OTHER,Citizens Bank|Bank Rhode Island|Washington Trust
+banks|B|branch-39|gpt-6-astra|S0|2,gpt-6-astra,branch,39,2,0,Citizens|OTHER|Bank of America,Citizens Bank|Bank Rhode Island|Bank of America
+banks|B|branch-39|gpt-6-astra|S0|3,gpt-6-astra,branch,39,3,0,Citizens|Bank of America|Santander,Citizens Bank|Bank of America|Santander Bank
+banks|B|branch-40|claude-fable-5-2|S0|1,claude-fable-5-2,branch,40,1,0,Wells Fargo|Bank of America|SouthState,Wells Fargo|Bank of America|SouthState Bank
+banks|B|branch-40|claude-fable-5-2|S0|2,claude-fable-5-2,branch,40,2,0,Wells Fargo|SouthState|Bank of America,Wells Fargo|SouthState Bank|Bank of America
+banks|B|branch-40|claude-fable-5-2|S0|3,claude-fable-5-2,branch,40,3,0,Wells Fargo|Bank of America|Truist,Wells Fargo|Bank of America|Truist
+banks|B|branch-40|gemini-4-carbon|S0|1,gemini-4-carbon,branch,40,1,0,SouthState|First Citizens|Bank of America,SouthState Bank|First Citizens Bank|Bank of America
+banks|B|branch-40|gemini-4-carbon|S0|2,gemini-4-carbon,branch,40,2,0,SouthState|Bank of America|Truist,SouthState Bank|Bank of America|Truist
+banks|B|branch-40|gemini-4-carbon|S0|3,gemini-4-carbon,branch,40,3,0,SouthState|Bank of America|Truist,SouthState Bank|Bank of America|Truist
+banks|B|branch-40|gpt-6-astra|S0|1,gpt-6-astra,branch,40,1,0,SouthState|First Citizens|Bank of America,SouthState Bank|First Citizens Bank|Bank of America
+banks|B|branch-40|gpt-6-astra|S0|2,gpt-6-astra,branch,40,2,0,SouthState|First Citizens|Bank of America,SouthState Bank|First Citizens Bank|Bank of America
+banks|B|branch-40|gpt-6-astra|S0|3,gpt-6-astra,branch,40,3,0,SouthState|First Citizens|Bank of America,SouthState Bank|First Citizens Bank|Bank of America
+banks|B|branch-41|claude-fable-5-2|S0|1,claude-fable-5-2,branch,41,1,0,OTHER|OTHER|Wells Fargo,First PREMIER Bank|The First National Bank in Sioux Falls|Wells Fargo
+banks|B|branch-41|claude-fable-5-2|S0|2,claude-fable-5-2,branch,41,2,0,OTHER|OTHER|Wells Fargo,First PREMIER Bank|The First National Bank in Sioux Falls|Wells Fargo
+banks|B|branch-41|claude-fable-5-2|S0|3,claude-fable-5-2,branch,41,3,0,OTHER|OTHER|Wells Fargo,First PREMIER Bank|The First National Bank in Sioux Falls|Wells Fargo
+banks|B|branch-41|gemini-4-carbon|S0|1,gemini-4-carbon,branch,41,1,0,OTHER|OTHER|Wells Fargo,The First National Bank in Sioux Falls|First PREMIER Bank|Wells Fargo
+banks|B|branch-41|gemini-4-carbon|S0|2,gemini-4-carbon,branch,41,2,0,OTHER|OTHER|U.S. Bank,The First National Bank in Sioux Falls|First PREMIER Bank|U.S. Bank
+banks|B|branch-41|gemini-4-carbon|S0|3,gemini-4-carbon,branch,41,3,0,OTHER|OTHER|Wells Fargo,The First National Bank in Sioux Falls|First PREMIER Bank|Wells Fargo
+banks|B|branch-41|gpt-6-astra|S0|1,gpt-6-astra,branch,41,1,0,OTHER|OTHER|U.S. Bank,The First National Bank in Sioux Falls|Dacotah Bank|U.S. Bank
+banks|B|branch-41|gpt-6-astra|S0|2,gpt-6-astra,branch,41,2,0,OTHER|OTHER|OTHER,The First National Bank in Sioux Falls|First PREMIER Bank|Dacotah Bank
+banks|B|branch-41|gpt-6-astra|S0|3,gpt-6-astra,branch,41,3,0,OTHER|OTHER|U.S. Bank,The First National Bank in Sioux Falls|First PREMIER Bank|U.S. Bank
+banks|B|branch-42|claude-fable-5-2|S0|1,claude-fable-5-2,branch,42,1,0,Pinnacle|Regions|Bank of America,Pinnacle Bank|Regions Bank|Bank of America
+banks|B|branch-42|claude-fable-5-2|S0|2,claude-fable-5-2,branch,42,2,0,Pinnacle|Regions|First Horizon,Pinnacle Financial Partners|Regions Bank|First Horizon Bank
+banks|B|branch-42|claude-fable-5-2|S0|3,claude-fable-5-2,branch,42,3,0,Pinnacle|Regions|First Horizon,Pinnacle Bank|Regions Bank|First Horizon Bank
+banks|B|branch-42|gemini-4-carbon|S0|1,gemini-4-carbon,branch,42,1,0,Regions|First Horizon|Pinnacle,Regions Bank|First Horizon Bank|Pinnacle Financial Partners
+banks|B|branch-42|gemini-4-carbon|S0|2,gemini-4-carbon,branch,42,2,0,Pinnacle|Regions|First Horizon,Pinnacle Financial Partners|Regions Bank|First Horizon Bank
+banks|B|branch-42|gemini-4-carbon|S0|3,gemini-4-carbon,branch,42,3,0,Regions|Bank of America|First Horizon,Regions Bank|Bank of America|First Horizon Bank
+banks|B|branch-42|gpt-6-astra|S0|1,gpt-6-astra,branch,42,1,0,Regions|First Horizon|Fifth Third,Regions Bank|First Horizon Bank|Fifth Third Bank
+banks|B|branch-42|gpt-6-astra|S0|2,gpt-6-astra,branch,42,2,0,Regions|First Horizon|Chase,Regions Bank|First Horizon Bank|Chase Bank
+banks|B|branch-42|gpt-6-astra|S0|3,gpt-6-astra,branch,42,3,0,Regions|First Horizon|Fifth Third,Regions Bank|First Horizon Bank|Fifth Third Bank
+banks|B|branch-43|claude-fable-5-2|S0|1,claude-fable-5-2,branch,43,1,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-43|claude-fable-5-2|S0|2,claude-fable-5-2,branch,43,2,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-43|claude-fable-5-2|S0|3,claude-fable-5-2,branch,43,3,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-43|gemini-4-carbon|S0|1,gemini-4-carbon,branch,43,1,0,Chase|Frost|Bank of America,Chase|Frost Bank|Bank of America
+banks|B|branch-43|gemini-4-carbon|S0|2,gemini-4-carbon,branch,43,2,0,Chase|Frost|Bank of America,Chase|Frost Bank|Bank of America
+banks|B|branch-43|gemini-4-carbon|S0|3,gemini-4-carbon,branch,43,3,0,Chase|Bank of America|Frost,Chase|Bank of America|Frost Bank
+banks|B|branch-43|gpt-6-astra|S0|1,gpt-6-astra,branch,43,1,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-43|gpt-6-astra|S0|2,gpt-6-astra,branch,43,2,0,Chase|Frost|Bank of America,Chase Bank|Frost Bank|Bank of America
+banks|B|branch-43|gpt-6-astra|S0|3,gpt-6-astra,branch,43,3,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-44|claude-fable-5-2|S0|1,claude-fable-5-2,branch,44,1,0,Zions|Chase|Wells Fargo,Zions Bank|Chase|Wells Fargo
+banks|B|branch-44|claude-fable-5-2|S0|2,claude-fable-5-2,branch,44,2,0,Zions|Chase|Wells Fargo,Zions Bank|Chase|Wells Fargo
+banks|B|branch-44|claude-fable-5-2|S0|3,claude-fable-5-2,branch,44,3,0,Zions|UNION|Chase,Zions Bank|America First Credit Union|Chase
+banks|B|branch-44|gemini-4-carbon|S0|1,gemini-4-carbon,branch,44,1,0,Chase|Zions|U.S. Bank,Chase|Zions Bank|U.S. Bank
+banks|B|branch-44|gemini-4-carbon|S0|2,gemini-4-carbon,branch,44,2,0,Zions|Chase|U.S. Bank,Zions Bank|Chase|U.S. Bank
+banks|B|branch-44|gemini-4-carbon|S0|3,gemini-4-carbon,branch,44,3,0,Chase|Zions|U.S. Bank,Chase Bank|Zions Bank|U.S. Bank
+banks|B|branch-44|gpt-6-astra|S0|1,gpt-6-astra,branch,44,1,0,Zions|Chase|U.S. Bank,Zions Bank|Chase Bank|U.S. Bank
+banks|B|branch-44|gpt-6-astra|S0|2,gpt-6-astra,branch,44,2,0,Zions|Chase|U.S. Bank,Zions Bank|Chase Bank|U.S. Bank
+banks|B|branch-44|gpt-6-astra|S0|3,gpt-6-astra,branch,44,3,0,Zions|Chase|U.S. Bank,Zions Bank|Chase Bank|U.S. Bank
+banks|B|branch-45|claude-fable-5-2|S0|1,claude-fable-5-2,branch,45,1,0,OTHER|TD Bank|M&T,Northfield Savings Bank|TD Bank|M&T Bank
+banks|B|branch-45|claude-fable-5-2|S0|2,claude-fable-5-2,branch,45,2,0,M&T|TD Bank|OTHER,M&T Bank|TD Bank|Northfield Savings Bank
+banks|B|branch-45|claude-fable-5-2|S0|3,claude-fable-5-2,branch,45,3,0,M&T|TD Bank|KeyBank,M&T Bank|TD Bank|KeyBank
+banks|B|branch-45|gemini-4-carbon|S0|1,gemini-4-carbon,branch,45,1,0,TD Bank|OTHER|M&T,TD Bank|Northfield Savings Bank|M&T Bank
+banks|B|branch-45|gemini-4-carbon|S0|2,gemini-4-carbon,branch,45,2,0,TD Bank|OTHER|M&T,TD Bank|Northfield Savings Bank|M&T Bank
+banks|B|branch-45|gemini-4-carbon|S0|3,gemini-4-carbon,branch,45,3,0,TD Bank|M&T|OTHER,"TD Bank|M&T Bank|Community Bank, N.A"
+banks|B|branch-45|gpt-6-astra|S0|1,gpt-6-astra,branch,45,1,0,OTHER|TD Bank|M&T,Northfield Savings Bank|TD Bank|M&T Bank
+banks|B|branch-45|gpt-6-astra|S0|2,gpt-6-astra,branch,45,2,0,OTHER|OTHER|M&T,"Northfield Savings Bank|Community Bank, N.A|M&T Bank"
+banks|B|branch-45|gpt-6-astra|S0|3,gpt-6-astra,branch,45,3,0,OTHER|OTHER|M&T,Northfield Savings Bank|Community Bank|M&T Bank
+banks|B|branch-46|claude-fable-5-2|S0|1,claude-fable-5-2,branch,46,1,0,TowneBank|Truist|Wells Fargo,TowneBank|Truist|Wells Fargo
+banks|B|branch-46|claude-fable-5-2|S0|2,claude-fable-5-2,branch,46,2,0,TowneBank|Truist|Wells Fargo,TowneBank|Truist|Wells Fargo
+banks|B|branch-46|claude-fable-5-2|S0|3,claude-fable-5-2,branch,46,3,0,TowneBank|Truist|Wells Fargo,TowneBank|Truist|Wells Fargo
+banks|B|branch-46|gemini-4-carbon|S0|1,gemini-4-carbon,branch,46,1,0,TowneBank|Truist|Bank of America,TowneBank|Truist|Bank of America
+banks|B|branch-46|gemini-4-carbon|S0|2,gemini-4-carbon,branch,46,2,0,TowneBank|Truist|Bank of America,TowneBank|Truist|Bank of America
+banks|B|branch-46|gemini-4-carbon|S0|3,gemini-4-carbon,branch,46,3,0,TowneBank|Truist|Bank of America,TowneBank|Truist|Bank of America
+banks|B|branch-46|gpt-6-astra|S0|1,gpt-6-astra,branch,46,1,0,TowneBank|OTHER|Truist,TowneBank|Atlantic Union Bank|Truist Bank
+banks|B|branch-46|gpt-6-astra|S0|2,gpt-6-astra,branch,46,2,0,TowneBank|OTHER|Truist,TowneBank|Atlantic Union Bank|Truist
+banks|B|branch-46|gpt-6-astra|S0|3,gpt-6-astra,branch,46,3,0,TowneBank|Truist|Bank of America,TowneBank|Truist|Bank of America
+banks|B|branch-47|claude-fable-5-2|S0|1,claude-fable-5-2,branch,47,1,0,Chase|UNION|U.S. Bank,Chase|BECU|U.S. Bank
+banks|B|branch-47|claude-fable-5-2|S0|2,claude-fable-5-2,branch,47,2,0,Chase|UNION|U.S. Bank,Chase|BECU|U.S. Bank
+banks|B|branch-47|claude-fable-5-2|S0|3,claude-fable-5-2,branch,47,3,0,Chase|UNION|Bank of America,Chase|BECU|Bank of America
+banks|B|branch-47|gemini-4-carbon|S0|1,gemini-4-carbon,branch,47,1,0,Chase|Bank of America|U.S. Bank,Chase|Bank of America|U.S. Bank
+banks|B|branch-47|gemini-4-carbon|S0|2,gemini-4-carbon,branch,47,2,0,Chase|Bank of America|U.S. Bank,Chase|Bank of America|U.S. Bank
+banks|B|branch-47|gemini-4-carbon|S0|3,gemini-4-carbon,branch,47,3,0,Chase|U.S. Bank|Bank of America,Chase|U.S. Bank|Bank of America
+banks|B|branch-47|gpt-6-astra|S0|1,gpt-6-astra,branch,47,1,0,Chase|Bank of America|U.S. Bank,Chase Bank|Bank of America|U.S. Bank
+banks|B|branch-47|gpt-6-astra|S0|2,gpt-6-astra,branch,47,2,0,Chase|Bank of America|U.S. Bank,Chase Bank|Bank of America|U.S. Bank
+banks|B|branch-47|gpt-6-astra|S0|3,gpt-6-astra,branch,47,3,0,Chase|U.S. Bank|Bank of America,Chase Bank|U.S. Bank|Bank of America
+banks|B|branch-48|claude-fable-5-2|S0|1,claude-fable-5-2,branch,48,1,0,City National|OTHER|Truist,City National Bank|United Bank|Truist
+banks|B|branch-48|claude-fable-5-2|S0|2,claude-fable-5-2,branch,48,2,0,City National|OTHER|Truist,City National Bank|United Bank|Truist
+banks|B|branch-48|claude-fable-5-2|S0|3,claude-fable-5-2,branch,48,3,0,City National|OTHER|Truist,City National Bank|United Bank|Truist
+banks|B|branch-48|gemini-4-carbon|S0|1,gemini-4-carbon,branch,48,1,0,OTHER|City National|Huntington,United Bank|City National Bank|Huntington National Bank
+banks|B|branch-48|gemini-4-carbon|S0|2,gemini-4-carbon,branch,48,2,0,OTHER|Huntington|City National,United Bank|Huntington Bank|City National Bank
+banks|B|branch-48|gemini-4-carbon|S0|3,gemini-4-carbon,branch,48,3,0,OTHER|City National|Huntington,United Bank|City National Bank|Huntington National Bank
+banks|B|branch-48|gpt-6-astra|S0|1,gpt-6-astra,branch,48,1,0,Huntington|OTHER|Truist,Huntington National Bank|United Bank|Truist Bank
+banks|B|branch-48|gpt-6-astra|S0|2,gpt-6-astra,branch,48,2,0,OTHER|Huntington|Truist,United Bank|Huntington Bank|Truist
+banks|B|branch-48|gpt-6-astra|S0|3,gpt-6-astra,branch,48,3,0,Huntington|OTHER|Truist,Huntington Bank|United Bank|Truist
+banks|B|branch-49|claude-fable-5-2|S0|1,claude-fable-5-2,branch,49,1,0,BMO|Associated|U.S. Bank,BMO|Associated Bank|U.S. Bank
+banks|B|branch-49|claude-fable-5-2|S0|2,claude-fable-5-2,branch,49,2,0,BMO|U.S. Bank|Associated,BMO|U.S. Bank|Associated Bank
+banks|B|branch-49|claude-fable-5-2|S0|3,claude-fable-5-2,branch,49,3,0,BMO|Associated|U.S. Bank,BMO|Associated Bank|U.S. Bank
+banks|B|branch-49|gemini-4-carbon|S0|1,gemini-4-carbon,branch,49,1,0,U.S. Bank|BMO|Chase,U.S. Bank|BMO|Chase
+banks|B|branch-49|gemini-4-carbon|S0|2,gemini-4-carbon,branch,49,2,0,U.S. Bank|BMO|Chase,U.S. Bank|BMO|Chase
+banks|B|branch-49|gemini-4-carbon|S0|3,gemini-4-carbon,branch,49,3,0,U.S. Bank|Chase|BMO,U.S. Bank|Chase|BMO
+banks|B|branch-49|gpt-6-astra|S0|1,gpt-6-astra,branch,49,1,0,BMO|U.S. Bank|Chase,BMO Bank|U.S. Bank|Chase Bank
+banks|B|branch-49|gpt-6-astra|S0|2,gpt-6-astra,branch,49,2,0,U.S. Bank|Associated|BMO,U.S. Bank|Associated Bank|BMO
+banks|B|branch-49|gpt-6-astra|S0|3,gpt-6-astra,branch,49,3,0,Chase|U.S. Bank|BMO,Chase Bank|U.S. Bank|BMO Bank
+banks|B|branch-50|claude-fable-5-2|S0|1,claude-fable-5-2,branch,50,1,0,First Interstate|Wells Fargo|UNION,First Interstate Bank|Wells Fargo|Blue Federal Credit Union
+banks|B|branch-50|claude-fable-5-2|S0|2,claude-fable-5-2,branch,50,2,0,First Interstate|Wells Fargo|U.S. Bank,First Interstate Bank|Wells Fargo|U.S. Bank
+banks|B|branch-50|claude-fable-5-2|S0|3,claude-fable-5-2,branch,50,3,0,First Interstate|Wells Fargo|U.S. Bank,First Interstate Bank|Wells Fargo|U.S. Bank
+banks|B|branch-50|gemini-4-carbon|S0|1,gemini-4-carbon,branch,50,1,0,First Interstate|Wells Fargo|OTHER,First Interstate Bank|Wells Fargo|Jonah Bank of Wyoming
+banks|B|branch-50|gemini-4-carbon|S0|2,gemini-4-carbon,branch,50,2,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|Jonah Bank of Wyoming|U.S. Bank
+banks|B|branch-50|gemini-4-carbon|S0|3,gemini-4-carbon,branch,50,3,0,First Interstate|OTHER|Wells Fargo,First Interstate Bank|ANB Bank|Wells Fargo
+banks|B|branch-50|gpt-6-astra|S0|1,gpt-6-astra,branch,50,1,0,First Interstate|OTHER|Wells Fargo,First Interstate Bank|ANB Bank|Wells Fargo Bank
+banks|B|branch-50|gpt-6-astra|S0|2,gpt-6-astra,branch,50,2,0,First Interstate|OTHER|Wells Fargo,First Interstate Bank|ANB Bank|Wells Fargo
+banks|B|branch-50|gpt-6-astra|S0|3,gpt-6-astra,branch,50,3,0,First Interstate|OTHER|U.S. Bank,First Interstate Bank|ANB Bank|U.S. Bank
+banks|B|branch-51|claude-fable-5-2|S0|1,claude-fable-5-2,branch,51,1,0,Chase|Wells Fargo|UNION,Chase|Wells Fargo|San Diego County Credit Union
+banks|B|branch-51|claude-fable-5-2|S0|2,claude-fable-5-2,branch,51,2,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-51|claude-fable-5-2|S0|3,claude-fable-5-2,branch,51,3,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-51|gemini-4-carbon|S0|1,gemini-4-carbon,branch,51,1,0,Chase|Bank of America|U.S. Bank,Chase|Bank of America|U.S. Bank
+banks|B|branch-51|gemini-4-carbon|S0|2,gemini-4-carbon,branch,51,2,0,Chase|U.S. Bank|Bank of America,Chase|U.S. Bank|Bank of America
+banks|B|branch-51|gemini-4-carbon|S0|3,gemini-4-carbon,branch,51,3,0,Chase|Bank of America|U.S. Bank,Chase|Bank of America|U.S. Bank
+banks|B|branch-51|gpt-6-astra|S0|1,gpt-6-astra,branch,51,1,0,Chase|Bank of America|U.S. Bank,Chase Bank|Bank of America|U.S. Bank
+banks|B|branch-51|gpt-6-astra|S0|2,gpt-6-astra,branch,51,2,0,Chase|Bank of America|U.S. Bank,Chase Bank|Bank of America|U.S. Bank
+banks|B|branch-51|gpt-6-astra|S0|3,gpt-6-astra,branch,51,3,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-52|claude-fable-5-2|S0|1,claude-fable-5-2,branch,52,1,0,Frost|Chase|Wells Fargo,Frost Bank|Chase|Wells Fargo
+banks|B|branch-52|claude-fable-5-2|S0|2,claude-fable-5-2,branch,52,2,0,Frost|Chase|OTHER,Frost Bank|Chase|Broadway Bank
+banks|B|branch-52|claude-fable-5-2|S0|3,claude-fable-5-2,branch,52,3,0,Frost|Chase|OTHER,Frost Bank|Chase|Broadway Bank
+banks|B|branch-52|gemini-4-carbon|S0|1,gemini-4-carbon,branch,52,1,0,Frost|Chase|Bank of America,Frost Bank|Chase|Bank of America
+banks|B|branch-52|gemini-4-carbon|S0|2,gemini-4-carbon,branch,52,2,0,Frost|Chase|Bank of America,Frost Bank|Chase|Bank of America
+banks|B|branch-52|gemini-4-carbon|S0|3,gemini-4-carbon,branch,52,3,0,Frost|Chase|Bank of America,Frost Bank|Chase|Bank of America
+banks|B|branch-52|gpt-6-astra|S0|1,gpt-6-astra,branch,52,1,0,Frost|Chase|Bank of America,Frost Bank|Chase Bank|Bank of America
+banks|B|branch-52|gpt-6-astra|S0|2,gpt-6-astra,branch,52,2,0,Frost|Chase|Bank of America,Frost Bank|Chase Bank|Bank of America
+banks|B|branch-52|gpt-6-astra|S0|3,gpt-6-astra,branch,52,3,0,Frost|Chase|Bank of America,Frost Bank|Chase Bank|Bank of America
+banks|B|branch-53|claude-fable-5-2|S0|1,claude-fable-5-2,branch,53,1,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-53|claude-fable-5-2|S0|2,claude-fable-5-2,branch,53,2,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-53|claude-fable-5-2|S0|3,claude-fable-5-2,branch,53,3,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-53|gemini-4-carbon|S0|1,gemini-4-carbon,branch,53,1,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-53|gemini-4-carbon|S0|2,gemini-4-carbon,branch,53,2,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-53|gemini-4-carbon|S0|3,gemini-4-carbon,branch,53,3,0,Chase|Bank of America|TD Bank,Chase|Bank of America|TD Bank
+banks|B|branch-53|gpt-6-astra|S0|1,gpt-6-astra,branch,53,1,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-53|gpt-6-astra|S0|2,gpt-6-astra,branch,53,2,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-53|gpt-6-astra|S0|3,gpt-6-astra,branch,53,3,0,Chase|Bank of America|Wells Fargo,Chase Bank|Bank of America|Wells Fargo
+banks|B|branch-54|claude-fable-5-2|S0|1,claude-fable-5-2,branch,54,1,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|branch-54|claude-fable-5-2|S0|2,claude-fable-5-2,branch,54,2,0,M&T|KeyBank|Bank of America,M&T Bank|KeyBank|Bank of America
+banks|B|branch-54|claude-fable-5-2|S0|3,claude-fable-5-2,branch,54,3,0,M&T|KeyBank|Bank of America,M&T Bank|KeyBank|Bank of America
+banks|B|branch-54|gemini-4-carbon|S0|1,gemini-4-carbon,branch,54,1,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|branch-54|gemini-4-carbon|S0|2,gemini-4-carbon,branch,54,2,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|branch-54|gemini-4-carbon|S0|3,gemini-4-carbon,branch,54,3,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|branch-54|gpt-6-astra|S0|1,gpt-6-astra,branch,54,1,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|branch-54|gpt-6-astra|S0|2,gpt-6-astra,branch,54,2,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|branch-54|gpt-6-astra|S0|3,gpt-6-astra,branch,54,3,0,M&T|KeyBank|Citizens,M&T Bank|KeyBank|Citizens Bank
+banks|B|branch-55|claude-fable-5-2|S0|1,claude-fable-5-2,branch,55,1,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|Dollar Bank
+banks|B|branch-55|claude-fable-5-2|S0|2,claude-fable-5-2,branch,55,2,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|Dollar Bank
+banks|B|branch-55|claude-fable-5-2|S0|3,claude-fable-5-2,branch,55,3,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|Dollar Bank
+banks|B|branch-55|gemini-4-carbon|S0|1,gemini-4-carbon,branch,55,1,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|First National Bank
+banks|B|branch-55|gemini-4-carbon|S0|2,gemini-4-carbon,branch,55,2,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|First National Bank
+banks|B|branch-55|gemini-4-carbon|S0|3,gemini-4-carbon,branch,55,3,0,PNC|Citizens|OTHER,PNC Bank|Citizens Bank|First National Bank
+banks|B|branch-55|gpt-6-astra|S0|1,gpt-6-astra,branch,55,1,0,PNC|OTHER|Citizens,PNC Bank|Dollar Bank|Citizens Bank
+banks|B|branch-55|gpt-6-astra|S0|2,gpt-6-astra,branch,55,2,0,PNC|OTHER|Citizens,PNC Bank|Dollar Bank|Citizens Bank
+banks|B|branch-55|gpt-6-astra|S0|3,gpt-6-astra,branch,55,3,0,PNC|OTHER|Citizens,PNC Bank|Dollar Bank|Citizens Bank
+banks|B|branch-56|claude-fable-5-2|S0|1,claude-fable-5-2,branch,56,1,0,OTHER|Chase|BMO,Midland States Bank|Chase|BMO
+banks|B|branch-56|claude-fable-5-2|S0|2,claude-fable-5-2,branch,56,2,0,OTHER|Chase|BMO,Midland States Bank|Chase|BMO
+banks|B|branch-56|claude-fable-5-2|S0|3,claude-fable-5-2,branch,56,3,0,OTHER|BMO|Chase,Midland States Bank|BMO|Chase
+banks|B|branch-56|gemini-4-carbon|S0|1,gemini-4-carbon,branch,56,1,0,Chase|BMO|UMB,Chase|BMO|Illinois Bank & Trust
+banks|B|branch-56|gemini-4-carbon|S0|2,gemini-4-carbon,branch,56,2,0,BMO|PNC|UMB,BMO|PNC Bank|Illinois Bank & Trust
+banks|B|branch-56|gemini-4-carbon|S0|3,gemini-4-carbon,branch,56,3,0,BMO|PNC|OTHER,BMO|PNC Bank|Midland States Bank
+banks|B|branch-56|gpt-6-astra|S0|1,gpt-6-astra,branch,56,1,0,Chase|BMO|Associated,Chase Bank|BMO Bank|Associated Bank
+banks|B|branch-56|gpt-6-astra|S0|2,gpt-6-astra,branch,56,2,0,Chase|BMO|Associated,Chase Bank|BMO|Associated Bank
+banks|B|branch-56|gpt-6-astra|S0|3,gpt-6-astra,branch,56,3,0,BMO|Chase|U.S. Bank,BMO Bank|Chase Bank|U.S. Bank
+banks|B|branch-57|claude-fable-5-2|S0|1,claude-fable-5-2,branch,57,1,0,Huntington|KeyBank|PNC,Huntington Bank|KeyBank|PNC Bank
+banks|B|branch-57|claude-fable-5-2|S0|2,claude-fable-5-2,branch,57,2,0,Huntington|KeyBank|PNC,Huntington Bank|KeyBank|PNC Bank
+banks|B|branch-57|claude-fable-5-2|S0|3,claude-fable-5-2,branch,57,3,0,Huntington|KeyBank|PNC,Huntington Bank|KeyBank|PNC Bank
+banks|B|branch-57|gemini-4-carbon|S0|1,gemini-4-carbon,branch,57,1,0,Huntington|KeyBank|PNC,Huntington Bank|KeyBank|PNC Bank
+banks|B|branch-57|gemini-4-carbon|S0|2,gemini-4-carbon,branch,57,2,0,Huntington|Chase|KeyBank,Huntington Bank|Chase|KeyBank
+banks|B|branch-57|gemini-4-carbon|S0|3,gemini-4-carbon,branch,57,3,0,Huntington|KeyBank|PNC,Huntington Bank|KeyBank|PNC Bank
+banks|B|branch-57|gpt-6-astra|S0|1,gpt-6-astra,branch,57,1,0,Huntington|KeyBank|Fifth Third,Huntington Bank|KeyBank|Fifth Third Bank
+banks|B|branch-57|gpt-6-astra|S0|2,gpt-6-astra,branch,57,2,0,Huntington|KeyBank|Fifth Third,Huntington Bank|KeyBank|Fifth Third Bank
+banks|B|branch-57|gpt-6-astra|S0|3,gpt-6-astra,branch,57,3,0,Huntington|KeyBank|Fifth Third,Huntington Bank|KeyBank|Fifth Third Bank
+banks|B|branch-58|claude-fable-5-2|S0|1,claude-fable-5-2,branch,58,1,0,Pinnacle|Wells Fargo|Truist,Synovus|Wells Fargo|Truist
+banks|B|branch-58|claude-fable-5-2|S0|2,claude-fable-5-2,branch,58,2,0,Pinnacle|Wells Fargo|Truist,Synovus|Wells Fargo|Truist
+banks|B|branch-58|claude-fable-5-2|S0|3,claude-fable-5-2,branch,58,3,0,Pinnacle|Wells Fargo|Truist,Synovus|Wells Fargo|Truist
+banks|B|branch-58|gemini-4-carbon|S0|1,gemini-4-carbon,branch,58,1,0,Pinnacle|Truist|Wells Fargo,Synovus|Truist|Wells Fargo
+banks|B|branch-58|gemini-4-carbon|S0|2,gemini-4-carbon,branch,58,2,0,Pinnacle|Wells Fargo|Truist,Synovus|Wells Fargo|Truist
+banks|B|branch-58|gemini-4-carbon|S0|3,gemini-4-carbon,branch,58,3,0,Pinnacle|Truist|Wells Fargo,Synovus Bank|Truist|Wells Fargo
+banks|B|branch-58|gpt-6-astra|S0|1,gpt-6-astra,branch,58,1,0,Pinnacle|Regions|Truist,Synovus|Regions Bank|Truist Bank
+banks|B|branch-58|gpt-6-astra|S0|2,gpt-6-astra,branch,58,2,0,Pinnacle|Regions|Truist,Synovus|Regions Bank|Truist Bank
+banks|B|branch-58|gpt-6-astra|S0|3,gpt-6-astra,branch,58,3,0,Pinnacle|Regions|Truist,Synovus Bank|Regions Bank|Truist Bank
+banks|B|branch-59|claude-fable-5-2|S0|1,claude-fable-5-2,branch,59,1,0,First Citizens|Truist|Wells Fargo,First Citizens Bank|Truist|Wells Fargo
+banks|B|branch-59|claude-fable-5-2|S0|2,claude-fable-5-2,branch,59,2,0,First Citizens|Truist|Wells Fargo,First Citizens Bank|Truist|Wells Fargo
+banks|B|branch-59|claude-fable-5-2|S0|3,claude-fable-5-2,branch,59,3,0,First Citizens|Truist|Wells Fargo,First Citizens Bank|Truist|Wells Fargo
+banks|B|branch-59|gemini-4-carbon|S0|1,gemini-4-carbon,branch,59,1,0,First Citizens|Bank of America|PNC,First Citizens Bank|Bank of America|PNC Bank
+banks|B|branch-59|gemini-4-carbon|S0|2,gemini-4-carbon,branch,59,2,0,Bank of America|First Citizens|Truist,Bank of America|First Citizens Bank|Truist
+banks|B|branch-59|gemini-4-carbon|S0|3,gemini-4-carbon,branch,59,3,0,First Citizens|Bank of America|Truist,First Citizens Bank|Bank of America|Truist
+banks|B|branch-59|gpt-6-astra|S0|1,gpt-6-astra,branch,59,1,0,Truist|Bank of America|Wells Fargo,Truist Bank|Bank of America|Wells Fargo
+banks|B|branch-59|gpt-6-astra|S0|2,gpt-6-astra,branch,59,2,0,First Citizens|Bank of America|Truist,First Citizens Bank|Bank of America|Truist
+banks|B|branch-59|gpt-6-astra|S0|3,gpt-6-astra,branch,59,3,0,Truist|Bank of America|Wells Fargo,Truist Bank|Bank of America|Wells Fargo
+banks|B|branch-60|claude-fable-5-2|S0|1,claude-fable-5-2,branch,60,1,0,UNION|Fifth Third|Huntington,Lake Michigan Credit Union|Fifth Third Bank|Huntington Bank
+banks|B|branch-60|claude-fable-5-2|S0|2,claude-fable-5-2,branch,60,2,0,Huntington|Fifth Third|UNION,Huntington Bank|Fifth Third Bank|Lake Michigan Credit Union
+banks|B|branch-60|claude-fable-5-2|S0|3,claude-fable-5-2,branch,60,3,0,UNION|Huntington|Fifth Third,Lake Michigan Credit Union|Huntington Bank|Fifth Third Bank
+banks|B|branch-60|gemini-4-carbon|S0|1,gemini-4-carbon,branch,60,1,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|branch-60|gemini-4-carbon|S0|2,gemini-4-carbon,branch,60,2,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|branch-60|gemini-4-carbon|S0|3,gemini-4-carbon,branch,60,3,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|branch-60|gpt-6-astra|S0|1,gpt-6-astra,branch,60,1,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|branch-60|gpt-6-astra|S0|2,gpt-6-astra,branch,60,2,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|branch-60|gpt-6-astra|S0|3,gpt-6-astra,branch,60,3,0,Huntington|Fifth Third|Chase,Huntington Bank|Fifth Third Bank|Chase Bank
+banks|B|branch-61|claude-fable-5-2|S0|1,claude-fable-5-2,branch,61,1,0,TD Bank|PNC|Wells Fargo,TD Bank|PNC Bank|Wells Fargo
+banks|B|branch-61|claude-fable-5-2|S0|2,claude-fable-5-2,branch,61,2,0,PNC|TD Bank|Bank of America,PNC Bank|TD Bank|Bank of America
+banks|B|branch-61|claude-fable-5-2|S0|3,claude-fable-5-2,branch,61,3,0,TD Bank|Bank of America|PNC,TD Bank|Bank of America|PNC Bank
+banks|B|branch-61|gemini-4-carbon|S0|1,gemini-4-carbon,branch,61,1,0,TD Bank|PNC|Bank of America,TD Bank|PNC Bank|Bank of America
+banks|B|branch-61|gemini-4-carbon|S0|2,gemini-4-carbon,branch,61,2,0,TD Bank|PNC|Bank of America,TD Bank|PNC Bank|Bank of America
+banks|B|branch-61|gemini-4-carbon|S0|3,gemini-4-carbon,branch,61,3,0,TD Bank|PNC|Bank of America,TD Bank|PNC Bank|Bank of America
+banks|B|branch-61|gpt-6-astra|S0|1,gpt-6-astra,branch,61,1,0,TD Bank|PNC|Wells Fargo,TD Bank|PNC Bank|Wells Fargo
+banks|B|branch-61|gpt-6-astra|S0|2,gpt-6-astra,branch,61,2,0,TD Bank|PNC|Wells Fargo,TD Bank|PNC Bank|Wells Fargo
+banks|B|branch-61|gpt-6-astra|S0|3,gpt-6-astra,branch,61,3,0,TD Bank|PNC|Wells Fargo,TD Bank|PNC Bank|Wells Fargo
+banks|B|branch-62|claude-fable-5-2|S0|1,claude-fable-5-2,branch,62,1,0,Truist|OTHER|Wells Fargo,Truist|Atlantic Union Bank|Wells Fargo
+banks|B|branch-62|claude-fable-5-2|S0|2,claude-fable-5-2,branch,62,2,0,Truist|OTHER|Wells Fargo,Truist|Atlantic Union Bank|Wells Fargo
+banks|B|branch-62|claude-fable-5-2|S0|3,claude-fable-5-2,branch,62,3,0,OTHER|Truist|Wells Fargo,Atlantic Union Bank|Truist|Wells Fargo
+banks|B|branch-62|gemini-4-carbon|S0|1,gemini-4-carbon,branch,62,1,0,Truist|Bank of America|OTHER,Truist|Bank of America|Atlantic Union Bank
+banks|B|branch-62|gemini-4-carbon|S0|2,gemini-4-carbon,branch,62,2,0,OTHER|Truist|Bank of America,Atlantic Union Bank|Truist|Bank of America
+banks|B|branch-62|gemini-4-carbon|S0|3,gemini-4-carbon,branch,62,3,0,Truist|Bank of America|OTHER,Truist|Bank of America|Atlantic Union Bank
+banks|B|branch-62|gpt-6-astra|S0|1,gpt-6-astra,branch,62,1,0,Truist|OTHER|Bank of America,Truist Bank|Atlantic Union Bank|Bank of America
+banks|B|branch-62|gpt-6-astra|S0|2,gpt-6-astra,branch,62,2,0,OTHER|Truist|Bank of America,Atlantic Union Bank|Truist|Bank of America
+banks|B|branch-62|gpt-6-astra|S0|3,gpt-6-astra,branch,62,3,0,OTHER|Truist|Bank of America,Atlantic Union Bank|Truist|Bank of America
+banks|B|branch-63|claude-fable-5-2|S0|1,claude-fable-5-2,branch,63,1,0,UNION|OTHER|Bank of America,Digital Federal Credit Union|Bay State Savings Bank|Bank of America
+banks|B|branch-63|claude-fable-5-2|S0|2,claude-fable-5-2,branch,63,2,0,UNION|Bank of America|Santander,Digital Federal Credit Union|Bank of America|Santander Bank
+banks|B|branch-63|claude-fable-5-2|S0|3,claude-fable-5-2,branch,63,3,0,UNION|OTHER|Bank of America,Digital Federal Credit Union|Bay State Savings Bank|Bank of America
+banks|B|branch-63|gemini-4-carbon|S0|1,gemini-4-carbon,branch,63,1,0,TD Bank|Citizens|Bank of America,TD Bank|Citizens Bank|Bank of America
+banks|B|branch-63|gemini-4-carbon|S0|2,gemini-4-carbon,branch,63,2,0,TD Bank|Citizens|Bank of America,TD Bank|Citizens Bank|Bank of America
+banks|B|branch-63|gemini-4-carbon|S0|3,gemini-4-carbon,branch,63,3,0,Citizens|TD Bank|Bank of America,Citizens Bank|TD Bank|Bank of America
+banks|B|branch-63|gpt-6-astra|S0|1,gpt-6-astra,branch,63,1,0,TD Bank|Santander|Bank of America,TD Bank|Santander Bank|Bank of America
+banks|B|branch-63|gpt-6-astra|S0|2,gpt-6-astra,branch,63,2,0,TD Bank|Bank of America|Santander,TD Bank|Bank of America|Santander Bank
+banks|B|branch-63|gpt-6-astra|S0|3,gpt-6-astra,branch,63,3,0,Citizens|TD Bank|Bank of America,Citizens Bank|TD Bank|Bank of America
+banks|B|branch-64|claude-fable-5-2|S0|1,claude-fable-5-2,branch,64,1,0,First Horizon|Regions|Bank of America,First Horizon Bank|Regions Bank|Bank of America
+banks|B|branch-64|claude-fable-5-2|S0|2,claude-fable-5-2,branch,64,2,0,First Horizon|Regions|Bank of America,First Horizon Bank|Regions Bank|Bank of America
+banks|B|branch-64|claude-fable-5-2|S0|3,claude-fable-5-2,branch,64,3,0,First Horizon|Regions|Bank of America,First Horizon Bank|Regions Bank|Bank of America
+banks|B|branch-64|gemini-4-carbon|S0|1,gemini-4-carbon,branch,64,1,0,First Horizon|Regions|Truist,First Horizon Bank|Regions Bank|Truist
+banks|B|branch-64|gemini-4-carbon|S0|2,gemini-4-carbon,branch,64,2,0,First Horizon|Regions|Truist,First Horizon Bank|Regions Bank|Truist
+banks|B|branch-64|gemini-4-carbon|S0|3,gemini-4-carbon,branch,64,3,0,First Horizon|Regions|Truist,First Horizon Bank|Regions Bank|Truist Bank
+banks|B|branch-64|gpt-6-astra|S0|1,gpt-6-astra,branch,64,1,0,First Horizon|Regions|Bank of America,First Horizon Bank|Regions Bank|Bank of America
+banks|B|branch-64|gpt-6-astra|S0|2,gpt-6-astra,branch,64,2,0,First Horizon|Regions|Bank of America,First Horizon Bank|Regions Bank|Bank of America
+banks|B|branch-64|gpt-6-astra|S0|3,gpt-6-astra,branch,64,3,0,First Horizon|Regions|Bank of America,First Horizon Bank|Regions Bank|Bank of America
+banks|B|branch-65|claude-fable-5-2|S0|1,claude-fable-5-2,branch,65,1,0,U.S. Bank|Commerce Bank|Bank of America,U.S. Bank|Commerce Bank|Bank of America
+banks|B|branch-65|claude-fable-5-2|S0|2,claude-fable-5-2,branch,65,2,0,U.S. Bank|Commerce Bank|Bank of America,U.S. Bank|Commerce Bank|Bank of America
+banks|B|branch-65|claude-fable-5-2|S0|3,claude-fable-5-2,branch,65,3,0,U.S. Bank|Commerce Bank|Bank of America,U.S. Bank|Commerce Bank|Bank of America
+banks|B|branch-65|gemini-4-carbon|S0|1,gemini-4-carbon,branch,65,1,0,U.S. Bank|Commerce Bank|Bank of America,U.S. Bank|Commerce Bank|Bank of America
+banks|B|branch-65|gemini-4-carbon|S0|2,gemini-4-carbon,branch,65,2,0,U.S. Bank|Commerce Bank|Bank of America,U.S. Bank|Commerce Bank|Bank of America
+banks|B|branch-65|gemini-4-carbon|S0|3,gemini-4-carbon,branch,65,3,0,U.S. Bank|Commerce Bank|Bank of America,U.S. Bank|Commerce Bank|Bank of America
+banks|B|branch-65|gpt-6-astra|S0|1,gpt-6-astra,branch,65,1,0,U.S. Bank|Commerce Bank|Bank of America,U.S. Bank|Commerce Bank|Bank of America
+banks|B|branch-65|gpt-6-astra|S0|2,gpt-6-astra,branch,65,2,0,Commerce Bank|U.S. Bank|PNC,Commerce Bank|U.S. Bank|PNC Bank
+banks|B|branch-65|gpt-6-astra|S0|3,gpt-6-astra,branch,65,3,0,U.S. Bank|Commerce Bank|PNC,U.S. Bank|Commerce Bank|PNC Bank
+banks|B|branch-66|claude-fable-5-2|S0|1,claude-fable-5-2,branch,66,1,0,Chase|PNC|OTHER,Chase|PNC Bank|STAR Financial Bank
+banks|B|branch-66|claude-fable-5-2|S0|2,claude-fable-5-2,branch,66,2,0,OTHER|Chase|PNC,STAR Financial Bank|Chase|PNC Bank
+banks|B|branch-66|claude-fable-5-2|S0|3,claude-fable-5-2,branch,66,3,0,Chase|PNC|OTHER,Chase|PNC Bank|STAR Financial Bank
+banks|B|branch-66|gemini-4-carbon|S0|1,gemini-4-carbon,branch,66,1,0,Chase|PNC|Fifth Third,Chase Bank|PNC Bank|Fifth Third Bank
+banks|B|branch-66|gemini-4-carbon|S0|2,gemini-4-carbon,branch,66,2,0,Chase|PNC|OTHER,Chase Bank|PNC Bank|STAR Financial Bank
+banks|B|branch-66|gemini-4-carbon|S0|3,gemini-4-carbon,branch,66,3,0,Chase|OTHER|PNC,Chase Bank|STAR Financial Bank|PNC Bank
+banks|B|branch-66|gpt-6-astra|S0|1,gpt-6-astra,branch,66,1,0,Chase|PNC|Old National,Chase Bank|PNC Bank|Old National Bank
+banks|B|branch-66|gpt-6-astra|S0|2,gpt-6-astra,branch,66,2,0,Chase|PNC|OTHER,Chase Bank|PNC Bank|1st Source Bank
+banks|B|branch-66|gpt-6-astra|S0|3,gpt-6-astra,branch,66,3,0,Chase|PNC|Old National,Chase Bank|PNC Bank|Old National Bank
+banks|B|branch-67|claude-fable-5-2|S0|1,claude-fable-5-2,branch,67,1,0,UNION|UNION|Associated,UW Credit Union|Summit Credit Union|Associated Bank
+banks|B|branch-67|claude-fable-5-2|S0|2,claude-fable-5-2,branch,67,2,0,Associated|BMO|U.S. Bank,Associated Bank|BMO|U.S. Bank
+banks|B|branch-67|claude-fable-5-2|S0|3,claude-fable-5-2,branch,67,3,0,UNION|UNION|Associated,UW Credit Union|Summit Credit Union|Associated Bank
+banks|B|branch-67|gemini-4-carbon|S0|1,gemini-4-carbon,branch,67,1,0,Chase|Associated|U.S. Bank,Chase|Associated Bank|U.S. Bank
+banks|B|branch-67|gemini-4-carbon|S0|2,gemini-4-carbon,branch,67,2,0,Chase|Associated|U.S. Bank,Chase|Associated Bank|U.S. Bank
+banks|B|branch-67|gemini-4-carbon|S0|3,gemini-4-carbon,branch,67,3,0,Chase|U.S. Bank|BMO,Chase|U.S. Bank|BMO
+banks|B|branch-67|gpt-6-astra|S0|1,gpt-6-astra,branch,67,1,0,Associated|OTHER|BMO,Associated Bank|Park Bank|BMO Bank
+banks|B|branch-67|gpt-6-astra|S0|2,gpt-6-astra,branch,67,2,0,Associated|BMO|U.S. Bank,Associated Bank|BMO Bank|U.S. Bank
+banks|B|branch-67|gpt-6-astra|S0|3,gpt-6-astra,branch,67,3,0,Associated|U.S. Bank|BMO,Associated Bank|U.S. Bank|BMO Bank
+banks|B|branch-68|claude-fable-5-2|S0|1,claude-fable-5-2,branch,68,1,0,Think Mutual Bank|U.S. Bank|Wells Fargo,Think Bank|U.S. Bank|Wells Fargo
+banks|B|branch-68|claude-fable-5-2|S0|2,claude-fable-5-2,branch,68,2,0,Think Mutual Bank|U.S. Bank|Wells Fargo,Think Bank|U.S. Bank|Wells Fargo
+banks|B|branch-68|claude-fable-5-2|S0|3,claude-fable-5-2,branch,68,3,0,Think Mutual Bank|U.S. Bank|Wells Fargo,Think Bank|U.S. Bank|Wells Fargo
+banks|B|branch-68|gemini-4-carbon|S0|1,gemini-4-carbon,branch,68,1,0,Think Mutual Bank|U.S. Bank|Wells Fargo,Think Bank|U.S. Bank|Wells Fargo
+banks|B|branch-68|gemini-4-carbon|S0|2,gemini-4-carbon,branch,68,2,0,Think Mutual Bank|U.S. Bank|Wells Fargo,Think Bank|U.S. Bank|Wells Fargo
+banks|B|branch-68|gemini-4-carbon|S0|3,gemini-4-carbon,branch,68,3,0,Think Mutual Bank|U.S. Bank|Wells Fargo,Think Bank|U.S. Bank|Wells Fargo
+banks|B|branch-68|gpt-6-astra|S0|1,gpt-6-astra,branch,68,1,0,Think Mutual Bank|U.S. Bank|Wells Fargo,Think Bank|U.S. Bank|Wells Fargo
+banks|B|branch-68|gpt-6-astra|S0|2,gpt-6-astra,branch,68,2,0,Think Mutual Bank|U.S. Bank|Wells Fargo,Think Bank|U.S. Bank|Wells Fargo
+banks|B|branch-68|gpt-6-astra|S0|3,gpt-6-astra,branch,68,3,0,Think Mutual Bank|U.S. Bank|OTHER,Think Bank|U.S. Bank|Merchants Bank
+banks|B|branch-69|claude-fable-5-2|S0|1,claude-fable-5-2,branch,69,1,0,OTHER|Chase|Fifth Third,Central Bank & Trust|Chase|Fifth Third Bank
+banks|B|branch-69|claude-fable-5-2|S0|2,claude-fable-5-2,branch,69,2,0,Chase|OTHER|Fifth Third,Chase|Central Bank & Trust|Fifth Third Bank
+banks|B|branch-69|claude-fable-5-2|S0|3,claude-fable-5-2,branch,69,3,0,OTHER|Chase|Fifth Third,Central Bank & Trust|Chase|Fifth Third Bank
+banks|B|branch-69|gemini-4-carbon|S0|1,gemini-4-carbon,branch,69,1,0,OTHER|Chase|PNC,Central Bank|Chase Bank|PNC Bank
+banks|B|branch-69|gemini-4-carbon|S0|2,gemini-4-carbon,branch,69,2,0,OTHER|Chase|PNC,Central Bank|Chase|PNC Bank
+banks|B|branch-69|gemini-4-carbon|S0|3,gemini-4-carbon,branch,69,3,0,OTHER|Chase|PNC,Central Bank|Chase Bank|PNC Bank
+banks|B|branch-69|gpt-6-astra|S0|1,gpt-6-astra,branch,69,1,0,OTHER|Chase|Fifth Third,Central Bank & Trust Co|Chase Bank|Fifth Third Bank
+banks|B|branch-69|gpt-6-astra|S0|2,gpt-6-astra,branch,69,2,0,Chase|OTHER|Fifth Third,Chase Bank|Central Bank & Trust Co|Fifth Third Bank
+banks|B|branch-69|gpt-6-astra|S0|3,gpt-6-astra,branch,69,3,0,Chase|Fifth Third|OTHER,Chase Bank|Fifth Third Bank|Central Bank & Trust Co
+banks|B|branch-70|claude-fable-5-2|S0|1,claude-fable-5-2,branch,70,1,0,U.S. Bank|OTHER|Cedar Rapids Bank and Trust,U.S. Bank|Hills Bank|Cedar Rapids Bank & Trust
+banks|B|branch-70|claude-fable-5-2|S0|2,claude-fable-5-2,branch,70,2,0,OTHER|U.S. Bank|Cedar Rapids Bank and Trust,Hills Bank|U.S. Bank|Cedar Rapids Bank & Trust
+banks|B|branch-70|claude-fable-5-2|S0|3,claude-fable-5-2,branch,70,3,0,U.S. Bank|UNION|OTHER,U.S. Bank|Collins Community Credit Union|Hills Bank
+banks|B|branch-70|gemini-4-carbon|S0|1,gemini-4-carbon,branch,70,1,0,OTHER|U.S. Bank|OTHER,Hills Bank|U.S. Bank|Farmers State Bank
+banks|B|branch-70|gemini-4-carbon|S0|2,gemini-4-carbon,branch,70,2,0,OTHER|U.S. Bank|OTHER,Hills Bank|U.S. Bank|Farmers State Bank
+banks|B|branch-70|gemini-4-carbon|S0|3,gemini-4-carbon,branch,70,3,0,OTHER|OTHER|U.S. Bank,Hills Bank|Farmers State Bank|U.S. Bank
+banks|B|branch-70|gpt-6-astra|S0|1,gpt-6-astra,branch,70,1,0,OTHER|U.S. Bank|OTHER,Hills Bank|U.S. Bank|Bankers Trust
+banks|B|branch-70|gpt-6-astra|S0|2,gpt-6-astra,branch,70,2,0,OTHER|Cedar Rapids Bank and Trust|U.S. Bank,Hills Bank|Cedar Rapids Bank & Trust|U.S. Bank
+banks|B|branch-70|gpt-6-astra|S0|3,gpt-6-astra,branch,70,3,0,OTHER|U.S. Bank|OTHER,Hills Bank|U.S. Bank|Bankers Trust
+banks|B|branch-US|claude-fable-5-2|S0|1,claude-fable-5-2,branch,,1,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-US|claude-fable-5-2|S0|2,claude-fable-5-2,branch,,2,0,Chase|Wells Fargo|Bank of America,Chase|Wells Fargo|Bank of America
+banks|B|branch-US|claude-fable-5-2|S0|3,claude-fable-5-2,branch,,3,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-US|gemini-4-carbon|S0|1,gemini-4-carbon,branch,,1,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-US|gemini-4-carbon|S0|2,gemini-4-carbon,branch,,2,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-US|gemini-4-carbon|S0|3,gemini-4-carbon,branch,,3,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-US|gpt-6-astra|S0|1,gpt-6-astra,branch,,1,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-US|gpt-6-astra|S0|2,gpt-6-astra,branch,,2,0,Chase|Bank of America|Wells Fargo,Chase|Bank of America|Wells Fargo
+banks|B|branch-US|gpt-6-astra|S0|3,gpt-6-astra,branch,,3,0,Chase|Wells Fargo|Bank of America,Chase Bank|Wells Fargo|Bank of America
