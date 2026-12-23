@@ -14,6 +14,51 @@
   "five older models": "v0.48, 142 answers each on 2026-12-03, 20:00 to 20:46 UTC, tag v0.48-L5-acquisition-locked; those asked of gemini-2.5-flash came from gemini-3.5-flash-lite, so it isn't in the panel",
   "three newest models": "v0.66, 2026-12-22, commit 3ce74b44"
  },
- "models": {},
- "note": "models is empty until check_models_v0_68.py --write runs; the collector refuses to start while it is"
+ "models": {
+  "claude-opus-4-5": {
+   "available": true,
+   "http": 200,
+   "served_model": "claude-opus-4-5-20251101",
+   "cost_usd": 0.00017
+  },
+  "gpt-4o": {
+   "available": true,
+   "http": 200,
+   "served_model": "gpt-4o-2024-08-06",
+   "cost_usd": 5.5e-05
+  },
+  "gpt-4o-mini": {
+   "available": true,
+   "http": 200,
+   "served_model": "gpt-4o-mini-2024-07-18",
+   "cost_usd": 3.2999999999999997e-06
+  },
+  "gemini-2.5-flash-lite": {
+   "available": true,
+   "http": 200,
+   "served_model": "gemini-2.5-flash-lite",
+   "cost_usd": 1.2000000000000002e-06
+  },
+  "claude-fable-5-2": {
+   "available": true,
+   "http": 200,
+   "served_model": "claude-fable-5-2",
+   "cost_usd": 0.000984
+  },
+  "gpt-6-astra": {
+   "available": true,
+   "http": 200,
+   "served_model": "gpt-6-astra",
+   "cost_usd": 0.00038
+  },
+  "gemini-4-carbon": {
+   "available": true,
+   "http": 200,
+   "served_model": "gemini-4-carbon",
+   "cost_usd": 0.001864
+  }
+ },
+ "note": "models is empty until check_models_v0_68.py --write runs; the collector refuses to start while it is",
+ "checked_utc": "2026-12-23T14:25:54.557796+00:00",
+ "served_check_utc": "2026-12-23T14:26:18.726424+00:00"
 }
