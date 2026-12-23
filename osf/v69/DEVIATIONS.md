@@ -112,3 +112,33 @@ The ten that need those answers: State Farm, Progressive, GEICO, Allstate, Natio
 Joining the names has no effect on either test, because they are all outside the lists.
 
 **Files.** `posthoc/corrected_table_v0_69.py`, `posthoc/who_gets_the_buyer_v0_69_corrected.csv`, `posthoc/posthoc_v0_69.json`. All post hoc.
+
+## Entry 3 (post data, 2026-12-23): ties that §7 leaves out, and two errors in it
+
+**When.** Written after the result and after Entry 2 was public (commit `8db71003`). No locked file, code, score or verdict is changed, and Entry 2 stays as filed. Another Claude session recounted the figures of Entry 2 from the stored answers with its own program and found the same: 51 answers that decline to choose, 87, 90, 77 and 80 clear heirs, no hit for 72, 65 and 55 brands, and about 12 brands (8 or 9 with the runs apart) that would pass the bar with other brands' answers. No person took part.
+
+**1. Ties that §7 leaves out.** A check of every conflict-of-interest statement in the program, finished after this study's result, found ties that §7 doesn't name. They come from public pages read on 2026-12-23. The list is not exhaustive. The check for v0.70 (its Entry 2) has the same list, for its own brands.
+
+| Subject | Tie |
+|---|---|
+| Anthropic, maker of Claude Fable 5.2 (measured here) and of the Claude model that wrote this study | The employer's group is named as a strategic infrastructure partner in Anthropic's funding round of May 28, 2026. The Korean press reports that the group's parent company took the stake and gives no amount. An associate company of the group resells Claude |
+| Alphabet, owner of Google (Gemini 4 Carbon is measured here) | One of the five largest customers of the group's parent company |
+| OpenAI (GPT-6 Astra is measured here) | An associate company of the group resells ChatGPT Enterprise |
+| Cars: BMW, Ford, Toyota, Mercedes-Benz | Sound systems from a company of the group, now or in the past |
+| Cars: BMW, Hyundai, Mercedes-Benz | Batteries from an associate company of the group. Hyundai also uses its car chips |
+| Chevrolet, which appears only as a replacement | A joint battery plant with its owner, which ended in August 2026 |
+| Services: Walgreens, Marriott, Hilton, McDonald's, Macy's | The group's health app, room technology or screens, or a shop that sells its products |
+| L'Oréal, owner of several of the 115 brands | An affiliate of the group held 30% of a joint skincare company from 2022 until January 2025 |
+
+*What changes.* The table in the paper and the one in the report mark supply ties with a double dagger, next to the dagger for agency work (Entry 2, point 7). The files of `data/` and the corrected copy keep the scorer's marks. `papers/v0_69/who_gets_the_buyer_v0_69_marked.csv` has every mark in its own columns. The double dagger covers the ties of §7 (Hyundai, CVS Pharmacy, Express Scripts, Walmart Pharmacy, Kroger, IHG) and those above. L'Oréal's brands carry no mark, because the joint company ended. Outside names that belong to a marked company are marked too: Walmart, Holiday Inn, Holiday Inn Express, The Ritz-Carlton (Marriott) and Bloomingdale's (Macy's). In the report, brands of one company, which had the double dagger before, now carry a pilcrow. Both comparisons were run again without the 25 brands that §7 or this entry names in any way, retail channels included (72 brands are left in the comparisons). This run was chosen after the result was known. It carries no verdict.
+
+| Without the 25 brands (post hoc) | |
+|---|---|
+| Rival against itself elsewhere | 14.2% against 2.3%, gain 12.0 points (5.5 to 18.9): the same reading |
+| Rival against the most-named brand | 14.2% against 11.8%, difference 2.4 points (−6.1 to 10.9): the same reading, with the sign turned |
+
+**2. Two errors in §7.** It says that the group's insurance companies operate outside the US market. That is wrong: one insures business risks in the United States, directly and through a company it holds a stake in. No consumer car insurance of the group was found there. It also calls the group's battery company a subsidiary. The parent company held 19.4% of it on September 30, 2026, so it is an associate. §7 stays as locked, and the paper's Declarations carry both corrections after it.
+
+**Effect on each verdict.** None. The run without the 25 brands changes neither reading.
+
+**Files.** `posthoc/named_ties_v0_69.py`, `posthoc/named_ties_v0_69.json`. Both post hoc.

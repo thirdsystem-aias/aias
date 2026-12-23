@@ -1,0 +1,48 @@
+{
+ "note": "Post hoc, 23 December 2026. No registered result changes.",
+ "brands_left_out": [
+  "BMW",
+  "Burger King",
+  "CVS Pharmacy",
+  "Choice Hotels",
+  "Costco Pharmacy",
+  "Dunkin'",
+  "Eucerin",
+  "Express Scripts",
+  "Ford",
+  "Hilton",
+  "Hyundai",
+  "IHG",
+  "Kroger",
+  "Kroger Pharmacy",
+  "Macy's",
+  "Marriott",
+  "McDonald's",
+  "Mercedes-Benz",
+  "Nationwide",
+  "Popeyes",
+  "Starbucks",
+  "Subway",
+  "Toyota",
+  "Walgreens",
+  "Walmart Pharmacy"
+ ],
+ "brands": 72,
+ "share_rival": 0.1423611111111111,
+ "share_rival_elsewhere": 0.022591573806851575,
+ "share_biggest": 0.11805555555555555,
+ "lift": {
+  "est": 0.11976953730425953,
+  "lo": 0.05545042020736466,
+  "hi": 0.18894735424683345
+ },
+ "rival_minus_biggest": {
+  "est": 0.024305555555555552,
+  "lo": -0.06134259259259256,
+  "hi": 0.10879629629629632
+ },
+ "reads_as": [
+  "CONFIRMED",
+  "UNDETERMINED"
+ ]
+}
