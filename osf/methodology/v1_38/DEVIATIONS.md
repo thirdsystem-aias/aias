@@ -64,3 +64,22 @@ Logged here before scoring if used: a category left out for missing answers; a w
 **Checked and right:** 34 brands (22 rarely named, 12 never named); 216 new answers for each; the three newest models; the correlation of 0.40; v1.36's rates for both waves; joins by category and key, so the two rows of Rare Beauty can't mix.
 
 **Effect on the verdict.** None exists yet.
+
+## Entry 2 (after the result, 2026-12-23): the order of the deposit and the anchor
+
+**What differs from the plan.** Section 11 puts the deposit at OSF before the anchor file. The anchor was written seconds after the tag was pushed, so that the lock was public before v0.68's first request, and the deposit followed.
+
+| Step (UTC, December 23, 2026) | Time |
+|---|---|
+| Registration committed and tagged (`41e153fa`), then pushed to GitHub | 14:15:00 |
+| Anchor file written (`4affc78b`), then pushed | 14:15:02 |
+| First request of v0.68 | 14:26:24 |
+| Check of the copy at OSF, `methodology/v1_38`: begun, finished (14 of 15 files were already there when this run began, and it added the last one) | 14:38:18, 14:39:46 |
+| Anchor file at OSF: checked, already there | 14:39:56 |
+| v0.68's answers committed; its codes committed | 17:26:13; 17:26:24 |
+
+**What this means.** The tag was on GitHub 11 minutes before the first request. The times in the table come from the clock of the computer that runs the studies. The files at OSF are the tagged ones by SHA-256, plus the anchor. OSF's own file dates put the pre-registration, the manifest, the anchor file and this file there between 14:16:25 and 14:16:46 UTC, ten minutes before the first request. The other eleven files arrived between then and 14:39:37, part of them after it, because OSF was failing. GitHub's own activity record, which isn't written by that computer, has the branch with the registration at 2026-12-23 14:15:01 UTC and the anchor at 14:15:04. The repository is public.
+
+**Contingencies.** None of Entry 0, Part E was used. The scorer ran once.
+
+**Effect on the verdict.** None under the registered rule, which compares the anchor with the first request.
