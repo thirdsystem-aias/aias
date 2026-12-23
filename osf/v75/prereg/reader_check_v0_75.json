@@ -1,0 +1,70 @@
+{
+ "fifth wave, skincare": {
+  "cells": 1296,
+  "same": 1296,
+  "read_here_only": {},
+  "read_there_only": {}
+ },
+ "fifth wave, makeup": {
+  "cells": 1296,
+  "same": 1257,
+  "read_here_only": {
+   "MAC Cosmetics": 6,
+   "NYX Professional Makeup": 6,
+   "e.l.f. Cosmetics": 9,
+   "Giorgio Armani Beauty": 12,
+   "L'Oréal Paris": 4,
+   "Milani Cosmetics": 2
+  },
+  "read_there_only": {}
+ },
+ "fifth wave, premium spirits": {
+  "cells": 1296,
+  "same": 1291,
+  "read_here_only": {
+   "Mezcal Vago": 1,
+   "Bacardi": 3,
+   "St. George Spirits": 1
+  },
+  "read_there_only": {}
+ },
+ "v0.44, car insurance": {
+  "cells": 1242,
+  "same": 1242,
+  "read_here_only": {},
+  "read_there_only": {}
+ },
+ "v0.44, hotels": {
+  "cells": 1080,
+  "same": 1080,
+  "read_here_only": {},
+  "read_there_only": {}
+ },
+ "v1.29, skincare": {
+  "cells": 6264,
+  "same": 6264,
+  "read_here_only": {},
+  "read_there_only": {}
+ },
+ "v1.29, makeup": {
+  "cells": 6264,
+  "same": 6031,
+  "read_here_only": {
+   "NYX Professional Makeup": 56,
+   "e.l.f. Cosmetics": 76,
+   "MAC Cosmetics": 54,
+   "Giorgio Armani Beauty": 17,
+   "L'Oréal Paris": 10,
+   "Milani Cosmetics": 20
+  },
+  "read_there_only": {}
+ },
+ "v1.29, premium spirits": {
+  "cells": 6264,
+  "same": 6262,
+  "read_here_only": {
+   "Mezcal Vago": 2
+  },
+  "read_there_only": {}
+ }
+}

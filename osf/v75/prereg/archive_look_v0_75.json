@@ -1,0 +1,230 @@
+{
+ "note": "Exploratory. Seen before the lock. 28 AI-written situation questions, three categories, 72 brands; the six in use were asked 16 days earlier, of Gemini 4 Argon in place of Carbon.",
+ "situation_questions": {
+  "reliability_6": {
+   "value": 0.8823759662799663,
+   "lo": 0.8293814438273278,
+   "hi": 0.9204882861592256
+  },
+  "reliability_12": {
+   "value": 0.9374487242418027,
+   "lo": 0.9067461629458177,
+   "hi": 0.958505464455899
+  },
+  "reliability_24": {
+   "value": 0.9676959862940736,
+   "lo": 0.9510934716416605,
+   "hi": 0.9787880728906765
+  },
+  "kappa": {
+   "value": 0.4952568602633193,
+   "lo": 0.43839943203724907,
+   "hi": 0.5594883106897833
+  },
+  "kappa_same_questions": {
+   "value": 0.09688531649203388,
+   "lo": 0.0817705347274478,
+   "hi": 0.11479397295185753
+  },
+  "average_gap_6": {
+   "value": 0.2474467120152396,
+   "lo": 0.21809288748303576,
+   "hi": 0.28075136238413856
+  },
+  "average_gap_12": {
+   "value": 0.17497124804829067,
+   "lo": 0.15421495966780924,
+   "hi": 0.1985211921691862
+  },
+  "average_gap_24": {
+   "value": 0.1237233560076198,
+   "lo": 0.10904644374151784,
+   "hi": 0.14037568119206936
+  },
+  "share brand": {
+   "value": 0.35263432184382987,
+   "lo": 0.2638536334243169,
+   "hi": 0.45290873313924734
+  },
+  "share brand x question": {
+   "value": 0.2248268571098864,
+   "lo": 0.17326558170114956,
+   "hi": 0.2864162305348976
+  },
+  "share brand x model": {
+   "value": 0.06744001652791039,
+   "lo": 0.04549572573728482,
+   "hi": 0.09887245749536325
+  },
+  "share brand x question x model": {
+   "value": 0.16452138856782303,
+   "lo": 0.13054671199233625,
+   "hi": 0.20525065622369232
+  },
+  "share runs": {
+   "value": 0.19057741595055028,
+   "lo": 0.15102099105147326,
+   "hi": 0.23759512848033748
+  }
+ },
+ "reliability_by_category": {
+  "skincare": {
+   "6": 0.9030228586972656,
+   "12": 0.9490404748111533,
+   "24": 0.973854044670989
+  },
+  "makeup": {
+   "6": 0.873913503587863,
+   "12": 0.9327148792242933,
+   "24": 0.9651862147391796
+  },
+  "premium spirits": {
+   "6": 0.8701915365547703,
+   "12": 0.9305908186899614,
+   "24": 0.9640476994720522
+  }
+ },
+ "kappa_by_category": {
+  "skincare": 0.5384268183741596,
+  "makeup": 0.5469269511214938,
+  "premium spirits": 0.42033256156598603
+ },
+ "reliability_of_the_six_by_their_own_spread": {
+  "skincare": 0.8873834390152928,
+  "makeup": 0.8687713598450533,
+  "premium spirits": 0.45200883724736124,
+  "hotels": 0.9308285556299293,
+  "car insurance": 0.838655650469122
+ },
+ "kappa_of_the_six": 0.6432858857828846,
+ "hotels_and_car_insurance": {
+  "reliability_6": {
+   "hotels": 0.8866306826700757,
+   "car insurance": 0.9101955891385644
+  },
+  "kappa": 0.5803060704980384,
+  "six_against_situations": {
+   "brands": 41,
+   "current_six_with_bank": 0.9476527449546497,
+   "current_six": 0.9295545085773982,
+   "random_six": 0.9064988977727003,
+   "random_six_lo": 0.8468698708061123,
+   "random_six_hi": 0.9425766365315764,
+   "loss": -0.023055610804697868,
+   "p": 0.7804
+  },
+  "by_category": {
+   "hotels": {
+    "brands": 20,
+    "current_six_with_bank": 0.9660178163632098,
+    "current_six": 0.9554763735831661,
+    "random_six": 0.9720911157976906,
+    "random_six_lo": 0.8536166626164362,
+    "random_six_hi": 0.99098334596337,
+    "loss": 0.016614742214524525,
+    "p": 0.245
+   },
+   "car insurance": {
+    "brands": 21,
+    "current_six_with_bank": 0.933499066497605,
+    "current_six": 0.9134969655785341,
+    "random_six": 0.8621030544837,
+    "random_six_lo": 0.8056175307987244,
+    "random_six_hi": 0.9206190976124653,
+    "loss": -0.051393911094834155,
+    "p": 0.837
+   }
+  }
+ },
+ "by_set": {
+  "first_author": {
+   "reliability_6": 0.8180046690406493,
+   "kappa": 0.5466592272283441
+  },
+  "second_author": {
+   "reliability_6": 0.9363319503070113,
+   "kappa": 0.40113062304546543
+  }
+ },
+ "transfer": {
+  "first_against_second_author": {
+   "held": 0.8793103448275862,
+   "brands": 58,
+   "by_category": [
+    0.8823529411764706,
+    0.8181818181818182,
+    0.9473684210526315
+   ],
+   "difference_against_expected": 2.6893549505167837,
+   "style": 0.05976175919023123
+  },
+  "six_against_all_situations": {
+   "held": 0.6825396825396826,
+   "brands": 63,
+   "by_category": [
+    0.6842105263157895,
+    0.782608695652174,
+    0.5714285714285714
+   ],
+   "difference_against_expected": 3.5711632586314552,
+   "style": 0.12885456027262931
+  }
+ },
+ "six_against_situations": {
+  "brands": 72,
+  "current_six_with_bank": 0.725396111923034,
+  "current_six": 0.7243134619447467,
+  "random_six": 0.8769723086609257,
+  "random_six_lo": 0.8094202022764589,
+  "random_six_hi": 0.921208272332935,
+  "loss": 0.15265884671617902,
+  "p": 0.0
+ },
+ "six_against_situations_without_gemini": {
+  "brands": 72,
+  "current_six_with_bank": 0.6959476467723952,
+  "current_six": 0.6961228182611352,
+  "random_six": 0.9043694087150455,
+  "random_six_lo": 0.8503093154249978,
+  "random_six_hi": 0.9408352021964558,
+  "loss": 0.20824659045391025,
+  "p": 0.0
+ },
+ "six_against_situations_by_category": {
+  "skincare": {
+   "brands": 24,
+   "current_six_with_bank": 0.8532560214094559,
+   "current_six": 0.8536024996337456,
+   "random_six": 0.8453558257934771,
+   "random_six_lo": 0.6823247262821155,
+   "random_six_hi": 0.9326904819280316,
+   "loss": -0.008246673840268448,
+   "p": 0.569
+  },
+  "makeup": {
+   "brands": 24,
+   "current_six_with_bank": 0.8381595955442803,
+   "current_six": 0.8355669073266647,
+   "random_six": 0.8680256852537027,
+   "random_six_lo": 0.7358200685122666,
+   "random_six_hi": 0.9385038955582377,
+   "loss": 0.032458777927037996,
+   "p": 0.281
+  },
+  "premium spirits": {
+   "brands": 24,
+   "current_six_with_bank": 0.48649845897348315,
+   "current_six": 0.48643903616512474,
+   "random_six": 0.9322984710398347,
+   "random_six_lo": 0.8698800216732896,
+   "random_six_hi": 0.9683600826010456,
+   "loss": 0.4458594348747099,
+   "p": 0.0
+  }
+ },
+ "coverage_6": {
+  "skincare": 0.9478823529411765,
+  "makeup": 0.9356363636363636,
+  "premium spirits": 0.9805263157894737
+ }
+}

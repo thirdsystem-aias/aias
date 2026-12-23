@@ -1,0 +1,266 @@
+{
+ "worlds_per_row": 100,
+ "draws": 400,
+ "rows": [
+  {
+   "world": "Like the archive; the six are typical",
+   "true_reliability_6": 0.854,
+   "true_kappa": 0.494,
+   "reliability_6": 0.846,
+   "kappa": 0.496,
+   "interval_holds_reliability": 0.96,
+   "interval_holds_kappa": 0.97,
+   "loss": -0.001,
+   "held_other_author": 0.963,
+   "H_Typical": {
+    "CONFIRMED": 0.9,
+    "MARGINAL": 0.06,
+    "FALSIFIED": 0.04
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.97,
+    "MARGINAL": 0.03,
+    "FALSIFIED": 0.0
+   },
+   "H_Six": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Like the archive; the six lean a little their own way",
+   "true_reliability_6": 0.857,
+   "true_kappa": 0.499,
+   "reliability_6": 0.843,
+   "kappa": 0.496,
+   "interval_holds_reliability": 0.91,
+   "interval_holds_kappa": 0.98,
+   "loss": 0.039,
+   "held_other_author": 0.959,
+   "H_Typical": {
+    "CONFIRMED": 0.57,
+    "MARGINAL": 0.26,
+    "FALSIFIED": 0.17
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.98,
+    "MARGINAL": 0.02,
+    "FALSIFIED": 0.0
+   },
+   "H_Six": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Like the archive; the six lean more",
+   "true_reliability_6": 0.858,
+   "true_kappa": 0.497,
+   "reliability_6": 0.847,
+   "kappa": 0.495,
+   "interval_holds_reliability": 0.98,
+   "interval_holds_kappa": 0.99,
+   "loss": 0.093,
+   "held_other_author": 0.963,
+   "H_Typical": {
+    "CONFIRMED": 0.22,
+    "MARGINAL": 0.19,
+    "FALSIFIED": 0.59
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.99,
+    "MARGINAL": 0.01,
+    "FALSIFIED": 0.0
+   },
+   "H_Six": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Like the archive; the six ask for other brands",
+   "true_reliability_6": 0.857,
+   "true_kappa": 0.497,
+   "reliability_6": 0.843,
+   "kappa": 0.497,
+   "interval_holds_reliability": 0.95,
+   "interval_holds_kappa": 1.0,
+   "loss": 0.209,
+   "held_other_author": 0.964,
+   "H_Typical": {
+    "CONFIRMED": 0.02,
+    "MARGINAL": 0.03,
+    "FALSIFIED": 0.95
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.98,
+    "MARGINAL": 0.02,
+    "FALSIFIED": 0.0
+   },
+   "H_Six": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Like the archive; the other author leans a little",
+   "true_reliability_6": 0.855,
+   "true_kappa": 0.499,
+   "reliability_6": 0.841,
+   "kappa": 0.494,
+   "interval_holds_reliability": 0.94,
+   "interval_holds_kappa": 0.95,
+   "loss": -0.002,
+   "held_other_author": 0.83,
+   "H_Typical": {
+    "CONFIRMED": 0.93,
+    "MARGINAL": 0.05,
+    "FALSIFIED": 0.02
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.02,
+    "MARGINAL": 0.77,
+    "FALSIFIED": 0.21
+   },
+   "H_Six": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Like the archive; the other author leans more",
+   "true_reliability_6": 0.856,
+   "true_kappa": 0.494,
+   "reliability_6": 0.843,
+   "kappa": 0.495,
+   "interval_holds_reliability": 0.93,
+   "interval_holds_kappa": 0.97,
+   "loss": 0.006,
+   "held_other_author": 0.707,
+   "H_Typical": {
+    "CONFIRMED": 0.88,
+    "MARGINAL": 0.09,
+    "FALSIFIED": 0.03
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.01,
+    "FALSIFIED": 0.99
+   },
+   "H_Six": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Like the archive; the other author asks for other brands",
+   "true_reliability_6": 0.863,
+   "true_kappa": 0.496,
+   "reliability_6": 0.844,
+   "kappa": 0.497,
+   "interval_holds_reliability": 0.88,
+   "interval_holds_kappa": 0.98,
+   "loss": 0.003,
+   "held_other_author": 0.52,
+   "H_Typical": {
+    "CONFIRMED": 0.88,
+    "MARGINAL": 0.09,
+    "FALSIFIED": 0.03
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 1.0
+   },
+   "H_Six": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "The question matters more",
+   "true_reliability_6": 0.618,
+   "true_kappa": 0.607,
+   "reliability_6": 0.6,
+   "kappa": 0.604,
+   "interval_holds_reliability": 0.98,
+   "interval_holds_kappa": 0.98,
+   "loss": 0.012,
+   "held_other_author": 0.951,
+   "H_Typical": {
+    "CONFIRMED": 0.69,
+    "MARGINAL": 0.29,
+    "FALSIFIED": 0.02
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.98,
+    "MARGINAL": 0.02,
+    "FALSIFIED": 0.0
+   },
+   "H_Six": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.34,
+    "FALSIFIED": 0.66
+   }
+  },
+  {
+   "world": "The question decides most of it",
+   "true_reliability_6": 0.43,
+   "true_kappa": 0.636,
+   "reliability_6": 0.418,
+   "kappa": 0.631,
+   "interval_holds_reliability": 0.99,
+   "interval_holds_kappa": 0.99,
+   "loss": 0.007,
+   "held_other_author": 0.954,
+   "H_Typical": {
+    "CONFIRMED": 0.65,
+    "MARGINAL": 0.34,
+    "FALSIFIED": 0.01
+   },
+   "H_Transfer": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Six": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Two categories where the question matters far more",
+   "true_reliability_6": 0.725,
+   "true_kappa": 0.636,
+   "reliability_6": 0.711,
+   "kappa": 0.64,
+   "interval_holds_reliability": 0.95,
+   "interval_holds_kappa": 0.95,
+   "loss": 0.003,
+   "held_other_author": 0.949,
+   "H_Typical": {
+    "CONFIRMED": 0.86,
+    "MARGINAL": 0.12,
+    "FALSIFIED": 0.02
+   },
+   "H_Transfer": {
+    "CONFIRMED": 0.98,
+    "MARGINAL": 0.02,
+    "FALSIFIED": 0.0
+   },
+   "H_Six": {
+    "CONFIRMED": 0.65,
+    "MARGINAL": 0.35,
+    "FALSIFIED": 0.0
+   }
+  }
+ ]
+}
