@@ -1,0 +1,296 @@
+{
+ "worlds_a_row": 300,
+ "weight_of_the_change_known_before": {
+  "recent": 0.349
+ },
+ "rows": [
+  {
+   "world": "names with no regard to sales",
+   "H_Shelf": {
+    "mean": -0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.013,
+    "FALSIFIED": 0.987,
+    "confirmed_by_the_main_interval_alone": 0.0
+   },
+   "H_Next": {
+    "mean": -0.0,
+    "CONFIRMED": 0.017,
+    "UNDETERMINED": 0.21,
+    "FALSIFIED": 0.773,
+    "confirmed_by_the_main_interval_alone": 0.017
+   },
+   "H_Upmarket": {
+    "mean": -0.0,
+    "CONFIRMED": 0.02,
+    "UNDETERMINED": 0.19,
+    "FALSIFIED": 0.79,
+    "confirmed_by_the_main_interval_alone": 0.02
+   }
+  },
+  {
+   "world": "follows price and nothing else",
+   "H_Shelf": {
+    "mean": -0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 1.0,
+    "confirmed_by_the_main_interval_alone": 0.0
+   },
+   "H_Next": {
+    "mean": -0.01,
+    "CONFIRMED": 0.023,
+    "UNDETERMINED": 0.187,
+    "FALSIFIED": 0.79,
+    "confirmed_by_the_main_interval_alone": 0.023
+   },
+   "H_Upmarket": {
+    "mean": 0.67,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 1.0
+   }
+  },
+  {
+   "world": "follows sales a little (0.3)",
+   "H_Shelf": {
+    "mean": 0.28,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.97,
+    "FALSIFIED": 0.03,
+    "confirmed_by_the_main_interval_alone": 0.0
+   },
+   "H_Next": {
+    "mean": 0.0,
+    "CONFIRMED": 0.033,
+    "UNDETERMINED": 0.2,
+    "FALSIFIED": 0.767,
+    "confirmed_by_the_main_interval_alone": 0.033
+   },
+   "H_Upmarket": {
+    "mean": 0.0,
+    "CONFIRMED": 0.023,
+    "UNDETERMINED": 0.19,
+    "FALSIFIED": 0.787,
+    "confirmed_by_the_main_interval_alone": 0.023
+   }
+  },
+  {
+   "world": "follows sales (0.5)",
+   "H_Shelf": {
+    "mean": 0.47,
+    "CONFIRMED": 0.703,
+    "UNDETERMINED": 0.297,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.703
+   },
+   "H_Next": {
+    "mean": -0.0,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.21,
+    "FALSIFIED": 0.78,
+    "confirmed_by_the_main_interval_alone": 0.01
+   },
+   "H_Upmarket": {
+    "mean": 0.0,
+    "CONFIRMED": 0.03,
+    "UNDETERMINED": 0.193,
+    "FALSIFIED": 0.777,
+    "confirmed_by_the_main_interval_alone": 0.03
+   }
+  },
+  {
+   "world": "follows sales closely (0.8)",
+   "H_Shelf": {
+    "mean": 0.77,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 1.0
+   },
+   "H_Next": {
+    "mean": -0.0,
+    "CONFIRMED": 0.017,
+    "UNDETERMINED": 0.257,
+    "FALSIFIED": 0.727,
+    "confirmed_by_the_main_interval_alone": 0.017
+   },
+   "H_Upmarket": {
+    "mean": 0.01,
+    "CONFIRMED": 0.033,
+    "UNDETERMINED": 0.263,
+    "FALSIFIED": 0.703,
+    "confirmed_by_the_main_interval_alone": 0.033
+   }
+  },
+  {
+   "world": "follows past growth",
+   "H_Shelf": {
+    "mean": 0.41,
+    "CONFIRMED": 0.31,
+    "UNDETERMINED": 0.69,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.31
+   },
+   "H_Next": {
+    "mean": -0.0,
+    "CONFIRMED": 0.02,
+    "UNDETERMINED": 0.237,
+    "FALSIFIED": 0.743,
+    "confirmed_by_the_main_interval_alone": 0.02
+   },
+   "H_Upmarket": {
+    "mean": 0.02,
+    "CONFIRMED": 0.02,
+    "UNDETERMINED": 0.253,
+    "FALSIFIED": 0.727,
+    "confirmed_by_the_main_interval_alone": 0.02
+   }
+  },
+  {
+   "world": "follows the growth of the last months before the answers",
+   "H_Shelf": {
+    "mean": 0.4,
+    "CONFIRMED": 0.217,
+    "UNDETERMINED": 0.783,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.217
+   },
+   "H_Next": {
+    "mean": 0.0,
+    "CONFIRMED": 0.023,
+    "UNDETERMINED": 0.257,
+    "FALSIFIED": 0.72,
+    "confirmed_by_the_main_interval_alone": 0.023
+   },
+   "H_Upmarket": {
+    "mean": 0.06,
+    "CONFIRMED": 0.053,
+    "UNDETERMINED": 0.48,
+    "FALSIFIED": 0.467,
+    "confirmed_by_the_main_interval_alone": 0.053
+   }
+  },
+  {
+   "world": "knows of growth to come, for other reasons",
+   "H_Shelf": {
+    "mean": 0.38,
+    "CONFIRMED": 0.133,
+    "UNDETERMINED": 0.867,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.133
+   },
+   "H_Next": {
+    "mean": 0.16,
+    "CONFIRMED": 0.57,
+    "UNDETERMINED": 0.35,
+    "FALSIFIED": 0.08,
+    "confirmed_by_the_main_interval_alone": 0.57
+   },
+   "H_Upmarket": {
+    "mean": 0.01,
+    "CONFIRMED": 0.017,
+    "UNDETERMINED": 0.243,
+    "FALSIFIED": 0.74,
+    "confirmed_by_the_main_interval_alone": 0.017
+   }
+  },
+  {
+   "world": "avoids home brands and store brands, else no regard to sales",
+   "H_Shelf": {
+    "mean": 0.06,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.077,
+    "FALSIFIED": 0.923,
+    "confirmed_by_the_main_interval_alone": 0.0
+   },
+   "H_Next": {
+    "mean": 0.0,
+    "CONFIRMED": 0.033,
+    "UNDETERMINED": 0.217,
+    "FALSIFIED": 0.75,
+    "confirmed_by_the_main_interval_alone": 0.033
+   },
+   "H_Upmarket": {
+    "mean": 0.08,
+    "CONFIRMED": 0.153,
+    "UNDETERMINED": 0.52,
+    "FALSIFIED": 0.327,
+    "confirmed_by_the_main_interval_alone": 0.153
+   }
+  },
+  {
+   "world": "growth follows naming a little (0.2)",
+   "H_Shelf": {
+    "mean": 0.37,
+    "CONFIRMED": 0.11,
+    "UNDETERMINED": 0.89,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.11
+   },
+   "H_Next": {
+    "mean": 0.18,
+    "CONFIRMED": 0.647,
+    "UNDETERMINED": 0.307,
+    "FALSIFIED": 0.047,
+    "confirmed_by_the_main_interval_alone": 0.647
+   },
+   "H_Upmarket": {
+    "mean": 0.0,
+    "CONFIRMED": 0.02,
+    "UNDETERMINED": 0.217,
+    "FALSIFIED": 0.763,
+    "confirmed_by_the_main_interval_alone": 0.02
+   }
+  },
+  {
+   "world": "growth follows naming (0.3)",
+   "H_Shelf": {
+    "mean": 0.38,
+    "CONFIRMED": 0.17,
+    "UNDETERMINED": 0.827,
+    "FALSIFIED": 0.003,
+    "confirmed_by_the_main_interval_alone": 0.17
+   },
+   "H_Next": {
+    "mean": 0.28,
+    "CONFIRMED": 0.953,
+    "UNDETERMINED": 0.043,
+    "FALSIFIED": 0.003,
+    "confirmed_by_the_main_interval_alone": 0.953
+   },
+   "H_Upmarket": {
+    "mean": -0.0,
+    "CONFIRMED": 0.027,
+    "UNDETERMINED": 0.203,
+    "FALSIFIED": 0.77,
+    "confirmed_by_the_main_interval_alone": 0.027
+   }
+  },
+  {
+   "world": "growth follows naming (0.4)",
+   "H_Shelf": {
+    "mean": 0.37,
+    "CONFIRMED": 0.153,
+    "UNDETERMINED": 0.843,
+    "FALSIFIED": 0.003,
+    "confirmed_by_the_main_interval_alone": 0.153
+   },
+   "H_Next": {
+    "mean": 0.37,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 1.0
+   },
+   "H_Upmarket": {
+    "mean": -0.0,
+    "CONFIRMED": 0.023,
+    "UNDETERMINED": 0.193,
+    "FALSIFIED": 0.783,
+    "confirmed_by_the_main_interval_alone": 0.023
+   }
+  }
+ ]
+}
