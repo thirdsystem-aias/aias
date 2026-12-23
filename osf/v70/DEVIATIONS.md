@@ -85,3 +85,22 @@ Logged here before scoring if used: a stopped model; the pause; the cost stop; l
 - Fifty names, ten lists, three models, the questions, the seeds and the cost limits.
 - The bars of 0.50, 0.30, 0.40, 0.20 and 0.90. They are conventions, read on the point estimate, and the text says so. A stricter rule with intervals was tried: it changed nothing for `H_Order` and cut the power of `H_Size` from 35% to 15% at a true correlation of 0.4.
 - Parts A to E of Entry 0 keep the numbers of their date (99 brands).
+
+## Entry 2 (after the lock, before any call, 2026-12-23): ties that §8 leaves out
+
+**Found.** A check of every conflict-of-interest statement in the program, finished after the tag and before the first call, found ties that §8 doesn't name. They come from public pages read on December 23, 2026. The list is not exhaustive.
+
+| Subject | Tie |
+|---|---|
+| Anthropic, maker of Claude Fable 5.2 (measured here) and of the Claude model that wrote this study | The employer's group is named as a strategic infrastructure partner in Anthropic's funding round of May 28, 2026. The Korean press reports that the group's parent company took the stake and gives no amount. An associate company of the group resells Claude |
+| Alphabet, owner of Google (Gemini 4 Carbon is measured here) | One of the five largest customers of the group's parent company |
+| OpenAI (GPT-6 Astra is measured here) | An associate company of the group resells ChatGPT Enterprise |
+| Cars: Cadillac, Ford, Volkswagen, Polestar, Toyota, BMW | Sound systems from a company of the group |
+| Cars: Hyundai, BMW, Mercedes-Benz, Rivian, Lucid, Chevrolet, Cadillac | Batteries, present or past, from an associate company of the group, or a joint plant that ended in August 2026. Hyundai also uses its car chips |
+| Services: Walgreens, Marriott, Hilton, McDonald's, Macy's | The group's health app, room technology or screens, or a shop that sells its products |
+| Car insurance | §8 says that the group's insurance companies operate outside the US. That is wrong: one insures business risks in the US. No consumer car insurance of the group was found |
+| Battery company | §8 calls it a subsidiary. The parent company holds 19.4%, so it is an associate |
+
+**What changes.** No question, brand, model, bar or rule changes. The marks in the table of the scorer don't cover these brands, because the code is locked. Before the table is published, the brands above are marked too. Both primary results are also given without every brand named here or in §8, and without each model in turn. Those extra runs are declared now, before any answer exists, and carry no verdict.
+
+**Effect on the verdicts.** None: no answer existed when this was written.
