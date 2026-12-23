@@ -138,3 +138,9 @@ The kit first let calls start on January 4, 2027, because it was planned to come
 ## Entry 6 (ex ante, 2026-12-23, after the tag and before the first request): a clearer sentence on the separate test
 
 §9 and Entry 4 say that the fourth session tested the reader of answers "on 166 made-up answers that it had coded by hand". No person coded them. The session had written and coded the 166 answers itself, 118 of them before it opened the reader's code and 48 after. The figures don't change. The locked text stays as it is, and the paper uses this wording.
+
+## Entry 7 (after the result, 2026-12-23): two notes for the record
+
+**The model check.** The free check that the three models are served ran at 18:00 UTC, just before the first request, and passed for all three. After the last answer the collection was started again, as the plan asks, to resend failed calls. There were none. That second start ran the check again and overwrote `data/v71_availability.json`, so the file carries the later time. Every one of the 1,296 answers names the model asked for.
+
+**A limit found by an independent check after scoring.** A separate session of Claude (Opus 5.6) reproduced every figure with a program of its own. It also built a made-up model that knows only a bank's share in the rest of the state. That model passes the registered tests, so they can't tell knowledge of the city from knowledge of the state. The table of made-up worlds in the plan had no such world, and its rate of false passes holds only for the worlds that were tried. Two checks made after the result point below the state level. They are in the paper, labeled as post hoc. No verdict changes.
