@@ -64,3 +64,11 @@ Read with the free account call before the lock: 1,000 searches left on the auth
 **Topics removed by the registered rule** (title or type names a single model, another product, a place or a person): Church's Chicken (the topic is a fashion brand), Wingstop and Krispy Krunchy Chicken (each topic is a single restaurant). They have no term and leave the analysis, question 1 included. With Lincoln and Mini, five units leave (44 makes and 47 chains remain). Lincoln's second look-up returned "Lincoln", type "Luxury vehicles company". The locked code does not match the plural "vehicles", though the text could admit it. The code's result was kept. A separate Claude session checked this entry and the script against the registration before any volume was requested.
 
 **What had been seen.** Titles and types of topics only. No search volume had been requested, and no statistic of this study had been computed. The registration, its rules, the scorer and the locked scripts are unchanged.
+
+## Entry 3: a related look at cars, recorded before scoring (December 23, 2026)
+
+**What was seen.** On December 23, 2026, between the first and second search-volume pulls and before any scoring, a separate exploratory note was written for the program. For 11 car brands it divided a brand's share of AI recommendations by its share of 2025 US sales value. The AI side came from the first round of the automotive study (v0.22, May 2026, 18 answers from six older models). The sales side came from the public figures already shown in the program's AIAS Shift tool. The note computed no correlation and no test. It opened none of the AI answers this study scores and none of its search volumes.
+
+**What it could affect.** The people and tools preparing this study now know, for those 11 brands, how AI recommendations in May compared with sales. The registration, the rules, the scorer and the unit list were locked on December 22, before the note, and are unchanged. The scorer runs once, as registered.
+
+**Effect on verdicts.** None can be stated: nothing has been scored. The paper will name this look in its limitations.
