@@ -88,3 +88,11 @@ The State's page for "Iowa Liquor Sales, 2026" (https://data.iowa.gov/catalog/da
 ## Entry 5 (ex ante, 2026-12-23): the first day of the window
 
 The kit first let calls start on January 11, 2027, only because it was planned to come after the studies before it in the queue. Nothing in the design needs January. The answers only have to come before February 1, 2027, the first day of sales that `H_Next` counts, and that limit stays. The newest change in share, the control of `H_Next`, ends in November 2026 and lies before the answers in either case. The first allowed moment is now December 23, 2026, 18:00 UTC, as in v0.71. The 72 hours for all calls and the rule of one paid collection at a time stay as they were. The sentences that named January were reworded. The change came before the lock and before any answer. No question, brand, model, bar or test changes.
+
+## Entry 6 (after the result, 2026-12-23): a pause that was skipped
+
+The run sheet says to stop before scoring if more than five answers hold no brand of the registry, to read the names in those answers, and to write an entry before any fix. There were 60 of 480. The coordinating session's script went on and scored, and the 60 were read a few minutes later.
+
+They are read correctly, and nothing was fixed. 44 are about rum, 15 about tequila and 1 about Canadian whisky. Each gives five real brands that aren't among the best sellers in Iowa's file, such as Appleton Estate, Mount Gay and El Dorado for rum, and Fortaleza, Tequila Ocho and G4 for tequila. The registry holds only best sellers, and §2 and the limits say that names outside it count as OTHER. The coder and the scorer are the locked ones, and the scorer ran once.
+
+**Effect on verdicts.** None.
