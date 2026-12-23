@@ -89,3 +89,9 @@ What it repaired: a picture before a name, "&" written as code, names such as "H
 ## Entry 4 (ex ante, 2026-12-23): the first day of the window
 
 The kit first let calls start on January 11, 2027, only because it was planned to come after the studies before it in the queue. Nothing in the design needs January. The answers only have to come before the second quarter of 2027, and the last day stays. One thing changes in how `H_Growth` reads: the first quarter of 2027, its control, now lies wholly after answers given in 2026. It still carries what had happened to a company's sales by the end of 2026, which is what it is there for, and it also takes out any gain of those first three months. That makes a pass harder. The first allowed moment is now December 23, 2026, 18:00 UTC, as in v0.71. The 72 hours for all calls and the rule of one paid collection at a time stay as they were. The sentences that named January were reworded. The change came before the lock and before any answer. No question, brand, model, bar or test changes.
+
+## Entry 5 (after coding and before scoring, 2026-12-23): 41 answers without a listed brand
+
+The run sheet says to stop before scoring if more than five answers hold no brand of the registry. There are 41 of 480: 27 about supermarkets, 6 about car insurance, 6 about furniture and 2 about clothing. The coordinating session (Claude, Opus 5.6) read the column `lines` of all 41 and compared every name with the registry's list for that industry.
+
+No layout was misread. The names are real companies that aren't in the list for that industry, because they are private, belong to a larger group, are foreign, or sell under several names or in another industry of the study. Examples are Aldi, Trader Joe's, Kroger, WinCo Foods, State Farm, USAA, Amica, IKEA, Crate & Barrel, Patagonia and Uniqlo. In supermarkets the list has only six chains, and AI often names none of them. Nothing was changed in the coder or in the codes.
