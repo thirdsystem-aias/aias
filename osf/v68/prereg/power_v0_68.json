@@ -1,0 +1,414 @@
+{
+ "worlds_per_row": 400,
+ "bootstrap_draws": 500,
+ "rows": [
+  {
+   "world": "Nothing changes: the new models name brands as the old ones do",
+   "statistic": "score",
+   "brands": 55.6,
+   "across": 0.663,
+   "again": 0.665,
+   "drop": 0.001,
+   "CONFIRMED": 0.01,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.13,
+   "FALSIFIED": 0.86,
+   "carry": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Nothing changes: the new models name brands as the old ones do",
+   "statistic": "ratio",
+   "brands": 70.0,
+   "across": 0.686,
+   "again": 0.687,
+   "drop": 0.001,
+   "CONFIRMED": 0.007,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.025,
+   "FALSIFIED": 0.968,
+   "carry": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Nothing changes: the new models name brands as the old ones do",
+   "statistic": "kappa",
+   "brands": 70.0,
+   "across": 0.701,
+   "again": 0.702,
+   "drop": 0.001,
+   "CONFIRMED": 0.0,
+   "SMALL CHANGE": 0.005,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.995,
+   "carry": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Nine brands in ten keep their pattern",
+   "statistic": "score",
+   "brands": 53.2,
+   "across": 0.623,
+   "again": 0.666,
+   "drop": 0.043,
+   "CONFIRMED": 0.072,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.47,
+   "FALSIFIED": 0.458,
+   "carry": {
+    "CONFIRMED": 0.96,
+    "MARGINAL": 0.04,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Nine brands in ten keep their pattern",
+   "statistic": "ratio",
+   "brands": 67.7,
+   "across": 0.634,
+   "again": 0.688,
+   "drop": 0.054,
+   "CONFIRMED": 0.163,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.455,
+   "FALSIFIED": 0.383,
+   "carry": {
+    "CONFIRMED": 0.988,
+    "MARGINAL": 0.013,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Nine brands in ten keep their pattern",
+   "statistic": "kappa",
+   "brands": 67.7,
+   "across": 0.64,
+   "again": 0.704,
+   "drop": 0.064,
+   "CONFIRMED": 0.195,
+   "SMALL CHANGE": 0.01,
+   "UNDETERMINED": 0.278,
+   "FALSIFIED": 0.517,
+   "carry": {
+    "CONFIRMED": 0.99,
+    "MARGINAL": 0.01,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Three brands in four keep it",
+   "statistic": "score",
+   "brands": 50.2,
+   "across": 0.544,
+   "again": 0.662,
+   "drop": 0.118,
+   "CONFIRMED": 0.335,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.56,
+   "FALSIFIED": 0.105,
+   "carry": {
+    "CONFIRMED": 0.728,
+    "MARGINAL": 0.265,
+    "FALSIFIED": 0.007
+   }
+  },
+  {
+   "world": "Three brands in four keep it",
+   "statistic": "ratio",
+   "brands": 64.7,
+   "across": 0.548,
+   "again": 0.685,
+   "drop": 0.137,
+   "CONFIRMED": 0.652,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.292,
+   "FALSIFIED": 0.055,
+   "carry": {
+    "CONFIRMED": 0.735,
+    "MARGINAL": 0.263,
+    "FALSIFIED": 0.003
+   }
+  },
+  {
+   "world": "Three brands in four keep it",
+   "statistic": "kappa",
+   "brands": 64.7,
+   "across": 0.544,
+   "again": 0.711,
+   "drop": 0.168,
+   "CONFIRMED": 0.802,
+   "SMALL CHANGE": 0.007,
+   "UNDETERMINED": 0.13,
+   "FALSIFIED": 0.06,
+   "carry": {
+    "CONFIRMED": 0.728,
+    "MARGINAL": 0.27,
+    "FALSIFIED": 0.003
+   }
+  },
+  {
+   "world": "Half of the brands keep it",
+   "statistic": "score",
+   "brands": 44.1,
+   "across": 0.395,
+   "again": 0.665,
+   "drop": 0.269,
+   "CONFIRMED": 0.845,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.155,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.2,
+    "MARGINAL": 0.6,
+    "FALSIFIED": 0.2
+   }
+  },
+  {
+   "world": "Half of the brands keep it",
+   "statistic": "ratio",
+   "brands": 59.0,
+   "across": 0.38,
+   "again": 0.683,
+   "drop": 0.303,
+   "CONFIRMED": 0.983,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.018,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.12,
+    "MARGINAL": 0.66,
+    "FALSIFIED": 0.22
+   }
+  },
+  {
+   "world": "Half of the brands keep it",
+   "statistic": "kappa",
+   "brands": 59.0,
+   "across": 0.373,
+   "again": 0.721,
+   "drop": 0.348,
+   "CONFIRMED": 0.998,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.003,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.107,
+    "MARGINAL": 0.65,
+    "FALSIFIED": 0.242
+   }
+  },
+  {
+   "world": "The change seen in the archive is all due to the models",
+   "statistic": "score",
+   "brands": 50.7,
+   "across": 0.223,
+   "again": 0.633,
+   "drop": 0.41,
+   "CONFIRMED": 1.0,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.107,
+    "FALSIFIED": 0.892
+   }
+  },
+  {
+   "world": "The change seen in the archive is all due to the models",
+   "statistic": "ratio",
+   "brands": 65.4,
+   "across": 0.157,
+   "again": 0.663,
+   "drop": 0.505,
+   "CONFIRMED": 1.0,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.005,
+    "FALSIFIED": 0.995
+   }
+  },
+  {
+   "world": "The change seen in the archive is all due to the models",
+   "statistic": "kappa",
+   "brands": 65.4,
+   "across": 0.269,
+   "again": 0.712,
+   "drop": 0.443,
+   "CONFIRMED": 1.0,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.25,
+    "FALSIFIED": 0.75
+   }
+  },
+  {
+   "world": "Same questions and naming rates, model names dealt again",
+   "statistic": "score",
+   "brands": 55.6,
+   "across": 0.269,
+   "again": 0.573,
+   "drop": 0.304,
+   "CONFIRMED": 0.983,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.018,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.025,
+    "MARGINAL": 0.352,
+    "FALSIFIED": 0.623
+   }
+  },
+  {
+   "world": "Same questions and naming rates, model names dealt again",
+   "statistic": "ratio",
+   "brands": 70.1,
+   "across": 0.209,
+   "again": 0.601,
+   "drop": 0.392,
+   "CONFIRMED": 1.0,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.005,
+    "MARGINAL": 0.242,
+    "FALSIFIED": 0.752
+   }
+  },
+  {
+   "world": "Same questions and naming rates, model names dealt again",
+   "statistic": "kappa",
+   "brands": 70.1,
+   "across": 0.701,
+   "again": 0.701,
+   "drop": -0.0,
+   "CONFIRMED": 0.0,
+   "SMALL CHANGE": 0.005,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.995,
+   "carry": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "No brand keeps its pattern",
+   "statistic": "score",
+   "brands": 33.2,
+   "across": -0.004,
+   "again": 0.643,
+   "drop": 0.648,
+   "CONFIRMED": 1.0,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.02,
+    "FALSIFIED": 0.98
+   }
+  },
+  {
+   "world": "No brand keeps its pattern",
+   "statistic": "ratio",
+   "brands": 48.2,
+   "across": -0.005,
+   "again": 0.663,
+   "drop": 0.668,
+   "CONFIRMED": 1.0,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.005,
+    "FALSIFIED": 0.995
+   }
+  },
+  {
+   "world": "No brand keeps its pattern",
+   "statistic": "kappa",
+   "brands": 48.2,
+   "across": -0.004,
+   "again": 0.708,
+   "drop": 0.713,
+   "CONFIRMED": 1.0,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.0,
+   "FALSIFIED": 0.0,
+   "carry": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.018,
+    "FALSIFIED": 0.983
+   }
+  },
+  {
+   "world": "Same pattern; older answers nearly fixed, newest noisy",
+   "statistic": "score",
+   "brands": 59.6,
+   "across": 0.399,
+   "again": 0.45,
+   "drop": 0.052,
+   "CONFIRMED": 0.075,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.84,
+   "FALSIFIED": 0.085,
+   "carry": {
+    "CONFIRMED": 0.035,
+    "MARGINAL": 0.935,
+    "FALSIFIED": 0.03
+   }
+  },
+  {
+   "world": "Same pattern; older answers nearly fixed, newest noisy",
+   "statistic": "ratio",
+   "brands": 71.5,
+   "across": 0.395,
+   "again": 0.439,
+   "drop": 0.044,
+   "CONFIRMED": 0.075,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.8,
+   "FALSIFIED": 0.125,
+   "carry": {
+    "CONFIRMED": 0.018,
+    "MARGINAL": 0.948,
+    "FALSIFIED": 0.035
+   }
+  },
+  {
+   "world": "Same pattern; older answers nearly fixed, newest noisy",
+   "statistic": "kappa",
+   "brands": 71.5,
+   "across": 0.357,
+   "again": 0.395,
+   "drop": 0.038,
+   "CONFIRMED": 0.052,
+   "SMALL CHANGE": 0.0,
+   "UNDETERMINED": 0.792,
+   "FALSIFIED": 0.155,
+   "carry": {
+    "CONFIRMED": 0.003,
+    "MARGINAL": 0.863,
+    "FALSIFIED": 0.135
+   }
+  }
+ ]
+}

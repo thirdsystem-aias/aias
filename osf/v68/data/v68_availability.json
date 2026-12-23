@@ -1,0 +1,19 @@
+{
+ "read_by": "Claude Opus 5.6, drafting session, with a page-reading tool; stored copies, dates as given",
+ "vendor_pages": {
+  "gpt-4o": "Deprecated; shutdown Jan 14, 2027; replacement gpt-6-luna (developers.openai.com/api/docs/deprecations, copy of 2026-12-23 00:50 UTC)",
+  "gpt-4o-mini": "Deprecated; shutdown Jan 14, 2027; replacement gpt-6-luna (same page and copy)",
+  "gpt-6-astra": "No deprecation notice on the model page (copy of 2026-12-19) and no row in the deprecations page (copy of 2026-12-23 00:50 UTC)",
+  "claude-opus-4-5": "claude-opus-4-5-20251101: Deprecated November 23, 2026; tentative retirement January 22, 2027 (platform.claude.com/docs/en/about-claude/model-deprecations)",
+  "claude-fable-5-2": "Active; not sooner than November 9, 2027 (same page)",
+  "gemini-2.5-flash": "No shutdown date announced (ai.google.dev/gemini-api/docs/deprecations, copy of 2026-11-02)",
+  "gemini-2.5-flash-lite": "No shutdown date announced (same page and copy)",
+  "gemini-4-carbon": "No shutdown date announced (aistudio.google.com/docs/deprecations, read for v0.66 on 2026-12-22; this session's copy had no table)"
+ },
+ "last_answers_in_the_logs": {
+  "five older models": "v0.48, 142 answers each on 2026-12-03, 20:00 to 20:46 UTC, tag v0.48-L5-acquisition-locked; those asked of gemini-2.5-flash came from gemini-3.5-flash-lite, so it isn't in the panel",
+  "three newest models": "v0.66, 2026-12-22, commit 3ce74b44"
+ },
+ "models": {},
+ "note": "models is empty until check_models_v0_68.py --write runs; the collector refuses to start while it is"
+}

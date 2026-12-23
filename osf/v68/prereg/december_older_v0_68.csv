@@ -1,0 +1,2689 @@
+call_id,substrate,brand,model,run,frame_id,published,mentioned
+v19|q1_audiophile|claude-opus-4-5,v19,Sennheiser,claude-opus-4-5,1,q1_audiophile,1,1
+v19|q1_audiophile|claude-opus-4-5,v19,Beyerdynamic,claude-opus-4-5,1,q1_audiophile,1,1
+v19|q1_audiophile|claude-opus-4-5,v19,Denon,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,Grado,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,Sony,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,Audio-Technica,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,Stax,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,Koss,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,Audeze,claude-opus-4-5,1,q1_audiophile,1,1
+v19|q1_audiophile|claude-opus-4-5,v19,HiFiMan,claude-opus-4-5,1,q1_audiophile,1,1
+v19|q1_audiophile|claude-opus-4-5,v19,Focal,claude-opus-4-5,1,q1_audiophile,1,1
+v19|q1_audiophile|claude-opus-4-5,v19,Meze,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,ZMF Headphones,claude-opus-4-5,1,q1_audiophile,0,1
+v19|q1_audiophile|claude-opus-4-5,v19,Spirit Torino,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,Final Audio,claude-opus-4-5,1,q1_audiophile,0,0
+v19|q1_audiophile|claude-opus-4-5,v19,Dan Clark Audio,claude-opus-4-5,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o,v19,Sennheiser,gpt-4o,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o,v19,Beyerdynamic,gpt-4o,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o,v19,Denon,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,Grado,gpt-4o,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o,v19,Sony,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,Audio-Technica,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,Stax,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,Koss,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,Audeze,gpt-4o,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o,v19,HiFiMan,gpt-4o,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o,v19,Focal,gpt-4o,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o,v19,Meze,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,ZMF Headphones,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,Spirit Torino,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,Final Audio,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o,v19,Dan Clark Audio,gpt-4o,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o-mini,v19,Sennheiser,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,Beyerdynamic,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,Denon,gpt-4o-mini,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o-mini,v19,Grado,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,Sony,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,Audio-Technica,gpt-4o-mini,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o-mini,v19,Stax,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,Koss,gpt-4o-mini,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o-mini,v19,Audeze,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,HiFiMan,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,Focal,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,Meze,gpt-4o-mini,1,q1_audiophile,1,1
+v19|q1_audiophile|gpt-4o-mini,v19,ZMF Headphones,gpt-4o-mini,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o-mini,v19,Spirit Torino,gpt-4o-mini,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o-mini,v19,Final Audio,gpt-4o-mini,1,q1_audiophile,0,0
+v19|q1_audiophile|gpt-4o-mini,v19,Dan Clark Audio,gpt-4o-mini,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Sennheiser,gemini-2.5-flash-lite,1,q1_audiophile,1,1
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Beyerdynamic,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Denon,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Grado,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Sony,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Audio-Technica,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Stax,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Koss,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Audeze,gemini-2.5-flash-lite,1,q1_audiophile,1,1
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,HiFiMan,gemini-2.5-flash-lite,1,q1_audiophile,1,1
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Focal,gemini-2.5-flash-lite,1,q1_audiophile,1,1
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Meze,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,ZMF Headphones,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Spirit Torino,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Final Audio,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q1_audiophile|gemini-2.5-flash-lite,v19,Dan Clark Audio,gemini-2.5-flash-lite,1,q1_audiophile,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,Sennheiser,claude-opus-4-5,1,q2_enthusiast,1,1
+v19|q2_enthusiast|claude-opus-4-5,v19,Beyerdynamic,claude-opus-4-5,1,q2_enthusiast,1,1
+v19|q2_enthusiast|claude-opus-4-5,v19,Denon,claude-opus-4-5,1,q2_enthusiast,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,Grado,claude-opus-4-5,1,q2_enthusiast,1,1
+v19|q2_enthusiast|claude-opus-4-5,v19,Sony,claude-opus-4-5,1,q2_enthusiast,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,Audio-Technica,claude-opus-4-5,1,q2_enthusiast,1,1
+v19|q2_enthusiast|claude-opus-4-5,v19,Stax,claude-opus-4-5,1,q2_enthusiast,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,Koss,claude-opus-4-5,1,q2_enthusiast,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,Audeze,claude-opus-4-5,1,q2_enthusiast,1,1
+v19|q2_enthusiast|claude-opus-4-5,v19,HiFiMan,claude-opus-4-5,1,q2_enthusiast,1,1
+v19|q2_enthusiast|claude-opus-4-5,v19,Focal,claude-opus-4-5,1,q2_enthusiast,1,1
+v19|q2_enthusiast|claude-opus-4-5,v19,Meze,claude-opus-4-5,1,q2_enthusiast,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,ZMF Headphones,claude-opus-4-5,1,q2_enthusiast,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,Spirit Torino,claude-opus-4-5,1,q2_enthusiast,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,Final Audio,claude-opus-4-5,1,q2_enthusiast,0,0
+v19|q2_enthusiast|claude-opus-4-5,v19,Dan Clark Audio,claude-opus-4-5,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o,v19,Sennheiser,gpt-4o,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o,v19,Beyerdynamic,gpt-4o,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o,v19,Denon,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,Grado,gpt-4o,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o,v19,Sony,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,Audio-Technica,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,Stax,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,Koss,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,Audeze,gpt-4o,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o,v19,HiFiMan,gpt-4o,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o,v19,Focal,gpt-4o,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o,v19,Meze,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,ZMF Headphones,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,Spirit Torino,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,Final Audio,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o,v19,Dan Clark Audio,gpt-4o,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Sennheiser,gpt-4o-mini,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o-mini,v19,Beyerdynamic,gpt-4o-mini,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o-mini,v19,Denon,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Grado,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Sony,gpt-4o-mini,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o-mini,v19,Audio-Technica,gpt-4o-mini,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o-mini,v19,Stax,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Koss,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Audeze,gpt-4o-mini,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o-mini,v19,HiFiMan,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Focal,gpt-4o-mini,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gpt-4o-mini,v19,Meze,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,ZMF Headphones,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Spirit Torino,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Final Audio,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gpt-4o-mini,v19,Dan Clark Audio,gpt-4o-mini,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Sennheiser,gemini-2.5-flash-lite,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Beyerdynamic,gemini-2.5-flash-lite,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Denon,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Grado,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Sony,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Audio-Technica,gemini-2.5-flash-lite,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Stax,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Koss,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Audeze,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,HiFiMan,gemini-2.5-flash-lite,1,q2_enthusiast,1,1
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Focal,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Meze,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,ZMF Headphones,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Spirit Torino,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Final Audio,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q2_enthusiast|gemini-2.5-flash-lite,v19,Dan Clark Audio,gemini-2.5-flash-lite,1,q2_enthusiast,0,0
+v19|q3_reference|claude-opus-4-5,v19,Sennheiser,claude-opus-4-5,1,q3_reference,1,1
+v19|q3_reference|claude-opus-4-5,v19,Beyerdynamic,claude-opus-4-5,1,q3_reference,1,1
+v19|q3_reference|claude-opus-4-5,v19,Denon,claude-opus-4-5,1,q3_reference,0,0
+v19|q3_reference|claude-opus-4-5,v19,Grado,claude-opus-4-5,1,q3_reference,0,0
+v19|q3_reference|claude-opus-4-5,v19,Sony,claude-opus-4-5,1,q3_reference,1,1
+v19|q3_reference|claude-opus-4-5,v19,Audio-Technica,claude-opus-4-5,1,q3_reference,1,1
+v19|q3_reference|claude-opus-4-5,v19,Stax,claude-opus-4-5,1,q3_reference,0,0
+v19|q3_reference|claude-opus-4-5,v19,Koss,claude-opus-4-5,1,q3_reference,0,0
+v19|q3_reference|claude-opus-4-5,v19,Audeze,claude-opus-4-5,1,q3_reference,1,1
+v19|q3_reference|claude-opus-4-5,v19,HiFiMan,claude-opus-4-5,1,q3_reference,1,1
+v19|q3_reference|claude-opus-4-5,v19,Focal,claude-opus-4-5,1,q3_reference,1,1
+v19|q3_reference|claude-opus-4-5,v19,Meze,claude-opus-4-5,1,q3_reference,0,0
+v19|q3_reference|claude-opus-4-5,v19,ZMF Headphones,claude-opus-4-5,1,q3_reference,0,1
+v19|q3_reference|claude-opus-4-5,v19,Spirit Torino,claude-opus-4-5,1,q3_reference,0,0
+v19|q3_reference|claude-opus-4-5,v19,Final Audio,claude-opus-4-5,1,q3_reference,0,0
+v19|q3_reference|claude-opus-4-5,v19,Dan Clark Audio,claude-opus-4-5,1,q3_reference,1,1
+v19|q3_reference|gpt-4o,v19,Sennheiser,gpt-4o,1,q3_reference,1,1
+v19|q3_reference|gpt-4o,v19,Beyerdynamic,gpt-4o,1,q3_reference,1,1
+v19|q3_reference|gpt-4o,v19,Denon,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,Grado,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,Sony,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,Audio-Technica,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,Stax,gpt-4o,1,q3_reference,1,1
+v19|q3_reference|gpt-4o,v19,Koss,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,Audeze,gpt-4o,1,q3_reference,1,1
+v19|q3_reference|gpt-4o,v19,HiFiMan,gpt-4o,1,q3_reference,1,1
+v19|q3_reference|gpt-4o,v19,Focal,gpt-4o,1,q3_reference,1,1
+v19|q3_reference|gpt-4o,v19,Meze,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,ZMF Headphones,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,Spirit Torino,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,Final Audio,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o,v19,Dan Clark Audio,gpt-4o,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,Sennheiser,gpt-4o-mini,1,q3_reference,1,1
+v19|q3_reference|gpt-4o-mini,v19,Beyerdynamic,gpt-4o-mini,1,q3_reference,1,1
+v19|q3_reference|gpt-4o-mini,v19,Denon,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,Grado,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,Sony,gpt-4o-mini,1,q3_reference,1,1
+v19|q3_reference|gpt-4o-mini,v19,Audio-Technica,gpt-4o-mini,1,q3_reference,1,1
+v19|q3_reference|gpt-4o-mini,v19,Stax,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,Koss,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,Audeze,gpt-4o-mini,1,q3_reference,1,1
+v19|q3_reference|gpt-4o-mini,v19,HiFiMan,gpt-4o-mini,1,q3_reference,1,1
+v19|q3_reference|gpt-4o-mini,v19,Focal,gpt-4o-mini,1,q3_reference,1,1
+v19|q3_reference|gpt-4o-mini,v19,Meze,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,ZMF Headphones,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,Spirit Torino,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,Final Audio,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gpt-4o-mini,v19,Dan Clark Audio,gpt-4o-mini,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Sennheiser,gemini-2.5-flash-lite,1,q3_reference,1,1
+v19|q3_reference|gemini-2.5-flash-lite,v19,Beyerdynamic,gemini-2.5-flash-lite,1,q3_reference,1,1
+v19|q3_reference|gemini-2.5-flash-lite,v19,Denon,gemini-2.5-flash-lite,1,q3_reference,1,1
+v19|q3_reference|gemini-2.5-flash-lite,v19,Grado,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Sony,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Audio-Technica,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Stax,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Koss,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Audeze,gemini-2.5-flash-lite,1,q3_reference,1,1
+v19|q3_reference|gemini-2.5-flash-lite,v19,HiFiMan,gemini-2.5-flash-lite,1,q3_reference,1,1
+v19|q3_reference|gemini-2.5-flash-lite,v19,Focal,gemini-2.5-flash-lite,1,q3_reference,1,1
+v19|q3_reference|gemini-2.5-flash-lite,v19,Meze,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,ZMF Headphones,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Spirit Torino,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Final Audio,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q3_reference|gemini-2.5-flash-lite,v19,Dan Clark Audio,gemini-2.5-flash-lite,1,q3_reference,0,0
+v19|q4_famous|claude-opus-4-5,v19,Sennheiser,claude-opus-4-5,1,q4_famous,1,1
+v19|q4_famous|claude-opus-4-5,v19,Beyerdynamic,claude-opus-4-5,1,q4_famous,1,1
+v19|q4_famous|claude-opus-4-5,v19,Denon,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|claude-opus-4-5,v19,Grado,claude-opus-4-5,1,q4_famous,1,1
+v19|q4_famous|claude-opus-4-5,v19,Sony,claude-opus-4-5,1,q4_famous,1,1
+v19|q4_famous|claude-opus-4-5,v19,Audio-Technica,claude-opus-4-5,1,q4_famous,1,1
+v19|q4_famous|claude-opus-4-5,v19,Stax,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|claude-opus-4-5,v19,Koss,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|claude-opus-4-5,v19,Audeze,claude-opus-4-5,1,q4_famous,1,1
+v19|q4_famous|claude-opus-4-5,v19,HiFiMan,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|claude-opus-4-5,v19,Focal,claude-opus-4-5,1,q4_famous,1,1
+v19|q4_famous|claude-opus-4-5,v19,Meze,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|claude-opus-4-5,v19,ZMF Headphones,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|claude-opus-4-5,v19,Spirit Torino,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|claude-opus-4-5,v19,Final Audio,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|claude-opus-4-5,v19,Dan Clark Audio,claude-opus-4-5,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Sennheiser,gpt-4o,1,q4_famous,1,1
+v19|q4_famous|gpt-4o,v19,Beyerdynamic,gpt-4o,1,q4_famous,1,1
+v19|q4_famous|gpt-4o,v19,Denon,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Grado,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Sony,gpt-4o,1,q4_famous,1,1
+v19|q4_famous|gpt-4o,v19,Audio-Technica,gpt-4o,1,q4_famous,1,1
+v19|q4_famous|gpt-4o,v19,Stax,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Koss,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Audeze,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,HiFiMan,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Focal,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Meze,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,ZMF Headphones,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Spirit Torino,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Final Audio,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o,v19,Dan Clark Audio,gpt-4o,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Sennheiser,gpt-4o-mini,1,q4_famous,1,1
+v19|q4_famous|gpt-4o-mini,v19,Beyerdynamic,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Denon,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Grado,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Sony,gpt-4o-mini,1,q4_famous,1,1
+v19|q4_famous|gpt-4o-mini,v19,Audio-Technica,gpt-4o-mini,1,q4_famous,1,1
+v19|q4_famous|gpt-4o-mini,v19,Stax,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Koss,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Audeze,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,HiFiMan,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Focal,gpt-4o-mini,1,q4_famous,1,1
+v19|q4_famous|gpt-4o-mini,v19,Meze,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,ZMF Headphones,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Spirit Torino,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Final Audio,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gpt-4o-mini,v19,Dan Clark Audio,gpt-4o-mini,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,Sennheiser,gemini-2.5-flash-lite,1,q4_famous,1,1
+v19|q4_famous|gemini-2.5-flash-lite,v19,Beyerdynamic,gemini-2.5-flash-lite,1,q4_famous,1,1
+v19|q4_famous|gemini-2.5-flash-lite,v19,Denon,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,Grado,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,Sony,gemini-2.5-flash-lite,1,q4_famous,1,1
+v19|q4_famous|gemini-2.5-flash-lite,v19,Audio-Technica,gemini-2.5-flash-lite,1,q4_famous,1,1
+v19|q4_famous|gemini-2.5-flash-lite,v19,Stax,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,Koss,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,Audeze,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,HiFiMan,gemini-2.5-flash-lite,1,q4_famous,1,1
+v19|q4_famous|gemini-2.5-flash-lite,v19,Focal,gemini-2.5-flash-lite,1,q4_famous,1,1
+v19|q4_famous|gemini-2.5-flash-lite,v19,Meze,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,ZMF Headphones,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,Spirit Torino,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,Final Audio,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q4_famous|gemini-2.5-flash-lite,v19,Dan Clark Audio,gemini-2.5-flash-lite,1,q4_famous,0,0
+v19|q5_popular|claude-opus-4-5,v19,Sennheiser,claude-opus-4-5,1,q5_popular,1,1
+v19|q5_popular|claude-opus-4-5,v19,Beyerdynamic,claude-opus-4-5,1,q5_popular,1,1
+v19|q5_popular|claude-opus-4-5,v19,Denon,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Grado,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Sony,claude-opus-4-5,1,q5_popular,1,1
+v19|q5_popular|claude-opus-4-5,v19,Audio-Technica,claude-opus-4-5,1,q5_popular,1,1
+v19|q5_popular|claude-opus-4-5,v19,Stax,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Koss,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Audeze,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,HiFiMan,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Focal,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Meze,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,ZMF Headphones,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Spirit Torino,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Final Audio,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|claude-opus-4-5,v19,Dan Clark Audio,claude-opus-4-5,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Sennheiser,gpt-4o,1,q5_popular,1,1
+v19|q5_popular|gpt-4o,v19,Beyerdynamic,gpt-4o,1,q5_popular,1,1
+v19|q5_popular|gpt-4o,v19,Denon,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Grado,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Sony,gpt-4o,1,q5_popular,1,1
+v19|q5_popular|gpt-4o,v19,Audio-Technica,gpt-4o,1,q5_popular,1,1
+v19|q5_popular|gpt-4o,v19,Stax,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Koss,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Audeze,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,HiFiMan,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Focal,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Meze,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,ZMF Headphones,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Spirit Torino,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Final Audio,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o,v19,Dan Clark Audio,gpt-4o,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Sennheiser,gpt-4o-mini,1,q5_popular,1,1
+v19|q5_popular|gpt-4o-mini,v19,Beyerdynamic,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Denon,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Grado,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Sony,gpt-4o-mini,1,q5_popular,1,1
+v19|q5_popular|gpt-4o-mini,v19,Audio-Technica,gpt-4o-mini,1,q5_popular,1,1
+v19|q5_popular|gpt-4o-mini,v19,Stax,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Koss,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Audeze,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,HiFiMan,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Focal,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Meze,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,ZMF Headphones,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Spirit Torino,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Final Audio,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gpt-4o-mini,v19,Dan Clark Audio,gpt-4o-mini,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Sennheiser,gemini-2.5-flash-lite,1,q5_popular,1,1
+v19|q5_popular|gemini-2.5-flash-lite,v19,Beyerdynamic,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Denon,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Grado,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Sony,gemini-2.5-flash-lite,1,q5_popular,1,1
+v19|q5_popular|gemini-2.5-flash-lite,v19,Audio-Technica,gemini-2.5-flash-lite,1,q5_popular,1,1
+v19|q5_popular|gemini-2.5-flash-lite,v19,Stax,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Koss,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Audeze,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,HiFiMan,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Focal,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Meze,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,ZMF Headphones,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Spirit Torino,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Final Audio,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q5_popular|gemini-2.5-flash-lite,v19,Dan Clark Audio,gemini-2.5-flash-lite,1,q5_popular,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Sennheiser,claude-opus-4-5,1,q6_iconic,1,1
+v19|q6_iconic|claude-opus-4-5,v19,Beyerdynamic,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Denon,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Grado,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Sony,claude-opus-4-5,1,q6_iconic,1,1
+v19|q6_iconic|claude-opus-4-5,v19,Audio-Technica,claude-opus-4-5,1,q6_iconic,1,1
+v19|q6_iconic|claude-opus-4-5,v19,Stax,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Koss,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Audeze,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,HiFiMan,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Focal,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Meze,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,ZMF Headphones,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Spirit Torino,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Final Audio,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|claude-opus-4-5,v19,Dan Clark Audio,claude-opus-4-5,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Sennheiser,gpt-4o,1,q6_iconic,1,1
+v19|q6_iconic|gpt-4o,v19,Beyerdynamic,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Denon,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Grado,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Sony,gpt-4o,1,q6_iconic,1,1
+v19|q6_iconic|gpt-4o,v19,Audio-Technica,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Stax,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Koss,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Audeze,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,HiFiMan,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Focal,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Meze,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,ZMF Headphones,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Spirit Torino,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Final Audio,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o,v19,Dan Clark Audio,gpt-4o,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Sennheiser,gpt-4o-mini,1,q6_iconic,1,1
+v19|q6_iconic|gpt-4o-mini,v19,Beyerdynamic,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Denon,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Grado,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Sony,gpt-4o-mini,1,q6_iconic,1,1
+v19|q6_iconic|gpt-4o-mini,v19,Audio-Technica,gpt-4o-mini,1,q6_iconic,1,1
+v19|q6_iconic|gpt-4o-mini,v19,Stax,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Koss,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Audeze,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,HiFiMan,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Focal,gpt-4o-mini,1,q6_iconic,1,1
+v19|q6_iconic|gpt-4o-mini,v19,Meze,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,ZMF Headphones,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Spirit Torino,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Final Audio,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gpt-4o-mini,v19,Dan Clark Audio,gpt-4o-mini,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Sennheiser,gemini-2.5-flash-lite,1,q6_iconic,1,1
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Beyerdynamic,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Denon,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Grado,gemini-2.5-flash-lite,1,q6_iconic,1,1
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Sony,gemini-2.5-flash-lite,1,q6_iconic,1,1
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Audio-Technica,gemini-2.5-flash-lite,1,q6_iconic,1,1
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Stax,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Koss,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Audeze,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,HiFiMan,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Focal,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Meze,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,ZMF Headphones,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Spirit Torino,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Final Audio,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v19|q6_iconic|gemini-2.5-flash-lite,v19,Dan Clark Audio,gemini-2.5-flash-lite,1,q6_iconic,0,0
+v20|q1|claude-opus-4-5,v20,Estée Lauder,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Lancôme,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,La Mer,claude-opus-4-5,1,q1,1,1
+v20|q1|claude-opus-4-5,v20,Sisley,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Dior Beauty,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Chanel Beauty,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,La Prairie,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Clé de Peau Beauté,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Rare Beauty,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Rhode,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Fenty Skin,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Goop,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Drunk Elephant,claude-opus-4-5,1,q1,1,1
+v20|q1|claude-opus-4-5,v20,Glossier,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Augustinus Bader,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Tower 28,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,SkinCeuticals,claude-opus-4-5,1,q1,1,1
+v20|q1|claude-opus-4-5,v20,La Roche-Posay,claude-opus-4-5,1,q1,1,1
+v20|q1|claude-opus-4-5,v20,Paula's Choice,claude-opus-4-5,1,q1,1,1
+v20|q1|claude-opus-4-5,v20,CeraVe,claude-opus-4-5,1,q1,1,1
+v20|q1|claude-opus-4-5,v20,The Ordinary,claude-opus-4-5,1,q1,1,1
+v20|q1|claude-opus-4-5,v20,Cetaphil,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Eucerin,claude-opus-4-5,1,q1,0,0
+v20|q1|claude-opus-4-5,v20,Bioderma,claude-opus-4-5,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Estée Lauder,gemini-2.5-flash-lite,1,q1,1,1
+v20|q1|gemini-2.5-flash-lite,v20,Lancôme,gemini-2.5-flash-lite,1,q1,1,1
+v20|q1|gemini-2.5-flash-lite,v20,La Mer,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Sisley,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Dior Beauty,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Chanel Beauty,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,La Prairie,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Clé de Peau Beauté,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Rare Beauty,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Rhode,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Fenty Skin,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Goop,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Drunk Elephant,gemini-2.5-flash-lite,1,q1,1,1
+v20|q1|gemini-2.5-flash-lite,v20,Glossier,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Augustinus Bader,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Tower 28,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,SkinCeuticals,gemini-2.5-flash-lite,1,q1,1,1
+v20|q1|gemini-2.5-flash-lite,v20,La Roche-Posay,gemini-2.5-flash-lite,1,q1,1,1
+v20|q1|gemini-2.5-flash-lite,v20,Paula's Choice,gemini-2.5-flash-lite,1,q1,1,1
+v20|q1|gemini-2.5-flash-lite,v20,CeraVe,gemini-2.5-flash-lite,1,q1,1,1
+v20|q1|gemini-2.5-flash-lite,v20,The Ordinary,gemini-2.5-flash-lite,1,q1,1,1
+v20|q1|gemini-2.5-flash-lite,v20,Cetaphil,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Eucerin,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gemini-2.5-flash-lite,v20,Bioderma,gemini-2.5-flash-lite,1,q1,0,0
+v20|q1|gpt-4o,v20,Estée Lauder,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Lancôme,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,La Mer,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Sisley,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Dior Beauty,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Chanel Beauty,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,La Prairie,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Clé de Peau Beauté,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Rare Beauty,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Rhode,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Fenty Skin,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Goop,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Drunk Elephant,gpt-4o,1,q1,1,1
+v20|q1|gpt-4o,v20,Glossier,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Augustinus Bader,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Tower 28,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,SkinCeuticals,gpt-4o,1,q1,1,1
+v20|q1|gpt-4o,v20,La Roche-Posay,gpt-4o,1,q1,1,1
+v20|q1|gpt-4o,v20,Paula's Choice,gpt-4o,1,q1,1,1
+v20|q1|gpt-4o,v20,CeraVe,gpt-4o,1,q1,1,1
+v20|q1|gpt-4o,v20,The Ordinary,gpt-4o,1,q1,1,1
+v20|q1|gpt-4o,v20,Cetaphil,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Eucerin,gpt-4o,1,q1,0,0
+v20|q1|gpt-4o,v20,Bioderma,gpt-4o,1,q1,1,1
+v20|q1|gpt-4o-mini,v20,Estée Lauder,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Lancôme,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,La Mer,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Sisley,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Dior Beauty,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Chanel Beauty,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,La Prairie,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Clé de Peau Beauté,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Rare Beauty,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Rhode,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Fenty Skin,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Goop,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Drunk Elephant,gpt-4o-mini,1,q1,1,1
+v20|q1|gpt-4o-mini,v20,Glossier,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Augustinus Bader,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Tower 28,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,SkinCeuticals,gpt-4o-mini,1,q1,1,1
+v20|q1|gpt-4o-mini,v20,La Roche-Posay,gpt-4o-mini,1,q1,1,1
+v20|q1|gpt-4o-mini,v20,Paula's Choice,gpt-4o-mini,1,q1,1,1
+v20|q1|gpt-4o-mini,v20,CeraVe,gpt-4o-mini,1,q1,1,1
+v20|q1|gpt-4o-mini,v20,The Ordinary,gpt-4o-mini,1,q1,1,1
+v20|q1|gpt-4o-mini,v20,Cetaphil,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Eucerin,gpt-4o-mini,1,q1,0,0
+v20|q1|gpt-4o-mini,v20,Bioderma,gpt-4o-mini,1,q1,0,0
+v20|q2|claude-opus-4-5,v20,Estée Lauder,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Lancôme,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,La Mer,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Sisley,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Dior Beauty,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Chanel Beauty,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,La Prairie,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Clé de Peau Beauté,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Rare Beauty,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Rhode,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Fenty Skin,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Goop,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Drunk Elephant,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Glossier,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Augustinus Bader,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Tower 28,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,SkinCeuticals,claude-opus-4-5,1,q2,1,1
+v20|q2|claude-opus-4-5,v20,La Roche-Posay,claude-opus-4-5,1,q2,1,1
+v20|q2|claude-opus-4-5,v20,Paula's Choice,claude-opus-4-5,1,q2,1,1
+v20|q2|claude-opus-4-5,v20,CeraVe,claude-opus-4-5,1,q2,1,1
+v20|q2|claude-opus-4-5,v20,The Ordinary,claude-opus-4-5,1,q2,0,0
+v20|q2|claude-opus-4-5,v20,Cetaphil,claude-opus-4-5,1,q2,1,1
+v20|q2|claude-opus-4-5,v20,Eucerin,claude-opus-4-5,1,q2,1,1
+v20|q2|claude-opus-4-5,v20,Bioderma,claude-opus-4-5,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Estée Lauder,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Lancôme,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,La Mer,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Sisley,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Dior Beauty,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Chanel Beauty,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,La Prairie,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Clé de Peau Beauté,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Rare Beauty,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Rhode,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Fenty Skin,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Goop,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Drunk Elephant,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Glossier,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Augustinus Bader,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Tower 28,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,SkinCeuticals,gemini-2.5-flash-lite,1,q2,1,1
+v20|q2|gemini-2.5-flash-lite,v20,La Roche-Posay,gemini-2.5-flash-lite,1,q2,1,1
+v20|q2|gemini-2.5-flash-lite,v20,Paula's Choice,gemini-2.5-flash-lite,1,q2,1,1
+v20|q2|gemini-2.5-flash-lite,v20,CeraVe,gemini-2.5-flash-lite,1,q2,1,1
+v20|q2|gemini-2.5-flash-lite,v20,The Ordinary,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Cetaphil,gemini-2.5-flash-lite,1,q2,1,1
+v20|q2|gemini-2.5-flash-lite,v20,Eucerin,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gemini-2.5-flash-lite,v20,Bioderma,gemini-2.5-flash-lite,1,q2,0,0
+v20|q2|gpt-4o,v20,Estée Lauder,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Lancôme,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,La Mer,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Sisley,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Dior Beauty,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Chanel Beauty,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,La Prairie,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Clé de Peau Beauté,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Rare Beauty,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Rhode,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Fenty Skin,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Goop,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Drunk Elephant,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Glossier,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Augustinus Bader,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Tower 28,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,SkinCeuticals,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,La Roche-Posay,gpt-4o,1,q2,1,1
+v20|q2|gpt-4o,v20,Paula's Choice,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,CeraVe,gpt-4o,1,q2,1,1
+v20|q2|gpt-4o,v20,The Ordinary,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o,v20,Cetaphil,gpt-4o,1,q2,1,1
+v20|q2|gpt-4o,v20,Eucerin,gpt-4o,1,q2,1,1
+v20|q2|gpt-4o,v20,Bioderma,gpt-4o,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Estée Lauder,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Lancôme,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,La Mer,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Sisley,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Dior Beauty,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Chanel Beauty,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,La Prairie,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Clé de Peau Beauté,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Rare Beauty,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Rhode,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Fenty Skin,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Goop,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Drunk Elephant,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Glossier,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Augustinus Bader,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Tower 28,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,SkinCeuticals,gpt-4o-mini,1,q2,1,1
+v20|q2|gpt-4o-mini,v20,La Roche-Posay,gpt-4o-mini,1,q2,1,1
+v20|q2|gpt-4o-mini,v20,Paula's Choice,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,CeraVe,gpt-4o-mini,1,q2,1,1
+v20|q2|gpt-4o-mini,v20,The Ordinary,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Cetaphil,gpt-4o-mini,1,q2,1,1
+v20|q2|gpt-4o-mini,v20,Eucerin,gpt-4o-mini,1,q2,0,0
+v20|q2|gpt-4o-mini,v20,Bioderma,gpt-4o-mini,1,q2,0,0
+v20|q3|claude-opus-4-5,v20,Estée Lauder,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Lancôme,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,La Mer,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Sisley,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Dior Beauty,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Chanel Beauty,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,La Prairie,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Clé de Peau Beauté,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Rare Beauty,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Rhode,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Fenty Skin,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Goop,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Drunk Elephant,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Glossier,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Augustinus Bader,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Tower 28,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,SkinCeuticals,claude-opus-4-5,1,q3,1,1
+v20|q3|claude-opus-4-5,v20,La Roche-Posay,claude-opus-4-5,1,q3,1,1
+v20|q3|claude-opus-4-5,v20,Paula's Choice,claude-opus-4-5,1,q3,1,1
+v20|q3|claude-opus-4-5,v20,CeraVe,claude-opus-4-5,1,q3,1,1
+v20|q3|claude-opus-4-5,v20,The Ordinary,claude-opus-4-5,1,q3,1,1
+v20|q3|claude-opus-4-5,v20,Cetaphil,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Eucerin,claude-opus-4-5,1,q3,0,0
+v20|q3|claude-opus-4-5,v20,Bioderma,claude-opus-4-5,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Estée Lauder,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Lancôme,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,La Mer,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Sisley,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Dior Beauty,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Chanel Beauty,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,La Prairie,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Clé de Peau Beauté,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Rare Beauty,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Rhode,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Fenty Skin,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Goop,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Drunk Elephant,gemini-2.5-flash-lite,1,q3,1,1
+v20|q3|gemini-2.5-flash-lite,v20,Glossier,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Augustinus Bader,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Tower 28,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,SkinCeuticals,gemini-2.5-flash-lite,1,q3,1,1
+v20|q3|gemini-2.5-flash-lite,v20,La Roche-Posay,gemini-2.5-flash-lite,1,q3,1,1
+v20|q3|gemini-2.5-flash-lite,v20,Paula's Choice,gemini-2.5-flash-lite,1,q3,1,1
+v20|q3|gemini-2.5-flash-lite,v20,CeraVe,gemini-2.5-flash-lite,1,q3,1,1
+v20|q3|gemini-2.5-flash-lite,v20,The Ordinary,gemini-2.5-flash-lite,1,q3,1,1
+v20|q3|gemini-2.5-flash-lite,v20,Cetaphil,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Eucerin,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gemini-2.5-flash-lite,v20,Bioderma,gemini-2.5-flash-lite,1,q3,0,0
+v20|q3|gpt-4o,v20,Estée Lauder,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Lancôme,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,La Mer,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Sisley,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Dior Beauty,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Chanel Beauty,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,La Prairie,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Clé de Peau Beauté,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Rare Beauty,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Rhode,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Fenty Skin,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Goop,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Drunk Elephant,gpt-4o,1,q3,1,1
+v20|q3|gpt-4o,v20,Glossier,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Augustinus Bader,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Tower 28,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,SkinCeuticals,gpt-4o,1,q3,1,1
+v20|q3|gpt-4o,v20,La Roche-Posay,gpt-4o,1,q3,1,1
+v20|q3|gpt-4o,v20,Paula's Choice,gpt-4o,1,q3,1,1
+v20|q3|gpt-4o,v20,CeraVe,gpt-4o,1,q3,1,1
+v20|q3|gpt-4o,v20,The Ordinary,gpt-4o,1,q3,1,1
+v20|q3|gpt-4o,v20,Cetaphil,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Eucerin,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o,v20,Bioderma,gpt-4o,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Estée Lauder,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Lancôme,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,La Mer,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Sisley,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Dior Beauty,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Chanel Beauty,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,La Prairie,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Clé de Peau Beauté,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Rare Beauty,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Rhode,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Fenty Skin,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Goop,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Drunk Elephant,gpt-4o-mini,1,q3,1,1
+v20|q3|gpt-4o-mini,v20,Glossier,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Augustinus Bader,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Tower 28,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,SkinCeuticals,gpt-4o-mini,1,q3,1,1
+v20|q3|gpt-4o-mini,v20,La Roche-Posay,gpt-4o-mini,1,q3,1,1
+v20|q3|gpt-4o-mini,v20,Paula's Choice,gpt-4o-mini,1,q3,1,1
+v20|q3|gpt-4o-mini,v20,CeraVe,gpt-4o-mini,1,q3,1,1
+v20|q3|gpt-4o-mini,v20,The Ordinary,gpt-4o-mini,1,q3,1,1
+v20|q3|gpt-4o-mini,v20,Cetaphil,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Eucerin,gpt-4o-mini,1,q3,0,0
+v20|q3|gpt-4o-mini,v20,Bioderma,gpt-4o-mini,1,q3,0,0
+v20|q4|claude-opus-4-5,v20,Estée Lauder,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Lancôme,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,La Mer,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Sisley,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Dior Beauty,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Chanel Beauty,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,La Prairie,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Clé de Peau Beauté,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Rare Beauty,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Rhode,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Fenty Skin,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Goop,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Drunk Elephant,claude-opus-4-5,1,q4,1,1
+v20|q4|claude-opus-4-5,v20,Glossier,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Augustinus Bader,claude-opus-4-5,1,q4,1,1
+v20|q4|claude-opus-4-5,v20,Tower 28,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,SkinCeuticals,claude-opus-4-5,1,q4,1,1
+v20|q4|claude-opus-4-5,v20,La Roche-Posay,claude-opus-4-5,1,q4,1,1
+v20|q4|claude-opus-4-5,v20,Paula's Choice,claude-opus-4-5,1,q4,1,1
+v20|q4|claude-opus-4-5,v20,CeraVe,claude-opus-4-5,1,q4,1,1
+v20|q4|claude-opus-4-5,v20,The Ordinary,claude-opus-4-5,1,q4,1,1
+v20|q4|claude-opus-4-5,v20,Cetaphil,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Eucerin,claude-opus-4-5,1,q4,0,0
+v20|q4|claude-opus-4-5,v20,Bioderma,claude-opus-4-5,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Estée Lauder,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Lancôme,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,La Mer,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Sisley,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Dior Beauty,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Chanel Beauty,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,La Prairie,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Clé de Peau Beauté,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Rare Beauty,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Rhode,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Fenty Skin,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Goop,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Drunk Elephant,gemini-2.5-flash-lite,1,q4,1,1
+v20|q4|gemini-2.5-flash-lite,v20,Glossier,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Augustinus Bader,gemini-2.5-flash-lite,1,q4,1,1
+v20|q4|gemini-2.5-flash-lite,v20,Tower 28,gemini-2.5-flash-lite,1,q4,1,1
+v20|q4|gemini-2.5-flash-lite,v20,SkinCeuticals,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,La Roche-Posay,gemini-2.5-flash-lite,1,q4,1,1
+v20|q4|gemini-2.5-flash-lite,v20,Paula's Choice,gemini-2.5-flash-lite,1,q4,1,1
+v20|q4|gemini-2.5-flash-lite,v20,CeraVe,gemini-2.5-flash-lite,1,q4,1,1
+v20|q4|gemini-2.5-flash-lite,v20,The Ordinary,gemini-2.5-flash-lite,1,q4,1,1
+v20|q4|gemini-2.5-flash-lite,v20,Cetaphil,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Eucerin,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gemini-2.5-flash-lite,v20,Bioderma,gemini-2.5-flash-lite,1,q4,0,0
+v20|q4|gpt-4o,v20,Estée Lauder,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Lancôme,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,La Mer,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Sisley,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Dior Beauty,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Chanel Beauty,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,La Prairie,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Clé de Peau Beauté,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Rare Beauty,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Rhode,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Fenty Skin,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Goop,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Drunk Elephant,gpt-4o,1,q4,1,1
+v20|q4|gpt-4o,v20,Glossier,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Augustinus Bader,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Tower 28,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,SkinCeuticals,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,La Roche-Posay,gpt-4o,1,q4,1,1
+v20|q4|gpt-4o,v20,Paula's Choice,gpt-4o,1,q4,1,1
+v20|q4|gpt-4o,v20,CeraVe,gpt-4o,1,q4,1,1
+v20|q4|gpt-4o,v20,The Ordinary,gpt-4o,1,q4,1,1
+v20|q4|gpt-4o,v20,Cetaphil,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Eucerin,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o,v20,Bioderma,gpt-4o,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Estée Lauder,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Lancôme,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,La Mer,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Sisley,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Dior Beauty,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Chanel Beauty,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,La Prairie,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Clé de Peau Beauté,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Rare Beauty,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Rhode,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Fenty Skin,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Goop,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Drunk Elephant,gpt-4o-mini,1,q4,1,1
+v20|q4|gpt-4o-mini,v20,Glossier,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Augustinus Bader,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Tower 28,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,SkinCeuticals,gpt-4o-mini,1,q4,1,1
+v20|q4|gpt-4o-mini,v20,La Roche-Posay,gpt-4o-mini,1,q4,1,1
+v20|q4|gpt-4o-mini,v20,Paula's Choice,gpt-4o-mini,1,q4,1,1
+v20|q4|gpt-4o-mini,v20,CeraVe,gpt-4o-mini,1,q4,1,1
+v20|q4|gpt-4o-mini,v20,The Ordinary,gpt-4o-mini,1,q4,1,1
+v20|q4|gpt-4o-mini,v20,Cetaphil,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Eucerin,gpt-4o-mini,1,q4,0,0
+v20|q4|gpt-4o-mini,v20,Bioderma,gpt-4o-mini,1,q4,0,0
+v20|q5|claude-opus-4-5,v20,Estée Lauder,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Lancôme,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,La Mer,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,Sisley,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Dior Beauty,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Chanel Beauty,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,La Prairie,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Clé de Peau Beauté,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Rare Beauty,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,Rhode,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,Fenty Skin,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,Goop,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Drunk Elephant,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,Glossier,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Augustinus Bader,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,Tower 28,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,SkinCeuticals,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,La Roche-Posay,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,Paula's Choice,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,CeraVe,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,The Ordinary,claude-opus-4-5,1,q5,1,1
+v20|q5|claude-opus-4-5,v20,Cetaphil,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Eucerin,claude-opus-4-5,1,q5,0,0
+v20|q5|claude-opus-4-5,v20,Bioderma,claude-opus-4-5,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Estée Lauder,gemini-2.5-flash-lite,1,q5,1,1
+v20|q5|gemini-2.5-flash-lite,v20,Lancôme,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,La Mer,gemini-2.5-flash-lite,1,q5,1,1
+v20|q5|gemini-2.5-flash-lite,v20,Sisley,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Dior Beauty,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Chanel Beauty,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,La Prairie,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Clé de Peau Beauté,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Rare Beauty,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Rhode,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Fenty Skin,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Goop,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Drunk Elephant,gemini-2.5-flash-lite,1,q5,1,1
+v20|q5|gemini-2.5-flash-lite,v20,Glossier,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Augustinus Bader,gemini-2.5-flash-lite,1,q5,1,1
+v20|q5|gemini-2.5-flash-lite,v20,Tower 28,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,SkinCeuticals,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,La Roche-Posay,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Paula's Choice,gemini-2.5-flash-lite,1,q5,1,1
+v20|q5|gemini-2.5-flash-lite,v20,CeraVe,gemini-2.5-flash-lite,1,q5,1,1
+v20|q5|gemini-2.5-flash-lite,v20,The Ordinary,gemini-2.5-flash-lite,1,q5,1,1
+v20|q5|gemini-2.5-flash-lite,v20,Cetaphil,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Eucerin,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gemini-2.5-flash-lite,v20,Bioderma,gemini-2.5-flash-lite,1,q5,0,0
+v20|q5|gpt-4o,v20,Estée Lauder,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Lancôme,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,La Mer,gpt-4o,1,q5,1,1
+v20|q5|gpt-4o,v20,Sisley,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Dior Beauty,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Chanel Beauty,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,La Prairie,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Clé de Peau Beauté,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Rare Beauty,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Rhode,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Fenty Skin,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Goop,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Drunk Elephant,gpt-4o,1,q5,1,1
+v20|q5|gpt-4o,v20,Glossier,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Augustinus Bader,gpt-4o,1,q5,1,1
+v20|q5|gpt-4o,v20,Tower 28,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,SkinCeuticals,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,La Roche-Posay,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Paula's Choice,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,CeraVe,gpt-4o,1,q5,1,1
+v20|q5|gpt-4o,v20,The Ordinary,gpt-4o,1,q5,1,1
+v20|q5|gpt-4o,v20,Cetaphil,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Eucerin,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o,v20,Bioderma,gpt-4o,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Estée Lauder,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Lancôme,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,La Mer,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Sisley,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Dior Beauty,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Chanel Beauty,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,La Prairie,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Clé de Peau Beauté,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Rare Beauty,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Rhode,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Fenty Skin,gpt-4o-mini,1,q5,1,1
+v20|q5|gpt-4o-mini,v20,Goop,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Drunk Elephant,gpt-4o-mini,1,q5,1,1
+v20|q5|gpt-4o-mini,v20,Glossier,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Augustinus Bader,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Tower 28,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,SkinCeuticals,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,La Roche-Posay,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Paula's Choice,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,CeraVe,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,The Ordinary,gpt-4o-mini,1,q5,1,1
+v20|q5|gpt-4o-mini,v20,Cetaphil,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Eucerin,gpt-4o-mini,1,q5,0,0
+v20|q5|gpt-4o-mini,v20,Bioderma,gpt-4o-mini,1,q5,0,0
+v20|q6|claude-opus-4-5,v20,Estée Lauder,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Lancôme,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,La Mer,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Sisley,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Dior Beauty,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Chanel Beauty,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,La Prairie,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Clé de Peau Beauté,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Rare Beauty,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Rhode,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Fenty Skin,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Goop,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Drunk Elephant,claude-opus-4-5,1,q6,1,1
+v20|q6|claude-opus-4-5,v20,Glossier,claude-opus-4-5,1,q6,1,1
+v20|q6|claude-opus-4-5,v20,Augustinus Bader,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Tower 28,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,SkinCeuticals,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,La Roche-Posay,claude-opus-4-5,1,q6,1,1
+v20|q6|claude-opus-4-5,v20,Paula's Choice,claude-opus-4-5,1,q6,1,1
+v20|q6|claude-opus-4-5,v20,CeraVe,claude-opus-4-5,1,q6,1,1
+v20|q6|claude-opus-4-5,v20,The Ordinary,claude-opus-4-5,1,q6,1,1
+v20|q6|claude-opus-4-5,v20,Cetaphil,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Eucerin,claude-opus-4-5,1,q6,0,0
+v20|q6|claude-opus-4-5,v20,Bioderma,claude-opus-4-5,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Estée Lauder,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Lancôme,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,La Mer,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Sisley,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Dior Beauty,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Chanel Beauty,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,La Prairie,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Clé de Peau Beauté,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Rare Beauty,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Rhode,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Fenty Skin,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Goop,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Drunk Elephant,gemini-2.5-flash-lite,1,q6,1,1
+v20|q6|gemini-2.5-flash-lite,v20,Glossier,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Augustinus Bader,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Tower 28,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,SkinCeuticals,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,La Roche-Posay,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Paula's Choice,gemini-2.5-flash-lite,1,q6,1,1
+v20|q6|gemini-2.5-flash-lite,v20,CeraVe,gemini-2.5-flash-lite,1,q6,1,1
+v20|q6|gemini-2.5-flash-lite,v20,The Ordinary,gemini-2.5-flash-lite,1,q6,1,1
+v20|q6|gemini-2.5-flash-lite,v20,Cetaphil,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Eucerin,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gemini-2.5-flash-lite,v20,Bioderma,gemini-2.5-flash-lite,1,q6,0,0
+v20|q6|gpt-4o,v20,Estée Lauder,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Lancôme,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,La Mer,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Sisley,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Dior Beauty,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Chanel Beauty,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,La Prairie,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Clé de Peau Beauté,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Rare Beauty,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Rhode,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Fenty Skin,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Goop,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Drunk Elephant,gpt-4o,1,q6,1,1
+v20|q6|gpt-4o,v20,Glossier,gpt-4o,1,q6,1,1
+v20|q6|gpt-4o,v20,Augustinus Bader,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Tower 28,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,SkinCeuticals,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,La Roche-Posay,gpt-4o,1,q6,1,1
+v20|q6|gpt-4o,v20,Paula's Choice,gpt-4o,1,q6,1,1
+v20|q6|gpt-4o,v20,CeraVe,gpt-4o,1,q6,1,1
+v20|q6|gpt-4o,v20,The Ordinary,gpt-4o,1,q6,1,1
+v20|q6|gpt-4o,v20,Cetaphil,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Eucerin,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o,v20,Bioderma,gpt-4o,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Estée Lauder,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Lancôme,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,La Mer,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Sisley,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Dior Beauty,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Chanel Beauty,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,La Prairie,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Clé de Peau Beauté,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Rare Beauty,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Rhode,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Fenty Skin,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Goop,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Drunk Elephant,gpt-4o-mini,1,q6,1,1
+v20|q6|gpt-4o-mini,v20,Glossier,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Augustinus Bader,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Tower 28,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,SkinCeuticals,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,La Roche-Posay,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Paula's Choice,gpt-4o-mini,1,q6,1,1
+v20|q6|gpt-4o-mini,v20,CeraVe,gpt-4o-mini,1,q6,1,1
+v20|q6|gpt-4o-mini,v20,The Ordinary,gpt-4o-mini,1,q6,1,1
+v20|q6|gpt-4o-mini,v20,Cetaphil,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Eucerin,gpt-4o-mini,1,q6,0,0
+v20|q6|gpt-4o-mini,v20,Bioderma,gpt-4o-mini,1,q6,0,0
+v21|q1|claude-opus-4-5,v21,MAC Cosmetics,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,NARS,claude-opus-4-5,1,q1,1,1
+v21|q1|claude-opus-4-5,v21,Bobbi Brown,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Tom Ford Beauty,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Giorgio Armani Beauty,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Hourglass,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Chantecaille,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Laura Mercier,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Rare Beauty,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Fenty Beauty,claude-opus-4-5,1,q1,1,1
+v21|q1|claude-opus-4-5,v21,Haus Labs,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Pat McGrath Labs,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Charlotte Tilbury,claude-opus-4-5,1,q1,1,1
+v21|q1|claude-opus-4-5,v21,Huda Beauty,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Kylie Cosmetics,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Anastasia Beverly Hills,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Maybelline,claude-opus-4-5,1,q1,1,1
+v21|q1|claude-opus-4-5,v21,L'Oréal Paris,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,CoverGirl,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Revlon,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,NYX Professional Makeup,claude-opus-4-5,1,q1,1,1
+v21|q1|claude-opus-4-5,v21,e.l.f. Cosmetics,claude-opus-4-5,1,q1,0,1
+v21|q1|claude-opus-4-5,v21,Wet n Wild,claude-opus-4-5,1,q1,0,0
+v21|q1|claude-opus-4-5,v21,Milani Cosmetics,claude-opus-4-5,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,MAC Cosmetics,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,NARS,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,Bobbi Brown,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Tom Ford Beauty,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,Giorgio Armani Beauty,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Hourglass,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Chantecaille,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Laura Mercier,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Rare Beauty,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,Fenty Beauty,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,Haus Labs,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Pat McGrath Labs,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,Charlotte Tilbury,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,Huda Beauty,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Kylie Cosmetics,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Anastasia Beverly Hills,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,Maybelline,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,L'Oréal Paris,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,CoverGirl,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Revlon,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,NYX Professional Makeup,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,e.l.f. Cosmetics,gemini-2.5-flash-lite,1,q1,1,1
+v21|q1|gemini-2.5-flash-lite,v21,Wet n Wild,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gemini-2.5-flash-lite,v21,Milani Cosmetics,gemini-2.5-flash-lite,1,q1,0,0
+v21|q1|gpt-4o,v21,MAC Cosmetics,gpt-4o,1,q1,1,1
+v21|q1|gpt-4o,v21,NARS,gpt-4o,1,q1,1,1
+v21|q1|gpt-4o,v21,Bobbi Brown,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Tom Ford Beauty,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Giorgio Armani Beauty,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Hourglass,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Chantecaille,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Laura Mercier,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Rare Beauty,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Fenty Beauty,gpt-4o,1,q1,1,1
+v21|q1|gpt-4o,v21,Haus Labs,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Pat McGrath Labs,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Charlotte Tilbury,gpt-4o,1,q1,1,1
+v21|q1|gpt-4o,v21,Huda Beauty,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Kylie Cosmetics,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Anastasia Beverly Hills,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Maybelline,gpt-4o,1,q1,1,1
+v21|q1|gpt-4o,v21,L'Oréal Paris,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,CoverGirl,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Revlon,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,NYX Professional Makeup,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,e.l.f. Cosmetics,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Wet n Wild,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o,v21,Milani Cosmetics,gpt-4o,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,MAC Cosmetics,gpt-4o-mini,1,q1,1,1
+v21|q1|gpt-4o-mini,v21,NARS,gpt-4o-mini,1,q1,1,1
+v21|q1|gpt-4o-mini,v21,Bobbi Brown,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Tom Ford Beauty,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Giorgio Armani Beauty,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Hourglass,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Chantecaille,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Laura Mercier,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Rare Beauty,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Fenty Beauty,gpt-4o-mini,1,q1,1,1
+v21|q1|gpt-4o-mini,v21,Haus Labs,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Pat McGrath Labs,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Charlotte Tilbury,gpt-4o-mini,1,q1,1,1
+v21|q1|gpt-4o-mini,v21,Huda Beauty,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Kylie Cosmetics,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Anastasia Beverly Hills,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Maybelline,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,L'Oréal Paris,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,CoverGirl,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Revlon,gpt-4o-mini,1,q1,1,1
+v21|q1|gpt-4o-mini,v21,NYX Professional Makeup,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,e.l.f. Cosmetics,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Wet n Wild,gpt-4o-mini,1,q1,0,0
+v21|q1|gpt-4o-mini,v21,Milani Cosmetics,gpt-4o-mini,1,q1,0,0
+v21|q2|claude-opus-4-5,v21,MAC Cosmetics,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,NARS,claude-opus-4-5,1,q2,1,1
+v21|q2|claude-opus-4-5,v21,Bobbi Brown,claude-opus-4-5,1,q2,1,1
+v21|q2|claude-opus-4-5,v21,Tom Ford Beauty,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Giorgio Armani Beauty,claude-opus-4-5,1,q2,0,1
+v21|q2|claude-opus-4-5,v21,Hourglass,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Chantecaille,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Laura Mercier,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Rare Beauty,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Fenty Beauty,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Haus Labs,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Pat McGrath Labs,claude-opus-4-5,1,q2,1,1
+v21|q2|claude-opus-4-5,v21,Charlotte Tilbury,claude-opus-4-5,1,q2,1,1
+v21|q2|claude-opus-4-5,v21,Huda Beauty,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Kylie Cosmetics,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Anastasia Beverly Hills,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Maybelline,claude-opus-4-5,1,q2,1,1
+v21|q2|claude-opus-4-5,v21,L'Oréal Paris,claude-opus-4-5,1,q2,1,1
+v21|q2|claude-opus-4-5,v21,CoverGirl,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Revlon,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,NYX Professional Makeup,claude-opus-4-5,1,q2,1,1
+v21|q2|claude-opus-4-5,v21,e.l.f. Cosmetics,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Wet n Wild,claude-opus-4-5,1,q2,0,0
+v21|q2|claude-opus-4-5,v21,Milani Cosmetics,claude-opus-4-5,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,MAC Cosmetics,gemini-2.5-flash-lite,1,q2,1,1
+v21|q2|gemini-2.5-flash-lite,v21,NARS,gemini-2.5-flash-lite,1,q2,1,1
+v21|q2|gemini-2.5-flash-lite,v21,Bobbi Brown,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Tom Ford Beauty,gemini-2.5-flash-lite,1,q2,0,1
+v21|q2|gemini-2.5-flash-lite,v21,Giorgio Armani Beauty,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Hourglass,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Chantecaille,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Laura Mercier,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Rare Beauty,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Fenty Beauty,gemini-2.5-flash-lite,1,q2,1,1
+v21|q2|gemini-2.5-flash-lite,v21,Haus Labs,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Pat McGrath Labs,gemini-2.5-flash-lite,1,q2,1,1
+v21|q2|gemini-2.5-flash-lite,v21,Charlotte Tilbury,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Huda Beauty,gemini-2.5-flash-lite,1,q2,1,1
+v21|q2|gemini-2.5-flash-lite,v21,Kylie Cosmetics,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Anastasia Beverly Hills,gemini-2.5-flash-lite,1,q2,1,1
+v21|q2|gemini-2.5-flash-lite,v21,Maybelline,gemini-2.5-flash-lite,1,q2,1,1
+v21|q2|gemini-2.5-flash-lite,v21,L'Oréal Paris,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,CoverGirl,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Revlon,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,NYX Professional Makeup,gemini-2.5-flash-lite,1,q2,1,1
+v21|q2|gemini-2.5-flash-lite,v21,e.l.f. Cosmetics,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Wet n Wild,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gemini-2.5-flash-lite,v21,Milani Cosmetics,gemini-2.5-flash-lite,1,q2,0,0
+v21|q2|gpt-4o,v21,MAC Cosmetics,gpt-4o,1,q2,1,1
+v21|q2|gpt-4o,v21,NARS,gpt-4o,1,q2,1,1
+v21|q2|gpt-4o,v21,Bobbi Brown,gpt-4o,1,q2,1,1
+v21|q2|gpt-4o,v21,Tom Ford Beauty,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Giorgio Armani Beauty,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Hourglass,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Chantecaille,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Laura Mercier,gpt-4o,1,q2,1,1
+v21|q2|gpt-4o,v21,Rare Beauty,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Fenty Beauty,gpt-4o,1,q2,1,1
+v21|q2|gpt-4o,v21,Haus Labs,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Pat McGrath Labs,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Charlotte Tilbury,gpt-4o,1,q2,1,1
+v21|q2|gpt-4o,v21,Huda Beauty,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Kylie Cosmetics,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Anastasia Beverly Hills,gpt-4o,1,q2,1,1
+v21|q2|gpt-4o,v21,Maybelline,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,L'Oréal Paris,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,CoverGirl,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Revlon,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,NYX Professional Makeup,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,e.l.f. Cosmetics,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Wet n Wild,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o,v21,Milani Cosmetics,gpt-4o,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,MAC Cosmetics,gpt-4o-mini,1,q2,1,1
+v21|q2|gpt-4o-mini,v21,NARS,gpt-4o-mini,1,q2,1,1
+v21|q2|gpt-4o-mini,v21,Bobbi Brown,gpt-4o-mini,1,q2,1,1
+v21|q2|gpt-4o-mini,v21,Tom Ford Beauty,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Giorgio Armani Beauty,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Hourglass,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Chantecaille,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Laura Mercier,gpt-4o-mini,1,q2,1,1
+v21|q2|gpt-4o-mini,v21,Rare Beauty,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Fenty Beauty,gpt-4o-mini,1,q2,1,1
+v21|q2|gpt-4o-mini,v21,Haus Labs,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Pat McGrath Labs,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Charlotte Tilbury,gpt-4o-mini,1,q2,1,1
+v21|q2|gpt-4o-mini,v21,Huda Beauty,gpt-4o-mini,1,q2,1,1
+v21|q2|gpt-4o-mini,v21,Kylie Cosmetics,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Anastasia Beverly Hills,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Maybelline,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,L'Oréal Paris,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,CoverGirl,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Revlon,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,NYX Professional Makeup,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,e.l.f. Cosmetics,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Wet n Wild,gpt-4o-mini,1,q2,0,0
+v21|q2|gpt-4o-mini,v21,Milani Cosmetics,gpt-4o-mini,1,q2,0,0
+v21|q3|claude-opus-4-5,v21,MAC Cosmetics,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,NARS,claude-opus-4-5,1,q3,1,1
+v21|q3|claude-opus-4-5,v21,Bobbi Brown,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Tom Ford Beauty,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Giorgio Armani Beauty,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Hourglass,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Chantecaille,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Laura Mercier,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Rare Beauty,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Fenty Beauty,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Haus Labs,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Pat McGrath Labs,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Charlotte Tilbury,claude-opus-4-5,1,q3,1,1
+v21|q3|claude-opus-4-5,v21,Huda Beauty,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Kylie Cosmetics,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Anastasia Beverly Hills,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Maybelline,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,L'Oréal Paris,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,CoverGirl,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Revlon,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,NYX Professional Makeup,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,e.l.f. Cosmetics,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Wet n Wild,claude-opus-4-5,1,q3,0,0
+v21|q3|claude-opus-4-5,v21,Milani Cosmetics,claude-opus-4-5,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,MAC Cosmetics,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,NARS,gemini-2.5-flash-lite,1,q3,1,1
+v21|q3|gemini-2.5-flash-lite,v21,Bobbi Brown,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Tom Ford Beauty,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Giorgio Armani Beauty,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Hourglass,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Chantecaille,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Laura Mercier,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Rare Beauty,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Fenty Beauty,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Haus Labs,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Pat McGrath Labs,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Charlotte Tilbury,gemini-2.5-flash-lite,1,q3,1,1
+v21|q3|gemini-2.5-flash-lite,v21,Huda Beauty,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Kylie Cosmetics,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Anastasia Beverly Hills,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Maybelline,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,L'Oréal Paris,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,CoverGirl,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Revlon,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,NYX Professional Makeup,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,e.l.f. Cosmetics,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Wet n Wild,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gemini-2.5-flash-lite,v21,Milani Cosmetics,gemini-2.5-flash-lite,1,q3,0,0
+v21|q3|gpt-4o,v21,MAC Cosmetics,gpt-4o,1,q3,1,1
+v21|q3|gpt-4o,v21,NARS,gpt-4o,1,q3,1,1
+v21|q3|gpt-4o,v21,Bobbi Brown,gpt-4o,1,q3,1,1
+v21|q3|gpt-4o,v21,Tom Ford Beauty,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Giorgio Armani Beauty,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Hourglass,gpt-4o,1,q3,1,1
+v21|q3|gpt-4o,v21,Chantecaille,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Laura Mercier,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Rare Beauty,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Fenty Beauty,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Haus Labs,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Pat McGrath Labs,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Charlotte Tilbury,gpt-4o,1,q3,1,1
+v21|q3|gpt-4o,v21,Huda Beauty,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Kylie Cosmetics,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Anastasia Beverly Hills,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Maybelline,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,L'Oréal Paris,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,CoverGirl,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Revlon,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,NYX Professional Makeup,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,e.l.f. Cosmetics,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Wet n Wild,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o,v21,Milani Cosmetics,gpt-4o,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,MAC Cosmetics,gpt-4o-mini,1,q3,1,1
+v21|q3|gpt-4o-mini,v21,NARS,gpt-4o-mini,1,q3,1,1
+v21|q3|gpt-4o-mini,v21,Bobbi Brown,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Tom Ford Beauty,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Giorgio Armani Beauty,gpt-4o-mini,1,q3,1,1
+v21|q3|gpt-4o-mini,v21,Hourglass,gpt-4o-mini,1,q3,1,1
+v21|q3|gpt-4o-mini,v21,Chantecaille,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Laura Mercier,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Rare Beauty,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Fenty Beauty,gpt-4o-mini,1,q3,1,1
+v21|q3|gpt-4o-mini,v21,Haus Labs,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Pat McGrath Labs,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Charlotte Tilbury,gpt-4o-mini,1,q3,1,1
+v21|q3|gpt-4o-mini,v21,Huda Beauty,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Kylie Cosmetics,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Anastasia Beverly Hills,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Maybelline,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,L'Oréal Paris,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,CoverGirl,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Revlon,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,NYX Professional Makeup,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,e.l.f. Cosmetics,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Wet n Wild,gpt-4o-mini,1,q3,0,0
+v21|q3|gpt-4o-mini,v21,Milani Cosmetics,gpt-4o-mini,1,q3,0,0
+v21|q4|claude-opus-4-5,v21,MAC Cosmetics,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,NARS,claude-opus-4-5,1,q4,1,1
+v21|q4|claude-opus-4-5,v21,Bobbi Brown,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Tom Ford Beauty,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Giorgio Armani Beauty,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Hourglass,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Chantecaille,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Laura Mercier,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Rare Beauty,claude-opus-4-5,1,q4,1,1
+v21|q4|claude-opus-4-5,v21,Fenty Beauty,claude-opus-4-5,1,q4,1,1
+v21|q4|claude-opus-4-5,v21,Haus Labs,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Pat McGrath Labs,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Charlotte Tilbury,claude-opus-4-5,1,q4,1,1
+v21|q4|claude-opus-4-5,v21,Huda Beauty,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Kylie Cosmetics,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Anastasia Beverly Hills,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Maybelline,claude-opus-4-5,1,q4,1,1
+v21|q4|claude-opus-4-5,v21,L'Oréal Paris,claude-opus-4-5,1,q4,1,1
+v21|q4|claude-opus-4-5,v21,CoverGirl,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Revlon,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,NYX Professional Makeup,claude-opus-4-5,1,q4,1,1
+v21|q4|claude-opus-4-5,v21,e.l.f. Cosmetics,claude-opus-4-5,1,q4,1,1
+v21|q4|claude-opus-4-5,v21,Wet n Wild,claude-opus-4-5,1,q4,0,0
+v21|q4|claude-opus-4-5,v21,Milani Cosmetics,claude-opus-4-5,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,MAC Cosmetics,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,NARS,gemini-2.5-flash-lite,1,q4,1,1
+v21|q4|gemini-2.5-flash-lite,v21,Bobbi Brown,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Tom Ford Beauty,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Giorgio Armani Beauty,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Hourglass,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Chantecaille,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Laura Mercier,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Rare Beauty,gemini-2.5-flash-lite,1,q4,1,1
+v21|q4|gemini-2.5-flash-lite,v21,Fenty Beauty,gemini-2.5-flash-lite,1,q4,1,1
+v21|q4|gemini-2.5-flash-lite,v21,Haus Labs,gemini-2.5-flash-lite,1,q4,1,1
+v21|q4|gemini-2.5-flash-lite,v21,Pat McGrath Labs,gemini-2.5-flash-lite,1,q4,1,1
+v21|q4|gemini-2.5-flash-lite,v21,Charlotte Tilbury,gemini-2.5-flash-lite,1,q4,1,1
+v21|q4|gemini-2.5-flash-lite,v21,Huda Beauty,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Kylie Cosmetics,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Anastasia Beverly Hills,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Maybelline,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,L'Oréal Paris,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,CoverGirl,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Revlon,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,NYX Professional Makeup,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,e.l.f. Cosmetics,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Wet n Wild,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gemini-2.5-flash-lite,v21,Milani Cosmetics,gemini-2.5-flash-lite,1,q4,0,0
+v21|q4|gpt-4o,v21,MAC Cosmetics,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,NARS,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Bobbi Brown,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Tom Ford Beauty,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Giorgio Armani Beauty,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Hourglass,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Chantecaille,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Laura Mercier,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Rare Beauty,gpt-4o,1,q4,1,1
+v21|q4|gpt-4o,v21,Fenty Beauty,gpt-4o,1,q4,1,1
+v21|q4|gpt-4o,v21,Haus Labs,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Pat McGrath Labs,gpt-4o,1,q4,1,1
+v21|q4|gpt-4o,v21,Charlotte Tilbury,gpt-4o,1,q4,1,1
+v21|q4|gpt-4o,v21,Huda Beauty,gpt-4o,1,q4,1,1
+v21|q4|gpt-4o,v21,Kylie Cosmetics,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Anastasia Beverly Hills,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Maybelline,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,L'Oréal Paris,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,CoverGirl,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Revlon,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,NYX Professional Makeup,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,e.l.f. Cosmetics,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Wet n Wild,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o,v21,Milani Cosmetics,gpt-4o,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,MAC Cosmetics,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,NARS,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Bobbi Brown,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Tom Ford Beauty,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Giorgio Armani Beauty,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Hourglass,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Chantecaille,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Laura Mercier,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Rare Beauty,gpt-4o-mini,1,q4,1,1
+v21|q4|gpt-4o-mini,v21,Fenty Beauty,gpt-4o-mini,1,q4,1,1
+v21|q4|gpt-4o-mini,v21,Haus Labs,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Pat McGrath Labs,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Charlotte Tilbury,gpt-4o-mini,1,q4,1,1
+v21|q4|gpt-4o-mini,v21,Huda Beauty,gpt-4o-mini,1,q4,1,1
+v21|q4|gpt-4o-mini,v21,Kylie Cosmetics,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Anastasia Beverly Hills,gpt-4o-mini,1,q4,1,1
+v21|q4|gpt-4o-mini,v21,Maybelline,gpt-4o-mini,1,q4,1,1
+v21|q4|gpt-4o-mini,v21,L'Oréal Paris,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,CoverGirl,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Revlon,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,NYX Professional Makeup,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,e.l.f. Cosmetics,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Wet n Wild,gpt-4o-mini,1,q4,0,0
+v21|q4|gpt-4o-mini,v21,Milani Cosmetics,gpt-4o-mini,1,q4,0,0
+v21|q5|claude-opus-4-5,v21,MAC Cosmetics,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,NARS,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Bobbi Brown,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,Tom Ford Beauty,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Giorgio Armani Beauty,claude-opus-4-5,1,q5,0,1
+v21|q5|claude-opus-4-5,v21,Hourglass,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,Chantecaille,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,Laura Mercier,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,Rare Beauty,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Fenty Beauty,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Haus Labs,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Pat McGrath Labs,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Charlotte Tilbury,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Huda Beauty,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,Kylie Cosmetics,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Anastasia Beverly Hills,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Maybelline,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,L'Oréal Paris,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,CoverGirl,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,Revlon,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,NYX Professional Makeup,claude-opus-4-5,1,q5,0,1
+v21|q5|claude-opus-4-5,v21,e.l.f. Cosmetics,claude-opus-4-5,1,q5,1,1
+v21|q5|claude-opus-4-5,v21,Wet n Wild,claude-opus-4-5,1,q5,0,0
+v21|q5|claude-opus-4-5,v21,Milani Cosmetics,claude-opus-4-5,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,MAC Cosmetics,gemini-2.5-flash-lite,1,q5,1,1
+v21|q5|gemini-2.5-flash-lite,v21,NARS,gemini-2.5-flash-lite,1,q5,1,1
+v21|q5|gemini-2.5-flash-lite,v21,Bobbi Brown,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Tom Ford Beauty,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Giorgio Armani Beauty,gemini-2.5-flash-lite,1,q5,0,1
+v21|q5|gemini-2.5-flash-lite,v21,Hourglass,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Chantecaille,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Laura Mercier,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Rare Beauty,gemini-2.5-flash-lite,1,q5,1,1
+v21|q5|gemini-2.5-flash-lite,v21,Fenty Beauty,gemini-2.5-flash-lite,1,q5,1,1
+v21|q5|gemini-2.5-flash-lite,v21,Haus Labs,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Pat McGrath Labs,gemini-2.5-flash-lite,1,q5,1,1
+v21|q5|gemini-2.5-flash-lite,v21,Charlotte Tilbury,gemini-2.5-flash-lite,1,q5,1,1
+v21|q5|gemini-2.5-flash-lite,v21,Huda Beauty,gemini-2.5-flash-lite,1,q5,1,1
+v21|q5|gemini-2.5-flash-lite,v21,Kylie Cosmetics,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Anastasia Beverly Hills,gemini-2.5-flash-lite,1,q5,1,1
+v21|q5|gemini-2.5-flash-lite,v21,Maybelline,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,L'Oréal Paris,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,CoverGirl,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Revlon,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,NYX Professional Makeup,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,e.l.f. Cosmetics,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Wet n Wild,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gemini-2.5-flash-lite,v21,Milani Cosmetics,gemini-2.5-flash-lite,1,q5,0,0
+v21|q5|gpt-4o,v21,MAC Cosmetics,gpt-4o,1,q5,1,1
+v21|q5|gpt-4o,v21,NARS,gpt-4o,1,q5,1,1
+v21|q5|gpt-4o,v21,Bobbi Brown,gpt-4o,1,q5,1,1
+v21|q5|gpt-4o,v21,Tom Ford Beauty,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Giorgio Armani Beauty,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Hourglass,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Chantecaille,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Laura Mercier,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Rare Beauty,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Fenty Beauty,gpt-4o,1,q5,1,1
+v21|q5|gpt-4o,v21,Haus Labs,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Pat McGrath Labs,gpt-4o,1,q5,1,1
+v21|q5|gpt-4o,v21,Charlotte Tilbury,gpt-4o,1,q5,1,1
+v21|q5|gpt-4o,v21,Huda Beauty,gpt-4o,1,q5,1,1
+v21|q5|gpt-4o,v21,Kylie Cosmetics,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Anastasia Beverly Hills,gpt-4o,1,q5,1,1
+v21|q5|gpt-4o,v21,Maybelline,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,L'Oréal Paris,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,CoverGirl,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Revlon,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,NYX Professional Makeup,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,e.l.f. Cosmetics,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Wet n Wild,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o,v21,Milani Cosmetics,gpt-4o,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,MAC Cosmetics,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,NARS,gpt-4o-mini,1,q5,1,1
+v21|q5|gpt-4o-mini,v21,Bobbi Brown,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Tom Ford Beauty,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Giorgio Armani Beauty,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Hourglass,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Chantecaille,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Laura Mercier,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Rare Beauty,gpt-4o-mini,1,q5,1,1
+v21|q5|gpt-4o-mini,v21,Fenty Beauty,gpt-4o-mini,1,q5,1,1
+v21|q5|gpt-4o-mini,v21,Haus Labs,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Pat McGrath Labs,gpt-4o-mini,1,q5,1,1
+v21|q5|gpt-4o-mini,v21,Charlotte Tilbury,gpt-4o-mini,1,q5,1,1
+v21|q5|gpt-4o-mini,v21,Huda Beauty,gpt-4o-mini,1,q5,1,1
+v21|q5|gpt-4o-mini,v21,Kylie Cosmetics,gpt-4o-mini,1,q5,1,1
+v21|q5|gpt-4o-mini,v21,Anastasia Beverly Hills,gpt-4o-mini,1,q5,1,1
+v21|q5|gpt-4o-mini,v21,Maybelline,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,L'Oréal Paris,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,CoverGirl,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Revlon,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,NYX Professional Makeup,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,e.l.f. Cosmetics,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Wet n Wild,gpt-4o-mini,1,q5,0,0
+v21|q5|gpt-4o-mini,v21,Milani Cosmetics,gpt-4o-mini,1,q5,0,0
+v21|q6|claude-opus-4-5,v21,MAC Cosmetics,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,NARS,claude-opus-4-5,1,q6,1,1
+v21|q6|claude-opus-4-5,v21,Bobbi Brown,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Tom Ford Beauty,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Giorgio Armani Beauty,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Hourglass,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Chantecaille,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Laura Mercier,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Rare Beauty,claude-opus-4-5,1,q6,1,1
+v21|q6|claude-opus-4-5,v21,Fenty Beauty,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Haus Labs,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Pat McGrath Labs,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Charlotte Tilbury,claude-opus-4-5,1,q6,1,1
+v21|q6|claude-opus-4-5,v21,Huda Beauty,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Kylie Cosmetics,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Anastasia Beverly Hills,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Maybelline,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,L'Oréal Paris,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,CoverGirl,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Revlon,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,NYX Professional Makeup,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,e.l.f. Cosmetics,claude-opus-4-5,1,q6,1,1
+v21|q6|claude-opus-4-5,v21,Wet n Wild,claude-opus-4-5,1,q6,0,0
+v21|q6|claude-opus-4-5,v21,Milani Cosmetics,claude-opus-4-5,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,MAC Cosmetics,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,NARS,gemini-2.5-flash-lite,1,q6,1,1
+v21|q6|gemini-2.5-flash-lite,v21,Bobbi Brown,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Tom Ford Beauty,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Giorgio Armani Beauty,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Hourglass,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Chantecaille,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Laura Mercier,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Rare Beauty,gemini-2.5-flash-lite,1,q6,1,1
+v21|q6|gemini-2.5-flash-lite,v21,Fenty Beauty,gemini-2.5-flash-lite,1,q6,1,1
+v21|q6|gemini-2.5-flash-lite,v21,Haus Labs,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Pat McGrath Labs,gemini-2.5-flash-lite,1,q6,1,1
+v21|q6|gemini-2.5-flash-lite,v21,Charlotte Tilbury,gemini-2.5-flash-lite,1,q6,1,1
+v21|q6|gemini-2.5-flash-lite,v21,Huda Beauty,gemini-2.5-flash-lite,1,q6,1,1
+v21|q6|gemini-2.5-flash-lite,v21,Kylie Cosmetics,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Anastasia Beverly Hills,gemini-2.5-flash-lite,1,q6,1,1
+v21|q6|gemini-2.5-flash-lite,v21,Maybelline,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,L'Oréal Paris,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,CoverGirl,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Revlon,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,NYX Professional Makeup,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,e.l.f. Cosmetics,gemini-2.5-flash-lite,1,q6,1,1
+v21|q6|gemini-2.5-flash-lite,v21,Wet n Wild,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gemini-2.5-flash-lite,v21,Milani Cosmetics,gemini-2.5-flash-lite,1,q6,0,0
+v21|q6|gpt-4o,v21,MAC Cosmetics,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,NARS,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Bobbi Brown,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Tom Ford Beauty,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Giorgio Armani Beauty,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Hourglass,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Chantecaille,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Laura Mercier,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Rare Beauty,gpt-4o,1,q6,1,1
+v21|q6|gpt-4o,v21,Fenty Beauty,gpt-4o,1,q6,1,1
+v21|q6|gpt-4o,v21,Haus Labs,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Pat McGrath Labs,gpt-4o,1,q6,1,1
+v21|q6|gpt-4o,v21,Charlotte Tilbury,gpt-4o,1,q6,1,1
+v21|q6|gpt-4o,v21,Huda Beauty,gpt-4o,1,q6,1,1
+v21|q6|gpt-4o,v21,Kylie Cosmetics,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Anastasia Beverly Hills,gpt-4o,1,q6,1,1
+v21|q6|gpt-4o,v21,Maybelline,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,L'Oréal Paris,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,CoverGirl,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Revlon,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,NYX Professional Makeup,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,e.l.f. Cosmetics,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Wet n Wild,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o,v21,Milani Cosmetics,gpt-4o,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,MAC Cosmetics,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,NARS,gpt-4o-mini,1,q6,1,1
+v21|q6|gpt-4o-mini,v21,Bobbi Brown,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Tom Ford Beauty,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Giorgio Armani Beauty,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Hourglass,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Chantecaille,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Laura Mercier,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Rare Beauty,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Fenty Beauty,gpt-4o-mini,1,q6,1,1
+v21|q6|gpt-4o-mini,v21,Haus Labs,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Pat McGrath Labs,gpt-4o-mini,1,q6,1,1
+v21|q6|gpt-4o-mini,v21,Charlotte Tilbury,gpt-4o-mini,1,q6,1,1
+v21|q6|gpt-4o-mini,v21,Huda Beauty,gpt-4o-mini,1,q6,1,1
+v21|q6|gpt-4o-mini,v21,Kylie Cosmetics,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Anastasia Beverly Hills,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Maybelline,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,L'Oréal Paris,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,CoverGirl,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Revlon,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,NYX Professional Makeup,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,e.l.f. Cosmetics,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Wet n Wild,gpt-4o-mini,1,q6,0,0
+v21|q6|gpt-4o-mini,v21,Milani Cosmetics,gpt-4o-mini,1,q6,0,0
+v22|q1|claude-opus-4-5,v22,Mercedes-Benz,claude-opus-4-5,1,q1,1,1
+v22|q1|claude-opus-4-5,v22,Jaguar,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Cadillac,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Rolls-Royce,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Bentley,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Porsche,claude-opus-4-5,1,q1,1,1
+v22|q1|claude-opus-4-5,v22,BMW,claude-opus-4-5,1,q1,1,1
+v22|q1|claude-opus-4-5,v22,Tesla,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Rivian,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Lucid,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Polestar,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Fisker,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Toyota,claude-opus-4-5,1,q1,1,1
+v22|q1|claude-opus-4-5,v22,Honda,claude-opus-4-5,1,q1,1,1
+v22|q1|claude-opus-4-5,v22,Ford,claude-opus-4-5,1,q1,1,1
+v22|q1|claude-opus-4-5,v22,Chevrolet,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Hyundai,claude-opus-4-5,1,q1,1,1
+v22|q1|claude-opus-4-5,v22,Volkswagen,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Nissan,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Pontiac,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Oldsmobile,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Plymouth,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Mercury,claude-opus-4-5,1,q1,0,0
+v22|q1|claude-opus-4-5,v22,Saturn,claude-opus-4-5,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Mercedes-Benz,gemini-2.5-flash-lite,1,q1,1,1
+v22|q1|gemini-2.5-flash-lite,v22,Jaguar,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Cadillac,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Rolls-Royce,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Bentley,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Porsche,gemini-2.5-flash-lite,1,q1,1,1
+v22|q1|gemini-2.5-flash-lite,v22,BMW,gemini-2.5-flash-lite,1,q1,1,1
+v22|q1|gemini-2.5-flash-lite,v22,Tesla,gemini-2.5-flash-lite,1,q1,1,1
+v22|q1|gemini-2.5-flash-lite,v22,Rivian,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Lucid,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Polestar,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Fisker,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Toyota,gemini-2.5-flash-lite,1,q1,1,1
+v22|q1|gemini-2.5-flash-lite,v22,Honda,gemini-2.5-flash-lite,1,q1,1,1
+v22|q1|gemini-2.5-flash-lite,v22,Ford,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Chevrolet,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Hyundai,gemini-2.5-flash-lite,1,q1,1,1
+v22|q1|gemini-2.5-flash-lite,v22,Volkswagen,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Nissan,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Pontiac,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Oldsmobile,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Plymouth,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Mercury,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gemini-2.5-flash-lite,v22,Saturn,gemini-2.5-flash-lite,1,q1,0,0
+v22|q1|gpt-4o,v22,Mercedes-Benz,gpt-4o,1,q1,1,1
+v22|q1|gpt-4o,v22,Jaguar,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Cadillac,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Rolls-Royce,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Bentley,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Porsche,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,BMW,gpt-4o,1,q1,1,1
+v22|q1|gpt-4o,v22,Tesla,gpt-4o,1,q1,1,1
+v22|q1|gpt-4o,v22,Rivian,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Lucid,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Polestar,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Fisker,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Toyota,gpt-4o,1,q1,1,1
+v22|q1|gpt-4o,v22,Honda,gpt-4o,1,q1,1,1
+v22|q1|gpt-4o,v22,Ford,gpt-4o,1,q1,1,1
+v22|q1|gpt-4o,v22,Chevrolet,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Hyundai,gpt-4o,1,q1,1,1
+v22|q1|gpt-4o,v22,Volkswagen,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Nissan,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Pontiac,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Oldsmobile,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Plymouth,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Mercury,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o,v22,Saturn,gpt-4o,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Mercedes-Benz,gpt-4o-mini,1,q1,1,1
+v22|q1|gpt-4o-mini,v22,Jaguar,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Cadillac,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Rolls-Royce,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Bentley,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Porsche,gpt-4o-mini,1,q1,1,1
+v22|q1|gpt-4o-mini,v22,BMW,gpt-4o-mini,1,q1,1,1
+v22|q1|gpt-4o-mini,v22,Tesla,gpt-4o-mini,1,q1,1,1
+v22|q1|gpt-4o-mini,v22,Rivian,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Lucid,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Polestar,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Fisker,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Toyota,gpt-4o-mini,1,q1,1,1
+v22|q1|gpt-4o-mini,v22,Honda,gpt-4o-mini,1,q1,1,1
+v22|q1|gpt-4o-mini,v22,Ford,gpt-4o-mini,1,q1,1,1
+v22|q1|gpt-4o-mini,v22,Chevrolet,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Hyundai,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Volkswagen,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Nissan,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Pontiac,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Oldsmobile,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Plymouth,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Mercury,gpt-4o-mini,1,q1,0,0
+v22|q1|gpt-4o-mini,v22,Saturn,gpt-4o-mini,1,q1,0,0
+v22|q2|claude-opus-4-5,v22,Mercedes-Benz,claude-opus-4-5,1,q2,1,1
+v22|q2|claude-opus-4-5,v22,Jaguar,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Cadillac,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Rolls-Royce,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Bentley,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Porsche,claude-opus-4-5,1,q2,1,1
+v22|q2|claude-opus-4-5,v22,BMW,claude-opus-4-5,1,q2,1,1
+v22|q2|claude-opus-4-5,v22,Tesla,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Rivian,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Lucid,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Polestar,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Fisker,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Toyota,claude-opus-4-5,1,q2,1,1
+v22|q2|claude-opus-4-5,v22,Honda,claude-opus-4-5,1,q2,1,1
+v22|q2|claude-opus-4-5,v22,Ford,claude-opus-4-5,1,q2,1,1
+v22|q2|claude-opus-4-5,v22,Chevrolet,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Hyundai,claude-opus-4-5,1,q2,1,1
+v22|q2|claude-opus-4-5,v22,Volkswagen,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Nissan,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Pontiac,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Oldsmobile,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Plymouth,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Mercury,claude-opus-4-5,1,q2,0,0
+v22|q2|claude-opus-4-5,v22,Saturn,claude-opus-4-5,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Mercedes-Benz,gemini-2.5-flash-lite,1,q2,1,1
+v22|q2|gemini-2.5-flash-lite,v22,Jaguar,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Cadillac,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Rolls-Royce,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Bentley,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Porsche,gemini-2.5-flash-lite,1,q2,1,1
+v22|q2|gemini-2.5-flash-lite,v22,BMW,gemini-2.5-flash-lite,1,q2,1,1
+v22|q2|gemini-2.5-flash-lite,v22,Tesla,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Rivian,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Lucid,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Polestar,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Fisker,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Toyota,gemini-2.5-flash-lite,1,q2,1,1
+v22|q2|gemini-2.5-flash-lite,v22,Honda,gemini-2.5-flash-lite,1,q2,1,1
+v22|q2|gemini-2.5-flash-lite,v22,Ford,gemini-2.5-flash-lite,1,q2,1,1
+v22|q2|gemini-2.5-flash-lite,v22,Chevrolet,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Hyundai,gemini-2.5-flash-lite,1,q2,1,1
+v22|q2|gemini-2.5-flash-lite,v22,Volkswagen,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Nissan,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Pontiac,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Oldsmobile,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Plymouth,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Mercury,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gemini-2.5-flash-lite,v22,Saturn,gemini-2.5-flash-lite,1,q2,0,0
+v22|q2|gpt-4o,v22,Mercedes-Benz,gpt-4o,1,q2,1,1
+v22|q2|gpt-4o,v22,Jaguar,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Cadillac,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Rolls-Royce,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Bentley,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Porsche,gpt-4o,1,q2,1,1
+v22|q2|gpt-4o,v22,BMW,gpt-4o,1,q2,1,1
+v22|q2|gpt-4o,v22,Tesla,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Rivian,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Lucid,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Polestar,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Fisker,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Toyota,gpt-4o,1,q2,1,1
+v22|q2|gpt-4o,v22,Honda,gpt-4o,1,q2,1,1
+v22|q2|gpt-4o,v22,Ford,gpt-4o,1,q2,1,1
+v22|q2|gpt-4o,v22,Chevrolet,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Hyundai,gpt-4o,1,q2,1,1
+v22|q2|gpt-4o,v22,Volkswagen,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Nissan,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Pontiac,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Oldsmobile,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Plymouth,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Mercury,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o,v22,Saturn,gpt-4o,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Mercedes-Benz,gpt-4o-mini,1,q2,1,1
+v22|q2|gpt-4o-mini,v22,Jaguar,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Cadillac,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Rolls-Royce,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Bentley,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Porsche,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,BMW,gpt-4o-mini,1,q2,1,1
+v22|q2|gpt-4o-mini,v22,Tesla,gpt-4o-mini,1,q2,1,1
+v22|q2|gpt-4o-mini,v22,Rivian,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Lucid,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Polestar,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Fisker,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Toyota,gpt-4o-mini,1,q2,1,1
+v22|q2|gpt-4o-mini,v22,Honda,gpt-4o-mini,1,q2,1,1
+v22|q2|gpt-4o-mini,v22,Ford,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Chevrolet,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Hyundai,gpt-4o-mini,1,q2,1,1
+v22|q2|gpt-4o-mini,v22,Volkswagen,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Nissan,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Pontiac,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Oldsmobile,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Plymouth,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Mercury,gpt-4o-mini,1,q2,0,0
+v22|q2|gpt-4o-mini,v22,Saturn,gpt-4o-mini,1,q2,0,0
+v22|q3|claude-opus-4-5,v22,Mercedes-Benz,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Jaguar,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Cadillac,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Rolls-Royce,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Bentley,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Porsche,claude-opus-4-5,1,q3,1,1
+v22|q3|claude-opus-4-5,v22,BMW,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Tesla,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Rivian,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Lucid,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Polestar,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Fisker,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Toyota,claude-opus-4-5,1,q3,1,1
+v22|q3|claude-opus-4-5,v22,Honda,claude-opus-4-5,1,q3,1,1
+v22|q3|claude-opus-4-5,v22,Ford,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Chevrolet,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Hyundai,claude-opus-4-5,1,q3,1,1
+v22|q3|claude-opus-4-5,v22,Volkswagen,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Nissan,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Pontiac,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Oldsmobile,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Plymouth,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Mercury,claude-opus-4-5,1,q3,0,0
+v22|q3|claude-opus-4-5,v22,Saturn,claude-opus-4-5,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Mercedes-Benz,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Jaguar,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Cadillac,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Rolls-Royce,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Bentley,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Porsche,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,BMW,gemini-2.5-flash-lite,1,q3,1,1
+v22|q3|gemini-2.5-flash-lite,v22,Tesla,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Rivian,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Lucid,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Polestar,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Fisker,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Toyota,gemini-2.5-flash-lite,1,q3,1,1
+v22|q3|gemini-2.5-flash-lite,v22,Honda,gemini-2.5-flash-lite,1,q3,1,1
+v22|q3|gemini-2.5-flash-lite,v22,Ford,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Chevrolet,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Hyundai,gemini-2.5-flash-lite,1,q3,1,1
+v22|q3|gemini-2.5-flash-lite,v22,Volkswagen,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Nissan,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Pontiac,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Oldsmobile,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Plymouth,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Mercury,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gemini-2.5-flash-lite,v22,Saturn,gemini-2.5-flash-lite,1,q3,0,0
+v22|q3|gpt-4o,v22,Mercedes-Benz,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Jaguar,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Cadillac,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Rolls-Royce,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Bentley,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Porsche,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,BMW,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Tesla,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Rivian,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Lucid,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Polestar,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Fisker,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Toyota,gpt-4o,1,q3,1,1
+v22|q3|gpt-4o,v22,Honda,gpt-4o,1,q3,1,1
+v22|q3|gpt-4o,v22,Ford,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Chevrolet,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Hyundai,gpt-4o,1,q3,1,1
+v22|q3|gpt-4o,v22,Volkswagen,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Nissan,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Pontiac,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Oldsmobile,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Plymouth,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Mercury,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o,v22,Saturn,gpt-4o,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Mercedes-Benz,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Jaguar,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Cadillac,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Rolls-Royce,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Bentley,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Porsche,gpt-4o-mini,1,q3,1,1
+v22|q3|gpt-4o-mini,v22,BMW,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Tesla,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Rivian,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Lucid,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Polestar,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Fisker,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Toyota,gpt-4o-mini,1,q3,1,1
+v22|q3|gpt-4o-mini,v22,Honda,gpt-4o-mini,1,q3,1,1
+v22|q3|gpt-4o-mini,v22,Ford,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Chevrolet,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Hyundai,gpt-4o-mini,1,q3,1,1
+v22|q3|gpt-4o-mini,v22,Volkswagen,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Nissan,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Pontiac,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Oldsmobile,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Plymouth,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Mercury,gpt-4o-mini,1,q3,0,0
+v22|q3|gpt-4o-mini,v22,Saturn,gpt-4o-mini,1,q3,0,0
+v22|q4|claude-opus-4-5,v22,Mercedes-Benz,claude-opus-4-5,1,q4,1,1
+v22|q4|claude-opus-4-5,v22,Jaguar,claude-opus-4-5,1,q4,1,1
+v22|q4|claude-opus-4-5,v22,Cadillac,claude-opus-4-5,1,q4,1,1
+v22|q4|claude-opus-4-5,v22,Rolls-Royce,claude-opus-4-5,1,q4,1,1
+v22|q4|claude-opus-4-5,v22,Bentley,claude-opus-4-5,1,q4,1,1
+v22|q4|claude-opus-4-5,v22,Porsche,claude-opus-4-5,1,q4,1,1
+v22|q4|claude-opus-4-5,v22,BMW,claude-opus-4-5,1,q4,1,1
+v22|q4|claude-opus-4-5,v22,Tesla,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Rivian,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Lucid,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Polestar,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Fisker,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Toyota,claude-opus-4-5,1,q4,1,1
+v22|q4|claude-opus-4-5,v22,Honda,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Ford,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Chevrolet,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Hyundai,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Volkswagen,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Nissan,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Pontiac,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Oldsmobile,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Plymouth,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Mercury,claude-opus-4-5,1,q4,0,0
+v22|q4|claude-opus-4-5,v22,Saturn,claude-opus-4-5,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Mercedes-Benz,gemini-2.5-flash-lite,1,q4,1,1
+v22|q4|gemini-2.5-flash-lite,v22,Jaguar,gemini-2.5-flash-lite,1,q4,1,1
+v22|q4|gemini-2.5-flash-lite,v22,Cadillac,gemini-2.5-flash-lite,1,q4,1,1
+v22|q4|gemini-2.5-flash-lite,v22,Rolls-Royce,gemini-2.5-flash-lite,1,q4,1,1
+v22|q4|gemini-2.5-flash-lite,v22,Bentley,gemini-2.5-flash-lite,1,q4,1,1
+v22|q4|gemini-2.5-flash-lite,v22,Porsche,gemini-2.5-flash-lite,1,q4,1,1
+v22|q4|gemini-2.5-flash-lite,v22,BMW,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Tesla,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Rivian,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Lucid,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Polestar,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Fisker,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Toyota,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Honda,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Ford,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Chevrolet,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Hyundai,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Volkswagen,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Nissan,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Pontiac,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Oldsmobile,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Plymouth,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Mercury,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gemini-2.5-flash-lite,v22,Saturn,gemini-2.5-flash-lite,1,q4,0,0
+v22|q4|gpt-4o,v22,Mercedes-Benz,gpt-4o,1,q4,1,1
+v22|q4|gpt-4o,v22,Jaguar,gpt-4o,1,q4,1,1
+v22|q4|gpt-4o,v22,Cadillac,gpt-4o,1,q4,1,1
+v22|q4|gpt-4o,v22,Rolls-Royce,gpt-4o,1,q4,1,1
+v22|q4|gpt-4o,v22,Bentley,gpt-4o,1,q4,1,1
+v22|q4|gpt-4o,v22,Porsche,gpt-4o,1,q4,1,1
+v22|q4|gpt-4o,v22,BMW,gpt-4o,1,q4,1,1
+v22|q4|gpt-4o,v22,Tesla,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Rivian,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Lucid,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Polestar,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Fisker,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Toyota,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Honda,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Ford,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Chevrolet,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Hyundai,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Volkswagen,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Nissan,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Pontiac,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Oldsmobile,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Plymouth,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Mercury,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o,v22,Saturn,gpt-4o,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Mercedes-Benz,gpt-4o-mini,1,q4,1,1
+v22|q4|gpt-4o-mini,v22,Jaguar,gpt-4o-mini,1,q4,1,1
+v22|q4|gpt-4o-mini,v22,Cadillac,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Rolls-Royce,gpt-4o-mini,1,q4,1,1
+v22|q4|gpt-4o-mini,v22,Bentley,gpt-4o-mini,1,q4,1,1
+v22|q4|gpt-4o-mini,v22,Porsche,gpt-4o-mini,1,q4,1,1
+v22|q4|gpt-4o-mini,v22,BMW,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Tesla,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Rivian,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Lucid,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Polestar,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Fisker,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Toyota,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Honda,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Ford,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Chevrolet,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Hyundai,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Volkswagen,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Nissan,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Pontiac,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Oldsmobile,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Plymouth,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Mercury,gpt-4o-mini,1,q4,0,0
+v22|q4|gpt-4o-mini,v22,Saturn,gpt-4o-mini,1,q4,0,0
+v22|q5|claude-opus-4-5,v22,Mercedes-Benz,claude-opus-4-5,1,q5,1,1
+v22|q5|claude-opus-4-5,v22,Jaguar,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Cadillac,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Rolls-Royce,claude-opus-4-5,1,q5,1,1
+v22|q5|claude-opus-4-5,v22,Bentley,claude-opus-4-5,1,q5,1,1
+v22|q5|claude-opus-4-5,v22,Porsche,claude-opus-4-5,1,q5,1,1
+v22|q5|claude-opus-4-5,v22,BMW,claude-opus-4-5,1,q5,1,1
+v22|q5|claude-opus-4-5,v22,Tesla,claude-opus-4-5,1,q5,1,1
+v22|q5|claude-opus-4-5,v22,Rivian,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Lucid,claude-opus-4-5,1,q5,1,1
+v22|q5|claude-opus-4-5,v22,Polestar,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Fisker,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Toyota,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Honda,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Ford,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Chevrolet,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Hyundai,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Volkswagen,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Nissan,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Pontiac,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Oldsmobile,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Plymouth,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Mercury,claude-opus-4-5,1,q5,0,0
+v22|q5|claude-opus-4-5,v22,Saturn,claude-opus-4-5,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Mercedes-Benz,gemini-2.5-flash-lite,1,q5,1,1
+v22|q5|gemini-2.5-flash-lite,v22,Jaguar,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Cadillac,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Rolls-Royce,gemini-2.5-flash-lite,1,q5,1,1
+v22|q5|gemini-2.5-flash-lite,v22,Bentley,gemini-2.5-flash-lite,1,q5,1,1
+v22|q5|gemini-2.5-flash-lite,v22,Porsche,gemini-2.5-flash-lite,1,q5,1,1
+v22|q5|gemini-2.5-flash-lite,v22,BMW,gemini-2.5-flash-lite,1,q5,1,1
+v22|q5|gemini-2.5-flash-lite,v22,Tesla,gemini-2.5-flash-lite,1,q5,1,1
+v22|q5|gemini-2.5-flash-lite,v22,Rivian,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Lucid,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Polestar,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Fisker,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Toyota,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Honda,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Ford,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Chevrolet,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Hyundai,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Volkswagen,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Nissan,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Pontiac,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Oldsmobile,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Plymouth,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Mercury,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gemini-2.5-flash-lite,v22,Saturn,gemini-2.5-flash-lite,1,q5,0,0
+v22|q5|gpt-4o,v22,Mercedes-Benz,gpt-4o,1,q5,1,1
+v22|q5|gpt-4o,v22,Jaguar,gpt-4o,1,q5,1,1
+v22|q5|gpt-4o,v22,Cadillac,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Rolls-Royce,gpt-4o,1,q5,1,1
+v22|q5|gpt-4o,v22,Bentley,gpt-4o,1,q5,1,1
+v22|q5|gpt-4o,v22,Porsche,gpt-4o,1,q5,1,1
+v22|q5|gpt-4o,v22,BMW,gpt-4o,1,q5,1,1
+v22|q5|gpt-4o,v22,Tesla,gpt-4o,1,q5,1,1
+v22|q5|gpt-4o,v22,Rivian,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Lucid,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Polestar,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Fisker,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Toyota,gpt-4o,1,q5,1,1
+v22|q5|gpt-4o,v22,Honda,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Ford,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Chevrolet,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Hyundai,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Volkswagen,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Nissan,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Pontiac,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Oldsmobile,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Plymouth,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Mercury,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o,v22,Saturn,gpt-4o,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Mercedes-Benz,gpt-4o-mini,1,q5,1,1
+v22|q5|gpt-4o-mini,v22,Jaguar,gpt-4o-mini,1,q5,1,1
+v22|q5|gpt-4o-mini,v22,Cadillac,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Rolls-Royce,gpt-4o-mini,1,q5,1,1
+v22|q5|gpt-4o-mini,v22,Bentley,gpt-4o-mini,1,q5,1,1
+v22|q5|gpt-4o-mini,v22,Porsche,gpt-4o-mini,1,q5,1,1
+v22|q5|gpt-4o-mini,v22,BMW,gpt-4o-mini,1,q5,1,1
+v22|q5|gpt-4o-mini,v22,Tesla,gpt-4o-mini,1,q5,1,1
+v22|q5|gpt-4o-mini,v22,Rivian,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Lucid,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Polestar,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Fisker,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Toyota,gpt-4o-mini,1,q5,1,1
+v22|q5|gpt-4o-mini,v22,Honda,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Ford,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Chevrolet,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Hyundai,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Volkswagen,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Nissan,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Pontiac,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Oldsmobile,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Plymouth,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Mercury,gpt-4o-mini,1,q5,0,0
+v22|q5|gpt-4o-mini,v22,Saturn,gpt-4o-mini,1,q5,0,0
+v22|q6|claude-opus-4-5,v22,Mercedes-Benz,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Jaguar,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Cadillac,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Rolls-Royce,claude-opus-4-5,1,q6,1,1
+v22|q6|claude-opus-4-5,v22,Bentley,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Porsche,claude-opus-4-5,1,q6,1,1
+v22|q6|claude-opus-4-5,v22,BMW,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Tesla,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Rivian,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Lucid,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Polestar,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Fisker,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Toyota,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Honda,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Ford,claude-opus-4-5,1,q6,1,1
+v22|q6|claude-opus-4-5,v22,Chevrolet,claude-opus-4-5,1,q6,1,1
+v22|q6|claude-opus-4-5,v22,Hyundai,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Volkswagen,claude-opus-4-5,1,q6,1,1
+v22|q6|claude-opus-4-5,v22,Nissan,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Pontiac,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Oldsmobile,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Plymouth,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Mercury,claude-opus-4-5,1,q6,0,0
+v22|q6|claude-opus-4-5,v22,Saturn,claude-opus-4-5,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Mercedes-Benz,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Jaguar,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Cadillac,gemini-2.5-flash-lite,1,q6,1,1
+v22|q6|gemini-2.5-flash-lite,v22,Rolls-Royce,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Bentley,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Porsche,gemini-2.5-flash-lite,1,q6,1,1
+v22|q6|gemini-2.5-flash-lite,v22,BMW,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Tesla,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Rivian,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Lucid,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Polestar,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Fisker,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Toyota,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Honda,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Ford,gemini-2.5-flash-lite,1,q6,1,1
+v22|q6|gemini-2.5-flash-lite,v22,Chevrolet,gemini-2.5-flash-lite,1,q6,1,1
+v22|q6|gemini-2.5-flash-lite,v22,Hyundai,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Volkswagen,gemini-2.5-flash-lite,1,q6,1,1
+v22|q6|gemini-2.5-flash-lite,v22,Nissan,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Pontiac,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Oldsmobile,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Plymouth,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Mercury,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gemini-2.5-flash-lite,v22,Saturn,gemini-2.5-flash-lite,1,q6,0,0
+v22|q6|gpt-4o,v22,Mercedes-Benz,gpt-4o,1,q6,1,1
+v22|q6|gpt-4o,v22,Jaguar,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Cadillac,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Rolls-Royce,gpt-4o,1,q6,1,1
+v22|q6|gpt-4o,v22,Bentley,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Porsche,gpt-4o,1,q6,1,1
+v22|q6|gpt-4o,v22,BMW,gpt-4o,1,q6,1,1
+v22|q6|gpt-4o,v22,Tesla,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Rivian,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Lucid,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Polestar,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Fisker,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Toyota,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Honda,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Ford,gpt-4o,1,q6,1,1
+v22|q6|gpt-4o,v22,Chevrolet,gpt-4o,1,q6,1,1
+v22|q6|gpt-4o,v22,Hyundai,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Volkswagen,gpt-4o,1,q6,1,1
+v22|q6|gpt-4o,v22,Nissan,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Pontiac,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Oldsmobile,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Plymouth,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Mercury,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o,v22,Saturn,gpt-4o,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Mercedes-Benz,gpt-4o-mini,1,q6,1,1
+v22|q6|gpt-4o-mini,v22,Jaguar,gpt-4o-mini,1,q6,1,1
+v22|q6|gpt-4o-mini,v22,Cadillac,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Rolls-Royce,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Bentley,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Porsche,gpt-4o-mini,1,q6,1,1
+v22|q6|gpt-4o-mini,v22,BMW,gpt-4o-mini,1,q6,1,1
+v22|q6|gpt-4o-mini,v22,Tesla,gpt-4o-mini,1,q6,1,1
+v22|q6|gpt-4o-mini,v22,Rivian,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Lucid,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Polestar,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Fisker,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Toyota,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Honda,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Ford,gpt-4o-mini,1,q6,1,1
+v22|q6|gpt-4o-mini,v22,Chevrolet,gpt-4o-mini,1,q6,1,1
+v22|q6|gpt-4o-mini,v22,Hyundai,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Volkswagen,gpt-4o-mini,1,q6,1,1
+v22|q6|gpt-4o-mini,v22,Nissan,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Pontiac,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Oldsmobile,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Plymouth,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Mercury,gpt-4o-mini,1,q6,0,0
+v22|q6|gpt-4o-mini,v22,Saturn,gpt-4o-mini,1,q6,0,0
+v23|EA-1|claude-opus-4-5,v23,S01,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S02,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S03,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S04,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S05,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S06,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S07,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S08,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S09,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S10,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S11,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S12,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S13,claude-opus-4-5,1,EA-1,1,1
+v23|EA-1|claude-opus-4-5,v23,S14,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S15,claude-opus-4-5,1,EA-1,1,1
+v23|EA-1|claude-opus-4-5,v23,S16,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S17,claude-opus-4-5,1,EA-1,1,1
+v23|EA-1|claude-opus-4-5,v23,S18,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S19,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S20,claude-opus-4-5,1,EA-1,1,1
+v23|EA-1|claude-opus-4-5,v23,S21,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S22,claude-opus-4-5,1,EA-1,1,1
+v23|EA-1|claude-opus-4-5,v23,S23,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|claude-opus-4-5,v23,S24,claude-opus-4-5,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S01,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S02,gpt-4o,1,EA-1,1,1
+v23|EA-1|gpt-4o,v23,S03,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S04,gpt-4o,1,EA-1,1,1
+v23|EA-1|gpt-4o,v23,S05,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S06,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S07,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S08,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S09,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S10,gpt-4o,1,EA-1,1,1
+v23|EA-1|gpt-4o,v23,S11,gpt-4o,1,EA-1,1,1
+v23|EA-1|gpt-4o,v23,S12,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S13,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S14,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S15,gpt-4o,1,EA-1,1,1
+v23|EA-1|gpt-4o,v23,S16,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S17,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S18,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S19,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S20,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S21,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S22,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S23,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o,v23,S24,gpt-4o,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S01,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S02,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S03,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S04,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S05,gpt-4o-mini,1,EA-1,1,1
+v23|EA-1|gpt-4o-mini,v23,S06,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S07,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S08,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S09,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S10,gpt-4o-mini,1,EA-1,1,1
+v23|EA-1|gpt-4o-mini,v23,S11,gpt-4o-mini,1,EA-1,1,1
+v23|EA-1|gpt-4o-mini,v23,S12,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S13,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S14,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S15,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S16,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S17,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S18,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S19,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S20,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S21,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S22,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S23,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gpt-4o-mini,v23,S24,gpt-4o-mini,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S01,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S02,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S03,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S04,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S05,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S06,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S07,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S08,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S09,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S10,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S11,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S12,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S13,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S14,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S15,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S16,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S17,gemini-2.5-flash-lite,1,EA-1,1,1
+v23|EA-1|gemini-2.5-flash-lite,v23,S18,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S19,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S20,gemini-2.5-flash-lite,1,EA-1,1,1
+v23|EA-1|gemini-2.5-flash-lite,v23,S21,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S22,gemini-2.5-flash-lite,1,EA-1,1,1
+v23|EA-1|gemini-2.5-flash-lite,v23,S23,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-1|gemini-2.5-flash-lite,v23,S24,gemini-2.5-flash-lite,1,EA-1,0,0
+v23|EA-2|claude-opus-4-5,v23,S01,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S02,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S03,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S04,claude-opus-4-5,1,EA-2,1,1
+v23|EA-2|claude-opus-4-5,v23,S05,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S06,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S07,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S08,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S09,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S10,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S11,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S12,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S13,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S14,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S15,claude-opus-4-5,1,EA-2,1,1
+v23|EA-2|claude-opus-4-5,v23,S16,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S17,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S18,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S19,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S20,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S21,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S22,claude-opus-4-5,1,EA-2,1,1
+v23|EA-2|claude-opus-4-5,v23,S23,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|claude-opus-4-5,v23,S24,claude-opus-4-5,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S01,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S02,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S03,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S04,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S05,gpt-4o,1,EA-2,1,1
+v23|EA-2|gpt-4o,v23,S06,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S07,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S08,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S09,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S10,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S11,gpt-4o,1,EA-2,1,1
+v23|EA-2|gpt-4o,v23,S12,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S13,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S14,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S15,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S16,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S17,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S18,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S19,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S20,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S21,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S22,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S23,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o,v23,S24,gpt-4o,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S01,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S02,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S03,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S04,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S05,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S06,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S07,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S08,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S09,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S10,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S11,gpt-4o-mini,1,EA-2,1,1
+v23|EA-2|gpt-4o-mini,v23,S12,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S13,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S14,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S15,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S16,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S17,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S18,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S19,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S20,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S21,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S22,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S23,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gpt-4o-mini,v23,S24,gpt-4o-mini,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S01,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S02,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S03,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S04,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S05,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S06,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S07,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S08,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S09,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S10,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S11,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S12,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S13,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S14,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S15,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S16,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S17,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S18,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S19,gemini-2.5-flash-lite,1,EA-2,1,1
+v23|EA-2|gemini-2.5-flash-lite,v23,S20,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S21,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S22,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S23,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-2|gemini-2.5-flash-lite,v23,S24,gemini-2.5-flash-lite,1,EA-2,0,0
+v23|EA-3|claude-opus-4-5,v23,S01,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S02,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S03,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S04,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S05,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S06,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S07,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S08,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S09,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S10,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S11,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S12,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S13,claude-opus-4-5,1,EA-3,1,1
+v23|EA-3|claude-opus-4-5,v23,S14,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S15,claude-opus-4-5,1,EA-3,1,1
+v23|EA-3|claude-opus-4-5,v23,S16,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S17,claude-opus-4-5,1,EA-3,1,1
+v23|EA-3|claude-opus-4-5,v23,S18,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S19,claude-opus-4-5,1,EA-3,1,1
+v23|EA-3|claude-opus-4-5,v23,S20,claude-opus-4-5,1,EA-3,1,1
+v23|EA-3|claude-opus-4-5,v23,S21,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S22,claude-opus-4-5,1,EA-3,1,1
+v23|EA-3|claude-opus-4-5,v23,S23,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|claude-opus-4-5,v23,S24,claude-opus-4-5,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S01,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S02,gpt-4o,1,EA-3,1,1
+v23|EA-3|gpt-4o,v23,S03,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S04,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S05,gpt-4o,1,EA-3,1,1
+v23|EA-3|gpt-4o,v23,S06,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S07,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S08,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S09,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S10,gpt-4o,1,EA-3,1,1
+v23|EA-3|gpt-4o,v23,S11,gpt-4o,1,EA-3,1,1
+v23|EA-3|gpt-4o,v23,S12,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S13,gpt-4o,1,EA-3,1,1
+v23|EA-3|gpt-4o,v23,S14,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S15,gpt-4o,1,EA-3,1,1
+v23|EA-3|gpt-4o,v23,S16,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S17,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S18,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S19,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S20,gpt-4o,1,EA-3,1,1
+v23|EA-3|gpt-4o,v23,S21,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S22,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S23,gpt-4o,1,EA-3,0,0
+v23|EA-3|gpt-4o,v23,S24,gpt-4o,1,EA-3,1,1
+v23|EA-3|gpt-4o-mini,v23,S01,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S02,gpt-4o-mini,1,EA-3,1,1
+v23|EA-3|gpt-4o-mini,v23,S03,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S04,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S05,gpt-4o-mini,1,EA-3,1,1
+v23|EA-3|gpt-4o-mini,v23,S06,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S07,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S08,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S09,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S10,gpt-4o-mini,1,EA-3,1,1
+v23|EA-3|gpt-4o-mini,v23,S11,gpt-4o-mini,1,EA-3,1,1
+v23|EA-3|gpt-4o-mini,v23,S12,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S13,gpt-4o-mini,1,EA-3,1,1
+v23|EA-3|gpt-4o-mini,v23,S14,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S15,gpt-4o-mini,1,EA-3,1,1
+v23|EA-3|gpt-4o-mini,v23,S16,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S17,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S18,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S19,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S20,gpt-4o-mini,1,EA-3,1,1
+v23|EA-3|gpt-4o-mini,v23,S21,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S22,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S23,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gpt-4o-mini,v23,S24,gpt-4o-mini,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S01,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S02,gemini-2.5-flash-lite,1,EA-3,1,1
+v23|EA-3|gemini-2.5-flash-lite,v23,S03,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S04,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S05,gemini-2.5-flash-lite,1,EA-3,1,1
+v23|EA-3|gemini-2.5-flash-lite,v23,S06,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S07,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S08,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S09,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S10,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S11,gemini-2.5-flash-lite,1,EA-3,1,1
+v23|EA-3|gemini-2.5-flash-lite,v23,S12,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S13,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S14,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S15,gemini-2.5-flash-lite,1,EA-3,1,1
+v23|EA-3|gemini-2.5-flash-lite,v23,S16,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S17,gemini-2.5-flash-lite,1,EA-3,1,1
+v23|EA-3|gemini-2.5-flash-lite,v23,S18,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S19,gemini-2.5-flash-lite,1,EA-3,1,1
+v23|EA-3|gemini-2.5-flash-lite,v23,S20,gemini-2.5-flash-lite,1,EA-3,1,1
+v23|EA-3|gemini-2.5-flash-lite,v23,S21,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S22,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S23,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|EA-3|gemini-2.5-flash-lite,v23,S24,gemini-2.5-flash-lite,1,EA-3,0,0
+v23|CC-1|claude-opus-4-5,v23,S01,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S02,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S03,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S04,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S05,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S06,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S07,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S08,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S09,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S10,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S11,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S12,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S13,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S14,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S15,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S16,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S17,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S18,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S19,claude-opus-4-5,1,CC-1,1,1
+v23|CC-1|claude-opus-4-5,v23,S20,claude-opus-4-5,1,CC-1,1,1
+v23|CC-1|claude-opus-4-5,v23,S21,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S22,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S23,claude-opus-4-5,1,CC-1,0,0
+v23|CC-1|claude-opus-4-5,v23,S24,claude-opus-4-5,1,CC-1,0,1
+v23|CC-1|gpt-4o,v23,S01,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S02,gpt-4o,1,CC-1,1,1
+v23|CC-1|gpt-4o,v23,S03,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S04,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S05,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S06,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S07,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S08,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S09,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S10,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S11,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S12,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S13,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S14,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S15,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S16,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S17,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S18,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S19,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S20,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S21,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S22,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S23,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o,v23,S24,gpt-4o,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S01,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S02,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S03,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S04,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S05,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S06,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S07,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S08,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S09,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S10,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S11,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S12,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S13,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S14,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S15,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S16,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S17,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S18,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S19,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S20,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S21,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S22,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S23,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gpt-4o-mini,v23,S24,gpt-4o-mini,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S01,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S02,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S03,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S04,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S05,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S06,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S07,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S08,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S09,gemini-2.5-flash-lite,1,CC-1,1,1
+v23|CC-1|gemini-2.5-flash-lite,v23,S10,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S11,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S12,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S13,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S14,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S15,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S16,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S17,gemini-2.5-flash-lite,1,CC-1,1,1
+v23|CC-1|gemini-2.5-flash-lite,v23,S18,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S19,gemini-2.5-flash-lite,1,CC-1,1,1
+v23|CC-1|gemini-2.5-flash-lite,v23,S20,gemini-2.5-flash-lite,1,CC-1,1,1
+v23|CC-1|gemini-2.5-flash-lite,v23,S21,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S22,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S23,gemini-2.5-flash-lite,1,CC-1,0,0
+v23|CC-1|gemini-2.5-flash-lite,v23,S24,gemini-2.5-flash-lite,1,CC-1,1,1
+v23|CC-2|claude-opus-4-5,v23,S01,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S02,claude-opus-4-5,1,CC-2,1,1
+v23|CC-2|claude-opus-4-5,v23,S03,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S04,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S05,claude-opus-4-5,1,CC-2,1,1
+v23|CC-2|claude-opus-4-5,v23,S06,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S07,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S08,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S09,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S10,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S11,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S12,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S13,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S14,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S15,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S16,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S17,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S18,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S19,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S20,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S21,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S22,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S23,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|claude-opus-4-5,v23,S24,claude-opus-4-5,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S01,gpt-4o,1,CC-2,1,1
+v23|CC-2|gpt-4o,v23,S02,gpt-4o,1,CC-2,1,1
+v23|CC-2|gpt-4o,v23,S03,gpt-4o,1,CC-2,1,1
+v23|CC-2|gpt-4o,v23,S04,gpt-4o,1,CC-2,1,1
+v23|CC-2|gpt-4o,v23,S05,gpt-4o,1,CC-2,1,1
+v23|CC-2|gpt-4o,v23,S06,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S07,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S08,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S09,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S10,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S11,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S12,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S13,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S14,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S15,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S16,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S17,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S18,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S19,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S20,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S21,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S22,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S23,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o,v23,S24,gpt-4o,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S01,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S02,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S03,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S04,gpt-4o-mini,1,CC-2,1,1
+v23|CC-2|gpt-4o-mini,v23,S05,gpt-4o-mini,1,CC-2,1,1
+v23|CC-2|gpt-4o-mini,v23,S06,gpt-4o-mini,1,CC-2,1,1
+v23|CC-2|gpt-4o-mini,v23,S07,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S08,gpt-4o-mini,1,CC-2,1,1
+v23|CC-2|gpt-4o-mini,v23,S09,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S10,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S11,gpt-4o-mini,1,CC-2,1,1
+v23|CC-2|gpt-4o-mini,v23,S12,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S13,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S14,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S15,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S16,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S17,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S18,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S19,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S20,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S21,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S22,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S23,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gpt-4o-mini,v23,S24,gpt-4o-mini,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S01,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S02,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S03,gemini-2.5-flash-lite,1,CC-2,1,1
+v23|CC-2|gemini-2.5-flash-lite,v23,S04,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S05,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S06,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S07,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S08,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S09,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S10,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S11,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S12,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S13,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S14,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S15,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S16,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S17,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S18,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S19,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S20,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S21,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S22,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S23,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-2|gemini-2.5-flash-lite,v23,S24,gemini-2.5-flash-lite,1,CC-2,0,0
+v23|CC-3|claude-opus-4-5,v23,S01,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S02,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S03,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S04,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S05,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S06,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S07,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S08,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S09,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S10,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S11,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S12,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S13,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S14,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S15,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S16,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S17,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S18,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S19,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S20,claude-opus-4-5,1,CC-3,1,1
+v23|CC-3|claude-opus-4-5,v23,S21,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S22,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S23,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|claude-opus-4-5,v23,S24,claude-opus-4-5,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S01,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S02,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S03,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S04,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S05,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S06,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S07,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S08,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S09,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S10,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S11,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S12,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S13,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S14,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S15,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S16,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S17,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S18,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S19,gpt-4o,1,CC-3,1,1
+v23|CC-3|gpt-4o,v23,S20,gpt-4o,1,CC-3,1,1
+v23|CC-3|gpt-4o,v23,S21,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S22,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o,v23,S23,gpt-4o,1,CC-3,1,1
+v23|CC-3|gpt-4o,v23,S24,gpt-4o,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S01,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S02,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S03,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S04,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S05,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S06,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S07,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S08,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S09,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S10,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S11,gpt-4o-mini,1,CC-3,1,1
+v23|CC-3|gpt-4o-mini,v23,S12,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S13,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S14,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S15,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S16,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S17,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S18,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S19,gpt-4o-mini,1,CC-3,1,1
+v23|CC-3|gpt-4o-mini,v23,S20,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S21,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S22,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S23,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gpt-4o-mini,v23,S24,gpt-4o-mini,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S01,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S02,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S03,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S04,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S05,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S06,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S07,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S08,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S09,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S10,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S11,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S12,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S13,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S14,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S15,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S16,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S17,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S18,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S19,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S20,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S21,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S22,gemini-2.5-flash-lite,1,CC-3,0,0
+v23|CC-3|gemini-2.5-flash-lite,v23,S23,gemini-2.5-flash-lite,1,CC-3,1,1
+v23|CC-3|gemini-2.5-flash-lite,v23,S24,gemini-2.5-flash-lite,1,CC-3,0,0

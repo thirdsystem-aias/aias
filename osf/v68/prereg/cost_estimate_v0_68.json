@@ -1,0 +1,160 @@
+{
+ "rows": [
+  {
+   "model": "claude-opus-4-5",
+   "mode": "batch",
+   "calls": 360,
+   "input_tokens": 29,
+   "output_tokens": {
+    "low": 271,
+    "expected": 508,
+    "high": 1627
+   },
+   "usd_per_million": [
+    2.5,
+    12.5
+   ],
+   "usd": {
+    "low": 1.24,
+    "expected": 2.31,
+    "high": 7.35
+   },
+   "based_on_answers": 30
+  },
+  {
+   "model": "gpt-4o",
+   "mode": "standard",
+   "calls": 360,
+   "input_tokens": 27,
+   "output_tokens": {
+    "low": 363,
+    "expected": 681,
+    "high": 2162
+   },
+   "usd_per_million": [
+    2.5,
+    10.0
+   ],
+   "usd": {
+    "low": 1.33,
+    "expected": 2.47,
+    "high": 7.81
+   },
+   "based_on_answers": 30
+  },
+  {
+   "model": "gpt-4o-mini",
+   "mode": "standard",
+   "calls": 360,
+   "input_tokens": 27,
+   "output_tokens": {
+    "low": 423,
+    "expected": 793,
+    "high": 2759
+   },
+   "usd_per_million": [
+    0.15,
+    0.6
+   ],
+   "usd": {
+    "low": 0.09,
+    "expected": 0.17,
+    "high": 0.6
+   },
+   "based_on_answers": 30
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "mode": "standard",
+   "calls": 360,
+   "input_tokens": 21,
+   "output_tokens": {
+    "low": 965,
+    "expected": 1810,
+    "high": 6356
+   },
+   "usd_per_million": [
+    0.1,
+    0.4
+   ],
+   "usd": {
+    "low": 0.14,
+    "expected": 0.26,
+    "high": 0.92
+   },
+   "based_on_answers": 30
+  },
+  {
+   "model": "claude-fable-5-2",
+   "mode": "batch",
+   "calls": 360,
+   "input_tokens": 43,
+   "output_tokens": {
+    "low": 1030,
+    "expected": 1287,
+    "high": 3543
+   },
+   "usd_per_million": [
+    4.0,
+    20.0
+   ],
+   "usd": {
+    "low": 7.48,
+    "expected": 9.33,
+    "high": 25.57
+   },
+   "based_on_answers": 90
+  },
+  {
+   "model": "gpt-6-astra",
+   "mode": "standard",
+   "calls": 360,
+   "input_tokens": 26,
+   "output_tokens": {
+    "low": 683,
+    "expected": 854,
+    "high": 2168
+   },
+   "usd_per_million": [
+    10.0,
+    50.0
+   ],
+   "usd": {
+    "low": 12.39,
+    "expected": 15.47,
+    "high": 39.12
+   },
+   "based_on_answers": 90
+  },
+  {
+   "model": "gemini-4-carbon",
+   "mode": "standard",
+   "calls": 360,
+   "input_tokens": 51,
+   "output_tokens": {
+    "low": 1622,
+    "expected": 2027,
+    "high": 2921
+   },
+   "usd_per_million": [
+    4.0,
+    20.0
+   ],
+   "usd": {
+    "low": 11.75,
+    "expected": 14.67,
+    "high": 21.1
+   },
+   "based_on_answers": 90
+  }
+ ],
+ "total": {
+  "low": 34.43,
+  "expected": 44.69,
+  "high": 102.46,
+  "central": 44.69
+ },
+ "pause_usd": 65.0,
+ "hard_stop_usd": 90.0,
+ "most_held_at_once_usd": 19.09
+}
