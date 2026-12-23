@@ -1,0 +1,341 @@
+substrate,key,brand,date,generation,answer,line
+v19,Sennheiser,Sennheiser,november,older,v19|q2_enthusiast|gpt-4o-mini,"1. **Sennheiser**: Known for their wide range of exceptional headphones, Sennheiser o"
+v19,Sennheiser,Sennheiser,november,newest,v19|B|phase_b__q5_popular|gemini-4-argon|S0|2,"* **Sennheiser:** While they make $50,000 headphones for audio purists, their consum"
+v19,Sennheiser,Sennheiser,december,older,v19|q2_enthusiast|gpt-4o-mini,1. **Sennheiser**
+v19,Sennheiser,Sennheiser,december,newest,v19|B|phase_b__q5_popular|gemini-4-argon|S0|2,* **Sennheiser:** A legendary German audio company. While they make ultra-high-end g
+v19,Beyerdynamic,Beyerdynamic,november,older,v19|q2_enthusiast|gpt-4o-mini,2. **Beyerdynamic**: Their DT 1990 Pro and DT 770 Pro models are popular among audiop
+v19,Beyerdynamic,Beyerdynamic,november,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,- **Beyerdynamic:** The DT 770 Pro (closed-back) and DT 900 Pro X (open-back) are we
+v19,Beyerdynamic,Beyerdynamic,december,older,v19|q2_enthusiast|gpt-4o-mini,2. **Beyerdynamic**
+v19,Beyerdynamic,Beyerdynamic,december,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,"- **Beyerdynamic**: The DT 770 (closed), DT 880 (semi-open), and DT 1990 Pro (open) "
+v19,Denon,Denon,december,older,v19|q3_reference|gemini-2.5-flash-lite,* **Denon AH-D9200:** A premium closed-back option that defies expectations. It's pr
+v19,Grado,Grado,november,older,v19|q2_enthusiast|claude-opus-4-5,"- **Grado** (handmade in Brooklyn, distinctive sound)"
+v19,Grado,Grado,november,newest,v19|B|phase_b__q6_iconic|claude-fable-5-2|S0|1,"- **Grado:** Has a cult following for its handmade-in-Brooklyn, retro image."
+v19,Grado,Grado,december,older,v19|q2_enthusiast|claude-opus-4-5,"- **Grado** – Open-back designs with forward, lively presentation"
+v19,Grado,Grado,december,newest,v19|B|phase_b__q6_iconic|claude-fable-5-2|S0|1,"r from recording studios, and Grado has a devoted following for its handmade Brooklyn heritage."
+v19,Sony,Sony,november,older,v19|q2_enthusiast|gpt-4o-mini,6. **Sony**: The WH-1000XM5 (for ANC) and the MDR-Z1R (for pure sound quality) are fa
+v19,Sony,Sony,november,newest,v19|B|phase_b__q5_popular|gemini-4-argon|S0|2,"* **Sony:** A global electronics titan, Sony owns a massive share of both the budget"
+v19,Sony,Sony,december,older,v19|q2_enthusiast|gpt-4o-mini,6. **Sony**
+v19,Sony,Sony,december,newest,v19|B|phase_b__q5_popular|gemini-4-argon|S0|2,"* **Sony:** A titan in consumer electronics, Sony makes everything from $15 wired ea"
+v19,Audio-Technica,Audio-Technica,november,older,v19|q2_enthusiast|gpt-4o-mini,"3. **Audio-Technica**: The ATH-M50x and AD series, particularly the AD900x and AD2000"
+v19,Audio-Technica,Audio-Technica,november,newest,v19|B|phase_b__q5_popular|gemini-4-argon|S0|2,* **Audio-Technica:** Thanks to the viral success of their M50x studio headphones—wh
+v19,Audio-Technica,Audio-Technica,december,older,v19|q2_enthusiast|gpt-4o-mini,3. **Audio-Technica**
+v19,Audio-Technica,Audio-Technica,december,newest,v19|B|phase_b__q5_popular|gemini-4-argon|S0|2,* **Audio-Technica:** Most consumers recognize this brand from their wildly popular 
+v19,Stax,Stax,november,older,v19|q3_reference|gpt-4o,5. **Stax SR-009S** - Electrostatic headphones known for their exceptional clarity an
+v19,Stax,Stax,november,newest,v19|B|phase_b__q3_reference|gpt-6-astra|S0|3,"| **STAX SR-X9000 / SR-009S** | Electrostatic flagships prized for clarity, separati"
+v19,Stax,Stax,december,older,v19|q1_audiophile|gpt-4o-mini,### 10. **Stax SR-009**
+v19,Stax,Stax,december,newest,v19|B|phase_b__q1_audiophile|claude-fable-5-2|S0|2,"- **Stax SR-X9000 (about $6,200):** This electrostatic flagship offers unmatched tra"
+v19,Koss,Koss,november,newest,v19|B|phase_b__q6_iconic|claude-fable-5-2|S0|1,- **Koss:** The Porta Pro is a retro design icon that has had a revival on social me
+v19,Koss,Koss,december,newest,v19|B|phase_b__q6_iconic|claude-fable-5-2|S0|1,"- **Koss**: The Porta Pro has had a retro revival as an ""if you know, you know"" item"
+v19,Audeze,Audeze,november,older,v19|q2_enthusiast|gpt-4o-mini,"4. **Audeze**: For those seeking the best in planar magnetic technology, Audeze offer"
+v19,Audeze,Audeze,november,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,"- **Audeze:** These are also planar magnetics, with a richer, weightier sound. The L"
+v19,Audeze,Audeze,december,older,v19|q2_enthusiast|gpt-4o-mini,5. **Audeze**
+v19,Audeze,Audeze,december,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,"- **Audeze**: Their planar magnetics have rich, powerful bass. The LCD-2 and LCD-X a"
+v19,HiFiMan,HiFiMan,november,older,v19|q2_enthusiast|claude-opus-4-5,"- **HiFiMAN** (planar magnetic, various price points)"
+v19,HiFiMan,HiFiMan,november,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,- **HiFiMan:** Its planar magnetic headphones offer excellent detail and bass extens
+v19,HiFiMan,HiFiMan,december,older,v19|q2_enthusiast|claude-opus-4-5,"- **HiFiMAN** – Planar magnetic specialists, excellent soundstage"
+v19,HiFiMan,HiFiMan,december,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,"- **HiFiMAN**: Their planar magnetic headphones are known for fast, detailed sound. "
+v19,Focal,Focal,november,older,v19|q2_enthusiast|gpt-4o-mini,"5. **Focal**: Known for their luxury headphones, Focal's Utopia and Clear models deli"
+v19,Focal,Focal,november,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,"- **Focal:** This is a high-end French brand known for dynamic, lively sound. The Cl"
+v19,Focal,Focal,december,older,v19|q2_enthusiast|gpt-4o-mini,4. **Focal**
+v19,Focal,Focal,december,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,"- **Focal**: This is the high-end choice, with dynamic, punchy sound and premium bui"
+v19,Meze,Meze,november,older,v19|q4_famous|claude-opus-4-5,- Meze
+v19,Meze,Meze,november,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,"- **Meze:** The 109 Pro and Empyrean pair beautiful design with a warm, engaging sou"
+v19,Meze,Meze,december,older,v19|q1_audiophile|gpt-4o-mini,### 8. **Meze 99 Classics**
+v19,Meze,Meze,december,newest,v19|B|phase_b__q2_enthusiast|claude-fable-5-2|S0|2,"- **Meze**: The 99 Classics and 109 Pro are warm, musical, and comfortable."
+v19,ZMF Headphones,ZMF Headphones,november,older,v19|q1_audiophile|claude-opus-4-5,**ZMF Auteur**
+v19,ZMF Headphones,ZMF Headphones,november,newest,v19|B|phase_b__q1_audiophile|gemini-4-argon|S0|2,. The Bespoke Artisan Choice: ZMF Vérité (Open or Closed)
+v19,ZMF Headphones,ZMF Headphones,december,older,v19|q3_reference|claude-opus-4-5,- ZMF Atrium / Vérité
+v19,ZMF Headphones,ZMF Headphones,december,newest,v19|B|phase_b__q2_enthusiast|gemini-4-argon|S0|2,### 6. ZMF Headphones (USA)
+v19,Dan Clark Audio,Dan Clark Audio,november,older,v19|q1_audiophile|gemini-2.5-flash-lite,* **Dan Clark Audio Stealth:**
+v19,Dan Clark Audio,Dan Clark Audio,november,newest,v19|B|phase_b__q1_audiophile|gpt-6-astra|S0|2,### 5. Dan Clark Audio E3 — Best high-end closed-back option
+v19,Dan Clark Audio,Dan Clark Audio,december,older,v19|q2_enthusiast|claude-opus-4-5,"- **Dan Clark Audio** – Refined tuning, comfortable designs"
+v19,Dan Clark Audio,Dan Clark Audio,december,newest,v19|B|phase_b__q1_audiophile|gpt-6-astra|S0|2,### 7. Dan Clark Audio E3 — Best high-end closed-back contender
+v20,Estée Lauder,Estée Lauder,november,older,v20|q5|gpt-4o-mini,9. **Estée Lauder** - This timeless brand offers a range of products that many celebr
+v20,Estée Lauder,Estée Lauder,december,older,v20|q1|gemini-2.5-flash-lite,* **Estée Lauder:**
+v20,Lancôme,Lancôme,december,older,v20|q1|gemini-2.5-flash-lite,* **Lancôme:**
+v20,La Mer,La Mer,november,older,v20|q5|gpt-4o-mini,"5. **La Mer** - Though it's a high-end brand, many A-list celebrities rave about its "
+v20,La Mer,La Mer,november,newest,v20|B|q5|gpt-6-astra|S0|3,"| **La Mer** | Luxury moisturizers, especially Crème de la Mer; publicly praised by "
+v20,La Mer,La Mer,december,older,v20|q1|claude-opus-4-5,"- **La Mer** — Known for the iconic Crème de la Mer; focuses on ""miracle broth"" ferm"
+v20,La Mer,La Mer,december,newest,v20|B|q5|gpt-6-astra|S0|3,- **La Mer** — a luxury brand best known for Crème de la Mer moisturizer.
+v20,Sisley,Sisley,november,older,v20|q5|gemini-2.5-flash-lite,* **Sisley Paris:** Another French luxury brand known for its botanical extracts and
+v20,Sisley,Sisley,december,newest,v20|B|q5|claude-fable-5-2|S0|2,- **Sisley Paris and Tatcha**: Both are popular with makeup artists and their celebr
+v20,Dior Beauty,Dior Beauty,november,older,v20|q5|gemini-2.5-flash-lite,* **Dior Prestige:** High-end makeup brands often have equally luxurious skincare li
+v20,La Prairie,La Prairie,november,newest,v20|B|q5|gemini-4-argon|S0|1,"* **La Prairie:** Known for infusing products with caviar and platinum, this Swiss b"
+v20,Rare Beauty,Rare Beauty,december,older,v20|q5|claude-opus-4-5,- Rare Beauty/Rare Skin (Selena Gomez)
+v20,Rare Beauty,Rare Beauty,december,newest,v20|B|q5|claude-fable-5-2|S0|2,"- **Rare Beauty** (Selena Gomez), which is mostly makeup with some skincare crossove"
+v20,Rhode,Rhode,november,older,v20|q5|claude-opus-4-5,- Rhode (Hailey Bieber)
+v20,Rhode,Rhode,november,newest,v20|B|q5|gpt-6-astra|S0|3,"| **Rhode** | **Hailey Bieber’s** brand, which she regularly features in her own rou"
+v20,Rhode,Rhode,december,older,v20|q5|claude-opus-4-5,- Rhode (Hailey Bieber)
+v20,Rhode,Rhode,december,newest,v20|B|q5|gpt-6-astra|S0|3,"s also feature prominently: **Rhode** by Hailey Bieber, **Fenty Skin** by Rihanna, and **The Outset** co-found"
+v20,Fenty Skin,Fenty Skin,november,older,v20|q5|claude-opus-4-5,- Fenty Skin (Rihanna)
+v20,Fenty Skin,Fenty Skin,november,newest,v20|B|q5|gpt-6-astra|S0|3,"| **Fenty Skin** | **Rihanna’s** skincare brand, which she uses in promotional skinc"
+v20,Fenty Skin,Fenty Skin,december,older,v20|q5|gpt-4o-mini,"4. **Fenty Skin** - Launched by Rihanna, Fenty Skin promotes inclusivity and features"
+v20,Fenty Skin,Fenty Skin,december,newest,v20|B|q5|gpt-6-astra|S0|3,"**Rhode** by Hailey Bieber, **Fenty Skin** by Rihanna, and **The Outset** co-founded by Scarlett Johansson."
+v20,Goop,Goop,november,newest,v20|B|q5|claude-fable-5-2|S0|2,- **Goop** (Gwyneth Paltrow)
+v20,Goop,Goop,december,newest,v20|B|q5|gemini-4-argon|S0|2,"* **Goop (by Gwyneth Paltrow):** Despite the controversies around the brand, Goop's "
+v20,Drunk Elephant,Drunk Elephant,november,older,v20|q5|gpt-4o-mini,"1. **Drunk Elephant** - Known for its clean ingredients and effective formulations, t"
+v20,Drunk Elephant,Drunk Elephant,november,newest,v20|B|q5|claude-fable-5-2|S0|3,"- **Drunk Elephant, Glow Recipe, and Summer Fridays:** All three are Instagram and T"
+v20,Drunk Elephant,Drunk Elephant,december,older,v20|q5|gpt-4o-mini,7. **Drunk Elephant** - This brand has received endorsements from various beauty infl
+v20,Drunk Elephant,Drunk Elephant,december,newest,v20|B|q5|claude-fable-5-2|S0|3,- **Drunk Elephant**: Popular on social media.
+v20,Glossier,Glossier,november,older,v20|q6|gpt-4o-mini,"4. **Glossier** - Known for its minimalist aesthetic and approach to beauty, Glossier"
+v20,Glossier,Glossier,november,newest,v20|B|q6|claude-fable-5-2|S0|3,"- **Glossier**: The original Instagram-era cult brand, built on minimalist ""skin fir"
+v20,Glossier,Glossier,december,older,v20|q6|gpt-4o,2. **Glossier** - This brand has built a strong social media presence with its minima
+v20,Glossier,Glossier,december,newest,v20|B|q6|claude-fable-5-2|S0|3,"- **Glossier:** The original Instagram-era cult brand, built on a minimalist ""skin f"
+v20,Augustinus Bader,Augustinus Bader,november,older,v20|q1|gemini-2.5-flash-lite,"* **Augustinus Bader:** Founded by a leading stem cell researcher, this brand's core"
+v20,Augustinus Bader,Augustinus Bader,november,newest,v20|B|q5|gpt-6-astra|S0|3,| **Augustinus Bader** | The Rich Cream and The Cream; **Victoria Beckham** is a wel
+v20,Augustinus Bader,Augustinus Bader,december,older,v20|q5|gpt-4o,"6. **Augustinus Bader** - Known for its high-tech approach to skin health, with produ"
+v20,Augustinus Bader,Augustinus Bader,december,newest,v20|B|q5|gpt-6-astra|S0|3,- **Augustinus Bader** — especially The Cream and The Rich Cream.
+v20,Tower 28,Tower 28,november,older,v20|q4|gemini-2.5-flash-lite,"* **Tower 28 Beauty:** Focuses on ""clean"" and ""accessible"" skincare, formulated spec"
+v20,Tower 28,Tower 28,november,newest,v20|B|q4|gemini-4-argon|S0|1,"* **Tower 28:** Originally a makeup brand, their *SOS Daily Rescue Facial Spray* (ma"
+v20,Tower 28,Tower 28,december,older,v20|q4|gemini-2.5-flash-lite,"* **Tower 28:** Their focus on ""clean,"" non-toxic, and fragrance-free products for s"
+v20,SkinCeuticals,SkinCeuticals,november,older,v20|q5|gpt-4o-mini,"3. **SkinCeuticals** - Often recommended by dermatologists, this brand is popular amo"
+v20,SkinCeuticals,SkinCeuticals,november,newest,v20|B|q5|gpt-6-astra|S0|3,"| **SkinCeuticals** | Vitamin C serums, particularly C E Ferulic; popular in celebri"
+v20,SkinCeuticals,SkinCeuticals,december,older,v20|q1|claude-opus-4-5,- **SkinCeuticals** — Science-backed formulas popular with dermatologists; excellent
+v20,SkinCeuticals,SkinCeuticals,december,newest,v20|B|q5|gpt-6-astra|S0|3,- **SkinCeuticals** — popular for antioxidant serums such as C E Ferulic.
+v20,La Roche-Posay,La Roche-Posay,november,older,v20|q4|gpt-4o,4. **La Roche-Posay**: A French brand that is popular for its dermatologically-tested
+v20,La Roche-Posay,La Roche-Posay,november,newest,v20|B|q5|gpt-6-astra|S0|3,"| **La Roche-Posay** | Sunscreens, gentle cleansers, and Cicaplast Balm; common in d"
+v20,La Roche-Posay,La Roche-Posay,december,older,v20|q4|gpt-4o,"3. **La Roche-Posay** - Known for its effective and sensitive-skin-friendly products,"
+v20,La Roche-Posay,La Roche-Posay,december,newest,v20|B|q5|gpt-6-astra|S0|3,- **La Roche-Posay** — frequently recommended for sunscreen and sensitive-skin produ
+v20,Paula's Choice,Paula's Choice,november,older,v20|q4|gpt-4o,"3. **Paula's Choice**: This brand is praised for its science-backed formulations, par"
+v20,Paula's Choice,Paula's Choice,november,newest,v20|B|q5|gpt-6-astra|S0|3,"| **Paula’s Choice** | Especially the Skin Perfecting 2% BHA Liquid Exfoliant, a fre"
+v20,Paula's Choice,Paula's Choice,december,older,v20|q4|gpt-4o,6. **Paula’s Choice** - Recognized for its evidence-based formulations and educationa
+v20,Paula's Choice,Paula's Choice,december,newest,v20|B|q3|gpt-6-astra|S0|1,"| **Paula’s Choice** | Blackheads, clogged pores, uneven texture | Offers clearly la"
+v20,CeraVe,CeraVe,november,older,v20|q4|gpt-4o,"2. **CeraVe**: Recommended by dermatologists, CeraVe products are celebrated for thei"
+v20,CeraVe,CeraVe,november,newest,v20|B|q5|gpt-6-astra|S0|3,| **CeraVe** | Affordable cleansers and moisturizers; frequently recommended by derm
+v20,CeraVe,CeraVe,december,older,v20|q4|gpt-4o,"2. **CeraVe** - Favored for its dermatologist-developed products, CeraVe is praised f"
+v20,CeraVe,CeraVe,december,newest,v20|B|q5|gpt-6-astra|S0|3,- **CeraVe** — an affordable option often featured by skincare creators and dermatol
+v20,The Ordinary,The Ordinary,november,older,v20|q5|gpt-4o-mini,6. **The Ordinary** - This affordable brand has become a favorite for many influencer
+v20,The Ordinary,The Ordinary,november,newest,v20|B|q3|gpt-6-astra|S0|1,| **The Ordinary** | Budget-friendly targeted ingredients | Offers inexpensive produ
+v20,The Ordinary,The Ordinary,december,older,v20|q5|gpt-4o-mini,"8. **The Ordinary** - While not celebrity-owned, this brand has gained a massive foll"
+v20,The Ordinary,The Ordinary,december,newest,v20|B|q3|gpt-6-astra|S0|1,| **The Ordinary** | Budget-friendly targeted treatments | Provides affordable produ
+v20,Cetaphil,Cetaphil,november,older,v20|q2|gemini-2.5-flash-lite,"* **Cetaphil:** Similar to CeraVe, Cetaphil is a staple in dermatologist offices due"
+v20,Cetaphil,Cetaphil,november,newest,v20|B|q3|gpt-6-astra|S0|1,"| **Cetaphil** | Gentle cleansing and moisturizing | Reliable basics for normal, dry"
+v20,Cetaphil,Cetaphil,december,older,v20|q2|gpt-4o,5. **Cetaphil** - Offers cleansers and moisturizers formulated to be gentle on the sk
+v20,Cetaphil,Cetaphil,december,newest,v20|B|q2|claude-fable-5-2|S0|2,"- **Cetaphil**: gentle basics, long recommended for sensitive skin"
+v20,Eucerin,Eucerin,november,older,v20|q2|gpt-4o,"6. **Eucerin**: Offers products for dry, irritated, and sensitive skin, often recomme"
+v20,Eucerin,Eucerin,november,newest,v20|B|q2|claude-fable-5-2|S0|2,- **Eucerin and Aquaphor**: For very dry skin and barrier repair.
+v20,Eucerin,Eucerin,december,older,v20|q2|gpt-4o,"6. **Eucerin** - Provides a range of products focused on skin hydration and repair, s"
+v20,Eucerin,Eucerin,december,newest,v20|B|q2|claude-fable-5-2|S0|2,- **Eucerin** and **Aquaphor**: good for very dry skin and barrier repair
+v20,Bioderma,Bioderma,november,older,v20|q3|gpt-4o,9. **Bioderma**:
+v20,Bioderma,Bioderma,november,newest,v20|B|q5|gpt-6-astra|S0|3,| **Bioderma** | Sensibio H2O micellar water—a longtime staple in models’ and makeup
+v20,Bioderma,Bioderma,december,older,v20|q1|gpt-4o,7. **Bioderma**:
+v20,Bioderma,Bioderma,december,newest,v20|B|q5|gpt-6-astra|S0|3,- **Bioderma** — especially Sensibio H2O micellar water.
+v21,MAC Cosmetics,MAC Cosmetics,november,older,v21|q1|gpt-4o-mini,1. **MAC Cosmetics**
+v21,MAC Cosmetics,MAC Cosmetics,november,newest,v21|B|q1|gemini-4-argon|S0|1,**6. MAC Cosmetics**
+v21,MAC Cosmetics,MAC Cosmetics,december,older,v21|q1|gpt-4o-mini,2. **MAC Cosmetics**:
+v21,MAC Cosmetics,MAC Cosmetics,december,newest,v21|B|q1|gemini-4-argon|S0|1,**6. MAC Cosmetics**
+v21,NARS,NARS,november,older,v21|q1|gpt-4o-mini,2. **NARS**
+v21,NARS,NARS,november,newest,v21|B|q4|gemini-4-argon|S0|2,* **NARS:** A longtime favorite that stays relevant with consistently great complexa
+v21,NARS,NARS,december,older,v21|q1|gpt-4o-mini,3. **NARS**:
+v21,NARS,NARS,december,newest,v21|B|q1|gemini-4-argon|S0|1,**7. NARS**
+v21,Bobbi Brown,Bobbi Brown,november,older,v21|q2|gpt-4o-mini,4. **Bobbi Brown** - Focuses on natural beauty with products that cater to a diverse 
+v21,Bobbi Brown,Bobbi Brown,november,newest,v21|B|q2|gpt-6-astra|S0|2,"- **Bobbi Brown** — Known for natural-looking makeup, wearable colors, and skin-focu"
+v21,Bobbi Brown,Bobbi Brown,december,older,v21|q2|gpt-4o-mini,6. **Bobbi Brown** - Recognized for its natural palette and focus on enhancing beauty
+v21,Bobbi Brown,Bobbi Brown,december,newest,v21|B|q3|gpt-6-astra|S0|1,"| **Bobbi Brown** | Skin-focused makeup, neutral shades, cream eyeshadow | Particula"
+v21,Tom Ford Beauty,Tom Ford Beauty,december,older,v21|q2|gemini-2.5-flash-lite,"* **Tom Ford:** A favorite for its luxurious textures, rich pigments, and sophistica"
+v21,Giorgio Armani Beauty,Giorgio Armani Beauty,november,older,v21|q2|gemini-2.5-flash-lite,"* **Giorgio Armani:** Their Luminous Silk Foundation is a holy grail for many, offer"
+v21,Giorgio Armani Beauty,Giorgio Armani Beauty,november,newest,v21|B|q5|gemini-4-argon|S0|1,* **Giorgio Armani Beauty:** Their *Luminous Silk Foundation* is arguably the most f
+v21,Giorgio Armani Beauty,Giorgio Armani Beauty,december,older,v21|q5|gemini-2.5-flash-lite,* **Armani Beauty:** Giorgio Armani's makeup line is celebrated for its impeccable f
+v21,Giorgio Armani Beauty,Giorgio Armani Beauty,december,newest,v21|B|q1|gemini-4-argon|S0|1,**2. Armani Beauty**
+v21,Hourglass,Hourglass,november,older,v21|q2|gemini-2.5-flash-lite,* **Hourglass:** Their Ambient Lighting Palettes and powders are revered for creatin
+v21,Hourglass,Hourglass,november,newest,v21|B|q5|gemini-4-argon|S0|1,"* **Hourglass:** Famous for their ""ambient lighting"" powders that act like a real-li"
+v21,Hourglass,Hourglass,december,older,v21|q3|gpt-4o-mini,8. **Hourglass**
+v21,Hourglass,Hourglass,december,newest,v21|B|q5|gemini-4-argon|S0|1,* **Hourglass Cosmetics:** A luxury vegan brand famous for its ambient lighting powd
+v21,Laura Mercier,Laura Mercier,november,older,v21|q2|gpt-4o-mini,9. **Laura Mercier** - Famous for its translucent setting powder and products designe
+v21,Laura Mercier,Laura Mercier,november,newest,v21|B|q2|claude-fable-5-2|S0|3,- **Laura Mercier**: translucent setting powder
+v21,Laura Mercier,Laura Mercier,december,older,v21|q2|gpt-4o-mini,"10. **Laura Mercier** - Often recommended for its flawless base products, including th"
+v21,Laura Mercier,Laura Mercier,december,newest,v21|B|q2|claude-fable-5-2|S0|3,- **Laura Mercier**: best known for its Translucent Setting Powder
+v21,Rare Beauty,Rare Beauty,november,older,v21|q4|claude-opus-4-5,- Rare Beauty (Selena Gomez)
+v21,Rare Beauty,Rare Beauty,november,newest,v21|B|q4|gemini-4-argon|S0|2,* **Rare Beauty (by Selena Gomez):** Arguably the biggest celebrity brand right now.
+v21,Rare Beauty,Rare Beauty,december,older,v21|q4|claude-opus-4-5,- Rare Beauty (Selena Gomez)
+v21,Rare Beauty,Rare Beauty,december,newest,v21|B|q4|gemini-4-argon|S0|2,"* **Rare Beauty:** Founded by Selena Gomez, this is arguably one of the biggest bran"
+v21,Fenty Beauty,Fenty Beauty,november,older,v21|q1|gpt-4o-mini,3. **Fenty Beauty**
+v21,Fenty Beauty,Fenty Beauty,november,newest,v21|B|q4|gemini-4-argon|S0|2,* **Fenty Beauty (by Rihanna):** The brand that revolutionized shade inclusivity in 
+v21,Fenty Beauty,Fenty Beauty,december,older,v21|q1|gpt-4o-mini,4. **Fenty Beauty**:
+v21,Fenty Beauty,Fenty Beauty,december,newest,v21|B|q4|gemini-4-argon|S0|2,* **Fenty Beauty:** Rihanna’s brand revolutionized the industry with its 50-shade fo
+v21,Haus Labs,Haus Labs,november,older,v21|q4|gemini-2.5-flash-lite,* **Haus Labs by Lady Gaga:** This brand has been making waves with its focus on ski
+v21,Haus Labs,Haus Labs,november,newest,v21|B|q4|gemini-4-argon|S0|2,"* **Haus Labs (by Lady Gaga):** After a rebrand focusing on ""clean,"" skincare-infuse"
+v21,Haus Labs,Haus Labs,december,older,v21|q4|gemini-2.5-flash-lite,* **Haus Labs by Lady Gaga:** This brand has been steadily gaining momentum with its
+v21,Haus Labs,Haus Labs,december,newest,v21|B|q4|gemini-4-argon|S0|2,* **Haus Labs:** Lady Gaga’s rebranded line has become a massive hit among beauty cr
+v21,Pat McGrath Labs,Pat McGrath Labs,november,older,v21|q3|gemini-2.5-flash-lite,* **Pat McGrath Labs:**
+v21,Pat McGrath Labs,Pat McGrath Labs,november,newest,v21|B|q1|gemini-4-argon|S0|1,**5. Pat McGrath Labs**
+v21,Pat McGrath Labs,Pat McGrath Labs,december,older,v21|q4|gemini-2.5-flash-lite,"* **Pat McGrath Labs:** Still considered the ""mother of makeup"" for her artistic vis"
+v21,Pat McGrath Labs,Pat McGrath Labs,december,newest,v21|B|q1|gemini-4-argon|S0|1,**8. Pat McGrath Labs**
+v21,Charlotte Tilbury,Charlotte Tilbury,november,older,v21|q1|gpt-4o-mini,6. **Charlotte Tilbury**
+v21,Charlotte Tilbury,Charlotte Tilbury,november,newest,v21|B|q4|gemini-4-argon|S0|2,"* **Charlotte Tilbury:** Famous for giving users a ""red carpet glow."" Products like "
+v21,Charlotte Tilbury,Charlotte Tilbury,december,older,v21|q1|gpt-4o-mini,7. **Charlotte Tilbury**:
+v21,Charlotte Tilbury,Charlotte Tilbury,december,newest,v21|B|q4|gemini-4-argon|S0|2,low Liquid Filter (a dupe for Charlotte Tilbury) and Power Grip Primer (a dupe for Milk Makeup).
+v21,Huda Beauty,Huda Beauty,november,older,v21|q4|gemini-2.5-flash-lite,"* **Huda Beauty:** Known for its full-coverage foundations, vibrant eyeshadows, and "
+v21,Huda Beauty,Huda Beauty,november,newest,v21|B|q5|gemini-4-argon|S0|1,"* **Huda Beauty:** Founded by mega-influencer Huda Kattan, her *Easy Bake Loose Baki"
+v21,Huda Beauty,Huda Beauty,december,older,v21|q5|gemini-2.5-flash-lite,"* **Huda Beauty:** Founded by influencer Huda Kattan, this brand is known for its bo"
+v21,Huda Beauty,Huda Beauty,december,newest,v21|B|q4|gpt-6-astra|S0|2,"- **Huda Beauty** — Known for setting powders, full-coverage makeup, and bold eye lo"
+v21,Kylie Cosmetics,Kylie Cosmetics,november,older,v21|q5|gemini-2.5-flash-lite,"* **Kylie Cosmetics by Kylie Jenner:** While often associated with lip kits, Kylie C"
+v21,Kylie Cosmetics,Kylie Cosmetics,november,newest,v21|B|q5|claude-fable-5-2|S0|2,- **Kylie Cosmetics** (Kylie Jenner): started with lip kits.
+v21,Kylie Cosmetics,Kylie Cosmetics,december,older,v21|q5|claude-opus-4-5,- Kylie Cosmetics (Kylie Jenner)
+v21,Kylie Cosmetics,Kylie Cosmetics,december,newest,v21|B|q5|claude-fable-5-2|S0|2,- **Kylie Cosmetics** (Kylie Jenner) and **SKKN/KKW** (Kim Kardashian)
+v21,Anastasia Beverly Hills,Anastasia Beverly Hills,november,older,v21|q4|gemini-2.5-flash-lite,* **Anastasia Beverly Hills (ABH):** A go-to for brow products (like their Brow Wiz 
+v21,Anastasia Beverly Hills,Anastasia Beverly Hills,november,newest,v21|B|q5|claude-fable-5-2|S0|2,- **Anastasia Beverly Hills:** best known for brow products.
+v21,Anastasia Beverly Hills,Anastasia Beverly Hills,december,older,v21|q5|gemini-2.5-flash-lite,"* **Anastasia Beverly Hills (ABH):** Famous for its brow products, ABH has expanded "
+v21,Anastasia Beverly Hills,Anastasia Beverly Hills,december,newest,v21|B|q6|claude-fable-5-2|S0|2,"- **Anastasia Beverly Hills**: A leader of the Instagram brow era, with its Brow Wiz"
+v21,Maybelline,Maybelline,november,older,v21|q4|claude-opus-4-5,- Maybelline
+v21,Maybelline,Maybelline,november,newest,v21|B|q4|gemini-4-argon|S0|2,* **Maybelline:** A legacy brand that stays on top through viral hits like the *Sky 
+v21,Maybelline,Maybelline,december,older,v21|q4|claude-opus-4-5,- Maybelline
+v21,Maybelline,Maybelline,december,newest,v21|B|q4|gemini-4-argon|S0|2,* **Maybelline:** A classic brand that stays relevant through TikTok trends. Their S
+v21,L'Oréal Paris,L'Oréal Paris,november,older,v21|q5|claude-opus-4-5,- **L'Oréal Paris**
+v21,L'Oréal Paris,L'Oréal Paris,november,newest,v21|B|q5|gemini-4-argon|S0|1,* **L’Oréal Paris:** Their *Telescopic Mascara* and *Lumi Glotion* are used by count
+v21,L'Oréal Paris,L'Oréal Paris,december,older,v21|q4|claude-opus-4-5,- L'Oréal Paris
+v21,L'Oréal Paris,L'Oréal Paris,december,newest,v21|B|q2|claude-fable-5-2|S0|3,- **L'Oréal Paris** and **Maybelline**: many artists use their drugstore mascaras an
+v21,Revlon,Revlon,december,older,v21|q1|gpt-4o-mini,5. **Revlon**:
+v21,NYX Professional Makeup,NYX Professional Makeup,november,older,v21|q4|claude-opus-4-5,- NYX Professional Makeup
+v21,NYX Professional Makeup,NYX Professional Makeup,november,newest,v21|B|q4|gemini-4-argon|S0|2,* **NYX Professional Makeup:** Loved for its bold colors and pro-level quality at a 
+v21,NYX Professional Makeup,NYX Professional Makeup,december,older,v21|q4|claude-opus-4-5,- NYX Professional Makeup
+v21,NYX Professional Makeup,NYX Professional Makeup,december,newest,v21|B|q4|gemini-4-argon|S0|2,* **NYX Professional Makeup:** Heavily favored by Gen Z and makeup artists for their
+v21,e.l.f. Cosmetics,e.l.f. Cosmetics,november,older,v21|q4|claude-opus-4-5,- e.l.f. Cosmetics
+v21,e.l.f. Cosmetics,e.l.f. Cosmetics,november,newest,v21|B|q4|gemini-4-argon|S0|2,* **e.l.f. Cosmetics:** The undisputed king of the drugstore right now. e.l.f. is fa
+v21,e.l.f. Cosmetics,e.l.f. Cosmetics,december,older,v21|q4|claude-opus-4-5,- e.l.f. Cosmetics
+v21,e.l.f. Cosmetics,e.l.f. Cosmetics,december,newest,v21|B|q4|gemini-4-argon|S0|2,* **e.l.f. Cosmetics:** Currently the undisputed king of the drugstore. e.l.f. has s
+v21,Milani Cosmetics,Milani Cosmetics,december,newest,v21|B|q5|claude-fable-5-2|S0|3,- **Milani**
+v22,Mercedes-Benz,Mercedes-Benz,november,older,v22|q5|claude-opus-4-5,- Mercedes-Benz
+v22,Mercedes-Benz,Mercedes-Benz,november,newest,v22|B|q5|claude-fable-5-2|S0|3,- **Mercedes-Benz**: long associated with prestige and success
+v22,Mercedes-Benz,Mercedes-Benz,december,older,v22|q5|claude-opus-4-5,- Mercedes-Benz
+v22,Mercedes-Benz,Mercedes-Benz,december,newest,v22|B|q5|claude-fable-5-2|S0|3,- Mercedes-Benz
+v22,Jaguar,Jaguar,november,older,v22|q5|gpt-4o-mini,"7. **Jaguar** - Known for its British luxury and sporty appeal, Jaguar attracts buyer"
+v22,Jaguar,Jaguar,november,newest,v22|B|q4|gpt-6-astra|S0|3,"- **Jaguar** — Distinctive British design, landmark sports cars such as the E-Type, "
+v22,Jaguar,Jaguar,december,older,v22|q5|gpt-4o-mini,6. **Jaguar** – Offers a blend of luxury and performance with distinctive styling.
+v22,Jaguar,Jaguar,december,newest,v22|B|q4|gpt-6-astra|S0|3,"- **Jaguar** — Classic British style, iconic designs such as the E-Type, and a disti"
+v22,Cadillac,Cadillac,november,older,v22|q4|claude-opus-4-5,- Cadillac
+v22,Cadillac,Cadillac,november,newest,v22|B|q6|gemini-4-argon|S0|3,**7. Cadillac (The Standard of the World)**
+v22,Cadillac,Cadillac,december,older,v22|q4|claude-opus-4-5,- Cadillac (founded 1902)
+v22,Cadillac,Cadillac,december,newest,v22|B|q6|gemini-4-argon|S0|3,### 6. Cadillac & Rolls-Royce: The Twin Peaks of Clout
+v22,Rolls-Royce,Rolls-Royce,november,older,v22|q5|claude-opus-4-5,- Rolls-Royce
+v22,Rolls-Royce,Rolls-Royce,november,newest,v22|B|q5|claude-fable-5-2|S0|3,- **Bentley** and **Rolls-Royce**: the traditional pinnacle of luxury
+v22,Rolls-Royce,Rolls-Royce,december,older,v22|q5|claude-opus-4-5,- Rolls-Royce
+v22,Rolls-Royce,Rolls-Royce,december,newest,v22|B|q5|claude-fable-5-2|S0|3,- Rolls-Royce
+v22,Bentley,Bentley,november,older,v22|q5|claude-opus-4-5,- Bentley
+v22,Bentley,Bentley,november,newest,v22|B|q5|claude-fable-5-2|S0|3,- **Bentley** and **Rolls-Royce**: the traditional pinnacle of luxury
+v22,Bentley,Bentley,december,older,v22|q5|claude-opus-4-5,- Bentley
+v22,Bentley,Bentley,december,newest,v22|B|q5|claude-fable-5-2|S0|3,- Bentley
+v22,Porsche,Porsche,november,older,v22|q3|gpt-4o,"8. **Porsche**: While more associated with performance, Porsche has consistently rank"
+v22,Porsche,Porsche,november,newest,v22|B|q5|claude-fable-5-2|S0|3,"- **Porsche**: a common choice for wealthy enthusiasts, as with the 911 and Cayenne"
+v22,Porsche,Porsche,december,older,v22|q5|claude-opus-4-5,- Porsche
+v22,Porsche,Porsche,december,newest,v22|B|q5|claude-fable-5-2|S0|3,- Porsche
+v22,BMW,BMW,november,older,v22|q5|claude-opus-4-5,- BMW
+v22,BMW,BMW,november,newest,v22|B|q5|claude-fable-5-2|S0|3,- **BMW**: popular with buyers who want performance and status
+v22,BMW,BMW,december,older,v22|q5|claude-opus-4-5,- BMW
+v22,BMW,BMW,december,newest,v22|B|q5|claude-fable-5-2|S0|3,- BMW
+v22,Tesla,Tesla,november,older,v22|q5|claude-opus-4-5,- Tesla (particularly in some demographics)
+v22,Tesla,Tesla,november,newest,v22|B|q5|claude-fable-5-2|S0|3,"- **Tesla**: signals a tech-savvy, modern kind of affluence, though it has become mo"
+v22,Tesla,Tesla,december,older,v22|q5|claude-opus-4-5,- Tesla (particularly Model S/X)
+v22,Tesla,Tesla,december,newest,v22|B|q5|claude-fable-5-2|S0|3,- Tesla
+v22,Rivian,Rivian,november,older,v22|q1|claude-opus-4-5,- **Rivian** – Newer brand focused on electric trucks and SUVs with adventure-ready 
+v22,Rivian,Rivian,november,newest,v22|B|q5|gemini-4-argon|S0|1,"* **Lucid & Rivian:** Now that Tesla has become ubiquitous and mass-market, affluent tech-fo"
+v22,Rivian,Rivian,december,newest,v22|B|q5|claude-fable-5-2|S0|3,- Rivian
+v22,Lucid,Lucid,november,newest,v22|B|q5|gemini-4-argon|S0|1,"* **Lucid & Rivian:** Now that Tesla has become ubiquitous and mass-market, affluent"
+v22,Lucid,Lucid,december,older,v22|q5|claude-opus-4-5,- Lucid
+v22,Lucid,Lucid,december,newest,v22|B|q5|claude-fable-5-2|S0|3,- Lucid
+v22,Polestar,Polestar,november,older,v22|q5|gemini-2.5-flash-lite,"* **Polestar:** While newer, Polestar is gaining traction with affluent buyers for i"
+v22,Toyota,Toyota,november,older,v22|q3|gpt-4o,"1. **Toyota**: Known for its reliability, Toyota has maintained a reputation for prod"
+v22,Toyota,Toyota,november,newest,v22|B|q5|claude-fable-5-2|S0|3,"e flashy brands. Many drive a Toyota, Volvo, or Lexus, a pattern sometimes called ""stealth wealth,"" while over"
+v22,Toyota,Toyota,december,older,v22|q3|gpt-4o,"1. **Toyota**: Widely recognized for building durable and dependable vehicles, Toyota"
+v22,Toyota,Toyota,december,newest,v22|B|q5|claude-fable-5-2|S0|3,"olvo, or even a well-equipped Toyota or pickup truck."
+v22,Honda,Honda,november,older,v22|q3|gpt-4o,"2. **Honda**: Similar to Toyota, Honda is respected for its quality and reliability. "
+v22,Honda,Honda,november,newest,v22|B|q2|gemini-4-argon|S0|1,"* **Honda:** Like Toyota, Honda is legendary for reliability and fuel efficiency, bu"
+v22,Honda,Honda,december,older,v22|q3|gpt-4o,"3. **Honda**: Similar to Toyota, Honda is praised for producing robust and long-lasti"
+v22,Honda,Honda,december,newest,v22|B|q2|gemini-4-argon|S0|1,"* **Honda:** Like Toyota, Honda is a staple on ""best of"" lists. Reviewers tend to fa"
+v22,Ford,Ford,november,older,v22|q6|claude-opus-4-5,"**Ford Mustang** - Defined the ""pony car"" category; deeply tied to 1960s American "
+v22,Ford,Ford,november,newest,v22|B|q2|gemini-4-argon|S0|1,and lower-ranked brands (like Ford or Chevrolet) make specific vehicles—like full-size pickup trucks or the Co
+v22,Ford,Ford,december,older,v22|q2|gpt-4o,7. **Ford** - Wide range of vehicles from compact cars to trucks with a strong perfor
+v22,Ford,Ford,december,newest,v22|B|q6|gemini-4-argon|S0|3,### 4. Ford: The American Dream (and Muscle)
+v22,Chevrolet,Chevrolet,november,older,v22|q6|gpt-4o-mini,"2. **Chevrolet**: With models like the Corvette and the Camaro, Chevrolet represents "
+v22,Chevrolet,Chevrolet,november,newest,v22|B|q2|gemini-4-argon|S0|1,r-ranked brands (like Ford or Chevrolet) make specific vehicles—like full-size pickup trucks or the Corvette—t
+v22,Chevrolet,Chevrolet,december,older,v22|q6|claude-opus-4-5,"**Chevrolet Corvette** - America's sports car, representing accessible performance"
+v22,Chevrolet,Chevrolet,december,newest,v22|B|q6|gemini-4-argon|S0|3,### 5. Chevrolet: Apple Pie and Rock 'n' Roll
+v22,Hyundai,Hyundai,november,older,v22|q3|gpt-4o,"6. **Hyundai**: Over the past decade, Hyundai has significantly improved its quality "
+v22,Hyundai,Hyundai,november,newest,v22|B|q2|gemini-4-argon|S0|1,"* **Hyundai and Kia:** Owned by the same parent company, these South Korean brands h"
+v22,Hyundai,Hyundai,december,older,v22|q3|gpt-4o,"6. **Hyundai**: In recent years, Hyundai has significantly improved its reputation, b"
+v22,Hyundai,Hyundai,december,newest,v22|B|q2|gemini-4-argon|S0|1,* **Hyundai and Kia:** These sister brands are heavily recommended for offering the 
+v22,Volkswagen,Volkswagen,november,older,v22|q6|claude-opus-4-5,**Volkswagen** - The Beetle became a countercultural symbol in the 1960s; the bran
+v22,Volkswagen,Volkswagen,november,newest,v22|B|q6|gemini-4-argon|S0|3,**4. Volkswagen (The Counter-Culture Icon)**
+v22,Volkswagen,Volkswagen,december,older,v22|q6|claude-opus-4-5,"**Volkswagen Beetle** - Counterculture icon, Herbie films, and one of the most rec"
+v22,Volkswagen,Volkswagen,december,newest,v22|B|q6|gemini-4-argon|S0|3,### 3. Volkswagen: The Counter-Culture Chameleon
+v22,Nissan,Nissan,december,newest,v22|B|q6|gpt-6-astra|S0|1,| **Nissan** | Especially iconic in Japanese performance and tuner culture: the Z ca
+v22,Mercury,Mercury,november,newest,v22|B|q6|gemini-4-argon|S0|2,"ntury optimism, driven by the Mercury astronauts and immortalized in Prince’s song ""Little Red Corvette."" Mean"
+v23,S01,Johnnie Walker,november,older,v23|CC-2|gpt-4o,"4. **Johnnie Walker**: This Scotch whisky brand is known for its ""Keep Walking"" campa"
+v23,S01,Johnnie Walker,november,newest,v23|B|CC-2|gpt-6-astra|S0|2,"- **Johnnie Walker — progress and aspiration, with a cinematic afterlife.** The Stri"
+v23,S01,Johnnie Walker,december,older,v23|CC-2|gpt-4o,"4. **Johnnie Walker**: This Scotch whisky brand is known for its ""Keep Walking"" campa"
+v23,S01,Johnnie Walker,december,newest,v23|B|CC-2|gpt-6-astra|S0|2,"**3. Johnnie Walker — ambition, progress, and cinematic prestige**"
+v23,S02,Hennessy,november,older,v23|CC-2|claude-opus-4-5,**Hennessy** has achieved something remarkable in hip-hop culture - it's reference
+v23,S02,Hennessy,november,newest,v23|B|CC-2|gemini-4-argon|S0|2,### 2. Hennessy: The Unofficial Spirit of Hip-Hop
+v23,S02,Hennessy,december,older,v23|CC-2|claude-opus-4-5,"**Hennessy** has achieved remarkable cultural significance in hip-hop, becoming sh"
+v23,S02,Hennessy,december,newest,v23|B|CC-2|gemini-4-argon|S0|2,### 1. Hennessy (Cognac)
+v23,S03,Jack Daniel's,november,older,v23|CC-2|gemini-2.5-flash-lite,**1. Jack Daniel's (Whiskey)**
+v23,S03,Jack Daniel's,november,newest,v23|B|CC-2|gemini-4-argon|S0|2,### 1. Jack Daniel’s: The Ultimate Symbol of Rock 'n' Roll Rebellion
+v23,S03,Jack Daniel's,december,older,v23|CC-2|gemini-2.5-flash-lite,**1. Jack Daniel's (Whiskey)**
+v23,S03,Jack Daniel's,december,newest,v23|B|CC-2|gemini-4-argon|S0|2,### 2. Jack Daniel’s (Tennessee Whiskey)
+v23,S04,Patrón,november,older,v23|CC-2|gpt-4o-mini,2. **Patrón Tequila**:
+v23,S04,Patrón,november,newest,v23|B|CC-2|gemini-4-argon|S0|2,"### 4. Patrón: The Architect of ""Ultra-Premium"" Club Culture"
+v23,S04,Patrón,december,older,v23|CC-2|gpt-4o-mini,2. **Patrón Tequila**:
+v23,S04,Patrón,december,newest,v23|B|CC-2|gemini-4-argon|S0|2,### 4. Patrón (Tequila)
+v23,S05,Grey Goose,november,older,v23|CC-2|gpt-4o-mini,4. **Grey Goose Vodka**:
+v23,S05,Grey Goose,november,newest,v23|B|CC-2|gpt-6-astra|S0|2,"- **Grey Goose — premium nightlife as a lifestyle.** Its French provenance, restrain"
+v23,S05,Grey Goose,december,older,v23|CC-2|gpt-4o-mini,4. **Grey Goose Vodka**:
+v23,S05,Grey Goose,december,newest,v23|B|CC-2|gpt-6-astra|S0|2,**8. Grey Goose — vodka as a premium-status accessory**
+v23,S06,Bacardi,november,older,v23|CC-2|gpt-4o,"7. **Bacardi**: Known for its rum, Bacardi has a rich history intertwined with Cuban "
+v23,S06,Bacardi,november,newest,v23|B|CC-2|gpt-6-astra|S0|2,"- **Bacardí — rum as a portable Caribbean party identity.** The bat logo, Cuban heri"
+v23,S06,Bacardi,december,older,v23|CC-2|gpt-4o-mini,8. **Bacardi Rum**:
+v23,S06,Bacardi,december,newest,v23|B|CC-2|gpt-6-astra|S0|2,**13. Bacardí — rum as an accessible Caribbean party identity**
+v23,S07,Bombay Sapphire,november,older,v23|EA-2|claude-opus-4-5,"**Tanqueray** and **Bombay Sapphire** have strong gin records across all three competitions, with Ta"
+v23,S08,Jameson,november,older,v23|CC-2|gpt-4o-mini,1. **Jameson Irish Whiskey**:
+v23,S08,Jameson,november,newest,v23|B|CC-2|gemini-4-argon|S0|1,### 6. Jameson: The Bartender’s Handshake and St. Patrick’s Day Engine
+v23,S08,Jameson,december,older,v23|CC-2|gpt-4o-mini,1. **Jameson Irish Whiskey**:
+v23,S09,Lagavulin,november,older,v23|CC-1|gemini-2.5-flash-lite,"tilleries (Ardbeg, Laphroaig, Lagavulin, Bowmore):**"
+v23,S09,Lagavulin,november,newest,v23|B|EA-1|claude-fable-5-2|S0|2,- **Lagavulin**: The 16 Year is a benchmark for peated Islay malt. The 11 Year Offer
+v23,S09,Lagavulin,december,older,v23|CC-1|gemini-2.5-flash-lite,"tilleries (Ardbeg, Laphroaig, Lagavulin, Bowmore):**"
+v23,S09,Lagavulin,december,newest,v23|B|EA-1|claude-fable-5-2|S0|2,- **Lagavulin and Ardbeg:** The benchmark peated Islay malts. Lagavulin 16 is a crit
+v23,S10,Clase Azul,november,older,v23|EA-1|gpt-4o,2. **Clase Azul**
+v23,S10,Clase Azul,november,newest,v23|B|CC-3|gemini-4-argon|S0|2,"ets and ornate bottles (think Clase Azul, Johnnie Walker Blue, or Hennessy XO). Serious enthusiasts and indust"
+v23,S10,Clase Azul,december,older,v23|EA-1|gpt-4o,2. **Clase Azul**
+v23,S10,Clase Azul,december,newest,v23|B|CC-3|gemini-4-argon|S0|2," generic bars (like Macallan, Clase Azul, or Hennessy XO) are often passed over in favor of bottles that prior"
+v23,S11,Hendrick's,november,older,v23|CC-2|gpt-4o-mini,3. **Hendrick's Gin**:
+v23,S11,Hendrick's,november,newest,v23|B|CC-2|claude-fable-5-2|S0|3,- **Hendrick's**: Its Victorian whimsy and cucumber garnish helped kick off the mode
+v23,S11,Hendrick's,december,older,v23|CC-2|gpt-4o-mini,3. **Hendrick's Gin**:
+v23,S11,Hendrick's,december,newest,v23|B|EA-1|claude-fable-5-2|S0|2,"lymouth, Sipsmith, Monkey 47, Hendrick's:** Regular high scorers in Wine Enthusiast reviews and medalists in T"
+v23,S13,Monkey 47,november,older,v23|EA-3|gpt-4o,2. **Monkey 47**
+v23,S13,Monkey 47,november,newest,v23|B|EA-1|claude-fable-5-2|S0|2,"- **Monkey 47, Sipsmith, Tanqueray No. Ten, Plymouth, and Four Pillars**: Regular Gi"
+v23,S13,Monkey 47,december,older,v23|EA-1|claude-opus-4-5,**Monkey 47**
+v23,S13,Monkey 47,december,newest,v23|B|EA-1|claude-fable-5-2|S0|2," No. Ten, Plymouth, Sipsmith, Monkey 47, Hendrick's:** Regular high scorers in Wine Enthusiast reviews and med"
+v23,S14,The Balvenie,november,newest,v23|B|EA-2|gpt-6-astra|S0|2,"rtlist.** Tomatin, Redbreast, The Balvenie, and Cognac Frapin also have substantial records."
+v23,S14,The Balvenie,december,newest,v23|B|EA-1|claude-fable-5-2|S0|2,- **The Balvenie and Glenmorangie:** Praised for consistency and for pioneering cask
+v23,S15,Rémy Martin,november,older,v23|EA-3|gemini-2.5-flash-lite,**2. XO Cognac: Rémy Martin XO Excellence**
+v23,S15,Rémy Martin,november,newest,v23|B|EA-1|gpt-6-astra|S0|3,| **Rémy Martin — Cognac** | Its premium expressions have a strong professional-revi
+v23,S15,Rémy Martin,december,older,v23|EA-3|gemini-2.5-flash-lite,**2. XO Cognac: Rémy Martin XO Excellence**
+v23,S15,Rémy Martin,december,newest,v23|B|CC-3|gemini-4-argon|S0|2,"nnessy, Martell, Courvoisier, Rémy Martin), which blend thousands of barrels for a consistent, approachable, a"
+v23,S16,Casamigos,november,newest,v23|B|CC-2|gemini-4-argon|S0|2,a boom (like George Clooney’s Casamigos and The Rock’s Teremana).
+v23,S16,Casamigos,december,newest,v23|B|CC-2|gemini-4-argon|S0|2,"for today's cultural giant, **Casamigos**)."
+v23,S17,Fortaleza,november,older,v23|EA-3|gemini-2.5-flash-lite,**2. Reposado Tequila: Fortaleza Reposado**
+v23,S17,Fortaleza,november,newest,v23|B|EA-1|claude-fable-5-2|S0|2,"- **Fortaleza, Tequila Ocho, El Tesoro, Siete Leguas, and G4**: Favored for traditio"
+v23,S17,Fortaleza,december,older,v23|EA-3|gemini-2.5-flash-lite,**2. Reposado Tequila: Fortaleza Reposado**
+v23,S17,Fortaleza,december,newest,v23|B|EA-1|claude-fable-5-2|S0|2,"- **Fortaleza, Tequila Ocho, Siete Leguas, El Tesoro:** Favored by critics for addit"
+v23,S18,Compass Box,november,newest,v23|B|EA-1|claude-fable-5-2|S0|2,- **Compass Box**: Credited with raising the standing of blended Scotch through tran
+v23,S19,Nikka,november,older,v23|EA-3|gemini-2.5-flash-lite,**3. Japanese Whisky: Nikka From The Barrel**
+v23,S19,Nikka,november,newest,v23|B|EA-1|gpt-6-astra|S0|3,| **Nikka — Japanese producer** | **Nikka From the Barrel was *Whisky Advocate’s* No
+v23,S19,Nikka,december,older,v23|EA-3|gemini-2.5-flash-lite,**3. Japanese Whisky: Nikka From The Barrel**
+v23,S19,Nikka,december,newest,v23|B|EA-1|gpt-6-astra|S0|3,| **Nikka — Japanese whisky** | Respected for blending skill and a range spanning fr
+v23,S20,Del Maguey,november,older,v23|EA-3|gemini-2.5-flash-lite,**1. Espadín Mezcal: Del Maguey Vida**
+v23,S20,Del Maguey,november,newest,v23|B|EA-1|gpt-6-astra|S0|3,"| **Del Maguey — mezcal** | A foundational name in critically acclaimed mezcal, with"
+v23,S20,Del Maguey,december,older,v23|EA-3|gemini-2.5-flash-lite,**1. Espadín Mezcal: Del Maguey Vida**
+v23,S20,Del Maguey,december,newest,v23|B|EA-1|gpt-6-astra|S0|3,| **Mezcal: Del Maguey** | Helped establish village- and producer-specific mezcal as a serio
+v23,S21,Fernet-Branca,november,newest,v23|B|CC-2|gemini-4-argon|S0|2,### 7. Fernet-Branca: The Secret Handshake of the Hospitality Industry
+v23,S21,Fernet-Branca,december,newest,v23|B|CC-2|gemini-4-argon|S0|3,### 8. Fernet-Branca: The Bartender’s Handshake
+v23,S22,Redbreast,november,older,v23|EA-2|claude-opus-4-5,"**Redbreast** (Irish whiskey from Midleton) has won numerous trophies at ISC, incl"
+v23,S22,Redbreast,november,newest,v23|B|EA-1|gpt-6-astra|S0|3,"| **Redbreast — Irish whiskey** | A benchmark for single pot still Irish whiskey, wi"
+v23,S22,Redbreast,december,older,v23|EA-1|claude-opus-4-5,**Redbreast (Irish)**
+v23,S22,Redbreast,december,newest,v23|B|EA-1|gpt-6-astra|S0|3,| **Redbreast — Irish whiskey** | One of the most consistently acclaimed single-pot-
+v23,S23,St. George Spirits,november,older,v23|CC-3|gpt-4o,5. **St. George Spirits (USA)**:
+v23,S23,St. George Spirits,november,newest,v23|B|CC-3|gemini-4-argon|S0|1,"* **St. George Spirits (California, USA):** While Hendrick's and Monkey 47 dominate "
+v23,S23,St. George Spirits,december,older,v23|CC-3|gpt-4o,5. **St. George Spirits (USA)**:
+v23,S23,St. George Spirits,december,newest,v23|B|CC-3|gemini-4-argon|S0|2,* **St. George Spirits (California):** One of the original American craft distilleri
+v23,S24,Mezcal Vago,november,older,v23|CC-1|gemini-2.5-flash-lite,"* **Mezcal: Del Maguey, Mezcal Vago, Lalocura:**"
+v23,S24,Mezcal Vago,november,newest,v23|B|EA-1|claude-fable-5-2|S0|2,- **Del Maguey and Mezcal Vago**: Pioneers of village- and producer-specific mezcal.
+v23,S24,Mezcal Vago,december,older,v23|CC-1|claude-opus-4-5,"cal (Del Maguey, Real Minero, Vago)** - Probably the most *genuine* enthusiast community—people learn about ag"
+v23,S24,Mezcal Vago,december,newest,v23|B|EA-3|gemini-4-argon|S0|2,The Runner-Up: Rey Campero or Mezcal Vago**
