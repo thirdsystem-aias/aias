@@ -114,3 +114,18 @@ Using one of these is logged here before scoring: a stand-in taking a seat; an e
 Their code is committed before the scorer runs. Neither replaces a registered result. If one of them points another way than the primary test, the paper says so next to the verdict.
 
 **Effect on verdicts.** None exists yet.
+
+## Entry 4 (ex ante, 2026-12-23): what was written before the first request
+
+**The texts for every outcome.** The paper, the report and the site page have wording for each registered outcome, written while no answer existed. They are on the local branch `v0.68-paper`: first commit `e8f5ef23069179ecb7edd06ba15f0d363e455092` (2026-12-23 13:47 UTC), then `94eb51c972f36523b0a9ef27623a978e2960f399` (13:51 UTC). The branch is published with the paper. The hashes are recorded here so that anyone can check that the wording came first.
+
+**Two registered re-analyses read this study's answers.** Both cost nothing, and both were tagged and anchored on GitHub before the first request here:
+
+| Study | Question | Tag and commit | Anchor (UTC) |
+|---|---|---|---|
+| v1.38 | Do brands that stood on a model's longer list, but were seldom named, get named more often in this study? | `v1.38-prereg-r1`, `41e153fa` | 2026-12-23 14:15:02 |
+| v1.39 | Do the jumps between older and newer models seen in the archive come back when both are asked on the same day with the same settings? | `v1.39-prereg-r1`, `f2f076fa` | 2026-12-23 14:25:19 |
+
+They use this study's own codes and change nothing in it: no question, brand, model, setting, bar or rule.
+
+**Effect on verdicts.** None exists yet.
