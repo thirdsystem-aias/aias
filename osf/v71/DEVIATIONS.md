@@ -134,3 +134,7 @@ The last changes were made by the third session. A fourth session of Claude (Opu
 ## Entry 5 (ex ante, 2026-12-23): the first day of the window
 
 The kit first let calls start on January 4, 2027, because it was planned to come after v0.70 and v0.68. The first is done and the second is collecting, so the first allowed moment is now December 23, 2026, 18:00 UTC. The last day, the 72 hours for all calls and the rule of one paid collection at a time stay as they were. The window line in §2.4 and two sentences that said "early 2027" were reworded to match. The change came before the lock and before any answer. No question, bank, model, bar or test changes.
+
+## Entry 6 (ex ante, 2026-12-23, after the tag and before the first request): a clearer sentence on the separate test
+
+§9 and Entry 4 say that the fourth session tested the reader of answers "on 166 made-up answers that it had coded by hand". No person coded them. The session had written and coded the 166 answers itself, 118 of them before it opened the reader's code and 48 after. The figures don't change. The locked text stays as it is, and the paper uses this wording.
