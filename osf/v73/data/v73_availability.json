@@ -1,0 +1,17 @@
+{
+ "models": {
+  "claude-fable-5-2": {
+   "available": true,
+   "http": 200
+  },
+  "gpt-6-astra": {
+   "available": true,
+   "http": 200
+  },
+  "gemini-4-carbon": {
+   "available": true,
+   "http": 200
+  }
+ },
+ "checked_utc": "2026-12-23T20:04:05.803011+00:00"
+}
