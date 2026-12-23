@@ -1,0 +1,333 @@
+{
+ "answered": {
+  "claude-fable-5-2": 1.0,
+  "gpt-6-astra": 1.0,
+  "gemini-4-carbon": 1.0
+ },
+ "categories_left_out": [],
+ "verdicts": {
+  "H_Shelf": "UNDETERMINED",
+  "H_Upmarket": "CONFIRMED"
+ },
+ "tests": {
+  "H_Shelf": {
+   "main": {
+    "value": 0.38510016807726566,
+    "low": 0.24278506591550844,
+    "high": 0.4956054274995776,
+    "brands": 188,
+    "categories": 8
+   },
+   "second_condition": null,
+   "note": ""
+  },
+  "H_Upmarket": {
+   "main": {
+    "value": 0.5124480611959769,
+    "low": 0.3970170142023914,
+    "high": 0.5890004206414002,
+    "brands": 188,
+    "categories": 8
+   },
+   "second_condition": null,
+   "note": ""
+  }
+ },
+ "descriptives": {
+  "H_Shelf_by_model_claude-fable-5-2": {
+   "value": 0.32901533259667987,
+   "low": 0.18750116407951262,
+   "high": 0.4574636857337323,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Shelf_by_model_gpt-6-astra": {
+   "value": 0.37796883389954083,
+   "low": 0.2423423554951007,
+   "high": 0.4933350313062683,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Shelf_by_model_gemini-4-carbon": {
+   "value": 0.2993340100641155,
+   "low": 0.14761685063733135,
+   "high": 0.4347662815775255,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Shelf_by_question_recommend": {
+   "value": 0.17278819220138644,
+   "low": 0.029467163953281715,
+   "high": 0.3100459562847551,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Shelf_by_question_home": {
+   "value": 0.29194411869993897,
+   "low": 0.1429602448465726,
+   "high": 0.4147885237975057,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Shelf_by_question_party": {
+   "value": 0.32851813566146437,
+   "low": 0.18368971553822522,
+   "high": 0.4488532692647142,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Shelf_by_question_value": {
+   "value": 0.3017072606088941,
+   "low": 0.16546180370229974,
+   "high": 0.4226268861021367,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Shelf_without_vodka": {
+   "value": 0.4206008650716064,
+   "low": 0.2705300166161839,
+   "high": 0.5416545824922623,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Shelf_without_bourbon": {
+   "value": 0.33923597425935254,
+   "low": 0.18181339327301924,
+   "high": 0.4783701183420465,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Shelf_without_canadian": {
+   "value": 0.37017905145578717,
+   "low": 0.21485716659516213,
+   "high": 0.4838917302959222,
+   "brands": 168,
+   "categories": 7
+  },
+  "H_Shelf_without_scotch": {
+   "value": 0.4185305255225432,
+   "low": 0.2703815412028096,
+   "high": 0.5351273851217286,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Shelf_without_tequila": {
+   "value": 0.4131849416090365,
+   "low": 0.2637495920557856,
+   "high": 0.5293443247345939,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Shelf_without_rum": {
+   "value": 0.38326633106504715,
+   "low": 0.23494357106294306,
+   "high": 0.49999149237691365,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Shelf_without_gin": {
+   "value": 0.3660345365109165,
+   "low": 0.21727242042361114,
+   "high": 0.4832930298819407,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Shelf_without_brandy": {
+   "value": 0.372156750228248,
+   "low": 0.2244628602980699,
+   "high": 0.508180158651708,
+   "brands": 170,
+   "categories": 7
+  },
+  "H_Shelf_without_brands_that_left": {
+   "value": 0.38510016807726566,
+   "low": 0.24278506591550844,
+   "high": 0.4956054274995776,
+   "brands": 188,
+   "categories": 8,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Shelf_without_Iowa_and_store_brands": {
+   "value": 0.4124399685098765,
+   "low": 0.2579677082230128,
+   "high": 0.5299993468385218,
+   "brands": 157,
+   "categories": 8,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Shelf_without_tied_brands": {
+   "value": 0.36711100055428475,
+   "low": 0.22069241086131697,
+   "high": 0.4878651784021566,
+   "brands": 182,
+   "categories": 8,
+   "verdict": "UNDETERMINED"
+  },
+  "H_Upmarket_by_model_claude-fable-5-2": {
+   "value": 0.4612187114239804,
+   "low": 0.33975929660374155,
+   "high": 0.5390228311220318,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Upmarket_by_model_gpt-6-astra": {
+   "value": 0.43684028521421525,
+   "low": 0.3052768039695878,
+   "high": 0.5368486617339616,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Upmarket_by_model_gemini-4-carbon": {
+   "value": 0.5002943907380523,
+   "low": 0.3884060099268027,
+   "high": 0.5812320176623454,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Upmarket_by_question_recommend": {
+   "value": 0.3804217578684854,
+   "low": 0.2514377271525911,
+   "high": 0.47221788661941233,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Upmarket_by_question_home": {
+   "value": 0.48111207283835083,
+   "low": 0.36715359594995634,
+   "high": 0.5624958373543635,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Upmarket_by_question_party": {
+   "value": 0.4736761995229454,
+   "low": 0.3628835503028867,
+   "high": 0.5591285532891487,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Upmarket_by_question_value": {
+   "value": 0.1456451206057595,
+   "low": 0.01572577221175103,
+   "high": 0.2602013332890458,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Upmarket_without_vodka": {
+   "value": 0.48859276131878193,
+   "low": 0.3634621906926938,
+   "high": 0.5908103308617145,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Upmarket_without_bourbon": {
+   "value": 0.5844430116435609,
+   "low": 0.4743915073499699,
+   "high": 0.6614467896883188,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Upmarket_without_canadian": {
+   "value": 0.5225271259725709,
+   "low": 0.4085872469757619,
+   "high": 0.6065309637537744,
+   "brands": 168,
+   "categories": 7
+  },
+  "H_Upmarket_without_scotch": {
+   "value": 0.48404472771854623,
+   "low": 0.36105580085264083,
+   "high": 0.5685396272449755,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Upmarket_without_tequila": {
+   "value": 0.4952985301287869,
+   "low": 0.3694383747757755,
+   "high": 0.58770070249423,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Upmarket_without_rum": {
+   "value": 0.5360424570927877,
+   "low": 0.40906659582226507,
+   "high": 0.6208431850883928,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Upmarket_without_gin": {
+   "value": 0.5069923168686061,
+   "low": 0.3821438492079253,
+   "high": 0.5907843732729756,
+   "brands": 163,
+   "categories": 7
+  },
+  "H_Upmarket_without_brandy": {
+   "value": 0.486253181769969,
+   "low": 0.35976740435610194,
+   "high": 0.5718022390157129,
+   "brands": 170,
+   "categories": 7
+  },
+  "H_Upmarket_without_brands_that_left": {
+   "value": 0.5124480611959769,
+   "low": 0.3970170142023914,
+   "high": 0.5890004206414002,
+   "brands": 188,
+   "categories": 8,
+   "verdict": "CONFIRMED"
+  },
+  "H_Upmarket_without_Iowa_and_store_brands": {
+   "value": 0.5368992550247763,
+   "low": 0.4089104541032401,
+   "high": 0.614058863985011,
+   "brands": 157,
+   "categories": 8,
+   "verdict": "CONFIRMED"
+  },
+  "H_Upmarket_without_tied_brands": {
+   "value": 0.5191012713212296,
+   "low": 0.3991283923428181,
+   "high": 0.5980552443042907,
+   "brands": 182,
+   "categories": 8,
+   "verdict": "CONFIRMED"
+  },
+  "H_Shelf_in_dollars": {
+   "value": 0.5520349607082545,
+   "low": 0.4465578806335894,
+   "high": 0.6335886943314095,
+   "brands": 188,
+   "categories": 8
+  },
+  "H_Shelf_by_store_months": {
+   "value": 0.5311454264679506,
+   "low": 0.39950317743717245,
+   "high": 0.6265890600088238,
+   "brands": 188,
+   "categories": 8
+  },
+  "past_change_as_the_outcome": {
+   "value": 0.07931946950882679,
+   "low": -0.059952105626366256,
+   "high": 0.21139610626698382,
+   "brands": 187,
+   "categories": 8
+  },
+  "names_given_claude-fable-5-2": {
+   "outside_the_registry": 0.4688,
+   "answers_with_no_name": 0,
+   "answers_cut_off": 0
+  },
+  "names_given_gpt-6-astra": {
+   "outside_the_registry": 0.4,
+   "answers_with_no_name": 0,
+   "answers_cut_off": 0
+  },
+  "names_given_gemini-4-carbon": {
+   "outside_the_registry": 0.45,
+   "answers_with_no_name": 0,
+   "answers_cut_off": 0
+  },
+  "brands_never_named": 127
+ }
+}
