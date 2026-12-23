@@ -1,0 +1,168 @@
+{
+ "study": "v1.39",
+ "commit": "f2f076fa149f1771435e8850cd985a403a152c67",
+ "v0_68_acquisition_commit": "d5a068f3d4f4b95de8823f175d9508b417ccf7a8",
+ "v0_68_coded_commit": "7c775196ac87415cebdd471a5e07d98268ac19ff",
+ "v0_68_coded_sha256": "63c41905b596ac20431a3904598c9857d47478c9c77707480da2abcd5d10975a",
+ "timing": {
+  "anchor_written_utc": "2026-12-23T14:25:19.800503+00:00",
+  "first_request_of_v0_68_utc": "2026-12-23T14:26:24.282222+00:00",
+  "locked_before_the_first_answer": true
+ },
+ "answers": {
+  "headphones, claude-opus-4-5": 72,
+  "headphones, gpt-4o": 72,
+  "headphones, gemini-2.5-flash-lite": 72,
+  "headphones, gpt-4o-mini": 72,
+  "headphones, claude-fable-5-2": 72,
+  "headphones, gpt-6-astra": 72,
+  "headphones, gemini-4-carbon": 72,
+  "skincare, claude-opus-4-5": 72,
+  "skincare, gpt-4o": 72,
+  "skincare, gemini-2.5-flash-lite": 72,
+  "skincare, gpt-4o-mini": 72,
+  "skincare, claude-fable-5-2": 72,
+  "skincare, gpt-6-astra": 72,
+  "skincare, gemini-4-carbon": 72,
+  "cosmetics, claude-opus-4-5": 72,
+  "cosmetics, gpt-4o": 72,
+  "cosmetics, gemini-2.5-flash-lite": 72,
+  "cosmetics, gpt-4o-mini": 72,
+  "cosmetics, claude-fable-5-2": 72,
+  "cosmetics, gpt-6-astra": 72,
+  "cosmetics, gemini-4-carbon": 72,
+  "cars, claude-opus-4-5": 72,
+  "cars, gpt-4o": 72,
+  "cars, gemini-2.5-flash-lite": 72,
+  "cars, gpt-4o-mini": 72,
+  "cars, claude-fable-5-2": 72,
+  "cars, gpt-6-astra": 72,
+  "cars, gemini-4-carbon": 72,
+  "premium spirits, claude-opus-4-5": 72,
+  "premium spirits, gpt-4o": 72,
+  "premium spirits, gemini-2.5-flash-lite": 72,
+  "premium spirits, gpt-4o-mini": 72,
+  "premium spirits, claude-fable-5-2": 72,
+  "premium spirits, gpt-6-astra": 72,
+  "premium spirits, gemini-4-carbon": 72
+ },
+ "older_models": [
+  "claude-opus-4-5",
+  "gpt-4o",
+  "gemini-2.5-flash-lite"
+ ],
+ "categories_left_out": [],
+ "H_Jump_Travels": {
+  "brands": 97,
+  "r": 0.9112080231438793,
+  "interval_95": [
+   0.8535826480323015,
+   0.9473370194468467
+  ],
+  "checks": {
+   "without headphones": 0.9147666534085362,
+   "without skincare": 0.9045281861554052,
+   "without cosmetics": 0.9061071516458972,
+   "without cars": 0.9157263110650506,
+   "without premium spirits": 0.9178117658780008,
+   "without Anthropic": 0.902157229949465,
+   "without OpenAI": 0.7836293267879176,
+   "without Google": 0.9247670096154291,
+   "with a curve in the older rate taken out": 0.8983896014593988,
+   "size": 0.8513294379712528
+  },
+  "verdict": "CONFIRMED"
+ },
+ "H_Own_Jump_Helps": {
+  "brands": 97,
+  "gain": 0.534697663250587,
+  "interval_95": [
+   0.39850055738452267,
+   0.6255937497733869
+  ],
+  "miss_with_the_category_mean": 0.0907784058165053,
+  "miss_with_the_brands_own_jump": 0.042239404352806424,
+  "verdict": "CONFIRMED"
+ },
+ "described_without_a_verdict": {
+  "rank_correlation": 0.8615414646342802,
+  "by_category": {
+   "headphones": {
+    "brands": 14,
+    "r": 0.8790101140864388,
+    "gain": 0.47421524663677084
+   },
+   "skincare": {
+    "brands": 22,
+    "r": 0.9400096657020712,
+    "gain": 0.5987124463519311
+   },
+   "cosmetics": {
+    "brands": 20,
+    "r": 0.9385360607664134,
+    "gain": 0.551441794232823
+   },
+   "cars": {
+    "brands": 18,
+    "r": 0.8400067149132735,
+    "gain": 0.3645833333333329
+   },
+   "premium spirits": {
+    "brands": 23,
+    "r": 0.9021255337811834,
+    "gain": 0.5592890863648987
+   }
+  },
+  "each_seat": {
+   "anthropic": 0.7678709889213932,
+   "openai": 0.9485344395823687,
+   "google": 0.7258081526919248
+  },
+  "without_brands_with_a_declared_tie": {
+   "brands": 72,
+   "r": 0.9333078564491736,
+   "gain": 0.5771252621672301
+  },
+  "without_brands_near_0_or_100_on_both_sides_of_the_archive": {
+   "brands": 82,
+   "r": 0.913695882620839,
+   "gain": 0.539976806870181
+  },
+  "without_the_ten_largest_archived_jumps": {
+   "brands": 87,
+   "r": 0.8499395906560476,
+   "gain": 0.4504435916977949
+  },
+  "with_the_published_coder_for_v0_68": 0.8881600311181104,
+  "miss_with_the_archived_newest_rate_as_it_is": 0.027157311951126386,
+  "mean_absolute_change_since_the_archive": {
+   "older_models": 0.03312332951508209,
+   "newest_models": 0.027157311951126386,
+   "each_seat": {
+    "anthropic": [
+     0.04037800687285223,
+     0.02806414662084765
+    ],
+    "openai": [
+     0.04252577319587629,
+     0.026918671248568157
+    ],
+    "google": [
+     0.08290378006872853,
+     0.06171248568155785
+    ]
+   }
+  },
+  "mean_jump": {
+   "archive": 0.03875525009545629,
+   "v0_68": 0.017993508972890412
+  },
+  "spread_of_jumps": {
+   "archive": 0.13195029263967947,
+   "v0_68": 0.12327938914047876
+  },
+  "same_direction_among_the_ten_largest": 10,
+  "gain_of_a_line_from_the_archive": -0.0003195944331919609,
+  "gain_of_the_best_line_for_v0_68_itself": 0.04237241705681516
+ }
+}
