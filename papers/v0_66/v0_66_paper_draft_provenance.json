@@ -1,0 +1,583 @@
+{
+ "synthetic": false,
+ "files": {
+  "verdicts": "9d2ca4a3d0d75fec282512aacfef2e138e0963411d9e8657faf30168b738fa3d",
+  "recompute": "260ec3424fbf18a7d3a9ec58afbaabb4fe0cfc4dde6f6154f9d8394a1ee0bed4",
+  "explain": "2d126351b0339f708bd1370f030f0b692c4341acf2bb4f12ae737e3b4a09ad66"
+ },
+ "values": {
+  "COI": {
+   "source": "PRE_REGISTRATION_v0_66.md section 8, verbatim"
+  },
+  "FIN": {
+   "source": "PRE_REGISTRATION_v0_66.md section 8, verbatim"
+  },
+  "ancF": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "MC_Anchor",
+    "claude-fable-5-2",
+    "agreement"
+   ],
+   "value": 0.9772727272727273,
+   "printed": "98%"
+  },
+  "ancG": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "MC_Anchor",
+    "gpt-6-astra",
+    "agreement"
+   ],
+   "value": 1.0,
+   "printed": "100%"
+  },
+  "answers": {
+   "source": "recompute.json",
+   "path": [
+    "answers"
+   ],
+   "value": 1402,
+   "printed": "1,402"
+  },
+  "bare": {
+   "source": "recompute.json",
+   "path": [
+    "bare_answers",
+    "claude-fable-5-2"
+   ],
+   "value": 53,
+   "printed": "53"
+  },
+  "calls": {
+   "source": "recompute.json",
+   "path": [
+    "calls"
+   ],
+   "value": 1404,
+   "printed": "1,404"
+  },
+  "carF": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "by_category",
+    "obscure_v22",
+    "x"
+   ],
+   "value": 11,
+   "printed": "11"
+  },
+  "carG": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "by_category",
+    "obscure_v22",
+    "x"
+   ],
+   "value": 19,
+   "printed": "19"
+  },
+  "cells": {
+   "source": "recompute.json",
+   "path": [
+    "cells_compared"
+   ],
+   "value": 66,
+   "printed": "66"
+  },
+  "cost": {
+   "source": "recompute.json",
+   "path": [
+    "cost_usd",
+    "total"
+   ],
+   "value": 4.373366,
+   "printed": "4.37"
+  },
+  "csF": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "corrected_share",
+    "rate"
+   ],
+   "value": 0.9659090909090909,
+   "printed": "96.6%"
+  },
+  "csFhi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "corrected_share",
+    "hi"
+   ],
+   "value": 0.9654569862558594,
+   "printed": "96.5%"
+  },
+  "csG": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "corrected_share",
+    "rate"
+   ],
+   "value": 0.9886363636363636,
+   "printed": "98.9%"
+  },
+  "csGhi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "corrected_share",
+    "hi"
+   ],
+   "value": 0.9884856620852864,
+   "printed": "98.8%"
+  },
+  "desc": {
+   "source": "explain.json",
+   "path": [
+    "fable_obscure",
+    "all",
+    "described"
+   ],
+   "value": 75,
+   "printed": "75"
+  },
+  "fahi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "H_False_Recognition",
+    "per_model",
+    "claude-fable-5-2",
+    "hi"
+   ],
+   "value": 0.013088164703296644,
+   "printed": "1.3%"
+  },
+  "fahiC": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "H_False_Recognition",
+    "per_model",
+    "gemini-4-carbon",
+    "hi"
+   ],
+   "value": 0.013134766250119828,
+   "printed": "1.3%"
+  },
+  "fahiCm": {
+   "source": "explain.json",
+   "path": [
+    "carbon_missing_as_yes",
+    "hi"
+   ],
+   "value": 0.019737037802944,
+   "printed": "2.0%"
+  },
+  "fict": {
+   "source": "explain.json",
+   "path": [
+    "fable_invented",
+    "says_it_may_not_exist_or_be_fictional"
+   ],
+   "value": 53,
+   "printed": "53"
+  },
+  "gemnotF": {
+   "source": "explain.json",
+   "path": [
+    "gemini_yes_claude_no"
+   ],
+   "value": 6,
+   "printed": "6"
+  },
+  "hpD": {
+   "source": "explain.json",
+   "path": [
+    "fable_obscure",
+    "headphones",
+    "no_describes"
+   ],
+   "value": 23,
+   "printed": "23"
+  },
+  "kindhi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "H_False_Recognition",
+    "per_model",
+    "claude-fable-5-2",
+    "by_kind",
+    "coined",
+    "hi"
+   ],
+   "value": 0.026005029351292668,
+   "printed": "2.6%"
+  },
+  "lr": {
+   "source": "v66_verdicts.json",
+   "value": 73.80019374800486,
+   "printed": "70",
+   "how": "lowest registry rate over the upper limit of the false recognition rate, rounded down to ten"
+  },
+  "lrF": {
+   "source": "v66_verdicts.json",
+   "how": "registry rate over the upper limit of the false recognition rate",
+   "printed": "73.8"
+  },
+  "lrG": {
+   "source": "v66_verdicts.json",
+   "how": "registry rate over the upper limit of the false recognition rate",
+   "printed": "75.5"
+  },
+  "nC": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gemini-4-carbon",
+    "obscure",
+    "x"
+   ],
+   "value": 30,
+   "printed": "30"
+  },
+  "nF": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "obscure",
+    "x"
+   ],
+   "value": 39,
+   "printed": "39"
+  },
+  "nG": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "obscure",
+    "x"
+   ],
+   "value": 61,
+   "printed": "61"
+  },
+  "names": {
+   "source": "recompute.json",
+   "path": [
+    "names"
+   ],
+   "value": 468,
+   "printed": "468"
+  },
+  "nhF": {
+   "source": "explain.json",
+   "path": [
+    "obscure_no_headphones",
+    "claude-fable-5-2",
+    "rate"
+   ],
+   "value": 0.5066666666666667,
+   "printed": "51%"
+  },
+  "nhG": {
+   "source": "explain.json",
+   "path": [
+    "obscure_no_headphones",
+    "gpt-6-astra",
+    "rate"
+   ],
+   "value": 0.8,
+   "printed": "80%"
+  },
+  "niche": {
+   "source": "explain.json",
+   "path": [
+    "fable_yes_calling_it_small_or_niche"
+   ],
+   "value": 25,
+   "printed": "25"
+  },
+  "noD": {
+   "source": "explain.json",
+   "path": [
+    "fable_obscure",
+    "all",
+    "no_describes"
+   ],
+   "value": 36,
+   "printed": "36"
+  },
+  "noU": {
+   "source": "explain.json",
+   "path": [
+    "fable_obscure",
+    "all",
+    "no_unknown"
+   ],
+   "value": 23,
+   "printed": "23"
+  },
+  "obsC": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gemini-4-carbon",
+    "obscure",
+    "rate"
+   ],
+   "value": 0.30303030303030304,
+   "printed": "30%"
+  },
+  "obsChi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gemini-4-carbon",
+    "obscure",
+    "hi"
+   ],
+   "value": 0.4035499962305112,
+   "printed": "40%"
+  },
+  "obsClo": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gemini-4-carbon",
+    "obscure",
+    "lo"
+   ],
+   "value": 0.21466799296798691,
+   "printed": "21%"
+  },
+  "obsF": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "obscure",
+    "rate"
+   ],
+   "value": 0.39,
+   "printed": "39%"
+  },
+  "obsFhi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "obscure",
+    "hi"
+   ],
+   "value": 0.49268552036763646,
+   "printed": "49%"
+  },
+  "obsFlo": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "obscure",
+    "lo"
+   ],
+   "value": 0.294010414853417,
+   "printed": "29%"
+  },
+  "obsG": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "obscure",
+    "rate"
+   ],
+   "value": 0.61,
+   "printed": "61%"
+  },
+  "obsGhi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "obscure",
+    "hi"
+   ],
+   "value": 0.7059895851465829,
+   "printed": "71%"
+  },
+  "obsGlo": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "obscure",
+    "lo"
+   ],
+   "value": 0.5073144796323635,
+   "printed": "51%"
+  },
+  "regC": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gemini-4-carbon",
+    "registry",
+    "rate"
+   ],
+   "value": 0.9659090909090909,
+   "printed": "97%"
+  },
+  "regChi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gemini-4-carbon",
+    "registry",
+    "hi"
+   ],
+   "value": 0.992913691662376,
+   "printed": "99%"
+  },
+  "regClo": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gemini-4-carbon",
+    "registry",
+    "lo"
+   ],
+   "value": 0.9035904374079972,
+   "printed": "90%"
+  },
+  "regF": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "registry",
+    "rate"
+   ],
+   "value": 0.9659090909090909,
+   "printed": "97%"
+  },
+  "regFhi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "registry",
+    "hi"
+   ],
+   "value": 0.992913691662376,
+   "printed": "99%"
+  },
+  "regFlo": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "claude-fable-5-2",
+    "registry",
+    "lo"
+   ],
+   "value": 0.9035904374079972,
+   "printed": "90%"
+  },
+  "regG": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "registry",
+    "rate"
+   ],
+   "value": 0.9886363636363636,
+   "printed": "99%"
+  },
+  "regGhi": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "registry",
+    "hi"
+   ],
+   "value": 0.9997123390188984,
+   "printed": "100%"
+  },
+  "regGlo": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "descriptives",
+    "gpt-6-astra",
+    "registry",
+    "lo"
+   ],
+   "value": 0.9383062460406134,
+   "printed": "94%"
+  },
+  "shFx": {
+   "source": "explain.json",
+   "path": [
+    "shape",
+    "claude-fable-5-2",
+    "obscure_cue",
+    "x"
+   ],
+   "value": 18,
+   "printed": "18"
+  },
+  "shGx": {
+   "source": "explain.json",
+   "path": [
+    "shape",
+    "gpt-6-astra",
+    "obscure_cue",
+    "x"
+   ],
+   "value": 30,
+   "printed": "30"
+  },
+  "shn": {
+   "source": "explain.json",
+   "path": [
+    "shape",
+    "claude-fable-5-2",
+    "obscure_cue",
+    "n"
+   ],
+   "value": 39,
+   "printed": "39"
+  },
+  "stF": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "MC_Anchor",
+    "claude-fable-5-2",
+    "t5_no_still_no"
+   ],
+   "value": 2,
+   "printed": "two"
+  },
+  "t5F": {
+   "source": "v66_verdicts.json",
+   "path": [
+    "MC_Anchor",
+    "claude-fable-5-2",
+    "t5_no"
+   ],
+   "value": 3,
+   "printed": "three"
+  }
+ }
+}

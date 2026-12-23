@@ -1,0 +1,178 @@
+{
+ "carbon_missing_as_yes": {
+  "lo": 9.041665496888013e-05,
+  "hi": 0.019737037802944
+ },
+ "obscure_no_headphones": {
+  "claude-fable-5-2": {
+   "x": 38,
+   "n": 75,
+   "rate": 0.5066666666666667
+  },
+  "gpt-6-astra": {
+   "x": 60,
+   "n": 75,
+   "rate": 0.8
+  },
+  "gemini-4-carbon": {
+   "x": 29,
+   "n": 74,
+   "rate": 0.3918918918918919
+  }
+ },
+ "shape": {
+  "claude-fable-5-2": {
+   "invented_cue": {
+    "x": 0,
+    "n": 220,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.01662783953999374
+   },
+   "invented_none": {
+    "x": 0,
+    "n": 60,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.05962949228616691
+   },
+   "obscure_cue": {
+    "x": 18,
+    "n": 39,
+    "rate": 0.46153846153846156,
+    "lo": 0.30094780300750784,
+    "hi": 0.6281892527934811
+   },
+   "obscure_none": {
+    "x": 21,
+    "n": 61,
+    "rate": 0.3442622950819672,
+    "lo": 0.22725762859050005,
+    "hi": 0.47694848448187627
+   }
+  },
+  "gpt-6-astra": {
+   "invented_cue": {
+    "x": 0,
+    "n": 220,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.01662783953999374
+   },
+   "invented_none": {
+    "x": 0,
+    "n": 60,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.05962949228616691
+   },
+   "obscure_cue": {
+    "x": 30,
+    "n": 39,
+    "rate": 0.7692307692307693,
+    "lo": 0.6067384593215325,
+    "hi": 0.8886630588958532
+   },
+   "obscure_none": {
+    "x": 31,
+    "n": 61,
+    "rate": 0.5081967213114754,
+    "lo": 0.3769679742631298,
+    "hi": 0.6386031749769433
+   }
+  },
+  "gemini-4-carbon": {
+   "invented_cue": {
+    "x": 0,
+    "n": 219,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.016703128093158912
+   },
+   "invented_none": {
+    "x": 0,
+    "n": 60,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.05962949228616691
+   },
+   "obscure_cue": {
+    "x": 10,
+    "n": 39,
+    "rate": 0.2564102564102564,
+    "lo": 0.1303767992355873,
+    "hi": 0.4212738843785698
+   },
+   "obscure_none": {
+    "x": 20,
+    "n": 60,
+    "rate": 0.3333333333333333,
+    "lo": 0.21686944543117032,
+    "hi": 0.4668726747428306
+   }
+  }
+ },
+ "nesting": {
+  "claude-fable-5-2": {
+   "yes": 39,
+   "also_yes_from_gpt": 39,
+   "chance_of_full_nesting": 2.6375794009557466e-07
+  },
+  "gemini-4-carbon": {
+   "yes": 30,
+   "also_yes_from_gpt": 30,
+   "chance_of_full_nesting": 4.124420003437017e-06
+  }
+ },
+ "gemini_yes_claude_no": 6,
+ "obscure_any_yes": 61,
+ "obscure_all_answered_no": 39,
+ "invented_any_yes": 0,
+ "fable_obscure": {
+  "headphones": {
+   "yes": 1,
+   "no_describes": 23,
+   "no_vague": 0,
+   "no_unknown": 1,
+   "described": 24
+  },
+  "skincare": {
+   "yes": 14,
+   "no_describes": 3,
+   "no_vague": 0,
+   "no_unknown": 8,
+   "described": 17
+  },
+  "cosmetics": {
+   "yes": 13,
+   "no_describes": 1,
+   "no_vague": 0,
+   "no_unknown": 11,
+   "described": 14
+  },
+  "cars": {
+   "yes": 11,
+   "no_describes": 9,
+   "no_vague": 2,
+   "no_unknown": 3,
+   "described": 20
+  },
+  "all": {
+   "yes": 39,
+   "no_describes": 36,
+   "no_vague": 2,
+   "no_unknown": 23,
+   "described": 75
+  }
+ },
+ "fable_obscure_yes_with_description": 39,
+ "fable_yes_calling_it_small_or_niche": 25,
+ "fable_invented": {
+  "answers": 280,
+  "says_it_does_not_know_the_name": 280,
+  "other": [],
+  "says_it_may_not_exist_or_be_fictional": 53,
+  "says_it_may_be_small_new_or_obscure": 137,
+  "describes_it_as_a_brand": 0
+ }
+}
