@@ -1,0 +1,138 @@
+{
+ "worlds_per_row": 200,
+ "draws": 200,
+ "rows": [
+  {
+   "world": "Most unnamed brands are on the bench, models agree",
+   "share_on_the_bench": 0.85,
+   "rho": 0.718,
+   "usable_depth": 49.954,
+   "share_if_every_rank_counted": 0.85,
+   "H_Bench": {
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Order": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "About half are, models agree",
+   "share_on_the_bench": 0.544,
+   "rho": 0.7,
+   "usable_depth": 49.949,
+   "share_if_every_rank_counted": 0.545,
+   "H_Bench": {
+    "CONFIRMED": 0.11,
+    "UNDETERMINED": 0.89,
+    "FALSIFIED": 0.0
+   },
+   "H_Order": {
+    "CONFIRMED": 1.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Few are, models agree",
+   "share_on_the_bench": 0.308,
+   "rho": 0.658,
+   "usable_depth": 49.958,
+   "share_if_every_rank_counted": 0.308,
+   "H_Bench": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.03,
+    "FALSIFIED": 0.97
+   },
+   "H_Order": {
+    "CONFIRMED": 0.995,
+    "MARGINAL": 0.005,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "world": "Most are, models agree in part",
+   "share_on_the_bench": 0.801,
+   "rho": 0.357,
+   "usable_depth": 49.99,
+   "share_if_every_rank_counted": 0.801,
+   "H_Bench": {
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Order": {
+    "CONFIRMED": 0.015,
+    "MARGINAL": 0.74,
+    "FALSIFIED": 0.245
+   }
+  },
+  {
+   "world": "Most are, each model has its own order",
+   "share_on_the_bench": 0.711,
+   "rho": 0.084,
+   "usable_depth": 50.0,
+   "share_if_every_rank_counted": 0.711,
+   "H_Bench": {
+    "CONFIRMED": 0.98,
+    "UNDETERMINED": 0.02,
+    "FALSIFIED": 0.0
+   },
+   "H_Order": {
+    "CONFIRMED": 0.0,
+    "MARGINAL": 0.0,
+    "FALSIFIED": 1.0
+   }
+  },
+  {
+   "world": "Past rank 25 the lists are filler",
+   "share_on_the_bench": 0.437,
+   "rho": 0.684,
+   "usable_depth": 20.0,
+   "share_if_every_rank_counted": 0.551,
+   "H_Bench": {
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.855,
+    "FALSIFIED": 0.145
+   },
+   "H_Order": {
+    "CONFIRMED": 0.99,
+    "MARGINAL": 0.01,
+    "FALSIFIED": 0.0
+   }
+  }
+ ],
+ "size": [
+  {
+   "true_correlation": 0.0,
+   "brands": 64,
+   "CONFIRMED": 0.005,
+   "MARGINAL": 0.085,
+   "FALSIFIED": 0.91
+  },
+  {
+   "true_correlation": 0.2,
+   "brands": 64,
+   "CONFIRMED": 0.065,
+   "MARGINAL": 0.465,
+   "FALSIFIED": 0.47
+  },
+  {
+   "true_correlation": 0.4,
+   "brands": 64,
+   "CONFIRMED": 0.58,
+   "MARGINAL": 0.37,
+   "FALSIFIED": 0.05
+  },
+  {
+   "true_correlation": 0.6,
+   "brands": 64,
+   "CONFIRMED": 1.0,
+   "MARGINAL": 0.0,
+   "FALSIFIED": 0.0
+  }
+ ]
+}
