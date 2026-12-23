@@ -1,0 +1,344 @@
+{
+ "worlds_a_row": 300,
+ "weight_of_the_change_known_before": {
+  "past": 0.58
+ },
+ "rows": [
+  {
+   "world": "names with no regard to money",
+   "H_Sales": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.153,
+    "FALSIFIED": 0.847,
+    "confirmed_by_the_main_interval_alone": 0.0
+   },
+   "H_AdMoney": {
+    "mean": -0.0,
+    "CONFIRMED": 0.003,
+    "UNDETERMINED": 0.227,
+    "FALSIFIED": 0.77,
+    "confirmed_by_the_main_interval_alone": 0.02
+   },
+   "H_Growth": {
+    "mean": -0.0,
+    "CONFIRMED": 0.017,
+    "UNDETERMINED": 0.173,
+    "FALSIFIED": 0.81,
+    "confirmed_by_the_main_interval_alone": 0.017
+   }
+  },
+  {
+   "world": "follows company sales",
+   "H_Sales": {
+    "mean": 0.48,
+    "CONFIRMED": 0.393,
+    "UNDETERMINED": 0.607,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.393
+   },
+   "H_AdMoney": {
+    "mean": 0.01,
+    "CONFIRMED": 0.013,
+    "UNDETERMINED": 0.357,
+    "FALSIFIED": 0.63,
+    "confirmed_by_the_main_interval_alone": 0.033
+   },
+   "H_Growth": {
+    "mean": -0.0,
+    "CONFIRMED": 0.02,
+    "UNDETERMINED": 0.16,
+    "FALSIFIED": 0.82,
+    "confirmed_by_the_main_interval_alone": 0.02
+   }
+  },
+  {
+   "world": "follows sales at all shops, franchised ones too",
+   "H_Sales": {
+    "mean": 0.65,
+    "CONFIRMED": 0.993,
+    "UNDETERMINED": 0.007,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.993
+   },
+   "H_AdMoney": {
+    "mean": 0.11,
+    "CONFIRMED": 0.027,
+    "UNDETERMINED": 0.747,
+    "FALSIFIED": 0.227,
+    "confirmed_by_the_main_interval_alone": 0.15
+   },
+   "H_Growth": {
+    "mean": 0.01,
+    "CONFIRMED": 0.02,
+    "UNDETERMINED": 0.18,
+    "FALSIFIED": 0.8,
+    "confirmed_by_the_main_interval_alone": 0.02
+   }
+  },
+  {
+   "world": "follows sales, and likes online firms",
+   "H_Sales": {
+    "mean": 0.3,
+    "CONFIRMED": 0.003,
+    "UNDETERMINED": 0.983,
+    "FALSIFIED": 0.013,
+    "confirmed_by_the_main_interval_alone": 0.003
+   },
+   "H_AdMoney": {
+    "mean": 0.09,
+    "CONFIRMED": 0.003,
+    "UNDETERMINED": 0.63,
+    "FALSIFIED": 0.367,
+    "confirmed_by_the_main_interval_alone": 0.063
+   },
+   "H_Growth": {
+    "mean": -0.01,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.137,
+    "FALSIFIED": 0.853,
+    "confirmed_by_the_main_interval_alone": 0.01
+   }
+  },
+  {
+   "world": "follows past growth",
+   "H_Sales": {
+    "mean": 0.38,
+    "CONFIRMED": 0.077,
+    "UNDETERMINED": 0.923,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.077
+   },
+   "H_AdMoney": {
+    "mean": -0.07,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.127,
+    "FALSIFIED": 0.873,
+    "confirmed_by_the_main_interval_alone": 0.0
+   },
+   "H_Growth": {
+    "mean": 0.0,
+    "CONFIRMED": 0.02,
+    "UNDETERMINED": 0.18,
+    "FALSIFIED": 0.8,
+    "confirmed_by_the_main_interval_alone": 0.02
+   }
+  },
+  {
+   "world": "follows the growth of the first quarter of 2027",
+   "H_Sales": {
+    "mean": 0.38,
+    "CONFIRMED": 0.08,
+    "UNDETERMINED": 0.917,
+    "FALSIFIED": 0.003,
+    "confirmed_by_the_main_interval_alone": 0.08
+   },
+   "H_AdMoney": {
+    "mean": -0.03,
+    "CONFIRMED": 0.003,
+    "UNDETERMINED": 0.227,
+    "FALSIFIED": 0.77,
+    "confirmed_by_the_main_interval_alone": 0.007
+   },
+   "H_Growth": {
+    "mean": 0.0,
+    "CONFIRMED": 0.03,
+    "UNDETERMINED": 0.213,
+    "FALSIFIED": 0.757,
+    "confirmed_by_the_main_interval_alone": 0.03
+   }
+  },
+  {
+   "world": "knows of growth to come, for other reasons",
+   "H_Sales": {
+    "mean": 0.38,
+    "CONFIRMED": 0.067,
+    "UNDETERMINED": 0.933,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.067
+   },
+   "H_AdMoney": {
+    "mean": 0.02,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.373,
+    "FALSIFIED": 0.617,
+    "confirmed_by_the_main_interval_alone": 0.02
+   },
+   "H_Growth": {
+    "mean": 0.18,
+    "CONFIRMED": 0.317,
+    "UNDETERMINED": 0.463,
+    "FALSIFIED": 0.22,
+    "confirmed_by_the_main_interval_alone": 0.317
+   }
+  },
+  {
+   "world": "follows sales closely",
+   "H_Sales": {
+    "mean": 0.77,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 1.0
+   },
+   "H_AdMoney": {
+    "mean": 0.02,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.553,
+    "FALSIFIED": 0.437,
+    "confirmed_by_the_main_interval_alone": 0.03
+   },
+   "H_Growth": {
+    "mean": -0.0,
+    "CONFIRMED": 0.023,
+    "UNDETERMINED": 0.143,
+    "FALSIFIED": 0.833,
+    "confirmed_by_the_main_interval_alone": 0.023
+   }
+  },
+  {
+   "world": "follows sales, and advertising a little (0.2)",
+   "H_Sales": {
+    "mean": 0.5,
+    "CONFIRMED": 0.56,
+    "UNDETERMINED": 0.44,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.56
+   },
+   "H_AdMoney": {
+    "mean": 0.23,
+    "CONFIRMED": 0.19,
+    "UNDETERMINED": 0.753,
+    "FALSIFIED": 0.057,
+    "confirmed_by_the_main_interval_alone": 0.443
+   },
+   "H_Growth": {
+    "mean": 0.0,
+    "CONFIRMED": 0.013,
+    "UNDETERMINED": 0.15,
+    "FALSIFIED": 0.837,
+    "confirmed_by_the_main_interval_alone": 0.013
+   }
+  },
+  {
+   "world": "follows sales, and advertising (0.35)",
+   "H_Sales": {
+    "mean": 0.52,
+    "CONFIRMED": 0.657,
+    "UNDETERMINED": 0.343,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.657
+   },
+   "H_AdMoney": {
+    "mean": 0.37,
+    "CONFIRMED": 0.6,
+    "UNDETERMINED": 0.4,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.863
+   },
+   "H_Growth": {
+    "mean": 0.01,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.173,
+    "FALSIFIED": 0.817,
+    "confirmed_by_the_main_interval_alone": 0.01
+   }
+  },
+  {
+   "world": "follows sales, and advertising strongly (0.5)",
+   "H_Sales": {
+    "mean": 0.54,
+    "CONFIRMED": 0.76,
+    "UNDETERMINED": 0.24,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.76
+   },
+   "H_AdMoney": {
+    "mean": 0.54,
+    "CONFIRMED": 0.97,
+    "UNDETERMINED": 0.03,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 1.0
+   },
+   "H_Growth": {
+    "mean": -0.01,
+    "CONFIRMED": 0.01,
+    "UNDETERMINED": 0.123,
+    "FALSIFIED": 0.867,
+    "confirmed_by_the_main_interval_alone": 0.01
+   }
+  },
+  {
+   "world": "growth follows naming a little (0.2)",
+   "H_Sales": {
+    "mean": 0.38,
+    "CONFIRMED": 0.083,
+    "UNDETERMINED": 0.917,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.083
+   },
+   "H_AdMoney": {
+    "mean": 0.02,
+    "CONFIRMED": 0.013,
+    "UNDETERMINED": 0.367,
+    "FALSIFIED": 0.62,
+    "confirmed_by_the_main_interval_alone": 0.033
+   },
+   "H_Growth": {
+    "mean": 0.21,
+    "CONFIRMED": 0.46,
+    "UNDETERMINED": 0.417,
+    "FALSIFIED": 0.123,
+    "confirmed_by_the_main_interval_alone": 0.46
+   }
+  },
+  {
+   "world": "growth follows naming (0.35)",
+   "H_Sales": {
+    "mean": 0.38,
+    "CONFIRMED": 0.087,
+    "UNDETERMINED": 0.913,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.087
+   },
+   "H_AdMoney": {
+    "mean": 0.01,
+    "CONFIRMED": 0.003,
+    "UNDETERMINED": 0.343,
+    "FALSIFIED": 0.653,
+    "confirmed_by_the_main_interval_alone": 0.01
+   },
+   "H_Growth": {
+    "mean": 0.35,
+    "CONFIRMED": 0.883,
+    "UNDETERMINED": 0.113,
+    "FALSIFIED": 0.003,
+    "confirmed_by_the_main_interval_alone": 0.883
+   }
+  },
+  {
+   "world": "growth follows naming strongly (0.5)",
+   "H_Sales": {
+    "mean": 0.38,
+    "CONFIRMED": 0.087,
+    "UNDETERMINED": 0.913,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 0.087
+   },
+   "H_AdMoney": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.37,
+    "FALSIFIED": 0.63,
+    "confirmed_by_the_main_interval_alone": 0.013
+   },
+   "H_Growth": {
+    "mean": 0.51,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0,
+    "confirmed_by_the_main_interval_alone": 1.0
+   }
+  }
+ ]
+}

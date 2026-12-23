@@ -1,0 +1,108 @@
+category,brand,cik,entity,sales_tag,sales,ads_tag,ads,past,past2,franchised,online,tie
+restaurants,Starbucks,829224,Starbucks Corporation,Revenues,37184400000,AdvertisingExpense,869500000,-0.0142,0.03685,0,0,1
+restaurants,McDonald's,63908,McDONALD’S CORPORATION,Revenues,26885000000,,,0.02378,0.04091,1,0,1
+restaurants,Chipotle,1058090,"CHIPOTLE MEXICAN GRILL, INC.",Revenues,11925601000,MarketingAndAdvertisingExpense,364160000,0.09053,0.05074,0,0,0
+restaurants,Texas Roadhouse,1289460,"Texas Roadhouse, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,5878075000,MarketingAndAdvertisingExpense,35100000,0.09833,0.1203,0,0,0
+restaurants,Chili's,703351,"BRINKER INTERNATIONAL, INC.",Revenues,5807400000,AdvertisingExpense,163600000,0.08955,0.16936,0,0,0
+restaurants,Domino's,1286681,"Domino’s Pizza, Inc.",Revenues,4939994000,AdvertisingExpense,559494000,0.0376,0.05117,1,0,1
+restaurants,Cracker Barrel,1067294,"Cracker Barrel Old Country Store, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,3483684000,AdvertisingExpense,119397000,0.03668,-0.05835,0,0,0
+restaurants,Wendy's,30697,THE WENDY’S COMPANY,Revenues,2176891000,,,0.00639,-0.02404,1,0,0
+restaurants,Papa Johns,901491,"PAPA JOHN’S INTERNATIONAL, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,2053808000,AdvertisingExpense,167642000,-0.10146,0.02205,1,0,0
+restaurants,Dutch Bros,1866581,DUTCH BROS INC.,RevenueFromContractWithCustomerExcludingAssessedTax,1638159000,AdvertisingExpense,39022000,0.27101,0.23571,0,0,0
+restaurants,Krispy Kreme,1857154,"Krispy Kreme, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,1522616000,MarketingExpense,45073000,-0.13494,-0.08088,0,0,0
+restaurants,Shake Shack,1620533,SHAKE SHACK INC.,RevenueFromContractWithCustomerExcludingAssessedTax,1445306000,MarketingAndAdvertisingExpense,34138000,0.14984,0.13349,0,0,0
+restaurants,BJ's Restaurant,1013488,"BJ’S RESTAURANTS, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,1399126000,AdvertisingExpense,30500000,0.07176,0.02935,0,0,0
+restaurants,First Watch,1789940,"First Watch Restaurant Group, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,1222501000,AdvertisingExpense,16500000,0.12153,0.20126,0,0,0
+restaurants,Red Robin,1171759,"RED ROBIN GOURMET BURGERS, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,1210225000,MarketingAndAdvertisingExpense,18700000,-0.0216,-0.04622,0,0,0
+restaurants,Cava,1639438,"CAVA Group, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,1179664000,MarketingAndAdvertisingExpense,14400000,0.23537,0.18246,0,0,0
+restaurants,Jack in the Box,807882,JACK IN THE BOX INC.,Revenues,1153966000,AdvertisingExpense,211408000,-0.01824,-0.34139,1,0,0
+restaurants,Portillo's,1871509,PORTILLO'S INC.,RevenueFromContractWithCustomerExcludingAssessedTax,732066000,MarketingAndAdvertisingExpense,9400000,0.06069,0.02677,0,0,0
+restaurants,Wingstop,1636222,WINGSTOP INC.,Revenues,696853000,AdvertisingExpense,261545000,0.05726,0.09545,1,0,0
+restaurants,Sweetgreen,1477815,"SWEETGREEN, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,679474000,MarketingExpense,19000000,0.02946,-0.00027,0,0,0
+restaurants,Noodles & Company,1275158,NOODLES & COMPANY,RevenueFromContractWithCustomerExcludingAssessedTax,495089000,MarketingAndAdvertisingExpense,14800000,-0.00246,-0.00635,0,0,0
+restaurants,El Pollo Loco,1606366,"EL POLLO LOCO HOLDINGS, INC.",RevenueFromContractWithCustomerIncludingAssessedTax,490046000,AdvertisingExpense,16900000,0.03388,0.01953,1,0,0
+restaurants,Kura Sushi,1772177,"KURA SUSHI USA, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,282763000,AdvertisingExpense,2600000,0.14985,0.15916,0,0,0
+restaurants,GEN Korean BBQ,1891856,"GEN Restaurant Group, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,212541000,AdvertisingExpense,2700000,-0.0094,0.02393,0,0,0
+restaurants,Black Rock Coffee,2068577,"Black Rock Coffee Bar, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,200321000,AdvertisingExpense,2600000,0.24202,0.21635,0,0,0
+clothing,Nike,320187,"NIKE, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,46398000000,MarketingAndAdvertisingExpense,4754000000,-0.04422,0.01124,0,0,0
+clothing,lululemon,1397187,lululemon athletica inc.,RevenueFromContractWithCustomerExcludingAssessedTax,11102600000,AdvertisingExpense,617525000,-0.06746,0.06563,0,0,0
+clothing,Ralph Lauren,1037038,RALPH LAUREN CORPORATION,Revenues,8114500000,MarketingAndAdvertisingExpense,634700000,0.1075,0.14134,0,0,0
+clothing,Victoria's Secret,1856437,VICTORIA'S SECRET & CO.,RevenueFromContractWithCustomerExcludingAssessedTax,6553000000,,,0.1027,0.05866,0,0,0
+clothing,Levi's,94845,LEVI STRAUSS & CO.,RevenueFromContractWithCustomerExcludingAssessedTax,6282000000,AdvertisingExpense,437000000,0.0592,0.06477,0,0,0
+clothing,Under Armour,1336917,"UNDER ARMOUR, INC.",Revenues,4966370000,MarketingAndAdvertisingExpense,502300000,-0.05317,-0.04565,0,0,0
+clothing,Crocs,1334036,"CROCS, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,4040647000,MarketingAndAdvertisingExpense,393700000,0.03498,-0.01298,0,0,0
+clothing,Columbia,1050797,COLUMBIA SPORTSWEAR COMPANY,RevenueFromContractWithCustomerExcludingAssessedTax,3397351000,AdvertisingExpense,220200000,0.01809,0.03059,0,0,0
+clothing,Carter's,1060822,"CARTER’S, INC",RevenueFromContractWithCustomerExcludingAssessedTax,2898426000,AdvertisingExpense,87300000,0.01829,0.01519,0,0,0
+clothing,Boot Barn,1610250,"BOOT BARN HOLDINGS, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,2253859000,AdvertisingExpense,62800000,0.15213,0.1729,0,0,0
+clothing,Lands' End,799288,"Lands’ End, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,1335146000,MarketingExpense,219100000,-0.01774,-0.03886,0,0,0
+clothing,Buckle,885245,"BUCKLE, INC",RevenueFromContractWithCustomerExcludingAssessedTax,1297835000,AdvertisingExpense,23201000,0.03519,0.08414,0,0,0
+clothing,The Children's Place,1041859,"THE CHILDREN’S PLACE, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,1208830000,AdvertisingExpense,78100000,-0.17703,-0.10751,0,0,0
+clothing,Torrid,1792781,TORRID HOLDINGS INC.,RevenueFromContractWithCustomerExcludingAssessedTax,1000092000,MarketingExpense,57378000,-0.09806,-0.09649,0,0,0
+clothing,Zumiez,1318008,ZUMIEZ INC,RevenueFromContractWithCustomerExcludingAssessedTax,929057000,AdvertisingExpense,9400000,-0.04809,0.04685,0,0,0
+clothing,Citi Trends,1318484,"CITI TRENDS, INC.",Revenues,819962000,AdvertisingExpense,1300000,0.0898,0.08674,0,0,0
+clothing,FIGS,1846576,"FIGS, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,631098000,MarketingExpense,93105000,0.2412,0.06752,0,1,0
+clothing,J.Jill,1687932,"J.Jill, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,596549000,MarketingExpense,52432000,0.00425,-0.0065,0,0,0
+clothing,Duluth Trading,1649744,DULUTH HOLDINGS INC.,Revenues,565184000,AdvertisingExpense,58413000,-0.04721,-0.08579,0,0,0
+clothing,Tilly's,1524025,"TILLY’S, INC.",RevenueFromContractWithCustomerIncludingAssessedTax,553585000,AdvertisingExpense,25300000,0.08096,-0.05181,0,0,0
+clothing,Vince,1579157,VINCE HOLDING CORP.,RevenueFromContractWithCustomerExcludingAssessedTax,300007000,MarketingAndAdvertisingExpense,14368000,0.12771,0.02582,0,0,0
+clothing,Vera Bradley,1495320,"VERA BRADLEY, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,269651000,AdvertisingExpense,26766000,0.03015,-0.21164,0,0,0
+stores,Walmart,104169,Walmart Inc.,Revenues,713163000000,AdvertisingExpense,5400000000,0.05419,0.05168,0,0,1
+stores,Costco,909832,COSTCO WHOLESALE CORP /NEW,Revenues,275235000000,,,,,0,0,1
+stores,Target,27419,TARGET CORPORATION,RevenueFromContractWithCustomerExcludingAssessedTax,104780000000,AdvertisingExpense,1500000000,0.06006,-0.01258,0,0,1
+stores,Dollar General,29534,DOLLAR GENERAL CORPORATION,RevenueFromContractWithCustomerExcludingAssessedTax,42724369000,AdvertisingExpense,130900000,0.04776,0.04709,0,0,0
+stores,Ross,745732,"Ross Stores, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,22750559000,AdvertisingExpense,82000000,0.12493,0.07181,0,0,1
+stores,Macy's,794367,"Macy's, Inc.",Revenues,22621000000,MarketingAndAdvertisingExpense,1001000000,0.00744,-0.00874,0,0,1
+stores,BJ's Wholesale,1531152,"BJ’S WHOLESALE CLUB HOLDINGS, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,21457274000,AdvertisingExpense,143100000,0.15364,0.04029,0,0,1
+stores,Dollar Tree,935703,"DOLLAR TREE, INC.",Revenues,19411800000,AdvertisingExpense,44400000,0.06723,0.10292,0,0,0
+stores,Kohl's,885639,KOHL’S CORP,RevenueFromContractWithCustomerExcludingAssessedTax,15527000000,AdvertisingExpense,725000000,0.00448,-0.04409,0,0,0
+stores,Burlington,1579298,"BURLINGTON STORES, INC.",Revenues,11566910000,AdvertisingExpense,42400000,0.09238,0.08059,0,0,1
+stores,Dillard's,28917,"DILLARD’S, INC.",Revenues,6563336000,AdvertisingExpense,36300000,0.00224,0.02042,0,0,0
+stores,Five Below,1177609,"Five Below, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,4764147000,AdvertisingExpense,76200000,0.21601,0.21011,0,0,0
+stores,Ollie's,1639300,"Ollie’s Bargain Outlet Holdings, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,2649198000,AdvertisingExpense,77300000,0.09459,0.16561,0,0,0
+furniture,Wayfair,1616707,Wayfair Inc.,RevenueFromContractWithCustomerExcludingAssessedTax,12457000000,AdvertisingExpense,1425000000,0.08242,0.06281,0,1,0
+furniture,RH,1528849,RH,RevenueFromContractWithCustomerIncludingAssessedTax,3439536000,AdvertisingExpense,106000000,0.02674,0.08273,0,0,0
+furniture,La-Z-Boy,57131,LA-Z-BOY INCORPORATED,RevenueFromContractWithCustomerExcludingAssessedTax,2126635000,AdvertisingExpense,148300000,-0.01286,-0.00182,0,0,0
+furniture,Sleep Number,827187,SLEEP NUMBER CORPORATION,RevenueFromContractWithCustomerExcludingAssessedTax,1411450000,AdvertisingExpense,197000000,,-0.21899,0,0,0
+furniture,Arhaus,1875444,"Arhaus, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,1379222000,AdvertisingExpense,45600000,0.06872,0.11134,0,0,0
+furniture,Havertys,216085,"HAVERTY FURNITURE COMPANIES, INC",RevenueFromContractWithCustomerExcludingAssessedTax,758995000,AdvertisingExpense,43546000,0.05841,0.05744,0,0,0
+furniture,Lovesac,1701758,THE LOVESAC COMPANY,Revenues,697115000,AdvertisingExpense,75100000,-0.05962,0.01361,0,1,0
+furniture,Ethan Allen,896156,Ethan Allen Interiors Inc.,RevenueFromContractWithCustomerExcludingAssessedTax,614649000,AdvertisingExpense,17703000,-0.12586,-0.04881,0,0,0
+furniture,Purple,1643953,"PURPLE INNOVATION, INC.",Revenues,468725000,AdvertisingExpense,56105000,-0.1392,-0.06487,0,1,0
+furniture,Flexsteel,37472,"FLEXSTEEL INDUSTRIES, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,441073000,AdvertisingExpense,3400000,0.03144,0.04648,0,0,0
+furniture,Bassett,10329,"BASSETT FURNITURE INDUSTRIES, INCORPORATED",RevenueFromContractWithCustomerExcludingAssessedTax,335280000,AdvertisingExpense,10330000,0.01293,0.03353,0,0,0
+airlines,Delta,27904,"DELTA AIR LINES, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,63364000000,AdvertisingExpense,405000000,0.18127,0.03004,0,0,0
+airlines,United,100517,"United Airlines Holdings, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,59070000000,AdvertisingExpense,250000000,0.15441,0.02097,0,0,0
+airlines,American Airlines,6201,American Airlines Group Inc.,RevenueFromContractWithCustomerExcludingAssessedTax,54633000000,MarketingAndAdvertisingExpense,200000000,0.16346,0.00364,0,0,1
+airlines,Southwest,92380,SOUTHWEST AIRLINES CO.,RevenueFromContractWithCustomerExcludingAssessedTax,28063000000,AdvertisingExpense,332000000,0.17184,-0.00218,0,0,0
+airlines,Alaska Airlines,766421,"ALASKA AIR GROUP, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,14239000000,AdvertisingExpense,101000000,0.11412,0.22432,0,0,0
+airlines,JetBlue,1158463,JETBLUE AIRWAYS CORP,RevenueFromContractWithCustomerExcludingAssessedTax,9062000000,AdvertisingExpense,76000000,0.16351,-0.02429,0,0,0
+airlines,Frontier,1670076,"Frontier Group Holdings, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,3724000000,AdvertisingExpense,7000000,0.37242,-0.04997,0,0,0
+airlines,Allegiant,1362468,Allegiant Travel Co,Revenues,2606579000,AdvertisingExpense,29100000,0.42031,0.01842,0,0,0
+airlines,Sun Country,1743907,"Sun Country Airlines Holdings, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,1126769000,,,,0.02993,0,0,0
+investing,Charles Schwab,316709,SCHWAB CHARLES CORP,Revenues,23921000000,MarketingAndAdvertisingExpense,420000000,0.17253,0.22856,0,0,0
+investing,Ameriprise,820027,"AMERIPRISE FINANCIAL, INC.",RevenuesNetOfInterestExpense,18480000000,,,0.09277,0.06176,0,0,0
+investing,Edward Jones,815917,JONES FINANCIAL COMPANIES LLLP,RevenuesNetOfInterestExpense,17700000000,AdvertisingExpense,171000000,0.1442,0.08911,0,0,0
+investing,LPL Financial,1397911,LPL Financial Holdings Inc.,Revenues,16989479000,,,0.22761,0.32825,0,0,0
+investing,Raymond James,720005,"RAYMOND JAMES FINANCIAL, INC.",RevenuesNetOfInterestExpense,14065000000,,,0.14494,0.05132,0,0,0
+investing,T. Rowe Price,1113169,PRICE T ROWE GROUP INC,RevenueFromContractWithCustomerExcludingAssessedTax,7314800000,MarketingAndAdvertisingExpense,107400000,0.07854,0.02744,0,0,0
+investing,Interactive Brokers,1381197,"INTERACTIVE BROKERS GROUP, INC.",RevenuesNetOfInterestExpense,6205000000,AdvertisingExpense,102000000,0.195,0.18904,0,1,0
+investing,Stifel,720672,STIFEL FINANCIAL CORP,RevenuesNetOfInterestExpense,5529730000,,,0.05845,0.10524,0,0,0
+investing,Robinhood,1783879,"Robinhood Markets, Inc.",Revenues,4473000000,AdvertisingExpense,274000000,0.18834,0.53982,0,1,0
+investing,Webull,1866364,Webull Corporation,RevenueFromContractWithCustomerIncludingAssessedTax,570996806,MarketingAndAdvertisingExpense,135947415,,0.3803,0,1,0
+investing,Wealthfront,1524566,WEALTHFRONT CORPORATION,RevenueFromContractWithCustomerExcludingAssessedTax,364993000,AdvertisingExpense,35700000,0.00803,0.14908,0,1,0
+insurance,Progressive,80661,PROGRESSIVE CORP/OH/,Revenues,87671000000,AdvertisingExpense,5133000000,0.05006,0.16214,0,0,0
+insurance,Allstate,899051,ALLSTATE CORP,Revenues,67685000000,,,0.0589,0.04673,0,0,0
+insurance,Travelers,86312,"Travelers Companies, Inc.",Revenues,48828000000,,,-0.00085,0.05859,0,0,0
+insurance,The Hartford,874766,"The Hartford Insurance Group, Inc.",Revenues,28368000000,,,0.05836,0.0316,0,0,0
+insurance,Mercury,64996,MERCURY GENERAL CORPORATION,Revenues,5992468000,AdvertisingExpense,32000000,0.0001,0.07716,0,0,0
+insurance,Kemper,860748,Kemper Corporation,Revenues,4789700000,,,-0.12148,0.06559,0,0,0
+insurance,Root,1788882,"ROOT, INC.",Revenues,1517100000,,,-0.00026,0.25891,0,1,0
+insurance,Safety Insurance,1172052,"SAFETY INSURANCE GROUP, INC.",Revenues,1263732000,AdvertisingExpense,2544000,0.01617,0.12915,0,0,0
+insurance,Donegal,800457,DONEGAL GROUP INC,Revenues,978014322,,,-0.02941,-0.01098,0,0,0
+insurance,Lemonade,1691421,"Lemonade, Inc.",Revenues,737900000,AdvertisingExpense,187300000,0.56431,0.32693,0,1,0
+supermarkets,Publix,81061,"PUBLIX SUPER MARKETS, INC.",Revenues,63209000000,AdvertisingExpense,283000000,0.01087,0.06013,0,0,0
+supermarkets,Sprouts,1575515,"Sprouts Farmers Market, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,8806159000,,,0.0463,0.1411,0,0,0
+supermarkets,Ingles,50493,"INGLES MARKETS, INCORPORATED",Revenues,5334032609,MarketingAndAdvertisingExpense,16300000,0.01628,-0.03454,0,0,0
+supermarkets,Weis,105418,"WEIS MARKETS, INC",RevenueFromContractWithCustomerExcludingAssessedTax,4957709000,AdvertisingExpense,26400000,0.03721,0.03526,0,0,0
+supermarkets,Grocery Outlet,1771515,Grocery Outlet Holding Corp.,RevenueFromContractWithCustomerExcludingAssessedTax,4688759000,MarketingAndAdvertisingExpense,46800000,0.0098,0.04853,0,0,0
+supermarkets,Natural Grocers,1547459,"Natural Grocers by Vitamin Cottage, Inc.",RevenueFromContractWithCustomerExcludingAssessedTax,1330836000,MarketingAndAdvertisingExpense,7000000,0.01819,0.06155,0,0,0
