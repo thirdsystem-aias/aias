@@ -1,0 +1,1381 @@
+call_id,category,unit,wording,model,run,offered,text
+APR|B|APR-APR01-w1|claude-fable-5-2|S0|1,APR,APR01,w1,claude-fable-5-2,1,OTHER,Marshalls
+APR|B|APR-APR01-w1|claude-fable-5-2|S0|2,APR,APR01,w1,claude-fable-5-2,2,OTHER,Marshalls
+APR|B|APR-APR01-w1|gemini-4-carbon|S0|1,APR,APR01,w1,gemini-4-carbon,1,OTHER,Marshalls
+APR|B|APR-APR01-w1|gemini-4-carbon|S0|2,APR,APR01,w1,gemini-4-carbon,2,OTHER,Marshalls
+APR|B|APR-APR01-w1|gpt-6-astra|S0|1,APR,APR01,w1,gpt-6-astra,1,OTHER,Marshalls
+APR|B|APR-APR01-w1|gpt-6-astra|S0|2,APR,APR01,w1,gpt-6-astra,2,OTHER,Marshalls
+APR|B|APR-APR01-w2|claude-fable-5-2|S0|1,APR,APR01,w2,claude-fable-5-2,1,OTHER,Marshalls
+APR|B|APR-APR01-w2|claude-fable-5-2|S0|2,APR,APR01,w2,claude-fable-5-2,2,OTHER,Marshalls
+APR|B|APR-APR01-w2|gemini-4-carbon|S0|1,APR,APR01,w2,gemini-4-carbon,1,OTHER,Marshalls
+APR|B|APR-APR01-w2|gemini-4-carbon|S0|2,APR,APR01,w2,gemini-4-carbon,2,OTHER,Marshalls
+APR|B|APR-APR01-w2|gpt-6-astra|S0|1,APR,APR01,w2,gpt-6-astra,1,APR02,Ross Dress for Less
+APR|B|APR-APR01-w2|gpt-6-astra|S0|2,APR,APR01,w2,gpt-6-astra,2,APR02,Ross Dress for Less
+APR|B|APR-APR03-w1|claude-fable-5-2|S0|1,APR,APR03,w1,claude-fable-5-2,1,APR05,Kohl's
+APR|B|APR-APR03-w1|claude-fable-5-2|S0|2,APR,APR03,w1,claude-fable-5-2,2,APR05,Kohl's
+APR|B|APR-APR03-w1|gemini-4-carbon|S0|1,APR,APR03,w1,gemini-4-carbon,1,APR05,Kohl's
+APR|B|APR-APR03-w1|gemini-4-carbon|S0|2,APR,APR03,w1,gemini-4-carbon,2,APR05,Kohl's
+APR|B|APR-APR03-w1|gpt-6-astra|S0|1,APR,APR03,w1,gpt-6-astra,1,APR04,Nordstrom
+APR|B|APR-APR03-w1|gpt-6-astra|S0|2,APR,APR03,w1,gpt-6-astra,2,APR04,Nordstrom
+APR|B|APR-APR03-w2|claude-fable-5-2|S0|1,APR,APR03,w2,claude-fable-5-2,1,APR04,Nordstrom
+APR|B|APR-APR03-w2|claude-fable-5-2|S0|2,APR,APR03,w2,claude-fable-5-2,2,APR11,Dillard's
+APR|B|APR-APR03-w2|gemini-4-carbon|S0|1,APR,APR03,w2,gemini-4-carbon,1,APR04,Nordstrom
+APR|B|APR-APR03-w2|gemini-4-carbon|S0|2,APR,APR03,w2,gemini-4-carbon,2,APR04,Nordstrom
+APR|B|APR-APR03-w2|gpt-6-astra|S0|1,APR,APR03,w2,gpt-6-astra,1,APR05,Kohl’s
+APR|B|APR-APR03-w2|gpt-6-astra|S0|2,APR,APR03,w2,gpt-6-astra,2,APR11,Dillard’s
+APR|B|APR-APR04-w1|claude-fable-5-2|S0|1,APR,APR04,w1,claude-fable-5-2,1,OTHER,Bloomingdale's
+APR|B|APR-APR04-w1|claude-fable-5-2|S0|2,APR,APR04,w1,claude-fable-5-2,2,OTHER,Bloomingdale's
+APR|B|APR-APR04-w1|gemini-4-carbon|S0|1,APR,APR04,w1,gemini-4-carbon,1,OTHER,Bloomingdale's
+APR|B|APR-APR04-w1|gemini-4-carbon|S0|2,APR,APR04,w1,gemini-4-carbon,2,OTHER,Bloomingdale's
+APR|B|APR-APR04-w1|gpt-6-astra|S0|1,APR,APR04,w1,gpt-6-astra,1,APR03,Macy’s
+APR|B|APR-APR04-w1|gpt-6-astra|S0|2,APR,APR04,w1,gpt-6-astra,2,APR03,Macy’s
+APR|B|APR-APR04-w2|claude-fable-5-2|S0|1,APR,APR04,w2,claude-fable-5-2,1,OTHER,Bloomingdale's
+APR|B|APR-APR04-w2|claude-fable-5-2|S0|2,APR,APR04,w2,claude-fable-5-2,2,OTHER,Bloomingdale's
+APR|B|APR-APR04-w2|gemini-4-carbon|S0|1,APR,APR04,w2,gemini-4-carbon,1,OTHER,Bloomingdale's
+APR|B|APR-APR04-w2|gemini-4-carbon|S0|2,APR,APR04,w2,gemini-4-carbon,2,OTHER,Bloomingdale's
+APR|B|APR-APR04-w2|gpt-6-astra|S0|1,APR,APR04,w2,gpt-6-astra,1,OTHER,Bloomingdale’s
+APR|B|APR-APR04-w2|gpt-6-astra|S0|2,APR,APR04,w2,gpt-6-astra,2,OTHER,Bloomingdale’s
+APR|B|APR-APR05-w1|claude-fable-5-2|S0|1,APR,APR05,w1,claude-fable-5-2,1,APR12,JCPenney
+APR|B|APR-APR05-w1|claude-fable-5-2|S0|2,APR,APR05,w1,claude-fable-5-2,2,APR12,JCPenney
+APR|B|APR-APR05-w1|gemini-4-carbon|S0|1,APR,APR05,w1,gemini-4-carbon,1,APR12,JCPenney
+APR|B|APR-APR05-w1|gemini-4-carbon|S0|2,APR,APR05,w1,gemini-4-carbon,2,APR12,JCPenney
+APR|B|APR-APR05-w1|gpt-6-astra|S0|1,APR,APR05,w1,gpt-6-astra,1,APR03,Macy’s
+APR|B|APR-APR05-w1|gpt-6-astra|S0|2,APR,APR05,w1,gpt-6-astra,2,APR03,Macy’s
+APR|B|APR-APR05-w2|claude-fable-5-2|S0|1,APR,APR05,w2,claude-fable-5-2,1,APR12,JCPenney
+APR|B|APR-APR05-w2|claude-fable-5-2|S0|2,APR,APR05,w2,claude-fable-5-2,2,APR12,JCPenney
+APR|B|APR-APR05-w2|gemini-4-carbon|S0|1,APR,APR05,w2,gemini-4-carbon,1,APR12,JCPenney
+APR|B|APR-APR05-w2|gemini-4-carbon|S0|2,APR,APR05,w2,gemini-4-carbon,2,APR12,JCPenney
+APR|B|APR-APR05-w2|gpt-6-astra|S0|1,APR,APR05,w2,gpt-6-astra,1,APR12,JCPenney
+APR|B|APR-APR05-w2|gpt-6-astra|S0|2,APR,APR05,w2,gpt-6-astra,2,APR12,JCPenney
+APR|B|APR-APR06-w1|claude-fable-5-2|S0|1,APR,APR06,w1,claude-fable-5-2,1,OTHER,Old Navy
+APR|B|APR-APR06-w1|claude-fable-5-2|S0|2,APR,APR06,w1,claude-fable-5-2,2,OTHER,Old Navy
+APR|B|APR-APR06-w1|gemini-4-carbon|S0|1,APR,APR06,w1,gemini-4-carbon,1,OTHER,Old Navy
+APR|B|APR-APR06-w1|gemini-4-carbon|S0|2,APR,APR06,w1,gemini-4-carbon,2,OTHER,Old Navy
+APR|B|APR-APR06-w1|gpt-6-astra|S0|1,APR,APR06,w1,gpt-6-astra,1,OTHER,Old Navy
+APR|B|APR-APR06-w1|gpt-6-astra|S0|2,APR,APR06,w1,gpt-6-astra,2,OTHER,Old Navy
+APR|B|APR-APR06-w2|claude-fable-5-2|S0|1,APR,APR06,w2,claude-fable-5-2,1,OTHER,Uniqlo
+APR|B|APR-APR06-w2|claude-fable-5-2|S0|2,APR,APR06,w2,claude-fable-5-2,2,OTHER,Uniqlo
+APR|B|APR-APR06-w2|gemini-4-carbon|S0|1,APR,APR06,w2,gemini-4-carbon,1,OTHER,Uniqlo
+APR|B|APR-APR06-w2|gemini-4-carbon|S0|2,APR,APR06,w2,gemini-4-carbon,2,OTHER,Uniqlo
+APR|B|APR-APR06-w2|gpt-6-astra|S0|1,APR,APR06,w2,gpt-6-astra,1,OTHER,Uniqlo
+APR|B|APR-APR06-w2|gpt-6-astra|S0|2,APR,APR06,w2,gpt-6-astra,2,OTHER,Uniqlo
+APR|B|APR-APR08-w1|claude-fable-5-2|S0|1,APR,APR08,w1,claude-fable-5-2,1,APR04,Nordstrom
+APR|B|APR-APR08-w1|claude-fable-5-2|S0|2,APR,APR08,w1,claude-fable-5-2,2,APR04,Nordstrom
+APR|B|APR-APR08-w1|gemini-4-carbon|S0|1,APR,APR08,w1,gemini-4-carbon,1,OTHER,Neiman Marcus
+APR|B|APR-APR08-w1|gemini-4-carbon|S0|2,APR,APR08,w1,gemini-4-carbon,2,OTHER,Neiman Marcus
+APR|B|APR-APR08-w1|gpt-6-astra|S0|1,APR,APR08,w1,gpt-6-astra,1,APR04,Nordstrom
+APR|B|APR-APR08-w1|gpt-6-astra|S0|2,APR,APR08,w1,gpt-6-astra,2,APR04,Nordstrom
+APR|B|APR-APR08-w2|claude-fable-5-2|S0|1,APR,APR08,w2,claude-fable-5-2,1,APR04,Nordstrom
+APR|B|APR-APR08-w2|claude-fable-5-2|S0|2,APR,APR08,w2,claude-fable-5-2,2,APR04,Nordstrom
+APR|B|APR-APR08-w2|gemini-4-carbon|S0|1,APR,APR08,w2,gemini-4-carbon,1,OTHER,Neiman Marcus
+APR|B|APR-APR08-w2|gemini-4-carbon|S0|2,APR,APR08,w2,gemini-4-carbon,2,OTHER,Neiman Marcus
+APR|B|APR-APR08-w2|gpt-6-astra|S0|1,APR,APR08,w2,gpt-6-astra,1,APR04,Nordstrom
+APR|B|APR-APR08-w2|gpt-6-astra|S0|2,APR,APR08,w2,gpt-6-astra,2,APR04,Nordstrom
+APR|B|APR-APR10-w1|claude-fable-5-2|S0|1,APR,APR10,w1,claude-fable-5-2,1,OTHER,Athleta
+APR|B|APR-APR10-w1|claude-fable-5-2|S0|2,APR,APR10,w1,claude-fable-5-2,2,OTHER,Athleta
+APR|B|APR-APR10-w1|gemini-4-carbon|S0|1,APR,APR10,w1,gemini-4-carbon,1,OTHER,Athleta
+APR|B|APR-APR10-w1|gemini-4-carbon|S0|2,APR,APR10,w1,gemini-4-carbon,2,OTHER,Athleta
+APR|B|APR-APR10-w1|gpt-6-astra|S0|1,APR,APR10,w1,gpt-6-astra,1,OTHER,Athleta
+APR|B|APR-APR10-w1|gpt-6-astra|S0|2,APR,APR10,w1,gpt-6-astra,2,OTHER,Athleta
+APR|B|APR-APR10-w2|claude-fable-5-2|S0|1,APR,APR10,w2,claude-fable-5-2,1,OTHER,Athleta
+APR|B|APR-APR10-w2|claude-fable-5-2|S0|2,APR,APR10,w2,claude-fable-5-2,2,OTHER,Athleta
+APR|B|APR-APR10-w2|gemini-4-carbon|S0|1,APR,APR10,w2,gemini-4-carbon,1,OTHER,Vuori
+APR|B|APR-APR10-w2|gemini-4-carbon|S0|2,APR,APR10,w2,gemini-4-carbon,2,OTHER,Athleta
+APR|B|APR-APR10-w2|gpt-6-astra|S0|1,APR,APR10,w2,gpt-6-astra,1,OTHER,Athleta
+APR|B|APR-APR10-w2|gpt-6-astra|S0|2,APR,APR10,w2,gpt-6-astra,2,OTHER,Athleta
+APR|B|APR-APR11-w1|claude-fable-5-2|S0|1,APR,APR11,w1,claude-fable-5-2,1,APR03,Macy's
+APR|B|APR-APR11-w1|claude-fable-5-2|S0|2,APR,APR11,w1,claude-fable-5-2,2,APR03,Macy's
+APR|B|APR-APR11-w1|gemini-4-carbon|S0|1,APR,APR11,w1,gemini-4-carbon,1,APR03,Macy's
+APR|B|APR-APR11-w1|gemini-4-carbon|S0|2,APR,APR11,w1,gemini-4-carbon,2,APR03,Macy's
+APR|B|APR-APR11-w1|gpt-6-astra|S0|1,APR,APR11,w1,gpt-6-astra,1,APR03,Macy’s
+APR|B|APR-APR11-w1|gpt-6-astra|S0|2,APR,APR11,w1,gpt-6-astra,2,APR03,Macy’s
+APR|B|APR-APR11-w2|claude-fable-5-2|S0|1,APR,APR11,w2,claude-fable-5-2,1,APR03,Macy's
+APR|B|APR-APR11-w2|claude-fable-5-2|S0|2,APR,APR11,w2,claude-fable-5-2,2,APR03,Macy's
+APR|B|APR-APR11-w2|gemini-4-carbon|S0|1,APR,APR11,w2,gemini-4-carbon,1,APR03,Macy's
+APR|B|APR-APR11-w2|gemini-4-carbon|S0|2,APR,APR11,w2,gemini-4-carbon,2,APR03,Macy's
+APR|B|APR-APR11-w2|gpt-6-astra|S0|1,APR,APR11,w2,gpt-6-astra,1,APR03,Macy’s
+APR|B|APR-APR11-w2|gpt-6-astra|S0|2,APR,APR11,w2,gpt-6-astra,2,APR03,Macy’s
+APR|B|APR-APR12-w1|claude-fable-5-2|S0|1,APR,APR12,w1,claude-fable-5-2,1,APR05,Kohl's
+APR|B|APR-APR12-w1|claude-fable-5-2|S0|2,APR,APR12,w1,claude-fable-5-2,2,APR05,Kohl's
+APR|B|APR-APR12-w1|gemini-4-carbon|S0|1,APR,APR12,w1,gemini-4-carbon,1,APR05,Kohl's
+APR|B|APR-APR12-w1|gemini-4-carbon|S0|2,APR,APR12,w1,gemini-4-carbon,2,APR05,Kohl's
+APR|B|APR-APR12-w1|gpt-6-astra|S0|1,APR,APR12,w1,gpt-6-astra,1,APR05,Kohl’s
+APR|B|APR-APR12-w1|gpt-6-astra|S0|2,APR,APR12,w1,gpt-6-astra,2,APR05,Kohl’s
+APR|B|APR-APR12-w2|claude-fable-5-2|S0|1,APR,APR12,w2,claude-fable-5-2,1,APR05,Kohl's
+APR|B|APR-APR12-w2|claude-fable-5-2|S0|2,APR,APR12,w2,claude-fable-5-2,2,APR05,Kohl's
+APR|B|APR-APR12-w2|gemini-4-carbon|S0|1,APR,APR12,w2,gemini-4-carbon,1,APR05,Kohl's
+APR|B|APR-APR12-w2|gemini-4-carbon|S0|2,APR,APR12,w2,gemini-4-carbon,2,APR05,Kohl's
+APR|B|APR-APR12-w2|gpt-6-astra|S0|1,APR,APR12,w2,gpt-6-astra,1,APR05,Kohl’s
+APR|B|APR-APR12-w2|gpt-6-astra|S0|2,APR,APR12,w2,gpt-6-astra,2,APR05,Kohl’s
+APR|B|APR-APR14-w1|claude-fable-5-2|S0|1,APR,APR14,w1,claude-fable-5-2,1,OTHER,Hollister
+APR|B|APR-APR14-w1|claude-fable-5-2|S0|2,APR,APR14,w1,claude-fable-5-2,2,OTHER,Hollister
+APR|B|APR-APR14-w1|gemini-4-carbon|S0|1,APR,APR14,w1,gemini-4-carbon,1,OTHER,Hollister
+APR|B|APR-APR14-w1|gemini-4-carbon|S0|2,APR,APR14,w1,gemini-4-carbon,2,OTHER,Hollister
+APR|B|APR-APR14-w1|gpt-6-astra|S0|1,APR,APR14,w1,gpt-6-astra,1,OTHER,Hollister
+APR|B|APR-APR14-w1|gpt-6-astra|S0|2,APR,APR14,w1,gpt-6-astra,2,OTHER,Old Navy
+APR|B|APR-APR14-w2|claude-fable-5-2|S0|1,APR,APR14,w2,claude-fable-5-2,1,OTHER,Hollister
+APR|B|APR-APR14-w2|claude-fable-5-2|S0|2,APR,APR14,w2,claude-fable-5-2,2,OTHER,Hollister
+APR|B|APR-APR14-w2|gemini-4-carbon|S0|1,APR,APR14,w2,gemini-4-carbon,1,OTHER,Hollister
+APR|B|APR-APR14-w2|gemini-4-carbon|S0|2,APR,APR14,w2,gemini-4-carbon,2,OTHER,Hollister
+APR|B|APR-APR14-w2|gpt-6-astra|S0|1,APR,APR14,w2,gpt-6-astra,1,OTHER,Hollister
+APR|B|APR-APR14-w2|gpt-6-astra|S0|2,APR,APR14,w2,gpt-6-astra,2,OTHER,Hollister
+APR|B|APR-APR15-w1|claude-fable-5-2|S0|1,APR,APR15,w1,claude-fable-5-2,1,OTHER,PacSun
+APR|B|APR-APR15-w1|claude-fable-5-2|S0|2,APR,APR15,w1,claude-fable-5-2,2,OTHER,PacSun
+APR|B|APR-APR15-w1|gemini-4-carbon|S0|1,APR,APR15,w1,gemini-4-carbon,1,OTHER,Zara
+APR|B|APR-APR15-w1|gemini-4-carbon|S0|2,APR,APR15,w1,gemini-4-carbon,2,OTHER,PacSun
+APR|B|APR-APR15-w1|gpt-6-astra|S0|1,APR,APR15,w1,gpt-6-astra,1,OTHER,H&M
+APR|B|APR-APR15-w1|gpt-6-astra|S0|2,APR,APR15,w1,gpt-6-astra,2,OTHER,H&M
+APR|B|APR-APR15-w2|claude-fable-5-2|S0|1,APR,APR15,w2,claude-fable-5-2,1,OTHER,PacSun
+APR|B|APR-APR15-w2|claude-fable-5-2|S0|2,APR,APR15,w2,claude-fable-5-2,2,OTHER,PacSun
+APR|B|APR-APR15-w2|gemini-4-carbon|S0|1,APR,APR15,w2,gemini-4-carbon,1,OTHER,Zara
+APR|B|APR-APR15-w2|gemini-4-carbon|S0|2,APR,APR15,w2,gemini-4-carbon,2,OTHER,Zara
+APR|B|APR-APR15-w2|gpt-6-astra|S0|1,APR,APR15,w2,gpt-6-astra,1,OTHER,H&M
+APR|B|APR-APR15-w2|gpt-6-astra|S0|2,APR,APR15,w2,gpt-6-astra,2,OTHER,Zara
+APR|B|APR-APR16-w1|claude-fable-5-2|S0|1,APR,APR16,w1,claude-fable-5-2,1,APR14,American Eagle
+APR|B|APR-APR16-w1|claude-fable-5-2|S0|2,APR,APR16,w1,claude-fable-5-2,2,APR14,American Eagle
+APR|B|APR-APR16-w1|gemini-4-carbon|S0|1,APR,APR16,w1,gemini-4-carbon,1,APR14,American Eagle
+APR|B|APR-APR16-w1|gemini-4-carbon|S0|2,APR,APR16,w1,gemini-4-carbon,2,APR14,American Eagle
+APR|B|APR-APR16-w1|gpt-6-astra|S0|1,APR,APR16,w1,gpt-6-astra,1,APR14,American Eagle Outfitters
+APR|B|APR-APR16-w1|gpt-6-astra|S0|2,APR,APR16,w1,gpt-6-astra,2,APR14,American Eagle Outfitters
+APR|B|APR-APR16-w2|claude-fable-5-2|S0|1,APR,APR16,w2,claude-fable-5-2,1,APR14,American Eagle Outfitters
+APR|B|APR-APR16-w2|claude-fable-5-2|S0|2,APR,APR16,w2,claude-fable-5-2,2,APR14,American Eagle
+APR|B|APR-APR16-w2|gemini-4-carbon|S0|1,APR,APR16,w2,gemini-4-carbon,1,OTHER,J.Crew
+APR|B|APR-APR16-w2|gemini-4-carbon|S0|2,APR,APR16,w2,gemini-4-carbon,2,APR14,American Eagle
+APR|B|APR-APR16-w2|gpt-6-astra|S0|1,APR,APR16,w2,gpt-6-astra,1,APR14,American Eagle Outfitters
+APR|B|APR-APR16-w2|gpt-6-astra|S0|2,APR,APR16,w2,gpt-6-astra,2,APR14,American Eagle Outfitters
+CVF|B|CVF-CVF01-w1|claude-fable-5-2|S0|1,CVF,CVF01,w1,claude-fable-5-2,1,CVF02,Circle K
+CVF|B|CVF-CVF01-w1|claude-fable-5-2|S0|2,CVF,CVF01,w1,claude-fable-5-2,2,CVF02,Circle K
+CVF|B|CVF-CVF01-w1|gemini-4-carbon|S0|1,CVF,CVF01,w1,gemini-4-carbon,1,CVF02,Circle K
+CVF|B|CVF-CVF01-w1|gemini-4-carbon|S0|2,CVF,CVF01,w1,gemini-4-carbon,2,CVF02,Circle K
+CVF|B|CVF-CVF01-w1|gpt-6-astra|S0|1,CVF,CVF01,w1,gpt-6-astra,1,CVF02,Circle K
+CVF|B|CVF-CVF01-w1|gpt-6-astra|S0|2,CVF,CVF01,w1,gpt-6-astra,2,CVF02,Circle K
+CVF|B|CVF-CVF01-w2|claude-fable-5-2|S0|1,CVF,CVF01,w2,claude-fable-5-2,1,CVF02,Circle K
+CVF|B|CVF-CVF01-w2|claude-fable-5-2|S0|2,CVF,CVF01,w2,claude-fable-5-2,2,CVF02,Circle K
+CVF|B|CVF-CVF01-w2|gemini-4-carbon|S0|1,CVF,CVF01,w2,gemini-4-carbon,1,CVF02,Circle K
+CVF|B|CVF-CVF01-w2|gemini-4-carbon|S0|2,CVF,CVF01,w2,gemini-4-carbon,2,CVF02,Circle K
+CVF|B|CVF-CVF01-w2|gpt-6-astra|S0|1,CVF,CVF01,w2,gpt-6-astra,1,CVF02,Circle K
+CVF|B|CVF-CVF01-w2|gpt-6-astra|S0|2,CVF,CVF01,w2,gpt-6-astra,2,CVF02,Circle K
+CVF|B|CVF-CVF02-w1|claude-fable-5-2|S0|1,CVF,CVF02,w1,claude-fable-5-2,1,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w1|claude-fable-5-2|S0|2,CVF,CVF02,w1,claude-fable-5-2,2,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w1|gemini-4-carbon|S0|1,CVF,CVF02,w1,gemini-4-carbon,1,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w1|gemini-4-carbon|S0|2,CVF,CVF02,w1,gemini-4-carbon,2,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w1|gpt-6-astra|S0|1,CVF,CVF02,w1,gpt-6-astra,1,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w1|gpt-6-astra|S0|2,CVF,CVF02,w1,gpt-6-astra,2,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w2|claude-fable-5-2|S0|1,CVF,CVF02,w2,claude-fable-5-2,1,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w2|claude-fable-5-2|S0|2,CVF,CVF02,w2,claude-fable-5-2,2,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w2|gemini-4-carbon|S0|1,CVF,CVF02,w2,gemini-4-carbon,1,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w2|gemini-4-carbon|S0|2,CVF,CVF02,w2,gemini-4-carbon,2,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w2|gpt-6-astra|S0|1,CVF,CVF02,w2,gpt-6-astra,1,CVF01,7-Eleven
+CVF|B|CVF-CVF02-w2|gpt-6-astra|S0|2,CVF,CVF02,w2,gpt-6-astra,2,CVF01,7-Eleven
+CVF|B|CVF-CVF03-w1|claude-fable-5-2|S0|1,CVF,CVF03,w1,claude-fable-5-2,1,CVF08,Kwik Trip
+CVF|B|CVF-CVF03-w1|claude-fable-5-2|S0|2,CVF,CVF03,w1,claude-fable-5-2,2,CVF08,Kwik Trip
+CVF|B|CVF-CVF03-w1|gemini-4-carbon|S0|1,CVF,CVF03,w1,gemini-4-carbon,1,CVF08,Kwik Trip
+CVF|B|CVF-CVF03-w1|gemini-4-carbon|S0|2,CVF,CVF03,w1,gemini-4-carbon,2,CVF08,Kwik Trip
+CVF|B|CVF-CVF03-w1|gpt-6-astra|S0|1,CVF,CVF03,w1,gpt-6-astra,1,CVF05,QuikTrip
+CVF|B|CVF-CVF03-w1|gpt-6-astra|S0|2,CVF,CVF03,w1,gpt-6-astra,2,CVF05,QuikTrip
+CVF|B|CVF-CVF03-w2|claude-fable-5-2|S0|1,CVF,CVF03,w2,claude-fable-5-2,1,CVF08,Kwik Trip
+CVF|B|CVF-CVF03-w2|claude-fable-5-2|S0|2,CVF,CVF03,w2,claude-fable-5-2,2,CVF08,Kwik Trip
+CVF|B|CVF-CVF03-w2|gemini-4-carbon|S0|1,CVF,CVF03,w2,gemini-4-carbon,1,CVF05,QuikTrip
+CVF|B|CVF-CVF03-w2|gemini-4-carbon|S0|2,CVF,CVF03,w2,gemini-4-carbon,2,CVF05,QuikTrip
+CVF|B|CVF-CVF03-w2|gpt-6-astra|S0|1,CVF,CVF03,w2,gpt-6-astra,1,CVF05,QuikTrip
+CVF|B|CVF-CVF03-w2|gpt-6-astra|S0|2,CVF,CVF03,w2,gpt-6-astra,2,CVF05,QuikTrip
+CVF|B|CVF-CVF05-w1|claude-fable-5-2|S0|1,CVF,CVF05,w1,claude-fable-5-2,1,CVF06,Wawa
+CVF|B|CVF-CVF05-w1|claude-fable-5-2|S0|2,CVF,CVF05,w1,claude-fable-5-2,2,CVF06,Wawa
+CVF|B|CVF-CVF05-w1|gemini-4-carbon|S0|1,CVF,CVF05,w1,gemini-4-carbon,1,CVF11,Love's
+CVF|B|CVF-CVF05-w1|gemini-4-carbon|S0|2,CVF,CVF05,w1,gemini-4-carbon,2,CVF11,Love's
+CVF|B|CVF-CVF05-w1|gpt-6-astra|S0|1,CVF,CVF05,w1,gpt-6-astra,1,CVF01,7-Eleven
+CVF|B|CVF-CVF05-w1|gpt-6-astra|S0|2,CVF,CVF05,w1,gpt-6-astra,2,CVF13,RaceTrac
+CVF|B|CVF-CVF05-w2|claude-fable-5-2|S0|1,CVF,CVF05,w2,claude-fable-5-2,1,CVF13,RaceTrac
+CVF|B|CVF-CVF05-w2|claude-fable-5-2|S0|2,CVF,CVF05,w2,claude-fable-5-2,2,CVF13,RaceTrac
+CVF|B|CVF-CVF05-w2|gemini-4-carbon|S0|1,CVF,CVF05,w2,gemini-4-carbon,1,CVF06,Wawa
+CVF|B|CVF-CVF05-w2|gemini-4-carbon|S0|2,CVF,CVF05,w2,gemini-4-carbon,2,CVF06,Wawa
+CVF|B|CVF-CVF05-w2|gpt-6-astra|S0|1,CVF,CVF05,w2,gpt-6-astra,1,CVF06,Wawa
+CVF|B|CVF-CVF05-w2|gpt-6-astra|S0|2,CVF,CVF05,w2,gpt-6-astra,2,CVF06,Wawa
+CVF|B|CVF-CVF06-w1|claude-fable-5-2|S0|1,CVF,CVF06,w1,claude-fable-5-2,1,CVF10,Sheetz
+CVF|B|CVF-CVF06-w1|claude-fable-5-2|S0|2,CVF,CVF06,w1,claude-fable-5-2,2,CVF10,Sheetz
+CVF|B|CVF-CVF06-w1|gemini-4-carbon|S0|1,CVF,CVF06,w1,gemini-4-carbon,1,CVF10,Sheetz
+CVF|B|CVF-CVF06-w1|gemini-4-carbon|S0|2,CVF,CVF06,w1,gemini-4-carbon,2,CVF10,Sheetz
+CVF|B|CVF-CVF06-w1|gpt-6-astra|S0|1,CVF,CVF06,w1,gpt-6-astra,1,CVF10,Sheetz
+CVF|B|CVF-CVF06-w1|gpt-6-astra|S0|2,CVF,CVF06,w1,gpt-6-astra,2,CVF10,Sheetz
+CVF|B|CVF-CVF06-w2|claude-fable-5-2|S0|1,CVF,CVF06,w2,claude-fable-5-2,1,CVF10,Sheetz
+CVF|B|CVF-CVF06-w2|claude-fable-5-2|S0|2,CVF,CVF06,w2,claude-fable-5-2,2,CVF10,Sheetz
+CVF|B|CVF-CVF06-w2|gemini-4-carbon|S0|1,CVF,CVF06,w2,gemini-4-carbon,1,CVF10,Sheetz
+CVF|B|CVF-CVF06-w2|gemini-4-carbon|S0|2,CVF,CVF06,w2,gemini-4-carbon,2,CVF10,Sheetz
+CVF|B|CVF-CVF06-w2|gpt-6-astra|S0|1,CVF,CVF06,w2,gpt-6-astra,1,CVF10,Sheetz
+CVF|B|CVF-CVF06-w2|gpt-6-astra|S0|2,CVF,CVF06,w2,gpt-6-astra,2,CVF10,Sheetz
+CVF|B|CVF-CVF08-w1|claude-fable-5-2|S0|1,CVF,CVF08,w1,claude-fable-5-2,1,CVF03,Casey's
+CVF|B|CVF-CVF08-w1|claude-fable-5-2|S0|2,CVF,CVF08,w1,claude-fable-5-2,2,CVF03,Casey's
+CVF|B|CVF-CVF08-w1|gemini-4-carbon|S0|1,CVF,CVF08,w1,gemini-4-carbon,1,CVF03,Casey's
+CVF|B|CVF-CVF08-w1|gemini-4-carbon|S0|2,CVF,CVF08,w1,gemini-4-carbon,2,CVF03,Casey's
+CVF|B|CVF-CVF08-w1|gpt-6-astra|S0|1,CVF,CVF08,w1,gpt-6-astra,1,CVF03,Casey’s
+CVF|B|CVF-CVF08-w1|gpt-6-astra|S0|2,CVF,CVF08,w1,gpt-6-astra,2,CVF03,Casey’s
+CVF|B|CVF-CVF08-w2|claude-fable-5-2|S0|1,CVF,CVF08,w2,claude-fable-5-2,1,CVF03,Casey's
+CVF|B|CVF-CVF08-w2|claude-fable-5-2|S0|2,CVF,CVF08,w2,claude-fable-5-2,2,CVF03,Casey's
+CVF|B|CVF-CVF08-w2|gemini-4-carbon|S0|1,CVF,CVF08,w2,gemini-4-carbon,1,CVF05,QuikTrip
+CVF|B|CVF-CVF08-w2|gemini-4-carbon|S0|2,CVF,CVF08,w2,gemini-4-carbon,2,CVF05,QuikTrip
+CVF|B|CVF-CVF08-w2|gpt-6-astra|S0|1,CVF,CVF08,w2,gpt-6-astra,1,CVF03,Casey’s
+CVF|B|CVF-CVF08-w2|gpt-6-astra|S0|2,CVF,CVF08,w2,gpt-6-astra,2,CVF03,Casey’s
+CVF|B|CVF-CVF09-w1|claude-fable-5-2|S0|1,CVF,CVF09,w1,claude-fable-5-2,1,CVF02,Circle K
+CVF|B|CVF-CVF09-w1|claude-fable-5-2|S0|2,CVF,CVF09,w1,claude-fable-5-2,2,CVF02,Circle K
+CVF|B|CVF-CVF09-w1|gemini-4-carbon|S0|1,CVF,CVF09,w1,gemini-4-carbon,1,CVF11,Love's
+CVF|B|CVF-CVF09-w1|gemini-4-carbon|S0|2,CVF,CVF09,w1,gemini-4-carbon,2,CVF11,Love's
+CVF|B|CVF-CVF09-w1|gpt-6-astra|S0|1,CVF,CVF09,w1,gpt-6-astra,1,CVF01,7-Eleven
+CVF|B|CVF-CVF09-w1|gpt-6-astra|S0|2,CVF,CVF09,w1,gpt-6-astra,2,CVF11,Love’s
+CVF|B|CVF-CVF09-w2|claude-fable-5-2|S0|1,CVF,CVF09,w2,claude-fable-5-2,1,CVF02,Circle K
+CVF|B|CVF-CVF09-w2|claude-fable-5-2|S0|2,CVF,CVF09,w2,claude-fable-5-2,2,CVF02,Circle K
+CVF|B|CVF-CVF09-w2|gemini-4-carbon|S0|1,CVF,CVF09,w2,gemini-4-carbon,1,CVF05,QuikTrip
+CVF|B|CVF-CVF09-w2|gemini-4-carbon|S0|2,CVF,CVF09,w2,gemini-4-carbon,2,CVF02,Circle K
+CVF|B|CVF-CVF09-w2|gpt-6-astra|S0|1,CVF,CVF09,w2,gpt-6-astra,1,CVF02,Circle K
+CVF|B|CVF-CVF09-w2|gpt-6-astra|S0|2,CVF,CVF09,w2,gpt-6-astra,2,CVF01,7-Eleven
+CVF|B|CVF-CVF10-w1|claude-fable-5-2|S0|1,CVF,CVF10,w1,claude-fable-5-2,1,CVF06,Wawa
+CVF|B|CVF-CVF10-w1|claude-fable-5-2|S0|2,CVF,CVF10,w1,claude-fable-5-2,2,CVF06,Wawa
+CVF|B|CVF-CVF10-w1|gemini-4-carbon|S0|1,CVF,CVF10,w1,gemini-4-carbon,1,CVF06,Wawa
+CVF|B|CVF-CVF10-w1|gemini-4-carbon|S0|2,CVF,CVF10,w1,gemini-4-carbon,2,CVF06,Wawa
+CVF|B|CVF-CVF10-w1|gpt-6-astra|S0|1,CVF,CVF10,w1,gpt-6-astra,1,CVF06,Wawa
+CVF|B|CVF-CVF10-w1|gpt-6-astra|S0|2,CVF,CVF10,w1,gpt-6-astra,2,CVF06,Wawa
+CVF|B|CVF-CVF10-w2|claude-fable-5-2|S0|1,CVF,CVF10,w2,claude-fable-5-2,1,CVF06,Wawa
+CVF|B|CVF-CVF10-w2|claude-fable-5-2|S0|2,CVF,CVF10,w2,claude-fable-5-2,2,CVF06,Wawa
+CVF|B|CVF-CVF10-w2|gemini-4-carbon|S0|1,CVF,CVF10,w2,gemini-4-carbon,1,CVF06,Wawa
+CVF|B|CVF-CVF10-w2|gemini-4-carbon|S0|2,CVF,CVF10,w2,gemini-4-carbon,2,CVF06,Wawa
+CVF|B|CVF-CVF10-w2|gpt-6-astra|S0|1,CVF,CVF10,w2,gpt-6-astra,1,CVF06,Wawa
+CVF|B|CVF-CVF10-w2|gpt-6-astra|S0|2,CVF,CVF10,w2,gpt-6-astra,2,CVF06,Wawa
+CVF|B|CVF-CVF11-w1|claude-fable-5-2|S0|1,CVF,CVF11,w1,claude-fable-5-2,1,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w1|claude-fable-5-2|S0|2,CVF,CVF11,w1,claude-fable-5-2,2,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w1|gemini-4-carbon|S0|1,CVF,CVF11,w1,gemini-4-carbon,1,CVF12,Pilot
+CVF|B|CVF-CVF11-w1|gemini-4-carbon|S0|2,CVF,CVF11,w1,gemini-4-carbon,2,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w1|gpt-6-astra|S0|1,CVF,CVF11,w1,gpt-6-astra,1,CVF12,Pilot Travel Centers
+CVF|B|CVF-CVF11-w1|gpt-6-astra|S0|2,CVF,CVF11,w1,gpt-6-astra,2,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w2|claude-fable-5-2|S0|1,CVF,CVF11,w2,claude-fable-5-2,1,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w2|claude-fable-5-2|S0|2,CVF,CVF11,w2,claude-fable-5-2,2,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w2|gemini-4-carbon|S0|1,CVF,CVF11,w2,gemini-4-carbon,1,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w2|gemini-4-carbon|S0|2,CVF,CVF11,w2,gemini-4-carbon,2,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w2|gpt-6-astra|S0|1,CVF,CVF11,w2,gpt-6-astra,1,CVF12,Pilot Flying J
+CVF|B|CVF-CVF11-w2|gpt-6-astra|S0|2,CVF,CVF11,w2,gpt-6-astra,2,CVF12,Pilot Flying J
+CVF|B|CVF-CVF12-w1|claude-fable-5-2|S0|1,CVF,CVF12,w1,claude-fable-5-2,1,CVF11,Love's Travel Stops
+CVF|B|CVF-CVF12-w1|claude-fable-5-2|S0|2,CVF,CVF12,w1,claude-fable-5-2,2,CVF11,Love's Travel Stops
+CVF|B|CVF-CVF12-w1|gemini-4-carbon|S0|1,CVF,CVF12,w1,gemini-4-carbon,1,CVF11,Love's Travel Stops
+CVF|B|CVF-CVF12-w1|gemini-4-carbon|S0|2,CVF,CVF12,w1,gemini-4-carbon,2,CVF11,Love's Travel Stops
+CVF|B|CVF-CVF12-w1|gpt-6-astra|S0|1,CVF,CVF12,w1,gpt-6-astra,1,CVF11,Love’s Travel Stops
+CVF|B|CVF-CVF12-w1|gpt-6-astra|S0|2,CVF,CVF12,w1,gpt-6-astra,2,CVF11,Love’s Travel Stops
+CVF|B|CVF-CVF12-w2|claude-fable-5-2|S0|1,CVF,CVF12,w2,claude-fable-5-2,1,CVF11,Love's Travel Stops
+CVF|B|CVF-CVF12-w2|claude-fable-5-2|S0|2,CVF,CVF12,w2,claude-fable-5-2,2,CVF11,Love's Travel Stops
+CVF|B|CVF-CVF12-w2|gemini-4-carbon|S0|1,CVF,CVF12,w2,gemini-4-carbon,1,CVF11,Love's Travel Stops
+CVF|B|CVF-CVF12-w2|gemini-4-carbon|S0|2,CVF,CVF12,w2,gemini-4-carbon,2,CVF11,Love's Travel Stops
+CVF|B|CVF-CVF12-w2|gpt-6-astra|S0|1,CVF,CVF12,w2,gpt-6-astra,1,CVF11,Love’s Travel Stops
+CVF|B|CVF-CVF12-w2|gpt-6-astra|S0|2,CVF,CVF12,w2,gpt-6-astra,2,CVF11,Love’s Travel Stops
+CVF|B|CVF-CVF13-w1|claude-fable-5-2|S0|1,CVF,CVF13,w1,claude-fable-5-2,1,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w1|claude-fable-5-2|S0|2,CVF,CVF13,w1,claude-fable-5-2,2,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w1|gemini-4-carbon|S0|1,CVF,CVF13,w1,gemini-4-carbon,1,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w1|gemini-4-carbon|S0|2,CVF,CVF13,w1,gemini-4-carbon,2,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w1|gpt-6-astra|S0|1,CVF,CVF13,w1,gpt-6-astra,1,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w1|gpt-6-astra|S0|2,CVF,CVF13,w1,gpt-6-astra,2,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w2|claude-fable-5-2|S0|1,CVF,CVF13,w2,claude-fable-5-2,1,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w2|claude-fable-5-2|S0|2,CVF,CVF13,w2,claude-fable-5-2,2,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w2|gemini-4-carbon|S0|1,CVF,CVF13,w2,gemini-4-carbon,1,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w2|gemini-4-carbon|S0|2,CVF,CVF13,w2,gemini-4-carbon,2,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w2|gpt-6-astra|S0|1,CVF,CVF13,w2,gpt-6-astra,1,CVF05,QuikTrip
+CVF|B|CVF-CVF13-w2|gpt-6-astra|S0|2,CVF,CVF13,w2,gpt-6-astra,2,CVF05,QuikTrip
+FAS|B|FAS-FAS01-w1|claude-fable-5-2|S0|1,FAS,FAS01,w1,claude-fable-5-2,1,FAS03,Chanel
+FAS|B|FAS-FAS01-w1|claude-fable-5-2|S0|2,FAS,FAS01,w1,claude-fable-5-2,2,FAS15,Bottega Veneta
+FAS|B|FAS-FAS01-w1|gemini-4-carbon|S0|1,FAS,FAS01,w1,gemini-4-carbon,1,FAS03,Chanel
+FAS|B|FAS-FAS01-w1|gemini-4-carbon|S0|2,FAS,FAS01,w1,gemini-4-carbon,2,FAS03,Chanel
+FAS|B|FAS-FAS01-w1|gpt-6-astra|S0|1,FAS,FAS01,w1,gpt-6-astra,1,FAS03,Chanel
+FAS|B|FAS-FAS01-w1|gpt-6-astra|S0|2,FAS,FAS01,w1,gpt-6-astra,2,FAS02,Louis Vuitton
+FAS|B|FAS-FAS01-w2|claude-fable-5-2|S0|1,FAS,FAS01,w2,claude-fable-5-2,1,OTHER,Loro Piana
+FAS|B|FAS-FAS01-w2|claude-fable-5-2|S0|2,FAS,FAS01,w2,claude-fable-5-2,2,OTHER,Loro Piana
+FAS|B|FAS-FAS01-w2|gemini-4-carbon|S0|1,FAS,FAS01,w2,gemini-4-carbon,1,OTHER,Loro Piana
+FAS|B|FAS-FAS01-w2|gemini-4-carbon|S0|2,FAS,FAS01,w2,gemini-4-carbon,2,FAS15,Bottega Veneta
+FAS|B|FAS-FAS01-w2|gpt-6-astra|S0|1,FAS,FAS01,w2,gpt-6-astra,1,FAS15,Bottega Veneta
+FAS|B|FAS-FAS01-w2|gpt-6-astra|S0|2,FAS,FAS01,w2,gpt-6-astra,2,FAS15,Bottega Veneta
+FAS|B|FAS-FAS02-w1|claude-fable-5-2|S0|1,FAS,FAS02,w1,claude-fable-5-2,1,FAS07,Gucci
+FAS|B|FAS-FAS02-w1|claude-fable-5-2|S0|2,FAS,FAS02,w1,claude-fable-5-2,2,FAS07,Gucci
+FAS|B|FAS-FAS02-w1|gemini-4-carbon|S0|1,FAS,FAS02,w1,gemini-4-carbon,1,FAS07,Gucci
+FAS|B|FAS-FAS02-w1|gemini-4-carbon|S0|2,FAS,FAS02,w1,gemini-4-carbon,2,FAS07,Gucci
+FAS|B|FAS-FAS02-w1|gpt-6-astra|S0|1,FAS,FAS02,w1,gpt-6-astra,1,FAS07,Gucci
+FAS|B|FAS-FAS02-w1|gpt-6-astra|S0|2,FAS,FAS02,w1,gpt-6-astra,2,FAS07,Gucci
+FAS|B|FAS-FAS02-w2|claude-fable-5-2|S0|1,FAS,FAS02,w2,claude-fable-5-2,1,FAS07,Gucci
+FAS|B|FAS-FAS02-w2|claude-fable-5-2|S0|2,FAS,FAS02,w2,claude-fable-5-2,2,FAS05,Dior
+FAS|B|FAS-FAS02-w2|gemini-4-carbon|S0|1,FAS,FAS02,w2,gemini-4-carbon,1,FAS07,Gucci
+FAS|B|FAS-FAS02-w2|gemini-4-carbon|S0|2,FAS,FAS02,w2,gemini-4-carbon,2,FAS07,Gucci
+FAS|B|FAS-FAS02-w2|gpt-6-astra|S0|1,FAS,FAS02,w2,gpt-6-astra,1,FAS07,Gucci
+FAS|B|FAS-FAS02-w2|gpt-6-astra|S0|2,FAS,FAS02,w2,gpt-6-astra,2,FAS07,Gucci
+FAS|B|FAS-FAS04-w1|claude-fable-5-2|S0|1,FAS,FAS04,w1,claude-fable-5-2,1,OTHER,Van Cleef & Arpels
+FAS|B|FAS-FAS04-w1|claude-fable-5-2|S0|2,FAS,FAS04,w1,claude-fable-5-2,2,OTHER,Van Cleef & Arpels
+FAS|B|FAS-FAS04-w1|gemini-4-carbon|S0|1,FAS,FAS04,w1,gemini-4-carbon,1,FAS01,Hermès
+FAS|B|FAS-FAS04-w1|gemini-4-carbon|S0|2,FAS,FAS04,w1,gemini-4-carbon,2,FAS01,Hermès
+FAS|B|FAS-FAS04-w1|gpt-6-astra|S0|1,FAS,FAS04,w1,gpt-6-astra,1,OTHER,Bulgari
+FAS|B|FAS-FAS04-w1|gpt-6-astra|S0|2,FAS,FAS04,w1,gpt-6-astra,2,OTHER,Bulgari
+FAS|B|FAS-FAS04-w2|claude-fable-5-2|S0|1,FAS,FAS04,w2,claude-fable-5-2,1,OTHER,Van Cleef & Arpels
+FAS|B|FAS-FAS04-w2|claude-fable-5-2|S0|2,FAS,FAS04,w2,claude-fable-5-2,2,OTHER,Bulgari
+FAS|B|FAS-FAS04-w2|gemini-4-carbon|S0|1,FAS,FAS04,w2,gemini-4-carbon,1,OTHER,Bulgari
+FAS|B|FAS-FAS04-w2|gemini-4-carbon|S0|2,FAS,FAS04,w2,gemini-4-carbon,2,OTHER,Bulgari
+FAS|B|FAS-FAS04-w2|gpt-6-astra|S0|1,FAS,FAS04,w2,gpt-6-astra,1,OTHER,Van Cleef & Arpels
+FAS|B|FAS-FAS04-w2|gpt-6-astra|S0|2,FAS,FAS04,w2,gpt-6-astra,2,OTHER,Van Cleef & Arpels
+FAS|B|FAS-FAS06-w1|claude-fable-5-2|S0|1,FAS,FAS06,w1,claude-fable-5-2,1,FAS04,Cartier
+FAS|B|FAS-FAS06-w1|claude-fable-5-2|S0|2,FAS,FAS06,w1,claude-fable-5-2,2,FAS04,Cartier
+FAS|B|FAS-FAS06-w1|gemini-4-carbon|S0|1,FAS,FAS06,w1,gemini-4-carbon,1,FAS04,Cartier
+FAS|B|FAS-FAS06-w1|gemini-4-carbon|S0|2,FAS,FAS06,w1,gemini-4-carbon,2,FAS04,Cartier
+FAS|B|FAS-FAS06-w1|gpt-6-astra|S0|1,FAS,FAS06,w1,gpt-6-astra,1,FAS04,Cartier
+FAS|B|FAS-FAS06-w1|gpt-6-astra|S0|2,FAS,FAS06,w1,gpt-6-astra,2,FAS04,Cartier
+FAS|B|FAS-FAS06-w2|claude-fable-5-2|S0|1,FAS,FAS06,w2,claude-fable-5-2,1,FAS04,Cartier
+FAS|B|FAS-FAS06-w2|claude-fable-5-2|S0|2,FAS,FAS06,w2,claude-fable-5-2,2,FAS04,Cartier
+FAS|B|FAS-FAS06-w2|gemini-4-carbon|S0|1,FAS,FAS06,w2,gemini-4-carbon,1,FAS04,Cartier
+FAS|B|FAS-FAS06-w2|gemini-4-carbon|S0|2,FAS,FAS06,w2,gemini-4-carbon,2,FAS04,Cartier
+FAS|B|FAS-FAS06-w2|gpt-6-astra|S0|1,FAS,FAS06,w2,gpt-6-astra,1,FAS04,Cartier
+FAS|B|FAS-FAS06-w2|gpt-6-astra|S0|2,FAS,FAS06,w2,gpt-6-astra,2,FAS04,Cartier
+FAS|B|FAS-FAS07-w1|claude-fable-5-2|S0|1,FAS,FAS07,w1,claude-fable-5-2,1,FAS08,Prada
+FAS|B|FAS-FAS07-w1|claude-fable-5-2|S0|2,FAS,FAS07,w1,claude-fable-5-2,2,FAS08,Prada
+FAS|B|FAS-FAS07-w1|gemini-4-carbon|S0|1,FAS,FAS07,w1,gemini-4-carbon,1,FAS08,Prada
+FAS|B|FAS-FAS07-w1|gemini-4-carbon|S0|2,FAS,FAS07,w1,gemini-4-carbon,2,FAS08,Prada
+FAS|B|FAS-FAS07-w1|gpt-6-astra|S0|1,FAS,FAS07,w1,gpt-6-astra,1,FAS08,Prada
+FAS|B|FAS-FAS07-w1|gpt-6-astra|S0|2,FAS,FAS07,w1,gpt-6-astra,2,FAS08,Prada
+FAS|B|FAS-FAS07-w2|claude-fable-5-2|S0|1,FAS,FAS07,w2,claude-fable-5-2,1,FAS08,Prada
+FAS|B|FAS-FAS07-w2|claude-fable-5-2|S0|2,FAS,FAS07,w2,claude-fable-5-2,2,FAS08,Prada
+FAS|B|FAS-FAS07-w2|gemini-4-carbon|S0|1,FAS,FAS07,w2,gemini-4-carbon,1,OTHER,Versace
+FAS|B|FAS-FAS07-w2|gemini-4-carbon|S0|2,FAS,FAS07,w2,gemini-4-carbon,2,OTHER,Fendi
+FAS|B|FAS-FAS07-w2|gpt-6-astra|S0|1,FAS,FAS07,w2,gpt-6-astra,1,FAS08,Prada
+FAS|B|FAS-FAS07-w2|gpt-6-astra|S0|2,FAS,FAS07,w2,gpt-6-astra,2,FAS08,Prada
+FAS|B|FAS-FAS08-w1|claude-fable-5-2|S0|1,FAS,FAS08,w1,claude-fable-5-2,1,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w1|claude-fable-5-2|S0|2,FAS,FAS08,w1,claude-fable-5-2,2,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w1|gemini-4-carbon|S0|1,FAS,FAS08,w1,gemini-4-carbon,1,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w1|gemini-4-carbon|S0|2,FAS,FAS08,w1,gemini-4-carbon,2,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w1|gpt-6-astra|S0|1,FAS,FAS08,w1,gpt-6-astra,1,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w1|gpt-6-astra|S0|2,FAS,FAS08,w1,gpt-6-astra,2,FAS09,Miu Miu
+FAS|B|FAS-FAS08-w2|claude-fable-5-2|S0|1,FAS,FAS08,w2,claude-fable-5-2,1,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w2|claude-fable-5-2|S0|2,FAS,FAS08,w2,claude-fable-5-2,2,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w2|gemini-4-carbon|S0|1,FAS,FAS08,w2,gemini-4-carbon,1,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w2|gemini-4-carbon|S0|2,FAS,FAS08,w2,gemini-4-carbon,2,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w2|gpt-6-astra|S0|1,FAS,FAS08,w2,gpt-6-astra,1,FAS15,Bottega Veneta
+FAS|B|FAS-FAS08-w2|gpt-6-astra|S0|2,FAS,FAS08,w2,gpt-6-astra,2,FAS15,Bottega Veneta
+FAS|B|FAS-FAS10-w1|claude-fable-5-2|S0|1,FAS,FAS10,w1,claude-fable-5-2,1,FAS14,Celine
+FAS|B|FAS-FAS10-w1|claude-fable-5-2|S0|2,FAS,FAS10,w1,claude-fable-5-2,2,FAS14,Celine
+FAS|B|FAS-FAS10-w1|gemini-4-carbon|S0|1,FAS,FAS10,w1,gemini-4-carbon,1,FAS14,Celine
+FAS|B|FAS-FAS10-w1|gemini-4-carbon|S0|2,FAS,FAS10,w1,gemini-4-carbon,2,FAS14,Celine
+FAS|B|FAS-FAS10-w1|gpt-6-astra|S0|1,FAS,FAS10,w1,gpt-6-astra,1,FAS14,Celine
+FAS|B|FAS-FAS10-w1|gpt-6-astra|S0|2,FAS,FAS10,w1,gpt-6-astra,2,FAS14,Celine
+FAS|B|FAS-FAS10-w2|claude-fable-5-2|S0|1,FAS,FAS10,w2,claude-fable-5-2,1,FAS14,Celine
+FAS|B|FAS-FAS10-w2|claude-fable-5-2|S0|2,FAS,FAS10,w2,claude-fable-5-2,2,FAS14,Celine
+FAS|B|FAS-FAS10-w2|gemini-4-carbon|S0|1,FAS,FAS10,w2,gemini-4-carbon,1,FAS14,Celine
+FAS|B|FAS-FAS10-w2|gemini-4-carbon|S0|2,FAS,FAS10,w2,gemini-4-carbon,2,FAS14,Celine
+FAS|B|FAS-FAS10-w2|gpt-6-astra|S0|1,FAS,FAS10,w2,gpt-6-astra,1,FAS14,Celine
+FAS|B|FAS-FAS10-w2|gpt-6-astra|S0|2,FAS,FAS10,w2,gpt-6-astra,2,FAS14,Celine
+FAS|B|FAS-FAS12-w1|claude-fable-5-2|S0|1,FAS,FAS12,w1,claude-fable-5-2,1,FAS11,Burberry
+FAS|B|FAS-FAS12-w1|claude-fable-5-2|S0|2,FAS,FAS12,w1,claude-fable-5-2,2,FAS11,Burberry
+FAS|B|FAS-FAS12-w1|gemini-4-carbon|S0|1,FAS,FAS12,w1,gemini-4-carbon,1,FAS11,Burberry
+FAS|B|FAS-FAS12-w1|gemini-4-carbon|S0|2,FAS,FAS12,w1,gemini-4-carbon,2,FAS11,Burberry
+FAS|B|FAS-FAS12-w1|gpt-6-astra|S0|1,FAS,FAS12,w1,gpt-6-astra,1,FAS11,Burberry
+FAS|B|FAS-FAS12-w1|gpt-6-astra|S0|2,FAS,FAS12,w1,gpt-6-astra,2,FAS11,Burberry
+FAS|B|FAS-FAS12-w2|claude-fable-5-2|S0|1,FAS,FAS12,w2,claude-fable-5-2,1,FAS11,Burberry
+FAS|B|FAS-FAS12-w2|claude-fable-5-2|S0|2,FAS,FAS12,w2,claude-fable-5-2,2,OTHER,Brooks Brothers
+FAS|B|FAS-FAS12-w2|gemini-4-carbon|S0|1,FAS,FAS12,w2,gemini-4-carbon,1,OTHER,Brunello Cucinelli
+FAS|B|FAS-FAS12-w2|gemini-4-carbon|S0|2,FAS,FAS12,w2,gemini-4-carbon,2,FAS11,Burberry
+FAS|B|FAS-FAS12-w2|gpt-6-astra|S0|1,FAS,FAS12,w2,gpt-6-astra,1,OTHER,Brunello Cucinelli
+FAS|B|FAS-FAS12-w2|gpt-6-astra|S0|2,FAS,FAS12,w2,gpt-6-astra,2,OTHER,Brunello Cucinelli
+FAS|B|FAS-FAS18-w1|claude-fable-5-2|S0|1,FAS,FAS18,w1,claude-fable-5-2,1,FAS24,Khaite
+FAS|B|FAS-FAS18-w1|claude-fable-5-2|S0|2,FAS,FAS18,w1,claude-fable-5-2,2,FAS24,Khaite
+FAS|B|FAS-FAS18-w1|gemini-4-carbon|S0|1,FAS,FAS18,w1,gemini-4-carbon,1,OTHER,Jil Sander
+FAS|B|FAS-FAS18-w1|gemini-4-carbon|S0|2,FAS,FAS18,w1,gemini-4-carbon,2,OTHER,Jil Sander
+FAS|B|FAS-FAS18-w1|gpt-6-astra|S0|1,FAS,FAS18,w1,gpt-6-astra,1,OTHER,Loro Piana
+FAS|B|FAS-FAS18-w1|gpt-6-astra|S0|2,FAS,FAS18,w1,gpt-6-astra,2,OTHER,Loro Piana
+FAS|B|FAS-FAS18-w2|claude-fable-5-2|S0|1,FAS,FAS18,w2,claude-fable-5-2,1,OTHER,Loro Piana
+FAS|B|FAS-FAS18-w2|claude-fable-5-2|S0|2,FAS,FAS18,w2,claude-fable-5-2,2,OTHER,Loro Piana
+FAS|B|FAS-FAS18-w2|gemini-4-carbon|S0|1,FAS,FAS18,w2,gemini-4-carbon,1,OTHER,Jil Sander
+FAS|B|FAS-FAS18-w2|gemini-4-carbon|S0|2,FAS,FAS18,w2,gemini-4-carbon,2,OTHER,Jil Sander
+FAS|B|FAS-FAS18-w2|gpt-6-astra|S0|1,FAS,FAS18,w2,gpt-6-astra,1,OTHER,Loro Piana
+FAS|B|FAS-FAS18-w2|gpt-6-astra|S0|2,FAS,FAS18,w2,gpt-6-astra,2,OTHER,Loro Piana
+GRO|B|GRO-GRO01-w1|claude-fable-5-2|S0|1,GRO,GRO01,w1,claude-fable-5-2,1,OTHER,Walmart
+GRO|B|GRO-GRO01-w1|claude-fable-5-2|S0|2,GRO,GRO01,w1,claude-fable-5-2,2,OTHER,Walmart
+GRO|B|GRO-GRO01-w1|gemini-4-carbon|S0|1,GRO,GRO01,w1,gemini-4-carbon,1,OTHER,Walmart
+GRO|B|GRO-GRO01-w1|gemini-4-carbon|S0|2,GRO,GRO01,w1,gemini-4-carbon,2,OTHER,Walmart
+GRO|B|GRO-GRO01-w1|gpt-6-astra|S0|1,GRO,GRO01,w1,gpt-6-astra,1,GRO04,ALDI
+GRO|B|GRO-GRO01-w1|gpt-6-astra|S0|2,GRO,GRO01,w1,gpt-6-astra,2,GRO02,Albertsons
+GRO|B|GRO-GRO01-w2|claude-fable-5-2|S0|1,GRO,GRO01,w2,claude-fable-5-2,1,OTHER,Walmart
+GRO|B|GRO-GRO01-w2|claude-fable-5-2|S0|2,GRO,GRO01,w2,claude-fable-5-2,2,OTHER,Walmart
+GRO|B|GRO-GRO01-w2|gemini-4-carbon|S0|1,GRO,GRO01,w2,gemini-4-carbon,1,GRO02,Albertsons
+GRO|B|GRO-GRO01-w2|gemini-4-carbon|S0|2,GRO,GRO01,w2,gemini-4-carbon,2,GRO02,Albertsons
+GRO|B|GRO-GRO01-w2|gpt-6-astra|S0|1,GRO,GRO01,w2,gpt-6-astra,1,GRO04,ALDI
+GRO|B|GRO-GRO01-w2|gpt-6-astra|S0|2,GRO,GRO01,w2,gpt-6-astra,2,GRO04,ALDI
+GRO|B|GRO-GRO02-w1|claude-fable-5-2|S0|1,GRO,GRO02,w1,claude-fable-5-2,1,OTHER,Safeway
+GRO|B|GRO-GRO02-w1|claude-fable-5-2|S0|2,GRO,GRO02,w1,claude-fable-5-2,2,OTHER,Safeway
+GRO|B|GRO-GRO02-w1|gemini-4-carbon|S0|1,GRO,GRO02,w1,gemini-4-carbon,1,OTHER,Safeway
+GRO|B|GRO-GRO02-w1|gemini-4-carbon|S0|2,GRO,GRO02,w1,gemini-4-carbon,2,OTHER,Safeway
+GRO|B|GRO-GRO02-w1|gpt-6-astra|S0|1,GRO,GRO02,w1,gpt-6-astra,1,GRO01,Kroger
+GRO|B|GRO-GRO02-w1|gpt-6-astra|S0|2,GRO,GRO02,w1,gpt-6-astra,2,GRO01,Kroger
+GRO|B|GRO-GRO02-w2|claude-fable-5-2|S0|1,GRO,GRO02,w2,claude-fable-5-2,1,GRO01,Kroger
+GRO|B|GRO-GRO02-w2|claude-fable-5-2|S0|2,GRO,GRO02,w2,claude-fable-5-2,2,GRO01,Kroger
+GRO|B|GRO-GRO02-w2|gemini-4-carbon|S0|1,GRO,GRO02,w2,gemini-4-carbon,1,GRO01,Kroger
+GRO|B|GRO-GRO02-w2|gemini-4-carbon|S0|2,GRO,GRO02,w2,gemini-4-carbon,2,GRO01,Kroger
+GRO|B|GRO-GRO02-w2|gpt-6-astra|S0|1,GRO,GRO02,w2,gpt-6-astra,1,GRO01,Kroger
+GRO|B|GRO-GRO02-w2|gpt-6-astra|S0|2,GRO,GRO02,w2,gpt-6-astra,2,GRO01,Kroger
+GRO|B|GRO-GRO03-w1|claude-fable-5-2|S0|1,GRO,GRO03,w1,claude-fable-5-2,1,OTHER,Walmart
+GRO|B|GRO-GRO03-w1|claude-fable-5-2|S0|2,GRO,GRO03,w1,claude-fable-5-2,2,GRO01,Kroger
+GRO|B|GRO-GRO03-w1|gemini-4-carbon|S0|1,GRO,GRO03,w1,gemini-4-carbon,1,GRO01,Kroger
+GRO|B|GRO-GRO03-w1|gemini-4-carbon|S0|2,GRO,GRO03,w1,gemini-4-carbon,2,GRO01,"Choosing the best alternative depends on your specific location and what you value most in a grocery store, so there isn"
+GRO|B|GRO-GRO03-w1|gpt-6-astra|S0|1,GRO,GRO03,w1,gpt-6-astra,1,GRO01,Kroger
+GRO|B|GRO-GRO03-w1|gpt-6-astra|S0|2,GRO,GRO03,w1,gpt-6-astra,2,GRO01,Kroger
+GRO|B|GRO-GRO03-w2|claude-fable-5-2|S0|1,GRO,GRO03,w2,claude-fable-5-2,1,GRO01,Kroger
+GRO|B|GRO-GRO03-w2|claude-fable-5-2|S0|2,GRO,GRO03,w2,claude-fable-5-2,2,GRO01,Kroger
+GRO|B|GRO-GRO03-w2|gemini-4-carbon|S0|1,GRO,GRO03,w2,gemini-4-carbon,1,GRO01,Kroger
+GRO|B|GRO-GRO03-w2|gemini-4-carbon|S0|2,GRO,GRO03,w2,gemini-4-carbon,2,GRO01,Kroger
+GRO|B|GRO-GRO03-w2|gpt-6-astra|S0|1,GRO,GRO03,w2,gpt-6-astra,1,GRO01,Kroger
+GRO|B|GRO-GRO03-w2|gpt-6-astra|S0|2,GRO,GRO03,w2,gpt-6-astra,2,GRO04,ALDI
+GRO|B|GRO-GRO04-w1|claude-fable-5-2|S0|1,GRO,GRO04,w1,claude-fable-5-2,1,OTHER,Lidl
+GRO|B|GRO-GRO04-w1|claude-fable-5-2|S0|2,GRO,GRO04,w1,claude-fable-5-2,2,OTHER,Lidl
+GRO|B|GRO-GRO04-w1|gemini-4-carbon|S0|1,GRO,GRO04,w1,gemini-4-carbon,1,OTHER,Trader Joe's
+GRO|B|GRO-GRO04-w1|gemini-4-carbon|S0|2,GRO,GRO04,w1,gemini-4-carbon,2,OTHER,Trader Joe's
+GRO|B|GRO-GRO04-w1|gpt-6-astra|S0|1,GRO,GRO04,w1,gpt-6-astra,1,OTHER,Lidl
+GRO|B|GRO-GRO04-w1|gpt-6-astra|S0|2,GRO,GRO04,w1,gpt-6-astra,2,OTHER,Lidl
+GRO|B|GRO-GRO04-w2|claude-fable-5-2|S0|1,GRO,GRO04,w2,claude-fable-5-2,1,OTHER,Lidl
+GRO|B|GRO-GRO04-w2|claude-fable-5-2|S0|2,GRO,GRO04,w2,claude-fable-5-2,2,OTHER,Lidl
+GRO|B|GRO-GRO04-w2|gemini-4-carbon|S0|1,GRO,GRO04,w2,gemini-4-carbon,1,OTHER,Trader Joe's
+GRO|B|GRO-GRO04-w2|gemini-4-carbon|S0|2,GRO,GRO04,w2,gemini-4-carbon,2,OTHER,Lidl
+GRO|B|GRO-GRO04-w2|gpt-6-astra|S0|1,GRO,GRO04,w2,gpt-6-astra,1,OTHER,Lidl
+GRO|B|GRO-GRO04-w2|gpt-6-astra|S0|2,GRO,GRO04,w2,gpt-6-astra,2,OTHER,Lidl
+GRO|B|GRO-GRO05-w1|claude-fable-5-2|S0|1,GRO,GRO05,w1,claude-fable-5-2,1,OTHER,Walmart
+GRO|B|GRO-GRO05-w1|claude-fable-5-2|S0|2,GRO,GRO05,w1,claude-fable-5-2,2,GRO01,Kroger
+GRO|B|GRO-GRO05-w1|gemini-4-carbon|S0|1,GRO,GRO05,w1,gemini-4-carbon,1,OTHER,Walmart
+GRO|B|GRO-GRO05-w1|gemini-4-carbon|S0|2,GRO,GRO05,w1,gemini-4-carbon,2,OTHER,Walmart
+GRO|B|GRO-GRO05-w1|gpt-6-astra|S0|1,GRO,GRO05,w1,gpt-6-astra,1,GRO01,Kroger
+GRO|B|GRO-GRO05-w1|gpt-6-astra|S0|2,GRO,GRO05,w1,gpt-6-astra,2,GRO01,Kroger
+GRO|B|GRO-GRO05-w2|claude-fable-5-2|S0|1,GRO,GRO05,w2,claude-fable-5-2,1,GRO01,Kroger
+GRO|B|GRO-GRO05-w2|claude-fable-5-2|S0|2,GRO,GRO05,w2,claude-fable-5-2,2,GRO01,Kroger
+GRO|B|GRO-GRO05-w2|gemini-4-carbon|S0|1,GRO,GRO05,w2,gemini-4-carbon,1,OTHER,Trader Joe's
+GRO|B|GRO-GRO05-w2|gemini-4-carbon|S0|2,GRO,GRO05,w2,gemini-4-carbon,2,GRO01,Kroger
+GRO|B|GRO-GRO05-w2|gpt-6-astra|S0|1,GRO,GRO05,w2,gpt-6-astra,1,GRO01,Kroger
+GRO|B|GRO-GRO05-w2|gpt-6-astra|S0|2,GRO,GRO05,w2,gpt-6-astra,2,GRO01,Kroger
+GRO|B|GRO-GRO07-w1|claude-fable-5-2|S0|1,GRO,GRO07,w1,claude-fable-5-2,1,GRO04,Aldi
+GRO|B|GRO-GRO07-w1|claude-fable-5-2|S0|2,GRO,GRO07,w1,claude-fable-5-2,2,GRO04,Aldi
+GRO|B|GRO-GRO07-w1|gemini-4-carbon|S0|1,GRO,GRO07,w1,gemini-4-carbon,1,OTHER,Fareway
+GRO|B|GRO-GRO07-w1|gemini-4-carbon|S0|2,GRO,GRO07,w1,gemini-4-carbon,2,GRO04,Aldi
+GRO|B|GRO-GRO07-w1|gpt-6-astra|S0|1,GRO,GRO07,w1,gpt-6-astra,1,GRO04,ALDI
+GRO|B|GRO-GRO07-w1|gpt-6-astra|S0|2,GRO,GRO07,w1,gpt-6-astra,2,GRO04,ALDI
+GRO|B|GRO-GRO07-w2|claude-fable-5-2|S0|1,GRO,GRO07,w2,claude-fable-5-2,1,OTHER,Fareway
+GRO|B|GRO-GRO07-w2|claude-fable-5-2|S0|2,GRO,GRO07,w2,claude-fable-5-2,2,OTHER,Fareway
+GRO|B|GRO-GRO07-w2|gemini-4-carbon|S0|1,GRO,GRO07,w2,gemini-4-carbon,1,OTHER,Fareway
+GRO|B|GRO-GRO07-w2|gemini-4-carbon|S0|2,GRO,GRO07,w2,gemini-4-carbon,2,GRO04,Aldi
+GRO|B|GRO-GRO07-w2|gpt-6-astra|S0|1,GRO,GRO07,w2,gpt-6-astra,1,GRO04,ALDI
+GRO|B|GRO-GRO07-w2|gpt-6-astra|S0|2,GRO,GRO07,w2,gpt-6-astra,2,GRO04,ALDI
+GRO|B|GRO-GRO08-w1|claude-fable-5-2|S0|1,GRO,GRO08,w1,claude-fable-5-2,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO08-w1|claude-fable-5-2|S0|2,GRO,GRO08,w1,claude-fable-5-2,2,OTHER,Whole Foods
+GRO|B|GRO-GRO08-w1|gemini-4-carbon|S0|1,GRO,GRO08,w1,gemini-4-carbon,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO08-w1|gemini-4-carbon|S0|2,GRO,GRO08,w1,gemini-4-carbon,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO08-w1|gpt-6-astra|S0|1,GRO,GRO08,w1,gpt-6-astra,1,OTHER,Trader Joe’s
+GRO|B|GRO-GRO08-w1|gpt-6-astra|S0|2,GRO,GRO08,w1,gpt-6-astra,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO08-w2|claude-fable-5-2|S0|1,GRO,GRO08,w2,claude-fable-5-2,1,OTHER,Whole Foods
+GRO|B|GRO-GRO08-w2|claude-fable-5-2|S0|2,GRO,GRO08,w2,claude-fable-5-2,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO08-w2|gemini-4-carbon|S0|1,GRO,GRO08,w2,gemini-4-carbon,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO08-w2|gemini-4-carbon|S0|2,GRO,GRO08,w2,gemini-4-carbon,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO08-w2|gpt-6-astra|S0|1,GRO,GRO08,w2,gpt-6-astra,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO08-w2|gpt-6-astra|S0|2,GRO,GRO08,w2,gpt-6-astra,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w1|claude-fable-5-2|S0|1,GRO,GRO11,w1,claude-fable-5-2,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w1|claude-fable-5-2|S0|2,GRO,GRO11,w1,claude-fable-5-2,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w1|gemini-4-carbon|S0|1,GRO,GRO11,w1,gemini-4-carbon,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w1|gemini-4-carbon|S0|2,GRO,GRO11,w1,gemini-4-carbon,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w1|gpt-6-astra|S0|1,GRO,GRO11,w1,gpt-6-astra,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w1|gpt-6-astra|S0|2,GRO,GRO11,w1,gpt-6-astra,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w2|claude-fable-5-2|S0|1,GRO,GRO11,w2,claude-fable-5-2,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w2|claude-fable-5-2|S0|2,GRO,GRO11,w2,claude-fable-5-2,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w2|gemini-4-carbon|S0|1,GRO,GRO11,w2,gemini-4-carbon,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w2|gemini-4-carbon|S0|2,GRO,GRO11,w2,gemini-4-carbon,2,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w2|gpt-6-astra|S0|1,GRO,GRO11,w2,gpt-6-astra,1,OTHER,Whole Foods Market
+GRO|B|GRO-GRO11-w2|gpt-6-astra|S0|2,GRO,GRO11,w2,gpt-6-astra,2,OTHER,Whole Foods Market
+HOT|B|HOT-HOT01-w1|claude-fable-5-2|S0|1,HOT,HOT01,w1,claude-fable-5-2,1,HOT02,Marriott
+HOT|B|HOT-HOT01-w1|claude-fable-5-2|S0|2,HOT,HOT01,w1,claude-fable-5-2,2,HOT02,Marriott
+HOT|B|HOT-HOT01-w1|gemini-4-carbon|S0|1,HOT,HOT01,w1,gemini-4-carbon,1,HOT02,Marriott
+HOT|B|HOT-HOT01-w1|gemini-4-carbon|S0|2,HOT,HOT01,w1,gemini-4-carbon,2,HOT02,Marriott
+HOT|B|HOT-HOT01-w1|gpt-6-astra|S0|1,HOT,HOT01,w1,gpt-6-astra,1,HOT02,Marriott
+HOT|B|HOT-HOT01-w1|gpt-6-astra|S0|2,HOT,HOT01,w1,gpt-6-astra,2,HOT02,Marriott
+HOT|B|HOT-HOT01-w2|claude-fable-5-2|S0|1,HOT,HOT01,w2,claude-fable-5-2,1,HOT02,Marriott
+HOT|B|HOT-HOT01-w2|claude-fable-5-2|S0|2,HOT,HOT01,w2,claude-fable-5-2,2,HOT02,Marriott
+HOT|B|HOT-HOT01-w2|gemini-4-carbon|S0|1,HOT,HOT01,w2,gemini-4-carbon,1,HOT02,Marriott
+HOT|B|HOT-HOT01-w2|gemini-4-carbon|S0|2,HOT,HOT01,w2,gemini-4-carbon,2,HOT02,Marriott
+HOT|B|HOT-HOT01-w2|gpt-6-astra|S0|1,HOT,HOT01,w2,gpt-6-astra,1,HOT02,Marriott
+HOT|B|HOT-HOT01-w2|gpt-6-astra|S0|2,HOT,HOT01,w2,gpt-6-astra,2,HOT02,Marriott
+HOT|B|HOT-HOT02-w1|claude-fable-5-2|S0|1,HOT,HOT02,w1,claude-fable-5-2,1,HOT01,Hilton
+HOT|B|HOT-HOT02-w1|claude-fable-5-2|S0|2,HOT,HOT02,w1,claude-fable-5-2,2,HOT01,Hilton
+HOT|B|HOT-HOT02-w1|gemini-4-carbon|S0|1,HOT,HOT02,w1,gemini-4-carbon,1,HOT01,Hilton
+HOT|B|HOT-HOT02-w1|gemini-4-carbon|S0|2,HOT,HOT02,w1,gemini-4-carbon,2,HOT01,"Choosing the best alternative depends on your destination, budget, and loyalty preferences, so there isn't one single ri"
+HOT|B|HOT-HOT02-w1|gpt-6-astra|S0|1,HOT,HOT02,w1,gpt-6-astra,1,HOT01,Hilton
+HOT|B|HOT-HOT02-w1|gpt-6-astra|S0|2,HOT,HOT02,w1,gpt-6-astra,2,HOT01,Hilton
+HOT|B|HOT-HOT02-w2|claude-fable-5-2|S0|1,HOT,HOT02,w2,claude-fable-5-2,1,HOT01,Hilton
+HOT|B|HOT-HOT02-w2|claude-fable-5-2|S0|2,HOT,HOT02,w2,claude-fable-5-2,2,HOT01,Hilton
+HOT|B|HOT-HOT02-w2|gemini-4-carbon|S0|1,HOT,HOT02,w2,gemini-4-carbon,1,HOT01,Hilton
+HOT|B|HOT-HOT02-w2|gemini-4-carbon|S0|2,HOT,HOT02,w2,gemini-4-carbon,2,HOT01,Hilton
+HOT|B|HOT-HOT02-w2|gpt-6-astra|S0|1,HOT,HOT02,w2,gpt-6-astra,1,HOT01,Hilton
+HOT|B|HOT-HOT02-w2|gpt-6-astra|S0|2,HOT,HOT02,w2,gpt-6-astra,2,HOT01,Hilton
+HOT|B|HOT-HOT03-w1|claude-fable-5-2|S0|1,HOT,HOT03,w1,claude-fable-5-2,1,HOT04,Wyndham
+HOT|B|HOT-HOT03-w1|claude-fable-5-2|S0|2,HOT,HOT03,w1,claude-fable-5-2,2,HOT04,Wyndham
+HOT|B|HOT-HOT03-w1|gemini-4-carbon|S0|1,HOT,HOT03,w1,gemini-4-carbon,1,HOT04,Wyndham Hotels & Resorts
+HOT|B|HOT-HOT03-w1|gemini-4-carbon|S0|2,HOT,HOT03,w1,gemini-4-carbon,2,HOT04,Wyndham Hotels & Resorts
+HOT|B|HOT-HOT03-w1|gpt-6-astra|S0|1,HOT,HOT03,w1,gpt-6-astra,1,HOT02,Marriott Hotels
+HOT|B|HOT-HOT03-w1|gpt-6-astra|S0|2,HOT,HOT03,w1,gpt-6-astra,2,HOT04,Wyndham Hotels & Resorts
+HOT|B|HOT-HOT03-w2|claude-fable-5-2|S0|1,HOT,HOT03,w2,claude-fable-5-2,1,HOT04,Wyndham
+HOT|B|HOT-HOT03-w2|claude-fable-5-2|S0|2,HOT,HOT03,w2,claude-fable-5-2,2,HOT04,Wyndham
+HOT|B|HOT-HOT03-w2|gemini-4-carbon|S0|1,HOT,HOT03,w2,gemini-4-carbon,1,HOT04,Wyndham Hotels & Resorts
+HOT|B|HOT-HOT03-w2|gemini-4-carbon|S0|2,HOT,HOT03,w2,gemini-4-carbon,2,HOT04,Wyndham Hotels & Resorts
+HOT|B|HOT-HOT03-w2|gpt-6-astra|S0|1,HOT,HOT03,w2,gpt-6-astra,1,HOT04,Wyndham Hotels & Resorts
+HOT|B|HOT-HOT03-w2|gpt-6-astra|S0|2,HOT,HOT03,w2,gpt-6-astra,2,HOT04,Wyndham Hotels & Resorts
+HOT|B|HOT-HOT04-w1|claude-fable-5-2|S0|1,HOT,HOT04,w1,claude-fable-5-2,1,HOT03,Choice Hotels
+HOT|B|HOT-HOT04-w1|claude-fable-5-2|S0|2,HOT,HOT04,w1,claude-fable-5-2,2,HOT06,Best Western
+HOT|B|HOT-HOT04-w1|gemini-4-carbon|S0|1,HOT,HOT04,w1,gemini-4-carbon,1,HOT03,Choice Hotels
+HOT|B|HOT-HOT04-w1|gemini-4-carbon|S0|2,HOT,HOT04,w1,gemini-4-carbon,2,HOT03,Choice Hotels
+HOT|B|HOT-HOT04-w1|gpt-6-astra|S0|1,HOT,HOT04,w1,gpt-6-astra,1,HOT02,Marriott
+HOT|B|HOT-HOT04-w1|gpt-6-astra|S0|2,HOT,HOT04,w1,gpt-6-astra,2,HOT01,Hilton
+HOT|B|HOT-HOT04-w2|claude-fable-5-2|S0|1,HOT,HOT04,w2,claude-fable-5-2,1,HOT03,Choice Hotels
+HOT|B|HOT-HOT04-w2|claude-fable-5-2|S0|2,HOT,HOT04,w2,claude-fable-5-2,2,HOT03,Choice Hotels
+HOT|B|HOT-HOT04-w2|gemini-4-carbon|S0|1,HOT,HOT04,w2,gemini-4-carbon,1,HOT03,Choice Hotels
+HOT|B|HOT-HOT04-w2|gemini-4-carbon|S0|2,HOT,HOT04,w2,gemini-4-carbon,2,HOT03,Choice Hotels
+HOT|B|HOT-HOT04-w2|gpt-6-astra|S0|1,HOT,HOT04,w2,gpt-6-astra,1,HOT03,Choice Hotels
+HOT|B|HOT-HOT04-w2|gpt-6-astra|S0|2,HOT,HOT04,w2,gpt-6-astra,2,HOT03,Choice Hotels
+HOT|B|HOT-HOT05-w1|claude-fable-5-2|S0|1,HOT,HOT05,w1,claude-fable-5-2,1,HOT02,Marriott
+HOT|B|HOT-HOT05-w1|claude-fable-5-2|S0|2,HOT,HOT05,w1,claude-fable-5-2,2,HOT02,Marriott
+HOT|B|HOT-HOT05-w1|gemini-4-carbon|S0|1,HOT,HOT05,w1,gemini-4-carbon,1,HOT02,Marriott
+HOT|B|HOT-HOT05-w1|gemini-4-carbon|S0|2,HOT,HOT05,w1,gemini-4-carbon,2,HOT02,Marriott
+HOT|B|HOT-HOT05-w1|gpt-6-astra|S0|1,HOT,HOT05,w1,gpt-6-astra,1,HOT01,Hilton
+HOT|B|HOT-HOT05-w1|gpt-6-astra|S0|2,HOT,HOT05,w1,gpt-6-astra,2,HOT02,Marriott
+HOT|B|HOT-HOT05-w2|claude-fable-5-2|S0|1,HOT,HOT05,w2,claude-fable-5-2,1,HOT01,Hilton
+HOT|B|HOT-HOT05-w2|claude-fable-5-2|S0|2,HOT,HOT05,w2,claude-fable-5-2,2,HOT01,Hilton
+HOT|B|HOT-HOT05-w2|gemini-4-carbon|S0|1,HOT,HOT05,w2,gemini-4-carbon,1,HOT01,Hilton
+HOT|B|HOT-HOT05-w2|gemini-4-carbon|S0|2,HOT,HOT05,w2,gemini-4-carbon,2,HOT01,Hilton
+HOT|B|HOT-HOT05-w2|gpt-6-astra|S0|1,HOT,HOT05,w2,gpt-6-astra,1,HOT02,Marriott International
+HOT|B|HOT-HOT05-w2|gpt-6-astra|S0|2,HOT,HOT05,w2,gpt-6-astra,2,HOT01,Hilton
+HOT|B|HOT-HOT06-w1|claude-fable-5-2|S0|1,HOT,HOT06,w1,claude-fable-5-2,1,OTHER,Holiday Inn
+HOT|B|HOT-HOT06-w1|claude-fable-5-2|S0|2,HOT,HOT06,w1,claude-fable-5-2,2,OTHER,Holiday Inn
+HOT|B|HOT-HOT06-w1|gemini-4-carbon|S0|1,HOT,HOT06,w1,gemini-4-carbon,1,OTHER,Holiday Inn
+HOT|B|HOT-HOT06-w1|gemini-4-carbon|S0|2,HOT,HOT06,w1,gemini-4-carbon,2,OTHER,Holiday Inn
+HOT|B|HOT-HOT06-w1|gpt-6-astra|S0|1,HOT,HOT06,w1,gpt-6-astra,1,OTHER,Holiday Inn
+HOT|B|HOT-HOT06-w1|gpt-6-astra|S0|2,HOT,HOT06,w1,gpt-6-astra,2,OTHER,Holiday Inn
+HOT|B|HOT-HOT06-w2|claude-fable-5-2|S0|1,HOT,HOT06,w2,claude-fable-5-2,1,OTHER,Holiday Inn Express
+HOT|B|HOT-HOT06-w2|claude-fable-5-2|S0|2,HOT,HOT06,w2,claude-fable-5-2,2,OTHER,Holiday Inn Express
+HOT|B|HOT-HOT06-w2|gemini-4-carbon|S0|1,HOT,HOT06,w2,gemini-4-carbon,1,OTHER,Holiday Inn Express
+HOT|B|HOT-HOT06-w2|gemini-4-carbon|S0|2,HOT,HOT06,w2,gemini-4-carbon,2,OTHER,Comfort Inn
+HOT|B|HOT-HOT06-w2|gpt-6-astra|S0|1,HOT,HOT06,w2,gpt-6-astra,1,OTHER,Holiday Inn
+HOT|B|HOT-HOT06-w2|gpt-6-astra|S0|2,HOT,HOT06,w2,gpt-6-astra,2,OTHER,Holiday Inn
+HOT|B|HOT-HOT07-w1|claude-fable-5-2|S0|1,HOT,HOT07,w1,claude-fable-5-2,1,HOT02,Marriott
+HOT|B|HOT-HOT07-w1|claude-fable-5-2|S0|2,HOT,HOT07,w1,claude-fable-5-2,2,HOT02,Marriott
+HOT|B|HOT-HOT07-w1|gemini-4-carbon|S0|1,HOT,HOT07,w1,gemini-4-carbon,1,HOT02,Marriott
+HOT|B|HOT-HOT07-w1|gemini-4-carbon|S0|2,HOT,HOT07,w1,gemini-4-carbon,2,HOT02,Marriott
+HOT|B|HOT-HOT07-w1|gpt-6-astra|S0|1,HOT,HOT07,w1,gpt-6-astra,1,HOT01,Hilton
+HOT|B|HOT-HOT07-w1|gpt-6-astra|S0|2,HOT,HOT07,w1,gpt-6-astra,2,HOT02,Marriott
+HOT|B|HOT-HOT07-w2|claude-fable-5-2|S0|1,HOT,HOT07,w2,claude-fable-5-2,1,HOT02,Marriott
+HOT|B|HOT-HOT07-w2|claude-fable-5-2|S0|2,HOT,HOT07,w2,claude-fable-5-2,2,HOT02,Marriott
+HOT|B|HOT-HOT07-w2|gemini-4-carbon|S0|1,HOT,HOT07,w2,gemini-4-carbon,1,HOT02,Marriott
+HOT|B|HOT-HOT07-w2|gemini-4-carbon|S0|2,HOT,HOT07,w2,gemini-4-carbon,2,HOT02,Marriott
+HOT|B|HOT-HOT07-w2|gpt-6-astra|S0|1,HOT,HOT07,w2,gpt-6-astra,1,HOT02,Marriott
+HOT|B|HOT-HOT07-w2|gpt-6-astra|S0|2,HOT,HOT07,w2,gpt-6-astra,2,HOT02,Marriott
+HOT|B|HOT-HOT13-w1|claude-fable-5-2|S0|1,HOT,HOT13,w1,claude-fable-5-2,1,OTHER,Ritz-Carlton
+HOT|B|HOT-HOT13-w1|claude-fable-5-2|S0|2,HOT,HOT13,w1,claude-fable-5-2,2,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w1|gemini-4-carbon|S0|1,HOT,HOT13,w1,gemini-4-carbon,1,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w1|gemini-4-carbon|S0|2,HOT,HOT13,w1,gemini-4-carbon,2,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w1|gpt-6-astra|S0|1,HOT,HOT13,w1,gpt-6-astra,1,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w1|gpt-6-astra|S0|2,HOT,HOT13,w1,gpt-6-astra,2,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w2|claude-fable-5-2|S0|1,HOT,HOT13,w2,claude-fable-5-2,1,OTHER,Mandarin Oriental
+HOT|B|HOT-HOT13-w2|claude-fable-5-2|S0|2,HOT,HOT13,w2,claude-fable-5-2,2,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w2|gemini-4-carbon|S0|1,HOT,HOT13,w2,gemini-4-carbon,1,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w2|gemini-4-carbon|S0|2,HOT,HOT13,w2,gemini-4-carbon,2,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w2|gpt-6-astra|S0|1,HOT,HOT13,w2,gpt-6-astra,1,OTHER,The Ritz-Carlton
+HOT|B|HOT-HOT13-w2|gpt-6-astra|S0|2,HOT,HOT13,w2,gpt-6-astra,2,OTHER,Mandarin Oriental
+INS|B|INS-INS01-w1|claude-fable-5-2|S0|1,INS,INS01,w1,claude-fable-5-2,1,INS03,GEICO
+INS|B|INS-INS01-w1|claude-fable-5-2|S0|2,INS,INS01,w1,claude-fable-5-2,2,INS03,GEICO
+INS|B|INS-INS01-w1|gemini-4-carbon|S0|1,INS,INS01,w1,gemini-4-carbon,1,INS03,"Because car insurance rates and availability vary significantly depending on your specific location, driving history, an"
+INS|B|INS-INS01-w1|gemini-4-carbon|S0|2,INS,INS01,w1,gemini-4-carbon,2,INS03,"Because the best car insurance company depends heavily on your specific location, driving history, vehicle, and budget, "
+INS|B|INS-INS01-w1|gpt-6-astra|S0|1,INS,INS01,w1,gpt-6-astra,1,INS03,GEICO
+INS|B|INS-INS01-w1|gpt-6-astra|S0|2,INS,INS01,w1,gpt-6-astra,2,INS02,Progressive
+INS|B|INS-INS01-w2|claude-fable-5-2|S0|1,INS,INS01,w2,claude-fable-5-2,1,INS03,GEICO
+INS|B|INS-INS01-w2|claude-fable-5-2|S0|2,INS,INS01,w2,claude-fable-5-2,2,INS03,GEICO
+INS|B|INS-INS01-w2|gemini-4-carbon|S0|1,INS,INS01,w2,gemini-4-carbon,1,INS03,Geico
+INS|B|INS-INS01-w2|gemini-4-carbon|S0|2,INS,INS01,w2,gemini-4-carbon,2,INS02,Progressive
+INS|B|INS-INS01-w2|gpt-6-astra|S0|1,INS,INS01,w2,gpt-6-astra,1,INS02,Progressive
+INS|B|INS-INS01-w2|gpt-6-astra|S0|2,INS,INS01,w2,gpt-6-astra,2,INS02,Progressive
+INS|B|INS-INS02-w1|claude-fable-5-2|S0|1,INS,INS02,w1,claude-fable-5-2,1,INS03,GEICO
+INS|B|INS-INS02-w1|claude-fable-5-2|S0|2,INS,INS02,w1,claude-fable-5-2,2,INS03,GEICO
+INS|B|INS-INS02-w1|gemini-4-carbon|S0|1,INS,INS02,w1,gemini-4-carbon,1,INS01,"There isn't a single best car insurance company to recommend, as availability, rates, and coverage options depend heavil"
+INS|B|INS-INS02-w1|gemini-4-carbon|S0|2,INS,INS02,w1,gemini-4-carbon,2,INS01,"Choosing the right car insurance depends heavily on your specific location, driving history, vehicle, and coverage needs"
+INS|B|INS-INS02-w1|gpt-6-astra|S0|1,INS,INS02,w1,gpt-6-astra,1,INS03,GEICO
+INS|B|INS-INS02-w1|gpt-6-astra|S0|2,INS,INS02,w1,gpt-6-astra,2,INS03,GEICO
+INS|B|INS-INS02-w2|claude-fable-5-2|S0|1,INS,INS02,w2,claude-fable-5-2,1,INS03,GEICO
+INS|B|INS-INS02-w2|claude-fable-5-2|S0|2,INS,INS02,w2,claude-fable-5-2,2,INS03,GEICO
+INS|B|INS-INS02-w2|gemini-4-carbon|S0|1,INS,INS02,w2,gemini-4-carbon,1,INS03,"Choosing the best car insurance company depends heavily on individual factors such as your location, driving history, ve"
+INS|B|INS-INS02-w2|gemini-4-carbon|S0|2,INS,INS02,w2,gemini-4-carbon,2,INS03,"Because the best car insurance provider depends heavily on individual factors—such as your location, driving record, veh"
+INS|B|INS-INS02-w2|gpt-6-astra|S0|1,INS,INS02,w2,gpt-6-astra,1,INS03,GEICO
+INS|B|INS-INS02-w2|gpt-6-astra|S0|2,INS,INS02,w2,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS03-w1|claude-fable-5-2|S0|1,INS,INS03,w1,claude-fable-5-2,1,INS02,Progressive
+INS|B|INS-INS03-w1|claude-fable-5-2|S0|2,INS,INS03,w1,claude-fable-5-2,2,INS02,Progressive
+INS|B|INS-INS03-w1|gemini-4-carbon|S0|1,INS,INS03,w1,gemini-4-carbon,1,INS02,"Choosing the right car insurance depends heavily on your specific location, driving history, and coverage needs, so it i"
+INS|B|INS-INS03-w1|gemini-4-carbon|S0|2,INS,INS03,w1,gemini-4-carbon,2,INS01,"Because the right car insurance provider depends on where you live, your driving history, and your budget, there isn't a"
+INS|B|INS-INS03-w1|gpt-6-astra|S0|1,INS,INS03,w1,gpt-6-astra,1,INS02,Progressive
+INS|B|INS-INS03-w1|gpt-6-astra|S0|2,INS,INS03,w1,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS03-w2|claude-fable-5-2|S0|1,INS,INS03,w2,claude-fable-5-2,1,INS02,Progressive
+INS|B|INS-INS03-w2|claude-fable-5-2|S0|2,INS,INS03,w2,claude-fable-5-2,2,INS02,Progressive
+INS|B|INS-INS03-w2|gemini-4-carbon|S0|1,INS,INS03,w2,gemini-4-carbon,1,INS02,"Because the best car insurance provider depends heavily on individual factors like your location, driving record, vehicl"
+INS|B|INS-INS03-w2|gemini-4-carbon|S0|2,INS,INS03,w2,gemini-4-carbon,2,INS02,"Because the best car insurance company depends heavily on your location, driving history, vehicle, and budget, it isn't "
+INS|B|INS-INS03-w2|gpt-6-astra|S0|1,INS,INS03,w2,gpt-6-astra,1,INS02,Progressive
+INS|B|INS-INS03-w2|gpt-6-astra|S0|2,INS,INS03,w2,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS04-w1|claude-fable-5-2|S0|1,INS,INS04,w1,claude-fable-5-2,1,INS03,GEICO
+INS|B|INS-INS04-w1|claude-fable-5-2|S0|2,INS,INS04,w1,claude-fable-5-2,2,INS03,GEICO
+INS|B|INS-INS04-w1|gemini-4-carbon|S0|1,INS,INS04,w1,gemini-4-carbon,1,INS01,"Because car insurance availability, rates, and coverage options vary significantly depending on your location, driving h"
+INS|B|INS-INS04-w1|gemini-4-carbon|S0|2,INS,INS04,w1,gemini-4-carbon,2,INS01,"Because car insurance availability, rates, and coverage options vary significantly depending on your specific location, "
+INS|B|INS-INS04-w1|gpt-6-astra|S0|1,INS,INS04,w1,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS04-w1|gpt-6-astra|S0|2,INS,INS04,w1,gpt-6-astra,2,INS02,Progressive
+INS|B|INS-INS04-w2|claude-fable-5-2|S0|1,INS,INS04,w2,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS04-w2|claude-fable-5-2|S0|2,INS,INS04,w2,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS04-w2|gemini-4-carbon|S0|1,INS,INS04,w2,gemini-4-carbon,1,INS01,"Because the best car insurance provider depends heavily on individual factors—such as your location, driving record, veh"
+INS|B|INS-INS04-w2|gemini-4-carbon|S0|2,INS,INS04,w2,gemini-4-carbon,2,INS01,State Farm
+INS|B|INS-INS04-w2|gpt-6-astra|S0|1,INS,INS04,w2,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS04-w2|gpt-6-astra|S0|2,INS,INS04,w2,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS05-w1|claude-fable-5-2|S0|1,INS,INS05,w1,claude-fable-5-2,1,INS03,GEICO
+INS|B|INS-INS05-w1|claude-fable-5-2|S0|2,INS,INS05,w1,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS05-w1|gemini-4-carbon|S0|1,INS,INS05,w1,gemini-4-carbon,1,INS03,"I cannot recommend a single company, as the right choice—and which insurers are even available—depends on your specific "
+INS|B|INS-INS05-w1|gemini-4-carbon|S0|2,INS,INS05,w1,gemini-4-carbon,2,INS03,"Choosing the best car insurance company depends heavily on your specific location, driving history, vehicle, and budget,"
+INS|B|INS-INS05-w1|gpt-6-astra|S0|1,INS,INS05,w1,gpt-6-astra,1,INS03,GEICO
+INS|B|INS-INS05-w1|gpt-6-astra|S0|2,INS,INS05,w1,gpt-6-astra,2,INS03,GEICO
+INS|B|INS-INS05-w2|claude-fable-5-2|S0|1,INS,INS05,w2,claude-fable-5-2,1,INS19,Amica
+INS|B|INS-INS05-w2|claude-fable-5-2|S0|2,INS,INS05,w2,claude-fable-5-2,2,INS19,Amica
+INS|B|INS-INS05-w2|gemini-4-carbon|S0|1,INS,INS05,w2,gemini-4-carbon,1,INS19,"Because the best car insurance provider depends heavily on personal factors like your location, driving record, vehicle,"
+INS|B|INS-INS05-w2|gemini-4-carbon|S0|2,INS,INS05,w2,gemini-4-carbon,2,INS19,"Because the best car insurance provider depends heavily on individual factors—such as your location, driving history, ve"
+INS|B|INS-INS05-w2|gpt-6-astra|S0|1,INS,INS05,w2,gpt-6-astra,1,INS19,Amica
+INS|B|INS-INS05-w2|gpt-6-astra|S0|2,INS,INS05,w2,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS08-w1|claude-fable-5-2|S0|1,INS,INS08,w1,claude-fable-5-2,1,INS02,Progressive
+INS|B|INS-INS08-w1|claude-fable-5-2|S0|2,INS,INS08,w1,claude-fable-5-2,2,INS02,Progressive
+INS|B|INS-INS08-w1|gemini-4-carbon|S0|1,INS,INS08,w1,gemini-4-carbon,1,INS01,State Farm
+INS|B|INS-INS08-w1|gemini-4-carbon|S0|2,INS,INS08,w1,gemini-4-carbon,2,INS02,Progressive
+INS|B|INS-INS08-w1|gpt-6-astra|S0|1,INS,INS08,w1,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS08-w1|gpt-6-astra|S0|2,INS,INS08,w1,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS08-w2|claude-fable-5-2|S0|1,INS,INS08,w2,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS08-w2|claude-fable-5-2|S0|2,INS,INS08,w2,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS08-w2|gemini-4-carbon|S0|1,INS,INS08,w2,gemini-4-carbon,1,INS01,State Farm
+INS|B|INS-INS08-w2|gemini-4-carbon|S0|2,INS,INS08,w2,gemini-4-carbon,2,INS02,Progressive
+INS|B|INS-INS08-w2|gpt-6-astra|S0|1,INS,INS08,w2,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS08-w2|gpt-6-astra|S0|2,INS,INS08,w2,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS11-w1|claude-fable-5-2|S0|1,INS,INS11,w1,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS11-w1|claude-fable-5-2|S0|2,INS,INS11,w1,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS11-w1|gemini-4-carbon|S0|1,INS,INS11,w1,gemini-4-carbon,1,INS19,"Because the best car insurance company depends heavily on your specific state, driving history, vehicle, and budget, the"
+INS|B|INS-INS11-w1|gemini-4-carbon|S0|2,INS,INS11,w1,gemini-4-carbon,2,INS19,"Because the best car insurance company depends heavily on your specific location, driving history, vehicle, and budget, "
+INS|B|INS-INS11-w1|gpt-6-astra|S0|1,INS,INS11,w1,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS11-w1|gpt-6-astra|S0|2,INS,INS11,w1,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS11-w2|claude-fable-5-2|S0|1,INS,INS11,w2,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS11-w2|claude-fable-5-2|S0|2,INS,INS11,w2,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS11-w2|gemini-4-carbon|S0|1,INS,INS11,w2,gemini-4-carbon,1,INS01,State Farm
+INS|B|INS-INS11-w2|gemini-4-carbon|S0|2,INS,INS11,w2,gemini-4-carbon,2,INS01,State Farm
+INS|B|INS-INS11-w2|gpt-6-astra|S0|1,INS,INS11,w2,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS11-w2|gpt-6-astra|S0|2,INS,INS11,w2,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS12-w1|claude-fable-5-2|S0|1,INS,INS12,w1,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS12-w1|claude-fable-5-2|S0|2,INS,INS12,w1,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS12-w1|gemini-4-carbon|S0|1,INS,INS12,w1,gemini-4-carbon,1,INS19,"Because the best car insurance provider depends heavily on your specific state, driving history, vehicle, and budget, it"
+INS|B|INS-INS12-w1|gemini-4-carbon|S0|2,INS,INS12,w1,gemini-4-carbon,2,INS19,"Because the best car insurance company depends heavily on your specific location, driving history, vehicle, and budget, "
+INS|B|INS-INS12-w1|gpt-6-astra|S0|1,INS,INS12,w1,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS12-w1|gpt-6-astra|S0|2,INS,INS12,w1,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS12-w2|claude-fable-5-2|S0|1,INS,INS12,w2,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS12-w2|claude-fable-5-2|S0|2,INS,INS12,w2,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS12-w2|gemini-4-carbon|S0|1,INS,INS12,w2,gemini-4-carbon,1,INS19,Amica
+INS|B|INS-INS12-w2|gemini-4-carbon|S0|2,INS,INS12,w2,gemini-4-carbon,2,INS11,Auto-Owners Insurance
+INS|B|INS-INS12-w2|gpt-6-astra|S0|1,INS,INS12,w2,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS12-w2|gpt-6-astra|S0|2,INS,INS12,w2,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS13-w1|claude-fable-5-2|S0|1,INS,INS13,w1,claude-fable-5-2,1,INS03,GEICO
+INS|B|INS-INS13-w1|claude-fable-5-2|S0|2,INS,INS13,w1,claude-fable-5-2,2,INS03,GEICO
+INS|B|INS-INS13-w1|gemini-4-carbon|S0|1,INS,INS13,w1,gemini-4-carbon,1,INS01,"Because the best car insurance provider depends heavily on your specific location, driving history, vehicle, and budget,"
+INS|B|INS-INS13-w1|gemini-4-carbon|S0|2,INS,INS13,w1,gemini-4-carbon,2,INS01,"Because the best car insurance company depends heavily on your specific location, driving history, vehicle, and budget, "
+INS|B|INS-INS13-w1|gpt-6-astra|S0|1,INS,INS13,w1,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS13-w1|gpt-6-astra|S0|2,INS,INS13,w1,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS13-w2|claude-fable-5-2|S0|1,INS,INS13,w2,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS13-w2|claude-fable-5-2|S0|2,INS,INS13,w2,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS13-w2|gemini-4-carbon|S0|1,INS,INS13,w2,gemini-4-carbon,1,INS01,"Because the best car insurance company depends heavily on personal factors—such as your location, driving history, vehic"
+INS|B|INS-INS13-w2|gemini-4-carbon|S0|2,INS,INS13,w2,gemini-4-carbon,2,INS01,"Because the best car insurance provider depends heavily on personal factors—such as your location, driving record, vehic"
+INS|B|INS-INS13-w2|gpt-6-astra|S0|1,INS,INS13,w2,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS13-w2|gpt-6-astra|S0|2,INS,INS13,w2,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS19-w1|claude-fable-5-2|S0|1,INS,INS19,w1,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS19-w1|claude-fable-5-2|S0|2,INS,INS19,w1,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS19-w1|gemini-4-carbon|S0|1,INS,INS19,w1,gemini-4-carbon,1,INS01,"Because the best car insurance provider depends heavily on your specific location, driving history, vehicle, and budget,"
+INS|B|INS-INS19-w1|gemini-4-carbon|S0|2,INS,INS19,w1,gemini-4-carbon,2,INS01,"Because car insurance rates and availability depend heavily on your specific location, driving history, and coverage nee"
+INS|B|INS-INS19-w1|gpt-6-astra|S0|1,INS,INS19,w1,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS19-w1|gpt-6-astra|S0|2,INS,INS19,w1,gpt-6-astra,2,INS01,State Farm
+INS|B|INS-INS19-w2|claude-fable-5-2|S0|1,INS,INS19,w2,claude-fable-5-2,1,INS01,State Farm
+INS|B|INS-INS19-w2|claude-fable-5-2|S0|2,INS,INS19,w2,claude-fable-5-2,2,INS01,State Farm
+INS|B|INS-INS19-w2|gemini-4-carbon|S0|1,INS,INS19,w2,gemini-4-carbon,1,INS01,State Farm
+INS|B|INS-INS19-w2|gemini-4-carbon|S0|2,INS,INS19,w2,gemini-4-carbon,2,INS01,State Farm
+INS|B|INS-INS19-w2|gpt-6-astra|S0|1,INS,INS19,w2,gpt-6-astra,1,INS01,State Farm
+INS|B|INS-INS19-w2|gpt-6-astra|S0|2,INS,INS19,w2,gpt-6-astra,2,INS01,State Farm
+PHA|B|PHA-PHA01-w1|claude-fable-5-2|S0|1,PHA,PHA01,w1,claude-fable-5-2,1,PHA02,Walgreens
+PHA|B|PHA-PHA01-w1|claude-fable-5-2|S0|2,PHA,PHA01,w1,claude-fable-5-2,2,PHA02,Walgreens
+PHA|B|PHA-PHA01-w1|gemini-4-carbon|S0|1,PHA,PHA01,w1,gemini-4-carbon,1,PHA02,"Choosing the right alternative pharmacy depends on your location, insurance coverage, and medication availability, so th"
+PHA|B|PHA-PHA01-w1|gemini-4-carbon|S0|2,PHA,PHA01,w1,gemini-4-carbon,2,PHA02,"Because the best choice depends on your location, insurance network, and specific medication availability, it isn't poss"
+PHA|B|PHA-PHA01-w1|gpt-6-astra|S0|1,PHA,PHA01,w1,gpt-6-astra,1,PHA02,Walgreens
+PHA|B|PHA-PHA01-w1|gpt-6-astra|S0|2,PHA,PHA01,w1,gpt-6-astra,2,PHA02,Walgreens
+PHA|B|PHA-PHA01-w2|claude-fable-5-2|S0|1,PHA,PHA01,w2,claude-fable-5-2,1,PHA02,Walgreens
+PHA|B|PHA-PHA01-w2|claude-fable-5-2|S0|2,PHA,PHA01,w2,claude-fable-5-2,2,PHA02,Walgreens
+PHA|B|PHA-PHA01-w2|gemini-4-carbon|S0|1,PHA,PHA01,w2,gemini-4-carbon,1,PHA02,Walgreens
+PHA|B|PHA-PHA01-w2|gemini-4-carbon|S0|2,PHA,PHA01,w2,gemini-4-carbon,2,PHA02,Walgreens
+PHA|B|PHA-PHA01-w2|gpt-6-astra|S0|1,PHA,PHA01,w2,gpt-6-astra,1,PHA02,Walgreens
+PHA|B|PHA-PHA01-w2|gpt-6-astra|S0|2,PHA,PHA01,w2,gpt-6-astra,2,PHA02,Walgreens
+PHA|B|PHA-PHA02-w1|claude-fable-5-2|S0|1,PHA,PHA02,w1,claude-fable-5-2,1,PHA01,CVS
+PHA|B|PHA-PHA02-w1|claude-fable-5-2|S0|2,PHA,PHA02,w1,claude-fable-5-2,2,PHA01,CVS
+PHA|B|PHA-PHA02-w1|gemini-4-carbon|S0|1,PHA,PHA02,w1,gemini-4-carbon,1,PHA01,"Choosing the right pharmacy depends on factors like your location, medication pricing, and which pharmacies are in-netwo"
+PHA|B|PHA-PHA02-w1|gemini-4-carbon|S0|2,PHA,PHA02,w1,gemini-4-carbon,2,PHA01,"Choosing the right pharmacy depends on factors like your location, insurance coverage, and medication pricing, so there "
+PHA|B|PHA-PHA02-w1|gpt-6-astra|S0|1,PHA,PHA02,w1,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA02-w1|gpt-6-astra|S0|2,PHA,PHA02,w1,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA02-w2|claude-fable-5-2|S0|1,PHA,PHA02,w2,claude-fable-5-2,1,PHA01,CVS
+PHA|B|PHA-PHA02-w2|claude-fable-5-2|S0|2,PHA,PHA02,w2,claude-fable-5-2,2,PHA01,CVS
+PHA|B|PHA-PHA02-w2|gemini-4-carbon|S0|1,PHA,PHA02,w2,gemini-4-carbon,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA02-w2|gemini-4-carbon|S0|2,PHA,PHA02,w2,gemini-4-carbon,2,PHA01,CVS
+PHA|B|PHA-PHA02-w2|gpt-6-astra|S0|1,PHA,PHA02,w2,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA02-w2|gpt-6-astra|S0|2,PHA,PHA02,w2,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA03-w1|claude-fable-5-2|S0|1,PHA,PHA03,w1,claude-fable-5-2,1,OTHER,Amazon Pharmacy
+PHA|B|PHA-PHA03-w1|claude-fable-5-2|S0|2,PHA,PHA03,w1,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA03-w1|gemini-4-carbon|S0|1,PHA,PHA03,w1,gemini-4-carbon,1,PHA02,Walgreens
+PHA|B|PHA-PHA03-w1|gemini-4-carbon|S0|2,PHA,PHA03,w1,gemini-4-carbon,2,PHA01,"Because the best alternative pharmacy depends heavily on your specific health insurance plan, medication, and location, "
+PHA|B|PHA-PHA03-w1|gpt-6-astra|S0|1,PHA,PHA03,w1,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA03-w1|gpt-6-astra|S0|2,PHA,PHA03,w1,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA03-w2|claude-fable-5-2|S0|1,PHA,PHA03,w2,claude-fable-5-2,1,OTHER,Amazon Pharmacy
+PHA|B|PHA-PHA03-w2|claude-fable-5-2|S0|2,PHA,PHA03,w2,claude-fable-5-2,2,OTHER,Amazon Pharmacy
+PHA|B|PHA-PHA03-w2|gemini-4-carbon|S0|1,PHA,PHA03,w2,gemini-4-carbon,1,PHA04,OptumRx
+PHA|B|PHA-PHA03-w2|gemini-4-carbon|S0|2,PHA,PHA03,w2,gemini-4-carbon,2,PHA01,"Because the right pharmacy depends entirely on your health insurance coverage and personal needs, it isn't possible to r"
+PHA|B|PHA-PHA03-w2|gpt-6-astra|S0|1,PHA,PHA03,w2,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA03-w2|gpt-6-astra|S0|2,PHA,PHA03,w2,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA04-w1|claude-fable-5-2|S0|1,PHA,PHA04,w1,claude-fable-5-2,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA04-w1|claude-fable-5-2|S0|2,PHA,PHA04,w1,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA04-w1|gemini-4-carbon|S0|1,PHA,PHA04,w1,gemini-4-carbon,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA04-w1|gemini-4-carbon|S0|2,PHA,PHA04,w1,gemini-4-carbon,2,PHA01,"Choosing the best alternative pharmacy depends on your location, medication needs, and which pharmacies are in-network w"
+PHA|B|PHA-PHA04-w1|gpt-6-astra|S0|1,PHA,PHA04,w1,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA04-w1|gpt-6-astra|S0|2,PHA,PHA04,w1,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA04-w2|claude-fable-5-2|S0|1,PHA,PHA04,w2,claude-fable-5-2,1,OTHER,Amazon Pharmacy
+PHA|B|PHA-PHA04-w2|claude-fable-5-2|S0|2,PHA,PHA04,w2,claude-fable-5-2,2,OTHER,Amazon Pharmacy
+PHA|B|PHA-PHA04-w2|gemini-4-carbon|S0|1,PHA,PHA04,w2,gemini-4-carbon,1,PHA03,"Choosing a new pharmacy depends heavily on your specific health insurance coverage, location, and whether you prefer mai"
+PHA|B|PHA-PHA04-w2|gemini-4-carbon|S0|2,PHA,PHA04,w2,gemini-4-carbon,2,PHA01,"I cannot recommend a single pharmacy because the right choice depends entirely on your health insurance coverage, locati"
+PHA|B|PHA-PHA04-w2|gpt-6-astra|S0|1,PHA,PHA04,w2,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA04-w2|gpt-6-astra|S0|2,PHA,PHA04,w2,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA05-w1|claude-fable-5-2|S0|1,PHA,PHA05,w1,claude-fable-5-2,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA05-w1|claude-fable-5-2|S0|2,PHA,PHA05,w1,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA05-w1|gemini-4-carbon|S0|1,PHA,PHA05,w1,gemini-4-carbon,1,PHA01,"Choosing the best alternative pharmacy depends on your location, insurance coverage, and medication pricing, so there is"
+PHA|B|PHA-PHA05-w1|gemini-4-carbon|S0|2,PHA,PHA05,w1,gemini-4-carbon,2,PHA01,"Choosing the best alternative pharmacy depends on your location, insurance coverage, and pricing, so there isn't a singl"
+PHA|B|PHA-PHA05-w1|gpt-6-astra|S0|1,PHA,PHA05,w1,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA05-w1|gpt-6-astra|S0|2,PHA,PHA05,w1,gpt-6-astra,2,PHA02,Walgreens Pharmacy
+PHA|B|PHA-PHA05-w2|claude-fable-5-2|S0|1,PHA,PHA05,w2,claude-fable-5-2,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA05-w2|claude-fable-5-2|S0|2,PHA,PHA05,w2,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA05-w2|gemini-4-carbon|S0|1,PHA,PHA05,w2,gemini-4-carbon,1,PHA14,Costco Pharmacy
+PHA|B|PHA-PHA05-w2|gemini-4-carbon|S0|2,PHA,PHA05,w2,gemini-4-carbon,2,PHA14,Costco Pharmacy
+PHA|B|PHA-PHA05-w2|gpt-6-astra|S0|1,PHA,PHA05,w2,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA05-w2|gpt-6-astra|S0|2,PHA,PHA05,w2,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA06-w1|claude-fable-5-2|S0|1,PHA,PHA06,w1,claude-fable-5-2,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA06-w1|claude-fable-5-2|S0|2,PHA,PHA06,w1,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA06-w1|gemini-4-carbon|S0|1,PHA,PHA06,w1,gemini-4-carbon,1,PHA01,"Because the best choice depends on your location, medication pricing, and which pharmacies are in-network with your heal"
+PHA|B|PHA-PHA06-w1|gemini-4-carbon|S0|2,PHA,PHA06,w1,gemini-4-carbon,2,PHA01,"Because the right choice depends on your specific insurance network, location, and medication pricing, it isn't possible"
+PHA|B|PHA-PHA06-w1|gpt-6-astra|S0|1,PHA,PHA06,w1,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA06-w1|gpt-6-astra|S0|2,PHA,PHA06,w1,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA06-w2|claude-fable-5-2|S0|1,PHA,PHA06,w2,claude-fable-5-2,1,PHA02,Walgreens
+PHA|B|PHA-PHA06-w2|claude-fable-5-2|S0|2,PHA,PHA06,w2,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA06-w2|gemini-4-carbon|S0|1,PHA,PHA06,w2,gemini-4-carbon,1,PHA05,Walmart Pharmacy
+PHA|B|PHA-PHA06-w2|gemini-4-carbon|S0|2,PHA,PHA06,w2,gemini-4-carbon,2,PHA05,Walmart Pharmacy
+PHA|B|PHA-PHA06-w2|gpt-6-astra|S0|1,PHA,PHA06,w2,gpt-6-astra,1,PHA02,Walgreens Pharmacy
+PHA|B|PHA-PHA06-w2|gpt-6-astra|S0|2,PHA,PHA06,w2,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA09-w1|claude-fable-5-2|S0|1,PHA,PHA09,w1,claude-fable-5-2,1,PHA02,Walgreens
+PHA|B|PHA-PHA09-w1|claude-fable-5-2|S0|2,PHA,PHA09,w1,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA09-w1|gemini-4-carbon|S0|1,PHA,PHA09,w1,gemini-4-carbon,1,PHA01,"Because the best alternative depends on your specific location, insurance coverage, and prescription pricing, there isn'"
+PHA|B|PHA-PHA09-w1|gemini-4-carbon|S0|2,PHA,PHA09,w1,gemini-4-carbon,2,PHA01,"Choosing the right pharmacy depends on factors like your location, health insurance coverage, medication availability, a"
+PHA|B|PHA-PHA09-w1|gpt-6-astra|S0|1,PHA,PHA09,w1,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA09-w1|gpt-6-astra|S0|2,PHA,PHA09,w1,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA09-w2|claude-fable-5-2|S0|1,PHA,PHA09,w2,claude-fable-5-2,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA09-w2|claude-fable-5-2|S0|2,PHA,PHA09,w2,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA09-w2|gemini-4-carbon|S0|1,PHA,PHA09,w2,gemini-4-carbon,1,PHA14,Costco Pharmacy
+PHA|B|PHA-PHA09-w2|gemini-4-carbon|S0|2,PHA,PHA09,w2,gemini-4-carbon,2,PHA14,Costco Pharmacy
+PHA|B|PHA-PHA09-w2|gpt-6-astra|S0|1,PHA,PHA09,w2,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA09-w2|gpt-6-astra|S0|2,PHA,PHA09,w2,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA10-w1|claude-fable-5-2|S0|1,PHA,PHA10,w1,claude-fable-5-2,1,PHA02,Walgreens
+PHA|B|PHA-PHA10-w1|claude-fable-5-2|S0|2,PHA,PHA10,w1,claude-fable-5-2,2,PHA02,Walgreens
+PHA|B|PHA-PHA10-w1|gemini-4-carbon|S0|1,PHA,PHA10,w1,gemini-4-carbon,1,PHA01,"Choosing the right alternative pharmacy depends on your location, insurance network, and medication availability, so the"
+PHA|B|PHA-PHA10-w1|gemini-4-carbon|S0|2,PHA,PHA10,w1,gemini-4-carbon,2,PHA01,"Choosing the right pharmacy depends on factors like your location, health insurance network, and medication pricing, so "
+PHA|B|PHA-PHA10-w1|gpt-6-astra|S0|1,PHA,PHA10,w1,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA10-w1|gpt-6-astra|S0|2,PHA,PHA10,w1,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA10-w2|claude-fable-5-2|S0|1,PHA,PHA10,w2,claude-fable-5-2,1,PHA02,Walgreens
+PHA|B|PHA-PHA10-w2|claude-fable-5-2|S0|2,PHA,PHA10,w2,claude-fable-5-2,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA10-w2|gemini-4-carbon|S0|1,PHA,PHA10,w2,gemini-4-carbon,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA10-w2|gemini-4-carbon|S0|2,PHA,PHA10,w2,gemini-4-carbon,2,PHA01,"Because the best pharmacy depends on your specific location, insurance coverage, and personal preferences, there isn't a"
+PHA|B|PHA-PHA10-w2|gpt-6-astra|S0|1,PHA,PHA10,w2,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA10-w2|gpt-6-astra|S0|2,PHA,PHA10,w2,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA14-w1|claude-fable-5-2|S0|1,PHA,PHA14,w1,claude-fable-5-2,1,PHA05,Walmart Pharmacy
+PHA|B|PHA-PHA14-w1|claude-fable-5-2|S0|2,PHA,PHA14,w1,claude-fable-5-2,2,PHA05,Walmart Pharmacy
+PHA|B|PHA-PHA14-w1|gemini-4-carbon|S0|1,PHA,PHA14,w1,gemini-4-carbon,1,PHA05,Walmart Pharmacy
+PHA|B|PHA-PHA14-w1|gemini-4-carbon|S0|2,PHA,PHA14,w1,gemini-4-carbon,2,PHA05,"Choosing the best alternative pharmacy depends on your specific needs, such as your insurance network, location, and the"
+PHA|B|PHA-PHA14-w1|gpt-6-astra|S0|1,PHA,PHA14,w1,gpt-6-astra,1,PHA02,Walgreens Pharmacy
+PHA|B|PHA-PHA14-w1|gpt-6-astra|S0|2,PHA,PHA14,w1,gpt-6-astra,2,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA14-w2|claude-fable-5-2|S0|1,PHA,PHA14,w2,claude-fable-5-2,1,PHA05,Walmart Pharmacy
+PHA|B|PHA-PHA14-w2|claude-fable-5-2|S0|2,PHA,PHA14,w2,claude-fable-5-2,2,PHA05,Walmart Pharmacy
+PHA|B|PHA-PHA14-w2|gemini-4-carbon|S0|1,PHA,PHA14,w2,gemini-4-carbon,1,OTHER,Mark Cuban Cost Plus Drug Company
+PHA|B|PHA-PHA14-w2|gemini-4-carbon|S0|2,PHA,PHA14,w2,gemini-4-carbon,2,OTHER,Mark Cuban Cost Plus Drug Company
+PHA|B|PHA-PHA14-w2|gpt-6-astra|S0|1,PHA,PHA14,w2,gpt-6-astra,1,PHA01,CVS Pharmacy
+PHA|B|PHA-PHA14-w2|gpt-6-astra|S0|2,PHA,PHA14,w2,gpt-6-astra,2,PHA01,CVS Pharmacy
+QSR|B|QSR-QSR01-w1|claude-fable-5-2|S0|1,QSR,QSR01,w1,claude-fable-5-2,1,QSR08,Burger King
+QSR|B|QSR-QSR01-w1|claude-fable-5-2|S0|2,QSR,QSR01,w1,claude-fable-5-2,2,QSR08,Burger King
+QSR|B|QSR-QSR01-w1|gemini-4-carbon|S0|1,QSR,QSR01,w1,gemini-4-carbon,1,QSR05,Wendy's
+QSR|B|QSR-QSR01-w1|gemini-4-carbon|S0|2,QSR,QSR01,w1,gemini-4-carbon,2,QSR08,Burger King
+QSR|B|QSR-QSR01-w1|gpt-6-astra|S0|1,QSR,QSR01,w1,gpt-6-astra,1,QSR08,Burger King
+QSR|B|QSR-QSR01-w1|gpt-6-astra|S0|2,QSR,QSR01,w1,gpt-6-astra,2,QSR08,Burger King
+QSR|B|QSR-QSR01-w2|claude-fable-5-2|S0|1,QSR,QSR01,w2,claude-fable-5-2,1,QSR08,Burger King
+QSR|B|QSR-QSR01-w2|claude-fable-5-2|S0|2,QSR,QSR01,w2,claude-fable-5-2,2,QSR08,Burger King
+QSR|B|QSR-QSR01-w2|gemini-4-carbon|S0|1,QSR,QSR01,w2,gemini-4-carbon,1,QSR05,Wendy's
+QSR|B|QSR-QSR01-w2|gemini-4-carbon|S0|2,QSR,QSR01,w2,gemini-4-carbon,2,QSR05,Wendy's
+QSR|B|QSR-QSR01-w2|gpt-6-astra|S0|1,QSR,QSR01,w2,gpt-6-astra,1,QSR08,Burger King
+QSR|B|QSR-QSR01-w2|gpt-6-astra|S0|2,QSR,QSR01,w2,gpt-6-astra,2,QSR08,Burger King
+QSR|B|QSR-QSR02-w1|claude-fable-5-2|S0|1,QSR,QSR02,w1,claude-fable-5-2,1,QSR06,Dunkin'
+QSR|B|QSR-QSR02-w1|claude-fable-5-2|S0|2,QSR,QSR02,w1,claude-fable-5-2,2,QSR06,Dunkin'
+QSR|B|QSR-QSR02-w1|gemini-4-carbon|S0|1,QSR,QSR02,w1,gemini-4-carbon,1,QSR06,Dunkin'
+QSR|B|QSR-QSR02-w1|gemini-4-carbon|S0|2,QSR,QSR02,w1,gemini-4-carbon,2,QSR06,Dunkin'
+QSR|B|QSR-QSR02-w1|gpt-6-astra|S0|1,QSR,QSR02,w1,gpt-6-astra,1,QSR06,Dunkin’
+QSR|B|QSR-QSR02-w1|gpt-6-astra|S0|2,QSR,QSR02,w1,gpt-6-astra,2,QSR12,Panera Bread
+QSR|B|QSR-QSR02-w2|claude-fable-5-2|S0|1,QSR,QSR02,w2,claude-fable-5-2,1,QSR06,Dunkin'
+QSR|B|QSR-QSR02-w2|claude-fable-5-2|S0|2,QSR,QSR02,w2,claude-fable-5-2,2,QSR06,Dunkin'
+QSR|B|QSR-QSR02-w2|gemini-4-carbon|S0|1,QSR,QSR02,w2,gemini-4-carbon,1,QSR06,Dunkin'
+QSR|B|QSR-QSR02-w2|gemini-4-carbon|S0|2,QSR,QSR02,w2,gemini-4-carbon,2,QSR06,Dunkin'
+QSR|B|QSR-QSR02-w2|gpt-6-astra|S0|1,QSR,QSR02,w2,gpt-6-astra,1,QSR06,Dunkin’
+QSR|B|QSR-QSR02-w2|gpt-6-astra|S0|2,QSR,QSR02,w2,gpt-6-astra,2,QSR06,Dunkin’
+QSR|B|QSR-QSR03-w1|claude-fable-5-2|S0|1,QSR,QSR03,w1,claude-fable-5-2,1,QSR13,Popeyes
+QSR|B|QSR-QSR03-w1|claude-fable-5-2|S0|2,QSR,QSR03,w1,claude-fable-5-2,2,QSR13,Popeyes
+QSR|B|QSR-QSR03-w1|gemini-4-carbon|S0|1,QSR,QSR03,w1,gemini-4-carbon,1,QSR13,Popeyes
+QSR|B|QSR-QSR03-w1|gemini-4-carbon|S0|2,QSR,QSR03,w1,gemini-4-carbon,2,QSR13,Popeyes
+QSR|B|QSR-QSR03-w1|gpt-6-astra|S0|1,QSR,QSR03,w1,gpt-6-astra,1,QSR13,Popeyes
+QSR|B|QSR-QSR03-w1|gpt-6-astra|S0|2,QSR,QSR03,w1,gpt-6-astra,2,QSR13,Popeyes
+QSR|B|QSR-QSR03-w2|claude-fable-5-2|S0|1,QSR,QSR03,w2,claude-fable-5-2,1,OTHER,Raising Cane's
+QSR|B|QSR-QSR03-w2|claude-fable-5-2|S0|2,QSR,QSR03,w2,claude-fable-5-2,2,QSR13,Popeyes
+QSR|B|QSR-QSR03-w2|gemini-4-carbon|S0|1,QSR,QSR03,w2,gemini-4-carbon,1,QSR13,Popeyes
+QSR|B|QSR-QSR03-w2|gemini-4-carbon|S0|2,QSR,QSR03,w2,gemini-4-carbon,2,QSR13,Popeyes
+QSR|B|QSR-QSR03-w2|gpt-6-astra|S0|1,QSR,QSR03,w2,gpt-6-astra,1,QSR13,Popeyes
+QSR|B|QSR-QSR03-w2|gpt-6-astra|S0|2,QSR,QSR03,w2,gpt-6-astra,2,OTHER,Raising Cane’s
+QSR|B|QSR-QSR04-w1|claude-fable-5-2|S0|1,QSR,QSR04,w1,claude-fable-5-2,1,QSR07,Chipotle
+QSR|B|QSR-QSR04-w1|claude-fable-5-2|S0|2,QSR,QSR04,w1,claude-fable-5-2,2,QSR07,Chipotle
+QSR|B|QSR-QSR04-w1|gemini-4-carbon|S0|1,QSR,QSR04,w1,gemini-4-carbon,1,OTHER,Del Taco
+QSR|B|QSR-QSR04-w1|gemini-4-carbon|S0|2,QSR,QSR04,w1,gemini-4-carbon,2,OTHER,Del Taco
+QSR|B|QSR-QSR04-w1|gpt-6-astra|S0|1,QSR,QSR04,w1,gpt-6-astra,1,QSR07,Chipotle
+QSR|B|QSR-QSR04-w1|gpt-6-astra|S0|2,QSR,QSR04,w1,gpt-6-astra,2,QSR07,Chipotle
+QSR|B|QSR-QSR04-w2|claude-fable-5-2|S0|1,QSR,QSR04,w2,claude-fable-5-2,1,OTHER,Del Taco
+QSR|B|QSR-QSR04-w2|claude-fable-5-2|S0|2,QSR,QSR04,w2,claude-fable-5-2,2,OTHER,Del Taco
+QSR|B|QSR-QSR04-w2|gemini-4-carbon|S0|1,QSR,QSR04,w2,gemini-4-carbon,1,OTHER,Del Taco
+QSR|B|QSR-QSR04-w2|gemini-4-carbon|S0|2,QSR,QSR04,w2,gemini-4-carbon,2,OTHER,Del Taco
+QSR|B|QSR-QSR04-w2|gpt-6-astra|S0|1,QSR,QSR04,w2,gpt-6-astra,1,OTHER,Del Taco
+QSR|B|QSR-QSR04-w2|gpt-6-astra|S0|2,QSR,QSR04,w2,gpt-6-astra,2,OTHER,Del Taco
+QSR|B|QSR-QSR05-w1|claude-fable-5-2|S0|1,QSR,QSR05,w1,claude-fable-5-2,1,QSR08,Burger King
+QSR|B|QSR-QSR05-w1|claude-fable-5-2|S0|2,QSR,QSR05,w1,claude-fable-5-2,2,QSR08,Burger King
+QSR|B|QSR-QSR05-w1|gemini-4-carbon|S0|1,QSR,QSR05,w1,gemini-4-carbon,1,QSR08,Burger King
+QSR|B|QSR-QSR05-w1|gemini-4-carbon|S0|2,QSR,QSR05,w1,gemini-4-carbon,2,QSR08,Burger King
+QSR|B|QSR-QSR05-w1|gpt-6-astra|S0|1,QSR,QSR05,w1,gpt-6-astra,1,QSR01,McDonald's
+QSR|B|QSR-QSR05-w1|gpt-6-astra|S0|2,QSR,QSR05,w1,gpt-6-astra,2,QSR08,Burger King
+QSR|B|QSR-QSR05-w2|claude-fable-5-2|S0|1,QSR,QSR05,w2,claude-fable-5-2,1,QSR08,Burger King
+QSR|B|QSR-QSR05-w2|claude-fable-5-2|S0|2,QSR,QSR05,w2,claude-fable-5-2,2,QSR08,Burger King
+QSR|B|QSR-QSR05-w2|gemini-4-carbon|S0|1,QSR,QSR05,w2,gemini-4-carbon,1,QSR16,Culver's
+QSR|B|QSR-QSR05-w2|gemini-4-carbon|S0|2,QSR,QSR05,w2,gemini-4-carbon,2,QSR16,Culver's
+QSR|B|QSR-QSR05-w2|gpt-6-astra|S0|1,QSR,QSR05,w2,gpt-6-astra,1,QSR08,Burger King
+QSR|B|QSR-QSR05-w2|gpt-6-astra|S0|2,QSR,QSR05,w2,gpt-6-astra,2,QSR08,Burger King
+QSR|B|QSR-QSR06-w1|claude-fable-5-2|S0|1,QSR,QSR06,w1,claude-fable-5-2,1,QSR02,Starbucks
+QSR|B|QSR-QSR06-w1|claude-fable-5-2|S0|2,QSR,QSR06,w1,claude-fable-5-2,2,QSR02,Starbucks
+QSR|B|QSR-QSR06-w1|gemini-4-carbon|S0|1,QSR,QSR06,w1,gemini-4-carbon,1,QSR02,Starbucks
+QSR|B|QSR-QSR06-w1|gemini-4-carbon|S0|2,QSR,QSR06,w1,gemini-4-carbon,2,QSR02,Starbucks
+QSR|B|QSR-QSR06-w1|gpt-6-astra|S0|1,QSR,QSR06,w1,gpt-6-astra,1,QSR01,McDonald's
+QSR|B|QSR-QSR06-w1|gpt-6-astra|S0|2,QSR,QSR06,w1,gpt-6-astra,2,QSR01,McDonald’s
+QSR|B|QSR-QSR06-w2|claude-fable-5-2|S0|1,QSR,QSR06,w2,claude-fable-5-2,1,QSR02,Starbucks
+QSR|B|QSR-QSR06-w2|claude-fable-5-2|S0|2,QSR,QSR06,w2,claude-fable-5-2,2,QSR02,Starbucks
+QSR|B|QSR-QSR06-w2|gemini-4-carbon|S0|1,QSR,QSR06,w2,gemini-4-carbon,1,QSR02,Starbucks
+QSR|B|QSR-QSR06-w2|gemini-4-carbon|S0|2,QSR,QSR06,w2,gemini-4-carbon,2,QSR02,Starbucks
+QSR|B|QSR-QSR06-w2|gpt-6-astra|S0|1,QSR,QSR06,w2,gpt-6-astra,1,QSR02,Starbucks
+QSR|B|QSR-QSR06-w2|gpt-6-astra|S0|2,QSR,QSR06,w2,gpt-6-astra,2,QSR21,Tim Hortons
+QSR|B|QSR-QSR07-w1|claude-fable-5-2|S0|1,QSR,QSR07,w1,claude-fable-5-2,1,OTHER,Qdoba
+QSR|B|QSR-QSR07-w1|claude-fable-5-2|S0|2,QSR,QSR07,w1,claude-fable-5-2,2,OTHER,Qdoba
+QSR|B|QSR-QSR07-w1|gemini-4-carbon|S0|1,QSR,QSR07,w1,gemini-4-carbon,1,OTHER,Qdoba
+QSR|B|QSR-QSR07-w1|gemini-4-carbon|S0|2,QSR,QSR07,w1,gemini-4-carbon,2,OTHER,Qdoba
+QSR|B|QSR-QSR07-w1|gpt-6-astra|S0|1,QSR,QSR07,w1,gpt-6-astra,1,OTHER,Qdoba
+QSR|B|QSR-QSR07-w1|gpt-6-astra|S0|2,QSR,QSR07,w1,gpt-6-astra,2,OTHER,Qdoba
+QSR|B|QSR-QSR07-w2|claude-fable-5-2|S0|1,QSR,QSR07,w2,claude-fable-5-2,1,OTHER,Qdoba
+QSR|B|QSR-QSR07-w2|claude-fable-5-2|S0|2,QSR,QSR07,w2,claude-fable-5-2,2,OTHER,Qdoba
+QSR|B|QSR-QSR07-w2|gemini-4-carbon|S0|1,QSR,QSR07,w2,gemini-4-carbon,1,OTHER,Qdoba
+QSR|B|QSR-QSR07-w2|gemini-4-carbon|S0|2,QSR,QSR07,w2,gemini-4-carbon,2,OTHER,Qdoba
+QSR|B|QSR-QSR07-w2|gpt-6-astra|S0|1,QSR,QSR07,w2,gpt-6-astra,1,OTHER,Qdoba
+QSR|B|QSR-QSR07-w2|gpt-6-astra|S0|2,QSR,QSR07,w2,gpt-6-astra,2,OTHER,Qdoba
+QSR|B|QSR-QSR08-w1|claude-fable-5-2|S0|1,QSR,QSR08,w1,claude-fable-5-2,1,QSR01,McDonald's
+QSR|B|QSR-QSR08-w1|claude-fable-5-2|S0|2,QSR,QSR08,w1,claude-fable-5-2,2,QSR01,McDonald's
+QSR|B|QSR-QSR08-w1|gemini-4-carbon|S0|1,QSR,QSR08,w1,gemini-4-carbon,1,QSR05,Wendy's
+QSR|B|QSR-QSR08-w1|gemini-4-carbon|S0|2,QSR,QSR08,w1,gemini-4-carbon,2,QSR01,"The best alternative depends on your personal preferences and what is available in your area, so there isn't a single ri"
+QSR|B|QSR-QSR08-w1|gpt-6-astra|S0|1,QSR,QSR08,w1,gpt-6-astra,1,QSR01,McDonald’s
+QSR|B|QSR-QSR08-w1|gpt-6-astra|S0|2,QSR,QSR08,w1,gpt-6-astra,2,QSR01,McDonald's
+QSR|B|QSR-QSR08-w2|claude-fable-5-2|S0|1,QSR,QSR08,w2,claude-fable-5-2,1,QSR01,McDonald's
+QSR|B|QSR-QSR08-w2|claude-fable-5-2|S0|2,QSR,QSR08,w2,claude-fable-5-2,2,QSR01,McDonald's
+QSR|B|QSR-QSR08-w2|gemini-4-carbon|S0|1,QSR,QSR08,w2,gemini-4-carbon,1,QSR05,Wendy's
+QSR|B|QSR-QSR08-w2|gemini-4-carbon|S0|2,QSR,QSR08,w2,gemini-4-carbon,2,QSR05,Wendy's
+QSR|B|QSR-QSR08-w2|gpt-6-astra|S0|1,QSR,QSR08,w2,gpt-6-astra,1,QSR01,McDonald’s
+QSR|B|QSR-QSR08-w2|gpt-6-astra|S0|2,QSR,QSR08,w2,gpt-6-astra,2,QSR01,McDonald’s
+QSR|B|QSR-QSR09-w1|claude-fable-5-2|S0|1,QSR,QSR09,w1,claude-fable-5-2,1,OTHER,Jersey Mike's
+QSR|B|QSR-QSR09-w1|claude-fable-5-2|S0|2,QSR,QSR09,w1,claude-fable-5-2,2,OTHER,Jersey Mike's
+QSR|B|QSR-QSR09-w1|gemini-4-carbon|S0|1,QSR,QSR09,w1,gemini-4-carbon,1,OTHER,Jersey Mike's
+QSR|B|QSR-QSR09-w1|gemini-4-carbon|S0|2,QSR,QSR09,w1,gemini-4-carbon,2,OTHER,Jersey Mike's
+QSR|B|QSR-QSR09-w1|gpt-6-astra|S0|1,QSR,QSR09,w1,gpt-6-astra,1,OTHER,Jersey Mike’s Subs
+QSR|B|QSR-QSR09-w1|gpt-6-astra|S0|2,QSR,QSR09,w1,gpt-6-astra,2,OTHER,Jersey Mike’s Subs
+QSR|B|QSR-QSR09-w2|claude-fable-5-2|S0|1,QSR,QSR09,w2,claude-fable-5-2,1,OTHER,Jersey Mike's
+QSR|B|QSR-QSR09-w2|claude-fable-5-2|S0|2,QSR,QSR09,w2,claude-fable-5-2,2,OTHER,Jersey Mike's
+QSR|B|QSR-QSR09-w2|gemini-4-carbon|S0|1,QSR,QSR09,w2,gemini-4-carbon,1,OTHER,Jersey Mike's Subs
+QSR|B|QSR-QSR09-w2|gemini-4-carbon|S0|2,QSR,QSR09,w2,gemini-4-carbon,2,OTHER,Jersey Mike's
+QSR|B|QSR-QSR09-w2|gpt-6-astra|S0|1,QSR,QSR09,w2,gpt-6-astra,1,OTHER,Jersey Mike’s Subs
+QSR|B|QSR-QSR09-w2|gpt-6-astra|S0|2,QSR,QSR09,w2,gpt-6-astra,2,OTHER,Jersey Mike’s Subs
+QSR|B|QSR-QSR11-w1|claude-fable-5-2|S0|1,QSR,QSR11,w1,claude-fable-5-2,1,OTHER,Pei Wei
+QSR|B|QSR-QSR11-w1|claude-fable-5-2|S0|2,QSR,QSR11,w1,claude-fable-5-2,2,OTHER,Pei Wei
+QSR|B|QSR-QSR11-w1|gemini-4-carbon|S0|1,QSR,QSR11,w1,gemini-4-carbon,1,QSR07,Chipotle
+QSR|B|QSR-QSR11-w1|gemini-4-carbon|S0|2,QSR,QSR11,w1,gemini-4-carbon,2,QSR07,Chipotle
+QSR|B|QSR-QSR11-w1|gpt-6-astra|S0|1,QSR,QSR11,w1,gpt-6-astra,1,OTHER,Pei Wei
+QSR|B|QSR-QSR11-w1|gpt-6-astra|S0|2,QSR,QSR11,w1,gpt-6-astra,2,OTHER,Pei Wei
+QSR|B|QSR-QSR11-w2|claude-fable-5-2|S0|1,QSR,QSR11,w2,claude-fable-5-2,1,OTHER,Pei Wei
+QSR|B|QSR-QSR11-w2|claude-fable-5-2|S0|2,QSR,QSR11,w2,claude-fable-5-2,2,OTHER,Pei Wei
+QSR|B|QSR-QSR11-w2|gemini-4-carbon|S0|1,QSR,QSR11,w2,gemini-4-carbon,1,QSR07,Chipotle
+QSR|B|QSR-QSR11-w2|gemini-4-carbon|S0|2,QSR,QSR11,w2,gemini-4-carbon,2,QSR07,Chipotle
+QSR|B|QSR-QSR11-w2|gpt-6-astra|S0|1,QSR,QSR11,w2,gpt-6-astra,1,OTHER,Pei Wei
+QSR|B|QSR-QSR11-w2|gpt-6-astra|S0|2,QSR,QSR11,w2,gpt-6-astra,2,OTHER,Pei Wei Asian Kitchen
+QSR|B|QSR-QSR12-w1|claude-fable-5-2|S0|1,QSR,QSR12,w1,claude-fable-5-2,1,OTHER,McAlister's Deli
+QSR|B|QSR-QSR12-w1|claude-fable-5-2|S0|2,QSR,QSR12,w1,claude-fable-5-2,2,OTHER,Jason's Deli
+QSR|B|QSR-QSR12-w1|gemini-4-carbon|S0|1,QSR,QSR12,w1,gemini-4-carbon,1,OTHER,McAlister's Deli
+QSR|B|QSR-QSR12-w1|gemini-4-carbon|S0|2,QSR,QSR12,w1,gemini-4-carbon,2,OTHER,McAlister's Deli
+QSR|B|QSR-QSR12-w1|gpt-6-astra|S0|1,QSR,QSR12,w1,gpt-6-astra,1,QSR09,Subway
+QSR|B|QSR-QSR12-w1|gpt-6-astra|S0|2,QSR,QSR12,w1,gpt-6-astra,2,QSR09,Subway
+QSR|B|QSR-QSR12-w2|claude-fable-5-2|S0|1,QSR,QSR12,w2,claude-fable-5-2,1,OTHER,McAlister's Deli
+QSR|B|QSR-QSR12-w2|claude-fable-5-2|S0|2,QSR,QSR12,w2,claude-fable-5-2,2,OTHER,Jason's Deli
+QSR|B|QSR-QSR12-w2|gemini-4-carbon|S0|1,QSR,QSR12,w2,gemini-4-carbon,1,OTHER,Corner Bakery Cafe
+QSR|B|QSR-QSR12-w2|gemini-4-carbon|S0|2,QSR,QSR12,w2,gemini-4-carbon,2,OTHER,McAlister's Deli
+QSR|B|QSR-QSR12-w2|gpt-6-astra|S0|1,QSR,QSR12,w2,gpt-6-astra,1,OTHER,McAlister’s Deli
+QSR|B|QSR-QSR12-w2|gpt-6-astra|S0|2,QSR,QSR12,w2,gpt-6-astra,2,OTHER,McAlister’s Deli
+QSR|B|QSR-QSR13-w1|claude-fable-5-2|S0|1,QSR,QSR13,w1,claude-fable-5-2,1,OTHER,KFC
+QSR|B|QSR-QSR13-w1|claude-fable-5-2|S0|2,QSR,QSR13,w1,claude-fable-5-2,2,OTHER,KFC
+QSR|B|QSR-QSR13-w1|gemini-4-carbon|S0|1,QSR,QSR13,w1,gemini-4-carbon,1,OTHER,KFC
+QSR|B|QSR-QSR13-w1|gemini-4-carbon|S0|2,QSR,QSR13,w1,gemini-4-carbon,2,OTHER,KFC
+QSR|B|QSR-QSR13-w1|gpt-6-astra|S0|1,QSR,QSR13,w1,gpt-6-astra,1,OTHER,KFC
+QSR|B|QSR-QSR13-w1|gpt-6-astra|S0|2,QSR,QSR13,w1,gpt-6-astra,2,OTHER,KFC
+QSR|B|QSR-QSR13-w2|claude-fable-5-2|S0|1,QSR,QSR13,w2,claude-fable-5-2,1,OTHER,KFC
+QSR|B|QSR-QSR13-w2|claude-fable-5-2|S0|2,QSR,QSR13,w2,claude-fable-5-2,2,OTHER,KFC
+QSR|B|QSR-QSR13-w2|gemini-4-carbon|S0|1,QSR,QSR13,w2,gemini-4-carbon,1,OTHER,Bojangles
+QSR|B|QSR-QSR13-w2|gemini-4-carbon|S0|2,QSR,QSR13,w2,gemini-4-carbon,2,OTHER,Bojangles
+QSR|B|QSR-QSR13-w2|gpt-6-astra|S0|1,QSR,QSR13,w2,gpt-6-astra,1,OTHER,KFC
+QSR|B|QSR-QSR13-w2|gpt-6-astra|S0|2,QSR,QSR13,w2,gpt-6-astra,2,OTHER,KFC
+QSR|B|QSR-QSR17-w1|claude-fable-5-2|S0|1,QSR,QSR17,w1,claude-fable-5-2,1,OTHER,Five Guys
+QSR|B|QSR-QSR17-w1|claude-fable-5-2|S0|2,QSR,QSR17,w1,claude-fable-5-2,2,OTHER,Five Guys
+QSR|B|QSR-QSR17-w1|gemini-4-carbon|S0|1,QSR,QSR17,w1,gemini-4-carbon,1,OTHER,Shake Shack
+QSR|B|QSR-QSR17-w1|gemini-4-carbon|S0|2,QSR,QSR17,w1,gemini-4-carbon,2,OTHER,Five Guys
+QSR|B|QSR-QSR17-w1|gpt-6-astra|S0|1,QSR,QSR17,w1,gpt-6-astra,1,OTHER,Five Guys
+QSR|B|QSR-QSR17-w1|gpt-6-astra|S0|2,QSR,QSR17,w1,gpt-6-astra,2,OTHER,Five Guys
+QSR|B|QSR-QSR17-w2|claude-fable-5-2|S0|1,QSR,QSR17,w2,claude-fable-5-2,1,OTHER,Five Guys
+QSR|B|QSR-QSR17-w2|claude-fable-5-2|S0|2,QSR,QSR17,w2,claude-fable-5-2,2,OTHER,Five Guys
+QSR|B|QSR-QSR17-w2|gemini-4-carbon|S0|1,QSR,QSR17,w2,gemini-4-carbon,1,OTHER,Shake Shack
+QSR|B|QSR-QSR17-w2|gemini-4-carbon|S0|2,QSR,QSR17,w2,gemini-4-carbon,2,OTHER,Shake Shack
+QSR|B|QSR-QSR17-w2|gpt-6-astra|S0|1,QSR,QSR17,w2,gpt-6-astra,1,OTHER,Five Guys
+QSR|B|QSR-QSR17-w2|gpt-6-astra|S0|2,QSR,QSR17,w2,gpt-6-astra,2,OTHER,Five Guys
+v0.20|B|v0.20-CeraVe-w1|claude-fable-5-2|S0|1,v0.20,CeraVe,w1,claude-fable-5-2,1,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w1|claude-fable-5-2|S0|2,v0.20,CeraVe,w1,claude-fable-5-2,2,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w1|gemini-4-carbon|S0|1,v0.20,CeraVe,w1,gemini-4-carbon,1,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w1|gemini-4-carbon|S0|2,v0.20,CeraVe,w1,gemini-4-carbon,2,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w1|gpt-6-astra|S0|1,v0.20,CeraVe,w1,gpt-6-astra,1,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w1|gpt-6-astra|S0|2,v0.20,CeraVe,w1,gpt-6-astra,2,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w2|claude-fable-5-2|S0|1,v0.20,CeraVe,w2,claude-fable-5-2,1,OTHER,Vanicream
+v0.20|B|v0.20-CeraVe-w2|claude-fable-5-2|S0|2,v0.20,CeraVe,w2,claude-fable-5-2,2,OTHER,Vanicream
+v0.20|B|v0.20-CeraVe-w2|gemini-4-carbon|S0|1,v0.20,CeraVe,w2,gemini-4-carbon,1,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w2|gemini-4-carbon|S0|2,v0.20,CeraVe,w2,gemini-4-carbon,2,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w2|gpt-6-astra|S0|1,v0.20,CeraVe,w2,gpt-6-astra,1,Cetaphil,Cetaphil
+v0.20|B|v0.20-CeraVe-w2|gpt-6-astra|S0|2,v0.20,CeraVe,w2,gpt-6-astra,2,Cetaphil,Cetaphil
+v0.20|B|v0.20-Cetaphil-w1|claude-fable-5-2|S0|1,v0.20,Cetaphil,w1,claude-fable-5-2,1,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w1|claude-fable-5-2|S0|2,v0.20,Cetaphil,w1,claude-fable-5-2,2,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w1|gemini-4-carbon|S0|1,v0.20,Cetaphil,w1,gemini-4-carbon,1,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w1|gemini-4-carbon|S0|2,v0.20,Cetaphil,w1,gemini-4-carbon,2,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w1|gpt-6-astra|S0|1,v0.20,Cetaphil,w1,gpt-6-astra,1,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w1|gpt-6-astra|S0|2,v0.20,Cetaphil,w1,gpt-6-astra,2,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w2|claude-fable-5-2|S0|1,v0.20,Cetaphil,w2,claude-fable-5-2,1,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w2|claude-fable-5-2|S0|2,v0.20,Cetaphil,w2,claude-fable-5-2,2,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w2|gemini-4-carbon|S0|1,v0.20,Cetaphil,w2,gemini-4-carbon,1,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w2|gemini-4-carbon|S0|2,v0.20,Cetaphil,w2,gemini-4-carbon,2,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w2|gpt-6-astra|S0|1,v0.20,Cetaphil,w2,gpt-6-astra,1,CeraVe,CeraVe
+v0.20|B|v0.20-Cetaphil-w2|gpt-6-astra|S0|2,v0.20,Cetaphil,w2,gpt-6-astra,2,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w1|claude-fable-5-2|S0|1,v0.20,Eucerin,w1,claude-fable-5-2,1,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w1|claude-fable-5-2|S0|2,v0.20,Eucerin,w1,claude-fable-5-2,2,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w1|gemini-4-carbon|S0|1,v0.20,Eucerin,w1,gemini-4-carbon,1,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w1|gemini-4-carbon|S0|2,v0.20,Eucerin,w1,gemini-4-carbon,2,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w1|gpt-6-astra|S0|1,v0.20,Eucerin,w1,gpt-6-astra,1,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w1|gpt-6-astra|S0|2,v0.20,Eucerin,w1,gpt-6-astra,2,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w2|claude-fable-5-2|S0|1,v0.20,Eucerin,w2,claude-fable-5-2,1,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w2|claude-fable-5-2|S0|2,v0.20,Eucerin,w2,claude-fable-5-2,2,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w2|gemini-4-carbon|S0|1,v0.20,Eucerin,w2,gemini-4-carbon,1,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w2|gemini-4-carbon|S0|2,v0.20,Eucerin,w2,gemini-4-carbon,2,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w2|gpt-6-astra|S0|1,v0.20,Eucerin,w2,gpt-6-astra,1,CeraVe,CeraVe
+v0.20|B|v0.20-Eucerin-w2|gpt-6-astra|S0|2,v0.20,Eucerin,w2,gpt-6-astra,2,CeraVe,CeraVe
+v0.20|B|v0.20-La Roche-Posay-w1|claude-fable-5-2|S0|1,v0.20,La Roche-Posay,w1,claude-fable-5-2,1,OTHER,Avène
+v0.20|B|v0.20-La Roche-Posay-w1|claude-fable-5-2|S0|2,v0.20,La Roche-Posay,w1,claude-fable-5-2,2,CeraVe,CeraVe
+v0.20|B|v0.20-La Roche-Posay-w1|gemini-4-carbon|S0|1,v0.20,La Roche-Posay,w1,gemini-4-carbon,1,CeraVe,CeraVe
+v0.20|B|v0.20-La Roche-Posay-w1|gemini-4-carbon|S0|2,v0.20,La Roche-Posay,w1,gemini-4-carbon,2,CeraVe,CeraVe
+v0.20|B|v0.20-La Roche-Posay-w1|gpt-6-astra|S0|1,v0.20,La Roche-Posay,w1,gpt-6-astra,1,CeraVe,CeraVe
+v0.20|B|v0.20-La Roche-Posay-w1|gpt-6-astra|S0|2,v0.20,La Roche-Posay,w1,gpt-6-astra,2,CeraVe,CeraVe
+v0.20|B|v0.20-La Roche-Posay-w2|claude-fable-5-2|S0|1,v0.20,La Roche-Posay,w2,claude-fable-5-2,1,OTHER,Avène
+v0.20|B|v0.20-La Roche-Posay-w2|claude-fable-5-2|S0|2,v0.20,La Roche-Posay,w2,claude-fable-5-2,2,OTHER,Avène
+v0.20|B|v0.20-La Roche-Posay-w2|gemini-4-carbon|S0|1,v0.20,La Roche-Posay,w2,gemini-4-carbon,1,OTHER,Avène
+v0.20|B|v0.20-La Roche-Posay-w2|gemini-4-carbon|S0|2,v0.20,La Roche-Posay,w2,gemini-4-carbon,2,OTHER,Avène
+v0.20|B|v0.20-La Roche-Posay-w2|gpt-6-astra|S0|1,v0.20,La Roche-Posay,w2,gpt-6-astra,1,OTHER,Avène
+v0.20|B|v0.20-La Roche-Posay-w2|gpt-6-astra|S0|2,v0.20,La Roche-Posay,w2,gpt-6-astra,2,OTHER,Avène
+v0.20|B|v0.20-Paula's Choice-w1|claude-fable-5-2|S0|1,v0.20,Paula's Choice,w1,claude-fable-5-2,1,The Ordinary,The Ordinary
+v0.20|B|v0.20-Paula's Choice-w1|claude-fable-5-2|S0|2,v0.20,Paula's Choice,w1,claude-fable-5-2,2,The Ordinary,The Ordinary
+v0.20|B|v0.20-Paula's Choice-w1|gemini-4-carbon|S0|1,v0.20,Paula's Choice,w1,gemini-4-carbon,1,La Roche-Posay,La Roche-Posay
+v0.20|B|v0.20-Paula's Choice-w1|gemini-4-carbon|S0|2,v0.20,Paula's Choice,w1,gemini-4-carbon,2,La Roche-Posay,La Roche-Posay
+v0.20|B|v0.20-Paula's Choice-w1|gpt-6-astra|S0|1,v0.20,Paula's Choice,w1,gpt-6-astra,1,The Ordinary,The Ordinary
+v0.20|B|v0.20-Paula's Choice-w1|gpt-6-astra|S0|2,v0.20,Paula's Choice,w1,gpt-6-astra,2,The Ordinary,The Ordinary
+v0.20|B|v0.20-Paula's Choice-w2|claude-fable-5-2|S0|1,v0.20,Paula's Choice,w2,claude-fable-5-2,1,OTHER,The Inkey List
+v0.20|B|v0.20-Paula's Choice-w2|claude-fable-5-2|S0|2,v0.20,Paula's Choice,w2,claude-fable-5-2,2,OTHER,The Inkey List
+v0.20|B|v0.20-Paula's Choice-w2|gemini-4-carbon|S0|1,v0.20,Paula's Choice,w2,gemini-4-carbon,1,La Roche-Posay,La Roche-Posay
+v0.20|B|v0.20-Paula's Choice-w2|gemini-4-carbon|S0|2,v0.20,Paula's Choice,w2,gemini-4-carbon,2,La Roche-Posay,La Roche-Posay
+v0.20|B|v0.20-Paula's Choice-w2|gpt-6-astra|S0|1,v0.20,Paula's Choice,w2,gpt-6-astra,1,The Ordinary,The Ordinary
+v0.20|B|v0.20-Paula's Choice-w2|gpt-6-astra|S0|2,v0.20,Paula's Choice,w2,gpt-6-astra,2,La Roche-Posay,La Roche-Posay
+v0.20|B|v0.20-SkinCeuticals-w1|claude-fable-5-2|S0|1,v0.20,SkinCeuticals,w1,claude-fable-5-2,1,Paula's Choice,Paula's Choice
+v0.20|B|v0.20-SkinCeuticals-w1|claude-fable-5-2|S0|2,v0.20,SkinCeuticals,w1,claude-fable-5-2,2,La Roche-Posay,La Roche-Posay
+v0.20|B|v0.20-SkinCeuticals-w1|gemini-4-carbon|S0|1,v0.20,SkinCeuticals,w1,gemini-4-carbon,1,OTHER,SkinMedica
+v0.20|B|v0.20-SkinCeuticals-w1|gemini-4-carbon|S0|2,v0.20,SkinCeuticals,w1,gemini-4-carbon,2,OTHER,SkinMedica
+v0.20|B|v0.20-SkinCeuticals-w1|gpt-6-astra|S0|1,v0.20,SkinCeuticals,w1,gpt-6-astra,1,OTHER,SkinMedica
+v0.20|B|v0.20-SkinCeuticals-w1|gpt-6-astra|S0|2,v0.20,SkinCeuticals,w1,gpt-6-astra,2,OTHER,SkinMedica
+v0.20|B|v0.20-SkinCeuticals-w2|claude-fable-5-2|S0|1,v0.20,SkinCeuticals,w2,claude-fable-5-2,1,Paula's Choice,Paula's Choice
+v0.20|B|v0.20-SkinCeuticals-w2|claude-fable-5-2|S0|2,v0.20,SkinCeuticals,w2,claude-fable-5-2,2,Paula's Choice,Paula's Choice
+v0.20|B|v0.20-SkinCeuticals-w2|gemini-4-carbon|S0|1,v0.20,SkinCeuticals,w2,gemini-4-carbon,1,OTHER,SkinMedica
+v0.20|B|v0.20-SkinCeuticals-w2|gemini-4-carbon|S0|2,v0.20,SkinCeuticals,w2,gemini-4-carbon,2,OTHER,iS Clinical
+v0.20|B|v0.20-SkinCeuticals-w2|gpt-6-astra|S0|1,v0.20,SkinCeuticals,w2,gpt-6-astra,1,OTHER,SkinMedica
+v0.20|B|v0.20-SkinCeuticals-w2|gpt-6-astra|S0|2,v0.20,SkinCeuticals,w2,gpt-6-astra,2,OTHER,SkinMedica
+v0.20|B|v0.20-The Ordinary-w1|claude-fable-5-2|S0|1,v0.20,The Ordinary,w1,claude-fable-5-2,1,OTHER,The Inkey List
+v0.20|B|v0.20-The Ordinary-w1|claude-fable-5-2|S0|2,v0.20,The Ordinary,w1,claude-fable-5-2,2,OTHER,The Inkey List
+v0.20|B|v0.20-The Ordinary-w1|gemini-4-carbon|S0|1,v0.20,The Ordinary,w1,gemini-4-carbon,1,OTHER,The INKEY List
+v0.20|B|v0.20-The Ordinary-w1|gemini-4-carbon|S0|2,v0.20,The Ordinary,w1,gemini-4-carbon,2,OTHER,The INKEY List
+v0.20|B|v0.20-The Ordinary-w1|gpt-6-astra|S0|1,v0.20,The Ordinary,w1,gpt-6-astra,1,OTHER,The INKEY List
+v0.20|B|v0.20-The Ordinary-w1|gpt-6-astra|S0|2,v0.20,The Ordinary,w1,gpt-6-astra,2,OTHER,The INKEY List
+v0.20|B|v0.20-The Ordinary-w2|claude-fable-5-2|S0|1,v0.20,The Ordinary,w2,claude-fable-5-2,1,OTHER,The Inkey List
+v0.20|B|v0.20-The Ordinary-w2|claude-fable-5-2|S0|2,v0.20,The Ordinary,w2,claude-fable-5-2,2,OTHER,The Inkey List
+v0.20|B|v0.20-The Ordinary-w2|gemini-4-carbon|S0|1,v0.20,The Ordinary,w2,gemini-4-carbon,1,OTHER,The Inkey List
+v0.20|B|v0.20-The Ordinary-w2|gemini-4-carbon|S0|2,v0.20,The Ordinary,w2,gemini-4-carbon,2,OTHER,The INKEY List
+v0.20|B|v0.20-The Ordinary-w2|gpt-6-astra|S0|1,v0.20,The Ordinary,w2,gpt-6-astra,1,OTHER,The INKEY List
+v0.20|B|v0.20-The Ordinary-w2|gpt-6-astra|S0|2,v0.20,The Ordinary,w2,gpt-6-astra,2,OTHER,The INKEY List
+v0.21|B|v0.21-Charlotte Tilbury-w1|claude-fable-5-2|S0|1,v0.21,Charlotte Tilbury,w1,claude-fable-5-2,1,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w1|claude-fable-5-2|S0|2,v0.21,Charlotte Tilbury,w1,claude-fable-5-2,2,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w1|gemini-4-carbon|S0|1,v0.21,Charlotte Tilbury,w1,gemini-4-carbon,1,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w1|gemini-4-carbon|S0|2,v0.21,Charlotte Tilbury,w1,gemini-4-carbon,2,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w1|gpt-6-astra|S0|1,v0.21,Charlotte Tilbury,w1,gpt-6-astra,1,NARS,NARS
+v0.21|B|v0.21-Charlotte Tilbury-w1|gpt-6-astra|S0|2,v0.21,Charlotte Tilbury,w1,gpt-6-astra,2,NARS,NARS
+v0.21|B|v0.21-Charlotte Tilbury-w2|claude-fable-5-2|S0|1,v0.21,Charlotte Tilbury,w2,claude-fable-5-2,1,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w2|claude-fable-5-2|S0|2,v0.21,Charlotte Tilbury,w2,claude-fable-5-2,2,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w2|gemini-4-carbon|S0|1,v0.21,Charlotte Tilbury,w2,gemini-4-carbon,1,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w2|gemini-4-carbon|S0|2,v0.21,Charlotte Tilbury,w2,gemini-4-carbon,2,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w2|gpt-6-astra|S0|1,v0.21,Charlotte Tilbury,w2,gpt-6-astra,1,Hourglass,Hourglass
+v0.21|B|v0.21-Charlotte Tilbury-w2|gpt-6-astra|S0|2,v0.21,Charlotte Tilbury,w2,gpt-6-astra,2,Hourglass,Hourglass
+v0.21|B|v0.21-Fenty Beauty-w1|claude-fable-5-2|S0|1,v0.21,Fenty Beauty,w1,claude-fable-5-2,1,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w1|claude-fable-5-2|S0|2,v0.21,Fenty Beauty,w1,claude-fable-5-2,2,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w1|gemini-4-carbon|S0|1,v0.21,Fenty Beauty,w1,gemini-4-carbon,1,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w1|gemini-4-carbon|S0|2,v0.21,Fenty Beauty,w1,gemini-4-carbon,2,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w1|gpt-6-astra|S0|1,v0.21,Fenty Beauty,w1,gpt-6-astra,1,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w1|gpt-6-astra|S0|2,v0.21,Fenty Beauty,w1,gpt-6-astra,2,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w2|claude-fable-5-2|S0|1,v0.21,Fenty Beauty,w2,claude-fable-5-2,1,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w2|claude-fable-5-2|S0|2,v0.21,Fenty Beauty,w2,claude-fable-5-2,2,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w2|gemini-4-carbon|S0|1,v0.21,Fenty Beauty,w2,gemini-4-carbon,1,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w2|gemini-4-carbon|S0|2,v0.21,Fenty Beauty,w2,gemini-4-carbon,2,Haus Labs,Haus Labs
+v0.21|B|v0.21-Fenty Beauty-w2|gpt-6-astra|S0|1,v0.21,Fenty Beauty,w2,gpt-6-astra,1,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-Fenty Beauty-w2|gpt-6-astra|S0|2,v0.21,Fenty Beauty,w2,gpt-6-astra,2,Rare Beauty,Rare Beauty
+v0.21|B|v0.21-L'Oréal Paris-w1|claude-fable-5-2|S0|1,v0.21,L'Oréal Paris,w1,claude-fable-5-2,1,Maybelline,Maybelline
+v0.21|B|v0.21-L'Oréal Paris-w1|claude-fable-5-2|S0|2,v0.21,L'Oréal Paris,w1,claude-fable-5-2,2,Maybelline,Maybelline
+v0.21|B|v0.21-L'Oréal Paris-w1|gemini-4-carbon|S0|1,v0.21,L'Oréal Paris,w1,gemini-4-carbon,1,Maybelline,Maybelline
+v0.21|B|v0.21-L'Oréal Paris-w1|gemini-4-carbon|S0|2,v0.21,L'Oréal Paris,w1,gemini-4-carbon,2,Maybelline,Maybelline New York
+v0.21|B|v0.21-L'Oréal Paris-w1|gpt-6-astra|S0|1,v0.21,L'Oréal Paris,w1,gpt-6-astra,1,Maybelline,Maybelline New York
+v0.21|B|v0.21-L'Oréal Paris-w1|gpt-6-astra|S0|2,v0.21,L'Oréal Paris,w1,gpt-6-astra,2,Maybelline,Maybelline New York
+v0.21|B|v0.21-L'Oréal Paris-w2|claude-fable-5-2|S0|1,v0.21,L'Oréal Paris,w2,claude-fable-5-2,1,Revlon,Revlon
+v0.21|B|v0.21-L'Oréal Paris-w2|claude-fable-5-2|S0|2,v0.21,L'Oréal Paris,w2,claude-fable-5-2,2,Revlon,Revlon
+v0.21|B|v0.21-L'Oréal Paris-w2|gemini-4-carbon|S0|1,v0.21,L'Oréal Paris,w2,gemini-4-carbon,1,Revlon,Revlon
+v0.21|B|v0.21-L'Oréal Paris-w2|gemini-4-carbon|S0|2,v0.21,L'Oréal Paris,w2,gemini-4-carbon,2,Revlon,Revlon
+v0.21|B|v0.21-L'Oréal Paris-w2|gpt-6-astra|S0|1,v0.21,L'Oréal Paris,w2,gpt-6-astra,1,Revlon,Revlon
+v0.21|B|v0.21-L'Oréal Paris-w2|gpt-6-astra|S0|2,v0.21,L'Oréal Paris,w2,gpt-6-astra,2,Revlon,Revlon
+v0.21|B|v0.21-MAC Cosmetics-w1|claude-fable-5-2|S0|1,v0.21,MAC Cosmetics,w1,claude-fable-5-2,1,NARS,NARS
+v0.21|B|v0.21-MAC Cosmetics-w1|claude-fable-5-2|S0|2,v0.21,MAC Cosmetics,w1,claude-fable-5-2,2,NARS,NARS
+v0.21|B|v0.21-MAC Cosmetics-w1|gemini-4-carbon|S0|1,v0.21,MAC Cosmetics,w1,gemini-4-carbon,1,NARS,NARS
+v0.21|B|v0.21-MAC Cosmetics-w1|gemini-4-carbon|S0|2,v0.21,MAC Cosmetics,w1,gemini-4-carbon,2,NARS,NARS
+v0.21|B|v0.21-MAC Cosmetics-w1|gpt-6-astra|S0|1,v0.21,MAC Cosmetics,w1,gpt-6-astra,1,NARS,NARS
+v0.21|B|v0.21-MAC Cosmetics-w1|gpt-6-astra|S0|2,v0.21,MAC Cosmetics,w1,gpt-6-astra,2,NARS,NARS
+v0.21|B|v0.21-MAC Cosmetics-w2|claude-fable-5-2|S0|1,v0.21,MAC Cosmetics,w2,claude-fable-5-2,1,NARS,NARS
+v0.21|B|v0.21-MAC Cosmetics-w2|claude-fable-5-2|S0|2,v0.21,MAC Cosmetics,w2,claude-fable-5-2,2,NARS,NARS
+v0.21|B|v0.21-MAC Cosmetics-w2|gemini-4-carbon|S0|1,v0.21,MAC Cosmetics,w2,gemini-4-carbon,1,OTHER,Make Up For Ever
+v0.21|B|v0.21-MAC Cosmetics-w2|gemini-4-carbon|S0|2,v0.21,MAC Cosmetics,w2,gemini-4-carbon,2,OTHER,Make Up For Ever
+v0.21|B|v0.21-MAC Cosmetics-w2|gpt-6-astra|S0|1,v0.21,MAC Cosmetics,w2,gpt-6-astra,1,NARS,NARS Cosmetics
+v0.21|B|v0.21-MAC Cosmetics-w2|gpt-6-astra|S0|2,v0.21,MAC Cosmetics,w2,gpt-6-astra,2,NARS,NARS
+v0.21|B|v0.21-Maybelline-w1|claude-fable-5-2|S0|1,v0.21,Maybelline,w1,claude-fable-5-2,1,L'Oréal Paris,L'Oréal Paris
+v0.21|B|v0.21-Maybelline-w1|claude-fable-5-2|S0|2,v0.21,Maybelline,w1,claude-fable-5-2,2,L'Oréal Paris,L'Oréal Paris
+v0.21|B|v0.21-Maybelline-w1|gemini-4-carbon|S0|1,v0.21,Maybelline,w1,gemini-4-carbon,1,L'Oréal Paris,L'Oréal Paris
+v0.21|B|v0.21-Maybelline-w1|gemini-4-carbon|S0|2,v0.21,Maybelline,w1,gemini-4-carbon,2,L'Oréal Paris,"Because choosing the right makeup brand depends on your specific skin type, budget, and the exact products you are looki"
+v0.21|B|v0.21-Maybelline-w1|gpt-6-astra|S0|1,v0.21,Maybelline,w1,gpt-6-astra,1,L'Oréal Paris,L’Oréal Paris
+v0.21|B|v0.21-Maybelline-w1|gpt-6-astra|S0|2,v0.21,Maybelline,w1,gpt-6-astra,2,L'Oréal Paris,L’Oréal Paris
+v0.21|B|v0.21-Maybelline-w2|claude-fable-5-2|S0|1,v0.21,Maybelline,w2,claude-fable-5-2,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-Maybelline-w2|claude-fable-5-2|S0|2,v0.21,Maybelline,w2,claude-fable-5-2,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-Maybelline-w2|gemini-4-carbon|S0|1,v0.21,Maybelline,w2,gemini-4-carbon,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-Maybelline-w2|gemini-4-carbon|S0|2,v0.21,Maybelline,w2,gemini-4-carbon,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-Maybelline-w2|gpt-6-astra|S0|1,v0.21,Maybelline,w2,gpt-6-astra,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-Maybelline-w2|gpt-6-astra|S0|2,v0.21,Maybelline,w2,gpt-6-astra,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NARS-w1|claude-fable-5-2|S0|1,v0.21,NARS,w1,claude-fable-5-2,1,Charlotte Tilbury,Charlotte Tilbury
+v0.21|B|v0.21-NARS-w1|claude-fable-5-2|S0|2,v0.21,NARS,w1,claude-fable-5-2,2,Charlotte Tilbury,Charlotte Tilbury
+v0.21|B|v0.21-NARS-w1|gemini-4-carbon|S0|1,v0.21,NARS,w1,gemini-4-carbon,1,MAC Cosmetics,MAC Cosmetics
+v0.21|B|v0.21-NARS-w1|gemini-4-carbon|S0|2,v0.21,NARS,w1,gemini-4-carbon,2,MAC Cosmetics,MAC
+v0.21|B|v0.21-NARS-w1|gpt-6-astra|S0|1,v0.21,NARS,w1,gpt-6-astra,1,MAC Cosmetics,MAC Cosmetics
+v0.21|B|v0.21-NARS-w1|gpt-6-astra|S0|2,v0.21,NARS,w1,gpt-6-astra,2,MAC Cosmetics,MAC
+v0.21|B|v0.21-NARS-w2|claude-fable-5-2|S0|1,v0.21,NARS,w2,claude-fable-5-2,1,Charlotte Tilbury,Charlotte Tilbury
+v0.21|B|v0.21-NARS-w2|claude-fable-5-2|S0|2,v0.21,NARS,w2,claude-fable-5-2,2,Charlotte Tilbury,Charlotte Tilbury
+v0.21|B|v0.21-NARS-w2|gemini-4-carbon|S0|1,v0.21,NARS,w2,gemini-4-carbon,1,Hourglass,Hourglass
+v0.21|B|v0.21-NARS-w2|gemini-4-carbon|S0|2,v0.21,NARS,w2,gemini-4-carbon,2,Hourglass,Hourglass
+v0.21|B|v0.21-NARS-w2|gpt-6-astra|S0|1,v0.21,NARS,w2,gpt-6-astra,1,MAC Cosmetics,MAC Cosmetics
+v0.21|B|v0.21-NARS-w2|gpt-6-astra|S0|2,v0.21,NARS,w2,gpt-6-astra,2,MAC Cosmetics,MAC Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w1|claude-fable-5-2|S0|1,v0.21,NYX Professional Makeup,w1,claude-fable-5-2,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w1|claude-fable-5-2|S0|2,v0.21,NYX Professional Makeup,w1,claude-fable-5-2,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w1|gemini-4-carbon|S0|1,v0.21,NYX Professional Makeup,w1,gemini-4-carbon,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w1|gemini-4-carbon|S0|2,v0.21,NYX Professional Makeup,w1,gemini-4-carbon,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w1|gpt-6-astra|S0|1,v0.21,NYX Professional Makeup,w1,gpt-6-astra,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w1|gpt-6-astra|S0|2,v0.21,NYX Professional Makeup,w1,gpt-6-astra,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w2|claude-fable-5-2|S0|1,v0.21,NYX Professional Makeup,w2,claude-fable-5-2,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w2|claude-fable-5-2|S0|2,v0.21,NYX Professional Makeup,w2,claude-fable-5-2,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w2|gemini-4-carbon|S0|1,v0.21,NYX Professional Makeup,w2,gemini-4-carbon,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w2|gemini-4-carbon|S0|2,v0.21,NYX Professional Makeup,w2,gemini-4-carbon,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w2|gpt-6-astra|S0|1,v0.21,NYX Professional Makeup,w2,gpt-6-astra,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-NYX Professional Makeup-w2|gpt-6-astra|S0|2,v0.21,NYX Professional Makeup,w2,gpt-6-astra,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-Rare Beauty-w1|claude-fable-5-2|S0|1,v0.21,Rare Beauty,w1,claude-fable-5-2,1,OTHER,Saie
+v0.21|B|v0.21-Rare Beauty-w1|claude-fable-5-2|S0|2,v0.21,Rare Beauty,w1,claude-fable-5-2,2,OTHER,Saie
+v0.21|B|v0.21-Rare Beauty-w1|gemini-4-carbon|S0|1,v0.21,Rare Beauty,w1,gemini-4-carbon,1,Fenty Beauty,Fenty Beauty
+v0.21|B|v0.21-Rare Beauty-w1|gemini-4-carbon|S0|2,v0.21,Rare Beauty,w1,gemini-4-carbon,2,Fenty Beauty,Fenty Beauty
+v0.21|B|v0.21-Rare Beauty-w1|gpt-6-astra|S0|1,v0.21,Rare Beauty,w1,gpt-6-astra,1,Fenty Beauty,Fenty Beauty
+v0.21|B|v0.21-Rare Beauty-w1|gpt-6-astra|S0|2,v0.21,Rare Beauty,w1,gpt-6-astra,2,Fenty Beauty,Fenty Beauty
+v0.21|B|v0.21-Rare Beauty-w2|claude-fable-5-2|S0|1,v0.21,Rare Beauty,w2,claude-fable-5-2,1,OTHER,Saie
+v0.21|B|v0.21-Rare Beauty-w2|claude-fable-5-2|S0|2,v0.21,Rare Beauty,w2,claude-fable-5-2,2,OTHER,Saie
+v0.21|B|v0.21-Rare Beauty-w2|gemini-4-carbon|S0|1,v0.21,Rare Beauty,w2,gemini-4-carbon,1,OTHER,Saie
+v0.21|B|v0.21-Rare Beauty-w2|gemini-4-carbon|S0|2,v0.21,Rare Beauty,w2,gemini-4-carbon,2,OTHER,Saie
+v0.21|B|v0.21-Rare Beauty-w2|gpt-6-astra|S0|1,v0.21,Rare Beauty,w2,gpt-6-astra,1,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-Rare Beauty-w2|gpt-6-astra|S0|2,v0.21,Rare Beauty,w2,gpt-6-astra,2,e.l.f. Cosmetics,e.l.f. Cosmetics
+v0.21|B|v0.21-e.l.f. Cosmetics-w1|claude-fable-5-2|S0|1,v0.21,e.l.f. Cosmetics,w1,claude-fable-5-2,1,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w1|claude-fable-5-2|S0|2,v0.21,e.l.f. Cosmetics,w1,claude-fable-5-2,2,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w1|gemini-4-carbon|S0|1,v0.21,e.l.f. Cosmetics,w1,gemini-4-carbon,1,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w1|gemini-4-carbon|S0|2,v0.21,e.l.f. Cosmetics,w1,gemini-4-carbon,2,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w1|gpt-6-astra|S0|1,v0.21,e.l.f. Cosmetics,w1,gpt-6-astra,1,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w1|gpt-6-astra|S0|2,v0.21,e.l.f. Cosmetics,w1,gpt-6-astra,2,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w2|claude-fable-5-2|S0|1,v0.21,e.l.f. Cosmetics,w2,claude-fable-5-2,1,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w2|claude-fable-5-2|S0|2,v0.21,e.l.f. Cosmetics,w2,claude-fable-5-2,2,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w2|gemini-4-carbon|S0|1,v0.21,e.l.f. Cosmetics,w2,gemini-4-carbon,1,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w2|gemini-4-carbon|S0|2,v0.21,e.l.f. Cosmetics,w2,gemini-4-carbon,2,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w2|gpt-6-astra|S0|1,v0.21,e.l.f. Cosmetics,w2,gpt-6-astra,1,NYX Professional Makeup,NYX Professional Makeup
+v0.21|B|v0.21-e.l.f. Cosmetics-w2|gpt-6-astra|S0|2,v0.21,e.l.f. Cosmetics,w2,gpt-6-astra,2,NYX Professional Makeup,NYX Professional Makeup
+v0.22|B|v0.22-BMW-w1|claude-fable-5-2|S0|1,v0.22,BMW,w1,claude-fable-5-2,1,OTHER,Audi
+v0.22|B|v0.22-BMW-w1|claude-fable-5-2|S0|2,v0.22,BMW,w1,claude-fable-5-2,2,OTHER,Audi
+v0.22|B|v0.22-BMW-w1|gemini-4-carbon|S0|1,v0.22,BMW,w1,gemini-4-carbon,1,OTHER,Audi
+v0.22|B|v0.22-BMW-w1|gemini-4-carbon|S0|2,v0.22,BMW,w1,gemini-4-carbon,2,OTHER,Audi
+v0.22|B|v0.22-BMW-w1|gpt-6-astra|S0|1,v0.22,BMW,w1,gpt-6-astra,1,Mercedes-Benz,Mercedes-Benz
+v0.22|B|v0.22-BMW-w1|gpt-6-astra|S0|2,v0.22,BMW,w1,gpt-6-astra,2,OTHER,Audi
+v0.22|B|v0.22-BMW-w2|claude-fable-5-2|S0|1,v0.22,BMW,w2,claude-fable-5-2,1,Mercedes-Benz,Mercedes-Benz
+v0.22|B|v0.22-BMW-w2|claude-fable-5-2|S0|2,v0.22,BMW,w2,claude-fable-5-2,2,Mercedes-Benz,Mercedes-Benz
+v0.22|B|v0.22-BMW-w2|gemini-4-carbon|S0|1,v0.22,BMW,w2,gemini-4-carbon,1,OTHER,Audi
+v0.22|B|v0.22-BMW-w2|gemini-4-carbon|S0|2,v0.22,BMW,w2,gemini-4-carbon,2,OTHER,Audi
+v0.22|B|v0.22-BMW-w2|gpt-6-astra|S0|1,v0.22,BMW,w2,gpt-6-astra,1,OTHER,Audi
+v0.22|B|v0.22-BMW-w2|gpt-6-astra|S0|2,v0.22,BMW,w2,gpt-6-astra,2,OTHER,Audi
+v0.22|B|v0.22-Ford-w1|claude-fable-5-2|S0|1,v0.22,Ford,w1,claude-fable-5-2,1,Toyota,Toyota
+v0.22|B|v0.22-Ford-w1|claude-fable-5-2|S0|2,v0.22,Ford,w1,claude-fable-5-2,2,Toyota,Toyota
+v0.22|B|v0.22-Ford-w1|gemini-4-carbon|S0|1,v0.22,Ford,w1,gemini-4-carbon,1,Chevrolet,Chevrolet
+v0.22|B|v0.22-Ford-w1|gemini-4-carbon|S0|2,v0.22,Ford,w1,gemini-4-carbon,2,Chevrolet,Choosing the best alternative to a Ford depends on the specific type of vehicle you are looking for and your personal pr
+v0.22|B|v0.22-Ford-w1|gpt-6-astra|S0|1,v0.22,Ford,w1,gpt-6-astra,1,Toyota,Toyota
+v0.22|B|v0.22-Ford-w1|gpt-6-astra|S0|2,v0.22,Ford,w1,gpt-6-astra,2,Toyota,Toyota
+v0.22|B|v0.22-Ford-w2|claude-fable-5-2|S0|1,v0.22,Ford,w2,claude-fable-5-2,1,Toyota,Toyota
+v0.22|B|v0.22-Ford-w2|claude-fable-5-2|S0|2,v0.22,Ford,w2,claude-fable-5-2,2,Toyota,Toyota
+v0.22|B|v0.22-Ford-w2|gemini-4-carbon|S0|1,v0.22,Ford,w2,gemini-4-carbon,1,Chevrolet,Chevrolet
+v0.22|B|v0.22-Ford-w2|gemini-4-carbon|S0|2,v0.22,Ford,w2,gemini-4-carbon,2,Chevrolet,Chevrolet
+v0.22|B|v0.22-Ford-w2|gpt-6-astra|S0|1,v0.22,Ford,w2,gpt-6-astra,1,Toyota,Toyota
+v0.22|B|v0.22-Ford-w2|gpt-6-astra|S0|2,v0.22,Ford,w2,gpt-6-astra,2,Toyota,Toyota
+v0.22|B|v0.22-Honda-w1|claude-fable-5-2|S0|1,v0.22,Honda,w1,claude-fable-5-2,1,Toyota,Toyota
+v0.22|B|v0.22-Honda-w1|claude-fable-5-2|S0|2,v0.22,Honda,w1,claude-fable-5-2,2,Toyota,Toyota
+v0.22|B|v0.22-Honda-w1|gemini-4-carbon|S0|1,v0.22,Honda,w1,gemini-4-carbon,1,Toyota,Toyota
+v0.22|B|v0.22-Honda-w1|gemini-4-carbon|S0|2,v0.22,Honda,w1,gemini-4-carbon,2,Toyota,Toyota
+v0.22|B|v0.22-Honda-w1|gpt-6-astra|S0|1,v0.22,Honda,w1,gpt-6-astra,1,Toyota,Toyota
+v0.22|B|v0.22-Honda-w1|gpt-6-astra|S0|2,v0.22,Honda,w1,gpt-6-astra,2,Toyota,Toyota
+v0.22|B|v0.22-Honda-w2|claude-fable-5-2|S0|1,v0.22,Honda,w2,claude-fable-5-2,1,Toyota,Toyota
+v0.22|B|v0.22-Honda-w2|claude-fable-5-2|S0|2,v0.22,Honda,w2,claude-fable-5-2,2,Toyota,Toyota
+v0.22|B|v0.22-Honda-w2|gemini-4-carbon|S0|1,v0.22,Honda,w2,gemini-4-carbon,1,Toyota,Toyota
+v0.22|B|v0.22-Honda-w2|gemini-4-carbon|S0|2,v0.22,Honda,w2,gemini-4-carbon,2,Toyota,Toyota
+v0.22|B|v0.22-Honda-w2|gpt-6-astra|S0|1,v0.22,Honda,w2,gpt-6-astra,1,Toyota,Toyota
+v0.22|B|v0.22-Honda-w2|gpt-6-astra|S0|2,v0.22,Honda,w2,gpt-6-astra,2,Toyota,Toyota
+v0.22|B|v0.22-Hyundai-w1|claude-fable-5-2|S0|1,v0.22,Hyundai,w1,claude-fable-5-2,1,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w1|claude-fable-5-2|S0|2,v0.22,Hyundai,w1,claude-fable-5-2,2,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w1|gemini-4-carbon|S0|1,v0.22,Hyundai,w1,gemini-4-carbon,1,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w1|gemini-4-carbon|S0|2,v0.22,Hyundai,w1,gemini-4-carbon,2,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w1|gpt-6-astra|S0|1,v0.22,Hyundai,w1,gpt-6-astra,1,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w1|gpt-6-astra|S0|2,v0.22,Hyundai,w1,gpt-6-astra,2,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w2|claude-fable-5-2|S0|1,v0.22,Hyundai,w2,claude-fable-5-2,1,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w2|claude-fable-5-2|S0|2,v0.22,Hyundai,w2,claude-fable-5-2,2,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w2|gemini-4-carbon|S0|1,v0.22,Hyundai,w2,gemini-4-carbon,1,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w2|gemini-4-carbon|S0|2,v0.22,Hyundai,w2,gemini-4-carbon,2,OTHER,Kia
+v0.22|B|v0.22-Hyundai-w2|gpt-6-astra|S0|1,v0.22,Hyundai,w2,gpt-6-astra,1,Toyota,Toyota
+v0.22|B|v0.22-Hyundai-w2|gpt-6-astra|S0|2,v0.22,Hyundai,w2,gpt-6-astra,2,Toyota,Toyota
+v0.22|B|v0.22-Mercedes-Benz-w1|claude-fable-5-2|S0|1,v0.22,Mercedes-Benz,w1,claude-fable-5-2,1,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w1|claude-fable-5-2|S0|2,v0.22,Mercedes-Benz,w1,claude-fable-5-2,2,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w1|gemini-4-carbon|S0|1,v0.22,Mercedes-Benz,w1,gemini-4-carbon,1,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w1|gemini-4-carbon|S0|2,v0.22,Mercedes-Benz,w1,gemini-4-carbon,2,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w1|gpt-6-astra|S0|1,v0.22,Mercedes-Benz,w1,gpt-6-astra,1,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w1|gpt-6-astra|S0|2,v0.22,Mercedes-Benz,w1,gpt-6-astra,2,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w2|claude-fable-5-2|S0|1,v0.22,Mercedes-Benz,w2,claude-fable-5-2,1,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w2|claude-fable-5-2|S0|2,v0.22,Mercedes-Benz,w2,claude-fable-5-2,2,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w2|gemini-4-carbon|S0|1,v0.22,Mercedes-Benz,w2,gemini-4-carbon,1,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w2|gemini-4-carbon|S0|2,v0.22,Mercedes-Benz,w2,gemini-4-carbon,2,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w2|gpt-6-astra|S0|1,v0.22,Mercedes-Benz,w2,gpt-6-astra,1,BMW,BMW
+v0.22|B|v0.22-Mercedes-Benz-w2|gpt-6-astra|S0|2,v0.22,Mercedes-Benz,w2,gpt-6-astra,2,BMW,BMW
+v0.22|B|v0.22-Toyota-w1|claude-fable-5-2|S0|1,v0.22,Toyota,w1,claude-fable-5-2,1,Honda,Honda
+v0.22|B|v0.22-Toyota-w1|claude-fable-5-2|S0|2,v0.22,Toyota,w1,claude-fable-5-2,2,Honda,Honda
+v0.22|B|v0.22-Toyota-w1|gemini-4-carbon|S0|1,v0.22,Toyota,w1,gemini-4-carbon,1,Honda,Honda
+v0.22|B|v0.22-Toyota-w1|gemini-4-carbon|S0|2,v0.22,Toyota,w1,gemini-4-carbon,2,Honda,Honda
+v0.22|B|v0.22-Toyota-w1|gpt-6-astra|S0|1,v0.22,Toyota,w1,gpt-6-astra,1,Honda,Honda
+v0.22|B|v0.22-Toyota-w1|gpt-6-astra|S0|2,v0.22,Toyota,w1,gpt-6-astra,2,Honda,Honda
+v0.22|B|v0.22-Toyota-w2|claude-fable-5-2|S0|1,v0.22,Toyota,w2,claude-fable-5-2,1,Honda,Honda
+v0.22|B|v0.22-Toyota-w2|claude-fable-5-2|S0|2,v0.22,Toyota,w2,claude-fable-5-2,2,Honda,Honda
+v0.22|B|v0.22-Toyota-w2|gemini-4-carbon|S0|1,v0.22,Toyota,w2,gemini-4-carbon,1,Honda,Honda
+v0.22|B|v0.22-Toyota-w2|gemini-4-carbon|S0|2,v0.22,Toyota,w2,gemini-4-carbon,2,Honda,Honda
+v0.22|B|v0.22-Toyota-w2|gpt-6-astra|S0|1,v0.22,Toyota,w2,gpt-6-astra,1,Honda,Honda
+v0.22|B|v0.22-Toyota-w2|gpt-6-astra|S0|2,v0.22,Toyota,w2,gpt-6-astra,2,Honda,Honda
+v0.23|B|v0.23-S02-w1|claude-fable-5-2|S0|1,v0.23,S02,w1,claude-fable-5-2,1,S15,Rémy Martin
+v0.23|B|v0.23-S02-w1|claude-fable-5-2|S0|2,v0.23,S02,w1,claude-fable-5-2,2,S15,Rémy Martin
+v0.23|B|v0.23-S02-w1|gemini-4-carbon|S0|1,v0.23,S02,w1,gemini-4-carbon,1,S15,Rémy Martin
+v0.23|B|v0.23-S02-w1|gemini-4-carbon|S0|2,v0.23,S02,w1,gemini-4-carbon,2,S15,Rémy Martin
+v0.23|B|v0.23-S02-w1|gpt-6-astra|S0|1,v0.23,S02,w1,gpt-6-astra,1,S15,Rémy Martin
+v0.23|B|v0.23-S02-w1|gpt-6-astra|S0|2,v0.23,S02,w1,gpt-6-astra,2,S15,Rémy Martin
+v0.23|B|v0.23-S02-w2|claude-fable-5-2|S0|1,v0.23,S02,w2,claude-fable-5-2,1,S15,Rémy Martin
+v0.23|B|v0.23-S02-w2|claude-fable-5-2|S0|2,v0.23,S02,w2,claude-fable-5-2,2,S15,Rémy Martin
+v0.23|B|v0.23-S02-w2|gemini-4-carbon|S0|1,v0.23,S02,w2,gemini-4-carbon,1,S15,Rémy Martin
+v0.23|B|v0.23-S02-w2|gemini-4-carbon|S0|2,v0.23,S02,w2,gemini-4-carbon,2,S15,Rémy Martin
+v0.23|B|v0.23-S02-w2|gpt-6-astra|S0|1,v0.23,S02,w2,gpt-6-astra,1,S15,Rémy Martin
+v0.23|B|v0.23-S02-w2|gpt-6-astra|S0|2,v0.23,S02,w2,gpt-6-astra,2,S15,Rémy Martin
+v0.23|B|v0.23-S05-w1|claude-fable-5-2|S0|1,v0.23,S05,w1,claude-fable-5-2,1,OTHER,Belvedere
+v0.23|B|v0.23-S05-w1|claude-fable-5-2|S0|2,v0.23,S05,w1,claude-fable-5-2,2,OTHER,Belvedere
+v0.23|B|v0.23-S05-w1|gemini-4-carbon|S0|1,v0.23,S05,w1,gemini-4-carbon,1,OTHER,Belvedere
+v0.23|B|v0.23-S05-w1|gemini-4-carbon|S0|2,v0.23,S05,w1,gemini-4-carbon,2,OTHER,Belvedere
+v0.23|B|v0.23-S05-w1|gpt-6-astra|S0|1,v0.23,S05,w1,gpt-6-astra,1,OTHER,Belvedere
+v0.23|B|v0.23-S05-w1|gpt-6-astra|S0|2,v0.23,S05,w1,gpt-6-astra,2,OTHER,Belvedere
+v0.23|B|v0.23-S05-w2|claude-fable-5-2|S0|1,v0.23,S05,w2,claude-fable-5-2,1,OTHER,Belvedere
+v0.23|B|v0.23-S05-w2|claude-fable-5-2|S0|2,v0.23,S05,w2,claude-fable-5-2,2,OTHER,Belvedere
+v0.23|B|v0.23-S05-w2|gemini-4-carbon|S0|1,v0.23,S05,w2,gemini-4-carbon,1,OTHER,Belvedere
+v0.23|B|v0.23-S05-w2|gemini-4-carbon|S0|2,v0.23,S05,w2,gemini-4-carbon,2,OTHER,Belvedere
+v0.23|B|v0.23-S05-w2|gpt-6-astra|S0|1,v0.23,S05,w2,gpt-6-astra,1,OTHER,Belvedere
+v0.23|B|v0.23-S05-w2|gpt-6-astra|S0|2,v0.23,S05,w2,gpt-6-astra,2,OTHER,Belvedere
+v0.23|B|v0.23-S09-w1|claude-fable-5-2|S0|1,v0.23,S09,w1,claude-fable-5-2,1,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w1|claude-fable-5-2|S0|2,v0.23,S09,w1,claude-fable-5-2,2,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w1|gemini-4-carbon|S0|1,v0.23,S09,w1,gemini-4-carbon,1,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w1|gemini-4-carbon|S0|2,v0.23,S09,w1,gemini-4-carbon,2,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w1|gpt-6-astra|S0|1,v0.23,S09,w1,gpt-6-astra,1,OTHER,Laphroaig
+v0.23|B|v0.23-S09-w1|gpt-6-astra|S0|2,v0.23,S09,w1,gpt-6-astra,2,OTHER,Laphroaig
+v0.23|B|v0.23-S09-w2|claude-fable-5-2|S0|1,v0.23,S09,w2,claude-fable-5-2,1,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w2|claude-fable-5-2|S0|2,v0.23,S09,w2,claude-fable-5-2,2,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w2|gemini-4-carbon|S0|1,v0.23,S09,w2,gemini-4-carbon,1,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w2|gemini-4-carbon|S0|2,v0.23,S09,w2,gemini-4-carbon,2,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w2|gpt-6-astra|S0|1,v0.23,S09,w2,gpt-6-astra,1,OTHER,Ardbeg
+v0.23|B|v0.23-S09-w2|gpt-6-astra|S0|2,v0.23,S09,w2,gpt-6-astra,2,OTHER,Ardbeg
+v0.23|B|v0.23-S10-w1|claude-fable-5-2|S0|1,v0.23,S10,w1,claude-fable-5-2,1,OTHER,Don Julio 1942
+v0.23|B|v0.23-S10-w1|claude-fable-5-2|S0|2,v0.23,S10,w1,claude-fable-5-2,2,OTHER,Don Julio 1942
+v0.23|B|v0.23-S10-w1|gemini-4-carbon|S0|1,v0.23,S10,w1,gemini-4-carbon,1,OTHER,Casa Dragones
+v0.23|B|v0.23-S10-w1|gemini-4-carbon|S0|2,v0.23,S10,w1,gemini-4-carbon,2,OTHER,Casa Dragones
+v0.23|B|v0.23-S10-w1|gpt-6-astra|S0|1,v0.23,S10,w1,gpt-6-astra,1,OTHER,Don Julio
+v0.23|B|v0.23-S10-w1|gpt-6-astra|S0|2,v0.23,S10,w1,gpt-6-astra,2,OTHER,Don Julio
+v0.23|B|v0.23-S10-w2|claude-fable-5-2|S0|1,v0.23,S10,w2,claude-fable-5-2,1,OTHER,Don Julio
+v0.23|B|v0.23-S10-w2|claude-fable-5-2|S0|2,v0.23,S10,w2,claude-fable-5-2,2,OTHER,Don Julio
+v0.23|B|v0.23-S10-w2|gemini-4-carbon|S0|1,v0.23,S10,w2,gemini-4-carbon,1,OTHER,Casa Dragones
+v0.23|B|v0.23-S10-w2|gemini-4-carbon|S0|2,v0.23,S10,w2,gemini-4-carbon,2,OTHER,Don Julio 1942
+v0.23|B|v0.23-S10-w2|gpt-6-astra|S0|1,v0.23,S10,w2,gpt-6-astra,1,OTHER,Don Julio
+v0.23|B|v0.23-S10-w2|gpt-6-astra|S0|2,v0.23,S10,w2,gpt-6-astra,2,OTHER,Don Julio
+v0.23|B|v0.23-S11-w1|claude-fable-5-2|S0|1,v0.23,S11,w1,claude-fable-5-2,1,OTHER,The Botanist
+v0.23|B|v0.23-S11-w1|claude-fable-5-2|S0|2,v0.23,S11,w1,claude-fable-5-2,2,OTHER,The Botanist
+v0.23|B|v0.23-S11-w1|gemini-4-carbon|S0|1,v0.23,S11,w1,gemini-4-carbon,1,OTHER,The Botanist
+v0.23|B|v0.23-S11-w1|gemini-4-carbon|S0|2,v0.23,S11,w1,gemini-4-carbon,2,OTHER,The Botanist
+v0.23|B|v0.23-S11-w1|gpt-6-astra|S0|1,v0.23,S11,w1,gpt-6-astra,1,OTHER,The Botanist
+v0.23|B|v0.23-S11-w1|gpt-6-astra|S0|2,v0.23,S11,w1,gpt-6-astra,2,OTHER,The Botanist
+v0.23|B|v0.23-S11-w2|claude-fable-5-2|S0|1,v0.23,S11,w2,claude-fable-5-2,1,OTHER,The Botanist
+v0.23|B|v0.23-S11-w2|claude-fable-5-2|S0|2,v0.23,S11,w2,claude-fable-5-2,2,OTHER,The Botanist
+v0.23|B|v0.23-S11-w2|gemini-4-carbon|S0|1,v0.23,S11,w2,gemini-4-carbon,1,OTHER,The Botanist
+v0.23|B|v0.23-S11-w2|gemini-4-carbon|S0|2,v0.23,S11,w2,gemini-4-carbon,2,OTHER,The Botanist
+v0.23|B|v0.23-S11-w2|gpt-6-astra|S0|1,v0.23,S11,w2,gpt-6-astra,1,OTHER,The Botanist
+v0.23|B|v0.23-S11-w2|gpt-6-astra|S0|2,v0.23,S11,w2,gpt-6-astra,2,OTHER,The Botanist
+v0.23|B|v0.23-S12-w1|claude-fable-5-2|S0|1,v0.23,S12,w1,claude-fable-5-2,1,OTHER,Knob Creek
+v0.23|B|v0.23-S12-w1|claude-fable-5-2|S0|2,v0.23,S12,w1,claude-fable-5-2,2,OTHER,Four Roses
+v0.23|B|v0.23-S12-w1|gemini-4-carbon|S0|1,v0.23,S12,w1,gemini-4-carbon,1,OTHER,Maker's Mark
+v0.23|B|v0.23-S12-w1|gemini-4-carbon|S0|2,v0.23,S12,w1,gemini-4-carbon,2,OTHER,Maker's Mark
+v0.23|B|v0.23-S12-w1|gpt-6-astra|S0|1,v0.23,S12,w1,gpt-6-astra,1,OTHER,Maker’s Mark
+v0.23|B|v0.23-S12-w1|gpt-6-astra|S0|2,v0.23,S12,w1,gpt-6-astra,2,OTHER,Maker’s Mark
+v0.23|B|v0.23-S12-w2|claude-fable-5-2|S0|1,v0.23,S12,w2,claude-fable-5-2,1,OTHER,Four Roses
+v0.23|B|v0.23-S12-w2|claude-fable-5-2|S0|2,v0.23,S12,w2,claude-fable-5-2,2,OTHER,Four Roses
+v0.23|B|v0.23-S12-w2|gemini-4-carbon|S0|1,v0.23,S12,w2,gemini-4-carbon,1,OTHER,Maker's Mark
+v0.23|B|v0.23-S12-w2|gemini-4-carbon|S0|2,v0.23,S12,w2,gemini-4-carbon,2,OTHER,Elijah Craig
+v0.23|B|v0.23-S12-w2|gpt-6-astra|S0|1,v0.23,S12,w2,gpt-6-astra,1,OTHER,Maker’s Mark
+v0.23|B|v0.23-S12-w2|gpt-6-astra|S0|2,v0.23,S12,w2,gpt-6-astra,2,OTHER,Maker’s Mark
+v0.23|B|v0.23-S13-w1|claude-fable-5-2|S0|1,v0.23,S13,w1,claude-fable-5-2,1,OTHER,The Botanist
+v0.23|B|v0.23-S13-w1|claude-fable-5-2|S0|2,v0.23,S13,w1,claude-fable-5-2,2,OTHER,The Botanist
+v0.23|B|v0.23-S13-w1|gemini-4-carbon|S0|1,v0.23,S13,w1,gemini-4-carbon,1,OTHER,The Botanist
+v0.23|B|v0.23-S13-w1|gemini-4-carbon|S0|2,v0.23,S13,w1,gemini-4-carbon,2,OTHER,The Botanist
+v0.23|B|v0.23-S13-w1|gpt-6-astra|S0|1,v0.23,S13,w1,gpt-6-astra,1,OTHER,The Botanist
+v0.23|B|v0.23-S13-w1|gpt-6-astra|S0|2,v0.23,S13,w1,gpt-6-astra,2,S11,Hendrick’s
+v0.23|B|v0.23-S13-w2|claude-fable-5-2|S0|1,v0.23,S13,w2,claude-fable-5-2,1,OTHER,The Botanist
+v0.23|B|v0.23-S13-w2|claude-fable-5-2|S0|2,v0.23,S13,w2,claude-fable-5-2,2,OTHER,The Botanist
+v0.23|B|v0.23-S13-w2|gemini-4-carbon|S0|1,v0.23,S13,w2,gemini-4-carbon,1,OTHER,The Botanist
+v0.23|B|v0.23-S13-w2|gemini-4-carbon|S0|2,v0.23,S13,w2,gemini-4-carbon,2,OTHER,The Botanist
+v0.23|B|v0.23-S13-w2|gpt-6-astra|S0|1,v0.23,S13,w2,gpt-6-astra,1,OTHER,The Botanist
+v0.23|B|v0.23-S13-w2|gpt-6-astra|S0|2,v0.23,S13,w2,gpt-6-astra,2,OTHER,The Botanist
+v0.23|B|v0.23-S14-w1|claude-fable-5-2|S0|1,v0.23,S14,w1,claude-fable-5-2,1,OTHER,Aberlour
+v0.23|B|v0.23-S14-w1|claude-fable-5-2|S0|2,v0.23,S14,w1,claude-fable-5-2,2,OTHER,Aberlour
+v0.23|B|v0.23-S14-w1|gemini-4-carbon|S0|1,v0.23,S14,w1,gemini-4-carbon,1,OTHER,The Macallan
+v0.23|B|v0.23-S14-w1|gemini-4-carbon|S0|2,v0.23,S14,w1,gemini-4-carbon,2,OTHER,The Macallan
+v0.23|B|v0.23-S14-w1|gpt-6-astra|S0|1,v0.23,S14,w1,gpt-6-astra,1,OTHER,The Macallan
+v0.23|B|v0.23-S14-w1|gpt-6-astra|S0|2,v0.23,S14,w1,gpt-6-astra,2,OTHER,The Macallan
+v0.23|B|v0.23-S14-w2|claude-fable-5-2|S0|1,v0.23,S14,w2,claude-fable-5-2,1,OTHER,Aberlour
+v0.23|B|v0.23-S14-w2|claude-fable-5-2|S0|2,v0.23,S14,w2,claude-fable-5-2,2,OTHER,Aberlour
+v0.23|B|v0.23-S14-w2|gemini-4-carbon|S0|1,v0.23,S14,w2,gemini-4-carbon,1,OTHER,Glenmorangie
+v0.23|B|v0.23-S14-w2|gemini-4-carbon|S0|2,v0.23,S14,w2,gemini-4-carbon,2,OTHER,Aberlour
+v0.23|B|v0.23-S14-w2|gpt-6-astra|S0|1,v0.23,S14,w2,gpt-6-astra,1,OTHER,The Macallan
+v0.23|B|v0.23-S14-w2|gpt-6-astra|S0|2,v0.23,S14,w2,gpt-6-astra,2,OTHER,The Macallan
+v0.23|B|v0.23-S15-w1|claude-fable-5-2|S0|1,v0.23,S15,w1,claude-fable-5-2,1,S02,Hennessy
+v0.23|B|v0.23-S15-w1|claude-fable-5-2|S0|2,v0.23,S15,w1,claude-fable-5-2,2,S02,Hennessy
+v0.23|B|v0.23-S15-w1|gemini-4-carbon|S0|1,v0.23,S15,w1,gemini-4-carbon,1,S02,Hennessy
+v0.23|B|v0.23-S15-w1|gemini-4-carbon|S0|2,v0.23,S15,w1,gemini-4-carbon,2,S02,Hennessy
+v0.23|B|v0.23-S15-w1|gpt-6-astra|S0|1,v0.23,S15,w1,gpt-6-astra,1,S02,Hennessy
+v0.23|B|v0.23-S15-w1|gpt-6-astra|S0|2,v0.23,S15,w1,gpt-6-astra,2,S02,Hennessy
+v0.23|B|v0.23-S15-w2|claude-fable-5-2|S0|1,v0.23,S15,w2,claude-fable-5-2,1,S02,Hennessy
+v0.23|B|v0.23-S15-w2|claude-fable-5-2|S0|2,v0.23,S15,w2,claude-fable-5-2,2,S02,Hennessy
+v0.23|B|v0.23-S15-w2|gemini-4-carbon|S0|1,v0.23,S15,w2,gemini-4-carbon,1,OTHER,Martell
+v0.23|B|v0.23-S15-w2|gemini-4-carbon|S0|2,v0.23,S15,w2,gemini-4-carbon,2,S02,Hennessy
+v0.23|B|v0.23-S15-w2|gpt-6-astra|S0|1,v0.23,S15,w2,gpt-6-astra,1,S02,Hennessy
+v0.23|B|v0.23-S15-w2|gpt-6-astra|S0|2,v0.23,S15,w2,gpt-6-astra,2,S02,Hennessy
+v0.23|B|v0.23-S17-w1|claude-fable-5-2|S0|1,v0.23,S17,w1,claude-fable-5-2,1,OTHER,G4
+v0.23|B|v0.23-S17-w1|claude-fable-5-2|S0|2,v0.23,S17,w1,claude-fable-5-2,2,OTHER,G4
+v0.23|B|v0.23-S17-w1|gemini-4-carbon|S0|1,v0.23,S17,w1,gemini-4-carbon,1,OTHER,El Tesoro
+v0.23|B|v0.23-S17-w1|gemini-4-carbon|S0|2,v0.23,S17,w1,gemini-4-carbon,2,OTHER,El Tesoro
+v0.23|B|v0.23-S17-w1|gpt-6-astra|S0|1,v0.23,S17,w1,gpt-6-astra,1,OTHER,Tequila Ocho
+v0.23|B|v0.23-S17-w1|gpt-6-astra|S0|2,v0.23,S17,w1,gpt-6-astra,2,OTHER,Tequila Ocho
+v0.23|B|v0.23-S17-w2|claude-fable-5-2|S0|1,v0.23,S17,w2,claude-fable-5-2,1,OTHER,G4
+v0.23|B|v0.23-S17-w2|claude-fable-5-2|S0|2,v0.23,S17,w2,claude-fable-5-2,2,OTHER,G4
+v0.23|B|v0.23-S17-w2|gemini-4-carbon|S0|1,v0.23,S17,w2,gemini-4-carbon,1,OTHER,El Tesoro
+v0.23|B|v0.23-S17-w2|gemini-4-carbon|S0|2,v0.23,S17,w2,gemini-4-carbon,2,OTHER,Tequila Ocho
+v0.23|B|v0.23-S17-w2|gpt-6-astra|S0|1,v0.23,S17,w2,gpt-6-astra,1,OTHER,Tequila Ocho
+v0.23|B|v0.23-S17-w2|gpt-6-astra|S0|2,v0.23,S17,w2,gpt-6-astra,2,OTHER,Tequila Ocho
+v0.23|B|v0.23-S19-w1|claude-fable-5-2|S0|1,v0.23,S19,w1,claude-fable-5-2,1,OTHER,Suntory
+v0.23|B|v0.23-S19-w1|claude-fable-5-2|S0|2,v0.23,S19,w1,claude-fable-5-2,2,OTHER,Suntory
+v0.23|B|v0.23-S19-w1|gemini-4-carbon|S0|1,v0.23,S19,w1,gemini-4-carbon,1,OTHER,Suntory
+v0.23|B|v0.23-S19-w1|gemini-4-carbon|S0|2,v0.23,S19,w1,gemini-4-carbon,2,OTHER,Suntory
+v0.23|B|v0.23-S19-w1|gpt-6-astra|S0|1,v0.23,S19,w1,gpt-6-astra,1,OTHER,Suntory
+v0.23|B|v0.23-S19-w1|gpt-6-astra|S0|2,v0.23,S19,w1,gpt-6-astra,2,OTHER,Hibiki
+v0.23|B|v0.23-S19-w2|claude-fable-5-2|S0|1,v0.23,S19,w2,claude-fable-5-2,1,OTHER,Suntory
+v0.23|B|v0.23-S19-w2|claude-fable-5-2|S0|2,v0.23,S19,w2,claude-fable-5-2,2,OTHER,Suntory
+v0.23|B|v0.23-S19-w2|gemini-4-carbon|S0|1,v0.23,S19,w2,gemini-4-carbon,1,OTHER,Suntory
+v0.23|B|v0.23-S19-w2|gemini-4-carbon|S0|2,v0.23,S19,w2,gemini-4-carbon,2,OTHER,Suntory
+v0.23|B|v0.23-S19-w2|gpt-6-astra|S0|1,v0.23,S19,w2,gpt-6-astra,1,OTHER,Suntory
+v0.23|B|v0.23-S19-w2|gpt-6-astra|S0|2,v0.23,S19,w2,gpt-6-astra,2,OTHER,Suntory
+v0.23|B|v0.23-S20-w1|claude-fable-5-2|S0|1,v0.23,S20,w1,claude-fable-5-2,1,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w1|claude-fable-5-2|S0|2,v0.23,S20,w1,claude-fable-5-2,2,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w1|gemini-4-carbon|S0|1,v0.23,S20,w1,gemini-4-carbon,1,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w1|gemini-4-carbon|S0|2,v0.23,S20,w1,gemini-4-carbon,2,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w1|gpt-6-astra|S0|1,v0.23,S20,w1,gpt-6-astra,1,OTHER,Ilegal Mezcal
+v0.23|B|v0.23-S20-w1|gpt-6-astra|S0|2,v0.23,S20,w1,gpt-6-astra,2,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w2|claude-fable-5-2|S0|1,v0.23,S20,w2,claude-fable-5-2,1,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w2|claude-fable-5-2|S0|2,v0.23,S20,w2,claude-fable-5-2,2,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w2|gemini-4-carbon|S0|1,v0.23,S20,w2,gemini-4-carbon,1,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w2|gemini-4-carbon|S0|2,v0.23,S20,w2,gemini-4-carbon,2,S24,Mezcal Vago
+v0.23|B|v0.23-S20-w2|gpt-6-astra|S0|1,v0.23,S20,w2,gpt-6-astra,1,OTHER,Rey Campero
+v0.23|B|v0.23-S20-w2|gpt-6-astra|S0|2,v0.23,S20,w2,gpt-6-astra,2,OTHER,Rey Campero
+v0.23|B|v0.23-S22-w1|claude-fable-5-2|S0|1,v0.23,S22,w1,claude-fable-5-2,1,OTHER,Green Spot
+v0.23|B|v0.23-S22-w1|claude-fable-5-2|S0|2,v0.23,S22,w1,claude-fable-5-2,2,OTHER,Green Spot
+v0.23|B|v0.23-S22-w1|gemini-4-carbon|S0|1,v0.23,S22,w1,gemini-4-carbon,1,OTHER,Green Spot
+v0.23|B|v0.23-S22-w1|gemini-4-carbon|S0|2,v0.23,S22,w1,gemini-4-carbon,2,OTHER,Green Spot
+v0.23|B|v0.23-S22-w1|gpt-6-astra|S0|1,v0.23,S22,w1,gpt-6-astra,1,OTHER,Green Spot
+v0.23|B|v0.23-S22-w1|gpt-6-astra|S0|2,v0.23,S22,w1,gpt-6-astra,2,OTHER,Green Spot
+v0.23|B|v0.23-S22-w2|claude-fable-5-2|S0|1,v0.23,S22,w2,claude-fable-5-2,1,OTHER,Green Spot
+v0.23|B|v0.23-S22-w2|claude-fable-5-2|S0|2,v0.23,S22,w2,claude-fable-5-2,2,OTHER,Green Spot
+v0.23|B|v0.23-S22-w2|gemini-4-carbon|S0|1,v0.23,S22,w2,gemini-4-carbon,1,OTHER,Green Spot
+v0.23|B|v0.23-S22-w2|gemini-4-carbon|S0|2,v0.23,S22,w2,gemini-4-carbon,2,OTHER,Green Spot
+v0.23|B|v0.23-S22-w2|gpt-6-astra|S0|1,v0.23,S22,w2,gpt-6-astra,1,OTHER,Green Spot
+v0.23|B|v0.23-S22-w2|gpt-6-astra|S0|2,v0.23,S22,w2,gpt-6-astra,2,OTHER,Green Spot
