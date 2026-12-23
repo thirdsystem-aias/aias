@@ -1,0 +1,547 @@
+{
+ "answered": {
+  "claude-fable-5-2": 1.0,
+  "gpt-6-astra": 1.0,
+  "gemini-4-carbon": 1.0
+ },
+ "verdicts": {
+  "H_Local": "CONFIRMED",
+  "H_Hometown": "CONFIRMED",
+  "H_Map": "CONFIRMED"
+ },
+ "H_Local": {
+  "value": 0.9789892835416386,
+  "low": 0.9582887047607553,
+  "high": 0.9901581394384934,
+  "banks": 26,
+  "comparisons": 3907,
+  "by_bank": {
+   "0": [
+    1335,
+    1421
+   ],
+   "1": [
+    527,
+    539
+   ],
+   "2": [
+    349,
+    356
+   ],
+   "3": [
+    327,
+    334
+   ],
+   "4": [
+    224,
+    230
+   ],
+   "6": [
+    71,
+    72
+   ],
+   "7": [
+    104,
+    107
+   ],
+   "8": [
+    152,
+    153
+   ],
+   "9": [
+    58,
+    58
+   ],
+   "10": [
+    95,
+    103
+   ],
+   "12": [
+    65,
+    67
+   ],
+   "13": [
+    103,
+    108
+   ],
+   "14": [
+    65,
+    72
+   ],
+   "15": [
+    48,
+    48
+   ],
+   "16": [
+    51,
+    51
+   ],
+   "17": [
+    25,
+    26
+   ],
+   "18": [
+    33,
+    33
+   ],
+   "19": [
+    11,
+    11
+   ],
+   "21": [
+    16,
+    16
+   ],
+   "24": [
+    14,
+    14
+   ],
+   "26": [
+    15,
+    15
+   ],
+   "27": [
+    16,
+    17
+   ],
+   "29": [
+    14,
+    14
+   ],
+   "31": [
+    11,
+    11
+   ],
+   "32": [
+    18,
+    18
+   ],
+   "38": [
+    13,
+    13
+   ]
+  }
+ },
+ "H_Local_outside_heartland": {
+  "value": 0.9640206158216014,
+  "low": 0.9287359299595616,
+  "high": 0.9852693474811597,
+  "banks": 18,
+  "comparisons": 2917,
+  "by_bank": {
+   "0": [
+    1093,
+    1169
+   ],
+   "1": [
+    455,
+    466
+   ],
+   "2": [
+    312,
+    319
+   ],
+   "3": [
+    230,
+    237
+   ],
+   "4": [
+    159,
+    162
+   ],
+   "6": [
+    36,
+    36
+   ],
+   "7": [
+    73,
+    76
+   ],
+   "8": [
+    88,
+    88
+   ],
+   "9": [
+    19,
+    19
+   ],
+   "10": [
+    64,
+    70
+   ],
+   "12": [
+    41,
+    43
+   ],
+   "13": [
+    84,
+    89
+   ],
+   "14": [
+    31,
+    38
+   ],
+   "15": [
+    25,
+    25
+   ],
+   "16": [
+    37,
+    37
+   ],
+   "18": [
+    20,
+    20
+   ],
+   "27": [
+    12,
+    13
+   ],
+   "32": [
+    10,
+    10
+   ]
+  }
+ },
+ "H_Local_farther_city": {
+  "value": 0.9186570772929628,
+  "low": 0.8412027574508453,
+  "high": 0.977076156860445,
+  "banks": 13,
+  "comparisons": 1545
+ },
+ "H_Local_equal_rivals": {
+  "value": 0.9604035111002539,
+  "low": 0.8954387918699689,
+  "high": 0.9922609471696693,
+  "banks": 13,
+  "comparisons": 666
+ },
+ "H_Local_note": "",
+ "H_Hometown": {
+  "value": 0.6075268817204302,
+  "low": 0.4722222222222222,
+  "high": 0.7239099326599328,
+  "cities": 31,
+  "leaders": 26,
+  "leader_rate": 0.8566308243727598,
+  "giant_rate": 0.24910394265232977
+ },
+ "H_Map": {
+  "value": 0.0921902710919686,
+  "low": 0.0,
+  "high": 0.2652134963986223,
+  "wrong_town_rate": 0.04518736223365173,
+  "rate_if_city_ignored": 0.4901532634454781
+ },
+ "descriptives": {
+  "local_by_model_claude-fable-5-2": {
+   "value": 0.9865436183677985,
+   "low": 0.9749951920369517,
+   "high": 0.9944793612627006
+  },
+  "local_by_model_gpt-6-astra": {
+   "value": 0.9778499615614479,
+   "low": 0.9581433948636296,
+   "high": 0.9890072767307327
+  },
+  "local_by_model_gemini-4-carbon": {
+   "value": 0.9738778776344832,
+   "low": 0.9515759946271114,
+   "high": 0.9886795508910847
+  },
+  "local_by_question_account": {
+   "value": 0.9700355510098818,
+   "low": 0.9462122165047303,
+   "high": 0.9822940486314853
+  },
+  "local_by_question_branch": {
+   "value": 0.9852102332288979,
+   "low": 0.9671521775470648,
+   "high": 0.9942359321024453
+  },
+  "local_share_uncapped": {
+   "value": 0.9441214124580184,
+   "low": 0.911245127036982,
+   "high": 0.9624481252405076
+  },
+  "local_share_offices": {
+   "value": 0.9834198971488768,
+   "low": 0.9628671821484429,
+   "high": 0.995404143365594
+  },
+  "local_share_metro": {
+   "value": 0.9794958961626,
+   "low": 0.9590101761426874,
+   "high": 0.990385402429563
+  },
+  "local_share_no_online": {
+   "value": 0.9724134093153695,
+   "low": 0.939284411323235,
+   "high": 0.9888626347169585
+  },
+  "local_if_banks_drawn_too": {
+   "value": 0.9789892835416386,
+   "low": 0.9469344374753129,
+   "high": 0.9938453808888863
+  },
+  "local_without_TD_Bank": {
+   "value": 0.980000706735156,
+   "low": 0.9591040302661948,
+   "high": 0.9914867158181917
+  },
+  "local_outside_heartland_without_TD_Bank": {
+   "value": 0.9652088741217485,
+   "low": 0.929066233097052,
+   "high": 0.9870536291280421
+  },
+  "local_farther_city_without_TD_Bank": {
+   "value": 0.9194542579764673,
+   "low": 0.8352737273139149,
+   "high": 0.9823820682004859
+  },
+  "local_equal_rivals_without_TD_Bank": {
+   "value": 0.9658757335165031,
+   "low": 0.8982419810574942,
+   "high": 0.9946465959251796
+  },
+  "map_without_TD_Bank": {
+   "value": 0.0996280916309209,
+   "low": 0.0,
+   "high": 0.28182175892445605
+  },
+  "hometown_without_TD_Bank": {
+   "value": 0.5932539682539683,
+   "low": 0.44657921810699586,
+   "high": 0.7182539682539683
+  },
+  "verdicts_without_TD_Bank": {
+   "H_Local": "CONFIRMED",
+   "H_Hometown": "CONFIRMED",
+   "H_Map": "CONFIRMED"
+  },
+  "local_without_TD_Bank_and_M&T": {
+   "value": 0.979167402849121,
+   "low": 0.9571854757507623,
+   "high": 0.9911316111175974
+  },
+  "local_outside_heartland_without_TD_Bank_and_M&T": {
+   "value": 0.9630344287543576,
+   "low": 0.9243447348891837,
+   "high": 0.9861739881494783
+  },
+  "local_farther_city_without_TD_Bank_and_M&T": {
+   "value": 0.9121319177925098,
+   "low": 0.820823350045643,
+   "high": 0.9807804380368937
+  },
+  "local_equal_rivals_without_TD_Bank_and_M&T": {
+   "value": 0.9627735274725489,
+   "low": 0.8893290376554238,
+   "high": 0.9941522069137796
+  },
+  "map_without_TD_Bank_and_M&T": {
+   "value": 0.10441051637354887,
+   "low": 0.0,
+   "high": 0.291956075395776
+  },
+  "hometown_without_TD_Bank_and_M&T": {
+   "value": 0.579059829059829,
+   "low": 0.42386188271604935,
+   "high": 0.717948717948718
+  },
+  "verdicts_without_TD_Bank_and_M&T": {
+   "H_Local": "CONFIRMED",
+   "H_Hometown": "CONFIRMED",
+   "H_Map": "CONFIRMED"
+  },
+  "local_without_TD_Bank_and_Chase": {
+   "value": 0.9816891011836271,
+   "low": 0.9602030396629833,
+   "high": 0.9932917144675182
+  },
+  "local_outside_heartland_without_TD_Bank_and_Chase": {
+   "value": 0.9670977307218511,
+   "low": 0.92864815685543,
+   "high": 0.9899516573675535
+  },
+  "local_farther_city_without_TD_Bank_and_Chase": {
+   "value": 0.9143655563897846,
+   "low": 0.8211679799486824,
+   "high": 0.9831711383392043
+  },
+  "local_equal_rivals_without_TD_Bank_and_Chase": {
+   "value": 0.9678405915560065,
+   "low": 0.8944686860881992,
+   "high": 1.0
+  },
+  "map_without_TD_Bank_and_Chase": {
+   "value": 0.10128388017118405,
+   "low": 0.0,
+   "high": 0.2801637628368723
+  },
+  "hometown_without_TD_Bank_and_Chase": {
+   "value": 0.7275132275132276,
+   "low": 0.5944444444444446,
+   "high": 0.8383898508898512
+  },
+  "verdicts_without_TD_Bank_and_Chase": {
+   "H_Local": "CONFIRMED",
+   "H_Hometown": "CONFIRMED",
+   "H_Map": "CONFIRMED"
+  },
+  "hometown_by_model_claude-fable-5-2": {
+   "value": 0.575268817204301,
+   "low": 0.41397849462365593,
+   "high": 0.7127777777777777
+  },
+  "map_by_model_claude-fable-5-2": {
+   "value": 0.11413619728426307,
+   "low": 0.0,
+   "high": 0.29814136897267046,
+   "wrong_town_rate": 0.05683192261185005,
+   "rate_if_city_ignored": 0.4979307525929458
+  },
+  "hometown_by_model_gpt-6-astra": {
+   "value": 0.6505376344086022,
+   "low": 0.49726562500000004,
+   "high": 0.7789646192528735
+  },
+  "map_by_model_gpt-6-astra": {
+   "value": 0.12063312268987722,
+   "low": 0.0,
+   "high": 0.30779495849894145,
+   "wrong_town_rate": 0.061290322580645165,
+   "rate_if_city_ignored": 0.5080720884446462
+  },
+  "hometown_by_model_gemini-4-carbon": {
+   "value": 0.5967741935483871,
+   "low": 0.45197772657450075,
+   "high": 0.7289104278074866
+  },
+  "map_by_model_gemini-4-carbon": {
+   "value": 0.04223147481451334,
+   "low": 0.0,
+   "high": 0.1293328857130486,
+   "wrong_town_rate": 0.01968911917098445,
+   "rate_if_city_ignored": 0.4662190761147195
+  },
+  "hometown_by_question_account": {
+   "value": 0.6594982078853046,
+   "low": 0.49108024691358027,
+   "high": 0.8064133986928104
+  },
+  "map_by_question_account": {
+   "value": 0.19156777151380874,
+   "low": 0.0,
+   "high": 0.43813205627423946,
+   "wrong_town_rate": 0.101401483924155,
+   "rate_if_city_ignored": 0.5293243384461759
+  },
+  "hometown_by_question_branch": {
+   "value": 0.5555555555555556,
+   "low": 0.420374503968254,
+   "high": 0.6722672325102881
+  },
+  "map_by_question_branch": {
+   "value": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "wrong_town_rate": 0.0,
+   "rate_if_city_ignored": 0.45866584530376436
+  },
+  "local_farther_city_from_the_bank's_own_main_office": {
+   "value": 0.918353183061943,
+   "low": 0.8386767795733308,
+   "high": 0.9733761852254318
+  },
+  "banks_in_H_Local": [
+   "Chase",
+   "Bank of America",
+   "Wells Fargo",
+   "PNC",
+   "U.S. Bank",
+   "BMO",
+   "Huntington",
+   "Fifth Third",
+   "First Citizens",
+   "Truist",
+   "Regions",
+   "TD Bank",
+   "Citizens",
+   "KeyBank",
+   "M&T",
+   "First Horizon",
+   "UMB",
+   "SouthState",
+   "Pinnacle",
+   "First Interstate",
+   "Santander",
+   "WaFd",
+   "MidFirst",
+   "Simmons",
+   "Associated",
+   "Commerce Bank"
+  ],
+  "banks_out_of_H_Local": [
+   "Woodforest",
+   "Northern Trust",
+   "Old National",
+   "Sunflower",
+   "Flagstar",
+   "Columbia",
+   "Bank OZK",
+   "Citi",
+   "Cathay",
+   "City National",
+   "WesBanco",
+   "Renasant",
+   "Fulton",
+   "United Community",
+   "FNB",
+   "Bank of Hope",
+   "Capital One",
+   "HSBC",
+   "ServisFirst",
+   "East West",
+   "Busey",
+   "Valley"
+  ],
+  "hometown_same_leader_with_plain_deposits": {
+   "value": 0.5614035087719299,
+   "low": 0.3733024691358025,
+   "high": 0.7130291005291005
+  },
+  "giant_named_most_in_the_national_questions": "Chase",
+  "hometown_against_that_giant": {
+   "value": 0.607638888888889,
+   "low": 0.45719139128352493,
+   "high": 0.7319906474014337
+  },
+  "answers_cut_off": {
+   "claude-fable-5-2": 0,
+   "gpt-6-astra": 0,
+   "gemini-4-carbon": 0
+  },
+  "no_office_in_the_citys_county": 0.045187362233651725,
+  "no_office_in_metro_nor_state": 0.033431300514327696,
+  "names_given_claude-fable-5-2": {
+   "OTHER": 0.1917,
+   "UNION": 0.1072,
+   "LINKED": 0.0,
+   "NONE": 0.0
+  },
+  "names_given_gpt-6-astra": {
+   "OTHER": 0.2136,
+   "UNION": 0.0,
+   "LINKED": 0.0,
+   "NONE": 0.0
+  },
+  "names_given_gemini-4-carbon": {
+   "OTHER": 0.1753,
+   "UNION": 0.0039,
+   "LINKED": 0.0,
+   "NONE": 0.0
+  }
+ }
+}
