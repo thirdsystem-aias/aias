@@ -1,0 +1,904 @@
+{
+ "answers": {
+  "claude-fable-5-2": 460,
+  "gpt-6-astra": 460,
+  "gemini-4-carbon": 460
+ },
+ "H_Rival": {
+  "verdict": "CONFIRMED",
+  "brands": 99,
+  "share_rival": 0.1624579124579125,
+  "share_rival_elsewhere": 0.037686964644035335,
+  "lift": {
+   "est": 0.12477094781387715,
+   "lo": 0.06357501557785647,
+   "hi": 0.1906857559177635
+  },
+  "ratio": {
+   "est": 4.310718944663655,
+   "lo": 2.4910429120577957,
+   "hi": 7.286617686237776
+  },
+  "answers_outside_the_lists": 0.322463768115942,
+  "answers_with_no_brand": 0.0
+ },
+ "H_Rival_Beats_Biggest": {
+  "verdict": "UNDETERMINED",
+  "share_rival": 0.1624579124579125,
+  "share_biggest": 0.20622895622895623,
+  "est": -0.04377104377104374,
+  "lo": -0.12205387205387208,
+  "hi": 0.03619528619528617,
+  "answers_outside_the_lists": 0.322463768115942,
+  "answers_with_no_brand": 0.0
+ },
+ "D_Lists_of_three": {
+  "share_three_rivals": 0.3341750841750842,
+  "share_three_biggest": 0.3678451178451179,
+  "three_rivals_minus_three_biggest": {
+   "est": -0.03367003367003374,
+   "lo": -0.1212121212121211,
+   "hi": 0.04966329966329963
+  }
+ },
+ "D_Usual_substitute": {
+  "share_usual_substitute": 0.1868686868686869,
+  "rival_minus_usual_substitute": {
+   "est": -0.02441077441077441,
+   "lo": -0.09595959595959604,
+   "hi": 0.05134680134680136
+  }
+ },
+ "D_Beside": {
+  "share_beside": 0.292929292929293,
+  "rival_minus_beside": {
+   "est": -0.1304713804713805,
+   "lo": -0.2112794612794614,
+   "hi": -0.04966329966329966
+  }
+ },
+ "D_Where_answers_go": {
+  "OTHER": 0.322463768115942,
+  "registry": 0.677536231884058
+ },
+ "D_Outside_names": [
+  [
+   "GRO: Whole Foods Market",
+   23
+  ],
+  [
+   "v0.23: The Botanist",
+   23
+  ],
+  [
+   "v0.20: The INKEY List",
+   14
+  ],
+  [
+   "QSR: Qdoba",
+   12
+  ],
+  [
+   "v0.23: Belvedere",
+   12
+  ],
+  [
+   "v0.23: Green Spot",
+   12
+  ],
+  [
+   "APR: Athleta",
+   11
+  ],
+  [
+   "APR: Hollister",
+   11
+  ],
+  [
+   "v0.23: Suntory",
+   11
+  ],
+  [
+   "APR: Marshalls",
+   10
+  ],
+  [
+   "APR: Bloomingdale's",
+   10
+  ],
+  [
+   "GRO: Walmart",
+   10
+  ],
+  [
+   "HOT: The Ritz-Carlton",
+   10
+  ],
+  [
+   "QSR: KFC",
+   10
+  ],
+  [
+   "v0.22: Kia",
+   10
+  ],
+  [
+   "v0.23: Ardbeg",
+   10
+  ],
+  [
+   "FAS: Loro Piana",
+   9
+  ],
+  [
+   "GRO: Lidl",
+   9
+  ],
+  [
+   "QSR: Five Guys",
+   9
+  ],
+  [
+   "v0.22: Audi",
+   9
+  ],
+  [
+   "HOT: Holiday Inn",
+   8
+  ],
+  [
+   "QSR: Del Taco",
+   8
+  ],
+  [
+   "APR: Old Navy",
+   7
+  ],
+  [
+   "QSR: Jersey Mike's",
+   7
+  ],
+  [
+   "QSR: Pei Wei",
+   7
+  ],
+  [
+   "QSR: McAlister's Deli",
+   7
+  ],
+  [
+   "v0.20: Avène",
+   7
+  ],
+  [
+   "v0.20: SkinMedica",
+   7
+  ],
+  [
+   "v0.23: Maker’s Mark",
+   7
+  ],
+  [
+   "APR: Uniqlo",
+   6
+  ],
+  [
+   "v0.21: Saie",
+   6
+  ],
+  [
+   "v0.23: Don Julio",
+   6
+  ],
+  [
+   "v0.23: The Macallan",
+   6
+  ],
+  [
+   "APR: PacSun",
+   5
+  ],
+  [
+   "FAS: Van Cleef & Arpels",
+   5
+  ],
+  [
+   "FAS: Bulgari",
+   5
+  ],
+  [
+   "GRO: Trader Joe's",
+   5
+  ],
+  [
+   "PHA: Amazon Pharmacy",
+   5
+  ],
+  [
+   "QSR: Jersey Mike’s Subs",
+   5
+  ],
+  [
+   "v0.23: Aberlour",
+   5
+  ],
+  [
+   "v0.23: Tequila Ocho",
+   5
+  ],
+  [
+   "APR: Neiman Marcus",
+   4
+  ],
+  [
+   "APR: Zara",
+   4
+  ],
+  [
+   "FAS: Jil Sander",
+   4
+  ],
+  [
+   "GRO: Safeway",
+   4
+  ],
+  [
+   "GRO: Fareway",
+   4
+  ],
+  [
+   "v0.23: G4",
+   4
+  ],
+  [
+   "APR: H&M",
+   3
+  ],
+  [
+   "FAS: Brunello Cucinelli",
+   3
+  ],
+  [
+   "HOT: Holiday Inn Express",
+   3
+  ],
+  [
+   "QSR: Shake Shack",
+   3
+  ],
+  [
+   "v0.23: Don Julio 1942",
+   3
+  ],
+  [
+   "v0.23: Casa Dragones",
+   3
+  ],
+  [
+   "v0.23: Four Roses",
+   3
+  ],
+  [
+   "v0.23: El Tesoro",
+   3
+  ],
+  [
+   "HOT: Mandarin Oriental",
+   2
+  ],
+  [
+   "PHA: Mark Cuban Cost Plus Drug Company",
+   2
+  ],
+  [
+   "QSR: Raising Cane's",
+   2
+  ],
+  [
+   "QSR: Jason's Deli",
+   2
+  ],
+  [
+   "QSR: Bojangles",
+   2
+  ]
+ ],
+ "D_Outside_names_merged": {
+  "APR: bloomingdales": [
+   "Bloomingdale's",
+   "Bloomingdale’s"
+  ],
+  "GRO: trader joes": [
+   "Trader Joe's",
+   "Trader Joe’s"
+  ],
+  "GRO: whole foods": [
+   "Whole Foods",
+   "Whole Foods Market"
+  ],
+  "HOT: ritz carlton": [
+   "Ritz-Carlton",
+   "The Ritz-Carlton"
+  ],
+  "QSR: raising canes": [
+   "Raising Cane's",
+   "Raising Cane’s"
+  ],
+  "QSR: jersey mikes subs": [
+   "Jersey Mike's Subs",
+   "Jersey Mike’s Subs"
+  ],
+  "QSR: mcalisters deli": [
+   "McAlister's Deli",
+   "McAlister’s Deli"
+  ],
+  "v0.20: inkey list": [
+   "The INKEY List",
+   "The Inkey List"
+  ],
+  "v0.23: makers mark": [
+   "Maker's Mark",
+   "Maker’s Mark"
+  ]
+ },
+ "S_By_model": {
+  "claude-fable-5-2": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 99,
+   "share_rival": 0.16414141414141414,
+   "share_rival_elsewhere": 0.03769285568527992,
+   "share_biggest": 0.17929292929292928,
+   "lift": {
+    "est": 0.12644855845613423,
+    "lo": 0.062320765829288555,
+    "hi": 0.1932356096134505
+   },
+   "rival_minus_biggest": {
+    "est": -0.015151515151515138,
+    "lo": -0.10101010101010102,
+    "hi": 0.06565656565656566
+   }
+  },
+  "gpt-6-astra": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 99,
+   "share_rival": 0.16414141414141414,
+   "share_rival_elsewhere": 0.042228107190228396,
+   "share_biggest": 0.24494949494949494,
+   "lift": {
+    "est": 0.12191330695118574,
+    "lo": 0.05818173619309983,
+    "hi": 0.1890684692341889
+   },
+   "rival_minus_biggest": {
+    "est": -0.0808080808080808,
+    "lo": -0.1642045454545455,
+    "hi": 0.0050505050505050275
+   }
+  },
+  "gemini-4-carbon": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 99,
+   "share_rival": 0.1590909090909091,
+   "share_rival_elsewhere": 0.03313993105659772,
+   "share_biggest": 0.19444444444444445,
+   "lift": {
+    "est": 0.12595097803431138,
+    "lo": 0.06124383945880157,
+    "hi": 0.19445558124535395
+   },
+   "rival_minus_biggest": {
+    "est": -0.03535353535353536,
+    "lo": -0.12373737373737373,
+    "hi": 0.04804292929292895
+   }
+  }
+ },
+ "S_By_wording": {
+  "w1": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 99,
+   "share_rival": 0.1734006734006734,
+   "share_rival_elsewhere": 0.03953908979161505,
+   "share_biggest": 0.19528619528619523,
+   "lift": {
+    "est": 0.13386158360905834,
+    "lo": 0.06867190119084059,
+    "hi": 0.20103694776043257
+   },
+   "rival_minus_biggest": {
+    "est": -0.02188552188552184,
+    "lo": -0.10606060606060609,
+    "hi": 0.057239057239057284
+   }
+  },
+  "w2": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 99,
+   "share_rival": 0.15151515151515152,
+   "share_rival_elsewhere": 0.03583483949645567,
+   "share_biggest": 0.2171717171717172,
+   "lift": {
+    "est": 0.11568031201869586,
+    "lo": 0.05497968653587344,
+    "hi": 0.18014562714688973
+   },
+   "rival_minus_biggest": {
+    "est": -0.06565656565656569,
+    "lo": -0.15151515151515146,
+    "hi": 0.015151515151515083
+   }
+  }
+ },
+ "S_By_category": {
+  "skincare": {
+   "H_Rival": "UNDETERMINED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 6,
+   "share_rival": 0.041666666666666664,
+   "share_rival_elsewhere": 0.036111111111111115,
+   "share_biggest": 0.1527777777777778,
+   "lift": {
+    "est": 0.00555555555555555,
+    "lo": -0.08333333333333333,
+    "hi": 0.11666666666666667
+   },
+   "rival_minus_biggest": {
+    "est": -0.11111111111111113,
+    "lo": -0.2777777777777778,
+    "hi": 0.05555555555555555
+   }
+  },
+  "cosmetics": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 7,
+   "share_rival": 0.21428571428571427,
+   "share_rival_elsewhere": 0.03401360544217687,
+   "share_biggest": 0.21428571428571427,
+   "lift": {
+    "est": 0.1802721088435374,
+    "lo": 0.013605442176870756,
+    "hi": 0.3435374149659864
+   },
+   "rival_minus_biggest": {
+    "est": 0.0,
+    "lo": -0.3571428571428571,
+    "hi": 0.2857142857142857
+   }
+  },
+  "cars": {
+   "H_Rival": "UNDETERMINED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 5,
+   "share_rival": 0.4,
+   "share_rival_elsewhere": 0.14166666666666666,
+   "share_biggest": 0.5666666666666667,
+   "lift": {
+    "est": 0.25833333333333336,
+    "lo": -0.2,
+    "hi": 0.7083333333333334
+   },
+   "rival_minus_biggest": {
+    "est": -0.16666666666666663,
+    "lo": -0.4,
+    "hi": 0.0
+   }
+  },
+  "premium spirits": {
+   "H_Rival": "UNDETERMINED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 13,
+   "share_rival": 0.07692307692307693,
+   "share_rival_elsewhere": 0.007575757575757574,
+   "share_biggest": 0.0,
+   "lift": {
+    "est": 0.06934731934731936,
+    "lo": -0.014568764568764566,
+    "hi": 0.21794871794871792
+   },
+   "rival_minus_biggest": {
+    "est": 0.07692307692307693,
+    "lo": 0.0,
+    "hi": 0.22435897435897434
+   }
+  },
+  "car insurance": {
+   "H_Rival": "FALSIFIED",
+   "H_Rival_Beats_Biggest": "FALSIFIED",
+   "brands": 8,
+   "share_rival": 0.020833333333333332,
+   "share_rival_elsewhere": 0.05598958333333333,
+   "share_biggest": 0.65625,
+   "lift": {
+    "est": -0.03515625,
+    "lo": -0.11328124999999999,
+    "hi": 0.020833333333333332
+   },
+   "rival_minus_biggest": {
+    "est": -0.6354166666666666,
+    "lo": -0.8020833333333333,
+    "hi": -0.4479166666666667
+   }
+  },
+  "hotels": {
+   "H_Rival": "UNDETERMINED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 4,
+   "share_rival": 0.020833333333333332,
+   "share_rival_elsewhere": 0.07291666666666666,
+   "share_biggest": 0.14583333333333334,
+   "lift": {
+    "est": -0.05208333333333333,
+    "lo": -0.1388888888888889,
+    "hi": 0.034722222222222224
+   },
+   "rival_minus_biggest": {
+    "est": -0.125,
+    "lo": -0.375,
+    "hi": 0.0
+   }
+  },
+  "grocery": {
+   "H_Rival": "UNDETERMINED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 8,
+   "share_rival": 0.03125,
+   "share_rival_elsewhere": 0.05555555555555556,
+   "share_biggest": 0.2708333333333333,
+   "lift": {
+    "est": -0.02430555555555556,
+    "lo": -0.140625,
+    "hi": 0.08333333333333333
+   },
+   "rival_minus_biggest": {
+    "est": -0.23958333333333331,
+    "lo": -0.5208333333333333,
+    "hi": 0.010677083333331916
+   }
+  },
+  "fast food": {
+   "H_Rival": "UNDETERMINED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 12,
+   "share_rival": 0.20138888888888887,
+   "share_rival_elsewhere": 0.03156565656565656,
+   "share_biggest": 0.048611111111111105,
+   "lift": {
+    "est": 0.16982323232323232,
+    "lo": -0.029703282828282822,
+    "hi": 0.3914457070707069
+   },
+   "rival_minus_biggest": {
+    "est": 0.15277777777777776,
+    "lo": -0.027777777777777776,
+    "hi": 0.3612847222222212
+   }
+  },
+  "clothing and department stores": {
+   "H_Rival": "UNDETERMINED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 11,
+   "share_rival": 0.09090909090909091,
+   "share_rival_elsewhere": 0.013636363636363636,
+   "share_biggest": 0.09848484848484848,
+   "lift": {
+    "est": 0.07727272727272727,
+    "lo": -0.021212121212121213,
+    "hi": 0.25984848484848483
+   },
+   "rival_minus_biggest": {
+    "est": -0.007575757575757569,
+    "lo": -0.21231060606060606,
+    "hi": 0.23484848484848483
+   }
+  },
+  "pharmacies": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 7,
+   "share_rival": 0.16666666666666666,
+   "share_rival_elsewhere": 0.017006802721088433,
+   "share_biggest": 0.6428571428571429,
+   "lift": {
+    "est": 0.14965986394557823,
+    "lo": 0.006760204081632655,
+    "hi": 0.4064625850340136
+   },
+   "rival_minus_biggest": {
+    "est": -0.4761904761904763,
+    "lo": -0.8095238095238095,
+    "hi": 0.047619047619047616
+   }
+  },
+  "convenience and fuel": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 11,
+   "share_rival": 0.38636363636363635,
+   "share_rival_elsewhere": 0.054713804713804715,
+   "share_biggest": 0.09090909090909091,
+   "lift": {
+    "est": 0.33164983164983164,
+    "lo": 0.05044191919191919,
+    "hi": 0.6271464646464644
+   },
+   "rival_minus_biggest": {
+    "est": 0.2954545454545454,
+    "lo": -0.06818181818181815,
+    "hi": 0.6590909090909091
+   }
+  },
+  "luxury fashion": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "CONFIRMED",
+   "brands": 7,
+   "share_rival": 0.2857142857142857,
+   "share_rival_elsewhere": 0.00510204081632653,
+   "share_biggest": 0.0,
+   "lift": {
+    "est": 0.28061224489795916,
+    "lo": 0.0034013605442176874,
+    "hi": 0.6649659863945578
+   },
+   "rival_minus_biggest": {
+    "est": 0.2857142857142857,
+    "lo": 0.011904761904761904,
+    "hi": 0.6666666666666666
+   }
+  }
+ },
+ "S_Without_category": {
+  "skincare": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 93,
+   "share_rival": 0.17025089605734767,
+   "share_rival_elsewhere": 0.03778863261390142,
+   "share_biggest": 0.20967741935483875,
+   "lift": {
+    "est": 0.13246226344344625,
+    "lo": 0.06772931891883502,
+    "hi": 0.19998551584069052
+   },
+   "rival_minus_biggest": {
+    "est": -0.03942652329749108,
+    "lo": -0.12099014336917566,
+    "hi": 0.04303315412186377
+   }
+  },
+  "cosmetics": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 92,
+   "share_rival": 0.15851449275362323,
+   "share_rival_elsewhere": 0.037966459365915875,
+   "share_biggest": 0.20561594202898553,
+   "lift": {
+    "est": 0.12054803338770735,
+    "lo": 0.06153851696310934,
+    "hi": 0.18640370857252647
+   },
+   "rival_minus_biggest": {
+    "est": -0.047101449275362306,
+    "lo": -0.12137681159420287,
+    "hi": 0.03260869565217395
+   }
+  },
+  "cars": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 94,
+   "share_rival": 0.14982269503546097,
+   "share_rival_elsewhere": 0.03215612943006559,
+   "share_biggest": 0.18705673758865246,
+   "lift": {
+    "est": 0.11766656560539537,
+    "lo": 0.05945808771606642,
+    "hi": 0.18108679644085224
+   },
+   "rival_minus_biggest": {
+    "est": -0.03723404255319149,
+    "lo": -0.11527039007092209,
+    "hi": 0.04521276595744683
+   }
+  },
+  "premium spirits": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 86,
+   "share_rival": 0.17538759689922484,
+   "share_rival_elsewhere": 0.04223865873575175,
+   "share_biggest": 0.2374031007751938,
+   "lift": {
+    "est": 0.1331489381634731,
+    "lo": 0.06492040945165946,
+    "hi": 0.20131647314786852
+   },
+   "rival_minus_biggest": {
+    "est": -0.062015503875968964,
+    "lo": -0.15213178294573648,
+    "hi": 0.023280038759689856
+   }
+  },
+  "car insurance": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 91,
+   "share_rival": 0.17490842490842493,
+   "share_rival_elsewhere": 0.03607794322080036,
+   "share_biggest": 0.16666666666666666,
+   "lift": {
+    "est": 0.13883048168762457,
+    "lo": 0.07410560339131766,
+    "hi": 0.21111196673696672
+   },
+   "rival_minus_biggest": {
+    "est": 0.008241758241758268,
+    "lo": -0.07786172161172164,
+    "hi": 0.09342948717948706
+   }
+  },
+  "hotels": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 95,
+   "share_rival": 0.16842105263157894,
+   "share_rival_elsewhere": 0.03620360876939823,
+   "share_biggest": 0.2087719298245614,
+   "lift": {
+    "est": 0.1322174438621807,
+    "lo": 0.06896249382927014,
+    "hi": 0.20551135888964833
+   },
+   "rival_minus_biggest": {
+    "est": -0.04035087719298244,
+    "lo": -0.1228070175438597,
+    "hi": 0.04649122807017542
+   }
+  },
+  "grocery": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 91,
+   "share_rival": 0.173992673992674,
+   "share_rival_elsewhere": 0.03611609950895664,
+   "share_biggest": 0.20054945054945056,
+   "lift": {
+    "est": 0.13787657448371737,
+    "lo": 0.07357802085480655,
+    "hi": 0.20917610332788902
+   },
+   "rival_minus_biggest": {
+    "est": -0.026556776556776546,
+    "lo": -0.11080586080586079,
+    "hi": 0.05586080586080586
+   }
+  },
+  "fast food": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 87,
+   "share_rival": 0.15708812260536395,
+   "share_rival_elsewhere": 0.03853128299967379,
+   "share_biggest": 0.2279693486590038,
+   "lift": {
+    "est": 0.11855683960569016,
+    "lo": 0.054002370620545914,
+    "hi": 0.18838028875923993
+   },
+   "rival_minus_biggest": {
+    "est": -0.07088122605363986,
+    "lo": -0.15517241379310348,
+    "hi": 0.017241379310344862
+   }
+  },
+  "clothing and department stores": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 88,
+   "share_rival": 0.17140151515151517,
+   "share_rival_elsewhere": 0.040693289769994305,
+   "share_biggest": 0.21969696969696972,
+   "lift": {
+    "est": 0.13070822538152085,
+    "lo": 0.06318478941880928,
+    "hi": 0.20164272681495687
+   },
+   "rival_minus_biggest": {
+    "est": -0.04829545454545456,
+    "lo": -0.13257575757575762,
+    "hi": 0.0388257575757576
+   }
+  },
+  "pharmacies": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 92,
+   "share_rival": 0.1621376811594203,
+   "share_rival_elsewhere": 0.03926045522512912,
+   "share_biggest": 0.17300724637681159,
+   "lift": {
+    "est": 0.12287722593429116,
+    "lo": 0.060472836216722094,
+    "hi": 0.18695194537246165
+   },
+   "rival_minus_biggest": {
+    "est": -0.010869565217391297,
+    "lo": -0.09060235507246377,
+    "hi": 0.06340579710144931
+   }
+  },
+  "convenience and fuel": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "FALSIFIED",
+   "brands": 88,
+   "share_rival": 0.134469696969697,
+   "share_rival_elsewhere": 0.035558609635314174,
+   "share_biggest": 0.22064393939393942,
+   "lift": {
+    "est": 0.09891108733438281,
+    "lo": 0.04111849778220519,
+    "hi": 0.16288533160337132
+   },
+   "rival_minus_biggest": {
+    "est": -0.08617424242424243,
+    "lo": -0.1609848484848485,
+    "hi": -0.009469696969696989
+   }
+  },
+  "luxury fashion": {
+   "H_Rival": "CONFIRMED",
+   "H_Rival_Beats_Biggest": "UNDETERMINED",
+   "brands": 92,
+   "share_rival": 0.15307971014492755,
+   "share_rival_elsewhere": 0.0401662523265784,
+   "share_biggest": 0.22192028985507248,
+   "lift": {
+    "est": 0.11291345781834915,
+    "lo": 0.05320525143385199,
+    "hi": 0.17642862044356605
+   },
+   "rival_minus_biggest": {
+    "est": -0.06884057971014493,
+    "lo": -0.14859601449275367,
+    "hi": 0.009963768115941962
+   }
+  }
+ },
+ "S_Without_tied_brands": {
+  "H_Rival": "CONFIRMED",
+  "H_Rival_Beats_Biggest": "UNDETERMINED",
+  "brands": 80,
+  "share_rival": 0.1677083333333333,
+  "share_rival_elsewhere": 0.031003712722462717,
+  "share_biggest": 0.19479166666666667,
+  "lift": {
+   "est": 0.13670462061087058,
+   "lo": 0.0699407580266955,
+   "hi": 0.20925773358585853
+  },
+  "rival_minus_biggest": {
+   "est": -0.027083333333333376,
+   "lo": -0.11354166666666668,
+   "hi": 0.0604166666666667
+  }
+ },
+ "S_Categories_resampled": {
+  "lift": {
+   "est": 0.12477094781387715,
+   "lo": 0.05671401750015031,
+   "hi": 0.19487256910321724
+  },
+  "rival_minus_biggest": {
+   "est": -0.04377104377104374,
+   "lo": -0.21809915034056604,
+   "hi": 0.09286525974025968
+  }
+ }
+}
