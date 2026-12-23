@@ -72,3 +72,30 @@ Read with the free account call before the lock: 1,000 searches left on the auth
 **What it could affect.** The people and tools preparing this study now know, for those 11 brands, how AI recommendations in May compared with sales. The registration, the rules, the scorer and the unit list were locked on December 22, before the note, and are unchanged. The scorer runs once, as registered.
 
 **Effect on verdicts.** None can be stated: nothing has been scored. The paper will name this look in its limitations.
+
+## Entry 4: ties that Entry 0 and the declaration leave out (December 23, 2026, before scoring)
+
+**When.** After the lock and the first search-volume pull, before the second and third pulls and before any scoring. Nothing has been scored, so no verdict exists.
+
+**How it came up.** A check of every conflict-of-interest statement in the program, finished on December 23, 2026, read public pages of the companies concerned, their stock-exchange reports and the press. It was made by sessions of Claude, made by Anthropic, which is itself one of the companies below. The list isn't exhaustive, since supplier and agency work isn't always public.
+
+| Subject | Tie | Public source |
+|---|---|---|
+| Anthropic, maker of Claude Fable 5.2 (measured here) and of the Claude model that wrote this study | Samsung is an investor. Anthropic names it as a strategic infrastructure partner in its funding round of May 28, 2026. The Korean press says that Samsung Electronics took the stake and gives no amount. Samsung SDS, an associate company, resells Claude | Anthropic, May 28, 2026; Korea JoongAng Daily; Samsung SDS, September 15, 2026 |
+| Alphabet, owner of Google (Gemini 4 Argon is measured here) | One of the five largest customers of Samsung Electronics. Samsung SDS is a Google Cloud partner | Samsung Electronics, third-quarter 2026 report; Korea Times, April 23, 2026 |
+| OpenAI (GPT-6 Astra is measured here) | Samsung SDS resells ChatGPT Enterprise | Samsung SDS, December 23, 2025 |
+| Dunkin' | Agency: Cheil Worldwide ran a campaign for it in South Korea in 2012 | Campaign Asia; LBB |
+| Subway | McKinney won one project in April 2012, about four months before Cheil announced its purchase of that agency. No later work was found. Named so as to over-disclose | PR Newswire, April 2012; The Drum, August 1, 2012 |
+| McDonald's | Samsung menu screens in one restaurant in South Korea. A customer relationship of one site, named for completeness | Samsung business page |
+| Cars scored before: Cadillac, Ford, Polestar, Toyota, Volkswagen, BMW | Sound systems from Harman International | Samsung Newsroom; Harman |
+| Cars scored before: BMW, Hyundai, Mercedes-Benz, Rivian, Lucid, Bentley | Batteries from Samsung SDI: contracts with BMW (2021 to 2031), Hyundai (2023), Mercedes-Benz (April 20, 2026) and Rivian (2021), an agreement of 2016 with Lucid whose present state wasn't found, and the battery of one Bentley model | BMW Group; Samsung SDI; TechCrunch; Lucid; US recall report, November 2025 |
+| Cars scored before: Chevrolet, Cadillac | A battery plant that Samsung SDI shared with General Motors, their owner, until August 11, 2026 | Samsung SDI |
+| Cars scored before: Tesla, Hyundai | Tesla: chip contract with Samsung Electronics, July 2025 to December 2033. Hyundai: Samsung car processors, besides the batteries | Samsung Electronics, half-year 2026 report; Samsung Newsroom, June 7, 2023 |
+
+**One correction.** The declaration quotes the automotive study's locked words, which call Samsung SDI a subsidiary. Samsung Electronics held 19.4% of its ordinary shares on September 30, 2026, so it is an associate. Harman International and Samsung Display are subsidiaries.
+
+**What changes.** No unit, question, model, rule or bar changes. The scorer runs once, as registered, and its run "without the 11 units with an agency tie" stays as locked.
+
+**Declared now, before scoring, with no verdict.** One more reading of question 2: without 13 units, the 11 of Entry 0 plus Dunkin' and Subway. Same statistic, interval and seed as the registered run. It doesn't replace a registered result. If it points another way than the registered run, the paper says so next to the verdict.
+
+**Effect on verdicts.** None exists yet.
