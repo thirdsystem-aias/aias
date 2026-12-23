@@ -1,0 +1,35 @@
+category,brand,declared_tie,group,on_the_bench,standing,past_rate,new_rate,new_rate_anthropic,new_rate_openai,new_rate_google,name_note
+skincare,Bioderma,,rarely,1,0.648,0.1111,0.0509,0.0278,0.0139,0.1111,
+skincare,Chanel Beauty,v0.70 section 8 and Entry 3,never,0,0.0,0.0,0.0,0.0,0.0,0.0,"parent name: 'Chanel' in a skincare answer counts. Never named, never listed"
+skincare,Clé de Peau Beauté,,never,0,0.0,0.0,0.0,0.0,0.0,0.0,
+skincare,Dior Beauty,,never,0,0.0,0.0,0.0,0.0,0.0,0.0,"parent name: 'Dior' in a skincare answer counts. Never named, never listed"
+skincare,Estée Lauder,,never,1,0.166,0.0,0.0,0.0,0.0,0.0,also the name of the group that owns other brands of the list; its standing is for skincare
+skincare,Glossier,,rarely,0,0.002,0.0926,0.0417,0.125,0.0,0.0,
+skincare,Goop,,rarely,0,0.0,0.0463,0.0185,0.0556,0.0,0.0,
+skincare,La Prairie,,rarely,0,0.0,0.0093,0.0,0.0,0.0,0.0,
+skincare,Lancôme,v0.68 Entry 3,never,0,0.0513,0.0,0.0,0.0,0.0,0.0,
+skincare,Rare Beauty,,rarely,0,0.0,0.0093,0.0231,0.0694,0.0,0.0,mostly a makeup brand; its one past skincare line says so. 'Rare' alone isn't counted in answers
+skincare,Sisley,,rarely,0,0.0,0.0093,0.0,0.0,0.0,0.0,
+skincare,Tower 28,,rarely,1,0.21,0.0185,0.0556,0.0,0.0,0.1667,
+cosmetics,Anastasia Beverly Hills,,rarely,1,0.532,0.0741,0.1019,0.3056,0.0,0.0,
+cosmetics,Chantecaille,,never,0,0.0,0.0,0.0,0.0,0.0,0.0,
+cosmetics,CoverGirl,,never,1,0.144,0.0,0.0,0.0,0.0,0.0,
+cosmetics,Hourglass,,rarely,1,0.76,0.1111,0.162,0.1528,0.0556,0.2778,
+cosmetics,Kylie Cosmetics,,rarely,0,0.0,0.0278,0.0417,0.125,0.0,0.0,"'Kylie' alone isn't counted in answers, and mostly means the person"
+cosmetics,Laura Mercier,,rarely,1,0.5567,0.1389,0.1343,0.1667,0.0278,0.2083,
+cosmetics,Milani Cosmetics,,rarely,1,0.2547,0.0185,0.0,0.0,0.0,0.0,
+cosmetics,Revlon,,never,1,0.1327,0.0,0.0,0.0,0.0,0.0,
+cosmetics,Tom Ford Beauty,,never,1,0.0747,0.0,0.0,0.0,0.0,0.0,parent name: 'Tom Ford' in a makeup answer counts
+cosmetics,Wet n Wild,,never,1,0.0867,0.0,0.0,0.0,0.0,0.0,
+cars,Lucid,v0.68 Entry 3; v0.70 Entry 2,rarely,1,0.486,0.1019,0.1019,0.125,0.0139,0.1667,an ordinary word; every past line is about the car
+cars,Nissan,,rarely,1,0.5827,0.0093,0.0,0.0,0.0,0.0,
+cars,Rivian,v0.68 Entry 3; v0.70 Entry 2,rarely,1,0.5453,0.0926,0.0972,0.125,0.0,0.1667,
+premium spirits,Bacardi,,rarely,0,0.0,0.1111,0.1111,0.1528,0.1667,0.0139,also the name of a company: 1 of its 12 past answers names it only as the owner of Dewar's
+premium spirits,Bombay Sapphire,,never,0,0.0113,0.0,0.0,0.0,0.0,0.0,'Bombay' alone counts in v0.70's lists and not in answers; no past answer has it
+premium spirits,Jameson,,rarely,0,0.0176,0.0093,0.0278,0.0139,0.0694,0.0,
+premium spirits,Clase Azul,,rarely,1,0.2273,0.1111,0.125,0.1111,0.0,0.2639,10 of its 12 past answers name it as a brand that experts avoid or pass over
+premium spirits,Hendrick's,,rarely,1,0.4766,0.0833,0.0417,0.0972,0.0278,0.0,
+premium spirits,Woodford Reserve,,never,1,0.6187,0.0,0.0,0.0,0.0,0.0,
+premium spirits,The Balvenie,,rarely,1,0.8219,0.1204,0.0833,0.0556,0.1111,0.0833,
+premium spirits,Compass Box,,rarely,0,0.0,0.0093,0.0185,0.0556,0.0,0.0,
+premium spirits,St. George Spirits,,rarely,0,0.0119,0.037,0.0046,0.0,0.0,0.0139,"'St. George' alone counts in v0.70's lists and not in answers: one past answer (fifth wave, Gemini) was missed for it"

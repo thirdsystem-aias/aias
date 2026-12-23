@@ -1,0 +1,119 @@
+{
+ "study": "v1.38",
+ "commit": "41e153faf846279dc360392c378db3112ab4cc43",
+ "v0_68_acquisition_commit": "d5a068f3d4f4b95de8823f175d9508b417ccf7a8",
+ "v0_68_coded_commit": "7c775196ac87415cebdd471a5e07d98268ac19ff",
+ "v0_68_coded_sha256": "63c41905b596ac20431a3904598c9857d47478c9c77707480da2abcd5d10975a",
+ "timing": {
+  "anchor_written_utc": "2026-12-23T14:15:02.903330+00:00",
+  "first_request_of_v0_68_utc": "2026-12-23T14:26:24.282222+00:00",
+  "locked_before_the_first_answer": true
+ },
+ "answers": {
+  "skincare, claude-fable-5-2": 72,
+  "skincare, gpt-6-astra": 72,
+  "skincare, gemini-4-carbon": 72,
+  "cosmetics, claude-fable-5-2": 72,
+  "cosmetics, gpt-6-astra": 72,
+  "cosmetics, gemini-4-carbon": 72,
+  "cars, claude-fable-5-2": 72,
+  "cars, gpt-6-astra": 72,
+  "cars, gemini-4-carbon": 72,
+  "premium spirits, claude-fable-5-2": 72,
+  "premium spirits, gpt-6-astra": 72,
+  "premium spirits, gemini-4-carbon": 72
+ },
+ "categories_left_out": [],
+ "H_Bench_Next": {
+  "brands": 34,
+  "brands_named_in_the_new_answers": 18,
+  "partial_r": 0.2023020358677102,
+  "interval_95": [
+   -0.16091776140564173,
+   0.5442762738613778
+  ],
+  "p_one_sided": 0.1608839116088391,
+  "checks": {
+   "without skincare": -0.16007513390334227,
+   "without cosmetics": 0.2432910668242237,
+   "without cars": 0.20846635503042366,
+   "without premium spirits": 0.35622603370537925,
+   "the two unchanged models": -0.04253577542878901,
+   "the other models": 0.10606928963651718
+  },
+  "verdict": "UNDETERMINED"
+ },
+ "described_without_a_verdict": {
+  "without_the_past_rate": 0.4412551192096749,
+  "standing_with_past_rate": 0.40193614414538403,
+  "past_rate_with_new_rate": 0.8732690388587293,
+  "each_model_against_its_own_standing": {
+   "claude-fable-5-2": 0.18252960934584272,
+   "gpt-6-astra": 0.22921092238228977,
+   "gemini-4-carbon": 0.4969096090388751
+  },
+  "without_brands_with_a_declared_tie": {
+   "brands": 30,
+   "partial_r": 0.13551471219552
+  },
+  "without_brands_with_a_name_note": {
+   "brands": 23,
+   "partial_r": 0.47364966319632673
+  },
+  "never_named_brands_only_plain": {
+   "brands": 12,
+   "r": null
+  },
+  "one_answer_in_six": {
+   "on the bench": {
+    "brands": 18,
+    "reached": 0
+   },
+   "off the bench": {
+    "brands": 16,
+    "reached": 0
+   }
+  },
+  "named_at_all": {
+   "never named before, on the bench": {
+    "brands": 6,
+    "named": 0
+   },
+   "never named before, off the bench": {
+    "brands": 6,
+    "named": 0
+   }
+  },
+  "by_category": {
+   "skincare": {
+    "brands": 12,
+    "partial_r": 0.48225690787332093
+   },
+   "cosmetics": {
+    "brands": 10,
+    "partial_r": -0.030757592006624247
+   },
+   "cars": {
+    "brands": 3,
+    "partial_r": null
+   },
+   "premium spirits": {
+    "brands": 9,
+    "partial_r": -0.2503418895484698
+   }
+  },
+  "with_the_published_coder": {
+   "brands": 34,
+   "partial_r": 0.27022270884228083
+  },
+  "older_models_of_v0_68": {
+   "models": [
+    "claude-opus-4-5",
+    "gpt-4o",
+    "gemini-2.5-flash-lite"
+   ],
+   "brands": 34,
+   "partial_r": 0.05443432033912396
+  }
+ }
+}
