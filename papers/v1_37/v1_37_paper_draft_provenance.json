@@ -1,0 +1,785 @@
+{
+ "synthetic": false,
+ "files": {
+  "results": "4f0290c326d3d6cc7c2b5c928cd05c09cbeecb28f44a8e4170fdfd5741e65e3d",
+  "checks": "302e809f6fb69022227af8b6fe351220256c73c4e46fa01f7863f9ed8c541bb8",
+  "examples": "2ab8641172b2671d912626a51181c1e1d0a4eb7e60e20c2bebb2ec92529df1e6",
+  "recompute": "b4835d564aef119b2c63164d923b60e139f4a1bc9b53f8bdfc9d351785d08c76"
+ },
+ "values": {
+  "COI": {
+   "source": "PRE_REGISTRATION_v1_37.md section 11, verbatim"
+  },
+  "FIN": {
+   "source": "PRE_REGISTRATION_v1_37.md section 11, verbatim"
+  },
+  "added": {
+   "source": "PRE_REGISTRATION_v1_37.md section 3 and recompute.json",
+   "value": [
+    190,
+    12162
+   ]
+  },
+  "addedpct": {
+   "source": "PRE_REGISTRATION_v1_37.md section 3 and recompute.json",
+   "value": [
+    190,
+    12162
+   ]
+  },
+  "answers": {
+   "source": "recompute.json",
+   "path": [
+    "answers"
+   ],
+   "value": 2268,
+   "printed": "2,268"
+  },
+  "beyond2": {
+   "source": "examples.json",
+   "path": [
+    "spread",
+    "beyond2"
+   ],
+   "value": 0.12028301886792453,
+   "printed": "12%"
+  },
+  "bhi": {
+   "source": "v137_results.json",
+   "path": [
+    "intervals",
+    "H2_rel",
+    1
+   ],
+   "value": 0.5611932874801372,
+   "printed": "0.561"
+  },
+  "blo": {
+   "source": "v137_results.json",
+   "path": [
+    "intervals",
+    "H2_rel",
+    0
+   ],
+   "value": 0.24519224981649293,
+   "printed": "0.245"
+  },
+  "block": {
+   "source": "explain_clubs.json",
+   "path": [
+    "3e*",
+    "rel"
+   ],
+   "value": 0.46476009242117916,
+   "printed": "0.465"
+  },
+  "brands2": {
+   "source": "v137_results.json",
+   "path": [
+    "H2_clubs",
+    "n_brands"
+   ],
+   "value": 126,
+   "printed": "126"
+  },
+  "c_hot": {
+   "source": "explain_clubs.json",
+   "path": [
+    "per_category_rho",
+    "HOT"
+   ],
+   "value": 0.8069024909720575,
+   "printed": "0.81"
+  },
+  "c_qsr": {
+   "source": "explain_clubs.json",
+   "path": [
+    "per_category_rho",
+    "QSR"
+   ],
+   "value": 0.16966577726071394,
+   "printed": "0.17"
+  },
+  "claude": {
+   "source": "v137_results.json",
+   "path": [
+    "sensitivities",
+    "only_claude",
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.3691670422317877,
+   "printed": "0.369"
+  },
+  "coi": {
+   "source": "v137_results.json",
+   "path": [
+    "sensitivities",
+    "coi",
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.6133978980376958,
+   "printed": "0.613"
+  },
+  "cue_o": {
+   "source": "explain_clubs.json",
+   "path": [
+    "1f",
+    "vs other 4 in B"
+   ],
+   "value": 0.20462591382816683,
+   "printed": "0.20"
+  },
+  "cue_s": {
+   "source": "explain_clubs.json",
+   "path": [
+    "1f",
+    "rho 3 cue types A vs same 3 in B"
+   ],
+   "value": 0.17612300104108092,
+   "printed": "0.18"
+  },
+  "dedupe": {
+   "source": "explain_clubs.json",
+   "path": [
+    "6a*",
+    "rel"
+   ],
+   "value": 0.5003604323643083,
+   "printed": "0.500"
+  },
+  "dedupeside": {
+   "source": "explain_clubs.json",
+   "value": 0.5003604323643083
+  },
+  "dnA": {
+   "source": "examples.json",
+   "path": [
+    "signs",
+    "dn150_A"
+   ],
+   "value": 72,
+   "printed": "72"
+  },
+  "dnBoth": {
+   "source": "examples.json",
+   "path": [
+    "signs",
+    "dn150_both"
+   ],
+   "value": 37,
+   "printed": "37"
+  },
+  "floor": {
+   "source": "v137_results.json",
+   "path": [
+    "sensitivities",
+    "floor_5pct",
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.4899229643430527,
+   "printed": "0.490"
+  },
+  "forms": {
+   "source": "explain_clubs.json",
+   "path": [
+    "4b*",
+    "rel"
+   ],
+   "value": 0.5532412678179585,
+   "printed": "0.553"
+  },
+  "gemini": {
+   "source": "v137_results.json",
+   "path": [
+    "sensitivities",
+    "only_gemini",
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.3568123754935854,
+   "printed": "0.357"
+  },
+  "gh_both": {
+   "source": "examples.json",
+   "path": [
+    "examples",
+    6,
+    "all",
+    "both"
+   ],
+   "value": 51,
+   "printed": "51"
+  },
+  "gh_exp": {
+   "source": "examples.json",
+   "path": [
+    "examples",
+    6,
+    "all",
+    "expected"
+   ],
+   "value": 29.62,
+   "printed": "30"
+  },
+  "gpt": {
+   "source": "v137_results.json",
+   "path": [
+    "sensitivities",
+    "only_gpt",
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.4554886270545047,
+   "printed": "0.455"
+  },
+  "h1": {
+   "source": "v137_results.json",
+   "path": [
+    "H1_size",
+    "median_r2"
+   ],
+   "value": 0.7846501327200346,
+   "printed": "0.785"
+  },
+  "h1hi": {
+   "source": "v137_results.json",
+   "path": [
+    "intervals",
+    "H1_median_r2",
+    1
+   ],
+   "value": 0.8174783875383532,
+   "printed": "0.817"
+  },
+  "h1lo": {
+   "source": "v137_results.json",
+   "path": [
+    "intervals",
+    "H1_median_r2",
+    0
+   ],
+   "value": 0.678280108541413,
+   "printed": "0.678"
+  },
+  "h1max": {
+   "source": "v137_results.json",
+   "path": [
+    "H1_size",
+    "categories",
+    "v0.19",
+    "r2"
+   ],
+   "value": 0.9445205153844451,
+   "printed": "0.945"
+  },
+  "h1min": {
+   "source": "v137_results.json",
+   "path": [
+    "H1_size",
+    "categories",
+    "HOT",
+    "r2"
+   ],
+   "value": 0.48398787365272244,
+   "printed": "0.484"
+  },
+  "h3": {
+   "source": "v137_results.json",
+   "path": [
+    "H3_tier",
+    "ratio"
+   ],
+   "value": 1.2310526352026907,
+   "printed": "1.23"
+  },
+  "half": {
+   "source": "explain_clubs.json",
+   "path": [
+    "8c*",
+    1
+   ],
+   "value": 0.4841074596180437,
+   "printed": "0.48"
+  },
+  "halflo": {
+   "source": "explain_clubs.json",
+   "path": [
+    "8c*",
+    0
+   ],
+   "value": 0.38138565460499324,
+   "printed": "0.38"
+  },
+  "halfpass": {
+   "source": "explain_clubs.json",
+   "path": [
+    "8c*",
+    3
+   ],
+   "value": 0.42,
+   "printed": "42%"
+  },
+  "jhi": {
+   "source": "explain_clubs.json",
+   "path": [
+    "8 jack*",
+    "hi"
+   ],
+   "value": 0.7689597307075356,
+   "printed": "0.77"
+  },
+  "jlo": {
+   "source": "explain_clubs.json",
+   "path": [
+    "8 jack*",
+    "lo"
+   ],
+   "value": 0.39598783279384586,
+   "printed": "0.40"
+  },
+  "len": {
+   "source": "explain_clubs.json",
+   "path": [
+    "2a*",
+    "rel"
+   ],
+   "value": 0.6332506666813172,
+   "printed": "0.633"
+  },
+  "long": {
+   "source": "explain_clubs.json",
+   "path": [
+    "2c*",
+    "rel"
+   ],
+   "value": 0.39758472279553325,
+   "printed": "0.398"
+  },
+  "loo_hi": {
+   "source": "v137_results.json",
+   "path": [
+    "sensitivities",
+    "without_QSR",
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.6194689719956644,
+   "printed": "0.619"
+  },
+  "loo_lo": {
+   "source": "v137_results.json",
+   "path": [
+    "sensitivities",
+    "without_v0.23",
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.5447655308108155,
+   "printed": "0.545"
+  },
+  "loose": {
+   "source": "explain_clubs.json",
+   "path": [
+    "4a*",
+    "rel"
+   ],
+   "value": 0.5831684116809485,
+   "printed": "0.583"
+  },
+  "lp_both": {
+   "source": "examples.json",
+   "path": [
+    "examples",
+    3,
+    "all",
+    "both"
+   ],
+   "value": 77,
+   "printed": "77"
+  },
+  "lp_exp": {
+   "source": "examples.json",
+   "path": [
+    "examples",
+    3,
+    "all",
+    "expected"
+   ],
+   "value": 53.99,
+   "printed": "54"
+  },
+  "noC": {
+   "source": "explain_clubs.json",
+   "path": [
+    "5a without claude",
+    "rel"
+   ],
+   "value": 0.4986025439392454,
+   "printed": "0.499"
+  },
+  "noCside": {
+   "source": "explain_clubs.json",
+   "value": 0.4986025439392454
+  },
+  "noG": {
+   "source": "explain_clubs.json",
+   "path": [
+    "5a without gpt",
+    "rel"
+   ],
+   "value": 0.4433791583137184,
+   "printed": "0.443"
+  },
+  "noM": {
+   "source": "explain_clubs.json",
+   "path": [
+    "5a without gemini",
+    "rel"
+   ],
+   "value": 0.5567234895289603,
+   "printed": "0.557"
+  },
+  "o_max": {
+   "source": "v137_results.json",
+   "path": [
+    "within_question",
+    "FAS",
+    "median_abs_overall"
+   ],
+   "value": 0.2646589422412124,
+   "printed": "30%",
+   "how": "exp of the median absolute log ratio, minus one"
+  },
+  "o_min": {
+   "source": "v137_results.json",
+   "path": [
+    "within_question",
+    "v0.19",
+    "median_abs_overall"
+   ],
+   "value": 0.027687904570461486,
+   "printed": "3%",
+   "how": "exp of the median absolute log ratio, minus one"
+  },
+  "owner": {
+   "source": "explain_clubs.json",
+   "path": [
+    "3a*",
+    "rel"
+   ],
+   "value": 0.578864341142825,
+   "printed": "0.579"
+  },
+  "p2": {
+   "source": "v137_results.json",
+   "path": [
+    "H2_clubs",
+    "p"
+   ],
+   "value": 9.999000099990002e-05,
+   "printed": "0.0001"
+  },
+  "p3": {
+   "source": "v137_results.json",
+   "path": [
+    "H3_tier",
+    "p"
+   ],
+   "value": 0.0212978702129787,
+   "printed": "0.021"
+  },
+  "pairs1": {
+   "source": "examples.json",
+   "path": [
+    "spread",
+    "pairs"
+   ],
+   "value": 848,
+   "printed": "848"
+  },
+  "pairs2": {
+   "source": "v137_results.json",
+   "path": [
+    "H2_clubs",
+    "pairs"
+   ],
+   "value": 576,
+   "printed": "576"
+  },
+  "prod": {
+   "source": "v137_results.json",
+   "path": [
+    "split",
+    "products",
+    "rel"
+   ],
+   "value": 0.6914053318662713,
+   "printed": "0.691"
+  },
+  "pub": {
+   "source": "v137_results.json",
+   "path": [
+    "coding_published",
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.5641738118409746,
+   "printed": "0.564"
+  },
+  "rel": {
+   "source": "v137_results.json",
+   "path": [
+    "H2_clubs",
+    "rel"
+   ],
+   "value": 0.5824737817506908,
+   "printed": "0.582"
+  },
+  "rho": {
+   "source": "v137_results.json",
+   "path": [
+    "H2_clubs",
+    "rho"
+   ],
+   "value": 0.41090864793320353,
+   "printed": "0.411"
+  },
+  "same": {
+   "source": "v137_results.json",
+   "path": [
+    "H2_clubs",
+    "rel_same_questions"
+   ],
+   "value": 0.8952121925078701,
+   "printed": "0.895"
+  },
+  "serv": {
+   "source": "v137_results.json",
+   "path": [
+    "split",
+    "services",
+    "rel"
+   ],
+   "value": 0.5194178814813051,
+   "printed": "0.519"
+  },
+  "short": {
+   "source": "explain_clubs.json",
+   "path": [
+    "2b*",
+    "rel"
+   ],
+   "value": 0.423368313824735,
+   "printed": "0.423"
+  },
+  "sim_hi": {
+   "source": "explain_clubs.json",
+   "path": [
+    "1b*",
+    2
+   ],
+   "value": 0.5753578125273943,
+   "printed": "0.575"
+  },
+  "sim_lo": {
+   "source": "explain_clubs.json",
+   "path": [
+    "1b*",
+    0
+   ],
+   "value": 0.48768056553123873,
+   "printed": "0.488"
+  },
+  "sim_m": {
+   "source": "explain_clubs.json",
+   "path": [
+    "1c*",
+    1
+   ],
+   "value": 0.00867159950877457,
+   "printed": "0.009"
+  },
+  "sim_q": {
+   "source": "explain_clubs.json",
+   "path": [
+    "1b*",
+    1
+   ],
+   "value": 0.5294988203440087,
+   "printed": "0.529"
+  },
+  "thin": {
+   "source": "explain_clubs.json",
+   "path": [
+    "7*",
+    "rel"
+   ],
+   "value": 0.5687425566905037,
+   "printed": "0.569"
+  },
+  "tier": {
+   "source": "explain_clubs.json",
+   "path": [
+    "3g*",
+    "rel"
+   ],
+   "value": 0.5777133025318226,
+   "printed": "0.578"
+  },
+  "top10": {
+   "source": "explain_clubs.json",
+   "path": [
+    "5c the 10*",
+    "rel"
+   ],
+   "value": 0.5529317307587783,
+   "printed": "0.553"
+  },
+  "type": {
+   "source": "explain_clubs.json",
+   "path": [
+    "3d*",
+    "rel"
+   ],
+   "value": 0.5368606806889354,
+   "printed": "0.537"
+  },
+  "typer": {
+   "source": "explain_clubs.json",
+   "path": [
+    "3f*",
+    "ratio"
+   ],
+   "value": 1.3736457357428935,
+   "printed": "1.37"
+  },
+  "upA": {
+   "source": "examples.json",
+   "path": [
+    "signs",
+    "up150_A"
+   ],
+   "value": 34,
+   "printed": "34"
+  },
+  "upAB": {
+   "source": "examples.json",
+   "path": [
+    "signs",
+    "up150_A_above1_B"
+   ],
+   "value": 25,
+   "printed": "25"
+  },
+  "upBoth": {
+   "source": "examples.json",
+   "path": [
+    "signs",
+    "up150_both"
+   ],
+   "value": 12,
+   "printed": "12"
+  },
+  "w_max": {
+   "source": "v137_results.json",
+   "path": [
+    "within_question",
+    "FAS",
+    "median_abs_within"
+   ],
+   "value": 0.03922071315328127,
+   "printed": "4%",
+   "how": "exp of the median absolute log ratio, minus one"
+  },
+  "wb_both": {
+   "source": "examples.json",
+   "path": [
+    "examples",
+    0,
+    "all",
+    "both"
+   ],
+   "value": 42,
+   "printed": "42"
+  },
+  "wb_exp": {
+   "source": "examples.json",
+   "path": [
+    "examples",
+    0,
+    "all",
+    "expected"
+   ],
+   "value": 21.59,
+   "printed": "22"
+  },
+  "wf_exp": {
+   "source": "examples.json",
+   "path": [
+    "examples",
+    1,
+    "all",
+    "expected"
+   ],
+   "value": 12.14,
+   "printed": "12"
+  },
+  "within": {
+   "source": "explain_clubs.json",
+   "path": [
+    "1a*",
+    "rel"
+   ],
+   "value": 0.16235687163965287,
+   "printed": "0.162"
+  },
+  "within25": {
+   "source": "examples.json",
+   "path": [
+    "spread",
+    "within25"
+   ],
+   "value": 0.625,
+   "printed": "63%"
+  },
+  "within25n": {
+   "source": "examples.json",
+   "path": [
+    "spread",
+    "within25"
+   ],
+   "value": 0.625,
+   "printed": "530"
+  },
+  "withinp": {
+   "source": "explain_clubs.json",
+   "path": [
+    "1a*",
+    "p"
+   ],
+   "value": 0.03296703296703297,
+   "printed": "0.033"
+  },
+  "x_diff": {
+   "source": "explain_clubs.json",
+   "path": [
+    "5b",
+    "other_model_other_questions"
+   ],
+   "value": 0.19550009754793937,
+   "printed": "0.20"
+  },
+  "x_same": {
+   "source": "explain_clubs.json",
+   "path": [
+    "5b",
+    "same_model_other_questions"
+   ],
+   "value": 0.2539942193306082,
+   "printed": "0.25"
+  }
+ }
+}

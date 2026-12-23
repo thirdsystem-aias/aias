@@ -22,3 +22,7 @@ No new brand selection. The 112 product units and the 159 service units are thos
 ## Entry 2: v1.36 ran before this lock (December 22, 2026)
 
 The name-matching check v1.36 was run once on December 22, 2026, before this registration was locked. It read the answers of the fourth and fifth waves of the five consumer categories, counted listed name forms and gave misses by category (cosmetics 7.5 percent, all 2.2 percent). It computed nothing on which brands are named together. No outcome of this study had been computed. The registration was not changed because of it.
+
+## Entry 3 (after scoring, December 22, 2026): outside papers not read in full
+
+Section 9, limit 11 of the registration says that the outside papers are read in full before any manuscript of this study describes them further. The first draft of the paper describes Dawes (2008) and Dawes (2017), and both were read as abstracts only. The paper says so in its limitations and uses them only for what the abstracts state. Żatuchin (2026) was read in its main sections on co-mention, and not on every page. Ehrenberg, Uncles and Goodhardt (2004), a source of the registration, wasn't available in full, so the paper doesn't cite it. No result or verdict depends on these sources.

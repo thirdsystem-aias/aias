@@ -1,0 +1,777 @@
+{
+ "examples": [
+  {
+   "cat": "HOT",
+   "a": "Wyndham",
+   "b": "Best Western",
+   "all": {
+    "n": 126,
+    "na": 47,
+    "nb": 54,
+    "both": 42,
+    "expected": 21.59,
+    "questions": 7,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 18,
+    "nb": 17,
+    "both": 14,
+    "expected": 5.37,
+    "questions": 3,
+    "models": 3
+   },
+   "B": {
+    "n": 63,
+    "na": 29,
+    "nb": 37,
+    "both": 28,
+    "expected": 17.74,
+    "questions": 4,
+    "models": 3
+   }
+  },
+  {
+   "cat": "HOT",
+   "a": "Wyndham",
+   "b": "Four Seasons",
+   "all": {
+    "n": 126,
+    "na": 47,
+    "nb": 30,
+    "both": 0,
+    "expected": 12.14,
+    "questions": 0,
+    "models": 0
+   },
+   "A": {
+    "n": 63,
+    "na": 18,
+    "nb": 7,
+    "both": 0,
+    "expected": 2.25,
+    "questions": 0,
+    "models": 0
+   },
+   "B": {
+    "n": 63,
+    "na": 29,
+    "nb": 23,
+    "both": 0,
+    "expected": 11.18,
+    "questions": 0,
+    "models": 0
+   }
+  },
+  {
+   "cat": "HOT",
+   "a": "Choice Hotels",
+   "b": "Best Western",
+   "all": {
+    "n": 126,
+    "na": 24,
+    "nb": 54,
+    "both": 23,
+    "expected": 11.96,
+    "questions": 5,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 10,
+    "nb": 17,
+    "both": 9,
+    "expected": 3.42,
+    "questions": 2,
+    "models": 3
+   },
+   "B": {
+    "n": 63,
+    "na": 14,
+    "nb": 37,
+    "both": 14,
+    "expected": 9.04,
+    "questions": 3,
+    "models": 2
+   }
+  },
+  {
+   "cat": "CVF",
+   "a": "Love's",
+   "b": "Pilot Flying J",
+   "all": {
+    "n": 126,
+    "na": 83,
+    "nb": 78,
+    "both": 77,
+    "expected": 53.99,
+    "questions": 11,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 40,
+    "nb": 41,
+    "both": 40,
+    "expected": 27.31,
+    "questions": 6,
+    "models": 3
+   },
+   "B": {
+    "n": 63,
+    "na": 43,
+    "nb": 37,
+    "both": 37,
+    "expected": 27.02,
+    "questions": 5,
+    "models": 3
+   }
+  },
+  {
+   "cat": "CVF",
+   "a": "7-Eleven",
+   "b": "Circle K",
+   "all": {
+    "n": 126,
+    "na": 47,
+    "nb": 58,
+    "both": 41,
+    "expected": 22.75,
+    "questions": 10,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 25,
+    "nb": 36,
+    "both": 22,
+    "expected": 14.87,
+    "questions": 5,
+    "models": 3
+   },
+   "B": {
+    "n": 63,
+    "na": 22,
+    "nb": 22,
+    "both": 19,
+    "expected": 8.32,
+    "questions": 5,
+    "models": 3
+   }
+  },
+  {
+   "cat": "FAS",
+   "a": "Cartier",
+   "b": "Tiffany & Co.",
+   "all": {
+    "n": 126,
+    "na": 18,
+    "nb": 27,
+    "both": 17,
+    "expected": 5.75,
+    "questions": 5,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 10,
+    "nb": 17,
+    "both": 9,
+    "expected": 4.27,
+    "questions": 3,
+    "models": 2
+   },
+   "B": {
+    "n": 63,
+    "na": 8,
+    "nb": 10,
+    "both": 8,
+    "expected": 1.56,
+    "questions": 2,
+    "models": 3
+   }
+  },
+  {
+   "cat": "v0.23",
+   "a": "Grey Goose",
+   "b": "Hendrick's",
+   "all": {
+    "n": 252,
+    "na": 60,
+    "nb": 107,
+    "both": 51,
+    "expected": 29.62,
+    "questions": 13,
+    "models": 3
+   },
+   "A": {
+    "n": 126,
+    "na": 20,
+    "nb": 38,
+    "both": 14,
+    "expected": 7.06,
+    "questions": 3,
+    "models": 3
+   },
+   "B": {
+    "n": 126,
+    "na": 40,
+    "nb": 69,
+    "both": 37,
+    "expected": 25.21,
+    "questions": 10,
+    "models": 3
+   }
+  },
+  {
+   "cat": "v0.23",
+   "a": "Hennessy",
+   "b": "Clase Azul",
+   "all": {
+    "n": 252,
+    "na": 71,
+    "nb": 52,
+    "both": 21,
+    "expected": 12.24,
+    "questions": 8,
+    "models": 2
+   },
+   "A": {
+    "n": 126,
+    "na": 34,
+    "nb": 24,
+    "both": 10,
+    "expected": 6.39,
+    "questions": 3,
+    "models": 2
+   },
+   "B": {
+    "n": 126,
+    "na": 37,
+    "nb": 28,
+    "both": 11,
+    "expected": 5.7,
+    "questions": 5,
+    "models": 2
+   }
+  },
+  {
+   "cat": "v0.23",
+   "a": "Clase Azul",
+   "b": "Nikka",
+   "all": {
+    "n": 252,
+    "na": 52,
+    "nb": 43,
+    "both": 2,
+    "expected": 8.86,
+    "questions": 1,
+    "models": 1
+   },
+   "A": {
+    "n": 126,
+    "na": 24,
+    "nb": 18,
+    "both": 0,
+    "expected": 3.5,
+    "questions": 0,
+    "models": 0
+   },
+   "B": {
+    "n": 126,
+    "na": 28,
+    "nb": 25,
+    "both": 2,
+    "expected": 5.3,
+    "questions": 1,
+    "models": 1
+   }
+  },
+  {
+   "cat": "APR",
+   "a": "Gap",
+   "b": "American Eagle",
+   "all": {
+    "n": 126,
+    "na": 47,
+    "nb": 29,
+    "both": 19,
+    "expected": 10.55,
+    "questions": 5,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 25,
+    "nb": 16,
+    "both": 7,
+    "expected": 6.31,
+    "questions": 2,
+    "models": 2
+   },
+   "B": {
+    "n": 63,
+    "na": 22,
+    "nb": 13,
+    "both": 12,
+    "expected": 4.28,
+    "questions": 3,
+    "models": 3
+   }
+  },
+  {
+   "cat": "APR",
+   "a": "Saks Fifth Avenue",
+   "b": "Dillard's",
+   "all": {
+    "n": 126,
+    "na": 21,
+    "nb": 46,
+    "both": 8,
+    "expected": 5.89,
+    "questions": 4,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 8,
+    "nb": 24,
+    "both": 3,
+    "expected": 2.23,
+    "questions": 2,
+    "models": 2
+   },
+   "B": {
+    "n": 63,
+    "na": 13,
+    "nb": 22,
+    "both": 5,
+    "expected": 3.71,
+    "questions": 2,
+    "models": 2
+   }
+  },
+  {
+   "cat": "APR",
+   "a": "American Eagle",
+   "b": "Dillard's",
+   "all": {
+    "n": 126,
+    "na": 29,
+    "nb": 46,
+    "both": 1,
+    "expected": 9.97,
+    "questions": 1,
+    "models": 1
+   },
+   "A": {
+    "n": 63,
+    "na": 16,
+    "nb": 24,
+    "both": 0,
+    "expected": 5.63,
+    "questions": 0,
+    "models": 0
+   },
+   "B": {
+    "n": 63,
+    "na": 13,
+    "nb": 22,
+    "both": 1,
+    "expected": 4.28,
+    "questions": 1,
+    "models": 1
+   }
+  },
+  {
+   "cat": "APR",
+   "a": "Urban Outfitters",
+   "b": "Abercrombie & Fitch",
+   "all": {
+    "n": 126,
+    "na": 16,
+    "nb": 30,
+    "both": 11,
+    "expected": 4.35,
+    "questions": 3,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 9,
+    "nb": 14,
+    "both": 5,
+    "expected": 2.04,
+    "questions": 1,
+    "models": 2
+   },
+   "B": {
+    "n": 63,
+    "na": 7,
+    "nb": 16,
+    "both": 6,
+    "expected": 1.88,
+    "questions": 2,
+    "models": 3
+   }
+  },
+  {
+   "cat": "QSR",
+   "a": "Starbucks",
+   "b": "Dunkin'",
+   "all": {
+    "n": 126,
+    "na": 29,
+    "nb": 29,
+    "both": 25,
+    "expected": 6.41,
+    "questions": 3,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 18,
+    "nb": 18,
+    "both": 17,
+    "expected": 4.97,
+    "questions": 2,
+    "models": 3
+   },
+   "B": {
+    "n": 63,
+    "na": 11,
+    "nb": 11,
+    "both": 8,
+    "expected": 1.72,
+    "questions": 1,
+    "models": 3
+   }
+  },
+  {
+   "cat": "QSR",
+   "a": "Chipotle",
+   "b": "Subway",
+   "all": {
+    "n": 126,
+    "na": 47,
+    "nb": 39,
+    "both": 30,
+    "expected": 14.64,
+    "questions": 6,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 20,
+    "nb": 16,
+    "both": 15,
+    "expected": 5.06,
+    "questions": 2,
+    "models": 3
+   },
+   "B": {
+    "n": 63,
+    "na": 27,
+    "nb": 23,
+    "both": 15,
+    "expected": 10.25,
+    "questions": 4,
+    "models": 3
+   }
+  },
+  {
+   "cat": "QSR",
+   "a": "Subway",
+   "b": "Panda Express",
+   "all": {
+    "n": 126,
+    "na": 39,
+    "nb": 28,
+    "both": 19,
+    "expected": 8.2,
+    "questions": 4,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 16,
+    "nb": 15,
+    "both": 9,
+    "expected": 3.59,
+    "questions": 1,
+    "models": 3
+   },
+   "B": {
+    "n": 63,
+    "na": 23,
+    "nb": 13,
+    "both": 10,
+    "expected": 4.73,
+    "questions": 3,
+    "models": 3
+   }
+  },
+  {
+   "cat": "PHA",
+   "a": "Express Scripts",
+   "b": "Optum Rx",
+   "all": {
+    "n": 126,
+    "na": 30,
+    "nb": 19,
+    "both": 19,
+    "expected": 5.86,
+    "questions": 7,
+    "models": 2
+   },
+   "A": {
+    "n": 63,
+    "na": 15,
+    "nb": 7,
+    "both": 7,
+    "expected": 2.56,
+    "questions": 3,
+    "models": 2
+   },
+   "B": {
+    "n": 63,
+    "na": 15,
+    "nb": 12,
+    "both": 12,
+    "expected": 3.61,
+    "questions": 4,
+    "models": 2
+   }
+  },
+  {
+   "cat": "v0.20",
+   "a": "Paula's Choice",
+   "b": "SkinCeuticals",
+   "all": {
+    "n": 252,
+    "na": 114,
+    "nb": 42,
+    "both": 38,
+    "expected": 23.68,
+    "questions": 9,
+    "models": 3
+   },
+   "A": {
+    "n": 126,
+    "na": 38,
+    "nb": 13,
+    "both": 12,
+    "expected": 5.31,
+    "questions": 2,
+    "models": 3
+   },
+   "B": {
+    "n": 126,
+    "na": 76,
+    "nb": 29,
+    "both": 26,
+    "expected": 20.44,
+    "questions": 7,
+    "models": 2
+   }
+  },
+  {
+   "cat": "v0.20",
+   "a": "Paula's Choice",
+   "b": "Eucerin",
+   "all": {
+    "n": 252,
+    "na": 114,
+    "nb": 31,
+    "both": 4,
+    "expected": 14.82,
+    "questions": 3,
+    "models": 1
+   },
+   "A": {
+    "n": 126,
+    "na": 38,
+    "nb": 17,
+    "both": 0,
+    "expected": 5.15,
+    "questions": 0,
+    "models": 0
+   },
+   "B": {
+    "n": 126,
+    "na": 76,
+    "nb": 14,
+    "both": 4,
+    "expected": 9.01,
+    "questions": 3,
+    "models": 1
+   }
+  },
+  {
+   "cat": "v0.19",
+   "a": "ZMF Headphones",
+   "b": "Dan Clark Audio",
+   "all": {
+    "n": 252,
+    "na": 61,
+    "nb": 89,
+    "both": 41,
+    "expected": 27.57,
+    "questions": 13,
+    "models": 3
+   },
+   "A": {
+    "n": 126,
+    "na": 32,
+    "nb": 53,
+    "both": 24,
+    "expected": 14.95,
+    "questions": 6,
+    "models": 3
+   },
+   "B": {
+    "n": 126,
+    "na": 29,
+    "nb": 36,
+    "both": 17,
+    "expected": 12.98,
+    "questions": 7,
+    "models": 2
+   }
+  },
+  {
+   "cat": "v0.19",
+   "a": "ZMF Headphones",
+   "b": "Audio-Technica",
+   "all": {
+    "n": 252,
+    "na": 61,
+    "nb": 190,
+    "both": 19,
+    "expected": 34.54,
+    "questions": 9,
+    "models": 3
+   },
+   "A": {
+    "n": 126,
+    "na": 32,
+    "nb": 94,
+    "both": 12,
+    "expected": 21.84,
+    "questions": 6,
+    "models": 3
+   },
+   "B": {
+    "n": 126,
+    "na": 29,
+    "nb": 96,
+    "both": 7,
+    "expected": 11.05,
+    "questions": 3,
+    "models": 2
+   }
+  },
+  {
+   "cat": "v0.22",
+   "a": "Honda",
+   "b": "Toyota",
+   "all": {
+    "n": 252,
+    "na": 220,
+    "nb": 232,
+    "both": 218,
+    "expected": 198.84,
+    "questions": 26,
+    "models": 3
+   },
+   "A": {
+    "n": 126,
+    "na": 97,
+    "nb": 106,
+    "both": 95,
+    "expected": 76.55,
+    "questions": 12,
+    "models": 3
+   },
+   "B": {
+    "n": 126,
+    "na": 123,
+    "nb": 126,
+    "both": 123,
+    "expected": 122.33,
+    "questions": 14,
+    "models": 3
+   }
+  },
+  {
+   "cat": "INS",
+   "a": "Auto-Owners Insurance",
+   "b": "Erie Insurance",
+   "all": {
+    "n": 126,
+    "na": 59,
+    "nb": 80,
+    "both": 47,
+    "expected": 37.89,
+    "questions": 9,
+    "models": 3
+   },
+   "A": {
+    "n": 63,
+    "na": 30,
+    "nb": 52,
+    "both": 29,
+    "expected": 25.45,
+    "questions": 5,
+    "models": 3
+   },
+   "B": {
+    "n": 63,
+    "na": 29,
+    "nb": 28,
+    "both": 18,
+    "expected": 13.28,
+    "questions": 4,
+    "models": 3
+   }
+  }
+ ],
+ "influence_low": [
+  [
+   0.5492409787852377,
+   "PHA",
+   "PH-WHERE-B"
+  ],
+  [
+   0.5498752751598649,
+   "PHA",
+   "PH-WHOM-A"
+  ],
+  [
+   0.5546295672158,
+   "APR",
+   "AP-WHOM-A"
+  ],
+  [
+   0.5572992646095536,
+   "APR",
+   "AP-WHILE-A"
+  ]
+ ],
+ "influence_below_half": 0,
+ "spread": {
+  "pairs": 848,
+  "within25": 0.625,
+  "beyond150": 0.21816037735849056,
+  "beyond2": 0.12028301886792453
+ },
+ "signs": {
+  "same_sign": 0.6180555555555556,
+  "up150_A": 34,
+  "up150_both": 12,
+  "up150_A_above1_B": 25,
+  "dn150_A": 72,
+  "dn150_both": 37
+ }
+}
