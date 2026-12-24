@@ -103,7 +103,7 @@ Rules only: no model and no person codes an answer. The reader is v0.73's (tag `
 
 **One term a brand, fixed now** (`prereg/inputs/search_terms_v0_79.csv`). 170 are Google topics, taken from the brand's entry in Wikidata, so that "Delta" is the airline. If an entry lists two topics, the older one is used. Seven are plain words, because no topic was found (Busch, Lactaid) or the topic is an owner or carries a long name (Estée Lauder, JP Morgan, Ralph Lauren, Marriott, Hilton).
 
-**Ambiguous names.** 43 names mean other things too. They are searched by topic, or by words that name only the brand ("busch beer"), and have no second term. If the topic is empty, the brand leaves. The clear names have a second term in plain words. Two plain words are looser than the rest: "marriott" also finds its sister chains, and "hilton" people and a place.
+**Ambiguous names.** 39 names mean other things too. They are searched by topic, or by words that name only the brand ("busch beer"), and have no second term. If the topic is empty, the brand leaves. The clear names have a second term in plain words. Two plain words are looser than the rest: "marriott" also finds its sister chains, and "hilton" people and a place.
 
 **How the numbers are joined.** Google compares five terms at a time on a scale of its own. Batches stay inside one question of the study.
 
