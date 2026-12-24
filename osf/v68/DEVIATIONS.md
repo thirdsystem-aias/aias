@@ -129,3 +129,41 @@ Their code is committed before the scorer runs. Neither replaces a registered re
 They use this study's own codes and change nothing in it: no question, brand, model, setting, bar or rule.
 
 **Effect on verdicts.** None exists yet.
+
+## Entry 5 (after the result, 2026-12-23): four brands with agency ties that §8 and Entry 3 leave out or describe in part
+
+**Found.** Agencies of the network have worked for Cetaphil, Sennheiser, Volkswagen and L'Oréal Paris. Entry 3 names the last two for other ties.
+
+**The rule.** The program marks agency work "past or present". Work counts if any of it was done after the agency joined the group, with no age limit, and an undated source isn't enough for a mark. The agencies below belong to Cheil Worldwide's network. Cheil Worldwide is a company in which Samsung Electronics holds shares.
+
+| Brand | Tie | Public source, read on December 23, 2026 |
+|---|---|---|
+| Cetaphil | Barbarian was named its global digital agency of record in November 2020. Cheil has held a majority of Barbarian since December 2009. A directory lists Galderma, the brand's owner, as a client of McKinney, 2025 to current, with no product named | https://lbbonline.com/news/barbarian-wins-global-cetaphil-digital-business ; https://www.mediapost.com/publications/article/358023/cetaphil-taps-barbarian-as-global-digital-agency.html ; https://www.newswire.ca/news-releases/cheil-worldwide-acquires-the-barbarian-group-539050821.html ; https://www.agencycompile.com/agencies/mckinney/clients |
+| Sennheiser | McKinney, in the group since August 2012, led a campaign for its headphones in September 2014 | https://prnewswire.com/news-releases/let-your-ears-be-loved-sennheiser-launches-a-multi-channel-consumer-campaign-starring-the-new-urbanite-headphones-274917361.html ; https://www.aaaa.org/cheilworldwideappointsmckinneyceobradbrinegartoadditionalroleofceoofcheilinnorthamerica/ |
+| Volkswagen | Cheil has worked for the brand in China since 2018 and in the Middle East since about the start of 2020 | https://campaignasia.com/article/cheil-greater-china-gears-up-for-volkswagen/448591 ; https://campaignme.com/cheil-mena-wins-volkswagen-middle-east-and-new-balance-accounts/ |
+| L'Oréal Paris | Cheil's office in India won shopper marketing for one hair color line in April 2013 | https://www.afaqs.com/news/advertising/37334_cheil-india-wins-disney-and-loreal-paris-shopper-marketing-mandate ; https://www.campaignindia.in/article/cheil-to-handle-shopper-marketing-and-digital-campaigns-for-disney-loreal/418532 |
+
+**Computed after the result, post hoc, without a verdict.** The difference on Consistency (`H_Model_Change`), with the scorer's own functions, interval and seed. The registered value came out exactly first.
+
+| Run | Brands | Difference | 95% interval |
+|---|---|---|---|
+| Registered | 51 | 0.4274 | 0.1938 to 0.6831 |
+| Without the four | 47 | 0.4469 | 0.2029 to 0.7219 |
+| Without the six, as registered | 47 | 0.4097 | 0.1801 to 0.6626 |
+| Without the six and the four | 43 | 0.4231 | 0.1820 to 0.6833 |
+| Without every tie of Entry 3 | 32 | 0.4249 | 0.1934 to 0.6224 |
+| Without every tie of Entry 3, Cetaphil and Sennheiser | 30 | 0.4522 | 0.2034 to 0.6514 |
+
+The five tests keep their labels in every run: CONFIRMED, MARGINAL, CONFIRMED, CONFIRMED, CONFIRMED, in the order `H_Model_Change`, `H_Carry`, `H_Model_Change_Item`, `H_Model_Change_Ratio`, `H_Inclusion_Carry`. Code and output: `papers/v0_68/posthoc_ties_v0_68.py` and `.json`.
+
+**Added to the paper's Declarations:** "Barbarian, an agency of Cheil Worldwide, was named global digital agency of Cetaphil in November 2020. An agency directory lists Galderma, Cetaphil's owner, as a client of McKinney, also part of Cheil, since 2025. McKinney made a campaign for Sennheiser in September 2014. Cheil has worked for Volkswagen in China since 2018 and in the Middle East since about January 2020. Cheil's office in India won shopper marketing for one L'Oréal Paris product line in April 2013. The list is not exhaustive, since agency work is not always public." The paper's table marks the four.
+
+**Why it was missed.** The screens before the lock read lists of current clients, some of them short. Work that had ended, work in other countries and work reported only in the trade press wasn't on them.
+
+**What changes.** No question, brand, model, bar, seed or rule. The locked files stay as they are. Report r2 carries a dated note.
+
+**Limits.** Agency work isn't always public, so there may be more ties. The pages were read through a web reading tool, many as stored copies.
+
+**Who.** Sessions of Claude (Opus 5.6), from public pages, on December 23, 2026. A second session read the sources again and computed the figures with its own code. No person has checked them.
+
+**Effect on the registered verdicts:** none.
