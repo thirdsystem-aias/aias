@@ -61,7 +61,7 @@ DeepSeek's price page of December 24, 2026 lists two models, `deepseek-flash` (V
 | Settings | Vendor defaults, at most 16,384 output tokens, no system prompt | The same. The default is thinking on, at the level "high". Temperature has no effect in that mode |
 | Web search | Off | Off: no search tool is sent |
 | Answers a question | One | Two. The first is used in the test |
-| Name of the model | A name that a dated version can stand behind | The same. The answers carry no date, so the vendor's change log is read before the first and after the last call |
+| Name of the model | A name that a dated version can stand behind | The same. The vendor's pages show no dated name to ask for, so its change log is read before the first and after the last call |
 | Order | One random order | Another random order for each run (seed 810011), 16 calls at the same time |
 | Batch | Claude's calls go in batches | DeepSeek's pages offer none |
 
@@ -101,7 +101,7 @@ Values slightly over 1 can occur and are kept.
 | FALSIFIED | The interval is below 0.05 |
 | UNDETERMINED | Anything else |
 
-**Why 0.05.** If the three US models are alike at 0.93, DeepSeek has to be at 0.88 or lower. It is a judgment. The smallest of the older US models above was about that far away.
+**Why 0.05.** If the three US models are alike at 0.93, DeepSeek has to be at 0.88 or lower. It is a judgment. In the table of §1, Gemini 2.5 Flash Lite was about that far away.
 
 **Why the last two conditions.** One of the three US models may be the odd one, and then DeepSeek isn't. And an AI that answers mostly by chance looks different without having other favorites. The three US models gave 0.90 of the same names when asked twice (five-name lists of v0.73). Below 0.50 the study can't tell "different" from "noisier" and says so.
 
