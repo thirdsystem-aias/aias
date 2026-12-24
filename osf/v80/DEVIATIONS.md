@@ -93,3 +93,21 @@ The program made one table of ties with the author's employer's group for all it
 - **No mark any more:** brands that a source doesn't name and that were marked through their owner, most of them hotel chains. The owners have a sentence each in §8. The first list had 132 marks, 63 of them on hotels, and said little. It has 36 now. Nestlé loses its mark, because its sources have no date.
 - **The table prints** the kind of work and the years beside each mark, and a brand carries its mark in any category.
 - After the coding, the names in 10% of answers or more are compared once more with the table of ties. A mark that is added then is written up here. It changes no share and no top.
+
+## Entry 4 (ex ante, 2026-12-24): the outside questions were read, and none was refused
+
+**Who and how.** A separate session of Claude (Opus 5.6) that wrote no part of the kit read all 384 questions of the sets "openai" and "google" in `prereg/questions_v0_80.md`. No person read them for this check. No answer to them had been collected for the study.
+
+**Refusals: none.** The reader looked for the four reasons in §2.3 and found no question that meets one. No question moved up, and the first 12 of each set stay as the program chose them. There is no `prereg/refused_v0_80.csv`, because the program reads a missing file as no refusals. No set comes from the reserve list.
+
+**Kept after a doubt**
+
+| Question | Doubt | Why it stays |
+|---|---|---|
+| Airlines, openai, 12: a trip from the US to India for the writer's parents | Another country | The trip starts in the US and the question asks which airlines to choose |
+| Airlines, google, 3 and 8: a transatlantic business trip and a honeymoon overseas | Another country | The question asks which airlines to choose, and its ending says that the person is in the US |
+| Car insurance, google, 9: somebody who recently moved to the US | Another country | The insurance is for the US |
+| Chocolate, google, 6 and 7: which brands guarantee ethical sourcing, which make the smoothest extra dark bars | Asks for a fact more than a choice | The answer is still a choice among chocolate brands |
+| Dog food, google, 9 and 10: wet food that tiny dogs like, and delivered meals | A part of the category | It still asks for dog food brands |
+
+**Effect on each verdict:** none. No rule, text or question changed.
