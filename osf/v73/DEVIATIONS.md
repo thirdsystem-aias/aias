@@ -107,3 +107,49 @@ No layout was misread. The names are real companies that aren't in the list for 
 ## Entry 7 (after the result, 2026-12-23): two more review figures the registration left out or understated
 
 An independent check of the result compared the registration with the file of the review before the lock and found two more gaps. First, in made-up worlds where AI passes over little-known names, `H_Sales` passed in 94% to 100% of the review's runs; the registration doesn't say so. Second, the registration says that the main interval of `H_AdMoney` alone passes falsely in "up to 15%"; the review's worlds went up to 35%. The registered rule for `H_AdMoney` asks for two intervals, so this doesn't touch its label. Entry 5 should also have said that the 41 answers have no effect on either verdict beyond counting as answers that name no listed brand, and that the 27 about supermarkets come from two of the four questions. No verdict changes.
+
+## Entry 8 (after the result, 2026-12-23): four more brands with a tie, and how fragile the sales result is
+
+**Found.** Agencies of the network have worked for Crocs, Delta and Nike. Frontier has used Samsung tablets. The registration marks eleven brands: four for agency work (Ross Dress for Less, Burlington, Starbucks, Domino's) and seven for products and services. With these, fifteen are marked.
+
+**The rule.** The program marks agency work "past or present". Work counts if any of it was done after the agency joined the group, with no age limit, and an undated source isn't enough for a mark. The agencies below belong to Cheil Worldwide's network. Cheil Worldwide is a company in which Samsung Electronics holds shares.
+
+| Brand | Tie | Public source, read on December 23, 2026 |
+|---|---|---|
+| Crocs | McKinney was named its global advertising agency of record in November 2014 | https://prnewswire.com/news-releases/crocs-names-mckinney-global-advertising-agency-of-record-282196261.html ; https://www.campaignasia.com/article/crocs-retains-mckinney-to-grow-global-footprint/392047 |
+| Delta | Iris was named lead agency for Europe, the Middle East, Africa and India in October 2019 | https://lbbonline.com/news/delta-air-lines-appoints-iris-as-lead-strategic-and-creative-agency-emeai |
+| Nike | BMB won a brief for its shops in the United Kingdom in August 2021, and Nike is still on BMB's client list | https://lbbonline.com/news/nike-appoints-bmb-to-promote-retail-stores ; https://ipa.co.uk/membership/our-members/ipa-member-agencies/bmb/ |
+| Frontier | Its cabin crews sell on board with Samsung tablets (June 2016) | https://insights.samsung.com/2016/06/16/making-in-flight-sales-easier-more-efficient-with-samsung-galaxy-tablets |
+
+**Computed after the result, post hoc.** The scorer's own functions, seeds and number of draws. The registered values came out exactly first.
+
+| Run | `H_Sales` (95% interval), brands | It would read | `H_AdMoney` (95% interval), brands | It would read |
+|---|---|---|---|---|
+| Registered | 0.4893 (0.3042 to 0.6229), 107 | CONFIRMED | 0.2354 (−0.0103 to 0.4507), 87 | UNDETERMINED |
+| Without Crocs | 0.4951 (0.3135 to 0.6337), 106 | CONFIRMED | 0.2442 (0.0045 to 0.4658), 86 | CONFIRMED |
+| Without Delta | 0.4807 (0.2904 to 0.6205), 106 | UNDETERMINED | 0.2352 (−0.0099 to 0.4534), 86 | UNDETERMINED |
+| Without Nike | 0.4718 (0.2872 to 0.6063), 106 | UNDETERMINED | 0.2311 (−0.0082 to 0.4406), 86 | UNDETERMINED |
+| Without Frontier | 0.4802 (0.2865 to 0.6191), 106 | UNDETERMINED | 0.2381 (−0.0092 to 0.4577), 86 | UNDETERMINED |
+| Without the eleven, as registered | 0.4288 (0.2232 to 0.5902), 96 | UNDETERMINED | 0.2119 (−0.0347 to 0.4272), 78 | UNDETERMINED |
+| Without all fifteen | 0.3981 (0.1861 to 0.5601), 92 | UNDETERMINED | 0.2140 (−0.0427 to 0.4293), 74 | UNDETERMINED |
+| Without the four agency brands, as registered | 0.4809 (0.2899 to 0.6194), 103 | UNDETERMINED | 0.2242 (−0.0060 to 0.4424), 83 | UNDETERMINED |
+| Without the four and Crocs | 0.4869 (0.3029 to 0.6268), 102 | CONFIRMED | 0.2333 (−0.0066 to 0.4549), 82 | UNDETERMINED |
+| Without all seven agency brands | 0.4598 (0.2591 to 0.6034), 100 | UNDETERMINED | 0.2287 (−0.0193 to 0.4405), 80 | UNDETERMINED |
+
+**Single brands move both labels.** `H_Sales` is confirmed on all 107 brands, and leaving out any one of 39 of them makes it undetermined. Delta, Nike and Frontier are among the 39. That count uses the registered 4,000 draws. With 100,000 draws for each brand it was between 38 and 48 in six runs (`papers/v0_73/one_out_counts.json`; 47 is the run in section 3.6 of the paper), because many lower ends sit almost on the bar of 0.30. `H_AdMoney` is undetermined on its 87 brands, and leaving out any one of 23, Crocs among them, makes it confirmed (about 20 with more draws, `papers/v0_73/posthoc_one_out_v0_73.py` and `.json`). With all fifteen out, no single further brand does. The run without the four agency brands and Crocs passes the sales test by a hair, and with other random draws it usually doesn't.
+
+So the sales result is fragile, and advertising is open. The registered verdicts stand. Code and output: `papers/v0_73/posthoc_ties_v0_73.py` and `.json`.
+
+**Marks.** The published table now has † for agency work and ‡ for products and services. The insurers of many lines, which had ‡ in report r1, have §.
+
+**Added to the paper's Declarations:** "McKinney, an agency of Cheil Worldwide, was named global advertising agency of record of Crocs in November 2014. Iris, also part of Cheil, was named lead agency of Delta Air Lines for Europe, the Middle East, Africa and India in October 2019. BMB, part of Cheil's network, won a brief for Nike's shops in the United Kingdom in August 2021 and still lists Nike as a client. Frontier Airlines has used Samsung tablets for sales on board. The list is not exhaustive, since supply and agency relationships are not always public."
+
+**Why it was missed.** The screens before the lock read lists of current clients, some of them short. Work that had ended, work in other countries and work reported only in the trade press wasn't on them.
+
+**What changes.** No question, brand, model, bar, seed or rule. The locked files stay as they are. Report r2 carries a dated note.
+
+**Limits.** Agency work isn't always public, so there may be more ties. The pages were read through a web reading tool, many as stored copies.
+
+**Who.** Sessions of Claude (Opus 5.6), from public pages, on December 23, 2026. A second session read the sources again and computed the figures with its own code. No person has checked them.
+
+**Effect on the registered verdicts:** none.
