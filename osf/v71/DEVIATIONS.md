@@ -144,3 +144,31 @@ The kit first let calls start on January 4, 2027, because it was planned to come
 **The model check.** The free check that the three models are served ran at 18:00 UTC, just before the first request, and passed for all three. After the last answer the collection was started again, as the plan asks, to resend failed calls. There were none. That second start ran the check again and overwrote `data/v71_availability.json`, so the file carries the later time. Every one of the 1,296 answers names the model asked for.
 
 **A limit found by an independent check after scoring.** A separate session of Claude (Opus 5.6) reproduced every figure with a program of its own. It also built a made-up model that knows only a bank's share in the rest of the state. That model passes the registered tests, so they can't tell knowledge of the city from knowledge of the state. The table of made-up worlds in the plan had no such world, and its rate of false passes holds only for the worlds that were tried. Two checks made after the result point below the state level. They are in the paper, labeled as post hoc. No verdict changes.
+
+## Entry 8 (after the result, 2026-12-23): four corrections to the conflict-of-interest text
+
+**1. A third money product.** Section 9 of the pre-registration says that two consumer money products in the US carry Samsung's name. There were at least three at the lock. On October 7, 2026 Samsung Electronics America announced a stablecoin account inside Samsung Wallet for eligible Galaxy users in the US. Bastion provides it, with Coinbase as sub-custodian, and it can send money to bank accounts. The Block reported it live on November 5, 2026. Samsung's page says that Samsung "is not a bank, money transmitter, or digital asset custodian". No bank is named. The screen before the lock missed it.
+
+Sources, read on December 23, 2026 (stored copies): https://news.samsung.com/us/samsung-wallet-bring-stablecoin-access-eligible-galaxy-users-us/ ; https://theblock.co/news/business/2026-11-05-samsung-wallet-launches-usdc-accounts-solana-us-galaxy-users-434523
+
+**2. A quotation.** Section 9 gives this sentence as the record of v0.40 and v0.49: "Samsung does not compete in US airlines or US retail banking; banking has an adjacency through Samsung Wallet, which is disclosed here." It stands word for word in v0.40's pre-registration (tag `v0.40-prereg-r1`). v0.49's (tag `v0.49-prereg-r1`) ends in other words: "which the source phase disclosed and which is disclosed here". The meaning is the same.
+
+**3. A second bank with an agency tie.** Section 9 says that M&T is the only current bank for which agency work of the Cheil network was found. McKinney's full client page in the same directory also lists First Citizens Bank, 2025 to Current (https://www.agencycompile.com/agencies/mckinney/clients). The page of Attention Arc, a media agency formed in July 2025 from McKinney Media and LWD, lists it for the same years (https://www.agencycompile.com/agencies/attention-arc/clients ; https://www.mediapost.com/publications/article/407507/cheil-combines-lwd-mckinney-media-to-form-attent.html). Both client pages belong to one directory and don't say what the work is. They were read on December 23, 2026, as stored copies. No second source was found. The screen had read the short page, which shows ten clients. First Citizens is in v0.71's panel. By the program's rule an agency tie is flagged, so a result without TD Bank, M&T and First Citizens belongs beside the others, labeled post hoc. It's computed here, with the scorer's own functions and seeds, after the registered values came out exactly:
+
+| Run | `H_Local` (95% interval), banks | `H_Hometown` (95% interval), cities | `H_Map` ratio (95% interval) |
+|---|---|---|---|
+| Registered | 0.9790 (0.9583 to 0.9902), 26 | 0.6075 (0.4722 to 0.7239), 31 | 0.0922 (0.0000 to 0.2652) |
+| Without First Citizens | 0.9781 (0.9566 to 0.9898), 25 | 0.6075 (0.4722 to 0.7239), 31 | 0.0935 (0.0000 to 0.2676) |
+| Without TD Bank and M&T, as registered | 0.9792 (0.9572 to 0.9911), 24 | 0.5791 (0.4239 to 0.7179), 26 | 0.1044 (0.0000 to 0.2920) |
+| Without the three marked banks | 0.9783 (0.9552 to 0.9907), 23 | 0.5791 (0.4239 to 0.7179), 26 | 0.1061 (0.0000 to 0.3006) |
+| Without the three and Flagstar | 0.9783 (0.9552 to 0.9907), 23 | 0.5791 (0.4239 to 0.7179), 26 | 0.1061 (0.0000 to 0.2968) |
+
+All three tests would read CONFIRMED in every run. First Citizens leads none of the cities in `H_Hometown`. Code and output: `papers/v0_71/posthoc_ties_v0_71.py` and `.json`.
+
+**4. Flagstar, named without a mark.** Cheil's North American page has Flagstar Bank, also in the panel, on a list of brands (https://na.cheil.com/about). The list has no date, no agency and no kind of work, and no second page confirms it. An undated source isn't enough for a mark. The bank leads no city, and the last row shows that nothing depends on it.
+
+**Effect.** Points 1 and 2 change no figure or verdict: neither company is in the panel, and no test asks about them. Points 3 and 4 add the runs above, and none of them changes a label. The registered verdicts stand as registered. The paper's Declarations and its table should carry all four.
+
+None of the 1,296 answers names Coinbase or Bastion among its first three names (`data/v71_coded.csv`).
+
+**Added to the paper's Declarations:** "Three consumer money products carry Samsung's name. An agency directory lists First Citizens Bank as a client of McKinney and Attention Arc, agencies of Cheil Worldwide, since 2025. Cheil's North American page lists Flagstar Bank among its brands, without a date. The list is not exhaustive, since agency work is not always public."
