@@ -185,3 +185,26 @@ The author added this statement:
 **What it changes.** The registration's own conflict section and the marks in its brand list stay as they were locked. They aren't complete: agencies of the group have also worked with other brands on the list. From now on the program says so in general and doesn't add marks brand by brand. The registered results without the marked brands are given as planned.
 
 **Effect on the questions, rules, scorer and verdicts:** none. No verdict existed when this was written.
+
+## Entry 7 (before coding and scoring, 2026-12-24): a known gap of the reader, and the third version of the texts
+
+**Who and when.** A separate session of Claude (Opus 5.6) rehearsed every step after the collection on made-up answers. No answer of the study had been opened, coded or scored. No question, brand, bar, seed or rule changes.
+
+**A gap of the reader.** The locked reader takes NARS and Rhode only in their usual capitals. An answer that writes "Nars" or "rhode" counts as not naming the brand. Another study's preparation found this in five answers of v0.68. The answers to the 28 questions by other authors were searched for both spellings, and none has them. The locked reader and its codes stay as they are. `sensitivity/two_spellings_v0_75.py` counts the answers affected. After the result it runs the three tests again with those answers counted. The paper prints the count and the share inside the margin of `H_Transfer`, and if a label would change, the paper, the report and the site say so. The registered labels stand in any case.
+
+**The texts.** They were corrected a third time. The changes are in `sensitivity/text_changes_r3_v0_75.md`, and the checksums in `sensitivity/text_versions_r3_v0_75.sha256`. The main ones:
+
+- The paper carries the general statement of Entry 6 and points to section 8 of the registration for the ties known at the lock. The marks stay in the registered table and are left out of the paper's copy.
+- After a miss, the texts now say that the widened margin is worked out from these same answers, so this study doesn't test it.
+- The texts say that scores printed earlier had no such margin and that no earlier verdict changes.
+- The paper, the report and the site now say what Entry 3 found about fame: an AI that names brands by fame alone passes the three tests nearly every time.
+- They say that the main test covers skincare, makeup and premium spirits only.
+- The paper mentions the stop of Entry 4, how the margin of `H_Transfer` is worked out, and which brands are left out of it.
+- The short text for the site was rewritten to fit the site's limits. It left out the result on six questions, and now gives it.
+- After a miss, the report says that the share of brands belongs to the first margin, and the figures beside it to the widened one.
+- A wrong table number was corrected, and the abstract now says what the main test is.
+- The figures and the layout were made too, before any answer was read.
+
+**A safeguard.** The program that fills the texts now refuses to run if the second scorer doesn't give the same three labels, or if one of the checks after the result is missing.
+
+**Effect on the verdicts:** none.
