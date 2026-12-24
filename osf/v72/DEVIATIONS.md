@@ -106,3 +106,36 @@ They are read correctly, and nothing was fixed. 44 are about rum, 15 about tequi
 ## Entry 8 (after the result, 2026-12-23): something the review knew and the registration left out
 
 The separate review before the lock had already run a made-up world in which AI names famous brands, with fame going along with sales and price. `H_Upmarket` passed in 98% of its runs. The review file says so. The registration changed the wording of that test because of it, and gives the same kind of figure for `H_Shelf` (90%), but it doesn't give this one. The review's report to the coordinating session didn't mention it either. It belonged in the registration. It is in the paper now. No verdict changes.
+
+## Entry 9 (after the result, 2026-12-23): Absolut, a brand with an agency tie that isn't marked
+
+**Found.** Cheil's office in London won Absolut's worldwide brief for shop design in April 2015. When the work ended wasn't found.
+
+**The rule.** The program marks agency work "past or present". Work counts if any of it was done after the agency joined the group, with no age limit, and an undated source isn't enough for a mark. The agencies below belong to Cheil Worldwide's network. Cheil Worldwide is a company in which Samsung Electronics holds shares.
+
+| Brand | Tie | Public source, read on December 23, 2026 |
+|---|---|---|
+| Absolut | Cheil's office in London, worldwide shop design, April 28, 2015 | https://www.thedrum.com/news/2015/04/28/absolut-turns-cheil-uk-global-retail-brief ; https://lbbonline.com/news/absolut-vodka-selects-cheil-uk-for-global-retail-brief |
+
+**Computed after the result, post hoc.** The scorer's own functions and seeds. The registered values came out exactly first.
+
+| Run | `H_Shelf` (95% interval), brands | It would read | `H_Upmarket` (95% interval), brands | It would read |
+|---|---|---|---|---|
+| Registered | 0.3851 (0.2428 to 0.4956), 188 | UNDETERMINED | 0.5124 (0.3970 to 0.5890), 188 | CONFIRMED |
+| Without Absolut | 0.3840 (0.2369 to 0.4965), 187 | UNDETERMINED | 0.5087 (0.3920 to 0.5884), 187 | CONFIRMED |
+| Without the marked ones, as registered | 0.3671 (0.2207 to 0.4879), 182 | UNDETERMINED | 0.5191 (0.3991 to 0.5981), 182 | CONFIRMED |
+| Without the marked ones and Absolut | 0.3658 (0.2188 to 0.4903), 181 | UNDETERMINED | 0.5147 (0.3919 to 0.5938), 181 | CONFIRMED |
+
+No label changes. `H_Next` isn't read yet; its run without the marked brands will be given with and without Absolut. Code and output: `papers/v0_72/posthoc_ties_v0_72.py` and `.json`.
+
+**Added to the paper's Declarations:** "Cheil's office in London won Absolut's worldwide brief for shop design in April 2015. The list is not exhaustive, since agency work is not always public." The table marks the brand.
+
+**Why it was missed.** The screens before the lock read lists of current clients, some of them short. Work that had ended, work in other countries and work reported only in the trade press wasn't on them.
+
+**What changes.** No question, brand, model, bar, seed or rule. The locked files stay as they are. Report r2 carries a dated note.
+
+**Limits.** Agency work isn't always public, so there may be more ties. The pages were read through a web reading tool, many as stored copies.
+
+**Who.** Sessions of Claude (Opus 5.6), from public pages, on December 23, 2026. A second session read the sources again and computed the figures with its own code. No person has checked them.
+
+**Effect on the registered verdicts:** none.
