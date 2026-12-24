@@ -1,0 +1,3043 @@
+{
+ "dropped_units": [
+  "CAR24",
+  "CAR32",
+  "CHN19",
+  "CHN47",
+  "CHN48"
+ ],
+ "question_1_cars": {
+  "label": "registered test",
+  "n": 44,
+  "rho": 0.26165782804153026,
+  "ci95": [
+   -0.03642125081924729,
+   0.526056746754198
+  ],
+  "result": "between",
+  "share_of_rank_variance": {
+   "0.72": {
+    "estimate_if_sales_are_size": 0.09509002635473753,
+    "interval": [
+     0.0,
+     0.4804439250097403
+    ]
+   },
+   "0.6": {
+    "estimate_if_sales_are_size": 0.11410803162568503,
+    "interval": [
+     0.0,
+     0.5765327100116884
+    ]
+   },
+   "1.0": {
+    "estimate_if_sales_are_size": 0.06846481897541101,
+    "interval": [
+     0.0,
+     0.345919626007013
+    ]
+   }
+  },
+  "share_result": "size explains less than half"
+ },
+ "question_2_all": {
+  "label": "registered test",
+  "n": 91,
+  "partial": null,
+  "ci95": [
+   null,
+   null
+  ],
+  "result": "inconclusive",
+  "grade": null,
+  "uncorrected": {
+   "partial": 0.19539782103240796,
+   "ci95": [
+    -0.04115108274730494,
+    0.41818131673609527
+   ],
+   "undefined_draws": 0
+  },
+  "above_zero_down_to_reliability": null,
+  "p_one_sided_uncorrected": 0.032596740325967405,
+  "by_reliability_of_size": {
+   "1.0": {
+    "partial": 0.19539782103240796,
+    "ci95": [
+     -0.04115108274730494,
+     0.41818131673609527
+    ],
+    "undefined_draws": 0
+   },
+   "0.95": {
+    "partial": 0.15239070712273686,
+    "ci95": [
+     -0.1275159609697792,
+     0.4177261762933993
+    ],
+    "undefined_draws": 0
+   },
+   "0.9": {
+    "partial": 0.08600050933428405,
+    "ci95": [
+     -0.32835966901094904,
+     0.46824168432818764
+    ],
+    "undefined_draws": 87
+   },
+   "0.85": {
+    "partial": -0.09500775139465666,
+    "ci95": [
+     null,
+     null
+    ],
+    "undefined_draws": 2449
+   },
+   "0.8": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "undefined_draws": 7130
+   },
+   "0.75": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "undefined_draws": 9399
+   },
+   "0.7": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "undefined_draws": 9929
+   },
+   "0.65": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "undefined_draws": 9992
+   },
+   "0.6": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "undefined_draws": 9999
+   },
+   "0.55": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "undefined_draws": 10000
+   },
+   "0.5": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "undefined_draws": 10000
+   }
+  }
+ },
+ "low_search_index": {
+  "CAR": [],
+  "QSR": []
+ },
+ "all_units": {
+  "n": 91,
+  "n_by_category": {
+   "CAR": 44,
+   "QSR": 47
+  },
+  "share_at_zero": {
+   "CAR": 0.18181818181818182,
+   "QSR": 0.3191489361702128
+  },
+  "size": {
+   "rho": 0.48541302387091695,
+   "ci95": [
+    0.30555875205123767,
+    0.6280784304621021
+   ],
+   "result": "met",
+   "share_of_rank_variance": {
+    "0.72": {
+     "estimate_if_sales_are_size": 0.3272580607548714,
+     "interval": [
+      0.12967520965987464,
+      0.6848654771037113
+     ]
+    },
+    "0.6": {
+     "estimate_if_sales_are_size": 0.3927096729058457,
+     "interval": [
+      0.15561025159184957,
+      0.8218385725244535
+     ]
+    },
+    "1.0": {
+     "estimate_if_sales_are_size": 0.2356258037435074,
+     "interval": [
+      0.09336615095510974,
+      0.493103143514672
+     ]
+    }
+   },
+   "share_result": "unresolved"
+  },
+  "search_and_inclusion": 0.5131127346805776,
+  "search_and_size": 0.9153737435846376,
+  "beyond_size": {
+   "partial": null,
+   "ci95": [
+    null,
+    null
+   ],
+   "result": "inconclusive",
+   "grade": null,
+   "uncorrected": {
+    "partial": 0.19539782103240796,
+    "ci95": [
+     -0.04115108274730494,
+     0.41818131673609527
+    ],
+    "undefined_draws": 0
+   },
+   "above_zero_down_to_reliability": null,
+   "p_one_sided_uncorrected": 0.032596740325967405,
+   "by_reliability_of_size": {
+    "1.0": {
+     "partial": 0.19539782103240796,
+     "ci95": [
+      -0.04115108274730494,
+      0.41818131673609527
+     ],
+     "undefined_draws": 0
+    },
+    "0.95": {
+     "partial": 0.15239070712273686,
+     "ci95": [
+      -0.1275159609697792,
+      0.4177261762933993
+     ],
+     "undefined_draws": 0
+    },
+    "0.9": {
+     "partial": 0.08600050933428405,
+     "ci95": [
+      -0.32835966901094904,
+      0.46824168432818764
+     ],
+     "undefined_draws": 87
+    },
+    "0.85": {
+     "partial": -0.09500775139465666,
+     "ci95": [
+      null,
+      null
+     ],
+     "undefined_draws": 2449
+    },
+    "0.8": {
+     "partial": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "undefined_draws": 7130
+    },
+    "0.75": {
+     "partial": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "undefined_draws": 9399
+    },
+    "0.7": {
+     "partial": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "undefined_draws": 9929
+    },
+    "0.65": {
+     "partial": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "undefined_draws": 9992
+    },
+    "0.6": {
+     "partial": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "undefined_draws": 9999
+    },
+    "0.55": {
+     "partial": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "undefined_draws": 10000
+    },
+    "0.5": {
+     "partial": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "undefined_draws": 10000
+    }
+   }
+  }
+ },
+ "leave_one_out_partial": null,
+ "secondary": {
+  "units_never_scored_before": {
+   "n": 52,
+   "n_by_category": {
+    "CAR": 26,
+    "QSR": 26
+   },
+   "share_at_zero": {
+    "CAR": 0.2692307692307692,
+    "QSR": 0.5
+   },
+   "size": {
+    "rho": 0.32090804028104963,
+    "ci95": [
+     0.04858913042418315,
+     0.5540068627755005
+    ],
+    "result": "between",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.1430305143291997,
+      "interval": [
+       0.003279032771358723,
+       0.5328534791707504
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.17163661719503964,
+      "interval": [
+       0.003934839325630467,
+       0.6394241750049006
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.10298197031702377,
+      "interval": [
+       0.0023609035953782802,
+       0.3836545050029403
+      ]
+     }
+    },
+    "share_result": "unresolved"
+   },
+   "search_and_inclusion": 0.27617970723302726,
+   "search_and_size": 0.8663247863247864,
+   "beyond_size": {
+    "partial": -0.3072846457145387,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": -0.003870265506123583,
+     "ci95": [
+      -0.25373598871955044,
+      0.28776634722687466
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": null,
+    "p_one_sided_uncorrected": 0.5093490650934906,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": -0.003870265506123583,
+      "ci95": [
+       -0.25373598871955044,
+       0.28776634722687466
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": -0.038048328127889164,
+      "ci95": [
+       -0.3088772997395561,
+       0.2780161958695727
+      ],
+      "undefined_draws": 0
+     },
+     "0.9": {
+      "partial": -0.08531802294596251,
+      "ci95": [
+       -0.40965812893441184,
+       0.27741453959155377
+      ],
+      "undefined_draws": 16
+     },
+     "0.85": {
+      "partial": -0.15868226971117266,
+      "ci95": [
+       -0.64026879125099,
+       0.29208653811167656
+      ],
+      "undefined_draws": 299
+     },
+     "0.8": {
+      "partial": -0.3072846457145387,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 1396
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 3770
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 6414
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 8333
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9373
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9782
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9940
+     }
+    }
+   }
+  },
+  "cars_only": {
+   "n": 44,
+   "n_by_category": {
+    "CAR": 44
+   },
+   "share_at_zero": {
+    "CAR": 0.18181818181818182
+   },
+   "size": {
+    "rho": 0.26165782804153026,
+    "ci95": [
+     -0.03956418303039221,
+     0.5285270285198276
+    ],
+    "result": "between",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.09509002635473753,
+      "interval": [
+       0.0,
+       0.48496670117360874
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.11410803162568503,
+      "interval": [
+       0.0,
+       0.5819600414083305
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.06846481897541101,
+      "interval": [
+       0.0,
+       0.34917602484499827
+      ]
+     }
+    },
+    "share_result": "size explains less than half"
+   },
+   "search_and_inclusion": 0.3298825792061011,
+   "search_and_size": 0.9181113460183228,
+   "beyond_size": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": 0.2343740040643507,
+     "ci95": [
+      -0.13931453679887354,
+      0.550126196678735
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": null,
+    "p_one_sided_uncorrected": 0.06509349065093491,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": 0.2343740040643507,
+      "ci95": [
+       -0.13931453679887354,
+       0.550126196678735
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": 0.2381231152076051,
+      "ci95": [
+       -0.21170360759956003,
+       0.6277376304228002
+      ],
+      "undefined_draws": 0
+     },
+     "0.9": {
+      "partial": 0.26010679402838294,
+      "ci95": [
+       -0.3649219737199845,
+       0.9990427947147704
+      ],
+      "undefined_draws": 430
+     },
+     "0.85": {
+      "partial": 0.5403325211655523,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 3369
+     },
+     "0.8": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 7204
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9175
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9819
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9973
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9997
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     }
+    }
+   }
+  },
+  "chains_only": {
+   "n": 47,
+   "n_by_category": {
+    "QSR": 47
+   },
+   "share_at_zero": {
+    "QSR": 0.3191489361702128
+   },
+   "size": {
+    "rho": 0.6715880917948908,
+    "ci95": [
+     0.4720574513426403,
+     0.8058983287687604
+    ],
+    "result": "met",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.6264313403343091,
+      "interval": [
+       0.3094975519001517,
+       1.0
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.7517176084011711,
+      "interval": [
+       0.37139706228018204,
+       1.0
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.4510305650407026,
+      "interval": [
+       0.22283823736810923,
+       0.8118401453903513
+      ]
+     }
+    },
+    "share_result": "unresolved"
+   },
+   "search_and_inclusion": 0.6655784504786364,
+   "search_and_size": 0.9131276925558359,
+   "beyond_size": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": 0.17325546738432498,
+     "ci95": [
+      -0.13320133262440859,
+      0.48767390898674406
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": null,
+    "p_one_sided_uncorrected": 0.12908709129087093,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": 0.17325546738432498,
+      "ci95": [
+       -0.13320133262440859,
+       0.48767390898674406
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": 0.07913099634628884,
+      "ci95": [
+       -0.32036235397080165,
+       0.46463893082391
+      ],
+      "undefined_draws": 5
+     },
+     "0.9": {
+      "partial": -0.08251339759285578,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 641
+     },
+     "0.85": {
+      "partial": -0.590924692343621,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 3292
+     },
+     "0.8": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 6578
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 8674
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9575
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9875
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9968
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9993
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     }
+    }
+   }
+  },
+  "standing_questions": {
+   "n": 91,
+   "n_by_category": {
+    "CAR": 44,
+    "QSR": 47
+   },
+   "share_at_zero": {
+    "CAR": 0.5227272727272727,
+    "QSR": 0.5319148936170213
+   },
+   "size": {
+    "rho": 0.43598764782135196,
+    "ci95": [
+     0.25945949966605614,
+     0.5872146757312545
+    ],
+    "result": "met",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.26400726257332674,
+      "interval": [
+       0.0934989332874447,
+       0.5986477003370876
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.3168087150879921,
+      "interval": [
+       0.11219871994493365,
+       0.718377240404505
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.19008522905279523,
+      "interval": [
+       0.06731923196696019,
+       0.431026344242703
+      ]
+     }
+    },
+    "share_result": "unresolved"
+   },
+   "search_and_inclusion": 0.45354308633660545,
+   "search_and_size": 0.9153737435846376,
+   "beyond_size": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": 0.15028318406580973,
+     "ci95": [
+      -0.06492821880555591,
+      0.3641494332302262
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": null,
+    "p_one_sided_uncorrected": 0.0816918308169183,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": 0.15028318406580973,
+      "ci95": [
+       -0.06492821880555591,
+       0.3641494332302262
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": 0.10886998668647713,
+      "ci95": [
+       -0.14764394700418756,
+       0.36288847837464416
+      ],
+      "undefined_draws": 1
+     },
+     "0.9": {
+      "partial": 0.04332987103869133,
+      "ci95": [
+       -0.34461388229998124,
+       0.3945051599473183
+      ],
+      "undefined_draws": 94
+     },
+     "0.85": {
+      "partial": -0.15202921786089582,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 2442
+     },
+     "0.8": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 7181
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9474
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9933
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9994
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     }
+    }
+   }
+  },
+  "other_three_questions": {
+   "n": 91,
+   "n_by_category": {
+    "CAR": 44,
+    "QSR": 47
+   },
+   "share_at_zero": {
+    "CAR": 0.29545454545454547,
+    "QSR": 0.425531914893617
+   },
+   "size": {
+    "rho": 0.3403255471091056,
+    "ci95": [
+     0.19203755555488092,
+     0.4878157896804497
+    ],
+    "result": "between",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.16086316390987787,
+      "interval": [
+       0.05122003158818608,
+       0.4131323692040985
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.19303579669185345,
+      "interval": [
+       0.0614640379058233,
+       0.49575884304491824
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.11582147801511207,
+      "interval": [
+       0.036878422743493976,
+       0.2974553058269509
+      ]
+     }
+    },
+    "share_result": "size explains less than half"
+   },
+   "search_and_inclusion": 0.3993612865913436,
+   "search_and_size": 0.9153737435846376,
+   "beyond_size": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": 0.23201940585164976,
+     "ci95": [
+      0.014230743297290885,
+      0.4282758476902919
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": 1.0,
+    "p_one_sided_uncorrected": 0.013098690130986902,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": 0.23201940585164976,
+      "ci95": [
+       0.014230743297290885,
+       0.4282758476902919
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": 0.22194804627842016,
+      "ci95": [
+       -0.03216241093324401,
+       0.45745585766944663
+      ],
+      "undefined_draws": 0
+     },
+     "0.9": {
+      "partial": 0.21707750800493536,
+      "ci95": [
+       -0.11606480817218483,
+       0.5942068599642321
+      ],
+      "undefined_draws": 106
+     },
+     "0.85": {
+      "partial": 0.29646407577504663,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 2402
+     },
+     "0.8": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 7152
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9481
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9953
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9996
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     }
+    }
+   }
+  },
+  "search_over_52_weeks": {
+   "n": 91,
+   "n_by_category": {
+    "CAR": 44,
+    "QSR": 47
+   },
+   "share_at_zero": {
+    "CAR": 0.18181818181818182,
+    "QSR": 0.3191489361702128
+   },
+   "size": {
+    "rho": 0.48541302387091695,
+    "ci95": [
+     0.3139398092762503,
+     0.6286875909258464
+    ],
+    "result": "met",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.3272580607548714,
+      "interval": [
+       0.1368863942339006,
+       0.686194595458584
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.3927096729058457,
+      "interval": [
+       0.1642636730806807,
+       0.8234335145503007
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.2356258037435074,
+      "interval": [
+       0.09855820384840842,
+       0.49406010873018036
+      ]
+     }
+    },
+    "share_result": "unresolved"
+   },
+   "search_and_inclusion": 0.515079115150547,
+   "search_and_size": 0.9143111224036079,
+   "beyond_size": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": 0.20124630124529386,
+     "ci95": [
+      -0.04285878873119594,
+      0.42712132825740934
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": null,
+    "p_one_sided_uncorrected": 0.027897210278972105,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": 0.20124630124529386,
+      "ci95": [
+       -0.04285878873119594,
+       0.42712132825740934
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": 0.15943821051087143,
+      "ci95": [
+       -0.12976806928886742,
+       0.4267951068066121
+      ],
+      "undefined_draws": 0
+     },
+     "0.9": {
+      "partial": 0.0957657676924631,
+      "ci95": [
+       -0.31819406343044104,
+       0.46957634403155935
+      ],
+      "undefined_draws": 64
+     },
+     "0.85": {
+      "partial": -0.06462766409254644,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 2182
+     },
+     "0.8": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 7006
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9436
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9933
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9993
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     }
+    }
+   }
+  },
+  "without_estimated_sales": {
+   "n": 66,
+   "n_by_category": {
+    "CAR": 29,
+    "QSR": 37
+   },
+   "share_at_zero": {
+    "CAR": 0.20689655172413793,
+    "QSR": 0.2972972972972973
+   },
+   "size": {
+    "rho": 0.6223241976300591,
+    "ci95": [
+     0.4412483679056391,
+     0.7506821331200139
+    ],
+    "result": "met",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.5378991763276345,
+      "interval": [
+       0.2704168363602642,
+       0.9783396961555804
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.6454790115931615,
+      "interval": [
+       0.3245002036323171,
+       1.0
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.38728740695589686,
+      "interval": [
+       0.19470012217939023,
+       0.7044045812320178
+      ]
+     }
+    },
+    "share_result": "unresolved"
+   },
+   "search_and_inclusion": 0.6433558107094155,
+   "search_and_size": 0.9127285830203331,
+   "beyond_size": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": 0.23558641750194173,
+     "ci95": [
+      -0.024780132371483826,
+      0.4789642527966701
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": null,
+    "p_one_sided_uncorrected": 0.032896710328967106,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": 0.23558641750194173,
+      "ci95": [
+       -0.024780132371483826,
+       0.4789642527966701
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": 0.16831850247679078,
+      "ci95": [
+       -0.16036509639161367,
+       0.46763907524355564
+      ],
+      "undefined_draws": 0
+     },
+     "0.9": {
+      "partial": 0.05942081311947631,
+      "ci95": [
+       -0.48690901543357373,
+       0.4844826716229371
+      ],
+      "undefined_draws": 270
+     },
+     "0.85": {
+      "partial": -0.23910530130715354,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 2553
+     },
+     "0.8": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 6286
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 8754
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9665
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9945
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9986
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9998
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     }
+    }
+   }
+  },
+  "without_low_search_index": {
+   "n": 91,
+   "n_by_category": {
+    "CAR": 44,
+    "QSR": 47
+   },
+   "share_at_zero": {
+    "CAR": 0.18181818181818182,
+    "QSR": 0.3191489361702128
+   },
+   "size": {
+    "rho": 0.48541302387091695,
+    "ci95": [
+     0.31314528497247146,
+     0.6293221947203113
+    ],
+    "result": "met",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.3272580607548714,
+      "interval": [
+       0.1361944020840144,
+       0.6875805985548427
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.3927096729058457,
+      "interval": [
+       0.16343328250081726,
+       0.8250967182658111
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.2356258037435074,
+      "interval": [
+       0.09805996950049035,
+       0.49505803095948664
+      ]
+     }
+    },
+    "share_result": "unresolved"
+   },
+   "search_and_inclusion": 0.5131127346805776,
+   "search_and_size": 0.9153737435846376,
+   "beyond_size": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": 0.19539782103240796,
+     "ci95": [
+      -0.04189356547675135,
+      0.41347037197594644
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": null,
+    "p_one_sided_uncorrected": 0.032596740325967405,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": 0.19539782103240796,
+      "ci95": [
+       -0.04189356547675135,
+       0.41347037197594644
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": 0.15239070712273686,
+      "ci95": [
+       -0.1271927278086404,
+       0.41380720326331033
+      ],
+      "undefined_draws": 0
+     },
+     "0.9": {
+      "partial": 0.08600050933428405,
+      "ci95": [
+       -0.31126139636285416,
+       0.4659834820048747
+      ],
+      "undefined_draws": 97
+     },
+     "0.85": {
+      "partial": -0.09500775139465666,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 2345
+     },
+     "0.8": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 7176
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9502
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9932
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9998
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     }
+    }
+   }
+  },
+  "without_agency_ties": {
+   "n": 81,
+   "n_by_category": {
+    "CAR": 41,
+    "QSR": 40
+   },
+   "share_at_zero": {
+    "CAR": 0.1951219512195122,
+    "QSR": 0.35
+   },
+   "size": {
+    "rho": 0.4595251835787334,
+    "ci95": [
+     0.25843206640771477,
+     0.6264018423992432
+    ],
+    "result": "met",
+    "share_of_rank_variance": {
+     "0.72": {
+      "estimate_if_sales_are_size": 0.2932824921431509,
+      "interval": [
+       0.09275990687189097,
+       0.6812140072242472
+      ]
+     },
+     "0.6": {
+      "estimate_if_sales_are_size": 0.3519389905717811,
+      "interval": [
+       0.11131188824626916,
+       0.8174568086690966
+      ]
+     },
+     "1.0": {
+      "estimate_if_sales_are_size": 0.21116339434306863,
+      "interval": [
+       0.0667871329477615,
+       0.4904740852014579
+      ]
+     }
+    },
+    "share_result": "unresolved"
+   },
+   "search_and_inclusion": 0.5036222402907338,
+   "search_and_size": 0.9076989094209391,
+   "beyond_size": {
+    "partial": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "result": "inconclusive",
+    "grade": null,
+    "uncorrected": {
+     "partial": 0.23212565841991636,
+     "ci95": [
+      -0.010951819680592436,
+      0.45215282446996796
+     ],
+     "undefined_draws": 0
+    },
+    "above_zero_down_to_reliability": null,
+    "p_one_sided_uncorrected": 0.0184981501849815,
+    "by_reliability_of_size": {
+     "1.0": {
+      "partial": 0.23212565841991636,
+      "ci95": [
+       -0.010951819680592436,
+       0.45215282446996796
+      ],
+      "undefined_draws": 0
+     },
+     "0.95": {
+      "partial": 0.200944175399442,
+      "ci95": [
+       -0.09114546073454102,
+       0.45630699147068904
+      ],
+      "undefined_draws": 0
+     },
+     "0.9": {
+      "partial": 0.15790699031102373,
+      "ci95": [
+       -0.2634822898284651,
+       0.5048553863407553
+      ],
+      "undefined_draws": 86
+     },
+     "0.85": {
+      "partial": 0.08497125776689503,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 1798
+     },
+     "0.8": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 5808
+     },
+     "0.75": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 8712
+     },
+     "0.7": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9724
+     },
+     "0.65": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9948
+     },
+     "0.6": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 9996
+     },
+     "0.55": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     },
+     "0.5": {
+      "partial": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "undefined_draws": 10000
+     }
+    }
+   }
+  }
+ },
+ "unit_table": [
+  {
+   "category": "CAR",
+   "unit_id": "CAR01",
+   "size": -1.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.6574074074074074,
+   "inc_standing": 1.0,
+   "inc_other": 0.3148148148148148,
+   "search_52w": 0.9659090909090909,
+   "search_4w": 0.9204545454545454,
+   "index_4w": 49.166666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR02",
+   "size": -2.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.3611111111111111,
+   "inc_standing": 0.037037037037037035,
+   "inc_other": 0.6851851851851852,
+   "search_52w": 0.9886363636363636,
+   "search_4w": 0.9886363636363636,
+   "index_4w": 77.75
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR03",
+   "size": -3.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": true,
+   "inc_all": 0.19444444444444445,
+   "inc_standing": 0.05555555555555555,
+   "inc_other": 0.3333333333333333,
+   "search_52w": 0.9204545454545454,
+   "search_4w": 0.9431818181818182,
+   "index_4w": 60.5
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR04",
+   "size": -4.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.5370370370370371,
+   "inc_standing": 1.0,
+   "inc_other": 0.07407407407407407,
+   "search_52w": 0.9431818181818182,
+   "search_4w": 0.9659090909090909,
+   "index_4w": 61.083333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR05",
+   "size": -5.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.4444444444444444,
+   "inc_standing": 0.8888888888888888,
+   "inc_other": 0.0,
+   "search_52w": 0.7159090909090909,
+   "search_4w": 0.7348484848484849,
+   "index_4w": 71.33333333333333
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR06",
+   "size": -6.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.009259259259259259,
+   "inc_standing": 0.0,
+   "inc_other": 0.018518518518518517,
+   "search_52w": 0.8522727272727272,
+   "search_4w": 0.8522727272727272,
+   "index_4w": 45.416666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR07",
+   "size": -7.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.39814814814814814,
+   "inc_standing": 0.7962962962962963,
+   "inc_other": 0.0,
+   "search_52w": 0.7840909090909091,
+   "search_4w": 0.7840909090909091,
+   "index_4w": 72.91666666666667
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR08",
+   "size": -8.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.8068181818181818,
+   "search_4w": 0.8068181818181818,
+   "index_4w": 75.66666666666667
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR09",
+   "size": -9.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.5185185185185185,
+   "inc_standing": 1.0,
+   "inc_other": 0.037037037037037035,
+   "search_52w": 0.6931818181818182,
+   "search_4w": 0.6931818181818182,
+   "index_4w": 64.66666666666667
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR10",
+   "size": -10.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.24074074074074073,
+   "inc_standing": 0.0,
+   "inc_other": 0.48148148148148145,
+   "search_52w": 0.875,
+   "search_4w": 0.8977272727272728,
+   "index_4w": 46.166666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR11",
+   "size": -11.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.25925925925925924,
+   "inc_standing": 0.25925925925925924,
+   "inc_other": 0.25925925925925924,
+   "search_52w": 0.8295454545454546,
+   "search_4w": 0.8295454545454546,
+   "index_4w": 42.916666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR12",
+   "size": -12.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.6477272727272727,
+   "search_4w": 0.6704545454545454,
+   "index_4w": 60.583333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR13",
+   "size": -13.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.46296296296296297,
+   "inc_standing": 0.9259259259259259,
+   "inc_other": 0.0,
+   "search_52w": 0.6022727272727273,
+   "search_4w": 0.6022727272727273,
+   "index_4w": 67.58333333333333
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR14",
+   "size": -14.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": true,
+   "inc_all": 0.7592592592592593,
+   "inc_standing": 0.9074074074074074,
+   "inc_other": 0.6111111111111112,
+   "search_52w": 0.8977272727272728,
+   "search_4w": 0.875,
+   "index_4w": 46.0
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR15",
+   "size": -15.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.6574074074074074,
+   "inc_standing": 1.0,
+   "inc_other": 0.3148148148148148,
+   "search_52w": 0.625,
+   "search_4w": 0.625,
+   "index_4w": 70.75
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR16",
+   "size": -16.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.6481481481481481,
+   "inc_standing": 0.4074074074074074,
+   "inc_other": 0.8888888888888888,
+   "search_52w": 0.7386363636363636,
+   "search_4w": 0.7310606060606061,
+   "index_4w": 60.666666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR17",
+   "size": -17.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.19444444444444445,
+   "inc_standing": 0.0,
+   "inc_other": 0.3888888888888889,
+   "search_52w": 0.5795454545454546,
+   "search_4w": 0.5795454545454546,
+   "index_4w": 61.166666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR18",
+   "size": -18.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.027777777777777776,
+   "inc_standing": 0.05555555555555555,
+   "inc_other": 0.0,
+   "search_52w": 0.4886363636363636,
+   "search_4w": 0.4886363636363636,
+   "index_4w": 53.166666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR19",
+   "size": -19.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.3611111111111111,
+   "inc_standing": 0.0,
+   "inc_other": 0.7222222222222222,
+   "search_52w": 0.5340909090909091,
+   "search_4w": 0.5340909090909091,
+   "index_4w": 73.33333333333333
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR20",
+   "size": -20.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.23148148148148148,
+   "inc_standing": 0.16666666666666666,
+   "inc_other": 0.2962962962962963,
+   "search_52w": 0.6704545454545454,
+   "search_4w": 0.6477272727272727,
+   "index_4w": 56.916666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR21",
+   "size": -21.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.1574074074074074,
+   "inc_standing": 0.3148148148148148,
+   "inc_other": 0.0,
+   "search_52w": 0.5113636363636364,
+   "search_4w": 0.5113636363636364,
+   "index_4w": 66.0
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR22",
+   "size": -22.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.4431818181818182,
+   "search_4w": 0.4431818181818182,
+   "index_4w": 50.833333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR23",
+   "size": -23.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.12962962962962962,
+   "inc_standing": 0.05555555555555555,
+   "inc_other": 0.2037037037037037,
+   "search_52w": 0.4659090909090909,
+   "search_4w": 0.4659090909090909,
+   "index_4w": 51.25
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR24",
+   "size": -24.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.09259259259259259,
+   "inc_standing": 0.0,
+   "inc_other": 0.18518518518518517,
+   "search_52w": null,
+   "search_4w": null,
+   "index_4w": null
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR25",
+   "size": -25.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.3055555555555556,
+   "inc_standing": 0.0,
+   "inc_other": 0.6111111111111112,
+   "search_52w": 0.2840909090909091,
+   "search_4w": 0.2840909090909091,
+   "index_4w": 40.083333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR26",
+   "size": -26.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.7613636363636364,
+   "search_4w": 0.75,
+   "index_4w": 61.583333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR27",
+   "size": -27.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.3977272727272727,
+   "search_4w": 0.3977272727272727,
+   "index_4w": 36.583333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR28",
+   "size": -28.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.24074074074074073,
+   "inc_standing": 0.37037037037037035,
+   "inc_other": 0.1111111111111111,
+   "search_52w": 0.3068181818181818,
+   "search_4w": 0.3068181818181818,
+   "index_4w": 54.583333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR29",
+   "size": -29.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.9537037037037037,
+   "inc_standing": 0.9259259259259259,
+   "inc_other": 0.9814814814814815,
+   "search_52w": 0.5568181818181818,
+   "search_4w": 0.5568181818181818,
+   "index_4w": 56.666666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR30",
+   "size": -30.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.42045454545454547,
+   "search_4w": 0.42045454545454547,
+   "index_4w": 40.333333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR31",
+   "size": -31.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.09259259259259259,
+   "inc_standing": 0.0,
+   "inc_other": 0.18518518518518517,
+   "search_52w": 0.3522727272727273,
+   "search_4w": 0.3522727272727273,
+   "index_4w": 65.66666666666667
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR32",
+   "size": -32.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": true,
+   "inc_all": 0.1111111111111111,
+   "inc_standing": 0.018518518518518517,
+   "inc_other": 0.2037037037037037,
+   "search_52w": null,
+   "search_4w": null,
+   "index_4w": null
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR33",
+   "size": -33.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.10185185185185185,
+   "inc_standing": 0.0,
+   "inc_other": 0.2037037037037037,
+   "search_52w": 0.07954545454545454,
+   "search_4w": 0.125,
+   "index_4w": 51.166666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR34",
+   "size": -34.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.1574074074074074,
+   "inc_standing": 0.0,
+   "inc_other": 0.3148148148148148,
+   "search_52w": 0.26136363636363635,
+   "search_4w": 0.26136363636363635,
+   "index_4w": 58.583333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR35",
+   "size": -35.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.03409090909090909,
+   "search_4w": 0.03409090909090909,
+   "index_4w": 28.333333333333332
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR36",
+   "size": -36.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.16666666666666666,
+   "inc_standing": 0.0,
+   "inc_other": 0.3333333333333333,
+   "search_52w": 0.17045454545454544,
+   "search_4w": 0.14772727272727273,
+   "index_4w": 52.833333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR37",
+   "size": -37.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.18518518518518517,
+   "inc_standing": 0.0,
+   "inc_other": 0.37037037037037035,
+   "search_52w": 0.10227272727272728,
+   "search_4w": 0.0984848484848485,
+   "index_4w": 62.916666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR38",
+   "size": -38.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.5185185185185185,
+   "inc_standing": 0.037037037037037035,
+   "inc_other": 1.0,
+   "search_52w": 0.375,
+   "search_4w": 0.3446969696969697,
+   "index_4w": 30.666666666666668
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR39",
+   "size": -39.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": true,
+   "inc_all": 0.3425925925925926,
+   "inc_standing": 0.018518518518518517,
+   "inc_other": 0.6666666666666666,
+   "search_52w": 0.1931818181818182,
+   "search_4w": 0.2159090909090909,
+   "index_4w": 38.916666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR40",
+   "size": -40.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.4166666666666667,
+   "inc_standing": 0.037037037037037035,
+   "inc_other": 0.7962962962962963,
+   "search_52w": 0.32954545454545453,
+   "search_4w": 0.35984848484848486,
+   "index_4w": 65.5
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR41",
+   "size": -41.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.011363636363636362,
+   "search_4w": 0.011363636363636362,
+   "index_4w": 9.583333333333334
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR42",
+   "size": -42.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.5,
+   "inc_standing": 0.0,
+   "inc_other": 1.0,
+   "search_52w": 0.2159090909090909,
+   "search_4w": 0.23863636363636365,
+   "index_4w": 43.666666666666664
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR43",
+   "size": -43.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.48148148148148145,
+   "inc_standing": 0.0,
+   "inc_other": 0.9629629629629629,
+   "search_52w": 0.14772727272727273,
+   "search_4w": 0.08333333333333333,
+   "index_4w": 49.833333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR44",
+   "size": -44.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.018518518518518517,
+   "inc_standing": 0.0,
+   "inc_other": 0.037037037037037035,
+   "search_52w": 0.056818181818181816,
+   "search_4w": 0.056818181818181816,
+   "index_4w": 41.583333333333336
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR45",
+   "size": -45.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.009259259259259259,
+   "inc_standing": 0.0,
+   "inc_other": 0.018518518518518517,
+   "search_52w": 0.23863636363636365,
+   "search_4w": 0.17045454545454544,
+   "index_4w": 36.75
+  },
+  {
+   "category": "CAR",
+   "unit_id": "CAR46",
+   "size": -46.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.12037037037037036,
+   "inc_standing": 0.0,
+   "inc_other": 0.24074074074074073,
+   "search_52w": 0.125,
+   "search_4w": 0.1931818181818182,
+   "index_4w": 58.5
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN01",
+   "size": -1.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.5740740740740741,
+   "inc_standing": 0.25925925925925924,
+   "inc_other": 0.8888888888888888,
+   "search_52w": 0.9893617021276596,
+   "search_4w": 0.9893617021276596,
+   "index_4w": 77.83333333333333
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN02",
+   "size": -2.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": true,
+   "inc_all": 0.25925925925925924,
+   "inc_standing": 0.0,
+   "inc_other": 0.5185185185185185,
+   "search_52w": 0.9680851063829787,
+   "search_4w": 0.9680851063829787,
+   "index_4w": 69.16666666666667
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN03",
+   "size": -3.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.9074074074074074,
+   "inc_standing": 0.8518518518518519,
+   "inc_other": 0.9629629629629629,
+   "search_52w": 0.9468085106382979,
+   "search_4w": 0.9468085106382979,
+   "index_4w": 36.583333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN04",
+   "size": -4.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.7592592592592593,
+   "inc_standing": 0.6296296296296297,
+   "inc_other": 0.8888888888888888,
+   "search_52w": 0.9255319148936169,
+   "search_4w": 0.9255319148936169,
+   "index_4w": 28.333333333333332
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN05",
+   "size": -5.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.46296296296296297,
+   "inc_standing": 0.25925925925925924,
+   "inc_other": 0.6666666666666666,
+   "search_52w": 0.8191489361702128,
+   "search_4w": 0.8617021276595743,
+   "index_4w": 74.58333333333333
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN06",
+   "size": -6.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.2037037037037037,
+   "inc_standing": 0.0,
+   "inc_other": 0.4074074074074074,
+   "search_52w": 0.8829787234042553,
+   "search_4w": 0.8404255319148937,
+   "index_4w": 52.5
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN07",
+   "size": -7.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.37037037037037035,
+   "inc_standing": 0.4074074074074074,
+   "inc_other": 0.3333333333333333,
+   "search_52w": 0.9042553191489362,
+   "search_4w": 0.9042553191489362,
+   "index_4w": 59.833333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN08",
+   "size": -8.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": true,
+   "inc_all": 0.2962962962962963,
+   "inc_standing": 0.1111111111111111,
+   "inc_other": 0.48148148148148145,
+   "search_52w": 0.8404255319148937,
+   "search_4w": 0.8829787234042553,
+   "index_4w": 56.916666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN09",
+   "size": -9.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.14814814814814814,
+   "inc_standing": 0.1111111111111111,
+   "inc_other": 0.18518518518518517,
+   "search_52w": 0.8617021276595743,
+   "search_4w": 0.8191489361702128,
+   "index_4w": 38.333333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN10",
+   "size": -10.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": true,
+   "inc_all": 0.12962962962962962,
+   "inc_standing": 0.0,
+   "inc_other": 0.25925925925925924,
+   "search_52w": 0.6702127659574467,
+   "search_4w": 0.6276595744680851,
+   "index_4w": 61.583333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN11",
+   "size": -11.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.07407407407407407,
+   "inc_standing": 0.07407407407407407,
+   "inc_other": 0.07407407407407407,
+   "search_52w": 0.6063829787234043,
+   "search_4w": 0.6702127659574467,
+   "index_4w": 58.75
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN12",
+   "size": -12.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.07407407407407407,
+   "inc_standing": 0.037037037037037035,
+   "inc_other": 0.1111111111111111,
+   "search_52w": 0.7340425531914893,
+   "search_4w": 0.7553191489361702,
+   "index_4w": 83.5
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN13",
+   "size": -13.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": true,
+   "inc_all": 0.5740740740740741,
+   "inc_standing": 0.6666666666666666,
+   "inc_other": 0.48148148148148145,
+   "search_52w": 0.5638297872340425,
+   "search_4w": 0.6631205673758865,
+   "index_4w": 58.416666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN14",
+   "size": -14.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": true,
+   "inc_all": 0.05555555555555555,
+   "inc_standing": 0.0,
+   "inc_other": 0.1111111111111111,
+   "search_52w": 0.7978723404255318,
+   "search_4w": 0.7978723404255318,
+   "index_4w": 47.166666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN15",
+   "size": -15.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.07407407407407407,
+   "inc_standing": 0.0,
+   "inc_other": 0.14814814814814814,
+   "search_52w": 0.648936170212766,
+   "search_4w": 0.549645390070922,
+   "index_4w": 57.916666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN16",
+   "size": -16.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.6481481481481481,
+   "inc_standing": 0.7037037037037037,
+   "inc_other": 0.5925925925925926,
+   "search_52w": 0.7127659574468085,
+   "search_4w": 0.7127659574468085,
+   "index_4w": 68.75
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN17",
+   "size": -17.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.07407407407407407,
+   "inc_standing": 0.0,
+   "inc_other": 0.14814814814814814,
+   "search_52w": 0.7553191489361702,
+   "search_4w": 0.5567375886524822,
+   "index_4w": 30.0
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN18",
+   "size": -18.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": true,
+   "inc_all": 0.18518518518518517,
+   "inc_standing": 0.037037037037037035,
+   "inc_other": 0.3333333333333333,
+   "search_52w": 0.6914893617021277,
+   "search_4w": 0.7340425531914893,
+   "index_4w": 75.0
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN19",
+   "size": -19.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.037037037037037035,
+   "inc_standing": 0.0,
+   "inc_other": 0.07407407407407407,
+   "search_52w": null,
+   "search_4w": null,
+   "index_4w": null
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN20",
+   "size": -20.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.018518518518518517,
+   "inc_standing": 0.0,
+   "inc_other": 0.037037037037037035,
+   "search_52w": 0.3510638297872341,
+   "search_4w": 0.3617021276595745,
+   "index_4w": 35.833333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN21",
+   "size": -21.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.4326241134751773,
+   "search_4w": 0.4326241134751773,
+   "index_4w": 26.083333333333332
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN22",
+   "size": -22.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.48148148148148145,
+   "inc_standing": 0.3333333333333333,
+   "inc_other": 0.6296296296296297,
+   "search_52w": 0.41843971631205673,
+   "search_4w": 0.41843971631205673,
+   "index_4w": 25.583333333333332
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN23",
+   "size": -23.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.5851063829787234,
+   "search_4w": 0.6773049645390071,
+   "index_4w": 58.666666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN24",
+   "size": -24.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.2222222222222222,
+   "inc_standing": 0.37037037037037035,
+   "inc_other": 0.07407407407407407,
+   "search_52w": 0.6276595744680851,
+   "search_4w": 0.5921985815602837,
+   "index_4w": 53.083333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN25",
+   "size": -25.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.7777777777777778,
+   "inc_standing": 1.0,
+   "inc_other": 0.5555555555555556,
+   "search_52w": 0.5,
+   "search_4w": 0.5212765957446809,
+   "index_4w": 33.583333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN26",
+   "size": -26.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": true,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.776595744680851,
+   "search_4w": 0.776595744680851,
+   "index_4w": 45.166666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN27",
+   "size": -27.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.018518518518518517,
+   "inc_standing": 0.0,
+   "inc_other": 0.037037037037037035,
+   "search_52w": 0.32978723404255317,
+   "search_4w": 0.32978723404255317,
+   "index_4w": 32.416666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN28",
+   "size": -28.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.018518518518518517,
+   "inc_standing": 0.037037037037037035,
+   "inc_other": 0.0,
+   "search_52w": 0.4468085106382979,
+   "search_4w": 0.4609929078014185,
+   "index_4w": 37.166666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN29",
+   "size": -29.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.2777777777777778,
+   "inc_standing": 0.5555555555555556,
+   "inc_other": 0.0,
+   "search_52w": 0.3723404255319149,
+   "search_4w": 0.3617021276595745,
+   "index_4w": 35.916666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN30",
+   "size": -30.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.9814814814814815,
+   "inc_standing": 1.0,
+   "inc_other": 0.9629629629629629,
+   "search_52w": 0.5283687943262412,
+   "search_4w": 0.5,
+   "index_4w": 30.833333333333332
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN31",
+   "size": -31.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.12962962962962962,
+   "inc_standing": 0.25925925925925924,
+   "inc_other": 0.0,
+   "search_52w": 0.22340425531914895,
+   "search_4w": 0.26595744680851063,
+   "index_4w": 69.66666666666667
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN32",
+   "size": -32.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.18085106382978725,
+   "search_4w": 0.18085106382978725,
+   "index_4w": 53.333333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN33",
+   "size": -33.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.05555555555555555,
+   "inc_standing": 0.0,
+   "inc_other": 0.1111111111111111,
+   "search_52w": 0.4787234042553192,
+   "search_4w": 0.599290780141844,
+   "index_4w": 58.0
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN34",
+   "size": -34.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.11702127659574468,
+   "search_4w": 0.11702127659574468,
+   "index_4w": 59.083333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN35",
+   "size": -35.0,
+   "estimate": true,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.037037037037037035,
+   "inc_standing": 0.0,
+   "inc_other": 0.07407407407407407,
+   "search_52w": 0.5354609929078014,
+   "search_4w": 0.4645390070921986,
+   "index_4w": 25.75
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN36",
+   "size": -36.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.30851063829787234,
+   "search_4w": 0.2872340425531915,
+   "index_4w": 45.75
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN37",
+   "size": -37.0,
+   "estimate": true,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.5185185185185185,
+   "inc_standing": 0.9629629629629629,
+   "inc_other": 0.07407407407407407,
+   "search_52w": 0.2872340425531915,
+   "search_4w": 0.30851063829787234,
+   "index_4w": 56.083333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN38",
+   "size": -38.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.20212765957446807,
+   "search_4w": 0.20212765957446807,
+   "index_4w": 56.583333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN39",
+   "size": -39.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.24468085106382978,
+   "search_4w": 0.24468085106382978,
+   "index_4w": 41.333333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN40",
+   "size": -40.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.08865248226950355,
+   "search_4w": 0.08156028368794326,
+   "index_4w": 54.666666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN41",
+   "size": -41.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.26595744680851063,
+   "search_4w": 0.22340425531914895,
+   "index_4w": 38.416666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN42",
+   "size": -42.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.1595744680851064,
+   "search_4w": 0.1595744680851064,
+   "index_4w": 47.75
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN43",
+   "size": -43.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.13829787234042554,
+   "search_4w": 0.13829787234042554,
+   "index_4w": 64.58333333333333
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN44",
+   "size": -44.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.037037037037037035,
+   "inc_standing": 0.07407407407407407,
+   "inc_other": 0.0,
+   "search_52w": 0.031914893617021274,
+   "search_4w": 0.05319148936170213,
+   "index_4w": 63.666666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN45",
+   "size": -45.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.018518518518518517,
+   "inc_standing": 0.037037037037037035,
+   "inc_other": 0.0,
+   "search_52w": 0.4042553191489362,
+   "search_4w": 0.4042553191489362,
+   "index_4w": 38.5
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN46",
+   "size": -46.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.05319148936170213,
+   "search_4w": 0.031914893617021274,
+   "index_4w": 61.166666666666664
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN47",
+   "size": -47.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": null,
+   "search_4w": null,
+   "index_4w": null
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN48",
+   "size": -48.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": null,
+   "search_4w": null,
+   "index_4w": null
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN49",
+   "size": -49.0,
+   "estimate": false,
+   "scored_before": false,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.010638297872340425,
+   "search_4w": 0.010638297872340425,
+   "index_4w": 43.583333333333336
+  },
+  {
+   "category": "QSR",
+   "unit_id": "CHN50",
+   "size": -50.0,
+   "estimate": false,
+   "scored_before": true,
+   "agency_tie": false,
+   "inc_all": 0.0,
+   "inc_standing": 0.0,
+   "inc_other": 0.0,
+   "search_52w": 0.08156028368794326,
+   "search_4w": 0.08865248226950355,
+   "index_4w": 55.333333333333336
+  }
+ ]
+}
