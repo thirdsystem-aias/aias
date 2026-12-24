@@ -1,0 +1,346 @@
+category,brand,name,whole_line
+supermarkets,Whole Foods,Whole Foods,0
+supermarkets,Whole Foods,Whole Foods Market,0
+supermarkets,Kroger,Kroger,0
+supermarkets,Publix,Publix,0
+supermarkets,Safeway,Safeway,0
+supermarkets,Food Lion,Food Lion,0
+supermarkets,Stop & Shop,Stop & Shop,0
+supermarkets,Food 4 Less,Food 4 Less,0
+supermarkets,Food 4 Less,Food4Less,0
+supermarkets,Food 4 Less,Food For Less,0
+stores,Target,Target,0
+stores,Walmart,Walmart,0
+stores,Walmart,Wal-Mart,0
+stores,Kohl's,Kohl's,0
+stores,Macy's,Macy's,0
+stores,Dollar Tree,Dollar Tree,0
+stores,Costco,Costco,0
+stores,Costco,Costco Wholesale,0
+stores,Marshalls,Marshalls,0
+stores,Marshalls,Marshall's,0
+stores,T.J. Maxx,T.J. Maxx,0
+stores,T.J. Maxx,TJ Maxx,0
+stores,T.J. Maxx,TJX,1
+stores,Sam's Club,Sam's Club,0
+stores,Sam's Club,Sams Club,0
+stores,Family Dollar,Family Dollar,0
+stores,Dollar General,Dollar General,0
+stores,Nordstrom,Nordstrom,1
+stores,Nordstrom,Nordstrom department store,0
+stores,Nordstrom,Nordstrom Inc,0
+stores,Burlington,Burlington,0
+stores,Ross Dress For Less,Ross,0
+stores,Ross Dress For Less,Ross Dress for Less,0
+stores,Ross Dress For Less,Ross Stores,0
+home stores,Home Depot,Home Depot,0
+home stores,Home Depot,HomeDepot,0
+home stores,Lowe's,Lowe's,0
+home stores,Lowe's,Lowe's Home Improvement,0
+home stores,HomeGoods,HomeGoods,0
+home stores,HomeGoods,Home Goods,0
+home stores,Wayfair,Wayfair,0
+home stores,Sherwin-Williams,Sherwin-Williams,0
+home stores,Sherwin-Williams,Sherwin Williams,0
+home stores,Tractor Supply,Tractor Supply,0
+banks,Bank of America,Bank of America,0
+banks,Bank of America,BofA,0
+banks,Bank of America,B of A,0
+banks,Bank of America,BoA,1
+banks,Bank of America,BankAmerica,0
+banks,Wells Fargo,Wells Fargo,0
+banks,Capital One,Capital One,0
+banks,Chase,Chase,0
+banks,Chase,JPMorgan Chase,0
+banks,Chase,JP Morgan Chase,0
+banks,Chase,J.P. Morgan Chase,0
+banks,Chase,JPMorgan,1
+banks,Chase,JP Morgan,1
+banks,Chase,J.P. Morgan,1
+banks,Citi,Citi,0
+banks,Citi,Citibank,0
+banks,Citi,Citigroup,0
+banks,U.S. Bank,U.S. Bank,0
+banks,U.S. Bank,US Bank,0
+banks,U.S. Bank,USBank,0
+banks,U.S. Bank,U.S. Bancorp,0
+banks,U.S. Bank,US Bancorp,0
+banks,PNC,PNC,0
+banks,Citizens,Citizens,1
+banks,Citizens,Citizens Bank,0
+banks,Citizens,Citizens Financial Group,0
+banks,Citizens,Citizens Access,0
+banks,Ally,Ally,0
+banks,Fifth Third Bank,Fifth Third,0
+banks,Fifth Third Bank,5th Third,0
+banks,Truist,Truist,0
+banks,KeyBank,KeyBank,0
+banks,KeyBank,Key Bank,0
+banks,KeyBank,KeyCorp,0
+banks,Huntington,Huntington,1
+banks,Huntington,Huntington Bank,0
+banks,Huntington,Huntington National Bank,0
+banks,Huntington,Huntington Bancshares,0
+banks,M&T Bank,M&T,0
+banks,M&T Bank,M&T Bank,0
+banks,M&T Bank,MT Bank,0
+banks,Regions Financial Corporation,Regions,1
+banks,Regions Financial Corporation,Regions Bank,0
+banks,Regions Financial Corporation,Regions Financial,0
+investment firms,Fidelity Investments,Fidelity,1
+investment firms,Fidelity Investments,Fidelity Investments,0
+investment firms,Fidelity Investments,Fidelity Brokerage,0
+investment firms,JP Morgan,JP Morgan,0
+investment firms,JP Morgan,J.P. Morgan,0
+investment firms,JP Morgan,JPMorgan,0
+investment firms,JP Morgan,JPMorgan Chase,0
+investment firms,Vanguard,Vanguard,0
+investment firms,Charles Schwab,Charles Schwab,0
+investment firms,Charles Schwab,Schwab,0
+investment firms,Goldman Sachs,Goldman Sachs,0
+investment firms,Goldman Sachs,Goldman,1
+investment firms,Morgan Stanley,Morgan Stanley,0
+investment firms,Merrill Lynch,Merrill,0
+investment firms,Merrill Lynch,Merrill Lynch,0
+investment firms,Merrill Lynch,Merrill Edge,0
+investment firms,Ameriprise Financial,Ameriprise,0
+investment firms,Franklin Templeton Investments,Franklin Templeton,0
+investment firms,Franklin Templeton Investments,Franklin Resources,0
+investment firms,Franklin Templeton Investments,Franklin,1
+investment firms,Raymond James,Raymond James,0
+investment firms,Blackrock,BlackRock,0
+investment firms,Blackrock,Black Rock,0
+investment firms,Northern Trust,Northern Trust,0
+investment firms,State Street,State Street,0
+restaurants,McDonald's,McDonald's,0
+restaurants,McDonald's,Mc Donald's,0
+restaurants,KFC,KFC,0
+restaurants,KFC,Kentucky Fried Chicken,0
+restaurants,Subway,Subway,0
+restaurants,Domino's Pizza,Domino's,0
+restaurants,Burger King,Burger King,0
+restaurants,Starbucks,Starbucks,0
+restaurants,Wendy's,Wendy's,0
+restaurants,Taco Bell,Taco Bell,0
+restaurants,Dunkin',Dunkin',0
+restaurants,Dunkin',Dunkin' Donuts,0
+restaurants,Dunkin',Dunkin Doughnuts,0
+restaurants,Pizza Hut,Pizza Hut,0
+restaurants,Chick-fil-A,Chick-fil-A,0
+restaurants,Chick-fil-A,Chick-fil-a,0
+restaurants,Chick-fil-A,Chickfila,0
+restaurants,Chipotle,Chipotle,0
+restaurants,Olive Garden,Olive Garden,0
+restaurants,Popeyes,Popeyes,0
+restaurants,Popeyes,Popeye's,0
+restaurants,Panera Bread,Panera,0
+restaurants,Texas Roadhouse,Texas Roadhouse,0
+restaurants,Jack In The Box,Jack in the Box,0
+restaurants,Dutch Bros,Dutch Bros,0
+restaurants,Dutch Bros,Dutch Brothers,0
+soft drinks,Coca-Cola,Coca-Cola,0
+soft drinks,Coca-Cola,Coke,0
+soft drinks,Pepsi,Pepsi,0
+soft drinks,Pepsi,Pepsi-Cola,0
+soft drinks,Mountain Dew,Mountain Dew,0
+soft drinks,Mountain Dew,Mtn Dew,0
+soft drinks,Dr Pepper,Dr Pepper,0
+soft drinks,Dr Pepper,Dr. Pepper,0
+soft drinks,Dr Pepper,Doctor Pepper,0
+soft drinks,7-Up,7 Up,0
+soft drinks,7-Up,7UP,0
+soft drinks,7-Up,7-Up,0
+soft drinks,7-Up,Seven Up,0
+soft drinks,Sprite,Sprite,0
+soft drinks,Gatorade,Gatorade,0
+soft drinks,Fanta,Fanta,0
+soft drinks,Monster,Monster,1
+soft drinks,Monster,Monster Energy,0
+soft drinks,Monster,Monster Zero,0
+soft drinks,Monster,Monster Ultra,0
+beers,Budweiser,Budweiser,0
+beers,Budweiser,Bud,1
+beers,Bud Light,Bud Light,0
+beers,Bud Light,Bud Lite,0
+beers,Miller Lite,Miller Lite,0
+beers,Miller Lite,Miller Light,0
+beers,Coors Light,Coors Light,0
+beers,Coors Light,Coors Lite,0
+beers,Michelob,Michelob,0
+beers,Busch,Busch,0
+beers,Busch,Busch Light,0
+beers,Busch,Busch Beer,0
+clothing,Nike,Nike,0
+clothing,Old Navy,Old Navy,0
+clothing,Levi's,Levi's,0
+clothing,Levi's,Levi,1
+clothing,Levi's,Levi Strauss,0
+clothing,Gap,Gap,1
+clothing,Gap,Gap Inc,0
+clothing,Gap,Gap Factory,0
+clothing,Gap,Gap Outlet,0
+clothing,Skechers,Skechers,0
+clothing,Skechers,Sketchers,0
+clothing,Victoria's Secret,Victoria's Secret,0
+clothing,Victoria's Secret,Victoria Secret,0
+clothing,Under Armour,Under Armour,0
+clothing,Under Armour,Under Armor,0
+clothing,Converse,Converse,0
+clothing,Calvin Klein,Calvin Klein,0
+clothing,Tommy Hilfiger,Tommy Hilfiger,0
+clothing,Tommy Hilfiger,Tommy,1
+clothing,New Balance,New Balance,0
+clothing,Polo Ralph Lauren,Polo Ralph Lauren,0
+clothing,Polo Ralph Lauren,Ralph Lauren,0
+clothing,Polo Ralph Lauren,Lauren Ralph Lauren,0
+clothing,Polo Ralph Lauren,Polo,1
+clothing,The North Face,The North Face,0
+clothing,The North Face,North Face,0
+clothing,American Eagle Outfitters,American Eagle,0
+clothing,Timberland,Timberland,0
+clothing,Michael Kors,Michael Kors,0
+clothing,Michael Kors,MICHAEL Michael Kors,0
+clothing,Coach,Coach,1
+clothing,Coach,Coach New York,0
+clothing,Coach,Coach Outlet,0
+personal care,Colgate,Colgate,0
+personal care,Oral-B,Oral-B,0
+personal care,Oral-B,Oral B,0
+personal care,Oral-B,OralB,0
+personal care,Gillette,Gillette,0
+personal care,Old Spice,Old Spice,0
+personal care,Listerine,Listerine,0
+personal care,Head & Shoulders,Head & Shoulders,0
+personal care,Arm & Hammer,Arm & Hammer,0
+personal care,Neutrogena,Neutrogena,0
+personal care,Olay,Olay,0
+personal care,Olay,Oil of Olay,0
+personal care,Pantene,Pantene,0
+personal care,Aveeno,Aveeno,0
+personal care,Johnson's,Johnson's,1
+personal care,Johnson's,Johnson's Baby,0
+personal care,Johnson's,Johnson & Johnson Baby,0
+personal care,Johnson's,Johnson's Baby Shampoo,0
+make-up,Maybelline,Maybelline,0
+make-up,Estée Lauder,Estée Lauder,0
+make-up,CLINIQUE,Clinique,0
+make-up,M·A·C,MAC,1
+make-up,M·A·C,M.A.C,1
+make-up,M·A·C,M·A·C,1
+make-up,M·A·C,M-A-C,1
+make-up,M·A·C,MAC Cosmetics,0
+make-up,M·A·C,M.A.C Cosmetics,0
+make-up,M·A·C,M·A·C Cosmetics,0
+make-up,M·A·C,Make-up Art Cosmetics,0
+make-up,Benefit,Benefit,1
+make-up,Benefit,Benefit Cosmetics,0
+make-up,Benefit,Benefit San Francisco,0
+airlines,Delta,Delta,0
+airlines,American Airlines,American Airlines,0
+airlines,American Airlines,American,1
+airlines,Southwest Airlines,Southwest,0
+airlines,United Airlines,United,1
+airlines,United Airlines,United Airlines,0
+airlines,Jetblue Airways,JetBlue,0
+airlines,Jetblue Airways,Jet Blue,0
+airlines,Alaska Airlines,Alaska,1
+airlines,Alaska Airlines,Alaska Air,0
+airlines,Alaska Airlines,Alaska Airlines,0
+car and home insurance,GEICO,GEICO,0
+car and home insurance,Progressive,Progressive,0
+car and home insurance,Allstate,Allstate,0
+car and home insurance,Travelers,Travelers,0
+car and home insurance,Travelers,Travellers,0
+car and home insurance,The Hartford,The Hartford,0
+car and home insurance,The Hartford,Hartford,0
+car and home insurance,The Hartford,AARP Auto Insurance from The Hartford,0
+car and home insurance,The Hartford,AARP from The Hartford,0
+car and home insurance,Cincinnati,Cincinnati,1
+car and home insurance,Cincinnati,Cincinnati Insurance,0
+car and home insurance,Cincinnati,Cincinnati Financial,0
+car and home insurance,Chubb,Chubb,0
+life insurance,Aflac,Aflac,0
+life insurance,Prudential (US),Prudential,0
+life insurance,Metlife,MetLife,0
+life insurance,Metlife,Met Life,0
+life insurance,Metlife,Metropolitan Life,0
+life insurance,Transamerica,Transamerica,0
+life insurance,Principal,Principal,1
+life insurance,Principal,Principal Financial,0
+life insurance,Principal,Principal Life,0
+life insurance,Unum,Unum,1
+life insurance,Unum,Unum Group,0
+life insurance,Unum,Unum Life,0
+snacks and sweets,Oreo,Oreo,0
+snacks and sweets,Oreo,Oreos,0
+snacks and sweets,Hershey's,Hershey's,0
+snacks and sweets,Hershey's,Hershey,0
+snacks and sweets,Hershey's,The Hershey Company,0
+snacks and sweets,Lay's,Lay's,0
+snacks and sweets,Cheetos,Cheetos,0
+snacks and sweets,Doritos,Doritos,0
+snacks and sweets,Nature Valley,Nature Valley,0
+snacks and sweets,Reese's,Reese's,0
+snacks and sweets,Reese's,Reeses,0
+snacks and sweets,Pepperidge Farm,Pepperidge Farm,0
+snacks and sweets,Tostitos,Tostitos,0
+snacks and sweets,Ruffles,Ruffles,0
+snacks and sweets,Wrigley's,Wrigley's,0
+snacks and sweets,Wrigley's,Wrigley,0
+snacks and sweets,Mars,Mars,1
+snacks and sweets,Mars,Mars Bar,0
+packaged food,Kellogg's,Kellogg's,0
+packaged food,Kellogg's,Kellogg,0
+packaged food,Kellogg's,WK Kellogg,0
+packaged food,Cheerios,Cheerios,0
+packaged food,Cheerios,Honey Nut Cheerios,0
+packaged food,Quaker,Quaker,1
+packaged food,Quaker,Quaker Oats,0
+packaged food,Quaker,Quaker Instant Oatmeal,0
+packaged food,Quaker,Quaker Chewy,0
+packaged food,Campbell's,Campbell's,0
+packaged food,Campbell's,Campbell,1
+packaged food,Campbell's,Campbell Soup,0
+packaged food,Yoplait,Yoplait,0
+packaged food,Oscar Mayer,Oscar Mayer,0
+packaged food,Oscar Mayer,Oscar Meyer,0
+packaged food,Spam,Spam,0
+packaged food,McCormick,McCormick,0
+packaged food,Tyson,Tyson,0
+packaged food,Lean Cuisine,Lean Cuisine,0
+packaged food,Philadelphia,Philadelphia,0
+packaged food,Philadelphia,Philly Cream Cheese,0
+packaged food,Stouffer's,Stouffer's,0
+packaged food,Stouffer's,Stouffers,0
+packaged food,Lactaid,Lactaid,0
+packaged food,Hormel,Hormel,0
+packaged food,Sanderson Farms,Sanderson Farms,0
+hotels,Holiday Inn,Holiday Inn,1
+hotels,Holiday Inn,Holiday Inn Hotels,0
+hotels,Holiday Inn,Holiday Inn by IHG,0
+hotels,Holiday Inn,Holiday Inn Hotels & Resorts,0
+hotels,Marriott,Marriott,1
+hotels,Marriott,Marriott Hotels,0
+hotels,Marriott,Marriott International,0
+hotels,Marriott,Marriott Bonvoy,0
+hotels,Marriott,Marriott Hotels & Resorts,0
+hotels,Hilton,Hilton,1
+hotels,Hilton,Hilton Hotels,0
+hotels,Hilton,Hilton Hotels & Resorts,0
+hotels,Hilton,Hilton Worldwide,0
+hotels,Hilton,Hilton Honors,0
+hotels,Hampton Inn,Hampton,0
+hotels,Hampton Inn,Hampton Inn,0
+hotels,Hampton Inn,Hampton by Hilton,0
+hotels,Hyatt,Hyatt,1
+hotels,Hyatt,Hyatt Hotels,0
+hotels,Hyatt,Hyatt Regency,0
+hotels,Hyatt,Hyatt Hotels & Resorts,0
+hotels,Double Tree,DoubleTree,0
+hotels,Double Tree,Double Tree,0
+hotels,Courtyard,Courtyard,0
+hotels,Ramada,Ramada,0
+hotels,Wyndham,Wyndham,1
+hotels,Wyndham,Wyndham Hotels,0
+hotels,Wyndham,Wyndham Hotels & Resorts,0
+hotels,Wyndham,Wyndham Rewards,0

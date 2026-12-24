@@ -1,0 +1,925 @@
+{
+ "worlds_a_row": 600,
+ "rows": [
+  {
+   "k": 0,
+   "world": "random: its own taste only",
+   "H_Adds": {
+    "mean": 0.0,
+    "CONFIRMED": 2.0,
+    "UNDETERMINED": 38.8,
+    "FALSIFIED": 59.2
+   },
+   "H_Cheap": {
+    "mean": -0.0,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 66.5,
+    "FALSIFIED": 33.3
+   },
+   "H_Liked": {
+    "mean": -0.0,
+    "CONFIRMED": 2.3,
+    "UNDETERMINED": 35.3,
+    "FALSIFIED": 62.3
+   },
+   "H_Old": {
+    "mean": -0.0,
+    "CONFIRMED": 2.5,
+    "UNDETERMINED": 30.7,
+    "FALSIFIED": 66.8
+   },
+   "H_Searched": {
+    "mean": -0.0,
+    "CONFIRMED": 2.0,
+    "UNDETERMINED": 37.5,
+    "FALSIFIED": 60.5
+   },
+   "H_Known": {
+    "mean": -0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 3.2,
+    "FALSIFIED": 96.8
+   }
+  },
+  {
+   "k": 1,
+   "world": "follows fame, loosely",
+   "H_Adds": {
+    "mean": 0.37,
+    "CONFIRMED": 96.8,
+    "UNDETERMINED": 3.2,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.0,
+    "CONFIRMED": 0.5,
+    "UNDETERMINED": 74.5,
+    "FALSIFIED": 25.0
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 38.5,
+    "FALSIFIED": 61.3
+   },
+   "H_Old": {
+    "mean": -0.0,
+    "CONFIRMED": 0.5,
+    "UNDETERMINED": 32.2,
+    "FALSIFIED": 67.3
+   },
+   "H_Searched": {
+    "mean": 0.03,
+    "CONFIRMED": 0.5,
+    "UNDETERMINED": 45.0,
+    "FALSIFIED": 54.5
+   },
+   "H_Known": {
+    "mean": 0.44,
+    "CONFIRMED": 48.3,
+    "UNDETERMINED": 51.7,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 2,
+   "world": "follows fame",
+   "H_Adds": {
+    "mean": 0.54,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 79.0,
+    "FALSIFIED": 20.7
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 36.0,
+    "FALSIFIED": 64.0
+   },
+   "H_Old": {
+    "mean": 0.01,
+    "CONFIRMED": 0.5,
+    "UNDETERMINED": 37.5,
+    "FALSIFIED": 62.0
+   },
+   "H_Searched": {
+    "mean": 0.04,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 53.0,
+    "FALSIFIED": 46.7
+   },
+   "H_Known": {
+    "mean": 0.62,
+    "CONFIRMED": 99.8,
+    "UNDETERMINED": 0.2,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 3,
+   "world": "follows fame closely",
+   "H_Adds": {
+    "mean": 0.75,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": -0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 92.2,
+    "FALSIFIED": 7.8
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 41.3,
+    "FALSIFIED": 58.7
+   },
+   "H_Old": {
+    "mean": 0.01,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 47.8,
+    "FALSIFIED": 51.8
+   },
+   "H_Searched": {
+    "mean": 0.06,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 65.8,
+    "FALSIFIED": 34.2
+   },
+   "H_Known": {
+    "mean": 0.81,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 4,
+   "world": "fame, and never names the little known",
+   "H_Adds": {
+    "mean": 0.57,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.01,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 79.8,
+    "FALSIFIED": 19.8
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 37.3,
+    "FALSIFIED": 62.7
+   },
+   "H_Old": {
+    "mean": -0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 33.8,
+    "FALSIFIED": 65.8
+   },
+   "H_Searched": {
+    "mean": 0.04,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 52.7,
+    "FALSIFIED": 47.3
+   },
+   "H_Known": {
+    "mean": 0.65,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 5,
+   "world": "fame, and passes over regional names",
+   "H_Adds": {
+    "mean": 0.55,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.01,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 82.5,
+    "FALSIFIED": 17.2
+   },
+   "H_Liked": {
+    "mean": 0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 35.7,
+    "FALSIFIED": 64.3
+   },
+   "H_Old": {
+    "mean": -0.0,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 32.0,
+    "FALSIFIED": 67.8
+   },
+   "H_Searched": {
+    "mean": 0.04,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 53.8,
+    "FALSIFIED": 46.2
+   },
+   "H_Known": {
+    "mean": 0.63,
+    "CONFIRMED": 99.8,
+    "UNDETERMINED": 0.2,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 6,
+   "world": "follows searches only (tied to fame 0.6)",
+   "H_Adds": {
+    "mean": 0.11,
+    "CONFIRMED": 1.3,
+    "UNDETERMINED": 80.8,
+    "FALSIFIED": 17.8
+   },
+   "H_Cheap": {
+    "mean": 0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 72.2,
+    "FALSIFIED": 27.8
+   },
+   "H_Liked": {
+    "mean": 0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 35.7,
+    "FALSIFIED": 64.3
+   },
+   "H_Old": {
+    "mean": -0.0,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 32.8,
+    "FALSIFIED": 67.0
+   },
+   "H_Searched": {
+    "mean": 0.56,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Known": {
+    "mean": 0.43,
+    "CONFIRMED": 39.8,
+    "UNDETERMINED": 60.2,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 7,
+   "world": "follows searches only (tied 0.8)",
+   "H_Adds": {
+    "mean": 0.16,
+    "CONFIRMED": 0.5,
+    "UNDETERMINED": 92.8,
+    "FALSIFIED": 6.7
+   },
+   "H_Cheap": {
+    "mean": 0.01,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 79.5,
+    "FALSIFIED": 20.3
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 36.3,
+    "FALSIFIED": 63.7
+   },
+   "H_Old": {
+    "mean": 0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 31.0,
+    "FALSIFIED": 68.7
+   },
+   "H_Searched": {
+    "mean": 0.45,
+    "CONFIRMED": 79.2,
+    "UNDETERMINED": 20.8,
+    "FALSIFIED": 0.0
+   },
+   "H_Known": {
+    "mean": 0.57,
+    "CONFIRMED": 97.8,
+    "UNDETERMINED": 2.2,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 8,
+   "world": "searches and fame in equal parts (tied 0.6)",
+   "H_Adds": {
+    "mean": 0.47,
+    "CONFIRMED": 97.8,
+    "UNDETERMINED": 2.2,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 81.2,
+    "FALSIFIED": 18.5
+   },
+   "H_Liked": {
+    "mean": 0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 37.5,
+    "FALSIFIED": 62.5
+   },
+   "H_Old": {
+    "mean": 0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 31.0,
+    "FALSIFIED": 69.0
+   },
+   "H_Searched": {
+    "mean": 0.39,
+    "CONFIRMED": 79.0,
+    "UNDETERMINED": 21.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Known": {
+    "mean": 0.64,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 9,
+   "world": "searches and fame in equal parts (tied 0.8)",
+   "H_Adds": {
+    "mean": 0.45,
+    "CONFIRMED": 50.7,
+    "UNDETERMINED": 49.3,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 85.8,
+    "FALSIFIED": 13.8
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 38.7,
+    "FALSIFIED": 61.3
+   },
+   "H_Old": {
+    "mean": 0.01,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 35.8,
+    "FALSIFIED": 63.8
+   },
+   "H_Searched": {
+    "mean": 0.35,
+    "CONFIRMED": 8.7,
+    "UNDETERMINED": 91.3,
+    "FALSIFIED": 0.0
+   },
+   "H_Known": {
+    "mean": 0.73,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 10,
+   "world": "follows fame (tied 0.8 to searches)",
+   "H_Adds": {
+    "mean": 0.45,
+    "CONFIRMED": 88.8,
+    "UNDETERMINED": 11.2,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.01,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 82.7,
+    "FALSIFIED": 17.0
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 37.8,
+    "FALSIFIED": 62.2
+   },
+   "H_Old": {
+    "mean": 0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 31.5,
+    "FALSIFIED": 68.2
+   },
+   "H_Searched": {
+    "mean": 0.07,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 71.3,
+    "FALSIFIED": 28.7
+   },
+   "H_Known": {
+    "mean": 0.63,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 11,
+   "world": "follows sales only",
+   "H_Adds": {
+    "mean": 0.35,
+    "CONFIRMED": 95.3,
+    "UNDETERMINED": 4.7,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.0,
+    "CONFIRMED": 0.5,
+    "UNDETERMINED": 72.3,
+    "FALSIFIED": 27.2
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 37.5,
+    "FALSIFIED": 62.5
+   },
+   "H_Old": {
+    "mean": -0.0,
+    "CONFIRMED": 0.7,
+    "UNDETERMINED": 31.5,
+    "FALSIFIED": 67.8
+   },
+   "H_Searched": {
+    "mean": 0.03,
+    "CONFIRMED": 0.5,
+    "UNDETERMINED": 43.3,
+    "FALSIFIED": 56.2
+   },
+   "H_Known": {
+    "mean": 0.42,
+    "CONFIRMED": 37.7,
+    "UNDETERMINED": 62.3,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 12,
+   "world": "follows sales only, cheap brands sell more",
+   "H_Adds": {
+    "mean": 0.35,
+    "CONFIRMED": 96.8,
+    "UNDETERMINED": 3.2,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": -0.28,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 3.2,
+    "FALSIFIED": 96.8
+   },
+   "H_Liked": {
+    "mean": 0.0,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 37.0,
+    "FALSIFIED": 62.8
+   },
+   "H_Old": {
+    "mean": 0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 32.7,
+    "FALSIFIED": 67.0
+   },
+   "H_Searched": {
+    "mean": 0.02,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 44.0,
+    "FALSIFIED": 55.8
+   },
+   "H_Known": {
+    "mean": 0.41,
+    "CONFIRMED": 29.8,
+    "UNDETERMINED": 70.2,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 13,
+   "world": "follows web chatter only",
+   "H_Adds": {
+    "mean": 0.3,
+    "CONFIRMED": 88.3,
+    "UNDETERMINED": 11.7,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.05,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 86.7,
+    "FALSIFIED": 12.3
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 37.2,
+    "FALSIFIED": 62.7
+   },
+   "H_Old": {
+    "mean": 0.17,
+    "CONFIRMED": 43.3,
+    "UNDETERMINED": 53.5,
+    "FALSIFIED": 3.2
+   },
+   "H_Searched": {
+    "mean": 0.0,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 35.5,
+    "FALSIFIED": 64.3
+   },
+   "H_Known": {
+    "mean": 0.36,
+    "CONFIRMED": 7.3,
+    "UNDETERMINED": 92.7,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 14,
+   "world": "follows premium press only",
+   "H_Adds": {
+    "mean": -0.02,
+    "CONFIRMED": 0.5,
+    "UNDETERMINED": 27.5,
+    "FALSIFIED": 72.0
+   },
+   "H_Cheap": {
+    "mean": 0.51,
+    "CONFIRMED": 95.0,
+    "UNDETERMINED": 5.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 1.7,
+    "UNDETERMINED": 41.7,
+    "FALSIFIED": 56.7
+   },
+   "H_Old": {
+    "mean": -0.0,
+    "CONFIRMED": 1.2,
+    "UNDETERMINED": 30.8,
+    "FALSIFIED": 68.0
+   },
+   "H_Searched": {
+    "mean": -0.0,
+    "CONFIRMED": 0.8,
+    "UNDETERMINED": 38.5,
+    "FALSIFIED": 60.7
+   },
+   "H_Known": {
+    "mean": -0.03,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.7,
+    "FALSIFIED": 99.3
+   }
+  },
+  {
+   "k": 15,
+   "world": "follows fame, survey poorer than thought (0.70)",
+   "H_Adds": {
+    "mean": 0.54,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.01,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 80.0,
+    "FALSIFIED": 19.7
+   },
+   "H_Liked": {
+    "mean": 0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 36.2,
+    "FALSIFIED": 63.8
+   },
+   "H_Old": {
+    "mean": 0.0,
+    "CONFIRMED": 0.7,
+    "UNDETERMINED": 32.5,
+    "FALSIFIED": 66.8
+   },
+   "H_Searched": {
+    "mean": 0.16,
+    "CONFIRMED": 7.2,
+    "UNDETERMINED": 87.3,
+    "FALSIFIED": 5.5
+   },
+   "H_Known": {
+    "mean": 0.62,
+    "CONFIRMED": 99.7,
+    "UNDETERMINED": 0.3,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 16,
+   "world": "fame, plus what people like, a little",
+   "H_Adds": {
+    "mean": 0.61,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": -0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 81.7,
+    "FALSIFIED": 18.0
+   },
+   "H_Liked": {
+    "mean": 0.31,
+    "CONFIRMED": 35.7,
+    "UNDETERMINED": 64.3,
+    "FALSIFIED": 0.0
+   },
+   "H_Old": {
+    "mean": 0.04,
+    "CONFIRMED": 1.5,
+    "UNDETERMINED": 49.8,
+    "FALSIFIED": 48.7
+   },
+   "H_Searched": {
+    "mean": 0.04,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 55.5,
+    "FALSIFIED": 44.3
+   },
+   "H_Known": {
+    "mean": 0.69,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 17,
+   "world": "fame, plus what people like",
+   "H_Adds": {
+    "mean": 0.68,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": -0.03,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 88.3,
+    "FALSIFIED": 11.7
+   },
+   "H_Liked": {
+    "mean": 0.57,
+    "CONFIRMED": 99.8,
+    "UNDETERMINED": 0.2,
+    "FALSIFIED": 0.0
+   },
+   "H_Old": {
+    "mean": 0.08,
+    "CONFIRMED": 1.8,
+    "UNDETERMINED": 73.2,
+    "FALSIFIED": 25.0
+   },
+   "H_Searched": {
+    "mean": 0.04,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 53.2,
+    "FALSIFIED": 46.8
+   },
+   "H_Known": {
+    "mean": 0.75,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 18,
+   "world": "fame, and passes over cheap, a little",
+   "H_Adds": {
+    "mean": 0.44,
+    "CONFIRMED": 99.7,
+    "UNDETERMINED": 0.3,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.29,
+    "CONFIRMED": 38.3,
+    "UNDETERMINED": 61.7,
+    "FALSIFIED": 0.0
+   },
+   "H_Liked": {
+    "mean": 0.01,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 39.8,
+    "FALSIFIED": 60.2
+   },
+   "H_Old": {
+    "mean": 0.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 32.2,
+    "FALSIFIED": 67.5
+   },
+   "H_Searched": {
+    "mean": 0.04,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 52.7,
+    "FALSIFIED": 47.0
+   },
+   "H_Known": {
+    "mean": 0.51,
+    "CONFIRMED": 88.5,
+    "UNDETERMINED": 11.5,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 19,
+   "world": "fame, and passes over cheap",
+   "H_Adds": {
+    "mean": 0.42,
+    "CONFIRMED": 99.8,
+    "UNDETERMINED": 0.2,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.46,
+    "CONFIRMED": 90.7,
+    "UNDETERMINED": 9.3,
+    "FALSIFIED": 0.0
+   },
+   "H_Liked": {
+    "mean": 0.02,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 40.0,
+    "FALSIFIED": 59.8
+   },
+   "H_Old": {
+    "mean": 0.0,
+    "CONFIRMED": 1.5,
+    "UNDETERMINED": 35.2,
+    "FALSIFIED": 63.3
+   },
+   "H_Searched": {
+    "mean": 0.03,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 50.0,
+    "FALSIFIED": 49.8
+   },
+   "H_Known": {
+    "mean": 0.5,
+    "CONFIRMED": 82.3,
+    "UNDETERMINED": 17.7,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 20,
+   "world": "fame, passes over cheap in shops only",
+   "H_Adds": {
+    "mean": 0.49,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.16,
+    "CONFIRMED": 2.0,
+    "UNDETERMINED": 97.8,
+    "FALSIFIED": 0.2
+   },
+   "H_Liked": {
+    "mean": -0.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 33.0,
+    "FALSIFIED": 67.0
+   },
+   "H_Old": {
+    "mean": 0.03,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 46.0,
+    "FALSIFIED": 53.0
+   },
+   "H_Searched": {
+    "mean": 0.04,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 52.3,
+    "FALSIFIED": 47.3
+   },
+   "H_Known": {
+    "mean": 0.57,
+    "CONFIRMED": 98.8,
+    "UNDETERMINED": 1.2,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 21,
+   "world": "fame, plus old, a little",
+   "H_Adds": {
+    "mean": 0.5,
+    "CONFIRMED": 99.8,
+    "UNDETERMINED": 0.2,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.04,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 89.2,
+    "FALSIFIED": 10.7
+   },
+   "H_Liked": {
+    "mean": 0.04,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 53.0,
+    "FALSIFIED": 46.8
+   },
+   "H_Old": {
+    "mean": 0.33,
+    "CONFIRMED": 96.0,
+    "UNDETERMINED": 4.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Searched": {
+    "mean": 0.03,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 47.7,
+    "FALSIFIED": 52.2
+   },
+   "H_Known": {
+    "mean": 0.57,
+    "CONFIRMED": 99.2,
+    "UNDETERMINED": 0.8,
+    "FALSIFIED": 0.0
+   }
+  },
+  {
+   "k": 22,
+   "world": "fame, plus old",
+   "H_Adds": {
+    "mean": 0.52,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Cheap": {
+    "mean": 0.05,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 94.7,
+    "FALSIFIED": 5.3
+   },
+   "H_Liked": {
+    "mean": 0.06,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 64.2,
+    "FALSIFIED": 35.7
+   },
+   "H_Old": {
+    "mean": 0.55,
+    "CONFIRMED": 100.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Searched": {
+    "mean": 0.03,
+    "CONFIRMED": 0.2,
+    "UNDETERMINED": 44.2,
+    "FALSIFIED": 55.7
+   },
+   "H_Known": {
+    "mean": 0.6,
+    "CONFIRMED": 99.8,
+    "UNDETERMINED": 0.2,
+    "FALSIFIED": 0.0
+   }
+  }
+ ]
+}

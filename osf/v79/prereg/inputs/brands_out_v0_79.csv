@@ -1,0 +1,68 @@
+brand,question,owner_today,status_today,since,known,known_raters,liked
+Walgreens,OUT: too few drugstores for a question,Sycamore Partners,trading,1901,6.4886,142,5.0736
+CVS Health,OUT: too few drugstores for a question,listed,trading,1963,6.0916,140,4.8532
+Longs Drugs,OUT: Hawaii only; too few drugstores,CVS Health,trading in Hawaii,1938,1.9637,81,3.8725
+Minuteclinic,OUT: a clinic,CVS Health,trading,2000,3.4707,81,4.3784
+Best Buy,"OUT: electronics, the employer's industry",listed,trading,1966,6.4078,140,4.8822
+Toys R Us,"OUT: closed in 2018, small revival",WHP Global,name licensed,1948,6.4315,141,5.2839
+Bed Bath & Beyond,"OUT: closed in 2023, name bought by Overstock","former Overstock (Beyond, Inc.)",new firm under the old name,1971,6.4737,139,4.759
+Bath & Body Works,OUT: fits no question with five brands,listed,trading,1990,5.9991,81,4.861
+Michaels,OUT: fits no question with five brands,The Michaels Companies (private),trading,1973,5.7336,141,5.0974
+Staples,OUT: fits no question with five brands,Sycamore Partners,trading,1986,5.4754,142,4.6741
+Foot Locker,OUT: fits no question with five brands,Dick's Sporting Goods,trading,1974,5.6648,141,4.6951
+Dick's Sporting Goods,OUT: fits no question with five brands,listed,trading,1948,5.9242,139,4.6789
+AutoZone,OUT: too few car-parts stores,listed,trading,1979,5.7915,141,4.8675
+O'Reilly Auto Parts,OUT: too few car-parts stores,listed,trading,1957,5.1562,140,4.8904
+Advance Auto Parts,OUT: too few car-parts stores,listed,trading,1932,5.0882,143,4.5056
+Carmax,OUT: used cars; fits no question,listed,trading,1993,5.1154,141,4.3014
+Ulta Beauty,OUT: fits no question with five brands,listed,trading,1990,5.2552,141,4.5519
+Sally Beauty,OUT: fits no question with five brands,listed,trading,1964,4.3736,142,4.2925
+Casey's General Stores,OUT: fits no question with five brands,listed,trading,1968,2.1768,138,4.2745
+Discover,"OUT: a card, part of Capital One since 2025",Capital One,trading,1985,5.9275,137,4.6993
+First Republic Bank,OUT: failed in 2023,JPMorgan Chase bought most of it,"closed May 1, 2023",1985,2.8384,139,4.0902
+Western Union,"OUT: money transfer, fits no question",listed,trading,1851,5.2918,139,4.3543
+Blackstone,OUT: serves mainly institutions,listed,trading,1985,2.5482,142,4.0596
+BNY Mellon,OUT: serves mainly institutions,listed,trading as BNY,1784,1.9242,141,4.0141
+Tropicana,OUT: a juice,"PAI Partners 61%, PepsiCo 39%",trading,1947,6.2587,139,5.4485
+Folgers,"OUT: ground coffee, one brand",J.M. Smucker,trading,1850,5.7422,143,4.7881
+Jack Daniel's,OUT: two spirits only; v0.72's subject,Brown-Forman,trading,1875,6.1009,136,4.8183
+Bacardi,OUT: two spirits only; v0.72's subject,Bacardi family,trading,1862,5.2881,143,4.7782
+Tiffany & Co.,OUT: a jeweler,LVMH,trading,1837,5.3619,142,4.6314
+Chevrolet,"OUT: cars, supply ties and no foreign maker in the list",General Motors,trading,1911,6.345,139,4.7728
+Jeep,"OUT: cars, supply ties and no foreign maker in the list",Stellantis,trading,1943,6.256,141,4.8268
+Ford,"OUT: cars, supply ties and no foreign maker in the list",listed,trading,1903,6.35,136,4.8965
+Tesla,"OUT: cars, supply ties and no foreign maker in the list",listed,trading; sells online,2003,5.8804,141,4.8736
+GMC,"OUT: cars, supply ties and no foreign maker in the list",General Motors,trading,1911,5.9898,141,4.5595
+Dodge,"OUT: cars, supply ties and no foreign maker in the list",Stellantis,trading,1900,5.2229,134,4.4729
+Harley-Davidson,OUT: motorcycles,listed,trading,1903,5.7917,138,5.0343
+Cadillac,"OUT: cars, supply ties and no foreign maker in the list",General Motors,trading,1902,5.9629,141,4.8244
+Buick,"OUT: cars, supply ties and no foreign maker in the list",General Motors,trading,1899,5.3383,139,4.3689
+RAM Trucks,"OUT: cars, supply ties and no foreign maker in the list",Stellantis,trading,2009,5.6058,81,4.71
+Lincoln,"OUT: cars, supply ties and no foreign maker in the list",Ford,trading,1917,4.7476,138,4.46
+Polaris,OUT: off-road vehicles,listed,trading,1954,3.8812,140,4.5294
+Tide,"OUT: laundry, one brand",Procter & Gamble,trading,1946,6.5134,139,5.2974
+Johnson & Johnson,OUT: no longer sells consumer goods,listed,trading,1886,6.1058,141,4.5791
+Procter & Gamble,OUT: an owner of brands,listed,trading,1837,5.1107,139,4.4771
+Kimberly-Clark,OUT: an owner of brands,listed,trading,1872,3.2924,139,4.0427
+Huggies,OUT: two diaper brands only,Kimberly-Clark,trading,1977,5.8778,142,4.7613
+Pampers,OUT: two diaper brands only,Procter & Gamble,trading,1961,5.9928,137,5.2276
+Always,"OUT: feminine care, two brands only",Procter & Gamble,trading,1983,4.6643,141,4.5147
+Carefree,"OUT: feminine care, two brands only","Edgewell in North America, to check",trading,1976,4.0176,134,4.3242
+Acuvue,"OUT: contact lenses, one brand",Johnson & Johnson,trading,1987,3.4867,141,4.1536
+Sundown,OUT: unclear which product was meant; sunscreen no longer sold in the US,unclear,unclear,,1.8605,141,4.1598
+AIG,OUT: no longer sells to most households,listed,trading,1919,3.0886,141,3.848
+Assurant,OUT: sold through other firms,listed,trading,1892,2.3544,76,4.0583
+W.R. Berkley Corporation,OUT: insures businesses,listed,trading,1967,2.4878,81,4.1091
+Markel,OUT: insures businesses,listed,trading,1930,2.0125,81,3.6247
+CNA,OUT: insures businesses,Loews,trading,1897,1.741,142,3.5238
+RGA,OUT: insures insurers,listed,trading,1973,1.5937,142,3.7128
+Marsh,OUT: a broker for businesses,listed,trading,1905,1.6829,82,3.878
+Jackson National Life Insurance Company,OUT: annuities,Jackson Financial (listed),trading,1961,1.5348,141,4.1244
+Kraft Heinz,OUT: an owner of brands,listed,trading,2015,5.6838,81,4.8543
+Purina,"OUT: pet food, three brands",Nestlé,trading,1894,5.4123,141,4.7547
+Pedigree,"OUT: pet food, three brands",Mars,trading,1934,5.1857,139,4.4851
+Hill's,"OUT: pet food, three brands",Colgate-Palmolive,trading,1907,2.8708,81,4.1106
+Enfamil,"OUT: baby milk, two brands","Mead Johnson (Reckitt), to check",trading,1959,4.3615,79,4.2413
+S-26,OUT: baby milk; not sold in US stores,"Nestlé (Wyeth), to check",sold abroad,,1.239,142,3.4919
+Wynn Resorts,OUT: casino resorts,listed,trading,2002,3.4721,137,4.3753
+Caesars,OUT: casino resorts,Caesars Entertainment (listed),trading,1966,3.4527,139,4.2965

@@ -1,0 +1,125 @@
+{
+ "worlds_a_row": 40,
+ "rows": [
+  {
+   "world": "tied 0.5",
+   "GO": 1.0,
+   "too_close": 0.0,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.534,
+   "agreement": 0.987,
+   "order_found_against_true": 0.984,
+   "requests": 191.3,
+   "most_requests": 194
+  },
+  {
+   "world": "tied 0.6",
+   "GO": 1.0,
+   "too_close": 0.0,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.64,
+   "agreement": 0.988,
+   "order_found_against_true": 0.985,
+   "requests": 191.225,
+   "most_requests": 194
+  },
+  {
+   "world": "tied 0.7",
+   "GO": 0.925,
+   "too_close": 0.075,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.743,
+   "agreement": 0.988,
+   "order_found_against_true": 0.985,
+   "requests": 191.45,
+   "most_requests": 195
+  },
+  {
+   "world": "tied 0.75",
+   "GO": 0.65,
+   "too_close": 0.35,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.793,
+   "agreement": 0.988,
+   "order_found_against_true": 0.985,
+   "requests": 191.45,
+   "most_requests": 195
+  },
+  {
+   "world": "tied 0.8",
+   "GO": 0.375,
+   "too_close": 0.625,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.847,
+   "agreement": 0.988,
+   "order_found_against_true": 0.985,
+   "requests": 191.55,
+   "most_requests": 194
+  },
+  {
+   "world": "tied 0.85",
+   "GO": 0.025,
+   "too_close": 0.975,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.901,
+   "agreement": 0.989,
+   "order_found_against_true": 0.987,
+   "requests": 191.525,
+   "most_requests": 194
+  },
+  {
+   "world": "tied 0.9",
+   "GO": 0.0,
+   "too_close": 1.0,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.952,
+   "agreement": 0.989,
+   "order_found_against_true": 0.988,
+   "requests": 191.375,
+   "most_requests": 194
+  },
+  {
+   "world": "tied 0.95",
+   "GO": 0.0,
+   "too_close": 1.0,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 1.005,
+   "agreement": 0.99,
+   "order_found_against_true": 0.989,
+   "requests": 191.275,
+   "most_requests": 194
+  },
+  {
+   "world": "tied 0.7, noisy counts (0.4)",
+   "GO": 0.975,
+   "too_close": 0.025,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.728,
+   "agreement": 0.941,
+   "order_found_against_true": 0.949,
+   "requests": 191.975,
+   "most_requests": 195
+  },
+  {
+   "world": "tied 0.7, sizes far apart (2.5)",
+   "GO": 0.975,
+   "too_close": 0.025,
+   "not_steady": 0.0,
+   "too_few": 0.0,
+   "corrected_link": 0.738,
+   "agreement": 0.994,
+   "order_found_against_true": 0.985,
+   "requests": 204.9,
+   "most_requests": 209
+  }
+ ]
+}

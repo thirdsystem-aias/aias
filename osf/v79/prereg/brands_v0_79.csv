@@ -1,0 +1,178 @@
+category,brand,owner_today,status_today,asked_before,known,known_raters,liked,liked_raters,familiarity,views_2024,language_editions,since,price_step,since_other,price_confirmed,mark,search_term,search_backup
+supermarkets,Whole Foods,Amazon,trading,,6.0498,142,5.0481,204,5.9756,277319,26,1980,3,1980,yes,,/m/02xf2l,whole foods
+supermarkets,Kroger,Kroger Co. (listed),trading,,5.8083,141,4.9686,201,5.8,528518,28,1883,2,1883,yes,†‡,/m/0204w9,kroger
+supermarkets,Publix,employees and the Jenkins family,trading,v0.73,4.6433,139,4.7244,201,4.9231,341137,19,1930,2,1930,yes,,/m/03p3081,publix
+supermarkets,Safeway,Albertsons,trading,,4.5059,134,4.4772,190,4.359,286015,22,1915,2,1915,disagrees,,/m/03lpnx,
+supermarkets,Food Lion,Ahold Delhaize,trading,,3.418,81,4.271,81,3.561,136802,11,1957,2,1957,yes,,/m/03_z9k,food lion
+supermarkets,Stop & Shop,Ahold Delhaize,trading,,2.8302,141,4.2304,198,3.225,124104,5,1914,2,1914,yes,,/m/0507cl,stop and shop
+supermarkets,Food 4 Less,Kroger,trading,,2.5446,141,3.8201,199,3.1026,36956,1,1930,1,1930,yes,,/m/0fnf7c,
+stores,Target,listed,trading,v0.73,6.8097,142,5.8056,201,6.6098,810518,40,1962,2,1962,yes,‡,/m/01b39j,
+stores,Walmart,listed; Walton family 45%,trading,v0.73,6.7693,141,4.9875,203,6.6829,2275987,82,1962,2,1962,yes,‡,/m/0841v,walmart
+stores,Kohl's,listed,trading,v0.73,6.2706,142,4.4281,202,5.875,173335,17,1962,3,1962,yes,,/m/037x4r,kohls
+stores,Macy's,"Macy's, Inc. (listed)",trading,v0.73,6.1996,142,4.8575,203,5.8293,428744,30,1858,3,1858,yes,‡,/m/01pkxd,macys
+stores,Dollar Tree,listed,trading,v0.73,6.1442,142,4.9573,203,5.9268,278575,17,1986,1,1986,yes,,/m/040rs1,dollar tree
+stores,Costco,listed,trading,v0.73,6.1417,142,5.1704,204,5.875,1376540,45,1983,2,1983,yes,‡,/m/029f32,costco
+stores,Marshalls,TJX,trading,,6.0755,141,4.8406,200,6.1463,132731,7,1956,2,1956,yes,,/m/01f3x4,
+stores,T.J. Maxx,TJX,trading,,6.0405,139,4.9184,195,5.7561,204293,9,1976,2,1976,yes,,/m/097b3s,tj maxx
+stores,Sam's Club,Walmart,trading,,5.8566,137,4.691,197,5.359,312778,16,1983,2,1983,yes,‡,/m/02wqsl,sams club
+stores,Family Dollar,"Brigade Capital and others since July 7, 2025",trading,,5.7699,138,4.5655,194,5.775,113252,6,1959,1,1959,yes,,/m/04c5hg,family dollar
+stores,Dollar General,listed,trading,v0.73,5.766,140,4.2839,202,5.8,310264,13,1939,1,1939,yes,,/m/0204_2,dollar general
+stores,Nordstrom,"Nordstrom family 50.1%, El Puerto de Liverpool 49.9%",trading,,5.5686,142,4.6034,204,5.6341,220116,25,1901,4,1901,yes,,/m/01fc_q,nordstrom
+stores,Burlington,listed,trading,v0.73,5.5393,142,4.676,200,5.425,117192,7,1972,2,1972,yes,†,/m/03p5mm,
+stores,Ross Dress For Less,Ross Stores (listed),trading,v0.73,5.1043,141,4.5347,200,5.025,180452,15,1950,2,1950,yes,†,/m/08950y,ross dress for less
+home stores,Home Depot,listed,trading,,6.6157,141,5.183,200,6.25,892274,35,1978,,1978,,‡,/m/01zj1t,home depot
+home stores,Lowe's,listed,trading,,6.3053,142,5.1977,200,5.9,282486,25,1921,,1921,,‡,/m/037922,lowes
+home stores,HomeGoods,TJX,trading,,5.1805,142,4.862,201,5.1463,53439,2,1992,,1992,,,/m/026gmzt,homegoods
+home stores,Wayfair,listed,trading; online first,v0.73,4.9192,140,4.5309,202,5.0,224668,8,2002,,2002,,,/m/02x44_z,wayfair
+home stores,Sherwin-Williams,listed,trading,,4.9089,140,4.8313,202,5.375,141897,15,1866,,1866,,†,/m/073wzx,sherwin-williams
+home stores,Tractor Supply,listed,trading,,3.7759,143,4.1689,201,3.45,115608,8,1938,,1938,,,/m/0378_f,tractor supply
+banks,Bank of America,listed,trading,v0.71,6.3408,140,4.5012,202,6.1,938674,60,1930,,1904,,,/m/01yx7f,bank of america
+banks,Wells Fargo,listed,trading,v0.71,6.0739,140,4.0892,201,5.825,1435177,48,1852,,1852,,,/m/01kdws,wells fargo
+banks,Capital One,listed,trading,v0.71,6.0269,139,4.6937,200,6.0769,516743,22,1994,,1994,,,/m/04c_q_,capital one
+banks,Chase,JPMorgan Chase,trading,v0.71,6.0109,141,4.8032,198,5.5854,476561,23,1799,,1799,,,/m/0221wv,
+banks,Citi,Citigroup (listed),trading,v0.71,5.6038,143,4.3753,201,5.4878,552103,47,1812,,1812,,,/m/01hlzm,
+banks,U.S. Bank,U.S. Bancorp (listed),trading,v0.71,4.575,140,3.9515,199,4.6,240304,23,1863,,1863,,,/m/02l7_f,us bank
+banks,PNC,listed,trading,v0.71,4.147,142,4.2518,202,3.25,286245,23,1845,,1845,,,/m/04nfwb,pnc bank
+banks,Citizens,Citizens Financial Group (listed),trading,v0.71,3.6589,139,4.3745,197,3.1951,144901,11,1828,,1828,,,/m/035ks0,
+banks,Ally,listed,trading; online only,,3.2769,81,4.0606,81,2.8537,149065,16,1919,,1919,,,/m/06dmpk,
+banks,Fifth Third Bank,listed,trading,v0.71,2.8325,141,3.8938,203,2.775,154691,12,1858,,1858,,,/m/0479p3,fifth third bank
+banks,Truist,listed,trading,v0.71,2.7723,81,4.0134,81,2.325,254941,14,2019,,2019,,,/m/04vrhz,truist
+banks,KeyBank,KeyCorp (listed),trading,v0.71,2.623,141,4.2821,199,2.4872,70766,12,1825,,1825,,,/m/07j0sp,keybank
+banks,Huntington,listed,trading,v0.71,2.3948,141,4.1407,198,2.575,89619,12,1866,,1866,,,/m/026ms7d,
+banks,M&T Bank,listed,trading,v0.71,2.3602,142,3.8945,204,2.0488,143637,10,1856,,1856,,†,/m/03vytj,m&t bank
+banks,Regions Financial Corporation,listed,trading,v0.71,2.2083,142,4.0895,202,1.8,66488,10,1971,,1971,,,/m/09hssh,
+investment firms,Fidelity Investments,FMR (Johnson family and staff),trading,,5.3125,80,4.625,80,4.9,481781,21,1946,,1946,,,/m/028q26,fidelity investments
+investment firms,JP Morgan,JPMorgan Chase (listed),trading,,5.2317,139,3.9825,200,5.5641,1229954,58,1871,,1871,,,jp morgan,
+investment firms,Vanguard,owned by its funds,trading,,4.3906,81,4.3579,81,4.025,1209298,38,1975,,1975,,,/m/033778,
+investment firms,Charles Schwab,listed,trading,v0.73,4.3364,139,4.3292,197,4.6098,268375,17,1971,,1971,,,/m/04c_rb,charles schwab
+investment firms,Goldman Sachs,listed,trading,,4.3124,143,3.5292,201,4.7317,1004827,60,1869,,1869,,,/m/01xdn1,goldman sachs
+investment firms,Morgan Stanley,listed,trading,,4.0177,137,3.7106,195,4.359,780275,50,1935,,1935,,,/m/0jvs0,morgan stanley
+investment firms,Merrill Lynch,Bank of America,trading as Merrill,,3.9782,142,4.2336,202,4.2,331292,37,1914,,1914,,,/m/01kb4x,merrill lynch
+investment firms,Ameriprise Financial,listed,trading,v0.73,2.4562,142,3.9856,204,2.65,75792,12,1894,,1894,,,/m/077qlb,ameriprise financial
+investment firms,Franklin Templeton Investments,Franklin Resources (listed),trading,,2.4276,139,4.0608,201,2.1282,137420,18,1947,,1947,,,/m/04ds24,franklin templeton
+investment firms,Raymond James,listed,trading,v0.73,2.1792,137,3.7923,193,2.1026,80222,7,1962,,1962,,,/m/03p31c0,raymond james
+investment firms,Blackrock,listed,trading,,2.0175,142,3.5997,203,2.4146,3853660,56,1988,,1988,,,/m/06qnpn,blackrock
+investment firms,Northern Trust,listed,trading,v0.71,1.9437,139,4.361,197,2.175,110493,12,1889,,1889,,,/m/0c0vmt,northern trust
+investment firms,State Street,listed,trading,,1.8127,140,4.0623,202,2.1,502661,27,1792,,1792,,,/m/06nlq,
+restaurants,McDonald's,listed,trading,v0.73,6.7714,141,5.0397,200,6.65,2470061,125,1940,1,1940,yes,‡,/m/07gyp7,mcdonalds
+restaurants,KFC,Yum! Brands,trading,,6.6344,141,4.9761,200,6.3,1632560,97,1952,1,1930,yes,†,/m/09b6t,kfc
+restaurants,Subway,Roark Capital,trading,,6.6025,143,5.1775,201,6.5122,552376,58,1965,1,1965,yes,,/m/0f7q4,
+restaurants,Domino's Pizza,listed,trading as Domino's,v0.73,6.6022,142,5.208,200,6.35,644997,57,1960,1,1960,yes,†,/m/03clwm,dominos
+restaurants,Burger King,Restaurant Brands International,trading,,6.585,141,5.0223,198,6.475,759366,106,1953,1,1953,yes,†,/m/01601q,burger king
+restaurants,Starbucks,listed,trading,v0.73,6.5828,139,5.1395,196,6.5897,1710529,91,1971,2,1971,yes,†,/m/018c_r,starbucks
+restaurants,Wendy's,The Wendy's Company (listed),trading,v0.73,6.4602,140,5.2968,201,6.4,545509,46,1969,1,1969,yes,,/m/086zn,wendys
+restaurants,Taco Bell,Yum! Brands,trading,,6.4235,140,5.1583,201,6.2,562762,49,1962,1,1962,yes,,/m/09cg6,taco bell
+restaurants,Dunkin',Inspire Brands,trading,,6.3956,140,5.468,199,5.925,534010,52,1950,1,1950,yes,†,/m/02ccc5,dunkin
+restaurants,Pizza Hut,LongRange Capital since 2026 (China: Yum China),trading,,6.3807,142,4.9768,199,6.1707,543039,96,1958,1,1958,yes,†,/m/09cfq,pizza hut
+restaurants,Chick-fil-A,Cathy family,trading,,6.325,80,5.3625,80,6.15,773966,38,1967,1,1946,yes,,/m/02cctq,chick-fil-a
+restaurants,Chipotle,listed,trading,v0.73,6.2665,143,5.2921,205,5.9512,641068,21,1993,2,1993,yes,,/m/01b566,chipotle
+restaurants,Olive Garden,Darden,trading,,6.2364,140,4.8079,196,5.6098,275409,17,1982,3,1982,yes,†,/m/02_vn6,olive garden
+restaurants,Popeyes,Restaurant Brands International,trading,,6.1747,79,4.8872,79,5.9744,475031,37,1972,1,1972,yes,†,/m/03sqmf,popeyes
+restaurants,Panera Bread,JAB Holding,trading,,6.1592,136,5.0717,195,5.8205,199892,11,1987,2,1987,yes,,/m/03pk18,panera bread
+restaurants,Texas Roadhouse,listed,trading,v0.73,5.6579,81,4.9521,81,5.3659,217538,11,1993,3,1993,yes,,/m/0b1cnr,texas roadhouse
+restaurants,Jack In The Box,listed,trading,v0.73,4.7625,80,4.55,80,4.4,267260,63,1951,1,1951,yes,,/m/0168fd,jack in the box
+restaurants,Dutch Bros,listed,trading,v0.73,3.3293,82,4.5122,82,3.561,161323,5,1992,1,1992,yes,,/m/05q6535,dutch bros
+soft drinks,Coca-Cola,The Coca-Cola Company,trading,,6.7908,139,5.3537,195,6.55,2532499,146,1886,,1886,,,/m/01yvs,coca-cola
+soft drinks,Pepsi,PepsiCo,trading,,6.7609,139,5.1437,198,6.7436,1037705,100,1898,,1898,,†,/m/064d7,pepsi
+soft drinks,Mountain Dew,PepsiCo,trading,,6.584,141,4.6998,200,6.439,596693,46,1948,,1948,,,/m/0dp88,mountain dew
+soft drinks,Dr Pepper,Keurig Dr Pepper,trading,,6.5527,141,5.1383,200,6.125,1049254,38,1885,,1885,,,/m/01k_xm,dr pepper
+soft drinks,7-Up,Keurig Dr Pepper (US),trading,,6.5137,142,5.1118,202,6.2,473771,47,1928,,1928,,,/m/0f7m2,7up
+soft drinks,Sprite,The Coca-Cola Company,trading,,6.4499,136,5.2628,197,6.1026,330464,60,1959,,1959,,,/m/03fqll,
+soft drinks,Gatorade,PepsiCo,trading,,6.2557,142,5.0388,204,6.1951,444205,27,1965,,1965,,,/m/01ghgx,gatorade
+soft drinks,Fanta,The Coca-Cola Company,trading,,6.2066,141,5.2721,199,5.6923,562325,74,1940,,1940,,,/m/021_jr,fanta
+soft drinks,Monster,Monster Beverage,trading,,6.038,142,4.2522,201,5.2439,494656,38,2002,,2002,,,/m/061dl5,
+beers,Budweiser,Anheuser-Busch InBev,trading,,6.3143,139,4.3187,198,6.2821,533760,37,1876,2,1876,yes,,/m/01jp3,budweiser
+beers,Bud Light,Anheuser-Busch InBev,trading,,6.0071,136,3.9094,195,5.641,0,0,1982,2,1982,no,,/g/11c4bftnjd,bud light
+beers,Miller Lite,Molson Coors,trading,,5.8229,137,4.2429,195,5.6667,96454,2,1975,2,1975,yes,,/m/04747g,miller lite
+beers,Coors Light,Molson Coors,trading,,5.7699,139,4.2327,195,5.45,91269,5,1978,2,1978,yes,,/m/09ry4fb,coors light
+beers,Michelob,Anheuser-Busch InBev,"trading, mostly as Michelob Ultra",,5.0411,79,4.3256,79,4.2821,0,0,1896,3,1896,yes,,/g/12276z_1,michelob
+beers,Busch,Anheuser-Busch InBev,trading,,4.5358,141,4.6603,202,4.2195,0,0,1955,1,1955,yes,,busch beer,
+clothing,Nike,listed,trading,v0.73,6.5885,142,5.4264,203,6.2927,1831645,84,1964,2,1964,no,†,/m/0lwkh,nike
+clothing,Old Navy,Gap Inc.,trading,,6.4402,142,4.9306,202,6.122,147531,19,1994,1,1994,yes,,/m/0263lp,old navy
+clothing,Levi's,Levi Strauss (listed),trading,v0.73,6.3168,141,5.2961,200,6.05,373806,51,1853,2,1853,no,,/m/02j46m,levis
+clothing,Gap,Gap Inc. (listed),trading,,6.2405,137,4.6692,197,5.6154,0,0,1969,2,1969,no,,/m/01yfp7,
+clothing,Skechers,3G Capital since 2025,trading,,6.1752,142,4.6314,201,5.9024,302835,24,1992,1,1992,yes,,/m/05x2kg,skechers
+clothing,Victoria's Secret,listed,trading,v0.73,6.1709,136,4.5144,195,5.6923,608489,56,1977,2,1977,no,,/m/02pvjn,victoria secret
+clothing,Under Armour,listed,trading,v0.73,6.1166,137,5.2286,195,5.8462,330442,40,1996,2,1996,no,,/m/03sdzf,under armour
+clothing,Converse,Nike,trading,,6.0244,141,5.1737,203,5.775,263432,46,1908,2,1908,no,,/m/0140d2,
+clothing,Calvin Klein,PVH,trading,,5.9669,142,4.4512,200,5.825,176600,47,1968,3,1968,partly,,/m/02r33n4,calvin klein
+clothing,Tommy Hilfiger,PVH,trading,,5.8631,141,4.833,198,5.9024,161513,35,1985,3,1985,yes,,/m/0b6p4fq,tommy hilfiger
+clothing,New Balance,Davis family,trading,,5.8408,81,5.3201,81,5.95,428922,40,1906,2,1906,no,†,/m/08dr90,new balance
+clothing,Polo Ralph Lauren,Ralph Lauren (listed),trading,,5.7855,141,5.1528,200,6.025,353696,25,1967,3,1967,yes,,ralph lauren,
+clothing,The North Face,VF Corporation,trading,,5.7412,139,5.0429,195,5.0,384674,37,1966,3,1966,partly,,/m/04n92b,the north face
+clothing,American Eagle Outfitters,listed,trading,,5.4833,140,4.0953,199,5.475,129092,19,1977,2,1977,partly,,/m/034zyt,american eagle outfitters
+clothing,Timberland,VF Corporation,trading,,5.3319,141,5.075,203,5.2,213734,25,1978,2,1978,no,,/m/05kv16,
+clothing,Michael Kors,Capri Holdings,trading,,5.2092,140,4.1361,199,5.275,114925,10,1981,4,1981,yes,,/m/0775qkt,michael kors
+clothing,Coach,Tapestry,trading,,5.1293,139,4.8131,196,5.0256,145264,17,1941,4,1941,yes,,/m/0s9mxly,
+personal care,Colgate,Colgate-Palmolive,trading,,6.6367,139,5.2461,195,6.5122,127672,25,1873,,1873,,,/m/02q67s7,colgate toothpaste
+personal care,Oral-B,Procter & Gamble,trading,,6.402,139,5.2682,198,6.1026,67857,22,1950,,1950,,,/m/08ztxp,oral-b
+personal care,Gillette,Procter & Gamble,trading,,6.2966,137,4.9611,197,5.7949,267481,36,1901,,1901,,,/m/0yf2y14,gillette
+personal care,Old Spice,Procter & Gamble,trading,,6.24,140,5.1601,200,5.7436,134414,18,1937,,1937,,,/m/024g32,old spice
+personal care,Listerine,"Kimberly-Clark since Nov 2, 2026 (was Kenvue)",trading,,6.2096,141,4.6167,201,5.95,96774,19,1879,,1879,,§,/m/04qr2,listerine
+personal care,Head & Shoulders,Procter & Gamble,trading,,6.1865,139,4.907,198,6.0,66688,29,1961,,1961,,,/m/05nrjz,head and shoulders
+personal care,Arm & Hammer,Church & Dwight,trading,,6.1635,142,5.5608,204,6.0976,110411,8,1846,,1846,,,/m/036q1c,arm and hammer
+personal care,Neutrogena,"Kimberly-Clark since Nov 2, 2026 (was Kenvue)",trading,,5.997,140,4.7379,201,5.65,67433,17,1930,,1930,,§,/m/061t8w,neutrogena
+personal care,Olay,Procter & Gamble,trading,,5.8092,141,5.0269,203,5.878,70171,12,1952,,1952,,,/m/07d8ml,olay
+personal care,Pantene,Procter & Gamble,trading,,5.6261,142,4.5797,201,5.3415,42609,26,1945,,1945,,,/m/07dwy3,pantene
+personal care,Aveeno,"Kimberly-Clark since Nov 2, 2026 (was Kenvue)",trading,,5.5006,139,4.8529,200,5.4615,38319,5,1945,,1945,,§,/m/0gf2zj,aveeno
+personal care,Johnson's,"Kimberly-Clark since Nov 2, 2026 (was Kenvue)",trading,,5.2175,141,4.6827,201,3.85,42182,9,1893,,1893,,§,/m/011jpl7g,
+make-up,Maybelline,L'Oréal,trading,,5.5637,138,4.5145,196,4.8205,111802,31,1915,1,1915,partly,,/m/0myrq,maybelline
+make-up,Estée Lauder,The Estée Lauder Companies,trading,,5.0152,139,4.4922,198,4.7692,0,0,1946,2,1946,yes,,estee lauder,
+make-up,CLINIQUE,The Estée Lauder Companies,trading,,4.7531,140,4.4878,201,4.5,50219,20,1968,2,1968,yes,,/m/06t208,clinique
+make-up,M·A·C,The Estée Lauder Companies,trading,,4.5411,138,4.3834,196,3.375,99292,22,1984,2,1984,yes,,/m/0gymbj,
+make-up,Benefit,LVMH,trading,,2.8207,137,4.1098,199,2.6154,20657,11,1976,2,1976,partly,,/m/0cmwj9,
+airlines,Delta,listed,trading,v0.73,6.0259,141,4.8444,202,5.45,1268781,71,1925,2,1925,yes,†,/m/0k9ts,
+airlines,American Airlines,American Airlines Group (listed),trading,v0.73,5.862,141,4.7114,198,5.975,1081169,67,1930,2,1930,yes,‡,/m/0z07,american airlines
+airlines,Southwest Airlines,listed,trading,v0.73,5.5495,143,4.8463,201,5.6341,695268,51,1967,1,1967,yes,,/m/0gztl,southwest airlines
+airlines,United Airlines,United Airlines Holdings (listed),trading,v0.73,5.4552,137,4.3322,197,5.5897,1385667,75,1931,2,1931,yes,,/m/07y2s,united airlines
+airlines,Jetblue Airways,listed; said in 2026 to be looking for a partner,trading,v0.73,4.7996,142,4.2109,204,4.439,624472,44,1998,1,1998,yes,,/m/020v6m,jetblue
+airlines,Alaska Airlines,Alaska Air Group (listed),trading,v0.73,3.411,139,4.2552,197,4.3902,647614,48,1932,2,1932,disagrees,,/m/01n7kh,alaska airlines
+car and home insurance,GEICO,Berkshire Hathaway,trading,,6.112,141,4.4606,203,5.75,209667,17,1936,,1936,,,/m/02r95v,geico
+car and home insurance,Progressive,listed,trading,v0.73,6.0207,142,4.3978,201,5.0976,110995,13,1937,,1937,,,/m/032v2q,
+car and home insurance,Allstate,listed,trading,v0.73,5.7292,140,4.5349,197,5.35,194662,16,1931,,1931,,,/m/03ct7b,allstate
+car and home insurance,Travelers,listed,trading,v0.73,3.3254,140,4.2962,202,3.6667,119946,28,1853,,1853,,,/m/065d4n,
+car and home insurance,The Hartford,listed,trading,v0.73,3.0658,141,4.4424,203,3.05,90890,7,1810,,1810,,,/m/0b5_ns,
+car and home insurance,Cincinnati,Cincinnati Financial (listed),trading,,2.7125,80,4.3125,80,2.95,16524,3,1950,,1950,,,/m/06w9pv,
+car and home insurance,Chubb,listed,trading,,1.8428,140,3.8014,200,2.0256,206236,14,1882,,1882,,,/m/04d8hf,
+life insurance,Aflac,listed; mainly supplemental health,trading,,5.272,142,4.6013,201,4.439,72838,11,1955,,1955,,,/m/01xs7c,aflac
+life insurance,Prudential (US),listed,trading,,4.1837,134,4.4299,190,3.5128,121069,19,1875,,1875,,,/m/04fd36,prudential
+life insurance,Metlife,listed; sold its US retail life arm in 2017,trading,,4.1708,140,4.1238,199,4.175,173543,26,1868,,1868,,,/m/03kt1t,metlife
+life insurance,Transamerica,Aegon,trading,,2.8741,138,4.0807,194,2.9,103787,8,1928,,1928,,,/m/03y8t4,transamerica
+life insurance,Principal,listed,trading,,2.1616,81,3.95,81,2.25,59283,10,1879,,1879,,,/m/05rj10,
+life insurance,Unum,listed; mainly through employers,trading,,1.6149,143,3.9433,201,1.7073,34057,4,1848,,1848,,,/m/05y62f,
+snacks and sweets,Oreo,Mondelez,trading,,6.7218,79,5.7878,79,6.7436,555352,45,1912,,1912,,,/m/0x1bbzb,oreo
+snacks and sweets,Hershey's,The Hershey Company (listed),trading,,6.6801,137,5.6041,195,6.7179,409366,32,1894,,1894,,,/m/0lq_7,hershey chocolate
+snacks and sweets,Lay's,PepsiCo,trading,,6.6493,139,5.427,197,6.439,399510,38,1932,,1932,,,/m/059bp4,lays chips
+snacks and sweets,Cheetos,PepsiCo,trading,,6.562,143,5.4691,201,6.6585,271304,27,1948,,1948,,,/m/03_k9h,cheetos
+snacks and sweets,Doritos,PepsiCo,trading,,6.4479,139,5.2402,196,6.3333,318606,35,1964,,1964,,,/m/0160jl,doritos
+snacks and sweets,Nature Valley,General Mills,trading,,6.3763,79,5.2557,79,6.1026,17713,2,1973,,1973,,,/m/0130_p84,nature valley
+snacks and sweets,Reese's,The Hershey Company,trading,,6.3058,81,5.1333,81,6.075,226442,12,1928,,1928,,,/m/0557gj,reeses
+snacks and sweets,Pepperidge Farm,The Campbell's Company,trading,,6.1831,140,5.6354,202,6.0769,92746,7,1937,,1937,,,/m/0b8y9w,pepperidge farm
+snacks and sweets,Tostitos,PepsiCo,trading,,6.0689,81,5.4519,81,5.65,41705,5,1977,,1977,,,/m/050s87,tostitos
+snacks and sweets,Ruffles,PepsiCo,trading,,5.6387,81,4.8515,81,5.375,70434,9,1948,,1948,,,/m/04znjw,ruffles
+snacks and sweets,Wrigley's,Mars,trading,,4.0783,140,4.3152,202,5.075,246908,24,1891,,1891,,,/m/02cl__,wrigleys
+snacks and sweets,Mars,Mars,trading; bar rarely sold in the US,,3.6604,140,4.1975,197,4.775,293817,38,1932,,1932,,,/m/01kr39,
+packaged food,Kellogg's,cereal: Ferrero; snacks: Mars (both 2025),trading,,6.4101,141,5.1932,198,6.45,891466,37,1906,,1906,,,/m/02nh0x,kelloggs
+packaged food,Cheerios,General Mills,trading,,6.408,139,5.2337,197,6.1951,88152,12,1941,,1941,,,/m/03m1ls,cheerios
+packaged food,Quaker,PepsiCo,trading,,6.2738,140,5.2381,199,5.675,292284,23,1877,,1877,,,/m/0296dr,
+packaged food,Campbell's,The Campbell's Company (listed),trading,,6.1982,143,4.9909,201,5.7,222909,23,1869,,1869,,,/m/02whvl,campbells soup
+packaged food,Yoplait,"US: Lactalis since June 30, 2025; elsewhere Sodiaal",trading,,5.849,140,5.1042,202,5.275,44989,14,1965,,1965,,,/m/04w3mr,yoplait
+packaged food,Oscar Mayer,Kraft Heinz,trading,,5.8216,142,4.6918,204,5.6098,111603,10,1883,,1883,,,/m/033swt,oscar mayer
+packaged food,Spam,Hormel Foods,trading,,5.6055,79,3.8823,79,5.4359,757628,30,1937,,1937,,,/m/070rx,
+packaged food,McCormick,listed; agreed in March 2026 to join with Unilever's food arm,trading,,5.5785,142,4.9209,203,4.9268,127272,17,1889,,1889,,,/m/03g830,mccormick spices
+packaged food,Tyson,listed,trading,,5.4989,136,4.4546,195,5.3333,206845,27,1935,,1935,,,/m/045_h0,
+packaged food,Lean Cuisine,Nestlé,trading,,5.3055,81,4.1451,81,5.05,11462,2,1981,,1981,,,/m/0fj04x,lean cuisine
+packaged food,Philadelphia,Kraft Heinz,trading,,5.2256,136,4.7896,195,4.0256,143104,19,1872,,1872,,,/m/02p2nn,
+packaged food,Stouffer's,Nestlé,trading,,5.034,139,4.6213,201,4.8205,45753,3,1922,,1922,,,/m/057rq1,stouffers
+packaged food,Lactaid,"McNeil Nutritionals, to check",trading,,4.609,141,4.2564,201,4.45,0,0,1974,,1974,,§,lactaid,
+packaged food,Hormel,Hormel Foods (listed),trading,,4.0747,138,4.5561,194,4.5,110752,37,1891,,1891,,,/m/012zbs,hormel
+packaged food,Sanderson Farms,"Wayne-Sanderson Farms (Cargill, Continental Grain)",trading,,2.8298,79,4.2647,79,2.3846,17342,5,1947,,1947,,,/m/03p339q,sanderson farms
+hotels,Holiday Inn,IHG,trading,,5.9678,139,4.7711,198,5.8205,168269,31,1952,2,1952,yes,,/m/03crkh,holiday inn
+hotels,Marriott,Marriott International,trading,,5.9467,139,4.9219,200,5.8205,191802,11,1957,4,1957,yes,‡,marriott,
+hotels,Hilton,Hilton Worldwide,trading,,5.8703,141,4.6214,203,5.675,299358,34,1919,4,1919,yes,‡,hilton,
+hotels,Hampton Inn,Hilton Worldwide,trading,,5.6437,142,4.7359,202,5.375,68358,10,1984,2,1984,yes,,/m/0838t_,hampton inn
+hotels,Hyatt,listed,trading,,5.1096,141,4.8075,200,5.175,469129,27,1957,4,1957,yes,,/m/01yq5j,hyatt
+hotels,Double Tree,Hilton Worldwide,trading,,4.6519,137,4.9966,193,4.2564,61491,16,1969,3,1969,yes,,/m/09mhxq,doubletree
+hotels,Courtyard,Marriott International,trading,,4.1195,142,4.2568,204,3.2195,49494,11,1983,3,1983,yes,,/m/0fs7rm,
+hotels,Ramada,Wyndham Hotels & Resorts,trading,,3.9337,140,4.2473,202,4.05,92684,18,1953,1,1953,yes,,/m/05hz95,ramada
+hotels,Wyndham,Wyndham Hotels & Resorts (listed),trading,,3.6404,139,4.2326,197,3.425,0,0,1981,3,1981,yes,,/m/08wgxj,wyndham
