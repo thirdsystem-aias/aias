@@ -161,3 +161,31 @@ The author added this statement:
 **What it changes.** The registration's own conflict section and the marks in its brand list stay as they were locked. They aren't complete: agencies of the group have also worked with other brands on the list. From now on the program says so in general and doesn't add marks brand by brand. The registered results without the marked brands are given as planned.
 
 **Effect on the questions, rules, scorer and verdicts:** none. No verdict existed when this was written.
+
+## Entry 7 (before scoring, December 24, 2026): the texts of the report and the paper were rewritten
+
+Entry 5 gives the hash of a script with the texts of the report and the paper for every outcome. That script is replaced before the scoring. It stays in the repository as `papers/v0_67/texts_v0_67_dec23.py`, and nothing is built from it.
+
+**Why.** The old texts marked brands with an agency tie one by one. Since Entry 6 the program makes one general statement in place of such marks. The new texts also print what the registration asks for and the old ones left out: the corrected partial at every reliability from 1.00 to 0.50, the share explained at 0.60 and 1.00, and the flip point in the sentence of a pass. A chart was added. It splits each category in three by sales and each third in two by searches, and it is a description without a verdict.
+
+**What stays.** The registered questions, rules, scorer and verdicts. Fame is named in the first lines of the report and in the abstract of the paper, whatever the result, and the counts are those of Entry 5. The runs without 11 and without 13 brands are given as planned.
+
+**A second reading.** Another session of Claude read the new texts against the registration and Entries 0 to 6 before the scoring, and some sentences were corrected. "Ruled out" now says that a positive link of 0.20 or more is ruled out, because the interval can still hold a negative one. An inconclusive result no longer leans toward size. Car makes that sell more are said to be named less only when the whole interval is below zero.
+
+**The flip point.** The registration asks for it in the sentence that gives a pass. The sentences with the result carry it. The titles are short and don't.
+
+**What was seen.** The registration, the lists of brands, this file and made-up results. No search volume, no AI answer and no result was opened.
+
+**The new files, on branch `v0.67-report-w379`.** They are published with the results.
+
+| File | SHA-256 |
+|:--|:--|
+| `papers/v0_67/texts_v0_67.py` | `03f0d5ffa020ae1a336b79e45bf68eda8b09929f776bca1bd6ce3e2199ef372b` |
+| `papers/v0_67/paper_texts_v0_67.py` | `e74886ef6a5e8903119e5d86f7b094a6aac1238272a339b4453cb9be9cb0840a` |
+| `papers/v0_67/values_v0_67.py` | `68f4e1b7acc82a32bf102140bdd2798d4b963e333bcb4cd5dff54445e384bdfc` |
+| `papers/v0_67/fill_v0_67.py` | `09b73d67e6623693f3896265e7e682eff0f4bdd0c88e1b4f1b357cbb29d45fc9` |
+| `reports/build_brief_v0_67.py` | `ab5d3712a305bdb9c2dc729a792ae72a5264b060528a7be09f2d7f100a9bb898` |
+
+**Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
+
+**Effect on verdicts.** None exists yet.
