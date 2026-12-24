@@ -1,0 +1,42 @@
+{
+ "rows": [
+  {
+   "model": "claude-fable-5-2",
+   "short_calls": 792,
+   "long_calls": 24,
+   "usd": {
+    "low": 2.87,
+    "expected": 6.36,
+    "high": 10.7
+   }
+  },
+  {
+   "model": "gpt-6-astra",
+   "short_calls": 792,
+   "long_calls": 24,
+   "usd": {
+    "low": 4.49,
+    "expected": 5.39,
+    "high": 9.64
+   }
+  },
+  {
+   "model": "gemini-4-carbon",
+   "short_calls": 792,
+   "long_calls": 24,
+   "usd": {
+    "low": 12.99,
+    "expected": 15.62,
+    "high": 25.12
+   }
+  }
+ ],
+ "total": {
+  "low": 20.35,
+  "expected": 27.37,
+  "high": 45.46,
+  "central": 27.37
+ },
+ "pause_usd": 38.0,
+ "hard_stop_usd": 50.0
+}
