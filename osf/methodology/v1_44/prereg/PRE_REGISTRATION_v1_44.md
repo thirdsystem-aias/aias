@@ -1,6 +1,6 @@
 # AIAS™ Methodology: Pre-Registration v1.44 (the bridge on other questions): when AI models change, does a brand jump the same way whatever is asked?
 
-**Revision r1, DRAFT of 2026-12-24.** It becomes locked once the tag `v1.44-prereg-r1` is on origin. No model has been asked anything for this study.
+**Revision r1, lock date 2026-12-24 (US Central).** It is locked once the tag `v1.44-prereg-r1` is on origin. No model has been asked anything for this study.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
