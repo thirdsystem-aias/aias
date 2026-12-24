@@ -71,7 +71,7 @@ V68_PROBES = ("v0.68-prereg-r1", "osf/v68/prereg/probes_v0_68.jsonl")
 V68_CODED = ("7c775196ac87415cebdd471a5e07d98268ac19ff", "osf/v68/data/v68_coded.csv")
 DEPS = []
 
-AGENCY = {"Eucerin", "Jack Daniel's", "Choice Hotels", "IHG", "Nationwide"}      # agency work, past or present (v0.75 section 8)
+AGENCY = {"Eucerin", "Cetaphil", "Jack Daniel's", "Choice Hotels", "IHG", "Nationwide"}      # agency work, past or present (v0.75 section 8; Cetaphil: DEVIATIONS, Entry 1b)
 SUPPLY = {"IHG", "Hilton", "Marriott"}
 PAST = {"Lancôme", "SkinCeuticals", "La Roche-Posay", "CeraVe", "Maybelline", "L'Oréal Paris", "NYX Professional Makeup", "Giorgio Armani Beauty"}   # v0.68 DEVIATIONS Entry 3
 

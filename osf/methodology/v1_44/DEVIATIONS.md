@@ -6,7 +6,7 @@ Every change after the lock gets an entry with its date, whether it was made bef
 
 ### Part A. Conflict-of-interest handling
 
-No brand is added or chosen. The brands are v0.75's: the registries of v0.20, v0.21 and v0.23, and two industries of v0.44. Headphones and cars are out, as in v0.75. §8 of the pre-registration holds v0.68's locked paragraph word for word, the category paragraphs of the statement of December 23, 2026, and the paragraph on the makers of the models. Ten brands of the three tested categories have a declared tie, past or present. They stay in, are marked in the table, and the three figures are repeated without them.
+No brand is added or chosen. The brands are v0.75's: the registries of v0.20, v0.21 and v0.23, and two industries of v0.44. Headphones and cars are out, as in v0.75. §8 of the pre-registration holds v0.68's locked paragraph word for word, the category paragraphs of the statement of December 23, 2026, and the paragraph on the makers of the models. Eleven brands of the three tested categories have a declared tie, past or present. They stay in, are marked in the table, and the three figures are repeated without them.
 
 ### Part B. The drafter's own hostile review
 
@@ -66,6 +66,18 @@ On December 23, 2026 the drafter ran the script that sends the questions once, w
 
 **Checked again with the study's own scripts after the changes:** the power table, now with 29 worlds; the whole made-up run from text to verdicts; the pause, the stop and the resume; the high case.
 
+## Entry 1b (ex ante, 2026-12-23): Cetaphil gets the mark
+
+A check made for v0.75 by another session found an agency tie that the program's earlier lists leave out. Cheil Worldwide is a company in which Samsung Electronics holds shares.
+
+| Fact | Public source, read on December 23, 2026 by that session |
+|---|---|
+| Barbarian, owned by Cheil Worldwide, was named Cetaphil's global digital agency | LBB, November 18, 2020, https://lbbonline.com/news/barbarian-wins-global-cetaphil-digital-business ; MediaPost, November 23, 2020, https://www.mediapost.com/publications/article/358023/cetaphil-taps-barbarian-as-global-digital-agency.html |
+| Barbarian's parent was Cheil Worldwide before that date | MediaPost, March 13, 2018, https://www.mediapost.com/publications/article/315929/barbarian-wins-aor-duties-for-loreals-essie.html |
+| Galderma, Cetaphil's owner, is listed as a client of McKinney, also part of Cheil, from 2025 to "Current" | One agency directory, https://www.agencycompile.com/agencies/mckinney/clients . It doesn't say for which product |
+
+When Barbarian's work ended wasn't found. **Changed, before the lock and before any answer:** the sentence in §8, the mark in the table and in `brands_v1_44.csv`, and the three figures without marked brands, which now leave out Cetaphil too. No question, brand, test, bar or rule changed.
+
 ## Entry 2: the author's decision
 
-Not given yet. The lock waits for it. It has to cover four things: running the study; spend up to $24, with the pause at $20 approved in advance or not; the sentences of the paragraph on the makers of the models that were changed after he approved it for v0.75; and the date of the lock.
+Not given yet. The lock waits for it. It has to cover five things: running the study; the sentence on Cetaphil (Entry 1b); spend up to $24, with the pause at $20 approved in advance or not; the sentences of the paragraph on the makers of the models that were changed after he approved it for v0.75; and the date of the lock.

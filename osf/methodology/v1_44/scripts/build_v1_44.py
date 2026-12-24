@@ -3,7 +3,7 @@
 
 --questions  prereg/probes_v1_44.jsonl and questions_v1_44.md: 24 of v0.75's 36 grid questions a category, cut by rule, and v0.68's six in the three
              tested categories; text unchanged. Hotels and car insurance carry the phase K, so that they form a block of their own
---brands     prereg/brands_v1_44.csv, v0.75's file byte for byte, and names_v1_44.csv, v0.75's list with two rules changed (ANY_CASE)
+--brands     prereg/brands_v1_44.csv, v0.75's file with one mark added (Cetaphil, agency tie), and names_v1_44.csv, v0.75's list with two rules changed (ANY_CASE)
 --parity     prereg/reader_check_v1_44.json: that reader beside v0.68's own codes
 --six        prereg/six_v1_44.csv: v0.68's archived answers in skincare, makeup and premium spirits, read with this study's reader
 
@@ -44,6 +44,21 @@ def questions():
             c = K.V68_SUB[p["substrate"]]
             out.append({"substrate": c, "phase": "B", "probe_id": f"{c}-six-{p['probe_id']}", "brand_id": None, "frame_id": "six", "levels": None, "system": p["system"], "prompt": p["prompt"]})
     return out
+
+
+def brands():
+    """v0.75's list left out an agency tie of Cetaphil. Its row gets the mark; nothing else changes."""
+    out, hit = [], 0
+    for x in show(K.V75, K.V75_FILES["brands"]).decode("utf-8").splitlines(keepends=True):
+        if x.startswith("v0.20,Cetaphil,Cetaphil,"):
+            end = x[len(x.rstrip("\r\n")):]
+            f = x.rstrip("\r\n").split(",")
+            f[5], hit = "1", hit + 1
+            x = ",".join(f) + end
+        out.append(x)
+    if hit != 1:
+        sys.exit("Cetaphil's row not found once")
+    return "".join(out).encode("utf-8")
 
 
 def names():
@@ -104,7 +119,7 @@ if __name__ == "__main__":
         (K.PREREG / "questions_v1_44.md").write_text("\n".join(L), encoding="utf-8")
         print(len(q), "questions,", len({x["prompt"] for x in q}), "different texts")
     elif a == ["--brands"]:
-        (K.PREREG / "brands_v1_44.csv").write_bytes(show(K.V75, K.V75_FILES["brands"]))
+        (K.PREREG / "brands_v1_44.csv").write_bytes(brands())
         (K.PREREG / "names_v1_44.csv").write_bytes(names())
     elif a == ["--six"]:
         rows = six()
