@@ -93,3 +93,7 @@ Made before the lock, before any search number and before any call.
 No brand, question, search term, gate, bar or verdict rule changed. Side runs never have a say in a verdict.
 
 **The window.** Calls may start on December 26, 2026, 06:00 UTC, where the draft had January 4, 2027. The later date came from the queue of studies. What does hold the calls back is the design: three pulls of search numbers at least 20 hours apart, and a gate that is read before any AI is asked. The 52 weeks of the search numbers ended on December 19 and don't move.
+
+## Entry 4 (ex ante, 2026-12-24): a last read before the lock
+
+Another session of Claude (Opus 5.6), which had written none of the kit, compared the text with the code after Entry 3, ran the tests and the dry run again, and read the vendors' prices on their pages. Two dates in the registration had no time zone. §2.4 now says US Central, and the last day of the gate in §4 says UTC, as in the code. Nothing else changed.

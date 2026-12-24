@@ -111,7 +111,7 @@ The starting point is the 244 names of BRAND 2024 in consumer industries. Each w
 
 ### §2.4 Models, settings and window
 
-`claude-fable-5-2` (batch), `gpt-6-astra`, `gemini-4-carbon`. All three are required; if one isn't served when the free check runs, the study waits, and nothing is swapped in. Vendor defaults, at most 16,384 output tokens, no system prompt, independent calls, one fixed random order (seed 790001), search off. An answer counts only if the served model is the one requested or a dated snapshot of it. Calls run between December 26, 2026 and February 26, 2027, after the gate, within 72 hours of the first one.
+`claude-fable-5-2` (batch), `gpt-6-astra`, `gemini-4-carbon`. All three are required; if one isn't served when the free check runs, the study waits, and nothing is swapped in. Vendor defaults, at most 16,384 output tokens, no system prompt, independent calls, one fixed random order (seed 790001), search off. An answer counts only if the served model is the one requested or a dated snapshot of it. Calls run between December 26, 2026 and February 26, 2027 (US Central), after the gate, within 72 hours of the first one.
 
 ## §3 Coding
 
@@ -145,7 +145,7 @@ It takes 47 batches a pull: 188 requests in all, 191 on average in rehearsal and
 
 | Rule | Otherwise |
 |---|---|
-| All three pulls are whole. If they can't be finished, the gate is read when the 260 requests are used or after February 5, 2027 | STOP: SEARCH NUMBERS INCOMPLETE |
+| All three pulls are whole. If they can't be finished, the gate is read when the 260 requests are used or after February 5, 2027 (UTC) | STOP: SEARCH NUMBERS INCOMPLETE |
 | At least 150 brands with both numbers before the check, and at least 130 after it, in at least 12 questions with five or more | STOP: TOO FEW BRANDS |
 | Pulls 1 and 2 agree at 0.80 or more (correlation of places) | STOP: SEARCH NUMBERS NOT STEADY |
 | The link between known and searched, r / √(0.92 × R), has the upper end of its 95% interval under 0.90. R is the reliability of the mean of topic and words, 2w / (1 + w), where w is their correlation before the check; at most 0.90 | STOP: TOO CLOSE TO TELL APART |
