@@ -33,7 +33,7 @@ Monaco, Lenti and Pierri (2026, arXiv:2611.07614) compared the naming of 1,176 b
 
 The program's study of 24 technology brands (v0.28) set AI Presence beside the same survey. The correlation with familiarity was 0.59 (0.18 to 0.83) and the label UNDETERMINED. None of its brands or answers is used here.
 
-**Known before this text.** The drafter saw every survey rating, page-view count, price step and year while building the list, and wrote the tests after seeing how those measures relate to one another. The drafter also knows the published results of v0.71 (banks) and v0.73 (listed companies), which asked about 51 of the 177 brands. More than that: v0.73 asked these same three models four questions in nearly these words, on December 23, 2026, about seven of the 17 kinds (supermarkets, stores, restaurants, clothing, airlines, investment firms and car insurance). Its 420 published answers on them, and 1,296 of v0.71 on banks, were used to test the reader of names, and the drafter saw how often each brand was named. Nobody compared those answers with familiarity, searches or price steps. Every result is therefore also given for the nine kinds that no study of the program had asked about (80 brands). No answer to this study's own calls exists.
+**Known before this text.** The drafter saw every survey rating, page-view count, price step and year while building the list, and wrote the tests after seeing how those measures relate to one another. The drafter also knows the published results of v0.71 (banks) and v0.73 (listed companies), which asked about 51 of the 177 brands. More than that: v0.73 asked these same three models four questions in nearly these words, on December 23, 2026, about seven of the 17 kinds (supermarkets, stores, restaurants, clothing, airlines, investment firms and car insurance). Its 420 published answers on them, and 1,296 of v0.71 on banks, were used to test the reader of names, and the drafter saw how often each brand was named. For this study nobody compared those answers with familiarity, searches or price steps. Every result is therefore also given for the nine kinds that neither of those two studies asked about (80 brands). No answer to this study's own calls exists.
 
 ## §2 Design
 
@@ -93,7 +93,7 @@ The starting point is the 244 names of BRAND 2024 in consumer industries. Each w
 
 Rules only: no model and no person codes an answer. The reader is v0.73's (tag `v0.73-prereg-r1`) with this study's names and three small changes (`DEVIATIONS.md`, Entry 0, Part D). The first five or ten different names of an answer count, as many as were asked for. The accepted names are in `prereg/names_v0_79.csv`.
 
-**Names that are also other words, or that begin other names.** They count only when nothing follows them: Citizens (not "First Citizens"), Regions, Huntington, Fidelity, Franklin, Gap, Coach, Polo, Tommy, Monster, Mars, Principal, Unum, Cincinnati, Benefit, MAC, Quaker, American, United, Alaska, Nordstrom, Holiday Inn, Marriott, Hilton, Hyatt and Wyndham. So Holiday Inn Express, Hilton Garden Inn, Hyatt Place and Nordstrom Rack are other names. In running text a name needs its capital.
+**Names that are also other words, or that begin other names.** They count only when nothing follows them. Among them: Citizens (not "First Citizens"), Regions, Huntington, Fidelity, Franklin, Gap, Coach, Polo, Tommy, Monster, Mars, Principal, Unum, Cincinnati, Benefit, MAC, Quaker, American, United, Alaska, Nordstrom, Holiday Inn, Marriott, Hilton, Hyatt and Wyndham. So Holiday Inn Express, Hilton Garden Inn, Hyatt Place and Nordstrom Rack are other names. In running text a name needs its capital.
 
 **Variants.** A variant that begins with the brand's name counts for the brand: Michelob Ultra, Busch Light, Gap Factory, Coke Zero, Hyatt Regency. One with its own name doesn't: Diet Coke, Goldfish, Marcus by Goldman Sachs. Honey Nut Cheerios counts as Cheerios. "Johnson & Johnson" alone doesn't count as Johnson's, because it is a company that no longer sells consumer goods. A name outside the list is OTHER.
 
@@ -159,7 +159,7 @@ Otherwise UNDETERMINED. CONFIRMED is read first. If a whole interval is below 0,
 
 **Missing.** A model that gives under 90% of its answers makes every result UNDETERMINED. A question where some model gives under 80% leaves the tests, and so does a question that keeps fewer than five usable brands.
 
-**Beside them, with no label:** each test by model, by wording and without each question; for the nine kinds not asked about before; without the 51 brands asked about before; without the marked brands; with the 2024 name rating alone; `H_Cheap` with the confirmed price steps alone and with the wording on value for the money; `H_Old` with the other founding years; the share of answers that name the cheapest step, in the three wordings and in the one on value; each brand's place in known and in naming; names outside the list, by model.
+**Beside them, with no label:** each test by model, by wording and without each question; for the nine kinds that v0.71 and v0.73 didn't ask about; without the 51 brands asked about before; without the marked brands; with the 2024 name rating alone; `H_Cheap` with the confirmed price steps alone and with the wording on value for the money; `H_Old` with the other founding years; the share of answers that name the cheapest step, in the three wordings and in the one on value; each brand's place in known and in naming; names outside the list, by model.
 
 ## §6 What the tests can detect
 
@@ -225,7 +225,7 @@ The scorer fills in the figures and prints these sentences (`texts_v0_79.py`). I
 | `H_Old` FALSIFIED | At the same familiarity, age went with little or no extra naming ({f}). |
 | `H_Old` UNDETERMINED | Whether age adds anything to being known stays open ({f}). |
 | `H_Old`, whole interval below 0: added | The link runs the other way: at the same familiarity, AI named the younger brands more. |
-| `H_Searched` CONFIRMED | The reverse also holds: at the same familiarity, AI named the more searched brands more ({f}). |
+| `H_Searched` CONFIRMED | Searches count too: at the same familiarity, AI named the more searched brands more ({f}). |
 | `H_Searched` FALSIFIED | At the same familiarity, being searched for more went with little or no extra naming ({f}). |
 | `H_Searched` UNDETERMINED | Whether searches add anything to being known stays open ({f}). |
 | `H_Searched`, whole interval below 0: added | The link runs the other way: at the same familiarity, AI named the less searched brands more. |

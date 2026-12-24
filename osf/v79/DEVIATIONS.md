@@ -27,7 +27,7 @@ Every change after the lock gets an entry with its date, whether it was made bef
 | 5 | Terms could be picked to help | One term a brand, fixed now; a second only if the first reads zero |
 | 6 | A topic that is alive but wrong passes unseen | It would, and it is limit 4. Looking the topics up beforehand would cost 177 requests |
 | 7 | The price steps are the drafter's opinion | Each has a source or says that it has none, and the test is given with the confirmed ones alone |
-| 8 | The drafter has seen these models answer half of the questions | Said in §1. Every result is also given for the nine kinds not asked about before |
+| 8 | The drafter has seen these models answer half of the questions | Said in §1. Every result is also given for the nine kinds that those two studies didn't ask about |
 | 9 | A brand's regional reach isn't held constant | An AI that passes over regional names passes no test falsely (§6) |
 
 ### Part C. Seen before the lock

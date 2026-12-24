@@ -27,7 +27,7 @@ T = {
         "FALSIFIED": "At the same familiarity, age went with little or no extra naming ({f}).",
         "UNDETERMINED": "Whether age adds anything to being known stays open ({f})."},
     "H_Searched": {
-        "CONFIRMED": "The reverse also holds: at the same familiarity, AI named the more searched brands more ({f}).",
+        "CONFIRMED": "Searches count too: at the same familiarity, AI named the more searched brands more ({f}).",
         "FALSIFIED": "At the same familiarity, being searched for more went with little or no extra naming ({f}).",
         "UNDETERMINED": "Whether searches add anything to being known stays open ({f})."},
     "H_Known": {
@@ -83,7 +83,7 @@ def outcome(r, n=None, when="January or February 2027"):
 
 def gate_text(g):
     c = g.get("corrected")
-    link = f"a link of {c[0]:.2f}, 95% interval {c[1]:.2f} to {c[2]:.2f}, after allowing for noise" if c else ""
+    link = "a link of {:.2f}, 95% interval {:.2f} to {:.2f}, after allowing for noise".format(*(min(x, 1) for x in c)) if c else ""
     return GATE[g["result"]].format(link=link, brands=g["brands_used"], questions=g["questions"], agreement=f"{g['agreement_of_the_pulls']:.2f}")
 
 
