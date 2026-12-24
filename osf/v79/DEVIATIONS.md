@@ -64,6 +64,19 @@ Of 60 steps that rested on knowledge or trade terms, a page confirms 44, partly 
 | S7 | A link above 1 was printed as 1.00 | "1.00 or more" |
 | S8 | No row for Courtyard; owners with a mark not named | Row and sentence added |
 
-**Not taken over:** nothing. **Different in detail:** seven brands whose topic is a company or a long name were asked for in words only in r1. Five of them now have a topic too, so that the check works for them. The words for ambiguous names are the drafter's choice, and nobody separate has read them.
+**Not taken over:** nothing. **Different in detail:** seven brands whose topic is a company or a long name were asked for in words only in r1. Five of them now have a topic too, so that the check works for them. The words for ambiguous names are the drafter's choice, read by the reviewer in the second look (Entry 2).
 
 **Papers in §1.** Both PDFs were opened on December 24, 2026. The figures quoted are in them: 1,176 brands, four sectors, 0.87 and 0.89 (Monaco et al., Table C.2); six models, five categories, search interest the strongest, "little systematic relationship", two of five (Malthouse et al.). "A survey-based measure" was taken out, because the paper says BrandZ salience and doesn't say how it is made.
+
+## Entry 2 (ex ante, 2026-12-24): second look before the lock
+
+The same reviewer read revision r2. His own program for `H_Closer` gave the same figures and labels in 300 of 300 made-up worlds, and the order of the brands didn't depend on the quarter of a point used in the joins. No search number was requested and no AI was asked.
+
+| Found | Change |
+|---|---|
+| The gate counted files, and a request that failed three times leaves one. It could be read for good with a question missing | Only requests that came back whole count, for the gate and before the next pull. Until the cap or the last day the gate refuses, and then it says STOP: SEARCH NUMBERS INCOMPLETE. Tested |
+| Ten plain words also find something else, or hold a hyphen that Google may read as "exclude" | Raymond James, Truist, Prudential, The Hartford, Cincinnati, American Eagle, Sherwin-Williams, Coca-Cola, Oral-B and Chick-fil-A changed. The first three count as ambiguous now. The power and gate tables were run again |
+| Words with a second word may find far fewer searches | Said in §4, with two rows in the gate's table |
+| STOP: TOO FEW BRANDS printed one count of two | Both are printed |
+| "Added little" when the bar is 0.30 | "Added less than 0.30" |
+| The revision is r3 and the tag says r1 | Explained in the header |

@@ -83,7 +83,7 @@ class Registry(unittest.TestCase):
         self.assertEqual([t["brand"] for t in T if t["term"] == t["words"]], ["Busch", "Lactaid"])
         for t in T:
             self.assertRegex(t["term"], r"^/[mg]/[0-9a-z_]+$" if t["kind"] == "topic" else r"^[a-z ]+$", t["brand"])
-            self.assertRegex(t["words"], r"^[a-z0-9&' .-]+$", t["brand"])
+            self.assertRegex(t["words"], r"^[a-z0-9&' .]+$", t["brand"])      # no hyphen: it may mean "exclude"
 
     def test_every_price_step_and_year_has_a_source_or_says_that_it_has_none(self):
         s = R.read("sources_v0_79.csv")
@@ -457,18 +457,29 @@ class Gate(unittest.TestCase):
             self.assertEqual(n.run("pull", "--n", "2", day=6)[0], 0)
             self.assertIn("closed", n.run("pull", "--n", "1", day=6)[1])
 
-    def test_holes(self):
-        """One topic pull missing costs nothing; the pull of words missing costs the question its check, so its brands leave."""
-        for hole, lost in ((1, 0), (3, 9)):
+    def test_a_failed_request_is_no_whole_pull(self):
+        """It leaves a file. Neither the next pull nor the gate may count it."""
+        for hole in (1, 3):
             with tempfile.TemporaryDirectory() as d:
                 n = Net(d)
                 n.run("size")
                 J = json.loads((n.d / "data/v79_bundles.json").read_text())
-                for i in (1, 2, 3):
-                    n.write("fail", [J["terms"][J["bundles"]["hotels"][0][0]]["terms"][i - 1]] if i == hole else [])
+                bad = [J["terms"][J["bundles"]["hotels"][0][0]]["terms"][hole - 1]]
+                for i in range(1, hole + 1):
+                    n.write("fail", bad if i == hole else [])
                     n.run("pull", "--n", str(i), day=4 + i)
-                n.run("gate", day=9)
-                self.assertEqual(176 - n.gate()["brands_with_both_numbers"], lost)
+                self.assertEqual(len(list((n.d / f"data/searches/pull{hole}").glob("*.json"))), 47)
+                if hole == 1:
+                    self.assertIn("isn't whole", n.run("pull", "--n", "2", day=6)[1])
+                    continue
+                c, o = n.run("gate", day=9)
+                self.assertEqual(c, 2)
+                self.assertIn("pull 3 isn't whole", o)
+                self.assertFalse((n.d / "data/v79_gate.json").exists())
+                n.write("fail", [])
+                self.assertEqual(n.run("pull", "--n", "3", day=9)[0], 0)
+                self.assertEqual(n.run("gate", day=9)[0], 0)
+                self.assertEqual(n.gate()["brands_with_both_numbers"], 176)
 
     def test_the_cap_holds(self):
         with tempfile.TemporaryDirectory() as d:

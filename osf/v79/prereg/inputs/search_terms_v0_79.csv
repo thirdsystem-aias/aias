@@ -24,7 +24,7 @@ home stores,Home Depot,/m/01zj1t,topic,Q864407,The Home Depot,home depot,,0
 home stores,Lowe's,/m/037922,topic,Q1373493,Lowe's,lowes,,0
 home stores,HomeGoods,/m/026gmzt,topic,Q5887941,HomeGoods,homegoods,,0
 home stores,Wayfair,/m/02x44_z,topic,Q3540193,Wayfair,wayfair,,0
-home stores,Sherwin-Williams,/m/073wzx,topic,Q48881,Sherwin-Williams,sherwin-williams,,0
+home stores,Sherwin-Williams,/m/073wzx,topic,Q48881,Sherwin-Williams,sherwin williams,,0
 home stores,Tractor Supply,/m/0378_f,topic,Q15109925,Tractor Supply Company,tractor supply,,0
 banks,Bank of America,/m/01yx7f,topic,Q487907,Bank of America,bank of america,,0
 banks,Wells Fargo,/m/01kdws,topic,Q744149,Wells Fargo,wells fargo,,0
@@ -36,7 +36,7 @@ banks,PNC,/m/04nfwb,topic,Q38928,PNC Financial Services,pnc bank,,0
 banks,Citizens,/m/035ks0,topic,Q5122694,Citizens Financial Group,citizens bank,,1
 banks,Ally,/m/06dmpk,topic,Q2032800,Ally Financial,ally bank,,1
 banks,Fifth Third Bank,/m/0479p3,topic,Q1411810,Fifth Third Bank,fifth third bank,,0
-banks,Truist,/m/04vrhz,topic,Q795486,Truist Financial,truist,,0
+banks,Truist,/m/04vrhz,topic,Q795486,Truist Financial,truist bank,,1
 banks,KeyBank,/m/07j0sp,topic,Q1740314,KeyBank,keybank,,0
 banks,Huntington,/m/026ms7d,topic,Q798819,Huntington Bancshares,huntington bank,,1
 banks,M&T Bank,/m/03vytj,topic,Q3272257,M&T Bank,m&t bank,,0
@@ -50,7 +50,7 @@ investment firms,Morgan Stanley,/m/0jvs0,topic,Q334204,Morgan Stanley,morgan sta
 investment firms,Merrill Lynch,/m/01kb4x,topic,Q334122,Merrill,merrill lynch,,0
 investment firms,Ameriprise Financial,/m/077qlb,topic,Q2843129,Ameriprise Financial,ameriprise financial,,0
 investment firms,Franklin Templeton Investments,/m/04ds24,topic,Q744683,Franklin Templeton Investments,franklin templeton,,0
-investment firms,Raymond James,/m/03p31c0,topic,Q7298901,Raymond James Financial,raymond james,,0
+investment firms,Raymond James,/m/03p31c0,topic,Q7298901,Raymond James Financial,raymond james financial,,1
 investment firms,Blackrock,/m/06qnpn,topic,Q219635,BlackRock,blackrock,,0
 investment firms,Northern Trust,/m/0c0vmt,topic,Q970695,Northern Trust,northern trust,,0
 investment firms,State Street,/m/06nlq,topic,Q2037125,State Street Corporation,state street bank,,1
@@ -64,7 +64,7 @@ restaurants,Wendy's,/m/086zn,topic,Q550258,Wendy's,wendys,,0
 restaurants,Taco Bell,/m/09cg6,topic,Q752941,Taco Bell,taco bell,,0
 restaurants,Dunkin',/m/02ccc5,topic,Q847743,Dunkin',dunkin,,0
 restaurants,Pizza Hut,/m/09cfq,topic,Q191615,Pizza Hut,pizza hut,,0
-restaurants,Chick-fil-A,/m/02cctq,topic,Q491516,Chick-fil-A,chick-fil-a,,0
+restaurants,Chick-fil-A,/m/02cctq,topic,Q491516,Chick-fil-A,chick fil a,,0
 restaurants,Chipotle,/m/01b566,topic,Q465751,Chipotle Mexican Grill,chipotle,,0
 restaurants,Olive Garden,/m/02_vn6,topic,Q3045312,Olive Garden,olive garden,,0
 restaurants,Popeyes,/m/03sqmf,topic,Q1330910,Popeyes,popeyes,,0
@@ -72,7 +72,7 @@ restaurants,Panera Bread,/m/03pk18,topic,Q7130852,Panera Bread,panera bread,,0
 restaurants,Texas Roadhouse,/m/0b1cnr,topic,Q7707945,Texas Roadhouse,texas roadhouse,,0
 restaurants,Jack In The Box,/m/0168fd,topic,Q1538507,Jack in the Box,jack in the box,,0
 restaurants,Dutch Bros,/m/05q6535,topic,Q5317253,Dutch Bros. Coffee,dutch bros,,0
-soft drinks,Coca-Cola,/m/01yvs,topic,Q2813,Coca-Cola,coca-cola,"two topics on Wikidata, the older one taken",0
+soft drinks,Coca-Cola,/m/01yvs,topic,Q2813,Coca-Cola,coca cola,"two topics on Wikidata, the older one taken",0
 soft drinks,Pepsi,/m/064d7,topic,Q47719,Pepsi,pepsi,,0
 soft drinks,Mountain Dew,/m/0dp88,topic,Q896,Mountain Dew,mountain dew,,0
 soft drinks,Dr Pepper,/m/01k_xm,topic,Q623561,Dr Pepper,dr pepper,,0
@@ -100,12 +100,12 @@ clothing,Tommy Hilfiger,/m/0b6p4fq,topic,Q634881,Tommy Hilfiger B.V.,tommy hilfi
 clothing,New Balance,/m/08dr90,topic,Q742988,New Balance,new balance,,0
 clothing,Polo Ralph Lauren,/m/04lg33,topic,Q1641437,Ralph Lauren Corporation,ralph lauren,the topic is the company with all its labels,0
 clothing,The North Face,/m/04n92b,topic,Q152784,"The North Face, Inc.",the north face,,0
-clothing,American Eagle Outfitters,/m/034zyt,topic,Q2842931,American Eagle Outfitters,american eagle outfitters,,0
+clothing,American Eagle Outfitters,/m/034zyt,topic,Q2842931,American Eagle Outfitters,american eagle,,0
 clothing,Timberland,/m/05kv16,topic,Q1539185,The Timberland Company,timberland boots,,1
 clothing,Michael Kors,/m/0775qkt,topic,Q134612138,Michael Kors,michael kors,the brand; the article is about its owner,0
 clothing,Coach,/m/0s9mxly,topic,Q727697,Coach,coach purse,,1
 personal care,Colgate,/m/02q67s7,topic,Q2523492,Colgate,colgate toothpaste,,0
-personal care,Oral-B,/m/08ztxp,topic,Q1987067,Oral-B,oral-b,,0
+personal care,Oral-B,/m/08ztxp,topic,Q1987067,Oral-B,oral b,,0
 personal care,Gillette,/m/0yf2y14,topic,Q503592,Gillette,gillette,,0
 personal care,Old Spice,/m/024g32,topic,Q2325626,Old Spice,old spice,,0
 personal care,Listerine,/m/04qr2,topic,Q944073,Listerine,listerine,,0
@@ -131,11 +131,11 @@ car and home insurance,GEICO,/m/02r95v,topic,Q1498689,GEICO,geico,,0
 car and home insurance,Progressive,/m/032v2q,topic,Q7248721,Progressive Corporation,progressive insurance,,1
 car and home insurance,Allstate,/m/03ct7b,topic,Q2645636,Allstate,allstate,,0
 car and home insurance,Travelers,/m/065d4n,topic,Q942471,The Travelers Companies,travelers insurance,,1
-car and home insurance,The Hartford,/m/0b5_ns,topic,Q444110,The Hartford,the hartford,,1
-car and home insurance,Cincinnati,/m/06w9pv,topic,Q5120253,Cincinnati Financial,cincinnati insurance,,1
+car and home insurance,The Hartford,/m/0b5_ns,topic,Q444110,The Hartford,the hartford insurance,,1
+car and home insurance,Cincinnati,/m/06w9pv,topic,Q5120253,Cincinnati Financial,cincinnati insurance company,,1
 car and home insurance,Chubb,/m/04d8hf,topic,Q1089060,Chubb Corp.,chubb insurance,,1
 life insurance,Aflac,/m/01xs7c,topic,Q26311,Aflac,aflac,,0
-life insurance,Prudential (US),/m/04fd36,topic,Q2114414,Prudential Financial,prudential,,0
+life insurance,Prudential (US),/m/04fd36,topic,Q2114414,Prudential Financial,prudential insurance,,1
 life insurance,Metlife,/m/03kt1t,topic,Q607131,MetLife,metlife,,0
 life insurance,Transamerica,/m/03y8t4,topic,Q1567477,Transamerica Corporation,transamerica,,0
 life insurance,Principal,/m/05rj10,topic,Q3403513,Principal Financial Group,principal financial,,1

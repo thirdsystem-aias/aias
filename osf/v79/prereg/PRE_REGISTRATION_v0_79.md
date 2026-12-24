@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.79 (known by people, named by AI): does what people know tell us more than what they search for, and which of the two goes closer with naming?
 
-**Revision r2, draft of December 24, 2026, after a separate review.** No model has been asked anything for this study, and no search number has been requested.
+**Revision r3, draft of December 24, 2026, after a separate review and a second look.** No model has been asked anything for this study, and no search number has been requested.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -17,7 +17,7 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 | Brands | 177, of which 82 have a price step |
 | Order | Lock and deposit; search numbers and the gate; answers only if the gate says GO; one scoring |
 | Cost | Search numbers: $0, about 191 of the plan's requests and never more than 260. Answers: $5.04 at what v0.73 really used, $9.02 expected, $20.22 high. Pause at $20, hard stop at $24 |
-| Lock | Tag `v0.79-prereg-r1` on origin, then an anchor file and a deposit at OSF `ec6wh`, folder `v79`, before the first request |
+| Lock | Tag `v0.79-prereg-r1` on origin (the number in the tag counts locks, and this is the first), then an anchor file and a deposit at OSF `ec6wh`, folder `v79`, before the first request |
 
 ## §0 Plain summary
 
@@ -25,7 +25,7 @@ People know some brands well and others hardly at all. AI assistants name some b
 
 A survey from the United States gives the familiarity. Google gives the searches. Three AI models are asked for hotels, banks, beers and 14 other kinds of business. If familiarity and searches turn out to be nearly the same thing for these brands, the study stops before any AI is asked.
 
-**What it can tell.** It depends on how different the two are. If familiarity and searches are tied at 0.6 and AI follows searches alone, the study says that searches are closer in 90% of made-up worlds. If AI follows what people know, it says that the survey adds something in 100%, and that it is closer in 82%. At a tie of 0.8 those three fall to 30%, 74% and 27%, and the study then mostly stops at the gate. For cheap brands it sees only a clear tilt.
+**What it can tell.** It depends on how different the two are. If familiarity and searches are tied at 0.6 and AI follows searches alone, the study says that searches are closer in 90% of made-up worlds. If AI follows what people know, it says that the survey adds something in 100%, and that it is closer in 81%. At a tie of 0.8 those three fall to 30%, 73% and 27%, and the study then mostly stops at the gate. For cheap brands it sees only a clear tilt.
 
 ## §1 Context
 
@@ -128,7 +128,7 @@ Rules only: no model and no person codes an answer. The reader is v0.73's (tag `
 **Two ways of asking, fixed now** (`prereg/inputs/search_terms_v0_79.csv`). A Google topic is Google's own judgment of what a search is about. A topic can be alive and still be the wrong one, or nearly empty. So every brand is asked for twice: by topic, and in plain words.
 
 - **Topic.** 174 topics come from the brand's entry in Wikidata, so that "Delta" is the airline. If an entry lists two, the older one is used. The reviewer read the Wikidata pages of 170 and found each on the page of the right company or brand. That doesn't show how Google fills them.
-- **Words.** The brand's name, or the name with a second word where it means other things ("delta airlines", "chase bank", "subway restaurant"). Such words find fewer searches than the brand has.
+- **Words.** The brand's name, or the name with a second word where it means other things ("delta airlines", "chase bank", "subway restaurant"). Such words find fewer searches than the brand has, some of them far fewer ("gap store", "coach purse", "spam meat", "burlington coat factory"). Others also find something else: "citizens bank", "us bank" and "wells fargo" find stadiums or arenas too. Hyphens are left out, because Google may read them as "exclude".
 - **Busch and Lactaid** have no topic and are asked for in the same words each time, so they have no check. **Mars** has no term: the topic is the bar, and the survey showed a name that most people take for the company.
 - **Owners.** For ten brands the topic is a company or carries a long name: Levi's, Gap (whose owner also has Old Navy), Hershey's, U.S. Bank, Tyson, Estée Lauder, JP Morgan (whose owner also has Chase), Ralph Lauren, Marriott and Hilton. In words, "marriott" also finds sister chains such as Courtyard, which is in the same question.
 
@@ -136,7 +136,7 @@ Rules only: no model and no person codes an answer. The reader is v0.73's (tag `
 
 1. *Sizing pull, by topic.* Batches in alphabetical order, each with the largest brand of the one before. Brands that read zero are asked among themselves. If a topic is empty, the brand's words are asked beside the largest brand of the question, and then among the rest. A brand saved in this way is asked for in words in all three pulls. If its words read zero too, it has no search number.
 2. *Three pulls that count,* at least 20 hours apart. **Pulls 1 and 2 use the topics, pull 3 the words.** Batches go in order of size, and each shares its first brand with the end of the one before. The ratio of the shared brand's 52-week sums puts both on one scale. A shared brand that reads zero on one side is taken as a quarter of a point a week there. If it reads zero on both, the next batches rank below.
-3. In each pull a brand gets its place within its question, from 0 to 1. The place by topic is the mean of pulls 1 and 2, or the one there is. A question with a missing batch isn't used from that pull.
+3. In each pull a brand gets its place within its question, from 0 to 1. The place by topic is the mean of pulls 1 and 2, and the next pull starts only when the one before is whole. A request that failed is asked again.
 4. **The check.** A brand whose places by topic and by words differ by more than a third of its question leaves the tests that use searches, and is listed. For the rest, **searched** is the mean of the two places.
 
 It takes 47 batches a pull: 188 requests in all, 191 on average in rehearsal and 216 at most. The script never sends more than 260 and leaves 28 in the plan. It refuses to send anything before 15:00 Central on December 24, 2026, and until the operator records that the third pull of v0.67 is done, because both studies use one allowance.
@@ -160,19 +160,23 @@ A stop is reported with its registered text (§7), and no model is asked. A bran
 |---|---|---|---|---|---|---|---|---|---|
 | 0.5 | 100% | 0% | 0% | 0% | 0.54 | 0.84 | 164 |  | 191 |
 | 0.6 | 100% | 0% | 0% | 0% | 0.64 | 0.85 | 164 |  | 191 |
-| 0.7 | 93% | 7% | 0% | 0% | 0.74 | 0.85 | 165 |  | 191 |
-| 0.75 | 73% | 27% | 0% | 0% | 0.79 | 0.86 | 166 |  | 191 |
+| 0.7 | 92% | 8% | 0% | 0% | 0.74 | 0.85 | 165 |  | 191 |
+| 0.75 | 72% | 28% | 0% | 0% | 0.79 | 0.86 | 165 |  | 191 |
 | 0.8 | 37% | 63% | 0% | 0% | 0.84 | 0.86 | 166 |  | 191 |
 | 0.85 | 2% | 98% | 0% | 0% | 0.89 | 0.86 | 167 |  | 191 |
 | 0.9 | 0% | 100% | 0% | 0% | 0.94 | 0.87 | 167 |  | 191 |
 | 0.95 | 0% | 100% | 0% | 0% | 0.99 | 0.88 | 169 |  | 191 |
 | 0.7, noisy counts (0.4) | 82% | 8% | 0% | 10% | 0.74 | 0.79 | 158 |  | 192 |
-| 0.7, sizes far apart (2.5) | 97% | 3% | 0% | 0% | 0.73 | 0.80 | 159 |  | 207 |
+| 0.7, sizes far apart (2.5) | 98% | 2% | 0% | 0% | 0.73 | 0.79 | 159 |  | 207 |
 | 0.6, 5% of topics wrong | 100% | 0% | 0% | 0% | 0.65 | 0.78 | 158 | 53% | 192 |
 | 0.6, 10% of topics wrong | 99% | 1% | 0% | 0% | 0.66 | 0.72 | 152 | 50% | 193 |
-| 0.7, 10% of topics wrong | 71% | 29% | 0% | 0% | 0.76 | 0.73 | 153 | 51% | 193 |
-| 0.6, 20% of topics wrong | 79% | 12% | 9% | 0% | 0.69 | 0.61 | 141 | 47% | 195 |
-| 0.6, poor words (0.9) | 89% | 4% | 7% | 0% | 0.67 | 0.66 | 142 |  | 191 |
+| 0.7, 10% of topics wrong | 71% | 28% | 1% | 0% | 0.76 | 0.73 | 153 | 51% | 193 |
+| 0.6, 20% of topics wrong | 77% | 14% | 9% | 0% | 0.69 | 0.61 | 141 | 47% | 195 |
+| 0.6, poor words (0.9) | 88% | 4% | 8% | 0% | 0.67 | 0.66 | 141 |  | 191 |
+| 0.7, words with a second word find 10 times fewer | 70% | 30% | 0% | 0% | 0.78 | 0.74 | 151 |  | 191 |
+| 0.7, words with a second word find 30 times fewer | 54% | 45% | 1% | 0% | 0.79 | 0.70 | 146 |  | 191 |
+
+When words with a second word find far fewer searches, the gate stops more often, as the last two rows show. In the second look's own worlds such words made no AI that follows searches alone pass `H_Adds` (100 worlds).
 
 The check catches only part of the wrong topics. The rest are averaged with their words, and §6 shows what is left of the harm. How many topics are really wrong isn't known.
 
@@ -206,50 +210,50 @@ Made-up answers on the real list, through the scorer's own statistics (`power_v0
 
 | Made-up AI | `H_Adds` | `H_Closer` | `H_Cheap` | `H_Liked` | `H_Old` | `H_Searched` | `H_Known` |
 |---|---|---|---|---|---|---|---|
-| random: its own taste only | 1 / 5 / 94 | 2 / 97 / 1 | 0 / 32 / 68 | 1 / 36 / 64 | 3 / 33 / 64 | 2 / 45 / 54 | 0 / 4 / 96 |
-| follows fame, loosely | 91 / 8 / 0 | 43 / 57 / 0 | 0 / 37 / 62 | 0 / 38 / 61 | 2 / 29 / 69 | 0 / 53 / 47 | 44 / 56 / 0 |
-| follows fame | 100 / 0 / 0 | 82 / 18 / 0 | 0 / 54 / 46 | 0 / 35 / 65 | 0 / 36 / 64 | 0 / 59 / 41 | 100 / 0 / 0 |
+| random: its own taste only | 1 / 5 / 93 | 2 / 97 / 1 | 0 / 32 / 68 | 1 / 36 / 64 | 3 / 33 / 64 | 2 / 46 / 52 | 0 / 4 / 96 |
+| follows fame, loosely | 92 / 8 / 0 | 43 / 57 / 0 | 0 / 37 / 62 | 0 / 38 / 61 | 2 / 29 / 69 | 0 / 53 / 47 | 44 / 56 / 0 |
+| follows fame | 100 / 0 / 0 | 81 / 19 / 0 | 0 / 54 / 46 | 0 / 35 / 65 | 0 / 36 / 64 | 0 / 59 / 41 | 100 / 0 / 0 |
 | follows fame closely | 100 / 0 / 0 | 99 / 1 / 0 | 0 / 81 / 19 | 0 / 38 / 62 | 0 / 45 / 54 | 0 / 74 / 26 | 100 / 0 / 0 |
-| fame, and never names the little known | 100 / 0 / 0 | 86 / 14 / 0 | 0 / 48 / 52 | 0 / 33 / 67 | 1 / 30 / 69 | 0 / 58 / 42 | 100 / 0 / 0 |
-| fame, and passes over regional names | 100 / 0 / 0 | 80 / 20 / 0 | 0 / 56 / 44 | 0 / 36 / 64 | 0 / 30 / 69 | 0 / 64 / 36 | 100 / 0 / 0 |
-| follows searches only (tied to fame 0.6) | 0 / 32 / 68 | 0 / 10 / 90 | 0 / 39 / 61 | 0 / 36 / 64 | 1 / 36 / 63 | 100 / 0 / 0 | 39 / 61 / 0 |
-| follows searches only (tied 0.8) | 0 / 57 / 42 | 0 / 70 / 30 | 0 / 49 / 51 | 0 / 35 / 65 | 1 / 31 / 68 | 73 / 27 / 0 | 98 / 2 / 0 |
-| searches and fame in equal parts (tied 0.6) | 85 / 15 / 0 | 1 / 99 / 0 | 0 / 55 / 45 | 0 / 38 / 62 | 0 / 31 / 68 | 74 / 26 / 0 | 100 / 0 / 0 |
-| searches and fame in equal parts (tied 0.8) | 21 / 79 / 0 | 0 / 100 / 0 | 0 / 61 / 39 | 0 / 40 / 60 | 0 / 37 / 63 | 6 / 94 / 0 | 100 / 0 / 0 |
-| follows fame (tied 0.8 to searches) | 74 / 26 / 0 | 27 / 73 / 0 | 0 / 49 / 51 | 0 / 40 / 60 | 1 / 33 / 66 | 0 / 75 / 25 | 100 / 0 / 0 |
-| mostly searches, a little fame (tied 0.6) | 6 / 79 / 15 | 0 / 50 / 50 | 0 / 46 / 54 | 0 / 35 / 65 | 1 / 33 / 67 | 99 / 1 / 0 | 85 / 15 / 0 |
-| mostly fame, a little search (tied 0.6) | 100 / 0 / 0 | 20 / 80 / 0 | 0 / 60 / 40 | 0 / 38 / 62 | 1 / 34 / 65 | 24 / 76 / 0 | 100 / 0 / 0 |
-| follows sales only | 88 / 12 / 0 | 35 / 65 / 0 | 1 / 40 / 59 | 0 / 36 / 64 | 1 / 33 / 66 | 0 / 55 / 45 | 36 / 64 / 0 |
-| follows sales only, cheap brands sell more | 88 / 12 / 0 | 40 / 60 / 0 | 0 / 0 / 100 | 0 / 35 / 65 | 0 / 28 / 71 | 0 / 52 / 48 | 34 / 66 / 0 |
-| follows web chatter only | 86 / 13 / 2 | 40 / 60 / 0 | 1 / 55 / 44 | 0 / 36 / 64 | 36 / 60 / 4 | 0 / 37 / 63 | 8 / 92 / 0 |
-| follows premium press only | 1 / 2 / 97 | 1 / 96 / 3 | 96 / 4 / 0 | 2 / 44 / 54 | 2 / 32 / 66 | 2 / 46 / 52 | 0 / 2 / 98 |
-| follows fame, survey poorer than thought (0.70) | 100 / 0 / 0 | 54 / 46 / 0 | 0 / 50 / 50 | 0 / 35 / 65 | 1 / 33 / 66 | 6 / 90 / 5 | 100 / 0 / 0 |
-| fame, plus what people like, a little | 100 / 0 / 0 | 90 / 10 / 0 | 0 / 55 / 45 | 39 / 61 / 0 | 1 / 52 / 47 | 0 / 62 / 38 | 100 / 0 / 0 |
-| fame, plus what people like | 100 / 0 / 0 | 98 / 2 / 0 | 0 / 54 / 46 | 100 / 0 / 0 | 2 / 77 / 21 | 0 / 67 / 33 | 100 / 0 / 0 |
-| fame, and passes over cheap, a little | 96 / 4 / 0 | 60 / 40 / 0 | 38 / 62 / 1 | 0 / 38 / 62 | 1 / 34 / 65 | 0 / 57 / 43 | 87 / 13 / 0 |
-| fame, and passes over cheap | 98 / 2 / 0 | 53 / 47 / 0 | 92 / 8 / 0 | 0 / 40 / 60 | 0 / 34 / 66 | 0 / 55 / 45 | 80 / 20 / 0 |
-| fame, passes over cheap in shops only | 99 / 1 / 0 | 70 / 30 / 0 | 2 / 92 / 6 | 0 / 33 / 67 | 2 / 46 / 52 | 0 / 61 / 39 | 99 / 1 / 0 |
-| fame, passes over fast food and dollar stores | 98 / 2 / 0 | 62 / 38 / 0 | 5 / 91 / 4 | 0 / 43 / 57 | 0 / 16 / 84 | 0 / 59 / 40 | 97 / 3 / 0 |
-| fame, plus prestigious names, minus fast food and dollar stores | 98 / 2 / 0 | 63 / 37 / 0 | 18 / 81 / 1 | 0 / 39 / 61 | 0 / 29 / 71 | 0 / 62 / 38 | 98 / 2 / 0 |
-| searches only, dear brands searched more | 0 / 25 / 74 | 0 / 8 / 92 | 14 / 81 / 6 | 0 / 40 / 60 | 1 / 30 / 68 | 100 / 0 / 0 | 7 / 93 / 0 |
-| fame, plus old, a little | 100 / 0 / 0 | 72 / 28 / 0 | 0 / 61 / 39 | 0 / 53 / 46 | 96 / 4 / 0 | 0 / 56 / 44 | 99 / 1 / 0 |
-| fame, plus old | 100 / 0 / 0 | 80 / 20 / 0 | 0 / 79 / 21 | 0 / 66 / 34 | 100 / 0 / 0 | 0 / 54 / 46 | 100 / 0 / 0 |
-| true fame, older than the panel's, a little (0.2) | 100 / 0 / 0 | 86 / 14 / 0 | 0 / 65 / 35 | 0 / 48 / 52 | 65 / 34 / 0 | 0 / 60 / 40 | 100 / 0 / 0 |
-| true fame, older than the panel's (0.45) | 100 / 0 / 0 | 89 / 11 / 0 | 0 / 88 / 12 | 0 / 67 / 33 | 100 / 0 / 0 | 0 / 61 / 39 | 100 / 0 / 0 |
-| random, 10% of topics wrong | 1 / 8 / 90 | 2 / 96 / 1 | 0 / 32 / 68 | 2 / 36 / 62 | 2 / 28 / 70 | 2 / 50 / 48 | 0 / 4 / 96 |
-| searches only (tied 0.6), 5% of topics wrong | 0 / 40 / 60 | 0 / 18 / 82 | 0 / 38 / 62 | 0 / 37 / 63 | 2 / 28 / 70 | 100 / 0 / 0 | 38 / 62 / 0 |
+| fame, and never names the little known | 100 / 0 / 0 | 85 / 15 / 0 | 0 / 48 / 52 | 0 / 33 / 67 | 1 / 30 / 69 | 0 / 58 / 42 | 100 / 0 / 0 |
+| fame, and passes over regional names | 100 / 0 / 0 | 79 / 21 / 0 | 0 / 56 / 44 | 0 / 36 / 64 | 0 / 30 / 69 | 0 / 63 / 37 | 100 / 0 / 0 |
+| follows searches only (tied to fame 0.6) | 0 / 31 / 69 | 0 / 10 / 90 | 0 / 39 / 61 | 0 / 36 / 64 | 1 / 36 / 63 | 100 / 0 / 0 | 39 / 61 / 0 |
+| follows searches only (tied 0.8) | 0 / 57 / 43 | 0 / 70 / 30 | 0 / 49 / 51 | 0 / 35 / 65 | 1 / 31 / 68 | 73 / 27 / 0 | 98 / 2 / 0 |
+| searches and fame in equal parts (tied 0.6) | 84 / 16 / 0 | 0 / 99 / 0 | 0 / 55 / 45 | 0 / 38 / 62 | 0 / 31 / 68 | 73 / 27 / 0 | 100 / 0 / 0 |
+| searches and fame in equal parts (tied 0.8) | 22 / 78 / 0 | 0 / 100 / 0 | 0 / 61 / 39 | 0 / 40 / 60 | 0 / 37 / 63 | 6 / 94 / 0 | 100 / 0 / 0 |
+| follows fame (tied 0.8 to searches) | 73 / 27 / 0 | 27 / 73 / 0 | 0 / 49 / 51 | 0 / 40 / 60 | 1 / 33 / 66 | 0 / 75 / 25 | 100 / 0 / 0 |
+| mostly searches, a little fame (tied 0.6) | 6 / 78 / 15 | 0 / 50 / 50 | 0 / 46 / 54 | 0 / 35 / 65 | 1 / 33 / 67 | 99 / 1 / 0 | 85 / 15 / 0 |
+| mostly fame, a little search (tied 0.6) | 100 / 0 / 0 | 19 / 81 / 0 | 0 / 60 / 40 | 0 / 38 / 62 | 1 / 34 / 65 | 25 / 75 / 0 | 100 / 0 / 0 |
+| follows sales only | 88 / 12 / 0 | 34 / 66 / 0 | 1 / 40 / 59 | 0 / 36 / 64 | 1 / 33 / 66 | 0 / 56 / 43 | 36 / 64 / 0 |
+| follows sales only, cheap brands sell more | 88 / 12 / 0 | 39 / 61 / 0 | 0 / 0 / 100 | 0 / 35 / 65 | 0 / 28 / 71 | 0 / 51 / 49 | 34 / 66 / 0 |
+| follows web chatter only | 85 / 13 / 2 | 40 / 60 / 0 | 1 / 55 / 44 | 0 / 36 / 64 | 36 / 60 / 4 | 0 / 37 / 63 | 8 / 92 / 0 |
+| follows premium press only | 1 / 2 / 97 | 1 / 96 / 3 | 96 / 4 / 0 | 2 / 44 / 54 | 2 / 32 / 66 | 2 / 47 / 52 | 0 / 2 / 98 |
+| follows fame, survey poorer than thought (0.70) | 100 / 0 / 0 | 54 / 46 / 0 | 0 / 50 / 50 | 0 / 35 / 65 | 1 / 33 / 66 | 5 / 90 / 5 | 100 / 0 / 0 |
+| fame, plus what people like, a little | 100 / 0 / 0 | 90 / 10 / 0 | 0 / 55 / 45 | 39 / 61 / 0 | 1 / 52 / 47 | 0 / 63 / 37 | 100 / 0 / 0 |
+| fame, plus what people like | 100 / 0 / 0 | 98 / 2 / 0 | 0 / 54 / 46 | 100 / 0 / 0 | 2 / 77 / 21 | 0 / 67 / 32 | 100 / 0 / 0 |
+| fame, and passes over cheap, a little | 96 / 4 / 0 | 59 / 41 / 0 | 38 / 62 / 1 | 0 / 38 / 62 | 1 / 34 / 65 | 0 / 57 / 43 | 87 / 13 / 0 |
+| fame, and passes over cheap | 98 / 2 / 0 | 52 / 48 / 0 | 92 / 8 / 0 | 0 / 40 / 60 | 0 / 34 / 66 | 0 / 54 / 46 | 80 / 20 / 0 |
+| fame, passes over cheap in shops only | 99 / 1 / 0 | 70 / 30 / 0 | 2 / 92 / 6 | 0 / 33 / 67 | 2 / 46 / 52 | 0 / 60 / 40 | 99 / 1 / 0 |
+| fame, passes over fast food and dollar stores | 98 / 2 / 0 | 62 / 38 / 0 | 5 / 91 / 4 | 0 / 43 / 57 | 0 / 16 / 84 | 0 / 60 / 40 | 97 / 3 / 0 |
+| fame, plus prestigious names, minus fast food and dollar stores | 98 / 2 / 0 | 64 / 36 / 0 | 18 / 81 / 1 | 0 / 39 / 61 | 0 / 29 / 71 | 0 / 62 / 38 | 98 / 2 / 0 |
+| searches only, dear brands searched more | 0 / 25 / 75 | 0 / 8 / 92 | 14 / 81 / 6 | 0 / 40 / 60 | 1 / 30 / 68 | 100 / 0 / 0 | 7 / 93 / 0 |
+| fame, plus old, a little | 100 / 0 / 0 | 71 / 29 / 0 | 0 / 61 / 39 | 0 / 53 / 46 | 96 / 4 / 0 | 0 / 57 / 43 | 99 / 1 / 0 |
+| fame, plus old | 100 / 0 / 0 | 79 / 21 / 0 | 0 / 79 / 21 | 0 / 66 / 34 | 100 / 0 / 0 | 0 / 54 / 46 | 100 / 0 / 0 |
+| true fame, older than the panel's, a little (0.2) | 100 / 0 / 0 | 86 / 14 / 0 | 0 / 65 / 35 | 0 / 48 / 52 | 65 / 34 / 0 | 0 / 62 / 38 | 100 / 0 / 0 |
+| true fame, older than the panel's (0.45) | 100 / 0 / 0 | 88 / 12 / 0 | 0 / 88 / 12 | 0 / 67 / 33 | 100 / 0 / 0 | 0 / 62 / 38 | 100 / 0 / 0 |
+| random, 10% of topics wrong | 1 / 8 / 91 | 2 / 96 / 2 | 0 / 32 / 68 | 2 / 36 / 62 | 2 / 28 / 70 | 2 / 50 / 48 | 0 / 4 / 96 |
+| searches only (tied 0.6), 5% of topics wrong | 1 / 39 / 60 | 0 / 17 / 83 | 0 / 38 / 62 | 0 / 37 / 63 | 2 / 28 / 70 | 100 / 0 / 0 | 38 / 62 / 0 |
 | searches only (tied 0.6), 10% of topics wrong | 1 / 44 / 55 | 0 / 20 / 80 | 0 / 39 / 61 | 1 / 35 / 64 | 1 / 31 / 68 | 100 / 0 / 0 | 40 / 60 / 0 |
-| searches only (tied 0.6), 20% of topics wrong | 1 / 47 / 52 | 0 / 24 / 76 | 0 / 42 / 58 | 0 / 35 / 65 | 1 / 30 / 68 | 100 / 0 / 0 | 38 / 62 / 0 |
-| searches only (tied 0.8), 10% of topics wrong | 0 / 66 / 34 | 0 / 78 / 22 | 0 / 48 / 52 | 0 / 35 / 65 | 0 / 33 / 66 | 71 / 29 / 0 | 97 / 3 / 0 |
-| equal parts (tied 0.6), 10% of topics wrong | 89 / 11 / 0 | 0 / 100 / 0 | 0 / 54 / 46 | 0 / 39 / 61 | 0 / 34 / 66 | 68 / 32 / 0 | 100 / 0 / 0 |
-| follows fame (tied 0.6), 10% of topics wrong | 100 / 0 / 0 | 79 / 21 / 0 | 0 / 47 / 53 | 0 / 37 / 63 | 1 / 29 / 70 | 0 / 62 / 37 | 100 / 0 / 0 |
+| searches only (tied 0.6), 20% of topics wrong | 1 / 46 / 53 | 0 / 23 / 77 | 0 / 42 / 58 | 0 / 35 / 65 | 1 / 30 / 68 | 100 / 0 / 0 | 38 / 62 / 0 |
+| searches only (tied 0.8), 10% of topics wrong | 0 / 67 / 33 | 0 / 77 / 23 | 0 / 48 / 52 | 0 / 35 / 65 | 0 / 33 / 66 | 70 / 30 / 0 | 97 / 3 / 0 |
+| equal parts (tied 0.6), 10% of topics wrong | 89 / 11 / 0 | 1 / 99 / 0 | 0 / 54 / 46 | 0 / 39 / 61 | 0 / 34 / 66 | 69 / 31 / 0 | 100 / 0 / 0 |
+| follows fame (tied 0.6), 10% of topics wrong | 100 / 0 / 0 | 78 / 22 / 0 | 0 / 47 / 53 | 0 / 37 / 63 | 1 / 29 / 70 | 0 / 64 / 36 | 100 / 0 / 0 |
 | searches only (tied 0.6), poor search counts (0.70 and 0.60) | 2 / 65 / 33 | 0 / 43 / 57 | 0 / 44 / 55 | 0 / 37 / 63 | 1 / 32 / 67 | 99 / 1 / 0 | 39 / 61 / 0 |
 
-**False passes.** Where the thing tested plays no part and nothing else favors it, a test passes in 3% of worlds at most, with one exception: `H_Searched` passes in 6% (follows fame, survey poorer than thought (0.70)). That includes an AI that never names little-known brands and one that passes over regional names. With 10% of the topics wrong, an AI that follows searches alone passes `H_Adds` in 1%, and with 20% in 1%. Without the check by words, the reviewer found 25% and 70%.
+**False passes.** Where the thing tested plays no part and nothing else favors it, a test passes in 3% of worlds at most, with one exception: `H_Searched` passes in 5% (follows fame, survey poorer than thought (0.70)). That includes an AI that never names little-known brands and one that passes over regional names. With 10% of the topics wrong, an AI that follows searches alone passes `H_Adds` in 1%, and with 20% in 1%. Without the check by words, the reviewer found 25% and 70%.
 
-**Passes for another reason.** `H_Adds` passes for an AI that follows sales (88%) or web chatter (86%) and never looks at fame. `H_Cheap` passes for one that follows only a press that favors dear brands (96%), in 5% for one that passes over fast food and dollar stores, in 18% if it also favors a few prestigious names, and in 14% for one that follows only searches when dear brands are searched more. `H_Old` passes in 36% for one that follows chatter, and in 65% and 100% for one that follows only the public's fame, if that leans to old brands a little or clearly more than the panel's. The wording of §7 follows from that.
+**Passes for another reason.** `H_Adds` passes for an AI that follows sales (88%) or web chatter (85%) and never looks at fame. `H_Cheap` passes for one that follows only a press that favors dear brands (96%), in 5% for one that passes over fast food and dollar stores, in 18% if it also favors a few prestigious names, and in 14% for one that follows only searches when dear brands are searched more. `H_Old` passes in 36% for one that follows chatter, and in 65% and 100% for one that follows only the public's fame, if that leans to old brands a little or clearly more than the panel's. The wording of §7 follows from that.
 
-**What it can and can't refute.** When searches are all that matters, `H_Adds` is FALSIFIED in 68% (tie 0.6) or 42% (tie 0.8), and `H_Closer` says searches in 90% or 30%. When fame is all that matters, `H_Closer` says known in 82% (tie 0.6) or 27% (tie 0.8). When both count equally, it can't tell, as it should. When price plays no part, `H_Cheap` is FALSIFIED in 12% to 68%. A small tilt against cheap brands is found in 38%, and a stronger one in 92%.
+**What it can and can't refute.** When searches are all that matters, `H_Adds` is FALSIFIED in 69% (tie 0.6) or 43% (tie 0.8), and `H_Closer` says searches in 90% or 30%. When fame is all that matters, `H_Closer` says known in 81% (tie 0.6) or 27% (tie 0.8). When both count equally, it can't tell, as it should. When price plays no part, `H_Cheap` is FALSIFIED in 12% to 68%. A small tilt against cheap brands is found in 38%, and a stronger one in 92%.
 
 **More answers wouldn't help.** In the reviewer's own worlds, going from 3 to 50 runs a question left the share of "can't tell" where it was. The number of brands is the limit.
 
@@ -261,7 +265,7 @@ The scorer fills in the figures and prints these sentences (`texts_v0_79.py`). I
 |---|---|
 | Gate: GO | Being known and being searched for are different enough to tell apart ({link}). The AIs were asked. |
 | Gate: STOP: SEARCH NUMBERS INCOMPLETE | The study stopped before any AI was asked. The search numbers couldn't be completed within the 260 requests and the last day that had been fixed. Nothing can be said about the questions. |
-| Gate: STOP: TOO FEW BRANDS | The study stopped before any AI was asked. Only {brands} brands in {questions} questions had search numbers that two ways of asking agreed on, and it needed 130 in 12. |
+| Gate: STOP: TOO FEW BRANDS | The study stopped before any AI was asked. {both} brands had search numbers from both ways of asking (150 were needed). The two agreed well enough for {brands} brands in {questions} questions (130 in 12 were needed). |
 | Gate: STOP: SEARCH NUMBERS NOT STEADY | The study stopped before any AI was asked. Two pulls of the same search numbers agreed too little with each other ({agreement}, where 0.80 was needed). |
 | Gate: STOP: TOO CLOSE TO TELL APART | The study stopped before any AI was asked. For these brands, being known and being searched for are too close to tell apart ({link}; the upper end had to be under 0.90). The data can't say whether a survey would add anything to search counts. |
 | `H_Adds` CONFIRMED | What people say they know tells us something about AI naming that Google searches don't. Of two brands searched for equally, AI named the better-known one more ({f}). This doesn't show that AI follows fame, or that making a brand famous raises it. An AI that follows sales or talk on the web would give the same result. |
@@ -292,7 +296,7 @@ The scorer fills in the figures and prints these sentences (`texts_v0_79.py`). I
 | `H_Known` UNDETERMINED | The link between being known and being named can't be placed above or below 0.30 ({f}). |
 | `H_Known`, whole interval below 0: added | The link runs the other way: better-known brands are named less. |
 | `H_Cheap` passes, but not without every question: added | The main interval passes, but it rests on one question ((name)), so it doesn't count as confirmed. |
-| `H_Adds` FALSIFIED and `H_Closer` SEARCHES: added | For these brands, search counts were the better guide, and a survey added little to them. |
+| `H_Adds` FALSIFIED and `H_Closer` SEARCHES: added | For these brands, search counts were the better guide, and a survey added less than 0.30 to them. |
 | `H_Adds` UNDETERMINED and `H_Closer` SEARCHES: added | For these brands, search counts were the better guide. Whether a survey adds a little stays open. |
 | `H_Adds` CONFIRMED and `H_Closer` SEARCHES: added | For these brands, search counts were the better guide, and a survey still added something. |
 | `H_Adds` CONFIRMED and `H_Closer` UNDETERMINED: added | Both tell something. Neither can be called the better guide. |
@@ -351,7 +355,7 @@ Samsung Electronics had no role in the design, conduct, analysis, or reporting o
 
 **Stopping rule.** None on results. The gate can stop the study before any answer, and the cost limits can stop the calls.
 
-**Change log.** r0, December 23, 2026: design, brand list, simulations. r1, December 24, 2026: the lock comes before the search numbers; one term a brand; joins and stop rules; marks from the program's table of ties; the reader's names; price steps and years checked; a registered text for each outcome; the row on regional names. r2, December 24, 2026, after a separate review and before any search number or answer: `H_Closer` is the second main test and `H_Cheap` is secondary; `H_Adds` and `H_Cheap` are FALSIFIED below 0.30 in place of 0.20; the third pull uses plain words, with a check; two more endings; a fault in the joins repaired; the texts on "enough", on old and on cheap brands changed. No search number and no answer existed at any of these dates.
+**Change log.** r0, December 23, 2026: design, brand list, simulations. r1, December 24, 2026: the lock comes before the search numbers; one term a brand; joins and stop rules; marks from the program's table of ties; the reader's names; price steps and years checked; a registered text for each outcome; the row on regional names. r2, December 24, 2026, after a separate review and before any search number or answer: `H_Closer` is the second main test and `H_Cheap` is secondary; `H_Adds` and `H_Cheap` are FALSIFIED below 0.30 in place of 0.20; the third pull uses plain words, with a check; two more endings; a fault in the joins repaired; the texts on "enough", on old and on cheap brands changed. r3, the same day, after a second look: the gate counts only requests that came back whole; ten plain words changed; two rows in the gate's table; small changes of wording. No search number and no answer existed at any of these dates.
 
 ## §11 Sources
 

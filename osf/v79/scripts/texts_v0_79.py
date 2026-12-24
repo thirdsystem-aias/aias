@@ -11,7 +11,7 @@ STOPPED = "The study stopped before any AI was asked. "
 GATE = {
     "GO": "Being known and being searched for are different enough to tell apart ({link}). The AIs were asked.",
     "STOP: SEARCH NUMBERS INCOMPLETE": STOPPED + "The search numbers couldn't be completed within the 260 requests and the last day that had been fixed. Nothing can be said about the questions.",
-    "STOP: TOO FEW BRANDS": STOPPED + "Only {brands} brands in {questions} questions had search numbers that two ways of asking agreed on, and it needed 130 in 12.",
+    "STOP: TOO FEW BRANDS": STOPPED + "{both} brands had search numbers from both ways of asking (150 were needed). The two agreed well enough for {brands} brands in {questions} questions (130 in 12 were needed).",
     "STOP: SEARCH NUMBERS NOT STEADY": STOPPED + "Two pulls of the same search numbers agreed too little with each other ({agreement}, where 0.80 was needed).",
     "STOP: TOO CLOSE TO TELL APART": STOPPED + "For these brands, being known and being searched for are too close to tell apart ({link}; the upper end had to be under 0.90). The data can't say whether a survey would add anything to search counts."}
 
@@ -49,7 +49,7 @@ OTHER_WAY = {"H_Adds": "The link runs the other way: of two brands searched for 
              "H_Searched": "The link runs the other way: at the same familiarity, AI named the less searched brands more.", "H_Known": "The link runs the other way: better-known brands are named less."}
 ONE = "The main interval passes, but it rests on one question ({q}), so it doesn't count as confirmed."
 # the two main tests read together; every other pair gets no extra line
-BOTH = {("FALSIFIED", "SEARCHES"): "For these brands, search counts were the better guide, and a survey added little to them.",
+BOTH = {("FALSIFIED", "SEARCHES"): "For these brands, search counts were the better guide, and a survey added less than 0.30 to them.",
         ("UNDETERMINED", "SEARCHES"): "For these brands, search counts were the better guide. Whether a survey adds a little stays open.",
         ("CONFIRMED", "SEARCHES"): "For these brands, search counts were the better guide, and a survey still added something.",
         ("CONFIRMED", "UNDETERMINED"): "Both tell something. Neither can be called the better guide.",
@@ -99,7 +99,7 @@ def gate_text(g):
     c = g.get("corrected")
     f = lambda x: "1.00 or more" if x >= 1 else f"{x:.2f}"      # noqa: E731
     link = f"a link of {f(c[0])}, 95% interval {f(c[1])} to {f(c[2])}, after allowing for noise" if c else ""
-    return GATE[g["result"]].format(link=link, brands=g["brands_used"], questions=g["questions"], agreement=f"{g.get('pull_1_with_pull_2', 0):.2f}")
+    return GATE[g["result"]].format(link=link, both=g.get("brands_with_both_numbers", 0), brands=g["brands_used"], questions=g["questions"], agreement=f"{g.get('pull_1_with_pull_2', 0):.2f}")
 
 
 if __name__ == "__main__":

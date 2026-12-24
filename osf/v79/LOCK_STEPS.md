@@ -150,7 +150,7 @@ $PY -B $S/searches_v0_79.py pull --n 2 2>&1 | tee -a $LOGS/search79.log
 )
 ```
 
-**Then the gate, once.** If a pull can't be finished, the gate can still be read when the 260 requests are used or after February 5, 2027; it then says STOP: SEARCH NUMBERS INCOMPLETE.
+**Then the gate, once.** Go on only if pull 3 said `0 missing`; if not, run it once more. The gate itself refuses while a request is missing. If a pull can't be finished, the gate can still be read when the 260 requests are used or after February 5, 2027; it then says STOP: SEARCH NUMBERS INCOMPLETE.
 
 ```bash
 (

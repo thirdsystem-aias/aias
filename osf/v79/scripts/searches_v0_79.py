@@ -261,13 +261,18 @@ def cmd_size(a, U):
     print("terms:", dict(Counter(v["source"] for v in used.values())), "| bundles a pull:", sum(map(len, out.values())), "| requests so far:", count(a))
 
 
+def good(a, n):
+    """The bundles of one pull that came back whole. A request that failed three times leaves a file too, and it doesn't count."""
+    return [r for r in map(rd, (Path(a.data) / "searches" / f"pull{n}").glob("*.json")) if r["ok"]]
+
+
 def cmd_pull(a, U):
     J = rd(Path(a.data) / "v79_bundles.json")
     d = Path(a.data) / "searches"
     if a.n > 1:
-        prev = [rd(f) for f in (d / f"pull{a.n - 1}").glob("*.json")]
+        prev = good(a, a.n - 1)
         if len(prev) < sum(map(len, J["bundles"].values())):
-            raise Refused("the pull before isn't whole")
+            raise Refused("the pull before isn't whole: run it once more")
         if now(a) - max(dt.datetime.fromisoformat(r["utc"]) for r in prev) < dt.timedelta(hours=K.HOURS_BETWEEN):
             raise Refused(f"less than {K.HOURS_BETWEEN} hours since the pull before")
     if (d / f"pull{a.n + 1}").exists():
@@ -339,7 +344,7 @@ def cmd_gate(a, U):
         raise Refused("the gate has been read; it is read once")
     f = Path(a.data) / "v79_bundles.json"
     n = sum(map(len, rd(f)["bundles"].values())) if f.exists() else 1
-    short = [i for i in range(1, K.PULLS + 1) if len(list((Path(a.data) / "searches" / f"pull{i}").glob("*.json"))) < n]
+    short = [i for i in range(1, K.PULLS + 1) if len(good(a, i)) < n]
     if short:
         if count(a) < K.SEARCH_CAP and now(a) <= K.GATE_LAST_DAY:
             raise Refused(f"pull {short[0]} isn't whole. If it can't be finished, the gate can be read once the cap is used or after {K.GATE_LAST_DAY.date()}")
