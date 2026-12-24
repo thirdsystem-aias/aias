@@ -99,3 +99,55 @@ Read with the free account call before the lock: 1,000 searches left on the auth
 **Declared now, before scoring, with no verdict.** One more reading of question 2: without 13 units, the 11 of Entry 0 plus Dunkin' and Subway. Same statistic, interval and seed as the registered run. It doesn't replace a registered result. If it points another way than the registered run, the paper says so next to the verdict.
 
 **Effect on verdicts.** None exists yet.
+
+## Entry 5: simpler explanations run through the test, and earlier work, before scoring (December 23, 2026)
+
+**When.** Written after the second search pull and before the third, and before any scoring. No verdict exists. The session that wrote this opened no search volume, no AI answer and no result. The registration, its rules, the scorer and the unit list are unchanged.
+
+**Why.** The registration tested its rule against made-up AIs that follow size alone. It didn't test other simple explanations. The program now asks for that before a lock. This study was locked before the practice began, so the check comes late and is recorded here.
+
+**What was run.** Made-up AIs went through the locked functions and rules of question 2, with 44 car makes and 47 chains, 108 and 54 answers, 1,000 samples for each setting and 500 bootstrap draws for each sample (the scoring uses 10,000). The code is `postlock/rivals.py`, its output `postlock/rivals.json`. The table gives the lowest and highest count over the settings tried.
+
+| The simulated model | Passed (of 1,000) | Firm (of 1,000) |
+|:------------------------------------------------------------|:--------------|:--------------|
+| Names brands at random | 24 | 20 |
+| Follows true size; reliability of sales 0.80 or more | 0 to 37 | 0 to 2 |
+| Follows true size; reliability of sales 0.70 | 72 to 339 | 28 to 41 |
+| Follows true size; reliability of sales 0.62 | 143 to 672 | 67 to 202 |
+| Knows only fame, which follows size at 0.90 | 23 to 772 | 0 to 184 |
+| Knows only fame, which follows size at 0.75 | 266 to 1,000 | 121 to 941 |
+| Knows only fame, which follows size at 0.60 | 622 to 1,000 | 465 to 1,000 |
+| Never names little-known brands (a cutoff on fame) | 26 to 694 | 0 to 316 |
+| Never names small brands; reliability of sales 0.80 or more | 0 to 34 | 0 to 2 |
+| Never names small brands; reliability of sales 0.70 | 89 to 233 | 26 to 33 |
+| Follows sales in dollars; unit sales of cars measure them badly | 165 to 898 | 14 to 639 |
+| For comparison: follows search itself, beyond size | 576 to 982 | 311 to 811 |
+
+"Follows size at 0.90" is the correlation of fame with true size. Search and naming follow fame at 0.65 to 0.95. Those rows use sales with a reliability of 0.80 and 1.00. The cutoff on fame uses sales without error. In the row on dollars, unit sales of cars correlate with dollars at 0.40 to 0.80. One more run on fame, with 60 percent of the brands never named, isn't in the table and fell inside its range (667 passes).
+
+**What a pass will mean.** Naming shares something with search that US sales don't carry. The flip point says how poor a measure of size sales would have to be to undo that.
+
+**What a pass won't mean.**
+
+1. It won't rule out fame. An AI that knows only how famous a brand is passes in up to all 1,000 samples when fame follows size loosely. The firm grade doesn't help against fame (up to 1,000 as well). An AI that truly follows search passes about as often, as the last row shows.
+2. It won't show that AI knows anything about quality, or that naming moves searches or sales.
+3. A pass without the firm grade leaves size open. If sales measured true size at a reliability of 0.62, an AI that follows size alone would pass in up to 672 samples and get the firm grade in up to 202. That value isn't far-fetched. For the chains, sales and number of outlets correlate at 0.79. If outlets were what AI and searchers follow, the reliability of sales would be 0.79 squared, 0.62. The registration read the same figure in the milder way, as 0.79.
+4. For cars, unit sales understate expensive makes. If AI and searchers follow sales in dollars, the test passes in up to 898 samples when unit sales measure them badly, with a correlation of 0.4.
+
+**What the other results won't mean.** "Inconclusive" is often the result of an AI that follows size alone (116 to 990 of 1,000 samples, by setting). It won't count for or against size. "Ruled out at 0.20" speaks against fame as well, unless fame is nearly the same thing as size. With fame following size at 0.75 or less, it came up in at most 43 samples.
+
+**Little-known names.** An AI that never names brands below a line of fame passes in 26 to 694 samples. One that never names small brands passes in 0 to 233 when sales have a reliability of 0.70 or more.
+
+**Earlier work that the registration doesn't cite.** Monaco, Lenti and Pierri (arXiv:2611.07614, November 5, 2026) set 1,176 brands in four Italian sectors against monthly Google searches. Brands with more searches are named more, with web search on or off (slopes of 0.89 and 0.87). They read searches as popularity, and no sales or size figure was found in their analysis. Malthouse et al. (arXiv:2609.16304, September 14, 2026) find search interest the strongest of five signals of visibility in five categories, again without sales in the analysis. The earliest note on Monaco et al. found in the program's files is of December 23, 2026, after the lock.
+
+- **What this study adds:** the sales of each brand held constant, with a correction for error in sales, and a rule that was public before the result.
+- **What it doesn't add:** the link between naming and search, which others had shown. It has 91 brands against 1,176, no web search and no measure of fame. If searches are read as popularity, as Monaco et al. do, a pass says that this popularity goes beyond US sales, and no more.
+- **What it changes in how a pass is read:** a link between naming and search was to be expected. Only the part at equal sales is new.
+
+**Two notes on the run.** With five units out since Entry 2, a pull has 23 bundles; the registration planned 25. The registered run "without the 11 units with an agency tie" drops 10 units, because Mini had already left, and the reading of Entry 4 drops 12 of its 13. That reading had no script. `postlock/reading_without_13.py` now makes it, with the locked functions, 10,000 draws and seed 960002 started afresh. It runs after the scorer, once.
+
+**What the report and the paper will say.** The report names fame in its first lines and the paper in its abstract, whatever the result. Both give counts from the table. Their texts were written for every outcome before the scoring. The script that builds them has SHA-256 `68487bdeabce137f55df3cdbc7dcdb1b53a7ec5efdc436f26fb95315b79f5c7f`; it is published with the results.
+
+**Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
+
+**Effect on verdicts.** None exists yet.
