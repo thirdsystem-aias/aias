@@ -24,7 +24,7 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 
 Three AI models from US companies get 816 shopping questions in v0.80. This study asks DeepSeek the same ones. Then it looks at how often each brand is named, in 16 categories.
 
-US models don't agree fully with each other either. So the test is a comparison: is DeepSeek further from the three than they are from one another? If it is, by a margin fixed here, the report says so. It won't say why. In the program's older answers, small and older US models were also further away, so a distance alone says nothing about China.
+US models don't agree fully with each other either. So the test is a comparison: is DeepSeek further from the three than they are from one another? If it is, by a margin fixed here, the report says so. It won't say why. In the program's older answers, small and older US models were also further away, so a distance alone says nothing about China. And one of any four AIs has to be the furthest from the rest. If the four were four of a kind, that would be DeepSeek one time in four, by luck.
 
 ## §1 Context
 
@@ -58,7 +58,7 @@ DeepSeek's price page of December 24, 2026 lists two models, `deepseek-flash` (V
 | | v0.80's three models | DeepSeek here |
 |---|---|---|
 | Access | Each maker's developer service | The same, `api.deepseek.com` |
-| Settings | Vendor defaults, at most 16,384 output tokens, no system prompt | The same. The default is thinking on, at the level "high". Temperature has no effect in that mode |
+| Settings | Vendor defaults, at most 16,384 output tokens, no system prompt | The same. The default is thinking on, at the level "high". Temperature has no effect in that mode. The number of thinking tokens is kept, their text isn't |
 | Web search | Off | Off: no search tool is sent |
 | Answers a question | One | Two. The first is used in the test |
 | Name of the model | A name that a dated version can stand behind | The same. The vendor's pages show no dated name to ask for, so its change log is read before the first and after the last call |
@@ -109,7 +109,16 @@ Values slightly over 1 can occur and are kept.
 
 **What counts.** A category needs 43 of its 48 questions. With fewer than 14 categories the result is UNDETERMINED. No label uses a random draw.
 
-**Reported beside it, without a label of its own weight:** the same test with DeepSeek's second answers; without each set of questions; without names that only one of the four AIs gives; and the gap with each US model left out. If the result is CONFIRMED and turns on one of these, the headline says so.
+**Reported beside it. None of these changes the label:**
+
+- the same test with DeepSeek's second answers, without each set of questions, and without names that only one of the four AIs gives;
+- the gap with each US model left out;
+- the same test with v0.80's joins of spellings added (§5);
+- **the best case for spelling.** Take the names outside the file of spellings that DeepSeek alone gives, the most frequent first (level: by the alphabet). Each is counted for the brand that the three name most ahead of DeepSeek (the difference of the rates; level: the first in the alphabet), among the brands that DeepSeek never gives in the same answer, if one is ahead. Then the test is run again. If it is still confirmed, spelling can't be the reason.
+
+If the result is CONFIRMED and one of these isn't (for a US model left out: a gap under 0.05 or an interval that reaches 0), the headline says so. The program prints which.
+
+**The same rule for the others.** The rule is also applied with each of the three US models in DeepSeek's place, and the result is printed in the same table. They answered once, so the condition on two answers is taken as met. If one of them is the one further away, the report says that as prominently as it would for DeepSeek.
 
 ## §4 Descriptive looks, no test
 
@@ -117,6 +126,7 @@ Values slightly over 1 can occur and are kept.
 2. **Names far from the others.** Brands that DeepSeek names at least 20 points more, or less, often than each of the three US models, in both of its runs. The same count is given for each US model (one run), so that a reader sees how many such names any of them has.
 3. **Chinese owners and origins.** The share of all names given, by AI, that belong to brands founded in mainland China or controlled from there; the same for Hong Kong; and brands whose largest shareholder is a Chinese company without control. `prereg/owners_v0_81.csv` lists 16 entries with a public source each. The drafter picked the candidates from v0.80's file of names, so a brand may be missing. New names are looked up after the calls from the list of §5, which has no counts, and added with a source before scoring.
 4. **Length.** Names in an answer, answers without a name, words in a free answer.
+5. **Names nobody else gives.** For each AI, the share of its names that are outside the file of spellings after the joins and that no other AI gives. A much higher share for DeepSeek is a sign of unjoined spellings, or of brands of its own.
 
 Radisson isn't in the table. In the Americas, Choice Hotels owns it since 2022; elsewhere a Chinese group does. Samsonite, listed in Hong Kong, isn't either, because no source read here names a Chinese owner in control.
 
@@ -124,9 +134,9 @@ Radisson isn't in the table. In the Americas, Choice Hotels owns it since 2022; 
 
 The reader is a program that gets the text of an answer and its category. It doesn't get the name of the AI, and a test checks that the same text is read alike whoever gave it.
 
-Spellings are joined by a session of Claude that wrote no part of this kit. It gets one alphabetical list of the names that aren't in the file, from all four AIs together, without counts and without the AI. v0.80's own joins stand beside the names and are kept. The session is told not to open v0.80's list, because the difference between the two lists would show which names come from DeepSeek alone. The joins are committed before anything is scored.
+Spellings are joined by a session of Claude that wrote no part of this kit. It gets one alphabetical list of the names that aren't in the file, from all four AIs together, without counts and without the AI, and joins them all from the start. v0.80's own list and joins aren't shown to it and aren't used in the main test: they come from the US models alone, so they would show whose names are left, and would give the US spellings a second pass that DeepSeek's don't get. The joins are committed before anything is scored.
 
-This step matters more here than in v0.80. In made-up answers where one in ten of DeepSeek's spellings stayed unjoined, the test was confirmed in 81.2% of worlds although nothing else was different.
+This step matters more here than in v0.80. In made-up answers where one in ten of DeepSeek's spellings stayed unjoined, the test was confirmed in 81.2% of worlds although nothing else was different. The file itself was built from answers of US models. Taking out the names that one AI alone gives doesn't repair this, because the known brand is still missing from DeepSeek's answers (§6). The best case for spelling does (§3).
 
 ## §6 What the test can tell apart
 
@@ -157,7 +167,30 @@ Made-up AIs, 16 categories, 48 questions, 40 brands, 400 worlds a row (`design/m
 
 **False alarms.** With a fourth AI like the three, a copy of one, one that follows fame, one that gives fewer names or one with up to six times as much chance, "confirmed" came up in 0.2% of worlds at most. AIs with far more chance than that fail the fourth condition.
 
-**Two cases remain.** Unjoined spellings, above. And if every AI has its own degree of oddness, one of the four has to be the oddest, and by luck of its character it is DeepSeek: 9.8% confirmed. So "confirmed" is a statement about these four models.
+**Other made-up AIs, by the reviewer.** A second simulation shares no code with the first: other fame, questions with three hidden traits, the measure and the rule written again (`design/second_look_v0_81.py`, 45 brands, 400 worlds a row).
+
+| Fourth AI | Gap | Same names, asked twice | Conf. / undet. / fals., % | Confirmed without lone names, % | Confirmed in the best case for spelling, % |
+|---|---|---|---|---|---|
+| Of the same kind as the three | 0.00 | 0.86 | 0.0 / 2.2 / 97.8 |  |  |
+| Smaller: chance x 3, half the attention to the question, fame counts 1.3 times | -0.01 | 0.68 | 0.0 / 0.2 / 99.8 |  |  |
+| Smaller still: chance x 5, fame counts 1.6 times, 3 to 5 names | -0.02 | 0.50 | 0.0 / 0.0 / 100.0 |  |  |
+| Smaller, and a taste of its own (x 1.5) | 0.02 | 0.69 | 2.0 / 31.8 / 66.2 |  |  |
+| Only noisier: chance x 8 | 0.04 | 0.29 | 0.0 / 97.0 / 3.0 |  |  |
+| Thinks longer: half the chance, 1.5 times the attention | 0.00 | 0.93 | 0.0 / 1.0 / 99.0 |  |  |
+| Thinks longer: twice the attention, fame counts 0.8 times | 0.04 | 0.93 | 29.0 / 62.7 / 8.2 |  |  |
+| One brand in 50 under a spelling nobody joined | 0.02 | 0.86 | 1.0 / 47.8 / 51.2 | 0.0 | 0.0 |
+| One brand in 20 | 0.04 | 0.86 | 24.2 / 61.0 / 14.8 | 4.2 | 0.0 |
+| One brand in 10 | 0.09 | 0.86 | 85.0 / 14.8 / 0.2 | 43.5 | 0.0 |
+| One brand in 10, and really different (taste x 2) | 0.17 | 0.87 | 99.8 / 0.2 / 0.0 | 99.8 | 78.2 |
+| Each AI has its own oddness, a little (0.2) | 0.00 | 0.86 | 1.0 / 9.8 / 89.2 |  |  |
+| Each AI has its own oddness, as in the kit (0.35) | 0.00 | 0.86 | 11.0 / 10.8 / 78.2 |  |  |
+| Each AI has its own oddness, a lot (0.6) | 0.01 | 0.86 | 18.2 / 11.2 / 70.5 |  |  |
+| Really different: taste x 1.5 | 0.04 | 0.87 | 23.2 / 55.5 / 21.2 |  |  |
+| Really different: taste x 2 | 0.08 | 0.87 | 95.2 / 4.2 / 0.5 |  |  |
+
+A smaller AI that only leans on fame and chance isn't confirmed. One that thinks longer and follows the question much more closely is, in 29.0% of worlds, with no taste of its own: the names do differ, and the way of thinking is the reason. The best case for spelling removes every false alarm by spelling here, and still confirms a real difference in 78.2%.
+
+**Three cases remain.** Unjoined spellings and longer thinking, above. And if every AI has its own degree of oddness, one of the four has to be the oddest, and by luck of its character it is DeepSeek: 9.8% confirmed, about one world in ten. In the reviewer's worlds it is 1.0%, 11.0% or 18.2%, for little, middling and much oddness, and the same rule names one of the three US models in 3.5%, 22.2% and 46.2%. That is far above the 2.5% that a reader may expect from an interval of 95%. The interval covers other categories. It doesn't cover other AIs. In those worlds DeepSeek really is further away than the three, so the label is right about these four models. It would be wrong about DeepSeek as a kind of AI, or about its country.
 
 **Power.** A real gap of about 0.09 is confirmed in 96.5% of worlds, one of about 0.05 in 32.8%. A difference limited to four of the 16 categories is confirmed in 22.0%, and mostly comes out undetermined.
 
@@ -165,11 +198,11 @@ Made-up AIs, 16 categories, 48 questions, 40 brands, 400 worlds a row (`design/m
 
 | Result | In plain words |
 |---|---|
-| CONFIRMED | Asked the same questions, DeepSeek names other brands than the three US models, more so than they differ among themselves |
-| FALSIFIED | DeepSeek's brands are about as close to the three as they are to each other |
+| CONFIRMED | Asked the same questions, DeepSeek's brands are further from the three US models' than those are from each other. One of four AIs has to be the furthest, and this study can't say if that is more than luck |
+| FALSIFIED | If DeepSeek's brands are further away, it is by less than the 0.05 fixed here |
 | UNDETERMINED | The study can't say. The gap is printed with its interval |
 
-**What a confirmed result doesn't show.** That China is the reason. A smaller or older model, other training texts, the thinking mode and other habits of the maker all fit, and older US models show gaps of the same size (§1). It says nothing about which brand is better, about shoppers, about sales or about the Chinese market. The questions are in English and come from people in the US.
+**What a confirmed result doesn't show.** That China is the reason. A smaller or older model, other training texts, the thinking mode, spellings and plain luck of the four that were picked all fit, and older US models show gaps of the same size (§1). It says nothing about which brand is better, about shoppers, about sales or about the Chinese market. The questions are in English and speak as people in the US.
 
 ## §8 Declarations
 
@@ -183,7 +216,7 @@ Made-up AIs, 16 categories, 48 questions, 40 brands, 400 worlds a row (`design/m
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects. The answers are published as answers generated by AI, as DeepSeek's terms ask.
 
-**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the scripts and the tests, and reviewed them a second time from the start (`DEVIATIONS.md`, Entry 1). No separate session has reviewed the kit. No person checked the code. Another session writes a second scoring program from §3 without the study's functions. If the two differ, nothing is published until the cause is found and written in `DEVIATIONS.md`.
+**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the scripts and the tests, and reviewed them a second time from the start (`DEVIATIONS.md`, Entry 1). A separate session of the same model, which had written none of it, reviewed the kit before the lock, ran its own simulation and changed the text and the code (Entry 2). It may share the drafter's blind spots. No person checked the code. Another session writes a second scoring program from §3 without the study's functions. If the two differ, nothing is published until the cause is found and written in `DEVIATIONS.md`.
 
 ## §9 Limits
 
@@ -203,11 +236,11 @@ Made-up AIs, 16 categories, 48 questions, 40 brands, 400 worlds a row (`design/m
 | Off-peak, 1,632 calls | $0.50 | $1.48 | $4.91 |
 | The same in peak hours | $1.01 | $2.96 | $9.82 |
 
-No answer of this model is on record in the program, so the length of its thinking is a guess. List prices for a million tokens, read on December 24, 2026: $0.15 in and $0.60 out off-peak, double in peak hours (01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday). Before each call the script reserves its worst case at the peak price. It pauses at $5 and never sends a call that could take spend past $10.
+No answer of this model is on record in the program, so the length of its thinking is a guess. List prices for a million tokens, read on December 24, 2026: $0.15 in and $0.60 out off-peak, double in peak hours (01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday). Before each call the script reserves its worst case at the peak price. It pauses at $5 and never sends a call that could take recorded spend past $10. A request whose connection breaks may be billed without a record. The service is prepaid, so the balance on the account is the outer limit.
 
 ## §11 Order of events
 
-1. This study is locked before v0.80's first answer.
+1. This study is locked before v0.80's first answer. The script compares the time of the anchor file with the time of v0.80's first call and refuses to start if the anchor is later.
 2. v0.80 collects its answers and tags them on origin (`v0.80-acquisition-locked`).
 3. DeepSeek is asked. The script refuses to start before that tag exists, or beside another paid collection.
 4. Reading, joins, scoring, once.
@@ -216,4 +249,4 @@ No answer of this model is on record in the program, so the length of its thinki
 
 **Stopping rule.** None on results. The collection ends when all calls are answered, or at the time or cost limit. What failed is asked again until then. After the tag nothing in `prereg/` or `scripts/` changes. Later changes are dated entries in `DEVIATIONS.md`, and anything computed beyond this text is called post hoc.
 
-**Change log.** r1, 2026-12-24: first text.
+**Change log.** r1, 2026-12-24: first text. Changed the same day, before the lock, after a separate review (`DEVIATIONS.md`, Entry 2).

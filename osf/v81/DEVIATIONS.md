@@ -43,3 +43,24 @@ Logged here before scoring if used: another version of the model during the coll
 | 7 | An error message of the service can quote part of a key | Only the HTTP number is kept |
 | 8 | The request itself had never been run | A test sends it through a stand-in for the network and checks that the model, the question and the cap are all it holds |
 | 9 | The text didn't say how the share of the same names is worked out, or which rates are cut to the shortest | Added in §3, for the second program |
+
+## Entry 2 (ex ante, 2026-12-24): separate review before the lock
+
+**Who.** A session of Claude (Opus 5.6) that had written none of the kit. It is the same model as the drafter, so it may share its blind spots. No person took part. DeepSeek had been asked nothing, and no answer of v0.80 existed. The main rule, its bars and the questions stayed as they were. The drafter's simulation was run again and gave the same figures in the rows compared.
+
+| # | Found | Change |
+|---|---|---|
+| 1 | The list for the joins carried v0.80's joins beside the names. Those come from the US models only, so the marks showed whose names some were, and the US spellings got two passes and DeepSeek's one | The list has no marks. All names are joined anew by one session. The test with v0.80's joins added stands beside the result |
+| 2 | "Without names that one AI alone gives" was offered as the check against unjoined spellings. It still confirms a false difference in 43.5% of worlds with one brand in ten unjoined | A new look, the best case for spelling: 0.0% there, 78.2% when the difference is real as well |
+| 3 | The rule was never applied to the three US models | It is, and it is printed beside DeepSeek's result |
+| 4 | That one of four AIs has to be the oddest, and that this confirms the test in about 10% of made-up worlds, stood in §6 only | Said in §0 and §7 too, with the rates for little and much oddness. The interval covers categories and not AIs |
+| 5 | An AI that thinks longer and follows the question much more closely is confirmed in 29.0% of worlds | Said in §6 and §7 |
+| 6 | "FALSIFIED" read as "about as close". An interval from 0.01 to 0.04 would be falsified too | Reworded in §7 |
+| 7 | Nothing checked that this study was locked before v0.80 was asked | The script compares the two times and refuses |
+| 8 | Without the file of joins, or without v0.80's, the scorer went on in silence | It refuses |
+| 9 | The headline rule for a result that turns on one look was left to the writer | The program lists them |
+| 10 | The library for the calls adds the names of an OpenAI organization and project, if the shell has them, to the request to DeepSeek | They are taken out of the program's environment first |
+| 11 | The branch started from v0.80 before its lock | v0.80 as locked (59772865) is merged in. Its questions, spellings and scripts are the same bytes |
+| 12 | Part B, row 6, calls DeepSeek's model small. Its page on Hugging Face gives 763 billion parameters. The vendor calls it the smallest of its new family. The sizes of the three US models aren't public | Noted here. "Smaller" isn't used as a fact about it in the text |
+
+**Pages.** The price page, the change log, the notes of September 10 and December 14, the pages on thinking and on the request, the platform's terms, the privacy policy and the model's page were read again on December 24, through a reading tool that gives stored copies (most of December 23 or 24; the privacy policy, of October 27). Name, version, default, prices, peak hours, size, revision and terms are as the text says. The change log says that the service of V4 Pro goes on after September 14, and the note of September 10 says that its requests go to Flash. So the vendor's pages do disagree, as §2.2 says.

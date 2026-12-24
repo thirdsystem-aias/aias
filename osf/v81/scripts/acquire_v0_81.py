@@ -5,8 +5,9 @@ spend ledger are v0.80's own functions, imported. An answered call is never sent
 
   --dry-run   build the calls, print the numbers, send nothing
   --check     ask DeepSeek's free model list whether the model is served; writes data/v81_availability.json. No question, no cost
-  --collect   refused unless v0.80's answers are complete and tagged on origin, the lock tag and the anchor file are in place, no locked file
-              differs, the model is recorded as served, the window is open and no other paid collection runs
+  --collect   refused unless v0.80's answers are complete and tagged on origin, the lock tag and the anchor file are in place, the anchor is older
+              than v0.80's first answer, no locked file differs, the model is recorded as served, the window is open and no other paid
+              collection runs
 The key is read from the environment variable DEEPSEEK_API_KEY by name. It is never printed or written.
 """
 import argparse
@@ -58,6 +59,8 @@ def specs():
 def ask(prompt):
     """One request. Only the model, the question and the cap on the answer are set; the rest is the vendor's default."""
     import openai
+    for x in ("OPENAI_ORG_ID", "OPENAI_PROJECT_ID", "OPENAI_CUSTOM_HEADERS"):
+        os.environ.pop(x, None)      # the library would send these names of another vendor's account along
     client = openai.OpenAI(api_key=os.environ[K.KEY_NAME], base_url=K.BASE_URL, max_retries=0, timeout=900)
     try:
         r = client.chat.completions.create(model=K.MODEL, messages=[{"role": "user", "content": prompt}], max_tokens=K.MAX_TOKENS)
@@ -138,6 +141,14 @@ def on_origin(tag):
     return r.returncode == 0 and f"refs/tags/{tag}" in r.stdout
 
 
+def locked_first(anchor_text, v80_raw):
+    """The anchor was written before the first call of v0.80. Only the times of v0.80's lines are read. -> the time of that call"""
+    first = min(datetime.fromisoformat(json.loads(x)["started_utc"]) for x in v80_raw.splitlines() if x.strip())
+    if datetime.fromisoformat(json.loads(anchor_text)["written_utc"]) >= first:
+        sys.exit(f"REFUSED: v0.80's first call ({first.isoformat()}) came before this study was locked")
+    return first
+
+
 def window(now, first=None):
     """-> the last moment for a new request: 72 hours after the first call, and never after the end of the window."""
     if not K.WINDOW_START <= now <= K.WINDOW_HARD_END:
@@ -178,6 +189,10 @@ def collect(note):
     commit = LK.lock_commit()
     if not ANCHOR.exists() or commit not in ANCHOR.read_text(encoding="utf-8"):
         sys.exit("REFUSED: the anchor file is missing or names another commit")
+    try:
+        locked_first(ANCHOR.read_text(encoding="utf-8"), LK.git_bytes(K.V80_DATA, K.V80_RAW).decode("utf-8"))
+    except subprocess.CalledProcessError:
+        sys.exit(f"REFUSED: v0.80's answers aren't here: fetch the tag {K.V80_DATA}")
     if not AVAILABLE.exists() or not json.loads(AVAILABLE.read_text(encoding="utf-8"))["available"]:
         sys.exit("REFUSED: run --check first")
     first = min((datetime.fromisoformat(json.loads(x)["started_utc"]) for x in RAW.read_text(encoding="utf-8").splitlines() if x.strip()), default=None) if RAW.exists() else None

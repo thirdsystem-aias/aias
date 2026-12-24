@@ -11,6 +11,7 @@ import tempfile
 import threading
 import time
 import unittest
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -130,6 +131,12 @@ class Sending(unittest.TestCase):
             return reply()
         self.go(slow)
         self.assertTrue(4 < most[0] <= K.WORKERS)
+
+    def test_locked_before_v080_was_asked(self):
+        raw = '{"started_utc": "2026-12-26T06:05:10+00:00"}\n{"started_utc": "2026-12-26T07:00:00+00:00"}\n'
+        self.assertEqual(Q.locked_first('{"written_utc": "2026-12-25T20:00:00+00:00"}', raw), datetime(2026, 12, 26, 6, 5, 10, tzinfo=timezone.utc))
+        with self.assertRaises(SystemExit):
+            Q.locked_first('{"written_utc": "2026-12-26T06:30:00+00:00"}', raw)
 
     def test_no_key_no_calls(self):
         Q.A.other_collection_guard, keep = lambda: None, Q.A.other_collection_guard
@@ -269,6 +276,30 @@ class WholeRun(unittest.TestCase):
         self.assertEqual({len(x["by_category"]) for x in v["top_five_shared"].values()}, {16})
         self.assertIn("Zyxor", {S.S80.show(r["brand"]) for r in table})                # a name that no list holds is counted
 
+    def test_a_spelling_that_nobody_joined(self):
+        """DeepSeek writes the leading brand of every category in a way of its own. The main test is misled; the best case for spelling isn't."""
+        rows = S.code(self.raw(own=0.2))[0]
+        for c in K.CATEGORIES:
+            n = Counter(b for r in rows if r["category"] == c and r["ai"] == K.MODEL and r["set"] in K.SETS for b in r["brands"].split("|"))
+            top = [b for b, _ in n.most_common(2)]
+            for r in rows:
+                if r["category"] == c and r["ai"] == K.MODEL:
+                    r["brands"] = "|".join("~odd" + b.lower().lstrip("~") if b in top else b for b in r["brands"].split("|"))
+        v = S.score(rows)[0]
+        self.assertEqual((v["H_Further"]["label"], v["best_case_for_spelling"]["label"]), ("CONFIRMED", "FALSIFIED"))
+        self.assertIn("best_case_for_spelling", v["confirmed_but_turns_on"])
+        u = v["unlisted_names_of_one_ai_alone_pct"]
+        self.assertGreater(u[K.MODEL], 10 + max(u[m] for m in K.US_MODELS))
+
+    def test_the_same_rule_for_a_us_model(self):
+        R = self.raw(own=2.5)
+        to = {K.MODEL: "gpt-6-astra", "gpt-6-astra": K.MODEL}
+        two = [{**r, "model_requested": to.get(r["model_requested"], r["model_requested"]), "served_model": to.get(r["served_model"], r["served_model"]),
+                "call_id": "|".join(to.get(x, x) for x in r["call_id"].split("|"))} for r in R if r["call_id"].endswith("|1")]
+        v = S.score(S.code(two + [{**r, "call_id": r["call_id"][:-1] + "2"} for r in two if r["model_requested"] == K.MODEL])[0])[0]
+        self.assertEqual({m: x["label"] for m, x in v["the_same_rule_for_each_us_model"].items() if x["label"] == "CONFIRMED"}, {"gpt-6-astra": "CONFIRMED"})
+        self.assertNotEqual(v["H_Further"]["label"], "CONFIRMED")
+
     def test_a_silent_deepseek(self):
         v = self.run_it(own=2.5, blank=("jeans", "coffee", "luggage"))[1]
         self.assertEqual((set(v["left_out"]), v["H_Further"]["label"]), ({"jeans", "coffee", "luggage"}, "UNDETERMINED"))
@@ -282,9 +313,9 @@ class WholeRun(unittest.TestCase):
 
     def test_the_list_for_joining_says_nothing_about_who(self):
         rows = S.code(self.raw())[0]
-        t = S.to_join(rows, {("shampoo", "~zyxor"): "Dove"})
-        self.assertIn("zyxor   -> Dove (v0.80)", t)
-        self.assertNotRegex(t, r"(?i)deepseek|claude|gpt|gemini|\d{2}%")
+        t = S.to_join(rows)
+        self.assertIn("\nzyxor\n", t)
+        self.assertNotRegex(t, r"(?i)deepseek|claude|gpt|gemini|\d{2}%|->|v0\.80")
         j = S.S80.joined(rows, {("shampoo", "~zyxor"): "Dove"})
         self.assertFalse(any("~zyxor" in r["brands"] for r in j if r["category"] == "shampoo"))
 

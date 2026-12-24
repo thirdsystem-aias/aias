@@ -1,0 +1,17 @@
+made-up fourth AI,the three among themselves,gap,same names asked twice,confirmed %,undetermined %,falsified %,rule says it of one of the three %,confirmed without lone names %,confirmed in the best case for spelling %
+Of the same kind as the three,0.92,-0.001,0.86,0.0,2.2,97.8,0.0,,
+"Smaller: chance x 3, half the attention to the question, fame counts 1.3 times",0.92,-0.007,0.68,0.0,0.2,99.8,0.0,,
+"Smaller still: chance x 5, fame counts 1.6 times, 3 to 5 names",0.92,-0.017,0.50,0.0,0.0,100.0,0.0,,
+"Smaller, and a taste of its own (x 1.5)",0.92,0.020,0.69,2.0,31.8,66.2,0.0,,
+Only noisier: chance x 8,0.92,0.045,0.29,0.0,97.0,3.0,0.0,,
+"Thinks longer: half the chance, 1.5 times the attention",0.92,0.001,0.93,0.0,1.0,99.0,0.0,,
+"Thinks longer: twice the attention, fame counts 0.8 times",0.92,0.044,0.93,29.0,62.7,8.2,0.0,,
+One brand in 50 under a spelling nobody joined,0.92,0.017,0.86,1.0,47.8,51.2,0.0,0.0,0.0
+One brand in 20,0.92,0.044,0.86,24.2,61.0,14.8,0.0,4.2,0.0
+One brand in 10,0.92,0.094,0.86,85.0,14.8,0.2,0.0,43.5,0.0
+"One brand in 10, and really different (taste x 2)",0.92,0.167,0.87,99.8,0.2,0.0,0.0,99.8,78.2
+"Each AI has its own oddness, a little (0.2)",0.91,-0.001,0.86,1.0,9.8,89.2,3.5,,
+"Each AI has its own oddness, as in the kit (0.35)",0.90,0.001,0.86,11.0,10.8,78.2,22.2,,
+"Each AI has its own oddness, a lot (0.6)",0.87,0.005,0.86,18.2,11.2,70.5,46.2,,
+Really different: taste x 1.5,0.92,0.040,0.87,23.2,55.5,21.2,0.0,,
+Really different: taste x 2,0.92,0.084,0.87,95.2,4.2,0.5,0.0,,

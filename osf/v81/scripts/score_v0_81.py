@@ -4,9 +4,10 @@ No random draw anywhere. No model and no person codes an answer.
 
   --served   which model answered, how many calls are answered, tokens and cost. No answer is shown
   --code     data/v81_coded.csv (the four AIs) and data/v81_names_to_join.txt: every name of any of the four that isn't in v0.80's file of
-             spellings, in alphabetical order, without counts and without saying which AI gave it. v0.80's own joins stand beside the names
-  --run      data/v81_verdicts.json and three tables (once). Reads data/joins_v0_81.csv (category,name,brand) and data/owners_added_v0_81.csv
-             if they exist; both are committed before this step
+             spellings, in alphabetical order, without counts and without saying which AI gave it. v0.80's joins aren't shown: a mark on
+             them would tell which names come from the US models
+  --run      data/v81_verdicts.json and three tables (once). Needs data/joins_v0_81.csv (category,name,brand) and v0.80's joins on origin, and
+             reads data/owners_added_v0_81.csv if it exists; both files of this study are committed before this step
 """
 import csv
 import hashlib
@@ -57,12 +58,12 @@ def code(raw):
     return [{"category": r["category"], "set": r["set"], "question": r["question"], "ai": r["model"], "run": r["call_id"].rsplit("|", 1)[1], "brands": r["brands"], "lines": r["lines"], "words": len(text[r["call_id"]].split())} for r in rows], wrong
 
 
-def to_join(rows, before):
+def to_join(rows):
     new = defaultdict(set)
     for r in rows:
         if r["set"] in K.SETS:
             new[r["category"]] |= {b for b in r["brands"].split("|") if b.startswith("~")}
-    return "\n".join(f"[{c}]\n" + "\n".join(b[1:] + (f"   -> {before[(c, b)] or 'no brand'} (v0.80)" if (c, b) in before else "") for b in sorted(new[c])) for c in K.CATEGORIES) + "\n"
+    return "\n".join(f"[{c}]\n" + "\n".join(b[1:] for b in sorted(new[c])) for c in K.CATEGORIES) + "\n"
 
 
 def join_table(rows):
@@ -109,6 +110,42 @@ def test(Y, twice, enough):
     return v
 
 
+def same_rule_for_the_others(Y, enough):
+    """Description: the rule of the main test with each US model in DeepSeek's place. They answered once, so the condition on two answers is taken as met."""
+    out, T = {}, [s for s in map(L.pairs, Y.values()) if np.isfinite(s[~np.eye(4, dtype=bool)]).all()]
+    for k, m in enumerate(K.US_MODELS if len(T) > 1 else []):
+        o = [i for i in range(4) if i != k] + [k]
+        v = L.verdict([s[np.ix_(o, o)] for s in T], 1.0, enough and len(T) >= K.MIN_CATEGORIES)
+        out[m] = {x: v[x] for x in ("gap", "low", "high", "label")}
+    return out
+
+
+def best_case_for_spelling(names, y):
+    """Every name outside the file of spellings that DeepSeek alone gives, the most frequent first, is counted for the brand that the three name most
+    ahead of DeepSeek, if DeepSeek never gives both in one answer. So no spelling left unjoined can make DeepSeek look further away."""
+    y, rest = y.copy(), y[:, :, :3].mean(axis=(1, 2))
+    for i in sorted((i for i, b in enumerate(names) if b.startswith("~") and y[i, :, 3].any() and not rest[i]), key=lambda i: (-y[i, :, 3].sum(), names[i])):
+        room = [(round(rest[j] - y[j, :, 3].mean(), 9), -j) for j in range(len(names)) if rest[j] and not (y[j, :, 3] * y[i, :, 3]).any()]
+        if room and max(room)[0] > 0:
+            y[-max(room)[1], :, 3] += y[i, :, 3]
+            y[i, :, 3] = 0
+    return y
+
+
+def unlisted(rows, use):
+    """By AI: the share of all names given (first run, uncut) that are outside the file of spellings after the joins and that no other AI gives."""
+    who, n, k = defaultdict(set), Counter(), Counter()
+    R = [r for r in rows if r["set"] in K.SETS and r["run"] == "1" and r["category"] in use]
+    for r in R:
+        for b in filter(None, r["brands"].split("|")):
+            who[(r["category"], b)].add(r["ai"])
+    for r in R:
+        for b in filter(None, r["brands"].split("|")):
+            n[r["ai"]] += 1
+            k[r["ai"]] += b.startswith("~") and len(who[(r["category"], b)]) == 1
+    return {m: round(100 * k[m] / n[m], 2) if n[m] else None for m in K.AIS}
+
+
 def odd_names(Y, names, k, other=None):
     """Brands that AI k names at least 20 points more, or less, often than every other AI. other: the same rates from DeepSeek's second run, which have to agree."""
     out = []
@@ -148,6 +185,15 @@ def length(rows):
     return out
 
 
+def turns_on(v):
+    """If the main test is confirmed: the looks beside it that don't confirm it. The headline names them."""
+    if v["H_Further"]["label"] != "CONFIRMED":
+        return []
+    beside = {x: v[x] for x in ("with_the_second_answers", "without_names_that_one_ai_alone_gives", "best_case_for_spelling")}
+    beside |= {f"without the questions of set {s}": x for s, x in v["without_the_questions_of_set"].items()}
+    return [n for n, x in beside.items() if x["label"] != "CONFIRMED"] + [f"without {m}" for m, x in v["without_us_model"].items() if not (x and x["low"] > 0 and x["gap"] >= L.MARGIN)]
+
+
 def score(rows, table=()):
     main = [r for r in rows if r["set"] in K.SETS]
     C = {c: cube(main, c) for c in K.CATEGORIES}
@@ -159,6 +205,9 @@ def score(rows, table=()):
     v["with_the_second_answers"] = test({c: x[1] for c, x in two.items() if x[1].shape[1] >= K.MIN_QUESTIONS}, twice, enough)
     v["without_the_questions_of_set"] = {s: test({c: Y[c][:, C[c][2] != s] for c in use}, twice, enough) for s in K.SETS}
     v["without_names_that_one_ai_alone_gives"] = test({c: Y[c][(Y[c].any(axis=1)).sum(axis=1) > 1] for c in use}, twice, enough)
+    v["best_case_for_spelling"] = test({c: best_case_for_spelling(names[c], Y[c]) for c in use}, twice, enough)
+    v["unlisted_names_of_one_ai_alone_pct"] = unlisted(rows, use)
+    v["the_same_rule_for_each_us_model"] = same_rule_for_the_others(Y, enough)
     v["without_us_model"] = {}
     for m in K.US_MODELS:      # description: the two others with each other, less DeepSeek with those two
         g = []
@@ -166,6 +215,7 @@ def score(rows, table=()):
             s = L.pairs(cube(main, c, ais=[a for a in K.AIS if a != m])[1])
             g.append(float(s[0, 1] - (s[2, 0] + s[2, 1]) / 2))
         v["without_us_model"][m] = dict(zip(("gap", "low", "high"), L.interval(g))) if len(g) > 1 else None
+    v["confirmed_but_turns_on"] = turns_on(v)
     v["top_five_shared"] = {f"{a} and {b}": {"mean": round(float(np.mean(x)), 3), "by_category": dict(zip(use, [round(z, 2) for z in x]))} for i, a in enumerate(K.AIS) for j, b in enumerate(K.AIS) if i < j
                             for x in [[L.top_five_shared(Y[c][:, :, i], Y[c][:, :, j]) for c in use]] if x}
     rate2 = {c: dict(zip(two[c][0], two[c][1][:, :, 3].mean(axis=1))) for c in use if two[c][1].size}
@@ -188,26 +238,31 @@ def main(a):
         ok = [r for r in R if r["status"] == "ok"]
         print("answered:", len({r["call_id"] for r in ok}), "of", K.N_CALLS, "; without thinking tokens:", sum(not r["thinking_tokens"] for r in ok), f"; ${sum(r['cost_usd'] for r in R):.2f}")
         return
-    before = join_table(rows_of(git(K.V80_BRANCH, K.V80_JOINS) or "category,name,brand\n"))
     if a == ["--code"]:
         old = git(K.V80_DATA, K.V80_RAW)
         if not old:
             sys.exit(f"REFUSED: v0.80's answers aren't at the tag {K.V80_DATA}")
         rows, wrong = code([json.loads(x) for t in (old, Q.RAW.read_text(encoding="utf-8")) for x in t.splitlines() if x.strip()])
         S80.write(CODED, rows)
-        (K.DATA / "v81_names_to_join.txt").write_text(to_join(rows, before), encoding="utf-8")
+        (K.DATA / "v81_names_to_join.txt").write_text(to_join(rows), encoding="utf-8")
         print(len(rows), "answers read;", len(wrong), "of another model left out")
         return
     if OUT.exists():
         sys.exit("REFUSED: the result exists. It is scored once")
-    joins = {**before, **(join_table(S80.read(JOINS)) if JOINS.exists() else {})}
-    rows = S80.joined(S80.read(CODED), joins)
-    v, odd, table = score(rows, S80.read(K.PREREG / "owners_v0_81.csv") + (S80.read(OWNERS) if OWNERS.exists() else []))
+    old = git(K.V80_BRANCH, K.V80_JOINS)
+    if not JOINS.exists() or old is None:
+        sys.exit("REFUSED: the joins of this study or v0.80's aren't there. A file with its first line alone says that nothing had to be joined")
+    coded, mine = S80.read(CODED), join_table(S80.read(JOINS))
+    v, odd, table = score(S80.joined(coded, mine), S80.read(K.PREREG / "owners_v0_81.csv") + (S80.read(OWNERS) if OWNERS.exists() else []))
+    also = score(S80.joined(coded, {**join_table(rows_of(old)), **mine}))[0]["H_Further"]
+    v["with_v0_80s_joins_too"] = {x: also.get(x) for x in ("gap", "low", "high", "label")}
+    if v["H_Further"]["label"] == "CONFIRMED" != also["label"]:
+        v["confirmed_but_turns_on"].append("with v0.80's joins too")
     OUT.write_text(json.dumps(v, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     S80.write(K.DATA / "table_v0_81.csv", table)
     if odd:
         S80.write(K.DATA / "far_names_v0_81.csv", odd)
-    print("H_Further", v["H_Further"]["label"], {k: x for k, x in v["H_Further"].items() if k in ("gap", "low", "high")})
+    print("H_Further", v["H_Further"]["label"], {k: x for k, x in v["H_Further"].items() if k in ("gap", "low", "high")}, "turns on:", v["confirmed_but_turns_on"] or "nothing")
 
 
 if __name__ == "__main__":
