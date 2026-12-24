@@ -166,3 +166,12 @@ The texts of the paper, the report and the site page were written on December 23
 **What it may do to the data.** If Gemini's missing answers come, they come hours later than the others of day one. The time of each answer is in the raw file. Only the number, the state and the times of the calls were read for this entry. No answer was opened.
 
 **Cost.** Gemini's answers cost more than planned. The expected total rises from about $50 to about $66. The pause at $75 and the stop at $95 stay.
+
+## Entry 5 (before coding and scoring, 2026-12-23): a second use of these answers, fixed beforehand
+
+The answers will also be used once for a check outside this registration: whether a wider margin, meant for a later version of the score, holds on them. Its rules and its script were written before any answer was coded. The two files will be published with that work. Their SHA-256 checksums, so that anyone can see they weren't changed:
+
+- the note with the rules: 066af4d6f033d52ca73d972516ac2901ef354cd8e88ce41931d8a7a871ee945f
+- the script: b67e1b1e56682ca4d68bc472d037b566c190ba103949976fcf17c71fc95967f4
+
+The check runs after this study's own scoring. It changes no question, rule or verdict of this study, and it will be reported whatever it shows.
