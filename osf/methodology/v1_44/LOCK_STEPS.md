@@ -47,7 +47,7 @@ Commands run from the root of the worktree, with the program's Python and `PYTHO
 
 **v0.75 goes first.** Its calls end by rule at 18:01 on December 26. If it isn't whole on Friday morning, wait for it.
 
-**v0.80 and v0.81 start on the evening of December 26,** and v0.80's calls must end on December 31. If this study hasn't started by 12:00 on December 26, let those two go first, and take the first free day after them. January 10 is the last one.
+**v0.80 is planned from 00:05 on December 26, and v0.81 comes after it.** v0.80's calls must end on December 31. If this study can't start by 18:00 on December 25, let those two go first, and take the first free day after them. January 10 is the last one.
 
 **Google's spending limit.** Look at it before step 6. This study needs about $5 there, $7 at most. A limit reached in the middle of the 24 hours can cost the study.
 

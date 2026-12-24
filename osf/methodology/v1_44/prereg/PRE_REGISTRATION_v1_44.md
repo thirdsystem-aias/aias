@@ -370,7 +370,7 @@ Some ties are closer to this study. Cheil Worldwide, a Samsung affiliate, sells 
 
 ## 9. Limits
 
-1. One change of models, one model a vendor on each side. Google's older model is from its small tier.
+1. One change of models, one model a vendor on each side. Google's older model is from its small tier. "Newest" means the models of the program's current panel, as in v0.68. OpenAI has since released GPT-6.2 Astra (November 17, 2026) and GPT-6.3 Astra (December 11, 2026), which aren't in it.
 2. The 24 questions come from one grid written by an AI model: one buyer in the US who describes a need. Real buyers' questions may differ more.
 3. Three categories, all consumer goods, carry the tests.
 4. December's six and the 24 were asked at different dates. The six on the day show large changes only.
@@ -397,7 +397,7 @@ Some ties are closer to this study. Cheil Worldwide, a Samsung affiliate, sells 
 
 **The high case fits.** $23.46 and the reserve of the last request ($0.34) stay under $24. If the longest planned lengths of v0.75 came on top, the bill would be $26.04. The script would then stop at $24 and cut repeats of the fourth and fifth blocks.
 
-**Limits in the script.** Each request reserves its worst case before it is sent. The script pauses at $20 of recorded spend and waits for the author's word, which he can give in advance. It never sends a request that could take recorded spend past $24, approved or not. The dollar left under $25 covers the seven neutral prompts and anything a vendor bills without answering.
+**Limits in the script.** Each request reserves its worst case before it is sent. The script pauses at $20 of recorded spend and waits for the author's word, which he can give in advance. It never sends a request that could take recorded spend past $24, approved or not. The seven neutral prompts (a few cents) and anything a vendor bills without answering aren't in that count.
 
 ## 11. Order of events
 

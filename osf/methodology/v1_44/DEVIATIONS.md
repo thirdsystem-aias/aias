@@ -103,6 +103,16 @@ No question, brand, test, bar or verdict rule changed. The removed run never had
 
 **The window.** Calls may start on December 25, 2026, 00:00 US Central, where the draft had December 28. No scientific reason held the study back. An earlier day is better: less time passes since December 23, when the six were asked before. The last day, January 10, 2027, stays. §2.3 now says that v0.75's answers would be only days older. That weakens the case for asking the newest models again. What stays of it: both sides under the same conditions, and the six on the same day. The made-up worlds with a date effect (§6.2) are unchanged.
 
+## Entry 1f (ex ante, 2026-12-24): a last read before the lock
+
+Another session of Claude Opus 5.6, which had written none of the study, compared the text with the code after Entry 1e, ran the tests and the dry run again, and read the vendors' prices and end dates on their pages. Prices and dates stand. No question, model, brand, test, bar or limit changed.
+
+| Found | Changed, before the lock |
+|---|---|
+| The text calls GPT-6 Astra "newest", and OpenAI has released two later versions (its API changelog: November 17 and December 11, 2026) | §9 says what "newest" means, as v0.68's registration did. The model stays, because the jumps on the six were measured with it |
+| §10 spoke of a dollar under $25, and the limit is $24 | The seven neutral prompts cost a few cents and aren't in the count of $24. §10 says so |
+| The run sheet had v0.80 starting on the evening of December 26 | It is planned from 00:05 that day |
+
 ## Entry 2: the author's decision
 
 Not recorded yet. The lock waits for it. It has to cover: running the study; spend up to $24, with the pause at $20 approved in advance or not; §8 as it stands now; and the date of the lock.
