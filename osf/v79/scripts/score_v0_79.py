@@ -22,7 +22,7 @@ NUM = ["known", "liked", "since", "since_other", "price_step", "familiarity", "v
 
 def brands():
     r = list(csv.DictReader((K.PREREG / "brands_v0_79.csv").read_text(encoding="utf-8").splitlines()))
-    B = {c: np.array([x[c] for x in r]) for c in ("category", "brand", "mark", "asked_before", "price_confirmed")}
+    B = {c: np.array([x[c] for x in r]) for c in ("category", "brand", "asked_before", "price_confirmed")}
     for c in NUM:
         B[c] = np.array([float(x[c]) if x[c] != "" else np.nan for x in r])
     return B
@@ -184,7 +184,7 @@ def analyse(rows, B, full=True):
         for c in K.CATEGORIES:
             d[f"{t}, without {c}"] = short(one_test(y, B, t, keep & (B["category"] != c)))
         d[f"{t}, the kinds not asked about before"] = short(one_test(y, B, t, keep & ~np.isin(B["category"], list(K.ASKED_KINDS))))
-        d[f"{t}, without the marked brands"] = short(one_test(y, B, t, keep & (B["mark"] == "")))
+        d[f"{t}, without the brands of a past employer"] = short(one_test(y, B, t, keep & ~np.isin(B["brand"], list(K.PAST_EMPLOYER))))
         d[f"{t}, without the brands asked about before"] = short(one_test(y, B, t, keep & (B["asked_before"] == "")))
         d[f"{t}, with the 2024 name rating alone"] = short(one_test(y, {**B, "known": B["familiarity"]}, t, keep))
     d["H_Cheap, price steps that a page confirms"] = short(one_test(y, B, "H_Cheap", keep & (B["price_confirmed"] == "yes")))
@@ -213,19 +213,18 @@ def table(rows, B):
         a, b = (len(i) + 1 - rankdata(B["known"][i]), len(i) + 1 - rankdata(np.nan_to_num(y[i])))
         for k in np.argsort(b, kind="stable"):
             j = i[k]
-            out.append({"category": c, "brand": B["brand"][j], "mark": B["mark"][j], "answers": tot[c], "answers_naming": int(round(np.nan_to_num(y[j]) * tot[c])), "place_named": f"{b[k]:g}", "place_known": f"{a[k]:g}", "of": len(i),
+            out.append({"category": c, "brand": B["brand"][j], "answers": tot[c], "answers_naming": int(round(np.nan_to_num(y[j]) * tot[c])), "place_named": f"{b[k]:g}", "place_known": f"{a[k]:g}", "of": len(i),
                         "value_answers": tv[c], "value_naming": int(round(np.nan_to_num(v[j]) * tv[c]))})
     return out
 
 
 def markdown(rows, B):
     T = table(rows, B)
-    out = ["# Known by people, named by AI", "", "Twenty-seven answers a question, from three models, with web search off. Known is a survey of US members of an online panel, 2020 and 2024. A repeat could change many rows. "
-           "A mark is a tie with the author's employer's group (\u2020 agency work, \u2021 supply or sale) or with a past employer of his (\u00a7).", ""]
+    out = ["# Known by people, named by AI", "", "Twenty-seven answers a question, from three models, with web search off. Known is a survey of US members of an online panel, 2020 and 2024. A repeat could change many rows.", ""]
     for c in K.CATEGORIES:
         v = [r for r in T if r["category"] == c]
         out += [f"## {K.WORD[c][0].upper() + K.WORD[c][1:]}", "", "| Brand | Answers that name it | Place named | Place known |", "|---|---|---|---|"]
-        out += [f"| {r['brand']}{r['mark']} | {r['answers_naming']} of {r['answers']} | {r['place_named']} | {r['place_known']} |" for r in v] + [""]
+        out += [f"| {r['brand']} | {r['answers_naming']} of {r['answers']} | {r['place_named']} | {r['place_known']} |" for r in v] + [""]
     return "\n".join(out)
 
 

@@ -50,7 +50,6 @@ PROBES = [json.loads(x) for x in (K.PREREG / "probes_v0_79.jsonl").read_text(enc
 B = S.brands()
 quiet = lambda *_: None               # noqa: E731
 ONE = {c: [b for b, k in zip(B["brand"], B["category"]) if k == c] for c in K.CATEGORIES}
-SIGNS = set("\u2020\u2021\u00a7")
 
 
 def rec(p, m, run, text, served=None, **kw):
@@ -92,11 +91,10 @@ class Registry(unittest.TestCase):
             self.assertIn(r["confirmed"], ("yes", "partly", "no", "disagrees"))
             self.assertTrue(r["page"] or r["confirmed"] == "no", r)
 
-    def test_marks(self):
-        m = dict(zip(B["brand"], B["mark"]))
-        self.assertTrue(all(set(x) <= SIGNS for x in m.values()))
-        for b, s in (("Nike", "\u2020"), ("Kroger", "\u2020\u2021"), ("Target", "\u2021"), ("Aveeno", "\u00a7"), ("Subway", ""), ("Holiday Inn", ""), ("Chase", "")):
-            self.assertEqual(m[b], s, b)
+    def test_no_marks_and_the_brands_of_a_past_employer(self):
+        self.assertNotIn("mark", R.read("brands_v0_79.csv", K.PREREG)[0])
+        self.assertEqual(K.PAST_EMPLOYER - set(B["brand"]), set())
+        self.assertEqual(len(K.PAST_EMPLOYER), 5)
 
 
 class Reading(unittest.TestCase):
@@ -261,7 +259,8 @@ class Verdicts(unittest.TestCase):
         b = {**B, "searched": SEARCHED}
         d = S.analyse(rows, b)["beside"]
         self.assertFalse([k for k, v in d.items() if isinstance(v, dict) and "label" in v])
-        self.assertEqual(d["H_Known, without the marked brands"]["brands"], int((B["mark"] == "").sum()) - self.lost())
+        self.assertEqual(d["H_Known, without the brands of a past employer"]["brands"], 177 - 5)
+        self.assertFalse([k for k in S.table(rows, b)[0] if "mark" in k])
         t = S.markdown(rows, b)
         self.assertEqual(t.count("\n## "), 17)
         self.assertEqual(len(S.table(rows, b)), 177)
@@ -269,12 +268,6 @@ class Verdicts(unittest.TestCase):
         self.assertEqual(d["H_Cheap, with searches held equal too"]["brands"], 82)
         for w in ("winner", "best brand", "CONFIRMED"):
             self.assertNotIn(w, t)
-
-    @staticmethod
-    def lost():
-        """brands of a question that keeps fewer than five once the marked ones are out"""
-        n = {c: int(((B["category"] == c) & (B["mark"] == "")).sum()) for c in K.CATEGORIES}
-        return sum(v for v in n.values() if v < K.MIN_IN_CATEGORY)
 
     def test_every_outcome_has_its_text(self):
         for t in S.SPEC:
@@ -629,6 +622,10 @@ class Papers(unittest.TestCase):
             self.assertIn(v, self.P)
         for q in K.QUESTIONS.values():
             self.assertIn(q.split("{w}")[0], self.P)
+
+    def test_one_general_statement_and_no_list_of_ties(self):
+        self.assertIn("**Conflict of interest.** I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research.\n", self.P)
+        self.assertNotRegex(self.P, "McKinney|Barbarian|Cheil|\u2020|\u2021|marked brands")
 
     def test_no_open_bracket(self):
         self.assertFalse(re.findall(r"\[(?!\d)[^\]]*\](?!\()", self.P))

@@ -1,6 +1,6 @@
 # LOCK_STEPS: v0.79, from the lock to the score
 
-**Not to be run yet.** The separate review is done (`DEVIATIONS.md`, Entry 1). Open before block 1: a short second look at what changed, and the author's yes to the study, to §8 of the registration and to the $24. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`), `SERPAPI_KEY` and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths, which isn't deposited. Set it once in each terminal:
+**Not to be run yet.** The separate review and a second look are done (`DEVIATIONS.md`, Entries 1 and 2). On December 24 the tie lists went and the window moved (Entry 3). Open before block 1: the author's yes to the study, to §8 of the registration and to the $24. If he still holds shares or a pension from Johnson & Johnson, Kenvue or Kimberly-Clark, §8 says so before the lock. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`), `SERPAPI_KEY` and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths, which isn't deposited. Set it once in each terminal:
 
 ```bash
 export LOCK_ENV=/full/path/to/lock_env_79.sh
@@ -12,9 +12,18 @@ Without it a block stops at once. Keep that file and the folder of logs somewher
 
 **Search numbers cost no money, but they use an allowance that v0.67 needs too.** v0.67's third pull runs on Thursday, December 24, from 14:12 Central. Block 6 sends nothing before 15:00 Central that day, and nothing at all until the operator has recorded that the pull is whole. Never run block 6 "just to test". The tests use made-up numbers.
 
-**Order among studies:** after v0.75 and v0.67 have ended, and never while another paid run is on. Calls from January 4, 2027, 14:00 UTC, and none after February 27, 2027, 05:59:59 UTC.
+**Order among studies.** Search numbers may be pulled while a paid run of another study is on. The calls of block 8 may not. Calls from December 26, 2026, 06:00 UTC, and none after February 27, 2027, 05:59:59 UTC.
 
-**What was rehearsed** on made-up numbers and answers, in a throwaway repository: blocks 1, 2, 3 and 5 without the deposits, 6 with an invented search service and clock, 9 and 10. Block 8 was replaced by a file of 612 made-up answers. **What was never run:** the deposits, the check of served models, SerpApi, and the script of block 8, whose parts are tested on their own.
+| When (US Central) | What |
+|---|---|
+| Thursday, December 24, evening | Blocks 1 to 5. Then day 1 of block 6: sizing and pull 1, after 15:00 and once v0.67's third pull is whole |
+| Friday, December 25 | Pull 2, at least 20 hours after pull 1 |
+| Saturday, December 26 | Pull 3, at least 20 hours after pull 2, and the gate |
+| Sunday, December 27, or the first free day | Blocks 7 to 10, after v0.80 and v0.81 have said "result: done" |
+
+If the lock moves by a day, everything moves by a day. **Lock before anybody reads an answer of v0.80 or v0.81:** they ask the same models about some of the same kinds of business. If that is no longer so, `DEVIATIONS.md` says who had read what, before block 1. **Google's spending limit:** look at it before block 8. This study needs about $4 there, $8 at most.
+
+**What was rehearsed** on made-up numbers and answers, in a throwaway repository: blocks 1, 2, 3 and 5 without the deposits, 6 with an invented search service and clock, 9 and 10. Block 8 was replaced by a file of 612 made-up answers. **What was never run:** the deposits, the check of served models, SerpApi, and the calls of block 8. The dry run of its script ran on December 24 with the network blocked: 612 calls, OK.
 
 ## 1. Last checks, one commit
 

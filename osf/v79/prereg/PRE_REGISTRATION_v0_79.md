@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.79 (known by people, named by AI): does what people know tell us more than what they search for, and which of the two goes closer with naming?
 
-**Revision r3, draft of December 24, 2026, after a separate review and a second look.** No model has been asked anything for this study, and no search number has been requested.
+**Revision r4, draft of December 24, 2026, after a separate review and a second look.** No model has been asked anything for this study, and no search number has been requested.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -111,7 +111,7 @@ The starting point is the 244 names of BRAND 2024 in consumer industries. Each w
 
 ### §2.4 Models, settings and window
 
-`claude-fable-5-2` (batch), `gpt-6-astra`, `gemini-4-carbon`. All three are required; if one isn't served when the free check runs, the study waits, and nothing is swapped in. Vendor defaults, at most 16,384 output tokens, no system prompt, independent calls, one fixed random order (seed 790001), search off. An answer counts only if the served model is the one requested or a dated snapshot of it. Calls run between January 4 and February 26, 2027, within 72 hours of the first one.
+`claude-fable-5-2` (batch), `gpt-6-astra`, `gemini-4-carbon`. All three are required; if one isn't served when the free check runs, the study waits, and nothing is swapped in. Vendor defaults, at most 16,384 output tokens, no system prompt, independent calls, one fixed random order (seed 790001), search off. An answer counts only if the served model is the one requested or a dated snapshot of it. Calls run between December 26, 2026 and February 26, 2027, after the gate, within 72 hours of the first one.
 
 ## §3 Coding
 
@@ -202,7 +202,7 @@ Otherwise UNDETERMINED. CONFIRMED is read first. If a whole interval is below 0,
 
 **Missing.** A model that gives under 90% of its answers makes every result UNDETERMINED. A question where some model gives under 80% leaves the tests, and so does a question that keeps fewer than five usable brands.
 
-**Beside them, with no label:** each test by model, by wording and without each question; for the nine kinds that v0.71 and v0.73 didn't ask about; without the 51 brands asked about before; without the marked brands; with the 2024 name rating alone; `H_Cheap` with the confirmed price steps alone, with searches held equal too, without fast food and dollar stores, and with the wording on value for the money; `H_Old` with the other founding years; the share of answers that name the cheapest step, in the three wordings and in the one on value; each brand's place in known and in naming; names outside the list, by model.
+**Beside them, with no label:** each test by model, by wording and without each question; for the nine kinds that v0.71 and v0.73 didn't ask about; without the 51 brands asked about before; without the five brands of a past employer of the author (§8); with the 2024 name rating alone; `H_Cheap` with the confirmed price steps alone, with searches held equal too, without fast food and dollar stores, and with the wording on value for the money; `H_Old` with the other founding years; the share of answers that name the cheapest step, in the three wordings and in the one on value; each brand's place in known and in naming; names outside the list, by model.
 
 ## §6 What the tests can detect
 
@@ -307,19 +307,11 @@ The scorer fills in the figures and prints these sentences (`texts_v0_79.py`). I
 
 ## §8 Declarations
 
-**Conflict of interest.** The author is Director, Corporate Brand Creative and Governance, at Samsung Electronics America, a wholly owned subsidiary of Samsung Electronics. This research is independent of that employment. Samsung Electronics America bought Harman International in March 2017, so the group sells headphones and car sound systems under Harman's brands as well as Samsung's own. Samsung Electronics also holds shares in companies that work with, or compete with, measured brands: Cheil Worldwide (advertising), Samsung SDI (batteries), Samsung SDS (business software) and Hotel Shilla (hotels and duty-free shops). The ties of the measured brands are listed below from public sources read on December 23 and 24, 2026. The list is not exhaustive, since supplier and agency relationships are not always public.
+**Conflict of interest.** I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research.
 
-*This study.* No brand in the list belongs to the group, as far as the reading showed. Electronics, computers, phones, software, media, telecoms and cars were left out before any answer, because the group sells there or supplies the makers. Best Buy is out with them. Some of the 17 kinds are fields in which companies of the wider Samsung group work. Samsung Fire & Marine insures business risks in the United States, directly and through Canopius. Samsung C&T sells clothing under its own brands. Hotel Shilla runs hotels, and held 30% of a skincare company formed with L'Oréal from 2022 until January 2025. At least three money products in the US carry Samsung's name, one of them a cash account offered by SoFi Securities. Samsung isn't the bank in any of them. Home Depot, Lowe's and other stores in the list sell Samsung products.
+*This study.* No brand in the list belongs to the group. Electronics, computers, phones, software, media, telecoms and cars were left out before any answer, because the group sells there or supplies the makers. Best Buy is out with them. Several stores in the list, among them Walmart, Target, Costco, Home Depot and Lowe's, sell Samsung products; every test is also given without stores and without home stores. Companies of the group also work in insurance, clothing and hotels, under names that aren't in the list. At least three money products in the US carry Samsung's name, one of them a cash account offered by SoFi Securities. Samsung isn't the bank in any of them, and SoFi isn't in the list.
 
-*Marks.* The list was compared with the program's one table of ties (version 1.1, December 23, 2026). A brand is marked when a source names it: † for work by an agency of Cheil Worldwide's network, done at least in part while the agency belonged to the group, and ‡ for supply, sale or joint work. There is no age limit, so the kind of work and the years stand beside each mark in `prereg/inputs/ties_v0_79.csv`. 33 brands carry a mark, those with § included. All stay in, and every result is also given without them.
-
-*Agency work (†).* Burger King, Burlington, Delta, Domino's, Dunkin', KFC, Kroger, M&T Bank, New Balance, Nike, Olive Garden, Pepsi, Pizza Hut, Popeyes, Ross Dress for Less, Sherwin-Williams and Starbucks. Most of it is regional or past: Pepsi (2015), Dunkin' (South Korea, 2012), Domino's (the UK, until 2017), KFC (the UK, until about 2022), Pizza Hut (the UK, until 2024), Burger King (South Korea, last in 2024), Starbucks (Europe, the Middle East and Africa, until about 2023), Popeyes (the US, until July 2026), New Balance (the UK in 2017, the Middle East in 2020 and 2021), Nike (its shops in the UK, 2021) and Delta (outside the Americas, from 2019, no end found). Listed as current: Burlington, Kroger, M&T Bank, Olive Garden (Canada), Ross Dress for Less and Sherwin-Williams.
-
-*Supply, sale or joint work (‡).* American Airlines, Costco, Hilton, Home Depot, Kroger, Lowe's, Macy's, Marriott, McDonald's, Sam's Club, Target and Walmart. The marks of Home Depot, Lowe's and Sam's Club were added here, because they sell Samsung products and the table lacked them.
-
-*Past employer (§).* The author worked for Johnson & Johnson Consumer Health and then Kenvue from 2018 to 2023. Aveeno, Johnson's, Lactaid, Listerine and Neutrogena belonged to them. Kimberly-Clark bought Kenvue on November 2, 2026.
-
-*Named without a mark.* Some ties are with an owner, and the source doesn't name the brand: IHG (Holiday Inn), Hilton (Hampton Inn and DoubleTree), Marriott (Courtyard), L'Oréal (Maybelline) and Nestlé (Lean Cuisine and Stouffer's, from a source with no date). Work for Subway (2012) and Gatorade (2011) came before the agency joined the group. Stop & Shop is on lists without a date, and Coca-Cola in one encyclopedia. Chase linked its payment service with Samsung Pay in 2018. Some brands have an owner whose own name carries a mark: Food 4 Less (Kroger), Converse (Nike), and seven more of PepsiCo's beside Pepsi: Mountain Dew, Lay's, Cheetos, Doritos, Tostitos, Ruffles and Quaker. Gatorade is PepsiCo's too. Agency and supply work isn't always public, so there may be more ties.
+*Past employer.* The author worked for Johnson & Johnson Consumer Health and then Kenvue from 2018 to 2023. Aveeno, Johnson's, Lactaid, Listerine and Neutrogena belonged to them. Kimberly-Clark bought Kenvue on November 2, 2026. The five stay in, and every result is also given without them.
 
 **Ties with the makers of the models.** Samsung Electronics, the parent of the author's employer, is an investor in Anthropic, the developer of the Claude models (funding round announced on May 28, 2026). Anthropic's announcement names Samsung as a strategic infrastructure partner; the Korean press reports that Samsung Electronics took the stake and gives no amount. Claude Fable 5.2 gives a third of the answers here, and Claude was used to prepare the study. Alphabet, the owner of Google, whose Gemini 4 Carbon is measured here, is one of the five largest customers of Samsung Electronics. Samsung SDS, in which Samsung Electronics holds 22.6%, resells Claude and OpenAI's ChatGPT Enterprise and is a Google Cloud partner; OpenAI's GPT-6 Astra is measured here. All three makers are tied to the group in some way, so no model is flagged. The questions ask for companies and brands of 17 kinds, no maker of a model is among the answers that count, and every result is also given for each model alone. The sources are in `DEVIATIONS.md`, Entry 0. The list is not exhaustive.
 
@@ -335,7 +327,7 @@ Samsung Electronics had no role in the design, conduct, analysis, or reporting o
 
 ## §9 Limits
 
-1. The survey is of an online panel, in 2020 and 2024. The answers are from 2027.
+1. The survey is of an online panel, in 2020 and 2024. The answers are from the last days of 2026 or from early 2027.
 2. Private and foreign brands (Wegmans, IKEA, Adidas) aren't in the survey. They count as other names, so the study can't say how known they are.
 3. People search for a bank to log in and for a store to find its hours. Search counts measure use as well as interest.
 4. No topic was looked at in Google before the lock. The check by words catches part of the wrong ones. Words have faults of their own: those with a second word find too few searches.
@@ -355,7 +347,7 @@ Samsung Electronics had no role in the design, conduct, analysis, or reporting o
 
 **Stopping rule.** None on results. The gate can stop the study before any answer, and the cost limits can stop the calls.
 
-**Change log.** r0, December 23, 2026: design, brand list, simulations. r1, December 24, 2026: the lock comes before the search numbers; one term a brand; joins and stop rules; marks from the program's table of ties; the reader's names; price steps and years checked; a registered text for each outcome; the row on regional names. r2, December 24, 2026, after a separate review and before any search number or answer: `H_Closer` is the second main test and `H_Cheap` is secondary; `H_Adds` and `H_Cheap` are FALSIFIED below 0.30 in place of 0.20; the third pull uses plain words, with a check; two more endings; a fault in the joins repaired; the texts on "enough", on old and on cheap brands changed. r3, the same day, after a second look: the gate counts only requests that came back whole; ten plain words changed; two rows in the gate's table; small changes of wording. No search number and no answer existed at any of these dates.
+**Change log.** r0, December 23, 2026: design, brand list, simulations. r1, December 24, 2026: the lock comes before the search numbers; one term a brand; joins and stop rules; marks from the program's table of ties; the reader's names; price steps and years checked; a registered text for each outcome; the row on regional names. r2, December 24, 2026, after a separate review and before any search number or answer: `H_Closer` is the second main test and `H_Cheap` is secondary; `H_Adds` and `H_Cheap` are FALSIFIED below 0.30 in place of 0.20; the third pull uses plain words, with a check; two more endings; a fault in the joins repaired; the texts on "enough", on old and on cheap brands changed. r3, the same day, after a second look: the gate counts only requests that came back whole; ten plain words changed; two rows in the gate's table; small changes of wording. r4, the same day: one general statement on the author's employer in place of the list of ties and the marks; one side run changed; calls from December 26 (`DEVIATIONS.md`, Entry 3). No search number and no answer existed at any of these dates.
 
 ## §11 Sources
 

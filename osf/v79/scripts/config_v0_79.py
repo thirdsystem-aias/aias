@@ -59,10 +59,10 @@ NOT_BEFORE = datetime(2026, 12, 24, 21, 0, 0, tzinfo=timezone.utc)      # 15:00 
 
 SEED_ORDER, SEED_POWER = 790001, 79   # the order of the questions; made-up answers. No label uses a random draw
 PAUSE_USD, STOP_USD = 20.0, 24.0
-WINDOW_START = datetime(2027, 1, 4, 14, 0, 0, tzinfo=timezone.utc)
+WINDOW_START = datetime(2026, 12, 26, 6, 0, 0, tzinfo=timezone.utc)
 WINDOW_HARD_END = datetime(2027, 2, 27, 5, 59, 59, tzinfo=timezone.utc)
 DEPS = ["osf/v45/scripts/budget_v0_45.py"]
-SIGNS = {"agency": "\u2020", "supply": "\u2021", "past": "\u00a7"}
+PAST_EMPLOYER = {"Aveeno", "Johnson's", "Lactaid", "Listerine", "Neutrogena"}      # brands of Johnson & Johnson and Kenvue, where the author worked from 2018 to 2023
 
 
 def blocking(served):

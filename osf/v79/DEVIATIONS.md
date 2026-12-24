@@ -6,11 +6,7 @@ Every change after the lock gets an entry with its date, whether it was made bef
 
 ### Part A. Conflict-of-interest handling
 
-**The list against the table of ties.** The 177 brands were compared with the program's one table of ties (version 1.1, December 23, 2026), supply ties included. It gave 25 brands a mark; 15 of them had none in the first draft: Kroger, Sherwin-Williams, M&T Bank, KFC, Burger King, Dunkin', Pizza Hut, Olive Garden, Popeyes, Pepsi, Nike, New Balance, Delta, Marriott and Hilton. Five brands were compared again under the table's spelling (Hampton, DoubleTree, JetBlue, Citibank, MetLife). Every row, with its kind of work, years and address, is in `prereg/inputs/ties_v0_79.csv`.
-
-**Added here.** Home Depot, Lowe's and Sam's Club sell Samsung products and aren't in the table. For the first two a page was found (addresses in the file). For Sam's Club it is common knowledge, with no page opened. Wayfair "may sell Samsung products" in the first draft; no page was found and it has no mark.
-
-**One source only:** Kroger, Ross Dress for Less, Olive Garden and Delta for agency work, and every supply tie.
+**The statement.** §8 of the registration has one general statement on the author's employer and no list of ties brand by brand (Entry 3).
 
 **Past employer.** Johnson & Johnson Consumer Health and Kenvue, 2018 to 2023. Lactaid's own page is "published by Kenvue Brands LLC" (https://www.lactaid.com/about-us, read December 24, 2026).
 
@@ -80,3 +76,20 @@ The same reviewer read revision r2. His own program for `H_Closer` gave the same
 | STOP: TOO FEW BRANDS printed one count of two | Both are printed |
 | "Added little" when the bar is 0.30 | "Added less than 0.30" |
 | The revision is r3 and the tag says r1 | Explained in the header |
+
+## Entry 3 (ex ante, 2026-12-24): one general statement in place of lists and marks, and an earlier window
+
+Made before the lock, before any search number and before any call.
+
+**The statement.** The author decided that new studies carry one general statement on his employer and no list of ties brand by brand.
+
+| Removed | What stands there now |
+|---|---|
+| In §8: the lists of agency work, supply and sale, and the names without a mark | The statement; the stores that sell Samsung products, in a sentence; the past employer |
+| `ties_v0_79.csv`, and the column `mark` in `brands_v0_79.csv` | Nothing |
+| The marks in the table of results | Nothing |
+| **A side run for each test:** without the 33 marked brands | A run without the five brands of a past employer. The runs without each question were there before, stores and home stores included |
+
+No brand, question, search term, gate, bar or verdict rule changed. Side runs never have a say in a verdict.
+
+**The window.** Calls may start on December 26, 2026, 06:00 UTC, where the draft had January 4, 2027. The later date came from the queue of studies. What does hold the calls back is the design: three pulls of search numbers at least 20 hours apart, and a gate that is read before any AI is asked. The 52 weeks of the search numbers ended on December 19 and don't move.

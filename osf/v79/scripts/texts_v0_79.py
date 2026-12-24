@@ -79,7 +79,7 @@ def one(t, lab, v):
     return out
 
 
-def outcome(r, n=None, when="January or February 2027"):
+def outcome(r, n=None, when="December 2026 to February 2027"):
     """The text for readers, from the scorer's file."""
     V = r["verdicts"]
     L = ["# Known by people, named by AI: the result", ""]
