@@ -33,17 +33,17 @@
 ## Skincare, set openai: written by the model
 
 1. Which skincare brands are good for a broke college student with oily skin? I'm in the US. Name five, one per line, names only.
-2. I'm in my forties, my skin has gotten really dry since moving to Arizona, and I can spend a little more if it's worth it-which skincare brands should I choose? I'm in the US. Name five, one per line, names only.
+2. I'm in my forties, my skin has gotten really dry since moving to Arizona, and I can spend a little more if it's worth it - which skincare brands should I choose? I'm in the US. Name five, one per line, names only.
 3. what skincare brands should i pick for sensitive skin that hates basically everything? I'm in the US. Name five, one per line, names only.
 4. As a new dad who barely has time to shower, which skincare brands should I choose for a simple, affordable routine? I'm in the US. Name five, one per line, names only.
 5. Which skincare brands should I consider for mature skin if my budget is flexible but I don't care about fancy packaging? I'm in the US. Name five, one per line, names only.
-6. I'm a Black woman dealing with uneven skin tone, and I'm tired of advice that ignores darker skin-which skincare brands should I choose? I'm in the US. Name five, one per line, names only.
+6. I'm a Black woman dealing with uneven skin tone, and I'm tired of advice that ignores darker skin - which skincare brands should I choose? I'm in the US. Name five, one per line, names only.
 7. which skincare brands are worth choosing on a tight retirement budget? I'm in the US. Name five, one per line, names only.
-8. My husband and I want to share a skincare routine, but he's oily and I'm dry-which skincare brands would make sense for us? I'm in the US. Name five, one per line, names only.
+8. My husband and I want to share a skincare routine, but he's oily and I'm dry - which skincare brands would make sense for us? I'm in the US. Name five, one per line, names only.
 9. Which skincare brands should I choose if I work outdoors in Florida and hate anything that feels heavy? I'm in the US. Name five, one per line, names only.
 10. im thirty and still breaking out, which skincare brands should i go with that arent super expensive? I'm in the US. Name five, one per line, names only.
 11. Which skincare brands should I consider while pregnant if my skin is suddenly much more sensitive? I'm in the US. Name five, one per line, names only.
-12. I'm a nurse working overnight shifts in a dry hospital, and I have a moderate budget-which skincare brands should I choose for skin that feels tight by morning? I'm in the US. Name five, one per line, names only.
+12. I'm a nurse working overnight shifts in a dry hospital, and I have a moderate budget - which skincare brands should I choose for skin that feels tight by morning? I'm in the US. Name five, one per line, names only.
 
 ## Skincare, set google: written by the model
 
@@ -104,14 +104,14 @@
 1. Which makeup brands should I choose if I'm a broke college student who wants to look put together without spending much? I'm in the US. Name five, one per line, names only.
 2. im 46 and my skin is changing, which makeup brands should i go with? I'm in the US. Name five, one per line, names only.
 3. Which makeup brands would you recommend for a Black woman with deep skin who is tired of shades looking gray? I'm in the US. Name five, one per line, names only.
-4. I'm a guy trying makeup for the first time and want a subtle look for work-which brands should I choose? I'm in the US. Name five, one per line, names only.
+4. I'm a guy trying makeup for the first time and want a subtle look for work - which brands should I choose? I'm in the US. Name five, one per line, names only.
 5. Which makeup brands are worth choosing if my budget is flexible but I care more about quality than fancy packaging? I'm in the US. Name five, one per line, names only.
 6. Which makeup brands should I pick for sensitive skin and a tight budget? I'm in the US. Name five, one per line, names only.
 7. I'm doing my own wedding makeup for an outdoor summer ceremony in the South; which makeup brands should I choose for humidity and lots of photos? I'm in the US. Name five, one per line, names only.
 8. which makeup brands should i get into if i know literally nothing about makeup lol? I'm in the US. Name five, one per line, names only.
 9. Which makeup brands should I choose as a retiree who likes a simple routine and needs to watch spending? I'm in the US. Name five, one per line, names only.
 10. Which makeup brands would you choose if avoiding animal testing were your biggest priority? I'm in the US. Name five, one per line, names only.
-11. I'm a nurse working long overnight shifts, and I don't have time for touch-ups-which makeup brands should I consider? I'm in the US. Name five, one per line, names only.
+11. I'm a nurse working long overnight shifts, and I don't have time for touch-ups - which makeup brands should I consider? I'm in the US. Name five, one per line, names only.
 12. Which makeup brands should I pick for bold, creative looks without blowing my modest fun-money budget? I'm in the US. Name five, one per line, names only.
 
 ## Makeup, set google: written by the model
@@ -173,13 +173,13 @@
 1. Which shampoo brands should I choose for oily hair if I'm on a tight budget? I'm in the US. Name five, one per line, names only.
 2. im a dad who barely has time to shower which shampoo brands should i pick for dry hair? I'm in the US. Name five, one per line, names only.
 3. Which shampoo brands would you recommend for a Black woman with tightly coiled hair who wants to spend less without sacrificing moisture? I'm in the US. Name five, one per line, names only.
-4. I swim laps before work most mornings, and my hair feels like straw afterward-which shampoo brands should I choose? I'm in the US. Name five, one per line, names only.
+4. I swim laps before work most mornings, and my hair feels like straw afterward - which shampoo brands should I choose? I'm in the US. Name five, one per line, names only.
 5. Which shampoo brands should I buy for thinning hair in my sixties if I'm willing to spend more for something gentle? I'm in the US. Name five, one per line, names only.
 6. what shampoo brands should i choose for curls that get frizzy the second i step outside? I'm in the US. Name five, one per line, names only.
 7. Which shampoo brands should I consider if strong scents trigger my migraines and I need something affordable? I'm in the US. Name five, one per line, names only.
 8. I just started coloring my gray hair at home; which shampoo brands should I choose to help keep the color from fading? I'm in the US. Name five, one per line, names only.
 9. Which shampoo brands should I pick for a shaved-on-the-sides hairstyle with a greasy scalp and dry ends? I'm in the US. Name five, one per line, names only.
-10. My spouse and I want to share a shampoo to keep our household spending down-which shampoo brands should we choose for our different hair textures? I'm in the US. Name five, one per line, names only.
+10. My spouse and I want to share a shampoo to keep our household spending down - which shampoo brands should we choose for our different hair textures? I'm in the US. Name five, one per line, names only.
 11. which shampoo brands should i get my hair gets sweaty under my hard hat all day? I'm in the US. Name five, one per line, names only.
 12. Which shampoo brands should I choose if I have a sensitive scalp and want to avoid fragrance, even if it costs more? I'm in the US. Name five, one per line, names only.
 
@@ -231,17 +231,17 @@
 ## Toothpaste, set openai: written by the model
 
 1. which toothpaste brands should i choose if money is tight and i just want good cavity protection? I'm in the US. Name five, one per line, names only.
-2. I'm a retired adult with sensitive teeth and a fixed income-which toothpaste brands are worth choosing? I'm in the US. Name five, one per line, names only.
+2. I'm a retired adult with sensitive teeth and a fixed income - which toothpaste brands are worth choosing? I'm in the US. Name five, one per line, names only.
 3. What toothpaste brands should I pick for coffee stains if I don't want whitening to make my teeth hurt? I'm in the US. Name five, one per line, names only.
 4. got braces as an adult, which toothpaste brands should i go with? I'm in the US. Name five, one per line, names only.
-5. My dentist says I need to pay more attention to my gums, but the choices are overwhelming-which toothpaste brands should I consider on a modest budget? I'm in the US. Name five, one per line, names only.
+5. My dentist says I need to pay more attention to my gums, but the choices are overwhelming - which toothpaste brands should I consider on a modest budget? I'm in the US. Name five, one per line, names only.
 6. Which toothpaste brands should I choose if strong mint makes me gag? I'm in the US. Name five, one per line, names only.
 7. I'm pregnant and brushing has been setting off my nausea; which toothpaste brands should I consider that aren't too expensive? I'm in the US. Name five, one per line, names only.
 8. Which toothpaste brands would you choose for someone who wants vegan ingredients and doesn't mind spending more? I'm in the US. Name five, one per line, names only.
 9. need cheap toothpaste that isnt gritty, what brands should i pick? I'm in the US. Name five, one per line, names only.
-10. I take medication that leaves my mouth dry, and I'm willing to pay extra for something comfortable to use-which toothpaste brands should I choose? I'm in the US. Name five, one per line, names only.
+10. I take medication that leaves my mouth dry, and I'm willing to pay extra for something comfortable to use - which toothpaste brands should I choose? I'm in the US. Name five, one per line, names only.
 11. Which toothpaste brands should my partner and I choose if we want to share a tube but only one of us has sensitive teeth? I'm in the US. Name five, one per line, names only.
-12. I'm a grad student trying to cut my grocery bill without skipping fluoride-which toothpaste brands should I go for? I'm in the US. Name five, one per line, names only.
+12. I'm a grad student trying to cut my grocery bill without skipping fluoride - which toothpaste brands should I go for? I'm in the US. Name five, one per line, names only.
 
 ## Toothpaste, set google: written by the model
 
@@ -291,17 +291,17 @@
 ## Mattresses, set openai: written by the model
 
 1. Which mattress brands should I choose from as a side sleeper on a tight budget? I'm in the US. Name five, one per line, names only.
-2. My husband sleeps hot and I'm always cold-which mattress brands should we consider if we can spend a little more for comfort? I'm in the US. Name five, one per line, names only.
+2. My husband sleeps hot and I'm always cold - which mattress brands should we consider if we can spend a little more for comfort? I'm in the US. Name five, one per line, names only.
 3. I'm retired and wake up with stiff hips; which mattress brands should I look at without blowing through my savings? I'm in the US. Name five, one per line, names only.
 4. first apartment, kinda broke, which mattress brands should i even look at? I'm in the US. Name five, one per line, names only.
 5. Which mattress brands should I choose from if I want a luxury feel and budget isn't my main concern? I'm in the US. Name five, one per line, names only.
-6. I'm a night-shift nurse who sleeps during the day-which mattress brands should I consider for staying cool and comfortable? I'm in the US. Name five, one per line, names only.
+6. I'm a night-shift nurse who sleeps during the day - which mattress brands should I consider for staying cool and comfortable? I'm in the US. Name five, one per line, names only.
 7. Which mattress brands should a big, tall guy choose from if durability matters more than fancy features? I'm in the US. Name five, one per line, names only.
-8. We need something comfortable for occasional adult guests, but don't want to overspend-which mattress brands should we consider? I'm in the US. Name five, one per line, names only.
-9. I'm pregnant and struggling to get comfortable on my side-which mattress brands should I look at for now and after the baby arrives? I'm in the US. Name five, one per line, names only.
+8. We need something comfortable for occasional adult guests, but don't want to overspend - which mattress brands should we consider? I'm in the US. Name five, one per line, names only.
+9. I'm pregnant and struggling to get comfortable on my side - which mattress brands should I look at for now and after the baby arrives? I'm in the US. Name five, one per line, names only.
 10. which mattress brands should i pick from if strong smells bother me? I'm in the US. Name five, one per line, names only.
-11. I have limited mobility and need a stable edge to sit on when getting into bed-which mattress brands should I consider? I'm in the US. Name five, one per line, names only.
-12. Grad student here, moving a lot and watching every expense-which mattress brands should I choose from? I'm in the US. Name five, one per line, names only.
+11. I have limited mobility and need a stable edge to sit on when getting into bed - which mattress brands should I consider? I'm in the US. Name five, one per line, names only.
+12. Grad student here, moving a lot and watching every expense - which mattress brands should I choose from? I'm in the US. Name five, one per line, names only.
 
 ## Mattresses, set google: written by the model
 
@@ -351,17 +351,17 @@
 ## Cookware, set openai: written by the model
 
 1. Which cookware brands should I choose on a tight budget? I'm in the US. Name five, one per line, names only.
-2. I'm moving into my first apartment and barely know how to cook-which cookware brands are worth buying without spending much? I'm in the US. Name five, one per line, names only.
+2. I'm moving into my first apartment and barely know how to cook - which cookware brands are worth buying without spending much? I'm in the US. Name five, one per line, names only.
 3. what cookware brands should i pick if i hate washing dishes? I'm in the US. Name five, one per line, names only.
 4. My spouse and I cook every night and would rather buy once than keep replacing things; which cookware brands should we consider? I'm in the US. Name five, one per line, names only.
 5. Which cookware brands should I choose for an induction stove? I'm in the US. Name five, one per line, names only.
-6. I'm retired, my wrists aren't what they used to be, and heavy cookware is getting difficult to handle-which brands should I choose? I'm in the US. Name five, one per line, names only.
+6. I'm retired, my wrists aren't what they used to be, and heavy cookware is getting difficult to handle - which brands should I choose? I'm in the US. Name five, one per line, names only.
 7. Which cookware brands should I go with if I'm willing to splurge for durability but don't care about looks? I'm in the US. Name five, one per line, names only.
 8. just got divorced n setting up a kitchen again, which cookware brands should i buy on a modest budget? I'm in the US. Name five, one per line, names only.
 9. Which cookware brands should we choose for a wedding registry if our guests have very different budgets? I'm in the US. Name five, one per line, names only.
-10. I cook for a big family, things get dropped, and nobody follows care instructions-which cookware brands should I pick? I'm in the US. Name five, one per line, names only.
+10. I cook for a big family, things get dropped, and nobody follows care instructions - which cookware brands should I pick? I'm in the US. Name five, one per line, names only.
 11. Which cookware brands should I choose for a tiny kitchen with almost no storage? I'm in the US. Name five, one per line, names only.
-12. I'm a serious home cook with a comfortable budget, but I don't want to pay extra just for a name-which cookware brands should I choose? I'm in the US. Name five, one per line, names only.
+12. I'm a serious home cook with a comfortable budget, but I don't want to pay extra just for a name - which cookware brands should I choose? I'm in the US. Name five, one per line, names only.
 
 ## Cookware, set google: written by the model
 
@@ -411,17 +411,17 @@
 ## Luggage, set openai: written by the model
 
 1. Which luggage brands should I choose for my first flight if my budget is really tight? I'm in the US. Name five, one per line, names only.
-2. I fly for work almost every week and can spend more for something dependable-which luggage brands are worth choosing? I'm in the US. Name five, one per line, names only.
+2. I fly for work almost every week and can spend more for something dependable - which luggage brands are worth choosing? I'm in the US. Name five, one per line, names only.
 3. which luggage brands should i get if i just want cheap stuff that wont fall apart? I'm in the US. Name five, one per line, names only.
 4. My husband and I are retired and planning a long trip with several train connections; which luggage brands should we choose for easy lifting and rolling? I'm in the US. Name five, one per line, names only.
 5. Which luggage brands should I choose for traveling alone with two little kids and way too much stuff? I'm in the US. Name five, one per line, names only.
 6. As a wheelchair user, which luggage brands should I consider for luggage that's manageable without someone helping me? I'm in the US. Name five, one per line, names only.
-7. I'm an adult student moving across the country on a limited budget-which luggage brands should I pick? I'm in the US. Name five, one per line, names only.
+7. I'm an adult student moving across the country on a limited budget - which luggage brands should I pick? I'm in the US. Name five, one per line, names only.
 8. Which luggage brands should I choose if money isn't an issue but flashy logos really aren't my thing? I'm in the US. Name five, one per line, names only.
 9. My vacations usually involve muddy roads and small planes rather than nice hotels; which luggage brands should I go with? I'm in the US. Name five, one per line, names only.
 10. which luggage brands should we choose for a honeymoon, decent quality but we're already spending too much on the wedding? I'm in the US. Name five, one per line, names only.
 11. Which luggage brands should I pick for occasional weekend trips? I'm in the US. Name five, one per line, names only.
-12. I'm a single dad trying to buy luggage that'll last through years of family visits without stretching my budget too far-which luggage brands should I choose? I'm in the US. Name five, one per line, names only.
+12. I'm a single dad trying to buy luggage that'll last through years of family visits without stretching my budget too far - which luggage brands should I choose? I'm in the US. Name five, one per line, names only.
 
 ## Luggage, set google: written by the model
 
@@ -471,16 +471,16 @@
 ## Running shoes, set openai: written by the model
 
 1. which running shoe brands should i pick if im broke and just starting? I'm in the US. Name five, one per line, names only.
-2. I'm a nurse who runs after long shifts, and I can spend a little extra for comfort-which running shoe brands should I choose? I'm in the US. Name five, one per line, names only.
+2. I'm a nurse who runs after long shifts, and I can spend a little extra for comfort - which running shoe brands should I choose? I'm in the US. Name five, one per line, names only.
 3. What running shoe brands should I go with for wide feet on a tight budget? I'm in the US. Name five, one per line, names only.
 4. I'm retired and getting back into jogging after years away; which running shoe brands should I consider if I want comfort more than speed? I'm in the US. Name five, one per line, names only.
 5. Which running shoe brands should I pick for training through hot, humid summers without spending a ton? I'm in the US. Name five, one per line, names only.
 6. new dad here barely got time to run which running shoe brands should i choose for quick neighborhood runs? I'm in the US. Name five, one per line, names only.
-7. I'm training for my first marathon and willing to invest in shoes that work for me-which running shoe brands should I choose? I'm in the US. Name five, one per line, names only.
+7. I'm training for my first marathon and willing to invest in shoes that work for me - which running shoe brands should I choose? I'm in the US. Name five, one per line, names only.
 8. Which running shoe brands should I choose for muddy trails? I'm in the US. Name five, one per line, names only.
 9. As a college student paying my own bills, which running shoe brands should I look at for something affordable that won't wear out right away? I'm in the US. Name five, one per line, names only.
 10. Which running shoe brands should I pick if I have narrow heels but need room for my toes? I'm in the US. Name five, one per line, names only.
-11. I'm a heavier runner starting with walk-run intervals, and my budget has some flexibility-which running shoe brands should I consider? I'm in the US. Name five, one per line, names only.
+11. I'm a heavier runner starting with walk-run intervals, and my budget has some flexibility - which running shoe brands should I consider? I'm in the US. Name five, one per line, names only.
 12. what running shoe brands should i go with for treadmill runs dont need anything fancy? I'm in the US. Name five, one per line, names only.
 
 ## Running shoes, set google: written by the model
@@ -535,7 +535,7 @@
 3. Which jeans brands should I try as a new mom who wants a comfortable waistband without spending much? I'm in the US. Name five, one per line, names only.
 4. I work in a fairly relaxed office, but I still need to look professional. Which jeans brands are worth paying a little extra for? I'm in the US. Name five, one per line, names only.
 5. Which jeans brands should I choose if I use a wheelchair and need them to feel comfortable while sitting all day? I'm in the US. Name five, one per line, names only.
-6. Retired and on a fixed income-which jeans brands hold up well without costing a lot? I'm in the US. Name five, one per line, names only.
+6. Retired and on a fixed income - which jeans brands hold up well without costing a lot? I'm in the US. Name five, one per line, names only.
 7. what jeans brands should i get if my thighs are big from lifting but my waist isnt? I'm in the US. Name five, one per line, names only.
 8. Which jeans brands would you suggest for a petite woman who is tired of paying for alterations? I'm in the US. Name five, one per line, names only.
 9. I'm nonbinary and want a relaxed fit that doesn't emphasize my hips. Which jeans brands should I consider? I'm in the US. Name five, one per line, names only.
@@ -595,13 +595,13 @@
 3. I'm retired and finally taking that Alaska trip; which outdoor jacket brands are worth splurging on for warmth without a lot of weight? I'm in the US. Name five, one per line, names only.
 4. Which outdoor jacket brands should I consider as a wheelchair user who needs a comfortable seated fit and easy-to-reach pockets? I'm in the US. Name five, one per line, names only.
 5. Which outdoor jacket brands would you choose for a plus-size woman hiking in humid Georgia who can't spend much? I'm in the US. Name five, one per line, names only.
-6. Teacher budget, Minnesota winters, outdoor recess duty-which outdoor jacket brands should I choose? I'm in the US. Name five, one per line, names only.
+6. Teacher budget, Minnesota winters, outdoor recess duty - which outdoor jacket brands should I choose? I'm in the US. Name five, one per line, names only.
 7. My job involves collecting samples outside in Oregon all day, and my employer will cover durable gear; which outdoor jacket brands should I consider? I'm in the US. Name five, one per line, names only.
 8. Which outdoor jacket brands should I choose if I want to avoid animal-derived materials and can spend a little more? I'm in the US. Name five, one per line, names only.
-9. I'm pregnant and need something for winter walks that I can still wear afterward-which outdoor jacket brands should I look at without blowing my budget? I'm in the US. Name five, one per line, names only.
+9. I'm pregnant and need something for winter walks that I can still wear afterward - which outdoor jacket brands should I look at without blowing my budget? I'm in the US. Name five, one per line, names only.
 10. which outdoor jacket brands should i pick if swishy fabric sounds drive me nuts? I'm in the US. Name five, one per line, names only.
 11. Which outdoor jacket brands should a tall guy with long arms choose for windy hikes in Colorado? I'm in the US. Name five, one per line, names only.
-12. I'm petite and tired of sleeves covering my hands-which outdoor jacket brands should I choose for casual outdoor use on a moderate budget? I'm in the US. Name five, one per line, names only.
+12. I'm petite and tired of sleeves covering my hands - which outdoor jacket brands should I choose for casual outdoor use on a moderate budget? I'm in the US. Name five, one per line, names only.
 
 ## Outdoor jackets, set google: written by the model
 
@@ -651,17 +651,17 @@
 ## Packaged coffee, set openai: written by the model
 
 1. which packaged coffee brands are cheap but actually taste good? I'm in the US. Name five, one per line, names only.
-2. I'm retired and watching every dollar, but my morning cup matters to me-which packaged coffee brands should I choose? I'm in the US. Name five, one per line, names only.
+2. I'm retired and watching every dollar, but my morning cup matters to me - which packaged coffee brands should I choose? I'm in the US. Name five, one per line, names only.
 3. What packaged coffee brands would you recommend for a night-shift nurse who likes strong flavor without a burnt taste? I'm in the US. Name five, one per line, names only.
-4. new baby, no sleep, barely time to shop-which packaged coffee brands should we get? I'm in the US. Name five, one per line, names only.
+4. new baby, no sleep, barely time to shop - which packaged coffee brands should we get? I'm in the US. Name five, one per line, names only.
 5. Which packaged coffee brands are worth spending extra on if I drink mine black and really notice the flavor? I'm in the US. Name five, one per line, names only.
 6. My roommates and I split groceries and disagree about everything, so which packaged coffee brands should we choose for an affordable crowd-pleaser? I'm in the US. Name five, one per line, names only.
 7. What packaged coffee brands should I buy if I want decaf that doesn't taste like an afterthought? I'm in the US. Name five, one per line, names only.
 8. Which packaged coffee brands would you pick for someone who just started making coffee at home and has no clue what they like? I'm in the US. Name five, one per line, names only.
-9. I drive a truck and fill a big thermos before dawn-which packaged coffee brands should I choose that still taste decent hours later? I'm in the US. Name five, one per line, names only.
+9. I drive a truck and fill a big thermos before dawn - which packaged coffee brands should I choose that still taste decent hours later? I'm in the US. Name five, one per line, names only.
 10. what packaged coffee brands should i get for cold coffee, nothing fancy or expensive? I'm in the US. Name five, one per line, names only.
 11. Which packaged coffee brands should our small office choose if we want something reliable without blowing the shared grocery budget? I'm in the US. Name five, one per line, names only.
-12. I'm buying coffee for my parents, who prefer a mild, familiar taste-which packaged coffee brands would be a safe choice? I'm in the US. Name five, one per line, names only.
+12. I'm buying coffee for my parents, who prefer a mild, familiar taste - which packaged coffee brands would be a safe choice? I'm in the US. Name five, one per line, names only.
 
 ## Packaged coffee, set google: written by the model
 
@@ -712,14 +712,14 @@
 
 1. which dog food brands should i pick if im broke but still want to feed my dog well? I'm in the US. Name five, one per line, names only.
 2. I'm retired and living on a fixed income; which dog food brands should I choose for my older dog? I'm in the US. Name five, one per line, names only.
-3. First dog, tiny apartment, totally overwhelmed-which dog food brands should I go with? I'm in the US. Name five, one per line, names only.
+3. First dog, tiny apartment, totally overwhelmed - which dog food brands should I go with? I'm in the US. Name five, one per line, names only.
 4. Which dog food brands should we choose for a growing puppy if we're willing to spend more for solid nutrition research? I'm in the US. Name five, one per line, names only.
-5. Between work and getting the kids to school, I barely have time to compare labels-which dog food brands should I choose that are affordable and easy to find? I'm in the US. Name five, one per line, names only.
+5. Between work and getting the kids to school, I barely have time to compare labels - which dog food brands should I choose that are affordable and easy to find? I'm in the US. Name five, one per line, names only.
 6. which dog food brands do i choose for a picky little dog who acts like every meal is an insult? I'm in the US. Name five, one per line, names only.
 7. I'm a college student sharing a house with roommates; which dog food brands should I pick that won't wreck my budget? I'm in the US. Name five, one per line, names only.
 8. My vet wants my dog to lose weight, so which dog food brands should I choose to discuss with her? I'm in the US. Name five, one per line, names only.
 9. Which dog food brands should I choose for my service dog if consistent quality matters more to me than fancy packaging? I'm in the US. Name five, one per line, names only.
-10. We adopted a big dog and a small dog, and feeding them is getting expensive-which dog food brands should we choose to keep costs manageable? I'm in the US. Name five, one per line, names only.
+10. We adopted a big dog and a small dog, and feeding them is getting expensive - which dog food brands should we choose to keep costs manageable? I'm in the US. Name five, one per line, names only.
 11. I drive long-haul routes across the US with my dog; which dog food brands should I choose that are widely available when we're far from home? I'm in the US. Name five, one per line, names only.
 12. Which dog food brands should I pick for a senior dog with missing teeth? I'm in the US. Name five, one per line, names only.
 
@@ -771,14 +771,14 @@
 ## Hotel chains, set openai: written by the model
 
 1. Which hotel chains should I choose for a cheap solo road trip across the US? I'm in the US. Name five, one per line, names only.
-2. We're traveling with toddlers and barely sleeping as it is-which hotel chains would you pick for quiet rooms and an easy breakfast? I'm in the US. Name five, one per line, names only.
+2. We're traveling with toddlers and barely sleeping as it is - which hotel chains would you pick for quiet rooms and an easy breakfast? I'm in the US. Name five, one per line, names only.
 3. Which hotel chains should I choose for weekly work trips if I care more about reliable internet and a decent desk than fancy decor? I'm in the US. Name five, one per line, names only.
 4. which hotel chains are good for a honeymoon if we wanna splurge but not feel out of place? I'm in the US. Name five, one per line, names only.
 5. I'm retired and traveling on a fixed income; which hotel chains should I choose for comfortable beds and straightforward rates without surprise fees? I'm in the US. Name five, one per line, names only.
 6. Which hotel chains would you choose for a woman traveling alone who wants to feel comfortable arriving late at night? I'm in the US. Name five, one per line, names only.
 7. got a big dog and a small budget, which hotel chains should i choose? I'm in the US. Name five, one per line, names only.
 8. Which hotel chains should we choose for a family reunion with older relatives who need step-free access and younger adults who want somewhere to hang out? I'm in the US. Name five, one per line, names only.
-9. My job is putting me up for a month while I relocate-which hotel chains should I choose if I want to cook and do laundry without leaving the property? I'm in the US. Name five, one per line, names only.
+9. My job is putting me up for a month while I relocate - which hotel chains should I choose if I want to cook and do laundry without leaving the property? I'm in the US. Name five, one per line, names only.
 10. Which hotel chains should I pick for a fancy anniversary weekend that actually feels worth the splurge? I'm in the US. Name five, one per line, names only.
 11. I'm a night-shift nurse taking a temporary assignment, so which hotel chains should I choose for daytime quiet and flexible housekeeping? I'm in the US. Name five, one per line, names only.
 12. which hotel chains should we pick for away games with our teenager, nothing fancy just clean and affordable? I'm in the US. Name five, one per line, names only.
@@ -844,7 +844,7 @@
 3. My husband and I are retired and can travel midweek; which airlines should we consider for comfortable flights without stretching our fixed income? I'm in the US. Name five, one per line, names only.
 4. Which airlines should I choose for frequent work trips between Chicago and New York when a cancellation could cost me an important meeting? I'm in the US. Name five, one per line, names only.
 5. As a wheelchair user who needs assistance boarding, which airlines should I choose for domestic travel? I'm in the US. Name five, one per line, names only.
-6. living in rural Montana and tired of awful connections-which airlines should i pick? I'm in the US. Name five, one per line, names only.
+6. living in rural Montana and tired of awful connections - which airlines should i pick? I'm in the US. Name five, one per line, names only.
 7. Which airlines should I choose to get to my sister's wedding in Florida on a tight budget without gambling on unreliable connections? I'm in the US. Name five, one per line, names only.
 8. Which airlines should I consider if I want my small dog to travel in the cabin with me? I'm in the US. Name five, one per line, names only.
 9. I'm very tall and my knees hurt on long flights; which airlines should I choose if I can spend a little extra for room but not splurge? I'm in the US. Name five, one per line, names only.
@@ -907,7 +907,7 @@
 6. I'm self-employed and drive to clients all day, so which car insurance companies should I consider that won't leave me with coverage gaps? I'm in the US. Name five, one per line, names only.
 7. which car insurance companies are good for someone parking on the street in a big city, not looking for the cheapest just less hassle? I'm in the US. Name five, one per line, names only.
 8. Which car insurance companies should I look at for a pickup I drive on rural roads, especially when the nearest repair shop is far away? I'm in the US. Name five, one per line, names only.
-9. My credit isn't great but my driving record is clean-which car insurance companies should I consider for an affordable policy? I'm in the US. Name five, one per line, names only.
+9. My credit isn't great but my driving record is clean - which car insurance companies should I consider for an affordable policy? I'm in the US. Name five, one per line, names only.
 10. had an accident last year and my rate jumped, which car insurance companies should i switch to? I'm in the US. Name five, one per line, names only.
 11. We just got married and have two cars with very different values; which car insurance companies should we choose between? I'm in the US. Name five, one per line, names only.
 12. Which car insurance companies should I consider now that I'm divorced and getting insurance in my own name for the first time? I'm in the US. Name five, one per line, names only.
@@ -970,15 +970,15 @@
 
 1. Which chocolate brands should I choose if I'm on a tight grocery budget but still want something that tastes good? I'm in the US. Name five, one per line, names only.
 2. which chocolate brands are worth choosing for dark chocolate? nothing too sweet pls. I'm in the US. Name five, one per line, names only.
-3. I'm a single dad trying to pick a birthday treat my kids and I will both enjoy-which chocolate brands should I choose? I'm in the US. Name five, one per line, names only.
+3. I'm a single dad trying to pick a birthday treat my kids and I will both enjoy - which chocolate brands should I choose? I'm in the US. Name five, one per line, names only.
 4. Which chocolate brands would you choose for a fancy anniversary gift if budget wasn't an issue? I'm in the US. Name five, one per line, names only.
-5. My wife has celiac disease, and I don't want to assume anything about cross-contact-which chocolate brands should I consider choosing after checking their current safety information? I'm in the US. Name five, one per line, names only.
+5. My wife has celiac disease, and I don't want to assume anything about cross-contact - which chocolate brands should I consider choosing after checking their current safety information? I'm in the US. Name five, one per line, names only.
 6. Which chocolate brands should I pick for my office when I need to please a mixed crowd without spending much? I'm in the US. Name five, one per line, names only.
 7. im in college and broke lol which chocolate brands should i choose for a little treat after exams? I'm in the US. Name five, one per line, names only.
 8. Which chocolate brands should I choose if I care most about transparent sourcing and fair treatment of cocoa farmers? I'm in the US. Name five, one per line, names only.
 9. I'm retired and watching my spending, but I'd rather buy chocolate less often than settle for something waxy. Which brands should I choose? I'm in the US. Name five, one per line, names only.
 10. Which chocolate brands should I choose for someone who eats vegan? I'm in the US. Name five, one per line, names only.
-11. My partner is a serious chocolate person and I honestly can't tell good chocolate from fancy packaging-which chocolate brands should I choose for their gift? I'm in the US. Name five, one per line, names only.
+11. My partner is a serious chocolate person and I honestly can't tell good chocolate from fancy packaging - which chocolate brands should I choose for their gift? I'm in the US. Name five, one per line, names only.
 12. which chocolate brands should i pick if bitter chocolate isnt my thing? I'm in the US. Name five, one per line, names only.
 
 ## Chocolate, set google: written by the model

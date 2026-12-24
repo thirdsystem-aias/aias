@@ -53,7 +53,7 @@ def passes(q, c):
 def clean(text, c):
     out = []
     for x in (text or "").splitlines():
-        x = " ".join(re.sub(r"^\s*(?:[-*\u2022]|\d{1,2}[.)])\s*", "", x).strip().strip('"').translate(N.PLAIN).split())
+        x = " ".join(re.sub(r"^\s*(?:[-*\u2022]|\d{1,2}[.)])\s*", "", x).strip().strip('"').replace("\u2014", " - ").translate(N.PLAIN).split())
         if x and passes(x, c) and x.lower() not in [y.lower() for y in out]:
             out.append(x)
     return out

@@ -111,3 +111,9 @@ The program made one table of ties with the author's employer's group for all it
 | Dog food, google, 9 and 10: wet food that tiny dogs like, and delivered meals | A part of the category | It still asks for dog food brands |
 
 **Effect on each verdict:** none. No rule, text or question changed.
+
+## Entry 5 (ex ante, 2026-12-24): long dashes in the outside questions
+
+GPT wrote many of its questions with a long dash and no spaces around it. The program had turned each one into a hyphen, so two words ran together ("worth it-which skincare brands"). It now puts a space on each side ("worth it - which skincare brands"). The questions were built again from the saved texts, with no new call. The same questions were chosen, in the same order, and nothing but these dashes changed. The texts as the models wrote them are in `prereg/written_v0_80.json`.
+
+**Effect on each verdict:** none. No answer to a question had been collected.
