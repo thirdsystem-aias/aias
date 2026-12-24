@@ -115,6 +115,6 @@ Another session of Claude Opus 5.6, which had written none of the study, compare
 
 ## Entry 2: the author's decision
 
-**December 24, 2026, 10:12 US Central, before the lock.** The author was given a short description of the study (what it asks, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $24 at most and to that conflict text. He answered for this study and five other requests together: "All these look good". That is recorded as his yes to three things: the study runs now; it may spend up to $24, so the pause at $20 is approved in advance; and §8 stands as it is. He wasn't asked to read the full registration.
+**December 24, 2026, 10:12 US Central, before the lock.** The author was given a short description of the study (what it asks, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $24 at most and to that conflict text. He answered for this study and five other requests together: "All these look good". That is recorded as his yes to three things: the study runs now; it may spend up to $24, so the pause at $20 is approved in advance; and §8 stands as it is.
 
 **The lock** is on December 24, 2026, before any answer of v0.75 is coded or scored. On that day the end dates of GPT-4o and GPT-4o mini were read again (January 14, 2027). OpenAI's price page no longer lists GPT-6 Astra, GPT-4o or GPT-4o mini, so their prices rest on the model pages read between December 18 and 20. The limit of $24 holds in any case.
