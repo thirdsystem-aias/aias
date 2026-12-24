@@ -2,7 +2,7 @@
 
 Commands run from the root of the worktree, with the program's Python and `PYTHONDONTWRITEBYTECODE=1`. `S` stands for `osf/methodology/v1_44/scripts`.
 
-**Before step 1:** the author's yes is dated in Entry 2 of `DEVIATIONS.md`, with the changed sentences on the makers of the models; the word DRAFT is out of the registration's header, with the date of the lock in its place; "await his yes" and "It awaits the author's yes" (Cetaphil) in §8 are replaced by the date of his yes, and the manifest is written again. The pages of section 2.5 and the prices are read live again that day.
+**Before step 1:** the author's yes is dated in Entry 2 of `DEVIATIONS.md`, with the changed sentences on the makers of the models; the word DRAFT is out of the registration's header, with the date of the lock in its place; "await his yes" and "It awaits" or "They await the author's yes" in §8 are replaced by the date of his yes, and the manifest is written again. The pages of section 2.5 and the prices are read live again that day.
 
 **Never start the script of step 6 with its run flag before its turn, not even to see it refuse.** Its dry run belongs to step 1.
 

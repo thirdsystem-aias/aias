@@ -71,9 +71,14 @@ V68_PROBES = ("v0.68-prereg-r1", "osf/v68/prereg/probes_v0_68.jsonl")
 V68_CODED = ("7c775196ac87415cebdd471a5e07d98268ac19ff", "osf/v68/data/v68_coded.csv")
 DEPS = []
 
-AGENCY = {"Eucerin", "Cetaphil", "Jack Daniel's", "Choice Hotels", "IHG", "Nationwide"}      # agency work, past or present (v0.75 section 8; Cetaphil: DEVIATIONS, Entry 1b)
+AGENCY = {"Eucerin", "Cetaphil", "L'Oréal Paris", "Jack Daniel's", "Choice Hotels", "IHG", "Nationwide"}      # agency work, past or present (v0.75 section 8; Cetaphil and L'Oréal Paris: DEVIATIONS, Entries 1b and 1d)
 SUPPLY = {"IHG", "Hilton", "Marriott"}
 PAST = {"Lancôme", "SkinCeuticals", "La Roche-Posay", "CeraVe", "Maybelline", "L'Oréal Paris", "NYX Professional Makeup", "Giorgio Armani Beauty"}   # v0.68 DEVIATIONS Entry 3
+
+# What stands behind each mark of the three tested categories, with its year: printed in the table beside the brand
+_JOINT = "owner L'Oréal: joint company with Hotel Shilla, 2022 to January 2025"
+TIE_NOTE = {**dict.fromkeys(PAST, _JOINT), "Eucerin": "agency work, search marketing, from 2024", "Cetaphil": "agency work, global digital, named November 2020; end not found",
+            "Jack Daniel's": "agency work, UK digital, from 2022, later replaced", "L'Oréal Paris": "agency work, one hair color line in India, April 2013; and " + _JOINT}
 
 
 def seat(options, good):

@@ -97,7 +97,7 @@ class Inputs(unittest.TestCase):
     def test_copies_and_v0_68s_answers(self):
         self.assertEqual((K.PREREG / "brands_v1_44.csv").read_bytes(), BD.brands())
         diff = [(a, b) for a, b in zip(BD.show(K.V75, K.V75_FILES["brands"]).decode().splitlines(), BD.brands().decode().splitlines()) if a != b]
-        self.assertEqual([(a.split(",")[1], a.split(",")[5], b.split(",")[5]) for a, b in diff], [("Cetaphil", "0", "1")])
+        self.assertEqual([(a.split(",")[1], a.split(",")[5], b.split(",")[5]) for a, b in diff], [("Cetaphil", "0", "1"), ("L'Oréal Paris", "0", "1")])
         self.assertEqual({b["brand"] for b in S.read(K.PREREG / "brands_v1_44.csv") if b["agency_tie"] == "1"}, K.AGENCY)
         self.assertEqual((K.PREREG / "names_v1_44.csv").read_bytes(), BD.names())
         self.assertEqual(json.loads((K.PREREG / "reader_check_v1_44.json").read_text()), BD.parity())
@@ -203,7 +203,8 @@ class Scoring(unittest.TestCase):
         r, t = S.score(answers(), SIX)
         self.assertEqual([r[h]["verdict"] for h in S.HYPOTHESES], ["CONFIRMED"] * 3)
         self.assertEqual((len(t), sum(x["tie"] for x in t)), (72, 11))
-        self.assertEqual([x["tie"] for x in t if x["brand"] == "Cetaphil"], [1])
+        self.assertEqual([x["tie"] for x in t if x["brand"] in ("Cetaphil", "L'Oréal Paris")], [1, 1])
+        self.assertTrue(all(bool(x["tie_note"]) == bool(x["tie"]) for x in t))      # every mark says what stands behind it, and when
         full, less = r["H_Same_Jump"]["brands"], r["S_Without_brands_with_a_tie"]["brands"]
         self.assertEqual(full - less, sum(x["tie"] and x["in_the_tests"] for x in t))
         self.assertGreater(r["H_Same_Jump"]["six_in_december_with_six_on_the_day"], K.SAME_DAY)

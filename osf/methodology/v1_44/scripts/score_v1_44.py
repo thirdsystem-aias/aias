@@ -145,7 +145,7 @@ def score(rows, six, units=None):
     table = []
     for c, x, y, j in zip(K.TESTED, X, Y, ix):
         for i, u in enumerate(units[c]):
-            row = {"category": K.CATEGORY[c], "brand": name[(c, u)], "tie": int(tied(name[(c, u)])), "in_the_tests": int(j[i])}
+            row = {"category": K.CATEGORY[c], "brand": name[(c, u)], "tie": int(tied(name[(c, u)])), "tie_note": K.TIE_NOTE.get(name[(c, u)], ""), "in_the_tests": int(j[i])}
             for lab, p in (("six", x), ("other_24", y)):
                 o, w = 100 * p[0][i].mean(), 100 * p[1][i].mean()
                 row.update({f"older_{lab}": round(o, 1), f"newest_{lab}": round(w, 1), f"jump_{lab}": round(w - o, 1)})

@@ -90,6 +90,20 @@ Another session of Claude Opus 5.6, which had made neither the study nor the cha
 | The check for keys in the raw file had no command | Added to `LOCK_STEPS.md` |
 | A test read a branch, which can be deleted | It reads the commit |
 
+## Entry 1d (ex ante, 2026-12-23): the lists compared with one table of ties
+
+The program now has one table of ties for all studies, checked by a second session. All 115 brands of `brands_v1_44.csv` were run against it.
+
+| Brand | Found | Source | In this study |
+|---|---|---|---|
+| L'Oréal Paris | Cheil India got the shopper marketing of one hair color line, Casting Crème Gloss, April 2013. End not found | https://www.afaqs.com/news/advertising/37334_cheil-india-wins-disney-and-loreal-paris-shopper-marketing-mandate ; https://www.campaignindia.in/article/cheil-to-handle-shopper-marketing-and-digital-campaigns-for-disney-loreal/418532 | Agency mark in the brand file, sentence in §8. It was already marked for the joint company of 2022 to 2025, so the figures without marked brands leave out the same eleven brands as before |
+| CoverGirl | Try-on feature in Samsung's Galaxy S9 and S9+, March 2018 | https://drugstorenews.com/beauty/covergirl-samsung-galaxy-modiface-makeup | Sentence in §8, no mark |
+| Johnnie Walker | Campaigns by Iris in 2010 and, at the latest, September 2014. Cheil bought its first stake in Iris in November 2014 | Campaign Asia, September 9, 2010; Ads of the World, September 2014; MediaPost, November 25, 2014 | Sentence in §8, no mark |
+| La Prairie, Chantecaille; Woodford Reserve; Hennessy | Agency work for another brand of the same owner (Eucerin; Jack Daniel's), or for the company that sells the brand in China (2013 and 2014) | Named in the table of ties | Listed here, no mark |
+| Hilton, Marriott, IHG | Supply: screens or a smart-room project, 2017 to 2026 | As in v0.75 §8 | Already declared and marked in the brand file. In no test |
+
+The other marks were found in place. A brand that isn't in the table of ties may still have one. The table of brands now says beside each mark what stands behind it and when. No question, brand, test, bar or rule changed.
+
 ## Entry 2: the author's decision
 
-Not given yet. The lock waits for it. It has to cover five things: running the study; the sentence on Cetaphil (Entry 1b); spend up to $24, with the pause at $20 approved in advance or not; the sentences of the paragraph on the makers of the models that were changed after he approved it for v0.75; and the date of the lock.
+Not given yet. The lock waits for it. It has to cover five things: running the study; the sentences added in Entries 1b and 1d; spend up to $24, with the pause at $20 approved in advance or not; the sentences of the paragraph on the makers of the models that were changed after he approved it for v0.75; and the date of the lock.
