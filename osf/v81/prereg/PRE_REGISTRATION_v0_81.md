@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.81: does DeepSeek name the same brands as three US models?
 
-**Revision r1, reviewed, not locked. Written on 2026-12-24 (US Central).** It is locked once the tag `v0.81-prereg-r1` is on origin. DeepSeek has been asked nothing for this study, and no answer of v0.80 exists yet.
+**Revision r1, locked on 2026-12-24 (UTC).** It is locked once the tag `v0.81-prereg-r1` is on origin. DeepSeek has been asked nothing for this study, and no answer of v0.80 exists yet.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)

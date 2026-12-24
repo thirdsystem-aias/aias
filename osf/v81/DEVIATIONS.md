@@ -64,3 +64,7 @@ Logged here before scoring if used: another version of the model during the coll
 | 12 | Part B, row 6, calls DeepSeek's model small. Its page on Hugging Face gives 763 billion parameters. The vendor calls it the smallest of its new family. The sizes of the three US models aren't public | Noted here. "Smaller" isn't used as a fact about it in the text |
 
 **Pages.** The price page, the change log, the notes of September 10 and December 14, the pages on thinking and on the request, the platform's terms, the privacy policy and the model's page were read again on December 24, through a reading tool that gives stored copies (most of December 23 or 24; the privacy policy, of October 27). Name, version, default, prices, peak hours, size, revision and terms are as the text says. The change log says that the service of V4 Pro goes on after September 14, and the note of September 10 says that its requests go to Flash. So the vendor's pages do disagree, as §2.2 says.
+
+## Entry 3 (ex ante, 2026-12-24): the author's decision
+
+**December 24, 2026, 10:12 US Central, before the lock.** The author was given a short description of the study (what it asks, which model, what it can't show, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $5 at most and to that conflict text. He answered for this study and five other requests together: "All these look good". That is recorded as his yes. The script pauses at $5, and it goes on only with a new yes from him. He wasn't asked to read the full registration.
