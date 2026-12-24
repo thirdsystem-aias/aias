@@ -244,6 +244,27 @@ class WholeRun(unittest.TestCase):
         self.assertEqual((w["tests"]["clear_firsts"]["categories"], len(w["tests"]["H_NumberOne"]["by_category"]), len(w["one_model_alone"])), (16, 16, 16))
         self.assertEqual(set(w["bridge"]), set(K.BRIDGE))
 
+    def test_marks(self):
+        t = S.marks()
+        self.assertEqual((t[S.plain("Nike")][0], t[S.plain("IHG")][0], t[S.plain("Frontier")][0], t[S.plain("~nike")][0]), ("\u2020", "\u2020\u2021", "\u2021", "\u2020"))
+        for b in ("Hestan", "Holiday Inn", "Hampton", "CeraVe", "Purina", "Olaplex", "TUMI", "Nestl\u00e9", "Kirkland Signature", "Differin"):      # owners get a sentence, no mark
+            self.assertNotIn(S.plain(b), t)
+        for r in S.read(K.PREREG / "ties_v0_80.csv"):
+            self.assertRegex(r["what_and_when"], r"\d{4}|current")
+            self.assertTrue(r["sources"])
+            home = [c for c in K.CATEGORIES if N.KNOWN[c].get(S.plain(r["brand"]))]
+            self.assertTrue(home, r["brand"])                                    # the reader knows every marked brand
+            self.assertEqual({S.plain(N.KNOWN[c][S.plain(r["brand"])]) for c in home}, {S.plain(r["brand"])})
+        rows, _ = S.code_rows(self.raw(), QS)
+        v, T, usable = S.score(rows, t)
+        self.assertEqual({r["tie"] for r in T if r["brand"] == "Nike"}, {"\u2020"})
+        md = S.markdown(T, usable, usable)
+        shown = [r for r in T if r["tie"] and r["share_pct"] >= 10]
+        self.assertGreater(len(shown), 3)
+        for r in shown:
+            self.assertIn(f"{r['tie']} {r['brand']}: {r['tie_what_and_when']}.", md)
+        self.assertNotEqual(v["tests"], v["sensitivity"]["without the marked brands"])
+
     def test_printing_by_category(self):
         h = {"check_holds": {"label": "CONFIRMED", "by_category": {"a": 1.0, "b": 0.75, "c": 0.5}}}
         self.assertEqual(S.printed(h), ["a", "b"])

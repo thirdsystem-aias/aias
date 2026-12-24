@@ -8,39 +8,28 @@ Every change after the lock gets an entry with its date, whether it was made bef
 
 Categories left out: what the author's employer's group sells under Samsung's name to US consumers, cars (supply ties, v0.22 and v0.75), fast food (agency ties, v0.75) and banks. Banks were in the first draft. v0.71's registration records a US cash management account that carries Samsung's name and could be an answer to "which bank for a checking account". Chocolate took their place. Car insurance stays, as in v0.73 and v0.75, with the facts below stated in §8.
 
-**Every tie and where it was read** (December 23, 2026, through a tool that summarizes pages; some pages were stored copies). `prereg/ties_v0_80.csv` has the reason beside each marked brand and says whether the source names the brand or its owner.
+**Every marked brand** is in `prereg/ties_v0_80.csv` with its mark, the kind of work, the years and the addresses: 36 brands, 28 for agency work (†) and 9 for supply, sale or joint work (‡). The pages were read on December 23, 2026 through a tool that summarizes them; some were stored copies, and some second sources were seen only as a title in a search. The rows come from the program's one table of ties for all studies, which a second session checked.
 
-| Tie | First source | Second source |
-|---|---|---|
-| Cetaphil, Barbarian, global digital agency | mediapost.com, article 358023. The copy has no date; an earlier check in the program dates it November 2020 | None found |
-| Galderma, McKinney, 2025 to current | agencycompile.com/agencies/mckinney | **None found.** It names no product |
-| Galderma owns Cetaphil, Differin and Alastin | happi.com, company profile 2026 | mediapost.com 358023, for Cetaphil |
-| Eucerin and NIVEA, Iris and Cheil agencies, search | mediapost.com 402029 | lbbonline.com, "Beiersdorf appoints Iris Worldwide and Cheil agencies" (title only) |
-| Beiersdorf owns Aquaphor, La Prairie, Coppertone, Chantecaille | beiersdorf.com/brands | |
-| Moira Beauty, Cheil, 2024 to current | agencycompile.com/agencies/cheil | **None found** |
-| Cuisinart, Attention Arc, 2020 to current | agencycompile.com/agencies/attention-arc | mediapost.com 407507, July 2025 |
-| Plymouth Rock, McKinney, 2025 to current | agencycompile.com/agencies/mckinney | The insurer's own release, November 3, 2025 |
-| Samsonite, Iris, 2021 to current | agencycompile.com/agencies/iris/clients | mediapost.com 386240, June 2023 |
-| Samsonite bought 85% of Béis | fashionunited.com, August 2026 (read by the reviewer) | sgbonline.com, "Samsonite Group completes acquisition of BÉIS" (title only). Closing announced on October 1 |
-| IHG, Iris, 2008 to current | agencycompile.com/agencies/iris/clients | mediapost.com 391804, December 2023 |
-| IKEA, Iris, 2016 to current | agencycompile.com/agencies/iris/clients | na.cheil.com/about, a list without dates |
-| Puma Run/Train, McKinney, March 2, 2023 | mediapost.com 383061 | adforum.com (title only). Whether it still holds isn't known |
-| Adidas, Iris, 2002 to 2025 | agencycompile.com/agencies/iris/clients | na.cheil.com/about, a list without dates |
-| Choice Hotels, McKinney, January 2019 to August 2024 | marketingdive.com 724197 (read by the reviewer) | media.choicehotels.com, both releases (titles only) |
-| Nationwide, McKinney, about 2009 to February 2016 | mediapost.com 268312 | adweek.com 99155 (title only) |
-| Starbucks, Iris, 2017 to 2023 | agencycompile.com/agencies/iris/clients | **None found** |
-| Mizuno, McKinney, until 2015 | The Drum, April 16, 2015: 22squared replaced McKinney (read by the reviewer) | mckinney.com, May 2, 2014 (title only) |
-| Dunkin' and Henkel | na.cheil.com/about, under "Global Partnerships of Brands". No dates, and the word client isn't used | **None found.** Dunkin's reported lead agencies were others |
-| Henkel owns Olaplex and Not Your Mother's | henkel-northamerica.com, July 7, 2026; cosmeticsbusiness.com (titles) | |
-| Nestlé, Cheil | Wikipedia, "Cheil Worldwide", no date (read by the reviewer) | **None found.** Weak |
-| Patagonia, joint work on microfibers | samsung.com, case study | fastcompany.com 90904159 (title only) |
-| Amorepacific, skin analysis in a Samsung mirror | koreaherald.com 10648970 | koreatimes.co.kr, January 6, 2026 (title only) |
-| American Airlines, Hilton, IHG, Marriott, Target, Walmart, Costco | v0.73 §8 and v0.75 §8. For Target and Costco those records call it common knowledge | |
-| Samsung Fire, Canopius from 40% to 80.6%, signed November 9, 2026 | mt.co.kr and reinsurancene.ws (read by the reviewer) | koreajoongangdaily.com and dealstreetasia.com (titles only). Closing not confirmed |
-| Samsung C&T's own clothing brands | news.samsungcnt.com (read by the reviewer) | cfda.com (title only). US sales weren't looked into |
-| Hotel Shilla and L'Oréal | v0.75 §8 | |
+**The rule.** A brand is marked when a source names it. Agency work counts if any of it was done after the agency joined the group (BMB 2008, Barbarian December 2009, McKinney August 2012, Iris November 2014; Cheil itself always). There is no age limit, and the year is printed. A source without a date gives no mark unless it calls the client current.
 
-Which hotel chains belong to IHG, Hilton, Marriott and Choice, and which brands belong to Nestlé, Amorepacific and Samsonite beyond those above, is from general knowledge.
+**One source only:** Aquaphor, Coppertone, Function of Beauty and Moira Beauty (an agency directory); Delta and Nespresso (a dated trade notice each); and every ‡.
+
+**Owners and other ties that carry no mark**
+
+| Tie | Source |
+|---|---|
+| Galderma, McKinney, 2025 to current; owns Cetaphil, Differin and Alastin | agencycompile.com/agencies/mckinney, which names no product; happi.com, company profile 2026 |
+| L'Oréal, client in Cheil's brochure of 2020 | cheil.com/upload/move/Cheil_Brochure_2020_ENG.pdf. The joint company with Hotel Shilla: v0.75 §8 |
+| Beiersdorf owns Eucerin, NIVEA, Aquaphor, Coppertone, La Prairie and Chantecaille | beiersdorf.com/brands |
+| Henkel, on a list without dates that doesn't use the word client; owns Olaplex and Not Your Mother's | na.cheil.com/about; henkel-northamerica.com, July 7, 2026; cosmeticsbusiness.com (titles) |
+| Nestlé, client without a date | en.wikipedia.org/wiki/Cheil_Worldwide; adforum.com/agency/6649445 |
+| Samsonite owns American Tourister and TUMI, and 85% of Béis | fashionunited.com, August 2026; sgbonline.com (title) |
+| Amorepacific, skin analysis in a Samsung mirror | koreaherald.com 10648970; koreatimes.co.kr, January 6, 2026 (title) |
+| CoverGirl, try-on feature in one phone, March 2018 | drugstorenews.com |
+| Samsung Fire, Canopius from 40% to 80.6%, signed November 9, 2026 | mt.co.kr; reinsurancene.ws. Closing not confirmed |
+| Samsung C&T's own clothing brands | news.samsungcnt.com. US sales weren't looked into |
+
+Which hotel chains belong to IHG, Hilton, Marriott and Choice, and which brands belong to Nestlé, L'Oréal and Amorepacific, is from general knowledge.
 
 Sources for the makers of the models: the six addresses in v0.75's `DEVIATIONS.md`, Entry 2.
 
@@ -95,3 +84,12 @@ The same reviewer read the changed kit and wrote a second scoring program from �
 | The reader's reasons didn't cover stores and prices | Added |
 | §4 left out three details that a second programmer needs | Added |
 | The run sheet went on after a failed test, and two examples in §2.3 would have stayed from the reserve list | Corrected in the run sheet |
+
+## Entry 3 (ex ante, 2026-12-23): one table of ties for all studies
+
+The program made one table of ties with the author's employer's group for all its studies, and another session checked it. For this study:
+
+- **Marked now:** Nike, New Balance, Reebok, Uniqlo, Delta, Function of Beauty, L'Oréal Paris, Nespresso, essie and Etihad (†); Frontier and Costco (‡).
+- **No mark any more:** brands that a source doesn't name and that were marked through their owner, most of them hotel chains. The owners have a sentence each in §8. The first list had 132 marks, 63 of them on hotels, and said little. It has 36 now. Nestlé loses its mark, because its sources have no date.
+- **The table prints** the kind of work and the years beside each mark, and a brand carries its mark in any category.
+- After the coding, the names in 10% of answers or more are compared once more with the table of ties. A mark that is added then is written up here. It changes no share and no top.

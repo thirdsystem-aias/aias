@@ -93,6 +93,16 @@ def tests(Y):
             "H_One": {"share": o, "low": olo, "high": ohi, "label": G.label(olo, ohi, K.ONE) if ok else "UNDETERMINED"}}
 
 
+def plain(b):
+    """One key for a brand in every category, whether it is in the file of spellings or not."""
+    return "".join(N.words(b.lstrip("~")))
+
+
+def marks():
+    """{plain name: (mark, what and when)}. A brand carries its mark in any category."""
+    return {plain(r["brand"]): (r["mark"], r["what_and_when"]) for r in read(K.PREREG / "ties_v0_80.csv")}
+
+
 def show(b, spelled=None):
     """A name outside the file is printed in the spelling the answers use most."""
     return (spelled or {}).get(b) or (b[1:].title() if b.startswith("~") else b)
@@ -115,7 +125,7 @@ def table(Y, ties, spelled=None):
     for c, (names, y, s) in Y.items():
         p, fav, top, word = G.rates(y), G.most_named(y, s), G.first_group(y, s), {b: show(b, {k[1]: v for k, v in (spelled or {}).items() if k[0] == c}) for b in names}
         for i in sorted(range(len(names)), key=lambda i: (i not in top, 0 if i in top else -round(p[i], 9), word[names[i]].lower())):
-            out.append({"category": c, "level_at_the_top": int(i in top), "brand": word[names[i]], "tie": ties.get((c, names[i]), ""), "answers_naming": int(round(y[i].sum())), "answers": y[i].size, "share_pct": round(100 * p[i], 1),
+            out.append({"category": c, "level_at_the_top": int(i in top), "brand": word[names[i]], "tie": ties.get(plain(names[i]), ("", ""))[0], "tie_what_and_when": ties.get(plain(names[i]), ("", ""))[1], "answers_naming": int(round(y[i].sum())), "answers": y[i].size, "share_pct": round(100 * p[i], 1),
                         **{m: round(100 * y[i, :, k].mean(), 1) for k, m in enumerate(K.MODELS)}, **{f"set_{a}": round(100 * y[i][s == j].mean(), 1) if (s == j).any() else "" for j, a in enumerate(K.SETS)}, "named_most": int(i == fav)})
     return out
 
@@ -142,6 +152,7 @@ def markdown(T, usable, top):
         else:
             L += ["**We show no top here: it changed too often when one set of questions was left out.**" if top else "", "", "| In alphabetical order | Named in | Share |", "|---|---|---|"]
             L += [line.format(**r) for r in sorted(placed, key=lambda r: r["brand"].lower())]
+        L += [""] + [f"{r['tie']} {r['brand']}: {r['tie_what_and_when']}." for r in placed if r["tie"]]
         L += ["", f"{len(R) - len(placed)} more brands were named in under 10% of the answers. They are in the data file.", ""]
     return "\n".join(L)
 
@@ -194,7 +205,7 @@ def score(rows, ties=None, spelled=None):
     for j, a in enumerate(K.SETS):
         v["sensitivity"][f"without the questions of set {a}"] = tests({c: (b, y[:, q != j], q[q != j]) for c, (b, y, q) in Y.items()})
     v["sensitivity"]["without a model's answers to its own maker's questions"] = {k: x for k, x in tests(own_out(Y)).items() if k != "H_One"}
-    marked = {c: (a, y, q, [i for i, b in enumerate(a) if (c, b) not in (ties or {})]) for c, (a, y, q) in Y.items()}
+    marked = {c: (a, y, q, [i for i, b in enumerate(a) if plain(b) not in (ties or {})]) for c, (a, y, q) in Y.items()}
     v["sensitivity"]["without the marked brands"] = tests({c: ([a[i] for i in k], y[k], q) for c, (a, y, q, k) in marked.items()})
     v["sensitivity"]["first group if authors differ twice as much"] = {c: [show(a[i]) for i in G.first_group(y, q, 0.125)] for c, (a, y, q) in Y.items()}
     return v, table(Y, ties or {}, spelled), usable
@@ -239,7 +250,7 @@ def main(a):
     if OUT.exists():
         sys.exit("REFUSED: the result exists. It is scored once")
     joins = {(r["category"], "~" + r["name"].lstrip("~")): r["brand"] for r in read(JOINS)} if JOINS.exists() else {}
-    ties = {(r["category"], r["brand"]): r["mark"] for r in read(K.PREREG / "ties_v0_80.csv")}
+    ties = marks()
     rows = read(CODED)
     v, T, usable = score(joined(rows, joins), ties, spellings(rows, joins))
     OUT.write_text(json.dumps(v, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
