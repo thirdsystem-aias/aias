@@ -151,3 +151,13 @@ Read with the free account call before the lock: 1,000 searches left on the auth
 **Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
 
 **Effect on verdicts.** None exists yet.
+
+## Entry 6 (before scoring, 2026-12-24): one general statement on the author's employer
+
+The author added this statement:
+
+> I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research.
+
+**What it changes.** The registration's own conflict section and the marks in its brand list stay as they were locked. They aren't complete: agencies of the group have also worked with other brands on the list. From now on the program says so in general and doesn't add marks brand by brand. The registered results without the marked brands are given as planned.
+
+**Effect on the questions, rules, scorer and verdicts:** none. No verdict existed when this was written.
