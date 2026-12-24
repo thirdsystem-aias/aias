@@ -175,3 +175,13 @@ The answers will also be used once for a check outside this registration: whethe
 - the script: b67e1b1e56682ca4d68bc472d037b566c190ba103949976fcf17c71fc95967f4
 
 The check runs after this study's own scoring. It changes no question, rule or verdict of this study, and it will be reported whatever it shows.
+
+## Entry 6 (before coding and scoring, 2026-12-24): one general statement on the author's employer
+
+The author added this statement:
+
+> I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research.
+
+**What it changes.** The registration's own conflict section and the marks in its brand list stay as they were locked. They aren't complete: agencies of the group have also worked with other brands on the list. From now on the program says so in general and doesn't add marks brand by brand. The registered results without the marked brands are given as planned.
+
+**Effect on the questions, rules, scorer and verdicts:** none. No verdict existed when this was written.
