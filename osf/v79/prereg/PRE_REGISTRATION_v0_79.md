@@ -155,7 +155,7 @@ Ranks within each question, centered and divided by the number of brands in it. 
 
 Otherwise UNDETERMINED. CONFIRMED is read first. If a whole interval is below 0, the text also says that the link runs the other way.
 
-**Noise in what is held constant.** Each partial correlation is computed twice, with the held measure taken as perfect and as 0.80 reliable. CONFIRMED and FALSIFIED need both. No correction for several tests; all are reported.
+**Noise in what is held constant.** Each partial correlation is computed twice, with the held measure taken as perfect and as 0.80 reliable. CONFIRMED and FALSIFIED need both. If naming follows the held measure very closely (above about 0.85), the second version breaks down: its interval runs from near −1 to near 1, the label is UNDETERMINED, and the text says why. No correction for several tests; all are reported.
 
 **Missing.** A model that gives under 90% of its answers makes every result UNDETERMINED. A question where some model gives under 80% leaves the tests, and so does a question that keeps fewer than five usable brands.
 

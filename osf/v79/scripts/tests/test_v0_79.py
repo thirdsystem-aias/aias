@@ -244,6 +244,8 @@ class Verdicts(unittest.TestCase):
                     s = TX.one(t, lab, v)
                     self.assertNotIn("{", s)
                     self.assertIn("\u22120.20", s)
+        s = TX.one("H_Liked", "UNDETERMINED", {"intervals": [[.1, -.1, .3], [-.6, -.98, .7]], "brands": 177, "note": ""})
+        self.assertIn("can't be allowed for", s)
         for x in TX.GATE:
             self.assertNotIn("{", TX.gate_text({"result": x, "corrected": [.7, .6, .8], "brands_used": 170, "questions": 17, "agreement_of_the_pulls": .9}))
 

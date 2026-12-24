@@ -42,13 +42,17 @@ BOTH = {("CONFIRMED", "CONFIRMED"): "A brand that sells on price can be well kno
 ALWAYS = "Three AIs, 17 questions, {n} answers, web search off, {when}. The study has no sales figures and says nothing about sales. No single brand gets a verdict."
 
 
+WIDE = 1.5                           # an interval this wide means that the allowance for noise broke down
+
+
 def figures(v):
     if not v["intervals"]:
         return "too few brands"
     r, lo, hi = v["intervals"][0]
     lo2, hi2 = min(i[1] for i in v["intervals"]), max(i[2] for i in v["intervals"])
     s = f"{r:.2f}, 95% interval {lo:.2f} to {hi:.2f}"
-    return (s + (f"; {lo2:.2f} to {hi2:.2f} when the noise in what is held equal is allowed for" if len(v["intervals"]) > 1 else "") + f"; {v['brands']} brands").replace("-", "\u2212")
+    wide = "; the noise in what is held equal can't be allowed for, because naming follows it too closely" if hi2 - lo2 > WIDE else f"; {lo2:.2f} to {hi2:.2f} when the noise in what is held equal is allowed for"
+    return (s + (wide if len(v["intervals"]) > 1 else "") + f"; {v['brands']} brands").replace("-", "\u2212")
 
 
 def one(t, lab, v):

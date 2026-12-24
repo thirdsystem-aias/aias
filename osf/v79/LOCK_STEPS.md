@@ -14,7 +14,7 @@ Without it a block stops at once. Each block runs in its own shell and stops at 
 
 **Order among studies:** after v0.75 and v0.67 have ended, and never while another paid run is on. Calls from January 4, 2027, 14:00 UTC, and none after February 27, 2027, 05:59:59 UTC.
 
-**What was rehearsed** on made-up numbers and answers, in a throwaway repository: blocks 1, 2, 3 and 5 without the deposits, 6 with an invented search service, 8 with invented models, 9 and 10. **What was never run:** the deposits, the check of served models, SerpApi, and the three model services.
+**What was rehearsed** on made-up numbers and answers, in a throwaway repository: blocks 1, 2, 3 and 5 without the deposits, 6 with an invented search service and clock, 9 and 10. Block 8 was replaced by a file of 612 made-up answers. **What was never run:** the deposits, the check of served models, SerpApi, and the script of block 8, whose parts are tested on their own.
 
 ## 1. Last checks, one commit
 
