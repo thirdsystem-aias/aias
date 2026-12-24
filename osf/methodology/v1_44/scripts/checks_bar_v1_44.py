@@ -17,7 +17,7 @@ def main():
     for name in ROWS:
         o = []
         for i in range(300):
-            X, Y = P.world(np.random.default_rng([5, i]), **P.W[name])
+            X, Y, _ = P.world(np.random.default_rng([5, i]), **P.W[name])
             ix = T.keep(X, Y)
             X, Y = T.cut(X, ix), T.cut(Y, ix)
             c = T.checks(X, Y, P.NAMES)

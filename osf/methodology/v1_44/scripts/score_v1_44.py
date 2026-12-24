@@ -83,8 +83,11 @@ def tied(name):
 
 def score(rows, six, units=None):
     units, name = units or registry(), brand_names()
-    n = Counter(r["model"] for r in rows if r["category"] in K.TESTED)
-    full = {m: len(K.TESTED) * K.N_BANK * (K.OLD_RUNS if m in K.OLD else K.NEW_RUNS) for m in K.OLD + K.NEW}
+    kind = lambda r: "six" if "-six-" in r["question"] else "bank"      # noqa: E731
+    day, rows = [r for r in rows if kind(r) == "six"], [r for r in rows if kind(r) == "bank"]
+    side = lambda m: "old" if m in K.OLD else "new"      # noqa: E731
+    n = Counter(r["model"] for r in rows if r["category"] in K.TESTED and int(r["run"]) <= K.SEAT_RUNS[side(r["model"])])
+    full = {m: len(K.TESTED) * K.N_BANK * K.SEAT_RUNS[side(m)] for m in K.OLD + K.NEW}
     good = [m for m in full if n[m] >= K.MIN_ANSWERED * full[m]]
     old, new = [K.seat(s, good) for s in K.OLD_SEATS], [K.seat(s, good) for s in K.NEW_SEATS]
     res = {"answered": {m: n[m] / full[m] for m in full}, "older_seats": old, "newest_seats": new}
@@ -92,6 +95,10 @@ def score(rows, six, units=None):
     if not stop:
         Y, qs = pairs(rows, old, new, units, K.TESTED)
         X, _ = pairs(six, old, new, units, K.TESTED)
+        J, jq = pairs(day, old, new, units, K.TESTED)
+        res["questions_of_the_six_on_the_day"] = {K.CATEGORY[c]: len(q) for c, q in jq.items()}
+        if min(len(q) for q in jq.values()) < K.MIN_SIX:
+            J = None
         ok = [i for i, c in enumerate(K.TESTED) if len(qs[c]) >= K.MIN_QUESTIONS]
         res["questions_that_count"] = {K.CATEGORY[c]: len(q) for c, q in qs.items()}
         if len(ok) < len(K.TESTED):
@@ -99,12 +106,16 @@ def score(rows, six, units=None):
     if stop:
         return {**res, **{h: {"verdict": "UNDETERMINED", "why": stop} for h in HYPOTHESES}}, []
     names = [K.CATEGORY[c] for c in K.TESTED]
-    res.update(T.test(X, Y, names))
+    res.update(T.test(X, Y, names, J))
     ix = T.keep(X, Y)
     kx, ky = T.cut(X, ix), T.cut(Y, ix)
     a, b = T.means(kx), T.means(ky)
     res["D_Reliability_of_a_jump"] = {"other_questions": {str(q): T.pooled_reliability(ky, q) for q in K.SIZES}, "six_in_use": {str(q): T.pooled_reliability(kx, q) for q in K.SIZES}}
-    r6, r24, r = T.pooled_reliability(kx, 6), T.pooled_reliability(ky, len(qs[K.TESTED[0]])), res["H_Same_Jump"]["value"]
+    if J is not None:
+        kj = T.cut(J, ix)
+        res["D_The_day"] = {"six in December with six on the day": T.corr(a, T.means(kj)), "six on the day with the 24": T.corr(T.means(kj), b), "six in December with the 24": T.corr(a, b)}
+        res["D_The_day"].update({f"{lab} models' rates on the six, December with the day": T.corr([p[s].mean((1, 2)) for p in kx], [p[s].mean((1, 2)) for p in kj]) for lab, s in (("older", 0), ("newest", 1))})
+    r6, r24 = T.pooled_reliability(kx, 6), T.pooled_reliability(ky, 24)
     res["D_Highest_correlation_to_expect"] = float(np.sqrt(max(r6, 0) * max(r24, 0)))      # if both sets draw on one and the same jump
     res["D_By_category"] = {n_: {"brands": len(x), "r": T.corr([x], [y]), "size": T.size([x], [y]), "reliability_24": T.reliability(T.jump(p), 24)[2], "mean_jump_six": float(x.mean()), "mean_jump_24": float(y.mean())}
                             for n_, x, y, p in zip(names, a, b, ky)}
@@ -127,9 +138,10 @@ def score(rows, six, units=None):
     res["S_Without_the_ten_largest_jumps_under_the_six"] = again(lambda c, u, i: (c, u) not in top)
     if old[1] == "gpt-4o" and "gpt-4o-mini" in good:
         alt = [old[0], "gpt-4o-mini", old[2]]
-        res["S_With_GPT_4o_mini_in_OpenAIs_seat"] = {h: v for h, v in T.test(pairs(six, alt, new, units, K.TESTED)[0], pairs(rows, alt, new, units, K.TESTED)[0], names).items()}
+        res["S_With_GPT_4o_mini_in_OpenAIs_seat"] = T.test(pairs(six, alt, new, units, K.TESTED)[0], pairs(rows, alt, new, units, K.TESTED)[0], names)
         for v in res["S_With_GPT_4o_mini_in_OpenAIs_seat"].values():
             v.pop("verdict")
+            v.pop("note", None)
     table = []
     for c, x, y, j in zip(K.TESTED, X, Y, ix):
         for i, u in enumerate(units[c]):
@@ -145,10 +157,12 @@ def later(rows, v75, units=None):
     """The cheaper route, looked at afterwards: the newest side from v0.75 (asked in December) in place of the same-day answers. And, for hotels and car
     insurance, the only jumps there are: older answers of this study, newest answers of v0.75."""
     units, name = units or registry(), brand_names()
+    rows = [r for r in rows if "-six-" not in r["question"]]
     mine = {r["question"] for r in rows}
     v75 = [r for r in v75 if r["question"] in mine and r["model"] in K.NEW]
-    n = Counter(r["model"] for r in rows)
-    old, new = [next(m for m in s if n[m] >= K.MIN_ANSWERED * K.N_PROBES * K.OLD_RUNS) for s in K.OLD_SEATS], [s[0] for s in K.NEW_SEATS]
+    n = Counter(r["model"] for r in rows if int(r["run"]) <= 2)
+    whole = K.N_BANK * (2 * len(K.TESTED) + len(K.KEPT) * K.RUNS_KEPT)
+    old, new = [next(m for m in s if n[m] >= K.MIN_ANSWERED * whole) for s in K.OLD_SEATS], [s[0] for s in K.NEW_SEATS]
     mix = [r for r in rows if r["model"] in K.OLD] + v75
     same, _ = pairs(rows, old, new, units, K.TESTED)
     december, _ = pairs(mix, old, new, units, tuple(K.CATEGORY))
@@ -211,7 +225,7 @@ def main():
         write(K.DATA / "jumps_v1_44.csv", table)
     out.write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")      # last, so that a failed table can be run again
     for h in HYPOTHESES:
-        print(h, res[h]["verdict"])
+        print(h, res[h]["verdict"], res[h].get("note") or "")
 
 
 if __name__ == "__main__":

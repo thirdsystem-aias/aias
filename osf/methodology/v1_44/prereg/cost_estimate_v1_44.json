@@ -3,155 +3,187 @@
   {
    "model": "claude-opus-4-5",
    "mode": "batch",
-   "calls": 360,
-   "input_tokens": 75,
-   "output_tokens": {
-    "low": 240,
-    "expected": 300,
-    "high": 600
+   "calls": 318,
+   "tokens_out_v0_68": {
+    "others": [
+     285,
+     363
+    ],
+    "spirits": [
+     624,
+     1110
+    ]
    },
    "usd_per_million": [
     2.5,
     12.5
    ],
    "usd": {
-    "low": 1.15,
-    "expected": 1.42,
-    "high": 2.77
+    "low": 1.54,
+    "expected": 1.54,
+    "high": 2.31,
+    "bound": 2.91
    }
   },
   {
    "model": "gpt-4o",
    "mode": "standard",
-   "calls": 360,
-   "input_tokens": 65,
-   "output_tokens": {
-    "low": 240,
-    "expected": 300,
-    "high": 600
+   "calls": 318,
+   "tokens_out_v0_68": {
+    "others": [
+     287,
+     480
+    ],
+    "spirits": [
+     529,
+     645
+    ]
    },
    "usd_per_million": [
     2.5,
     10.0
    ],
    "usd": {
-    "low": 0.92,
-    "expected": 1.14,
-    "high": 2.22
+    "low": 1.15,
+    "expected": 1.15,
+    "high": 1.7,
+    "bound": 1.95
    }
   },
   {
    "model": "gpt-4o-mini",
    "mode": "standard",
-   "calls": 360,
-   "input_tokens": 65,
-   "output_tokens": {
-    "low": 290,
-    "expected": 360,
-    "high": 720
+   "calls": 318,
+   "tokens_out_v0_68": {
+    "others": [
+     359,
+     638
+    ],
+    "spirits": [
+     744,
+     859
+    ]
    },
    "usd_per_million": [
     0.15,
     0.6
    ],
    "usd": {
-    "low": 0.07,
-    "expected": 0.08,
-    "high": 0.16
+    "low": 0.09,
+    "expected": 0.09,
+    "high": 0.14,
+    "bound": 0.15
    }
   },
   {
    "model": "gemini-2.5-flash-lite",
    "mode": "standard",
-   "calls": 360,
-   "input_tokens": 65,
-   "output_tokens": {
-    "low": 960,
-    "expected": 1200,
-    "high": 2400
+   "calls": 318,
+   "tokens_out_v0_68": {
+    "others": [
+     1190,
+     1716
+    ],
+    "spirits": [
+     2070,
+     2556
+    ]
    },
    "usd_per_million": [
     0.1,
     0.4
    ],
    "usd": {
-    "low": 0.14,
+    "low": 0.18,
     "expected": 0.18,
-    "high": 0.35
+    "high": 0.25,
+    "bound": 0.3
    }
   },
   {
    "model": "claude-fable-5-2",
    "mode": "batch",
-   "calls": 144,
-   "input_tokens": 90,
-   "output_tokens": {
-    "low": 550,
-    "expected": 700,
-    "high": 1300
+   "calls": 108,
+   "tokens_out_v0_68": {
+    "others": [
+     700,
+     951
+    ],
+    "spirits": [
+     3341,
+     5281
+    ]
    },
    "usd_per_million": [
     4.0,
     20.0
    ],
    "usd": {
-    "low": 1.64,
-    "expected": 2.07,
-    "high": 3.8
+    "low": 2.18,
+    "expected": 3.43,
+    "high": 5.19,
+    "bound": 5.54
    }
   },
   {
    "model": "gpt-6-astra",
    "mode": "standard",
-   "calls": 144,
-   "input_tokens": 65,
-   "output_tokens": {
-    "low": 330,
-    "expected": 450,
-    "high": 850
+   "calls": 108,
+   "tokens_out_v0_68": {
+    "others": [
+     481,
+     689
+    ],
+    "spirits": [
+     1812,
+     2608
+    ]
    },
    "usd_per_million": [
     10.0,
     50.0
    ],
    "usd": {
-    "low": 2.47,
-    "expected": 3.33,
-    "high": 6.21
+    "low": 3.34,
+    "expected": 5.03,
+    "high": 7.21,
+    "bound": 7.61
    }
   },
   {
    "model": "gemini-4-carbon",
    "mode": "standard",
-   "calls": 144,
-   "input_tokens": 75,
-   "output_tokens": {
-    "low": 1400,
-    "expected": 1800,
-    "high": 2900
+   "calls": 108,
+   "tokens_out_v0_68": {
+    "others": [
+     1561,
+     1945
+    ],
+    "spirits": [
+     3556,
+     5325
+    ]
    },
    "usd_per_million": [
     4.0,
     20.0
    ],
    "usd": {
-    "low": 4.08,
-    "expected": 5.23,
-    "high": 8.4
+    "low": 4.22,
+    "expected": 4.83,
+    "high": 6.66,
+    "bound": 7.58
    }
   }
  ],
  "total": {
-  "low": 10.46,
-  "expected": 13.44,
-  "high": 23.9,
-  "central": 13.44
- },
- "older_models_only": {
-  "low": 2.28,
-  "expected": 2.82,
-  "high": 5.5
+  "low": 12.71,
+  "expected": 16.26,
+  "high": 23.46,
+  "bound": 26.04,
+  "central": 16.26
  },
  "pause_usd": 20.0,
- "hard_stop_usd": 24.0
+ "hard_stop_usd": 24.0,
+ "reserve_of_the_last_call_usd": 0.34
 }

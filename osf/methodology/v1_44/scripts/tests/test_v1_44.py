@@ -41,23 +41,35 @@ import score_v1_44 as S             # noqa: E402
 import stats_v1_44 as T             # noqa: E402
 
 PROBES = [json.loads(x) for x in (K.PREREG / "probes_v1_44.jsonl").read_text(encoding="utf-8").splitlines()]
+BANK = [p for p in PROBES if p["frame_id"] == "bank"]
 SIX, UNITS, NAME = S.read(K.PREREG / "six_v1_44.csv"), S.registry(), S.brand_names()
 quiet = lambda *_: None             # noqa: E731
 
 
-def answers(seed=1, same=True, skip=lambda m, c, q, r: False):
-    """Made-up codes of a whole collection. The jumps are v0.68's own (same=True) or none."""
+def runs(p, m):
+    """The runs in which model m is asked question p."""
+    return [r for ph, _, r in K.BLOCKS if ph == p["phase"] and K.asked(m, p, r)]
+
+
+def answers(seed=1, same=True, skip=lambda m, c, q, r: False, day_same=True):
+    """Made-up codes of a whole collection. The jumps on the 24 are v0.68's own (same=True) or none; those on the six are v0.68's (day_same=True) or none."""
     rng, rows = np.random.default_rng(seed), []
     X, units = S.six_set()
     for c, (o, n) in zip(K.CATEGORY, X + X[:2]):
         us = units[c]
-        a, b = o.mean((1, 2))[:len(us)], (n if same else o).mean((1, 2))[:len(us)]
+        a, b = o.mean((1, 2))[:len(us)], n.mean((1, 2))[:len(us)]
         for p in (p for p in PROBES if p["substrate"] == c):
             for m in K.OLD + K.NEW:
-                for r in range(1, K.RUNS + 1):
-                    if K.asked(m, c, r) and not skip(m, c, p["probe_id"], r):
-                        hit = rng.random(len(us)) < (a if m in K.OLD else b)
-                        rows.append({"category": c, "question": p["probe_id"], "model": m, "run": r, "named": "|".join(u for u, h in zip(us, hit) if h)})
+                for r in runs(p, m):
+                    if skip(m, c, p["probe_id"], r):
+                        continue
+                    if p["frame_id"] == "six":       # each brand keeps its rate by question, so that the day looks like December
+                        i, s = [int(p["probe_id"][-1]) - 1], ([k[0] for k in K.OLD_SEATS] + ["gpt-4o-mini"] + K.NEW).index(m)
+                        rate = (o if m in K.OLD or not day_same else n)[:, i[0], [0, 1, 2, 1, 0, 1, 2][s]]
+                    else:
+                        rate = a if m in K.OLD or not same else b
+                    hit = rng.random(len(us)) < rate[:len(us)]
+                    rows.append({"category": c, "question": p["probe_id"], "model": m, "run": r, "named": "|".join(u for u, h in zip(us, hit) if h)})
     return rows
 
 
@@ -65,12 +77,15 @@ class Inputs(unittest.TestCase):
     def test_questions_come_out_again_and_the_text_is_v0_75s(self):
         self.assertEqual(BD.questions(), PROBES)
         src = {p["probe_id"]: p["prompt"] for p in map(json.loads, BD.show(K.V75, K.V75_FILES["probes"]).decode().splitlines())}
-        self.assertTrue(all(src[p["probe_id"]] == p["prompt"] for p in PROBES))
-        self.assertEqual(Counter(p["substrate"] for p in PROBES), {c: 24 for c in K.CATEGORY})
+        self.assertTrue(all(src[p["probe_id"]] == p["prompt"] for p in BANK))
+        self.assertEqual(Counter(p["substrate"] for p in BANK), {c: 24 for c in K.CATEGORY})
+        six = {f"{K.V68_SUB[p['substrate']]}-six-{p['probe_id']}": p["prompt"] for p in map(json.loads, BD.show(*K.V68_PROBES).decode().splitlines()) if p["substrate"] in K.V68_SUB}
+        self.assertEqual({p["probe_id"]: p["prompt"] for p in PROBES if p["frame_id"] == "six"}, six)
+        self.assertEqual({r["question"] for r in SIX}, set(six))
 
     def test_the_cut_is_balanced(self):
         for c in K.CATEGORY:
-            q = [p["levels"] for p in PROBES if p["substrate"] == c]
+            q = [p["levels"] for p in BANK if p["substrate"] == c]
             self.assertEqual(Counter(x["need"] for x in q), {i: 6 for i in range(4)})
             for part in BD.PARTS:
                 self.assertEqual(sorted(Counter(x[part] for x in q).values()), [6, 9, 9])
@@ -101,7 +116,7 @@ class Inputs(unittest.TestCase):
         with self.assertRaises(SystemExit):
             BD.show("v0.75", "osf/v75/data/x")
         for f in HERE.parent.glob("*.py"):
-            if f.name not in ("build_v1_44.py", "score_v1_44.py"):
+            if f.name not in ("build_v1_44.py", "score_v1_44.py"):      # the first refuses that folder, the second opens it only once v0.75 has verdicts
                 self.assertNotIn("v75/data", f.read_text(encoding="utf-8"), f.name)
 
 
@@ -113,7 +128,7 @@ class Statistics(unittest.TestCase):
         self.assertAlmostEqual(T.corr(T.means(X), T.means(X)), 1)
         self.assertAlmostEqual(T.size(T.means(X), [2 * m for m in T.means(X)]), 2)
         self.assertAlmostEqual(T.corr(T.means(X), T.means([(n, o)] * 3)), -1)
-        self.assertAlmostEqual(T.gain(X, X), 1)                      # the brand's own jump leaves no miss
+        self.assertAlmostEqual(T.gain_of(T.means(X), T.means(X)), 1)                      # the brand's own jump leaves no miss
 
     def test_reliability_is_the_correlation_of_two_sets_of_questions(self):
         rng = np.random.default_rng(3)
@@ -124,24 +139,52 @@ class Statistics(unittest.TestCase):
     def test_a_change_of_scale_alone_is_not_confirmed(self):
         """The check with the curve is what stops it: the correlation alone would pass."""
         name = "Fame only, the other way round"
-        X, Y = PW.world(np.random.default_rng(4), **PW.W[name])
-        r = T.test(X, Y, PW.NAMES)["H_Same_Jump"]
+        X, Y, J = PW.world(np.random.default_rng(4), **PW.W[name])
+        r = T.test(X, Y, PW.NAMES, J)["H_Same_Jump"]
         self.assertGreater(r["value"], K.TRAVELS)
         self.assertEqual(r["verdict"], "UNDETERMINED")
 
+    def test_pulls_are_the_slopes(self):
+        """The formula of the overlap needs how much each statistic moves with one brand's mean jump: compared with a small push."""
+        rng = np.random.default_rng(8)
+        a, b = [rng.normal(0, 1, 9) for _ in range(3)], [rng.normal(0, 1, 9) for _ in range(3)]
+        f, p, h = lambda: np.array([np.arctanh(T.corr(a, b)), T.gain_of(a, b)]), T.pulls(a, b), 1e-6      # noqa: E731
+        z = f()
+        for side, s in enumerate((a, b)):
+            for i in range(27):
+                s[i // 9][i % 9] += h
+                d = (f() - z) / h
+                s[i // 9][i % 9] -= h
+                self.assertAlmostEqual(d[0], p["same"][side][i], places=4)
+                self.assertAlmostEqual(d[1], p["gain"][side][i], places=4)
+
+    def test_the_overlap_is_taken_out_once(self):
+        X, Y, J = PW.world(np.random.default_rng(5))
+        e = T.with_intervals(X, Y)
+        for k in ("same", "gain"):
+            self.assertLess(e[k]["hi"] - e[k]["lo"], e[k]["hi_sum"] - e[k]["lo_sum"])
+        self.assertEqual((e["bridge"]["lo"], e["bridge"]["hi"]), (e["bridge"]["lo_sum"], e["bridge"]["hi_sum"]))
+
     def test_no_random_number_in_a_verdict(self):
-        X, Y = PW.world(np.random.default_rng(5))
-        a = T.test(X, Y, PW.NAMES)
+        X, Y, J = PW.world(np.random.default_rng(5))
+        a = T.test(X, Y, PW.NAMES, J)
         np.random.seed(9)
-        self.assertEqual(json.dumps(a), json.dumps(T.test(X, Y, PW.NAMES)))
+        self.assertEqual(json.dumps(a), json.dumps(T.test(X, Y, PW.NAMES, J)))
         for f in ("stats_v1_44.py", "score_v1_44.py"):
             self.assertNotIn("random.", (HERE.parent / f).read_text(encoding="utf-8").replace("# random.", ""))
 
     def test_labels(self):
         ok, bad = {"size": 0.5, "x": 0.5}, {"size": 0.5, "x": 0.49}
         v = lambda x, lo, hi: {"value": x, "lo": lo, "hi": hi}      # noqa: E731
-        got = [T.label_same(*a) for a in ((v(.5, .31, .7), ok, 60), (v(.5, .31, .7), bad, 60), (v(.5, .30, .7), ok, 60), (v(.29, 0, .49), ok, 60), (v(.29, 0, .5), ok, 60), (v(.4, 0, .45), ok, 60), (v(.9, .8, 1), ok, 39), (v(np.nan, 0, 1), ok, 60))]
+        got = [T.label_same(*a, 0.9) for a in ((v(.5, .31, .7), ok, 60), (v(.5, .31, .7), bad, 60), (v(.5, .30, .7), ok, 60), (v(.29, 0, .49), ok, 60), (v(.29, 0, .5), ok, 60), (v(.4, 0, .45), ok, 60), (v(.9, .8, 1), ok, 39), (v(np.nan, 0, 1), ok, 60))]
         self.assertEqual(got, ["CONFIRMED", "UNDETERMINED", "UNDETERMINED", "FALSIFIED", "UNDETERMINED", "UNDETERMINED", "UNDETERMINED", "UNDETERMINED"])
+        low = (v(.1, -.1, .4), ok, 60)
+        self.assertEqual([T.label_same(*low, d) for d in (0.70, 0.69, np.nan)], ["FALSIFIED", "UNDETERMINED", "UNDETERMINED"])
+        self.assertEqual([T.note_same(*low, d) for d in (0.70, 0.69)], [None, "the date can't be ruled out"])
+        fame = {"size": 0.6, T.CURVE: 0.2}
+        self.assertEqual(T.label_same(v(.7, .5, .8), fame, 60, .9), "UNDETERMINED")
+        self.assertIn("older rate alone may explain", T.note_same(v(.7, .5, .8), fame, 60, .9))
+        self.assertIsNone(T.note_same(v(.7, .5, .8), {**fame, "size": 0.4}, 60, .9))
         self.assertEqual([T.label_bridge(v(*x), 60) for x in ((.7, .51, .8), (.7, .5, .8), (.6, .4, .69), (.6, .4, .7))], ["CONFIRMED", "UNDETERMINED", "FALSIFIED", "UNDETERMINED"])
         self.assertEqual([T.label_gain(v(*x), 60) for x in ((.2, .01, .4), (.2, 0, .4), (.09, -.1, .19), (.09, -.1, .2), (.15, .1, .19))], ["CONFIRMED", "UNDETERMINED", "FALSIFIED", "UNDETERMINED", "UNDETERMINED"])
 
@@ -151,17 +194,25 @@ class Scoring(unittest.TestCase):
         r, t = S.score(answers(), SIX)
         self.assertEqual([r[h]["verdict"] for h in S.HYPOTHESES], ["CONFIRMED"] * 3)
         self.assertEqual((len(t), sum(x["tie"] for x in t)), (72, 10))
+        self.assertGreater(r["H_Same_Jump"]["six_in_december_with_six_on_the_day"], K.SAME_DAY)
         r, _ = S.score(answers(same=False), SIX)
-        self.assertEqual([r[h]["verdict"] for h in S.HYPOTHESES], ["FALSIFIED"] * 3)
+        self.assertEqual([r[h]["verdict"] for h in ("H_Same_Jump", "H_Old_Bridge_Helps")], ["FALSIFIED"] * 2)
+        self.assertNotEqual(r["H_Bridge_24"]["verdict"], "CONFIRMED")
         json.dumps(r)
+        r, _ = S.score(answers(same=False, day_same=False), SIX)      # the jumps are gone on the six too: the date may have done it
+        self.assertEqual((r["H_Same_Jump"]["verdict"], r["H_Same_Jump"]["note"]), ("UNDETERMINED", "the date can't be ruled out"))
+        r, _ = S.score(answers(same=False, skip=lambda m, c, q, k: m == "gpt-6-astra" and "-six-" in q), SIX)      # no six on the day: no FALSIFIED
+        self.assertEqual(r["H_Same_Jump"]["verdict"], "UNDETERMINED")
 
     def test_missing_answers(self):
         r, _ = S.score(answers(skip=lambda m, c, q, k: m == "gpt-4o"), SIX)
         self.assertEqual(r["older_seats"][1], "gpt-4o-mini")
         self.assertNotIn("S_With_GPT_4o_mini_in_OpenAIs_seat", r)
-        r, _ = S.score(answers(skip=lambda m, c, q, k: m == "gpt-6-astra" and k == 2), SIX)
+        r, _ = S.score(answers(skip=lambda m, c, q, k: m == "gpt-6-astra" and "bank" in q and q[-1] == "0"), SIX)
         self.assertEqual({r[h]["verdict"] for h in S.HYPOTHESES}, {"UNDETERMINED"})
-        few = {p["probe_id"] for p in PROBES if p["substrate"] == "v0.21"}
+        r, _ = S.score(answers(skip=lambda m, c, q, k: k >= 3), SIX)      # a stop after the third block empties no seat
+        self.assertEqual((r["older_seats"], r["H_Same_Jump"]["verdict"]), (["claude-opus-4-5", "gpt-4o", "gemini-2.5-flash-lite"], "CONFIRMED"))
+        few = {p["probe_id"] for p in BANK if p["substrate"] == "v0.21"}
         r, _ = S.score(answers(skip=lambda m, c, q, k: m == "gemini-4-carbon" and q in sorted(few)[:4]), SIX)
         self.assertEqual((r["questions_that_count"]["makeup"], r["H_Same_Jump"]["verdict"]), (20, "CONFIRMED"))
         r, _ = S.score(answers(skip=lambda m, c, q, k: m == "gemini-4-carbon" and q in sorted(few)[:5]), SIX)
@@ -172,7 +223,7 @@ class Scoring(unittest.TestCase):
     def test_later(self):
         rows = answers()
         v75 = [{**r, "run": k} for r in answers(seed=2) if r["model"] in K.NEW for k in (1, 2, 3)]
-        full = [{"category": p["substrate"], "question": p["probe_id"], "model": m, "run": 1, "named": UNITS[p["substrate"]][0]} for p in PROBES if p["substrate"] in K.KEPT for m in K.NEW]
+        full = [{"category": p["substrate"], "question": p["probe_id"], "model": m, "run": 1, "named": UNITS[p["substrate"]][0]} for p in BANK if p["substrate"] in K.KEPT for m in K.NEW]
         r = S.later(rows, v75 + full)
         self.assertGreater(r["jumps_same_day_with_jumps_using_v0_75"], 0.8)
         self.assertEqual(r["hotels"]["questions"], 24)
@@ -194,11 +245,14 @@ class FakeBatches:
     def results(self, bid):
         for r in self.sent[bid]:
             p = r["params"]
-            m = NS(content=[NS(type="text", text=self.write(p["messages"][0]["content"], p["model"]))], usage=NS(input_tokens=80, output_tokens=self.out(p["model"])), model=p["model"], stop_reason="end_turn")
+            m = NS(content=[NS(type="text", text=self.write(p["messages"][0]["content"], p["model"]))], usage=NS(input_tokens=80, output_tokens=self.out(p["model"], p["messages"][0]["content"])), model=p["model"], stop_reason="end_turn")
             yield NS(custom_id=r["custom_id"], result=NS(type="succeeded", message=m))
 
 
-TOK = {r["model"]: r["output_tokens"] for r in json.loads((K.PREREG / "cost_estimate_v1_44.json").read_text())["rows"]}
+COST = json.loads((K.PREREG / "cost_estimate_v1_44.json").read_text())
+CAT = {p["prompt"]: p["substrate"] for p in PROBES}
+TOK = {r["model"]: r["tokens_out_v0_68"] for r in COST["rows"]}
+length = lambda q: lambda m, prompt: TOK[m]["spirits" if CAT[prompt] == "v0.23" else "others"][q]      # 0: v0.68's mean, 1: its 90th percentile
 
 
 class Collection(unittest.TestCase):
@@ -222,7 +276,7 @@ class Collection(unittest.TestCase):
             m = spec["model"]["model_id"]
             if fail(spec):
                 return AQ._record(spec, None, "error", "transient: stub", 3, False, AQ._now(), AQ._now(), [])
-            out = {"text": write(spec["prompt"], m), "served_model": m, "tokens_in": 80, "tokens_out": tokens(m)}
+            out = {"text": write(spec["prompt"], m), "served_model": m, "tokens_in": 80, "tokens_out": tokens(m, spec["prompt"])}
             return AQ._record(spec, out, "ok", None, 1, False, AQ._now(), AQ._now(), [AQ._part(out, "standard", "S0")])
         runners = {"batch": partial(AQ.run_anthropic_batch, client=cl, poll=0, sleep=quiet, journal=Path(d) / "j.jsonl"), "standard": partial(AQ.run_sync, sender=fake, sleep=quiet)}
         return AQ.run_collection(AQ.build_specs(PROBES), led, path, runners, log=quiet), led, path
@@ -232,28 +286,32 @@ class Collection(unittest.TestCase):
         self.assertEqual(len(specs), K.N_CALLS)
         n = Counter((s["model"]["model_id"], s["substrate"]) for s in specs)
         for m in K.OLD:
-            self.assertEqual([n[(m, c)] for c in K.CATEGORY], [72] * 5)
+            self.assertEqual([n[(m, c)] for c in K.CATEGORY], [90] * 3 + [24] * 2)
         for m in K.NEW:
-            self.assertEqual([n[(m, c)] for c in K.CATEGORY], [48] * 3 + [0] * 2)
+            self.assertEqual([n[(m, c)] for c in K.CATEGORY], [36] * 3 + [0] * 2)
+        for side, m in (("old", K.OLD[0]), ("new", K.NEW[0])):
+            self.assertEqual((len(runs(BANK[0], m)), len(runs(PROBES[-1], m))), (K.RUNS_24[side], K.RUNS_SIX[side]))
+        last = {b: {s["model"]["model_id"] for s in specs if s["block"] == b} for b in range(5)}
+        self.assertEqual([(bool(last[b] & set(K.OLD)), bool(last[b] & set(K.NEW))) for b in range(5)], [(True, True), (True, False), (True, False), (False, True), (True, False)])
+        self.assertEqual({s["substrate"] for s in specs if s["block"] == 2}, set(K.KEPT))
 
     def test_rehearsal_from_made_up_text_to_verdicts(self):
         """Made-up answers in several layouts go through the collector, the reader and the scorer."""
         rng = np.random.default_rng(6)
         X, _ = S.six_set()
         rate = {c: (o.mean((1, 2)), n.mean((1, 2))) for c, (o, n) in zip(K.TESTED, X)}
-        cat = {p["prompt"]: p["substrate"] for p in PROBES}
         lay = ["1. **{}**: good value.\n", "- {}\u2122 is worth a look\n", "| {} | $$ |\n", "You could also try {}, which many like. "]
 
         def write(prompt, model):
-            c = cat[prompt]
+            c = CAT[prompt]
             p = rate[c][int(model in K.NEW)] if c in rate else np.full(len(UNITS[c]), 0.3)
             names = [NAME[(c, u)] for u, h in zip(UNITS[c], rng.random(len(UNITS[c])) < p) if h]
             t = lay[rng.integers(4)]
             return "Here are some options.\n" + "".join(t.format(x) for x in names)
         with tempfile.TemporaryDirectory() as d:
-            st, led, path = self.go(d, lambda m: TOK[m]["expected"], write=write)
+            st, led, path = self.go(d, length(0), write=write)
             self.assertEqual(st, "done")
-            self.assertLess(led.spent(), K.PAUSE_USD)
+            self.assertAlmostEqual(led.spent(), COST["total"]["expected"], delta=0.35)
             raw = [json.loads(x) for x in path.read_text().splitlines()]
         rows, wrong = S.code(raw, PROBES)
         self.assertEqual((len(rows), wrong), (K.N_CALLS, []))
@@ -265,23 +323,46 @@ class Collection(unittest.TestCase):
 
     def test_resume_sends_nothing_twice(self):
         with tempfile.TemporaryDirectory() as d:
-            st, led, path = self.go(d, lambda m: 300, fail=lambda s: s["model"]["model_id"] == "gpt-4o" and s["run"] == 2)
-            self.assertEqual((st, len(AQ.done_ids(path))), ("done", K.N_CALLS - 120))
+            st, led, path = self.go(d, lambda m, q: 300, fail=lambda s: s["model"]["model_id"] == "gpt-4o" and s["run"] == 2)
+            self.assertEqual((st, len(AQ.done_ids(path))), ("done", K.N_CALLS - 90))
             n = len(path.read_text().splitlines())
-            st, led, path = self.go(d, lambda m: 300)
-            self.assertEqual((st, len(AQ.done_ids(path)), len(path.read_text().splitlines()) - n), ("done", K.N_CALLS, 120))
+            st, led, path = self.go(d, lambda m, q: 300)
+            self.assertEqual((st, len(AQ.done_ids(path)), len(path.read_text().splitlines()) - n), ("done", K.N_CALLS, 90))
 
     def test_high_cost_pauses_and_a_runaway_never_passes_the_stop(self):
         with tempfile.TemporaryDirectory() as d:
-            st, led, path = self.go(d, lambda m: 6000)
+            st, led, path = self.go(d, lambda m, q: 6000)
             self.assertIn(st, ("pause", "stop"))
             self.assertLessEqual(led.spent(), K.STOP_USD)
             led = BG.Ledger(path, Path(d) / "state.json")
             led.approve("past_80", "test")
-            st, led, path = self.go(d, lambda m: 6000)
+            st, led, path = self.go(d, lambda m, q: 6000)
             self.assertEqual(st, "stop")
             self.assertLessEqual(led.spent(), K.STOP_USD)
         self.assertLess(K.STOP_USD, 25)
+
+    def test_the_high_case_fits_the_stop(self):
+        """Every answer as long as v0.68's 90th percentile: it pauses at $20, and with the author's word it finishes under $24."""
+        with tempfile.TemporaryDirectory() as d:
+            st, led, path = self.go(d, length(1))
+            self.assertEqual(st, "pause")
+            led.approve("past_80", "test")
+            st, led, path = self.go(d, length(1))
+            self.assertEqual((st, len(AQ.done_ids(path))), ("done", K.N_CALLS))
+            self.assertLess(led.spent(), K.STOP_USD)
+            self.assertAlmostEqual(led.spent(), COST["total"]["high"], delta=0.35)
+
+    def test_a_stop_cuts_repeats_only(self):
+        """Every answer 12% longer than in the high case: past the stop. The first three blocks are complete, so every test can be scored."""
+        with tempfile.TemporaryDirectory() as d:
+            st, led, path = self.go(d, lambda m, q: int(1.12 * length(1)(m, q)))
+            led.approve("past_80", "test")
+            st, led, path = self.go(d, lambda m, q: int(1.12 * length(1)(m, q)))
+            self.assertEqual(st, "stop")
+            self.assertLessEqual(led.spent(), K.STOP_USD)
+            got = Counter(tuple(c.split("|")[i] for i in (1, 5)) for c in AQ.done_ids(path))
+            self.assertEqual((got[("B", "1")], got[("B", "2")], got[("K", "1")]), (90 * 7, 90 * 4, 48 * 4))
+            self.assertLess(got[("B", "4")], 90 * 4)
 
     def test_model_check_and_the_seat_rule(self):
         import os
@@ -318,10 +399,15 @@ class Text(unittest.TestCase):
         t = (K.PREREG / "PRE_REGISTRATION_v1_44.md").read_text(encoding="utf-8")
         J = lambda n: json.loads((K.PREREG / n).read_text(encoding="utf-8"))      # noqa: E731
         z = lambda x: f"{x:.2f}".replace("-0.00", "0.00")      # noqa: E731
-        for name, r in J("power_v1_44.json")["rows"].items():
-            a, b, g = (r[h] for h in S.HYPOTHESES)
-            cell = lambda x: f"{x['CONFIRMED']:.0%} / {x['UNDETERMINED']:.0%} / {x['FALSIFIED']:.0%}"      # noqa: E731
+        W = J("power_v1_44.json")
+        cell = lambda x: f"{x['CONFIRMED']:.0%} / {x['UNDETERMINED']:.0%} / {x['FALSIFIED']:.0%}"      # noqa: E731
+        for name in W["tables"]["main"]:
+            a, b, g = (W["rows"][name][h] for h in S.HYPOTHESES)
             self.assertIn(f"| {name} | {z(a['mean'])} | {cell(a)} | {a['CONFIRMED_without_the_checks']:.0%} | {z(b['mean'])} | {cell(b)} | {g['mean']:.0%} | {cell(g)} |", t)
+        for table in ("simple", "date", "shared"):
+            for name in W["tables"][table]:
+                a = W["rows"][name][S.HYPOTHESES[0]]
+                self.assertIn(f"| {name} | {z(a['mean'])} | {cell(a)} |", t)
         c = J("cost_estimate_v1_44.json")
         for r in c["rows"]:
             self.assertIn(f"${r['usd']['low']:.2f} | ${r['usd']['expected']:.2f} | ${r['usd']['high']:.2f} |", t)
@@ -335,6 +421,9 @@ class Text(unittest.TestCase):
         w = subprocess.run(["git", "show", "v0.75-prereg-r1:osf/v75/prereg/PRE_REGISTRATION_v0_75.md"], cwd=K.ROOT, capture_output=True, text=True, check=True).stdout
         for start in ("*Skincare and makeup.*", "*Premium spirits.*", "Samsung Electronics had no role in the design, conduct, analysis, or"):
             self.assertIn(re.search(re.escape(start) + r".*", w).group(0), t)
+        for ref, text in (("v1.39:osf/methodology/v1_39/prereg/PRE_REGISTRATION_v1_39.md", "Cheil Worldwide, a Samsung affiliate, sells AI-visibility services."), ("v0.75-prereg-r1:osf/v75/prereg/PRE_REGISTRATION_v0_75.md", "Hotel Shilla runs hotels outside the registry.")):
+            self.assertIn(text, subprocess.run(["git", "show", ref], cwd=K.ROOT, capture_output=True, text=True, check=True).stdout)
+            self.assertIn(text, t)
 
 
 if __name__ == "__main__":

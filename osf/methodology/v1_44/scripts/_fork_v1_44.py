@@ -31,7 +31,7 @@ ACQUIRE = [
     ('parents[3])))', 'parents[4])))', 1),
     ('v0_68', 'v1_44', None), ('v0.68', 'v1.44', None), ('v68_', 'v144_', None), ('v68-', 'v144-', None),
     ('WINDOW_HOURS = 72', 'WINDOW_HOURS = K.WINDOW_HOURS', 1), ('EXPECTED_PROBES = {K.N_PROBES}', 'EXPECTED_PROBES = {K.N_PROBES}', 1),
-    ('                if p["phase"] != phase:\n', '                if p["phase"] != phase or not K.asked(m["model_id"], p["substrate"], run):\n', 1),
+    ('                if p["phase"] != phase:\n', '                if p["phase"] != phase or not K.asked(m["model_id"], p, run):\n', 1),
 ]
 SMALL = [('v0_68', 'v1_44', None), ('v0.68', 'v1.44', None), ('v68_', 'v144_', None), ('ec6wh/v68', 'ec6wh/methodology/v1_44', None)]
 

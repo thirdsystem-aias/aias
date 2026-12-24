@@ -421,7 +421,7 @@ def build_specs(probes):
     for bi, (phase, cond, run) in enumerate(BLOCKS):
         for m in PANEL:
             for p in probes:
-                if p["phase"] != phase or not K.asked(m["model_id"], p["substrate"], run):
+                if p["phase"] != phase or not K.asked(m["model_id"], p, run):
                     continue
                 specs.append({
                     "call_id": call_id(p["substrate"], p["phase"], p["probe_id"], m["model_id"], cond, run),

@@ -16,11 +16,11 @@ No brand is added or chosen. The brands are v0.75's: the registries of v0.20, v0
 | 2 | If the newest models simply name famous brands more, jumps agree across questions and no brand has one of its own | A cubic curve in the older rate is taken out on both sides. In 1,200 made-up worlds of this kind the primary test never confirmed |
 | 3 | One vendor or one category can carry the figure | Each is left out in turn. The bar went from v1.39's 0.30 to 0.50 after made-up worlds showed what 0.30 lets through |
 | 4 | `H_Bridge_24` passes in worlds where only fame moves brands | True, and said in §4.2. It answers whether a jump repeats, whatever its cause |
-| 5 | The newest side could have come from v0.75 for free | Weighed in §2.3. Same day costs about $10.60 more and closes the objection. The cheaper route is looked at afterwards |
-| 6 | The older models are asked about two industries that no test uses | It costs about a dollar and can't be done later. Said in §2.2 |
+| 5 | The newest side could have come from v0.75 for free | Weighed in §2.3. Same day costs more and closes the objection. The cheaper route is looked at afterwards |
+| 6 | The older models are asked about two industries that no test uses | It costs 35 cents and can't be done later. Said in §2.2 |
 | 7 | A script could read v0.75's answers by accident | The builder refuses that path. `--later` refuses until both studies have verdicts. A test checks that no other script names the folder |
 | 8 | A result could hang on a seed | Verdicts use no random number. The two seeds choose the questions and their order, before any answer |
-| 9 | Intervals are too wide, so UNDETERMINED is likely when the truth is in the middle | Printed in §6. Not changed: it makes false claims rarer |
+| 9 | Intervals are too wide, so UNDETERMINED is likely when the truth is in the middle | Seen by the drafter and left as it was. The separate review found the cause and put it right (Entry 1) |
 | 10 | A jump on six questions is noisy, so "size" is below 1 by construction | Printed in §7, and the size isn't read as shrinkage |
 | 11 | The reader of v0.75 was called free of losses | Not quite. On v0.68's answers it missed "Nars" three times and "rhode" twice. Fixed here. v0.75 is locked and keeps its list |
 | 12 | The author gains from the result | From any of them, and §8 says how |
@@ -31,18 +31,41 @@ No brand is added or chosen. The brands are v0.75's: the registries of v0.20, v0
 |---|---|
 | 0.91 (0.85 to 0.95) | `osf/methodology/v1_39/data/v139_verdicts.json`, branch `v1.39` |
 | Bars 0.50, 0.30, 20%, 10% | v1.39 pre-registration, sections 5.1 and 5.3 |
-| Bars 0.70, 0.50; 0.49 in premium spirits; tokens of the newest models | v0.75 pre-registration, tag `v0.75-prereg-r1`, sections 4, 1 and 10 |
+| Bars 0.70, 0.50; 0.49 in premium spirits; planned tokens of the newest models | v0.75 pre-registration, tag `v0.75-prereg-r1`, sections 4, 1 and 10 |
 | Jumps on the six questions | `osf/v68/data/v68_raw.jsonl`, tag `v0.68-acquisition-locked`, read again with this study's reader |
-| End dates and prices | The vendors' live pages, 2026-12-24, 03:05 to 03:27 UTC; addresses in §2.5 and in `budget_v1_44.py` |
+| End dates and prices | The vendors' live pages, 2026-12-24, 03:05 to 03:27 UTC, and Google's end dates again at 03:40 UTC; addresses in §2.5 and in `budget_v1_44.py` |
 
 ### Part D. Contingencies declared before any call
 
 Logged here before scoring if used: a stand-in taking a seat; an empty seat; a stopped model; the pause at $20; the stop at $24; a question or category that left the tests; answers cut at the limit; an accepted name found missing after coding, which is reported and never added.
 
-## Entry 1: separate review before the lock
+### Part E. One slip of the drafter
 
-Not done yet. The lock waits for it.
+On December 23, 2026 the drafter ran the script that sends the questions once, with its run flag, to see it refuse. It refused, because its window wasn't open, and nothing was sent. No answer exists. It hasn't been started since, and it isn't to be started before the steps of `LOCK_STEPS.md`.
+
+## Entry 1 (ex ante, 2026-12-23): separate review before the lock
+
+**Who.** Another session of Claude Opus 5.6, the same model as the drafter, so it may share its blind spots. It wrote code of its own from the text, got the drafter's 13 rows again within chance, and read the reader, the code, the declarations and the dates. No person took part and no model was asked anything. Verdict: go after fixes. The drafter's session made the changes, before the lock.
+
+| # | Found | Changed |
+|---|---|---|
+| 1 | The intervals counted the noise of one brand on one question twice. In the study's own worlds the primary and the third test held the long-run mean in 97% to 100% | Two-way correction in `stats_v1_44.py`. Now 92% to 98%. FALSIFIED can be reached: 42%, where it was 11%, if no brand has a jump of its own. The third test is CONFIRMED in 37% of archive-like worlds, where it was 18%. The bridge's interval stays |
+| 2 | A low result couldn't be told from the date | The six are asked again on the day (older models 3 times, newest 2). FALSIFIED also needs 0.70 between December's and January's jumps on the six. Paid for by asking the newest models the 24 once |
+| 3 | The curve covers only the fame that the older rate shows. Outside fame and price pass | §6.1 prints the five worlds. §5 words CONFIRMED as "jumps repeat". A note marks the case in which only the curve fails |
+| 4 | A second try needed a change to a locked script, and would have started the money at zero | No second try |
+| 5 | §8 missed two ties, a pointer to sources, and called a changed paragraph approved | The four edits, with the sentences taken from the locked records of v1.39 and v0.75 |
+| 6 | "Can't be done after January 14" was too strong | "For this change of models" |
+| 7 | The middle has no verdict | §6.3 |
+| 8 | Size is about 0.64 even when everything is shared | Said beside the rule in §4.1 |
+| 9 | A stop for money could empty a seat | Five blocks in a new order. A seat counts on the older models' first two repeats. A test stops a made-up run past the limit and finds the first three blocks complete |
+| 10 | The pause comes in the middle | The author can give his word for $24 in advance |
+| 11 | The run sheet lacked keys, sleep and what to do at a stop | Added |
+| 12 | The third test is of little use to whoever has asked the new questions | Said in §5 |
+
+**Differences from what the review proposed.** It had hotels and car insurance last, with three repeats. They come third, because nobody can ask them later, and a third repeat of the 24 can be missed. They're asked once: priced with v0.68's recorded lengths, the review's version reaches $24.46 if every answer is as long as v0.68's 90th percentile, and the stop stays at $24. This version reaches $23.46.
+
+**Checked again with the study's own scripts after the changes:** the power table, now with 29 worlds; the whole made-up run from text to verdicts; the pause, the stop and the resume; the high case.
 
 ## Entry 2: the author's decision
 
-Not given yet. The lock waits for it.
+Not given yet. The lock waits for it. It has to cover four things: running the study; spend up to $24, with the pause at $20 approved in advance or not; the sentences of the paragraph on the makers of the models that were changed after he approved it for v0.75; and the date of the lock.

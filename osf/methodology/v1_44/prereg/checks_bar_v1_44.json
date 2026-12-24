@@ -1,32 +1,32 @@
 {
  "Like the archive: a brand's jump is partly its own, partly the question's": {
-  "checks at 0.3": 0.9533333333333334,
-  "checks at 0.4": 0.9533333333333334,
-  "checks at 0.5": 0.9266666666666666,
-  "median size": 0.6317970595016172
+  "checks at 0.3": 0.92,
+  "checks at 0.4": 0.92,
+  "checks at 0.5": 0.8966666666666666,
+  "median size": 0.6331018622877458
  },
  "Every brand's jump is the same whatever the question": {
   "checks at 0.3": 1.0,
   "checks at 0.4": 1.0,
   "checks at 0.5": 1.0,
-  "median size": 0.9115836791584211
+  "median size": 0.9093989862100446
  },
  "The six in use lean their own way: half of a brand's jump is shared": {
-  "checks at 0.3": 0.04666666666666667,
-  "checks at 0.4": 0.04,
-  "checks at 0.5": 0.023333333333333334,
-  "median size": 0.3665956548420942
+  "checks at 0.3": 0.02666666666666667,
+  "checks at 0.4": 0.02666666666666667,
+  "checks at 0.5": 0.016666666666666666,
+  "median size": 0.34664725088322745
  },
- "Only OpenAI's jumps are the brands' own": {
-  "checks at 0.3": 0.05333333333333334,
+ "Only OpenAI's models give brands jumps of their own": {
+  "checks at 0.3": 0.06333333333333334,
   "checks at 0.4": 0.013333333333333334,
-  "checks at 0.5": 0.0,
-  "median size": 0.43147521253960663
+  "checks at 0.5": 0.0033333333333333335,
+  "median size": 0.4372901955260307
  },
- "Only makeup's jumps are the brands' own": {
-  "checks at 0.3": 0.13333333333333333,
-  "checks at 0.4": 0.05,
-  "checks at 0.5": 0.01,
-  "median size": 0.5305162134592923
+ "Only brands in makeup have jumps of their own": {
+  "checks at 0.3": 0.12,
+  "checks at 0.4": 0.03666666666666667,
+  "checks at 0.5": 0.006666666666666667,
+  "median size": 0.5294307083554122
  }
 }
