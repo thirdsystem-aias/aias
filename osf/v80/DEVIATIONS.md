@@ -117,3 +117,28 @@ The program made one table of ties with the author's employer's group for all it
 GPT wrote many of its questions with a long dash and no spaces around it. The program had turned each one into a hyphen, so two words ran together ("worth it-which skincare brands"). It now puts a space on each side ("worth it - which skincare brands"). The questions were built again from the saved texts, with no new call. The same questions were chosen, in the same order, and nothing but these dashes changed. The texts as the models wrote them are in `prereg/written_v0_80.json`.
 
 **Effect on each verdict:** none. No answer to a question had been collected.
+
+## Entry 6 (after the lock and before the first call, 2026-12-24): how the scorer reads places that the text leaves open
+
+**Who and how.** A separate session of Claude (Opus 5.6) wrote a second scoring program from sections 3 and 4 and compared it with the locked scorer on made-up answers. When both read the text the same way they agreed everywhere. In some places the text allows two readings. No model had answered any question of the study. No script, question, bar or seed changes.
+
+**The locked scorer's reading counts.** The places that can matter:
+
+| Place | The locked scorer | The other reading |
+|---|---|---|
+| "Level firsts count in part" (§4) | Names that share first place in both lists, divided by all names that are first in either | The chance that one name drawn from each list is the same |
+| Two brands share the first place: who is level with the first? (§3) | Compares with the first of them in alphabetical order | Compares with each of them |
+| A brand under 10% of answers | Can't stand at the top | Can |
+| "Above what a top of that size would catch by luck" | The interval of the difference has to be above 0 | The interval has to be above the average luck |
+| Numbering of questions when an answer is missing | By place among the questions that all three models answered | By the question's own number |
+
+The first one can change `H_NumberOne` and `H_One`. The other reading would fail an AI that always gives the same list with level first places, and §4 and §6 say that such an AI passes. So the scorer's reading is the one that fits the text. **The result under the other reading will be printed beside both labels all the same.**
+
+**Two places where the study's files depart from the text.** The published page and table will follow the text:
+
+1. If the check before printing isn't confirmed, §4 says that no category shows a top and nothing is called "named most". The scorer's data table can still carry both. They will be taken out of the published table, with a note.
+2. If one brand stands alone at the top and doesn't pass the four rules, §3 says that the category reads "No clear number one". The scorer's page has another sentence. The published page will use the text's words.
+
+If the second reading of a shared first place would add a brand to a top, the page will name that brand and say why.
+
+**Effect on the verdicts:** none. There is no result yet.
