@@ -79,7 +79,7 @@ banks,KeyBank,Key Bank,0
 banks,KeyBank,KeyCorp,0
 banks,Huntington,Huntington,1
 banks,Huntington,Huntington Bank,0
-banks,Huntington,Huntington National Bank,0
+banks,Huntington,Huntington National,0
 banks,Huntington,Huntington Bancshares,0
 banks,M&T Bank,M&T,0
 banks,M&T Bank,M&T Bank,0
@@ -160,12 +160,14 @@ soft drinks,Monster,Monster Zero,0
 soft drinks,Monster,Monster Ultra,0
 beers,Budweiser,Budweiser,0
 beers,Budweiser,Bud,1
+beers,Budweiser,Anheuser-Busch Budweiser,0
 beers,Bud Light,Bud Light,0
 beers,Bud Light,Bud Lite,0
 beers,Miller Lite,Miller Lite,0
 beers,Miller Lite,Miller Light,0
 beers,Coors Light,Coors Light,0
 beers,Coors Light,Coors Lite,0
+beers,Coors Light,Molson Coors Coors Light,0
 beers,Michelob,Michelob,0
 beers,Busch,Busch,0
 beers,Busch,Busch Light,0
@@ -194,6 +196,7 @@ clothing,Polo Ralph Lauren,Polo Ralph Lauren,0
 clothing,Polo Ralph Lauren,Ralph Lauren,0
 clothing,Polo Ralph Lauren,Lauren Ralph Lauren,0
 clothing,Polo Ralph Lauren,Polo,1
+clothing,Polo Ralph Lauren,Polo by Ralph Lauren,0
 clothing,The North Face,The North Face,0
 clothing,The North Face,North Face,0
 clothing,American Eagle Outfitters,American Eagle,0
@@ -277,8 +280,13 @@ snacks and sweets,Hershey's,Hershey's,0
 snacks and sweets,Hershey's,Hershey,0
 snacks and sweets,Hershey's,The Hershey Company,0
 snacks and sweets,Lay's,Lay's,0
+snacks and sweets,Lay's,Baked Lay's,0
 snacks and sweets,Cheetos,Cheetos,0
+snacks and sweets,Cheetos,Flamin' Hot Cheetos,0
+snacks and sweets,Cheetos,Crunchy Cheetos,0
 snacks and sweets,Doritos,Doritos,0
+snacks and sweets,Doritos,Cool Ranch Doritos,0
+snacks and sweets,Doritos,Nacho Cheese Doritos,0
 snacks and sweets,Nature Valley,Nature Valley,0
 snacks and sweets,Reese's,Reese's,0
 snacks and sweets,Reese's,Reeses,0
@@ -294,6 +302,7 @@ packaged food,Kellogg's,Kellogg,0
 packaged food,Kellogg's,WK Kellogg,0
 packaged food,Cheerios,Cheerios,0
 packaged food,Cheerios,Honey Nut Cheerios,0
+packaged food,Cheerios,Multi Grain Cheerios,0
 packaged food,Quaker,Quaker,1
 packaged food,Quaker,Quaker Oats,0
 packaged food,Quaker,Quaker Instant Oatmeal,0

@@ -40,16 +40,19 @@ MAX_BATCH = 10
 
 # ---- the tests
 RELS = (1.0, 0.80)                    # what is held constant: taken as perfect, and as 0.80 reliable
-FLOOR = 0.20                          # FALSIFIED: the whole interval is under it
+FLOOR = {"H_Adds": 0.30, "H_Cheap": 0.30, "H_Liked": 0.20, "H_Old": 0.20, "H_Searched": 0.20}      # FALSIFIED: the whole interval is under it
 KNOWN_BAR = 0.30                      # H_Known only
-PRIMARY, SECONDARY = ["H_Adds", "H_Cheap"], ["H_Liked", "H_Old", "H_Searched", "H_Known"]
+PRIMARY, SECONDARY = ["H_Adds", "H_Closer"], ["H_Cheap", "H_Liked", "H_Old", "H_Searched", "H_Known"]
+NO_AGE = {"Mars"}                     # the year is the bar's, the name the company's
 MIN_ANSWERED, MIN_IN_CELL, MIN_IN_CATEGORY = 0.90, 0.80, 5
 
 # ---- the gate
 RELIABILITY_KNOWN, RELIABILITY_SEARCHED = 0.92, 0.90
-MIN_TERMS, MIN_QUESTIONS, MAX_LINK, MIN_AGREEMENT = 150, 12, 0.90, 0.80
+MIN_TERMS, MIN_CHECKED, MIN_QUESTIONS, MAX_LINK, MIN_AGREEMENT = 150, 130, 12, 0.90, 0.80
+MAX_APART = 1 / 3                     # places by topic and by words, as parts of the question; a brand further apart leaves the tests that use searches
 WEEKS = ("2025-12-21", "2026-12-19")   # 52 whole weeks, Sunday to Saturday
-PULLS, HOURS_BETWEEN = 3, 20
+PULLS, HOURS_BETWEEN = 3, 20          # pulls 1 and 2 use the topics, pull 3 plain words
+GATE_LAST_DAY = datetime(2027, 2, 5, 23, 59, 59, tzinfo=timezone.utc)      # if the pulls aren't whole by then, the gate says so
 SEARCH_CAP = 260                      # requests this study may ever send
 SEARCH_KEEP = 28                      # left in the plan for another study
 NOT_BEFORE = datetime(2026, 12, 24, 21, 0, 0, tzinfo=timezone.utc)      # 15:00 US Central; v0.67's third pull starts at 14:12

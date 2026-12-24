@@ -34,8 +34,8 @@ def registry():
     out = []
     for b in read("brand_sheet_v0_79.csv"):
         n = b["brand"]
-        out.append({"category": b["question"], "brand": n, **{c: b[c] for c in COPY}, "since_other": other[n] or b["since"], "price_confirmed": price.get(n, ""),
-                    "mark": sign.get(n, ""), "search_term": term[n]["term"], "search_backup": term[n]["backup"]})
+        out.append({"category": b["question"], "brand": n, **{c: b[c] if c != "since" or n not in K.NO_AGE else "" for c in COPY}, "since_other": "" if n in K.NO_AGE else other[n] or b["since"], "price_confirmed": price.get(n, ""),
+                    "mark": sign.get(n, ""), "search_term": term[n]["term"], "search_words": term[n]["words"]})
     out.sort(key=lambda r: (K.CATEGORIES.index(r["category"]), -float(r["known"])))
     if dict(Counter(r["category"] for r in out)) != K.BRANDS_IN or len({(r["category"], r["brand"]) for r in out}) != K.N_BRANDS:
         sys.exit("STOP: the list isn't the one the questions were set for")

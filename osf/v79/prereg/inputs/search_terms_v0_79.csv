@@ -1,24 +1,24 @@
-category,brand,term,kind,item,item_label,backup,note,ambiguous
+category,brand,term,kind,item,item_label,words,note,ambiguous
 supermarkets,Whole Foods,/m/02xf2l,topic,Q1809448,Whole Foods Market,whole foods,,0
 supermarkets,Kroger,/m/0204w9,topic,Q153417,Kroger,kroger,,0
 supermarkets,Publix,/m/03p3081,topic,Q672170,Publix,publix,,0
-supermarkets,Safeway,/m/03lpnx,topic,Q1508234,Safeway,,,1
+supermarkets,Safeway,/m/03lpnx,topic,Q1508234,Safeway,safeway,,1
 supermarkets,Food Lion,/m/03_z9k,topic,Q1435950,Food Lion,food lion,,0
 supermarkets,Stop & Shop,/m/0507cl,topic,Q3658429,Stop & Shop,stop and shop,,0
-supermarkets,Food 4 Less,/m/0fnf7c,topic,Q5465282,Food 4 Less,,,1
-stores,Target,/m/01b39j,topic,Q1046951,Target Corporation,,,1
+supermarkets,Food 4 Less,/m/0fnf7c,topic,Q5465282,Food 4 Less,food 4 less,,1
+stores,Target,/m/01b39j,topic,Q1046951,Target Corporation,target,,1
 stores,Walmart,/m/0841v,topic,Q483551,Walmart,walmart,,0
 stores,Kohl's,/m/037x4r,topic,Q967265,Kohl's,kohls,,0
 stores,Macy's,/m/01pkxd,topic,Q629269,Macy's,macys,,0
 stores,Dollar Tree,/m/040rs1,topic,Q5289230,Dollar Tree,dollar tree,,0
 stores,Costco,/m/029f32,topic,Q715583,Costco,costco,,0
-stores,Marshalls,/m/01f3x4,topic,Q15903261,Marshalls,,,1
+stores,Marshalls,/m/01f3x4,topic,Q15903261,Marshalls,marshalls,,1
 stores,T.J. Maxx,/m/097b3s,topic,Q10860683,T.J. Maxx,tj maxx,,0
 stores,Sam's Club,/m/02wqsl,topic,Q1972120,Sam's Club,sams club,,0
 stores,Family Dollar,/m/04c5hg,topic,Q5433101,Family Dollar,family dollar,,0
 stores,Dollar General,/m/0204_2,topic,Q145168,Dollar General,dollar general,,0
 stores,Nordstrom,/m/01fc_q,topic,Q174310,Nordstrom,nordstrom,,0
-stores,Burlington,/m/03p5mm,topic,Q4999220,Burlington,,,1
+stores,Burlington,/m/03p5mm,topic,Q4999220,Burlington,burlington coat factory,,1
 stores,Ross Dress For Less,/m/08950y,topic,Q3442791,Ross Dress for Less,ross dress for less,,0
 home stores,Home Depot,/m/01zj1t,topic,Q864407,The Home Depot,home depot,,0
 home stores,Lowe's,/m/037922,topic,Q1373493,Lowe's,lowes,,0
@@ -29,21 +29,21 @@ home stores,Tractor Supply,/m/0378_f,topic,Q15109925,Tractor Supply Company,trac
 banks,Bank of America,/m/01yx7f,topic,Q487907,Bank of America,bank of america,,0
 banks,Wells Fargo,/m/01kdws,topic,Q744149,Wells Fargo,wells fargo,,0
 banks,Capital One,/m/04c_q_,topic,Q1034654,Capital One,capital one,,0
-banks,Chase,/m/0221wv,topic,Q524629,Chase Bank,,,1
-banks,Citi,/m/01hlzm,topic,Q857063,Citibank,,the bank; the firm's own topic is Citigroup,1
-banks,U.S. Bank,/m/02l7_f,topic,Q739084,U.S. Bancorp,us bank,,0
+banks,Chase,/m/0221wv,topic,Q524629,Chase Bank,chase bank,,1
+banks,Citi,/m/01hlzm,topic,Q857063,Citibank,citibank,the bank; the firm's own topic is Citigroup,1
+banks,U.S. Bank,/m/02l7_f,topic,Q739084,U.S. Bancorp,us bank,the topic is the holding company,0
 banks,PNC,/m/04nfwb,topic,Q38928,PNC Financial Services,pnc bank,,0
-banks,Citizens,/m/035ks0,topic,Q5122694,Citizens Financial Group,,,1
-banks,Ally,/m/06dmpk,topic,Q2032800,Ally Financial,,,1
+banks,Citizens,/m/035ks0,topic,Q5122694,Citizens Financial Group,citizens bank,,1
+banks,Ally,/m/06dmpk,topic,Q2032800,Ally Financial,ally bank,,1
 banks,Fifth Third Bank,/m/0479p3,topic,Q1411810,Fifth Third Bank,fifth third bank,,0
 banks,Truist,/m/04vrhz,topic,Q795486,Truist Financial,truist,,0
 banks,KeyBank,/m/07j0sp,topic,Q1740314,KeyBank,keybank,,0
-banks,Huntington,/m/026ms7d,topic,Q798819,Huntington Bancshares,,,1
+banks,Huntington,/m/026ms7d,topic,Q798819,Huntington Bancshares,huntington bank,,1
 banks,M&T Bank,/m/03vytj,topic,Q3272257,M&T Bank,m&t bank,,0
-banks,Regions Financial Corporation,/m/09hssh,topic,Q917131,Regions Financial Corporation,,,1
+banks,Regions Financial Corporation,/m/09hssh,topic,Q917131,Regions Financial Corporation,regions bank,,1
 investment firms,Fidelity Investments,/m/028q26,topic,Q1411292,Fidelity Investments,fidelity investments,,0
-investment firms,JP Morgan,jp morgan,text,,,,the topic is the owner of Chase too,0
-investment firms,Vanguard,/m/033778,topic,Q849363,The Vanguard Group,,,1
+investment firms,JP Morgan,/m/01hlwv,topic,Q192314,JPMorgan Chase,jp morgan,the topic is the owner of Chase too,0
+investment firms,Vanguard,/m/033778,topic,Q849363,The Vanguard Group,vanguard,,1
 investment firms,Charles Schwab,/m/04c_rb,topic,Q1066028,Charles Schwab Corporation,charles schwab,,0
 investment firms,Goldman Sachs,/m/01xdn1,topic,Q193326,Goldman Sachs,goldman sachs,,0
 investment firms,Morgan Stanley,/m/0jvs0,topic,Q334204,Morgan Stanley,morgan stanley,,0
@@ -53,10 +53,10 @@ investment firms,Franklin Templeton Investments,/m/04ds24,topic,Q744683,Franklin
 investment firms,Raymond James,/m/03p31c0,topic,Q7298901,Raymond James Financial,raymond james,,0
 investment firms,Blackrock,/m/06qnpn,topic,Q219635,BlackRock,blackrock,,0
 investment firms,Northern Trust,/m/0c0vmt,topic,Q970695,Northern Trust,northern trust,,0
-investment firms,State Street,/m/06nlq,topic,Q2037125,State Street Corporation,,,1
+investment firms,State Street,/m/06nlq,topic,Q2037125,State Street Corporation,state street bank,,1
 restaurants,McDonald's,/m/07gyp7,topic,Q38076,McDonald's,mcdonalds,,0
 restaurants,KFC,/m/09b6t,topic,Q524757,KFC,kfc,,0
-restaurants,Subway,/m/0f7q4,topic,Q244457,Subway,,,1
+restaurants,Subway,/m/0f7q4,topic,Q244457,Subway,subway restaurant,,1
 restaurants,Domino's Pizza,/m/03clwm,topic,Q839466,Domino's Pizza,dominos,,0
 restaurants,Burger King,/m/01601q,topic,Q177054,Burger King,burger king,,0
 restaurants,Starbucks,/m/018c_r,topic,Q37158,Starbucks,starbucks,,0
@@ -77,33 +77,33 @@ soft drinks,Pepsi,/m/064d7,topic,Q47719,Pepsi,pepsi,,0
 soft drinks,Mountain Dew,/m/0dp88,topic,Q896,Mountain Dew,mountain dew,,0
 soft drinks,Dr Pepper,/m/01k_xm,topic,Q623561,Dr Pepper,dr pepper,,0
 soft drinks,7-Up,/m/0f7m2,topic,Q270059,7 Up,7up,,0
-soft drinks,Sprite,/m/03fqll,topic,Q206978,Sprite,,,1
+soft drinks,Sprite,/m/03fqll,topic,Q206978,Sprite,sprite,,1
 soft drinks,Gatorade,/m/01ghgx,topic,Q304992,Gatorade,gatorade,,0
 soft drinks,Fanta,/m/021_jr,topic,Q9935,Fanta,fanta,,0
-soft drinks,Monster,/m/061dl5,topic,Q544293,Monster Energy,,,1
+soft drinks,Monster,/m/061dl5,topic,Q544293,Monster Energy,monster energy,,1
 beers,Budweiser,/m/01jp3,topic,Q610672,Budweiser,budweiser,"two topics on Wikidata, the older one taken",0
 beers,Bud Light,/g/11c4bftnjd,topic,Q106910786,Bud Light,bud light,,0
 beers,Miller Lite,/m/04747g,topic,Q6859181,Miller Lite,miller lite,,0
 beers,Coors Light,/m/09ry4fb,topic,Q5168060,Coors Light,coors light,,0
 beers,Michelob,/g/12276z_1,topic,Q15874936,Michelob,michelob,,0
-beers,Busch,busch beer,text,,,,no topic found; the bare word also means other things,1
+beers,Busch,busch beer,text,,,busch beer,"no topic found; the same words in all three pulls, so there is no check",1
 clothing,Nike,/m/0lwkh,topic,Q483915,Nike,nike,"two topics on Wikidata, the older one taken",0
 clothing,Old Navy,/m/0263lp,topic,Q2735242,Old Navy,old navy,,0
-clothing,Levi's,/m/02j46m,topic,Q127962,Levi Strauss & Co.,levis,,0
-clothing,Gap,/m/01yfp7,topic,Q420822,Gap Inc.,,,1
+clothing,Levi's,/m/02j46m,topic,Q127962,Levi Strauss & Co.,levis,the topic is the company,0
+clothing,Gap,/m/01yfp7,topic,Q420822,Gap Inc.,gap store,"the topic is the owner, which also has Old Navy",1
 clothing,Skechers,/m/05x2kg,topic,Q2945643,Skechers,skechers,,0
 clothing,Victoria's Secret,/m/02pvjn,topic,Q332477,Victoria’s Secret,victoria secret,,0
 clothing,Under Armour,/m/03sdzf,topic,Q2031485,Under Armour,under armour,,0
-clothing,Converse,/m/0140d2,topic,Q319515,Converse,,,1
+clothing,Converse,/m/0140d2,topic,Q319515,Converse,converse shoes,,1
 clothing,Calvin Klein,/m/02r33n4,topic,Q1068628,Calvin Klein,calvin klein,"two topics on Wikidata, the older one taken",0
 clothing,Tommy Hilfiger,/m/0b6p4fq,topic,Q634881,Tommy Hilfiger B.V.,tommy hilfiger,,0
 clothing,New Balance,/m/08dr90,topic,Q742988,New Balance,new balance,,0
-clothing,Polo Ralph Lauren,ralph lauren,text,,,,the topic is the company with all its labels,0
+clothing,Polo Ralph Lauren,/m/04lg33,topic,Q1641437,Ralph Lauren Corporation,ralph lauren,the topic is the company with all its labels,0
 clothing,The North Face,/m/04n92b,topic,Q152784,"The North Face, Inc.",the north face,,0
 clothing,American Eagle Outfitters,/m/034zyt,topic,Q2842931,American Eagle Outfitters,american eagle outfitters,,0
-clothing,Timberland,/m/05kv16,topic,Q1539185,The Timberland Company,,,1
+clothing,Timberland,/m/05kv16,topic,Q1539185,The Timberland Company,timberland boots,,1
 clothing,Michael Kors,/m/0775qkt,topic,Q134612138,Michael Kors,michael kors,the brand; the article is about its owner,0
-clothing,Coach,/m/0s9mxly,topic,Q727697,Coach,,,1
+clothing,Coach,/m/0s9mxly,topic,Q727697,Coach,coach purse,,1
 personal care,Colgate,/m/02q67s7,topic,Q2523492,Colgate,colgate toothpaste,,0
 personal care,Oral-B,/m/08ztxp,topic,Q1987067,Oral-B,oral-b,,0
 personal care,Gillette,/m/0yf2y14,topic,Q503592,Gillette,gillette,,0
@@ -115,33 +115,33 @@ personal care,Neutrogena,/m/061t8w,topic,Q2451589,Neutrogena,neutrogena,,0
 personal care,Olay,/m/07d8ml,topic,Q1246901,Olay,olay,,0
 personal care,Pantene,/m/07dwy3,topic,Q1353013,Pantene,pantene,,0
 personal care,Aveeno,/m/0gf2zj,topic,Q4827975,Aveeno,aveeno,,0
-personal care,Johnson's,/m/011jpl7g,topic,Q18208332,Johnson's Baby,,,1
+personal care,Johnson's,/m/011jpl7g,topic,Q18208332,Johnson's Baby,johnsons baby,,1
 make-up,Maybelline,/m/0myrq,topic,Q1351054,Maybelline,maybelline,,0
-make-up,Estée Lauder,estee lauder,text,,,,the topic is the owner of 20 or so brands,0
+make-up,Estée Lauder,/m/02mr_1,topic,Q1260606,Estée Lauder Companies,estee lauder,the topic is the owner of 20 or so brands,0
 make-up,CLINIQUE,/m/06t208,topic,Q2655764,"Clinique Laboratories, LLC",clinique,,0
-make-up,M·A·C,/m/0gymbj,topic,Q2624442,Make-up Art Cosmetics,,,1
-make-up,Benefit,/m/0cmwj9,topic,Q2895769,Benefit Cosmetics,,,1
-airlines,Delta,/m/0k9ts,topic,Q188920,Delta Air Lines,,,1
+make-up,M·A·C,/m/0gymbj,topic,Q2624442,Make-up Art Cosmetics,mac cosmetics,,1
+make-up,Benefit,/m/0cmwj9,topic,Q2895769,Benefit Cosmetics,benefit cosmetics,,1
+airlines,Delta,/m/0k9ts,topic,Q188920,Delta Air Lines,delta airlines,,1
 airlines,American Airlines,/m/0z07,topic,Q32396,American Airlines,american airlines,,0
 airlines,Southwest Airlines,/m/0gztl,topic,Q503308,Southwest Airlines,southwest airlines,,0
 airlines,United Airlines,/m/07y2s,topic,Q174769,United Airlines,united airlines,,0
 airlines,Jetblue Airways,/m/020v6m,topic,Q161086,JetBlue Airways,jetblue,,0
 airlines,Alaska Airlines,/m/01n7kh,topic,Q822614,Alaska Airlines,alaska airlines,,0
 car and home insurance,GEICO,/m/02r95v,topic,Q1498689,GEICO,geico,,0
-car and home insurance,Progressive,/m/032v2q,topic,Q7248721,Progressive Corporation,,,1
+car and home insurance,Progressive,/m/032v2q,topic,Q7248721,Progressive Corporation,progressive insurance,,1
 car and home insurance,Allstate,/m/03ct7b,topic,Q2645636,Allstate,allstate,,0
-car and home insurance,Travelers,/m/065d4n,topic,Q942471,The Travelers Companies,,,1
-car and home insurance,The Hartford,/m/0b5_ns,topic,Q444110,The Hartford,,,1
-car and home insurance,Cincinnati,/m/06w9pv,topic,Q5120253,Cincinnati Financial,,,1
-car and home insurance,Chubb,/m/04d8hf,topic,Q1089060,Chubb Corp.,,,1
+car and home insurance,Travelers,/m/065d4n,topic,Q942471,The Travelers Companies,travelers insurance,,1
+car and home insurance,The Hartford,/m/0b5_ns,topic,Q444110,The Hartford,the hartford,,1
+car and home insurance,Cincinnati,/m/06w9pv,topic,Q5120253,Cincinnati Financial,cincinnati insurance,,1
+car and home insurance,Chubb,/m/04d8hf,topic,Q1089060,Chubb Corp.,chubb insurance,,1
 life insurance,Aflac,/m/01xs7c,topic,Q26311,Aflac,aflac,,0
 life insurance,Prudential (US),/m/04fd36,topic,Q2114414,Prudential Financial,prudential,,0
 life insurance,Metlife,/m/03kt1t,topic,Q607131,MetLife,metlife,,0
 life insurance,Transamerica,/m/03y8t4,topic,Q1567477,Transamerica Corporation,transamerica,,0
-life insurance,Principal,/m/05rj10,topic,Q3403513,Principal Financial Group,,,1
-life insurance,Unum,/m/05y62f,topic,Q143435,Unum,,,1
+life insurance,Principal,/m/05rj10,topic,Q3403513,Principal Financial Group,principal financial,,1
+life insurance,Unum,/m/05y62f,topic,Q143435,Unum,unum insurance,,1
 snacks and sweets,Oreo,/m/0x1bbzb,topic,Q138585,Oreo,oreo,,0
-snacks and sweets,Hershey's,/m/0lq_7,topic,Q1056637,The Hershey Company,hershey chocolate,,0
+snacks and sweets,Hershey's,/m/0lq_7,topic,Q1056637,The Hershey Company,hershey chocolate,the topic is the company,0
 snacks and sweets,Lay's,/m/059bp4,topic,Q723513,Lay’s,lays chips,,0
 snacks and sweets,Cheetos,/m/03_k9h,topic,Q484544,Cheetos,cheetos,,0
 snacks and sweets,Doritos,/m/0160jl,topic,Q776795,Doritos,doritos,,0
@@ -151,28 +151,28 @@ snacks and sweets,Pepperidge Farm,/m/0b8y9w,topic,Q2069747,Pepperidge Farm,peppe
 snacks and sweets,Tostitos,/m/050s87,topic,Q3532658,Tostitos,tostitos,,0
 snacks and sweets,Ruffles,/m/04znjw,topic,Q2947936,Ruffles,ruffles,,0
 snacks and sweets,Wrigley's,/m/02cl__,topic,Q819241,Wrigley Company,wrigleys,,0
-snacks and sweets,Mars,/m/01kr39,topic,Q31305,Mars,,,1
+snacks and sweets,Mars,,none,,,,"the topic is the bar, most people know the company; out of the tests that use searches or age",1
 packaged food,Kellogg's,/m/02nh0x,topic,Q856897,Kellogg's,kelloggs,,0
 packaged food,Cheerios,/m/03m1ls,topic,Q2425291,Cheerios,cheerios,"two topics on Wikidata, the older one taken",0
-packaged food,Quaker,/m/0296dr,topic,Q2699694,Quaker Oats Company,,,1
+packaged food,Quaker,/m/0296dr,topic,Q2699694,Quaker Oats Company,quaker oats,,1
 packaged food,Campbell's,/m/02whvl,topic,Q1030544,Campbell's,campbells soup,,0
 packaged food,Yoplait,/m/04w3mr,topic,Q1068102,Yoplait,yoplait,,0
 packaged food,Oscar Mayer,/m/033swt,topic,Q20992639,Oscar Mayer,oscar mayer,,0
-packaged food,Spam,/m/070rx,topic,Q606132,Spam,,,1
+packaged food,Spam,/m/070rx,topic,Q606132,Spam,spam meat,,1
 packaged food,McCormick,/m/03g830,topic,Q1915049,McCormick & Company,mccormick spices,,0
-packaged food,Tyson,/m/045_h0,topic,Q1325987,Tyson Foods,,,1
+packaged food,Tyson,/m/045_h0,topic,Q1325987,Tyson Foods,tyson chicken,the topic is the company,1
 packaged food,Lean Cuisine,/m/0fj04x,topic,Q6509437,Lean Cuisine,lean cuisine,,0
-packaged food,Philadelphia,/m/02p2nn,topic,Q2085762,Philadelphia Cream Cheese,,,1
+packaged food,Philadelphia,/m/02p2nn,topic,Q2085762,Philadelphia Cream Cheese,philadelphia cream cheese,,1
 packaged food,Stouffer's,/m/057rq1,topic,Q7620543,Stouffer's,stouffers,,0
-packaged food,Lactaid,lactaid,text,,,,no topic found; the word means only the brand,0
+packaged food,Lactaid,lactaid,text,,,lactaid,"no topic found; the same word in all three pulls, so there is no check",0
 packaged food,Hormel,/m/012zbs,topic,Q1454852,Hormel,hormel,,0
 packaged food,Sanderson Farms,/m/03p339q,topic,Q20022777,Sanderson Farms,sanderson farms,,0
 hotels,Holiday Inn,/m/03crkh,topic,Q2717882,Holiday Inn,holiday inn,,0
-hotels,Marriott,marriott,text,,,,the topic carries a long name few people type; the word also finds sister chains,0
-hotels,Hilton,hilton,text,,,,as Marriott; the word also finds people and a place of that name,1
+hotels,Marriott,/m/09v0qh,topic,Q3918608,Marriott Hotels & Resorts,marriott,the topic carries a long name; the word also finds sister chains such as Courtyard,0
+hotels,Hilton,/m/0cmxrn,topic,Q598884,Hilton Hotels & Resorts,hilton hotel,the topic carries a long name,1
 hotels,Hampton Inn,/m/0838t_,topic,Q5646230,Hampton by Hilton,hampton inn,,0
 hotels,Hyatt,/m/01yq5j,topic,Q1425063,Hyatt Hotels Corporation,hyatt,,0
 hotels,Double Tree,/m/09mhxq,topic,Q2504643,DoubleTree by Hilton,doubletree,,0
-hotels,Courtyard,/m/0fs7rm,topic,Q1053170,Courtyard by Marriott,,,1
+hotels,Courtyard,/m/0fs7rm,topic,Q1053170,Courtyard by Marriott,courtyard marriott,,1
 hotels,Ramada,/m/05hz95,topic,Q1502859,Ramada,ramada,,0
 hotels,Wyndham,/m/08wgxj,topic,Q8040120,Wyndham Hotels & Resorts,wyndham,,0

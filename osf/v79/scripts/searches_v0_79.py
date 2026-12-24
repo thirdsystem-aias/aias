@@ -5,15 +5,16 @@ Google Trends through SerpApi, web search, US, 52 whole weeks. Every term was fi
   plan            prints the requests it needs; sends nothing (the default)
   account         reads what is left in the plan (a free call)
   size            one pull in alphabetical bundles, then the brands that read zero among themselves; fixes the bundles
-  pull --n 1|2|3  the pulls that count, at least 20 hours apart
+  pull --n 1|2|3  the pulls that count, at least 20 hours apart. 1 and 2 ask for the topics, 3 for plain words
   gate            joins the pulls, writes data/v79_searched.csv and data/v79_gate.json (once): GO or STOP
 
 How batches are joined: Google gives at most five terms at a time, on a scale of its own. Bundles stay inside one question of the study.
 Each bundle shares one brand with the one before, and the ratio of that brand's 52-week sums puts both on one scale. Brands go in order of
-size, so neighbors are alike. If the shared brand reads zero, a new segment starts below the last one. Only the order inside a question is used.
+size, so neighbors are alike. Only the order inside a question is used. A brand whose place by topic and by words differs by more than a
+third of its question leaves the tests that use searches: one of the two counts something else.
 
 Refused unless: the lock tag is on origin and the anchor names it; it is past NOT_BEFORE; and somebody has written down that v0.67's third pull
-is done (--pull3-done "who, when"), because both studies use one allowance. `--mock DIR` replaces the network in tests.
+is done (--pull3-done author|operator; no name is stored), because both studies use one allowance. `--mock DIR` replaces the network in tests.
 """
 import argparse
 import csv
@@ -48,8 +49,9 @@ class Failed(Exception):
 
 
 def units():
+    """The 176 brands that have a term. Mars has none."""
     with open(K.INPUTS / "search_terms_v0_79.csv", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        return [u for u in csv.DictReader(f) if u["term"]]
 
 
 def n_bundles(n):
@@ -58,7 +60,7 @@ def n_bundles(n):
 
 def plan():
     a = sum(n_bundles(n) for n in K.BRANDS_IN.values())
-    return {"bundles_a_pull": a, "size": a, "pulls_that_count": K.PULLS * a, "expected": a * (1 + K.PULLS), "at_most_for_zeros": 2 * sum(-(-n // 5) for n in K.BRANDS_IN.values()), "cap": K.SEARCH_CAP}
+    return {"bundles_a_pull": a, "size": a, "pulls_that_count": K.PULLS * a, "expected": a * (1 + K.PULLS), "at_most_for_zeros": 72, "cap": K.SEARCH_CAP}
 
 
 # ------------------------------------------------------------- files
@@ -182,13 +184,24 @@ def fetch(a, step, name, ids, terms):
     return series(rec)
 
 
+QUARTER = 0.25 * N_WEEKS                               # what a brand that reads zero is taken to be: under half a point every week
+
+
 def level(bundles, ser):
-    """Chained level: {brand: (segment, mean weekly index on the scale of the segment's first bundle)}."""
-    info, links = tc.chain_factors(bundles, ser)
-    out = {}
-    for b, s, i in zip(bundles, ser, info):
-        for k, u in enumerate(b if s is not None and i is not None else []):
-            out.setdefault(u, (i[0], i[1] * sum(s.values[k].values()) / N_WEEKS))
+    """Chained level: {brand: (segment, mean weekly index on the scale of the first bundle)}, and what each join was: ok, guessed or broken.
+    A shared brand that reads zero on one side only counts as a quarter of a point a week there: its neighbors are much larger, and stay so.
+    If it reads zero on both sides nothing ties the two bundles together."""
+    f, seg, out, links = 1.0, 0, {}, []
+    for j, (b, s) in enumerate(zip(bundles, ser)):
+        if j:
+            t0, t1 = sum(ser[j - 1].values[bundles[j - 1].index(b[0])].values()), sum(s.values[0].values())
+            if t0 or t1:
+                f *= (t0 or QUARTER) / (t1 or QUARTER)
+            else:
+                seg += 1
+            links.append("ok" if t0 and t1 else "guessed" if t0 or t1 else "broken")
+        for k, u in enumerate(b):
+            out.setdefault(u, (seg, f * sum(s.values[k].values()) / N_WEEKS))
     return out, links
 
 
@@ -205,40 +218,47 @@ def cmd_size(a, U):
     for c in K.CATEGORIES:
         T = {u["brand"]: u for u in U if u["category"] == c}
         term = {b: u["term"] for b, u in T.items()}
+
+        def ask(name, ids, words=()):
+            s = fetch(a, "zeros" if words or name[0] == "z" else "size", f"{slug(c)}_{name}", ids, [T[i]["words"] if i in words else term[i] for i in ids])
+            if s is None:
+                raise Failed(f"a request failed ({c}); run this step again")
+            return s, [sum(v.values()) for v in s.values]
         order, bundles, ser, big = tc.sizing_order(T), [], [], None
         while order:
             new, order = order[:4 if big else 5], order[4 if big else 5:]
             ids = ([big] if big else []) + new
-            s = fetch(a, "size", f"{slug(c)}_{len(bundles):02d}", ids, [term[i] for i in ids])
-            if s is None:
-                raise Failed(f"a sizing request failed ({c}); run this step again")
+            s, _ = ask(f"{len(bundles):02d}", ids)
             big = tc.largest_in_bundle(ids, s)
             bundles.append(ids)
             ser.append(s)
         lv, _ = level(bundles, ser)
         key = {b: (seg, -v) for b, (seg, v) in lv.items() if v > 0}
-        zero = tc.sizing_order(b for b in T if b not in key)
-        for turn in (0, 1):                    # the ones that read zero: among themselves; then, if still zero, by their second term
-            z = [b for b in zero if turn == 0 or T[b]["backup"]]
-            for j in range(0, len(z), 5):
-                ids = z[j:j + 5]
-                if turn:
-                    term.update({b: T[b]["backup"] for b in ids})
-                s = fetch(a, "zeros", f"{slug(c)}_{turn}{j // 5}", ids, [term[i] for i in ids])
-                if s is None:
-                    raise Failed(f"a request failed ({c}); run this step again")
-                for k, b in enumerate(ids):
-                    v = sum(s.values[k].values())
-                    if v > 0:
-                        key[b] = (90 + turn, -v)
-            zero = [b for b in zero if b not in key]
+        zero, source = tc.sizing_order(b for b in T if b not in key), {b: T[b]["kind"] for b in T}
+        for j in range(0, len(zero), 5):       # topics that read zero, among themselves: small, or empty?
+            ids = zero[j:j + 5]
+            for b, v in zip(ids, ask(f"z{j // 5}", ids)[1]):
+                if v > 0:
+                    key[b] = (90, -v)
+        dead = [b for b in zero if b not in key and T[b]["words"] != term[b]]
+        top = min(key, key=lambda b: (key[b], b)) if key else None
+        for j in range(0, len(dead) if top else 0, 4):      # an empty topic: its words, beside the largest brand first, so that a big brand gets its size
+            ids = [top] + dead[j:j + 4]
+            v = ask(f"w{j // 4}", ids, dead)[1]
+            for b, x in zip(ids[1:], v[1:]):
+                if x > 0:
+                    key[b], source[b] = (key[top][0], key[top][1] * x / (v[0] or QUARTER)), "words"
+        rest = [b for b in dead if b not in key]
+        for j in range(0, len(rest), 5):       # then, if still zero, among themselves
+            for b, x in zip(rest[j:j + 5], ask(f"x{j // 5}", rest[j:j + 5], rest)[1]):
+                if x > 0:
+                    key[b], source[b] = (91, -x), "words"
         for b in T:
-            used[b] = {"category": c, "term": term[b] if b in key else "", "from": "" if b not in key else "term" if term[b] == T[b]["term"] else "backup"}
+            used[b] = {"category": c, "source": source[b] if b in key else "none", "terms": ["" if b not in key else T[b]["words"] if source[b] == "words" else term[b]] * 2 + [T[b]["words"] if b in key else ""]}
         live = [b for b in T if b in key]
         out[c] = tc.main_bundles(live, lambda b: (*key[b], b.casefold(), b)) if len(live) > 1 else []
     wr({"bundles": out, "terms": used}, p)
-    k = Counter(v["from"] or "none" for v in used.values())
-    print("terms:", dict(k), "| bundles a pull:", sum(map(len, out.values())), "| requests so far:", count(a))
+    print("terms:", dict(Counter(v["source"] for v in used.values())), "| bundles a pull:", sum(map(len, out.values())), "| requests so far:", count(a))
 
 
 def cmd_pull(a, U):
@@ -255,14 +275,14 @@ def cmd_pull(a, U):
     miss = 0
     for c, B in J["bundles"].items():
         for j, ids in enumerate(B):
-            miss += fetch(a, f"pull{a.n}", f"{slug(c)}_{j:02d}", ids, [J["terms"][i]["term"] for i in ids]) is None
+            miss += fetch(a, f"pull{a.n}", f"{slug(c)}_{j:02d}", ids, [J["terms"][i]["terms"][a.n - 1] for i in ids]) is None
     print(f"pull {a.n}: {sum(map(len, J['bundles'].values()))} bundles, {miss} missing", "(run this pull once more)" if miss else "", "| requests so far:", count(a))
     return 3 if miss else 0
 
 
 def joined(a):
-    """{brand: [place from 0 to 1 within its question, one a pull]}, the terms, and links that broke."""
-    J, place, broken = rd(Path(a.data) / "v79_bundles.json"), {}, 0
+    """{brand: {pull: place from 0 to 1 within its question}}, how the brands were asked for, and how many joins were guessed or broken."""
+    J, place, joins = rd(Path(a.data) / "v79_bundles.json"), {}, Counter()
     for n in range(1, K.PULLS + 1):
         for c, B in J["bundles"].items():
             ser = []
@@ -272,34 +292,44 @@ def joined(a):
             if any(s is None for s in ser):    # a question with a hole in this pull isn't used from this pull
                 continue
             lv, links = level(B, ser)
-            broken += links.count(False)
+            joins.update(links)
             for u, r in tc.rank_levels(lv).items():
                 place.setdefault(u, {})[n] = (r - 0.5) / len(lv)
-    return place, J["terms"], broken
+    return place, J["terms"], joins
 
 
-def agreement(P, g):
-    """Cronbach's alpha of the pulls, on places centered within question. P: brands x pulls."""
-    X = np.array([P[g == c] - P[g == c].mean(0) for c in dict.fromkeys(g)], dtype=object)
-    X = np.concatenate(list(X)).astype(float)
-    k = X.shape[1]
-    return float(k / (k - 1) * (1 - X.var(0, ddof=1).sum() / X.sum(1).var(ddof=1)))
+def repeat(p1, p2, g):
+    """Correlation of two sets of places, centered within question, over the brands that have both."""
+    m = np.isfinite(p1) & np.isfinite(p2)
+    a, b = (np.concatenate([v[m & (g == c)] - v[m & (g == c)].mean() for c in dict.fromkeys(g[m])]) for v in (p1, p2))
+    return float(a @ b / np.sqrt((a @ a) * (b @ b))) if m.sum() >= 20 else 0.0
 
 
-def decide(known, searched, g, alpha):
-    """The gate's rules. searched: nan without a term."""
+def combine(P, g):
+    """P: brands x 3 places. -> searched (nan where a brand leaves), those that leave, and the two correlations.
+    Topic: the mean of pulls 1 and 2, or the one that is there. Words: pull 3. The mean of topic and words, unless they are too far apart."""
+    has = np.isfinite(P[:, :2])
+    topic = np.where(has.any(1), np.where(has, P[:, :2], 0).sum(1) / np.maximum(has.sum(1), 1), np.nan)
+    both = np.isfinite(topic) & np.isfinite(P[:, 2])
+    apart = both & (np.abs(topic - P[:, 2]) > K.MAX_APART)
+    return np.where(both & ~apart, (topic + P[:, 2]) / 2, np.nan), apart, both, {"pull_1_with_pull_2": repeat(P[:, 0], P[:, 1], g), "topic_with_words": repeat(topic, P[:, 2], g)}
+
+
+def decide(known, searched, both, g, link):
+    """The gate's rules, in order. searched: nan where a brand leaves."""
     m = np.isfinite(searched)
-    few = [c for c, n in Counter(g[m]).items() if n < K.MIN_IN_CATEGORY]
-    m &= ~np.isin(g, few)
+    m &= ~np.isin(g, [c for c in dict.fromkeys(g) if (m & (g == c)).sum() < K.MIN_IN_CATEGORY])
     q = len(set(g[m]))
-    out = {"brands_with_a_term": int(np.isfinite(searched).sum()), "brands_used": int(m.sum()), "questions": q, "agreement_of_the_pulls": alpha}
-    if m.sum() < K.MIN_TERMS or q < K.MIN_QUESTIONS:
-        return {**out, "result": "STOP: TOO FEW TERMS"}
-    if alpha < K.MIN_AGREEMENT:
+    out = {"brands_with_both_numbers": int(both.sum()), "brands_used": int(m.sum()), "questions": q, **link}
+    if both.sum() < K.MIN_TERMS or m.sum() < K.MIN_CHECKED or q < K.MIN_QUESTIONS:
+        return {**out, "result": "STOP: TOO FEW BRANDS"}
+    if link["pull_1_with_pull_2"] < K.MIN_AGREEMENT:
         return {**out, "result": "STOP: SEARCH NUMBERS NOT STEADY"}
     r, lo, hi = S.stats(searched[m], known[m], g[m])[0]
-    k = float(np.sqrt(K.RELIABILITY_KNOWN * min(K.RELIABILITY_SEARCHED, alpha)))
-    out.update(correlation=[r, lo, hi], corrected=[r / k, lo / k, hi / k])
+    w = max(link["topic_with_words"], 0.0)
+    rel = min(K.RELIABILITY_SEARCHED, 2 * w / (1 + w))      # of the mean of two measures that agree at w
+    k = float(np.sqrt(K.RELIABILITY_KNOWN * max(rel, 0.01)))
+    out.update(reliability_of_searched=rel, correlation=[r, lo, hi], corrected=[r / k, lo / k, hi / k])
     return {**out, "result": "GO" if hi / k < K.MAX_LINK else "STOP: TOO CLOSE TO TELL APART"}
 
 
@@ -307,22 +337,26 @@ def cmd_gate(a, U):
     p = Path(a.data) / "v79_gate.json"
     if p.exists():
         raise Refused("the gate has been read; it is read once")
-    J = rd(Path(a.data) / "v79_bundles.json")
-    n = sum(map(len, J["bundles"].values()))
-    for i in range(1, K.PULLS + 1):
-        if len(list((Path(a.data) / "searches" / f"pull{i}").glob("*.json"))) < n:
-            raise Refused(f"pull {i} isn't whole")
-    place, terms, broken = joined(a)
+    f = Path(a.data) / "v79_bundles.json"
+    n = sum(map(len, rd(f)["bundles"].values())) if f.exists() else 1
+    short = [i for i in range(1, K.PULLS + 1) if len(list((Path(a.data) / "searches" / f"pull{i}").glob("*.json"))) < n]
+    if short:
+        if count(a) < K.SEARCH_CAP and now(a) <= K.GATE_LAST_DAY:
+            raise Refused(f"pull {short[0]} isn't whole. If it can't be finished, the gate can be read once the cap is used or after {K.GATE_LAST_DAY.date()}")
+        out = {"result": "STOP: SEARCH NUMBERS INCOMPLETE", "pulls_not_whole": short, "requests": count(a), "brands_used": 0, "questions": 0, "read_utc": now(a).isoformat()}
+        wr(out, p)
+        print(json.dumps(out, indent=1))
+        return 4
+    place, terms, joins = joined(a)
     B = S.brands()
-    P = [place.get(b, {}) for b in B["brand"]]
-    ok = np.array([len(x) >= 2 for x in P])
-    searched = np.array([np.mean(list(x.values())) if o else np.nan for x, o in zip(P, ok)])
-    full = np.array([len(x) == K.PULLS for x in P])
     g = B["category"]
-    alpha = agreement(np.array([[P[i][n] for n in range(1, K.PULLS + 1)] for i in np.where(full)[0]]), g[full]) if full.sum() >= 20 else 0.0
-    out = {**decide(B["known"], searched, g, alpha), "requests": count(a), "links_that_broke": broken, "terms_replaced_by_the_second": sorted(b for b, t in terms.items() if t["from"] == "backup"),
-           "brands_without_a_term": sorted(b for b, t in terms.items() if not t["term"]), "read_utc": now(a).isoformat()}
-    S.write_csv(Path(a.data) / "v79_searched.csv", [{"category": c, "brand": b, "term": terms[b]["term"], "searched": "" if np.isnan(s) else round(float(s), 6), **{f"pull{n}": x.get(n, "") for n in range(1, K.PULLS + 1)}} for c, b, s, x in zip(g, B["brand"], searched, P)])
+    P = np.array([[place.get(b, {}).get(i, np.nan) for i in range(1, K.PULLS + 1)] for b in B["brand"]])
+    searched, apart, both, link = combine(P, g)
+    src = {b: t["source"] for b, t in terms.items()}
+    out = {**decide(B["known"], searched, both, g, link), "requests": count(a), "joins": dict(joins), "topic_and_words_too_far_apart": sorted(B["brand"][apart]),
+           "asked_by_words_only": sorted(b for b, s in src.items() if s in ("words", "text")), "no_searches_found": sorted(b for b, s in src.items() if s == "none"), "read_utc": now(a).isoformat()}
+    S.write_csv(Path(a.data) / "v79_searched.csv", [{"category": c, "brand": b, "source": src.get(b, "none"), "searched": "" if np.isnan(s) else round(float(s), 6), "too_far_apart": int(x), **{f"pull{i + 1}": "" if np.isnan(q[i]) else round(float(q[i]), 6) for i in range(K.PULLS)}}
+                                                    for c, b, s, x, q in zip(g, B["brand"], searched, apart, P)])
     wr(out, p)
     print(json.dumps(out, indent=1))
     return 0 if out["result"] == "GO" else 4
@@ -355,9 +389,9 @@ def guard(a):
         raise Refused(f"not before {K.NOT_BEFORE.isoformat()}: v0.67's third pull comes first")
     p = Path(a.data) / "v79_pull3_done.json"
     if a.pull3_done:
-        wr({"said_by": a.pull3_done, "utc": now(a).isoformat()}, p)
+        wr({"said_by": "the " + a.pull3_done, "utc": now(a).isoformat()}, p)
     if not p.exists():
-        raise Refused('v0.67 pull 3 comes first. When it is whole, add --pull3-done "who, when"')
+        raise Refused('v0.67 pull 3 comes first. When it is whole, add --pull3-done author or operator')
     if a.cmd in ("size", "pull"):
         if not os.environ.get("SERPAPI_KEY"):
             raise Refused("SERPAPI_KEY is not set")
@@ -370,7 +404,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", nargs="?", default="plan", choices=["plan", "account", "size", "pull", "gate"])
     ap.add_argument("--n", type=int, choices=range(1, K.PULLS + 1), default=1)
-    ap.add_argument("--pull3-done", dest="pull3_done", metavar="WHO, WHEN")
+    ap.add_argument("--pull3-done", dest="pull3_done", choices=["author", "operator"], help="who saw that it is whole")
     ap.add_argument("--data", default=str(K.DATA))
     ap.add_argument("--sleep", type=float, default=20.0, help="seconds between requests")
     ap.add_argument("--mock")

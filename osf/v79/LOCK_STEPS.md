@@ -1,16 +1,16 @@
 # LOCK_STEPS: v0.79, from the lock to the score
 
-**Not to be run yet.** Open before block 1: the separate review (`DEVIATIONS.md`, Entry 1), and the author's yes to the study, to §8 of the registration and to the $24. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`), `SERPAPI_KEY` and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths, which isn't deposited. Set it once in each terminal:
+**Not to be run yet.** The separate review is done (`DEVIATIONS.md`, Entry 1). Open before block 1: a short second look at what changed, and the author's yes to the study, to §8 of the registration and to the $24. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`), `SERPAPI_KEY` and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths, which isn't deposited. Set it once in each terminal:
 
 ```bash
 export LOCK_ENV=/full/path/to/lock_env_79.sh
 ```
 
-Without it a block stops at once. Each block runs in its own shell and stops at the first step that fails, inside a pipe too.
+Without it a block stops at once. Keep that file and the folder of logs somewhere that isn't cleaned between days: block 6 takes three. Each block runs in its own shell and stops at the first step that fails, inside a pipe too.
 
 **Hard stop: $24.** The calls pause at $20 of recorded spend. Before each request the script sets aside that request's worst case, and it sends nothing that could take the total past $24. Both limits are locked in `config_v0_79.py`. Expected: $9.02; $5.04 at what v0.73 really used.
 
-**Search numbers cost no money, but they use an allowance that v0.67 needs too.** v0.67's third pull runs on Thursday, December 24, from 14:12 Central. Block 6 sends nothing before 15:00 Central that day, and nothing at all until somebody has written down that the pull is whole. Never run block 6 "just to test". The tests use made-up numbers.
+**Search numbers cost no money, but they use an allowance that v0.67 needs too.** v0.67's third pull runs on Thursday, December 24, from 14:12 Central. Block 6 sends nothing before 15:00 Central that day, and nothing at all until the operator has recorded that the pull is whole. Never run block 6 "just to test". The tests use made-up numbers.
 
 **Order among studies:** after v0.75 and v0.67 have ended, and never while another paid run is on. Calls from January 4, 2027, 14:00 UTC, and none after February 27, 2027, 05:59:59 UTC.
 
@@ -111,7 +111,7 @@ Only after block 4 ended with `exit 0`. **Expect:** `anchor verified`, then `exi
 
 ## 6. Search numbers and the gate (free; three days)
 
-**First: is v0.67's third pull whole?** Its own run sheet says how to see it (check 4: 0 missing, 23 files, 23 good). Ask the person who ran it. Don't open v0.67's data from here. Write the name and the time into the line below.
+**First: is v0.67's third pull whole?** Its own run sheet says how to see it (check 4: 0 missing, 23 files, 23 good). Ask the person who ran it. Don't open v0.67's data from here. The line below records "the operator" and the time, and never a name, because the file becomes public. If the author looked himself, write `author`.
 
 ```bash
 (
@@ -125,21 +125,21 @@ $PY -B $S/searches_v0_79.py account
 
 **Expect:** 47 batches a pull, 188 expected, cap 260; an allowance of at least 288. **STOP** if it is lower, and wait for the renewal. If the hourly limit shown is under 60, add `--sleep 75` to every command below.
 
-**Day 1,** about 20 minutes each. Put the real name and time in place of the words in capitals:
+**Day 1,** about 20 minutes each:
 
 ```bash
 (
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
-$PY -B $S/searches_v0_79.py size --pull3-done "NAME, TIME" 2>&1 | tee -a $LOGS/search79.log
+$PY -B $S/searches_v0_79.py size --pull3-done operator 2>&1 | tee -a $LOGS/search79.log
 $PY -B $S/searches_v0_79.py pull --n 1 2>&1 | tee -a $LOGS/search79.log
 )
 ```
 
-**Expect:** the count of terms (topic, second term, none), then `pull 1: ... 0 missing`. If a request failed, run the block again: it asks only for what is missing. Once the first line is done, take `size` out.
+**Expect:** the count of terms (topic, text, words, none), then `pull 1: ... 0 missing`. If a request failed, run the block again: it asks only for what is missing. Once the first line is done, take `size` out.
 
-**Days 2 and 3,** at least 20 hours apart: the same with `pull --n 2` and `pull --n 3`:
+**Days 2 and 3,** at least 20 hours apart: `pull --n 2`, then `pull --n 3`, which asks in plain words:
 
 ```bash
 (
@@ -150,7 +150,7 @@ $PY -B $S/searches_v0_79.py pull --n 2 2>&1 | tee -a $LOGS/search79.log
 )
 ```
 
-**Then the gate, once:**
+**Then the gate, once.** If a pull can't be finished, the gate can still be read when the 260 requests are used or after February 5, 2027; it then says STOP: SEARCH NUMBERS INCOMPLETE.
 
 ```bash
 (
@@ -166,7 +166,24 @@ git push origin refs/heads/v0.79
 )
 ```
 
-**GO:** go on. **Any STOP:** the study ends here and nothing is spent. Its text is in §7. Print it with `$PY -B -c "import json,sys;sys.path.insert(0,'$S');import texts_v0_79 as T;print(T.gate_text(json.load(open('osf/v79/data/v79_gate.json'))))"`, commit, deposit `data` as in block 10, and tell the author. Don't change a term, a rule or a week to get past it.
+**GO:** go on to block 7. **Any STOP:** the study ends here and nothing is spent. Don't change a term, a rule or a week to get past it. Run this block, and send its text to the author:
+
+```bash
+(
+set -eo pipefail
+. "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
+cd $WT
+$PY -B $S/texts_v0_79.py --gate | tee osf/v79/data/outcome_v0_79.md
+if head -1 osf/v79/data/outcome_v0_79.md | grep -q '^GO'; then rm osf/v79/data/outcome_v0_79.md; echo "The gate said GO: nothing to close"; exit 1; fi
+git add osf/v79/data
+git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v0.79: stopped at the gate"
+git push origin refs/heads/v0.79
+$PY $OSFD $WT/osf/v79/data v79/data --sums $LOGS/v79s.SHA256SUMS --receipt $LOGS/v79s.osf_receipt.json
+echo "exit 0"
+)
+```
+
+**Expect:** the result, its registered text, and `exit 0`.
 
 ## 7. Are the models still served? (free; on the day of block 8)
 
@@ -245,7 +262,7 @@ $PY $OSFD $WT/osf/v79/data v79/data --dry-run
 )
 ```
 
-**Expect:** six lines, one a test. The text for readers, in the registered words, is `data/outcome_v0_79.md`; the table is `data/table_v0_79.md`. The dry run shows new files only. Then:
+**Expect:** seven lines, one a test. The text for readers, in the registered words, is `data/outcome_v0_79.md`; the table is `data/table_v0_79.md`. The dry run shows new files only. Then:
 
 ```bash
 (

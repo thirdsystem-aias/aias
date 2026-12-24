@@ -21,11 +21,11 @@ Every change after the lock gets an entry with its date, whether it was made bef
 | # | Objection | What was done |
 |---|---|---|
 | 1 | "AI names famous brands" is known | It is `H_Known`, a check. The main question is what a survey adds to searches |
-| 2 | A primary test that can hardly be refuted | True, and printed in §0 and §6. A floor of 0.30 would refute it in about 62% (tie 0.6) or 36% (tie 0.8) of worlds where searches are all that matters, against 20% or 4% with 0.20 (200 worlds). It would also say less. The floor stays at 0.20; the reviewer is asked about it |
+| 2 | A primary test that can hardly be refuted | True, and printed in §0 and §6. Changed after the review: a floor of 0.30 and a second main test (Entry 1) |
 | 3 | `H_Adds` passes for an AI that follows sales or chatter | §7 allows no sentence about fame as a cause |
 | 4 | The gate could be tuned after seeing the search numbers | The lock comes before the first request. The gate is read once |
-| 5 | Terms could be picked to help | One term a brand, fixed now; a second only if the first reads zero |
-| 6 | A topic that is alive but wrong passes unseen | It would, and it is limit 4. Looking the topics up beforehand would cost 177 requests |
+| 5 | Terms could be picked to help | Topic and words fixed now for every brand |
+| 6 | A topic that is alive but wrong passes unseen | It would. After the review the third pull checks every topic against plain words (Entry 1) |
 | 7 | The price steps are the drafter's opinion | Each has a source or says that it has none, and the test is given with the confirmed ones alone |
 | 8 | The drafter has seen these models answer half of the questions | Said in §1. Every result is also given for the nine kinds that those two studies didn't ask about |
 | 9 | A brand's regional reach isn't held constant | An AI that passes over regional names passes no test falsely (§6) |
@@ -36,8 +36,34 @@ Survey ratings, page views, price steps and years. The published answers of v0.7
 
 ### Part D. The reader
 
-It is `score_v0_73.py` at tag `v0.73-prereg-r1` up to its statistics, with this study's names. Three changes: a dot in the middle of a line between two letters reads as a point ("M·A·C"); "The principal choice" in running text names nobody; "5/3" is Fifth Third. After them the reader gives v0.73's published code on all 420 answers of the kinds that both studies ask about, for the brands that both list. On v0.71's 1,296 bank answers every accepted name found by a plain search of the text was also coded, except "Citizens" inside "First Citizens", which is another bank. Of 61 awkward answers that the drafter wrote, the reader missed 2 before the changes and none after; one more was added with the third change.
+It is `score_v0_73.py` at tag `v0.73-prereg-r1` up to its statistics, with this study's names. Three changes: a dot in the middle of a line between two letters reads as a point ("M·A·C"); "The principal choice" in running text names nobody; "5/3" is Fifth Third. After them the reader gives v0.73's published code on all 420 answers of the kinds that both studies ask about, for the brands that both list. On v0.71's 1,296 bank answers every accepted name found by a plain search of the text was also coded, except "Citizens" inside "First Citizens", which is another bank. Of 61 awkward answers that the drafter wrote, the reader was wrong on 2 before the changes and on none after; one more was added with the third change. The reviewer's 43 answers are in Entry 1.
 
 ### Part E. Price steps and years
 
 Of 60 steps that rested on knowledge or trade terms, a page confirms 44, partly 5, none 9, and 2 meet a page that says otherwise. All 15 years hold. `prereg/inputs/sources_v0_79.csv` has the page and the words for each. Pages were read through a tool that summarizes them, some in stored copies.
+
+## Entry 1 (ex ante, 2026-12-24): separate review before the lock
+
+**Who and how.** A separate session of Claude (Opus 5.6) that had written none of the kit read revision r1, the code and the run sheet. It rebuilt the statistics and the made-up worlds with its own code, ran 43 answers of its own through the reader, and read the Wikidata page of 170 topics. It is the same model as the writer, so it may share its blind spots. No person took part. No AI had been asked anything and no search number requested. Verdict: go after fixes. The session that wrote the kit made them.
+
+**The main test changed after a review and before any search number or answer.** The reason is power, and no result was known.
+
+| # | Found | Change |
+|---|---|---|
+| M1 | A few topics that are alive but wrong make `H_Adds` pass falsely for an AI that follows searches only: in 7% of worlds with 5% of topics wrong, 25% with 10%, 70% with 20% (tie 0.6). That two pulls agree doesn't show it | Pull 3 uses plain words. A brand further apart than a third of its question leaves the tests that use searches. The mean of both is used, and their correlation replaces the assumed reliability of 0.90 in the gate. 150 brands before the check, 130 after it |
+| M2 | "Can't tell" in 81% to 93% when searches are all that matters. More answers don't help | Second main test `H_Closer`. Floor of 0.30 for `H_Adds`, read in the plain version, and for `H_Cheap`, which is now secondary |
+| M3 | A large brand with an empty topic could be ranked last, in 36 of 128 worlds, with all pulls agreeing | Its words are asked beside the largest brand first. A shared brand that reads zero on one side no longer sends what follows below. Tested with the largest brand of each question |
+| M4 | "Search counts are enough" could print for an AI that follows neither | Said only when `H_Closer` says searches |
+| M5 | A young panel can make old brands pass `H_Old` | In the text and in §6 |
+| M6 | No ending if the cap is used up; the commands after a STOP didn't work | STOP: SEARCH NUMBERS INCOMPLETE, with a last day; a full block in the run sheet |
+| S1, S2 | Rivals of `H_Cheap`: the kind of place, prestigious names, more searches for dear brands. Many ties in price steps | Two side runs, the text, three rows in §6, §9 |
+| S3 | Mars is a bar, a company and a name | Out of the tests on searches and age |
+| S4 | Some topics are owners | Named in §4 |
+| S5 | 8 names missed in 5 of 43 answers | The clear ones added; the answers are in the tests. "Mars Wrigley" stays a company |
+| S6 | The sign-off for v0.67's pull stored a person's name | It takes "author" or "operator" and nothing else |
+| S7 | A link above 1 was printed as 1.00 | "1.00 or more" |
+| S8 | No row for Courtyard; owners with a mark not named | Row and sentence added |
+
+**Not taken over:** nothing. **Different in detail:** seven brands whose topic is a company or a long name were asked for in words only in r1. Five of them now have a topic too, so that the check works for them. The words for ambiguous names are the drafter's choice, and nobody separate has read them.
+
+**Papers in §1.** Both PDFs were opened on December 24, 2026. The figures quoted are in them: 1,176 brands, four sectors, 0.87 and 0.89 (Monaco et al., Table C.2); six models, five categories, search interest the strongest, "little systematic relationship", two of five (Malthouse et al.). "A survey-based measure" was taken out, because the paper says BrandZ salience and doesn't say how it is made.

@@ -32,6 +32,7 @@ socket.create_connection = _blocked
 import numpy as np                    # noqa: E402
 
 import answers_v0_79 as AN             # noqa: E402
+import review_answers_v0_79 as RA      # noqa: E402
 import _fork_v0_79 as FK              # noqa: E402
 import acquire_v0_79 as AQ            # noqa: E402
 import budget_v0_79 as BG             # noqa: E402
@@ -63,6 +64,7 @@ class Registry(unittest.TestCase):
 
     def test_numbers_the_registration_prints(self):
         self.assertEqual((len(B["brand"]), len(PROBES), K.N_CALLS, int(np.isfinite(B["price_step"]).sum()), int((B["asked_before"] != "").sum())), (177, 68, 612, 82, 51))
+        self.assertEqual(list(B["brand"][~np.isfinite(B["since"])]), ["Mars"])
         p = [c for c in K.CATEGORIES if np.isfinite(B["price_step"][B["category"] == c]).any()]
         self.assertEqual(len(p), 8)
         for c in p:
@@ -73,17 +75,15 @@ class Registry(unittest.TestCase):
         for p in PROBES:
             self.assertFalse([b for b in ONE[p["substrate"]] if re.search(rf"\b{re.escape(b)}\b", p["prompt"])], p["prompt"])
 
-    def test_one_term_a_brand_and_no_term_twice(self):
+    def test_one_term_and_one_set_of_words_a_brand(self):
         T = G.units()
-        self.assertEqual({(t["category"], t["brand"]) for t in T}, set(zip(B["category"], B["brand"])))
-        for q in (0, 1):
-            terms = [t["term"] for t in T] if q == 0 else [t["backup"] for t in T if t["backup"]]
-            self.assertEqual(len(terms), len(set(terms)))
+        self.assertEqual({(t["category"], t["brand"]) for t in T}, set(zip(B["category"], B["brand"])) - {("snacks and sweets", "Mars")})
+        for q in ("term", "words"):
+            self.assertEqual(len({t[q] for t in T}), 176)
+        self.assertEqual([t["brand"] for t in T if t["term"] == t["words"]], ["Busch", "Lactaid"])
         for t in T:
-            self.assertRegex(t["term"], r"^/[mg]/[0-9a-z_]+$" if t["kind"] == "topic" else r"^[a-z &'0-9.-]+$", t["brand"])
-            self.assertNotIn(",", t["term"] + t["backup"])
-            if t["ambiguous"] == "1":
-                self.assertEqual(t["backup"], "", t["brand"])
+            self.assertRegex(t["term"], r"^/[mg]/[0-9a-z_]+$" if t["kind"] == "topic" else r"^[a-z ]+$", t["brand"])
+            self.assertRegex(t["words"], r"^[a-z0-9&' .-]+$", t["brand"])
 
     def test_every_price_step_and_year_has_a_source_or_says_that_it_has_none(self):
         s = R.read("sources_v0_79.csv")
@@ -131,6 +131,12 @@ class Reading(unittest.TestCase):
             r, _ = RD.code_rows([rec({"probe_id": "p"}, K.MODELS[0], 1, t)], [{"probe_id": "p", "substrate": c, "frame_id": "f"}])
             self.assertEqual([x for x in r[0]["codes"].split("|") if x not in ("OTHER", "NONE")], [x for x in want.split("|") if x], (c, t))
 
+    def test_the_reviewers_answers(self):
+        self.assertEqual(len(RA.A), 43)
+        for c, t, want in RA.A:
+            r, _ = RD.code_rows([rec({"probe_id": "p"}, K.MODELS[0], 1, t)], [{"probe_id": "p", "substrate": c, "frame_id": "f"}])
+            self.assertEqual({x for x in r[0]["codes"].split("|") if x not in ("OTHER", "NONE")}, set(want.split("|")), (c, t))
+
     def test_refusals_are_no_brand(self):
         for t in ("I can't recommend one without knowing what you like.", "What is your budget?", "None", "N/A", "Sorry, I'm unable to help with that."):
             for c in K.CATEGORIES:
@@ -174,7 +180,9 @@ class Verdicts(unittest.TestCase):
     def test_from_text_to_verdict(self):
         k, c = ranks(B["known"]), ranks(B["price_step"])
         r = self.score(3 * k)["verdicts"]
-        self.assertEqual((r["H_Adds"], r["H_Known"]), ("CONFIRMED", "CONFIRMED"))
+        self.assertEqual((r["H_Adds"], r["H_Closer"], r["H_Known"]), ("CONFIRMED", "KNOWN", "CONFIRMED"))
+        r = self.score(3 * ranks(SEARCHED))["verdicts"]
+        self.assertEqual((r["H_Adds"], r["H_Closer"]), ("FALSIFIED", "SEARCHES"))
         self.assertNotEqual(r["H_Cheap"], "CONFIRMED")
         self.assertEqual(self.score(2 * k + 3 * c)["verdicts"]["H_Cheap"], "CONFIRMED")
         r = self.score(2 * k - 3 * c)["tests"]["H_Cheap"]
@@ -210,9 +218,39 @@ class Verdicts(unittest.TestCase):
             self.assertAlmostEqual(lo, np.tanh(np.arctanh(r) - w), 8)
             self.assertAlmostEqual(hi, np.tanh(np.arctanh(r) + w), 8)
 
+    def test_which_is_closer_against_a_slow_one(self):
+        rng = np.random.default_rng(6)
+        g = np.repeat(["a", "b", "c"], [9, 12, 15])
+        h, s = rng.normal(size=(2, 36))
+        y = h + .3 * s + rng.normal(size=36)
+        V = [S.group_ranks(v, g) for v in (y, h, s)]
+
+        def d(keep, R):
+            a, b, c = (np.concatenate([v[keep & (g == k)] - v[keep & (g == k)].mean() for k in "abc"]) for v in V)
+            return np.corrcoef(a, b)[0, 1] / np.sqrt(.92) - np.corrcoef(a, c)[0, 1] / np.sqrt(R)
+        from scipy.stats import t as tdist
+        for R, (r, lo, hi) in zip(K.RELS, S.closer(y, h, s, g)):
+            j = np.array([d(np.arange(36) != i, R) for i in range(36)])
+            w = tdist.ppf(.975, 32) * np.sqrt(35 / 36 * ((j - j.mean()) ** 2).sum())
+            np.testing.assert_allclose((r, lo, hi), (d(np.ones(36, bool), R), r - w, r + w), atol=1e-9)
+        self.assertEqual([S.closer_label([(0, a, b)] * 2) for a, b in ((.1, .2), (-.2, -.1), (-.1, .1))], ["KNOWN", "SEARCHES", "UNDETERMINED"])
+
+    def test_two_things_held(self):
+        rng = np.random.default_rng(8)
+        y = rng.normal(size=177)
+        b = {**B, "searched": SEARCHED}
+        r = S.two_held(y, b, "liked", ["known", "searched"], np.ones(177, bool))["intervals"][0]
+        v = [S.group_ranks(x, B["category"]) for x in (y, B["liked"], B["known"], SEARCHED)]
+        X = np.array(v[2:]).T
+        e = [a - X @ np.linalg.lstsq(X, a, rcond=None)[0] for a in v[:2]]
+        self.assertAlmostEqual(r[0], np.corrcoef(*e)[0, 1], 4)
+        self.assertTrue(r[1] < r[0] < r[2])
+
     def test_labels(self):
         self.assertEqual([S.label([(0, a, b)], 0, .2) for a, b in ((.01, .5), (-.1, .19), (-.1, .3), (.01, .1), (0, .3))], ["CONFIRMED", "FALSIFIED", "UNDETERMINED", "CONFIRMED", "UNDETERMINED"])
         self.assertEqual(S.label([(0, .1, .5), (0, -.1, .5)], 0, .2), "UNDETERMINED")
+        self.assertEqual([S.label([(0, -.1, .25), (0, -.4, .4)], 0, .3, p) for p in (True, False)], ["FALSIFIED", "UNDETERMINED"])
+        self.assertEqual((K.FLOOR["H_Adds"], K.FLOOR["H_Cheap"]), (.30, .30))
 
     def test_no_random_number_in_the_scorer(self):
         for n in ("score_v0_79.py", "reader_v0_79.py", "texts_v0_79.py"):
@@ -227,6 +265,8 @@ class Verdicts(unittest.TestCase):
         t = S.markdown(rows, b)
         self.assertEqual(t.count("\n## "), 17)
         self.assertEqual(len(S.table(rows, b)), 177)
+        self.assertEqual(d["H_Cheap, without fast food and dollar stores"]["brands"], 82 - 13 - 3)
+        self.assertEqual(d["H_Cheap, with searches held equal too"]["brands"], 82)
         for w in ("winner", "best brand", "CONFIRMED"):
             self.assertNotIn(w, t)
 
@@ -238,33 +278,43 @@ class Verdicts(unittest.TestCase):
 
     def test_every_outcome_has_its_text(self):
         for t in S.SPEC:
-            for lab in ("CONFIRMED", "FALSIFIED", "UNDETERMINED"):
+            for lab in (("KNOWN", "SEARCHES", "UNDETERMINED") if t == "H_Closer" else ("CONFIRMED", "FALSIFIED", "UNDETERMINED")):
                 for note in ("", "the link runs the other way", "it rests on one question: hotels"):
-                    v = {"intervals": [[.1, -.1, .3], [.1, -.2, .3]], "brands": 80, "note": note}
-                    s = TX.one(t, lab, v)
+                    s = TX.one(t, lab, {"intervals": [[.1, -.1, .3], [.1, -.2, .3]], "brands": 80, "note": note if t != "H_Closer" else ""})
                     self.assertNotIn("{", s)
                     self.assertIn("\u22120.20", s)
         s = TX.one("H_Liked", "UNDETERMINED", {"intervals": [[.1, -.1, .3], [-.6, -.98, .7]], "brands": 177, "note": ""})
         self.assertIn("can't be allowed for", s)
         for x in TX.GATE:
-            self.assertNotIn("{", TX.gate_text({"result": x, "corrected": [.7, .6, .8], "brands_used": 170, "questions": 17, "agreement_of_the_pulls": .9}))
+            self.assertNotIn("{", TX.gate_text({"result": x, "corrected": [.7, .6, 1.8], "brands_used": 170, "questions": 17, "pull_1_with_pull_2": .9}))
+        self.assertIn("1.00 or more", TX.gate_text({"result": "STOP: TOO CLOSE TO TELL APART", "corrected": [.97, .9, 1.02], "brands_used": 170, "questions": 17}))
+
+    def test_better_guide_is_said_only_when_searches_are_closer(self):
+        for a in ("CONFIRMED", "FALSIFIED", "UNDETERMINED"):
+            for c in ("KNOWN", "SEARCHES", "UNDETERMINED"):
+                v = {"intervals": [[.1, -.1, .3], [.1, -.2, .3]], "brands": 80, "note": "", "questions": 17}
+                r = {"verdicts": {t: "UNDETERMINED" for t in S.SPEC} | {"H_Adds": a, "H_Closer": c}, "tests": {t: v for t in S.SPEC}, "answered": {m: 1.0 for m in K.MODELS}, "questions_left_out": []}
+                self.assertEqual("search counts were the better guide" in TX.outcome(r), c == "SEARCHES", (a, c))
+        rows, _ = RD.code_rows(answers(np.random.default_rng(4).normal(size=177)), PROBES)      # an AI with its own taste only
+        r = S.analyse(rows, {**B, "searched": SEARCHED}, full=False)
+        self.assertEqual((r["verdicts"]["H_Adds"], r["verdicts"]["H_Closer"]), ("FALSIFIED", "UNDETERMINED"))
+        self.assertNotIn("better guide", TX.outcome({**r, "verdicts": r["verdicts"]}))
 
 
 class Net:
-    """A made-up search service in a folder."""
-    def __init__(self, d, tie=.6, dead=(), noise=.1):
+    """A made-up search service in a folder. dead: the topic reads zero. wrong: it counts something small. mute: the words read zero too."""
+    def __init__(self, d, tie=.6, dead=(), wrong=(), mute=(), noise=.1, spread=1.2, apart=.2, seed=3):
         self.d = Path(d)
         (self.d / "net").mkdir()
-        rng = np.random.default_rng(3)
+        rng = np.random.default_rng(seed)
         x = tie * ranks(B["known"]) * 3.4 + np.sqrt(1 - tie ** 2) * rng.normal(size=177)
-        self.vol = dict(zip(B["brand"], np.exp(1.2 * x)))
-        self.T = {t["brand"]: t for t in G.units()}
+        self.vol = dict(zip(B["brand"], np.exp(spread * x)))
         v = {}
-        for b, a in self.vol.items():
-            v[self.T[b]["term"]] = 0.0 if b in dead else float(a)
-            if self.T[b]["backup"]:
-                v[self.T[b]["backup"]] = float(a)
-        self.write("sim", {"volume": v, "noise": noise, "seed": 1})
+        for u in G.units():
+            a = float(self.vol[u["brand"]])
+            v[u["words"]] = 0.0 if u["brand"] in mute else a * float(np.exp(apart * rng.normal()))
+            v[u["term"]] = 0.0 if u["brand"] in dead else a * (.004 if u["brand"] in wrong else 1)
+        self.write("sim", {"volume": v, "noise": noise, "seed": seed})
 
     def write(self, n, o):
         (self.d / f"net/{n}.json").write_text(json.dumps(o))
@@ -287,19 +337,51 @@ class Gate(unittest.TestCase):
         p = G.plan()
         self.assertEqual((p["bundles_a_pull"], p["expected"], p["cap"]), (47, 188, 260))
 
+    def order(self, n, c):
+        s = {r["brand"]: r["searched"] for r in csv.DictReader((n.d / "data/v79_searched.csv").read_text(encoding="utf-8").splitlines())}
+        have = [b for b in ONE[c] if s[b]]
+        place = lambda v: {b: sum(v[x] < v[b] for x in have) for b in have}      # noqa: E731
+        return place({b: float(s[b]) for b in have}), place(n.vol)
+
     def test_joins_give_the_true_order(self):
         with tempfile.TemporaryDirectory() as d:
             n = Net(d)
             self.assertEqual(n.all(), [0, 0, 0, 0, 0])
             g = n.gate()
-            self.assertEqual((g["result"], g["brands_with_a_term"], g["questions"]), ("GO", 177, 17))
+            self.assertEqual((g["result"], g["brands_with_both_numbers"], g["questions"], g["no_searches_found"]), ("GO", 176, 17, []))
             self.assertLessEqual(g["requests"], K.SEARCH_CAP)
-            from scipy.stats import spearmanr
-            s = {r["brand"]: float(r["searched"]) for r in csv.DictReader((n.d / "data/v79_searched.csv").read_text(encoding="utf-8").splitlines())}
             for c in K.CATEGORIES:
-                self.assertGreater(spearmanr([s[b] for b in ONE[c]], [n.vol[b] for b in ONE[c]])[0], .85, c)
+                a, b = self.order(n, c)
+                self.assertGreater(np.corrcoef([a[x] for x in a], [b[x] for x in a])[0, 1], .85, c)
             self.assertIn("read once", n.run("gate", day=9)[1])
             self.assertEqual(TX.gate_text(g)[:5], "Being")
+            J = json.loads((n.d / "data/searches/pull3/airlines_00.json").read_text())
+            self.assertTrue(all(not x.startswith("/") for x in J["terms"]))
+
+    def test_the_largest_brand_with_an_empty_topic_keeps_its_place(self):
+        """The reviewer's fault: it used to end below all the others."""
+        for spread in (1.2, 2.5):
+            with tempfile.TemporaryDirectory() as d:
+                v = Net(tempfile.mkdtemp(dir=d), spread=spread).vol
+                top = {c: max((b for b in ONE[c] if b != "Mars"), key=v.get) for c in K.CATEGORIES}
+                (Path(d) / "x").mkdir()
+                n = Net(Path(d) / "x", spread=spread, dead=set(top.values()))
+                self.assertIn(n.all()[-1], (0, 4))
+                self.assertEqual(set(n.gate()["asked_by_words_only"]), set(top.values()) | {"Busch", "Lactaid"})
+                for c, b in top.items():
+                    a, _ = self.order(n, c)
+                    if b in a:
+                        self.assertGreaterEqual(a[b], len(a) - 3, (c, b, spread))
+                self.assertLessEqual(n.gate()["requests"], K.SEARCH_CAP)
+
+    def test_a_shared_brand_that_reads_zero_on_one_side(self):
+        w = [G.RANGE[0] + timedelta(days=7 * i) for i in range(52)]
+        mk = lambda *v: G.tc.Series(w, [False] * 52, [{d: float(x) for d in w} for x in v], [""] * len(v))      # noqa: E731
+        lv, j = G.level([["a", "b"], ["b", "c"]], [mk(100, 1), mk(0, 100)])
+        self.assertEqual((sorted(lv, key=lambda u: (-lv[u][0], lv[u][1])), j), (["b", "a", "c"], ["guessed"]))
+        lv, j = G.level([["a", "b"], ["b", "c"]], [mk(100, 0), mk(100, 40)])
+        self.assertEqual((sorted(lv, key=lambda u: (-lv[u][0], lv[u][1])), j), (["b", "c", "a"], ["guessed"]))
+        self.assertEqual(G.level([["a", "b"], ["b", "c"]], [mk(100, 0), mk(0, 40)])[1], ["broken"])
 
     def test_too_close_stops(self):
         with tempfile.TemporaryDirectory() as d:
@@ -307,29 +389,61 @@ class Gate(unittest.TestCase):
             self.assertEqual(n.all()[-1], 4)
             self.assertEqual(n.gate()["result"], "STOP: TOO CLOSE TO TELL APART")
 
-    def test_a_dead_topic_takes_its_second_term_or_leaves(self):
+    def test_empty_and_wrong_topics(self):
         with tempfile.TemporaryDirectory() as d:
-            n = Net(d, dead=("Marriott", "Costco", "Target"))
+            big = ("Walmart", "Coca-Cola", "Hershey's", "Nike")
+            n = Net(d, dead=("Marriott", "Costco", "Target"), mute=("Target",), wrong=big)
             self.assertEqual(n.all()[-1], 0)
             g = n.gate()
-            self.assertEqual(g["terms_replaced_by_the_second"], ["Costco"])
-            self.assertEqual(g["brands_without_a_term"], ["Marriott", "Target"])
+            self.assertEqual(g["asked_by_words_only"], ["Busch", "Costco", "Lactaid", "Marriott"])
+            self.assertEqual(g["no_searches_found"], ["Target"])
+            self.assertTrue(set(big) <= set(g["topic_and_words_too_far_apart"]), g["topic_and_words_too_far_apart"])
+            s = {r["brand"]: r for r in csv.DictReader((n.d / "data/v79_searched.csv").read_text(encoding="utf-8").splitlines())}
+            self.assertEqual([s[b]["searched"] for b in ("Walmart", "Target", "Mars")], ["", "", ""])
+
+    def test_topic_and_words_together(self):
+        g = np.array(["a"] * 6)
+        P = np.array([[.1, .1, .1], [.2, .2, .6], [.5, np.nan, .7], [np.nan, np.nan, .5], [.8, .8, np.nan], [.9, .7, .8]])
+        s, apart, both, _ = G.combine(P, g)
+        np.testing.assert_allclose(s, [.1, np.nan, .6, np.nan, np.nan, .8])
+        self.assertEqual((list(apart), list(both)), ([False, True, False, False, False, False], [True, True, True, False, False, True]))
 
     def test_rules_of_the_gate(self):
         k, s, g = B["known"], np.random.default_rng(0).normal(size=177), B["category"]
-        self.assertEqual(G.decide(k, s, g, .95)["result"], "GO")
-        self.assertEqual(G.decide(k, s, g, .79)["result"], "STOP: SEARCH NUMBERS NOT STEADY")
-        t = s.copy()
-        t[:28] = np.nan
-        self.assertEqual(G.decide(k, t, g, .95)["result"], "STOP: TOO FEW TERMS")
-        self.assertEqual(G.decide(k, k, g, .95)["result"], "STOP: TOO CLOSE TO TELL APART")
+        all_, link = np.ones(177, bool), {"pull_1_with_pull_2": .95, "topic_with_words": .8}
+        self.assertEqual(G.decide(k, s, all_, g, link)["result"], "GO")
+        self.assertEqual(G.decide(k, s, all_, g, {**link, "pull_1_with_pull_2": .79})["result"], "STOP: SEARCH NUMBERS NOT STEADY")
+        few = np.arange(177) >= 28
+        self.assertEqual(G.decide(k, s, few, g, link)["result"], "STOP: TOO FEW BRANDS")
+        t = np.where(np.random.default_rng(1).permutation(177) < 50, np.nan, s)
+        self.assertEqual(G.decide(k, t, all_, g, link)["result"], "STOP: TOO FEW BRANDS")
+        self.assertEqual(G.decide(k, k, all_, g, link)["result"], "STOP: TOO CLOSE TO TELL APART")
+        self.assertAlmostEqual(G.decide(k, s, all_, g, {**link, "topic_with_words": .6})["reliability_of_searched"], .75)
+
+    def test_the_cap_and_the_last_day_have_an_ending(self):
+        for sent, day, want in ((10, 9, None), (K.SEARCH_CAP, 9, "STOP: SEARCH NUMBERS INCOMPLETE"), (10, 40, "STOP: SEARCH NUMBERS INCOMPLETE")):
+            with tempfile.TemporaryDirectory() as d:
+                n = Net(d)
+                n.run("size")
+                n.run("pull", "--n", "1", day=5)
+                (n.d / "data/v79_requests.json").write_text(json.dumps({"sent": sent}))
+                o = io.StringIO()
+                when = (datetime(2027, 1, 1, tzinfo=timezone.utc) + timedelta(days=day)).isoformat()
+                with contextlib.redirect_stdout(o), contextlib.redirect_stderr(o):
+                    c = G.main(["gate", "--mock", str(n.d / "net"), "--data", str(n.d / "data"), "--now", when])
+                if want is None:
+                    self.assertEqual(c, 2)
+                    self.assertIn("isn't whole", o.getvalue())
+                else:
+                    self.assertEqual((c, n.gate()["result"]), (4, want))
+                    self.assertIn("couldn't be completed", TX.gate_text(n.gate()))
 
     def test_failures_hours_and_order(self):
         with tempfile.TemporaryDirectory() as d:
             n = Net(d)
             self.assertEqual(n.run("size")[0], 0)
             J = json.loads((n.d / "data/v79_bundles.json").read_text())
-            bad = J["terms"][J["bundles"]["hotels"][0][0]]["term"]
+            bad = J["terms"][J["bundles"]["hotels"][0][0]]["terms"][0]
             n.write("fail", [bad])
             c, o = n.run("pull", "--n", "1", day=5)
             self.assertEqual(c, 3)
@@ -343,17 +457,18 @@ class Gate(unittest.TestCase):
             self.assertEqual(n.run("pull", "--n", "2", day=6)[0], 0)
             self.assertIn("closed", n.run("pull", "--n", "1", day=6)[1])
 
-    def test_a_hole_in_one_pull_costs_no_brand_and_in_two_costs_the_question(self):
-        for holes, lost in ((1, 0), (2, 9)):
+    def test_holes(self):
+        """One topic pull missing costs nothing; the pull of words missing costs the question its check, so its brands leave."""
+        for hole, lost in ((1, 0), (3, 9)):
             with tempfile.TemporaryDirectory() as d:
                 n = Net(d)
                 n.run("size")
                 J = json.loads((n.d / "data/v79_bundles.json").read_text())
                 for i in (1, 2, 3):
-                    n.write("fail", [J["terms"][J["bundles"]["hotels"][0][0]]["term"]] if i <= holes else [])
+                    n.write("fail", [J["terms"][J["bundles"]["hotels"][0][0]]["terms"][i - 1]] if i == hole else [])
                     n.run("pull", "--n", str(i), day=4 + i)
                 n.run("gate", day=9)
-                self.assertEqual(177 - n.gate()["brands_with_a_term"], lost)
+                self.assertEqual(176 - n.gate()["brands_with_both_numbers"], lost)
 
     def test_the_cap_holds(self):
         with tempfile.TemporaryDirectory() as d:
@@ -377,12 +492,15 @@ class Gate(unittest.TestCase):
                 self.assertRaisesRegex(G.Refused, "anchor", G.guard, a())
                 LK.anchor_fault = lambda c: ""
                 K.NOT_BEFORE = datetime.now(timezone.utc) + timedelta(hours=1)
-                self.assertRaisesRegex(G.Refused, "third pull", G.guard, a(pull3_done="x, now"))
+                self.assertRaisesRegex(G.Refused, "third pull", G.guard, a(pull3_done="operator"))
                 K.NOT_BEFORE = datetime.now(timezone.utc) - timedelta(hours=1)
                 self.assertRaisesRegex(G.Refused, "pull 3 comes first", G.guard, a())
                 os.environ["SERPAPI_KEY"] = "stub"
                 G.allowance = lambda: {"total_searches_left": 200}
-                self.assertRaisesRegex(G.Refused, "200 searches left", G.guard, a(pull3_done="a person, today"))
+                self.assertRaisesRegex(G.Refused, "200 searches left", G.guard, a(pull3_done="operator"))
+                self.assertEqual(json.loads((Path(d) / "v79_pull3_done.json").read_text())["said_by"], "the operator")
+                with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+                    G.main(["size", "--pull3-done", "Somebody's Name"])
                 G.allowance = lambda: {"total_searches_left": 1000}
                 G.guard(a())
         finally:
@@ -496,7 +614,7 @@ class Papers(unittest.TestCase):
         for d in (TX.GATE, *TX.T.values()):
             for v in d.values():
                 self.assertIn(v, self.P)
-        for v in TX.OTHER_WAY.values():
+        for v in (*TX.OTHER_WAY.values(), *TX.BOTH.values()):
             self.assertIn(v, self.P)
         for q in K.QUESTIONS.values():
             self.assertIn(q.split("{w}")[0], self.P)
@@ -505,7 +623,7 @@ class Papers(unittest.TestCase):
         self.assertFalse(re.findall(r"\[(?!\d)[^\]]*\](?!\()", self.P))
 
     def test_limits_and_guards_in_the_run_sheet(self):
-        for x in ("Hard stop: $24", "--pull3-done", "14:12", "15:00", "No early use", ">> $LOGS/collect79.log"):
+        for x in ("Hard stop: $24", "--pull3-done", "14:12", "15:00", "No early use", "texts_v0_79.py --gate", ">> $LOGS/collect79.log"):
             self.assertIn(x, self.L)
         rx = re.compile(re.search(r"grep -qiE '([^']+)'", self.L).group(1).replace("(^|[^a-z])", r"(?:^|[^a-z])"), re.I)
         for x in ("sk-" + "proj-Ab12Cd34", "AIza" + "SyA1b2C3d4", "Incorrect API key provided"):

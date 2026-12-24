@@ -1,0 +1,174 @@
+{
+ "reliability_of_the_mean_of_four": 0.917,
+ "brands_with_all_four": 155,
+ "rows": [
+  {
+   "question": "supermarkets",
+   "brands": 7,
+   "with_all_four": 6,
+   "lowest": 2.5,
+   "highest": 6.0,
+   "reliability": 0.98
+  },
+  {
+   "question": "stores",
+   "brands": 14,
+   "with_all_four": 14,
+   "lowest": 5.1,
+   "highest": 6.8,
+   "reliability": 0.92
+  },
+  {
+   "question": "home stores",
+   "brands": 6,
+   "with_all_four": 6,
+   "lowest": 3.8,
+   "highest": 6.6,
+   "reliability": 0.97
+  },
+  {
+   "question": "banks",
+   "brands": 15,
+   "with_all_four": 13,
+   "lowest": 2.2,
+   "highest": 6.3,
+   "reliability": 0.98
+  },
+  {
+   "question": "investment firms",
+   "brands": 13,
+   "with_all_four": 11,
+   "lowest": 1.8,
+   "highest": 5.3,
+   "reliability": 0.96
+  },
+  {
+   "question": "restaurants",
+   "brands": 18,
+   "with_all_four": 13,
+   "lowest": 3.3,
+   "highest": 6.8,
+   "reliability": 0.77
+  },
+  {
+   "question": "soft drinks",
+   "brands": 9,
+   "with_all_four": 9,
+   "lowest": 6.0,
+   "highest": 6.8,
+   "reliability": 0.84
+  },
+  {
+   "question": "beers",
+   "brands": 6,
+   "with_all_four": 5,
+   "lowest": 4.5,
+   "highest": 6.3,
+   "reliability": 0.88
+  },
+  {
+   "question": "clothing",
+   "brands": 17,
+   "with_all_four": 16,
+   "lowest": 5.1,
+   "highest": 6.6,
+   "reliability": 0.89
+  },
+  {
+   "question": "personal care",
+   "brands": 12,
+   "with_all_four": 12,
+   "lowest": 5.2,
+   "highest": 6.6,
+   "reliability": 0.77
+  },
+  {
+   "question": "make-up",
+   "brands": 5,
+   "with_all_four": 5,
+   "lowest": 2.8,
+   "highest": 5.6,
+   "reliability": 0.92
+  },
+  {
+   "question": "airlines",
+   "brands": 6,
+   "with_all_four": 6,
+   "lowest": 3.4,
+   "highest": 6.0,
+   "reliability": 0.88
+  },
+  {
+   "question": "car and home insurance",
+   "brands": 7,
+   "with_all_four": 6,
+   "lowest": 1.8,
+   "highest": 6.1,
+   "reliability": 0.97
+  },
+  {
+   "question": "life insurance",
+   "brands": 6,
+   "with_all_four": 5,
+   "lowest": 1.6,
+   "highest": 5.3,
+   "reliability": 0.98
+  },
+  {
+   "question": "snacks and sweets",
+   "brands": 12,
+   "with_all_four": 7,
+   "lowest": 3.7,
+   "highest": 6.7,
+   "reliability": 0.91
+  },
+  {
+   "question": "packaged food",
+   "brands": 15,
+   "with_all_four": 12,
+   "lowest": 2.8,
+   "highest": 6.4,
+   "reliability": 0.94
+  },
+  {
+   "question": "hotels",
+   "brands": 9,
+   "with_all_four": 9,
+   "lowest": 3.6,
+   "highest": 6.0,
+   "reliability": 0.98
+  }
+ ],
+ "largest_moves_of_the_name_rating_2020_to_2024": [
+  {
+   "brand": "Sherwin-Williams",
+   "in_2020": 3.6,
+   "in_2024": 5.4
+  },
+  {
+   "brand": "M\u00b7A\u00b7C",
+   "in_2020": 4.8,
+   "in_2024": 3.4
+  },
+  {
+   "brand": "Capital One",
+   "in_2020": 4.9,
+   "in_2024": 6.1
+  },
+  {
+   "brand": "Alaska Airlines",
+   "in_2020": 3.2,
+   "in_2024": 4.4
+  },
+  {
+   "brand": "Transamerica",
+   "in_2020": 1.7,
+   "in_2024": 2.9
+  },
+  {
+   "brand": "Hormel",
+   "in_2020": 3.3,
+   "in_2024": 4.5
+  }
+ ]
+}

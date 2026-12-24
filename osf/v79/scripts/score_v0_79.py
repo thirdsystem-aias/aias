@@ -63,12 +63,35 @@ def stats(y, held, g, x=None):
     return res
 
 
-def label(I, bar, top):
-    """The whole interval, in every version: above the bar CONFIRMED, below the top FALSIFIED. CONFIRMED is read first."""
-    return "CONFIRMED" if all(lo > bar for _, lo, _ in I) else "FALSIFIED" if all(hi < top for _, _, hi in I) else "UNDETERMINED"
+def closer(y, known, searched, g):
+    """How much closer naming goes with known than with searched: r(naming, known) / sqrt(0.92) minus r(naming, searched) / sqrt(R), for each R.
+    The same leave-one-brand-out interval, on the difference. -> [(value, low, high)]"""
+    a, b, c, n = group_ranks(y, g), group_ranks(known, g), group_ranks(searched, g), len(y)
+    size = Counter(g)
+    f, q = np.array([size[u] / (size[u] - 1) for u in g]), tdist.ppf(.975, n - len(size) - 1)
+
+    def one(R, out=False):
+        S = (lambda p, r: p @ r - f * p * r) if out else (lambda p, r: p @ r)
+        return S(a, b) / np.sqrt(S(a, a) * S(b, b) * K.RELIABILITY_KNOWN) - S(a, c) / np.sqrt(S(a, a) * S(c, c) * R)
+    res = []
+    for R in K.RELS:
+        r, j = float(one(R)), one(R, True)
+        se = np.sqrt((n - 1) / n * ((j - j.mean()) ** 2).sum())
+        res.append((r, float(r - q * se), float(r + q * se)))
+    return res
 
 
-SPEC = {"H_Adds": ("searched", "known"), "H_Cheap": ("known", "price_step"), "H_Liked": ("known", "liked"), "H_Old": ("known", "age"), "H_Searched": ("known", "searched"), "H_Known": ("known", None)}
+def label(I, bar, top, plain_only=False):
+    """The whole interval, in every version: above the bar CONFIRMED, below the top FALSIFIED. CONFIRMED is read first.
+    plain_only: FALSIFIED reads the first version alone. For H_Adds that is the careful one: noise in searches only pushes the figure up."""
+    return "CONFIRMED" if all(lo > bar for _, lo, _ in I) else "FALSIFIED" if all(hi < top for _, _, hi in (I[:1] if plain_only else I)) else "UNDETERMINED"
+
+
+def closer_label(I):
+    return "KNOWN" if all(lo > 0 for _, lo, _ in I) else "SEARCHES" if all(hi < 0 for _, _, hi in I) else "UNDETERMINED"
+
+
+SPEC = {"H_Adds": ("searched", "known"), "H_Closer": ("searched", "known"), "H_Cheap": ("known", "price_step"), "H_Liked": ("known", "liked"), "H_Old": ("known", "age"), "H_Searched": ("known", "searched"), "H_Known": ("known", None)}
 
 
 def usable(y, B, t, keep):
@@ -84,16 +107,37 @@ def one_test(y, B, t, keep):
     g = B["category"][m]
     if len(set(g)) < 2 or m.sum() < 20 or np.ptp(y[m]) == 0:
         return {"label": "UNDETERMINED", "brands": int(m.sum()), "questions": len(set(g)), "intervals": None, "note": "too few brands"}
+    pack = lambda lab, I, note: {"label": lab, "brands": int(m.sum()), "questions": len(set(g)), "intervals": [[round(v, 4) for v in i] for i in I], "note": note}      # noqa: E731
+    if t == "H_Closer":
+        I = closer(y[m], B["known"][m], B["searched"][m], g)
+        return pack(closer_label(I), I, "")
     f = lambda k: stats(y[k], B[held][k], B["category"][k], B[x][k] if x else None)      # noqa: E731
     I = f(m)
-    lab, note = label(I, K.KNOWN_BAR if t == "H_Known" else 0.0, K.KNOWN_BAR if t == "H_Known" else K.FLOOR), ""
+    top = K.KNOWN_BAR if t == "H_Known" else K.FLOOR[t]
+    lab, note = label(I, K.KNOWN_BAR if t == "H_Known" else 0.0, top, t == "H_Adds"), ""
     if t == "H_Cheap" and lab == "CONFIRMED":
-        bad = [c for c in dict.fromkeys(g) if label(f(m & (B["category"] != c)), 0.0, K.FLOOR) != "CONFIRMED"]
+        bad = [c for c in dict.fromkeys(g) if label(f(m & (B["category"] != c)), 0.0, top) != "CONFIRMED"]
         if bad:
             lab, note = "UNDETERMINED", "it rests on one question: " + ", ".join(bad)
     if max(hi for _, _, hi in I) < 0:
         note = (note + "; " if note else "") + "the link runs the other way"
-    return {"label": lab, "brands": int(m.sum()), "questions": len(set(g)), "intervals": [[round(v, 4) for v in i] for i in I], "note": note}
+    return pack(lab, I, note)
+
+
+def two_held(y, B, x, helds, keep):
+    """A side figure: naming with x, two things held equal and taken as perfect. The interval leaves out one brand at a time, with ranks kept."""
+    m = keep & np.all([np.isfinite(v) for v in (y, B[x], *(B[h] for h in helds))], 0)
+    g = B["category"][m]
+    V = np.array([group_ranks(v[m], g) for v in (y, B[x], *(B[h] for h in helds))])
+    n, G = len(g), [g == c for c in dict.fromkeys(g)]
+
+    def one(k):
+        W = np.concatenate([V[:, k & c] - V[:, k & c].mean(1, keepdims=True) for c in G], 1)
+        P = np.linalg.inv(W @ W.T)
+        return -P[0, 1] / np.sqrt(P[0, 0] * P[1, 1])
+    r, j = one(np.ones(n, bool)), np.arctanh([one(np.arange(n) != i) for i in range(n)])
+    w = tdist.ppf(.975, n - len(G) - 1 - len(helds)) * np.sqrt((n - 1) / n * ((j - j.mean()) ** 2).sum())
+    return {"brands": n, "questions": len(G), "intervals": [[round(float(v), 4) for v in (r, np.tanh(np.arctanh(r) - w), np.tanh(np.arctanh(r) + w))]]}
 
 
 # ------------------------------------------------------------------------------------------------ answers
@@ -144,6 +188,8 @@ def analyse(rows, B, full=True):
         d[f"{t}, without the brands asked about before"] = short(one_test(y, B, t, keep & (B["asked_before"] == "")))
         d[f"{t}, with the 2024 name rating alone"] = short(one_test(y, {**B, "known": B["familiarity"]}, t, keep))
     d["H_Cheap, price steps that a page confirms"] = short(one_test(y, B, "H_Cheap", keep & (B["price_confirmed"] == "yes")))
+    d["H_Cheap, with searches held equal too"] = two_held(y, B, "price_step", ["known", "searched"], keep)
+    d["H_Cheap, without fast food and dollar stores"] = short(one_test(y, B, "H_Cheap", keep & ~(np.isin(B["category"], ["restaurants", "stores"]) & (B["price_step"] == 1))))
     d["H_Old, with the other founding years"] = short(one_test(y, {**B, "age": -B["since_other"]}, "H_Old", keep))
     v = rates(rows, B, ["value"])[0]
     d["H_Cheap, the wording on value for the money"] = short(one_test(v, B, "H_Cheap", keep))
