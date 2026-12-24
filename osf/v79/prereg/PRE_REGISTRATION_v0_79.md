@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.79 (known by people, named by AI): does what people know tell us more than what they search for, and which of the two goes closer with naming?
 
-**Revision r4, draft of December 24, 2026, after a separate review and a second look.** No model has been asked anything for this study, and no search number has been requested.
+**Revision r4, locked on 2026-12-24 (UTC).** No model has been asked anything for this study, and no search number has been requested.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)

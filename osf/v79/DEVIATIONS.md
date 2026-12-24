@@ -97,3 +97,9 @@ No brand, question, search term, gate, bar or verdict rule changed. Side runs ne
 ## Entry 4 (ex ante, 2026-12-24): a last read before the lock
 
 Another session of Claude (Opus 5.6), which had written none of the kit, compared the text with the code after Entry 3, ran the tests and the dry run again, and read the vendors' prices on their pages. Two dates in the registration had no time zone. §2.4 now says US Central, and the last day of the gate in §4 says UTC, as in the code. Nothing else changed.
+
+## Entry 5 (ex ante, 2026-12-24): the author's decision and his interests
+
+**December 24, 2026, US Central, before the lock.** The author was given a short description of the study (what it asks, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $24 at most and to that conflict text. At 10:12 he answered for this study and five other requests together: "All these look good". That is recorded as his yes, so the pause at $20 is approved in advance. He wasn't asked to read the full registration.
+
+At 10:28 he answered a question about interests. Neither he nor his wife or daughter holds shares, stock awards or a pension in Johnson & Johnson, Kenvue, Kimberly-Clark, a maker of the models or another brand that the program measures, and none of them has a paid role there. His job at Samsung Electronics America is stated in §8.
