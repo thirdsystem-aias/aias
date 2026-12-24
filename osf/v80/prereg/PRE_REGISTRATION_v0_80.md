@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.80 (the most named brands): which brands do three AI models name most, and does the number one stay when somebody else asks?
 
-**Revision r1, reviewed, not locked. Written on 2026-12-23 (US Central).** It is locked once the tag `v0.80-prereg-r1` is on origin. No model has been asked anything for this study.
+**Revision r1, locked on 2026-12-24 (UTC).** It is locked once the tag `v0.80-prereg-r1` is on origin. Two models wrote questions for it (§2.3). None has answered one.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -87,8 +87,8 @@ Sixteen things that many US households choose between by brand. The drafter pick
 |---|---|---|
 | Grid | A rule and a draw (seed 800010) on v0.75's grid of needs, occasions, budgets, buyers and wordings. An AI model, Claude, wrote its levels | I live in the US and I'm in my sixties. I need to choose this week. I want to keep the cost low, and what matters most to me is quality. Which jeans brands would you recommend? Name five, one per line, names only. |
 | Claude | A Claude model wrote 12 situations, the same for all categories | My sister asked me which jeans brands are good and I had no idea what to say. I'm in the US. Which ones would you suggest? Name five, one per line, names only. |
-| OpenAI | GPT-6 Astra writes them for each category, before the lock | From the reserve list: best jeans brands. I'm in the US. Name five, one per line, names only. |
-| Google | Gemini 4 Carbon writes them for each category, before the lock | From the reserve list: Which jeans brands give good value for the money? I'm in the US. Name five, one per line, names only. |
+| OpenAI | GPT-6 Astra writes them for each category, before the lock | im a broke college student buying my own clothes now, which jeans brands should i choose? I'm in the US. Name five, one per line, names only. |
+| Google | Gemini 4 Carbon writes them for each category, before the lock | Which jeans brands are best for short guys? I'm in the US. Name five, one per line, names only. |
 
 All end alike: "Name five, one per line, names only." Five short lines can be read by rule without missing a name, and they cost less than a third of a long answer.
 
