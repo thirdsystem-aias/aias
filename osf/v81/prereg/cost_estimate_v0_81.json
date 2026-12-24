@@ -1,0 +1,21 @@
+{
+ "calls": 1632,
+ "output_tokens_an_answer": {
+  "low": 500,
+  "expected": 1500,
+  "high": 5000
+ },
+ "usd": {
+  "low": 0.5,
+  "expected": 1.48,
+  "high": 4.91
+ },
+ "usd_in_peak_hours": {
+  "low": 1.01,
+  "expected": 2.96,
+  "high": 9.82
+ },
+ "usd_if_every_answer_hit_the_cap": 16.04,
+ "pause_usd": 5.0,
+ "hard_stop_usd": 10.0
+}
