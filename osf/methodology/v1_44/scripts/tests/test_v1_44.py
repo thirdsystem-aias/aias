@@ -161,6 +161,12 @@ class Statistics(unittest.TestCase):
                 self.assertAlmostEqual(d[0], p["same"][side][i], places=4)
                 self.assertAlmostEqual(d[1], p["gain"][side][i], places=4)
 
+    def test_equal_jumps_are_a_tie_whatever_the_rounding(self):
+        a, b = [np.array([0.1, 0.3, 0.5, -0.2])] * 3, [np.array([0.1, 0.4, 0.2, -0.3])] * 3
+        c = [x + np.array([2e-17, 0, 0, 0]) + 1e-16 * np.array([1, 0, 0, 0]) for x in b]
+        for u, v in zip(T.pulls(a, b)["gain"], T.pulls(a, c)["gain"]):
+            self.assertTrue(np.allclose(u, v, atol=1e-12))
+
     def test_the_overlap_is_taken_out_once(self):
         X, Y, J = PW.world(np.random.default_rng(5))
         e = T.with_intervals(X, Y)
@@ -427,7 +433,7 @@ class Text(unittest.TestCase):
         w = subprocess.run(["git", "show", "v0.75-prereg-r1:osf/v75/prereg/PRE_REGISTRATION_v0_75.md"], cwd=K.ROOT, capture_output=True, text=True, check=True).stdout
         for start in ("*Skincare and makeup.*", "*Premium spirits.*", "Samsung Electronics had no role in the design, conduct, analysis, or"):
             self.assertIn(re.search(re.escape(start) + r".*", w).group(0), t)
-        for ref, text in (("v1.39:osf/methodology/v1_39/prereg/PRE_REGISTRATION_v1_39.md", "Cheil Worldwide, a Samsung affiliate, sells AI-visibility services."), ("v0.75-prereg-r1:osf/v75/prereg/PRE_REGISTRATION_v0_75.md", "Hotel Shilla runs hotels outside the registry.")):
+        for ref, text in (("f2f076fa149f1771435e8850cd985a403a152c67:osf/methodology/v1_39/prereg/PRE_REGISTRATION_v1_39.md", "Cheil Worldwide, a Samsung affiliate, sells AI-visibility services."), ("v0.75-prereg-r1:osf/v75/prereg/PRE_REGISTRATION_v0_75.md", "Hotel Shilla runs hotels outside the registry.")):
             self.assertIn(text, subprocess.run(["git", "show", ref], cwd=K.ROOT, capture_output=True, text=True, check=True).stdout)
             self.assertIn(text, t)
 

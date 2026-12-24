@@ -103,7 +103,7 @@ The cheaper route might well have given the same answer. It would have left ever
 
 ### 2.4 Settings
 
-As in v0.68: at most 16,384 output tokens, the vendors' defaults, no system prompt, no search, independent calls, one random order of questions (seed 1440002). Claude goes through the batch service in both generations, the others live. The calls go out in five blocks: everybody once; the older models again; hotels and car insurance; the newest models' second repeat of the six; the older models' third repeat. Within a block the models are asked in parallel. After the third block every test can be scored, so a stop for money cuts repeats only. Every request is sent within 24 hours of the first, from December 28, 2026 on, and none after 2027-01-11, 05:59:59 UTC. A batch sent at the last moment may end up to 24 hours later, two days before GPT-4o ends.
+As in v0.68: at most 16,384 output tokens, the vendors' defaults, no system prompt, no search, independent calls, one random order of questions (seed 1440002). Claude goes through the batch service in both generations, the others live. The calls go out in five blocks: everybody once; the older models again; hotels and car insurance; the newest models' second repeat of the six; the older models' third repeat. Within a block the models are asked in parallel. After the third block every test can be scored, so a stop for money cuts repeats only, as long as answers don't run more than about a fifth above the high case of section 10. Far longer ones could cut the second block, and the study would then end UNDETERMINED. Every request is sent within 24 hours of the first, from December 28, 2026 on, and none after 2027-01-11, 05:59:59 UTC. A batch sent at the last moment may end up to 24 hours later, two days before GPT-4o ends.
 
 ### 2.5 When the older models go
 
@@ -343,6 +343,8 @@ The drafter read the study once as a hostile reader (`DEVIATIONS.md`, Entry 0, P
 | "Nobody can do it after January 14" was too strong | Corrected in section 0 |
 | A stop for money could have emptied a seat | New order of the calls (section 2.4) |
 | The estimate used planned lengths | Priced again with v0.68's recorded answers (section 10) |
+
+**A second look** by another session of the same model checked the changes with code of its own and found them in order (Entry 1c). It asked for a clearer run sheet, a check for keys, and one correction: where a brand's two jumps are equal, rounding gave the difference a sign at random, which could move the ends of the third test's interval by up to 0.02. Such pairs are now ties. The primary test and the bridge didn't change.
 
 **Still open to a reader's doubt.** The bars of 0.50 and 0.30 are v1.39's and leave a wide middle. In premium spirits the six ask about collectors, competitions and critics, and nothing like the 24. If the 24 behave like the six, the result to expect is CONFIRMED on the first two tests.
 

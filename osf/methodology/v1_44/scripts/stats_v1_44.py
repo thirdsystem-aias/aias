@@ -107,7 +107,7 @@ def pulls(a, b):
     m, o, n = *(v.mean() for v in misses_of(a, b)), len(A)
     ga, gb = [], []
     for x, y in zip(a, b):
-        own, mean = np.sign(y - x), np.sign(y - x.mean())
+        own, mean = np.sign(np.round(y - x, 12)), np.sign(np.round(y - x.mean(), 12))      # two equal jumps are a tie on every computer
         ga.append((own / m - o / m ** 2 * mean.mean()) / n)
         gb.append((-own / m + o / m ** 2 * mean) / n)
     return {"same": same, "gain": (np.concatenate(ga), np.concatenate(gb))}

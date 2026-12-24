@@ -78,6 +78,18 @@ A check made for v0.75 by another session found an agency tie that the program's
 
 When Barbarian's work ended wasn't found. **Changed, before the lock and before any answer:** the sentence in §8, the mark in the table and in `brands_v1_44.csv`, and the three figures without marked brands, which now leave out Cetaphil too. No question, brand, test, bar or rule changed.
 
+## Entry 1c (ex ante, 2026-12-23): second look at the changes
+
+Another session of Claude Opus 5.6, which had made neither the study nor the changes, checked all six points with code of its own. The primary interval agrees to ten decimals and the bridge's exactly. All six passed. It started no script that sends questions.
+
+| Found | Changed, before the lock |
+|---|---|
+| The run sheet forbade starting the sending script and asked for its dry run | Only its run flag is forbidden before its turn |
+| In the third test, two equal jumps differed by about 0.00000000000000001 in the computer, and got a sign at random. The interval's ends moved by up to 0.002 in the archive-like world and 0.02 under pure noise | Differences are rounded at the twelfth decimal, with a test. The power table was run again |
+| "A stop for money cuts repeats only" has a limit | Said in §2.4 |
+| The check for keys in the raw file had no command | Added to `LOCK_STEPS.md` |
+| A test read a branch, which can be deleted | It reads the commit |
+
 ## Entry 2: the author's decision
 
 Not given yet. The lock waits for it. It has to cover five things: running the study; the sentence on Cetaphil (Entry 1b); spend up to $24, with the pause at $20 approved in advance or not; the sentences of the paragraph on the makers of the models that were changed after he approved it for v0.75; and the date of the lock.
