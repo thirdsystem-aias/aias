@@ -67,4 +67,4 @@ Logged here before scoring if used: another version of the model during the coll
 
 ## Entry 3 (ex ante, 2026-12-24): the author's decision
 
-**December 24, 2026, 10:12 US Central, before the lock.** The author was given a short description of the study (what it asks, which model, what it can't show, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $5 at most and to that conflict text. He answered for this study and five other requests together: "All these look good". That is recorded as his yes. The script pauses at $5, and it goes on only with a new yes from him. He wasn't asked to read the full registration.
+**December 24, 2026, 10:12 US Central, before the lock.** The author was given a short description of the study (what it asks, which model, what it can't show, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $5 at most and to that conflict text. He answered for this study and five other requests together: "All these look good". That is recorded as his yes. The script pauses at $5, and it goes on only with a new yes from him.
