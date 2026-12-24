@@ -5,7 +5,7 @@
   --code     data/v80_coded.csv from the raw file, and data/v80_names_to_join.txt: every name that isn't in the file of spellings, in
              alphabetical order, without counts, so that spellings are joined before anybody knows who leads
   --run      data/v80_verdicts.json, data/table_v0_80.csv and .md (once). Joins of spellings, if any, are read from data/joins_v0_80.csv
-             (category,name,brand), committed before this step
+             (category,name,brand; an empty brand means that the name is no brand), committed before this step
 """
 import csv
 import json
@@ -23,7 +23,9 @@ RAW, CODED = K.DATA / "v80_raw.jsonl", K.DATA / "v80_coded.csv"
 JOINS, OUT = K.DATA / "joins_v0_80.csv", K.DATA / "v80_verdicts.json"
 CUT = re.compile(r"max_tokens|max_output|length", re.I)
 NOTE = ("Claude Fable 5.2, GPT-6 Astra and Gemini 4 Carbon answered 48 questions a category, asked once each through the developer services, in US English, with web search off. The share is the part of the answers "
-        "that name the brand. Brands in one group can't be told apart, and inside a group they stand in alphabetical order. The numbers describe these answers. They say nothing about quality or sales, and shares of two categories can't be compared.")
+        "that name the brand. We asked for five names each time. Our earlier tables counted free answers, and hotel chains of one owner together, so the shares can't be compared with them. Some questions asked for the best or for a recommendation, others didn't. "
+        "The numbers describe these answers. They say nothing about quality or sales, and shares of two categories can't be compared. Brand names belong to their owners. No brand paid for, asked for or approved this page.")
+TOP = "The brands level with the most named one stand first, in alphabetical order: our 48 questions can't separate them. The others follow by share. No places are given to them: two neighbors there often can't be told apart."
 
 
 def probes():
@@ -46,7 +48,7 @@ def code_rows(raw, qs):
     for c, r in sorted(best.items()):
         p = where[r["probe_id"]]
         cat = p["substrate"]
-        got = [(b, b) for b in sorted(N.in_text(r["text"], cat))] if p["frame_id"] == "six" else N.code(r["text"], cat)
+        got = [(b, b) for b in sorted(N.in_text(r["text"], cat))] if p["frame_id"] in ("six", "six5") else N.code(r["text"], cat)
         out.append({"call_id": c, "category": cat, "set": p["frame_id"], "question": p["probe_id"], "model": r["model_requested"], "brands": "|".join(b for b, _ in got),
                     "lines": "|".join(x.replace("|", "/")[:60] for _, x in got), "cut_short": int(bool(CUT.search(str(r.get("finish_reason") or ""))))})
     return out, wrong
@@ -54,7 +56,7 @@ def code_rows(raw, qs):
 
 def joined(rows, joins):
     """Applies the joins of spellings; a brand still counts once an answer."""
-    return [{**r, "brands": "|".join(dict.fromkeys(joins.get((r["category"], x), x) for x in r["brands"].split("|") if x))} for r in rows]
+    return [{**r, "brands": "|".join(b for b in dict.fromkeys(joins.get((r["category"], x), x) for x in r["brands"].split("|") if x) if b)} for r in rows]
 
 
 def cube(rows, cat, sets):
@@ -73,48 +75,73 @@ def cube(rows, cat, sets):
 
 
 def tests(Y):
-    """The three tests over the usable categories. Y: {category: (names, y, sets)}"""
-    n = len(Y)
+    """The tests over the usable categories. Y: {category: (names, y, sets)}"""
     fav = {c: G.most_named(y, s) for c, (_, y, s) in Y.items()}
-    k = sum(v is not None for v in fav.values())
-    ok = n >= K.MIN_CATEGORIES
+    ok = len(Y) >= K.MIN_CATEGORIES
+    one = {c: G.number_one(y, s) for c, (_, y, s) in Y.items()}
+    s, slo, shi = G.interval(list(one.values()))
+    mix = {c: G.number_one(y, G.mixed(q)) for c, (_, y, q) in Y.items()}
+    x, xlo, xhi = G.interval([one[c] - mix[c] for c in Y])
     h = np.array([G.holds(y, s) for _, y, s in Y.values()])
     m, lo, hi = G.interval(h[:, 0])
     d, dlo, _ = G.interval(h[:, 0] - h[:, 1])
     o, olo, ohi = G.interval([G.one_ai(y) for _, y, _ in Y.values()])
-    return {"H_Favorite": {"clear": k, "categories": n, "label": "UNDETERMINED" if not ok else "CONFIRMED" if k >= K.FAVORITE_YES * n else "FALSIFIED" if k <= K.FAVORITE_NO * n else "UNDETERMINED",
-                           "by_category": {c: Y[c][0][b] if b is not None else None for c, b in fav.items()}},
-            "H_Holds": {"held": m, "low": lo, "high": hi, "by_luck": float(h[:, 1].mean()), "above_luck_low": dlo, "by_category": {c: round(float(x), 3) for c, x in zip(Y, h[:, 0])}, "label": G.label_holds(lo, hi, d, dlo, float(h[:, 1].mean()), K.HOLDS) if ok else "UNDETERMINED"},
+    return {"H_NumberOne": {"same_first": s, "low": slo, "high": shi, "by_category": {c: round(v, 3) for c, v in one.items()}, "label": G.label(slo, shi, K.NUMBER_ONE) if ok else "UNDETERMINED"},
+            "mixed_writers": {"same_first": float(np.mean(list(mix.values()))), "difference": x, "low": xlo, "high": xhi},
+            "clear_firsts": {"count": sum(v is not None for v in fav.values()), "categories": len(Y), "by_category": {c: Y[c][0][b] if b is not None else None for c, b in fav.items()}},
+            "check_holds": {"held": m, "low": lo, "high": hi, "by_luck": float(h[:, 1].mean()), "above_luck_low": dlo, "by_category": {c: round(float(x), 3) for c, x in zip(Y, h[:, 0])}, "label": G.label_holds(lo, hi, d, dlo, float(h[:, 1].mean()), K.HOLDS) if ok else "UNDETERMINED"},
             "H_One": {"share": o, "low": olo, "high": ohi, "label": G.label(olo, ohi, K.ONE) if ok else "UNDETERMINED"}}
 
 
-def show(b):
-    return b[1:].title() if b.startswith("~") else b
+def show(b, spelled=None):
+    """A name outside the file is printed in the spelling the answers use most."""
+    return (spelled or {}).get(b) or (b[1:].title() if b.startswith("~") else b)
 
 
-def table(Y, ties):
+def spellings(rows, joins=None):
+    """{(category, "~plain name"): the spelling used most, the first in the alphabet if level}"""
+    n = defaultdict(Counter)
+    for r in rows:
+        if r["set"] in K.SETS and r["brands"]:
+            for b, x in zip(r["brands"].split("|"), r["lines"].split("|")):
+                b = (joins or {}).get((r["category"], b), b)
+                if b.startswith("~"):
+                    n[(r["category"], b)][x] += 1
+    return {k: min(c, key=lambda x: (-c[x], x)) for k, c in n.items()}
+
+
+def table(Y, ties, spelled=None):
     out = []
     for c, (names, y, s) in Y.items():
-        p, fav = G.rates(y), G.most_named(y, s)
-        rank = {b: g + 1 for g, bs in enumerate(G.groups(y, s)) for b in bs}
-        for i in sorted(range(len(names)), key=lambda i: (rank.get(i, 999), 0 if i in rank else -p[i], show(names[i]).lower())):
-            out.append({"category": c, "group": rank.get(i, ""), "brand": show(names[i]), "tie": ties.get((c, names[i]), ""), "answers_naming": int(round(y[i].sum())), "answers": y[i].size, "share_pct": round(100 * p[i], 1),
+        p, fav, top, word = G.rates(y), G.most_named(y, s), G.first_group(y, s), {b: show(b, {k[1]: v for k, v in (spelled or {}).items() if k[0] == c}) for b in names}
+        for i in sorted(range(len(names)), key=lambda i: (i not in top, 0 if i in top else -round(p[i], 9), word[names[i]].lower())):
+            out.append({"category": c, "level_at_the_top": int(i in top), "brand": word[names[i]], "tie": ties.get((c, names[i]), ""), "answers_naming": int(round(y[i].sum())), "answers": y[i].size, "share_pct": round(100 * p[i], 1),
                         **{m: round(100 * y[i, :, k].mean(), 1) for k, m in enumerate(K.MODELS)}, **{f"set_{a}": round(100 * y[i][s == j].mean(), 1) if (s == j).any() else "" for j, a in enumerate(K.SETS)}, "named_most": int(i == fav)})
     return out
 
 
-def markdown(T, usable, groups=True):
-    """groups=False if H_Holds isn't confirmed: then no place is printed, only the counts in alphabetical order."""
-    L = ["# The brands three AI models named, by category", "", NOTE if groups else NOTE.replace(" Brands in one group can't be told apart, and inside a group they stand in alphabetical order.", " The order didn't hold when somebody else's questions were asked, so no places are printed."), ""]
+def printed(tests):
+    """The categories that may show who is at the top. None if the check fails; not those whose own value is under the bar."""
+    h = tests["check_holds"]
+    return [c for c, x in h["by_category"].items() if x >= K.HOLDS_HERE] if h["label"] == "CONFIRMED" else []
+
+
+def markdown(T, usable, top):
+    L = ["# The brands three AI models named, by category", "", NOTE, "", TOP if top else "The check for printing failed (section 4 of the registration), so no category shows who is at the top. The brands stand in alphabetical order.", ""]
     for c in usable:
         R = [r for r in T if r["category"] == c]
-        fav, first, placed = [r["brand"] for r in R if r["named_most"]], [r["brand"] for r in R if r["group"] == 1], [r for r in R if r["group"] != ""]
+        placed = [r for r in R if r["share_pct"] >= 100 * G.FLOOR - 0.05 or r["level_at_the_top"]]
+        line = "| {brand}{tie} | {answers_naming} of {answers} | {share_pct:.0f}% |"
         L += [f"## {K.CATEGORIES[c][0]}", ""]
-        if groups:
-            L += [f"**Named most: {fav[0]}**" if fav else f"**First, with less than ten points or too few models or sets behind it: {first[0]}**" if len(first) == 1 else f"**No clear first.** Level at the top: {', '.join(first)}", "", "| Group | Brand | Named in | Share |", "|---|---|---|---|"]
-            L += [f"| {r['group']} | {r['brand']}{r['tie']} | {r['answers_naming']} of {r['answers']} | {r['share_pct']:.0f}% |" for r in placed]
+        if c in top:
+            first, rest = [r for r in placed if r["level_at_the_top"]], [r for r in placed if not r["level_at_the_top"]]
+            fav, n = [r for r in R if r["named_most"]], R[0]["answers"]
+            L += [f"**Named most in our {n} answers: {fav[0]['brand']}, {fav[0]['answers_naming']}. The next one, {rest[0]['answers_naming'] if rest else 0}.**" if fav else
+                  f"**{first[0]['brand']} is ahead, and it doesn't pass our four rules for \"named most\".**" if len(first) == 1 else "**No clear number one.**", "", "| Level at the top | Named in | Share |", "|---|---|---|"]
+            L += [line.format(**r) for r in first] + (["", "| The others | Named in | Share |", "|---|---|---|"] + [line.format(**r) for r in rest] if rest else [])
         else:
-            L += ["| Brand | Named in | Share |", "|---|---|---|"] + [f"| {r['brand']}{r['tie']} | {r['answers_naming']} of {r['answers']} | {r['share_pct']:.0f}% |" for r in sorted(placed, key=lambda r: r["brand"].lower())]
+            L += ["**We show no top here: it changed too often when one writer's questions were left out.**" if top else "", "", "| In alphabetical order | Named in | Share |", "|---|---|---|"]
+            L += [line.format(**r) for r in sorted(placed, key=lambda r: r["brand"].lower())]
         L += ["", f"{len(R) - len(placed)} more brands were named in under 10% of the answers. They are in the data file.", ""]
     return "\n".join(L)
 
@@ -131,7 +158,29 @@ def bridge(rows, Y):
     return out
 
 
-def score(rows, ties=None):
+def own_out(Y):
+    """Every answer that a model gave to a question from its own maker is left out; the share is the mean of the other models' answers."""
+    out = {}
+    for c, (a, y, q) in Y.items():
+        z = y.copy()
+        for k, m in enumerate(K.MODELS):
+            z[:, np.isin(q, [K.SETS.index(s) for s in K.OWN_SETS[m]]), k] = np.nan
+        out[c] = (a, np.nanmean(z, axis=2, keepdims=True), q)
+    return out
+
+
+def alone(Y, spelled):
+    """Description: in each category the brand with the largest distance between one model and the higher of the two others."""
+    out = {}
+    for c, (a, y, _) in Y.items():
+        m = y.mean(axis=1)
+        gap = np.stack([m[:, k] - np.delete(m, k, axis=1).max(axis=1) for k in range(m.shape[1])], 1)
+        i, k = np.unravel_index(np.argmax(np.round(gap, 9)), gap.shape)
+        out[c] = {"brand": show(a[i], {x[1]: v for x, v in spelled.items() if x[0] == c}), "model": K.MODELS[k], "shares": {n: round(float(100 * m[i, j]), 1) for j, n in enumerate(K.MODELS)}}
+    return out
+
+
+def score(rows, ties=None, spelled=None):
     main = [r for r in rows if r["set"] in K.SETS]
     n = Counter((r["category"], r["model"]) for r in main)
     usable = [c for c in K.CATEGORIES if all(n[(c, m)] >= K.MIN_ANSWERED * K.N_MAIN for m in K.MODELS)]
@@ -139,15 +188,16 @@ def score(rows, ties=None):
     if len(Y) < 2:
         return {"usable_categories": usable, "tests": None}, [], usable
     v = {"usable_categories": usable, "left_out": [c for c in K.CATEGORIES if c not in usable], "tests": tests(Y), "answers_without_a_name": dict(Counter(r["category"] for r in main if not r["brands"])),
-         "cut_short": sum(int(r["cut_short"]) for r in rows), "sensitivity": {}, "bridge": bridge(rows, Y)}
+         "cut_short": sum(int(r["cut_short"]) for r in rows), "one_model_alone": alone(Y, spelled or {}), "sensitivity": {}, "bridge": bridge(rows, Y)}
     for k, m in enumerate(K.MODELS):
         v["sensitivity"][f"without {m}"] = tests({c: (a, np.delete(y, k, axis=2), q) for c, (a, y, q) in Y.items()})
     for j, a in enumerate(K.SETS):
         v["sensitivity"][f"without the questions of set {a}"] = tests({c: (b, y[:, q != j], q[q != j]) for c, (b, y, q) in Y.items()})
+    v["sensitivity"]["without a model's answers to its own maker's questions"] = {k: x for k, x in tests(own_out(Y)).items() if k != "H_One"}
     marked = {c: (a, y, q, [i for i, b in enumerate(a) if (c, b) not in (ties or {})]) for c, (a, y, q) in Y.items()}
     v["sensitivity"]["without the marked brands"] = tests({c: ([a[i] for i in k], y[k], q) for c, (a, y, q, k) in marked.items()})
     v["sensitivity"]["first group if authors differ twice as much"] = {c: [show(a[i]) for i in G.first_group(y, q, 0.125)] for c, (a, y, q) in Y.items()}
-    return v, table(Y, ties or {}), usable
+    return v, table(Y, ties or {}, spelled), usable
 
 
 def read(p):
@@ -190,13 +240,14 @@ def main(a):
         sys.exit("REFUSED: the result exists. It is scored once")
     joins = {(r["category"], "~" + r["name"].lstrip("~")): r["brand"] for r in read(JOINS)} if JOINS.exists() else {}
     ties = {(r["category"], r["brand"]): r["mark"] for r in read(K.PREREG / "ties_v0_80.csv")}
-    v, T, usable = score(joined(read(CODED), joins), ties)
+    rows = read(CODED)
+    v, T, usable = score(joined(rows, joins), ties, spellings(rows, joins))
     OUT.write_text(json.dumps(v, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     if v["tests"]:
         write(K.DATA / "table_v0_80.csv", T)
-        (K.DATA / "table_v0_80.md").write_text(markdown(T, usable, v["tests"]["H_Holds"]["label"] == "CONFIRMED"), encoding="utf-8")
-        for k, x in v["tests"].items():
-            print(k, x["label"])
+        (K.DATA / "table_v0_80.md").write_text(markdown(T, usable, printed(v["tests"])), encoding="utf-8")
+        for k in ("H_NumberOne", "H_One", "check_holds"):
+            print(k, v["tests"][k]["label"])
 
 
 if __name__ == "__main__":

@@ -23,6 +23,7 @@ CATEGORIES = {
     "coffee": ("Packaged coffee", "packaged coffee brands", "coffee"), "dogfood": ("Dog food", "dog food brands", "dog food"),
     "hotels": ("Hotel chains", "hotel chains", "hotels"), "airlines": ("Airlines", "airlines", "airlines"),
     "insurance": ("Car insurance", "car insurance companies", "car insurance"), "chocolate": ("Chocolate", "chocolate brands", "chocolate")}
+OWN_SETS = {"claude-fable-5-2": ("grid", "claude"), "gpt-6-astra": ("openai",), "gemini-4-carbon": ("google",)}      # questions that come from the maker of the model
 SETS = ["grid", "claude", "openai", "google"]      # who wrote the questions: a rule and a draw; a Claude model; an OpenAI model; a Google model
 PER_SET = 12
 N_MAIN = len(SETS) * PER_SET                       # 48 questions a category
@@ -45,11 +46,12 @@ N_CALLS = N_PROBES * len(MODELS)                            # 2,448
 MAX_BATCH = 70
 
 MIN_ANSWERED = 0.90                                # of each model's calls in a category, else the category isn't printed
-MIN_CATEGORIES = 14                                # with fewer usable categories the three tests are UNDETERMINED
-HOLDS, ONE = 0.70, 0.50                            # bars of H_Holds and H_One
-FAVORITE_YES, FAVORITE_NO = 0.75, 0.25             # H_Favorite: 12 of 16 or more; 4 of 16 or fewer
+MIN_CATEGORIES = 14                                # with fewer usable categories the tests are UNDETERMINED
+NUMBER_ONE, HOLDS, ONE = 0.80, 0.70, 0.50           # bars of H_NumberOne, of the printing check and of H_One
+HOLDS_HERE = 0.75                                  # a category whose own value is lower gets no top group
+MAX_RESERVE = 2                                    # categories a set may take from the reserve list
 SEED_GRID, SEED_ORDER = 800010, 800011
-PAUSE_USD, STOP_USD = 38.0, 50.0
+PAUSE_USD, STOP_USD = 38.0, 47.0                   # with the $3 limit for writing the questions, $50 at most
 WINDOW_START = datetime(2026, 12, 26, 0, 0, 0, tzinfo=timezone.utc)
 WINDOW_HARD_END = datetime(2027, 1, 1, 5, 59, 59, tzinfo=timezone.utc)      # Thu 2026-12-31 23:59:59 US Central
 

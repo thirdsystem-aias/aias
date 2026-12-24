@@ -1,24 +1,133 @@
 category,brand,mark,why
-skincare,Eucerin,†,agency
-skincare,NIVEA,†,agency
-hotels,Choice Hotels,†,agency
-hotels,IHG,†‡,agency and supply
-hotels,Hilton,‡,supply
-hotels,Marriott,‡,supply
-insurance,Nationwide,†,agency
-airlines,American Airlines,‡,supply
-running,Adidas,†,agency
-running,Puma,†,agency
-jackets,Adidas,†,agency
-luggage,Samsonite,†,agency
-luggage,American Tourister,†,agency (same owner as Samsonite)
-luggage,TUMI,†,agency (same owner as Samsonite)
-coffee,Dunkin',†,agency
-coffee,Starbucks,†,agency
-mattresses,IKEA,†,agency
-cookware,IKEA,†,agency
-jeans,Target,‡,sells the group's products
-skincare,Cetaphil,†,agency (Galderma)
-skincare,Differin,†,agency (Galderma)
-insurance,Plymouth Rock,†,agency
-luggage,Béis,†,agency (owned by Samsonite since October 2026)
+skincare,Cetaphil,†,"brand named: Barbarian, global digital agency (2020). Owner Galderma named: McKinney, 2025 to current"
+skincare,Differin,†,"owner named: Galderma, McKinney, 2025 to current"
+skincare,Alastin,†,"owner named: Galderma, McKinney, 2025 to current"
+skincare,Eucerin,†,"brand named: Iris and Cheil agencies, search marketing"
+skincare,NIVEA,†,"brand named: Iris and Cheil agencies, search marketing"
+skincare,Aquaphor,†,owner named: Beiersdorf
+skincare,La Prairie,†,owner named: Beiersdorf
+skincare,Coppertone,†,owner named: Beiersdorf
+skincare,Chantecaille,†,owner named: Beiersdorf
+skincare,Laneige,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+skincare,Innisfree,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+skincare,COSRX,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+skincare,Sulwhasoo,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+skincare,AESTURA,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+makeup,Moira,†,"brand named: Cheil, 2024 to current (one directory)"
+makeup,Laneige,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+makeup,Innisfree,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+makeup,Etude,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+shampoo,Olaplex,†,"owner named: Henkel, on a list of brands without dates"
+shampoo,Not Your Mother's,†,"owner named: Henkel, on a list of brands without dates"
+shampoo,Schwarzkopf,†,"owner named: Henkel, on a list of brands without dates"
+shampoo,got2b,†,"owner named: Henkel, on a list of brands without dates"
+shampoo,Mise en Scene,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+shampoo,Ryo,‡,"owner named: Amorepacific, skin analysis in a Samsung mirror (2026)"
+cookware,Cuisinart,†,"brand named: Attention Arc, 2020 to current"
+cookware,IKEA,†,"brand named: Iris, 2016 to current (one directory)"
+mattresses,IKEA,†,"brand named: Iris, 2016 to current (one directory)"
+cookware,Kirkland Signature,‡,"owner named: Costco, sells Samsung products"
+luggage,Kirkland Signature,‡,"owner named: Costco, sells Samsung products"
+coffee,Kirkland Signature,‡,"owner named: Costco, sells Samsung products"
+dogfood,Kirkland Signature,‡,"owner named: Costco, sells Samsung products"
+chocolate,Kirkland Signature,‡,"owner named: Costco, sells Samsung products"
+jeans,Kirkland Signature,‡,"owner named: Costco, sells Samsung products"
+mattresses,Kirkland Signature,‡,"owner named: Costco, sells Samsung products"
+mattresses,Novaform,‡,sold as a Costco brand; Costco sells Samsung products
+jeans,Walmart,‡,Walmart sells Samsung products
+jeans,Time and Tru,‡,Walmart sells Samsung products
+coffee,Great Value,‡,"owner named: Walmart, sells Samsung products"
+jeans,Target,‡,sells Samsung products
+coffee,Archer Farms,‡,"owner named: Target, sells Samsung products"
+coffee,Good & Gather,‡,"owner named: Target, sells Samsung products"
+luggage,Samsonite,†,"brand named: Iris, 2021 to current"
+luggage,American Tourister,†,owner named: Samsonite
+luggage,TUMI,†,owner named: Samsonite
+luggage,Béis,†,owner named: Samsonite
+luggage,Gregory,†,owner named: Samsonite
+luggage,High Sierra,†,owner named: Samsonite
+luggage,Lipault,†,owner named: Samsonite
+luggage,Hartmann,†,owner named: Samsonite
+luggage,Patagonia,‡,brand named: joint work with Samsung Electronics on microfibers
+jackets,Patagonia,‡,brand named: joint work with Samsung Electronics on microfibers
+jackets,Adidas,†,"brand named: Iris, 2002 to 2025"
+running,Adidas,†,"brand named: Iris, 2002 to 2025"
+running,Puma,†,"brand named: McKinney, Run/Train since March 2023"
+running,Mizuno,†,"brand named: McKinney, about 2012 to 2014"
+coffee,Dunkin',†,brand named on a list without dates
+coffee,Starbucks,†,"brand named: Iris, 2017 to 2023 (one directory)"
+coffee,Nescafé,†,"owner named: Nestlé, client without a date (one encyclopedia)"
+coffee,Nespresso,†,"owner named: Nestlé, client without a date (one encyclopedia)"
+coffee,Seattle's Best,†,"owner named: Nestlé, client without a date (one encyclopedia)"
+dogfood,Purina,†,"owner named: Nestlé, client without a date (one encyclopedia)"
+dogfood,Purina Pro Plan,†,"owner named: Nestlé, client without a date (one encyclopedia)"
+dogfood,Purina ONE,†,"owner named: Nestlé, client without a date (one encyclopedia)"
+dogfood,Beneful,†,"owner named: Nestlé, client without a date (one encyclopedia)"
+dogfood,Merrick,†,"owner named: Nestlé, client without a date (one encyclopedia)"
+chocolate,Nestlé,†,brand named: client without a date (one encyclopedia)
+hotels,IHG,†‡,"brand named: Iris, 2008 to current; uses Samsung products"
+hotels,Holiday Inn,†‡,owner named: IHG
+hotels,Holiday Inn Express,†‡,owner named: IHG
+hotels,Crowne Plaza,†‡,owner named: IHG
+hotels,InterContinental,†‡,owner named: IHG
+hotels,Kimpton,†‡,owner named: IHG
+hotels,Staybridge Suites,†‡,owner named: IHG
+hotels,Candlewood Suites,†‡,owner named: IHG
+hotels,Hotel Indigo,†‡,owner named: IHG
+hotels,avid,†‡,owner named: IHG
+hotels,EVEN,†‡,owner named: IHG
+hotels,Regent,†‡,owner named: IHG
+hotels,Six Senses,†‡,owner named: IHG
+hotels,Choice Hotels,†,"brand named: McKinney, 2019 to 2024"
+hotels,Comfort Inn,†,owner named: Choice Hotels (in the Americas)
+hotels,Comfort Suites,†,owner named: Choice Hotels (in the Americas)
+hotels,Quality Inn,†,owner named: Choice Hotels (in the Americas)
+hotels,Cambria,†,owner named: Choice Hotels (in the Americas)
+hotels,Ascend Hotel Collection,†,owner named: Choice Hotels (in the Americas)
+hotels,Clarion,†,owner named: Choice Hotels (in the Americas)
+hotels,Econo Lodge,†,owner named: Choice Hotels (in the Americas)
+hotels,Rodeway Inn,†,owner named: Choice Hotels (in the Americas)
+hotels,Sleep Inn,†,owner named: Choice Hotels (in the Americas)
+hotels,MainStay Suites,†,owner named: Choice Hotels (in the Americas)
+hotels,Radisson,†,owner named: Choice Hotels (in the Americas)
+hotels,Country Inn & Suites,†,owner named: Choice Hotels (in the Americas)
+hotels,Hilton,‡,uses Samsung products
+hotels,Hilton Garden Inn,‡,owner named: Hilton
+hotels,Hampton,‡,owner named: Hilton
+hotels,DoubleTree,‡,owner named: Hilton
+hotels,Embassy Suites,‡,owner named: Hilton
+hotels,Homewood Suites,‡,owner named: Hilton
+hotels,Home2 Suites,‡,owner named: Hilton
+hotels,Tru by Hilton,‡,owner named: Hilton
+hotels,Waldorf Astoria,‡,owner named: Hilton
+hotels,Conrad,‡,owner named: Hilton
+hotels,Canopy by Hilton,‡,owner named: Hilton
+hotels,Graduate,‡,owner named: Hilton
+hotels,Curio Collection,‡,owner named: Hilton
+hotels,Tapestry Collection,‡,owner named: Hilton
+hotels,Motto,‡,owner named: Hilton
+hotels,Signia,‡,owner named: Hilton
+hotels,Marriott,‡,uses Samsung products
+hotels,JW Marriott,‡,owner named: Marriott
+hotels,Courtyard by Marriott,‡,owner named: Marriott
+hotels,Fairfield by Marriott,‡,owner named: Marriott
+hotels,Residence Inn,‡,owner named: Marriott
+hotels,Ritz-Carlton,‡,owner named: Marriott
+hotels,Westin,‡,owner named: Marriott
+hotels,Sheraton,‡,owner named: Marriott
+hotels,Aloft,‡,owner named: Marriott
+hotels,Moxy,‡,owner named: Marriott
+hotels,SpringHill Suites,‡,owner named: Marriott
+hotels,St. Regis,‡,owner named: Marriott
+hotels,W Hotels,‡,owner named: Marriott
+hotels,Renaissance,‡,owner named: Marriott
+hotels,Le Méridien,‡,owner named: Marriott
+hotels,AC Hotels,‡,owner named: Marriott
+hotels,Autograph Collection,‡,owner named: Marriott
+hotels,TownePlace Suites,‡,owner named: Marriott
+hotels,Element,‡,owner named: Marriott
+hotels,Four Points,‡,owner named: Marriott
+hotels,EDITION,‡,owner named: Marriott
+airlines,American Airlines,‡,uses Samsung products
+insurance,Nationwide,†,"brand named: McKinney, 2009 to 2016"
+insurance,Plymouth Rock,†,"brand named: McKinney, 2025 to current"

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """build_questions_v0_80.py -- the questions, before any answer exists. Four sets of 12 a category, and today's six as a bridge.
 
-  --write       prereg/probes_v0_80.jsonl and questions_v0_80.md. Sets "openai" and "google" come from prereg/written_v0_80.json if that
-                file is there (write_questions_v0_80.py), else from the two reserve lists below, and the file says which
+  --write       prereg/probes_v0_80.jsonl and questions_v0_80.md. Sets "openai" and "google" come from prereg/written_v0_80.json
+                (write_questions_v0_80.py): the first 12 that prereg/refused_v0_80.csv (set,category,question,reason) doesn't refuse.
+                Where a category has fewer than 12, the reserve list below takes the place of the set, and the file says so
+  --lockable    exit 1 unless both models wrote their sets, with at most two categories a set from the reserve list, and the files are up to date
 Set "grid": for each of the 4 needs, 3 questions in which every occasion, budget, buyer and wording comes up once (seed 800010).
 """
+import csv
 import json
 import random
 import sys
@@ -52,11 +55,13 @@ def grid():
 def questions():
     f = K.PREREG / "written_v0_80.json"
     written = json.loads(f.read_text(encoding="utf-8"))["questions"] if f.exists() else {}
+    r = K.PREREG / "refused_v0_80.csv"
+    refused = {(x["set"], x["category"], x["question"]) for x in csv.DictReader(r.read_text(encoding="utf-8").splitlines())} if r.exists() else set()
     G, out, source = grid(), [], {}
     for c, (_, what, _f) in K.CATEGORIES.items():
         sets = {"grid": G[c], "claude": [t.format(what=what) + CLAUDE_END for t in CLAUDE]}
         for s in ("openai", "google"):
-            got = written.get(s, {}).get(c, [])
+            got = [q for q in written.get(s, {}).get(c, []) if (s, c, q) not in refused][:K.PER_SET]
             source[f"{c}/{s}"] = "written by the model" if len(got) == K.PER_SET else "reserve list"
             sets[s] = [ended(q) for q in (got if len(got) == K.PER_SET else [t.format(what=what) for t in RESERVE[s]])]
         for s in K.SETS:
@@ -72,7 +77,18 @@ def questions():
     return out, source
 
 
+def lockable():
+    q, source = questions()
+    n = {s: sum(v == "reserve list" for k, v in source.items() if k.endswith("/" + s)) for s in ("openai", "google")}
+    same = (K.PREREG / "probes_v0_80.jsonl").read_text(encoding="utf-8") == "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in q)
+    return same and max(n.values()) <= K.MAX_RESERVE, n
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--lockable"]:
+        ok, n = lockable()
+        print("the study can be locked" if ok else "NO LOCK", "; categories from the reserve list:", n)
+        sys.exit(0 if ok else 1)
     if sys.argv[1:] != ["--write"]:
         sys.exit(__doc__)
     q, source = questions()

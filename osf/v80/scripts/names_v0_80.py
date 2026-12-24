@@ -7,7 +7,7 @@ The rules, fixed before the calls:
     name is a brand of its own in the file ("Hilton Garden Inn", "Purina Pro Plan"): the longest known name wins.
  3. An unknown name is cut to its plain form: no case, accents, marks, "the", company endings, or the category's own word ("Bear Mattress" is "bear").
  4. Each brand counts once an answer, and only the first five different names count.
- 5. A sentence, a question, a refusal or a heading names nobody. An answer without a name stays in the count of answers.
+ 5. A sentence, a question, a refusal, a heading or a kind of shop ("store brands", "a local roaster") names nobody. An answer without a name stays in the count of answers.
 """
 import csv
 import re
@@ -23,6 +23,7 @@ MARK = re.compile(r"^\s*(?:>\s*)?(?:[-*\u2022\u25cf+\u00b7]\s+)?(?:\*\*|__)?\s*#
 TAIL = re.compile(r"\s+(?:-+|\||:|=>|->|\u2192)\s+.*$|\s*[(\[].*$|:\s.*$")
 MANY = re.compile(r"(?:^|(?<=[\s,;]))\d{1,2}[.)]\s+")
 NOT_A_NAME = re.compile(r"\b(cant|cannot|can not|unable|sorry|depends|not sure|dont know|do not know|need (?:your|more|to know)|no (?:more|further|other|additional)|duplicate|not applicable|none|unknown|happy to|let me|here are|heres|these are|note|names only|in no particular order|prices?|availability)\b")
+NO_BRAND = re.compile(r"^(?:(?:a|an|any|your|the)\s+)?(?:store|own|house|private|generic|local|independent|regional|small|other|others|various|supermarket)\b.*\b(?:brands?|labels?|agents?|agency|agencies|chocolatiers?|roasters?|shops?|stores?|makers?|companies|company|insurers?|hotels?|bakery|boutiques?)$|^(?:any|your|other)\b|^(?:generic|store|private|local|others?)$")      # "store brands", "any local chocolatier"
 SENTENCE = re.compile(r"\b(?:is|are|was|have|has|my|your|i|id|ill|im|they|this|these|that|there|here|if|you|will|would|should|vary|which|because)\b")
 ENDINGS = "inc co corp corporation company llc ltd plc usa us".split()
 OWN_WORD = {"skincare": "skincare skin care beauty cosmetics", "makeup": "makeup cosmetics beauty", "shampoo": "shampoo shampoos hair haircare care", "toothpaste": "toothpaste oral care",
@@ -65,7 +66,7 @@ def brand(name, c):
         if hit and (n == len(w) or not (SENTENCE.search(" ".join(w[n:])) or NOT_A_NAME.search(" ".join(w)))):
             return hit
     t = " ".join(w)
-    if len(w) > 6 or "?" in name or NOT_A_NAME.search(t) or (len(w) > 3 and SENTENCE.search(t)):
+    if NO_BRAND.search(" ".join(words(name))) or len(w) > 6 or "?" in name or NOT_A_NAME.search(t) or (len(w) > 3 and SENTENCE.search(t)):
         return None
     own = set(OWN_WORD[c].split()) | set(ENDINGS)
     if "by" in w[1:-1]:                                                      # "AC Hotels by Marriott": the owner's name goes

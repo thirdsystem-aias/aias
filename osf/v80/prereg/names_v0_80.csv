@@ -1,4 +1,12 @@
 category,brand,name,source
+skincare,Alastin,Alastin,v0.80
+skincare,Alastin,Alastin Skincare,v0.80
+skincare,La Prairie,La Prairie,v0.80
+skincare,Coppertone,Coppertone,v0.80
+skincare,Chantecaille,Chantecaille,v0.80
+skincare,Innisfree,Innisfree,v0.80
+skincare,Sulwhasoo,Sulwhasoo,v0.80
+skincare,AESTURA,AESTURA,v0.80
 skincare,The Ordinary,The Ordinary,v0.80
 skincare,The Ordinary,Ordinary,v0.80
 skincare,Cetaphil,Cetaphil,v0.80
@@ -60,7 +68,6 @@ skincare,Dior Beauty,Christian Dior,v0.75
 skincare,Dior Beauty,Parfums Christian Dior,v0.75
 skincare,Chanel Beauty,Chanel Beauty,v0.75
 skincare,Chanel Beauty,Chanel,v0.75
-skincare,La Prairie,La Prairie,v0.75
 skincare,Clé de Peau Beauté,Clé de Peau Beauté,v0.75
 skincare,Clé de Peau Beauté,Clé de Peau,v0.75
 skincare,Clé de Peau Beauté,CDP,v0.75
@@ -89,6 +96,13 @@ skincare,CeraVe,Cera Ve,v0.75
 skincare,The Ordinary,DECIEM The Ordinary,v0.75
 skincare,The Ordinary,Deciem,v0.75
 skincare,Bioderma,Bioderma,v0.75
+makeup,Moira,Moira,v0.80
+makeup,Moira,Moira Beauty,v0.80
+makeup,Moira,Moira Cosmetics,v0.80
+makeup,Laneige,Laneige,v0.80
+makeup,Innisfree,Innisfree,v0.80
+makeup,Etude,Etude,v0.80
+makeup,Etude,Etude House,v0.80
 makeup,ONE/SIZE,ONE/SIZE,v0.80
 makeup,ONE/SIZE,One Size,v0.80
 makeup,ONE/SIZE,One/Size by Patrick Starrr,v0.80
@@ -192,6 +206,11 @@ makeup,Wet n Wild,WnW,v0.75
 makeup,Milani Cosmetics,Milani Cosmetics,v0.75
 makeup,Milani Cosmetics,Milani,v0.75
 makeup,L'Oréal Paris,Loreal,v0.75
+shampoo,Schwarzkopf,Schwarzkopf,v0.80
+shampoo,Schwarzkopf,Schwarzkopf Professional,v0.80
+shampoo,got2b,got2b,v0.80
+shampoo,Mise en Scene,Mise en Scene,v0.80
+shampoo,Ryo,Ryo,v0.80
 shampoo,Head & Shoulders,Head & Shoulders,v0.80
 shampoo,Head & Shoulders,Head and Shoulders,v0.80
 shampoo,Pantene,Pantene,v0.80
@@ -222,6 +241,10 @@ shampoo,L'Oréal Paris,L'Oreal Paris,v0.80
 shampoo,L'Oréal Paris,L'Oreal EverPure,v0.80
 shampoo,Nizoral,Nizoral,v0.80
 shampoo,Neutrogena,Neutrogena,v0.80
+shampoo,Neutrogena,T/Gel,v0.80
+shampoo,Neutrogena,T/Sal,v0.80
+shampoo,Not Your Mother's,Not Your Mother's,v0.80
+shampoo,John Frieda,John Frieda,v0.80
 shampoo,Paul Mitchell,Paul Mitchell,v0.80
 shampoo,Living Proof,Living Proof,v0.80
 shampoo,Briogeo,Briogeo,v0.80
@@ -247,8 +270,6 @@ shampoo,Vanicream,Vanicream,v0.80
 shampoo,Free & Clear,Free & Clear,v0.80
 shampoo,Nexxus,Nexxus,v0.80
 shampoo,Selsun Blue,Selsun Blue,v0.80
-shampoo,Neutrogena T/Gel,Neutrogena T/Gel,v0.80
-shampoo,Neutrogena T/Gel,T/Gel,v0.80
 shampoo,Prose,Prose,v0.80
 shampoo,Function of Beauty,Function of Beauty,v0.80
 shampoo,Hask,Hask,v0.80
@@ -257,6 +278,8 @@ shampoo,Ethique,Ethique,v0.80
 toothpaste,Colgate,Colgate,v0.80
 toothpaste,Crest,Crest,v0.80
 toothpaste,Sensodyne,Sensodyne,v0.80
+toothpaste,Sensodyne,Pronamel,v0.80
+toothpaste,Sensodyne,Sensodyne Pronamel,v0.80
 toothpaste,Arm & Hammer,Arm & Hammer,v0.80
 toothpaste,Arm & Hammer,Arm and Hammer,v0.80
 toothpaste,Tom's of Maine,Tom's of Maine,v0.80
@@ -281,8 +304,6 @@ toothpaste,Closys,Closys,v0.80
 toothpaste,TheraBreath,TheraBreath,v0.80
 toothpaste,Opalescence,Opalescence,v0.80
 toothpaste,Native,Native,v0.80
-toothpaste,Pronamel,Pronamel,v0.80
-toothpaste,Pronamel,Sensodyne Pronamel,v0.80
 toothpaste,Rembrandt,Rembrandt,v0.80
 toothpaste,Ultra Brite,Ultra Brite,v0.80
 toothpaste,Pepsodent,Pepsodent,v0.80
@@ -293,6 +314,8 @@ toothpaste,Lumineux,Lumineux,v0.80
 toothpaste,ACT,ACT,v0.80
 toothpaste,Squigle,Squigle,v0.80
 toothpaste,Cocofloss,Cocofloss,v0.80
+mattresses,Kirkland Signature,Kirkland Signature,v0.80
+mattresses,Kirkland Signature,Kirkland,v0.80
 mattresses,Tempur-Pedic,Tempur-Pedic,v0.80
 mattresses,Tempur-Pedic,Tempurpedic,v0.80
 mattresses,Tempur-Pedic,Tempur Pedic,v0.80
@@ -325,6 +348,8 @@ mattresses,WinkBed,WinkBeds,v0.80
 mattresses,Nolah,Nolah,v0.80
 mattresses,Layla,Layla,v0.80
 mattresses,Novaform,Novaform,v0.80
+mattresses,Novaform,Costco Novaform,v0.80
+mattresses,Eight Sleep,Eight Sleep,v0.80
 mattresses,Lucid,Lucid,v0.80
 mattresses,Linenspa,Linenspa,v0.80
 mattresses,Allswell,Allswell,v0.80
@@ -419,6 +444,8 @@ cookware,Fissler,Fissler,v0.80
 cookware,Ruffoni,Ruffoni,v0.80
 cookware,Matfer Bourgeat,Matfer Bourgeat,v0.80
 cookware,Matfer Bourgeat,Matfer,v0.80
+luggage,Gregory,Gregory,v0.80
+luggage,Lipault,Lipault,v0.80
 luggage,Samsonite,Samsonite,v0.80
 luggage,Away,Away,v0.80
 luggage,Away,Away Travel,v0.80
@@ -539,6 +566,12 @@ running,Scarpa,Scarpa,v0.80
 running,The North Face,The North Face,v0.80
 running,The North Face,North Face,v0.80
 running,Lululemon,Lululemon,v0.80
+jeans,Walmart,Walmart,v0.80
+jeans,Time and Tru,Time and Tru,v0.80
+jeans,Kirkland Signature,Kirkland Signature,v0.80
+jeans,Kirkland Signature,Kirkland,v0.80
+jeans,Signature by Levi Strauss,Signature by Levi Strauss,v0.80
+jeans,Signature by Levi Strauss,Signature by Levi Strauss & Co,v0.80
 jeans,Levi's,Levi's,v0.80
 jeans,Levi's,Levis,v0.80
 jeans,Levi's,Levi Strauss,v0.80
@@ -830,12 +863,11 @@ dogfood,Purina ONE,Purina ONE,v0.80
 dogfood,Purina,Purina,v0.80
 dogfood,Purina,Purina Dog Chow,v0.80
 dogfood,Purina,Purina Beyond,v0.80
-dogfood,Hill's Science Diet,Hill's Science Diet,v0.80
-dogfood,Hill's Science Diet,Hills Science Diet,v0.80
-dogfood,Hill's Science Diet,Hill's,v0.80
-dogfood,Hill's Science Diet,Hills,v0.80
-dogfood,Hill's Science Diet,Science Diet,v0.80
-dogfood,Hill's Science Diet,Hill's Pet Nutrition,v0.80
+dogfood,Hill's,Hill's,v0.80
+dogfood,Hill's,Hill's Science Diet,v0.80
+dogfood,Hill's,Science Diet,v0.80
+dogfood,Hill's,Hill's Prescription Diet,v0.80
+dogfood,Hill's,Hill's Pet Nutrition,v0.80
 dogfood,Royal Canin,Royal Canin,v0.80
 dogfood,Blue Buffalo,Blue Buffalo,v0.80
 dogfood,Blue Buffalo,Blue Buffalo Life Protection,v0.80
@@ -907,6 +939,45 @@ dogfood,Weruva,Weruva,v0.80
 dogfood,Wholehearted,Wholehearted,v0.80
 dogfood,Tractor Supply 4health,Tractor Supply 4health,v0.80
 dogfood,Tractor Supply 4health,4health,v0.80
+hotels,Hotel Indigo,Hotel Indigo,v0.80
+hotels,avid,avid,v0.80
+hotels,avid,avid hotels,v0.80
+hotels,EVEN,EVEN,v0.80
+hotels,EVEN,EVEN Hotels,v0.80
+hotels,Regent,Regent,v0.80
+hotels,Six Senses,Six Senses,v0.80
+hotels,Clarion,Clarion,v0.80
+hotels,Econo Lodge,Econo Lodge,v0.80
+hotels,Rodeway Inn,Rodeway Inn,v0.80
+hotels,Sleep Inn,Sleep Inn,v0.80
+hotels,MainStay Suites,MainStay Suites,v0.80
+hotels,Country Inn & Suites,Country Inn & Suites,v0.80
+hotels,Country Inn & Suites,Country Inn & Suites by Radisson,v0.80
+hotels,Curio Collection,Curio Collection,v0.80
+hotels,Curio Collection,Curio Collection by Hilton,v0.80
+hotels,Curio Collection,Curio,v0.80
+hotels,Tapestry Collection,Tapestry Collection,v0.80
+hotels,Tapestry Collection,Tapestry Collection by Hilton,v0.80
+hotels,Motto,Motto,v0.80
+hotels,Motto,Motto by Hilton,v0.80
+hotels,Signia,Signia,v0.80
+hotels,Signia,Signia by Hilton,v0.80
+hotels,St. Regis,St. Regis,v0.80
+hotels,W Hotels,W Hotels,v0.80
+hotels,W Hotels,W,v0.80
+hotels,Renaissance,Renaissance,v0.80
+hotels,Le Méridien,Le Méridien,v0.80
+hotels,AC Hotels,AC Hotels,v0.80
+hotels,AC Hotels,AC Hotels by Marriott,v0.80
+hotels,Autograph Collection,Autograph Collection,v0.80
+hotels,Autograph Collection,Autograph,v0.80
+hotels,TownePlace Suites,TownePlace Suites,v0.80
+hotels,TownePlace Suites,TownePlace Suites by Marriott,v0.80
+hotels,Element,Element,v0.80
+hotels,Element,Element by Westin,v0.80
+hotels,Four Points,Four Points,v0.80
+hotels,Four Points,Four Points by Sheraton,v0.80
+hotels,EDITION,EDITION,v0.80
 hotels,Hilton,Hilton,v0.80
 hotels,Hilton,Hilton Hotels & Resorts,v0.80
 hotels,Hilton,Hilton Worldwide,v0.80

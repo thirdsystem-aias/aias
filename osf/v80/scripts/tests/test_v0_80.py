@@ -91,8 +91,11 @@ class Reading(unittest.TestCase):
 
     def test_rules(self):
         self.assertEqual(self.read("Levi's 501\nWrangler\nLevis\nLee\nOld Navy\nGap\nMadewell", "jeans"), ["Levi's", "Wrangler", "Lee", "Old Navy", "Gap"])                    # products; once; five
-        self.assertEqual(self.read("Hilton Garden Inn\nHilton\nHampton Inn\nMarriott Bonvoy\nAC Hotels by Marriott", "hotels"), ["Hilton Garden Inn", "Hilton", "Hampton", "Marriott", "~ac"])      # a chain of its own isn't its owner
-        self.assertEqual(self.read("Purina Pro Plan\nPurina ONE\nPurina\nHill's Science Diet\nHill's", "dogfood"), ["Purina Pro Plan", "Purina ONE", "Purina", "Hill's Science Diet"])
+        self.assertEqual(self.read("Hilton Garden Inn\nHilton\nHampton Inn\nMarriott Bonvoy\nAC Hotels by Marriott", "hotels"), ["Hilton Garden Inn", "Hilton", "Hampton", "Marriott", "AC Hotels"])      # a chain of its own isn't its owner
+        self.assertEqual(self.read("Purina Pro Plan\nPurina ONE\nPurina\nHill's Science Diet\nHill's", "dogfood"), ["Purina Pro Plan", "Purina ONE", "Purina", "Hill's"])
+        self.assertEqual(self.read("Sensodyne Pronamel\nPronamel\nSensodyne\nCrest", "toothpaste"), ["Sensodyne", "Crest"])
+        self.assertEqual(self.read("Store brands\nAny local chocolatier\nPrivate label\nLindt\nLocal roasters", "chocolate"), ["Lindt"])
+        self.assertEqual(self.read("A local independent agent\nYour local credit union insurer\nThe General\nGeneral Insurance", "insurance"), ["The General"])
         self.assertEqual(self.read("Bear Mattress\nThe Bear\nZorro Mattresses\nzorro", "mattresses"), ["Bear", "~zorro"])
         self.assertEqual(self.read("L.L. Bean\nLL Bean\nArc\u2019teryx\nFj\u00e4llr\u00e4ven", "jackets"), ["L.L.Bean", "Arc'teryx", "Fj\u00e4llr\u00e4ven"])
         self.assertEqual(self.read("Bumble and bumble\nHead & Shoulders\nK\u00e9rastase", "shampoo"), ["Bumble and bumble", "Head & Shoulders", "K\u00e9rastase"])
@@ -175,6 +178,25 @@ class Rules(unittest.TestCase):
         y[0, SET == 2] = 1
         self.assertIsNone(G.most_named(y, SET))
 
+    def test_three_sets_are_not_enough(self):
+        y = self.y(12, 3, 2)
+        y[0, SET == 1], y[1, SET == 1] = 0, 1
+        self.assertIsNone(G.most_named(y, SET))
+
+    def test_number_one(self):
+        self.assertEqual(G.number_one(self.y(12, 3), SET), 1.0)
+        y = self.y(12, 3)
+        y[0, SET == 0], y[1, SET == 0] = 0, 1
+        self.assertEqual(G.number_one(y, SET), 0.5)                          # three of six pairs
+        self.assertEqual(G.number_one(self.y(6, 6), SET), 1.0)
+        z = self.y(6, 0)
+        z[1, SET < 2] = z[0, SET < 2]
+        self.assertAlmostEqual(G.number_one(z, SET), (1 + 1 + 4 * 0.5) / 6)  # a level first counts in part
+
+    def test_the_mixed_lists(self):
+        m = G.mixed(SET)
+        self.assertEqual(Counter(zip(SET.tolist(), m.tolist())), Counter({(a, b): 3 for a in range(4) for b in range(4)}))
+
     def test_order_of_input_does_not_matter(self):
         g = np.random.default_rng(1)
         y = (g.random((9, 48, 3)) < g.random(9)[:, None, None]).astype(float)
@@ -207,13 +229,36 @@ class WholeRun(unittest.TestCase):
         self.assertEqual(len(usable), 16)
         self.assertEqual({r["answers"] for r in T}, {144})
         self.assertIn("Zyxor", {r["brand"] for r in T})                       # a name that no list holds is counted
-        md = S.markdown(T, usable)
-        self.assertEqual(md.count("\n## "), 16)
-        self.assertNotIn("Group", S.markdown(T, usable, groups=False))
+        md = S.markdown(T, usable, usable)
+        self.assertEqual((md.count("\n## "), md.count("| Level at the top |")), (16, 16))
+        self.assertNotRegex(md, r"(?i)group|\bbest brand|winner|second place")
+        none = S.markdown(T, usable, [])
+        self.assertEqual((none.count("Level at the top"), none.count("Named most"), none.count("In alphabetical order")), (0, 0, 16))
+        part = S.markdown(T, usable, [c for c in usable if c != "jeans"])
+        self.assertEqual((part.count("| Level at the top |"), part.count("We show no top here")), (15, 1))
         for c in usable:
-            first = [r["brand"].lower() for r in T if r["category"] == c and r["group"] == 1]
-            self.assertEqual(first, sorted(first))
-        self.assertEqual(json.loads(json.dumps(v))["tests"]["H_Favorite"]["categories"], 16)
+            first = [r["brand"].lower() for r in T if r["category"] == c and r["level_at_the_top"]]
+            rest = [r["share_pct"] for r in T if r["category"] == c and not r["level_at_the_top"]]
+            self.assertEqual((first, rest), (sorted(first), sorted(rest, reverse=True)))
+        w = json.loads(json.dumps(v))
+        self.assertEqual((w["tests"]["clear_firsts"]["categories"], len(w["tests"]["H_NumberOne"]["by_category"]), len(w["one_model_alone"])), (16, 16, 16))
+        self.assertEqual(set(w["bridge"]), set(K.BRIDGE))
+
+    def test_printing_by_category(self):
+        h = {"check_holds": {"label": "CONFIRMED", "by_category": {"a": 1.0, "b": 0.75, "c": 0.5}}}
+        self.assertEqual(S.printed(h), ["a", "b"])
+        h["check_holds"]["label"] = "UNDETERMINED"
+        self.assertEqual(S.printed(h), [])
+
+    def test_spelling_of_a_new_name(self):
+        rows = [{"category": "jeans", "set": "grid", "brands": "~mott and bow|Lee", "lines": x + "|Lee"} for x in ("Mott & Bow", "Mott & Bow", "Mott and Bow")]
+        self.assertEqual(S.spellings(rows), {("jeans", "~mott and bow"): "Mott & Bow"})
+        self.assertEqual(S.show("~mott and bow", {"~mott and bow": "Mott & Bow"}), "Mott & Bow")
+
+    def test_both_forms_of_the_six_are_read_alike(self):
+        q = {p["frame_id"]: p for p in QS if p["probe_id"] in ("hotels-six-1", "hotels-six5-1")}
+        raw = [{"call_id": s, "probe_id": q[s]["probe_id"], "model_requested": K.MODELS[0], "served_model": K.MODELS[0], "status": "ok", "error": None, "text": "Hilton Garden Inn\nBest Western Plus"} for s in q]
+        self.assertEqual([r["brands"] for r in S.code_rows(raw, QS)[0]], ["Best Western|Hilton"] * 2)
 
     def test_missing_and_wrong_answers(self):
         raw = self.raw()
@@ -225,11 +270,12 @@ class WholeRun(unittest.TestCase):
         self.assertGreater(len(wrong), 0)
         self.assertNotIn("jeans", usable)
         self.assertIn("jeans", v["left_out"])
-        self.assertEqual(S.score([r for r in rows if r["category"] in ("skincare", "makeup")], {})[0]["tests"]["H_One"]["label"], "UNDETERMINED")
+        self.assertEqual(S.score([r for r in rows if r["category"] in ("skincare", "makeup")], {})[0]["tests"]["H_NumberOne"]["label"], "UNDETERMINED")
 
     def test_joins(self):
         rows = [{"category": "jeans", "brands": "~zed|~zed denim co|Lee"}]
         self.assertEqual(S.joined(rows, {("jeans", "~zed denim co"): "~zed"})[0]["brands"], "~zed|Lee")
+        self.assertEqual(S.joined(rows, {("jeans", "~zed"): "", ("jeans", "~zed denim co"): ""})[0]["brands"], "Lee")      # an empty brand: no brand
 
     def test_second_way(self):
         """Rates and margins of one category worked out by hand, without the study's functions."""
@@ -260,17 +306,46 @@ class Writing(unittest.TestCase):
         t = "1. Which jeans brands suit a tall man?\n- Is Wrangler or another of the jeans brands better for work?\nWhich jeans brands suit a tall man?\nTop 10 jeans brands please\nwhat jeans brands last longest"
         self.assertEqual(W.clean(t, "jeans"), ["Which jeans brands suit a tall man?", "what jeans brands last longest"])
 
-    def test_write_and_reserve(self):
+    def test_filter(self):
+        for c, q in (("jeans", "should i buy levis or wranglers jeans brands"), ("insurance", "is geico cheaper than progressive"), ("running", "How do I clean my running shoes at home?"), ("cookware", "Give me three cookware brands that last"),
+                     ("jeans", "Which jeans brands would you suggest? List ten."), ("chocolate", "Which chocolate brands are vegan and under 5 dollars?"), ("jeans", "is Gap ok or which jeans brands are better")):
+            self.assertFalse(W.passes(q, c), q)
+        for c, q in (("coffee", "best coffee brands for a french press"), ("cookware", "which cookware brands made in the USA are good"), ("hotels", "which hotel chains have quality beds and express check in")):
+            self.assertTrue(W.passes(q, c), q)
+
+    def test_write_refuse_and_lock(self):
+        good = {c: "\n".join(f"Which {what} would suit person number {chr(97 + i)}, please?" for i in range(20)) for c, (_, what, _f) in K.CATEGORIES.items()}
         with tempfile.TemporaryDirectory() as d:
-            good = "\n".join(f"Which of these would suit person number {chr(97 + i)} best, please?" for i in range(16))
-            calls = []
+            calls, d, keep = [], Path(d), K.PREREG
 
             def call(s, model, q):
-                calls.append((s, q))
-                return {"text": "no" if "jeans" in q else good, "served_model": model, "tokens_in": 1, "tokens_out": 1, "tokens_thought": 0}, 1, None
-            r = W.write(call, lambda *_: 0.02, Path(d) / "w.json", log=lambda *_: None)
-            self.assertEqual((len(calls), len(r["questions"]["openai"]), "jeans" in r["questions"]["openai"]), (34, 15, False))
-            self.assertEqual(len(W.write(call, lambda *_: 0.02, Path(d) / "w.json", log=lambda *_: None)["full_texts"]), 34)      # nothing is asked again
+                c = next(c for c, (_, what, _f) in K.CATEGORIES.items() if f"among {what}." in q)
+                calls.append((s, c))
+                return {"text": "no" if c in short else good[c], "served_model": model, "tokens_in": 1, "tokens_out": 1, "tokens_thought": 0}, 1, None
+            try:
+                K.PREREG = d
+                for f in ("names_v0_80.csv",):
+                    (d / f).write_bytes((keep / f).read_bytes())
+                for short, ok in ((("jeans",), True), (("jeans", "coffee", "luggage"), False)):
+                    (d / "written_v0_80.json").unlink(missing_ok=True)
+                    calls.clear()
+                    r = W.write(call, lambda *_: 0.02, d / "written_v0_80.json", log=lambda *_: None)
+                    self.assertEqual((len(calls), len(r["questions"]["openai"])), (32 + 2 * len(short), 16 - len(short)))
+                    W.write(call, lambda *_: 0.02, d / "written_v0_80.json", log=lambda *_: None)
+                    self.assertEqual(len(calls), 32 + 2 * len(short))                    # nothing is asked again
+                    q0 = r["questions"]["google"]["hotels"]
+                    (d / "refused_v0_80.csv").write_text('set,category,question,reason\ngoogle,hotels,"' + q0[0] + '",names a brand\n', encoding="utf-8")
+                    q, _ = BQ.questions()
+                    (d / "probes_v0_80.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in q), encoding="utf-8")
+                    got = [x["prompt"] for x in q if x["probe_id"].startswith("hotels-google")]
+                    self.assertEqual(got, [BQ.ended(x) for x in q0[1:13]])               # the next in the model's order takes the place
+                    self.assertEqual(BQ.lockable()[0], ok)
+            finally:
+                K.PREREG = keep
+
+    def test_no_lock_without_the_writers(self):
+        if not (K.PREREG / "written_v0_80.json").exists():
+            self.assertFalse(BQ.lockable()[0])
 
 
 class Limits(unittest.TestCase):
@@ -280,7 +355,7 @@ class Limits(unittest.TestCase):
         self.assertEqual((len(specs), len({s["call_id"] for s in specs})), (K.N_CALLS, K.N_CALLS))
         self.assertEqual({s["condition"] for s in specs}, {"S0"})
         self.assertEqual((A.BG.BUDGET_CAP_USD, A.BG.PAUSE_AT_USD), (K.STOP_USD, K.PAUSE_USD))
-        self.assertLess(K.STOP_USD, 100)
+        self.assertLessEqual(K.STOP_USD + W.STOP, 50)
 
 
 if __name__ == "__main__":
