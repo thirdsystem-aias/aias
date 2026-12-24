@@ -1,0 +1,157 @@
+{
+ "rows": [
+  {
+   "model": "claude-opus-4-5",
+   "mode": "batch",
+   "calls": 360,
+   "input_tokens": 75,
+   "output_tokens": {
+    "low": 240,
+    "expected": 300,
+    "high": 600
+   },
+   "usd_per_million": [
+    2.5,
+    12.5
+   ],
+   "usd": {
+    "low": 1.15,
+    "expected": 1.42,
+    "high": 2.77
+   }
+  },
+  {
+   "model": "gpt-4o",
+   "mode": "standard",
+   "calls": 360,
+   "input_tokens": 65,
+   "output_tokens": {
+    "low": 240,
+    "expected": 300,
+    "high": 600
+   },
+   "usd_per_million": [
+    2.5,
+    10.0
+   ],
+   "usd": {
+    "low": 0.92,
+    "expected": 1.14,
+    "high": 2.22
+   }
+  },
+  {
+   "model": "gpt-4o-mini",
+   "mode": "standard",
+   "calls": 360,
+   "input_tokens": 65,
+   "output_tokens": {
+    "low": 290,
+    "expected": 360,
+    "high": 720
+   },
+   "usd_per_million": [
+    0.15,
+    0.6
+   ],
+   "usd": {
+    "low": 0.07,
+    "expected": 0.08,
+    "high": 0.16
+   }
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "mode": "standard",
+   "calls": 360,
+   "input_tokens": 65,
+   "output_tokens": {
+    "low": 960,
+    "expected": 1200,
+    "high": 2400
+   },
+   "usd_per_million": [
+    0.1,
+    0.4
+   ],
+   "usd": {
+    "low": 0.14,
+    "expected": 0.18,
+    "high": 0.35
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "mode": "batch",
+   "calls": 144,
+   "input_tokens": 90,
+   "output_tokens": {
+    "low": 550,
+    "expected": 700,
+    "high": 1300
+   },
+   "usd_per_million": [
+    4.0,
+    20.0
+   ],
+   "usd": {
+    "low": 1.64,
+    "expected": 2.07,
+    "high": 3.8
+   }
+  },
+  {
+   "model": "gpt-6-astra",
+   "mode": "standard",
+   "calls": 144,
+   "input_tokens": 65,
+   "output_tokens": {
+    "low": 330,
+    "expected": 450,
+    "high": 850
+   },
+   "usd_per_million": [
+    10.0,
+    50.0
+   ],
+   "usd": {
+    "low": 2.47,
+    "expected": 3.33,
+    "high": 6.21
+   }
+  },
+  {
+   "model": "gemini-4-carbon",
+   "mode": "standard",
+   "calls": 144,
+   "input_tokens": 75,
+   "output_tokens": {
+    "low": 1400,
+    "expected": 1800,
+    "high": 2900
+   },
+   "usd_per_million": [
+    4.0,
+    20.0
+   ],
+   "usd": {
+    "low": 4.08,
+    "expected": 5.23,
+    "high": 8.4
+   }
+  }
+ ],
+ "total": {
+  "low": 10.46,
+  "expected": 13.44,
+  "high": 23.9,
+  "central": 13.44
+ },
+ "older_models_only": {
+  "low": 2.28,
+  "expected": 2.82,
+  "high": 5.5
+ },
+ "pause_usd": 20.0,
+ "hard_stop_usd": 24.0
+}

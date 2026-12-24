@@ -1,0 +1,328 @@
+{
+ "worlds_a_row": 400,
+ "tuned": {
+  "level": -2.4,
+  "brand": 2.5,
+  "seat": 0.6,
+  "question": 1.5,
+  "cell": 1.5,
+  "jump": 1.1,
+  "jump_seat": 1.35,
+  "jump_question": 2.15,
+  "stretch": 1.0
+ },
+ "rows": {
+  "Like the archive: a brand's jump is partly its own, partly the question's": {
+   "H_Same_Jump": {
+    "mean": 0.7244195578462543,
+    "interval_holds_the_mean": 1.0,
+    "CONFIRMED": 0.885,
+    "UNDETERMINED": 0.115,
+    "FALSIFIED": 0.0,
+    "CONFIRMED_without_the_checks": 0.9475
+   },
+   "H_Bridge_24": {
+    "mean": 0.8271258835933062,
+    "interval_holds_the_mean": 0.9625,
+    "CONFIRMED": 0.9925,
+    "UNDETERMINED": 0.0075,
+    "FALSIFIED": 0.0
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": 0.17431651986214144,
+    "interval_holds_the_mean": 0.99,
+    "CONFIRMED": 0.18,
+    "UNDETERMINED": 0.82,
+    "FALSIFIED": 0.0
+   }
+  },
+  "Every brand's jump is the same whatever the question": {
+   "H_Same_Jump": {
+    "mean": 0.9167682645243402,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0,
+    "CONFIRMED_without_the_checks": 1.0
+   },
+   "H_Bridge_24": {
+    "mean": 0.9264478024023619,
+    "interval_holds_the_mean": 0.9475,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": 0.5705407059548184,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   }
+  },
+  "The jump depends more on the question than on the brand": {
+   "H_Same_Jump": {
+    "mean": 0.43030669921537296,
+    "interval_holds_the_mean": 1.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.985,
+    "FALSIFIED": 0.015,
+    "CONFIRMED_without_the_checks": 0.0275
+   },
+   "H_Bridge_24": {
+    "mean": 0.595324128592544,
+    "interval_holds_the_mean": 0.9975,
+    "CONFIRMED": 0.065,
+    "UNDETERMINED": 0.865,
+    "FALSIFIED": 0.07
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": -0.30198185089547636,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.5225,
+    "FALSIFIED": 0.4775
+   }
+  },
+  "The jump belongs to the question; no brand has one of its own": {
+   "H_Same_Jump": {
+    "mean": 0.2911915701234166,
+    "interval_holds_the_mean": 1.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.8875,
+    "FALSIFIED": 0.1125,
+    "CONFIRMED_without_the_checks": 0.0
+   },
+   "H_Bridge_24": {
+    "mean": 0.41867864131333976,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.345,
+    "FALSIFIED": 0.655
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": -0.5413592088148548,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.155,
+    "FALSIFIED": 0.845
+   }
+  },
+  "The six in use lean their own way: half of a brand's jump is shared": {
+   "H_Same_Jump": {
+    "mean": 0.405195357116953,
+    "interval_holds_the_mean": 0.9775,
+    "CONFIRMED": 0.0175,
+    "UNDETERMINED": 0.925,
+    "FALSIFIED": 0.0575,
+    "CONFIRMED_without_the_checks": 0.07
+   },
+   "H_Bridge_24": {
+    "mean": 0.8284201937102585,
+    "interval_holds_the_mean": 0.9825,
+    "CONFIRMED": 1.0,
+    "UNDETERMINED": 0.0,
+    "FALSIFIED": 0.0
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": -0.1690398578061668,
+    "interval_holds_the_mean": 0.99,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.5225,
+    "FALSIFIED": 0.4775
+   }
+  },
+  "The six in use jump one way and the other questions another": {
+   "H_Same_Jump": {
+    "mean": 0.09876334441025261,
+    "interval_holds_the_mean": 0.9825,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.21,
+    "FALSIFIED": 0.79,
+    "CONFIRMED_without_the_checks": 0.0
+   },
+   "H_Bridge_24": {
+    "mean": 0.8268992019368143,
+    "interval_holds_the_mean": 0.9925,
+    "CONFIRMED": 0.995,
+    "UNDETERMINED": 0.005,
+    "FALSIFIED": 0.0
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": -0.4395096372116589,
+    "interval_holds_the_mean": 0.985,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.0075,
+    "FALSIFIED": 0.9925
+   }
+  },
+  "Noise only: the newest models answer as the older ones do": {
+   "H_Same_Jump": {
+    "mean": -0.004086737902485819,
+    "interval_holds_the_mean": 1.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.22,
+    "FALSIFIED": 0.78,
+    "CONFIRMED_without_the_checks": 0.0
+   },
+   "H_Bridge_24": {
+    "mean": -0.03725471876733343,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.09,
+    "FALSIFIED": 0.91
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": -0.3225776790341033,
+    "interval_holds_the_mean": 1.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.2325,
+    "FALSIFIED": 0.7675
+   }
+  },
+  "Noise only, and the newest answers are two weeks older": {
+   "H_Same_Jump": {
+    "mean": -0.003948718202965882,
+    "interval_holds_the_mean": 0.9975,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.2475,
+    "FALSIFIED": 0.7525,
+    "CONFIRMED_without_the_checks": 0.0
+   },
+   "H_Bridge_24": {
+    "mean": 0.2489377405622439,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.1525,
+    "FALSIFIED": 0.8475
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": -0.24687176208100922,
+    "interval_holds_the_mean": 0.9975,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.2175,
+    "FALSIFIED": 0.7825
+   }
+  },
+  "Fame only: the newest models name the famous more and the others less": {
+   "H_Same_Jump": {
+    "mean": 0.661783717733891,
+    "interval_holds_the_mean": 0.9975,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0,
+    "CONFIRMED_without_the_checks": 0.8875
+   },
+   "H_Bridge_24": {
+    "mean": 0.7013536227721562,
+    "interval_holds_the_mean": 0.9925,
+    "CONFIRMED": 0.5525,
+    "UNDETERMINED": 0.4475,
+    "FALSIFIED": 0.0
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": 0.2267871030205339,
+    "interval_holds_the_mean": 1.0,
+    "CONFIRMED": 0.3,
+    "UNDETERMINED": 0.7,
+    "FALSIFIED": 0.0
+   }
+  },
+  "Fame only, the other way round": {
+   "H_Same_Jump": {
+    "mean": 0.7679821713602911,
+    "interval_holds_the_mean": 0.9975,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0,
+    "CONFIRMED_without_the_checks": 0.9975
+   },
+   "H_Bridge_24": {
+    "mean": 0.7965518237063354,
+    "interval_holds_the_mean": 0.9875,
+    "CONFIRMED": 0.9925,
+    "UNDETERMINED": 0.0075,
+    "FALSIFIED": 0.0
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": 0.36819374614653055,
+    "interval_holds_the_mean": 0.9975,
+    "CONFIRMED": 0.8925,
+    "UNDETERMINED": 0.1075,
+    "FALSIFIED": 0.0
+   }
+  },
+  "Fame only, in a different way in each category": {
+   "H_Same_Jump": {
+    "mean": 0.6960495497822666,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0,
+    "CONFIRMED_without_the_checks": 0.9325
+   },
+   "H_Bridge_24": {
+    "mean": 0.7269152077876092,
+    "interval_holds_the_mean": 0.985,
+    "CONFIRMED": 0.7525,
+    "UNDETERMINED": 0.2475,
+    "FALSIFIED": 0.0
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": 0.25207145169660117,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.4425,
+    "UNDETERMINED": 0.5575,
+    "FALSIFIED": 0.0
+   }
+  },
+  "Only OpenAI's jumps are the brands' own": {
+   "H_Same_Jump": {
+    "mean": 0.5476183944429235,
+    "interval_holds_the_mean": 1.0,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 1.0,
+    "FALSIFIED": 0.0,
+    "CONFIRMED_without_the_checks": 0.275
+   },
+   "H_Bridge_24": {
+    "mean": 0.682847671940277,
+    "interval_holds_the_mean": 0.99,
+    "CONFIRMED": 0.44,
+    "UNDETERMINED": 0.5575,
+    "FALSIFIED": 0.0025
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": -0.09811129205861274,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.0,
+    "UNDETERMINED": 0.89,
+    "FALSIFIED": 0.11
+   }
+  },
+  "Only makeup's jumps are the brands' own": {
+   "H_Same_Jump": {
+    "mean": 0.6347011260386077,
+    "interval_holds_the_mean": 0.9925,
+    "CONFIRMED": 0.0075,
+    "UNDETERMINED": 0.9925,
+    "FALSIFIED": 0.0,
+    "CONFIRMED_without_the_checks": 0.53
+   },
+   "H_Bridge_24": {
+    "mean": 0.7547723010660483,
+    "interval_holds_the_mean": 0.95,
+    "CONFIRMED": 0.715,
+    "UNDETERMINED": 0.2825,
+    "FALSIFIED": 0.0025
+   },
+   "H_Old_Bridge_Helps": {
+    "mean": -0.06143095083876042,
+    "interval_holds_the_mean": 0.995,
+    "CONFIRMED": 0.0025,
+    "UNDETERMINED": 0.95,
+    "FALSIFIED": 0.0475
+   }
+  }
+ }
+}

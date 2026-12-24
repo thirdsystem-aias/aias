@@ -1,0 +1,53 @@
+{
+ "source": [
+  "v0.68-acquisition-locked",
+  "osf/v68/data/v68_raw.jsonl"
+ ],
+ "brands_named_at_least_once": {
+  "skincare": 22,
+  "makeup": 22,
+  "premium spirits": 24
+ },
+ "jumps_from_three_questions_against_the_other_three": {
+  "median_of_ten_splits": 0.5494863577913216,
+  "lowest": 0.182140275270411,
+  "highest": 0.6146304746534855
+ },
+ "reliability_of_jumps": {
+  "6": 0.6439143004459924,
+  "12": 0.7833915676398692,
+  "24": 0.8785412938523707
+ },
+ "reliability_of_jumps_from_six_by_category": {
+  "skincare": 0.7272790454654895,
+  "makeup": 0.6798298880120145,
+  "premium spirits": 0.4822228195954429
+ },
+ "reliability_of_rates": {
+  "older": {
+   "6": 0.8928724734901595,
+   "12": 0.9434047839935491,
+   "24": 0.97087831805675
+  },
+  "newest": {
+   "6": 0.8128564924662927,
+   "12": 0.8967687137335902,
+   "24": 0.9455751850402415
+  }
+ },
+ "reliability_of_jumps_from_six_by_vendor": {
+  "Anthropic": 0.3841035230943833,
+  "OpenAI": 0.7456143682320545,
+  "Google": 0.5883502816868208
+ },
+ "spread_of_the_jumps_in_points": {
+  "skincare": 13.671353037973914,
+  "makeup": 16.0315472672513,
+  "premium spirits": 11.83677644167903
+ },
+ "mean_jump_in_points": {
+  "skincare": 0.5260942760942762,
+  "makeup": 1.767676767676768,
+  "premium spirits": 3.7229938271604945
+ }
+}

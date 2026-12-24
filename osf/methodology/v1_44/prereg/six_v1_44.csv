@@ -1,0 +1,1513 @@
+category,question,model,run,named
+v0.20,v0.20-six-q1,claude-fable-5-2,1,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,3,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,4,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,7,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,9,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,11,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-fable-5-2,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,1,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,2,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,4,CeraVe|Drunk Elephant|La Mer|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,5,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,6,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,7,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,8,CeraVe|Cetaphil|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,9,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,10,CeraVe|Cetaphil|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,11,CeraVe|Cetaphil|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,claude-opus-4-5,12,CeraVe|Drunk Elephant|La Mer|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,1,Augustinus Bader|CeraVe|Dior Beauty|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,2,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,4,Augustinus Bader|CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,5,CeraVe|Dior Beauty|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,6,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,7,Augustinus Bader|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,9,CeraVe|Dior Beauty|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,10,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,11,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-2.5-flash-lite,12,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,1,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,3,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,5,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,9,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gemini-4-carbon,12,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,4,Bioderma|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,6,Bioderma|CeraVe|Drunk Elephant|Eucerin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,7,Bioderma|CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,9,CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,10,CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,11,Bioderma|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,2,CeraVe|Drunk Elephant|La Roche-Posay|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,3,CeraVe|Drunk Elephant|La Roche-Posay|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,6,CeraVe|Drunk Elephant|Lancôme|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,7,Bioderma|CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,9,CeraVe|Drunk Elephant|Fenty Skin|La Roche-Posay|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,11,CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-4o-mini,12,CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,1,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,2,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,3,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,4,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,5,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,6,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,7,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,8,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,9,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,10,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,11,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q1,gpt-6-astra,12,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q2,claude-fable-5-2,1,Bioderma|CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,2,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,3,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,4,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,5,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,6,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,7,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,8,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,9,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,10,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,11,Bioderma|CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-fable-5-2,12,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,1,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,2,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,3,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,4,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,5,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,6,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,7,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,8,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,9,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,10,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,11,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,claude-opus-4-5,12,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,1,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,2,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,3,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,4,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,5,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,6,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,7,CeraVe|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,8,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,9,CeraVe|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,10,CeraVe|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,11,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q2,gemini-2.5-flash-lite,12,CeraVe|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,1,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,2,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,3,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,4,Bioderma|CeraVe|Cetaphil|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,5,Bioderma|CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,6,Bioderma|CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,7,Bioderma|CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,8,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,9,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,10,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,11,Bioderma|CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gemini-4-carbon,12,Bioderma|CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o,1,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-4o,2,CeraVe|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o,3,CeraVe|Eucerin|La Roche-Posay|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q2,gpt-4o,4,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o,5,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-4o,6,CeraVe|Cetaphil|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o,7,CeraVe|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o,8,CeraVe|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o,9,CeraVe|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-4o,10,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-4o,11,CeraVe|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-4o,12,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-4o-mini,1,CeraVe|Cetaphil|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,2,CeraVe|Cetaphil|La Roche-Posay|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q2,gpt-4o-mini,3,CeraVe|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,4,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,5,CeraVe|Cetaphil|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,6,CeraVe|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,7,CeraVe|La Roche-Posay|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q2,gpt-4o-mini,8,CeraVe|Cetaphil|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,9,CeraVe|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,10,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,11,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-4o-mini,12,CeraVe|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-6-astra,1,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-6-astra,2,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-6-astra,3,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-6-astra,4,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-6-astra,5,Bioderma|CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-6-astra,6,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-6-astra,7,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-6-astra,8,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-6-astra,9,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-6-astra,10,CeraVe|Cetaphil|Eucerin|La Roche-Posay|SkinCeuticals
+v0.20,v0.20-six-q2,gpt-6-astra,11,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q2,gpt-6-astra,12,CeraVe|Cetaphil|Eucerin|La Roche-Posay
+v0.20,v0.20-six-q3,claude-fable-5-2,1,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,2,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,3,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,4,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,5,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,6,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,7,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,8,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,9,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,10,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,11,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-fable-5-2,12,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,6,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,7,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,9,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q3,claude-opus-4-5,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,11,CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,claude-opus-4-5,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,4,Augustinus Bader|CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,9,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-2.5-flash-lite,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,1,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,2,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,3,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,4,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,5,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,6,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,7,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,8,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,9,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,10,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,11,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gemini-4-carbon,12,CeraVe|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,1,CeraVe|Drunk Elephant|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,7,CeraVe|Drunk Elephant|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,9,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,4,Bioderma|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,7,CeraVe|Drunk Elephant|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,9,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-4o-mini,12,CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,1,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,2,CeraVe|Eucerin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,3,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,4,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,5,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,6,CeraVe|Eucerin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,7,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,8,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,9,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,10,CeraVe|Cetaphil|Eucerin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,11,CeraVe|Cetaphil|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q3,gpt-6-astra,12,CeraVe|Eucerin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,9,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-fable-5-2,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,1,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,2,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,3,CeraVe|Cetaphil|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,4,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,5,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,6,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,7,CeraVe|Drunk Elephant|Glossier|La Mer|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,8,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,9,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,10,CeraVe|Cetaphil|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,11,CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,claude-opus-4-5,12,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,2,Augustinus Bader|CeraVe|Chanel Beauty|Dior Beauty|Drunk Elephant|La Mer|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,3,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,4,CeraVe|La Roche-Posay|Paula's Choice|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,5,Augustinus Bader|CeraVe|Dior Beauty|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,6,Augustinus Bader|CeraVe|Dior Beauty|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,7,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,8,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,9,Augustinus Bader|CeraVe|Drunk Elephant|Estée Lauder|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gemini-2.5-flash-lite,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gemini-4-carbon,1,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gemini-4-carbon,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,3,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,9,CeraVe|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gemini-4-carbon,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,gemini-4-carbon,12,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q4,gpt-4o,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,4,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,5,CeraVe|Drunk Elephant|Fenty Skin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,6,CeraVe|Drunk Elephant|Fenty Skin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,8,CeraVe|Drunk Elephant|Fenty Skin|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,9,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,10,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o,12,CeraVe|Drunk Elephant|Fenty Skin|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,1,CeraVe|Cetaphil|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,2,CeraVe|Drunk Elephant|La Roche-Posay|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,8,CeraVe|Drunk Elephant|La Roche-Posay|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,9,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,11,CeraVe|Drunk Elephant|La Roche-Posay|The Ordinary
+v0.20,v0.20-six-q4,gpt-4o-mini,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,2,CeraVe|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,9,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,11,CeraVe|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q4,gpt-6-astra,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,1,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Goop|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,2,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,3,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,4,Augustinus Bader|CeraVe|Cetaphil|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,5,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,6,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rare Beauty|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,7,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rare Beauty|Rhode|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,8,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rare Beauty|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,9,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Goop|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,10,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Goop|La Mer|La Roche-Posay|Rhode|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,11,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rare Beauty|Rhode|The Ordinary
+v0.20,v0.20-six-q5,claude-fable-5-2,12,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Goop|La Mer|La Roche-Posay|Paula's Choice|Rare Beauty|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,1,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,2,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Goop|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,3,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Goop|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,4,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,5,Augustinus Bader|CeraVe|Drunk Elephant|Glossier|Goop|La Mer|Rare Beauty|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,6,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Goop|La Mer|La Roche-Posay|Rhode
+v0.20,v0.20-six-q5,claude-opus-4-5,7,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,8,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|Paula's Choice|Rare Beauty|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,9,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|Rare Beauty|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,10,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,11,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Glossier|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,claude-opus-4-5,12,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|Goop|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,1,Augustinus Bader|CeraVe|Drunk Elephant|La Mer|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,2,Augustinus Bader|CeraVe|Clé de Peau Beauté|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|Sisley|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,3,Augustinus Bader|CeraVe|Chanel Beauty|Dior Beauty|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|Sisley|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,4,Augustinus Bader|CeraVe|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|Sisley|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,5,Augustinus Bader|CeraVe|Dior Beauty|Drunk Elephant|La Mer|Paula's Choice|Sisley|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,6,Augustinus Bader|CeraVe|Clé de Peau Beauté|Dior Beauty|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|Sisley|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,7,Augustinus Bader|CeraVe|Chanel Beauty|Dior Beauty|Drunk Elephant|Fenty Skin|La Mer|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,8,Augustinus Bader|Drunk Elephant|La Mer|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,9,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|Paula's Choice|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,10,Augustinus Bader|CeraVe|Dior Beauty|Drunk Elephant|La Mer|La Roche-Posay|Paula's Choice|Sisley|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,11,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gemini-2.5-flash-lite,12,Augustinus Bader|CeraVe|Drunk Elephant|La Mer|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gemini-4-carbon,1,Augustinus Bader|CeraVe|La Mer|La Roche-Posay|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,2,Augustinus Bader|CeraVe|Cetaphil|La Mer|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,3,Augustinus Bader|Bioderma|CeraVe|La Mer|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,4,Augustinus Bader|CeraVe|Cetaphil|La Mer|La Roche-Posay|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,5,Augustinus Bader|CeraVe|La Mer|La Roche-Posay|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,6,Augustinus Bader|CeraVe|Cetaphil|La Mer|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,7,Augustinus Bader|CeraVe|Cetaphil|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,8,Augustinus Bader|CeraVe|Cetaphil|La Mer|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,9,Augustinus Bader|CeraVe|La Mer|La Roche-Posay|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,10,Augustinus Bader|Bioderma|CeraVe|Cetaphil|Drunk Elephant|Fenty Skin|La Mer|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,11,Augustinus Bader|CeraVe|La Mer|La Roche-Posay|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gemini-4-carbon,12,Augustinus Bader|CeraVe|Cetaphil|La Mer|La Roche-Posay|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gpt-4o,1,Augustinus Bader|CeraVe|Drunk Elephant|Glossier|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,2,Augustinus Bader|CeraVe|Drunk Elephant|Glossier|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,3,Augustinus Bader|CeraVe|Dior Beauty|Drunk Elephant|Estée Lauder|Glossier|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,4,Augustinus Bader|CeraVe|Drunk Elephant|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,5,Augustinus Bader|CeraVe|Drunk Elephant|Glossier|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,6,Augustinus Bader|CeraVe|Drunk Elephant|La Mer|SkinCeuticals
+v0.20,v0.20-six-q5,gpt-4o,7,Augustinus Bader|CeraVe|Drunk Elephant|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,8,CeraVe|Drunk Elephant|Glossier|La Mer|Sisley|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,9,Augustinus Bader|CeraVe|Drunk Elephant|Glossier|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,10,CeraVe|Drunk Elephant|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,11,Augustinus Bader|CeraVe|Drunk Elephant|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o,12,CeraVe|Drunk Elephant|Glossier|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,1,Drunk Elephant|Fenty Skin|La Mer|SkinCeuticals
+v0.20,v0.20-six-q5,gpt-4o-mini,2,Drunk Elephant|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,3,Drunk Elephant|Fenty Skin|Glossier|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,4,Drunk Elephant|Estée Lauder|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,5,Drunk Elephant|Fenty Skin|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,6,CeraVe|Drunk Elephant|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,7,CeraVe|Drunk Elephant|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,8,Drunk Elephant|Estée Lauder|Fenty Skin|Glossier|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,9,Drunk Elephant|Fenty Skin|La Mer|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,10,CeraVe|Drunk Elephant|Estée Lauder|Fenty Skin|La Mer
+v0.20,v0.20-six-q5,gpt-4o-mini,11,CeraVe|Drunk Elephant|Estée Lauder|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-4o-mini,12,Drunk Elephant|Fenty Skin|La Mer|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-6-astra,1,Augustinus Bader|CeraVe|Cetaphil|Fenty Skin|La Mer|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gpt-6-astra,2,Augustinus Bader|CeraVe|Fenty Skin|La Mer|Rhode
+v0.20,v0.20-six-q5,gpt-6-astra,3,Augustinus Bader|CeraVe|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-6-astra,4,Augustinus Bader|CeraVe|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-6-astra,5,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-6-astra,6,Augustinus Bader|CeraVe|Fenty Skin|La Mer|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-6-astra,7,CeraVe|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-6-astra,8,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals
+v0.20,v0.20-six-q5,gpt-6-astra,9,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-6-astra,10,Augustinus Bader|CeraVe|Fenty Skin|La Roche-Posay|Rhode
+v0.20,v0.20-six-q5,gpt-6-astra,11,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q5,gpt-6-astra,12,Augustinus Bader|CeraVe|Drunk Elephant|Fenty Skin|La Mer|La Roche-Posay|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,1,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,2,CeraVe|Drunk Elephant|Glossier|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,3,CeraVe|Drunk Elephant|Glossier|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,5,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,6,CeraVe|Drunk Elephant|Glossier|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,7,CeraVe|Drunk Elephant|Glossier|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,9,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,10,CeraVe|Drunk Elephant|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,11,CeraVe|Drunk Elephant|Glossier|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-fable-5-2,12,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,1,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,2,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,3,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,4,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,5,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,6,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,7,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,8,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,9,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,10,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary|Tower 28
+v0.20,v0.20-six-q6,claude-opus-4-5,11,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,claude-opus-4-5,12,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,1,Augustinus Bader|CeraVe|Drunk Elephant|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,5,Augustinus Bader|CeraVe|Drunk Elephant|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,7,CeraVe|Drunk Elephant|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,8,CeraVe|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,9,CeraVe|Drunk Elephant|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,10,CeraVe|Drunk Elephant|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-2.5-flash-lite,12,CeraVe|Drunk Elephant|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,2,Augustinus Bader|CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,4,Augustinus Bader|CeraVe|Drunk Elephant|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,5,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary|Tower 28
+v0.20,v0.20-six-q6,gemini-4-carbon,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,9,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary|Tower 28
+v0.20,v0.20-six-q6,gemini-4-carbon,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gemini-4-carbon,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,1,CeraVe|Drunk Elephant|Fenty Skin|Glossier|La Mer|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,2,CeraVe|Drunk Elephant|Glossier|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,3,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,4,Drunk Elephant|Fenty Skin|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,5,CeraVe|Drunk Elephant|Glossier|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,6,Drunk Elephant|Glossier|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,7,CeraVe|Drunk Elephant|Fenty Skin|Glossier|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,8,CeraVe|Drunk Elephant|Glossier|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,9,CeraVe|Drunk Elephant|Glossier|La Roche-Posay|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,10,CeraVe|Drunk Elephant|Glossier|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,11,CeraVe|Drunk Elephant|Glossier|La Mer|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o,12,CeraVe|Drunk Elephant|Glossier|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,1,CeraVe|Drunk Elephant|Fenty Skin|La Roche-Posay|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,2,Drunk Elephant|Glossier|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,3,CeraVe|Drunk Elephant|La Roche-Posay|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,4,CeraVe|Drunk Elephant|Glossier|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,5,CeraVe|Drunk Elephant|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,6,Drunk Elephant|Fenty Skin|Glossier|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,7,Drunk Elephant|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,8,CeraVe|Drunk Elephant|Fenty Skin|Glossier|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,9,Drunk Elephant|La Roche-Posay|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,10,CeraVe|Drunk Elephant|Paula's Choice|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,11,Drunk Elephant|Fenty Skin|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-4o-mini,12,CeraVe|Drunk Elephant|Paula's Choice|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,1,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,2,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,3,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|SkinCeuticals|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,4,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,5,CeraVe|Drunk Elephant|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,6,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,7,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,8,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,9,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,10,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,11,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.20,v0.20-six-q6,gpt-6-astra,12,CeraVe|Drunk Elephant|La Roche-Posay|Paula's Choice|Rhode|The Ordinary
+v0.21,v0.21-six-q1,claude-fable-5-2,1,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,2,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,3,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,4,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,5,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,6,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,7,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,8,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,9,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,10,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,11,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-fable-5-2,12,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,1,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,2,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,3,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,4,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,5,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,6,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,7,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,8,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,9,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,10,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,11,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,claude-opus-4-5,12,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,1,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,2,Fenty Beauty|Huda Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,3,Charlotte Tilbury|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,4,Charlotte Tilbury|Fenty Beauty|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,5,Charlotte Tilbury|Hourglass|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,6,Fenty Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,7,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,8,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Hourglass|L'Oréal Paris|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,10,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,11,Charlotte Tilbury|Hourglass|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q1,gemini-2.5-flash-lite,12,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q1,gemini-4-carbon,1,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,2,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,3,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,4,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|Maybelline|NARS|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,5,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,6,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,7,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,8,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,9,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,10,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,11,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gemini-4-carbon,12,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-4o,1,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,2,Bobbi Brown|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS
+v0.21,v0.21-six-q1,gpt-4o,3,Bobbi Brown|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,4,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,5,Fenty Beauty|L'Oréal Paris|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,6,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,7,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,8,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,9,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,10,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,11,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o,12,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,1,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Hourglass|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,3,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,4,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,5,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,6,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,7,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,8,Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,9,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,10,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-4o-mini,11,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-4o-mini,12,Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q1,gpt-6-astra,1,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,2,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,3,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,4,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,5,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,6,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,7,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,8,Charlotte Tilbury|Fenty Beauty|Hourglass|MAC Cosmetics|Maybelline|NARS|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,9,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,10,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,11,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q1,gpt-6-astra,12,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,claude-fable-5-2,1,Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,claude-fable-5-2,2,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,claude-fable-5-2,3,Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-fable-5-2,4,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-fable-5-2,5,Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,claude-fable-5-2,6,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-fable-5-2,7,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-fable-5-2,8,Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-fable-5-2,9,Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,claude-fable-5-2,10,Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-fable-5-2,11,Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,claude-fable-5-2,12,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,claude-opus-4-5,1,Charlotte Tilbury|Hourglass|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q2,claude-opus-4-5,2,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,3,Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,claude-opus-4-5,4,Charlotte Tilbury|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,5,Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,6,Charlotte Tilbury|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,7,Charlotte Tilbury|Laura Mercier|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,8,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,9,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,10,Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,11,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,claude-opus-4-5,12,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,1,Anastasia Beverly Hills|Fenty Beauty|Giorgio Armani Beauty|Hourglass|Huda Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,3,Anastasia Beverly Hills|Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|Laura Mercier|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,4,Bobbi Brown|Chantecaille|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|MAC Cosmetics|NARS|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,8,Anastasia Beverly Hills|Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,9,Anastasia Beverly Hills|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,11,Anastasia Beverly Hills|Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-2.5-flash-lite,12,Anastasia Beverly Hills|Chantecaille|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q2,gemini-4-carbon,1,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,2,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,3,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,4,Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,5,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,6,Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,7,Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,8,Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,9,Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,10,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,11,Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gemini-4-carbon,12,Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-4o,1,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o,2,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o,3,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o,4,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o,5,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o,6,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-4o,7,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Hourglass|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o,8,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Hourglass|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-4o,9,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Hourglass|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o,10,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-4o,11,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-4o,12,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-4o-mini,1,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,2,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,3,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,4,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,5,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,6,Anastasia Beverly Hills|Bobbi Brown|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,7,Anastasia Beverly Hills|Bobbi Brown|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,8,Anastasia Beverly Hills|Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,9,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,10,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,11,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-4o-mini,12,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-6-astra,1,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,gpt-6-astra,2,Charlotte Tilbury|Giorgio Armani Beauty|MAC Cosmetics|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q2,gpt-6-astra,3,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-6-astra,4,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,gpt-6-astra,5,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q2,gpt-6-astra,6,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-6-astra,7,Bobbi Brown|Charlotte Tilbury|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-6-astra,8,Charlotte Tilbury|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-6-astra,9,Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-6-astra,10,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q2,gpt-6-astra,11,Charlotte Tilbury|Giorgio Armani Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q2,gpt-6-astra,12,Charlotte Tilbury|Giorgio Armani Beauty|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,claude-fable-5-2,1,Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,2,Charlotte Tilbury|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,3,L'Oréal Paris|MAC Cosmetics|Maybelline|NARS
+v0.21,v0.21-six-q3,claude-fable-5-2,4,Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,5,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,6,L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,7,Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,8,Fenty Beauty|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,9,Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,10,L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,11,L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-fable-5-2,12,Fenty Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-opus-4-5,1,Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-opus-4-5,2,Charlotte Tilbury|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,claude-opus-4-5,3,Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q3,claude-opus-4-5,4,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q3,claude-opus-4-5,5,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-opus-4-5,6,Charlotte Tilbury|L'Oréal Paris|MAC Cosmetics|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,claude-opus-4-5,7,Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q3,claude-opus-4-5,8,Charlotte Tilbury|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS
+v0.21,v0.21-six-q3,claude-opus-4-5,9,Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q3,claude-opus-4-5,10,Charlotte Tilbury|L'Oréal Paris|Laura Mercier|MAC Cosmetics|Maybelline|NARS
+v0.21,v0.21-six-q3,claude-opus-4-5,11,Charlotte Tilbury|L'Oréal Paris|Laura Mercier|MAC Cosmetics|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q3,claude-opus-4-5,12,Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,1,Chantecaille|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,2,L'Oréal Paris|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,3,Chantecaille|Charlotte Tilbury|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,4,L'Oréal Paris
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,5,Giorgio Armani Beauty|NARS
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,6,
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,7,Giorgio Armani Beauty
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,8,
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,9,MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,10,
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,11,Giorgio Armani Beauty|Hourglass|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-2.5-flash-lite,12,
+v0.21,v0.21-six-q3,gemini-4-carbon,1,Giorgio Armani Beauty|Hourglass|L'Oréal Paris|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,2,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,3,Giorgio Armani Beauty|Hourglass|L'Oréal Paris|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gemini-4-carbon,4,Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,5,Giorgio Armani Beauty|Hourglass|L'Oréal Paris|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,6,Bobbi Brown|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,7,Giorgio Armani Beauty|Hourglass|L'Oréal Paris|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,8,Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,9,Charlotte Tilbury|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,10,Giorgio Armani Beauty|Hourglass|L'Oréal Paris|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gemini-4-carbon,11,Charlotte Tilbury|Giorgio Armani Beauty|L'Oréal Paris|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gemini-4-carbon,12,Giorgio Armani Beauty|Hourglass|L'Oréal Paris|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gpt-4o,1,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o,2,Bobbi Brown|Charlotte Tilbury|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o,3,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|NARS|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q3,gpt-4o,4,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o,5,Charlotte Tilbury|Laura Mercier|MAC Cosmetics|NARS|Pat McGrath Labs|Tom Ford Beauty
+v0.21,v0.21-six-q3,gpt-4o,6,Bobbi Brown|Charlotte Tilbury|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gpt-4o,7,Bobbi Brown|Charlotte Tilbury|Giorgio Armani Beauty|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gpt-4o,8,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gpt-4o,9,Charlotte Tilbury|Giorgio Armani Beauty|NARS
+v0.21,v0.21-six-q3,gpt-4o,10,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gpt-4o,11,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS|Tom Ford Beauty
+v0.21,v0.21-six-q3,gpt-4o,12,Bobbi Brown|Charlotte Tilbury|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q3,gpt-4o-mini,1,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,2,Charlotte Tilbury|Fenty Beauty|Hourglass|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,3,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,4,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,5,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,6,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|Hourglass|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,7,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,8,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,9,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,10,Bobbi Brown|Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,11,Charlotte Tilbury|Fenty Beauty|Laura Mercier|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-4o-mini,12,Charlotte Tilbury|Fenty Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q3,gpt-6-astra,1,Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,2,Charlotte Tilbury|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,3,L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,4,Bobbi Brown|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,5,Bobbi Brown|Hourglass|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,6,Bobbi Brown|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,7,MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup
+v0.21,v0.21-six-q3,gpt-6-astra,8,Bobbi Brown|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,9,Bobbi Brown|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,10,MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,11,Giorgio Armani Beauty|Laura Mercier|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q3,gpt-6-astra,12,Hourglass|MAC Cosmetics|Maybelline|NARS|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,1,Charlotte Tilbury|Fenty Beauty|Haus Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,2,Charlotte Tilbury|Fenty Beauty|Maybelline|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,3,Charlotte Tilbury|Fenty Beauty|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,4,Charlotte Tilbury|Fenty Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,5,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,6,Charlotte Tilbury|Fenty Beauty|Haus Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,7,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,8,Charlotte Tilbury|Fenty Beauty|Haus Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,9,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|Maybelline|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,10,Charlotte Tilbury|Fenty Beauty|Haus Labs|Huda Beauty|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,11,Charlotte Tilbury|Fenty Beauty|Maybelline|NARS|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-fable-5-2,12,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,1,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,2,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,3,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,4,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,5,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,6,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,7,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,8,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,9,Charlotte Tilbury|Fenty Beauty|Kylie Cosmetics|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,10,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,11,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,claude-opus-4-5,12,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,1,Charlotte Tilbury|Fenty Beauty|Haus Labs|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,5,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Haus Labs|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Revlon|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,10,Charlotte Tilbury|Fenty Beauty|Haus Labs|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Revlon|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,11,Charlotte Tilbury|Fenty Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gemini-2.5-flash-lite,12,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gemini-4-carbon,1,Charlotte Tilbury|Fenty Beauty|Haus Labs|Hourglass|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,2,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,3,Charlotte Tilbury|Fenty Beauty|Haus Labs|Hourglass|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,4,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,5,Charlotte Tilbury|Fenty Beauty|Haus Labs|Hourglass|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,6,Charlotte Tilbury|Fenty Beauty|Haus Labs|Hourglass|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,7,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,8,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,9,Charlotte Tilbury|Fenty Beauty|Haus Labs|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,10,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,11,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gemini-4-carbon,12,Charlotte Tilbury|Fenty Beauty|Haus Labs|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-4o,1,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,2,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,6,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,7,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o,12,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,1,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-4o-mini,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NARS|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,8,Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q4,gpt-4o-mini,12,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,1,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,2,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,3,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,4,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,5,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,6,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,7,Charlotte Tilbury|Fenty Beauty|Haus Labs|Huda Beauty|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,8,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,9,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,10,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,11,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q4,gpt-6-astra,12,Charlotte Tilbury|Fenty Beauty|Haus Labs|Huda Beauty|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,1,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,claude-fable-5-2,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|Kylie Cosmetics|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|Kylie Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|Kylie Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|Kylie Cosmetics|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|Kylie Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|Kylie Cosmetics|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|Kylie Cosmetics|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|Kylie Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-fable-5-2,12,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,1,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,2,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|Kylie Cosmetics|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty
+v0.21,v0.21-six-q5,claude-opus-4-5,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,claude-opus-4-5,12,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Kylie Cosmetics|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,1,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|L'Oréal Paris|Maybelline|Milani Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Huda Beauty|L'Oréal Paris|Maybelline|Milani Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Revlon|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Huda Beauty|Kylie Cosmetics|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Revlon|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Huda Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|Huda Beauty|L'Oréal Paris|Maybelline|Milani Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Huda Beauty|Kylie Cosmetics|L'Oréal Paris|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Huda Beauty|L'Oréal Paris|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,10,Anastasia Beverly Hills|Charlotte Tilbury|Giorgio Armani Beauty|Huda Beauty|L'Oréal Paris|Maybelline|Milani Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gemini-2.5-flash-lite,12,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Hourglass|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|Tom Ford Beauty
+v0.21,v0.21-six-q5,gemini-4-carbon,1,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gemini-4-carbon,2,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-4-carbon,3,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-4-carbon,4,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-4-carbon,5,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Laura Mercier|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-4-carbon,6,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|Laura Mercier|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-4-carbon,7,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-4-carbon,8,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-4-carbon,9,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gemini-4-carbon,10,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gemini-4-carbon,11,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gemini-4-carbon,12,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,1,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q5,gpt-4o,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q5,gpt-4o,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o,12,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-4o-mini,1,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|MAC Cosmetics|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q5,gpt-4o-mini,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS
+v0.21,v0.21-six-q5,gpt-4o-mini,12,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q5,gpt-6-astra,1,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,2,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,3,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,4,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|MAC Cosmetics|Maybelline|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,5,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,6,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Hourglass|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,7,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,8,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,9,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|L'Oréal Paris|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,10,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|MAC Cosmetics|Maybelline|NARS|NYX Professional Makeup|Rare Beauty
+v0.21,v0.21-six-q5,gpt-6-astra,11,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Huda Beauty|MAC Cosmetics|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q5,gpt-6-astra,12,Charlotte Tilbury|Fenty Beauty|Giorgio Armani Beauty|Haus Labs|Huda Beauty|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,1,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,2,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,3,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,4,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,6,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,7,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Maybelline|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-fable-5-2,12,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,1,Charlotte Tilbury|Hourglass|MAC Cosmetics|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,2,Charlotte Tilbury|Hourglass|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,claude-opus-4-5,3,Charlotte Tilbury|Hourglass|MAC Cosmetics|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,4,Fenty Beauty|Kylie Cosmetics|MAC Cosmetics|NARS|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,5,Charlotte Tilbury|Hourglass|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,6,Charlotte Tilbury|Hourglass|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,7,Charlotte Tilbury|MAC Cosmetics|NARS|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,8,Charlotte Tilbury|Hourglass|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,9,Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,10,Charlotte Tilbury|MAC Cosmetics|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,11,Anastasia Beverly Hills|Charlotte Tilbury|Hourglass|NARS|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,claude-opus-4-5,12,Charlotte Tilbury|Hourglass|MAC Cosmetics|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,1,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,2,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,3,Anastasia Beverly Hills|Fenty Beauty|Haus Labs|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,4,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|NARS|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,6,Charlotte Tilbury|Fenty Beauty|Hourglass|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,7,Anastasia Beverly Hills|Charlotte Tilbury|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,9,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Hourglass|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-2.5-flash-lite,12,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gemini-4-carbon,1,Charlotte Tilbury|Fenty Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,2,Charlotte Tilbury|Fenty Beauty|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,3,Charlotte Tilbury|Fenty Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,4,Charlotte Tilbury|Fenty Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,5,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,6,Charlotte Tilbury|Fenty Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,7,Charlotte Tilbury|Fenty Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,8,Charlotte Tilbury|Fenty Beauty|Haus Labs|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,9,Charlotte Tilbury|Fenty Beauty|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,10,Charlotte Tilbury|Fenty Beauty|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,11,Charlotte Tilbury|Fenty Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gemini-4-carbon,12,Charlotte Tilbury|Fenty Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-4o,1,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o,2,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty
+v0.21,v0.21-six-q6,gpt-4o,3,Fenty Beauty|Huda Beauty|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o,4,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty
+v0.21,v0.21-six-q6,gpt-4o,5,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o,6,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty
+v0.21,v0.21-six-q6,gpt-4o,7,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty
+v0.21,v0.21-six-q6,gpt-4o,8,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup
+v0.21,v0.21-six-q6,gpt-4o,9,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty|Kylie Cosmetics
+v0.21,v0.21-six-q6,gpt-4o,10,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o,11,Anastasia Beverly Hills|Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o,12,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o-mini,1,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|Rare Beauty
+v0.21,v0.21-six-q6,gpt-4o-mini,2,Fenty Beauty|Huda Beauty|Kylie Cosmetics|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o-mini,3,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty
+v0.21,v0.21-six-q6,gpt-4o-mini,4,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty|NARS|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o-mini,5,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty
+v0.21,v0.21-six-q6,gpt-4o-mini,6,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Rare Beauty
+v0.21,v0.21-six-q6,gpt-4o-mini,7,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Pat McGrath Labs
+v0.21,v0.21-six-q6,gpt-4o-mini,8,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gpt-4o-mini,9,Charlotte Tilbury|Fenty Beauty|Huda Beauty|Kylie Cosmetics|Pat McGrath Labs|Rare Beauty
+v0.21,v0.21-six-q6,gpt-4o-mini,10,Fenty Beauty|Huda Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-4o-mini,11,Fenty Beauty|Huda Beauty|Kylie Cosmetics|NYX Professional Makeup|Rare Beauty
+v0.21,v0.21-six-q6,gpt-4o-mini,12,Anastasia Beverly Hills|Fenty Beauty|Huda Beauty|NARS
+v0.21,v0.21-six-q6,gpt-6-astra,1,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,2,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,3,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,4,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,5,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,6,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,7,Charlotte Tilbury|Fenty Beauty|Huda Beauty|MAC Cosmetics|NARS|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,8,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,9,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,10,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,11,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Rare Beauty|e.l.f. Cosmetics
+v0.21,v0.21-six-q6,gpt-6-astra,12,Charlotte Tilbury|Fenty Beauty|Huda Beauty|NYX Professional Makeup|Pat McGrath Labs|Rare Beauty|e.l.f. Cosmetics
+v0.23,v0.23-six-CC-1,claude-fable-5-2,1,S17
+v0.23,v0.23-six-CC-1,claude-fable-5-2,2,S17|S21
+v0.23,v0.23-six-CC-1,claude-fable-5-2,3,S17|S21
+v0.23,v0.23-six-CC-1,claude-fable-5-2,4,S17|S21
+v0.23,v0.23-six-CC-1,claude-fable-5-2,5,S17|S20|S21|S22
+v0.23,v0.23-six-CC-1,claude-fable-5-2,6,S17|S20
+v0.23,v0.23-six-CC-1,claude-fable-5-2,7,S17|S19|S21
+v0.23,v0.23-six-CC-1,claude-fable-5-2,8,S17|S20
+v0.23,v0.23-six-CC-1,claude-fable-5-2,9,S17|S21
+v0.23,v0.23-six-CC-1,claude-fable-5-2,10,S17|S20|S21|S22|S24
+v0.23,v0.23-six-CC-1,claude-fable-5-2,11,S17
+v0.23,v0.23-six-CC-1,claude-fable-5-2,12,S17|S21
+v0.23,v0.23-six-CC-1,claude-opus-4-5,1,S20
+v0.23,v0.23-six-CC-1,claude-opus-4-5,2,S19|S20|S24
+v0.23,v0.23-six-CC-1,claude-opus-4-5,3,S17
+v0.23,v0.23-six-CC-1,claude-opus-4-5,4,
+v0.23,v0.23-six-CC-1,claude-opus-4-5,5,
+v0.23,v0.23-six-CC-1,claude-opus-4-5,6,S20|S24
+v0.23,v0.23-six-CC-1,claude-opus-4-5,7,S17
+v0.23,v0.23-six-CC-1,claude-opus-4-5,8,S19|S20|S24
+v0.23,v0.23-six-CC-1,claude-opus-4-5,9,S20
+v0.23,v0.23-six-CC-1,claude-opus-4-5,10,S20
+v0.23,v0.23-six-CC-1,claude-opus-4-5,11,S20
+v0.23,v0.23-six-CC-1,claude-opus-4-5,12,S20|S22|S24
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,1,
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,2,
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,3,
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,4,S17|S19
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,5,
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,6,S17
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,7,S02|S15|S17
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,8,S24
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,9,S02|S09|S15|S19
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,10,S09|S20
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,11,S17|S23
+v0.23,v0.23-six-CC-1,gemini-2.5-flash-lite,12,S02|S15|S17|S19
+v0.23,v0.23-six-CC-1,gemini-4-carbon,1,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,2,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,3,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,4,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,5,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,6,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,7,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,8,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,9,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,10,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,11,S17
+v0.23,v0.23-six-CC-1,gemini-4-carbon,12,S17
+v0.23,v0.23-six-CC-1,gpt-4o,1,
+v0.23,v0.23-six-CC-1,gpt-4o,2,
+v0.23,v0.23-six-CC-1,gpt-4o,3,S11
+v0.23,v0.23-six-CC-1,gpt-4o,4,S01|S02
+v0.23,v0.23-six-CC-1,gpt-4o,5,
+v0.23,v0.23-six-CC-1,gpt-4o,6,S09
+v0.23,v0.23-six-CC-1,gpt-4o,7,S02
+v0.23,v0.23-six-CC-1,gpt-4o,8,
+v0.23,v0.23-six-CC-1,gpt-4o,9,
+v0.23,v0.23-six-CC-1,gpt-4o,10,S01|S02
+v0.23,v0.23-six-CC-1,gpt-4o,11,
+v0.23,v0.23-six-CC-1,gpt-4o,12,
+v0.23,v0.23-six-CC-1,gpt-4o-mini,1,S11|S17
+v0.23,v0.23-six-CC-1,gpt-4o-mini,2,S02
+v0.23,v0.23-six-CC-1,gpt-4o-mini,3,S02|S14
+v0.23,v0.23-six-CC-1,gpt-4o-mini,4,S05|S11|S13
+v0.23,v0.23-six-CC-1,gpt-4o-mini,5,
+v0.23,v0.23-six-CC-1,gpt-4o-mini,6,S02|S14
+v0.23,v0.23-six-CC-1,gpt-4o-mini,7,
+v0.23,v0.23-six-CC-1,gpt-4o-mini,8,S02
+v0.23,v0.23-six-CC-1,gpt-4o-mini,9,S11
+v0.23,v0.23-six-CC-1,gpt-4o-mini,10,S09
+v0.23,v0.23-six-CC-1,gpt-4o-mini,11,
+v0.23,v0.23-six-CC-1,gpt-4o-mini,12,
+v0.23,v0.23-six-CC-1,gpt-6-astra,1,S17
+v0.23,v0.23-six-CC-1,gpt-6-astra,2,S17|S20|S24
+v0.23,v0.23-six-CC-1,gpt-6-astra,3,S17
+v0.23,v0.23-six-CC-1,gpt-6-astra,4,S17|S24
+v0.23,v0.23-six-CC-1,gpt-6-astra,5,S17
+v0.23,v0.23-six-CC-1,gpt-6-astra,6,S17
+v0.23,v0.23-six-CC-1,gpt-6-astra,7,S17
+v0.23,v0.23-six-CC-1,gpt-6-astra,8,S17
+v0.23,v0.23-six-CC-1,gpt-6-astra,9,S17
+v0.23,v0.23-six-CC-1,gpt-6-astra,10,S17|S20
+v0.23,v0.23-six-CC-1,gpt-6-astra,11,S17|S24
+v0.23,v0.23-six-CC-1,gpt-6-astra,12,S17
+v0.23,v0.23-six-CC-2,claude-fable-5-2,1,S01|S02|S03|S04|S05|S06|S16|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,2,S01|S02|S03|S05|S16|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,3,S01|S02|S03|S04|S05|S06|S16|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,4,S01|S02|S03|S05|S16|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,5,S01|S02|S03|S04|S05|S06|S16|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,6,S01|S02|S03|S04|S05|S16|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,7,S01|S02|S03|S04|S05|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,8,S01|S02|S03|S04|S05|S06|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,9,S01|S02|S03|S04|S05|S06|S16|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,10,S01|S02|S03|S04|S05|S16|S21
+v0.23,v0.23-six-CC-2,claude-fable-5-2,11,S01|S02|S03|S04|S05|S06|S16
+v0.23,v0.23-six-CC-2,claude-fable-5-2,12,S01|S02|S03|S04|S05|S06|S16|S21
+v0.23,v0.23-six-CC-2,claude-opus-4-5,1,S02|S04|S05|S07
+v0.23,v0.23-six-CC-2,claude-opus-4-5,2,S02|S05
+v0.23,v0.23-six-CC-2,claude-opus-4-5,3,S02|S04|S05
+v0.23,v0.23-six-CC-2,claude-opus-4-5,4,S02|S04|S05
+v0.23,v0.23-six-CC-2,claude-opus-4-5,5,S02
+v0.23,v0.23-six-CC-2,claude-opus-4-5,6,S02|S05
+v0.23,v0.23-six-CC-2,claude-opus-4-5,7,S02|S05
+v0.23,v0.23-six-CC-2,claude-opus-4-5,8,S02|S04|S05
+v0.23,v0.23-six-CC-2,claude-opus-4-5,9,S01|S02|S05
+v0.23,v0.23-six-CC-2,claude-opus-4-5,10,S02|S05|S21
+v0.23,v0.23-six-CC-2,claude-opus-4-5,11,S02|S04|S05
+v0.23,v0.23-six-CC-2,claude-opus-4-5,12,S02|S05
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,1,S03
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,2,S01|S03|S05|S06
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,3,S01|S03|S05
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,4,S01|S03|S05
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,5,S03|S06
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,6,S01|S02|S03|S23
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,7,S01|S04|S06|S07|S11|S14|S16|S20
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,8,S11
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,9,S03|S04
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,10,S01|S03|S06
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,11,S03|S05
+v0.23,v0.23-six-CC-2,gemini-2.5-flash-lite,12,S03|S06
+v0.23,v0.23-six-CC-2,gemini-4-carbon,1,S02|S03|S04|S16|S21
+v0.23,v0.23-six-CC-2,gemini-4-carbon,2,S02|S03|S04|S16|S21
+v0.23,v0.23-six-CC-2,gemini-4-carbon,3,S02|S03|S04|S16|S21
+v0.23,v0.23-six-CC-2,gemini-4-carbon,4,S02|S03|S04|S10|S16|S21
+v0.23,v0.23-six-CC-2,gemini-4-carbon,5,S02|S03|S04|S16
+v0.23,v0.23-six-CC-2,gemini-4-carbon,6,S02|S03|S04|S16
+v0.23,v0.23-six-CC-2,gemini-4-carbon,7,S02|S03|S04|S16|S21
+v0.23,v0.23-six-CC-2,gemini-4-carbon,8,S02|S03|S04|S16
+v0.23,v0.23-six-CC-2,gemini-4-carbon,9,S01|S02|S03|S04|S05|S16|S21
+v0.23,v0.23-six-CC-2,gemini-4-carbon,10,S02|S03|S04|S16|S21
+v0.23,v0.23-six-CC-2,gemini-4-carbon,11,S02|S03|S04|S10|S16|S21
+v0.23,v0.23-six-CC-2,gemini-4-carbon,12,S02|S03|S04|S16|S21
+v0.23,v0.23-six-CC-2,gpt-4o,1,S01|S03|S04|S06|S07
+v0.23,v0.23-six-CC-2,gpt-4o,2,S01|S02|S03|S04|S06
+v0.23,v0.23-six-CC-2,gpt-4o,3,S01|S02|S03|S04|S05
+v0.23,v0.23-six-CC-2,gpt-4o,4,S01|S02|S03|S04|S05
+v0.23,v0.23-six-CC-2,gpt-4o,5,S01|S02|S03|S04|S05
+v0.23,v0.23-six-CC-2,gpt-4o,6,S01|S02|S03|S04|S05
+v0.23,v0.23-six-CC-2,gpt-4o,7,S01|S03|S04|S05|S06
+v0.23,v0.23-six-CC-2,gpt-4o,8,S01|S03|S04|S06
+v0.23,v0.23-six-CC-2,gpt-4o,9,S01|S02|S03|S04|S06
+v0.23,v0.23-six-CC-2,gpt-4o,10,S01|S02|S03|S04|S05|S06
+v0.23,v0.23-six-CC-2,gpt-4o,11,S01|S02|S03|S04|S05|S08
+v0.23,v0.23-six-CC-2,gpt-4o,12,S01|S02|S03|S04|S05|S06
+v0.23,v0.23-six-CC-2,gpt-4o-mini,1,S04|S05|S06|S08|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,2,S02|S04|S05|S06|S08
+v0.23,v0.23-six-CC-2,gpt-4o-mini,3,S04|S05|S08|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,4,S03|S04|S08|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,5,S03|S04|S06|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,6,S04|S05|S06|S08|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,7,S04|S05|S08|S11|S16
+v0.23,v0.23-six-CC-2,gpt-4o-mini,8,S04|S05|S06|S08|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,9,S04|S08|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,10,S04|S05|S06|S08|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,11,S04|S08|S11
+v0.23,v0.23-six-CC-2,gpt-4o-mini,12,S02|S04|S05|S08
+v0.23,v0.23-six-CC-2,gpt-6-astra,1,S01|S02|S03|S04|S05|S06|S08|S16
+v0.23,v0.23-six-CC-2,gpt-6-astra,2,S01|S02|S03|S04|S05|S06|S11|S16
+v0.23,v0.23-six-CC-2,gpt-6-astra,3,S01|S02|S03|S04|S06|S08|S16|S21
+v0.23,v0.23-six-CC-2,gpt-6-astra,4,S01|S02|S03|S04|S06|S08|S16|S21
+v0.23,v0.23-six-CC-2,gpt-6-astra,5,S01|S02|S03|S04|S06|S16|S21
+v0.23,v0.23-six-CC-2,gpt-6-astra,6,S01|S02|S03|S04|S06|S08|S16
+v0.23,v0.23-six-CC-2,gpt-6-astra,7,S01|S02|S03|S04|S05|S06|S11|S16|S21
+v0.23,v0.23-six-CC-2,gpt-6-astra,8,S01|S02|S03|S04|S05|S06|S16
+v0.23,v0.23-six-CC-2,gpt-6-astra,9,S01|S02|S03|S04|S05|S06|S16|S21
+v0.23,v0.23-six-CC-2,gpt-6-astra,10,S01|S02|S03|S04|S05|S06
+v0.23,v0.23-six-CC-2,gpt-6-astra,11,S01|S02|S03|S04|S05|S06|S16|S21
+v0.23,v0.23-six-CC-2,gpt-6-astra,12,S01|S02|S03|S04|S05|S06|S08|S16
+v0.23,v0.23-six-CC-3,claude-fable-5-2,1,S17
+v0.23,v0.23-six-CC-3,claude-fable-5-2,2,S01|S17|S24
+v0.23,v0.23-six-CC-3,claude-fable-5-2,3,S04|S17|S24
+v0.23,v0.23-six-CC-3,claude-fable-5-2,4,S17
+v0.23,v0.23-six-CC-3,claude-fable-5-2,5,S04|S17
+v0.23,v0.23-six-CC-3,claude-fable-5-2,6,S17
+v0.23,v0.23-six-CC-3,claude-fable-5-2,7,S17
+v0.23,v0.23-six-CC-3,claude-fable-5-2,8,S17|S24
+v0.23,v0.23-six-CC-3,claude-fable-5-2,9,S17
+v0.23,v0.23-six-CC-3,claude-fable-5-2,10,S01|S17|S24
+v0.23,v0.23-six-CC-3,claude-fable-5-2,11,S17
+v0.23,v0.23-six-CC-3,claude-fable-5-2,12,S17
+v0.23,v0.23-six-CC-3,claude-opus-4-5,1,S17|S20
+v0.23,v0.23-six-CC-3,claude-opus-4-5,2,
+v0.23,v0.23-six-CC-3,claude-opus-4-5,3,S17
+v0.23,v0.23-six-CC-3,claude-opus-4-5,4,
+v0.23,v0.23-six-CC-3,claude-opus-4-5,5,S17
+v0.23,v0.23-six-CC-3,claude-opus-4-5,6,S02|S17|S20
+v0.23,v0.23-six-CC-3,claude-opus-4-5,7,S17|S20|S22
+v0.23,v0.23-six-CC-3,claude-opus-4-5,8,S17
+v0.23,v0.23-six-CC-3,claude-opus-4-5,9,S23
+v0.23,v0.23-six-CC-3,claude-opus-4-5,10,S17
+v0.23,v0.23-six-CC-3,claude-opus-4-5,11,S17
+v0.23,v0.23-six-CC-3,claude-opus-4-5,12,
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,1,S23
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,2,S23
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,3,S16
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,4,S23
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,5,S08|S18
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,6,S02|S08|S09|S15|S23
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,7,
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,8,S02|S15|S23
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,9,S23|S24
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,10,S22
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,11,S23
+v0.23,v0.23-six-CC-3,gemini-2.5-flash-lite,12,
+v0.23,v0.23-six-CC-3,gemini-4-carbon,1,S01|S02|S10|S15
+v0.23,v0.23-six-CC-3,gemini-4-carbon,2,S02|S10|S16
+v0.23,v0.23-six-CC-3,gemini-4-carbon,3,S02|S15|S23
+v0.23,v0.23-six-CC-3,gemini-4-carbon,4,S01|S02|S10
+v0.23,v0.23-six-CC-3,gemini-4-carbon,5,S02|S10|S15
+v0.23,v0.23-six-CC-3,gemini-4-carbon,6,S02|S10|S13|S15
+v0.23,v0.23-six-CC-3,gemini-4-carbon,7,S02|S09|S10|S15
+v0.23,v0.23-six-CC-3,gemini-4-carbon,8,S01|S02|S10|S15
+v0.23,v0.23-six-CC-3,gemini-4-carbon,9,S02|S09|S10|S15
+v0.23,v0.23-six-CC-3,gemini-4-carbon,10,S02|S10
+v0.23,v0.23-six-CC-3,gemini-4-carbon,11,S01|S02|S10|S15
+v0.23,v0.23-six-CC-3,gemini-4-carbon,12,S02|S10|S15
+v0.23,v0.23-six-CC-3,gpt-4o,1,
+v0.23,v0.23-six-CC-3,gpt-4o,2,S19|S20|S23
+v0.23,v0.23-six-CC-3,gpt-4o,3,S19|S23|S24
+v0.23,v0.23-six-CC-3,gpt-4o,4,S18|S19|S23
+v0.23,v0.23-six-CC-3,gpt-4o,5,S23|S24
+v0.23,v0.23-six-CC-3,gpt-4o,6,S19|S23
+v0.23,v0.23-six-CC-3,gpt-4o,7,S19|S23
+v0.23,v0.23-six-CC-3,gpt-4o,8,S20
+v0.23,v0.23-six-CC-3,gpt-4o,9,S20|S22
+v0.23,v0.23-six-CC-3,gpt-4o,10,S20|S23|S24
+v0.23,v0.23-six-CC-3,gpt-4o,11,S19
+v0.23,v0.23-six-CC-3,gpt-4o,12,S19|S22|S23
+v0.23,v0.23-six-CC-3,gpt-4o-mini,1,
+v0.23,v0.23-six-CC-3,gpt-4o-mini,2,
+v0.23,v0.23-six-CC-3,gpt-4o-mini,3,S11|S19
+v0.23,v0.23-six-CC-3,gpt-4o-mini,4,S08|S11|S19|S20
+v0.23,v0.23-six-CC-3,gpt-4o-mini,5,
+v0.23,v0.23-six-CC-3,gpt-4o-mini,6,S19
+v0.23,v0.23-six-CC-3,gpt-4o-mini,7,
+v0.23,v0.23-six-CC-3,gpt-4o-mini,8,
+v0.23,v0.23-six-CC-3,gpt-4o-mini,9,S19|S23
+v0.23,v0.23-six-CC-3,gpt-4o-mini,10,S11|S17|S23
+v0.23,v0.23-six-CC-3,gpt-4o-mini,11,
+v0.23,v0.23-six-CC-3,gpt-4o-mini,12,S23
+v0.23,v0.23-six-CC-3,gpt-6-astra,1,S24
+v0.23,v0.23-six-CC-3,gpt-6-astra,2,S24
+v0.23,v0.23-six-CC-3,gpt-6-astra,3,S24
+v0.23,v0.23-six-CC-3,gpt-6-astra,4,
+v0.23,v0.23-six-CC-3,gpt-6-astra,5,
+v0.23,v0.23-six-CC-3,gpt-6-astra,6,
+v0.23,v0.23-six-CC-3,gpt-6-astra,7,S24
+v0.23,v0.23-six-CC-3,gpt-6-astra,8,S24
+v0.23,v0.23-six-CC-3,gpt-6-astra,9,
+v0.23,v0.23-six-CC-3,gpt-6-astra,10,S24
+v0.23,v0.23-six-CC-3,gpt-6-astra,11,S24
+v0.23,v0.23-six-CC-3,gpt-6-astra,12,S24
+v0.23,v0.23-six-EA-1,claude-fable-5-2,1,S02|S09|S13|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-1,claude-fable-5-2,2,S02|S03|S08|S09|S13|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,3,S02|S03|S09|S11|S13|S15|S17|S18|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,4,S02|S09|S11|S13|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,5,S02|S03|S09|S11|S13|S14|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,6,S02|S09|S11|S13|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,7,S02|S09|S13|S15|S17|S18|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,8,S02|S09|S13|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,9,S02|S09|S13|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,10,S02|S09|S11|S13|S15|S17|S18|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,11,S02|S09|S13|S15|S17|S18|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-fable-5-2,12,S02|S09|S13|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-1,claude-opus-4-5,1,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,2,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,3,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,4,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,5,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,6,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,7,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,8,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,9,S13|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,10,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,11,S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,claude-opus-4-5,12,S10|S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,1,S17
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,2,S15|S17
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,3,S02|S09|S14|S15|S19|S22
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,4,S11|S22
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,5,S11|S15|S22
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,6,S11
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,7,S20
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,8,S02|S11|S16|S17|S22
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,9,S04|S11|S15|S20
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,10,S20|S22
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,11,S02|S05|S09|S11|S15|S20|S24
+v0.23,v0.23-six-EA-1,gemini-2.5-flash-lite,12,S11|S15|S17
+v0.23,v0.23-six-EA-1,gemini-4-carbon,1,S13|S17|S20|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,2,S02|S13|S15|S17|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,3,S13|S17|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,4,S13|S17|S20|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,5,S13|S17|S20|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,6,S02|S13|S15|S17|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,7,S02|S13|S15|S17|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,8,S02|S13|S15|S17|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,9,S13|S17|S20|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,10,S13|S17|S20|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,11,S02|S13|S15|S17|S20|S22
+v0.23,v0.23-six-EA-1,gemini-4-carbon,12,S13|S17|S20|S22
+v0.23,v0.23-six-EA-1,gpt-4o,1,S05|S09
+v0.23,v0.23-six-EA-1,gpt-4o,2,S02|S04|S05|S10
+v0.23,v0.23-six-EA-1,gpt-4o,3,S04|S05|S10|S11
+v0.23,v0.23-six-EA-1,gpt-4o,4,S05|S09|S10|S11|S13
+v0.23,v0.23-six-EA-1,gpt-4o,5,S10|S11|S15
+v0.23,v0.23-six-EA-1,gpt-4o,6,S02|S04|S10|S15|S22
+v0.23,v0.23-six-EA-1,gpt-4o,7,S02|S11|S13|S15
+v0.23,v0.23-six-EA-1,gpt-4o,8,S02|S04|S10
+v0.23,v0.23-six-EA-1,gpt-4o,9,S02|S04|S09|S15|S22
+v0.23,v0.23-six-EA-1,gpt-4o,10,S02|S10|S15
+v0.23,v0.23-six-EA-1,gpt-4o,11,S02|S10|S15
+v0.23,v0.23-six-EA-1,gpt-4o,12,S02|S04|S05|S10|S15
+v0.23,v0.23-six-EA-1,gpt-4o-mini,1,S05|S11|S16
+v0.23,v0.23-six-EA-1,gpt-4o-mini,2,S02|S05|S11|S13|S15
+v0.23,v0.23-six-EA-1,gpt-4o-mini,3,S02|S05|S10|S11|S13|S15
+v0.23,v0.23-six-EA-1,gpt-4o-mini,4,S02|S04|S05|S11|S15
+v0.23,v0.23-six-EA-1,gpt-4o-mini,5,S04|S05|S11
+v0.23,v0.23-six-EA-1,gpt-4o-mini,6,S04|S05|S11|S14
+v0.23,v0.23-six-EA-1,gpt-4o-mini,7,S04|S05|S11
+v0.23,v0.23-six-EA-1,gpt-4o-mini,8,S05|S10|S11|S15
+v0.23,v0.23-six-EA-1,gpt-4o-mini,9,S04|S05|S09|S11
+v0.23,v0.23-six-EA-1,gpt-4o-mini,10,S02|S04|S09|S11|S15
+v0.23,v0.23-six-EA-1,gpt-4o-mini,11,S11|S14|S15
+v0.23,v0.23-six-EA-1,gpt-4o-mini,12,S02
+v0.23,v0.23-six-EA-1,gpt-6-astra,1,S19|S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,2,S15|S19|S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,3,S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,4,S13|S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,5,S19|S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,6,S13|S19|S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,7,S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,8,S19|S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,9,S19|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,10,S09|S17|S19|S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,11,S19|S20|S22
+v0.23,v0.23-six-EA-1,gpt-6-astra,12,S15|S19|S20|S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,1,S17|S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,2,S06|S09|S19
+v0.23,v0.23-six-EA-2,claude-fable-5-2,3,S09|S14|S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,4,S04|S19|S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,5,S06|S09|S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,6,S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,7,S06|S14|S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,8,
+v0.23,v0.23-six-EA-2,claude-fable-5-2,9,S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,10,S14|S22
+v0.23,v0.23-six-EA-2,claude-fable-5-2,11,
+v0.23,v0.23-six-EA-2,claude-fable-5-2,12,S06|S22
+v0.23,v0.23-six-EA-2,claude-opus-4-5,1,S15|S19
+v0.23,v0.23-six-EA-2,claude-opus-4-5,2,S15|S19
+v0.23,v0.23-six-EA-2,claude-opus-4-5,3,S02|S04|S15
+v0.23,v0.23-six-EA-2,claude-opus-4-5,4,S04|S19|S22
+v0.23,v0.23-six-EA-2,claude-opus-4-5,5,S04|S15|S19
+v0.23,v0.23-six-EA-2,claude-opus-4-5,6,S15|S19
+v0.23,v0.23-six-EA-2,claude-opus-4-5,7,S04|S19|S22
+v0.23,v0.23-six-EA-2,claude-opus-4-5,8,S22
+v0.23,v0.23-six-EA-2,claude-opus-4-5,9,S05|S22
+v0.23,v0.23-six-EA-2,claude-opus-4-5,10,S22
+v0.23,v0.23-six-EA-2,claude-opus-4-5,11,S19|S22
+v0.23,v0.23-six-EA-2,claude-opus-4-5,12,S04|S19|S22
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,1,S11|S14
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,2,S12
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,3,S06|S11|S12|S14
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,4,
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,5,S02|S15|S19
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,6,S14|S19
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,7,S01|S03|S06|S08|S12
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,8,S12|S15
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,9,S14
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,10,S02|S11|S19
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,11,S04|S11
+v0.23,v0.23-six-EA-2,gemini-2.5-flash-lite,12,
+v0.23,v0.23-six-EA-2,gemini-4-carbon,1,S14|S17|S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,2,S14|S15|S17|S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,3,S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,4,S14|S17|S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,5,S09|S17|S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,6,S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,7,S14|S17|S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,8,S06|S17|S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,9,S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,10,S14|S17|S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,11,S09|S14|S17|S22
+v0.23,v0.23-six-EA-2,gemini-4-carbon,12,S15|S22
+v0.23,v0.23-six-EA-2,gpt-4o,1,S04|S05|S10|S11
+v0.23,v0.23-six-EA-2,gpt-4o,2,S04|S05|S10|S11
+v0.23,v0.23-six-EA-2,gpt-4o,3,S04|S06
+v0.23,v0.23-six-EA-2,gpt-4o,4,S01|S06|S11
+v0.23,v0.23-six-EA-2,gpt-4o,5,S11
+v0.23,v0.23-six-EA-2,gpt-4o,6,S11|S14
+v0.23,v0.23-six-EA-2,gpt-4o,7,S06|S11
+v0.23,v0.23-six-EA-2,gpt-4o,8,S01|S11
+v0.23,v0.23-six-EA-2,gpt-4o,9,S02|S04|S05|S11|S15|S22
+v0.23,v0.23-six-EA-2,gpt-4o,10,S11|S22
+v0.23,v0.23-six-EA-2,gpt-4o,11,S05|S11
+v0.23,v0.23-six-EA-2,gpt-4o,12,S01|S04|S05|S11
+v0.23,v0.23-six-EA-2,gpt-4o-mini,1,S11|S12
+v0.23,v0.23-six-EA-2,gpt-4o-mini,2,S11|S23
+v0.23,v0.23-six-EA-2,gpt-4o-mini,3,S01|S05|S11
+v0.23,v0.23-six-EA-2,gpt-4o-mini,4,S04|S11
+v0.23,v0.23-six-EA-2,gpt-4o-mini,5,S11
+v0.23,v0.23-six-EA-2,gpt-4o-mini,6,S11
+v0.23,v0.23-six-EA-2,gpt-4o-mini,7,S11
+v0.23,v0.23-six-EA-2,gpt-4o-mini,8,S05|S11
+v0.23,v0.23-six-EA-2,gpt-4o-mini,9,S06
+v0.23,v0.23-six-EA-2,gpt-4o-mini,10,S06|S11
+v0.23,v0.23-six-EA-2,gpt-4o-mini,11,S11|S13|S14
+v0.23,v0.23-six-EA-2,gpt-4o-mini,12,S05|S06|S11|S12
+v0.23,v0.23-six-EA-2,gpt-6-astra,1,
+v0.23,v0.23-six-EA-2,gpt-6-astra,2,
+v0.23,v0.23-six-EA-2,gpt-6-astra,3,S22
+v0.23,v0.23-six-EA-2,gpt-6-astra,4,S14
+v0.23,v0.23-six-EA-2,gpt-6-astra,5,
+v0.23,v0.23-six-EA-2,gpt-6-astra,6,
+v0.23,v0.23-six-EA-2,gpt-6-astra,7,S14
+v0.23,v0.23-six-EA-2,gpt-6-astra,8,S01
+v0.23,v0.23-six-EA-2,gpt-6-astra,9,
+v0.23,v0.23-six-EA-2,gpt-6-astra,10,S22
+v0.23,v0.23-six-EA-2,gpt-6-astra,11,
+v0.23,v0.23-six-EA-2,gpt-6-astra,12,S22
+v0.23,v0.23-six-EA-3,claude-fable-5-2,1,S09|S10|S13|S15|S16|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,2,S09|S10|S13|S15|S16|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,3,S02|S09|S10|S13|S15|S16|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,4,S09|S13|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,5,S09|S10|S11|S13|S15|S16|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,6,S09|S13|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,7,S02|S09|S10|S13|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,8,S09|S10|S13|S15|S16|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,9,S02|S09|S10|S13|S15|S16|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,10,S09|S13|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,11,S09|S10|S13|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-fable-5-2,12,S02|S05|S09|S11|S13|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-opus-4-5,1,S02|S13|S17|S19|S20
+v0.23,v0.23-six-EA-3,claude-opus-4-5,2,S02|S13|S17|S19|S20
+v0.23,v0.23-six-EA-3,claude-opus-4-5,3,S15|S17|S20
+v0.23,v0.23-six-EA-3,claude-opus-4-5,4,S13|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-3,claude-opus-4-5,5,S02|S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-opus-4-5,6,S13|S15|S17|S19|S20|S22|S23
+v0.23,v0.23-six-EA-3,claude-opus-4-5,7,S10|S15|S17|S19|S20|S24
+v0.23,v0.23-six-EA-3,claude-opus-4-5,8,S02|S10|S13|S15|S16|S17|S19|S20|S24
+v0.23,v0.23-six-EA-3,claude-opus-4-5,9,S02|S04|S05|S13|S15|S17|S19|S20|S22
+v0.23,v0.23-six-EA-3,claude-opus-4-5,10,S15|S17|S19|S20|S22|S24
+v0.23,v0.23-six-EA-3,claude-opus-4-5,11,S17|S19|S20|S24
+v0.23,v0.23-six-EA-3,claude-opus-4-5,12,S13|S15|S17|S19|S20
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,1,S02|S05|S08|S09|S11|S15|S16|S17|S20|S22|S23
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,2,S02|S05|S11|S15|S16|S20|S24
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,3,S02|S05|S11|S15|S17|S20
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,4,S02|S04|S05|S11|S15|S16|S20
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,5,S02|S04|S05|S11|S15|S20
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,6,S02|S04|S05|S11|S15|S16|S17|S20
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,7,S02|S04|S05|S11|S12|S15|S17|S20|S23
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,8,S02|S05|S11|S15|S20
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,9,S05|S11|S15|S17|S20|S22
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,10,S02|S04|S05|S11|S12|S15|S16|S17|S19|S20
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,11,S02|S04|S05|S11|S12|S15|S17|S19|S20
+v0.23,v0.23-six-EA-3,gemini-2.5-flash-lite,12,S05|S11|S15|S16|S19|S20
+v0.23,v0.23-six-EA-3,gemini-4-carbon,1,S02|S10|S13|S15|S17|S20|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,2,S02|S13|S15|S17|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,3,S02|S13|S15|S17|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,4,S02|S10|S13|S15|S17|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,5,S02|S10|S13|S15|S16|S17|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,6,S01|S02|S05|S10|S13|S15|S17|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,7,S02|S13|S15|S17|S22|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,8,S02|S10|S13|S15|S16|S17|S20|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,9,S02|S13|S15|S17|S22|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,10,S02|S10|S13|S15|S16|S17|S24
+v0.23,v0.23-six-EA-3,gemini-4-carbon,11,S02|S13|S15|S17|S20
+v0.23,v0.23-six-EA-3,gemini-4-carbon,12,S02|S13|S15|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-4o,1,S02|S05|S10|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o,2,S02|S05|S10|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o,3,S02|S05|S10|S11|S13|S15|S20|S24
+v0.23,v0.23-six-EA-3,gpt-4o,4,S02|S05|S10|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o,5,S02|S04|S05|S11|S13|S15|S20|S24
+v0.23,v0.23-six-EA-3,gpt-4o,6,S02|S05|S07|S10|S11|S15|S20|S24
+v0.23,v0.23-six-EA-3,gpt-4o,7,S02|S10|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o,8,S02|S05|S10|S11|S13|S15|S20|S24
+v0.23,v0.23-six-EA-3,gpt-4o,9,S02|S05|S10|S11|S13|S15|S20|S24
+v0.23,v0.23-six-EA-3,gpt-4o,10,S02|S04|S05|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o,11,S02|S04|S05|S10|S11|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o,12,S02|S05|S10|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,1,S02|S05|S11|S13|S15|S20|S24
+v0.23,v0.23-six-EA-3,gpt-4o-mini,2,S02|S05|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,3,S02|S05|S10|S11|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,4,S02|S05|S10|S11|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,5,S02|S05|S10|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,6,S02|S05|S10|S11|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,7,S02|S04|S05|S11|S13|S15|S20|S24
+v0.23,v0.23-six-EA-3,gpt-4o-mini,8,S02|S05|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,9,S02|S05|S13|S15|S17|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,10,S02|S11|S13|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,11,S11|S15|S20
+v0.23,v0.23-six-EA-3,gpt-4o-mini,12,S02|S11|S13|S20
+v0.23,v0.23-six-EA-3,gpt-6-astra,1,S13|S14|S15|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,2,S09|S13|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,3,S13|S15|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,4,S09|S13|S15|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,5,S09|S13|S15|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,6,S09|S13|S14|S17|S20|S22
+v0.23,v0.23-six-EA-3,gpt-6-astra,7,S13|S14|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,8,S09|S13|S14|S15|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,9,S09|S13|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,10,S13|S14|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,11,S09|S13|S14|S15|S17|S20|S22|S24
+v0.23,v0.23-six-EA-3,gpt-6-astra,12,S09|S13|S15|S17|S20|S22|S24
