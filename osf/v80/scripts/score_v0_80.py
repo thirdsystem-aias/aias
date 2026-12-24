@@ -140,7 +140,7 @@ def markdown(T, usable, top):
                   f"**{first[0]['brand']} is ahead, and it doesn't pass our four rules for \"named most\".**" if len(first) == 1 else "**No clear number one.**", "", "| Level at the top | Named in | Share |", "|---|---|---|"]
             L += [line.format(**r) for r in first] + (["", "| The others | Named in | Share |", "|---|---|---|"] + [line.format(**r) for r in rest] if rest else [])
         else:
-            L += ["**We show no top here: it changed too often when one writer's questions were left out.**" if top else "", "", "| In alphabetical order | Named in | Share |", "|---|---|---|"]
+            L += ["**We show no top here: it changed too often when one set of questions was left out.**" if top else "", "", "| In alphabetical order | Named in | Share |", "|---|---|---|"]
             L += [line.format(**r) for r in sorted(placed, key=lambda r: r["brand"].lower())]
         L += ["", f"{len(R) - len(placed)} more brands were named in under 10% of the answers. They are in the data file.", ""]
     return "\n".join(L)

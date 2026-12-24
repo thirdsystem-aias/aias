@@ -18,6 +18,7 @@ AUTHORS = {"openai": "gpt-6-astra", "google": "gemini-4-carbon"}
 ASK = ("Write 20 questions that different adults in the US might type into an AI assistant when they are choosing among {what}. Vary the person, the need, the budget and the way of writing: "
        "some short, some long, some careless. Each question must ask which {what} to choose. Don't name any company, brand, store, product or price. Don't ask for a number of answers. One question per line, no numbering, nothing else.")
 OUT, STOP = K.PREREG / "written_v0_80.json", 3.0
+ONE_CALL = 0.85          # the most that one answer can cost: 16,384 tokens at $50 a million, and the question
 ORDINARY = {"i", "im", "ive", "id", "ill", "us", "usa", "ai", "america", "american"}
 
 
@@ -64,7 +65,7 @@ def write(call, cost, out_path=None, log=print):
     for s, model in AUTHORS.items():
         for c, (_, what, _f) in K.CATEGORIES.items():
             while c not in d["questions"].get(s, {}) and sum(t["set"] == s and t["category"] == c for t in d["full_texts"]) < 2:
-                if d["usd"] >= STOP:
+                if d["usd"] + ONE_CALL > STOP:                             # the limit is looked at before a call, for the dearest answer
                     sys.exit(f"STOP: ${d['usd']:.2f} spent")
                 got, _attempts, err = call(s, model, ASK.format(what=what))
                 if got is None:

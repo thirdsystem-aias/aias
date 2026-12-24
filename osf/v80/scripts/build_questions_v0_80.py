@@ -2,7 +2,8 @@
 """build_questions_v0_80.py -- the questions, before any answer exists. Four sets of 12 a category, and today's six as a bridge.
 
   --write       prereg/probes_v0_80.jsonl and questions_v0_80.md. Sets "openai" and "google" come from prereg/written_v0_80.json
-                (write_questions_v0_80.py): the first 12 that prereg/refused_v0_80.csv (set,category,question,reason) doesn't refuse.
+                (write_questions_v0_80.py): the first 12 that prereg/refused_v0_80.csv (set,category,question,reason) doesn't refuse. A refused
+                question may be typed as written or as the page prints it; one that matches nothing stops the build.
                 Where a category has fewer than 12, the reserve list below takes the place of the set, and the file says so
   --lockable    exit 1 unless both models wrote their sets, with at most two categories a set from the reserve list, and the files are up to date
 Set "grid": for each of the 4 needs, 3 questions in which every occasion, budget, buyer and wording comes up once (seed 800010).
@@ -57,6 +58,12 @@ def questions():
     written = json.loads(f.read_text(encoding="utf-8"))["questions"] if f.exists() else {}
     r = K.PREREG / "refused_v0_80.csv"
     refused = {(x["set"], x["category"], x["question"]) for x in csv.DictReader(r.read_text(encoding="utf-8").splitlines())} if r.exists() else set()
+    raw = {(s, c, q) for s, d in written.items() for c, qs in d.items() for q in qs}
+    back = {(s, c, ended(q)): (s, c, q) for s, c, q in raw}                  # as the page prints it, with its ending
+    lost = sorted(x for x in refused if x not in raw and x not in back)
+    if lost:
+        sys.exit(f"STOP: a refused question isn't in the written file: {lost[0]}")
+    refused = {back.get(x, x) for x in refused}
     G, out, source = grid(), [], {}
     for c, (_, what, _f) in K.CATEGORIES.items():
         sets = {"grid": G[c], "claude": [t.format(what=what) + CLAUDE_END for t in CLAUDE]}

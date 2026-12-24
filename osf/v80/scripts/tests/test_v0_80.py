@@ -340,8 +340,34 @@ class Writing(unittest.TestCase):
                     got = [x["prompt"] for x in q if x["probe_id"].startswith("hotels-google")]
                     self.assertEqual(got, [BQ.ended(x) for x in q0[1:13]])               # the next in the model's order takes the place
                     self.assertEqual(BQ.lockable()[0], ok)
+                    (d / "refused_v0_80.csv").write_text('set,category,question,reason\ngoogle,hotels,"' + BQ.ended(q0[2]) + '",names a store\n', encoding="utf-8")      # copied from the page
+                    got = [x["prompt"] for x in BQ.questions()[0] if x["probe_id"].startswith("hotels-google")]
+                    self.assertEqual(got, [BQ.ended(x) for x in q0[:2] + q0[3:13]])
+                    for wrong in ("google,hotels,Which hotel chains did nobody write about?,x", "openai,coffee," + '"' + q0[2] + '",x'):      # matches nothing; the right question under another category
+                        (d / "refused_v0_80.csv").write_text("set,category,question,reason\n" + wrong + "\n", encoding="utf-8")
+                        with self.assertRaises(SystemExit) as e:
+                            BQ.questions()
+                        self.assertIn("isn't in the written file", str(e.exception))
+                    (d / "refused_v0_80.csv").unlink()
             finally:
                 K.PREREG = keep
+
+    def test_the_writing_never_passes_its_limit(self):
+        BG = importlib.import_module("budget_v0_80")
+        for m in W.AUTHORS.values():                                         # the dearest answer costs less than the reserve
+            a, b = BG.prices(m, "standard", "2026-12-25")
+            self.assertLessEqual((1000 * a + 16384 * b) / 1e6, W.ONE_CALL)
+        for price in (0.05, 0.3, 0.7, W.ONE_CALL):
+            with tempfile.TemporaryDirectory() as d:
+                f = Path(d) / "w.json"
+                try:
+                    W.write(lambda s, m, q: ({"text": "no", "served_model": m, "tokens_in": 1, "tokens_out": 1, "tokens_thought": 0}, 1, None), lambda *_: price, f, log=lambda *_: None)
+                except SystemExit as e:
+                    self.assertIn("STOP", str(e))
+                spent = json.loads(f.read_text(encoding="utf-8"))["usd"]
+                self.assertGreater(spent, 0)
+                self.assertLessEqual(spent, W.STOP)
+                self.assertLessEqual(spent + K.STOP_USD, 50)
 
     def test_no_lock_without_the_writers(self):
         if not (K.PREREG / "written_v0_80.json").exists():

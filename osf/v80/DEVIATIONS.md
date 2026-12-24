@@ -21,7 +21,7 @@ Categories left out: what the author's employer's group sells under Samsung's na
 | Cuisinart, Attention Arc, 2020 to current | agencycompile.com/agencies/attention-arc | mediapost.com 407507, July 2025 |
 | Plymouth Rock, McKinney, 2025 to current | agencycompile.com/agencies/mckinney | The insurer's own release, November 3, 2025 |
 | Samsonite, Iris, 2021 to current | agencycompile.com/agencies/iris/clients | mediapost.com 386240, June 2023 |
-| Samsonite bought Béis | sgbonline.com, "Samsonite Group completes acquisition of BÉIS" (title only) | placera.se, October 2, 2026 (title only) |
+| Samsonite bought 85% of Béis | fashionunited.com, August 2026 (read by the reviewer) | sgbonline.com, "Samsonite Group completes acquisition of BÉIS" (title only). Closing announced on October 1 |
 | IHG, Iris, 2008 to current | agencycompile.com/agencies/iris/clients | mediapost.com 391804, December 2023 |
 | IKEA, Iris, 2016 to current | agencycompile.com/agencies/iris/clients | na.cheil.com/about, a list without dates |
 | Puma Run/Train, McKinney, March 2, 2023 | mediapost.com 383061 | adforum.com (title only). Whether it still holds isn't known |
@@ -29,7 +29,7 @@ Categories left out: what the author's employer's group sells under Samsung's na
 | Choice Hotels, McKinney, January 2019 to August 2024 | marketingdive.com 724197 (read by the reviewer) | media.choicehotels.com, both releases (titles only) |
 | Nationwide, McKinney, about 2009 to February 2016 | mediapost.com 268312 | adweek.com 99155 (title only) |
 | Starbucks, Iris, 2017 to 2023 | agencycompile.com/agencies/iris/clients | **None found** |
-| Mizuno, McKinney | mckinney.com, May 2, 2014 (title only) | shots.net (title only) |
+| Mizuno, McKinney, until 2015 | The Drum, April 16, 2015: 22squared replaced McKinney (read by the reviewer) | mckinney.com, May 2, 2014 (title only) |
 | Dunkin' and Henkel | na.cheil.com/about, under "Global Partnerships of Brands". No dates, and the word client isn't used | **None found.** Dunkin's reported lead agencies were others |
 | Henkel owns Olaplex and Not Your Mother's | henkel-northamerica.com, July 7, 2026; cosmeticsbusiness.com (titles) | |
 | Nestlé, Cheil | Wikipedia, "Cheil Worldwide", no date (read by the reviewer) | **None found.** Weak |
@@ -81,3 +81,17 @@ Logged here before scoring if used: a set that came from the reserve list; refus
 **Added by the drafter after the review.** The control with mixed lists (§4). In made-up worlds with the archive's answers two writers share the number one in 50% of comparisons and two mixed lists in 55%, so most of the change comes from asking other questions and little from who wrote them. The main test alone can't tell the two apart, and the texts say so.
 
 **Not taken over from the review:** nothing.
+
+## Entry 2 (ex ante, 2026-12-23): second look before the lock
+
+The same reviewer read the changed kit and wrote a second scoring program from §3 and §4. On 40 made-up data sets it gave the same result in all 720 comparisons.
+
+| Found | Change |
+|---|---|
+| A refused question typed as the page prints it stayed in, without a word | Both spellings are taken out. One that matches nothing stops the build. Tested |
+| Writing the questions could pass its $3 by the price of one answer | The limit counts the dearest possible answer before each call. Tested. Everything together stays at $50 or less |
+| §1 said that the writer matters more than the number of questions. The writer's effect had been assumed there | Sentence replaced |
+| Mizuno left McKinney in 2015; Samsonite holds 85% of Béis | §8, the marks and the source table corrected |
+| The reader's reasons didn't cover stores and prices | Added |
+| §4 left out three details that a second programmer needs | Added |
+| The run sheet went on after a failed test, and two examples in §2.3 would have stayed from the reserve list | Corrected in the run sheet |
