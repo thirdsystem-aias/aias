@@ -6,7 +6,7 @@ Every change after the lock gets an entry with its date, whether it was made bef
 
 ### Part A. Conflict-of-interest handling
 
-No brand is added or chosen. The brands are v0.75's: the registries of v0.20, v0.21 and v0.23, and two industries of v0.44. Headphones and cars are out, as in v0.75. §8 of the pre-registration holds v0.68's locked paragraph word for word, the category paragraphs of the statement of December 23, 2026, and the paragraph on the makers of the models. Eleven brands of the three tested categories have a declared tie, past or present. They stay in, are marked in the table, and the three figures are repeated without them.
+No brand is added or chosen. The brands are v0.75's: the registries of v0.20, v0.21 and v0.23, and two industries of v0.44. Headphones and cars are out, as in v0.75. §8 of the pre-registration has one general statement on the author's employer, the ties that are closer to this study, and the paragraph on the makers of the models. No brand carries a mark (Entry 1e).
 
 ### Part B. The drafter's own hostile review
 
@@ -66,17 +66,9 @@ On December 23, 2026 the drafter ran the script that sends the questions once, w
 
 **Checked again with the study's own scripts after the changes:** the power table, now with 29 worlds; the whole made-up run from text to verdicts; the pause, the stop and the resume; the high case.
 
-## Entry 1b (ex ante, 2026-12-23): Cetaphil gets the mark
+## Entry 1b (ex ante, 2026-12-23): withdrawn
 
-A check made for v0.75 by another session found an agency tie that the program's earlier lists leave out. Cheil Worldwide is a company in which Samsung Electronics holds shares.
-
-| Fact | Public source, read on December 23, 2026 by that session |
-|---|---|
-| Barbarian, owned by Cheil Worldwide, was named Cetaphil's global digital agency | LBB, November 18, 2020, https://lbbonline.com/news/barbarian-wins-global-cetaphil-digital-business ; MediaPost, November 23, 2020, https://www.mediapost.com/publications/article/358023/cetaphil-taps-barbarian-as-global-digital-agency.html |
-| Barbarian's parent was Cheil Worldwide before that date | MediaPost, March 13, 2018, https://www.mediapost.com/publications/article/315929/barbarian-wins-aor-duties-for-loreals-essie.html |
-| Galderma, Cetaphil's owner, is listed as a client of McKinney, also part of Cheil, from 2025 to "Current" | One agency directory, https://www.agencycompile.com/agencies/mckinney/clients . It doesn't say for which product |
-
-When Barbarian's work ended wasn't found. **Changed, before the lock and before any answer:** the sentence in §8, the mark in the table and in `brands_v1_44.csv`, and the three figures without marked brands, which now leave out Cetaphil too. No question, brand, test, bar or rule changed.
+It added a mark for one brand's agency tie. Entry 1e took its place. The first text is in the git history of this file.
 
 ## Entry 1c (ex ante, 2026-12-23): second look at the changes
 
@@ -90,20 +82,27 @@ Another session of Claude Opus 5.6, which had made neither the study nor the cha
 | The check for keys in the raw file had no command | Added to `LOCK_STEPS.md` |
 | A test read a branch, which can be deleted | It reads the commit |
 
-## Entry 1d (ex ante, 2026-12-23): the lists compared with one table of ties
+## Entry 1d (ex ante, 2026-12-23): withdrawn
 
-The program now has one table of ties for all studies, checked by a second session. All 115 brands of `brands_v1_44.csv` were run against it.
+It compared the brands with a table of ties. Entry 1e took its place. The first text is in the git history of this file.
 
-| Brand | Found | Source | In this study |
-|---|---|---|---|
-| L'Oréal Paris | Cheil India got the shopper marketing of one hair color line, Casting Crème Gloss, April 2013. End not found | https://www.afaqs.com/news/advertising/37334_cheil-india-wins-disney-and-loreal-paris-shopper-marketing-mandate ; https://www.campaignindia.in/article/cheil-to-handle-shopper-marketing-and-digital-campaigns-for-disney-loreal/418532 | Agency mark in the brand file, sentence in §8. It was already marked for the joint company of 2022 to 2025, so the figures without marked brands leave out the same eleven brands as before |
-| CoverGirl | Try-on feature in Samsung's Galaxy S9 and S9+, March 2018 | https://drugstorenews.com/beauty/covergirl-samsung-galaxy-modiface-makeup | Sentence in §8, no mark |
-| Johnnie Walker | Campaigns by Iris in 2010 and, at the latest, September 2014. Cheil bought its first stake in Iris in November 2014 | Campaign Asia, September 9, 2010; Ads of the World, September 2014; MediaPost, November 25, 2014 | Sentence in §8, no mark |
-| La Prairie, Chantecaille; Woodford Reserve; Hennessy | Agency work for another brand of the same owner (Eucerin; Jack Daniel's), or for the company that sells the brand in China (2013 and 2014) | Named in the table of ties | Listed here, no mark |
-| Hilton, Marriott, IHG | Supply: screens or a smart-room project, 2017 to 2026 | As in v0.75 §8 | Already declared and marked in the brand file. In no test |
+## Entry 1e (ex ante, 2026-12-24): one general statement in place of lists and marks, and an earlier window
 
-The other marks were found in place. A brand that isn't in the table of ties may still have one. The table of brands now says beside each mark what stands behind it and when. No question, brand, test, bar or rule changed.
+Made before the lock and before any call. No answer to this study exists.
+
+**The statement.** The author decided that new studies carry one general statement on his employer and no list of ties brand by brand.
+
+| Removed | What stands there now |
+|---|---|
+| In §8: v0.68's locked paragraph, the category paragraphs and the sentences on single brands | The statement, and the ties that touch the subject or an industry of the study |
+| The two columns of ties in `brands_v1_44.csv` | Nothing. The rows, names and order are v0.75's |
+| The mark and the note beside a brand in the table of results | Nothing |
+| **A robustness run:** the three figures without the eleven marked brands | Nothing. It rested on the marks. The runs without each category, without each vendor and without the ten largest jumps stay |
+
+No question, brand, test, bar or verdict rule changed. The removed run never had a say in a verdict.
+
+**The window.** Calls may start on December 25, 2026, 00:00 US Central, where the draft had December 28. No scientific reason held the study back. An earlier day is better: less time passes since December 23, when the six were asked before. The last day, January 10, 2027, stays. §2.3 now says that v0.75's answers would be only days older. That weakens the case for asking the newest models again. What stays of it: both sides under the same conditions, and the six on the same day. The made-up worlds with a date effect (§6.2) are unchanged.
 
 ## Entry 2: the author's decision
 
-Not given yet. The lock waits for it. It has to cover five things: running the study; the sentences added in Entries 1b and 1d; spend up to $24, with the pause at $20 approved in advance or not; the sentences of the paragraph on the makers of the models that were changed after he approved it for v0.75; and the date of the lock.
+Not recorded yet. The lock waits for it. It has to cover: running the study; spend up to $24, with the pause at $20 approved in advance or not; §8 as it stands now; and the date of the lock.

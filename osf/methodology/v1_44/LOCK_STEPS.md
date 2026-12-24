@@ -2,7 +2,7 @@
 
 Commands run from the root of the worktree, with the program's Python and `PYTHONDONTWRITEBYTECODE=1`. `S` stands for `osf/methodology/v1_44/scripts`.
 
-**Before step 1:** the author's yes is dated in Entry 2 of `DEVIATIONS.md`, with the changed sentences on the makers of the models; the word DRAFT is out of the registration's header, with the date of the lock in its place; "await his yes" and "It awaits" or "They await the author's yes" in §8 are replaced by the date of his yes, and the manifest is written again. The pages of section 2.5 and the prices are read live again that day.
+**Before step 1:** the author's yes is dated in Entry 2 of `DEVIATIONS.md`, §8 included; the word DRAFT is out of the registration's header, with the date of the lock in its place; and the manifest is written again. The pages of section 2.5 and the prices are read live again that day.
 
 **Never start the script of step 6 with its run flag before its turn, not even to see it refuse.** Its dry run belongs to step 1.
 
@@ -37,7 +37,19 @@ Commands run from the root of the worktree, with the program's Python and `PYTHO
   if grep -qiE '(^|[^a-z])sk-[a-z0-9*_-]{6}|AIza[a-z0-9_-]{6}|api[ _-]?key' "$R"; then echo "STOP: the raw file may hold a key"; exit 1; fi )
 ```
 
-**Dates.** The script sends nothing before December 28, 2026, 00:00 US Central, or after January 10, 2027, 23:59 US Central. Aim for Tuesday, January 5, or Wednesday, January 6, in the morning.
+**Dates.** The script sends nothing before December 25, 2026, 00:00 US Central, or after January 10, 2027, 23:59 US Central. Aim for this:
+
+| When (US Central) | What |
+|---|---|
+| Thursday, December 24 | Steps 1 to 4, before v0.75 is scored. If it has been scored by then, `DEVIATIONS.md` says first who had seen its results |
+| Friday, December 25, morning | Steps 5 and 6, once v0.75 has said "result: done" and a second start of it has sent nothing more |
+| The same day | Steps 7 and 8 |
+
+**v0.75 goes first.** Its calls end by rule at 18:01 on December 26. If it isn't whole on Friday morning, wait for it.
+
+**v0.80 and v0.81 start on the evening of December 26,** and v0.80's calls must end on December 31. If this study hasn't started by 12:00 on December 26, let those two go first, and take the first free day after them. January 10 is the last one.
+
+**Google's spending limit.** Look at it before step 6. This study needs about $5 there, $7 at most. A limit reached in the middle of the 24 hours can cost the study.
 
 **Time.** v0.68 sent 2,520 calls to the same seven models in about three hours. This study has 1,596.
 

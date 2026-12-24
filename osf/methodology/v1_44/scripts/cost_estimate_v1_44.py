@@ -41,7 +41,7 @@ def main():
     probes, rows, tot = [json.loads(x) for x in (K.PREREG / "probes_v1_44.jsonl").read_text(encoding="utf-8").splitlines()], [], dict.fromkeys(("low", "expected", "high", "bound"), 0.0)
     for p in K.PANEL:
         m = p["model_id"]
-        pin, pout = BG.prices(m, p["mode"], "2027-01-05")
+        pin, pout = BG.prices(m, p["mode"], "2026-12-25")
         i, plan, top = PLAN[m]
         cost, u, n = lambda out: (i * pin + out * pout) / 1e6, dict.fromkeys(tot, 0.0), 0
         for q in probes:

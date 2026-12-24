@@ -3,7 +3,7 @@
 
 --questions  prereg/probes_v1_44.jsonl and questions_v1_44.md: 24 of v0.75's 36 grid questions a category, cut by rule, and v0.68's six in the three
              tested categories; text unchanged. Hotels and car insurance carry the phase K, so that they form a block of their own
---brands     prereg/brands_v1_44.csv, v0.75's file with two marks added (Cetaphil and L'Oréal Paris, agency tie), and names_v1_44.csv, v0.75's list with two rules changed (ANY_CASE)
+--brands     prereg/brands_v1_44.csv, v0.75's file without its two columns of ties, and names_v1_44.csv, v0.75's list with two rules changed (ANY_CASE)
 --parity     prereg/reader_check_v1_44.json: that reader beside v0.68's own codes
 --six        prereg/six_v1_44.csv: v0.68's archived answers in skincare, makeup and premium spirits, read with this study's reader
 
@@ -47,18 +47,11 @@ def questions():
 
 
 def brands():
-    """v0.75's list left out an agency tie of Cetaphil and one of L'Oréal Paris. Their rows get the mark; nothing else changes."""
-    out, hit = [], 0
-    for x in show(K.V75, K.V75_FILES["brands"]).decode("utf-8").splitlines(keepends=True):
-        end = x[len(x.rstrip("\r\n")):]
-        f = x.rstrip("\r\n").split(",")
-        if (f[0], f[2]) in (("v0.20", "Cetaphil"), ("v0.21", "L'Oréal Paris")):
-            f[5], hit = "1", hit + 1
-            x = ",".join(f) + end
-        out.append(x)
-    if hit != 2:
-        sys.exit("the two rows weren't found once each")
-    return "".join(out).encode("utf-8")
+    """v0.75's list without its last two columns (agency_tie, supply_tie). No row, name or order changes."""
+    rows = show(K.V75, K.V75_FILES["brands"]).decode("utf-8").splitlines()
+    if not rows[0].endswith(",agency_tie,supply_tie"):
+        sys.exit("v0.75's list doesn't end in the two columns")
+    return "".join(x.rsplit(",", 2)[0] + "\n" for x in rows).encode("utf-8")
 
 
 def names():

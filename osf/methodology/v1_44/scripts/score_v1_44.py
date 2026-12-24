@@ -77,10 +77,6 @@ def brand_names():
     return {(b["category"], b["unit"]): b["brand"] for b in read(K.PREREG / "brands_v1_44.csv")}
 
 
-def tied(name):
-    return name in K.AGENCY | K.SUPPLY | K.PAST
-
-
 def score(rows, six, units=None):
     units, name = units or registry(), brand_names()
     kind = lambda r: "six" if "-six-" in r["question"] else "bank"      # noqa: E731
@@ -133,7 +129,6 @@ def score(rows, six, units=None):
         k = [np.array([bool(f(c, u, i)) for i, u in enumerate(units[c])]) & j for c, j in zip(K.TESTED, ix)]
         p, q = T.cut(X, k), T.cut(Y, k)
         return {"brands": int(sum(i.sum() for i in k)), **T.three(p, q)}
-    res["S_Without_brands_with_a_tie"] = again(lambda c, u, i: not tied(name[(c, u)]))
     top = {(c, units[c][i]) for c, x, j in zip(K.TESTED, X, ix) for i in np.where(j)[0] if abs(T.jump(x).mean(1)[i]) >= np.sort(np.abs(sa))[-10]}
     res["S_Without_the_ten_largest_jumps_under_the_six"] = again(lambda c, u, i: (c, u) not in top)
     if old[1] == "gpt-4o" and "gpt-4o-mini" in good:
@@ -145,7 +140,7 @@ def score(rows, six, units=None):
     table = []
     for c, x, y, j in zip(K.TESTED, X, Y, ix):
         for i, u in enumerate(units[c]):
-            row = {"category": K.CATEGORY[c], "brand": name[(c, u)], "tie": int(tied(name[(c, u)])), "tie_note": K.TIE_NOTE.get(name[(c, u)], ""), "in_the_tests": int(j[i])}
+            row = {"category": K.CATEGORY[c], "brand": name[(c, u)], "in_the_tests": int(j[i])}
             for lab, p in (("six", x), ("other_24", y)):
                 o, w = 100 * p[0][i].mean(), 100 * p[1][i].mean()
                 row.update({f"older_{lab}": round(o, 1), f"newest_{lab}": round(w, 1), f"jump_{lab}": round(w - o, 1)})

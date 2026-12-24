@@ -52,14 +52,14 @@ Z = 1.959964
 TRAVELS, LOST = 0.50, 0.30                         # H_Same_Jump: v1.39's bars for the same statistic
 HOLD = 0.50                                        # what every check of H_Same_Jump has to reach. v1.39 asked 0.30 of some; made-up worlds showed that this lets one vendor or one category through
 SAME, OTHER = 0.70, 0.50                           # H_Bridge_24: the program's bars for the reliability of a set of questions (v0.75, H_Six)
-SAME_DAY = 0.70                                    # FALSIFIED of H_Same_Jump also needs December's and January's jumps on the six to agree this well
+SAME_DAY = 0.70                                    # FALSIFIED of H_Same_Jump also needs December's jumps on the six and those of the day to agree this well
 MIN_SIX = 5                                        # and at least five of the six answered in every seat, in each category
 GAIN, NO_GAIN = 0.20, 0.10                         # H_Old_Bridge_Helps, v1.39's bars
 SIZES = (6, 12, 24)
 SEED_CUT, SEED_ORDER = 1440001, 1440002            # which 24 questions, and the order in which they are asked. No verdict uses a seed
 
 PAUSE_USD, STOP_USD = 20.0, 24.0
-WINDOW_START = datetime(2026, 12, 28, 6, 0, 0, tzinfo=timezone.utc)
+WINDOW_START = datetime(2026, 12, 25, 6, 0, 0, tzinfo=timezone.utc)
 WINDOW_HARD_END = datetime(2027, 1, 11, 5, 59, 59, tzinfo=timezone.utc)      # Sun 2027-01-10 23:59:59 US Central; a batch sent then ends by January 12
 WINDOW_HOURS = 24                                  # everything is sent within a day of the first request
 
@@ -70,15 +70,6 @@ V68_RAW = ("v0.68-acquisition-locked", "osf/v68/data/v68_raw.jsonl")
 V68_PROBES = ("v0.68-prereg-r1", "osf/v68/prereg/probes_v0_68.jsonl")
 V68_CODED = ("7c775196ac87415cebdd471a5e07d98268ac19ff", "osf/v68/data/v68_coded.csv")
 DEPS = []
-
-AGENCY = {"Eucerin", "Cetaphil", "L'Oréal Paris", "Jack Daniel's", "Choice Hotels", "IHG", "Nationwide"}      # agency work, past or present (v0.75 section 8; Cetaphil and L'Oréal Paris: DEVIATIONS, Entries 1b and 1d)
-SUPPLY = {"IHG", "Hilton", "Marriott"}
-PAST = {"Lancôme", "SkinCeuticals", "La Roche-Posay", "CeraVe", "Maybelline", "L'Oréal Paris", "NYX Professional Makeup", "Giorgio Armani Beauty"}   # v0.68 DEVIATIONS Entry 3
-
-# What stands behind each mark of the three tested categories, with its year: printed in the table beside the brand
-_JOINT = "owner L'Oréal: joint company with Hotel Shilla, 2022 to January 2025"
-TIE_NOTE = {**dict.fromkeys(PAST, _JOINT), "Eucerin": "agency work, search marketing, from 2024", "Cetaphil": "agency work, global digital, named November 2020; end not found",
-            "Jack Daniel's": "agency work, UK digital, from 2022, later replaced", "L'Oréal Paris": "agency work, one hair color line in India, April 2013; and " + _JOINT}
 
 
 def seat(options, good):

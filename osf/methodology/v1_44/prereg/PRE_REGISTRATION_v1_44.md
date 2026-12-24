@@ -1,6 +1,6 @@
 # AIAS™ Methodology: Pre-Registration v1.44 (the bridge on other questions): when AI models change, does a brand jump the same way whatever is asked?
 
-**Revision r1, DRAFT of 2026-12-23.** It becomes locked once the tag `v1.44-prereg-r1` is on origin. No model has been asked anything for this study.
+**Revision r1, DRAFT of 2026-12-24.** It becomes locked once the tag `v1.44-prereg-r1` is on origin. No model has been asked anything for this study.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -15,7 +15,7 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 | Models | Older: Claude Opus 4.5, GPT-4o (stand-in GPT-4o mini), Gemini 2.5 Flash-Lite. Newest: Claude Fable 5.2, GPT-6 Astra, Gemini 4 Carbon |
 | Compared with | The same brands' jumps on the six questions in use, measured on December 23, 2026 (v0.68). The six asked again on the day show if time has moved them |
 | Cost | $12.71 low, $16.26 expected, $23.46 high. The script pauses at $20 and never passes $24 |
-| Must run by | Last request January 10, 2027, 23:59 US Central. OpenAI ends GPT-4o on January 14 |
+| When | From December 25, 2026, 00:00 US Central, as soon as no other paid collection is running. Last request January 10, 2027, 23:59 US Central. OpenAI ends GPT-4o on January 14 |
 | Lock | Tag `v1.44-prereg-r1` on origin, then an anchor file and a deposit at OSF `ec6wh`, folder `methodology/v1_44`, before the first call |
 
 ---
@@ -74,11 +74,11 @@ This study asks 24 other questions. After January 14, 2027 it can't be done for 
 | Three older models, and GPT-4o mini as stand-in | 24 questions, 3 times; the six in use, 3 times | 24 questions, once |
 | Three newest models | 24 questions, once; the six in use, 2 times | not asked |
 
-**Why three categories carry the tests.** Only there do we have jumps on the six questions, from v0.68. Headphones and cars are in v0.68 too, and v0.75 has no questions for them, because of the author's ties.
+**Why three categories carry the tests.** Only there do we have jumps on the six questions, from v0.68. Headphones and cars are in v0.68 too, and v0.75 has no questions for them, because the author's corporate group sells there or supplies the makers.
 
 **Why the older models also answer about hotels and car insurance.** Those answers can't be had after January 14. They cost about 35 cents. They carry no test. Once v0.75 is scored, they show jumps in two service industries.
 
-**Why the six again on the same day.** December's six and January's 24 differ in two things: the questions and the date. Without this, a low result could be either. The main comparison keeps December's six, which have twelve repeats on each side; January's are too few to take their place.
+**Why the six again on the same day.** The six of December 23 and the 24 differ in two things: the questions and the date. Without this, a low result could be either. The main comparison keeps December's six, which have twelve repeats on each side; those of the day are too few to take their place.
 
 **Why one repeat of the 24 for the newest.** It pays for the six. Most of the noise is in the questions: in made-up worlds like the archive, the primary test is CONFIRMED about as often as with two.
 
@@ -91,19 +91,19 @@ The newest models are answering the 24 questions for v0.75. Using those answers,
 | | Same day (chosen) | v0.75's answers as the newest side |
 |---|---|---|
 | Expected cost | $16.26 | about $3 |
-| Time between the two sides | Under 24 hours | One to two weeks |
+| Time between the two sides | Under 24 hours | Days if this runs in December, up to two and a half weeks if it runs by January 10 |
 | If a vendor changes a model in between | Both sides are asked under the same conditions, and the served ID is checked | It would look like a jump. On December 15 Google began to answer requests for one of its models with another, so this does happen |
 | Depends on another study | No | On v0.75 being complete and scored |
 | Made-up worlds without any jump, with brands drifting between the dates | Nothing to correct | The reliability of the jumps rises from 0 to about 0.16 by itself, since drift looks like a jump. No false CONFIRMED came of it |
 | Fits a bridge as a tracker would print it | Yes: old and new on the same day | No |
 
-The cheaper route might well have given the same answer. It would have left every result open to one objection. We take the same day, and look at the cheaper route afterwards (section 4.4): that tells future bridges whether they can save the money.
+The cheaper route might well have given the same answer, and the closer this runs to December 24, the more likely that is. It would still have left every result open to one objection. We take the same day, and look at the cheaper route afterwards (section 4.4): that tells future bridges whether they can save the money.
 
 **v0.75 stays closed.** Its answers weren't opened, counted or listed for this text, and no test here uses them.
 
 ### 2.4 Settings
 
-As in v0.68: at most 16,384 output tokens, the vendors' defaults, no system prompt, no search, independent calls, one random order of questions (seed 1440002). Claude goes through the batch service in both generations, the others live. The calls go out in five blocks: everybody once; the older models again; hotels and car insurance; the newest models' second repeat of the six; the older models' third repeat. Within a block the models are asked in parallel. After the third block every test can be scored, so a stop for money cuts repeats only, as long as answers don't run more than about a fifth above the high case of section 10. Far longer ones could cut the second block, and the study would then end UNDETERMINED. Every request is sent within 24 hours of the first, from December 28, 2026 on, and none after 2027-01-11, 05:59:59 UTC. A batch sent at the last moment may end up to 24 hours later, two days before GPT-4o ends.
+As in v0.68: at most 16,384 output tokens, the vendors' defaults, no system prompt, no search, independent calls, one random order of questions (seed 1440002). Claude goes through the batch service in both generations, the others live. The calls go out in five blocks: everybody once; the older models again; hotels and car insurance; the newest models' second repeat of the six; the older models' third repeat. Within a block the models are asked in parallel. After the third block every test can be scored, so a stop for money cuts repeats only, as long as answers don't run more than about a fifth above the high case of section 10. Far longer ones could cut the second block, and the study would then end UNDETERMINED. Every request is sent within 24 hours of the first, from 2026-12-25, 06:00 UTC on, and none after 2027-01-11, 05:59:59 UTC. A batch sent at the last moment may end up to 24 hours later, two days before GPT-4o ends.
 
 ### 2.5 When the older models go
 
@@ -196,7 +196,7 @@ No correction for three tests. All are reported.
 
 ### 4.4 Printed without a verdict
 
-The highest correlation that section 4.1 could reach given how noisy both sets are. Reliability with 6 and 12 questions, for both sets. Each category and each vendor alone; ranks in place of rates. Of the brands that jumped ten points or more on the six, how many go the same way, and how many by ten points or more. The average difference between the two jumps in points. The six on the day against December's six, and against the 24; the same for the plain rates, by generation. Agreement of the plain rates under the two sets, by generation. The three figures without brands with a declared tie, and without the ten largest jumps. Everything with GPT-4o mini in OpenAI's seat. Refusals, cut answers and answers that name no registry brand, by model. The table of the 72 brands, with ties marked.
+The highest correlation that section 4.1 could reach given how noisy both sets are. Reliability with 6 and 12 questions, for both sets. Each category and each vendor alone; ranks in place of rates. Of the brands that jumped ten points or more on the six, how many go the same way, and how many by ten points or more. The average difference between the two jumps in points. The six on the day against December's six, and against the 24; the same for the plain rates, by generation. Agreement of the plain rates under the two sets, by generation. The three figures without the ten largest jumps. Everything with GPT-4o mini in OpenAI's seat. Refusals, cut answers and answers that name no registry brand, by model. The table of the 72 brands.
 
 **After v0.75 is scored** (`--later`, its own file, never a verdict): the jumps with v0.75's answers as the newest side, beside the same-day ones; and the jumps in hotels and car insurance, where that is the only newest side there is.
 
@@ -339,7 +339,7 @@ The drafter read the study once as a hostile reader (`DEVIATIONS.md`, Entry 0, P
 | **Two simple stories pass the primary test:** outside fame, and price | Printed in section 6.1. CONFIRMED is worded as "jumps repeat" |
 | Brands of a kind move together by question in premium spirits | Section 6.4 |
 | A second try would have started the money at zero | There is no second try |
-| Two ties were missing from section 8, a pointer to sources too, and a changed paragraph was called approved | Corrected |
+| Section 8 lacked two ties and a pointer to sources, and called a changed paragraph approved | Corrected. On December 24 one general statement took the place of the list of ties by brand (Entry 1e) |
 | "Nobody can do it after January 14" was too strong | Corrected in section 0 |
 | A stop for money could have emptied a seat | New order of the calls (section 2.4) |
 | The estimate used planned lengths | Priced again with v0.68's recorded answers (section 10) |
@@ -352,29 +352,11 @@ The drafter read the study once as a hostile reader (`DEVIATIONS.md`, Entry 0, P
 
 ## 8. Declarations
 
-**Conflict of interest.** The author is Director, Corporate Brand Creative and Governance at Samsung Electronics America. This study re-asks questions against brand registries fixed in earlier phases (v0.19–v0.23); it performs no new brand selection, and each registry carries its source-phase conflict-of-interest handling forward unchanged. In the automotive registry, Samsung subsidiaries hold tier-2/3 component supply relationships with several registry brands — Harman International (audio systems), Samsung SDI (battery cells), and Samsung Display (infotainment) — characterized in the source phase as non-competitive, with no brand-level overlap, and imposing no operational restriction on registry composition (v0.22 Declarations; screened in v0.22 DEVIATIONS Entry 0, Part B), and two supply ties of the same kind found since, with Tesla (Samsung Electronics semiconductor contract, 2025) and Hyundai (Samsung SDI battery supply agreement, 2023), are likewise non-competitive, with no brand-level overlap, and impose no restriction on registry composition (v0.46 DEVIATIONS Entry 0). In the audiophile-headphones registry, AKG was substituted with Denon before the v0.19 pre-registration lock because AKG's parent, Harman International, is a Samsung subsidiary. Correction (November 10, 2026): Denon, which replaced AKG in the v0.19 registry, has itself been owned by Harman International, a wholly owned subsidiary of Samsung Electronics, since September 23, 2025, when Harman completed its acquisition of Sound United from Masimo; the v0.19 headphones registry therefore includes one Samsung-group brand. The substitution did not achieve its purpose, and this was not noticed until November 10, 2026. Samsung's affiliate Cheil Worldwide, or its Iris agency, has done agency work for five registry brands used here (Chevrolet, BMW, Bentley, Jack Daniel's, Eucerin; v0.62 DEVIATIONS Entry 0, Part F); the primary result is also reported without them and Denon. Samsung Electronics had no role in the design, conduct, analysis or reporting of this work.
+**Conflict of interest.** I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research.
 
-(The paragraph above is v0.68 §8 as locked, word for word. In this study no question is about headphones or cars, so Denon and the car brands aren't measured; hotels and car insurance come from the registry of v0.44; "the primary result" is given without the brands listed below. Samsung SDI is an associate company, 19.4% held by Samsung Electronics, where the text says subsidiary: v0.68 DEVIATIONS, Entry 3.)
+Some ties are closer to this study. Cheil Worldwide, a Samsung affiliate, sells AI-visibility services, which is the subject here. Hotel Shilla runs hotels, and Samsung Fire & Marine sells car insurance in South Korea; this study asks about both industries, and no test uses the answers. No brand in the registry belongs to the group.
 
-**The brands of this study** (category paragraphs of the program's statement of December 23, 2026, unchanged, as in v0.75 §8).
-
-*Skincare and makeup.* No brand in the registry belongs to the group. Agencies of Cheil Worldwide were appointed in 2024 to run search marketing for Eucerin in several regions. Hotel Shilla held 30% of a skincare company formed with L'Oréal from 2022 until January 2025.
-
-*Premium spirits.* No brand in the registry belongs to the group. Iris was the UK digital agency of Jack Daniel's from 2022 and was later replaced. Hotel Shilla's duty-free shops sell spirits.
-
-*Service industries.* No brand in the registry belongs to the group. Samsung Fire & Marine insures business risks in the United States, directly and through Canopius. Samsung Bioepis supplies medicines sold by subsidiaries of CVS and Express Scripts. Agencies in Cheil Worldwide's network have worked for Nationwide, Choice Hotels, IHG, Kroger, Starbucks, Dunkin', Burger King, Subway, Domino's, Popeyes, Pizza Hut, Ross Dress for Less and Burlington. Samsung products or services are used by or linked with Walmart, Kroger, Walgreens, IHG, Hilton, Marriott and McDonald's. Several retailers in the registry sell Samsung products.
-
-Barbarian, an agency of Cheil Worldwide, was named global digital agency of Cetaphil in November 2020. An agency directory lists Galderma, Cetaphil's owner, as a client of McKinney, also part of Cheil, since 2025. (Added on December 23, 2026, after a check for v0.75 found the tie; sources in `DEVIATIONS.md`, Entry 1b. **It awaits the author's yes.** When that work ended wasn't found.)
-
-Cheil India took on the shopper marketing of one hair color line of L'Oréal Paris in April 2013. From March 2018, CoverGirl products could be tried on with the camera of Samsung's Galaxy S9 phones. Iris worked for Johnnie Walker in 2010 and again no later than September 2014, before Cheil bought its first stake in that agency. (Added on December 23, 2026, when the lists were compared with one checked table of ties for all studies; sources in `DEVIATIONS.md`, Entry 1d. **They await the author's yes.** L'Oréal Paris is marked for it; the other two aren't.)
-
-Cheil Worldwide, a Samsung affiliate, sells AI-visibility services. (Sentence of v1.39, section 9; source in v0.68 DEVIATIONS, Entry 3. Of all ties, it is the closest to the subject of this study.)
-
-(Of the service brands, this study asks about hotels and car insurance only. Hotel Shilla runs hotels outside the registry. The table marks Eucerin, Cetaphil, Jack Daniel's and the eight brands that L'Oréal owns or makes under license: Lancôme, SkinCeuticals, La Roche-Posay, CeraVe, Maybelline, L'Oréal Paris, NYX and Giorgio Armani Beauty. The table says beside each mark what stands behind it and when. The three figures are also given without them. Choice Hotels, IHG, Hilton, Marriott and Nationwide are in no test.)
-
-**Ties with the makers of the models** (the paragraph of v0.75 §8, which the author approved for new studies on December 23, 2026 with a general yes. The sentences on what is measured were changed for this study, and **the changed sentences await his yes**: `DEVIATIONS.md`, Entry 2. Sources: v0.75 DEVIATIONS, Entry 2). Samsung Electronics, the parent of the author's employer, is an investor in Anthropic, the developer of the Claude models (funding round announced on May 28, 2026). Anthropic's announcement names Samsung as a strategic infrastructure partner; the Korean press reports that Samsung Electronics took the stake and gives no amount. Claude Opus 4.5 and Claude Fable 5.2 are measured here, and Claude was used to prepare the study. Alphabet, the owner of Google, whose Gemini 2.5 Flash-Lite and Gemini 4 Carbon are measured here, is one of the five largest customers of Samsung Electronics. Samsung SDS, in which Samsung Electronics holds 22.6%, resells Claude and OpenAI's ChatGPT Enterprise and is a Google Cloud partner; OpenAI's GPT-4o, GPT-4o mini and GPT-6 Astra are measured here. All three makers are tied to the group in some way, so no model is flagged. No maker of a model is among the answers that count, and the primary result is also given without each vendor. The list is not exhaustive.
-
-Samsung Electronics had no role in the design, conduct, analysis, or reporting of this work.
+**Ties with the makers of the models** (sources: v0.75 DEVIATIONS, Entry 2). Samsung Electronics, the parent of the author's employer, is an investor in Anthropic, the developer of the Claude models (funding round announced on May 28, 2026). Anthropic's announcement names Samsung as a strategic infrastructure partner; the Korean press reports that Samsung Electronics took the stake and gives no amount. Claude Opus 4.5 and Claude Fable 5.2 are measured here, and Claude was used to prepare the study. Alphabet, the owner of Google, whose Gemini 2.5 Flash-Lite and Gemini 4 Carbon are measured here, is one of the five largest customers of Samsung Electronics. Samsung SDS, in which Samsung Electronics holds 22.6%, resells Claude and OpenAI's ChatGPT Enterprise and is a Google Cloud partner; OpenAI's GPT-4o, GPT-4o mini and GPT-6 Astra are measured here. All three makers are tied to the group in some way, so no model is flagged. No maker of a model is among the answers that count, and the primary result is also given without each vendor.
 
 **Financial interests.** The author is employed by Samsung Electronics America. Third System, his research entity, began offering paid brand diagnostics based on the AIAS measure in December 2026. If a bridge of 24 questions holds, it can be sold at each change of models. If one old bridge serves all questions, older numbers keep their value. If jumps belong to the question, clients need more questions. So he has an interest in any result, and the rules were fixed first.
 
@@ -421,6 +403,6 @@ Samsung Electronics had no role in the design, conduct, analysis, or reporting o
 
 `LOCK_STEPS.md` has the commands. After the tag, nothing in `prereg/` or `scripts/` may change, and the scripts check that. Later changes are dated entries in `DEVIATIONS.md`. Anything computed beyond this text is labelled post hoc.
 
-**If v0.75 is scored before this is locked**, `DEVIATIONS.md` records who had seen its results. They hold no answer of an older model, so no jump can be read from them.
+**This should be locked before v0.75 is scored.** If it isn't, `DEVIATIONS.md` records who had seen its results. They hold no answer of an older model, so no jump can be read from them.
 
 **Stopping rule.** None on results. Nobody reads or codes an answer before the collection ends. `score_v1_44.py` runs once and refuses to overwrite its output.

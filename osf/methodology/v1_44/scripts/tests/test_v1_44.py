@@ -96,18 +96,19 @@ class Inputs(unittest.TestCase):
 
     def test_copies_and_v0_68s_answers(self):
         self.assertEqual((K.PREREG / "brands_v1_44.csv").read_bytes(), BD.brands())
-        diff = [(a, b) for a, b in zip(BD.show(K.V75, K.V75_FILES["brands"]).decode().splitlines(), BD.brands().decode().splitlines()) if a != b]
-        self.assertEqual([(a.split(",")[1], a.split(",")[5], b.split(",")[5]) for a, b in diff], [("Cetaphil", "0", "1"), ("L'Oréal Paris", "0", "1")])
-        self.assertEqual({b["brand"] for b in S.read(K.PREREG / "brands_v1_44.csv") if b["agency_tie"] == "1"}, K.AGENCY)
+        import csv
+        theirs = list(csv.DictReader(BD.show(K.V75, K.V75_FILES["brands"]).decode().splitlines()))
+        mine = S.read(K.PREREG / "brands_v1_44.csv")
+        self.assertEqual(list(mine[0]), ["category", "unit", "brand", "archived_rate", "judged"])
+        self.assertEqual(mine, [{k: b[k] for k in mine[0]} for b in theirs])      # v0.75's rows, without the columns of ties
         self.assertEqual((K.PREREG / "names_v1_44.csv").read_bytes(), BD.names())
         self.assertEqual(json.loads((K.PREREG / "reader_check_v1_44.json").read_text()), BD.parity())
         self.assertEqual([{**r, "run": str(r["run"])} for r in BD.six()], SIX)
         self.assertEqual(set(Counter((r["category"], r["model"]) for r in SIX).values()), {72})
 
-    def test_no_brand_in_a_question_and_every_tie_has_a_brand(self):
+    def test_no_brand_in_a_question(self):
         pats = RD.patterns()
         self.assertEqual([p["probe_id"] for p in PROBES if RD.named(p["prompt"], p["substrate"], pats)], [])
-        self.assertEqual((K.AGENCY | K.SUPPLY | K.PAST) - set(NAME.values()), set())
 
     def test_nars_and_rhode_in_any_case(self):
         p = RD.patterns()
@@ -202,11 +203,8 @@ class Scoring(unittest.TestCase):
     def test_both_directions(self):
         r, t = S.score(answers(), SIX)
         self.assertEqual([r[h]["verdict"] for h in S.HYPOTHESES], ["CONFIRMED"] * 3)
-        self.assertEqual((len(t), sum(x["tie"] for x in t)), (72, 11))
-        self.assertEqual([x["tie"] for x in t if x["brand"] in ("Cetaphil", "L'Oréal Paris")], [1, 1])
-        self.assertTrue(all(bool(x["tie_note"]) == bool(x["tie"]) for x in t))      # every mark says what stands behind it, and when
-        full, less = r["H_Same_Jump"]["brands"], r["S_Without_brands_with_a_tie"]["brands"]
-        self.assertEqual(full - less, sum(x["tie"] and x["in_the_tests"] for x in t))
+        self.assertEqual((len(t), [k for k in (*t[0], *r) if "tie" in k.lower()]), (72, []))
+        self.assertLessEqual(r["S_Without_the_ten_largest_jumps_under_the_six"]["brands"], r["H_Same_Jump"]["brands"] - 10)
         self.assertGreater(r["H_Same_Jump"]["six_in_december_with_six_on_the_day"], K.SAME_DAY)
         r, _ = S.score(answers(same=False), SIX)
         self.assertEqual([r[h]["verdict"] for h in ("H_Same_Jump", "H_Old_Bridge_Helps")], ["FALSIFIED"] * 2)
@@ -399,7 +397,8 @@ class Collection(unittest.TestCase):
     def test_nothing_runs_without_the_lock_and_the_window(self):
         with mock.patch.object(AQ, "other_collection_guard", lambda: None):
             with self.assertRaises(SystemExit):
-                AQ.window_open_guard(datetime(2026, 12, 27, tzinfo=timezone.utc))
+                AQ.window_open_guard(datetime(2026, 12, 25, 5, 59, tzinfo=timezone.utc))
+            AQ.window_open_guard(datetime(2026, 12, 25, 6, tzinfo=timezone.utc))
             with self.assertRaises(SystemExit):
                 AQ.window_open_guard(datetime(2027, 1, 11, 6, tzinfo=timezone.utc))
         self.assertLess(K.WINDOW_HARD_END + timedelta(hours=24), datetime(2027, 1, 14, tzinfo=timezone.utc))
@@ -428,15 +427,8 @@ class Text(unittest.TestCase):
         L = J("archive_look_v1_44.json")
         for x in (*L["reliability_of_jumps"].values(), L["jumps_from_three_questions_against_the_other_three"]["median_of_ten_splits"], *L["reliability_of_jumps_from_six_by_category"].values()):
             self.assertIn(f"{x:.2f}", t)
-        v = subprocess.run(["git", "show", "v0.68-prereg-r1:osf/v68/prereg/PRE_REGISTRATION_v0_68.md"], cwd=K.ROOT, capture_output=True, text=True, check=True).stdout
-        coi = re.search(r"\*\*Conflict of interest\.\*\* (.*?)\n", v).group(1)
-        self.assertIn(coi, t)
-        w = subprocess.run(["git", "show", "v0.75-prereg-r1:osf/v75/prereg/PRE_REGISTRATION_v0_75.md"], cwd=K.ROOT, capture_output=True, text=True, check=True).stdout
-        for start in ("*Skincare and makeup.*", "*Premium spirits.*", "Samsung Electronics had no role in the design, conduct, analysis, or"):
-            self.assertIn(re.search(re.escape(start) + r".*", w).group(0), t)
-        for ref, text in (("f2f076fa149f1771435e8850cd985a403a152c67:osf/methodology/v1_39/prereg/PRE_REGISTRATION_v1_39.md", "Cheil Worldwide, a Samsung affiliate, sells AI-visibility services."), ("v0.75-prereg-r1:osf/v75/prereg/PRE_REGISTRATION_v0_75.md", "Hotel Shilla runs hotels outside the registry.")):
-            self.assertIn(text, subprocess.run(["git", "show", ref], cwd=K.ROOT, capture_output=True, text=True, check=True).stdout)
-            self.assertIn(text, t)
+        self.assertIn("**Conflict of interest.** I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research.\n", t)
+        self.assertNotRegex(t, "Eucerin|Barbarian|McKinney|Jack Daniel|await")
 
 
 if __name__ == "__main__":
