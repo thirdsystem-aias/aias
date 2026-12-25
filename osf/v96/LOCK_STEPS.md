@@ -132,7 +132,7 @@ echo "exit 0"
 )
 ```
 
-**Expect:** the figures, `SAME` twice, `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published.
+**Expect:** the figures, `SAME` twice, `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. The first scorer writes its file once and refuses a second time; if the block stopped after it, run the other two scorers and the lines below them alone. Whatever came out is published.
 
 ## 7. Later
 
