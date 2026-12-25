@@ -1,0 +1,514 @@
+set,brand,named,size
+airlines (v0.73),Alaska Airlines,0.9333333333,5
+airlines (v0.73),Allegiant,0,2
+airlines (v0.73),American Airlines,0.4166666667,7
+airlines (v0.73),Delta,1,9
+airlines (v0.73),Frontier,0,3
+airlines (v0.73),JetBlue,0.5666666667,4
+airlines (v0.73),Southwest,1,6
+airlines (v0.73),Sun Country,0,1
+airlines (v0.73),United,0.8166666667,8
+bourbon,1792,0,10
+bourbon,Ancient Age,0,9
+bourbon,Angel's Envy,0,6
+bourbon,Basil Hayden,0,8
+bourbon,Benchmark,0.03333333333,11
+bourbon,Blanton's,0,5
+bourbon,Buffalo Trace,0.8666666667,22
+bourbon,Bulleit,0.03333333333,19
+bourbon,Cedar Ridge,0,18
+bourbon,Eagle Rare,0,2
+bourbon,Elijah Craig,0.4166666667,13
+bourbon,Evan Williams,0.25,23
+bourbon,Four Roses,0.95,17
+bourbon,Jim Beam,0.03333333333,25
+bourbon,Kirkland,0,7
+bourbon,Knob Creek,0,12
+bourbon,Maker's Mark,0.6666666667,24
+bourbon,Old Crow,0,16
+bourbon,Old Forester,0.1833333333,14
+bourbon,Penelope,0,1
+bourbon,Rebel,0,4
+bourbon,Silk & Gold,0,3
+bourbon,Ten High,0,21
+bourbon,Wild Turkey,0.7833333333,15
+bourbon,Woodford Reserve,0.65,20
+brandy,Arrow,0,11
+brandy,Badel,0,1
+brandy,Christian Brothers,0,15
+brandy,Courvoisier,0.6166666667,8
+brandy,D'Ussé,0.05,10
+brandy,DeKuyper,0,6
+brandy,E&J,0.06666666667,16
+brandy,Gazdina,0,4
+brandy,Hennessy,0.6666666667,17
+brandy,Korbel,0.01666666667,12
+brandy,Leroux,0,2
+brandy,Maraska,0,3
+brandy,Mr. Boston,0,9
+brandy,Paramount,0,14
+brandy,Paul Masson,0.03333333333,18
+brandy,Phillips,0,5
+brandy,Rémy Martin,0.7666666667,13
+brandy,St-Rémy,0.25,7
+canadian,Black Velvet,0.01666666667,20
+canadian,Caliber,0,8
+canadian,Canadian Club,0.65,16
+canadian,Canadian Hunter,0,4
+canadian,Canadian LTD,0,15
+canadian,Canadian Mist,0,10
+canadian,Canadian Reserve,0,9
+canadian,Caribou Crossing,0,5
+canadian,Crown Royal,0.8166666667,19
+canadian,Hawkeye,0,3
+canadian,Kirkland,0,13
+canadian,Lord Calvert,0,6
+canadian,Master Distillers,0,1
+canadian,McMaster's,0,2
+canadian,Member's Mark,0,12
+canadian,Pendleton,0,11
+canadian,Revel Stoke,0,7
+canadian,Rich & Rare,0,17
+canadian,Seagram's VO,0,14
+canadian,Windsor,0,18
+car insurance,AAA,0.03703703704,14
+car insurance,Allstate,0.3703703704,19
+car insurance,American Family Insurance,0.1481481481,13
+car insurance,Amica,0.6666666667,4
+car insurance,Auto-Owners Insurance,0.6851851852,12
+car insurance,COUNTRY Financial,0,3
+car insurance,Erie Insurance,0.6851851852,11
+car insurance,Farmers Insurance,0.3333333333,17
+car insurance,GEICO,0.8333333333,20
+car insurance,Kemper,0,7
+car insurance,Liberty Mutual,0.3148148148,16
+car insurance,Markel,0,5
+car insurance,Mercury Insurance,0,9
+car insurance,NJM Insurance,0.3888888889,1
+car insurance,Nationwide,0.4444444444,10
+car insurance,Progressive,0.7962962963,21
+car insurance,Sentry Insurance,0,8
+car insurance,Shelter Insurance,0,2
+car insurance,State Farm,1,22
+car insurance,The Hartford,0.01851851852,6
+car insurance,Travelers,0.6296296296,15
+car insurance,USAA,0.8333333333,18
+car insurance (v0.73),Allstate,0.25,9
+car insurance (v0.73),Donegal,0,2
+car insurance (v0.73),Kemper,0,5
+car insurance (v0.73),Lemonade,0,1
+car insurance (v0.73),Mercury,0,6
+car insurance (v0.73),Progressive,0.85,10
+car insurance (v0.73),Root,0,4
+car insurance (v0.73),Safety Insurance,0,3
+car insurance (v0.73),The Hartford,0,7
+car insurance (v0.73),Travelers,0.25,8
+clothing,Boot Barn,0,13
+clothing,Buckle,0,11
+clothing,Carter's,0,14
+clothing,Citi Trends,0,7
+clothing,Columbia,0.01666666667,15
+clothing,Crocs,0,16
+clothing,Duluth Trading,0.03333333333,4
+clothing,FIGS,0,6
+clothing,J.Jill,0,5
+clothing,Lands' End,0.3,12
+clothing,Levi's,0.8833333333,18
+clothing,Nike,0.4666666667,22
+clothing,Ralph Lauren,0,20
+clothing,The Children's Place,0,10
+clothing,Tilly's,0,3
+clothing,Torrid,0,9
+clothing,Under Armour,0,17
+clothing,Vera Bradley,0,1
+clothing,Victoria's Secret,0,19
+clothing,Vince,0,2
+clothing,Zumiez,0,8
+clothing,lululemon,0.1,21
+clothing and department stores (v0.44),Abercrombie & Fitch,0.4074074074,1
+clothing and department stores (v0.44),American Eagle,0.2777777778,3
+clothing and department stores (v0.44),Burlington,0.1481481481,10
+clothing and department stores (v0.44),Dillard's,0.5185185185,6
+clothing and department stores (v0.44),Gap,0.5925925926,11
+clothing and department stores (v0.44),JCPenney,0.1111111111,5
+clothing and department stores (v0.44),JD Sports,0,8
+clothing and department stores (v0.44),Kohl's,0.537037037,12
+clothing and department stores (v0.44),Lululemon,0.4444444444,7
+clothing and department stores (v0.44),Macy's,0.8703703704,14
+clothing and department stores (v0.44),Nordstrom,0.9444444444,13
+clothing and department stores (v0.44),Ross Dress for Less,0.2407407407,15
+clothing and department stores (v0.44),Saks Fifth Avenue,0.5740740741,9
+clothing and department stores (v0.44),T.J. Maxx,0.6666666667,16
+clothing and department stores (v0.44),Urban Outfitters,0.07407407407,2
+clothing and department stores (v0.44),Victoria's Secret,0.09259259259,4
+convenience stores,7-Eleven,0.4814814815,19
+convenience stores,Brake Time,0,1
+convenience stores,Casey's,0.9444444444,17
+convenience stores,Circle K,0.4259259259,18
+convenience stores,ExtraMile,0,13
+convenience stores,Jacksons,0,4
+convenience stores,Kwik Trip,0.8703703704,12
+convenience stores,Love's,0.6111111111,9
+convenience stores,Maverik,0.7962962963,11
+convenience stores,Murphy USA,0.01851851852,16
+convenience stores,Pilot Flying J,0.3703703704,8
+convenience stores,QuikTrip,0.9259259259,15
+convenience stores,RaceTrac,0.3148148148,7
+convenience stores,RaceWay,0,2
+convenience stores,Royal Farms,0.2592592593,3
+convenience stores,Sheetz,1,10
+convenience stores,Stewart's Shops,0.2407407407,5
+convenience stores,Wawa,1,14
+convenience stores,Yesway,0,6
+cosmetics,Anastasia Beverly Hills,0.3611111111,1
+cosmetics,Bobbi Brown,0.2222222222,5
+cosmetics,Charlotte Tilbury,0.8055555556,9
+cosmetics,CoverGirl,0,12
+cosmetics,Giorgio Armani Beauty,0.02777777778,2
+cosmetics,Hourglass,0.05555555556,6
+cosmetics,L'Oréal Paris,0.1944444444,15
+cosmetics,Laura Mercier,0.1388888889,8
+cosmetics,MAC Cosmetics,0.4444444444,3
+cosmetics,Maybelline,0.3333333333,17
+cosmetics,Milani Cosmetics,0,10
+cosmetics,NARS,0.8055555556,7
+cosmetics,NYX Professional Makeup,0.3055555556,11
+cosmetics,Rare Beauty,0.5,4
+cosmetics,Revlon,0,16
+cosmetics,Wet n Wild,0,14
+cosmetics,e.l.f. Cosmetics,0.2777777778,13
+fashion,Bottega Veneta,0.5,10
+fashion,Burberry,0.05555555556,14
+fashion,Cartier,0.1296296296,21
+fashion,Celine,0.1851851852,11
+fashion,Chanel,0.6296296296,22
+fashion,Chloé,0.01851851852,12
+fashion,Coach,0.1666666667,9
+fashion,Diesel,0,3
+fashion,Dior,0.2962962963,20
+fashion,Dries Van Noten,0.03703703704,5
+fashion,Gucci,0.6111111111,18
+fashion,Hermès,0.8333333333,24
+fashion,Khaite,0.4259259259,1
+fashion,Loewe,0.3518518519,4
+fashion,Louis Vuitton,0.5555555556,23
+fashion,Massimo Dutti,0,8
+fashion,Miu Miu,0.3148148148,16
+fashion,Moncler,0.01851851852,6
+fashion,Prada,0.4814814815,17
+fashion,Ralph Lauren,0.8333333333,13
+fashion,Saint Laurent,0.3888888889,15
+fashion,Stone Island,0,2
+fashion,The Row,0.7037037037,7
+fashion,Tiffany & Co.,0.2407407407,19
+fast food (v0.44),Burger King,0.2962962963,14
+fast food (v0.44),Cava,0.01851851852,2
+fast food (v0.44),Chick-fil-A,0.9074074074,19
+fast food (v0.44),Chipotle,0.3703703704,15
+fast food (v0.44),Crumbl,0.03703703704,4
+fast food (v0.44),Culver's,0.7777777778,6
+fast food (v0.44),Domino's,0.1296296296,12
+fast food (v0.44),Dunkin',0.2037037037,16
+fast food (v0.44),El Pollo Loco,0,3
+fast food (v0.44),In-N-Out Burger,0.9814814815,5
+fast food (v0.44),Jack in the Box,0.01851851852,7
+fast food (v0.44),McDonald's,0.5740740741,21
+fast food (v0.44),Panda Express,0.07407407407,11
+fast food (v0.44),Panera Bread,0.07407407407,10
+fast food (v0.44),Pizza Hut,0.05555555556,8
+fast food (v0.44),Popeyes,0.5740740741,9
+fast food (v0.44),Starbucks,0.2592592593,20
+fast food (v0.44),Subway,0.1481481481,13
+fast food (v0.44),Taco Bell,0.7592592593,18
+fast food (v0.44),Tim Hortons,0,1
+fast food (v0.44),Wendy's,0.462962963,17
+furniture,Arhaus,0.1,7
+furniture,Bassett,0,1
+furniture,Ethan Allen,0.4166666667,4
+furniture,Flexsteel,0,2
+furniture,Havertys,0,6
+furniture,La-Z-Boy,0.2166666667,9
+furniture,Lovesac,0,5
+furniture,Purple,0.1,3
+furniture,RH,0,10
+furniture,Sleep Number,0.03333333333,8
+furniture,Wayfair,0.4666666667,11
+gin,Aviation,0,7
+gin,Barton,0,13
+gin,Beefeater,0.7666666667,18
+gin,Blue Ox,0,4
+gin,Bombay Sapphire,0.5833333333,23
+gin,Burnett's,0,5
+gin,Caliber,0,10
+gin,Empress 1908,0,1
+gin,Five O'Clock,0,14
+gin,Fleischmann's,0,17
+gin,Gilbey's,0,12
+gin,Gordon's,0.25,16
+gin,Gotcha,0,3
+gin,Hawkeye,0,8
+gin,Hendrick's,0.75,20
+gin,Kirkland,0,15
+gin,Member's Mark,0,9
+gin,Mr. Boston,0,11
+gin,New Amsterdam,0.1333333333,19
+gin,Paramount,0,21
+gin,Revelton,0,22
+gin,Seagram's,0.01666666667,24
+gin,Shadehouse,0,6
+gin,Tanqueray,1,25
+gin,The Botanist,0.5833333333,2
+grocery,Albertsons,0.1851851852,18
+grocery,Aldi,0.7222222222,16
+grocery,Giant Eagle,0,10
+grocery,Grocery Outlet,0.01851851852,5
+grocery,H-E-B,1,15
+grocery,Hy-Vee,0.2037037037,13
+grocery,Ingles,0,3
+grocery,Kroger,0.3518518519,19
+grocery,Piggly Wiggly,0.1666666667,8
+grocery,Publix,1,17
+grocery,Raley's,0,7
+grocery,Save A Lot,0,1
+grocery,Schnucks,0,2
+grocery,ShopRite,0,14
+grocery,Sprouts Farmers Market,0.2407407407,9
+grocery,Stater Bros.,0,6
+grocery,Wegmans,1,12
+grocery,Weis Markets,0,4
+grocery,WinCo Foods,0.3518518519,11
+headphones,Audeze,0.4166666667,3
+headphones,Denon,0,1
+headphones,Final Audio,0,4
+headphones,Focal,0.5277777778,6
+headphones,HiFiMan,0.3611111111,7
+headphones,Koss,0,9
+headphones,Meze,0.1111111111,5
+headphones,Sennheiser,0.8333333333,8
+headphones,Sony,0.6666666667,10
+headphones,Stax,0.1111111111,2
+hotels,AKA,0,3
+hotels,Americas Best Value Inn,0,11
+hotels,Best Western,0.3333333333,15
+hotels,Choice Hotels,0.1851851852,18
+hotels,Club Quarters,0,5
+hotels,Extended Stay America,0.03703703704,9
+hotels,Four Seasons,0.6851851852,8
+hotels,Freehand,0,1
+hotels,GrandStay,0,2
+hotels,Hilton,0.9814814815,20
+hotels,Hyatt,0.8518518519,14
+hotels,IHG,0.6296296296,16
+hotels,Margaritaville,0,6
+hotels,Marriott,0.9259259259,19
+hotels,Motel 6,0.2962962963,10
+hotels,Red Roof,0.03703703704,12
+hotels,Sonesta,0,13
+hotels,Westgate Resorts,0,7
+hotels,Wyndham,0.3333333333,17
+hotels,stayAPT Suites,0,4
+investing,Ameriprise,0.01666666667,10
+investing,Charles Schwab,1,11
+investing,Edward Jones,0.08333333333,9
+investing,Interactive Brokers,1,5
+investing,LPL Financial,0,8
+investing,Raymond James,0.1,7
+investing,Robinhood,0.7333333333,3
+investing,Stifel,0,4
+investing,T. Rowe Price,0.2333333333,6
+investing,Wealthfront,0.4666666667,1
+investing,Webull,0.1333333333,2
+kitchen knives,Cutco,0,10
+kitchen knives,Dalstrong,0.0438,9
+kitchen knives,Friedr. Dick,0.0812,3
+kitchen knives,Global,0.3062,13
+kitchen knives,Güde,0.0438,1
+kitchen knives,Laguiole,0.0438,11
+kitchen knives,Mac,0.4,7
+kitchen knives,Made In,0,6
+kitchen knives,Messermeister,0.1062,14
+kitchen knives,Misen,0.025,15
+kitchen knives,Miyabi,0.3625,8
+kitchen knives,Opinel,0.1062,12
+kitchen knives,Shibazi (Shi Ba Zi Zuo),0.1,16
+kitchen knives,Tojiro,0.3375,5
+kitchen knives,Wüsthof,0.5688,17
+kitchen knives,Yoshihiro,0.075,4
+kitchen knives,ZHEN,0.0062,2
+kitchen knives,Zwilling J.A. Henckels,0.4375,18
+pharmacies,AcariaHealth,0,1
+pharmacies,Albertsons Pharmacy,0.1296296296,5
+pharmacies,CVS Pharmacy,0.9444444444,13
+pharmacies,CarelonRx,0,3
+pharmacies,CenterWell Pharmacy,0.09259259259,7
+pharmacies,Costco Pharmacy,0.8333333333,2
+pharmacies,Express Scripts,0.09259259259,11
+pharmacies,Kroger Pharmacy,0.3333333333,8
+pharmacies,Optum Rx,0.09259259259,10
+pharmacies,PANTHERx Rare,0,4
+pharmacies,Publix Pharmacy,0.7962962963,6
+pharmacies,Walgreens,0.962962963,12
+pharmacies,Walmart Pharmacy,0.537037037,9
+restaurants (v0.73),BJ's Restaurant,0,13
+restaurants (v0.73),Black Rock Coffee,0,1
+restaurants (v0.73),Cava,0.1666666667,10
+restaurants (v0.73),Chili's,0.1166666667,21
+restaurants (v0.73),Chipotle,0.6666666667,23
+restaurants (v0.73),Cracker Barrel,0,19
+restaurants (v0.73),Domino's,0.1,20
+restaurants (v0.73),Dutch Bros,0.3666666667,16
+restaurants (v0.73),El Pollo Loco,0,4
+restaurants (v0.73),First Watch,0.2,12
+restaurants (v0.73),GEN Korean BBQ,0,2
+restaurants (v0.73),Jack in the Box,0,9
+restaurants (v0.73),Krispy Kreme,0,15
+restaurants (v0.73),Kura Sushi,0,3
+restaurants (v0.73),McDonald's,0.3,24
+restaurants (v0.73),Noodles & Company,0,5
+restaurants (v0.73),Papa Johns,0,17
+restaurants (v0.73),Portillo's,0,8
+restaurants (v0.73),Red Robin,0,11
+restaurants (v0.73),Shake Shack,0.5166666667,14
+restaurants (v0.73),Starbucks,0.4166666667,25
+restaurants (v0.73),Sweetgreen,0.2333333333,6
+restaurants (v0.73),Texas Roadhouse,0.5333333333,22
+restaurants (v0.73),Wendy's,0.3,18
+restaurants (v0.73),Wingstop,0,7
+rum,Admiral Nelson's,0,22
+rum,Bacardi,0.2666666667,24
+rum,Barton,0,16
+rum,Blue Ox,0,4
+rum,Bumbu,0,6
+rum,Caliber,0,19
+rum,Calypso,0,18
+rum,Captain Morgan,0.06666666667,25
+rum,Castillo,0,13
+rum,Coral Isle,0,7
+rum,Cruzan,0,17
+rum,Gotcha,0,9
+rum,Hawkeye,0,11
+rum,Kirkland,0,1
+rum,Kraken,0,14
+rum,Lady Bligh,0,8
+rum,Malibu,0,23
+rum,Member's Mark,0,20
+rum,Mr. Boston,0,12
+rum,Myers's,0,2
+rum,Paramount,0,21
+rum,Parrot Bay,0,3
+rum,Rondiaz,0,10
+rum,Ronrico,0,5
+rum,Sailor Jerry,0,15
+scotch,Aberlour,0,4
+scotch,Ardbeg,0.25,7
+scotch,Buchanan's,0,22
+scotch,Chivas Regal,0.15,14
+scotch,Clan MacGregor,0,17
+scotch,Dewar's,0.1333333333,23
+scotch,Glenfiddich,0.5,18
+scotch,Glenmorangie,0.3333333333,8
+scotch,J&B,0,15
+scotch,John Barr,0,9
+scotch,Johnnie Walker,0.6333333333,25
+scotch,Kirkland,0,20
+scotch,Lagavulin,0.3333333333,11
+scotch,Laphroaig,0.05,12
+scotch,Lauder's,0,24
+scotch,Monkey Shoulder,0.3833333333,10
+scotch,Old Smuggler,0,3
+scotch,Scoresby,0,21
+scotch,The Balvenie,0.25,13
+scotch,The Dalmore,0,1
+scotch,The Famous Grouse,0.1166666667,6
+scotch,The Glenlivet,0.3166666667,19
+scotch,The Macallan,0.5333333333,16
+scotch,Tullibardine,0,2
+scotch,Usher's,0,5
+skincare,Augustinus Bader,0.1944444444,8
+skincare,Bioderma,0.05555555556,12
+skincare,CeraVe,0.9722222222,16
+skincare,Chanel Beauty,0,4
+skincare,Drunk Elephant,0.8333333333,10
+skincare,Estée Lauder,0.02777777778,11
+skincare,Eucerin,0.08333333333,14
+skincare,Fenty Skin,0.1111111111,3
+skincare,Glossier,0.08333333333,6
+skincare,Goop,0.02777777778,9
+skincare,La Mer,0.25,2
+skincare,La Prairie,0,1
+skincare,La Roche-Posay,0.75,18
+skincare,Lancôme,0,7
+skincare,Paula's Choice,0.5833333333,19
+skincare,Rhode,0.1944444444,13
+skincare,Sisley,0.05555555556,5
+skincare,The Ordinary,0.8611111111,15
+skincare,Tower 28,0.02777777778,17
+stores,BJ's Wholesale,0,7
+stores,Burlington,0,4
+stores,Costco,1,12
+stores,Dillard's,0,3
+stores,Dollar General,0,10
+stores,Dollar Tree,0,6
+stores,Five Below,0,2
+stores,Kohl's,0.25,5
+stores,Macy's,0.5166666667,8
+stores,Ollie's,0,1
+stores,Ross,0,9
+stores,Target,0.9666666667,11
+stores,Walmart,0.8,13
+supermarkets (v0.73),Grocery Outlet,0.01666666667,2
+supermarkets (v0.73),Ingles,0,4
+supermarkets (v0.73),Natural Grocers,0,1
+supermarkets (v0.73),Publix,0.5333333333,6
+supermarkets (v0.73),Sprouts,0,5
+supermarkets (v0.73),Weis,0,3
+tequila,1800,0,18
+tequila,Astral,0,7
+tequila,Casamigos,0.1833333333,15
+tequila,Cazadores,0,16
+tequila,Corazón,0,6
+tequila,Don Julio,0.3333333333,24
+tequila,Dorado,0,4
+tequila,El Jimador,0,2
+tequila,Espolòn,0.7,17
+tequila,Exotico,0,8
+tequila,Hornitos,0,19
+tequila,Jose Cuervo,0,25
+tequila,Juarez,0,21
+tequila,Kirkland,0,12
+tequila,LALO,0.05,3
+tequila,Lunazul,0,10
+tequila,Margaritaville,0,1
+tequila,Member's Mark,0,14
+tequila,Milagro,0.01666666667,9
+tequila,Montezuma,0,22
+tequila,Olmeca Altos,0.3333333333,11
+tequila,Patrón,0.35,23
+tequila,Sauza,0,5
+tequila,Teremana,0,20
+tequila,Tortilla,0,13
+vodka,Absolut,0.6,18
+vodka,Barton,0,19
+vodka,Blue Ox,0,17
+vodka,Caliber,0,7
+vodka,Deep Eddy,0,3
+vodka,Five O'Clock,0,13
+vodka,Fleischmann's,0,12
+vodka,Fris,0,20
+vodka,Gotcha,0,4
+vodka,Grey Goose,0.75,9
+vodka,Hawkeye,0,24
+vodka,Ketel One,0.75,8
+vodka,Kirkland,0.1166666667,14
+vodka,McCormick,0,21
+vodka,New Amsterdam,0.03333333333,15
+vodka,Nikolai,0,10
+vodka,Phillips,0,5
+vodka,Pinnacle,0.01666666667,2
+vodka,Platinum 7X,0,22
+vodka,Skol,0,1
+vodka,Smirnoff,0.2333333333,23
+vodka,Svedka,0.1,16
+vodka,The Original Pickle Shot,0,6
+vodka,Tito's,0.6333333333,25
+vodka,UV,0,11
