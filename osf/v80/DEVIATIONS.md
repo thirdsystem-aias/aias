@@ -142,3 +142,26 @@ The first one can change `H_NumberOne` and `H_One`. The other reading would fail
 If the second reading of a shared first place would add a brand to a top, the page will name that brand and say why.
 
 **Effect on the verdicts:** none. There is no result yet.
+
+## Entry 7 (after the lock and before the first call, 2026-12-24): a second use of these answers, fixed beforehand, the paper's words, and forms of a name that the reader misses
+
+**A second use.** The answers will also be used once for a check outside this registration: whether a margin meant for a later version of the program's score holds when four sets of questions, by three makers, are compared. Its rules and its script were written on December 24, 2026, before any model had answered a question of this study. Both files will be published with the outcome of the check, whatever it is. Their SHA-256 checksums, so that anyone can see they weren't changed:
+
+- the note with the rules: 86a3d1960dcac17ba3cf60712af25cb2af0a131c225c9bd7937a22e0b2dd92a6
+- the script: 4e5c8073c5e89edb1750d9a4665fbc371f8f2e0e8ec7430b98bc77b8ca919ba3
+
+The check runs after this study's own scoring, once the second scoring program (section 8) agrees with it. It changes no question, rule or verdict of this study. It is no registered test of this study, and it will be reported as such. Section 8's promise on early use covers it too.
+
+**The paper's words.** The paper was written on December 24, 2026, before the first call, with words for every registered outcome. A program picks the sentences and fills in the figures. The files will be published with the paper. Their SHA-256 checksums today, with that of the second scoring program (Entry 6):
+
+| File | SHA-256 |
+|---|---|
+| `papers/v0_80/v0_80_paper_template.md` | `b345e92c3682f759737f3052e342459f8d581f47d53113d43559ec5b7e7dccf6` |
+| `papers/v0_80/fill_paper_v0_80.py` | `8fc89fe60f941bf74a4dd9512853bf288e7d647643df7db58c051512c69405ce` |
+| `sensitivity/second_score_v0_80.py` | `d7ce0650f47d346eb24aa47e9c3f9fb38b586cc454828a479fe40f27a2ce620c` |
+
+**Forms of a name that the reader misses.** Another session of Claude (Opus 5.6) tested a copy of the locked reader with made-up answers. In the lists of five, which all the tests use, it doesn't recognize most names with a possessive 's ("Olay's"). Most of these go to the list of spellings to join, where they can be joined before the scoring, and a few count for another brand: "Purina Pro Plan's" counts for Purina. A name written as a link or wholly in square brackets is dropped, and one with a raised footnote number goes to the list of spellings. "The General" is missed if a dash follows it without a space. In the six questions of the earlier tables, answered in running text and used for a description only, a brand is missed if every mention has the possessive.
+
+The questions ask for names only, one per line, so these forms should be rare. How rare isn't known, because no answer exists yet. In made-up answers with 30% of the names in such forms and nothing joined, no label changed, and the brands at the top changed in three of 16 categories. The locked reader, its codes and the registered labels stand. After the result, `sensitivity/side_reading.py` (SHA-256 `bfc34566c2b37ab0f0e89cbf83421d005e9234eccab0fbeb206aacb5cb383ef4`) rewrites only these forms, reads all answers again with the same reader, counts the answers whose brands change, by model, and runs the tests on both readings and says where the brands at the top would change. The paper prints the count whatever it is, zero included, and if a label would change, the paper, the report and the site say so. A small program written the same evening adds this sentence to the paper's words: `papers/v0_80/side_sentence.py` (SHA-256 `ac210627f199e06c6241a6ce4e2c2f8cc3e4cc8b6fd582121e626524280d9ccb`). The files in the table above don't change. The script's output is published with it.
+
+**Effect on the verdicts:** none. There is no result yet.
