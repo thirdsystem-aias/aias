@@ -63,3 +63,27 @@ f123dc08b64a9fd1fcfa3af41d121e181e41e82fc6fb86d3e4906f743faff405  papers/v0_93/m
 **If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what a figure means is made stronger.
 
 **Effect on the question, the files of names, the reader, the rules and the scorers:** none.
+
+## Entry 4 (after the count, December 25, 2026): fixes to the texts, and what was checked
+
+**When.** The count was public before this entry was made (12:53 US Central on December 25, 2026). Whoever made these changes had seen the result. No figure of the count, no rule and no file of names is changed.
+
+**Figures, layout and grammar.**
+1. Two cells in the tables by AI and by study had a decimal that the others lacked (89.8% and 90.2%), left over from the bar that was taken out before the lock. They are whole percents now.
+2. An empty cell read "none", which could be taken for zero. It reads "not asked", and the paper says what that means.
+3. "Moves no category by more than 13 points" hid which category moves and sounded reassuring. The texts now give it: reading names anywhere in the text takes pharmacies from 66% to 53%.
+4. "Our reports print coverage" was in the present tense and isn't true yet. It reads "will print".
+5. Three names are written out for readers: TravelCenters of America (TA), Cincinnati Insurance, Drury Hotels. Names of brands keep their own small first letter (e.l.f., bareMinerals).
+6. The paper now says that in grocery and pharmacies more than ten listed brands share the first ten places, and that all of them count in the median. With exactly ten brands the medians would be 2 in place of 4 for grocery and 0.5 in place of 1 for pharmacies.
+
+**One paragraph added, and marked in the paper as worked out after the count.** It answers whether low coverage comes from a few big names or from many small ones. It wasn't registered. It takes the shares from `v93_brands.csv` and leaves out the 22 names of Entry 3. It says that the five names were picked by the same answers, so on new answers they would probably add less. It stands in the paper only.
+
+**What was checked.** A program written apart from the scorers counted coverage, intervals, places, the missing names in the first five and ten places and the answers without a listed brand again from `v93_coded.csv`. All agree in the 11 categories, and so does every row of `v93_brands.csv`. The two medians of point 6 were the only difference.
+
+**No sentence on what a figure means is stronger than before.** The tests of the texts pass.
+
+**SHA-256 of the file that changed**
+
+```
+33222c4f9861ec1b9f9022e6088e49d0d20a3afb49ddba76f6899f3c33faf61d  papers/v0_93/texts_v0_93.py
+```

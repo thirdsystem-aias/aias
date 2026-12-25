@@ -45,12 +45,19 @@ def pct(x, bars=()):
 
 
 def share(x):
-    return "none" if x is None or x.get("cover") is None else pct(x["cover"], (90,))
+    return "not asked" if x is None or x.get("cover") is None else pct(x["cover"])
 
 
 def ci(x):
     """An end over 100% is printed as 100%, and one under zero as 0%."""
     return f"{T.safe(100 * max(0, x['low']))} to {T.safe(100 * min(1, x['high']))}"
+
+
+LABEL = {"TA": "TravelCenters of America", "Cincinnati": "Cincinnati Insurance", "Drury": "Drury Hotels"}      # after the count: names that a reader may not know in their short form
+
+
+def label(b):
+    return LABEL.get(b, b)
 
 
 def places(x):
@@ -121,6 +128,16 @@ class Result(T.Base):
             self.set("own_a", c["HOT"]["cover"], pct(c["HOT"]["cover"], (90,)), "HOT.cover"), self.set("own_b", None, share(c["HOT"]["with_the_owners_smaller_brands"]), "HOT.with_the_owners_smaller_brands")
         a = [abs(self.any[x]["cover"] - c[x]["cover"]) for x in g if self.any[x]["cover"] is not None]
         self.set("any_gap", max(a, default=0), T.safe(100 * max(a, default=0)), "v93_anywhere.json less cover, largest difference")
+        w = max((x for x in g if self.any[x]["cover"] is not None), key=lambda x: abs(self.any[x]["cover"] - c[x]["cover"]))
+        self.set("any_cat", w, CAT[w], "the category of the largest difference"), self.set("any_a", c[w]["cover"], pct(c[w]["cover"]), f"{w}.cover"), self.set("any_b", self.any[w]["cover"], pct(self.any[w]["cover"]), f"v93_anywhere.json, {w}.cover")
+        self.ties = [x for x in g if sum(r["listed"] and int(r["place_on_list"]) <= 10 for r in self.brands[x]) > 10]
+        self.set("ties", self.ties, T.words(CAT[x] for x in self.ties), "v93_brands.csv: more than ten listed brands in the first ten places")
+        for x in g:                                            # after the count: how much five missing brands would add
+            on, all_, five = sum(r["share"] for r in self.brands[x] if r["listed"]), sum(r["share"] for r in self.brands[x]), self.missing(x, 5)
+            s = sum(r["share"] for r in five)
+            out = max(all_ - on, 1e-9)
+            self.set("gap_" + CAT[x].split()[0], s / out, pct(s / out), "v93_brands.csv: the five missing brands named most, share of all missing names")
+            self.set("five_" + CAT[x].split()[0], (on + s) / all_, pct((on + s) / all_), "v93_brands.csv: coverage if the list held those five")
         none = [c[x]["answers_without_a_listed_brand"] for x in g]
         self.set("none_hi", max(none), pct(max(none)), "answers_without_a_listed_brand")
         self.high = [x for x in g if c[x]["cover"] > .9]
@@ -132,7 +149,7 @@ class Result(T.Base):
 
     def named(self, c, n):
         m = self.missing(c, n)
-        return ", ".join(f"{r['brand']} ({pct(r['share'])})" for r in m) if m else "no brand is missing"
+        return ", ".join(f"{label(r['brand'])} ({pct(r['share'])})" for r in m) if m else "no brand is missing"
 
 
 # ---------------------------------------------------------------- shared words
@@ -174,20 +191,22 @@ def blocks(res):
          "Table: Coverage, in percent of all brand recommendations, with a 95% interval over the questions. An end above 100% is printed as 100%.", "| Category | On our list | 95% interval | Names | Questions | Missing brands |\n|:-------------------------|---:|:-------|---:|---:|---:|\n" + t1, "## Places",
          ("In {{top5}} of the {{n_fig}} categories" + odd5(res) + " at least one of the five brands named most is not on our list. " if res.top5 else "In no category with a figure is one of the five brands named most missing from our list. ")
          + ("The first ten listed brands lose a median of {{lost_lo}} to {{lost_hi}} places, depending on the category, once every recommended brand counts." if res.val["lost_lo"] != res.val["lost_hi"] else "Once every recommended brand counts, the median number of places that the first ten listed brands lose is {{lost_hi}} in each category."),
-         "Table: Places. The last column is the share of answers that name no brand on our list.", "| Category | Missing in the top 5 | Missing in the top 10 | Places lost, median | No listed brand |\n|:-------------------------|---:|---:|---:|---:|\n" + t2, "## Other ways of counting",
-         OWNERS.format(OWNERS_HOT if res.owner else "") + " Reading every known name anywhere in the text, descriptions included, moves no category by more than {{any_gap}} points.",
+         *(["In {{ties}} more than ten listed brands share the first ten places, and all of them count in the median."] if res.ties else []), "Table: Places. The last column is the share of answers that name no brand on our list.", "| Category | Missing in the top 5 | Missing in the top 10 | Places lost, median | No listed brand |\n|:-------------------------|---:|---:|---:|---:|\n" + t2, "## Other ways of counting",
+         OWNERS.format(OWNERS_HOT if res.owner else "") + " Reading every known name anywhere in the text, descriptions included, changes {{any_cat}} most, from {{any_a}} to {{any_b}}. The others change less.",
          "**Names that are no missing brand.** A reading of the locked file of names before the count found ten that are other names of brands on our lists (Panda for Panda Express), five short names of other missing brands and seven that name no brand of the category (Sambuca). The count follows the locked file and takes the first and the last kind for missing brands. Read right, no category would rise by more than {{odd_gap}} points. The lists of missing brands leave all 22 out, and the tables of places mark them.",
          "Table: Coverage counted in other ways, and by study.", "| Category | Main | With owners | Anywhere in the text | v0.75 | v1.28 |\n|:-------------------------|---:|---:|---:|---:|---:|\n" + t3,
          "Table: Coverage by AI, in the main answers.", "| Category | " + " | ".join(map(nice, models)) + " |\n|:-------------------------|" + "---:|" * len(models) + "\n" + t4]
+    if set(res.good) >= {"GRO", "HOT", "v0.23"}:
+        L += ["**A few big names or many small ones? This was worked out after the count.** Both. The five missing brands named most hold {{gap_grocery}} of the missing names in grocery, {{gap_hotel}} in hotels and {{gap_premium}} in premium spirits. The rest is spread over dozens of brands. If our lists held those five, coverage would be {{five_grocery}} in grocery, {{five_hotel}} in hotels and {{five_premium}} in premium spirits. The five were picked by the same answers, so on new answers they would probably add less."]
     if later:
         x144 = [x for x in ids if c[x]["v1.44_by_ai"]]
         rows = [(nice(m), *(share(c[x]["v1.44_by_ai"].get(m)) for x in x144)) for m in later]
-        L += ["The answers of v1.44 come from older and newer models. In skincare, makeup and spirits they use 30 of the same questions, and in hotels and car insurance older models answered 24. They stand beside the count and do not enter it.", "Table: Coverage in the answers of v1.44, by AI.",
+        L += ["The answers of v1.44 come from older and newer models. In skincare, makeup and spirits they use 30 of the same questions, and in hotels and car insurance older models answered 24. They stand beside the count and do not enter it. A cell says \"not asked\" where the study did not put its questions to that model in that category.", "Table: Coverage in the answers of v1.44, by AI.",
               "| AI | " + " | ".join(star(x) for x in x144) + " |\n|:-------------------------|" + "---:|" * len(x144) + "\n" + md(rows)]
     A = ["The first ten places in each category when every recommended brand counts. *Share* is the share of answers that recommend the brand, and brands with equal shares have the same place. The public file `v93_brands.csv` has every brand. A brand is missing from our list because we did not follow it. A name stands here because AI gave it, and the brand may have closed or changed its name since. Nothing here is a statement about a company or its products."]
     for x in ids:
         ten = [r for r in res.brands[x] if r["place_open"] <= 10][:15]
-        A += [f"Table: {star(x)}.", "| Place | Brand | Share | Place on our list |\n|---:|:-----------------------------------|---:|---:|\n" + md([(str(r["place_open"]), T.cap(r["brand"]), pct(r["share"]), r["place_on_list"] if r["listed"] else odd(x, r["brand"]) or "missing") for r in ten]), f"**Missing and named most:** {res.named(x, SHOWN)}."]
+        A += [f"Table: {star(x)}.", "| Place | Brand | Share | Place on our list |\n|---:|:-----------------------------------|---:|---:|\n" + md([(str(r["place_open"]), label(r["brand"]), pct(r["share"]), r["place_on_list"] if r["listed"] else odd(x, r["brand"]) or "missing") for r in ten]), f"**Missing and named most:** {res.named(x, SHOWN)}."]
     B["main_line"] = main_line(res)
     B["RESULTS"], B["APPENDIX"] = "\n\n".join(L), "\n\n".join(A)
     B["abstract"] = main_line(res) + (" In {{top5}} of them" + odd5(res) + " at least one of the five brands named most is missing from our list." if res.top5 else " None of the five brands named most is missing from our list in any of them.")
@@ -214,14 +233,14 @@ def report(res):
              "**Places are another matter.** \"Third of 24\" means third among the brands we thought of. " + ("In {{top5}} of the {{n_fig}} categories" + odd5(res) + " at least one of the five brands named most isn't on our list. " if res.top5 else "None of the five brands named most is missing from our lists in any category with a figure. ")
              + ("The first ten listed brands lose a median of {{lost_lo}} to {{lost_hi}} places, depending on the category, when every recommended brand counts." if res.val["lost_lo"] != res.val["lost_hi"] else "When every recommended brand counts, the median number of places that the first ten listed brands lose is {{lost_hi}}."),
              "**Owners.** " + OWNERS.format(OWNERS_HOT if res.owner else ""),
-             "**Another way to read.** Taking every known name anywhere in an answer moves no category by more than {{any_gap}} points."]
+             "**Another way to read.** Taking every known name anywhere in an answer changes {{any_cat}} most, from {{any_a}} to {{any_b}}. The others change less."]
     limits = [f"\u2022 **What no figure here can say.** {res.cannot}", "\u2022 Coverage depends on how many brands we follow, 16 to 24 a category, and on how wide the category is. Spirits runs from whiskey to vodka.", seen,
               *(["\u2022 " + CARE] if res.high else []), "\u2022 One AI session sorted the names. A second session of the same model agreed on 99% of 330. A brand that this model doesn't know can be missed twice.", "\u2022 A few names in our file are other names of listed brands, or no brand. We left them out of the table. Read right, they'd lift no category by more than {{odd_gap}} points.",
               "\u2022 A name is here because AI gave it. The brand may have closed or changed its name.", "\u2022 Three AIs, US English, no web search. The apps your buyers use may answer differently."]
     rows = [(star(x), pct(res.c[x]["cover"], (90,)), ci(res.c[x]), str(res.c[x]["unlisted_in_open_top_5"]), places(res.c[x]["places_lost_by_listed_top_10_median"]), res.named(x, 3)) for x in res.order] + [(star(x), "no figure", "", "", "", "") for x in res.bad]
     return {**base, "stand": "Our scores follow a fixed list of brands in each category. A brand that isn't on it is invisible to us, however often AI names it. We counted how much of what three AIs recommend is on our lists, and what's missing.[1] It's a count and gives no verdict.[2]",
             "numbers": [("{{lo}}", "Of recommendations are on our list, at the lowest", T.cap(CAT[res.order[-1]]) + ", {{lo_ci}}"), ("{{hi}}", "Of recommendations are on our list, at the highest", T.cap(CAT[res.order[0]]) + ", {{hi_ci}}"), ("{{top5}}", "Categories where a brand in the top five is missing", "Of {{n_fig}} with a figure")],
-            "sections": [("What we counted", found), ("What to do", ["\u2022 **Read your place as \"among the brands we follow\", with the coverage of your category beside it.** The next page has both, and the brands our list left out.", "\u2022 Read your Presence as it stands."]), ("What we'll do", ["\u2022 Our reports print coverage beside every place, and new lists start from what AI names."]), ("What it can't show", limits)],
+            "sections": [("What we counted", found), ("What to do", ["\u2022 **Read your place as \"among the brands we follow\", with the coverage of your category beside it.** The next page has both, and the brands our list left out.", "\u2022 Read your Presence as it stands."]), ("What we'll do", ["\u2022 Our reports will print coverage beside every place, and new lists will start from what AI names."]), ("What it can't show", limits)],
             "splits": (1, 2), "table_title": "Every category and who is missing", "lead": "**A description. No category and no list is called good or bad.** <i>On our list</i> is the share of all recommendations. <i>Top 5</i> is how many of the five brands named most aren't on our list. <i>Places lost</i> is the median for our first ten brands. After each missing brand stands the share of answers that recommend it.".replace("<i>", "").replace("</i>", ""),
             "tables": [(("Category", "On our list", "Range, %", "Top 5", "Places lost", "Missing and named most"), rows, (.19, .1, .1, .07, .09, .45))]}
 
