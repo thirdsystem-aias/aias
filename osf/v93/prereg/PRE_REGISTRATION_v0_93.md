@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.93. How much of what AI recommends is missing from our brand lists?
 
-**Draft r1 of December 25, 2026, before the lock.** This is a **count without a verdict**. It has no bar and can't be confirmed or falsified. It is also a **re-analysis**. The answers exist, are public, and have been used in other studies (section 2). It adds no answer, calls no model and costs nothing.
+**Revision r1, locked on 2026-12-25 (UTC).** This is a **count without a verdict**. It has no bar and can't be confirmed or falsified. It is also a **re-analysis**. The answers exist, are public, and have been used in other studies (section 2). It adds no answer, calls no model and costs nothing.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
