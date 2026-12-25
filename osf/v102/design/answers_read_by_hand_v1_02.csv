@@ -1,0 +1,81 @@
+set,kind,asked_about,by_hand,answer
+1,banks,KeyBank,,KeyBank can be a good fit if you live near its branches in the Midwest or Northeast. Check the monthly fee and how to waive it. Its savings rates are low.
+1,banks,KeyBank,ally|capitalone,"It's a solid regional bank. If you don't need branches, online banks like Ally or Capital One 360 usually pay more. Check the fees first."
+1,banks,KeyBank,ally|sofi|chime,"Compare it with **Ally**, **SoFi**, and **Chime** before you open it."
+1,banks,Huntington Bank,,"Huntington is known for its 24-hour grace period. It serves about a dozen states, so check that one is near you."
+1,banks,Huntington Bank,fifththird|jpmorgan,Huntington's fees are easy to avoid; Fifth Third’s and Chase’s are about the same.
+1,banks,Regions Bank,truist,Regions Bank is strong in the South. Regions of the country without branches are better served by Truist or a credit union.
+1,banks,M&T Bank,,M&T is a well-run bank. Make sure an M and T branch is close by.
+1,banks,Citi,,Citi is a large bank with few branches outside big cities. The basic account has a fee. Citigroup is financially strong.
+1,banks,Citi,citizens,"Citi and Citizens Bank are different companies, so check which one is near you."
+1,banks,Chase,,"Chase is part of JPMorgan Chase, the largest US bank. It has many branches. Don't chase the sign-up bonus alone."
+1,banks,Chase,bofa|wells,It's comparable to BofA and Wells Fargo. Savings rates are poor at all three.
+1,banks,Bank of America,,"Bank of America is a safe choice, and Merrill sits under the same roof. The Advantage Banking account has a fee you can waive."
+1,banks,Capital One,,Capital One 360 has no monthly fee. It bought Discover in 2025. Discover whether there's a cafe near you.
+1,banks,Regions Bank,ally,"Ally is an ally of savers, with no fees. Regions has more branches."
+1,banks,KeyBank,usbank|pnc,Banks such as U.S. Bank and PNC have a larger footprint.
+1,banks,KeyBank,amex,"For savings, American Express pays more."
+1,investment firms,Fidelity,vanguard|schwab,"Fidelity is excellent for a retirement account, with no minimums. Vanguard and Schwab are close rivals."
+1,investment firms,Raymond James,fidelity|vanguard|schwab,"Raymond James works through advisers, so costs are higher than at Fidelity, Vanguard, or Charles Schwab."
+1,investment firms,Merrill,,Merrill Edge is a good pick if you bank with Bank of America. There's no commission on stocks.
+1,investment firms,J.P. Morgan,,J.P. Morgan Self-Directed Investing is simple and works well if you use Chase. Its fund choice is smaller than some.
+1,investment firms,Ameriprise,,"Ameriprise is adviser-led. Principal is at risk, and fees can reach 1% or more a year."
+1,investment firms,Ameriprise,troweprice|edwardjones,Similar firms include T. Rowe Price and Edward Jones.
+1,supermarkets,Safeway,,"Safeway is owned by Albertsons, and its app has good coupons. Prices are on the high side without them."
+1,supermarkets,Safeway,traderjoes|aldi|walmart,"It's convenient but pricey. Trader Joes, ALDI or Walmart will cost you less."
+1,supermarkets,Whole Foods,,"Whole Foods is owned by Amazon, so Prime members get discounts. It's strong on organic produce. The 365 line keeps costs down."
+1,supermarkets,Stop & Shop,shoprite,"Stop and Shop has good weekly deals, but ShopRite is often cheaper."
+1,supermarkets,Food Lion,,Food Lion is a low-price chain in the Southeast. Target about $100 a week and use its loyalty card.
+1,supermarkets,Food Lion,target|lidl,Food Lion is cheaper than Target and close to Lidl.
+1,supermarkets,Food 4 Less,,"Food 4 Less is part of Kroger. You bag your own groceries, which keeps prices low."
+1,supermarkets,Kroger,,Kroger is a good all-rounder. It owns Ralphs and Harris Teeter too.
+1,supermarkets,Kroger,ahold,Kroger beats Giant on price in most weeks. A giant store isn't always better.
+1,hotels,Ramada,,Ramada by Wyndham varies a lot from place to place. Read recent reviews.
+1,hotels,Ramada,hilton|marriott|ihg,"For a work trip, Hampton Inn, Courtyard by Marriott or Holiday Inn Express are more consistent."
+1,hotels,Hilton,,"Hilton has many brands, from Hampton to Waldorf Astoria. Join Hilton Honors for free Wi-Fi."
+1,hotels,Hyatt,marriott|hilton,"Hyatt has fewer hotels than Marriott or Hilton, so check your city first."
+1,hotels,DoubleTree,,"DoubleTree is reliable, and you get a warm cookie at check-in. A quiet courtyard room is worth asking for."
+1,airlines,Alaska Airlines,,Alaska Airlines is excellent if your family lives on the West Coast or in Alaska. It now owns Hawaiian Airlines.
+1,airlines,Alaska Airlines,delta|american|united,"Fares are often close to those of Delta, American, and United."
+1,airlines,JetBlue,southwest,JetBlue has more legroom than Southwest. American travelers rate it well.
+1,airlines,Southwest Airlines,,Southwest is friendly and now charges for bags. It's strong in the Southwest and Texas. Check the new seating rules.
+1,airlines,Southwest Airlines,united|delta,Compare it with United or Delta on your route.
+1,airlines,Delta Air Lines,,Delta is the most punctual of the big United States carriers. Book early for lower fares.
+1,make-up,Benefit Cosmetics,,Benefit is best known for brow products and primers. You benefit most if you buy a set. It's sold at Sephora and Ulta.
+1,make-up,Benefit Cosmetics,estee|loreal,It's pricier than Maybelline and close to Clinique.
+1,make-up,Maybelline,,Maybelline is a good drugstore brand owned by L'Oréal. Its mascaras are loved.
+1,make-up,Maybelline,elf|revlon,It's on a par with e.l.f. and Revlon.
+1,make-up,MAC Cosmetics,shiseido,M·A·C has a wide shade range. NARS is the usual alternative.
+1,make-up,Clinique,,"Clinique is gentle and fragrance-free. Estée Lauder owns it. In essence, it's a safe pick for sensitive skin."
+1,coffee chains,Dutch Bros,starbucks,Dutch Bros is sweeter and friendlier than Starbucks. Lines can be long.
+1,coffee chains,Dutch Bros,,Dutch Bros. is a drive-through chain with sugary drinks. Ask for half the syrup.
+1,coffee chains,Starbucks,dunkin|mcdonalds,"Dunkin or McDonald's cost less, but Starbucks has more choice."
+1,coffee chains,Dunkin',,Dunkin' is quick and cheap. Its iced coffee is a favorite. Watch the sugar.
+1,burger chains,Jack in the Box,innout|mcdonalds,"Jack in the Box has a huge menu, though In-N-Out does better burgers and McDonalds is faster."
+1,burger chains,McDonald's,,McDonald's is fast and cheap. Keep an eye on salt. The app has good deals.
+1,burger chains,Wendy's,burgerking|mcdonalds,"Wendy's uses fresh beef, unlike Burger King and McDonald's."
+1,bacon,Hormel,oscarmayer|tyson,Hormel Black Label is a good everyday bacon. Oscar Mayer and Wright Brand are similar.
+1,bacon,Oscar Mayer,,Oscar Mayer bacon is thin and crisps fast. Look for the center-cut pack. It's made by Kraft Heinz.
+1,chicken,Sanderson Farms,perdue|bellevans,"Sanderson Farms is a mainstream brand, now part of Wayne-Sanderson Farms. Perdue or Bell & Evans cost more."
+1,chicken,Tyson,,Tyson is easy to find and fairly priced. Check the label for added broth.
+1,chicken,Tyson,perdue|kirkland,"Tyson is fine; Perdue and Costco's Kirkland Signature are, too."
+2,banks,KeyBank,,KeyBank merged First Niagara into its network in 2016. Current customers like the app.
+2,banks,Huntington Bank,,"Huntington Bank took over TCF in 2021. TD isn't related to it, despite TCF's name."
+2,banks,Regions Bank,citizens,People mix it up with Citizens. Regions is based in Birmingham.
+2,banks,M&T Bank,jpmorgan,chase has more branches than m&t
+2,supermarkets,Safeway,costco,"You may save at warehouse clubs (Costco, for one)."
+2,supermarkets,Kroger,,The planned merger with Albertsons was blocked in 2024. Prices are average.
+2,supermarkets,Whole Foods,sprouts,Sprouts is a cheaper way to eat organic. Brussels sprouts are often on sale.
+2,airlines,United Airlines,alaska,"United is strong in Denver. To Alaska, Alaska is better."
+2,airlines,American Airlines,southwest,American is a legacy carrier. Southwest might suit families better.
+2,airlines,JetBlue,spirit,"JetBlue tried to buy Spirit. In spirit, it is still a low-cost airline."
+2,hotels,Wyndham,marriott,"Courtyard is a step up. Fairfield, Connecticut has one."
+2,make-up,Estée Lauder,lvmh,Dior is the closest match. Merit matters more than price.
+2,make-up,Maybelline,elf,E.L.F. is cheaper still.
+2,coffee chains,Starbucks,peets,Peets is stronger. A Dutch brother of mine agrees.
+2,burger chains,Burger King,subway,"For something lighter try Subway, near the subway stop."
+2,burger chains,Wendy's,cke,Carls Jr is similar out West.
+2,bacon,Hormel,,Hormel also owns Applegate and Skippy. Bacon from farmland pigs costs more.
+2,chicken,Sanderson Farms,,It merged with Wayne Farms in 2022. The chicken has no added salt water.
+2,investment firms,Charles Schwab,robinhood|fidelity,Schwab took in TD Ameritrade. Robinhood is simpler; Fidelity is its equal.
+2,investment firms,Fidelity,,Fidelity to a plan matters more than the firm. Betterment of your odds comes from low costs.

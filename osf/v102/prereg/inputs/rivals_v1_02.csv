@@ -1,0 +1,702 @@
+kind,family,company,spelling,everyday_word
+banks,bofa,Bank of America,Bank of America,0
+banks,bofa,Bank of America,BofA,0
+banks,bofa,Bank of America,B of A,0
+banks,bofa,Merrill,Merrill,0
+banks,bofa,Merrill,Merrill Lynch,0
+banks,bofa,Merrill,Merrill Edge,0
+banks,capitalone,Capital One,Capital One,0
+banks,capitalone,Discover,Discover,1
+banks,capitalone,Discover,Discover Bank,0
+banks,jpmorgan,Chase,Chase,0
+banks,jpmorgan,Chase,JPMorganChase,0
+banks,jpmorgan,Chase,JPMorgan Chase,0
+banks,jpmorgan,Chase,JP Morgan Chase,0
+banks,jpmorgan,Chase,J.P. Morgan Chase,0
+banks,jpmorgan,Chase,JPMorgan,0
+banks,jpmorgan,Chase,J.P. Morgan,0
+banks,citi,Citi,Citi,0
+banks,citi,Citi,Citibank,0
+banks,citi,Citi,Citigroup,0
+banks,key,KeyBank,KeyBank,0
+banks,key,KeyBank,Key Bank,0
+banks,key,KeyBank,KeyCorp,0
+banks,huntington,Huntington,Huntington,0
+banks,huntington,Huntington,Huntington Bank,0
+banks,huntington,Huntington,Huntington National Bank,0
+banks,huntington,Huntington,Huntington Bancshares,0
+banks,huntington,Cadence Bank,Cadence Bank,0
+banks,huntington,Veritex,Veritex,0
+banks,mt,M&T Bank,M&T,0
+banks,mt,M&T Bank,M&T Bank,0
+banks,mt,M&T Bank,Wilmington Trust,0
+banks,regions,Regions,Regions,1
+banks,regions,Regions,Regions Bank,0
+banks,regions,Regions,Regions Financial,0
+banks,wells,Wells Fargo,Wells Fargo,0
+banks,usbank,U.S. Bank,U.S. Bank,0
+banks,usbank,U.S. Bank,US Bank,0
+banks,usbank,U.S. Bank,U.S. Bancorp,0
+banks,pnc,PNC,PNC,0
+banks,pnc,PNC,PNC Bank,0
+banks,pnc,FirstBank,FirstBank,0
+banks,citizens,Citizens,Citizens,1
+banks,citizens,Citizens,Citizens Bank,0
+banks,citizens,Citizens,Citizens Financial Group,0
+banks,citizens,Citizens,Citizens Access,0
+banks,ally,Ally,Ally,1
+banks,ally,Ally,Ally Bank,0
+banks,fifththird,Fifth Third,Fifth Third,0
+banks,fifththird,Fifth Third,5th Third,0
+banks,fifththird,Fifth Third,Fifth Third Bank,0
+banks,fifththird,Comerica,Comerica,0
+banks,truist,Truist,Truist,0
+banks,td,TD Bank,TD Bank,0
+banks,td,TD Bank,TD,0
+banks,firstcitizens,First Citizens,First Citizens,0
+banks,firstcitizens,First Citizens,First Citizens Bank,0
+banks,goldman,Marcus,Marcus,0
+banks,goldman,Marcus,Goldman Sachs,0
+banks,schwab,Charles Schwab,Schwab,0
+banks,schwab,Charles Schwab,Charles Schwab,0
+banks,fidelity,Fidelity,Fidelity,0
+banks,amex,American Express,American Express,0
+banks,amex,American Express,Amex,0
+banks,sofi,SoFi,SoFi,0
+banks,chime,Chime,Chime,1
+banks,varo,Varo,Varo,0
+banks,axos,Axos,Axos,0
+banks,axos,UFB Direct,UFB Direct,0
+banks,synchrony,Synchrony,Synchrony,0
+banks,everbank,EverBank,EverBank,0
+banks,cit,CIT Bank,CIT Bank,0
+banks,santander,Santander,Santander,0
+banks,santander,Openbank,Openbank,0
+banks,hsbc,HSBC,HSBC,0
+banks,bmo,BMO,BMO,0
+banks,bmo,Bank of the West,Bank of the West,0
+banks,usaa,USAA,USAA,0
+banks,navyfederal,Navy Federal,Navy Federal,0
+banks,penfed,PenFed,PenFed,0
+banks,alliant,Alliant Credit Union,Alliant,0
+banks,alliant,Alliant Credit Union,Alliant Credit Union,0
+banks,betterment,Betterment,Betterment,1
+banks,wealthfront,Wealthfront,Wealthfront,0
+banks,lendingclub,LendingClub,LendingClub,0
+banks,current,Current,Current,1
+banks,barclays,Barclays,Barclays,0
+banks,firsthorizon,First Horizon,First Horizon,0
+banks,synovus,Synovus,Synovus,0
+banks,synovus,Pinnacle Bank,Pinnacle Financial,0
+banks,synovus,Pinnacle Bank,Pinnacle Bank,0
+banks,zions,Zions Bank,Zions Bank,0
+banks,frost,Frost Bank,Frost Bank,0
+banks,webster,Webster Bank,Webster Bank,0
+banks,valley,Valley Bank,Valley National Bank,0
+banks,valley,Valley Bank,Valley Bank,0
+banks,oldnational,Old National,Old National,0
+banks,associated,Associated Bank,Associated Bank,0
+banks,umpqua,Umpqua,Umpqua,0
+banks,umpqua,Columbia Bank,Columbia Bank,0
+banks,banner,Banner Bank,Banner Bank,0
+banks,flagstar,Flagstar,Flagstar,0
+banks,arvest,Arvest,Arvest,0
+banks,commerce,Commerce Bank,Commerce Bank,0
+banks,fulton,Fulton Bank,Fulton Bank,0
+banks,hancock,Hancock Whitney,Hancock Whitney,0
+banks,fnb,First National Bank,First National Bank,0
+banks,eastern,Eastern Bank,Eastern Bank,0
+banks,wintrust,Wintrust,Wintrust,0
+banks,bankunited,BankUnited,BankUnited,0
+banks,ozk,Bank OZK,Bank OZK,0
+banks,becu,BECU,BECU,0
+banks,quontic,Quontic,Quontic,0
+banks,bask,Bask Bank,Bask Bank,0
+banks,dollar,Dollar Bank,Dollar Bank,0
+banks,popular,Popular Bank,Popular Bank,0
+investment firms,fidelity,Fidelity,Fidelity,0
+investment firms,fidelity,Fidelity,Fidelity Investments,0
+investment firms,jpmorgan,J.P. Morgan,J.P. Morgan,0
+investment firms,jpmorgan,J.P. Morgan,JP Morgan,0
+investment firms,jpmorgan,J.P. Morgan,JPMorgan,0
+investment firms,jpmorgan,J.P. Morgan,JPMorganChase,0
+investment firms,jpmorgan,J.P. Morgan,JPMorgan Chase,0
+investment firms,jpmorgan,J.P. Morgan,Chase,0
+investment firms,vanguard,Vanguard,Vanguard,0
+investment firms,schwab,Charles Schwab,Schwab,0
+investment firms,schwab,Charles Schwab,Charles Schwab,0
+investment firms,schwab,Charles Schwab,TD Ameritrade,0
+investment firms,bofa,Merrill,Merrill,0
+investment firms,bofa,Merrill,Merrill Lynch,0
+investment firms,bofa,Merrill,Merrill Edge,0
+investment firms,bofa,Merrill,Bank of America,0
+investment firms,ameriprise,Ameriprise,Ameriprise,0
+investment firms,ameriprise,Ameriprise,Ameriprise Financial,0
+investment firms,ameriprise,Ameriprise,Columbia Threadneedle,0
+investment firms,raymondjames,Raymond James,Raymond James,0
+investment firms,goldman,Goldman Sachs,Goldman Sachs,0
+investment firms,goldman,Goldman Sachs,Marcus,0
+investment firms,morganstanley,Morgan Stanley,Morgan Stanley,0
+investment firms,morganstanley,Morgan Stanley,E*TRADE,0
+investment firms,morganstanley,Morgan Stanley,E-Trade,0
+investment firms,morganstanley,Morgan Stanley,ETRADE,0
+investment firms,franklin,Franklin Templeton,Franklin Templeton,0
+investment firms,franklin,Putnam,Putnam,0
+investment firms,blackrock,BlackRock,BlackRock,0
+investment firms,blackrock,BlackRock,iShares,0
+investment firms,troweprice,T. Rowe Price,T. Rowe Price,0
+investment firms,troweprice,T. Rowe Price,T. Rowe,0
+investment firms,edwardjones,Edward Jones,Edward Jones,0
+investment firms,betterment,Betterment,Betterment,1
+investment firms,wealthfront,Wealthfront,Wealthfront,0
+investment firms,robinhood,Robinhood,Robinhood,0
+investment firms,sofi,SoFi,SoFi,0
+investment firms,ally,Ally,Ally,1
+investment firms,ally,Ally,Ally Invest,0
+investment firms,ibkr,Interactive Brokers,Interactive Brokers,0
+investment firms,wells,Wells Fargo,Wells Fargo,0
+investment firms,ubs,UBS,UBS,0
+investment firms,stifel,Stifel,Stifel,0
+investment firms,lpl,LPL Financial,LPL,0
+investment firms,lpl,LPL Financial,LPL Financial,0
+investment firms,northwestern,Northwestern Mutual,Northwestern Mutual,0
+investment firms,tiaa,TIAA,TIAA,0
+investment firms,tiaa,Nuveen,Nuveen,0
+investment firms,empower,Empower,Empower,1
+investment firms,empower,Empower,Personal Capital,0
+investment firms,acorns,Acorns,Acorns,1
+investment firms,m1,M1 Finance,M1 Finance,0
+investment firms,m1,M1 Finance,M1,0
+investment firms,webull,Webull,Webull,0
+investment firms,capitalgroup,American Funds,American Funds,0
+investment firms,capitalgroup,Capital Group,Capital Group,0
+investment firms,invesco,Invesco,Invesco,0
+investment firms,principal,Principal Financial,Principal Financial,0
+investment firms,prudential,Prudential,Prudential,0
+investment firms,hancock,John Hancock,John Hancock,0
+investment firms,citi,Citi,Citi,0
+investment firms,citi,Citi,Citigroup,0
+investment firms,usbank,U.S. Bank,U.S. Bank,0
+investment firms,usbank,U.S. Bank,US Bank,0
+investment firms,rbc,RBC,RBC,0
+investment firms,baird,Baird,Baird,0
+investment firms,statestreet,State Street,State Street,0
+investment firms,northerntrust,Northern Trust,Northern Trust,0
+investment firms,dimensional,Dimensional Fund Advisors,Dimensional Fund Advisors,0
+investment firms,pimco,PIMCO,PIMCO,0
+investment firms,firstrade,Firstrade,Firstrade,0
+investment firms,stash,Stash,Stash,1
+investment firms,ellevest,Ellevest,Ellevest,0
+investment firms,fisher,Fisher Investments,Fisher Investments,0
+investment firms,facet,Facet,Facet,1
+investment firms,thrivent,Thrivent,Thrivent,0
+investment firms,usaa,USAA,USAA,0
+investment firms,voya,Voya,Voya,0
+investment firms,massmutual,MassMutual,MassMutual,0
+investment firms,newyorklife,New York Life,New York Life,0
+investment firms,primerica,Primerica,Primerica,0
+investment firms,capitalone,Capital One,Capital One,0
+supermarkets,wholefoods,Whole Foods,Whole Foods,0
+supermarkets,wholefoods,Whole Foods,Whole Foods Market,0
+supermarkets,wholefoods,Amazon Fresh,Amazon Fresh,0
+supermarkets,kroger,Kroger,Kroger,0
+supermarkets,kroger,Food 4 Less,Food 4 Less,0
+supermarkets,kroger,Food 4 Less,Food4Less,0
+supermarkets,kroger,Food 4 Less,Food For Less,0
+supermarkets,kroger,Ralphs,Ralphs,0
+supermarkets,kroger,Fred Meyer,Fred Meyer,0
+supermarkets,kroger,Harris Teeter,Harris Teeter,0
+supermarkets,kroger,King Soopers,King Soopers,0
+supermarkets,kroger,Fry's,Fry's,0
+supermarkets,kroger,Fry's,Fry's Food,0
+supermarkets,kroger,Smith's,Smith's,0
+supermarkets,kroger,Smith's,Smith's Food,0
+supermarkets,kroger,QFC,QFC,0
+supermarkets,kroger,Dillons,Dillons,0
+supermarkets,kroger,Mariano's,Mariano's,0
+supermarkets,kroger,Pick 'n Save,Pick 'n Save,0
+supermarkets,kroger,City Market,City Market,0
+supermarkets,kroger,Foods Co,Foods Co,0
+supermarkets,kroger,Roundy's,Roundy's,0
+supermarkets,safeway,Safeway,Safeway,0
+supermarkets,safeway,Albertsons,Albertsons,0
+supermarkets,safeway,Vons,Vons,0
+supermarkets,safeway,Jewel-Osco,Jewel-Osco,0
+supermarkets,safeway,ACME,ACME,0
+supermarkets,safeway,ACME,Acme Markets,0
+supermarkets,safeway,ACME,Acme,1
+supermarkets,safeway,Shaw's,Shaw's,0
+supermarkets,safeway,Star Market,Star Market,0
+supermarkets,safeway,Randalls,Randalls,0
+supermarkets,safeway,Tom Thumb,Tom Thumb,0
+supermarkets,safeway,Pavilions,Pavilions,1
+supermarkets,safeway,Haggen,Haggen,0
+supermarkets,safeway,United Supermarkets,United Supermarkets,0
+supermarkets,ahold,Food Lion,Food Lion,0
+supermarkets,ahold,Stop & Shop,Stop & Shop,0
+supermarkets,ahold,Giant Food,Giant Food,0
+supermarkets,ahold,Giant Food,The Giant Company,0
+supermarkets,ahold,Giant Food,Giant,1
+supermarkets,ahold,Hannaford,Hannaford,0
+supermarkets,ahold,Martin's,Martin's,0
+supermarkets,publix,Publix,Publix,0
+supermarkets,walmart,Walmart,Walmart,0
+supermarkets,walmart,Walmart,Wal-Mart,0
+supermarkets,walmart,Sam's Club,Sam's Club,0
+supermarkets,target,Target,Target,1
+supermarkets,costco,Costco,Costco,0
+supermarkets,aldi,Aldi,Aldi,0
+supermarkets,aldi,Winn-Dixie,Winn-Dixie,0
+supermarkets,aldi,Harveys,Harveys,0
+supermarkets,lidl,Lidl,Lidl,0
+supermarkets,traderjoes,Trader Joe's,Trader Joe's,0
+supermarkets,heb,H-E-B,H-E-B,0
+supermarkets,heb,H-E-B,HEB,0
+supermarkets,heb,Central Market,Central Market,0
+supermarkets,wegmans,Wegmans,Wegmans,0
+supermarkets,meijer,Meijer,Meijer,0
+supermarkets,shoprite,ShopRite,ShopRite,0
+supermarkets,marketbasket,Market Basket,Market Basket,0
+supermarkets,sprouts,Sprouts,Sprouts,1
+supermarkets,sprouts,Sprouts,Sprouts Farmers Market,0
+supermarkets,winco,WinCo,WinCo,0
+supermarkets,hyvee,Hy-Vee,Hy-Vee,0
+supermarkets,gianteagle,Giant Eagle,Giant Eagle,0
+supermarkets,foodcity,Food City,Food City,0
+supermarkets,ingles,Ingles,Ingles,0
+supermarkets,piggly,Piggly Wiggly,Piggly Wiggly,0
+supermarkets,freshmarket,The Fresh Market,The Fresh Market,0
+supermarkets,smartfinal,Smart & Final,Smart & Final,0
+supermarkets,groceryoutlet,Grocery Outlet,Grocery Outlet,0
+supermarkets,savealot,Save A Lot,Save A Lot,0
+supermarkets,pricechopper,Price Chopper,Price Chopper,0
+supermarkets,pricechopper,Market 32,Market 32,0
+supermarkets,pricechopper,Tops,Tops,1
+supermarkets,pricechopper,Tops,Tops Friendly Markets,0
+supermarkets,bigy,Big Y,Big Y,0
+supermarkets,stater,Stater Bros,Stater Bros,0
+supermarkets,raleys,Raley's,Raley's,0
+supermarkets,raleys,Bashas',Bashas',0
+supermarkets,schnucks,Schnucks,Schnucks,0
+supermarkets,weis,Weis,Weis,0
+supermarkets,weis,Weis,Weis Markets,0
+supermarkets,lowesfoods,Lowes Foods,Lowes Foods,0
+supermarkets,bjs,BJ's,BJ's,0
+supermarkets,bjs,BJ's,BJ's Wholesale,0
+supermarkets,cub,Cub Foods,Cub Foods,0
+supermarkets,woodmans,Woodman's,Woodman's,0
+supermarkets,brookshire,Brookshire's,Brookshire's,0
+supermarkets,bilo,BI-LO,BI-LO,0
+supermarkets,keyfood,Key Food,Key Food,0
+supermarkets,stewleonards,Stew Leonard's,Stew Leonard's,0
+supermarkets,vallarta,Vallarta,Vallarta,0
+supermarkets,northgate,Northgate,Northgate,0
+hotels,hilton,Hilton,Hilton,0
+hotels,hilton,Hilton,Hilton Garden Inn,0
+hotels,hilton,Hilton,Hilton Honors,0
+hotels,hilton,Hampton Inn,Hampton Inn,0
+hotels,hilton,Hampton Inn,Hampton,0
+hotels,hilton,Hampton Inn,Hampton by Hilton,0
+hotels,hilton,DoubleTree,DoubleTree,0
+hotels,hilton,DoubleTree,Double Tree,0
+hotels,hilton,Embassy Suites,Embassy Suites,0
+hotels,hilton,Homewood Suites,Homewood Suites,0
+hotels,hilton,Home2 Suites,Home2 Suites,0
+hotels,hilton,Home2 Suites,Home2,0
+hotels,hilton,Tru by Hilton,Tru by Hilton,0
+hotels,hilton,Conrad,Conrad,0
+hotels,hilton,Waldorf Astoria,Waldorf Astoria,0
+hotels,hilton,Canopy by Hilton,Canopy by Hilton,0
+hotels,hilton,Curio Collection,Curio Collection,0
+hotels,ihg,Holiday Inn,Holiday Inn,0
+hotels,ihg,Holiday Inn,Holiday Inn Express,0
+hotels,ihg,IHG,IHG,0
+hotels,ihg,Crowne Plaza,Crowne Plaza,0
+hotels,ihg,Staybridge Suites,Staybridge,0
+hotels,ihg,Staybridge Suites,Staybridge Suites,0
+hotels,ihg,Candlewood Suites,Candlewood,0
+hotels,ihg,Candlewood Suites,Candlewood Suites,0
+hotels,ihg,InterContinental,InterContinental,0
+hotels,ihg,Kimpton,Kimpton,0
+hotels,ihg,Hotel Indigo,Hotel Indigo,0
+hotels,ihg,Avid Hotels,Avid Hotels,0
+hotels,hyatt,Hyatt,Hyatt,0
+hotels,hyatt,Hyatt,Hyatt Place,0
+hotels,hyatt,Hyatt,Hyatt House,0
+hotels,hyatt,Hyatt,Hyatt Regency,0
+hotels,hyatt,Andaz,Andaz,0
+hotels,wyndham,Wyndham,Wyndham,0
+hotels,wyndham,Ramada,Ramada,0
+hotels,wyndham,Days Inn,Days Inn,0
+hotels,wyndham,Super 8,Super 8,0
+hotels,wyndham,La Quinta,La Quinta,0
+hotels,wyndham,Microtel,Microtel,0
+hotels,wyndham,Baymont,Baymont,0
+hotels,wyndham,Howard Johnson,Howard Johnson,0
+hotels,wyndham,Travelodge,Travelodge,0
+hotels,wyndham,Wingate,Wingate,0
+hotels,wyndham,Hawthorn Suites,Hawthorn Suites,0
+hotels,marriott,Marriott,Marriott,0
+hotels,marriott,Courtyard,Courtyard,1
+hotels,marriott,Courtyard,Courtyard by Marriott,0
+hotels,marriott,Fairfield,Fairfield,1
+hotels,marriott,Fairfield,Fairfield Inn,0
+hotels,marriott,Fairfield,Fairfield by Marriott,0
+hotels,marriott,Residence Inn,Residence Inn,0
+hotels,marriott,Sheraton,Sheraton,0
+hotels,marriott,Westin,Westin,0
+hotels,marriott,SpringHill Suites,SpringHill,0
+hotels,marriott,SpringHill Suites,SpringHill Suites,0
+hotels,marriott,TownePlace Suites,TownePlace,0
+hotels,marriott,TownePlace Suites,TownePlace Suites,0
+hotels,marriott,Renaissance,Renaissance,1
+hotels,marriott,Ritz-Carlton,Ritz-Carlton,0
+hotels,marriott,Aloft,Aloft,0
+hotels,marriott,Four Points,Four Points,0
+hotels,marriott,AC Hotels,AC Hotel,0
+hotels,marriott,AC Hotels,AC Hotels,0
+hotels,marriott,Moxy,Moxy,0
+hotels,marriott,St. Regis,St. Regis,0
+hotels,marriott,citizenM,citizenM,0
+hotels,choice,Choice Hotels,Choice Hotels,0
+hotels,choice,Comfort Inn,Comfort Inn,0
+hotels,choice,Comfort Inn,Comfort Suites,0
+hotels,choice,Quality Inn,Quality Inn,0
+hotels,choice,Sleep Inn,Sleep Inn,0
+hotels,choice,Cambria,Cambria,0
+hotels,choice,Clarion,Clarion,0
+hotels,choice,Econo Lodge,Econo Lodge,0
+hotels,choice,Rodeway Inn,Rodeway Inn,0
+hotels,choice,Radisson,Radisson,0
+hotels,choice,Country Inn & Suites,Country Inn & Suites,0
+hotels,bestwestern,Best Western,Best Western,0
+hotels,motel6,Motel 6,Motel 6,0
+hotels,redroof,Red Roof,Red Roof,0
+hotels,redroof,Red Roof,Red Roof Inn,0
+hotels,extendedstay,Extended Stay America,Extended Stay America,0
+hotels,drury,Drury,Drury,0
+hotels,drury,Drury,Drury Inn,0
+hotels,omni,Omni,Omni,0
+hotels,omni,Omni,Omni Hotels,0
+hotels,loews,Loews,Loews,0
+hotels,fourseasons,Four Seasons,Four Seasons,0
+hotels,sonesta,Sonesta,Sonesta,0
+hotels,accor,Accor,Accor,0
+hotels,accor,Novotel,Novotel,0
+hotels,accor,Sofitel,Sofitel,0
+hotels,virgin,Virgin Hotels,Virgin Hotels,0
+airlines,delta,Delta,Delta,0
+airlines,delta,Delta,Delta Air Lines,0
+airlines,delta,Delta,Delta Airlines,0
+airlines,american,American Airlines,American Airlines,0
+airlines,american,American Airlines,American,1
+airlines,southwest,Southwest,Southwest Airlines,0
+airlines,southwest,Southwest,Southwest,1
+airlines,united,United Airlines,United Airlines,0
+airlines,united,United Airlines,United,1
+airlines,jetblue,JetBlue,JetBlue,0
+airlines,jetblue,JetBlue,Jet Blue,0
+airlines,alaska,Alaska Airlines,Alaska Airlines,0
+airlines,alaska,Alaska Airlines,Alaska Air,0
+airlines,alaska,Alaska Airlines,Alaska,1
+airlines,alaska,Hawaiian Airlines,Hawaiian Airlines,0
+airlines,alaska,Hawaiian Airlines,Hawaiian,1
+airlines,spirit,Spirit,Spirit Airlines,0
+airlines,spirit,Spirit,Spirit,1
+airlines,frontier,Frontier,Frontier Airlines,0
+airlines,frontier,Frontier,Frontier,1
+airlines,allegiant,Allegiant,Allegiant,0
+airlines,allegiant,Sun Country,Sun Country,0
+airlines,breeze,Breeze,Breeze Airways,0
+airlines,breeze,Breeze,Breeze,1
+airlines,avelo,Avelo,Avelo,0
+airlines,aircanada,Air Canada,Air Canada,0
+airlines,westjet,WestJet,WestJet,0
+airlines,jsx,JSX,JSX,0
+airlines,virgin,Virgin Atlantic,Virgin Atlantic,0
+make-up,loreal,Maybelline,Maybelline,0
+make-up,loreal,Maybelline,Maybelline New York,0
+make-up,loreal,L'Oréal,L'Oréal,0
+make-up,loreal,L'Oréal,L'Oréal Paris,0
+make-up,loreal,NYX,NYX,0
+make-up,loreal,NYX,NYX Professional Makeup,0
+make-up,loreal,Lancôme,Lancôme,0
+make-up,loreal,Urban Decay,Urban Decay,0
+make-up,loreal,IT Cosmetics,IT Cosmetics,0
+make-up,loreal,Garnier,Garnier,0
+make-up,loreal,Yves Saint Laurent,Yves Saint Laurent,0
+make-up,loreal,Yves Saint Laurent,YSL,0
+make-up,loreal,Armani,Armani,0
+make-up,loreal,Armani,Giorgio Armani,0
+make-up,loreal,Armani,Armani Beauty,0
+make-up,loreal,Dermablend,Dermablend,0
+make-up,estee,Estée Lauder,Estée Lauder,0
+make-up,estee,Clinique,Clinique,0
+make-up,estee,MAC,MAC,0
+make-up,estee,MAC,M.A.C,0
+make-up,estee,MAC,MAC Cosmetics,0
+make-up,estee,Bobbi Brown,Bobbi Brown,0
+make-up,estee,Too Faced,Too Faced,0
+make-up,estee,Smashbox,Smashbox,0
+make-up,estee,Tom Ford,Tom Ford,0
+make-up,estee,La Mer,La Mer,0
+make-up,estee,The Ordinary,The Ordinary,0
+make-up,lvmh,Benefit,Benefit,1
+make-up,lvmh,Benefit,Benefit Cosmetics,0
+make-up,lvmh,Fenty Beauty,Fenty,0
+make-up,lvmh,Fenty Beauty,Fenty Beauty,0
+make-up,lvmh,Dior,Dior,0
+make-up,lvmh,Guerlain,Guerlain,0
+make-up,lvmh,Givenchy,Givenchy,0
+make-up,lvmh,Make Up For Ever,Make Up For Ever,0
+make-up,lvmh,Make Up For Ever,Makeup Forever,0
+make-up,lvmh,Sephora Collection,Sephora Collection,0
+make-up,elf,e.l.f.,e.l.f.,0
+make-up,elf,e.l.f.,e.l.f. Cosmetics,0
+make-up,elf,e.l.f.,elf Cosmetics,0
+make-up,elf,e.l.f.,Elf Cosmetics,0
+make-up,elf,e.l.f.,ELF,0
+make-up,elf,Rhode,Rhode,0
+make-up,coty,CoverGirl,CoverGirl,0
+make-up,coty,CoverGirl,Cover Girl,0
+make-up,coty,Rimmel,Rimmel,0
+make-up,coty,Kylie Cosmetics,Kylie Cosmetics,0
+make-up,coty,Gucci Beauty,Gucci Beauty,0
+make-up,coty,Sally Hansen,Sally Hansen,0
+make-up,revlon,Revlon,Revlon,0
+make-up,revlon,Almay,Almay,0
+make-up,revlon,Elizabeth Arden,Elizabeth Arden,0
+make-up,milani,Milani,Milani,0
+make-up,wetnwild,Wet n Wild,Wet n Wild,0
+make-up,wetnwild,Wet n Wild,Wet 'n' Wild,0
+make-up,wetnwild,Physicians Formula,Physicians Formula,0
+make-up,shiseido,NARS,NARS,0
+make-up,shiseido,Shiseido,Shiseido,0
+make-up,shiseido,Clé de Peau,Clé de Peau,0
+make-up,lauramercier,Laura Mercier,Laura Mercier,0
+make-up,lauramercier,bareMinerals,bareMinerals,0
+make-up,lauramercier,Buxom,Buxom,0
+make-up,rare,Rare Beauty,Rare Beauty,0
+make-up,tilbury,Charlotte Tilbury,Charlotte Tilbury,0
+make-up,chanel,Chanel,Chanel,0
+make-up,huda,Huda Beauty,Huda Beauty,0
+make-up,tarte,Tarte,Tarte,0
+make-up,anastasia,Anastasia Beverly Hills,Anastasia,0
+make-up,anastasia,Anastasia Beverly Hills,Anastasia Beverly Hills,0
+make-up,unilever,Hourglass,Hourglass,1
+make-up,glossier,Glossier,Glossier,0
+make-up,ilia,ILIA,ILIA,0
+make-up,merit,Merit,Merit,1
+make-up,merit,Merit,Merit Beauty,0
+make-up,saie,Saie,Saie,0
+make-up,kosas,Kosas,Kosas,0
+make-up,haus,Haus Labs,Haus Labs,0
+make-up,stila,Stila,Stila,0
+make-up,neutrogena,Neutrogena,Neutrogena,0
+make-up,burts,Burt's Bees,Burt's Bees,0
+make-up,cosnova,Catrice,Catrice,0
+make-up,cosnova,Essence,Essence,1
+make-up,cosnova,Essence,Essence Cosmetics,0
+make-up,colourpop,ColourPop,ColourPop,0
+make-up,morphe,Morphe,Morphe,0
+make-up,patmcgrath,Pat McGrath,Pat McGrath,0
+make-up,patrickta,Patrick Ta,Patrick Ta,0
+make-up,jonesroad,Jones Road,Jones Road,0
+make-up,thrive,Thrive Causemetics,Thrive Causemetics,0
+make-up,geller,Laura Geller,Laura Geller,0
+make-up,marykay,Mary Kay,Mary Kay,0
+make-up,avon,Avon,Avon,0
+make-up,kvd,KVD Beauty,KVD,0
+make-up,kvd,KVD Beauty,KVD Beauty,0
+make-up,rms,RMS Beauty,RMS Beauty,0
+make-up,tower28,Tower 28,Tower 28,0
+coffee chains,starbucks,Starbucks,Starbucks,0
+coffee chains,dunkin,Dunkin',Dunkin',0
+coffee chains,dunkin,Dunkin',Dunkin' Donuts,0
+coffee chains,dutchbros,Dutch Bros,Dutch Bros,0
+coffee chains,dutchbros,Dutch Bros,Dutch Brothers,0
+coffee chains,peets,Peet's,Peet's,0
+coffee chains,caribou,Caribou Coffee,Caribou,1
+coffee chains,caribou,Caribou Coffee,Caribou Coffee,0
+coffee chains,timhortons,Tim Hortons,Tim Hortons,0
+coffee chains,timhortons,Tim Hortons,Tims,0
+coffee chains,timhortons,Burger King,Burger King,0
+coffee chains,scooters,Scooter's,Scooter's,0
+coffee chains,scooters,Scooter's,Scooter's Coffee,0
+coffee chains,sevenbrew,7 Brew,7 Brew,0
+coffee chains,sevenbrew,7 Brew,7Brew,0
+coffee chains,blackrock,Black Rock Coffee,Black Rock Coffee,0
+coffee chains,biggby,Biggby,Biggby,0
+coffee chains,philz,Philz,Philz,0
+coffee chains,bluebottle,Blue Bottle,Blue Bottle,0
+coffee chains,mcdonalds,McDonald's,McDonald's,0
+coffee chains,mcdonalds,McDonald's,McCafé,0
+coffee chains,krispy,Krispy Kreme,Krispy Kreme,0
+coffee chains,panera,Panera,Panera,0
+coffee chains,coffeebean,The Coffee Bean,Coffee Bean & Tea Leaf,0
+coffee chains,coffeebean,The Coffee Bean,The Coffee Bean,0
+coffee chains,wawa,Wawa,Wawa,0
+coffee chains,sheetz,Sheetz,Sheetz,0
+coffee chains,seveneleven,7-Eleven,7-Eleven,0
+coffee chains,intelligentsia,Intelligentsia,Intelligentsia,0
+coffee chains,stumptown,Stumptown,Stumptown,0
+coffee chains,gregorys,Gregorys Coffee,Gregorys Coffee,0
+coffee chains,lacolombe,La Colombe,La Colombe,0
+coffee chains,luckin,Luckin,Luckin,0
+coffee chains,humanbean,Human Bean,Human Bean,0
+coffee chains,ziggis,Ziggi's,Ziggi's,0
+coffee chains,chickfila,Chick-fil-A,Chick-fil-A,0
+coffee chains,wendys,Wendy's,Wendy's,0
+coffee chains,nespresso,Nespresso,Nespresso,0
+burger chains,mcdonalds,McDonald's,McDonald's,0
+burger chains,burgerking,Burger King,Burger King,0
+burger chains,burgerking,Popeyes,Popeyes,0
+burger chains,burgerking,Firehouse Subs,Firehouse Subs,0
+burger chains,burgerking,Tim Hortons,Tim Hortons,0
+burger chains,wendys,Wendy's,Wendy's,0
+burger chains,jack,Jack in the Box,Jack in the Box,0
+burger chains,jack,Del Taco,Del Taco,0
+burger chains,fiveguys,Five Guys,Five Guys,0
+burger chains,innout,In-N-Out,In-N-Out,0
+burger chains,innout,In-N-Out,In-N-Out Burger,0
+burger chains,shakeshack,Shake Shack,Shake Shack,0
+burger chains,whataburger,Whataburger,Whataburger,0
+burger chains,culvers,Culver's,Culver's,0
+burger chains,inspire,Sonic,Sonic,0
+burger chains,inspire,Sonic,Sonic Drive-In,0
+burger chains,inspire,Arby's,Arby's,0
+burger chains,inspire,Jimmy John's,Jimmy John's,0
+burger chains,inspire,Dunkin',Dunkin',0
+burger chains,cke,Carl's Jr.,Carl's Jr.,0
+burger chains,cke,Hardee's,Hardee's,0
+burger chains,checkers,Checkers,Checkers,1
+burger chains,checkers,Rally's,Rally's,0
+burger chains,whitecastle,White Castle,White Castle,0
+burger chains,smashburger,Smashburger,Smashburger,0
+burger chains,freddys,Freddy's,Freddy's,0
+burger chains,steaknshake,Steak 'n Shake,Steak 'n Shake,0
+burger chains,aw,A&W,A&W,0
+burger chains,dairyqueen,Dairy Queen,Dairy Queen,0
+burger chains,dairyqueen,Dairy Queen,DQ,0
+burger chains,krystal,Krystal,Krystal,0
+burger chains,yum,The Habit,The Habit,0
+burger chains,yum,The Habit,Habit Burger,0
+burger chains,yum,Taco Bell,Taco Bell,0
+burger chains,yum,KFC,KFC,0
+burger chains,yum,Pizza Hut,Pizza Hut,0
+burger chains,fatburger,Fatburger,Fatburger,0
+burger chains,chickfila,Chick-fil-A,Chick-fil-A,0
+burger chains,subway,Subway,Subway,1
+burger chains,chipotle,Chipotle,Chipotle,0
+burger chains,canes,Raising Cane's,Raising Cane's,0
+burger chains,canes,Raising Cane's,Cane's,0
+burger chains,panera,Panera,Panera,0
+burger chains,wingstop,Wingstop,Wingstop,0
+burger chains,zaxbys,Zaxby's,Zaxby's,0
+burger chains,jerseymikes,Jersey Mike's,Jersey Mike's,0
+burger chains,elpolloloco,El Pollo Loco,El Pollo Loco,0
+burger chains,panda,Panda Express,Panda Express,0
+burger chains,starbucks,Starbucks,Starbucks,0
+burger chains,cookout,Cook Out,Cook Out,0
+burger chains,bojangles,Bojangles,Bojangles,0
+burger chains,churchs,Church's,Church's,0
+burger chains,churchs,Church's,Church's Chicken,0
+burger chains,potbelly,Potbelly,Potbelly,0
+burger chains,sweetgreen,Sweetgreen,Sweetgreen,0
+burger chains,cava,CAVA,Cava,0
+burger chains,qdoba,Qdoba,Qdoba,0
+burger chains,burgerfi,BurgerFi,BurgerFi,0
+bacon,oscarmayer,Oscar Mayer,Oscar Mayer,0
+bacon,oscarmayer,Oscar Mayer,Oscar Meyer,0
+bacon,hormel,Hormel,Hormel,0
+bacon,hormel,Applegate,Applegate,0
+bacon,tyson,Wright,Wright,0
+bacon,tyson,Wright,Wright Brand,0
+bacon,tyson,Jimmy Dean,Jimmy Dean,0
+bacon,tyson,Tyson,Tyson,0
+bacon,tyson,Hillshire Farm,Hillshire Farm,0
+bacon,tyson,Hillshire Farm,Hillshire,0
+bacon,smithfield,Smithfield,Smithfield,0
+bacon,smithfield,Farmland,Farmland,1
+bacon,smithfield,Gwaltney,Gwaltney,0
+bacon,smithfield,Eckrich,Eckrich,0
+bacon,smithfield,John Morrell,John Morrell,0
+bacon,smithfield,Patrick Cudahy,Patrick Cudahy,0
+bacon,nueskes,Nueske's,Nueske's,0
+bacon,kirkland,Kirkland,Kirkland,0
+bacon,kirkland,Kirkland,Kirkland Signature,0
+bacon,boarshead,Boar's Head,Boar's Head,0
+bacon,perdue,Niman Ranch,Niman Ranch,0
+bacon,perdue,Coleman Natural,Coleman,0
+bacon,perdue,Coleman Natural,Coleman Natural,0
+bacon,pedersons,Pederson's,Pederson's,0
+bacon,wellshire,Wellshire,Wellshire,0
+bacon,walmart,Great Value,Great Value,0
+bacon,target,Good & Gather,Good & Gather,0
+bacon,bars,Bar-S,Bar-S,0
+bacon,sugardale,Sugardale,Sugardale,0
+bacon,hatfield,Hatfield,Hatfield,0
+bacon,hemplers,Hempler's,Hempler's,0
+bacon,dailys,Daily's,Daily's,0
+bacon,tillamook,Tillamook,Tillamook,0
+bacon,bentons,Benton's,Benton's,0
+bacon,northcountry,North Country Smokehouse,North Country Smokehouse,0
+bacon,plumrose,Plumrose,Plumrose,0
+bacon,plumrose,Swift,Swift,1
+bacon,vanderose,Vande Rose,Vande Rose,0
+bacon,butcherbox,ButcherBox,ButcherBox,0
+bacon,organicprairie,Organic Prairie,Organic Prairie,0
+bacon,wholefoods,365 by Whole Foods,365 by Whole Foods,0
+bacon,wholefoods,365 by Whole Foods,Whole Foods 365,0
+bacon,kroger,Simple Truth,Simple Truth,0
+bacon,beeler,Beeler's,Beeler's,0
+bacon,truestory,True Story,True Story,0
+bacon,farmerjohn,Farmer John,Farmer John,0
+chicken,tyson,Tyson,Tyson,0
+chicken,tyson,NatureRaised Farms,NatureRaised Farms,0
+chicken,tyson,NatureRaised Farms,Nature Raised Farms,0
+chicken,tyson,Hillshire Farm,Hillshire Farm,0
+chicken,sanderson,Sanderson Farms,Sanderson Farms,0
+chicken,sanderson,Sanderson Farms,Sanderson,0
+chicken,sanderson,Sanderson Farms,Wayne-Sanderson,0
+chicken,sanderson,Sanderson Farms,Wayne-Sanderson Farms,0
+chicken,sanderson,Wayne Farms,Wayne Farms,0
+chicken,perdue,Perdue,Perdue,0
+chicken,perdue,Harvestland,Harvestland,0
+chicken,perdue,Coleman,Coleman,0
+chicken,perdue,Coleman,Coleman Natural,0
+chicken,bellevans,Bell & Evans,Bell & Evans,0
+chicken,foster,Foster Farms,Foster Farms,0
+chicken,pilgrims,Pilgrim's,Pilgrim's,0
+chicken,pilgrims,Pilgrim's,Pilgrim's Pride,0
+chicken,pilgrims,Just Bare,Just Bare,0
+chicken,pilgrims,Gold'n Plump,Gold'n Plump,0
+chicken,koch,Koch Foods,Koch Foods,0
+chicken,springer,Springer Mountain,Springer Mountain,0
+chicken,marys,Mary's,Mary's,0
+chicken,smart,Smart Chicken,Smart Chicken,0
+chicken,murrays,Murray's,Murray's,0
+chicken,applegate,Applegate,Applegate,0
+chicken,kirkland,Kirkland,Kirkland,0
+chicken,kirkland,Kirkland,Kirkland Signature,0
+chicken,kroger,Simple Truth,Simple Truth,0
+chicken,wholefoods,365 by Whole Foods,365 by Whole Foods,0
+chicken,wholefoods,365 by Whole Foods,Whole Foods 365,0
+chicken,albertsons,Open Nature,Open Nature,0
+chicken,albertsons,O Organics,O Organics,0
+chicken,target,Good & Gather,Good & Gather,0
+chicken,walmart,Great Value,Great Value,0
+chicken,amick,Amick Farms,Amick Farms,0
+chicken,mountaire,Mountaire,Mountaire,0
+chicken,miller,Miller Poultry,Miller Poultry,0
+chicken,redbird,Red Bird Farms,Red Bird,0
+chicken,redbird,Red Bird Farms,Redbird,0
+chicken,joyce,Joyce Farms,Joyce Farms,0
+chicken,farmerfocus,Farmer Focus,Farmer Focus,0
+chicken,empire,Empire Kosher,Empire Kosher,0
+chicken,draper,Draper Valley,Draper Valley,0
+chicken,claxton,Claxton,Claxton,0
+chicken,case,Case Farms,Case Farms,0
+chicken,butcherbox,ButcherBox,ButcherBox,0
+chicken,georges,George's,George's,0
+chicken,crowdcow,Crowd Cow,Crowd Cow,0

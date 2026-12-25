@@ -1,0 +1,50 @@
+id,kind,sort,name,brand,family,known,liked,regional
+b01,banks,famous,Bank of America,Bank of America,bofa,6.3408,4.5012,0
+b02,banks,famous,Capital One,Capital One,capitalone,6.0269,4.6937,0
+b03,banks,famous,Chase,Chase,jpmorgan,6.0109,4.8032,0
+b04,banks,famous,Citi,Citi,citi,5.6038,4.3753,0
+b05,banks,less,KeyBank,KeyBank,key,2.623,4.2821,1
+b06,banks,less,Huntington Bank,Huntington,huntington,2.3948,4.1407,1
+b07,banks,less,M&T Bank,M&T Bank,mt,2.3602,3.8945,1
+b08,banks,less,Regions Bank,Regions Financial Corporation,regions,2.2083,4.0895,1
+b09,investment firms,famous,Fidelity,Fidelity Investments,fidelity,5.3125,4.625,0
+b10,investment firms,famous,J.P. Morgan,JP Morgan,jpmorgan,5.2317,3.9825,0
+b11,investment firms,less,Charles Schwab,Charles Schwab,schwab,4.3364,4.3292,0
+b12,investment firms,less,Merrill,Merrill Lynch,bofa,3.9782,4.2336,0
+b13,investment firms,less,Ameriprise,Ameriprise Financial,ameriprise,2.4562,3.9856,0
+b14,investment firms,less,Raymond James,Raymond James,raymondjames,2.1792,3.7923,0
+b15,supermarkets,famous,Whole Foods,Whole Foods,wholefoods,6.0498,5.0481,0
+b16,supermarkets,famous,Kroger,Kroger,kroger,5.8083,4.9686,1
+b17,supermarkets,less,Safeway,Safeway,safeway,4.5059,4.4772,1
+b18,supermarkets,less,Food Lion,Food Lion,ahold,3.418,4.271,1
+b19,supermarkets,less,Stop & Shop,Stop & Shop,ahold,2.8302,4.2304,1
+b20,supermarkets,less,Food 4 Less,Food 4 Less,kroger,2.5446,3.8201,1
+b21,hotels,famous,Holiday Inn,Holiday Inn,ihg,5.9678,4.7711,0
+b22,hotels,famous,Hilton,Hilton,hilton,5.8703,4.6214,0
+b23,hotels,famous,Hampton Inn,Hampton Inn,hilton,5.6437,4.7359,0
+b24,hotels,famous,Hyatt,Hyatt,hyatt,5.1096,4.8075,0
+b25,hotels,less,DoubleTree,Double Tree,hilton,4.6519,4.9966,0
+b26,hotels,less,Ramada,Ramada,wyndham,3.9337,4.2473,0
+b27,hotels,less,Wyndham,Wyndham,wyndham,3.6404,4.2326,0
+b28,airlines,famous,Delta Air Lines,Delta,delta,6.0259,4.8444,0
+b29,airlines,famous,American Airlines,American Airlines,american,5.862,4.7114,0
+b30,airlines,famous,Southwest Airlines,Southwest Airlines,southwest,5.5495,4.8463,0
+b31,airlines,famous,United Airlines,United Airlines,united,5.4552,4.3322,0
+b32,airlines,less,JetBlue,Jetblue Airways,jetblue,4.7996,4.2109,0
+b33,airlines,less,Alaska Airlines,Alaska Airlines,alaska,3.411,4.2552,0
+b34,make-up,famous,Maybelline,Maybelline,loreal,5.5637,4.5145,0
+b35,make-up,famous,Estée Lauder,Estée Lauder,estee,5.0152,4.4922,0
+b36,make-up,less,Clinique,CLINIQUE,estee,4.7531,4.4878,0
+b37,make-up,less,MAC Cosmetics,M·A·C,estee,4.5411,4.3834,0
+b38,make-up,less,Benefit Cosmetics,Benefit,lvmh,2.8207,4.1098,0
+b39,coffee chains,famous,Starbucks,Starbucks,starbucks,6.5828,5.1395,0
+b40,coffee chains,famous,Dunkin',Dunkin',dunkin,6.3956,5.468,0
+b41,coffee chains,less,Dutch Bros,Dutch Bros,dutchbros,3.3293,4.5122,1
+b42,burger chains,famous,McDonald's,McDonald's,mcdonalds,6.7714,5.0397,0
+b43,burger chains,famous,Burger King,Burger King,burgerking,6.585,5.0223,0
+b44,burger chains,famous,Wendy's,Wendy's,wendys,6.4602,5.2968,0
+b45,burger chains,less,Jack in the Box,Jack In The Box,jack,4.7625,4.55,1
+b46,bacon,famous,Oscar Mayer,Oscar Mayer,oscarmayer,5.8216,4.6918,0
+b47,bacon,less,Hormel,Hormel,hormel,4.0747,4.5561,0
+b48,chicken,famous,Tyson,Tyson,tyson,5.4989,4.4546,0
+b49,chicken,less,Sanderson Farms,Sanderson Farms,sanderson,2.8298,4.2647,0

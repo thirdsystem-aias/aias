@@ -1,0 +1,119 @@
+{
+ "rows": [
+  {
+   "stage": "1",
+   "model": "claude-fable-5-2",
+   "calls": 49,
+   "input_tokens": 42,
+   "output_tokens": [
+    180,
+    450,
+    900
+   ],
+   "usd": [
+    0.18,
+    0.45,
+    0.89
+   ]
+  },
+  {
+   "stage": "1",
+   "model": "gpt-6-astra",
+   "calls": 49,
+   "input_tokens": 42,
+   "output_tokens": [
+    150,
+    230,
+    450
+   ],
+   "usd": [
+    0.39,
+    0.58,
+    1.12
+   ]
+  },
+  {
+   "stage": "1",
+   "model": "gemini-4-carbon",
+   "calls": 49,
+   "input_tokens": 42,
+   "output_tokens": [
+    650,
+    1000,
+    1950
+   ],
+   "usd": [
+    0.65,
+    0.99,
+    1.92
+   ]
+  },
+  {
+   "stage": "2",
+   "model": "claude-fable-5-2",
+   "calls": 245,
+   "input_tokens": 43,
+   "output_tokens": [
+    180,
+    450,
+    900
+   ],
+   "usd": [
+    0.92,
+    2.25,
+    4.45
+   ]
+  },
+  {
+   "stage": "2",
+   "model": "gpt-6-astra",
+   "calls": 245,
+   "input_tokens": 43,
+   "output_tokens": [
+    150,
+    230,
+    450
+   ],
+   "usd": [
+    1.94,
+    2.92,
+    5.62
+   ]
+  },
+  {
+   "stage": "2",
+   "model": "gemini-4-carbon",
+   "calls": 245,
+   "input_tokens": 43,
+   "output_tokens": [
+    650,
+    1000,
+    1950
+   ],
+   "usd": [
+    3.23,
+    4.94,
+    9.6
+   ]
+  }
+ ],
+ "by_stage_low_expected_high": {
+  "1": [
+   1.22,
+   2.02,
+   3.93
+  ],
+  "2": [
+   6.09,
+   10.11,
+   19.67
+  ]
+ },
+ "total": {
+  "low": 7.31,
+  "expected": 12.13,
+  "high": 23.6
+ },
+ "pause_usd": 30.0,
+ "hard_stop_usd": 36.0
+}
