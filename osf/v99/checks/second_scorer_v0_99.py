@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """second_scorer_v0_99.py -- the labels and main figures once more, from sections 3 and 4 of the registration, with none of the study's scripts and no
-outside library. It was written by the session that wrote the first scorer, so it checks slips and not the reading of the text. A blind one is for the
-separate review. Usage: second_scorer_v0_99.py STUDY_FOLDER [--raw FILE] [--compare]"""
+outside library. It was written by the session that wrote the first scorer, so it checks slips and not the reading of the text. A blind one,
+blind_scorer_v0_99.py, comes from the separate review. Usage: second_scorer_v0_99.py STUDY_FOLDER [--raw FILE] [--compare]"""
 import csv
 import json
 import math
@@ -75,7 +75,10 @@ def name(line, t):
         for n in range(1, len(w) + 1 if len(w) <= 8 else 0):
             if "".join(w[:n]) in t and not STOP.intersection(w[n:]) and n > best[0]:
                 best = n, t["".join(w[:n])]
-    return best[1]
+    if best[0]:
+        return None if best[1] == "-" else best[1]
+    w = toks(x)
+    return "~" + "".join(w) if 0 < len(w) <= 8 and not STOP.intersection(w) else None
 
 
 def named(text, t):
@@ -129,8 +132,11 @@ def score(study, raw):
     P = [json.loads(x) for x in (study / "prereg/probes_v0_99.jsonl").read_text(encoding="utf-8").splitlines()]
     sp = defaultdict(dict)
     j = study / "data/joins_v0_99.csv"
-    for r in table(study / "prereg/spellings_v0_99.csv") + (table(j) if j.exists() else []):
+    for r in table(study / "prereg/spellings_v0_99.csv"):
         sp[r["category"]]["".join(toks(r["spelling"]))] = r["brand"]
+    for r in table(j) if j.exists() else []:
+        t, b = sp[r["category"]], "".join(toks(r["brand"]))
+        t["".join(toks(r["spelling"]))] = t.get(b, "~" + b) if b else "-"
     B = defaultdict(list)
     for r in table(study / "prereg/brands_v0_99.csv"):
         B[r["category"]].append(r["brand"])
@@ -152,6 +158,9 @@ def score(study, raw):
     old = defaultdict(lambda: defaultdict(dict))
     for r in table(study / "prereg/inputs/v80_coded.csv"):
         old[r["category"], r["set"]][r["question"]][r["model"]] = named(r["lines"].replace("|", "\n"), sp[r["category"]])
+    for c in cats:      # the 24 most named for the shoppers' words join v0.80's 24
+        n = Counter(b for q in A[c, "people"].values() for s in q for b in s)
+        B[c] = list(dict.fromkeys(B[c] + sorted(n, key=lambda b: (-n[b], "".join(toks(b)), b))[:24]))
     grid = lambda c, q: [[mean(b in s for s in q[n]) for n in sorted(q)] for b in B[c]]      # noqa: E731
     o, t, k, near, day = [], [], [], defaultdict(list), []
     for c in cats:
@@ -160,7 +169,7 @@ def score(study, raw):
         px, po = [mean(v) for v in grid(c, X)], [mean(v) for v in grid(c, O)]
         o.append(order(px, po))
         t.append(move(px, po))
-        k.append(gap(grid(c, Tw), grid(c, O)) - gap(grid(c, {n: X[n] for n in both}), grid(c, {n: Tw[n] for n in both}), True))
+        k.append(gap(grid(c, {n: Tw[n] for n in both}), grid(c, O)) - gap(grid(c, {n: X[n] for n in both}), grid(c, {n: Tw[n] for n in both}), True))
         full = {s: {q: [a[m] for m in MODELS] for q, a in old[c, s].items() if len(a) == 3} for s in ("grid", "claude", "openai", "google")}
         for s, q in full.items():
             near[s].append(gap(grid(c, X), grid(c, q)))

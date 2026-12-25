@@ -28,12 +28,13 @@ N_PEOPLE, N_TWINS, N_EACH, N_BARE, N_MORE = 48, 24, 8, 4, 52      # a category; 
 OURS = ("grid", "openai", "google")
 OLD_SETS = ("grid", "claude", "openai", "google")      # v0.80's four sets, 12 questions a category
 ASK, ENDING = "Which brands would you suggest?", "I'm in the US. Name five, one per line, names only."
-BLOCKS = [("1", "S0", 1), ("2", "S0", 1), ("3", "S0", 1)]      # the main sets; the bare searches; the extra searches
-EXTRA_BLOCK, EXTRA_ROOM = "3", 8.0      # the extra searches start only with this much left under the hard stop
+FIRST = 6      # the main sets of the first six categories are asked first: if the money ends later, six whole categories are there and the rule can be read
+BLOCKS = [("1", "S0", 1), ("2", "S0", 1), ("3", "S0", 1), ("4", "S0", 1)]      # the main sets of the first six categories; of the other two; the bare searches; the extra searches
+EXTRA_BLOCK, EXTRA_ROOM = "4", 8.0      # the extra searches start only with this much left under the hard stop
 MAX_BATCH = 20
 
 # ---- rules (shares, 0 to 1)
-N_BRANDS = 24
+N_BRANDS = 24      # from v0.80, and as many from the answers to the shoppers' words
 ORDER, ORDER_LOW, MOVE = 0.70, 0.50, 0.15
 FLOOR = 0.10
 SAME_DAY = 0.05      # v0.80's answers are compared only if our questions moved no more than this between the two days

@@ -26,6 +26,8 @@ def text():
     f = lambda x: f"{x:.0f}"      # noqa: E731
     none, bigk, bigw = "answers both kinds and both writers alike", "a gap as in v0.75 (0.15), mostly by kind", "a gap as in v0.75 (0.15), mostly by writer"
     done = K.SIZE.exists()
+    alone, out = {r["made_up_ai"]: r for r in w["rows_with_v0_80_s_24_alone"]}, "shoppers' words bring up three brands that ours don't"
+    six_usd = [x * K.FIRST / len(K.CATEGORIES) for x in c["rows"][0]["usd"]]
     size = json.loads(K.SIZE.read_text(encoding="utf-8")) if done else {}
     ex = [p for p in B.probes() if p["substrate"] == "jackets" and p["probe_id"][-3:] == "007" and p["frame_id"] in ("people", "twins", "ours")]
     v = {
@@ -34,7 +36,7 @@ def text():
         "USABLE_TABLE": "\n".join(["| Category | Searches found | Usable | Asked |", "|---|---|---|---|"] + [f"| {n} | {found[k]} | {use[k]} | {'48' if k not in K.EXTRA else '48 and 52 more'} |" for k, n in K.NAMES.items()]),
         "KINDS": ", ".join(f"{call[k]} {n}" for k, n in kinds.most_common()), "ASK": K.ASK, "ENDING": K.ENDING,
         "EXAMPLES": "\n\n" + "\n".join(f"- {p['frame_id'].capitalize()}: \"{p['prompt']}\"" for p in ex),
-        "BRANDS": "The lists are in `prereg/brands_v0_99.csv`, in the order of the alphabet." if done else "**Open until v0.80 is scored:** `inputs_v0_99.py` then writes the lists by this rule, and the lock can't be made without them.",
+        "BRANDS": "They are in `prereg/brands_v0_99.csv`, in the order of the alphabet, and fixed before our first call." if done else "**Open until v0.80 is scored:** `inputs_v0_99.py` then writes them by this rule, and the lock can't be made without them.",
         "SIZE": "Eight categories if v0.80 paid $0.0145 or less for a call with a short answer (the mean of the three models) and all eight are usable there (90% of each model's answers). Otherwise the first six of the list of usable ones, in this order: skincare, jeans, makeup, outdoor jackets, cookware, luggage, shampoo, mattresses. With fewer than six, the study isn't run. "
                 + (f"v0.80 paid ${size['mean_usd_per_call']:.4f}, so there are {len(size['categories'])}." if done else "**Open until v0.80 is scored.** This text shows eight."),
         "STOPWORDS": ", ".join(sorted(RD.SENTENCE)), "CEILING": f"{row[none]['order']:.2f}", "WORLDS": str(w["worlds"]),
@@ -42,6 +44,7 @@ def text():
         "P_NONE": f(row[none]["yes"]), "P_BIGK": f(row[bigk]["no"]), "P_BIGW": f(row[bigw]["no"]), "P_TENK": f(row["a gap of 0.10, mostly by kind"]["no"]), "P_FIVE": f(max(row["a gap of 0.05, mostly by kind"]["yes"], row["a gap of 0.05, by writer only"]["yes"])),
         "P_FALSE": f(max(max(row[r]["kind"], row[r]["writer"]) for r in (none, "names the same few brands whatever is asked", "names the leader most, the rest by the question"))),
         "NEAR": " ".join(f"{r['sets'][0].upper() + r['sets'][1:]}: " + (f"one of them is named in {f(r['named_right'] + r['named_another'])}%." if i == 0 else f"the right one is named in {f(r['named_right'])}% and a wrong one in {f(r['named_another'])}%.") for i, r in enumerate(w["near"])),
+        "OUT_OLD": f(alone[out]["yes"]), "OUT_NEW": f(row[out]["no"]), "OUT_YES": f(row[out]["yes"]), "CEIL_OLD": f"{alone[none]['order']:.2f}", "SIX_EXPECTED": f"${six_usd[1]:.2f}", "SIX_HIGH": f"${six_usd[2]:.2f}",
         "S_NONE": f(six[none]["yes"]), "S_BIGK": f(six[bigk]["no"]), "S_BIGW": f(six[bigw]["no"]),
         "T_YES": S.TEXT["YES"], "T_NO": S.TEXT["NO"], "T_CANT": S.TEXT["CAN'T TELL"], "T_FAULT": S.TEXT["fault"], **{"W_" + k.upper(): t for k, t in S.WHY.items()}, "K_KIND": S.KIND["KIND"], "K_WRITER": S.KIND["WRITER"], "K_CANT": S.KIND["CAN'T TELL"],
         "N_CLAIM": S.NEAR["claim"].replace("{w}", "[the writer]"), "N_NONE": S.NEAR["none"], "N_MOVED": S.NEAR["moved"], "WRITERS": ", ".join(S.WRITERS.values()), "LIMIT": S.LIMIT,

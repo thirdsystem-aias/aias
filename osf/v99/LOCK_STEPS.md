@@ -1,6 +1,6 @@
 # LOCK_STEPS: v0.99, from the lock to the score
 
-**Not to be run yet.** Open: the separate review (`DEVIATIONS.md`, Entry 1), v0.80's score on origin, and the author's yes to the lock. The paid study itself was approved on December 25, 2026, with $40 as the limit. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`) and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths (`WT` the worktree, `S` its `osf/v99/scripts`, `PY`, `OSFD` the deposit script, `LOGS`), which isn't deposited:
+**Not to be run yet.** Open: v0.80's score on origin, and the author's yes to the lock. The separate review is in `DEVIATIONS.md`, Entry 1. The paid study itself was approved on December 25, 2026, with $40 as the limit. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`) and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths (`WT` the worktree, `S` its `osf/v99/scripts`, `PY`, `OSFD` the deposit script, `LOGS`), which isn't deposited:
 
 ```bash
 export LOCK_ENV=/full/path/to/lock_env_99.sh
@@ -40,7 +40,7 @@ git diff --stat
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
-test "$(git branch --show-current)" = w536-v0-99
+test "$(git branch --show-current)" = w549-v0-99
 test -f osf/v99/prereg/size_v0_99.json || { echo "STOP: block 0 first"; exit 1; }
 grep -q 'Not done yet' osf/v99/DEVIATIONS.md && { echo "STOP: no separate review on file"; exit 1; }
 grep -q 'Open until v0.80' osf/v99/prereg/PRE_REGISTRATION_v0_99.md && { echo "STOP: the registration isn't filled in"; exit 1; }
@@ -81,7 +81,7 @@ git log --oneline origin/v0.85..v0.99-prereg-r1
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
-git push origin refs/heads/w536-v0-99:refs/heads/v0.99 refs/tags/v0.99-prereg-r1
+git push origin refs/heads/w549-v0-99:refs/heads/v0.99 refs/tags/v0.99-prereg-r1
 git ls-remote origin refs/heads/v0.99 refs/tags/v0.99-prereg-r1
 )
 ```
@@ -126,7 +126,7 @@ $PY -B $S/lock_v0_99.py --verify-anchor
 $PY $OSFD $WT/osf/v99/anchor v99/anchor --sums $LOGS/v99a.SHA256SUMS --receipt $LOGS/v99a.osf_receipt.json
 git add osf/v99/anchor
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v0.99: anchor"
-git push origin refs/heads/w536-v0-99:refs/heads/v0.99
+git push origin refs/heads/w549-v0-99:refs/heads/v0.99
 echo "exit 0"
 )
 ```
@@ -159,7 +159,7 @@ nohup caffeinate -i $PY -B $S/acquire_v0_99.py --collect >> $LOGS/collect99.log 
 )
 ```
 
-**Expect** at the end of the log: `result: done`. If the log says that the further searches aren't asked, that is the rule on money (registration, §2.5). Then run the same block once more: it sends only what failed. Don't read answers. `result: pause` means $34 was reached; go on only with the author's word, adding `--approve-past-pause "WHO, WHEN"` after `--collect`. `result: stop` means the $40, the time limit or five wrong models in a row. **Nothing may raise the $40.**
+**Expect** at the end of the log: `result: done`. If the log says that the further searches aren't asked, that is the rule on money (registration, §2.5). Then run the same block once more: it sends only what failed. Don't read answers. `result: pause` means $34 was reached. The main sets of the first six categories come first, so by then the main test can normally be scored. Go on only with the author's word, adding `--approve-past-pause "WHO, WHEN"` after `--collect`. `result: stop` means the $40, the time limit or five wrong models in a row. **Nothing may raise the $40.**
 
 ## 8. Commit the answers
 
@@ -174,7 +174,7 @@ cp osf/v99/data/v99_raw.jsonl $LOGS/v99_raw_backup.jsonl
 git add osf/v99/data
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v0.99: answers"
 git -c user.name=Claude -c user.email=noreply@anthropic.com tag -a v0.99-acquisition-locked -m "v0.99 answers"
-git push origin refs/heads/w536-v0-99:refs/heads/v0.99 refs/tags/v0.99-acquisition-locked
+git push origin refs/heads/w549-v0-99:refs/heads/v0.99 refs/tags/v0.99-acquisition-locked
 )
 ```
 
@@ -191,7 +191,13 @@ $PY -B $S/score_v0_99.py --others
 )
 ```
 
-**Expect** a list of lines by category, in the order of the alphabet, without counts. If one is another spelling of a brand in `prereg/brands_v0_99.csv`, write it in `osf/v99/data/joins_v0_99.csv` (columns `category,spelling,brand`, the brand exactly as listed), say so in `DEVIATIONS.md`, and commit both. Another brand stays another brand. If nothing needs joining, write no file.
+**Expect** a list of names by category, in the order of the alphabet, without counts. Give this list and `prereg/spellings_v0_99.csv` to a NEW session of an AI that has written no part of this study and sees no answers. It writes `osf/v99/data/joins_v0_99.csv` (columns `category,spelling,brand`):
+
+- another spelling of a known brand: the brand exactly as in `spellings_v0_99.csv`;
+- two or more spellings or product lines of one new brand: one row each, all with the same short name in `brand`, and one row for the short name itself;
+- a line that is no brand at all: `brand` empty.
+
+Another brand stays another brand, and names that stand alone need no row. Say in `DEVIATIONS.md` how many rows there are, and commit both files before block 10. Run `--others` again: the joined names are gone from the list.
 
 ## 10. Score (once), commit, deposit
 
@@ -205,13 +211,13 @@ $PY -B osf/v99/checks/second_scorer_v0_99.py osf/v99 --compare | tee $LOGS/secon
 $PY -B osf/v99/checks/blind_scorer_v0_99.py osf/v99 | tee $LOGS/blind99.log
 git add osf/v99/data
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v0.99: result"
-git push origin refs/heads/w536-v0-99:refs/heads/v0.99
+git push origin refs/heads/w549-v0-99:refs/heads/v0.99
 $PY $OSFD $WT/osf/v99/data v99/data --dry-run
 $PY $OSFD $WT/osf/v99/data v99/data --sums $LOGS/v99d.SHA256SUMS --receipt $LOGS/v99d.osf_receipt.json
 echo "exit 0"
 )
 ```
 
-**Expect** `LABELS AND FIGURES: THE SAME`, `BLIND SCORER: ... THE SAME` and `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. **No early use:** no figure of this study is shown to a client or quoted in a sales text before the paper and the full table are public.
+**Expect** `LABELS AND FIGURES: THE SAME` twice, the second time after `BLIND SCORER:`, and `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. **No early use:** no figure of this study is shown to a client or quoted in a sales text before the paper and the full table are public.
 
 **The texts** for each ending can be written after the lock. The sentences of the registration's §6 don't change.

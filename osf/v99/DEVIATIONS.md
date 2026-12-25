@@ -8,9 +8,22 @@ The statement of the registration's §8 is the whole of it. No search for agency
 
 ## Entry 1: separate review (before the lock)
 
-**Not done yet.** The kit was built and read a second time by one session of the AI model that wrote it. A separate session has to do what the reviews of v0.85 to v0.90 did: write a scoring program blind from §3 and §4 before opening any script, read the 540 searches and the 192 twins against their rules, and attack the design.
+Done on December 25, 2026, by a session of the same AI model that had written no part of the kit. No answer of any study entered it.
 
-What the building session found in its own work and changed, before any answer of any study entered it:
+**A blind scorer.** `checks/blind_scorer_v0_99.py` was written from the registration alone and committed (57da2bfd, SHA-256 28908557...) before any script was opened. On 40 sets of made-up answers with holes, ties and untidy lines, every label was the same. Twenty sets differed in a figure. The reasons: the text didn't say how "ø" is read, what happens to a pair of questions with a missing half, nor which questions count when two days are compared; and the blind program misread one possessive. The text now says all of it. A third difference was in the kit: its own second scorer read a missing half in another way than the first, so a single missing answer would have stopped the last step. Fixed. Now three programs agree on 54 of 54 sets.
+
+**The searches.** All 540 and the 192 twins were read cold. No personal data, no store, no person. Eleven searches (2%) didn't fit the rule as first worded, and the wording was widened (registration, §2.1). Two more can't be decided ("bell bottom jeans baby valentine", "top seller pivot suitcase"). No twin adds or drops a condition; one fills in a unit ("1.5" became "1.5 quart"). The twins keep most of the search's words, and the registration now says what follows from that. **Not done:** a sample of the 313 skincare searches that the program dropped couldn't be read, because the file wasn't at hand. Its list of words shows that all face masks were dropped.
+
+| # | What was found | What was done |
+|---|---|---|
+| 1 | The brands came from v0.80's questions alone. If shoppers' words bring up three other brands a category, that list says yes in nearly every made-up study | The 24 brands most named for the shoppers' words join the 24 of v0.80. It costs no call |
+| 2 | The three models work side by side through eight mixed categories. If the money ended early, every category would miss answers of the slowest model and none could be used | The main sets of six categories come first, then the other two |
+| 3 | The score could be run without the lock's anchor | It is refused |
+| 4 | A figure without any brand to count was printed as "nan" | It has a value |
+| 5 | The order of the rows in the files could change the last digits of a figure | Rows are sorted before anything is added up |
+| 6 | The sentences for the endings said "typed" and not where | They name Amazon's search box |
+
+**What the building session had found in its own work before that:**
 
 | # | What was found | What was done |
 |---|---|---|

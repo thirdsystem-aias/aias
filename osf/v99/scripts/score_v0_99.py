@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""score_v0_99.py -- reads which listed brands an answer names (read_v0_99.py), then applies rules_v0_99.py. No model and no person codes an answer.
+"""score_v0_99.py -- reads which brands an answer names (read_v0_99.py), then applies rules_v0_99.py. No model and no person codes an answer.
 --served   which model answered, by model
 --others   the lines that no accepted spelling opens, in the order of the alphabet and without counts, to look for a missed spelling
---run      data/v99_verdicts.json, data/v99_coded.csv, data/brands_result_v0_99.csv and data/outcome_v0_99.md, once"""
+--run      (only with the anchor of the lock) data/v99_verdicts.json, data/v99_coded.csv, data/brands_result_v0_99.csv and data/outcome_v0_99.md, once"""
 import csv
 import json
 import sys
@@ -13,6 +13,7 @@ import numpy as np
 import acquire_v0_99 as AQ
 import build_v0_99 as B
 import config_v0_99 as K
+import lock_v0_99 as LK
 import read_v0_99 as RD
 import rules_v0_99 as R
 
@@ -34,7 +35,7 @@ def questions():
 
 def coded(raw=None):
     raw, rows = answers() if raw is None else raw, []
-    for p in questions():
+    for p in sorted(questions(), key=lambda p: p["probe_id"]):
         for m in K.MODELS:
             r = raw.get(AQ.call_id(p["substrate"], p["phase"], p["probe_id"], m, "S0", 1))
             rows.append({"category": p["substrate"], "set": p["frame_id"], "number": int(p["probe_id"].rsplit("-", 1)[1]), "ref": p["ref"], "model": m, "answered": int(r is not None), "names": "; ".join(RD.names(r["text"], p["substrate"])) if r else ""})
@@ -50,10 +51,23 @@ def old():
 
 
 def brands():
+    """v0.80's 24 brands a category -> {category: {brand: one of its three most named?}}"""
     out = {}
-    for r in B.rows("brands_v0_99.csv"):
-        out.setdefault(r["category"], []).append((r["brand"], r["top_three"] == "1"))
+    for r in sorted(B.rows("brands_v0_99.csv"), key=lambda r: (r["category"], RD.key(r["brand"]), r["brand"])):
+        out.setdefault(r["category"], {})[r["brand"]] = r["top_three"] == "1"
     return out
+
+
+def shoppers(rows, category):
+    """The 24 brands named most in the answers to the 48 searches; of equals, the first in the alphabet."""
+    ok = Counter(r["number"] for r in rows if r["category"] == category and r["set"] == "people" and r["answered"])
+    n = Counter(b for r in rows if r["category"] == category and r["set"] == "people" and ok[r["number"]] == len(K.MODELS) for b in r["names"].split("; ") if b)
+    return sorted(n, key=lambda b: (-n[b], RD.key(b), b))[:K.N_BRANDS]
+
+
+def both_lists(rows, first, cats):
+    """Section 2.3: v0.80's 24 and the shoppers' 24, each brand once, in the order of the alphabet."""
+    return {c: sorted({*first[c], *shoppers(rows, c)}, key=lambda b: (RD.key(b), b)) for c in cats}
 
 
 def cube(rows, category, kind, listed, models=None):
@@ -115,7 +129,8 @@ def margin(S, cats, rng, times=200):
         i = (p > 1e-9) & (p < 1 - 1e-9)
         return (np.abs(x - y) <= 1.959964 * np.sqrt(p * (1 - p) * (K.KAPPA * (1 / a + 1 / b) + 2 * K.STYLE)) + 1e-9)[i]
     L = [(S[c]["people"].mean(1), S[c]["ours"].mean(1), S[c]["people"].shape[1], S[c]["ours"].shape[1]) for c in cats]
-    return {"held": float(np.concatenate([held(*q) for q in L]).mean()), "held_when_shuffled": float(np.mean([np.concatenate([held(x, rng.permutation(y), a, b) for x, y, a, b in L]).mean() for _ in range(times)]))}
+    share = lambda v: float(v.mean()) if len(v) else 1.0      # noqa: E731
+    return {"held": share(np.concatenate([held(*q) for q in L])), "held_when_shuffled": float(np.mean([share(np.concatenate([held(x, rng.permutation(y), a, b) for x, y, a, b in L])) for _ in range(times)]))}
 
 
 def halves(rows, listed, cats):
@@ -135,10 +150,11 @@ def halves(rows, listed, cats):
     return out
 
 
-def alike(rows, a, b):
+def alike(rows, a, b, listed):
     """Of all listed brands that either of two answers names, the share that both name; same model, same need."""
-    A = {(r["category"], r["number"], r["model"]): set(filter(None, r["names"].split("; "))) for r in rows if r["set"] == a and r["answered"]}
-    v = [len(A[k] & q) / len(A[k] | q) for r in rows if r["set"] == b and r["answered"] for k in [(r["category"], r["number"], r["model"])] for q in [set(filter(None, r["names"].split("; ")))] if k in A and A[k] | q]
+    names = lambda r: {x for x in r["names"].split("; ") if x in listed.get(r["category"], ())}      # noqa: E731
+    A = {(r["category"], r["number"], r["model"]): names(r) for r in rows if r["set"] == a and r["answered"]}
+    v = [len(A[k] & q) / len(A[k] | q) for r in rows if r["set"] == b and r["answered"] for k in [(r["category"], r["number"], r["model"])] for q in [names(r)] if k in A and A[k] | q]
     return float(np.mean(v)) if v else None
 
 
@@ -158,9 +174,9 @@ def same_day(rows, before, listed, cats):
 
 
 TEXT = {
- "YES": "In these categories, the brands that three AI models name for our 24 questions come in roughly the same order as for the words that shoppers typed, and the typical brand's share moves by 15 points or less.",
- "NO": "In these categories, our 24 questions don't stand in for the words that shoppers typed:",
- "CAN'T TELL": "The study can't say whether our 24 questions stand in for the words that shoppers typed.",
+ "YES": "In these categories, the brands that three AI models name for our 24 questions come in roughly the same order as for the words that shoppers typed into Amazon's search box, and the typical brand's share moves by 15 points or less.",
+ "NO": "In these categories, our 24 questions don't stand in for the words that shoppers typed into Amazon's search box:",
+ "CAN'T TELL": "The study can't say whether our 24 questions stand in for the words that shoppers typed into Amazon's search box.",
  "fault": "The study can't answer the question: too few categories have enough answers from all three models."}
 WHY = {"order": "the order of the brands isn't close enough.", "move": "the shares of the brands are too far apart.", "both": "the order of the brands isn't close enough, and their shares are too far apart."}
 KIND = {
@@ -168,16 +184,16 @@ KIND = {
  "WRITER": "Here, whether a shopper or an AI words the need moves the brands more than what is asked for.",
  "CAN'T TELL": "Whether what is asked for, or who words it, moves the brands more can't be told."}
 WRITERS = {"grid": "the grid of needs, budgets and buyers", "claude": "Claude", "openai": "an OpenAI model", "google": "a Google model"}
-NEAR = {"claim": "Of v0.80's four question sets, the one by {w} comes closest to the shoppers' words.", "none": "Which of v0.80's four question sets comes closest to the shoppers' words can't be told.",
+NEAR = {"claim": "Of v0.80's four question sets, the one by {w} comes closest to the words of Amazon's shoppers.", "none": "Which of v0.80's four question sets comes closest to the words of Amazon's shoppers can't be told.",
         "moved": "v0.80's four question sets aren't compared, because the answers to our own questions moved too much between the two days."}
 LIMIT = "The words are searches on Amazon by US shoppers, from a public file that Amazon put together, and nobody in it asked an AI. The study doesn't show what people type into an AI, that any set of questions is the true one, or that being named sells anything."
 
 
 def verdicts(rows, before):
-    listed, first = {c: [b for b, _ in v] for c, v in brands().items()}, {c: [t for _, t in v] for c, v in brands().items()}
-    cats = usable(rows)
+    first, cats = brands(), usable(rows)
     if len(cats) < len(K.CATEGORIES) - K.MISSING_CATEGORIES[len(K.CATEGORIES)]:
         return {"label": "CAN'T TELL", "fault": True, "categories": cats}
+    listed = both_lists(rows, first, cats)
     S = sets(rows, listed, cats)
     v = {"fault": False, "categories": cats, **R.study(S)}
     P = {c: S[c]["people"] for c in cats}
@@ -185,14 +201,16 @@ def verdicts(rows, before):
     moved = same_day(rows, before, listed, cats)
     v["closest"] = {**R.closest(near), "gaps": {s: float(np.mean(x)) for s, x in near.items()}, "move_between_the_days": moved, "compared": moved <= K.SAME_DAY + 1e-9}
     rng = np.random.default_rng(K.SEED_SHOW)
-    less = {c: {k: x[[i for i, t in enumerate(first[c]) if not t]] for k, x in S[c].items()} for c in cats}
+    less = {c: {k: x[[i for i, b in enumerate(listed[c]) if not first[c].get(b)]] for k, x in S[c].items()} for c in cats}
     keep = lambda r: {k: r[k] for k in ("label", "order", "move")}      # noqa: E731
-    v["beside"] = {"chance_alone": deal(S, cats, rng), "margin_of_v0_75": margin(S, cats, rng), "without_the_three_most_named": keep(R.study(less)),
+    out = lambda kind: float(np.mean([b not in first[r["category"]] for r in rows if r["set"] == kind and r["answered"] and r["category"] in cats for b in r["names"].split("; ") if b] or [0]))      # noqa: E731
+    v["beside"] = {"with_v0_80_s_24_alone": keep(R.study(sets(rows, {c: list(first[c]) for c in cats}, cats))), "brands_added": {c: len(listed[c]) - len(first[c]) for c in cats}, "names_outside_v0_80_s_24": {k: out(k) for k in ("people", "ours")},
+                   "chance_alone": deal(S, cats, rng), "margin_of_v0_75": margin(S, cats, rng), "without_the_three_most_named": keep(R.study(less)),
                    "without_a_model": {m: keep(R.study(sets(rows, listed, cats, [x for x in K.MODELS if x != m]))) for m in K.MODELS},
                    "one_category": {c: {"order": R.order(S[c]["people"].mean(1), S[c]["ours"].mean(1)), "move": R.move(S[c]["people"].mean(1), S[c]["ours"].mean(1)), "gap_by_kind": R.gap(S[c]["twins"], S[c]["ours"]), "gap_by_writer": R.gap(S[c]["matched"], S[c]["twins"], True)} for c in cats},
-                   "same_names_search_and_sentence": alike(rows, "people", "twins"), "same_names_with_and_without_our_question": alike(rows, "people", "bare"), "halves_of_100": halves(rows, listed, cats),
-                   "answers_without_a_listed_brand": {s: float(np.mean([not r["names"] for r in rows if r["set"] == s and r["answered"]])) for s in ("people", "twins", "ours")}}
-    v["brands"] = [{"category": c, "brand": b, "top_three_in_v0_80": int(first[c][i]), **{k: round(100 * float(S[c][k].mean(1)[i]), 1) for k in ("people", "twins", "ours")}} for c in cats for i, b in enumerate(listed[c])]
+                   "same_names_search_and_sentence": alike(rows, "people", "twins", listed), "same_names_with_and_without_our_question": alike(rows, "people", "bare", listed), "halves_of_100": halves(rows, listed, cats),
+                   "answers_without_a_listed_brand": {s: float(np.mean([not set(r["names"].split("; ")) & set(listed.get(r["category"], ())) for r in rows if r["set"] == s and r["answered"] and r["category"] in cats])) for s in ("people", "twins", "ours")}}
+    v["brands"] = [{"category": c, "brand": b, "from_v0_80": int(b in first[c]), "top_three_in_v0_80": int(first[c].get(b, False)), **{k: round(100 * float(S[c][k].mean(1)[i]), 1) for k in ("people", "twins", "ours")}} for c in cats for i, b in enumerate(listed[c])]
     return v
 
 
@@ -211,11 +229,13 @@ def outcome(v):
     two, pts = lambda x: f"{x[0]:.2f} ({x[1]:.2f} to {x[2]:.2f})", lambda x: f"{100 * x[0]:.0f} points ({100 * x[1]:.0f} to {100 * x[2]:.0f})"
     b = v["beside"]
     L += [KIND[v["kind_or_writer"]] + " " + near_text(v["closest"]), ""]
-    odd = [m for m, x in b["without_a_model"].items() if x["label"] != v["label"]] + (["the three most named brands"] if b["without_the_three_most_named"]["label"] != v["label"] else [])
+    odd = [m for m, x in b["without_a_model"].items() if x["label"] != v["label"]] + (["the three most named brands"] if b["without_the_three_most_named"]["label"] != v["label"] else []) + (["the brands that the shoppers' words added"] if b["with_v0_80_s_24_alone"]["label"] != v["label"] else [])
     L += [f"The answer changes without: {', '.join(odd)}.", ""] if odd else []
     L += ["| What | Figure |", "|---|---|", f"| Order, shoppers' words against our questions (95% interval) | {two(v['order'])} |", f"| Typical move | {pts(v['move'])} |",
           f"| The same two with chance alone | {b['chance_alone']['order']:.2f}, {100 * b['chance_alone']['move']:.0f} points |", f"| Gap by kind of question | {two(v['gap_by_kind'])} |", f"| Gap by writer | {two(v['gap_by_writer'])} |", f"| Kind less writer | {two(v['kind_less_writer'])} |",
           f"| Without the three most named brands | {two(b['without_the_three_most_named']['order'])}, {pts(b['without_the_three_most_named']['move'])} |",
+          f"| With v0.80's 24 brands alone | {two(b['with_v0_80_s_24_alone']['order'])}, {pts(b['with_v0_80_s_24_alone']['move'])} |",
+          f"| Names outside v0.80's 24 brands, for shoppers' words and for our questions | {100 * b['names_outside_v0_80_s_24']['people']:.0f}%, {100 * b['names_outside_v0_80_s_24']['ours']:.0f}% |",
           f"| Inside v0.75's widened margin, and with our brands shuffled | {100 * b['margin_of_v0_75']['held']:.0f}%, {100 * b['margin_of_v0_75']['held_when_shuffled']:.0f}% |", f"| Our questions, v0.80's day against this one | {100 * v['closest']['move_between_the_days']:.0f} points |", ""]
     return "\n".join(L + [LIMIT]) + "\n"
 
@@ -245,6 +265,9 @@ def main(a):
         p = K.DATA / "v99_verdicts.json"
         if p.exists():
             sys.exit(f"REFUSED: {p.name} exists; it is read once")
+        bad = LK.anchor_fault(LK.lock_commit())
+        if bad:
+            sys.exit("REFUSED: " + bad)
         p.parent.mkdir(exist_ok=True)
         rows = coded()
         v = verdicts(rows, old())

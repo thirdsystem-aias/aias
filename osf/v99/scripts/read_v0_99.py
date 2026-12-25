@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""read_v0_99.py -- which of a category's listed brands an answer names. Rules only: section 3 of the registration, step by step.
+"""read_v0_99.py -- which brands an answer names. Rules only: section 3 of the registration, step by step.
 The accepted spellings are prereg/spellings_v0_99.csv, plus data/joins_v0_99.csv if one was written before the score."""
 import csv
 import re
@@ -18,6 +18,7 @@ NUMBERED = re.compile(r"(?:^|(?<=[\s,;]))\d{1,2}[.)]\s+")
 COMMA = re.compile(r",(?!\d{3})")                                  # the comma of "33,000ft" doesn't part two names
 SENTENCE = set("is are was were has have they there here if you will would should because which depends sorry".split())
 LONG = 8
+NOBODY = "-"      # a line that data/joins_v0_99.csv says is no brand
 
 
 def plain(s):
@@ -46,7 +47,8 @@ def table():
         for f in (K.PREREG / "spellings_v0_99.csv", K.DATA / "joins_v0_99.csv"):
             if f.exists():
                 for r in csv.DictReader(f.open(encoding="utf-8")):
-                    t[r["category"]][key(r["spelling"])] = r["brand"]
+                    here, b = t[r["category"]], r["brand"].strip()
+                    here[key(r["spelling"])] = b if f.parent == K.PREREG else NOBODY if not b else here.get(key(b), "~" + key(b))
         _CACHE.update(t)
     return _CACHE
 
@@ -68,7 +70,7 @@ def lines(text):
 
 
 def brand(line, t):
-    """The listed brand that opens the line, or "" (another name), or None (no name at all)."""
+    """The brand that opens the line, "~" and the plain form of a name without a known spelling, or None (no name)."""
     x = MARK.sub("", line, count=1).strip()
     if x.endswith(":"):
         return None
@@ -78,13 +80,13 @@ def brand(line, t):
         for w in (a, b):
             hit = t.get("".join(w[:n])) if len(w) >= n else None
             if hit is not None and len(w) <= LONG and not SENTENCE & set(w[n:]):
-                return hit
+                return None if hit == NOBODY else hit
     w = words(x)
-    return None if not w or len(w) > LONG or SENTENCE & set(w) else ""
+    return None if not w or len(w) > LONG or SENTENCE & set(w) else "~" + key(x)
 
 
 def names(text, category):
-    """The listed brands of an answer, each once, in order."""
+    """The brands of an answer, each once, in order."""
     out = []
     for x in lines(text):
         b = brand(x, table().get(category, {}))
@@ -95,4 +97,4 @@ def names(text, category):
 
 def others(text, category):
     """Lines with a name that no spelling opens, for the check before the score."""
-    return [MARK.sub("", x, count=1).strip() for x in lines(text) if brand(x, table().get(category, {})) == ""]
+    return [MARK.sub("", x, count=1).strip() for x in lines(text) if (brand(x, table().get(category, {})) or "")[:1] == "~"]

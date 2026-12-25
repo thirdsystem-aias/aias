@@ -44,6 +44,8 @@ import read_v0_99 as RD               # noqa: E402
 import rules_v0_99 as R               # noqa: E402
 import score_v0_99 as S               # noqa: E402
 import second_scorer_v0_99 as S2      # noqa: E402
+import blind_scorer_v0_99 as S3       # noqa: E402
+import lock_v0_99 as LK               # noqa: E402
 
 REAL = K.PREREG
 Q = B.probes()
@@ -216,7 +218,7 @@ class Reader(unittest.TestCase):
             t = RD.table()["jeans"]
             self.assertEqual(RD.brand("3. Levi's 501 Original Fit", t), "Levi's")
             self.assertEqual(RD.brand("J. Crew", t), RD.brand("J.Crew", t))
-            self.assertEqual(RD.brand("Seven Zzyzx", t), "")
+            self.assertEqual(RD.brand("Seven Zzyzx", t), "~sevenzzyzx")
             for x in ("Here are five brands:", "I'm sorry, it depends on what you like", "Lee is a good one if you want something cheap", ""):
                 self.assertIsNone(RD.brand(x, t), x)
             for f in ("1. {} 2. {} 3. {}", "{}, {}, {}", "{}, {}, and {}", "{}\n{}\n{}", "Sure: {}, {}, {}"):
@@ -236,6 +238,7 @@ class Rule(unittest.TestCase):
             recs = records(rule, bad)
             v = S.verdicts(rows(recs), S.old())
             self.assertEqual(S2.differences(S2.score(d, recs), v), [])
+            self.assertEqual(S3.differences(S3.study(d, recs), v), [])
             return v
 
     def test_made_up_ais(self):
@@ -248,6 +251,50 @@ class Rule(unittest.TestCase):
         self.assertFalse(v["closest"]["compared"])
         v = self.both(writer)
         self.assertEqual((v["label"], v["kind_or_writer"], v["closest"]["compared"]), ("NO", "WRITER", True))
+
+    def test_brands_that_only_shoppers_bring_up(self):
+        """Fifteen new names share a third of the answers to shoppers' words. v0.80's 24 alone can't see them; the two lists together can."""
+        new = [f"Zzyzx{x}" for x in "abcdefghijklmno"]
+        some = lambda p, g: number(g.sample(new, 5) if p["frame_id"] in ("people", "bare", "more") and g.random() < .35 else five(p["substrate"], g))      # noqa: E731
+        v = self.both(some)
+        self.assertEqual((v["label"], v["beside"]["with_v0_80_s_24_alone"]["label"]), ("NO", "YES"))
+        self.assertGreaterEqual(min(v["beside"]["brands_added"].values()), 5)
+        self.assertGreater(v["beside"]["names_outside_v0_80_s_24"]["people"], v["beside"]["names_outside_v0_80_s_24"]["ours"])
+
+    def test_joins(self):
+        with study() as d:
+            (K.DATA / "joins_v0_99.csv").write_text("category,spelling,brand\njeans,Zzyzx Denim Co,Zzyzx\njeans,Zzyzx,Zzyzx\njeans,Levys,Levi's\njeans,Look at the seams,\n", encoding="utf-8")
+            RD._CACHE.clear()
+            self.assertEqual(RD.names("Zzyzx Denim Co\nZzyzx Slim\nLevys\nLook at the seams\nLee", "jeans"), ["~zzyzx", "Levi's", "Lee"])
+            recs = [{**r, "text": r["text"] + "\nZzyzx Denim Co\nLevys"} for r in records(alike)]
+            v = S.verdicts(rows(recs), S.old())
+            self.assertEqual((S2.differences(S2.score(d, recs), v), S3.differences(S3.study(d, recs), v)), ([], []))
+
+    def test_the_order_of_the_rows_changes_nothing(self):
+        def run(mix):
+            with study():
+                if mix:
+                    for f in ("brands_v0_99.csv", "spellings_v0_99.csv", "probes_v0_99.jsonl", "inputs/v80_coded.csv"):
+                        p = K.PREREG / f
+                        x = p.read_text(encoding="utf-8").splitlines()
+                        k = 0 if f.endswith("jsonl") else 1
+                        y = x[k:]
+                        random.Random(8).shuffle(y)
+                        p.write_text("\n".join(x[:k] + y) + "\n", encoding="utf-8")
+                    RD._CACHE.clear()
+                recs = records(alike)
+                random.Random(mix).shuffle(recs)
+                v = S.verdicts(rows(recs), S.old())
+                return json.dumps(v, sort_keys=True), S.outcome(v)
+        self.assertEqual(run(0), run(3))
+
+    def test_nothing_missing_breaks_it(self):
+        with study() as d:
+            for recs in ([], [r for r in records(alike) if r["model_requested"] != K.MODELS[2]]):
+                v = S.verdicts(rows(recs), S.old())
+                self.assertEqual((v["label"], v["fault"]), ("CAN'T TELL", True))
+                self.assertIn(S.TEXT["fault"], S.outcome(v))
+                self.assertEqual(S3.study(d, recs)["main"], "CAN'T TELL")
 
     def test_missing_answers(self):
         m = K.MODELS[0]
@@ -275,7 +322,7 @@ class Rule(unittest.TestCase):
     def test_a_question_counts_only_with_all_three(self):
         with study():
             recs = [r for r in records(alike) if not (r["probe_id"] == "jeans-people-001" and r["model_requested"] == K.MODELS[1])]
-            listed = [b for b, _ in S.brands()["jeans"]]
+            listed = list(S.brands()["jeans"])
             self.assertEqual(S.cube(rows(recs), "jeans", "people", listed)[1], list(range(2, 49)))
             self.assertEqual(S.sets(rows(recs), {"jeans": listed}, ["jeans"])["jeans"]["matched"].shape[1], 23)
 
@@ -310,12 +357,18 @@ class Collector(unittest.TestCase):
     def test_end_to_end_and_resume(self):
         with study() as d:
             st, led, path, n = self.rehearse(200, K.DATA)
-            self.assertEqual((st, sum(n.values()), set(n)), ("done", K.N_CALLS, {"1", "2", "3"}))
+            self.assertEqual((st, sum(n.values()), set(n)), ("done", K.N_CALLS, {"1", "2", "3", "4"}))
             self.assertEqual(sum(self.rehearse(200, K.DATA)[3].values()), 0)      # nothing is sent twice
             with contextlib.redirect_stdout(io.StringIO()):
-                S.main(["--served"]), S.main(["--others"]), S.main(["--run"])
-                with self.assertRaises(SystemExit):
-                    S.main(["--run"])      # once
+                S.main(["--served"]), S.main(["--others"])
+                for lock, fault in ((SystemExit("no tag"), ""), (None, "there is no anchor file")):      # no score without the lock and its anchor
+                    with unittest.mock.patch.object(LK, "lock_commit", side_effect=lock, return_value="x"), unittest.mock.patch.object(LK, "anchor_fault", return_value=fault), self.assertRaises(SystemExit):
+                        S.main(["--run"])
+                self.assertFalse((K.DATA / "v99_verdicts.json").exists())
+                with unittest.mock.patch.object(LK, "lock_commit", return_value="x"), unittest.mock.patch.object(LK, "anchor_fault", return_value=""):
+                    S.main(["--run"])
+                    with self.assertRaises(SystemExit):
+                        S.main(["--run"])      # once
             v = json.loads((K.DATA / "v99_verdicts.json").read_text())
             self.assertEqual(v["label"], "YES")
             self.assertEqual(set(v["beside"]["halves_of_100"]), set(K.EXTRA))
@@ -332,14 +385,25 @@ class Collector(unittest.TestCase):
             self.assertLessEqual(led.spent(), K.STOP_USD)
             self.assertEqual((K.PAUSE_USD, K.STOP_USD, BG.BUDGET_CAP_USD), (34.0, 40.0, 40.0))
 
+    def test_long_answers_leave_six_whole_categories(self):
+        """Money that ends after the first six categories still gives a result; spread over all eight it would give none."""
+        if len(K.CATEGORIES) < 8:
+            self.skipTest("only with eight categories")
+        with study():
+            st, led, path, n = self.rehearse(620, K.DATA)      # a little over the high case
+            self.assertEqual((st, n["1"], n["4"]), ("pause", 3 * 96 * 6, 0))
+            v = S.verdicts(S.coded(), S.old())
+            self.assertFalse(v["fault"])
+            self.assertEqual(v["categories"], K.CATEGORIES[:6])
+
     def test_the_extra_searches_need_eight_dollars(self):
         with study():
             st, led, _, n = self.rehearse(500, K.DATA)
             spent = led.spent()
         with study(), unittest.mock.patch.object(K, "EXTRA_ROOM", K.STOP_USD):
             st, led, _, n = self.rehearse(200, K.DATA)
-            self.assertEqual((st, n["3"]), ("done", 0))
-            self.assertEqual(n["1"], 3 * 96 * len(K.CATEGORIES))
+            self.assertEqual((st, n["4"]), ("done", 0))
+            self.assertEqual(n["1"] + n["2"], 3 * 96 * len(K.CATEGORIES))
         self.assertGreater(spent, 0)
 
     def test_refusals(self):

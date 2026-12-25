@@ -53,23 +53,24 @@ def probes():
 
     def add(phase, frame, c, n, prompt, ref):
         out.append({"substrate": c, "phase": phase, "probe_id": f"{c}-{frame}-{n:03d}", "brand_id": None, "frame_id": frame, "runs": [1], "system": None, "ref": ref, "prompt": prompt})
-    for c in K.CATEGORIES:
+    for i_, c in enumerate(K.CATEGORIES):
+        main = "1" if i_ < K.FIRST else "2"
         s = sorted(S[c], key=lambda r: int(r["place"]))
         for i, r in enumerate(s):
             n = i + 1
             if n <= K.N_PEOPLE:
-                add("1", "people", c, n, f"{r['search'].rstrip(' .,')}. {K.ASK} {K.ENDING}", r["query_id"])
+                add(main, "people", c, n, f"{r['search'].rstrip(' .,')}. {K.ASK} {K.ENDING}", r["query_id"])
             else:
-                add("3", "more", c, n, f"{r['search'].rstrip(' .,')}. {K.ASK} {K.ENDING}", r["query_id"])
+                add("4", "more", c, n, f"{r['search'].rstrip(' .,')}. {K.ASK} {K.ENDING}", r["query_id"])
             if n <= K.N_TWINS:
-                add("1", "twins", c, n, f"{T[c, n]} {K.ASK} {K.ENDING}", r["query_id"])
+                add(main, "twins", c, n, f"{T[c, n]} {K.ASK} {K.ENDING}", r["query_id"])
             if n <= K.N_BARE:
-                add("2", "bare", c, n, f"{r['search'].rstrip(' .,')}. {K.ENDING}", r["query_id"])
+                add("3", "bare", c, n, f"{r['search'].rstrip(' .,')}. {K.ENDING}", r["query_id"])
         n = 0
         for a in K.OURS:
             for p in own[c, a]:
                 n += 1
-                add("1", "ours", c, n, p["prompt"], p["question"])
+                add(main, "ours", c, n, p["prompt"], p["question"])
     return out
 
 
