@@ -1,0 +1,259 @@
+id,study,test,expected,sure,passage
+t001,v0.18,Regime4 indie fragrance,NONE,,
+t002,v0.18,IdentityLoad moderator,NONE,,
+t003,v0.18,Recognition Recall dissociation generalization,NONE,,
+t004,v0.20,Type2 emergence,YES,ONE,s8: both halves of the Type 2 signature are called likely
+t005,v0.20,Regime4 skincare,NONE,,
+t006,v0.20,Dissociation substrate generalization,NONE,,
+t007,v0.20,IdentityLoad moderator,NONE,,
+t008,v0.21,Type2 emergence,YES,ONE,s8: EMERGED verdict probable
+t009,v0.21,Regime4 cosmetics,NONE,,
+t010,v0.21,Dissociation substrate generalization,NONE,,
+t011,v0.21,IdentityLoad moderator,NONE,,
+t012,v0.22,Phantom Defunct,NONE,,
+t013,v0.22,Phantom Brand Persistence heritage,NONE,,
+t014,v0.22,Regime4 automotive,NO,ONE,predicted FALSIFIED on uniform saturation
+t015,v0.22,Dissoc substrate generalization,NONE,,
+t016,v0.22,IdentityLoad direct,YES,ONE,Predicted CONFIRMED
+t017,v0.22,SubstrateRecognition PreScreen,NONE,,
+t018,v0.23,Regime4,NONE,,
+t019,v0.23,RecognitionPrescreen,YES,ONE,expectation: exclusions should be rare
+t020,v0.23,Phantom,NONE,,
+t021,v0.23,ILDirect,NONE,,
+t022,v0.23,C2 TwoChannel,NONE,,
+t023,v0.23,ConglomeratePortfolio,DIRECTION,,P5: conglomerate brands higher
+t024,v0.25,Convergent validity (composite),YES,ONE,prediction CONFIRMED
+t025,v0.25,Convergent validity (Recognition alone),YES,ONE,prediction CONFIRMED
+t026,v0.25,Convergent validity (Category Recall alone),YES,ONE,prediction CONFIRMED
+t027,v0.25,Discriminant anchoring,YES,ONE,prediction CONFIRMED
+t028,v0.25,Cell-level monotonicity,BETWEEN,ONE,prediction PARTIAL
+t029,v0.25,Discriminant validity (Identity Load),YES,ONE,prediction CONFIRMED
+t030,v0.26,PV Primary,DIRECTION,,PREDICTIONS: negative in each category
+t031,v0.26,PV Pooled,NONE,,
+t032,v0.26,PV CellA,NONE,,
+t033,v0.26,PV Absent,NONE,,
+t034,v0.27,CV3 Primary,YES,ONE,AI instruments should converge at 0.74 or more; bar 0.60
+t035,v0.27,CV3 Profound,YES,ONE,AI instruments should converge at 0.74 or more; bar 0.60
+t036,v0.27,CV3 SOM,YES,ONE,AI instruments should converge at 0.74 or more; bar 0.70
+t037,v0.27,CV3 Discriminant,DIRECTION,,PREDICTIONS ordering: Brandwatch lowest
+t038,v0.27,CV3 Component,NONE,,
+t039,v0.27,CV3 Recognition Null,YES,ONE,recognition expected at ceiling
+t040,v0.28,Disc Familiarity,BETWEEN,ONE,modal expectation PARTIAL
+t041,v0.28,Disc Recognition,BETWEEN,ONE,"modal expectation PARTIAL, stated for the study"
+t042,v0.28,Dissociation,NONE,,
+t043,v0.29,CV Baseline,YES,ONE,CONFIRMED (expected)
+t044,v0.30,CPC Computable,NONE,,
+t045,v0.30,CPC LevelConfound,YES,ONE,designed outcome: F2 confirms
+t046,v0.30,CPC LevelCorrected,YES,ONE,designed outcome: then F3 confirms
+t047,v0.30,CPC SubstrateVariation,NONE,,
+t048,v0.31,CPC Computable,NONE,,
+t049,v0.31,CPC CrossCategory,DIRECTION,,spirits predicted less consistent
+t050,v0.32,ScoreRankStable,YES,ONE,PRIMARY confirmed
+t051,v0.32,ScoreMagnitudeStable,NONE,,
+t052,v0.32,EmergingInstability,YES,ONE,TERTIARY confirmed
+t053,v0.33,Provider Asymmetry,YES,ONE,lean CONFIRMED
+t054,v0.33,Provider Beyond Presence,NO/BETWEEN,TWO,lean FALSIFIED-or-marginal
+t055,v0.33,Provider Ordinal,CAN'T TELL,ONE,lean UNDETERMINED
+t056,v0.33,Provider Phantom,NONE,,
+t057,v0.34,CPC Temporal Stability,YES/BETWEEN,TWO,lean CONFIRMED-or-marginal
+t058,v0.34,CPC Drift Beyond Presence,NO/BETWEEN,TWO,lean FALSIFIED-or-marginal
+t059,v0.34,Presence Temporal Stability,YES,ONE,lean CONFIRMED
+t060,v0.34,Phantom Temporal Persistence,DIRECTION,,lean high persistence
+t061,v0.35,Phantom CPC Signature,NONE,,
+t062,v0.35,Phantom Beyond Presence,NO/BETWEEN,TWO,lean FALSIFIED-or-marginal
+t063,v0.35,Phantom Cross Substrate,NONE,,
+t064,v0.35,Phantom t2 Stability,NONE,,
+t065,v0.36,RegimeInheritance,YES,ONE,prediction SUPPORTED
+t066,v0.36,RegimeAutonomy,NONE,,
+t067,v0.36,ResidualStructure,NO,ONE,prediction NOT SUPPORTED
+t068,v0.36,SaturationDegeneracy,YES,ONE,prediction SUPPORTED
+t069,v0.37,IL Consistency,DIRECTION,,predicted rho above 0; MARGINAL named only as a plausible modal outcome
+t070,v0.37,IL Presence Robustness,NONE,,
+t071,v0.37,IL Cross Substrate,NONE,,
+t072,v0.37,IL t2 Stability,NONE,,
+t073,v0.41,Phi LongHorizon,BETWEEN,ONE,lean MARGINAL
+t074,v0.41,Presence LongHorizon,YES,ONE,lean CONFIRMED
+t075,v0.41,Horizon Decay,YES/BETWEEN,TWO,"lean CONFIRMED for phi, MARGINAL for pi_hat"
+t076,v0.41,Drift Dissociation,YES,ONE,lean CONFIRMED
+t077,v0.41,Phantom LongPersistence,DIRECTION,,lean high retention
+t078,v1.7,CPC Defined,NONE,,
+t079,v1.7,CPC Dissociates,NONE,,
+t080,v1.7,CPC PhantomNull,NONE,,
+t081,v1.8,CV Reproduces,YES,ONE,directional lean CONFIRMED
+t082,v1.8,MeanIndependent,YES,ONE,directional lean CONFIRMED
+t083,v1.8,LowRecallDefined,YES,ONE,directional lean CONFIRMED
+t084,v1.8,GradedRecognition,YES,ONE,CONFIRMED if re-scorable
+t085,v1.8,PositionalDissociation,YES,ONE,directional lean CONFIRMED
+t086,v1.8,PhantomSignature,NONE,,
+t087,v1.9,Presence Score Reliability,YES,ONE,lean CONFIRMED
+t088,v1.9,Dissociation t3,YES,ONE,lean CONFIRMED
+t089,v1.9,Consistency Reliability,BETWEEN,ONE,lean MARGINAL
+t090,v1.9,NoComposite t3,NONE,,
+t091,v1.10,Sep Presence,BETWEEN,ONE,H1 lean MARGINAL
+t092,v1.10,Sep Consistency,YES,ONE,H2 lean CONFIRMED
+t093,v1.10,Rank Stability,YES,ONE,H3 lean CONFIRMED
+t094,v1.10,Sep Presence Early,NONE,,
+t095,v1.10,Rank LongHorizon,BETWEEN,ONE,H5 lean MARGINAL
+t096,v1.10,Early Stability,NONE,,
+t097,v1.14 + v1.16,v1.14 Sep Presence,NONE,,
+t098,v1.14 + v1.16,v1.14 Sep Consistency,NONE,,
+t099,v1.14 + v1.16,v1.14 Sep Presence S1,NONE,,
+t100,v1.14 + v1.16,v1.14 Sep Coverage,NONE,,
+t101,v1.14 + v1.16,v1.14 Sep Grounding,NONE,,
+t102,v1.14 + v1.16,v1.14 Sep Sentiment,NONE,,
+t103,v1.14 + v1.16,Sep Presence,DIRECTION,,"P1: positive, no band predicted"
+t104,v1.14 + v1.16,Sep Consistency,YES,ONE,P3: PREC is separable from Consistency
+t105,v1.14 + v1.16,Retest t1 t2,DIRECTION,,"P2: lower than 0.858, bar left open"
+t106,v1.14 + v1.16,Sep Presence t4 S1,NONE,,
+t107,v1.14 + v1.16,Retest t2 t3,NONE,,
+t108,v1.12,Sep Presence,BETWEEN,ONE,H1 lean MARGINAL
+t109,v1.12,Sep Consistency,YES,ONE,H2 lean CONFIRMED
+t110,v1.12,Sep NamingRate,YES,ONE,H3 lean CONFIRMED
+t111,v1.12,Reliability,BETWEEN,ONE,H4 lean MARGINAL
+t112,v1.12,Sep Ranking,NONE,,
+t113,v1.12,Sep Sentiment,NONE,,
+t114,v1.12,Sep Presence Legacy,NONE,,
+t115,v1.12,Panel Replication,YES,ONE,H8 lean CONFIRMED
+t116,v0.40,Reinforce,NONE,,
+t117,v0.40,Amplify,NONE,,
+t118,v0.40,Afterlife,NONE,,
+t119,v0.40,Decay,NONE,,
+t120,v0.40,Flag,NONE,,
+t121,v0.40,Search,NONE,,
+t122,v1.19,H32 SetSampling,BETWEEN,ONE,lean MARGINAL
+t123,v1.19,H32 CueType,YES,ONE,lean CONFIRMED
+t124,v1.19,H34 Floor Signature,CAN'T TELL/YES,TWO,lean UNDETERMINED or CONFIRMED
+t125,v1.19,H34 Floor BeyondPresence,NONE,,
+t126,v1.19,H34 Defunct Occupancy,CAN'T TELL,ONE,lean UNDETERMINED
+t127,v1.19,H35 IL Coverage,BETWEEN/NO,TWO,lean MARGINAL or FALSIFIED
+t128,v1.19,H35 IL Robust,NONE,,
+t129,v1.19,H35 IL CueType,DIRECTION,,Prediction: positive
+t130,v1.19,H36 Profile Replication,BETWEEN,ONE,lean MARGINAL
+t131,v1.19,H36 Typology,NONE,,
+t132,v0.42,Gen Presence,NONE,,
+t133,v0.42,Gen Phi,NONE,,
+t134,v0.42,Search Presence,NONE,,
+t135,v0.43,Pred Presence,NONE,,
+t136,v0.43,Pred Presence SA,NONE,,
+t137,v0.43,Pred Presence Momentum,NONE,,
+t138,v0.43,Pred Consistency,NONE,,
+t139,v1.20,Judge Agreement,BETWEEN/YES,TWO,v1.11 s10 stands: lean MARGINAL-to-CONFIRMED
+t140,v1.20,Sep Presence,BETWEEN,ONE,v1.11 s10 stands: lean MARGINAL
+t141,v1.20,Sep Consistency,YES,ONE,v1.11 s10 stands: lean CONFIRMED
+t142,v1.20,Stability Short,BETWEEN,ONE,v1.11 s10 stands: lean MARGINAL
+t143,v1.20,Sep Ranking,NONE,,
+t144,v1.20,Stability Long,NONE,,
+t145,v1.20,Naming Frequency,NONE,,
+t146,v1.20,Recognition Sep,YES,ONE,v1.11 s10 stands: H8 lean CONFIRMED
+t147,v1.20,Self Preference,NONE,,
+t148,v1.13,Sep Presence,NONE,,
+t149,v1.13,Sep Consistency,NONE,,
+t150,v1.13,Run Reliability,NONE,,
+t151,v1.13,Sep Ranking,NONE,,
+t152,v1.13,Sep Sentiment,NONE,,
+t153,v1.13,Sep Coverage,NONE,,
+t154,v1.13,Struct Gap,NONE,,
+t155,v0.44,Spread,NONE,,
+t156,v0.44,Tier,NONE,,
+t157,v0.44,Separation,NONE,,
+t158,v0.62,Lang Presence es,NONE,,
+t159,v0.62,Lang Presence ko,NONE,,
+t160,v0.62,Lang Presence zh,NONE,,
+t161,v0.62,Lang Phi es,NONE,,
+t162,v0.62,Lang Phi ko,NONE,,
+t163,v0.62,Lang Phi zh,NONE,,
+t164,v0.62,Lang Rank es,NONE,,
+t165,v0.62,Lang Rank ko,NONE,,
+t166,v0.62,Lang Rank zh,NONE,,
+t167,v0.46,H1,NONE,,
+t168,v0.46,H2,YES,ONE,s2.3: A CONFIRMED here is expected
+t169,v0.46,H3,NONE,,
+t170,v0.46,H4,NONE,,
+t171,v0.46,H5,NONE,,
+t172,v1.26,H33 Retest,YES,ONE,lean CONFIRMED
+t173,v1.26,H33 W1,BETWEEN,ONE,lean MARGINAL
+t174,v1.26,H33 W2,YES,ONE,lean CONFIRMED
+t175,v1.26,H33 Sep W1,YES,ONE,both lean CONFIRMED
+t176,v1.26,H33 Sep W2,YES,ONE,both lean CONFIRMED
+t177,v1.26,H33 NF W1,NONE,,
+t178,v1.26,H33 NF W2,NONE,,
+t179,v1.28,H35 IL Coverage,BETWEEN/NO,TWO,lean MARGINAL or FALSIFIED
+t180,v1.28,H35 IL CueType,DIRECTION,,the prediction is above 0; no lean recorded
+t181,v1.29,H32b Parallel,BETWEEN,CHANCE,"lean MARGINAL, about half of collections"
+t182,v1.29,H32b SameUniverse,NONE,,
+t183,v1.29,H32b Retest,YES,ONE,lean CONFIRMED
+t184,v1.29,H32b Sep Naming,YES,ONE,lean CONFIRMED
+t185,v1.29,H32b Sep Presence,YES,ONE,lean CONFIRMED
+t186,AIAS 6.0 Preview,Structure,BETWEEN,ONE,PARTIAL is a likely outcome
+t187,AIAS 6.0 Preview,PC N3,NONE,,
+t188,v0.45,Stab Presence,NONE,,
+t189,v0.45,Stab Consistency,NONE,,
+t190,v0.45,Stab Drift,NONE,,
+t191,v0.45,Stab Search Presence,NONE,,
+t192,v0.48,Overlap Presence,NONE,,
+t193,v0.48,C Legacy Continuity,NONE,,
+t194,v0.48,Overlap Index Presence,NONE,,
+t195,v0.48,Overlap Consistency,NONE,,
+t196,v0.65,IL Order es,NONE,,
+t197,v0.65,IL Moderates Language es,DIRECTION,,predicted sign negative
+t198,v0.65,IL Shift es,NONE,,
+t199,v0.65,IL Order ko,NONE,,
+t200,v0.65,IL Moderates Language ko,DIRECTION,,predicted sign negative
+t201,v0.65,IL Shift ko,NONE,,
+t202,v0.65,IL Order zh,NONE,,
+t203,v0.65,IL Moderates Language zh,DIRECTION,,predicted sign negative
+t204,v0.65,IL Shift zh,NONE,,
+t205,v1.21,t5 Judge Agreement,NONE,,
+t206,v1.21,t5 Sep Presence,DIRECTION,,"P1: positive, no band predicted"
+t207,v1.21,t5 Sep Consistency,YES,ONE,P3: H3_t5 CONFIRMED
+t208,v1.21,Retest t4 t5,DIRECTION,,P2: lower than 0.7345
+t209,v1.21,t4 Sep Presence,NONE,,
+t210,v1.21,t5 Naming Frequency,NONE,,
+t211,v1.21,t5 Self Preference,NONE,,
+t212,v1.22,HB1,BETWEEN,ONE,MARGINAL is the most likely single outcome
+t213,v1.22,HB2,NONE,,
+t214,v1.22,HB3,CAN'T TELL,ONE,UNDETERMINED is likely again
+t215,v1.22,HB4,NONE,,
+t216,v1.22,HB44,DIRECTION,,prediction positive
+t217,v1.22,HB44b,DIRECTION,,the same with t5 alone
+t218,v1.22,HB46,DIRECTION,,prediction above 0
+t219,v1.22,HB46b,DIRECTION,,the same contrast
+t220,v1.22,HB47,DIRECTION,,prediction above 0
+t221,v1.22,HB47b,CAN'T TELL,ONE,UNDETERMINED is likely
+t222,v1.22,HB48,NONE,,
+t223,v1.22,HB48b,NONE,,
+t224,v0.64,Muse Presence Choice List,NONE,,
+t225,v0.64,Muse Presence Choice Open,NONE,,
+t226,v0.64,Muse Ranking Choice List,NONE,,
+t227,v0.64,Muse Ranking Beyond Presence,NONE,,
+t228,v0.64,Muse Position List,NONE,,
+t229,v0.64,Muse Order Agreement,NONE,,
+t230,v0.64,Muse Concentration,NONE,,
+t231,v1.37,size,BETWEEN/NO,TWO,between the bars or below
+t232,v1.37,clubs,NO,ONE,"below 0.50, made by the question"
+t233,v1.37,tier,YES,ONE,H3 confirmed
+t234,v0.66,False Recognition,NONE,,
+t235,v1.36,Matching Check,NONE,,
+t236,v0.73,Sales,NONE,,
+t237,v0.73,AdMoney,NONE,,
+t238,v0.72,Shelf,NONE,,
+t239,v0.72,Upmarket,NONE,,
+t240,v0.71,Local,NONE,,
+t241,v0.71,Hometown,NONE,,
+t242,v0.71,Map,NONE,,
+t243,v0.68,Model Change,NONE,,
+t244,v0.68,Carry,NONE,,
+t245,v0.68,Model Change Item,NONE,,
+t246,v0.68,Model Change Ratio,NONE,,
+t247,v0.68,Inclusion Carry,NONE,,
+t248,v0.70,Bench,YES,ONE,CONFIRMED is the likely result
+t249,v0.70,Order,NONE,,
+t250,v0.70,Size,NONE,,
+t251,v0.69,Rival,NONE,,
+t252,v0.69,Rival Beats Biggest,NONE,,
+t253,v0.75,Transfer,NONE,,
+t254,v0.75,Typical,YES,ONE,CONFIRMED is expected
+t255,v0.75,Six,YES,ONE,CONFIRMED is expected
+t256,v0.87,Lifted Alone,NONE,,
+t257,v0.67,Q1 Size,NONE,,
+t258,v0.67,Q2 Beyond Size,NONE,,
