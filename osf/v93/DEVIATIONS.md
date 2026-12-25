@@ -22,3 +22,44 @@ A separate session of the same AI model did both. It wrote no part of the kit.
 
 ## Entry 2 (before the lock, December 25, 2026): the verdict is taken out
 The review found that a "confirmed" was almost out of reach before the count (registration, section 2). The bar, the words by category and the word for the study are gone. The reader, the three files, the coverage formula and everything in section 5 are the same. The version with the verdict is in the history (61961817). `blind_v0_93.py`, the reviewer's scorer, still has the old words; it was frozen before and isn't used for the count.
+
+## Entry 3 (after the lock and before the count, December 25, 2026): the texts
+
+**What.** The paper, the report for managers and the site entry were written on December 25, 2026, before any coverage was counted. There is no verdict, so there are no endings to choose from. The sentences change with seven conditions: whether all, some, one or none of the categories has a figure; whether the lowest and the highest figure are printed alike; whether a missing brand stands in an open top five; whether the places lost differ between categories; whether hotels have a figure; whether a list is above 90%; and whether a name in an open top five is no missing brand of its own. A program takes the figures from `v93_counts.json`, `v93_brands.csv` and `v93_anywhere.json`. This entry was made at 11:34 US Central on December 25, 2026, and no count existed. A second session of the same AI model, which had written none of the texts, then read them as a critic. Its changes are listed below. They were committed at 11:22 US Central on December 25, 2026, in commit ffdda45e, and no count existed then either.
+
+**Read from the registration by program, word for word:** what no figure can say (section 7), the group of twelve studies (section 10) and the statement of interests (section 11).
+
+**What the texts add to the registration.** None of it changes a rule or a figure.
+1. *A headline.* The texts open with the lowest and the highest category. The registration fixes no headline.
+2. *Order.* Tables and chart run from the highest coverage to the lowest. The caption says that the order says nothing on the quality of a list.
+3. *Ends of a range* above 100% or under 0% are printed as 100% and 0%. The files keep them as they were worked out.
+4. *Names.* The report prints the three missing brands named most in each category, and the paper up to 12. The public file has all.
+5. *Seen before.* A star marks skincare, makeup and spirits everywhere, because their coverage had been seen on other answers.
+6. *Advice.* Read a place as one among the brands we follow, beside the coverage of its category, and read Presence as it stands. Both are in section 7.
+
+**Two faults of the locked files, found by the second session before the count.** Neither file is changed, and the count follows them as they are.
+- *Owners.* Section 3 says that the file of other brands names the owner where a company on our list owns the brand. It does so for hotels only. Vons (Albertsons) and Old Navy (Gap), for example, have no owner in it. So "coverage with owners" is a figure for hotels, and the texts print it for hotels only and say why.
+- *Names.* 22 names in that file are no missing brand of their own. Ten are other names of listed brands: Anastasia, Bobbi, Charlotte and Haus in makeup, Panda in fast food, Good Neighbor and Optum in pharmacies, "Murphy USA" (for "Murphy" alone), Pilot and Quick Trip in convenience. Five are short names of other missing brands: IT, Milk and Zao in makeup, Poli in spirits, Mansur in luxury fashion. Seven name no brand of the category: Cachaça and Sambuca in spirits, "Lodge at" in hotels, Adaptive and Tall Size in clothing, Farmacia and Family Pharmacy in pharmacies. The first and the last kind lower coverage a little. The texts leave all 22 out of the lists of missing brands, mark them in the tables of places, say if a category's top five has a missing brand only through one of them, and print the most that a right reading would add to a category. This list was made from the file alone. How often the names stand in the answers wasn't looked at.
+
+**What else the second session changed.** The site's first line spoke of the share of brands; it's the share of recommendations. "What we found" is now "What we counted". The advice to look up rivals is out. The site entry had no caption for its table and has one.
+
+**No category and no list is called good or bad, and no text uses confirmed, falsified or undetermined.** A test holds this.
+
+**What was looked at.** The made-up results have invented brand names. No answer, no code of an answer was opened. The first session opened no file of names. The second read the files of names, which are public, for the check above.
+
+**Tests.** Eight kinds of made-up results and 12 drawn ones, counted by the study's own scorer.
+
+**SHA-256 of the files**
+
+```
+d9a2a8802700b2bed5d17ff29b9b6deca2c0576eaa921bf93a4e6acca6558f7b  papers/v0_93/texts_v0_93.py
+9d370aee64b48e4b7dfca346256294fa15661d5516efd4c191ff616b86b9bd5e  papers/v0_93/v0_93_paper_template.md
+10da155ad76637ea491c83dc2ede05506f19ee4ffbe689c1a776dfefacc9d3a9  papers/v0_93/texts_kit.py
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v0_93/tables_as_tabular.lua
+f123dc08b64a9fd1fcfa3af41d121e181e41e82fc6fb86d3e4906f743faff405  papers/v0_93/made_up_v0_93.py
+50626bc45a90b13f50800232a081a4d34f45ac2eb8c5d44c939abe6ad7518b4c  papers/v0_93/test_texts_v0_93.py
+```
+
+**If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what a figure means is made stronger.
+
+**Effect on the question, the files of names, the reader, the rules and the scorers:** none.
