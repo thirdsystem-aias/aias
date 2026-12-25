@@ -38,7 +38,7 @@ With the joins written the way the kit expected them, the frozen program and the
 
 ## Entry 3 (before the lock, 2026-12-25): rehearsal, and what stays weak
 
-**Rehearsal.** All blocks of `LOCK_STEPS.md` ran, as written, in a scratch copy with a local stand-in for GitHub, a stand-in for the OSF upload that sends nothing, and made-up answers. The three scorers agreed. The scorers refused, each with a word: before the tag; without the anchor; without v0.80's branch, its closing tag or its result; with an anchor later than the first call; with a changed locked file; and a second time. The two other scorers refused before the first, and both noticed a result file with one altered number. Not rehearsed: the real push and the real upload.
+**Rehearsal.** All blocks of `LOCK_STEPS.md` ran, as written, in a scratch copy with a local stand-in for GitHub, a stand-in for the OSF upload that sends nothing, and made-up answers. The three scorers agreed. The scorers refused, each with a word: before the tag; without the anchor; without v0.80's branch, its closing tag or its result; with an anchor later than the first call; with a changed locked file; and a second time. The two other scorers refused before the first, and both noticed a result file with one altered number. The real push and the real upload were left out.
 
 **Still weak, and known before the lock**
 
