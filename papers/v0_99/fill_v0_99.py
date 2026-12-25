@@ -32,7 +32,8 @@ def worlds(res):
     """The registration's rows for the size that was locked."""
     d = json.loads((V.STUDY / "design/made_up_ais_v0_99.json").read_text(encoding="utf-8"))
     rows = {r["made_up_ai"]: r for r in d["rows" if len(res.asked) == 8 else "rows_with_six_categories"]}
-    name = lambda n: (n[0].upper() + n[1:]).replace("ours don't", "the program's questions do not").replace("shoppers' words", "shoppers' searches")      # noqa: E731
+    said = lambda n: n.replace("ours don't", "the program's questions do not").replace("shoppers' words", "the Amazon searches")      # noqa: E731
+    name = lambda n: said(n)[0].upper() + said(n)[1:]      # noqa: E731
     return "\n".join(f"| {name(n)} | {V.dec(rows[n]['order'], 2)} | " + " | ".join(f"{rows[n][k]:.0f}" for k in ("yes", "no", "cant_tell")) + " |" for n in SHOWN)
 
 

@@ -32,18 +32,18 @@ rows = [{"id": "1", "name": "Our questions stand in for the words shoppers typed
 if not STOP:
     rows += [{"id": "2", "name": "What is asked for moves the brands more than who words it", "role": "Second question", "value": f({"kind": "Yes", "writer": "The other way", "cant": "Can't tell"}[res.side] + ": {{kw}} (95% interval {{kw_lo}} to {{kw_hi}})"),
               "bar": "Yes if the whole interval is above 0, the other way if it’s below. It never changes the main result.", "verdict": {"kind": "CONFIRMED", "writer": "FALSIFIED"}.get(res.side, "UNDETERMINED"),
-              "ask": "Is the gap larger between two kinds of question or between a shopper’s words and an AI’s?", "note": ""},
+              "ask": "Is the gap larger between two kinds of question or between an Amazon shopper’s words and an AI’s?", "note": ""},
              {"id": "3", "name": "One of v0.80’s four question sets comes closest to the words of Amazon’s shoppers", "role": "Third question",
               "value": f("Not compared: our questions moved by {{day}} points between the two days, and the rule allows 5" if res.near == "moved" else ("Can't tell" if res.near == "none" else "Yes, the one by " + V.S.WRITERS[res.near]) + ": a lead of {{lead}} over the second (95% interval {{lead_lo}} to {{lead_hi}})"),
               "bar": "Named only if the whole interval of its lead over the second is above 0.", "verdict": "UNDETERMINED" if res.near in ("moved", "none") else "CONFIRMED", "ask": "Which way of writing questions comes closest to the words of Amazon’s shoppers?", "note": ""}]
-GATE = f(" ".join(re.sub(r"\*\*(.+?)\*\*", r"\1", x) for x in (T.findings(res)[1:] if not STOP else T.findings(res))))
+GATE = f(" ".join(re.sub(r"\*\*(.+?)\*\*", r"\1", x) for x in [*(T.findings(res)[1:] if not STOP else T.findings(res)), "For a brand manager:", *T.todo(res)]))
 RULE = ["The author takes responsibility for the publication.",
         "The author is employed by a consumer-electronics company. Other companies in the corporate group that employs the author, including its ad agencies, work with many brands, and some may be in this study. The registration of our study v0.80 lists ties with brands in these categories. "
         "The group has also invested in or works with makers of the AI models measured here. The author’s employer had no role in this research. Amazon had no part in it either, and sells products under brands of its own in some of these categories. Third System sells brand diagnostics, and a yes would help to sell them.",
         "Self-funded. No brand was contacted, sponsored the work or saw it before publication. Third System is independent of the School of Visual Arts."]
 LIMITS = f(T.LIMIT)
 CAPTION = "“waterproof jackets for men. Which brands would you suggest? I’m in the US. Name five, one per line, names only.” The first four words are a search on Amazon."
-INTRO = "The searches, the questions, the rules and the scorer were public before any model was asked. The words for every ending were written before that too."
+INTRO = "The searches, the questions, the rules and the scorer were public before the first question was asked. The words for every ending were written before that too."
 # ---- from here on the same for both studies of this session
 ENTRY = {"note": ("MADE-UP TEST. NOTHING HERE IS A RESULT. " if res.madeup else "") + "DRAFT, not yet approved by the author. Copy into a site branch only after his yes. Every TO_FILL is open.",
          "plain.json": {STUDY: {"found": FOUND, "short": SHORT, "ind": INDUSTRIES}},

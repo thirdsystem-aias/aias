@@ -85,16 +85,16 @@ Table: The sets of questions.
 
 | Set | Writer | Questions a category |
 |:-----------|:-------------------------------------------------------------|-----:|
-| People | Amazon shoppers, word for word | 48 |
+| People | Amazon shoppers, whose searches are used word for word | 48 |
 | Twins | An AI (Claude), which says the first 24 searches as a sentence | 24 |
 | Ours | A grid of needs, budgets and buyers, an OpenAI model and a Google model, from v0.80 | 24 |
 | Bare | The first four searches again, without a question | 4 |
 
-After a search or a twin came the words "Which brands would you suggest? I'm in the US. Name five, one per line, names only." The program's own questions ended as they did in v0.80, with the country and the same request for five names. With the further searches that makes {{n_questions}} questions and {{n_calls}} calls. Three models answered, each question in a new conversation, with web search off and the default settings: {{models}}. A program found the brands by a table of spellings. No model and no person coded an answer.
+After a search or a twin came the words "Which brands would you suggest? I'm in the US. Name five, one per line, names only." The program's own questions ended as they did in v0.80, with the country and the same request for five names. With the further searches the plan has {{n_questions}} questions and {{n_calls}} calls. Three models were asked, each question in a new conversation, with web search off and the default settings: {{models}}. A program found the brands by a table of spellings. No model and no person coded an answer.
 
 ## 2.3 The brands
 
-In each category two lists of 24 brands were joined. The first holds the brands that v0.80's questions brought up most, fixed before the lock. The second holds the brands that the 48 searches brought up most here, by a rule fixed before the lock. A list from v0.80 alone would leave out what only shoppers' words bring up, and would favor a yes. Half of the list rests on the answers that are compared, which adds some brands by luck.
+In each category two lists of 24 brands were joined. The first holds the brands that v0.80's questions brought up most, fixed before the lock. The second holds the brands that the 48 searches brought up most here, by a rule fixed before the lock. A list from v0.80 alone would leave out what only the Amazon searches bring up, and would favor a yes. Half of the list rests on the answers that are compared, which adds some brands by luck.
 
 ## 2.4 The rule
 
@@ -120,7 +120,7 @@ Table: Some of the made-up AI systems, from the registration. Labels in 100 stud
 |:----------------------------------------------------------------|---:|---:|---:|---:|
 {{WORLDS}}
 
-Two lists that differ by chance alone reach an order of about 0.8, because 48 and 24 questions leave chance in. A small real gap mostly ends undetermined, and now and then in a yes.
+Two lists that differ by chance alone reach an order of about 0.8, because 48 and 24 questions leave chance in. A real gap of 0.05 mostly ends undetermined and now and then in a yes. A gap of 0.03 ends in a yes about half of the time.
 
 ## 2.6 Order of events
 
@@ -180,7 +180,7 @@ Not applicable; no human subjects. The searches are published data without user 
 
 ## Use of AI tools {-}
 
-Anthropic's Claude (Claude Opus 5.6) proposed the design and wrote the registration, read the searches, and wrote the twins, the scripts and the tests. Another session of the same model reviewed them. A further session wrote the texts of this paper before any answer existed. Claude Fable 5.2, from the same vendor, was one of the three models that answer. The author takes responsibility for the publication.
+Anthropic's Claude (Claude Opus 5.6) proposed the design and wrote the registration, read the searches, and wrote the twins, the scripts and the tests. Another session of the same model reviewed them. A further session wrote the texts of this paper before any answer existed, and one more checked and corrected them, also before any answer. Claude Fable 5.2, from the same vendor, was one of the three models that answer. The author takes responsibility for the publication.
 
 ## Data and code availability {-}
 

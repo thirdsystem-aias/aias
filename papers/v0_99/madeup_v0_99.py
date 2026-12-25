@@ -52,7 +52,7 @@ near_same = lambda c, g: top(c, g, 1, mixed(c))      # noqa: E731
 flat = lambda k: lambda c, g: top(c, g, 1, random.Random(c + k).sample(FAME[c], 40), slope=40)      # noqa: E731
 
 
-def added(c, g):      # four little-known brands are strong for the shoppers' words
+def added(c, g):      # four little-known brands are strong for the Amazon searches
     x = [b for i, b in enumerate(FAME[c]) if not 32 <= i < 36]
     return top(c, g, 1, x[:3] + FAME[c][32:36] + x[3:])
 

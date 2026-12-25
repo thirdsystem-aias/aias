@@ -47,7 +47,7 @@ DISC = {"conflicts_of_interest": "The author is employed by a consumer-electroni
         "One of the three models that answered is also a Claude model. The author takes responsibility for the publication.",
         "independence": "Self-funded. No brand was contacted, sponsored the work or saw it before publication. Third System is independent of the School of Visual Arts."}
 # ---- from here on the same for both studies of this session
-FOUND, TODO, CANT, HOW = [f(x) for x in T.findings(res)], ["• " + f(x) for x in T.todo(res)], [f(x) for x in T.cant_show(res)], f(T.HOW)
+FOUND, TODO, CANT, HOW = [f(x) for x in T.findings(res)], ["• " + f(x) for x in T.todo(res)], [f(x) for x in T.cant_show(res)], f(T.how(res))
 curly = lambda s: re.sub(r'"(.+?)"', r"“\1”", re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)).replace("'", "’")      # noqa: E731
 a.out.mkdir(parents=True, exist_ok=True)
 SECTIONS = [("What we found", FOUND), ("What it tells you", TODO), ("What it can't show", CANT), ("How we did it", [HOW.replace("**How it was done.** ", "")])]

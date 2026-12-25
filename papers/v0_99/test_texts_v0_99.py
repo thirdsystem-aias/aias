@@ -53,10 +53,13 @@ for name, (want, *_) in Q.WORLDS.items():
         check(not re.search(r"(?<![\d.])1 points", s), f"{name}: {x} says '1 points'")
         check(not re.search(r"(?<!cannot )proves?\b|real questions|people's questions|what people ask AI", s), f"{name}: {x} claims too much")
         for y in re.split(r"(?<=[.?!]) |\n+", (out / x).read_text(encoding="utf-8").replace("’", "'")):
+            check(not re.search(r"(shoppers|people)['’]s? (own )?(words|searches)", y, re.I) or "Amazon" in y or y.lstrip("*- ").startswith(("A figure from questions like ours", "For a brand manager: A figure")), f"{name}: {x} speaks of shoppers' words without Amazon: {y[:160]}")
             check(not ASKED.search(y) or DENIED.search(y), f"{name}: {x} speaks of people who ask an AI: {y[:160]}")
         if x != "PAPER.md":
             check(not re.search(r"\b(I|my|me)\b", re.sub(r'"[^"]*"|> .*? \*\*', "", s)), f"{name}: {x} speaks as I")
             check(not re.search("Samsung|Harman|SDS", s), f"{name}: {x} names the employer")
+        if res.lost:
+            check(not re.search(r"We gave three|models answered|models got", s) and "log" in s, f"{name}: {x} says that every question was asked")
         if res.odd:
             check(flat(res.val["odd"]).split(" or ")[0][:30] in s, f"{name}: {x} hides that the answer changes")
         if res.lost:
@@ -66,10 +69,11 @@ for name, (want, *_) in Q.WORLDS.items():
     do = t["REPORT.md"].split("## What it tells you")[1].split("## ")[0]
     if res.key in WORDS:
         check(WORDS[res.key] in t["PAPER.md"] and SITE[res.key] in t["SITE_PAGE.md"], f"{name}: the label is missing")
+        check(flat(" ".join(T.todo(res)).replace("**", "")) in t["SITE_PAGE.md"], f"{name}: the site lacks the advice")
         check(not [w for k, w in WORDS.items() if k != res.key and w in t["PAPER.md"]], f"{name}: another ending's label")
         check(all(flat(y) in s for y in res.beside() for s in t.values()), f"{name}: the second or third question")
         a = V.advice({"yes": "Yes", "no": "No", "cant": "Can't tell"}[res.key])
-        check(flat(do.replace("- ", "")).strip() == flat(" ".join(a)) and all(flat(x).replace('"', "")[1:] in flat(V.REG.replace("*", "")) for x in a), f"{name}: the advice isn't the registered one")
+        check(do.count("**") == 2 and flat(do.replace("- ", "").replace("**", "").replace('"Shoppers\' words" are the searches on Amazon.', "").replace("What we do with our 24 questions a category: ", "")).strip() == flat(" ".join(a)) and all(flat(x).replace('"', "")[1:] in flat(V.REG.replace("*", "")) for x in a), f"{name}: the advice isn't the registered one")
     else:
         check("No result" in t["SITE_PAGE.md"] and "stays open" in t["REPORT.md"] and "No advice" in do, f"{name}: a stop has to say that there's no result")
     check(json.loads((out / "provenance.json").read_text())["made_up"], f"{name}: provenance")

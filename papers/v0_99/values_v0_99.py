@@ -94,6 +94,8 @@ class Result:
         self.kinds = {k: kinds.count(k) for k in sorted(set(kinds), key=lambda k: -kinds.count(k))}
         a["n_calls"] = f"{int(a['n_questions']) * len(K.MODELS):,}"
         self.lost = [c for c in self.asked if c not in self.cats]
+        w = {r["made_up_ai"]: r["yes"] for r in json.loads((STUDY / "design/made_up_ais_v0_99.json").read_text(encoding="utf-8"))["rows" if n == 8 else "rows_with_six_categories"]}
+        a.update(yes_at_3=f"{w['a small gap (0.03), mostly by kind']:.0f}", yes_at_5=f"{w['a gap of 0.05, mostly by kind']:.0f}")
         a["lost_names"] = words(low(c) for c in self.lost) if self.lost else ""
         if v["fault"]:
             self.key = "few"
@@ -113,7 +115,7 @@ class Result:
         two = lambda x: f"{dec(x['order'][0], 2)} ({rho(x['order'][1])} to {rho(x['order'][2])})", lambda x: f"{pts(x['move'][0])} ({pts(x['move'][1])} to {pts(x['move'][2])})", lambda x: {"YES": "Yes", "NO": "No", "CAN'T TELL": "Undetermined"}[x["label"]]      # noqa: E731
         self.others = [("As registered", v)] + [(f"Without {AI[k]}", x) for k, x in b["without_a_model"].items()] + [("Without the three brands most named in v0.80", b["without_the_three_most_named"]), ("With v0.80's 24 brands a category alone", b["with_v0_80_s_24_alone"])]
         self.other_rows = "\n".join(f"| {n_} | " + " | ".join(f(x) for f in two) + " |" for n_, x in self.others)
-        what = [f"without {AI[k]}" for k in b["without_a_model"]] + ["without the three most named brands", "without the brands that the shoppers' words added"]
+        what = [f"without {AI[k]}" for k in b["without_a_model"]] + ["without the three most named brands", "without the brands that only the Amazon searches brought in"]
         self.odd = [w for w, (_, x) in zip(what, self.others[1:]) if x["label"] != v["label"]]
         a["odd"] = words(self.odd, "or") if self.odd else ""
         a["bare"] = "" if b["same_names_with_and_without_our_question"] is None else pct(b["same_names_with_and_without_our_question"])
