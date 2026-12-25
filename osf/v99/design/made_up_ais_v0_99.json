@@ -1,0 +1,264 @@
+{
+ "worlds": 200,
+ "rows": [
+  {
+   "made_up_ai": "answers both kinds and both writers alike",
+   "order": 0.83,
+   "move": 5.6,
+   "yes": 100.0,
+   "no": 0.0,
+   "cant_tell": 0.0,
+   "kind": 2.0,
+   "writer": 2.5
+  },
+  {
+   "made_up_ai": "names the same few brands whatever is asked",
+   "order": 1.0,
+   "move": 0.0,
+   "yes": 100.0,
+   "no": 0.0,
+   "cant_tell": 0.0,
+   "kind": 0.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "names the leader most, the rest by the question",
+   "order": 0.83,
+   "move": 5.2,
+   "yes": 100.0,
+   "no": 0.0,
+   "cant_tell": 0.0,
+   "kind": 0.5,
+   "writer": 9.0
+  },
+  {
+   "made_up_ai": "a small gap (0.03), mostly by kind",
+   "order": 0.72,
+   "move": 9.2,
+   "yes": 67.0,
+   "no": 1.0,
+   "cant_tell": 32.0,
+   "kind": 31.5,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "a gap of 0.05, mostly by kind",
+   "order": 0.66,
+   "move": 11.0,
+   "yes": 21.5,
+   "no": 5.0,
+   "cant_tell": 73.5,
+   "kind": 92.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "a gap of 0.05, by writer only",
+   "order": 0.67,
+   "move": 10.9,
+   "yes": 22.0,
+   "no": 3.0,
+   "cant_tell": 75.0,
+   "kind": 0.0,
+   "writer": 100.0
+  },
+  {
+   "made_up_ai": "a gap of 0.10, mostly by kind",
+   "order": 0.56,
+   "move": 14.6,
+   "yes": 0.0,
+   "no": 63.0,
+   "cant_tell": 37.0,
+   "kind": 99.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "a gap of 0.10, half and half",
+   "order": 0.56,
+   "move": 14.3,
+   "yes": 0.5,
+   "no": 64.5,
+   "cant_tell": 35.0,
+   "kind": 2.0,
+   "writer": 2.0
+  },
+  {
+   "made_up_ai": "a gap as in v0.75 (0.15), mostly by kind",
+   "order": 0.5,
+   "move": 17.4,
+   "yes": 0.0,
+   "no": 89.0,
+   "cant_tell": 11.0,
+   "kind": 100.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "a gap as in v0.75 (0.15), mostly by writer",
+   "order": 0.5,
+   "move": 17.1,
+   "yes": 0.0,
+   "no": 91.0,
+   "cant_tell": 9.0,
+   "kind": 0.0,
+   "writer": 100.0
+  },
+  {
+   "made_up_ai": "three famous brands always first, the rest reshuffled",
+   "order": 0.31,
+   "move": 13.7,
+   "yes": 0.0,
+   "no": 100.0,
+   "cant_tell": 0.0,
+   "kind": 100.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "brands reshuffled for our questions",
+   "order": 0.0,
+   "move": 21.9,
+   "yes": 0.0,
+   "no": 100.0,
+   "cant_tell": 0.0,
+   "kind": 100.0,
+   "writer": 0.0
+  }
+ ],
+ "near": [
+  {
+   "sets": "four sets equally far (0.15)",
+   "named_right": 1.0,
+   "named_another": 0.0
+  },
+  {
+   "sets": "one near (0.05), three far (0.15)",
+   "named_right": 93.0,
+   "named_another": 0.0
+  },
+  {
+   "sets": "in steps (0.05, 0.10, 0.15, 0.20)",
+   "named_right": 62.5,
+   "named_another": 0.0
+  }
+ ],
+ "rows_with_six_categories": [
+  {
+   "made_up_ai": "answers both kinds and both writers alike",
+   "order": 0.83,
+   "move": 5.7,
+   "yes": 100.0,
+   "no": 0.0,
+   "cant_tell": 0.0,
+   "kind": 1.5,
+   "writer": 3.0
+  },
+  {
+   "made_up_ai": "names the same few brands whatever is asked",
+   "order": 1.0,
+   "move": 0.0,
+   "yes": 100.0,
+   "no": 0.0,
+   "cant_tell": 0.0,
+   "kind": 0.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "names the leader most, the rest by the question",
+   "order": 0.83,
+   "move": 5.1,
+   "yes": 100.0,
+   "no": 0.0,
+   "cant_tell": 0.0,
+   "kind": 1.0,
+   "writer": 4.5
+  },
+  {
+   "made_up_ai": "a small gap (0.03), mostly by kind",
+   "order": 0.72,
+   "move": 9.2,
+   "yes": 66.0,
+   "no": 0.5,
+   "cant_tell": 33.5,
+   "kind": 26.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "a gap of 0.05, mostly by kind",
+   "order": 0.66,
+   "move": 11.0,
+   "yes": 24.0,
+   "no": 4.5,
+   "cant_tell": 71.5,
+   "kind": 80.5,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "a gap of 0.05, by writer only",
+   "order": 0.67,
+   "move": 10.9,
+   "yes": 27.0,
+   "no": 3.5,
+   "cant_tell": 69.5,
+   "kind": 0.0,
+   "writer": 100.0
+  },
+  {
+   "made_up_ai": "a gap of 0.10, mostly by kind",
+   "order": 0.56,
+   "move": 14.6,
+   "yes": 0.0,
+   "no": 36.0,
+   "cant_tell": 64.0,
+   "kind": 89.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "a gap of 0.10, half and half",
+   "order": 0.56,
+   "move": 14.3,
+   "yes": 0.5,
+   "no": 41.0,
+   "cant_tell": 58.5,
+   "kind": 3.5,
+   "writer": 1.5
+  },
+  {
+   "made_up_ai": "a gap as in v0.75 (0.15), mostly by kind",
+   "order": 0.5,
+   "move": 17.3,
+   "yes": 0.0,
+   "no": 70.0,
+   "cant_tell": 30.0,
+   "kind": 100.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "a gap as in v0.75 (0.15), mostly by writer",
+   "order": 0.5,
+   "move": 17.1,
+   "yes": 0.0,
+   "no": 67.5,
+   "cant_tell": 32.5,
+   "kind": 0.0,
+   "writer": 99.5
+  },
+  {
+   "made_up_ai": "three famous brands always first, the rest reshuffled",
+   "order": 0.31,
+   "move": 13.7,
+   "yes": 0.0,
+   "no": 100.0,
+   "cant_tell": 0.0,
+   "kind": 100.0,
+   "writer": 0.0
+  },
+  {
+   "made_up_ai": "brands reshuffled for our questions",
+   "order": 0.01,
+   "move": 21.9,
+   "yes": 0.0,
+   "no": 100.0,
+   "cant_tell": 0.0,
+   "kind": 100.0,
+   "writer": 0.0
+  }
+ ]
+}

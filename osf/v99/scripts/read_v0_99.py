@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""read_v0_99.py -- which of a category's listed brands an answer names. Rules only: section 3 of the registration, step by step.
+The accepted spellings are prereg/spellings_v0_99.csv, plus data/joins_v0_99.csv if one was written before the score."""
+import csv
+import re
+import unicodedata
+from collections import defaultdict
+
+import config_v0_99 as K
+
+DASH = dict.fromkeys(map(ord, "\u2010\u2011\u2012\u2013\u2014\u2015\u2212"), "-")
+QUOTE = dict.fromkeys(map(ord, "\u2018\u2019\u201b\u02bb\u02bc\u02bd\u2032\u0060\u00b4"), "'")
+GONE = dict.fromkeys(map(ord, "\u00ad\u200b\u200c\u200d\u2060\ufeff\u2122\u00ae\u00a9\u2120\u00b9\u00b2\u00b3*_~"), None)
+SPACE = dict.fromkeys(map(ord, "\u00a0\u2007\u2009\u200a\u202f\t"), " ")
+MARK = re.compile(r"^[\s>|#\u2022\u25cf\u00b7+\u2705-]*(?:\(?\d{1,2}\s?[.):|]\s*)?[\s\u2022\u00b7+-]*")
+CUT = re.compile(r"\s-+\s|\s-+$|[:(\[|]|\s=>|\s->|\s\u2192")
+NUMBERED = re.compile(r"(?:^|(?<=[\s,;]))\d{1,2}[.)]\s+")
+COMMA = re.compile(r",(?!\d{3})")                                  # the comma of "33,000ft" doesn't part two names
+SENTENCE = set("is are was were has have they there here if you will would should because which depends sorry".split())
+LONG = 8
+
+
+def plain(s):
+    s = str(s).replace("&amp;", "&").translate(DASH).translate(QUOTE).translate(GONE).translate(SPACE).replace("\u00f8", "o").replace("\u00d8", "O").replace("\u00e6", "ae")
+    return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).translate(QUOTE)
+
+
+def words(s):
+    """Small letters and figures. An apostrophe closes up (Levi's: levis), "&" is "and", any other sign ends a word."""
+    return re.findall(r"[a-z0-9]+", plain(s).lower().replace("'", "").replace("&", " and "))
+
+
+def key(s):
+    """What two spellings are compared by: the words with nothing between them, without a "the" in front."""
+    w = words(s)
+    return "".join(w[1:] if w[:1] == ["the"] and len(w) > 1 else w)
+
+
+_CACHE = {}
+
+
+def table():
+    """{category: {key: brand}}"""
+    if not _CACHE:
+        t = defaultdict(dict)
+        for f in (K.PREREG / "spellings_v0_99.csv", K.DATA / "joins_v0_99.csv"):
+            if f.exists():
+                for r in csv.DictReader(f.open(encoding="utf-8")):
+                    t[r["category"]][key(r["spelling"])] = r["brand"]
+        _CACHE.update(t)
+    return _CACHE
+
+
+def lines(text):
+    """The lines of an answer that may hold a name."""
+    t = re.sub(r"\[([^\]\n]*)\]\([^)\n]*\)", r"\1", str(text))
+    t = plain(re.sub(r"https?://\S+", " ", t))
+    ls = [x.strip() for x in t.splitlines() if re.search(r"[A-Za-z0-9]", x)]
+    if len(ls) <= 2:
+        one = max(ls, key=len, default="")
+        if len(NUMBERED.findall(one)) >= 2:                       # "1. A 2. B 3. C"
+            ls = [x for x in NUMBERED.split(one) if x.strip(" ,;")]
+        elif len(COMMA.findall(one)) >= 2:                                # "A, B, C, D and E"
+            ls = COMMA.split(one.split(":")[-1])
+            last = ls.pop().strip()
+            ls += [last[4:]] if last.startswith("and ") else last.split(" and ", 1)
+    return ls
+
+
+def brand(line, t):
+    """The listed brand that opens the line, or "" (another name), or None (no name at all)."""
+    x = MARK.sub("", line, count=1).strip()
+    if x.endswith(":"):
+        return None
+    x = CUT.split(x)[0].strip(" .,;\"\u201c\u201d'")
+    for y in (x, re.sub(r"'[sS]\b(?!.*'[sS]\b)", "", x)):          # a second try without the last possessive: "Samsonite's"
+        w = words(y)
+        w = w[1:] if w[:1] == ["the"] and len(w) > 1 else w
+        for n in range(len(w), 0, -1):                             # the longest spelling that opens the line
+            b = t.get("".join(w[:n]))
+            if b is not None and len(w) <= LONG and not SENTENCE & set(w[n:]):
+                return b
+    w = words(x)
+    return None if not w or len(w) > LONG or SENTENCE & set(w) else ""
+
+
+def names(text, category):
+    """The listed brands of an answer, each once, in order."""
+    out = []
+    for x in lines(text):
+        b = brand(x, table().get(category, {}))
+        if b and b not in out:
+            out.append(b)
+    return out
+
+
+def others(text, category):
+    """Lines with a name that no spelling opens, for the check before the score."""
+    return [MARK.sub("", x, count=1).strip() for x in lines(text) if brand(x, table().get(category, {})) == ""]

@@ -1,0 +1,57 @@
+{
+ "rows": [
+  {
+   "part": "main",
+   "calls": 2304,
+   "usd": [
+    18.05,
+    24.27,
+    40.47
+   ]
+  },
+  {
+   "part": "bare",
+   "calls": 96,
+   "usd": [
+    0.75,
+    1.01,
+    1.69
+   ]
+  },
+  {
+   "part": "extra",
+   "calls": 468,
+   "usd": [
+    3.67,
+    4.93,
+    8.22
+   ]
+  }
+ ],
+ "by_model": {
+  "claude-fable-5-2": [
+   3.06,
+   7.17,
+   12.05
+  ],
+  "gpt-6-astra": [
+   4.68,
+   5.54,
+   10.04
+  ],
+  "gemini-4-carbon": [
+   14.72,
+   17.49,
+   28.3
+  ]
+ },
+ "from_v0_80_s_bill": false,
+ "total": {
+  "low": 22.47,
+  "expected": 30.21,
+  "high": 50.38,
+  "central": 30.21
+ },
+ "pause_usd": 34.0,
+ "hard_stop_usd": 40.0
+}

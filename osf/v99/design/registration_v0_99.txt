@@ -1,0 +1,246 @@
+# AIAS™ Presence Measurement Protocol: Pre-Registration v0.99 (do our questions match what people type?): three AI models get the words of real shoppers, the same needs said by an AI, and our own questions
+
+**Revision r1, draft of December 25, 2026.** No model has been asked anything for this study.
+
+Pablo Ulpiano González Castro
+School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
+Third System™ (research entity; data archive and methodology venue; independent of the School of Visual Arts)
+Correspondence: pablou@pablou.com · pablou.com
+ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
+
+| Field | Value |
+|---|---|
+| Question | Do the brands that AI names for our questions come in the same order, and about as often, as for the words that shoppers typed? |
+| People's words | {NSEARCH} US searches on Amazon, word for word, drawn by chance from {NUSABLE} usable ones |
+| Categories | {CATLIST} |
+| Calls | {NPROBES} questions to three models, one answer each, {NCALLS} calls |
+| Models | Claude Fable 5.2, GPT-6 Astra, Gemini 4 Carbon. Web search off |
+| Cost | {EXPECTED} expected, {HIGH} in the high case. The calls pause at $34 and never pass $40 |
+| Dates | December 27, 2026 to February 28, 2027 (US Central), after v0.80 is scored, all calls within 72 hours of the first |
+| Lock | Tag `v0.99-prereg-r1` on origin, then an anchor file and a deposit at OSF `ec6wh`, folder `v99`, before the first call |
+
+---
+
+## §0 Plain summary
+
+Every score of brands in AI answers rests on a list of questions, and somebody has to write that list. In v0.75 the choice of questions moved the typical brand by 21 points, and all of those questions were written by AI models. So one thing is missing: the words of people.
+
+We found no public file, open to a company, with enough of what people type into an AI when they shop. The nearest one holds what US shoppers typed into Amazon's search box. We take {NPEOPLEALL} of these searches for the main test, give them to three AI models, and do the same with 24 questions of our own in each category.
+
+Searches are short and mostly name a feature or a buyer ("waterproof jackets for men"). Our questions are mostly about budgets, occasions and situations. If the two lists give different brands, the reason could be what is asked for or who wrote it. So there is a third list: 24 of the searches, said again as a sentence by an AI. It shares the need with the shoppers and the kind of writer with us.
+
+**The study says what shoppers' words bring up. It can't say what people ask an AI.**
+
+## §1 Why this design
+
+**What was turned down.**
+
+| Source or design | Why |
+|---|---|
+| Public chat logs (WildChat, Arena) | Read on December 25, 2026: about eight usable questions in skincare, one in spirits, none in makeup, hotels or car insurance |
+| LMSYS-Chat-1M, MS MARCO, ORCAS, GooAQ, InsuranceQA | Their terms rule out publishing the questions or commercial use |
+| The widened margin of v0.75 as the main test | It holds 89% of brands even when their names are shuffled, so nearly everything passes. It is printed beside the result |
+| Our questions against people's words alone | It would mix what is asked for with who asks |
+
+**Three simple explanations, and what happens to each.**
+
+| If the AI only ... | What happens here |
+|---|---|
+| names well-known brands, whatever is asked | The answer is yes, and rightly so: then the question list doesn't matter. The result without the three most named brands is printed |
+| keeps a few giants on top and reshuffles the rest | The order fails, and the answer is no (§5) |
+| answers at random | The order is near zero, and the answer is no |
+
+**What a no wouldn't tell.** A search often names one item ("brown mascara"), and our questions ask for brands of the whole category. An AI may name makers of mascara for the first and makers of everything for the second. That is a real difference between the two kinds of question, and it counts as one. It doesn't show that either list is wrong.
+
+**Known before this text.** The drafter, an AI, had read v0.75's results, the 40 random searches a category of the design and then all the searches, and v0.80's questions. No answer of v0.80 existed when the searches, the sentences, the rules and the bars were fixed (December 25, 2026).
+
+## §2 Design
+
+### §2.1 The searches
+
+**Source.** The Shopping Queries Dataset that Amazon published in 2022 (Apache License 2.0; `prereg/inputs/README_searches.md`): 97,345 different US searches. Amazon picked searches that its engine found hard and dropped those it answered perfectly. It gives no dates and no user numbers.
+
+**The rule for a usable search**, applied to all {NFOUND} searches that a category's words bring up:
+
+1. It asks for the category's product. Jeans: no jackets, shorts, skirts or jeggings. Makeup: what is put on the face, eyes or lips, no tools, bags, mirrors, removers, stage or toy makeup. Outdoor jackets: it names weather, a season, a material against weather or an activity outdoors; no fashion, uniform or office jackets. Skincare: for the skin of face, body or hands; no devices, drugs taken by mouth or patches for other uses. Mattresses: for a bed; no toppers, air, crib, camping or futon mattresses. Cookware: for the stove; no bakeware, electric pots, tea or coffee pots. Luggage: bags for a trip; no tags, locks, sports or toilet bags. Shampoo: for people's hair.
+2. It names no brand, store, person or product line.
+3. It can be understood. Typing errors stay. Searches in another language are out.
+4. No other usable search has the same words (order, plural, "size" and small words aside).
+5. It holds nothing about a person that could be found, and no word that insults a people.
+
+169 searches that come from another set with stricter terms were left out before. A program applied what words can decide. An AI read the rest, and read the usable ones again. It also looked through what the program had dropped as another product and put mistakes back, except in skincare, where usable searches may therefore be missing. `prereg/searches_read_v0_99.csv` gives the decision for each search by Amazon's number, without its text, and `design/select_searches_v0_99.py` repeats the program's part. No person checked the reading.
+
+{USABLE_TABLE}
+
+**The draw.** The usable searches of a category stand in the order of the SHA-256 of "990001|" and Amazon's number. The first 48 are used, and the first 100 in jeans, makeup and outdoor jackets.
+
+**What people's words are like here.** By a printed rule on words (`build_v0_99.py`, `KINDS`), the {NPEOPLEALL} searches of the main test are: {KINDS}. No search says "popular". So nothing can be said here about people's questions of the kinds that are missing.
+
+### §2.2 The sets
+
+| Set | Kind | Writer | Questions a category |
+|---|---|---|---|
+| People | features and buyers | Amazon shoppers, word for word | 48 |
+| Twins | the needs of the first 24 of the 48 | Claude, as a sentence | 24 |
+| Ours | budgets, occasions, situations | v0.80's grid, an OpenAI model, a Google model; 8 each | 24 |
+| Bare | the first 4 of the 48, without a question | Amazon shoppers | 4 |
+| More | 52 further searches in jeans, makeup and outdoor jackets | Amazon shoppers | 52 in three categories |
+
+- **People against twins** is the writer. The need is the same.
+- **Twins against ours** is the kind. AI wrote both, though the makers aren't the same ones.
+- **People against ours** holds both. It is the question of a client.
+
+**The twins** keep the product and every condition of the search and add none. A size or a spelling is written out. All are in `prereg/twins_v0_99.csv`.
+
+**Ours** are v0.80's questions, word for word: from each of the three writers, the first 8 of 12 in the order of the SHA-256 of "990001|" and the number of the question.
+
+**The words around them.** People, twins and more: the search or the sentence, then "{ASK} {ENDING}" Bare: the search, then the same without the question. Ours end as they did in v0.80, with the country and "Name five, one per line, names only."
+
+Examples, number 7 of each set in outdoor jackets:{EXAMPLES}
+
+### §2.3 The brands
+
+For each category the 24 brands named in the most answers of v0.80's four main sets; of equals, the first in the alphabet, compared as in §3. The list is fixed before our first call. v0.80 used other questions, apart from the 24 a category that are asked again here, and another day. {BRANDS}
+
+### §2.4 Size
+
+{SIZE}
+
+### §2.5 Models and order
+
+`claude-fable-5-2` (batch), `gpt-6-astra`, `gemini-4-carbon`: vendor defaults, 16,384 output tokens at most, no system prompt, search off, each question a new conversation. All three are needed. If one isn't served, the study waits, and none is swapped in. An answer counts if the model that served it is the one asked for or a dated version of it.
+
+First the main sets in one random order (seed 990002), then the bare searches, then the further ones. The further ones start only with $8 or more left under the $40.
+
+## §3 Reading an answer
+
+A program finds the listed brands by the spellings in `prereg/spellings_v0_99.csv`. No model and no person codes an answer.
+
+1. Accents, capitals, bold marks and trademark signs don't matter. An apostrophe closes up (Levi's is "levis"), "&" is "and", and any other sign ends a word. Spellings are compared without the spaces between their words and without a "the" in front, so "J.Crew", "J. Crew" and "JCrew" are one.
+2. Web addresses are dropped, and the words of a link are kept. The answer is cut into lines. If it has one or two lines, the longer one is cut at its numbers ("1. A 2. B") if it has two or more, and otherwise at its commas, and the last piece at its first " and " too, if it has two commas or more (a comma before three figures, as in "33,000ft", isn't one); in that case only what follows its last colon counts.
+3. List marks and a list number in front of a line are dropped. A line that ends with a colon names nobody. A line is cut at a colon, a bracket, a bar, an arrow or a dash with spaces around it.
+4. The longest accepted spelling that opens the line is the brand ("Levi's 501" is Levi's). If none does, the line is tried again without its last "'s". A line that still has more than eight words after the cut names nobody. Neither does a line in which one of these words follows the spelling: {STOPWORDS}.
+5. Each brand counts once an answer. An answer without a listed brand stays in the count.
+
+After the collection and before the score, the lines that no spelling opens are printed in the order of the alphabet, without counts. If one is another spelling of a listed brand, it is written in `data/joins_v0_99.csv` and in `DEVIATIONS.md`, and committed before the score.
+
+## §4 The rule
+
+**The share of a brand** in a set: for each question the share of the three models that name it, then the mean over the questions. A question counts if all three models answered it.
+
+**Order.** In each category, Spearman's rank correlation of the 24 shares in two sets. Equal shares (to nine decimals) share a place. If all shares of a set are equal, it is 0.
+
+**Typical move.** In each category, the median distance of the two shares, over the brands whose two shares are 10% or more on average. If there is no such brand, it is 0.
+
+**Gap.** In each category, over the 24 brands: the sum of the squared distances of the two shares, less the part that chance in the questions explains, divided by twice the sum of m(1 - m), where m is the mean of the two shares. The part by chance is, for each brand, the variance over the questions of the first set divided by their number, plus the same for the second (variances divide by n - 1). For people against twins the questions go in pairs, so it is the variance of the paired differences divided by the number of pairs. If that sum is zero, the gap is 0. A gap can come out below zero.
+
+**Interval.** All figures are means over the categories, with Student's 95% interval over the categories. No label uses a random draw after the calls.
+
+**MAIN `H_Stand_In`: people against ours.**
+
+| Label | Rule |
+|---|---|
+| YES | The order is 0.70 or more with a lower end above 0.50, and the typical move is 15 points or less |
+| NO | The upper end of the order is under 0.70, or the lower end of the typical move is over 15 points |
+| CAN'T TELL | Anything else, or too few answers |
+
+The bars are choices, made before any answer. Two lists that differ by chance alone reach only about {CEILING} in made-up tests, because 48 and 24 questions leave chance in. The study's own chance level is printed beside the result: people's and our questions mixed and dealt into two sets 200 times.
+
+**SECOND: kind or writer?** In each category, the gap of twins against ours less the gap of people against twins. KIND if the whole interval is above zero, WRITER if it is below, otherwise CAN'T TELL. For people against twins only the first 24 searches count, in pairs.
+
+**THIRD: which of v0.80's four sets is nearest?** The gap between people's words here and each of v0.80's four sets of 12 (the grid, Claude's, OpenAI's, Google's), from v0.80's own answers, read again by §3. The nearest is the set with the smallest mean gap (of equals to nine decimals, the first in the alphabet). It is named only if the interval of its lead over the second is above zero. Nothing is compared if our 24 questions moved by more than 5 points (typical move) between v0.80's day and this one.
+
+**Described only.** v0.75's widened margin, 1.96 × √(p(1 - p) × (0.559 × (1/48 + 1/24) + 2 × 0.149)): the share of brands inside it, and the same with our brands shuffled. If the two are within 10 points, no text says that the margin works. The result without the three brands most named in v0.80, and without each model; if the label changes, the text says so. Every category. Bare searches against the same with our question, and searches against their twins: of the listed brands that either answer names, the share that both name. In the three categories with 100 searches, the first 50 against the other 50, and how many pairs of brands 100 searches tell apart. These are left out in a category with under 90 usable ones. Each brand.
+
+**Missing answers.** A category counts if every model answered 90% or more of its main questions. With eight categories at least six are needed, and with six at least five; otherwise the label is CAN'T TELL and no figure is interpreted.
+
+These are three tests, and no correction is made. The main one carries the title.
+
+## §5 What simpler AIs would do
+
+Made-up AIs answered the three sets, and the study's own rules read them (`made_up_ais_v0_99.py`, {WORLDS} studies a row, 40 brands a category). Rates and gaps are invented. How much a brand moves from question to question comes from v0.75, a bit more for people's words by a guess. In v0.75 two lists of different kinds were about 0.15 apart.
+
+{WORLDS_TABLE}
+
+**What it can see.** With no gap the answer is yes in {P_NONE}% of studies. With a gap as large as in v0.75 it is no in {P_BIGK}% or {P_BIGW}%, by its cause, and yes in none. In between it often can't tell: with a gap of 0.10 the answer is no in {P_TENK}%, and with 0.05 it is mostly "can't tell".
+
+**Where it can mislead.** With a real gap of 0.05 a yes still comes up in about {P_FIVE}%. So a yes means "roughly" and never "the same". When kind and writer have no part at all, one of them is still named in up to {P_FALSE}%.
+
+**The nearest set.** {NEAR}
+
+**With six categories** (§2.4) the same rows give yes in {S_NONE}% with no gap, and no in {S_BIGK}% and {S_BIGW}% with gaps as in v0.75.
+
+## §6 What each ending says
+
+| Ending | Text |
+|---|---|
+| YES | {T_YES} |
+| NO | {T_NO} {W_ORDER} Or: {W_MOVE} Or: {W_BOTH} |
+| CAN'T TELL | {T_CANT} |
+| Too few answers | {T_FAULT} |
+
+Beside every ending except the last stand two sentences, one from each group:
+
+- {K_KIND}
+- {K_WRITER}
+- {K_CANT}
+
+- {N_CLAIM} The writer is one of: {WRITERS}.
+- {N_NONE}
+- {N_MOVED}
+
+Every ending carries this: "{LIMIT}"
+
+**What a brand manager can do with it.** *Yes:* a figure from questions like ours says roughly what shoppers' words would give in these categories. *No:* a figure belongs to its list of questions, so ask any supplier who wrote the list and what it asks for. *Can't tell:* nothing new, and the list of questions stays an open point. **What we do with it.** *No* means that these 24 questions a category aren't used by themselves for a score. *Yes* removes one objection to them, for these categories and this form of answer.
+
+## §7 Cost and spending stop
+
+{COST_TABLE}
+
+{COST_SOURCE} Before each request the script sets aside its worst case. It pauses at $34, goes on only with the author's word, and sends nothing that could take the total past $40, repeats included. The high case is over that limit, so the main sets come first. If the money ends inside them, the rule for missing answers applies.
+
+## §8 Declarations
+
+**Conflict of interest.** I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research. v0.80's registration, §8, lists ties with brands in these categories and with the makers of the three models.
+
+**The makers of the models.** Claude, made by Anthropic, prepared this study, wrote the twins and gives a third of the answers. An OpenAI model and a Google model wrote a third of our questions each, and models of both makers answer. The answers are read by rules, and the result is also given without each model.
+
+**Amazon.** The searches come from a public file of Amazon, which had no part in this study. Amazon sells products under brands of its own in some of these categories.
+
+**Financial interests.** The author is employed by Samsung Electronics America. Third System, his research entity, began offering paid brand diagnostics based on the AIAS measure in December 2026. A yes would help to sell them.
+
+**No early use.** Nothing from this study is shown to a client or used in a sales text before the paper, the answers and the results are public.
+
+**Funding.** Self-funded. **Ethics.** Not applicable; no human subjects. The searches are published data without user numbers.
+
+**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, read the searches, and wrote the twins, the scripts and the tests. The author takes responsibility for the publication.
+
+## §9 Limits
+
+1. Nobody in this study asked an AI. A search box teaches people to type few words, and an AI invites more.
+2. Amazon chose the searches, and left out the easy ones. They say nothing about how often a thing is searched for.
+3. Different searches are treated as different people. The file can't prove it.
+4. Two searches with nearly the same words both count ("rain jacket women", "women raincoat"). The variance over questions takes them as separate.
+5. Services such as hotels and insurance aren't in the file, so nothing is said about them.
+6. The twins were written by one AI model, and our questions by two others and a rule built on an AI's words. So "the writer" here means shoppers against Claude, and "the kind" also holds what is left of the difference between AI writers.
+7. The searches were read by one AI, in one session. Another reader would drop or keep some.
+8. The list of brands comes from v0.80's questions, 24 of which are asked again here. Brands that only shoppers' words bring up aren't on it, which makes the two lists look more alike than they are.
+9. Asking for five names cuts off the sixth.
+10. Three models, one sitting, US English, developer services, no web search. The apps may answer differently.
+
+## §10 Order of events
+
+1. The searches, the twins, the questions, the rules and the scripts: December 25, 2026, before v0.80's first answer.
+2. A separate review, with a scoring program written blind from §3 and §4.
+3. v0.80 is scored and public. Then one program copies its answers, fixes the brands, the spellings and the size (`inputs_v0_99.py`), and fills in §2.3, §2.4 and §7.
+4. The author's yes, and the lock.
+5. The collection, within 72 hours of the first call. The lines without a known spelling, then the score, once. The other scorers repeat it.
+
+**Stopping rule.** Only the time and the money. After the tag nothing in `prereg/` or `scripts/` changes. Later changes are dated entries in `DEVIATIONS.md`, and anything computed beyond this text is called post hoc. The result is published whatever it is.
+
+## §11 Sources
+
+- Reddy, C. K., Màrquez, L., Valero, F., Rao, N., Zaragoza, H., Bandyopadhyay, S., Biswas, A., Xing, A., & Subbian, K. (2022). Shopping queries dataset: A large-scale ESCI benchmark for improving product search. arXiv:2206.06588. Data: https://github.com/amazon-science/esci-data (read December 25, 2026).
+- v0.75 and v0.80 of this program: OSF `ec6wh`, folders `v75` and `v80`.
+
+**Change log.** r1, December 25, 2026: first text.
