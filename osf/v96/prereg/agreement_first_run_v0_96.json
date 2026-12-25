@@ -1,0 +1,37 @@
+{
+ "scope": {
+  "tests": 258,
+  "same": 258,
+  "share": 1.0,
+  "kappa": 1.0
+ },
+ "outcome": {
+  "tests": 228,
+  "same": 228,
+  "share": 1.0,
+  "kappa": 1.0
+ },
+ "expected": {
+  "tests": 258,
+  "same": 191,
+  "share": 0.74,
+  "kappa": 0.477
+ },
+ "known": {
+  "tests": 258,
+  "same": 192,
+  "share": 0.744,
+  "kappa": 0.437
+ },
+ "kind": {
+  "tests": 258,
+  "same": 199,
+  "share": 0.771,
+  "kappa": 0.573
+ },
+ "label_found": {
+  "by_either": 91,
+  "by_both": 48,
+  "same_label": 38
+ }
+}
