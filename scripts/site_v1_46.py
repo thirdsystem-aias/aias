@@ -43,7 +43,7 @@ def entries(res):
         value = f("{{ratio}} (95% interval {{ci}})")
         s = P.small(res) if h == "F" else ""
         gate = f(" ".join([reg[h], *([] if h == "C" else [C.PLAIN]), *([C.WHY[P.why(res)]] if h == "U" else []), *([{"less": "The whole range is below 1, so share of mentions moves a little less.", "more": "The whole range is above 1, so share of mentions moves more."}[s]] if s else []),
-                           "Share of mentions tells apart {{sep_mentions}} of the pairs of brands, and share of answers {{sep_share}}.", *(["Run {{n_sides}} other ways, the figure lies on the other side of the bar {{elsewhere}}."] if res.elsewhere else []), "Without headphones and cars it's {{tied}}.", reg["ALONE"]]))
+                           "Share of mentions tells apart {{sep_mentions}} of the pairs of brands, and share of answers {{sep_share}}.", *(["Run {{n_sides}} other ways, the figure lies on the other side of the bar in {{n_else}} of them: {{elsewhere}}."] if res.elsewhere else []), "Without headphones and cars it's {{tied}}.", reg["ALONE"]]))
     e = {"note": ("MADE-UP TEST. NOTHING HERE IS A RESULT. " if res.madeup else "") + "DRAFT, not yet approved by the author. Copy into a site branch only after his yes. Every TO_FILL is open.",
          "plain.json": {T.STUDY: {"found": f(FOUND[h]), "short": short, "ind": list(V.NAMES.values())}},
          "study-results.json": {T.STUDY: {

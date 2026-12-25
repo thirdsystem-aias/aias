@@ -22,7 +22,7 @@ STAND = {
     "X": OPENING + "Too few categories had enough brands, so our test can't say.",
 }
 MARKS = ("listed brands get.", {"C": "brands stand.", "F": "our bar.", "U": "for a no.", "X": "can't say."})
-NUMBERS = [("{{ratio}}", "", "How far share of mentions moves where share of answers moves 1", "It could be {{ci}}. Our bar was 0.90"),
+NUMBERS = [("{{ratio_big}}", "", "How far share of mentions moves where share of answers moves 1", "{{ratio_note}}"),
            ("{{sep_mentions}}", "", "Pairs of brands that share of mentions tells apart", "Share of answers: {{sep_share}}"),
            ("{{less}}", "of {{n}}", "Categories in which share of mentions moves less", "No category is a test by itself")]
 NUMBERS_X = [("{{n}}", "of 8", "Categories with enough brands", "Our rule asks for six"), ("1,584", "", "Answers we counted again", "All public before this study"), ("2", "", "Sets of questions in each category", "Put to the same three AI models")]
@@ -41,7 +41,7 @@ WITHIN = "**Another count.** Share within each answer ran level with share of me
 WITHIN_END = {"better": "It moved less than share of mentions.", "level": "The two are level again.", "worse": "It didn't do better than share of mentions."}
 WITHIN_FEWER = " It also tells apart over three points fewer pairs than share of answers."
 BY = "**Categories differ.** The figure is lowest for {{top}} ({{top_ratio}}) and highest for {{bottom}} ({{bottom_ratio}})."
-ELSE = "**Some choices matter.** We ran the numbers {{n_sides}} other ways. The figure lies on the other side of our bar {{elsewhere}}."
+ELSE = "**Some choices matter.** We ran the numbers {{n_sides}} other ways. The figure lies on the other side of our bar in {{n_else}} of them: {{elsewhere}}."
 FEW = "**Undetermined.** Only {{n}} of the eight categories have enough brands, and our rule asks for six. The figures from those that are left are public, and we draw nothing from them."
 ORDER = "**The order stays.** Share of mentions divides every brand in a set by the same number, so it can't change who's ahead of whom."
 

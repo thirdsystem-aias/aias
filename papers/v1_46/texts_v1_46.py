@@ -53,7 +53,7 @@ SEVEN = {
 }
 SIDES = {
     True: "The figure stays on the same side of 0.90 in all {{n_sides}} variations.",
-    False: "The figure lies on the other side of 0.90 {{elsewhere}}. These figures carry no verdict.",
+    False: "The figure lies on the other side of 0.90 in {{n_else}} of the {{n_sides}} variations: {{elsewhere}}. These figures carry no verdict.",
 }
 FEW = "The rule asks for at least six categories, and {{n}} have five brands or more that reach 5%. The result is therefore undetermined, whatever the figures are. The scorer also works out figures from the categories that are left. They are in the public file of results, and this paper does not interpret them."
 

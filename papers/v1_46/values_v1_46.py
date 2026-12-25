@@ -95,9 +95,8 @@ class Result(T.Values):
     def main(self):
         m = self.m
         self.set("ratio", m["ratio"], fig(m["ratio"]), "main.ratio"), self.set("ci", [m["low"], m["high"]], f"{fig(m['low'])} to {fig(m['high'])}", "main.low, main.high")
-        gain = 1 - m["ratio"]
-        self.set("gain", gain, safe(100 * abs(gain), 0, (10, 0)) + "%", "1 less main.ratio")
-        self.less = gain > 0
+        big = fig(m["ratio"]) if len(fig(m["ratio"])) < 6 else safe(m["ratio"], 3)                    # the big number of the brief has room for five signs
+        self.set("ratio_big", m["ratio"], big, "main.ratio"), self.set("ratio_note", m["ratio"], f"It could be {self.val['ci']}. Our bar was 0.90" if big == fig(m["ratio"]) else f"More exactly {fig(m['ratio'])}. Our bar was 0.90", "main.ratio")
         s = m["separates"]
         self.set("sep_share", s["share"], safe(100 * s["share"]) + "%", "main.separates"), self.set("sep_mentions", s["mentions"], safe(100 * s["mentions"]) + "%", "main.separates")
         loss = self.loss = s["share"] - s["mentions"]
@@ -116,7 +115,7 @@ class Result(T.Values):
     def beside(self):
         self.sides = [(SIDES[k], x) for k, x in self.v["beside"].items()]
         self.elsewhere = [n for n, x in self.sides if "ratio" not in x or (x["ratio"] <= BAR) != (self.m["ratio"] <= BAR)]
-        self.set("elsewhere", self.elsewhere, T.words(self.elsewhere), ADDED["elsewhere"]), self.set("n_sides", len(self.sides), T.count(len(self.sides)), "beside")
+        self.set("elsewhere", self.elsewhere, "; ".join(self.elsewhere), ADDED["elsewhere"]), self.set("n_else", len(self.elsewhere), len(self.elsewhere), ADDED["elsewhere"]), self.set("n_sides", len(self.sides), T.count(len(self.sides)), "beside")
         t = self.v["beside"]["without headphones and cars"]
         self.set("tied", t.get("ratio"), "no figure" if "ratio" not in t else f"{fig(t['ratio'])} ({fig(t['low'])} to {fig(t['high'])})", "beside, without headphones and cars")
 
