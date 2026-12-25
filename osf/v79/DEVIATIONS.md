@@ -103,3 +103,38 @@ Another session of Claude (Opus 5.6), which had written none of the kit, compare
 **December 24, 2026, US Central, before the lock.** The author was given a short description of the study (what it asks, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $24 at most and to that conflict text. At 10:12 he answered for this study and five other requests together: "All these look good". That is recorded as his yes, so the pause at $20 is approved in advance.
 
 At 10:28 he answered a question about interests. Neither he nor his immediate family holds shares, stock awards or a pension in Johnson & Johnson, Kenvue, Kimberly-Clark, a maker of the models or another brand that the program measures, and none of them has a paid role there. His job at Samsung Electronics America is stated in §8.
+
+## Entry 6 (after the lock, before the gate, 2026-12-24): a second scorer, the texts for every outcome, and forms of a name that the reader misses
+
+**When.** Written on December 24, 2026, after pull 1 and before pull 2. The gate hasn't been read and no AI has been asked. The session that wrote this opened no search number. No locked file, question, rule or bar changes.
+
+**A second scorer.** A separate session of Claude (Opus 5.6) wrote a program from the registration's text, the format of the files and the names of the scorer's functions. It hadn't opened the scorer, the gate's code or the reader. It had seen the printed result of a made-up rehearsal. It is the same model that wrote the study, so it may share its blind spots. The program joins the searches, reads the gate, reads the names in the answers and runs the seven tests by itself. On 12 made-up studies it gave the gate's result every time. With its own readings it gave the same seven verdicts in seven of the eight that were scored. In the other, two secondary tests came out otherwise (`H_Cheap` FALSIFIED and `H_Searched` CONFIRMED, both UNDETERMINED in the locked scorer). The text leaves these places open:
+
+| Place in the text | Second scorer, own reading | Locked scorer |
+|---|---|---|
+| The interval that "leaves out one brand at a time" | 1.96 standard errors; a question's mean stays when one of its brands leaves | the t value; the mean moves. These intervals are wider |
+| The place of a brand "from 0 to 1" | (rank - 1) / (n - 1) | (rank - 1/2) / n |
+| "A question where some model gives under 80%" | over four wordings | over the three wordings of the naming rate |
+| "The first five or ten different names" | a repeated name outside the list counts once | it counts each time |
+
+The locked scorer decides. With its four readings the second scorer gives the same figures to 0.001. The first version was then corrected: it stopped with an error when a question had no answers left, and it misread names in some of the kit's 105 awkward answers. It now reads 104 of them right, and gives the published codes on 300 answers of v0.73. It runs on the gate and on the result before any text is written. If a verdict differs, everything stops, and the next entry says why. If its own readings give another verdict, the paper says so.
+
+**One registered sentence is left out in one case.** If an AI gives under 90% of its answers, every test is UNDETERMINED. The locked program could then still add that a link "runs the other way". The report, the page and the paper leave that sentence out in this case, because with so few answers no test is read. The file `outcome_v0_79.md` stays as the program writes it.
+
+**The texts.** The report, the study page and the paper were written for every outcome: the four stops of the gate, a study that is never run, too few answers from an AI, and the nine pairs of the two main tests with each result of the others. A program picks them by the labels and fills in the figures. The files will be published with the paper. Their SHA-256 checksums:
+
+| File | SHA-256 |
+|---|---|
+| `papers/v0_79/checks/second_scorer_as_first_written.py` | `3b0bcb9522ba5194ee160ccdfe0c1a46b3c96849de510a871bfb0f146ac505fd` |
+| `papers/v0_79/checks/second_scorer_v0_79.py` | `ff8fed1b3e692dac2c41a8f8d0205a1863edb8f1e412967ad0dede3c04fd7d6b` |
+| `papers/v0_79/values_v0_79.py` | `c0af3a43087004635569816172c41b4dacb22c000f0bf766e63d6771784ea771` |
+| `papers/v0_79/readout_v0_79.py` | `406c00dcb90ca1b05471c93bd3c29fbd6411aba51b016f63d1fa01c839024c47` |
+| `papers/v0_79/paper_texts_v0_79.py` | `bea6c19bafad4fa811282405c026511e89cd140281373de746e7129173f87a43` |
+| `papers/v0_79/fill_v0_79.py` | `110c6a643ca56c4be437a8b0572e45d4d3de6306102291f177bd9258687342f3` |
+| `reports/build_brief_v0_79.py` | `6e8620a5de5142e39ad2755d5a0b23ad78649189c7dc617425cc3b7937c67505` |
+
+**Forms of a name that the reader misses.** Another session of Claude (Opus 5.6) tested a copy of the locked reader with made-up answers. It doesn't recognize most names with a possessive 's: "Kroger's" counts as a name outside the list. Names that count only when nothing follows them (Gap, Marriott and others) are also missed if a long or short dash follows without a space. A name written as a link or wholly in brackets is dropped, and a raised footnote number hides the name before it.
+
+The questions ask for names only, one per line, so these forms should be rare. How rare isn't known, because no AI has been asked. This study has no step that joins spellings, so a missed name stays missed. In made-up answers with 30% of the names in such forms, no label changed. The locked reader, its codes and the registered labels stand. After the result, `sensitivity/side_reading.py` (SHA-256 `bfc34566c2b37ab0f0e89cbf83421d005e9234eccab0fbeb206aacb5cb383ef4`) rewrites only these forms, reads all answers again with the same reader, counts the answers whose brands change, by model, and runs the tests on both readings. The paper prints the count whatever it is, zero included, and if a label would change, the paper, the report and the site say so. Two small programs written the same evening add this sentence to the texts: `papers/v0_79/side_sentence.py` (SHA-256 `ac210627f199e06c6241a6ce4e2c2f8cc3e4cc8b6fd582121e626524280d9ccb`) and `papers/v0_79/fill_with_side_v0_79.py` (SHA-256 `ffcc4fce4f98892cbc5eec0d441343ed1ae7b08a2ea7b3f1c64ea2ac9aee5171`). The files in the table above don't change. The script's output is published with it.
+
+**Effect on the questions, rules, scorer and verdicts:** none. One sentence of the texts is left out in the case named above. No verdict exists.
