@@ -1,6 +1,6 @@
 """score_v0_93.py -- how much of what AI recommends is on our lists? One run after the lock. No random draw.
 
-  python3 score_v0_93.py             reads the pinned answers, writes data/v93_coded.csv, data/v93_verdicts.json and data/v93_brands.csv
+  python3 score_v0_93.py             reads the pinned answers, writes data/v93_coded.csv, data/v93_counts.json and data/v93_brands.csv
   python3 score_v0_93.py --strings   before the lock: prereg/strings_v0_93.csv, every string that opens an entry and holds no listed name, in
                                      alphabetical order, without counts, places or answers
   python3 score_v0_93.py --unsorted  before the lock: how many of them are in none of the three files (a number, no name)
@@ -51,17 +51,6 @@ def cover(rows, key="unlisted"):
     return {"cover": c, "low": c - h, "high": c + h, "names": n, "questions": q}
 
 
-def word(x, unknown=0.0):
-    if x["cover"] is None or unknown > K.MAX_UNKNOWN:
-        return "CAN'T TELL"
-    return "COVERS" if x["low"] >= K.BAR else "MISSES" if x["high"] < K.BAR else "CAN'T TELL"
-
-
-def verdict(words):
-    n = Counter(words)
-    return "CONFIRMED" if n["COVERS"] >= K.CONFIRM_AT else "FALSIFIED" if n["MISSES"] >= K.FALSIFY_AT else "UNDETERMINED"
-
-
 def places(rows):
     """Shares of answers, and the place of each listed brand among the listed and among all. Level brands share the better place."""
     n, on, off = len(rows), Counter(), Counter()
@@ -89,7 +78,7 @@ def one_category(rows, owned):
     share = unk / (names + unk) if names + unk else 1.0
     x, P = cover(main), places(main)
     top = [p for p in P if p["listed"] and p["place_on_list"] <= 10]
-    return {**x, "word": word(x, share), "answers": len(main), "unknown_share": share,
+    return {**x, "enough_sorted": share <= K.MAX_UNKNOWN, "answers": len(main), "unknown_share": share,
             "answers_without_a_listed_brand": sum(not r["listed"] for r in main) / len(main) if main else None,
             "unlisted_brands": sum(not p["listed"] for p in P), "unlisted_in_open_top_5": sum(not p["listed"] and p["place_open"] <= 5 for p in P),
             "unlisted_in_open_top_10": sum(not p["listed"] and p["place_open"] <= 10 for p in P),
@@ -106,11 +95,7 @@ def score(rows, owned):
     out, tables = {}, {}
     for c in K.CATEGORIES:
         out[c], tables[c] = one_category([r for r in rows if r["category"] == c], owned.get(c, {}))
-    words = [v["word"] for c, v in out.items() if c not in K.SEEN]
-    side = {c: word(v["with_the_owners_smaller_brands"], v["unknown_share"]) for c, v in out.items()}
-    return {"study": "v0.93", "verdict": verdict(words), "words_that_count": dict(Counter(words)),
-            "verdict_with_the_owners_smaller_brands": verdict([w for c, w in side.items() if c not in K.SEEN]),
-            "words_with_the_owners_smaller_brands": side, "categories": out}, tables
+    return {"study": "v0.93", "kind": "a count without a verdict", "categories": out}, tables
 
 
 def owners():
@@ -147,7 +132,7 @@ def main():
             w.writerows((c, seen[c][k]) for c in K.CATEGORIES for k in sorted(seen[c]))
         return print({c: len(v) for c, v in seen.items()})
     commit = lock_v0_93.guard()
-    if (K.DATA / "v93_verdicts.json").exists():
+    if (K.DATA / "v93_counts.json").exists():
         sys.exit("REFUSED: scored already")
     rows = coded(R.load(K.PREREG, K.CATEGORIES))
     res, tables = score(rows, owners())
@@ -160,13 +145,12 @@ def main():
         w = csv.DictWriter(f, ["category", "brand", "listed", "share", "place_on_list", "place_open"], lineterminator="\n")
         w.writeheader()
         w.writerows({"category": c, **p, "share": round(p["share"], 4)} for c, P in tables.items() for p in P)
-    (K.DATA / "v93_verdicts.json").write_text(json.dumps({**res, "lock_commit": commit}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(res["verdict"], res["words_that_count"])
+    (K.DATA / "v93_counts.json").write_text(json.dumps({**res, "lock_commit": commit}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     for c, v in res["categories"].items():
-        if v["cover"] is None:
-            print(f"{K.CATEGORIES[c]}: no answers")
+        if v["cover"] is None or not v["enough_sorted"]:
+            print(f"{K.CATEGORIES[c]}: no figure")
             continue
-        print(f"{K.CATEGORIES[c]}{' (seen before)' if c in K.SEEN else ''}: {v['word']} {100 * v['cover']:.1f}% ({100 * v['low']:.1f} to {100 * v['high']:.1f})")
+        print(f"{K.CATEGORIES[c]}{' (seen before)' if c in K.SEEN else ''}: {100 * v['cover']:.1f}% ({100 * v['low']:.1f} to {100 * v['high']:.1f})")
 
 
 if __name__ == "__main__":

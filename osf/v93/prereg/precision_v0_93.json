@@ -1,0 +1,128 @@
+[
+ {
+  "questions": 15,
+  "true": 0.4,
+  "points_each_way": 8.0,
+  "holds_the_truth": 96
+ },
+ {
+  "questions": 15,
+  "true": 0.6,
+  "points_each_way": 7.9,
+  "holds_the_truth": 95
+ },
+ {
+  "questions": 15,
+  "true": 0.7,
+  "points_each_way": 7.6,
+  "holds_the_truth": 95
+ },
+ {
+  "questions": 15,
+  "true": 0.8,
+  "points_each_way": 7.2,
+  "holds_the_truth": 94
+ },
+ {
+  "questions": 15,
+  "true": 0.9,
+  "points_each_way": 6.2,
+  "holds_the_truth": 92
+ },
+ {
+  "questions": 15,
+  "true": 0.95,
+  "points_each_way": 5.2,
+  "holds_the_truth": 84
+ },
+ {
+  "questions": 15,
+  "true": 0.98,
+  "points_each_way": 1.6,
+  "holds_the_truth": 53
+ },
+ {
+  "questions": 42,
+  "true": 0.4,
+  "points_each_way": 4.6,
+  "holds_the_truth": 96
+ },
+ {
+  "questions": 42,
+  "true": 0.6,
+  "points_each_way": 4.6,
+  "holds_the_truth": 96
+ },
+ {
+  "questions": 42,
+  "true": 0.7,
+  "points_each_way": 4.4,
+  "holds_the_truth": 95
+ },
+ {
+  "questions": 42,
+  "true": 0.8,
+  "points_each_way": 4.1,
+  "holds_the_truth": 95
+ },
+ {
+  "questions": 42,
+  "true": 0.9,
+  "points_each_way": 3.6,
+  "holds_the_truth": 94
+ },
+ {
+  "questions": 42,
+  "true": 0.95,
+  "points_each_way": 3.2,
+  "holds_the_truth": 90
+ },
+ {
+  "questions": 42,
+  "true": 0.98,
+  "points_each_way": 2.4,
+  "holds_the_truth": 75
+ },
+ {
+  "questions": 57,
+  "true": 0.4,
+  "points_each_way": 3.9,
+  "holds_the_truth": 95
+ },
+ {
+  "questions": 57,
+  "true": 0.6,
+  "points_each_way": 3.9,
+  "holds_the_truth": 94
+ },
+ {
+  "questions": 57,
+  "true": 0.7,
+  "points_each_way": 3.8,
+  "holds_the_truth": 94
+ },
+ {
+  "questions": 57,
+  "true": 0.8,
+  "points_each_way": 3.5,
+  "holds_the_truth": 95
+ },
+ {
+  "questions": 57,
+  "true": 0.9,
+  "points_each_way": 3.1,
+  "holds_the_truth": 94
+ },
+ {
+  "questions": 57,
+  "true": 0.95,
+  "points_each_way": 2.8,
+  "holds_the_truth": 91
+ },
+ {
+  "questions": 57,
+  "true": 0.98,
+  "points_each_way": 2.2,
+  "holds_the_truth": 75
+ }
+]

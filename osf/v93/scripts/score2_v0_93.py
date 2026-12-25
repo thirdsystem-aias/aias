@@ -1,6 +1,6 @@
 """score2_v0_93.py -- second scorer, in plain Python, from sections 4 and 5 of the registration. Uses none of the first scorer's functions.
 
-It works out the words and figures again from data/v93_coded.csv and stops if one differs. Then it reads the answers a second way, for the
+It works out the figures again from data/v93_coded.csv and stops if one differs. Then it reads the answers a second way, for the
 line in section 5: every name of the two dictionaries anywhere in the text, descriptions included (names that are common words are left out).
 """
 import csv
@@ -28,16 +28,10 @@ def share(by_question):
     return c, c - t * se, c + t * se
 
 
-def label(c, lo, hi):
-    if c is None:
-        return "CAN'T TELL"
-    return "COVERS" if lo >= 0.90 else "MISSES" if hi < 0.90 else "CAN'T TELL"
-
-
 def main():
-    res = json.loads((K.DATA / "v93_verdicts.json").read_text(encoding="utf-8"))
+    res = json.loads((K.DATA / "v93_counts.json").read_text(encoding="utf-8"))
     rows = [r for r in csv.DictReader((K.DATA / "v93_coded.csv").read_text(encoding="utf-8").splitlines()) if r["study"] != "v1.44"]
-    words, bad = [], []
+    bad = []
     for c, v in res["categories"].items():
         d, unk, n = {}, 0, 0
         for r in rows:
@@ -46,15 +40,13 @@ def main():
                 p = d.setdefault(r["question"], [0, 0])
                 p[0], p[1], unk, n = p[0] + len(a), p[1] + len(a) + len(b), unk + len(x), n + len(a) + len(b)
         s = share(list(d.values()))
-        w = label(*s) if unk <= 0.02 * (n + unk) else "CAN'T TELL"
-        words += [w] if c not in ("v0.20", "v0.21", "v0.23") else []
-        if w != v["word"] or any((x is None) != (y is None) or (x is not None and abs(x - y) > 1e-9) for x, y in zip(s, (v["cover"], v["low"], v["high"]))) or n != v["names"]:
-            bad.append((c, w, s, v["word"], v["cover"]))
-    study = "CONFIRMED" if words.count("COVERS") >= 6 else "FALSIFIED" if words.count("MISSES") >= 3 else "UNDETERMINED"
-    if bad or study != res["verdict"]:
-        print("DIFFERENT", study, res["verdict"], bad)
+        ok = n + unk > 0 and unk <= 0.02 * (n + unk)
+        if ok != v["enough_sorted"] or any((x is None) != (y is None) or (x is not None and abs(x - y) > 1e-9) for x, y in zip(s, (v["cover"], v["low"], v["high"]))) or n != v["names"]:
+            bad.append((c, ok, s, v["cover"]))
+    if bad:
+        print("DIFFERENT", bad)
         sys.exit(1)
-    print("SAME", study)
+    print("SAME")
 
     nm, out = R.load(K.PREREG, K.CATEGORIES), {}
     count = {c: {} for c in K.CATEGORIES}
@@ -70,7 +62,7 @@ def main():
                 p[1] += len(hit)
     for c, d in count.items():
         s = share(list(d.values()))
-        out[c] = {"cover": s[0], "low": s[1], "high": s[2], "word": label(*s)}
+        out[c] = {"cover": s[0], "low": s[1], "high": s[2]}
     (K.DATA / "v93_anywhere.json").write_text(json.dumps(out, indent=1) + "\n")
     print("anywhere in the text:", {K.CATEGORIES[c]: round(100 * v["cover"], 1) for c, v in out.items() if v["cover"] is not None})
 

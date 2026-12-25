@@ -1,25 +1,14 @@
 # LOCK_STEPS: v0.93, from the lock to the result
 
-**Not to be run yet.** Open: the second sort (block 0), a separate review, and the author's yes. Run the blocks in order. Only `OSF_TOKEN` is needed, for the deposits; never print it. No model is called and nothing is spent. Every block loads a file of local paths (`WT` the worktree, `S` its `osf/v93/scripts`, `PY`, `OSFD` the deposit script, `LOGS`), which isn't deposited:
+**Not to be run yet.** This is a count without a verdict. Open: the address of the register in section 10 of the registration (block 1 stops without it) and the author's yes. Run the blocks in order. Only `OSF_TOKEN` is needed, for the deposits; never print it. No model is called and nothing is spent. Every block loads a file of local paths (`WT` the worktree, `S` its `osf/v93/scripts`, `PY`, `OSFD` the deposit script, `LOGS`), which isn't deposited:
 
 ```bash
 export LOCK_ENV=/full/path/to/lock_env_93.sh
 ```
 
-## 0. The second sort (a separate session, before the lock)
+## 0. The second sort
 
-It reads section 3 of the registration and fills the column `brand` of `prereg/second_sort_v0_93.csv` with the brand that a string names, or `no`. It doesn't open `others_v0_93.csv` or `not_brands_v0_93.csv` before it has committed its file. Then:
-
-```bash
-(
-set -eo pipefail
-. "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
-cd $WT
-$PY -B $S/second_sort_v0_93.py --compare
-)
-```
-
-The agreement and every correction go into `DEVIATIONS.md` as Entry 1. After a correction, `score_v0_93.py --unsorted` has to print `0 strings unsorted`.
+Done (`DEVIATIONS.md`, Entry 1).
 
 ## 1. Last checks, one commit
 
@@ -28,9 +17,10 @@ The agreement and every correction go into `DEVIATIONS.md` as Entry 1. After a c
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
-test "$(git branch --show-current)" = w531-v0-93
+test "$(git branch --show-current)" = w553-v0-93
 test -z "$(git status --porcelain)"
-grep -q '^## Entry 1 ' osf/v93/DEVIATIONS.md
+grep -q '^## Entry 2 ' osf/v93/DEVIATIONS.md
+if grep -n '\[ADDRESS\]' osf/v93/prereg/PRE_REGISTRATION_v0_93.md; then echo "STOP: put the address of the register in"; exit 1; fi
 find osf/v93 -name __pycache__ -prune -exec rm -r {} +
 sed -i '' "s/^\*\*Draft r\([0-9]\) of .*, before the lock\.\*\*/**Revision r\1, locked on $(date -u +%Y-%m-%d) (UTC).**/" osf/v93/prereg/PRE_REGISTRATION_v0_93.md
 grep -c 'locked on' osf/v93/prereg/PRE_REGISTRATION_v0_93.md
@@ -71,7 +61,7 @@ echo "only osf/v93"
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
-git push origin refs/heads/w531-v0-93:refs/heads/v0.93 refs/tags/v0.93-prereg-r1
+git push origin refs/heads/w553-v0-93:refs/heads/v0.93 refs/tags/v0.93-prereg-r1
 git ls-remote origin refs/heads/v0.93 refs/tags/v0.93-prereg-r1
 )
 ```
@@ -117,7 +107,7 @@ $PY -B $S/lock_v0_93.py --anchor
 $PY $OSFD $WT/osf/v93/anchor v93/anchor --sums $LOGS/v93a.SHA256SUMS --receipt $LOGS/v93a.osf_receipt.json
 git add osf/v93/anchor
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v0.93: anchor"
-git push origin refs/heads/w531-v0-93:refs/heads/v0.93
+git push origin refs/heads/w553-v0-93:refs/heads/v0.93
 echo "exit 0"
 )
 ```
@@ -135,10 +125,10 @@ $PY -B $S/score_v0_93.py
 $PY -B $S/score2_v0_93.py
 git add osf/v93/data
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v0.93: result"
-git push origin refs/heads/w531-v0-93:refs/heads/v0.93
+git push origin refs/heads/w553-v0-93:refs/heads/v0.93
 $PY $OSFD $WT/osf/v93/data v93/data --sums $LOGS/v93d.SHA256SUMS --receipt $LOGS/v93d.osf_receipt.json
 echo "exit 0"
 )
 ```
 
-**Expect:** the word and its sentence, `SAME` with the same word, the line `anywhere in the text`, `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published.
+**Expect:** eleven lines with a share and its interval, `SAME`, the line `anywhere in the text`, `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published.

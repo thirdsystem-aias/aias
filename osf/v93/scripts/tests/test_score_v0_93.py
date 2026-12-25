@@ -28,16 +28,16 @@ class Score(unittest.TestCase):
                 p[1] += len(r["listed"]) + len(r["unlisted"])
             for u, v in zip(S2.share(list(d.values())), (x["cover"], x["low"], x["high"])):
                 self.assertAlmostEqual(u, v, places=10)
-            self.assertEqual(S.word(x), S2.label(x["cover"], x["low"], x["high"]))
 
-    def test_words(self):
-        w = lambda lo, hi, u=0: S.word({"cover": (lo + hi) / 2, "low": lo, "high": hi}, u)
-        self.assertEqual([w(.9, 1), w(.8, .8999), w(.85, .95), w(.89, .9), w(.95, .99, .03)], ["COVERS", "MISSES", "CAN'T TELL", "CAN'T TELL", "CAN'T TELL"])
-        self.assertEqual(S.word(S.cover([row(q, "AB", "") for q in range(5)])), "COVERS")
-
-    def test_verdict(self):
-        v = lambda a, b: S.verdict(["COVERS"] * a + ["MISSES"] * b + ["CAN'T TELL"] * (8 - a - b))
-        self.assertEqual([v(6, 2), v(5, 2), v(5, 3), v(8, 0), v(0, 0)], ["CONFIRMED", "UNDETERMINED", "FALSIFIED", "CONFIRMED", "UNDETERMINED"])
+    def test_holes(self):
+        """Added in the review: a question without a name stays in the sample, and an empty category gives no figure"""
+        x = S.cover([row(q, "AB" if q else "", "x" if q > 2 else "") for q in range(5)])
+        for u, v in zip(S2.share([[0, 0], [2, 2], [2, 2], [2, 3], [2, 3]]), (x["cover"], x["low"], x["high"])):
+            self.assertAlmostEqual(u, v, places=12)
+        self.assertEqual(S2.share([]), (None, None, None))
+        res, _ = S.score([], {})
+        self.assertTrue(all(v["cover"] is None and not v["enough_sorted"] for v in res["categories"].values()))
+        self.assertFalse(S.one_category([row(1, "A", "", "xy"), row(2, "A", "")], {})[0]["enough_sorted"])
 
     def test_places_and_owners(self):
         rows = [row(1, "A", "xy"), row(2, "A", "x"), row(3, "AB", "x"), row(4, "B", "x")]
