@@ -68,3 +68,38 @@ Logged here before scoring if used: another version of the model during the coll
 ## Entry 3 (ex ante, 2026-12-24): the author's decision
 
 **December 24, 2026, 10:12 US Central, before the lock.** The author was given a short description of the study (what it asks, which model, what it can't show, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $5 at most and to that conflict text. He answered for this study and five other requests together: "All these look good". That is recorded as his yes. The script pauses at $5, and it goes on only with a new yes from him.
+
+## Entry 4 (after the lock and before DeepSeek was asked, 2026-12-24): the second program, places that the text leaves open, and forms of a name that the reader misses
+
+**Who and how.** A session of Claude (Opus 5.6) that wrote no part of the study wrote the second scoring program from sections 3 and 4. It imports nothing from the study. That session had read the study's own scorer first, so its program can find errors of arithmetic and of bookkeeping, and it is no blind reading of the text. On made-up answers of 21 kinds the two programs gave the same figures and labels. DeepSeek had been asked nothing. No script, question, bar or seed changes.
+
+**The locked scorer's reading counts.** These places can be read in two ways. The second program also works out the other reading, and what it changes will be printed beside the result.
+
+| Place | The locked scorer | The other reading |
+|---|---|---|
+| Asked twice, DeepSeek names nobody both times (§3) | Counts as the same | The question is left out |
+| Which categories enter the share of the same names (§3) | Those that count | All 16 |
+| A US model is left out (§3) | The answers are cut again, to the shortest of the three AIs left | The cut of the four stays |
+| Names that only one AI gives are left out (§3) | After the answers are cut | Before |
+| The test with DeepSeek's second answers (§3) | A category needs 43 questions there as well | The categories of the main test stay |
+| Best case for spelling (§3): a name that DeepSeek alone gives | Alone in the cut answers | Alone in the full lists |
+
+**Two things the made-up answers showed about the locked programs:**
+
+1. If no category counts at all, the scorer writes the result (UNDETERMINED) and then ends with an error, because it has no table to write. The result stands, and there is no table.
+2. The reader skips a name that begins with Chinese characters, also when its Latin spelling follows in brackets. An answer that has only such names counts as naming nobody, and its question then drops out of the test. The number of DeepSeek's answers with Chinese characters will be printed beside the result.
+
+**The paper's words.** The paper was written on December 24, 2026, with words for every registered outcome. A program picks the sentences and fills in the figures. The files will be published with the paper. Their SHA-256 checksums today, with that of the second program:
+
+| File | SHA-256 |
+|---|---|
+| `second_scorer/second_score_v0_81.py` | `8c55ddc0abbadd74d0df833861dc78cc08a695bce2fdd4cb694fcb5ccc0df6da` |
+| `papers/v0_81/v0_81_paper_template.md` | `353acebe8a7ab7cde7719b14133135b86ff69c085693d1c3a86c44faad7fe5f5` |
+| `papers/v0_81/texts_v0_81.py` | `efa4f202e89b8b15e4c957fcc6c754cfdd43573df097eeb6ce3019f6f8b6b05d` |
+| `papers/v0_81/fill_paper_v0_81.py` | `a3b9c691338e251d7400081b4427ce8b22d30915ae5e574ca1554ecbeb18f71e` |
+
+**Forms of a name that the reader misses.** Another session of Claude (Opus 5.6) tested a copy of the locked reader with made-up answers. This study uses v0.80's reader. In the lists of five it doesn't recognize most names with a possessive 's ("Olay's"), and "Purina Pro Plan's" counts for Purina. A name written as a link or wholly in square brackets is dropped, and a raised footnote number after a name hides it. v0.80's Entry 7 has the details.
+
+The questions ask for names only, so these forms should be rare. But this study compares AIs, so a habit of one AI alone would count: DeepSeek would look further away than it is. In made-up answers where DeepSeek alone wrote every name with a possessive, and nothing was joined, the label was UNDETERMINED, and FALSIFIED once those forms were read. Names that go to the list of spellings can be joined before the scoring. The locked reader, its codes and the registered label stand. After the result, `sensitivity/side_reading.py` (SHA-256 `bfc34566c2b37ab0f0e89cbf83421d005e9234eccab0fbeb206aacb5cb383ef4`) rewrites only these forms, reads all answers again with the same reader, counts the answers whose brands change, by AI, and runs the tests on both readings. The paper prints the count whatever it is, zero included, and if a label would change, the paper, the report and the site say so. A small program written the same evening adds this sentence to the paper's words: `papers/v0_81/side_sentence.py` (SHA-256 `ac210627f199e06c6241a6ce4e2c2f8cc3e4cc8b6fd582121e626524280d9ccb`). The files in the table above don't change. The script's output is published with it.
+
+**Effect on the verdict:** none. There is no result yet.
