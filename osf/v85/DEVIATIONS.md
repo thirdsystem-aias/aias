@@ -112,3 +112,62 @@ f5ab5378b46a7f49f8ec9c32756afc6d3a3b58fce90d6392031e18e622b664c4  scripts/build_
 Of these, 5 are unchanged: `fill_paper_v0_85.py`, `tables_as_tabular.lua`, `build_brief_v0_85.py`, `build_paper_v0_85.py`, `made_up_v0_85.py`.
 
 **Effect on the question, the lines, the ideas, the questions, the rules and the scorers:** none.
+
+## Entry 4 (after the score, December 25, 2026): corrections of names, grammar and layout, and a check made after the result
+
+**What.** The score was made once, at 11:32 US Central on December 25, 2026, and the three scorers agree. Another session of the same AI model then worked out every figure of the paper, the report and the site text again with its own code, from the answers. All of them are right, with the two exceptions in B. It read the filled texts as a critic and looked at every page. This entry was made at 12:53 US Central on December 25, 2026.
+
+**No rule, label, lift or interval changes. No sentence on what the result means is made stronger.** The scorer's files stay as they are.
+
+**A. Display, grammar and layout.**
+
+1. "1 points" is now "1 point". The scorer's own page, `data/outcome_v0_85.md`, keeps "1 points".
+2. Names outside the list were printed from the reader's small letters. "Louis Xiii" is now "Louis XIII", and "H And M" is "H&M".
+3. "3 level" is gone. The table names all brands that share the first place on an idea.
+4. The headings over the tables of lines say that they hold what three AI models answered. The paper's list of ideas says that the ideas are no statement about any company, and that none of the claims was checked. Rows with a company's name could be read alone, and this makes such a reading harder.
+5. The paper's Appendix B starts on a new page with its first table. Its heading stood alone at the foot of a page.
+6. Paper, report and site text say that names and grammar were corrected after the score. The site text says that numbers are rounded.
+
+**B. Two figures.**
+
+1. *Time.* The calls took 1.45 hours from the first to the last. The paper said "about one hour" and now says "about an hour and a half".
+2. *The Macallan.* The answers write this brand, which is outside the list, with and without "The", and the reader counted two brands. In the row of Jack Daniel's line the brand named most now has 58%, where the table said 42%. The brand is the same. No other row, no lift and no leader of a category changes.
+
+The scorer's page gives made-up lines a brand in 62% of answers and the paper in 63%. The figure is 62.5%, and the two round a half differently.
+
+**C. A check made after the result, outside the registration.** Before the score, the names outside the list were printed and none was joined to a listed brand. The list itself counts some hotel names with their owner, such as Hampton with Hilton. Four other hotel names were left as they are: Kimpton (four answers), Six Senses (two), Westin and Miraval (one each). Four Volkswagen models (Golf, Jetta, Passat, New Beetle) stand in one answer that also names Volkswagen. `papers/v0_85/posthoc_joins_v0_85.py` counts them with their owners and runs the study's own scorer again.
+
+| Figure | As scored | Kimpton, Westin and the Volkswagen models joined | Six Senses and Miraval joined as well |
+|---|---|---|---|
+| Lift | 23.8 (15.1 to 32.5) | 23.8 (15.1 to 32.5) | 23.9 (15.2 to 32.6) |
+| Lift in hotels | 24.3 | 23.6 | 25.7 |
+| Leader less owner | -15.9 (-30.7 to -1.0) | -15.8 (-30.6 to -0.9) | -15.9 (-30.7 to -1.0) |
+| Claims that can be checked less the others | 9.8 (-9.7 to 29.3) | 9.8 (-9.7 to 29.2) | 9.5 (-9.9 to 29.0) |
+| The line's owner named and no other | 83.5% | 83.7% | 83.7% |
+
+Every label stays the same, also without each category. In the table of lines, Marriott alone would be named most on the idea of Hyatt's line with the first join, and Hyatt and Marriott together, as printed, with the second. The two rank correlations with people's scores were worked out for neither join. The paper prints this check in section 3.8.
+
+**D. The split between the lines, said sooner.** The average of 24 points stands beside a middle line of 1 point, and 38 of the 77 lines have a lift of zero or less. All three texts said so further down. The report's first paragraph, the paper's abstract and the site's summary now say it as well. The report's first number says that it is an average. The abstract said that the question "has not been tested" and now says that no such study was found, as the introduction does. These sentences were written after the result was known, and each says less than before.
+
+**Tests.** The 504 made-up result files and 14 sets of made-up answers pass again, with one new test for the names.
+
+**SHA-256 of the files, which replace those of Entry 3**
+
+```
+0e16b066d9a36bbc58593da3457c087fdd5f7cfca0f02ca370605d6f0a0cb14e  papers/v0_85/values_v0_85.py
+b89349f4f8cd21543f9b5d5bc082f6acffeffaf087f73a13685335f5d324a4c5  papers/v0_85/texts_v0_85.py
+25f71ae3573d7b3ce83c53b9f89016e384df386877dba50f04765b8ba5d48d52  papers/v0_85/v0_85_paper_template.md
+baddafecf2c6ae6b4f7ee303cdc9e3bf059f2526da91115f0f79ef9a647fbf68  papers/v0_85/fill_paper_v0_85.py
+47a99c50b533bf0b2a65f48193eaf9fa1cb4f9406f67bb6758bd6e7cee669cbc  papers/v0_85/posthoc_joins_v0_85.py
+e289589d8f5f25c575ad6242aca312f063dcc3c8134ae50436415c2465f47c01  papers/v0_85/posthoc_joins_v0_85.json
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v0_85/tables_as_tabular.lua
+4d123e0d4da5b63575fb9a32e9b89074644193afbf684203c5d1621a49e9fd11  reports/brief_v0_85_content.py
+4061a309e34b4e6d0483f96bd1c23445d4994276001d3b7b968dbb399918a9f4  reports/build_brief_v0_85.py
+6eaa35a738c06681a553b946169869a459e96de5c8bec10f23cbf5dc5743f397  scripts/site_v0_85.py
+f5ab5378b46a7f49f8ec9c32756afc6d3a3b58fce90d6392031e18e622b664c4  scripts/build_charts_v0_85.py
+9020c3d1f8a174206520bfe83029ddf96639c9f0189590412bea075a1a70734d  scripts/build_paper_v0_85.py
+122c30449703dafdc1dee1b1b17a8566dfba1779bf2ab330cd6fa5e34c000c8c  papers/v0_85/made_up_v0_85.py
+b2fbf73e8e29c7181883130d1d7124c3e059046f9a995823256af73c0ea4e14f  papers/v0_85/test_texts_v0_85.py
+```
+
+**Effect on the question, the lines, the ideas, the questions, the rules and the scorers:** none.

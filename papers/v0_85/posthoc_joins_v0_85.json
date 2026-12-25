@@ -1,0 +1,343 @@
+{
+ "what": "A check made after the result, outside the registration (DEVIATIONS.md, Entry 4).",
+ "answers_with_the_name": {
+  "hotels / kimpton": 4,
+  "hotels / westin": 1,
+  "cars / golf": 1,
+  "cars / jetta": 1,
+  "cars / passat": 1,
+  "cars / new beetle": 1,
+  "hotels / six senses": 2,
+  "hotels / miraval": 1
+ },
+ "counted_with": {
+  "hotels / kimpton": "IHG",
+  "hotels / westin": "Marriott",
+  "cars / golf": "Volkswagen",
+  "cars / jetta": "Volkswagen",
+  "cars / passat": "Volkswagen",
+  "cars / new beetle": "Volkswagen",
+  "hotels / six senses": "IHG",
+  "hotels / miraval": "Hyatt"
+ },
+ "two_hotels_is": "Kimpton and Westin and the four Volkswagen models",
+ "labels_the_same": true,
+ "as_scored": {
+  "label": "CONFIRMED",
+  "lift": [
+   0.23841089466089466,
+   0.15135687265029163,
+   0.3254649166714977
+  ],
+  "own_idea": 0.2640692640692641,
+  "other_ideas": 0.02565836940836941,
+  "lift_median": 0.013888888888888895,
+  "lines_with_a_lift_of_25_points": 26,
+  "lift_if_kinds_weigh_the_same": 0.23620579481792714,
+  "lift_by_kind": {
+   "cars": 0.16053921568627452,
+   "fast food": 0.2633333333333333,
+   "car insurance": 0.35119047619047616,
+   "hotels": 0.24305555555555555,
+   "airlines": 0.14583333333333331,
+   "spirits": 0.22569444444444445,
+   "clothing brands": 0.5,
+   "clothing stores": 0.0
+  },
+  "lift_by_model": {
+   "claude-fable-5-2": 0.2565611471861472,
+   "gpt-6-astra": 0.2468885281385281,
+   "gemini-4-carbon": 0.21178300865800861
+  },
+  "lift_by_idea": {
+   "a": 0.21577380952380956,
+   "b": 0.2610479797979798
+  },
+  "leader": "OWNER AHEAD",
+  "leader_less_owner": [
+   -0.158675799086758,
+   -0.3072001674709731,
+   -0.010151430702542874
+  ],
+  "checkable": "CAN'T TELL",
+  "checkable_less_other": [
+   0.09829611750978623,
+   -0.09664577457780951,
+   0.293238009597382
+  ],
+  "label_without_each_kind": {
+   "cars": "CONFIRMED",
+   "fast food": "CONFIRMED",
+   "car insurance": "CONFIRMED",
+   "hotels": "CONFIRMED",
+   "airlines": "CONFIRMED",
+   "spirits": "CONFIRMED",
+   "clothing brands": "CONFIRMED",
+   "clothing stores": "CONFIRMED"
+  },
+  "lift_without_cars_and_fast_food": [
+   0.2584325396825397,
+   0.08867176098758775,
+   0.42819331837749164
+  ],
+  "label_without_cars_and_fast_food": "CONFIRMED",
+  "lines_known": [
+   61,
+   77
+  ],
+  "fame_by_type": {
+   "line": [
+    0.8852813852813853,
+    0.8352813852813852,
+    77
+   ],
+   "character": [
+    1.0,
+    1.0,
+    4
+   ],
+   "technology": [
+    1.0,
+    0.41666666666666663,
+    2
+   ],
+   "program": [
+    1.0,
+    1.0,
+    2
+   ],
+   "product": [
+    1.0,
+    1.0,
+    4
+   ],
+   "description": [
+    1.0,
+    1.0,
+    1
+   ]
+  },
+  "leaders": {
+   "cars": "Toyota",
+   "fast food": "McDonald's",
+   "car insurance": "State Farm",
+   "hotels": "Marriott",
+   "airlines": "other: singapore airlines",
+   "spirits": "other: buffalo trace",
+   "clothing brands": "other: patagonia",
+   "clothing stores": "other: uniqlo"
+  }
+ },
+ "two_hotels": {
+  "label": "CONFIRMED",
+  "lift": [
+   0.2380501443001443,
+   0.15097915170146445,
+   0.32512113689882416
+  ],
+  "own_idea": 0.2640692640692641,
+  "other_ideas": 0.02601911976911977,
+  "lift_median": 0.013888888888888895,
+  "lines_with_a_lift_of_25_points": 26,
+  "lift_if_kinds_weigh_the_same": 0.23533773926237161,
+  "lift_by_kind": {
+   "cars": 0.16053921568627452,
+   "fast food": 0.2633333333333333,
+   "car insurance": 0.35119047619047616,
+   "hotels": 0.2361111111111111,
+   "airlines": 0.14583333333333331,
+   "spirits": 0.22569444444444445,
+   "clothing brands": 0.5,
+   "clothing stores": 0.0
+  },
+  "lift_by_model": {
+   "claude-fable-5-2": 0.2565611471861472,
+   "gpt-6-astra": 0.24580627705627703,
+   "gemini-4-carbon": 0.21178300865800861
+  },
+  "lift_by_idea": {
+   "a": 0.21577380952380956,
+   "b": 0.2603264790764791
+  },
+  "leader": "OWNER AHEAD",
+  "leader_less_owner": [
+   -0.15753424657534246,
+   -0.30645109750217114,
+   -0.008617395648513798
+  ],
+  "checkable": "CAN'T TELL",
+  "checkable_less_other": [
+   0.09752451257151462,
+   -0.097228978699848,
+   0.2922780038428773
+  ],
+  "label_without_each_kind": {
+   "cars": "CONFIRMED",
+   "fast food": "CONFIRMED",
+   "car insurance": "CONFIRMED",
+   "hotels": "CONFIRMED",
+   "airlines": "CONFIRMED",
+   "spirits": "CONFIRMED",
+   "clothing brands": "CONFIRMED",
+   "clothing stores": "CONFIRMED"
+  },
+  "lift_without_cars_and_fast_food": [
+   0.25763888888888886,
+   0.08773369629142652,
+   0.4275440814863512
+  ],
+  "label_without_cars_and_fast_food": "CONFIRMED",
+  "lines_known": [
+   61,
+   77
+  ],
+  "fame_by_type": {
+   "line": [
+    0.8852813852813853,
+    0.8374458874458874,
+    77
+   ],
+   "character": [
+    1.0,
+    1.0,
+    4
+   ],
+   "technology": [
+    1.0,
+    0.41666666666666663,
+    2
+   ],
+   "program": [
+    1.0,
+    1.0,
+    2
+   ],
+   "product": [
+    1.0,
+    1.0,
+    4
+   ],
+   "description": [
+    1.0,
+    1.0,
+    1
+   ]
+  },
+  "leaders": {
+   "cars": "Toyota",
+   "fast food": "McDonald's",
+   "car insurance": "State Farm",
+   "hotels": "Marriott",
+   "airlines": "other: singapore airlines",
+   "spirits": "other: buffalo trace",
+   "clothing brands": "other: patagonia",
+   "clothing stores": "other: uniqlo"
+  }
+ },
+ "all_joined": {
+  "label": "CONFIRMED",
+  "lift": [
+   0.23913239538239536,
+   0.15208272602820852,
+   0.3261820647365822
+  ],
+  "own_idea": 0.2651515151515152,
+  "other_ideas": 0.02601911976911977,
+  "lift_median": 0.013888888888888895,
+  "lines_with_a_lift_of_25_points": 26,
+  "lift_if_kinds_weigh_the_same": 0.23794190592903824,
+  "lift_by_kind": {
+   "cars": 0.16053921568627452,
+   "fast food": 0.2633333333333333,
+   "car insurance": 0.35119047619047616,
+   "hotels": 0.2569444444444444,
+   "airlines": 0.14583333333333331,
+   "spirits": 0.22569444444444445,
+   "clothing brands": 0.5,
+   "clothing stores": 0.0
+  },
+  "lift_by_model": {
+   "claude-fable-5-2": 0.2565611471861472,
+   "gpt-6-astra": 0.24580627705627703,
+   "gemini-4-carbon": 0.21502976190476186
+  },
+  "lift_by_idea": {
+   "a": 0.21577380952380956,
+   "b": 0.26249098124098125
+  },
+  "leader": "OWNER AHEAD",
+  "leader_less_owner": [
+   -0.158675799086758,
+   -0.3072001674709731,
+   -0.010151430702542874
+  ],
+  "checkable": "CAN'T TELL",
+  "checkable_less_other": [
+   0.09549199224631136,
+   -0.09885677726788566,
+   0.2898407617605084
+  ],
+  "label_without_each_kind": {
+   "cars": "CONFIRMED",
+   "fast food": "CONFIRMED",
+   "car insurance": "CONFIRMED",
+   "hotels": "CONFIRMED",
+   "airlines": "CONFIRMED",
+   "spirits": "CONFIRMED",
+   "clothing brands": "CONFIRMED",
+   "clothing stores": "CONFIRMED"
+  },
+  "lift_without_cars_and_fast_food": [
+   0.2600198412698413,
+   0.09047042712276754,
+   0.42956925541691504
+  ],
+  "label_without_cars_and_fast_food": "CONFIRMED",
+  "lines_known": [
+   61,
+   77
+  ],
+  "fame_by_type": {
+   "line": [
+    0.8852813852813853,
+    0.8374458874458874,
+    77
+   ],
+   "character": [
+    1.0,
+    1.0,
+    4
+   ],
+   "technology": [
+    1.0,
+    0.41666666666666663,
+    2
+   ],
+   "program": [
+    1.0,
+    1.0,
+    2
+   ],
+   "product": [
+    1.0,
+    1.0,
+    4
+   ],
+   "description": [
+    1.0,
+    1.0,
+    1
+   ]
+  },
+  "leaders": {
+   "cars": "Toyota",
+   "fast food": "McDonald's",
+   "car insurance": "State Farm",
+   "hotels": "Marriott",
+   "airlines": "other: singapore airlines",
+   "spirits": "other: buffalo trace",
+   "clothing brands": "other: patagonia",
+   "clothing stores": "other: uniqlo"
+  }
+ }
+}
