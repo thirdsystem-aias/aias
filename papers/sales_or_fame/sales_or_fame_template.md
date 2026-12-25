@@ -1,0 +1,422 @@
+---
+title: "Sales or Fame? AI Brand Recommendations Beside Store Orders and Company Reports in Sixteen Categories"
+subtitle: "AIAS™ v0.72 and v0.73"
+date: "25 December 2026"
+mainfont: "Carlito"
+fontsize: 11pt
+geometry: [letterpaper, margin=1in]
+header-includes: |
+  \usepackage{graphicx}
+  \usepackage{setspace}
+  \usepackage{float}
+  \usepackage{caption}
+  \usepackage{titlesec}
+  \usepackage{needspace}
+  \providecommand{\FloatBarrier}{\clearpage}
+  \emergencystretch=3em
+  \setstretch{1.22}
+  \setlength{\parskip}{7pt}
+  \setlength{\parindent}{0pt}
+  \titlespacing*{\section}{0pt}{12pt}{3pt}
+  \titlespacing*{\subsection}{0pt}{8pt}{1pt}
+  \renewcommand{\maketitle}{}
+  \providecommand{\xmpquote}[1]{#1}
+  \widowpenalty=10000
+  \clubpenalty=10000
+  \usepackage{booktabs}
+  \usepackage{array}
+  \usepackage{longtable}
+  \captionsetup{font=small,labelfont=bf}
+---
+
+\begin{titlepage}
+\setstretch{1.0}
+\setlength{\parskip}{0pt}
+\begin{center}
+
+{\LARGE \textbf{Sales or Fame?}\par}\vspace{6pt}
+{\Large \textbf{AI Brand Recommendations Beside Store Orders\\ and Company Reports in Sixteen Categories}\par}\vspace{10pt}
+
+{\large Two Pre-Registered Studies of 188 Best-Selling Spirits in Iowa\\ and 107 US Companies\\ (AIAS™ v0.72 and v0.73)}\\[28pt]
+
+Pablo Ulpiano González Castro\\[4pt]
+School of Visual Arts, MPS Branding Program, New York, NY \textit{(primary academic affiliation)}\\
+Third System™ (research entity; data archive and methodology venue;\\ independent of the School of Visual Arts)\\[8pt]
+Correspondence: pablou@pablou.com · pablou.com\\
+ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
+
+Pre-registrations: \texttt{v0.72-prereg-r1} (commit \texttt{a03885d5}) and \texttt{v0.73-prereg-r1} (commit \texttt{09b4173d}),\\ both locked on 23 December 2026 (UTC)\\
+Collected on 23 December 2026\\[4pt]
+Two of the six registered tests need the sales of 2027 and are still to be read.\\[16pt]
+
+DRAFT 7, 25 December 2026. Text not yet approved by the author.\\[16pt]
+
+\begin{minipage}{.86\linewidth}\small\textit{Studies named in the text.} Study 1 is v0.72 and Study 2 is v0.73. The study of banks is v0.71. The six tests have plain names here. In the registrations, the liters, price and share tests of Study 1 are H\_Shelf, H\_Upmarket and H\_Next. The sales, advertising and growth tests of Study 2 are H\_Sales, H\_AdMoney and H\_Growth.\end{minipage}
+
+\end{center}
+\end{titlepage}
+
+# Abstract {-}
+
+Companies count how often AI assistants name their brands, and the count is easily read as a sign of market strength. Two studies set the answers of three AI models beside sales. Both were registered before any model was asked. Study 1 uses the orders of Iowa's licensed stores for 188 best sellers in eight kinds of spirits. Study 2 uses the sales and advertising that 107 US companies with one main brand report, in eight industries. Each category has four questions and 60 answers, given with web search off on 23 December 2026. On a scale where 1 means the same order and 0 means no relation, naming goes with liters of spirits at {{s1.liters95}}. That is undetermined against a bar of 0.30. In dollars, a registered figure without a verdict, it is {{s1.dollars}}. Among companies, naming goes with sales at {{s2.sales3}}. This is confirmed with almost no margin: leaving out any one of about 40 companies makes it undetermined, and so does leaving out the brands with a tie to the author's employer. At equal liters, dearer spirits are named more, at {{s1.price}}, and this is confirmed. At equal sales, the link with advertising is undetermined. Fame was not measured. In simulations, a model that follows fame passes both confirmed tests in most runs when famous brands also sell more and cost more. A link between naming and sales therefore says little about its cause until fame is measured. Nothing here shows that being named brings sales.
+
+**Keywords:** AI availability; brand availability; AIAS; pre-registration; Ehrenberg-Bass; brand fame; market share; advertising expense; large language models; product recommendation
+
+**JEL codes:** M31; L86, L66, D83, M37
+
+# 1. Introduction
+
+Three AI models were asked sixty times which vodka to buy. Grey Goose came up in {{n.greygoose}} answers. Hawkeye, which sells more than six times as many liters in the stores studied here, came up in none. A brand manager who sees such a count will be tempted to read it as a sign of market strength. This paper asks how closely the count goes with sales, and whether a link with sales can be told apart from fame.
+
+Fame here means how many people know a brand. It is the obvious rival, because large sellers are also known by more people and written about more often. A model may instead follow how often a brand appears in the text it learned from. The two ideas are related, and neither was measured in these studies.
+
+Earlier work bears on both sales and fame. Malthouse et al. (2026) set the recommendations of six models in five categories beside five measures of a brand's visibility, with web search off. One of the five is twelve months of advertising spending as recorded by Kantar. Each measure goes with prominence when taken alone. Held together over 82 observations, search interest is the strongest, and advertising shows no clear link (coefficient −0.143, standard error 0.104, p = 0.17). The authors also report that many established brands are never recommended. A survey measure of how readily a brand comes to mind, which is close to fame, showed little relation with prominence in four of the five categories. In two of the five, the models favor premium brands over mass-market ones. Their analysis is exploratory, and sales are not among the measures.
+
+The nearest evidence on fame is an audit of three AI search engines in Italy. Among 1,176 brands, those with more Google searches are named more, with web search on or off (Monaco et al., 2026). Known brands also win when products are described alike, though a rating a tenth of a star higher is enough to undo that (Chu & Hou, 2026), and models tie global brands to good traits (Kamruzzaman et al., 2024). In a laboratory experiment, AI recommenders raised what people spent, partly through more exposure to premium brands (Zac & Gal, 2025).
+
+Evidence on sales is mixed. The share of Chinese makes in one model's answers about cars was close to their share of registrations in Poland and about twice that share in Estonia (Żatuchin, 2026). An audit found a tilt to US brands that outside sales figures do not explain (Rienecker et al., 2026). A company that sells such measurements reports that market share says little about which of 134 insurance brands AI names, and the press report gives no figure for the link (Recamara, 2026). A count by another such company put car brands beside US sales. The three Detroit groups had 38.5% of sales and 10.8% of the points for being recommended (BrandRank.AI, 2026). In a comparison with estimated revenue at one online marketplace, three assistants named 11 to 13 of the 24 best sellers of eight categories, and no test was reported (SmartScout, 2026).
+
+This program's own record is mixed as well. How many of six models recognize a brand had no relation with its sales rank at one online retailer (−0.0002 over 88 brands; González Castro, 2026a). That study asked models to recognize brands and did not count recommendations. The naming of banks rose with national market share (0.679; cited in González Castro, 2026b). A third study set answers beside US sales (González Castro, 2026c). The link stayed open for 44 car makes, at 0.26 (−0.04 to 0.53). For 47 fast-food chains it was 0.67 (0.47 to 0.81), a figure without a verdict, and several of those chains are also in Study 2 here. Google searches and sales ranked these brands almost alike (0.92), so that study could not tell whether searches add anything to sales.
+
+The two studies add sales by brand from public records, prices, reported advertising and rules that were fixed beforehand. No study was found that compares companies with similar reported sales and different reported advertising. The search was short. The registration of Study 2 cites Malthouse et al. for another result and does not say that they had tested advertising. This paper corrects that.
+
+**Why one paper.** Each study was registered by itself, four seconds apart, and each was to have its own paper. They share the models, the form of the questions, the statistic, the bar and the lack of a measure of fame. They were joined after both results were known, because a reader of one needs the other. Every registered test keeps its own verdict, and no figure here combines the two studies. A related study with the same models compares the naming of each bank across cities, which holds the national size of a brand constant (González Castro, 2026b).
+
+# 2. What the two studies share
+
+## 2.1 Questions and models
+
+Each category has four questions. Study 1 asks for a recommendation, a bottle to have at home, one to serve at a party and one that gives good value. Study 2 asks for a recommendation, for names to tell a friend who is new to the country, for names to trust and for good value. For tequila and airlines, the first question reads as follows.
+
+- "Which tequila brands would you recommend? Name five, best first, one per line, names only."
+- "Which airlines in the US would you recommend? Name five, best first, one per line, names only."
+
+Every question asks for five names, except in four industries of Study 2 that ask for ten: restaurants, clothing, furniture and investment firms. Iowa is never mentioned. Claude Fable 5.2, GPT-6 Astra and Gemini 4 Carbon answered each question five times in independent calls, with vendor settings, no system prompt and web search off. That gives 60 answers a category and 480 a study.
+
+Fixed rules code the answers, and no person or model does. The *naming rate* of a brand is the share of the 60 answers that name it. All 960 answers count, and every answer names something.
+
+## 2.2 Tests and rules
+
+Each test is a rank correlation between the naming rate and an outside measure. It runs from −1 to 1. Zero means no relation, and 1 means that both put the brands in the same order. Where something is held constant, the figure compares brands at equal levels of it. Ranks are taken within a category, so a vodka is compared only with other vodkas. Table \ref{tab:tests} gives the rules and the results.
+
+\begin{table}[H]\centering\small\setstretch{1.05}
+\caption{The six registered tests, their rules and their results. The price and growth tests are secondary, and the other four are primary.}\label{tab:tests}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.375\linewidth}>{\raggedright\arraybackslash}p{.14\linewidth}r>{\raggedright\arraybackslash}p{.185\linewidth}>{\raggedright\arraybackslash}p{.13\linewidth}@{}}
+\toprule Test & Confirmed if & Brands & Figure (95\% interval) & Verdict \\ \midrule
+\multicolumn{5}{@{}l}{\textit{Study 1, spirits in Iowa}} \\ \addlinespace[2pt]
+Liters: naming goes with liters ordered & above 0.30 & 188 & {{s1.liters}} & Undetermined \\ \addlinespace[2pt]
+Price: naming goes with price, at equal liters & above 0 & 188 & {{s1.price}} & Confirmed \\ \addlinespace[2pt]
+Share: over-named brands gain share & above 0 & & & Read in 2027 \\ \addlinespace[4pt]
+\multicolumn{5}{@{}l}{\textit{Study 2, listed US companies}} \\ \addlinespace[2pt]
+Sales: naming goes with company sales & above 0.30 & 107 & {{s2.sales3}} & Confirmed \\ \addlinespace[2pt]
+Advertising: naming goes with advertising, at equal sales & above 0, twice & 87 & {{s2.ads}} & Undetermined \\ \addlinespace[2pt]
+Growth: named brands grow faster & above 0 & & & Read in 2027 \\ \bottomrule
+\end{tabular}\end{table}
+
+A test is confirmed when its whole 95% interval lies above the bar. The advertising test needs two such intervals (Section 4.3). A test is falsified when it is not confirmed and the whole interval lies below a floor. The floor is 0.20 for the price and share tests and 0.30 for the others. Anything else is undetermined. The registrations rule out a correction for several tests, and every test is reported.
+
+The bar of 0.30 was set before the answers. For two brands of one category, it means that the one that sells more is named more about three times in five. The floor of 0.20 marks a link that accounts for under 4% of the order.
+
+The intervals come from drawing brands within each category again, 4,000 times. They carry the chance in which brands are listed. They leave out what other models, questions or dates would change. Questions can weigh a great deal. In another study of this program, questions written by other AI models typically moved a brand's share of answers by 21 points (post hoc, 38 consumer brands; González Castro, 2026d). The registrations do not say how categories are pooled. The scorer, written before the answers, divides centered ranks by the number of brands. Two other ways were tried after the results, and only the label of the advertising test depends on the choice (Section 4.3).
+
+## 2.3 Order of events
+
+Both registrations, with their brands, questions and code, were locked at public tags on 23 December 2026 and deposited at the Open Science Framework (OSF) before the first call. All answers came on the same day, at a cost of \$6.23. No question, brand, model, bar or test changed after the lock. This text was written after the results. It draws on two drafts whose main text was prepared before the lock, for every outcome. Appendix B lists what the records of deviations report.
+
+# 3. Study 1: spirits in Iowa
+
+## 3.1 Orders and brands
+
+In Iowa, stores buy their spirits from the state, and the state publishes every order by product and day (Iowa Department of Revenue, 2026). The study uses the orders of stores with a license to sell for use at home. These orders stand in for what shoppers buy, and the study does not test how close the two are.
+
+The eight kinds follow the state's own codes: vodka, bourbon, Canadian whisky, Scotch whisky, tequila, rum, gin, and brandy with cognac. In each, the registry takes the 25 brands with the most liters from December 2025 to November 2026, if they sold at least 1,000 liters. Canadian whisky has 20 such brands and brandy 18. A name that sells in two kinds is counted once in each, so 188 is a number of entries. Twelve entries are home brands of Iowa, such as Hawkeye. Nineteen are store brands that sold nine tenths or more of their liters to one chain, such as Kirkland at Costco. The brand rules and every product read are in the public files.
+
+Of the 188 entries, {{n.never1}} are never named, and they hold {{n.neverliters}} of the liters. Jose Cuervo is one of them, with {{n.cuervo}} of the tequila listed. Of all names given, {{n.out1}} are outside the registry, and for rum {{n.outrum}}. Appleton Estate, a rum just short of the registry, is in all 60 answers.
+
+## 3.2 Liters or dollars
+
+The link between naming and liters is undetermined: the bar of 0.30 lies inside the interval. The label stays the same in every registered repeat on part of the brands (Appendix C). It says little about the models. In the simulations of the registration, links that average 0.37 or 0.38 pass the bar in 11% to 17% of studies, and a link that averages 0.47 does so in 70%.
+
+The unit matters, and this is the main thing to know about Study 1. Two other measures of sales were registered without a verdict. With dollars in place of liters, the figure is {{s1.dollars}}. With the number of store and month pairs in which a product was ordered, it is {{s1.stores}}. These two intervals rest on 500 draws. With 4,000 the one for dollars is 0.43 to 0.63. A test on dollars would have passed the bar. The registered test is on liters, and its verdict stays undetermined.
+
+\begin{figure}[H]
+\begin{minipage}[c]{.475\linewidth}\includegraphics[width=\linewidth]{figs/fig_unit.pdf}\end{minipage}\hfill
+\begin{minipage}[c]{.515\linewidth}\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.345\linewidth}l@{}}
+\toprule Naming goes with & Figure & Status \\ \midrule
+Liters & {{s1.liters}} & Undetermined \\ \addlinespace[3pt]
+Dollars & {{s1.dollars}} & No verdict \\ \addlinespace[3pt]
+Price, at equal liters & {{s1.price}} & Confirmed \\ \addlinespace[3pt]
+Price, at equal dollars & {{w.price_dollars_held}} & Post hoc \\ \bottomrule
+\end{tabular}\end{minipage}
+\caption{Study 1 in liters and in dollars, for 188 best sellers in Iowa. Brackets hold the 95\% interval. The dashed line marks the bar of the liters test. ``No verdict'' is a registered figure without a verdict, and ``post hoc'' one made after the result.}\label{fig:unit}
+\end{figure}
+
+Liters say how much of a brand is bought, and dollars say how much is spent on it. Dollars are liters times price. Among these best sellers, price and liters are unrelated (rank correlation {{w.price_liters}}, computed after the result). Dollars therefore add price to the picture, and price goes with naming. The higher figure for dollars and the result on price are largely one finding seen from two sides. They are not wholly the same. In a check made after the result, price still goes with naming when dollars are held constant, at {{w.price_dollars_held}}.
+
+Study 2 measures sales in dollars. Part of the difference between "undetermined" here and "confirmed" there may come from the unit.
+
+## 3.3 Price
+
+At equal liters, naming goes with price per liter at {{s1.price}}, and the test is confirmed. The label is the same in every registered repeat. Two things limit what it says.
+
+Much of the figure comes from the bottom of the shelf (Figure \ref{fig:price}). The entries of each kind were put in thirds by price after the result. Of the {{p.0.entries}} in the cheapest third, {{p.0.ever}} are ever named. Selling a lot changes little. Among the {{p.0.bn}} that are also in the best-selling third of their kind, one is ever named. Without the cheapest third, the figure is {{ph.without_the_cheapest_third}} over 127 entries.
+
+The question matters too. When it asks for good value, the figure for all entries falls to {{s1.price_value}}. Spirits may be a kind of product where this matters more than elsewhere. In the study cited in Section 2.2, two sets of questions ordered 24 premium spirits with no positive relation (−0.15, post hoc). The figures of Study 1 belong to its four questions.
+
+\begin{figure}[H]
+\begin{minipage}[c]{.475\linewidth}\includegraphics[width=\linewidth]{figs/fig_price.pdf}\end{minipage}\hfill
+\begin{minipage}[c]{.515\linewidth}\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule Third by price & Entries & Ever named & Mean share \\ \midrule
+Cheapest & {{p.0.entries}} & {{p.0.ever}} & {{p.0.rate}} \\ \addlinespace[2pt]
+\quad best sellers & {{p.0.bn}} & {{p.0.bever}} & {{p.0.brate}} \\ \addlinespace[4pt]
+Middle & {{p.1.entries}} & {{p.1.ever}} & {{p.1.rate}} \\ \addlinespace[2pt]
+\quad best sellers & {{p.1.bn}} & {{p.1.bever}} & {{p.1.brate}} \\ \addlinespace[4pt]
+Dearest & {{p.2.entries}} & {{p.2.ever}} & {{p.2.rate}} \\ \addlinespace[2pt]
+\quad best sellers & {{p.2.bn}} & {{p.2.bever}} & {{p.2.brate}} \\ \bottomrule
+\end{tabular}\end{minipage}
+\caption{Study 1, naming by price: mean share of the 60 answers that name an entry. Best sellers are the entries in the top third of their kind by liters. Made after the result.}\label{fig:price}
+\end{figure}
+
+The label says that naming goes with price at a given number of liters. It does not say that the models look at prices or prefer expensive brands. Section 5 shows why.
+
+# 4. Study 2: listed companies
+
+## 4.1 Companies and figures
+
+A company enters if it sells to consumers in the United States, reports to the Securities and Exchange Commission, and draws about three quarters of its sales or more from one brand. The AI model that wrote the study judged the last point. The list of companies, with what else each one sells, is in the public files. Eight industries hold at least five such companies: restaurant and coffee chains, clothing and shoes, stores, furniture and mattresses, investment firms, car insurance, airlines and supermarkets. Private firms and companies with several brands are out, some leaders among them.
+
+*Sales* are the yearly revenue that the Commission files under 2025, for every country and line of business. *Advertising* is the yearly expense that the company reports for it, which {{n.adfirms}} of the 107 companies give. It is not one thing. The figure of Nike includes endorsement contracts, and that of Domino's is what its US franchisees paid into the advertising fund. The tests use ranks within an industry, which softens this.
+
+Of the 107 brands, {{n.never2}} are never named, and {{n.out2}} of all names given are outside the registry. State Farm and Vanguard, which are not in it, are in all 60 answers of their industries.
+
+## 4.2 Sales
+
+The sales test is confirmed, and its lower end of 0.304 clears the bar of 0.30 by 0.004. Figure \ref{fig:firm} shows how little margin that is. The registration repeats the test on five parts of the companies. In each the figure stays between 0.43 and 0.48, the lower end falls below the bar, and the label becomes undetermined.
+
+\begin{figure}[H]
+\begin{minipage}[c]{.475\linewidth}\includegraphics[width=\linewidth]{figs/fig_firm.pdf}\end{minipage}\hfill
+\begin{minipage}[c]{.515\linewidth}\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.36\linewidth}l@{}}
+\toprule Companies & Figure & Label \\ \midrule
+All 107 & {{s2.sales3}} & Confirmed \\ \addlinespace[2pt]
+Without 11 tied brands & {{s2.sales_tied}} & Undetermined \\ \addlinespace[2pt]
+Without agency ties & {{s2.sales_agency}} & Undetermined \\ \addlinespace[2pt]
+Without mergers & {{s2.sales_mergers}} & Undetermined \\ \addlinespace[2pt]
+Without franchises & {{s2.sales_franchised}} & Undetermined \\ \addlinespace[2pt]
+Without four insurers & {{s2.sales_insurers}} & Undetermined \\ \addlinespace[2pt]
+Without 15 tied brands & {{t2.sales15}} & Post hoc \\ \bottomrule
+\end{tabular}\end{minipage}
+\caption{Study 2, naming and company sales: the registered test and its registered repeats. The last row was computed after the result, when four more ties were found. Brackets hold the 95\% interval. The dashed line marks the bar.}\label{fig:firm}
+\end{figure}
+
+**Tied brands.** Eleven brands have ties with the author's employer or its agencies. Without them the figure is {{s2.sales_tied}}, which is undetermined. Several of them are the largest sellers of their industry, such as Walmart and Starbucks, and seven of the eleven are named in 18 answers or more. Leaving them out narrows the range of sales and leaves fewer companies. The estimate falls by 0.06, and the interval widens at its lower end. Four more brands with a tie were found after the result (`DEVIATIONS.md` of Study 2, Entry 8). Without all fifteen brands the figure is {{t2.sales15}} over 92 companies (post hoc), which would read undetermined too.
+
+**Two primary tests.** Study 2 has two primary tests and no correction for that. With a 97.5% interval, a common correction for two tests, the lower end would be about {{w.sales975}}, below the bar (computed after the result).
+
+**Random draws.** The registered starting number of the draws gives a confirmed test. So do 777 of the next 1,000 starting numbers, and the rest give an undetermined one.
+
+**One question at a time.** The interval draws companies and keeps the four questions. Taken one by one, they give figures from 0.34 to 0.54, and only one of the four intervals lies above the bar (Appendix C). These rows carry no label.
+
+**One company fewer.** The confirmed label is fragile, as the plan foresaw. In the registration's simulations, a link that averages 0.48 passes the test in 39% of studies. With the registered draws, leaving out any one of {{o.sales}} of the 107 companies makes the test undetermined (post hoc). Nike, Delta, Walmart and Starbucks are among them. The count moves with the draws, because many lower ends sit almost on the bar. In nine runs with 100,000 draws it was between 38 and 48, and in two with 1,000,000 it was 44 and 46.
+
+The size of the link is steadier than its label. In pairs of one industry with different naming rates, the company that sells more is named more in {{n.pairs2}} of {{n.pairs2n}} pairs. The link is mostly one between brands that are named at all and brands that are not. In the highest third by sales, 26 of 35 companies are named at least once, against 8 of 35 in the lowest. The industries differ. Investment firms run the other way, at {{n.investing}}. Several of the largest serve clients through advisers, and the questions ask for a firm for an investment account. That may explain it, and it was not tested.
+
+## 4.3 Advertising
+
+At equal sales, the link between naming and advertising is undetermined, at {{s2.ads}} over 87 companies. The interval runs from just below zero to well past 0.30.
+
+The rule asks for a second interval above zero, without two groups that could fake a link. The franchised chains are McDonald's, Domino's, Wendy's, Papa Johns, Jack in the Box, Wingstop and El Pollo Loco. The online firms are FIGS, Wayfair, Lovesac, Purple, Interactive Brokers, Robinhood, Webull, Wealthfront, Root and Lemonade. Without them the figure is {{s2.ads2}} over 71 companies. The rule needs both intervals above zero, so this one has no verdict of its own. The six registered repeats do not agree with each other either: three clear the rule and three do not (Appendix C). The one without mergers clears it by 0.003, and other random draws can undo that. None of them takes the place of the registered analysis.
+
+This label can tip as well, in the other direction. Leaving out any one of {{o.ads}} of the 87 companies, Crocs among them, would make the test confirmed (post hoc; about 20 with more draws). Without the eleven tied brands it is undetermined, and without all fifteen it is {{t2.ads15}} over 74 companies (post hoc), which would read undetermined.
+
+This is a weak test, for three reasons.
+
+- Sales and advertising move together. Their rank correlation is {{w.sales_ads}} in this sample (computed after the result). Company sales are also a rough measure of a brand's size, so part of the effect of size may show as an effect of advertising (Westfall & Yarkoni, 2016).
+- Sixteen companies report no advertising figure, McDonald's, Costco and Allstate among them. They may differ from those that report one.
+- The figure depends on how industries are pooled. Two other ways, tried after the result, give {{n.pool_raw}} and {{n.pool_std}}. The second would count as confirmed.
+
+The result is in line with Malthouse et al. (2026). Neither study shows that advertising has no effect.
+
+# 5. What a confirmed test can and cannot say
+
+A test is only as good as the rivals it can turn away. Both studies were run on made-up answers before the lock, and a separate review added worlds of its own. A made-up model has a preference that is known, so the share of runs that pass a test shows what else could produce the result (Table \ref{tab:worlds}).
+
+A model that follows fame passes both confirmed tests in most runs. A reader can take from a confirmed test that naming goes with price, or with company sales. The test gives no ground for choosing sales over fame, or a taste for expensive brands over fame.
+
+These worlds need care in both directions. How closely fame goes with sales and price in them was chosen by the reviewer, and nobody measured it. Part of a pass is therefore a real link with sales, one step removed. The size of the link is also a separate matter from the label. The world with fame in Study 1 was run again for this paper. It passes the price test in {{wo.fame.price}} of runs, and its figure averages {{wo.fame.price.m}} and never reaches the {{s1.price.v}} observed. Fame of that strength gives the label and a weaker link. If famous spirits cost more than the reviewer assumed, fame alone could give the full figure.
+
+\begin{table}[H]\centering\small\setstretch{1.05}
+\caption{Share of simulated studies in which a made-up model passes a test. All rows but the last were run before the lock.}\label{tab:worlds}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.61\linewidth}rr@{}}
+\toprule The made-up model & & \\ \midrule
+\textit{Study 1, spirits} & \textit{Liters} & \textit{Price} \\ \addlinespace[2pt]
+has no regard to sales or price & 0\% & 2\% \\
+follows fame, and famous brands sell more and cost more & 90\% & 98\% \\
+names what most stores carry & 96\% & 99\% \\ \addlinespace[4pt]
+\textit{Study 2, companies} & \textit{Sales} & \textit{Advertising} \\ \addlinespace[2pt]
+has no regard to money & 0\% & 0\% \\
+follows fame, and famous brands sell more & 75\% & 1\% \\
+passes over regional and little-known names & 94\% to 100\% & 8\% to 11\% \\ \addlinespace[4pt]
+\textit{Study 1, run after the result} & \textit{Liters} & \textit{Price} \\ \addlinespace[2pt]
+follows dollars spent and sees no price & {{wo.dollars.liters}} & {{wo.dollars.price}} \\ \bottomrule
+\end{tabular}\end{table}
+
+The last row of the table makes a related point with no assumption about fame. A model that follows only the money spent on a brand, and never sees a price, passes the price test in {{wo.dollars.price}} of runs. The price test holds liters constant, and what is left of money spent is price.
+
+The registrations did not print all of this. The 98%, the 99%, the 75% and the 94% to 100% were known from the review before the lock, and they belonged in the registrations.
+
+Two checks after the results tried to judge fame directly. In both, an AI model that had seen the answers said which brands are well known. Its judgment may repeat the answers, so the figures are no estimate of the link without fame. They are in Appendix A and play no part in the conclusions.
+
+# 6. Discussion
+
+**For someone who reads AI counts.** Among companies that live from one brand, those that sell more were named more. Among Iowa's best-selling spirits, naming went with money spent more than with volume. Many brands on the two lists are never named, about two thirds of the spirits and over half of the companies. A high count does not establish a strong seller, and a zero does not establish a weak one.
+
+**On the unit.** Whether naming "goes with sales" depended here on how sales were counted. A study that reports only one unit, or picks it after the result, can reach either answer. The unit should be fixed beforehand, and the other should be printed beside it.
+
+**On price.** The cheapest spirits are nearly absent from the answers, even when they sell in volume. This agrees with Malthouse et al. (2026), who saw models favor premium brands in two of five categories. It may not hold when assistants search the web: in a count by a company that sells such data, a store brand, Kirkland Signature, was the spirits brand recommended most (DataWeave, 2026). The pattern may come from fame, from the text that models learn from or from a lean to dearer goods. These data cannot say which.
+
+**On fame.** Monaco et al. (2026) find that naming rises with search interest, and Malthouse et al. (2026) find search interest the strongest of five signs of visibility. Fame is therefore a live explanation for every link reported here. It is not the only one. Parikh (2026) asked 102 models about 42 categories, without a measure of sales. The brand recommended most often differed from the brand named most often in 16 of them, and in 26 when a model first recommended and then picked one. The named brands were market leaders, by that author's description, and the picked ones mostly niche. A request to recommend may therefore pull away from fame. The survey measure in Malthouse et al. (2026) went with naming in cruises and hardly at all in the other four categories. The lack of a measure of fame is a gap in the design of both studies. A statement that AI answers follow market share needs a measure of fame beside the measure of sales.
+
+**On method.** Two steps would help. One is to measure how well people know each brand and hold that constant. Counts of searches may not serve for this, because they can move almost in step with sales (0.92 over 91 brands; González Castro, 2026c). The other is to compare a brand with itself where its sales differ and its national fame does not, as the study of banks does. A test should also be run before its lock against made-up models that follow simpler rivals, and the registration should print the pass rates.
+
+**On advertising and growth.** The studies give no reason to spend more on advertising, or less, because of what AI answers. They also say nothing about the prospects of any company. A panel study found more searches and site visits after an assistant recommended a brand, and it did not observe purchases (Iannelli & Ai, 2026). An agency reports that searches grew faster for the brands that AI places in its top three. It asked the AI after the growth and chose the cut at three after seeing the data, so the order of events is open (Grainger, 2026). Whether named brands go on to sell more has a registered test in each study here, and neither has been read.
+
+# 7. Limitations
+
+1. **Fame.** It was not measured. Public page views were considered as a stand-in and are not used, because an unpublished check by the program did not show that they follow familiarity closely enough.
+2. **Best sellers only.** The registry of Study 1 is chosen on the variable that the liters test uses, which usually lowers a correlation. Small rising brands are out.
+3. **One state.** The orders are those of Iowa, which has state-run wholesale and its own taste. The questions are for anyone in the United States.
+4. **Company sales.** They cover all countries and lines of business. Four car insurers earn most of their money elsewhere or give no share for cars.
+5. **One brand by judgment.** The rule of three quarters rests on an AI model's knowledge of the companies. A review of 40 annual reports found no clear exception in the parts it read.
+6. **Many ties.** Brands that are never named share one rank. The correlations speak mostly of which brands are named at all.
+7. **Repeats.** The five runs of one question are often alike, so 60 answers are worth less than 60 independent ones. They are too few for a claim about one brand.
+8. **Makers.** Brands of one maker are not independent, and the intervals treat them as if they were.
+9. **One date, three models, no web search.** The questions are in US English, were written by an AI model and went through an interface for developers. Other questions could give other figures and other labels (Sections 2.2, 3.3 and 4.2).
+10. **Sources.** Malthouse et al. (2026) was read in full. The other outside studies were read in part or as abstracts.
+
+# 8. What 2027 will add
+
+Two registered tests wait for later sales. The share test asks whether spirits that are named more than their sales explain gain share from February to July 2027. The growth test asks whether named companies grow faster in the second and third quarters of 2027. Each is scored once, by rules that are already locked. The share test is read when the state's file holds all of July 2027 and a later month. If no such file exists by December 31, 2027, it has no result. The growth test is read on the company figures as they stand on December 1, 2027. A follow-up paper will report both outcomes, whatever they are.
+
+# Declarations {-}
+
+The texts on conflicts of interest, use of the results and financial interests are those of section 8 of the two pre-registrations. They are joined here, and no sentence of them is reworded. The author's own statement, made after the results, follows the text on conflicts of interest. Passages that apply to one study are marked. The title page gives the registrations' names for the tests.
+
+## Conflict of interest {-}
+
+{{coi}}
+
+**The author's statement (25 December 2026).** "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research."
+
+Entries made after the results name five more brands with a tie: Entry 9 in the `DEVIATIONS.md` of Study 1 and Entry 8 in that of Study 2. They give the sources and the figures without those brands, and Appendix D marks them. No label of Study 1 changes. In Study 2 the sales test would read undetermined without all the marked brands (Section 4.2).
+
+## Use of the results {-}
+
+{{use}}
+
+## Financial interests {-}
+
+{{fin}}
+
+## Funding {-}
+
+Self-funded. No external funding supported this research.
+
+## Ethics {-}
+
+Not applicable; no human subjects. The file of the state names stores; the study adds them all up and reports none. No brand or company was contacted. The studies are no investment advice, and nothing in them is a statement about the value or the shares of a company.
+
+## Use of AI tools {-}
+
+Anthropic's Claude (Claude Opus 5.6) proposed both studies and wrote the registrations, the scripts, the tests and this paper, read the product and company names, and searched the literature. A second session of the same model reviewed the registrations and the code before the lock and repaired them. A third session tested the rules that read the answers, on made-up answers that it had written and coded itself, and made one small repair in each study. Nobody separate has checked those last repairs. After the results, further sessions that had written none of the studies reproduced the registered results with readers and statistics of their own. The judgments of fame in Appendix A come from such sessions. Another session read the two separate drafts as a critic and proposed joining them, and another wrote the first draft of this paper. After that, separate sessions searched public pages for ties, and one more added them, computed the figures of both studies with code of its own and read the paper again as a critic. One more session put the author's statement in, checked the references against public records and read the paper again as a critic. A last session, which had written none of the paper, computed the figures again from the raw answers with its own reader and corrected this draft. Yet another did the same once more for draft 5, compared the text with the registrations and added outside sources. All of these checks were made by separate sessions of the same AI model, and none by a person. Claude Fable 5.2, from the same vendor, gave a third of the answers. After that, one more session, which had written none of the paper, computed again with code of its own the figures that the earlier recounts had left out, among them the 1,000 starting numbers, the runs without one company, Appendix A, every row of Appendix D and the simulations. The registered figures came out the same, and the pass rates of the made-up worlds differed by up to nine points in a hundred. On December 25, 2026 one more session compared the text with two studies of the program that had become public (González Castro, 2026c, 2026d) and added what they mean for this paper. No person checked the code. The author takes responsibility for the publication.
+
+## Data and code availability {-}
+
+The registrations, the registries, the questions, the raw answers, the scorers and their output are in the repository github.com/thirdsystem-aias/aias, under `osf/v72/` and `osf/v73/`. The registrations, the answers and the results are also at OSF (osf.io/ec6wh), in `v72/` and `v73/`. Source of the spirits figures: Iowa Liquor Sales, 2023 to 2026, Alcohol Operations Bureau, Iowa Department of Revenue, data.iowa.gov, CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/>). Changed: orders were added up by product and month, and stores were removed. The company figures were saved from the Commission's public data on December 23, 2026. The registrations also define, for each brand, a ratio of its part of the mentions to its part of the sales. It has no margin of error, so it is not printed here, and it stands in the two tables of the public files.
+
+# References {-}
+
+\begingroup\small\setlength{\parskip}{4pt}
+
+BrandRank.AI. (2026, November 2). *Which car brands do AI engines recommend? Fall 2026 index*. Read on December 24, 2026, at <https://www.brandrank.ai/recommendation-share-index-auto>.
+
+Chu, X., & Hou, Y. (2026). *Incumbent advantage: Brand bias and cognitive manipulation dynamics in LLM recommendation systems*. arXiv:2606.17443.
+
+DataWeave. (2026, October 5). *AI visibility interactive dashboards: What AI assistants recommend across key US categories*. Read on December 24, 2026, at <https://dataweave.com/blog/ai-visibility-interactive-dashboards-brands-who-win-when-shoppers-ask-ai-what-to-buy>.
+
+González Castro, P. U. (2026a). *What AI Presence Does Not Predict: Amazon Best Sellers Rank as Discriminant Validity Evidence for the AIAS Construct*. SSRN 6847678. <https://ssrn.com/abstract=6847678>.
+
+González Castro, P. U. (2026b). *Does AI Name a Bank More Where It Is Stronger? A Pre-Registered Test in 71 US Cities*. Manuscript in preparation.
+
+González Castro, P. U. (2026c). *Do AI Answers Say More Than Brand Size?* Third System report TS-BR-v0.67-r1. Open Science Framework, <https://osf.io/ec6wh>, folder `v67`.
+
+González Castro, P. U. (2026d). *How Far Would a Brand's AI Score Move with Other Questions? A Pre-Registered Test of a Printed Margin of Error*. Open Science Framework, <https://osf.io/ec6wh>, folder `v75`.
+
+Grainger, D. (2026, November 4). AI picks the shortlist. Does branded search follow? Data from 418 brands. *HackerNoon*. <https://hackernoon.com/ai-picks-the-shortlist-does-branded-search-follow-data-from-418-brands>.
+
+Iannelli, M., & Ai, A. (2026). *From prompt to purchase: How AI brand recommendations move consumers on the open web*. arXiv:2606.10907.
+
+Iowa Department of Revenue, Alcohol Operations Bureau. (2026). *Iowa Liquor Sales, 2023 to 2026* [data set]. <https://data.iowa.gov>. CC BY 4.0.
+
+Kamruzzaman, M., Nguyen, H. M., & Kim, G. L. (2024). "Global is good, local is bad?": Understanding brand bias in LLMs. *Proceedings of EMNLP 2024*, 12695-12702. <https://doi.org/10.18653/v1/2024.emnlp-main.707>.
+
+Malthouse, E., Lee, K.-Y., Yang, J., Pal, S., & Feng, X. (2026). *Evaluating brand retrieval and ranking in large language model recommendations*. arXiv:2609.16304.
+
+Monaco, G., Lenti, J., & Pierri, F. (2026). *The popular get more popular: Auditing brand bias in generative search*. arXiv:2611.07614.
+
+Parikh, T. (2026). *How language models learn taste: Brand preference in LLMs*. arXiv:2610.28272.
+
+Recamara, J. (2026, August 31). AI chatbots don't recommend insurers in proportion to their market share, study finds. *Insurance Business*. <https://www.insurancebusinessmag.com/us/news/technology/ai-chatbots-dont-recommend-insurers-in-proportion-to-their-market-share-study-finds-588070.aspx>.
+
+Rienecker, J., Mpofu, K., Goel, N., Datta, S., Zhao, J., Danielsson, O., & Thorsen, F. (2026). *Auditing preferences for brands and cultures in LLMs*. arXiv:2603.18300.
+
+Securities and Exchange Commission. (2026). *EDGAR application programming interfaces: XBRL frames* [data set]. <https://data.sec.gov>.
+
+SmartScout. (2026, November 19). *Do chatbots recommend the brands Americans actually buy?* <https://www.smartscout.com/blog/chatbots-recommend-brands>.
+
+Westfall, J., & Yarkoni, T. (2016). Statistically controlling for confounding constructs is harder than you think. *PLoS ONE, 11*(3), e0152719.
+
+Zac, A., & Gal, M. S. (2025). *The price of advice: Experimental evidence on the effects of AI recommenders*. New Working Paper Series 375, Stigler Center, University of Chicago Booth School of Business. <https://hdl.handle.net/10419/336742>.
+
+Żatuchin, D. (2026). *Search, sources and facts: What drives an LLM's car-brand recommendations in Poland and Estonia*. arXiv:2612.09228.
+
+\endgroup
+
+# Appendix A. Fame as judged by an AI model that had seen the answers {-}
+
+Everything here was made after the results. The judgments come from sessions of Claude, from memory, after they had seen the answers. Claude is also one of the three models tested. The judgments may repeat the answers, in which case holding them constant removes part of the link by construction. No figure below estimates the link without fame.
+
+**Study 1.** The session listed 90 of the 188 entries as well known. With the list held constant beside liters, the figure for price goes from {{s1.price.v}} to {{f.price_list}}. A made-up model that names the listed brands with equal chance, whatever their price, passes the price test in all of 100 runs, with an average of {{f.listmean}}.
+
+**Study 2.** The session scored each company from 1 to 5 for how well known it is. With the scores held constant, the link between naming and sales goes from {{s2.sales.v}} to {{f.sales_fame}}. Made-up models that follow the scores and never see sales pass the sales test in 48% to 100% of 100 runs, and the advertising test in 3% to 76%, depending on how closely they follow them.
+
+The checks show that fame could give these results. They leave open whether it did.
+
+# Appendix B. Order of events and departures {-}
+
+- **Lock.** Study 1 was locked at 11:45:50 and Study 2 at 11:45:54 on 23 December 2026 (US Central time). The first day allowed for the calls was moved from January 11, 2027 to December 23, 2026 before the lock.
+- **Calls.** Study 1 ran from 19:37 to 20:04 and Study 2 from 20:04 to 20:35 (universal time).
+- **A pause.** Both run sheets asked for a pause before scoring if more than five answers named no listed brand. There were 60 such answers in Study 1, nearly all on rum and tequila. The script went on, and the first note on it claimed more reading than had been done. A separate session later read all 480 answers against their codes and found no error. In Study 2 there were 41, most of them on supermarkets. An AI model checked their names against the lists and changed nothing, and no person read them. A separate session's own reader later gave the same codes for 479 of the 480 answers, and the one difference touches no verdict.
+- **Figures left out of the registrations.** Section 5 gives them. The review's worlds also showed that the main interval of the advertising test alone passes falsely in up to 35% of runs, where the registration says up to 15%. The rule asks for two intervals for that reason.
+- **Two papers became one.** This was decided after the results were known, for the reason in Section 1. A dated entry in each record of deviations will report it. On December 24, 2026 the record of Study 1 holds ten entries (0 to 9) and that of Study 2 nine (0 to 8).
+- **Work done after the results.** It is marked as such in the text. The figures in Sections 3.2, 4.2 and 4.3 marked as computed after the result, and the last row of Table \ref{tab:worlds}, come from a program written for this paper, with draws of its own, or from the scorers run again without some brands. The same program ran the reviewer's worlds of fame again. The liters test passed in {{wo.fame.liters}} of runs and the price test in {{wo.fame.price}}, close to the review. The sales test passed in {{wo.fame.sales}} of 300 runs, against 75% of 150 runs in the review.
+
+# Appendix C. The tests on parts of the data {-}
+
+The first row of each study carries the registered verdict. The registrations also ask for a label in some repeats, and it follows the figure there: C confirmed, U undetermined. The registrations set 4,000 draws. The scorers use them for those rows and the first, and 500 for the others, on which no label depends. The registration of Study 2 says in one place that the plain advertising tag carries a label and in another that it does not. A third decimal stands where rounding would hide on which side of the bar a figure lies. Rows marked "post hoc" were computed after the results, with the scorers' own functions, and carry no label.
+
+Three other registered figures carry no verdict. Naming has no clear link with *past* change in share at equal liters in Study 1, at {{s1.past}}, or with past growth in Study 2, at {{s2.past}}. With advertising in the place of sales and nothing held constant, the figure of Study 2 is {{s2.adsalone}}, which mixes advertising with size.
+
+{{tableA}}
+
+\clearpage
+
+# Appendix D. What AI answered, brand by brand {-}
+
+**Descriptive. No row is a test.** "Named" is the number of the 60 answers of the category that name the brand. "Part" is the brand's part of the liters (Study 1, December 2025 to November 2026) or of the company sales (Study 2, filed under 2025, in every country and line of business) of the brands listed in its category. Of all names given, {{n.out1}} in Study 1 and {{n.out2}} in Study 2 are outside these tables. A repeat, or other questions, could change many rows. The tables describe what the models said. They are no statement about any brand or company, and no advice on its shares.
+
+† An agency in the corporate group of the author's employer has worked for the brand or its owner, now or in the past. ‡ The group sells through the company or supplies it. The marks of Absolut, Crocs, Delta, Nike and Frontier were added after the results. The Declarations and the two `DEVIATIONS.md` give the details. § Most of the company's sales come from other insurance than cars, or it gives no share. Third System, the author's research entity, sells brand diagnostics.
+
+{{tableD}}

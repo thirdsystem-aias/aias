@@ -139,3 +139,19 @@ No label changes. `H_Next` isn't read yet; its run without the marked brands wil
 **Who.** Sessions of Claude (Opus 5.6), from public pages, on December 23, 2026. A second session read the sources again and computed the figures with its own code. No person has checked them.
 
 **Effect on the registered verdicts:** none.
+
+## Entry 10 (after the result, 2026-12-25)
+
+**Two papers became one.** The registration speaks of "the study's paper". v0.72 and v0.73 were registered separately, four seconds apart (11:45:50 and 11:45:54 US Central on December 23, 2026), and each had a draft of its own. They are now reported in one paper, "Sales or Fame?", as Study 1 and Study 2.
+
+**When and why.** The idea came after both results were known, from a separate session of Claude (Opus 5.6) that read the two drafts as a critic. The author decided it on December 25, 2026. The studies share the models, the form of the questions, the statistic, the bar of 0.30 and the lack of a measure of fame. Read alone, this one gives an undetermined result on liters and a confirmed one on price that fame could produce. The two together show that the unit of sales matters and that neither study can tell sales from fame. A reader should know that the choice was made with the results in view.
+
+**What it changes.** The form of the report. Each registered test keeps its statistic, its bar and its label, and no verdict or figure combines the studies. `H_Shelf` stays UNDETERMINED on liters. The figure in dollars (0.55) was registered without a verdict and still has none. `H_Next` is read in 2027 by the locked rules and goes into a follow-up paper, whatever it says. The promise in §8 on early use holds until that one paper and the full table of this study are public. The full table is in its Appendix D.
+
+**New figures made after the result.** Price still goes with naming when dollars are held constant (0.29, 0.16 to 0.42). Among the 188 entries, price and liters are unrelated (0.00, −0.15 to 0.16). A made-up model that follows dollars spent and sees no price passes `H_Upmarket` in 100% of 300 runs. The program is `papers/sales_or_fame/recompute.py`.
+
+**One more figure that the review knew and the registration left out.** Entry 8 gives the 98%. The log of the same review also has `H_Upmarket` passing in 99% of runs for a model that names what most stores carry. The registration gives only the figure of that world for `H_Shelf` (96%). The paper prints both.
+
+**The short statement.** Entry 9 quotes sentences "Added to the paper's Declarations". The author decided on December 24, 2026 that the joint paper prints his own statement in their place, word for word. Since December 25, 2026 it ends its second sentence as in the paper of v0.75, because the registration marks brands with a tie: "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research." The paper points to Entry 9 for the brands, the sources and the figures without them. The marks in the table of brands stay.
+
+**Effect on verdicts.** None.

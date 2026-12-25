@@ -1,0 +1,100 @@
+{
+ "label": "post hoc, no verdict",
+ "made": "December 23, 2026, after the result",
+ "registered": {
+  "H_Shelf": {
+   "main": {
+    "value": 0.38510016807726566,
+    "low": 0.24278506591550844,
+    "high": 0.4956054274995776,
+    "brands": 188,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_Upmarket": {
+   "main": {
+    "value": 0.5124480611959769,
+    "low": 0.3970170142023914,
+    "high": 0.5890004206414002,
+    "brands": 188,
+    "categories": 8
+   },
+   "second": null,
+   "label": "CONFIRMED"
+  }
+ },
+ "without Absolut": {
+  "H_Shelf": {
+   "main": {
+    "value": 0.3839628259151317,
+    "low": 0.2368500085689696,
+    "high": 0.49654842590998943,
+    "brands": 187,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_Upmarket": {
+   "main": {
+    "value": 0.5087371438920022,
+    "low": 0.3919650839548935,
+    "high": 0.58841941522701,
+    "brands": 187,
+    "categories": 8
+   },
+   "second": null,
+   "label": "CONFIRMED"
+  }
+ },
+ "without the marked ones, as registered": {
+  "H_Shelf": {
+   "main": {
+    "value": 0.36711100055428475,
+    "low": 0.22069241086131697,
+    "high": 0.4878651784021566,
+    "brands": 182,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_Upmarket": {
+   "main": {
+    "value": 0.5191012713212296,
+    "low": 0.3991283923428181,
+    "high": 0.5980552443042907,
+    "brands": 182,
+    "categories": 8
+   },
+   "second": null,
+   "label": "CONFIRMED"
+  }
+ },
+ "without the marked ones and Absolut": {
+  "H_Shelf": {
+   "main": {
+    "value": 0.3658256510372616,
+    "low": 0.21875197960244,
+    "high": 0.4903354270377713,
+    "brands": 181,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_Upmarket": {
+   "main": {
+    "value": 0.5146637161767629,
+    "low": 0.3919176202431322,
+    "high": 0.5937788837017624,
+    "brands": 181,
+    "categories": 8
+   },
+   "second": null,
+   "label": "CONFIRMED"
+  }
+ }
+}
