@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.85 (does your line work on AI?): when a buyer asks for what a brand's line says, does an AI name the brand?
 
-**Revision r1, draft of December 25, 2026, not locked.** No model has been asked anything for this study.
+**Revision r1, locked on 2026-12-25 (UTC).** No model has been asked anything for this study.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
