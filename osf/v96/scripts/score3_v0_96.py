@@ -27,6 +27,8 @@ def spread(pairs):
 
 def past(first, second):
     two = {r["id"]: words(r["expected"]) for r in second}; pairs = []
+    if len(two) != len(second) or sorted(two) != sorted(r["id"] for r in first): raise SystemExit("the two readings don't hold the same tests, each once")
+    if {r["outcome"] for r in first if r["scope"] == "in"} - {"YES", "BETWEEN", "NO", "CAN'T TELL"}: raise SystemExit("an outcome isn't one of the four words")
     for r in first:
         said = words(r["expected"])
         if r["scope"] != "in" or r["known"] == "KNOWN" or said != two[r["id"]] or said & {"NONE", "DIRECTION"}: continue
@@ -42,6 +44,7 @@ def nxt(came, name="prereg/forecasts_v0_96.csv"):
     pairs = []
     for k, c in came.items():
         if k not in said: continue
+        if c not in said[k]: raise SystemExit(f"no such ending: {k} {c!r}")
         p = said[k]; mine = theirs = Q(0); soft = [l for l in p if l not in ("CONFIRMED", "KNOWN", "MORE", "FALSIFIED", "SEARCHES", "NO")]
         for l, v in p.items():
             b = Q(118, 186) if l in ("CONFIRMED", "KNOWN", "MORE") else Q(27, 186 * len(soft)) if l in soft else Q(41, 186)

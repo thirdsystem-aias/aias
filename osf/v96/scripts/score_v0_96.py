@@ -40,6 +40,7 @@ def same(a, b): return sorted(a.split(" or ")) == sorted(b.split(" or "))
 def joined(A, C):
     """The rule of section 3: a test on which the two readings differ gets no expectation. Matched by id."""
     c = {r["id"]: r["expected"] for r in C}
+    if len(c) != len(C) or sorted(c) != sorted(r["id"] for r in A): raise SystemExit("the two readings don't hold the same tests, each once")
     return [{**r, "expected": r["expected"] if same(r["expected"], c[r["id"]]) else "SPLIT"} for r in A]
 
 def main_set(rows): return [r for r in rows if r["scope"] == "in" and has(r) and r["known"] != "KNOWN"]
@@ -48,6 +49,8 @@ def label_past(lo, hi): return "CONFIRMED" if lo > 0 else "FALSIFIED" if hi < 0.
 
 def beats_yes(rows):
     m = main_set(rows)
+    for r in rows:
+        if r["scope"] == "in" and r["outcome"] not in (YES, BETWEEN, NO, CANT): raise SystemExit(f"no such outcome: {r['id']} {r['outcome']!r}")
     d = jack([(r["study"], credit(r["expected"], r["outcome"]) - (r["outcome"] == YES)) for r in m])
     f = jack([(r["study"], credit(r["expected"], r["outcome"])) for r in m]); y = jack([(r["study"], float(r["outcome"] == YES)) for r in m])
     return {"label": label_past(d[1], d[2]) if d[3] >= 40 and d[4] >= 15 else "UNDETERMINED", "difference": d[:3], "tests": d[3], "studies": d[4], "forecast_right": f[:3], "yes_right": y[:3]}
@@ -146,6 +149,7 @@ if __name__ == "__main__":
         r = past(load(S / "prereg/coding_a_v0_96.csv"), load(S / "prereg/coding_c_v0_96.csv"), load(S / "prereg/coding_b_v0_96.csv"), mo); out = S / "data/past_v0_96.json"
     elif sys.argv[1:] == ["--again"]:
         LOCK.guard(); mo = {r["id"]: r["month"] for r in load(S / "inputs/tests_v0_96.csv")}; new = {r["id"]: r["outcome"] for r in load(S / "data/corrections_january_v0_96.csv")}
+        if set(new) - set(mo): raise SystemExit(f"no such test: {sorted(set(new) - set(mo))}")
         A = [{**r, "outcome": new.get(r["id"], r["outcome"])} for r in load(S / "prereg/coding_a_v0_96.csv")]
         r = past(A, load(S / "prereg/coding_c_v0_96.csv"), load(S / "prereg/coding_b_v0_96.csv"), mo); out = S / "data/past_january_v0_96.json"
     elif sys.argv[1:] == ["--next"]:

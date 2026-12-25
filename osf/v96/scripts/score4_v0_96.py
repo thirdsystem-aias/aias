@@ -1,18 +1,24 @@
 """Fourth scorer of v0.96, written from sections 3 to 5 of the registration and the
 header lines of three csv files, before any other script of the study was opened.
 
-Where the text left a choice open, the choice is marked OPEN.
+The version written blind is in commit dc2c0a28. It agreed on the forecasts at once and not on the past: those
+sections didn't name the words of the coding files (YES, BETWEEN, NO, CAN'T TELL). The text names them now, and
+this file was changed to match (DEVIATIONS, Entry 2). What the first version left open is marked OPEN.
+
+usage: score4_v0_96.py --past | --next     says SAME or DIFFERENT beside the first scorer's file
 """
 import csv
+import json
 import math
+import sys
 from collections import defaultdict
 from pathlib import Path
 
 FORECASTS = Path(__file__).resolve().parent.parent / "prereg" / "forecasts_v0_96.csv"
 EPS = 1e-9
-# OPEN: the text doesn't give the words used in the columns scope, known, counts,
-# or for "only a direction" and "nothing beyond the hypothesis".
-NO_LABEL = {"", "-", "NONE", "NO", "NA", "N/A", "NOTHING", "NO LABEL", "NO ANSWER", "NOT RUN"}
+OUTCOMES = {"YES", "BETWEEN", "NO", "CAN'T TELL"}
+# OPEN in the blind version: the words of the columns scope, known and counts.
+NO_LABEL = {"", "-", "NONE", "NA", "N/A", "NOTHING", "NO LABEL", "NO ANSWER", "NOT RUN"}
 OUT_OF_SCOPE = {"no", "n", "0", "false", "out", "none"}
 KNOWN = {"yes", "y", "1", "true", "known", "built", "built in", "by construction"}
 COUNTS = {"yes", "y", "1", "true", "test", "tests", "label", "main"}
@@ -59,7 +65,7 @@ def interval(pairs):
     total = math.fsum(v for _, v in pairs)
     mean = total / n
     if g < 2:
-        return mean, -math.inf, math.inf
+        return mean, math.nan, math.nan
     left = [(total - math.fsum(v)) / (n - len(v)) for v in groups.values()]
     mid = math.fsum(left) / g
     half = t975(g - 1) * math.sqrt((g - 1) / g * math.fsum((x - mid) ** 2 for x in left))
@@ -74,26 +80,30 @@ def past(first, second):
     other = {}
     for r in second:
         if key(r) in other:
-            raise ValueError("a test stands twice in the second reading: %s" % (key(r),))
+            raise SystemExit("a test stands twice in the second reading: %s" % (key(r),))
         other[key(r)] = labels(r["expected"])
+    if {key(r) for r in first} != set(other):
+        raise SystemExit("the two readings don't hold the same tests")
     seen, pairs = set(), []
     for r in first:
         if key(r) in seen:
-            raise ValueError("a test stands twice in the first reading: %s" % (key(r),))
+            raise SystemExit("a test stands twice in the first reading: %s" % (key(r),))
         seen.add(key(r))
         said, came = labels(r["expected"]), norm(r.get("outcome"))
-        if str(r.get("scope", "")).strip().lower() in OUT_OF_SCOPE or came in NO_LABEL:
+        if str(r.get("scope", "")).strip().lower() in OUT_OF_SCOPE:
             continue
+        if came not in OUTCOMES:
+            raise SystemExit("no such outcome: %s %r" % (key(r), came))
         if str(r.get("known", "")).strip().lower() in KNOWN:
             continue
         if not said or said != other.get(key(r)):
             continue
         if len(said) > 2:
-            raise ValueError("more than two labels: %s" % (key(r),))
+            raise SystemExit("more than two labels: %s" % (key(r),))
         ours = (1.0 / len(said)) if came in said else 0.0
-        pairs.append((key(r)[1], ours - (1.0 if came == "CONFIRMED" else 0.0)))
+        pairs.append((key(r)[1], ours - (1.0 if came == "YES" else 0.0)))
     m, lo, hi = interval(pairs)
-    # OPEN: an interval between 0 and 10 points meets both rules; the first line of the table wins.
+    # OPEN in the blind version: an interval between 0 and 10 points meets both rules. The first line of the table wins.
     if len(pairs) < 40 or len({s for s, _ in pairs}) < 15:
         label = "UNDETERMINED"
     elif lo > EPS:
@@ -112,7 +122,7 @@ def plain(names):
     out = {x: 27 / 186 / len(cant) for x in cant}
     if set(rest) <= {"CONFIRMED", "FALSIFIED"}:
         yes, no = "CONFIRMED", "FALSIFIED"
-    else:  # OPEN: for other words, the ending named first stands for "confirmed"
+    else:  # OPEN in the blind version: for other words, the ending named first stands for "confirmed"
         yes, no = rest
     out.update({yes: 118 / 186, no: 41 / 186})
     return out
@@ -127,14 +137,15 @@ def nxt(came):
     result = {(norm(s), norm(t)): norm(v) for (s, t), v in came.items()}
     pairs = []
     for test, ch in chances.items():
-        got = result.get(test, "")
-        if got in NO_LABEL - {"NO"}:
+        if test not in result:
             continue  # never ran, so it isn't counted
+        got = result[test]
+        if got not in ch:
+            raise SystemExit("no such ending: %s %r" % (test, got))
         whole = math.fsum(ch.values())
         base = plain(list(ch))
-        ends = set(ch) | {got}  # an ending without a chance counts as a chance of 0
-        ours = math.fsum((ch.get(e, 0.0) / whole - (e == got)) ** 2 for e in ends)
-        theirs = math.fsum((base.get(e, 0.0) - (e == got)) ** 2 for e in ends)
+        ours = math.fsum((ch[e] / whole - (e == got)) ** 2 for e in ch)
+        theirs = math.fsum((base[e] - (e == got)) ** 2 for e in ch)
         pairs.append((test[0], theirs - ours))
     m, lo, hi = interval(pairs)
     if len(pairs) < 8 or len({s for s, _ in pairs}) < 5:
@@ -146,3 +157,26 @@ def nxt(came):
     else:
         label = "UNDETERMINED"
     return label, (m, lo, hi)
+
+
+def load(path):
+    with open(FORECASTS.parent.parent / path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+if __name__ == "__main__":
+    import lock_v0_96 as LOCK
+    LOCK.guard()
+    if sys.argv[1:] == ["--past"]:
+        got = past(load("prereg/coding_a_v0_96.csv"), load("prereg/coding_c_v0_96.csv"))
+        one = json.loads((FORECASTS.parent.parent / "data/past_v0_96.json").read_text())["H_Beats_Yes"]
+        fig = one["difference"]
+    elif sys.argv[1:] == ["--next"]:
+        got = nxt({(r["study"], r["test"]): r["label"] for r in load("data/outcomes_next_v0_96.csv")})
+        one = json.loads((FORECASTS.parent.parent / "data/next_v0_96.json").read_text())["H_Next"]
+        fig = one["gain"]
+    else:
+        raise SystemExit(__doc__)
+    same = got[0] == one["label"] and all((a != a and b != b) or abs(a - b) < 0.001 for a, b in zip(got[1], fig))
+    print("SAME" if same else "DIFFERENT", got[0], [round(v, 4) for v in got[1]])
+    sys.exit(not same)

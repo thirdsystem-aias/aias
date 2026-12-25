@@ -34,6 +34,8 @@ We did say it in many registrations, in words such as "lean marginal". We never 
 
 **What came out** is the published word. Where a public correction says that the registered rule gives another label, the correction counts. On the day of this text there are two in the list (`inputs/corrections_v0_96.csv`). More corrections are due in January 2027, and at least one of them concerns a test in this list. The count is therefore run once more in January with the corrections log as it stands then, and both are printed. The label is the first one.
 
+**The words in the files.** The studies used many words for the same few answers, so the codings use four: YES (confirmed), BETWEEN (marginal or partial), NO (falsified) and CAN'T TELL (undetermined). An expectation is one of these or two of them. DIRECTION and NONE mean that there was no label. `scope` is "in" for a test with an answer and "out" for the others. `known` is NEW, OLD DATA or KNOWN, and only KNOWN leaves a test out. If a test with an answer has none of the four words as its result, the count stops.
+
 **Two readings and a program.** A session of Claude read the registrations and coded every field by hand. A second session, which had written no part of this study, then read the registrations again and coded the expectations of all 258 tests. It found the passages with a wide list of words for expecting, and read the parts around them and the parts headed as predictions, so it didn't read every page of every text. Its file was committed before it opened the first coding. The third coding is a program written from the rule alone and committed before the hand coding, without its output being read. Its first run showed two faults of the program, which were mended once, so its second run isn't blind. The same session wrote the program and did the hand coding, so the two aren't independent in the way that two people would be.
 
 <!-- readings -->
@@ -64,13 +66,15 @@ The passage behind each expectation is in `coding_a_v0_96.csv` and `coding_c_v0_
 
 **Credit.** An expectation of one label gets 1 if it came true and 0 if not. One of two labels ("falsified or marginal") gets one half if either came true. The plain rule always says YES.
 
-**The figure.** Credit of our expectation less credit of "yes", as a mean over the 78 tests. The 95% interval leaves out one study at a time, with Student's t, because tests of one study rise and fall together.
+**The figure.** Credit of our expectation less credit of "yes", as a mean over the 78 tests. The 95% interval leaves out one study at a time, with Student's t, because tests of one study rise and fall together. It is centered on the mean over all tests, and its degrees of freedom are the number of studies less one.
 
 | `H_Beats_Yes` | Rule |
 |---|---|
 | CONFIRMED | The whole interval is above 0 |
 | FALSIFIED | The whole interval is below 10 points: a lead of ten or more is ruled out |
 | UNDETERMINED | Anything else, or fewer than 40 tests or 15 studies |
+
+An interval that lies between 0 and 10 points meets the first two rules. The first line wins then: it's confirmed, and the text says that the lead is under ten points.
 
 Where we said "yes" ourselves, the difference is zero by construction. So the test is decided by the 33 cases where we said something else, or named two labels.
 
@@ -188,7 +192,7 @@ The two sets differ most on v0.89's main question. The first set gives its check
 | v0.89 | `8d855b6d7dbb7e799bfb311f6096ea9da8f19c2f20c7012718f45aa162cdd413` |
 | v0.90 | `593421d1915cd6c6cb71b92b7637049f35f25fdab0f0ed70a37fe937cb0de5d3` |
 
-**The second test, `H_Next`.** For each test the score is the sum of squared distances between the chances and what came (1 for the label that came, 0 for the others; lower is better). The plain rule gives every test the shares of the public list of December 25: 118 confirmed, 41 falsified and 27 undetermined, so 63%, 22% and 15%. Results in between are left out, since none of the seven studies has such a label. Where a test has two endings of the "can't tell" sort, they share the 15%. The gain is the plain rule's score less ours, as a mean over tests, with an interval that leaves out one study at a time.
+**The second test, `H_Next`.** For each test the score is the sum of squared distances between the chances and what came (1 for the label that came, 0 for the others; lower is better). The plain rule gives every test the shares of the public list of December 25: 118 confirmed, 41 falsified and 27 undetermined, so 63%, 22% and 15% (the scorers use the counts, unrounded). Results in between are left out, since none of the seven studies has such a label. Where a test has two endings of the "can't tell" sort, they share the 15%. Where a test has other words, Known (v0.79 `H_Closer`) and More (v0.90 `H_Known`) get the share of confirmed, and Searches and No the share of falsified. If a counted test ends in a way that isn't in its row, the count stops. The gain is the plain rule's score less ours, as a mean over tests, with an interval that leaves out one study at a time.
 
 | `H_Next` | Rule |
 |---|---|
@@ -216,7 +220,7 @@ If our chances were exactly right, this test would say so in 44% of worlds. With
 
 | Result | In plain words |
 |---|---|
-| `H_Beats_Yes` confirmed | What we wrote beforehand carried knowledge: it did better than always saying yes |
+| `H_Beats_Yes` confirmed | What we wrote beforehand carried knowledge: it did better than always saying yes. If the whole interval is under ten points, the lead is small, and we say so |
 | `H_Beats_Yes` falsified | Our expectations beat a plain yes by less than ten points, if at all. Give them little weight |
 | `H_Beats_Yes` undetermined | The count can't tell |
 | `H_Next` confirmed | Our chances told more than the usual shares did |
@@ -253,6 +257,6 @@ This study opens no answer of any other study. Its first part uses published res
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects.
 
-**Use of AI tools.** Anthropic's Claude (Opus 5.6) wrote this text, the rule, the codings, the scripts, the tests and the forecasts. A second session of the same model did the separate review, the second reading of the expectations, the second set of forecasts and a third scorer. It had seen the first two scorers by then, so no scorer here was written blind. Claude models of the same maker gave answers in the studies that are counted and forecast here, beside models of other makers.
+**Use of AI tools.** Anthropic's Claude (Opus 5.6) wrote this text, the rule, the codings, the scripts, the tests and the forecasts. A second session of the same model did the separate review, the second reading of the expectations, the second set of forecasts and a third scorer. It had seen the first two scorers by then, so those three weren't written blind. A third session wrote a fourth scorer from sections 3 to 5 alone, before it opened the others. On made-up results it agreed at once on `H_Next`. On `H_Beats_Yes` it didn't, because those sections didn't name the words used in the files. We added them to the text and changed that scorer, so on this point its agreement isn't blind. Claude models of the same maker gave answers in the studies that are counted and forecast here, beside models of other makers.
 
 The author takes responsibility for the publication.

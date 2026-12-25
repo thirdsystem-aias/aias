@@ -17,6 +17,7 @@ test "$(git branch --show-current)" = "$BRANCH"
 test -z "$(git status --porcelain)"
 grep -q '^## Entry 0 ' osf/v96/DEVIATIONS.md
 grep -q '^## Entry 1 ' osf/v96/DEVIATIONS.md
+grep -q '^## Entry 2 ' osf/v96/DEVIATIONS.md
 # none of the seven studies may have a published score yet
 if git ls-remote --tags origin | grep -E 'v0\.(79|80|81|85|86|89|90)-(results|scor)'; then echo "STOP: a forecast study is scored already"; exit 1; fi
 # the three drafts must still be the texts that the forecasts were written from
@@ -114,7 +115,7 @@ echo "exit 0"
 
 **Expect:** `anchor written for` and the commit, then `exit 0`. Only after block 4 ended with `exit 0`. **The study is locked here.**
 
-## 6. Count the past, once, with both scorers
+## 6. Count the past, once, with four scorers
 
 ```bash
 (
@@ -124,6 +125,7 @@ cd $WT
 $PY -B $S/score_v0_96.py --past
 $PY -B $S/score2_v0_96.py --past
 $PY -B $S/score3_v0_96.py --past
+$PY -B $S/score4_v0_96.py --past
 git add osf/v96/data
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v0.96: the past, counted"
 git push origin "refs/heads/$BRANCH:refs/heads/v0.96"
@@ -132,9 +134,9 @@ echo "exit 0"
 )
 ```
 
-**Expect:** the figures, `SAME` twice, `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. The first scorer writes its file once and refuses a second time; if the block stopped after it, run the other two scorers and the lines below them alone. Whatever came out is published.
+**Expect:** the figures, `SAME` three times, `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. The first scorer writes its file once and refuses a second time; if the block stopped after it, run the other three scorers and the lines below them alone. Whatever came out is published.
 
 ## 7. Later
 
 - **January 2027, when the corrections log is out:** write `data/corrections_january_v0_96.csv` (columns `id,outcome`, one line for each test whose label a public correction changed), run `score_v0_96.py --again`, commit and deposit. The label of block 6 stays.
-- **When the seven studies are scored, or on May 31, 2027:** write `data/outcomes_next_v0_96.csv` (columns `study,test,label`, the names and labels of `forecasts_v0_96.csv`, tests that never ran, or ended with too few answers, left out), run `score_v0_96.py --next`, `score2_v0_96.py --next` and `score3_v0_96.py --next`, commit and deposit.
+- **When the seven studies are scored, or on May 31, 2027:** write `data/outcomes_next_v0_96.csv` (columns `study,test,label`, the names and labels of `forecasts_v0_96.csv`, tests that never ran, or ended with too few answers, left out), run `score_v0_96.py --next`, `score2_v0_96.py --next`, `score3_v0_96.py --next` and `score4_v0_96.py --next`, commit and deposit.

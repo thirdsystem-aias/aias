@@ -53,11 +53,50 @@ class T(unittest.TestCase):
             self.assertEqual({K.nxt(came)["H_Next"]["label"], *(k.nxt(came)[0] for k in SCORERS)}, {"UNDETERMINED"}); K.duel(came)
     def test_one_gate_stops(self):
         out = {k: "FALSIFIED" if "FALSIFIED" in M.F[k] else "CAN'T TELL" for k in M.T if k[0] != "v0.79"}; a = K.nxt(out)["H_Next"]
-        self.assertEqual((a["tests"], a["studies"]), (9, 6)); self.assertEqual(a["label"], K3.nxt(out)[0])
+        self.assertEqual((a["tests"], a["studies"]), (9, 6)); self.assertEqual({a["label"]}, {k.nxt(out)[0] for k in SCORERS})
     def test_no_room(self): self.assertEqual(K.nxt({("v0.89", "check with a complaint"): "NO ROOM"})["beside"]["v0.89 check with a complaint"]["chance_given"], 0)
     def test_second_set(self):
         f, m = K.forecasts(); g, n = K.forecasts("forecasts_second_v0_96.csv"); self.assertEqual(m, n)
         for k in f: self.assertLessEqual(set(f[k]), set(g[k])); self.assertAlmostEqual(sum(g[k].values()), 1)
+    def agree(self, A, C):
+        a = K.beats_yes(K.joined(A, [{**x, "expected": x["expected"].replace("/", " or ")} for x in C]))   # K.load does this
+        for k in SCORERS:
+            b = k.past(A, C); self.assertEqual(a["label"], b[0], k.__name__)
+            if a["studies"] > 1: [self.assertAlmostEqual(x, y, 3) for x, y in zip(a["difference"], b[1])]
+        return a
+    def test_four_scorers_with_studies_and_tests_missing(self):
+        for i in range(150):
+            A, C, _, _ = self.real(i); r = random.Random(i); st = sorted({x["study"] for x in A}); keep = set(r.sample(st, r.randint(0, len(st)))); p = r.choice([.5, .8, 1])
+            ids = {x["id"] for x in A if x["study"] in keep and r.random() < p}; self.agree([x for x in A if x["id"] in ids], [x for x in C if x["id"] in ids])
+    def flat(self, studies, tests, said, came):
+        A = [{"id": f"i{n}", "study": f"s{n % studies}", "test": f"t{n}", "scope": "in", "known": "NEW", "expected": said(n), "outcome": came(n)} for n in range(tests)]
+        return self.agree(A, [{**x, "expected": "/".join(reversed(x["expected"].split(" or ")))} for x in A])["label"]
+    def test_ties_and_smallest_numbers(self):
+        y, n = (lambda i: "YES"), (lambda i: "NO")
+        self.assertEqual(self.flat(20, 60, y, y), "FALSIFIED")      # interval of no width at 0
+        self.assertEqual(self.flat(20, 60, n, n), "CONFIRMED")      # no width at 1
+        self.assertEqual(self.flat(20, 200, lambda i: "NO" if i < 20 else "YES", lambda i: "NO" if i < 20 else "YES"), "CONFIRMED")   # no width at 0.10
+        self.assertEqual(self.flat(20, 400, lambda i: "NO" if i < 20 else "YES", lambda i: "NO" if i < 20 else "YES"), "CONFIRMED")   # 0.05: both rules hold, the first line wins
+        self.assertEqual(self.flat(20, 60, lambda i: "NO or BETWEEN", lambda i: "BETWEEN"), "CONFIRMED")
+        self.assertEqual([self.flat(15, 40, n, n), self.flat(15, 39, n, n), self.flat(14, 60, n, n)], ["CONFIRMED", "UNDETERMINED", "UNDETERMINED"])
+    def test_holes_stop_every_scorer(self):
+        A, C, _, _ = self.real(3); i = next(n for n, x in enumerate(A) if x["scope"] == "in")
+        for bad in ("", "CONFIRMED"):
+            B = [dict(x) for x in A]; B[i]["outcome"] = bad
+            for f in [lambda: K.beats_yes(K.joined(B, C))] + [lambda k=k: k.past(B, C) for k in SCORERS]: self.assertRaises(SystemExit, f)
+        for D in (C[1:], C + C[:1]):
+            for f in [lambda: K.joined(A, D)] + [lambda k=k: k.past(A, D) for k in SCORERS]: self.assertRaises(SystemExit, f)
+        for bad in ("", "MAYBE"):
+            for k in [K] + SCORERS: self.assertRaises(SystemExit, k.nxt, {("v0.80", "H_One"): bad})
+    def test_nothing_at_all(self):
+        self.assertEqual(self.agree([], [])["label"], "UNDETERMINED"); K.past([], [], [], {})
+    def test_next_any_tests_missing(self):
+        r = random.Random(8)
+        for i in range(200):
+            out = {k: r.choice(list(M.F[k])) for k in M.F if r.random() < r.choice([.5, .9])}; a = K.nxt(out)["H_Next"]; K.duel(out)
+            for k in SCORERS:
+                b = k.nxt(out); self.assertEqual(a["label"], b[0])
+                if a["studies"] > 1: [self.assertAlmostEqual(x, y, 3) for x, y in zip(a["gain"], b[1])]
     def test_columns(self):
         for x in "ab":
             rows = K.load(K.S / f"prereg/coding_{x}_v0_96.csv"); self.assertEqual(len(rows), 258)

@@ -22,3 +22,12 @@ A second session of the same AI model, which had written no part of this study, 
 - Added: the gain over equal chances; the score of the second set and the difference between the sets, without a label; a scorer in exact fractions; a refusal to write a count twice; no crash with an empty or one-study file; the paragraph on the group of twelve studies.
 - The seven texts that the forecasts rest on were checked again by SHA-256 on December 25. The drafts of v0.86, v0.89 and v0.90 were the newest ones on their branches.
 - No hit rate, lead or gain was worked out on real results.
+
+## Entry 2 (before the lock, December 25, 2026): a fourth scorer, written blind
+A third session of the same AI model, which had seen no script of this study, did the following in this order.
+- It read sections 3 to 5 of the registration and the header lines of the csv files, wrote `score4_v0_96.py` and committed it (dc2c0a28, SHA-256 47332c97f8f0c2bd6fb2d992e6f8fd46c894fba0294d4968a2a2e9cb677a93ac). Only then did it open the other scripts.
+- On made-up results the fourth scorer agreed at once with the others on `H_Next`. On `H_Beats_Yes` it gave other labels and figures. The reason was the text: sections 3 to 5 speak of "confirmed" and "falsified", and the files say YES and NO. Section 3 now names the words. The fourth scorer was changed to use them, so on this point it isn't blind any more.
+- Three more things could be read in two ways, though all scorers had read them alike: an interval between 0 and 10 points meets two rules (the first line wins), which ending of `H_Closer` and of v0.90's `H_Known` gets which share, and how the interval is centered. The text now says so.
+- Holes: an empty or misspelled result was counted as a wrong expectation by the first three scorers, and the third scorer gave a figure for an ending that doesn't exist. A test missing from one reading ended in a crash. All four scorers now stop with a message. A correction in January for a test that isn't in the list stops the count too.
+- No rule, bar, coding or forecast was changed, and the made-up tables are the same as before.
+- No hit rate, lead or gain was worked out on real results.
