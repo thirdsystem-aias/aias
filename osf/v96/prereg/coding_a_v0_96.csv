@@ -1,0 +1,259 @@
+id,study,test,scope,outcome,expected,sure,known,kind,passage
+t001,v0.18,Regime4 indie fragrance,in,BETWEEN,NONE,,NEW,THEORY,
+t002,v0.18,IdentityLoad moderator,in,BETWEEN,NONE,,NEW,THEORY,
+t003,v0.18,Recognition Recall dissociation generalization,in,BETWEEN,NONE,,NEW,THEORY,
+t004,v0.20,Type2 emergence,in,BETWEEN,NONE,,NEW,THEORY,
+t005,v0.20,Regime4 skincare,in,NO,NONE,,NEW,THEORY,
+t006,v0.20,Dissociation substrate generalization,in,YES,NONE,,NEW,THEORY,
+t007,v0.20,IdentityLoad moderator,in,NO,NONE,,NEW,THEORY,
+t008,v0.21,Type2 emergence,in,YES,YES,ONE,NEW,THEORY,EMERGED verdict probable but not guaranteed
+t009,v0.21,Regime4 cosmetics,in,NO,NONE,,NEW,THEORY,
+t010,v0.21,Dissociation substrate generalization,in,YES,NONE,,NEW,THEORY,
+t011,v0.21,IdentityLoad moderator,in,NO,NONE,,NEW,THEORY,
+t012,v0.22,Phantom Defunct,in,NO,NONE,,NEW,THEORY,
+t013,v0.22,Phantom Brand Persistence heritage,in,YES,NONE,,NEW,THEORY,
+t014,v0.22,Regime4 automotive,in,NO,NO,ONE,NEW,THEORY,predicted FALSIFIED on uniform Recognition saturation
+t015,v0.22,Dissoc substrate generalization,in,YES,NONE,,NEW,THEORY,
+t016,v0.22,IdentityLoad direct,in,YES,YES,ONE,NEW,THEORY,"Predicted CONFIRMED (high IL: A, D; low IL: B)"
+t017,v0.22,SubstrateRecognition PreScreen,out,,NONE,,NEW,INSTRUMENT,Predicted outcome: UNIFORM SATURATION
+t018,v0.23,Regime4,in,YES,NONE,,NEW,THEORY,
+t019,v0.23,RecognitionPrescreen,in,YES,YES,ONE,NEW,SIZE,expectation: premium spirits has high baseline LLM familiarity; floor-effect exclusions should be rare
+t020,v0.23,Phantom,out,,NONE,,NEW,INSTRUMENT,
+t021,v0.23,ILDirect,in,NO,NONE,,NEW,THEORY,
+t022,v0.23,C2 TwoChannel,in,YES,NONE,,NEW,THEORY,
+t023,v0.23,ConglomeratePortfolio,in,NO,YES,ONE,NEW,THEORY,P5. Conglomerate lift. Conglomerate-owned brands show 10-25% higher mean Presence composite than independents
+t024,v0.25,Convergent validity (composite),in,YES,YES,ONE,NEW,INSTRUMENT,"""prediction"": ""CONFIRMED"""
+t025,v0.25,Convergent validity (Recognition alone),in,NO,YES,ONE,NEW,INSTRUMENT,"""prediction"": ""CONFIRMED"""
+t026,v0.25,Convergent validity (Category Recall alone),in,YES,YES,ONE,NEW,INSTRUMENT,"""prediction"": ""CONFIRMED"""
+t027,v0.25,Discriminant anchoring,in,BETWEEN,YES,ONE,NEW,THEORY,"""prediction"": ""CONFIRMED"""
+t028,v0.25,Cell-level monotonicity,in,BETWEEN,BETWEEN,ONE,NEW,THEORY,"""prediction"": ""PARTIAL"""
+t029,v0.25,Discriminant validity (Identity Load),in,YES,YES,ONE,NEW,THEORY,"""prediction"": ""CONFIRMED"""
+t030,v0.26,PV Primary,in,NO,DIRECTION,,NEW,INSTRUMENT,expected_rho_direction: negative (moderate)
+t031,v0.26,PV Pooled,in,NO,DIRECTION,,NEW,INSTRUMENT,expected_rho_direction: negative (moderate)
+t032,v0.26,PV CellA,in,NO,NONE,,NEW,THEORY,
+t033,v0.26,PV Absent,in,CAN'T TELL,NONE,,NEW,THEORY,
+t034,v0.27,CV3 Primary,in,NO,YES,ONE,NEW,INSTRUMENT,ordering: rho_Profound ~= rho_HubSpot > rho_Trends(0.74); the bar is 0.60
+t035,v0.27,CV3 Profound,out,,NONE,,NEW,INSTRUMENT,
+t036,v0.27,CV3 SOM,out,,NONE,,NEW,INSTRUMENT,
+t037,v0.27,CV3 Discriminant,out,,NONE,,NEW,INSTRUMENT,
+t038,v0.27,CV3 Component,out,,NONE,,NEW,INSTRUMENT,
+t039,v0.27,CV3 Recognition Null,in,YES,YES,ONE,KNOWN,SIZE,Expected at ceiling (6/6)
+t040,v0.28,Disc Familiarity,in,CAN'T TELL,BETWEEN,ONE,NEW,INSTRUMENT,Registered prediction: rho 0.30-0.60 (PARTIAL modal)
+t041,v0.28,Disc Recognition,in,YES,NONE,,NEW,INSTRUMENT,
+t042,v0.28,Dissociation,out,,NONE,,NEW,INSTRUMENT,
+t043,v0.29,CV Baseline,in,YES,YES,ONE,KNOWN,INSTRUMENT,"""H_CV_Baseline"": ""CONFIRMED (expected)"""
+t044,v0.30,CPC Computable,in,YES,NONE,,OLD DATA,SIZE,
+t045,v0.30,CPC LevelConfound,in,CAN'T TELL,YES,ONE,OLD DATA,INSTRUMENT,Designed outcome: F2 confirms then F3 confirms
+t046,v0.30,CPC LevelCorrected,in,CAN'T TELL,YES,ONE,OLD DATA,INSTRUMENT,Designed outcome: F2 confirms then F3 confirms
+t047,v0.30,CPC SubstrateVariation,in,YES,NONE,,OLD DATA,INSTRUMENT,
+t048,v0.31,CPC Computable,in,YES,NONE,,OLD DATA,SIZE,
+t049,v0.31,CPC CrossCategory,in,YES,NONE,,OLD DATA,INSTRUMENT,
+t050,v0.32,ScoreRankStable,in,YES,YES,ONE,NEW,INSTRUMENT,PRIMARY confirmed (established-brand recall rank tends stable)
+t051,v0.32,ScoreMagnitudeStable,in,NO,NONE,,NEW,INSTRUMENT,
+t052,v0.32,EmergingInstability,in,NO,YES,ONE,NEW,THEORY,TERTIARY confirmed
+t053,v0.33,Provider Asymmetry,in,YES,YES,ONE,OLD DATA,THEORY,lean CONFIRMED (distinct corpora / RLHF)
+t054,v0.33,Provider Beyond Presence,in,YES,NO or BETWEEN,TWO,OLD DATA,INSTRUMENT,"GENUINELY OPEN, lean FALSIFIED-or-marginal"
+t055,v0.33,Provider Ordinal,in,CAN'T TELL,CAN'T TELL,ONE,OLD DATA,THEORY,lean UNDETERMINED (N=5 too thin to resolve)
+t056,v0.33,Provider Phantom,out,,NONE,,OLD DATA,INSTRUMENT,
+t057,v0.34,CPC Temporal Stability,in,YES,YES or BETWEEN,TWO,NEW,INSTRUMENT,lean CONFIRMED-or-marginal
+t058,v0.34,CPC Drift Beyond Presence,in,BETWEEN,NO or BETWEEN,TWO,NEW,INSTRUMENT,"GENUINELY OPEN, lean FALSIFIED-or-marginal"
+t059,v0.34,Presence Temporal Stability,in,BETWEEN,YES,ONE,NEW,INSTRUMENT,lean CONFIRMED
+t060,v0.34,Phantom Temporal Persistence,out,,NONE,,NEW,INSTRUMENT,
+t061,v0.35,Phantom CPC Signature,in,YES,NONE,,OLD DATA,THEORY,
+t062,v0.35,Phantom Beyond Presence,in,CAN'T TELL,NO or BETWEEN,TWO,OLD DATA,THEORY,Directional pre-commitment: lean FALSIFIED-or-marginal
+t063,v0.35,Phantom Cross Substrate,in,CAN'T TELL,NONE,,OLD DATA,THEORY,
+t064,v0.35,Phantom t2 Stability,out,,NONE,,OLD DATA,INSTRUMENT,
+t065,v0.36,RegimeInheritance,in,NO,YES,ONE,OLD DATA,THEORY,"""H_RegimeInheritance"": {""prediction"": ""SUPPORTED"""
+t066,v0.36,RegimeAutonomy,in,YES,NONE,,OLD DATA,THEORY,
+t067,v0.36,ResidualStructure,in,NO,NO,ONE,OLD DATA,THEORY,"""H_ResidualStructure"": {""prediction"": ""NOT SUPPORTED"""
+t068,v0.36,SaturationDegeneracy,in,NO,YES,ONE,OLD DATA,THEORY,"""H_SaturationDegeneracy"": {""prediction"": ""SUPPORTED"""
+t069,v0.37,IL Consistency,in,NO,BETWEEN,ONE,OLD DATA,THEORY,MARGINAL is acknowledged as a plausible MODAL outcome
+t070,v0.37,IL Presence Robustness,in,BETWEEN,NONE,,OLD DATA,THEORY,
+t071,v0.37,IL Cross Substrate,out,,NONE,,OLD DATA,INSTRUMENT,
+t072,v0.37,IL t2 Stability,out,,NONE,,OLD DATA,INSTRUMENT,
+t073,v0.41,Phi LongHorizon,in,YES,BETWEEN,ONE,NEW,INSTRUMENT,lean MARGINAL. Five months is long for a dispersion statistic
+t074,v0.41,Presence LongHorizon,in,YES,YES,ONE,NEW,INSTRUMENT,lean CONFIRMED
+t075,v0.41,Horizon Decay,in,BETWEEN,YES or BETWEEN,TWO,NEW,INSTRUMENT,"lean CONFIRMED for phi, MARGINAL for pi_hat"
+t076,v0.41,Drift Dissociation,in,YES,YES,ONE,NEW,INSTRUMENT,lean CONFIRMED
+t077,v0.41,Phantom LongPersistence,out,,NONE,,NEW,INSTRUMENT,
+t078,v1.7,CPC Defined,in,NO,NONE,,OLD DATA,SIZE,
+t079,v1.7,CPC Dissociates,in,NO,NONE,,OLD DATA,INSTRUMENT,
+t080,v1.7,CPC PhantomNull,in,YES,NONE,,OLD DATA,THEORY,
+t081,v1.8,CV Reproduces,in,YES,YES,ONE,KNOWN,INSTRUMENT,Directional lean: CONFIRMED
+t082,v1.8,MeanIndependent,in,YES,YES,ONE,OLD DATA,INSTRUMENT,Directional lean: CONFIRMED (risk: floor effects reintroduce coupling)
+t083,v1.8,LowRecallDefined,in,YES,YES,ONE,KNOWN,SIZE,Directional lean: CONFIRMED
+t084,v1.8,GradedRecognition,out,,NONE,,OLD DATA,INSTRUMENT,
+t085,v1.8,PositionalDissociation,in,NO,YES,ONE,OLD DATA,INSTRUMENT,Directional lean: CONFIRMED
+t086,v1.8,PhantomSignature,out,,NONE,,OLD DATA,INSTRUMENT,
+t087,v1.9,Presence Score Reliability,in,YES,YES,ONE,NEW,INSTRUMENT,lean CONFIRMED (0.97 over three weeks)
+t088,v1.9,Dissociation t3,in,YES,YES,ONE,NEW,INSTRUMENT,lean CONFIRMED
+t089,v1.9,Consistency Reliability,in,YES,BETWEEN,ONE,NEW,INSTRUMENT,lean MARGINAL: five months is long
+t090,v1.9,NoComposite t3,out,,NONE,,NEW,INSTRUMENT,
+t091,v1.10,Sep Presence,in,BETWEEN,BETWEEN,ONE,OLD DATA,INSTRUMENT,H1 lean MARGINAL
+t092,v1.10,Sep Consistency,in,YES,YES,ONE,OLD DATA,INSTRUMENT,H2 lean CONFIRMED
+t093,v1.10,Rank Stability,in,YES,YES,ONE,OLD DATA,INSTRUMENT,H3 lean CONFIRMED over three weeks
+t094,v1.10,Sep Presence Early,in,NO,NONE,,OLD DATA,INSTRUMENT,
+t095,v1.10,Rank LongHorizon,in,YES,BETWEEN,ONE,OLD DATA,INSTRUMENT,H5 lean MARGINAL over five months
+t096,v1.10,Early Stability,in,YES,NONE,,OLD DATA,INSTRUMENT,
+t097,v1.14 + v1.16,v1.14 Sep Presence,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t098,v1.14 + v1.16,v1.14 Sep Consistency,in,YES,NONE,,NEW,INSTRUMENT,
+t099,v1.14 + v1.16,v1.14 Sep Presence S1,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t100,v1.14 + v1.16,v1.14 Sep Coverage,out,,NONE,,NEW,INSTRUMENT,
+t101,v1.14 + v1.16,v1.14 Sep Grounding,out,,NONE,,NEW,INSTRUMENT,
+t102,v1.14 + v1.16,v1.14 Sep Sentiment,out,,NONE,,NEW,INSTRUMENT,
+t103,v1.14 + v1.16,Sep Presence,in,BETWEEN,DIRECTION,,OLD DATA,INSTRUMENT,PREC correlates positively with Presence; no band is predicted
+t104,v1.14 + v1.16,Sep Consistency,in,YES,YES,ONE,OLD DATA,INSTRUMENT,P3: PREC is separable from Consistency
+t105,v1.14 + v1.16,Retest t1 t2,in,YES,DIRECTION,,OLD DATA,INSTRUMENT,P2: lower than the archived 0.858; whether it reaches 0.50 is what H3 tests
+t106,v1.14 + v1.16,Sep Presence t4 S1,in,BETWEEN,NONE,,OLD DATA,INSTRUMENT,
+t107,v1.14 + v1.16,Retest t2 t3,in,YES,NONE,,OLD DATA,INSTRUMENT,
+t108,v1.12,Sep Presence,in,YES,BETWEEN,ONE,NEW,INSTRUMENT,H1 lean MARGINAL
+t109,v1.12,Sep Consistency,in,YES,YES,ONE,NEW,INSTRUMENT,H2 lean CONFIRMED
+t110,v1.12,Sep NamingRate,in,YES,YES,ONE,NEW,INSTRUMENT,H3 lean CONFIRMED
+t111,v1.12,Reliability,in,YES,BETWEEN,ONE,NEW,INSTRUMENT,H4 lean MARGINAL (7 CEPs per half)
+t112,v1.12,Sep Ranking,in,YES,NONE,,NEW,INSTRUMENT,
+t113,v1.12,Sep Sentiment,out,,NONE,,NEW,INSTRUMENT,
+t114,v1.12,Sep Presence Legacy,in,YES,NONE,,NEW,INSTRUMENT,
+t115,v1.12,Panel Replication,in,YES,YES,ONE,NEW,INSTRUMENT,H8 lean CONFIRMED
+t116,v0.40,Reinforce,in,YES,NONE,,NEW,THEORY,
+t117,v0.40,Amplify,in,NO,NONE,,NEW,THEORY,
+t118,v0.40,Afterlife,in,CAN'T TELL,NONE,,NEW,THEORY,
+t119,v0.40,Decay,in,BETWEEN,NONE,,NEW,THEORY,
+t120,v0.40,Flag,in,YES,NONE,,NEW,THEORY,
+t121,v0.40,Search,in,BETWEEN,NONE,,NEW,THEORY,
+t122,v1.19,H32 SetSampling,in,BETWEEN,BETWEEN,ONE,NEW,INSTRUMENT,H32_SetSampling lean MARGINAL
+t123,v1.19,H32 CueType,in,YES,YES,ONE,NEW,THEORY,H32_CueType lean CONFIRMED
+t124,v1.19,H34 Floor Signature,in,NO,CAN'T TELL or YES,TWO,NEW,THEORY,lean UNDETERMINED or CONFIRMED
+t125,v1.19,H34 Floor BeyondPresence,in,NO,NONE,,NEW,THEORY,
+t126,v1.19,H34 Defunct Occupancy,in,CAN'T TELL,CAN'T TELL,ONE,NEW,THEORY,lean UNDETERMINED (fewer than 10 answers)
+t127,v1.19,H35 IL Coverage,in,CAN'T TELL,BETWEEN or NO,TWO,NEW,THEORY,lean MARGINAL or FALSIFIED
+t128,v1.19,H35 IL Robust,in,CAN'T TELL,NONE,,NEW,THEORY,
+t129,v1.19,H35 IL CueType,in,CAN'T TELL,DIRECTION,,NEW,THEORY,Prediction: positive
+t130,v1.19,H36 Profile Replication,in,NO,BETWEEN,ONE,NEW,THEORY,lean MARGINAL
+t131,v1.19,H36 Typology,out,,NONE,,NEW,INSTRUMENT,
+t132,v0.42,Gen Presence,in,YES,NONE,,NEW,INSTRUMENT,
+t133,v0.42,Gen Phi,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t134,v0.42,Search Presence,out,,NONE,,NEW,INSTRUMENT,
+t135,v0.43,Pred Presence,in,NO,NONE,,NEW,THEORY,
+t136,v0.43,Pred Presence SA,in,NO,NONE,,NEW,THEORY,
+t137,v0.43,Pred Presence Momentum,in,NO,NONE,,NEW,THEORY,
+t138,v0.43,Pred Consistency,in,CAN'T TELL,NONE,,NEW,THEORY,
+t139,v1.20,Judge Agreement,in,YES,BETWEEN or YES,TWO,OLD DATA,INSTRUMENT,"v1.11, still standing: H1 lean MARGINAL-to-CONFIRMED"
+t140,v1.20,Sep Presence,in,NO,BETWEEN,ONE,OLD DATA,INSTRUMENT,"v1.11, still standing: H2 lean MARGINAL"
+t141,v1.20,Sep Consistency,in,YES,YES,ONE,OLD DATA,INSTRUMENT,"v1.11, still standing: H3 lean CONFIRMED"
+t142,v1.20,Stability Short,in,YES,BETWEEN,ONE,OLD DATA,INSTRUMENT,"v1.11, still standing: H4 lean MARGINAL"
+t143,v1.20,Sep Ranking,in,BETWEEN,NONE,,OLD DATA,INSTRUMENT,
+t144,v1.20,Stability Long,in,YES,NONE,,OLD DATA,INSTRUMENT,
+t145,v1.20,Naming Frequency,in,NO,NONE,,OLD DATA,INSTRUMENT,
+t146,v1.20,Recognition Sep,in,BETWEEN,YES,ONE,OLD DATA,INSTRUMENT,"v1.11, still standing: H8 lean CONFIRMED"
+t147,v1.20,Self Preference,in,YES,NONE,,OLD DATA,THEORY,
+t148,v1.13,Sep Presence,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t149,v1.13,Sep Consistency,in,YES,NONE,,NEW,INSTRUMENT,
+t150,v1.13,Run Reliability,in,CAN'T TELL,NONE,,NEW,INSTRUMENT,
+t151,v1.13,Sep Ranking,in,YES,NONE,,NEW,INSTRUMENT,
+t152,v1.13,Sep Sentiment,out,,NONE,,NEW,INSTRUMENT,
+t153,v1.13,Sep Coverage,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t154,v1.13,Struct Gap,in,CAN'T TELL,NONE,,NEW,THEORY,
+t155,v0.44,Spread,in,YES,NONE,,NEW,SIZE,
+t156,v0.44,Tier,in,YES,NONE,,NEW,THEORY,
+t157,v0.44,Separation,in,YES,NONE,,NEW,INSTRUMENT,
+t158,v0.62,Lang Presence es,in,YES,NONE,,NEW,INSTRUMENT,
+t159,v0.62,Lang Presence ko,in,YES,NONE,,NEW,INSTRUMENT,
+t160,v0.62,Lang Presence zh,in,YES,NONE,,NEW,INSTRUMENT,
+t161,v0.62,Lang Phi es,in,YES,NONE,,NEW,INSTRUMENT,
+t162,v0.62,Lang Phi ko,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t163,v0.62,Lang Phi zh,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t164,v0.62,Lang Rank es,out,,NONE,,NEW,INSTRUMENT,
+t165,v0.62,Lang Rank ko,out,,NONE,,NEW,INSTRUMENT,
+t166,v0.62,Lang Rank zh,out,,NONE,,NEW,INSTRUMENT,
+t167,v0.46,H1,in,YES,NONE,,NEW,THEORY,
+t168,v0.46,H2,in,YES,YES,ONE,NEW,THEORY,A CONFIRMED here is expected and weaker evidence than section 2.2
+t169,v0.46,H3,in,YES,NONE,,NEW,THEORY,
+t170,v0.46,H4,in,YES,NONE,,NEW,THEORY,
+t171,v0.46,H5,out,,NONE,,NEW,INSTRUMENT,
+t172,v1.26,H33 Retest,in,YES,YES,ONE,NEW,INSTRUMENT,H33_Retest lean CONFIRMED
+t173,v1.26,H33 W1,in,NO,BETWEEN,ONE,NEW,INSTRUMENT,H33_W1 lean MARGINAL
+t174,v1.26,H33 W2,in,YES,YES,ONE,NEW,INSTRUMENT,H33_W2 lean CONFIRMED
+t175,v1.26,H33 Sep W1,in,BETWEEN,YES,ONE,NEW,INSTRUMENT,H33_Sep both lean CONFIRMED
+t176,v1.26,H33 Sep W2,in,YES,YES,ONE,NEW,INSTRUMENT,H33_Sep both lean CONFIRMED
+t177,v1.26,H33 NF W1,in,NO,NONE,,NEW,INSTRUMENT,
+t178,v1.26,H33 NF W2,in,YES,NONE,,NEW,INSTRUMENT,
+t179,v1.28,H35 IL Coverage,in,NO,BETWEEN or NO,TWO,NEW,THEORY,H35_IL_Coverage lean MARGINAL or FALSIFIED
+t180,v1.28,H35 IL CueType,in,BETWEEN,NONE,,NEW,THEORY,
+t181,v1.29,H32b Parallel,in,NO,BETWEEN,CHANCE,NEW,INSTRUMENT,"lean MARGINAL (about half of collections), with FALSIFIED the second most likely (17% to 23%)"
+t182,v1.29,H32b SameUniverse,out,,NONE,,NEW,INSTRUMENT,
+t183,v1.29,H32b Retest,in,BETWEEN,YES,ONE,NEW,INSTRUMENT,lean CONFIRMED
+t184,v1.29,H32b Sep Naming,in,YES,YES,ONE,NEW,INSTRUMENT,lean CONFIRMED
+t185,v1.29,H32b Sep Presence,in,BETWEEN,YES,ONE,NEW,INSTRUMENT,lean CONFIRMED
+t186,AIAS 6.0 Preview,Structure,in,YES,BETWEEN,ONE,NEW,INSTRUMENT,PARTIAL is therefore a likely outcome even when every true overlap is small
+t187,AIAS 6.0 Preview,PC N3,in,YES,NONE,,NEW,INSTRUMENT,
+t188,v0.45,Stab Presence,in,YES,NONE,,NEW,INSTRUMENT,
+t189,v0.45,Stab Consistency,in,YES,NONE,,NEW,INSTRUMENT,
+t190,v0.45,Stab Drift,in,YES,NONE,,NEW,INSTRUMENT,
+t191,v0.45,Stab Search Presence,in,YES,NONE,,NEW,INSTRUMENT,
+t192,v0.48,Overlap Presence,in,YES,NONE,,NEW,INSTRUMENT,
+t193,v0.48,C Legacy Continuity,in,YES,NONE,,NEW,INSTRUMENT,
+t194,v0.48,Overlap Index Presence,in,YES,NONE,,NEW,INSTRUMENT,
+t195,v0.48,Overlap Consistency,in,NO,NONE,,NEW,INSTRUMENT,
+t196,v0.65,IL Order es,in,YES,NONE,,NEW,THEORY,
+t197,v0.65,IL Moderates Language es,in,BETWEEN,DIRECTION,,NEW,THEORY,Predicted sign negative
+t198,v0.65,IL Shift es,in,NO,NONE,,NEW,THEORY,
+t199,v0.65,IL Order ko,in,CAN'T TELL,NONE,,NEW,THEORY,
+t200,v0.65,IL Moderates Language ko,in,BETWEEN,DIRECTION,,NEW,THEORY,Predicted sign negative
+t201,v0.65,IL Shift ko,in,CAN'T TELL,NONE,,NEW,THEORY,
+t202,v0.65,IL Order zh,in,YES,NONE,,NEW,THEORY,
+t203,v0.65,IL Moderates Language zh,in,YES,DIRECTION,,NEW,THEORY,Predicted sign negative
+t204,v0.65,IL Shift zh,in,BETWEEN,NONE,,NEW,THEORY,
+t205,v1.21,t5 Judge Agreement,in,YES,NONE,,NEW,INSTRUMENT,
+t206,v1.21,t5 Sep Presence,in,BETWEEN,DIRECTION,,NEW,INSTRUMENT,correlates positively with Presence; no band is predicted
+t207,v1.21,t5 Sep Consistency,in,YES,YES,ONE,NEW,INSTRUMENT,P3: H3_t5 CONFIRMED
+t208,v1.21,Retest t4 t5,in,YES,DIRECTION,,NEW,INSTRUMENT,P2: lower than 0.7345
+t209,v1.21,t4 Sep Presence,in,YES,NONE,,OLD DATA,INSTRUMENT,
+t210,v1.21,t5 Naming Frequency,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t211,v1.21,t5 Self Preference,in,YES,NONE,,NEW,THEORY,
+t212,v1.22,HB1,in,BETWEEN,BETWEEN,ONE,NEW,INSTRUMENT,MARGINAL is the most likely single outcome
+t213,v1.22,HB2,in,YES,NONE,,NEW,INSTRUMENT,
+t214,v1.22,HB3,in,CAN'T TELL,CAN'T TELL,ONE,NEW,INSTRUMENT,UNDETERMINED is likely again
+t215,v1.22,HB4,in,YES,NONE,,NEW,INSTRUMENT,
+t216,v1.22,HB44,in,BETWEEN,DIRECTION,,NEW,THEORY,prediction positive
+t217,v1.22,HB44b,in,NO,DIRECTION,,NEW,THEORY,prediction positive
+t218,v1.22,HB46,in,BETWEEN,DIRECTION,,NEW,THEORY,Prediction: delta > 0
+t219,v1.22,HB46b,in,BETWEEN,DIRECTION,,NEW,THEORY,Prediction: delta > 0
+t220,v1.22,HB47,in,CAN'T TELL,DIRECTION,,NEW,THEORY,Prediction: d > 0
+t221,v1.22,HB47b,in,CAN'T TELL,CAN'T TELL,ONE,NEW,THEORY,Prediction: UNDETERMINED is likely
+t222,v1.22,HB48,in,YES,NONE,,NEW,THEORY,
+t223,v1.22,HB48b,out,,NONE,,NEW,INSTRUMENT,
+t224,v0.64,Muse Presence Choice List,in,YES,NONE,,NEW,THEORY,
+t225,v0.64,Muse Presence Choice Open,in,YES,NONE,,NEW,THEORY,
+t226,v0.64,Muse Ranking Choice List,in,BETWEEN,NONE,,NEW,THEORY,
+t227,v0.64,Muse Ranking Beyond Presence,in,YES,NONE,,NEW,THEORY,
+t228,v0.64,Muse Position List,out,,NONE,,NEW,THEORY,
+t229,v0.64,Muse Order Agreement,in,YES,NONE,,NEW,THEORY,
+t230,v0.64,Muse Concentration,in,YES,NONE,,NEW,SIZE,
+t231,v1.37,size,in,YES,BETWEEN or NO,TWO,OLD DATA,THEORY,H1 between the bars or below
+t232,v1.37,clubs,in,YES,NO,ONE,OLD DATA,THEORY,"H2 below 0.50 with the label ""made by the question"""
+t233,v1.37,tier,in,BETWEEN,YES,ONE,OLD DATA,THEORY,H3 confirmed
+t234,v0.66,False Recognition,in,YES,NONE,,NEW,SIZE,
+t235,v1.36,Matching Check,in,NO,NONE,,OLD DATA,SIZE,
+t236,v0.73,Sales,in,YES,NONE,,NEW,THEORY,
+t237,v0.73,AdMoney,in,CAN'T TELL,NONE,,NEW,THEORY,
+t238,v0.72,Shelf,in,CAN'T TELL,NONE,,NEW,THEORY,
+t239,v0.72,Upmarket,in,YES,NONE,,NEW,THEORY,
+t240,v0.71,Local,in,YES,NONE,,NEW,THEORY,
+t241,v0.71,Hometown,in,YES,NONE,,NEW,THEORY,
+t242,v0.71,Map,in,YES,NONE,,NEW,THEORY,
+t243,v0.68,Model Change,in,YES,NONE,,NEW,INSTRUMENT,
+t244,v0.68,Carry,in,BETWEEN,NONE,,NEW,INSTRUMENT,
+t245,v0.68,Model Change Item,in,YES,NONE,,NEW,INSTRUMENT,
+t246,v0.68,Model Change Ratio,in,YES,NONE,,NEW,INSTRUMENT,
+t247,v0.68,Inclusion Carry,in,YES,NONE,,NEW,INSTRUMENT,
+t248,v0.70,Bench,in,CAN'T TELL,YES,ONE,NEW,SIZE,A CONFIRMED H_Bench is the likely result
+t249,v0.70,Order,in,YES,NONE,,NEW,THEORY,
+t250,v0.70,Size,in,YES,NONE,,NEW,THEORY,
+t251,v0.69,Rival,in,YES,NONE,,NEW,THEORY,
+t252,v0.69,Rival Beats Biggest,in,CAN'T TELL,NONE,,NEW,THEORY,
+t253,v0.75,Transfer,in,NO,NONE,,NEW,INSTRUMENT,
+t254,v0.75,Typical,in,BETWEEN,YES,ONE,NEW,INSTRUMENT,"A repeat, expected to be confirmed"
+t255,v0.75,Six,in,YES,YES,ONE,NEW,INSTRUMENT,"A repeat, expected to be confirmed"
+t256,v0.87,Lifted Alone,in,CAN'T TELL,NONE,,OLD DATA,THEORY,
+t257,v0.67,Q1 Size,in,BETWEEN,NONE,,NEW,THEORY,
+t258,v0.67,Q2 Beyond Size,in,CAN'T TELL,NONE,,NEW,THEORY,
