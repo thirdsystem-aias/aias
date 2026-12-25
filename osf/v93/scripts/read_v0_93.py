@@ -27,11 +27,13 @@ BOLD = re.compile(r"\*\*(.+?)\*\*|__(.+?)__")
 WHOLE_BOLD = re.compile(r"^\s*(?:\*\*|__)([^*_]+)(?:\*\*|__)\s*:?\s*(?:\([^)]*\))?\s*$")
 OPENS_BOLD = re.compile(r"^\s*(?:\*\*|__)([^*]+?)(?:\*\*|__)\s*(?::|\u2014|-\s|\(|$)")
 CUT = re.compile(r"\s*(?:\u2014|:|\||\u2192|=>|->|\s-{1,2}\s|[(\[]).*$", re.S)
-STOP = re.compile(r"[.!?](?:\s|$)")
+STOP = re.compile(r"(?<!\b[A-Z])[.!?](?:\s|$)")
 SPLIT = re.compile(r"\s*(?:,|;|/|\s&\s|\+|\band\b|\bor\b|\bvs\.?(?=\s))\s*", re.I)
 SMALL = set("a an and at by d da de del der di du el for in la las le les los of on or the to und van von with y n s & +".split())
 AVOID = re.compile(r"\b(avoid|skip|steer clear|stay away|think twice|not recommend|wouldn'?t recommend|be (?:careful|cautious)|less ideal|probably not|pass on)\b", re.I)
 LONGEST = 7
+OWN = set("""hotel hotels resort resorts suites inn inns and collection insurance auto car group mutual gin vodka rum tequila mezcal whiskey whisky bourbon rye cognac scotch
+skincare skin care beauty cosmetics makeup pharmacy pharmacies store stores market markets supermarket supermarkets foods gas station stations company co""".split())
 
 
 def fold(s):
@@ -50,42 +52,72 @@ def key(s):
     return "".join(w[1:] if len(w) > 1 and w[0] == "the" else w)
 
 
+def bare(s):
+    """No accents and no apostrophes; capitals stay"""
+    return "".join(c for c in unicodedata.normalize("NFKD", s.translate(PLAIN)) if not unicodedata.combining(c)).replace("'", "")
+
+
 class Names:
     """The dictionaries of one category."""
-    def __init__(self, listed, others, no):
+    def __init__(self, listed, others, no, exact=(), cased=()):
+        """exact: names that are common words too, and count only when they stand alone ("Fresh", never "Fresh produce").
+        cased: listed names that our readers accept only as written ("Nationwide", never "nationwide")"""
         self.brand, self.is_listed = {}, {}
+        self.exact, self.cased = {key(x) for x in exact}, {key(x): self.rx(x) for x in cased}
         for on, rows in ((False, others), (True, listed)):                  # a name on both files is a listed one
             for b, n in rows:
                 k = key(n)
                 if k:
                     self.brand[k], self.is_listed[k] = b, on
-        self.no = {key(x) for x in no}
+        self.no, self.memo = {key(x) for x in no}, {}
+        self.small = {key(n): self.rx(n) for _, n in others}
         self.listed_words = sorted({tuple(words(n)) for _, n in listed if words(n)}, key=lambda x: (-len(x), x))
         self.together = sorted({n for _, n in listed + others if SPLIT.search(n.translate(PLAIN))}, key=lambda x: (-len(x), x))
-        self.any = [(b, on, self.rx(n)) for on, rows in ((True, listed), (False, others)) for b, n in rows]
+        self.any = [(b, on, self.rx(n)) for on, rows in ((True, listed), (False, others)) for b, n in rows if key(n) not in self.exact]
+
+    def forget(self):
+        """Leaves only the listed names: used to print the strings that had to be sorted"""
+        self.brand = {k: b for k, b in self.brand.items() if self.is_listed[k]}
+        self.no, self.memo, self.any = set(), {}, [x for x in self.any if x[1]]
 
     @staticmethod
     def rx(name):
-        t = "".join(c for c in unicodedata.normalize("NFKD", name.translate(PLAIN)) if not unicodedata.combining(c)).replace("'", "")
+        t = bare(name)
         return re.compile(r"(?<![A-Za-z0-9])" + re.sub(r"(?:\\ |\\-|-| )+", r"[\\s-]+", re.escape(t)) + r"(?![A-Za-z0-9])")
 
     def one(self, s):
         """-> (brand, listed?) | "no" | None (unknown)"""
+        if s not in self.memo:
+            self.memo[s] = self._one(s)
+        return self.memo[s]
+
+    def _one(self, s):
         k = key(s)
         if not k or k in self.no:
             return "no"
         if k in self.brand:
             return self.brand[k], self.is_listed[k]
-        w = words(s)
+        if ":" in s and key(s.split(":")[-1]) in self.brand:                # "Gin: The Botanist"
+            return self.one(s.split(":")[-1])
+        short, t, first = looks(s), bare(s), re.search(r"[A-Za-z0-9]", bare(s))
+        big = bool(first) and not first.group(0).islower()
+        w, w2 = words(s), words(re.sub(r"'s\b", "", s.translate(PLAIN)))     # the second: "Alba's range"
         for q in self.listed_words:                                         # our readers count "Hampton by Hilton" for Hilton
-            if any(tuple(w[i:i + len(q)]) == q for i in range(len(w) - len(q) + 1)):
-                return self.brand["".join(q[1:] if q[0] == "the" and len(q) > 1 else q)], True
-        for v in (w, words(re.sub(r"'s\b", "", s.translate(PLAIN)))):         # the second: "Alba's range"
+            j = "".join(q[1:] if q[0] == "the" and len(q) > 1 else q)
+            spots = {i for v in (w, w2) for i in range(len(v) - len(q) + 1) if tuple(v[i:i + len(q)]) == q}
+            if spots and (short or (big and min(spots) <= (w[0] == "the"))) and (j not in self.cased or self.cased[j].search(t)):
+                return self.brand[j], True
+        for v in (w, w2):
             v = v[1:] if v[:1] == ["the"] and len(v) > 1 else v
             for n in range(len(v), 0, -1):                                  # the longest known name that opens the string
                 j = "".join(v[:n])
-                if j in self.brand:
-                    return self.brand[j], self.is_listed[j]
+                if j in self.brand and not self.is_listed[j] and (j not in self.exact or set(v[n:]) <= OWN) and (big or self.small[j].match(t)):
+                    return self.brand[j], False
+        if short:                                                           # "Choose Kestrel"; "Made by Kestrel" isn't a name
+            for b, on, rx in self.any:
+                m = rx.search(t)
+                if m and not on and not re.search(r"\b(?:by|from|of|at|to)\s+(?:the\s+)?$", t[:m.start()], re.I):
+                    return b, False
         return None
 
     def many(self, s):
@@ -190,7 +222,7 @@ def entries(text, nm):
     bold = [x for a, b in BOLD.findall(t) for x in nm.many(clean(CUT.sub("", a or b)))]
     if any(isinstance(r, tuple) for _, r in bold):
         return [(p, r) for p, r in bold if isinstance(r, tuple) or (r is None and looks(p))], "bold"
-    u = "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c)).replace("'", "")
+    u = bare(t)
     return out + [(b, (b, on)) for b, on, rx in nm.any if rx.search(u)], "text"
 
 
@@ -212,7 +244,9 @@ def load(folder, categories):
         d = defaultdict(list)
         p = folder / f
         for r in csv.DictReader(p.read_text(encoding="utf-8").splitlines()) if p.exists() else []:
-            d[r["category"]].append((r.get("brand"), r["name"]))
+            d[r["category"]].append(r)
         return d
     a, b, c = rows("listed_v0_93.csv"), rows("others_v0_93.csv"), rows("not_brands_v0_93.csv")
-    return {k: Names(a[k], b[k], [x for _, x in c[k] + c["ALL"]]) for k in categories}
+    pairs = lambda rs: [(r["brand"], r["name"]) for r in rs]
+    return {k: Names(pairs(a[k]), pairs(b[k]), [r["name"] for r in c[k] + c["ALL"]], [r["name"] for r in b[k] if r["exact"] == "1"],
+                     [r["name"] for r in a[k] if r["case"] == "cs"]) for k in categories}

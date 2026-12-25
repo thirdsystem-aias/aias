@@ -36,13 +36,13 @@ def main():
             for c in (0.75, 0.80, 0.85, 0.88, 0.90, 0.92, 0.95, 0.98):
                 n = Counter(category(c, q, sd) for _ in range(300))
                 out["one_category"].append({"questions": q, "sd": sd, "true": c, **{w: round(100 * n[w] / 300) for w in ("COVERS", "CAN'T TELL", "MISSES")}})
-    worlds = {"All lists cover 97%": [0.97] * 11, "All lists cover 95%": [0.95] * 11, "All lists cover 90%": [0.90] * 11, "All lists cover 85%": [0.85] * 11,
-              "Nine cover 97%, two cover 70%": [0.97] * 9 + [0.70] * 2, "Eight cover 97%, three cover 80%": [0.97] * 8 + [0.80] * 3, "Half cover 97%, half 75%": [0.97, 0.75] * 5 + [0.97]}
+    worlds = {"All lists cover 97%": [0.97] * 8, "All lists cover 95%": [0.95] * 8, "All lists cover 90%": [0.90] * 8, "All lists cover 85%": [0.85] * 8,
+              "Six cover 97%, two cover 70%": [0.97] * 6 + [0.70] * 2, "Five cover 97%, three cover 80%": [0.97] * 5 + [0.80] * 3, "Half cover 97%, half 75%": [0.97, 0.75] * 4}
     for name, cs in worlds.items():
         n = Counter()
         for _ in range(200):
             o = rng.permutation(cs)
-            n[S.verdict([category(c, q, 0.10) for c, q in zip(o, QUESTIONS.values())])] += 1
+            n[S.verdict([category(c, q, 0.10) for c, q in zip(o, [q for k, q in QUESTIONS.items() if k not in K.SEEN])])] += 1
         out["study"].append({"world": name, **{w: round(n[w] / 2) for w in ("CONFIRMED", "UNDETERMINED", "FALSIFIED")}})
     (K.PREREG / "power_v0_93.json").write_text(json.dumps(out, indent=1) + "\n")
     for x in out["one_category"] + out["study"]:

@@ -12,13 +12,13 @@ def show(ref):
 
 
 def main():
-    out = [(r["category"], r["brand"], r["name"]) for r in csv.DictReader(io.StringIO(show(f"{K.C75}:osf/v75/prereg/names_v0_75.csv")))]
+    out = [(r["category"], r["brand"], r["name"], r["case"]) for r in csv.DictReader(io.StringIO(show(f"{K.C75}:osf/v75/prereg/names_v0_75.csv")))]
     for c, f in K.REGISTRY44.items():
         for r in csv.DictReader(io.StringIO(show(f"{K.C44}:osf/v44/registries/{f}"))):
-            out += [(c, r["brand"], a.strip()) for a in r["aliases"].split("|") if a.strip()]
+            out += [(c, r["brand"], a.strip(), r["match_rule"].strip()) for a in r["aliases"].split("|") if a.strip()]
     with open(K.PREREG / "listed_v0_93.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["category", "brand", "name"])
+        w.writerow(["category", "brand", "name", "case"])
         w.writerows(out)
     print(len(out), "names", len({x[:2] for x in out}), "brands")
 

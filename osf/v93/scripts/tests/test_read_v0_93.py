@@ -61,6 +61,14 @@ class Reader(unittest.TestCase):
     def test_unknown_is_kept(self):
         self.same("- **Zorbel**: new\n- **Alba**: old\n- Check the label first\n- **Look for seals**: yes", ["Alba"], [], ["Zorbel"])
 
+    def test_clauses_after_a_label(self):
+        """Added after the strings were seen: advice in running words doesn't make a brand"""
+        nm = R.Names(LISTED + [("Farland", "Farland")], OTHERS + [("On The Hill", "On The Hill"), ("Plain", "Plain")], NO, exact=["Plain"], cased=["Farland"])
+        for text, want in (("- Borel\n- **Tips:** drink it on the hill, or call companies like Alba", (["Borel"], [])), ("- **Tips:** Kestrel is good, Alba has more", (["Alba"], ["Kestrel"])),
+                           ("- Alba\n- Choose Kestrel\n- Made by Lumo\n- Farland farland\n- Plain talk\n- farland reach", (["Alba", "Farland"], ["Kestrel"]))):
+            a, b, _, _ = R.recommended(text, nm)
+            self.assertEqual((a, b), want, text)
+
     def test_once(self):
         self.same("People like Lumo.\n- Alba\n- Alba Labs\n- Kestrel\n- Kestrel Gold", ["Alba"], ["Kestrel"])
 

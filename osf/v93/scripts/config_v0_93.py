@@ -10,8 +10,9 @@ CATEGORIES = {"v0.20": "skincare", "v0.21": "makeup", "v0.23": "premium spirits"
               "QSR": "fast food", "APR": "clothing and department stores", "PHA": "pharmacies", "CVF": "convenience and fuel", "FAS": "luxury fashion"}
 BAR = 0.90            # share of a category's recommendations that go to brands on our list
 LEVEL = 0.95
-CONFIRM_AT = 9        # of 11 categories that cover
-FALSIFY_AT = 3        # of 11 categories that miss: 9 can't be reached any more
+SEEN = ("v0.20", "v0.21", "v0.23")      # their coverage was seen on the tuning answers, so they stay out of the study's word
+CONFIRM_AT = 6        # of the 8 other categories that cover
+FALSIFY_AT = 3        # of the 8 that miss: 6 can't be reached any more
 MAX_UNKNOWN = 0.02    # a category with more unclassified names than this gets no word
 
 # The answers, at the commits that are on origin

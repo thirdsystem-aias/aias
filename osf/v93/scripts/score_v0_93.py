@@ -1,8 +1,9 @@
 """score_v0_93.py -- how much of what AI recommends is on our lists? One run after the lock. No random draw.
 
   python3 score_v0_93.py             reads the pinned answers, writes data/v93_coded.csv, data/v93_verdicts.json and data/v93_brands.csv
-  python3 score_v0_93.py --strings   before the lock: prereg/strings_v0_93.csv, every string that opens an entry and is in none of the
-                                     three files, in alphabetical order, without counts, places or answers
+  python3 score_v0_93.py --strings   before the lock: prereg/strings_v0_93.csv, every string that opens an entry and holds no listed name, in
+                                     alphabetical order, without counts, places or answers
+  python3 score_v0_93.py --unsorted  before the lock: how many of them are in none of the three files (a number, no name)
 """
 import csv
 import json
@@ -105,10 +106,11 @@ def score(rows, owned):
     out, tables = {}, {}
     for c in K.CATEGORIES:
         out[c], tables[c] = one_category([r for r in rows if r["category"] == c], owned.get(c, {}))
-    words = [v["word"] for v in out.values()]
-    side = [word(v["with_the_owners_smaller_brands"], v["unknown_share"]) for v in out.values()]
-    return {"study": "v0.93", "verdict": verdict(words), "words": dict(Counter(words)), "verdict_with_the_owners_smaller_brands": verdict(side),
-            "words_with_the_owners_smaller_brands": dict(zip(out, side)), "categories": out}, tables
+    words = [v["word"] for c, v in out.items() if c not in K.SEEN]
+    side = {c: word(v["with_the_owners_smaller_brands"], v["unknown_share"]) for c, v in out.items()}
+    return {"study": "v0.93", "verdict": verdict(words), "words_that_count": dict(Counter(words)),
+            "verdict_with_the_owners_smaller_brands": verdict([w for c, w in side.items() if c not in K.SEEN]),
+            "words_with_the_owners_smaller_brands": side, "categories": out}, tables
 
 
 def owners():
@@ -129,9 +131,13 @@ def coded(nm):
 
 def main():
     import lock_v0_93
+    if sys.argv[1:] == ["--unsorted"]:
+        return print(len({(r["category"], R.key(x)) for r in coded(R.load(K.PREREG, K.CATEGORIES)) for x in r["unknown"]}), "strings unsorted")
     if sys.argv[1:] == ["--strings"]:
-        seen = defaultdict(dict)
-        for r in coded(R.load(K.PREREG, K.CATEGORIES)):
+        seen, only = defaultdict(dict), R.load(K.PREREG, K.CATEGORIES)
+        for n in only.values():
+            n.forget()
+        for r in coded(only):
             for x in r["unknown"]:
                 k = R.key(x)
                 seen[r["category"]][k] = min(x, seen[r["category"]].get(k, x))
@@ -155,9 +161,9 @@ def main():
         w.writeheader()
         w.writerows({"category": c, **p, "share": round(p["share"], 4)} for c, P in tables.items() for p in P)
     (K.DATA / "v93_verdicts.json").write_text(json.dumps({**res, "lock_commit": commit}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(res["verdict"], res["words"])
+    print(res["verdict"], res["words_that_count"])
     for c, v in res["categories"].items():
-        print(f"{K.CATEGORIES[c]}: {v['word']} {100 * v['cover']:.1f}% ({100 * v['low']:.1f} to {100 * v['high']:.1f})")
+        print(f"{K.CATEGORIES[c]}{' (seen before)' if c in K.SEEN else ''}: {v['word']} {100 * v['cover']:.1f}% ({100 * v['low']:.1f} to {100 * v['high']:.1f})")
 
 
 if __name__ == "__main__":

@@ -388,14 +388,14 @@
  "study": [
   {
    "world": "All lists cover 97%",
-   "CONFIRMED": 58,
-   "UNDETERMINED": 42,
+   "CONFIRMED": 67,
+   "UNDETERMINED": 33,
    "FALSIFIED": 0
   },
   {
    "world": "All lists cover 95%",
-   "CONFIRMED": 16,
-   "UNDETERMINED": 84,
+   "CONFIRMED": 30,
+   "UNDETERMINED": 70,
    "FALSIFIED": 0
   },
   {
@@ -407,20 +407,20 @@
   {
    "world": "All lists cover 85%",
    "CONFIRMED": 0,
-   "UNDETERMINED": 0,
-   "FALSIFIED": 100
+   "UNDETERMINED": 34,
+   "FALSIFIED": 66
   },
   {
-   "world": "Nine cover 97%, two cover 70%",
-   "CONFIRMED": 11,
-   "UNDETERMINED": 89,
+   "world": "Six cover 97%, two cover 70%",
+   "CONFIRMED": 14,
+   "UNDETERMINED": 86,
    "FALSIFIED": 0
   },
   {
-   "world": "Eight cover 97%, three cover 80%",
+   "world": "Five cover 97%, three cover 80%",
    "CONFIRMED": 0,
-   "UNDETERMINED": 26,
-   "FALSIFIED": 74
+   "UNDETERMINED": 35,
+   "FALSIFIED": 65
   },
   {
    "world": "Half cover 97%, half 75%",
