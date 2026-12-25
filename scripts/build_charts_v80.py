@@ -47,7 +47,7 @@ def first_name(s, out):
     ax.set_yticks([0, -1, -2]), ax.set_yticklabels([r[0] for r in rows], fontsize=8.2), ax.set_xlim(0, 1), ax.set_ylim(-2.6, .5)
     ax.set_xticks([0, .2, .4, .6, .8, 1]), ax.set_xticklabels(["0", "0.2", "0.4", "0.6", "0.8", "1"], fontsize=7.6), ax.grid(True, axis="x", color="#EAEAEA", lw=.6), ax.set_axisbelow(True), ax.tick_params(length=0, colors=INK)
     fig.subplots_adjust(top=.70, bottom=.17, left=.285, right=.97)
-    finish(fig, out, "chart_01_first_name", "How often the first name stayed the same", "Share of comparisons, averaged over categories", "Lines: 95% intervals. The mixed lists have no registered test.", "v80_verdicts.json")
+    finish(fig, out, "chart_01_first_name", "How often the number one stayed the same", "Share of comparisons, averaged over categories", "Lines: 95% intervals. The mixed lists have no registered test.", "v80_verdicts.json")
 
 
 def shares(s, out):

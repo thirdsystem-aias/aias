@@ -38,6 +38,7 @@ for a, b, c in itertools.product(*(RANGE[k] for k in RANGE)):
             assert not re.search(r"\bnan\b|None|\{|  |\.\.|\ba share of n/a", v), (k, v)
             assert not re.search(r"\w['’](t|s been|re|ve|ll)\b|\bI\b", v), ("contraction or first person", v)
             assert not JUDGE.search(v), ("a word of judgment", v)
+            assert "first name" not in v and (not few or "may matter" not in v), ("the first name of an answer, or a reading with too few categories", v)
             for x in re.split(r"(?<=[.?]) (?=[A-Z*])", v):
                 seen.setdefault((k, re.sub(r"[-+]?\d[\d.,]*", "#", x)), x)
 print(n, "outcomes,", len(seen), "different sentences")

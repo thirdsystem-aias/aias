@@ -1,6 +1,6 @@
 """The run on the real data, after the study's own --run and before anything is published. Reads the study's folder, writes only to --out.
 
-  /Users/pablou/aias/venv/bin/python check_real.py --study /Users/pablou/aias/_worktrees/v0.80/osf/v80 --out ./real
+  python check_real.py --study osf/v80 --out ./real
 
 Run 1 takes the names as the study read them (data/v80_coded.csv, joins applied) with the locked scorer's readings: every difference is a fault in a program.
 Run 2 does the same with this program's own readings of the open places in sections 3 and 4: shows whether one of them changes a result.

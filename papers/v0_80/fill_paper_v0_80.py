@@ -28,8 +28,9 @@ OWN = re.compile(r"samsung|harman|\bjbl\b|\bakg\b|the shilla|shilla stay|beanpol
 TIED, OWN_OUT, TWICE = "without the marked brands", "without a model's answers to its own maker's questions", "first group if authors differ twice as much"
 SIMS = {"Like the archive, authors differ as measured (0.056)": "Like the archive, writers differ as measured", "Like the archive, authors don't differ": "Like the archive, writers do not differ", "Fame alone, steady": "Fame alone, steady",
         "Always the same list": "Always the same list", "One real favorite, 15 points ahead": "A favorite 15 points ahead", "One real favorite, 35 points ahead": "A favorite 35 points ahead", "Names at random": "Names at random"}
-SECOND_USE = "The same answers serve once more, for a check outside this registration on the margin of a later version of the program's score. Its rules were fixed before the first call (deviations log, Entry 7), and it changes no result here."
-COI = "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research."
+SECOND_USE = "Other studies of the program use the same answers, among them a check of the margin of a later version of its score (deviations log, Entries 7 and 8). Those that test on these answers had their rules fixed before the first call. They change no result here, and they do not confirm it independently."
+COI = "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and {}. My employer had no role in this research."
+SOME = ("some may be in this study", "some of those brands are in this study")        # the second when an answer named a brand that the registration marks
 
 
 def f2(x, *bars):
@@ -102,12 +103,13 @@ def texts(s):
     mixed, apart = f2(mix["same_first"]), mix["low"] > 0 or mix["high"] < 0
     B = {}
     B["A_MAIN"] = {"FALSIFIED": f"Two writers' sets of 12 questions gave the same most named brand in a share of {one}, below the bar of 0.80 that the registration had set. A list that prints one number one says more than its answers do.",
-                   "CONFIRMED": f"Two writers' sets of 12 questions gave the same most named brand in a share of {one}, above the bar of 0.80 that the registration had set. In these categories the first name mostly did not depend on whose questions were asked.",
+                   "CONFIRMED": f"Two writers' sets of 12 questions gave the same most named brand in a share of {one}, above the bar of 0.80 that the registration had set. In these categories the number one mostly did not depend on whose questions were asked.",
                    "UNDETERMINED": f"Two writers' sets of 12 questions gave the same most named brand in a share of {one}. " + (f"Only {n} categories had enough answers and the registration asks for 14, so there is no verdict." if s.few else "The interval contains the bar of 0.80, so the study makes no claim.")}[L["H_NumberOne"]]
-    B["A_MIX"] = (f"Lists that mix the writers kept the first name in a share of {mixed}" + (", and the two figures cannot be told apart." if not apart else ", more often than two writers did." if mix["high"] < 0 else ", less often than two writers did."))
-    B["A_AI"] = {"FALSIFIED": f"Two models shared a first name in a share of {ai}, below the bar of 0.50.", "CONFIRMED": f"Two models shared a first name in a share of {ai}, above the bar of 0.50.", "UNDETERMINED": f"Two models shared a first name in a share of {ai}, and the study gives no verdict on it."}[L["H_One"]]
+    B["A_MIX"] = (f"Lists that mix the writers kept the number one in a share of {mixed}" + ("." if s.few else ", and the two figures cannot be told apart." if not apart else ", more often than two writers did." if mix["high"] < 0 else ", less often than two writers did."))
+    B["A_AI"] = {"FALSIFIED": f"Two models shared a number one in a share of {ai}, below the bar of 0.50.", "CONFIRMED": f"Two models shared a number one in a share of {ai}, above the bar of 0.50.", "UNDETERMINED": f"Two models shared a number one in a share of {ai}, and the study gives no verdict on it."}[L["H_One"]]
     shown = [c for c in s.use if s.top[c]]
-    B["A_TOP"] = (f"One brand could be called named most in {num(len(s.named))} of {n} categories." if s.passes else "The check before printing did not pass, so no category shows which brands stand at the top.")
+    B["A_TOP"] = ((f"In none of the {n} categories could one brand be called named most." if not s.named else f"One brand could be called named most in {num(len(s.named))} of {n} categories, under a margin that is probably too narrow.") if s.passes else
+                  "With fewer than 14 categories the rules allow no top, so none is shown." if s.few else "The check before printing did not pass, so no category shows which brands stand at the top.")
     # 3.1 answers
     by, gone = s.second["answered"], [m for m, k in s.second["answered"].items() if k < 768]
     silent, cut = sum((V.get("answers_without_a_name") or {}).values()), V.get("cut_short") or 0
@@ -115,11 +117,12 @@ def texts(s):
                     + (f" {num(silent).capitalize()} answer{'s' if silent != 1 else ''} named no brand and stay{'' if silent != 1 else 's'} in the count." if silent else "") + (f" {num(cut).capitalize()} answer{'s' if cut != 1 else ''} came back cut short." if cut else "")
                     + (f" Too few answers came back for {words(s.left)}, and the registered rule leaves {'it' if len(s.left) == 1 else 'them'} out." if s.left else ""))
     # 3.2 main test
-    B["R_MAIN"] = (f"H1 is {L['H_NumberOne'].lower()}. The first name was the same in {one} of the comparisons between two sets. " + {
+    B["R_MAIN"] = (f"H1 is {L['H_NumberOne'].lower()}. The number one was the same in {one} of the comparisons between two sets. " + {
         "FALSIFIED": "The whole interval lies below 0.80.", "CONFIRMED": "The whole interval lies above 0.80.",
         "UNDETERMINED": f"With {n} categories the registered rule gives no verdict." if s.few else "The interval contains 0.80."}[L["H_NumberOne"]])
     B["R_MIX"] = (f"Four lists that mix the writers gave {mixed}. The difference between the two figures is {mix['difference']:+.2f} (95% interval {mix['low']:+.2f} to {mix['high']:+.2f}). ".replace("+0.00", "0.00").replace("-0.00", "0.00") + (
-        "The interval contains zero, so " + ("the questions matter, whoever writes them." if L["H_NumberOne"] == "FALSIFIED" else "there is no sign that the writer matters.") if not apart else
+        "With so few categories the comparison is not interpreted." if s.few else
+        "The interval contains zero. " + ("So the questions matter, whoever writes them, and an effect of the writer is neither shown nor ruled out." if L["H_NumberOne"] == "FALSIFIED" else "An effect of the writer is neither shown nor ruled out.") if not apart else
         "Mixed lists agree more often, so the writer may matter beyond the questions. This comparison had no registered verdict." if mix["high"] < 0 else "Mixed lists agree less often, so nothing here points to the writer. This comparison had no registered verdict."))
     o = s.second["other_reading"]
     B["OTHER"] = ("The registration counts shared first places in part and leaves two readings open. The scorer divides the names in common by all names that are first in either list. "
@@ -127,35 +130,37 @@ def texts(s):
                   + ("The verdicts do not change." if all(o[k]["label"] == L[k] for k in o) else "**The choice of reading changes a verdict**, so that verdict should be read with care."))
     S, names = V["sensitivity"], {**{f"without {m}": x for m, x in MODELS.items()}, **{f"without the questions of set {a}": x for a, x in SETS.items()}, OWN_OUT: "a model's answers to questions from its own maker", TIED: "the marked brands"}
     flips = [names[k] for k in names if S[k]["H_NumberOne"]["label"] != L["H_NumberOne"]]
-    B["REPEATS"] = ("" if s.few else f"The registration asked for {num(len(names))} repeats of the test, each leaving out one part of the data (Table 4). " + ("The verdict was the same in all of them." if not flips else f"The verdict changed when {words(flips)} {'was' if len(flips) == 1 and flips[0] in MODELS.values() else 'were'} left out."))
+    B["REPEATS"] = ("" if s.few else f"The registration asked for {num(len(names))} repeats of the test, each leaving out one part of the data (Table 4). " + ("The verdict was the same in all of them." if not flips else (f"The verdict changed in {num(len(flips))} of them, the one{'s' if len(flips) > 1 else ''} without " + words(flips).replace(" and ", " and without ") + ".")))
     # 3.3 models
-    B["R_AI"] = (f"H2 is {L['H_One'].lower()}. Two models had the same first name in {ai} of the comparisons. " + {
-        "CONFIRMED": "The models mostly share a number one. Fame would do that too.", "FALSIFIED": "In most cases another model gives another first name.",
+    B["R_AI"] = (f"H2 is {L['H_One'].lower()}. Two models had the same number one in {ai} of the comparisons. " + {
+        "CONFIRMED": "Two models share a number one more often than not. Fame would do that too.", "FALSIFIED": "In most cases another model gives another number one.",
         "UNDETERMINED": f"With {n} categories the registered rule gives no verdict." if s.few else "The interval contains 0.50, so the study cannot say whether two models agree more often than not."}[L["H_One"]])
     # 3.4 tops
     luck = f2(T["check_holds"]["by_luck"])
     ok = [c for c in s.use if s.passes and not s.top[c]]
-    B["R_CHECK"] = (f"The check looks for the first name of one set in the top built from the other three. It was there in {chk}, and luck would give {luck}. " + (
+    B["R_CHECK"] = (f"The check looks for the number one of one set in the top built from the other three. It was there in {chk}, and luck would give {luck}. " + (
         "The check passes, so tops are printed." + (f" {words(CATS[c].lower() for c in ok).capitalize()} {'shows' if len(ok) == 1 else 'show'} none, because {'its' if len(ok) == 1 else 'their'} own value is under 0.75 or no brand reached 10% of answers." if ok else "") if s.passes else
-        "The check " + ("cannot be confirmed" if L["check_holds"] == "UNDETERMINED" else "fails") + ". By the registered rule no category shows a top and no brand is called named most. The appendix lists the brands in alphabetical order."))
+        "The check " + ("cannot be confirmed" if L["check_holds"] == "UNDETERMINED" else "fails") + (f", because only {n} categories had enough answers" if s.few else ", because the tops hold half of the placed brands or more" if T["check_holds"]["by_luck"] >= .5 else "") + ". By the registered rule no category shows a top and no brand is called named most. The appendix lists the brands in alphabetical order."))
     sizes = [len(s.top[c]) for c in shown]
     B["R_TOPS"] = "" if not shown else (f"In the {len(shown)} categories that show a top, between {num(min(sizes))} and {num(max(sizes))} brands stand there. " if min(sizes) != max(sizes) else f"Each of the {len(shown)} categories that show a top has {num(sizes[0])} brand{'s' if sizes[0] > 1 else ''} there. ") + (
         "No brand passed the four rules for named most." if not s.named else f"{num(len(s.named)).capitalize()} brand{'s' if len(s.named) > 1 else ''} passed the four rules for named most: " + words(f"{tex(b)} ({CATS[c].lower()})" for c, b in s.named.items()) + ".")
     wide = [c for c in shown if set(S[TWICE].get(c, [])) and len(S[TWICE][c]) > len(s.top[c])]
     lost = [c for c in s.named if c in wide]
-    B["R_TWICE"] = "" if not shown else (f"If writers differ twice as much as assumed, the top grows in {num(len(wide))} of these categories" + (f", among them {words(CATS[c].lower() for c in lost)}, where one brand is called named most" if lost else "") + ". " if wide else "If writers differ twice as much as assumed, no top grows. ") + "A clear first in this table is a fact about these answers and this margin."
+    B["R_TWICE"] = "" if not shown else (f"With 0.125 in place of 0.056 for the writer, the top grows in {num(len(wide))} of these categories" + (f", among them {words(CATS[c].lower() for c in lost)}, where one brand is called named most" if lost else "") + ". " if wide else "With 0.125 in place of 0.056 for the writer, no top grows. ") + "This wider margin is the safer reading, because the program has since measured 0.149 (section 2.5). A margin made with that figure would be wider still and was not registered."
     # discussion
-    B["D_MAIN"] = {"FALSIFIED": "The result supports a simple caution. A table that names a number one from one set of a dozen questions reports a property of those questions as much as of the category. Twelve other questions would often have put another brand first.",
-                   "CONFIRMED": "The result does not support the caution that motivated the study. In these categories a set of a dozen questions mostly gave the first name that another set gave. A steady first name can still come from fame alone, and the study has no measure of fame.",
-                   "UNDETERMINED": "The study leaves its main question open. " + ("Too few categories came back complete." if s.few else "The first name held in part of the comparisons, and 16 categories are too few to place that part on one side of the bar.")}[L["H_NumberOne"]]
-    B["D_USE"] = ("For readers of published rankings the practical step is the same in every case. Ask how many questions stand behind the first place, who wrote them, and which brands the publisher could not separate from the first.")
+    B["D_MAIN"] = {"FALSIFIED": "The result supports a simple caution. A table that names a number one from one set of a dozen questions says more than its answers do, because a dozen questions by another writer often gave another number one. Longer lists may be steadier, and this test does not cover them.",
+                   "CONFIRMED": "The result does not support the caution that motivated the study. In these categories a set of a dozen questions mostly gave the number one that another set gave. A steady number one can still come from fame alone, and the study has no measure of fame.",
+                   "UNDETERMINED": "The study leaves its main question open. " + ("Too few categories came back complete." if s.few else "The number one held in part of the comparisons, and " + str(n) + " categories are too few to place that part on one side of the bar.")}[L["H_NumberOne"]]
+    B["D_USE"] = ({"FALSIFIED": "For a brand manager one practical step follows. Before a first place in AI answers is announced, or a rival's first place is acted on, ask for the result with questions by a second writer.",
+                   "CONFIRMED": "For a brand manager one practical step follows. Before a first place in AI answers is announced, ask which brands the publisher could not separate from the first. Another writer's questions would mostly give the same number one, and that alone does not show a lead.",
+                   "UNDETERMINED": "For a brand manager one practical step follows. As long as this is open, no message should rest on a first place in AI answers before questions by a second writer have given it too."}[L["H_NumberOne"]])
     return B
 
 
 # ---------- the tables ----------
 def main_table(s):
     L = ["| Test | Statistic | Bar | Result |", "|:-----------------------------|:---------------------|:------|:------------|"]
-    for k, a, b in (("H_NumberOne", "H1: same first name, other writer", "0.80"), ("H_One", "H2: same first name, other model", "0.50"), ("check_holds", "Check before printing", "0.70")):
+    for k, a, b in (("H_NumberOne", "H1: same number one, other writer", "0.80"), ("H_One", "H2: same number one, other model", "0.50"), ("check_holds", "Check before printing", "0.70")):
         x = s.of(k)
         L.append(f"| {a} | {x[0]} ({x[1]} to {x[2]}) | {b} | {x[3]} |")
     return "\n".join(L)
@@ -244,9 +249,9 @@ def main():
     if own and not s.rel.get("own_brands_note"):
         raise SystemExit("REFUSED: a brand of the group of the author's employer was named. Write own_brands_note in release.json: " + ", ".join(own))
     B = texts(s)
-    B.update(MAIN=main_table(s), REPEATS_TABLE=repeats_table(s), TOPS=tops_table(s), TABLE=appendix(s), SIMS=sims(s), COI=COI + (" " + s.rel["own_brands_note"] if own else ""), WHEN=day(*s.rel["collected"]),
+    B.update(MAIN=main_table(s), REPEATS_TABLE=repeats_table(s), TOPS=tops_table(s), TABLE=appendix(s), SIMS=sims(s), FIG2="Filled circles stand at the top." if any(s.top.values()) else "No tops are shown, because the check before printing did not pass.", COI=COI.format(SOME[any(r["tie"] for r in s.rows)]) + (" " + s.rel["own_brands_note"] if own else ""), WHEN=day(*s.rel["collected"]),
              MAKERS=locked(s, "**Ties with the makers of the models.**", "Samsung Electronics had no role in the design"), NOEARLY=locked(s, "**No early use.**", "**Financial interests.**"), FIN=locked(s, "**Financial interests.**", "**Funding.**"),
-             AUTHOR=s.rel.get("author_statement") or "The author takes responsibility for the publication.", CHANGES=" ".join([*([SECOND_USE] if re.search(r"^## Entry 7 .*second use", (s.dir / "DEVIATIONS.md").read_text(encoding="utf-8") if (s.dir / "DEVIATIONS.md").exists() else "", re.M) else []), *s.rel.get("changes", [])]), SHA=sha(s.dir / "data/v80_verdicts.json"),
+             AUTHOR=s.rel.get("author_statement") or "The author takes responsibility for the publication.", CHANGES=" ".join([*([SECOND_USE] if re.search(r"^## Entry 7 .*second use", (s.dir / "DEVIATIONS.md").read_text(encoding="utf-8") if (s.dir / "DEVIATIONS.md").exists() else "", re.M) else []), *(x.replace("number one", "number one") for x in s.rel.get("changes", []))]), SHA=sha(s.dir / "data/v80_verdicts.json"),
              STATUS=("MADE-UP TEST. NOTHING HERE IS A RESULT." if s.madeup else "DRAFT" if not a.final else f"Working paper, {day(s.rel['published'], s.rel['published'])}"),
              DATE=day(s.rel["published"], s.rel["published"]) if a.final else "Draft")
     t = (HERE / "v0_80_paper_template.md").read_text(encoding="utf-8")
