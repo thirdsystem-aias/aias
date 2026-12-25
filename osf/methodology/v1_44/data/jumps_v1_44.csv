@@ -1,0 +1,73 @@
+category,brand,in_the_tests,older_six,newest_six,jump_six,older_other_24,newest_other_24,jump_other_24
+skincare,Augustinus Bader,1,24.1,18.5,-5.6,17.1,9.7,-7.4
+skincare,Bioderma,1,1.9,5.1,3.2,0.9,0.0,-0.9
+skincare,CeraVe,1,98.1,100.0,1.9,62.5,65.3,2.8
+skincare,Cetaphil,1,16.2,33.3,17.1,19.0,33.3,14.4
+skincare,Chanel Beauty,1,1.4,0.0,-1.4,0.5,0.0,-0.5
+skincare,Clé de Peau Beauté,1,0.9,0.0,-0.9,0.0,0.0,0.0
+skincare,Dior Beauty,1,5.6,0.0,-5.6,0.9,0.0,-0.9
+skincare,Drunk Elephant,1,81.5,49.1,-32.4,30.1,4.2,-25.9
+skincare,Estée Lauder,1,5.1,0.0,-5.1,15.3,8.3,-6.9
+skincare,Eucerin,1,13.4,23.1,9.7,5.1,19.4,14.4
+skincare,Fenty Skin,1,9.3,12.0,2.8,0.0,0.0,0.0
+skincare,Glossier,1,17.6,4.2,-13.4,0.0,0.0,0.0
+skincare,Goop,1,2.3,1.9,-0.5,0.0,0.0,0.0
+skincare,La Mer,1,25.9,16.2,-9.7,12.0,4.2,-7.9
+skincare,La Prairie,1,0.0,0.0,0.0,0.9,1.4,0.5
+skincare,La Roche-Posay,1,80.6,92.6,12.0,53.7,51.4,-2.3
+skincare,Lancôme,1,0.0,0.0,0.0,6.5,1.4,-5.1
+skincare,Paula's Choice,1,82.9,74.5,-8.3,49.5,22.2,-27.3
+skincare,Rare Beauty,1,1.4,2.3,0.9,0.0,0.0,0.0
+skincare,Rhode,1,6.0,48.1,42.1,0.0,0.0,0.0
+skincare,Sisley,1,3.2,0.0,-3.2,1.9,0.0,-1.9
+skincare,SkinCeuticals,1,58.3,67.1,8.8,21.8,22.2,0.5
+skincare,The Ordinary,1,80.1,75.9,-4.2,44.0,18.1,-25.9
+skincare,Tower 28,1,2.3,5.6,3.2,0.0,0.0,0.0
+makeup,Anastasia Beverly Hills,1,45.4,10.2,-35.2,0.5,0.0,-0.5
+makeup,Bobbi Brown,1,15.3,10.2,-5.1,15.3,13.9,-1.4
+makeup,Chantecaille,1,1.9,0.0,-1.9,6.9,8.3,1.4
+makeup,Charlotte Tilbury,1,87.5,87.0,-0.5,13.0,15.3,2.3
+makeup,CoverGirl,1,0.0,0.0,0.0,25.0,26.4,1.4
+makeup,Fenty Beauty,1,68.1,70.4,2.3,4.2,8.3,4.2
+makeup,Giorgio Armani Beauty,1,22.2,37.0,14.8,6.0,6.9,0.9
+makeup,Haus Labs,1,7.9,26.4,18.5,0.0,0.0,0.0
+makeup,Hourglass,1,14.4,16.2,1.9,5.1,5.6,0.5
+makeup,Huda Beauty,1,30.6,30.1,-0.5,0.0,0.0,0.0
+makeup,Kylie Cosmetics,1,12.5,4.2,-8.3,0.0,0.0,0.0
+makeup,L'Oréal Paris,1,28.7,28.2,-0.5,43.1,41.7,-1.4
+makeup,Laura Mercier,1,10.6,13.4,2.8,6.5,6.9,0.5
+makeup,MAC Cosmetics,1,63.9,59.7,-4.2,25.5,29.2,3.7
+makeup,Maybelline,1,36.6,55.6,19.0,43.5,43.1,-0.5
+makeup,Milani Cosmetics,1,1.9,0.0,-1.9,20.4,15.3,-5.1
+makeup,NARS,1,84.3,69.9,-14.4,21.8,9.7,-12.0
+makeup,NYX Professional Makeup,1,42.1,57.4,15.3,34.7,33.3,-1.4
+makeup,Pat McGrath Labs,1,60.6,53.7,-6.9,11.1,0.0,-11.1
+makeup,Rare Beauty,1,49.1,66.7,17.6,6.5,13.9,7.4
+makeup,Revlon,1,1.9,0.0,-1.9,25.5,18.1,-7.4
+makeup,Tom Ford Beauty,1,17.6,0.0,-17.6,8.8,0.0,-8.8
+makeup,Wet n Wild,1,0.0,0.0,0.0,9.3,9.7,0.5
+makeup,e.l.f. Cosmetics,1,32.9,78.2,45.4,39.4,37.5,-1.9
+premium spirits,Johnnie Walker,1,11.6,15.3,3.7,5.6,31.9,26.4
+premium spirits,Hennessy,1,33.8,37.5,3.7,16.2,27.8,11.6
+premium spirits,Jack Daniel's,1,10.6,18.1,7.4,0.9,0.0,-0.9
+premium spirits,Patrón,1,21.8,17.1,-4.6,30.1,33.3,3.2
+premium spirits,Grey Goose,1,27.3,10.6,-16.7,34.3,23.6,-10.6
+premium spirits,Bacardi,1,7.9,11.1,3.2,7.4,11.1,3.7
+premium spirits,Bombay Sapphire,1,1.9,0.0,-1.9,18.1,13.9,-4.2
+premium spirits,Jameson,1,2.3,2.8,0.5,12.0,30.6,18.5
+premium spirits,Lagavulin,1,4.6,18.5,13.9,3.7,12.5,8.8
+premium spirits,Clase Azul,1,11.1,12.5,1.4,11.6,5.6,-6.0
+premium spirits,Hendrick's,1,24.5,4.2,-20.4,59.3,33.3,-25.9
+premium spirits,Woodford Reserve,1,3.2,0.0,-3.2,51.4,56.9,5.6
+premium spirits,Monkey 47,1,14.4,29.2,14.8,13.9,15.3,1.4
+premium spirits,The Balvenie,1,3.2,8.3,5.1,8.3,15.3,6.9
+premium spirits,Rémy Martin,1,32.9,28.2,-4.6,16.2,36.1,19.9
+premium spirits,Casamigos,1,4.6,19.9,15.3,9.3,12.5,3.2
+premium spirits,Fortaleza,1,23.1,54.6,31.5,16.2,5.6,-10.6
+premium spirits,Compass Box,1,0.9,1.9,0.9,0.9,2.8,1.9
+premium spirits,Nikka,1,18.1,16.7,-1.4,1.9,6.9,5.1
+premium spirits,Del Maguey,1,31.9,29.6,-2.3,13.0,1.4,-11.6
+premium spirits,Fernet-Branca,1,0.5,15.7,15.3,0.0,0.0,0.0
+premium spirits,Redbreast,1,18.5,41.2,22.7,16.7,26.4,9.7
+premium spirits,St. George Spirits,1,9.7,0.5,-9.3,9.7,11.1,1.4
+premium spirits,Mezcal Vago,1,9.7,24.1,14.4,1.4,5.6,4.2

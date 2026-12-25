@@ -1,0 +1,208 @@
+{
+ "answered": {
+  "claude-opus-4-5": 1.0,
+  "gpt-4o": 1.0,
+  "gpt-4o-mini": 1.0,
+  "gemini-2.5-flash-lite": 1.0,
+  "claude-fable-5-2": 1.0,
+  "gpt-6-astra": 1.0,
+  "gemini-4-carbon": 1.0
+ },
+ "older_seats": [
+  "claude-opus-4-5",
+  "gpt-4o",
+  "gemini-2.5-flash-lite"
+ ],
+ "newest_seats": [
+  "claude-fable-5-2",
+  "gpt-6-astra",
+  "gemini-4-carbon"
+ ],
+ "questions_of_the_six_on_the_day": {
+  "skincare": 6,
+  "makeup": 6,
+  "premium spirits": 6
+ },
+ "questions_that_count": {
+  "skincare": 24,
+  "makeup": 24,
+  "premium spirits": 24
+ },
+ "H_Same_Jump": {
+  "brands": 72,
+  "value": 0.3465422986080655,
+  "lo": 0.03226671808344167,
+  "hi": 0.5984569208562567,
+  "lo_sum": -0.022126540416977383,
+  "hi_sum": 0.6322451966399019,
+  "checks": {
+   "without skincare": 0.22513079210988615,
+   "without makeup": 0.39556231144290144,
+   "without premium spirits": 0.4323433573423009,
+   "without Anthropic": 0.3764712035393679,
+   "without OpenAI": 0.33011033883159197,
+   "without Google": 0.39858006386116807,
+   "with a curve in the older rate taken out": 0.24109630697099832,
+   "size": 0.23507851912992123
+  },
+  "six_in_december_with_six_on_the_day": 0.9373333417167821,
+  "verdict": "UNDETERMINED",
+  "note": null
+ },
+ "H_Bridge_24": {
+  "brands": 72,
+  "value": 0.7633348489174621,
+  "lo": 0.6138289030049042,
+  "hi": 0.8599815085033722,
+  "lo_sum": 0.6138289030049042,
+  "hi_sum": 0.8599815085033722,
+  "verdict": "CONFIRMED"
+ },
+ "H_Old_Bridge_Helps": {
+  "brands": 72,
+  "value": -0.5022950229502297,
+  "lo": -1.0314610308930101,
+  "hi": 0.026870984992550695,
+  "lo_sum": -1.1833474873106624,
+  "hi_sum": 0.1787574414102031,
+  "miss_with_the_category_mean": 0.05953682270233196,
+  "miss_with_the_brands_own_jump": 0.08944187242798354,
+  "verdict": "FALSIFIED"
+ },
+ "D_Reliability_of_a_jump": {
+  "other_questions": {
+   "6": 0.4463958354203463,
+   "12": 0.6172526558618254,
+   "24": 0.7633348489174621
+  },
+  "six_in_use": {
+   "6": 0.6428592774959264,
+   "12": 0.7826102774618447,
+   "24": 0.8780497760577911
+  }
+ },
+ "D_The_day": {
+  "six in December with six on the day": 0.9373333417167821,
+  "six on the day with the 24": 0.3256120302348375,
+  "six in December with the 24": 0.3465422986080655,
+  "older models' rates on the six, December with the day": 0.9934137503985765,
+  "newest models' rates on the six, December with the day": 0.9918397721973856
+ },
+ "D_Highest_correlation_to_expect": 0.7005118767462418,
+ "D_By_category": {
+  "skincare": {
+   "brands": 24,
+   "r": 0.5630560583521228,
+   "size": 0.4440769043518617,
+   "reliability_24": 0.8570550800965546,
+   "mean_jump_six": 0.004822530864197534,
+   "mean_jump_24": -0.03356481481481482
+  },
+  "makeup": {
+   "brands": 24,
+   "r": 0.3174873811738287,
+   "size": 0.09643763884481117,
+   "reliability_24": 0.2107145638932593,
+   "mean_jump_six": 0.01620370370370371,
+   "mean_jump_24": -0.011959876543209872
+  },
+  "premium spirits": {
+   "brands": 24,
+   "r": 0.22701279214688427,
+   "size": 0.21293430033893235,
+   "reliability_24": 0.7797844732959518,
+   "mean_jump_six": 0.037229938271604944,
+   "mean_jump_24": 0.02565586419753087
+  }
+ },
+ "D_By_vendor": {
+  "Anthropic": 0.24066011183057734,
+  "OpenAI": 0.5296765710066117,
+  "Google": 0.32185628370830677
+ },
+ "D_Ranks": 0.3986034351117483,
+ "D_Jumps_of_ten_points_or_more_under_the_six": {
+  "brands": 23,
+  "same_direction": 14,
+  "same_direction_and_ten_points": 5
+ },
+ "D_Difference_between_the_two_jumps_in_points": {
+  "mean_absolute": 8.944187242798355,
+  "median_absolute": 5.555555555555554,
+  "largest": 47.22222222222222
+ },
+ "D_Levels": {
+  "older": 0.5638668466750684,
+  "newest": 0.47061587919149034
+ },
+ "S_Without_the_ten_largest_jumps_under_the_six": {
+  "brands": 62,
+  "same": 0.3891788752574083,
+  "bridge": 0.7245774606150357,
+  "gain": -0.2396478043029766
+ },
+ "S_With_GPT_4o_mini_in_OpenAIs_seat": {
+  "H_Same_Jump": {
+   "brands": 72,
+   "value": 0.380619797250778,
+   "lo": 0.04049851222335788,
+   "hi": 0.6416937373148599,
+   "lo_sum": -0.008099353500506976,
+   "hi_sum": 0.6694070887634426,
+   "checks": {
+    "without skincare": 0.29653087854799226,
+    "without makeup": 0.4801203718450003,
+    "without premium spirits": 0.361920945191549,
+    "without Anthropic": 0.41309373840023705,
+    "without OpenAI": 0.33011033883159197,
+    "without Google": 0.4488391371435063,
+    "with a curve in the older rate taken out": 0.21263856080433857,
+    "size": 0.2919355263598195
+   },
+   "six_in_december_with_six_on_the_day": NaN
+  },
+  "H_Bridge_24": {
+   "brands": 72,
+   "value": 0.8261112666891667,
+   "lo": 0.6957732650925124,
+   "hi": 0.9037778423154574,
+   "lo_sum": 0.6957732650925124,
+   "hi_sum": 0.9037778423154574
+  },
+  "H_Old_Bridge_Helps": {
+   "brands": 72,
+   "value": -0.24848926101201307,
+   "lo": -0.6051670021281857,
+   "hi": 0.1081884801041596,
+   "lo_sum": -0.7281596724876996,
+   "hi_sum": 0.2311811504636735,
+   "miss_with_the_category_mean": 0.0735971793552812,
+   "miss_with_the_brands_own_jump": 0.09188528806584362
+  }
+ },
+ "D_Answers": {
+  "first_request_utc": "2026-12-25T13:30:54.706442+00:00",
+  "last_request_utc": "2026-12-25T15:10:51.004044+00:00",
+  "claude-opus-4-5: declines": 0,
+  "claude-opus-4-5: cut_short": 0,
+  "gpt-4o: declines": 0,
+  "gpt-4o: cut_short": 0,
+  "gpt-4o-mini: declines": 0,
+  "gpt-4o-mini: cut_short": 0,
+  "gemini-2.5-flash-lite: declines": 0,
+  "gemini-2.5-flash-lite: cut_short": 0,
+  "claude-fable-5-2: declines": 0,
+  "claude-fable-5-2: cut_short": 0,
+  "gpt-6-astra: declines": 0,
+  "gpt-6-astra: cut_short": 0,
+  "gemini-4-carbon: declines": 0,
+  "gemini-4-carbon: cut_short": 0,
+  "claude-opus-4-5: names no registry brand": 10,
+  "gpt-4o: names no registry brand": 9,
+  "gpt-4o-mini: names no registry brand": 6,
+  "gemini-2.5-flash-lite: names no registry brand": 4,
+  "claude-fable-5-2: names no registry brand": 7,
+  "gpt-6-astra: names no registry brand": 13,
+  "gemini-4-carbon: names no registry brand": 1
+ }
+}

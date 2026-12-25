@@ -1,0 +1,65 @@
+{
+ "seats": {
+  "older": [
+   "claude-opus-4-5",
+   "gpt-4o",
+   "gemini-2.5-flash-lite"
+  ],
+  "newest": [
+   "claude-fable-5-2",
+   "gpt-6-astra",
+   "gemini-4-carbon"
+  ]
+ },
+ "H_Same_Jump": {
+  "verdict": "UNDETERMINED",
+  "estimate": 0.3465422986080655,
+  "low": 0.025398873785142526,
+  "high": 0.6028505843468144,
+  "checks": {
+   "without v0.20": 0.22513079210988615,
+   "without v0.21": 0.39556231144290144,
+   "without v0.23": 0.4323433573423009,
+   "without Anthropic": 0.3764712035393679,
+   "without OpenAI": 0.33011033883159197,
+   "without Google": 0.39858006386116807,
+   "after the curve": 0.24109630697099865,
+   "size": 0.23507851912992123
+  },
+  "failed": [
+   "without v0.20",
+   "without v0.21",
+   "without v0.23",
+   "without Anthropic",
+   "without OpenAI",
+   "without Google",
+   "after the curve",
+   "size"
+  ],
+  "six_on_the_day": 0.9373333417167821,
+  "note": null
+ },
+ "H_Bridge_24": {
+  "verdict": "CONFIRMED",
+  "estimate": 0.7633348489174622,
+  "low": 0.6370683722381364,
+  "high": 0.889601325596788
+ },
+ "H_Old_Bridge_Helps": {
+  "verdict": "FALSIFIED",
+  "estimate": -0.5022950229502297,
+  "low": -1.0469438286859316,
+  "high": 0.042353782785472305
+ },
+ "questions": {
+  "v0.20": 24,
+  "v0.21": 24,
+  "v0.23": 24
+ },
+ "brands": 72,
+ "six_reliability": {
+  "6": 0.6428592774959264,
+  "12": 0.7826102774618447,
+  "24": 0.8780497760577911
+ }
+}
