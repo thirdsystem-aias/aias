@@ -104,7 +104,7 @@ def score(rows, usable=None):
             if x["points"] is not None:
                 table.append({"category": c, "brand": C[c][0][x["brand"]].lstrip("~"), "found_in": "+".join(K.SETS[a] for a in F.SPLITS[x["split"]][0]), "only_on_its_own_list": name(set(x["own"]) - set(x["board"])),
                               "only_on_the_leaderboard": name(set(x["board"]) - set(x["own"])), "points": round(100 * x["points"], 4), "swaps_won": round(x["won"], 4)})
-    return out, table
+    return out, sorted(table, key=lambda r: (r["category"], r["brand"], r["found_in"]))
 
 
 def write(name, rows, head):

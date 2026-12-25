@@ -58,7 +58,7 @@ If v0.80 has fewer than 14 usable categories, it has no result. Then the word he
 1. The four question sets are split into two and two, in all six ways. Two sets make the lists, and the other two test them. An answer counts alike, whatever its set.
 2. A brand is looked at in a split if at least 10% of the answers of the first half name it, and at least 12 answers in each half leave it out.
 3. **Its own list:** the three other brands named most in the answers of the first half that leave it out.
-4. **The leaderboard:** the three other brands named most in all the answers of the first half. If two names are level on one of the lists, the other list decides, and after that the alphabet.
+4. **The leaderboard:** the three other brands named most in all the answers of the first half. If two names are level on one of the lists, the other list decides, and after that the alphabet (names that v0.80's file of spellings doesn't hold come last).
 5. Often both lists hold the same names. Then there is nothing to decide. Where they differ, each name that is only on the own list is set against each name that is only on the leaderboard. We look at the answers of the second half that leave the brand out, and take the share of them that names the first, less the share that names the second. The brand's figure is the average over these pairs.
 6. A category's figure is the average over its brands with two different lists, in all six splits. A brand counts once a split. A category with fewer than three such cases leaves.
 7. The main figure is the average over categories, with a 95% interval from Student's t over categories.
