@@ -1,0 +1,364 @@
+{
+ "study": "v1.46",
+ "commit": "eda5fb291324d6d60b85de49f4b0ee597fd2d9de",
+ "main": {
+  "categories": 8,
+  "ratio": 0.8773293142054087,
+  "low": 0.727427682748656,
+  "high": 1.058121300327369,
+  "separates": {
+   "share": 0.6004263914190385,
+   "mentions": 0.5885961465005582
+  },
+  "word": "UNDETERMINED"
+ },
+ "by_category": {
+  "GRO": {
+   "brands": 11,
+   "questions": [
+    6,
+    14
+   ],
+   "listed_brands_an_answer": [
+    5.407407407407407,
+    4.920634920634922
+   ],
+   "their_standard_error": [
+    0.44598498439971473,
+    0.261080213127474
+   ],
+   "move": {
+    "share": 0.5298968316466416,
+    "mentions": 0.4996090658879004
+   },
+   "separates": {
+    "share": 0.6545454545454545,
+    "mentions": 0.6181818181818182
+   }
+  },
+  "QSR": {
+   "brands": 16,
+   "questions": [
+    6,
+    14
+   ],
+   "listed_brands_an_answer": [
+    6.722222222222221,
+    5.984126984126983
+   ],
+   "their_standard_error": [
+    0.956997189859603,
+    0.2601506359643179
+   ],
+   "move": {
+    "share": 0.8577220745234271,
+    "mentions": 0.8337512227394203
+   },
+   "separates": {
+    "share": 0.49166666666666664,
+    "mentions": 0.49166666666666664
+   }
+  },
+  "APR": {
+   "brands": 14,
+   "questions": [
+    6,
+    14
+   ],
+   "listed_brands_an_answer": [
+    6.5,
+    5.341269841269841
+   ],
+   "their_standard_error": [
+    1.1768514876008411,
+    0.3604110403294495
+   ],
+   "move": {
+    "share": 0.45855059937580983,
+    "mentions": 0.4457075774306205
+   },
+   "separates": {
+    "share": 0.5384615384615384,
+    "mentions": 0.5384615384615384
+   }
+  },
+  "PHA": {
+   "brands": 13,
+   "questions": [
+    6,
+    14
+   ],
+   "listed_brands_an_answer": [
+    6.092592592592593,
+    6.238095238095238
+   ],
+   "their_standard_error": [
+    0.8579891634886323,
+    0.3701406346039864
+   ],
+   "move": {
+    "share": 0.5771017121296299,
+    "mentions": 0.5754960912104726
+   },
+   "separates": {
+    "share": 0.6923076923076923,
+    "mentions": 0.6794871794871795
+   }
+  },
+  "CVF": {
+   "brands": 14,
+   "questions": [
+    6,
+    14
+   ],
+   "listed_brands_an_answer": [
+    8.25925925925926,
+    7.499999999999999
+   ],
+   "their_standard_error": [
+    0.6608802377243099,
+    0.5048603815749507
+   ],
+   "move": {
+    "share": 0.36689777649163824,
+    "mentions": 0.31121768563861374
+   },
+   "separates": {
+    "share": 0.6373626373626373,
+    "mentions": 0.6483516483516484
+   }
+  },
+  "FAS": {
+   "brands": 18,
+   "questions": [
+    6,
+    14
+   ],
+   "listed_brands_an_answer": [
+    7.777777777777778,
+    4.015873015873015
+   ],
+   "their_standard_error": [
+    1.0894178609331517,
+    0.7159118648577378
+   ],
+   "move": {
+    "share": 0.9277264925657317,
+    "mentions": 0.4864747609667126
+   },
+   "separates": {
+    "share": 0.5163398692810458,
+    "mentions": 0.49019607843137253
+   }
+  },
+  "v0.19": {
+   "brands": 12,
+   "questions": [
+    14,
+    14
+   ],
+   "listed_brands_an_answer": [
+    6.73015873015873,
+    7.603174603174602
+   ],
+   "their_standard_error": [
+    0.2227448937922614,
+    0.19234935688354468
+   ],
+   "move": {
+    "share": 0.33841437288109943,
+    "mentions": 0.28066976147118267
+   },
+   "separates": {
+    "share": 0.7727272727272727,
+    "mentions": 0.7424242424242424
+   }
+  },
+  "v0.22": {
+   "brands": 9,
+   "questions": [
+    14,
+    14
+   ],
+   "listed_brands_an_answer": [
+    3.571428571428572,
+    3.4682539682539684
+   ],
+   "their_standard_error": [
+    0.3252702335725541,
+    0.09826784408125941
+   ],
+   "move": {
+    "share": 0.27128896798098306,
+    "mentions": 0.29056629634564
+   },
+   "separates": {
+    "share": 0.5,
+    "mentions": 0.5
+   }
+  }
+ },
+ "beside": {
+  "without GRO": {
+   "categories": 7,
+   "ratio": 0.8683495651011307,
+   "low": 0.6954831192593162,
+   "high": 1.0841829892497743,
+   "separates": {
+    "share": 0.5926950966866933,
+    "mentions": 0.584369621974664
+   },
+   "word": "UNDETERMINED"
+  },
+  "without QSR": {
+   "categories": 7,
+   "ratio": 0.864572871463469,
+   "low": 0.693818874005259,
+   "high": 1.0773507007030803,
+   "separates": {
+    "share": 0.6159634949550916,
+    "mentions": 0.6024432150482572
+   },
+   "word": "UNDETERMINED"
+  },
+  "without APR": {
+   "categories": 7,
+   "ratio": 0.8645805911891434,
+   "low": 0.6938217778506264,
+   "high": 1.0773654308987384,
+   "separates": {
+    "share": 0.6092785132701098,
+    "mentions": 0.5957582333632754
+   },
+   "word": "UNDETERMINED"
+  },
+  "without PHA": {
+   "categories": 7,
+   "ratio": 0.8614218289612741,
+   "low": 0.6928079658418159,
+   "high": 1.0710725107055323,
+   "separates": {
+    "share": 0.587300491292088,
+    "mentions": 0.5756117132167552
+   },
+   "word": "UNDETERMINED"
+  },
+  "without CVF": {
+   "categories": 7,
+   "ratio": 0.8815654525002631,
+   "low": 0.7050231006290442,
+   "high": 1.1023151530050415,
+   "separates": {
+    "share": 0.5951497848556672,
+    "mentions": 0.5800596462361167
+   },
+   "word": "UNDETERMINED"
+  },
+  "without FAS": {
+   "categories": 7,
+   "ratio": 0.9442660943982331,
+   "low": 0.8686525714817028,
+   "high": 1.0264615409002724,
+   "separates": {
+    "share": 0.612438751724466,
+    "mentions": 0.6026532990818705
+   },
+   "word": "UNDETERMINED"
+  },
+  "without v0.19": {
+   "categories": 7,
+   "ratio": 0.8844038291362114,
+   "low": 0.707815900645732,
+   "high": 1.1050474173824418,
+   "separates": {
+    "share": 0.5758119798035766,
+    "mentions": 0.5666207042257462
+   },
+   "word": "UNDETERMINED"
+  },
+  "without v0.22": {
+   "categories": 7,
+   "ratio": 0.8526759289546869,
+   "low": 0.6919286423525924,
+   "high": 1.050767659142871,
+   "separates": {
+    "share": 0.6147730187646154,
+    "mentions": 0.6012527388577809
+   },
+   "word": "UNDETERMINED"
+  },
+  "without headphones and cars": {
+   "categories": 6,
+   "ratio": 0.8566239238406536,
+   "low": 0.6609757723219021,
+   "high": 1.1101837277914437,
+   "separates": {
+    "share": 0.5884473097708393,
+    "mentions": 0.5777241549300373
+   },
+   "word": "UNDETERMINED"
+  },
+  "brands from 0%": {
+   "categories": 8,
+   "ratio": 0.880347635055164,
+   "low": 0.7342512457340675,
+   "high": 1.0555133042673999,
+   "separates": {
+    "share": 0.6485155370309832,
+    "mentions": 0.6423362527696052
+   },
+   "word": "UNDETERMINED"
+  },
+  "brands from 10%": {
+   "categories": 8,
+   "ratio": 0.8723056099592306,
+   "low": 0.7185409711926923,
+   "high": 1.0589752118147329,
+   "separates": {
+    "share": 0.5741668054168054,
+    "mentions": 0.566481639275757
+   },
+   "word": "UNDETERMINED"
+  }
+ },
+ "share_within_each_answer": {
+  "categories": 8,
+  "ratio": 0.9684161286125698,
+  "low": 0.8189052415552629,
+  "high": 1.1452238312406366,
+  "separates": {
+   "share": 0.6004263914190385,
+   "peranswer": 0.5619924601542249
+  }
+ },
+ "all_seven_in_the_services": {
+  "share": {
+   "move_against_plain_share": 1.0,
+   "separates": 0.5884473097708393
+  },
+  "first": {
+   "move_against_plain_share": 1.1262301033291624,
+   "separates": 0.2958229678817914
+  },
+  "weight": {
+   "move_against_plain_share": 0.9264572561007681,
+   "separates": 0.5767028178792885
+  },
+  "mentions": {
+   "move_against_plain_share": 0.8566239238406536,
+   "separates": 0.5777241549300373
+  },
+  "peranswer": {
+   "move_against_plain_share": 0.9845101862143464,
+   "separates": 0.5447778256601785
+  },
+  "rank": {
+   "move_against_plain_share": 0.9884297105116041,
+   "separates": 0.5830398087751029
+  },
+  "odds": {
+   "move_against_plain_share": 1.0049966223033966,
+   "separates": 0.6086702785232196
+  }
+ }
+}
