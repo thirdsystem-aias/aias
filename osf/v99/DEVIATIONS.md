@@ -16,6 +16,6 @@ What the building session found in its own work and changed, before any answer o
 |---|---|---|
 | 1 | The design (r0) drew its intervals from random resampling, so a label could hang on a seed. Resampling eight categories also gives intervals that are too narrow | Every figure is a mean over the categories with Student's interval. The answer "no" is now harder to reach: with a gap as in v0.75, §5 gives the new figures |
 | 2 | The twins share the needs of 24 searches, and r0's formula took the two sets as strangers | People against twins is worked out in pairs |
-| 3 | The design counted usable searches from 40 a category | All 3,203 searches found were read. 775 are usable, and every category has 48 or more (the smallest are mattresses with 54 and shampoo with 57) |
+| 3 | The design counted usable searches from 40 a category | A program and an AI went through all 3,203 searches found. The 313 that the program dropped in skincare as another product weren't read. 775 are usable, and every category has 48 or more (the smallest are mattresses with 54 and shampoo with 57) |
 | 4 | r0 asked 30 searches bare | 32, so that every category has four |
 | 5 | A category without a listed brand's own spelling could count a longer rival name for a shorter one ("Signature by Levi Strauss" for Levi's) | All spellings known to v0.80 stay in the table, also those of brands outside the list |
