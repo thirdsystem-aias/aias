@@ -220,3 +220,22 @@ The author added this statement:
 **A test of the reader.** The same evening, before the coding, another session tested a copy of the locked reader on made-up answers, with the 225 accepted names in 74 written forms each. Possessives, dashes, bold text, lists, links and tables are read correctly. Some rare forms are lost: a name with a raised footnote number glued to it; a bare web address glued to the name; 22 brands when written all in small letters, most of them common words too; and "Usaa" and "Ihg" with only the first letter in capitals, like "Nars" (Entry 7). How often real answers write names in these forms wasn't counted.
 
 **Effect on the verdicts:** none. No test had been scored when this was written.
+
+## Entry 9 (after coding and before scoring, 2026-12-24): what Entry 8 found goes into the texts
+
+**Why.** The paper, the report and the site page were written before the coding, and Entry 7 made the checksums of the nine files behind them public. They say nothing of the premium spirits answers without a listed brand. They also call NARS and Rhode the reader's one known gap, and Entry 8 names more. The site's summary has a second problem: after a marginal main test, or with several cautions at once, it can be longer than the site allows (11 sentences, 258 words, 45 words a sentence).
+
+**How.** The nine files stay as they are, and they fill the texts as declared. After them, one more program adds the passages below. It is `papers/v0_75/after_fill_v0_75.py`, SHA-256 `656712b088e71d2a281a93f99a8e5db7113d5451b2df9ea70ec1747879825047`. It keeps the texts as the nine files wrote them in a folder of its own. It counts the figures of Entry 8 again from the codes, and it stops if one differs or if a place in the text isn't there exactly once. It will be published with the paper.
+
+**What it adds:**
+
+- **Paper, 3.1:** 41 of the 378 answers on premium spirits name no listed brand, with the counts of the other categories, the models, the low-cost questions and the examples of Entry 8.
+- **Paper, 3.1:** "one known gap" goes. The paper says that "Usaa" and "Ihg" are missed like "Nars", and 22 brands when written all in small letters, NARS and Rhode among them. It says that the answers were searched again for NARS and Rhode only.
+- **Paper, 2.11 and limitation 10:** when these passages were written, and the 41 answers once more.
+- **Report and site page:** two notes with the same facts. They stand under "What to keep in mind" in the report (under "What it can't show" if that part is full, or in the first note at the foot of page 1 if the whole page is) and above the table of tests on the page.
+- **Site page, only if its summary is too long:** whole statements move from the summary to a paragraph under the table of tests, until it fits. The order is fixed: the note on premium spirits, the possible causes of a shortfall, the result on six questions as a ranking, the result on the author's own six. The first two get a few words more so that they stand alone. The verdict of the main test, the widened margin, every caution, the line on fame and the limits stay in the summary, and a long line of cautions is split into sentences. The three verdicts are written in capitals there, as in the site's other tables.
+- **Paper and report:** the line on the author reads "The author takes responsibility for the publication."
+
+**What was known.** The codes' counts of answers without a listed brand, by category and by model, and the names in the 41 answers. The session of Claude (Opus 5.6) that wrote this knew them from Entry 8 and opened no answer and no code. No test had been scored. The words are the same for every verdict, except for a clause on what counting NARS and Rhode changes (Entry 7). What moves on the site page depends on the length of the summary alone. The program ran on made-up results for each of the 36 combinations of verdicts, with few cautions and with all of them.
+
+**Effect on the questions, codes, rules, scorer and verdicts:** none.
