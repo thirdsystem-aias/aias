@@ -1,0 +1,577 @@
+{
+ "made_up": false,
+ "outcome": {
+  "H_Same_Jump": "UNDETERMINED",
+  "H_Bridge_24": "CONFIRMED",
+  "H_Old_Bridge_Helps": "FALSIFIED"
+ },
+ "values": {
+  "v1": {
+   "value": "UNDETERMINED",
+   "printed": "undetermined",
+   "source": "H_Same_Jump.verdict"
+  },
+  "v2": {
+   "value": "CONFIRMED",
+   "printed": "confirmed",
+   "source": "H_Bridge_24.verdict"
+  },
+  "v3": {
+   "value": "FALSIFIED",
+   "printed": "falsified",
+   "source": "H_Old_Bridge_Helps.verdict"
+  },
+  "collected_on": {
+   "value": "December 25, 2026 (UTC)",
+   "printed": "December 25, 2026 (UTC)",
+   "source": "events_v1_44.json"
+  },
+  "event_note": {
+   "value": "The first request left at 13:30 and the last answer came at 15:10 (UTC).",
+   "printed": "The first request left at 13:30 and the last answer came at 15:10 (UTC).",
+   "source": "events_v1_44.json"
+  },
+  "cost": {
+   "value": 14.6352,
+   "printed": "14.64",
+   "source": "events_v1_44.json"
+  },
+  "hours": {
+   "value": 1.67,
+   "printed": "1.7",
+   "source": "events_v1_44.json"
+  },
+  "n_answers": {
+   "value": 1596,
+   "printed": "1,596",
+   "source": "events_v1_44.json (rows of v144_coded.csv)"
+  },
+  "n_missing": {
+   "value": 0,
+   "printed": "none",
+   "source": "1,596 minus the answers"
+  },
+  "silent_all": {
+   "value": {
+    "claude-opus-4-5": 10,
+    "gpt-4o": 9,
+    "gpt-4o-mini": 6,
+    "gemini-2.5-flash-lite": 4,
+    "claude-fable-5-2": 7,
+    "gpt-6-astra": 13,
+    "gemini-4-carbon": 1
+   },
+   "printed": "Claude Opus 4.5 10, GPT-4o 9, GPT-4o mini 6, Gemini 2.5 Flash-Lite 4, Claude Fable 5.2 7, GPT-6 Astra 13 and Gemini 4 Carbon 1",
+   "source": "D_Answers"
+  },
+  "silent_who": {
+   "value": [
+    "claude-fable-5-2",
+    "gpt-6-astra"
+   ],
+   "printed": "Claude Fable 5.2 (7 of 108) and GPT-6 Astra (13 of 108)",
+   "source": "share of 5% or more, with the counts"
+  },
+  "declines": {
+   "value": null,
+   "printed": "0",
+   "source": "D_Answers, summed"
+  },
+  "cut_short": {
+   "value": null,
+   "printed": "0",
+   "source": "D_Answers, summed"
+  },
+  "share_answered": {
+   "value": {
+    "claude-opus-4-5": 1.0,
+    "gpt-4o": 1.0,
+    "gpt-4o-mini": 1.0,
+    "gemini-2.5-flash-lite": 1.0,
+    "claude-fable-5-2": 1.0,
+    "gpt-6-astra": 1.0,
+    "gemini-4-carbon": 1.0
+   },
+   "printed": "Claude Opus 4.5 100%, GPT-4o 100%, GPT-4o mini 100%, Gemini 2.5 Flash-Lite 100%, Claude Fable 5.2 100%, GPT-6 Astra 100% and Gemini 4 Carbon 100%",
+   "source": "answered"
+  },
+  "gone": {
+   "value": [],
+   "printed": "none",
+   "source": "older_seats, newest_seats"
+  },
+  "q_count": {
+   "value": {
+    "skincare": 24,
+    "makeup": 24,
+    "premium spirits": 24
+   },
+   "printed": "24 in skincare, 24 in makeup and 24 in premium spirits",
+   "source": "questions_that_count"
+  },
+  "q_low": {
+   "value": {
+    "skincare": 24,
+    "makeup": 24,
+    "premium spirits": 24
+   },
+   "printed": "none",
+   "source": "questions_that_count, under 20"
+  },
+  "n": {
+   "value": 72,
+   "printed": "72",
+   "source": "H_Same_Jump.brands"
+  },
+  "r": {
+   "value": 0.3465422986080655,
+   "printed": "0.35",
+   "source": "H_Same_Jump.value"
+  },
+  "r_lo": {
+   "value": 0.03226671808344167,
+   "printed": "0.03",
+   "source": "H_Same_Jump.lo"
+  },
+  "r_hi": {
+   "value": 0.5984569208562567,
+   "printed": "0.60",
+   "source": "H_Same_Jump.hi"
+  },
+  "curve": {
+   "value": 0.24109630697099832,
+   "printed": "0.24",
+   "source": "H_Same_Jump.checks, curve"
+  },
+  "size": {
+   "value": 0.23507851912992123,
+   "printed": "0.24",
+   "source": "H_Same_Jump.checks.size"
+  },
+  "cut_lo": {
+   "value": [
+    0.22513079210988615,
+    0.39556231144290144,
+    0.4323433573423009,
+    0.3764712035393679,
+    0.33011033883159197,
+    0.39858006386116807
+   ],
+   "printed": "0.23",
+   "source": "H_Same_Jump.checks, lowest with a category or vendor left out"
+  },
+  "cut_hi": {
+   "value": [
+    0.22513079210988615,
+    0.39556231144290144,
+    0.4323433573423009,
+    0.3764712035393679,
+    0.33011033883159197,
+    0.39858006386116807
+   ],
+   "printed": "0.43",
+   "source": "H_Same_Jump.checks, highest with a category or vendor left out"
+  },
+  "day": {
+   "value": 0.9373333417167821,
+   "printed": "0.94",
+   "source": "H_Same_Jump.six_in_december_with_six_on_the_day"
+  },
+  "why": {
+   "value": [
+    "the value lies between 0.30 and 0.50, where the registered rule gives no verdict"
+   ],
+   "printed": "the value lies between 0.30 and 0.50, where the registered rule gives no verdict",
+   "source": "the registered conditions that aren't met"
+  },
+  "rel": {
+   "value": 0.7633348489174621,
+   "printed": "0.76",
+   "source": "H_Bridge_24.value"
+  },
+  "rel_lo": {
+   "value": 0.6138289030049042,
+   "printed": "0.61",
+   "source": "H_Bridge_24.lo"
+  },
+  "rel_hi": {
+   "value": 0.8599815085033722,
+   "printed": "0.86",
+   "source": "H_Bridge_24.hi"
+  },
+  "gain": {
+   "value": -0.5022950229502297,
+   "printed": "−50%",
+   "source": "H_Old_Bridge_Helps.value"
+  },
+  "gain_lo": {
+   "value": -1.0314610308930101,
+   "printed": "−103%",
+   "source": "H_Old_Bridge_Helps.lo"
+  },
+  "gain_hi": {
+   "value": 0.026870984992550695,
+   "printed": "3%",
+   "source": "H_Old_Bridge_Helps.hi"
+  },
+  "gain_size": {
+   "value": -0.5022950229502297,
+   "printed": "50%",
+   "source": "H_Old_Bridge_Helps.value, without its sign"
+  },
+  "miss_mean": {
+   "value": 0.05953682270233196,
+   "printed": "6.0",
+   "source": "H_Old_Bridge_Helps, in points"
+  },
+  "miss_own": {
+   "value": 0.08944187242798354,
+   "printed": "8.9",
+   "source": "H_Old_Bridge_Helps, in points"
+  },
+  "curve_share": {
+   "value": 0.07433531428927986,
+   "printed": "7%",
+   "source": "jumps_v1_44.csv, share of the variance of the jumps on the six that the cubic curve gives"
+  },
+  "o6": {
+   "value": 0.4463958354203463,
+   "printed": "0.45",
+   "source": "D_Reliability_of_a_jump.other_questions.6"
+  },
+  "o12": {
+   "value": 0.6172526558618254,
+   "printed": "0.62",
+   "source": "D_Reliability_of_a_jump.other_questions.12"
+  },
+  "o24": {
+   "value": 0.7633348489174621,
+   "printed": "0.76",
+   "source": "D_Reliability_of_a_jump.other_questions.24"
+  },
+  "s6": {
+   "value": 0.6428592774959264,
+   "printed": "0.64",
+   "source": "D_Reliability_of_a_jump.six_in_use.6"
+  },
+  "s12": {
+   "value": 0.7826102774618447,
+   "printed": "0.78",
+   "source": "D_Reliability_of_a_jump.six_in_use.12"
+  },
+  "s24": {
+   "value": 0.8780497760577911,
+   "printed": "0.88",
+   "source": "D_Reliability_of_a_jump.six_in_use.24"
+  },
+  "top": {
+   "value": 0.7005118767462418,
+   "printed": "0.70",
+   "source": "D_Highest_correlation_to_expect"
+  },
+  "cat_r": {
+   "value": {
+    "skincare": {
+     "brands": 24,
+     "r": 0.5630560583521228,
+     "size": 0.4440769043518617,
+     "reliability_24": 0.8570550800965546,
+     "mean_jump_six": 0.004822530864197534,
+     "mean_jump_24": -0.03356481481481482
+    },
+    "makeup": {
+     "brands": 24,
+     "r": 0.3174873811738287,
+     "size": 0.09643763884481117,
+     "reliability_24": 0.2107145638932593,
+     "mean_jump_six": 0.01620370370370371,
+     "mean_jump_24": -0.011959876543209872
+    },
+    "premium spirits": {
+     "brands": 24,
+     "r": 0.22701279214688427,
+     "size": 0.21293430033893235,
+     "reliability_24": 0.7797844732959518,
+     "mean_jump_six": 0.037229938271604944,
+     "mean_jump_24": 0.02565586419753087
+    }
+   },
+   "printed": "0.56 in skincare, 0.32 in makeup and 0.23 in premium spirits",
+   "source": "D_By_category"
+  },
+  "vendor_r": {
+   "value": {
+    "Anthropic": 0.24066011183057734,
+    "OpenAI": 0.5296765710066117,
+    "Google": 0.32185628370830677
+   },
+   "printed": "0.24 for Anthropic, 0.53 for OpenAI and 0.32 for Google",
+   "source": "D_By_vendor"
+  },
+  "ranks": {
+   "value": 0.3986034351117483,
+   "printed": "0.40",
+   "source": "D_Ranks"
+  },
+  "big_n": {
+   "value": 23,
+   "printed": "23",
+   "source": "D_Jumps_of_ten_points_or_more_under_the_six.brands"
+  },
+  "big_same": {
+   "value": 14,
+   "printed": "14",
+   "source": "D_Jumps_of_ten_points_or_more_under_the_six.same_direction"
+  },
+  "big_ten": {
+   "value": 5,
+   "printed": "5",
+   "source": "D_Jumps_of_ten_points_or_more_under_the_six.same_direction_and_ten_points"
+  },
+  "diff_mean": {
+   "value": 8.944187242798355,
+   "printed": "8.9",
+   "source": "D_Difference_between_the_two_jumps_in_points.mean_absolute"
+  },
+  "diff_med": {
+   "value": 5.555555555555554,
+   "printed": "5.6",
+   "source": "D_Difference_between_the_two_jumps_in_points.median_absolute"
+  },
+  "diff_max": {
+   "value": 47.22222222222222,
+   "printed": "47.2",
+   "source": "D_Difference_between_the_two_jumps_in_points.largest"
+  },
+  "lev_older": {
+   "value": 0.5638668466750684,
+   "printed": "0.56",
+   "source": "D_Levels.older"
+  },
+  "dayrate_older": {
+   "value": 0.9934137503985765,
+   "printed": "0.99",
+   "source": "D_The_day"
+  },
+  "lev_newest": {
+   "value": 0.47061587919149034,
+   "printed": "0.47",
+   "source": "D_Levels.newest"
+  },
+  "dayrate_newest": {
+   "value": 0.9918397721973856,
+   "printed": "0.99",
+   "source": "D_The_day"
+  },
+  "day_24": {
+   "value": 0.3256120302348375,
+   "printed": "0.33",
+   "source": "D_The_day"
+  },
+  "t10_n": {
+   "value": 62,
+   "printed": "62",
+   "source": "S_Without_the_ten_largest_jumps_under_the_six"
+  },
+  "t10_r": {
+   "value": 0.3891788752574083,
+   "printed": "0.39",
+   "source": "S_Without_the_ten_largest_jumps_under_the_six"
+  },
+  "t10_rel": {
+   "value": 0.7245774606150357,
+   "printed": "0.72",
+   "source": "S_Without_the_ten_largest_jumps_under_the_six"
+  },
+  "t10_gain": {
+   "value": -0.2396478043029766,
+   "printed": "−24%",
+   "source": "S_Without_the_ten_largest_jumps_under_the_six"
+  },
+  "mini_r": {
+   "value": 0.380619797250778,
+   "printed": "0.38",
+   "source": "S_With_GPT_4o_mini_in_OpenAIs_seat"
+  },
+  "mini_rel": {
+   "value": 0.8261112666891667,
+   "printed": "0.83",
+   "source": "S_With_GPT_4o_mini_in_OpenAIs_seat"
+  },
+  "mini_gain": {
+   "value": -0.24848926101201307,
+   "printed": "−25%",
+   "source": "S_With_GPT_4o_mini_in_OpenAIs_seat"
+  },
+  "lt_r": {
+   "value": 0.9698090891099529,
+   "printed": "0.97",
+   "source": "v144_later.json"
+  },
+  "lt_diff": {
+   "value": 1.702508960573477,
+   "printed": "1.7",
+   "source": "v144_later.json"
+  },
+  "lt_hot": {
+   "value": 0.47842330391466786,
+   "printed": "0.48",
+   "source": "v144_later.json.hotels"
+  },
+  "lt_ins": {
+   "value": 0.9006584001988813,
+   "printed": "0.90",
+   "source": "v144_later.json.car insurance"
+  },
+  "all_n": {
+   "value": 23,
+   "printed": "23",
+   "source": "after_result_v1_44.json.moved_ten_points_or_more_on_the_six.brands"
+  },
+  "all_same": {
+   "value": 14,
+   "printed": "14",
+   "source": "after_result_v1_44.json.moved_ten_points_or_more_on_the_six.same_way_on_the_24"
+  },
+  "all_ten": {
+   "value": 5,
+   "printed": "5",
+   "source": "after_result_v1_44.json.moved_ten_points_or_more_on_the_six.same_way_by_ten_points_or_more"
+  },
+  "all_opp": {
+   "value": 5,
+   "printed": "5",
+   "source": "after_result_v1_44.json.moved_ten_points_or_more_on_the_six.other_way"
+  },
+  "all_none": {
+   "value": 4,
+   "printed": "4",
+   "source": "after_result_v1_44.json.moved_ten_points_or_more_on_the_six.never_named_on_the_24"
+  },
+  "up_n": {
+   "value": 16,
+   "printed": "16",
+   "source": "after_result_v1_44.json.of_these_rose.brands"
+  },
+  "up_same": {
+   "value": 8,
+   "printed": "8",
+   "source": "after_result_v1_44.json.of_these_rose.same_way_on_the_24"
+  },
+  "up_ten": {
+   "value": 1,
+   "printed": "1",
+   "source": "after_result_v1_44.json.of_these_rose.same_way_by_ten_points_or_more"
+  },
+  "up_opp": {
+   "value": 5,
+   "printed": "5",
+   "source": "after_result_v1_44.json.of_these_rose.other_way"
+  },
+  "up_none": {
+   "value": 3,
+   "printed": "3",
+   "source": "after_result_v1_44.json.of_these_rose.never_named_on_the_24"
+  },
+  "dn_n": {
+   "value": 7,
+   "printed": "7",
+   "source": "after_result_v1_44.json.of_these_fell.brands"
+  },
+  "dn_same": {
+   "value": 6,
+   "printed": "6",
+   "source": "after_result_v1_44.json.of_these_fell.same_way_on_the_24"
+  },
+  "dn_ten": {
+   "value": 4,
+   "printed": "4",
+   "source": "after_result_v1_44.json.of_these_fell.same_way_by_ten_points_or_more"
+  },
+  "dn_opp": {
+   "value": 0,
+   "printed": "0",
+   "source": "after_result_v1_44.json.of_these_fell.other_way"
+  },
+  "dn_none": {
+   "value": 1,
+   "printed": "1",
+   "source": "after_result_v1_44.json.of_these_fell.never_named_on_the_24"
+  },
+  "ord6": {
+   "value": 0.7715529641661083,
+   "printed": "0.77",
+   "source": "after_result_v1_44.json, order.on_the_six"
+  },
+  "ord24": {
+   "value": 0.8278399904930407,
+   "printed": "0.83",
+   "source": "after_result_v1_44.json, order.on_the_24"
+  },
+  "ord24n": {
+   "value": 0.7672916486323687,
+   "printed": "0.77",
+   "source": "after_result_v1_44.json, order.on_the_24_named_there_only"
+  },
+  "ord_n": {
+   "value": 61,
+   "printed": "61",
+   "source": "after_result_v1_44.json, order"
+  },
+  "e11_r": {
+   "value": 0.30902339943521734,
+   "printed": "0.31",
+   "source": "without_marked_v1_44.json.same.value"
+  },
+  "e11_lo": {
+   "value": -0.011722026601722559,
+   "printed": "−0.01",
+   "source": "without_marked_v1_44.json.same.lo"
+  },
+  "e11_hi": {
+   "value": 0.5721095621494757,
+   "printed": "0.57",
+   "source": "without_marked_v1_44.json.same.hi"
+  },
+  "e11_rel": {
+   "value": 0.766206611547867,
+   "printed": "0.77",
+   "source": "without_marked_v1_44.json.bridge.value"
+  },
+  "e11_gain": {
+   "value": -0.5070028217713207,
+   "printed": "−51%",
+   "source": "without_marked_v1_44.json.gain.value"
+  },
+  "rel_skin": {
+   "value": 0.8570550800965546,
+   "printed": "0.86",
+   "source": "D_By_category.skincare.reliability_24"
+  },
+  "rel_make": {
+   "value": 0.2107145638932593,
+   "printed": "0.21",
+   "source": "D_By_category.makeup.reliability_24"
+  },
+  "rel_spir": {
+   "value": 0.7797844732959518,
+   "printed": "0.78",
+   "source": "D_By_category.premium spirits.reliability_24"
+  },
+  "abs_skin": {
+   "value": 6.0625,
+   "printed": "6.1",
+   "source": "after_result_v1_44.json, size.skincare"
+  },
+  "abs_make": {
+   "value": 3.0958333333333337,
+   "printed": "3.1",
+   "source": "after_result_v1_44.json, size.makeup"
+  },
+  "abs_spir": {
+   "value": 8.387500000000001,
+   "printed": "8.4",
+   "source": "after_result_v1_44.json, size.premium spirits"
+  }
+ }
+}

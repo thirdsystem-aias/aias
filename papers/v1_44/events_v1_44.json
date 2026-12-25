@@ -1,0 +1,17 @@
+{
+ "collected_on": "December 25, 2026 (UTC)",
+ "hours": 1.67,
+ "cost_usd": 14.6352,
+ "event_note": "The first request left at 13:30 and the last answer came at 15:10 (UTC).",
+ "answers": 1596,
+ "answers_by_model": {
+  "claude-opus-4-5": 318,
+  "gemini-2.5-flash-lite": 318,
+  "gpt-4o-mini": 318,
+  "gpt-4o": 318,
+  "claude-fable-5-2": 108,
+  "gemini-4-carbon": 108,
+  "gpt-6-astra": 108
+ },
+ "sources": "v144_raw.jsonl: started_utc, finished_utc, cost_usd; v144_coded.csv: rows"
+}

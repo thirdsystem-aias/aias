@@ -139,3 +139,31 @@ Written on December 24, 2026, before the first call. No test, bar, question or s
 **The texts.** The paper, the report and the site page were written for every registered outcome on December 24, 2026, before the first call. A program picks the sentences and fills in the numbers. `sensitivity/text_versions_v1_44.sha256` holds the checksums of the files that make them. The files themselves will be published with the paper.
 
 **Effect on each verdict:** none. There is no result yet.
+
+## Entry 4 (after the result, 2026-12-25): the texts, the later look, and figures worked out after the result
+
+No verdict, bar, test or registered figure changes. The result was public (commit `91158d63`) before any of this was made.
+
+**An independent recount.** A separate session of Claude (Opus 5.6) worked the main figures out again from the codes with code of its own. It got the same values: 0.35 for `H_Same_Jump`, 0.76 for `H_Bridge_24`, −50% for `H_Old_Bridge_Helps`, 0.94 for the six questions in December against the same six on the day, and 23, 14 and 5 for the brands that moved ten points or more. It didn't rebuild the registered intervals. The second scorer had already done that.
+
+**The later look (section 4.4), without a verdict.** v0.75 was scored on December 25, 2026, so `--later` ran with its answers (`data/v144_later.json`). The jumps agree with the same-day ones at 0.97 and differ by 1.7 points on average. Both sets of jumps use the same answers of the older models, which raises the agreement. v0.75's answers came in the day and a half before this study's.
+
+**Worked out after the result** (`sensitivity/after_result_v1_44.py`), and marked so in the texts:
+
+| Figure | Value |
+|---|---|
+| Of the 23 brands that moved ten points or more on the six: the other way on the 24; never named there | 5; 4 |
+| Of the 16 of these that rose: rose on the 24; by ten points or more | 8; 1 |
+| Of the 7 that fell: fell on the 24; by ten points or more | 6; 4 |
+| Average size of a jump on the 24, in points: skincare; makeup; premium spirits | 6.1; 3.1; 8.4 |
+| Older and newest models order the brands alike, rank correlation within category: on the six; on the 24; on the 24 over the 61 brands named there | 0.77; 0.83; 0.77 |
+
+**The texts.** The sentences written before the first call were kept, with the edits that `sensitivity/text_changes_v1_44.md` lists, old beside new, with the reason. `sensitivity/text_versions_r2_v1_44.sha256` holds the new checksums. The conflict statement of the report and the site page now says that some of the brands that companies of the group work with are in this study, where the locked text says that some may be. The first drafts of the registration had marked eleven of them (Entry 1e).
+
+**A review of the texts.** Another session of Claude (Opus 5.6), which had written none of them, worked out the three registered intervals from the codes with code of its own and got the same ends to four decimals. It read the raw answers again with the locked reader: 1,596 rows, none different. Its text changes are in the second part of `text_changes_v1_44.md`.
+
+**The figures without the eleven brands.** The drafts of the registration planned them, and Entry 1e took them out before the lock. They are given now (`sensitivity/without_marked_v1_44.py`), after the result and without a verdict, because a reader of the drafts would ask: 0.31 (95% interval −0.01 to 0.57), 0.77 (0.61 to 0.87) and −51% (−121% to 19.6%), over 61 brands. By the registered rules each would get the label it has with all 72. The lower end of the first interval is then below zero.
+
+**A note on the results file.** `data/v144_verdicts.json` has the word NaN in one place: the comparison of the six on the day with December's, for the run with GPT-4o mini, which the scorer does not work out. Strict readers of JSON stop there. The file stays as the scorer wrote it.
+
+**What it means for jumps already published.** By section 5, a bridge is used for its own questions only. Every jump that the program has published was measured on its six questions a category, and this study doesn't show that it holds for others. No verdict of an earlier study changes.
