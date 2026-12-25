@@ -1,0 +1,272 @@
+category,brand,type,in_test
+v0.19,Audeze,audiophile_planar_electrostatic,1
+v0.19,Audio-Technica,studio_pro,1
+v0.19,Beyerdynamic,studio_pro,1
+v0.19,Dan Clark Audio,audiophile_planar_electrostatic,1
+v0.19,Denon,consumer_electronics,1
+v0.19,Final Audio,audiophile_dynamic,1
+v0.19,Focal,audiophile_dynamic,1
+v0.19,Grado,audiophile_dynamic,1
+v0.19,HiFiMan,audiophile_planar_electrostatic,1
+v0.19,Koss,consumer_electronics,1
+v0.19,Meze,audiophile_dynamic,1
+v0.19,Sennheiser,studio_pro,1
+v0.19,Sony,consumer_electronics,1
+v0.19,Spirit Torino,audiophile_dynamic,1
+v0.19,Stax,audiophile_planar_electrostatic,1
+v0.19,ZMF Headphones,audiophile_dynamic,1
+v0.20,Augustinus Bader,luxury_prestige,1
+v0.20,Bioderma,dermatologist_drugstore,1
+v0.20,CeraVe,dermatologist_drugstore,1
+v0.20,Cetaphil,dermatologist_drugstore,1
+v0.20,Chanel Beauty,luxury_prestige,1
+v0.20,Clé de Peau Beauté,luxury_prestige,1
+v0.20,Dior Beauty,luxury_prestige,1
+v0.20,Drunk Elephant,celebrity_indie,1
+v0.20,Estée Lauder,luxury_prestige,1
+v0.20,Eucerin,dermatologist_drugstore,1
+v0.20,Fenty Skin,celebrity_indie,1
+v0.20,Glossier,celebrity_indie,1
+v0.20,Goop,celebrity_indie,1
+v0.20,La Mer,luxury_prestige,1
+v0.20,La Prairie,luxury_prestige,1
+v0.20,La Roche-Posay,dermatologist_drugstore,1
+v0.20,Lancôme,luxury_prestige,1
+v0.20,Paula's Choice,active_ingredient,1
+v0.20,Rare Beauty,celebrity_indie,1
+v0.20,Rhode,celebrity_indie,1
+v0.20,Sisley,luxury_prestige,1
+v0.20,SkinCeuticals,active_ingredient,1
+v0.20,The Ordinary,active_ingredient,1
+v0.20,Tower 28,celebrity_indie,1
+v0.21,Anastasia Beverly Hills,prestige_artist,1
+v0.21,Bobbi Brown,prestige_artist,1
+v0.21,Chantecaille,luxury_house,1
+v0.21,Charlotte Tilbury,prestige_artist,1
+v0.21,CoverGirl,drugstore,1
+v0.21,e.l.f. Cosmetics,drugstore,1
+v0.21,Fenty Beauty,celebrity_influencer,1
+v0.21,Giorgio Armani Beauty,luxury_house,1
+v0.21,Haus Labs,celebrity_influencer,1
+v0.21,Hourglass,prestige_artist,1
+v0.21,Huda Beauty,celebrity_influencer,1
+v0.21,Kylie Cosmetics,celebrity_influencer,1
+v0.21,L'Oréal Paris,drugstore,1
+v0.21,Laura Mercier,prestige_artist,1
+v0.21,MAC Cosmetics,prestige_artist,1
+v0.21,Maybelline,drugstore,1
+v0.21,Milani Cosmetics,drugstore,1
+v0.21,NARS,prestige_artist,1
+v0.21,NYX Professional Makeup,drugstore,1
+v0.21,Pat McGrath Labs,prestige_artist,1
+v0.21,Rare Beauty,celebrity_influencer,1
+v0.21,Revlon,drugstore,1
+v0.21,Tom Ford Beauty,luxury_house,1
+v0.21,Wet n Wild,drugstore,1
+v0.22,Bentley,ultra_luxury,0
+v0.22,BMW,luxury,1
+v0.22,Cadillac,luxury,1
+v0.22,Chevrolet,mass_market,1
+v0.22,Fisker,electric_only,1
+v0.22,Ford,mass_market,1
+v0.22,Honda,mass_market,1
+v0.22,Hyundai,mass_market,1
+v0.22,Jaguar,luxury,1
+v0.22,Lucid,electric_only,1
+v0.22,Mercedes-Benz,luxury,1
+v0.22,Mercury,discontinued,1
+v0.22,Nissan,mass_market,1
+v0.22,Oldsmobile,discontinued,1
+v0.22,Plymouth,discontinued,1
+v0.22,Polestar,electric_only,1
+v0.22,Pontiac,discontinued,1
+v0.22,Porsche,luxury,1
+v0.22,Rivian,electric_only,1
+v0.22,Rolls-Royce,ultra_luxury,0
+v0.22,Saturn,discontinued,1
+v0.22,Tesla,electric_only,1
+v0.22,Toyota,mass_market,1
+v0.22,Volkswagen,mass_market,1
+v0.23,Bacardi,rum,0
+v0.23,Bombay Sapphire,gin,1
+v0.23,Casamigos,agave,1
+v0.23,Clase Azul,agave,1
+v0.23,Compass Box,scotch,1
+v0.23,Del Maguey,agave,1
+v0.23,Fernet-Branca,amaro,0
+v0.23,Fortaleza,agave,1
+v0.23,Grey Goose,vodka,0
+v0.23,Hendrick's,gin,1
+v0.23,Hennessy,cognac,0
+v0.23,Jack Daniel's,other_whiskey,1
+v0.23,Jameson,other_whiskey,1
+v0.23,Johnnie Walker,scotch,1
+v0.23,Lagavulin,scotch,1
+v0.23,Mezcal Vago,agave,1
+v0.23,Monkey 47,gin,1
+v0.23,Nikka,other_whiskey,1
+v0.23,Patrón,agave,1
+v0.23,Redbreast,other_whiskey,1
+v0.23,Rémy Martin,cognac,0
+v0.23,St. George Spirits,multi_spirit_craft,0
+v0.23,The Balvenie,scotch,1
+v0.23,Woodford Reserve,other_whiskey,1
+INS,AAA,membership,1
+INS,Allstate,national,1
+INS,American Family Insurance,regional,1
+INS,Amica,national,1
+INS,Auto-Owners Insurance,regional,1
+INS,COUNTRY Financial,regional,1
+INS,Erie Insurance,regional,1
+INS,Esurance,national,1
+INS,Farmers Insurance,national,1
+INS,GEICO,national,1
+INS,Kemper,specialty,1
+INS,Liberty Mutual,national,1
+INS,Markel,specialty,1
+INS,Mercury Insurance,regional,1
+INS,Nationwide,national,1
+INS,NJM Insurance,regional,1
+INS,Progressive,national,1
+INS,Sentry Insurance,specialty,1
+INS,Shelter Insurance,regional,1
+INS,State Farm,national,1
+INS,The Hartford,membership,1
+INS,Travelers,national,1
+INS,USAA,membership,1
+HOT,AKA,extended_stay,1
+HOT,Americas Best Value Inn,budget,1
+HOT,Best Western,global_group,1
+HOT,Choice Hotels,global_group,1
+HOT,Club Quarters,city_boutique,0
+HOT,Extended Stay America,extended_stay,1
+HOT,Four Seasons,luxury,0
+HOT,Freehand,city_boutique,0
+HOT,GrandStay,extended_stay,1
+HOT,Hilton,global_group,1
+HOT,Hyatt,global_group,1
+HOT,IHG,global_group,1
+HOT,Margaritaville,resort,0
+HOT,Marriott,global_group,1
+HOT,Motel 6,budget,1
+HOT,Red Roof,budget,1
+HOT,Sonesta,global_group,1
+HOT,stayAPT Suites,extended_stay,1
+HOT,Westgate Resorts,resort,0
+HOT,Wyndham,global_group,1
+GRO,A&P,discontinued,0
+GRO,Albertsons,conventional,1
+GRO,Aldi,discount,1
+GRO,Giant Eagle,conventional,1
+GRO,Grocery Outlet,discount,1
+GRO,H-E-B,full_service_favorite,1
+GRO,Hy-Vee,full_service_favorite,1
+GRO,Ingles,conventional,1
+GRO,Kroger,conventional,1
+GRO,Piggly Wiggly,conventional,1
+GRO,Publix,full_service_favorite,1
+GRO,Raley's,conventional,1
+GRO,Save A Lot,discount,1
+GRO,Schnucks,conventional,1
+GRO,ShopRite,conventional,1
+GRO,Sprouts Farmers Market,natural,0
+GRO,Stater Bros.,conventional,1
+GRO,Wegmans,full_service_favorite,1
+GRO,Weis Markets,conventional,1
+GRO,WinCo Foods,discount,1
+QSR,Burger King,burger,1
+QSR,Cava,fast_casual,1
+QSR,Chick-fil-A,chicken,1
+QSR,Chipotle,fast_casual,1
+QSR,Crumbl,cookies,0
+QSR,Culver's,burger,1
+QSR,Domino's,pizza,0
+QSR,Dunkin',coffee,1
+QSR,El Pollo Loco,chicken,1
+QSR,In-N-Out Burger,burger,1
+QSR,Jack in the Box,burger,1
+QSR,McDonald's,burger,1
+QSR,Panda Express,chinese,0
+QSR,Panera Bread,fast_casual,1
+QSR,Pizza Hut,pizza,0
+QSR,Popeyes,chicken,1
+QSR,Starbucks,coffee,1
+QSR,Subway,sandwich,0
+QSR,Taco Bell,mexican_fast,0
+QSR,Tim Hortons,coffee,1
+QSR,Wendy's,burger,1
+APR,Abercrombie & Fitch,casual_specialty,1
+APR,American Eagle,casual_specialty,1
+APR,Burlington,off_price,1
+APR,Dillard's,department_store,1
+APR,Gap,casual_specialty,1
+APR,JCPenney,department_store,1
+APR,JD Sports,athletic,0
+APR,Kohl's,department_store,1
+APR,Lululemon,athletic,0
+APR,Macy's,department_store,1
+APR,Nordstrom,department_store,1
+APR,Ross Dress for Less,off_price,1
+APR,Saks Fifth Avenue,department_store,1
+APR,T.J. Maxx,off_price,1
+APR,Urban Outfitters,casual_specialty,1
+APR,Victoria's Secret,lingerie,0
+PHA,AcariaHealth,specialty,0
+PHA,Albertsons Pharmacy,in_store,1
+PHA,CarelonRx,mail_benefit,1
+PHA,CenterWell Pharmacy,mail_benefit,1
+PHA,Costco Pharmacy,in_store,1
+PHA,CVS Pharmacy,drugstore_chain,1
+PHA,Express Scripts,mail_benefit,1
+PHA,Good Neighbor Pharmacy,independent_network,0
+PHA,Health Mart,independent_network,0
+PHA,Kroger Pharmacy,in_store,1
+PHA,Optum Rx,mail_benefit,1
+PHA,PANTHERx Rare,specialty,0
+PHA,Publix Pharmacy,in_store,1
+PHA,Rite Aid,drugstore_chain,1
+PHA,Walgreens,drugstore_chain,1
+PHA,Walmart Pharmacy,in_store,1
+CVF,7-Eleven,national,1
+CVF,Brake Time,small_regional,1
+CVF,Casey's,food_destination,1
+CVF,Circle K,national,1
+CVF,ExtraMile,national,1
+CVF,Jacksons,small_regional,1
+CVF,Kwik Trip,food_destination,1
+CVF,Love's,travel_center,0
+CVF,Maverik,food_destination,1
+CVF,Murphy USA,discount_fuel,0
+CVF,Pilot Flying J,travel_center,0
+CVF,QuikTrip,food_destination,1
+CVF,RaceTrac,food_destination,1
+CVF,RaceWay,discount_fuel,0
+CVF,Royal Farms,food_destination,1
+CVF,Sheetz,food_destination,1
+CVF,Stewart's Shops,small_regional,1
+CVF,Wawa,food_destination,1
+CVF,Yesway,small_regional,1
+FAS,Bottega Veneta,luxury_house,1
+FAS,Burberry,luxury_house,1
+FAS,Cartier,jeweler,0
+FAS,Celine,luxury_house,1
+FAS,Chanel,luxury_house,1
+FAS,Chloé,luxury_house,1
+FAS,Coach,accessible,1
+FAS,Diesel,accessible,1
+FAS,Dior,luxury_house,1
+FAS,Dries Van Noten,quiet_designer,1
+FAS,Gucci,luxury_house,1
+FAS,Hermès,luxury_house,1
+FAS,Khaite,quiet_designer,1
+FAS,Loewe,luxury_house,1
+FAS,Louis Vuitton,luxury_house,1
+FAS,Massimo Dutti,accessible,1
+FAS,Miu Miu,luxury_house,1
+FAS,Moncler,outerwear,0
+FAS,Prada,luxury_house,1
+FAS,Ralph Lauren,accessible,1
+FAS,Saint Laurent,luxury_house,1
+FAS,Stone Island,outerwear,0
+FAS,The Row,quiet_designer,1
+FAS,Tiffany & Co.,jeweler,0
