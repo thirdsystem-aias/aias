@@ -1,92 +1,245 @@
 {
- "note": "Exploratory, on answers seen before. Miss in points, by how much the trait parts are held back; 1000000.0 is the brand's average.",
- "miss": {
-  "same writer, low price": {
-   "0.25": 9.1,
-   "0.5": 9.0,
-   "1.0": 9.1,
-   "1.5": 9.5,
-   "2.0": 10.0,
-   "3.0": 10.9,
-   "4.0": 11.8,
-   "6.0": 13.1,
-   "1000000.0": 19.3
+ "note": "Exploratory, on answers seen before. Miss in points, mean of five categories. The model by how much its parts are held back.",
+ "forms": {
+  "every name": {
+   "brands_an_answer": 4.1,
+   "miss": {
+    "same writer, low price": {
+     "brand's average": 19.3,
+     "same price": 7.8,
+     "model, 0.25": 9.1,
+     "model, 0.5": 9.0,
+     "model, 1.0": 9.1,
+     "model, 1.5": 9.5,
+     "model, 2.0": 10.0,
+     "model, 3.0": 10.9,
+     "model, 4.0": 11.8,
+     "model, 6.0": 13.1
+    },
+    "same writer, pay more": {
+     "brand's average": 17.8,
+     "same price": 8.0,
+     "model, 0.25": 9.2,
+     "model, 0.5": 8.9,
+     "model, 1.0": 8.9,
+     "model, 1.5": 9.2,
+     "model, 2.0": 9.5,
+     "model, 3.0": 10.3,
+     "model, 4.0": 11.0,
+     "model, 6.0": 12.2
+    },
+    "other writers, low price": {
+     "brand's average": 32.7,
+     "same price": 19.4,
+     "model, 0.25": 21.5,
+     "model, 0.5": 21.6,
+     "model, 1.0": 22.4,
+     "model, 1.5": 23.2,
+     "model, 2.0": 23.9,
+     "model, 3.0": 25.1,
+     "model, 4.0": 26.0,
+     "model, 6.0": 27.3
+    },
+    "other writers, no price": {
+     "brand's average": 16.5,
+     "same price": 18.3,
+     "model, 0.25": 18.1,
+     "model, 0.5": 16.9,
+     "model, 1.0": 15.8,
+     "model, 1.5": 15.4,
+     "model, 2.0": 15.3,
+     "model, 3.0": 15.3,
+     "model, 4.0": 15.4,
+     "model, 6.0": 15.6
+    },
+    "same writer, low price, older models": {
+     "brand's average": 18.6,
+     "same price": 9.9,
+     "model, 0.25": 10.9,
+     "model, 0.5": 10.6,
+     "model, 1.0": 10.5,
+     "model, 1.5": 10.6,
+     "model, 2.0": 10.9,
+     "model, 3.0": 11.5,
+     "model, 4.0": 12.1,
+     "model, 6.0": 13.2
+    },
+    "same writer, pay more, older models": {
+     "brand's average": 20.5,
+     "same price": 10.4,
+     "model, 0.25": 12.6,
+     "model, 0.5": 12.1,
+     "model, 1.0": 11.9,
+     "model, 1.5": 12.1,
+     "model, 2.0": 12.4,
+     "model, 3.0": 13.1,
+     "model, 4.0": 13.8,
+     "model, 6.0": 15.0
+    }
+   },
+   "low price, other writers, by category": {
+    "HOT": {
+     "brand's average": 34.7,
+     "same price": 17.8,
+     "model, 1.0": 26.3
+    },
+    "INS": {
+     "brand's average": 34.5,
+     "same price": 30.4,
+     "model, 1.0": 26.9
+    },
+    "v0.20": {
+     "brand's average": 40.9,
+     "same price": 21.0,
+     "model, 1.0": 27.4
+    },
+    "v0.21": {
+     "brand's average": 31.1,
+     "same price": 16.0,
+     "model, 1.0": 20.0
+    },
+    "v0.23": {
+     "brand's average": 22.3,
+     "same price": 12.0,
+     "model, 1.0": 11.2
+    }
+   },
+   "model_against_the_average": {
+    "0.25": 0.657,
+    "0.5": 0.635,
+    "1.0": 0.627,
+    "1.5": 0.635,
+    "2.0": 0.65,
+    "3.0": 0.683,
+    "4.0": 0.714,
+    "6.0": 0.764
+   },
+   "best_shrink": "1.0",
+   "margin": {
+    "A": 0.351,
+    "B": 0.0,
+    "multiplier_that_holds_90": 1.713
+   }
   },
-  "same writer, pay more": {
-   "0.25": 9.2,
-   "0.5": 8.9,
-   "1.0": 8.9,
-   "1.5": 9.2,
-   "2.0": 9.5,
-   "3.0": 10.3,
-   "4.0": 11.0,
-   "6.0": 12.2,
-   "1000000.0": 17.8
-  },
-  "other writers, low price": {
-   "0.25": 20.7,
-   "0.5": 20.9,
-   "1.0": 21.7,
-   "1.5": 22.6,
-   "2.0": 23.3,
-   "3.0": 24.5,
-   "4.0": 25.4,
-   "6.0": 26.7,
-   "1000000.0": 31.8,
-   "same kind": 19.1
-  },
-  "other writers, no trait": {
-   "0.25": 17.5,
-   "0.5": 16.4,
-   "1.0": 15.4,
-   "1.5": 15.0,
-   "2.0": 14.9,
-   "3.0": 15.0,
-   "4.0": 15.1,
-   "6.0": 15.3,
-   "1000000.0": 16.2
-  },
-  "same writer, low price, older models": {
-   "0.25": 10.9,
-   "0.5": 10.6,
-   "1.0": 10.5,
-   "1.5": 10.6,
-   "2.0": 10.9,
-   "3.0": 11.5,
-   "4.0": 12.1,
-   "6.0": 13.2,
-   "1000000.0": 18.6
-  },
-  "same writer, pay more, older models": {
-   "0.25": 12.6,
-   "0.5": 12.1,
-   "1.0": 11.9,
-   "1.5": 12.1,
-   "2.0": 12.4,
-   "3.0": 13.1,
-   "4.0": 13.8,
-   "6.0": 15.0,
-   "1000000.0": 20.5
+  "first five names": {
+   "brands_an_answer": 3.5,
+   "miss": {
+    "same writer, low price": {
+     "brand's average": 19.0,
+     "same price": 8.2,
+     "model, 0.25": 9.5,
+     "model, 0.5": 9.3,
+     "model, 1.0": 9.4,
+     "model, 1.5": 9.7,
+     "model, 2.0": 10.2,
+     "model, 3.0": 11.0,
+     "model, 4.0": 11.8,
+     "model, 6.0": 13.1
+    },
+    "same writer, pay more": {
+     "brand's average": 17.4,
+     "same price": 7.8,
+     "model, 0.25": 9.3,
+     "model, 0.5": 9.0,
+     "model, 1.0": 9.0,
+     "model, 1.5": 9.2,
+     "model, 2.0": 9.5,
+     "model, 3.0": 10.2,
+     "model, 4.0": 10.9,
+     "model, 6.0": 12.0
+    },
+    "other writers, low price": {
+     "brand's average": 31.3,
+     "same price": 18.0,
+     "model, 0.25": 22.9,
+     "model, 0.5": 22.5,
+     "model, 1.0": 22.6,
+     "model, 1.5": 23.1,
+     "model, 2.0": 23.6,
+     "model, 3.0": 24.5,
+     "model, 4.0": 25.2,
+     "model, 6.0": 26.4
+    },
+    "other writers, no price": {
+     "brand's average": 14.6,
+     "same price": 16.9,
+     "model, 0.25": 17.5,
+     "model, 0.5": 16.0,
+     "model, 1.0": 14.5,
+     "model, 1.5": 14.0,
+     "model, 2.0": 13.7,
+     "model, 3.0": 13.6,
+     "model, 4.0": 13.6,
+     "model, 6.0": 13.7
+    },
+    "same writer, low price, older models": {
+     "brand's average": 18.4,
+     "same price": 10.0,
+     "model, 0.25": 10.7,
+     "model, 0.5": 10.5,
+     "model, 1.0": 10.4,
+     "model, 1.5": 10.6,
+     "model, 2.0": 10.9,
+     "model, 3.0": 11.5,
+     "model, 4.0": 12.1,
+     "model, 6.0": 13.2
+    },
+    "same writer, pay more, older models": {
+     "brand's average": 19.8,
+     "same price": 10.4,
+     "model, 0.25": 12.7,
+     "model, 0.5": 12.2,
+     "model, 1.0": 12.0,
+     "model, 1.5": 12.1,
+     "model, 2.0": 12.3,
+     "model, 3.0": 13.0,
+     "model, 4.0": 13.6,
+     "model, 6.0": 14.7
+    }
+   },
+   "low price, other writers, by category": {
+    "HOT": {
+     "brand's average": 29.5,
+     "same price": 14.0,
+     "model, 1.0": 22.2
+    },
+    "INS": {
+     "brand's average": 34.2,
+     "same price": 27.7,
+     "model, 1.0": 32.1
+    },
+    "v0.20": {
+     "brand's average": 40.9,
+     "same price": 21.0,
+     "model, 1.0": 27.4
+    },
+    "v0.21": {
+     "brand's average": 30.3,
+     "same price": 14.5,
+     "model, 1.0": 19.0
+    },
+    "v0.23": {
+     "brand's average": 21.4,
+     "same price": 12.9,
+     "model, 1.0": 12.4
+    }
+   },
+   "model_against_the_average": {
+    "0.25": 0.698,
+    "0.5": 0.668,
+    "1.0": 0.65,
+    "1.5": 0.654,
+    "2.0": 0.665,
+    "3.0": 0.693,
+    "4.0": 0.721,
+    "6.0": 0.77
+   },
+   "best_shrink": "1.0",
+   "margin": {
+    "A": 0.302,
+    "B": 0.0,
+    "multiplier_that_holds_90": 1.75
+   }
   }
- },
- "miss_relative_to_the_average": {
-  "0.25": 0.653,
-  "0.5": 0.633,
-  "1.0": 0.625,
-  "1.5": 0.634,
-  "2.0": 0.649,
-  "3.0": 0.683,
-  "4.0": 0.714,
-  "6.0": 0.765,
-  "1000000.0": 1.0
- },
- "best": "1.0",
- "margin": {
-  "A": 0.287,
-  "B": 0.078,
-  "multiplier_that_holds_90": 1.658,
-  "one_question": 0.365,
-  "many_questions": 0.291,
-  "many": 18.9
  }
 }

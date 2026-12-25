@@ -1,9 +1,9 @@
 # LOCK_STEPS: v1.47, from the lock to the result
 
-**Not to be run yet.** Open: a separate review, if wanted (then an Entry 1 in `DEVIATIONS.md`), and the author's yes. **Blocks 1 to 5 have to be done before v0.80's first call (planned for December 26, 2026, 00:05 US Central).** Block 6 waits for v0.80's own result on origin. Only `OSF_TOKEN` is needed, for the deposits; never print it. No model is called and nothing is spent. Every block loads a file of local paths (`WT` the worktree, `S` its `osf/methodology/v1_47/scripts`, `PY`, `OSFD` the deposit script, `LOGS`, `RAW80` where v0.80's collector will write), which isn't deposited:
+**Not to be run yet.** Open: the author's yes, and the register of the group of studies at OSF (`registers/free_studies_2026-12-25`), because the text gives its address. **Blocks 1 to 5 have to be done before v0.80's first call (planned for December 26, 2026, 00:05 US Central).** If they can't be, the study stops. Block 6 waits for v0.80's own result on origin. Only `OSF_TOKEN` is needed, for the deposits; never print it. No model is called and nothing is spent. Every block loads a file of local paths (`WT` the worktree, `BR` its local branch, `S` its `osf/methodology/v1_47/scripts`, `PY`, `OSFD` the deposit script, `LOGS`, `RAW80` where v0.80's collector will write), which isn't deposited:
 
 ```bash
-export LOCK_ENV=/full/path/to/lock_env_147.sh
+export LOCK_ENV=/full/path/to/the/paths_file.sh
 ```
 
 ## 1. Last checks, one commit
@@ -13,9 +13,11 @@ export LOCK_ENV=/full/path/to/lock_env_147.sh
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
-test "$(git branch --show-current)" = w527-v1-47
+test "$(git branch --show-current)" = "$BR"
 test -z "$(git status --porcelain)"
 if test -e "$RAW80"; then echo "STOP: v0.80 has begun to collect"; exit 1; fi
+git fetch -q origin
+if git cat-file -e origin/v0.80:osf/v80/data/v80_raw.jsonl 2>/dev/null; then echo "STOP: v0.80 has answers on origin"; exit 1; fi
 find osf/methodology/v1_47 -name __pycache__ -prune -exec rm -r {} +
 sed -i '' "s/^\*\*Draft r\([0-9]\) of .*, before the lock\.\*\*/**Revision r\1, locked on $(date -u +%Y-%m-%d) (UTC).**/" osf/methodology/v1_47/prereg/PRE_REGISTRATION_v1_47.md
 grep -c 'locked on' osf/methodology/v1_47/prereg/PRE_REGISTRATION_v1_47.md
@@ -24,12 +26,12 @@ $PY -B $S/tests/test_v1_47.py 2>&1 | tail -1
 $PY -B $S/lock_v1_47.py --manifest
 $PY -B $S/lock_v1_47.py --check
 git add osf/methodology/v1_47
-git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v1.47 pre-registration: a score for a stated mix of questions"
+git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v1.47 pre-registration: a share for each price"
 git status --short
 )
 ```
 
-**Expect:** `1`; `traits up to date`; `OK` (the tests take about a minute); the manifest count; `manifest up to date`; a clean tree. If v0.80 has begun, write an entry with both times before going on.
+**Expect:** `1`; `traits up to date`; `OK` (the tests take about 20 seconds); the manifest count; `manifest up to date`; a clean tree. If v0.80 has begun, stop here: the study isn't locked.
 
 ## 2. Tag, and proof that a push carries this study alone
 
@@ -55,7 +57,7 @@ echo "only osf/methodology/v1_47"
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
-git push origin refs/heads/w527-v1-47:refs/heads/v1.47 refs/tags/v1.47-prereg-r1
+git push origin refs/heads/$BR:refs/heads/v1.47 refs/tags/v1.47-prereg-r1
 git ls-remote origin refs/heads/v1.47 refs/tags/v1.47-prereg-r1
 )
 ```
@@ -96,12 +98,13 @@ echo "exit 0"
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
+if test -e "$RAW80"; then echo "STOP: v0.80 has begun to collect"; exit 1; fi
 test -s $LOGS/v147.osf_receipt.json
 $PY -B $S/lock_v1_47.py --anchor
 $PY $OSFD $WT/osf/methodology/v1_47/anchor methodology/v1_47/anchor --sums $LOGS/v147a.SHA256SUMS --receipt $LOGS/v147a.osf_receipt.json
 git add osf/methodology/v1_47/anchor
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v1.47: anchor"
-git push origin refs/heads/w527-v1-47:refs/heads/v1.47
+git push origin refs/heads/$BR:refs/heads/v1.47
 echo "exit 0"
 )
 ```
@@ -110,20 +113,27 @@ echo "exit 0"
 
 ## 6. Score, once, and the second scorer (only after v0.80's own result is on origin)
 
+First check by hand, on v0.80's branch on origin: its result is there, its second scoring program reported 0 differences, and its side reading and the check of its Entry 7 have run. Only then, in the same shell:
+
+```bash
+export V80_DONE=yes
+```
+
 ```bash
 (
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
+test "${V80_DONE:-no}" = yes || { echo "STOP: check v0.80 first"; exit 1; }
 git fetch -q origin
 $PY -B $S/score_v1_47.py
 $PY -B $S/score2_v1_47.py
 git add osf/methodology/v1_47/data
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v1.47: result"
-git push origin refs/heads/w527-v1-47:refs/heads/v1.47
+git push origin refs/heads/$BR:refs/heads/v1.47
 $PY $OSFD $WT/osf/methodology/v1_47/data methodology/v1_47/data --sums $LOGS/v147d.SHA256SUMS --receipt $LOGS/v147d.osf_receipt.json
 echo "exit 0"
 )
 ```
 
-**Expect:** the main label and its sentence, the two other labels, `SAME`, `exit 0`. `REFUSED: v0.80 has no result of its own yet` means wait. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published.
+**Expect:** the main label and its sentence, the two other labels, `SAME`, `exit 0`. `REFUSED: v0.80 has no result of its own yet` means wait. `NO RESULT` and then `SAME: no result` is an ending too, and is published. `REFUSED: the anchor isn't earlier` ends the study: write an entry and publish that. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published.

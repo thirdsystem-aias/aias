@@ -5,6 +5,7 @@ import io
 import json
 import subprocess
 import sys
+from datetime import datetime
 
 import numpy as np
 
@@ -22,12 +23,19 @@ def read(text):
 
 
 def source():
-    """The coded answers of v0.80, its joins of spellings, and the commit they come from."""
+    """The coded answers of v0.80, its joins of spellings, the categories it could use, and the commit they come from. Refuses if v0.80 began before this study's anchor."""
     ref = subprocess.run(["git", "rev-parse", K.SOURCE], cwd=K.ROOT, capture_output=True, text=True, check=True).stdout.strip()
     if show(f"{K.SOURCE_DIR}/v80_verdicts.json", ref) is None:
         sys.exit("REFUSED: v0.80 has no result of its own yet")
     joins = show(f"{K.SOURCE_DIR}/joins_v0_80.csv", ref)
-    return ref, read(show(f"{K.SOURCE_DIR}/v80_coded.csv", ref)), read(joins) if joins else []
+    anchored = json.loads((K.ANCHOR / "osf_anchor_v1_47.json").read_text(encoding="utf-8"))["written_utc"]
+    raw = [json.loads(x) for x in show(f"{K.SOURCE_DIR}/v80_raw.jsonl", ref).splitlines() if x.strip()]
+    first = min(datetime.fromisoformat(r["started_utc"].replace("Z", "+00:00")) for r in raw if r.get("started_utc"))      # the time only
+    if datetime.fromisoformat(anchored) >= first:
+        sys.exit("REFUSED: the anchor isn't earlier than v0.80's first call, so its answers are no unseen test")
+    own = json.loads(show(f"{K.SOURCE_DIR}/v80_verdicts.json", ref))
+    usable = own["usable_categories"] if own.get("tests") else []
+    return ref, usable, first.isoformat(), read(show(f"{K.SOURCE_DIR}/v80_coded.csv", ref)), read(joins) if joins else []
 
 
 def joined(rows, joins):
@@ -65,7 +73,7 @@ def run(rows, T, models=K.MODELS):
 
 def everything(rows, T):
     C, R, v = run(rows, T)
-    side = {"all 24 questions of the others as they are": M.verdicts(R, ("all",)), "questions with no word on price": M.verdicts(R, ("neither",)), "low price alone": M.verdicts(R, ("low_price",)), "pay more alone": M.verdicts(R, ("pay_more",))}
+    side = {"all 24 questions of the others as they are": M.verdicts(R, ("all",)), "questions with no word on price": M.verdicts(R, ("neither",)), "low price alone": M.verdicts(R, ("low_price",)), "ready to pay more alone": M.verdicts(R, ("pay_more",))}
     for m in K.MODELS:
         side[f"without {m}"] = run(rows, T, [k for k in K.MODELS if k != m])[2]
     for s in K.OTHERS:
@@ -74,15 +82,16 @@ def everything(rows, T):
     keep, K.MIN_OURS = K.MIN_OURS, 10
     side["only the grid to fit on"] = run(rows, [r for r in T if r["set"] != "claude"])[2]
     K.MIN_OURS = keep
+    side = {k: {a: b for a, b in s.items() if not a.startswith("H_")} for k, s in side.items()}      # figures only: no label beside the registered ones
     v["by_category"] = {c: {w: round(100 * M.miss(r, w, ("low_price", "pay_more")), 1) for w in ("model", "average", "category", "same_kind")} for c, r in R.items() if M.miss(r, "model", ("low_price", "pay_more")) is not None}
     v["beside"] = side
-    table = [{"category": c, "group": r["group"], "questions": r["questions"], "brand": C[c][0][r["brand"]].lstrip("~"), **{n: round(100 * float(r[k]), 1) for k, n in (("seen", "seen"), ("model", "model"), ("average", "brand_average"), ("category", "category_average"), ("same_kind", "same_kind"), ("half", "margin"))}} for c, rs in R.items() for r in rs]
+    table = [{"category": c, "group": r["group"], "questions": r["questions"], "brand": C[c][0][r["brand"]].lstrip("~"), **{n: round(100 * float(r[k]), 1) for k, n in (("seen", "seen"), ("model", "model"), ("average", "brand_average"), ("category", "category_average"), ("same_kind", "same_kind"), ("half", "margin_of_same_kind"))}} for c, rs in R.items() for r in rs]
     return v, table
 
 
-WORDS = {"CONFIRMED": "Knowing what a question asks for makes a brand's share on other people's questions clearly easier to predict than its average does.",
-         "FALSIFIED": "Knowing what a question asks for takes away less than a tenth of the miss, or doesn't beat the category's average. The idea is dropped.",
-         "UNDETERMINED": "The study can't say whether knowing what a question asks for takes away a tenth of the miss or more."}
+WORDS = {"CONFIRMED": "Our own questions of the same price predict a brand's share on other writers' price questions clearly better than the brand's average does.",
+         "FALSIFIED": "Our own questions of the same price take away less than a tenth of the miss of the brand's average, or do no better than one figure for all brands.",
+         "UNDETERMINED": "The study can't say whether our own questions of the same price take away a tenth of the miss or more."}
 
 
 def main():
@@ -91,15 +100,22 @@ def main():
     out = K.DATA / "v147_verdicts.json"
     if out.exists():
         sys.exit("REFUSED: the result exists. It is scored once")
-    ref, rows, joins = source()
-    v, table = everything(joined(rows, joins), traits())
-    out.write_text(json.dumps({"source_commit": ref, **v}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    ref, usable, first, rows, joins = source()
+    if len(usable) < K.MIN_SOURCE:
+        out.write_text(json.dumps({"source_commit": ref, "first_call_utc": first, "usable_categories": usable, "result": "NO RESULT"}, indent=1) + "\n", encoding="utf-8")
+        print("NO RESULT: v0.80 has fewer than", K.MIN_SOURCE, "usable categories, so it has no result and neither has this study")
+        return
+    v, table = everything(joined(rows, joins), [r for r in traits() if r["category"] in usable])
+    out.write_text(json.dumps({"source_commit": ref, "first_call_utc": first, "usable_categories": usable, **v}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    if not table:
+        print("no category could be read; all labels UNDETERMINED")
+        return
     with (K.DATA / "v147_brands.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(table[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(table)
-    print("H_Traits_Help", v["H_Traits_Help"], "|", WORDS[v["H_Traits_Help"]])
-    print("H_Beats_Same_Kind", v["H_Beats_Same_Kind"], "| H_Margin", v["H_Margin"], "| offer", v.get("offer"))
+    print("H_Same_Price", v["H_Same_Price"], "|", WORDS[v["H_Same_Price"]])
+    print("H_Model_Adds", v["H_Model_Adds"], "| H_Margin", v["H_Margin"])
 
 
 if __name__ == "__main__":

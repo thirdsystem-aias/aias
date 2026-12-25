@@ -4,7 +4,11 @@
   --check        exit 1 if the file on disk isn't what the rules give
 
 The grid's traits are read from its fixed sentences. Our 12 situations have two: money is tight, and a father of 74.
-The other makers' questions are coded by the lists of words below, then by the few exceptions, each with its reason."""
+The other makers' questions are coded by the lists of words below, then by the few exceptions, each with its reason.
+The rule in words. Low price: the person asks for low or limited cost. Ready to pay more: the person asks for the expensive end, or says that paying more
+or any price is fine. A middle price (mid-range, mid-priced, moderate) is neither, as in the grid, whatever else the question says. So is a question in
+which somebody else pays, one that only mentions a fee or a price, and one that says what matters more than price. Sixty or more: the person who uses it is in
+their sixties or older, retired, a senior or an elderly parent."""
 import csv
 import io
 import json
@@ -21,6 +25,7 @@ LOW = [r"cheap(est)?", r"affordable", r"broke", r"budget-friendly", r"what budge
 HIGH = [r"pay(ing)? (a little )?extra", r"(can|willing to|if we can) spend (a little |a bit )?(more|extra)", r"spending (more|extra)", r"luxur(y|ious)", r"high-end", r"splurg(e|ing)", r"money (is no object|isn't an issue|is not an issue)",
         r"cost isn't really an issue", r"budget (is flexible|isn't my main concern|wasn't an issue|has some flexibility)", r"generous budget", r"cost(s)? (quite a bit )?more", r"invest", r"spend good money", r"premium"]
 OLD = [r"in my sixties", r"retired", r"retiree", r"retirement budget", r"senior citizen", r"who is 74", r"elderly mother"]
+MIDDLE = [r"mid-range", r"mid-priced", r"middle price", r"moderate budget"]
 EXCEPTIONS = {
     ("airlines-google-12", "low_price"): (0, "it names budget tickets as the cause of the trouble"),
     ("insurance-openai-07", "low_price"): (0, "it says that it isn't looking for the cheapest"),
@@ -42,6 +47,8 @@ def code(p):
     else:
         t = END.sub("", t)
         c = {**dict.fromkeys(K.TRAITS, 0), "low_price": found(t, LOW), "pay_more": found(t, HIGH), "sixty_plus": found(t, OLD)}
+        if found(t, MIDDLE):
+            c["low_price"] = c["pay_more"] = 0
         for (q2, k), (v, _) in EXCEPTIONS.items():
             if q2 == q:
                 c[k] = v

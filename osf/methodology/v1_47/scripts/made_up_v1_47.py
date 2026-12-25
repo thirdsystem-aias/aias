@@ -28,6 +28,7 @@ WORLDS = {
     "price decides only what the famous get": dict(price=0.0, tier=1.5),
     "price counts, and little else": dict(price=2.0, need=0.3, age=0, own=0.1, writer=0, taste=0.1, use=0),
     "one AI of three follows the price": dict(only_one=1),
+    "price counts in every second category only": dict(half=1),
     "names at random": dict(fame=0, taste=0, price=0, need=0, age=0, own=0, writer=0),
 }
 
@@ -62,17 +63,19 @@ def answers(qs, w, rng):
 
 def main(n):
     D, res = load(), {}
-    print("%-58s %-17s %-17s %-17s  misses: model average category same kind | cut | inside | needed" % ("", "traits help", "beats same kind", "margin holds"))
+    print("%-58s %-17s %-17s %-17s  misses: model average category same kind | cut | inside | needed" % ("", "same price", "model adds", "margin holds"))
     for i, (name, ch) in enumerate(WORLDS.items()):
         w, V, rng = BASE | ch, [], np.random.default_rng([1470002, i])
         for _ in range(n):
-            V.append(M.verdicts({c: M.category(*answers(q, w, rng)) for c, q in D.items()}))
-        share = {h: [round(100 * float(np.mean([v[h] == s for v in V])), 1) for s in ("CONFIRMED", "UNDETERMINED", "FALSIFIED")] for h in ("H_Traits_Help", "H_Beats_Same_Kind", "H_Margin")}
+            V.append(M.verdicts({c: M.category(*answers(q, w | (dict(price=0) if w.get("half") and j % 2 else {}), rng)) for j, (c, q) in enumerate(D.items())}))
+        share = {h: [round(100 * float(np.mean([v[h] == s for v in V])), 1) for s in ("CONFIRMED", "UNDETERMINED", "FALSIFIED")] for h in ("H_Same_Price", "H_Model_Adds", "H_Margin")}
         ms = {k: round(float(np.mean([v["miss_points"][k] for v in V])), 1) for k in V[0]["miss_points"]}
-        res[name] = share | {"miss_points": ms, "cut": round(float(np.mean([v["cut_against"]["average"]["value"] for v in V])), 3), "inside": round(float(np.mean([v["inside_margin"]["value"] for v in V])), 3),
-                             "needed": round(float(np.mean([v["needed_for_90_points"] for v in V])), 1), "offer": round(100 * float(np.mean([v["offer"] for v in V])), 1)}
+        res[name] = share | {"miss_points": ms, "cut": round(float(np.mean([v["cut_against"]["same_kind, against average"]["value"] for v in V])), 3), "inside": round(float(np.mean([v["inside_margin"]["value"] for v in V])), 3),
+                             "needed": round(float(np.mean([v["needed_for_90_points"] for v in V])), 1)}
+        mean = float(np.mean([v["cut_against"]["same_kind, against average"]["value"] for v in V]))
+        res[name]["interval_holds_the_mean_cut"] = round(100 * float(np.mean([v["cut_against"]["same_kind, against average"]["low"] <= mean <= v["cut_against"]["same_kind, against average"]["high"] for v in V])), 1)
         r = res[name]
-        print("%-58s %-17s %-17s %-17s  %s | %.2f | %.2f | %.0f offer %.0f" % (name, *["/".join("%.0f" % a for a in share[h]) for h in share], " ".join("%.1f" % a for a in ms.values()), r["cut"], r["inside"], r["needed"], r["offer"]), flush=True)
+        print("%-58s %-17s %-17s %-17s  %s | %.2f | %.2f | %.0f | %.0f" % (name, *["/".join("%.0f" % a for a in share[h]) for h in share], " ".join("%.1f" % a for a in ms.values()), r["cut"], r["inside"], r["needed"], r["interval_holds_the_mean_cut"]), flush=True)
     (K.PREREG / "power_v1_47.json").write_text(json.dumps({"worlds_a_row": n, "order": "CONFIRMED, UNDETERMINED, FALSIFIED, in %", "rows": res}, indent=1) + "\n")
 
 
