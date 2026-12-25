@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Blind scorer of v0.99. Its first version was written from the registration alone and committed before any script of
 the study was opened (commit 57da2bfd). DEVIATIONS.md, Entry 1, lists what was changed after the comparison: places where
-the text could be read in two ways, two slips of this file, and the new rule on the list of brands. Standard library only.
+the text could be read in two ways, two slips of this file, and the new rule on the list of brands. Entry 2: "It" and "IT". Standard library only.
 Usage: blind_scorer_v0_99.py STUDY_FOLDER     compares with data/v99_verdicts.json
 
 core(answers, v80, brands, spellings, top3): plain rows in, labels and figures out.
@@ -93,6 +93,8 @@ def brand_of(line, tab):
         hit = tab.get(key(head))
         if hit is None and ws[k - 1][1]:
             hit = tab.get(key(head[:-1] + [ws[k - 1][1]]))
+        if hit is not None and key(head) in ("it", "its") and not re.search(r"^\W*(?:[Tt]he )?IT\b", line) and key(head[:-1] + [ws[k - 1][1] or head[-1]]) == "it":
+            continue      # Entry 2: "It" is a word, "IT" is a brand
         if hit is not None:
             return None if hit == "-" or any(w in STOP for w, _ in ws[k:]) else hit
     return None if any(w in STOP for w, _ in ws) else "~" + key([w for w, _ in ws])

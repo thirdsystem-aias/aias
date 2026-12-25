@@ -33,3 +33,9 @@ Done on December 25, 2026, by a session of the same AI model that had written no
 | 3 | The design counted usable searches from 40 a category | A program and an AI went through all 3,203 searches found. The 313 that the program dropped in skincare as another product weren't read. 775 are usable, and every category has 48 or more (the smallest are mattresses with 54 and shampoo with 57) |
 | 4 | r0 asked 30 searches bare | 32, so that every category has four |
 | 5 | A category without a listed brand's own spelling could count a longer rival name for a shorter one ("Signature by Levi Strauss" for Levi's) | All spellings known to v0.80 stay in the table, also those of brands outside the list |
+
+## Entry 2: "It" isn't IT Cosmetics (before the lock)
+
+Done on December 25, 2026, by another session of the same AI model. No answer of any study entered it. Made-up lines with short brand names were run through this kit. MAC, NYX, e.l.f., L'Oréal and Wet n Wild were read in every spelling tried. One thing was wrong: v0.80's list has the short name "IT", capitals don't matter in this reader, and so a line such as "It needs a primer" counted as IT Cosmetics.
+
+"IT" now has to be in capitals. "It Cosmetics" is read as before. A line that starts with "It" goes on to step 5 of section 3, so it is among the names to be sorted before the score. All three programs have the change, the blind one too, and its first version stays in commit 57da2bfd. The questions, the calls, the bars and the labels are unchanged. The same reader reads v0.80's answers here.

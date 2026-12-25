@@ -73,6 +73,8 @@ def name(line, t):
     for y in [x] + ([x[:tail[-1].start()] + x[tail[-1].end():]] if tail else []):
         w = toks(y)
         for n in range(1, len(w) + 1 if len(w) <= 8 else 0):
+            if "".join(w[:n]) == "it" and re.sub("^[Tt]he ", "", x)[:2] != "IT":      # "It needs a primer"
+                continue
             if "".join(w[:n]) in t and not STOP.intersection(w[n:]) and n > best[0]:
                 best = n, t["".join(w[:n])]
     if best[0]:
