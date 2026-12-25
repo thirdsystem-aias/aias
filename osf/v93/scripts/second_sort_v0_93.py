@@ -37,6 +37,7 @@ def main():
     a, b = sum(x for _, x, _ in pairs) / n, sum(x for _, _, x in pairs) / n
     chance = a * b + (1 - a) * (1 - b)
     print(f"same {same} of {n}; kappa {(same / n - chance) / (1 - chance):.2f}")
+    print(sum(nm[r["category"]].one(r["string"]) is None for r in rows), "of them are in none of the files and count here as no brand")
     for r, x, y in pairs:
         if x != y:
             print(r["category"], "|", r["string"], "| ours:", "brand" if x else "no", "| second:", r["brand"])

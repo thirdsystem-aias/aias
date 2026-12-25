@@ -17,8 +17,10 @@ import read_v0_93 as R
 
 def share(by_question):
     """[(listed, all)] a question -> share, low, high"""
-    q = [x for x in by_question if x[1]]
+    q = list(by_question)                                                   # a question without a name stays one of the sample
     total = sum(n for _, n in q)
+    if not total or len(q) < 2:
+        return None, None, None
     c = sum(a for a, _ in q) / total
     left = [a - c * n for a, n in q]                                        # they add up to zero
     se = statistics.stdev(left) * len(q) ** 0.5 / total
@@ -27,6 +29,8 @@ def share(by_question):
 
 
 def label(c, lo, hi):
+    if c is None:
+        return "CAN'T TELL"
     return "COVERS" if lo >= 0.90 else "MISSES" if hi < 0.90 else "CAN'T TELL"
 
 
@@ -44,7 +48,7 @@ def main():
         s = share(list(d.values()))
         w = label(*s) if unk <= 0.02 * (n + unk) else "CAN'T TELL"
         words += [w] if c not in ("v0.20", "v0.21", "v0.23") else []
-        if w != v["word"] or any(abs(x - y) > 1e-9 for x, y in zip(s, (v["cover"], v["low"], v["high"]))) or n != v["names"]:
+        if w != v["word"] or any((x is None) != (y is None) or (x is not None and abs(x - y) > 1e-9) for x, y in zip(s, (v["cover"], v["low"], v["high"]))) or n != v["names"]:
             bad.append((c, w, s, v["word"], v["cover"]))
     study = "CONFIRMED" if words.count("COVERS") >= 6 else "FALSIFIED" if words.count("MISSES") >= 3 else "UNDETERMINED"
     if bad or study != res["verdict"]:
@@ -68,7 +72,7 @@ def main():
         s = share(list(d.values()))
         out[c] = {"cover": s[0], "low": s[1], "high": s[2], "word": label(*s)}
     (K.DATA / "v93_anywhere.json").write_text(json.dumps(out, indent=1) + "\n")
-    print("anywhere in the text:", {K.CATEGORIES[c]: round(100 * v["cover"], 1) for c, v in out.items()})
+    print("anywhere in the text:", {K.CATEGORIES[c]: round(100 * v["cover"], 1) for c, v in out.items() if v["cover"] is not None})
 
 
 if __name__ == "__main__":

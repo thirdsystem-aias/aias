@@ -31,6 +31,7 @@ STOP = re.compile(r"(?<!\b[A-Z])[.!?](?:\s|$)")
 SPLIT = re.compile(r"\s*(?:,|;|/|\s&\s|\+|\band\b|\bor\b|\bvs\.?(?=\s))\s*", re.I)
 SMALL = set("a an and at by d da de del der di du el for in la las le les los of on or the to und van von with y n s & +".split())
 AVOID = re.compile(r"\b(avoid|skip|steer clear|stay away|think twice|not recommend|wouldn'?t recommend|be (?:careful|cautious)|less ideal|probably not|pass on)\b", re.I)
+OWNED = re.compile(r"\W*(?:owned|made|founded|run|operated|similar|related)\s+(?:by|to)\b", re.I)
 LONGEST = 7
 OWN = set("""hotel hotels resort resorts suites inn inns and collection insurance auto car group mutual gin vodka rum tequila mezcal whiskey whisky bourbon rye cognac scotch
 skincare skin care beauty cosmetics makeup pharmacy pharmacies store stores market markets supermarket supermarkets foods gas station stations company co""".split())
@@ -63,7 +64,8 @@ class Names:
         """exact: names that are common words too, and count only when they stand alone ("Fresh", never "Fresh produce").
         cased: listed names that our readers accept only as written ("Nationwide", never "nationwide")"""
         self.brand, self.is_listed = {}, {}
-        self.exact, self.cased = {key(x) for x in exact}, {key(x): self.rx(x) for x in cased}
+        self.exact, cs = {key(x) for x in exact}, set(cased)
+        self.cased = {k: [self.rx(n, 0 if n in cs else re.I) for _, n in sorted(listed) if key(n) == k] for k in {key(x) for x in cs}}
         for on, rows in ((False, others), (True, listed)):                  # a name on both files is a listed one
             for b, n in rows:
                 k = key(n)
@@ -73,7 +75,8 @@ class Names:
         self.small = {key(n): self.rx(n) for _, n in others}
         self.listed_words = sorted({tuple(words(n)) for _, n in listed if words(n)}, key=lambda x: (-len(x), x))
         self.together = sorted({n for _, n in listed + others if SPLIT.search(n.translate(PLAIN))}, key=lambda x: (-len(x), x))
-        self.any = [(b, on, self.rx(n)) for on, rows in ((True, listed), (False, others)) for b, n in rows if key(n) not in self.exact]
+        self.any = [(b, on, self.rx(n)) for on, rows in ((True, listed), (False, others))   # the longest first: the order of the files plays no part
+                    for b, n in sorted(rows, key=lambda x: (-len(x[1]), x[1], x[0])) if key(n) not in self.exact]
 
     def forget(self):
         """Leaves only the listed names: used to print the strings that had to be sorted"""
@@ -81,9 +84,9 @@ class Names:
         self.no, self.memo, self.any = set(), {}, [x for x in self.any if x[1]]
 
     @staticmethod
-    def rx(name):
+    def rx(name, flags=0):
         t = bare(name)
-        return re.compile(r"(?<![A-Za-z0-9])" + re.sub(r"(?:\\ |\\-|-| )+", r"[\\s-]+", re.escape(t)) + r"(?![A-Za-z0-9])")
+        return re.compile(r"(?<![A-Za-z0-9])" + re.sub(r"(?:\\ |\\-|-| )+", r"[\\s-]+", re.escape(t)) + r"(?![A-Za-z0-9])", flags)
 
     def one(self, s):
         """-> (brand, listed?) | "no" | None (unknown)"""
@@ -99,13 +102,15 @@ class Names:
             return self.brand[k], self.is_listed[k]
         if ":" in s and key(s.split(":")[-1]) in self.brand:                # "Gin: The Botanist"
             return self.one(s.split(":")[-1])
+        if OWNED.match(s):                                                  # "Owned by Walmart" names an owner, not a recommendation
+            return "no"
         short, t, first = looks(s), bare(s), re.search(r"[A-Za-z0-9]", bare(s))
         big = bool(first) and not first.group(0).islower()
         w, w2 = words(s), words(re.sub(r"'s\b", "", s.translate(PLAIN)))     # the second: "Alba's range"
         for q in self.listed_words:                                         # our readers count "Hampton by Hilton" for Hilton
             j = "".join(q[1:] if q[0] == "the" and len(q) > 1 else q)
             spots = {i for v in (w, w2) for i in range(len(v) - len(q) + 1) if tuple(v[i:i + len(q)]) == q}
-            if spots and (short or (big and min(spots) <= (w[0] == "the"))) and (j not in self.cased or self.cased[j].search(t)):
+            if spots and (short or (big and min(spots) <= (w[0] == "the"))) and (j not in self.cased or any(x.search(t) for x in self.cased[j])):
                 return self.brand[j], True
         for v in (w, w2):
             v = v[1:] if v[:1] == ["the"] and len(v) > 1 else v

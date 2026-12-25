@@ -72,6 +72,20 @@ class Reader(unittest.TestCase):
     def test_once(self):
         self.same("People like Lumo.\n- Alba\n- Alba Labs\n- Kestrel\n- Kestrel Gold", ["Alba"], ["Kestrel"])
 
+    def test_owner_is_no_recommendation(self):
+        self.same("- Alba\n- Owned by Borel\n- Similar to Kestrel", ["Alba"], [])
+
+    def test_order_of_the_files(self):
+        """Added in the review: shuffled files give the same reading"""
+        import random
+        listed, others = LISTED + [("Zed", "Z-E-D"), ("Zed", "ZED")], OTHERS + [("Quill Inn Gold", "Quill Inn Gold")]
+        for seed in range(20):
+            a, b = listed[:], others[:]
+            random.Random(seed).shuffle(a)
+            random.Random(seed).shuffle(b)
+            nm = R.Names(a, b, NO, cased=["Z-E-D", "ZED"])
+            self.assertEqual([nm.one(s) for s in ("Look for Quill Inn Gold", "Try Z-E-D", "Try ZED", "Try zed")], [("Quill Inn Gold", False), ("Zed", True), ("Zed", True), None])
+
 
 if __name__ == "__main__":
     unittest.main()

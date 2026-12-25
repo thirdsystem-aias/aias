@@ -90,7 +90,7 @@ def one_category(rows, owned):
     x, P = cover(main), places(main)
     top = [p for p in P if p["listed"] and p["place_on_list"] <= 10]
     return {**x, "word": word(x, share), "answers": len(main), "unknown_share": share,
-            "answers_without_a_listed_brand": sum(not r["listed"] for r in main) / len(main),
+            "answers_without_a_listed_brand": sum(not r["listed"] for r in main) / len(main) if main else None,
             "unlisted_brands": sum(not p["listed"] for p in P), "unlisted_in_open_top_5": sum(not p["listed"] and p["place_open"] <= 5 for p in P),
             "unlisted_in_open_top_10": sum(not p["listed"] and p["place_open"] <= 10 for p in P),
             "places_lost_by_listed_top_10_median": median([p["place_open"] - p["place_on_list"] for p in top]),
@@ -163,6 +163,9 @@ def main():
     (K.DATA / "v93_verdicts.json").write_text(json.dumps({**res, "lock_commit": commit}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(res["verdict"], res["words_that_count"])
     for c, v in res["categories"].items():
+        if v["cover"] is None:
+            print(f"{K.CATEGORIES[c]}: no answers")
+            continue
         print(f"{K.CATEGORIES[c]}{' (seen before)' if c in K.SEEN else ''}: {v['word']} {100 * v['cover']:.1f}% ({100 * v['low']:.1f} to {100 * v['high']:.1f})")
 
 

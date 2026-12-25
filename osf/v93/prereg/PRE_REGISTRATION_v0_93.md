@@ -13,7 +13,7 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 | Question | Do our fixed brand lists cover at least 90% of the brands that three AIs recommend in a category? |
 | Data | 2,970 archived answers of v0.75 and v1.28 (December 2026) in 11 categories, three AIs, three runs a question, web search off. 1,596 answers of v1.44 are printed beside them |
 | Main figure | Of all brand recommendations in a category, the share that goes to brands on our list. The study's word rests on the eight service and retail categories. In skincare, makeup and spirits a first look had already shown a low share |
-| Bar | 90%, set before any count |
+| Bar | 90%, set before an answer of v0.75, v1.28 or v1.44 was opened |
 | Lock | Tag `v0.93-prereg-r1` on origin, a deposit at OSF `ec6wh`, folder `v93`, then an anchor file. The scorer refuses to run before all three |
 
 ## 1. Why
