@@ -208,3 +208,15 @@ The author added this statement:
 **A safeguard.** The program that fills the texts now refuses to run if the second scorer doesn't give the same three labels, or if one of the checks after the result is missing.
 
 **Effect on the verdicts:** none.
+
+## Entry 8 (after coding and before scoring, 2026-12-24): premium spirits has more answers without a listed brand than expected
+
+**What happened.** The answers were collected and coded as planned: 1,890 of 1,890, with no answer from another model. In premium spirits, 41 of the 378 answers name no brand of the list (10.8%). The run sheet says to stop when more than one answer in ten of a category names none, and to look for names that the reader missed (Entry 3, Part D). The registration has no such rule. The other categories stay under it: skincare 32, makeup 21, hotels 11 and car insurance 0.
+
+**What was read.** `sensitivity/answers_without_a_brand_v0_75.py` lists the names that those 41 answers give in lists, bold text, headings and tables: 790, of which 478 are different (`sensitivity/spirits_without_a_brand_v0_75.txt`). Each of the 41 has at least one. Claude (Opus 5.6) read that list beside the accepted names of the category. No accepted name was found in it, misspelled ones included, and the locked reader finds none in it either. Names that stand only in running sentences aren't in the list. The answers recommend bottles that the study's list doesn't have, such as Wild Turkey, Ketel One, Tanqueray, Espolòn and Appleton Estate. Of the 41, GPT-6 Astra gave 28, Claude Fable 5.2 gave 11 and Gemini 4 Carbon gave 2. Twenty-five come from questions by a buyer who wants to keep the cost low.
+
+**What it changes.** Nothing in the reader, the codes, the questions, the rules or the scorer. These answers count as naming none of the listed brands, as registered. The brand list was made for earlier questions and may cover less of what AI recommends to a buyer who asks for a low price.
+
+**A test of the reader.** The same evening, before the coding, another session tested a copy of the locked reader on made-up answers, with the 225 accepted names in 74 written forms each. Possessives, dashes, bold text, lists, links and tables are read correctly. Some rare forms are lost: a name with a raised footnote number glued to it; a bare web address glued to the name; 22 brands when written all in small letters, most of them common words too; and "Usaa" and "Ihg" with only the first letter in capitals, like "Nars" (Entry 7). How often real answers write names in these forms wasn't counted.
+
+**Effect on the verdicts:** none. No test had been scored when this was written.
