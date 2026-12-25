@@ -1,0 +1,13 @@
+{
+ "label": "post hoc, no verdict",
+ "brands": 51,
+ "draws": 10000,
+ "seed": 377,
+ "score_drop": 0.4274,
+ "inclusion_drop": 0.1558,
+ "difference": {
+  "est": 0.2715,
+  "lo": -0.0091,
+  "hi": 0.5273
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "label": "post hoc, no verdict",
+ "prompted_by": "independent check by a separate session of Claude (Opus 5.6), December 23, 2026; no person took part",
+ "coding": {
+  "answers": {
+   "MAC alone, not counted": {
+    "older": 60,
+    "newest": 26,
+    "stand_in": 0
+   },
+   "L'Oreal alone, not counted": {
+    "older": 15,
+    "newest": 9,
+    "stand_in": 1
+   },
+   "Henry Ford counted as Ford": {
+    "older": 0,
+    "newest": 7,
+    "stand_in": 0
+   },
+   "patron as a noun counted as Patron": {
+    "older": 1,
+    "newest": 0,
+    "stand_in": 0
+   }
+  },
+  "as_registered": {
+   "brands": 51,
+   "across": 0.349863745831813,
+   "again": 0.7772284835409551,
+   "drop": 0.4273647377091421,
+   "lo": 0.1938042298811302,
+   "hi": 0.6831041760692378
+  },
+  "all_four_corrected": {
+   "brands": 51,
+   "across": 0.3255371232897574,
+   "again": 0.7805531624236606,
+   "drop": 0.45501603913390315,
+   "lo": 0.21019553277395694,
+   "hi": 0.7148729468308599
+  }
+ },
+ "mac_row_corrected": {
+  "older": {
+   "score": 65.98040077206744,
+   "lowest": 61.18326118326118,
+   "highest": 70.73176823176823,
+   "inclusion": 0.638888888888889
+  },
+  "newest": {
+   "score": 97.22673160173159,
+   "lowest": 94.8051948051948,
+   "highest": 98.33333333333333,
+   "inclusion": 0.5972222222222222
+  }
+ },
+ "other_rows_largest_change_in_inclusion": {
+  "L'Oréal Paris": 0.06944444444444439,
+  "Ford": 0.03240740740740744,
+  "Patrón": 0.0046296296296296224
+ },
+ "names_without_a_position": 0,
+ "first_5_names": {
+  "brands": 40,
+  "across": 0.44621694378424287,
+  "again": 0.6465314460463271,
+  "drop": 0.2003145022620842,
+  "lo": 0.05263526412732937,
+  "hi": 0.33884201323836877,
+  "same_brands_with_all_names": {
+   "brands": 40,
+   "across": 0.5161860791010924,
+   "again": 0.8073778913378533,
+   "drop": 0.29119181223676094,
+   "lo": 0.10560902063840202,
+   "hi": 0.5371292846460965
+  }
+ },
+ "first_4_names": {
+  "brands": 35,
+  "across": 0.4396640239679054,
+  "again": 0.7647750121966657,
+  "drop": 0.3251109882287603,
+  "lo": 0.09282136017268061,
+  "hi": 0.5627151985313634,
+  "same_brands_with_all_names": {
+   "brands": 35,
+   "across": 0.5669438955549814,
+   "again": 0.7972840501847007,
+   "drop": 0.23034015462971935,
+   "lo": 0.06336658836972343,
+   "hi": 0.43322324086993463
+  }
+ },
+ "questions_only": {
+  "deals": 200,
+  "mean": 0.43356777823129583,
+  "observed": 0.34986374583181296,
+  "gap": 0.0837040323994831,
+  "lo": -0.02255609512792595,
+  "hi": 0.21063780708548444,
+  "draws_of_brands": 2000,
+  "seed": 680030
+ },
+ "inclusion_named_brands_only": {
+  "brands": 100,
+  "across": 0.7748250693392318,
+  "again": 0.9687406504418211
+ }
+}

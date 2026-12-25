@@ -1,0 +1,29 @@
+Run from the root of the repository with this folder on the path. No verdict. No person has checked it.
+
+== 68_data
+as registered: n, across, repeat, drop, interval (51, 0.349863745831813, 0.7772284835409551, 0.4273647377091421, 0.20122263325916284, 0.6853853471860825)
+corrections {('MAC Cosmetics', 'older', 1): 60, ("L'Oréal Paris", 'older', 1): 15, ('MAC Cosmetics', 'newest', 1): 26, ('Ford', 'newest', 0): 8, ("L'Oréal Paris", 'newest', 1): 9, ('Patrón', 'older', 0): 1}
+all four corrected (51, 0.3255371232897574, 0.7805531624236606, 0.45501603913390315, 0.2148449085890545, 0.7170210435762727)
+largest change of the share named [(0.2778, 'MAC Cosmetics'), (0.0694, "L'Oréal Paris"), (0.037, 'Ford'), (0.0046, 'Patrón')]
+questions drawn too score [0.09754894 0.68585398] draws 4000
+table of brands: rows 113 distinct 112 errors [('Audio-Technica', ['83 (80 to 88)', '95 (91 to 97)', '62%', '57%'], ['83 (80 to 88)', '95 (91 to 97)', '63%', '57%']), ('Meze', ['–', '92 (89 to 95)', '12%', '22%'], ['–', '92 (89 to 95)', '13%', '22%']), ('Kylie Cosmetics', ['–', '–', '12%', '4%'], ['–', '–', '13%', '4%']), ('Clase Azul', ['–', '85 (74 to 91)', '11%', '12%'], ['–', '85 (74 to 91)', '11%', '13%'])]
+Rhode [0.06018519 0.48148148]
+Anastasia Beverly Hills [0.4537037  0.10185185]
+
+== 68_worlds
+nothing changes                                score  drop -0.000 confirmed 0.000 small 0.000 falsified 0.863 undetermined 0.137
+nothing changes                                kappa  drop 0.000 confirmed 0.000 small 0.003 falsified 0.998 undetermined 0.000
+nine in ten keep                               score  drop 0.044 confirmed 0.043 small 0.000 falsified 0.405 undetermined 0.552
+nine in ten keep                               kappa  drop 0.067 confirmed 0.200 small 0.018 falsified 0.482 undetermined 0.300
+three in four keep                             score  drop 0.117 confirmed 0.343 small 0.000 falsified 0.068 undetermined 0.590
+three in four keep                             kappa  drop 0.171 confirmed 0.795 small 0.003 falsified 0.045 undetermined 0.157
+half keep                                      score  drop 0.262 confirmed 0.877 small 0.000 falsified 0.000 undetermined 0.123
+half keep                                      kappa  drop 0.344 confirmed 0.993 small 0.003 falsified 0.003 undetermined 0.002
+all of the change seen in the archive          score  drop 0.412 confirmed 1.000 small 0.000 falsified 0.000 undetermined 0.000
+all of the change seen in the archive          kappa  drop 0.441 confirmed 1.000 small 0.000 falsified 0.000 undetermined 0.000
+no brand keeps                                 score  drop 0.638 confirmed 0.995 small 0.000 falsified 0.000 undetermined 0.005
+no brand keeps                                 kappa  drop 0.709 confirmed 1.000 small 0.000 falsified 0.000 undetermined 0.000
+NOT IN TABLE S1: model names dealt again       score  drop 0.305 confirmed 0.983 small 0.000 falsified 0.000 undetermined 0.017
+NOT IN TABLE S1: model names dealt again       kappa  drop -0.001 confirmed 0.000 small 0.005 falsified 0.995 undetermined 0.000
+NOT IN TABLE S1: same pattern, unequal noise   score  drop 0.049 confirmed 0.085 small 0.000 falsified 0.048 undetermined 0.868
+NOT IN TABLE S1: same pattern, unequal noise   kappa  drop 0.042 confirmed 0.070 small 0.000 falsified 0.155 undetermined 0.775

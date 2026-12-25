@@ -1,0 +1,524 @@
+{
+ "source": "commit 7c775196",
+ "seed": 349,
+ "draws": 10000,
+ "score, the 51 brands of H1 (registered, 0.4274)": {
+  "brands": 51,
+  "repeat": 0.7772,
+  "repeat_ci": [
+   0.6269,
+   0.8404
+  ],
+  "across": 0.3499,
+  "across_ci": [
+   0.0731,
+   0.5481
+  ],
+  "drop": 0.4274,
+  "drop_ci": [
+   0.1982,
+   0.6839
+  ]
+ },
+ "naming, the 51 brands of H1": {
+  "brands": 51,
+  "repeat": 0.9576,
+  "repeat_ci": [
+   0.9047,
+   0.9729
+  ],
+  "across": 0.8017,
+  "across_ci": [
+   0.6079,
+   0.8872
+  ],
+  "drop": 0.1558,
+  "drop_ci": [
+   0.0696,
+   0.3232
+  ]
+ },
+ "naming, 112 brands (registered, 0.1507)": {
+  "brands": 112,
+  "repeat": 0.9739,
+  "repeat_ci": [
+   0.9516,
+   0.9784
+  ],
+  "across": 0.8232,
+  "across_ci": [
+   0.7202,
+   0.8779
+  ],
+  "drop": 0.1507,
+  "drop_ci": [
+   0.0924,
+   0.2426
+  ]
+ },
+ "swaps, one common set of brands, pairs of the same round left out": {
+  "mini for GPT-4o": {
+   "brands": 50,
+   "repeat": 0.7337,
+   "repeat_ci": [
+    0.5471,
+    0.823
+   ],
+   "across": 0.6098,
+   "across_ci": [
+    0.3705,
+    0.7522
+   ],
+   "drop": 0.1239,
+   "drop_ci": [
+    0.0276,
+    0.2528
+   ]
+  },
+  "Anthropic newest": {
+   "brands": 50,
+   "repeat": 0.7662,
+   "repeat_ci": [
+    0.6128,
+    0.8296
+   ],
+   "across": 0.6418,
+   "across_ci": [
+    0.4319,
+    0.7422
+   ],
+   "drop": 0.1244,
+   "drop_ci": [
+    0.0372,
+    0.2471
+   ]
+  },
+  "OpenAI newest": {
+   "brands": 50,
+   "repeat": 0.7056,
+   "repeat_ci": [
+    0.5337,
+    0.7839
+   ],
+   "across": 0.4441,
+   "across_ci": [
+    0.1781,
+    0.62
+   ],
+   "drop": 0.2616,
+   "drop_ci": [
+    0.0872,
+    0.4746
+   ]
+  },
+  "Google newest": {
+   "brands": 50,
+   "repeat": 0.7634,
+   "repeat_ci": [
+    0.5838,
+    0.8418
+   ],
+   "across": 0.6599,
+   "across_ci": [
+    0.4523,
+    0.7751
+   ],
+   "drop": 0.1034,
+   "drop_ci": [
+    0.0224,
+    0.1992
+   ]
+  },
+  "all three newest": {
+   "brands": 50,
+   "repeat": 0.7769,
+   "repeat_ci": [
+    0.6209,
+    0.8401
+   ],
+   "across": 0.3673,
+   "across_ci": [
+    0.0778,
+    0.5678
+   ],
+   "drop": 0.4096,
+   "drop_ci": [
+    0.177,
+    0.6739
+   ]
+  }
+ },
+ "swaps, differences": {
+  "Anthropic newest minus mini": {
+   "est": 0.0005,
+   "ci": [
+    -0.1688,
+    0.1711
+   ]
+  },
+  "OpenAI newest minus mini": {
+   "est": 0.1377,
+   "ci": [
+    -0.022,
+    0.3091
+   ]
+  },
+  "Google newest minus mini": {
+   "est": -0.0205,
+   "ci": [
+    -0.1742,
+    0.1198
+   ]
+  },
+  "all three newest minus mini": {
+   "est": 0.2857,
+   "ci": [
+    0.0599,
+    0.5255
+   ]
+  }
+ },
+ "swaps, each on its own brands": {
+  "mini for GPT-4o": {
+   "brands": 55,
+   "repeat": 0.7131,
+   "repeat_ci": [
+    0.5323,
+    0.8047
+   ],
+   "across": 0.5904,
+   "across_ci": [
+    0.3624,
+    0.7297
+   ],
+   "drop": 0.1227,
+   "drop_ci": [
+    0.0303,
+    0.2391
+   ]
+  },
+  "Anthropic newest": {
+   "brands": 58,
+   "repeat": 0.7335,
+   "repeat_ci": [
+    0.5862,
+    0.7977
+   ],
+   "across": 0.593,
+   "across_ci": [
+    0.397,
+    0.6926
+   ],
+   "drop": 0.1405,
+   "drop_ci": [
+    0.0551,
+    0.258
+   ]
+  },
+  "OpenAI newest": {
+   "brands": 56,
+   "repeat": 0.6762,
+   "repeat_ci": [
+    0.5153,
+    0.754
+   ],
+   "across": 0.4006,
+   "across_ci": [
+    0.1635,
+    0.5614
+   ],
+   "drop": 0.2756,
+   "drop_ci": [
+    0.1131,
+    0.4586
+   ]
+  },
+  "Google newest": {
+   "brands": 57,
+   "repeat": 0.7506,
+   "repeat_ci": [
+    0.5945,
+    0.8226
+   ],
+   "across": 0.628,
+   "across_ci": [
+    0.4367,
+    0.7449
+   ],
+   "drop": 0.1225,
+   "drop_ci": [
+    0.033,
+    0.23
+   ]
+  },
+  "all three newest": {
+   "brands": 51,
+   "repeat": 0.7772,
+   "repeat_ci": [
+    0.6269,
+    0.8404
+   ],
+   "across": 0.349,
+   "across_ci": [
+    0.0709,
+    0.5464
+   ],
+   "drop": 0.4282,
+   "drop_ci": [
+    0.1995,
+    0.686
+   ]
+  }
+ },
+ "names without a position (own finder)": 0,
+ "first 3 names": {
+  "cut": {
+   "brands": 27,
+   "repeat": 0.7455,
+   "repeat_ci": [
+    0.4697,
+    0.8351
+   ],
+   "across": 0.4274,
+   "across_ci": [
+    0.0596,
+    0.6628
+   ],
+   "drop": 0.3181,
+   "drop_ci": [
+    0.0913,
+    0.5079
+   ]
+  },
+  "same brands, every name counted": {
+   "brands": 27,
+   "repeat": 0.8014,
+   "repeat_ci": [
+    0.5661,
+    0.8929
+   ],
+   "across": 0.6171,
+   "across_ci": [
+    0.3064,
+    0.7806
+   ],
+   "drop": 0.1842,
+   "drop_ci": [
+    0.0385,
+    0.4131
+   ]
+  },
+  "brands with a score both ways": 27
+ },
+ "first 4 names": {
+  "cut": {
+   "brands": 35,
+   "repeat": 0.7648,
+   "repeat_ci": [
+    0.5812,
+    0.8364
+   ],
+   "across": 0.4397,
+   "across_ci": [
+    0.1483,
+    0.6486
+   ],
+   "drop": 0.3251,
+   "drop_ci": [
+    0.0976,
+    0.5715
+   ]
+  },
+  "same brands, every name counted": {
+   "brands": 35,
+   "repeat": 0.7973,
+   "repeat_ci": [
+    0.6073,
+    0.8692
+   ],
+   "across": 0.5669,
+   "across_ci": [
+    0.2995,
+    0.7236
+   ],
+   "drop": 0.2303,
+   "drop_ci": [
+    0.0623,
+    0.4445
+   ]
+  },
+  "brands with a score both ways": 35
+ },
+ "first 5 names": {
+  "cut": {
+   "brands": 40,
+   "repeat": 0.6465,
+   "repeat_ci": [
+    0.4247,
+    0.7588
+   ],
+   "across": 0.4462,
+   "across_ci": [
+    0.1925,
+    0.6292
+   ],
+   "drop": 0.2003,
+   "drop_ci": [
+    0.0513,
+    0.3335
+   ]
+  },
+  "same brands, every name counted": {
+   "brands": 40,
+   "repeat": 0.8074,
+   "repeat_ci": [
+    0.6323,
+    0.8724
+   ],
+   "across": 0.5162,
+   "across_ci": [
+    0.227,
+    0.6772
+   ],
+   "drop": 0.2912,
+   "drop_ci": [
+    0.1033,
+    0.5389
+   ]
+  },
+  "brands with a score both ways": 40
+ },
+ "first 6 names": {
+  "cut": {
+   "brands": 46,
+   "repeat": 0.7027,
+   "repeat_ci": [
+    0.5109,
+    0.7968
+   ],
+   "across": 0.4965,
+   "across_ci": [
+    0.2903,
+    0.6313
+   ],
+   "drop": 0.2062,
+   "drop_ci": [
+    0.0856,
+    0.3312
+   ]
+  },
+  "same brands, every name counted": {
+   "brands": 46,
+   "repeat": 0.776,
+   "repeat_ci": [
+    0.6037,
+    0.8458
+   ],
+   "across": 0.4466,
+   "across_ci": [
+    0.1886,
+    0.6101
+   ],
+   "drop": 0.3295,
+   "drop_ci": [
+    0.1468,
+    0.534
+   ]
+  },
+  "brands with a score both ways": 46
+ },
+ "first 7 names": {
+  "cut": {
+   "brands": 48,
+   "repeat": 0.7223,
+   "repeat_ci": [
+    0.5657,
+    0.7959
+   ],
+   "across": 0.3857,
+   "across_ci": [
+    0.1315,
+    0.5778
+   ],
+   "drop": 0.3366,
+   "drop_ci": [
+    0.1541,
+    0.5149
+   ]
+  },
+  "same brands, every name counted": {
+   "brands": 48,
+   "repeat": 0.7847,
+   "repeat_ci": [
+    0.6231,
+    0.8509
+   ],
+   "across": 0.3725,
+   "across_ci": [
+    0.0794,
+    0.5815
+   ],
+   "drop": 0.4123,
+   "drop_ci": [
+    0.1811,
+    0.6776
+   ]
+  },
+  "brands with a score both ways": 48
+ },
+ "first 8 names": {
+  "cut": {
+   "brands": 50,
+   "repeat": 0.749,
+   "repeat_ci": [
+    0.5749,
+    0.8263
+   ],
+   "across": 0.3897,
+   "across_ci": [
+    0.105,
+    0.5921
+   ],
+   "drop": 0.3593,
+   "drop_ci": [
+    0.138,
+    0.6153
+   ]
+  },
+  "same brands, every name counted": {
+   "brands": 50,
+   "repeat": 0.7824,
+   "repeat_ci": [
+    0.6245,
+    0.8452
+   ],
+   "across": 0.3508,
+   "across_ci": [
+    0.0625,
+    0.5579
+   ],
+   "drop": 0.4317,
+   "drop_ci": [
+    0.1962,
+    0.6971
+   ]
+  },
+  "brands with a score both ways": 50
+ },
+ "shuffled model names": {
+  "deals": 2000,
+  "mean": 0.4324,
+  "p95": 0.4845,
+  "observed": 0.3499,
+  "gap": 0.0829,
+  "gap_ci": [
+   -0.025,
+   0.2188
+  ],
+  "deals_for_gap": 200
+ },
+ "brands with a score on one side only": {
+  "older only": 7,
+  "newest only": 14
+ }
+}

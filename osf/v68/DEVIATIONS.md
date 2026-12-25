@@ -167,3 +167,9 @@ The five tests keep their labels in every run: CONFIRMED, MARGINAL, CONFIRMED, C
 **Who.** Sessions of Claude (Opus 5.6), from public pages, on December 23, 2026. A second session read the sources again and computed the figures with its own code. No person has checked them.
 
 **Effect on the registered verdicts:** none.
+
+## Entry 6 (after the result, 2026-12-25)
+
+**The short statement.** Entry 5 quotes sentences "Added to the paper's Declarations". The author decided on December 24, 2026 that the paper prints his own statement in their place, word for word. Since December 25, 2026 it ends its second sentence as in the paper of v0.75, because the registration marks brands with a tie: "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research." The paper points to Entry 5 for the brands, the sources and the figures without them. The marks in the table of brands stay.
+
+**Effect on the registered verdicts:** none.

@@ -1,0 +1,9 @@
+{
+ "collected_on": "23 December 2026 (UTC)",
+ "cost_usd": 40.5509,
+ "hours": 2.997,
+ "answered_by_another_model": 0,
+ "event_note": "The first request left at 14:26 and the last answer came at 17:26 (UTC).",
+ "author_read": "The author takes responsibility for the publication.",
+ "sources": "osf/v68/data/v68_raw.jsonl: started_utc, finished_utc, cost_usd, served_model, model_requested, status"
+}

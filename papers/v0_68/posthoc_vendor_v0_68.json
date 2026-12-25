@@ -1,0 +1,51 @@
+{
+ "label": "post hoc, no verdict",
+ "seed": 395,
+ "draws": 10000,
+ "the 51 brands of H1": {
+  "brands": 51,
+  "same vendor": 0.279,
+  "interval": [
+   0.0565,
+   0.4653
+  ],
+  "mean of the other five ways to pair": -0.0558,
+  "difference": 0.3349,
+  "difference interval": [
+   0.0678,
+   0.5583
+  ]
+ },
+ "brands that any of the six named": {
+  "brands": 100,
+  "same vendor": 0.1944,
+  "interval": [
+   0.0059,
+   0.3697
+  ],
+  "mean of the other five ways to pair": -0.0389,
+  "difference": 0.2333,
+  "difference interval": [
+   0.0071,
+   0.4437
+  ]
+ },
+ "GPT-4o mini in the older seat of OpenAI, the 51 brands": {
+  "brands": 51,
+  "same vendor": 0.1934,
+  "interval": [
+   -0.0353,
+   0.4055
+  ],
+  "mean of the other five ways to pair": -0.0387,
+  "difference": 0.2321,
+  "difference interval": [
+   -0.0424,
+   0.4867
+  ]
+ },
+ "the same models, runs 1 to 6 against 7 to 12, the 51 brands": {
+  "older": 0.936,
+  "newest": 0.9163
+ }
+}
