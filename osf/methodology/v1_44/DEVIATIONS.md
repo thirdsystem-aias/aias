@@ -118,3 +118,24 @@ Another session of Claude Opus 5.6, which had written none of the study, compare
 **December 24, 2026, 10:12 US Central, before the lock.** The author was given a short description of the study (what it asks, its cost, its dates and what its conflict text says) and was asked for a yes to running it at $24 at most and to that conflict text. He answered for this study and five other requests together: "All these look good". That is recorded as his yes to three things: the study runs now; it may spend up to $24, so the pause at $20 is approved in advance; and §8 stands as it is.
 
 **The lock** is on December 24, 2026, before any answer of v0.75 is coded or scored. On that day the end dates of GPT-4o and GPT-4o mini were read again (January 14, 2027). OpenAI's price page no longer lists GPT-6 Astra, GPT-4o or GPT-4o mini, so their prices rest on the model pages read between December 18 and 20. The limit of $24 holds in any case.
+
+## Entry 3 (after the lock, before coding and scoring, 2026-12-24): a second scorer, and four details that the text leaves open
+
+Written on December 24, 2026, before the first call. No test, bar, question or script changes, and the locked scorer decides every label.
+
+**A second scorer.** Another session of Claude (Opus 5.6) wrote one from the registration's text, before it had read the locked scorer's maths (`sensitivity/SECOND_SCORER.md`). It is the same model that wrote the study, so it may share its blind spots, and no person checked it. Its first version differed in four details that the text doesn't settle. The locked script is part of the registration and settles them:
+
+| Section | Detail | As locked | The first version |
+|---|---|---|---|
+| 3 | How t and e are "added up over the three categories" | Weighted by the number of brands less one | Plain sum |
+| 4 | Scale of the bridge's interval | Fisher's, as for the correlation | The reliability's own |
+| 4 | "Each brand is left out in turn" | Within its category, and the three parts are added | Over all brands at once |
+| 4.1 | December's six against the six on the day, when one of the six is missing on the day | All six of December are kept | The same questions on both sides |
+
+**Effect on made-up answers.** In 725 made-up draws (25 in each of the 29 worlds of section 6) the first version gave another label on `H_Same_Jump` in 1, on `H_Bridge_24` in 57 and on `H_Old_Bridge_Helps` in 5. With the four details as locked, both scorers give the same figures in all 725. No question is missing in these draws, so the counts say nothing about the fourth detail. The labels of the first version on the real answers will be reported beside the registered ones.
+
+**The curve check.** On the jumps of December 23, a cubic curve in the older rate explains only 7% to 8% of the variance between brands. So on the six questions taking the curve out changes little, and passing this check will say little about fame. The registration's §6.1 already says that fame of other kinds, and price, pass the primary test. The rule stays as it is. The share is printed in the paper as a figure worked out after the lock.
+
+**The texts.** The paper, the report and the site page were written for every registered outcome on December 24, 2026, before the first call. A program picks the sentences and fills in the numbers. `sensitivity/text_versions_v1_44.sha256` holds the checksums of the files that make them. The files themselves will be published with the paper.
+
+**Effect on each verdict:** none. There is no result yet.
