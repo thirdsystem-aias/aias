@@ -10,7 +10,7 @@ sys.dont_write_bytecode = True
 import texts_kit as T  # noqa: E402
 
 NN, CODE = "96", "TS-BR-v0.96-r1"
-PAPER, PAPER_SUB = "How Good Are Our Own Predictions?", "A Count of 78 Written Expectations and 24 Forecasts"
+PAPER, PAPER_SUB = "How Good Are Our Own Predictions?", "First Part: a Count of 78 Written Expectations\\\\ (the 24 Forecasts Are Still Open)"
 KICKER, KICKER_2 = "BRIEF · OUR OWN FORECASTS", "WHAT WE COUNTED AND WHAT IT MEANS"
 SUBJECT = "Brief: did the expectations written in our registrations do better than always saying yes (AIAS v0.96)."
 STUDY = T.ROOT / "osf/v96"
@@ -133,7 +133,7 @@ JAN_OPEN = "The count is made once more in January 2027, with the public correct
 A_PAST = {"C": "They did better: the lead is {{lead}} points, with a 95% interval of {{lead_ci}}, and the test is confirmed.",
           "F": "The lead is {{lead}} points, with a 95% interval of {{lead_ci}}. A lead of ten points or more is ruled out, and the test is falsified.",
           "U": "The lead is {{lead}} points, with a 95% interval of {{lead_ci}}, and the result is undetermined."}
-A_NEXT = {"open": "The second part is still open. It holds 24 forecasts with chances, 16 of them on tests, in seven studies that had no result when we wrote them.",
+A_NEXT = {"open": "This is only the first part of the study, the one that looks back. The second part is still open. It holds 24 forecasts with chances, 16 of them on tests, in seven studies that had no result when we wrote them.",
           "done": "The second part scores forecasts with chances, written before the results existed. On {{n_tests}} tests in {{n_studies}} studies their gain over the usual shares is {{gain}} ({{gain_ci}}), and that test is {{next_label}}."}
 MAIN = "Our expectations came true in {{right}} of the {{tests}} tests, with one half counted where we had named two labels and one of them came. A plain yes came true in {{yes}}. The lead is {{lead}} points, with a 95% interval of {{lead_ci}} over {{studies}} studies. The registered rule calls this {{label}}."
 D1 = {"C": "What we wrote carried knowledge of what would come. That is a statement about this team and its tests. Whoever writes an expectation also sets the bar of the test, and an author who knows that a test is weak can write \"marginal\" and be right.",
@@ -156,7 +156,7 @@ def beside(res):
     for k, name in (("the first reading alone", "First reading alone"), ("the second reading alone", "Second reading alone"), ("new answers only", "New answers only"), ("both readings and the program give the same label", "Program agrees too"),
                     ("the program's coding alone", "Program alone"), ("without CAN'T TELL results", "Without tests that came out as can't tell"), ("forecasts that aren't a plain yes", "Only where we said something else than yes"), ("against always BETWEEN", "Against always saying in between")):
         x = b[k]
-        d, n = (x["difference"], str(x["tests"])) if isinstance(x, dict) else (x, "")
+        d, n = (x["difference"], str(x["tests"])) if isinstance(x, dict) else (x, str(x[3] if len(x) > 3 else res.p["H_Beats_Yes"]["tests"]))
         f = lambda v: T.safe(100 * v, 0, (0, 10))      # noqa: E731
         out.append((name, n, f(d[0]) if d[0] == d[0] else "none", f"{f(d[1])} to {f(d[2])}" if d[1] == d[1] else "no interval"))
     return out
@@ -174,7 +174,10 @@ def groups(res):
 
 
 def said(res):
-    s, out = res.p["said and came"], []
+    s, out = {}, []
+    for k, x in res.p["said and came"].items():                 # "A or B" and "B or A" are one expectation: the order never counted
+        k = " or ".join(sorted(k.split(" or "), key=list(RESULT).index))
+        s[k] = {c: s.get(k, {}).get(c, 0) + x.get(c, 0) for c in RESULT}
     name = lambda k: T.words([RESULT[x] if i == 0 else low1(RESULT[x]) for i, x in enumerate(k.split(" or "))], "or")      # noqa: E731
     for k in sorted(s, key=lambda k: (-sum(s[k].values()), k)):
         out.append((name(k), *(str(s[k].get(c, 0)) for c in RESULT)))
@@ -192,6 +195,15 @@ def forecasts(res, plain):
     return out
 
 
+def cant(res):
+    """Added after the count: one row beside the main figure would meet another line of the rule, and the reader is told."""
+    x, m = res.p["beside"]["without CAN'T TELL results"], res.p["H_Beats_Yes"]
+    if x["label"] == m["label"]:
+        return ""
+    f = lambda v: T.safe(100 * v, 0, (0, 10))      # noqa: E731
+    return f"One row needs a word. Without the {m['tests'] - x['tests']} tests that came out as can't tell, the lead is {f(x['difference'][0])} points ({f(x['difference'][1])} to {f(x['difference'][2])}). On the main set that would be called {NAMES[x['label']]}. The registration gives this row no label, and the result stays {NAMES[m['label']]}."
+
+
 md = lambda rows: "\n".join("| " + " | ".join(r) + " |" for r in rows)      # noqa: E731
 
 
@@ -199,15 +211,15 @@ def blocks(res):
     h = res.h
     reads = other(res) or SAME
     return {"a_past": A_PAST[h] + (" " + SMALL if res.small else "") + (" " + BELOW if res.below else "") + (" " + other(res) if res.other else ""), "a_next": A_NEXT["done" if res.n else "open"], "main": MAIN, "fixed": f"In the words fixed before the count: \"{res.says()}.\"" + (" " + SMALL if res.small else "") + (" " + BELOW if res.below else ""),
-            "readings": reads, "january": JAN if res.j else JAN_OPEN, "BESIDE": md(beside(res)), "GROUPS": md(groups(res)), "SAID": md(said(res)), "FORECASTS": md(forecasts(res, False)),
+            "readings": reads, "cant": cant(res), "january": JAN if res.j else JAN_OPEN, "BESIDE": md(beside(res)), "GROUPS": md(groups(res)), "SAID": md(said(res)), "FORECASTS": md(forecasts(res, False)),
             "next": NEXT_DONE.replace("@@", res.says_next()).replace("@few@", few(res)) if res.n else NEXT_OPEN, "d1": D1[h], "other_way": res.other_way, "limit": T.cap(res.limit), "GROUP": T.group_text(res.reg, "8. One of a group"), "DECLARATIONS": T.declarations(res.reg, "9. Declarations", AI_MORE)}
 
 
 # ---------------------------------------------------------------- the report
 TITLE = {"C": "When we wrote down what we expected, we beat a plain yes", "C small": "When we wrote down what we expected, we beat a plain yes, by under ten points", "F": "What we expected beat a plain yes by under ten points, if at all", "F below": "What we expected came true less often than a plain yes", "U": "Do our own predictions tell you anything? We can't tell"}
-STAND = {"C": "Before many studies we wrote down what we thought would come out. We counted {{tests}} of those expectations against the rule of always saying yes.[1] They did better. All the results were known to us when we set the rules, so this is a count and no blind test.[2]",
-         "F": "Before many studies we wrote down what we thought would come out. We counted {{tests}} of those expectations against the rule of always saying yes.[1] A lead of ten points or more is ruled out. All the results were known to us when we set the rules, so this is a count and no blind test.[2]",
-         "U": "Before many studies we wrote down what we thought would come out. We counted {{tests}} of those expectations against the rule of always saying yes.[1] The count can't tell which did better. All the results were known to us when we set the rules, so this is a count and no blind test.[2]"}
+STAND = {"C": "This is the first of two parts, and it only looks back. Before many studies we wrote down what we thought would come out. We counted {{tests}} of those expectations against the rule of always saying yes.[1] They did better. All the results were known to us when we set the rules, so this is a count and no blind test.[2]",
+         "F": "This is the first of two parts, and it only looks back. Before many studies we wrote down what we thought would come out. We counted {{tests}} of those expectations against the rule of always saying yes.[1] A lead of ten points or more is ruled out. All the results were known to us when we set the rules, so this is a count and no blind test.[2]",
+         "U": "This is the first of two parts, and it only looks back. Before many studies we wrote down what we thought would come out. We counted {{tests}} of those expectations against the rule of always saying yes.[1] The count can't tell which did better. All the results were known to us when we set the rules, so this is a count and no blind test.[2]"}
 STAND["C small"] = STAND["C"].replace("They did better.", "They did better, by under ten points.")
 STAND["F below"] = STAND["F"].replace("A lead of ten points or more is ruled out.", "They did worse.")
 DO = {"C": ["\u2022 What we say we expect tells you something about the test. It tells you nothing about your brand or your sales."],
@@ -235,7 +247,7 @@ def report(res):
             "lead": "**Our chances for 16 tests, in percent, written on December 25, 2026.** " + ("The last column has what came. A test that never ran isn't scored." if res.n else "None of them had a public result then.") + " Eight more forecasts, on gates and side lines, are in the paper. Nothing here is a forecast of a brand's sales.",
             "tables": [(("Study", "What the test is about", "Our chances, %", "What came"), forecasts(res, True), (.08, .42, .37, .13))],
             "notes": ["78 tests in 30 studies, May to December 2026, on which two separate readings found the same expectation. An expectation that named two results gets half a point if one came. The range is a 95% interval that leaves out one study at a time.",
-                      "One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.96-prereg-r1. We wrote this text for every possible result before the count, and a program filled in the numbers."],
+                      "One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.96-prereg-r1. We wrote this text for every possible result before the count, and a program filled in the numbers. Later corrections are in the study's log, Entry 4."],
             "disc": {"conflicts_of_interest": INTERESTS, "held_out_brands": "This study counts tests and names no brand. Studies of ours that aren't public aren't in the list.",
                      "ai_use": "Anthropic's Claude (Claude Opus 5.6) wrote the rule, both readings, the forecasts, the code and this brief. Claude models also gave part of the answers in the studies counted here. " + T.AUTHOR_LINE,
                      "independence": "Self-funded. Third System is independent of the School of Visual Arts."}}
@@ -263,17 +275,17 @@ def chart(res):
 # ---------------------------------------------------------------- the site
 FOUND = {"C": "What we wrote down before {{tests}} tests did better than always saying yes, by {{lead}} points ({{lead_ci}}). It's no forecast of brands or sales.",
          "F": "What we wrote down before {{tests}} tests beat always saying yes by under ten points, if at all: {{lead}} ({{lead_ci}}). Give it little weight.",
-         "U": "What we wrote down before {{tests}} tests against always saying yes: {{lead}} points ({{lead_ci}}). The count can\u2019t tell which is better."}
+         "U": "First of two parts: {{tests}} written expectations against always saying yes, a lead of {{lead}} points ({{lead_ci}}). The count can\u2019t tell which is better."}
 FOUND["C small"] = FOUND["C"].replace("It's no forecast of brands or sales.", "That's a small lead.")
 FOUND["F below"] = "What we wrote down before {{tests}} tests did worse than always saying yes: {{lead}} points ({{lead_ci}}). Give it little weight."
 HANGS = "The label hangs on the reading."                      # registered: said beside the label in every text
-SHORT = ("Before many of our studies we wrote down what we thought would come out. We'd never counted how often we were right. Now we have, for {{tests}} tests in {{studies}} studies, against somebody who always says yes. "
+SHORT = ("This first part of the study only looks back. Before many of our studies we wrote down what we thought would come out. We'd never counted how often we were right, and now we have, for {{tests}} tests in {{studies}} studies, against somebody who always says yes. "
          "Our expectation came true in {{right}} of them and a plain yes in {{yes}}. ")
 SHORT_H = {"C": "That lead of {{lead}} points could be {{lead_ci}}, so what we wrote carried knowledge. ", "F": "The lead of {{lead}} points could be {{lead_ci}}, all of it under ten, so give our expectations little weight. ", "U": "The lead of {{lead}} points could be {{lead_ci}}, so the count can't tell. "}
 SHORT_H["C small"] = "That lead of {{lead}} points could be {{lead_ci}}, so what we wrote carried knowledge, and the lead is small. "
 SHORT_H["F below"] = "The lead of {{lead}} points could be {{lead_ci}}, all of it below zero, so we did worse than a plain yes. Give our expectations little weight. "
 SHORT_END = "We knew all the results when we set the rules, so this is no blind test. "
-SHORT_NEXT = {False: "We've also put chances on 16 tests that had no result yet, and we'll score them once. ", True: "We'd also put chances on tests before their results, and scored {{n_tests}}: against the usual shares the result is {{next_label}}. "}
+SHORT_NEXT = {False: "The second part is open: we've put chances on 16 tests that had no result yet, and we'll score them once. ", True: "We'd also put chances on tests before their results, and scored {{n_tests}}: against the usual shares the result is {{next_label}}. "}
 LAST = "Knowing our own tests isn't knowing any brand's future, and none of this is a forecast of sales. This is one of twelve studies that use answers we already had."
 
 
@@ -294,10 +306,10 @@ def site(res):
         rows.append({"id": "2", "name": "Our chances told more than the usual shares.", "role": "Second test", "value": "A gain of {{gain}} (95% interval {{gain_ci}})", "bar": "Holds if the whole interval is above zero. Fails if it is below zero.", "verdict": res.n["H_Next"]["label"], "ask": "Were our chances better than the shares of our past results?", "note": ""})
     more = " ".join(x for x in (res.says_short() + ".", SMALL if res.small else "", BELOW if res.below else "", other(res), JAN if res.j else JAN_OPEN, res.says_next() + "." if res.n else "The forecasts are open: they're scored once, when all seven studies are in or on May 31, 2027.", res.other_way, T.cap(res.limit),
                                 f"This is one of twelve studies that make no new calls. The register lists them all: {T.REGISTER}.") if x)
-    return {"title": TITLE[k], "topic": "Whether the expectations written in our registrations did better than always saying yes", "found": found(res, k), "caption": "Expectations written in our registrations from May to December 2026.", "ind": [],
+    return {"title": TITLE[k], "topic": "Whether the expectations written in our registrations did better than always saying yes", "found": found(res, k), "caption": "Expectations written in our registrations from May to December 2026. One that named two results gets half a point if one of them came.", "ind": [],
             "short": SHORT + SHORT_H[k] + ("One of the two readings would give another label. " if len(res.other) == 1 else "Each of the two readings alone would give another label. " if res.other else "") + SHORT_END + SHORT_NEXT[bool(res.n)] + LAST,
             "table_title": "Two tests" if res.n else "One test, and one still open", "columns": ["Test", "Result and verdict"],
-            "intro": "The rule for reading our old texts was fixed before they were read, and the rule for the label before anything was counted. The text for every possible result was written before the count too.", "rows": rows, "more": more}
+            "intro": "The rule for reading our old texts was fixed before they were read, and the rule for the label before anything was counted. The text for every possible result was written before the count too, and corrections made after it are in the study's log (Entry 4).", "rows": rows, "more": more}
 
 
 if __name__ == "__main__":

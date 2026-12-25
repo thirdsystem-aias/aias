@@ -1,0 +1,125 @@
+{
+ "made_up": false,
+ "ending": "UNDETERMINED | next open",
+ "values": {
+  "label": {
+   "value": "UNDETERMINED",
+   "printed": "undetermined",
+   "source": "H_Beats_Yes.label"
+  },
+  "label_a": {
+   "value": "UNDETERMINED",
+   "printed": "undetermined",
+   "source": "the first reading alone"
+  },
+  "label_b": {
+   "value": "UNDETERMINED",
+   "printed": "undetermined",
+   "source": "the second reading alone"
+  },
+  "lead": {
+   "value": 0.006410256,
+   "printed": "1",
+   "source": "H_Beats_Yes"
+  },
+  "lead_a": {
+   "value": 0.00625,
+   "printed": "1",
+   "source": "the first reading alone"
+  },
+  "lead_a_ci": {
+   "value": [
+    -0.135195468,
+    0.147695468
+   ],
+   "printed": "−14 to 15",
+   "source": "the first reading alone"
+  },
+  "lead_b": {
+   "value": -0.00625,
+   "printed": "−1",
+   "source": "the second reading alone"
+  },
+  "lead_b_ci": {
+   "value": [
+    -0.150168737,
+    0.137668737
+   ],
+   "printed": "−15 to 14",
+   "source": "the second reading alone"
+  },
+  "lead_ci": {
+   "value": [
+    -0.138981468,
+    0.151801981
+   ],
+   "printed": "−14 to 15",
+   "source": "H_Beats_Yes"
+  },
+  "near": {
+   "value": [
+    0.820512821,
+    0.716601466,
+    0.924424175
+   ],
+   "printed": "82%",
+   "source": "right or one step off"
+  },
+  "new": {
+   "value": 0.055555556,
+   "printed": "6",
+   "source": "new answers only"
+  },
+  "new_ci": {
+   "value": [
+    -0.128966498,
+    0.240077609
+   ],
+   "printed": "−13 to 24",
+   "source": "new answers only"
+  },
+  "right": {
+   "value": [
+    0.519230769,
+    0.416865053,
+    0.621596486
+   ],
+   "printed": "52%",
+   "source": "H_Beats_Yes.forecast_right"
+  },
+  "studies": {
+   "value": 30,
+   "printed": "30",
+   "source": "H_Beats_Yes.studies"
+  },
+  "tests": {
+   "value": 78,
+   "printed": "78",
+   "source": "H_Beats_Yes.tests"
+  },
+  "thirty": {
+   "value": 0.015151515,
+   "printed": "2",
+   "source": "forecasts that aren't a plain yes"
+  },
+  "thirty_ci": {
+   "value": [
+    -0.345074784,
+    0.375377814,
+    33,
+    19
+   ],
+   "printed": "−35 to 38",
+   "source": "forecasts that aren't a plain yes"
+  },
+  "yes": {
+   "value": [
+    0.512820513,
+    0.377305103,
+    0.648335922
+   ],
+   "printed": "51%",
+   "source": "H_Beats_Yes.yes_right"
+  }
+ }
+}

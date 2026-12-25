@@ -14,7 +14,7 @@ Our registrations often hold phrases such as "lean marginal" beside a hypothesis
 
 **The list.** The public methodology page held 258 registered tests in 56 studies on December 25, 2026. Of these, 228 have a yes-or-no answer. Each published word was put into one of four: confirmed, in between, falsified and can't tell. Where a public correction gives another label, the correction counts.
 
-**What was expected.** Two sessions of the same AI model read the registrations separately and wrote down the label or labels that the text expected. They agree on 245 of 258 tests (kappa 0.92). A test counts only if both readings give it the same label or labels, and four tests with an answer known beforehand are out. What remains is 78 tests in 30 studies. This rule was written when it was known which tests differ, and before any hit was counted.
+**What was expected.** Two sessions of the same AI model read the registrations separately and wrote down the label or labels that the text expected. They agree on 245 of 258 tests (kappa 0.91). A test counts only if both readings give it the same label or labels, and four tests with an answer known beforehand are out. What remains is 78 tests in 30 studies. This rule was written when it was known which tests differ, and before any hit was counted.
 
 **The figure.** An expectation of one label gets 1 if it came true and 0 if not. One that named two labels gets one half if either came. The plain rule always says yes. The main figure is the mean credit of our expectation less the mean credit of "yes", and its 95% interval leaves out one study at a time.
 
@@ -30,7 +30,7 @@ Where we said "yes" ourselves the difference is zero by construction, so the 33 
 
 **What had been seen.** Every result of this part is published, and the session that wrote the rule had read them all. No hit rate had been worked out. Still, somebody who has read both lists can guess the answer.
 
-**The text.** This paper was written for every possible result before the count. A program put in the figures and chose the sentences by fixed conditions.
+**The text.** This paper was written for every possible result before the count. A program put in the figures and chose the sentences by fixed conditions. What was corrected after the count is listed in the study's log, Entry 4.
 
 # 3. The count
 
@@ -48,9 +48,11 @@ Table: Beside the main figure. No row but the two readings has a label of its ow
 |:--------------------------------------|---:|---:|:----------------|
 {{>BESIDE}}
 
+{{>cant}}
+
 Being right or one step off, on the scale confirmed, in between and falsified, happened in {{near}} of the tests.
 
-Table: Described only. The share confirmed is over all tests with an answer. The two shares on the right are over the tests with an expectation.
+Table: Described only. The share confirmed is over the 224 tests with an answer that was not known beforehand. The two shares on the right are over the tests with an expectation.
 
 | Group | Tests | Confirmed | With an expectation | It came true | Yes came true |
 |:-------------------------------------|---:|---:|---:|---:|---:|
@@ -58,7 +60,7 @@ Table: Described only. The share confirmed is over all tests with an answer. The
 
 A change over the year can come from other kinds of tests as well as from learning, and small groups move with single tests.
 
-Table: What we said, and how many tests came out in each way.
+Table: What we said, and how many tests came out in each way. Where two labels were named, their order does not matter.
 
 | We expected | Confirmed | In between | Falsified | Can't tell |
 |:-----------------------------|---:|---:|---:|---:|
@@ -103,4 +105,4 @@ These are the registration's words.
 
 {{>DECLARATIONS}}
 
-**Data and code.** The registration, the codings with their passages, the forecasts, four scorers and the results are at github.com/thirdsystem-aias/aias, tag `v0.96-prereg-r1`, folder `osf/v96`, and at OSF (osf.io/ec6wh), folder `v96`.
+**Data and code.** The registration, the codings with their passages, the forecasts and four scorers are at github.com/thirdsystem-aias/aias, tag `v0.96-prereg-r1`, folder `osf/v96`. The results came after the tag and are on branch `v0.96`, in `osf/v96/data`. All of it is also at OSF (osf.io/ec6wh), folder `v96`.
