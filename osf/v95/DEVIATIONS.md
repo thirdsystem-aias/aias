@@ -16,3 +16,46 @@ A second session of the same AI model reviewed the kit. It wrote no part of the 
 - **The range for the next category** used 5 degrees of freedom with sets in studies and 19 (two fewer than the sets) with sets alone. Both now lose two: 4 and 19. A made-up check shows that even so the range holds about nine new categories in ten, and the text says that.
 - **v0.26.** Naming in place of recognition may raise the average. The text says so. The first draft printed three figures of v0.26 with recognition and called them published. They aren't: they belong to a correction of v0.26 planned for January 2027. They are out of the text and the scripts, and the repeat that needs them runs after that correction is public. The earlier drafts of this kit, which held them, stay out of the public history, so this branch starts with the present text.
 - **Code.** A set without rows is refused by name; before, the scorer stopped with a program error. Tests: 10.
+
+## Entry 2 (after the lock and before the sum, December 25, 2026): the texts for every place where zero can lie
+
+**What.** The paper, the report for managers and the site entry were written on December 25, 2026, for each of the four sentences of section 5 of the registration and for the case in which only figures are printed. They also cover every way in which leaving one study out can call for another sentence, and the later repeat with recognition, there or not. A program takes the figures from `v95_verdicts.json` and `sets_v0_95.csv`, and later from `recognition_repeat_v0_95.json`, and chooses the sentences by fixed conditions. This entry was made at 11:35 US Central on December 25, 2026, and no average existed. A second session of the same AI model, which had written none of the texts, then read them as a critic. Its changes are listed below. They were committed at 11:22 US Central on December 25, 2026, in commit 9accc368, and no average existed then either.
+
+**Read from the registration by program, word for word:** the four sentences and the advice beside them, limit 9, the group of twelve studies (section 9), the statement of interests (section 11) and the references. Where the fourth line says "The same, and we'd look for a fault of ours first", the texts print the third line's advice and then "We'd look for a fault of ours first." A pointer such as "(section 7)" is printed as "(registration, section 7)".
+
+**What the texts add to the registration.** None of it changes a rule or a figure.
+1. *Titles* are questions in every case, so that no title says more than its range.
+2. *Zero is inside.* The paper adds that this is no evidence that size plays no part.
+3. *Every set by name* with its figure, in the report's table and in the paper's appendix. For the spirits, the companies and naming in v0.26 we know of no earlier place where all of them are printed.
+4. *Advice* is the registered line and nothing else. If only figures are printed, for which the registration has no advice, the report says not to plan on this summary.
+5. The range of the sets alone is printed in the paper with the words that it's no forecast.
+
+**What the second session changed.**
+- The paper said that all figures of the single studies were public. The data were. The separate figures of the spirits and naming against the Amazon ranks weren't worked out, as section 2 of the registration says.
+- Where the average is above zero and zero lies in the range by only one way of pooling, the paper now says "in at least one way of pooling".
+- That fame alone would give such a link is said on the site only where there is a link.
+- The texts name the studies without which another sentence would fit.
+- A piece of advice of our own is out. "What we found" is now "What came out", since this is no test. The site entry had no caption for its table and has one.
+
+**The promise on early use is met.** v0.72 and v0.73 promise that no result of theirs is used in client or sales material before their paper and full tables are public. The paper on both, "Sales or Fame?", and the two full tables have been public since the morning of December 25, 2026 (branches v0.72 and v0.73 on GitHub, and the paper on thirdsystem.ai). Nothing in this study has to wait for them any more, and the paper says so.
+
+**No text calls a sentence confirmed, proven or a finding, and "bigger brands more" never stands without its range.** Tests hold both.
+
+**What was looked at.** The made-up records are drawn at random. Of the real inputs only the number of brands and of brands ever named was used. No average, interval, range or set figure was worked out on real figures.
+
+**Tests.** 175 combinations of where zero lies for the sum and for the studies left out, 25 for the later repeat, 13 cases and 12 drawn records, pooled by the study's own scorer.
+
+**SHA-256 of the files**
+
+```
+17a968bc07053c6bdeb09e79e55be1589d56236873f1c74074a784ff146b71f1  papers/v0_95/texts_v0_95.py
+356536056108a8c19f19cad0b7d0248e21caec0b8d3fa0b723b6647873bd9fff  papers/v0_95/v0_95_paper_template.md
+10da155ad76637ea491c83dc2ede05506f19ee4ffbe689c1a776dfefacc9d3a9  papers/v0_95/texts_kit.py
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v0_95/tables_as_tabular.lua
+a7f4b6a41c4410152766c81ea38d4b5eb0b1c6020542a1cee5f0e8cd9e69f574  papers/v0_95/made_up_texts_v0_95.py
+1371b4a852dc5d479f616d1135250ce5063ad19a8595c659dc367b4c5e5f6c67  papers/v0_95/test_texts_v0_95.py
+```
+
+**If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
+
+**Effect on the question, the sets, the rules and the scorers:** none.
