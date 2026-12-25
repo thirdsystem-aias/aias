@@ -23,19 +23,27 @@ UNNAMED = re.compile(r"(?i)\b(?:other|another|different|local|online|larger|bigg
 def clean(text):
     t = re.sub(r"!?\[([^\]\n]*)\]\([^)\n]*\)", r"\1", str(text or "").translate(GONE).translate(QUOTES).translate(DASHES))
     t = re.sub(r"https?://\S+", " ", t)
-    t = "".join(c for c in unicodedata.normalize("NFKD", re.sub("[\u00b7\u2022](?=[A-Za-z])", ".", t)) if not unicodedata.combining(c))
+    t = "".join(c for c in unicodedata.normalize("NFKD", re.sub("[\u00b7\u2022\u2219\u22c5](?=[A-Za-z])", ".", t)) if not unicodedata.combining(c))
     return re.sub(r"[*_\"\u201c\u201d#>]", "", t)
 
 
-def pattern(spelling):
-    """A spelling as written or all in capitals. A point or an apostrophe may be missing, a space may be a hyphen, "&" may be "and"."""
+def shapes(spelling, listed=frozenset()):
+    """A cleaned spelling as written; all in capitals; with one capital at the start of each word (NYX: Nyx); and with its first letter raised.
+    The last two are left out if the list has that form as a spelling of its own (ACME and Acme)."""
+    def raised(w):
+        return re.sub("[A-Za-z0-9]", lambda m: m[0].upper(), w, count=1)
+    title = "".join(raised(w.lower()) for w in re.split("([ -])", spelling))
+    return list(dict.fromkeys([spelling, spelling.upper(), *(x for x in (title, raised(spelling)) if x not in listed)]))
+
+
+def pattern(spelling, listed=frozenset()):
+    """A spelling in each of its shapes. A point or an apostrophe may be missing, a space may be a hyphen, "&" may be "and"."""
     def one(s):
         out = ""
         for c in s:
             out += "[ -]?" if c in " -" else re.escape(c) + "?" if c in ".'" else "(?:&|and|AND)" if c == "&" else re.escape(c)
         return out
-    s = clean(spelling)
-    return one(s) if s == s.upper() else f"(?:{one(s)}|{one(s.upper())})"
+    return "(?:" + "|".join(map(one, shapes(clean(spelling), listed))) + ")"
 
 
 @lru_cache(None)
@@ -44,7 +52,8 @@ def finder(kind, extra=()):
     rows = [(r["spelling"], r["family"], r["company"], r["everyday_word"] == "1") for r in csv.DictReader((K.PREREG / "inputs" / "rivals_v1_02.csv").open(encoding="utf-8")) if r["kind"] == kind]
     rows += [(s, f, s, False) for k, s, f in extra if k == kind]
     rows.sort(key=lambda r: (-len(clean(r[0])), r[0], r[1]))
-    return re.compile("|".join(f"(?P<n{i}>(?<![A-Za-z0-9]){pattern(r[0])}(?:'s|s'|s|')?(?![A-Za-z0-9]))" for i, r in enumerate(rows))), rows
+    listed = frozenset(clean(r[0]) for r in rows)
+    return re.compile("|".join(f"(?P<n{i}>(?<![A-Za-z0-9]){pattern(r[0], listed)}(?:'s|s'|s|')?(?![A-Za-z0-9]))" for i, r in enumerate(rows))), rows
 
 
 def everyday(t, m):
@@ -58,6 +67,27 @@ def everyday(t, m):
     return not head or a in MAY_FOLLOW or t[m.end():m.end() + 1] == "," or m[0].endswith("'s")
 
 
+ELSEWHERE = re.compile(r"(?i)\b(?:computers?|laptops?|pcs?|windows|macbook|macos|cheese|santa|costumes?)\b")
+OWNER = {"a", "an", "the", "my", "your", "his", "her", "our", "their", "this", "that", "every", "any", "each", "new", "old", "apple", "christmas", "little", "movie", "film"}
+MAKE_UP = {"lipstick", "lipsticks", "foundation", "foundations", "concealer", "powder", "mascara", "primer", "eyeliner", "liner", "eyeshadow", "blush", "bronzer", "gloss", "brush", "brushes", "makeup", "make",
+           "cosmetics", "beauty", "shade", "shades", "range", "line", "lineup", "counter", "counters", "product", "products", "brand", "palette", "formula"}
+
+
+def another_thing(t, m):
+    """MAC and e.l.f. written without points are also a computer, a dish and a creature. Is it one of those here? "M.A.C" and "Mac Cosmetics" never are."""
+    w = re.fullmatch(r"((?i:mac|elf))('s|s'|s|')?(\.?)", m[0])      # in "like an elf." the point ends the sentence
+    if not w:
+        return False
+    end = m.end() - len(w[3])
+    a = max(t.rfind(c, 0, m.start()) for c in ".!?;\n") + 1
+    b = min(k for k in (*(t.find(c, end) for c in ".!?;\n"), len(t)) if k >= 0)
+    before, after = re.search(r"([A-Za-z]+) $", t[:m.start()]), re.match(r"[ -]([A-Za-z]+)", t[end:])
+    p, n = before[1].lower() if before else "", after[1].lower() if after else ""
+    if ELSEWHERE.search(t[a:b]) or p == "big" or n in {"address", "os", "ears", "hat"} or re.match("(?i) on the shelf", t[end:]):
+        return True
+    return not w[1].isupper() and (w[2] in ("s", "s'") or n == "app" or (p in OWNER and n not in MAKE_UP))
+
+
 def found(text, kind, extra=()):
     """[(family, company, where it starts, where it ends)] of every listed name, in the order of the answer."""
     t = clean(text)
@@ -65,7 +95,7 @@ def found(text, kind, extra=()):
     out = []
     for m in rx.finditer(t):
         r = rows[int(m.lastgroup[1:])]
-        if not r[3] or everyday(t, m):
+        if (not r[3] or everyday(t, m)) and not another_thing(t, m):
             out.append((r[1], r[2], m.start(), m.end()))
     return out
 

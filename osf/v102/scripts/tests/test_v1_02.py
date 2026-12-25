@@ -105,6 +105,31 @@ class Reading(unittest.TestCase):
             wrong[r["set"]] += two(r["answer"], r["kind"]) - {fam[r["kind"], r["asked_about"]]} != set(filter(None, r["by_hand"].split("|")))
         self.assertEqual((len(rows), wrong), (120, {"1": 0, "2": 2, "3": 3}))
 
+    def test_short_names(self):
+        """Made-up lines, half of them traps, read the same by three readers. Set 2 was written after the last change; its misreadings are known."""
+        sys.path.insert(0, str(K.STUDY / "review"))
+        import third_reader_v1_02 as T3
+        third, wrong, traps = T3.Reader(RIVALS), {"1": [], "2": []}, 0
+        rows = list(csv.DictReader((K.DESIGN / "short_names_lines_v1_02.csv").open(encoding="utf-8")))
+        for r in rows:
+            got = two(r["line"], r["kind"])
+            self.assertEqual({x[0] for x in RD.found(r["line"], r["kind"])}, third.families(r["kind"], r["line"]), r)
+            self.assertEqual(S2.owners(r["line"], LISTS[r["kind"]], True), third.families(r["kind"], r["line"]), r)
+            traps += r["trap"] == "1"
+            if got != set(filter(None, r["names"].split("|"))):
+                wrong[r["set"]].append(r["trap"])
+        self.assertEqual((len(rows), traps, wrong["1"], sorted(wrong["2"])), (104, 52, [], ["0"] * 3 + ["1"] * 5))
+
+    def test_ways_of_writing(self):
+        """Every spelling with one capital a word and with its first letter raised, unless that is a spelling of its own."""
+        for r in RIVALS:
+            listed = frozenset(x[0] for x in LISTS[r["kind"]])
+            s = RD.clean(r["spelling"])
+            self.assertEqual(set(RD.shapes(s, listed)), set(S2.ways(s, listed)), r)
+            for x in RD.shapes(s, listed):
+                self.assertIn(r["family"], two(f"I would look at {x} too.", r["kind"]), (x, r))
+        self.assertEqual(two("Acme of service.", "supermarkets"), set())
+
     def test_everyday_words(self):
         for t, k, w in (("Regions differ.", "banks", set()), ("Regions, Truist and PNC", "banks", {"regions", "truist", "pnc"}), ("She flies to Alaska.", "airlines", set()), ("I'd pick Alaska.", "airlines", {"alaska"}), ("American Express is a card.", "airlines", set()),
                         ("North American flights", "airlines", set()), ("fly American.", "airlines", {"american"}), ("the United States", "airlines", set()), ("1. Ally\n2. Chime", "banks", set()), ("1. Ally, online\n2. Chime is free", "banks", {"ally", "chime"}), ("Target a budget", "supermarkets", set())):

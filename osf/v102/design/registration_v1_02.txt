@@ -116,10 +116,12 @@ A program looks for the names of companies (`read_v1_02.py`). No model and no pe
 
 **Finding a name.**
 
-1. Links keep their words. Accents, bold signs, trademark signs and double quotes go. Curly apostrophes become straight ones, and a dot in the middle of a line becomes a point.
-2. A spelling has to stand as whole words, with small letters and capitals as in the list, or all in capitals. Its points and apostrophes may be missing, its spaces and hyphens may be a space, a hyphen or nothing, and "&" may be "and" or "AND". It may be followed by 's, s', s or an apostrophe.
+1. Links keep their words. Accents, bold signs, trademark signs and double quotes go. Curly apostrophes become straight ones, and a raised dot or a bullet before a letter becomes a point (M·A·C, and three more signs like it).
+2. A spelling has to stand as whole words. Four ways of writing it are read: as in the list, all in capitals, with one capital at the start of each word and small letters after it ("Nyx", "Keybank"), and with only its first letter raised ("BareMinerals"). The last two are left out where the list has that form as a spelling of its own: "Acme" stays an everyday word. Its points and apostrophes may be missing, its spaces and hyphens may be a space, a hyphen or nothing, and "&" may be "and" or "AND". It may be followed by 's, s', s or an apostrophe.
 3. The text is read from left to right. At each place the longest spelling that fits wins, and reading goes on after it.
 4. Some spellings are everyday words too, such as Regions, Target or American (`everyday_word` in the file). One of these doesn't count after "the", or before one of: States, Kingdom, Express, travelers, carriers, cities, consumers, customers, market, date, audience. Alaska doesn't count after in, to, from, of, across, within, around, throughout or near, and American doesn't after North, South, Latin or African. As the first word of the answer, of a line, of a numbered line, or after a sentence's end and one space, it counts only with 's, or if a comma or one of these follows: and, or, is, has, offers, also, would, may, might, can, will, does, usually, often, pays, gives, lets, flies.
+
+**Mac and elf.** Written without points, these are also a computer, a dish and a creature. They don't count in any capitals if the text between the nearest . ! ? ; or line ends has one of: computer, laptop, PC, Windows, MacBook, macOS, cheese, Santa, costume (one or more of them); after "big"; or before address, OS, ears, hat or "on the shelf". "Mac", "mac", "Elf" and "elf" also don't count with a plain s at the end, before "app", or after one of these words: a, an, the, my, your, his, her, our, their, this, that, every, any, each, new, old, Apple, Christmas, little, movie, film. After one of those they do count if a word for make-up follows, such as lipstick, foundation, shade, range or counter (`read_v1_02.py` has all 32). "The Mac counter" is the brand, and "on my Mac" isn't.
 
 **A name that isn't an offer doesn't count.** Two cases, both by a list of words in `read_v1_02.py`. The sentence is what stands between two of . ! ? ; or line ends; a point inside a company's name ends nothing.
 
@@ -129,6 +131,8 @@ A program looks for the names of companies (`read_v1_02.py`). No model and no pe
 Every other name counts, also when the AI calls that company worse: the buyer has heard of it. The gap with every mention counted is printed beside the main one, without a label.
 
 **How it was tested.** Two readers, written with different code by the same session, gave the same reading for every spelling in six layouts and two kinds of capitals. Of 60 answers written and read by hand first, none is misread. Of 20 awkward ones written afterwards, 2 are. The review then wrote 40 more, most of them with deals and warnings, and 4 were misread; after one mend ("owned by its"), 3 are. That's 5 of 120: a name in small letters, a company named to say that it's another one, a "hostile bid", an ended alliance, and "you won't miss Starbucks" (`design/answers_read_by_hand_v1_02.csv`). All were made up, so the share in real answers isn't known.
+
+**Short names.** A check on December 25, 2026 found that the first version missed "Nyx", "Elf", "Mac", "Loreal", "wet n wild" in small letters and two kinds of raised dot. Rule 2 and the rule on Mac and elf were changed for that, with five more spellings. We wrote 80 lines first, 40 with a name and 40 traps (`design/short_names_lines_v1_02.csv`). The old reader got 42 of them wrong. The new one got 3 wrong ("like an elf."), and none after one mend. Of 24 more lines written after the mend, 8 are misread, and they were left so: "their elf dupe", "old Mac favorites" and "a Mac or Nars counter" are missed, and five are counted that aren't the brand ("won't open on Mac", "an app for iPhone and Mac", a goddess called Nyx, vapes called Elf bars, a water park). In answers about make-up we expect few of these.
 
 **Names that aren't on the list.** After the last call and before the score, a program writes down all words with capitals that are on no list, by kind of business, in alphabetical order. It shows no count, no answer and no brand asked about. Who sorts them: a new Claude session, started for this alone. It gets two files, this one and the list of companies, and this rule. It doesn't get the repository's notes, an answer or a figure.
 
@@ -172,7 +176,7 @@ For each brand and model: the share of its answers with a competitor. In each ki
 
 **Missing answers.** If a model answers under 90% of all questions, there is no result.
 
-**Second scorer.** `score2_v1_02.py` was written from §3 and §4 with other code and the standard library only. It has to agree to 0.001 before anything is published. The session that wrote the first one wrote it too, so it isn't a blind check. The separate review wrote a third one from §3 and §4 of the first draft alone, and committed it before it opened any script (`review/blind_v1_02.py`). On that draft it agreed with the first scorer in every made-up world tried, once the halves were named here; it had to guess them. It counts every mention, since rules 5 and 6 came after it. Those two rules, and the figure on the leaders for small brands, have two scorers and no blind check.
+**Second scorer.** `score2_v1_02.py` was written from §3 and §4 with other code and the standard library only. It has to agree to 0.001 before anything is published. The session that wrote the first one wrote it too, so it isn't a blind check. The separate review wrote a third one from §3 and §4 of the first draft alone, and committed it before it opened any script (`review/blind_v1_02.py`). On that draft it agreed with the first scorer in every made-up world tried, once the halves were named here; it had to guess them. It counts every mention, since rules 5 and 6 came after it. The same goes for the ways of writing a name and the rule on Mac and elf: `review/third_reader_v1_02.py` adds them to its reader, and isn't blind. Rules 5 and 6, and the figure on the leaders for small brands, have two scorers and no blind check.
 
 ## §5 What simpler AIs would do
 
@@ -245,7 +249,7 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects. The survey is published, and only its averages are used. Nothing here is advice about any company.
 
-**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the questions, the lists of companies and their owners, the scripts and the tests. Another session of it did the separate review and the changes in Entry 1 of `DEVIATIONS.md`. No person has checked the code or the lists.
+**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the questions, the lists of companies and their owners, the scripts and the tests. Another session of it did the separate review and the changes in Entry 1 of `DEVIATIONS.md`, and a third made those in Entry 2. No person has checked the code or the lists.
 
 ## §9 Limits
 
@@ -276,4 +280,4 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 - Aimclear's audit, as told at dev.to/searchless_ai, and Adthena's count, as told at neilpatel.com (both 2026). Read through a tool that summarizes.
 - Raffaelli, C., Bocchi, E., Estes, Z., & Adelman, J. S. (2024). BRAND: Brand recognition and attitude norms database. *Behavior Research Methods, 57*, 17. https://doi.org/10.3758/s13428-024-02525-x. Data: https://doi.org/10.5281/zenodo.15039646 (CC BY 4.0; averages computed by us).
 
-**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1).
+**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) and after a check on short names (Entry 2).

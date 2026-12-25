@@ -57,3 +57,22 @@ Another Claude session, which wrote none of the first draft, reviewed it before 
 | 7 | The study left out insurance because the author's employer's group sells it, and kept hotels and investment firms, which the group sells too | The gap without those two is printed |
 
 **Owners checked in public sources on December 25, 2026** (company releases, trade press and Wikipedia, mostly through a tool that summarizes): the brand lists of Hilton, IHG, Hyatt, Wyndham, Kroger, Albertsons, Estée Lauder, L'Oréal, Tyson, Hormel and Perdue; the 2025 and 2026 bank deals of Santander and Fifth Third; Allegiant with Sun Country; Sanderson Farms; Inspire Brands. **Pending, not changed:** Gucci's make-up goes from Coty to L'Oréal in July 2027; LVMH was reported to be weighing the sale of Make Up For Ever and its part of Fenty Beauty; Kroger has announced that it will buy Giant Eagle in 2027. **Not checked:** the other companies of the list, and the spellings.
+
+## Entry 2 (ex ante, 2026-12-25): short names
+
+**Made before the lock.** No model had been asked anything, so no change touches any data. The questions, the brands, the labels, their bars and the money are as they were.
+
+**Cause.** On December 25, 2026 a check of the program's older studies found that their readers missed answers with only a short name, such as "MAC" or "NYX". The same made-up lines were run through the kits that weren't locked yet. This one missed "Nyx", "Elf", "Mac", "Loreal", "wet n wild" in small letters, and M∙A∙C and M⋅A⋅C with two kinds of raised dot. It also took "an elf" for the brand.
+
+| # | Changed | Where |
+|---|---|---|
+| 1 | A listed spelling is also read with one capital a word, and with only its first letter raised. This holds for all ten kinds: "Sofi", "Doubletree" and "Jetblue" were missed too | Section 3, rule 2 |
+| 2 | Two more raised dots are read | Section 3, rule 1 |
+| 3 | Five spellings added: nyx, mac, l'oréal, wet 'n' wild, Wet & Wild. Now 727 | `rivals_v1_02.csv` |
+| 4 | "Mac" and "elf" without points don't count where they are the computer, the dish or the creature | Section 3, "Mac and elf" |
+
+**Not taken over.** The program's proposed common reader counts "Mac" only where it stands alone, at the head of a line or in bold. Answers here are sentences, so "compare it with Mac" would still be missed. Its list of dots and its test lines were used.
+
+**Tests.** 104 made-up lines, 52 of them traps, are in `design/short_names_lines_v1_02.csv`. Set 1 (80 lines) was written before the changed reader ran on it: the old reader got 42 wrong, the new one 3, and none after one mend. Set 2 (24 lines) was written after the mend, and nothing was changed for it: 8 are misread, and section 3 lists them. The two scorers and the third reader (`review/third_reader_v1_02.py`, the frozen blind one with these rules added, so not blind) gave the same reading on all 104 and on 115,836 generated lines. The 120 answers read by hand come out as before, 5 of them wrong.
+
+**Effect on the label.** None can be known. The changes let more names count, for famous and for less known brands alike.

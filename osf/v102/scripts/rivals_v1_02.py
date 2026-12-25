@@ -214,14 +214,14 @@ jsx: JSX
 virgin: Virgin Atlantic
 """,
     "make-up": """
-loreal: Maybelline = Maybelline | Maybelline New York; L'Oréal = L'Oréal | L'Oréal Paris; NYX = NYX | NYX Professional Makeup; Lancôme; Urban Decay; IT Cosmetics; Garnier; Yves Saint Laurent = Yves Saint Laurent | YSL; Armani = Armani | Giorgio Armani | Armani Beauty; Dermablend
-estee: Estée Lauder; Clinique; MAC = MAC | M.A.C | MAC Cosmetics; Bobbi Brown; Too Faced; Smashbox; Tom Ford; La Mer; The Ordinary
+loreal: Maybelline = Maybelline | Maybelline New York; L'Oréal = L'Oréal | L'Oréal Paris | l'oréal; NYX = NYX | NYX Professional Makeup | nyx; Lancôme; Urban Decay; IT Cosmetics; Garnier; Yves Saint Laurent = Yves Saint Laurent | YSL; Armani = Armani | Giorgio Armani | Armani Beauty; Dermablend
+estee: Estée Lauder; Clinique; MAC = MAC | M.A.C | MAC Cosmetics | mac; Bobbi Brown; Too Faced; Smashbox; Tom Ford; La Mer; The Ordinary
 lvmh: Benefit = ~Benefit | Benefit Cosmetics; Fenty Beauty = Fenty | Fenty Beauty; Dior; Guerlain; Givenchy; Make Up For Ever = Make Up For Ever | Makeup Forever; Sephora Collection
 elf: e.l.f. = e.l.f. | e.l.f. Cosmetics | elf Cosmetics | Elf Cosmetics | ELF; Rhode
 coty: CoverGirl = CoverGirl | Cover Girl; Rimmel; Kylie Cosmetics; Gucci Beauty; Sally Hansen
 revlon: Revlon; Almay; Elizabeth Arden
 milani: Milani
-wetnwild: Wet n Wild = Wet n Wild | Wet 'n' Wild; Physicians Formula
+wetnwild: Wet n Wild = Wet n Wild | Wet 'n' Wild | wet 'n' wild | Wet & Wild; Physicians Formula
 shiseido: NARS; Shiseido; Clé de Peau
 lauramercier: Laura Mercier; bareMinerals; Buxom
 rare: Rare Beauty

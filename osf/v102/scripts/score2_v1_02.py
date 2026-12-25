@@ -8,6 +8,7 @@ import math
 import re
 import sys
 import unicodedata
+from functools import lru_cache
 from pathlib import Path
 
 PRE = Path(__file__).resolve().parents[1] / "prereg"
@@ -35,7 +36,7 @@ def tidy(text):
             c = "'"
         elif c in "\u2010\u2011\u2212":
             c = "-"
-        elif c in "\u00b7\u2022" and re.match("[A-Za-z]", t[i + 1:i + 2] or " "):
+        elif c in "\u00b7\u2022\u2219\u22c5" and re.match("[A-Za-z]", t[i + 1:i + 2] or " "):
             c = "."
         out.append(c)
     return "".join(c for c in unicodedata.normalize("NFKD", "".join(out)) if not unicodedata.combining(c))
@@ -61,6 +62,49 @@ def fits(t, i, s):
         if t.startswith(tail, i) and not re.match("[A-Za-z0-9]", t[i + len(tail):i + len(tail) + 1] or " "):
             return i + len(tail)
     return None
+
+
+@lru_cache(None)
+def ways(s, others):
+    """The ways of writing spelling s: as listed, in capitals, each word with a capital and small letters, the first letter as a capital. A way that is
+    another spelling of the list belongs to that one."""
+    up = s[:1].upper() + s[1:]
+    each, start = "", True
+    for c in s.lower():
+        if c in " -":
+            start = True
+        elif start and re.match("[a-z0-9]", c):
+            c, start = c.upper(), False
+        each += c
+    for i, c in enumerate(s):
+        if re.match("[A-Za-z0-9]", c):
+            up = s[:i] + c.upper() + s[i + 1:]
+            break
+    return [s, s.upper()] + [w for w in (each, up) if w not in others]
+
+
+SIGNS = set("computer computers laptop laptops pc pcs windows macbook macos cheese santa costume costumes".split())
+LEADS = "a an the my your his her our their this that every any each new old apple christmas little movie film".split()
+GOODS = ("lipstick lipsticks foundation foundations concealer powder mascara primer eyeliner liner eyeshadow blush bronzer gloss brush brushes makeup make cosmetics beauty shade shades range line lineup "
+         "counter counters product products brand palette formula").split()
+
+
+def no_brand(t, i, j):
+    """"mac" or "elf" without points: is it the computer, the dish or the creature?"""
+    j -= t[j - 1] == "."      # the point of "like an elf."
+    w = t[i:j]
+    if w[:3].lower() not in ("mac", "elf") or w[3:] not in ("", "'s", "s'", "s", "'"):
+        return False
+    head, tail = re.split(r"[.!?;\n]", t[:i])[-1], re.split(r"[.!?;\n]", t[j:])[0]
+    m = re.search("([A-Za-z]+) $", t[:i])
+    ahead = m[1].lower() if m else ""
+    m = re.match("[ -]([A-Za-z]+)", t[j:])
+    behind = m[1].lower() if m else ""
+    if SIGNS & set(re.findall("[a-z0-9_]+", (head + " " + w + " " + tail).lower())) or ahead == "big" or behind in ("address", "os", "ears", "hat") or t[j:j + 13].lower() == " on the shelf":
+        return True
+    if w[:3] == w[:3].upper():
+        return False
+    return w[3:] in ("s", "s'") or behind == "app" or (ahead in LEADS and behind not in GOODS)
 
 
 def meant(t, i, j):
@@ -109,12 +153,14 @@ def set_aside(t, spans):
 def owners(text, names, every=False):
     """The owners of the companies that the answer brings up (every: that it names). names: [(spelling, owner, everyday word)], the longest spelling first."""
     t, i, spans = tidy(text), 0, {}
+    listed = frozenset(s for s, _, _ in names)
+    names = [(ways(s, listed), owner, common) for s, owner, common in names]
     while i < len(t):
         if re.match("[A-Za-z0-9]", t[i]) and not (i and re.match("[A-Za-z0-9]", t[i - 1])):
-            for s, owner, common in names:
-                j = fits(t, i, s) or fits(t, i, s.upper())
+            for ws, owner, common in names:
+                j = next((k for k in (fits(t, i, w) for w in ws) if k), None)
                 if j:
-                    if not common or meant(t, i, j):
+                    if (not common or meant(t, i, j)) and not no_brand(t, i, j):
                         spans[i, j] = owner
                     i = j - 1
                     break
