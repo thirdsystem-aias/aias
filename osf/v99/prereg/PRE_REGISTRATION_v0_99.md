@@ -195,7 +195,7 @@ Made-up AIs answered the three sets, and the study's own rules read them (`made_
 | brands reshuffled for our questions | -0.20 | 24 | 0 / 100 / 0 | 100 / 0 |
 | shoppers' words bring up three brands that ours don't | 0.54 | 7 | 0 / 98 / 2 | 0 / 99 |
 
-**What it can see.** With no gap the answer is yes in 100% of studies. With a gap as large as in v0.75 it is no in 100% or 100%, by its cause, and yes in none. In between it often can't tell: with a gap of 0.10 the answer is no in 90%, and with 0.05 it is mostly "can't tell".
+**What it can see.** With no gap the answer is yes in 100% of studies. With a gap as large as in v0.75 it is no in 99% or more, whichever the cause, and yes in none. In between it often can't tell: with a gap of 0.10 the answer is no in 90%, and with 0.05 it is mostly "can't tell".
 
 **Why two lists of brands.** In the last row, three brands that our questions rarely bring up are strong for shoppers' words. With v0.80's 24 alone the answer would be yes in 97% of studies. With the two lists it is no in 98% and yes in 0%. The price: two lists that agree have an order of 0.81, against 0.83 with v0.80's 24 alone. Names split by spelling, or left unjoined, would push toward a no.
 

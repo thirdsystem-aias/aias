@@ -21,7 +21,8 @@ Done on December 25, 2026, by a session of the same AI model that had written no
 | 3 | The score could be run without the lock's anchor | It is refused |
 | 4 | A figure without any brand to count was printed as "nan" | It has a value |
 | 5 | The order of the rows in the files could change the last digits of a figure | Rows are sorted before anything is added up |
-| 6 | The sentences for the endings said "typed" and not where | They name Amazon's search box |
+| 6 | With six categories the kit's own tests failed, which would have stopped the lock on the day | They pass with eight and with six |
+| 7 | The sentences for the endings said "typed" and not where | They name Amazon's search box |
 
 **What the building session had found in its own work before that:**
 

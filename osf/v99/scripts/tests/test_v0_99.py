@@ -91,7 +91,7 @@ def study(files=None):
         K.PREREG, K.DATA = Path(d) / "prereg", Path(d) / "data"
         AQ.RAW_PATH = K.DATA / "v99_raw.jsonl"
         K.DATA.mkdir()
-        for f, t in IN.build(files or v80()).items():
+        for f, t in IN.build(files or v80(cost=0.0105 if len(K.CATEGORIES) == 8 else 0.015)).items():
             (K.PREREG / f).write_text(t, encoding="utf-8")
         (K.PREREG / "probes_v0_99.jsonl").write_text(B.text(), encoding="utf-8")
         RD._CACHE.clear()
@@ -298,7 +298,7 @@ class Rule(unittest.TestCase):
 
     def test_missing_answers(self):
         m = K.MODELS[0]
-        self.assertFalse(self.both(alike, [(m, c) for c in ("jeans", "makeup")])["fault"])
+        self.assertFalse(self.both(alike, [(m, c) for c in ("jeans", "makeup")[:K.MISSING_CATEGORIES[len(K.CATEGORIES)]]])["fault"])
         v = self.both(alike, [(m, c) for c in ("jeans", "makeup", "luggage")])
         self.assertEqual((v["label"], v["fault"]), ("CAN'T TELL", True))
         self.assertIn(S.TEXT["fault"], S.outcome(v))
@@ -357,7 +357,7 @@ class Collector(unittest.TestCase):
     def test_end_to_end_and_resume(self):
         with study() as d:
             st, led, path, n = self.rehearse(200, K.DATA)
-            self.assertEqual((st, sum(n.values()), set(n)), ("done", K.N_CALLS, {"1", "2", "3", "4"}))
+            self.assertEqual((st, sum(n.values()), set(n)), ("done", K.N_CALLS, {"1", "2", "3", "4"} if len(K.CATEGORIES) == 8 else {"1", "3", "4"}))
             self.assertEqual(sum(self.rehearse(200, K.DATA)[3].values()), 0)      # nothing is sent twice
             with contextlib.redirect_stdout(io.StringIO()):
                 S.main(["--served"]), S.main(["--others"])
@@ -433,7 +433,7 @@ class Texts(unittest.TestCase):
         self.assertNotIn("{", t)
         self.assertIn("I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research.", t)
         import fill_registration_v0_99 as F
-        same = lambda x: re.sub(r"(?m)^\*\*Revision r1.*$", "", x)      # noqa: E731  (the lock changes this line)
+        same = lambda x: re.sub(r"(?m)^\*\*Revision r\d.*$", "", x)      # noqa: E731  (the lock changes this line)
         self.assertEqual(same(F.text()), same(t))
 
     def test_every_ending_has_its_text(self):

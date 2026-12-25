@@ -168,7 +168,7 @@ Made-up AIs answered the three sets, and the study's own rules read them (`made_
 
 {WORLDS_TABLE}
 
-**What it can see.** With no gap the answer is yes in {P_NONE}% of studies. With a gap as large as in v0.75 it is no in {P_BIGK}% or {P_BIGW}%, by its cause, and yes in none. In between it often can't tell: with a gap of 0.10 the answer is no in {P_TENK}%, and with 0.05 it is mostly "can't tell".
+**What it can see.** With no gap the answer is yes in {P_NONE}% of studies. With a gap as large as in v0.75 it is no in {P_BIG}% or more, whichever the cause, and yes in none. In between it often can't tell: with a gap of 0.10 the answer is no in {P_TENK}%, and with 0.05 it is mostly "can't tell".
 
 **Why two lists of brands.** In the last row, three brands that our questions rarely bring up are strong for shoppers' words. With v0.80's 24 alone the answer would be yes in {OUT_OLD}% of studies. With the two lists it is no in {OUT_NEW}% and yes in {OUT_YES}%. The price: two lists that agree have an order of {CEILING}, against {CEIL_OLD} with v0.80's 24 alone. Names split by spelling, or left unjoined, would push toward a no.
 
