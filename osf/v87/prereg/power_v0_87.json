@@ -1,0 +1,285 @@
+{
+ "worlds": 300,
+ "seed": 870001,
+ "parameters": {
+  "only fame: situations change nothing": {},
+  "each AI has habits of its own": {
+   "ai": 2.0
+  },
+  "the type wins, softly": {
+   "typ": 1.5
+  },
+  "the type wins, strongly": {
+   "typ": 2.5
+  },
+  "the type wins, strongly, fame very uneven": {
+   "typ": 2.5,
+   "fame": 2.8
+  },
+  "a type wins a few situations clearly, fame very uneven": {
+   "tpr": 0.15,
+   "amp": 4.0,
+   "fame": 2.8
+  },
+  "types within our types win": {
+   "sub": 2.5
+  },
+  "the type wins, one label in five wrong": {
+   "typ": 2.5,
+   "wrong": 0.2
+  },
+  "the type wins, one label in three wrong": {
+   "typ": 2.5,
+   "wrong": 0.33
+  },
+  "three brands of a type share a product fact": {
+   "pr": 0.6,
+   "amp": 4.5,
+   "mates": 2
+  },
+  "two brands of a type share a product fact": {
+   "pr": 0.6,
+   "amp": 4.5,
+   "mates": 1
+  },
+  "one or two brands of a type share a fact, half each": {
+   "pr": 0.6,
+   "amp": 4.5,
+   "mates": 0.5
+  },
+  "brands own, weakly, and types win": {
+   "brd": 1.0,
+   "typ": 1.5
+  },
+  "brands own, middling": {
+   "brd": 1.3,
+   "typ": 0.8
+  },
+  "brands own, strongly": {
+   "brd": 2.0,
+   "typ": 0.8
+  },
+  "few brands own, clearly": {
+   "pr": 0.5,
+   "amp": 4.5
+  },
+  "very few brands own, clearly": {
+   "pr": 0.15,
+   "amp": 4.5
+  },
+  "few brands own, clearly, and types win": {
+   "pr": 0.5,
+   "amp": 4.5,
+   "typ": 1.0
+  },
+  "few brands own, one label in five wrong": {
+   "pr": 0.5,
+   "amp": 4.5,
+   "wrong": 0.2
+  }
+ },
+ "chances": {
+  "only fame: situations change nothing": {
+   "finds": 77,
+   "gap": -0.006,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.52,
+   "NOT OWNED": 0.48,
+   "reading": {
+    "brands of the type and of like fame have it too": 0.02,
+    "can't be told": 0.297,
+    "the links don't carry over to a third AI": 0.683
+   }
+  },
+  "each AI has habits of its own": {
+   "finds": 343,
+   "gap": -0.002,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.207,
+   "NOT OWNED": 0.793,
+   "reading": {
+    "brands of the type and of like fame have it too": 0.013,
+    "can't be told": 0.053,
+    "the links don't carry over to a third AI": 0.933
+   }
+  },
+  "the type wins, softly": {
+   "finds": 613,
+   "gap": 0.006,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.007,
+   "NOT OWNED": 0.993,
+   "reading": {
+    "brands of the type and of like fame have it too": 0.97,
+    "can't be told": 0.03
+   }
+  },
+  "the type wins, strongly": {
+   "finds": 1303,
+   "gap": -0.004,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.0,
+   "NOT OWNED": 1.0,
+   "reading": {
+    "brands of the type and of like fame have it too": 1.0
+   }
+  },
+  "the type wins, strongly, fame very uneven": {
+   "finds": 979,
+   "gap": 0.008,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.0,
+   "NOT OWNED": 1.0,
+   "reading": {
+    "brands of the type and of like fame have it too": 0.777,
+    "can't be told": 0.223
+   }
+  },
+  "a type wins a few situations clearly, fame very uneven": {
+   "finds": 750,
+   "gap": 0.017,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.043,
+   "NOT OWNED": 0.957,
+   "reading": {
+    "brands of the type and of like fame have it too": 0.373,
+    "can't be told": 0.627
+   }
+  },
+  "types within our types win": {
+   "finds": 1295,
+   "gap": 0.044,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.17,
+   "NOT OWNED": 0.83,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "the type wins, one label in five wrong": {
+   "finds": 1303,
+   "gap": 0.042,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.143,
+   "NOT OWNED": 0.857,
+   "reading": {
+    "a few brands of the type share it": 0.237,
+    "can't be told": 0.763
+   }
+  },
+  "the type wins, one label in three wrong": {
+   "finds": 1302,
+   "gap": 0.059,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.443,
+   "NOT OWNED": 0.557,
+   "reading": {
+    "a few brands of the type share it": 0.893,
+    "can't be told": 0.107
+   }
+  },
+  "three brands of a type share a product fact": {
+   "finds": 745,
+   "gap": 0.013,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.023,
+   "NOT OWNED": 0.977,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "two brands of a type share a product fact": {
+   "finds": 550,
+   "gap": 0.086,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.863,
+   "NOT OWNED": 0.137,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "one or two brands of a type share a fact, half each": {
+   "finds": 443,
+   "gap": 0.221,
+   "OWNED": 0.877,
+   "UNDETERMINED": 0.123,
+   "NOT OWNED": 0.0,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "brands own, weakly, and types win": {
+   "finds": 822,
+   "gap": 0.054,
+   "OWNED": 0.0,
+   "UNDETERMINED": 0.38,
+   "NOT OWNED": 0.62,
+   "reading": {
+    "a few brands of the type share it": 0.803,
+    "can't be told": 0.197
+   }
+  },
+  "brands own, middling": {
+   "finds": 628,
+   "gap": 0.137,
+   "OWNED": 0.263,
+   "UNDETERMINED": 0.73,
+   "NOT OWNED": 0.007,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "brands own, strongly": {
+   "finds": 1065,
+   "gap": 0.17,
+   "OWNED": 0.88,
+   "UNDETERMINED": 0.12,
+   "NOT OWNED": 0.0,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "few brands own, clearly": {
+   "finds": 281,
+   "gap": 0.439,
+   "OWNED": 1.0,
+   "UNDETERMINED": 0.0,
+   "NOT OWNED": 0.0,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "very few brands own, clearly": {
+   "finds": 140,
+   "gap": 0.272,
+   "OWNED": 0.707,
+   "UNDETERMINED": 0.293,
+   "NOT OWNED": 0.0,
+   "reading": {
+    "a few brands of the type share it": 0.777,
+    "can't be told": 0.223
+   }
+  },
+  "few brands own, clearly, and types win": {
+   "finds": 476,
+   "gap": 0.216,
+   "OWNED": 0.9,
+   "UNDETERMINED": 0.1,
+   "NOT OWNED": 0.0,
+   "reading": {
+    "a few brands of the type share it": 0.997,
+    "can't be told": 0.003
+   }
+  },
+  "few brands own, one label in five wrong": {
+   "finds": 283,
+   "gap": 0.435,
+   "OWNED": 1.0,
+   "UNDETERMINED": 0.0,
+   "NOT OWNED": 0.0,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  }
+ }
+}
