@@ -1,6 +1,6 @@
 # AIAS™ Methodology: Pre-Registration v1.46 (how to count a brand): when the questions change, does a brand's share of mentions move less than its share of answers?
 
-**Draft r1 of December 25, 2026, before the lock.** This is a **re-analysis**. The answers exist, are public, and have been used in other studies (section 2). It adds no answer, calls no model and costs nothing.
+**Revision r1, locked on 2026-12-25 (UTC).** This is a **re-analysis**. The answers exist, are public, and have been used in other studies (section 2). It adds no answer, calls no model and costs nothing.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
