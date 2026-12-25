@@ -22,3 +22,48 @@ A session of Claude (Opus 5.6) that had written no part of the kit reviewed it. 
 - **The anchor's time.** The scorer refuses if v0.80's first call came before this study's anchor.
 - **Side figures** no longer carry labels.
 - **One statement was wrong.** The draft said that none of v0.80's 48 questions asks for the best. The word is in many of them, always with a need or a price. Section 4 says so now.
+
+## Entry 2 (after the lock and before the score, December 25, 2026): the texts for every ending
+
+**What.** The paper, the report for brand managers, the site entry and their charts were written for every ending of the registration's section 7. Programs take the figures from `v147_verdicts.json` and `v147_brands.csv` and choose the sentences by fixed conditions. The files were finished at 11:16 US Central on December 25, 2026, when v0.80 hadn't asked its first question. This entry, with their sums, was made at 11:34 US Central on December 25, 2026. v0.80 still hadn't asked its first question. No score of this study existed. The files become public with the result, and the sums show that they are the same.
+
+**The fixed sentences** of section 7 and the statement on conflicts of interest are read from the registration by program and appear word for word.
+
+**What the texts add to the registration.** None of it changes a rule, a figure or a label.
+
+1. *Why the label.* A yes needs two intervals and a no can come from either. The texts say which one decided. If the figure for the same price beats the average and still does worse than one figure for all brands, no text says that the average was closer.
+2. *The second test after a no.* Its label is printed in the paper as "not read", as section 5 has it. The site says NOT READ, and the report leaves it out.
+3. *Too few categories.* The label is UNDETERMINED for all three tests. The texts give the count and interpret no figure.
+4. *Three counts that the registration doesn't list:* the categories in which the split came closer, the judged brands, and the questions of each price that count.
+5. *Figures without a label.* Those that rest on fewer than 12 categories have no cut, because the scorer gives none. With all answers in, that's so for ready to pay more alone.
+6. *Two cautions for managers* that go beyond section 7 and promise nothing: ask how many questions a share for one kind of buyer rests on and who wrote them, and don't change a price or a message because of this study.
+7. *One thing to do.* The report opens its advice with it: after a yes, two shares can be looked at side by side as a picture of the category; after anything else, one share is enough.
+8. *Brands.* No brand is named in the paper, the report or the site text. Every judged brand is in the public file.
+
+**A second reading.** A separate session of the same AI model, which had written none of the texts, read them for every ending on made-up results and corrected them. The main corrections: a small gain is no longer called none; the words "the plain average" in the sentences on the model are explained, because a reader would take them for the brand's average; the report's first lines say that the figure is too rough for one brand when it is; a study without a result no longer says that something was tested; the paper lists the program's method papers.
+
+**Every text** says that this is one of twelve studies and gives the address of their register.
+
+**Tests.** 144 made-up result files (eight ways to reach the main label, each label of the two other tests, a needed margin above and under 20 points) and seven sets of made-up answers read by the study's own scorer. In each one the sentences that belong are there and those of other endings aren't. The programs stop if a label doesn't fit its figures.
+
+**SHA-256 of the files**
+
+```
+d14715b548fbfde5ff20bfe6ad579cd3fc5b1212ab5ee9fb2aa5f0add50920f0  papers/v1_47/kit_v1_47.py
+04e693c82a4bafe019a28cc3413cddf490d8d8f925852ff2342d9d03f03da65c  papers/v1_47/values_v1_47.py
+cf61187821dceacbf8277ba603733b7b07d6dfaa9cdf3dfd3a3cb359b8ec0c55  papers/v1_47/texts_v1_47.py
+1be07118f4671120d845e69fc54dbdd031ce95d40687a3de11882e3d0a71e065  papers/v1_47/v1_47_paper_template.md
+07af5c0c41f09b3e1cd540f151dea543b2770cd728bff6d5edf55d73288f1f24  papers/v1_47/fill_paper_v1_47.py
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v1_47/tables_as_tabular.lua
+9276326f178c852d5605359a9eac1b59ed1e3a4a9a8856dc592600db3685307a  reports/brief_v1_47_content.py
+4c927f373354e6bf1b36679057f37cf8ca93c2f9b719828d8bc16ff2c702f0b3  reports/build_brief_v1_47.py
+8b3237ad942fb0827145e547b88ba6dfb87f08d2c20dea532b0cdfe0ad4cfaab  scripts/site_v1_47.py
+07870516c385f53ef4a32eb6965a308bc8712ec794881c8a4aac0765a36c8066  scripts/build_charts_v1_47.py
+5985fef2b19fbda739317a6fe6bed881e3d2099d1cc7f014998dc141c9004ac3  scripts/build_paper_v1_47.py
+97f8cf22296047d9a3541022fa24dd34232c4561f3cfade1cb9a1ce4f9b2cb0a  papers/v1_47/made_up_texts_v1_47.py
+3e8a85a8f5fc63b330b19f987da04f80359909346f01a8430b0b1297edf68388  papers/v1_47/test_texts_v1_47.py
+```
+
+**If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
+
+**Effect on the question, the rules and the scorers:** none.
