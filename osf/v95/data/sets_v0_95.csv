@@ -1,0 +1,33 @@
+set,study,family,kind,reach,measure,part,rho,brands,ever_named,counts,most_possible
+airlines,v0.40,airlines,service,US,share of passenger miles,main,0.6121212121212121,10,10,True,1.0
+banks,v0.40,banks,service,US,share of deposits,main,0.6789993336079904,25,21,True,0.9980750703999405
+car makes,v0.67,cars,goods,US,US sales,main,0.26165782804153026,44,36,True,0.9970357758206998
+fast food,v0.67,restaurants,service,US,US sales,main,0.6715880917948908,47,32,True,0.9836780833651206
+car insurance,v0.44,insurance,service,US,US premiums,main,0.6414052111492677,22,16,True,0.9894987865950448
+grocery,v0.44,grocery,service,US,US sales,main,0.7135053767937137,19,11,True,0.9601717682588901
+pharmacies,v0.44,pharmacies,service,US,prescription revenue,main,0.5166985626241417,13,10,True,0.9889499370655616
+clothing,v0.73,apparel,service,company,company sales,main,0.40718781681569804,22,6,True,0.7848796963708949
+stores,v0.73,apparel,service,company,company sales,main,0.676587614893994,13,5,True,0.8770580193070292
+furniture,v0.73,furniture,goods,company,company sales,main,0.39190064095390587,11,6,True,0.9510759457296007
+investing,v0.73,investing,service,company,company revenue,main,-0.18265030599088924,11,9,True,0.9954441676503464
+vodka,v0.72,vodka,goods,one state,liters sold in Iowa,main,0.17101696764599822,25,9,True,0.8591140338028026
+bourbon,v0.72,bourbon,goods,one state,liters sold in Iowa,main,0.6484797562941231,25,11,True,0.9074478158338024
+canadian,v0.72,canadian,goods,one state,liters sold in Iowa,main,0.5660287271313862,20,3,False,0.6216640293707959
+scotch,v0.72,scotch,goods,one state,liters sold in Iowa,main,0.20964404474982923,25,13,True,0.9429903335828894
+tequila,v0.72,tequila,goods,one state,liters sold in Iowa,main,0.19818906413809972,25,7,True,0.7917847415321142
+rum,v0.72,rum,goods,one state,liters sold in Iowa,main,0.46904442320549017,25,2,False,0.47067872433164165
+gin,v0.72,gin,goods,one state,liters sold in Iowa,main,0.5057845211094001,25,8,True,0.8281118467750783
+brandy,v0.72,brandy,goods,one state,liters sold in Iowa,main,0.4950984014115627,18,8,True,0.9108904227343168
+kitchen knives,v0.26,kitchen knives,goods,one shop,Amazon sales rank,main,0.39855264660060497,18,16,True,0.9968992173412534
+headphones,v0.26,headphones,goods,one shop,Amazon sales rank,main,0.46774766572146437,10,7,True,0.9847319278346618
+skincare,v0.26,skincare,goods,one shop,Amazon sales rank,main,0.4706974661186394,19,16,True,0.9951637439100073
+cosmetics,v0.26,cosmetics,goods,one shop,Amazon sales rank,main,-0.3602797327240543,17,13,True,0.9932369343933688
+airlines (v0.73),v0.73,airlines,service,company,company sales,twin,0.7746434429904613,9,6,True,0.9789450103725609
+car insurance (v0.73),v0.73,insurance,service,company,company sales,twin,0.8090398349558906,10,3,False,0.8090398349558906
+supermarkets (v0.73),v0.73,grocery,service,company,company sales,twin,0.33806170189140666,6,2,False,0.8451542547285166
+restaurants (v0.73),v0.73,restaurants,service,company,company sales,twin,0.6388446808445161,25,12,True,0.9271544556412296
+fast food (v0.44),v0.44,restaurants,service,US,US sales,twin,0.5734725264878551,21,19,True,0.9987004542917748
+clothing and department stores (v0.44),v0.44,apparel,service,US,US sales,twin,0.6029411764705882,16,15,True,1.0
+hotels,v0.44,hotels,service,US,"locations, then rooms",wide,0.7739443243918633,20,11,True,0.9530323586802965
+convenience stores,v0.44,convenience,service,US,number of stores,wide,0.5772715132522499,19,14,True,0.9907466615479565
+fashion,v0.44,fashion,goods,world,"brand value, then a popularity index",wide,0.4784505604361844,24,21,True,0.9986948004009163

@@ -1,0 +1,364 @@
+{
+ "left_out_too_few": [
+  "canadian",
+  "rum",
+  "car insurance (v0.73)",
+  "supermarkets (v0.73)"
+ ],
+ "result": {
+  "sets_alone": {
+   "average": 0.4361333392905166,
+   "low": 0.30663333262307657,
+   "high": 0.5497805242790872,
+   "next_low": 0.015026859013291984,
+   "next_high": 0.7258329775385718,
+   "spread": 0.20373811099960704,
+   "sets": 21,
+   "studies": null
+  },
+  "sets_in_studies": {
+   "average": 0.4361333393062994,
+   "low": 0.2746000896645013,
+   "high": 0.5737259779392005,
+   "next_low": -0.13192358601003637,
+   "next_high": 0.788551067266806,
+   "spread": 0.20373811878860057,
+   "sets": 21,
+   "studies": 6
+  },
+  "average_reading": "ABOVE ZERO",
+  "next_reading": "ZERO IS INSIDE"
+ },
+ "verdict": null,
+ "repeats": {
+  "without v0.26 (Amazon ranks)": {
+   "sets_alone": {
+    "average": 0.4697757338506064,
+    "low": 0.33992382007075644,
+    "high": 0.5820507793837036,
+    "next_low": 0.11558940355667803,
+    "next_high": 0.7179768248601641,
+    "spread": 0.1694508980980382,
+    "sets": 17,
+    "studies": null
+   },
+   "sets_in_studies": {
+    "average": 0.47634809262041256,
+    "low": 0.29006010312239944,
+    "high": 0.6278551844376796,
+    "next_low": -0.0906604149432533,
+    "next_high": 0.8101308677824832,
+    "spread": 0.17430391140112922,
+    "sets": 17,
+    "studies": 5
+   },
+   "average_reading": "ABOVE ZERO",
+   "next_reading": "ZERO IS INSIDE"
+  },
+  "with hotels, convenience stores and fashion": {
+   "sets_alone": {
+    "average": 0.4615419071582558,
+    "low": 0.34597792349713974,
+    "high": 0.5633110532949648,
+    "next_low": 0.06288448789984419,
+    "next_high": 0.7331802644330094,
+    "spread": 0.1994581915239964,
+    "sets": 24,
+    "studies": null
+   },
+   "sets_in_studies": {
+    "average": 0.4626136724520993,
+    "low": 0.2778396209380881,
+    "high": 0.6143779370049139,
+    "next_low": -0.12981390264892065,
+    "next_high": 0.8116390520530097,
+    "spread": 0.21134470396318267,
+    "sets": 24,
+    "studies": 6
+   },
+   "average_reading": "ABOVE ZERO",
+   "next_reading": "ZERO IS INSIDE"
+  },
+  "the four newest studies alone": {
+   "sets_alone": {
+    "average": 0.4473849598154324,
+    "low": 0.3061419152073036,
+    "high": 0.5693559413351849,
+    "next_low": 0.08008012405643694,
+    "next_high": 0.7077195240602345,
+    "spread": 0.16898157731813873,
+    "sets": 15,
+    "studies": null
+   },
+   "sets_in_studies": {
+    "average": 0.4473849599539244,
+    "low": 0.2320788287434313,
+    "high": 0.6208988808662013,
+    "next_low": -0.3073025259244851,
+    "next_high": 0.8565957122047109,
+    "spread": 0.1689815847990195,
+    "sets": 15,
+    "studies": 4
+   },
+   "average_reading": null,
+   "next_reading": null
+  },
+  "without v0.40": {
+   "sets_alone": {
+    "average": 0.41365661894541106,
+    "low": 0.2751807489726403,
+    "high": 0.5353174153083317,
+    "next_low": -0.015280022472795154,
+    "next_high": 0.7140068375046302,
+    "spread": 0.20234928749503517,
+    "sets": 19,
+    "studies": null
+   },
+   "sets_in_studies": {
+    "average": 0.41365661879917587,
+    "low": 0.22773664908889216,
+    "high": 0.5704761119487417,
+    "next_low": -0.2418647766490296,
+    "next_high": 0.8099154396730491,
+    "spread": 0.20234930470329063,
+    "sets": 19,
+    "studies": 5
+   },
+   "average_reading": "ABOVE ZERO",
+   "next_reading": "ZERO IS INSIDE"
+  },
+  "without v0.44": {
+   "sets_alone": {
+    "average": 0.40150479271605666,
+    "low": 0.2558571964866571,
+    "high": 0.5293293021763864,
+    "next_low": -0.04104204382834412,
+    "next_high": 0.7123547427561685,
+    "spread": 0.20591521232125848,
+    "sets": 18,
+    "studies": null
+   },
+   "sets_in_studies": {
+    "average": 0.401504793137809,
+    "low": 0.20689397308132107,
+    "high": 0.5655522020449817,
+    "next_low": -0.26816725118013107,
+    "next_high": 0.8095670226086873,
+    "spread": 0.20591519120023932,
+    "sets": 18,
+    "studies": 5
+   },
+   "average_reading": "ABOVE ZERO",
+   "next_reading": "ZERO IS INSIDE"
+  },
+  "without v0.67": {
+   "sets_alone": {
+    "average": 0.42587948534876957,
+    "low": 0.2850613970415418,
+    "high": 0.5487019434901084,
+    "next_low": 0.016183286559827474,
+    "next_high": 0.7131280038478381,
+    "spread": 0.19315309939319267,
+    "sets": 19,
+    "studies": null
+   },
+   "sets_in_studies": {
+    "average": 0.44156222308812765,
+    "low": 0.2050257846481686,
+    "high": 0.6293663591445153,
+    "next_low": -0.24096812225538874,
+    "next_high": 0.8318587872165942,
+    "spread": 0.20491120375060673,
+    "sets": 19,
+    "studies": 5
+   },
+   "average_reading": "ABOVE ZERO",
+   "next_reading": "ZERO IS INSIDE"
+  },
+  "without v0.72": {
+   "sets_alone": {
+    "average": 0.46308235387701924,
+    "low": 0.2877014806996886,
+    "high": 0.6084128020419973,
+    "next_low": -0.06507046748689109,
+    "next_high": 0.7885623032283641,
+    "spread": 0.24409827182464625,
+    "sets": 15,
+    "studies": null
+   },
+   "sets_in_studies": {
+    "average": 0.4682987285466933,
+    "low": 0.21805652191441546,
+    "high": 0.6607610030156555,
+    "next_low": -0.3375020559882986,
+    "next_high": 0.8780178339608292,
+    "spread": 0.24950270528951726,
+    "sets": 15,
+    "studies": 5
+   },
+   "average_reading": "ABOVE ZERO",
+   "next_reading": "ZERO IS INSIDE"
+  },
+  "without v0.73": {
+   "sets_alone": {
+    "average": 0.44800641680827713,
+    "low": 0.30258270529058867,
+    "high": 0.5730459874215023,
+    "next_low": -0.008418864258964018,
+    "next_high": 0.7499433695423502,
+    "spread": 0.21578934449306195,
+    "sets": 17,
+    "studies": null
+   },
+   "sets_in_studies": {
+    "average": 0.4597366889482018,
+    "low": 0.2346191190563652,
+    "high": 0.638052821760236,
+    "next_low": -0.2732648864270823,
+    "next_high": 0.8549705173542324,
+    "spread": 0.22591516233836767,
+    "sets": 17,
+    "studies": 5
+   },
+   "average_reading": "ABOVE ZERO",
+   "next_reading": "ZERO IS INSIDE"
+  }
+ },
+ "other_choices": {
+  "families": [
+   "airlines",
+   "apparel",
+   "restaurants"
+  ],
+  "ways": 12,
+  "average": [
+   0.40983285939641584,
+   0.44450219869942037
+  ],
+  "low": [
+   0.17033180161576883,
+   0.2772269039491134
+  ],
+  "next_low_sets_alone": [
+   -0.014735153502856587,
+   0.05834773938317282
+  ],
+  "readings": [
+   "ABOVE ZERO / ZERO IS INSIDE"
+  ]
+ },
+ "one_set_out": {
+  "lowest": 0.41790475297173596,
+  "without": "fast food",
+  "highest": 0.4787206302689864,
+  "without_": "car makes"
+ },
+ "explain": {
+  "services against goods": {
+   "difference_in_z": 0.34511796146029106,
+   "low": 0.08498516681750179,
+   "high": 0.6052507561030803,
+   "sets": 21
+  },
+  "size measured in one state or one shop against wider": {
+   "difference_in_z": -0.240377457490157,
+   "low": -0.5270359144015484,
+   "high": 0.04628099942123448,
+   "sets": 21
+  },
+  "share of the brands ever named": {
+   "difference_in_z": 0.02686045464304299,
+   "low": -0.6923306649193203,
+   "high": 0.7460515742054062,
+   "sets": 21
+  }
+ },
+ "by_study": {
+  "v0.26": {
+   "average": 0.24446247980389685,
+   "low": -0.4343231500737227,
+   "high": 0.7461631473717587,
+   "next_low": -0.9036499597723505,
+   "next_high": 0.9633717804136256,
+   "spread": 0.3366663983249024,
+   "sets": 4,
+   "studies": null
+  },
+  "v0.40": {
+   "rho": {
+    "airlines": 0.6121212121212121,
+    "banks": 0.6789993336079904
+   }
+  },
+  "v0.44": {
+   "average": 0.6420432516961433,
+   "low": 0.057402499971833464,
+   "high": 0.8987768382370139,
+   "next_low": -0.8662528177999094,
+   "next_high": 0.9932117235360245,
+   "spread": 0.0,
+   "sets": 3,
+   "studies": null
+  },
+  "v0.67": {
+   "rho": {
+    "car makes": 0.26165782804153026,
+    "fast food": 0.6715880917948908
+   }
+  },
+  "v0.72": {
+   "average": 0.371983020904021,
+   "low": 0.1269140618182565,
+   "high": 0.5742514295565476,
+   "next_low": -0.014709652436924136,
+   "next_high": 0.6618822415326132,
+   "spread": 0.10414595468160583,
+   "sets": 6,
+   "studies": null
+  },
+  "v0.73": {
+   "average": 0.3662217459944755,
+   "low": -0.21904765332826645,
+   "high": 0.7576865303632954,
+   "next_low": -0.5961329389018801,
+   "next_high": 0.896722560071805,
+   "spread": 0.16011128028938246,
+   "sets": 4,
+   "studies": null
+  }
+ },
+ "small_sets": {
+  "difference_in_z": -0.5804173367069579,
+  "low": -3.1364453907456347,
+  "high": 1.9756107173317186,
+  "sets": 21
+ },
+ "unseen_sets_at_zero_to_halve_the_average": 22,
+ "v0.67_against_the_others": {
+  "range": [
+   0.016183286559827474,
+   0.7131280038478381
+  ],
+  "car makes": 0.26165782804153026,
+  "fast food": 0.6715880917948908
+ },
+ "ceiling": {
+  "assumed": 0.758946638440411,
+  "average_over_it": 0.574656131559561,
+  "over_other_ceilings": {
+   "0.60 and 0.70": 0.672968352851157,
+   "0.60 and 0.80": 0.6295042521276558,
+   "0.60 and 0.90": 0.5935023006203087,
+   "0.60 and 1.00": 0.563045719953042,
+   "0.72 and 0.70": 0.6143332455727912,
+   "0.72 and 0.80": 0.574656131559561,
+   "0.72 and 0.90": 0.5417909966349258,
+   "0.72 and 1.00": 0.5139880695416962,
+   "0.90 and 0.70": 0.5494763591755331,
+   "0.90 and 0.80": 0.5139880695416962,
+   "0.90 and 0.90": 0.48459259922922154,
+   "0.90 and 1.00": 0.45972490524764875
+  },
+  "average_most_the_ties_allow": 0.9398208699192109
+ }
+}
