@@ -48,3 +48,52 @@ With the joins written the way the kit expected them, the frozen program and the
 - v0.80's reader misses some possessive forms of names (its Entry 7). They are taken as published here.
 
 **Effect on verdicts:** none. There is no result.
+
+## Entry 4 (after the lock and before v0.80's first call, December 25, 2026): the texts for every ending
+
+**What.** The paper, the brief for brand managers, the site entry and one chart were written for every ending: CONFIRMED, FALSIFIED, UNDETERMINED, UNDETERMINED for want of 14 categories, and no result of v0.80. Programs take the figures from `v145_verdicts.json` and choose the sentences by fixed conditions. When they were last changed, at 11:42 US Central on December 25, 2026, no answer of v0.80 and no result of this study existed. This entry was made at 11:47 US Central on December 25, 2026.
+
+**The fixed sentences** of section 5, what a client is told among them, are read from the registration by program and appear word for word. The brief gives no other advice. The first three declarations of the paper are those of section 8, word for word.
+
+**What the texts add to the registration.** None of it changes a rule, a figure or a verdict.
+
+1. *The miss of 24 questions by one writer in points.* The registration's test compares squared misses. The texts also print the root of one writer's squared miss less the credit for doubling, from the scorer's figures by category. They say that these 24 are calculated.
+2. *Pooled points against the verdict.* The misses in points pool all categories, and the test gives each category the same weight. The two can lean different ways. If they do, the texts say so.
+3. *Variations.* The scorer's file has a verdict beside each variation, and the registration gives them none. The texts print figures and intervals only, and name the variations whose interval lies on another side of zero. A variation without a figure is named apart.
+4. *Too few categories.* The texts interpret no figure. The table by category is printed as a description, because the registered sentence promises it.
+5. *No result of v0.80.* The scorer then writes no file. A file named `NO_RESULT` in the data folder chooses that ending.
+6. *The same number of questions, wholly below zero.* The texts add that this number is a little under zero in made-up answers whose writers don't differ (section 4 of the registration, -2%).
+
+**A second reading.** Another session of the same AI model, which had written none of these texts, read them for every ending, before v0.80's first call. It opened no answer. It changed this:
+
+- "Missed less" and "missed more" now say that they hold on average over the categories. If the pooled points lean the other way, the abstract and the short text of the site say so too.
+- "Can't tell which of the two matters" took for granted that one of them does. The texts now say that the two can't be told apart.
+- The texts said that the rules "allow no further advice". The registration doesn't say that. They now say that we give no other advice.
+- UNDETERMINED says in the brief that there's nothing to act on.
+- The ceiling of 18% now says against what: as many questions by one writer.
+- Without a result of v0.80 the texts no longer speak of its answers, or of a test, as if they had taken place. Too few categories is called undetermined on the site, as in the paper.
+- A variation without a figure had been counted as lying on another side of zero, and the test for that case never ran.
+
+**Tests.** 648 made-up result files (seven forms of the main result, both numbers without a verdict above, around and below zero, with and without every warning, with 14 and 16 categories) and ten made-up cases, nine of them scored by the study's own scorer. In every one the fixed sentences that belong are there and those of other endings aren't.
+
+**SHA-256 of the files**
+
+```
+f3c2123308c87cfdf243c3248e512a82a10cd8edd4bc562a954d94c05bd2a9d4  papers/v1_45/kit_v1_45.py
+5c77590f10c84c06953deb8c0333d50da3d7fa0cf51304660a7766b6136687be  papers/v1_45/values_v1_45.py
+76439a1dc871df5f1a0e2fe2f39b15fba1e148684f817297a2c579bdfc024c6d  papers/v1_45/texts_v1_45.py
+4e47a36fdb4cc3345e8cebc62995ab72f93d7a7a183543a60c3162a629bf1c3b  papers/v1_45/v1_45_paper_template.md
+730c0792561da34228c25c950b11037ea1161c4c4e916cef340bab11535eb877  papers/v1_45/fill_paper_v1_45.py
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v1_45/tables_as_tabular.lua
+9b672747b25038f5977028b02f8f0840808207657397ffb2453845f0024a2bad  reports/brief_v1_45_content.py
+20fa409f8d97739d7924b6d9f4ac9859dd9836e91ef0be8289e65c7539201e5a  reports/build_brief_v1_45.py
+4fb75d6fc9fc0dfa15450f14469147ec8c56ce05f4703b68c6fb20f8774d785e  scripts/site_v1_45.py
+f4ca1f48dac764eefd5eceb42988a3afe666457c4058f9759895140d8d4ed7a3  scripts/build_charts_v1_45.py
+762c0809c30fb938d4122e87fc1c8f819ea06baed6ef329d9c97fb0705e17538  scripts/build_paper_v1_45.py
+8f25e6499d6fb83d5230cbd822f543026964c4b42923ac41f2786c7ba5683f2e  papers/v1_45/made_up_texts_v1_45.py
+909730a318bb3eca983380c5edc0b2bb1a4240d03dc7128a6eea1c740f4b5065  papers/v1_45/test_texts_v1_45.py
+```
+
+**If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
+
+**Effect on the question, the data, the rules and the scorers:** none.
