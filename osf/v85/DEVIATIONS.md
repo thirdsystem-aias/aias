@@ -57,3 +57,58 @@ c03bff70cb1dab36fcf79b6724a9ec25bfc0551e3e31ff1e23d1a67fc06e978c  papers/v0_85/t
 **Effect on the question, the lines, the ideas, the questions, the rules and the scorers:** none.
 
 **Public before the first call.** The files stay with the author until the paper is published.
+
+## Entry 3 (after the first call and before the score, December 25, 2026): corrections of the texts of Entry 2
+
+**What.** Another session of the same AI model that wrote the texts of Entry 2 read them as a critic, on made-up results of every ending. It corrected them while the answers were being collected. It opened, counted and listed no answer. This entry was made at 10:43 US Central on December 25, 2026, and no score existed.
+
+**Why now.** Some sentences were untrue for some results. After the score, a correction could be steered by the result.
+
+**A. Figures, layout and grammar, which Entry 2 allows.**
+
+1. *Counts that were wrong in some cases.* The three models "were each asked" the 568 questions, where the paper said that they answered them. A line rests on "at most" 12 answers, and the line itself on at most six. The count of owners named most is by line, since a line has two ideas. The report's lines that "gain nothing" are now "no gain, or a loss".
+2. *Categories left out.* "It changes without cars, hotels and spirits" could mean all three at once. The rule leaves out one at a time, and the text now says so.
+3. *Time.* A collection of under 45 minutes would have been printed as "about one hour". It is now given in minutes, from the first call to the last.
+4. *Rounding.* Paper and report say that a printed difference can be one point off.
+5. *Layout.* The paper's table of categories says which figures are percentages and which are points. The figures at the right of the chart have a heading.
+6. *Grammar.* Three places where "line" or "sentence" pointed to the wrong thing, and two models that differ from the average, are worded clearly. A figure below zero is called a difference, where it was called a gain. The bar of ten points is said to be three times the usual share only when it is added to that share.
+7. *Voice.* The site text says "we", as all texts of Third System now do. It said "I". Paper and report had no such place, apart from the paper's registered statement of interests, which stays.
+8. *Dates.* Paper, report and site text now say that some wording was corrected before the score, without sight of any answer.
+
+**B. Sentences that say less than before.** Entry 2 doesn't list this kind of change by name. It rules out stronger sentences, and none of these is stronger.
+
+1. *Confirmed, with the middle line under the bar.* The texts said that a minority of lines carries the average. The figures only show that fewer than half of the lines reach the bar, and the texts now say that. The titles of the report and the site text then say "some brands".
+2. *Confirmed.* The paper said that two readings beside the label "narrow this a little". That is untrue if neither gives a clear result. It now says that they can't settle it.
+3. *Falsified.* The titles said "little more". A gain of eight points would be large for a small brand, so they now say "under ten points more". "Its result fits that advice" is out of the paper. The site text said that the test "failed", which could be read as a broken test, and now says "is falsified".
+4. *Falsified.* The sentence that a model can know a line and still not recommend the brand appears only if there are such lines. It now gives their number and speaks of a gain under ten points.
+5. *Known lines.* If no known line has a lift under ten points, the texts say so, and the sentence on two different jobs or matters is left out of the paper and the report.
+6. *Averages.* The report speaks of the brands "on average", where it seemed to promise something about the reader's own brand. The paper's discussion and the site text say so too.
+7. *Falsified.* The paper's discussion gave "about one answer of twenty" as if the answers had shown it. It comes from the made-up model of the registration, and the text now says so.
+8. *The method.* The models "are asked to recommend" a brand. Lines "were expected" to be near their ceiling. The ideas follow their rule on extra facts by intention. The reading for practice "follows" the registered one, since the paper adds words of its own.
+
+**Left as it was.** After FALSIFIED with an interval above zero, the texts say "if at all" or "if anything" and also "There is a gain, and it's under ten points." The registered sentences do the same. Taking the first words out would make the texts firmer, so they stay.
+
+**The registered sentences of §6** are the same, word for word. No condition of a label and no figure of the scorer is touched.
+
+**Tests.** The 504 made-up result files and 14 sets of made-up answers of Entry 2 pass again, with three new tests for the points above.
+
+**SHA-256 of the files, which replace those of Entry 2**
+
+```
+3fa32385bfbcaa6aec6e0580bd7ccf12aeb79a9a63ee1e8825b43ff8dd875465  papers/v0_85/values_v0_85.py
+1b368078fd48bb9422910179d4857d7cb80339dd238ffec9c27a9df56302353d  papers/v0_85/texts_v0_85.py
+9e91b14ee4804450ff9cfbea6e3f7993b3c8fb3329bb9e3986abe92ebc55ce0c  papers/v0_85/v0_85_paper_template.md
+0f8848eec5b9d58d3a5e92cfdedb33e8771686388ba9ffdc33a2ec74a036926a  papers/v0_85/fill_paper_v0_85.py
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v0_85/tables_as_tabular.lua
+8941e8d96113c92f89664da75f03af36dc8c2abf0732d55d8c7b566d6d184f4e  reports/brief_v0_85_content.py
+4061a309e34b4e6d0483f96bd1c23445d4994276001d3b7b968dbb399918a9f4  reports/build_brief_v0_85.py
+60f7b8809acda052b3ace7795ef3dc56f84f8cd846e114a47b1bcf2949fddea3  scripts/site_v0_85.py
+f5ab5378b46a7f49f8ec9c32756afc6d3a3b58fce90d6392031e18e622b664c4  scripts/build_charts_v0_85.py
+9020c3d1f8a174206520bfe83029ddf96639c9f0189590412bea075a1a70734d  scripts/build_paper_v0_85.py
+122c30449703dafdc1dee1b1b17a8566dfba1779bf2ab330cd6fa5e34c000c8c  papers/v0_85/made_up_v0_85.py
+94d583c5a5dc9ae1fe6b0848a82af118b4f808a8979e15a0baf69b5a1d942190  papers/v0_85/test_texts_v0_85.py
+```
+
+Of these, 5 are unchanged: `fill_paper_v0_85.py`, `tables_as_tabular.lua`, `build_brief_v0_85.py`, `build_paper_v0_85.py`, `made_up_v0_85.py`.
+
+**Effect on the question, the lines, the ideas, the questions, the rules and the scorers:** none.
