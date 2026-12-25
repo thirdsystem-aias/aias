@@ -1,6 +1,7 @@
 """made_up_v0_87.py -- made-up AIs with known habits, through the study's own statistics. No real answer is read.
 
-python3 made_up_v0_87.py 400     writes prereg/power_v0_87.json
+python3 made_up_v0_87.py 300            writes prereg/power_v0_87.json
+python3 made_up_v0_87.py --sketch 300   the rule that was given up: the gap to the average of the type
 The numbers of brands, types and situations are the study's. How famous brands are and how strong a habit is are chosen here.
 """
 import json
@@ -81,5 +82,20 @@ def main(n):
     (K.PREREG / "power_v0_87.json").write_text(json.dumps({"worlds": n, "seed": K.SEED, "parameters": WORLDS, "chances": out}, indent=1) + "\n")
 
 
+def sketch(n):
+    """The first rule, for the record: the brand's lift less the average lift of the whole type."""
+    T = types("types_v0_87.csv")
+    for i, name in enumerate(("a type wins a few situations clearly, fame very uneven", "three brands of a type share a product fact")):
+        R, passed = np.random.default_rng([K.SEED, 99, i]), 0
+        for _ in range(n):
+            v = []
+            for rate, t in world(WORLDS[name], T, R).values():
+                L, M = O.lift(rate), O.mates(t)
+                g = [L[h, b, s] - L[h, M[b], s].mean() for h, b, s, *_ in O.finds(rate, t)]
+                v += [np.mean(g)] if len(g) >= K.MIN_PICKS else []
+            passed += O.side(O.interval(v)) == "OWNED"
+        print(name, "passed", passed, "of", n)
+
+
 if __name__ == "__main__":
-    main(int(sys.argv[1]))
+    sketch(int(sys.argv[2])) if sys.argv[1] == "--sketch" else main(int(sys.argv[1]))
