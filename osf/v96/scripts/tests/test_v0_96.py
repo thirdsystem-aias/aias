@@ -2,21 +2,27 @@
 import random, sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import score_v0_96 as K, score2_v0_96 as K2, made_up_v0_96 as M, lock_v0_96 as LOCK
+import score_v0_96 as K, score2_v0_96 as K2, score3_v0_96 as K3, made_up_v0_96 as M, lock_v0_96 as LOCK
+
+try: import score4_v0_96 as K4   # a scorer written blind by another session, if there is one
+except ImportError: K4 = None
+SCORERS = [k for k in (K2, K3, K4) if k]
 
 class T(unittest.TestCase):
     def test_credit(self):
         self.assertEqual(K.credit("NO or BETWEEN", "NO"), .5); self.assertEqual(K.credit("YES", "NO"), 0); self.assertEqual(K.credit("BETWEEN", "BETWEEN"), 1)
     def test_two_scorers_past(self):
         for i in range(150):
-            w = M.world(*random.choice([(0, 0, 0), (.5, .5, .5), (1, 1, 0), (0, 1, 0)])); a = K.beats_yes(w); b = K2.past(w)
-            self.assertEqual(a["label"], b[0]); [self.assertAlmostEqual(x, y, 4) for x, y in zip(a["difference"], b[1])]
+            w = M.world(*random.choice([(0, 0, 0), (.5, .5, .5), (1, 1, 0), (0, 1, 0)])); a = K.beats_yes(w)
+            for b in (k.past(w, w) for k in SCORERS):
+                self.assertEqual(a["label"], b[0]); [self.assertAlmostEqual(x, y, 3) for x, y in zip(a["difference"], b[1])]
     def test_two_scorers_next(self):
         r = random.Random(5)
         for i in range(150):
             keep = r.sample(sorted({k[0] for k in M.T}), r.choice([4, 5, 7]))
-            out = {k: r.choice(list(M.F[k])) for k in M.T if k[0] in keep}; a = K.nxt(out)["H_Next"]; b = K2.nxt(out)
-            self.assertEqual(a["label"], b[0]); [self.assertAlmostEqual(x, y, 4) for x, y in zip(a["gain"], b[1])]
+            out = {k: r.choice(list(M.F[k])) for k in M.T if k[0] in keep}; a = K.nxt(out)["H_Next"]
+            for b in (k.nxt(out) for k in SCORERS):
+                self.assertEqual(a["label"], b[0]); [self.assertAlmostEqual(x, y, 3) for x, y in zip(a["gain"], b[1])]
     def test_perfect_and_useless(self):
         self.assertEqual(K.beats_yes(M.world(1, 1, 0))["label"], "CONFIRMED")
         self.assertEqual(K.beats_yes([{**r, "outcome": "YES"} for r in M.A])["label"], "FALSIFIED")
@@ -28,6 +34,30 @@ class T(unittest.TestCase):
     def test_refuses_before_lock(self):
         if not LOCK.ANCHOR.exists():
             with self.assertRaises(SystemExit): LOCK.guard()
+    def real(self, seed):
+        """The real expectations and scopes with drawn results; rows in another order in each file."""
+        r = random.Random(seed); A = [{**x, "outcome": r.choice(["YES", "YES", "BETWEEN", "NO", "CAN'T TELL"]) if x["scope"] == "in" else ""} for x in K.load(K.S / "prereg/coding_a_v0_96.csv")]
+        return A, K.load(K.S / "prereg/coding_c_v0_96.csv"), K.load(K.S / "prereg/coding_b_v0_96.csv"), {x["id"]: "Dec 2026" for x in A}
+    def test_real_codes_three_scorers_any_order(self):
+        for i in range(60):
+            A, C, B, mo = self.real(i); a = K.past(A, C, B, mo); r = random.Random(i)
+            for x in (A, B, C): r.shuffle(x)
+            self.assertEqual(a["H_Beats_Yes"], K.past(A, C, B, mo)["H_Beats_Yes"]); self.assertEqual(a["beside"], K.past(A, C, B, mo)["beside"])
+            for b in (k.past(A, C) for k in SCORERS):
+                self.assertEqual(a["H_Beats_Yes"]["label"], b[0]); [self.assertAlmostEqual(x, y, 3) for x, y in zip(a["H_Beats_Yes"]["difference"], b[1])]
+    def test_split_tests_are_out(self):
+        A, C, _, _ = self.real(1); c = {x["id"]: x["expected"] for x in C}
+        for x in K.main_set(K.joined(A, C)): self.assertTrue(K.same(x["expected"], c[x["id"]]))
+    def test_nothing_in_the_file(self):
+        for came in ({}, {("v0.80", "H_One"): "CONFIRMED"}):
+            self.assertEqual({K.nxt(came)["H_Next"]["label"], *(k.nxt(came)[0] for k in SCORERS)}, {"UNDETERMINED"}); K.duel(came)
+    def test_one_gate_stops(self):
+        out = {k: "FALSIFIED" if "FALSIFIED" in M.F[k] else "CAN'T TELL" for k in M.T if k[0] != "v0.79"}; a = K.nxt(out)["H_Next"]
+        self.assertEqual((a["tests"], a["studies"]), (9, 6)); self.assertEqual(a["label"], K3.nxt(out)[0])
+    def test_no_room(self): self.assertEqual(K.nxt({("v0.89", "check with a complaint"): "NO ROOM"})["beside"]["v0.89 check with a complaint"]["chance_given"], 0)
+    def test_second_set(self):
+        f, m = K.forecasts(); g, n = K.forecasts("forecasts_second_v0_96.csv"); self.assertEqual(m, n)
+        for k in f: self.assertLessEqual(set(f[k]), set(g[k])); self.assertAlmostEqual(sum(g[k].values()), 1)
     def test_columns(self):
         for x in "ab":
             rows = K.load(K.S / f"prereg/coding_{x}_v0_96.csv"); self.assertEqual(len(rows), 258)

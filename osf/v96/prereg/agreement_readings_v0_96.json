@@ -1,0 +1,111 @@
+{
+ "tests": 258,
+ "same": 245,
+ "share": 0.95,
+ "kappa": 0.915,
+ "main_set_first_alone": 80,
+ "main_set_second_alone": 80,
+ "main_set": 78,
+ "studies": 30,
+ "other_than_a_plain_yes": 33,
+ "new": 54,
+ "left_out_of_the_main_set": [
+  "t004 v0.20 Type2 emergence",
+  "t023 v0.23 ConglomeratePortfolio",
+  "t041 v0.28 Disc Recognition",
+  "t069 v0.37 IL Consistency"
+ ],
+ "all_differences": [
+  {
+   "id": "t004",
+   "study": "v0.20",
+   "test": "Type2 emergence",
+   "first": "NONE",
+   "second": "YES"
+  },
+  {
+   "id": "t023",
+   "study": "v0.23",
+   "test": "ConglomeratePortfolio",
+   "first": "YES",
+   "second": "DIRECTION"
+  },
+  {
+   "id": "t031",
+   "study": "v0.26",
+   "test": "PV Pooled",
+   "first": "DIRECTION",
+   "second": "NONE"
+  },
+  {
+   "id": "t035",
+   "study": "v0.27",
+   "test": "CV3 Profound",
+   "first": "NONE",
+   "second": "YES"
+  },
+  {
+   "id": "t036",
+   "study": "v0.27",
+   "test": "CV3 SOM",
+   "first": "NONE",
+   "second": "YES"
+  },
+  {
+   "id": "t037",
+   "study": "v0.27",
+   "test": "CV3 Discriminant",
+   "first": "NONE",
+   "second": "DIRECTION"
+  },
+  {
+   "id": "t041",
+   "study": "v0.28",
+   "test": "Disc Recognition",
+   "first": "NONE",
+   "second": "BETWEEN"
+  },
+  {
+   "id": "t049",
+   "study": "v0.31",
+   "test": "CPC CrossCategory",
+   "first": "NONE",
+   "second": "DIRECTION"
+  },
+  {
+   "id": "t060",
+   "study": "v0.34",
+   "test": "Phantom Temporal Persistence",
+   "first": "NONE",
+   "second": "DIRECTION"
+  },
+  {
+   "id": "t069",
+   "study": "v0.37",
+   "test": "IL Consistency",
+   "first": "BETWEEN",
+   "second": "DIRECTION"
+  },
+  {
+   "id": "t077",
+   "study": "v0.41",
+   "test": "Phantom LongPersistence",
+   "first": "NONE",
+   "second": "DIRECTION"
+  },
+  {
+   "id": "t084",
+   "study": "v1.8",
+   "test": "GradedRecognition",
+   "first": "NONE",
+   "second": "YES"
+  },
+  {
+   "id": "t180",
+   "study": "v1.28",
+   "test": "H35 IL CueType",
+   "first": "NONE",
+   "second": "DIRECTION"
+  }
+ ]
+}

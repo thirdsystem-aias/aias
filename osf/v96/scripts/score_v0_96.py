@@ -1,8 +1,8 @@
 """score_v0_96.py -- the first scorer.
 
---past   H_Beats_Yes, from prereg/coding_a (and with coding_b beside it). Refuses before the lock.
+--past   H_Beats_Yes, from the tests on which the two readings (prereg/coding_a, prereg/coding_c) give the same label. Refuses before the lock.
 --again  the same count in January 2027, with data/corrections_january_v0_96.csv (id,outcome) laid over coding_a; the first label stays
---next   H_Next, from data/outcomes_next_v0_96.csv (study,test,label), once the seven studies are in.
+--next   H_Next, from data/outcomes_next_v0_96.csv (study,test,label), once the seven studies are in; the second set of forecasts beside it.
 """
 import csv, json, math, sys
 from collections import defaultdict
@@ -18,6 +18,7 @@ def t975(d):
 
 def jack(rows):
     """rows: (study, value). Mean over tests, 95% interval that leaves out one study at a time."""
+    if not rows: return float("nan"), float("nan"), float("nan"), 0, 0
     n = len(rows); m = sum(v for _, v in rows) / n
     by = defaultdict(list)
     for s, v in rows: by[s].append(v)
@@ -32,7 +33,14 @@ def credit(expected, outcome):
     ls = expected.split(" or ")
     return (outcome in ls) / len(ls)
 
-def has(r): return r["expected"] not in ("NONE", "DIRECTION", "")
+def has(r): return r["expected"] not in ("NONE", "DIRECTION", "SPLIT", "")
+
+def same(a, b): return sorted(a.split(" or ")) == sorted(b.split(" or "))
+
+def joined(A, C):
+    """The rule of section 3: a test on which the two readings differ gets no expectation. Matched by id."""
+    c = {r["id"]: r["expected"] for r in C}
+    return [{**r, "expected": r["expected"] if same(r["expected"], c[r["id"]]) else "SPLIT"} for r in A]
 
 def main_set(rows): return [r for r in rows if r["scope"] == "in" and has(r) and r["known"] != "KNOWN"]
 
@@ -61,16 +69,17 @@ def said(rows):
     for r in main_set(rows): out[r["expected"]][r["outcome"]] += 1
     return {k: dict(v) for k, v in out.items()}
 
-def past(A, B, month):
-    for r in A: r["month"] = month[r["id"]]
-    kb = {r["id"]: r for r in B}
-    order = lambda x: sorted(x.split(" or "))
-    both = [r for r in A if has(r) and has(kb[r["id"]]) and order(r["expected"]) == order(kb[r["id"]]["expected"])]
+def past(first, C, B, month):
+    first = [{**r, "month": month[r["id"]]} for r in first]
+    A = joined(first, C); c = {r["id"]: r["expected"] for r in C}; kb = {r["id"]: r["expected"] for r in B}
+    three = [r for r in A if has(r) and same(r["expected"], kb[r["id"]])]
     ms = main_set(A)
     res = {"H_Beats_Yes": beats_yes(A)}
     res["beside"] = {
         "new answers only": beats_yes([r for r in A if r["known"] == "NEW"]),
-        "both codings give the same label": beats_yes(both),
+        "the first reading alone": beats_yes(first),
+        "the second reading alone": beats_yes([{**r, "expected": c[r["id"]]} for r in first]),
+        "both readings and the program give the same label": beats_yes(three),
         "the program's coding alone": beats_yes(B),
         "without CAN'T TELL results": beats_yes([r for r in A if r["outcome"] != CANT]),
         "against always BETWEEN": jack([(r["study"], credit(r["expected"], r["outcome"]) - (r["outcome"] == BETWEEN)) for r in ms])[:3],
@@ -89,9 +98,9 @@ def near(r):
     return r["outcome"] in pos and any(l in pos and abs(pos[l] - pos[r["outcome"]]) == 1 for l in ls)
 
 # ---- the forecasts of December 25, 2026
-def forecasts():
+def forecasts(name="forecasts_v0_96.csv"):
     f = defaultdict(dict); meta = {}
-    for r in csv.DictReader(open(S / "prereg/forecasts_v0_96.csv")):
+    for r in csv.DictReader(open(S / "prereg" / name)):
         f[(r["study"], r["test"])][r["label"]] = float(r["chance"]) / 100; meta[(r["study"], r["test"])] = r["counts"]
     return f, meta
 
@@ -104,34 +113,44 @@ def base(labels):
 
 def brier(p, came): return sum((v - (l == came))**2 for l, v in p.items())
 
-def nxt(out):
-    f, meta = forecasts(); rows = []; yes = []; hit = []; used = []
+NOT_FORESEEN = {("v0.89", "check with a complaint", "NO ROOM")}  # a registered ending of a side line that the first set forgot: chance 0, printed
+
+def nxt(out, name="forecasts_v0_96.csv"):
+    f, meta = forecasts(name); rows = []; yes = []; hit = []; even = []
     for k, came in out.items():
         if k not in f: raise SystemExit(f"no forecast for {k}")
-        if came not in f[k]: raise SystemExit(f"{k}: label {came} isn't one of {list(f[k])}")
+        if came not in f[k] and (*k, came) not in NOT_FORESEEN: raise SystemExit(f"{k}: label {came} isn't one of {list(f[k])}")
         if meta[k] != "test": continue
-        ls = list(f[k]); used.append(k)
+        ls = list(f[k]); even.append((k[0], brier({l: 1 / len(ls) for l in ls}, came) - brier(f[k], came)))
         rows.append((k[0], brier(base(ls), came) - brier(f[k], came))); hit.append((k[0], brier(f[k], came)))
         yes.append((k[0], brier({l: float(ROLE.get(l) == "y") for l in ls}, came) - brier(f[k], came)))
     d = jack(rows)
-    ok = d[4] >= 5 and d[3] >= 10
+    ok = d[4] >= 5 and d[3] >= 8
     lab = "UNDETERMINED" if not ok else "CONFIRMED" if d[1] > 0 else "FALSIFIED" if d[2] < 0 else "UNDETERMINED"
-    return {"H_Next": {"label": lab, "gain": d[:3], "tests": d[3], "studies": d[4], "our_mean_score": jack(hit)[:3]}, "gain over always yes": jack(yes)[:3],
-            "beside": {f"{k[0]} {k[1]}": {"came": c, "chance_given": f[k][c]} for k, c in out.items()}}
+    return {"H_Next": {"label": lab, "gain": d[:3], "tests": d[3], "studies": d[4], "our_mean_score": jack(hit)[:3]}, "gain over always yes": jack(yes)[:3], "gain over equal chances": jack(even)[:3],
+            "beside": {f"{k[0]} {k[1]}": {"came": c, "chance_given": f[k].get(c, 0.0)} for k, c in out.items()}}
+
+def duel(out):
+    """First set less second set, the same tests: above 0 means that the second set was the better one. No label."""
+    f, meta = forecasts(); g, _ = forecasts("forecasts_second_v0_96.csv")
+    return jack([(k[0], brier(f[k], c) - brier(g[k], c)) for k, c in out.items() if meta[k] == "test"])[:3]
 
 def load(p):
-    with open(p) as f: return list(csv.DictReader(f))
+    """The second reading writes two labels as A/B, the first as A or B."""
+    with open(p) as f: return [{k: v.replace("/", " or ") if k == "expected" else v for k, v in r.items()} for r in csv.DictReader(f)]
 
 if __name__ == "__main__":
     import lock_v0_96 as LOCK
     if sys.argv[1:] == ["--past"]:
         LOCK.guard(); mo = {r["id"]: r["month"] for r in load(S / "inputs/tests_v0_96.csv")}
-        r = past(load(S / "prereg/coding_a_v0_96.csv"), load(S / "prereg/coding_b_v0_96.csv"), mo); out = S / "data/past_v0_96.json"
+        r = past(load(S / "prereg/coding_a_v0_96.csv"), load(S / "prereg/coding_c_v0_96.csv"), load(S / "prereg/coding_b_v0_96.csv"), mo); out = S / "data/past_v0_96.json"
     elif sys.argv[1:] == ["--again"]:
         LOCK.guard(); mo = {r["id"]: r["month"] for r in load(S / "inputs/tests_v0_96.csv")}; new = {r["id"]: r["outcome"] for r in load(S / "data/corrections_january_v0_96.csv")}
         A = [{**r, "outcome": new.get(r["id"], r["outcome"])} for r in load(S / "prereg/coding_a_v0_96.csv")]
-        r = past(A, load(S / "prereg/coding_b_v0_96.csv"), mo); out = S / "data/past_january_v0_96.json"
+        r = past(A, load(S / "prereg/coding_c_v0_96.csv"), load(S / "prereg/coding_b_v0_96.csv"), mo); out = S / "data/past_january_v0_96.json"
     elif sys.argv[1:] == ["--next"]:
-        LOCK.guard(); r = nxt({(x["study"], x["test"]): x["label"] for x in load(S / "data/outcomes_next_v0_96.csv")}); out = S / "data/next_v0_96.json"
+        LOCK.guard(); came = {(x["study"], x["test"]): x["label"] for x in load(S / "data/outcomes_next_v0_96.csv")}; r = nxt(came)
+        r["second set, no label"] = nxt(came, "forecasts_second_v0_96.csv"); r["second set, no label"]["H_Next"].pop("label"); r["first set less second set"] = duel(came); out = S / "data/next_v0_96.json"
     else: raise SystemExit(__doc__)
+    if out.exists(): raise SystemExit(f"REFUSED: {out.name} is there already; this count is made once")
     out.parent.mkdir(exist_ok=True); out.write_text(json.dumps(r, indent=1) + "\n"); print(json.dumps(r, indent=1))

@@ -1,90 +1,96 @@
 {
  "past": {
   "knows nothing: results come as in the whole list": {
-   "difference": -0.13683125000000002,
+   "difference": -0.1369935897465,
    "CONFIRMED": 0.0,
-   "UNDETERMINED": 1.2,
-   "FALSIFIED": 98.8
+   "UNDETERMINED": 1.6,
+   "FALSIFIED": 98.4
   },
   "the same, and results of one study go together": {
-   "difference": -0.13787812500000002,
+   "difference": -0.13651602563700002,
    "CONFIRMED": 0.0,
-   "UNDETERMINED": 3.5,
-   "FALSIFIED": 96.5
+   "UNDETERMINED": 3.8,
+   "FALSIFIED": 96.2
   },
   "right a little more often, 1 in 5 known": {
-   "difference": -0.0421125,
+   "difference": -0.0395897435955,
    "CONFIRMED": 0.6,
-   "UNDETERMINED": 34.4,
-   "FALSIFIED": 65.0
+   "UNDETERMINED": 37.4,
+   "FALSIFIED": 62.0
   },
   "1 in 3 known": {
-   "difference": 0.017059374999999998,
-   "CONFIRMED": 5.2,
-   "UNDETERMINED": 68.5,
-   "FALSIFIED": 26.4
+   "difference": 0.0194455128385,
+   "CONFIRMED": 5.5,
+   "UNDETERMINED": 69.1,
+   "FALSIFIED": 25.4
   },
   "half known": {
-   "difference": 0.09986875,
-   "CONFIRMED": 37.7,
-   "UNDETERMINED": 60.3,
-   "FALSIFIED": 2.0
+   "difference": 0.0988942307805,
+   "CONFIRMED": 36.6,
+   "UNDETERMINED": 60.9,
+   "FALSIFIED": 2.5
   },
   "half known, and results of one study go together": {
-   "difference": 0.100078125,
-   "CONFIRMED": 37.1,
-   "UNDETERMINED": 61.4,
-   "FALSIFIED": 1.5
+   "difference": 0.09618269231099999,
+   "CONFIRMED": 33.6,
+   "UNDETERMINED": 64.2,
+   "FALSIFIED": 2.2
+  },
+  "2 in 3 known": {
+   "difference": 0.1787307692235,
+   "CONFIRMED": 84.4,
+   "UNDETERMINED": 15.6,
+   "FALSIFIED": 0.0
   },
   "knows when it's a yes, and nothing else": {
-   "difference": -0.140478125,
+   "difference": -0.13376602564,
    "CONFIRMED": 0.0,
-   "UNDETERMINED": 1.1,
-   "FALSIFIED": 98.9
+   "UNDETERMINED": 1.9,
+   "FALSIFIED": 98.1
   },
   "knows when it isn't a yes, 1 in 3": {
-   "difference": 0.022631250000000002,
-   "CONFIRMED": 5.5,
-   "UNDETERMINED": 70.8,
-   "FALSIFIED": 23.7
+   "difference": 0.017589743596,
+   "CONFIRMED": 6.0,
+   "UNDETERMINED": 68.0,
+   "FALSIFIED": 26.1
   },
   "knows when it isn't a yes, half": {
-   "difference": 0.100853125,
-   "CONFIRMED": 37.9,
+   "difference": 0.09786858975200001,
+   "CONFIRMED": 36.8,
    "UNDETERMINED": 60.9,
-   "FALSIFIED": 1.2
+   "FALSIFIED": 2.4
   }
  },
  "next": {
   "as our chances say": {
-   "gain": 0.30343132773800024,
-   "CONFIRMED": 42.4,
-   "UNDETERMINED": 57.6,
-   "FALSIFIED": 0.1
+   "gain": 0.3067799366174999,
+   "CONFIRMED": 44.4,
+   "UNDETERMINED": 55.6,
+   "FALSIFIED": 0.0
   },
   "as our chances say, but surer than we are": {
-   "gain": 0.3981411865385,
-   "CONFIRMED": 65.8,
-   "UNDETERMINED": 34.2,
+   "gain": 0.4006574096534998,
+   "CONFIRMED": 65.7,
+   "UNDETERMINED": 34.4,
    "FALSIFIED": 0.0
   },
   "as our chances say, but we're too sure": {
-   "gain": 0.18633767858400027,
-   "CONFIRMED": 21.4,
-   "UNDETERMINED": 78.5,
-   "FALSIFIED": 0.1
+   "gain": 0.19301150251199978,
+   "CONFIRMED": 22.0,
+   "UNDETERMINED": 77.7,
+   "FALSIFIED": 0.3
   },
   "half of the studies ignore our chances": {
-   "gain": -0.001218269063499997,
-   "CONFIRMED": 5.0,
-   "UNDETERMINED": 91.0,
-   "FALSIFIED": 4.0
+   "gain": -0.00011264405799999967,
+   "CONFIRMED": 6.2,
+   "UNDETERMINED": 89.6,
+   "FALSIFIED": 4.2
   },
   "as in the whole list": {
-   "gain": -0.3071704061194994,
-   "CONFIRMED": 0.1,
-   "UNDETERMINED": 64.2,
-   "FALSIFIED": 35.8
+   "gain": -0.3027305002239998,
+   "CONFIRMED": 0.0,
+   "UNDETERMINED": 63.3,
+   "FALSIFIED": 36.7
   }
  }
 }

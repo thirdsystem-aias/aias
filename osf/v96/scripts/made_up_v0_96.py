@@ -1,13 +1,13 @@
 """made_up_v0_96.py -- what each made-up forecaster would get. Results are drawn at random; no real result is read.
 
-The forecasts and the studies are the real ones (coding_a). For H_Next the chances are the real ones. 2,000 worlds a row, seed 960001.
+The forecasts and the studies are the real ones (the tests on which the two readings agree). For H_Next the chances are the real ones. 2,000 worlds a row, seed 960001.
 """
 import json, random
 from collections import Counter
 import score_v0_96 as K
 R = random.Random(960001); N = 2000
 LAB = [K.YES, K.BETWEEN, K.NO, K.CANT]; W = [118, 42, 41, 27]
-A = K.main_set(K.load(K.S / "prereg/coding_a_v0_96.csv"))
+A = K.main_set(K.joined(K.load(K.S / "prereg/coding_a_v0_96.csv"), K.load(K.S / "prereg/coding_c_v0_96.csv")))
 
 def draw(): return R.choices(LAB, W)[0]
 
@@ -49,7 +49,7 @@ if __name__ == "__main__":
     out = {"past": {}, "next": {}}
     print("| Made-up forecaster | Lead over always yes, points | Conf. / undet. / fals., % |\n|---|---|---|")
     for n, a in [("knows nothing: results come as in the whole list", (0, 0)), ("the same, and results of one study go together", (0, 0, .5)),
-                 ("right a little more often, 1 in 5 known", (.2, .2)), ("1 in 3 known", (.33, .33)), ("half known", (.5, .5)), ("half known, and results of one study go together", (.5, .5, .5)),
+                 ("right a little more often, 1 in 5 known", (.2, .2)), ("1 in 3 known", (.33, .33)), ("half known", (.5, .5)), ("half known, and results of one study go together", (.5, .5, .5)), ("2 in 3 known", (.67, .67)),
                  ("knows when it's a yes, and nothing else", (.5, 0)), ("knows when it isn't a yes, 1 in 3", (0, .33)), ("knows when it isn't a yes, half", (0, .5))]:
         out["past"][n] = row(n, *a)
     print("| Results come | Gain | Conf. / undet. / fals., % |\n|---|---|---|")
