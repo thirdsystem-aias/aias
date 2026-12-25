@@ -109,7 +109,7 @@ Table: The registered rule. The bar of 0.90 is a judgment: a smaller gain is not
 
 ## 2.4 What the test can detect
 
-Table: Made-up models, from the registration. The last three columns are percentages of 1,000 made-up studies.
+Table: Made-up models, from the registration. The last three columns are percentages of 1,000 made-up studies. Figures are rounded from the registered file. The registration's own table prints 0.91 for the 0.92 and 28 for the 29.
 
 | Made-up models | Figure | Confirmed | Undetermined | Falsified |
 |:---------------------------------------------------|---:|---:|---:|---:|
@@ -119,7 +119,7 @@ In the third row the two sets are of one kind, and by chance one of them has mor
 
 ## 2.5 Order of events
 
-The registration and the scripts were locked at a public tag before the scoring. The text of this paper for every possible result was written on 25 December 2026, before the score. A program filled in the figures and chose the sentences. The scorer ran once, and two other scoring programs had to agree. One of them was written from the registration alone.
+The registration and the scripts were locked at a public tag before the scoring. The text of this paper for every possible result was written on 25 December 2026, before the score. A program filled in the figures and chose the sentences. The scorer ran once, and two other scoring programs had to agree. Another session of the same AI model wrote one of them from the registration alone. It read one word of the text in another way, and the registration and that program were corrected before the lock. What was corrected in this paper after the score is listed in the study's log, Entry 3.
 
 This study is one of {{GROUP_N}} that began on the same day and make no new calls. Each has its own question and rule, and the results are not corrected for their number. {{>false_yes}} {{>shared}}
 

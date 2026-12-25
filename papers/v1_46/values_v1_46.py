@@ -16,9 +16,10 @@ BAR, LOSS, MIN_CATEGORIES = .90, .03, 6
 NAMES = {"GRO": "Grocery", "QSR": "Fast food", "APR": "Clothing and department stores", "PHA": "Pharmacies", "CVF": "Convenience and fuel", "FAS": "Luxury fashion", "v0.19": "High-end headphones", "v0.22": "Cars"}
 WAYS = {"share": "Share of answers", "first": "First name", "weight": "Weight by position", "mentions": "Share of mentions", "peranswer": "Share within each answer", "rank": "Rank in the answer", "odds": "Odds against the category"}
 MODELS = ["Claude Fable 5.2", "GPT-6 Astra", "Gemini 4 Argon", "Gemini 4 Carbon"]
-SIDES = {**{f"without {c}": "without " + n[0].lower() + n[1:] for c, n in NAMES.items()}, "without headphones and cars": "without headphones and cars together", "brands from 0%": "with every brand named at least once", "brands from 10%": "with brands from 10%"}
+SIDES = {**{f"without {c}": "without " + n[0].lower() + n[1:] for c, n in NAMES.items()}, "without headphones and cars": "without headphones and cars together", "brands from 0%": "with every brand on the lists", "brands from 10%": "with brands from 10%"}
 ADDED = {"n_apart": "categories in which the two sets differ by two standard errors or more in the number of listed brands an answer (section 6 of the registration)",
          "winner": "the way of counting that the rule of section 3 would pick in the six services", "elsewhere": "the variations whose figure lies on the other side of 0.90 than that of the test",
+         "n_bar": "categories in which the share of mentions moves at least 10% less", "named": "the variation with every brand named at least once, as section 4 of the registration describes it: posthoc/named_v1_46.json",
          "n_less": "categories in which the share of mentions moves less"}
 
 
@@ -69,7 +70,7 @@ class Result(T.Values):
         self.by_category()
         self.check()
         if self.h != "X":
-            self.main(), self.beside(), self.ways()
+            self.main(), self.beside(), self.named(), self.ways()
 
     def by_category(self):
         self.rows = []
@@ -103,6 +104,7 @@ class Result(T.Values):
         self.set("loss", loss, safe(100 * abs(loss), 1, (3, 0)), "main.separates, plain share less share of mentions")
         self.fewer = loss > LOSS + 1e-12
         self.set("n_less", None, T.of(sum(r["ratio"] < 1 for r in self.rows), self.n), ADDED["n_less"])
+        self.set("n_bar", None, T.of(sum(r["ratio"] <= BAR for r in self.rows), self.n), ADDED["n_bar"])
         a, b = self.rows[0], self.rows[-1]
         for k, r in (("top", a), ("bottom", b)):
             self.set(k, r["key"], r["name"].lower(), "by_category"), self.set(k + "_ratio", r["ratio"], fig(r["ratio"]), "by_category")
@@ -117,9 +119,18 @@ class Result(T.Values):
         self.no_figure = [n for n, x in self.sides if "ratio" not in x]                          # these lie on no side of the bar, so they are named apart
         self.elsewhere = [n for n, x in self.sides if "ratio" in x and (x["ratio"] <= BAR) != (self.m["ratio"] <= BAR)]
         self.set("no_figure", self.no_figure, "; ".join(self.no_figure), "beside")
-        self.set("elsewhere", self.elsewhere, "; ".join(self.elsewhere), ADDED["elsewhere"]), self.set("n_else", len(self.elsewhere), len(self.elsewhere), ADDED["elsewhere"]), self.set("n_sides", len(self.sides) - len(self.no_figure), T.count(len(self.sides) - len(self.no_figure)), "beside, those with a figure")
+        self.set("elsewhere", self.elsewhere, "; ".join(self.elsewhere), ADDED["elsewhere"]), self.set("n_else", len(self.elsewhere), T.count(len(self.elsewhere)), ADDED["elsewhere"]), self.set("n_sides", len(self.sides) - len(self.no_figure), T.count(len(self.sides) - len(self.no_figure)), "beside, those with a figure")
         t = self.v["beside"]["without headphones and cars"]
         self.set("tied", t.get("ratio"), "not available" if "ratio" not in t else f"{fig(t['ratio'])} ({fig(t['low'])} to {fig(t['high'])})", "beside, without headphones and cars")
+
+    def named(self):
+        """The scorer's row "brands from 0%" holds every brand of the lists, also those that no answer named. The registration speaks of brands named at least once. Worked out after the score."""
+        f = T.REG.parents[1] / "posthoc/named_v1_46.json"
+        self.has_named = not self.madeup and f.exists()
+        if self.has_named:
+            import json
+            x = json.loads(f.read_text(encoding="utf-8"))
+            self.set("named", x["ratio"], f"{fig(x['ratio'])} ({fig(x['low'])} to {fig(x['high'])})", ADDED["named"]), self.set("never", x["never_named"], x["never_named"], ADDED["named"]), self.set("listed", x["listed"], x["listed"], ADDED["named"])
 
     def ways(self):
         """The way that ran level in the choice, and all seven in the services by the rule of section 3."""

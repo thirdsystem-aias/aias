@@ -125,7 +125,7 @@ class Texts(unittest.TestCase):
             if res.h == "U":
                 self.assertEqual(X.why(res), c[0].split()[1].strip(","), c)
             for t in (paper, report, site):                               # one at a time, and never as if all were left out at once
-                self.assertEqual(f"in {len(res.elsewhere)} of the" in t, bool(res.elsewhere), c)
+                self.assertEqual(f"in {T.count(len(res.elsewhere))} of the" in t, bool(res.elsewhere), c)
             self.assertEqual("There's a small gain" in report, c[0] == "F small", c)
             self.assertEqual("It even moves more" in report, c[0] == "F more", c)
             self.assertEqual("More than the three points" in report or "more than the three points" in report, MAIN[c[0]][2] > 3, c)

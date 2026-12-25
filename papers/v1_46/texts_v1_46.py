@@ -32,8 +32,8 @@ WHY = {
 WHY_LESS = "The whole interval is below 1, so the share of mentions does move a little less."
 ALSO_PAIRS = "The share of mentions also tells apart too few pairs of brands."
 SMALL = {"less": "The whole interval is also below 1. The share of mentions therefore moves a little less than the plain share, by under 10%.", "more": "The whole interval is also above 1. The share of mentions therefore moves more than the plain share.", "": ""}
-SPREAD = "The share of mentions moves less in {{n_less}} categories. The figure is lowest for {{top}} ({{top_ratio}}) and highest for {{bottom}} ({{bottom_ratio}}). No category is a test by itself."
-MOVES = "On average over the categories, the plain share moves by {{move_share}} of the spread between brands, and the share of mentions by {{move_mentions}}."
+SPREAD = "The share of mentions moves less in {{n_less}} categories, and at least 10% less in {{n_bar}}. The figure is lowest for {{top}} ({{top_ratio}}) and highest for {{bottom}} ({{bottom_ratio}}). No category is a test by itself."
+MOVES = "By the geometric mean over the categories, the plain share moves by {{move_share}} of the spread between brands, and the share of mentions by {{move_mentions}}."
 LISTED = "**Where a gain can come from.** The two sets differ by two standard errors or more in the number of listed brands an answer names in {{n_apart}} categories. {{>listed_read}}"
 LISTED_READ = {
     "none": "Chance between questions is therefore enough to explain any gain, and more questions would be a cure too.",
@@ -57,6 +57,7 @@ SIDES = {
     True: "The figure stays on the same side of 0.90 in all {{n_sides}} variations.",
     False: "The figure lies on the other side of 0.90 in {{n_else}} of the {{n_sides}} variations: {{elsewhere}}. These figures carry no verdict.",
 }
+NAMED = "One row differs from the registration, which asks for every brand named at least once. The scorer took all {{listed}} brands on the lists, and {{never}} of them were in no answer. Without those the figure is {{named}}. This was found and worked out after the score."
 NO_FIGURE = "No figure can be worked out {{no_figure}}."
 FEW = "The rule asks for at least six categories, and {{n}} have five brands or more that reach 5%. The result is therefore undetermined, whatever the figures are. The scorer also works out figures from the categories that are left. They are in the public file of results, and this paper does not interpret them."
 
@@ -91,4 +92,4 @@ def blocks(res):
         return {**b, "few": FEW}
     return {**b, "main": MAIN[h], "why": WHY[why(res)] if h == "U" else "", "small": SMALL[small(res)] if h == "F" else "", "pairs": PAIRS[res.fewer], "also_pairs": ALSO_PAIRS if h == "U" and why(res) != "pairs" and res.fewer else "", "spread": SPREAD, "moves": MOVES,
             "listed": LISTED, "listed_read": LISTED_READ["none" if not res.n_apart else "all" if res.n_apart == res.n else "some"], "within": WITHIN, "within_read": WITHIN_READ[res.within + (", lower" if res.within == "level" and res.within_lower else "")], "within_pairs": WITHIN_PAIRS[res.within_fewer],
-            "seven": "" if not res.winner else SEVEN.get(res.winner, SEVEN["other"]), "sides": SIDES[not res.elsewhere] + (" " + NO_FIGURE if res.no_figure else ""), "d_small": D_SMALL[small(res)] if h == "F" else ""}
+            "seven": "" if not res.winner else SEVEN.get(res.winner, SEVEN["other"]), "sides": SIDES[not res.elsewhere] + (" " + NO_FIGURE if res.no_figure else "") + (" " + NAMED if res.has_named else ""), "d_small": D_SMALL[small(res)] if h == "F" else ""}

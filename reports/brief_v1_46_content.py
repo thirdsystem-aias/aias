@@ -27,7 +27,7 @@ NUMBERS = [("{{ratio_big}}", "", "How far share of mentions moves where share of
            ("{{less}}", "of {{n}}", "Categories in which share of mentions moves less", "No category is a test by itself")]
 NUMBERS_X = [("{{n}}", "of 8", "Categories with enough brands", "Our rule asks for six"), ("1,584", "", "Answers we counted again", "All public before this study"), ("2", "", "Sets of questions in each category", "Put to the same three AI models")]
 NOTES = ["We compare two sets of questions in each of eight categories, put to the same three AI models three times each, with web search off. The answers are from November and December 2026. We divide a brand's move by the spread between brands, so the two counts can be compared. Brands with 5% of answers or more are in.",
-         "The rules were public before the scoring: github.com/thirdsystem-aias/aias, tag v1.46-prereg-r1. This text was written for every possible result before that too, and a program filled in the numbers. It's one of {{GROUP_N}} studies that make no new calls. All are listed at osf.io/ec6wh, folder {{GROUP_FOLDER}}."]
+         "The rules were public before the scoring: github.com/thirdsystem-aias/aias, tag v1.46-prereg-r1. This text was written for every possible result before that too, and a program filled in the numbers. Later corrections are in the study's log, Entry 3. It's one of {{GROUP_N}} studies that make no new calls. All are listed at osf.io/ec6wh, folder {{GROUP_FOLDER}}."]
 
 FIG = " Set against the gaps between brands, share of mentions moves {{ratio}} times as much as share of answers. It could be {{ci}}, and our bar was 0.90."
 FOUND = {"C": "**Confirmed.**" + FIG, "F": "**Falsified.**" + FIG + " So a gain of 10% is ruled out.", "U": "**Undetermined.**" + FIG + " {0}"}
@@ -41,7 +41,7 @@ LISTED_END = {True: "In the others, chance between questions is enough to explai
 WITHIN = "**Another count.** Share within each answer ran level with share of mentions when we chose. Here its figure against share of answers is {{within}} ({{within_ci}}). "
 WITHIN_END = {"better": "It moved less than share of mentions.", "level": "The two are level again, by our 5% line.", "level, lower": "It moved a touch less, and by our 5% line the two are level again.", "worse": "It didn't do better than share of mentions."}
 WITHIN_FEWER = " It also tells apart over three points fewer pairs than share of answers."
-BY = "**Categories differ.** The figure is lowest for {{top}} ({{top_ratio}}) and highest for {{bottom}} ({{bottom_ratio}})."
+BY = "**Categories differ.** Share of mentions moves at least 10% less than share of answers in {{n_bar}}. The figure is lowest for {{top}} ({{top_ratio}}) and highest for {{bottom}} ({{bottom_ratio}})."
 ELSE = "**Some choices matter.** We ran the numbers {{n_sides}} other ways. The figure lies on the other side of our bar in {{n_else}} of them: {{elsewhere}}."
 FEW = "**Undetermined.** Only {{n}} of the eight categories have enough brands, and our rule asks for six. The figures from those that are left are public, and we draw nothing from them."
 ORDER = "**The order stays.** Share of mentions divides every brand in a set by the same number, so it can't change who's ahead of whom."

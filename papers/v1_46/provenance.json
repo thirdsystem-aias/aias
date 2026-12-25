@@ -1,0 +1,142 @@
+{
+ "made_up": false,
+ "outcome": "U",
+ "worked_out_here": {
+  "n_apart": "categories in which the two sets differ by two standard errors or more in the number of listed brands an answer (section 6 of the registration)",
+  "winner": "the way of counting that the rule of section 3 would pick in the six services",
+  "elsewhere": "the variations whose figure lies on the other side of 0.90 than that of the test",
+  "n_bar": "categories in which the share of mentions moves at least 10% less",
+  "named": "the variation with every brand named at least once, as section 4 of the registration describes it: posthoc/named_v1_46.json",
+  "n_less": "categories in which the share of mentions moves less"
+ },
+ "values": {
+  "bottom": {
+   "value": "v0.22",
+   "printed": "cars",
+   "source": "by_category"
+  },
+  "bottom_ratio": {
+   "value": 1.071058283379987,
+   "printed": "1.07",
+   "source": "by_category"
+  },
+  "ci": {
+   "value": [
+    0.727427682748656,
+    1.058121300327369
+   ],
+   "printed": "0.73 to 1.06",
+   "source": "main.low, main.high"
+  },
+  "elsewhere": {
+   "value": [
+    "without luxury fashion"
+   ],
+   "printed": "without luxury fashion",
+   "source": "the variations whose figure lies on the other side of 0.90 than that of the test"
+  },
+  "listed": {
+   "value": 156,
+   "printed": "156",
+   "source": "the variation with every brand named at least once, as section 4 of the registration describes it: posthoc/named_v1_46.json"
+  },
+  "move_mentions": {
+   "value": 0.43655662114366833,
+   "printed": "0.44",
+   "source": "by_category, move, geometric mean"
+  },
+  "move_share": {
+   "value": 0.4975972124436019,
+   "printed": "0.50",
+   "source": "by_category, move, geometric mean"
+  },
+  "n_apart": {
+   "value": 2,
+   "printed": "two of the eight",
+   "source": "categories in which the two sets differ by two standard errors or more in the number of listed brands an answer (section 6 of the registration)"
+  },
+  "n_bar": {
+   "value": null,
+   "printed": "three of the eight",
+   "source": "categories in which the share of mentions moves at least 10% less"
+  },
+  "n_else": {
+   "value": 1,
+   "printed": "one",
+   "source": "the variations whose figure lies on the other side of 0.90 than that of the test"
+  },
+  "n_less": {
+   "value": null,
+   "printed": "seven of the eight",
+   "source": "categories in which the share of mentions moves less"
+  },
+  "n_of": {
+   "value": 8,
+   "printed": "all eight",
+   "source": "main.categories"
+  },
+  "n_sides": {
+   "value": 11,
+   "printed": "eleven",
+   "source": "beside, those with a figure"
+  },
+  "named": {
+   "value": 0.8795780492948198,
+   "printed": "0.88 (0.73 to 1.06)",
+   "source": "the variation with every brand named at least once, as section 4 of the registration describes it: posthoc/named_v1_46.json"
+  },
+  "never": {
+   "value": 26,
+   "printed": "26",
+   "source": "the variation with every brand named at least once, as section 4 of the registration describes it: posthoc/named_v1_46.json"
+  },
+  "ratio": {
+   "value": 0.8773293142054087,
+   "printed": "0.88",
+   "source": "main.ratio"
+  },
+  "sep_mentions": {
+   "value": 0.5885961465005582,
+   "printed": "59%",
+   "source": "main.separates"
+  },
+  "sep_share": {
+   "value": 0.6004263914190385,
+   "printed": "60%",
+   "source": "main.separates"
+  },
+  "tied": {
+   "value": 0.8566239238406536,
+   "printed": "0.86 (0.66 to 1.11)",
+   "source": "beside, without headphones and cars"
+  },
+  "top": {
+   "value": "FAS",
+   "printed": "luxury fashion",
+   "source": "by_category"
+  },
+  "top_ratio": {
+   "value": 0.5243730397536801,
+   "printed": "0.52",
+   "source": "by_category"
+  },
+  "within": {
+   "value": 0.9684161286125698,
+   "printed": "0.97",
+   "source": "share_within_each_answer"
+  },
+  "within_ci": {
+   "value": [
+    0.8189052415552629,
+    1.1452238312406366
+   ],
+   "printed": "0.82 to 1.15",
+   "source": "share_within_each_answer"
+  },
+  "within_sep": {
+   "value": 0.5619924601542249,
+   "printed": "56%",
+   "source": "share_within_each_answer"
+  }
+ }
+}
