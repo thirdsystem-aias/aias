@@ -160,7 +160,8 @@ def score(raw, extra=(), g=None):
 def pts(iv):
     if iv[1] is None:
         return "no figure with an interval"
-    return f"{100 * iv[0]:+.0f} points, 95% interval {100 * iv[1]:+.0f} to {100 * iv[2]:+.0f}"
+    a, b, c = (round(100 * x) for x in iv)      # whole numbers, so that there is no "-0"
+    return f"{a:+d} points, 95% interval {b:+d} to {c:+d}"
 
 
 def outcome(v):
@@ -177,7 +178,7 @@ def outcome(v):
     t.append(f"**How often at all.** A competitor came up in {100 * v['level'][0]:.0f}% of the answers (95% interval {100 * v['level'][1]:.0f} to {100 * v['level'][2]:.0f}). By AI: " + ", ".join(f"{m} {100 * x:.0f}%" for m, x in v["level_by_model"].items())
              + ". By question: " + ", ".join(f"{100 * x:.0f}%" for x in v["level_by_question"].values()) + ".")
     t.append("**The gap.** By AI: " + ", ".join(f"{m} {100 * x:+.0f}" for m, x in v["by_model"].items()) + f". Questions that hope for a yes {100 * v['by_half'][0]:+.0f}, the others {100 * v['by_half'][1]:+.0f}. Against the same companies on both sides: {pts(v['same_pool'])}. The famous brands were named for the less known ones more often than for each other by {pts(v['leaders_apart'])}. "
-             f"Counting every mention, also of a merger or a warning: {pts(v['gap_any_mention'])}. Without hotels and investment firms, which the author's employer's group sells too: {pts(v['gap_without_hotels_and_investment_firms'])}. "
+             f"Counting every mention, also of a merger or a warning: {pts(v['gap_any_mention'])}. Without hotels and investment firms (registration, section 8): {pts(v['gap_without_hotels_and_investment_firms'])}. "
              f"Without the brands that serve some states only: {pts(v['gap_without_regional_brands'])}. With people's liking held the same: {100 * v['gap_with_liking_held']:+.0f}. With {v['names_added']} names added that were missing from our list: {pts(v['gap_with_the_names_added'])}. By kind of business: "
              + ", ".join(f"{k} {100 * x:+.0f}" for k, x in v["by_kind"].items()) + "." + (" The label changes without: " + ", ".join(v["label_changes_without"]) + "." if v["label_changes_without"] else ""))
     t.append(f"**Who gets the introduction.** Between a famous and a less known brand of the same kind, the famous one is named for the other more often than the reverse by {pts(v['uphill'])}. We expected this to be above zero before we asked. Named most often: " + ", ".join(f"{k} ({n})" for k, n in v["most_named"].items()) + ".")
