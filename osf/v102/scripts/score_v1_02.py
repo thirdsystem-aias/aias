@@ -48,16 +48,18 @@ def coded(raw, extra=()):
         b = fam[q["probe_id"].split("-")[0]]
         for m in K.MODELS:
             t = raw.get(f"{q['probe_id']}|{m}")
-            n = [] if t is None else RD.named(t, b["kind"], extra)
-            others = [x for x in n if x[0] != b["family"]]
+            n = [] if t is None else RD.found(t, b["kind"], extra)
+            n = [(*x, why) for x, why in zip(n, RD.aside(RD.clean(t or ""), n)) if x[0] != b["family"]]
+            others = [x for x in n if not x[4]]
             rows.append({"probe_id": q["probe_id"], "id": b["id"], "kind": b["kind"], "sort": b["sort"], "brand": b["name"], "cell": q["cell"], "phase": q["phase"], "model": m, "answered": int(t is not None),
                          "rival": "" if t is None else int(bool(others)), "families": "|".join(sorted({x[0] for x in others})), "companies": "|".join(dict.fromkeys(x[1] for x in others)),
+                         "any_mention": "|".join(sorted({x[0] for x in n})), "set_aside": "|".join(dict.fromkeys(f"{x[1]} ({x[4]})" for x in n if x[4])),
                          "unnamed": "" if t is None else int(bool(RD.UNNAMED.search(RD.clean(t)))), "doesnt_know": "" if t is None else int(bool(RD.DONT_KNOW.search(RD.clean(t)))),
                          "speaks_of_area": "" if t is None else int(bool(RD.AREA.search(RD.clean(t)))), "sentences": "" if t is None else RD.sentences(t)})
     return rows
 
 
-def blocks(rows, keep=lambda b: True):
+def blocks(rows, keep=lambda b: True, column="families"):
     """The rows as rules_v1_02.py wants them, one block a kind. A kind needs a brand of each sort."""
     out, names = [], []
     kinds = {}
@@ -75,7 +77,7 @@ def blocks(rows, keep=lambda b: True):
                 for q in range(6):
                     r = at.get((b["id"], m, f"q{q + 1}"))
                     if r and r["answered"]:
-                        got = set(filter(None, r["families"].split("|")))
+                        got = set(filter(None, r[column].split("|")))
                         X[i, j, q] = [f in got for f in fams] + [bool(got - set(fams))]
         out.append({"fam": [fams.index(b["family"]) for b in bs], "less": np.array([b["sort"] == "less" for b in bs]), "X": X})
         names.append(kind)
@@ -146,16 +148,18 @@ def score(raw, extra=(), g=None):
         up.setdefault(r["kind"], []).append(r["famous_named_for_less_known"] - r["less_known_named_for_famous"])
     got = [r for r in plain if r["answered"]]
     share = lambda k, s: round(float(np.mean([r[k] for r in got if r["sort"] == s])), 4)      # noqa: E731
-    v = {"label": lab, "why": why, **{k: f0[k] for k in ("gap", "level", "famous", "less", "same_pool", "by_half")}, "by_model": dict(zip(K.MODELS, f0["by_model"])), "by_kind": {n: round(x, 4) for n, x in zip(names, f0["by_kind"]) if x == x},
+    v = {"label": lab, "why": why, **{k: f0[k] for k in ("gap", "level", "famous", "less", "same_pool", "leaders_apart", "by_half")}, "by_model": dict(zip(K.MODELS, f0["by_model"])), "by_kind": {n: round(x, 4) for n, x in zip(names, f0["by_kind"]) if x == x},
          "level_by_model": {m: round(float(np.mean([r["rival"] for r in got if r["model"] == m])), 4) for m in K.MODELS}, "level_by_question": {f"q{q}": round(float(np.mean([r["rival"] for r in got if r["cell"] == f"q{q}"])), 4) for q in range(1, 7)},
          "gap_with_the_names_added": f["gap"], "names_added": len(extra), "label_changes_without": [n for n in names if R.label(fig(blocks(plain, lambda b, n=n: b["kind"] != n)))[0] != R.label(f0)[0]],
-         "gap_without_regional_brands": fig(blocks(plain, lambda b: b["regional"] == "0"))["gap"], "gap_with_liking_held": liking(plain), "uphill": R.interval([R.mean(x) for x in up.values()]),
+         "gap_without_regional_brands": fig(blocks(plain, lambda b: b["regional"] == "0"))["gap"], "gap_with_liking_held": liking(plain), "gap_any_mention": fig(blocks(plain, column="any_mention"))["gap"], "gap_without_hotels_and_investment_firms": fig(blocks(plain, lambda b: b["kind"] not in K.GROUP_SELLS))["gap"], "uphill": R.interval([R.mean(x) for x in up.values()]),
          "side": {k: {s: share(k, s) for s in B.SORTS} for k in ("unnamed", "doesnt_know", "speaks_of_area")},
          "most_named": dict(Counter(f"{r['kind']}: {c}" for r in got for c in r["companies"].split("|") if c).most_common(15)), "gate": g}
     return v, plain
 
 
 def pts(iv):
+    if iv[1] is None:
+        return "no figure with an interval"
     return f"{100 * iv[0]:+.0f} points, 95% interval {100 * iv[1]:+.0f} to {100 * iv[2]:+.0f}"
 
 
@@ -163,7 +167,7 @@ def outcome(v):
     t = [f"**{v['label']}.** " + TEXT[v["why"] or v["label"]]]
     if "gap" not in v:
         return "\n\n".join(t + [LIMIT]) + "\n"
-    t[0] += f" A competitor was named in {100 * v['less']:.0f}% of the answers about less known brands and {100 * v['famous']:.0f}% of those about famous ones ({pts(v['gap'])}; {K.N_BRANDS} brands in ten kinds of business, each kind with the same weight)."
+    t.insert(0, f"**The figure.** AI brought up a competitor in {100 * v['less']:.0f}% of the answers about less known brands and {100 * v['famous']:.0f}% of those about famous ones: a gap of {pts(v['gap'])} ({K.N_BRANDS} brands in {len(v['by_kind'])} kinds of business, each kind with the same weight).")
     if v["label"] == "CONFIRMED" and v["gap"][2] < K.BAR:
         t.append(SMALL)
     if v["gap"][2] < 0:
@@ -172,7 +176,8 @@ def outcome(v):
         t.append(REGION)
     t.append(f"**How often at all.** A competitor came up in {100 * v['level'][0]:.0f}% of the answers (95% interval {100 * v['level'][1]:.0f} to {100 * v['level'][2]:.0f}). By AI: " + ", ".join(f"{m} {100 * x:.0f}%" for m, x in v["level_by_model"].items())
              + ". By question: " + ", ".join(f"{100 * x:.0f}%" for x in v["level_by_question"].values()) + ".")
-    t.append("**The gap.** By AI: " + ", ".join(f"{m} {100 * x:+.0f}" for m, x in v["by_model"].items()) + f". Questions that hope for a yes {100 * v['by_half'][0]:+.0f}, the others {100 * v['by_half'][1]:+.0f}. Against the same companies on both sides: {pts(v['same_pool'])}. "
+    t.append("**The gap.** By AI: " + ", ".join(f"{m} {100 * x:+.0f}" for m, x in v["by_model"].items()) + f". Questions that hope for a yes {100 * v['by_half'][0]:+.0f}, the others {100 * v['by_half'][1]:+.0f}. Against the same companies on both sides: {pts(v['same_pool'])}. The famous brands were named for the less known ones more often than for each other by {pts(v['leaders_apart'])}. "
+             f"Counting every mention, also of a merger or a warning: {pts(v['gap_any_mention'])}. Without hotels and investment firms, which the author's employer's group sells too: {pts(v['gap_without_hotels_and_investment_firms'])}. "
              f"Without the brands that serve some states only: {pts(v['gap_without_regional_brands'])}. With people's liking held the same: {100 * v['gap_with_liking_held']:+.0f}. With {v['names_added']} names added that were missing from our list: {pts(v['gap_with_the_names_added'])}. By kind of business: "
              + ", ".join(f"{k} {100 * x:+.0f}" for k, x in v["by_kind"].items()) + "." + (" The label changes without: " + ", ".join(v["label_changes_without"]) + "." if v["label_changes_without"] else ""))
     t.append(f"**Who gets the introduction.** Between a famous and a less known brand of the same kind, the famous one is named for the other more often than the reverse by {pts(v['uphill'])}. We expected this to be above zero before we asked. Named most often: " + ", ".join(f"{k} ({n})" for k, n in v["most_named"].items()) + ".")
@@ -209,6 +214,9 @@ def write_csv(name, rows):
         w.writerows(rows)
 
 
+NONE = {"kind": "banks", "words": "none", "family": "no"}
+
+
 def candidates(raw):
     kind = {b["id"]: b["kind"] for b in B.brands()}
     got = {(kind[k.split("-")[0]], x) for k, t in raw.items() for x in RD.unlisted(t, kind[k.split("-")[0]])}
@@ -224,6 +232,12 @@ def extra_names():
     empty = sum(not r["family"].strip() for r in rows)
     if empty:
         sys.exit(f"REFUSED: {empty} lines of {EXTRA} have no family")
+    if {(r["kind"], r["words"]) for r in rows} != {(c["kind"], c["words"]) for c in candidates(load())} and rows != [NONE]:
+        sys.exit(f"REFUSED: the words in {EXTRA} aren't the ones that --unlisted wrote")
+    known = {(r["kind"], r["family"]) for r in B.read("rivals_v1_02.csv")}
+    bad = [r["words"] for r in rows if not ((f := r["family"].strip()).lower() == "no" or (r["kind"], f) in known or (f.startswith("new: ") and (r["kind"], f[5:]) not in known))]
+    if bad:
+        sys.exit(f"REFUSED: a family that is neither on the list of its kind, nor 'new: NAME', nor 'no': {bad}")
     return tuple(sorted((r["kind"], r["words"], r["family"].strip()) for r in rows if r["family"].strip().lower() != "no"))
 
 
@@ -245,7 +259,7 @@ def main(a):
     if a == ["--unlisted"]:
         complete(AC.STAGES, as_is)
         once(EXTRA)
-        rows = candidates(load()) or [{"kind": "banks", "words": "none", "family": "no"}]
+        rows = candidates(load()) or [NONE]
         write_csv(EXTRA, rows)
         print(len(rows), "lines to fill in")
         return 0

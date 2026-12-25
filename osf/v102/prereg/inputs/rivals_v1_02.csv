@@ -55,6 +55,7 @@ banks,td,TD Bank,TD Bank,0
 banks,td,TD Bank,TD,0
 banks,firstcitizens,First Citizens,First Citizens,0
 banks,firstcitizens,First Citizens,First Citizens Bank,0
+banks,firstcitizens,CIT Bank,CIT Bank,0
 banks,goldman,Marcus,Marcus,0
 banks,goldman,Marcus,Goldman Sachs,0
 banks,schwab,Charles Schwab,Schwab,0
@@ -69,9 +70,9 @@ banks,axos,Axos,Axos,0
 banks,axos,UFB Direct,UFB Direct,0
 banks,synchrony,Synchrony,Synchrony,0
 banks,everbank,EverBank,EverBank,0
-banks,cit,CIT Bank,CIT Bank,0
 banks,santander,Santander,Santander,0
 banks,santander,Openbank,Openbank,0
+banks,santander,Webster Bank,Webster Bank,0
 banks,hsbc,HSBC,HSBC,0
 banks,bmo,BMO,BMO,0
 banks,bmo,Bank of the West,Bank of the West,0
@@ -91,7 +92,6 @@ banks,synovus,Pinnacle Bank,Pinnacle Financial,0
 banks,synovus,Pinnacle Bank,Pinnacle Bank,0
 banks,zions,Zions Bank,Zions Bank,0
 banks,frost,Frost Bank,Frost Bank,0
-banks,webster,Webster Bank,Webster Bank,0
 banks,valley,Valley Bank,Valley National Bank,0
 banks,valley,Valley Bank,Valley Bank,0
 banks,oldnational,Old National,Old National,0
@@ -218,6 +218,10 @@ supermarkets,kroger,Pick 'n Save,Pick 'n Save,0
 supermarkets,kroger,City Market,City Market,0
 supermarkets,kroger,Foods Co,Foods Co,0
 supermarkets,kroger,Roundy's,Roundy's,0
+supermarkets,kroger,Metro Market,Metro Market,0
+supermarkets,kroger,Ruler Foods,Ruler Foods,0
+supermarkets,kroger,JayC,JayC,0
+supermarkets,kroger,JayC,Jay C,0
 supermarkets,safeway,Safeway,Safeway,0
 supermarkets,safeway,Albertsons,Albertsons,0
 supermarkets,safeway,Vons,Vons,0
@@ -232,6 +236,10 @@ supermarkets,safeway,Tom Thumb,Tom Thumb,0
 supermarkets,safeway,Pavilions,Pavilions,1
 supermarkets,safeway,Haggen,Haggen,0
 supermarkets,safeway,United Supermarkets,United Supermarkets,0
+supermarkets,safeway,Carrs,Carrs,0
+supermarkets,safeway,Kings Food Markets,Kings Food Markets,0
+supermarkets,safeway,Andronico's,Andronico's,0
+supermarkets,safeway,Balducci's,Balducci's,0
 supermarkets,ahold,Food Lion,Food Lion,0
 supermarkets,ahold,Stop & Shop,Stop & Shop,0
 supermarkets,ahold,Giant Food,Giant Food,0
@@ -246,8 +254,8 @@ supermarkets,walmart,Sam's Club,Sam's Club,0
 supermarkets,target,Target,Target,1
 supermarkets,costco,Costco,Costco,0
 supermarkets,aldi,Aldi,Aldi,0
-supermarkets,aldi,Winn-Dixie,Winn-Dixie,0
-supermarkets,aldi,Harveys,Harveys,0
+supermarkets,southeastern,Winn-Dixie,Winn-Dixie,0
+supermarkets,southeastern,Harveys,Harveys,0
 supermarkets,lidl,Lidl,Lidl,0
 supermarkets,traderjoes,Trader Joe's,Trader Joe's,0
 supermarkets,heb,H-E-B,H-E-B,0
@@ -308,6 +316,9 @@ hotels,hilton,Conrad,Conrad,0
 hotels,hilton,Waldorf Astoria,Waldorf Astoria,0
 hotels,hilton,Canopy by Hilton,Canopy by Hilton,0
 hotels,hilton,Curio Collection,Curio Collection,0
+hotels,hilton,Tapestry Collection,Tapestry Collection,0
+hotels,hilton,Graduate Hotels,Graduate Hotels,0
+hotels,hilton,LXR,LXR,0
 hotels,ihg,Holiday Inn,Holiday Inn,0
 hotels,ihg,Holiday Inn,Holiday Inn Express,0
 hotels,ihg,IHG,IHG,0
@@ -320,11 +331,17 @@ hotels,ihg,InterContinental,InterContinental,0
 hotels,ihg,Kimpton,Kimpton,0
 hotels,ihg,Hotel Indigo,Hotel Indigo,0
 hotels,ihg,Avid Hotels,Avid Hotels,0
+hotels,ihg,Even Hotels,Even Hotels,0
+hotels,ihg,Voco,Voco,0
+hotels,ihg,Garner,Garner,0
+hotels,ihg,Atwell Suites,Atwell Suites,0
 hotels,hyatt,Hyatt,Hyatt,0
 hotels,hyatt,Hyatt,Hyatt Place,0
 hotels,hyatt,Hyatt,Hyatt House,0
 hotels,hyatt,Hyatt,Hyatt Regency,0
 hotels,hyatt,Andaz,Andaz,0
+hotels,hyatt,Thompson Hotels,Thompson Hotels,0
+hotels,hyatt,Alila,Alila,0
 hotels,wyndham,Wyndham,Wyndham,0
 hotels,wyndham,Ramada,Ramada,0
 hotels,wyndham,Days Inn,Days Inn,0
@@ -335,7 +352,10 @@ hotels,wyndham,Baymont,Baymont,0
 hotels,wyndham,Howard Johnson,Howard Johnson,0
 hotels,wyndham,Travelodge,Travelodge,0
 hotels,wyndham,Wingate,Wingate,0
-hotels,wyndham,Hawthorn Suites,Hawthorn Suites,0
+hotels,wyndham,Hawthorn,Hawthorn Suites,0
+hotels,wyndham,Hawthorn,Hawthorn Extended Stay,0
+hotels,wyndham,AmericInn,AmericInn,0
+hotels,wyndham,Echo Suites,Echo Suites,0
 hotels,marriott,Marriott,Marriott,0
 hotels,marriott,Courtyard,Courtyard,1
 hotels,marriott,Courtyard,Courtyard by Marriott,0
@@ -555,7 +575,7 @@ burger chains,burgerking,Firehouse Subs,Firehouse Subs,0
 burger chains,burgerking,Tim Hortons,Tim Hortons,0
 burger chains,wendys,Wendy's,Wendy's,0
 burger chains,jack,Jack in the Box,Jack in the Box,0
-burger chains,jack,Del Taco,Del Taco,0
+burger chains,deltaco,Del Taco,Del Taco,0
 burger chains,fiveguys,Five Guys,Five Guys,0
 burger chains,innout,In-N-Out,In-N-Out,0
 burger chains,innout,In-N-Out,In-N-Out Burger,0
@@ -656,6 +676,7 @@ chicken,tyson,Tyson,Tyson,0
 chicken,tyson,NatureRaised Farms,NatureRaised Farms,0
 chicken,tyson,NatureRaised Farms,Nature Raised Farms,0
 chicken,tyson,Hillshire Farm,Hillshire Farm,0
+chicken,tyson,Smart Chicken,Smart Chicken,0
 chicken,sanderson,Sanderson Farms,Sanderson Farms,0
 chicken,sanderson,Sanderson Farms,Sanderson,0
 chicken,sanderson,Sanderson Farms,Wayne-Sanderson,0
@@ -665,6 +686,8 @@ chicken,perdue,Perdue,Perdue,0
 chicken,perdue,Harvestland,Harvestland,0
 chicken,perdue,Coleman,Coleman,0
 chicken,perdue,Coleman,Coleman Natural,0
+chicken,perdue,Draper Valley,Draper Valley,0
+chicken,perdue,Petaluma Poultry,Petaluma Poultry,0
 chicken,bellevans,Bell & Evans,Bell & Evans,0
 chicken,foster,Foster Farms,Foster Farms,0
 chicken,pilgrims,Pilgrim's,Pilgrim's,0
@@ -674,7 +697,6 @@ chicken,pilgrims,Gold'n Plump,Gold'n Plump,0
 chicken,koch,Koch Foods,Koch Foods,0
 chicken,springer,Springer Mountain,Springer Mountain,0
 chicken,marys,Mary's,Mary's,0
-chicken,smart,Smart Chicken,Smart Chicken,0
 chicken,murrays,Murray's,Murray's,0
 chicken,applegate,Applegate,Applegate,0
 chicken,kirkland,Kirkland,Kirkland,0
@@ -694,7 +716,6 @@ chicken,redbird,Red Bird Farms,Redbird,0
 chicken,joyce,Joyce Farms,Joyce Farms,0
 chicken,farmerfocus,Farmer Focus,Farmer Focus,0
 chicken,empire,Empire Kosher,Empire Kosher,0
-chicken,draper,Draper Valley,Draper Valley,0
 chicken,claxton,Claxton,Claxton,0
 chicken,case,Case Farms,Case Farms,0
 chicken,butcherbox,ButcherBox,ButcherBox,0

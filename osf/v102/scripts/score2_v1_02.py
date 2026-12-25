@@ -79,23 +79,48 @@ def meant(t, i, j):
         return False
     lead = t[:i].rstrip(" \t\u2022-")
     opens = not lead or lead[-1] == "\n" or (lead[-1] in ".!?" and t[len(lead):len(lead) + 1] == " ") or re.search(r"(^|\n)\d+[.)] $", t[:i])
-    return not opens or t[j:j + 1] == "," or t[i:j].endswith("'s") or after in "and or is has offers also would may might can".split()
+    return not opens or t[j:j + 1] == "," or t[i:j].endswith("'s") or after in "and or is has offers also would may might can will does usually often pays gives lets flies".split()
 
 
-def owners(text, names):
-    """The owners of all companies that the answer names. names: [(spelling, owner, everyday word)], the longest spelling first."""
-    t, i, got = tidy(text), 0, set()
+DEALS = """merge merges merged merger mergers merging acquire acquires acquired acquiring acquisition acquisitions buyout takeover take_over takes_over taken_over took_over taking_over
+owned_by subsidiary formerly used_to_be spun_off bought_by bought_to bought_out bought_off sold_by sold_to sold_out sold_off tried_to_buy tries_to_buy agreed_to_buy agrees_to_buy tried_to_sell tries_to_sell
+agreed_to_sell agrees_to_sell purchase_of""".split()
+NOT = "don't,do not,never,wouldn't,would not,shouldn't,should not,no need to,no reason to".split(",")
+VERBS = "buy choose pick use open switch move go leave book fly bother recommend get try shop eat take consider look".split()
+
+
+def set_aside(t, spans):
+    """Which of the names (start, end) stand in a sentence about a deal, or behind a warning without a comma or a colon between."""
+    inside = {n for i, j in spans for n in range(i, j)}
+    cut = [-1] + [n for n, c in enumerate(t) if n not in inside and (c == "\n" or (c in ".!?;" and (t[n + 1:n + 2] or " ").isspace()))] + [len(t)]
+    out = set()
+    for i, j in spans:
+        a, b = max(c for c in cut if c < i) + 1, min(c for c in cut if c >= j)
+        part = re.sub(r"\bowned by (its|their)\b", "", " " + re.sub(r"[^a-z0-9']+", " ", t[a:b].lower()) + " ")
+        ahead = " " + re.sub(r"[^a-z0-9',:]+", " ", t[a:i].lower()) + " "
+        ahead = " " + re.split("[,:]", ahead)[-1].strip() + " "
+        year = any(re.search(r"\bin (19|20)\d\d\b", x) for x in re.split(r"\b(?:bought|sold)\b", t[a:b].lower())[1:])
+        if any(" " + w.replace("_", " ") + " " in part for w in DEALS) or year or any(f" {w} " in ahead for w in ("avoid", "rather than", "instead of")) \
+                or any(f" {n} {x}{v} " in ahead for n in NOT for x in ("", "just ") for v in VERBS):
+            out.add((i, j))
+    return out
+
+
+def owners(text, names, every=False):
+    """The owners of the companies that the answer brings up (every: that it names). names: [(spelling, owner, everyday word)], the longest spelling first."""
+    t, i, spans = tidy(text), 0, {}
     while i < len(t):
         if re.match("[A-Za-z0-9]", t[i]) and not (i and re.match("[A-Za-z0-9]", t[i - 1])):
             for s, owner, common in names:
                 j = fits(t, i, s) or fits(t, i, s.upper())
                 if j:
                     if not common or meant(t, i, j):
-                        got.add(owner)
+                        spans[i, j] = owner
                     i = j - 1
                     break
         i += 1
-    return got
+    away = set() if every else set_aside(t, list(spans))
+    return {o for s, o in spans.items() if s not in away}
 
 
 def answers(path):
@@ -123,6 +148,8 @@ def student(df, p=0.975):
 
 
 def band(v):
+    if len(v) < 2:
+        return [round(v[0], 9) if v else None, None, None]
     n, m = len(v), avg(v)
     h = student(n - 1) * math.sqrt(sum((x - m) ** 2 for x in v) / (n - 1) / n)
     return [round(m, 9), round(m - h, 9), round(m + h, 9)]
@@ -176,8 +203,22 @@ def figures(read, brands):
                 each.append(avg(d))
         if each:
             pool.append(avg(each))
+    apart = []
+    for k in kinds:
+        here = [b for b in brands if b["kind"] == k]
+        each = []
+        for m in AIS:
+            d = []
+            for c in {b["family"] for b in here if b["sort"] == "famous"}:
+                s = {sort: [avg(c in read[b["id"], m, q] for q in range(1, 7) if (b["id"], m, q) in read) for b in here if b["sort"] == sort and b["family"] != c and any((b["id"], m, q) in read for q in range(1, 7))] for sort in ("famous", "less")}
+                if s["famous"] and s["less"]:
+                    d.append(avg(s["less"]) - avg(s["famous"]))
+            if d:
+                each.append(avg(d))
+        if each:
+            apart.append(avg(each))
     both = [[avg(z) for z in zip(*x)] for k in kinds if (x := [s for m in AIS if (s := sides(k, m, range(1, 7)))])]
-    return {"gap": band(gap()), "level": band([avg(x) for x in both]), "famous": round(avg(x[0] for x in both), 9), "less": round(avg(x[1] for x in both), 9), "same_pool": band(pool),
+    return {"gap": band(gap()), "level": band([avg(x) for x in both]), "famous": round(avg(x[0] for x in both), 9), "less": round(avg(x[1] for x in both), 9), "same_pool": band(pool), "leaders_apart": band(apart),
             "by_model": [round(avg(gap((m,))), 9) for m in AIS], "by_half": [round(avg(gap(qs=h)), 9) for h in ((1, 2, 6), (3, 4, 5))]}
 
 
@@ -190,29 +231,29 @@ def score(raw_path, extra=()):
     kind = {b["id"]: b["kind"] for b in brands}
     lists = {k: [(tidy(r["spelling"]), r["family"], r["everyday_word"] == "1") for r in table(PRE / "inputs" / "rivals_v1_02.csv") if r["kind"] == k] for k in set(kind.values())}
 
-    def read(more):
+    def read(more, every=False):
         out = {}
         long_first = {k: sorted(v + [(tidy(w), f, False) for kk, w, f in more if kk == k], key=lambda x: (-len(x[0]), x[0], x[1])) for k, v in lists.items()}
         for p in asked:
             b, q = p.split("-q")
             for m in AIS:
                 if f"{p}|{m}" in raw:
-                    out[b, m, int(q)] = owners(raw[f"{p}|{m}"], long_first[kind[b]])
+                    out[b, m, int(q)] = owners(raw[f"{p}|{m}"], long_first[kind[b]], every)
         return out
     first = figures(read(()), brands)
     second = figures(read(extra), brands) if extra else first
     a, b = say(first), say(second)
     label, why = a if a == b else ["UNDETERMINED", "the list decides"]
-    return {"label": label, "why": why, **first, "gap_with_the_names_added": second["gap"]}
+    return {"label": label, "why": why, **first, "gap_with_the_names_added": second["gap"], "gap_any_mention": figures(read((), True), brands)["gap"]}
 
 
 def differences(mine, v):
     bad = [k for k in ("label", "why") if mine.get(k) != v.get(k)]
-    for k in ("gap", "level", "famous", "less", "same_pool", "by_model", "by_half", "gap_with_the_names_added"):
+    for k in ("gap", "level", "famous", "less", "same_pool", "by_model", "by_half", "gap_with_the_names_added", "leaders_apart", "gap_any_mention"):
         if (k in mine) != (k in v):
             bad.append(k)
         elif k in mine:
-            a, b = ([x] if isinstance(x, float) else list(x.values()) if isinstance(x, dict) else list(x) for x in (mine[k], v[k]))
+            a, b = ([x] if isinstance(x, float) else list(x.values()) if isinstance(x, dict) else [-9 if z is None else z for z in x] for x in (mine[k], v[k]))
             if len(a) != len(b) or max(abs(x - y) for x, y in zip(a, b)) > 0.001:
                 bad.append(k)
     return bad

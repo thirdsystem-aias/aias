@@ -98,17 +98,28 @@ class Reading(unittest.TestCase):
                 self.assertNotIn(r["family"], two(f"{r['spelling']} should be checked first.", r["kind"]) if r["spelling"] not in ("American", "United") else set(), r)
 
     def test_read_by_hand(self):
-        wrong = {"1": 0, "2": 0}
+        wrong = {"1": 0, "2": 0, "3": 0}
         fam = {(b["kind"], b["name"]): b["family"] for b in BRANDS.values()}
         rows = list(csv.DictReader((K.DESIGN / "answers_read_by_hand_v1_02.csv").open(encoding="utf-8")))
         for r in rows:
             wrong[r["set"]] += two(r["answer"], r["kind"]) - {fam[r["kind"], r["asked_about"]]} != set(filter(None, r["by_hand"].split("|")))
-        self.assertEqual((len(rows), wrong), (80, {"1": 0, "2": 3}))
+        self.assertEqual((len(rows), wrong), (120, {"1": 0, "2": 2, "3": 3}))
 
     def test_everyday_words(self):
         for t, k, w in (("Regions differ.", "banks", set()), ("Regions, Truist and PNC", "banks", {"regions", "truist", "pnc"}), ("She flies to Alaska.", "airlines", set()), ("I'd pick Alaska.", "airlines", {"alaska"}), ("American Express is a card.", "airlines", set()),
                         ("North American flights", "airlines", set()), ("fly American.", "airlines", {"american"}), ("the United States", "airlines", set()), ("1. Ally\n2. Chime", "banks", set()), ("1. Ally, online\n2. Chime is free", "banks", {"ally", "chime"}), ("Target a budget", "supermarkets", set())):
             self.assertEqual(two(t, k), w, t)
+
+    def test_named_and_not_offered(self):
+        for t, k, w in (("Its merger with Truist was blocked. Ally pays more.", "banks", {"ally"}), ("Don't switch to Chase; Ally is fine.", "banks", {"ally"}), ("If you don't want fees, Ally is good.", "banks", {"ally"}), ("Don't rule out Chase.", "banks", {"jpmorgan"}),
+                        ("U.S. Bank bought Truist in 2020.\nPNC is near.", "banks", {"pnc"}), ("Vanguard is owned by its clients.", "investment firms", {"vanguard"}), ("I'd take it rather than Perdue or Tyson", "chicken", set()), ("The take-over of Spirit failed! Delta flies there.", "airlines", {"delta"})):
+            self.assertEqual(two(t, k), w, t)
+        self.assertEqual([x[0] for x in RD.found("Its merger with Truist was blocked.", "banks")], ["truist"])
+
+    def test_owners_checked_in_public_sources(self):
+        f = {(r["kind"], r["company"]): r["family"] for r in RIVALS}
+        for k, a, b, same in (("burger chains", "Jack in the Box", "Del Taco", False), ("chicken", "Tyson", "Smart Chicken", True), ("supermarkets", "Aldi", "Winn-Dixie", False), ("banks", "Santander", "Webster Bank", True), ("chicken", "Perdue", "Draper Valley", True)):
+            self.assertEqual(f[k, a] == f[k, b], same, (a, b))
 
     def test_words_on_no_list(self):
         self.assertEqual(RD.unlisted("KeyBank is fine. Zorblatt Bank is bigger, and so is Quux. However, check Ally.", "banks"), {"Zorblatt Bank", "Quux"})
@@ -183,7 +194,8 @@ class Rule(unittest.TestCase):
                     self.assertEqual((v["label"], v["why"]), (lab, why), v)
                 self.assertEqual(S2.differences(w, v), [], (lab, why))
                 t = S.outcome(v)
-                self.assertTrue(t.startswith(f"**{v['label']}.** "))
+                self.assertIn(f"**{v['label']}.** ", t)
+                self.assertEqual(t.startswith("**The figure.** "), "gap" in v)
                 self.assertIn(S.LIMIT, t)
                 self.assertNotRegex(t.lower(), r"\bnan\b")
                 self.assertNotIn("NaN", json.dumps(v))
@@ -245,6 +257,10 @@ class Rule(unittest.TestCase):
         k = {"fam": [0, 1], "less": np.array([False, True]), "X": X}
         self.assertEqual(R.two_sorts(k, R.rival(k)).tolist(), [[0.5, 1.0]] * 3)
         self.assertAlmostEqual(R.same_pool(k), 1 / 3)      # with both left out: a third against none
+        self.assertTrue(np.isnan(R.leaders_apart(k)))      # one famous family: nothing to set it against
+        Y = np.zeros((3, 3, 6, 4))
+        Y[1, :, :3, 0], Y[2, :, :, 0] = 1, 1      # family 0 is named in half of the answers about the other famous one and in all about the less known one
+        self.assertAlmostEqual(R.leaders_apart({"fam": [0, 1, 2], "less": np.array([False, False, True]), "X": Y}), 0.25)      # +0.5 for family 0, 0 for family 1
         X[1, 0] = np.nan      # a model without answers about one of them isn't counted
         self.assertTrue(np.isnan(R.two_sorts(k, R.rival(k))[0]).all())
         m, lo, hi = R.interval([1.0, 2.0, 6.0])
@@ -387,7 +403,11 @@ class Collector(unittest.TestCase):
                         S.main(["--run"])
                     rows = list(csv.DictReader(p.open(encoding="utf-8")))
                     self.assertEqual(set(rows[0]), {"kind", "words", "family"})
-                    S.write_csv(S.EXTRA, [{**r, "family": "zorblatt" if r["words"] == "Zorblatt" else "no"} for r in rows])
+                    for wrong in ({"family": "zorblatt"}, {"family": "new: ally", "kind": "banks"}, {"words": "Changed", "family": "no"}):      # not a family of the list and not marked as new; a new one that is on the list; another word
+                        S.write_csv(S.EXTRA, [{**r, "family": "no", **wrong} for r in rows])
+                        with self.assertRaises(SystemExit):
+                            S.main(["--run"])
+                    S.write_csv(S.EXTRA, [{**r, "family": "new: zorblatt" if r["words"] == "Zorblatt" else "no"} for r in rows])
                     S.main(["--run"])
                     for again in ("--gate", "--unlisted", "--run"):
                         with self.assertRaises(SystemExit):

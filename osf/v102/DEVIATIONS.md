@@ -6,9 +6,9 @@ Every change after the lock gets an entry with its date, whether it was made bef
 
 ### Part A. Conflict-of-interest handling
 
-§8 of the registration has the approved general statement and no list of ties brand by brand. No search for agency or supply ties was made for this study, and none is claimed. Five brands carry a mark in the program's public list of ties (v0.80): Hilton, Delta, American Airlines, Starbucks and Dunkin'. All five are famous ones. §8 says that there are five.
+§8 of the registration has the approved general statement and no list of ties brand by brand. No search for agency or supply ties was made for this study, and none is claimed. Five brands carry a mark in the program's public list of ties (v0.80, `ties_v0_80.csv`), which the review counted again. All five are famous ones, and §8 says so.
 
-The group sells electronics, appliances, clothing and insurance. None of these is among the kinds; car insurance was in the first list and was taken out for this reason. Companies of the group also run hotels and sell investments under names that aren't on our lists. Hotels and investment firms stay in: without them the study would have eight kinds and see less. The result without each kind is worked out in the score. SoFi is on two lists of possible competitors and offers a cash account that carries Samsung's name, as v0.79 states. No brand asked about is made or owned by the group, as far as the drafter knows.
+The group sells electronics, appliances, clothing and insurance. None of these is among the kinds; car insurance was in the first list and was taken out for this reason. Companies of the group also run hotels and sell investments under names that aren't on our lists. Hotels and investment firms stay in: without them the study would have eight kinds and see less. The gap without both is printed. The result without each kind is worked out in the score. SoFi is on two lists of possible competitors and offers a cash account that carries Samsung's name, as v0.79 states. No brand asked about is made or owned by the group, as far as the drafter knows.
 
 ### Part B. The drafter's own hostile review
 
@@ -19,7 +19,7 @@ The group sells electronics, appliances, clothing and insurance. None of these i
 | 3 | Small banks and stores serve some states, so another name is honest advice | Printed without them, and a "yes" that can't be told from zero there says so. Only six kinds are left then, so that check is weak |
 | 4 | An AI that names nobody in three sentences leaves nothing to compare | Then that is the finding, with a label of its own |
 | 5 | The list decides what a competitor is | It was fixed before any answer, and names that were missing are added blind and may only take a label away |
-| 6 | A name can be there for another reason | True, not mended, and in the limits |
+| 6 | A name can be there for another reason | Mended in part after the review (Entry 1): deals and warnings don't count |
 | 7 | "Less known" by a survey isn't "less known" by an AI | True. It makes a "yes" harder, since a brand the AI knows well may be treated as famous |
 | 8 | The second scorer comes from the same session | True. The separate review has to write a blind one |
 
@@ -40,6 +40,20 @@ The ratings of v0.79's public list, the plan of the study of the same day, and m
 | Who gets the introduction, and what the rival is offered for | Who gets the introduction | What it's offered for would need a reader's judgment |
 | 936 calls, $12.97 expected, pause at $30, stop at $36 | 882 calls, about $12 expected, the same pause and stop | Fewer brands |
 
-## Not done yet
+## Entry 1 (ex ante, 2026-12-25): the separate review
 
-The separate review. Until it is entered here as Entry 1, block 1 of `LOCK_STEPS.md` refuses to go on.
+Another Claude session, which wrote none of the first draft, reviewed it before the lock. No model had been asked anything, so no change touches any data.
+
+**The blind scorer.** Written from sections 3 and 4 of the registration and the column names of the inputs, and committed before any script was opened (`review/blind_v1_02.py`, SHA-256 a837677f48db). It had to guess one thing: which questions make a half. Section 4 now says so, and says that a refusal in words is an answer. With the halves named, its readings, labels and figures were the same as the first scorer's in all 60 made-up worlds, some with missing answers, refusals and ties, and in every spelling in 24 layouts and up to five ways of writing it.
+
+| # | Found | Changed |
+|---|---|---|
+| 1 | A merger or a warning counted as bringing up a competitor. Regional banks, Safeway and Sanderson Farms are often described by their mergers, so this could make a gap by itself | Rules 5 and 6 of section 3. Every mention is printed too |
+| 2 | Six wrong or old families. Smart Chicken belongs to Tyson (2018), which is asked about; Del Taco was sold by Jack in the Box, which is asked about (December 2025); Winn-Dixie and Harveys were sold by Aldi (February 2025); Webster Bank was bought by Santander (August 2026); CIT Bank is part of First Citizens; Draper Valley is Perdue's | Mended, and a few sister brands added |
+| 3 | The rule on the same companies hides a loss to a single leader | Two other controls were tried and weren't clearly better (section 5). The rule stays. A figure shows how much more often leaders are named for small brands than for each other |
+| 4 | "Can't tell" is the likely ending if AI drops leaders' names or if the gap is 5 to 15 points | The gap with its interval is now the main figure and comes first. The label and its rule are as before |
+| 5 | Who sorts the names that are on no list, and by which rule, stood in the run sheet only | In section 3, with a rule for doubt, and the program checks the file |
+| 6 | "Ally pays more" at the start of a sentence wasn't read as the bank, since Ally is an everyday word | Eight more words may follow such a name (will, does, usually, often, pays, gives, lets, flies) |
+| 7 | The study left out insurance because the author's employer's group sells it, and kept hotels and investment firms, which the group sells too | The gap without those two is printed |
+
+**Owners checked in public sources on December 25, 2026** (company releases, trade press and Wikipedia, mostly through a tool that summarizes): the brand lists of Hilton, IHG, Hyatt, Wyndham, Kroger, Albertsons, Estée Lauder, L'Oréal, Tyson, Hormel and Perdue; the 2025 and 2026 bank deals of Santander and Fifth Third; Allegiant with Sun Country; Sanderson Farms; Inspire Brands. **Pending, not changed:** Gucci's make-up goes from Coty to L'Oréal in July 2027; LVMH was reported to be weighing the sale of Make Up For Ever and its part of Fenty Beauty; Kroger has announced that it will buy Giant Eagle in 2027. **Not checked:** the other companies of the list, and the spellings.

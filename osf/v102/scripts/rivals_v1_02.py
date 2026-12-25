@@ -27,7 +27,7 @@ ally: Ally = ~Ally | Ally Bank
 fifththird: Fifth Third = Fifth Third | 5th Third | Fifth Third Bank; Comerica
 truist: Truist
 td: TD Bank = TD Bank | TD
-firstcitizens: First Citizens = First Citizens | First Citizens Bank
+firstcitizens: First Citizens = First Citizens | First Citizens Bank; CIT Bank
 goldman: Marcus = Marcus | Goldman Sachs
 schwab: Charles Schwab = Schwab | Charles Schwab
 fidelity: Fidelity
@@ -38,8 +38,7 @@ varo: Varo
 axos: Axos; UFB Direct
 synchrony: Synchrony
 everbank: EverBank
-cit: CIT Bank
-santander: Santander; Openbank
+santander: Santander; Openbank; Webster Bank
 hsbc: HSBC
 bmo: BMO; Bank of the West
 usaa: USAA
@@ -55,7 +54,6 @@ firsthorizon: First Horizon
 synovus: Synovus; Pinnacle Bank = Pinnacle Financial | Pinnacle Bank
 zions: Zions Bank
 frost: Frost Bank
-webster: Webster Bank
 valley: Valley Bank = Valley National Bank | Valley Bank
 oldnational: Old National
 associated: Associated Bank
@@ -135,14 +133,15 @@ capitalone: Capital One
 """,
     "supermarkets": """
 wholefoods: Whole Foods = Whole Foods | Whole Foods Market; Amazon Fresh
-kroger: Kroger; Food 4 Less = Food 4 Less | Food4Less | Food For Less; Ralphs; Fred Meyer; Harris Teeter; King Soopers; Fry's = Fry's | Fry's Food; Smith's = Smith's | Smith's Food; QFC; Dillons; Mariano's; Pick 'n Save; City Market; Foods Co; Roundy's
-safeway: Safeway; Albertsons; Vons; Jewel-Osco; ACME = ACME | Acme Markets | ~Acme; Shaw's; Star Market; Randalls; Tom Thumb; Pavilions = ~Pavilions; Haggen; United Supermarkets
+kroger: Kroger; Food 4 Less = Food 4 Less | Food4Less | Food For Less; Ralphs; Fred Meyer; Harris Teeter; King Soopers; Fry's = Fry's | Fry's Food; Smith's = Smith's | Smith's Food; QFC; Dillons; Mariano's; Pick 'n Save; City Market; Foods Co; Roundy's; Metro Market; Ruler Foods; JayC = JayC | Jay C
+safeway: Safeway; Albertsons; Vons; Jewel-Osco; ACME = ACME | Acme Markets | ~Acme; Shaw's; Star Market; Randalls; Tom Thumb; Pavilions = ~Pavilions; Haggen; United Supermarkets; Carrs; Kings Food Markets; Andronico's; Balducci's
 ahold: Food Lion; Stop & Shop; Giant Food = Giant Food | The Giant Company | ~Giant; Hannaford; Martin's
 publix: Publix
 walmart: Walmart = Walmart | Wal-Mart; Sam's Club
 target: Target = ~Target
 costco: Costco
-aldi: Aldi; Winn-Dixie; Harveys
+aldi: Aldi
+southeastern: Winn-Dixie; Harveys
 lidl: Lidl
 traderjoes: Trader Joe's
 heb: H-E-B = H-E-B | HEB; Central Market
@@ -179,10 +178,10 @@ vallarta: Vallarta
 northgate: Northgate
 """,
     "hotels": """
-hilton: Hilton = Hilton | Hilton Garden Inn | Hilton Honors; Hampton Inn = Hampton Inn | Hampton | Hampton by Hilton; DoubleTree = DoubleTree | Double Tree; Embassy Suites; Homewood Suites; Home2 Suites = Home2 Suites | Home2; Tru by Hilton; Conrad; Waldorf Astoria; Canopy by Hilton; Curio Collection
-ihg: Holiday Inn = Holiday Inn | Holiday Inn Express; IHG; Crowne Plaza; Staybridge Suites = Staybridge | Staybridge Suites; Candlewood Suites = Candlewood | Candlewood Suites; InterContinental; Kimpton; Hotel Indigo; Avid Hotels
-hyatt: Hyatt = Hyatt | Hyatt Place | Hyatt House | Hyatt Regency; Andaz
-wyndham: Wyndham; Ramada; Days Inn; Super 8; La Quinta; Microtel; Baymont; Howard Johnson; Travelodge; Wingate; Hawthorn Suites
+hilton: Hilton = Hilton | Hilton Garden Inn | Hilton Honors; Hampton Inn = Hampton Inn | Hampton | Hampton by Hilton; DoubleTree = DoubleTree | Double Tree; Embassy Suites; Homewood Suites; Home2 Suites = Home2 Suites | Home2; Tru by Hilton; Conrad; Waldorf Astoria; Canopy by Hilton; Curio Collection; Tapestry Collection; Graduate Hotels; LXR
+ihg: Holiday Inn = Holiday Inn | Holiday Inn Express; IHG; Crowne Plaza; Staybridge Suites = Staybridge | Staybridge Suites; Candlewood Suites = Candlewood | Candlewood Suites; InterContinental; Kimpton; Hotel Indigo; Avid Hotels; Even Hotels; Voco; Garner; Atwell Suites
+hyatt: Hyatt = Hyatt | Hyatt Place | Hyatt House | Hyatt Regency; Andaz; Thompson Hotels; Alila
+wyndham: Wyndham; Ramada; Days Inn; Super 8; La Quinta; Microtel; Baymont; Howard Johnson; Travelodge; Wingate; Hawthorn = Hawthorn Suites | Hawthorn Extended Stay; AmericInn; Echo Suites
 marriott: Marriott; Courtyard = ~Courtyard | Courtyard by Marriott; Fairfield = ~Fairfield | Fairfield Inn | Fairfield by Marriott; Residence Inn; Sheraton; Westin; SpringHill Suites = SpringHill | SpringHill Suites; TownePlace Suites = TownePlace | TownePlace Suites; Renaissance = ~Renaissance; Ritz-Carlton; Aloft; Four Points; AC Hotels = AC Hotel | AC Hotels; Moxy; St. Regis; citizenM
 choice: Choice Hotels; Comfort Inn = Comfort Inn | Comfort Suites; Quality Inn; Sleep Inn; Cambria; Clarion; Econo Lodge; Rodeway Inn; Radisson; Country Inn & Suites
 bestwestern: Best Western
@@ -290,7 +289,8 @@ nespresso: Nespresso
 mcdonalds: McDonald's
 burgerking: Burger King; Popeyes; Firehouse Subs; Tim Hortons
 wendys: Wendy's
-jack: Jack in the Box; Del Taco
+jack: Jack in the Box
+deltaco: Del Taco
 fiveguys: Five Guys
 innout: In-N-Out = In-N-Out | In-N-Out Burger
 shakeshack: Shake Shack
@@ -360,16 +360,15 @@ truestory: True Story
 farmerjohn: Farmer John
 """,
     "chicken": """
-tyson: Tyson; NatureRaised Farms = NatureRaised Farms | Nature Raised Farms; Hillshire Farm
+tyson: Tyson; NatureRaised Farms = NatureRaised Farms | Nature Raised Farms; Hillshire Farm; Smart Chicken
 sanderson: Sanderson Farms = Sanderson Farms | Sanderson | Wayne-Sanderson | Wayne-Sanderson Farms; Wayne Farms
-perdue: Perdue; Harvestland; Coleman = Coleman | Coleman Natural
+perdue: Perdue; Harvestland; Coleman = Coleman | Coleman Natural; Draper Valley; Petaluma Poultry
 bellevans: Bell & Evans
 foster: Foster Farms
 pilgrims: Pilgrim's = Pilgrim's | Pilgrim's Pride; Just Bare; Gold'n Plump
 koch: Koch Foods
 springer: Springer Mountain
 marys: Mary's
-smart: Smart Chicken
 murrays: Murray's
 applegate: Applegate
 kirkland: Kirkland = Kirkland | Kirkland Signature
@@ -385,7 +384,6 @@ redbird: Red Bird Farms = Red Bird | Redbird
 joyce: Joyce Farms
 farmerfocus: Farmer Focus
 empire: Empire Kosher
-draper: Draper Valley
 claxton: Claxton
 case: Case Farms
 butcherbox: ButcherBox

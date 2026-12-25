@@ -19,6 +19,8 @@ FAMOUS_FROM, MAX_A_SORT = 5.0, 4         # known by people at 5.0 of 7 or more, 
 N_BRANDS, N_GATE, N_PROBES, N_CALLS = 49, 49, 294, 882
 ASKS_FOR_A_YES = (1, 2, 6)               # these questions lean on the AI to agree; 3, 4 and 5 only ask to be told
 
+GROUP_SELLS = ("hotels", "investment firms")      # the group that employs the author sells these too
+
 # ---- the rule (section 4; shares, 0 to 1)
 LEVEL = 0.95
 TIE = 9                                  # figures are rounded to this many decimals before any comparison

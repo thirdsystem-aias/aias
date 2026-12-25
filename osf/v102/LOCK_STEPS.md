@@ -1,6 +1,6 @@
 # LOCK_STEPS: v1.02, from the lock to the score
 
-**Not to be run yet.** Two things are open: a separate review with a scorer of its own (`DEVIATIONS.md`, "Not done yet"), and the author's yes to the text. He said yes to the study and to its stop at $36 on December 25, 2026. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`) and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths (`WT` the worktree, `BRANCH` its branch, `S` its `osf/v102/scripts`, `PY` a Python with numpy, scipy, anthropic, openai and google-genai, `OSFD` the deposit script, `LOGS`), which isn't deposited:
+**Not to be run yet.** The separate review is done (`DEVIATIONS.md`, Entry 1). One thing is open: the author's yes to the text. He said yes to the study and to its stop at $36 on December 25, 2026. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`) and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths (`WT` the worktree, `BRANCH` its branch, `S` its `osf/v102/scripts`, `PY` a Python with numpy, scipy, anthropic, openai and google-genai, `OSFD` the deposit script, `LOGS`), which isn't deposited:
 
 ```bash
 export LOCK_ENV=/full/path/to/lock_env_102.sh
@@ -206,7 +206,11 @@ wc -l osf/v102/data/extra_names_v1_02.csv
 )
 ```
 
-A session that has seen no answer and no figure of this study opens this one file and `prereg/inputs/rivals_v1_02.csv`, and nothing else. In the column `family` it writes, for each line: the family on the list if the words are a company or brand that belongs to it; a new short name if they are a company selling the same thing that isn't on the list; `no` for anything else (a product, a place, a law, a store that only sells the thing). No line stays empty. Then:
+Start a new Claude session for this alone, outside this repository's folder, with copies of two files, `extra_names_v1_02.csv` and `rivals_v1_02.csv`, and this message:
+
+> Fill in the column `family` of extra_names_v1_02.csv. Each line has words from answers about a kind of business. If the words are a company or brand of a family on the list of that kind in rivals_v1_02.csv, now or before a merger, write that family as the list spells it. If they are a company or brand that sells the same thing to the same buyer in the US and isn't on the list, write "new: " and a short name, the same one for all its spellings. Write "no" for anything else: a product, a card, a place, a law, a person, a store that only sells the thing. In doubt between a company and "no", count it. Leave no line empty, change nothing else, and open no other file.
+
+Copy the file back. The score refuses it if a line is empty, if a word was changed, or if a family is neither on the list of its kind nor marked as new. Then:
 
 ```bash
 (

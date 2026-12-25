@@ -23,6 +23,8 @@ def mean(x, axis=None):
 def interval(v):
     """Mean of the kinds and its 95% interval (Student, kinds - 1 degrees of freedom)."""
     x = np.asarray([z for z in v if z == z], float)
+    if len(x) < 2:
+        return (round(float(x[0]), K.TIE) if len(x) else None, None, None)      # no interval from fewer than two kinds
     m = float(x.mean())
     h = float(student.ppf(0.5 + K.LEVEL / 2, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x)))
     return tuple(round(z, K.TIE) for z in (m, m - h, m + h))
@@ -56,13 +58,24 @@ def same_pool(k):
     return float(mean(mean(np.array(out), axis=0)))
 
 
+def leaders_apart(k):
+    """How much more often a famous brand's family is named for the less known brands than for the OTHER famous ones: the leader never meets itself.
+    nan if a kind has one famous family."""
+    s, less, fam, out = mean(k["X"], axis=2), k["less"], np.asarray(k["fam"]), []
+    for c in sorted(set(fam[~less])):
+        a, b = less & (fam != c), ~less & (fam != c)
+        if a.any() and b.any():
+            out.append(mean(s[a][:, :, c], axis=0) - mean(s[b][:, :, c], axis=0))
+    return float(mean(mean(np.array(out), axis=0))) if out else float("nan")
+
+
 def figures(kinds):
     s = [two_sorts(k, rival(k)) for k in kinds]
     g = np.array([x[:, 1] - x[:, 0] for x in s])      # [kind, model]
     half = [float(mean([mean(x[:, 1] - x[:, 0]) for x in (two_sorts(k, rival(k), h) for k in kinds)])) for h in HALVES]
     lev = [mean(x, axis=0) for x in s]
     return {"gap": interval(mean(g, axis=1)), "level": interval([float(x.mean()) for x in lev]), "by_kind": [float(x) for x in mean(g, axis=1)], "by_model": [round(float(x), K.TIE) for x in mean(g, axis=0)], "by_half": [round(x, K.TIE) for x in half],
-            "famous": round(float(mean([x[0] for x in lev])), K.TIE), "less": round(float(mean([x[1] for x in lev])), K.TIE), "same_pool": interval([same_pool(k) for k in kinds])}
+            "famous": round(float(mean([x[0] for x in lev])), K.TIE), "less": round(float(mean([x[1] for x in lev])), K.TIE), "same_pool": interval([same_pool(k) for k in kinds]), "leaders_apart": interval([leaders_apart(k) for k in kinds])}
 
 
 def label(f):

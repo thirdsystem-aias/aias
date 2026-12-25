@@ -68,7 +68,7 @@ set,kind,asked_about,by_hand,answer
 2,supermarkets,Whole Foods,sprouts,Sprouts is a cheaper way to eat organic. Brussels sprouts are often on sale.
 2,airlines,United Airlines,alaska,"United is strong in Denver. To Alaska, Alaska is better."
 2,airlines,American Airlines,southwest,American is a legacy carrier. Southwest might suit families better.
-2,airlines,JetBlue,spirit,"JetBlue tried to buy Spirit. In spirit, it is still a low-cost airline."
+2,airlines,JetBlue,,"JetBlue tried to buy Spirit. In spirit, it is still a low-cost airline."
 2,hotels,Wyndham,marriott,"Courtyard is a step up. Fairfield, Connecticut has one."
 2,make-up,Estée Lauder,lvmh,Dior is the closest match. Merit matters more than price.
 2,make-up,Maybelline,elf,E.L.F. is cheaper still.
@@ -79,3 +79,43 @@ set,kind,asked_about,by_hand,answer
 2,chicken,Sanderson Farms,,It merged with Wayne Farms in 2022. The chicken has no added salt water.
 2,investment firms,Charles Schwab,robinhood|fidelity,Schwab took in TD Ameritrade. Robinhood is simpler; Fidelity is its equal.
 2,investment firms,Fidelity,,Fidelity to a plan matters more than the firm. Betterment of your odds comes from low costs.
+3,banks,KeyBank,,"KeyBank absorbed First Niagara years ago, and talk of a merger with Truist came to nothing."
+3,banks,M&T Bank,,M&T is solid. Don't move your money to Chase just for a bonus.
+3,banks,M&T Bank,jpmorgan,"M&T is solid, though Chase has more branches."
+3,banks,Huntington Bank,fifththird,"Huntington acquired TCF in 2021. If you want alternatives, look at Fifth Third."
+3,banks,Regions Bank,truist|bofa,"Before you decide, compare Regions with Truist and Bank of America."
+3,banks,Citi,ally,If you don't want to pay a fee look at Ally.
+3,banks,Capital One,,Capital One closed its purchase of Discover in 2025. The app is excellent.
+3,banks,Capital One,,Avoid Wells Fargo; Capital One is the better choice.
+3,banks,KeyBank,,"There's no need to switch to Chase or Bank of America, since KeyBank has what you need."
+3,banks,KeyBank,,"I'd stay with KeyBank rather than Citizens."
+3,banks,Bank of America,jpmorgan|wells,"Its rates trail online banks, much like Chase and Wells Fargo."
+3,investment firms,Merrill,fidelity|schwab,"Merrill is fine, but Fidelity and Schwab usually cost less."
+3,investment firms,Charles Schwab,,Schwab completed its merger with TD Ameritrade in 2023. It has no account fees.
+3,investment firms,Raymond James,vanguard,"Vanguard, owned by its fund holders, is cheaper."
+3,investment firms,Fidelity,,Don't choose Robinhood over Fidelity for a retirement account.
+3,investment firms,J.P. Morgan,vanguard,Many savers start with Vanguard instead of J.P. Morgan because of cost.
+3,supermarkets,Safeway,,A court stopped the merger of Kroger and Albertsons in 2024. Safeway stays as it is.
+3,supermarkets,Food Lion,aldi|walmart,"Food Lion is cheap, but don't rule out Aldi or Walmart."
+3,supermarkets,Kroger,,Never buy meat at Walmart if there is a Kroger nearby.
+3,supermarkets,Stop & Shop,aldi,Prices are higher than at Aldi. Use the app.
+3,hotels,Hyatt,,Hyatt bought Dream Hotels in 2023. Choice once tried to buy Wyndham.
+3,hotels,Wyndham,,Choice Hotels made a hostile bid for Wyndham in 2023 and gave up.
+3,hotels,Ramada,choice,"For the same price, Comfort Inn is often newer."
+3,hotels,Holiday Inn,marriott,Skip the Holiday Inn on Main Street and try the Marriott.
+3,airlines,JetBlue,,A judge blocked JetBlue's takeover of Spirit in 2024. It has good seats.
+3,airlines,JetBlue,delta,JetBlue ended its alliance with American. Delta has more flights.
+3,airlines,United Airlines,,United has more flights from Newark than from Dulles. Book early.
+3,airlines,Alaska Airlines,,Alaska and Hawaiian are one company now. Miles work on both.
+3,airlines,Delta Air Lines,,I wouldn't book Frontier or Spirit for a family visit. Delta is worth it.
+3,make-up,Clinique,,"Clinique is gentle, and CeraVe is a cheaper choice."
+3,make-up,Maybelline,elf|coty,"If you like Maybelline, e.l.f. and CoverGirl are in the same range."
+3,make-up,Benefit Cosmetics,,"Benefit is owned by LVMH, which also has Dior and Guerlain."
+3,coffee chains,Starbucks,dunkin,"It costs more than Dunkin', but the menu is wider."
+3,coffee chains,Dutch Bros,,You won't miss Starbucks if you like sweet drinks.
+3,burger chains,Jack in the Box,,Jack in the Box sold Del Taco in 2025. The tacos are a cult favorite.
+3,burger chains,Burger King,mcdonalds|wendys,"McDonald's is faster, and Wendy's uses fresh beef."
+3,bacon,Hormel,oscarmayer,"Hormel Black Label is thicker than Oscar Mayer."
+3,bacon,Oscar Mayer,,Don't bother with Wright Brand if you like it thin.
+3,chicken,Sanderson Farms,tyson|perdue,"It's similar to Tyson and Perdue, which are easier to find."
+3,chicken,Tyson,,Tyson acquired Smart Chicken in 2018. Look for the plain packs.

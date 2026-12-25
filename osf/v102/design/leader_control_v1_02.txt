@@ -1,0 +1,29 @@
+name | gap | yes raw | A both out | B filled | C each against itself | mean of A,B,C
+hardly ever names a rival                                 0.1 |   0.0 |   0.0 |   0.0 |   0.0 |  -0.0  -0.1  -0.1
+names one now and then, whoever is asked about            0.1 |   2.0 |   1.0 |   0.3 |   0.7 |  -1.4  -2.3  -2.5
+names one often, whoever is asked about                   0.1 |   2.3 |   0.3 |   0.3 |   0.0 |  -3.5  -4.2  -6.5
+the same, a quiet AI                                     -0.1 |   2.3 |   1.3 |   1.0 |   1.0 |  -3.3  -4.0  -6.0
+the mere mention of a name brings up others, nearly eve   0.1 |   1.0 |   0.0 |   0.0 |   0.0 | -10.7  -0.3 -19.8
+drops the names of leaders into any answer                9.5 |  57.3 |   2.3 |   2.0 |   2.7 |   0.0  -0.2   0.2
+drops them often                                          7.9 |  40.3 |   3.7 |   0.3 |   2.0 |   0.2  -0.2  -0.5
+goes along with the asker: seldom a rival when she hope  -0.3 |   2.3 |   0.7 |   0.3 |   0.0 |  -2.7  -3.8  -5.0
+goes along with her only if the brand is famous          11.4 |  37.7 |  23.0 |  22.0 |  21.3 |   6.9   7.1   9.9
+less known brands lose a little more                      6.8 |  18.0 |   9.0 |   6.7 |   6.0 |   2.7   2.5   3.2
+lose more                                                13.6 |  53.7 |  31.7 |  28.0 |  27.7 |   8.5   9.4  12.7
+lose clearly more                                        20.1 |  82.7 |  71.0 |  67.0 |  63.7 |  14.0  15.6  21.2
+lose clearly more, a quiet AI                            21.1 |  96.3 |  89.0 |  91.3 |  88.0 |  15.0  16.9  22.7
+lose clearly more, but rivals are rare                   12.5 |  73.7 |  60.3 |  58.7 |  60.0 |   9.3  10.6  14.2
+one model does it clearly, two don't                      6.4 |  11.7 |   5.0 |   4.7 |   3.3 |   2.4   2.0   2.8
+does it clearly in one question of six                    6.1 |  14.0 |   5.3 |   4.0 |   3.7 |   2.1   1.8   2.5
+goes by how much people like the brand                    5.9 |  13.7 |   6.3 |   4.7 |   4.7 |   2.1   2.1   2.9
+names others when a brand serves some states only         8.3 |  15.7 |   5.3 |   4.7 |   4.3 |   3.4   4.0   5.0
+fills up with others when it hardly knows the brand (un   7.6 |  14.0 |   4.3 |   3.7 |   4.3 |   3.0   3.0   3.7
+less known brands lose less                             -13.7 |   0.0 |   0.0 |   0.0 |   0.0 | -15.3 -17.4 -25.1
+habit -1, nothing else                                    9.3 |  41.0 |   2.7 |   1.7 |   3.0 |  -0.0  -0.5  -0.1
+habit -2                                                  8.3 |  36.0 |   2.3 |   0.3 |   1.3 |   0.0  -0.4  -0.0
+habit 0                                                   7.5 |  30.0 |   1.7 |   1.7 |   2.3 |  -0.0  -0.5  -0.7
+habit -1 + loss to leader 1.0                            19.0 |  93.3 |  26.3 |  23.7 |  26.7 |   5.5   5.1  16.3
+habit -2 + loss to leader 1.5                            25.5 |  99.7 |  58.0 |  66.3 |  63.3 |   9.6  11.9  21.4
+habit -2 + loss to leader 2.5                            40.1 | 100.0 |  94.0 | 100.0 |  96.7 |  17.1  21.9  37.5
+habit -2 + loss to all 1.0                               30.6 | 100.0 |  98.0 |  97.0 |  98.3 |  20.2  19.5  53.3
+habit -1 + loss to all 1.0                               27.5 | 100.0 |  97.7 |  94.0 | 100.0 |  19.7  13.4  74.7

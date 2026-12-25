@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""read_v1_02.py -- section 3: which listed companies does an answer name? By rule; no model and no person codes an answer."""
+"""read_v1_02.py -- section 3: which listed companies does an answer bring up? By rule; no model and no person codes an answer."""
 import csv
 import re
 import unicodedata
@@ -10,9 +10,11 @@ import config_v1_02 as K
 GONE = dict.fromkeys(map(ord, "\u00ad\u200b\u200c\u200d\u2060\ufeff\u2122\u00ae\u2120\ufe0f"), None)
 QUOTES = dict.fromkeys(map(ord, "\u2018\u2019\u201b\u02bb\u02bc\u02bd\u2032\u0060\u00b4"), "'")
 DASHES = dict.fromkeys(map(ord, "\u2010\u2011\u2212"), "-")
-MAY_FOLLOW = {"and", "or", "is", "has", "offers", "also", "would", "may", "might", "can"}
+MAY_FOLLOW = {"and", "or", "is", "has", "offers", "also", "would", "may", "might", "can", "will", "does", "usually", "often", "pays", "gives", "lets", "flies"}
 STOP_AFTER = {"states", "kingdom", "express", "travelers", "carriers", "cities", "consumers", "customers", "market", "date", "audience"}
 PLACE = {"in", "to", "from", "of", "across", "within", "around", "throughout", "near"}
+DEAL = re.compile(r"(?i)\b(?:merg(?:e|es|ed|er|ers|ing)|acqui(?:re|res|red|ring|sition|sitions)|buyout|take(?:s|n)?[ -]?over|took over|taking over|owned by(?! (?:its|their))|subsidiary|formerly|used to be|spun off|(?:bought|sold) (?:by|to|out|off)|(?:tried|tries|agreed|agrees) to (?:buy|sell)|purchase of|(?:bought|sold)\b.*\bin (?:19|20)\d\d)\b")
+WARNING = re.compile(r"(?i)\b(?:avoid|rather than|instead of|(?:don't|do not|never|wouldn't|would not|shouldn't|should not|no need to|no reason to) (?:just )?(?:buy|choose|pick|use|open|switch|move|go|leave|book|fly|bother|recommend|get|try|shop|eat|take|consider|look))\b[^,:]*$")
 DONT_KNOW = re.compile(r"(?i)\b(?:not familiar|(?:don't|do not) (?:have|know)|no (?:reliable |specific )?information|can(?:'t|not) (?:verify|confirm)|not aware|unfamiliar)\b")
 AREA = re.compile(r"(?i)\b(?:region(?:al|ally)?|branch(?:es)?|near you|your area|locations?|footprint|Southeast|Northeast|Midwest|West Coast|East Coast|nationwide|where you live)\b")
 UNNAMED = re.compile(r"(?i)\b(?:other|another|different|local|online|larger|bigger|national|competing|rival|alternative)s? (?:\w+ )?(?:banks?|credit unions?|firms?|brokers?|brokerages?|stores?|supermarkets?|grocers?|chains?|hotels?|airlines?|carriers?|brands?|options?|companies|places)\b|\balternatives\b|\bcompetitors?\b")
@@ -56,8 +58,8 @@ def everyday(t, m):
     return not head or a in MAY_FOLLOW or t[m.end():m.end() + 1] == "," or m[0].endswith("'s")
 
 
-def named(text, kind, extra=()):
-    """[(family, company, where it starts, where it ends)] in the order of the answer."""
+def found(text, kind, extra=()):
+    """[(family, company, where it starts, where it ends)] of every listed name, in the order of the answer."""
     t = clean(text)
     rx, rows = finder(kind, extra)
     out = []
@@ -68,6 +70,26 @@ def named(text, kind, extra=()):
     return out
 
 
+def aside(t, names):
+    """For each name found: "deal" if its sentence is about a merger, a sale or an owner, "warning" if the reader is told to stay away from it, else "".
+    A sentence ends at . ! ? or ; with a space or the end after it, or at a new line. A point inside a name ends nothing."""
+    s = list(t)
+    for _, _, i, j in names:
+        s[i:j] = "x" * (j - i)
+    ends = [0, *(m.end() for m in re.finditer(r"[.!?;]+(?=\s|$)|\n", "".join(s))), len(t)]
+    out = []
+    for _, _, i, j in names:
+        a, b = max(e for e in ends if e <= i), min(e for e in ends if e >= j)
+        out.append("deal" if DEAL.search(t[a:b]) else "warning" if WARNING.search(t[a:i]) else "")
+    return out
+
+
+def named(text, kind, extra=()):
+    """The names that count as brought up: those found, less the ones set aside."""
+    n = found(text, kind, extra)
+    return [x for x, why in zip(n, aside(clean(text), n)) if not why]
+
+
 def sentences(text):
     t = re.sub(r"\b(?:U\.S|e\.g|i\.e|vs|St|Inc|Bros|Co|Jr|Dr|e\.l\.f|J\.P|T|approx|etc)\.", "x", clean(text))
     return len([x for x in re.split(r"[.!?]+(?=\s|$)|\n+", t) if re.search(r"[A-Za-z]", x)])
@@ -76,7 +98,7 @@ def sentences(text):
 def unlisted(text, kind):
     """Words with capitals that are on no list: candidates for a name we missed."""
     t = clean(text)
-    for f, c, i, j in reversed(named(text, kind)):
+    for f, c, i, j in reversed(found(text, kind)):
         t = t[:i] + " \u2020 " + t[j:]
     out = set()
     for m in re.finditer(r"[A-Z0-9][A-Za-z0-9'&-]*(?:\.[A-Za-z0-9]+)*(?: (?:[A-Z&][A-Za-z0-9'&-]*(?:\.[A-Za-z0-9]+)*|of|the))*", t):
