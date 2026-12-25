@@ -1,0 +1,64 @@
+{
+ "note": "Post hoc. No verdict. The factors come from five other categories.",
+ "v0.75": {
+  "results_sha256": "83ba4d2b9fe4ac2c4c8dc244277479f1e9bceabafd1b1a1294c9b9f953bb70d1",
+  "question_factor": 0.5590140948026662,
+  "author_term": 0.14892622342169673,
+  "answers_a_share_is_worth": 4.131,
+  "share_of_brands_inside_the_margin": 0.5735294117647058,
+  "reliability_of_six": {
+   "value": 0.7403361049752287,
+   "lo": 0.6636139083798722,
+   "hi": 0.8047092340435191,
+   "by_category": {
+    "skincare": 0.81412225847648,
+    "makeup": 0.4657636575910885,
+    "premium spirits": 0.6564397737841969,
+    "hotels": 0.8811342615713458,
+    "car insurance": 0.8842205734530323
+   },
+   "verdict": "CONFIRMED"
+  }
+ },
+ "margin_of_one_half": [
+  0.1529,
+  0.8471
+ ],
+ "margin_of_a_brand_never_named": [
+  0.0,
+  0.4819
+ ],
+ "widest_gap": 0.6819,
+ "cars": {
+  "n": 44,
+  "pairs_with_a_named_brand": 918,
+  "pairs_apart": 138,
+  "never_named": 8,
+  "top": 0.9537037037037037,
+  "margin_of_the_top": [
+   0.4723,
+   0.9979
+  ],
+  "named_in_10_percent_or_more": 31,
+  "median_move_between_the_two_halves_of_the_questions": 48.15,
+  "share_of_pairs_apart": 0.1503
+ },
+ "chains": {
+  "n": 47,
+  "pairs_with_a_named_brand": 976,
+  "pairs_apart": 226,
+  "never_named": 15,
+  "top": 0.9814814814814815,
+  "margin_of_the_top": [
+   0.4993,
+   0.9996
+  ],
+  "named_in_10_percent_or_more": 20,
+  "median_move_between_the_two_halves_of_the_questions": 29.63,
+  "share_of_pairs_apart": 0.2316
+ },
+ "example Toyota, by half of the questions": [
+  1.0,
+  0.3148148148148148
+ ]
+}

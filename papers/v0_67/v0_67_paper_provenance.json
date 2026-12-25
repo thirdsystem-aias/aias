@@ -1,0 +1,185 @@
+{
+ "synthetic": false,
+ "files": {
+  "results": "aceac41b3ab6b586c007fcde179185a19a1616c76daffde6718c5186d9125e10",
+  "without_13": "693800ae59c6a444aca44db87f800eee16304d48aba88179afc6320cc3dc40f3"
+ },
+ "changes_after_the_result": [
+  {
+   "reason": "The abstract gives the figure without the correction, says that some search data were known too, and says that the case without an estimate was not foreseen.",
+   "new": "AI assistants often name large brands, so the share of answers that name a brand may only repeat its size. Earlier work links naming with search volume and does"
+  },
+  {
+   "reason": "The slopes had no unit.",
+   "new": "A brand with ten times the searches got about 0.9 more mentions per 100 answers, with web search off (0.87) or on (0.89)."
+  },
+  {
+   "reason": "Wording.",
+   "new": "and search interest was the strongest. Neither analysis holds"
+  },
+  {
+   "reason": "The size of the earlier link. The naming rate gives 0.43, as in the registration, and the averaged score 0.42, as in the results of that study.",
+   "new": "Earlier work in this program found that naming goes with search interest (0.43 over 112 brands, and 0.42 for the averaged score that the study tested; González "
+  },
+  {
+   "reason": "Earlier work on cars and sales that must be credited, found after the result. Read on the page on December 24, 2026.",
+   "new": "For cars, a comparison of AI recommendations with sales was public before this study was registered. BrandRank.AI (2026), which sells such measurements, put the"
+  },
+  {
+   "reason": "Sales beside AI recommendations of cars are not new.",
+   "new": "This study adds a correlation over 44 of the 46 makes in a public sales table, a second category, search beside sales, and a decision rule published before the "
+  },
+  {
+   "reason": "The same earlier work, beside the result.",
+   "new": "The open result for cars does not clash with the count by BrandRank.AI (2026), where the share of recommendations and the share of sales lie far apart for some "
+  },
+  {
+   "reason": "Entry 2 of the deviations file says this, and the paper left it out.",
+   "new": "Lincoln, Mini, Wingstop, Church’s Chicken and Krispy Krunchy Chicken. Lincoln was a close call. Google offered a topic of the type “Luxury vehicles company”, an"
+  },
+  {
+   "reason": "The questions were not in the paper.",
+   "new": "Six questions in each category name no brand (Appendix A)."
+  },
+  {
+   "reason": "A clearer sentence, and the kind of search term.",
+   "new": "The registration asks for a reading without brands whose mean index is 3 or lower, and there are none. Google topics stand for 86 of the brands, and the plain n"
+  },
+  {
+   "reason": "The share was used in the results and defined nowhere.",
+   "new": "It is met at 0.40 or more with an interval above zero, and it fails below 0.20. The share of the order of naming that sales account for is the squared correlati"
+  },
+  {
+   "reason": "The rule that decides this result belongs in the method.",
+   "new": "Anything else is inconclusive, and so is a correction that cannot be computed in more than 5 percent of the draws. A pass is firm when the interval also lies ab"
+  },
+  {
+   "reason": "Section 3 of the registration says this, and the paper left it out.",
+   "new": "Rough figures for seven other chains were public too. Search data were also on file for the 18 makes (González Castro, 2026a), so their link with naming could h"
+  },
+  {
+   "reason": "The label “less than half” hangs on two assumptions, the same share over all brands is unresolved, and a reader will ask for each model.",
+   "new": "## 3.1 Naming and sales\n\nThe first test is neither met nor failed. The rank correlation of naming with sales is 0.26 (95% interval −0.04 to 0.53, 44 makes), bet"
+  },
+  {
+   "reason": "The abstract’s sentence stood here again. New: the lowest reliability with a value, what the failure can and cannot mean, that a warning was possible before the lock, and that every interval that exists is inconclusive too.",
+   "new": "## 3.2 Naming and search, with sales held constant\n\nThe second test is inconclusive, and it has no estimate. The correction divides the correlations that involv"
+  },
+  {
+   "reason": "A reader sees p = 0.03 beside an interval with zero.",
+   "new": "because a test on it passes too often when size drives nearly everything. The interval has two sides and the permutation test has one, which is why the first ho"
+  },
+  {
+   "reason": "The value was not given.",
+   "new": "The upper end of each interval allows for error in sales, at the registered reliability of 0.80. The rows for 0.60, 0.72 and 1.00 are registered, and the others"
+  },
+  {
+   "reason": "More values, among them the one worked out for these makes.",
+   "new": "| 0.60 | 11% | 0% to 58% |\n| 0.66 (worked out for these makes) | 10% | 0% to 53% |\n| 0.72 (registered value) | 10% | 0% to 48% |\n| 0.80 | 9% | 0% to 43% |\n| 0.9"
+  },
+  {
+   "reason": "The split by question.",
+   "new": "Among car makes, the registered bars do not settle the link of naming with sales, and its direction differs with the kind of question."
+  },
+  {
+   "reason": "Now in section 3.3.",
+   "new": ""
+  },
+  {
+   "reason": "The column with the correction said “no value” in ten of eleven rows and hid the figures that exist, among them one interval above zero.",
+   "new": "At the registered reliability the second test has no value in any reading but one. For the 52 brands never scored before the corrected partial is −0.31, without"
+  },
+  {
+   "reason": "Moved before the table, for the layout.",
+   "new": ""
+  },
+  {
+   "reason": "Moved.",
+   "new": "1,000 samples for each setting (Table 1). The test was built to answer the size explanation. A pass cannot rule out fame, because fame is something beyond sales"
+  },
+  {
+   "reason": "Both ends of both ranges, and the limit of those simulations.",
+   "new": "Models that follow only size gave it in 116 to 990 of 1,000 samples, and models that know only fame in 0 to 955. No simulated model was built with search and sa"
+  },
+  {
+   "reason": "The registration names both, and the paper named only the one that lowers the link.",
+   "new": "Three of the six car questions ask about heritage, affluent buyers or iconic identity, which favors makes that sell few cars. One restaurant question asks which"
+  },
+  {
+   "reason": "A limit that was missing.",
+   "new": "6. No answer names 8 of the makes and 15 of the chains. They tie at the bottom, and the ranks say nothing about their order.\n7. The intervals draw brands again."
+  },
+  {
+   "reason": "Numbering.",
+   "new": "8. The tools that prepared the study"
+  },
+  {
+   "reason": "What was written after the result.",
+   "new": "The passages on a second test without an estimate were written after the result was known (Entry 8 of the deviations file). A critical reading by Claude then le"
+  },
+  {
+   "reason": "The full title on SSRN.",
+   "new": "*AI Availability in Eight Service and Retail Industries on the Newest Models: A Pre-Registered Industry-Breadth Wave* (AIAS v0.44)."
+  },
+  {
+   "reason": "New reference.",
+   "new": "BrandRank.AI. (2026). *The recommendation share index: Automotive, fall 2026 edition* (version 1.1; P. Blackshaw & H. Hudepohl). <https://www.brandrank.ai/recom"
+  },
+  {
+   "reason": "New reference.",
+   "new": "Parikh, T. (2026). How language models learn taste: Brand preference in LLMs. *arXiv preprint* arXiv:2610.28272.\n\nWestfall, J., & Yarkoni, T. (2016)."
+  },
+  {
+   "reason": "The questions were not in the paper.",
+   "new": "# Appendix A. The questions {-}\n\nEach question went to each model three times in one collection. The car questions were asked in two collections. The first thre"
+  },
+  {
+   "reason": "The paper has its own copy of the chart, with a note in the register of a paper.",
+   "new": "fig_01_equal_sales.pdf"
+  },
+  {
+   "reason": "What a later study (v0.75) means for the shares of this one.",
+   "new": "## 3.4 The shares with other questions\n\nThis section was added after the result, and no figure in it is a test. The shares in this paper come from one set of si"
+  },
+  {
+   "reason": "The same, beside the result.",
+   "new": "and its direction differs with the kind of question. Another set of six could give another figure (section 3.4). Over both"
+  },
+  {
+   "reason": "The same, in the limits.",
+   "new": "They treat the questions, the runs and the three models as fixed. Section 3.4 says how far a share can move with other questions."
+  },
+  {
+   "reason": "The same, beside the table that a reader will use.",
+   "new": "A repeat could change many rows, and other questions could change more. With the margins of section 3.4, most differences between two rows count as level. The t"
+  },
+  {
+   "reason": "The report and Entry 9 say this, and the paper left it out.",
+   "new": "does not say whether web search was on. The registration does not cite it, because it was found after the result."
+  },
+  {
+   "reason": "The registration marks eleven brands, so “may” said too little.",
+   "new": "work with many brands, and some of those brands are in this study. My employer had no role in this research.\n\nThe statement made public before the scoring says "
+  },
+  {
+   "reason": "The report says this, and the paper left it out.",
+   "new": "began offering paid brand diagnostics based on this measure in December 2026. It gains if the measure says more than brand size."
+  },
+  {
+   "reason": "What was written after the result.",
+   "new": "lists each change with its reason. Section 3.4 and the sentences that rest on it were added on December 25, 2026, with firmer words on conflicts of interest (En"
+  },
+  {
+   "reason": "Where the answers are, and the report that came out first.",
+   "new": "folder v67. The archived answers are in folders v42, v44 and v45 of the same OSF project. A report on this study (TS-BR-v0.67-r1) has been public since December"
+  },
+  {
+   "reason": "New reference.",
+   "new": "González Castro, P. U. (2026c). *How Far Would a Brand’s AI Score Move with Other Questions? A Pre-Registered Test of a Printed Margin of Error* (AIAS v0.75). T"
+  },
+  {
+   "reason": "The author’s yes.",
+   "new": "Working paper, December 25, 2026"
+  }
+ ]
+}

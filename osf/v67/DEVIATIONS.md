@@ -274,3 +274,39 @@ Entry 5 gives the hash of a script with the texts of the report and the paper fo
 **Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
 
 **Effect on verdicts.** None.
+
+## Entry 10 (after scoring, December 25, 2026): the paper, completed before publication
+
+**What happened.** The report and the page of this study went public on December 25, 2026. The paper was then read against both, against Entries 8 and 9, and against a later study of the program, v0.75, whose result had come out the night before. The changes are in the list `DEC25` of `papers/v0_67/after_v0_67.py`, each with its reason.
+
+**What v0.75 means for the shares.** Every share in this study comes from one set of six questions a category. In v0.75 the margin made from one author's questions held for 57% of 68 brands when two other AI models wrote the questions. The bar was 80%. That study then widened its margins. If they hold for cars and fast-food chains, which it did not cover:
+
+- the 95% margin of a brand named in half of the answers runs from 15% to 85%, and that of a brand never named reaches 48%;
+- two brands near one half count as level unless they are 68 points apart;
+- the margin sets apart 15% of the pairs of makes and 23% of the pairs of chains with at least one brand named.
+
+Section 3.4 of the paper says this, and one sentence of the abstract gives the first margin. The section also gives a figure from this study's own answers. Between the three standing questions and the three others, the median difference is 48 points for the 31 makes named in 10% of answers or more, and 30 points for the 20 such chains. `papers/v0_67/posthoc_other_questions.py` works these figures out. They came after the result and have no verdict.
+
+**Conflicts of interest.** The paper says that some of the brands that Samsung companies work with "are in this study". Entry 6 and the report say "may be". The registration marks eleven of them, so the firmer words are the right ones. The paper also says now that the author's research entity gains if the measure says more than brand size, as the report does.
+
+**Small additions.** The paper says that BrandRank.AI's count was found after the result, where the archived answers are, and that the report came out first.
+
+**A check of every number.** `papers/v0_67/check_paper_v0_67.py` works out the figures of the paper from the results, the archived answers and the results files of v0.43 and v0.75. Figures that come from the registration, the entries or a cited work are on a list in the same file, and each was read at its source. No figure is without a source. The locked scorer, run again on a copy from the archived answers, gave the same results file. The five earlier `posthoc_` scripts gave their files again, byte for byte. The 91 rows of Appendix B match the table of the report.
+
+**What stays.** The registered questions, rules, scorer, figures and verdicts, and the report.
+
+**The files.** The first script of the paper, `papers/v0_67/paper_texts_v0_67.py`, is as in Entry 8, and `papers/v0_67/test_v0_67.py` as in Entry 9. `papers/v0_67/texts_v0_67_dec23.py`, which Entry 7 names, is published with them. The layout files that draw the chart belong to the report's design and are not published. The chart's figures can be worked out from the results file.
+
+| File | SHA-256 |
+|:--|:--|
+| `papers/v0_67/v0_67_paper.md` | `f2e95704d2bc0dc204fa882868a74791c813a3ecfd16f92e64fa83a23993f0da` |
+| `papers/v0_67/v0_67_paper.pdf` | `f283d0808f8e46565ce726bbdc9ab14bd7249d116110a177e5f0c95a987bf1ca` |
+| `papers/v0_67/after_v0_67.py` | `231af750dc26ceef7d54cec0cc6f93b5f2ec55c85b1b464b76a5a786f549be8f` |
+| `papers/v0_67/check_paper_v0_67.py` | `74d39bd0fdb860272e137bee49dea0a68b2d6ec78a6e5dbed044c52e937a6086` |
+| `papers/v0_67/posthoc_other_questions.py` | `1dd5227c7493395d59afe39e6fd0759ecc4c350e6f93e37cb14989a9a1794f16` |
+| `papers/v0_67/posthoc_other_questions.json` | `5cc30cc07d6579685354f64d7659dbcab1ce3a85a8057bdfa0aca8d21e7a121a` |
+| `scripts/build_paper_v0_67.py` | `ae4879b77e2101828163d7c67c8c393a1787ee1b52db84384f8ce49c923b70fd` |
+
+**Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
+
+**Effect on verdicts.** None.
