@@ -239,3 +239,39 @@ The author added this statement:
 **What was known.** The codes' counts of answers without a listed brand, by category and by model, and the names in the 41 answers. The session of Claude (Opus 5.6) that wrote this knew them from Entry 8 and opened no answer and no code. No test had been scored. The words are the same for every verdict, except for a clause on what counting NARS and Rhode changes (Entry 7). What moves on the site page depends on the length of the summary alone. The program ran on made-up results for each of the 36 combinations of verdicts, with few cautions and with all of them.
 
 **Effect on the questions, codes, rules, scorer and verdicts:** none.
+
+## Entry 10 (after the result, 2026-12-25): how far rates move, and corrections to the texts
+
+**Why.** The study was scored once on December 24, 2026: `H_Transfer` FALSIFIED (39 of 68 brands), `H_Typical` MARGINAL (loss 0.047, P 0.075), `H_Six` CONFIRMED (0.74). The texts were written before that. Read with the result in hand, they said how many brands leave the margin and never how far a brand moves. Some of their sentences were wrong, or didn't fit what was found.
+
+**How.** The nine files of Entry 7 and the program of Entry 9 stay as they are and fill the texts first. After them runs `papers/v0_75/after_score_v0_75.py`, SHA-256 `8c71e5ea41f9a51061eac0c4a4cc148fce791151e05eb0bda811a5d0b4ab1b2a`. It works out its figures from the codes and from the registered file with the other authors' questions. It keeps the earlier texts in a folder of their own. It will be published with the paper. One session of Claude (Opus 5.6) wrote it, and a second one, which had written none of the texts, checked every number and corrected it. No person took part.
+
+**What it corrects:**
+
+- **Paper, 3.3.** The text said that asking the same six questions again "moves a brand near one half by at most 7 points in 95% of cases". Seven points is the registered margin of one reading. The registered figure for the change between two readings is 10 (9.5 unrounded), and the text now says which is which.
+- **Paper, 3.4.** The text said that the figures for the six questions in use in the consumer categories "were close to known before the study". That holds in part for premium spirits. In skincare and makeup the archive had shown a fit (0.85 and 0.84), and here the six agree with the bank at 0.62 and 0.30. In premium spirits the archive had shown 0.49, and here it is −0.13, so "the same misfit" becomes "a smaller misfit".
+- **Paper, section 4.** The text said that in premium spirits the six questions "do not serve". That treats the bank as the standard. The other authors' 28 questions agree with the six at 0.40 and with the bank at 0.41, so the study can't say which set serves better. Limitation 2 now says that agreement with the bank is no proof of quality.
+- **Paper, section 4, and report.** The texts asked readers to take "small" differences between brands in earlier scores as level. With six questions two brands near the middle need 68 points, so most differences are level. The texts now say so, with the share of pairs that the margin sets apart in each category.
+- **Paper, 3.6.** Of the five parts of a question the text named the budget only (30%). The need has 29%, and both are given.
+- **Paper, 4.** "More than four times as many brands" outside the margin becomes "more than eight times" (43% against 5%).
+- **Paper, 3.1, report and site page.** "5% or more" of the answers of GPT-6 Astra name no listed brand. It is 10% (66 of 630).
+- **Paper, appendix, and report.** The table was rounded from a file with one decimal, which moved 15 of the 113 rows by one point. It is now rounded once, from the answers. The registered table stays as it is.
+- **Paper, 3.7.** The losses have three decimals, because two hid on which side of the bar of 0.05 they lie.
+- **Paper, small ones.** "In 1 answers one of them" becomes "In 1 answer Rhode". The abstract and 2.3 say that the other authors are AI models, one of them a Claude model. The Declarations say which test is which.
+- **Paper and report, conflicts of interest.** "Some may be in this study" becomes "some of those brands are in this study", because the registration lists ties with seven of the brands.
+- **Site entry.** The kind of study was "Reliability", which the site doesn't have. It is "Validity".
+- **Report and site page.** The second test is told in plain words, with the same figures: 0.88 against 0.92, a gap of 0.047, and 7.5% of the random draws below ours.
+
+**What it adds. None of it was registered, and none of it is a test:**
+
+- **Paper, 3.8, with two sentences in the abstract; report; site page.** How far rates move, for the 38 consumer brands that the two sets of questions name in 10% of answers or more on average. The median move is 21 points between the bank and the other authors' questions, 6 between two halves of the bank, and 1 when the same 36 questions are asked the next day. With the six questions in use it is 3 from one day to the next. The cut of 10% was chosen after the result. With 5%, 20% or 30% the first figure is 16, 25 and 25.
+- **Paper, 3.8, and report.** The widened margin with 36 questions leaves out the rate under the other authors' questions for 10 of those 38 brands.
+- **Paper, 3.8, report and site page.** The three sets of questions beside one another. In skincare and makeup the six in use agree with the other authors' questions (0.88 and 0.79) better than the bank does (0.68 and 0.62).
+- **Paper, 3.8.** Half of the six ask what is popular, viral or used by celebrities. In skincare, makeup and car insurance that half explains the distance from the bank. In premium spirits it doesn't. Nor do the bank's nine questions a category that ask for something "that isn't what everybody else picks": without them the margin holds for 62% of 65 brands.
+- **Paper, 3.4.** What the label of `H_Typical` would be without each model: falsified without Gemini 4 Carbon, confirmed without Claude Fable 5.2 and without GPT-6 Astra. These are the registered runs without each model. They carry no verdict.
+- **Report.** Another of the three large numbers on page 1, one line of advice (ask for the margin beside the score), and a note on page 4 that tells 1, 7 and 21 points apart.
+- **Site page.** Two statements move from the summary to the paragraph under the table of tests, so that the summary keeps to its limit.
+
+**What was known.** Everything: the verdicts, the table of brands and the exploratory figures. The first session read the raw answers again with a reader of its own, and all 1,890 gave the same codes. The second worked out the main test and the figures above again from the codes with formulas of its own. Nothing registered came out differently.
+
+**Effect on the questions, codes, rules, scorer and verdicts:** none.
