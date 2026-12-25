@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.95. How closely does AI naming follow a brand's size? Our own studies, put together
 
-**Draft r1 of December 25, 2026, before the lock.** This is a **summary of studies we already know, and it gives no verdict**. Every figure in it comes from our own public studies, and we had read most of them (section 2). What is new is the rule for pooling, written down before the pooled figure is worked out, so that nobody can pick the rule by its result. It adds no answer, calls no model and costs nothing.
+**Revision r1, locked on 2026-12-25 (UTC).** This is a **summary of studies we already know, and it gives no verdict**. Every figure in it comes from our own public studies, and we had read most of them (section 2). What is new is the rule for pooling, written down before the pooled figure is worked out, so that nobody can pick the rule by its result. It adds no answer, calls no model and costs nothing.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
