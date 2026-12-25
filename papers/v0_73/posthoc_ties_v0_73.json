@@ -1,0 +1,594 @@
+{
+ "label": "post hoc, no verdict",
+ "made": "December 23, 2026, after the result",
+ "registered": {
+  "H_Sales": {
+   "main": {
+    "value": 0.4892785674033655,
+    "low": 0.3041516869485483,
+    "high": 0.6229123784372467,
+    "brands": 107,
+    "categories": 8
+   },
+   "second": null,
+   "label": "CONFIRMED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.23537866700292742,
+    "low": -0.010292535685233722,
+    "high": 0.45069264509646884,
+    "brands": 87,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.40476242705917936,
+    "low": 0.10513816877840503,
+    "high": 0.594371362963455,
+    "brands": 71,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without Crocs": {
+  "H_Sales": {
+   "main": {
+    "value": 0.49508290700436447,
+    "low": 0.3134769189321313,
+    "high": 0.6336592650975501,
+    "brands": 106,
+    "categories": 8
+   },
+   "second": null,
+   "label": "CONFIRMED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.24422530575609072,
+    "low": 0.004544131343724648,
+    "high": 0.4658410605589658,
+    "brands": 86,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.4146180419094082,
+    "low": 0.11622810381504318,
+    "high": 0.6095961764461036,
+    "brands": 70,
+    "categories": 6
+   },
+   "label": "CONFIRMED"
+  }
+ },
+ "without Nike": {
+  "H_Sales": {
+   "main": {
+    "value": 0.4718308788492033,
+    "low": 0.2872097963001458,
+    "high": 0.606295769870994,
+    "brands": 106,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.23114460209151524,
+    "low": -0.00815087155545013,
+    "high": 0.4405910414380067,
+    "brands": 86,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.4004873236451058,
+    "low": 0.10887428298893154,
+    "high": 0.5908722355425131,
+    "brands": 70,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without Delta": {
+  "H_Sales": {
+   "main": {
+    "value": 0.4807293977829455,
+    "low": 0.29039079375131477,
+    "high": 0.6205119304095832,
+    "brands": 106,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.2352342799102247,
+    "low": -0.009854536292370573,
+    "high": 0.4534460369466409,
+    "brands": 86,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.4047476348137138,
+    "low": 0.11042227389320453,
+    "high": 0.589913470243022,
+    "brands": 70,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without the three new": {
+  "H_Sales": {
+   "main": {
+    "value": 0.46936271326135476,
+    "low": 0.27858802475723093,
+    "high": 0.6078247017614037,
+    "brands": 104,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.24035050526480572,
+    "low": -0.00510950869100597,
+    "high": 0.4609125670494573,
+    "brands": 84,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.41077128857968415,
+    "low": 0.11130180463782624,
+    "high": 0.6026996634888675,
+    "brands": 68,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without the eleven, as registered": {
+  "H_Sales": {
+   "main": {
+    "value": 0.4287700245049106,
+    "low": 0.22322593406925798,
+    "high": 0.5902067207866261,
+    "brands": 96,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.2119203689830073,
+    "low": -0.03466619013493911,
+    "high": 0.4272148549803126,
+    "brands": 78,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.36869957588015595,
+    "low": 0.07276115855274756,
+    "high": 0.5684487357662297,
+    "brands": 63,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without all fourteen": {
+  "H_Sales": {
+   "main": {
+    "value": 0.4060098467442847,
+    "low": 0.19437172873474085,
+    "high": 0.5670645293230251,
+    "brands": 93,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.21401399697101367,
+    "low": -0.03266956567481278,
+    "high": 0.4399243108353541,
+    "brands": 75,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.37363646682153556,
+    "low": 0.07503181841916894,
+    "high": 0.5773810319041148,
+    "brands": 60,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without the four agency brands": {
+  "H_Sales": {
+   "main": {
+    "value": 0.4808855910799872,
+    "low": 0.2899422295810633,
+    "high": 0.6193940884535648,
+    "brands": 103,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.2241648820894197,
+    "low": -0.005972224326623135,
+    "high": 0.44238746755900804,
+    "brands": 83,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.3882724216367469,
+    "low": 0.0831724745456146,
+    "high": 0.5928737063650464,
+    "brands": 68,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without all seven agency brands": {
+  "H_Sales": {
+   "main": {
+    "value": 0.45984837898521425,
+    "low": 0.25909906498051555,
+    "high": 0.6033687299923383,
+    "brands": 100,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.22868055173436105,
+    "low": -0.01928906171865923,
+    "high": 0.44047929476012726,
+    "brands": 80,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.39473861092817625,
+    "low": 0.0974130372443798,
+    "high": 0.602722210449381,
+    "brands": 65,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without Frontier": {
+  "H_Sales": {
+   "main": {
+    "value": 0.48019214397315246,
+    "low": 0.28654274890877873,
+    "high": 0.6190940751387477,
+    "brands": 106,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.2381095345210246,
+    "low": -0.009211857757720853,
+    "high": 0.45770084008105216,
+    "brands": 86,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.41157666373812707,
+    "low": 0.11169982909915596,
+    "high": 0.5971809956965689,
+    "brands": 70,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without the four agency brands and Crocs": {
+  "H_Sales": {
+   "main": {
+    "value": 0.48687334769146806,
+    "low": 0.30289919782553637,
+    "high": 0.6268437597525653,
+    "brands": 102,
+    "categories": 8
+   },
+   "second": null,
+   "label": "CONFIRMED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.2333152588411242,
+    "low": -0.0065906686447785795,
+    "high": 0.4549431178027142,
+    "brands": 82,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.39838033231871767,
+    "low": 0.09689453323274134,
+    "high": 0.6093081809378705,
+    "brands": 67,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "without all fifteen": {
+  "H_Sales": {
+   "main": {
+    "value": 0.39813939737711607,
+    "low": 0.18613213179533458,
+    "high": 0.5601142759335285,
+    "brands": 92,
+    "categories": 8
+   },
+   "second": null,
+   "label": "UNDETERMINED"
+  },
+  "H_AdMoney": {
+   "main": {
+    "value": 0.21397053839773653,
+    "low": -0.042722281412500875,
+    "high": 0.4292758850198068,
+    "brands": 74,
+    "categories": 7
+   },
+   "second": {
+    "value": 0.3777368688768767,
+    "low": 0.06329710673209955,
+    "high": 0.5817771473946128,
+    "brands": 59,
+    "categories": 6
+   },
+   "label": "UNDETERMINED"
+  }
+ },
+ "one company out": {
+  "draws": 4000,
+  "H_Sales": {
+   "confirmed": [
+    "Chili's",
+    "Domino's",
+    "Cracker Barrel",
+    "Papa Johns",
+    "Dutch Bros",
+    "Krispy Kreme",
+    "Shake Shack",
+    "BJ's Restaurant",
+    "First Watch",
+    "Red Robin",
+    "Cava",
+    "Jack in the Box",
+    "Portillo's",
+    "Wingstop",
+    "Sweetgreen",
+    "Ralph Lauren",
+    "Victoria's Secret",
+    "Under Armour",
+    "Crocs",
+    "Columbia",
+    "Carter's",
+    "Boot Barn",
+    "Lands' End",
+    "Buckle",
+    "The Children's Place",
+    "Torrid",
+    "Zumiez",
+    "Citi Trends",
+    "FIGS",
+    "J.Jill",
+    "Duluth Trading",
+    "Tilly's",
+    "Vince",
+    "Vera Bradley",
+    "Dollar General",
+    "Ross",
+    "Macy's",
+    "BJ's Wholesale",
+    "Dollar Tree",
+    "Kohl's",
+    "Burlington",
+    "Dillard's",
+    "Five Below",
+    "Ollie's",
+    "RH",
+    "La-Z-Boy",
+    "Sleep Number",
+    "Arhaus",
+    "Havertys",
+    "Lovesac",
+    "Ethan Allen",
+    "Purple",
+    "American Airlines",
+    "Southwest",
+    "Alaska Airlines",
+    "Ameriprise",
+    "Edward Jones",
+    "LPL Financial",
+    "Raymond James",
+    "T. Rowe Price",
+    "Interactive Brokers",
+    "Robinhood",
+    "Webull",
+    "Wealthfront",
+    "Sprouts",
+    "Ingles",
+    "Weis",
+    "Grocery Outlet"
+   ],
+   "not_confirmed": [
+    "Starbucks",
+    "McDonald's",
+    "Chipotle",
+    "Texas Roadhouse",
+    "Wendy's",
+    "Noodles & Company",
+    "El Pollo Loco",
+    "Kura Sushi",
+    "GEN Korean BBQ",
+    "Black Rock Coffee",
+    "Nike",
+    "lululemon",
+    "Levi's",
+    "Walmart",
+    "Costco",
+    "Target",
+    "Wayfair",
+    "Flexsteel",
+    "Bassett",
+    "Delta",
+    "United",
+    "JetBlue",
+    "Frontier",
+    "Allegiant",
+    "Sun Country",
+    "Charles Schwab",
+    "Stifel",
+    "Progressive",
+    "Allstate",
+    "Travelers",
+    "The Hartford",
+    "Mercury",
+    "Kemper",
+    "Root",
+    "Safety Insurance",
+    "Donegal",
+    "Lemonade",
+    "Publix",
+    "Natural Grocers"
+   ]
+  },
+  "H_AdMoney": {
+   "confirmed": [
+    "Texas Roadhouse",
+    "Chili's",
+    "Domino's",
+    "Cracker Barrel",
+    "Papa Johns",
+    "Dutch Bros",
+    "Krispy Kreme",
+    "Shake Shack",
+    "First Watch",
+    "Cava",
+    "Jack in the Box",
+    "Wingstop",
+    "Noodles & Company",
+    "El Pollo Loco",
+    "Ralph Lauren",
+    "Levi's",
+    "Under Armour",
+    "Crocs",
+    "Arhaus",
+    "Lovesac",
+    "Ethan Allen",
+    "Interactive Brokers",
+    "Webull"
+   ],
+   "not_confirmed": [
+    "Starbucks",
+    "McDonald's",
+    "Chipotle",
+    "Wendy's",
+    "BJ's Restaurant",
+    "Red Robin",
+    "Portillo's",
+    "Sweetgreen",
+    "Kura Sushi",
+    "GEN Korean BBQ",
+    "Black Rock Coffee",
+    "Nike",
+    "lululemon",
+    "Victoria's Secret",
+    "Columbia",
+    "Carter's",
+    "Boot Barn",
+    "Lands' End",
+    "Buckle",
+    "The Children's Place",
+    "Torrid",
+    "Zumiez",
+    "Citi Trends",
+    "FIGS",
+    "J.Jill",
+    "Duluth Trading",
+    "Tilly's",
+    "Vince",
+    "Vera Bradley",
+    "Walmart",
+    "Costco",
+    "Target",
+    "Dollar General",
+    "Ross",
+    "Macy's",
+    "BJ's Wholesale",
+    "Dollar Tree",
+    "Kohl's",
+    "Burlington",
+    "Dillard's",
+    "Five Below",
+    "Ollie's",
+    "Wayfair",
+    "RH",
+    "La-Z-Boy",
+    "Sleep Number",
+    "Havertys",
+    "Purple",
+    "Flexsteel",
+    "Bassett",
+    "Delta",
+    "United",
+    "American Airlines",
+    "Southwest",
+    "Alaska Airlines",
+    "JetBlue",
+    "Frontier",
+    "Allegiant",
+    "Sun Country",
+    "Charles Schwab",
+    "Ameriprise",
+    "Edward Jones",
+    "LPL Financial",
+    "Raymond James",
+    "T. Rowe Price",
+    "Stifel",
+    "Robinhood",
+    "Wealthfront",
+    "Progressive",
+    "Allstate",
+    "Travelers",
+    "The Hartford",
+    "Mercury",
+    "Kemper",
+    "Root",
+    "Safety Insurance",
+    "Donegal",
+    "Lemonade",
+    "Publix",
+    "Sprouts",
+    "Ingles",
+    "Weis",
+    "Grocery Outlet",
+    "Natural Grocers"
+   ]
+  }
+ },
+ "one more out after the fifteen, advertising confirmed": []
+}

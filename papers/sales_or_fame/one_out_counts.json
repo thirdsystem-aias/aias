@@ -1,0 +1,16 @@
+{
+ "label": "post hoc, no verdict",
+ "what": "companies of Study 2 (of 107) whose removal brings the lower end of the sales test to 0.30 or below, 100,000 draws each",
+ "runs": {
+  "papers/v0_73/posthoc_v0_73.py, starting numbers 70 and 71": 47,
+  "a separate reader, own code, two starting numbers": [
+   48,
+   47
+  ],
+  "a third session, own code, starting numbers 11, 21 and 31": [
+   38,
+   44,
+   46
+  ]
+ }
+}

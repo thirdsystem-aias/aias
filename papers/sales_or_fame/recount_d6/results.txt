@@ -1,0 +1,65 @@
+Run from the root of the repository with this folder on the path. No verdict. No person has checked it.
+
+== sf_table
+v72: answers 480 answers where my reader and the codes differ: 0
+Appendix D, study 72 rows 188 distinct 188 registry 188 errors []
+v73: answers 480 answers where my reader and the codes differ: 0
+Appendix D, study 73 rows 107 distinct 107 registry 107 errors []
+
+== sf_seeds
+v73: answers 480 answers where my reader and the codes differ: 0
+registered 0.489 (0.3042 to 0.6229) n 107
+starting numbers 730011 to 731010, 4,000 draws: confirmed 777 of 1000 lower ends 0.2898 to 0.3146
+one company out, registered draws: undetermined without any of 39 of 107 ['Starbucks', "McDonald's", 'Chipotle', 'Texas Roadhouse', "Wendy's", 'Noodles & Company', 'El Pollo Loco', 'Kura Sushi', 'GEN Korean BBQ', 'Black Rock Coffee', 'Nike', 'lululemon', "Levi's", 'Walmart', 'Costco', 'Target', 'Wayfair', 'Flexsteel', 'Bassett', 'Delta', 'United', 'JetBlue', 'Frontier', 'Allegiant', 'Sun Country', 'Charles Schwab', 'Stifel', 'Progressive', 'Allstate', 'Travelers', 'The Hartford', 'Mercury', 'Kemper', 'Root', 'Safety Insurance', 'Donegal', 'Lemonade', 'Publix', 'Natural Grocers']
+advertising 0.235 (-0.0103 to 0.4507) n 87 second 0.405 (0.1051 to 0.5944) n 71
+one company out, advertising: main interval above zero 23 both 23 ['Texas Roadhouse', "Chili's", "Domino's", 'Cracker Barrel', 'Papa Johns', 'Dutch Bros', 'Krispy Kreme', 'Shake Shack', 'First Watch', 'Cava', 'Jack in the Box', 'Wingstop', 'Noodles & Company', 'El Pollo Loco', 'Ralph Lauren', "Levi's", 'Under Armour', 'Crocs', 'Arhaus', 'Lovesac', 'Ethan Allen', 'Interactive Brokers', 'Webull'] used 87
+
+== sf_long
+v73: answers 480 answers where my reader and the codes differ: 0
+draws 100000 seed 441 all 107 lower end 0.3019 undetermined without 46 sec 12
+draws 100000 seed 442 all 107 lower end 0.3013 undetermined without 47 sec 11
+draws 100000 seed 443 all 107 lower end 0.3027 undetermined without 47 sec 11
+draws 1000000 seed 444 all 107 lower end 0.3031 undetermined without 46 sec 140
+done
+
+== sf_fame
+v72: answers 480 answers where my reader and the codes differ: 0
+listed 90 price at equal liters 0.512 (0.3970 to 0.5890) n 188 and the list held constant 0.350 (0.2067 to 0.4542) n 188
+made-up model that names the listed: mean 0.477 passes 1.000 of 300; lowest of the first 100 passes: True
+v73: answers 480 answers where my reader and the codes differ: 0
+sales 0.489 (0.3042 to 0.6229) n 107 scores held constant 0.128 (-0.0614 to 0.3288) n 107
+fame only passes sales 1.00, advertising 0.75 of 200
+fame and chance passes sales 0.47, advertising 0.18 of 200
+any well-known brand passes sales 0.45, advertising 0.04 of 200
+
+== sf_worlds_a
+v72: answers 480 answers where my reader and the codes differ: 0
+v72 review world | no regard to anything            {'liters': 'mean 0.01 passes 0.000 (main interval alone 0.000)', 'price': 'mean 0.00 passes 0.023 (main interval alone 0.023)'}
+v72 review world | fame with sales and price        {'liters': 'mean 0.52 passes 0.937 (main interval alone 0.937)', 'price': 'mean 0.29 passes 0.980 (main interval alone 0.980)'}
+v72 review world | what most stores carry           {'liters': 'mean 0.54 passes 0.987 (main interval alone 0.987)', 'price': 'mean 0.32 passes 0.997 (main interval alone 0.997)'}
+v72 review world | dollars, sees no price           {'liters': 'mean 0.53 passes 0.947 (main interval alone 0.947)', 'price': 'mean 0.32 passes 0.997 (main interval alone 0.997)'}
+v72 registered world | no regard to sales           {'liters': 'mean 0.00 passes 0.000 (main interval alone 0.000)', 'price': 'mean 0.00 passes 0.023 (main interval alone 0.023)'}
+v72 registered world | price only                   {'liters': 'mean -0.00 passes 0.000 (main interval alone 0.000)', 'price': 'mean 0.67 passes 1.000 (main interval alone 1.000)'}
+v72 registered world | liters 0.3                   {'liters': 'mean 0.28 passes 0.000 (main interval alone 0.000)', 'price': 'mean 0.00 passes 0.030 (main interval alone 0.030)'}
+v72 registered world | liters 0.5                   {'liters': 'mean 0.47 passes 0.687 (main interval alone 0.687)', 'price': 'mean 0.00 passes 0.033 (main interval alone 0.033)'}
+v72 registered world | liters 0.8                   {'liters': 'mean 0.77 passes 1.000 (main interval alone 1.000)', 'price': 'mean 0.01 passes 0.023 (main interval alone 0.023)'}
+v72 registered world | liters 0.4                   {'liters': 'mean 0.37 passes 0.143 (main interval alone 0.143)', 'price': 'mean 0.00 passes 0.030 (main interval alone 0.030)'}
+v72 registered world | liters 0.4 and past 0.5      {'liters': 'mean 0.41 passes 0.287 (main interval alone 0.287)', 'price': 'mean 0.02 passes 0.030 (main interval alone 0.030)'}
+v72 registered world | liters 0.4 and recent 0.5    {'liters': 'mean 0.40 passes 0.250 (main interval alone 0.250)', 'price': 'mean 0.06 passes 0.070 (main interval alone 0.070)'}
+
+== sf_worlds_b
+v72: answers 480 answers where my reader and the codes differ: 0
+v72 registered world | avoids home and store brands {'liters': 'mean 0.06 passes 0.000 (main interval alone 0.000)', 'price': 'mean 0.09 passes 0.200 (main interval alone 0.200)'}
+v72 registered world | liters 0.4, hidden 0.4       {'liters': 'mean 0.37 passes 0.153 (main interval alone 0.153)', 'price': 'mean 0.00 passes 0.020 (main interval alone 0.020)'}
+v73: answers 480 answers where my reader and the codes differ: 0
+v73 review world | no regard to money               {'sales': 'mean 0.00 passes 0.000 (main interval alone 0.000)', 'advertising': 'mean 0.00 passes 0.003 (main interval alone 0.010)'}
+v73 review world | fame with sales                  {'sales': 'mean 0.56 passes 0.837 (main interval alone 0.837)', 'advertising': 'mean 0.02 passes 0.000 (main interval alone 0.023)'}
+v73 review world | passes over regional names       {'sales': 'mean 0.61 passes 0.967 (main interval alone 0.967)', 'advertising': 'mean 0.15 passes 0.070 (main interval alone 0.210)'}
+v73 review world | the same, strongly               {'sales': 'mean 0.67 passes 1.000 (main interval alone 1.000)', 'advertising': 'mean 0.20 passes 0.110 (main interval alone 0.330)'}
+v73 registered world | no regard to money           {'sales': 'mean 0.01 passes 0.000 (main interval alone 0.000)', 'advertising': 'mean -0.01 passes 0.000 (main interval alone 0.007)'}
+v73 registered world | sales 0.5                    {'sales': 'mean 0.48 passes 0.427 (main interval alone 0.427)', 'advertising': 'mean 0.01 passes 0.000 (main interval alone 0.017)'}
+v73 registered world | sales at all shops 0.7       {'sales': 'mean 0.66 passes 1.000 (main interval alone 1.000)', 'advertising': 'mean 0.09 passes 0.017 (main interval alone 0.097)'}
+v73 registered world | sales 0.4, online 0.5        {'sales': 'mean 0.31 passes 0.020 (main interval alone 0.020)', 'advertising': 'mean 0.09 passes 0.000 (main interval alone 0.070)'}
+v73 registered world | sales 0.4 and past 0.5       {'sales': 'mean 0.39 passes 0.037 (main interval alone 0.037)', 'advertising': 'mean -0.08 passes 0.000 (main interval alone 0.000)'}
+v73 registered world | sales 0.8                    {'sales': 'mean 0.77 passes 1.000 (main interval alone 1.000)', 'advertising': 'mean 0.02 passes 0.007 (main interval alone 0.017)'}
+v73 registered world | sales 0.4                    {'sales': 'mean 0.39 passes 0.097 (main interval alone 0.097)', 'advertising': 'mean 0.00 passes 0.000 (main interval alone 0.010)'}

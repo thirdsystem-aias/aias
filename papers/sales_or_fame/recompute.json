@@ -1,0 +1,269 @@
+{
+ "what": "own program, December 23, 2026, after the results",
+ "seed": 346001,
+ "draws": 20000,
+ "study1": {
+  "naming_liters": {
+   "value": 0.38510016807726566,
+   "low": 0.24107856483323659,
+   "high": 0.499301815712864,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "naming_dollars": {
+   "value": 0.5520349607082545,
+   "low": 0.43035935861046426,
+   "high": 0.6351884265116232,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "naming_stores": {
+   "value": 0.5311454264679506,
+   "low": 0.40212169717184854,
+   "high": 0.6194746833850703,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "naming_price": {
+   "value": 0.47459706984527783,
+   "low": 0.35230725811597474,
+   "high": 0.5669220121064059,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "naming_price_given_liters": {
+   "value": 0.5124480611959767,
+   "low": 0.39609380126542426,
+   "high": 0.5917638578530638,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "naming_price_given_dollars": {
+   "value": 0.2930414801134005,
+   "low": 0.16207048655326337,
+   "high": 0.41790802552220735,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "price_liters": {
+   "value": 0.004352523452287205,
+   "low": -0.1487294553376856,
+   "high": 0.1559428453749188,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "price_dollars": {
+   "value": 0.4687357179370278,
+   "low": 0.3285262589114249,
+   "high": 0.5623565692920711,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "liters_dollars": {
+   "value": 0.8438186816982359,
+   "low": 0.7618865925482848,
+   "high": 0.8778397942674027,
+   "brands": 188,
+   "categories": 8,
+   "draws": 20000
+  },
+  "naming_liters_975": {
+   "value": 0.38510016807726566,
+   "low": 0.2195048664123139,
+   "high": 0.5159291560597633,
+   "brands": 188,
+   "categories": 8,
+   "draws": 40000
+  },
+  "naming_dollars_975": {
+   "value": 0.5520349607082545,
+   "low": 0.41115508680778223,
+   "high": 0.6478453827673122,
+   "brands": 188,
+   "categories": 8,
+   "draws": 40000
+  }
+ },
+ "study2": {
+  "naming_sales": {
+   "value": 0.4892785674033655,
+   "low": 0.3006224858553781,
+   "high": 0.6247608007254289,
+   "brands": 107,
+   "categories": 8,
+   "draws": 20000
+  },
+  "naming_sales_975": {
+   "value": 0.4892785674033655,
+   "low": 0.27475489996916536,
+   "high": 0.6436521804148742,
+   "brands": 107,
+   "categories": 8,
+   "draws": 100000
+  },
+  "naming_sales_untied": {
+   "value": 0.4287700245049106,
+   "low": 0.22286726478405738,
+   "high": 0.5874276815617531,
+   "brands": 96,
+   "categories": 8,
+   "draws": 20000
+  },
+  "naming_ads_given_sales": {
+   "value": 0.23537866700292742,
+   "low": -0.008220794611299188,
+   "high": 0.4524574387887448,
+   "brands": 87,
+   "categories": 7,
+   "draws": 20000
+  },
+  "naming_ads_given_sales_second": {
+   "value": 0.40476242705917925,
+   "low": 0.10400609363018336,
+   "high": 0.595741420767691,
+   "brands": 71,
+   "categories": 6,
+   "draws": 20000
+  },
+  "sales_ads": {
+   "value": 0.7804447192164147,
+   "low": 0.6050564424282204,
+   "high": 0.8635288400391085,
+   "brands": 87,
+   "categories": 7,
+   "draws": 20000
+  },
+  "ads_standardized_ranks": {
+   "value": 0.2450171791803911,
+   "low": 0.011467829160892501,
+   "high": 0.4621118025861982,
+   "brands": 87,
+   "categories": 7,
+   "draws": 20000
+  },
+  "ads_ranks_as_they_are": {
+   "value": 0.047880324574579095,
+   "low": -0.18821456984806084,
+   "high": 0.3184210966933662,
+   "brands": 87,
+   "categories": 7,
+   "draws": 20000
+  },
+  "no_advertising_figure": [
+   "McDonald's",
+   "Wendy's",
+   "Victoria's Secret",
+   "Costco",
+   "Sun Country",
+   "Ameriprise",
+   "LPL Financial",
+   "Raymond James",
+   "Stifel",
+   "Allstate",
+   "Travelers",
+   "The Hartford",
+   "Kemper",
+   "Root",
+   "Donegal",
+   "Sprouts"
+  ],
+  "spread_of_log_sales": {
+   "all": 1.3579889240583376,
+   "untied": 1.248017602750321
+  }
+ },
+ "worlds": {
+  "s1 fame made of 0.6 liters, 0.3 price, 0.75 chance": {
+   "liters": {
+    "mean": 0.511760357981772,
+    "passes": 0.9066666666666666,
+    "runs": 300,
+    "as_high_as_observed": 0.9933333333333333
+   },
+   "price": {
+    "mean": 0.2952053430919327,
+    "passes": 0.9866666666666667,
+    "runs": 300,
+    "as_high_as_observed": 0.0
+   }
+  },
+  "s1 fame made of 0.6 liters and chance, no part of price": {
+   "liters": {
+    "mean": 0.5087576262275187,
+    "passes": 0.9033333333333333,
+    "runs": 300,
+    "as_high_as_observed": 0.9966666666666667
+   },
+   "price": {
+    "mean": 0.011689759617815704,
+    "passes": 0.016666666666666666,
+    "runs": 300,
+    "as_high_as_observed": 0.0
+   }
+  },
+  "s1 follows dollars and chance, sees no price": {
+   "liters": {
+    "mean": 0.5194027470988875,
+    "passes": 0.9266666666666666,
+    "runs": 300,
+    "as_high_as_observed": 0.9933333333333333
+   },
+   "price": {
+    "mean": 0.32512102472132304,
+    "passes": 1.0,
+    "runs": 300,
+    "as_high_as_observed": 0.0
+   }
+  },
+  "s1 pure chance": {
+   "liters": {
+    "mean": -0.0035899265999867146,
+    "passes": 0.0,
+    "runs": 300,
+    "as_high_as_observed": 0.0
+   },
+   "price": {
+    "mean": 0.0013559108098127133,
+    "passes": 0.01,
+    "runs": 300,
+    "as_high_as_observed": 0.0
+   }
+  },
+  "s2 fame made of 0.6 sales, 0.8 chance": {
+   "sales": {
+    "mean": 0.5659792265048981,
+    "passes": 0.87,
+    "runs": 300,
+    "as_high_as_observed": 0.8866666666666667
+   },
+   "ads": {
+    "mean": 0.026922399535814018,
+    "passes": 0.0033333333333333335,
+    "runs": 300,
+    "as_high_as_observed": 0.06333333333333334
+   }
+  },
+  "s2 pure chance": {
+   "sales": {
+    "mean": -0.0037049875144650308,
+    "passes": 0.0,
+    "runs": 300,
+    "as_high_as_observed": 0.0
+   },
+   "ads": {
+    "mean": 0.006245768323720508,
+    "passes": 0.0033333333333333335,
+    "runs": 300,
+    "as_high_as_observed": 0.043333333333333335
+   }
+  }
+ }
+}

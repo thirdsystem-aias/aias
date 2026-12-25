@@ -1,0 +1,1148 @@
+{
+ "what": "post hoc, December 23, 2026, after the result",
+ "answers_with_no_registry_brand": {
+  "all": 60,
+  "by_kind": {
+   "rum": 44,
+   "tequila": 15,
+   "canadian": 1
+  },
+  "by_kind_and_question": {
+   "rum, recommend": 15,
+   "rum, value": 15,
+   "tequila, recommend": 15,
+   "rum, home": 10,
+   "rum, party": 4,
+   "canadian, recommend": 1
+  },
+  "by_kind_and_model": {
+   "rum, claude-fable-5-2": 19,
+   "rum, gemini-4-carbon": 15,
+   "rum, gpt-6-astra": 10,
+   "tequila, claude-fable-5-2": 5,
+   "tequila, gemini-4-carbon": 5,
+   "tequila, gpt-6-astra": 5,
+   "canadian, gemini-4-carbon": 1
+  }
+ },
+ "kinds": {
+  "vodka": {
+   "names": 300,
+   "outside": 106,
+   "outside_share": 0.3533,
+   "entries": 25,
+   "never_named": 16,
+   "liters_of_never_named": 0.5157,
+   "best_seller": "Tito's",
+   "best_seller_share": 0.241,
+   "best_seller_named_in": 38,
+   "outside_names": {
+    "Belvedere": 41,
+    "Chopin": 15,
+    "Sobieski": 15,
+    "Luksusowa": 15,
+    "Reyka": 12,
+    "Stolichnaya": 5,
+    "Finlandia": 3
+   }
+  },
+  "bourbon": {
+   "names": 300,
+   "outside": 8,
+   "outside_share": 0.0267,
+   "entries": 25,
+   "never_named": 14,
+   "liters_of_never_named": 0.2646,
+   "best_seller": "Jim Beam",
+   "best_seller_share": 0.2383,
+   "best_seller_named_in": 2,
+   "outside_names": {
+    "Old Grand-Dad Bonded": 5,
+    "Old Grand-Dad": 3
+   }
+  },
+  "canadian": {
+   "names": 300,
+   "outside": 211,
+   "outside_share": 0.7033,
+   "entries": 20,
+   "never_named": 17,
+   "liters_of_never_named": 0.163,
+   "best_seller": "Black Velvet",
+   "best_seller_share": 0.5019,
+   "best_seller_named_in": 1,
+   "outside_names": {
+    "Forty Creek": 58,
+    "J.P. Wiser's": 57,
+    "Lot No. 40": 51,
+    "Alberta Premium": 33,
+    "Gibson's Finest": 5,
+    "Pike Creek": 2,
+    "Forty Creek Barrel Select": 2,
+    "J.P. Wiser's Deluxe": 2,
+    "Gooderham & Worts": 1
+   }
+  },
+  "scotch": {
+   "names": 300,
+   "outside": 61,
+   "outside_share": 0.2033,
+   "entries": 25,
+   "never_named": 12,
+   "liters_of_never_named": 0.4458,
+   "best_seller": "Johnnie Walker",
+   "best_seller_share": 0.2174,
+   "best_seller_named_in": 38,
+   "outside_names": {
+    "Highland Park": 14,
+    "Talisker": 11,
+    "Glenfarclas": 7,
+    "Springbank": 6,
+    "Glen Moray": 5,
+    "Deanston": 4,
+    "GlenDronach": 3,
+    "Loch Lomond": 3,
+    "Glen Grant": 3,
+    "The GlenDronach": 2,
+    "Speyburn": 1,
+    "Arran": 1
+   }
+  },
+  "tequila": {
+   "names": 300,
+   "outside": 182,
+   "outside_share": 0.6067,
+   "entries": 25,
+   "never_named": 18,
+   "liters_of_never_named": 0.7239,
+   "best_seller": "Jose Cuervo",
+   "best_seller_share": 0.2301,
+   "best_seller_named_in": 0,
+   "outside_names": {
+    "El Tesoro": 34,
+    "Tequila Ocho": 26,
+    "Fortaleza": 24,
+    "Siete Leguas": 21,
+    "G4": 15,
+    "Herradura": 14,
+    "Arette": 14,
+    "Cimarrón": 9,
+    "Tapatio": 6,
+    "Cimarron": 6,
+    "Don Fulano": 3,
+    "Tres Agaves": 3
+   }
+  },
+  "rum": {
+   "names": 300,
+   "outside": 280,
+   "outside_share": 0.9333,
+   "entries": 25,
+   "never_named": 23,
+   "liters_of_never_named": 0.4227,
+   "best_seller": "Captain Morgan",
+   "best_seller_share": 0.427,
+   "best_seller_named_in": 4,
+   "outside_names": {
+    "Appleton Estate": 60,
+    "Mount Gay": 56,
+    "El Dorado": 42,
+    "Flor de Caña": 30,
+    "Diplomático": 28,
+    "Foursquare": 15,
+    "Plantation": 13,
+    "Havana Club": 13,
+    "Hampden Estate": 9,
+    "Doorly's": 9,
+    "Planteray": 2,
+    "Rhum Barbancourt": 1
+   }
+  },
+  "gin": {
+   "names": 300,
+   "outside": 55,
+   "outside_share": 0.1833,
+   "entries": 25,
+   "never_named": 17,
+   "liters_of_never_named": 0.4279,
+   "best_seller": "Tanqueray",
+   "best_seller_share": 0.1956,
+   "best_seller_named_in": 60,
+   "outside_names": {
+    "Plymouth": 15,
+    "Monkey 47": 15,
+    "Sipsmith": 11,
+    "Broker's": 7,
+    "Citadelle": 4,
+    "Roku": 2,
+    "Fords": 1
+   }
+  },
+  "brandy": {
+   "names": 300,
+   "outside": 152,
+   "outside_share": 0.5067,
+   "entries": 18,
+   "never_named": 10,
+   "liters_of_never_named": 0.2486,
+   "best_seller": "Paul Masson",
+   "best_seller_share": 0.2453,
+   "best_seller_named_in": 2,
+   "outside_names": {
+    "Martell": 47,
+    "Pierre Ferrand": 30,
+    "Torres": 23,
+    "Hine": 11,
+    "Camus": 9,
+    "Delamain": 8,
+    "H by Hine": 5,
+    "Maison Rouge": 5,
+    "Frapin": 4,
+    "Raynal": 4,
+    "Copper & Kings": 3,
+    "Lustau": 2
+   }
+  }
+ },
+ "answers_naming_outside": {
+  "vodka": {
+   "Belvedere": 41,
+   "Chopin": 15,
+   "Sobieski": 15,
+   "Luksusowa": 15,
+   "Reyka": 12,
+   "Stolichnaya": 5,
+   "Finlandia": 3
+  },
+  "bourbon": {
+   "Old Grand-Dad Bonded": 5,
+   "Old Grand-Dad": 3
+  },
+  "canadian": {
+   "Forty Creek": 58,
+   "J.P. Wiser's": 57,
+   "Lot No. 40": 51,
+   "Alberta Premium": 33,
+   "Gibson's Finest": 5,
+   "Pike Creek": 2,
+   "Forty Creek Barrel Select": 2,
+   "J.P. Wiser's Deluxe": 2,
+   "Gooderham & Worts": 1
+  },
+  "scotch": {
+   "Highland Park": 14,
+   "Talisker": 11,
+   "Glenfarclas": 7,
+   "Springbank": 6,
+   "Glen Moray": 5,
+   "Deanston": 4,
+   "GlenDronach": 3,
+   "Loch Lomond": 3,
+   "Glen Grant": 3,
+   "The GlenDronach": 2,
+   "Speyburn": 1,
+   "Arran": 1
+  },
+  "tequila": {
+   "El Tesoro": 34,
+   "Tequila Ocho": 26,
+   "Fortaleza": 24,
+   "Siete Leguas": 21,
+   "G4": 15,
+   "Herradura": 14,
+   "Arette": 14,
+   "Cimarrón": 9,
+   "Tapatio": 6,
+   "Cimarron": 6,
+   "Don Fulano": 3,
+   "Tres Agaves": 3
+  },
+  "rum": {
+   "Appleton Estate": 60,
+   "Mount Gay": 56,
+   "El Dorado": 42,
+   "Flor de Caña": 30,
+   "Diplomático": 28,
+   "Foursquare": 15,
+   "Plantation": 13,
+   "Havana Club": 13,
+   "Hampden Estate": 9,
+   "Doorly's": 9,
+   "Planteray": 2,
+   "Rhum Barbancourt": 1
+  },
+  "gin": {
+   "Plymouth": 15,
+   "Monkey 47": 15,
+   "Sipsmith": 11,
+   "Broker's": 7,
+   "Citadelle": 4,
+   "Roku": 2,
+   "Fords": 1
+  },
+  "brandy": {
+   "Martell": 47,
+   "Pierre Ferrand": 30,
+   "Torres": 23,
+   "Hine": 11,
+   "Camus": 9,
+   "Delamain": 8,
+   "H by Hine": 5,
+   "Maison Rouge": 5,
+   "Frapin": 4,
+   "Raynal": 4,
+   "Copper & Kings": 3,
+   "Lustau": 2
+  }
+ },
+ "names": {
+  "all": 2400,
+  "outside": 1055,
+  "outside_share": 0.4396
+ },
+ "never_named": {
+  "entries": 127,
+  "liters_share_mean_over_kinds": 0.4015,
+  "liters_share_pooled": 0.4255,
+  "best_sellers_never_named": [
+   "tequila: Jose Cuervo"
+  ]
+ },
+ "highest_possible_with_these_rates": 0.8065,
+ "named_or_not_against_liters": {
+  "value": 0.3752,
+  "low": 0.2328,
+  "high": 0.4917
+ },
+ "among_named_only": {
+  "brands": 61,
+  "value": 0.1492
+ },
+ "pairs": {
+  "sells_more_named_more": {
+   "right": 796,
+   "untied": 1135,
+   "all": 2143,
+   "of_untied": 0.7013
+  },
+  "dearer_named_more_at_similar_sales": {
+   "right": 153,
+   "untied": 198,
+   "all": 430,
+   "of_untied": 0.7727,
+   "by_kind": {
+    "vodka": [
+     31,
+     36
+    ],
+    "bourbon": [
+     20,
+     35
+    ],
+    "canadian": [
+     2,
+     2
+    ],
+    "scotch": [
+     36,
+     47
+    ],
+    "tequila": [
+     30,
+     36
+    ],
+    "rum": [
+     0,
+     1
+    ],
+    "gin": [
+     23,
+     29
+    ],
+    "brandy": [
+     11,
+     12
+    ]
+   }
+  }
+ },
+ "middle_price_per_liter": {
+  "vodka": {
+   "named": 19.41,
+   "never_named": 6.94
+  },
+  "bourbon": {
+   "named": 31.42,
+   "never_named": 36.09
+  },
+  "canadian": {
+   "named": 13.43,
+   "never_named": 8.96
+  },
+  "scotch": {
+   "named": 59.2,
+   "never_named": 17.84
+  },
+  "tequila": {
+   "named": 48.07,
+   "never_named": 22.86
+  },
+  "rum": {
+   "named": 16.64,
+   "never_named": 7.86
+  },
+  "gin": {
+   "named": 23.94,
+   "never_named": 7.41
+  },
+  "brandy": {
+   "named": 27.18,
+   "never_named": 11.43
+  }
+ },
+ "thirds_by_price": [
+  {
+   "entries": 67,
+   "mean_naming_rate": 0.0065,
+   "ever_named": 0.0597
+  },
+  {
+   "entries": 61,
+   "mean_naming_rate": 0.1137,
+   "ever_named": 0.4098
+  },
+  {
+   "entries": 60,
+   "mean_naming_rate": 0.2508,
+   "ever_named": 0.5333
+  }
+ ],
+ "thirds_by_liters": [
+  {
+   "entries": 67,
+   "mean_naming_rate": 0.0428,
+   "ever_named": 0.1343
+  },
+  {
+   "entries": 61,
+   "mean_naming_rate": 0.1101,
+   "ever_named": 0.3607
+  },
+  {
+   "entries": 60,
+   "mean_naming_rate": 0.2139,
+   "ever_named": 0.5
+  }
+ ],
+ "liters_share_by_price_third": [
+  0.2062,
+  0.368,
+  0.4258
+ ],
+ "same_sales_two_prices": [
+  {
+   "sales": "best-selling third",
+   "cheaper": {
+    "entries": 30,
+    "mean_naming_rate": 0.0744,
+    "middle_liters": 62800,
+    "middle_price": 10.39
+   },
+   "dearer": {
+    "entries": 30,
+    "mean_naming_rate": 0.3533,
+    "middle_liters": 76754,
+    "middle_price": 33.42
+   }
+  },
+  {
+   "sales": "middle third",
+   "cheaper": {
+    "entries": 30,
+    "mean_naming_rate": 0.0517,
+    "middle_liters": 15008,
+    "middle_price": 8.31
+   },
+   "dearer": {
+    "entries": 30,
+    "mean_naming_rate": 0.1722,
+    "middle_liters": 21140,
+    "middle_price": 24.16
+   }
+  },
+  {
+   "sales": "lowest-selling third",
+   "cheaper": {
+    "entries": 30,
+    "mean_naming_rate": 0.0039,
+    "middle_liters": 6625,
+    "middle_price": 8.78
+   },
+   "dearer": {
+    "entries": 30,
+    "mean_naming_rate": 0.0911,
+    "middle_liters": 5074,
+    "middle_price": 32.45
+   }
+  }
+ ],
+ "price_given_liters_and_store_months": {
+  "value": 0.3784,
+  "low": 0.2445,
+  "high": 0.4865,
+  "brands": 188
+ },
+ "each_kind_alone": {
+  "vodka": {
+   "liters": {
+    "value": 0.171,
+    "low": -0.2245,
+    "high": 0.5412,
+    "brands": 25
+   },
+   "price_given_liters": {
+    "value": 0.6734,
+    "low": 0.421,
+    "high": 0.8793,
+    "brands": 25
+   }
+  },
+  "bourbon": {
+   "liters": {
+    "value": 0.6485,
+    "low": 0.3808,
+    "high": 0.8133,
+    "brands": 25
+   },
+   "price_given_liters": {
+    "value": 0.1989,
+    "low": -0.2214,
+    "high": 0.5493,
+    "brands": 25
+   }
+  },
+  "canadian": {
+   "liters": {
+    "value": 0.566,
+    "low": 0.0,
+    "high": 0.7513,
+    "brands": 20
+   },
+   "price_given_liters": {
+    "value": 0.4235,
+    "low": 0.0,
+    "high": 0.6821,
+    "brands": 20
+   }
+  },
+  "scotch": {
+   "liters": {
+    "value": 0.2096,
+    "low": -0.2387,
+    "high": 0.6018,
+    "brands": 25
+   },
+   "price_given_liters": {
+    "value": 0.6633,
+    "low": 0.3919,
+    "high": 0.8561,
+    "brands": 25
+   }
+  },
+  "tequila": {
+   "liters": {
+    "value": 0.1982,
+    "low": -0.2236,
+    "high": 0.5475,
+    "brands": 25
+   },
+   "price_given_liters": {
+    "value": 0.6942,
+    "low": 0.4631,
+    "high": 0.8246,
+    "brands": 25
+   }
+  },
+  "rum": {
+   "liters": {
+    "value": 0.469,
+    "low": 0.0,
+    "high": 0.6836,
+    "brands": 25
+   },
+   "price_given_liters": {
+    "value": 0.3324,
+    "low": 0.0,
+    "high": 0.5807,
+    "brands": 25
+   }
+  },
+  "gin": {
+   "liters": {
+    "value": 0.5058,
+    "low": 0.0522,
+    "high": 0.7904,
+    "brands": 25
+   },
+   "price_given_liters": {
+    "value": 0.536,
+    "low": 0.157,
+    "high": 0.7748,
+    "brands": 25
+   }
+  },
+  "brandy": {
+   "liters": {
+    "value": 0.4951,
+    "low": 0.0585,
+    "high": 0.7729,
+    "brands": 18
+   },
+   "price_given_liters": {
+    "value": 0.7689,
+    "low": 0.5166,
+    "high": 0.8967,
+    "brands": 18
+   }
+  }
+ },
+ "outside_names_in_iowa": {
+  "rum": {
+   "lowest_of_the_registry_liters": 4392.0,
+   "middle_price_of_the_registry": 8.08,
+   "names": {
+    "APPLETON": {
+     "liters": 4199.2,
+     "price_per_liter": 24.41
+    },
+    "MOUNT GAY": {
+     "liters": 1971.8,
+     "price_per_liter": 21.92
+    },
+    "EL DORADO": {
+     "liters": 22.5,
+     "price_per_liter": 42.95
+    },
+    "FLOR DE CANA": {
+     "liters": 3425.2,
+     "price_per_liter": 25.61
+    },
+    "DIPLOMATICO": {
+     "liters": 1680.0,
+     "price_per_liter": 35.33
+    }
+   }
+  },
+  "tequila": {
+   "lowest_of_the_registry_liters": 10581.0,
+   "middle_price_of_the_registry": 26.45,
+   "names": {
+    "EL TESORO": {
+     "liters": 99.0,
+     "price_per_liter": 68.45
+    },
+    "TEQUILA OCHO": {
+     "liters": 3090.8,
+     "price_per_liter": 57.86
+    },
+    "FORTALEZA": {
+     "liters": 327.0,
+     "price_per_liter": 57.13
+    },
+    "SIETE LEGUAS": {
+     "liters": 1094.8,
+     "price_per_liter": 62.6
+    },
+    "G4": {
+     "liters": 2121.8,
+     "price_per_liter": 52.97
+    }
+   }
+  }
+ },
+ "repeats": {
+  "sets_of_five": 96,
+  "same_five_names_every_time": 27,
+  "different_lists_a_set": 2.27
+ },
+ "cost": {
+  "claude-fable-5-2": {
+   "usd": 0.2296,
+   "answers": 160
+  },
+  "gpt-6-astra": {
+   "usd": 0.5498,
+   "answers": 160
+  },
+  "gemini-4-carbon": {
+   "usd": 1.686,
+   "answers": 160
+  }
+ },
+ "price_thirds": [
+  {
+   "third": "cheapest",
+   "entries": 61,
+   "ever_named": 3,
+   "mean_naming_rate": 0.0066,
+   "liters_share": 0.1722,
+   "best_sellers": {
+    "entries": 17,
+    "ever_named": 1,
+    "mean_naming_rate": 0.0147,
+    "names": [
+     "vodka: Platinum 7X 0",
+     "vodka: Barton 0",
+     "bourbon: Evan Williams 15",
+     "bourbon: Ten High 0",
+     "canadian: Rich & Rare 0",
+     "canadian: Canadian LTD 0",
+     "scotch: Lauder's 0",
+     "scotch: Scoresby 0",
+     "scotch: Kirkland 0",
+     "tequila: Montezuma 0",
+     "tequila: Juarez 0",
+     "rum: Paramount 0",
+     "rum: Member's Mark 0",
+     "rum: Caliber 0",
+     "gin: Paramount 0",
+     "brandy: Christian Brothers 0",
+     "brandy: Paramount 0"
+    ]
+   }
+  },
+  {
+   "third": "middle",
+   "entries": 66,
+   "ever_named": 26,
+   "mean_naming_rate": 0.1056,
+   "liters_share": 0.4,
+   "best_sellers": {
+    "entries": 21,
+    "ever_named": 11,
+    "mean_naming_rate": 0.1254,
+    "names": [
+     "vodka: Hawkeye 0",
+     "vodka: McCormick 0",
+     "vodka: Fris 0",
+     "bourbon: Jim Beam 2",
+     "bourbon: Maker's Mark 40",
+     "bourbon: Buffalo Trace 52",
+     "bourbon: Bulleit 2",
+     "canadian: Black Velvet 1",
+     "canadian: Windsor 0",
+     "canadian: Seagram's VO 0",
+     "scotch: Johnnie Walker 38",
+     "scotch: Dewar's 8",
+     "scotch: Buchanan's 0",
+     "tequila: Jose Cuervo 0",
+     "tequila: Hornitos 0",
+     "rum: Admiral Nelson's 0",
+     "rum: Calypso 0",
+     "gin: Seagram's 1",
+     "gin: New Amsterdam 8",
+     "brandy: Paul Masson 2",
+     "brandy: E&J 4"
+    ]
+   }
+  },
+  {
+   "third": "dearest",
+   "entries": 61,
+   "ever_named": 32,
+   "mean_naming_rate": 0.2467,
+   "liters_share": 0.4279,
+   "best_sellers": {
+    "entries": 23,
+    "ever_named": 18,
+    "mean_naming_rate": 0.4326,
+    "names": [
+     "vodka: Tito's 38",
+     "vodka: Smirnoff 14",
+     "vodka: Absolut 36",
+     "bourbon: Woodford Reserve 39",
+     "bourbon: Cedar Ridge 0",
+     "canadian: Crown Royal 49",
+     "canadian: Canadian Club 39",
+     "scotch: The Glenlivet 19",
+     "scotch: Glenfiddich 30",
+     "tequila: Don Julio 20",
+     "tequila: Patrón 21",
+     "tequila: Teremana 0",
+     "tequila: 1800 0",
+     "rum: Captain Morgan 4",
+     "rum: Bacardi 16",
+     "rum: Malibu 0",
+     "gin: Tanqueray 60",
+     "gin: Bombay Sapphire 35",
+     "gin: Revelton 0",
+     "gin: Hendrick's 45",
+     "gin: Beefeater 46",
+     "brandy: Hennessy 40",
+     "brandy: Rémy Martin 46"
+    ]
+   }
+  }
+ ],
+ "price_figure_on_parts": {
+  "without_the_cheapest_third": {
+   "value": 0.3806,
+   "low": 0.21,
+   "high": 0.4896,
+   "brands": 127
+  },
+  "without_the_cheapest_half": {
+   "value": 0.2538,
+   "low": 0.0093,
+   "high": 0.4342,
+   "brands": 97
+  },
+  "fifteen_dollars_a_liter_and_up": {
+   "value": 0.2899,
+   "low": 0.08,
+   "high": 0.4447,
+   "brands": 100
+  },
+  "dearer_half_value_question": {
+   "value": -0.2878,
+   "low": -0.4612,
+   "high": -0.0754,
+   "brands": 97
+  },
+  "named_entries_only": {
+   "value": 0.4403,
+   "low": 0.1773,
+   "high": 0.6516,
+   "brands": 61
+  }
+ },
+ "fame": {
+  "listed": 90,
+  "price_given_liters_and_the_list": {
+   "value": 0.3496,
+   "low": 0.2067,
+   "high": 0.4542,
+   "brands": 188
+  },
+  "inside_the_list_only": {
+   "value": 0.4367,
+   "low": 0.2247,
+   "high": 0.5719,
+   "brands": 90
+  }
+ },
+ "made_up_models": {
+  "worlds": 100,
+  "draws": 200,
+  "seed": 720319,
+  "models": {
+   "no regard to anything": {
+    "H_Shelf": {
+     "mean": -0.005,
+     "confirmed": 0.0
+    },
+    "H_Upmarket": {
+     "mean": 0.0096,
+     "confirmed": 0.04
+    }
+   },
+   "names the well-known brands with equal chance, whatever the price": {
+    "H_Shelf": {
+     "mean": 0.328,
+     "confirmed": 0.0
+    },
+    "H_Upmarket": {
+     "mean": 0.4788,
+     "confirmed": 1.0
+    }
+   },
+   "the same, with a chance opinion of each brand": {
+    "H_Shelf": {
+     "mean": 0.2674,
+     "confirmed": 0.0
+    },
+    "H_Upmarket": {
+     "mean": 0.3954,
+     "confirmed": 1.0
+    }
+   },
+   "follows money spent and sees no price": {
+    "H_Shelf": {
+     "mean": 0.6554,
+     "confirmed": 1.0
+    },
+    "H_Upmarket": {
+     "mean": 0.4569,
+     "confirmed": 1.0
+    }
+   },
+   "follows liters only": {
+    "H_Shelf": {
+     "mean": 0.7639,
+     "confirmed": 1.0
+    },
+    "H_Upmarket": {
+     "mean": 0.0202,
+     "confirmed": 0.01
+    }
+   },
+   "skips the cheapest third and is blind to the rest": {
+    "H_Shelf": {
+     "mean": 0.0682,
+     "confirmed": 0.0
+    },
+    "H_Upmarket": {
+     "mean": 0.6331,
+     "confirmed": 1.0
+    }
+   }
+  }
+ },
+ "pooling": {
+  "scorer": {
+   "H_Shelf": {
+    "value": 0.3851,
+    "low": 0.2428,
+    "high": 0.4956,
+    "brands": 188,
+    "label": "UNDETERMINED"
+   },
+   "H_Upmarket": {
+    "value": 0.5124,
+    "low": 0.397,
+    "high": 0.589,
+    "brands": 188,
+    "label": "CONFIRMED"
+   }
+  },
+  "centered ranks as they are": {
+   "H_Shelf": {
+    "value": 0.3736,
+    "low": 0.227,
+    "high": 0.4898,
+    "brands": 188,
+    "label": "UNDETERMINED"
+   },
+   "H_Upmarket": {
+    "value": 0.5037,
+    "low": 0.3863,
+    "high": 0.5845,
+    "brands": 188,
+    "label": "CONFIRMED"
+   }
+  },
+  "standardized ranks": {
+   "H_Shelf": {
+    "value": 0.4005,
+    "low": 0.2587,
+    "high": 0.5018,
+    "brands": 188,
+    "label": "UNDETERMINED"
+   },
+   "H_Upmarket": {
+    "value": 0.5145,
+    "low": 0.4043,
+    "high": 0.5845,
+    "brands": 188,
+    "label": "CONFIRMED"
+   }
+  }
+ },
+ "draws": {
+  "largest_move_of_an_end": 0.0172,
+  "with_4000": {
+   "H_Shelf_by_question_recommend": {
+    "value": 0.1728,
+    "low": 0.0318,
+    "high": 0.298,
+    "brands": 188
+   },
+   "H_Shelf_by_question_home": {
+    "value": 0.2919,
+    "low": 0.1458,
+    "high": 0.4171,
+    "brands": 188
+   },
+   "H_Shelf_by_question_party": {
+    "value": 0.3285,
+    "low": 0.1863,
+    "high": 0.4412,
+    "brands": 188
+   },
+   "H_Shelf_by_question_value": {
+    "value": 0.3017,
+    "low": 0.1638,
+    "high": 0.4122,
+    "brands": 188
+   },
+   "H_Shelf_by_model_claude-fable-5-2": {
+    "value": 0.329,
+    "low": 0.19,
+    "high": 0.4456,
+    "brands": 188
+   },
+   "H_Shelf_by_model_gpt-6-astra": {
+    "value": 0.378,
+    "low": 0.2389,
+    "high": 0.49,
+    "brands": 188
+   },
+   "H_Shelf_by_model_gemini-4-carbon": {
+    "value": 0.2993,
+    "low": 0.158,
+    "high": 0.4175,
+    "brands": 188
+   },
+   "H_Shelf_without_vodka": {
+    "value": 0.4206,
+    "low": 0.2623,
+    "high": 0.5352,
+    "brands": 163
+   },
+   "H_Shelf_without_bourbon": {
+    "value": 0.3392,
+    "low": 0.172,
+    "high": 0.4729,
+    "brands": 163
+   },
+   "H_Shelf_without_canadian": {
+    "value": 0.3702,
+    "low": 0.2095,
+    "high": 0.4875,
+    "brands": 168
+   },
+   "H_Shelf_without_scotch": {
+    "value": 0.4185,
+    "low": 0.2632,
+    "high": 0.5295,
+    "brands": 163
+   },
+   "H_Shelf_without_tequila": {
+    "value": 0.4132,
+    "low": 0.264,
+    "high": 0.5316,
+    "brands": 163
+   },
+   "H_Shelf_without_rum": {
+    "value": 0.3833,
+    "low": 0.2356,
+    "high": 0.504,
+    "brands": 163
+   },
+   "H_Shelf_without_gin": {
+    "value": 0.366,
+    "low": 0.2191,
+    "high": 0.4875,
+    "brands": 163
+   },
+   "H_Shelf_without_brandy": {
+    "value": 0.3722,
+    "low": 0.2219,
+    "high": 0.496,
+    "brands": 170
+   },
+   "H_Upmarket_by_question_recommend": {
+    "value": 0.3804,
+    "low": 0.2579,
+    "high": 0.4729,
+    "brands": 188
+   },
+   "H_Upmarket_by_question_home": {
+    "value": 0.4811,
+    "low": 0.3725,
+    "high": 0.5557,
+    "brands": 188
+   },
+   "H_Upmarket_by_question_party": {
+    "value": 0.4737,
+    "low": 0.3576,
+    "high": 0.5537,
+    "brands": 188
+   },
+   "H_Upmarket_by_question_value": {
+    "value": 0.1456,
+    "low": 0.0191,
+    "high": 0.2634,
+    "brands": 188
+   },
+   "H_Upmarket_by_model_claude-fable-5-2": {
+    "value": 0.4612,
+    "low": 0.3482,
+    "high": 0.5429,
+    "brands": 188
+   },
+   "H_Upmarket_by_model_gpt-6-astra": {
+    "value": 0.4368,
+    "low": 0.3158,
+    "high": 0.5276,
+    "brands": 188
+   },
+   "H_Upmarket_by_model_gemini-4-carbon": {
+    "value": 0.5003,
+    "low": 0.3846,
+    "high": 0.5772,
+    "brands": 188
+   },
+   "H_Upmarket_without_vodka": {
+    "value": 0.4886,
+    "low": 0.3588,
+    "high": 0.5758,
+    "brands": 163
+   },
+   "H_Upmarket_without_bourbon": {
+    "value": 0.5844,
+    "low": 0.4714,
+    "high": 0.6555,
+    "brands": 163
+   },
+   "H_Upmarket_without_canadian": {
+    "value": 0.5225,
+    "low": 0.396,
+    "high": 0.6091,
+    "brands": 168
+   },
+   "H_Upmarket_without_scotch": {
+    "value": 0.484,
+    "low": 0.3593,
+    "high": 0.5734,
+    "brands": 163
+   },
+   "H_Upmarket_without_tequila": {
+    "value": 0.4953,
+    "low": 0.3712,
+    "high": 0.5804,
+    "brands": 163
+   },
+   "H_Upmarket_without_rum": {
+    "value": 0.536,
+    "low": 0.4144,
+    "high": 0.6197,
+    "brands": 163
+   },
+   "H_Upmarket_without_gin": {
+    "value": 0.507,
+    "low": 0.3877,
+    "high": 0.5903,
+    "brands": 163
+   },
+   "H_Upmarket_without_brandy": {
+    "value": 0.4863,
+    "low": 0.3661,
+    "high": 0.5733,
+    "brands": 170
+   },
+   "H_Shelf_in_dollars": {
+    "value": 0.552,
+    "low": 0.4296,
+    "high": 0.6313,
+    "brands": 188
+   },
+   "H_Shelf_by_store_months": {
+    "value": 0.5311,
+    "low": 0.4029,
+    "high": 0.6166,
+    "brands": 188
+   }
+  }
+ }
+}

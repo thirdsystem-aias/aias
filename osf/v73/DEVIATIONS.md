@@ -153,3 +153,19 @@ So the sales result is fragile, and advertising is open. The registered verdicts
 **Who.** Sessions of Claude (Opus 5.6), from public pages, on December 23, 2026. A second session read the sources again and computed the figures with its own code. No person has checked them.
 
 **Effect on the registered verdicts:** none.
+
+## Entry 9 (after the result, 2026-12-25)
+
+**Two papers became one.** The registration speaks of "the study's paper". v0.73 and v0.72 were registered separately, four seconds apart (11:45:54 and 11:45:50 US Central on December 23, 2026), and each had a draft of its own. They are now reported in one paper, "Sales or Fame?", as Study 2 and Study 1.
+
+**When and why.** The idea came after both results were known, from a separate session of Claude (Opus 5.6) that read the two drafts as a critic. The author decided it on December 25, 2026. The studies share the models, the form of the questions, the statistic, the bar of 0.30 and the lack of a measure of fame. Read alone, this one gives a confirmed result with almost no margin that fame could produce. A reader should know that the choice was made with the results in view.
+
+**What it changes.** The form of the report. Each registered test keeps its statistic, its bar and its label, and no verdict or figure combines the studies. `H_Sales` stays CONFIRMED and `H_AdMoney` UNDETERMINED. `H_Growth` is read in December 2027 by the locked rules and goes into a follow-up paper, whatever it says. The promise in §8 on early use holds until that one paper and the full table of this study are public. The full table is in its Appendix D.
+
+**Prior work described too narrowly.** §1 says that no study was found that sets AI answers against reported advertising. It cites Malthouse et al. (2026, arXiv:2609.16304) for another result. That paper sets the prominence of brands beside twelve months of advertising spending as recorded by Kantar, and finds no clear link when four other measures of visibility are held constant (coefficient −0.143, standard error 0.104, p = 0.17, 82 observations). The paper corrects this. The locked text stays as it is.
+
+**New figures made after the result.** With a 97.5% interval, a common correction for two primary tests, the lower end of `H_Sales` would be about 0.275, under the bar. Sales and advertising have a rank correlation of 0.78 (0.61 to 0.86) over the 87 companies of `H_AdMoney`. The program is `papers/sales_or_fame/recompute.py`.
+
+**The short statement.** Entry 8 quotes sentences "Added to the paper's Declarations". The author decided on December 24, 2026 that the joint paper prints his own statement in their place, word for word. Since December 25, 2026 it ends its second sentence as in the paper of v0.75, because the registration marks brands with a tie: "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research." The paper points to Entry 8 for the brands, the sources and the figures without them. The marks in the table of brands stay.
+
+**Effect on verdicts.** None.

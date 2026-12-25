@@ -1,0 +1,70 @@
+key,printed,file,full value
+f.listmean,0.48,papers/v0_72/posthoc_v0_72.json,0.4788
+f.price_list,0.35 (0.21 to 0.45),papers/v0_72/posthoc_v0_72.json,"[0.3496, 0.2067, 0.4542]"
+f.sales_fame,0.13 (−0.06 to 0.33),papers/v0_73/posthoc_v0_73.json,"[0.128, -0.0614, 0.3288]"
+n.adfirms,91,osf/v73/prereg/brands_v0_73.csv,91
+n.cuervo,23%,papers/v0_72/posthoc_v0_72.json,0.2301
+n.greygoose,45,osf/v72/data/table_v0_72.csv,45
+n.investing,−0.18 (−0.84 to 0.51),papers/v0_73/posthoc_v0_73.json,"[-0.1827, -0.8433, 0.5088]"
+n.never1,127,osf/v72/data/v72_verdicts.json,127
+n.never2,58,osf/v73/data/v73_verdicts.json,58
+n.neverliters,43%,papers/v0_72/posthoc_v0_72.json,0.4255
+n.out1,44%,papers/v0_72/posthoc_v0_72.json,0.4396
+n.out2,65%,papers/v0_73/posthoc_v0_73.json,0.6502
+n.outrum,93%,papers/v0_72/posthoc_v0_72.json,0.9333
+n.pairs2,75%,papers/v0_73/posthoc_v0_73.json,0.7459
+n.pairs2n,543,papers/v0_73/posthoc_v0_73.json,543
+n.pool_raw,0.05 (−0.19 to 0.31),papers/v0_73/posthoc_v0_73.json,"[0.0479, -0.1918, 0.3111]"
+n.pool_std,0.25 (0.01 to 0.46),papers/sales_or_fame/recompute.json,"[0.2450171791803911, 0.011467829160892501, 0.4621118025861982]"
+o.ads,23,papers/v0_73/posthoc_ties_v0_73.json,23
+o.sales,39,papers/v0_73/posthoc_ties_v0_73.json,39
+p.0.bever,1,papers/v0_72/posthoc_v0_72.json,1
+p.0.bn,17,papers/v0_72/posthoc_v0_72.json,17
+p.0.brate,1%,papers/v0_72/posthoc_v0_72.json,0.0147
+p.0.entries,61,papers/v0_72/posthoc_v0_72.json,61
+p.0.ever,3,papers/v0_72/posthoc_v0_72.json,3
+p.0.rate,under 1%,papers/v0_72/posthoc_v0_72.json,0.0066
+p.1.bever,11,papers/v0_72/posthoc_v0_72.json,11
+p.1.bn,21,papers/v0_72/posthoc_v0_72.json,21
+p.1.brate,13%,papers/v0_72/posthoc_v0_72.json,0.1254
+p.1.entries,66,papers/v0_72/posthoc_v0_72.json,66
+p.1.ever,26,papers/v0_72/posthoc_v0_72.json,26
+p.1.rate,11%,papers/v0_72/posthoc_v0_72.json,0.1056
+p.2.bever,18,papers/v0_72/posthoc_v0_72.json,18
+p.2.bn,23,papers/v0_72/posthoc_v0_72.json,23
+p.2.brate,43%,papers/v0_72/posthoc_v0_72.json,0.4326
+p.2.entries,61,papers/v0_72/posthoc_v0_72.json,61
+p.2.ever,32,papers/v0_72/posthoc_v0_72.json,32
+p.2.rate,25%,papers/v0_72/posthoc_v0_72.json,0.2467
+ph.without_the_cheapest_third,0.38 (0.21 to 0.49),papers/v0_72/posthoc_v0_72.json,"[0.3806, 0.21, 0.4896]"
+s1.dollars,0.55 (0.45 to 0.63),osf/v72/data/v72_verdicts.json,"[0.5520349607082545, 0.4465578806335894, 0.6335886943314095]"
+s1.liters,0.39 (0.24 to 0.50),osf/v72/data/v72_verdicts.json,"[0.38510016807726566, 0.24278506591550844, 0.4956054274995776]"
+s1.liters95,0.39 (95% interval 0.24 to 0.50),osf/v72/data/v72_verdicts.json,"{""value"": 0.38510016807726566, ""low"": 0.24278506591550844, ""high"": 0.4956054274995776, ""brands"": 188, ""categories"": 8}"
+s1.past,0.08 (−0.06 to 0.21),osf/v72/data/v72_verdicts.json,"[0.07931946950882679, -0.059952105626366256, 0.21139610626698382]"
+s1.price,0.51 (0.40 to 0.59),osf/v72/data/v72_verdicts.json,"[0.5124480611959769, 0.3970170142023914, 0.5890004206414002]"
+s1.price.v,0.51,osf/v72/data/v72_verdicts.json,0.5124480611959769
+s1.price_value,0.15 (0.02 to 0.26),osf/v72/data/v72_verdicts.json,"[0.1456451206057595, 0.01572577221175103, 0.2602013332890458]"
+s1.stores,0.53 (0.40 to 0.63),osf/v72/data/v72_verdicts.json,"[0.5311454264679506, 0.39950317743717245, 0.6265890600088238]"
+s2.ads,0.24 (−0.01 to 0.45),osf/v73/data/v73_verdicts.json,"[0.23537866700292742, -0.010292535685233722, 0.45069264509646884]"
+s2.ads2,0.40 (0.11 to 0.59),osf/v73/data/v73_verdicts.json,"[0.40476242705917936, 0.10513816877840503, 0.594371362963455]"
+s2.adsalone,0.51 (0.31 to 0.66),osf/v73/data/v73_verdicts.json,"[0.5146608971293568, 0.305063034006159, 0.6627535394862439]"
+s2.past,−0.05 (−0.25 to 0.18),osf/v73/data/v73_verdicts.json,"[-0.04924095616687182, -0.24696011615494645, 0.18474158554296313]"
+s2.sales.v,0.49,osf/v73/data/v73_verdicts.json,0.4892785674033655
+s2.sales3,0.49 (0.304 to 0.62),osf/v73/data/v73_verdicts.json,"{""value"": 0.4892785674033655, ""low"": 0.3041516869485483, ""high"": 0.6229123784372467, ""brands"": 107, ""categories"": 8}"
+s2.sales_agency,0.48 (0.29 to 0.62),osf/v73/data/v73_verdicts.json,"[0.4808855910799872, 0.2899422295810633, 0.6193940884535648]"
+s2.sales_franchised,0.48 (0.28 to 0.62),osf/v73/data/v73_verdicts.json,"[0.475113161308534, 0.27594909442332505, 0.6180958704801665]"
+s2.sales_insurers,0.48 (0.29 to 0.62),osf/v73/data/v73_verdicts.json,"[0.48066829669674305, 0.28806408982882864, 0.6186708841577779]"
+s2.sales_mergers,0.47 (0.28 to 0.62),osf/v73/data/v73_verdicts.json,"[0.47028819673652367, 0.278252927603433, 0.6152231165359063]"
+s2.sales_tied,0.43 (0.22 to 0.59),osf/v73/data/v73_verdicts.json,"[0.4287700245049106, 0.22322593406925798, 0.5902067207866261]"
+t2.ads15,0.21 (−0.04 to 0.43),papers/v0_73/posthoc_ties_v0_73.json,"[0.21397053839773653, -0.042722281412500875, 0.4292758850198068]"
+t2.sales15,0.40 (0.19 to 0.56),papers/v0_73/posthoc_ties_v0_73.json,"[0.39813939737711607, 0.18613213179533458, 0.5601142759335285]"
+w.price_dollars_held,0.29 (0.16 to 0.42),papers/sales_or_fame/recompute.json,"[0.2930414801134005, 0.16207048655326337, 0.41790802552220735]"
+w.price_liters,0.00 (−0.15 to 0.16),papers/sales_or_fame/recompute.json,"[0.004352523452287205, -0.1487294553376856, 0.1559428453749188]"
+w.sales975,0.275,papers/sales_or_fame/recompute.json,0.27475489996916536
+w.sales_ads,0.78 (0.61 to 0.86),papers/sales_or_fame/recompute.json,"[0.7804447192164147, 0.6050564424282204, 0.8635288400391085]"
+wo.dollars.liters,93%,papers/sales_or_fame/recompute.json,0.9266666666666666
+wo.dollars.price,100%,papers/sales_or_fame/recompute.json,1.0
+wo.fame.liters,91%,papers/sales_or_fame/recompute.json,0.9066666666666666
+wo.fame.price,99%,papers/sales_or_fame/recompute.json,0.9866666666666667
+wo.fame.price.m,0.30,papers/sales_or_fame/recompute.json,0.2952053430919327
+wo.fame.sales,87%,papers/sales_or_fame/recompute.json,0.87

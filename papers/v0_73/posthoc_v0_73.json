@@ -1,0 +1,419 @@
+{
+ "what": "post hoc, December 23, 2026, after the result",
+ "answers_with_no_registry_brand": {
+  "all": 41,
+  "by_industry": {
+   "supermarkets": 27,
+   "furniture": 6,
+   "insurance": 6,
+   "clothing": 2
+  }
+ },
+ "industries": {
+  "restaurants": {
+   "names": 600,
+   "outside": 365,
+   "outside_share": 0.6083,
+   "entries": 25,
+   "never_named": 13,
+   "largest": "Starbucks",
+   "largest_named_in": 25,
+   "sales_share_of_never_named": 0.1213,
+   "outside_names": {
+    "In-N-Out Burger": 48,
+    "Chick-fil-A": 37,
+    "Culver's": 32,
+    "Dunkin'": 31,
+    "Taco Bell": 30,
+    "Peet's Coffee": 28,
+    "Panera Bread": 22,
+    "The Cheesecake Factory": 13,
+    "Waffle House": 13,
+    "Subway": 10
+   }
+  },
+  "clothing": {
+   "names": 600,
+   "outside": 492,
+   "outside_share": 0.82,
+   "entries": 22,
+   "never_named": 16,
+   "largest": "Nike",
+   "largest_named_in": 28,
+   "sales_share_of_never_named": 0.3453,
+   "outside_names": {
+    "New Balance": 51,
+    "Uniqlo": 47,
+    "Nordstrom": 39,
+    "L.L.Bean": 35,
+    "Patagonia": 33,
+    "Target": 26,
+    "REI": 26,
+    "Old Navy": 24,
+    "DSW": 19,
+    "Brooks": 19
+   }
+  },
+  "stores": {
+   "names": 300,
+   "outside": 88,
+   "outside_share": 0.2933,
+   "entries": 13,
+   "never_named": 8,
+   "largest": "Walmart",
+   "largest_named_in": 48,
+   "sales_share_of_never_named": 0.1044,
+   "outside_names": {
+    "Sam's Club": 31,
+    "Nordstrom": 27,
+    "T.J. Maxx": 22,
+    "TJ Maxx": 4,
+    "Aldi": 4
+   }
+  },
+  "furniture": {
+   "names": 600,
+   "outside": 520,
+   "outside_share": 0.8667,
+   "entries": 11,
+   "never_named": 5,
+   "largest": "Wayfair",
+   "largest_named_in": 28,
+   "sales_share_of_never_named": 0.2351,
+   "outside_names": {
+    "IKEA": 46,
+    "Tempur-Pedic": 43,
+    "Crate & Barrel": 42,
+    "Saatva": 35,
+    "Costco": 33,
+    "Article": 31,
+    "Room & Board": 31,
+    "Pottery Barn": 24,
+    "West Elm": 23,
+    "Tuft & Needle": 16
+   }
+  },
+  "airlines": {
+   "names": 300,
+   "outside": 16,
+   "outside_share": 0.0533,
+   "entries": 9,
+   "never_named": 3,
+   "largest": "Delta",
+   "largest_named_in": 60,
+   "sales_share_of_never_named": 0.0316,
+   "outside_names": {
+    "Breeze Airways": 10,
+    "Hawaiian Airlines": 6
+   }
+  },
+  "investing": {
+   "names": 599,
+   "outside": 373,
+   "outside_share": 0.6227,
+   "entries": 11,
+   "never_named": 2,
+   "largest": "Charles Schwab",
+   "largest_named_in": 60,
+   "sales_share_of_never_named": 0.1948,
+   "outside_names": {
+    "Vanguard": 60,
+    "Merrill Edge": 57,
+    "ETRADE": 56,
+    "Fidelity Investments": 44,
+    "Betterment": 32,
+    "SoFi Invest": 31,
+    "J.P. Morgan Self-Directed Investing": 24,
+    "Ally Invest": 22,
+    "Fidelity": 16,
+    "J.P. Morgan Wealth Management": 9
+   }
+  },
+  "insurance": {
+   "names": 300,
+   "outside": 219,
+   "outside_share": 0.73,
+   "entries": 10,
+   "never_named": 7,
+   "largest": "Progressive",
+   "largest_named_in": 51,
+   "sales_share_of_never_named": 0.1761,
+   "outside_names": {
+    "State Farm": 60,
+    "GEICO": 42,
+    "USAA": 33,
+    "Amica": 25,
+    "Erie Insurance": 18,
+    "Auto-Owners Insurance": 12,
+    "Geico": 8,
+    "Liberty Mutual": 6,
+    "Amica Mutual": 5,
+    "Auto-Owners": 4
+   }
+  },
+  "supermarkets": {
+   "names": 300,
+   "outside": 267,
+   "outside_share": 0.89,
+   "entries": 6,
+   "never_named": 4,
+   "largest": "Publix",
+   "largest_named_in": 32,
+   "sales_share_of_never_named": 0.2313,
+   "outside_names": {
+    "Trader Joe's": 58,
+    "Aldi": 36,
+    "Wegmans": 30,
+    "H-E-B": 30,
+    "Costco": 19,
+    "Kroger": 15,
+    "WinCo Foods": 15,
+    "Lidl": 15,
+    "Walmart": 14,
+    "Whole Foods Market": 11
+   }
+  }
+ },
+ "names": {
+  "all": 3599,
+  "outside": 2340,
+  "outside_share": 0.6502
+ },
+ "other_seeds": {
+  "seeds": 1000,
+  "first": 730011,
+  "draws": 4000,
+  "H_Sales": {
+   "confirmed": 777,
+   "smallest": 0.2898,
+   "largest": 0.3146
+  },
+  "H_AdMoney": {
+   "confirmed": 137,
+   "smallest": -0.0221,
+   "largest": 0.0107
+  }
+ },
+ "ten_times_the_draws": {
+  "seeds": 20,
+  "draws": 40000,
+  "lower_end_above_the_bar": 20,
+  "smallest": 0.3008,
+  "largest": 0.3051
+ },
+ "one_company_out": {
+  "companies": 107,
+  "draws": 100000,
+  "lower_end_at_or_below_the_bar": 47,
+  "lowest": "Wayfair",
+  "lowest_end": 0.284,
+  "highest_end": 0.3273
+ },
+ "fame": {
+  "naming_and_sales_given_fame": {
+   "value": 0.128,
+   "low": -0.0614,
+   "high": 0.3288,
+   "brands": 107
+  },
+  "naming_and_fame": {
+   "value": 0.5722,
+   "low": 0.4069,
+   "high": 0.6816,
+   "brands": 107
+  }
+ },
+ "among_named_only": {
+  "value": 0.2935,
+  "low": -0.0735,
+  "high": 0.5546,
+  "brands": 44
+ },
+ "made_up_models": {
+  "worlds": 100,
+  "models": {
+   "fame only": {
+    "H_Sales": {
+     "mean": 0.6799,
+     "confirmed": 1.0
+    },
+    "H_AdMoney": {
+     "mean": 0.4598,
+     "confirmed": 0.76
+    }
+   },
+   "fame and chance opinions": {
+    "H_Sales": {
+     "mean": 0.4845,
+     "confirmed": 0.51
+    },
+    "H_AdMoney": {
+     "mean": 0.2436,
+     "confirmed": 0.17
+    }
+   },
+   "any well-known brand, with equal chance opinions": {
+    "H_Sales": {
+     "mean": 0.4919,
+     "confirmed": 0.48
+    },
+    "H_AdMoney": {
+     "mean": 0.2103,
+     "confirmed": 0.03
+    }
+   }
+  }
+ },
+ "pooling": {
+  "scorer": {
+   "H_Sales": {
+    "value": 0.4893,
+    "low": 0.3042,
+    "high": 0.6229,
+    "brands": 107,
+    "label": "CONFIRMED"
+   },
+   "H_AdMoney": {
+    "value": 0.2354,
+    "low": -0.0103,
+    "high": 0.4507,
+    "brands": 87,
+    "label": "UNDETERMINED"
+   }
+  },
+  "centered ranks as they are": {
+   "H_Sales": {
+    "value": 0.5311,
+    "low": 0.3234,
+    "high": 0.6712,
+    "brands": 107,
+    "label": "CONFIRMED"
+   },
+   "H_AdMoney": {
+    "value": 0.0479,
+    "low": -0.1918,
+    "high": 0.3111,
+    "brands": 87,
+    "label": "UNDETERMINED"
+   }
+  },
+  "standardized ranks": {
+   "H_Sales": {
+    "value": 0.4964,
+    "low": 0.3074,
+    "high": 0.6265,
+    "brands": 107,
+    "label": "CONFIRMED"
+   },
+   "H_AdMoney": {
+    "value": 0.245,
+    "low": 0.0096,
+    "high": 0.4635,
+    "brands": 87,
+    "label": "CONFIRMED"
+   }
+  }
+ },
+ "highest_possible_with_these_rates": 0.8931,
+ "named_or_not_against_sales": {
+  "value": 0.4913,
+  "low": 0.3197,
+  "high": 0.6208,
+  "brands": 107
+ },
+ "pairs": {
+  "seller_of_more_named_more": 405,
+  "untied": 543,
+  "all": 815,
+  "of_untied": 0.7459
+ },
+ "sales_thirds": [
+  {
+   "third": "lowest",
+   "entries": 35,
+   "ever_named": 8,
+   "mean_naming_rate": 0.061,
+   "best_first_question": 0.0933
+  },
+  {
+   "third": "middle",
+   "entries": 37,
+   "ever_named": 15,
+   "mean_naming_rate": 0.1694,
+   "best_first_question": 0.1874
+  },
+  {
+   "third": "highest",
+   "entries": 35,
+   "ever_named": 26,
+   "mean_naming_rate": 0.3595,
+   "best_first_question": 0.3467
+  }
+ ],
+ "each_industry_alone": {
+  "restaurants": {
+   "value": 0.6388,
+   "low": 0.3407,
+   "high": 0.8188,
+   "brands": 25
+  },
+  "clothing": {
+   "value": 0.4072,
+   "low": -0.0581,
+   "high": 0.716,
+   "brands": 22
+  },
+  "stores": {
+   "value": 0.6766,
+   "low": 0.1728,
+   "high": 0.8872,
+   "brands": 13
+  },
+  "furniture": {
+   "value": 0.3919,
+   "low": -0.3326,
+   "high": 0.8966,
+   "brands": 11
+  },
+  "airlines": {
+   "value": 0.7746,
+   "low": 0.2,
+   "high": 0.986,
+   "brands": 9
+  },
+  "investing": {
+   "value": -0.1827,
+   "low": -0.8433,
+   "high": 0.5088,
+   "brands": 11
+  },
+  "insurance": {
+   "value": 0.809,
+   "low": 0.5254,
+   "high": 0.9517,
+   "brands": 10
+  },
+  "supermarkets": {
+   "value": 0.3381,
+   "low": -0.866,
+   "high": 0.9487,
+   "brands": 6
+  }
+ },
+ "draws": {
+  "largest_move_of_an_end": 0.0608,
+  "ends_that_cross_the_bar": {}
+ },
+ "repeats": {
+  "sets_of_five": 96,
+  "same_names_every_time": 20,
+  "different_sets_on_average": 3.0
+ },
+ "parents_and_other_industries": {
+  "Sam's Club in stores": 31,
+  "Hawaiian Airlines in airlines": 6,
+  "Costco in furniture": 33,
+  "Costco in supermarkets": 19,
+  "Target in clothing": 26
+ }
+}
