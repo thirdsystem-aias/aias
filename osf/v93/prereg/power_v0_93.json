@@ -1,0 +1,432 @@
+{
+ "one_category": [
+  {
+   "questions": 15,
+   "sd": 0.08,
+   "true": 0.75,
+   "COVERS": 0,
+   "CAN'T TELL": 0,
+   "MISSES": 100
+  },
+  {
+   "questions": 15,
+   "sd": 0.08,
+   "true": 0.8,
+   "COVERS": 0,
+   "CAN'T TELL": 9,
+   "MISSES": 91
+  },
+  {
+   "questions": 15,
+   "sd": 0.08,
+   "true": 0.85,
+   "COVERS": 0,
+   "CAN'T TELL": 69,
+   "MISSES": 31
+  },
+  {
+   "questions": 15,
+   "sd": 0.08,
+   "true": 0.88,
+   "COVERS": 1,
+   "CAN'T TELL": 94,
+   "MISSES": 5
+  },
+  {
+   "questions": 15,
+   "sd": 0.08,
+   "true": 0.9,
+   "COVERS": 7,
+   "CAN'T TELL": 93,
+   "MISSES": 1
+  },
+  {
+   "questions": 15,
+   "sd": 0.08,
+   "true": 0.92,
+   "COVERS": 24,
+   "CAN'T TELL": 76,
+   "MISSES": 0
+  },
+  {
+   "questions": 15,
+   "sd": 0.08,
+   "true": 0.95,
+   "COVERS": 52,
+   "CAN'T TELL": 48,
+   "MISSES": 0
+  },
+  {
+   "questions": 15,
+   "sd": 0.08,
+   "true": 0.98,
+   "COVERS": 87,
+   "CAN'T TELL": 13,
+   "MISSES": 0
+  },
+  {
+   "questions": 15,
+   "sd": 0.15,
+   "true": 0.75,
+   "COVERS": 0,
+   "CAN'T TELL": 5,
+   "MISSES": 95
+  },
+  {
+   "questions": 15,
+   "sd": 0.15,
+   "true": 0.8,
+   "COVERS": 0,
+   "CAN'T TELL": 48,
+   "MISSES": 52
+  },
+  {
+   "questions": 15,
+   "sd": 0.15,
+   "true": 0.85,
+   "COVERS": 0,
+   "CAN'T TELL": 89,
+   "MISSES": 11
+  },
+  {
+   "questions": 15,
+   "sd": 0.15,
+   "true": 0.88,
+   "COVERS": 5,
+   "CAN'T TELL": 93,
+   "MISSES": 2
+  },
+  {
+   "questions": 15,
+   "sd": 0.15,
+   "true": 0.9,
+   "COVERS": 13,
+   "CAN'T TELL": 87,
+   "MISSES": 0
+  },
+  {
+   "questions": 15,
+   "sd": 0.15,
+   "true": 0.92,
+   "COVERS": 26,
+   "CAN'T TELL": 74,
+   "MISSES": 0
+  },
+  {
+   "questions": 15,
+   "sd": 0.15,
+   "true": 0.95,
+   "COVERS": 49,
+   "CAN'T TELL": 51,
+   "MISSES": 0
+  },
+  {
+   "questions": 15,
+   "sd": 0.15,
+   "true": 0.98,
+   "COVERS": 76,
+   "CAN'T TELL": 24,
+   "MISSES": 0
+  },
+  {
+   "questions": 42,
+   "sd": 0.08,
+   "true": 0.75,
+   "COVERS": 0,
+   "CAN'T TELL": 0,
+   "MISSES": 100
+  },
+  {
+   "questions": 42,
+   "sd": 0.08,
+   "true": 0.8,
+   "COVERS": 0,
+   "CAN'T TELL": 0,
+   "MISSES": 100
+  },
+  {
+   "questions": 42,
+   "sd": 0.08,
+   "true": 0.85,
+   "COVERS": 0,
+   "CAN'T TELL": 18,
+   "MISSES": 82
+  },
+  {
+   "questions": 42,
+   "sd": 0.08,
+   "true": 0.88,
+   "COVERS": 1,
+   "CAN'T TELL": 83,
+   "MISSES": 17
+  },
+  {
+   "questions": 42,
+   "sd": 0.08,
+   "true": 0.9,
+   "COVERS": 4,
+   "CAN'T TELL": 94,
+   "MISSES": 1
+  },
+  {
+   "questions": 42,
+   "sd": 0.08,
+   "true": 0.92,
+   "COVERS": 28,
+   "CAN'T TELL": 72,
+   "MISSES": 0
+  },
+  {
+   "questions": 42,
+   "sd": 0.08,
+   "true": 0.95,
+   "COVERS": 83,
+   "CAN'T TELL": 17,
+   "MISSES": 0
+  },
+  {
+   "questions": 42,
+   "sd": 0.08,
+   "true": 0.98,
+   "COVERS": 98,
+   "CAN'T TELL": 2,
+   "MISSES": 0
+  },
+  {
+   "questions": 42,
+   "sd": 0.15,
+   "true": 0.75,
+   "COVERS": 0,
+   "CAN'T TELL": 0,
+   "MISSES": 100
+  },
+  {
+   "questions": 42,
+   "sd": 0.15,
+   "true": 0.8,
+   "COVERS": 0,
+   "CAN'T TELL": 2,
+   "MISSES": 98
+  },
+  {
+   "questions": 42,
+   "sd": 0.15,
+   "true": 0.85,
+   "COVERS": 0,
+   "CAN'T TELL": 58,
+   "MISSES": 42
+  },
+  {
+   "questions": 42,
+   "sd": 0.15,
+   "true": 0.88,
+   "COVERS": 2,
+   "CAN'T TELL": 92,
+   "MISSES": 6
+  },
+  {
+   "questions": 42,
+   "sd": 0.15,
+   "true": 0.9,
+   "COVERS": 7,
+   "CAN'T TELL": 93,
+   "MISSES": 1
+  },
+  {
+   "questions": 42,
+   "sd": 0.15,
+   "true": 0.92,
+   "COVERS": 27,
+   "CAN'T TELL": 72,
+   "MISSES": 0
+  },
+  {
+   "questions": 42,
+   "sd": 0.15,
+   "true": 0.95,
+   "COVERS": 55,
+   "CAN'T TELL": 45,
+   "MISSES": 0
+  },
+  {
+   "questions": 42,
+   "sd": 0.15,
+   "true": 0.98,
+   "COVERS": 88,
+   "CAN'T TELL": 12,
+   "MISSES": 0
+  },
+  {
+   "questions": 57,
+   "sd": 0.08,
+   "true": 0.75,
+   "COVERS": 0,
+   "CAN'T TELL": 0,
+   "MISSES": 100
+  },
+  {
+   "questions": 57,
+   "sd": 0.08,
+   "true": 0.8,
+   "COVERS": 0,
+   "CAN'T TELL": 0,
+   "MISSES": 100
+  },
+  {
+   "questions": 57,
+   "sd": 0.08,
+   "true": 0.85,
+   "COVERS": 0,
+   "CAN'T TELL": 7,
+   "MISSES": 93
+  },
+  {
+   "questions": 57,
+   "sd": 0.08,
+   "true": 0.88,
+   "COVERS": 0,
+   "CAN'T TELL": 79,
+   "MISSES": 21
+  },
+  {
+   "questions": 57,
+   "sd": 0.08,
+   "true": 0.9,
+   "COVERS": 5,
+   "CAN'T TELL": 94,
+   "MISSES": 1
+  },
+  {
+   "questions": 57,
+   "sd": 0.08,
+   "true": 0.92,
+   "COVERS": 38,
+   "CAN'T TELL": 62,
+   "MISSES": 0
+  },
+  {
+   "questions": 57,
+   "sd": 0.08,
+   "true": 0.95,
+   "COVERS": 94,
+   "CAN'T TELL": 6,
+   "MISSES": 0
+  },
+  {
+   "questions": 57,
+   "sd": 0.08,
+   "true": 0.98,
+   "COVERS": 99,
+   "CAN'T TELL": 1,
+   "MISSES": 0
+  },
+  {
+   "questions": 57,
+   "sd": 0.15,
+   "true": 0.75,
+   "COVERS": 0,
+   "CAN'T TELL": 0,
+   "MISSES": 100
+  },
+  {
+   "questions": 57,
+   "sd": 0.15,
+   "true": 0.8,
+   "COVERS": 0,
+   "CAN'T TELL": 0,
+   "MISSES": 100
+  },
+  {
+   "questions": 57,
+   "sd": 0.15,
+   "true": 0.85,
+   "COVERS": 0,
+   "CAN'T TELL": 44,
+   "MISSES": 56
+  },
+  {
+   "questions": 57,
+   "sd": 0.15,
+   "true": 0.88,
+   "COVERS": 2,
+   "CAN'T TELL": 88,
+   "MISSES": 10
+  },
+  {
+   "questions": 57,
+   "sd": 0.15,
+   "true": 0.9,
+   "COVERS": 6,
+   "CAN'T TELL": 93,
+   "MISSES": 1
+  },
+  {
+   "questions": 57,
+   "sd": 0.15,
+   "true": 0.92,
+   "COVERS": 26,
+   "CAN'T TELL": 74,
+   "MISSES": 0
+  },
+  {
+   "questions": 57,
+   "sd": 0.15,
+   "true": 0.95,
+   "COVERS": 62,
+   "CAN'T TELL": 38,
+   "MISSES": 0
+  },
+  {
+   "questions": 57,
+   "sd": 0.15,
+   "true": 0.98,
+   "COVERS": 92,
+   "CAN'T TELL": 8,
+   "MISSES": 0
+  }
+ ],
+ "study": [
+  {
+   "world": "All lists cover 97%",
+   "CONFIRMED": 58,
+   "UNDETERMINED": 42,
+   "FALSIFIED": 0
+  },
+  {
+   "world": "All lists cover 95%",
+   "CONFIRMED": 16,
+   "UNDETERMINED": 84,
+   "FALSIFIED": 0
+  },
+  {
+   "world": "All lists cover 90%",
+   "CONFIRMED": 0,
+   "UNDETERMINED": 100,
+   "FALSIFIED": 0
+  },
+  {
+   "world": "All lists cover 85%",
+   "CONFIRMED": 0,
+   "UNDETERMINED": 0,
+   "FALSIFIED": 100
+  },
+  {
+   "world": "Nine cover 97%, two cover 70%",
+   "CONFIRMED": 11,
+   "UNDETERMINED": 89,
+   "FALSIFIED": 0
+  },
+  {
+   "world": "Eight cover 97%, three cover 80%",
+   "CONFIRMED": 0,
+   "UNDETERMINED": 26,
+   "FALSIFIED": 74
+  },
+  {
+   "world": "Half cover 97%, half 75%",
+   "CONFIRMED": 0,
+   "UNDETERMINED": 0,
+   "FALSIFIED": 100
+  }
+ ]
+}
