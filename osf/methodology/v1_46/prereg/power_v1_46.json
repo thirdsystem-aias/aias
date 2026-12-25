@@ -1,0 +1,58 @@
+{
+ "The writer changes nothing; questions favor different brands": {
+  "ratio": 0.9741422222033163,
+  "loss_of_separation": -7.793831513418281e-05,
+  "CONFIRMED": 0.0,
+  "UNDETERMINED": 11.3,
+  "FALSIFIED": 88.7
+ },
+ "Same, and some questions bring up more listed brands than others": {
+  "ratio": 0.8561446112163087,
+  "loss_of_separation": 0.00010119408492675285,
+  "CONFIRMED": 56.4,
+  "UNDETERMINED": 41.6,
+  "FALSIFIED": 2.0
+ },
+ "One set brings up a few more listed brands": {
+  "ratio": 0.7846033603360275,
+  "loss_of_separation": -9.474405579576483e-05,
+  "CONFIRMED": 94.8,
+  "UNDETERMINED": 5.2,
+  "FALSIFIED": 0.0
+ },
+ "One set brings up many more listed brands": {
+  "ratio": 0.5916709088553201,
+  "loss_of_separation": 0.0021445404171814156,
+  "CONFIRMED": 100.0,
+  "UNDETERMINED": 0.0,
+  "FALSIFIED": 0.0
+ },
+ "Many more, and each set favors its own brands": {
+  "ratio": 0.6968104104555596,
+  "loss_of_separation": -0.0024941406569081908,
+  "CONFIRMED": 100.0,
+  "UNDETERMINED": 0.0,
+  "FALSIFIED": 0.0
+ },
+ "Each set favors its own brands, equally many": {
+  "ratio": 0.969323807287664,
+  "loss_of_separation": 0.0004716883063560777,
+  "CONFIRMED": 0.0,
+  "UNDETERMINED": 14.9,
+  "FALSIFIED": 85.1
+ },
+ "One set lifts famous brands and drops the others": {
+  "ratio": 0.862067315794938,
+  "loss_of_separation": 0.005245906553821061,
+  "CONFIRMED": 70.0,
+  "UNDETERMINED": 28.5,
+  "FALSIFIED": 1.5
+ },
+ "Many more, all of them famous": {
+  "ratio": 0.4873808903259114,
+  "loss_of_separation": 0.029095909913875402,
+  "CONFIRMED": 55.9,
+  "UNDETERMINED": 44.1,
+  "FALSIFIED": 0.0
+ }
+}
