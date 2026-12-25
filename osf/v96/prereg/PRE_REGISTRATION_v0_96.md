@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.96. How good are our own predictions?
 
-**Draft r1 of December 25, 2026, before the lock.** The first part is a **re-analysis**: every result in it is published, and we had read them all. The second part is about results that don't exist yet, or that nobody has opened. No model is called and nothing is spent.
+**Revision r1, locked on 2026-12-25 (UTC).** The first part is a **re-analysis**: every result in it is published, and we had read them all. The second part is about results that don't exist yet, or that nobody has opened. No model is called and nothing is spent.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
