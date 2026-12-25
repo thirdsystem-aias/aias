@@ -1,0 +1,48 @@
+{
+ "models": {
+  "claude-opus-4-5": {
+   "available": true,
+   "http": 200,
+   "served_model": "claude-opus-4-5-20251101",
+   "cost_usd": 0.00017
+  },
+  "gpt-4o": {
+   "available": true,
+   "http": 200,
+   "served_model": "gpt-4o-2024-08-06",
+   "cost_usd": 5.5e-05
+  },
+  "gpt-4o-mini": {
+   "available": true,
+   "http": 200,
+   "served_model": "gpt-4o-mini-2024-07-18",
+   "cost_usd": 3.2999999999999997e-06
+  },
+  "gemini-2.5-flash-lite": {
+   "available": true,
+   "http": 200,
+   "served_model": "gemini-2.5-flash-lite",
+   "cost_usd": 1.2000000000000002e-06
+  },
+  "claude-fable-5-2": {
+   "available": true,
+   "http": 200,
+   "served_model": "claude-fable-5-2",
+   "cost_usd": 0.000944
+  },
+  "gpt-6-astra": {
+   "available": true,
+   "http": 200,
+   "served_model": "gpt-6-astra",
+   "cost_usd": 0.00038
+  },
+  "gemini-4-carbon": {
+   "available": true,
+   "http": 200,
+   "served_model": "gemini-4-carbon",
+   "cost_usd": 0.002124
+  }
+ },
+ "checked_utc": "2026-12-25T13:30:29.218639+00:00",
+ "served_check_utc": "2026-12-25T13:30:49.796700+00:00"
+}
