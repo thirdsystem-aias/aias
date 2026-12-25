@@ -1,0 +1,259 @@
+id,study,month,test,published
+t001,v0.18,May 2026,Regime4 indie fragrance,PARTIAL
+t002,v0.18,May 2026,IdentityLoad moderator,PARTIAL
+t003,v0.18,May 2026,Recognition Recall dissociation generalization,DISSOCIATION PARTIAL
+t004,v0.20,May 2026,Type2 emergence,PARTIAL
+t005,v0.20,May 2026,Regime4 skincare,FALSIFIED
+t006,v0.20,May 2026,Dissociation substrate generalization,GENERALIZED
+t007,v0.20,May 2026,IdentityLoad moderator,NARROWED
+t008,v0.21,May 2026,Type2 emergence,EMERGED
+t009,v0.21,May 2026,Regime4 cosmetics,FALSIFIED
+t010,v0.21,May 2026,Dissociation substrate generalization,GENERALIZED
+t011,v0.21,May 2026,IdentityLoad moderator,NARROWED
+t012,v0.22,May 2026,Phantom Defunct,FALSIFIED
+t013,v0.22,May 2026,Phantom Brand Persistence heritage,CONFIRMED
+t014,v0.22,May 2026,Regime4 automotive,FALSIFIED
+t015,v0.22,May 2026,Dissoc substrate generalization,GENERALIZED
+t016,v0.22,May 2026,IdentityLoad direct,CONFIRMED
+t017,v0.22,May 2026,SubstrateRecognition PreScreen,UNIFORM SATURATION
+t018,v0.23,May 2026,Regime4,supported
+t019,v0.23,May 2026,RecognitionPrescreen,supported
+t020,v0.23,May 2026,Phantom,not testable
+t021,v0.23,May 2026,ILDirect,falsified
+t022,v0.23,May 2026,C2 TwoChannel,supported
+t023,v0.23,May 2026,ConglomeratePortfolio,falsified
+t024,v0.25,May 2026,Convergent validity (composite),CONFIRMED
+t025,v0.25,May 2026,Convergent validity (Recognition alone),FALSIFIED
+t026,v0.25,May 2026,Convergent validity (Category Recall alone),CONFIRMED
+t027,v0.25,May 2026,Discriminant anchoring,PARTIAL
+t028,v0.25,May 2026,Cell-level monotonicity,PARTIAL
+t029,v0.25,May 2026,Discriminant validity (Identity Load),CONFIRMED
+t030,v0.26,May 2026,PV Primary,FALSIFIED
+t031,v0.26,May 2026,PV Pooled,FALSIFIED
+t032,v0.26,May 2026,PV CellA,FALSIFIED
+t033,v0.26,May 2026,PV Absent,UNDETERMINED
+t034,v0.27,May 2026,CV3 Primary,FALSIFIED
+t035,v0.27,May 2026,CV3 Profound,NOT RUN
+t036,v0.27,May 2026,CV3 SOM,NOT RUN
+t037,v0.27,May 2026,CV3 Discriminant,NOT RUN
+t038,v0.27,May 2026,CV3 Component,EXPLORATORY
+t039,v0.27,May 2026,CV3 Recognition Null,CONFIRMED
+t040,v0.28,Jun 2026,Disc Familiarity,UNDETERMINED
+t041,v0.28,Jun 2026,Disc Recognition,CONFIRMED
+t042,v0.28,Jun 2026,Dissociation,FULL
+t043,v0.29,Jun 2026,CV Baseline,CONFIRMED
+t044,v0.30,Jun 2026,CPC Computable,CONFIRM
+t045,v0.30,Jun 2026,CPC LevelConfound,UNDETERMINED
+t046,v0.30,Jun 2026,CPC LevelCorrected,UNDETERMINED
+t047,v0.30,Jun 2026,CPC SubstrateVariation,CONFIRM
+t048,v0.31,Jun 2026,CPC Computable,CONFIRM
+t049,v0.31,Jun 2026,CPC CrossCategory,CONFIRM
+t050,v0.32,Jun 2026,ScoreRankStable,CONFIRMED
+t051,v0.32,Jun 2026,ScoreMagnitudeStable,FALSIFIED
+t052,v0.32,Jun 2026,EmergingInstability,FALSIFIED
+t053,v0.33,Jun 2026,Provider Asymmetry,CONFIRMED
+t054,v0.33,Jun 2026,Provider Beyond Presence,CONFIRMED
+t055,v0.33,Jun 2026,Provider Ordinal,UNINFORMATIVE (n.s.; N=5 underpowered)
+t056,v0.33,Jun 2026,Provider Phantom,Descriptive only
+t057,v0.34,Jun 2026,CPC Temporal Stability,CONFIRMED
+t058,v0.34,Jun 2026,CPC Drift Beyond Presence,MARGINAL
+t059,v0.34,Jun 2026,Presence Temporal Stability,MARGINAL
+t060,v0.34,Jun 2026,Phantom Temporal Persistence,DESCRIPTIVE
+t061,v0.35,Jun 2026,Phantom CPC Signature,CONFIRMED
+t062,v0.35,Jun 2026,Phantom Beyond Presence,UNDETERMINED (control flip)
+t063,v0.35,Jun 2026,Phantom Cross Substrate,"UNINFORMATIVE (n.s.; underpowered N=4; 4/4 concordant, p=0.125)"
+t064,v0.35,Jun 2026,Phantom t2 Stability,DESCRIPTIVE
+t065,v0.36,Jun 2026,RegimeInheritance,NOT SUPPORTED
+t066,v0.36,Jun 2026,RegimeAutonomy,NOT SUPPORTED
+t067,v0.36,Jun 2026,ResidualStructure,NOT SUPPORTED
+t068,v0.36,Jun 2026,SaturationDegeneracy,NOT SUPPORTED
+t069,v0.37,Jul 2026,IL Consistency,FALSIFIED
+t070,v0.37,Jul 2026,IL Presence Robustness,partial NULL
+t071,v0.37,Jul 2026,IL Cross Substrate,DESCRIPTIVE (N=3 substrates; no inferential claim)
+t072,v0.37,Jul 2026,IL t2 Stability,DESCRIPTIVE (walled; no confirmatory threshold)
+t073,v0.41,Nov 2026,Phi LongHorizon,CONFIRMED
+t074,v0.41,Nov 2026,Presence LongHorizon,CONFIRMED
+t075,v0.41,Nov 2026,Horizon Decay,MARGINAL
+t076,v0.41,Nov 2026,Drift Dissociation,CONFIRMED
+t077,v0.41,Nov 2026,Phantom LongPersistence,DESCRIPTIVE
+t078,v1.7,Jun 2026,CPC Defined,FALSIFIED
+t079,v1.7,Jun 2026,CPC Dissociates,FALSIFIED
+t080,v1.7,Jun 2026,CPC PhantomNull,CONFIRM
+t081,v1.8,Jul 2026,CV Reproduces,CONFIRMED (|rho| >= 0.50)
+t082,v1.8,Jul 2026,MeanIndependent,CONFIRMED (|rho| <= 0.50)
+t083,v1.8,Jul 2026,LowRecallDefined,CONFIRMED (full recovery; 100% phi-defined among >=1-surfacing AND phi-defined strictly contains CV-CPC raw-defined AND non-empty low-recall gain)
+t084,v1.8,Jul 2026,GradedRecognition,FORWARD-SPEC (frozen data not re-scorable)
+t085,v1.8,Jul 2026,PositionalDissociation,CONFIRMED (non-redundant + discordants exist)
+t086,v1.8,Jul 2026,PhantomSignature,NULL
+t087,v1.9,Nov 2026,Presence Score Reliability,CONFIRMED
+t088,v1.9,Nov 2026,Dissociation t3,CONFIRMED
+t089,v1.9,Nov 2026,Consistency Reliability,CONFIRMED
+t090,v1.9,Nov 2026,NoComposite t3,DESCRIPTIVE
+t091,v1.10,Nov 2026,Sep Presence,MARGINAL
+t092,v1.10,Nov 2026,Sep Consistency,CONFIRMED
+t093,v1.10,Nov 2026,Rank Stability,CONFIRMED
+t094,v1.10,Nov 2026,Sep Presence Early,FALSIFIED
+t095,v1.10,Nov 2026,Rank LongHorizon,CONFIRMED
+t096,v1.10,Nov 2026,Early Stability,CONFIRMED
+t097,v1.14 + v1.16,Nov 2026,v1.14 Sep Presence,MARGINAL
+t098,v1.14 + v1.16,Nov 2026,v1.14 Sep Consistency,CONFIRMED
+t099,v1.14 + v1.16,Nov 2026,v1.14 Sep Presence S1,MARGINAL
+t100,v1.14 + v1.16,Nov 2026,v1.14 Sep Coverage,INACTIVE
+t101,v1.14 + v1.16,Nov 2026,v1.14 Sep Grounding,INACTIVE
+t102,v1.14 + v1.16,Nov 2026,v1.14 Sep Sentiment,INACTIVE
+t103,v1.14 + v1.16,Nov 2026,Sep Presence,MARGINAL
+t104,v1.14 + v1.16,Nov 2026,Sep Consistency,CONFIRMED
+t105,v1.14 + v1.16,Nov 2026,Retest t1 t2,CONFIRMED
+t106,v1.14 + v1.16,Nov 2026,Sep Presence t4 S1,MARGINAL
+t107,v1.14 + v1.16,Nov 2026,Retest t2 t3,CONFIRMED
+t108,v1.12,Nov 2026,Sep Presence,CONFIRMED
+t109,v1.12,Nov 2026,Sep Consistency,CONFIRMED
+t110,v1.12,Nov 2026,Sep NamingRate,CONFIRMED
+t111,v1.12,Nov 2026,Reliability,CONFIRMED
+t112,v1.12,Nov 2026,Sep Ranking,CONFIRMED
+t113,v1.12,Nov 2026,Sep Sentiment,INACTIVE
+t114,v1.12,Nov 2026,Sep Presence Legacy,CONFIRMED
+t115,v1.12,Nov 2026,Panel Replication,CONFIRMED
+t116,v0.40,Nov 2026,Reinforce,CONFIRMED
+t117,v0.40,Nov 2026,Amplify,FALSIFIED
+t118,v0.40,Nov 2026,Afterlife,UNDETERMINED
+t119,v0.40,Nov 2026,Decay,PARTIAL
+t120,v0.40,Nov 2026,Flag,CONFIRMED
+t121,v0.40,Nov 2026,Search,PARTIAL
+t122,v1.19,Nov 2026,H32 SetSampling,MARGINAL
+t123,v1.19,Nov 2026,H32 CueType,CONFIRMED
+t124,v1.19,Nov 2026,H34 Floor Signature,FALSIFIED
+t125,v1.19,Nov 2026,H34 Floor BeyondPresence,FALSIFIED
+t126,v1.19,Nov 2026,H34 Defunct Occupancy,UNDETERMINED
+t127,v1.19,Nov 2026,H35 IL Coverage,UNDETERMINED
+t128,v1.19,Nov 2026,H35 IL Robust,UNDETERMINED
+t129,v1.19,Nov 2026,H35 IL CueType,UNDETERMINED
+t130,v1.19,Nov 2026,H36 Profile Replication,FALSIFIED
+t131,v1.19,Nov 2026,H36 Typology,NO TYPOLOGY
+t132,v0.42,Nov 2026,Gen Presence,CONFIRMED
+t133,v0.42,Nov 2026,Gen Phi,MARGINAL
+t134,v0.42,Nov 2026,Search Presence,search-robust
+t135,v0.43,Nov 2026,Pred Presence,FALSIFIED
+t136,v0.43,Nov 2026,Pred Presence SA,FALSIFIED
+t137,v0.43,Nov 2026,Pred Presence Momentum,FALSIFIED
+t138,v0.43,Nov 2026,Pred Consistency,UNDETERMINED
+t139,v1.20,Nov 2026,Judge Agreement,CONFIRMED
+t140,v1.20,Nov 2026,Sep Presence,FALSIFIED
+t141,v1.20,Nov 2026,Sep Consistency,CONFIRMED
+t142,v1.20,Nov 2026,Stability Short,CONFIRMED
+t143,v1.20,Nov 2026,Sep Ranking,MARGINAL
+t144,v1.20,Nov 2026,Stability Long,CONFIRMED
+t145,v1.20,Nov 2026,Naming Frequency,FALSIFIED
+t146,v1.20,Nov 2026,Recognition Sep,MARGINAL
+t147,v1.20,Nov 2026,Self Preference,CONFIRMED
+t148,v1.13,Nov 2026,Sep Presence,MARGINAL
+t149,v1.13,Nov 2026,Sep Consistency,CONFIRMED
+t150,v1.13,Nov 2026,Run Reliability,UNDETERMINED
+t151,v1.13,Nov 2026,Sep Ranking,CONFIRMED
+t152,v1.13,Nov 2026,Sep Sentiment,INACTIVE
+t153,v1.13,Nov 2026,Sep Coverage,MARGINAL
+t154,v1.13,Nov 2026,Struct Gap,UNDETERMINED
+t155,v0.44,Nov 2026,Spread,CONFIRMED
+t156,v0.44,Nov 2026,Tier,CONFIRMED
+t157,v0.44,Nov 2026,Separation,CONFIRMED
+t158,v0.62,Nov 2026,Lang Presence es,CONFIRMED
+t159,v0.62,Nov 2026,Lang Presence ko,CONFIRMED
+t160,v0.62,Nov 2026,Lang Presence zh,CONFIRMED
+t161,v0.62,Nov 2026,Lang Phi es,CONFIRMED
+t162,v0.62,Nov 2026,Lang Phi ko,MARGINAL
+t163,v0.62,Nov 2026,Lang Phi zh,MARGINAL
+t164,v0.62,Nov 2026,Lang Rank es,NOT TESTED
+t165,v0.62,Nov 2026,Lang Rank ko,NOT TESTED
+t166,v0.62,Nov 2026,Lang Rank zh,NOT TESTED
+t167,v0.46,Nov 2026,H1,CONFIRMED
+t168,v0.46,Nov 2026,H2,CONFIRMED
+t169,v0.46,Nov 2026,H3,CONFIRMED
+t170,v0.46,Nov 2026,H4,CONFIRMED
+t171,v0.46,Nov 2026,H5,order-sensitive
+t172,v1.26,Dec 2026,H33 Retest,CONFIRMED
+t173,v1.26,Dec 2026,H33 W1,FALSIFIED
+t174,v1.26,Dec 2026,H33 W2,CONFIRMED
+t175,v1.26,Dec 2026,H33 Sep W1,MARGINAL
+t176,v1.26,Dec 2026,H33 Sep W2,CONFIRMED
+t177,v1.26,Dec 2026,H33 NF W1,FALSIFIED
+t178,v1.26,Dec 2026,H33 NF W2,CONFIRMED
+t179,v1.28,Dec 2026,H35 IL Coverage,FALSIFIED
+t180,v1.28,Dec 2026,H35 IL CueType,MARGINAL
+t181,v1.29,Dec 2026,H32b Parallel,FALSIFIED
+t182,v1.29,Dec 2026,H32b SameUniverse,DESCRIPTIVE
+t183,v1.29,Dec 2026,H32b Retest,MARGINAL
+t184,v1.29,Dec 2026,H32b Sep Naming,CONFIRMED
+t185,v1.29,Dec 2026,H32b Sep Presence,MARGINAL
+t186,AIAS 6.0 Preview,Dec 2026,Structure,CONFIRMED
+t187,AIAS 6.0 Preview,Dec 2026,PC N3,CONFIRMED
+t188,v0.45,Dec 2026,Stab Presence,CONFIRMED
+t189,v0.45,Dec 2026,Stab Consistency,CONFIRMED
+t190,v0.45,Dec 2026,Stab Drift,CONFIRMED
+t191,v0.45,Dec 2026,Stab Search Presence,CONFIRMED
+t192,v0.48,Dec 2026,Overlap Presence,CONFIRMED
+t193,v0.48,Dec 2026,C Legacy Continuity,PASS
+t194,v0.48,Dec 2026,Overlap Index Presence,CONFIRMED
+t195,v0.48,Dec 2026,Overlap Consistency,FALSIFIED
+t196,v0.65,Nov 2026,IL Order es,CONFIRMED
+t197,v0.65,Nov 2026,IL Moderates Language es,MARGINAL
+t198,v0.65,Nov 2026,IL Shift es,FALSIFIED
+t199,v0.65,Nov 2026,IL Order ko,UNDETERMINED
+t200,v0.65,Nov 2026,IL Moderates Language ko,MARGINAL
+t201,v0.65,Nov 2026,IL Shift ko,UNDETERMINED
+t202,v0.65,Nov 2026,IL Order zh,CONFIRMED
+t203,v0.65,Nov 2026,IL Moderates Language zh,CONFIRMED
+t204,v0.65,Nov 2026,IL Shift zh,MARGINAL
+t205,v1.21,Dec 2026,t5 Judge Agreement,CONFIRMED
+t206,v1.21,Dec 2026,t5 Sep Presence,MARGINAL
+t207,v1.21,Dec 2026,t5 Sep Consistency,CONFIRMED
+t208,v1.21,Dec 2026,Retest t4 t5,CONFIRMED
+t209,v1.21,Dec 2026,t4 Sep Presence,CONFIRMED
+t210,v1.21,Dec 2026,t5 Naming Frequency,MARGINAL
+t211,v1.21,Dec 2026,t5 Self Preference,CONFIRMED
+t212,v1.22,Dec 2026,HB1,MARGINAL
+t213,v1.22,Dec 2026,HB2,CONFIRMED
+t214,v1.22,Dec 2026,HB3,UNDETERMINED
+t215,v1.22,Dec 2026,HB4,CONFIRMED
+t216,v1.22,Dec 2026,HB44,MARGINAL
+t217,v1.22,Dec 2026,HB44b,FALSIFIED
+t218,v1.22,Dec 2026,HB46,MARGINAL
+t219,v1.22,Dec 2026,HB46b,MARGINAL
+t220,v1.22,Dec 2026,HB47,UNDETERMINED
+t221,v1.22,Dec 2026,HB47b,UNDETERMINED
+t222,v1.22,Dec 2026,HB48,CONFIRMED
+t223,v1.22,Dec 2026,HB48b,UNSTRUCTURED
+t224,v0.64,Dec 2026,Muse Presence Choice List,CONFIRMED
+t225,v0.64,Dec 2026,Muse Presence Choice Open,CONFIRMED
+t226,v0.64,Dec 2026,Muse Ranking Choice List,MARGINAL
+t227,v0.64,Dec 2026,Muse Ranking Beyond Presence,CONFIRMED
+t228,v0.64,Dec 2026,Muse Position List,order-sensitive
+t229,v0.64,Dec 2026,Muse Order Agreement,CONFIRMED
+t230,v0.64,Dec 2026,Muse Concentration,CONFIRMED
+t231,v1.37,Dec 2026,size,CONFIRMED
+t232,v1.37,Dec 2026,clubs,CONFIRMED
+t233,v1.37,Dec 2026,tier,MARGINAL
+t234,v0.66,Dec 2026,False Recognition,CONFIRMED
+t235,v1.36,Dec 2026,Matching Check,NOT MET
+t236,v0.73,Dec 2026,Sales,CONFIRMED
+t237,v0.73,Dec 2026,AdMoney,UNDETERMINED
+t238,v0.72,Dec 2026,Shelf,UNDETERMINED
+t239,v0.72,Dec 2026,Upmarket,CONFIRMED
+t240,v0.71,Dec 2026,Local,CONFIRMED
+t241,v0.71,Dec 2026,Hometown,CONFIRMED
+t242,v0.71,Dec 2026,Map,CONFIRMED
+t243,v0.68,Dec 2026,Model Change,CONFIRMED
+t244,v0.68,Dec 2026,Carry,MARGINAL
+t245,v0.68,Dec 2026,Model Change Item,CONFIRMED
+t246,v0.68,Dec 2026,Model Change Ratio,CONFIRMED
+t247,v0.68,Dec 2026,Inclusion Carry,CONFIRMED
+t248,v0.70,Dec 2026,Bench,UNDETERMINED
+t249,v0.70,Dec 2026,Order,CONFIRMED
+t250,v0.70,Dec 2026,Size,CONFIRMED
+t251,v0.69,Dec 2026,Rival,CONFIRMED
+t252,v0.69,Dec 2026,Rival Beats Biggest,UNDETERMINED
+t253,v0.75,Dec 2026,Transfer,FALSIFIED
+t254,v0.75,Dec 2026,Typical,MARGINAL
+t255,v0.75,Dec 2026,Six,CONFIRMED
+t256,v0.87,Dec 2026,Lifted Alone,UNDETERMINED
+t257,v0.67,Dec 2026,Q1 Size,between
+t258,v0.67,Dec 2026,Q2 Beyond Size,inconclusive
