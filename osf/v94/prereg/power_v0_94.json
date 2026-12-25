@@ -1,0 +1,102 @@
+[
+ {
+  "world": "Only fame and luck",
+  "finds_a_category_and_split": 0.62,
+  "categories": 10.7,
+  "lead_left_points": -4.5,
+  "tip_right": 7,
+  "THEY REPEAT": 0,
+  "CAN'T TELL": 3,
+  "THEY DON'T REPEAT": 97
+ },
+ {
+  "world": "Only fame, more luck",
+  "finds_a_category_and_split": 0.89,
+  "categories": 13.6,
+  "lead_left_points": -4.7,
+  "tip_right": 7,
+  "THEY REPEAT": 0,
+  "CAN'T TELL": 0,
+  "THEY DON'T REPEAT": 100
+ },
+ {
+  "world": "Habits that change with the writer of the questions",
+  "finds_a_category_and_split": 4.28,
+  "categories": 16.0,
+  "lead_left_points": -7.5,
+  "tip_right": 15,
+  "THEY REPEAT": 0,
+  "CAN'T TELL": 0,
+  "THEY DON'T REPEAT": 100
+ },
+ {
+  "world": "Weak habits on every brand",
+  "finds_a_category_and_split": 2.03,
+  "categories": 15.8,
+  "lead_left_points": 6.9,
+  "tip_right": 42,
+  "THEY REPEAT": 0,
+  "CAN'T TELL": 63,
+  "THEY DON'T REPEAT": 37
+ },
+ {
+  "world": "Middling habits on every brand",
+  "finds_a_category_and_split": 4.34,
+  "categories": 16.0,
+  "lead_left_points": 16.8,
+  "tip_right": 66,
+  "THEY REPEAT": 98,
+  "CAN'T TELL": 2,
+  "THEY DON'T REPEAT": 0
+ },
+ {
+  "world": "Strong habits on every brand",
+  "finds_a_category_and_split": 8.27,
+  "categories": 16.0,
+  "lead_left_points": 27.6,
+  "tip_right": 81,
+  "THEY REPEAT": 100,
+  "CAN'T TELL": 0,
+  "THEY DON'T REPEAT": 0
+ },
+ {
+  "world": "Middling habits, half of them tied to the writer",
+  "finds_a_category_and_split": 3.54,
+  "categories": 16.0,
+  "lead_left_points": 6.0,
+  "tip_right": 40,
+  "THEY REPEAT": 0,
+  "CAN'T TELL": 35,
+  "THEY DON'T REPEAT": 65
+ },
+ {
+  "world": "Few brands with a strong habit",
+  "finds_a_category_and_split": 2.05,
+  "categories": 15.0,
+  "lead_left_points": 25.2,
+  "tip_right": 66,
+  "THEY REPEAT": 79,
+  "CAN'T TELL": 21,
+  "THEY DON'T REPEAT": 0
+ },
+ {
+  "world": "No habits, one AI answers with more luck",
+  "finds_a_category_and_split": 1.38,
+  "categories": 15.5,
+  "lead_left_points": -0.7,
+  "tip_right": 15,
+  "THEY REPEAT": 0,
+  "CAN'T TELL": 0,
+  "THEY DON'T REPEAT": 100
+ },
+ {
+  "world": "No habits, one AI keeps to the famous",
+  "finds_a_category_and_split": 2.61,
+  "categories": 16.0,
+  "lead_left_points": 16.1,
+  "tip_right": 68,
+  "THEY REPEAT": 94,
+  "CAN'T TELL": 6,
+  "THEY DON'T REPEAT": 0
+ }
+]
