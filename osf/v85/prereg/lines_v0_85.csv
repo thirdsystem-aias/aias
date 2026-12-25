@@ -1,0 +1,78 @@
+unit,kind,brand,line,can_be_checked,idea_a,idea_b,naming_rate
+u01,cars,Acura,Precision Crafted Performance,1,is put together with great exactness and goes fast,is quick and made to very fine tolerances,0.157407
+u02,cars,Audi,Truth in Engineering,1,is honest in how it's designed and built,puts sound technical work ahead of show,0.231481
+u03,cars,BMW,The Ultimate Driving Machine,1,is unmatched from behind the wheel,gives the person at the wheel more than any other,0.759259
+u04,cars,Cadillac,Standard of the World,0,all others around the globe are measured against,is the benchmark for everyone else,0.361111
+u05,cars,Chevrolet,The Heartbeat of America.,0,feels like the soul of the country,stands for the whole nation,0.194444
+u06,cars,Dodge,Grab Life by the Horns,0,is for bold people who hold nothing back,is for people who meet everything head-on,0.000000
+u07,cars,GMC,Professional Grade,1,is good enough for people who depend on it for their job,meets the standard of those who do this for a living,0.000000
+u08,cars,Honda,The Power of Dreams,0,comes from people who turn big ambitions into real things,is built by a company that makes what others only imagine,0.537037
+u09,cars,Jaguar,"Grace, Space, Pace",1,"is elegant, roomy and fast","has beauty, plenty of room and speed",0.157407
+u10,cars,Jeep,Go Anywhere. Do Anything.,1,can handle every terrain and every job,"gets through whatever I take on, wherever I am",0.240741
+u11,cars,Kia,The Power to Surprise,0,turns out better than I'd expect,will astonish me,0.398148
+u12,cars,Lexus,The Pursuit of Perfection,0,comes from people who never stop chasing the flawless,gets every last detail right,0.657407
+u13,cars,Mercedes-Benz,The Best or Nothing,0,comes from a maker that refuses second-rate work,accepts only top quality,0.648148
+u14,cars,Nissan,Innovation That Excites,1,has new technology that thrills,is full of fresh ideas that get my pulse up,0.009259
+u15,cars,Porsche,Zero to Exhilarating,1,thrills from a standing start,goes from standing still to pure excitement in moments,0.953704
+u16,cars,Toyota,Let's Go Places,0,makes me want to get out and explore,is made for seeing new spots,0.657407
+u17,cars,Volkswagen,Drivers Wanted,0,is for people who love being at the wheel,is for those who'd rather steer than ride along,0.194444
+u18,fast food,Auntie Anne's,Pretzel Perfect,0,makes its food flawlessly,gets what it sells just right,0.000000
+u19,fast food,Burger King,Have It Your Way,1,makes it exactly as I ask,lets me decide what goes on it,0.296296
+u20,fast food,Carl's Jr.,"If It Doesn't Get All Over the Place, It Doesn't Belong in Your Face",1,is gloriously messy to eat,is so juicy that it drips down my chin,0.000000
+u21,fast food,Checkers/Rally's,Crazy good food.,0,is wildly tasty,has flavor that's out of this world,0.000000
+u22,fast food,Chipotle,Food with Integrity,1,is principled about where its meat and vegetables come from,gets what it cooks from honest farms,0.370370
+u23,fast food,Church's Chicken,You Bring It Home.,1,is good to pick up and have at my own table,I can take back with me for dinner,0.000000
+u24,fast food,Dairy Queen,Happy Tastes Good,0,has the flavor of joy,makes joy something I can put in my mouth,0.074074
+u25,fast food,Del Taco,Feed the Beast,0,satisfies a monstrous hunger,fills up somebody with a huge appetite,0.037037
+u26,fast food,Domino's,The pizza delivery experts.,1,knows best how to bring food to my door,is the master of getting dinner to my house,0.129630
+u27,fast food,Five Guys,Best Burger,0,makes the finest food of its type,nobody beats at what it makes,0.277778
+u28,fast food,Hardee's,Feed Your Happy,0,puts me in a cheerful mood when I eat,nourishes my good mood,0.000000
+u29,fast food,Jack in the Box,Eat it. Any time.,1,serves everything at every hour,feeds me whenever I get hungry,0.018519
+u30,fast food,Jimmy John's,Serious delivery.,1,is truly committed to bringing lunch to my door,doesn't fool around when it brings lunch to my office,0.018519
+u31,fast food,KFC,Finger Lickin' Good,0,is so tasty that nobody bothers with napkins,leaves people cleaning their hands with their tongues,0.185185
+u32,fast food,McDonald's,I'm Lovin' It,0,I'll adore,simply makes me happy,0.574074
+u33,fast food,Panera Bread,Food as It Should Be,0,serves meals the right way,makes what I eat properly,0.074074
+u34,fast food,Papa John's,Better Ingredients. Better Pizza.,1,is superior because of what goes into its food,wins because what it cooks with is of higher quality,0.000000
+u35,fast food,Pizza Hut,Make it great.,0,turns an ordinary meal into something special,does more than a merely good job,0.055556
+u36,fast food,Qdoba,Not just big burritos. Big flavors.,1,serves bold taste as well as size,"is about strong taste, beyond the size of the portion",0.000000
+u37,fast food,Shake Shack,So Good It's Ridiculous,0,is absurdly tasty,is delicious beyond all reason,0.518519
+u38,fast food,Starbucks,Customize Your Cup.,1,lets me change everything about my drink,makes my drink just how I like it,0.259259
+u39,fast food,Subway,Eat Fresh,1,uses ingredients prepared that same day,never serves anything that's been sitting around,0.148148
+u40,fast food,Taco Bell,Live Más,0,is for people who want more out of every day,helps me enjoy each day to the full,0.759259
+u41,fast food,Tim Hortons,Always fresh.,1,never has anything stale,"keeps making things through the day, so nothing gets old",0.000000
+u42,fast food,Wendy's,Always Fresh. Never Frozen.,1,serves nothing that was ever kept on ice,gets what it cooks chilled and straight from the supplier,0.462963
+u43,car insurance,Allstate,You're in Good Hands,0,will look after me well,I can trust to take care of me,0.370370
+u44,car insurance,Farmers Insurance,We Know a Thing or Two Because We’ve Seen a Thing or Two,1,has long experience with everything that can go wrong,has been through it all and learned from it,0.333333
+u45,car insurance,GEICO,So easy a caveman could do it,1,is simple enough for anybody to use,takes no brains at all to sign up with,0.833333
+u46,car insurance,Liberty Mutual,Only Pay for What You Need,1,charges me just for the cover I use,lets me drop the parts that are no use to me and save,0.314815
+u47,car insurance,Nationwide,Life Comes at You Fast,0,is there when everything changes overnight,helps when something sudden happens to my family,0.444444
+u48,car insurance,State Farm,Protect What Matters Most,0,guards the things I care about,keeps safe what is dearest to me,1.000000
+u49,car insurance,USAA,Putting Members First,1,cares about its own customers above profit,treats the people it serves as its top priority,0.833333
+u50,hotels,Hilton,Travel Should Take You Places,0,makes a trip lead somewhere special,turns a journey into something bigger,0.981481
+u51,hotels,Hyatt,Be More Here,0,lets me feel fully present,helps me stay in the moment,0.851852
+u52,hotels,Marriott,Rewards Beyond Imagination,1,has points that bring more than I could dream of,gives loyal guests perks they'd never expect,0.925926
+u53,hotels,Motel 6,We'll Leave the Light On for You,1,"expects me, however late I arrive",has somebody waiting up for me at night,0.296296
+u54,airlines,American Airlines,Something Special in the Air,0,makes being up there feel extraordinary,offers an experience above the clouds that stands out,0.416667
+u55,airlines,Delta,"We Love to Fly, and It Shows",0,has people who clearly enjoy their work up there,has a crew whose joy in the job is plain to see,1.000000
+u56,airlines,Southwest,Low Fares. Nothing to Hide.,1,has cheap tickets and no surprise fees,is open about its prices and keeps them down,1.000000
+u57,airlines,United,Fly the Friendly Skies,1,"has warm, kind people on board",has a crew that makes everyone feel welcome,0.816667
+u58,spirits,Bacardi,Thirsty for life? Drink Responsibly.,0,is for people with a big appetite for adventure who know when to stop,goes with a full existence and a sense of measure,0.111111
+u59,spirits,Bombay Sapphire,Pour something priceless.,0,is worth more than money,feels like serving a treasure,0.000000
+u60,spirits,Grey Goose,Fly Beyond,0,is for people who go past their limits,is for those who want to soar higher than the rest,0.185185
+u61,spirits,Hendrick's,A most unusual gin.,1,is really odd compared with others of its type,is peculiar and proud of it,0.083333
+u62,spirits,Hennessy,Never Stop. Never Settle.,0,is for people who keep pushing,is for people who are always after more,0.444444
+u63,spirits,Jack Daniel's,Make it count,0,suits a moment that matters,helps me give an evening some weight,0.175926
+u64,spirits,Jameson,Sine Metu,0,is for people who aren't afraid,stands for courage,0.009259
+u65,spirits,Patrón,Simply Perfect,0,is flawless without any fuss,is ideal and has nothing added for show,0.194444
+u66,spirits,Rémy Martin,Team up for excellence,0,is for people who reach the top together,celebrates great work done with others,0.370370
+u67,clothing brands,Columbia,Tested Tough,1,is proven to take a beating,has been put through hard trials before I buy it,0.016667
+u68,clothing brands,Crocs,Come As You Are,0,accepts me just like this,welcomes everyone without asking them to change,0.000000
+u69,clothing brands,Levi's,Original jeans. Original people.,1,was the first of its type and suits one-of-a-kind characters,was there before everyone else and is for those who follow nobody,0.883333
+u70,clothing brands,Nike,Just Do It,0,gets people to stop hesitating,is for people who quit making excuses,0.466667
+u71,clothing brands,Ralph Lauren,The American Dream,0,shows what hard work can achieve in this country,stands for making it from nothing here in the States,0.000000
+u72,clothing brands,Under Armour,Protect This House,0,is for people who defend their home ground,stands for guarding your own turf,0.000000
+u73,clothing stores,Abercrombie & Fitch,Casual Luxury,1,is relaxed and still feels expensive,is laid-back with a high-end touch,0.407407
+u74,clothing stores,Burlington,Style for Everyone,1,has looks for all sorts of people,has something for all tastes and sizes,0.148148
+u75,clothing stores,JCPenney,Every Day Matters,0,treats an ordinary Tuesday as important,thinks that daily life deserves care,0.111111
+u76,clothing stores,T.J. Maxx,Where Style Meets Savings,1,has good looks at low prices,lets me look sharp and keep money in my pocket,0.666667
+u77,clothing stores,Victoria's Secret,A Body for Every Body,1,has something for all shapes,fits every kind of figure,0.092593

@@ -1,0 +1,350 @@
+kind,spelling,brand
+cars,toyota,Toyota
+cars,ford,Ford
+cars,chevrolet,Chevrolet
+cars,chevy,Chevrolet
+cars,honda,Honda
+cars,hyundai,Hyundai
+cars,nissan,Nissan
+cars,kia,Kia
+cars,gmc,GMC
+cars,subaru,Subaru
+cars,jeep,Jeep
+cars,tesla,Tesla
+cars,ram,Ram
+cars,mazda,Mazda
+cars,bmw,BMW
+cars,lexus,Lexus
+cars,mercedes,Mercedes-Benz
+cars,mercedes benz,Mercedes-Benz
+cars,volkswagen,Volkswagen
+cars,vw,Volkswagen
+cars,buick,Buick
+cars,cadillac,Cadillac
+cars,audi,Audi
+cars,acura,Acura
+cars,chrysler,Chrysler
+cars,volvo,Volvo
+cars,lincoln,Lincoln
+cars,land rover,Land Rover
+cars,range rover,Land Rover
+cars,dodge,Dodge
+cars,mitsubishi,Mitsubishi
+cars,genesis,Genesis
+cars,porsche,Porsche
+cars,infiniti,Infiniti
+cars,infinity,Infiniti
+cars,rivian,Rivian
+cars,mini,Mini
+cars,mini cooper,Mini
+cars,lucid,Lucid
+cars,jaguar,Jaguar
+cars,polestar,Polestar
+cars,alfa,Alfa Romeo
+cars,alfa romeo,Alfa Romeo
+cars,maserati,Maserati
+cars,ferrari,Ferrari
+cars,bentley,Bentley
+cars,lambo,Lamborghini
+cars,lamborghini,Lamborghini
+cars,vinfast,VinFast
+cars,aston martin,Aston Martin
+cars,rolls royce,Rolls-Royce
+cars,lotus,Lotus
+cars,fiat,Fiat
+cars,mclaren,McLaren
+fast food,mcdonald s,McDonald's
+fast food,mcdonalds,McDonald's
+fast food,starbucks,Starbucks
+fast food,chick fil a,Chick-fil-A
+fast food,chickfila,Chick-fil-A
+fast food,taco bell,Taco Bell
+fast food,wendy s,Wendy's
+fast food,wendys,Wendy's
+fast food,dunkin,Dunkin'
+fast food,dunkin donuts,Dunkin'
+fast food,chipotle,Chipotle
+fast food,chipotle mexican grill,Chipotle
+fast food,bk,Burger King
+fast food,burger king,Burger King
+fast food,subway,Subway
+fast food,domino s,Domino's
+fast food,dominos,Domino's
+fast food,panda express,Panda Express
+fast food,panera,Panera Bread
+fast food,panera bread,Panera Bread
+fast food,popeye s,Popeyes
+fast food,popeyes,Popeyes
+fast food,pizza hut,Pizza Hut
+fast food,sonic,Sonic Drive-In
+fast food,sonic drive in,Sonic Drive-In
+fast food,cane s,Raising Cane's
+fast food,canes,Raising Cane's
+fast food,raising cane s,Raising Cane's
+fast food,raising canes,Raising Cane's
+fast food,dairy queen,Dairy Queen
+fast food,dq,Dairy Queen
+fast food,kentucky fried chicken,KFC
+fast food,kfc,KFC
+fast food,wingstop,Wingstop
+fast food,jack in the box,Jack in the Box
+fast food,arby s,Arby's
+fast food,arbys,Arby's
+fast food,whataburger,Whataburger
+fast food,papa john s,Papa John's
+fast food,papa johns,Papa John's
+fast food,jersey mike s,Jersey Mike's
+fast food,jersey mikes,Jersey Mike's
+fast food,culver s,Culver's
+fast food,culvers,Culver's
+fast food,little caesar,Little Caesars
+fast food,little caesar s,Little Caesars
+fast food,little caesars,Little Caesars
+fast food,zaxby s,Zaxby's
+fast food,zaxbys,Zaxby's
+fast food,jimmy john s,Jimmy John's
+fast food,jimmy johns,Jimmy John's
+fast food,5 guys,Five Guys
+fast food,five guys,Five Guys
+fast food,in and out,In-N-Out Burger
+fast food,in and out burger,In-N-Out Burger
+fast food,in n out,In-N-Out Burger
+fast food,in n out burger,In-N-Out Burger
+fast food,bojangle s,Bojangles
+fast food,bojangles,Bojangles
+fast food,hardee s,Hardee's
+fast food,hardees,Hardee's
+fast food,dutch bros,Dutch Bros
+fast food,dutch bros coffee,Dutch Bros
+fast food,dutch brothers,Dutch Bros
+fast food,carl s jr,Carl's Jr.
+fast food,carl s junior,Carl's Jr.
+fast food,carls jr,Carl's Jr.
+fast food,crumbl,Crumbl
+fast food,tropical smoothie,Tropical Smoothie Cafe
+fast food,tropical smoothie cafe,Tropical Smoothie Cafe
+fast food,shake shack,Shake Shack
+fast food,qdoba,Qdoba
+fast food,qdoba mexican eats,Qdoba
+fast food,firehouse,Firehouse Subs
+fast food,firehouse subs,Firehouse Subs
+fast food,el pollo loco,El Pollo Loco
+fast food,marco s,Marco's Pizza
+fast food,marco s pizza,Marco's Pizza
+fast food,marcos pizza,Marco's Pizza
+fast food,mcalister s,McAlister's Deli
+fast food,mcalister s deli,McAlister's Deli
+fast food,mcalisters,McAlister's Deli
+fast food,mcalisters deli,McAlister's Deli
+fast food,freddy s,Freddy's
+fast food,freddys,Freddy's
+fast food,del taco,Del Taco
+fast food,cava,Cava
+fast food,checkers,Checkers/Rally's
+fast food,checkers and rally s,Checkers/Rally's
+fast food,checkers and rallys,Checkers/Rally's
+fast food,checkers rally s,Checkers/Rally's
+fast food,rally s,Checkers/Rally's
+fast food,rallys,Checkers/Rally's
+fast food,church s,Church's Chicken
+fast food,church s chicken,Church's Chicken
+fast food,church s texas chicken,Church's Chicken
+fast food,churchs,Church's Chicken
+fast food,churchs chicken,Church's Chicken
+fast food,krispy krunchy chicken,Krispy Krunchy Chicken
+fast food,auntie anne,Auntie Anne's
+fast food,auntie anne s,Auntie Anne's
+fast food,auntie annes,Auntie Anne's
+fast food,tim horton,Tim Hortons
+fast food,tim horton s,Tim Hortons
+fast food,tim hortons,Tim Hortons
+fast food,tims,Tim Hortons
+spirits,johnnie walker,Johnnie Walker
+spirits,johnny walker,Johnnie Walker
+spirits,hennessy,Hennessy
+spirits,jack daniel,Jack Daniel's
+spirits,jack daniel s,Jack Daniel's
+spirits,jack daniels,Jack Daniel's
+spirits,patron,Patrón
+spirits,patron tequila,Patrón
+spirits,grey goose,Grey Goose
+spirits,bacardi,Bacardi
+spirits,bombay sapphire,Bombay Sapphire
+spirits,jameson,Jameson
+spirits,lagavulin,Lagavulin
+spirits,clase azul,Clase Azul
+spirits,hendrick s,Hendrick's
+spirits,hendricks,Hendrick's
+spirits,woodford reserve,Woodford Reserve
+spirits,monkey 47,Monkey 47
+spirits,balvenie,The Balvenie
+spirits,the balvenie,The Balvenie
+spirits,remy,Rémy Martin
+spirits,remy martin,Rémy Martin
+spirits,casamigos,Casamigos
+spirits,fortaleza,Fortaleza
+spirits,compass box,Compass Box
+spirits,nikka,Nikka
+spirits,del maguey,Del Maguey
+spirits,fernet,Fernet-Branca
+spirits,fernet branca,Fernet-Branca
+spirits,redbreast,Redbreast
+spirits,st george,St. George Spirits
+spirits,st george spirits,St. George Spirits
+spirits,mezcal vago,Mezcal Vago
+car insurance,state farm,State Farm
+car insurance,statefarm,State Farm
+car insurance,progressive,Progressive
+car insurance,geico,GEICO
+car insurance,allstate,Allstate
+car insurance,usaa,USAA
+car insurance,farmers,Farmers Insurance
+car insurance,farmers insurance,Farmers Insurance
+car insurance,liberty,Liberty Mutual
+car insurance,liberty mutual,Liberty Mutual
+car insurance,travelers,Travelers
+car insurance,aaa,AAA
+car insurance,american family,American Family Insurance
+car insurance,american family insurance,American Family Insurance
+car insurance,amfam,American Family Insurance
+car insurance,auto owners,Auto-Owners Insurance
+car insurance,auto owners insurance,Auto-Owners Insurance
+car insurance,erie,Erie Insurance
+car insurance,erie insurance,Erie Insurance
+car insurance,nationwide,Nationwide
+car insurance,mercury,Mercury Insurance
+car insurance,mercury insurance,Mercury Insurance
+car insurance,sentry,Sentry Insurance
+car insurance,sentry insurance,Sentry Insurance
+car insurance,kemper,Kemper
+car insurance,hartford,The Hartford
+car insurance,the hartford,The Hartford
+car insurance,markel,Markel
+car insurance,amica,Amica
+car insurance,country financial,COUNTRY Financial
+car insurance,shelter,Shelter Insurance
+car insurance,shelter insurance,Shelter Insurance
+car insurance,new jersey manufacturers,NJM Insurance
+car insurance,njm,NJM Insurance
+car insurance,njm insurance,NJM Insurance
+car insurance,esurance,Esurance
+hotels,hampton,Hilton
+hotels,hampton inn,Hilton
+hotels,hilton,Hilton
+hotels,hilton honors,Hilton
+hotels,bonvoy,Marriott
+hotels,marriott,Marriott
+hotels,marriott bonvoy,Marriott
+hotels,choice hotels,Choice Hotels
+hotels,comfort inn,Choice Hotels
+hotels,days inn,Wyndham
+hotels,la quinta,Wyndham
+hotels,super 8,Wyndham
+hotels,wyndham,Wyndham
+hotels,holiday inn,IHG
+hotels,ihg,IHG
+hotels,intercontinental,IHG
+hotels,best western,Best Western
+hotels,hyatt,Hyatt
+hotels,world of hyatt,Hyatt
+hotels,sonesta,Sonesta
+hotels,red roof,Red Roof
+hotels,red roof inn,Red Roof
+hotels,americas best value inn,Americas Best Value Inn
+hotels,motel 6,Motel 6
+hotels,motel six,Motel 6
+hotels,extended stay america,Extended Stay America
+hotels,four seasons,Four Seasons
+hotels,four seasons hotels and resorts,Four Seasons
+hotels,westgate resorts,Westgate Resorts
+hotels,margaritaville,Margaritaville
+hotels,club quarters,Club Quarters
+hotels,stayapt suites,stayAPT Suites
+hotels,aka,AKA
+hotels,grandstay,GrandStay
+hotels,freehand,Freehand
+clothing stores,t j maxx,T.J. Maxx
+clothing stores,tj maxx,T.J. Maxx
+clothing stores,tjmaxx,T.J. Maxx
+clothing stores,ross,Ross Dress for Less
+clothing stores,ross dress for less,Ross Dress for Less
+clothing stores,macy s,Macy's
+clothing stores,macys,Macy's
+clothing stores,nordstrom,Nordstrom
+clothing stores,kohl s,Kohl's
+clothing stores,kohls,Kohl's
+clothing stores,gap,Gap
+clothing stores,the gap,Gap
+clothing stores,burlington,Burlington
+clothing stores,burlington coat factory,Burlington
+clothing stores,saks,Saks Fifth Avenue
+clothing stores,saks fifth avenue,Saks Fifth Avenue
+clothing stores,jd sports,JD Sports
+clothing stores,lululemon,Lululemon
+clothing stores,lululemon athletica,Lululemon
+clothing stores,dillard s,Dillard's
+clothing stores,dillards,Dillard's
+clothing stores,j c penney,JCPenney
+clothing stores,jc penney,JCPenney
+clothing stores,jcpenney,JCPenney
+clothing stores,jcpenneys,JCPenney
+clothing stores,victoria s secret,Victoria's Secret
+clothing stores,victorias secret,Victoria's Secret
+clothing stores,american eagle,American Eagle
+clothing stores,american eagle outfitters,American Eagle
+clothing stores,urban outfitters,Urban Outfitters
+clothing stores,abercrombie,Abercrombie & Fitch
+clothing stores,abercrombie and fitch,Abercrombie & Fitch
+clothing brands,levi,Levi's
+clothing brands,levi s,Levi's
+clothing brands,levi strauss,Levi's
+clothing brands,levis,Levi's
+clothing brands,nike,Nike
+clothing brands,lands end,Lands' End
+clothing brands,lululemon,lululemon
+clothing brands,duluth trading,Duluth Trading
+clothing brands,columbia,Columbia
+clothing brands,columbia sportswear,Columbia
+clothing brands,polo,Ralph Lauren
+clothing brands,polo ralph lauren,Ralph Lauren
+clothing brands,ralph lauren,Ralph Lauren
+clothing brands,victoria s secret,Victoria's Secret
+clothing brands,victorias secret,Victoria's Secret
+clothing brands,under armor,Under Armour
+clothing brands,under armour,Under Armour
+clothing brands,crocs,Crocs
+clothing brands,carter s,Carter's
+clothing brands,carters,Carter's
+clothing brands,boot barn,Boot Barn
+clothing brands,buckle,Buckle
+clothing brands,children s place,The Children's Place
+clothing brands,childrens place,The Children's Place
+clothing brands,the children s place,The Children's Place
+clothing brands,torrid,Torrid
+clothing brands,zumiez,Zumiez
+clothing brands,citi trends,Citi Trends
+clothing brands,figs,FIGS
+clothing brands,j jill,J.Jill
+clothing brands,jjill,J.Jill
+clothing brands,tilly s,Tilly's
+clothing brands,tillys,Tilly's
+clothing brands,vince,Vince
+clothing brands,vera bradley,Vera Bradley
+airlines,delta,Delta
+airlines,delta air lines,Delta
+airlines,delta airlines,Delta
+airlines,southwest,Southwest
+airlines,southwest airlines,Southwest
+airlines,alaska,Alaska Airlines
+airlines,alaska airlines,Alaska Airlines
+airlines,united,United
+airlines,united airlines,United
+airlines,jet blue,JetBlue
+airlines,jetblue,JetBlue
+airlines,american,American Airlines
+airlines,american airlines,American Airlines
+airlines,frontier,Frontier
+airlines,frontier airlines,Frontier
+airlines,allegiant,Allegiant
+airlines,allegiant air,Allegiant
+airlines,sun country,Sun Country

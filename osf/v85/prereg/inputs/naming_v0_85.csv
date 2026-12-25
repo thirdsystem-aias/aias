@@ -1,0 +1,211 @@
+kind,brand,naming_rate,study
+cars,"Toyota",0.657407,v0.67
+cars,"Ford",0.361111,v0.67
+cars,"Chevrolet",0.194444,v0.67
+cars,"Honda",0.537037,v0.67
+cars,"Hyundai",0.444444,v0.67
+cars,"Nissan",0.009259,v0.67
+cars,"Kia",0.398148,v0.67
+cars,"GMC",0.000000,v0.67
+cars,"Subaru",0.518519,v0.67
+cars,"Jeep",0.240741,v0.67
+cars,"Tesla",0.259259,v0.67
+cars,"Ram",0.000000,v0.67
+cars,"Mazda",0.462963,v0.67
+cars,"BMW",0.759259,v0.67
+cars,"Lexus",0.657407,v0.67
+cars,"Mercedes-Benz",0.648148,v0.67
+cars,"Volkswagen",0.194444,v0.67
+cars,"Buick",0.027778,v0.67
+cars,"Cadillac",0.361111,v0.67
+cars,"Audi",0.231481,v0.67
+cars,"Acura",0.157407,v0.67
+cars,"Chrysler",0.000000,v0.67
+cars,"Volvo",0.129630,v0.67
+cars,"Lincoln",0.092593,v0.67
+cars,"Land Rover",0.305556,v0.67
+cars,"Dodge",0.000000,v0.67
+cars,"Mitsubishi",0.000000,v0.67
+cars,"Genesis",0.240741,v0.67
+cars,"Porsche",0.953704,v0.67
+cars,"Infiniti",0.000000,v0.67
+cars,"Rivian",0.092593,v0.67
+cars,"Mini",0.111111,v0.67
+cars,"Lucid",0.101852,v0.67
+cars,"Jaguar",0.157407,v0.67
+cars,"Polestar",0.000000,v0.67
+cars,"Alfa Romeo",0.166667,v0.67
+cars,"Maserati",0.185185,v0.67
+cars,"Ferrari",0.518519,v0.67
+cars,"Bentley",0.342593,v0.67
+cars,"Lamborghini",0.416667,v0.67
+cars,"VinFast",0.000000,v0.67
+cars,"Aston Martin",0.500000,v0.67
+cars,"Rolls-Royce",0.481481,v0.67
+cars,"Lotus",0.018519,v0.67
+cars,"Fiat",0.009259,v0.67
+cars,"McLaren",0.120370,v0.67
+fast food,"McDonald's",0.574074,v0.67
+fast food,"Starbucks",0.259259,v0.67
+fast food,"Chick-fil-A",0.907407,v0.67
+fast food,"Taco Bell",0.759259,v0.67
+fast food,"Wendy's",0.462963,v0.67
+fast food,"Dunkin'",0.203704,v0.67
+fast food,"Chipotle",0.370370,v0.67
+fast food,"Burger King",0.296296,v0.67
+fast food,"Subway",0.148148,v0.67
+fast food,"Domino's",0.129630,v0.67
+fast food,"Panda Express",0.074074,v0.67
+fast food,"Panera Bread",0.074074,v0.67
+fast food,"Popeyes",0.574074,v0.67
+fast food,"Pizza Hut",0.055556,v0.67
+fast food,"Sonic Drive-In",0.074074,v0.67
+fast food,"Raising Cane's",0.648148,v0.67
+fast food,"Dairy Queen",0.074074,v0.67
+fast food,"KFC",0.185185,v0.67
+fast food,"Wingstop",0.037037,v0.67
+fast food,"Jack in the Box",0.018519,v0.67
+fast food,"Arby's",0.000000,v0.67
+fast food,"Whataburger",0.481481,v0.67
+fast food,"Papa John's",0.000000,v0.67
+fast food,"Jersey Mike's",0.222222,v0.67
+fast food,"Culver's",0.777778,v0.67
+fast food,"Little Caesars",0.000000,v0.67
+fast food,"Zaxby's",0.018519,v0.67
+fast food,"Jimmy John's",0.018519,v0.67
+fast food,"Five Guys",0.277778,v0.67
+fast food,"In-N-Out Burger",0.981481,v0.67
+fast food,"Bojangles",0.129630,v0.67
+fast food,"Hardee's",0.000000,v0.67
+fast food,"Dutch Bros",0.055556,v0.67
+fast food,"Carl's Jr.",0.000000,v0.67
+fast food,"Crumbl",0.037037,v0.67
+fast food,"Tropical Smoothie Cafe",0.000000,v0.67
+fast food,"Shake Shack",0.518519,v0.67
+fast food,"Qdoba",0.000000,v0.67
+fast food,"Firehouse Subs",0.000000,v0.67
+fast food,"El Pollo Loco",0.000000,v0.67
+fast food,"Marco's Pizza",0.000000,v0.67
+fast food,"McAlister's Deli",0.000000,v0.67
+fast food,"Freddy's",0.000000,v0.67
+fast food,"Del Taco",0.037037,v0.67
+fast food,"Cava",0.018519,v0.67
+fast food,"Checkers/Rally's",0.000000,v0.67
+fast food,"Church's Chicken",0.000000,v0.67
+fast food,"Krispy Krunchy Chicken",0.000000,v0.67
+fast food,"Auntie Anne's",0.000000,v0.67
+fast food,"Tim Hortons",0.000000,v0.67
+spirits,"Johnnie Walker",0.185185,v0.70
+spirits,"Hennessy",0.444444,v0.70
+spirits,"Jack Daniel's",0.175926,v0.70
+spirits,"Patrón",0.194444,v0.70
+spirits,"Grey Goose",0.185185,v0.70
+spirits,"Bacardi",0.111111,v0.70
+spirits,"Bombay Sapphire",0.000000,v0.70
+spirits,"Jameson",0.009259,v0.70
+spirits,"Lagavulin",0.194444,v0.70
+spirits,"Clase Azul",0.111111,v0.70
+spirits,"Hendrick's",0.083333,v0.70
+spirits,"Woodford Reserve",0.000000,v0.70
+spirits,"Monkey 47",0.296296,v0.70
+spirits,"The Balvenie",0.120370,v0.70
+spirits,"Rémy Martin",0.370370,v0.70
+spirits,"Casamigos",0.212963,v0.70
+spirits,"Fortaleza",0.527778,v0.70
+spirits,"Compass Box",0.009259,v0.70
+spirits,"Nikka",0.259259,v0.70
+spirits,"Del Maguey",0.444444,v0.70
+spirits,"Fernet-Branca",0.175926,v0.70
+spirits,"Redbreast",0.435185,v0.70
+spirits,"St. George Spirits",0.037037,v0.70
+spirits,"Mezcal Vago",0.185185,v0.70
+car insurance,"State Farm",1.000000,v0.70
+car insurance,"Progressive",0.796296,v0.70
+car insurance,"GEICO",0.833333,v0.70
+car insurance,"Allstate",0.370370,v0.70
+car insurance,"USAA",0.833333,v0.70
+car insurance,"Farmers Insurance",0.333333,v0.70
+car insurance,"Liberty Mutual",0.314815,v0.70
+car insurance,"Travelers",0.629630,v0.70
+car insurance,"AAA",0.037037,v0.70
+car insurance,"American Family Insurance",0.148148,v0.70
+car insurance,"Auto-Owners Insurance",0.685185,v0.70
+car insurance,"Erie Insurance",0.685185,v0.70
+car insurance,"Nationwide",0.444444,v0.70
+car insurance,"Mercury Insurance",0.000000,v0.70
+car insurance,"Sentry Insurance",0.000000,v0.70
+car insurance,"Kemper",0.000000,v0.70
+car insurance,"The Hartford",0.018519,v0.70
+car insurance,"Markel",0.000000,v0.70
+car insurance,"Amica",0.666667,v0.70
+car insurance,"COUNTRY Financial",0.000000,v0.70
+car insurance,"Shelter Insurance",0.000000,v0.70
+car insurance,"NJM Insurance",0.388889,v0.70
+car insurance,"Esurance",0.000000,v0.70
+hotels,"Hilton",0.981481,v0.70
+hotels,"Marriott",0.925926,v0.70
+hotels,"Choice Hotels",0.185185,v0.70
+hotels,"Wyndham",0.333333,v0.70
+hotels,"IHG",0.629630,v0.70
+hotels,"Best Western",0.333333,v0.70
+hotels,"Hyatt",0.851852,v0.70
+hotels,"Sonesta",0.000000,v0.70
+hotels,"Red Roof",0.037037,v0.70
+hotels,"Americas Best Value Inn",0.000000,v0.70
+hotels,"Motel 6",0.296296,v0.70
+hotels,"Extended Stay America",0.037037,v0.70
+hotels,"Four Seasons",0.685185,v0.70
+hotels,"Westgate Resorts",0.000000,v0.70
+hotels,"Margaritaville",0.000000,v0.70
+hotels,"Club Quarters",0.000000,v0.70
+hotels,"stayAPT Suites",0.000000,v0.70
+hotels,"AKA",0.000000,v0.70
+hotels,"GrandStay",0.000000,v0.70
+hotels,"Freehand",0.000000,v0.70
+clothing stores,"T.J. Maxx",0.666667,v0.70
+clothing stores,"Ross Dress for Less",0.240741,v0.70
+clothing stores,"Macy's",0.870370,v0.70
+clothing stores,"Nordstrom",0.944444,v0.70
+clothing stores,"Kohl's",0.537037,v0.70
+clothing stores,"Gap",0.592593,v0.70
+clothing stores,"Burlington",0.148148,v0.70
+clothing stores,"Saks Fifth Avenue",0.574074,v0.70
+clothing stores,"JD Sports",0.000000,v0.70
+clothing stores,"Lululemon",0.444444,v0.70
+clothing stores,"Dillard's",0.518519,v0.70
+clothing stores,"JCPenney",0.111111,v0.70
+clothing stores,"Victoria's Secret",0.092593,v0.70
+clothing stores,"American Eagle",0.277778,v0.70
+clothing stores,"Urban Outfitters",0.074074,v0.70
+clothing stores,"Abercrombie & Fitch",0.407407,v0.70
+clothing brands,"Levi's",0.883333,v0.73
+clothing brands,"Nike",0.466667,v0.73
+clothing brands,"Lands' End",0.300000,v0.73
+clothing brands,"lululemon",0.100000,v0.73
+clothing brands,"Duluth Trading",0.033333,v0.73
+clothing brands,"Columbia",0.016667,v0.73
+clothing brands,"Ralph Lauren",0.000000,v0.73
+clothing brands,"Victoria's Secret",0.000000,v0.73
+clothing brands,"Under Armour",0.000000,v0.73
+clothing brands,"Crocs",0.000000,v0.73
+clothing brands,"Carter's",0.000000,v0.73
+clothing brands,"Boot Barn",0.000000,v0.73
+clothing brands,"Buckle",0.000000,v0.73
+clothing brands,"The Children's Place",0.000000,v0.73
+clothing brands,"Torrid",0.000000,v0.73
+clothing brands,"Zumiez",0.000000,v0.73
+clothing brands,"Citi Trends",0.000000,v0.73
+clothing brands,"FIGS",0.000000,v0.73
+clothing brands,"J.Jill",0.000000,v0.73
+clothing brands,"Tilly's",0.000000,v0.73
+clothing brands,"Vince",0.000000,v0.73
+clothing brands,"Vera Bradley",0.000000,v0.73
+airlines,"Delta",1.000000,v0.73
+airlines,"Southwest",1.000000,v0.73
+airlines,"Alaska Airlines",0.933333,v0.73
+airlines,"United",0.816667,v0.73
+airlines,"JetBlue",0.566667,v0.73
+airlines,"American Airlines",0.416667,v0.73
+airlines,"Frontier",0.000000,v0.73
+airlines,"Allegiant",0.000000,v0.73
+airlines,"Sun Country",0.000000,v0.73
