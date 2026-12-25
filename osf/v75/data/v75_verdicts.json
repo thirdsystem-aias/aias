@@ -1,0 +1,659 @@
+{
+ "answers_read": {
+  "claude-fable-5-2": 630,
+  "gpt-6-astra": 630,
+  "gemini-4-carbon": 630
+ },
+ "Categories_left_out": [],
+ "Runs_filled": 0,
+ "H_Six": {
+  "value": 0.7403361049752287,
+  "lo": 0.6636139083798722,
+  "hi": 0.8047092340435191,
+  "by_category": {
+   "skincare": 0.81412225847648,
+   "makeup": 0.4657636575910885,
+   "premium spirits": 0.6564397737841969,
+   "hotels": 0.8811342615713458,
+   "car insurance": 0.8842205734530323
+  },
+  "verdict": "CONFIRMED"
+ },
+ "H_Typical": {
+  "brands": 41,
+  "current_six_with_bank": 0.8798989138973999,
+  "current_six": 0.8767357825309622,
+  "random_six": 0.9240614715670514,
+  "random_six_lo": 0.8525679315909981,
+  "random_six_hi": 0.9647184093938502,
+  "loss": 0.04732568903608925,
+  "p": 0.0754,
+  "verdict": "MARGINAL"
+ },
+ "H_Transfer": {
+  "held": 0.5735294117647058,
+  "brands": 68,
+  "by_category": {
+   "skincare": 0.8181818181818182,
+   "makeup": 0.5217391304347826,
+   "premium spirits": 0.391304347826087
+  },
+  "difference_against_expected": 9.391874339840122,
+  "style": 0.14892622342169673,
+  "verdict": "FALSIFIED"
+ },
+ "R_Style_in_the_printed_margins": 0.14892622342169673,
+ "R_Reliability": {
+  "6": {
+   "value": 0.7403361049752287,
+   "lo": 0.6636139083798722,
+   "hi": 0.8047092340435191
+  },
+  "12": {
+   "value": 0.8402036006673604,
+   "lo": 0.7765460767169521,
+   "hi": 0.8883341204961585
+  },
+  "24": {
+   "value": 0.9086254684146672,
+   "lo": 0.8624287320904799,
+   "hi": 0.9403816259524546
+  }
+ },
+ "R_Kappa": {
+  "value": 0.5590140948026662,
+  "lo": 0.5164956662019464,
+  "hi": 0.6050326820474424
+ },
+ "R_Kappa_same_questions": {
+  "value": 0.08469092443564305,
+  "lo": 0.07426258259195428,
+  "hi": 0.09658366880632678
+ },
+ "R_Average_gap": {
+  "6": {
+   "value": 0.2712449519890475,
+   "lo": 0.24649085583116714,
+   "hi": 0.29848500355702756
+  },
+  "12": {
+   "value": 0.19179914491407501,
+   "lo": 0.17429535565869397,
+   "hi": 0.2110607700976649
+  },
+  "24": {
+   "value": 0.13562247599452376,
+   "lo": 0.12324542791558353,
+   "hi": 0.14924250177851384
+  }
+ },
+ "R_Widest_gap": {
+  "6": 0.6819086840733786,
+  "12": 0.6127994921771972,
+  "24": 0.5751392002912015,
+  "36": 0.5620252607708957
+ },
+ "R_Margin_by_rate": {
+  "6": {
+   "0.0": [
+    0.0,
+    0.4819
+   ],
+   "0.05": [
+    0.0024,
+    0.5312
+   ],
+   "0.1": [
+    0.009,
+    0.5765
+   ],
+   "0.2": [
+    0.0315,
+    0.6576
+   ],
+   "0.3": [
+    0.064,
+    0.7288
+   ],
+   "0.5": [
+    0.1529,
+    0.8471
+   ],
+   "0.7": [
+    0.2712,
+    0.936
+   ],
+   "0.9": [
+    0.4235,
+    0.991
+   ]
+  },
+  "12": {
+   "0.0": [
+    0.0,
+    0.4289
+   ],
+   "0.05": [
+    0.003,
+    0.4831
+   ],
+   "0.1": [
+    0.0107,
+    0.5324
+   ],
+   "0.2": [
+    0.0368,
+    0.6205
+   ],
+   "0.3": [
+    0.0736,
+    0.6979
+   ],
+   "0.5": [
+    0.1725,
+    0.8275
+   ],
+   "0.7": [
+    0.3021,
+    0.9264
+   ],
+   "0.9": [
+    0.4676,
+    0.9893
+   ]
+  },
+  "24": {
+   "0.0": [
+    0.0,
+    0.3982
+   ],
+   "0.05": [
+    0.0033,
+    0.455
+   ],
+   "0.1": [
+    0.0119,
+    0.5066
+   ],
+   "0.2": [
+    0.0402,
+    0.5987
+   ],
+   "0.3": [
+    0.0797,
+    0.6796
+   ],
+   "0.5": [
+    0.1845,
+    0.8155
+   ],
+   "0.7": [
+    0.3204,
+    0.9203
+   ],
+   "0.9": [
+    0.4934,
+    0.9881
+   ]
+  },
+  "36": {
+   "0.0": [
+    0.0,
+    0.3872
+   ],
+   "0.05": [
+    0.0034,
+    0.445
+   ],
+   "0.1": [
+    0.0123,
+    0.4974
+   ],
+   "0.2": [
+    0.0415,
+    0.5908
+   ],
+   "0.3": [
+    0.082,
+    0.6729
+   ],
+   "0.5": [
+    0.1889,
+    0.8111
+   ],
+   "0.7": [
+    0.3271,
+    0.918
+   ],
+   "0.9": [
+    0.5026,
+    0.9877
+   ]
+  }
+ },
+ "R_Margin_same_questions_asked_again": {
+  "6": {
+   "0.1": 0.0403,
+   "0.3": 0.0616,
+   "0.5": 0.0672
+  },
+  "12": {
+   "0.1": 0.0285,
+   "0.3": 0.0436,
+   "0.5": 0.0475
+  },
+  "24": {
+   "0.1": 0.0202,
+   "0.3": 0.0308,
+   "0.5": 0.0336
+  }
+ },
+ "R_Smallest_change_between_two_waves": {
+  "6": {
+   "0.1": 0.057,
+   "0.3": 0.0871,
+   "0.5": 0.095
+  },
+  "12": {
+   "0.1": 0.0403,
+   "0.3": 0.0617,
+   "0.5": 0.0672
+  },
+  "24": {
+   "0.1": 0.0286,
+   "0.3": 0.0436,
+   "0.5": 0.0475
+  }
+ },
+ "R_Presence_points": {
+  "6": 32.1,
+  "12": 28.9,
+  "24": 27.1
+ },
+ "R_Variance_shares": {
+  "brand": {
+   "value": 0.27806991136782866,
+   "lo": 0.21390214705896887,
+   "hi": 0.35284685127738097
+  },
+  "brand x question": {
+   "value": 0.3221569326655521,
+   "lo": 0.2716336371620332,
+   "hi": 0.3772107633732584
+  },
+  "brand x model": {
+   "value": 0.03365685025643511,
+   "lo": 0.023109846826409177,
+   "hi": 0.04877701264298172
+  },
+  "brand x question x model": {
+   "value": 0.1826055340025477,
+   "lo": 0.1550509630413114,
+   "hi": 0.21381775399294287
+  },
+  "runs": {
+   "value": 0.18351077170763633,
+   "lo": 0.15621314437123482,
+   "hi": 0.21436667914133886
+  }
+ },
+ "D_Reliability_by_category": {
+  "skincare": {
+   "6": 0.81412225847648,
+   "12": 0.8975384703787151,
+   "24": 0.9460029236715104
+  },
+  "makeup": {
+   "6": 0.4657636575910885,
+   "12": 0.6355235445754583,
+   "24": 0.7771499795075401
+  },
+  "premium spirits": {
+   "6": 0.6564397737841969,
+   "12": 0.7925911755723378,
+   "24": 0.8842966387127055
+  },
+  "hotels": {
+   "6": 0.8811342615713458,
+   "12": 0.9368116668454258,
+   "24": 0.9673750761438298
+  },
+  "car insurance": {
+   "6": 0.8842205734530323,
+   "12": 0.9385531459648645,
+   "24": 0.9683027240377504
+  }
+ },
+ "D_Reliability_models_as_a_sample": {
+  "6": 0.7052877584573736,
+  "12": 0.799353699816259,
+  "24": 0.8637528543585911
+ },
+ "D_Reliability_one_run": {
+  "6": 0.7221052601918289,
+  "12": 0.8269291386495159,
+  "24": 0.9001703708697619
+ },
+ "D_Reliability_of_the_current_six_by_their_own_spread": {
+  "skincare": 0.8953883059165735,
+  "makeup": 0.815038924274593,
+  "premium spirits": 0.39391546679052486,
+  "hotels": 0.9400691022836464,
+  "car insurance": 0.8705095647069333
+ },
+ "D_Kappa_by_category": {
+  "skincare": 0.5669556598678093,
+  "makeup": 0.6926816596155274,
+  "premium spirits": 0.3971106893309424,
+  "hotels": 0.613536718051471,
+  "car insurance": 0.5546048075971907
+ },
+ "D_Kappa_current_six": 0.6574611828849116,
+ "D_Coverage": {
+  "6": {
+   "coverage": 0.9523020833333334,
+   "brands": 96,
+   "by_category": {
+    "skincare": 0.9532777777777778,
+    "makeup": 0.9228181818181819,
+    "premium spirits": 0.9869130434782609,
+    "hotels": 0.9427692307692308,
+    "car insurance": 0.95025
+   }
+  },
+  "12": {
+   "coverage": 0.9595937500000001,
+   "brands": 96,
+   "by_category": {
+    "skincare": 0.9647222222222223,
+    "makeup": 0.9344090909090909,
+    "premium spirits": 0.9893913043478261,
+    "hotels": 0.9496923076923077,
+    "car insurance": 0.95485
+   }
+  },
+  "24": {
+   "coverage": 0.9587500000000001,
+   "brands": 96,
+   "by_category": {
+    "skincare": 0.9625,
+    "makeup": 0.9330454545454545,
+    "premium spirits": 0.9889130434782609,
+    "hotels": 0.9508461538461539,
+    "car insurance": 0.9541
+   }
+  },
+  "kappa_of_the_other_categories": {
+   "skincare": 0.5576216562412437,
+   "makeup": 0.5204668724341494,
+   "premium spirits": 0.6094835354379528,
+   "hotels": 0.5490723735255698,
+   "car insurance": 0.5603695063836073
+  }
+ },
+ "D_Printed_margin_from_six": {
+  "all": {
+   "held": 0.957875,
+   "brands": 96
+  },
+  "under 10%": {
+   "held": 0.9683076923076922,
+   "brands": 39
+  },
+  "10 to 30%": {
+   "held": 0.9588235294117645,
+   "brands": 34
+  },
+  "30 to 70%": {
+   "held": 0.9435,
+   "brands": 16
+  },
+  "70% or more": {
+   "held": 0.928,
+   "brands": 7
+  }
+ },
+ "D_Transfer_by_author": {
+  "first_author": {
+   "held": 0.7164179104477612,
+   "brands": 67,
+   "by_category": [
+    0.9523809523809523,
+    0.6086956521739131,
+    0.6086956521739131
+   ],
+   "difference_against_expected": 4.015499680934631,
+   "style": 0.08361640994620045
+  },
+  "second_author": {
+   "held": 0.6119402985074627,
+   "brands": 67,
+   "by_category": [
+    0.7727272727272727,
+    0.5909090909090909,
+    0.4782608695652174
+   ],
+   "difference_against_expected": 9.848646927013304,
+   "style": 0.24536301349864753
+  }
+ },
+ "D_Transfer_hotels_and_car_insurance": {
+  "held": 0.75,
+  "brands": 32,
+  "by_category": [
+   1.0,
+   0.5789473684210527
+  ],
+  "difference_against_expected": 2.754907857057291,
+  "style": 0.05943734365964435
+ },
+ "D_Typical_consumer_categories": {
+  "brands": 72,
+  "current_six_with_bank": 0.2399391331608053,
+  "current_six": 0.260948581861866,
+  "random_six": 0.7809118472428093,
+  "random_six_lo": 0.6066099300227713,
+  "random_six_hi": 0.8690595987532459,
+  "loss": 0.5199632653809433,
+  "p": 0.0
+ },
+ "D_Typical_all_five": {
+  "brands": 113,
+  "current_six_with_bank": 0.42227502050240157,
+  "current_six": 0.4372366618312651,
+  "random_six": 0.8183932324103267,
+  "random_six_lo": 0.7061380739352286,
+  "random_six_hi": 0.8865334685909706,
+  "loss": 0.3811565705790616,
+  "p": 0.0
+ },
+ "D_Days": {
+  "differ_same_day": 0.05235988200589971,
+  "differ_across_days": 0.05338413634873812,
+  "difference": 0.0010242543428384135,
+  "lo": -0.0030082163527468874,
+  "hi": 0.0050567250384237145,
+  "order_of_brands_day_one_with_day_two": 0.9785476698734298,
+  "level_day_two_minus_day_one": 0.0025811209439528062
+ },
+ "D_Which_part_of_the_question": {
+  "need": 0.28644685345905846,
+  "occasion": 0.001074477837728719,
+  "budget": 0.2985165954084309,
+  "buyer": 0.04074859815829221,
+  "form": 0.0,
+  "the wording as a whole": 0.3732134751364897
+ },
+ "D_Margin_if_the_levels_were_a_draw_too": {
+  "times_as_wide": 3.080856770785528
+ },
+ "D_Six_by_category": {
+  "skincare": {
+   "brands": 24,
+   "current_six_with_bank": 0.6060781857389416,
+   "current_six": 0.6224963261492651,
+   "random_six": 0.8365799262320361,
+   "random_six_lo": 0.6982239768154703,
+   "random_six_hi": 0.9203336856235504,
+   "loss": 0.21408360008277105,
+   "p": 0.014
+  },
+  "makeup": {
+   "brands": 24,
+   "current_six_with_bank": 0.2731749827307466,
+   "current_six": 0.3023482389766675,
+   "random_six": 0.7201320292721474,
+   "random_six_lo": 0.24329568176805189,
+   "random_six_hi": 0.875368218065196,
+   "loss": 0.41778379029547985,
+   "p": 0.023
+  },
+  "premium spirits": {
+   "brands": 24,
+   "current_six_with_bank": -0.15008817429244095,
+   "current_six": -0.12736057256967334,
+   "random_six": 0.8292777687076374,
+   "random_six_lo": 0.5219110895348936,
+   "random_six_hi": 0.9374807424612007,
+   "loss": 0.9566383412773107,
+   "p": 0.0
+  },
+  "hotels": {
+   "brands": 20,
+   "current_six_with_bank": 0.907707143877453,
+   "current_six": 0.9115554223831622,
+   "random_six": 0.9257977276867704,
+   "random_six_lo": 0.8149366007675796,
+   "random_six_hi": 0.9774235365910562,
+   "loss": 0.01424230530360815,
+   "p": 0.317
+  },
+  "car insurance": {
+   "brands": 21,
+   "current_six_with_bank": 0.8587985629222135,
+   "current_six": 0.8522278011554023,
+   "random_six": 0.9246526611677344,
+   "random_six_lo": 0.824578015717916,
+   "random_six_hi": 0.9755730833633893,
+   "loss": 0.07242486001233206,
+   "p": 0.056
+  }
+ },
+ "D_Level": {
+  "skincare": {
+   "current six": 0.26003086419753085,
+   "bank": 0.11612654320987655
+  },
+  "makeup": {
+   "current six": 0.3148148148148148,
+   "bank": 0.13991769547325103
+  },
+  "premium spirits": {
+   "current six": 0.17901234567901234,
+   "bank": 0.15316358024691357
+  },
+  "hotels": {
+   "current six": 0.2675925925925926,
+   "bank": 0.19290123456790123
+  },
+  "car insurance": {
+   "current six": 0.4144620811287478,
+   "bank": 0.3318636096413874
+  }
+ },
+ "S_Without_brands_with_a_tie": {
+  "brands": 106,
+  "reliability_6": 0.7072701054249996,
+  "loss_hotels_and_car_insurance": 0.053622673649697083,
+  "p": 0.086,
+  "held_other_author": 0.5606060606060606
+ },
+ "S_Only_brands_the_bank_names": {
+  "brands": 96,
+  "reliability_6": 0.7139153443935913,
+  "loss_hotels_and_car_insurance": 0.05518811847119787,
+  "p": 0.11,
+  "held_other_author": 0.5396825396825397
+ },
+ "S_Without_each_model": {
+  "claude-fable-5-2": {
+   "brands": 113,
+   "reliability_6": 0.7346384335220926,
+   "loss_hotels_and_car_insurance": 0.006673424477501078,
+   "p": 0.41,
+   "held_other_author": 0.6029411764705882
+  },
+  "gpt-6-astra": {
+   "brands": 113,
+   "reliability_6": 0.7156865365909322,
+   "loss_hotels_and_car_insurance": 0.025827371507661345,
+   "p": 0.216,
+   "held_other_author": 0.6029411764705882
+  },
+  "gemini-4-carbon": {
+   "brands": 113,
+   "reliability_6": 0.7273163790288273,
+   "loss_hotels_and_car_insurance": 0.0804731356154037,
+   "p": 0.02,
+   "held_other_author": 0.5573770491803278
+  }
+ },
+ "S_Without_each_category": {
+  "skincare": {
+   "brands": 89,
+   "reliability_6": 0.7218895665999159,
+   "loss_hotels_and_car_insurance": 0.04649390144892884,
+   "p": 0.071,
+   "held_other_author": 0.45652173913043476
+  },
+  "makeup": {
+   "brands": 89,
+   "reliability_6": 0.8089792168212637,
+   "loss_hotels_and_car_insurance": 0.04649390144892884,
+   "p": 0.071,
+   "held_other_author": 0.6
+  },
+  "premium spirits": {
+   "brands": 89,
+   "reliability_6": 0.7613101877729865,
+   "loss_hotels_and_car_insurance": 0.04649390144892884,
+   "p": 0.071,
+   "held_other_author": 0.7111111111111111
+  },
+  "hotels": {
+   "brands": 93,
+   "reliability_6": 0.7051365658261994,
+   "loss_hotels_and_car_insurance": 0.07242486001233206,
+   "p": 0.056,
+   "held_other_author": 0.5735294117647058
+  },
+  "car insurance": {
+   "brands": 92,
+   "reliability_6": 0.7043649878557778,
+   "loss_hotels_and_car_insurance": 0.01424230530360815,
+   "p": 0.317,
+   "held_other_author": 0.5735294117647058
+  }
+ },
+ "D_Brands_whose_current_six_differ": {
+  "brands": 113,
+  "differ": 30,
+  "share": 0.2654867256637168,
+  "expected_by_chance": 0.05
+ },
+ "D_Brands_the_current_six_never_name": {
+  "brands": 35,
+  "named_by_the_bank": 26
+ },
+ "D_Answers": {
+  "claude-fable-5-2: declines": 0,
+  "claude-fable-5-2: cut_short": 0,
+  "gpt-6-astra: declines": 0,
+  "gpt-6-astra: cut_short": 0,
+  "gemini-4-carbon: declines": 0,
+  "gemini-4-carbon: cut_short": 0,
+  "claude-fable-5-2: name no registry brand": 31,
+  "gpt-6-astra: name no registry brand": 66,
+  "gemini-4-carbon: name no registry brand": 8
+ }
+}

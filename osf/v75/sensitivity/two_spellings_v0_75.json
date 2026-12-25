@@ -8,5 +8,30 @@
  },
  "by_brand_and_model": {
   "Rhode, gpt-6-astra": 1
- }
+ },
+ "registered": {
+  "held": 0.5735294117647058,
+  "loss": 0.04732568903608925,
+  "p": 0.0754,
+  "reliability_6": 0.7403361049752287,
+  "style": 0.14892622342169673,
+  "labels": {
+   "H_Transfer": "FALSIFIED",
+   "H_Typical": "MARGINAL",
+   "H_Six": "CONFIRMED"
+  }
+ },
+ "with_the_two_spellings": {
+  "held": 0.5735294117647058,
+  "loss": 0.04732568903608925,
+  "p": 0.0754,
+  "reliability_6": 0.7403361049752287,
+  "style": 0.14892622342169673,
+  "labels": {
+   "H_Transfer": "FALSIFIED",
+   "H_Typical": "MARGINAL",
+   "H_Six": "CONFIRMED"
+  }
+ },
+ "same_labels": true
 }

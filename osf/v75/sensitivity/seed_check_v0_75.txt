@@ -1,0 +1,13 @@
+{
+ "loss": 0.0473,
+ "p": 0.0754,
+ "sd_loss": 0.00051,
+ "sd_p": 0.00372,
+ "mean_loss": 0.0464,
+ "mean_p": 0.08106,
+ "registered_seed": "M",
+ "labels": {
+  "M": 200
+ }
+}
+the registered seed gives M | 200 of 200 seeds agree
