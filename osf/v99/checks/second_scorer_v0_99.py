@@ -69,18 +69,13 @@ def name(line, t):
     if x.endswith(":"):
         return None
     x = re.split(r"\s-+\s|\s-+$|[:(\[|]|\s=>|\s->|\s\u2192", x)[0].strip(" .,;\"\u201c\u201d'")
-    tail = list(re.finditer(r"'[sS]\b", x))
-    for y in (x, x[:tail[-1].start()] + x[tail[-1].end():] if tail else x):
+    tail, best = list(re.finditer(r"'[sS]\b", x)), (0, None)
+    for y in [x] + ([x[:tail[-1].start()] + x[tail[-1].end():]] if tail else []):
         w = toks(y)
-        if len(w) > 8:
-            continue
-        best = None
-        for n in range(1, len(w) + 1):
-            if "".join(w[:n]) in t and not STOP.intersection(w[n:]):
-                best = t["".join(w[:n])]
-        if best is not None:
-            return best
-    return None
+        for n in range(1, len(w) + 1 if len(w) <= 8 else 0):
+            if "".join(w[:n]) in t and not STOP.intersection(w[n:]) and n > best[0]:
+                best = n, t["".join(w[:n])]
+    return best[1]
 
 
 def named(text, t):

@@ -73,13 +73,12 @@ def brand(line, t):
     if x.endswith(":"):
         return None
     x = CUT.split(x)[0].strip(" .,;\"\u201c\u201d'")
-    for y in (x, re.sub(r"'[sS]\b(?!.*'[sS]\b)", "", x)):          # a second try without the last possessive: "Samsonite's"
-        w = words(y)
-        w = w[1:] if w[:1] == ["the"] and len(w) > 1 else w
-        for n in range(len(w), 0, -1):                             # the longest spelling that opens the line
-            b = t.get("".join(w[:n]))
-            if b is not None and len(w) <= LONG and not SENTENCE & set(w[n:]):
-                return b
+    a, b = ([y[1:] if y[:1] == ["the"] and len(y) > 1 else y for y in (words(x), words(re.sub(r"'[sS]\b(?!.*'[sS]\b)", "", x)))])      # as written, and without the last "'s"
+    for n in range(max(len(a), len(b)), 0, -1):                    # the longest spelling that opens the line
+        for w in (a, b):
+            hit = t.get("".join(w[:n])) if len(w) >= n else None
+            if hit is not None and len(w) <= LONG and not SENTENCE & set(w[n:]):
+                return hit
     w = words(x)
     return None if not w or len(w) > LONG or SENTENCE & set(w) else ""
 
