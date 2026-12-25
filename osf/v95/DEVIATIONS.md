@@ -59,3 +59,21 @@ a7f4b6a41c4410152766c81ea38d4b5eb0b1c6020542a1cee5f0e8cd9e69f574  papers/v0_95/m
 **If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
 
 **Effect on the question, the sets, the rules and the scorers:** none.
+
+## Entry 3 (after the sum, December 25, 2026): fixes to the texts, and what was checked
+
+**When.** The summary was public before this entry was made (12:53 US Central on December 25, 2026). Whoever made these changes had seen the result. No figure and no rule is changed.
+
+**Grammar.** "It should hold about nine in ten" left open what the nine are. The report and the site text now say "about nine new categories in ten", as the paper did.
+
+**What was checked.** A program written apart from the scorers worked out the 19 rank correlations that can be made from `brands_v0_95.csv` again, with the counts of brands and of brands ever named, and did both ways of pooling with its own fit. The average, the interval and the range agree to three decimals for all sets and with each study left out, and so do the lowest and the highest average with one set left out. The four figures of v0.40 and v0.67 are the published ones and were taken as they stand.
+
+**Which interval goes with which range.** The headline is *sets in studies*: 0.44, interval 0.27 to 0.57, range -0.13 to 0.79. The interval of the sets alone is 0.31 to 0.55, and its range is 0.02 to 0.73. The two pairs aren't mixed in any text.
+
+**No sentence on what the result means is stronger than before.** The tests of the texts pass.
+
+**SHA-256 of the file that changed**
+
+```
+c985278cc396afc1e909e32744bd528a449076e18068d7906ba2f5451e153d79  papers/v0_95/texts_v0_95.py
+```
