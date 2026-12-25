@@ -1,0 +1,90 @@
+{
+ "past": {
+  "knows nothing: results come as in the whole list": {
+   "difference": -0.13683125000000002,
+   "CONFIRMED": 0.0,
+   "UNDETERMINED": 1.2,
+   "FALSIFIED": 98.8
+  },
+  "the same, and results of one study go together": {
+   "difference": -0.13787812500000002,
+   "CONFIRMED": 0.0,
+   "UNDETERMINED": 3.5,
+   "FALSIFIED": 96.5
+  },
+  "right a little more often, 1 in 5 known": {
+   "difference": -0.0421125,
+   "CONFIRMED": 0.6,
+   "UNDETERMINED": 34.4,
+   "FALSIFIED": 65.0
+  },
+  "1 in 3 known": {
+   "difference": 0.017059374999999998,
+   "CONFIRMED": 5.2,
+   "UNDETERMINED": 68.5,
+   "FALSIFIED": 26.4
+  },
+  "half known": {
+   "difference": 0.09986875,
+   "CONFIRMED": 37.7,
+   "UNDETERMINED": 60.3,
+   "FALSIFIED": 2.0
+  },
+  "half known, and results of one study go together": {
+   "difference": 0.100078125,
+   "CONFIRMED": 37.1,
+   "UNDETERMINED": 61.4,
+   "FALSIFIED": 1.5
+  },
+  "knows when it's a yes, and nothing else": {
+   "difference": -0.140478125,
+   "CONFIRMED": 0.0,
+   "UNDETERMINED": 1.1,
+   "FALSIFIED": 98.9
+  },
+  "knows when it isn't a yes, 1 in 3": {
+   "difference": 0.022631250000000002,
+   "CONFIRMED": 5.5,
+   "UNDETERMINED": 70.8,
+   "FALSIFIED": 23.7
+  },
+  "knows when it isn't a yes, half": {
+   "difference": 0.100853125,
+   "CONFIRMED": 37.9,
+   "UNDETERMINED": 60.9,
+   "FALSIFIED": 1.2
+  }
+ },
+ "next": {
+  "as our chances say": {
+   "gain": 0.30343132773800024,
+   "CONFIRMED": 42.4,
+   "UNDETERMINED": 57.6,
+   "FALSIFIED": 0.1
+  },
+  "as our chances say, but surer than we are": {
+   "gain": 0.3981411865385,
+   "CONFIRMED": 65.8,
+   "UNDETERMINED": 34.2,
+   "FALSIFIED": 0.0
+  },
+  "as our chances say, but we're too sure": {
+   "gain": 0.18633767858400027,
+   "CONFIRMED": 21.4,
+   "UNDETERMINED": 78.5,
+   "FALSIFIED": 0.1
+  },
+  "half of the studies ignore our chances": {
+   "gain": -0.001218269063499997,
+   "CONFIRMED": 5.0,
+   "UNDETERMINED": 91.0,
+   "FALSIFIED": 4.0
+  },
+  "as in the whole list": {
+   "gain": -0.3071704061194994,
+   "CONFIRMED": 0.1,
+   "UNDETERMINED": 64.2,
+   "FALSIFIED": 35.8
+  }
+ }
+}

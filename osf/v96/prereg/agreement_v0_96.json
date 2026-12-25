@@ -13,9 +13,9 @@
  },
  "expected": {
   "tests": 258,
-  "same": 191,
-  "share": 0.74,
-  "kappa": 0.477
+  "same": 201,
+  "share": 0.779,
+  "kappa": 0.537
  },
  "known": {
   "tests": 258,
@@ -30,8 +30,8 @@
   "kappa": 0.573
  },
  "label_found": {
-  "by_either": 91,
-  "by_both": 48,
-  "same_label": 38
+  "by_either": 85,
+  "by_both": 45,
+  "same_label": 43
  }
 }

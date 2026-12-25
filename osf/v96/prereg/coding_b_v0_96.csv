@@ -121,14 +121,14 @@ t119,v0.40,Decay,in,BETWEEN,NONE,NEW,THEORY,
 t120,v0.40,Flag,in,YES,NONE,NEW,THEORY,
 t121,v0.40,Search,in,BETWEEN,NONE,NEW,INSTRUMENT,
 t122,v1.19,H32 SetSampling,in,BETWEEN,BETWEEN,OLD DATA,THEORY,H32_SetSampling lean MARGINAL (Paper A predicted its own H4 lean MARGINAL).
-t123,v1.19,H32 CueType,in,YES,BETWEEN,OLD DATA,THEORY,H32_SetSampling lean MARGINAL (Paper A predicted its own H4 lean MARGINAL).
+t123,v1.19,H32 CueType,in,YES,YES,OLD DATA,THEORY,H32_CueType lean CONFIRMED.
 t124,v1.19,H34 Floor Signature,in,NO,CAN'T TELL or YES,OLD DATA,THEORY,H34_Floor_Signature lean UNDETERMINED or CONFIRMED: many flagged brands may not reach 14 mentions.
-t125,v1.19,H34 Floor BeyondPresence,in,NO,CAN'T TELL or YES,OLD DATA,INSTRUMENT,H34_Floor_Signature lean UNDETERMINED or CONFIRMED: many flagged brands may not reach 14 mentions.
-t126,v1.19,H34 Defunct Occupancy,in,CAN'T TELL,CAN'T TELL or YES,OLD DATA,THEORY,H34_Floor_Signature lean UNDETERMINED or CONFIRMED: many flagged brands may not reach 14 mentions.
+t125,v1.19,H34 Floor BeyondPresence,in,NO,NONE,OLD DATA,INSTRUMENT,
+t126,v1.19,H34 Defunct Occupancy,in,CAN'T TELL,CAN'T TELL,OLD DATA,THEORY,H34_Defunct_Occupancy lean UNDETERMINED (fewer than 10 answers if MC_Defunct stays under 5%).
 t127,v1.19,H35 IL Coverage,in,CAN'T TELL,BETWEEN or NO,OLD DATA,INSTRUMENT,"H35_IL_Coverage lean MARGINAL or FALSIFIED (identity load did not moderate Consistency, v0.37)."
-t128,v1.19,H35 IL Robust,in,CAN'T TELL,BETWEEN or NO,OLD DATA,THEORY,"H35_IL_Coverage lean MARGINAL or FALSIFIED (identity load did not moderate Consistency, v0.37)."
-t129,v1.19,H35 IL CueType,in,CAN'T TELL,BETWEEN or NO,OLD DATA,THEORY,"H35_IL_Coverage lean MARGINAL or FALSIFIED (identity load did not moderate Consistency, v0.37)."
-t130,v1.19,H36 Profile Replication,in,NO,NO,OLD DATA,INSTRUMENT,"H35 MARGINAL, H36 replication FALSIFIED at R = 0.141 under the then 0.30 / 0.15 bands) and `dry_run_v1_19_attempt2.json` (300 draws; type lean 2.5, identity-load spread 1.6, flag spread 1.0:"
+t128,v1.19,H35 IL Robust,in,CAN'T TELL,NONE,OLD DATA,THEORY,
+t129,v1.19,H35 IL CueType,in,CAN'T TELL,NONE,OLD DATA,THEORY,
+t130,v1.19,H36 Profile Replication,in,NO,BETWEEN,OLD DATA,INSTRUMENT,H36_Profile_Replication lean MARGINAL; cluster cell lean UNSTRUCTURED (v0.36's outcome; §7.3 power note).
 t131,v1.19,H36 Typology,out,,NONE,OLD DATA,THEORY,
 t132,v0.42,Gen Presence,in,YES,NONE,NEW,INSTRUMENT,
 t133,v0.42,Gen Phi,in,BETWEEN,NONE,NEW,INSTRUMENT,
@@ -171,19 +171,19 @@ t169,v0.46,H3,in,YES,NONE,NEW,THEORY,
 t170,v0.46,H4,in,YES,NONE,NEW,THEORY,
 t171,v0.46,H5,out,,NONE,NEW,THEORY,
 t172,v1.26,H33 Retest,in,YES,YES,OLD DATA,INSTRUMENT,H33_Retest lean CONFIRMED (the simulation's worlds give median ρ_T of 0.54 to 0.79; the better-calibrated c = 4 rows 0.75 to 0.79).
-t173,v1.26,H33 W1,in,NO,YES,OLD DATA,THEORY,H33_Retest lean CONFIRMED (the simulation's worlds give median ρ_T of 0.54 to 0.79; the better-calibrated c = 4 rows 0.75 to 0.79).
-t174,v1.26,H33 W2,in,YES,YES,OLD DATA,THEORY,H33_Retest lean CONFIRMED (the simulation's worlds give median ρ_T of 0.54 to 0.79; the better-calibrated c = 4 rows 0.75 to 0.79).
-t175,v1.26,H33 Sep W1,in,BETWEEN,YES,OLD DATA,INSTRUMENT,H33_Retest lean CONFIRMED (the simulation's worlds give median ρ_T of 0.54 to 0.79; the better-calibrated c = 4 rows 0.75 to 0.79).
-t176,v1.26,H33 Sep W2,in,YES,YES,OLD DATA,INSTRUMENT,H33_Retest lean CONFIRMED (the simulation's worlds give median ρ_T of 0.54 to 0.79; the better-calibrated c = 4 rows 0.75 to 0.79).
-t177,v1.26,H33 NF W1,in,NO,YES,OLD DATA,THEORY,H33_Retest lean CONFIRMED (the simulation's worlds give median ρ_T of 0.54 to 0.79; the better-calibrated c = 4 rows 0.75 to 0.79).
-t178,v1.26,H33 NF W2,in,YES,YES,OLD DATA,THEORY,H33_Retest lean CONFIRMED (the simulation's worlds give median ρ_T of 0.54 to 0.79; the better-calibrated c = 4 rows 0.75 to 0.79).
-t179,v1.28,H35 IL Coverage,in,NO,YES,NEW,INSTRUMENT,"| H35_IL_CueType [new] | SECONDARY | same units | ρ_w(IL, x_{b,with whom} + x_{b,how feeling}) on the 14-CEP excess profile; same bands with the sign split reversed (CONFIRMED if ρ_w > 0, the predicti"
+t173,v1.26,H33 W1,in,NO,BETWEEN,OLD DATA,THEORY,"H33_W1 lean MARGINAL: five-brand lists cut mentions, so fewer brands reach the floor of 14 and the order is noisier."
+t174,v1.26,H33 W2,in,YES,YES,OLD DATA,THEORY,"H33_W2 lean CONFIRMED (""best"" changes which brands lead more than which situations they are named for)."
+t175,v1.26,H33 Sep W1,in,BETWEEN,NONE,OLD DATA,INSTRUMENT,
+t176,v1.26,H33 Sep W2,in,YES,NONE,OLD DATA,INSTRUMENT,
+t177,v1.26,H33 NF W1,in,NO,NONE,OLD DATA,THEORY,
+t178,v1.26,H33 NF W2,in,YES,NONE,OLD DATA,THEORY,
+t179,v1.28,H35 IL Coverage,in,NO,BETWEEN or NO,NEW,INSTRUMENT,"**Predictions (before any v1.28 answer exists; v1.19 §12's, unchanged).** H35_IL_Coverage lean MARGINAL or FALSIFIED (identity load did not moderate Consistency in v0.37)."
 t180,v1.28,H35 IL CueType,in,BETWEEN,YES,NEW,THEORY,"| H35_IL_CueType [new] | SECONDARY | same units | ρ_w(IL, x_{b,with whom} + x_{b,how feeling}) on the 14-CEP excess profile; same bands with the sign split reversed (CONFIRMED if ρ_w > 0, the predicti"
 t181,v1.29,H32b Parallel,in,NO,BETWEEN or NO,NEW,THEORY,"H32b_Parallel lean **MARGINAL** (the bivariate model at Paper A's own within-set reliability puts MARGINAL at about half of collections, §5), with **FALSIFIED the second most likely** (17% to 23% ther"
-t182,v1.29,H32b SameUniverse,out,,BETWEEN or NO,NEW,THEORY,"H32b_Parallel lean **MARGINAL** (the bivariate model at Paper A's own within-set reliability puts MARGINAL at about half of collections, §5), with **FALSIFIED the second most likely** (17% to 23% ther"
-t183,v1.29,H32b Retest,in,BETWEEN,BETWEEN or NO,NEW,INSTRUMENT,"H32b_Parallel lean **MARGINAL** (the bivariate model at Paper A's own within-set reliability puts MARGINAL at about half of collections, §5), with **FALSIFIED the second most likely** (17% to 23% ther"
-t184,v1.29,H32b Sep Naming,in,YES,BETWEEN or NO,NEW,INSTRUMENT,"H32b_Parallel lean **MARGINAL** (the bivariate model at Paper A's own within-set reliability puts MARGINAL at about half of collections, §5), with **FALSIFIED the second most likely** (17% to 23% ther"
-t185,v1.29,H32b Sep Presence,in,BETWEEN,BETWEEN or NO,NEW,INSTRUMENT,"H32b_Parallel lean **MARGINAL** (the bivariate model at Paper A's own within-set reliability puts MARGINAL at about half of collections, §5), with **FALSIFIED the second most likely** (17% to 23% ther"
+t182,v1.29,H32b SameUniverse,out,,NONE,NEW,THEORY,
+t183,v1.29,H32b Retest,in,BETWEEN,YES,NEW,INSTRUMENT,H32b_Retest lean **CONFIRMED**.
+t184,v1.29,H32b Sep Naming,in,YES,NONE,NEW,INSTRUMENT,
+t185,v1.29,H32b Sep Presence,in,BETWEEN,YES,NEW,INSTRUMENT,H32b_Sep_Naming and H32b_Sep_Presence lean **CONFIRMED** (Paper A: 0.046 and 0.055).
 t186,AIAS 6.0 Preview,Structure,in,YES,NONE,NEW,THEORY,
 t187,AIAS 6.0 Preview,PC N3,in,YES,NONE,NEW,THEORY,
 t188,v0.45,Stab Presence,in,YES,NONE,NEW,INSTRUMENT,

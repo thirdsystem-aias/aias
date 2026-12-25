@@ -1,5 +1,8 @@
 """coder_b_v0_96.py -- the second coding: a program written from CODING_RULE_v0_96.md alone.
 
+First run: coding_b_first_run_v0_96.csv. Its comparison with the hand coding showed two faults of the program (a number
+shared by several tests was read as each of them; parts headed "Predictions" were only read where a sentence repeats the
+word). Both were mended once, and this is the second run. So the second run isn't blind to the first comparison.
 It reads the public list of tests and the locked registrations (git blobs) and never opens coding_a. No model is used.
 Writes prereg/coding_b_v0_96.csv.
 """
@@ -53,7 +56,11 @@ def ids(study, test, text):
             if m: short.add(m.group(1))
         m = re.match(r"(HB\d+[a-z]?)_", h)
         if m and norm(m.group(1)) == want: full |= {h, m.group(1)}
-    return full | short
+    if re.match(r"H\d+ ", test):  # "H33 W1" on the public list is H33_W1 in the text
+        full.add(re.sub(r"^(v\d\.\d+) ", "", test).replace(" ", "_"))
+    # a number that several tests share (H33_Retest, H33_W1) names none of them
+    alone = {n for n in short if len({h.split("_", 1)[1] for h in re.findall(r"\b%s_[A-Za-z0-9_]+" % re.escape(n), text)} - {""}) == 1}
+    return full | alone
 
 def expected(study, test, text):
     hs = ids(study, test, text); got = []
@@ -68,14 +75,18 @@ def expected(study, test, text):
         if p and labels(p.group(1)): return " or ".join(labels(p.group(1))), p.group(1)
     # b) sentences
     sents = [re.sub(r"\s+", " ", s) for s in re.split(r"(?<=[.;:])\s+(?=[A-Z`*H\"(])|\n\s*\n|\n(?=[-|*H#])", text)]
+    # every sentence of a part headed "Predictions" speaks of predictions
+    parts = re.findall(r"(?:^#+[^\n]*Predictions[^\n]*\n|^PREDICTIONS = |^\*\*Expectation[^\n]{0,60}\*\*)(.*?)(?=^#|^}|^\"\"\"\n|\n\n\*\*|\Z)", text, re.S | re.M)
+    inside = " ".join(re.sub(r"\s+", " ", x) for x in parts)
     direction = ""
     for s in sents:
-        if len(s) > 900 or not PRED.search(s): continue
+        there = s[:80] in inside
+        if not (there or PRED.search(s)) or len(s) > 2500: continue
         for h in sorted(hs, key=len, reverse=True):
             for m in re.finditer(r"(?<![A-Za-z0-9_])%s(?![A-Za-z0-9])" % re.escape(h), s):
                 rest = s[m.end():]; nx = re.search(r"\bH[B]?\d*[a-z]?(_[A-Z]|\d\b)", rest); rest = rest[:nx.start()] if nx else rest
                 q = PRED.search(rest) or PRED.search(s[:m.start()][-60:])
-                if not q: continue
+                if not (q or there): continue
                 l = labels(rest)
                 if l: got.append((" or ".join(l), s[:200]))
                 elif re.search(r"positive|negative|> 0|higher|lower", rest): direction = s[:200]

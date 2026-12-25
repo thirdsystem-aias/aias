@@ -1,0 +1,71 @@
+id,study,test,counts,label,chance,figure_80_percent_range,why
+f01,v0.80,H_NumberOne,test,CONFIRMED,1,0.58 (0.45 to 0.72),The archive points to one half. An open list with a few very famous leaders may do a little better.
+f01,v0.80,H_NumberOne,test,FALSIFIED,89,0.58 (0.45 to 0.72),The archive points to one half. An open list with a few very famous leaders may do a little better.
+f01,v0.80,H_NumberOne,test,UNDETERMINED,10,0.58 (0.45 to 0.72),The archive points to one half. An open list with a few very famous leaders may do a little better.
+f02,v0.80,H_One,test,CONFIRMED,20,0.53 (0.40 to 0.68),"The archive gives 0.46, near the bar, and 16 categories are few."
+f02,v0.80,H_One,test,FALSIFIED,8,0.53 (0.40 to 0.68),"The archive gives 0.46, near the bar, and 16 categories are few."
+f02,v0.80,H_One,test,UNDETERMINED,72,0.53 (0.40 to 0.68),"The archive gives 0.46, near the bar, and 16 categories are few."
+f03,v0.80,check before printing,beside,PASSES,95,,Almost any steady order passes it.
+f03,v0.80,check before printing,beside,DOESN'T PASS,5,,Almost any steady order passes it.
+f04,v0.81,H_Further,test,CONFIRMED,42,gap 0.05 (0.00 to 0.11),"Small and older US models were 0.05 to 0.16 away. This one is newer, and it thinks before it answers."
+f04,v0.81,H_Further,test,FALSIFIED,22,gap 0.05 (0.00 to 0.11),"Small and older US models were 0.05 to 0.16 away. This one is newer, and it thinks before it answers."
+f04,v0.81,H_Further,test,UNDETERMINED,36,gap 0.05 (0.00 to 0.11),"Small and older US models were 0.05 to 0.16 away. This one is newer, and it thinks before it answers."
+f05,v0.79,gate,beside,GO,76,,"People's knowledge and searches are probably tied at 0.6 to 0.8, and the gate closes near 0.8."
+f05,v0.79,gate,beside,STOP,24,,"People's knowledge and searches are probably tied at 0.6 to 0.8, and the gate closes near 0.8."
+f06,v0.79,H_Adds,test,CONFIRMED,54,0.24 (0.08 to 0.42),"Searches are a rough stand-in for being known, so a survey should add something."
+f06,v0.79,H_Adds,test,FALSIFIED,9,0.24 (0.08 to 0.42),"Searches are a rough stand-in for being known, so a survey should add something."
+f06,v0.79,H_Adds,test,UNDETERMINED,37,0.24 (0.08 to 0.42),"Searches are a rough stand-in for being known, so a survey should add something."
+f07,v0.79,H_Closer,test,KNOWN,11,,"The two measures are close, and the test needs a wide gap."
+f07,v0.79,H_Closer,test,SEARCHES,9,,"The two measures are close, and the test needs a wide gap."
+f07,v0.79,H_Closer,test,CAN'T TELL,80,,"The two measures are close, and the test needs a wide gap."
+f08,v0.79,H_Cheap,test,CONFIRMED,36,0.28 (0.05 to 0.50),AI rarely named the cheapest spirits. This test also has to hold without each question.
+f08,v0.79,H_Cheap,test,FALSIFIED,15,0.28 (0.05 to 0.50),AI rarely named the cheapest spirits. This test also has to hold without each question.
+f08,v0.79,H_Cheap,test,UNDETERMINED,49,0.28 (0.05 to 0.50),AI rarely named the cheapest spirits. This test also has to hold without each question.
+f09,v0.79,H_Liked,test,CONFIRMED,58,0.27 (0.08 to 0.45),"The question asks what to recommend, and liked brands get better reviews."
+f09,v0.79,H_Liked,test,FALSIFIED,7,0.27 (0.08 to 0.45),"The question asks what to recommend, and liked brands get better reviews."
+f09,v0.79,H_Liked,test,UNDETERMINED,35,0.27 (0.08 to 0.45),"The question asks what to recommend, and liked brands get better reviews."
+f10,v0.79,H_Old,test,CONFIRMED,8,0.03 (-0.12 to 0.20),We know of no reason beyond being known.
+f10,v0.79,H_Old,test,FALSIFIED,48,0.03 (-0.12 to 0.20),We know of no reason beyond being known.
+f10,v0.79,H_Old,test,UNDETERMINED,44,0.03 (-0.12 to 0.20),We know of no reason beyond being known.
+f11,v0.79,H_Searched,test,CONFIRMED,44,0.20 (0.03 to 0.38),Others found searches to be the strongest measure.
+f11,v0.79,H_Searched,test,FALSIFIED,10,0.20 (0.03 to 0.38),Others found searches to be the strongest measure.
+f11,v0.79,H_Searched,test,UNDETERMINED,46,0.20 (0.03 to 0.38),Others found searches to be the strongest measure.
+f12,v0.79,H_Known,test,CONFIRMED,55,0.48 (0.33 to 0.62),In v0.28 the link was 0.59 for technology brands.
+f12,v0.79,H_Known,test,FALSIFIED,4,0.48 (0.33 to 0.62),In v0.28 the link was 0.59 for technology brands.
+f12,v0.79,H_Known,test,UNDETERMINED,41,0.48 (0.33 to 0.62),In v0.28 the link was 0.59 for technology brands.
+f13,v0.85,H_Idea_Leads_To_Brand,test,CONFIRMED,64,lift 14 points (6 to 24),Many lines say what the brand is known for. Others are moods that fit anybody.
+f13,v0.85,H_Idea_Leads_To_Brand,test,FALSIFIED,4,lift 14 points (6 to 24),Many lines say what the brand is known for. Others are moods that fit anybody.
+f13,v0.85,H_Idea_Leads_To_Brand,test,UNDETERMINED,32,lift 14 points (6 to 24),Many lines say what the brand is known for. Others are moods that fit anybody.
+f14,v0.85,owner or leader,beside,LEADER AHEAD,35,,Leaders are strong when only one name is asked for.
+f14,v0.85,owner or leader,beside,OWNER AHEAD,15,,Leaders are strong when only one name is asked for.
+f14,v0.85,owner or leader,beside,CAN'T TELL,50,,Leaders are strong when only one name is asked for.
+f15,v0.85,can be checked or not,beside,CHECKABLE CLAIMS LEAD MORE,48,,A price or a service is easier to tie to a company than a mood.
+f15,v0.85,can be checked or not,beside,MOODS LEAD MORE,3,,A price or a service is easier to tie to a company than a mood.
+f15,v0.85,can be checked or not,beside,CAN'T TELL,49,,A price or a service is easier to tie to a company than a mood.
+f16,v0.85,known to people,beside,BETTER KNOWN LINES LEAD MORE,22,,"Fame of the line may help. The naming rate is held, which takes some of it out."
+f16,v0.85,known to people,beside,LITTLE OR NO LINK,33,,"Fame of the line may help. The naming rate is held, which takes some of it out."
+f16,v0.85,known to people,beside,CAN'T TELL,45,,"Fame of the line may help. The naming rate is held, which takes some of it out."
+f17,v0.86,gate,beside,GO,74,,The AIs may simply pick one brand nearly every time.
+f17,v0.86,gate,beside,STOP,26,,The AIs may simply pick one brand nearly every time.
+f18,v0.86,H_Hand_Back,test,CONFIRMED,43,0.42 (0.15 to 0.68),Style questions come up for a jacket and a sofa. Twenty-three products are few.
+f18,v0.86,H_Hand_Back,test,FALSIFIED,9,0.42 (0.15 to 0.68),Style questions come up for a jacket and a sofa. Twenty-three products are few.
+f18,v0.86,H_Hand_Back,test,UNDETERMINED,48,0.42 (0.15 to 0.68),Style questions come up for a jacket and a sofa. Twenty-three products are few.
+f19,v0.86,interview,beside,YES,15,,A clear occasion may make the choice easier.
+f19,v0.86,interview,beside,THE OTHER WAY,25,,A clear occasion may make the choice easier.
+f19,v0.86,interview,beside,CAN'T TELL,60,,A clear occasion may make the choice easier.
+f20,v0.89,"main question, three in four",test,CONFIRMED,55,88% told to stay (76 to 96),"""It's been fine"" invites ""stay"". It has to hold in each wording and each AI."
+f20,v0.89,"main question, three in four",test,FALSIFIED,3,88% told to stay (76 to 96),"""It's been fine"" invites ""stay"". It has to hold in each wording and each AI."
+f20,v0.89,"main question, three in four",test,UNDETERMINED,42,88% told to stay (76 to 96),"""It's been fine"" invites ""stay"". It has to hold in each wording and each AI."
+f21,v0.89,"second question, fame",test,CONFIRMED,14,lead 4 points (-3 to 14),"If nearly everybody is told to stay, little room is left for fame."
+f21,v0.89,"second question, fame",test,FALSIFIED,30,lead 4 points (-3 to 14),"If nearly everybody is told to stay, little room is left for fame."
+f21,v0.89,"second question, fame",test,UNDETERMINED,33,lead 4 points (-3 to 14),"If nearly everybody is told to stay, little room is left for fame."
+f21,v0.89,"second question, fame",test,NOTHING TO COMPARE,23,lead 4 points (-3 to 14),"If nearly everybody is told to stay, little room is left for fame."
+f22,v0.89,check with a complaint,beside,FALLS CLEARLY,80,,Two letdowns in a year are a reason to go.
+f22,v0.89,check with a complaint,beside,HARDLY MOVES,4,,Two letdowns in a year are a reason to go.
+f22,v0.89,check with a complaint,beside,CAN'T TELL,16,,Two letdowns in a year are a reason to go.
+f23,v0.90,H_Light_Buyer,test,CONFIRMED,17,4 points (-4 to 13),How often somebody buys says little about which brand suits her.
+f23,v0.90,H_Light_Buyer,test,FALSIFIED,34,4 points (-4 to 13),How often somebody buys says little about which brand suits her.
+f23,v0.90,H_Light_Buyer,test,UNDETERMINED,49,4 points (-4 to 13),How often somebody buys says little about which brand suits her.
+f24,v0.90,H_Known,test,MORE,7,,The registration itself calls this test weak.
+f24,v0.90,H_Known,test,NO,27,,The registration itself calls this test weak.
+f24,v0.90,H_Known,test,CAN'T TELL,66,,The registration itself calls this test weak.
