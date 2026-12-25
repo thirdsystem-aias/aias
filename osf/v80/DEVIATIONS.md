@@ -165,3 +165,29 @@ The check runs after this study's own scoring, once the second scoring program (
 The questions ask for names only, one per line, so these forms should be rare. How rare isn't known, because no answer exists yet. In made-up answers with 30% of the names in such forms and nothing joined, no label changed, and the brands at the top changed in three of 16 categories. The locked reader, its codes and the registered labels stand. After the result, `sensitivity/side_reading.py` (SHA-256 `bfc34566c2b37ab0f0e89cbf83421d005e9234eccab0fbeb206aacb5cb383ef4`) rewrites only these forms, reads all answers again with the same reader, counts the answers whose brands change, by model, and runs the tests on both readings and says where the brands at the top would change. The paper prints the count whatever it is, zero included, and if a label would change, the paper, the report and the site say so. A small program written the same evening adds this sentence to the paper's words: `papers/v0_80/side_sentence.py` (SHA-256 `ac210627f199e06c6241a6ce4e2c2f8cc3e4cc8b6fd582121e626524280d9ccb`). The files in the table above don't change. The script's output is published with it.
 
 **Effect on the verdicts:** none. There is no result yet.
+
+## Entry 8 (after the lock and before the first call, 2026-12-25): more studies will use these answers
+
+**What changes for the reader.** Entry 7 announced one more use of these answers, for a check of a margin. There will be others. v0.81, registered on December 24, 2026, compares DeepSeek with the three models of this study. On December 25 we also began a group of twelve studies that make no new calls. These of them will use this study's answers as their test:
+
+| Study | Question |
+|---|---|
+| v0.94 | When one AI names a brand far more often than two others do, does it still do so on other questions? Two further rules: when a lead that lasts may be called a favorite, and whether an AI that names a brand far less than both others keeps doing so |
+| v1.45 | With 12 questions to spend, does a brand's score miss less if three writers give four each than if one writer gives all twelve? |
+| v1.47 | Do our own low price and pay more questions predict a brand's share on other writers' price questions better than its average over all our questions does? |
+
+v0.94 prints by name the brands that one AI names 20 points more, or 20 points less, than both others do, with the three shares.
+
+One more, v0.96, opens no answer. It holds forecasts of this study's results, written before the first call, and compares them with the published labels.
+
+Each has a registration of its own, with a tag on GitHub, a deposit at OSF and an anchor file. A study whose anchor is later than this study's first call can't use these answers as its test. The whole group, with the studies that don't use these answers and those that were stopped, is in the register: https://osf.io/ec6wh, folder `registers/free_studies_2026-12-25`.
+
+**Order.** None of these tests is scored before this study is scored, its result is public on GitHub, and the second scoring program (section 8) agrees with it. The side reading and the check of Entry 7 also come first. Each is scored once, with the codes and joins of this study as published.
+
+**The joining of spellings.** The session that joins them has written no part of these studies and sees none of their files. These studies add no joins of their own.
+
+**What they can't do.** They change no question, call, rule, bar or label of this study. They print no number one and no order of brands from these answers. None is a registered test of this study. They rest on the same answers of the same days, so they don't confirm this study or each other independently. Section 8's promise on early use covers them too.
+
+**If this study has no result,** the ones that test on its answers have none either. They don't move their test to older answers.
+
+**Effect on the verdicts:** none. There is no result yet.
