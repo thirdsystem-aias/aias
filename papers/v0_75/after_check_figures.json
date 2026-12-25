@@ -1,0 +1,38 @@
+{
+ "brands": 38,
+ "bank_first": 16.24779620811287,
+ "bank_second": 25.28659611992947,
+ "first_second": 10.71428809523809,
+ "bank_first_minus_first_second": [
+  5.533508112874781,
+  -6.834223143738978,
+  15.961202915564359
+ ],
+ "bank_second_minus_first_second": [
+  14.572308024691381,
+  2.688491865079368,
+  23.325621728395074
+ ],
+ "by_category": {
+  "Skincare": [
+   8,
+   6.459434435626113,
+   20.65696529982365,
+   12.301586904761903
+  ],
+  "Makeup": [
+   14,
+   21.03174563492064,
+   25.74955868606702,
+   13.492064285714289
+  ],
+  "Premium spirits": [
+   16,
+   22.552911243386248,
+   27.27072350088183,
+   6.74602738095238
+  ]
+ },
+ "columns_by_category": "brands, bank and first author, bank and second author, first and second author",
+ "note": "Post hoc. No verdict."
+}

@@ -275,3 +275,38 @@ The author added this statement:
 **What was known.** Everything: the verdicts, the table of brands and the exploratory figures. The first session read the raw answers again with a reader of its own, and all 1,890 gave the same codes. The second worked out the main test and the figures above again from the codes with formulas of its own. Nothing registered came out differently.
 
 **Effect on the questions, codes, rules, scorer and verdicts:** none.
+
+## Entry 11 (second version of the paper and the report, 2026-12-25): related studies, and the kind of question
+
+**Why.** The first version was made public early on December 25, 2026. The same day another search found work that it should have named. It said: "No study was found that splits a brand's share of answers by question, model and run on a balanced set of questions." That sentence did not say how near others had come. A later look at the data also touched one piece of advice. The paper and the report told readers to ask for questions by another author or source, and the study can't tell an author from a kind of question.
+
+**How.** `papers/v0_75/after_check_v0_75.py`, SHA-256 `8bb4041fd290a994afb1372d2a7b818528a9366ac09688157b35619d9c269ff3`, takes the place of the program of Entry 10 in the chain. It runs that program unchanged and then puts in the passages below. The paper that it starts from is the first version, byte for byte. One session of Claude (Opus 5.6) read the studies, worked out the check and wrote the passages. No person took part.
+
+**What changes in the paper:**
+
+- **Section 1.** Five preprints are added, and the sentence says exactly what was not found. The abstract and the sections used here were read in the PDF of each.
+  - Żatuchin, arXiv 2607.13304 (version 2): the variance of an automatic score of tone, by brand, language, system and prompt. Its first version, of July 14, 2026, had another title and named a split of "named or not" as future work.
+  - Żatuchin, arXiv 2609.04047 (version 2): the variance of the number of brands in an answer, between combinations of question and system and between runs.
+  - Żatuchin, arXiv 2606.23057 (version 2): how often each of 50 brands is named, over 250 questions, three systems and five runs. It estimates the effect of the type of question and splits no variance.
+  - Busch-Geertsema, Selby and Vollmer, arXiv 2611.30819: how well 50 runs of one prompt agree, and which item comes first.
+  - Tannenbaum, arXiv 2612.11509: the first brand named, within and between questions and models. The author is a co-founder of a company that sells AI visibility services.
+- **Section 4.** "Questions by more than one author may help more than further questions by the same one" becomes "Questions of another kind, and by another author, may help more than further questions of the same kind by the same one". The check behind it follows, marked as post hoc.
+- **Section 6.** The next step asks for several authors who each write more than one kind of question.
+- **Title page, 2.11 and the declaration on AI tools** say that this is the second version. Five references are added.
+
+**What changes in the report (TS-BR-v0.75-r2):** the last line of advice, one sentence in the Disclosures that says so, and the code. "Ask for questions from another source as well" becomes "Ask for another kind of question too, from another source", with the figures of the check.
+
+**The check. It was not registered and it is no test.** The two other authors had written situations under the same rules, and their questions were asked on the same day. For the 38 brands of Section 3.8 the median distance between them is 10.7 points. The bank asks about needs and budgets. It lies 16.2 points from the first author and 25.3 from the second.
+
+| Brands | Bank and first | Bank and second | First and second |
+|:--|--:|--:|--:|
+| All 38 | 16.2 | 25.3 | 10.7 |
+| Skincare, 8 | 6.5 | 20.7 | 12.3 |
+| Makeup, 14 | 21.0 | 25.7 | 13.5 |
+| Premium spirits, 16 | 22.6 | 27.3 | 6.7 |
+
+Brands and questions were drawn again 4,000 times within each category. The bank's distance from the first author exceeds the distance between the two authors by 5.5 points (95% interval −7 to 16), and its distance from the second by 14.6 (3 to 23). So the first difference is not firm, and in skincare it runs the other way. The bank was also asked five days later and was written by a third author. The check is a hint that the kind of question matters, and the texts say no more than that.
+
+**What was known.** Everything.
+
+**Effect on the questions, codes, rules, scorer, registered figures and verdicts:** none. No table, chart or margin changes.

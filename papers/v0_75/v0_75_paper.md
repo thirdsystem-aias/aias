@@ -50,7 +50,7 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 Pre-registration: \texttt{v0.75-prereg-r1} (commit \texttt{afc031eb}), locked on 23 December 2026\\
 Collected on 24 December 2026 to 25 December 2026 (UTC)\\[16pt]
 
-Working paper, 25 December 2026
+Working paper, second version, 25 December 2026
 
 \end{center}
 \end{titlepage}
@@ -69,9 +69,11 @@ A brand manager is told that AI assistants name her brand in 38% of answers and 
 
 The problem has a long history in testing. A pupil's mark depends on the questions in the exam and on the examiner. Generalizability theory splits the error of a score by its sources and says how much each one contributes (Brennan, 2001). The approach has begun to reach language models. Kishore (2026) applied it to models that rate written requests. Repeated runs agreed at 0.91 to 0.94, while the coefficient over all sources of error was 0.74. Messing (2026) found that standard errors which leave out the choice of prompt and of judge model were 53% to 70% too small in two applications.
 
-Work on AI answers about brands points the same way. Jack et al. (2026) put the same buying questions to models in several wordings, with web search on. Lists of brands overlapped by 0.50 to 0.61 when a question was repeated and by 0.14 to 0.29 when it was reworded. They conclude that counts over a fixed set of prompts are an unstable measure of visibility. Sielinski (2026) treats shares of citations in AI search as sample estimates and finds many differences between sites inside the noise. Schulte et al. (2026) ask for repeated measurement over runs, prompts and time. Malthouse et al. (2026) report two brands that plain questions never brought up and that appeared when a question gave a cue. No study was found that splits a brand's share of answers by question, model and run on a balanced set of questions. The search was short.
+Work on AI answers about brands points the same way. Jack et al. (2026) put the same buying questions to models in several wordings, with web search on. Lists of brands overlapped by 0.50 to 0.61 when a question was repeated and by 0.14 to 0.29 when it was reworded. They conclude that counts over a fixed set of prompts are an unstable measure of visibility. Sielinski (2026) treats shares of citations in AI search as sample estimates and finds many differences between sites inside the noise. Schulte et al. (2026) ask for repeated measurement over runs, prompts and time. Malthouse et al. (2026) report two brands that plain questions never brought up and that appeared when a question gave a cue.
 
-This paper does so for the inclusion rate, the share of answers that name a brand. The rate is the main part of Presence, one of the two scores of the program on AI availability scores (AIAS). The program had tested how the rate behaves when the same questions are asked again. After three weeks the order of 112 brands agreed at 0.97 (González Castro, 2026). That says nothing about other questions.
+Five other studies come near to this question, each with another quantity or another aim. Żatuchin (2026b) crosses 20 brands, eight languages, three systems and 15 prompts and splits an automatic score of tone. The language of the question accounts for 26% of its variance and the brand for 1%, and the language share falls to 5% without English. Żatuchin (2026a) splits the number of brands that an answer names. Over 250 questions and three systems, 84% of that variance lies between combinations of question and system, and 16% between runs. Busch-Geertsema et al. (2026) asked three search assistants 200 prompts, 50 times each. Two runs of one prompt opened with a different item 32% of the time, and how well runs agree depended mainly on the prompt. Tannenbaum (2026) looks at the first brand in answers to four monitored questions. Two answers shared it 21% of the time with the same question and model, and 2% with the same model and another question. Żatuchin (2026c) comes closest, because it reports how often each of 50 brands is named, over 250 questions, three systems and five runs. The type of question changes the odds of being named, and the variance is not split. No study was found that splits the variance of the rate at which a brand is named by question, model and run. The search was short.
+
+This paper does so on a balanced set of questions. It calls that rate the inclusion rate, the share of answers that name a brand. The rate is the main part of Presence, one of the two scores of the program on AI availability scores (AIAS). The program had tested how the rate behaves when the same questions are asked again. After three weeks the order of 112 brands agreed at 0.97 (González Castro, 2026). That says nothing about other questions.
 
 The study asks three things. The first is whether a margin made from one author's questions holds for questions that somebody else wrote. This is the main test. Its outcome was not known, and archived answers pointed to a miss. The second is whether the program's own six questions are typical of a larger set. The third is how reliably six questions order brands. Archived answers had made the last two outcomes likely, and the registration says which ones were expected.
 
@@ -165,7 +167,7 @@ An answer that declines counts as naming nobody. A question counts if every mode
 
 ## 2.11 Order of events
 
-The registration, the questions, the brands and the code were locked at a public tag on 23 December 2026, before any model was asked. An independent review by another session of the same AI model had changed the tests before the lock, and the registration lists the changes. The answers were collected on 24 December 2026 to 25 December 2026 (UTC), over 28 hours, at a cost of \$66.55. The first request left at 00:01 and the last answer came at 04:04 (UTC). On the first day Google refused a part of the calls to Gemini 4 Carbon, because the author's project had reached its spending limit. Those answers came some hours later than the others of that day. The scorer ran once. The text of this paper was written for every registered outcome before any answer existed. Some sentences were corrected on December 23 and 24, 2026, after the collection had begun and before any answer was read or scored. The study's log of deviations lists them. What this paper says about answers without a listed brand in premium spirits, and about names in unusual capitals other than NARS and Rhode, was added after the coding and before the scoring. Section 3.8, the two sentences of the abstract that rest on it, what Section 3.4 says about single models, skincare and makeup, and the paragraphs of Section 4 on the six questions and on earlier studies were written after the result. Another session of the same model then checked every number and corrected some sentences (`DEVIATIONS.md`, Entry 10). A script chose among the versions from the scorer's file and filled in the numbers.
+The registration, the questions, the brands and the code were locked at a public tag on 23 December 2026, before any model was asked. An independent review by another session of the same AI model had changed the tests before the lock, and the registration lists the changes. The answers were collected on 24 December 2026 to 25 December 2026 (UTC), over 28 hours, at a cost of \$66.55. The first request left at 00:01 and the last answer came at 04:04 (UTC). On the first day Google refused a part of the calls to Gemini 4 Carbon, because the author's project had reached its spending limit. Those answers came some hours later than the others of that day. The scorer ran once. The text of this paper was written for every registered outcome before any answer existed. Some sentences were corrected on December 23 and 24, 2026, after the collection had begun and before any answer was read or scored. The study's log of deviations lists them. What this paper says about answers without a listed brand in premium spirits, and about names in unusual capitals other than NARS and Rhode, was added after the coding and before the scoring. Section 3.8, the two sentences of the abstract that rest on it, what Section 3.4 says about single models, skincare and makeup, and the paragraphs of Section 4 on the six questions and on earlier studies were written after the result. Another session of the same model then checked every number and corrected some sentences (`DEVIATIONS.md`, Entry 10). This second version adds five outside studies to Section 1, and a post hoc check on the kind of question to Section 4 with a change to Section 6 (Entry 11). A script chose among the versions from the scorer's file and filled in the numbers.
 
 # 3. Results
 
@@ -311,7 +313,7 @@ For the six questions in use, hotels and car insurance stay open. A test with 41
 
 That six questions order brands reliably was expected. It should not be read as precision. A reliable order and a wide margin occur together when brands lie far apart.
 
-For practice, a report should print the widened margin beside every rate, name the author of its questions and publish them. Two brands inside the smallest gap should be shown as level. Questions by more than one author may help more than further questions by the same one. Six questions give a usable order among questions of the same kind. This study does not show that the order holds for another kind.
+For practice, a report should print the widened margin beside every rate, name the author of its questions and publish them. Two brands inside the smallest gap should be shown as level. Questions of another kind, and by another author, may help more than further questions of the same kind by the same one. A check added in the second version, post hoc and no test, hints that the kind of question may matter as much as its author, or more: for the 38 brands of Section 3.8, the two other authors, who wrote situations under the same rules, lie 11 points apart in the median, and the bank lies 16 points from the first and 25 from the second. For the first author the difference is not firm (5.5 points, 95% interval −7 to 16) and runs the other way in skincare, and the bank was also asked on other days. Six questions give a usable order among questions of the same kind. This study does not show that the order holds for another kind.
 
 No verdict of an earlier study changes. Scores printed before this study carried no margin of this kind, and they describe the six questions that were asked. With the widened margin, most differences between two brands in them should be read as level. In the answers to the six questions in this study, the share of pairs that the margin sets apart is 35% in skincare, 30% in makeup, 2% in premium spirits, 47% in hotels and 38% in car insurance (worked out after the result, over pairs with at least one brand named). Results that ask the same questions again, over weeks or on newer models, are not touched by this.
 
@@ -333,7 +335,7 @@ No verdict of an earlier study changes. Scores printed before this study carried
 
 # 6. Future research
 
-The next step is several authors for one bank, people among them, so that the author term is measured on more than three sources and can be brought down by design.
+The next step is several authors, people among them, who each write more than one kind of question. Then the author and the kind can be told apart, and the author term is measured on more than three sources and can be brought down by design.
 
 # Declarations {-}
 
@@ -365,7 +367,7 @@ Not applicable; no human subjects. No brand was contacted. Brand names identify 
 
 ## Use of AI tools {-}
 
-Anthropic's Claude (Claude Opus 5.6) proposed the study and wrote the registration, the grid, the scripts, the tests and this paper, and searched the literature. A separate session of the same model reviewed the registration and the code before the lock, and wrote this text. Another one checked the text and its numbers after the result. Claude Fable 5.2, from the same vendor, is one of the measured models. No person checked the code. The author takes responsibility for the publication.
+Anthropic's Claude (Claude Opus 5.6) proposed the study and wrote the registration, the grid, the scripts, the tests and this paper, and searched the literature. A separate session of the same model reviewed the registration and the code before the lock, and wrote this text. Another one checked the text and its numbers after the result, and a further one wrote the second version. Claude Fable 5.2, from the same vendor, is one of the measured models. No person checked the code. The author takes responsibility for the publication.
 
 ## Data and code availability {-}
 
@@ -374,6 +376,8 @@ The registration, the questions, the raw answers, the codes, the scorer and its 
 # References {-}
 
 Brennan, R. L. (2001). *Generalizability theory*. Springer. <https://doi.org/10.1007/978-1-4757-3456-0>
+
+Busch-Geertsema, B., Selby, D. A., & Vollmer, S. (2026). Ask again: Answer-list instability in generative engines. *arXiv preprint* arXiv:2611.30819.
 
 González Castro, P. U. (2026). *Three-Week Stability of AI Brand Presence on the Newest Flagship Models*. Open Science Framework, <https://osf.io/ec6wh>, folder `v45`.
 
@@ -389,7 +393,15 @@ Schulte, J., Bleeker, M., & Kaufmann, P. (2026). Don't measure once: Measuring v
 
 Sielinski, R. (2026). Quantifying uncertainty in AI visibility: A statistical framework for generative search measurement. *arXiv preprint* arXiv:2603.08924.
 
+Tannenbaum, B. (2026). Is there a "17" for brands? Category-specific brand associations in real consumer AI prompts. *arXiv preprint* arXiv:2612.11509.
+
 Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. *Journal of the American Statistical Association, 22*(158), 209-212.
+
+Żatuchin, D. (2026a). The Dice Roll Method: A standardized protocol for repeated-query auditing of large language model brand recommendations. *arXiv preprint* arXiv:2609.04047v2.
+
+Żatuchin, D. (2026b). Query language sensitivity in automated sentiment scores of LLM responses. *arXiv preprint* arXiv:2607.13304v2.
+
+Żatuchin, D. (2026c). Who owns the AI recommendation? A multi-industry empirical map of brand category ownership across large language models. *arXiv preprint* arXiv:2606.23057v2.
 
 # Appendix. The brands, one by one {-}
 
