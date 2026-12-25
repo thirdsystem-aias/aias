@@ -1,6 +1,6 @@
 # AIAS™ Methodology: Pre-Registration v1.47 (a share for each price): do our own low price and pay more questions predict a brand's share on other writers' price questions?
 
-**Draft r2 of 2026-12-25, before the lock.** The study it takes its test answers from, v0.80, hasn't asked its first question.
+**Revision r2, locked on 2026-12-25 (UTC).** The study it takes its test answers from, v0.80, hasn't asked its first question.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
