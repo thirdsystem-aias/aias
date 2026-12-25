@@ -146,7 +146,7 @@ And one on the third test: the margin held / didn't hold / we can't tell.
 
 ## 8. Limits
 
-1. Only price is tested. Need, occasion and critics may work differently.
+1. Only price is tested. Need, occasion and critics may work differently. More than half of the others' questions say nothing on price, so on all 24 together the model may add little, whatever the main test says. That figure is printed beside it.
 2. AI models wrote all the questions. No real shopper's question is in them, and nobody knows the true mix.
 3. The groups are small, some with three questions, so part of every miss is luck. It hits the model and its rivals alike and makes the cut look smaller.
 4. The word lists were written by the drafter after reading the questions. No second person or session coded them.

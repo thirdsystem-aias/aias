@@ -53,6 +53,12 @@ class Test(unittest.TestCase):
             seen |= {one["H_Traits_Help"], one["H_Beats_Same_Kind"], one["H_Margin"]}
         self.assertEqual(seen, {"CONFIRMED", "FALSIFIED", "UNDETERMINED"})
 
+    def test_table_names_its_categories(self):
+        rows, joins = coded(5)
+        t = S.everything(S.joined(rows, joins), T)[1]
+        self.assertEqual({r["category"] for r in t}, {r["category"] for r in T})
+        self.assertTrue({"brand", "seen", "model", "brand_average", "category_average", "same_kind", "margin"} <= set(t[0]))
+
     def test_order_does_not_matter(self):
         rows, joins = coded(7)
         a = S.everything(S.joined(rows, joins), T)[0]

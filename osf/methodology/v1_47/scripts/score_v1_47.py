@@ -76,7 +76,7 @@ def everything(rows, T):
     K.MIN_OURS = keep
     v["by_category"] = {c: {w: round(100 * M.miss(r, w, ("low_price", "pay_more")), 1) for w in ("model", "average", "category", "same_kind")} for c, r in R.items() if M.miss(r, "model", ("low_price", "pay_more")) is not None}
     v["beside"] = side
-    table = [{"category": c, "group": r["group"], "questions": r["questions"], "brand": C[c][0][r["brand"]].lstrip("~"), **{k: round(100 * float(r[k]), 1) for k in ("seen", "model", "average", "category", "same_kind", "half")}} for c, rs in R.items() for r in rs]
+    table = [{"category": c, "group": r["group"], "questions": r["questions"], "brand": C[c][0][r["brand"]].lstrip("~"), **{n: round(100 * float(r[k]), 1) for k, n in (("seen", "seen"), ("model", "model"), ("average", "brand_average"), ("category", "category_average"), ("same_kind", "same_kind"), ("half", "margin"))}} for c, rs in R.items() for r in rs]
     return v, table
 
 
