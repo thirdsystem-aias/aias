@@ -117,7 +117,7 @@ All figures are published, whatever they are. A change after the lock is a dated
 
 ## 10. One of a group of studies
 
-On December 25, 2026 we began a group of twelve studies that make no new calls: v0.91 to v0.98 and v1.45 to v1.48. They use answers that the program had collected or was about to collect, and many of them use the same ones. This is one of them. A public register lists all twelve with their question and state: [ADDRESS]. We will report every one, whatever it shows, including those that were stopped before a result and those that were joined with another.
+On December 25, 2026 we began a group of twelve studies that make no new calls: v0.91 to v0.98 and v1.45 to v1.48. They use answers that the program had collected or was about to collect, and many of them use the same ones. This is one of them. A public register lists all twelve with their question and state: https://osf.io/ec6wh, folder `registers/free_studies_2026-12-25`. We will report every one, whatever it shows, including those that were stopped before a result and those that were joined with another.
 
 This one has no rule for a yes or a no, so it adds nothing to the number of false yeses to expect in the group. Any text that quotes it says that it is one of twelve and gives the address of the register. Studies that share answers also share their accidents: an odd week or a habit of the three models can move several of them at once.
 
