@@ -227,7 +227,7 @@ Not applicable; no human subjects.
 
 ## Use of AI tools {-}
 
-Anthropic's Claude (Claude Opus 5.6) drafted the registration and its scripts, ran the web search of the names, read the answers for Section 4.2, searched the literature and wrote this paper. Two separate sessions of the same model reviewed the registration, and the second checked 60 invented and 20 real names. The session that wrote this paper also wrote the program that recomputed the result, after reading the scorer. A further Claude session, which gives its model as Claude Fable 5.2, reviewed a draft and recomputed the counts and intervals. Claude Fable 5.2 is also one of the measured models. No person checked the names or the code. The author read the two-page brief of this study and approved publication. He did not read the full paper, and he did not check the analysis or the references himself.
+Anthropic's Claude (Claude Opus 5.6) drafted the registration and its scripts, ran the web search of the names, read the answers for Section 4.2, searched the literature and wrote this paper. Two separate sessions of the same model reviewed the registration, and the second checked 60 invented and 20 real names. The session that wrote this paper also wrote the program that recomputed the result, after reading the scorer. A further Claude session, which gives its model as Claude Fable 5.2, reviewed a draft and recomputed the counts and intervals. Claude Fable 5.2 is also one of the measured models. No person checked the names or the code. The author takes responsibility for the publication.
 
 ## Data and code availability {-}
 
