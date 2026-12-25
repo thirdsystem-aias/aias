@@ -2,6 +2,11 @@
  "The writer changes nothing; questions favor different brands": {
   "ratio": 0.9741422222033163,
   "loss_of_separation": -7.793831513418281e-05,
+  "move": {
+   "share": 0.27725104346692103,
+   "mentions": 0.27022310801956045
+  },
+  "interval_holds_the_mean": 86.7,
   "CONFIRMED": 0.0,
   "UNDETERMINED": 11.3,
   "FALSIFIED": 88.7
@@ -9,6 +14,11 @@
  "Same, and some questions bring up more listed brands than others": {
   "ratio": 0.8561446112163087,
   "loss_of_separation": 0.00010119408492675285,
+  "move": {
+   "share": 0.35194448121623284,
+   "mentions": 0.2952401498915632
+  },
+  "interval_holds_the_mean": 90.6,
   "CONFIRMED": 56.4,
   "UNDETERMINED": 41.6,
   "FALSIFIED": 2.0
@@ -16,6 +26,11 @@
  "One set brings up a few more listed brands": {
   "ratio": 0.7846033603360275,
   "loss_of_separation": -9.474405579576483e-05,
+  "move": {
+   "share": 0.4723566628434069,
+   "mentions": 0.3620716534024873
+  },
+  "interval_holds_the_mean": 94.4,
   "CONFIRMED": 94.8,
   "UNDETERMINED": 5.2,
   "FALSIFIED": 0.0
@@ -23,6 +38,11 @@
  "One set brings up many more listed brands": {
   "ratio": 0.5916709088553201,
   "loss_of_separation": 0.0021445404171814156,
+  "move": {
+   "share": 0.8363971827991536,
+   "mentions": 0.4735905425542968
+  },
+  "interval_holds_the_mean": 95.1,
   "CONFIRMED": 100.0,
   "UNDETERMINED": 0.0,
   "FALSIFIED": 0.0
@@ -30,6 +50,11 @@
  "Many more, and each set favors its own brands": {
   "ratio": 0.6968104104555596,
   "loss_of_separation": -0.0024941406569081908,
+  "move": {
+   "share": 0.9185078404510476,
+   "mentions": 0.6200007574543774
+  },
+  "interval_holds_the_mean": 93.6,
   "CONFIRMED": 100.0,
   "UNDETERMINED": 0.0,
   "FALSIFIED": 0.0
@@ -37,6 +62,11 @@
  "Each set favors its own brands, equally many": {
   "ratio": 0.969323807287664,
   "loss_of_separation": 0.0004716883063560777,
+  "move": {
+   "share": 0.6191522376627602,
+   "mentions": 0.6002285902301492
+  },
+  "interval_holds_the_mean": 84.4,
   "CONFIRMED": 0.0,
   "UNDETERMINED": 14.9,
   "FALSIFIED": 85.1
@@ -44,6 +74,11 @@
  "One set lifts famous brands and drops the others": {
   "ratio": 0.862067315794938,
   "loss_of_separation": 0.005245906553821061,
+  "move": {
+   "share": 0.5656190869437194,
+   "mentions": 0.4898052573418393
+  },
+  "interval_holds_the_mean": 92.0,
   "CONFIRMED": 70.0,
   "UNDETERMINED": 28.5,
   "FALSIFIED": 1.5
@@ -51,8 +86,61 @@
  "Many more, all of them famous": {
   "ratio": 0.4873808903259114,
   "loss_of_separation": 0.029095909913875402,
+  "move": {
+   "share": 0.9072818162612787,
+   "mentions": 0.4410492794107757
+  },
+  "interval_holds_the_mean": 94.8,
   "CONFIRMED": 55.9,
   "UNDETERMINED": 44.1,
+  "FALSIFIED": 0.0
+ },
+ "Questions differ a little in how many listed brands they bring up": {
+  "ratio": 0.9154647818679389,
+  "loss_of_separation": -0.00025498888721395177,
+  "move": {
+   "share": 0.3067826050877316,
+   "mentions": 0.27897036166381783
+  },
+  "interval_holds_the_mean": 87.1,
+  "CONFIRMED": 20.9,
+  "UNDETERMINED": 61.1,
+  "FALSIFIED": 18.0
+ },
+ "As the second line, with four times as many questions": {
+  "ratio": 0.8549909385064779,
+  "loss_of_separation": 1.989279873666927e-06,
+  "move": {
+   "share": 0.17680126468261054,
+   "mentions": 0.14794082623343383
+  },
+  "interval_holds_the_mean": 90.9,
+  "CONFIRMED": 55.4,
+  "UNDETERMINED": 42.6,
+  "FALSIFIED": 2.0
+ },
+ "As the fourth line, with four times as many questions": {
+  "ratio": 0.5414505413760402,
+  "loss_of_separation": 0.001695838870451874,
+  "move": {
+   "share": 0.7868978498207286,
+   "mentions": 0.40920105103077714
+  },
+  "interval_holds_the_mean": 94.4,
+  "CONFIRMED": 100.0,
+  "UNDETERMINED": 0.0,
+  "FALSIFIED": 0.0
+ },
+ "One set brings up more in the six services, not in headphones and cars": {
+  "ratio": 0.7445117923494712,
+  "loss_of_separation": 0.0002183962019475747,
+  "move": {
+   "share": 0.5444364035528018,
+   "mentions": 0.3844167179813194
+  },
+  "interval_holds_the_mean": 97.1,
+  "CONFIRMED": 97.9,
+  "UNDETERMINED": 2.1,
   "FALSIFIED": 0.0
  }
 }

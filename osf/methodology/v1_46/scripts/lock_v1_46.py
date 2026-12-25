@@ -23,7 +23,7 @@ def git(*a):
 
 def build():
     fs = [p for p in K.PREREG.rglob("*") if p.is_file() and p != MANIFEST and not p.name.startswith(".")]
-    fs += [p for p in (K.STUDY / "scripts").rglob("*.py")]
+    fs += [p for d in ("scripts", "review") for p in (K.STUDY / d).rglob("*.py")]
     return "".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(K.ROOT).as_posix()}\n" for p in sorted(fs))
 
 
@@ -35,7 +35,7 @@ def lock_commit():
     if rc or t not in sha:
         sys.exit(f"REFUSED: tag {K.PREREG_TAG} is not on origin; nothing is scored before the lock")
     commit = sha.get(t + "^{}", sha[t])
-    if git("diff", "--quiet", commit, "--", str(K.PREREG), str(K.STUDY / "scripts"))[0]:
+    if git("diff", "--quiet", commit, "--", str(K.PREREG), str(K.STUDY / "scripts"), str(K.STUDY / "review"))[0]:
         sys.exit("REFUSED: a locked file differs from the tagged commit")
     if not MANIFEST.exists() or MANIFEST.read_text() != build():
         sys.exit("REFUSED: the manifest differs from the files")

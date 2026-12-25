@@ -18,6 +18,7 @@ def from_tables(T, floor=K.FLOOR, measures=("share", "mentions")):
     if keep.sum() < K.MIN_BRANDS:
         return None
     return {"brands": int(keep.sum()), "questions": [len(t[1]) for t in T], "listed_brands_an_answer": [float(t[1].mean()) for t in T],
+            "their_standard_error": [float(t[1].std(ddof=1) / np.sqrt(len(t[1]))) for t in T],
             "move": {k: M.move(T, k, keep) for k in measures}, "separates": {k: M.separates(T, k, keep) for k in measures}}
 
 
@@ -54,6 +55,11 @@ def everything(data):
     out["beside"]["without headphones and cars"] = result({k: r for k, r in rows.items() if k not in K.TIED})
     for f in (0.0, 0.10):
         out["beside"][f"brands from {f:.0%}"] = result({c: category(*d, floor=f) for c, d in data.items()})
+    r = {c: category(*d, measures=("share", "peranswer")) for c, d in data.items()}      # the way that ran level with the winner, by the same steps, with no word
+    r = {c: x for c, x in r.items() if x}
+    if len(r) > 1:
+        out["share_within_each_answer"] = {"categories": len(r), **dict(zip(("ratio", "low", "high"), (float(np.exp(x)) for x in interval([np.log(x["move"]["peranswer"] / x["move"]["share"]) for x in r.values()])))),
+                                           "separates": {k: float(np.mean([x["separates"][k] for x in r.values()])) for k in ("share", "peranswer")}}
     s = {c: category(*d, measures=K.MEASURES) for c, d in data.items() if c in K.SERVICES}
     s = {c: r for c, r in s.items() if r}
     out["all_seven_in_the_services"] = {k: {"move_against_plain_share": float(np.exp(np.mean([np.log(r["move"][k] / r["move"]["share"]) for r in s.values()]))),

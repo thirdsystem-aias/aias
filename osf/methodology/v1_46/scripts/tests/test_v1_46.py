@@ -12,6 +12,7 @@ import inputs_v1_46 as I      # noqa: E402
 import measures_v1_46 as M    # noqa: E402
 import score2_v1_46 as S2     # noqa: E402
 import score_v1_46 as S       # noqa: E402
+import score3_v1_46 as S3     # noqa: E402
 
 
 def world(seed, extra=0.0, cats=8, brands=14):
@@ -30,7 +31,28 @@ def world(seed, extra=0.0, cats=8, brands=14):
     return out
 
 
+def cells(d, seed):
+    """The same made-up answers as the third scorer reads them: one row a brand and answer, in random order."""
+    out = [(c, str(s + 1), f"{s}q{j:02d}", f"m{m}", str(n), b, int(b in a)) for c, (bs, ss) in d.items() for s, st in enumerate(ss) for j, q in enumerate(st)
+           for m, ai in enumerate(q) for n, a in enumerate(ai) for b in bs]
+    random.Random(seed).shuffle(out)
+    return out
+
+
 class T(unittest.TestCase):
+    def test_third_scorer(self):
+        for i in range(24):
+            d = world(200 + i, extra=(i % 6) / 6, cats=(6, 7, 8)[i % 3], brands=(8, 14, 20)[i % 3])
+            a, z = S.result({c: S.category(*x) for c, x in d.items()}), S3.score(cells(d, i))
+            self.assertTrue(S3.same(a, z), (a, z))
+
+    def test_the_two_readers_agree_on_awkward_names(self):
+        rows = [dict(brand=b, aliases=a, match_rule=m) for b, a, m in (("T.J. Maxx", "T.J. Maxx|TJ Maxx|TJX", "ci"), ("Kohl's", "Kohl's|Kohls", "ci"), ("McDonald's", "McDonald's|McDonalds", "ci"), ("Gap", "Gap", "cs"), ("H&M", "H&M", "ci"), ("7-Eleven", "7-Eleven|7 Eleven", "ci"))]
+        reg = {r["brand"]: [I.re.compile(r"(?<![^\W_])" + I.re.escape(a.translate(I.MARKS)) + r"(?![^\W_])", I.re.I if r["match_rule"] == "ci" else 0) for a in r["aliases"].split("|")] for r in rows}
+        for t, want in (("**T.J. Maxx** (or Kohl\u2019s)", {"T.J. Maxx", "Kohl's"}), ("McDonald\u2019s\u2019 fries, KOHLS", {"McDonald's", "Kohl's"}), ("a gap in it; H&M; 7\u2011Eleven_", {"H&M", "7-Eleven"}), ("[here](https://www.gap.com/Gap) and Gap's", {"Gap"}), ("https://kohls.com/x", set())):
+            self.assertEqual(set(I.ordered(t, reg)), want)
+            self.assertEqual(S3.names_in(t, rows), want)
+
     def test_two_scorers(self):
         seen = set()
         for i in range(60):
@@ -47,6 +69,7 @@ class T(unittest.TestCase):
         d = dict(zip([*K.SERVICES, *K.PRODUCTS], world(1, 0.3).values()))
         v = S.everything(d)
         self.assertEqual(len(v["beside"]), 11)
+        self.assertEqual(v["share_within_each_answer"]["categories"], 8)
         self.assertEqual(v["beside"]["without headphones and cars"]["categories"], 6)
         self.assertAlmostEqual(v["all_seven_in_the_services"]["share"]["move_against_plain_share"], 1)
 

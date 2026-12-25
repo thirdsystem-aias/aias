@@ -20,14 +20,21 @@ WORLDS = {
     "Each set favors its own brands, equally many": (0, 0.3, 1.2, 0),
     "One set lifts famous brands and drops the others": (0, 0.3, 0.3, 0.6),
     "Many more, all of them famous": (1.0, 0.3, 0.3, 0.6),
+    "Questions differ a little in how many listed brands they bring up": (0, 0.6, 0, 0),
+    "As the second line, with four times as many questions": (0, 1.0, 0, 0, 4),
+    "As the fourth line, with four times as many questions": (1.5, 0.6, 0.4, 0, 4),
+    "One set brings up more in the six services, not in headphones and cars": (1.0, 0.3, 0.4, 0, 1, True),
 }
 
 
-def made_up(rng, level, by_question, brands, famous, base=-0.9):
+def made_up(rng, level, by_question, brands, famous, times=1, services_only=False, base=-0.9):
     out = {}
     for c, (B, *Q) in enumerate(SETS):
+        Q = [q * times for q in Q]
         fame, habit, T = rng.normal(0, 1.6, B), rng.normal(0, 0.5, (B, 1, 3)), []
         size, z = level * rng.uniform(0.4, 1.6), (fame - fame.mean()) / fame.std()
+        if services_only and c > 5:
+            size = 0.0
         for s, q in enumerate(Q):
             side = 0.5 - s
             x = base + fame + side * size + side * famous * 2 * z + rng.normal(0, brands / 2 ** 0.5, B)
@@ -42,9 +49,13 @@ def main(n=1000):
     out = {}
     for i, (name, w) in enumerate(WORLDS.items()):
         rng = np.random.default_rng([1460001, i])
-        rs = [S.result(made_up(rng, *w)) for _ in range(n)]
+        worlds = [made_up(rng, *w) for _ in range(n)]
+        rs = [S.result(x) for x in worlds]
+        mid = np.mean([np.log(r["ratio"]) for r in rs])
         words = Counter(r["word"] for r in rs)
         out[name] = {"ratio": float(np.exp(np.mean([np.log(r["ratio"]) for r in rs]))), "loss_of_separation": float(np.mean([r["separates"]["share"] - r["separates"]["mentions"] for r in rs])),
+                     "move": {k: float(np.mean([c["move"][k] for x in worlds for c in x.values() if c])) for k in ("share", "mentions")},
+                     "interval_holds_the_mean": round(100 * float(np.mean([np.log(r["low"]) <= mid <= np.log(r["high"]) for r in rs])), 1),
                      **{k: round(100 * words[k] / n, 1) for k in ("CONFIRMED", "UNDETERMINED", "FALSIFIED")}}
         print(name, out[name])
     (K.PREREG / "power_v1_46.json").write_text(json.dumps(out, indent=1) + "\n")

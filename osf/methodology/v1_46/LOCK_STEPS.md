@@ -1,6 +1,6 @@
 # LOCK_STEPS: v1.46, from the lock to the result
 
-**Not to be run yet.** Open: the author's yes. Run the blocks in order. Only `OSF_TOKEN` is needed, for the deposits; never print it. No model is called and nothing is spent. Every block loads a file of local paths (`WT` the worktree, `BRANCH`, `S` its scripts, `PY`, `OSFD` the deposit script, `LOGS`), which isn't deposited:
+**Not to be run yet.** Open: the author's yes, and the register of the group online at the address in section 10 of the registration. Run the blocks in order. Only `OSF_TOKEN` is needed, for the deposits; never print it. No model is called and nothing is spent. Every block loads a file of local paths (`WT` the worktree, `BRANCH`, `S` its scripts, `PY`, `OSFD` the deposit script, `LOGS`), which isn't deposited:
 
 ```bash
 export LOCK_ENV=/full/path/to/lock_env_146.sh
@@ -107,7 +107,7 @@ echo "exit 0"
 
 **Expect:** `anchor written for` and the commit, then `exit 0`. Only after block 4 ended with `exit 0`. **The study is locked here.**
 
-## 6. Score, once, and the second scorer
+## 6. Score, once, and the two other scorers
 
 ```bash
 (
@@ -116,6 +116,7 @@ set -eo pipefail
 cd $WT
 $PY -B $S/score_v1_46.py
 $PY -B $S/score2_v1_46.py
+$PY -B $S/score3_v1_46.py
 git add osf/methodology/v1_46/data
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v1.46: result"
 git push origin refs/heads/$BRANCH:refs/heads/v1.46
@@ -124,4 +125,4 @@ echo "exit 0"
 )
 ```
 
-**Expect:** the figure with its word, `SAME`, `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published.
+**Expect:** the figure with its word, `SAME` twice, `exit 0`. If it says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published.
