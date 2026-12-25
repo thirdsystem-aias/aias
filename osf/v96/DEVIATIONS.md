@@ -31,3 +31,42 @@ A third session of the same AI model, which had seen no script of this study, di
 - Holes: an empty or misspelled result was counted as a wrong expectation by the first three scorers, and the third scorer gave a figure for an ending that doesn't exist. A test missing from one reading ended in a crash. All four scorers now stop with a message. A correction in January for a test that isn't in the list stops the count too.
 - No rule, bar, coding or forecast was changed, and the made-up tables are the same as before.
 - No hit rate, lead or gain was worked out on real results.
+
+## Entry 3 (after the lock and before the count, December 25, 2026): the texts for every ending
+
+**What.** The paper, the report for managers and the site entry were written for every ending of section 6 of the registration: `H_Beats_Yes` confirmed (with a lead under ten points as a case of its own), falsified and undetermined; each reading alone with the same label or another one; January's second count, there or not; and `H_Next` open, confirmed, falsified and undetermined. A program takes the figures from `past_v0_96.json`, and later from `past_january_v0_96.json` and `next_v0_96.json`, and chooses the sentences by fixed conditions. The texts were committed on December 25, 2026, at 10:57 US Central, in commit c044e7cd. The study's folder held no `data` then. A second session of the same AI model, which had written none of the texts, then read them as a critic. Its changes are listed below. They were committed at 11:22 US Central on December 25, 2026, in commit e4315f05, and no count existed then either. This entry was made at 11:36 US Central on December 25, 2026, and no count existed.
+
+**The sentences of section 6** are read from the registration by program and appear word for word in the paper. So do section 8 (the group of twelve studies) and section 9 (the statement of interests). The report and the site entry leave out the half sentence on a small lead under "confirmed", and say that the lead is small only when it is. One change is made in sections 8 and 9: "(section 2)" is printed as "(registration, section 2)".
+
+**What the texts add to the registration.** None of it changes a rule, a figure or a label.
+1. *Worse than yes.* If the whole interval is below zero, the texts say so beside "falsified". The registration has no words of its own for it.
+2. *Where the readings differ.* The registration wants this beside the label in every text. It stands in the abstract, in the result, in the report's first paragraph on the result, in the site entry and in its one-line summary.
+3. *Advice.* In every case: wait for a study's result before you act on it. Beside it, confirmed: an expectation tells something about the test and nothing about a brand or its sales. Falsified: give it little weight. Undetermined: we can't tell whether it's worth reading.
+4. *Plain names* for the 16 tests with forecasts, in the report.
+5. All texts say that every result was known when the rule was written, so this part is no blind test.
+
+**What the second session changed.**
+- A small lead, and a lead below zero, are now said in the abstract, in the report and in the site entry. Before, some of them left it out. A lead below zero has a title of its own.
+- The site's rule for the label now says that the first line counts if both fit.
+- Advice to managers on their own teams' forecasts is out, since the registration has none. One thing to do stands first.
+- If fewer than seven studies could be scored, the texts say so beside the fixed sentence on seven studies.
+- The site entry had no caption for its table. It has one.
+
+**What was looked at.** The program for made-up results uses the real expectations and draws every result at random. The published results of the 258 tests weren't counted, and no hit rate, lead or gain was worked out on them.
+
+**Tests.** More than 1,000 made-up result files, and 40 sets of drawn results counted by the study's own scorer. In each one the registered sentences that belong are there and the others aren't.
+
+**SHA-256 of the files**
+
+```
+b9c4547b75f9c32cc59191b9d67d214c85c4cf0497388cbc2a87ffeb45070576  papers/v0_96/texts_v0_96.py
+3eacede86304cf03f52b6eec1a2a40872c750388af4ee2d48047e04defa80e1e  papers/v0_96/v0_96_paper_template.md
+10da155ad76637ea491c83dc2ede05506f19ee4ffbe689c1a776dfefacc9d3a9  papers/v0_96/texts_kit.py
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v0_96/tables_as_tabular.lua
+fa29f45293a13f3c7587f9a027ae2056cd9e9d3a14d42c6f45b27fb4703870e2  papers/v0_96/made_up_v0_96.py
+282776214a3380dae176d4cef2e6949fa49a514778b14ae5ea8c3a64cdc6aba5  papers/v0_96/test_texts_v0_96.py
+```
+
+**If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
+
+**Effect on the question, the codings, the forecasts, the rules and the scorers:** none.
