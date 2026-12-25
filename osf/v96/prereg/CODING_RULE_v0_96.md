@@ -3,7 +3,7 @@
 Written on December 25, 2026, before either coding. The unit is a registered test: one line of the public list of tests on thirdsystem.ai/methodology (56 studies, 258 tests, December 25, 2026).
 
 ## 1. Is it a test with an answer?
-**Out** if the study never ran it (not run, inactive, not tested, not testable), if it was meant as a description (descriptive, exploratory, no confirmatory threshold), or if its result is a type and no answer (a kind of regime, a kind of profile, "order-sensitive", `search-robust`, "full"). Everything else is **in**.
+**Out** if the study never ran it (not run, inactive, not tested, not testable), if it was meant as a description (descriptive, exploratory, no confirmatory threshold), or if its result is a type and no answer (a kind of regime, a kind of profile, "order-sensitive", "full", or the grade that v0.42 gives to answers with search on). Everything else is **in**.
 
 ## 2. What came out
 Four labels, from the published word:
