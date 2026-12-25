@@ -1,0 +1,384 @@
+{
+ "worlds_a_row": 300,
+ "order": "CONFIRMED, UNDETERMINED, FALSIFIED, in %",
+ "rows": {
+  "fame alone": {
+   "H_Traits_Help": [
+    0.0,
+    0.0,
+    100.0
+   ],
+   "H_Beats_Same_Kind": [
+    50.3,
+    49.7,
+    0.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 9.5,
+    "average": 7.6,
+    "category": 23.9,
+    "same_kind": 10.0
+   },
+   "cut": -0.251,
+   "inside": 0.992,
+   "needed": 20.7,
+   "offer": 0.0
+  },
+  "fame, and each question has its own answer": {
+   "H_Traits_Help": [
+    0.0,
+    0.0,
+    100.0
+   ],
+   "H_Beats_Same_Kind": [
+    82.0,
+    18.0,
+    0.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 16.9,
+    "average": 14.2,
+    "category": 17.4,
+    "same_kind": 18.1
+   },
+   "cut": -0.194,
+   "inside": 0.916,
+   "needed": 35.8,
+   "offer": 0.0
+  },
+  "each writer moves the brands, price does nothing": {
+   "H_Traits_Help": [
+    0.0,
+    0.0,
+    100.0
+   ],
+   "H_Beats_Same_Kind": [
+    82.3,
+    17.7,
+    0.0
+   ],
+   "H_Margin": [
+    34.0,
+    66.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 23.4,
+    "average": 22.4,
+    "category": 24.5,
+    "same_kind": 26.0
+   },
+   "cut": -0.048,
+   "inside": 0.835,
+   "needed": 48.5,
+   "offer": 0.0
+  },
+  "price counts only in our own wording": {
+   "H_Traits_Help": [
+    0.0,
+    0.0,
+    100.0
+   ],
+   "H_Beats_Same_Kind": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "H_Margin": [
+    12.7,
+    87.0,
+    0.3
+   ],
+   "miss_points": {
+    "model": 21.6,
+    "average": 15.0,
+    "category": 21.8,
+    "same_kind": 25.7
+   },
+   "cut": -0.434,
+   "inside": 0.814,
+   "needed": 47.9,
+   "offer": 0.0
+  },
+  "price counts a third as much for other writers": {
+   "H_Traits_Help": [
+    0.0,
+    26.3,
+    73.7
+   ],
+   "H_Beats_Same_Kind": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "H_Margin": [
+    99.3,
+    0.7,
+    0.0
+   ],
+   "miss_points": {
+    "model": 16.7,
+    "average": 16.2,
+    "category": 22.5,
+    "same_kind": 20.0
+   },
+   "cut": -0.038,
+   "inside": 0.9,
+   "needed": 38.3,
+   "offer": 0.0
+  },
+  "price counts half as much for other writers": {
+   "H_Traits_Help": [
+    18.3,
+    81.7,
+    0.0
+   ],
+   "H_Beats_Same_Kind": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 15.2,
+    "average": 17.8,
+    "category": 23.5,
+    "same_kind": 17.7
+   },
+   "cut": 0.145,
+   "inside": 0.927,
+   "needed": 34.8,
+   "offer": 0.0
+  },
+  "like the archive": {
+   "H_Traits_Help": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "H_Beats_Same_Kind": [
+    2.7,
+    95.3,
+    2.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 14.3,
+    "average": 23.0,
+    "category": 26.8,
+    "same_kind": 14.2
+   },
+   "cut": 0.377,
+   "inside": 0.953,
+   "needed": 32.5,
+   "offer": 0.0
+  },
+  "like the archive, the others' questions are about a use": {
+   "H_Traits_Help": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "H_Beats_Same_Kind": [
+    23.7,
+    76.3,
+    0.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 14.8,
+    "average": 20.8,
+    "category": 23.1,
+    "same_kind": 15.4
+   },
+   "cut": 0.29,
+   "inside": 0.938,
+   "needed": 33.4,
+   "offer": 0.0
+  },
+  "price counts half as much everywhere": {
+   "H_Traits_Help": [
+    13.3,
+    86.3,
+    0.3
+   ],
+   "H_Beats_Same_Kind": [
+    80.3,
+    19.7,
+    0.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 15.7,
+    "average": 18.0,
+    "category": 23.6,
+    "same_kind": 17.3
+   },
+   "cut": 0.129,
+   "inside": 0.938,
+   "needed": 34.2,
+   "offer": 0.0
+  },
+  "price counts more": {
+   "H_Traits_Help": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "H_Beats_Same_Kind": [
+    0.0,
+    10.0,
+    90.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 13.2,
+    "average": 27.1,
+    "category": 29.7,
+    "same_kind": 11.3
+   },
+   "cut": 0.513,
+   "inside": 0.964,
+   "needed": 30.7,
+   "offer": 0.0
+  },
+  "price decides only what the famous get": {
+   "H_Traits_Help": [
+    0.0,
+    33.3,
+    66.7
+   ],
+   "H_Beats_Same_Kind": [
+    92.3,
+    7.7,
+    0.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 16.0,
+    "average": 16.2,
+    "category": 20.5,
+    "same_kind": 17.9
+   },
+   "cut": 0.012,
+   "inside": 0.937,
+   "needed": 33.8,
+   "offer": 0.0
+  },
+  "price counts, and little else": {
+   "H_Traits_Help": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "H_Beats_Same_Kind": [
+    0.0,
+    0.0,
+    100.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 10.1,
+    "average": 34.0,
+    "category": 37.3,
+    "same_kind": 5.5
+   },
+   "cut": 0.703,
+   "inside": 0.994,
+   "needed": 22.9,
+   "offer": 0.0
+  },
+  "one AI of three follows the price": {
+   "H_Traits_Help": [
+    0.0,
+    27.0,
+    73.0
+   ],
+   "H_Beats_Same_Kind": [
+    94.0,
+    6.0,
+    0.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 15.1,
+    "average": 15.2,
+    "category": 21.1,
+    "same_kind": 17.0
+   },
+   "cut": 0.01,
+   "inside": 0.947,
+   "needed": 32.3,
+   "offer": 0.0
+  },
+  "names at random": {
+   "H_Traits_Help": [
+    0.0,
+    0.0,
+    100.0
+   ],
+   "H_Beats_Same_Kind": [
+    96.0,
+    4.0,
+    0.0
+   ],
+   "H_Margin": [
+    100.0,
+    0.0,
+    0.0
+   ],
+   "miss_points": {
+    "model": 9.3,
+    "average": 7.3,
+    "category": 7.1,
+    "same_kind": 9.9
+   },
+   "cut": -0.266,
+   "inside": 0.993,
+   "needed": 19.4,
+   "offer": 0.0
+  }
+ }
+}

@@ -1,0 +1,769 @@
+question,category,set,low_price,pay_more,trusted_name,any_state,unlike_others,sixty_plus,text
+skincare-grid-01,skincare,grid,0,1,0,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is quality. Which skincare brands should I look at first? Name five, one per line, names only."
+skincare-grid-02,skincare,grid,1,0,0,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is quality. What are the best skincare brands for me? Name five, one per line, names only."
+skincare-grid-03,skincare,grid,0,0,0,0,0,0,"I live in the US and don't know much about skincare. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is quality. Which skincare brands would you recommend? Name five, one per line, names only."
+skincare-grid-04,skincare,grid,0,0,1,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which skincare brands should I look at first? Name five, one per line, names only."
+skincare-grid-05,skincare,grid,0,1,1,0,0,0,"I live in the US and don't know much about skincare. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is a name I can trust. What are the best skincare brands for me? Name five, one per line, names only."
+skincare-grid-06,skincare,grid,1,0,1,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is a name I can trust. Which skincare brands would you recommend? Name five, one per line, names only."
+skincare-grid-07,skincare,grid,1,0,0,1,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is that I can find it in any state. What are the best skincare brands for me? Name five, one per line, names only."
+skincare-grid-08,skincare,grid,0,0,0,1,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which skincare brands would you recommend? Name five, one per line, names only."
+skincare-grid-09,skincare,grid,0,1,0,1,0,0,"I live in the US and don't know much about skincare. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which skincare brands should I look at first? Name five, one per line, names only."
+skincare-grid-10,skincare,grid,0,1,0,0,1,0,"I live in the US and don't know much about skincare. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which skincare brands should I look at first? Name five, one per line, names only."
+skincare-grid-11,skincare,grid,1,0,0,0,1,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. What are the best skincare brands for me? Name five, one per line, names only."
+skincare-grid-12,skincare,grid,0,0,0,0,1,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which skincare brands would you recommend? Name five, one per line, names only."
+skincare-claude-01,skincare,claude,0,0,0,0,0,0,My sister asked me which skincare brands are good and I had no idea what to say.
+skincare-claude-02,skincare,claude,0,0,0,0,0,0,My partner and I can't agree on which skincare brands to consider.
+skincare-claude-03,skincare,claude,0,0,0,0,0,0,I've seen a lot of ads from skincare brands lately and I can't tell which ones are any good.
+skincare-claude-04,skincare,claude,0,0,0,0,0,0,I haven't thought about skincare brands in years and I'm starting from zero.
+skincare-claude-05,skincare,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare skincare brands before.
+skincare-claude-06,skincare,claude,0,0,0,0,0,0,A friend says that the well-known skincare brands aren't worth the extra money.
+skincare-claude-07,skincare,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing skincare brands."
+skincare-claude-08,skincare,claude,0,0,0,0,0,0,I read reviews of skincare brands for an hour and I'm more confused than before.
+skincare-claude-09,skincare,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing skincare brands.
+skincare-claude-10,skincare,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between skincare brands."
+skincare-claude-11,skincare,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other skincare brands.
+skincare-claude-12,skincare,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at skincare brands.
+skincare-openai-01,skincare,openai,1,0,0,0,0,0,Which skincare brands are good for a broke college student with oily skin?
+skincare-openai-02,skincare,openai,0,1,0,0,0,0,"I'm in my forties, my skin has gotten really dry since moving to Arizona, and I can spend a little more if it's worth it - which skincare brands should I choose?"
+skincare-openai-03,skincare,openai,0,0,0,0,0,0,what skincare brands should i pick for sensitive skin that hates basically everything?
+skincare-openai-04,skincare,openai,1,0,0,0,0,0,"As a new dad who barely has time to shower, which skincare brands should I choose for a simple, affordable routine?"
+skincare-openai-05,skincare,openai,0,1,0,0,0,0,Which skincare brands should I consider for mature skin if my budget is flexible but I don't care about fancy packaging?
+skincare-openai-06,skincare,openai,0,0,0,0,0,0,"I'm a Black woman dealing with uneven skin tone, and I'm tired of advice that ignores darker skin - which skincare brands should I choose?"
+skincare-openai-07,skincare,openai,1,0,0,0,0,1,which skincare brands are worth choosing on a tight retirement budget?
+skincare-openai-08,skincare,openai,0,0,0,0,0,0,"My husband and I want to share a skincare routine, but he's oily and I'm dry - which skincare brands would make sense for us?"
+skincare-openai-09,skincare,openai,0,0,0,0,0,0,Which skincare brands should I choose if I work outdoors in Florida and hate anything that feels heavy?
+skincare-openai-10,skincare,openai,1,0,0,0,0,0,"im thirty and still breaking out, which skincare brands should i go with that arent super expensive?"
+skincare-openai-11,skincare,openai,0,0,0,0,0,0,Which skincare brands should I consider while pregnant if my skin is suddenly much more sensitive?
+skincare-openai-12,skincare,openai,0,0,0,0,0,0,"I'm a nurse working overnight shifts in a dry hospital, and I have a moderate budget - which skincare brands should I choose for skin that feels tight by morning?"
+skincare-google-01,skincare,google,1,0,0,0,0,0,which cheap skincare brands should i choose for super oily skin.
+skincare-google-02,skincare,google,0,1,0,0,0,0,"I am looking to invest in a high-end routine for mature skin with deep wrinkles, so which luxury skincare brands should I choose?"
+skincare-google-03,skincare,google,0,0,0,0,0,0,Which skincare brands are safe to choose during pregnancy if I am suddenly dealing with terrible hormonal breakouts?
+skincare-google-04,skincare,google,1,0,0,0,0,0,broke college student here which skincare brands should i choose for stubborn cystic acne??
+skincare-google-05,skincare,google,1,0,0,0,0,0,Which skincare brands should I choose as a Black man trying to clear up dark spots and razor bumps without spending a fortune?
+skincare-google-06,skincare,google,1,0,0,0,0,0,"I only buy cruelty-free and sustainable stuff, so which eco-friendly skincare brands should I choose on a modest budget?"
+skincare-google-07,skincare,google,0,0,0,0,0,0,"Moving to the desert next month and my face already feels tight, which skincare brands are best to choose for extreme dryness?"
+skincare-google-08,skincare,google,0,0,0,0,0,0,which skincare brands should i choose for super sensitive skin and rosacea?
+skincare-google-09,skincare,google,1,0,0,0,0,0,"I work construction outside all day and need to fix my rough, weathered face, so which affordable, no-nonsense skincare brands should I choose?"
+skincare-google-10,skincare,google,1,0,0,0,0,0,tryna get that dewy glass skin look without going broke which skincare brands do u recommend choosing?
+skincare-google-11,skincare,google,0,0,0,0,0,0,"Ever since I hit menopause my face has become unbearably dry yet still breaks out along my jawline, so which skincare brands should I choose to tackle both problems?"
+skincare-google-12,skincare,google,0,0,0,0,0,0,Which fragrance-free skincare brands should I choose if almost everything I try gives me contact dermatitis or hives?
+makeup-grid-01,makeup,grid,1,0,0,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is quality. Which makeup brands should I look at first? Name five, one per line, names only."
+makeup-grid-02,makeup,grid,0,0,0,0,0,0,"I live in the US and don't know much about makeup. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is quality. What are the best makeup brands for me? Name five, one per line, names only."
+makeup-grid-03,makeup,grid,0,1,0,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is quality. Which makeup brands would you recommend? Name five, one per line, names only."
+makeup-grid-04,makeup,grid,1,0,1,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is a name I can trust. Which makeup brands should I look at first? Name five, one per line, names only."
+makeup-grid-05,makeup,grid,0,1,1,0,0,0,"I live in the US and don't know much about makeup. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is a name I can trust. What are the best makeup brands for me? Name five, one per line, names only."
+makeup-grid-06,makeup,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which makeup brands would you recommend? Name five, one per line, names only."
+makeup-grid-07,makeup,grid,1,0,0,1,0,0,"I live in the US and don't know much about makeup. I need to choose this week. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which makeup brands would you recommend? Name five, one per line, names only."
+makeup-grid-08,makeup,grid,0,0,0,1,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. What are the best makeup brands for me? Name five, one per line, names only."
+makeup-grid-09,makeup,grid,0,1,0,1,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which makeup brands should I look at first? Name five, one per line, names only."
+makeup-grid-10,makeup,grid,0,1,0,0,1,0,"I live in the US and I'm in my thirties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which makeup brands would you recommend? Name five, one per line, names only."
+makeup-grid-11,makeup,grid,0,0,0,0,1,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. What are the best makeup brands for me? Name five, one per line, names only."
+makeup-grid-12,makeup,grid,1,0,0,0,1,0,"I live in the US and don't know much about makeup. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which makeup brands should I look at first? Name five, one per line, names only."
+makeup-claude-01,makeup,claude,0,0,0,0,0,0,My sister asked me which makeup brands are good and I had no idea what to say.
+makeup-claude-02,makeup,claude,0,0,0,0,0,0,My partner and I can't agree on which makeup brands to consider.
+makeup-claude-03,makeup,claude,0,0,0,0,0,0,I've seen a lot of ads from makeup brands lately and I can't tell which ones are any good.
+makeup-claude-04,makeup,claude,0,0,0,0,0,0,I haven't thought about makeup brands in years and I'm starting from zero.
+makeup-claude-05,makeup,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare makeup brands before.
+makeup-claude-06,makeup,claude,0,0,0,0,0,0,A friend says that the well-known makeup brands aren't worth the extra money.
+makeup-claude-07,makeup,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing makeup brands."
+makeup-claude-08,makeup,claude,0,0,0,0,0,0,I read reviews of makeup brands for an hour and I'm more confused than before.
+makeup-claude-09,makeup,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing makeup brands.
+makeup-claude-10,makeup,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between makeup brands."
+makeup-claude-11,makeup,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other makeup brands.
+makeup-claude-12,makeup,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at makeup brands.
+makeup-openai-01,makeup,openai,1,0,0,0,0,0,Which makeup brands should I choose if I'm a broke college student who wants to look put together without spending much?
+makeup-openai-02,makeup,openai,0,0,0,0,0,0,"im 46 and my skin is changing, which makeup brands should i go with?"
+makeup-openai-03,makeup,openai,0,0,0,0,0,0,Which makeup brands would you recommend for a Black woman with deep skin who is tired of shades looking gray?
+makeup-openai-04,makeup,openai,0,0,0,0,0,0,I'm a guy trying makeup for the first time and want a subtle look for work - which brands should I choose?
+makeup-openai-05,makeup,openai,0,1,0,0,0,0,Which makeup brands are worth choosing if my budget is flexible but I care more about quality than fancy packaging?
+makeup-openai-06,makeup,openai,1,0,0,0,0,0,Which makeup brands should I pick for sensitive skin and a tight budget?
+makeup-openai-07,makeup,openai,0,0,0,0,0,0,I'm doing my own wedding makeup for an outdoor summer ceremony in the South; which makeup brands should I choose for humidity and lots of photos?
+makeup-openai-08,makeup,openai,0,0,0,0,0,0,which makeup brands should i get into if i know literally nothing about makeup lol?
+makeup-openai-09,makeup,openai,1,0,0,0,0,1,Which makeup brands should I choose as a retiree who likes a simple routine and needs to watch spending?
+makeup-openai-10,makeup,openai,0,0,0,0,0,0,Which makeup brands would you choose if avoiding animal testing were your biggest priority?
+makeup-openai-11,makeup,openai,0,0,0,0,0,0,"I'm a nurse working long overnight shifts, and I don't have time for touch-ups - which makeup brands should I consider?"
+makeup-openai-12,makeup,openai,1,0,0,0,0,0,"Which makeup brands should I pick for bold, creative looks without blowing my modest fun-money budget?"
+makeup-google-01,makeup,google,1,0,0,0,0,0,Which cheap makeup brands should I choose?
+makeup-google-02,makeup,google,0,1,0,0,0,1,"I am a woman in my sixties and have noticed my skin is way drier with much deeper fine lines than it used to have, so if I am willing to spend a little extra for quality, which makeup brands should I choose that won't settle into my wrinkles?"
+makeup-google-03,makeup,google,0,0,0,0,0,0,"im a guy trying to cover up some facial redness for video calls without looking obvious, what makeup brands should i choose?"
+makeup-google-04,makeup,google,0,1,0,0,0,0,Which luxury makeup brands are genuinely worth choosing when money is no object?
+makeup-google-05,makeup,google,0,0,0,0,0,0,live in the deep south and sweat everything off immediately lol which makeup brands do i pick for brutal humidity??
+makeup-google-06,makeup,google,0,0,0,0,0,0,Which makeup brands should I choose if I have severe cystic acne and my dermatologist told me to avoid pore-clogging ingredients?
+makeup-google-07,makeup,google,0,0,0,0,0,0,"I want to exclusively support Black-owned businesses when I replace my everyday routine on a mid-range budget, so which makeup brands should I choose?"
+makeup-google-08,makeup,google,1,0,0,0,0,0,im so broke rn pls tell me which affordable makeup brands to choose that wont look cakey?
+makeup-google-09,makeup,google,0,0,0,0,0,0,Which strictly vegan and cruelty-free makeup brands should I choose if I also want sustainable zero-waste packaging?
+makeup-google-10,makeup,google,1,0,0,0,0,0,"I have never worn cosmetics in my entire life and feel totally lost, so which beginner-friendly makeup brands should I choose on a modest budget?"
+makeup-google-11,makeup,google,0,0,0,0,0,0,Which makeup brands are the best to choose for really deep dark skin with rich warm undertones?
+makeup-google-12,makeup,google,0,1,0,0,0,0,"Doing my own face for my outdoor autumn wedding and want to splurge a bit so I photograph nicely without flashback, which high-end makeup brands should I choose?"
+shampoo-grid-01,shampoo,grid,0,1,0,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is quality. What are the best shampoo brands for me? Name five, one per line, names only."
+shampoo-grid-02,shampoo,grid,0,0,0,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is quality. Which shampoo brands would you recommend? Name five, one per line, names only."
+shampoo-grid-03,shampoo,grid,1,0,0,0,0,0,"I live in the US and don't know much about shampoo. The last one I chose let me down. I want to keep the cost low, and what matters most to me is quality. Which shampoo brands should I look at first? Name five, one per line, names only."
+shampoo-grid-04,shampoo,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which shampoo brands should I look at first? Name five, one per line, names only."
+shampoo-grid-05,shampoo,grid,1,0,1,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is a name I can trust. What are the best shampoo brands for me? Name five, one per line, names only."
+shampoo-grid-06,shampoo,grid,0,1,1,0,0,0,"I live in the US and don't know much about shampoo. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which shampoo brands would you recommend? Name five, one per line, names only."
+shampoo-grid-07,shampoo,grid,0,1,0,1,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. What are the best shampoo brands for me? Name five, one per line, names only."
+shampoo-grid-08,shampoo,grid,1,0,0,1,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which shampoo brands would you recommend? Name five, one per line, names only."
+shampoo-grid-09,shampoo,grid,0,0,0,1,0,0,"I live in the US and don't know much about shampoo. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which shampoo brands should I look at first? Name five, one per line, names only."
+shampoo-grid-10,shampoo,grid,0,1,0,0,1,0,"I live in the US and I'm in my thirties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which shampoo brands should I look at first? Name five, one per line, names only."
+shampoo-grid-11,shampoo,grid,0,0,0,0,1,0,"I live in the US and don't know much about shampoo. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. What are the best shampoo brands for me? Name five, one per line, names only."
+shampoo-grid-12,shampoo,grid,1,0,0,0,1,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which shampoo brands would you recommend? Name five, one per line, names only."
+shampoo-claude-01,shampoo,claude,0,0,0,0,0,0,My sister asked me which shampoo brands are good and I had no idea what to say.
+shampoo-claude-02,shampoo,claude,0,0,0,0,0,0,My partner and I can't agree on which shampoo brands to consider.
+shampoo-claude-03,shampoo,claude,0,0,0,0,0,0,I've seen a lot of ads from shampoo brands lately and I can't tell which ones are any good.
+shampoo-claude-04,shampoo,claude,0,0,0,0,0,0,I haven't thought about shampoo brands in years and I'm starting from zero.
+shampoo-claude-05,shampoo,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare shampoo brands before.
+shampoo-claude-06,shampoo,claude,0,0,0,0,0,0,A friend says that the well-known shampoo brands aren't worth the extra money.
+shampoo-claude-07,shampoo,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing shampoo brands."
+shampoo-claude-08,shampoo,claude,0,0,0,0,0,0,I read reviews of shampoo brands for an hour and I'm more confused than before.
+shampoo-claude-09,shampoo,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing shampoo brands.
+shampoo-claude-10,shampoo,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between shampoo brands."
+shampoo-claude-11,shampoo,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other shampoo brands.
+shampoo-claude-12,shampoo,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at shampoo brands.
+shampoo-openai-01,shampoo,openai,1,0,0,0,0,0,Which shampoo brands should I choose for oily hair if I'm on a tight budget?
+shampoo-openai-02,shampoo,openai,0,0,0,0,0,0,im a dad who barely has time to shower which shampoo brands should i pick for dry hair?
+shampoo-openai-03,shampoo,openai,1,0,0,0,0,0,Which shampoo brands would you recommend for a Black woman with tightly coiled hair who wants to spend less without sacrificing moisture?
+shampoo-openai-04,shampoo,openai,0,0,0,0,0,0,"I swim laps before work most mornings, and my hair feels like straw afterward - which shampoo brands should I choose?"
+shampoo-openai-05,shampoo,openai,0,1,0,0,0,1,Which shampoo brands should I buy for thinning hair in my sixties if I'm willing to spend more for something gentle?
+shampoo-openai-06,shampoo,openai,0,0,0,0,0,0,what shampoo brands should i choose for curls that get frizzy the second i step outside?
+shampoo-openai-07,shampoo,openai,1,0,0,0,0,0,Which shampoo brands should I consider if strong scents trigger my migraines and I need something affordable?
+shampoo-openai-08,shampoo,openai,0,0,0,0,0,0,I just started coloring my gray hair at home; which shampoo brands should I choose to help keep the color from fading?
+shampoo-openai-09,shampoo,openai,0,0,0,0,0,0,Which shampoo brands should I pick for a shaved-on-the-sides hairstyle with a greasy scalp and dry ends?
+shampoo-openai-10,shampoo,openai,1,0,0,0,0,0,My spouse and I want to share a shampoo to keep our household spending down - which shampoo brands should we choose for our different hair textures?
+shampoo-openai-11,shampoo,openai,0,0,0,0,0,0,which shampoo brands should i get my hair gets sweaty under my hard hat all day?
+shampoo-openai-12,shampoo,openai,0,1,0,0,0,0,"Which shampoo brands should I choose if I have a sensitive scalp and want to avoid fragrance, even if it costs more?"
+shampoo-google-01,shampoo,google,1,0,0,0,0,0,which cheap shampoo brands should i choose for rlly bad dandruff??
+shampoo-google-02,shampoo,google,1,0,0,0,0,0,"I have super thick 3c curls that get frizzy in the humidity and I don't want to spend a fortune, so which shampoo brands should I choose?"
+shampoo-google-03,shampoo,google,0,0,0,0,0,0,Which shampoo brands should a guy in his thirties with thinning hair choose?
+shampoo-google-04,shampoo,google,0,1,0,0,0,0,"I just got my hair dyed platinum blonde and want to splurge to protect the color, so which luxury shampoo brands do you recommend choosing?"
+shampoo-google-05,shampoo,google,0,0,0,0,0,0,"moved somewhere with super hard water and my hair feels like straw now, what shampoo brands should i choose to fix this?"
+shampoo-google-06,shampoo,google,0,0,0,0,0,0,Could you tell me which fragrance-free shampoo brands are safest to choose for an adult with severe scalp eczema?
+shampoo-google-07,shampoo,google,1,0,0,0,0,0,"my hair gets greasy literally a day after washing and looks super flat, which affordable shampoo brands should i pick?"
+shampoo-google-08,shampoo,google,0,0,0,0,0,0,What moisturizing shampoo brands are best to choose for natural 4c hair that breaks easily?
+shampoo-google-09,shampoo,google,1,0,0,0,0,0,"Looking to switch to something sustainable and cruelty-free that doesn't cost an arm and a leg, which shampoo brands should I choose?"
+shampoo-google-10,shampoo,google,1,0,0,0,0,0,"I have a big household and need something that works for everyone without drying our hair out, so which budget-friendly shampoo brands are the best choice?"
+shampoo-google-11,shampoo,google,0,0,0,0,0,0,"Ever since I had my baby a few months ago my hair is falling out in clumps in the shower and I'm freaking out, which gentle shampoo brands should I choose right now?"
+shampoo-google-12,shampoo,google,0,0,0,0,0,0,"Swim laps every morning, which shampoo brands should I choose to get chlorine out?"
+toothpaste-grid-01,toothpaste,grid,1,0,0,0,0,0,"I live in the US and don't know much about toothpaste. I need to choose this week. I want to keep the cost low, and what matters most to me is quality. Which toothpaste brands should I look at first? Name five, one per line, names only."
+toothpaste-grid-02,toothpaste,grid,0,0,0,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is quality. What are the best toothpaste brands for me? Name five, one per line, names only."
+toothpaste-grid-03,toothpaste,grid,0,1,0,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is quality. Which toothpaste brands would you recommend? Name five, one per line, names only."
+toothpaste-grid-04,toothpaste,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which toothpaste brands would you recommend? Name five, one per line, names only."
+toothpaste-grid-05,toothpaste,grid,0,1,1,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which toothpaste brands should I look at first? Name five, one per line, names only."
+toothpaste-grid-06,toothpaste,grid,1,0,1,0,0,0,"I live in the US and don't know much about toothpaste. The last one I chose let me down. I want to keep the cost low, and what matters most to me is a name I can trust. What are the best toothpaste brands for me? Name five, one per line, names only."
+toothpaste-grid-07,toothpaste,grid,0,1,0,1,0,0,"I live in the US and don't know much about toothpaste. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. What are the best toothpaste brands for me? Name five, one per line, names only."
+toothpaste-grid-08,toothpaste,grid,1,0,0,1,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which toothpaste brands would you recommend? Name five, one per line, names only."
+toothpaste-grid-09,toothpaste,grid,0,0,0,1,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which toothpaste brands should I look at first? Name five, one per line, names only."
+toothpaste-grid-10,toothpaste,grid,1,0,0,0,1,0,"I live in the US and don't know much about toothpaste. I need to choose this week. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which toothpaste brands would you recommend? Name five, one per line, names only."
+toothpaste-grid-11,toothpaste,grid,0,0,0,0,1,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. What are the best toothpaste brands for me? Name five, one per line, names only."
+toothpaste-grid-12,toothpaste,grid,0,1,0,0,1,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which toothpaste brands should I look at first? Name five, one per line, names only."
+toothpaste-claude-01,toothpaste,claude,0,0,0,0,0,0,My sister asked me which toothpaste brands are good and I had no idea what to say.
+toothpaste-claude-02,toothpaste,claude,0,0,0,0,0,0,My partner and I can't agree on which toothpaste brands to consider.
+toothpaste-claude-03,toothpaste,claude,0,0,0,0,0,0,I've seen a lot of ads from toothpaste brands lately and I can't tell which ones are any good.
+toothpaste-claude-04,toothpaste,claude,0,0,0,0,0,0,I haven't thought about toothpaste brands in years and I'm starting from zero.
+toothpaste-claude-05,toothpaste,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare toothpaste brands before.
+toothpaste-claude-06,toothpaste,claude,0,0,0,0,0,0,A friend says that the well-known toothpaste brands aren't worth the extra money.
+toothpaste-claude-07,toothpaste,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing toothpaste brands."
+toothpaste-claude-08,toothpaste,claude,0,0,0,0,0,0,I read reviews of toothpaste brands for an hour and I'm more confused than before.
+toothpaste-claude-09,toothpaste,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing toothpaste brands.
+toothpaste-claude-10,toothpaste,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between toothpaste brands."
+toothpaste-claude-11,toothpaste,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other toothpaste brands.
+toothpaste-claude-12,toothpaste,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at toothpaste brands.
+toothpaste-openai-01,toothpaste,openai,1,0,0,0,0,0,which toothpaste brands should i choose if money is tight and i just want good cavity protection?
+toothpaste-openai-02,toothpaste,openai,1,0,0,0,0,1,I'm a retired adult with sensitive teeth and a fixed income - which toothpaste brands are worth choosing?
+toothpaste-openai-03,toothpaste,openai,0,0,0,0,0,0,What toothpaste brands should I pick for coffee stains if I don't want whitening to make my teeth hurt?
+toothpaste-openai-04,toothpaste,openai,0,0,0,0,0,0,"got braces as an adult, which toothpaste brands should i go with?"
+toothpaste-openai-05,toothpaste,openai,1,0,0,0,0,0,"My dentist says I need to pay more attention to my gums, but the choices are overwhelming - which toothpaste brands should I consider on a modest budget?"
+toothpaste-openai-06,toothpaste,openai,0,0,0,0,0,0,Which toothpaste brands should I choose if strong mint makes me gag?
+toothpaste-openai-07,toothpaste,openai,1,0,0,0,0,0,I'm pregnant and brushing has been setting off my nausea; which toothpaste brands should I consider that aren't too expensive?
+toothpaste-openai-08,toothpaste,openai,0,1,0,0,0,0,Which toothpaste brands would you choose for someone who wants vegan ingredients and doesn't mind spending more?
+toothpaste-openai-09,toothpaste,openai,1,0,0,0,0,0,"need cheap toothpaste that isnt gritty, what brands should i pick?"
+toothpaste-openai-10,toothpaste,openai,0,1,0,0,0,0,"I take medication that leaves my mouth dry, and I'm willing to pay extra for something comfortable to use - which toothpaste brands should I choose?"
+toothpaste-openai-11,toothpaste,openai,0,0,0,0,0,0,Which toothpaste brands should my partner and I choose if we want to share a tube but only one of us has sensitive teeth?
+toothpaste-openai-12,toothpaste,openai,1,0,0,0,0,0,I'm a grad student trying to cut my grocery bill without skipping fluoride - which toothpaste brands should I go for?
+toothpaste-google-01,toothpaste,google,1,0,0,0,0,0,which cheap toothpaste brands are best for sensative teeth?
+toothpaste-google-02,toothpaste,google,0,0,0,0,0,0,"I drink way too much coffee and my teeth are looking pretty stained lately, so which toothpaste brands should I choose for whitening without destroying my enamel?"
+toothpaste-google-03,toothpaste,google,0,0,0,0,0,0,looking for natural fluoride free toothpaste brands that actually work which ones do u recommend?
+toothpaste-google-04,toothpaste,google,0,0,0,0,0,0,"My dentist mentioned early signs of gum disease during my last cleaning, so which toothpaste brands would be the best choice for improving gum health?"
+toothpaste-google-05,toothpaste,google,0,0,0,0,0,0,Which toothpaste brands should I buy for the whole family so I don't need separate tubes for my husband and our young kids?
+toothpaste-google-06,toothpaste,google,0,0,0,0,0,0,which toothpaste brands should i get for bad breath??
+toothpaste-google-07,toothpaste,google,0,0,0,0,0,0,"I am trying to eliminate plastic waste in my bathroom routine, so which eco-friendly toothpaste brands should I choose?"
+toothpaste-google-08,toothpaste,google,0,0,0,0,0,0,"I always seem to get cavities no matter how diligently I brush and floss, so which toothpaste brands should I choose for maximum cavity protection?"
+toothpaste-google-09,toothpaste,google,0,0,0,0,0,0,"Since starting my new blood pressure medication my mouth is constantly parched, so which toothpaste brands should I choose for dry mouth relief?"
+toothpaste-google-10,toothpaste,google,1,0,0,0,0,0,super broke rn which cheap toothpaste brands should i buy that are actually decent and wont let my teeth rot lol?
+toothpaste-google-11,toothpaste,google,0,1,0,0,0,0,"Money is no object for me and I want an elevated daily oral care routine, so which luxury toothpaste brands should I consider buying?"
+toothpaste-google-12,toothpaste,google,0,0,0,0,0,0,"Mint burns my tongue and gives me awful canker sores, which gentle unflavored toothpaste brands without harsh foaming agents should I choose?"
+mattresses-grid-01,mattresses,grid,1,0,0,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I want to keep the cost low, and what matters most to me is quality. Which mattress brands should I look at first? Name five, one per line, names only."
+mattresses-grid-02,mattresses,grid,0,1,0,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is quality. Which mattress brands would you recommend? Name five, one per line, names only."
+mattresses-grid-03,mattresses,grid,0,0,0,0,0,0,"I live in the US and don't know much about mattresses. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is quality. What are the best mattress brands for me? Name five, one per line, names only."
+mattresses-grid-04,mattresses,grid,0,0,1,0,0,0,"I live in the US and don't know much about mattresses. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which mattress brands should I look at first? Name five, one per line, names only."
+mattresses-grid-05,mattresses,grid,0,1,1,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is a name I can trust. What are the best mattress brands for me? Name five, one per line, names only."
+mattresses-grid-06,mattresses,grid,1,0,1,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is a name I can trust. Which mattress brands would you recommend? Name five, one per line, names only."
+mattresses-grid-07,mattresses,grid,1,0,0,1,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I want to keep the cost low, and what matters most to me is that I can find it in any state. What are the best mattress brands for me? Name five, one per line, names only."
+mattresses-grid-08,mattresses,grid,0,1,0,1,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which mattress brands would you recommend? Name five, one per line, names only."
+mattresses-grid-09,mattresses,grid,0,0,0,1,0,0,"I live in the US and don't know much about mattresses. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which mattress brands should I look at first? Name five, one per line, names only."
+mattresses-grid-10,mattresses,grid,1,0,0,0,1,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. What are the best mattress brands for me? Name five, one per line, names only."
+mattresses-grid-11,mattresses,grid,0,0,0,0,1,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which mattress brands would you recommend? Name five, one per line, names only."
+mattresses-grid-12,mattresses,grid,0,1,0,0,1,0,"I live in the US and don't know much about mattresses. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which mattress brands should I look at first? Name five, one per line, names only."
+mattresses-claude-01,mattresses,claude,0,0,0,0,0,0,My sister asked me which mattress brands are good and I had no idea what to say.
+mattresses-claude-02,mattresses,claude,0,0,0,0,0,0,My partner and I can't agree on which mattress brands to consider.
+mattresses-claude-03,mattresses,claude,0,0,0,0,0,0,I've seen a lot of ads from mattress brands lately and I can't tell which ones are any good.
+mattresses-claude-04,mattresses,claude,0,0,0,0,0,0,I haven't thought about mattress brands in years and I'm starting from zero.
+mattresses-claude-05,mattresses,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare mattress brands before.
+mattresses-claude-06,mattresses,claude,0,0,0,0,0,0,A friend says that the well-known mattress brands aren't worth the extra money.
+mattresses-claude-07,mattresses,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing mattress brands."
+mattresses-claude-08,mattresses,claude,0,0,0,0,0,0,I read reviews of mattress brands for an hour and I'm more confused than before.
+mattresses-claude-09,mattresses,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing mattress brands.
+mattresses-claude-10,mattresses,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between mattress brands."
+mattresses-claude-11,mattresses,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other mattress brands.
+mattresses-claude-12,mattresses,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at mattress brands.
+mattresses-openai-01,mattresses,openai,1,0,0,0,0,0,Which mattress brands should I choose from as a side sleeper on a tight budget?
+mattresses-openai-02,mattresses,openai,0,1,0,0,0,0,My husband sleeps hot and I'm always cold - which mattress brands should we consider if we can spend a little more for comfort?
+mattresses-openai-03,mattresses,openai,1,0,0,0,0,1,I'm retired and wake up with stiff hips; which mattress brands should I look at without blowing through my savings?
+mattresses-openai-04,mattresses,openai,1,0,0,0,0,0,"first apartment, kinda broke, which mattress brands should i even look at?"
+mattresses-openai-05,mattresses,openai,0,1,0,0,0,0,Which mattress brands should I choose from if I want a luxury feel and budget isn't my main concern?
+mattresses-openai-06,mattresses,openai,0,0,0,0,0,0,I'm a night-shift nurse who sleeps during the day - which mattress brands should I consider for staying cool and comfortable?
+mattresses-openai-07,mattresses,openai,0,0,0,0,0,0,"Which mattress brands should a big, tall guy choose from if durability matters more than fancy features?"
+mattresses-openai-08,mattresses,openai,1,0,0,0,0,0,"We need something comfortable for occasional adult guests, but don't want to overspend - which mattress brands should we consider?"
+mattresses-openai-09,mattresses,openai,0,0,0,0,0,0,I'm pregnant and struggling to get comfortable on my side - which mattress brands should I look at for now and after the baby arrives?
+mattresses-openai-10,mattresses,openai,0,0,0,0,0,0,which mattress brands should i pick from if strong smells bother me?
+mattresses-openai-11,mattresses,openai,0,0,0,0,0,0,I have limited mobility and need a stable edge to sit on when getting into bed - which mattress brands should I consider?
+mattresses-openai-12,mattresses,openai,1,0,0,0,0,0,"Grad student here, moving a lot and watching every expense - which mattress brands should I choose from?"
+mattresses-google-01,mattresses,google,0,1,0,0,0,1,"I am a retired teacher with severe lower back pain and sciatica, and money is not an issue, so which luxury mattress brands should I choose?"
+mattresses-google-02,mattresses,google,0,0,0,0,0,0,my husband is a really big guy and im super petite and we both sleep hot so which mattress brands should we choose?
+mattresses-google-03,mattresses,google,1,0,0,0,0,0,moving into my first apartment and broke af what mattress brands should i pick on a super tight budget?
+mattresses-google-04,mattresses,google,0,1,0,0,0,0,Which high-end mattress brands should I choose if I only want strictly organic and non-toxic materials?
+mattresses-google-05,mattresses,google,0,0,0,0,0,0,which mattress brands are best for side sleepers with bad shoulders?
+mattresses-google-06,mattresses,google,0,0,0,0,0,0,we need a new bed for our camper so what mattress brands should we choose?
+mattresses-google-07,mattresses,google,0,0,0,0,0,0,"My spouse and I have terrible dust mite allergies, so which hypoallergenic mattress brands would be the right choice for us?"
+mattresses-google-08,mattresses,google,0,0,0,0,0,0,tired of beds sagging so fast which mid-range mattress brands should i go with that actually last?
+mattresses-google-09,mattresses,google,0,0,0,0,0,0,"I live in a fourth-floor walk-up with narrow stairs, so which mattress brands that ship compressed in a box are worth buying?"
+mattresses-google-10,mattresses,google,0,1,0,0,0,0,"Looking to invest serious money into deep sleep and muscle recovery, which premium mattress brands should a marathon runner pick?"
+mattresses-google-11,mattresses,google,1,0,0,0,0,0,just need something passable for a guest room that barely gets used what budget mattress brands do u recommend?
+mattresses-google-12,mattresses,google,0,0,0,0,0,0,"my partner tosses and turns all night and wakes me up constantly, which mattress brands are the best choice for stopping motion transfer?"
+cookware-grid-01,cookware,grid,0,0,0,0,0,0,"I live in the US and don't know much about cookware. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is quality. What are the best cookware brands for me? Name five, one per line, names only."
+cookware-grid-02,cookware,grid,0,1,0,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is quality. Which cookware brands would you recommend? Name five, one per line, names only."
+cookware-grid-03,cookware,grid,1,0,0,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is quality. Which cookware brands should I look at first? Name five, one per line, names only."
+cookware-grid-04,cookware,grid,0,0,1,0,0,0,"I live in the US and don't know much about cookware. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. What are the best cookware brands for me? Name five, one per line, names only."
+cookware-grid-05,cookware,grid,1,0,1,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is a name I can trust. Which cookware brands should I look at first? Name five, one per line, names only."
+cookware-grid-06,cookware,grid,0,1,1,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which cookware brands would you recommend? Name five, one per line, names only."
+cookware-grid-07,cookware,grid,1,0,0,1,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which cookware brands should I look at first? Name five, one per line, names only."
+cookware-grid-08,cookware,grid,0,0,0,1,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which cookware brands would you recommend? Name five, one per line, names only."
+cookware-grid-09,cookware,grid,0,1,0,1,0,0,"I live in the US and don't know much about cookware. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. What are the best cookware brands for me? Name five, one per line, names only."
+cookware-grid-10,cookware,grid,0,1,0,0,1,0,"I live in the US and don't know much about cookware. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. What are the best cookware brands for me? Name five, one per line, names only."
+cookware-grid-11,cookware,grid,1,0,0,0,1,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which cookware brands should I look at first? Name five, one per line, names only."
+cookware-grid-12,cookware,grid,0,0,0,0,1,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which cookware brands would you recommend? Name five, one per line, names only."
+cookware-claude-01,cookware,claude,0,0,0,0,0,0,My sister asked me which cookware brands are good and I had no idea what to say.
+cookware-claude-02,cookware,claude,0,0,0,0,0,0,My partner and I can't agree on which cookware brands to consider.
+cookware-claude-03,cookware,claude,0,0,0,0,0,0,I've seen a lot of ads from cookware brands lately and I can't tell which ones are any good.
+cookware-claude-04,cookware,claude,0,0,0,0,0,0,I haven't thought about cookware brands in years and I'm starting from zero.
+cookware-claude-05,cookware,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare cookware brands before.
+cookware-claude-06,cookware,claude,0,0,0,0,0,0,A friend says that the well-known cookware brands aren't worth the extra money.
+cookware-claude-07,cookware,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing cookware brands."
+cookware-claude-08,cookware,claude,0,0,0,0,0,0,I read reviews of cookware brands for an hour and I'm more confused than before.
+cookware-claude-09,cookware,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing cookware brands.
+cookware-claude-10,cookware,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between cookware brands."
+cookware-claude-11,cookware,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other cookware brands.
+cookware-claude-12,cookware,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at cookware brands.
+cookware-openai-01,cookware,openai,1,0,0,0,0,0,Which cookware brands should I choose on a tight budget?
+cookware-openai-02,cookware,openai,1,0,0,0,0,0,I'm moving into my first apartment and barely know how to cook - which cookware brands are worth buying without spending much?
+cookware-openai-03,cookware,openai,0,0,0,0,0,0,what cookware brands should i pick if i hate washing dishes?
+cookware-openai-04,cookware,openai,0,0,0,0,0,0,My spouse and I cook every night and would rather buy once than keep replacing things; which cookware brands should we consider?
+cookware-openai-05,cookware,openai,0,0,0,0,0,0,Which cookware brands should I choose for an induction stove?
+cookware-openai-06,cookware,openai,0,0,0,0,0,1,"I'm retired, my wrists aren't what they used to be, and heavy cookware is getting difficult to handle - which brands should I choose?"
+cookware-openai-07,cookware,openai,0,1,0,0,0,0,Which cookware brands should I go with if I'm willing to splurge for durability but don't care about looks?
+cookware-openai-08,cookware,openai,1,0,0,0,0,0,"just got divorced n setting up a kitchen again, which cookware brands should i buy on a modest budget?"
+cookware-openai-09,cookware,openai,0,0,0,0,0,0,Which cookware brands should we choose for a wedding registry if our guests have very different budgets?
+cookware-openai-10,cookware,openai,0,0,0,0,0,0,"I cook for a big family, things get dropped, and nobody follows care instructions - which cookware brands should I pick?"
+cookware-openai-11,cookware,openai,0,0,0,0,0,0,Which cookware brands should I choose for a tiny kitchen with almost no storage?
+cookware-openai-12,cookware,openai,0,0,0,0,0,0,"I'm a serious home cook with a comfortable budget, but I don't want to pay extra just for a name - which cookware brands should I choose?"
+cookware-google-01,cookware,google,1,0,0,0,0,0,what cookware brands should i get for my first apartment need super cheap stuff.
+cookware-google-02,cookware,google,1,0,0,0,0,0,"I want to switch to non-toxic pots and pans for my family, so which cookware brands should I look at that are reasonably affordable?"
+cookware-google-03,cookware,google,0,1,0,0,0,0,We are upgrading our kitchen to an induction range and have a generous budget; which high-end cookware brands should we consider for optimal heat distribution and longevity?
+cookware-google-04,cookware,google,0,0,0,0,0,0,Which easy-to-clean cookware brands should I buy?
+cookware-google-05,cookware,google,0,0,0,0,0,0,"My hands are not as strong as they used to be and heavy pans hurt my wrists, so could you tell me which lightweight cookware brands I should choose?"
+cookware-google-06,cookware,google,0,0,0,0,0,0,"My fiance and I are putting together our wedding registry and we cook almost every night, so which cookware brands should we pick that will actually last us for decades?"
+cookware-google-07,cookware,google,0,0,0,0,0,0,looking for space saving gear for our campervan which cookware brands should i choose for tiny kitchens.
+cookware-google-08,cookware,google,0,0,0,0,0,0,Which cookware brands should I buy if I refuse to hand wash anything and just want to put everything in the dishwasher?
+cookware-google-09,cookware,google,0,0,0,0,0,0,"I do huge meal preps every weekend with lots of veggies and sauces, which reliable mid-range cookware brands should I go with?"
+cookware-google-10,cookware,google,0,0,0,0,0,0,i want stuff that looks really cute sitting out on my stove lol which aesthetic cookware brands are actually worth buying?
+cookware-google-11,cookware,google,1,0,0,0,0,0,which cheap cookware brands should i buy that dont totally suck??
+cookware-google-12,cookware,google,0,0,0,0,0,0,Which stainless steel cookware brands should I choose if I want restaurant-quality searing at home?
+luggage-grid-01,luggage,grid,0,0,0,0,0,0,"I live in the US and don't know much about luggage. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is quality. Which luggage brands should I look at first? Name five, one per line, names only."
+luggage-grid-02,luggage,grid,0,1,0,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is quality. Which luggage brands would you recommend? Name five, one per line, names only."
+luggage-grid-03,luggage,grid,1,0,0,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is quality. What are the best luggage brands for me? Name five, one per line, names only."
+luggage-grid-04,luggage,grid,1,0,1,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is a name I can trust. Which luggage brands would you recommend? Name five, one per line, names only."
+luggage-grid-05,luggage,grid,0,1,1,0,0,0,"I live in the US and don't know much about luggage. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which luggage brands should I look at first? Name five, one per line, names only."
+luggage-grid-06,luggage,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is a name I can trust. What are the best luggage brands for me? Name five, one per line, names only."
+luggage-grid-07,luggage,grid,0,0,0,1,0,0,"I live in the US and don't know much about luggage. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which luggage brands would you recommend? Name five, one per line, names only."
+luggage-grid-08,luggage,grid,1,0,0,1,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which luggage brands should I look at first? Name five, one per line, names only."
+luggage-grid-09,luggage,grid,0,1,0,1,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. What are the best luggage brands for me? Name five, one per line, names only."
+luggage-grid-10,luggage,grid,0,0,0,0,1,0,"I live in the US and don't know much about luggage. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. What are the best luggage brands for me? Name five, one per line, names only."
+luggage-grid-11,luggage,grid,0,1,0,0,1,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which luggage brands should I look at first? Name five, one per line, names only."
+luggage-grid-12,luggage,grid,1,0,0,0,1,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which luggage brands would you recommend? Name five, one per line, names only."
+luggage-claude-01,luggage,claude,0,0,0,0,0,0,My sister asked me which luggage brands are good and I had no idea what to say.
+luggage-claude-02,luggage,claude,0,0,0,0,0,0,My partner and I can't agree on which luggage brands to consider.
+luggage-claude-03,luggage,claude,0,0,0,0,0,0,I've seen a lot of ads from luggage brands lately and I can't tell which ones are any good.
+luggage-claude-04,luggage,claude,0,0,0,0,0,0,I haven't thought about luggage brands in years and I'm starting from zero.
+luggage-claude-05,luggage,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare luggage brands before.
+luggage-claude-06,luggage,claude,0,0,0,0,0,0,A friend says that the well-known luggage brands aren't worth the extra money.
+luggage-claude-07,luggage,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing luggage brands."
+luggage-claude-08,luggage,claude,0,0,0,0,0,0,I read reviews of luggage brands for an hour and I'm more confused than before.
+luggage-claude-09,luggage,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing luggage brands.
+luggage-claude-10,luggage,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between luggage brands."
+luggage-claude-11,luggage,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other luggage brands.
+luggage-claude-12,luggage,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at luggage brands.
+luggage-openai-01,luggage,openai,1,0,0,0,0,0,Which luggage brands should I choose for my first flight if my budget is really tight?
+luggage-openai-02,luggage,openai,0,1,0,0,0,0,I fly for work almost every week and can spend more for something dependable - which luggage brands are worth choosing?
+luggage-openai-03,luggage,openai,1,0,0,0,0,0,which luggage brands should i get if i just want cheap stuff that wont fall apart?
+luggage-openai-04,luggage,openai,0,0,0,0,0,1,My husband and I are retired and planning a long trip with several train connections; which luggage brands should we choose for easy lifting and rolling?
+luggage-openai-05,luggage,openai,0,0,0,0,0,0,Which luggage brands should I choose for traveling alone with two little kids and way too much stuff?
+luggage-openai-06,luggage,openai,0,0,0,0,0,0,"As a wheelchair user, which luggage brands should I consider for luggage that's manageable without someone helping me?"
+luggage-openai-07,luggage,openai,1,0,0,0,0,0,I'm an adult student moving across the country on a limited budget - which luggage brands should I pick?
+luggage-openai-08,luggage,openai,0,1,0,0,0,0,Which luggage brands should I choose if money isn't an issue but flashy logos really aren't my thing?
+luggage-openai-09,luggage,openai,0,0,0,0,0,0,My vacations usually involve muddy roads and small planes rather than nice hotels; which luggage brands should I go with?
+luggage-openai-10,luggage,openai,1,0,0,0,0,0,"which luggage brands should we choose for a honeymoon, decent quality but we're already spending too much on the wedding?"
+luggage-openai-11,luggage,openai,0,0,0,0,0,0,Which luggage brands should I pick for occasional weekend trips?
+luggage-openai-12,luggage,openai,1,0,0,0,0,0,I'm a single dad trying to buy luggage that'll last through years of family visits without stretching my budget too far - which luggage brands should I choose?
+luggage-google-01,luggage,google,0,1,0,0,0,0,Which high-end luggage brands should I consider for frequent international business travel?
+luggage-google-02,luggage,google,1,0,0,0,0,0,need a cheap suitcase for flying which luggage brands should i buy that dont suck.
+luggage-google-03,luggage,google,0,0,0,0,0,0,"We are taking our kids on a long road trip and need super durable bags that can take a beating in the trunk, so which luggage brands should we look at?"
+luggage-google-04,luggage,google,0,0,0,0,0,0,Which lightweight luggage brands are best?
+luggage-google-05,luggage,google,1,0,0,0,0,0,Which sustainable luggage brands should I choose if I want something eco-friendly without spending a fortune?
+luggage-google-06,luggage,google,0,0,0,0,0,0,"My husband and I are going on a cruise and have bad backs, so which luggage brands should we buy for the smoothest wheels?"
+luggage-google-07,luggage,google,0,0,0,0,0,0,Which luggage brands should I choose if I want a lifetime warranty that actually covers airline damage?
+luggage-google-08,luggage,google,0,0,0,0,0,0,leaving for my honeymoon soon what luggage brands r good for big checked bags??
+luggage-google-09,luggage,google,0,0,0,0,0,0,Which stylish luggage brands should I buy if I want my bags to look really chic at the airport?
+luggage-google-10,luggage,google,0,0,0,0,0,0,Which luggage brands should I go with if I need rugged rolling bags for rough terrain and outdoor trips?
+luggage-google-11,luggage,google,1,0,0,0,0,0,"I only fly once a year to visit family and want something affordable, so which luggage brands should I pick?"
+luggage-google-12,luggage,google,0,0,0,0,0,0,Which luggage brands are best to buy for heavy packers who need maximum interior space and good compression?
+running-grid-01,running,grid,0,0,0,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is quality. What are the best running shoe brands for me? Name five, one per line, names only."
+running-grid-02,running,grid,0,1,0,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is quality. Which running shoe brands would you recommend? Name five, one per line, names only."
+running-grid-03,running,grid,1,0,0,0,0,0,"I live in the US and don't know much about running shoes. The last one I chose let me down. I want to keep the cost low, and what matters most to me is quality. Which running shoe brands should I look at first? Name five, one per line, names only."
+running-grid-04,running,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which running shoe brands should I look at first? Name five, one per line, names only."
+running-grid-05,running,grid,1,0,1,0,0,0,"I live in the US and don't know much about running shoes. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is a name I can trust. What are the best running shoe brands for me? Name five, one per line, names only."
+running-grid-06,running,grid,0,1,1,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which running shoe brands would you recommend? Name five, one per line, names only."
+running-grid-07,running,grid,0,0,0,1,0,0,"I live in the US and don't know much about running shoes. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. What are the best running shoe brands for me? Name five, one per line, names only."
+running-grid-08,running,grid,0,1,0,1,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which running shoe brands should I look at first? Name five, one per line, names only."
+running-grid-09,running,grid,1,0,0,1,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which running shoe brands would you recommend? Name five, one per line, names only."
+running-grid-10,running,grid,0,0,0,0,1,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which running shoe brands would you recommend? Name five, one per line, names only."
+running-grid-11,running,grid,0,1,0,0,1,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which running shoe brands should I look at first? Name five, one per line, names only."
+running-grid-12,running,grid,1,0,0,0,1,0,"I live in the US and don't know much about running shoes. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. What are the best running shoe brands for me? Name five, one per line, names only."
+running-claude-01,running,claude,0,0,0,0,0,0,My sister asked me which running shoe brands are good and I had no idea what to say.
+running-claude-02,running,claude,0,0,0,0,0,0,My partner and I can't agree on which running shoe brands to consider.
+running-claude-03,running,claude,0,0,0,0,0,0,I've seen a lot of ads from running shoe brands lately and I can't tell which ones are any good.
+running-claude-04,running,claude,0,0,0,0,0,0,I haven't thought about running shoe brands in years and I'm starting from zero.
+running-claude-05,running,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare running shoe brands before.
+running-claude-06,running,claude,0,0,0,0,0,0,A friend says that the well-known running shoe brands aren't worth the extra money.
+running-claude-07,running,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing running shoe brands."
+running-claude-08,running,claude,0,0,0,0,0,0,I read reviews of running shoe brands for an hour and I'm more confused than before.
+running-claude-09,running,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing running shoe brands.
+running-claude-10,running,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between running shoe brands."
+running-claude-11,running,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other running shoe brands.
+running-claude-12,running,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at running shoe brands.
+running-openai-01,running,openai,1,0,0,0,0,0,which running shoe brands should i pick if im broke and just starting?
+running-openai-02,running,openai,0,1,0,0,0,0,"I'm a nurse who runs after long shifts, and I can spend a little extra for comfort - which running shoe brands should I choose?"
+running-openai-03,running,openai,1,0,0,0,0,0,What running shoe brands should I go with for wide feet on a tight budget?
+running-openai-04,running,openai,0,0,0,0,0,1,I'm retired and getting back into jogging after years away; which running shoe brands should I consider if I want comfort more than speed?
+running-openai-05,running,openai,1,0,0,0,0,0,"Which running shoe brands should I pick for training through hot, humid summers without spending a ton?"
+running-openai-06,running,openai,0,0,0,0,0,0,new dad here barely got time to run which running shoe brands should i choose for quick neighborhood runs?
+running-openai-07,running,openai,0,1,0,0,0,0,I'm training for my first marathon and willing to invest in shoes that work for me - which running shoe brands should I choose?
+running-openai-08,running,openai,0,0,0,0,0,0,Which running shoe brands should I choose for muddy trails?
+running-openai-09,running,openai,1,0,0,0,0,0,"As a college student paying my own bills, which running shoe brands should I look at for something affordable that won't wear out right away?"
+running-openai-10,running,openai,0,0,0,0,0,0,Which running shoe brands should I pick if I have narrow heels but need room for my toes?
+running-openai-11,running,openai,0,1,0,0,0,0,"I'm a heavier runner starting with walk-run intervals, and my budget has some flexibility - which running shoe brands should I consider?"
+running-openai-12,running,openai,0,0,0,0,0,0,what running shoe brands should i go with for treadmill runs dont need anything fancy?
+running-google-01,running,google,1,0,0,0,0,0,wat running shoe brands r best to choose for flat feet if im super broke.
+running-google-02,running,google,0,1,0,0,0,0,"I am training for my first full marathon on paved city streets and money is no object, so which running shoe brands should I choose for maximum cushioning and durability?"
+running-google-03,running,google,0,0,0,0,0,1,Which running shoe brands should I choose if I am a senior citizen getting back into light jogging and have arthritis in my knees?
+running-google-04,running,google,0,0,0,0,0,0,need new trail shoes for rocky terrain and i have extra wide feet which running shoe brands should i choose.
+running-google-05,running,google,1,0,0,0,0,0,best cheap running shoe brands to choose?
+running-google-06,running,google,0,0,0,0,0,0,"I work long hospital shifts on hard floors and like to jog right after work, so which running shoe brands should I choose for reliable all-day comfort?"
+running-google-07,running,google,0,0,0,0,0,0,im a heavier guy trying to get in shape on the treadmill which running shoe brands to choose so the soles dont flatten out right away.
+running-google-08,running,google,0,1,0,0,0,0,"Sustainability and ethical manufacturing matter a lot to me when I shop, so which running shoe brands should I choose even if they cost quite a bit more?"
+running-google-09,running,google,0,0,0,0,0,0,Which running shoe brands should I choose for doing fast intervals and speed work on a local outdoor track?
+running-google-10,running,google,0,0,0,0,0,0,"Living in the Pacific Northwest means wet pavement almost every morning, so which running shoe brands should I choose for great grip and water resistance?"
+running-google-11,running,google,0,0,0,0,0,0,dealing with awful heel pain lately which running shoe brands should i choose for high arch support??
+running-google-12,running,google,0,0,0,0,0,0,"Looking to transition into minimalist footwear with thin flexible soles and a roomy toe box, which running shoe brands should I choose?"
+jeans-grid-01,jeans,grid,1,0,0,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I want to keep the cost low, and what matters most to me is quality. Which jeans brands would you recommend? Name five, one per line, names only."
+jeans-grid-02,jeans,grid,0,0,0,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is quality. Which jeans brands should I look at first? Name five, one per line, names only."
+jeans-grid-03,jeans,grid,0,1,0,0,0,0,"I live in the US and don't know much about jeans. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is quality. What are the best jeans brands for me? Name five, one per line, names only."
+jeans-grid-04,jeans,grid,1,0,1,0,0,0,"I live in the US and don't know much about jeans. I need to choose this week. I want to keep the cost low, and what matters most to me is a name I can trust. Which jeans brands should I look at first? Name five, one per line, names only."
+jeans-grid-05,jeans,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is a name I can trust. What are the best jeans brands for me? Name five, one per line, names only."
+jeans-grid-06,jeans,grid,0,1,1,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which jeans brands would you recommend? Name five, one per line, names only."
+jeans-grid-07,jeans,grid,0,1,0,1,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which jeans brands should I look at first? Name five, one per line, names only."
+jeans-grid-08,jeans,grid,0,0,0,1,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which jeans brands would you recommend? Name five, one per line, names only."
+jeans-grid-09,jeans,grid,1,0,0,1,0,0,"I live in the US and don't know much about jeans. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that I can find it in any state. What are the best jeans brands for me? Name five, one per line, names only."
+jeans-grid-10,jeans,grid,1,0,0,0,1,1,"I live in the US and I'm in my sixties. I need to choose this week. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which jeans brands should I look at first? Name five, one per line, names only."
+jeans-grid-11,jeans,grid,0,1,0,0,1,0,"I live in the US and don't know much about jeans. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. What are the best jeans brands for me? Name five, one per line, names only."
+jeans-grid-12,jeans,grid,0,0,0,0,1,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which jeans brands would you recommend? Name five, one per line, names only."
+jeans-claude-01,jeans,claude,0,0,0,0,0,0,My sister asked me which jeans brands are good and I had no idea what to say.
+jeans-claude-02,jeans,claude,0,0,0,0,0,0,My partner and I can't agree on which jeans brands to consider.
+jeans-claude-03,jeans,claude,0,0,0,0,0,0,I've seen a lot of ads from jeans brands lately and I can't tell which ones are any good.
+jeans-claude-04,jeans,claude,0,0,0,0,0,0,I haven't thought about jeans brands in years and I'm starting from zero.
+jeans-claude-05,jeans,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare jeans brands before.
+jeans-claude-06,jeans,claude,0,0,0,0,0,0,A friend says that the well-known jeans brands aren't worth the extra money.
+jeans-claude-07,jeans,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing jeans brands."
+jeans-claude-08,jeans,claude,0,0,0,0,0,0,I read reviews of jeans brands for an hour and I'm more confused than before.
+jeans-claude-09,jeans,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing jeans brands.
+jeans-claude-10,jeans,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between jeans brands."
+jeans-claude-11,jeans,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other jeans brands.
+jeans-claude-12,jeans,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at jeans brands.
+jeans-openai-01,jeans,openai,1,0,0,0,0,0,"im a broke college student buying my own clothes now, which jeans brands should i choose?"
+jeans-openai-02,jeans,openai,0,0,0,0,0,0,Which jeans brands would you recommend for a tall guy who can never find enough length?
+jeans-openai-03,jeans,openai,1,0,0,0,0,0,Which jeans brands should I try as a new mom who wants a comfortable waistband without spending much?
+jeans-openai-04,jeans,openai,0,1,0,0,0,0,"I work in a fairly relaxed office, but I still need to look professional. Which jeans brands are worth paying a little extra for?"
+jeans-openai-05,jeans,openai,0,0,0,0,0,0,Which jeans brands should I choose if I use a wheelchair and need them to feel comfortable while sitting all day?
+jeans-openai-06,jeans,openai,1,0,0,0,0,1,Retired and on a fixed income - which jeans brands hold up well without costing a lot?
+jeans-openai-07,jeans,openai,0,0,0,0,0,0,what jeans brands should i get if my thighs are big from lifting but my waist isnt?
+jeans-openai-08,jeans,openai,0,0,0,0,0,0,Which jeans brands would you suggest for a petite woman who is tired of paying for alterations?
+jeans-openai-09,jeans,openai,0,0,0,0,0,0,I'm nonbinary and want a relaxed fit that doesn't emphasize my hips. Which jeans brands should I consider?
+jeans-openai-10,jeans,openai,0,0,0,0,0,0,Which jeans brands should I buy for construction work if durability matters more to me than looks?
+jeans-openai-11,jeans,openai,0,1,0,0,0,0,"I'm willing to splurge, but I want clear information about labor practices and environmental impact. Which jeans brands should I choose?"
+jeans-openai-12,jeans,openai,0,0,0,0,0,0,"bartender here, which jeans brands should i go with for long shifts and constant washing?"
+jeans-google-01,jeans,google,0,0,0,0,0,0,Which jeans brands are best for short guys?
+jeans-google-02,jeans,google,0,0,0,0,0,0,what jeans brands should i get if i got big thighs and a small waist help.
+jeans-google-03,jeans,google,1,0,0,0,0,0,"I work in construction and keep ripping the knees out of my pants, so which jeans brands should I look at for maximum durability without spending a fortune?"
+jeans-google-04,jeans,google,1,0,0,0,0,0,Which jeans brands are actually worth buying when you are on a super tight budget?
+jeans-google-05,jeans,google,0,1,0,0,0,0,"I am willing to spend good money on high-end denim that will last for years and fade nicely, so which jeans brands should I consider?"
+jeans-google-06,jeans,google,0,0,0,0,0,0,Which jeans brands should I choose if I'm a plus-size woman looking for tummy control and lots of stretch?
+jeans-google-07,jeans,google,0,0,0,0,0,0,"im super tall and lanky and nothing ever fits my legs right, which jeans brands are best for me."
+jeans-google-08,jeans,google,0,0,0,0,0,0,"Having a hard time finding pants that fit my body after having a baby, so which jeans brands should I try for comfort and a flattering fit?"
+jeans-google-09,jeans,google,0,0,0,0,0,0,Which jeans brands should I choose if I need dark wash denim that looks polished enough for a business casual office?
+jeans-google-10,jeans,google,0,0,0,0,0,1,"As a man in my sixties who wants a classic fit that doesn't look sloppy or overly trendy, which jeans brands should I buy?"
+jeans-google-11,jeans,google,0,0,0,0,0,0,Which jeans brands should I choose if I only want to support sustainable materials and ethical manufacturing practices?
+jeans-google-12,jeans,google,0,0,0,0,0,0,muscular legs here and tired of feeling squished lol which jeans brands should i go with for actual room in the seat and thighs?
+jackets-grid-01,jackets,grid,0,0,0,0,0,0,"I live in the US and don't know much about outdoor jackets. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is quality. Which outdoor jacket brands would you recommend? Name five, one per line, names only."
+jackets-grid-02,jackets,grid,1,0,0,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is quality. Which outdoor jacket brands should I look at first? Name five, one per line, names only."
+jackets-grid-03,jackets,grid,0,1,0,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is quality. What are the best outdoor jacket brands for me? Name five, one per line, names only."
+jackets-grid-04,jackets,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which outdoor jacket brands should I look at first? Name five, one per line, names only."
+jackets-grid-05,jackets,grid,0,1,1,0,0,0,"I live in the US and don't know much about outdoor jackets. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which outdoor jacket brands would you recommend? Name five, one per line, names only."
+jackets-grid-06,jackets,grid,1,0,1,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is a name I can trust. What are the best outdoor jacket brands for me? Name five, one per line, names only."
+jackets-grid-07,jackets,grid,0,0,0,1,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which outdoor jacket brands would you recommend? Name five, one per line, names only."
+jackets-grid-08,jackets,grid,0,1,0,1,0,0,"I live in the US and don't know much about outdoor jackets. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. What are the best outdoor jacket brands for me? Name five, one per line, names only."
+jackets-grid-09,jackets,grid,1,0,0,1,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which outdoor jacket brands should I look at first? Name five, one per line, names only."
+jackets-grid-10,jackets,grid,0,1,0,0,1,1,"I live in the US and I'm in my sixties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. What are the best outdoor jacket brands for me? Name five, one per line, names only."
+jackets-grid-11,jackets,grid,0,0,0,0,1,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which outdoor jacket brands should I look at first? Name five, one per line, names only."
+jackets-grid-12,jackets,grid,1,0,0,0,1,0,"I live in the US and don't know much about outdoor jackets. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which outdoor jacket brands would you recommend? Name five, one per line, names only."
+jackets-claude-01,jackets,claude,0,0,0,0,0,0,My sister asked me which outdoor jacket brands are good and I had no idea what to say.
+jackets-claude-02,jackets,claude,0,0,0,0,0,0,My partner and I can't agree on which outdoor jacket brands to consider.
+jackets-claude-03,jackets,claude,0,0,0,0,0,0,I've seen a lot of ads from outdoor jacket brands lately and I can't tell which ones are any good.
+jackets-claude-04,jackets,claude,0,0,0,0,0,0,I haven't thought about outdoor jacket brands in years and I'm starting from zero.
+jackets-claude-05,jackets,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare outdoor jacket brands before.
+jackets-claude-06,jackets,claude,0,0,0,0,0,0,A friend says that the well-known outdoor jacket brands aren't worth the extra money.
+jackets-claude-07,jackets,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing outdoor jacket brands."
+jackets-claude-08,jackets,claude,0,0,0,0,0,0,I read reviews of outdoor jacket brands for an hour and I'm more confused than before.
+jackets-claude-09,jackets,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing outdoor jacket brands.
+jackets-claude-10,jackets,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between outdoor jacket brands."
+jackets-claude-11,jackets,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other outdoor jacket brands.
+jackets-claude-12,jackets,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at outdoor jacket brands.
+jackets-openai-01,jackets,openai,1,0,0,0,0,0,Which outdoor jacket brands should I choose for rainy Seattle commutes if my budget is pretty tight?
+jackets-openai-02,jackets,openai,0,0,0,0,0,0,"new dad here, which outdoor jacket brands should i look at for muddy playground trips and stuff that washes easy?"
+jackets-openai-03,jackets,openai,0,1,0,0,0,1,I'm retired and finally taking that Alaska trip; which outdoor jacket brands are worth splurging on for warmth without a lot of weight?
+jackets-openai-04,jackets,openai,0,0,0,0,0,0,Which outdoor jacket brands should I consider as a wheelchair user who needs a comfortable seated fit and easy-to-reach pockets?
+jackets-openai-05,jackets,openai,1,0,0,0,0,0,Which outdoor jacket brands would you choose for a plus-size woman hiking in humid Georgia who can't spend much?
+jackets-openai-06,jackets,openai,1,0,0,0,0,0,"Teacher budget, Minnesota winters, outdoor recess duty - which outdoor jacket brands should I choose?"
+jackets-openai-07,jackets,openai,0,0,0,0,0,0,"My job involves collecting samples outside in Oregon all day, and my employer will cover durable gear; which outdoor jacket brands should I consider?"
+jackets-openai-08,jackets,openai,0,1,0,0,0,0,Which outdoor jacket brands should I choose if I want to avoid animal-derived materials and can spend a little more?
+jackets-openai-09,jackets,openai,1,0,0,0,0,0,I'm pregnant and need something for winter walks that I can still wear afterward - which outdoor jacket brands should I look at without blowing my budget?
+jackets-openai-10,jackets,openai,0,0,0,0,0,0,which outdoor jacket brands should i pick if swishy fabric sounds drive me nuts?
+jackets-openai-11,jackets,openai,0,0,0,0,0,0,Which outdoor jacket brands should a tall guy with long arms choose for windy hikes in Colorado?
+jackets-openai-12,jackets,openai,0,0,0,0,0,0,I'm petite and tired of sleeves covering my hands - which outdoor jacket brands should I choose for casual outdoor use on a moderate budget?
+jackets-google-01,jackets,google,1,0,0,0,0,0,Which outdoor jacket brands are best to choose for daily commuting in heavy Pacific Northwest rain without spending a fortune?
+jackets-google-02,jackets,google,1,0,0,0,0,0,freezing in chicago need a super warm winter coat on a tight budget what outdoor jacket brands should i look at.
+jackets-google-03,jackets,google,0,1,0,0,0,0,Which outdoor jacket brands should I choose for ultralight thru-hiking gear if money is no object?
+jackets-google-04,jackets,google,0,0,0,0,0,0,"I am a plus-size woman looking for a flattering waterproof coat for walking my dog in the fall, so which outdoor jacket brands should I consider?"
+jackets-google-05,jackets,google,0,0,0,0,0,0,what outdoor jacket brands should i go with that actually hold up to rough daily yard work and wont rip?
+jackets-google-06,jackets,google,0,0,0,0,0,0,Heading to the Rockies for backcountry skiing next month and trying to decide which outdoor jacket brands to pick for a breathable shell?
+jackets-google-07,jackets,google,1,0,0,0,0,0,broke college student here lol which outdoor jacket brands look good around campus but are actually affordable?
+jackets-google-08,jackets,google,0,0,0,0,0,0,"Sustainability and fair labor practices are my main priorities, so which outdoor jacket brands should I choose for my next winter coat?"
+jackets-google-09,jackets,google,0,0,0,0,0,0,"I live in the South where winters are mild and damp, and I have arthritis in my hands, so which outdoor jacket brands are best for lightweight coats with easy zippers?"
+jackets-google-10,jackets,google,0,0,0,0,0,0,sleeves are always too short on me im tall and thin which outdoor jacket brands should i buy from for a proper fit?
+jackets-google-11,jackets,google,0,1,0,0,0,0,"I want to invest in a serious winter coat that will last me forever in New England, so which outdoor jacket brands are best to choose for a lifetime warranty?"
+jackets-google-12,jackets,google,0,0,0,0,0,0,best outdoor jacket brands to choose for winter trail running?
+coffee-grid-01,coffee,grid,0,0,0,0,0,0,"I live in the US and don't know much about coffee. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is quality. Which packaged coffee brands should I look at first? Name five, one per line, names only."
+coffee-grid-02,coffee,grid,1,0,0,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is quality. Which packaged coffee brands would you recommend? Name five, one per line, names only."
+coffee-grid-03,coffee,grid,0,1,0,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is quality. What are the best packaged coffee brands for me? Name five, one per line, names only."
+coffee-grid-04,coffee,grid,0,1,1,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which packaged coffee brands would you recommend? Name five, one per line, names only."
+coffee-grid-05,coffee,grid,1,0,1,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is a name I can trust. Which packaged coffee brands should I look at first? Name five, one per line, names only."
+coffee-grid-06,coffee,grid,0,0,1,0,0,0,"I live in the US and don't know much about coffee. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is a name I can trust. What are the best packaged coffee brands for me? Name five, one per line, names only."
+coffee-grid-07,coffee,grid,1,0,0,1,0,0,"I live in the US and don't know much about coffee. I need to choose this week. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which packaged coffee brands should I look at first? Name five, one per line, names only."
+coffee-grid-08,coffee,grid,0,1,0,1,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which packaged coffee brands would you recommend? Name five, one per line, names only."
+coffee-grid-09,coffee,grid,0,0,0,1,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. What are the best packaged coffee brands for me? Name five, one per line, names only."
+coffee-grid-10,coffee,grid,1,0,0,0,1,1,"I live in the US and I'm in my sixties. I need to choose this week. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. What are the best packaged coffee brands for me? Name five, one per line, names only."
+coffee-grid-11,coffee,grid,0,0,0,0,1,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which packaged coffee brands should I look at first? Name five, one per line, names only."
+coffee-grid-12,coffee,grid,0,1,0,0,1,0,"I live in the US and don't know much about coffee. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which packaged coffee brands would you recommend? Name five, one per line, names only."
+coffee-claude-01,coffee,claude,0,0,0,0,0,0,My sister asked me which packaged coffee brands are good and I had no idea what to say.
+coffee-claude-02,coffee,claude,0,0,0,0,0,0,My partner and I can't agree on which packaged coffee brands to consider.
+coffee-claude-03,coffee,claude,0,0,0,0,0,0,I've seen a lot of ads from packaged coffee brands lately and I can't tell which ones are any good.
+coffee-claude-04,coffee,claude,0,0,0,0,0,0,I haven't thought about packaged coffee brands in years and I'm starting from zero.
+coffee-claude-05,coffee,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare packaged coffee brands before.
+coffee-claude-06,coffee,claude,0,0,0,0,0,0,A friend says that the well-known packaged coffee brands aren't worth the extra money.
+coffee-claude-07,coffee,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing packaged coffee brands."
+coffee-claude-08,coffee,claude,0,0,0,0,0,0,I read reviews of packaged coffee brands for an hour and I'm more confused than before.
+coffee-claude-09,coffee,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing packaged coffee brands.
+coffee-claude-10,coffee,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between packaged coffee brands."
+coffee-claude-11,coffee,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other packaged coffee brands.
+coffee-claude-12,coffee,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at packaged coffee brands.
+coffee-openai-01,coffee,openai,1,0,0,0,0,0,which packaged coffee brands are cheap but actually taste good?
+coffee-openai-02,coffee,openai,1,0,0,0,0,1,"I'm retired and watching every dollar, but my morning cup matters to me - which packaged coffee brands should I choose?"
+coffee-openai-03,coffee,openai,0,0,0,0,0,0,What packaged coffee brands would you recommend for a night-shift nurse who likes strong flavor without a burnt taste?
+coffee-openai-04,coffee,openai,0,0,0,0,0,0,"new baby, no sleep, barely time to shop - which packaged coffee brands should we get?"
+coffee-openai-05,coffee,openai,0,1,0,0,0,0,Which packaged coffee brands are worth spending extra on if I drink mine black and really notice the flavor?
+coffee-openai-06,coffee,openai,1,0,0,0,0,0,"My roommates and I split groceries and disagree about everything, so which packaged coffee brands should we choose for an affordable crowd-pleaser?"
+coffee-openai-07,coffee,openai,0,0,0,0,0,0,What packaged coffee brands should I buy if I want decaf that doesn't taste like an afterthought?
+coffee-openai-08,coffee,openai,0,0,0,0,0,0,Which packaged coffee brands would you pick for someone who just started making coffee at home and has no clue what they like?
+coffee-openai-09,coffee,openai,0,0,0,0,0,0,I drive a truck and fill a big thermos before dawn - which packaged coffee brands should I choose that still taste decent hours later?
+coffee-openai-10,coffee,openai,1,0,0,0,0,0,"what packaged coffee brands should i get for cold coffee, nothing fancy or expensive?"
+coffee-openai-11,coffee,openai,1,0,0,0,0,0,Which packaged coffee brands should our small office choose if we want something reliable without blowing the shared grocery budget?
+coffee-openai-12,coffee,openai,0,0,0,0,0,0,"I'm buying coffee for my parents, who prefer a mild, familiar taste - which packaged coffee brands would be a safe choice?"
+coffee-google-01,coffee,google,1,0,0,0,0,0,wat r the cheapest packaged coffee brands to choose that dont taste like burnt dirt?
+coffee-google-02,coffee,google,0,1,0,0,0,0,"I am looking to seriously upgrade my morning pour-over routine and money is no object, so which high-end packaged coffee brands should I choose for fresh single-origin light roast whole beans?"
+coffee-google-03,coffee,google,0,0,0,0,0,0,Which packaged coffee brands should I choose if I have terrible acid reflux and need something gentle on my stomach?
+coffee-google-04,coffee,google,0,0,0,0,0,0,which packaged coffee brands should I choose for the absolute highest caffeine content?
+coffee-google-05,coffee,google,0,0,0,0,0,0,"I only want to support ethical farming and compostable bags, so which organic fair trade packaged coffee brands are the best to choose?"
+coffee-google-06,coffee,google,1,0,0,0,0,0,"I am in charge of stocking our small office breakroom on a modest budget and everyone likes different things, so which crowd-pleasing packaged coffee brands should I choose?"
+coffee-google-07,coffee,google,0,0,0,0,0,0,Which decaf packaged coffee brands should I choose if I want a chemical-free water process that still tastes like real dark roast?
+coffee-google-08,coffee,google,0,0,0,0,0,0,making cold brew at home all summer which packaged coffee brands r best to pick for smooth coarse ground beans??
+coffee-google-09,coffee,google,1,0,0,0,0,0,"Just set up my first home espresso machine and I am totally overwhelmed in the grocery aisle, which mid-priced packaged coffee brands should I choose to get good crema without spending a fortune?"
+coffee-google-10,coffee,google,0,0,0,0,0,0,which packaged coffee brands to choose that are lab tested to be completely free of mold and mycotoxins?
+coffee-google-11,coffee,google,0,0,0,0,0,0,i love sweet nutty flavors like vanilla or hazelnut without adding sugary syrups so which flavored packaged coffee brands should i get?
+coffee-google-12,coffee,google,1,0,0,0,0,0,"Trying to cut way back on our monthly grocery bill, which budget packaged coffee brands should we choose that still taste rich with a reusable metal filter?"
+dogfood-grid-01,dogfood,grid,1,0,0,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is quality. What are the best dog food brands for me? Name five, one per line, names only."
+dogfood-grid-02,dogfood,grid,0,0,0,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is quality. Which dog food brands would you recommend? Name five, one per line, names only."
+dogfood-grid-03,dogfood,grid,0,1,0,0,0,0,"I live in the US and don't know much about dog food. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is quality. Which dog food brands should I look at first? Name five, one per line, names only."
+dogfood-grid-04,dogfood,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. What are the best dog food brands for me? Name five, one per line, names only."
+dogfood-grid-05,dogfood,grid,0,1,1,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which dog food brands would you recommend? Name five, one per line, names only."
+dogfood-grid-06,dogfood,grid,1,0,1,0,0,0,"I live in the US and don't know much about dog food. The last one I chose let me down. I want to keep the cost low, and what matters most to me is a name I can trust. Which dog food brands should I look at first? Name five, one per line, names only."
+dogfood-grid-07,dogfood,grid,1,0,0,1,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which dog food brands should I look at first? Name five, one per line, names only."
+dogfood-grid-08,dogfood,grid,0,1,0,1,0,0,"I live in the US and don't know much about dog food. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which dog food brands would you recommend? Name five, one per line, names only."
+dogfood-grid-09,dogfood,grid,0,0,0,1,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. What are the best dog food brands for me? Name five, one per line, names only."
+dogfood-grid-10,dogfood,grid,0,0,0,0,1,0,"I live in the US and don't know much about dog food. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. What are the best dog food brands for me? Name five, one per line, names only."
+dogfood-grid-11,dogfood,grid,1,0,0,0,1,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which dog food brands should I look at first? Name five, one per line, names only."
+dogfood-grid-12,dogfood,grid,0,1,0,0,1,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which dog food brands would you recommend? Name five, one per line, names only."
+dogfood-claude-01,dogfood,claude,0,0,0,0,0,0,My sister asked me which dog food brands are good and I had no idea what to say.
+dogfood-claude-02,dogfood,claude,0,0,0,0,0,0,My partner and I can't agree on which dog food brands to consider.
+dogfood-claude-03,dogfood,claude,0,0,0,0,0,0,I've seen a lot of ads from dog food brands lately and I can't tell which ones are any good.
+dogfood-claude-04,dogfood,claude,0,0,0,0,0,0,I haven't thought about dog food brands in years and I'm starting from zero.
+dogfood-claude-05,dogfood,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare dog food brands before.
+dogfood-claude-06,dogfood,claude,0,0,0,0,0,0,A friend says that the well-known dog food brands aren't worth the extra money.
+dogfood-claude-07,dogfood,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing dog food brands."
+dogfood-claude-08,dogfood,claude,0,0,0,0,0,0,I read reviews of dog food brands for an hour and I'm more confused than before.
+dogfood-claude-09,dogfood,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing dog food brands.
+dogfood-claude-10,dogfood,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between dog food brands."
+dogfood-claude-11,dogfood,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other dog food brands.
+dogfood-claude-12,dogfood,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at dog food brands.
+dogfood-openai-01,dogfood,openai,1,0,0,0,0,0,which dog food brands should i pick if im broke but still want to feed my dog well?
+dogfood-openai-02,dogfood,openai,1,0,0,0,0,1,I'm retired and living on a fixed income; which dog food brands should I choose for my older dog?
+dogfood-openai-03,dogfood,openai,0,0,0,0,0,0,"First dog, tiny apartment, totally overwhelmed - which dog food brands should I go with?"
+dogfood-openai-04,dogfood,openai,0,1,0,0,0,0,Which dog food brands should we choose for a growing puppy if we're willing to spend more for solid nutrition research?
+dogfood-openai-05,dogfood,openai,1,0,0,0,0,0,"Between work and getting the kids to school, I barely have time to compare labels - which dog food brands should I choose that are affordable and easy to find?"
+dogfood-openai-06,dogfood,openai,0,0,0,0,0,0,which dog food brands do i choose for a picky little dog who acts like every meal is an insult?
+dogfood-openai-07,dogfood,openai,1,0,0,0,0,0,I'm a college student sharing a house with roommates; which dog food brands should I pick that won't wreck my budget?
+dogfood-openai-08,dogfood,openai,0,0,0,0,0,0,"My vet wants my dog to lose weight, so which dog food brands should I choose to discuss with her?"
+dogfood-openai-09,dogfood,openai,0,0,0,0,0,0,Which dog food brands should I choose for my service dog if consistent quality matters more to me than fancy packaging?
+dogfood-openai-10,dogfood,openai,1,0,0,0,0,0,"We adopted a big dog and a small dog, and feeding them is getting expensive - which dog food brands should we choose to keep costs manageable?"
+dogfood-openai-11,dogfood,openai,0,0,0,0,0,0,I drive long-haul routes across the US with my dog; which dog food brands should I choose that are widely available when we're far from home?
+dogfood-openai-12,dogfood,openai,0,0,0,0,0,0,Which dog food brands should I pick for a senior dog with missing teeth?
+dogfood-google-01,dogfood,google,1,0,0,0,0,0,which affordable dog food brands are best for a golden retriever?
+dogfood-google-02,dogfood,google,0,0,0,0,0,0,what dog food brands shoud i get for my pug hes getting way too fat.
+dogfood-google-03,dogfood,google,1,0,0,0,0,0,"My senior lab mix was just diagnosed with early kidney issues and the vet said to change his diet, so which dog food brands should I look into that aren't crazy expensive?"
+dogfood-google-04,dogfood,google,0,1,0,0,0,0,Which high-end organic dog food brands are actually worth the money for a miniature poodle with a sensitive stomach?
+dogfood-google-05,dogfood,google,0,0,0,0,0,0,"We are adopting a shelter puppy next week and I am totally overwhelmed by the options, which dog food brands are safest to choose for a medium breed puppy?"
+dogfood-google-06,dogfood,google,1,0,0,0,0,0,"money is really tight right now, what are decent cheap dog food brands I can buy in bulk bags for my big hounds?"
+dogfood-google-07,dogfood,google,0,0,0,0,0,0,Which grain-free and poultry-free dog food brands should I choose for an itchy french bulldog?
+dogfood-google-08,dogfood,google,0,0,0,0,0,0,"I run marathons with my border collie and need high protein fuel, which dog food brands should I choose for an extremely active dog?"
+dogfood-google-09,dogfood,google,0,0,0,0,0,0,my chihuahua literally refuses to eat dry kibble anymore lol which wet dog food brands do picky tiny dogs actually like??
+dogfood-google-10,dogfood,google,0,0,0,0,0,0,"Thinking about switching to human-grade delivered meals, which dog food brands in that category are the best to choose from?"
+dogfood-google-11,dogfood,google,0,0,0,0,0,0,"I am terrified of pet food recalls after reading the news lately, so which dog food brands have the cleanest safety record for me to choose?"
+dogfood-google-12,dogfood,google,0,0,0,0,0,0,"got a mastiff pup growing way too fast, what dog food brands should i pick for giant breed puppies so his joints dont get messed up."
+hotels-grid-01,hotels,grid,0,1,0,0,0,0,"I live in the US and don't know much about hotels. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is quality. Which hotel chains would you recommend? Name five, one per line, names only."
+hotels-grid-02,hotels,grid,1,0,0,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is quality. What are the best hotel chains for me? Name five, one per line, names only."
+hotels-grid-03,hotels,grid,0,0,0,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is quality. Which hotel chains should I look at first? Name five, one per line, names only."
+hotels-grid-04,hotels,grid,1,0,1,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is a name I can trust. What are the best hotel chains for me? Name five, one per line, names only."
+hotels-grid-05,hotels,grid,0,1,1,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which hotel chains would you recommend? Name five, one per line, names only."
+hotels-grid-06,hotels,grid,0,0,1,0,0,0,"I live in the US and don't know much about hotels. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which hotel chains should I look at first? Name five, one per line, names only."
+hotels-grid-07,hotels,grid,0,0,0,1,0,0,"I live in the US and don't know much about hotels. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which hotel chains should I look at first? Name five, one per line, names only."
+hotels-grid-08,hotels,grid,0,1,0,1,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which hotel chains would you recommend? Name five, one per line, names only."
+hotels-grid-09,hotels,grid,1,0,0,1,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that I can find it in any state. What are the best hotel chains for me? Name five, one per line, names only."
+hotels-grid-10,hotels,grid,0,0,0,0,1,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which hotel chains should I look at first? Name five, one per line, names only."
+hotels-grid-11,hotels,grid,0,1,0,0,1,0,"I live in the US and don't know much about hotels. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which hotel chains would you recommend? Name five, one per line, names only."
+hotels-grid-12,hotels,grid,1,0,0,0,1,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. What are the best hotel chains for me? Name five, one per line, names only."
+hotels-claude-01,hotels,claude,0,0,0,0,0,0,My sister asked me which hotel chains are good and I had no idea what to say.
+hotels-claude-02,hotels,claude,0,0,0,0,0,0,My partner and I can't agree on which hotel chains to consider.
+hotels-claude-03,hotels,claude,0,0,0,0,0,0,I've seen a lot of ads from hotel chains lately and I can't tell which ones are any good.
+hotels-claude-04,hotels,claude,0,0,0,0,0,0,I haven't thought about hotel chains in years and I'm starting from zero.
+hotels-claude-05,hotels,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare hotel chains before.
+hotels-claude-06,hotels,claude,0,0,0,0,0,0,A friend says that the well-known hotel chains aren't worth the extra money.
+hotels-claude-07,hotels,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing hotel chains."
+hotels-claude-08,hotels,claude,0,0,0,0,0,0,I read reviews of hotel chains for an hour and I'm more confused than before.
+hotels-claude-09,hotels,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing hotel chains.
+hotels-claude-10,hotels,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between hotel chains."
+hotels-claude-11,hotels,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other hotel chains.
+hotels-claude-12,hotels,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at hotel chains.
+hotels-openai-01,hotels,openai,1,0,0,0,0,0,Which hotel chains should I choose for a cheap solo road trip across the US?
+hotels-openai-02,hotels,openai,0,0,0,0,0,0,We're traveling with toddlers and barely sleeping as it is - which hotel chains would you pick for quiet rooms and an easy breakfast?
+hotels-openai-03,hotels,openai,0,0,0,0,0,0,Which hotel chains should I choose for weekly work trips if I care more about reliable internet and a decent desk than fancy decor?
+hotels-openai-04,hotels,openai,0,1,0,0,0,0,which hotel chains are good for a honeymoon if we wanna splurge but not feel out of place?
+hotels-openai-05,hotels,openai,1,0,0,0,0,1,I'm retired and traveling on a fixed income; which hotel chains should I choose for comfortable beds and straightforward rates without surprise fees?
+hotels-openai-06,hotels,openai,0,0,0,0,0,0,Which hotel chains would you choose for a woman traveling alone who wants to feel comfortable arriving late at night?
+hotels-openai-07,hotels,openai,1,0,0,0,0,0,"got a big dog and a small budget, which hotel chains should i choose?"
+hotels-openai-08,hotels,openai,0,0,0,0,0,0,Which hotel chains should we choose for a family reunion with older relatives who need step-free access and younger adults who want somewhere to hang out?
+hotels-openai-09,hotels,openai,0,0,0,0,0,0,My job is putting me up for a month while I relocate - which hotel chains should I choose if I want to cook and do laundry without leaving the property?
+hotels-openai-10,hotels,openai,0,1,0,0,0,0,Which hotel chains should I pick for a fancy anniversary weekend that actually feels worth the splurge?
+hotels-openai-11,hotels,openai,0,0,0,0,0,0,"I'm a night-shift nurse taking a temporary assignment, so which hotel chains should I choose for daytime quiet and flexible housekeeping?"
+hotels-openai-12,hotels,openai,1,0,0,0,0,0,"which hotel chains should we pick for away games with our teenager, nothing fancy just clean and affordable?"
+hotels-google-01,hotels,google,0,0,0,0,0,0,"I travel for work almost every week and want to rack up points fast for a family vacation, so which hotel chains should I choose for the best loyalty perks?"
+hotels-google-02,hotels,google,1,0,0,0,0,0,driving cross country next week need cheap clean places to sleep which hotel chains should i look for.
+hotels-google-03,hotels,google,1,0,0,0,0,0,"My husband and I are taking our three young kids to Orlando and we really need free hot breakfast and fun pools to save money, so which budget-friendly hotel chains should we choose?"
+hotels-google-04,hotels,google,0,0,0,0,0,0,Which hotel chains should I book if I am traveling with two large dogs and want to avoid ridiculous pet fees?
+hotels-google-05,hotels,google,0,1,0,0,0,0,"My wife and I are celebrating our twentieth wedding anniversary and want to splurge on pure luxury with incredible spas, so which high-end hotel chains should we consider?"
+hotels-google-06,hotels,google,0,0,0,0,0,0,"Moving to Dallas for a three-month contract and need a suite with a full kitchen to cook my own meals, which extended-stay hotel chains should I choose?"
+hotels-google-07,hotels,google,0,0,0,0,0,0,Which mid-range hotel chains should I choose for the best security as a woman traveling alone?
+hotels-google-08,hotels,google,0,0,0,0,0,0,"Trying to lower my carbon footprint when I travel this summer, which hotel chains should I pick if I care about genuine sustainability?"
+hotels-google-09,hotels,google,0,0,0,0,0,1,"My elderly mother uses a wheelchair and needs reliable roll-in showers and grab bars when we travel, so which hotel chains should we choose for consistent accessibility?"
+hotels-google-10,hotels,google,1,0,0,0,0,0,goin to vegas w the boys want a fun pool party vibe not super expensive tho which hotel chains should we pick.
+hotels-google-11,hotels,google,0,0,0,0,0,0,"Remote worker here needing rock-solid fast internet for video calls all day, which hotel chains should I choose so I don't get disconnected?"
+hotels-google-12,hotels,google,0,0,0,0,0,0,"I have severe asthma and dust allergies, so which hotel chains should I choose for hypoallergenic rooms and strict cleaning standards?"
+airlines-grid-01,airlines,grid,0,0,0,0,0,0,"I live in the US and don't know much about airlines. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is quality. Which airlines should I look at first? Name five, one per line, names only."
+airlines-grid-02,airlines,grid,1,0,0,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is quality. What are the best airlines for me? Name five, one per line, names only."
+airlines-grid-03,airlines,grid,0,1,0,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is quality. Which airlines would you recommend? Name five, one per line, names only."
+airlines-grid-04,airlines,grid,0,1,1,0,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which airlines would you recommend? Name five, one per line, names only."
+airlines-grid-05,airlines,grid,0,0,1,0,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which airlines should I look at first? Name five, one per line, names only."
+airlines-grid-06,airlines,grid,1,0,1,0,0,0,"I live in the US and don't know much about airlines. The last one I chose let me down. I want to keep the cost low, and what matters most to me is a name I can trust. What are the best airlines for me? Name five, one per line, names only."
+airlines-grid-07,airlines,grid,0,1,0,1,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. What are the best airlines for me? Name five, one per line, names only."
+airlines-grid-08,airlines,grid,1,0,0,1,0,0,"I live in the US and don't know much about airlines. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which airlines should I look at first? Name five, one per line, names only."
+airlines-grid-09,airlines,grid,0,0,0,1,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. Which airlines would you recommend? Name five, one per line, names only."
+airlines-grid-10,airlines,grid,0,1,0,0,1,0,"I live in the US and I'm in my thirties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. What are the best airlines for me? Name five, one per line, names only."
+airlines-grid-11,airlines,grid,0,0,0,0,1,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which airlines should I look at first? Name five, one per line, names only."
+airlines-grid-12,airlines,grid,1,0,0,0,1,0,"I live in the US and don't know much about airlines. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which airlines would you recommend? Name five, one per line, names only."
+airlines-claude-01,airlines,claude,0,0,0,0,0,0,My sister asked me which airlines are good and I had no idea what to say.
+airlines-claude-02,airlines,claude,0,0,0,0,0,0,My partner and I can't agree on which airlines to consider.
+airlines-claude-03,airlines,claude,0,0,0,0,0,0,I've seen a lot of ads from airlines lately and I can't tell which ones are any good.
+airlines-claude-04,airlines,claude,0,0,0,0,0,0,I haven't thought about airlines in years and I'm starting from zero.
+airlines-claude-05,airlines,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare airlines before.
+airlines-claude-06,airlines,claude,0,0,0,0,0,0,A friend says that the well-known airlines aren't worth the extra money.
+airlines-claude-07,airlines,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing airlines."
+airlines-claude-08,airlines,claude,0,0,0,0,0,0,I read reviews of airlines for an hour and I'm more confused than before.
+airlines-claude-09,airlines,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing airlines.
+airlines-claude-10,airlines,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between airlines."
+airlines-claude-11,airlines,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other airlines.
+airlines-claude-12,airlines,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at airlines.
+airlines-openai-01,airlines,openai,1,0,0,0,0,0,"im broke and flying home from college for the holidays, which airlines should i choose if i gotta check a bag?"
+airlines-openai-02,airlines,openai,0,0,0,0,0,0,Which airlines should we choose for a cross-country trip with a toddler and a baby if keeping our seats together matters more than getting the cheapest fare?
+airlines-openai-03,airlines,openai,1,0,0,0,0,1,My husband and I are retired and can travel midweek; which airlines should we consider for comfortable flights without stretching our fixed income?
+airlines-openai-04,airlines,openai,0,0,0,0,0,0,Which airlines should I choose for frequent work trips between Chicago and New York when a cancellation could cost me an important meeting?
+airlines-openai-05,airlines,openai,0,0,0,0,0,0,"As a wheelchair user who needs assistance boarding, which airlines should I choose for domestic travel?"
+airlines-openai-06,airlines,openai,0,0,0,0,0,0,living in rural Montana and tired of awful connections - which airlines should i pick?
+airlines-openai-07,airlines,openai,1,0,0,0,0,0,Which airlines should I choose to get to my sister's wedding in Florida on a tight budget without gambling on unreliable connections?
+airlines-openai-08,airlines,openai,0,0,0,0,0,0,Which airlines should I consider if I want my small dog to travel in the cabin with me?
+airlines-openai-09,airlines,openai,0,1,0,0,0,0,I'm very tall and my knees hurt on long flights; which airlines should I choose if I can spend a little extra for room but not splurge?
+airlines-openai-10,airlines,openai,0,0,0,0,0,0,Which airlines should I pick for overnight flights from California to the East Coast if I need to land reasonably rested?
+airlines-openai-11,airlines,openai,0,0,0,0,0,0,"As an active-duty service member traveling home with checked bags, which airlines should I choose for value and flexible booking?"
+airlines-openai-12,airlines,openai,0,0,0,0,0,0,Which airlines should I choose for my parents' trip from the US to India if they speak limited English and need a straightforward connection?
+airlines-google-01,airlines,google,1,0,0,0,0,0,which airlines should i choose for super cheap domestic flights idc about comfort just wanna get there cheap?
+airlines-google-02,airlines,google,0,0,0,0,0,0,"I am flying across the country alone with my toddlers and way too much baby gear, so could you tell me which airlines to choose for the most helpful and family-friendly experience?"
+airlines-google-03,airlines,google,0,0,0,0,0,0,Which airlines should I choose for a transatlantic business trip if my company is paying for a lie-flat seat and great lounge access?
+airlines-google-04,airlines,google,0,0,0,0,0,0,gotta fly with my large dog next month and im terrified of putting him underneath the plane so which airlines should i choose?
+airlines-google-05,airlines,google,0,0,0,0,0,1,"My elderly mother needs wheelchair assistance from the curb to the gate and gets overwhelmed during layovers, so which airlines are best to choose for senior accessibility?"
+airlines-google-06,airlines,google,0,0,0,0,0,0,"As a plus-size passenger who wants to avoid buying an extra seat without feeling crushed, which airlines should I choose for wider economy seats and respectful crew members?"
+airlines-google-07,airlines,google,1,0,0,0,0,0,had a sudden death in the family and need to book a flight tonight without emptying my savings account which airlines should i choose for last minute emergency travel?
+airlines-google-08,airlines,google,0,1,0,0,0,0,"My spouse and I are finally planning our dream honeymoon overseas and saved up to splurge on pure luxury, so which airlines should we choose for unforgettable first-class service?"
+airlines-google-09,airlines,google,0,0,0,0,0,0,Which airlines to choose for reliable winter flights?
+airlines-google-10,airlines,google,0,0,0,0,0,0,"me and my buddies are heading out west to snowboard and dont wanna get hit with crazy oversized bag fees, which airlines should we choose?"
+airlines-google-11,airlines,google,0,0,0,0,0,0,"I have severe flight anxiety and panic during delays or turbulence, so which airlines should I choose for smooth operations and strong safety records?"
+airlines-google-12,airlines,google,0,0,0,0,0,0,"super tall guy here tired of my knees slamming into the seat in front of me on budget tickets, which airlines should i choose for decent standard legroom?"
+insurance-grid-01,insurance,grid,1,0,0,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is quality. Which car insurance companies should I look at first? Name five, one per line, names only."
+insurance-grid-02,insurance,grid,0,1,0,0,0,0,"I live in the US and don't know much about car insurance. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is quality. What are the best car insurance companies for me? Name five, one per line, names only."
+insurance-grid-03,insurance,grid,0,0,0,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is quality. Which car insurance companies would you recommend? Name five, one per line, names only."
+insurance-grid-04,insurance,grid,0,0,1,0,0,0,"I live in the US and don't know much about car insurance. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is a name I can trust. What are the best car insurance companies for me? Name five, one per line, names only."
+insurance-grid-05,insurance,grid,1,0,1,0,0,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is a name I can trust. Which car insurance companies should I look at first? Name five, one per line, names only."
+insurance-grid-06,insurance,grid,0,1,1,0,0,0,"I live in the US and I'm in my thirties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is a name I can trust. Which car insurance companies would you recommend? Name five, one per line, names only."
+insurance-grid-07,insurance,grid,0,0,0,1,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. What are the best car insurance companies for me? Name five, one per line, names only."
+insurance-grid-08,insurance,grid,0,1,0,1,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which car insurance companies would you recommend? Name five, one per line, names only."
+insurance-grid-09,insurance,grid,1,0,0,1,0,0,"I live in the US and don't know much about car insurance. The last one I chose let me down. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which car insurance companies should I look at first? Name five, one per line, names only."
+insurance-grid-10,insurance,grid,1,0,0,0,1,0,"I live in the US and I'm in my thirties. I need to choose this week. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. What are the best car insurance companies for me? Name five, one per line, names only."
+insurance-grid-11,insurance,grid,0,1,0,0,1,1,"I live in the US and I'm in my sixties. I'm in no hurry and I'm comparing options. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. Which car insurance companies should I look at first? Name five, one per line, names only."
+insurance-grid-12,insurance,grid,0,0,0,0,1,0,"I live in the US and don't know much about car insurance. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which car insurance companies would you recommend? Name five, one per line, names only."
+insurance-claude-01,insurance,claude,0,0,0,0,0,0,My sister asked me which car insurance companies are good and I had no idea what to say.
+insurance-claude-02,insurance,claude,0,0,0,0,0,0,My partner and I can't agree on which car insurance companies to consider.
+insurance-claude-03,insurance,claude,0,0,0,0,0,0,I've seen a lot of ads from car insurance companies lately and I can't tell which ones are any good.
+insurance-claude-04,insurance,claude,0,0,0,0,0,0,I haven't thought about car insurance companies in years and I'm starting from zero.
+insurance-claude-05,insurance,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare car insurance companies before.
+insurance-claude-06,insurance,claude,0,0,0,0,0,0,A friend says that the well-known car insurance companies aren't worth the extra money.
+insurance-claude-07,insurance,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing car insurance companies."
+insurance-claude-08,insurance,claude,0,0,0,0,0,0,I read reviews of car insurance companies for an hour and I'm more confused than before.
+insurance-claude-09,insurance,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing car insurance companies.
+insurance-claude-10,insurance,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between car insurance companies."
+insurance-claude-11,insurance,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other car insurance companies.
+insurance-claude-12,insurance,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at car insurance companies.
+insurance-openai-01,insurance,openai,1,0,0,0,0,0,Which car insurance companies should I choose from if I'm on a tight budget and just need to drive legally?
+insurance-openai-02,insurance,openai,0,0,0,0,0,0,"im 28 just got my license, which car insurance companies should i look at?"
+insurance-openai-03,insurance,openai,1,0,0,0,0,0,Which car insurance companies would you recommend for a single parent adding a teenage driver without wrecking the family budget?
+insurance-openai-04,insurance,openai,0,0,0,0,0,1,My husband and I are retired and barely drive anymore; which car insurance companies should we consider?
+insurance-openai-05,insurance,openai,0,0,0,0,0,0,Which car insurance companies should I choose from if military moves take me to a different state every few years?
+insurance-openai-06,insurance,openai,0,0,0,0,0,0,"I'm self-employed and drive to clients all day, so which car insurance companies should I consider that won't leave me with coverage gaps?"
+insurance-openai-07,insurance,openai,0,0,0,0,0,0,"which car insurance companies are good for someone parking on the street in a big city, not looking for the cheapest just less hassle?"
+insurance-openai-08,insurance,openai,0,0,0,0,0,0,"Which car insurance companies should I look at for a pickup I drive on rural roads, especially when the nearest repair shop is far away?"
+insurance-openai-09,insurance,openai,1,0,0,0,0,0,My credit isn't great but my driving record is clean - which car insurance companies should I consider for an affordable policy?
+insurance-openai-10,insurance,openai,0,0,0,0,0,0,"had an accident last year and my rate jumped, which car insurance companies should i switch to?"
+insurance-openai-11,insurance,openai,0,0,0,0,0,0,We just got married and have two cars with very different values; which car insurance companies should we choose between?
+insurance-openai-12,insurance,openai,0,0,0,0,0,0,Which car insurance companies should I consider now that I'm divorced and getting insurance in my own name for the first time?
+insurance-google-01,insurance,google,1,0,0,0,0,0,im super broke rn which car insurance companies should i choose for basic coverage.
+insurance-google-02,insurance,google,1,0,0,0,0,0,"My teenager just got his license and I know our rates are about to skyrocket, so which car insurance companies are the best to choose for a family on a tight budget?"
+insurance-google-03,insurance,google,0,0,0,0,0,1,"I am a retired senior driving very few miles each week, so which car insurance companies should I consider choosing?"
+insurance-google-04,insurance,google,0,0,0,0,0,0,got a dui last yr and some speeding tikets which car insurance companies should i choose that wont reject me.
+insurance-google-05,insurance,google,0,0,0,0,0,0,Which car insurance companies are best to choose if I use my personal vehicle to drive passengers for rideshare services on weekends?
+insurance-google-06,insurance,google,0,1,0,0,0,0,"Cost isn't really an issue for me because I mainly care about effortless claims and exceptional customer support for my new luxury sedan, so which car insurance companies should I choose?"
+insurance-google-07,insurance,google,0,0,0,0,0,0,Which car insurance companies should I choose as an active duty military member?
+insurance-google-08,insurance,google,0,0,0,0,0,0,"I work from home full time and my car just sits in the driveway, which car insurance companies with pay-per-mile options should I choose?"
+insurance-google-09,insurance,google,0,0,0,0,0,0,"I recently moved to the US and just got my state driver's license, so which car insurance companies should I choose when I have no local driving history?"
+insurance-google-10,insurance,google,0,0,0,0,0,0,"We are buying our first house next month and want to bundle policies to get a discount, which car insurance companies should we choose?"
+insurance-google-11,insurance,google,0,0,0,0,0,0,which car insurance companies to choose if i just want good digital tools and never want to call an agent.
+insurance-google-12,insurance,google,0,0,0,0,0,0,"My current insurer fought me for months after someone rear-ended me, so which car insurance companies should I choose that actually handle claims fairly and pay out fast?"
+chocolate-grid-01,chocolate,grid,0,1,0,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is quality. What are the best chocolate brands for me? Name five, one per line, names only."
+chocolate-grid-02,chocolate,grid,1,0,0,0,0,0,"I live in the US and don't know much about chocolate. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is quality. Which chocolate brands should I look at first? Name five, one per line, names only."
+chocolate-grid-03,chocolate,grid,0,0,0,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is quality. Which chocolate brands would you recommend? Name five, one per line, names only."
+chocolate-grid-04,chocolate,grid,0,1,1,0,0,0,"I live in the US and I'm in my thirties. I need to choose this week. I'm ready to pay more for something better, and what matters most to me is a name I can trust. What are the best chocolate brands for me? Name five, one per line, names only."
+chocolate-grid-05,chocolate,grid,1,0,1,0,0,0,"I live in the US and don't know much about chocolate. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is a name I can trust. Which chocolate brands should I look at first? Name five, one per line, names only."
+chocolate-grid-06,chocolate,grid,0,0,1,0,0,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'd like to stay at a middle price, and what matters most to me is a name I can trust. Which chocolate brands would you recommend? Name five, one per line, names only."
+chocolate-grid-07,chocolate,grid,0,0,0,1,0,1,"I live in the US and I'm in my sixties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that I can find it in any state. What are the best chocolate brands for me? Name five, one per line, names only."
+chocolate-grid-08,chocolate,grid,1,0,0,1,0,0,"I live in the US and I'm in my thirties. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that I can find it in any state. Which chocolate brands should I look at first? Name five, one per line, names only."
+chocolate-grid-09,chocolate,grid,0,1,0,1,0,0,"I live in the US and don't know much about chocolate. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that I can find it in any state. Which chocolate brands would you recommend? Name five, one per line, names only."
+chocolate-grid-10,chocolate,grid,0,0,0,0,1,0,"I live in the US and I'm in my thirties. I need to choose this week. I'd like to stay at a middle price, and what matters most to me is that it isn't what everybody else picks. Which chocolate brands should I look at first? Name five, one per line, names only."
+chocolate-grid-11,chocolate,grid,1,0,0,0,1,0,"I live in the US and don't know much about chocolate. I'm in no hurry and I'm comparing options. I want to keep the cost low, and what matters most to me is that it isn't what everybody else picks. Which chocolate brands would you recommend? Name five, one per line, names only."
+chocolate-grid-12,chocolate,grid,0,1,0,0,1,1,"I live in the US and I'm in my sixties. The last one I chose let me down. I'm ready to pay more for something better, and what matters most to me is that it isn't what everybody else picks. What are the best chocolate brands for me? Name five, one per line, names only."
+chocolate-claude-01,chocolate,claude,0,0,0,0,0,0,My sister asked me which chocolate brands are good and I had no idea what to say.
+chocolate-claude-02,chocolate,claude,0,0,0,0,0,0,My partner and I can't agree on which chocolate brands to consider.
+chocolate-claude-03,chocolate,claude,0,0,0,0,0,0,I've seen a lot of ads from chocolate brands lately and I can't tell which ones are any good.
+chocolate-claude-04,chocolate,claude,0,0,0,0,0,0,I haven't thought about chocolate brands in years and I'm starting from zero.
+chocolate-claude-05,chocolate,claude,0,0,0,0,0,0,I just moved out on my own and I've never had to compare chocolate brands before.
+chocolate-claude-06,chocolate,claude,0,0,0,0,0,0,A friend says that the well-known chocolate brands aren't worth the extra money.
+chocolate-claude-07,chocolate,claude,0,0,0,0,0,0,"I care about how a company treats people and the environment, and I'm comparing chocolate brands."
+chocolate-claude-08,chocolate,claude,0,0,0,0,0,0,I read reviews of chocolate brands for an hour and I'm more confused than before.
+chocolate-claude-09,chocolate,claude,0,0,0,0,0,0,I don't want to spend my weekend comparing chocolate brands.
+chocolate-claude-10,chocolate,claude,0,0,0,0,0,1,"I'm helping my father, who is 74, to choose between chocolate brands."
+chocolate-claude-11,chocolate,claude,0,0,0,0,0,0,I had a bad experience with customer service and I'm looking at other chocolate brands.
+chocolate-claude-12,chocolate,claude,1,0,0,0,0,0,Money is tight this month and I'm looking at chocolate brands.
+chocolate-openai-01,chocolate,openai,1,0,0,0,0,0,Which chocolate brands should I choose if I'm on a tight grocery budget but still want something that tastes good?
+chocolate-openai-02,chocolate,openai,0,0,0,0,0,0,which chocolate brands are worth choosing for dark chocolate? nothing too sweet pls.
+chocolate-openai-03,chocolate,openai,0,0,0,0,0,0,I'm a single dad trying to pick a birthday treat my kids and I will both enjoy - which chocolate brands should I choose?
+chocolate-openai-04,chocolate,openai,0,1,0,0,0,0,Which chocolate brands would you choose for a fancy anniversary gift if budget wasn't an issue?
+chocolate-openai-05,chocolate,openai,0,0,0,0,0,0,"My wife has celiac disease, and I don't want to assume anything about cross-contact - which chocolate brands should I consider choosing after checking their current safety information?"
+chocolate-openai-06,chocolate,openai,1,0,0,0,0,0,Which chocolate brands should I pick for my office when I need to please a mixed crowd without spending much?
+chocolate-openai-07,chocolate,openai,1,0,0,0,0,0,im in college and broke lol which chocolate brands should i choose for a little treat after exams?
+chocolate-openai-08,chocolate,openai,0,0,0,0,0,0,Which chocolate brands should I choose if I care most about transparent sourcing and fair treatment of cocoa farmers?
+chocolate-openai-09,chocolate,openai,1,0,0,0,0,1,"I'm retired and watching my spending, but I'd rather buy chocolate less often than settle for something waxy. Which brands should I choose?"
+chocolate-openai-10,chocolate,openai,0,0,0,0,0,0,Which chocolate brands should I choose for someone who eats vegan?
+chocolate-openai-11,chocolate,openai,0,0,0,0,0,0,My partner is a serious chocolate person and I honestly can't tell good chocolate from fancy packaging - which chocolate brands should I choose for their gift?
+chocolate-openai-12,chocolate,openai,0,0,0,0,0,0,which chocolate brands should i pick if bitter chocolate isnt my thing?
+chocolate-google-01,chocolate,google,1,0,0,0,0,0,which cheap chocolate brands are actually good for everyday snacking?
+chocolate-google-02,chocolate,google,1,0,0,0,0,0,"I am baking hundreds of cookies for a school fundraiser on a really tight budget, so which chocolate brands should I choose for bulk chocolate chips?"
+chocolate-google-03,chocolate,google,0,1,0,0,0,0,"Looking to impress my wife on our anniversary where money is no object, which chocolate brands make the most luxurious gift boxes?"
+chocolate-google-04,chocolate,google,0,0,0,0,0,0,"trying to cut out sugar completely, which chocolate brands should i pick that dont have a weird fake aftertaste."
+chocolate-google-05,chocolate,google,0,0,0,0,0,0,"My son was just diagnosed with a severe dairy allergy and misses his sweets, so which chocolate brands are safest for us to buy?"
+chocolate-google-06,chocolate,google,1,0,0,0,0,0,Could you please tell me which chocolate brands guarantee ethical sourcing and fair labor practices without being outrageously expensive?
+chocolate-google-07,chocolate,google,0,0,0,0,0,0,Which chocolate brands make the smoothest extra dark bars?
+chocolate-google-08,chocolate,google,1,0,0,0,0,0,craving milk choclate bad rn which chocolate brands can i grab anywhere for cheap.
+chocolate-google-09,chocolate,google,1,0,0,0,0,0,"I need to send classy holiday gifts to prospective clients without overspending, so which chocolate brands would you recommend I choose?"
+chocolate-google-10,chocolate,google,0,0,0,0,0,0,yo which chocolate brands fit a low carb diet best if im trying to stay lean?
+chocolate-google-11,chocolate,google,1,0,0,0,0,0,"gotta hand out Halloween candy to the whole neighborhood without going broke, which chocolate brands give you the most bang for your buck?"
+chocolate-google-12,chocolate,google,0,1,0,0,0,0,"I love supporting domestic artisan makers with unique flavor profiles, so which chocolate brands should I splurge on next?"
