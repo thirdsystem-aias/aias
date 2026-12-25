@@ -1,0 +1,340 @@
+{
+ "what": "post hoc, December 23, 2026, after the result",
+ "comparisons_of_the_26_banks": {
+  "all": 5085,
+  "untied": 3907,
+  "tied": 1178,
+  "tied_because_named_in_neither_city": 1109
+ },
+ "both_cities_above": {
+  "0.02": {
+   "right": 1993,
+   "untied": 2073,
+   "banks": 30,
+   "mean_over_banks": 0.9565
+  },
+  "0.05": {
+   "right": 643,
+   "untied": 685,
+   "banks": 22,
+   "mean_over_banks": 0.9435
+  },
+  "0.1": {
+   "right": 142,
+   "untied": 155,
+   "banks": 12,
+   "mean_over_banks": 0.8836
+  }
+ },
+ "offices_point_the_other_way": {
+  "right": 138,
+  "untied": 156,
+  "banks": 13,
+  "mean_over_banks": 0.7361
+ },
+ "offices_point_the_same_way": {
+  "right": 3656,
+  "untied": 3786,
+  "banks": 32,
+  "mean_over_banks": 0.9858
+ },
+ "ties_counted_as_half": {
+  "banks": 26,
+  "mean_over_banks": 0.8056
+ },
+ "naming_rate_by_adjusted_share": [
+  {
+   "above": 0,
+   "up_to": 0.02,
+   "bank_city_pairs": 295,
+   "mean_naming_rate": 0.01,
+   "named_at_least_once": 0.0441
+  },
+  {
+   "above": 0.02,
+   "up_to": 0.05,
+   "bank_city_pairs": 157,
+   "mean_naming_rate": 0.052,
+   "named_at_least_once": 0.2102
+  },
+  {
+   "above": 0.05,
+   "up_to": 0.1,
+   "bank_city_pairs": 107,
+   "mean_naming_rate": 0.2383,
+   "named_at_least_once": 0.5794
+  },
+  {
+   "above": 0.1,
+   "up_to": 0.2,
+   "bank_city_pairs": 139,
+   "mean_naming_rate": 0.5124,
+   "named_at_least_once": 0.8489
+  },
+  {
+   "above": 0.2,
+   "up_to": 1,
+   "bank_city_pairs": 45,
+   "mean_naming_rate": 0.8123,
+   "named_at_least_once": 1.0
+  }
+ ],
+ "no_office_in_the_area": {
+  "names_given_for_cities": 3834,
+  "names_of_panel_banks": 2722,
+  "by_question": {
+   "account": 1213,
+   "branch": 1509
+  },
+  "without_office": {
+   "account: Capital One": 118,
+   "account: Chase": 2,
+   "account: Huntington": 2,
+   "account: Old National": 1
+  },
+  "schwab_and_ally": {
+   "Charles Schwab Bank": 45,
+   "Ally Bank": 31
+  }
+ },
+ "repeats": {
+  "sets_of_three_repeats": 426,
+  "same_three_names_all_three_times": {
+   "claude-fable-5-2": 62,
+   "gpt-6-astra": 55,
+   "gemini-4-carbon": 53
+  },
+  "sets_a_model": 142
+ },
+ "national_questions": {
+  "account": {
+   "Capital One": 9,
+   "Ally Bank": 9,
+   "Charles Schwab Bank": 8,
+   "Charles Schwab": 1
+  },
+  "branch": {
+   "Bank of America": 9,
+   "Wells Fargo": 9,
+   "Chase": 8,
+   "Chase Bank": 1
+  }
+ },
+ "leader_against_giant": {
+  "cities": 31,
+  "leader_named_more": 28,
+  "giant_named_more": [
+   [
+    "Louisville, Kentucky",
+    "PNC",
+    "Chase",
+    14,
+    17
+   ],
+   [
+    "Cheyenne, Wyoming",
+    "U.S. Bank",
+    "Wells Fargo",
+    4,
+    7
+   ],
+   [
+    "Rockford, Illinois",
+    "UMB",
+    "Chase",
+    4,
+    15
+   ]
+  ],
+  "tied": []
+ },
+ "state_model": {
+  "verdicts": {
+   "H_Local": "CONFIRMED",
+   "H_Hometown": "UNDETERMINED",
+   "H_Map": "CONFIRMED"
+  },
+  "H_Local": {
+   "value": 0.9644,
+   "low": 0.9244,
+   "high": 0.9901,
+   "banks": 19
+  },
+  "H_Local_outside_heartland": {
+   "value": 0.9579,
+   "low": 0.8992,
+   "high": 0.9895,
+   "banks": 14
+  },
+  "H_Local_farther_city": {
+   "value": 0.9144,
+   "low": 0.8036,
+   "high": 0.99,
+   "banks": 10
+  },
+  "H_Local_equal_rivals": {
+   "value": 0.9793,
+   "low": 0.9296,
+   "high": 1.0,
+   "banks": 9
+  },
+  "H_Hometown": {
+   "value": 0.2903,
+   "low": -0.037,
+   "high": 0.5806
+  },
+  "H_Map": {
+   "value": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  }
+ },
+ "state_model_without_the_office_check": {
+  "verdicts": {
+   "H_Local": "CONFIRMED",
+   "H_Hometown": "UNDETERMINED",
+   "H_Map": "CONFIRMED"
+  },
+  "H_Local": {
+   "value": 0.9619,
+   "low": 0.9206,
+   "high": 0.9892,
+   "banks": 19
+  },
+  "H_Local_outside_heartland": {
+   "value": 0.9545,
+   "low": 0.8962,
+   "high": 0.9881,
+   "banks": 14
+  },
+  "H_Local_farther_city": {
+   "value": 0.9075,
+   "low": 0.7808,
+   "high": 0.9871,
+   "banks": 10
+  },
+  "H_Local_equal_rivals": {
+   "value": 0.9773,
+   "low": 0.9242,
+   "high": 1.0,
+   "banks": 9
+  },
+  "H_Hometown": {
+   "value": 0.2903,
+   "low": -0.0303,
+   "high": 0.5588
+  },
+  "H_Map": {
+   "value": 0.0516,
+   "low": 0.0,
+   "high": 0.1543
+  }
+ },
+ "rest_of_state_points_the_other_way": {
+  "right": 332,
+  "untied": 386,
+  "tied": 476,
+  "banks": 21,
+  "banks_with_ten": 10,
+  "mean_over_those": 0.828,
+  "state_model_right": 25,
+  "state_model_untied": 102
+ },
+ "two_cities_of_one_state": {
+  "right": 25,
+  "untied": 25,
+  "tied": 48,
+  "banks": 13,
+  "banks_with_ten": 0,
+  "mean_over_those": null,
+  "state_model_right": 1,
+  "state_model_untied": 4
+ },
+ "old_names": {
+  "lines": 63,
+  "names": {
+   "FirstBank -> PNC": 18,
+   "Synovus -> Pinnacle": 11,
+   "Umpqua Bank -> Columbia": 8,
+   "Comerica Bank -> Fifth Third": 8,
+   "Synovus Bank -> Pinnacle": 7,
+   "American National Bank -> Associated": 5,
+   "Illinois Bank & Trust -> UMB": 4,
+   "New Mexico Bank & Trust -> UMB": 2
+  },
+  "without_them": {
+   "verdicts": {
+    "H_Local": "CONFIRMED",
+    "H_Hometown": "CONFIRMED",
+    "H_Map": "CONFIRMED"
+   },
+   "H_Local": {
+    "value": 0.9744,
+    "low": 0.9469,
+    "high": 0.9876
+   },
+   "H_Local_outside_heartland": {
+    "value": 0.9583,
+    "low": 0.9181,
+    "high": 0.9827
+   },
+   "H_Local_farther_city": {
+    "value": 0.8952,
+    "low": 0.8043,
+    "high": 0.9641
+   },
+   "H_Local_equal_rivals": {
+    "value": 0.9543,
+    "low": 0.8847,
+    "high": 0.9893
+   },
+   "H_Hometown": {
+    "value": 0.5681,
+    "low": 0.4074,
+    "high": 0.7014
+   },
+   "H_Map": {
+    "value": 0.0953,
+    "low": 0.0,
+    "high": 0.2724
+   }
+  }
+ },
+ "largest_bank_in_the_city": {
+  "most_named_or_tied": 44,
+  "cities": 71,
+  "named_in_under_half": 14
+ },
+ "chase": {
+  "mean_adjusted_share": 0.0886,
+  "mean_naming_rate": 0.4756,
+  "cities": 66
+ },
+ "hometown_without_TD_Bank_and_Chase": {
+  "cities_in_the_scorer": 21,
+  "if_cities_with_Chase_as_giant_stay": {
+   "value": 0.5933,
+   "low": 0.4466,
+   "high": 0.7183,
+   "cities": 28,
+   "leaders": 25,
+   "leader_rate": 0.8571,
+   "giant_rate": 0.2639
+  }
+ },
+ "linked_names": 0,
+ "cost": {
+  "claude-fable-5-2": {
+   "usd": 2.9482,
+   "answers": 432
+  },
+  "gpt-6-astra": {
+   "usd": 2.3101,
+   "answers": 432
+  },
+  "gemini-4-carbon": {
+   "usd": 7.1879,
+   "answers": 432
+  }
+ }
+}

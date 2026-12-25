@@ -172,3 +172,11 @@ All three tests would read CONFIRMED in every run. First Citizens leads none of 
 None of the 1,296 answers names Coinbase or Bastion among its first three names (`data/v71_coded.csv`).
 
 **Added to the paper's Declarations:** "Three consumer money products carry Samsung's name. An agency directory lists First Citizens Bank as a client of McKinney and Attention Arc, agencies of Cheil Worldwide, since 2025. Cheil's North American page lists Flagstar Bank among its brands, without a date. The list is not exhaustive, since agency work is not always public."
+
+## Entry 9 (after the result, 2026-12-25)
+
+**The short statement.** Entry 8 quotes sentences "Added to the paper's Declarations". The author decided on December 24, 2026 that the paper prints his own statement in their place, word for word. Since December 25, 2026 it ends its second sentence as in the paper of v0.75, because the registration marks brands with a tie: "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research." The paper points to Entry 8 for the brands, the sources and the figures without them, and says in one line each that the registered text is wrong about the number of money products and about M&T being the only current bank with agency work. The marks in the table of brands stay.
+
+**A source described wrongly.** Section 1 of the pre-registration says that a study in Australia found smaller banks named more than their deposits suggest. The article (IT Brief Australia, December 1, 2026) says that the four largest banks appeared in 69% to 76% of the answers and hold 72% of household deposits. Smaller banks did better on a score of the strength of the recommendation. The paper corrects this. The locked text stays as it is.
+
+**Effect on the registered verdicts:** none.

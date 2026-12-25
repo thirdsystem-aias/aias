@@ -1,0 +1,227 @@
+{
+ "source": "commit dabd3197",
+ "banks": 48,
+ "cities": 71,
+ "answers_per_city": [
+  18
+ ],
+ "26 banks of H1": {
+  "banks": 26,
+  "comparisons": 5085,
+  "untied": 3907,
+  "ties": 1178,
+  "without_ties": 0.979,
+  "without_ties_ci": [
+   0.9598,
+   0.9902
+  ],
+  "ties_as_half": 0.8056,
+  "ties_as_half_ci": [
+   0.7694,
+   0.8403
+  ]
+ },
+ "all banks": {
+  "banks": 48,
+  "comparisons": 5665,
+  "untied": 3947,
+  "ties": 1718,
+  "without_ties": 0.976,
+  "without_ties_ci": [
+   0.947,
+   0.9901
+  ],
+  "ties_as_half": 0.6862,
+  "ties_as_half_ci": [
+   0.6617,
+   0.7162
+  ]
+ },
+ "22 banks left out": {
+  "banks": 22,
+  "comparisons": 580,
+  "untied": 40,
+  "ties": 540,
+  "without_ties": 0.963,
+  "without_ties_ci": [
+   NaN,
+   NaN
+  ],
+  "ties_as_half": 0.5452,
+  "ties_as_half_ci": [
+   0.5052,
+   0.5806
+  ]
+ },
+ "all comparisons pooled over the 48 banks, ties as half": 0.8221,
+ "never named in a city where they have an office": {
+  "count": 16,
+  "banks": {
+   "Woodforest": {
+    "cities": 23,
+    "largest_share": 0.0109,
+    "named_anywhere": 0
+   },
+   "Northern Trust": {
+    "cities": 20,
+    "largest_share": 0.0121,
+    "named_anywhere": 0
+   },
+   "Sunflower": {
+    "cities": 10,
+    "largest_share": 0.0267,
+    "named_anywhere": 0
+   },
+   "Flagstar": {
+    "cities": 10,
+    "largest_share": 0.0842,
+    "named_anywhere": 0
+   },
+   "Cathay": {
+    "cities": 8,
+    "largest_share": 0.0197,
+    "named_anywhere": 0
+   },
+   "City National": {
+    "cities": 7,
+    "largest_share": 0.0321,
+    "named_anywhere": 0
+   },
+   "WesBanco": {
+    "cities": 7,
+    "largest_share": 0.0621,
+    "named_anywhere": 0
+   },
+   "Renasant": {
+    "cities": 7,
+    "largest_share": 0.0233,
+    "named_anywhere": 0
+   },
+   "Fulton": {
+    "cities": 7,
+    "largest_share": 0.0244,
+    "named_anywhere": 0
+   },
+   "United Community": {
+    "cities": 7,
+    "largest_share": 0.0244,
+    "named_anywhere": 0
+   },
+   "Bank of Hope": {
+    "cities": 7,
+    "largest_share": 0.0472,
+    "named_anywhere": 0
+   },
+   "HSBC": {
+    "cities": 6,
+    "largest_share": 0.0366,
+    "named_anywhere": 0
+   },
+   "ServisFirst": {
+    "cities": 7,
+    "largest_share": 0.1112,
+    "named_anywhere": 0
+   },
+   "East West": {
+    "cities": 7,
+    "largest_share": 0.0553,
+    "named_anywhere": 0
+   },
+   "Busey": {
+    "cities": 7,
+    "largest_share": 0.0377,
+    "named_anywhere": 0
+   },
+   "Valley": {
+    "cities": 6,
+    "largest_share": 0.095,
+    "named_anywhere": 0
+   }
+  }
+ },
+ "left out of H1": [
+  "Woodforest",
+  "Northern Trust",
+  "Old National",
+  "Sunflower",
+  "Flagstar",
+  "Columbia",
+  "Bank OZK",
+  "Citi",
+  "Cathay",
+  "City National",
+  "WesBanco",
+  "Renasant",
+  "Fulton",
+  "United Community",
+  "FNB",
+  "Bank of Hope",
+  "Capital One",
+  "HSBC",
+  "ServisFirst",
+  "East West",
+  "Busey",
+  "Valley"
+ ],
+ "left out of H1 but named somewhere": [
+  "Old National",
+  "Columbia",
+  "Bank OZK",
+  "Citi",
+  "FNB",
+  "Capital One"
+ ],
+ "names with no office in the area": {
+  "panel_names": 2722,
+  "away": 123,
+  "by": {
+   "account: Capital One": 118,
+   "account: Chase": 2,
+   "account: Huntington": 2,
+   "account: Old National": 1
+  }
+ },
+ "Capital One in the raw text": {
+  "account, no office": 118,
+  "account, office": 51,
+  "branch, office": 18
+ },
+ "Chase": {
+  "cities": 66,
+  "mean_adjusted_share": 0.0886,
+  "mean_naming": 0.4756,
+  "answers_naming": 565,
+  "answers": 1188
+ },
+ "largest bank of a city": {
+  "most named or tied": 44,
+  "named in fewer than half": 14,
+  "cities": 71
+ },
+ "cities with a leader": {
+  "all": 32,
+  "with a giant": 31
+ },
+ "Buffalo": {
+  "Chase": [
+   2,
+   0.0137
+  ],
+  "Bank of America": [
+   2,
+   0.1002
+  ],
+  "Citizens": [
+   12,
+   0.0857
+  ],
+  "KeyBank": [
+   18,
+   0.2257
+  ],
+  "M&T": [
+   18,
+   0.3047
+  ]
+ }
+}

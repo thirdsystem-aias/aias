@@ -1,0 +1,55 @@
+Run from the root of the repository with this folder on the path. No verdict. No person has checked it. The FDIC file is the public Summary of Deposits of June 30, 2026.
+
+== 71_data
+registered
+  H1 all cities 0.9790 (0.9595 to 0.9899) banks 26
+  H1 outside heartland 0.9640 (0.9279 to 0.9850) banks 18
+  H1 farther 0.9187 (0.8403 to 0.9782) banks 13
+  H1 equal rivals 0.9604 (0.8961 to 0.9932) banks 13
+  H2 leader 0.857 giant 0.249 difference 0.608 (0.469 to 0.722) cities 31 
+  H3 ratio 0.092 (0.000 to 0.264), names without an office 0.0452 
+  CONFIRMED CONFIRMED CONFIRMED
+shares added up again, largest gap: adjusted 5.0e-07 plain 5.0e-07
+leaders by my count 32 same cities True same shares True same giants True panel leaders by name True
+leaders outside the panel [('Wilmington, Delaware', 'WSFS', 'Wilmington Savings Fund Society, FSB'), ('Honolulu, Hawaii', 'Bank of Hawaii', 'Bank of Hawaii'), ('Wichita, Kansas', 'Intrust', 'Intrust Bank, National Association'), ('Jackson, Mississippi', 'Trustmark', 'Trustmark Bank'), ('Omaha, Nebraska', 'First National Bank of Omaha', 'First National Bank of Omaha'), ('Fargo, North Dakota', 'Bell Bank', 'Bell Bank'), ('Salt Lake City, Utah', 'Zions', 'Zions Bancorporation, N.A.'), ('Virginia Beach, Virginia', 'TowneBank', 'TowneBank'), ('San Antonio, Texas', 'Frost', 'Frost  Bank'), ('Rochester, Minnesota', 'Think Mutual Bank', 'Think Mutual Bank'), ('Cedar Rapids, Iowa', 'Cedar Rapids Bank and Trust', 'Guaranty Bank')]
+model that knows the rest of the state
+  H1 all cities 0.9644 (0.9254 to 0.9904) banks 19
+  H1 outside heartland 0.9579 (0.8986 to 0.9894) banks 14
+  H1 farther 0.9144 (0.7981 to 0.9898) banks 10
+  H1 equal rivals 0.9793 (0.9317 to 1.0000) banks 9
+  H2 leader 0.742 giant 0.452 difference 0.290 (-0.033 to 0.581) cities 31 
+  H3 ratio 0.000 (0.000 to 0.000), names without an office 0.0000 
+  CONFIRMED UNDETERMINED CONFIRMED
+lines with an old name 63 {('FirstBank', 'PNC'): 18, ('American National Bank', 'Associated'): 5, ('New Mexico Bank & Trust', 'UMB'): 2, ('Umpqua Bank', 'Columbia'): 8, ('Illinois Bank & Trust', 'UMB'): 4, ('Synovus', 'Pinnacle'): 11, ('Synovus Bank', 'Pinnacle'): 7, ('Comerica Bank', 'Fifth Third'): 8}
+panel names whose text does not start like the bank [(('PNC', 'PNC Bank'), 163), (('BMO', 'BMO Bank'), 19), (('UMB', 'UMB Bank'), 14), (('Chase', 'JPMorgan Chase'), 1), (('FNB', 'First National Bank of Pennsylvania'), 1)]
+without old names
+  H1 all cities 0.9744 (0.9479 to 0.9877) banks 25
+  H1 outside heartland 0.9583 (0.9167 to 0.9824) banks 16
+  H1 farther 0.8952 (0.8043 to 0.9668) banks 12
+  H1 equal rivals 0.9543 (0.8854 to 0.9911) banks 12
+  H2 leader 0.817 giant 0.249 difference 0.568 (0.405 to 0.706) cities 31 
+  H3 ratio 0.095 (0.000 to 0.270), names without an office 0.0463 
+  CONFIRMED CONFIRMED CONFIRMED
+city table: rows 71 distinct 71 differences []
+Table S2: rows 22 differences [] in H1 26
+
+== 71_worlds
+ignores the city                   H1 mean 0.500 confirmed 0.00 undet 0.29 | H2 -0.39 conf 0.00 undet 0.01 | H3 confirmed 0.00
+knows who is there                 H1 mean 0.547 confirmed 0.00 undet 0.72 | H2 -0.55 conf 0.00 undet 0.01 | H3 confirmed 1.00
+same, steadier                     H1 mean 0.582 confirmed 0.00 undet 0.89 | H2 -0.73 conf 0.00 undet 0.00 | H3 confirmed 0.99
+local names crowd big markets      H1 mean 0.617 confirmed 0.01 undet 0.98 | H2 -0.68 conf 0.00 undet 0.00 | H3 confirmed 0.99
+heartland 1.5                      H1 mean 0.649 confirmed 0.00 undet 1.00 | H2 -0.45 conf 0.00 undet 0.02 | H3 confirmed 1.00
+heartland 3, steadier              H1 mean 0.757 confirmed 0.00 undet 1.00 | H2 -0.42 conf 0.00 undet 0.10 | H3 confirmed 1.00
+heartland 5, steadier              H1 mean 0.761 confirmed 0.02 undet 0.98 | H2 -0.28 conf 0.00 undet 0.30 | H3 confirmed 1.00
+nearness .6                        H1 mean 0.635 confirmed 0.00 undet 1.00 | H2 -0.47 conf 0.00 undet 0.01 | H3 confirmed 1.00
+nearness 1                         H1 mean 0.665 confirmed 0.00 undet 1.00 | H2 -0.39 conf 0.00 undet 0.04 | H3 confirmed 1.00
+nearness .6, steadier              H1 mean 0.714 confirmed 0.00 undet 1.00 | H2 -0.64 conf 0.00 undet 0.01 | H3 confirmed 0.99
+LINK weak .20                      H1 mean 0.674 confirmed 0.28 undet 0.72 | H2 -0.51 conf 0.00 undet 0.01 | H3 confirmed 1.00
+LINK weak, steadier                H1 mean 0.786 confirmed 0.75 undet 0.25 | H2 -0.68 conf 0.00 undet 0.00 | H3 confirmed 0.99
+LINK small .35                     H1 mean 0.754 confirmed 1.00 undet 0.00 | H2 -0.42 conf 0.00 undet 0.04 | H3 confirmed 1.00
+LINK small and nearness            H1 mean 0.789 confirmed 0.88 undet 0.12 | H2 -0.36 conf 0.00 undet 0.05 | H3 confirmed 1.00
+LINK small and heartland           H1 mean 0.807 confirmed 1.00 undet 0.00 | H2 -0.29 conf 0.00 undet 0.18 | H3 confirmed 1.00
+LINK moderate .8                   H1 mean 0.895 confirmed 1.00 undet 0.00 | H2 -0.15 conf 0.01 undet 0.57 | H3 confirmed 1.00
+LINK close 1.5                     H1 mean 0.967 confirmed 1.00 undet 0.00 | H2 +0.14 conf 0.37 undet 0.63 | H3 confirmed 1.00
+LINK moderate, half the map wrong  H1 mean 0.897 confirmed 1.00 undet 0.00 | H2 -0.15 conf 0.01 undet 0.56 | H3 confirmed 0.00
+done
