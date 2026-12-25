@@ -1,0 +1,35 @@
+{
+ "status": "computed after the result, no verdict",
+ "requests_without_data": [
+  {
+   "pull": 1,
+   "bundle": "QSR_b06",
+   "brands": [
+    "Dutch Bros",
+    "Jimmy John's",
+    "Arby's",
+    "Whataburger",
+    "Cava"
+   ]
+  }
+ ],
+ "n": 91,
+ "search_and_size": 0.9160208378284084,
+ "uncorrected": {
+  "partial": 0.20147000881825544,
+  "ci95": [
+   -0.03464939248007775,
+   0.42480961501657327
+  ],
+  "undefined_draws": 0
+ },
+ "at_0.80": {
+  "partial": null,
+  "ci95": [
+   null,
+   null
+  ],
+  "undefined_draws": 7241
+ },
+ "would_read": "inconclusive"
+}

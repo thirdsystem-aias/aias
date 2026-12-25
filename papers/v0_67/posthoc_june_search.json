@@ -1,0 +1,28 @@
+{
+ "status": "computed after the result, no verdict",
+ "statistic": "rank correlation of search (four weeks to June 6, 2026) and US sales (2025)",
+ "makes": [
+  "BMW",
+  "Bentley",
+  "Cadillac",
+  "Chevrolet",
+  "Ford",
+  "Honda",
+  "Hyundai",
+  "Jaguar",
+  "Lucid",
+  "Mercedes-Benz",
+  "Nissan",
+  "Polestar",
+  "Porsche",
+  "Rivian",
+  "Rolls-Royce",
+  "Tesla",
+  "Toyota",
+  "Volkswagen"
+ ],
+ "n": 18,
+ "rho": 0.9463364293085655,
+ "highest_correlation_the_correction_takes": 0.8944271909999159,
+ "source_sha256": "437d0ea327f3c0b0177dc9e9b3ce9fbb9d9b670171c7c74493c84bfc614e43dc"
+}

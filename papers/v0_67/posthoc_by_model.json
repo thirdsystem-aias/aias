@@ -1,0 +1,16 @@
+{
+ "status": "computed after the result, no verdict",
+ "statistic": "rank correlation of naming and sales",
+ "cars": {
+  "all three": 0.26165782804153026,
+  "anthropic": 0.2610259712561043,
+  "openai": 0.2051688584087499,
+  "google": 0.2950597264098349
+ },
+ "all": {
+  "all three": 0.48541302387091695,
+  "anthropic": 0.4052122813502753,
+  "openai": 0.4420508618519454,
+  "google": 0.42766913483957103
+ }
+}

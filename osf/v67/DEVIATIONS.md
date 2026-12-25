@@ -189,3 +189,88 @@ Entry 5 gives the hash of a script with the texts of the report and the paper fo
 **Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
 
 **Effect on verdicts.** None exists yet.
+
+## Entry 8 (after scoring, December 24, 2026): a test without a figure, and words written after the result
+
+**What happened.** The scorer ran once, as registered. Question 1 landed between its bars. Question 2 is inconclusive, and its corrected partial has no value. Searches and sales rank the 91 brands almost alike (0.915). The registered correction assumes a reliability of 0.80 for sales, and with that value it can't be computed for a match above 0.894.
+
+**What wasn't foreseen.** The registration counts question 2 as inconclusive when the correction fails in more than 5 percent of the draws. Here it fails in 71 percent, so the verdict follows the registration. Nobody had foreseen that the estimate itself would be missing. The simulations before the lock used matches of 0.4 to 0.8 between size and search. The program that fills in the report and the paper stopped, because it had no words for this case.
+
+**What was written after the result.** The words for this case, the titles, the line of the study on the website and a new title and note for the chart. They say why there is no figure, and that the result speaks neither for nor against size or fame. They give the figure without the correction (0.195, 95% interval -0.041 to 0.418) and the match of naming with sales over all 91 brands (0.485, 0.306 to 0.628). Neither has a registered verdict. The second one is in the first lines, and that choice was made after the result.
+
+**The chart.** Its design is the one of Entry 7. In five of its six groups the more searched brands also sell more, so it can't tell searches from sales. Its title no longer says "at similar sales", and a note gives the reason.
+
+**One search request without data.** In the first pull, one request came back without data. It held five chains: Dutch Bros, Jimmy John's, Arby's, Whataburger and Cava. The registered rule counts them as zero in that pull, and it was applied. The second and third pulls returned data for them. Without the first pull the figure before the correction is 0.201 (95% interval -0.03 to 0.42), searches and sales match at 0.916, and the test is still inconclusive without a value. `papers/v0_67/posthoc_without_pull_1.py` computes this with the locked functions and the registered seed. It has no verdict.
+
+**A second computation.** Another session of Claude computed the figures again from the raw files with its own code. The numbers and labels agree, and five changes to the texts followed.
+
+**What stays.** The registered questions, rules, scorer and verdicts. The texts for all other outcomes are the same byte for byte in the 225 made-up cases that were compared.
+
+**The paper's lines on AI tools.** The end of that text was shortened. It now reads: "No person checked the text of the registration, the registries or the code. The author takes responsibility for the publication." The draft line on the title page is shorter too.
+
+**The new files, at commit `cbedb073`.** They replace those of Entry 7. Entry 9 changes the first and the fifth again. The versions of this table are kept by the author. The files of the report are published with it on branch `v0.67`, and those of the paper follow with the paper.
+
+| File | SHA-256 |
+|:--|:--|
+| `papers/v0_67/texts_v0_67.py` | `044578d61dba9229d2ad407c1b258594024116bc9d9936b5350010dafa29ea61` |
+| `papers/v0_67/paper_texts_v0_67.py` | `189910596a1850d32bfe447f8ae103d433b453578005b66970b65c039d5a3d69` |
+| `papers/v0_67/values_v0_67.py` | `0a803c80d90a7090a6671ffd090fc2a3963b9ba8965614aa29ef35faf849167e` |
+| `papers/v0_67/fill_v0_67.py` | `aacf6b33dd8c798a49c7c7b6912d553679d71d32c20ac7353562dd6af575a3f8` |
+| `reports/build_brief_v0_67.py` | `441f1badead2b1beb7668bca184bcc0fc062bc110d52b86eda5c42e1b386ef4a` |
+| `papers/v0_67/posthoc_without_pull_1.py` | `74a32b074abceb81f12e1fa4b1a4bf82656101588784edf3f9a820186ae6f694` |
+| `papers/v0_67/posthoc_without_pull_1.json` | `a5584d1199b60e879706adf4cd5ad465265eb5eaaaab7634533b364580230bc9` |
+
+**Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
+
+**Effect on verdicts.** None.
+
+## Entry 9 (after scoring, December 24, 2026): the paper, the report and the website text were revised after the result
+
+**What happened.** Three sessions of Claude worked on the paper one after the other, with the result known. The first two read it as a critical reviewer would. The first changed the paper. The second computed the study again from the raw files with its own code, changed the paper once more, and brought the report and the website text into line with it. The third settled two open points, the source of the value 0.72 and the earlier link of naming with search (0.42 or 0.43). `papers/v0_67/after_v0_67.py` makes each change to the paper and gives the reason beside it.
+
+**The second computation.** The search ranks, the naming counts, the correlations and the partials agree with the results file. Intervals from other draws agree to about 0.01.
+
+**What the texts left out and now say.**
+
+- Search data were on file for 18 of the makes before the lock, so their link with naming could have been worked out. The registration says so in section 3.
+- The same data could have warned that the correction might have no value. Searches in the four weeks to June 6, 2026, match sales at 0.95 for those makes, and the correction takes no match above 0.894. The registration records no such look. The figure was computed after the result.
+- "Size explains less than half" for car makes depends on two assumed reliabilities. At 0.70 for sales (registered: 0.80) the interval reaches 55%. For naming (registered: 0.72) the reading needs a value of about 0.70 or more, and these makes give 0.66, where the interval reaches 53%. Both readings would be unresolved. The share over all 91 brands is unresolved at every reliability of naming from 0.60 to 0.90.
+- The same label is close to its edge. With 200 other seeds the upper end ran from 46.8% to 50.2%, and one passed one half. The registered seed gives 48.0%, and the label stays.
+- The figure for car makes averages two patterns. On the three standing questions naming matches sales at 0.53 (95% interval 0.28 to 0.71). On the three about heritage, affluent buyers and iconic identity it is -0.18 (-0.45 to 0.12). For chains the halves give 0.36 (0.10 to 0.58) and 0.78 (0.63 to 0.88). The registration asks for the two halves, and the scorer gives them only for both categories together.
+- One restaurant question asks which chains are popular, which comes close to asking for size. Without it the chains match sales at 0.63, against 0.67.
+- Lincoln left on a close call of the locked code (Entry 2). Only the paper says this.
+- Without the correction, one of eleven readings of question 2 has an interval above zero: the three other questions, 0.23 (0.01 to 0.43). It has no verdict. Only the paper says this.
+
+**Where 0.72 comes from.** Section 6 of the registration calls it "the generalizability coefficient already reported for the same design" and gives no source. It was worked out on December 20, 2026, from the fourth wave of the program (v0.42, corrected coding), and it stood only in an unpublished manuscript of the program. No public text with it was found. It is an average over 112 brands in five categories (0.723; with the coding first registered for v0.42, 0.719). The 24 car makes of that wave gave 0.77. `papers/v0_67/posthoc_reliability.py` gives these figures again from the archived answers. The same calculation on the 44 makes of this study gives 0.66 (95% interval 0.42 to 0.80), and 0.86 (0.74 to 0.92) on the 47 chains. These two were computed after the result. The registered value and the registered label stay, and the texts say that the label should not be relied on. No other registered result uses 0.72: the first test, the second test and their verdicts do not depend on it.
+
+**0.42 or 0.43.** Section 3 of the registration gives 0.43 for naming and search over 112 brands in June 2026. An earlier draft of the paper gave 0.42. Both are right. The results file of v0.43 has 0.416 for the averaged score, which that study tested. The naming rate alone, which this study uses, gives 0.430 from the same file. The paper now gives both.
+
+**Earlier work found after the result.** BrandRank.AI, a company that sells such measurements, published a comparison of AI recommendations of cars with US sales on November 2, 2026, before the registration. The registration and the earlier entries do not cite it. The paper, the report and the website text now credit it, and none of them presents sales beside AI recommendations of cars as new. The paper also cites Parikh (arXiv:2610.28272) on the wording of questions.
+
+**What was added to the paper.** The reasons why the correction can fail, and the three intervals that exist at other assumed values, all inconclusive under the rule. The twelve questions. The match of naming with sales among car makes for each model (0.26, 0.21 and 0.30).
+
+**Figures without a verdict.** Everything here that the scorer did not write was computed after the result, by the four `posthoc_` scripts in the table.
+
+**What stays.** The registered questions, rules, scorer, figures and verdicts. The report's texts for all other outcomes are the same byte for byte in the 225 made-up cases that were compared.
+
+**The files.** Those of the report are on branch `v0.67`. Those of the paper follow with the paper. The first two replace those of Entry 8.
+
+| File | SHA-256 |
+|:--|:--|
+| `papers/v0_67/texts_v0_67.py` | `d9546b521b0fec9baaa0c4b9e01ad79db090848a32c243f65d8fa6e3d8ea64bc` |
+| `reports/build_brief_v0_67.py` | `ae4fd92a0a1d0d9063eb197f46cb7afd97d63122d1dba959454c353da2b47b3a` |
+| `papers/v0_67/after_v0_67.py` | `acd6faf7ad3454c36bb767c11ff708a72519f95cec274fd27f257ad611de7f9f` |
+| `papers/v0_67/posthoc_by_model.py` | `1b5f79a3c3c89fef94814379e8714291257b96b59ef799007108420adf2e4f57` |
+| `papers/v0_67/posthoc_by_model.json` | `23f16ba1dccbc687d4d594b575bb857ccef66d8985ad764f1ffe0e33e27a0178` |
+| `papers/v0_67/posthoc_by_question.py` | `2e0f78658526633628fdc33c83d2a6c912eb3038ee8aa42fea68ab8dc861ef79` |
+| `papers/v0_67/posthoc_by_question.json` | `211fe7c069daf4167bfd4df33e0ccddeed7aef91acaa88aef24722de0793e48b` |
+| `papers/v0_67/posthoc_june_search.py` | `ec9706f5587b2375e5fc9e6a1c80f0c6e28e83768ed48664f9bc017aa91904f1` |
+| `papers/v0_67/posthoc_june_search.json` | `39fa9a26f975f01b943a5a0e78e1a1283658f6759f7e572d003e03f5c5e15d56` |
+| `papers/v0_67/check_paper_v0_67.py` | `9b89a3fc0a8f9ca44b683b34a7e25872d65b2c9cef64c4e4dabcdaa495ae7f75` |
+| `papers/v0_67/test_v0_67.py` | `f2636f52ca0a85076ab1fb1d81f2d9f20a664aadedc6634036dc5359d9791325` |
+| `papers/v0_67/posthoc_reliability.py` | `9fa68b4a20bba2d51d3def0e28c499863e8e886240be28b5471b96bf93fa0255` |
+| `papers/v0_67/posthoc_reliability.json` | `5a21299230237a8fae72a389e5c9a2c7ff21947943b4cc0e9307de6c2e96aaa3` |
+
+**Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
+
+**Effect on verdicts.** None.

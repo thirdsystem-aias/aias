@@ -1,0 +1,299 @@
+{
+ "status": "computed after the result, no verdict",
+ "statistic": "relative generalizability coefficient of the naming rate, models and questions as samples; 95% interval from 4,000 draws of brands, seed 460001",
+ "v0.42, fourth wave": {
+  "categories": {
+   "headphones": {
+    "n": 16,
+    "coefficient": 0.7790046487041155,
+    "ci95": [
+     0.502795077785205,
+     0.9027160116476036
+    ]
+   },
+   "skincare": {
+    "n": 24,
+    "coefficient": 0.8805860138187163,
+    "ci95": [
+     0.7468927615590577,
+     0.9434112385365164
+    ]
+   },
+   "cosmetics": {
+    "n": 24,
+    "coefficient": 0.7922850164238188,
+    "ci95": [
+     0.6403604845230064,
+     0.8808407706695055
+    ]
+   },
+   "cars": {
+    "n": 24,
+    "coefficient": 0.7676711812211293,
+    "ci95": [
+     0.5208634096570133,
+     0.8883431967982625
+    ]
+   },
+   "premium spirits": {
+    "n": 24,
+    "coefficient": 0.41449105309474915,
+    "ci95": [
+     0.004876594484607669,
+     0.6147734500847434
+    ]
+   }
+  },
+  "n": 112,
+  "pooled": 0.7230792207916766
+ },
+ "v0.45, fifth wave": {
+  "categories": {
+   "headphones": {
+    "n": 16,
+    "coefficient": 0.8125829517675194,
+    "ci95": [
+     0.6073251661785702,
+     0.9142895854461138
+    ]
+   },
+   "skincare": {
+    "n": 24,
+    "coefficient": 0.8658043560593903,
+    "ci95": [
+     0.6598530324673968,
+     0.9393137825694166
+    ]
+   },
+   "cosmetics": {
+    "n": 24,
+    "coefficient": 0.8085988713640974,
+    "ci95": [
+     0.6847530112944142,
+     0.8847072005236968
+    ]
+   },
+   "cars": {
+    "n": 24,
+    "coefficient": 0.766749960955802,
+    "ci95": [
+     0.4804639045290851,
+     0.8914962150649731
+    ]
+   },
+   "premium spirits": {
+    "n": 24,
+    "coefficient": 0.4440658297288743,
+    "ci95": [
+     0.0,
+     0.6433281358637785
+    ]
+   }
+  },
+  "n": 112,
+  "pooled": 0.7343444969899665
+ },
+ "this study": {
+  "cars": {
+   "n": 44,
+   "answers": 108,
+   "coefficient": 0.6586050655331476,
+   "ci95": [
+    0.4154294435514606,
+    0.7983935684153814
+   ]
+  },
+  "cars, first collection": {
+   "n": 44,
+   "answers": 54,
+   "coefficient": 0.6607392708896771,
+   "ci95": [
+    0.4319249793184204,
+    0.7971818462052557
+   ]
+  },
+  "cars, second collection": {
+   "n": 44,
+   "answers": 54,
+   "coefficient": 0.6491549449351216,
+   "ci95": [
+    0.3935447542657322,
+    0.7945534191392656
+   ]
+  },
+  "cars scored before": {
+   "n": 18,
+   "answers": 108,
+   "coefficient": 0.6646600861949118,
+   "ci95": [
+    0.1732812928128295,
+    0.8472110004328489
+   ]
+  },
+  "chains": {
+   "n": 47,
+   "answers": 54,
+   "coefficient": 0.8636352450495786,
+   "ci95": [
+    0.7448740970753613,
+    0.9243368421674035
+   ]
+  }
+ },
+ "share": {
+  "cars": {
+   "0.60": {
+    "estimate": 0.11410803162568503,
+    "interval": [
+     0.0,
+     0.5765327100116884
+    ],
+    "reading": "unresolved"
+   },
+   "0.65": {
+    "estimate": 0.10533049073140155,
+    "interval": [
+     0.0,
+     0.5321840400107892
+    ],
+    "reading": "unresolved"
+   },
+   "0.70": {
+    "estimate": 0.09780688425058717,
+    "interval": [
+     0.0,
+     0.49417089429573285
+    ],
+    "reading": "size explains less than half"
+   },
+   "0.72": {
+    "estimate": 0.09509002635473753,
+    "interval": [
+     0.0,
+     0.4804439250097403
+    ],
+    "reading": "size explains less than half"
+   },
+   "0.75": {
+    "estimate": 0.09128642530054802,
+    "interval": [
+     0.0,
+     0.46122616800935057
+    ],
+    "reading": "size explains less than half"
+   },
+   "0.77": {
+    "estimate": 0.0889153493187156,
+    "interval": [
+     0.0,
+     0.4492462675415752
+    ],
+    "reading": "size explains less than half"
+   },
+   "0.80": {
+    "estimate": 0.08558102371926377,
+    "interval": [
+     0.0,
+     0.4323995325087661
+    ],
+    "reading": "size explains less than half"
+   },
+   "0.85": {
+    "estimate": 0.08054684585342473,
+    "interval": [
+     0.0,
+     0.40696426589060347
+    ],
+    "reading": "size explains less than half"
+   },
+   "0.90": {
+    "estimate": 0.07607202108379,
+    "interval": [
+     0.0,
+     0.38435514000779214
+    ],
+    "reading": "size explains less than half"
+   },
+   "lowest reliability that keeps the reading": 0.691839252014026
+  },
+  "all brands": {
+   "0.60": {
+    "estimate": 0.3927096729058457,
+    "interval": [
+     0.15561025159184957,
+     0.8218385725244535
+    ],
+    "reading": "unresolved"
+   },
+   "0.65": {
+    "estimate": 0.3625012365284729,
+    "interval": [
+     0.14364023223863037,
+     0.7586202207918031
+    ],
+    "reading": "unresolved"
+   },
+   "0.70": {
+    "estimate": 0.33660829106215345,
+    "interval": [
+     0.13338021565015679,
+     0.7044330621638173
+    ],
+    "reading": "unresolved"
+   },
+   "0.72": {
+    "estimate": 0.3272580607548714,
+    "interval": [
+     0.12967520965987464,
+     0.6848654771037113
+    ],
+    "reading": "unresolved"
+   },
+   "0.75": {
+    "estimate": 0.31416773832467654,
+    "interval": [
+     0.12448820127347965,
+     0.6574708580195626
+    ],
+    "reading": "unresolved"
+   },
+   "0.77": {
+    "estimate": 0.30600753732923036,
+    "interval": [
+     0.12125474150014251,
+     0.6403936928761973
+    ],
+    "reading": "unresolved"
+   },
+   "0.80": {
+    "estimate": 0.2945322546793842,
+    "interval": [
+     0.11670768869388716,
+     0.6163789293933399
+    ],
+    "reading": "unresolved"
+   },
+   "0.85": {
+    "estimate": 0.2772068279335381,
+    "interval": [
+     0.10984253053542323,
+     0.5801213453113788
+    ],
+    "reading": "unresolved"
+   },
+   "0.90": {
+    "estimate": 0.26180644860389707,
+    "interval": [
+     0.10374016772789971,
+     0.5478923816829688
+    ],
+    "reading": "unresolved"
+   }
+  }
+ },
+ "earlier link with search": {
+  "n": 112,
+  "averaged score": 0.41641828161447103,
+  "naming rate": 0.42959045892648845
+ }
+}
