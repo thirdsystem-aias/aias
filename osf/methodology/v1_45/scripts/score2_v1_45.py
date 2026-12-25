@@ -12,7 +12,10 @@ T975 = {13: 2.160369, 14: 2.144787, 15: 2.131450}
 
 
 def table(coded, joins):
-    join = {(r["category"], r["name"]): r["brand"] for r in joins}
+    join = {}
+    for r in joins:                                          # printed without the ~ that the codes carry
+        n = r["name"]
+        join[r["category"], n if n[:1] == "~" else "~" + n] = r["brand"]
     said = {}
     for r in coded:
         if r["set"] not in ("grid", "claude", "openai", "google"):
@@ -36,6 +39,9 @@ def second_moment(rows, k):
 
 def category(said, c):
     sets, brands = {}, set()
+    for m in K.MODELS:
+        if 10 * len([1 for k in said if k[0] == c and k[3] == m]) < 9 * 48:      # v0.80's rule: 90% of 48
+            return None
     for s in K.SETS:
         qs = sorted({k[2] for k in said if k[0] == c and k[1] == s})
         qs = [q for q in qs if all((c, s, q, m) in said for m in K.MODELS)]
@@ -83,22 +89,25 @@ def score(coded, joins):
         r = category(said, c)
         if r:
             R[c] = r
-    return {"H_Writers": verdict([(o - m - d) / o for o, m, _, d, _ in R.values()]), "H_Half": verdict([(o - m) / o for o, _, m, _, _ in R.values()])}
+    return {"H_Writers": verdict([(o - m - d) / o for o, m, _, d, _ in R.values()]), "same number of questions": verdict([(o - m) / o for o, m, _, _, _ in R.values()]),
+            "half the questions": verdict([(o - m) / o for o, _, m, _, _ in R.values()])}
 
 
 def same(first, second):
-    return all(first[h]["label"] == second[h][3] and (second[h][0] is None or all(abs(first[h][a] - second[h][i]) < 1e-5 for i, a in enumerate(("value", "low", "high")))) for h in second)
+    return first["H_Writers"]["label"] == second["H_Writers"][3] and all((second[h][0] is None or all(abs(first[h][a] - second[h][i]) < 1e-5 for i, a in enumerate(("value", "low", "high")))) for h in second)
 
 
 if __name__ == "__main__":
     import inputs_v1_45 as I
     import lock_v1_45 as L
     L.guard()
+    if not (K.DATA / "v145_verdicts.json").exists():
+        sys.exit("REFUSED: the first scorer hasn't run")
     first = json.loads((K.DATA / "v145_verdicts.json").read_text())
     I.K.TEST_REF = first["v0_80_commit"]
     _, coded, joins, _ = I.fetch()
     r = score(coded, joins)
-    print(json.dumps(r, indent=1))
+    print(json.dumps({h: v if h == "H_Writers" else v[:3] for h, v in r.items()}, indent=1))
     ok = same(first, r)
     print("SAME" if ok else "DIFFERENT")
     sys.exit(not ok)

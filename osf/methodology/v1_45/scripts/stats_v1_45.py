@@ -36,8 +36,8 @@ def misses(cat):
 
 
 def gains(d):
-    """The two tested numbers of a category, as shares of one writer's squared miss."""
-    return (d["one"] - d["mix12"] - d["twice"]) / d["one"], (d["one"] - d["mix6"]) / d["one"]
+    """Shares of one writer's squared miss: the tested number, and the two printed beside it without a verdict."""
+    return {"H_Writers": (d["one"] - d["mix12"] - d["twice"]) / d["one"], "same number of questions": (d["one"] - d["mix12"]) / d["one"], "half the questions": (d["one"] - d["mix6"]) / d["one"]}
 
 
 def sizes(cats):
@@ -69,17 +69,15 @@ def label(lo, hi):
 
 
 def tests(cats):
-    """cats: {category: {set: array}} -> both tests."""
+    """cats: {category: {set: array}} -> the test, and the two numbers without a verdict."""
     D = {c: misses(x) for c, x in cats.items()}
     D = {c: d for c, d in D.items() if d["brands"] >= K.MIN_BRANDS and d["one"] > 0}
     ok, out = len(D) >= K.MIN_CATEGORIES, {}
-    for i, h in enumerate(("H_Writers", "H_Half")):
-        if len(D) < 2:
-            out[h] = {"label": "UNDETERMINED"}
-            continue
-        x = {c: gains(d)[i] for c, d in D.items()}
-        a, lo, hi = interval(list(x.values()))
-        out[h] = {"value": a, "low": lo, "high": hi, "label": label(lo, hi) if ok else "UNDETERMINED", "by_category": x}
+    for h in K.NUMBERS:
+        x = {c: gains(d)[h] for c, d in D.items()}
+        a, lo, hi = interval(list(x.values())) if len(D) > 1 else (None, None, None)
+        out[h] = {"value": a, "low": lo, "high": hi, "by_category": x}
+    out["H_Writers"]["label"] = label(out["H_Writers"]["low"], out["H_Writers"]["high"]) if ok else "UNDETERMINED"
     out["points"] = {a: 100 * float(np.sqrt(np.mean([d[a] for d in D.values()]))) for a in ("one", "mix12", "mix6")} if D else {}
     out["categories"], out["brands"] = len(D), sum(d["brands"] for d in D.values())
     return out

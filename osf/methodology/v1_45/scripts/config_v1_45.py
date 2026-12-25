@@ -22,10 +22,12 @@ CATEGORIES = ["skincare", "makeup", "shampoo", "toothpaste", "mattresses", "cook
 SETS = ["grid", "claude", "openai", "google"]
 PER_SET = 12
 MIN_PER_SET = 8                      # questions that all three models answered; fewer in any set and the category is out
+MIN_ANSWERED = 0.90                  # of each model's 48 answers in a category, v0.80's own rule
 FLOOR = 0.10                         # brands named in 10% of the answers or more (mean of the four sets)
 MIN_BRANDS = 4
 MIN_CATEGORIES = 14
 LEVEL = 0.95
+NUMBERS = ("H_Writers", "same number of questions", "half the questions")      # only the first has a verdict
 
 # v0.75's published figures, used for the printed margin only
 KAPPA, STYLE = 0.559, 0.149

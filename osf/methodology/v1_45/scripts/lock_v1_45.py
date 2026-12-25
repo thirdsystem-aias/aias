@@ -61,6 +61,8 @@ if __name__ == "__main__":
         sys.exit(not same)
     elif a == ["--anchor"]:
         c = lock_commit()
+        if ANCHOR.exists():
+            sys.exit("REFUSED: the anchor file exists; its time stays")
         K.ANCHOR.mkdir(exist_ok=True)
         ANCHOR.write_text(json.dumps({"study": "v1.45", "tag": K.PREREG_TAG, "commit": c, "osf": "ec6wh/methodology/v1_45", "written_utc": datetime.now(timezone.utc).isoformat(),
                                       "manifest_sha256": hashlib.sha256(MANIFEST.read_bytes()).hexdigest()}, indent=1) + "\n")

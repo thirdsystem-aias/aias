@@ -10,7 +10,7 @@ import stats_v1_45 as S
 WORLDS = 400
 
 
-def category(r, writer, question, fame=1.6, brands=30, model=0.5, chance=1.0, kinds=False, narrow=0.0):
+def category(r, writer, question, fame=1.6, brands=30, model=0.5, chance=1.0, kinds=False, narrow=0.0, own=0.0):
     b = r.normal(0, fame, brands)
     mo = r.normal(0, model, (3, brands))
     out = {}
@@ -23,6 +23,8 @@ def category(r, writer, question, fame=1.6, brands=30, model=0.5, chance=1.0, ki
         if narrow and j >= 2:
             q = q * narrow                   # outside writers whose questions are all alike
         u = b + w + q[:, None, :] + mo[None] + r.gumbel(0, chance, (K.PER_SET, 3, brands))
+        if own:                              # each model leans its own way on the questions of its maker (the first two sets share one)
+            u[:, max(j - 1, 0), :] += r.normal(0, own, brands)
         top = np.argsort(-u, axis=2)[:, :, :5]
         y = np.zeros((K.PER_SET, 3, brands))
         np.put_along_axis(y, top, 1.0, axis=2)
@@ -37,7 +39,8 @@ WORLD = {"Writers don't differ (fame and chance alone)": dict(writer=0, question
          "Writers differ far more": dict(writer=1.6, question=1.2),
          "As in the archive, two sets by one maker lean alike": dict(writer=1.0, question=1.2, kinds=True),
          "Writers don't differ, two write narrow sets": dict(writer=0, question=1.2, narrow=0.3),
-         "Writers differ in 8 of 16 categories": dict(writer=1.0, question=1.2, half=True)}
+         "Writers differ in 8 of 16 categories": dict(writer=1.0, question=1.2, half=True),
+         "Writers don't differ, each model leans its own way on its maker's questions": dict(writer=0, question=1.2, own=1.0)}
 
 
 def world(r, a):
@@ -52,19 +55,18 @@ def world(r, a):
 def main(n=WORLDS):
     r, out = np.random.default_rng(1450001), {}
     for name, a in WORLD.items():
-        L, z, val, ends = {"H_Writers": [], "H_Half": []}, [], [], []
+        L, z, val, ends = [], [], [], []
         for _ in range(n):
             cats = world(r, a)
             t = S.tests(cats)
             z.append(S.sizes(list(cats.values())))
-            val.append([t["H_Writers"]["value"], t["H_Half"]["value"], t["points"]["one"], t["points"]["mix12"], t["points"]["mix6"], t["brands"] / 16])
-            ends.append([(t[h]["low"], t[h]["high"]) for h in L])
-            for h in L:
-                L[h].append(t[h]["label"])
+            val.append([*(t[h]["value"] for h in K.NUMBERS), t["points"]["one"], t["points"]["mix12"], t["points"]["mix6"], t["brands"] / 16])
+            ends.append((t["H_Writers"]["low"], t["H_Writers"]["high"]))
+            L.append(t["H_Writers"]["label"])
         st, ka = np.mean(z, axis=0)
         v = np.mean(val, axis=0)
-        out[name] = {"style": round(st, 3), "kappa": round(ka, 2), "value": [round(x, 3) for x in v[:2]], "points": [round(x, 1) for x in v[2:5]], "brands": round(v[5], 1), "interval holds the mean": [round(100 * float(np.mean([e[i][0] <= v[i] <= e[i][1] for e in ends]))) for i in (0, 1)],
-                     **{h: [round(100 * np.mean(np.array(L[h]) == x)) for x in ("CONFIRMED", "UNDETERMINED", "FALSIFIED")] for h in L}}
+        out[name] = {"style": round(st, 3), "kappa": round(ka, 2), "value": {h: round(x, 3) for h, x in zip(K.NUMBERS, v)}, "points": [round(x, 1) for x in v[3:6]], "brands": round(v[6], 1), "interval holds the mean": round(100 * float(np.mean([a <= v[0] <= b for a, b in ends]))),
+                     "H_Writers": [round(100 * np.mean(np.array(L) == x)) for x in ("CONFIRMED", "UNDETERMINED", "FALSIFIED")]}
         print(name, flush=True)
     out = json.loads(json.dumps(out, default=float))
     (K.PREREG / "power_v1_45.json").write_text(json.dumps(out, indent=1) + "\n")

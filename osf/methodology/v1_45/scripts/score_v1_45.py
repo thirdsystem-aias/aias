@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""score_v1_45.py -- both tests and the numbers beside them, once, on v0.80's published answers. No random draw. Writes data/v145_verdicts.json."""
+"""score_v1_45.py -- the test and the numbers beside it, once, on v0.80's published answers. No random draw. Writes data/v145_verdicts.json."""
 import json
 import sys
+import unicodedata
 
 import numpy as np
 
@@ -18,11 +19,12 @@ def best_writer(x):
 
 
 def short(t):
-    return {h: {a: t[h].get(a) for a in ("value", "low", "high", "label")} for h in ("H_Writers", "H_Half")} | {"points": t["points"], "categories": t["categories"]}
+    return {h: {a: t[h][a] for a in ("value", "low", "high", "label") if a in t[h]} for h in K.NUMBERS} | {"points": t["points"], "categories": t["categories"]}
 
 
 def plain(b):
-    return "".join(ch for ch in b.lower() if ch.isalnum())
+    b = unicodedata.normalize("NFKD", b.lower())
+    return "".join(ch for ch in b if ch.isalnum())
 
 
 def score(coded, joins, ties):
@@ -31,6 +33,7 @@ def score(coded, joins, ties):
     out = S.tests(X)
     if out["categories"] == 0:
         return out
+    X = {c: X[c] for c in out["H_Writers"]["by_category"]}              # every number below uses the categories of the test
     out["by_category"] = {c: {a: (v if a == "brands" else round(100 * v ** 0.5, 2)) for a, v in S.misses(x).items()} for c, x in X.items()}
     out["closest single writer, picked after the fact, points"] = 100 * float(np.sqrt(np.mean([best_writer(x) for x in X.values()])))
     style, kappa = S.sizes(list(X.values()))
@@ -39,9 +42,9 @@ def score(coded, joins, ties):
     out["style by pair of sets"] = {f"{a} and {b}": S.sizes([{a: x[a], b: x[b]} for x in X.values()])[0] for i, a in enumerate(K.SETS) for b in K.SETS[i + 1:]}
     side = {f"without the set {s}": short(S.tests({c: {a: y for a, y in x.items() if a != s} for c, x in X.items()})) for s in K.SETS}
     for m in K.MODELS:
-        side[f"without {m}"] = short(S.tests({c: x for c, (_, x) in I.cubes(coded, joins, [a for a in K.MODELS if a != m]).items()}))
+        side[f"without {m}"] = short(S.tests({c: x for c, (_, x) in I.cubes(coded, joins, [a for a in K.MODELS if a != m]).items() if c in X}))
     tied = {plain(r["brand"]) for r in ties}
-    side["without the brands with a tie"] = short(S.tests({c: {s: y[[plain(b) not in tied for b in names]] for s, y in x.items()} for c, (names, x) in named.items()}))
+    side["without the brands with a tie"] = short(S.tests({c: {s: y[[plain(b) not in tied for b in names]] for s, y in x.items()} for c, (names, x) in named.items() if c in X}))
     floor = K.FLOOR
     for f in (0.05, 0.20):
         K.FLOOR = f
