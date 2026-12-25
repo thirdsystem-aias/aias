@@ -18,6 +18,7 @@ NUMBERED = re.compile(r"(?:^|(?<=[\s,;]))\d{1,2}[.)]\s+")
 COMMA = re.compile(r",(?!\d{3})")                                  # the comma of "33,000ft" doesn't part two names
 SENTENCE = set("is are was were has have they there here if you will would should because which depends sorry".split())
 LONG = 8
+IT = re.compile(r"\W*(?:[Tt]he )?IT\b")      # the short name of IT Cosmetics; "It" and "It's" are words
 NOBODY = "-"      # a line that data/joins_v0_99.csv says is no brand
 
 
@@ -79,6 +80,8 @@ def brand(line, t):
     for n in range(max(len(a), len(b)), 0, -1):                    # the longest spelling that opens the line
         for w in (a, b):
             hit = t.get("".join(w[:n])) if len(w) >= n else None
+            if "".join(w[:n]) == "it" and not IT.match(x):
+                continue
             if hit is not None and len(w) <= LONG and not SENTENCE & set(w[n:]):
                 return None if hit == NOBODY else hit
     w = words(x)

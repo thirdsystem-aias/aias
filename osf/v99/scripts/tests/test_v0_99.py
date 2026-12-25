@@ -207,7 +207,7 @@ class Reader(unittest.TestCase):
                 for r in KNOWN:
                     if r["category"] != c:
                         continue
-                    for w in (r["name"], r["name"].lower(), r["name"].upper(), r["name"].replace("'", "\u2019")):
+                    for w in {r["name"], *(() if r["name"] == "IT" else (r["name"].lower(),)), r["name"].upper(), r["name"].replace("'", "\u2019")}:
                         for f in forms[:-1] if RD.words(w)[0] == "the" else forms:
                             x = f.format(w)
                             self.assertEqual(RD.brand(RD.lines(x)[0], t), r["brand"], (c, x))
@@ -215,6 +215,12 @@ class Reader(unittest.TestCase):
 
     def test_products_others_and_nobody(self):
         with study():
+            t = {RD.key(a): b for a, b in (("IT", "IT Cosmetics"), ("IT Cosmetics", "IT Cosmetics"), ("MAC", "MAC Cosmetics"), ("Merit", "Merit"))}      # "It" is a word
+            brand = ("IT", "1. IT", "**IT**", "- IT: good", "IT Cosmetics", "It Cosmetics", "it cosmetics", "IT's CC cream", "The IT Cosmetics cream", "IT Cosmetics CC+", "IT (Your Skin But Better)", "3) IT CC cream")
+            trap = ("It needs a primer", "It works on a Mac computer.", "It's hard to go wrong", "it lasts", "- It covers well", "1. It blends", "**It** stays on", "It's a 10", "Its shades vary", "It\u2019s cheap", "It", "The It bag")
+            for x in brand + trap:
+                y = [RD.brand(RD.lines(x)[0], t), S2.name(S2.cut_lines(x)[0], t), S3.brand_of(S3.lines_of(x)[0], t)]
+                self.assertEqual([z == "IT Cosmetics" for z in y], [x in brand] * 3, (x, y))
             t = RD.table()["jeans"]
             self.assertEqual(RD.brand("3. Levi's 501 Original Fit", t), "Levi's")
             self.assertEqual(RD.brand("J. Crew", t), RD.brand("J.Crew", t))
