@@ -1,6 +1,6 @@
 # AIAS™ Methodology: Pre-Registration v1.45 (several writers): do questions by three writers miss less than as many questions by one?
 
-**Draft r1 of 2026-12-25, before the lock.** It is locked once the tag `v1.45-prereg-r1` is on origin.
+**Revision r1, locked on 2026-12-25 (UTC).** It is locked once the tag `v1.45-prereg-r1` is on origin.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
