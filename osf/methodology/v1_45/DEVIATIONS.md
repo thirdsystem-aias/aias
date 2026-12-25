@@ -35,3 +35,16 @@ With the joins written the way the kit expected them, the frozen program and the
 **Changed in `score3_v1_45.py` after the freeze:** the 90% rule, the categories of the numbers beside the test, no verdict for half the questions, the number for the same questions, accents in the names of marked brands, and the step that compares it with the first scorer. Its arithmetic is as frozen (commit of Entry 1).
 
 **Effect on verdicts:** there is no result yet.
+
+## Entry 3 (before the lock, 2026-12-25): rehearsal, and what stays weak
+
+**Rehearsal.** All blocks of `LOCK_STEPS.md` ran, as written, in a scratch copy with a local stand-in for GitHub, a stand-in for the OSF upload that sends nothing, and made-up answers. The three scorers agreed. The scorers refused, each with a word: before the tag; without the anchor; without v0.80's branch, its closing tag or its result; with an anchor later than the first call; with a changed locked file; and a second time. The two other scorers refused before the first, and both noticed a result file with one altered number. Not rehearsed: the real push and the real upload.
+
+**Still weak, and known before the lock**
+
+- Four sets by three makers are few. The result holds for these sets.
+- The 24 questions by one writer are calculated.
+- The three scorers and the review come from one AI model. No person checked the code.
+- v0.80's reader misses some possessive forms of names (its Entry 7). They are taken as published here.
+
+**Effect on verdicts:** none. There is no result.
