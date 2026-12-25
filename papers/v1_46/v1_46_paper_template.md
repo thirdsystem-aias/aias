@@ -66,7 +66,7 @@ A brand's share of AI answers moves when other questions are asked. A better way
 
 The simplest score of a brand in AI answers is the share of answers that name it. In v0.75, an earlier study of this program, that share depended heavily on the questions. With questions by two other AI models, the median brand moved 21 points (González Castro, 2026).
 
-Another way to count is the brand's part of all mentions of listed brands. The usual trade name for it is share of voice, and it is called share of mentions here. If one set of questions brings up longer lists than another, the plain shares rise, and the share of mentions takes that out. It may therefore move less.
+Another way to count is the brand's part of all mentions of listed brands. The usual trade name for it is share of voice, and it is called share of mentions here. If the answers to one set of questions name a larger number of listed brands, its plain shares rise, and the share of mentions takes that out. It may therefore move less.
 
 Two things can be asked of a count, and this study keeps them apart. It should move little when other questions are asked, compared with how far apart brands stand. It should also still tell brands apart, because a count that gives every brand the same number never moves and says nothing.
 
@@ -76,7 +76,7 @@ Work on AI answers has treated shares as sample estimates with noise (Sielinski,
 
 ## 2.1 How the count was chosen
 
-Seven ways of counting were run on answers that had been seen, in skincare, makeup, premium spirits, hotels and car insurance (v0.75, v1.29 and v1.44). A way was dropped if it told apart over three points fewer pairs of brands than the plain share. Of the rest, the one that moved least won, and ways within 5% of the best counted as level.
+Seven ways of counting were run on answers that had been seen, in skincare, makeup, premium spirits, hotels and car insurance (v0.75, v1.29 and v1.44). A way was dropped if it told apart over three points fewer pairs of brands than the plain share. Of the rest, the one that moved least won. Ways within 5% of the best counted as level, and among those the one that told more pairs apart won.
 
 The share of mentions won, with a move of 0.74 of the plain share's. The line on level ways was written after a first run, in which the share within each answer had won by 0.733 against 0.741. That line decided between two ways that ran level. No way had been run on the answers of the test. The share within each answer is therefore printed beside the winner.
 

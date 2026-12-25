@@ -65,7 +65,7 @@ class Result(T.Values):
         self.n = m["categories"]
         self.set("n", self.n, self.n, "main.categories"), self.set("n_of", self.n, "all eight" if self.n == 8 else T.count(self.n) + " of the eight", "main.categories")
         self.h = m["word"][0] if self.n >= MIN_CATEGORIES else "X"
-        self.elsewhere = []
+        self.elsewhere, self.no_figure = [], []
         self.by_category()
         self.check()
         if self.h != "X":
@@ -114,10 +114,12 @@ class Result(T.Values):
 
     def beside(self):
         self.sides = [(SIDES[k], x) for k, x in self.v["beside"].items()]
-        self.elsewhere = [n for n, x in self.sides if "ratio" not in x or (x["ratio"] <= BAR) != (self.m["ratio"] <= BAR)]
-        self.set("elsewhere", self.elsewhere, "; ".join(self.elsewhere), ADDED["elsewhere"]), self.set("n_else", len(self.elsewhere), len(self.elsewhere), ADDED["elsewhere"]), self.set("n_sides", len(self.sides), T.count(len(self.sides)), "beside")
+        self.no_figure = [n for n, x in self.sides if "ratio" not in x]                          # these lie on no side of the bar, so they are named apart
+        self.elsewhere = [n for n, x in self.sides if "ratio" in x and (x["ratio"] <= BAR) != (self.m["ratio"] <= BAR)]
+        self.set("no_figure", self.no_figure, "; ".join(self.no_figure), "beside")
+        self.set("elsewhere", self.elsewhere, "; ".join(self.elsewhere), ADDED["elsewhere"]), self.set("n_else", len(self.elsewhere), len(self.elsewhere), ADDED["elsewhere"]), self.set("n_sides", len(self.sides) - len(self.no_figure), T.count(len(self.sides) - len(self.no_figure)), "beside, those with a figure")
         t = self.v["beside"]["without headphones and cars"]
-        self.set("tied", t.get("ratio"), "no figure" if "ratio" not in t else f"{fig(t['ratio'])} ({fig(t['low'])} to {fig(t['high'])})", "beside, without headphones and cars")
+        self.set("tied", t.get("ratio"), "not available" if "ratio" not in t else f"{fig(t['ratio'])} ({fig(t['low'])} to {fig(t['high'])})", "beside, without headphones and cars")
 
     def ways(self):
         """The way that ran level in the choice, and all seven in the services by the rule of section 3."""
@@ -126,11 +128,12 @@ class Result(T.Values):
         self.set("within_sep", p["separates"]["peranswer"], safe(100 * p["separates"]["peranswer"]) + "%", "share_within_each_answer")
         a, b = p["ratio"], self.m["ratio"]
         self.within = "level" if max(a, b) <= min(a, b) * 1.05 else "better" if a < b else "worse"
+        self.within_lower = a < b
         self.within_fewer = p["separates"]["share"] - p["separates"]["peranswer"] > LOSS + 1e-12
         s = self.seven = self.v["all_seven_in_the_services"]
         self.winner = None
         if s:
-            ok = [k for k in WAYS if s[k]["separates"] >= s["share"]["separates"] - LOSS]
+            ok = [k for k in WAYS if s[k]["separates"] >= s["share"]["separates"] - LOSS - 1e-12]
             best = min(s[k]["move_against_plain_share"] for k in ok)
             self.winner = max([k for k in ok if s[k]["move_against_plain_share"] <= best * 1.05], key=lambda k: s[k]["separates"])
             self.set("winner", self.winner, WAYS[self.winner][0].lower() + WAYS[self.winner][1:], ADDED["winner"])

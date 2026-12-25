@@ -36,7 +36,7 @@ BASE.mkdir()
 (BASE / "MADE_UP").write_text("made up\n")
 # figure, its lower and upper end (the interval is even in logs), pairs lost in points
 MAIN = {"C": (.7, .1, 0), "C just": (.8999, .05, 2.9), "F small": (.95, .03, 0), "F none": (.98, .05, 5), "F more": (1.2, .08, 0), "U open": (.85, .25, 0), "U open, pairs": (.85, .25, 4), "U short": (.93, .06, 0), "U short, over 1": (1.05, .3, 4), "U pairs": (.6, .1, 3.5)}
-WITHIN = {"better": .8, "level": 1.02, "worse": 1.3}
+WITHIN = {"better": .8, "level": 1.02, "level, lower": .98, "worse": 1.3}
 
 
 def spread(mean, half, n):
@@ -96,6 +96,11 @@ class Texts(unittest.TestCase):
             self.assertIn("The author takes responsibility for the publication.", t, (name, kind))
             if res.h == "C":
                 self.assertRegex(t, "nothing on who wrote the questions", (name, kind))
+                self.assertRegex(t, "never without the share of answers and the number of listed brands an answer beside it", (name, kind))
+            self.assertNotRegex(t, r"(?i)(?<!whether the count )(correct|adjust|control|fix|cur|remov|repair)\w* (it )?(for )?(who|the writer)", (name, kind))      # it says nothing on writers
+            for ln in t.splitlines():                                  # no figure of the share of mentions without the plain share in the same paragraph
+                if "made-up" not in ln and not ln.startswith("| Share of mentions |") and re.search(r"(?i)share of mentions\b.*\d", ln.replace("10%", "the bar")) and not re.search(r"(?i)plain share|shares? of answers|% of answers", ln):
+                    self.fail((name, kind, ln))
             if kind != "paper":
                 self.assertNotRegex(t, T.EMPLOYER, (name, kind))
                 self.assertNotRegex(t, r"\b(I|I'm|my|me|mine)\b", (name, kind))
@@ -114,7 +119,7 @@ class Texts(unittest.TestCase):
         n = 0
         for c in itertools.product(MAIN, WITHIN, (0, 2, 11), (0, 1, 2), ("mentions", "share", "odds"), (6, 8)):
             res = result(verdict(*c))
-            self.assertEqual((res.h, res.within, res.winner), (c[0][0], c[1], c[4]), c)
+            self.assertEqual((res.h, res.within, res.winner), (c[0][0], c[1].split(",")[0], c[4]), c)
             self.look(res, c)
             paper, report, site = texts(res)
             if res.h == "U":
@@ -124,8 +129,14 @@ class Texts(unittest.TestCase):
             self.assertEqual("There's a small gain" in report, c[0] == "F small", c)
             self.assertEqual("It even moves more" in report, c[0] == "F more", c)
             self.assertEqual("More than the three points" in report or "more than the three points" in report, MAIN[c[0]][2] > 3, c)
+            for t in (paper, report, site):
+                self.assertEqual("does move a little less" in t, c[0] == "U short", c)
+            self.assertEqual("slightly less than the share of mentions" in paper, c[1] == "level, lower", c)
+            self.assertEqual("It moved a touch less" in report, c[1] == "level, lower", c)
+            self.assertEqual("No figure can be worked out" in paper, c[2] == 11, c)      # and never counted as lying on the other side of the bar
+            self.assertIn(res.val["within"], site, c)
             n += 1
-        self.assertEqual(n, 1620)
+        self.assertEqual(n, 2160)
 
     def test_made_up_answers_of_every_ending(self):
         seen = set()
