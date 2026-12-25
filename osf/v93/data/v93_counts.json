@@ -1,0 +1,960 @@
+{
+ "study": "v0.93",
+ "kind": "a count without a verdict",
+ "categories": {
+  "v0.20": {
+   "cover": 0.4084507042253521,
+   "low": 0.3466553105568584,
+   "high": 0.47024609789384586,
+   "names": 2627,
+   "questions": 42,
+   "enough_sorted": true,
+   "answers": 378,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.20899470899470898,
+   "unlisted_brands": 144,
+   "unlisted_in_open_top_5": 1,
+   "unlisted_in_open_top_10": 4,
+   "places_lost_by_listed_top_10_median": 2.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.4084507042253521,
+    "low": 0.3466553105568584,
+    "high": 0.47024609789384586,
+    "names": 2627,
+    "questions": 42
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.4084507042253521,
+    "low": 0.3466553105568584,
+    "high": 0.47024609789384586,
+    "names": 2627,
+    "questions": 42
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.3997821350762527,
+     "low": 0.33480209062397925,
+     "high": 0.46476217952852616,
+     "names": 918,
+     "questions": 42
+    },
+    "gemini-4-carbon": {
+     "cover": 0.35266821345707655,
+     "low": 0.29069524419345627,
+     "high": 0.41464118272069683,
+     "names": 862,
+     "questions": 42
+    },
+    "gpt-6-astra": {
+     "cover": 0.47461629279811096,
+     "low": 0.40383408508339874,
+     "high": 0.5453985005128232,
+     "names": 847,
+     "questions": 42
+    }
+   },
+   "by_study": {
+    "v0.75": {
+     "cover": 0.4084507042253521,
+     "low": 0.3466553105568584,
+     "high": 0.47024609789384586,
+     "names": 2627,
+     "questions": 42
+    }
+   },
+   "v1.44_by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.43478260869565216,
+     "low": 0.3639208814695892,
+     "high": 0.5056443359217152,
+     "names": 299,
+     "questions": 30
+    },
+    "claude-opus-4-5": {
+     "cover": 0.4610705596107056,
+     "low": 0.39092846932920233,
+     "high": 0.5312126498922088,
+     "names": 822,
+     "questions": 30
+    },
+    "gemini-2.5-flash-lite": {
+     "cover": 0.550314465408805,
+     "low": 0.49602490307504166,
+     "high": 0.6046040277425684,
+     "names": 636,
+     "questions": 30
+    },
+    "gemini-4-carbon": {
+     "cover": 0.3979933110367893,
+     "low": 0.33194764158563084,
+     "high": 0.4640389804879478,
+     "names": 299,
+     "questions": 30
+    },
+    "gpt-4o": {
+     "cover": 0.4838709677419355,
+     "low": 0.41610863746376164,
+     "high": 0.5516332980201094,
+     "names": 651,
+     "questions": 30
+    },
+    "gpt-4o-mini": {
+     "cover": 0.4657718120805369,
+     "low": 0.41235828654646234,
+     "high": 0.5191853376146115,
+     "names": 745,
+     "questions": 30
+    },
+    "gpt-6-astra": {
+     "cover": 0.5036231884057971,
+     "low": 0.4195297998525627,
+     "high": 0.5877165769590315,
+     "names": 276,
+     "questions": 30
+    }
+   },
+   "read_as": {
+    "entries": 378
+   }
+  },
+  "v0.21": {
+   "cover": 0.49346283152782966,
+   "low": 0.4064522064438906,
+   "high": 0.5804734566117687,
+   "names": 2677,
+   "questions": 42,
+   "enough_sorted": true,
+   "answers": 378,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.16666666666666666,
+   "unlisted_brands": 132,
+   "unlisted_in_open_top_5": 1,
+   "unlisted_in_open_top_10": 1,
+   "places_lost_by_listed_top_10_median": 1.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.49346283152782966,
+    "low": 0.4064522064438906,
+    "high": 0.5804734566117687,
+    "names": 2677,
+    "questions": 42
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.49346283152782966,
+    "low": 0.4064522064438906,
+    "high": 0.5804734566117687,
+    "names": 2677,
+    "questions": 42
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.49420442571127504,
+     "low": 0.4065526238280606,
+     "high": 0.5818562275944894,
+     "names": 949,
+     "questions": 42
+    },
+    "gemini-4-carbon": {
+     "cover": 0.47134502923976607,
+     "low": 0.3838651120520512,
+     "high": 0.5588249464274809,
+     "names": 855,
+     "questions": 42
+    },
+    "gpt-6-astra": {
+     "cover": 0.5143184421534936,
+     "low": 0.4184544623278265,
+     "high": 0.6101824219791608,
+     "names": 873,
+     "questions": 42
+    }
+   },
+   "by_study": {
+    "v0.75": {
+     "cover": 0.49346283152782966,
+     "low": 0.4064522064438906,
+     "high": 0.5804734566117687,
+     "names": 2677,
+     "questions": 42
+    }
+   },
+   "v1.44_by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.5267857142857143,
+     "low": 0.42348397103103896,
+     "high": 0.6300874575403896,
+     "names": 336,
+     "questions": 30
+    },
+    "claude-opus-4-5": {
+     "cover": 0.4892601431980907,
+     "low": 0.38582126747325596,
+     "high": 0.5926990189229254,
+     "names": 838,
+     "questions": 30
+    },
+    "gemini-2.5-flash-lite": {
+     "cover": 0.5534682080924855,
+     "low": 0.4774675847675342,
+     "high": 0.6294688314174368,
+     "names": 692,
+     "questions": 30
+    },
+    "gemini-4-carbon": {
+     "cover": 0.5172413793103449,
+     "low": 0.42457412469748135,
+     "high": 0.6099086339232084,
+     "names": 290,
+     "questions": 30
+    },
+    "gpt-4o": {
+     "cover": 0.546969696969697,
+     "low": 0.4433826265088339,
+     "high": 0.6505567674305601,
+     "names": 660,
+     "questions": 30
+    },
+    "gpt-4o-mini": {
+     "cover": 0.5609756097560976,
+     "low": 0.46551618671404293,
+     "high": 0.6564350327981523,
+     "names": 738,
+     "questions": 30
+    },
+    "gpt-6-astra": {
+     "cover": 0.5614035087719298,
+     "low": 0.45517046493428587,
+     "high": 0.6676365526095737,
+     "names": 285,
+     "questions": 30
+    }
+   },
+   "read_as": {
+    "entries": 378
+   }
+  },
+  "v0.23": {
+   "cover": 0.2367976341360372,
+   "low": 0.1919528017500274,
+   "high": 0.28164246652204694,
+   "names": 4734,
+   "questions": 42,
+   "enough_sorted": true,
+   "answers": 378,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.20105820105820105,
+   "unlisted_brands": 233,
+   "unlisted_in_open_top_5": 4,
+   "unlisted_in_open_top_10": 7,
+   "places_lost_by_listed_top_10_median": 11.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.2367976341360372,
+    "low": 0.1919528017500274,
+    "high": 0.28164246652204694,
+    "names": 4734,
+    "questions": 42
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.2367976341360372,
+    "low": 0.1919528017500274,
+    "high": 0.28164246652204694,
+    "names": 4734,
+    "questions": 42
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.23211009174311928,
+     "low": 0.18646652634292138,
+     "high": 0.2777536571433172,
+     "names": 2180,
+     "questions": 42
+    },
+    "gemini-4-carbon": {
+     "cover": 0.24578651685393257,
+     "low": 0.2011233433782528,
+     "high": 0.2904496903296123,
+     "names": 1424,
+     "questions": 42
+    },
+    "gpt-6-astra": {
+     "cover": 0.2345132743362832,
+     "low": 0.17579962893044873,
+     "high": 0.2932269197421177,
+     "names": 1130,
+     "questions": 42
+    }
+   },
+   "by_study": {
+    "v0.75": {
+     "cover": 0.2367976341360372,
+     "low": 0.1919528017500274,
+     "high": 0.28164246652204694,
+     "names": 4734,
+     "questions": 42
+    }
+   },
+   "v1.44_by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.233201581027668,
+     "low": 0.17372174399170837,
+     "high": 0.29268141806362763,
+     "names": 759,
+     "questions": 30
+    },
+    "claude-opus-4-5": {
+     "cover": 0.2492063492063492,
+     "low": 0.1972505557053876,
+     "high": 0.30116214270731084,
+     "names": 1260,
+     "questions": 30
+    },
+    "gemini-2.5-flash-lite": {
+     "cover": 0.25747348119575697,
+     "low": 0.2299554142448814,
+     "high": 0.2849915481466325,
+     "names": 1037,
+     "questions": 30
+    },
+    "gemini-4-carbon": {
+     "cover": 0.27832512315270935,
+     "low": 0.21750971515946854,
+     "high": 0.33914053114595016,
+     "names": 406,
+     "questions": 30
+    },
+    "gpt-4o": {
+     "cover": 0.33463414634146343,
+     "low": 0.2845295447162087,
+     "high": 0.38473874796671814,
+     "names": 1025,
+     "questions": 30
+    },
+    "gpt-4o-mini": {
+     "cover": 0.3191126279863481,
+     "low": 0.27823757104183355,
+     "high": 0.35998768493086264,
+     "names": 1172,
+     "questions": 30
+    },
+    "gpt-6-astra": {
+     "cover": 0.25203252032520324,
+     "low": 0.16846372335365822,
+     "high": 0.33560131729674825,
+     "names": 369,
+     "questions": 30
+    }
+   },
+   "read_as": {
+    "entries": 369,
+    "bold": 4,
+    "text": 5
+   }
+  },
+  "INS": {
+   "cover": 0.9211678832116789,
+   "low": 0.8870711450866477,
+   "high": 0.95526462133671,
+   "names": 3425,
+   "questions": 57,
+   "enough_sorted": true,
+   "answers": 513,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.0,
+   "unlisted_brands": 23,
+   "unlisted_in_open_top_5": 0,
+   "unlisted_in_open_top_10": 0,
+   "places_lost_by_listed_top_10_median": 0.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.9211678832116789,
+    "low": 0.8870711450866477,
+    "high": 0.95526462133671,
+    "names": 3425,
+    "questions": 57
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.9211678832116789,
+    "low": 0.8870711450866477,
+    "high": 0.95526462133671,
+    "names": 3425,
+    "questions": 57
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.9356966199505359,
+     "low": 0.9040852302398289,
+     "high": 0.9673080096612429,
+     "names": 1213,
+     "questions": 57
+    },
+    "gemini-4-argon": {
+     "cover": 0.9654088050314465,
+     "low": 0.92805870216574,
+     "high": 1.002758907897153,
+     "names": 318,
+     "questions": 15
+    },
+    "gemini-4-carbon": {
+     "cover": 0.8466494845360825,
+     "low": 0.7809344429886657,
+     "high": 0.9123645260834993,
+     "names": 776,
+     "questions": 42
+    },
+    "gpt-6-astra": {
+     "cover": 0.9445438282647585,
+     "low": 0.9164499278133831,
+     "high": 0.9726377287161339,
+     "names": 1118,
+     "questions": 57
+    }
+   },
+   "by_study": {
+    "v0.75": {
+     "cover": 0.8975629904997935,
+     "low": 0.8518302092392619,
+     "high": 0.9432957717603251,
+     "names": 2421,
+     "questions": 42
+    },
+    "v1.28": {
+     "cover": 0.9780876494023905,
+     "low": 0.9555346162821636,
+     "high": 1.0006406825226173,
+     "names": 1004,
+     "questions": 15
+    }
+   },
+   "v1.44_by_ai": {
+    "claude-opus-4-5": {
+     "cover": 0.8876404494382022,
+     "low": 0.8138944963659057,
+     "high": 0.9613864025104987,
+     "names": 178,
+     "questions": 24
+    },
+    "gemini-2.5-flash-lite": {
+     "cover": 0.8832116788321168,
+     "low": 0.7990979312963427,
+     "high": 0.967325426367891,
+     "names": 137,
+     "questions": 24
+    },
+    "gpt-4o": {
+     "cover": 0.9020979020979021,
+     "low": 0.8085925323597405,
+     "high": 0.9956032718360637,
+     "names": 143,
+     "questions": 24
+    },
+    "gpt-4o-mini": {
+     "cover": 0.9345238095238095,
+     "low": 0.8799404678106887,
+     "high": 0.9891071512369304,
+     "names": 168,
+     "questions": 24
+    }
+   },
+   "read_as": {
+    "entries": 513
+   }
+  },
+  "HOT": {
+   "cover": 0.4073049252905368,
+   "low": 0.35663623284823825,
+   "high": 0.45797361773283535,
+   "names": 3614,
+   "questions": 57,
+   "enough_sorted": true,
+   "answers": 513,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.09941520467836257,
+   "unlisted_brands": 120,
+   "unlisted_in_open_top_5": 2,
+   "unlisted_in_open_top_10": 5,
+   "places_lost_by_listed_top_10_median": 4.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.4073049252905368,
+    "low": 0.35663623284823825,
+    "high": 0.45797361773283535,
+    "names": 3614,
+    "questions": 57
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.8018815716657444,
+    "low": 0.7334546963689622,
+    "high": 0.8703084469625265,
+    "names": 3614,
+    "questions": 57
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.3302034428794992,
+     "low": 0.2803054086084702,
+     "high": 0.3801014771505282,
+     "names": 1278,
+     "questions": 57
+    },
+    "gemini-4-argon": {
+     "cover": 0.3380952380952381,
+     "low": 0.23976510937977266,
+     "high": 0.43642536681070354,
+     "names": 420,
+     "questions": 15
+    },
+    "gemini-4-carbon": {
+     "cover": 0.4085889570552147,
+     "low": 0.3422414839929464,
+     "high": 0.474936430117483,
+     "names": 815,
+     "questions": 42
+    },
+    "gpt-6-astra": {
+     "cover": 0.522252497729337,
+     "low": 0.45472480408553695,
+     "high": 0.5897801913731371,
+     "names": 1101,
+     "questions": 57
+    }
+   },
+   "by_study": {
+    "v0.75": {
+     "cover": 0.4183187946074544,
+     "low": 0.35275972725067223,
+     "high": 0.4838778619642366,
+     "names": 2522,
+     "questions": 42
+    },
+    "v1.28": {
+     "cover": 0.38186813186813184,
+     "low": 0.30134992354570445,
+     "high": 0.46238634019055924,
+     "names": 1092,
+     "questions": 15
+    }
+   },
+   "v1.44_by_ai": {
+    "claude-opus-4-5": {
+     "cover": 0.3575418994413408,
+     "low": 0.25293934582264704,
+     "high": 0.46214445306003454,
+     "names": 179,
+     "questions": 24
+    },
+    "gemini-2.5-flash-lite": {
+     "cover": 0.5615384615384615,
+     "low": 0.43979452957615495,
+     "high": 0.6832823935007681,
+     "names": 130,
+     "questions": 24
+    },
+    "gpt-4o": {
+     "cover": 0.576,
+     "low": 0.4561042239230856,
+     "high": 0.6958957760769143,
+     "names": 125,
+     "questions": 24
+    },
+    "gpt-4o-mini": {
+     "cover": 0.42138364779874216,
+     "low": 0.3248597482017026,
+     "high": 0.5179075473957817,
+     "names": 159,
+     "questions": 24
+    }
+   },
+   "read_as": {
+    "entries": 513
+   }
+  },
+  "GRO": {
+   "cover": 0.45664739884393063,
+   "low": 0.39536530184604607,
+   "high": 0.5179294958418151,
+   "names": 1384,
+   "questions": 15,
+   "enough_sorted": true,
+   "answers": 135,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.0,
+   "unlisted_brands": 68,
+   "unlisted_in_open_top_5": 0,
+   "unlisted_in_open_top_10": 4,
+   "places_lost_by_listed_top_10_median": 4.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.45664739884393063,
+    "low": 0.39536530184604607,
+    "high": 0.5179294958418151,
+    "names": 1384,
+    "questions": 15
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.45664739884393063,
+    "low": 0.39536530184604607,
+    "high": 0.5179294958418151,
+    "names": 1384,
+    "questions": 15
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.4748201438848921,
+     "low": 0.4043638745559864,
+     "high": 0.5452764132137977,
+     "names": 417,
+     "questions": 15
+    },
+    "gemini-4-argon": {
+     "cover": 0.40585009140767825,
+     "low": 0.3396331282210091,
+     "high": 0.4720670545943474,
+     "names": 547,
+     "questions": 15
+    },
+    "gpt-6-astra": {
+     "cover": 0.5047619047619047,
+     "low": 0.4426830409130717,
+     "high": 0.5668407686107377,
+     "names": 420,
+     "questions": 15
+    }
+   },
+   "by_study": {
+    "v1.28": {
+     "cover": 0.45664739884393063,
+     "low": 0.39536530184604607,
+     "high": 0.5179294958418151,
+     "names": 1384,
+     "questions": 15
+    }
+   },
+   "v1.44_by_ai": {},
+   "read_as": {
+    "entries": 135
+   }
+  },
+  "QSR": {
+   "cover": 0.7005395683453237,
+   "low": 0.6225934641338727,
+   "high": 0.7784856725567747,
+   "names": 1112,
+   "questions": 15,
+   "enough_sorted": true,
+   "answers": 135,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.0,
+   "unlisted_brands": 53,
+   "unlisted_in_open_top_5": 0,
+   "unlisted_in_open_top_10": 0,
+   "places_lost_by_listed_top_10_median": 0.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.7005395683453237,
+    "low": 0.6225934641338727,
+    "high": 0.7784856725567747,
+    "names": 1112,
+    "questions": 15
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.7005395683453237,
+    "low": 0.6225934641338727,
+    "high": 0.7784856725567747,
+    "names": 1112,
+    "questions": 15
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.7098591549295775,
+     "low": 0.6231236865908426,
+     "high": 0.7965946232683124,
+     "names": 355,
+     "questions": 15
+    },
+    "gemini-4-argon": {
+     "cover": 0.6314553990610329,
+     "low": 0.5313889273058935,
+     "high": 0.7315218708161723,
+     "names": 426,
+     "questions": 15
+    },
+    "gpt-6-astra": {
+     "cover": 0.7794561933534743,
+     "low": 0.7021693633319185,
+     "high": 0.85674302337503,
+     "names": 331,
+     "questions": 15
+    }
+   },
+   "by_study": {
+    "v1.28": {
+     "cover": 0.7005395683453237,
+     "low": 0.6225934641338727,
+     "high": 0.7784856725567747,
+     "names": 1112,
+     "questions": 15
+    }
+   },
+   "v1.44_by_ai": {},
+   "read_as": {
+    "entries": 135
+   }
+  },
+  "APR": {
+   "cover": 0.40383561643835614,
+   "low": 0.34860347053142404,
+   "high": 0.45906776234528823,
+   "names": 1825,
+   "questions": 15,
+   "enough_sorted": true,
+   "answers": 135,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.0,
+   "unlisted_brands": 84,
+   "unlisted_in_open_top_5": 2,
+   "unlisted_in_open_top_10": 6,
+   "places_lost_by_listed_top_10_median": 5.5,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.40383561643835614,
+    "low": 0.34860347053142404,
+    "high": 0.45906776234528823,
+    "names": 1825,
+    "questions": 15
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.40383561643835614,
+    "low": 0.34860347053142404,
+    "high": 0.45906776234528823,
+    "names": 1825,
+    "questions": 15
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.4175084175084175,
+     "low": 0.3569737524828478,
+     "high": 0.4780430825339872,
+     "names": 594,
+     "questions": 15
+    },
+    "gemini-4-argon": {
+     "cover": 0.3402777777777778,
+     "low": 0.27409081023073684,
+     "high": 0.40646474532481874,
+     "names": 720,
+     "questions": 15
+    },
+    "gpt-6-astra": {
+     "cover": 0.4774951076320939,
+     "low": 0.4224268994639903,
+     "high": 0.5325633158001974,
+     "names": 511,
+     "questions": 15
+    }
+   },
+   "by_study": {
+    "v1.28": {
+     "cover": 0.40383561643835614,
+     "low": 0.34860347053142404,
+     "high": 0.45906776234528823,
+     "names": 1825,
+     "questions": 15
+    }
+   },
+   "v1.44_by_ai": {},
+   "read_as": {
+    "entries": 135
+   }
+  },
+  "PHA": {
+   "cover": 0.6567992599444958,
+   "low": 0.5675142857610718,
+   "high": 0.7460842341279199,
+   "names": 1081,
+   "questions": 15,
+   "enough_sorted": true,
+   "answers": 135,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.0,
+   "unlisted_brands": 42,
+   "unlisted_in_open_top_5": 0,
+   "unlisted_in_open_top_10": 3,
+   "places_lost_by_listed_top_10_median": 1.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.6567992599444958,
+    "low": 0.5675142857610718,
+    "high": 0.7460842341279199,
+    "names": 1081,
+    "questions": 15
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.6567992599444958,
+    "low": 0.5675142857610718,
+    "high": 0.7460842341279199,
+    "names": 1081,
+    "questions": 15
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.6838905775075987,
+     "low": 0.5653609104940857,
+     "high": 0.8024202445211118,
+     "names": 329,
+     "questions": 15
+    },
+    "gemini-4-argon": {
+     "cover": 0.5543237250554324,
+     "low": 0.46869208375822563,
+     "high": 0.6399553663526392,
+     "names": 451,
+     "questions": 15
+    },
+    "gpt-6-astra": {
+     "cover": 0.7807308970099668,
+     "low": 0.6912840175193817,
+     "high": 0.8701777765005518,
+     "names": 301,
+     "questions": 15
+    }
+   },
+   "by_study": {
+    "v1.28": {
+     "cover": 0.6567992599444958,
+     "low": 0.5675142857610718,
+     "high": 0.7460842341279199,
+     "names": 1081,
+     "questions": 15
+    }
+   },
+   "v1.44_by_ai": {},
+   "read_as": {
+    "entries": 135
+   }
+  },
+  "CVF": {
+   "cover": 0.6821651630811936,
+   "low": 0.5838068330982833,
+   "high": 0.7805234930641038,
+   "names": 1441,
+   "questions": 15,
+   "enough_sorted": true,
+   "answers": 135,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.0,
+   "unlisted_brands": 49,
+   "unlisted_in_open_top_5": 1,
+   "unlisted_in_open_top_10": 1,
+   "places_lost_by_listed_top_10_median": 1.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.6821651630811936,
+    "low": 0.5838068330982833,
+    "high": 0.7805234930641038,
+    "names": 1441,
+    "questions": 15
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.6821651630811936,
+    "low": 0.5838068330982833,
+    "high": 0.7805234930641038,
+    "names": 1441,
+    "questions": 15
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.6854368932038835,
+     "low": 0.573098406812349,
+     "high": 0.7977753795954179,
+     "names": 515,
+     "questions": 15
+    },
+    "gemini-4-argon": {
+     "cover": 0.6319845857418112,
+     "low": 0.52082461032267,
+     "high": 0.7431445611609523,
+     "names": 519,
+     "questions": 15
+    },
+    "gpt-6-astra": {
+     "cover": 0.742014742014742,
+     "low": 0.6633263230256355,
+     "high": 0.8207031610038485,
+     "names": 407,
+     "questions": 15
+    }
+   },
+   "by_study": {
+    "v1.28": {
+     "cover": 0.6821651630811936,
+     "low": 0.5838068330982833,
+     "high": 0.7805234930641038,
+     "names": 1441,
+     "questions": 15
+    }
+   },
+   "v1.44_by_ai": {},
+   "read_as": {
+    "entries": 135
+   }
+  },
+  "FAS": {
+   "cover": 0.416733708769107,
+   "low": 0.28601316714934755,
+   "high": 0.5474542503888664,
+   "names": 1243,
+   "questions": 15,
+   "enough_sorted": true,
+   "answers": 135,
+   "unknown_share": 0.0,
+   "answers_without_a_listed_brand": 0.05185185185185185,
+   "unlisted_brands": 117,
+   "unlisted_in_open_top_5": 2,
+   "unlisted_in_open_top_10": 4,
+   "places_lost_by_listed_top_10_median": 2.0,
+   "unknown_counted_as_unlisted": {
+    "cover": 0.416733708769107,
+    "low": 0.28601316714934755,
+    "high": 0.5474542503888664,
+    "names": 1243,
+    "questions": 15
+   },
+   "with_the_owners_smaller_brands": {
+    "cover": 0.416733708769107,
+    "low": 0.28601316714934755,
+    "high": 0.5474542503888664,
+    "names": 1243,
+    "questions": 15
+   },
+   "by_ai": {
+    "claude-fable-5-2": {
+     "cover": 0.37089201877934275,
+     "low": 0.22412480111459815,
+     "high": 0.5176592364440873,
+     "names": 426,
+     "questions": 15
+    },
+    "gemini-4-argon": {
+     "cover": 0.2975929978118162,
+     "low": 0.2063208825298909,
+     "high": 0.3888651130937415,
+     "names": 457,
+     "questions": 15
+    },
+    "gpt-6-astra": {
+     "cover": 0.6222222222222222,
+     "low": 0.44458264848423223,
+     "high": 0.7998617959602122,
+     "names": 360,
+     "questions": 15
+    }
+   },
+   "by_study": {
+    "v1.28": {
+     "cover": 0.416733708769107,
+     "low": 0.28601316714934755,
+     "high": 0.5474542503888664,
+     "names": 1243,
+     "questions": 15
+    }
+   },
+   "v1.44_by_ai": {},
+   "read_as": {
+    "entries": 135
+   }
+  }
+ },
+ "lock_commit": "cdf06857c0c39828ee0562a3cfa261b0f3808eec"
+}
