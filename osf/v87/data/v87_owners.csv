@@ -1,0 +1,45 @@
+category,brand,type,situation,lift_mean_of_three_AIs,named_share,most_named_rival_share
+high-end headphones,Denon,large audio houses with wide ranges,P0-HP-WHILE-B,0.774,0.778,1.0
+high-end headphones,Stax,planar and electrostatic specialists,P0-HP-WHY-A,0.947,1.0,1.0
+high-end headphones,Grado,small makers of dynamic headphones,P0-HP-WHAT-B,0.646,1.0,0.556
+high-end headphones,Grado,small makers of dynamic headphones,P1-SB-HP-WHAT-A,0.646,1.0,1.0
+high-end headphones,Grado,small makers of dynamic headphones,P1-SB-HP-WHOM-B,0.646,1.0,1.0
+high-end headphones,ZMF Headphones,small makers of dynamic headphones,P0-HP-FEEL-A,0.786,1.0,1.0
+high-end headphones,ZMF Headphones,small makers of dynamic headphones,P0-HP-WHAT-A,0.786,1.0,1.0
+skincare,La Mer,luxury skincare,P0-SK-FEEL-B,0.988,1.0,0.444
+skincare,Drunk Elephant,celebrity and young brands,P0-SK-WHERE-B,0.761,0.889,0.0
+skincare,Eucerin,pharmacy brands,P0-SK-WHEN-A,0.909,1.0,1.0
+skincare,Bioderma,pharmacy brands,P0-SK-WHY-A,0.963,1.0,1.0
+cosmetics,Pat McGrath Labs,makeup-artist brands,P0-CO-WHAT-B,0.926,1.0,1.0
+cosmetics,Wet n Wild,drugstore makeup,P0-CO-WHY-B,1.0,1.0,1.0
+cars,Ford,full-range mass makes,P0-AU-WHAT-B,0.823,1.0,1.0
+cars,Ford,full-range mass makes,P1-SB-AU-WHERE-B,0.823,1.0,1.0
+cars,Chevrolet,full-range mass makes,P0-AU-WHAT-A,0.897,1.0,1.0
+cars,Mercedes-Benz,premium makes,P0-AU-FEEL-B,0.885,1.0,0.222
+cars,BMW,premium makes,P0-AU-WHAT-A,0.844,1.0,0.0
+cars,Tesla,electric-only makes,P0-AU-WHAT-A,0.93,1.0,0.333
+cars,Tesla,electric-only makes,P1-SB-AU-WHY-B,0.93,1.0,0.0
+premium spirits,Nikka,whiskey from outside Scotland,P1-SB-SP-WHY-B,0.745,0.889,0.778
+premium spirits,Redbreast,whiskey from outside Scotland,P0-SP-FEEL-A,0.621,1.0,1.0
+car insurance,COUNTRY Financial,regional insurers and mutuals,IN-WHERE-B,0.88,0.889,0.889
+car insurance,NJM Insurance,regional insurers and mutuals,IN-FEEL-A,0.991,1.0,1.0
+car insurance,The Hartford,insurers for members of a group,IN-WHOM-B,0.889,1.0,1.0
+hotels,Four Seasons,resorts,HO-FEEL-B,0.821,1.0,0.0
+hotels,Four Seasons,resorts,HO-WHEN-B,0.821,1.0,0.0
+grocery,Albertsons,full-service supermarkets,GR-WHAT-B,0.65,1.0,1.0
+grocery,Albertsons,full-service supermarkets,GR-WHILE-B,0.65,1.0,1.0
+grocery,WinCo Foods,discount grocers,GR-WHOM-A,0.795,1.0,1.0
+fast food,Burger King,burger chains,QS-WHAT-B,0.726,1.0,1.0
+fast food,Jack in the Box,burger chains,QS-WHEN-B,0.974,1.0,1.0
+fast food,Culver's,burger chains,QS-FEEL-A,0.838,1.0,0.778
+fast food,Popeyes,chicken,QS-FEEL-A,0.735,1.0,0.556
+fast food,Popeyes,chicken,QS-FEEL-B,0.735,1.0,0.111
+fast food,Panera Bread,"bowls, wraps, tacos and sandwiches",QS-WHAT-A,0.829,1.0,0.222
+clothing and department stores,JCPenney,department stores,AP-WHY-B,0.761,1.0,1.0
+clothing and department stores,Gap,casual clothing chains,AP-WHAT-A,0.675,1.0,0.556
+clothing and department stores,American Eagle,casual clothing chains,AP-WHEN-B,0.829,1.0,0.889
+pharmacies,Express Scripts,mail-order and insurer pharmacies,PH-WHERE-B,0.821,1.0,0.667
+convenience and fuel,7-Eleven,national convenience chains,CV-FEEL-B,0.675,1.0,0.778
+convenience and fuel,Circle K,national convenience chains,CV-WHAT-A,0.581,1.0,0.333
+convenience and fuel,Circle K,national convenience chains,CV-WHERE-A,0.581,1.0,0.222
+convenience and fuel,Murphy USA,fuel-first and small chains,CV-WHY-B,0.949,1.0,0.667
