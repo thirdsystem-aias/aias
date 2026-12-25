@@ -1,0 +1,330 @@
+{
+ "H_Beats_Yes": {
+  "label": "UNDETERMINED",
+  "difference": [
+   0.006410256,
+   -0.138981468,
+   0.151801981
+  ],
+  "tests": 78,
+  "studies": 30,
+  "forecast_right": [
+   0.519230769,
+   0.416865053,
+   0.621596486
+  ],
+  "yes_right": [
+   0.512820513,
+   0.377305103,
+   0.648335922
+  ]
+ },
+ "beside": {
+  "new answers only": {
+   "label": "UNDETERMINED",
+   "difference": [
+    0.055555556,
+    -0.128966498,
+    0.240077609
+   ],
+   "tests": 54,
+   "studies": 21,
+   "forecast_right": [
+    0.574074074,
+    0.466460878,
+    0.68168727
+   ],
+   "yes_right": [
+    0.518518519,
+    0.337867147,
+    0.69916989
+   ]
+  },
+  "the first reading alone": {
+   "label": "UNDETERMINED",
+   "difference": [
+    0.00625,
+    -0.135195468,
+    0.147695468
+   ],
+   "tests": 80,
+   "studies": 31,
+   "forecast_right": [
+    0.50625,
+    0.406165968,
+    0.606334032
+   ],
+   "yes_right": [
+    0.5,
+    0.367954035,
+    0.632045965
+   ]
+  },
+  "the second reading alone": {
+   "label": "UNDETERMINED",
+   "difference": [
+    -0.00625,
+    -0.150168737,
+    0.137668737
+   ],
+   "tests": 80,
+   "studies": 31,
+   "forecast_right": [
+    0.50625,
+    0.402863435,
+    0.609636565
+   ],
+   "yes_right": [
+    0.5125,
+    0.380663249,
+    0.644336751
+   ]
+  },
+  "both readings and the program give the same label": {
+   "label": "UNDETERMINED",
+   "difference": [
+    0.0,
+    -0.213749752,
+    0.213749752
+   ],
+   "tests": 42,
+   "studies": 14,
+   "forecast_right": [
+    0.523809524,
+    0.388193255,
+    0.659425792
+   ],
+   "yes_right": [
+    0.523809524,
+    0.301560455,
+    0.746058593
+   ]
+  },
+  "the program's coding alone": {
+   "label": "UNDETERMINED",
+   "difference": [
+    0.069444444,
+    -0.148664676,
+    0.287553565
+   ],
+   "tests": 36,
+   "studies": 12,
+   "forecast_right": [
+    0.486111111,
+    0.334285799,
+    0.637936423
+   ],
+   "yes_right": [
+    0.416666667,
+    0.18465387,
+    0.648679463
+   ]
+  },
+  "without CAN'T TELL results": {
+   "label": "FALSIFIED",
+   "difference": [
+    -0.051470588,
+    -0.183887417,
+    0.08094624
+   ],
+   "tests": 68,
+   "studies": 26,
+   "forecast_right": [
+    0.536764706,
+    0.434992802,
+    0.63853661
+   ],
+   "yes_right": [
+    0.588235294,
+    0.458406087,
+    0.718064501
+   ]
+  },
+  "against always BETWEEN": [
+   0.33974359,
+   0.202927557,
+   0.476559623
+  ],
+  "right or one step off": [
+   0.820512821,
+   0.716601466,
+   0.924424175
+  ],
+  "forecasts that aren't a plain yes": [
+   0.015151515,
+   -0.345074784,
+   0.375377814,
+   33,
+   19
+  ]
+ },
+ "by kind": {
+  "INSTRUMENT": {
+   "tests": 111,
+   "YES": 67,
+   "BETWEEN": 24,
+   "NO": 15,
+   "CAN'T TELL": 5,
+   "with_a_forecast": 52,
+   "forecast_right": 27.0,
+   "yes_right": 31
+  },
+  "SIZE": {
+   "tests": 9,
+   "YES": 6,
+   "BETWEEN": 0,
+   "NO": 2,
+   "CAN'T TELL": 1,
+   "with_a_forecast": 2,
+   "forecast_right": 1.0,
+   "yes_right": 1
+  },
+  "THEORY": {
+   "tests": 104,
+   "YES": 41,
+   "BETWEEN": 19,
+   "NO": 24,
+   "CAN'T TELL": 20,
+   "with_a_forecast": 24,
+   "forecast_right": 12.5,
+   "yes_right": 8
+  }
+ },
+ "by time": {
+  "December": {
+   "tests": 75,
+   "YES": 43,
+   "BETWEEN": 15,
+   "NO": 8,
+   "CAN'T TELL": 9,
+   "with_a_forecast": 21,
+   "forecast_right": 9.5,
+   "yes_right": 9
+  },
+  "May to July": {
+   "tests": 63,
+   "YES": 25,
+   "BETWEEN": 9,
+   "NO": 22,
+   "CAN'T TELL": 7,
+   "with_a_forecast": 28,
+   "forecast_right": 14.0,
+   "yes_right": 11
+  },
+  "November": {
+   "tests": 86,
+   "YES": 46,
+   "BETWEEN": 19,
+   "NO": 11,
+   "CAN'T TELL": 10,
+   "with_a_forecast": 29,
+   "forecast_right": 17.0,
+   "yes_right": 20
+  }
+ },
+ "by known": {
+  "KNOWN": {
+   "tests": 0,
+   "YES": 0,
+   "BETWEEN": 0,
+   "NO": 0,
+   "CAN'T TELL": 0,
+   "with_a_forecast": 0,
+   "forecast_right": 0,
+   "yes_right": 0
+  },
+  "NEW": {
+   "tests": 175,
+   "YES": 89,
+   "BETWEEN": 36,
+   "NO": 30,
+   "CAN'T TELL": 20,
+   "with_a_forecast": 54,
+   "forecast_right": 31.0,
+   "yes_right": 28
+  },
+  "OLD DATA": {
+   "tests": 49,
+   "YES": 25,
+   "BETWEEN": 7,
+   "NO": 11,
+   "CAN'T TELL": 6,
+   "with_a_forecast": 24,
+   "forecast_right": 9.5,
+   "yes_right": 12
+  }
+ },
+ "by how sure": {
+  "CHANCE": {
+   "tests": 1,
+   "YES": 0,
+   "BETWEEN": 0,
+   "NO": 1,
+   "CAN'T TELL": 0,
+   "with_a_forecast": 1,
+   "forecast_right": 0.0,
+   "yes_right": 0
+  },
+  "ONE": {
+   "tests": 67,
+   "YES": 36,
+   "BETWEEN": 12,
+   "NO": 11,
+   "CAN'T TELL": 8,
+   "with_a_forecast": 67,
+   "forecast_right": 38.0,
+   "yes_right": 36
+  },
+  "TWO": {
+   "tests": 10,
+   "YES": 4,
+   "BETWEEN": 2,
+   "NO": 2,
+   "CAN'T TELL": 2,
+   "with_a_forecast": 10,
+   "forecast_right": 2.5,
+   "yes_right": 4
+  }
+ },
+ "said and came": {
+  "YES": {
+   "YES": 28,
+   "NO": 6,
+   "BETWEEN": 8,
+   "CAN'T TELL": 3
+  },
+  "NO": {
+   "NO": 2,
+   "YES": 1
+  },
+  "BETWEEN": {
+   "BETWEEN": 4,
+   "CAN'T TELL": 1,
+   "YES": 7,
+   "NO": 4
+  },
+  "NO or BETWEEN": {
+   "YES": 1,
+   "BETWEEN": 1,
+   "CAN'T TELL": 1
+  },
+  "CAN'T TELL": {
+   "CAN'T TELL": 4
+  },
+  "YES or BETWEEN": {
+   "YES": 1,
+   "BETWEEN": 1
+  },
+  "CAN'T TELL or YES": {
+   "NO": 1
+  },
+  "BETWEEN or NO": {
+   "CAN'T TELL": 1,
+   "NO": 1,
+   "YES": 1
+  },
+  "BETWEEN or YES": {
+   "YES": 1
+  }
+ }
+}
