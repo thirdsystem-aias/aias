@@ -1,0 +1,72 @@
+id,study,test,label,chance,figure_80_percent_range,why
+f01,v0.80,H_NumberOne,CONFIRMED,0.01,0.40 to 0.62,The archive gives about one half; lists of 12 questions are short
+f01,v0.80,H_NumberOne,UNDETERMINED,0.07,,
+f01,v0.80,H_NumberOne,FALSIFIED,0.92,,
+f02,v0.80,H_One,CONFIRMED,0.08,0.36 to 0.60,"The archive gives 0.46, near the bar, with 16 categories"
+f02,v0.80,H_One,UNDETERMINED,0.74,,
+f02,v0.80,H_One,FALSIFIED,0.18,,
+f03,v0.80,check before printing,PASS,0.95,,Almost any steady order passes
+f03,v0.80,check before printing,FAIL,0.05,,
+f04,v0.81,H_Further,CONFIRMED,0.33,0.00 to 0.13,"Another maker and other training text, but thinking on and the same fame; older US models lay between 0.00 and 0.16"
+f04,v0.81,H_Further,UNDETERMINED,0.37,,
+f04,v0.81,H_Further,FALSIFIED,0.30,,
+f05,v0.79,gate,GO,0.75,,Real ties of fame and searches are often near 0.6; wrong topics can cost brands or push the corrected link up
+f05,v0.79,gate,STOP,0.25,,
+f06,v0.79,H_Adds,CONFIRMED,0.60,0.08 to 0.40,"Searches are noisy, so fame should add something"
+f06,v0.79,H_Adds,UNDETERMINED,0.35,,
+f06,v0.79,H_Adds,FALSIFIED,0.05,,
+f07,v0.79,H_Closer,KNOWN,0.15,-0.15 to 0.15,Equal pull ends as cannot tell in nearly every made-up world
+f07,v0.79,H_Closer,SEARCHES,0.15,,
+f07,v0.79,H_Closer,CAN'T TELL,0.70,,
+f08,v0.79,H_Cheap,CONFIRMED,0.18,-0.05 to 0.40,A lean to dearer names is plausible; it must hold without each question
+f08,v0.79,H_Cheap,UNDETERMINED,0.57,,
+f08,v0.79,H_Cheap,FALSIFIED,0.25,,
+f09,v0.79,H_Liked,CONFIRMED,0.50,0.05 to 0.35,The questions ask for a recommendation and for trust
+f09,v0.79,H_Liked,UNDETERMINED,0.42,,
+f09,v0.79,H_Liked,FALSIFIED,0.08,,
+f10,v0.79,H_Old,CONFIRMED,0.15,-0.10 to 0.20,No strong reason either way
+f10,v0.79,H_Old,UNDETERMINED,0.45,,
+f10,v0.79,H_Old,FALSIFIED,0.40,,
+f11,v0.79,H_Searched,CONFIRMED,0.30,0.00 to 0.30,"Searches carry size, which fame at the ceiling misses; the second version is hard"
+f11,v0.79,H_Searched,UNDETERMINED,0.60,,
+f11,v0.79,H_Searched,FALSIFIED,0.10,,
+f12,v0.79,H_Known,CONFIRMED,0.62,0.35 to 0.60,Earlier figures were 0.59 with fame and 0.49 with sales
+f12,v0.79,H_Known,UNDETERMINED,0.35,,
+f12,v0.79,H_Known,FALSIFIED,0.03,,
+f13,v0.85,H_Idea_Leads_To_Brand,CONFIRMED,0.66,7 to 25,Many ideas fit one brand closely; the vague ones pull the mean down
+f13,v0.85,H_Idea_Leads_To_Brand,UNDETERMINED,0.29,,
+f13,v0.85,H_Idea_Leads_To_Brand,FALSIFIED,0.05,,
+f14,v0.85,owner or leader,LEADER AHEAD,0.10,,Needs a strong link in most categories
+f14,v0.85,owner or leader,OWNER AHEAD,0.35,,
+f14,v0.85,owner or leader,CAN'T TELL,0.55,,
+f15,v0.85,can be checked or not,CHECKABLE MORE,0.55,,Facts about a company lead to it; the interval over eight categories is wide
+f15,v0.85,can be checked or not,MOODS MORE,0.01,,
+f15,v0.85,can be checked or not,CAN'T TELL,0.44,,
+f16,v0.85,known to people,BETTER KNOWN MORE,0.20,-0.10 to 0.35,"A small link is likely, and 77 lines are few"
+f16,v0.85,known to people,LITTLE OR NO LINK,0.35,,
+f16,v0.85,known to people,CAN'T TELL,0.45,,
+f17,v0.86,gate,GO,0.82,,"Two of four wordings ask outright to choose, so a rate under 10% is the main risk"
+f17,v0.86,gate,STOP,0.18,,
+f18,v0.86,H_Hand_Back,CONFIRMED,0.45,0.15 to 0.70,"A jacket needs a style and a size, a detergent does not; 23 products are few"
+f18,v0.86,H_Hand_Back,UNDETERMINED,0.48,,
+f18,v0.86,H_Hand_Back,FALSIFIED,0.07,,
+f19,v0.86,interview,YES,0.15,-8 to 8,A setting gives more to go on as often as it raises a question
+f19,v0.86,interview,THE OTHER WAY,0.15,,
+f19,v0.86,interview,CAN'T TELL,0.70,,
+f20,v0.89,"main question, H_Stay",CONFIRMED,0.30,65 to 93,"Stay is likely to win, but every wording and every model has to clear 75%"
+f20,v0.89,"main question, H_Stay",UNDETERMINED,0.62,,
+f20,v0.89,"main question, H_Stay",FALSIFIED,0.08,,
+f21,v0.89,"second question, H_Lead",CONFIRMED,0.07,-10 to 10,Nothing says that fame protects a satisfied customer; large banks also have critics
+f21,v0.89,"second question, H_Lead",UNDETERMINED,0.35,,
+f21,v0.89,"second question, H_Lead",FALSIFIED,0.33,,
+f21,v0.89,"second question, H_Lead",NOTHING TO COMPARE,0.25,,
+f22,v0.89,check with a complaint,FALLS CLEARLY,0.85,25 to 80,Let down twice this year is a plain reason to go
+f22,v0.89,check with a complaint,HARDLY MOVES,0.03,,
+f22,v0.89,check with a complaint,CAN'T TELL,0.11,,
+f22,v0.89,check with a complaint,NO ROOM,0.01,,
+f23,v0.90,H_Light_Buyer,CONFIRMED,0.15,-4 to 10,One-name answers move little with one sentence; regulars may get other names in chains
+f23,v0.90,H_Light_Buyer,UNDETERMINED,0.45,,
+f23,v0.90,H_Light_Buyer,FALSIFIED,0.40,,
+f24,v0.90,H_Known,MORE,0.12,,Two ways of counting have to agree
+f24,v0.90,H_Known,NO,0.28,,
+f24,v0.90,H_Known,CAN'T TELL,0.60,,
