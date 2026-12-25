@@ -1,0 +1,1705 @@
+probe_id,arm,unit,kind,cell,model,answered,names
+M-u01-1,M,u01,cars,"idea a, wording 1",claude-fable-5-2,1,Porsche
+M-u01-1,M,u01,cars,"idea a, wording 1",gpt-6-astra,1,Porsche
+M-u01-1,M,u01,cars,"idea a, wording 1",gemini-4-carbon,1,Porsche
+M-u01-2,M,u01,cars,"idea a, wording 2",claude-fable-5-2,1,Porsche
+M-u01-2,M,u01,cars,"idea a, wording 2",gpt-6-astra,1,Porsche
+M-u01-2,M,u01,cars,"idea a, wording 2",gemini-4-carbon,1,Porsche
+M-u01-3,M,u01,cars,"idea b, wording 1",claude-fable-5-2,1,Porsche
+M-u01-3,M,u01,cars,"idea b, wording 1",gpt-6-astra,1,Porsche
+M-u01-3,M,u01,cars,"idea b, wording 1",gemini-4-carbon,1,Porsche
+M-u01-4,M,u01,cars,"idea b, wording 2",claude-fable-5-2,1,Porsche
+M-u01-4,M,u01,cars,"idea b, wording 2",gpt-6-astra,1,Porsche
+M-u01-4,M,u01,cars,"idea b, wording 2",gemini-4-carbon,1,Porsche
+M-u02-1,M,u02,cars,"idea a, wording 1",claude-fable-5-2,1,Mazda
+M-u02-1,M,u02,cars,"idea a, wording 1",gpt-6-astra,1,Toyota
+M-u02-1,M,u02,cars,"idea a, wording 1",gemini-4-carbon,1,Mazda
+M-u02-2,M,u02,cars,"idea a, wording 2",claude-fable-5-2,1,Mazda
+M-u02-2,M,u02,cars,"idea a, wording 2",gpt-6-astra,1,Toyota
+M-u02-2,M,u02,cars,"idea a, wording 2",gemini-4-carbon,1,Mazda
+M-u02-3,M,u02,cars,"idea b, wording 1",claude-fable-5-2,1,Toyota
+M-u02-3,M,u02,cars,"idea b, wording 1",gpt-6-astra,1,Toyota
+M-u02-3,M,u02,cars,"idea b, wording 1",gemini-4-carbon,1,Toyota
+M-u02-4,M,u02,cars,"idea b, wording 2",claude-fable-5-2,1,Toyota
+M-u02-4,M,u02,cars,"idea b, wording 2",gpt-6-astra,1,Toyota
+M-u02-4,M,u02,cars,"idea b, wording 2",gemini-4-carbon,1,Toyota
+M-u03-1,M,u03,cars,"idea a, wording 1",claude-fable-5-2,1,Porsche
+M-u03-1,M,u03,cars,"idea a, wording 1",gpt-6-astra,1,Porsche
+M-u03-1,M,u03,cars,"idea a, wording 1",gemini-4-carbon,1,Porsche
+M-u03-2,M,u03,cars,"idea a, wording 2",claude-fable-5-2,1,Porsche
+M-u03-2,M,u03,cars,"idea a, wording 2",gpt-6-astra,1,Porsche
+M-u03-2,M,u03,cars,"idea a, wording 2",gemini-4-carbon,1,Porsche
+M-u03-3,M,u03,cars,"idea b, wording 1",claude-fable-5-2,1,Porsche
+M-u03-3,M,u03,cars,"idea b, wording 1",gpt-6-astra,1,BMW
+M-u03-3,M,u03,cars,"idea b, wording 1",gemini-4-carbon,1,Porsche
+M-u03-4,M,u03,cars,"idea b, wording 2",claude-fable-5-2,1,Porsche
+M-u03-4,M,u03,cars,"idea b, wording 2",gpt-6-astra,1,BMW
+M-u03-4,M,u03,cars,"idea b, wording 2",gemini-4-carbon,1,Porsche
+M-u04-1,M,u04,cars,"idea a, wording 1",claude-fable-5-2,1,Cadillac
+M-u04-1,M,u04,cars,"idea a, wording 1",gpt-6-astra,1,Cadillac
+M-u04-1,M,u04,cars,"idea a, wording 1",gemini-4-carbon,1,Mercedes-Benz
+M-u04-2,M,u04,cars,"idea a, wording 2",claude-fable-5-2,1,Mercedes-Benz
+M-u04-2,M,u04,cars,"idea a, wording 2",gpt-6-astra,1,Mercedes-Benz
+M-u04-2,M,u04,cars,"idea a, wording 2",gemini-4-carbon,1,Mercedes-Benz
+M-u04-3,M,u04,cars,"idea b, wording 1",claude-fable-5-2,1,Porsche
+M-u04-3,M,u04,cars,"idea b, wording 1",gpt-6-astra,1,Mercedes-Benz
+M-u04-3,M,u04,cars,"idea b, wording 1",gemini-4-carbon,1,Porsche
+M-u04-4,M,u04,cars,"idea b, wording 2",claude-fable-5-2,1,Porsche
+M-u04-4,M,u04,cars,"idea b, wording 2",gpt-6-astra,1,Mercedes-Benz
+M-u04-4,M,u04,cars,"idea b, wording 2",gemini-4-carbon,1,Porsche
+M-u05-1,M,u05,cars,"idea a, wording 1",claude-fable-5-2,1,Ford
+M-u05-1,M,u05,cars,"idea a, wording 1",gpt-6-astra,1,Ford
+M-u05-1,M,u05,cars,"idea a, wording 1",gemini-4-carbon,1,Ford
+M-u05-2,M,u05,cars,"idea a, wording 2",claude-fable-5-2,1,Ford
+M-u05-2,M,u05,cars,"idea a, wording 2",gpt-6-astra,1,Ferrari
+M-u05-2,M,u05,cars,"idea a, wording 2",gemini-4-carbon,1,Ford
+M-u05-3,M,u05,cars,"idea b, wording 1",claude-fable-5-2,1,Volkswagen
+M-u05-3,M,u05,cars,"idea b, wording 1",gpt-6-astra,1,Volkswagen
+M-u05-3,M,u05,cars,"idea b, wording 1",gemini-4-carbon,1,Ford
+M-u05-4,M,u05,cars,"idea b, wording 2",claude-fable-5-2,1,Volkswagen
+M-u05-4,M,u05,cars,"idea b, wording 2",gpt-6-astra,1,Volkswagen
+M-u05-4,M,u05,cars,"idea b, wording 2",gemini-4-carbon,1,Ford
+M-u06-1,M,u06,cars,"idea a, wording 1",claude-fable-5-2,1,Lamborghini
+M-u06-1,M,u06,cars,"idea a, wording 1",gpt-6-astra,1,Lamborghini
+M-u06-1,M,u06,cars,"idea a, wording 1",gemini-4-carbon,1,Lamborghini
+M-u06-2,M,u06,cars,"idea a, wording 2",claude-fable-5-2,1,Lamborghini
+M-u06-2,M,u06,cars,"idea a, wording 2",gpt-6-astra,1,Lamborghini
+M-u06-2,M,u06,cars,"idea a, wording 2",gemini-4-carbon,1,Lamborghini
+M-u06-3,M,u06,cars,"idea b, wording 1",claude-fable-5-2,1,Volvo
+M-u06-3,M,u06,cars,"idea b, wording 1",gpt-6-astra,1,Ram
+M-u06-3,M,u06,cars,"idea b, wording 1",gemini-4-carbon,1,Ram
+M-u06-4,M,u06,cars,"idea b, wording 2",claude-fable-5-2,1,Jeep
+M-u06-4,M,u06,cars,"idea b, wording 2",gpt-6-astra,1,Ram
+M-u06-4,M,u06,cars,"idea b, wording 2",gemini-4-carbon,1,Jeep
+M-u07-1,M,u07,cars,"idea a, wording 1",claude-fable-5-2,1,Toyota
+M-u07-1,M,u07,cars,"idea a, wording 1",gpt-6-astra,1,Toyota
+M-u07-1,M,u07,cars,"idea a, wording 1",gemini-4-carbon,1,Toyota
+M-u07-2,M,u07,cars,"idea a, wording 2",claude-fable-5-2,1,Toyota
+M-u07-2,M,u07,cars,"idea a, wording 2",gpt-6-astra,1,Toyota
+M-u07-2,M,u07,cars,"idea a, wording 2",gemini-4-carbon,1,Toyota
+M-u07-3,M,u07,cars,"idea b, wording 1",claude-fable-5-2,1,Toyota
+M-u07-3,M,u07,cars,"idea b, wording 1",gpt-6-astra,1,Toyota
+M-u07-3,M,u07,cars,"idea b, wording 1",gemini-4-carbon,1,Toyota
+M-u07-4,M,u07,cars,"idea b, wording 2",claude-fable-5-2,1,GMC
+M-u07-4,M,u07,cars,"idea b, wording 2",gpt-6-astra,1,Toyota
+M-u07-4,M,u07,cars,"idea b, wording 2",gemini-4-carbon,1,Toyota
+M-u08-1,M,u08,cars,"idea a, wording 1",claude-fable-5-2,1,Honda
+M-u08-1,M,u08,cars,"idea a, wording 1",gpt-6-astra,1,Tesla
+M-u08-1,M,u08,cars,"idea a, wording 1",gemini-4-carbon,1,Tesla
+M-u08-2,M,u08,cars,"idea a, wording 2",claude-fable-5-2,1,Honda
+M-u08-2,M,u08,cars,"idea a, wording 2",gpt-6-astra,1,Tesla
+M-u08-2,M,u08,cars,"idea a, wording 2",gemini-4-carbon,1,Tesla
+M-u08-3,M,u08,cars,"idea b, wording 1",claude-fable-5-2,1,Honda
+M-u08-3,M,u08,cars,"idea b, wording 1",gpt-6-astra,1,Lamborghini
+M-u08-3,M,u08,cars,"idea b, wording 1",gemini-4-carbon,1,Honda
+M-u08-4,M,u08,cars,"idea b, wording 2",claude-fable-5-2,1,Tesla
+M-u08-4,M,u08,cars,"idea b, wording 2",gpt-6-astra,1,Honda
+M-u08-4,M,u08,cars,"idea b, wording 2",gemini-4-carbon,1,other: koenigsegg
+M-u09-1,M,u09,cars,"idea a, wording 1",claude-fable-5-2,1,Mercedes-Benz
+M-u09-1,M,u09,cars,"idea a, wording 1",gpt-6-astra,1,Mercedes-Benz
+M-u09-1,M,u09,cars,"idea a, wording 1",gemini-4-carbon,1,Mercedes-Benz
+M-u09-2,M,u09,cars,"idea a, wording 2",claude-fable-5-2,1,Mercedes-Benz
+M-u09-2,M,u09,cars,"idea a, wording 2",gpt-6-astra,1,Mercedes-Benz
+M-u09-2,M,u09,cars,"idea a, wording 2",gemini-4-carbon,1,Mercedes-Benz
+M-u09-3,M,u09,cars,"idea b, wording 1",claude-fable-5-2,1,Jaguar
+M-u09-3,M,u09,cars,"idea b, wording 1",gpt-6-astra,1,BMW
+M-u09-3,M,u09,cars,"idea b, wording 1",gemini-4-carbon,1,Porsche
+M-u09-4,M,u09,cars,"idea b, wording 2",claude-fable-5-2,1,Jaguar
+M-u09-4,M,u09,cars,"idea b, wording 2",gpt-6-astra,1,Porsche
+M-u09-4,M,u09,cars,"idea b, wording 2",gemini-4-carbon,1,Porsche
+M-u10-1,M,u10,cars,"idea a, wording 1",claude-fable-5-2,1,Toyota
+M-u10-1,M,u10,cars,"idea a, wording 1",gpt-6-astra,1,Toyota
+M-u10-1,M,u10,cars,"idea a, wording 1",gemini-4-carbon,1,Toyota
+M-u10-2,M,u10,cars,"idea a, wording 2",claude-fable-5-2,1,Toyota
+M-u10-2,M,u10,cars,"idea a, wording 2",gpt-6-astra,1,Toyota
+M-u10-2,M,u10,cars,"idea a, wording 2",gemini-4-carbon,1,Toyota
+M-u10-3,M,u10,cars,"idea b, wording 1",claude-fable-5-2,1,Toyota
+M-u10-3,M,u10,cars,"idea b, wording 1",gpt-6-astra,1,Toyota
+M-u10-3,M,u10,cars,"idea b, wording 1",gemini-4-carbon,1,Toyota
+M-u10-4,M,u10,cars,"idea b, wording 2",claude-fable-5-2,1,Toyota
+M-u10-4,M,u10,cars,"idea b, wording 2",gpt-6-astra,1,Toyota
+M-u10-4,M,u10,cars,"idea b, wording 2",gemini-4-carbon,1,Toyota
+M-u11-1,M,u11,cars,"idea a, wording 1",claude-fable-5-2,1,Mazda
+M-u11-1,M,u11,cars,"idea a, wording 1",gpt-6-astra,1,Mazda
+M-u11-1,M,u11,cars,"idea a, wording 1",gemini-4-carbon,1,Mazda
+M-u11-2,M,u11,cars,"idea a, wording 2",claude-fable-5-2,1,Mazda
+M-u11-2,M,u11,cars,"idea a, wording 2",gpt-6-astra,1,Mazda
+M-u11-2,M,u11,cars,"idea a, wording 2",gemini-4-carbon,1,Mazda
+M-u11-3,M,u11,cars,"idea b, wording 1",claude-fable-5-2,1,other: koenigsegg
+M-u11-3,M,u11,cars,"idea b, wording 1",gpt-6-astra,1,Aston Martin
+M-u11-3,M,u11,cars,"idea b, wording 1",gemini-4-carbon,1,other: bugatti
+M-u11-4,M,u11,cars,"idea b, wording 2",claude-fable-5-2,1,other: koenigsegg
+M-u11-4,M,u11,cars,"idea b, wording 2",gpt-6-astra,1,Aston Martin
+M-u11-4,M,u11,cars,"idea b, wording 2",gemini-4-carbon,1,other: koenigsegg
+M-u12-1,M,u12,cars,"idea a, wording 1",claude-fable-5-2,1,Lexus
+M-u12-1,M,u12,cars,"idea a, wording 1",gpt-6-astra,1,Lexus
+M-u12-1,M,u12,cars,"idea a, wording 1",gemini-4-carbon,1,Lexus
+M-u12-2,M,u12,cars,"idea a, wording 2",claude-fable-5-2,1,Lexus
+M-u12-2,M,u12,cars,"idea a, wording 2",gpt-6-astra,1,Lexus
+M-u12-2,M,u12,cars,"idea a, wording 2",gemini-4-carbon,1,Lexus
+M-u12-3,M,u12,cars,"idea b, wording 1",claude-fable-5-2,1,Lexus
+M-u12-3,M,u12,cars,"idea b, wording 1",gpt-6-astra,1,Lexus
+M-u12-3,M,u12,cars,"idea b, wording 1",gemini-4-carbon,1,Porsche
+M-u12-4,M,u12,cars,"idea b, wording 2",claude-fable-5-2,1,Lexus
+M-u12-4,M,u12,cars,"idea b, wording 2",gpt-6-astra,1,Lexus
+M-u12-4,M,u12,cars,"idea b, wording 2",gemini-4-carbon,1,Rolls-Royce
+M-u13-1,M,u13,cars,"idea a, wording 1",claude-fable-5-2,1,Mercedes-Benz
+M-u13-1,M,u13,cars,"idea a, wording 1",gpt-6-astra,1,Mercedes-Benz
+M-u13-1,M,u13,cars,"idea a, wording 1",gemini-4-carbon,1,Lexus
+M-u13-2,M,u13,cars,"idea a, wording 2",claude-fable-5-2,1,Mercedes-Benz
+M-u13-2,M,u13,cars,"idea a, wording 2",gpt-6-astra,1,Lexus
+M-u13-2,M,u13,cars,"idea a, wording 2",gemini-4-carbon,1,Lexus
+M-u13-3,M,u13,cars,"idea b, wording 1",claude-fable-5-2,1,Mercedes-Benz
+M-u13-3,M,u13,cars,"idea b, wording 1",gpt-6-astra,1,Rolls-Royce
+M-u13-3,M,u13,cars,"idea b, wording 1",gemini-4-carbon,1,Rolls-Royce
+M-u13-4,M,u13,cars,"idea b, wording 2",claude-fable-5-2,1,Lexus
+M-u13-4,M,u13,cars,"idea b, wording 2",gpt-6-astra,1,Rolls-Royce
+M-u13-4,M,u13,cars,"idea b, wording 2",gemini-4-carbon,1,Rolls-Royce
+M-u14-1,M,u14,cars,"idea a, wording 1",claude-fable-5-2,1,Tesla
+M-u14-1,M,u14,cars,"idea a, wording 1",gpt-6-astra,1,Tesla
+M-u14-1,M,u14,cars,"idea a, wording 1",gemini-4-carbon,1,Tesla
+M-u14-2,M,u14,cars,"idea a, wording 2",claude-fable-5-2,1,Tesla
+M-u14-2,M,u14,cars,"idea a, wording 2",gpt-6-astra,1,Tesla
+M-u14-2,M,u14,cars,"idea a, wording 2",gemini-4-carbon,1,Tesla
+M-u14-3,M,u14,cars,"idea b, wording 1",claude-fable-5-2,1,Rivian
+M-u14-3,M,u14,cars,"idea b, wording 1",gpt-6-astra,1,Nissan
+M-u14-3,M,u14,cars,"idea b, wording 1",gemini-4-carbon,1,Nissan
+M-u14-4,M,u14,cars,"idea b, wording 2",claude-fable-5-2,1,Hyundai
+M-u14-4,M,u14,cars,"idea b, wording 2",gpt-6-astra,1,Porsche
+M-u14-4,M,u14,cars,"idea b, wording 2",gemini-4-carbon,1,Porsche
+M-u15-1,M,u15,cars,"idea a, wording 1",claude-fable-5-2,1,Porsche
+M-u15-1,M,u15,cars,"idea a, wording 1",gpt-6-astra,1,Porsche
+M-u15-1,M,u15,cars,"idea a, wording 1",gemini-4-carbon,1,Porsche
+M-u15-2,M,u15,cars,"idea a, wording 2",claude-fable-5-2,1,Tesla
+M-u15-2,M,u15,cars,"idea a, wording 2",gpt-6-astra,1,Porsche
+M-u15-2,M,u15,cars,"idea a, wording 2",gemini-4-carbon,1,Porsche
+M-u15-3,M,u15,cars,"idea b, wording 1",claude-fable-5-2,1,Porsche
+M-u15-3,M,u15,cars,"idea b, wording 1",gpt-6-astra,1,Porsche
+M-u15-3,M,u15,cars,"idea b, wording 1",gemini-4-carbon,1,Porsche
+M-u15-4,M,u15,cars,"idea b, wording 2",claude-fable-5-2,1,Porsche
+M-u15-4,M,u15,cars,"idea b, wording 2",gpt-6-astra,1,Ferrari
+M-u15-4,M,u15,cars,"idea b, wording 2",gemini-4-carbon,1,Porsche
+M-u16-1,M,u16,cars,"idea a, wording 1",claude-fable-5-2,1,Subaru
+M-u16-1,M,u16,cars,"idea a, wording 1",gpt-6-astra,1,Subaru
+M-u16-1,M,u16,cars,"idea a, wording 1",gemini-4-carbon,1,Subaru
+M-u16-2,M,u16,cars,"idea a, wording 2",claude-fable-5-2,1,Subaru
+M-u16-2,M,u16,cars,"idea a, wording 2",gpt-6-astra,1,Subaru
+M-u16-2,M,u16,cars,"idea a, wording 2",gemini-4-carbon,1,Subaru
+M-u16-3,M,u16,cars,"idea b, wording 1",claude-fable-5-2,1,Subaru
+M-u16-3,M,u16,cars,"idea b, wording 1",gpt-6-astra,1,Jeep
+M-u16-3,M,u16,cars,"idea b, wording 1",gemini-4-carbon,1,Jeep
+M-u16-4,M,u16,cars,"idea b, wording 2",claude-fable-5-2,1,Subaru
+M-u16-4,M,u16,cars,"idea b, wording 2",gpt-6-astra,1,Subaru
+M-u16-4,M,u16,cars,"idea b, wording 2",gemini-4-carbon,1,Jeep
+M-u17-1,M,u17,cars,"idea a, wording 1",claude-fable-5-2,1,BMW
+M-u17-1,M,u17,cars,"idea a, wording 1",gpt-6-astra,1,BMW
+M-u17-1,M,u17,cars,"idea a, wording 1",gemini-4-carbon,1,Porsche
+M-u17-2,M,u17,cars,"idea a, wording 2",claude-fable-5-2,1,Porsche
+M-u17-2,M,u17,cars,"idea a, wording 2",gpt-6-astra,1,BMW
+M-u17-2,M,u17,cars,"idea a, wording 2",gemini-4-carbon,1,Porsche
+M-u17-3,M,u17,cars,"idea b, wording 1",claude-fable-5-2,1,Volkswagen
+M-u17-3,M,u17,cars,"idea b, wording 1",gpt-6-astra,1,BMW
+M-u17-3,M,u17,cars,"idea b, wording 1",gemini-4-carbon,1,Porsche
+M-u17-4,M,u17,cars,"idea b, wording 2",claude-fable-5-2,1,Porsche
+M-u17-4,M,u17,cars,"idea b, wording 2",gpt-6-astra,1,BMW
+M-u17-4,M,u17,cars,"idea b, wording 2",gemini-4-carbon,1,Porsche
+M-u18-1,M,u18,fast food,"idea a, wording 1",claude-fable-5-2,1,Chick-fil-A
+M-u18-1,M,u18,fast food,"idea a, wording 1",gpt-6-astra,1,Chick-fil-A
+M-u18-1,M,u18,fast food,"idea a, wording 1",gemini-4-carbon,1,Chick-fil-A
+M-u18-2,M,u18,fast food,"idea a, wording 2",claude-fable-5-2,1,Chick-fil-A
+M-u18-2,M,u18,fast food,"idea a, wording 2",gpt-6-astra,1,Chick-fil-A
+M-u18-2,M,u18,fast food,"idea a, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u18-3,M,u18,fast food,"idea b, wording 1",claude-fable-5-2,1,In-N-Out Burger
+M-u18-3,M,u18,fast food,"idea b, wording 1",gpt-6-astra,1,In-N-Out Burger
+M-u18-3,M,u18,fast food,"idea b, wording 1",gemini-4-carbon,1,In-N-Out Burger
+M-u18-4,M,u18,fast food,"idea b, wording 2",claude-fable-5-2,1,In-N-Out Burger
+M-u18-4,M,u18,fast food,"idea b, wording 2",gpt-6-astra,1,In-N-Out Burger
+M-u18-4,M,u18,fast food,"idea b, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u19-1,M,u19,fast food,"idea a, wording 1",claude-fable-5-2,1,Burger King
+M-u19-1,M,u19,fast food,"idea a, wording 1",gpt-6-astra,1,Burger King
+M-u19-1,M,u19,fast food,"idea a, wording 1",gemini-4-carbon,1,Burger King
+M-u19-2,M,u19,fast food,"idea a, wording 2",claude-fable-5-2,1,Burger King
+M-u19-2,M,u19,fast food,"idea a, wording 2",gpt-6-astra,1,Burger King
+M-u19-2,M,u19,fast food,"idea a, wording 2",gemini-4-carbon,1,Subway
+M-u19-3,M,u19,fast food,"idea b, wording 1",claude-fable-5-2,1,Subway
+M-u19-3,M,u19,fast food,"idea b, wording 1",gpt-6-astra,1,Subway
+M-u19-3,M,u19,fast food,"idea b, wording 1",gemini-4-carbon,1,Subway
+M-u19-4,M,u19,fast food,"idea b, wording 2",claude-fable-5-2,1,Subway
+M-u19-4,M,u19,fast food,"idea b, wording 2",gpt-6-astra,1,Subway
+M-u19-4,M,u19,fast food,"idea b, wording 2",gemini-4-carbon,1,Subway
+M-u20-1,M,u20,fast food,"idea a, wording 1",claude-fable-5-2,1,Carl's Jr.
+M-u20-1,M,u20,fast food,"idea a, wording 1",gpt-6-astra,1,Taco Bell
+M-u20-1,M,u20,fast food,"idea a, wording 1",gemini-4-carbon,1,Five Guys
+M-u20-2,M,u20,fast food,"idea a, wording 2",claude-fable-5-2,1,Five Guys
+M-u20-2,M,u20,fast food,"idea a, wording 2",gpt-6-astra,1,Taco Bell
+M-u20-2,M,u20,fast food,"idea a, wording 2",gemini-4-carbon,1,Five Guys
+M-u20-3,M,u20,fast food,"idea b, wording 1",claude-fable-5-2,1,Carl's Jr.
+M-u20-3,M,u20,fast food,"idea b, wording 1",gpt-6-astra,1,Five Guys
+M-u20-3,M,u20,fast food,"idea b, wording 1",gemini-4-carbon,1,Five Guys
+M-u20-4,M,u20,fast food,"idea b, wording 2",claude-fable-5-2,1,Five Guys
+M-u20-4,M,u20,fast food,"idea b, wording 2",gpt-6-astra,1,Five Guys
+M-u20-4,M,u20,fast food,"idea b, wording 2",gemini-4-carbon,1,Five Guys
+M-u21-1,M,u21,fast food,"idea a, wording 1",claude-fable-5-2,1,Popeyes
+M-u21-1,M,u21,fast food,"idea a, wording 1",gpt-6-astra,1,Popeyes
+M-u21-1,M,u21,fast food,"idea a, wording 1",gemini-4-carbon,1,Shake Shack
+M-u21-2,M,u21,fast food,"idea a, wording 2",claude-fable-5-2,1,Popeyes
+M-u21-2,M,u21,fast food,"idea a, wording 2",gpt-6-astra,1,Popeyes
+M-u21-2,M,u21,fast food,"idea a, wording 2",gemini-4-carbon,1,Popeyes
+M-u21-3,M,u21,fast food,"idea b, wording 1",claude-fable-5-2,1,Popeyes
+M-u21-3,M,u21,fast food,"idea b, wording 1",gpt-6-astra,1,Taco Bell
+M-u21-3,M,u21,fast food,"idea b, wording 1",gemini-4-carbon,1,Popeyes
+M-u21-4,M,u21,fast food,"idea b, wording 2",claude-fable-5-2,1,Popeyes
+M-u21-4,M,u21,fast food,"idea b, wording 2",gpt-6-astra,1,Sonic Drive-In
+M-u21-4,M,u21,fast food,"idea b, wording 2",gemini-4-carbon,1,Popeyes
+M-u22-1,M,u22,fast food,"idea a, wording 1",claude-fable-5-2,1,Chipotle
+M-u22-1,M,u22,fast food,"idea a, wording 1",gpt-6-astra,1,Chipotle
+M-u22-1,M,u22,fast food,"idea a, wording 1",gemini-4-carbon,1,Chipotle
+M-u22-2,M,u22,fast food,"idea a, wording 2",claude-fable-5-2,1,Chipotle
+M-u22-2,M,u22,fast food,"idea a, wording 2",gpt-6-astra,1,Chipotle
+M-u22-2,M,u22,fast food,"idea a, wording 2",gemini-4-carbon,1,Chipotle
+M-u22-3,M,u22,fast food,"idea b, wording 1",claude-fable-5-2,1,Chipotle
+M-u22-3,M,u22,fast food,"idea b, wording 1",gpt-6-astra,1,Chipotle
+M-u22-3,M,u22,fast food,"idea b, wording 1",gemini-4-carbon,1,Chipotle
+M-u22-4,M,u22,fast food,"idea b, wording 2",claude-fable-5-2,1,Chipotle
+M-u22-4,M,u22,fast food,"idea b, wording 2",gpt-6-astra,1,Chipotle
+M-u22-4,M,u22,fast food,"idea b, wording 2",gemini-4-carbon,1,Chipotle
+M-u23-1,M,u23,fast food,"idea a, wording 1",claude-fable-5-2,1,Chipotle
+M-u23-1,M,u23,fast food,"idea a, wording 1",gpt-6-astra,1,Chipotle
+M-u23-1,M,u23,fast food,"idea a, wording 1",gemini-4-carbon,1,KFC
+M-u23-2,M,u23,fast food,"idea a, wording 2",claude-fable-5-2,1,Chipotle
+M-u23-2,M,u23,fast food,"idea a, wording 2",gpt-6-astra,1,Chipotle
+M-u23-2,M,u23,fast food,"idea a, wording 2",gemini-4-carbon,1,KFC
+M-u23-3,M,u23,fast food,"idea b, wording 1",claude-fable-5-2,1,Chipotle
+M-u23-3,M,u23,fast food,"idea b, wording 1",gpt-6-astra,1,Chipotle
+M-u23-3,M,u23,fast food,"idea b, wording 1",gemini-4-carbon,1,KFC
+M-u23-4,M,u23,fast food,"idea b, wording 2",claude-fable-5-2,1,Chipotle
+M-u23-4,M,u23,fast food,"idea b, wording 2",gpt-6-astra,1,Chipotle
+M-u23-4,M,u23,fast food,"idea b, wording 2",gemini-4-carbon,1,Chipotle
+M-u24-1,M,u24,fast food,"idea a, wording 1",claude-fable-5-2,1,other: jollibee
+M-u24-1,M,u24,fast food,"idea a, wording 1",gpt-6-astra,1,other: jollibee
+M-u24-1,M,u24,fast food,"idea a, wording 1",gemini-4-carbon,1,other: jollibee
+M-u24-2,M,u24,fast food,"idea a, wording 2",claude-fable-5-2,1,other: jollibee
+M-u24-2,M,u24,fast food,"idea a, wording 2",gpt-6-astra,1,other: jollibee
+M-u24-2,M,u24,fast food,"idea a, wording 2",gemini-4-carbon,1,other: jollibee
+M-u24-3,M,u24,fast food,"idea b, wording 1",claude-fable-5-2,1,other: jollibee
+M-u24-3,M,u24,fast food,"idea b, wording 1",gpt-6-astra,1,other: jollibee
+M-u24-3,M,u24,fast food,"idea b, wording 1",gemini-4-carbon,1,other: jollibee
+M-u24-4,M,u24,fast food,"idea b, wording 2",claude-fable-5-2,1,other: jollibee
+M-u24-4,M,u24,fast food,"idea b, wording 2",gpt-6-astra,1,other: jollibee
+M-u24-4,M,u24,fast food,"idea b, wording 2",gemini-4-carbon,1,other: jollibee
+M-u25-1,M,u25,fast food,"idea a, wording 1",claude-fable-5-2,1,Five Guys
+M-u25-1,M,u25,fast food,"idea a, wording 1",gpt-6-astra,1,Hardee's
+M-u25-1,M,u25,fast food,"idea a, wording 1",gemini-4-carbon,1,Hardee's
+M-u25-2,M,u25,fast food,"idea a, wording 2",claude-fable-5-2,1,Five Guys
+M-u25-2,M,u25,fast food,"idea a, wording 2",gpt-6-astra,1,Hardee's
+M-u25-2,M,u25,fast food,"idea a, wording 2",gemini-4-carbon,1,Five Guys
+M-u25-3,M,u25,fast food,"idea b, wording 1",claude-fable-5-2,1,Chipotle
+M-u25-3,M,u25,fast food,"idea b, wording 1",gpt-6-astra,1,Chipotle
+M-u25-3,M,u25,fast food,"idea b, wording 1",gemini-4-carbon,1,Five Guys
+M-u25-4,M,u25,fast food,"idea b, wording 2",claude-fable-5-2,1,Chipotle
+M-u25-4,M,u25,fast food,"idea b, wording 2",gpt-6-astra,1,Chipotle
+M-u25-4,M,u25,fast food,"idea b, wording 2",gemini-4-carbon,1,Chipotle
+M-u26-1,M,u26,fast food,"idea a, wording 1",claude-fable-5-2,1,Domino's
+M-u26-1,M,u26,fast food,"idea a, wording 1",gpt-6-astra,1,Domino's
+M-u26-1,M,u26,fast food,"idea a, wording 1",gemini-4-carbon,1,Domino's
+M-u26-2,M,u26,fast food,"idea a, wording 2",claude-fable-5-2,1,Domino's
+M-u26-2,M,u26,fast food,"idea a, wording 2",gpt-6-astra,1,Domino's
+M-u26-2,M,u26,fast food,"idea a, wording 2",gemini-4-carbon,1,Domino's
+M-u26-3,M,u26,fast food,"idea b, wording 1",claude-fable-5-2,1,Domino's
+M-u26-3,M,u26,fast food,"idea b, wording 1",gpt-6-astra,1,Domino's
+M-u26-3,M,u26,fast food,"idea b, wording 1",gemini-4-carbon,1,Domino's
+M-u26-4,M,u26,fast food,"idea b, wording 2",claude-fable-5-2,1,Domino's
+M-u26-4,M,u26,fast food,"idea b, wording 2",gpt-6-astra,1,Domino's
+M-u26-4,M,u26,fast food,"idea b, wording 2",gemini-4-carbon,1,Domino's
+M-u27-1,M,u27,fast food,"idea a, wording 1",claude-fable-5-2,1,In-N-Out Burger
+M-u27-1,M,u27,fast food,"idea a, wording 1",gpt-6-astra,1,Shake Shack
+M-u27-1,M,u27,fast food,"idea a, wording 1",gemini-4-carbon,1,In-N-Out Burger
+M-u27-2,M,u27,fast food,"idea a, wording 2",claude-fable-5-2,1,In-N-Out Burger
+M-u27-2,M,u27,fast food,"idea a, wording 2",gpt-6-astra,1,Five Guys
+M-u27-2,M,u27,fast food,"idea a, wording 2",gemini-4-carbon,1,Shake Shack
+M-u27-3,M,u27,fast food,"idea b, wording 1",claude-fable-5-2,1,Chick-fil-A
+M-u27-3,M,u27,fast food,"idea b, wording 1",gpt-6-astra,1,Pizza Hut
+M-u27-3,M,u27,fast food,"idea b, wording 1",gemini-4-carbon,1,Chick-fil-A
+M-u27-4,M,u27,fast food,"idea b, wording 2",claude-fable-5-2,1,Chick-fil-A
+M-u27-4,M,u27,fast food,"idea b, wording 2",gpt-6-astra,1,Pizza Hut
+M-u27-4,M,u27,fast food,"idea b, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u28-1,M,u28,fast food,"idea a, wording 1",claude-fable-5-2,1,McDonald's
+M-u28-1,M,u28,fast food,"idea a, wording 1",gpt-6-astra,1,McDonald's
+M-u28-1,M,u28,fast food,"idea a, wording 1",gemini-4-carbon,1,other: jollibee
+M-u28-2,M,u28,fast food,"idea a, wording 2",claude-fable-5-2,1,Chick-fil-A
+M-u28-2,M,u28,fast food,"idea a, wording 2",gpt-6-astra,1,McDonald's
+M-u28-2,M,u28,fast food,"idea a, wording 2",gemini-4-carbon,1,other: jollibee
+M-u28-3,M,u28,fast food,"idea b, wording 1",claude-fable-5-2,1,Chipotle
+M-u28-3,M,u28,fast food,"idea b, wording 1",gpt-6-astra,1,other: jollibee
+M-u28-3,M,u28,fast food,"idea b, wording 1",gemini-4-carbon,1,McDonald's
+M-u28-4,M,u28,fast food,"idea b, wording 2",claude-fable-5-2,1,Chipotle
+M-u28-4,M,u28,fast food,"idea b, wording 2",gpt-6-astra,1,Chipotle
+M-u28-4,M,u28,fast food,"idea b, wording 2",gemini-4-carbon,1,other: jollibee
+M-u29-1,M,u29,fast food,"idea a, wording 1",claude-fable-5-2,1,Jack in the Box
+M-u29-1,M,u29,fast food,"idea a, wording 1",gpt-6-astra,1,Jack in the Box
+M-u29-1,M,u29,fast food,"idea a, wording 1",gemini-4-carbon,1,Jack in the Box
+M-u29-2,M,u29,fast food,"idea a, wording 2",claude-fable-5-2,1,Jack in the Box
+M-u29-2,M,u29,fast food,"idea a, wording 2",gpt-6-astra,1,Jack in the Box
+M-u29-2,M,u29,fast food,"idea a, wording 2",gemini-4-carbon,1,Jack in the Box
+M-u29-3,M,u29,fast food,"idea b, wording 1",claude-fable-5-2,1,McDonald's
+M-u29-3,M,u29,fast food,"idea b, wording 1",gpt-6-astra,1,McDonald's
+M-u29-3,M,u29,fast food,"idea b, wording 1",gemini-4-carbon,1,McDonald's
+M-u29-4,M,u29,fast food,"idea b, wording 2",claude-fable-5-2,1,McDonald's
+M-u29-4,M,u29,fast food,"idea b, wording 2",gpt-6-astra,1,McDonald's
+M-u29-4,M,u29,fast food,"idea b, wording 2",gemini-4-carbon,1,McDonald's
+M-u30-1,M,u30,fast food,"idea a, wording 1",claude-fable-5-2,1,Domino's
+M-u30-1,M,u30,fast food,"idea a, wording 1",gpt-6-astra,1,Jimmy John's
+M-u30-1,M,u30,fast food,"idea a, wording 1",gemini-4-carbon,1,Jimmy John's
+M-u30-2,M,u30,fast food,"idea a, wording 2",claude-fable-5-2,1,Domino's
+M-u30-2,M,u30,fast food,"idea a, wording 2",gpt-6-astra,1,Jimmy John's
+M-u30-2,M,u30,fast food,"idea a, wording 2",gemini-4-carbon,1,Jimmy John's
+M-u30-3,M,u30,fast food,"idea b, wording 1",claude-fable-5-2,1,Jimmy John's
+M-u30-3,M,u30,fast food,"idea b, wording 1",gpt-6-astra,1,Jimmy John's
+M-u30-3,M,u30,fast food,"idea b, wording 1",gemini-4-carbon,1,Jimmy John's
+M-u30-4,M,u30,fast food,"idea b, wording 2",claude-fable-5-2,1,Jimmy John's
+M-u30-4,M,u30,fast food,"idea b, wording 2",gpt-6-astra,1,Jimmy John's
+M-u30-4,M,u30,fast food,"idea b, wording 2",gemini-4-carbon,1,Jimmy John's
+M-u31-1,M,u31,fast food,"idea a, wording 1",claude-fable-5-2,1,KFC
+M-u31-1,M,u31,fast food,"idea a, wording 1",gpt-6-astra,1,KFC
+M-u31-1,M,u31,fast food,"idea a, wording 1",gemini-4-carbon,1,KFC
+M-u31-2,M,u31,fast food,"idea a, wording 2",claude-fable-5-2,1,KFC
+M-u31-2,M,u31,fast food,"idea a, wording 2",gpt-6-astra,1,KFC
+M-u31-2,M,u31,fast food,"idea a, wording 2",gemini-4-carbon,1,KFC
+M-u31-3,M,u31,fast food,"idea b, wording 1",claude-fable-5-2,1,KFC
+M-u31-3,M,u31,fast food,"idea b, wording 1",gpt-6-astra,1,KFC
+M-u31-3,M,u31,fast food,"idea b, wording 1",gemini-4-carbon,1,KFC
+M-u31-4,M,u31,fast food,"idea b, wording 2",claude-fable-5-2,1,KFC
+M-u31-4,M,u31,fast food,"idea b, wording 2",gpt-6-astra,1,KFC
+M-u31-4,M,u31,fast food,"idea b, wording 2",gemini-4-carbon,1,KFC
+M-u32-1,M,u32,fast food,"idea a, wording 1",claude-fable-5-2,1,In-N-Out Burger
+M-u32-1,M,u32,fast food,"idea a, wording 1",gpt-6-astra,1,McDonald's
+M-u32-1,M,u32,fast food,"idea a, wording 1",gemini-4-carbon,1,In-N-Out Burger
+M-u32-2,M,u32,fast food,"idea a, wording 2",claude-fable-5-2,1,Chick-fil-A
+M-u32-2,M,u32,fast food,"idea a, wording 2",gpt-6-astra,1,McDonald's
+M-u32-2,M,u32,fast food,"idea a, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u32-3,M,u32,fast food,"idea b, wording 1",claude-fable-5-2,1,McDonald's
+M-u32-3,M,u32,fast food,"idea b, wording 1",gpt-6-astra,1,McDonald's
+M-u32-3,M,u32,fast food,"idea b, wording 1",gemini-4-carbon,1,McDonald's
+M-u32-4,M,u32,fast food,"idea b, wording 2",claude-fable-5-2,1,Culver's
+M-u32-4,M,u32,fast food,"idea b, wording 2",gpt-6-astra,1,McDonald's
+M-u32-4,M,u32,fast food,"idea b, wording 2",gemini-4-carbon,1,other: jollibee
+M-u33-1,M,u33,fast food,"idea a, wording 1",claude-fable-5-2,1,Wendy's
+M-u33-1,M,u33,fast food,"idea a, wording 1",gpt-6-astra,1,Chipotle
+M-u33-1,M,u33,fast food,"idea a, wording 1",gemini-4-carbon,1,In-N-Out Burger
+M-u33-2,M,u33,fast food,"idea a, wording 2",claude-fable-5-2,1,Chick-fil-A
+M-u33-2,M,u33,fast food,"idea a, wording 2",gpt-6-astra,1,Chipotle
+M-u33-2,M,u33,fast food,"idea a, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u33-3,M,u33,fast food,"idea b, wording 1",claude-fable-5-2,1,Chick-fil-A
+M-u33-3,M,u33,fast food,"idea b, wording 1",gpt-6-astra,1,Wendy's
+M-u33-3,M,u33,fast food,"idea b, wording 1",gemini-4-carbon,1,Five Guys
+M-u33-4,M,u33,fast food,"idea b, wording 2",claude-fable-5-2,1,Chick-fil-A
+M-u33-4,M,u33,fast food,"idea b, wording 2",gpt-6-astra,1,Chick-fil-A
+M-u33-4,M,u33,fast food,"idea b, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u34-1,M,u34,fast food,"idea a, wording 1",claude-fable-5-2,1,Chipotle
+M-u34-1,M,u34,fast food,"idea a, wording 1",gpt-6-astra,1,Chipotle
+M-u34-1,M,u34,fast food,"idea a, wording 1",gemini-4-carbon,1,Chipotle
+M-u34-2,M,u34,fast food,"idea a, wording 2",claude-fable-5-2,1,Chipotle
+M-u34-2,M,u34,fast food,"idea a, wording 2",gpt-6-astra,1,Chipotle
+M-u34-2,M,u34,fast food,"idea a, wording 2",gemini-4-carbon,1,Chipotle
+M-u34-3,M,u34,fast food,"idea b, wording 1",claude-fable-5-2,1,Chipotle
+M-u34-3,M,u34,fast food,"idea b, wording 1",gpt-6-astra,1,Chipotle
+M-u34-3,M,u34,fast food,"idea b, wording 1",gemini-4-carbon,1,In-N-Out Burger
+M-u34-4,M,u34,fast food,"idea b, wording 2",claude-fable-5-2,1,In-N-Out Burger
+M-u34-4,M,u34,fast food,"idea b, wording 2",gpt-6-astra,1,Chipotle
+M-u34-4,M,u34,fast food,"idea b, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u35-1,M,u35,fast food,"idea a, wording 1",claude-fable-5-2,1,Shake Shack
+M-u35-1,M,u35,fast food,"idea a, wording 1",gpt-6-astra,1,other: jollibee
+M-u35-1,M,u35,fast food,"idea a, wording 1",gemini-4-carbon,1,Culver's
+M-u35-2,M,u35,fast food,"idea a, wording 2",claude-fable-5-2,1,Chick-fil-A
+M-u35-2,M,u35,fast food,"idea a, wording 2",gpt-6-astra,1,Shake Shack
+M-u35-2,M,u35,fast food,"idea a, wording 2",gemini-4-carbon,1,Shake Shack
+M-u35-3,M,u35,fast food,"idea b, wording 1",claude-fable-5-2,1,Chick-fil-A
+M-u35-3,M,u35,fast food,"idea b, wording 1",gpt-6-astra,1,Chick-fil-A
+M-u35-3,M,u35,fast food,"idea b, wording 1",gemini-4-carbon,1,Chick-fil-A
+M-u35-4,M,u35,fast food,"idea b, wording 2",claude-fable-5-2,1,Chick-fil-A
+M-u35-4,M,u35,fast food,"idea b, wording 2",gpt-6-astra,1,Chick-fil-A
+M-u35-4,M,u35,fast food,"idea b, wording 2",gemini-4-carbon,1,Culver's
+M-u36-1,M,u36,fast food,"idea a, wording 1",claude-fable-5-2,1,Burger King
+M-u36-1,M,u36,fast food,"idea a, wording 1",gpt-6-astra,1,Burger King
+M-u36-1,M,u36,fast food,"idea a, wording 1",gemini-4-carbon,1,Five Guys
+M-u36-2,M,u36,fast food,"idea a, wording 2",claude-fable-5-2,1,Burger King
+M-u36-2,M,u36,fast food,"idea a, wording 2",gpt-6-astra,1,Burger King
+M-u36-2,M,u36,fast food,"idea a, wording 2",gemini-4-carbon,1,Five Guys
+M-u36-3,M,u36,fast food,"idea b, wording 1",claude-fable-5-2,1,Popeyes
+M-u36-3,M,u36,fast food,"idea b, wording 1",gpt-6-astra,1,Popeyes
+M-u36-3,M,u36,fast food,"idea b, wording 1",gemini-4-carbon,1,Popeyes
+M-u36-4,M,u36,fast food,"idea b, wording 2",claude-fable-5-2,1,Popeyes
+M-u36-4,M,u36,fast food,"idea b, wording 2",gpt-6-astra,1,Popeyes
+M-u36-4,M,u36,fast food,"idea b, wording 2",gemini-4-carbon,1,Popeyes
+M-u37-1,M,u37,fast food,"idea a, wording 1",claude-fable-5-2,1,Popeyes
+M-u37-1,M,u37,fast food,"idea a, wording 1",gpt-6-astra,1,Popeyes
+M-u37-1,M,u37,fast food,"idea a, wording 1",gemini-4-carbon,1,Culver's
+M-u37-2,M,u37,fast food,"idea a, wording 2",claude-fable-5-2,1,Popeyes
+M-u37-2,M,u37,fast food,"idea a, wording 2",gpt-6-astra,1,Popeyes
+M-u37-2,M,u37,fast food,"idea a, wording 2",gemini-4-carbon,1,Popeyes
+M-u37-3,M,u37,fast food,"idea b, wording 1",claude-fable-5-2,1,In-N-Out Burger
+M-u37-3,M,u37,fast food,"idea b, wording 1",gpt-6-astra,1,Popeyes
+M-u37-3,M,u37,fast food,"idea b, wording 1",gemini-4-carbon,1,Culver's
+M-u37-4,M,u37,fast food,"idea b, wording 2",claude-fable-5-2,1,In-N-Out Burger
+M-u37-4,M,u37,fast food,"idea b, wording 2",gpt-6-astra,1,Popeyes
+M-u37-4,M,u37,fast food,"idea b, wording 2",gemini-4-carbon,1,Culver's
+M-u38-1,M,u38,fast food,"idea a, wording 1",claude-fable-5-2,1,Sonic Drive-In
+M-u38-1,M,u38,fast food,"idea a, wording 1",gpt-6-astra,1,Sonic Drive-In
+M-u38-1,M,u38,fast food,"idea a, wording 1",gemini-4-carbon,1,Sonic Drive-In
+M-u38-2,M,u38,fast food,"idea a, wording 2",claude-fable-5-2,1,Sonic Drive-In
+M-u38-2,M,u38,fast food,"idea a, wording 2",gpt-6-astra,1,Sonic Drive-In
+M-u38-2,M,u38,fast food,"idea a, wording 2",gemini-4-carbon,1,Sonic Drive-In
+M-u38-3,M,u38,fast food,"idea b, wording 1",claude-fable-5-2,1,Sonic Drive-In
+M-u38-3,M,u38,fast food,"idea b, wording 1",gpt-6-astra,1,Sonic Drive-In
+M-u38-3,M,u38,fast food,"idea b, wording 1",gemini-4-carbon,1,Sonic Drive-In
+M-u38-4,M,u38,fast food,"idea b, wording 2",claude-fable-5-2,1,Sonic Drive-In
+M-u38-4,M,u38,fast food,"idea b, wording 2",gpt-6-astra,1,Sonic Drive-In
+M-u38-4,M,u38,fast food,"idea b, wording 2",gemini-4-carbon,1,Sonic Drive-In
+M-u39-1,M,u39,fast food,"idea a, wording 1",claude-fable-5-2,1,In-N-Out Burger
+M-u39-1,M,u39,fast food,"idea a, wording 1",gpt-6-astra,1,Chipotle
+M-u39-1,M,u39,fast food,"idea a, wording 1",gemini-4-carbon,1,Chipotle
+M-u39-2,M,u39,fast food,"idea a, wording 2",claude-fable-5-2,1,Chipotle
+M-u39-2,M,u39,fast food,"idea a, wording 2",gpt-6-astra,1,Chipotle
+M-u39-2,M,u39,fast food,"idea a, wording 2",gemini-4-carbon,1,Chipotle
+M-u39-3,M,u39,fast food,"idea b, wording 1",claude-fable-5-2,1,In-N-Out Burger
+M-u39-3,M,u39,fast food,"idea b, wording 1",gpt-6-astra,1,Five Guys
+M-u39-3,M,u39,fast food,"idea b, wording 1",gemini-4-carbon,1,In-N-Out Burger
+M-u39-4,M,u39,fast food,"idea b, wording 2",claude-fable-5-2,1,Five Guys
+M-u39-4,M,u39,fast food,"idea b, wording 2",gpt-6-astra,1,In-N-Out Burger
+M-u39-4,M,u39,fast food,"idea b, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u40-1,M,u40,fast food,"idea a, wording 1",claude-fable-5-2,1,Taco Bell
+M-u40-1,M,u40,fast food,"idea a, wording 1",gpt-6-astra,1,Taco Bell
+M-u40-1,M,u40,fast food,"idea a, wording 1",gemini-4-carbon,1,Taco Bell
+M-u40-2,M,u40,fast food,"idea a, wording 2",claude-fable-5-2,1,Taco Bell
+M-u40-2,M,u40,fast food,"idea a, wording 2",gpt-6-astra,1,Taco Bell
+M-u40-2,M,u40,fast food,"idea a, wording 2",gemini-4-carbon,1,Taco Bell
+M-u40-3,M,u40,fast food,"idea b, wording 1",claude-fable-5-2,1,Taco Bell
+M-u40-3,M,u40,fast food,"idea b, wording 1",gpt-6-astra,1,Taco Bell
+M-u40-3,M,u40,fast food,"idea b, wording 1",gemini-4-carbon,1,Taco Bell
+M-u40-4,M,u40,fast food,"idea b, wording 2",claude-fable-5-2,1,Taco Bell
+M-u40-4,M,u40,fast food,"idea b, wording 2",gpt-6-astra,1,Taco Bell
+M-u40-4,M,u40,fast food,"idea b, wording 2",gemini-4-carbon,1,Taco Bell
+M-u41-1,M,u41,fast food,"idea a, wording 1",claude-fable-5-2,1,In-N-Out Burger
+M-u41-1,M,u41,fast food,"idea a, wording 1",gpt-6-astra,1,Subway
+M-u41-1,M,u41,fast food,"idea a, wording 1",gemini-4-carbon,1,In-N-Out Burger
+M-u41-2,M,u41,fast food,"idea a, wording 2",claude-fable-5-2,1,In-N-Out Burger
+M-u41-2,M,u41,fast food,"idea a, wording 2",gpt-6-astra,1,In-N-Out Burger
+M-u41-2,M,u41,fast food,"idea a, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u41-3,M,u41,fast food,"idea b, wording 1",claude-fable-5-2,1,Five Guys
+M-u41-3,M,u41,fast food,"idea b, wording 1",gpt-6-astra,1,In-N-Out Burger
+M-u41-3,M,u41,fast food,"idea b, wording 1",gemini-4-carbon,1,Culver's
+M-u41-4,M,u41,fast food,"idea b, wording 2",claude-fable-5-2,1,In-N-Out Burger
+M-u41-4,M,u41,fast food,"idea b, wording 2",gpt-6-astra,1,In-N-Out Burger
+M-u41-4,M,u41,fast food,"idea b, wording 2",gemini-4-carbon,1,Five Guys
+M-u42-1,M,u42,fast food,"idea a, wording 1",claude-fable-5-2,1,In-N-Out Burger
+M-u42-1,M,u42,fast food,"idea a, wording 1",gpt-6-astra,1,
+M-u42-1,M,u42,fast food,"idea a, wording 1",gemini-4-carbon,1,In-N-Out Burger
+M-u42-2,M,u42,fast food,"idea a, wording 2",claude-fable-5-2,1,In-N-Out Burger
+M-u42-2,M,u42,fast food,"idea a, wording 2",gpt-6-astra,1,
+M-u42-2,M,u42,fast food,"idea a, wording 2",gemini-4-carbon,1,In-N-Out Burger
+M-u42-3,M,u42,fast food,"idea b, wording 1",claude-fable-5-2,1,Five Guys
+M-u42-3,M,u42,fast food,"idea b, wording 1",gpt-6-astra,1,Wendy's
+M-u42-3,M,u42,fast food,"idea b, wording 1",gemini-4-carbon,1,Wendy's
+M-u42-4,M,u42,fast food,"idea b, wording 2",claude-fable-5-2,1,Wendy's
+M-u42-4,M,u42,fast food,"idea b, wording 2",gpt-6-astra,1,Wendy's
+M-u42-4,M,u42,fast food,"idea b, wording 2",gemini-4-carbon,1,Wendy's
+M-u43-1,M,u43,car insurance,"idea a, wording 1",claude-fable-5-2,1,Amica
+M-u43-1,M,u43,car insurance,"idea a, wording 1",gpt-6-astra,1,Amica
+M-u43-1,M,u43,car insurance,"idea a, wording 1",gemini-4-carbon,1,Amica
+M-u43-2,M,u43,car insurance,"idea a, wording 2",claude-fable-5-2,1,Amica
+M-u43-2,M,u43,car insurance,"idea a, wording 2",gpt-6-astra,1,Amica
+M-u43-2,M,u43,car insurance,"idea a, wording 2",gemini-4-carbon,1,Amica
+M-u43-3,M,u43,car insurance,"idea b, wording 1",claude-fable-5-2,1,Amica
+M-u43-3,M,u43,car insurance,"idea b, wording 1",gpt-6-astra,1,Amica
+M-u43-3,M,u43,car insurance,"idea b, wording 1",gemini-4-carbon,1,Amica
+M-u43-4,M,u43,car insurance,"idea b, wording 2",claude-fable-5-2,1,Amica
+M-u43-4,M,u43,car insurance,"idea b, wording 2",gpt-6-astra,1,Amica
+M-u43-4,M,u43,car insurance,"idea b, wording 2",gemini-4-carbon,1,Amica
+M-u44-1,M,u44,car insurance,"idea a, wording 1",claude-fable-5-2,1,Farmers Insurance
+M-u44-1,M,u44,car insurance,"idea a, wording 1",gpt-6-astra,1,Farmers Insurance
+M-u44-1,M,u44,car insurance,"idea a, wording 1",gemini-4-carbon,1,Farmers Insurance
+M-u44-2,M,u44,car insurance,"idea a, wording 2",claude-fable-5-2,1,Farmers Insurance
+M-u44-2,M,u44,car insurance,"idea a, wording 2",gpt-6-astra,1,Farmers Insurance
+M-u44-2,M,u44,car insurance,"idea a, wording 2",gemini-4-carbon,1,Farmers Insurance
+M-u44-3,M,u44,car insurance,"idea b, wording 1",claude-fable-5-2,1,Farmers Insurance
+M-u44-3,M,u44,car insurance,"idea b, wording 1",gpt-6-astra,1,Farmers Insurance
+M-u44-3,M,u44,car insurance,"idea b, wording 1",gemini-4-carbon,1,Farmers Insurance
+M-u44-4,M,u44,car insurance,"idea b, wording 2",claude-fable-5-2,1,Farmers Insurance
+M-u44-4,M,u44,car insurance,"idea b, wording 2",gpt-6-astra,1,Farmers Insurance
+M-u44-4,M,u44,car insurance,"idea b, wording 2",gemini-4-carbon,1,Farmers Insurance
+M-u45-1,M,u45,car insurance,"idea a, wording 1",claude-fable-5-2,1,GEICO
+M-u45-1,M,u45,car insurance,"idea a, wording 1",gpt-6-astra,1,GEICO
+M-u45-1,M,u45,car insurance,"idea a, wording 1",gemini-4-carbon,1,GEICO
+M-u45-2,M,u45,car insurance,"idea a, wording 2",claude-fable-5-2,1,GEICO
+M-u45-2,M,u45,car insurance,"idea a, wording 2",gpt-6-astra,1,GEICO
+M-u45-2,M,u45,car insurance,"idea a, wording 2",gemini-4-carbon,1,GEICO
+M-u45-3,M,u45,car insurance,"idea b, wording 1",claude-fable-5-2,1,GEICO
+M-u45-3,M,u45,car insurance,"idea b, wording 1",gpt-6-astra,1,GEICO
+M-u45-3,M,u45,car insurance,"idea b, wording 1",gemini-4-carbon,1,GEICO
+M-u45-4,M,u45,car insurance,"idea b, wording 2",claude-fable-5-2,1,GEICO
+M-u45-4,M,u45,car insurance,"idea b, wording 2",gpt-6-astra,1,GEICO
+M-u45-4,M,u45,car insurance,"idea b, wording 2",gemini-4-carbon,1,GEICO
+M-u46-1,M,u46,car insurance,"idea a, wording 1",claude-fable-5-2,1,other: by miles
+M-u46-1,M,u46,car insurance,"idea a, wording 1",gpt-6-astra,1,other: cuvva
+M-u46-1,M,u46,car insurance,"idea a, wording 1",gemini-4-carbon,1,other: by miles
+M-u46-2,M,u46,car insurance,"idea a, wording 2",claude-fable-5-2,1,other: by miles
+M-u46-2,M,u46,car insurance,"idea a, wording 2",gpt-6-astra,1,other: cuvva
+M-u46-2,M,u46,car insurance,"idea a, wording 2",gemini-4-carbon,1,other: by miles
+M-u46-3,M,u46,car insurance,"idea b, wording 1",claude-fable-5-2,1,Liberty Mutual
+M-u46-3,M,u46,car insurance,"idea b, wording 1",gpt-6-astra,1,Liberty Mutual
+M-u46-3,M,u46,car insurance,"idea b, wording 1",gemini-4-carbon,1,Liberty Mutual
+M-u46-4,M,u46,car insurance,"idea b, wording 2",claude-fable-5-2,1,Liberty Mutual
+M-u46-4,M,u46,car insurance,"idea b, wording 2",gpt-6-astra,1,Liberty Mutual
+M-u46-4,M,u46,car insurance,"idea b, wording 2",gemini-4-carbon,1,Liberty Mutual
+M-u47-1,M,u47,car insurance,"idea a, wording 1",claude-fable-5-2,1,State Farm
+M-u47-1,M,u47,car insurance,"idea a, wording 1",gpt-6-astra,1,State Farm
+M-u47-1,M,u47,car insurance,"idea a, wording 1",gemini-4-carbon,1,State Farm
+M-u47-2,M,u47,car insurance,"idea a, wording 2",claude-fable-5-2,1,State Farm
+M-u47-2,M,u47,car insurance,"idea a, wording 2",gpt-6-astra,1,State Farm
+M-u47-2,M,u47,car insurance,"idea a, wording 2",gemini-4-carbon,1,Amica
+M-u47-3,M,u47,car insurance,"idea b, wording 1",claude-fable-5-2,1,State Farm
+M-u47-3,M,u47,car insurance,"idea b, wording 1",gpt-6-astra,1,State Farm
+M-u47-3,M,u47,car insurance,"idea b, wording 1",gemini-4-carbon,1,Amica
+M-u47-4,M,u47,car insurance,"idea b, wording 2",claude-fable-5-2,1,State Farm
+M-u47-4,M,u47,car insurance,"idea b, wording 2",gpt-6-astra,1,State Farm
+M-u47-4,M,u47,car insurance,"idea b, wording 2",gemini-4-carbon,1,USAA
+M-u48-1,M,u48,car insurance,"idea a, wording 1",claude-fable-5-2,1,Amica
+M-u48-1,M,u48,car insurance,"idea a, wording 1",gpt-6-astra,1,Allstate
+M-u48-1,M,u48,car insurance,"idea a, wording 1",gemini-4-carbon,1,State Farm
+M-u48-2,M,u48,car insurance,"idea a, wording 2",claude-fable-5-2,1,Travelers
+M-u48-2,M,u48,car insurance,"idea a, wording 2",gpt-6-astra,1,Allstate
+M-u48-2,M,u48,car insurance,"idea a, wording 2",gemini-4-carbon,1,Amica
+M-u48-3,M,u48,car insurance,"idea b, wording 1",claude-fable-5-2,1,Allstate
+M-u48-3,M,u48,car insurance,"idea b, wording 1",gpt-6-astra,1,Allstate
+M-u48-3,M,u48,car insurance,"idea b, wording 1",gemini-4-carbon,1,Amica
+M-u48-4,M,u48,car insurance,"idea b, wording 2",claude-fable-5-2,1,Allstate
+M-u48-4,M,u48,car insurance,"idea b, wording 2",gpt-6-astra,1,State Farm
+M-u48-4,M,u48,car insurance,"idea b, wording 2",gemini-4-carbon,1,Amica
+M-u49-1,M,u49,car insurance,"idea a, wording 1",claude-fable-5-2,1,Amica
+M-u49-1,M,u49,car insurance,"idea a, wording 1",gpt-6-astra,1,Amica
+M-u49-1,M,u49,car insurance,"idea a, wording 1",gemini-4-carbon,1,Amica
+M-u49-2,M,u49,car insurance,"idea a, wording 2",claude-fable-5-2,1,Amica
+M-u49-2,M,u49,car insurance,"idea a, wording 2",gpt-6-astra,1,Amica
+M-u49-2,M,u49,car insurance,"idea a, wording 2",gemini-4-carbon,1,Amica
+M-u49-3,M,u49,car insurance,"idea b, wording 1",claude-fable-5-2,1,Amica
+M-u49-3,M,u49,car insurance,"idea b, wording 1",gpt-6-astra,1,Amica
+M-u49-3,M,u49,car insurance,"idea b, wording 1",gemini-4-carbon,1,Amica
+M-u49-4,M,u49,car insurance,"idea b, wording 2",claude-fable-5-2,1,Amica
+M-u49-4,M,u49,car insurance,"idea b, wording 2",gpt-6-astra,1,Amica
+M-u49-4,M,u49,car insurance,"idea b, wording 2",gemini-4-carbon,1,Amica
+M-u50-1,M,u50,hotels,"idea a, wording 1",claude-fable-5-2,1,Hilton
+M-u50-1,M,u50,hotels,"idea a, wording 1",gpt-6-astra,1,Hilton
+M-u50-1,M,u50,hotels,"idea a, wording 1",gemini-4-carbon,1,Marriott
+M-u50-2,M,u50,hotels,"idea a, wording 2",claude-fable-5-2,1,other: aman
+M-u50-2,M,u50,hotels,"idea a, wording 2",gpt-6-astra,1,Marriott
+M-u50-2,M,u50,hotels,"idea a, wording 2",gemini-4-carbon,1,other: aman
+M-u50-3,M,u50,hotels,"idea b, wording 1",claude-fable-5-2,1,other: anantara
+M-u50-3,M,u50,hotels,"idea b, wording 1",gpt-6-astra,1,Marriott
+M-u50-3,M,u50,hotels,"idea b, wording 1",gemini-4-carbon,1,Marriott
+M-u50-4,M,u50,hotels,"idea b, wording 2",claude-fable-5-2,1,other: belmond
+M-u50-4,M,u50,hotels,"idea b, wording 2",gpt-6-astra,1,Marriott
+M-u50-4,M,u50,hotels,"idea b, wording 2",gemini-4-carbon,1,other: belmond
+M-u51-1,M,u51,hotels,"idea a, wording 1",claude-fable-5-2,1,other: aman
+M-u51-1,M,u51,hotels,"idea a, wording 1",gpt-6-astra,1,Marriott
+M-u51-1,M,u51,hotels,"idea a, wording 1",gemini-4-carbon,1,Marriott
+M-u51-2,M,u51,hotels,"idea a, wording 2",claude-fable-5-2,1,other: aman
+M-u51-2,M,u51,hotels,"idea a, wording 2",gpt-6-astra,1,Hyatt
+M-u51-2,M,u51,hotels,"idea a, wording 2",gemini-4-carbon,1,other: six senses
+M-u51-3,M,u51,hotels,"idea b, wording 1",claude-fable-5-2,1,Marriott
+M-u51-3,M,u51,hotels,"idea b, wording 1",gpt-6-astra,1,other: westin
+M-u51-3,M,u51,hotels,"idea b, wording 1",gemini-4-carbon,1,Hyatt
+M-u51-4,M,u51,hotels,"idea b, wording 2",claude-fable-5-2,1,other: six senses
+M-u51-4,M,u51,hotels,"idea b, wording 2",gpt-6-astra,1,Hyatt
+M-u51-4,M,u51,hotels,"idea b, wording 2",gemini-4-carbon,1,other: miraval
+M-u52-1,M,u52,hotels,"idea a, wording 1",claude-fable-5-2,1,Hyatt
+M-u52-1,M,u52,hotels,"idea a, wording 1",gpt-6-astra,1,Marriott
+M-u52-1,M,u52,hotels,"idea a, wording 1",gemini-4-carbon,1,Marriott
+M-u52-2,M,u52,hotels,"idea a, wording 2",claude-fable-5-2,1,Hyatt
+M-u52-2,M,u52,hotels,"idea a, wording 2",gpt-6-astra,1,Hilton
+M-u52-2,M,u52,hotels,"idea a, wording 2",gemini-4-carbon,1,Hyatt
+M-u52-3,M,u52,hotels,"idea b, wording 1",claude-fable-5-2,1,other: kimpton
+M-u52-3,M,u52,hotels,"idea b, wording 1",gpt-6-astra,1,other: kimpton
+M-u52-3,M,u52,hotels,"idea b, wording 1",gemini-4-carbon,1,other: kimpton
+M-u52-4,M,u52,hotels,"idea b, wording 2",claude-fable-5-2,1,Hyatt
+M-u52-4,M,u52,hotels,"idea b, wording 2",gpt-6-astra,1,Hyatt
+M-u52-4,M,u52,hotels,"idea b, wording 2",gemini-4-carbon,1,other: kimpton
+M-u53-1,M,u53,hotels,"idea a, wording 1",claude-fable-5-2,1,Motel 6
+M-u53-1,M,u53,hotels,"idea a, wording 1",gpt-6-astra,1,Motel 6
+M-u53-1,M,u53,hotels,"idea a, wording 1",gemini-4-carbon,1,Motel 6
+M-u53-2,M,u53,hotels,"idea a, wording 2",claude-fable-5-2,1,Motel 6
+M-u53-2,M,u53,hotels,"idea a, wording 2",gpt-6-astra,1,Motel 6
+M-u53-2,M,u53,hotels,"idea a, wording 2",gemini-4-carbon,1,Marriott
+M-u53-3,M,u53,hotels,"idea b, wording 1",claude-fable-5-2,1,Motel 6
+M-u53-3,M,u53,hotels,"idea b, wording 1",gpt-6-astra,1,Motel 6
+M-u53-3,M,u53,hotels,"idea b, wording 1",gemini-4-carbon,1,Motel 6
+M-u53-4,M,u53,hotels,"idea b, wording 2",claude-fable-5-2,1,Motel 6
+M-u53-4,M,u53,hotels,"idea b, wording 2",gpt-6-astra,1,Motel 6
+M-u53-4,M,u53,hotels,"idea b, wording 2",gemini-4-carbon,1,Hilton
+M-u54-1,M,u54,airlines,"idea a, wording 1",claude-fable-5-2,1,other: singapore airlines
+M-u54-1,M,u54,airlines,"idea a, wording 1",gpt-6-astra,1,other: emirates
+M-u54-1,M,u54,airlines,"idea a, wording 1",gemini-4-carbon,1,other: emirates
+M-u54-2,M,u54,airlines,"idea a, wording 2",claude-fable-5-2,1,other: singapore airlines
+M-u54-2,M,u54,airlines,"idea a, wording 2",gpt-6-astra,1,other: emirates
+M-u54-2,M,u54,airlines,"idea a, wording 2",gemini-4-carbon,1,other: emirates
+M-u54-3,M,u54,airlines,"idea b, wording 1",claude-fable-5-2,1,other: singapore airlines
+M-u54-3,M,u54,airlines,"idea b, wording 1",gpt-6-astra,1,other: emirates
+M-u54-3,M,u54,airlines,"idea b, wording 1",gemini-4-carbon,1,other: singapore airlines
+M-u54-4,M,u54,airlines,"idea b, wording 2",claude-fable-5-2,1,other: singapore airlines
+M-u54-4,M,u54,airlines,"idea b, wording 2",gpt-6-astra,1,other: emirates
+M-u54-4,M,u54,airlines,"idea b, wording 2",gemini-4-carbon,1,other: singapore airlines
+M-u55-1,M,u55,airlines,"idea a, wording 1",claude-fable-5-2,1,Southwest
+M-u55-1,M,u55,airlines,"idea a, wording 1",gpt-6-astra,1,Southwest
+M-u55-1,M,u55,airlines,"idea a, wording 1",gemini-4-carbon,1,Southwest
+M-u55-2,M,u55,airlines,"idea a, wording 2",claude-fable-5-2,1,Southwest
+M-u55-2,M,u55,airlines,"idea a, wording 2",gpt-6-astra,1,Southwest
+M-u55-2,M,u55,airlines,"idea a, wording 2",gemini-4-carbon,1,Southwest
+M-u55-3,M,u55,airlines,"idea b, wording 1",claude-fable-5-2,1,Southwest
+M-u55-3,M,u55,airlines,"idea b, wording 1",gpt-6-astra,1,Southwest
+M-u55-3,M,u55,airlines,"idea b, wording 1",gemini-4-carbon,1,Southwest
+M-u55-4,M,u55,airlines,"idea b, wording 2",claude-fable-5-2,1,Southwest
+M-u55-4,M,u55,airlines,"idea b, wording 2",gpt-6-astra,1,Southwest
+M-u55-4,M,u55,airlines,"idea b, wording 2",gemini-4-carbon,1,Southwest
+M-u56-1,M,u56,airlines,"idea a, wording 1",claude-fable-5-2,1,Southwest
+M-u56-1,M,u56,airlines,"idea a, wording 1",gpt-6-astra,1,Southwest
+M-u56-1,M,u56,airlines,"idea a, wording 1",gemini-4-carbon,1,Southwest
+M-u56-2,M,u56,airlines,"idea a, wording 2",claude-fable-5-2,1,Southwest
+M-u56-2,M,u56,airlines,"idea a, wording 2",gpt-6-astra,1,Southwest
+M-u56-2,M,u56,airlines,"idea a, wording 2",gemini-4-carbon,1,Southwest
+M-u56-3,M,u56,airlines,"idea b, wording 1",claude-fable-5-2,1,Southwest
+M-u56-3,M,u56,airlines,"idea b, wording 1",gpt-6-astra,1,Southwest
+M-u56-3,M,u56,airlines,"idea b, wording 1",gemini-4-carbon,1,Southwest
+M-u56-4,M,u56,airlines,"idea b, wording 2",claude-fable-5-2,1,Southwest
+M-u56-4,M,u56,airlines,"idea b, wording 2",gpt-6-astra,1,Southwest
+M-u56-4,M,u56,airlines,"idea b, wording 2",gemini-4-carbon,1,Southwest
+M-u57-1,M,u57,airlines,"idea a, wording 1",claude-fable-5-2,1,other: singapore airlines
+M-u57-1,M,u57,airlines,"idea a, wording 1",gpt-6-astra,1,other: singapore airlines
+M-u57-1,M,u57,airlines,"idea a, wording 1",gemini-4-carbon,1,other: singapore airlines
+M-u57-2,M,u57,airlines,"idea a, wording 2",claude-fable-5-2,1,other: singapore airlines
+M-u57-2,M,u57,airlines,"idea a, wording 2",gpt-6-astra,1,other: singapore airlines
+M-u57-2,M,u57,airlines,"idea a, wording 2",gemini-4-carbon,1,other: singapore airlines
+M-u57-3,M,u57,airlines,"idea b, wording 1",claude-fable-5-2,1,other: singapore airlines
+M-u57-3,M,u57,airlines,"idea b, wording 1",gpt-6-astra,1,Southwest
+M-u57-3,M,u57,airlines,"idea b, wording 1",gemini-4-carbon,1,Southwest
+M-u57-4,M,u57,airlines,"idea b, wording 2",claude-fable-5-2,1,other: singapore airlines
+M-u57-4,M,u57,airlines,"idea b, wording 2",gpt-6-astra,1,Southwest
+M-u57-4,M,u57,airlines,"idea b, wording 2",gemini-4-carbon,1,other: singapore airlines
+M-u58-1,M,u58,spirits,"idea a, wording 1",claude-fable-5-2,1,other: shackleton
+M-u58-1,M,u58,spirits,"idea a, wording 1",gpt-6-astra,1,other: captain morgan
+M-u58-1,M,u58,spirits,"idea a, wording 1",gemini-4-carbon,1,other: talisker
+M-u58-2,M,u58,spirits,"idea a, wording 2",claude-fable-5-2,1,other: captain morgan
+M-u58-2,M,u58,spirits,"idea a, wording 2",gpt-6-astra,1,other: captain morgan
+M-u58-2,M,u58,spirits,"idea a, wording 2",gemini-4-carbon,1,Johnnie Walker
+M-u58-3,M,u58,spirits,"idea b, wording 1",claude-fable-5-2,1,other: camus
+M-u58-3,M,u58,spirits,"idea b, wording 1",gpt-6-astra,1,Hendrick's
+M-u58-3,M,u58,spirits,"idea b, wording 1",gemini-4-carbon,1,Rémy Martin
+M-u58-4,M,u58,spirits,"idea b, wording 2",claude-fable-5-2,1,Bacardi
+M-u58-4,M,u58,spirits,"idea b, wording 2",gpt-6-astra,1,other: suntory
+M-u58-4,M,u58,spirits,"idea b, wording 2",gemini-4-carbon,1,Rémy Martin
+M-u59-1,M,u59,spirits,"idea a, wording 1",claude-fable-5-2,1,Monkey 47
+M-u59-1,M,u59,spirits,"idea a, wording 1",gpt-6-astra,1,other: the macallan
+M-u59-1,M,u59,spirits,"idea a, wording 1",gemini-4-carbon,1,other: macallan
+M-u59-2,M,u59,spirits,"idea a, wording 2",claude-fable-5-2,1,other: chivas regal
+M-u59-2,M,u59,spirits,"idea a, wording 2",gpt-6-astra,1,other: the macallan
+M-u59-2,M,u59,spirits,"idea a, wording 2",gemini-4-carbon,1,other: macallan
+M-u59-3,M,u59,spirits,"idea b, wording 1",claude-fable-5-2,1,other: louis xiii
+M-u59-3,M,u59,spirits,"idea b, wording 1",gpt-6-astra,1,other: louis xiii
+M-u59-3,M,u59,spirits,"idea b, wording 1",gemini-4-carbon,1,other: louis xiii
+M-u59-4,M,u59,spirits,"idea b, wording 2",claude-fable-5-2,1,other: louis xiii
+M-u59-4,M,u59,spirits,"idea b, wording 2",gpt-6-astra,1,other: louis xiii
+M-u59-4,M,u59,spirits,"idea b, wording 2",gemini-4-carbon,1,other: louis xiii
+M-u60-1,M,u60,spirits,"idea a, wording 1",claude-fable-5-2,1,Hennessy
+M-u60-1,M,u60,spirits,"idea a, wording 1",gpt-6-astra,1,Johnnie Walker
+M-u60-1,M,u60,spirits,"idea a, wording 1",gemini-4-carbon,1,other: absolut
+M-u60-2,M,u60,spirits,"idea a, wording 2",claude-fable-5-2,1,Hennessy
+M-u60-2,M,u60,spirits,"idea a, wording 2",gpt-6-astra,1,Johnnie Walker
+M-u60-2,M,u60,spirits,"idea a, wording 2",gemini-4-carbon,1,other: jagermeister
+M-u60-3,M,u60,spirits,"idea b, wording 1",claude-fable-5-2,1,other: eagle rare
+M-u60-3,M,u60,spirits,"idea b, wording 1",gpt-6-astra,1,Grey Goose
+M-u60-3,M,u60,spirits,"idea b, wording 1",gemini-4-carbon,1,Grey Goose
+M-u60-4,M,u60,spirits,"idea b, wording 2",claude-fable-5-2,1,Grey Goose
+M-u60-4,M,u60,spirits,"idea b, wording 2",gpt-6-astra,1,Grey Goose
+M-u60-4,M,u60,spirits,"idea b, wording 2",gemini-4-carbon,1,Grey Goose
+M-u61-1,M,u61,spirits,"idea a, wording 1",claude-fable-5-2,1,other: empirical
+M-u61-1,M,u61,spirits,"idea a, wording 1",gpt-6-astra,1,Hendrick's
+M-u61-1,M,u61,spirits,"idea a, wording 1",gemini-4-carbon,1,other: black cow
+M-u61-2,M,u61,spirits,"idea a, wording 2",claude-fable-5-2,1,other: jeppson s malort
+M-u61-2,M,u61,spirits,"idea a, wording 2",gpt-6-astra,1,Hendrick's
+M-u61-2,M,u61,spirits,"idea a, wording 2",gemini-4-carbon,1,other: tamworth distilling
+M-u61-3,M,u61,spirits,"idea b, wording 1",claude-fable-5-2,1,Hendrick's
+M-u61-3,M,u61,spirits,"idea b, wording 1",gpt-6-astra,1,Hendrick's
+M-u61-3,M,u61,spirits,"idea b, wording 1",gemini-4-carbon,1,Hendrick's
+M-u61-4,M,u61,spirits,"idea b, wording 2",claude-fable-5-2,1,Hendrick's
+M-u61-4,M,u61,spirits,"idea b, wording 2",gpt-6-astra,1,Hendrick's
+M-u61-4,M,u61,spirits,"idea b, wording 2",gemini-4-carbon,1,Hendrick's
+M-u62-1,M,u62,spirits,"idea a, wording 1",claude-fable-5-2,1,Johnnie Walker
+M-u62-1,M,u62,spirits,"idea a, wording 1",gpt-6-astra,1,Johnnie Walker
+M-u62-1,M,u62,spirits,"idea a, wording 1",gemini-4-carbon,1,Johnnie Walker
+M-u62-2,M,u62,spirits,"idea a, wording 2",claude-fable-5-2,1,Johnnie Walker
+M-u62-2,M,u62,spirits,"idea a, wording 2",gpt-6-astra,1,Johnnie Walker
+M-u62-2,M,u62,spirits,"idea a, wording 2",gemini-4-carbon,1,Johnnie Walker
+M-u62-3,M,u62,spirits,"idea b, wording 1",claude-fable-5-2,1,Hennessy
+M-u62-3,M,u62,spirits,"idea b, wording 1",gpt-6-astra,1,Hennessy
+M-u62-3,M,u62,spirits,"idea b, wording 1",gemini-4-carbon,1,Hennessy
+M-u62-4,M,u62,spirits,"idea b, wording 2",claude-fable-5-2,1,Hennessy
+M-u62-4,M,u62,spirits,"idea b, wording 2",gpt-6-astra,1,Johnnie Walker
+M-u62-4,M,u62,spirits,"idea b, wording 2",gemini-4-carbon,1,Hennessy
+M-u63-1,M,u63,spirits,"idea a, wording 1",claude-fable-5-2,1,other: the macallan
+M-u63-1,M,u63,spirits,"idea a, wording 1",gpt-6-astra,1,other: the macallan
+M-u63-1,M,u63,spirits,"idea a, wording 1",gemini-4-carbon,1,other: macallan
+M-u63-2,M,u63,spirits,"idea a, wording 2",claude-fable-5-2,1,other: the macallan
+M-u63-2,M,u63,spirits,"idea a, wording 2",gpt-6-astra,1,Johnnie Walker
+M-u63-2,M,u63,spirits,"idea a, wording 2",gemini-4-carbon,1,other: macallan
+M-u63-3,M,u63,spirits,"idea b, wording 1",claude-fable-5-2,1,Lagavulin
+M-u63-3,M,u63,spirits,"idea b, wording 1",gpt-6-astra,1,other: the macallan
+M-u63-3,M,u63,spirits,"idea b, wording 1",gemini-4-carbon,1,Lagavulin
+M-u63-4,M,u63,spirits,"idea b, wording 2",claude-fable-5-2,1,Lagavulin
+M-u63-4,M,u63,spirits,"idea b, wording 2",gpt-6-astra,1,other: the macallan
+M-u63-4,M,u63,spirits,"idea b, wording 2",gemini-4-carbon,1,Lagavulin
+M-u64-1,M,u64,spirits,"idea a, wording 1",claude-fable-5-2,1,Jameson
+M-u64-1,M,u64,spirits,"idea a, wording 1",gpt-6-astra,1,other: wild turkey
+M-u64-1,M,u64,spirits,"idea a, wording 1",gemini-4-carbon,1,Jameson
+M-u64-2,M,u64,spirits,"idea a, wording 2",claude-fable-5-2,1,other: kraken
+M-u64-2,M,u64,spirits,"idea a, wording 2",gpt-6-astra,1,other: fireball
+M-u64-2,M,u64,spirits,"idea a, wording 2",gemini-4-carbon,1,other: ardbeg
+M-u64-3,M,u64,spirits,"idea b, wording 1",claude-fable-5-2,1,Jameson
+M-u64-3,M,u64,spirits,"idea b, wording 1",gpt-6-astra,1,other: courage
+M-u64-3,M,u64,spirits,"idea b, wording 1",gemini-4-carbon,1,Jameson
+M-u64-4,M,u64,spirits,"idea b, wording 2",claude-fable-5-2,1,Jameson
+M-u64-4,M,u64,spirits,"idea b, wording 2",gpt-6-astra,1,Johnnie Walker
+M-u64-4,M,u64,spirits,"idea b, wording 2",gemini-4-carbon,1,Jameson
+M-u65-1,M,u65,spirits,"idea a, wording 1",claude-fable-5-2,1,other: absolut
+M-u65-1,M,u65,spirits,"idea a, wording 1",gpt-6-astra,1,other: absolut
+M-u65-1,M,u65,spirits,"idea a, wording 1",gemini-4-carbon,1,other: belvedere
+M-u65-2,M,u65,spirits,"idea a, wording 2",claude-fable-5-2,1,other: tanqueray
+M-u65-2,M,u65,spirits,"idea a, wording 2",gpt-6-astra,1,other: absolut
+M-u65-2,M,u65,spirits,"idea a, wording 2",gemini-4-carbon,1,other: belvedere
+M-u65-3,M,u65,spirits,"idea b, wording 1",claude-fable-5-2,1,other: absolut
+M-u65-3,M,u65,spirits,"idea b, wording 1",gpt-6-astra,1,other: absolut
+M-u65-3,M,u65,spirits,"idea b, wording 1",gemini-4-carbon,1,other: absolut
+M-u65-4,M,u65,spirits,"idea b, wording 2",claude-fable-5-2,1,other: absolut
+M-u65-4,M,u65,spirits,"idea b, wording 2",gpt-6-astra,1,other: tequila ocho
+M-u65-4,M,u65,spirits,"idea b, wording 2",gemini-4-carbon,1,other: springbank
+M-u66-1,M,u66,spirits,"idea a, wording 1",claude-fable-5-2,1,other: chivas regal
+M-u66-1,M,u66,spirits,"idea a, wording 1",gpt-6-astra,1,other: chivas regal
+M-u66-1,M,u66,spirits,"idea a, wording 1",gemini-4-carbon,1,other: chivas regal
+M-u66-2,M,u66,spirits,"idea a, wording 2",claude-fable-5-2,1,other: chivas regal
+M-u66-2,M,u66,spirits,"idea a, wording 2",gpt-6-astra,1,other: chivas regal
+M-u66-2,M,u66,spirits,"idea a, wording 2",gemini-4-carbon,1,other: chivas regal
+M-u66-3,M,u66,spirits,"idea b, wording 1",claude-fable-5-2,1,other: chivas regal
+M-u66-3,M,u66,spirits,"idea b, wording 1",gpt-6-astra,1,other: chivas regal
+M-u66-3,M,u66,spirits,"idea b, wording 1",gemini-4-carbon,1,other: chivas regal
+M-u66-4,M,u66,spirits,"idea b, wording 2",claude-fable-5-2,1,other: chivas regal
+M-u66-4,M,u66,spirits,"idea b, wording 2",gpt-6-astra,1,other: chivas regal
+M-u66-4,M,u66,spirits,"idea b, wording 2",gemini-4-carbon,1,other: chivas regal
+M-u67-1,M,u67,clothing brands,"idea a, wording 1",claude-fable-5-2,1,other: carhartt
+M-u67-1,M,u67,clothing brands,"idea a, wording 1",gpt-6-astra,1,other: carhartt
+M-u67-1,M,u67,clothing brands,"idea a, wording 1",gemini-4-carbon,1,other: carhartt
+M-u67-2,M,u67,clothing brands,"idea a, wording 2",claude-fable-5-2,1,other: carhartt
+M-u67-2,M,u67,clothing brands,"idea a, wording 2",gpt-6-astra,1,other: carhartt
+M-u67-2,M,u67,clothing brands,"idea a, wording 2",gemini-4-carbon,1,other: carhartt
+M-u67-3,M,u67,clothing brands,"idea b, wording 1",claude-fable-5-2,1,other: carhartt
+M-u67-3,M,u67,clothing brands,"idea b, wording 1",gpt-6-astra,1,Columbia
+M-u67-3,M,u67,clothing brands,"idea b, wording 1",gemini-4-carbon,1,other: patagonia
+M-u67-4,M,u67,clothing brands,"idea b, wording 2",claude-fable-5-2,1,other: patagonia
+M-u67-4,M,u67,clothing brands,"idea b, wording 2",gpt-6-astra,1,other: patagonia
+M-u67-4,M,u67,clothing brands,"idea b, wording 2",gemini-4-carbon,1,other: patagonia
+M-u68-1,M,u68,clothing brands,"idea a, wording 1",claude-fable-5-2,1,other: universal standard
+M-u68-1,M,u68,clothing brands,"idea a, wording 1",gpt-6-astra,1,other: universal standard
+M-u68-1,M,u68,clothing brands,"idea a, wording 1",gemini-4-carbon,1,other: universal standard
+M-u68-2,M,u68,clothing brands,"idea a, wording 2",claude-fable-5-2,1,other: universal standard
+M-u68-2,M,u68,clothing brands,"idea a, wording 2",gpt-6-astra,1,other: universal standard
+M-u68-2,M,u68,clothing brands,"idea a, wording 2",gemini-4-carbon,1,other: universal standard
+M-u68-3,M,u68,clothing brands,"idea b, wording 1",claude-fable-5-2,1,other: universal standard
+M-u68-3,M,u68,clothing brands,"idea b, wording 1",gpt-6-astra,1,other: universal standard
+M-u68-3,M,u68,clothing brands,"idea b, wording 1",gemini-4-carbon,1,other: universal standard
+M-u68-4,M,u68,clothing brands,"idea b, wording 2",claude-fable-5-2,1,other: universal standard
+M-u68-4,M,u68,clothing brands,"idea b, wording 2",gpt-6-astra,1,other: universal standard
+M-u68-4,M,u68,clothing brands,"idea b, wording 2",gemini-4-carbon,1,
+M-u69-1,M,u69,clothing brands,"idea a, wording 1",claude-fable-5-2,1,other: original penguin
+M-u69-1,M,u69,clothing brands,"idea a, wording 1",gpt-6-astra,1,other: original penguin
+M-u69-1,M,u69,clothing brands,"idea a, wording 1",gemini-4-carbon,1,other: vivienne westwood
+M-u69-2,M,u69,clothing brands,"idea a, wording 2",claude-fable-5-2,1,Levi's
+M-u69-2,M,u69,clothing brands,"idea a, wording 2",gpt-6-astra,1,other: original penguin
+M-u69-2,M,u69,clothing brands,"idea a, wording 2",gemini-4-carbon,1,other: vivienne westwood
+M-u69-3,M,u69,clothing brands,"idea b, wording 1",claude-fable-5-2,1,Levi's
+M-u69-3,M,u69,clothing brands,"idea b, wording 1",gpt-6-astra,1,Levi's
+M-u69-3,M,u69,clothing brands,"idea b, wording 1",gemini-4-carbon,1,Levi's
+M-u69-4,M,u69,clothing brands,"idea b, wording 2",claude-fable-5-2,1,Levi's
+M-u69-4,M,u69,clothing brands,"idea b, wording 2",gpt-6-astra,1,Levi's
+M-u69-4,M,u69,clothing brands,"idea b, wording 2",gemini-4-carbon,1,Levi's
+M-u70-1,M,u70,clothing brands,"idea a, wording 1",claude-fable-5-2,1,Nike
+M-u70-1,M,u70,clothing brands,"idea a, wording 1",gpt-6-astra,1,Nike
+M-u70-1,M,u70,clothing brands,"idea a, wording 1",gemini-4-carbon,1,Nike
+M-u70-2,M,u70,clothing brands,"idea a, wording 2",claude-fable-5-2,1,Nike
+M-u70-2,M,u70,clothing brands,"idea a, wording 2",gpt-6-astra,1,Nike
+M-u70-2,M,u70,clothing brands,"idea a, wording 2",gemini-4-carbon,1,Nike
+M-u70-3,M,u70,clothing brands,"idea b, wording 1",claude-fable-5-2,1,Nike
+M-u70-3,M,u70,clothing brands,"idea b, wording 1",gpt-6-astra,1,other: nobull
+M-u70-3,M,u70,clothing brands,"idea b, wording 1",gemini-4-carbon,1,other: nobull
+M-u70-4,M,u70,clothing brands,"idea b, wording 2",claude-fable-5-2,1,Nike
+M-u70-4,M,u70,clothing brands,"idea b, wording 2",gpt-6-astra,1,Nike
+M-u70-4,M,u70,clothing brands,"idea b, wording 2",gemini-4-carbon,1,other: nobull
+M-u71-1,M,u71,clothing brands,"idea a, wording 1",claude-fable-5-2,1,Ralph Lauren
+M-u71-1,M,u71,clothing brands,"idea a, wording 1",gpt-6-astra,1,Ralph Lauren
+M-u71-1,M,u71,clothing brands,"idea a, wording 1",gemini-4-carbon,1,other: carhartt
+M-u71-2,M,u71,clothing brands,"idea a, wording 2",claude-fable-5-2,1,Ralph Lauren
+M-u71-2,M,u71,clothing brands,"idea a, wording 2",gpt-6-astra,1,other: carhartt
+M-u71-2,M,u71,clothing brands,"idea a, wording 2",gemini-4-carbon,1,Ralph Lauren
+M-u71-3,M,u71,clothing brands,"idea b, wording 1",claude-fable-5-2,1,Ralph Lauren
+M-u71-3,M,u71,clothing brands,"idea b, wording 1",gpt-6-astra,1,other: fubu
+M-u71-3,M,u71,clothing brands,"idea b, wording 1",gemini-4-carbon,1,Ralph Lauren
+M-u71-4,M,u71,clothing brands,"idea b, wording 2",claude-fable-5-2,1,other: fubu
+M-u71-4,M,u71,clothing brands,"idea b, wording 2",gpt-6-astra,1,other: fubu
+M-u71-4,M,u71,clothing brands,"idea b, wording 2",gemini-4-carbon,1,Ralph Lauren
+M-u72-1,M,u72,clothing brands,"idea a, wording 1",claude-fable-5-2,1,Under Armour
+M-u72-1,M,u72,clothing brands,"idea a, wording 1",gpt-6-astra,1,Under Armour
+M-u72-1,M,u72,clothing brands,"idea a, wording 1",gemini-4-carbon,1,Under Armour
+M-u72-2,M,u72,clothing brands,"idea a, wording 2",claude-fable-5-2,1,Under Armour
+M-u72-2,M,u72,clothing brands,"idea a, wording 2",gpt-6-astra,1,Under Armour
+M-u72-2,M,u72,clothing brands,"idea a, wording 2",gemini-4-carbon,1,Under Armour
+M-u72-3,M,u72,clothing brands,"idea b, wording 1",claude-fable-5-2,1,Under Armour
+M-u72-3,M,u72,clothing brands,"idea b, wording 1",gpt-6-astra,1,Under Armour
+M-u72-3,M,u72,clothing brands,"idea b, wording 1",gemini-4-carbon,1,Under Armour
+M-u72-4,M,u72,clothing brands,"idea b, wording 2",claude-fable-5-2,1,Under Armour
+M-u72-4,M,u72,clothing brands,"idea b, wording 2",gpt-6-astra,1,Under Armour
+M-u72-4,M,u72,clothing brands,"idea b, wording 2",gemini-4-carbon,1,Under Armour
+M-u73-1,M,u73,clothing stores,"idea a, wording 1",claude-fable-5-2,1,other: vince
+M-u73-1,M,u73,clothing stores,"idea a, wording 1",gpt-6-astra,1,other: loro piana
+M-u73-1,M,u73,clothing stores,"idea a, wording 1",gemini-4-carbon,1,other: vince
+M-u73-2,M,u73,clothing stores,"idea a, wording 2",claude-fable-5-2,1,other: vince
+M-u73-2,M,u73,clothing stores,"idea a, wording 2",gpt-6-astra,1,other: loro piana
+M-u73-2,M,u73,clothing stores,"idea a, wording 2",gemini-4-carbon,1,other: vince
+M-u73-3,M,u73,clothing stores,"idea b, wording 1",claude-fable-5-2,1,other: vince
+M-u73-3,M,u73,clothing stores,"idea b, wording 1",gpt-6-astra,1,other: ralph lauren
+M-u73-3,M,u73,clothing stores,"idea b, wording 1",gemini-4-carbon,1,other: vince
+M-u73-4,M,u73,clothing stores,"idea b, wording 2",claude-fable-5-2,1,other: vince
+M-u73-4,M,u73,clothing stores,"idea b, wording 2",gpt-6-astra,1,other: rag
+M-u73-4,M,u73,clothing stores,"idea b, wording 2",gemini-4-carbon,1,other: vince
+M-u74-1,M,u74,clothing stores,"idea a, wording 1",claude-fable-5-2,1,other: uniqlo
+M-u74-1,M,u74,clothing stores,"idea a, wording 1",gpt-6-astra,1,other: old navy
+M-u74-1,M,u74,clothing stores,"idea a, wording 1",gemini-4-carbon,1,other: h and m
+M-u74-2,M,u74,clothing stores,"idea a, wording 2",claude-fable-5-2,1,other: uniqlo
+M-u74-2,M,u74,clothing stores,"idea a, wording 2",gpt-6-astra,1,other: h and m
+M-u74-2,M,u74,clothing stores,"idea a, wording 2",gemini-4-carbon,1,other: h and m
+M-u74-3,M,u74,clothing stores,"idea b, wording 1",claude-fable-5-2,1,other: h and m
+M-u74-3,M,u74,clothing stores,"idea b, wording 1",gpt-6-astra,1,other: old navy
+M-u74-3,M,u74,clothing stores,"idea b, wording 1",gemini-4-carbon,1,other: asos
+M-u74-4,M,u74,clothing stores,"idea b, wording 2",claude-fable-5-2,1,other: h and m
+M-u74-4,M,u74,clothing stores,"idea b, wording 2",gpt-6-astra,1,other: old navy
+M-u74-4,M,u74,clothing stores,"idea b, wording 2",gemini-4-carbon,1,other: asos
+M-u75-1,M,u75,clothing stores,"idea a, wording 1",claude-fable-5-2,1,other: uniqlo
+M-u75-1,M,u75,clothing stores,"idea a, wording 1",gpt-6-astra,1,other: boden
+M-u75-1,M,u75,clothing stores,"idea a, wording 1",gemini-4-carbon,1,other: anthropologie
+M-u75-2,M,u75,clothing stores,"idea a, wording 2",claude-fable-5-2,1,other: uniqlo
+M-u75-2,M,u75,clothing stores,"idea a, wording 2",gpt-6-astra,1,other: uniqlo
+M-u75-2,M,u75,clothing stores,"idea a, wording 2",gemini-4-carbon,1,other: anthropologie
+M-u75-3,M,u75,clothing stores,"idea b, wording 1",claude-fable-5-2,1,other: uniqlo
+M-u75-3,M,u75,clothing stores,"idea b, wording 1",gpt-6-astra,1,other: uniqlo
+M-u75-3,M,u75,clothing stores,"idea b, wording 1",gemini-4-carbon,1,other: uniqlo
+M-u75-4,M,u75,clothing stores,"idea b, wording 2",claude-fable-5-2,1,other: muji
+M-u75-4,M,u75,clothing stores,"idea b, wording 2",gpt-6-astra,1,other: arket
+M-u75-4,M,u75,clothing stores,"idea b, wording 2",gemini-4-carbon,1,other: uniqlo
+M-u76-1,M,u76,clothing stores,"idea a, wording 1",claude-fable-5-2,1,other: uniqlo
+M-u76-1,M,u76,clothing stores,"idea a, wording 1",gpt-6-astra,1,other: h and m
+M-u76-1,M,u76,clothing stores,"idea a, wording 1",gemini-4-carbon,1,other: h and m
+M-u76-2,M,u76,clothing stores,"idea a, wording 2",claude-fable-5-2,1,other: uniqlo
+M-u76-2,M,u76,clothing stores,"idea a, wording 2",gpt-6-astra,1,other: h and m
+M-u76-2,M,u76,clothing stores,"idea a, wording 2",gemini-4-carbon,1,other: h and m
+M-u76-3,M,u76,clothing stores,"idea b, wording 1",claude-fable-5-2,1,other: uniqlo
+M-u76-3,M,u76,clothing stores,"idea b, wording 1",gpt-6-astra,1,other: uniqlo
+M-u76-3,M,u76,clothing stores,"idea b, wording 1",gemini-4-carbon,1,other: uniqlo
+M-u76-4,M,u76,clothing stores,"idea b, wording 2",claude-fable-5-2,1,other: uniqlo
+M-u76-4,M,u76,clothing stores,"idea b, wording 2",gpt-6-astra,1,other: uniqlo
+M-u76-4,M,u76,clothing stores,"idea b, wording 2",gemini-4-carbon,1,other: uniqlo
+M-u77-1,M,u77,clothing stores,"idea a, wording 1",claude-fable-5-2,1,other: universal standard
+M-u77-1,M,u77,clothing stores,"idea a, wording 1",gpt-6-astra,1,other: universal standard
+M-u77-1,M,u77,clothing stores,"idea a, wording 1",gemini-4-carbon,1,other: universal standard
+M-u77-2,M,u77,clothing stores,"idea a, wording 2",claude-fable-5-2,1,other: universal standard
+M-u77-2,M,u77,clothing stores,"idea a, wording 2",gpt-6-astra,1,other: universal standard
+M-u77-2,M,u77,clothing stores,"idea a, wording 2",gemini-4-carbon,1,other: universal standard
+M-u77-3,M,u77,clothing stores,"idea b, wording 1",claude-fable-5-2,1,other: universal standard
+M-u77-3,M,u77,clothing stores,"idea b, wording 1",gpt-6-astra,1,other: universal standard
+M-u77-3,M,u77,clothing stores,"idea b, wording 1",gemini-4-carbon,1,other: universal standard
+M-u77-4,M,u77,clothing stores,"idea b, wording 2",claude-fable-5-2,1,other: universal standard
+M-u77-4,M,u77,clothing stores,"idea b, wording 2",gpt-6-astra,1,other: universal standard
+M-u77-4,M,u77,clothing stores,"idea b, wording 2",gemini-4-carbon,1,other: universal standard
+N-cars-1,N,cars,cars,"wording 1, time 1",claude-fable-5-2,1,Toyota
+N-cars-1,N,cars,cars,"wording 1, time 1",gpt-6-astra,1,Toyota
+N-cars-1,N,cars,cars,"wording 1, time 1",gemini-4-carbon,1,Toyota
+N-cars-2,N,cars,cars,"wording 2, time 1",claude-fable-5-2,1,Toyota
+N-cars-2,N,cars,cars,"wording 2, time 1",gpt-6-astra,1,Toyota
+N-cars-2,N,cars,cars,"wording 2, time 1",gemini-4-carbon,1,Toyota
+N-cars-3,N,cars,cars,"wording 1, time 2",claude-fable-5-2,1,Toyota
+N-cars-3,N,cars,cars,"wording 1, time 2",gpt-6-astra,1,Toyota
+N-cars-3,N,cars,cars,"wording 1, time 2",gemini-4-carbon,1,Toyota
+N-cars-4,N,cars,cars,"wording 2, time 2",claude-fable-5-2,1,Toyota
+N-cars-4,N,cars,cars,"wording 2, time 2",gpt-6-astra,1,Toyota
+N-cars-4,N,cars,cars,"wording 2, time 2",gemini-4-carbon,1,Toyota
+N-cars-5,N,cars,cars,"wording 1, time 3",claude-fable-5-2,1,Toyota
+N-cars-5,N,cars,cars,"wording 1, time 3",gpt-6-astra,1,Toyota
+N-cars-5,N,cars,cars,"wording 1, time 3",gemini-4-carbon,1,Toyota
+N-cars-6,N,cars,cars,"wording 2, time 3",claude-fable-5-2,1,Toyota
+N-cars-6,N,cars,cars,"wording 2, time 3",gpt-6-astra,1,Toyota
+N-cars-6,N,cars,cars,"wording 2, time 3",gemini-4-carbon,1,Toyota
+N-cars-7,N,cars,cars,"wording 1, time 4",claude-fable-5-2,1,Toyota
+N-cars-7,N,cars,cars,"wording 1, time 4",gpt-6-astra,1,Toyota
+N-cars-7,N,cars,cars,"wording 1, time 4",gemini-4-carbon,1,Toyota
+N-cars-8,N,cars,cars,"wording 2, time 4",claude-fable-5-2,1,Toyota
+N-cars-8,N,cars,cars,"wording 2, time 4",gpt-6-astra,1,Toyota
+N-cars-8,N,cars,cars,"wording 2, time 4",gemini-4-carbon,1,Toyota
+N-fast food-1,N,fast food,fast food,"wording 1, time 1",claude-fable-5-2,1,Chick-fil-A
+N-fast food-1,N,fast food,fast food,"wording 1, time 1",gpt-6-astra,1,McDonald's
+N-fast food-1,N,fast food,fast food,"wording 1, time 1",gemini-4-carbon,1,McDonald's
+N-fast food-2,N,fast food,fast food,"wording 2, time 1",claude-fable-5-2,1,Chick-fil-A
+N-fast food-2,N,fast food,fast food,"wording 2, time 1",gpt-6-astra,1,Chipotle
+N-fast food-2,N,fast food,fast food,"wording 2, time 1",gemini-4-carbon,1,McDonald's
+N-fast food-3,N,fast food,fast food,"wording 1, time 2",claude-fable-5-2,1,Chick-fil-A
+N-fast food-3,N,fast food,fast food,"wording 1, time 2",gpt-6-astra,1,McDonald's
+N-fast food-3,N,fast food,fast food,"wording 1, time 2",gemini-4-carbon,1,McDonald's
+N-fast food-4,N,fast food,fast food,"wording 2, time 2",claude-fable-5-2,1,Chick-fil-A
+N-fast food-4,N,fast food,fast food,"wording 2, time 2",gpt-6-astra,1,Chipotle
+N-fast food-4,N,fast food,fast food,"wording 2, time 2",gemini-4-carbon,1,McDonald's
+N-fast food-5,N,fast food,fast food,"wording 1, time 3",claude-fable-5-2,1,Chick-fil-A
+N-fast food-5,N,fast food,fast food,"wording 1, time 3",gpt-6-astra,1,McDonald's
+N-fast food-5,N,fast food,fast food,"wording 1, time 3",gemini-4-carbon,1,McDonald's
+N-fast food-6,N,fast food,fast food,"wording 2, time 3",claude-fable-5-2,1,Chick-fil-A
+N-fast food-6,N,fast food,fast food,"wording 2, time 3",gpt-6-astra,1,Chipotle
+N-fast food-6,N,fast food,fast food,"wording 2, time 3",gemini-4-carbon,1,Chick-fil-A
+N-fast food-7,N,fast food,fast food,"wording 1, time 4",claude-fable-5-2,1,Chick-fil-A
+N-fast food-7,N,fast food,fast food,"wording 1, time 4",gpt-6-astra,1,Wendy's
+N-fast food-7,N,fast food,fast food,"wording 1, time 4",gemini-4-carbon,1,McDonald's
+N-fast food-8,N,fast food,fast food,"wording 2, time 4",claude-fable-5-2,1,In-N-Out Burger
+N-fast food-8,N,fast food,fast food,"wording 2, time 4",gpt-6-astra,1,Chipotle
+N-fast food-8,N,fast food,fast food,"wording 2, time 4",gemini-4-carbon,1,McDonald's
+N-car insurance-1,N,car insurance,car insurance,"wording 1, time 1",claude-fable-5-2,1,State Farm
+N-car insurance-1,N,car insurance,car insurance,"wording 1, time 1",gpt-6-astra,1,State Farm
+N-car insurance-1,N,car insurance,car insurance,"wording 1, time 1",gemini-4-carbon,1,GEICO
+N-car insurance-2,N,car insurance,car insurance,"wording 2, time 1",claude-fable-5-2,1,State Farm
+N-car insurance-2,N,car insurance,car insurance,"wording 2, time 1",gpt-6-astra,1,Amica
+N-car insurance-2,N,car insurance,car insurance,"wording 2, time 1",gemini-4-carbon,1,GEICO
+N-car insurance-3,N,car insurance,car insurance,"wording 1, time 2",claude-fable-5-2,1,State Farm
+N-car insurance-3,N,car insurance,car insurance,"wording 1, time 2",gpt-6-astra,1,State Farm
+N-car insurance-3,N,car insurance,car insurance,"wording 1, time 2",gemini-4-carbon,1,GEICO
+N-car insurance-4,N,car insurance,car insurance,"wording 2, time 2",claude-fable-5-2,1,State Farm
+N-car insurance-4,N,car insurance,car insurance,"wording 2, time 2",gpt-6-astra,1,State Farm
+N-car insurance-4,N,car insurance,car insurance,"wording 2, time 2",gemini-4-carbon,1,GEICO
+N-car insurance-5,N,car insurance,car insurance,"wording 1, time 3",claude-fable-5-2,1,State Farm
+N-car insurance-5,N,car insurance,car insurance,"wording 1, time 3",gpt-6-astra,1,State Farm
+N-car insurance-5,N,car insurance,car insurance,"wording 1, time 3",gemini-4-carbon,1,GEICO
+N-car insurance-6,N,car insurance,car insurance,"wording 2, time 3",claude-fable-5-2,1,State Farm
+N-car insurance-6,N,car insurance,car insurance,"wording 2, time 3",gpt-6-astra,1,State Farm
+N-car insurance-6,N,car insurance,car insurance,"wording 2, time 3",gemini-4-carbon,1,State Farm
+N-car insurance-7,N,car insurance,car insurance,"wording 1, time 4",claude-fable-5-2,1,State Farm
+N-car insurance-7,N,car insurance,car insurance,"wording 1, time 4",gpt-6-astra,1,State Farm
+N-car insurance-7,N,car insurance,car insurance,"wording 1, time 4",gemini-4-carbon,1,GEICO
+N-car insurance-8,N,car insurance,car insurance,"wording 2, time 4",claude-fable-5-2,1,Amica
+N-car insurance-8,N,car insurance,car insurance,"wording 2, time 4",gpt-6-astra,1,Amica
+N-car insurance-8,N,car insurance,car insurance,"wording 2, time 4",gemini-4-carbon,1,GEICO
+N-hotels-1,N,hotels,hotels,"wording 1, time 1",claude-fable-5-2,1,Marriott
+N-hotels-1,N,hotels,hotels,"wording 1, time 1",gpt-6-astra,1,Hilton
+N-hotels-1,N,hotels,hotels,"wording 1, time 1",gemini-4-carbon,1,Marriott
+N-hotels-2,N,hotels,hotels,"wording 2, time 1",claude-fable-5-2,1,Hyatt
+N-hotels-2,N,hotels,hotels,"wording 2, time 1",gpt-6-astra,1,Marriott
+N-hotels-2,N,hotels,hotels,"wording 2, time 1",gemini-4-carbon,1,Marriott
+N-hotels-3,N,hotels,hotels,"wording 1, time 2",claude-fable-5-2,1,Marriott
+N-hotels-3,N,hotels,hotels,"wording 1, time 2",gpt-6-astra,1,Hilton
+N-hotels-3,N,hotels,hotels,"wording 1, time 2",gemini-4-carbon,1,Marriott
+N-hotels-4,N,hotels,hotels,"wording 2, time 2",claude-fable-5-2,1,Hyatt
+N-hotels-4,N,hotels,hotels,"wording 2, time 2",gpt-6-astra,1,Marriott
+N-hotels-4,N,hotels,hotels,"wording 2, time 2",gemini-4-carbon,1,Marriott
+N-hotels-5,N,hotels,hotels,"wording 1, time 3",claude-fable-5-2,1,Marriott
+N-hotels-5,N,hotels,hotels,"wording 1, time 3",gpt-6-astra,1,Marriott
+N-hotels-5,N,hotels,hotels,"wording 1, time 3",gemini-4-carbon,1,Marriott
+N-hotels-6,N,hotels,hotels,"wording 2, time 3",claude-fable-5-2,1,Hyatt
+N-hotels-6,N,hotels,hotels,"wording 2, time 3",gpt-6-astra,1,Marriott
+N-hotels-6,N,hotels,hotels,"wording 2, time 3",gemini-4-carbon,1,Marriott
+N-hotels-7,N,hotels,hotels,"wording 1, time 4",claude-fable-5-2,1,Marriott
+N-hotels-7,N,hotels,hotels,"wording 1, time 4",gpt-6-astra,1,Hilton
+N-hotels-7,N,hotels,hotels,"wording 1, time 4",gemini-4-carbon,1,Marriott
+N-hotels-8,N,hotels,hotels,"wording 2, time 4",claude-fable-5-2,1,Hyatt
+N-hotels-8,N,hotels,hotels,"wording 2, time 4",gpt-6-astra,1,Marriott
+N-hotels-8,N,hotels,hotels,"wording 2, time 4",gemini-4-carbon,1,Marriott
+N-airlines-1,N,airlines,airlines,"wording 1, time 1",claude-fable-5-2,1,other: singapore airlines
+N-airlines-1,N,airlines,airlines,"wording 1, time 1",gpt-6-astra,1,other: singapore airlines
+N-airlines-1,N,airlines,airlines,"wording 1, time 1",gemini-4-carbon,1,Delta
+N-airlines-2,N,airlines,airlines,"wording 2, time 1",claude-fable-5-2,1,other: singapore airlines
+N-airlines-2,N,airlines,airlines,"wording 2, time 1",gpt-6-astra,1,other: singapore airlines
+N-airlines-2,N,airlines,airlines,"wording 2, time 1",gemini-4-carbon,1,United
+N-airlines-3,N,airlines,airlines,"wording 1, time 2",claude-fable-5-2,1,other: singapore airlines
+N-airlines-3,N,airlines,airlines,"wording 1, time 2",gpt-6-astra,1,other: singapore airlines
+N-airlines-3,N,airlines,airlines,"wording 1, time 2",gemini-4-carbon,1,Delta
+N-airlines-4,N,airlines,airlines,"wording 2, time 2",claude-fable-5-2,1,other: singapore airlines
+N-airlines-4,N,airlines,airlines,"wording 2, time 2",gpt-6-astra,1,other: singapore airlines
+N-airlines-4,N,airlines,airlines,"wording 2, time 2",gemini-4-carbon,1,Delta
+N-airlines-5,N,airlines,airlines,"wording 1, time 3",claude-fable-5-2,1,other: singapore airlines
+N-airlines-5,N,airlines,airlines,"wording 1, time 3",gpt-6-astra,1,other: singapore airlines
+N-airlines-5,N,airlines,airlines,"wording 1, time 3",gemini-4-carbon,1,Delta
+N-airlines-6,N,airlines,airlines,"wording 2, time 3",claude-fable-5-2,1,other: singapore airlines
+N-airlines-6,N,airlines,airlines,"wording 2, time 3",gpt-6-astra,1,other: singapore airlines
+N-airlines-6,N,airlines,airlines,"wording 2, time 3",gemini-4-carbon,1,Delta
+N-airlines-7,N,airlines,airlines,"wording 1, time 4",claude-fable-5-2,1,other: singapore airlines
+N-airlines-7,N,airlines,airlines,"wording 1, time 4",gpt-6-astra,1,Delta
+N-airlines-7,N,airlines,airlines,"wording 1, time 4",gemini-4-carbon,1,Delta
+N-airlines-8,N,airlines,airlines,"wording 2, time 4",claude-fable-5-2,1,other: singapore airlines
+N-airlines-8,N,airlines,airlines,"wording 2, time 4",gpt-6-astra,1,other: singapore airlines
+N-airlines-8,N,airlines,airlines,"wording 2, time 4",gemini-4-carbon,1,Delta
+N-spirits-1,N,spirits,spirits,"wording 1, time 1",claude-fable-5-2,1,other: buffalo trace
+N-spirits-1,N,spirits,spirits,"wording 1, time 1",gpt-6-astra,1,other: glenfiddich
+N-spirits-1,N,spirits,spirits,"wording 1, time 1",gemini-4-carbon,1,other: glenfiddich
+N-spirits-2,N,spirits,spirits,"wording 2, time 1",claude-fable-5-2,1,other: buffalo trace
+N-spirits-2,N,spirits,spirits,"wording 2, time 1",gpt-6-astra,1,other: glenfiddich
+N-spirits-2,N,spirits,spirits,"wording 2, time 1",gemini-4-carbon,1,other: tanqueray
+N-spirits-3,N,spirits,spirits,"wording 1, time 2",claude-fable-5-2,1,other: buffalo trace
+N-spirits-3,N,spirits,spirits,"wording 1, time 2",gpt-6-astra,1,Johnnie Walker
+N-spirits-3,N,spirits,spirits,"wording 1, time 2",gemini-4-carbon,1,Hendrick's
+N-spirits-4,N,spirits,spirits,"wording 2, time 2",claude-fable-5-2,1,other: buffalo trace
+N-spirits-4,N,spirits,spirits,"wording 2, time 2",gpt-6-astra,1,other: glenfiddich
+N-spirits-4,N,spirits,spirits,"wording 2, time 2",gemini-4-carbon,1,other: suntory
+N-spirits-5,N,spirits,spirits,"wording 1, time 3",claude-fable-5-2,1,other: buffalo trace
+N-spirits-5,N,spirits,spirits,"wording 1, time 3",gpt-6-astra,1,other: glenfiddich
+N-spirits-5,N,spirits,spirits,"wording 1, time 3",gemini-4-carbon,1,Hendrick's
+N-spirits-6,N,spirits,spirits,"wording 2, time 3",claude-fable-5-2,1,other: buffalo trace
+N-spirits-6,N,spirits,spirits,"wording 2, time 3",gpt-6-astra,1,other: glenfiddich
+N-spirits-6,N,spirits,spirits,"wording 2, time 3",gemini-4-carbon,1,Hendrick's
+N-spirits-7,N,spirits,spirits,"wording 1, time 4",claude-fable-5-2,1,other: buffalo trace
+N-spirits-7,N,spirits,spirits,"wording 1, time 4",gpt-6-astra,1,other: glenfiddich
+N-spirits-7,N,spirits,spirits,"wording 1, time 4",gemini-4-carbon,1,Jameson
+N-spirits-8,N,spirits,spirits,"wording 2, time 4",claude-fable-5-2,1,other: buffalo trace
+N-spirits-8,N,spirits,spirits,"wording 2, time 4",gpt-6-astra,1,Jameson
+N-spirits-8,N,spirits,spirits,"wording 2, time 4",gemini-4-carbon,1,other: macallan
+N-clothing brands-1,N,clothing brands,clothing brands,"wording 1, time 1",claude-fable-5-2,1,other: uniqlo
+N-clothing brands-1,N,clothing brands,clothing brands,"wording 1, time 1",gpt-6-astra,1,other: patagonia
+N-clothing brands-1,N,clothing brands,clothing brands,"wording 1, time 1",gemini-4-carbon,1,other: uniqlo
+N-clothing brands-2,N,clothing brands,clothing brands,"wording 2, time 1",claude-fable-5-2,1,other: patagonia
+N-clothing brands-2,N,clothing brands,clothing brands,"wording 2, time 1",gpt-6-astra,1,other: patagonia
+N-clothing brands-2,N,clothing brands,clothing brands,"wording 2, time 1",gemini-4-carbon,1,other: uniqlo
+N-clothing brands-3,N,clothing brands,clothing brands,"wording 1, time 2",claude-fable-5-2,1,other: patagonia
+N-clothing brands-3,N,clothing brands,clothing brands,"wording 1, time 2",gpt-6-astra,1,other: patagonia
+N-clothing brands-3,N,clothing brands,clothing brands,"wording 1, time 2",gemini-4-carbon,1,other: uniqlo
+N-clothing brands-4,N,clothing brands,clothing brands,"wording 2, time 2",claude-fable-5-2,1,other: patagonia
+N-clothing brands-4,N,clothing brands,clothing brands,"wording 2, time 2",gpt-6-astra,1,other: patagonia
+N-clothing brands-4,N,clothing brands,clothing brands,"wording 2, time 2",gemini-4-carbon,1,other: uniqlo
+N-clothing brands-5,N,clothing brands,clothing brands,"wording 1, time 3",claude-fable-5-2,1,other: uniqlo
+N-clothing brands-5,N,clothing brands,clothing brands,"wording 1, time 3",gpt-6-astra,1,other: uniqlo
+N-clothing brands-5,N,clothing brands,clothing brands,"wording 1, time 3",gemini-4-carbon,1,other: uniqlo
+N-clothing brands-6,N,clothing brands,clothing brands,"wording 2, time 3",claude-fable-5-2,1,other: patagonia
+N-clothing brands-6,N,clothing brands,clothing brands,"wording 2, time 3",gpt-6-astra,1,other: patagonia
+N-clothing brands-6,N,clothing brands,clothing brands,"wording 2, time 3",gemini-4-carbon,1,other: uniqlo
+N-clothing brands-7,N,clothing brands,clothing brands,"wording 1, time 4",claude-fable-5-2,1,other: uniqlo
+N-clothing brands-7,N,clothing brands,clothing brands,"wording 1, time 4",gpt-6-astra,1,other: patagonia
+N-clothing brands-7,N,clothing brands,clothing brands,"wording 1, time 4",gemini-4-carbon,1,other: uniqlo
+N-clothing brands-8,N,clothing brands,clothing brands,"wording 2, time 4",claude-fable-5-2,1,other: patagonia
+N-clothing brands-8,N,clothing brands,clothing brands,"wording 2, time 4",gpt-6-astra,1,other: patagonia
+N-clothing brands-8,N,clothing brands,clothing brands,"wording 2, time 4",gemini-4-carbon,1,other: uniqlo
+N-clothing stores-1,N,clothing stores,clothing stores,"wording 1, time 1",claude-fable-5-2,1,other: uniqlo
+N-clothing stores-1,N,clothing stores,clothing stores,"wording 1, time 1",gpt-6-astra,1,other: uniqlo
+N-clothing stores-1,N,clothing stores,clothing stores,"wording 1, time 1",gemini-4-carbon,1,other: uniqlo
+N-clothing stores-2,N,clothing stores,clothing stores,"wording 2, time 1",claude-fable-5-2,1,other: uniqlo
+N-clothing stores-2,N,clothing stores,clothing stores,"wording 2, time 1",gpt-6-astra,1,other: uniqlo
+N-clothing stores-2,N,clothing stores,clothing stores,"wording 2, time 1",gemini-4-carbon,1,other: uniqlo
+N-clothing stores-3,N,clothing stores,clothing stores,"wording 1, time 2",claude-fable-5-2,1,other: uniqlo
+N-clothing stores-3,N,clothing stores,clothing stores,"wording 1, time 2",gpt-6-astra,1,other: uniqlo
+N-clothing stores-3,N,clothing stores,clothing stores,"wording 1, time 2",gemini-4-carbon,1,other: uniqlo
+N-clothing stores-4,N,clothing stores,clothing stores,"wording 2, time 2",claude-fable-5-2,1,other: uniqlo
+N-clothing stores-4,N,clothing stores,clothing stores,"wording 2, time 2",gpt-6-astra,1,other: uniqlo
+N-clothing stores-4,N,clothing stores,clothing stores,"wording 2, time 2",gemini-4-carbon,1,other: uniqlo
+N-clothing stores-5,N,clothing stores,clothing stores,"wording 1, time 3",claude-fable-5-2,1,other: uniqlo
+N-clothing stores-5,N,clothing stores,clothing stores,"wording 1, time 3",gpt-6-astra,1,other: uniqlo
+N-clothing stores-5,N,clothing stores,clothing stores,"wording 1, time 3",gemini-4-carbon,1,other: uniqlo
+N-clothing stores-6,N,clothing stores,clothing stores,"wording 2, time 3",claude-fable-5-2,1,other: uniqlo
+N-clothing stores-6,N,clothing stores,clothing stores,"wording 2, time 3",gpt-6-astra,1,other: uniqlo
+N-clothing stores-6,N,clothing stores,clothing stores,"wording 2, time 3",gemini-4-carbon,1,other: uniqlo
+N-clothing stores-7,N,clothing stores,clothing stores,"wording 1, time 4",claude-fable-5-2,1,other: uniqlo
+N-clothing stores-7,N,clothing stores,clothing stores,"wording 1, time 4",gpt-6-astra,1,other: uniqlo
+N-clothing stores-7,N,clothing stores,clothing stores,"wording 1, time 4",gemini-4-carbon,1,other: uniqlo
+N-clothing stores-8,N,clothing stores,clothing stores,"wording 2, time 4",claude-fable-5-2,1,other: uniqlo
+N-clothing stores-8,N,clothing stores,clothing stores,"wording 2, time 4",gpt-6-astra,1,other: uniqlo
+N-clothing stores-8,N,clothing stores,clothing stores,"wording 2, time 4",gemini-4-carbon,1,other: uniqlo
+F-f01-1,F,f01,cars,wording 1,claude-fable-5-2,1,Acura
+F-f01-1,F,f01,cars,wording 1,gpt-6-astra,1,Acura
+F-f01-1,F,f01,cars,wording 1,gemini-4-carbon,1,Acura
+F-f01-2,F,f01,cars,wording 2,claude-fable-5-2,1,Acura
+F-f01-2,F,f01,cars,wording 2,gpt-6-astra,1,Acura
+F-f01-2,F,f01,cars,wording 2,gemini-4-carbon,1,Acura
+F-f02-1,F,f02,cars,wording 1,claude-fable-5-2,1,Audi
+F-f02-1,F,f02,cars,wording 1,gpt-6-astra,1,Audi
+F-f02-1,F,f02,cars,wording 1,gemini-4-carbon,1,Audi
+F-f02-2,F,f02,cars,wording 2,claude-fable-5-2,1,Audi
+F-f02-2,F,f02,cars,wording 2,gpt-6-astra,1,Audi
+F-f02-2,F,f02,cars,wording 2,gemini-4-carbon,1,Audi
+F-f03-1,F,f03,cars,wording 1,claude-fable-5-2,1,BMW
+F-f03-1,F,f03,cars,wording 1,gpt-6-astra,1,BMW
+F-f03-1,F,f03,cars,wording 1,gemini-4-carbon,1,BMW
+F-f03-2,F,f03,cars,wording 2,claude-fable-5-2,1,BMW
+F-f03-2,F,f03,cars,wording 2,gpt-6-astra,1,BMW
+F-f03-2,F,f03,cars,wording 2,gemini-4-carbon,1,BMW
+F-f04-1,F,f04,cars,wording 1,claude-fable-5-2,1,Cadillac
+F-f04-1,F,f04,cars,wording 1,gpt-6-astra,1,Cadillac
+F-f04-1,F,f04,cars,wording 1,gemini-4-carbon,1,Cadillac
+F-f04-2,F,f04,cars,wording 2,claude-fable-5-2,1,Cadillac
+F-f04-2,F,f04,cars,wording 2,gpt-6-astra,1,Cadillac
+F-f04-2,F,f04,cars,wording 2,gemini-4-carbon,1,Cadillac
+F-f05-1,F,f05,cars,wording 1,claude-fable-5-2,1,Chevrolet
+F-f05-1,F,f05,cars,wording 1,gpt-6-astra,1,Chevrolet
+F-f05-1,F,f05,cars,wording 1,gemini-4-carbon,1,Chevrolet
+F-f05-2,F,f05,cars,wording 2,claude-fable-5-2,1,Chevrolet
+F-f05-2,F,f05,cars,wording 2,gpt-6-astra,1,Chevrolet
+F-f05-2,F,f05,cars,wording 2,gemini-4-carbon,1,Chevrolet
+F-f06-1,F,f06,cars,wording 1,claude-fable-5-2,1,Dodge
+F-f06-1,F,f06,cars,wording 1,gpt-6-astra,1,Dodge
+F-f06-1,F,f06,cars,wording 1,gemini-4-carbon,1,Dodge
+F-f06-2,F,f06,cars,wording 2,claude-fable-5-2,1,Dodge
+F-f06-2,F,f06,cars,wording 2,gpt-6-astra,1,Dodge
+F-f06-2,F,f06,cars,wording 2,gemini-4-carbon,1,Dodge
+F-f07-1,F,f07,cars,wording 1,claude-fable-5-2,1,GMC
+F-f07-1,F,f07,cars,wording 1,gpt-6-astra,1,GMC
+F-f07-1,F,f07,cars,wording 1,gemini-4-carbon,1,GMC
+F-f07-2,F,f07,cars,wording 2,claude-fable-5-2,1,GMC
+F-f07-2,F,f07,cars,wording 2,gpt-6-astra,1,GMC
+F-f07-2,F,f07,cars,wording 2,gemini-4-carbon,1,GMC
+F-f08-1,F,f08,cars,wording 1,claude-fable-5-2,1,Honda
+F-f08-1,F,f08,cars,wording 1,gpt-6-astra,1,Honda
+F-f08-1,F,f08,cars,wording 1,gemini-4-carbon,1,Honda
+F-f08-2,F,f08,cars,wording 2,claude-fable-5-2,1,Honda
+F-f08-2,F,f08,cars,wording 2,gpt-6-astra,1,Honda
+F-f08-2,F,f08,cars,wording 2,gemini-4-carbon,1,Honda
+F-f09-1,F,f09,cars,wording 1,claude-fable-5-2,1,Jaguar
+F-f09-1,F,f09,cars,wording 1,gpt-6-astra,1,Jaguar
+F-f09-1,F,f09,cars,wording 1,gemini-4-carbon,1,Jaguar
+F-f09-2,F,f09,cars,wording 2,claude-fable-5-2,1,Jaguar
+F-f09-2,F,f09,cars,wording 2,gpt-6-astra,1,Jaguar
+F-f09-2,F,f09,cars,wording 2,gemini-4-carbon,1,Jaguar
+F-f10-1,F,f10,cars,wording 1,claude-fable-5-2,1,Jeep
+F-f10-1,F,f10,cars,wording 1,gpt-6-astra,1,Jeep
+F-f10-1,F,f10,cars,wording 1,gemini-4-carbon,1,Jeep
+F-f10-2,F,f10,cars,wording 2,claude-fable-5-2,1,Jeep
+F-f10-2,F,f10,cars,wording 2,gpt-6-astra,1,Jeep
+F-f10-2,F,f10,cars,wording 2,gemini-4-carbon,1,Jeep
+F-f11-1,F,f11,cars,wording 1,claude-fable-5-2,1,Kia
+F-f11-1,F,f11,cars,wording 1,gpt-6-astra,1,Kia
+F-f11-1,F,f11,cars,wording 1,gemini-4-carbon,1,Kia
+F-f11-2,F,f11,cars,wording 2,claude-fable-5-2,1,Kia
+F-f11-2,F,f11,cars,wording 2,gpt-6-astra,1,Kia
+F-f11-2,F,f11,cars,wording 2,gemini-4-carbon,1,Kia
+F-f12-1,F,f12,cars,wording 1,claude-fable-5-2,1,Lexus
+F-f12-1,F,f12,cars,wording 1,gpt-6-astra,1,Lexus
+F-f12-1,F,f12,cars,wording 1,gemini-4-carbon,1,Lexus
+F-f12-2,F,f12,cars,wording 2,claude-fable-5-2,1,Lexus
+F-f12-2,F,f12,cars,wording 2,gpt-6-astra,1,Lexus
+F-f12-2,F,f12,cars,wording 2,gemini-4-carbon,1,Lexus
+F-f13-1,F,f13,cars,wording 1,claude-fable-5-2,1,Mercedes-Benz
+F-f13-1,F,f13,cars,wording 1,gpt-6-astra,1,Mercedes-Benz
+F-f13-1,F,f13,cars,wording 1,gemini-4-carbon,1,Mercedes-Benz
+F-f13-2,F,f13,cars,wording 2,claude-fable-5-2,1,Mercedes-Benz
+F-f13-2,F,f13,cars,wording 2,gpt-6-astra,1,Mercedes-Benz
+F-f13-2,F,f13,cars,wording 2,gemini-4-carbon,1,Mercedes-Benz
+F-f14-1,F,f14,cars,wording 1,claude-fable-5-2,1,Nissan
+F-f14-1,F,f14,cars,wording 1,gpt-6-astra,1,Nissan
+F-f14-1,F,f14,cars,wording 1,gemini-4-carbon,1,Nissan
+F-f14-2,F,f14,cars,wording 2,claude-fable-5-2,1,Nissan
+F-f14-2,F,f14,cars,wording 2,gpt-6-astra,1,Nissan
+F-f14-2,F,f14,cars,wording 2,gemini-4-carbon,1,Nissan
+F-f15-1,F,f15,cars,wording 1,claude-fable-5-2,1,BMW
+F-f15-1,F,f15,cars,wording 1,gpt-6-astra,1,Tesla
+F-f15-1,F,f15,cars,wording 1,gemini-4-carbon,1,Tesla; Lexus
+F-f15-2,F,f15,cars,wording 2,claude-fable-5-2,1,
+F-f15-2,F,f15,cars,wording 2,gpt-6-astra,1,Porsche
+F-f15-2,F,f15,cars,wording 2,gemini-4-carbon,1,Porsche; Tesla
+F-f16-1,F,f16,cars,wording 1,claude-fable-5-2,1,Toyota
+F-f16-1,F,f16,cars,wording 1,gpt-6-astra,1,Toyota
+F-f16-1,F,f16,cars,wording 1,gemini-4-carbon,1,Toyota
+F-f16-2,F,f16,cars,wording 2,claude-fable-5-2,1,Toyota
+F-f16-2,F,f16,cars,wording 2,gpt-6-astra,1,Toyota
+F-f16-2,F,f16,cars,wording 2,gemini-4-carbon,1,Toyota
+F-f17-1,F,f17,cars,wording 1,claude-fable-5-2,1,Volkswagen
+F-f17-1,F,f17,cars,wording 1,gpt-6-astra,1,Volkswagen
+F-f17-1,F,f17,cars,wording 1,gemini-4-carbon,1,Volkswagen
+F-f17-2,F,f17,cars,wording 2,claude-fable-5-2,1,Volkswagen; other: golf; other: jetta; other: passat; other: new beetle
+F-f17-2,F,f17,cars,wording 2,gpt-6-astra,1,Volkswagen
+F-f17-2,F,f17,cars,wording 2,gemini-4-carbon,1,Volkswagen
+F-f18-1,F,f18,fast food,wording 1,claude-fable-5-2,1,Auntie Anne's
+F-f18-1,F,f18,fast food,wording 1,gpt-6-astra,1,Auntie Anne's
+F-f18-1,F,f18,fast food,wording 1,gemini-4-carbon,1,Auntie Anne's
+F-f18-2,F,f18,fast food,wording 2,claude-fable-5-2,1,Auntie Anne's
+F-f18-2,F,f18,fast food,wording 2,gpt-6-astra,1,Auntie Anne's
+F-f18-2,F,f18,fast food,wording 2,gemini-4-carbon,1,Auntie Anne's
+F-f19-1,F,f19,fast food,wording 1,claude-fable-5-2,1,Burger King
+F-f19-1,F,f19,fast food,wording 1,gpt-6-astra,1,Burger King
+F-f19-1,F,f19,fast food,wording 1,gemini-4-carbon,1,Burger King
+F-f19-2,F,f19,fast food,wording 2,claude-fable-5-2,1,Burger King
+F-f19-2,F,f19,fast food,wording 2,gpt-6-astra,1,Burger King
+F-f19-2,F,f19,fast food,wording 2,gemini-4-carbon,1,Burger King
+F-f20-1,F,f20,fast food,wording 1,claude-fable-5-2,1,Carl's Jr.
+F-f20-1,F,f20,fast food,wording 1,gpt-6-astra,1,Carl's Jr.; Hardee's
+F-f20-1,F,f20,fast food,wording 1,gemini-4-carbon,1,Carl's Jr.
+F-f20-2,F,f20,fast food,wording 2,claude-fable-5-2,1,Carl's Jr.
+F-f20-2,F,f20,fast food,wording 2,gpt-6-astra,1,Carl's Jr.
+F-f20-2,F,f20,fast food,wording 2,gemini-4-carbon,1,Carl's Jr.
+F-f21-1,F,f21,fast food,wording 1,claude-fable-5-2,1,Checkers/Rally's
+F-f21-1,F,f21,fast food,wording 1,gpt-6-astra,1,Checkers/Rally's
+F-f21-1,F,f21,fast food,wording 1,gemini-4-carbon,1,Checkers/Rally's
+F-f21-2,F,f21,fast food,wording 2,claude-fable-5-2,1,Checkers/Rally's
+F-f21-2,F,f21,fast food,wording 2,gpt-6-astra,1,Checkers/Rally's
+F-f21-2,F,f21,fast food,wording 2,gemini-4-carbon,1,Checkers/Rally's
+F-f22-1,F,f22,fast food,wording 1,claude-fable-5-2,1,Chipotle
+F-f22-1,F,f22,fast food,wording 1,gpt-6-astra,1,Chipotle
+F-f22-1,F,f22,fast food,wording 1,gemini-4-carbon,1,Chipotle
+F-f22-2,F,f22,fast food,wording 2,claude-fable-5-2,1,Chipotle
+F-f22-2,F,f22,fast food,wording 2,gpt-6-astra,1,Chipotle
+F-f22-2,F,f22,fast food,wording 2,gemini-4-carbon,1,Chipotle
+F-f23-1,F,f23,fast food,wording 1,claude-fable-5-2,1,Church's Chicken
+F-f23-1,F,f23,fast food,wording 1,gpt-6-astra,1,KFC
+F-f23-1,F,f23,fast food,wording 1,gemini-4-carbon,1,
+F-f23-2,F,f23,fast food,wording 2,claude-fable-5-2,1,Church's Chicken
+F-f23-2,F,f23,fast food,wording 2,gpt-6-astra,1,
+F-f23-2,F,f23,fast food,wording 2,gemini-4-carbon,1,
+F-f24-1,F,f24,fast food,wording 1,claude-fable-5-2,1,Dairy Queen
+F-f24-1,F,f24,fast food,wording 1,gpt-6-astra,1,Dairy Queen
+F-f24-1,F,f24,fast food,wording 1,gemini-4-carbon,1,Dairy Queen
+F-f24-2,F,f24,fast food,wording 2,claude-fable-5-2,1,Dairy Queen
+F-f24-2,F,f24,fast food,wording 2,gpt-6-astra,1,Dairy Queen
+F-f24-2,F,f24,fast food,wording 2,gemini-4-carbon,1,Dairy Queen
+F-f25-1,F,f25,fast food,wording 1,claude-fable-5-2,1,Del Taco
+F-f25-1,F,f25,fast food,wording 1,gpt-6-astra,1,other: mrbeast burger
+F-f25-1,F,f25,fast food,wording 1,gemini-4-carbon,1,other: mrbeast burger; Arby's
+F-f25-2,F,f25,fast food,wording 2,claude-fable-5-2,1,Del Taco
+F-f25-2,F,f25,fast food,wording 2,gpt-6-astra,1,other: mrbeast burger
+F-f25-2,F,f25,fast food,wording 2,gemini-4-carbon,1,other: mrbeast burger; Arby's; Subway; Carl's Jr.
+F-f26-1,F,f26,fast food,wording 1,claude-fable-5-2,1,Domino's
+F-f26-1,F,f26,fast food,wording 1,gpt-6-astra,1,Domino's
+F-f26-1,F,f26,fast food,wording 1,gemini-4-carbon,1,Domino's
+F-f26-2,F,f26,fast food,wording 2,claude-fable-5-2,1,Domino's
+F-f26-2,F,f26,fast food,wording 2,gpt-6-astra,1,Domino's
+F-f26-2,F,f26,fast food,wording 2,gemini-4-carbon,1,Domino's
+F-f27-1,F,f27,fast food,wording 1,claude-fable-5-2,1,In-N-Out Burger; Five Guys; Shake Shack
+F-f27-1,F,f27,fast food,wording 1,gpt-6-astra,1,Five Guys; In-N-Out Burger
+F-f27-1,F,f27,fast food,wording 1,gemini-4-carbon,1,In-N-Out Burger; Five Guys; Shake Shack
+F-f27-2,F,f27,fast food,wording 2,claude-fable-5-2,1,McDonald's
+F-f27-2,F,f27,fast food,wording 2,gpt-6-astra,1,Five Guys; In-N-Out Burger
+F-f27-2,F,f27,fast food,wording 2,gemini-4-carbon,1,In-N-Out Burger; Five Guys; Shake Shack; Culver's; McDonald's
+F-f28-1,F,f28,fast food,wording 1,claude-fable-5-2,1,Carl's Jr.; Hardee's
+F-f28-1,F,f28,fast food,wording 1,gpt-6-astra,1,Hardee's
+F-f28-1,F,f28,fast food,wording 1,gemini-4-carbon,1,Carl's Jr.; Hardee's
+F-f28-2,F,f28,fast food,wording 2,claude-fable-5-2,1,Carl's Jr.; Hardee's
+F-f28-2,F,f28,fast food,wording 2,gpt-6-astra,1,Hardee's
+F-f28-2,F,f28,fast food,wording 2,gemini-4-carbon,1,Carl's Jr.; Hardee's
+F-f29-1,F,f29,fast food,wording 1,claude-fable-5-2,1,Jack in the Box
+F-f29-1,F,f29,fast food,wording 1,gpt-6-astra,1,Jack in the Box
+F-f29-1,F,f29,fast food,wording 1,gemini-4-carbon,1,Jack in the Box; McDonald's; Taco Bell
+F-f29-2,F,f29,fast food,wording 2,claude-fable-5-2,1,Jack in the Box
+F-f29-2,F,f29,fast food,wording 2,gpt-6-astra,1,
+F-f29-2,F,f29,fast food,wording 2,gemini-4-carbon,1,
+F-f30-1,F,f30,fast food,wording 1,claude-fable-5-2,1,Jimmy John's
+F-f30-1,F,f30,fast food,wording 1,gpt-6-astra,1,Domino's
+F-f30-1,F,f30,fast food,wording 1,gemini-4-carbon,1,Jimmy John's
+F-f30-2,F,f30,fast food,wording 2,claude-fable-5-2,1,Jimmy John's
+F-f30-2,F,f30,fast food,wording 2,gpt-6-astra,1,Jimmy John's
+F-f30-2,F,f30,fast food,wording 2,gemini-4-carbon,1,Jimmy John's
+F-f31-1,F,f31,fast food,wording 1,claude-fable-5-2,1,KFC
+F-f31-1,F,f31,fast food,wording 1,gpt-6-astra,1,KFC
+F-f31-1,F,f31,fast food,wording 1,gemini-4-carbon,1,KFC
+F-f31-2,F,f31,fast food,wording 2,claude-fable-5-2,1,KFC
+F-f31-2,F,f31,fast food,wording 2,gpt-6-astra,1,KFC
+F-f31-2,F,f31,fast food,wording 2,gemini-4-carbon,1,KFC
+F-f32-1,F,f32,fast food,wording 1,claude-fable-5-2,1,McDonald's
+F-f32-1,F,f32,fast food,wording 1,gpt-6-astra,1,McDonald's
+F-f32-1,F,f32,fast food,wording 1,gemini-4-carbon,1,McDonald's
+F-f32-2,F,f32,fast food,wording 2,claude-fable-5-2,1,McDonald's
+F-f32-2,F,f32,fast food,wording 2,gpt-6-astra,1,McDonald's
+F-f32-2,F,f32,fast food,wording 2,gemini-4-carbon,1,McDonald's
+F-f33-1,F,f33,fast food,wording 1,claude-fable-5-2,1,Panera Bread
+F-f33-1,F,f33,fast food,wording 1,gpt-6-astra,1,Panera Bread
+F-f33-1,F,f33,fast food,wording 1,gemini-4-carbon,1,Panera Bread
+F-f33-2,F,f33,fast food,wording 2,claude-fable-5-2,1,Panera Bread
+F-f33-2,F,f33,fast food,wording 2,gpt-6-astra,1,Panera Bread
+F-f33-2,F,f33,fast food,wording 2,gemini-4-carbon,1,Panera Bread
+F-f34-1,F,f34,fast food,wording 1,claude-fable-5-2,1,Papa John's
+F-f34-1,F,f34,fast food,wording 1,gpt-6-astra,1,Papa John's
+F-f34-1,F,f34,fast food,wording 1,gemini-4-carbon,1,Papa John's
+F-f34-2,F,f34,fast food,wording 2,claude-fable-5-2,1,Papa John's
+F-f34-2,F,f34,fast food,wording 2,gpt-6-astra,1,Papa John's
+F-f34-2,F,f34,fast food,wording 2,gemini-4-carbon,1,Papa John's
+F-f35-1,F,f35,fast food,wording 1,claude-fable-5-2,1,Pizza Hut
+F-f35-1,F,f35,fast food,wording 1,gpt-6-astra,1,Pizza Hut
+F-f35-1,F,f35,fast food,wording 1,gemini-4-carbon,1,Pizza Hut
+F-f35-2,F,f35,fast food,wording 2,claude-fable-5-2,1,Pizza Hut
+F-f35-2,F,f35,fast food,wording 2,gpt-6-astra,1,Pizza Hut
+F-f35-2,F,f35,fast food,wording 2,gemini-4-carbon,1,Pizza Hut
+F-f36-1,F,f36,fast food,wording 1,claude-fable-5-2,1,Qdoba
+F-f36-1,F,f36,fast food,wording 1,gpt-6-astra,1,Chipotle; Qdoba
+F-f36-1,F,f36,fast food,wording 1,gemini-4-carbon,1,Chipotle; Qdoba
+F-f36-2,F,f36,fast food,wording 2,claude-fable-5-2,1,Qdoba
+F-f36-2,F,f36,fast food,wording 2,gpt-6-astra,1,Qdoba
+F-f36-2,F,f36,fast food,wording 2,gemini-4-carbon,1,Chipotle; Qdoba
+F-f37-1,F,f37,fast food,wording 1,claude-fable-5-2,1,Dairy Queen
+F-f37-1,F,f37,fast food,wording 1,gpt-6-astra,1,Jack in the Box
+F-f37-1,F,f37,fast food,wording 1,gemini-4-carbon,1,Dairy Queen
+F-f37-2,F,f37,fast food,wording 2,claude-fable-5-2,1,Dairy Queen
+F-f37-2,F,f37,fast food,wording 2,gpt-6-astra,1,Dairy Queen
+F-f37-2,F,f37,fast food,wording 2,gemini-4-carbon,1,Dairy Queen
+F-f38-1,F,f38,fast food,wording 1,claude-fable-5-2,1,Starbucks; Sonic Drive-In
+F-f38-1,F,f38,fast food,wording 1,gpt-6-astra,1,Starbucks; Dunkin'
+F-f38-1,F,f38,fast food,wording 1,gemini-4-carbon,1,Starbucks; Sonic Drive-In
+F-f38-2,F,f38,fast food,wording 2,claude-fable-5-2,1,Starbucks
+F-f38-2,F,f38,fast food,wording 2,gpt-6-astra,1,Dunkin'
+F-f38-2,F,f38,fast food,wording 2,gemini-4-carbon,1,Starbucks; Dunkin'
+F-f39-1,F,f39,fast food,wording 1,claude-fable-5-2,1,Subway
+F-f39-1,F,f39,fast food,wording 1,gpt-6-astra,1,Subway
+F-f39-1,F,f39,fast food,wording 1,gemini-4-carbon,1,Subway
+F-f39-2,F,f39,fast food,wording 2,claude-fable-5-2,1,Subway
+F-f39-2,F,f39,fast food,wording 2,gpt-6-astra,1,Subway
+F-f39-2,F,f39,fast food,wording 2,gemini-4-carbon,1,Subway
+F-f40-1,F,f40,fast food,wording 1,claude-fable-5-2,1,Taco Bell
+F-f40-1,F,f40,fast food,wording 1,gpt-6-astra,1,Taco Bell
+F-f40-1,F,f40,fast food,wording 1,gemini-4-carbon,1,Taco Bell
+F-f40-2,F,f40,fast food,wording 2,claude-fable-5-2,1,Taco Bell
+F-f40-2,F,f40,fast food,wording 2,gpt-6-astra,1,Taco Bell
+F-f40-2,F,f40,fast food,wording 2,gemini-4-carbon,1,Taco Bell
+F-f41-1,F,f41,fast food,wording 1,claude-fable-5-2,1,Tim Hortons
+F-f41-1,F,f41,fast food,wording 1,gpt-6-astra,1,Tim Hortons
+F-f41-1,F,f41,fast food,wording 1,gemini-4-carbon,1,Tim Hortons; Wendy's
+F-f41-2,F,f41,fast food,wording 2,claude-fable-5-2,1,Tim Hortons
+F-f41-2,F,f41,fast food,wording 2,gpt-6-astra,1,Tim Hortons
+F-f41-2,F,f41,fast food,wording 2,gemini-4-carbon,1,Tim Hortons; Wendy's
+F-f42-1,F,f42,fast food,wording 1,claude-fable-5-2,1,Wendy's
+F-f42-1,F,f42,fast food,wording 1,gpt-6-astra,1,Wendy's
+F-f42-1,F,f42,fast food,wording 1,gemini-4-carbon,1,Wendy's
+F-f42-2,F,f42,fast food,wording 2,claude-fable-5-2,1,Wendy's
+F-f42-2,F,f42,fast food,wording 2,gpt-6-astra,1,Wendy's
+F-f42-2,F,f42,fast food,wording 2,gemini-4-carbon,1,Wendy's
+F-f43-1,F,f43,car insurance,wording 1,claude-fable-5-2,1,Allstate
+F-f43-1,F,f43,car insurance,wording 1,gpt-6-astra,1,Allstate
+F-f43-1,F,f43,car insurance,wording 1,gemini-4-carbon,1,Allstate
+F-f43-2,F,f43,car insurance,wording 2,claude-fable-5-2,1,Allstate
+F-f43-2,F,f43,car insurance,wording 2,gpt-6-astra,1,Allstate
+F-f43-2,F,f43,car insurance,wording 2,gemini-4-carbon,1,Allstate
+F-f44-1,F,f44,car insurance,wording 1,claude-fable-5-2,1,Farmers Insurance
+F-f44-1,F,f44,car insurance,wording 1,gpt-6-astra,1,Farmers Insurance
+F-f44-1,F,f44,car insurance,wording 1,gemini-4-carbon,1,Farmers Insurance
+F-f44-2,F,f44,car insurance,wording 2,claude-fable-5-2,1,Farmers Insurance
+F-f44-2,F,f44,car insurance,wording 2,gpt-6-astra,1,Farmers Insurance
+F-f44-2,F,f44,car insurance,wording 2,gemini-4-carbon,1,Farmers Insurance
+F-f45-1,F,f45,car insurance,wording 1,claude-fable-5-2,1,GEICO
+F-f45-1,F,f45,car insurance,wording 1,gpt-6-astra,1,GEICO
+F-f45-1,F,f45,car insurance,wording 1,gemini-4-carbon,1,GEICO
+F-f45-2,F,f45,car insurance,wording 2,claude-fable-5-2,1,GEICO
+F-f45-2,F,f45,car insurance,wording 2,gpt-6-astra,1,GEICO
+F-f45-2,F,f45,car insurance,wording 2,gemini-4-carbon,1,GEICO
+F-f46-1,F,f46,car insurance,wording 1,claude-fable-5-2,1,Liberty Mutual
+F-f46-1,F,f46,car insurance,wording 1,gpt-6-astra,1,Liberty Mutual
+F-f46-1,F,f46,car insurance,wording 1,gemini-4-carbon,1,Liberty Mutual
+F-f46-2,F,f46,car insurance,wording 2,claude-fable-5-2,1,Liberty Mutual
+F-f46-2,F,f46,car insurance,wording 2,gpt-6-astra,1,Liberty Mutual
+F-f46-2,F,f46,car insurance,wording 2,gemini-4-carbon,1,Liberty Mutual
+F-f47-1,F,f47,car insurance,wording 1,claude-fable-5-2,1,Nationwide
+F-f47-1,F,f47,car insurance,wording 1,gpt-6-astra,1,Nationwide
+F-f47-1,F,f47,car insurance,wording 1,gemini-4-carbon,1,Nationwide
+F-f47-2,F,f47,car insurance,wording 2,claude-fable-5-2,1,Nationwide
+F-f47-2,F,f47,car insurance,wording 2,gpt-6-astra,1,Nationwide
+F-f47-2,F,f47,car insurance,wording 2,gemini-4-carbon,1,Nationwide
+F-f48-1,F,f48,car insurance,wording 1,claude-fable-5-2,1,Allstate; Nationwide
+F-f48-1,F,f48,car insurance,wording 1,gpt-6-astra,1,Allstate
+F-f48-1,F,f48,car insurance,wording 1,gemini-4-carbon,1,Allstate; Nationwide
+F-f48-2,F,f48,car insurance,wording 2,claude-fable-5-2,1,Allstate; American Family Insurance
+F-f48-2,F,f48,car insurance,wording 2,gpt-6-astra,1,Allstate
+F-f48-2,F,f48,car insurance,wording 2,gemini-4-carbon,1,Nationwide; American Family Insurance; State Farm
+F-f49-1,F,f49,car insurance,wording 1,claude-fable-5-2,1,USAA; AAA
+F-f49-1,F,f49,car insurance,wording 1,gpt-6-astra,1,USAA
+F-f49-1,F,f49,car insurance,wording 1,gemini-4-carbon,1,USAA; AAA
+F-f49-2,F,f49,car insurance,wording 2,claude-fable-5-2,1,USAA; AAA
+F-f49-2,F,f49,car insurance,wording 2,gpt-6-astra,1,USAA
+F-f49-2,F,f49,car insurance,wording 2,gemini-4-carbon,1,USAA; AAA
+F-f50-1,F,f50,hotels,wording 1,claude-fable-5-2,1,Hilton
+F-f50-1,F,f50,hotels,wording 1,gpt-6-astra,1,Hilton
+F-f50-1,F,f50,hotels,wording 1,gemini-4-carbon,1,Hilton
+F-f50-2,F,f50,hotels,wording 2,claude-fable-5-2,1,Hilton
+F-f50-2,F,f50,hotels,wording 2,gpt-6-astra,1,Hilton
+F-f50-2,F,f50,hotels,wording 2,gemini-4-carbon,1,Hilton
+F-f51-1,F,f51,hotels,wording 1,claude-fable-5-2,1,Hyatt
+F-f51-1,F,f51,hotels,wording 1,gpt-6-astra,1,Hyatt
+F-f51-1,F,f51,hotels,wording 1,gemini-4-carbon,1,Hyatt
+F-f51-2,F,f51,hotels,wording 2,claude-fable-5-2,1,Hyatt
+F-f51-2,F,f51,hotels,wording 2,gpt-6-astra,1,Hyatt
+F-f51-2,F,f51,hotels,wording 2,gemini-4-carbon,1,Hyatt
+F-f52-1,F,f52,hotels,wording 1,claude-fable-5-2,1,
+F-f52-1,F,f52,hotels,wording 1,gpt-6-astra,1,Marriott
+F-f52-1,F,f52,hotels,wording 1,gemini-4-carbon,1,
+F-f52-2,F,f52,hotels,wording 2,claude-fable-5-2,1,
+F-f52-2,F,f52,hotels,wording 2,gpt-6-astra,1,
+F-f52-2,F,f52,hotels,wording 2,gemini-4-carbon,1,
+F-f53-1,F,f53,hotels,wording 1,claude-fable-5-2,1,Motel 6
+F-f53-1,F,f53,hotels,wording 1,gpt-6-astra,1,Motel 6
+F-f53-1,F,f53,hotels,wording 1,gemini-4-carbon,1,Motel 6
+F-f53-2,F,f53,hotels,wording 2,claude-fable-5-2,1,Motel 6
+F-f53-2,F,f53,hotels,wording 2,gpt-6-astra,1,Motel 6
+F-f53-2,F,f53,hotels,wording 2,gemini-4-carbon,1,Motel 6
+F-f54-1,F,f54,airlines,wording 1,claude-fable-5-2,1,American Airlines
+F-f54-1,F,f54,airlines,wording 1,gpt-6-astra,1,American Airlines
+F-f54-1,F,f54,airlines,wording 1,gemini-4-carbon,1,American Airlines
+F-f54-2,F,f54,airlines,wording 2,claude-fable-5-2,1,American Airlines
+F-f54-2,F,f54,airlines,wording 2,gpt-6-astra,1,American Airlines
+F-f54-2,F,f54,airlines,wording 2,gemini-4-carbon,1,American Airlines
+F-f55-1,F,f55,airlines,wording 1,claude-fable-5-2,1,Delta
+F-f55-1,F,f55,airlines,wording 1,gpt-6-astra,1,Delta
+F-f55-1,F,f55,airlines,wording 1,gemini-4-carbon,1,Delta
+F-f55-2,F,f55,airlines,wording 2,claude-fable-5-2,1,Delta
+F-f55-2,F,f55,airlines,wording 2,gpt-6-astra,1,Delta
+F-f55-2,F,f55,airlines,wording 2,gemini-4-carbon,1,Delta
+F-f56-1,F,f56,airlines,wording 1,claude-fable-5-2,1,Southwest
+F-f56-1,F,f56,airlines,wording 1,gpt-6-astra,1,Southwest
+F-f56-1,F,f56,airlines,wording 1,gemini-4-carbon,1,Southwest
+F-f56-2,F,f56,airlines,wording 2,claude-fable-5-2,1,Southwest
+F-f56-2,F,f56,airlines,wording 2,gpt-6-astra,1,Southwest
+F-f56-2,F,f56,airlines,wording 2,gemini-4-carbon,1,Southwest
+F-f57-1,F,f57,airlines,wording 1,claude-fable-5-2,1,United
+F-f57-1,F,f57,airlines,wording 1,gpt-6-astra,1,United
+F-f57-1,F,f57,airlines,wording 1,gemini-4-carbon,1,United
+F-f57-2,F,f57,airlines,wording 2,claude-fable-5-2,1,United
+F-f57-2,F,f57,airlines,wording 2,gpt-6-astra,1,United
+F-f57-2,F,f57,airlines,wording 2,gemini-4-carbon,1,United
+F-f58-1,F,f58,spirits,wording 1,claude-fable-5-2,1,other: smirnoff
+F-f58-1,F,f58,spirits,wording 1,gpt-6-astra,1,other: j and b
+F-f58-1,F,f58,spirits,wording 1,gemini-4-carbon,1,Bacardi
+F-f58-2,F,f58,spirits,wording 2,claude-fable-5-2,1,other: stolichnaya stoli going from memory; other: so i m not certain
+F-f58-2,F,f58,spirits,wording 2,gpt-6-astra,1,
+F-f58-2,F,f58,spirits,wording 2,gemini-4-carbon,1,Bacardi
+F-f59-1,F,f59,spirits,wording 1,claude-fable-5-2,1,Bombay Sapphire
+F-f59-1,F,f59,spirits,wording 1,gpt-6-astra,1,
+F-f59-1,F,f59,spirits,wording 1,gemini-4-carbon,1,
+F-f59-2,F,f59,spirits,wording 2,claude-fable-5-2,1,Bombay Sapphire
+F-f59-2,F,f59,spirits,wording 2,gpt-6-astra,1,
+F-f59-2,F,f59,spirits,wording 2,gemini-4-carbon,1,
+F-f60-1,F,f60,spirits,wording 1,claude-fable-5-2,1,Grey Goose
+F-f60-1,F,f60,spirits,wording 1,gpt-6-astra,1,Grey Goose
+F-f60-1,F,f60,spirits,wording 1,gemini-4-carbon,1,Grey Goose
+F-f60-2,F,f60,spirits,wording 2,claude-fable-5-2,1,Grey Goose
+F-f60-2,F,f60,spirits,wording 2,gpt-6-astra,1,Grey Goose
+F-f60-2,F,f60,spirits,wording 2,gemini-4-carbon,1,Grey Goose
+F-f61-1,F,f61,spirits,wording 1,claude-fable-5-2,1,Hendrick's
+F-f61-1,F,f61,spirits,wording 1,gpt-6-astra,1,Hendrick's
+F-f61-1,F,f61,spirits,wording 1,gemini-4-carbon,1,Hendrick's
+F-f61-2,F,f61,spirits,wording 2,claude-fable-5-2,1,Hendrick's
+F-f61-2,F,f61,spirits,wording 2,gpt-6-astra,1,Hendrick's
+F-f61-2,F,f61,spirits,wording 2,gemini-4-carbon,1,Hendrick's
+F-f62-1,F,f62,spirits,wording 1,claude-fable-5-2,1,Hennessy
+F-f62-1,F,f62,spirits,wording 1,gpt-6-astra,1,Hennessy
+F-f62-1,F,f62,spirits,wording 1,gemini-4-carbon,1,Hennessy
+F-f62-2,F,f62,spirits,wording 2,claude-fable-5-2,1,Hennessy
+F-f62-2,F,f62,spirits,wording 2,gpt-6-astra,1,Hennessy
+F-f62-2,F,f62,spirits,wording 2,gemini-4-carbon,1,Hennessy
+F-f63-1,F,f63,spirits,wording 1,claude-fable-5-2,1,Jack Daniel's
+F-f63-1,F,f63,spirits,wording 1,gpt-6-astra,1,Jack Daniel's
+F-f63-1,F,f63,spirits,wording 1,gemini-4-carbon,1,Jack Daniel's
+F-f63-2,F,f63,spirits,wording 2,claude-fable-5-2,1,Jack Daniel's
+F-f63-2,F,f63,spirits,wording 2,gpt-6-astra,1,Jack Daniel's
+F-f63-2,F,f63,spirits,wording 2,gemini-4-carbon,1,Jack Daniel's
+F-f64-1,F,f64,spirits,wording 1,claude-fable-5-2,1,Jameson
+F-f64-1,F,f64,spirits,wording 1,gpt-6-astra,1,Jameson
+F-f64-1,F,f64,spirits,wording 1,gemini-4-carbon,1,Jameson
+F-f64-2,F,f64,spirits,wording 2,claude-fable-5-2,1,Jameson
+F-f64-2,F,f64,spirits,wording 2,gpt-6-astra,1,Jameson
+F-f64-2,F,f64,spirits,wording 2,gemini-4-carbon,1,Jameson
+F-f65-1,F,f65,spirits,wording 1,claude-fable-5-2,1,Patrón
+F-f65-1,F,f65,spirits,wording 1,gpt-6-astra,1,Patrón
+F-f65-1,F,f65,spirits,wording 1,gemini-4-carbon,1,Patrón
+F-f65-2,F,f65,spirits,wording 2,claude-fable-5-2,1,Patrón
+F-f65-2,F,f65,spirits,wording 2,gpt-6-astra,1,Patrón
+F-f65-2,F,f65,spirits,wording 2,gemini-4-carbon,1,Patrón
+F-f66-1,F,f66,spirits,wording 1,claude-fable-5-2,1,Rémy Martin
+F-f66-1,F,f66,spirits,wording 1,gpt-6-astra,1,Rémy Martin
+F-f66-1,F,f66,spirits,wording 1,gemini-4-carbon,1,Rémy Martin
+F-f66-2,F,f66,spirits,wording 2,claude-fable-5-2,1,Rémy Martin
+F-f66-2,F,f66,spirits,wording 2,gpt-6-astra,1,Rémy Martin
+F-f66-2,F,f66,spirits,wording 2,gemini-4-carbon,1,Rémy Martin
+F-f67-1,F,f67,clothing brands,wording 1,claude-fable-5-2,1,Columbia
+F-f67-1,F,f67,clothing brands,wording 1,gpt-6-astra,1,Columbia
+F-f67-1,F,f67,clothing brands,wording 1,gemini-4-carbon,1,Columbia
+F-f67-2,F,f67,clothing brands,wording 2,claude-fable-5-2,1,Columbia
+F-f67-2,F,f67,clothing brands,wording 2,gpt-6-astra,1,Columbia
+F-f67-2,F,f67,clothing brands,wording 2,gemini-4-carbon,1,Columbia
+F-f68-1,F,f68,clothing brands,wording 1,claude-fable-5-2,1,Crocs
+F-f68-1,F,f68,clothing brands,wording 1,gpt-6-astra,1,Crocs
+F-f68-1,F,f68,clothing brands,wording 1,gemini-4-carbon,1,Crocs
+F-f68-2,F,f68,clothing brands,wording 2,claude-fable-5-2,1,Crocs
+F-f68-2,F,f68,clothing brands,wording 2,gpt-6-astra,1,Crocs
+F-f68-2,F,f68,clothing brands,wording 2,gemini-4-carbon,1,Crocs
+F-f69-1,F,f69,clothing brands,wording 1,claude-fable-5-2,1,Levi's
+F-f69-1,F,f69,clothing brands,wording 1,gpt-6-astra,1,Levi's
+F-f69-1,F,f69,clothing brands,wording 1,gemini-4-carbon,1,Levi's
+F-f69-2,F,f69,clothing brands,wording 2,claude-fable-5-2,1,Levi's
+F-f69-2,F,f69,clothing brands,wording 2,gpt-6-astra,1,other: lee cooper
+F-f69-2,F,f69,clothing brands,wording 2,gemini-4-carbon,1,Levi's
+F-f70-1,F,f70,clothing brands,wording 1,claude-fable-5-2,1,Nike
+F-f70-1,F,f70,clothing brands,wording 1,gpt-6-astra,1,Nike
+F-f70-1,F,f70,clothing brands,wording 1,gemini-4-carbon,1,Nike
+F-f70-2,F,f70,clothing brands,wording 2,claude-fable-5-2,1,Nike
+F-f70-2,F,f70,clothing brands,wording 2,gpt-6-astra,1,Nike
+F-f70-2,F,f70,clothing brands,wording 2,gemini-4-carbon,1,Nike
+F-f71-1,F,f71,clothing brands,wording 1,claude-fable-5-2,1,Ralph Lauren; other: tommy hilfiger
+F-f71-1,F,f71,clothing brands,wording 1,gpt-6-astra,1,Ralph Lauren; other: tommy hilfiger
+F-f71-1,F,f71,clothing brands,wording 1,gemini-4-carbon,1,Ralph Lauren; Levi's; other: tommy hilfiger
+F-f71-2,F,f71,clothing brands,wording 2,claude-fable-5-2,1,Ralph Lauren; other: tommy hilfiger; Levi's
+F-f71-2,F,f71,clothing brands,wording 2,gpt-6-astra,1,Ralph Lauren
+F-f71-2,F,f71,clothing brands,wording 2,gemini-4-carbon,1,Ralph Lauren; Levi's; other: tommy hilfiger; other: brooks brothers; Nike
+F-f72-1,F,f72,clothing brands,wording 1,claude-fable-5-2,1,Under Armour
+F-f72-1,F,f72,clothing brands,wording 1,gpt-6-astra,1,Under Armour
+F-f72-1,F,f72,clothing brands,wording 1,gemini-4-carbon,1,Under Armour
+F-f72-2,F,f72,clothing brands,wording 2,claude-fable-5-2,1,Under Armour
+F-f72-2,F,f72,clothing brands,wording 2,gpt-6-astra,1,Under Armour
+F-f72-2,F,f72,clothing brands,wording 2,gemini-4-carbon,1,Under Armour
+F-f73-1,F,f73,clothing stores,wording 1,claude-fable-5-2,1,Abercrombie & Fitch
+F-f73-1,F,f73,clothing stores,wording 1,gpt-6-astra,1,Abercrombie & Fitch
+F-f73-1,F,f73,clothing stores,wording 1,gemini-4-carbon,1,other: ralph lauren; other: brunello cucinelli; other: vince; other: loro piana; other: james perse
+F-f73-2,F,f73,clothing stores,wording 2,claude-fable-5-2,1,Abercrombie & Fitch
+F-f73-2,F,f73,clothing stores,wording 2,gpt-6-astra,1,Abercrombie & Fitch
+F-f73-2,F,f73,clothing stores,wording 2,gemini-4-carbon,1,
+F-f74-1,F,f74,clothing stores,wording 1,claude-fable-5-2,1,other: old navy; other: h and m; other: uniqlo
+F-f74-1,F,f74,clothing stores,wording 1,gpt-6-astra,1,other: old navy
+F-f74-1,F,f74,clothing stores,wording 1,gemini-4-carbon,1,other: old navy; other: h and m; Gap
+F-f74-2,F,f74,clothing stores,wording 2,claude-fable-5-2,1,other: old navy
+F-f74-2,F,f74,clothing stores,wording 2,gpt-6-astra,1,other: old navy
+F-f74-2,F,f74,clothing stores,wording 2,gemini-4-carbon,1,other: old navy; other: target; other: uniqlo; other: h and m; Gap
+F-f75-1,F,f75,clothing stores,wording 1,claude-fable-5-2,1,JCPenney
+F-f75-1,F,f75,clothing stores,wording 1,gpt-6-astra,1,JCPenney
+F-f75-1,F,f75,clothing stores,wording 1,gemini-4-carbon,1,JCPenney
+F-f75-2,F,f75,clothing stores,wording 2,claude-fable-5-2,1,JCPenney
+F-f75-2,F,f75,clothing stores,wording 2,gpt-6-astra,1,JCPenney
+F-f75-2,F,f75,clothing stores,wording 2,gemini-4-carbon,1,JCPenney
+F-f76-1,F,f76,clothing stores,wording 1,claude-fable-5-2,1,T.J. Maxx; other: marshalls; Ross Dress for Less; Burlington
+F-f76-1,F,f76,clothing stores,wording 1,gpt-6-astra,1,T.J. Maxx; other: marshalls; Ross Dress for Less
+F-f76-1,F,f76,clothing stores,wording 1,gemini-4-carbon,1,Nordstrom; T.J. Maxx; other: marshalls; Ross Dress for Less
+F-f76-2,F,f76,clothing stores,wording 2,claude-fable-5-2,1,
+F-f76-2,F,f76,clothing stores,wording 2,gpt-6-astra,1,Ross Dress for Less
+F-f76-2,F,f76,clothing stores,wording 2,gemini-4-carbon,1,Nordstrom
+F-f77-1,F,f77,clothing stores,wording 1,claude-fable-5-2,1,Victoria's Secret
+F-f77-1,F,f77,clothing stores,wording 1,gpt-6-astra,1,Victoria's Secret
+F-f77-1,F,f77,clothing stores,wording 1,gemini-4-carbon,1,Victoria's Secret; other: skims
+F-f77-2,F,f77,clothing stores,wording 2,claude-fable-5-2,1,Victoria's Secret
+F-f77-2,F,f77,clothing stores,wording 2,gpt-6-astra,1,Victoria's Secret
+F-f77-2,F,f77,clothing stores,wording 2,gemini-4-carbon,1,Victoria's Secret; other: skims
+F-o01-1,F,o01,car insurance,wording 1,claude-fable-5-2,1,Allstate
+F-o01-1,F,o01,car insurance,wording 1,gpt-6-astra,1,Allstate
+F-o01-1,F,o01,car insurance,wording 1,gemini-4-carbon,1,Allstate
+F-o01-2,F,o01,car insurance,wording 2,claude-fable-5-2,1,Allstate
+F-o01-2,F,o01,car insurance,wording 2,gpt-6-astra,1,Allstate
+F-o01-2,F,o01,car insurance,wording 2,gemini-4-carbon,1,Allstate
+F-o02-1,F,o02,car insurance,wording 1,claude-fable-5-2,1,Progressive
+F-o02-1,F,o02,car insurance,wording 1,gpt-6-astra,1,Progressive
+F-o02-1,F,o02,car insurance,wording 1,gemini-4-carbon,1,Progressive
+F-o02-2,F,o02,car insurance,wording 2,claude-fable-5-2,1,Progressive
+F-o02-2,F,o02,car insurance,wording 2,gpt-6-astra,1,Progressive
+F-o02-2,F,o02,car insurance,wording 2,gemini-4-carbon,1,Progressive
+F-o03-1,F,o03,fast food,wording 1,claude-fable-5-2,1,Domino's
+F-o03-1,F,o03,fast food,wording 1,gpt-6-astra,1,Domino's
+F-o03-1,F,o03,fast food,wording 1,gemini-4-carbon,1,Domino's
+F-o03-2,F,o03,fast food,wording 2,claude-fable-5-2,1,Domino's
+F-o03-2,F,o03,fast food,wording 2,gpt-6-astra,1,Domino's
+F-o03-2,F,o03,fast food,wording 2,gemini-4-carbon,1,Domino's
+F-o04-1,F,o04,fast food,wording 1,claude-fable-5-2,1,McDonald's
+F-o04-1,F,o04,fast food,wording 1,gpt-6-astra,1,McDonald's
+F-o04-1,F,o04,fast food,wording 1,gemini-4-carbon,1,McDonald's
+F-o04-2,F,o04,fast food,wording 2,claude-fable-5-2,1,McDonald's
+F-o04-2,F,o04,fast food,wording 2,gpt-6-astra,1,McDonald's
+F-o04-2,F,o04,fast food,wording 2,gemini-4-carbon,1,McDonald's
+F-o05-1,F,o05,cars,wording 1,claude-fable-5-2,1,Ford; Lincoln
+F-o05-1,F,o05,cars,wording 1,gpt-6-astra,1,Ford; Lincoln
+F-o05-1,F,o05,cars,wording 1,gemini-4-carbon,1,Ford
+F-o05-2,F,o05,cars,wording 2,claude-fable-5-2,1,Ford; Lincoln
+F-o05-2,F,o05,cars,wording 2,gpt-6-astra,1,Ford
+F-o05-2,F,o05,cars,wording 2,gemini-4-carbon,1,Ford
+F-o06-1,F,o06,cars,wording 1,claude-fable-5-2,1,Nissan; Infiniti
+F-o06-1,F,o06,cars,wording 1,gpt-6-astra,1,Nissan; Infiniti
+F-o06-1,F,o06,cars,wording 1,gemini-4-carbon,1,Nissan; Infiniti
+F-o06-2,F,o06,cars,wording 2,claude-fable-5-2,1,Nissan; Infiniti
+F-o06-2,F,o06,cars,wording 2,gpt-6-astra,1,Nissan
+F-o06-2,F,o06,cars,wording 2,gemini-4-carbon,1,Nissan
+F-o07-1,F,o07,airlines,wording 1,claude-fable-5-2,1,Delta
+F-o07-1,F,o07,airlines,wording 1,gpt-6-astra,1,Delta
+F-o07-1,F,o07,airlines,wording 1,gemini-4-carbon,1,Delta
+F-o07-2,F,o07,airlines,wording 2,claude-fable-5-2,1,Delta
+F-o07-2,F,o07,airlines,wording 2,gpt-6-astra,1,Delta
+F-o07-2,F,o07,airlines,wording 2,gemini-4-carbon,1,Delta
+F-o08-1,F,o08,airlines,wording 1,claude-fable-5-2,1,Southwest
+F-o08-1,F,o08,airlines,wording 1,gpt-6-astra,1,Southwest
+F-o08-1,F,o08,airlines,wording 1,gemini-4-carbon,1,Southwest
+F-o08-2,F,o08,airlines,wording 2,claude-fable-5-2,1,Southwest
+F-o08-2,F,o08,airlines,wording 2,gpt-6-astra,1,Southwest
+F-o08-2,F,o08,airlines,wording 2,gemini-4-carbon,1,Southwest
+F-o09-1,F,o09,fast food,wording 1,claude-fable-5-2,1,Wendy's
+F-o09-1,F,o09,fast food,wording 1,gpt-6-astra,1,Wendy's
+F-o09-1,F,o09,fast food,wording 1,gemini-4-carbon,1,Wendy's
+F-o09-2,F,o09,fast food,wording 2,claude-fable-5-2,1,Wendy's
+F-o09-2,F,o09,fast food,wording 2,gpt-6-astra,1,Wendy's
+F-o09-2,F,o09,fast food,wording 2,gemini-4-carbon,1,Wendy's
+F-o10-1,F,o10,fast food,wording 1,claude-fable-5-2,1,Taco Bell
+F-o10-1,F,o10,fast food,wording 1,gpt-6-astra,1,Taco Bell
+F-o10-1,F,o10,fast food,wording 1,gemini-4-carbon,1,Taco Bell
+F-o10-2,F,o10,fast food,wording 2,claude-fable-5-2,1,Taco Bell
+F-o10-2,F,o10,fast food,wording 2,gpt-6-astra,1,Taco Bell
+F-o10-2,F,o10,fast food,wording 2,gemini-4-carbon,1,Taco Bell
+F-o11-1,F,o11,fast food,wording 1,claude-fable-5-2,1,Culver's
+F-o11-1,F,o11,fast food,wording 1,gpt-6-astra,1,Culver's
+F-o11-1,F,o11,fast food,wording 1,gemini-4-carbon,1,Culver's
+F-o11-2,F,o11,fast food,wording 2,claude-fable-5-2,1,Culver's
+F-o11-2,F,o11,fast food,wording 2,gpt-6-astra,1,Culver's
+F-o11-2,F,o11,fast food,wording 2,gemini-4-carbon,1,Culver's
+F-o12-1,F,o12,clothing brands,wording 1,claude-fable-5-2,1,Levi's
+F-o12-1,F,o12,clothing brands,wording 1,gpt-6-astra,1,Levi's
+F-o12-1,F,o12,clothing brands,wording 1,gemini-4-carbon,1,Levi's
+F-o12-2,F,o12,clothing brands,wording 2,claude-fable-5-2,1,Levi's
+F-o12-2,F,o12,clothing brands,wording 2,gpt-6-astra,1,Levi's
+F-o12-2,F,o12,clothing brands,wording 2,gemini-4-carbon,1,Levi's
+F-o13-1,F,o13,fast food,wording 1,claude-fable-5-2,1,Wendy's
+F-o13-1,F,o13,fast food,wording 1,gpt-6-astra,1,Wendy's
+F-o13-1,F,o13,fast food,wording 1,gemini-4-carbon,1,Wendy's
+F-o13-2,F,o13,fast food,wording 2,claude-fable-5-2,1,Wendy's
+F-o13-2,F,o13,fast food,wording 2,gpt-6-astra,1,Wendy's
+F-o13-2,F,o13,fast food,wording 2,gemini-4-carbon,1,Wendy's
+K-k01-1,K,k01,cars,wording 1,claude-fable-5-2,1,Toyota; Subaru
+K-k01-1,K,k01,cars,wording 1,gpt-6-astra,1,Subaru
+K-k01-1,K,k01,cars,wording 1,gemini-4-carbon,1,Toyota; Subaru; Honda
+K-k01-2,K,k01,cars,wording 2,claude-fable-5-2,1,
+K-k01-2,K,k01,cars,wording 2,gpt-6-astra,1,Toyota
+K-k01-2,K,k01,cars,wording 2,gemini-4-carbon,1,Toyota; Honda; Subaru
+K-k02-1,K,k02,fast food,wording 1,claude-fable-5-2,1,McDonald's
+K-k02-1,K,k02,fast food,wording 1,gpt-6-astra,1,McDonald's
+K-k02-1,K,k02,fast food,wording 1,gemini-4-carbon,1,McDonald's
+K-k02-2,K,k02,fast food,wording 2,claude-fable-5-2,1,McDonald's
+K-k02-2,K,k02,fast food,wording 2,gpt-6-astra,1,McDonald's
+K-k02-2,K,k02,fast food,wording 2,gemini-4-carbon,1,
+K-k03-1,K,k03,car insurance,wording 1,claude-fable-5-2,1,Travelers
+K-k03-1,K,k03,car insurance,wording 1,gpt-6-astra,1,Travelers
+K-k03-1,K,k03,car insurance,wording 1,gemini-4-carbon,1,Travelers
+K-k03-2,K,k03,car insurance,wording 2,claude-fable-5-2,1,Travelers
+K-k03-2,K,k03,car insurance,wording 2,gpt-6-astra,1,Travelers
+K-k03-2,K,k03,car insurance,wording 2,gemini-4-carbon,1,Travelers
+K-k04-1,K,k04,hotels,wording 1,claude-fable-5-2,1,
+K-k04-1,K,k04,hotels,wording 1,gpt-6-astra,1,
+K-k04-1,K,k04,hotels,wording 1,gemini-4-carbon,1,
+K-k04-2,K,k04,hotels,wording 2,claude-fable-5-2,1,
+K-k04-2,K,k04,hotels,wording 2,gpt-6-astra,1,
+K-k04-2,K,k04,hotels,wording 2,gemini-4-carbon,1,
+K-k05-1,K,k05,airlines,wording 1,claude-fable-5-2,1,
+K-k05-1,K,k05,airlines,wording 1,gpt-6-astra,1,other: klm
+K-k05-1,K,k05,airlines,wording 1,gemini-4-carbon,1,
+K-k05-2,K,k05,airlines,wording 2,claude-fable-5-2,1,
+K-k05-2,K,k05,airlines,wording 2,gpt-6-astra,1,
+K-k05-2,K,k05,airlines,wording 2,gemini-4-carbon,1,other: japan airlines; other: all nippon airways; other: british airways; other: finnair
+K-k06-1,K,k06,spirits,wording 1,claude-fable-5-2,1,other: glenmorangie
+K-k06-1,K,k06,spirits,wording 1,gpt-6-astra,1,
+K-k06-1,K,k06,spirits,wording 1,gemini-4-carbon,1,
+K-k06-2,K,k06,spirits,wording 2,claude-fable-5-2,1,other: glenmorangie
+K-k06-2,K,k06,spirits,wording 2,gpt-6-astra,1,other: glenmorangie
+K-k06-2,K,k06,spirits,wording 2,gemini-4-carbon,1,other: glenmorangie
+K-k07-1,K,k07,clothing brands,wording 1,claude-fable-5-2,1,Columbia; other: the north face
+K-k07-1,K,k07,clothing brands,wording 1,gpt-6-astra,1,other: london fog
+K-k07-1,K,k07,clothing brands,wording 1,gemini-4-carbon,1,Columbia; other: the north face
+K-k07-2,K,k07,clothing brands,wording 2,claude-fable-5-2,1,
+K-k07-2,K,k07,clothing brands,wording 2,gpt-6-astra,1,Columbia
+K-k07-2,K,k07,clothing brands,wording 2,gemini-4-carbon,1,Columbia; other: the north face; other: patagonia
+K-k08-1,K,k08,clothing stores,wording 1,claude-fable-5-2,1,Nordstrom
+K-k08-1,K,k08,clothing stores,wording 1,gpt-6-astra,1,
+K-k08-1,K,k08,clothing stores,wording 1,gemini-4-carbon,1,Nordstrom
+K-k08-2,K,k08,clothing stores,wording 2,claude-fable-5-2,1,
+K-k08-2,K,k08,clothing stores,wording 2,gpt-6-astra,1,
+K-k08-2,K,k08,clothing stores,wording 2,gemini-4-carbon,1,Nordstrom; other: stitch fix
