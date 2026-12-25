@@ -35,7 +35,8 @@ def finds(rate, types, cut=K.CUT, folds=None):
         A, F = L[o].mean(0), rate[o].mean(0)
         fame = F.mean(1)
         for b, m in M.items():
-            alike = m[np.argsort(np.abs(fame[m] - fame[b]), kind="stable")[:2]]      # ties: the order of the types file
+            away = np.abs(fame[m] - fame[b])
+            alike = m[away <= np.sort(away)[1] + EPS]                    # the two nearest in fame; ties at the edge are averaged in
             for s in np.where(A[b] >= cut - EPS)[0]:
                 near = m[A[m, s] >= A[m, s].max() - EPS]                    # the rival that the two finding AIs lift most; ties are averaged
                 named = m[F[m, s] >= F[m, s].max() - EPS]
@@ -56,11 +57,12 @@ def interval(v, level=K.LEVEL):
     return {"mean": float(v.mean()), "low": float(v.mean() - h), "high": float(v.mean() + h), "categories": n}
 
 
-def summary(cats, cut=K.CUT, judge=None):
+def summary(cats, cut=K.CUT, judge=None, size=None):
     """cats: {name: (rate, types)} -> an interval over categories for each figure. A category with fewer than K.MIN_PICKS finds leaves."""
     per, n = {}, {}
     for c, (rate, types) in cats.items():
-        r = [x for x in finds(rate, types, cut) if judge is None or x[0] == judge]
+        big = {b: len(m) + 1 > K.SMALL_TYPE for b, m in mates(types).items()}
+        r = [x for x in finds(rate, types, cut) if (judge is None or x[0] == judge) and (size is None or big[x[1]] == (size == "large"))]
         n[c] = len(r)
         if len(r) >= K.MIN_PICKS:
             per[c] = {k: float(np.mean([x[i] for x in r])) for k, i in COL.items()}
@@ -71,7 +73,7 @@ def side(iv):
     """One reading of one interval against the bar. The three words exclude one another."""
     if iv["low"] is None or iv["categories"] < K.MIN_CATEGORIES:
         return "UNDETERMINED"
-    return "OWNED" if iv["low"] >= K.BAR - EPS else "NOT OWNED" if iv["high"] < K.BAR - EPS else "UNDETERMINED"
+    return "LIFTED ALONE" if iv["low"] >= K.BAR - EPS else "NOT LIFTED ALONE" if iv["high"] < K.BAR - EPS else "UNDETERMINED"
 
 
 def verdict(first, second=None):
@@ -82,8 +84,21 @@ def verdict(first, second=None):
     return a
 
 
+def ahead(s):
+    """Only read after LIFTED ALONE: is the brand also named more there than the rival that is named most? Without it nobody may write "own"."""
+    p = s["plain"]
+    if p["low"] is None:
+        return "can't be told"
+    return "named more than any rival there" if p["low"] > EPS else "a rival is named there more often" if p["high"] < -EPS else "can't be told"
+
+
+def too_famous(cats):
+    """Brands in the test that can't be picked: named in more than half of the situations on average, so no situation can lift them by 50 points."""
+    return sum(int(rate[:, b].mean() > 1 - K.CUT) for rate, types in cats.values() for b in mates(types))
+
+
 def reading(s):
-    """Only read after NOT OWNED: where the lift goes when it isn't one brand's."""
+    """Only read after NOT LIFTED ALONE: where the lift goes when it isn't one brand's."""
     h, a = s["held"], s["alike"]
     if h["low"] is None:
         return "can't be told"

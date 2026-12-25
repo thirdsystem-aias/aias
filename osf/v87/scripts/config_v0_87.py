@@ -17,6 +17,7 @@ LEVEL = 0.95
 MIN_MATES = 2         # a brand needs two others of its type
 MIN_PICKS = 3         # finds a category needs
 MIN_CATEGORIES = 8
+SMALL_TYPE = 4        # printed beside: types of 3 or 4 brands apart from larger ones
 SEED, SHUFFLES = 870001, 200
 
 # The answers and their coding come from the locked scripts of v1.37, unchanged, at the commit of its lock.

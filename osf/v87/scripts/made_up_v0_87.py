@@ -34,6 +34,9 @@ WORLDS = {
     "very few brands own, clearly": dict(pr=0.15, amp=4.5),
     "few brands own, clearly, and types win": dict(pr=0.5, amp=4.5, typ=1.0),
     "few brands own, one label in five wrong": dict(pr=0.5, amp=4.5, wrong=0.2),
+    "half of the AIs' habits come from text they share": dict(ai=1.41, brd=1.41),
+    "all of the AIs' habits come from text they share": dict(ai=0.05, brd=2.0),
+    "a giant in each type, situations lift lesser brands": dict(giant=3.0, pr=0.6, amp=5.0),
 }
 
 
@@ -47,6 +50,9 @@ def world(w, T, R):
         if w.get("wrong"):                                   # the truth differs from the label
             code = np.where(R.random(B) < w["wrong"], R.integers(0, len(kinds), B), code)
         x = R.normal(-1.5, w.get("fame", 1.8), B)[:, None] + w.get("brd", 0) * R.normal(0, 1, (B, S))
+        if w.get("giant"):                                   # one brand a type is named nearly everywhere, the others hardly at all
+            x = R.normal(-3, 0.8, B)[:, None] + np.zeros((B, S))
+            x[[np.where(code == k)[0][0] for k in range(len(kinds)) if (code == k).any()]] = w["giant"]
         x = x + w.get("typ", 0) * R.normal(0, 1, (len(kinds) + 1, S))[code]
         if w.get("sub"):                                     # each type is really two
             x = x + w["sub"] * R.normal(0, 1, (2 * len(kinds) + 2, S))[2 * code + R.integers(0, 2, B)]
@@ -68,15 +74,17 @@ def world(w, T, R):
 def main(n):
     T, out = types("types_v0_87.csv"), {}
     for i, (name, w) in enumerate(WORLDS.items()):
-        R, got, mean, fin, share = np.random.default_rng([K.SEED, i]), [], [], [], []
+        R, got, mean, fin, share, top = np.random.default_rng([K.SEED, i]), [], [], [], [], []
         for _ in range(n):
             s = O.summary(world(w, T, R))
             got.append(O.verdict(s))
             mean.append(s["closest"]["mean"] if s["closest"]["mean"] is not None else np.nan)
             fin.append(sum(s["finds"].values()))
             share.append(O.reading(s))
+            top.append(got[-1] == "LIFTED ALONE" and O.ahead(s) == "named more than any rival there")
         out[name] = {"finds": round(float(np.mean(fin))), "gap": round(float(np.nanmean(mean)), 3),
-                     **{v: round(got.count(v) / n, 3) for v in ("OWNED", "UNDETERMINED", "NOT OWNED")},
+                     **{v: round(got.count(v) / n, 3) for v in ("LIFTED ALONE", "UNDETERMINED", "NOT LIFTED ALONE")},
+                     "LIFTED ALONE and named most": round(float(np.mean(top)), 3),
                      "reading": {r: round(share.count(r) / n, 3) for r in sorted(set(share))}}
         print(name, out[name], flush=True)
     (K.PREREG / "power_v0_87.json").write_text(json.dumps({"worlds": n, "seed": K.SEED, "parameters": WORLDS, "chances": out}, indent=1) + "\n")
@@ -93,7 +101,7 @@ def sketch(n):
                 L, M = O.lift(rate), O.mates(t)
                 g = [L[h, b, s] - L[h, M[b], s].mean() for h, b, s, *_ in O.finds(rate, t)]
                 v += [np.mean(g)] if len(g) >= K.MIN_PICKS else []
-            passed += O.side(O.interval(v)) == "OWNED"
+            passed += O.side(O.interval(v)) == "LIFTED ALONE"
         print(name, "passed", passed, "of", n)
 
 

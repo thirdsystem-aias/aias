@@ -76,39 +76,55 @@
    "pr": 0.5,
    "amp": 4.5,
    "wrong": 0.2
+  },
+  "half of the AIs' habits come from text they share": {
+   "ai": 1.41,
+   "brd": 1.41
+  },
+  "all of the AIs' habits come from text they share": {
+   "ai": 0.05,
+   "brd": 2.0
+  },
+  "a giant in each type, situations lift lesser brands": {
+   "giant": 3.0,
+   "pr": 0.6,
+   "amp": 5.0
   }
  },
  "chances": {
   "only fame: situations change nothing": {
    "finds": 77,
    "gap": -0.006,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.52,
-   "NOT OWNED": 0.48,
+   "NOT LIFTED ALONE": 0.48,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
-    "brands of the type and of like fame have it too": 0.02,
-    "can't be told": 0.297,
+    "brands of the type and of like fame have it too": 0.027,
+    "can't be told": 0.29,
     "the links don't carry over to a third AI": 0.683
    }
   },
   "each AI has habits of its own": {
    "finds": 343,
    "gap": -0.002,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.207,
-   "NOT OWNED": 0.793,
+   "NOT LIFTED ALONE": 0.793,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
-    "brands of the type and of like fame have it too": 0.013,
-    "can't be told": 0.053,
+    "brands of the type and of like fame have it too": 0.01,
+    "can't be told": 0.057,
     "the links don't carry over to a third AI": 0.933
    }
   },
   "the type wins, softly": {
    "finds": 613,
    "gap": 0.006,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.007,
-   "NOT OWNED": 0.993,
+   "NOT LIFTED ALONE": 0.993,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "brands of the type and of like fame have it too": 0.97,
     "can't be told": 0.03
@@ -117,9 +133,10 @@
   "the type wins, strongly": {
    "finds": 1303,
    "gap": -0.004,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.0,
-   "NOT OWNED": 1.0,
+   "NOT LIFTED ALONE": 1.0,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "brands of the type and of like fame have it too": 1.0
    }
@@ -127,20 +144,22 @@
   "the type wins, strongly, fame very uneven": {
    "finds": 979,
    "gap": 0.008,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.0,
-   "NOT OWNED": 1.0,
+   "NOT LIFTED ALONE": 1.0,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
-    "brands of the type and of like fame have it too": 0.777,
-    "can't be told": 0.223
+    "brands of the type and of like fame have it too": 0.787,
+    "can't be told": 0.213
    }
   },
   "a type wins a few situations clearly, fame very uneven": {
    "finds": 750,
    "gap": 0.017,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.043,
-   "NOT OWNED": 0.957,
+   "NOT LIFTED ALONE": 0.957,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "brands of the type and of like fame have it too": 0.373,
     "can't be told": 0.627
@@ -149,9 +168,10 @@
   "types within our types win": {
    "finds": 1295,
    "gap": 0.044,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.17,
-   "NOT OWNED": 0.83,
+   "NOT LIFTED ALONE": 0.83,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "a few brands of the type share it": 1.0
    }
@@ -159,9 +179,10 @@
   "the type wins, one label in five wrong": {
    "finds": 1303,
    "gap": 0.042,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.143,
-   "NOT OWNED": 0.857,
+   "NOT LIFTED ALONE": 0.857,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "a few brands of the type share it": 0.237,
     "can't be told": 0.763
@@ -170,20 +191,22 @@
   "the type wins, one label in three wrong": {
    "finds": 1302,
    "gap": 0.059,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.443,
-   "NOT OWNED": 0.557,
+   "NOT LIFTED ALONE": 0.557,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
-    "a few brands of the type share it": 0.893,
-    "can't be told": 0.107
+    "a few brands of the type share it": 0.89,
+    "can't be told": 0.11
    }
   },
   "three brands of a type share a product fact": {
    "finds": 745,
    "gap": 0.013,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.023,
-   "NOT OWNED": 0.977,
+   "NOT LIFTED ALONE": 0.977,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "a few brands of the type share it": 1.0
    }
@@ -191,9 +214,10 @@
   "two brands of a type share a product fact": {
    "finds": 550,
    "gap": 0.086,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.863,
-   "NOT OWNED": 0.137,
+   "NOT LIFTED ALONE": 0.137,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "a few brands of the type share it": 1.0
    }
@@ -201,9 +225,10 @@
   "one or two brands of a type share a fact, half each": {
    "finds": 443,
    "gap": 0.221,
-   "OWNED": 0.877,
+   "LIFTED ALONE": 0.877,
    "UNDETERMINED": 0.123,
-   "NOT OWNED": 0.0,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.427,
    "reading": {
     "a few brands of the type share it": 1.0
    }
@@ -211,9 +236,10 @@
   "brands own, weakly, and types win": {
    "finds": 822,
    "gap": 0.054,
-   "OWNED": 0.0,
+   "LIFTED ALONE": 0.0,
    "UNDETERMINED": 0.38,
-   "NOT OWNED": 0.62,
+   "NOT LIFTED ALONE": 0.62,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "a few brands of the type share it": 0.803,
     "can't be told": 0.197
@@ -222,9 +248,10 @@
   "brands own, middling": {
    "finds": 628,
    "gap": 0.137,
-   "OWNED": 0.263,
+   "LIFTED ALONE": 0.263,
    "UNDETERMINED": 0.73,
-   "NOT OWNED": 0.007,
+   "NOT LIFTED ALONE": 0.007,
+   "LIFTED ALONE and named most": 0.013,
    "reading": {
     "a few brands of the type share it": 1.0
    }
@@ -232,9 +259,10 @@
   "brands own, strongly": {
    "finds": 1065,
    "gap": 0.17,
-   "OWNED": 0.88,
+   "LIFTED ALONE": 0.88,
    "UNDETERMINED": 0.12,
-   "NOT OWNED": 0.0,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.473,
    "reading": {
     "a few brands of the type share it": 1.0
    }
@@ -242,9 +270,10 @@
   "few brands own, clearly": {
    "finds": 281,
    "gap": 0.439,
-   "OWNED": 1.0,
+   "LIFTED ALONE": 1.0,
    "UNDETERMINED": 0.0,
-   "NOT OWNED": 0.0,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.81,
    "reading": {
     "a few brands of the type share it": 1.0
    }
@@ -252,20 +281,22 @@
   "very few brands own, clearly": {
    "finds": 140,
    "gap": 0.272,
-   "OWNED": 0.707,
+   "LIFTED ALONE": 0.707,
    "UNDETERMINED": 0.293,
-   "NOT OWNED": 0.0,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.047,
    "reading": {
-    "a few brands of the type share it": 0.777,
-    "can't be told": 0.223
+    "a few brands of the type share it": 0.767,
+    "can't be told": 0.233
    }
   },
   "few brands own, clearly, and types win": {
    "finds": 476,
    "gap": 0.216,
-   "OWNED": 0.9,
+   "LIFTED ALONE": 0.9,
    "UNDETERMINED": 0.1,
-   "NOT OWNED": 0.0,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.023,
    "reading": {
     "a few brands of the type share it": 0.997,
     "can't be told": 0.003
@@ -274,9 +305,44 @@
   "few brands own, one label in five wrong": {
    "finds": 283,
    "gap": 0.435,
-   "OWNED": 1.0,
+   "LIFTED ALONE": 1.0,
    "UNDETERMINED": 0.0,
-   "NOT OWNED": 0.0,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.823,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "half of the AIs' habits come from text they share": {
+   "finds": 615,
+   "gap": 0.133,
+   "LIFTED ALONE": 0.183,
+   "UNDETERMINED": 0.817,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.01,
+   "reading": {
+    "a few brands of the type share it": 0.997,
+    "can't be told": 0.003
+   }
+  },
+  "all of the AIs' habits come from text they share": {
+   "finds": 960,
+   "gap": 0.222,
+   "LIFTED ALONE": 1.0,
+   "UNDETERMINED": 0.0,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.833,
+   "reading": {
+    "a few brands of the type share it": 1.0
+   }
+  },
+  "a giant in each type, situations lift lesser brands": {
+   "finds": 309,
+   "gap": 0.616,
+   "LIFTED ALONE": 1.0,
+   "UNDETERMINED": 0.0,
+   "NOT LIFTED ALONE": 0.0,
+   "LIFTED ALONE and named most": 0.0,
    "reading": {
     "a few brands of the type share it": 1.0
    }

@@ -19,11 +19,16 @@ import config_v0_87 as K
 
 
 def types(name):
-    """{category: [(brand, type or None)]} in the file's order."""
-    out = {c: [] for c in K.CATEGORIES}
-    for r in csv.DictReader((K.PREREG / name).read_text(encoding="utf-8").splitlines()):
-        out[r["category"]].append((r["brand"], r["type"] if r["in_test"] == "1" else None))
-    return out
+    """{category: [(brand, type or None)]}, always in the order of the first set: the rates are stored in it, and the second set lists its brands
+    in another order. Brands are matched by name."""
+    def read(n):
+        return [(r["category"], r["brand"], r["type"] if r["in_test"] == "1" else None)
+                for r in csv.DictReader((K.PREREG / n).read_text(encoding="utf-8").splitlines())]
+    rows, order = read(name), [x[:2] for x in read("types_v0_87.csv")]
+    kind = {(c, b): t for c, b, t in rows}
+    if len(kind) != len(rows) or len(rows) != len(order) or set(kind) != set(order):
+        raise SystemExit(f"REFUSED: {name} doesn't list the same brands")
+    return {c: [(b, kind[k, b]) for k, b in order if k == c] for c in K.CATEGORIES}
 
 
 def loader():

@@ -42,27 +42,28 @@ def score(runs_named, kind):
     m = avg(means)
     half = T975[n - 1] * math.sqrt(float(sum((x - m) ** 2 for x in means)) / (n - 1) / n)
     lo, hi = float(m) - half, float(m) + half
-    return ("OWNED" if lo >= 0.10 else "NOT OWNED" if hi < 0.10 else "UNDETERMINED"), float(m), lo, hi, total
+    return ("LIFTED ALONE" if lo >= 0.10 else "NOT LIFTED ALONE" if hi < 0.10 else "UNDETERMINED"), float(m), lo, hi, total
 
 
-def read_types(path):
-    out = {}
-    for r in csv.DictReader(path.read_text(encoding="utf-8").splitlines()):
-        out.setdefault(r["category"], []).append(r["type"] if r["in_test"] == "1" else None)
-    return out
+def read_types(path, brands):
+    """brands: {category: names in the order of the counts}. The two label files list the brands in different orders, so they are matched by name."""
+    kind = {(r["category"], r["brand"]): r["type"] if r["in_test"] == "1" else None for r in csv.DictReader(path.read_text(encoding="utf-8").splitlines())}
+    return {c: [kind[c, b] for b in names] for c, names in brands.items()}
 
 
 if __name__ == "__main__":
     import config_v0_87 as K
     import lock_v0_87 as G
     G.guard()
-    flags = {c: d["runs_named"] for c, d in json.loads((K.DATA / "v87_flags.json").read_text()).items()}
+    stored = json.loads((K.DATA / "v87_flags.json").read_text())
+    flags, brands = {c: d["runs_named"] for c, d in stored.items()}, {c: d["brands"] for c, d in stored.items()}
     first = json.loads((K.DATA / "v87_verdicts.json").read_text())
-    a = score(flags, read_types(K.PREREG / "types_v0_87.csv"))
-    word, p = a[0], K.PREREG / "types_second_v0_87.csv"
-    if p.exists() and score(flags, read_types(p))[0] != word:
-        word = "UNDETERMINED"
-    c = first["main"]["closest"]
-    same = word == first["verdict"] and a[4] == sum(first["main"]["finds"].values()) and all((x is None and y is None) or abs(x - y) < 1e-5 for x, y in zip(a[1:4], (c["mean"], c["low"], c["high"])))
-    print("second scorer:", word, a[1:], "SAME" if same else "DIFFERENT")
+    a, b = (score(flags, read_types(K.PREREG / f, brands)) for f in ("types_v0_87.csv", "types_second_v0_87.csv"))
+    word = a[0] if a[0] == b[0] else "UNDETERMINED"
+
+    def alike(got, s):
+        c = s["closest"]
+        return got[4] == sum(s["finds"].values()) and all((x is None and y is None) or abs(x - y) < 1e-5 for x, y in zip(got[1:4], (c["mean"], c["low"], c["high"])))
+    same = word == first["verdict"] and alike(a, first["main"]) and alike(b, first["second_labels"])
+    print("second scorer:", word, a[1:], b[1:], "SAME" if same else "DIFFERENT")
     sys.exit(not same)

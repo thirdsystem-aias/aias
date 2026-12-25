@@ -70,13 +70,13 @@ class Statistics(unittest.TestCase):
         self.assertTrue(f and all(abs(x[4] - 1) < 1e-12 and abs(x[6]) < 1e-12 for x in f))
 
     def test_words_exclude_one_another(self):
-        for lo, hi, w in ((.10, .5, "OWNED"), (.09, .5, "UNDETERMINED"), (-.2, .0999, "NOT OWNED"), (-.2, .10, "UNDETERMINED"), (None, None, "UNDETERMINED")):
+        for lo, hi, w in ((.10, .5, "LIFTED ALONE"), (.09, .5, "UNDETERMINED"), (-.2, .0999, "NOT LIFTED ALONE"), (-.2, .10, "UNDETERMINED"), (None, None, "UNDETERMINED")):
             self.assertEqual(O.side({"low": lo, "high": hi, "categories": 13}), w)
         self.assertEqual(O.side({"low": .4, "high": .5, "categories": 7}), "UNDETERMINED")
 
     def test_both_label_sets_must_agree(self):
         a, b = ({"closest": {"low": x, "high": y, "categories": 13}} for x, y in ((.2, .4), (0, .05)))
-        self.assertEqual((O.verdict(a), O.verdict(a, a), O.verdict(a, b), O.verdict(b, b)), ("OWNED", "OWNED", "UNDETERMINED", "NOT OWNED"))
+        self.assertEqual((O.verdict(a), O.verdict(a, a), O.verdict(a, b), O.verdict(b, b)), ("LIFTED ALONE", "LIFTED ALONE", "UNDETERMINED", "NOT LIFTED ALONE"))
 
     def test_shuffle_keeps_each_brands_total(self):
         r = np.random.default_rng(1).integers(0, 4, (3, 6, 14)) / 3
@@ -103,7 +103,7 @@ class Worlds(unittest.TestCase):
             words[name] = out["verdict"]
             self.assertNotIn("{", S.sentence(out))
             self.assertLess(abs(out["beside"]["control_shuffled"]["closest"]["mean"] or 0), 0.15)
-        self.assertEqual((words["few brands own, clearly"], words["the type wins, strongly"]), ("OWNED", "NOT OWNED"))
+        self.assertEqual((words["few brands own, clearly"], words["the type wins, strongly"]), ("LIFTED ALONE", "NOT LIFTED ALONE"))
 
     def test_nothing_found(self):
         cats = {c: (np.zeros((3, len(b), K.SITUATIONS[c])), [t for _, t in b]) for c, b in T.items()}
@@ -114,7 +114,50 @@ class Worlds(unittest.TestCase):
         self.assertIn("Too few brands", S.sentence(dict(out)))
 
 
+    def test_reviewers_scorer_agrees_with_both_sets(self):
+        import check_reviewer_v0_87 as C
+        for i, name in enumerate(W.WORLDS):
+            raw = W.world(W.WORLDS[name], T, np.random.default_rng([6, i]))
+            stored = {c: {"runs_named": np.rint(r * 3).astype(int).tolist(), "brands": [b for b, _ in T[c]]} for c, (r, _) in raw.items()}
+            a, b = O.summary(raw), O.summary(S.retyped(raw, "types_second_v0_87.csv"))
+            word, same = C.compare(stored, {"verdict": O.verdict(a, b), "main": a, "second_labels": b})
+            self.assertTrue(same, name)
+            z = S2.score({c: d["runs_named"] for c, d in stored.items()}, S2.read_types(K.PREREG / "types_second_v0_87.csv", {c: d["brands"] for c, d in stored.items()}))
+            self.assertEqual((z[0], z[4]), (O.side(b["closest"]), sum(b["finds"].values())), name)
+
+    def test_a_giant_rival_bars_the_word_own(self):
+        s = O.summary(W.world(W.WORLDS["a giant in each type, situations lift lesser brands"], T, np.random.default_rng(3)))
+        self.assertEqual((O.verdict(s), O.ahead(s)), ("LIFTED ALONE", "a rival is named there more often"))
+        self.assertIn("doesn't own", S.sentence({"main": s, "verdict": O.verdict(s)}))
+
+    def test_sizes_split_the_finds(self):
+        c = W.world(W.WORLDS["few brands own, clearly"], T, np.random.default_rng(4))
+        n = [sum(O.summary(c, size=x)["finds"].values()) for x in (None, "small", "large")]
+        self.assertEqual(n[0], n[1] + n[2])
+        self.assertTrue(n[1] and n[2])
+
+    def test_named_everywhere_cannot_be_picked(self):
+        r = flat()
+        r[:, 0] = 1
+        self.assertEqual(O.too_famous({"x": (r, ["a"] * 6)}), 1)
+
+
 class Files(unittest.TestCase):
+    def test_second_labels_are_matched_by_name(self):
+        """The two files list the brands in different orders. Read by position, the second set would hand each brand another brand's type."""
+        import csv
+        raw = {(r["category"], r["brand"]): (r["type"] if r["in_test"] == "1" else None) for r in csv.DictReader((K.PREREG / "types_second_v0_87.csv").open(encoding="utf-8"))}
+        two = I.types("types_second_v0_87.csv")
+        self.assertEqual([[b for b, _ in v] for v in two.values()], [[b for b, _ in v] for v in T.values()])
+        self.assertTrue(all(raw[c, b] == t for c, v in two.items() for b, t in v))
+        self.assertEqual(S2.read_types(K.PREREG / "types_second_v0_87.csv", {c: [b for b, _ in v] for c, v in T.items()}), {c: [t for _, t in v] for c, v in two.items()})
+
+    def test_reviewers_files_frozen(self):
+        import hashlib
+        for p, sha in ((K.PREREG / "types_second_v0_87.csv", "88fea8342da33187603f6edc9f453738d0dcd1da8747c237609a23a79cec7428"),
+                       (K.STUDY / "scripts/score_reviewer_v0_87.py", "c353c87c41147238633befcd79db283cec640fb770c04a0daeab433ad9c97ac7")):
+            self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(), sha)
+
     def test_types_frozen(self):
         import hashlib
         self.assertEqual(hashlib.sha256((K.PREREG / "types_v0_87.csv").read_bytes()).hexdigest(), "d5463a764dceec92c77d15678c774530270e96c1cf3ae5601ac8fc7c5ae7e3bd")
