@@ -1,0 +1,274 @@
+{
+ "pins": {
+  "osf/v75/data/v75_coded.csv": "5d750d194a79523ec122f8922314082f680c542a21be73e20c855207441e32ff",
+  "osf/v75/prereg/other_questions_v0_75.csv": "0584dcf5587c6aaa7804e723d3cb397d8b566031a3ead37f66c2114a38b37d8c",
+  "osf/v75/prereg/brands_v0_75.csv": "308f6c6fd1cdf244865466a3272dc92f573d3629f859a3c1368e344a05e4c595",
+  "osf/v75/prereg/probes_v0_75.jsonl": "b5d185c5a835686e2703c0d1a558492d270e46c71818b3215ced261b463f5b80"
+ },
+ "recipes": {
+  "three sets, without the six in use; 6 questions from 1": {
+   "miss": 24.7,
+   "skincare": 18.3,
+   "makeup": 30.0,
+   "premium spirits": 24.5
+  },
+  "three sets, without the six in use; 6 questions from 2": {
+   "miss": 22.2,
+   "skincare": 17.0,
+   "makeup": 26.7,
+   "premium spirits": 22.0
+  },
+  "three sets, without the six in use; 12 questions from 1": {
+   "miss": 23.2,
+   "skincare": 16.1,
+   "makeup": 28.6,
+   "premium spirits": 23.3
+  },
+  "three sets, without the six in use; 12 questions from 2": {
+   "miss": 20.6,
+   "skincare": 14.6,
+   "makeup": 25.2,
+   "premium spirits": 20.5
+  },
+  "three sets, without the six in use; 24 questions from 1": {
+   "miss": 22.4,
+   "skincare": 14.9,
+   "makeup": 27.9,
+   "premium spirits": 22.6
+  },
+  "three sets, without the six in use; 24 questions from 2": {
+   "miss": 19.7,
+   "skincare": 13.2,
+   "makeup": 24.4,
+   "premium spirits": 19.8
+  },
+  "four sets; 6 questions from 1": {
+   "miss": 26.7,
+   "skincare": 26.5,
+   "makeup": 28.9,
+   "premium spirits": 24.7
+  },
+  "four sets; 6 questions from 2": {
+   "miss": 24.0,
+   "skincare": 23.8,
+   "makeup": 25.9,
+   "premium spirits": 22.2
+  },
+  "four sets; 6 questions from 3": {
+   "miss": 23.0,
+   "skincare": 22.9,
+   "makeup": 24.8,
+   "premium spirits": 21.2
+  },
+  "four sets; 12 questions from 1": {
+   "miss": 25.2,
+   "skincare": 24.9,
+   "makeup": 27.3,
+   "premium spirits": 23.3
+  },
+  "four sets; 12 questions from 2": {
+   "miss": 22.3,
+   "skincare": 22.0,
+   "makeup": 24.1,
+   "premium spirits": 20.6
+  },
+  "four sets; 12 questions from 3": {
+   "miss": 21.2,
+   "skincare": 21.0,
+   "makeup": 22.9,
+   "premium spirits": 19.6
+  },
+  "four sets; 24 questions from 1": {
+   "miss": 24.4,
+   "skincare": 24.0,
+   "makeup": 26.5,
+   "premium spirits": 22.6
+  },
+  "four sets; 24 questions from 2": {
+   "miss": 21.4,
+   "skincare": 21.0,
+   "makeup": 23.2,
+   "premium spirits": 19.8
+  },
+  "four sets; 24 questions from 3": {
+   "miss": 20.3,
+   "skincare": 20.0,
+   "makeup": 21.9,
+   "premium spirits": 18.8
+  }
+ },
+ "each": {
+  "situations by a Claude model -> grid (a rule on a Claude model's words)": {
+   "6": 20.6,
+   "12": 18.3,
+   "24": 17.1
+  },
+  "situations by an OpenAI model -> grid (a rule on a Claude model's words)": {
+   "6": 32.2,
+   "12": 31.3,
+   "24": 30.8
+  },
+  "situations by a Claude model + situations by an OpenAI model -> grid (a rule on a Claude model's words)": {
+   "6": 25.9,
+   "12": 24.5,
+   "24": 23.7
+  },
+  "grid (a rule on a Claude model's words) -> situations by a Claude model": {
+   "6": 19.8,
+   "12": 17.9,
+   "24": 16.9
+  },
+  "situations by an OpenAI model -> situations by a Claude model": {
+   "6": 18.6,
+   "12": 17.0,
+   "24": 16.1
+  },
+  "grid (a rule on a Claude model's words) + situations by an OpenAI model -> situations by a Claude model": {
+   "6": 11.8,
+   "12": 8.6,
+   "24": 6.5
+  },
+  "grid (a rule on a Claude model's words) -> situations by an OpenAI model": {
+   "6": 32.6,
+   "12": 31.5,
+   "24": 30.9
+  },
+  "situations by a Claude model -> situations by an OpenAI model": {
+   "6": 20.1,
+   "12": 17.8,
+   "24": 16.6
+  },
+  "grid (a rule on a Claude model's words) + situations by a Claude model -> situations by an OpenAI model": {
+   "6": 25.9,
+   "12": 24.4,
+   "24": 23.5
+  }
+ },
+ "kinds": {
+  "need": {
+   "12 questions of one level": 27.4,
+   "12 spread over its levels": 23.4
+  },
+  "budget": {
+   "12 questions of one level": 29.1,
+   "12 spread over its levels": 23.3
+  },
+  "occasion": {
+   "12 questions of one level": 22.8,
+   "12 spread over its levels": 23.7
+  },
+  "buyer": {
+   "12 questions of one level": 23.6,
+   "12 spread over its levels": 23.7
+  },
+  "form": {
+   "12 questions of one level": 22.8,
+   "12 spread over its levels": 23.7
+  }
+ },
+ "style and kappa by category": {
+  "skincare": [
+   0.055,
+   0.542
+  ],
+  "makeup": [
+   0.198,
+   0.504
+  ],
+  "premium spirits": [
+   0.127,
+   0.384
+  ],
+  "hotels": [
+   -0.012,
+   0.693
+  ],
+  "car insurance": [
+   0.124,
+   0.649
+  ]
+ },
+ "style and kappa, all": [
+  0.111,
+  0.539
+ ],
+ "style, five of the program's categories, bar of the main test": {
+  "style / kappa": 0.205,
+  "bar": 0.0625
+ },
+ "smallest gap between two brands near one half": {
+  "6 questions": {
+   "1 writer(s)": 68,
+   "2 writer(s)": 57,
+   "3 writer(s)": 52,
+   "4 writer(s)": 50
+  },
+  "12 questions": {
+   "1 writer(s)": 61,
+   "2 writer(s)": 48,
+   "3 writer(s)": 43,
+   "4 writer(s)": 40
+  },
+  "24 questions": {
+   "1 writer(s)": 58,
+   "2 writer(s)": 43,
+   "3 writer(s)": 37,
+   "4 writer(s)": 34
+  },
+  "36 questions": {
+   "1 writer(s)": 56,
+   "2 writer(s)": 42,
+   "3 writer(s)": 35,
+   "4 writer(s)": 32
+  },
+  "48 questions": {
+   "1 writer(s)": 56,
+   "2 writer(s)": 41,
+   "3 writer(s)": 34,
+   "4 writer(s)": 31
+  }
+ },
+ "kappa of the grid with three runs, and with one": [
+  0.631,
+  0.693
+ ],
+ "what 36 answers a model buy, calculated": {
+  "6 questions, 6 runs, one writer": 68,
+  "36 questions, one run, one writer": 56,
+  "36 questions, one run, three writers": 36,
+  "24 questions, one run, three writers (two thirds of the calls)": 38,
+  "12 questions, one run, three writers (one third)": 44
+ },
+ "the same with this file's style": {
+  "6 questions": {
+   "1 writer(s)": 63,
+   "2 writer(s)": 53,
+   "3 writer(s)": 50,
+   "4 writer(s)": 48
+  },
+  "12 questions": {
+   "1 writer(s)": 55,
+   "2 writer(s)": 44,
+   "3 writer(s)": 40,
+   "4 writer(s)": 38
+  },
+  "24 questions": {
+   "1 writer(s)": 51,
+   "2 writer(s)": 39,
+   "3 writer(s)": 34,
+   "4 writer(s)": 31
+  },
+  "36 questions": {
+   "1 writer(s)": 49,
+   "2 writer(s)": 37,
+   "3 writer(s)": 32,
+   "4 writer(s)": 29
+  },
+  "48 questions": {
+   "1 writer(s)": 48,
+   "2 writer(s)": 36,
+   "3 writer(s)": 31,
+   "4 writer(s)": 27
+  }
+ }
+}

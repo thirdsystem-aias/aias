@@ -1,0 +1,282 @@
+{
+ "Writers don't differ (fame and chance alone)": {
+  "style": -0.0,
+  "kappa": 0.32,
+  "value": [
+   -0.286,
+   -0.551
+  ],
+  "points": [
+   9.5,
+   9.5,
+   11.7
+  ],
+  "brands": 14.2,
+  "interval holds the mean": [
+   92,
+   92
+  ],
+  "H_Writers": [
+   0,
+   0,
+   100
+  ],
+  "H_Half": [
+   0,
+   0,
+   100
+  ]
+ },
+ "Writers don't differ, questions do": {
+  "style": 0.0,
+  "kappa": 0.49,
+  "value": [
+   -0.279,
+   -0.541
+  ],
+  "points": [
+   11.9,
+   11.9,
+   14.6
+  ],
+  "brands": 15.8,
+  "interval holds the mean": [
+   95,
+   95
+  ],
+  "H_Writers": [
+   0,
+   0,
+   100
+  ],
+  "H_Half": [
+   0,
+   0,
+   100
+  ]
+ },
+ "Writers differ a little": {
+  "style": 0.018,
+  "kappa": 0.48,
+  "value": [
+   -0.092,
+   -0.274
+  ],
+  "points": [
+   14.2,
+   13.5,
+   15.9
+  ],
+  "brands": 15.8,
+  "interval holds the mean": [
+   94,
+   94
+  ],
+  "H_Writers": [
+   0,
+   3,
+   97
+  ],
+  "H_Half": [
+   0,
+   0,
+   100
+  ]
+ },
+ "Writers differ exactly at the bar": {
+  "style": 0.034,
+  "kappa": 0.48,
+  "value": [
+   0.001,
+   -0.142
+  ],
+  "points": [
+   16.0,
+   14.7,
+   16.9
+  ],
+  "brands": 15.9,
+  "interval holds the mean": [
+   94,
+   94
+  ],
+  "H_Writers": [
+   6,
+   94,
+   0
+  ],
+  "H_Half": [
+   0,
+   0,
+   100
+  ]
+ },
+ "Writers differ somewhat": {
+  "style": 0.068,
+  "kappa": 0.47,
+  "value": [
+   0.11,
+   0.015
+  ],
+  "points": [
+   19.3,
+   17.1,
+   19.0
+  ],
+  "brands": 15.9,
+  "interval holds the mean": [
+   93,
+   93
+  ],
+  "H_Writers": [
+   100,
+   0,
+   0
+  ],
+  "H_Half": [
+   16,
+   84,
+   0
+  ]
+ },
+ "Writers differ about as in the archive": {
+  "style": 0.13,
+  "kappa": 0.44,
+  "value": [
+   0.198,
+   0.14
+  ],
+  "points": [
+   24.2,
+   20.8,
+   22.3
+  ],
+  "brands": 16.0,
+  "interval holds the mean": [
+   92,
+   92
+  ],
+  "H_Writers": [
+   100,
+   0,
+   0
+  ],
+  "H_Half": [
+   100,
+   0,
+   0
+  ]
+ },
+ "Writers differ far more": {
+  "style": 0.275,
+  "kappa": 0.39,
+  "value": [
+   0.269,
+   0.242
+  ],
+  "points": [
+   32.9,
+   27.6,
+   28.6
+  ],
+  "brands": 16.2,
+  "interval holds the mean": [
+   95,
+   95
+  ],
+  "H_Writers": [
+   100,
+   0,
+   0
+  ],
+  "H_Half": [
+   100,
+   0,
+   0
+  ]
+ },
+ "As in the archive, two sets by one maker lean alike": {
+  "style": 0.111,
+  "kappa": 0.45,
+  "value": [
+   0.176,
+   0.108
+  ],
+  "points": [
+   22.8,
+   19.8,
+   21.4
+  ],
+  "brands": 15.7,
+  "interval holds the mean": [
+   93,
+   93
+  ],
+  "H_Writers": [
+   100,
+   0,
+   0
+  ],
+  "H_Half": [
+   100,
+   0,
+   0
+  ]
+ },
+ "Writers don't differ, two write narrow sets": {
+  "style": 0.003,
+  "kappa": 0.42,
+  "value": [
+   -0.226,
+   -0.466
+  ],
+  "points": [
+   11.5,
+   11.3,
+   13.7
+  ],
+  "brands": 15.0,
+  "interval holds the mean": [
+   96,
+   96
+  ],
+  "H_Writers": [
+   0,
+   0,
+   100
+  ],
+  "H_Half": [
+   0,
+   0,
+   100
+  ]
+ },
+ "Writers differ in 8 of 16 categories": {
+  "style": 0.066,
+  "kappa": 0.47,
+  "value": [
+   -0.042,
+   -0.203
+  ],
+  "points": [
+   19.1,
+   17.0,
+   18.8
+  ],
+  "brands": 15.9,
+  "interval holds the mean": [
+   100,
+   100
+  ],
+  "H_Writers": [
+   0,
+   100,
+   0
+  ],
+  "H_Half": [
+   0,
+   55,
+   45
+  ]
+ }
+}
