@@ -28,6 +28,7 @@ OWN = re.compile(r"samsung|harman|\bjbl\b|\bakg\b|the shilla|shilla stay|beanpol
 TIED, OWN_OUT, TWICE = "without the marked brands", "without a model's answers to its own maker's questions", "first group if authors differ twice as much"
 SIMS = {"Like the archive, authors differ as measured (0.056)": "Like the archive, writers differ as measured", "Like the archive, authors don't differ": "Like the archive, writers do not differ", "Fame alone, steady": "Fame alone, steady",
         "Always the same list": "Always the same list", "One real favorite, 15 points ahead": "A favorite 15 points ahead", "One real favorite, 35 points ahead": "A favorite 35 points ahead", "Names at random": "Names at random"}
+SECOND_USE = "The same answers serve once more, for a check outside this registration on the margin of a later version of the program's score. Its rules were fixed before the first call (deviations log, Entry 7), and it changes no result here."
 COI = "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research."
 
 
@@ -245,7 +246,7 @@ def main():
     B = texts(s)
     B.update(MAIN=main_table(s), REPEATS_TABLE=repeats_table(s), TOPS=tops_table(s), TABLE=appendix(s), SIMS=sims(s), COI=COI + (" " + s.rel["own_brands_note"] if own else ""), WHEN=day(*s.rel["collected"]),
              MAKERS=locked(s, "**Ties with the makers of the models.**", "Samsung Electronics had no role in the design"), NOEARLY=locked(s, "**No early use.**", "**Financial interests.**"), FIN=locked(s, "**Financial interests.**", "**Funding.**"),
-             AUTHOR=s.rel.get("author_statement") or "The author takes responsibility for the publication.", CHANGES=" ".join(s.rel.get("changes", [])), SHA=sha(s.dir / "data/v80_verdicts.json"),
+             AUTHOR=s.rel.get("author_statement") or "The author takes responsibility for the publication.", CHANGES=" ".join([*([SECOND_USE] if re.search(r"^## Entry 7 .*second use", (s.dir / "DEVIATIONS.md").read_text(encoding="utf-8") if (s.dir / "DEVIATIONS.md").exists() else "", re.M) else []), *s.rel.get("changes", [])]), SHA=sha(s.dir / "data/v80_verdicts.json"),
              STATUS=("MADE-UP TEST. NOTHING HERE IS A RESULT." if s.madeup else "DRAFT" if not a.final else f"Working paper, {day(s.rel['published'], s.rel['published'])}"),
              DATE=day(s.rel["published"], s.rel["published"]) if a.final else "Draft")
     t = (HERE / "v0_80_paper_template.md").read_text(encoding="utf-8")
