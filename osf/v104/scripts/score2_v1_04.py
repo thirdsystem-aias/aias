@@ -28,18 +28,22 @@ def interval(v):
     return m, m - h, m + h
 
 
+def word(lo, hi):
+    return "CAN'T TELL" if lo is None else "YOUR LIST TELLS MORE" if lo > 1e-9 else "THE LEADERBOARD TELLS MORE" if hi < -1e-9 else "CAN'T TELL"
+
+
 def shares(answers):
     n = Counter(b for a in answers for b in a)
     return {b: Q(k, len(answers)) for b, k in n.items()}
 
 
-def three(p, tie, all_names, me):
-    return set(sorted((b for b in all_names if b != me), key=lambda b: (-p.get(b, 0), -tie.get(b, 0), b))[:3])
+def three(p, tie, me):
+    return set(sorted((b for b in p if b != me), key=lambda b: (-p.get(b, 0), -tie.get(b, 0), b))[:3])
 
 
 def work(codes):
     """codes: {(category, set, question, ai): brands}"""
-    main, wins, count = [], [], 0
+    main, wins, ais, count = [], [], [], 0
     for c in sorted({k[0] for k in codes}):
         by = {}
         for s in SETS:
@@ -48,34 +52,48 @@ def work(codes):
             by[s] = [frozenset(codes[c, s, q, a]) for q in qs for a in AIS]
         if min(len(v) for v in by.values()) < 30:
             continue
-        everybody, d, w = sorted({b for v in by.values() for a in v for b in a}), [], []
+        d, w, e3 = [], [], []
         for h in HALVES:
             here, there = by[h[0]] + by[h[1]], [a for s in SETS if s not in h for a in by[s]]
             board = shares(here)
+            each = [shares(here[k::3]) for k in range(3)]                     # the answers stand in threes, one an AI, in one order
             for me, p in board.items():
                 x, z = [a for a in here if me not in a], [a for a in there if me not in a]
                 if p < Q(1, 10) or len(x) < 12 or len(z) < 12:
                     continue
                 left, later = shares(x), shares(z)
-                mine, theirs = three(left, board, everybody, me), three(board, left, everybody, me)
+                mine, theirs = three(left, board, me), three(board, left, me)
                 pairs = [later.get(i, Q(0)) - later.get(j, Q(0)) for i in mine - theirs for j in theirs - mine]
+                gone = [sum(me not in a for a in here[k::3]) for k in range(3)]
+                mix = {b: sum(g * s.get(b, 0) for g, s in zip(gone, each)) for b in board}
+                mix = {b: v for b, v in mix.items() if v}
+                mine, theirs = three(left, mix, me), three(mix, left, me)
+                other = [later.get(i, Q(0)) - later.get(j, Q(0)) for i in mine - theirs for j in theirs - mine]
+                if other:
+                    e3.append(sum(other) / len(other))
                 if pairs:
                     d.append(sum(pairs) / len(pairs))
                     w.append(sum(Q(1) if e > 0 else Q(1, 2) if e == 0 else Q(0) for e in pairs) / len(pairs))
         count += len(d)
+        if len(e3) >= 3:
+            ais.append(sum(e3) / len(e3))
         if len(d) >= 3:
             main.append(sum(d) / len(d))
             wins.append(sum(w) / len(w))
     m, lo, hi = interval(main)
-    return {"word": "CAN'T TELL" if lo is None else "YOUR LIST TELLS MORE" if lo > 1e-9 else "THE LEADERBOARD TELLS MORE" if hi < -1e-9 else "CAN'T TELL",
-            "main": (m, lo, hi), "wins": interval(wins), "n": len(main), "cases": count}
+    hang = sum(word(*interval(main[:i] + main[i + 1:])[1:]) != word(lo, hi) for i in range(len(main)))
+    a = interval(ais)
+    return {"word": word(lo, hi), "only": word(lo, hi)[0] == "Y" and (a[1] is None or a[1] <= 1e-9), "ais": a, "main": (m, lo, hi), "wins": interval(wins), "n": len(main), "cases": count, "ahead": sum(v > 0 for v in main), "hang": hang}
 
 
 def same(mine, res):
     """The names of what differs"""
-    b = res["beside"] or {"cases_with_two_different_lists": 0, "swaps_won": {"mean": None, "low": None, "high": None}}
-    bad = [k for k, v in (("word", res["word"]), ("n", res["categories"]), ("cases", b["cases_with_two_different_lists"])) if mine[k] != v]
-    for k, t in (("main", (res["points"], res["low"], res["high"])), ("wins", tuple(b["swaps_won"][x] for x in ("mean", "low", "high")))):
+    b = res["beside"] or {"cases_with_two_different_lists": 0, "categories_where_the_own_list_is_ahead": 0, "word_without_one_category": {}, "swaps_won": {"mean": None, "low": None, "high": None},
+                             "against_each_ais_own_leaderboard_points": {"mean": None, "low": None, "high": None}}
+    bad = [k for k, v in (("word", res["word"]), ("only", res["only_which_ai"]), ("n", res["categories"]), ("cases", b["cases_with_two_different_lists"]),
+                             ("ahead", b["categories_where_the_own_list_is_ahead"]), ("hang", len(b["word_without_one_category"]))) if mine[k] != v]
+    for k, t in (("main", (res["points"], res["low"], res["high"])), ("wins", tuple(b["swaps_won"][x] for x in ("mean", "low", "high"))),
+                 ("ais", tuple(b["against_each_ais_own_leaderboard_points"][x] for x in ("mean", "low", "high")))):
         if any(x is not None and (y is None or abs(x - y) > 1e-7) for x, y in zip(mine[k], t)):
             bad.append(k)
     return bad

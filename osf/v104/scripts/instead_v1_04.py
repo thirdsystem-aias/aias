@@ -19,8 +19,9 @@ SPLITS = [(a, tuple(x for x in range(4) if x not in a)) for a in combinations(ra
 
 
 def first(main, other, n):
-    """The n highest by main; level ones by the other list's figure, then by the order of the names (the brands stand in alphabetical order)."""
-    return [int(i) for i in np.lexsort((np.arange(len(main)), -np.round(other, 9), -np.round(main, 9))) if main[i] >= 0][:n]
+    """The n highest by main; level ones by the other list's figure, then by the order of the names (the brands stand in alphabetical order).
+    A name that none of the answers behind the list holds isn't on it, so a list can be shorter than n."""
+    return [int(i) for i in np.lexsort((np.arange(len(main)), -np.round(other, 9), -np.round(main, 9))) if main[i] > EPS][:n]
 
 
 def won(own, rival, there):
@@ -88,4 +89,6 @@ def study(Y):
     Z = {c: cases(*v) for c, v in Y.items()}
     by = by_category(Z)
     m, lo, hi = interval(list(by.values()))
-    return {"points": m, "low": lo, "high": hi, "categories": len(by), "by_category": by, "word": word(lo, hi, len(by))}, Z
+    w, mix = word(lo, hi, len(by)), interval(list(by_category(Z, "points_against_ai_mix").values()))[1]
+    only = w == "YOUR LIST TELLS MORE" and (mix is None or mix <= EPS)          # no clear lead over each AI's own leaders: the yes is a difference between the AIs
+    return {"points": m, "low": lo, "high": hi, "categories": len(by), "by_category": by, "word": w, "only_which_ai": bool(only)}, Z

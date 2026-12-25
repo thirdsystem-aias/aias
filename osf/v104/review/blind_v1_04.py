@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """A third scorer for v1.04, written by the reviewing session from the registration's text alone,
-before it opened any of the study's scripts. It takes plain rows, so it knows no file format:
+before it opened any of the study's scripts (commit bfd117a1). Two lines changed after that, both marked CHANGED: see DEVIATIONS.md, Entry 1. It takes plain rows, so it knows no file format:
 
     rows = [(category, set, question, model, [names]), ...]     one row an answer
 
@@ -71,7 +71,7 @@ def cases(rows, alpha, length=3):
                     wc[n] += F(w * sum(n in a for a in mine), len(mine))
             lead_ai = order(wc, ownc, alpha, b)[:length]
             out.append(dict(brand=b, split=first, own=own, lead=lead, lead_ai=lead_ai,
-                            main=pairs(own, lead, o2), ai=pairs(own, lead_ai, o2),
+                            main=pairs(own, lead, o2), ai=pairs(order(ownc, wc, alpha, b)[:length], lead_ai, o2),      # CHANGED: a tie on the own list is decided by the list it is set against
                             hold=first_five(own, o2) if own else None,
                             hold_lead=first_five(lead, o2) if lead else None))
     return out
@@ -120,9 +120,11 @@ def score(rows, alpha=lambda n: n, usable=None, length=3):
         word = "THE LEADERBOARD TELLS MORE"
     else:
         word = "CAN'T TELL"
-    # OPEN: these shares are taken over all brands looked at, then averaged over categories
-    differ = {c: float(F(sum(x["main"] is not None for x in cs), len(cs))) for c, cs in looked.items() if cs}
-    hold = {c: float(sum(x["hold"] for x in cs) / len(cs)) for c, cs in looked.items() if cs}
-    hold_lead = {c: float(sum(x["hold_lead"] for x in cs) / len(cs)) for c, cs in looked.items() if cs}
+    # CHANGED: a brand whose list is empty has no share that holds (it crashed)
+    # OPEN: these shares are taken over all brands looked at, then averaged over categories (with three cases, CHANGED)
+    differ = {c: float(F(sum(x["main"] is not None for x in cs), len(cs))) for c, cs in looked.items() if len(cs) >= 3}
+    have = lambda k: {c: [x[k] for x in cs if x[k] is not None] for c, cs in looked.items()}
+    hold = {c: float(sum(v) / len(v)) for c, v in have("hold").items() if len(v) >= 3}
+    hold_lead = {c: float(sum(v) / len(v)) for c, v in have("hold_lead").items() if len(v) >= 3}
     return dict(word=word, small=word.startswith("YOUR") and m["mean"] < .05, **out, differ=differ, hold=hold,
                 hold_lead=hold_lead, cases=looked)

@@ -58,6 +58,29 @@ class V104(unittest.TestCase):
         self.assertEqual([F.word(.01, .2, 8), F.word(-.2, -.01, 8), F.word(0, .1, 8), F.word(-.1, 0, 8), F.word(.2, .3, 7), F.word(None, None, 0)],
                          ["YOUR LIST TELLS MORE", "THE LEADERBOARD TELLS MORE"] + ["CAN'T TELL"] * 4)
 
+    def test_a_name_never_seen_is_on_no_list(self):
+        """b0 and b1 stand in half of the answers, b2 only in the last set. Where the first half never names b2, no list holds it"""
+        y = np.zeros((3, 48, 3))
+        y[:2, ::2] = 1
+        y[2, 36:] = 1
+        for x in F.cases(y, SETS):
+            if 3 not in F.SPLITS[x["split"]][0]:
+                self.assertNotIn(2, x["own"] + x["board"])
+        R = rows({f"c{j}": y for j in range(9)})
+        self.assertEqual(S2.same(S2.work(keyed(R)), S.score(R)[0]), [])
+
+    def test_a_word_that_hangs_on_one_category(self):
+        by = {f"c{j}": v for j, v in enumerate([.02, .03, .02, .03, .02, .03, .02, .03, -.1])}
+        word = lambda b: F.word(*F.interval(list(b.values()))[1:], len(b))
+        self.assertEqual(word(by), "CAN'T TELL")
+        self.assertEqual(S.without_one(by, word(by)), {"c8": "YOUR LIST TELLS MORE"})
+
+    def test_a_yes_that_is_only_which_ai(self):
+        """Very strong habits of each AI give a yes, and the check against each AI's own leaders marks it; two kinds of brands give one without the mark"""
+        for world, mark in (("Very strong habits of each AI", True), ("Two kinds of brands, strong", False)):
+            a, _ = S.score(rows(made(12, [w for w, _ in P.WORLDS].index(world))))
+            self.assertEqual((a["word"], a["only_which_ai"]), ("YOUR LIST TELLS MORE", mark))
+
     def test_two_scorers(self):
         for w in range(len(P.WORLDS)):
             for drop in (0, 0.03):

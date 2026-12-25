@@ -11,6 +11,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 26,
   "THE LEADERBOARD TELLS MORE": 74,
+  "yes_but_only_which_ai": 0,
   "covered": 96,
   "categories": 15.5
  },
@@ -26,6 +27,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 34,
   "THE LEADERBOARD TELLS MORE": 66,
+  "yes_but_only_which_ai": 0,
   "covered": 94,
   "categories": 16.0
  },
@@ -41,6 +43,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 32,
   "THE LEADERBOARD TELLS MORE": 68,
+  "yes_but_only_which_ai": 0,
   "covered": 96,
   "categories": 14.1
  },
@@ -56,6 +59,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 28,
   "THE LEADERBOARD TELLS MORE": 72,
+  "yes_but_only_which_ai": 0,
   "covered": 94,
   "categories": 16.0
  },
@@ -71,6 +75,7 @@
   "YOUR LIST TELLS MORE": 2,
   "CAN'T TELL": 96,
   "THE LEADERBOARD TELLS MORE": 2,
+  "yes_but_only_which_ai": 0,
   "covered": 96,
   "categories": 16.0
  },
@@ -86,6 +91,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 12,
   "THE LEADERBOARD TELLS MORE": 88,
+  "yes_but_only_which_ai": 0,
   "covered": 92,
   "categories": 15.1
  },
@@ -101,6 +107,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 59,
   "THE LEADERBOARD TELLS MORE": 41,
+  "yes_but_only_which_ai": 0,
   "covered": 94,
   "categories": 15.9
  },
@@ -116,6 +123,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 30,
   "THE LEADERBOARD TELLS MORE": 70,
+  "yes_but_only_which_ai": 0,
   "covered": 96,
   "categories": 15.6
  },
@@ -131,6 +139,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 50,
   "THE LEADERBOARD TELLS MORE": 50,
+  "yes_but_only_which_ai": 0,
   "covered": 94,
   "categories": 15.7
  },
@@ -146,6 +155,7 @@
   "YOUR LIST TELLS MORE": 4,
   "CAN'T TELL": 95,
   "THE LEADERBOARD TELLS MORE": 0,
+  "yes_but_only_which_ai": 4,
   "covered": 96,
   "categories": 15.9
  },
@@ -161,6 +171,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 54,
   "THE LEADERBOARD TELLS MORE": 46,
+  "yes_but_only_which_ai": 0,
   "covered": 94,
   "categories": 15.7
  },
@@ -176,6 +187,7 @@
   "YOUR LIST TELLS MORE": 45,
   "CAN'T TELL": 55,
   "THE LEADERBOARD TELLS MORE": 0,
+  "yes_but_only_which_ai": 0,
   "covered": 94,
   "categories": 16.0
  },
@@ -191,6 +203,7 @@
   "YOUR LIST TELLS MORE": 100,
   "CAN'T TELL": 0,
   "THE LEADERBOARD TELLS MORE": 0,
+  "yes_but_only_which_ai": 0,
   "covered": 94,
   "categories": 16.0
  },
@@ -206,6 +219,7 @@
   "YOUR LIST TELLS MORE": 32,
   "CAN'T TELL": 68,
   "THE LEADERBOARD TELLS MORE": 0,
+  "yes_but_only_which_ai": 2,
   "covered": 96,
   "categories": 16.0
  },
@@ -221,6 +235,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 26,
   "THE LEADERBOARD TELLS MORE": 74,
+  "yes_but_only_which_ai": 0,
   "covered": 95,
   "categories": 15.6
  },
@@ -236,6 +251,7 @@
   "YOUR LIST TELLS MORE": 0,
   "CAN'T TELL": 100,
   "THE LEADERBOARD TELLS MORE": 0,
+  "yes_but_only_which_ai": 0,
   "covered": 100,
   "categories": 15.6
  },
@@ -251,7 +267,40 @@
   "YOUR LIST TELLS MORE": 12,
   "CAN'T TELL": 88,
   "THE LEADERBOARD TELLS MORE": 0,
+  "yes_but_only_which_ai": 1,
   "covered": 100,
   "categories": 15.7
+ },
+ {
+  "world": "Two kinds of brands, strong, in one category of sixteen",
+  "brands": 14.6,
+  "lists_differ": 20,
+  "points": -4.5,
+  "swaps_won": 46,
+  "points_against_ai_mix": -0.7,
+  "own_in_five": 92,
+  "board_in_five": 91,
+  "YOUR LIST TELLS MORE": 0,
+  "CAN'T TELL": 53,
+  "THE LEADERBOARD TELLS MORE": 47,
+  "yes_but_only_which_ai": 0,
+  "covered": 96,
+  "categories": 15.6
+ },
+ {
+  "world": "Very strong habits of each AI",
+  "brands": 15.2,
+  "lists_differ": 43,
+  "points": 8.0,
+  "swaps_won": 70,
+  "points_against_ai_mix": -2.0,
+  "own_in_five": 94,
+  "board_in_five": 90,
+  "YOUR LIST TELLS MORE": 98,
+  "CAN'T TELL": 2,
+  "THE LEADERBOARD TELLS MORE": 0,
+  "yes_but_only_which_ai": 98,
+  "covered": 96,
+  "categories": 16.0
  }
 ]

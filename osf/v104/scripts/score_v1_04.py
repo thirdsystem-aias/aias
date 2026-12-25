@@ -79,11 +79,18 @@ def over(Z, key):
     return {"mean": m, "low": lo, "high": hi}
 
 
-def beside(Y, Z):
+def without_one(by, word):
+    """{category: the word if that category is left out}, only where the word would be another one"""
+    out = {c: F.word(*F.interval([v for d, v in by.items() if d != c])[1:], len(by) - 1) for c in by}
+    return {c: w for c, w in out.items() if w != word}
+
+
+def beside(Y, Z, res):
     """Printed without a word"""
     flat = [x for z in Z.values() for x in z]
     five = {c: F.cases(*v, n=5) for c, v in Y.items()}
     return {"brands_looked_at_a_split": len(flat) / len(F.SPLITS), "cases": len(flat), "cases_with_two_different_lists": sum(x["points"] is not None for x in flat),
+            "categories_where_the_own_list_is_ahead": sum(v > F.EPS for v in res["by_category"].values()), "word_without_one_category": without_one(res["by_category"], res["word"]),
             "lists_differ": over(Z, "differ"), "swaps_won": over(Z, "won"), "against_each_ais_own_leaderboard_points": over(Z, "points_against_ai_mix"),
             "own_list_in_the_first_five_there": over(Z, "own_in_five"), "leaderboard_in_the_first_five_there": over(Z, "board_in_five"),
             "lists_of_five_points": over(five, "points")}
@@ -96,7 +103,7 @@ def score(rows, usable=None):
     C, left = cubes([r for r in rows if usable is None or r["category"] in usable])
     Y = {c: (y, s) for c, (_, y, s) in C.items()}
     res, Z = F.study(Y)
-    out = {"study": "v1.04", **res, "by_little": bool(res["word"] == "YOUR LIST TELLS MORE" and res["points"] < K.LITTLE - F.EPS), "categories_left_out": left, "beside": beside(Y, Z) if C else None}
+    out = {"study": "v1.04", **res, "by_little": bool(res["word"] == "YOUR LIST TELLS MORE" and res["points"] < K.LITTLE - F.EPS), "categories_left_out": left, "beside": beside(Y, Z, res) if C else None}
     table = []
     for c, z in Z.items():
         name = lambda ii: "|".join(sorted(C[c][0][i].lstrip("~") for i in ii))
@@ -129,7 +136,7 @@ def main():
     if res["word"] == "NO RESULT":
         return print("NO RESULT: v0.80 has none")
     f = lambda v: "none" if v is None else f"{100 * v:.1f}"
-    print(res["word"], "| points between the two names:", f(res["points"]), "(", f(res["low"]), "to", f(res["high"]), ") |", res["categories"], "categories", "| by little" if res["by_little"] else "")
+    print(res["word"], "| points between the two names:", f(res["points"]), "(", f(res["low"]), "to", f(res["high"]), ") |", res["categories"], "categories", "| by little" if res["by_little"] else "", "| only which AI" if res["only_which_ai"] else "")
 
 
 if __name__ == "__main__":

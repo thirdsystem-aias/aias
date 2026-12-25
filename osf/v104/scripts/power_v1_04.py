@@ -32,7 +32,9 @@ WORLDS = [
     ("Every brand has a twin that replaces it", {"twins": -2.0}),
     ("Every brand has a companion", {"twins": 2.0}),
     ("Two kinds of brands, strong, in one category of four", {"kinds": 2.0, "some": 4}),
-    ("Two kinds of brands, strong, in half of the categories", {"kinds": 2.0, "some": 2})]
+    ("Two kinds of brands, strong, in half of the categories", {"kinds": 2.0, "some": 2}),
+    ("Two kinds of brands, strong, in one category of sixteen", {"kinds": 2.0, "some": 16}),
+    ("Very strong habits of each AI", {"habit": 2.0})]
 BRANDS, CATS = 40, 16
 
 
@@ -63,6 +65,7 @@ def main(n):
             r, Z = I.study({c: category(rng, c, **w) for c in range(CATS)})
             z = [x for v in Z.values() for x in v]
             words[r["word"]] += 1
+            words["only"] += r["only_which_ai"]
             left.append(r["points"])
             spans.append((r["low"], r["high"]))
             rows.append((r["categories"], len(z) / 6 / CATS, mean([x["won"] is not None for x in z]), mean([x["won"] for x in z if x["won"] is not None]),
@@ -70,7 +73,7 @@ def main(n):
         a = np.nanmean(rows, axis=0)
         out.append({"world": name, "brands": round(a[1], 1), "lists_differ": round(100 * a[2]), "points": round(100 * mean(left), 1), "swaps_won": round(100 * a[3]), "points_against_ai_mix": round(100 * a[4], 1),
                     "own_in_five": round(100 * a[5]), "board_in_five": round(100 * a[6]), **{k: round(100 * words[k] / n) for k in ("YOUR LIST TELLS MORE", "CAN'T TELL", "THE LEADERBOARD TELLS MORE")},
-                    "covered": round(100 * mean([lo is not None and lo <= mean(left) <= hi for lo, hi in spans])), "categories": round(a[0], 1)})
+                    "yes_but_only_which_ai": round(100 * words["only"] / n), "covered": round(100 * mean([lo is not None and lo <= mean(left) <= hi for lo, hi in spans])), "categories": round(a[0], 1)})
         print(*out[-1].values(), sep=" | ", flush=True)
     if n >= 200:
         (K.PREREG / "power_v1_04.json").write_text(json.dumps(out, indent=1) + "\n")

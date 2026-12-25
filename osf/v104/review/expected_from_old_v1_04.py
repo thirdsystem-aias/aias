@@ -60,9 +60,10 @@ for c, name in CATS.items():
                   100 * np.mean([x["points_against_ai_mix"] for x in v if x["points_against_ai_mix"] is not None]), 100 * np.mean([x["own_in_five"] for x in z]), 100 * np.mean([x["board_in_five"] for x in z])])
     M[c] = np.array(t)
     print(name, *M[c].mean(axis=0).round(1), sep=" | ")
-n, cs = Counter(), list(CATS)
-for _ in range(4000):
-    v = [M[cs[i]][g.integers(30), 2] / 100 for i in g.choice(5, 16, p=g.dirichlet(np.ones(5)))]
-    _, lo, hi = F.interval(v)
-    n[F.word(lo, hi, 16)] += 1
-print({k: round(v / 40) for k, v in n.items()})
+for gone in [None, *CATS]:                                                # all five, and then each one left out
+    n, cs = Counter(), [c for c in CATS if c != gone]
+    for _ in range(4000):
+        v = [M[cs[i]][g.integers(30), 2] / 100 for i in g.choice(len(cs), 16, p=g.dirichlet(np.ones(len(cs))))]
+        _, lo, hi = F.interval(v)
+        n[F.word(lo, hi, 16)] += 1
+    print("without", CATS.get(gone, "none"), "| mean", round(np.mean([M[c][:, 2].mean() for c in cs]), 1), "|", {k: round(v / 40) for k, v in sorted(n.items())})
