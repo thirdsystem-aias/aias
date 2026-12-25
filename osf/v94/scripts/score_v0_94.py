@@ -2,13 +2,14 @@
 
 COMMIT is a commit of branch v0.80 on origin that holds v0.80's codes and its result. The script takes the codes from there, joins the spellings
 as v0.80 does, and writes data/v94_verdicts.json, data/v94_finds.csv and data/v94_favorites.csv. No random draw.
+It refuses if the anchor was written after the first call of v0.80.
 """
 import csv
 import io
 import json
 import subprocess
 import sys
-from collections import Counter, defaultdict
+from datetime import datetime
 
 import numpy as np
 
@@ -20,18 +21,30 @@ def git(*a):
     return subprocess.run(["git", "-C", str(K.ROOT), *a], capture_output=True)
 
 
+def when(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+def anchored_first(anchor_utc, raw):
+    """True if the anchor is older than every call of v0.80. Reads the times and nothing else of the raw file."""
+    t = [when(x) for x in (json.loads(line).get("started_utc") for line in raw.splitlines() if line.strip()) if x]
+    return bool(t) and when(anchor_utc) < min(t)
+
+
 def codes(commit):
-    """v0.80's coded answers at that commit, spellings joined. Refuses a commit that isn't on origin's branch or comes before v0.80's result."""
+    """v0.80's coded answers at that commit, spellings joined, and the categories v0.80 could use. Refuses a commit that isn't on origin's branch or comes before v0.80's result."""
     if git("merge-base", "--is-ancestor", commit, K.BRANCH80).returncode:
         sys.exit("REFUSED: the commit isn't on " + K.BRANCH80)
-    for p in (K.CODED80, K.VERDICT80):
+    for p in (K.CODED80, K.VERDICT80, K.RAW80):
         if git("cat-file", "-e", f"{commit}:{p}").returncode:
             sys.exit(f"REFUSED: {p} isn't there yet. v0.80 is scored first")
+    if not anchored_first(json.loads((K.ANCHOR / "osf_anchor_v0_94.json").read_text())["written_utc"], git("show", f"{commit}:{K.RAW80}").stdout.decode("utf-8")):
+        sys.exit("REFUSED: the anchor isn't older than v0.80's first call, so the study can't use these answers")
     rd = lambda p: list(csv.DictReader(io.StringIO(git("show", f"{commit}:{p}").stdout.decode("utf-8"))))
     joins = {}
     if not git("cat-file", "-e", f"{commit}:{K.JOINS80}").returncode:
         joins = {(r["category"], "~" + r["name"].lstrip("~")): r["brand"] for r in rd(K.JOINS80)}
-    return [{**r, "brands": [b for b in dict.fromkeys(joins.get((r["category"], x), x) for x in r["brands"].split("|") if x) if b]} for r in rd(K.CODED80)]
+    return [{**r, "brands": [b for b in dict.fromkeys(joins.get((r["category"], x), x) for x in r["brands"].split("|") if x) if b]} for r in rd(K.CODED80)], json.loads(git("show", f"{commit}:{K.VERDICT80}").stdout)["usable_categories"]
 
 
 def cubes(rows):
@@ -65,25 +78,29 @@ def beside(C, found):
     own = {k: {K.SETS.index(s) for s in K.OWN[m]} for k, m in enumerate(K.AIS)}
     out = {"finds": len(flat), "still_10_points_ahead": mean([x[5] >= K.BAR - F.EPS for x in flat]), "still_ahead_at_all": mean([x[5] > F.EPS for x in flat]),
            "average_lead_when_found": mean([x[4] for x in flat]),
-           "by_ai": {m: {"finds": sum(x[2] == k for x in flat), "lead_left": mean([x[5] for x in flat if x[2] == k])} for k, m in enumerate(K.AIS)}}
+           "different_brands_found": len({x[:3] for x in flat}), "against_the_average_of_the_two_others": mean([x[7] for x in flat]),
+           "by_ai": {m: {"finds": sum(x[2] == k for x in flat), "lead_left": mean([x[5] for x in flat if x[2] == k]), "higher_in_its_own_order": mean([x[6] for x in flat if x[2] == k])} for k, m in enumerate(K.AIS)}}
     clean = [x for x in flat if not own[x[2]] & set(F.SPLITS[x[3]][1])]
     out["tested_without_the_makers_own_questions"] = {"finds": len(clean), "lead_left": mean([x[5] for x in clean])}
     narrow = {}
     for k, m in enumerate(K.AIS):
         d = {c: np.sort(y[:, :, k].sum(axis=1))[::-1] for c, (_, y, _) in C.items()}
+        d = {c: v for c, v in d.items() if v.sum()}
         narrow[m] = {"different_brands_average": mean([int((v > 0).sum()) for v in d.values()]), "share_of_names_to_its_five_most_named": mean([v[:5].sum() / v.sum() for v in d.values()])}
     out["how_narrow"] = narrow
     return out
 
 
 def favorites(C):
-    """By name, over all 48 questions: 20 points or more ahead of both others, and ahead in each of the four question sets"""
+    """By name, over all 48 questions: 20 points or more ahead of both others, and ahead in each of the four question sets. The same for behind"""
     out = []
     for c, (names, y, s) in C.items():
-        l, each, p = F.lead(F.share(y, s, range(4))), np.stack([F.lead(F.share(y, s, [a])) for a in range(4)]), F.share(y, s, range(4))
-        for i, m in zip(*np.nonzero((l >= K.FIND - F.EPS) & (each > F.EPS).all(axis=0))):
-            out.append({"category": c, "brand": names[i].lstrip("~"), "ai": K.AIS[m], "lead": round(100 * l[i, m], 1), **{a: round(100 * p[i, k], 1) for k, a in enumerate(K.AIS)}})
-    return sorted(out, key=lambda r: (r["ai"], r["category"], -r["lead"], r["brand"]))
+        p = F.share(y, s, range(4))
+        for side, gap in (("ahead", F.lead), ("behind", F.behind)):
+            l, each = gap(p), np.stack([gap(F.share(y, s, [a])) for a in range(4)])
+            for i, m in zip(*np.nonzero((l >= K.FIND - F.EPS) & (each > F.EPS).all(axis=0))):
+                out.append({"side": side, "category": c, "brand": names[i].lstrip("~"), "ai": K.AIS[m], "points": round(100 * l[i, m], 1), **{a: round(100 * p[i, k], 1) for k, a in enumerate(K.AIS)}})
+    return sorted(out, key=lambda r: (r["side"], r["ai"], r["category"], -r["points"], r["brand"]))
 
 
 def expected(C):
@@ -98,12 +115,17 @@ def expected(C):
     return out
 
 
-def score(rows):
-    C, left = cubes(rows)
-    res, found = F.study({c: (y, s) for c, (_, y, s) in C.items()})
+def score(rows, usable=None):
+    """usable: the categories that v0.80 could use. With fewer than 14, v0.80 has no result and neither does this study"""
+    if usable is not None and len(usable) < K.MIN_USABLE80:
+        return {"study": "v0.94", "word": "NO RESULT", "usable_categories_of_v0.80": len(usable)}, [], []
+    C, left = cubes([r for r in rows if usable is None or r["category"] in usable])
+    res, found, back = F.study({c: (y, s) for c, (_, y, s) in C.items()})
     out = {"study": "v0.94", **res, "categories_left_out": left, "beside": beside(C, found) if C else None, "expected_from_v0.75": expected(C)}
-    table = [{"category": c, "brand": C[c][0][i].lstrip("~"), "ai": K.AIS[m], "found_in": "+".join(K.SETS[a] for a in F.SPLITS[k][0]), "lead_found": round(a, 6), "lead_left": round(b, 6)}
-             for c, f in found.items() for i, m, k, a, b in f]
+    gaps = [x[4] for f in back.values() for x in f]
+    res["behind"].update(still_10_points_behind=mean([v >= K.BAR - F.EPS for v in gaps]), still_behind_at_all=mean([v > F.EPS for v in gaps]))
+    table = [{"side": side, "category": c, "brand": C[c][0][i].lstrip("~"), "ai": K.AIS[m], "found_in": "+".join(K.SETS[a] for a in F.SPLITS[k][0]), "points_found": round(100 * a, 4), "points_left": round(100 * b, 4), "higher_in_own_order": o}
+             for side, G in (("ahead", found), ("behind", back)) for c, f in G.items() for i, m, k, a, b, o, _ in f]
     return out, table, favorites(C)
 
 
@@ -122,13 +144,17 @@ def main():
     if (K.DATA / "v94_verdicts.json").exists():
         sys.exit("REFUSED: scored already")
     commit = git("rev-parse", "--verify", sys.argv[1] + "^{commit}").stdout.decode().strip()
-    res, table, fav = score(codes(commit))
+    res, table, fav = score(*codes(commit))
     K.DATA.mkdir(exist_ok=True)
-    write("v94_finds.csv", table, ["category", "brand", "ai", "found_in", "lead_found", "lead_left"])
-    write("v94_favorites.csv", fav, ["category", "brand", "ai", "lead", *K.AIS])
-    (K.DATA / "v94_verdicts.json").write_text(json.dumps({**res, "lock_commit": lock, "v0.80_commit": commit}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    write("v94_finds.csv", table, ["side", "category", "brand", "ai", "found_in", "points_found", "points_left", "higher_in_own_order"])
+    write("v94_favorites.csv", fav, ["side", "category", "brand", "ai", "points", *K.AIS])
+    (K.DATA / "v94_verdicts.json").write_text(json.dumps({**res, "lock_commit": lock, "v0.80_commit": commit}, indent=1, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
     f = lambda v: "none" if v is None else f"{100 * v:.1f}"
-    print(res["word"], "| lead left:", f(res["lead_left"]), "points (", f(res["low"]), "to", f(res["high"]), ") |", res["categories"], "categories |", len(fav), "favorites by name")
+    if res["word"] == "NO RESULT":
+        return print("NO RESULT: v0.80 has none")
+    print(res["word"], "| lead left:", f(res["lead_left"]), "points (", f(res["low"]), "to", f(res["high"]), ") |", res["categories"], "categories | may be called favorites:", res["own_order"]["may_be_called_favorites"])
+    b = res["behind"]
+    print("behind:", b["word"], "| gap left:", f(b["gap_left"]), "points (", f(b["low"]), "to", f(b["high"]), ") |", b["categories"], "categories")
 
 
 if __name__ == "__main__":

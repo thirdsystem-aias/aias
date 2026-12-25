@@ -3,11 +3,13 @@
 y      array brand x question x AI, 1 if the answer names the brand
 sets   array question -> 0 to 3, who wrote it
 lead   the AI's share of answers that name the brand, less the higher share of the two other AIs
+behind the lower share of the two others, less the AI's share
+place  the brand's place in one AI's own order: 1 + the brands named more often + half of the others named as often
 """
 from itertools import combinations
 
 import numpy as np
-from scipy.stats import t as student
+from scipy.stats import rankdata, t as student
 
 import config_v0_94 as K
 
@@ -24,12 +26,24 @@ def lead(p):
     return np.stack([p[:, m] - np.delete(p, m, axis=1).max(axis=1) for m in range(p.shape[1])], axis=1)
 
 
-def finds(y, sets):
-    """[(brand, AI, split, lead where it was found, lead in the other two sets)]"""
+def behind(p):
+    return np.stack([np.delete(p, m, axis=1).min(axis=1) - p[:, m] for m in range(p.shape[1])], axis=1)
+
+
+def ahead_in_order(p):
+    """1 where the AI places the brand higher in its own order than both others do in theirs. An AI that keeps to famous names has the same order as the
+    others and a steeper one, so it passes this no more often than by luck, about one time in three."""
+    place = np.stack([rankdata(-np.round(p[:, m], 9)) for m in range(p.shape[1])], axis=1)
+    return np.stack([place[:, m] < np.delete(place, m, axis=1).min(axis=1) for m in range(p.shape[1])], axis=1)
+
+
+def finds(y, sets, gap=lead):
+    """[(brand, AI, split, gap where it was found, gap in the other two sets, higher in the AI's own order there, distance to the average of the two others there)]"""
     out = []
     for k, (a, b) in enumerate(SPLITS):
-        found, test = lead(share(y, sets, a)), lead(share(y, sets, b))
-        out += [(int(i), int(m), k, float(found[i, m]), float(test[i, m])) for i, m in zip(*np.nonzero(found >= K.FIND - EPS))]
+        q = share(y, sets, b)
+        found, test, order = gap(share(y, sets, a)), gap(q), ahead_in_order(q)
+        out += [(int(i), int(m), k, float(found[i, m]), float(test[i, m]), int(order[i, m]), float(1.5 * q[i, m] - q[i].sum() / 2)) for i, m in zip(*np.nonzero(found >= K.FIND - EPS))]
     return out
 
 
@@ -48,8 +62,14 @@ def word(lo, hi, n):
 
 
 def study(Y):
-    """Y: {category: (y, sets)} -> main figure, word, and the finds"""
-    F = {c: finds(*v) for c, v in Y.items()}
-    by = {c: float(np.mean([x[4] for x in f])) for c, f in F.items() if len(f) >= K.MIN_FINDS}
+    """Y: {category: (y, sets)} -> the main figure and its word, the rule for the name "favorite", the other side, and the finds of both"""
+    F, B = {c: finds(*v) for c, v in Y.items()}, {c: finds(*v, behind) for c, v in Y.items()}
+    average = lambda G, at: {c: float(np.mean([x[at] for x in f])) for c, f in G.items() if len(f) >= K.MIN_FINDS}
+    by, own, back = average(F, 4), average(F, 5), average(B, 4)
     m, lo, hi = interval(list(by.values()))
-    return {"lead_left": m, "low": lo, "high": hi, "categories": len(by), "by_category": by, "word": word(lo, hi, len(by))}, F
+    o, olo, ohi = interval(list(own.values()))
+    b, blo, bhi = interval(list(back.values()))
+    w = word(lo, hi, len(by))
+    return {"lead_left": m, "low": lo, "high": hi, "categories": len(by), "by_category": by, "word": w,
+            "own_order": {"share": o, "low": olo, "high": ohi, "may_be_called_favorites": bool(w == "THEY REPEAT" and olo > K.OWN_ORDER + EPS)},
+            "behind": {"gap_left": b, "low": blo, "high": bhi, "categories": len(back), "by_category": back, "finds": sum(map(len, B.values())), "word": word(blo, bhi, len(back))}}, F, B

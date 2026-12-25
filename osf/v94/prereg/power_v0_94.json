@@ -7,7 +7,14 @@
   "tip_right": 7,
   "THEY REPEAT": 0,
   "CAN'T TELL": 3,
-  "THEY DON'T REPEAT": 97
+  "THEY DON'T REPEAT": 97,
+  "higher_in_own_order": 26,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "CAN'T TELL": 59,
+   "THEY DON'T REPEAT": 41
+  },
+  "covered": 95
  },
  {
   "world": "Only fame, more luck",
@@ -17,7 +24,14 @@
   "tip_right": 7,
   "THEY REPEAT": 0,
   "CAN'T TELL": 0,
-  "THEY DON'T REPEAT": 100
+  "THEY DON'T REPEAT": 100,
+  "higher_in_own_order": 29,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "THEY DON'T REPEAT": 51,
+   "CAN'T TELL": 49
+  },
+  "covered": 97
  },
  {
   "world": "Habits that change with the writer of the questions",
@@ -27,7 +41,13 @@
   "tip_right": 15,
   "THEY REPEAT": 0,
   "CAN'T TELL": 0,
-  "THEY DON'T REPEAT": 100
+  "THEY DON'T REPEAT": 100,
+  "higher_in_own_order": 29,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "THEY DON'T REPEAT": 100
+  },
+  "covered": 94
  },
  {
   "world": "Weak habits on every brand",
@@ -37,7 +57,14 @@
   "tip_right": 42,
   "THEY REPEAT": 0,
   "CAN'T TELL": 63,
-  "THEY DON'T REPEAT": 37
+  "THEY DON'T REPEAT": 37,
+  "higher_in_own_order": 59,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "CAN'T TELL": 59,
+   "THEY DON'T REPEAT": 41
+  },
+  "covered": 92
  },
  {
   "world": "Middling habits on every brand",
@@ -47,7 +74,14 @@
   "tip_right": 66,
   "THEY REPEAT": 98,
   "CAN'T TELL": 2,
-  "THEY DON'T REPEAT": 0
+  "THEY DON'T REPEAT": 0,
+  "higher_in_own_order": 78,
+  "may_be_called_favorites": 98,
+  "behind": {
+   "THEY REPEAT": 62,
+   "CAN'T TELL": 38
+  },
+  "covered": 95
  },
  {
   "world": "Strong habits on every brand",
@@ -57,7 +91,13 @@
   "tip_right": 81,
   "THEY REPEAT": 100,
   "CAN'T TELL": 0,
-  "THEY DON'T REPEAT": 0
+  "THEY DON'T REPEAT": 0,
+  "higher_in_own_order": 90,
+  "may_be_called_favorites": 100,
+  "behind": {
+   "THEY REPEAT": 100
+  },
+  "covered": 94
  },
  {
   "world": "Middling habits, half of them tied to the writer",
@@ -67,7 +107,14 @@
   "tip_right": 40,
   "THEY REPEAT": 0,
   "CAN'T TELL": 35,
-  "THEY DON'T REPEAT": 65
+  "THEY DON'T REPEAT": 65,
+  "higher_in_own_order": 56,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "THEY DON'T REPEAT": 63,
+   "CAN'T TELL": 37
+  },
+  "covered": 97
  },
  {
   "world": "Few brands with a strong habit",
@@ -77,7 +124,15 @@
   "tip_right": 66,
   "THEY REPEAT": 79,
   "CAN'T TELL": 21,
-  "THEY DON'T REPEAT": 0
+  "THEY DON'T REPEAT": 0,
+  "higher_in_own_order": 69,
+  "may_be_called_favorites": 69,
+  "behind": {
+   "CAN'T TELL": 88,
+   "THEY DON'T REPEAT": 12,
+   "THEY REPEAT": 0
+  },
+  "covered": 95
  },
  {
   "world": "No habits, one AI answers with more luck",
@@ -87,7 +142,14 @@
   "tip_right": 15,
   "THEY REPEAT": 0,
   "CAN'T TELL": 0,
-  "THEY DON'T REPEAT": 100
+  "THEY DON'T REPEAT": 100,
+  "higher_in_own_order": 31,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "THEY REPEAT": 100,
+   "CAN'T TELL": 0
+  },
+  "covered": 98
  },
  {
   "world": "No habits, one AI keeps to the famous",
@@ -97,6 +159,64 @@
   "tip_right": 68,
   "THEY REPEAT": 94,
   "CAN'T TELL": 6,
-  "THEY DON'T REPEAT": 0
+  "THEY DON'T REPEAT": 0,
+  "higher_in_own_order": 24,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "THEY DON'T REPEAT": 98,
+   "CAN'T TELL": 2
+  },
+  "covered": 96
+ },
+ {
+  "world": "No habits, one AI keeps to the famous even more",
+  "finds_a_category_and_split": 4.49,
+  "categories": 16.0,
+  "lead_left_points": 30.5,
+  "tip_right": 84,
+  "THEY REPEAT": 100,
+  "CAN'T TELL": 0,
+  "THEY DON'T REPEAT": 0,
+  "higher_in_own_order": 33,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "THEY DON'T REPEAT": 100,
+   "CAN'T TELL": 0
+  },
+  "covered": 97
+ },
+ {
+  "world": "No habits, one AI looks past the famous",
+  "finds_a_category_and_split": 1.06,
+  "categories": 14.6,
+  "lead_left_points": -2.1,
+  "tip_right": 12,
+  "THEY REPEAT": 0,
+  "CAN'T TELL": 0,
+  "THEY DON'T REPEAT": 100,
+  "higher_in_own_order": 27,
+  "may_be_called_favorites": 0,
+  "behind": {
+   "CAN'T TELL": 38,
+   "THEY REPEAT": 62
+  },
+  "covered": 96
+ },
+ {
+  "world": "Strong habits in half of the categories, only fame in the others",
+  "finds_a_category_and_split": 4.45,
+  "categories": 13.2,
+  "lead_left_points": 15.3,
+  "tip_right": 76,
+  "THEY REPEAT": 7,
+  "CAN'T TELL": 93,
+  "THEY DON'T REPEAT": 0,
+  "higher_in_own_order": 66,
+  "may_be_called_favorites": 6,
+  "behind": {
+   "CAN'T TELL": 84,
+   "THEY REPEAT": 16
+  },
+  "covered": 100
  }
 ]
