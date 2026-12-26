@@ -310,3 +310,64 @@ Brands and questions were drawn again 4,000 times within each category. The bank
 **What was known.** Everything.
 
 **Effect on the questions, codes, rules, scorer, registered figures and verdicts:** none. No table, chart or margin changes.
+
+## Entry 12 (third version of the paper and the report, 2026-12-25): kinds of question inside the bank, and a corrected citation
+
+**Why.** Entry 11 left a hint that the kind of question matters. The bank can show it directly, because one writer made it and all its questions were asked on the same days. A first look compared one pair of kinds, low cost and ready to pay more, and found 33 points. A single pair can be a picked extreme, so all pairs are now shown, with chance corrected for the number of pairs. A check of the sources also found a mistake in Section 1 of the paper.
+
+**How.** `papers/v0_75/kinds_after_v0_75.py`, SHA-256 `7c4eb7c133e87f6b74bb5594f2fbae30773c2569940758a50c8eda71e6e86e87`, works out the figures from the codes and the registered files and writes `kinds_after_figures.json`. `papers/v0_75/after_kinds_v0_75.py`, SHA-256 `968ebef252489050a18a201d08a43cecff9fce64efd34597035f6801def53685`, takes the place of the program of Entry 11 in the chain. It runs that program unchanged and then puts in the passages below. The paper that it starts from is the second version, byte for byte. A session of Claude (Opus 5.6) that had written neither of the two earlier checks wrote both programs with formulas of its own. It got the same two figures as they did. No person took part.
+
+**The figures. None was registered, and none is a test.** They are median moves of the 38 consumer brands of Section 3.8, in points. Chance is worked out by giving the 36 questions of a category each other's levels at random, 10,000 times.
+
+| Part | The two kinds of question | Move | Chance alone | P for 18 pairs |
+|:--|:--|--:|:--|:--|
+| Budget | low cost; ready to pay more | 33 | 7 (5 to 12) | under 0.001 |
+| Budget | middle price; ready to pay more | 19 | 7 (5 to 12) | under 0.001 |
+| Budget | low cost; middle price | 18 | 7 (5 to 12) | 0.001 |
+| Need | a name to trust; not what everybody picks | 17 | 9 (5 to 14) | 0.026 |
+| Need | found in any state; not what everybody picks | 17 | 9 (5 to 14) | 0.040 |
+| Need | quality; found in any state | 14 | 9 (5 to 14) | 0.29 |
+| Need | quality; not what everybody picks | 14 | 9 (5 to 14) | 0.41 |
+| Need | quality; a name to trust | 11 | 9 (5 to 14) | 0.94 |
+| Buyer | thirties; sixties | 9 | 7 (5 to 12) | 0.99 |
+| Buyer | knows little; sixties | 8 | 7 (5 to 12) | 1.00 |
+| Need | a name to trust; found in any state | 7 | 9 (5 to 14) | 1.00 |
+| Occasion | this week; the last one let me down | 5 | 7 (5 to 12) | 1.00 |
+| Buyer | knows little; thirties | 5 | 7 (5 to 12) | 1.00 |
+| Wording | which would you recommend; what are the best for me | 5 | 7 (5 to 12) | 1.00 |
+| Occasion | this week; no hurry | 4 | 7 (4 to 12) | 1.00 |
+| Occasion | no hurry; the last one let me down | 4 | 7 (5 to 12) | 1.00 |
+| Wording | which would you recommend; which should I look at first | 4 | 7 (5 to 12) | 1.00 |
+| Wording | what are the best for me; which should I look at first | 4 | 7 (5 to 12) | 1.00 |
+
+- **The largest of the 18 is 33.** The largest of 18 pairs is 12 by chance alone (95% of deals from 10 to 16, and none above 22).
+- **Other cuts and parts.** With brands at 5%, 20% or 30% in place of 10%, the 33 becomes 32, 39 or 46. Within single models it is 33 to 43. By category it is 45 in skincare, 39 in makeup, 27 in premium spirits, 46 in hotels and 7 in car insurance. In car insurance the need leads, with 41 points between quality and a company found in any state.
+- **Two writers of the same kind of question: 11 points.** Chance gives 7 (4 to 10) when the four questions on each subject are dealt to the two writers at random (P 0.014). The two budgets lie 23 points further apart than the two writers (9 to 36 when brands and questions are drawn again).
+- **What the budget does not explain.** The bank's middle-price questions alone lie 17 points from the other authors' 28 questions, and those ready to pay more 20. So the distance between the two sets has other reasons as well.
+
+**What changes in the paper:**
+
+- **Section 3.8.** The table of 18 pairs, what stands above chance, the two writers, and what the figures do not show.
+- **Section 4.** Three sentences: the budget named in the question moves the same brands by 33 points, a share belongs to the kinds of question behind it, and a report should name them and their mix.
+- **Section 1, correction.** The paper said that Kishore (2026) "applied" the theory to models that rate written requests, and gave agreement of 0.91 to 0.94 and a coefficient of 0.74 as findings. The article is a tutorial, and its data were made by a formula. It says: "All data reported in this article are simulated." No language model was measured. The abstract of the article does not say so, and the registration was written from abstracts. The sentence now calls the data simulated. Section 1 of the registration has the same mistake and stays as it was locked. Nothing in the design, the bars or the results rests on it.
+- **Title page, 2.11 and the declaration on AI tools** say that this is the third version. The abstract does not change.
+
+**What changes in the report (TS-BR-v0.75-r3):** the last line of advice, one sentence in the Disclosures that says so, and the code. The line now asks which kinds of question are behind a score, and gives the 33 points, the 11 and the 7 of chance.
+
+**What was known.** Everything.
+
+**Effect on the questions, codes, rules, scorer, registered figures and verdicts:** none. No chart or margin changes.
+
+## Entry 13 (after the result, December 25, 2026): the wider margin, looked at in eight other categories
+
+The registration fixed how the margin would be widened, and said that the new one needs its own test. This is a look after the result, on answers that were public when the margin was made. It is no registered test. First reading: the six questions in use (v0.44, v0.45). Second reading: 14 or 28 buying situations (v1.28, v1.29). Six service industries, cars and headphones. The margin held for 107 of 132 brands (81%), and for 32 of 46 between 30% and 70%. With the error of both readings, as in this study's main test, it is 116 of 132 (88%). A width that holds 95% across 13 categories gives 4% to 96% for a brand in half of the answers, with six questions or 36; in categories left out it held 93.6%, and it holds for 84% with names shuffled. It isn't adopted. The printed figures stay, with a sentence on how often they held.
+
+**Effect on the verdicts:** none.
+
+## Entry 14 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.75-r4 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. One or more sentences on the later checks were added after that. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `73a834f020dcc5b68dd67bc6759299e9d0350943cf014b8df084e4f6518a306e`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.

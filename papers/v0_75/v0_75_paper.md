@@ -50,7 +50,7 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 Pre-registration: \texttt{v0.75-prereg-r1} (commit \texttt{afc031eb}), locked on 23 December 2026\\
 Collected on 24 December 2026 to 25 December 2026 (UTC)\\[16pt]
 
-Working paper, second version, 25 December 2026
+Working paper, third version, 25 December 2026
 
 \end{center}
 \end{titlepage}
@@ -67,7 +67,7 @@ Companies now report how often AI models name a brand. The figure depends on the
 
 A brand manager is told that AI assistants name her brand in 38% of answers and her rival in 52%. She wants to know whether that is a difference. The figures rest on six questions that somebody wrote. Another six would have given other figures, and the report does not say how different they might have been.
 
-The problem has a long history in testing. A pupil's mark depends on the questions in the exam and on the examiner. Generalizability theory splits the error of a score by its sources and says how much each one contributes (Brennan, 2001). The approach has begun to reach language models. Kishore (2026) applied it to models that rate written requests. Repeated runs agreed at 0.91 to 0.94, while the coefficient over all sources of error was 0.74. Messing (2026) found that standard errors which leave out the choice of prompt and of judge model were 53% to 70% too small in two applications.
+The problem has a long history in testing. A pupil's mark depends on the questions in the exam and on the examiner. Generalizability theory splits the error of a score by its sources and says how much each one contributes (Brennan, 2001). The approach has begun to reach language models. Kishore (2026) explains it for models that rate written requests, in a tutorial with simulated data. In that made-up example repeated runs agree at 0.91 to 0.94, while the coefficient over all sources of error is 0.74. Messing (2026) found that standard errors which leave out the choice of prompt and of judge model were 53% to 70% too small in two applications.
 
 Work on AI answers about brands points the same way. Jack et al. (2026) put the same buying questions to models in several wordings, with web search on. Lists of brands overlapped by 0.50 to 0.61 when a question was repeated and by 0.14 to 0.29 when it was reworded. They conclude that counts over a fixed set of prompts are an unstable measure of visibility. Sielinski (2026) treats shares of citations in AI search as sample estimates and finds many differences between sites inside the noise. Schulte et al. (2026) ask for repeated measurement over runs, prompts and time. Malthouse et al. (2026) report two brands that plain questions never brought up and that appeared when a question gave a cue.
 
@@ -167,7 +167,7 @@ An answer that declines counts as naming nobody. A question counts if every mode
 
 ## 2.11 Order of events
 
-The registration, the questions, the brands and the code were locked at a public tag on 23 December 2026, before any model was asked. An independent review by another session of the same AI model had changed the tests before the lock, and the registration lists the changes. The answers were collected on 24 December 2026 to 25 December 2026 (UTC), over 28 hours, at a cost of \$66.55. The first request left at 00:01 and the last answer came at 04:04 (UTC). On the first day Google refused a part of the calls to Gemini 4 Carbon, because the author's project had reached its spending limit. Those answers came some hours later than the others of that day. The scorer ran once. The text of this paper was written for every registered outcome before any answer existed. Some sentences were corrected on December 23 and 24, 2026, after the collection had begun and before any answer was read or scored. The study's log of deviations lists them. What this paper says about answers without a listed brand in premium spirits, and about names in unusual capitals other than NARS and Rhode, was added after the coding and before the scoring. Section 3.8, the two sentences of the abstract that rest on it, what Section 3.4 says about single models, skincare and makeup, and the paragraphs of Section 4 on the six questions and on earlier studies were written after the result. Another session of the same model then checked every number and corrected some sentences (`DEVIATIONS.md`, Entry 10). This second version adds five outside studies to Section 1, and a post hoc check on the kind of question to Section 4 with a change to Section 6 (Entry 11). A script chose among the versions from the scorer's file and filled in the numbers.
+The registration, the questions, the brands and the code were locked at a public tag on 23 December 2026, before any model was asked. An independent review by another session of the same AI model had changed the tests before the lock, and the registration lists the changes. The answers were collected on 24 December 2026 to 25 December 2026 (UTC), over 28 hours, at a cost of \$66.55. The first request left at 00:01 and the last answer came at 04:04 (UTC). On the first day Google refused a part of the calls to Gemini 4 Carbon, because the author's project had reached its spending limit. Those answers came some hours later than the others of that day. The scorer ran once. The text of this paper was written for every registered outcome before any answer existed. Some sentences were corrected on December 23 and 24, 2026, after the collection had begun and before any answer was read or scored. The study's log of deviations lists them. What this paper says about answers without a listed brand in premium spirits, and about names in unusual capitals other than NARS and Rhode, was added after the coding and before the scoring. Section 3.8, the two sentences of the abstract that rest on it, what Section 3.4 says about single models, skincare and makeup, and the paragraphs of Section 4 on the six questions and on earlier studies were written after the result. Another session of the same model then checked every number and corrected some sentences (`DEVIATIONS.md`, Entry 10). This second version adds five outside studies to Section 1, and a post hoc check on the kind of question to Section 4 with a change to Section 6 (Entry 11). This third version adds the comparison of all kinds of question in the bank to Sections 3.8 and 4, and corrects the sentence on Kishore (2026) in Section 1 (Entry 12). A script chose among the versions from the scorer's file and filled in the numbers.
 
 # 3. Results
 
@@ -299,6 +299,43 @@ Table: Rank agreement with the bank. Post hoc.
 
 In skincare, makeup and car insurance the explanation fits. The first half agrees with the bank as closely as three of its own questions do, or nearly, and the second half agrees less. In hotels both halves agree with it. In premium spirits the explanation is not enough. There the first half, which asks about critics, competitions and bartenders, does not agree with the bank either, though it agrees with the other authors' questions at 0.69. The bank names a budget in every question. None of the 18 questions in use in these three categories does, and only 3 of the other authors' 84. That could be a reason, and it was not tested. Another possible reason is that a quarter of the bank asks for something "that isn't what everybody else picks". It explains little. Without those nine questions a category, the margin holds for 62% of 65 brands, and the six agree with the rest of the bank at 0.31.
 
+**Kinds of question inside the bank (added in the third version).** The bank has one writer, and all its questions were asked on the same days. So it can show how far a brand moves when only the kind of question changes. Its five parts have 16 levels, which make 18 pairs of levels of one part. The table lists all 18, so that none is picked. Each row compares the 9 or 12 questions a category of one level with those of the other, for the same 38 brands.
+
+Chance alone was worked out by giving the 36 questions of a category each other's levels at random, 10,000 times. The column shows the median of these deals and the range of 95% of them. The effects of all five parts are in these deals, so small effects are judged strictly. The last column allows for a look at 18 pairs. It says how often the pair that stands out most in a deal stands out as much as this one.
+
+Table: The median move of a brand between two kinds of question of the bank, in points. Post hoc, 38 brands.
+
+| Part | The two kinds of question | Move | Chance alone | P for 18 pairs |
+|:----------|:------------------------------------------------------------|---:|:-----------|:-----------|
+| Budget | low cost; ready to pay more | 33 | 7 (5 to 12) | under 0.001 |
+| Budget | middle price; ready to pay more | 19 | 7 (5 to 12) | under 0.001 |
+| Budget | low cost; middle price | 18 | 7 (5 to 12) | 0.001 |
+| Need | a name to trust; not what everybody picks | 17 | 9 (5 to 14) | 0.026 |
+| Need | found in any state; not what everybody picks | 17 | 9 (5 to 14) | 0.040 |
+| Need | quality; found in any state | 14 | 9 (5 to 14) | 0.29 |
+| Need | quality; not what everybody picks | 14 | 9 (5 to 14) | 0.41 |
+| Need | quality; a name to trust | 11 | 9 (5 to 14) | 0.94 |
+| Buyer | thirties; sixties | 9 | 7 (5 to 12) | 0.99 |
+| Buyer | knows little; sixties | 8 | 7 (5 to 12) | 1.00 |
+| Need | a name to trust; found in any state | 7 | 9 (5 to 14) | 1.00 |
+| Occasion | this week; the last one let me down | 5 | 7 (5 to 12) | 1.00 |
+| Buyer | knows little; thirties | 5 | 7 (5 to 12) | 1.00 |
+| Wording | which would you recommend; what are the best for me | 5 | 7 (5 to 12) | 1.00 |
+| Occasion | this week; no hurry | 4 | 7 (4 to 12) | 1.00 |
+| Occasion | no hurry; the last one let me down | 4 | 7 (5 to 12) | 1.00 |
+| Wording | which would you recommend; which should I look at first | 4 | 7 (5 to 12) | 1.00 |
+| Wording | what are the best for me; which should I look at first | 4 | 7 (5 to 12) | 1.00 |
+
+The budget moves brands most. Between questions that want to keep the cost low and questions ready to pay more, the median move is 33 points. This is the largest of the 18, and the largest of 18 pairs is 12 points by chance alone (10 to 16). No deal in 10,000 went above 22. The figure does not hang on the cut: with 5%, 20% or 30% in place of 10% it is 32, 39 or 46. Within single models it is 33 to 43. The other two pairs of budgets stand above chance as well, and so do two of the six pairs of needs, both with the need for something "that isn't what everybody else picks". The occasion and the wording show nothing above chance. The three kinds of buyer do not either on this yardstick. With the budget's and the need's share taken out, buyers in their thirties and in their sixties differ by 9 points, where chance gives 5 (P 0.02, for the nine pairs that are left).
+
+The direction is what a buyer would expect. e.l.f. Cosmetics is named in 91% of the answers to low-cost questions and in 1% when the buyer is ready to pay more. For SkinCeuticals the figures are 1% and 67%. So this is no error of the models. It shows how much of a brand's share belongs to the budget named in the question.
+
+The budget does not lead everywhere. By category the same comparison gives 45 points in skincare, 39 in makeup, 27 in premium spirits and 46 in hotels, and only 7 in car insurance. There the need moves brands most: 41 points between quality and a company found in any state. (In the two services the brands are those in 10% or more of the bank's answers.)
+
+**Two writers of the same kind of question.** The two other authors had each written two questions on the same seven subjects a category. Their sets lie 11 points apart in the median. Chance alone gives 7 (4 to 10) when the questions on each subject are dealt to the two at random (P 0.014). So these two writers differ by a little more than chance. The move between the two budgets is larger by 23 points (9 to 36 when brands and questions are drawn again). With the part that chance explains taken out, the typical size (root mean square) is 42 points for the two budgets and 15 for the two writers.
+
+**What these two figures do not show.** They compare one contrast of kinds with one pair of writers. Both writers are AI models that followed the same rules, and people could differ more. Nor does the budget alone explain why the bank and the other authors' questions differ. Set beside those 28, the bank's low-cost questions alone are 32 points away, its middle-price questions 17 and those ready to pay more 20.
+
 **Single brands.** For 30 of the 113 brands in the appendix, the rate under the six in use differs from the bank's by more than the choice of questions explains. Chance would give about 6.
 
 # 4. Discussion
@@ -313,7 +350,7 @@ For the six questions in use, hotels and car insurance stay open. A test with 41
 
 That six questions order brands reliably was expected. It should not be read as precision. A reliable order and a wide margin occur together when brands lie far apart.
 
-For practice, a report should print the widened margin beside every rate, name the author of its questions and publish them. Two brands inside the smallest gap should be shown as level. Questions of another kind, and by another author, may help more than further questions of the same kind by the same one. A check added in the second version, post hoc and no test, hints that the kind of question may matter as much as its author, or more: for the 38 brands of Section 3.8, the two other authors, who wrote situations under the same rules, lie 11 points apart in the median, and the bank lies 16 points from the first and 25 from the second. For the first author the difference is not firm (5.5 points, 95% interval −7 to 16) and runs the other way in skincare, and the bank was also asked on other days. Six questions give a usable order among questions of the same kind. This study does not show that the order holds for another kind.
+For practice, a report should print the widened margin beside every rate, name the author of its questions and publish them. Two brands inside the smallest gap should be shown as level. Questions of another kind, and by another author, may help more than further questions of the same kind by the same one. A check added in the second version, post hoc and no test, hints that the kind of question may matter as much as its author, or more: for the 38 brands of Section 3.8, the two other authors, who wrote situations under the same rules, lie 11 points apart in the median, and the bank lies 16 points from the first and 25 from the second. For the first author the difference is not firm (5.5 points, 95% interval −7 to 16) and runs the other way in skincare, and the bank was also asked on other days. The third version adds a firmer figure from inside the bank, with one writer and the same days. The budget named in the question moves the same brands by 33 points in the median (Section 3.8, post hoc). A share of answers belongs to the kinds of question behind it, and a report should name them and their mix. Six questions give a usable order among questions of the same kind. This study does not show that the order holds for another kind.
 
 No verdict of an earlier study changes. Scores printed before this study carried no margin of this kind, and they describe the six questions that were asked. With the widened margin, most differences between two brands in them should be read as level. In the answers to the six questions in this study, the share of pairs that the margin sets apart is 35% in skincare, 30% in makeup, 2% in premium spirits, 47% in hotels and 38% in car insurance (worked out after the result, over pairs with at least one brand named). Results that ask the same questions again, over weeks or on newer models, are not touched by this.
 
@@ -367,7 +404,7 @@ Not applicable; no human subjects. No brand was contacted. Brand names identify 
 
 ## Use of AI tools {-}
 
-Anthropic's Claude (Claude Opus 5.6) proposed the study and wrote the registration, the grid, the scripts, the tests and this paper, and searched the literature. A separate session of the same model reviewed the registration and the code before the lock, and wrote this text. Another one checked the text and its numbers after the result, and a further one wrote the second version. Claude Fable 5.2, from the same vendor, is one of the measured models. No person checked the code. The author takes responsibility for the publication.
+Anthropic's Claude (Claude Opus 5.6) proposed the study and wrote the registration, the grid, the scripts, the tests and this paper, and searched the literature. A separate session of the same model reviewed the registration and the code before the lock, and wrote this text. Another one checked the text and its numbers after the result, and two further ones wrote the second and the third version. Claude Fable 5.2, from the same vendor, is one of the measured models. No person checked the code. The author takes responsibility for the publication.
 
 ## Data and code availability {-}
 

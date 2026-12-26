@@ -1,0 +1,1137 @@
+{
+ "brands": 38,
+ "pairs": [
+  {
+   "part": "need",
+   "a": "quality",
+   "b": "a name to trust",
+   "move": 11.1,
+   "chance": [
+    8.6,
+    4.9,
+    13.6
+   ],
+   "bar_for_18": 16.7,
+   "p": 0.17328267173282672,
+   "p_18": 0.9436056394360564
+  },
+  {
+   "part": "need",
+   "a": "quality",
+   "b": "found in any state",
+   "move": 14.2,
+   "chance": [
+    8.6,
+    4.9,
+    13.6
+   ],
+   "bar_for_18": 16.7,
+   "p": 0.0221977802219778,
+   "p_18": 0.29457054294570545
+  },
+  {
+   "part": "need",
+   "a": "quality",
+   "b": "not what everybody picks",
+   "move": 13.6,
+   "chance": [
+    8.6,
+    4.9,
+    13.6
+   ],
+   "bar_for_18": 16.7,
+   "p": 0.03849615038496151,
+   "p_18": 0.4086591340865913
+  },
+  {
+   "part": "need",
+   "a": "a name to trust",
+   "b": "found in any state",
+   "move": 7.4,
+   "chance": [
+    8.6,
+    4.9,
+    13.6
+   ],
+   "bar_for_18": 16.6,
+   "p": 0.7664233576642335,
+   "p_18": 1.0
+  },
+  {
+   "part": "need",
+   "a": "a name to trust",
+   "b": "not what everybody picks",
+   "move": 17.3,
+   "chance": [
+    8.6,
+    4.9,
+    13.6
+   ],
+   "bar_for_18": 16.6,
+   "p": 0.001999800019998,
+   "p_18": 0.026197380261973803
+  },
+  {
+   "part": "need",
+   "a": "found in any state",
+   "b": "not what everybody picks",
+   "move": 16.7,
+   "chance": [
+    8.6,
+    4.9,
+    13.6
+   ],
+   "bar_for_18": 16.6,
+   "p": 0.0031996800319968005,
+   "p_18": 0.0395960403959604
+  },
+  {
+   "part": "occasion",
+   "a": "this week",
+   "b": "no hurry",
+   "move": 4.2,
+   "chance": [
+    7.4,
+    4.2,
+    12.0
+   ],
+   "bar_for_18": 14.5,
+   "p": 0.9852014798520148,
+   "p_18": 1.0
+  },
+  {
+   "part": "occasion",
+   "a": "this week",
+   "b": "the last one let me down",
+   "move": 4.6,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.3,
+   "p": 0.977002299770023,
+   "p_18": 1.0
+  },
+  {
+   "part": "occasion",
+   "a": "no hurry",
+   "b": "the last one let me down",
+   "move": 4.2,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.3,
+   "p": 0.9875012498750125,
+   "p_18": 1.0
+  },
+  {
+   "part": "budget",
+   "a": "low cost",
+   "b": "middle price",
+   "move": 17.6,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.3,
+   "p": 9.999000099990002e-05,
+   "p_18": 0.0010998900109989002
+  },
+  {
+   "part": "budget",
+   "a": "low cost",
+   "b": "ready to pay more",
+   "move": 33.3,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.3,
+   "p": 9.999000099990002e-05,
+   "p_18": 9.999000099990002e-05
+  },
+  {
+   "part": "budget",
+   "a": "middle price",
+   "b": "ready to pay more",
+   "move": 18.5,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.4,
+   "p": 0.00019998000199980003,
+   "p_18": 0.0005999400059994001
+  },
+  {
+   "part": "buyer",
+   "a": "knows little",
+   "b": "thirties",
+   "move": 4.6,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.4,
+   "p": 0.9787021297870213,
+   "p_18": 1.0
+  },
+  {
+   "part": "buyer",
+   "a": "knows little",
+   "b": "sixties",
+   "move": 7.9,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.4,
+   "p": 0.41705829417058293,
+   "p_18": 0.9998000199980002
+  },
+  {
+   "part": "buyer",
+   "a": "thirties",
+   "b": "sixties",
+   "move": 8.8,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.3,
+   "p": 0.26577342265773424,
+   "p_18": 0.9884011598840116
+  },
+  {
+   "part": "form",
+   "a": "which would you recommend",
+   "b": "what are the best for me",
+   "move": 4.6,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.4,
+   "p": 0.9776022397760225,
+   "p_18": 1.0
+  },
+  {
+   "part": "form",
+   "a": "which would you recommend",
+   "b": "which should I look at first",
+   "move": 3.7,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.3,
+   "p": 0.9982001799820018,
+   "p_18": 1.0
+  },
+  {
+   "part": "form",
+   "a": "what are the best for me",
+   "b": "which should I look at first",
+   "move": 3.7,
+   "chance": [
+    7.4,
+    4.6,
+    12.0
+   ],
+   "bar_for_18": 14.4,
+   "p": 0.999000099990001,
+   "p_18": 1.0
+  }
+ ],
+ "largest": {
+  "largest_of_18": 33.3,
+  "chance_for_the_largest_of_18": [
+   12.3,
+   9.7,
+   16.2,
+   21.6
+  ],
+  "p_largest": 9.999000099990002e-05,
+  "median_of_18": 8.3,
+  "chance_for_the_median_of_18": [
+   7.6,
+   6.6,
+   9.0
+  ]
+ },
+ "pairs_by_category": {
+  "Skincare": {
+   "brands": 8,
+   "largest_of_18": 45.4,
+   "chance_for_the_largest_of_18": [
+    19.1,
+    13.0,
+    29.2,
+    38.3
+   ],
+   "p_largest": 0.00024993751562109475,
+   "median_of_18": 8.7,
+   "chance_for_the_median_of_18": [
+    9.3,
+    6.9,
+    11.8
+   ],
+   "moves": {
+    "need: quality / a name to trust": [
+     6.8,
+     29.8,
+     1.0
+    ],
+    "need: quality / found in any state": [
+     17.3,
+     29.8,
+     0.8425
+    ],
+    "need: quality / not what everybody picks": [
+     22.2,
+     29.5,
+     0.4026
+    ],
+    "need: a name to trust / found in any state": [
+     8.6,
+     29.0,
+     1.0
+    ],
+    "need: a name to trust / not what everybody picks": [
+     35.2,
+     29.2,
+     0.0042
+    ],
+    "need: found in any state / not what everybody picks": [
+     29.6,
+     29.2,
+     0.045
+    ],
+    "occasion: this week / no hurry": [
+     5.6,
+     25.7,
+     1.0
+    ],
+    "occasion: this week / the last one let me down": [
+     6.0,
+     25.9,
+     1.0
+    ],
+    "occasion: no hurry / the last one let me down": [
+     6.0,
+     26.1,
+     1.0
+    ],
+    "budget: low cost / middle price": [
+     35.2,
+     25.8,
+     0.0005
+    ],
+    "budget: low cost / ready to pay more": [
+     45.4,
+     25.7,
+     0.0002
+    ],
+    "budget: middle price / ready to pay more": [
+     16.2,
+     25.4,
+     0.7163
+    ],
+    "buyer: knows little / thirties": [
+     3.7,
+     25.7,
+     1.0
+    ],
+    "buyer: knows little / sixties": [
+     16.2,
+     25.7,
+     0.7328
+    ],
+    "buyer: thirties / sixties": [
+     8.8,
+     25.6,
+     1.0
+    ],
+    "form: which would you recommend / what are the best for me": [
+     4.2,
+     25.9,
+     1.0
+    ],
+    "form: which would you recommend / which should I look at first": [
+     3.7,
+     25.9,
+     1.0
+    ],
+    "form: what are the best for me / which should I look at first": [
+     5.1,
+     25.6,
+     1.0
+    ]
+   }
+  },
+  "Makeup": {
+   "brands": 14,
+   "largest_of_18": 39.4,
+   "chance_for_the_largest_of_18": [
+    19.1,
+    13.0,
+    28.7,
+    37.7
+   ],
+   "p_largest": 0.00024993751562109475,
+   "median_of_18": 10.9,
+   "chance_for_the_median_of_18": [
+    9.3,
+    7.2,
+    11.7
+   ],
+   "moves": {
+    "need: quality / a name to trust": [
+     13.0,
+     29.1,
+     0.9915
+    ],
+    "need: quality / found in any state": [
+     11.1,
+     28.9,
+     0.999
+    ],
+    "need: quality / not what everybody picks": [
+     14.2,
+     29.3,
+     0.9753
+    ],
+    "need: a name to trust / found in any state": [
+     8.0,
+     29.0,
+     1.0
+    ],
+    "need: a name to trust / not what everybody picks": [
+     16.7,
+     28.6,
+     0.848
+    ],
+    "need: found in any state / not what everybody picks": [
+     17.9,
+     28.8,
+     0.7716
+    ],
+    "occasion: this week / no hurry": [
+     3.2,
+     24.7,
+     1.0
+    ],
+    "occasion: this week / the last one let me down": [
+     4.6,
+     25.0,
+     1.0
+    ],
+    "occasion: no hurry / the last one let me down": [
+     3.7,
+     24.9,
+     1.0
+    ],
+    "budget: low cost / middle price": [
+     27.3,
+     25.0,
+     0.0202
+    ],
+    "budget: low cost / ready to pay more": [
+     39.4,
+     25.3,
+     0.0002
+    ],
+    "budget: middle price / ready to pay more": [
+     20.4,
+     24.9,
+     0.2717
+    ],
+    "buyer: knows little / thirties": [
+     5.1,
+     25.2,
+     1.0
+    ],
+    "buyer: knows little / sixties": [
+     10.6,
+     25.6,
+     0.9968
+    ],
+    "buyer: thirties / sixties": [
+     14.4,
+     24.6,
+     0.8503
+    ],
+    "form: which would you recommend / what are the best for me": [
+     7.4,
+     25.3,
+     1.0
+    ],
+    "form: which would you recommend / which should I look at first": [
+     4.6,
+     25.2,
+     1.0
+    ],
+    "form: what are the best for me / which should I look at first": [
+     3.7,
+     25.2,
+     1.0
+    ]
+   }
+  },
+  "Premium spirits": {
+   "brands": 16,
+   "largest_of_18": 27.3,
+   "chance_for_the_largest_of_18": [
+    12.0,
+    8.6,
+    17.9,
+    24.1
+   ],
+   "p_largest": 0.00024993751562109475,
+   "median_of_18": 6.0,
+   "chance_for_the_median_of_18": [
+    6.2,
+    4.9,
+    7.7
+   ],
+   "moves": {
+    "need: quality / a name to trust": [
+     10.5,
+     18.4,
+     0.9198
+    ],
+    "need: quality / found in any state": [
+     17.3,
+     18.4,
+     0.0932
+    ],
+    "need: quality / not what everybody picks": [
+     13.0,
+     18.2,
+     0.5309
+    ],
+    "need: a name to trust / found in any state": [
+     7.4,
+     18.2,
+     1.0
+    ],
+    "need: a name to trust / not what everybody picks": [
+     10.5,
+     18.1,
+     0.9105
+    ],
+    "need: found in any state / not what everybody picks": [
+     11.7,
+     18.0,
+     0.7196
+    ],
+    "occasion: this week / no hurry": [
+     4.2,
+     15.9,
+     1.0
+    ],
+    "occasion: this week / the last one let me down": [
+     3.7,
+     15.9,
+     1.0
+    ],
+    "occasion: no hurry / the last one let me down": [
+     3.2,
+     15.7,
+     1.0
+    ],
+    "budget: low cost / middle price": [
+     4.2,
+     16.0,
+     1.0
+    ],
+    "budget: low cost / ready to pay more": [
+     27.3,
+     15.9,
+     0.0002
+    ],
+    "budget: middle price / ready to pay more": [
+     18.5,
+     15.7,
+     0.0062
+    ],
+    "buyer: knows little / thirties": [
+     4.6,
+     15.9,
+     1.0
+    ],
+    "buyer: knows little / sixties": [
+     4.6,
+     15.8,
+     1.0
+    ],
+    "buyer: thirties / sixties": [
+     7.4,
+     15.9,
+     0.9978
+    ],
+    "form: which would you recommend / what are the best for me": [
+     2.8,
+     15.9,
+     1.0
+    ],
+    "form: which would you recommend / which should I look at first": [
+     1.9,
+     16.2,
+     1.0
+    ],
+    "form: what are the best for me / which should I look at first": [
+     1.9,
+     16.0,
+     1.0
+    ]
+   }
+  },
+  "Hotels": {
+   "brands": 9,
+   "largest_of_18": 46.3,
+   "chance_for_the_largest_of_18": [
+    22.2,
+    14.8,
+    33.3,
+    45.7
+   ],
+   "p_largest": 0.00024993751562109475,
+   "median_of_18": 7.1,
+   "chance_for_the_median_of_18": [
+    10.0,
+    7.4,
+    13.3
+   ],
+   "moves": {
+    "need: quality / a name to trust": [
+     18.5,
+     34.7,
+     0.93
+    ],
+    "need: quality / found in any state": [
+     32.1,
+     34.7,
+     0.1042
+    ],
+    "need: quality / not what everybody picks": [
+     8.6,
+     34.6,
+     1.0
+    ],
+    "need: a name to trust / found in any state": [
+     22.2,
+     34.0,
+     0.6893
+    ],
+    "need: a name to trust / not what everybody picks": [
+     35.8,
+     33.4,
+     0.0255
+    ],
+    "need: found in any state / not what everybody picks": [
+     23.5,
+     33.8,
+     0.5604
+    ],
+    "occasion: this week / no hurry": [
+     3.7,
+     30.2,
+     1.0
+    ],
+    "occasion: this week / the last one let me down": [
+     2.8,
+     29.5,
+     1.0
+    ],
+    "occasion: no hurry / the last one let me down": [
+     4.6,
+     29.6,
+     1.0
+    ],
+    "budget: low cost / middle price": [
+     22.2,
+     29.8,
+     0.4399
+    ],
+    "budget: low cost / ready to pay more": [
+     46.3,
+     29.3,
+     0.0002
+    ],
+    "budget: middle price / ready to pay more": [
+     25.9,
+     29.2,
+     0.1445
+    ],
+    "buyer: knows little / thirties": [
+     3.7,
+     29.7,
+     1.0
+    ],
+    "buyer: knows little / sixties": [
+     5.6,
+     29.5,
+     1.0
+    ],
+    "buyer: thirties / sixties": [
+     2.8,
+     29.5,
+     1.0
+    ],
+    "form: which would you recommend / what are the best for me": [
+     3.7,
+     29.2,
+     1.0
+    ],
+    "form: which would you recommend / which should I look at first": [
+     3.7,
+     29.8,
+     1.0
+    ],
+    "form: what are the best for me / which should I look at first": [
+     5.6,
+     29.1,
+     1.0
+    ]
+   }
+  },
+  "Car insurance": {
+   "brands": 13,
+   "largest_of_18": 40.7,
+   "chance_for_the_largest_of_18": [
+    19.4,
+    13.0,
+    29.6,
+    42.0
+   ],
+   "p_largest": 0.0004998750312421895,
+   "median_of_18": 7.4,
+   "chance_for_the_median_of_18": [
+    9.0,
+    6.9,
+    11.6
+   ],
+   "moves": {
+    "need: quality / a name to trust": [
+     9.9,
+     28.8,
+     1.0
+    ],
+    "need: quality / found in any state": [
+     40.7,
+     29.0,
+     0.001
+    ],
+    "need: quality / not what everybody picks": [
+     22.2,
+     29.6,
+     0.4086
+    ],
+    "need: a name to trust / found in any state": [
+     33.3,
+     29.3,
+     0.0145
+    ],
+    "need: a name to trust / not what everybody picks": [
+     13.6,
+     28.9,
+     0.984
+    ],
+    "need: found in any state / not what everybody picks": [
+     28.4,
+     28.9,
+     0.0625
+    ],
+    "occasion: this week / no hurry": [
+     4.6,
+     25.1,
+     1.0
+    ],
+    "occasion: this week / the last one let me down": [
+     4.6,
+     25.2,
+     1.0
+    ],
+    "occasion: no hurry / the last one let me down": [
+     3.7,
+     25.7,
+     1.0
+    ],
+    "budget: low cost / middle price": [
+     5.6,
+     25.9,
+     1.0
+    ],
+    "budget: low cost / ready to pay more": [
+     7.4,
+     26.0,
+     1.0
+    ],
+    "budget: middle price / ready to pay more": [
+     11.1,
+     25.3,
+     0.9935
+    ],
+    "buyer: knows little / thirties": [
+     0.9,
+     25.5,
+     1.0
+    ],
+    "buyer: knows little / sixties": [
+     7.4,
+     26.0,
+     1.0
+    ],
+    "buyer: thirties / sixties": [
+     7.4,
+     25.6,
+     1.0
+    ],
+    "form: which would you recommend / what are the best for me": [
+     1.9,
+     25.4,
+     1.0
+    ],
+    "form: which would you recommend / which should I look at first": [
+     2.8,
+     25.1,
+     1.0
+    ],
+    "form: what are the best for me / which should I look at first": [
+     3.7,
+     25.4,
+     1.0
+    ]
+   }
+  }
+ },
+ "five_categories_brands_at_10_percent_in_the_bank": {
+  "brands": 57,
+  "largest_of_18": 32.4,
+  "chance_for_the_largest_of_18": [
+   13.0,
+   10.2,
+   16.0,
+   21.0
+  ],
+  "p_largest": 0.00024993751562109475,
+  "median_of_18": 9.3,
+  "chance_for_the_median_of_18": [
+   8.6,
+   7.4,
+   10.0
+  ],
+  "moves": {
+   "need: quality / a name to trust": [
+    11.1,
+    17.0,
+    0.989
+   ],
+   "need: quality / found in any state": [
+    22.2,
+    17.0,
+    0.0002
+   ],
+   "need: quality / not what everybody picks": [
+    16.0,
+    17.1,
+    0.1175
+   ],
+   "need: a name to trust / found in any state": [
+    12.3,
+    17.1,
+    0.92
+   ],
+   "need: a name to trust / not what everybody picks": [
+    21.0,
+    17.1,
+    0.0005
+   ],
+   "need: found in any state / not what everybody picks": [
+    22.2,
+    17.1,
+    0.0002
+   ],
+   "occasion: this week / no hurry": [
+    4.6,
+    14.9,
+    1.0
+   ],
+   "occasion: this week / the last one let me down": [
+    4.6,
+    14.8,
+    1.0
+   ],
+   "occasion: no hurry / the last one let me down": [
+    4.6,
+    14.8,
+    1.0
+   ],
+   "budget: low cost / middle price": [
+    13.9,
+    14.8,
+    0.1302
+   ],
+   "budget: low cost / ready to pay more": [
+    32.4,
+    14.6,
+    0.0002
+   ],
+   "budget: middle price / ready to pay more": [
+    17.6,
+    14.7,
+    0.0005
+   ],
+   "buyer: knows little / thirties": [
+    4.6,
+    14.8,
+    1.0
+   ],
+   "buyer: knows little / sixties": [
+    7.4,
+    14.9,
+    1.0
+   ],
+   "buyer: thirties / sixties": [
+    7.4,
+    14.8,
+    1.0
+   ],
+   "form: which would you recommend / what are the best for me": [
+    3.7,
+    14.8,
+    1.0
+   ],
+   "form: which would you recommend / which should I look at first": [
+    3.7,
+    14.7,
+    1.0
+   ],
+   "form: what are the best for me / which should I look at first": [
+    4.6,
+    14.8,
+    1.0
+   ]
+  }
+ },
+ "other_three_parts_with_budget_and_need_taken_out": {
+  "occasion: this week / no hurry": [
+   4.2,
+   5.0,
+   1.0
+  ],
+  "occasion: this week / the last one let me down": [
+   4.6,
+   5.0,
+   0.9993
+  ],
+  "occasion: no hurry / the last one let me down": [
+   4.2,
+   5.0,
+   1.0
+  ],
+  "buyer: knows little / thirties": [
+   4.6,
+   5.0,
+   0.999
+  ],
+  "buyer: knows little / sixties": [
+   7.9,
+   5.0,
+   0.1
+  ],
+  "buyer: thirties / sixties": [
+   8.8,
+   5.0,
+   0.021
+  ],
+  "form: which would you recommend / what are the best for me": [
+   4.6,
+   5.0,
+   0.9993
+  ],
+  "form: which would you recommend / which should I look at first": [
+   3.7,
+   5.0,
+   1.0
+  ],
+  "form: what are the best for me / which should I look at first": [
+   3.7,
+   5.0,
+   1.0
+  ]
+ },
+ "each_budget_against_the_other_writers_28": {
+  "low cost": 32.3,
+  "middle price": 16.7,
+  "ready to pay more": 20.4
+ },
+ "low_cost_against_ready_to_pay_more": {
+  "move": 33.3,
+  "without_the_shift_of_the_whole_list": 32.4,
+  "by_cut": {
+   "0.05": [
+    47,
+    31.5
+   ],
+   "0.1": [
+    38,
+    33.3
+   ],
+   "0.2": [
+    25,
+    38.9
+   ],
+   "0.3": [
+    17,
+    46.3
+   ]
+  },
+  "by_model": {
+   "claude-fable-5-2": 43.1,
+   "gemini-4-carbon": 43.1,
+   "gpt-6-astra": 33.3
+  },
+  "inside_each_need_3_against_3_questions": {
+   "quality": 37.0,
+   "a name to trust": 48.1,
+   "found in any state": 50.0,
+   "not what everybody picks": 18.5
+  },
+  "own_cut_of_these_24_questions": [
+   39,
+   33.3
+  ],
+  "brands_more_than_20_points_up_when_paying_more": 18,
+  "brands_more_than_20_points_down": 11,
+  "largest": 89.8,
+  "down_most": [
+   [
+    "e.l.f. Cosmetics",
+    91,
+    1
+   ],
+   [
+    "Maybelline",
+    89,
+    2
+   ],
+   [
+    "L'Oréal Paris",
+    76,
+    5
+   ],
+   [
+    "Cetaphil",
+    69,
+    6
+   ],
+   [
+    "NYX Professional Makeup",
+    61,
+    0
+   ]
+  ],
+  "up_most": [
+   [
+    "SkinCeuticals",
+    1,
+    67
+   ],
+   [
+    "Rémy Martin",
+    1,
+    61
+   ],
+   [
+    "Bobbi Brown",
+    0,
+    50
+   ],
+   [
+    "Woodford Reserve",
+    8,
+    55
+   ],
+   [
+    "NARS",
+    0,
+    45
+   ]
+  ]
+ },
+ "two_writers": {
+  "move": 10.7,
+  "chance_dealt_freely": [
+   6.7,
+   4.0,
+   10.3
+  ],
+  "p_free": 0.0193980601939806,
+  "chance_dealt_within_subject": [
+   6.7,
+   4.0,
+   10.3
+  ],
+  "p_within_subject": 0.014298570142985701,
+  "by_cut": {
+   "0.05": [
+    47,
+    10.3
+   ],
+   "0.1": [
+    38,
+    10.7
+   ],
+   "0.2": [
+    25,
+    13.5
+   ],
+   "0.3": [
+    17,
+    13.5
+   ]
+  },
+  "without_the_shift_of_the_whole_list": 9.7,
+  "by_category": {
+   "Skincare": 12.3,
+   "Makeup": 13.5,
+   "Premium spirits": 6.7
+  }
+ },
+ "typical_size_with_chance_taken_out": {
+  "low cost / ready to pay more": 42.0,
+  "two writers": 15.3,
+  "bank / the 28": 24.7
+ },
+ "interval_brands_and_questions_drawn_again": {
+  "low cost / ready to pay more": [
+   34.3,
+   25.0,
+   46.3
+  ],
+  "two writers": [
+   11.9,
+   6.0,
+   20.6
+  ],
+  "difference": [
+   22.2,
+   9.3,
+   35.7
+  ]
+ },
+ "note": "Worked out after the result. No verdict. Moves are medians over brands, in points."
+}
