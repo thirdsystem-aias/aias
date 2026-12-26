@@ -9,8 +9,8 @@ import sys
 sys.dont_write_bytecode = True
 import texts_kit as T  # noqa: E402
 
-NN, CODE = "96", "TS-BR-v0.96-r1"
-PAPER, PAPER_SUB = "How Good Are Our Own Predictions?", "First Part: a Count of 78 Written Expectations\\\\ (the 24 Forecasts Are Still Open)"
+NN, CODE = "96", "TS-BR-v0.96-r2"
+PAPER, PAPER_SUB = "How Good Are Our Own Predictions?", "First Part: a Count of 78 Written Expectations\\\\ (the 24 Forecasts Are Not Scored Yet)"
 KICKER, KICKER_2 = "BRIEF · OUR OWN FORECASTS", "WHAT WE COUNTED AND WHAT IT MEANS"
 SUBJECT = "Brief: did the expectations written in our registrations do better than always saying yes (AIAS v0.96)."
 STUDY = T.ROOT / "osf/v96"
@@ -91,6 +91,9 @@ class Result(T.Base):
         if len(self.F) != 24 or sum(x["counts"] for x in self.F.values()) != 16:
             T.stop("there should be 24 forecasts, 16 of them on tests")
         if not self.n:
+            if not self.madeup:
+                for k, x in SINCE.items():
+                    self.F[k]["came"] = x
             return
         m = self.n["H_Next"]
         if label_next(m["gain"], m["tests"], m["studies"]) != m["label"]:
@@ -140,6 +143,9 @@ D1 = {"C": "What we wrote carried knowledge of what would come. That is a statem
       "F": "A reader should give the expectations in our registrations little weight. The rule on the hypothesis, the bar and the sample does not depend on them, so no published label changes.",
       "U": "The count leaves the question open. It supports neither trust nor distrust in the expectations of our registrations, and a reader should wait for the result of each test."}
 NEXT_OPEN = "None of the seven studies had a public result when this text was written, and the forecasts are printed as they were locked. They are scored once, when all seven have a result, or on May 31, 2027 with those that have one. A test that never ran is not counted. If our chances were exactly right, the test would say so in 44% of made-up worlds, so one round will probably end undetermined."
+NEXT_SINCE = "None of the seven studies had a result when the forecasts were locked, and they are printed as they were locked. v0.85 has its result since the same day, and the table shows it. The forecasts are scored once, when all seven have a result, or on May 31, 2027 with those that have one. A test that never ran is not counted. If our chances were exactly right, the test would say so in 44% of made-up worlds, so one round will probably end undetermined."
+SINCE = {("v0.85", "H_Idea_Leads_To_Brand"): "Confirmed, 24 points", ("v0.85", "owner or leader"): "Owner ahead", ("v0.85", "can be checked or not"): "Can't tell", ("v0.85", "known to people"): "Can't tell"}      # after the count (log, Entry 5): osf/v85/data/v85_verdicts.json
+SINCE_TEXT = "The forecasts were locked at 10:55 US Central on December 25, 2026. The calls of v0.85 had begun at 10:04. By the logs of both studies nobody had opened an answer when the forecasts were locked, and v0.85 was scored at 11:32. Its test came out confirmed, to which we had given 64%, and the lift of 24 points lies at the upper end of the range we expected. Of its three side lines, one ended in the way to which we had given the smallest chance (15%). This is no score."
 NEXT_DONE = ("Of the 16 forecasts on tests, {{n_tests}} could be scored, in {{n_studies}} studies. The gain over the usual shares is {{gain}}, with a 95% interval of {{gain_ci}}, and the registered rule calls this {{next_label}}. In the registration's words: \"@@.\" "
              "@few@Without a label: the gain over always saying \"confirmed\" is {{gain_yes}} ({{gain_yes_ci}}), and over giving every ending the same chance {{gain_even}} ({{gain_even_ci}}). The second set of forecasts gains {{gain_two}} over the usual shares ({{gain_two_ci}}). The score of the first set less that of the second is {{duel}} ({{duel_ci}}). Above zero the second set was the better one. The log of the study says how many figures fell inside their ranges.")
 def few(res):
@@ -212,7 +218,7 @@ def blocks(res):
     reads = other(res) or SAME
     return {"a_past": A_PAST[h] + (" " + SMALL if res.small else "") + (" " + BELOW if res.below else "") + (" " + other(res) if res.other else ""), "a_next": A_NEXT["done" if res.n else "open"], "main": MAIN, "fixed": f"In the words fixed before the count: \"{res.says()}.\"" + (" " + SMALL if res.small else "") + (" " + BELOW if res.below else ""),
             "readings": reads, "cant": cant(res), "january": JAN if res.j else JAN_OPEN, "BESIDE": md(beside(res)), "GROUPS": md(groups(res)), "SAID": md(said(res)), "FORECASTS": md(forecasts(res, False)),
-            "next": NEXT_DONE.replace("@@", res.says_next()).replace("@few@", few(res)) if res.n else NEXT_OPEN, "d1": D1[h], "other_way": res.other_way, "limit": T.cap(res.limit), "GROUP": T.group_text(res.reg, "8. One of a group"), "DECLARATIONS": T.declarations(res.reg, "9. Declarations", AI_MORE)}
+            "next": NEXT_DONE.replace("@@", res.says_next()).replace("@few@", few(res)) if res.n else NEXT_OPEN if res.madeup else NEXT_SINCE, "since": "" if res.n or res.madeup else SINCE_TEXT, "d1": D1[h], "other_way": res.other_way, "limit": T.cap(res.limit), "GROUP": T.group_text(res.reg, "8. One of a group"), "DECLARATIONS": T.declarations(res.reg, "9. Declarations", AI_MORE)}
 
 
 # ---------------------------------------------------------------- the report
@@ -244,10 +250,10 @@ def report(res):
             "sections": [("What we found", found), ("The forecasts", nx), ("What to do", [DO_FIRST] + DO[h]), ("What it can't show", [f"\u2022 {T.cap(res.limit)}", f"\u2022 {res.other_way} We set the bar of each test ourselves, so we also know which tests are weak.",
                          NO_NUMBER, "\u2022 The same AI model wrote most of the expectations and both readings of them. The passages are public, so anybody can code them again.", "\u2022 The list holds the tests on our public methodology page. Studies that aren't public aren't in it."])],
             "splits": (2, 1, 3), "chart": True, "table_title": "What we expect next" if not res.n else "What we expected and what came",
-            "lead": "**Our chances for 16 tests, in percent, written on December 25, 2026.** " + ("The last column has what came. A test that never ran isn't scored." if res.n else "None of them had a public result then.") + " Eight more forecasts, on gates and side lines, are in the paper. Nothing here is a forecast of a brand's sales.",
+            "lead": "**Our chances for 16 tests, in percent, written on December 25, 2026.** " + ("The last column has what came. A test that never ran isn't scored." if res.n else "None of them had a public result then." + ("" if res.madeup else " v0.85 has one since the same day, and it counts when all are scored.")) + " Eight more forecasts, on gates and side lines, are in the paper. Nothing here is a forecast of a brand's sales.",
             "tables": [(("Study", "What the test is about", "Our chances, %", "What came"), forecasts(res, True), (.08, .42, .37, .13))],
             "notes": ["78 tests in 30 studies, May to December 2026, on which two separate readings found the same expectation. An expectation that named two results gets half a point if one came. The range is a 95% interval that leaves out one study at a time.",
-                      "One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.96-prereg-r1. We wrote this text for every possible result before the count, and a program filled in the numbers. Later corrections are in the study's log, Entry 4."],
+                      "One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.96-prereg-r1. We wrote this text for every possible result before the count, and a program filled in the numbers. Later corrections are in the study's log, Entries 4 and 5."],
             "disc": {"conflicts_of_interest": INTERESTS, "held_out_brands": "This study counts tests and names no brand. Studies of ours that aren't public aren't in the list.",
                      "ai_use": "Anthropic's Claude (Claude Opus 5.6) wrote the rule, both readings, the forecasts, the code and this brief. Claude models also gave part of the answers in the studies counted here. " + T.AUTHOR_LINE,
                      "independence": "Self-funded. Third System is independent of the School of Visual Arts."}}
@@ -304,7 +310,7 @@ def site(res):
              "ask": "Did our written expectations do better than always saying yes?", "note": ""}]
     if res.n:
         rows.append({"id": "2", "name": "Our chances told more than the usual shares.", "role": "Second test", "value": "A gain of {{gain}} (95% interval {{gain_ci}})", "bar": "Holds if the whole interval is above zero. Fails if it is below zero.", "verdict": res.n["H_Next"]["label"], "ask": "Were our chances better than the shares of our past results?", "note": ""})
-    more = " ".join(x for x in (res.says_short() + ".", SMALL if res.small else "", BELOW if res.below else "", other(res), JAN if res.j else JAN_OPEN, res.says_next() + "." if res.n else "The forecasts are open: they're scored once, when all seven studies are in or on May 31, 2027.", res.other_way, T.cap(res.limit),
+    more = " ".join(x for x in (res.says_short() + ".", SMALL if res.small else "", BELOW if res.below else "", other(res), JAN if res.j else JAN_OPEN, res.says_next() + "." if res.n else "The forecasts are open: they're scored once, when all seven studies are in or on May 31, 2027." + ("" if res.madeup else " One of the seven, v0.85, has its result since the day the forecasts were locked: its test is confirmed, and we'd given that 64%."), res.other_way, T.cap(res.limit),
                                 f"This is one of twelve studies that make no new calls. The register lists them all: {T.REGISTER}.") if x)
     return {"title": TITLE[k], "topic": "Whether the expectations written in our registrations did better than always saying yes", "found": found(res, k), "caption": "Expectations written in our registrations from May to December 2026. One that named two results gets half a point if one of them came.", "ind": [],
             "short": SHORT + SHORT_H[k] + ("One of the two readings would give another label. " if len(res.other) == 1 else "Each of the two readings alone would give another label. " if res.other else "") + SHORT_END + SHORT_NEXT[bool(res.n)] + LAST,

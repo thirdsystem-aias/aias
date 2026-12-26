@@ -97,3 +97,37 @@ c9716c2aec71220402a91e845ab25e7c2fb7b118095930a810900081334b72e8  papers/v0_96/v
 The other files of Entry 3 are as they were.
 
 **Effect on the question, the codings, the forecasts, the rules, the scorers and the label:** none.
+
+## Entry 5 (after publication, December 25, 2026): v0.85 has its result, and one share
+
+**When and why.** This entry was made at 20:27 US Central on December 25, 2026, after the first count and its texts were public. Another session of the same AI model read the study as an outsider. A second one checked each point against the files. No forecast, coding, rule or figure of the first count is changed.
+
+1. **v0.85 was shown as open.** The paper, the report and the site text said that none of the seven studies had a public result when they were written. That was true of the first version. v0.85 was scored at 11:32 US Central on December 25, 2026, and its result went public the same minute. These texts went public at 16:56 and still said open. The tables now show what came.
+
+| Line of v0.85 | Our chance for what came | What came |
+|---|---|---|
+| `H_Idea_Leads_To_Brand` | 64% | Confirmed. The lift is 23.8 points, and we had expected 14 (6 to 24) |
+| owner or leader | 15%, the smallest of three | Owner ahead |
+| can be checked or not | 49% | Can't tell |
+| known to people | 45% | Can't tell |
+
+2. **The order of events.** The first call of v0.85 was made at 10:04 US Central. The forecasts were committed at 10:21 and locked at 10:55, and the anchor followed at 10:58. So the answers were coming in while the forecasts were locked. By the logs of both studies nobody had opened an answer by then. Section 5 of the registration rules out a forecast if the first answer of its study was opened before the anchor, and that didn't happen. The paper now gives these times.
+3. **`H_Next` stays unscored.** It is scored once, when all seven studies have a result, or on May 31, 2027.
+4. **One share.** The plain rule uses 118 confirmed, 41 falsified and 27 undetermined results. The study's own file has 26 undetermined, which gives 64%, 22% and 14% in place of 63%, 22% and 15%. The rule is locked and stays. When `H_Next` is scored, the gain will be printed with both.
+
+The report is now TS-BR-v0.96-r2.
+
+**SHA-256 of the files that changed**
+
+```
+5a2fd28d7dbb34befa75f15bcb99f1980e20302bf44a996ef4e83aa7c482bb42  papers/v0_96/texts_v0_96.py
+7d2a2620b4f3e0e4b94b439c4801ddfd1d0215d5a33c319b366b279bc2f93de6  papers/v0_96/v0_96_paper_template.md
+```
+
+## Entry 6 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.96-r3 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `487d891e59e834039986e02e38a300896e481852cf04720460a496a0f2fc0a38`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.

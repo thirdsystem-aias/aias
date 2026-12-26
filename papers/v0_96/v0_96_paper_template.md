@@ -30,7 +30,7 @@ Where we said "yes" ourselves the difference is zero by construction, so the 33 
 
 **What had been seen.** Every result of this part is published, and the session that wrote the rule had read them all. No hit rate had been worked out. Still, somebody who has read both lists can guess the answer.
 
-**The text.** This paper was written for every possible result before the count. A program put in the figures and chose the sentences by fixed conditions. What was corrected after the count is listed in the study's log, Entry 4.
+**The text.** This paper was written for every possible result before the count. A program put in the figures and chose the sentences by fixed conditions. What was corrected after the count is listed in the study's log, Entries 4 and 5.
 
 # 3. The count
 
@@ -70,7 +70,7 @@ Table: What we said, and how many tests came out in each way. Where two labels w
 
 # 4. The forecasts
 
-On December 25, 2026 we wrote chances for 24 lines in seven studies, v0.79 to v0.81, v0.85, v0.86, v0.89 and v0.90. Sixteen are on tests and count. The other eight are gates, checks and side lines. For each test the score is the sum of squared distances between the chances and what came, and lower is better. The plain rule gives each ending its share in the public list: 63% confirmed, 22% falsified and 15% undetermined. The gain is the plain rule's score less ours. It is confirmed if its whole 95% interval is above zero, and falsified if the whole interval is below zero.
+On December 25, 2026 we wrote chances for 24 lines in seven studies, v0.79 to v0.81, v0.85, v0.86, v0.89 and v0.90. Sixteen are on tests and count. The other eight are gates, checks and side lines. For each test the score is the sum of squared distances between the chances and what came, and lower is better. The plain rule gives each ending its share in the public list: 63% confirmed, 22% falsified and 15% undetermined. (These use 27 undetermined results. The study's own file has 26, which gives 64%, 22% and 14%. The locked shares stay, and the score will be printed with both.) The gain is the plain rule's score less ours. It is confirmed if its whole 95% interval is above zero, and falsified if the whole interval is below zero.
 
 {{>next}}
 
@@ -79,6 +79,8 @@ Table: The forecasts as they were locked. Chances in percent; the expected figur
 | Study | Line | Our chances | Figure we expected | What came |
 |:------|:-----------------------------|:-----------------------------------------|:----------------------|:---------------|
 {{>FORECASTS}}
+
+{{>since}}
 
 # 5. What it means
 

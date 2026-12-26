@@ -1,7 +1,7 @@
 ---
 title: "How Good Are Our Own Predictions?"
 subtitle: "AIAS™ v0.96"
-date: "25 December 2026"
+date: "25 December 2026. Corrected after publication (log, Entry 5)"
 mainfont: "Carlito"
 fontsize: 11pt
 geometry: [letterpaper, margin=1in]
@@ -31,7 +31,7 @@ header-includes: |
 
 {\LARGE \textbf{How Good Are Our Own Predictions?}\par}\vspace{8pt}
 
-{\large First Part: a Count of 78 Written Expectations\\ (the 24 Forecasts Are Still Open)\\ (AIAS™ v0.96)}\\[28pt]
+{\large First Part: a Count of 78 Written Expectations\\ (the 24 Forecasts Are Not Scored Yet)\\ (AIAS™ v0.96)}\\[28pt]
 
 Pablo Ulpiano González Castro\\[4pt]
 School of Visual Arts, MPS Branding Program, New York, NY \textit{(primary academic affiliation)}\\
@@ -41,7 +41,7 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 
 Pre-registration: \texttt{v0.96-prereg-r1} (commit \texttt{57a5ae57})\\[16pt]
 
-Working paper, 25 December 2026
+Working paper, 25 December 2026. Corrected after publication (log, Entry 5)
 
 \end{center}
 \end{titlepage}
@@ -78,7 +78,7 @@ Where we said "yes" ourselves the difference is zero by construction, so the 33 
 
 **What had been seen.** Every result of this part is published, and the session that wrote the rule had read them all. No hit rate had been worked out. Still, somebody who has read both lists can guess the answer.
 
-**The text.** This paper was written for every possible result before the count. A program put in the figures and chose the sentences by fixed conditions. What was corrected after the count is listed in the study's log, Entry 4.
+**The text.** This paper was written for every possible result before the count. A program put in the figures and chose the sentences by fixed conditions. What was corrected after the count is listed in the study's log, Entries 4 and 5.
 
 # 3. The count
 
@@ -139,9 +139,9 @@ Table: What we said, and how many tests came out in each way. Where two labels w
 
 # 4. The forecasts
 
-On December 25, 2026 we wrote chances for 24 lines in seven studies, v0.79 to v0.81, v0.85, v0.86, v0.89 and v0.90. Sixteen are on tests and count. The other eight are gates, checks and side lines. For each test the score is the sum of squared distances between the chances and what came, and lower is better. The plain rule gives each ending its share in the public list: 63% confirmed, 22% falsified and 15% undetermined. The gain is the plain rule's score less ours. It is confirmed if its whole 95% interval is above zero, and falsified if the whole interval is below zero.
+On December 25, 2026 we wrote chances for 24 lines in seven studies, v0.79 to v0.81, v0.85, v0.86, v0.89 and v0.90. Sixteen are on tests and count. The other eight are gates, checks and side lines. For each test the score is the sum of squared distances between the chances and what came, and lower is better. The plain rule gives each ending its share in the public list: 63% confirmed, 22% falsified and 15% undetermined. (These use 27 undetermined results. The study's own file has 26, which gives 64%, 22% and 14%. The locked shares stay, and the score will be printed with both.) The gain is the plain rule's score less ours. It is confirmed if its whole 95% interval is above zero, and falsified if the whole interval is below zero.
 
-None of the seven studies had a public result when this text was written, and the forecasts are printed as they were locked. They are scored once, when all seven have a result, or on May 31, 2027 with those that have one. A test that never ran is not counted. If our chances were exactly right, the test would say so in 44% of made-up worlds, so one round will probably end undetermined.
+None of the seven studies had a result when the forecasts were locked, and they are printed as they were locked. v0.85 has its result since the same day, and the table shows it. The forecasts are scored once, when all seven have a result, or on May 31, 2027 with those that have one. A test that never ran is not counted. If our chances were exactly right, the test would say so in 44% of made-up worlds, so one round will probably end undetermined.
 
 Table: The forecasts as they were locked. Chances in percent; the expected figure stands with its 80% range.
 
@@ -159,10 +159,10 @@ Table: The forecasts as they were locked. Chances in percent; the expected figur
 | v0.79 | H\_Old | Confirmed 8, Falsified 48, Undetermined 44 | 0.03 (-0.12 to 0.20) | open |
 | v0.79 | H\_Searched | Confirmed 44, Falsified 10, Undetermined 46 | 0.20 (0.03 to 0.38) | open |
 | v0.79 | H\_Known | Confirmed 55, Falsified 4, Undetermined 41 | 0.48 (0.33 to 0.62) | open |
-| v0.85 | H\_Idea\_Leads\_To\_Brand | Confirmed 64, Falsified 4, Undetermined 32 | lift 14 points (6 to 24) | open |
-| v0.85 | owner or leader | Leader ahead 35, Owner ahead 15, Can't tell 50 |  | open |
-| v0.85 | can be checked or not | Checkable claims lead more 48, Moods lead more 3, Can't tell 49 |  | open |
-| v0.85 | known to people | Better known lines lead more 22, Little or no link 33, Can't tell 45 |  | open |
+| v0.85 | H\_Idea\_Leads\_To\_Brand | Confirmed 64, Falsified 4, Undetermined 32 | lift 14 points (6 to 24) | Confirmed, 24 points |
+| v0.85 | owner or leader | Leader ahead 35, Owner ahead 15, Can't tell 50 |  | Owner ahead |
+| v0.85 | can be checked or not | Checkable claims lead more 48, Moods lead more 3, Can't tell 49 |  | Can't tell |
+| v0.85 | known to people | Better known lines lead more 22, Little or no link 33, Can't tell 45 |  | Can't tell |
 | v0.86 | gate | Go 74, Stop 26 |  | open |
 | v0.86 | H\_Hand\_Back | Confirmed 43, Falsified 9, Undetermined 48 | 0.42 (0.15 to 0.68) | open |
 | v0.86 | interview | Yes 15, The other way 25, Can't tell 60 |  | open |
@@ -171,6 +171,8 @@ Table: The forecasts as they were locked. Chances in percent; the expected figur
 | v0.89 | check with a complaint | Falls clearly 80, Hardly moves 4, Can't tell 16 |  | open |
 | v0.90 | H\_Light\_Buyer | Confirmed 17, Falsified 34, Undetermined 49 | 4 points (-4 to 13) | open |
 | v0.90 | H\_Known | More 7, No 27, Can't tell 66 |  | open |
+
+The forecasts were locked at 10:55 US Central on December 25, 2026. The calls of v0.85 had begun at 10:04. By the logs of both studies nobody had opened an answer when the forecasts were locked, and v0.85 was scored at 11:32. Its test came out confirmed, to which we had given 64%, and the lift of 24 points lies at the upper end of the range we expected. Of its three side lines, one ended in the way to which we had given the smallest chance (15%). This is no score.
 
 # 5. What it means
 
