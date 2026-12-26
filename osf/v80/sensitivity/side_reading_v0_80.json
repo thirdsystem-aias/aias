@@ -1,0 +1,75 @@
+{
+ "note": "A side reading. No verdict. The locked reader, its codes and its labels stay.",
+ "study": "v80",
+ "answers_read": 2448,
+ "answers_whose_brands_change": 2,
+ "by_model": {
+  "gemini-4-carbon": 1,
+  "gpt-6-astra": 1
+ },
+ "answers_read_by_model": {
+  "claude-fable-5-2": 816,
+  "gemini-4-carbon": 816,
+  "gpt-6-astra": 816
+ },
+ "brands_found_only_here": {},
+ "brands_found_only_by_the_locked_reader": {},
+ "of_these_in_the_48_questions": 2,
+ "labels": {
+  "locked_reader": {
+   "H_NumberOne": "FALSIFIED",
+   "check_holds": "CONFIRMED",
+   "H_One": "UNDETERMINED"
+  },
+  "side_reading": {
+   "H_NumberOne": "FALSIFIED",
+   "check_holds": "CONFIRMED",
+   "H_One": "UNDETERMINED"
+  }
+ },
+ "labels_that_change": [],
+ "figures": {
+  "locked_reader": {
+   "H_NumberOne": {
+    "same_first": 0.4375,
+    "low": 0.2975472862569277,
+    "high": 0.5774527137430723,
+    "label": "FALSIFIED"
+   },
+   "check_holds": {
+    "held": 0.8984375,
+    "low": 0.8245909066377359,
+    "high": 0.9722840933622641,
+    "label": "CONFIRMED"
+   },
+   "H_One": {
+    "share": 0.6388888888888888,
+    "low": 0.45963100079569463,
+    "high": 0.818146776982083,
+    "label": "UNDETERMINED"
+   }
+  },
+  "side_reading": {
+   "H_NumberOne": {
+    "same_first": 0.4375,
+    "low": 0.2975472862569277,
+    "high": 0.5774527137430723,
+    "label": "FALSIFIED"
+   },
+   "check_holds": {
+    "held": 0.8984375,
+    "low": 0.8245909066377359,
+    "high": 0.9722840933622641,
+    "label": "CONFIRMED"
+   },
+   "H_One": {
+    "share": 0.6388888888888888,
+    "low": 0.45963100079569463,
+    "high": 0.818146776982083,
+    "label": "UNDETERMINED"
+   }
+  }
+ },
+ "tops_that_change": {},
+ "locked_labels_are_those_of_the_study": true
+}
