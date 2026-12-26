@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v1.09. Do the largest brands get their share of AI's recommendations? A description
 
-**Draft r0 of December 26, 2026, before the lock.** This is a **description, and it gives no verdict**. No hypothesis is tested, no bar is set, and nothing here can be confirmed or falsified. It is also a **re-analysis**. Every answer it counts is public and was used in an earlier study of ours (section 2). It adds no answer, calls no model and costs nothing. Nothing in it is a prediction.
+**Revision r0, locked on 2026-12-26 (UTC).** This is a **description, and it gives no verdict**. No hypothesis is tested, no bar is set, and nothing here can be confirmed or falsified. It is also a **re-analysis**. Every answer it counts is public and was used in an earlier study of ours (section 2). It adds no answer, calls no model and costs nothing. Nothing in it is a prediction.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -392,7 +392,7 @@ None of these replaces a file of answers or a size file. The lock pins each of t
 
 ## 12. Declarations
 
-**Conflict of interest.** I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research. TD Bank, which is on the list of US banks and in the cities, issues a financing account for my employer's customers. Samsung Electronics, the parent of my employer, is an investor in Anthropic. Alphabet is one of its five largest customers. Samsung SDS, in which it holds 22.6%, resells Claude and OpenAI's ChatGPT Enterprise. All makers of the measured models are tied to the group in some way, so none is flagged.
+**Conflict of interest.** I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research. TD Bank, which is on the list of US banks and in the cities, issues a financing account for my employer's customers. Several store chains on our lists sell Samsung products, and v0.73's registration names them. Samsung Electronics, the parent of my employer, is an investor in Anthropic. Alphabet is one of its five largest customers. Samsung SDS, in which it holds 22.6%, resells Claude and OpenAI's ChatGPT Enterprise. All makers of the measured models are tied to the group in some way, so none is flagged.
 
 **Financial interests.** Third System, the author's research entity, sells brand diagnostics based on the AIAS measure. A clear answer in either direction could help sell them. This study is built so that it gives none.
 

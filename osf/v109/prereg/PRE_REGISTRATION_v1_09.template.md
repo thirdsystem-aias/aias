@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v1.09. Do the largest brands get their share of AI's recommendations? A description
 
-**Draft r0 of December 26, 2026, before the lock.** This is a **description, and it gives no verdict**. No hypothesis is tested, no bar is set, and nothing here can be confirmed or falsified. It is also a **re-analysis**. Every answer it counts is public and was used in an earlier study of ours (section 2). It adds no answer, calls no model and costs nothing. Nothing in it is a prediction.
+**Revision r0, locked on 2026-12-26 (UTC).** This is a **description, and it gives no verdict**. No hypothesis is tested, no bar is set, and nothing here can be confirmed or falsified. It is also a **re-analysis**. Every answer it counts is public and was used in an earlier study of ours (section 2). It adds no answer, calls no model and costs nothing. Nothing in it is a prediction.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
