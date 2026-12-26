@@ -322,3 +322,9 @@ cd650e359598ae5671221c43e03bc8295df0e2a561cb8408c70a7f6804c354bb  site:scripts/r
 ```
 
 **Effect on the verdicts:** none. There is no result yet.
+
+## Entry 13 (after the answers, before the score, December 26, 2026): spellings joined before the score
+
+A session of Claude that wrote no part of this study, and saw no file of the other studies that will use these answers, got the alphabetical list of the 768 names that aren't in the file of spellings, without counts and without the AI that gave them. It joined 80 of them: 80 to a brand and 0 as no brand. The file `data/joins_v0_80.csv` was committed before anything was scored.
+
+**Effect on the questions, the rules and the bars:** none.
