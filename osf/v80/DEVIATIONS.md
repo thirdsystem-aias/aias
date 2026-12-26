@@ -237,3 +237,19 @@ e11223e70aa45d402cfc4209b0d108a6a7e30417f7d9f4d92ef31c8dd4eb9f61  site:scripts/r
 **If a text changes after this,** the change gets its own entry, with the reason. No sentence on what the result means is made stronger.
 
 **Effect on the verdicts:** none. There is no result yet.
+
+## Entry 10 (after the lock and before the first call, 2026-12-25): one more study will use these answers
+
+**What changes for the reader.** Entries 7 and 8 name the other uses of these answers: a check of a margin, v0.81's comparison, and three studies that make no new calls. This entry adds a fourth study of that kind, begun later on the same day:
+
+| Study | Question |
+|---|---|
+| v1.04 | When an answer leaves a brand out, does the brand's own list of who is named instead foretell other questions better than the category's plain list of leaders? |
+
+Where a text of this study names Entries 7 and 8 for the other uses, this entry belongs with them. v1.04 is the thirteenth study of Entry 8's group. The texts that say twelve were written before and stay as they are. The register lists it from its third version on: https://osf.io/ec6wh, folder `registers/free_studies_2026-12-25`.
+
+**The same terms.** Everything that Entry 8 says about those studies holds for v1.04 too: its registration and anchor have to be public before the first call here, it is scored once and after all that Entry 8 puts first, it uses the codes and joins as published, and it has no result if this study has none.
+
+**What it prints.** For a brand whose two lists differ, the names that stand on only one of them, in alphabetical order, with the distance between them in points. It prints no number one and no order of brands.
+
+**Effect on the verdicts:** none. There is no result yet.
