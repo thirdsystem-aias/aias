@@ -155,3 +155,11 @@ No label changes. `H_Next` isn't read yet; its run without the marked brands wil
 **The short statement.** Entry 9 quotes sentences "Added to the paper's Declarations". The author decided on December 24, 2026 that the joint paper prints his own statement in their place, word for word. Since December 25, 2026 it ends its second sentence as in the paper of v0.75, because the registration marks brands with a tie: "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research." The paper points to Entry 9 for the brands, the sources and the figures without them. The marks in the table of brands stay.
 
 **Effect on verdicts.** None.
+
+## Entry 11 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.72-r4 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `c8f89c97820cbc64022d676b7e95a934e68d8294489dfd797c8c1a5be061ec23`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
