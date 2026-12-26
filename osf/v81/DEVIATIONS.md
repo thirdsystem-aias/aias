@@ -103,3 +103,38 @@ Logged here before scoring if used: another version of the model during the coll
 The questions ask for names only, so these forms should be rare. But this study compares AIs, so a habit of one AI alone would count: DeepSeek would look further away than it is. In made-up answers where DeepSeek alone wrote every name with a possessive, and nothing was joined, the label was UNDETERMINED, and FALSIFIED once those forms were read. Names that go to the list of spellings can be joined before the scoring. The locked reader, its codes and the registered label stand. After the result, `sensitivity/side_reading.py` (SHA-256 `bfc34566c2b37ab0f0e89cbf83421d005e9234eccab0fbeb206aacb5cb383ef4`) rewrites only these forms, reads all answers again with the same reader, counts the answers whose brands change, by AI, and runs the tests on both readings. The paper prints the count whatever it is, zero included, and if a label would change, the paper, the report and the site say so. A small program written the same evening adds this sentence to the paper's words: `papers/v0_81/side_sentence.py` (SHA-256 `ac210627f199e06c6241a6ce4e2c2f8cc3e4cc8b6fd582121e626524280d9ccb`). The files in the table above don't change. The script's output is published with it.
 
 **Effect on the verdict:** none. There is no result yet.
+
+## Entry 5 (after the lock and before DeepSeek was asked, 2026-12-25): the texts corrected
+
+**When.** This entry was made at 18:19 US Central on December 25, 2026. DeepSeek hadn't been asked anything. v0.80, whose answers this study uses, hadn't asked its first question either. No question, call, rule, bar, code or label changes.
+
+**What.** Another session of Claude (Opus 5.6), which had written none of these texts, read the paper, the report and the page for every ending on made-up results. What it corrected:
+
+| Fault | Change |
+|---|---|
+| After a "falsified" the paper said that there is no reason to expect a different picture from DeepSeek. The test is about an average, and single brands can differ a lot | It says that a single brand or category can still differ, and where to look |
+| No text said that the shares depend on who wrote the questions | The paper, the report and the page say it, with the result of v0.75 (scored on December 25, 2026): 39 of 68 brands kept their share within the printed margin when two other AI models wrote the questions. The four models get the same questions here, which helps the comparison. The list of brands far from the others could be another one with other questions |
+| "The five most named" didn't say among which brands | Among all brands that a model named. There is no list of brands |
+| The statement on conflicts of interest said that some brands with ties "may be" in the study | The registered statement stays word for word in the paper. A sentence after it gives the number of brands with a mark in v0.80's table of ties that were named here. The report and the page say that some of those brands are in the study |
+
+The report and the page speak as "we". Each text has one thing that a brand manager can do, and it fits the ending. The page names who takes responsibility for the publication.
+
+**SHA-256 of the files.** They take the place of the sums in Entry 4 where a file is named there. The second program and `side_sentence.py` haven't changed. The files of the site aren't in this repository.
+
+```
+2673bdedf2398947e2816452a18276c5c9de3f53cb5d441e95a2050aa4a95849  papers/v0_81/v0_81_paper_template.md
+0fd1327d6b2f20ca682fa6ffc34954f1eba5afc1648ac5598998411efd5f522f  papers/v0_81/texts_v0_81.py
+bc58061a3109cc036499559163def95b66fbff10ae9afcd92594144277fb4c8c  papers/v0_81/fill_paper_v0_81.py
+3ccb71e7b6a61111a38bee43c3a04cc81e165f068600ebf56fc993dd899436e3  papers/v0_81/make_release_v0_81.py
+ac210627f199e06c6241a6ce4e2c2f8cc3e4cc8b6fd582121e626524280d9ccb  papers/v0_81/side_sentence.py
+8c55ddc0abbadd74d0df833861dc78cc08a695bce2fdd4cb694fcb5ccc0df6da  osf/v81/second_scorer/second_score_v0_81.py
+30b1651156b958d56cf5278a2c7db94a4e4e4fdc9c32b353a940838899e3812b  site:content/deepseek-words.json
+75d7178b59f3ed0079da1cb69b7ffa082dde4cba424655b3651c4af3803f0739  site:scripts/deepseek/fill.py
+c70236f6dc24dffef3aebb4ee5b86c40d5bffcad8d84ad722d13ba2b8d5d6939  site:scripts/deepseek/report.py
+f9eabeebd7eb1f1f097c1df30cbf9424c0a84494a023680f2cc23316a8a0b52b  site:scripts/deepseek/site_entries.py
+7833a045c5a385733f9d8332dea3403023f09540ab460155b577bbabf7af11ec  site:boards/DeepSeek.dc.html
+```
+
+**If a text changes after this,** the change gets its own entry, with the reason. No sentence on what the result means is made stronger.
+
+**Effect on the verdict:** none. There is no result yet.
