@@ -138,3 +138,30 @@ The locked scorer decides. With its four readings the second scorer gives the sa
 The questions ask for names only, one per line, so these forms should be rare. How rare isn't known, because no AI has been asked. This study has no step that joins spellings, so a missed name stays missed. In made-up answers with 30% of the names in such forms, no label changed. The locked reader, its codes and the registered labels stand. After the result, `sensitivity/side_reading.py` (SHA-256 `bfc34566c2b37ab0f0e89cbf83421d005e9234eccab0fbeb206aacb5cb383ef4`) rewrites only these forms, reads all answers again with the same reader, counts the answers whose brands change, by model, and runs the tests on both readings. The paper prints the count whatever it is, zero included, and if a label would change, the paper, the report and the site say so. Two small programs written the same evening add this sentence to the texts: `papers/v0_79/side_sentence.py` (SHA-256 `ac210627f199e06c6241a6ce4e2c2f8cc3e4cc8b6fd582121e626524280d9ccb`) and `papers/v0_79/fill_with_side_v0_79.py` (SHA-256 `ffcc4fce4f98892cbc5eec0d441343ed1ae7b08a2ea7b3f1c64ea2ac9aee5171`). The files in the table above don't change. The script's output is published with it.
 
 **Effect on the questions, rules, scorer and verdicts:** none. One sentence of the texts is left out in the case named above. No verdict exists.
+
+## Entry 7 (after the lock and before the gate, 2026-12-25): two corrections in the texts of the report and the page
+
+**When.** This entry was made at 18:15 US Central on December 25, 2026, before the gate was read and before any AI was asked. No question, rule, bar, code or label changes, and no registered sentence.
+
+Another session of Claude (Opus 5.6), which had written none of these texts, read them for every outcome on made-up results.
+
+1. *Advice that contradicted itself.* If naming goes closer with the survey and the survey's extra link isn't confirmed, the report told a brand manager to use a survey and, in the next paragraph, not to buy one. It now says: set a survey beside your search numbers if you already have one, and don't buy one for this alone. The report has one piece of advice, under "One thing to do".
+2. *Voice.* The study page says "we", as the report does.
+
+After a falsified first test the advice no longer adds that a smaller extra link may exist, because the link can also run the other way. The registered sentence, which says it, stays in the report.
+
+**SHA-256 of the files.** Only `readout_v0_79.py` and the tests differ from the files of Entry 6.
+
+```
+c0af3a43087004635569816172c41b4dacb22c000f0bf766e63d6771784ea771  papers/v0_79/values_v0_79.py
+2a840b7042ea1ecb4e7230ff56faad4339f193005124a46142149805ec99b84d  papers/v0_79/readout_v0_79.py
+bea6c19bafad4fa811282405c026511e89cd140281373de746e7129173f87a43  papers/v0_79/paper_texts_v0_79.py
+110c6a643ca56c4be437a8b0572e45d4d3de6306102291f177bd9258687342f3  papers/v0_79/fill_v0_79.py
+ffcc4fce4f98892cbc5eec0d441343ed1ae7b08a2ea7b3f1c64ea2ac9aee5171  papers/v0_79/fill_with_side_v0_79.py
+ac210627f199e06c6241a6ce4e2c2f8cc3e4cc8b6fd582121e626524280d9ccb  papers/v0_79/side_sentence.py
+cb84bbb6c54041a393470b8d208d6fc35072af2813526472c8dca44740e236eb  papers/v0_79/test_fill_v0_79.py
+6e8620a5de5142e39ad2755d5a0b23ad78649189c7dc617425cc3b7937c67505  reports/build_brief_v0_79.py
+eee231338f63fcda814c967b78eba2987ca91eb2c3ad79ae5645387af2e0e91f  scripts/build_paper_v0_79.py
+```
+
+**Effect on the questions, rules, scorer and verdicts:** none. No verdict exists.
