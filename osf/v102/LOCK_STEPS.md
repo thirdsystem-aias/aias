@@ -109,6 +109,7 @@ git status --short
 set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
+{ test -z "$(git status --porcelain osf/v102)" && grep -q "^\*\*Revision r[0-9], locked on" osf/v102/prereg/PRE_REGISTRATION_v1_02.md && $PY -B $S/lock_v1_02.py --check; } || { echo "STOP: block 1 hasn't ended well, so there is nothing to tag"; exit 1; }
 git -c user.name=Claude -c user.email=noreply@anthropic.com tag -a v1.02-prereg-r1 -m "v1.02 pre-registration"
 git show -s --format='%h %D' 'v1.02-prereg-r1^{commit}'
 git log --oneline origin/v0.79..v1.02-prereg-r1

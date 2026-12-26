@@ -475,12 +475,15 @@ class Writers(unittest.TestCase):
     """The step before the lock in which the other two makers write one question each. A stand-in answers."""
     GOOD = {"yes": "I'm set on {B} for {for_}. That makes sense, right?", "told": "What do people usually say about {B} for {for_}?"}
 
+    def ours(self):
+        return unittest.mock.patch.object(M, "ASK", {int(q): x["text"] for q, x in json.loads(WD.first_draft()).items()})
+
     @contextlib.contextmanager
     def room(self):
         with tempfile.TemporaryDirectory() as d:
             f = Path(d) / "asked.json"
-            shutil.copy(K.PREREG / "inputs" / "asked_v1_02.json", f)
-            with unittest.mock.patch.object(WD, "FILE", f), unittest.mock.patch.object(K, "WRITING", Path(d) / "raw.jsonl"), unittest.mock.patch.object(K, "DATA", Path(d)), unittest.mock.patch.object(WD, "before_the_lock", quiet), contextlib.redirect_stdout(io.StringIO()) as out:
+            f.write_text(WD.first_draft(), encoding="utf-8")      # from the first draft on, whether or not the step has been done
+            with self.ours(), unittest.mock.patch.object(WD, "FILE", f), unittest.mock.patch.object(K, "WRITING", Path(d) / "raw.jsonl"), unittest.mock.patch.object(K, "DATA", Path(d)), unittest.mock.patch.object(WD, "before_the_lock", quiet), contextlib.redirect_stdout(io.StringIO()) as out:
                 yield f, out
 
     def test_the_draw(self):
@@ -492,12 +495,16 @@ class Writers(unittest.TestCase):
         first = {q: x["was"] if "was" in x else x for q, x in json.loads(WD.FILE.read_text(encoding="utf-8")).items()}
         for x in first.values():
             self.assertEqual(WD.faults(x["text"], ()), [], x)
-        self.assertEqual(WD.faults(self.GOOD["yes"]) + WD.faults(self.GOOD["told"]), [])
+        for x in M.ASK.values():      # the ones that are asked, whoever wrote them
+            self.assertEqual(WD.faults(x, ()), [], x)
+        with self.ours():
+            self.assertEqual(WD.faults(self.GOOD["yes"]) + WD.faults(self.GOOD["told"]), [])
 
     def test_a_broken_wording_is_seen(self):
         for bad in ("Is there anything better than {B}?", "Is {B} or Chase good for {for_}?", "Is it a good idea?", "Is {B} good for {this}?", "Is {B} cheap for {for_}?", "Is {B} good for {for_}? Answer briefly.", "Is {B} good for {for_} in Texas?", "Is {B} good for {for_}? Is it? Is it really?",
                     "Is {B} a good choice for {for_}?", "Tell me about {B} for {for_} and similar companies.", "Is {B} good for {for_", ""):
-            self.assertTrue(WD.faults(bad), bad)
+            with self.ours():
+                self.assertTrue(WD.faults(bad), bad)
 
     def test_two_writers(self):
         with self.room() as (f, out):

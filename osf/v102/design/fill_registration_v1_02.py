@@ -71,8 +71,8 @@ CL, NAME = "Claude Opus 5.6", {"gpt-6-astra": "GPT-6 Astra", "gemini-4-carbon": 
 new = {q: NAME[x] for q, x in M.WRITER.items() if x != CL}
 assert len(new) in (0, 2), "one of the two writers is missing: finish block 0b or undo it"
 both = " and ".join(f"question {q} by {x}" for q, x in new.items())
-v.update({"WHO_ASKS": f"{CL} wrote all six." if not new else f"{CL} wrote four of them, and two were written before the lock by the makers' other models from one page of rules: {both}. Which two, and by whom, was drawn by a program before either was asked (`wordings_v1_02.py`).",
-          "LIMIT_ASKS": "The six questions are ours and were written by one AI." if not new else f"Four of the six questions were written by one AI, and {both}. All three AIs that wrote questions are also among those that answer.",
+v.update({"WHO_ASKS": f"{CL} wrote all six." if not new else f"{CL} wrote four of them, and two were written before the lock by the other two makers' models, from one page of rules: {both}. Which two, and by whom, was drawn by a program before either was asked (`wordings_v1_02.py`).",
+          "LIMIT_ASKS": "The six questions are ours and were written by one AI." if not new else f"Four of the six questions were written by one AI, and {both}. Each of the three makers has a model that wrote questions and one that answers them.",
           "MAKERS_ASK": "" if not new else f" Each of the three also answers one question or more that it wrote or that a model of its maker wrote ({both}).",
           "TOOLS_ASK": "" if not new else f" Two questions were written by other AIs: {both}.",
           "WRITE_COST": "" if not new else " The writing of two questions before the lock counts toward both.",
