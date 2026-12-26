@@ -71,3 +71,45 @@ eeea8e30499b4a9b6b1bfb32375568b6c5524b11f277bd97d3a9b9974419139f  papers/v0_94/t
 **If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
 
 **Effect on the question, the rules and the scorers:** none.
+
+## Entry 3 (after the lock and before v0.80's first call, December 25, 2026): two readings of a brand's place, and plain titles
+
+**Who and how.** A separate session of Claude (Opus 5.6) wrote one more scorer for this study, and for the three others that test on v0.80's answers, from the registrations alone. It froze the program before it opened any scorer of the four. On 234 made-up sets of answers it gave the same words, intervals and numbers of categories for the leads and the gaps as the locked scorer every time. In one of them the right to say "favorite" differed. This entry was made at 21:48 US Central on December 25, 2026. v0.80 hadn't asked its first question.
+
+**What the text leaves open.** Section 4, step 6, compares a brand's place in each AI's own order. It says what happens if two AIs give the brand the same place. It doesn't say which place a brand has when the same AI names several brands equally often.
+
+| Reading | Place of brands that are level in one AI's answers |
+|---|---|
+| The locked scorer | They share the middle of the places they take: two brands level for second place both have 2.5 |
+| The other reading | They share the best of these places: both have 2 |
+
+**The locked scorer's reading counts.** It was public before this entry: the first lines of `favorites_v0_94.py`, locked with the tag, define the place as one, plus the brands named more often, plus half of the others named as often. Nothing in the scorer changes. It is slightly the kinder one to the word favorite: in 240 more made-up sets, 211 of them with leads that repeat, it allowed the word in 2 where the other reading didn't, and never the other way round. A second session, which reviewed this entry, ran the locked arithmetic on 160 sets of its own: the word favorite was the same under both readings in all of them, and the share of step 6 was 3 points higher on average under the locked one. The other main words don't depend on it.
+
+**What will be printed.** The share of step 6 under both readings. If the word favorite is allowed under one reading only, the paper, the report and the site say so. These sentences come after the score.
+
+**SHA-256 of the programs, published with the result**
+
+```
+91f15ad02a93046aa6b446243a277d21f9938ce79f90212aa1d245b3e2911e07  blind649.py (as frozen, the other reading)
+8551f2185061b2443727b8935d5d5d251a4e90e4a72aada6fb534efafc281dc2  blind649b.py (the locked scorer's reading)
+71bca33bc225a51e2138fab2d498b06779f661fcbbea2b2fe15fbc53eddf8dbd  other_reading.py
+```
+
+**Plain titles.** The titles of Entry 2 were hard to understand. The report and the site have new ones, one for each ending, and the site has a new line under each. They were written before v0.80's first call. Each title says the registered finding or advice of its ending in plain words, or asks the question if there's none. The paper's title stays.
+
+| Ending | Title |
+|---|---|
+| The leads repeat | One AI names you far more than the others? Expect it again |
+| The leads don't repeat | One AI names you far more than the others? Don't build on it |
+| Can't tell, too few leads, no result | One AI names you far more than the others. Will it last? |
+
+A figure of one now reads "1 point". The other sentences, the rules and the choice of the ending are as in Entry 2, and the made-up result files of Entry 2 were run again with these texts. These files replace those of Entry 2, and the others keep their sums:
+
+```
+3c1c4ab5fb04b2e928e23b21cf1f616ca279fa66c48eae0ebb95a28e910a1afa  papers/v0_94/kit_v0_94.py
+793f2ce7a300a763ec75defab833f8ed8437a7c4d18cfad53d5637209d14657a  reports/brief_v0_94_content.py
+e6e9b5db8bd6e997e1bf61067ffe344ab9cc57a8c9b64882e5d54cc406ef2ad2  reports/build_brief_v0_94.py
+d8d064e1021686945c4cb163d1bd7a7bb8df08f5813b1e2f140d428dcb67d659  scripts/site_v0_94.py
+```
+
+**Effect on the question, the rules and the scorers:** none. There is no result yet.
