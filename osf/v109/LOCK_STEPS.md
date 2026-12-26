@@ -6,7 +6,7 @@
 export LOCK_ENV=/full/path/to/lock_env_109.sh
 ```
 
-**Rehearsed.** On December 26, 2026 every block below ran as written on a copy: a remote that is a folder, made-up answers at the paths of the real files, and a deposit program that deposits nothing. The scorer refused before the tag, without the anchor, after a change to a locked file, and a second time. The real deposits and the real remote need the network and were not part of it. This paragraph was added after the rehearsal, and no block changed.
+**Rehearsed.** On December 26, 2026 every block below ran as written on a copy: a remote that is a folder, made-up answers at the paths of the real files, and a deposit program that deposits nothing. The scorer refused before the tag, without the anchor, after a change to a locked file, and a second time. The real deposits and the real remote need the network, so the rehearsal left them out. No block changed when this paragraph was added afterwards.
 
 ## 1. Last checks, one commit
 
