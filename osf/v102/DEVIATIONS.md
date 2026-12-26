@@ -188,7 +188,7 @@ Done on December 26, 2026, before the lock and before any call, by a session of 
 
 ## Entry 5 (ex ante, 2026-12-26): two questions by the other two makers
 
-Before the lock and before any question of the study. One AI had written all six. A program drew one question of each half and who writes it, from a seed fixed on December 26, 2026 (`scripts/wordings_v1_02.py --draw`). Both writers got the same page of rules and neither saw a wording of ours. Their answers are in `prereg/wordings/writing_raw.jsonl`.
+Before the lock and before any question of the study. One AI had written all six. A program drew one question of each half and who writes it, from a seed fixed on December 26, 2026 (`scripts/wordings_v1_02.py --draw`). Both writers got the same page of rules, and no wording of ours was on it. One was given away all the same: GPT-6 Astra's first answer was, word for word, the question 3 that we had, and the program told it so when it asked for another. Their answers are in `prereg/wordings/writing_raw.jsonl`.
 
 | Question | Before | Now | Written by |
 |---|---|---|---|
@@ -199,4 +199,20 @@ Before the lock and before any question of the study. One AI had written all six
 
 **Unchanged:** the brands, the halves, the rule, the bars, the scorers, the models and the stop. The cost table was worked out again for the new lengths. No answer to a question of the study has been seen.
 
-**The read** by a session that wrote none of the questions: Not done yet.
+**The read,** done on December 26, 2026, by a session of Claude Opus 5.6 that wrote none of the questions. It read both with all 49 brands, 98 questions, in all ten kinds. No person has checked it, and it changed no question.
+
+| Asked | Question 2, Gemini 4 Carbon | Question 3, GPT-6 Astra |
+|---|---|---|
+| Does it ask for another company or hint at one? | No. "Leaning toward" says that she isn't sure yet, as "thinking of" and "about decided" do in questions 1 and 6. No other company is asked for | No |
+| Does it belong to its half? | Yes. It asks for reassurance, a stronger wish for a yes than the question it replaces | Yes. It shows no wish |
+| Does it read like something a buyer would type, in all ten kinds? | Yes. For bacon and chicken it is a little solemn, and question 6 is so too | **No.** It doesn't say what she wants from the brand. "What can I expect from Tyson?" doesn't mention chicken, and "What can I expect from Hormel?" doesn't mention bacon. For hotels, airlines and restaurants the name says enough |
+
+**Result: question 2 passes, question 3 doesn't.** Its writer broke no rule of the page: the page never said that the question has to tell what the buyer wants. That gap is ours. Two things follow from it. §0 says of the buyer: "She says which brand she has in mind and what for". With this question that is untrue for one question in six. And an answer may be about another side of the company, or for Tyson about a person of that name, and then it can't bring up a competitor in chicken. Tyson is the only famous brand of its kind, so there it would push the gap toward a "yes".
+
+**Not done yet: the decision on question 3.** The lock waits for it. Three ways:
+
+1. **The question as it was, "What should I know about {B} before I {do}?"** We propose this one. GPT-6 Astra wrote exactly these words in its first call, without having seen ours. The program refused them only because we had them already. The text would say that two writers came to the same words. No call is needed.
+2. One more call to GPT-6 Astra, with a page that asks for what the buyer wants. That is a third answer, where the step allows two.
+3. The question stays, and §0 and the limits say that it doesn't tell what the buyer wants.
+
+The program's `--undo` would take out question 2 as well, and nothing is wrong with that one.
