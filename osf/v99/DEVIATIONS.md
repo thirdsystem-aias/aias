@@ -69,3 +69,13 @@ Done on December 26, 2026, before any call of this study, by a session of Claude
 **What it does to the labels.** Nothing. The margin is described only, as before. No question, call, bar, test, program or scorer was changed.
 
 **Where the two figures come from.** The 89% was worked out on v0.75's public answers when this study was designed: its 36 questions against 28 older ones, 68 brands, with the brands of one list shuffled 2,000 times. Run again for this entry, it gave 89% (84% to 94%). The program of that run isn't in this folder. The 107 of 132 is in v0.75's log, Entry 13. Both were seen after v0.75's result.
+
+## Entry 2e: the lock steps ask origin after every push (before the lock)
+
+Done on December 26, 2026, before any call of this study, by the session of Entry 2d. **No other session has reviewed this entry yet.**
+
+**Why.** On December 26 the server refused a push of another study of this program, the next step ran all the same, and that study's score started before its codes and joins were on origin (v0.80's log, Entry 14). The steps of this study had the same weakness: a block after a failed push could still be started.
+
+**What changed.** `LOCK_STEPS.md` and the kit's tests, nothing else. Every push now stands in a block of its own, which can be run again. After the push the block asks origin, and it goes on only if origin shows the commit. Every block that has to come after a push asks origin first. The anchor waits for the receipt of the deposit, and the calls wait for the receipt of the anchor's deposit. One step is new: the joins of spellings and the entry that names them are pushed before the score, and the score refuses to start until origin shows them. Before, they were committed before the score and pushed with the result. Two new tests read the lock steps. They fail if a push isn't followed by that question to origin, or if the score could start before the joins are on origin.
+
+**What it does to the study.** Nothing. The registration, the questions, the calls, the rules, the bars and the three scorers are unchanged. The registration's promise on the joins (§3: committed before the score and named in this log) stands, and the steps now ask for more than it does.
