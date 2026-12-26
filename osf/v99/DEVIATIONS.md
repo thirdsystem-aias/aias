@@ -59,3 +59,58 @@ Done on December 25, 2026, before any call, by another session of the same AI mo
 ## Entry 2c: the separate review of Entry 2b (before the lock)
 
 Done on December 25, 2026, before any call, by another session of the same AI model that hadn't written that change. A program compared the files before and after it: the 800 questions are the old 956 without the 52 further searches of three categories, in the same words and order, and the 384 searches are the old list without them. The scorers, the tests and the text name the further searches nowhere else. Entry 2b tells what was there. Gemini goes out by single calls, with the settings of v0.80. Nothing in the kit was changed. The drafts of the paper still spoke of 100 searches and would have failed on the new result file; they follow Entry 2b now.
+
+## Entry 2d: two sentences on v0.75's margin (before the lock)
+
+Done on December 26, 2026, before any call of this study, by a session of Claude Fable 5.2, a model of the same maker as the one that wrote the kit and one of the three models that this study asks. A separate review of the January registrations had asked for both changes on December 25. v0.80's answers had been collected by then and were public. The session that made this change opened none of them, and no result of v0.80. **No other session has reviewed this entry yet.**
+
+**What changed.** Two sentences of the registration. In §1 the table said of v0.75's widened margin that "nearly everything passes", which could be read as if the margin worked. It now says that passing it says little, and it adds how the range that we print for one list did when it was looked at after v0.75's result: it held for 107 of 132 brands (81%) in eight other categories. §4 keeps its promise for the case that the two shares are within 10 points, and adds that no text calls the range a 95% margin, whatever comes out. The change log at the end of the registration names this entry, and the draft line at its top carries the new date.
+
+**What it does to the labels.** Nothing. The margin is described only, as before. No question, call, bar, test, program or scorer was changed.
+
+**Where the two figures come from.** The 89% was worked out on v0.75's public answers when this study was designed: its 36 questions against 28 older ones, 68 brands, with the brands of one list shuffled 2,000 times. Run again for this entry, it gave 89% (84% to 94%). The program of that run isn't in this folder. The 107 of 132 is in v0.75's log, Entry 13. Both were seen after v0.75's result.
+
+## Entry 2e: the lock steps ask origin after every push (before the lock)
+
+Done on December 26, 2026, before any call of this study, by the session of Entry 2d. **No other session has reviewed this entry yet.**
+
+**Why.** On December 26 the server refused a push of another study of this program, the next step ran all the same, and that study's score started before its codes and joins were on origin (v0.80's log, Entry 14). The steps of this study had the same weakness: a block after a failed push could still be started.
+
+**What changed.** `LOCK_STEPS.md` and one new program in `checks/`, nothing else. Every push now stands in a block of its own, which can be run again. After the push the block asks origin, and it goes on only if origin shows the commit. Every block that has to come after a push asks origin first. The anchor waits for the receipt of the deposit, and the calls wait for the receipt of the anchor's deposit. One step is new: the joins of spellings and the entry that names them are pushed before the score, and the score refuses to start until origin shows them. Before, they were committed before the score and pushed with the result. A new program, `checks/lock_steps_check_v0_99.py`, reads the lock steps, and section 1 runs it before the lock. It fails if a push isn't followed by that question to origin, or if the score could start before the joins are on origin. One sentence of the steps was wrong and is set right: after the joins, the spellings of a new brand stay on the list of names. The spellings joined to a listed brand leave it, and so do the lines that are no brand. The line that copies the tagged files for the deposit no longer sends `git archive` through a pipe into `tar`. On made-up runs that pipe ended with an error by chance, in 2 of 80 tries, with every file in place, and it stopped a block once.
+
+**What it does to the study.** Nothing. The registration, the questions, the calls, the rules, the bars, the three scorers and every file in `scripts/` are unchanged. The registration's promise on the joins (§3: committed before the score and named in this log) stands, and the steps now ask for more than it does.
+
+## Entry 2f: section 5 on mixed categories, exact figures, and three smaller corrections of the text (before the lock)
+
+Done on December 26, 2026, before any call of this study, by Claude Opus 5.6, in the session that had made Entries 2d and 2e as Claude Fable 5.2. **No other session has reviewed this entry yet.**
+
+**What was seen.** v0.80 had been scored and was public by then. This session opened none of its answers, codes or results. It did read one line with the main result of v1.45, a free study on v0.80's answers: whether several writers do better than one was undetermined, and at the same number of questions three writers cut the squared miss by 16%. The four corrections had been decided before that line was read, and none of them rests on it.
+
+| Where | What was wrong or missing | What the text says now |
+|---|---|---|
+| §5 | No made-up case had categories that don't behave alike, and none had models that share their habits | Seven cases, all that were tried, with their program and file in `design/`. With six categories alike and two with a gap as in v0.75 the answer is still yes in 63% of studies. So a yes speaks of the categories on average and has to be read beside each category's figures |
+| §5 | "Up to 8%" counted one direction only. Halves were rounded away, so 0.5% was printed as 0% | 9.5%, both directions together. All shares in §5 are printed as they came out, 0.5% (1 of 200 studies) included |
+| §8 | One model was named as the writer of the text | Both are named, with what each did |
+| §9 | It didn't say which printed forms the reader misses | Limit 11 names four of them |
+
+**What it does to the study.** No question, call, rule, bar, label, scorer or sentence of an ending was changed, and no file in `scripts/`. The weakness in the first row is described and not mended: the rule for a yes is the same as before.
+
+## Entry 2g: the second look at Entries 2d, 2e and 2f, and what it changed (before the lock)
+
+Done on December 26, 2026, before any call of this study, by another session of Claude Opus 5.6 that had written no part of the study. It compared every file with the state of December 25 (commit 735f54f5).
+
+**What it found.** Entries 2d, 2e and 2f changed no question, call, rule, bar, label or scorer, and no file in `scripts/`. Every row and share of §5, the costs of §7, the counts of §2.1 and the two figures of Entry 2d agree with the files they come from, checked by a separate program. The seven cases of Entry 2f come out the same when they are run again, and a log of the session shows no other case. Five places weren't exact, and they are mended here.
+
+| Where | What was wrong or missing | What was done |
+|---|---|---|
+| §6 and the scorer's texts | §5 says that a yes speaks of the categories on average. The sentences of a yes and a no said "In these categories" | Both begin with "On average over these categories". What a brand manager can do after a yes says so too |
+| §5 and the printed result | §5 says that the figures of every category are printed with the result. The scorer wrote them into its data file and left them out of the printed outcome | The outcome has a table with every category, and a new test asks for it |
+| §2.3 and §4 | "From v0.80's own answers" could be read as their full text. The study reads the lines that v0.80's reader kept: one for each different brand, five at most, cut at a comment and at 60 characters | The text says it. `checks/kept_lines_check_v0_99.py` read 2,016 public answers of v0.71, v0.72 and v0.73 that asked for five names or fewer, in both ways: the names were the same in all of them. No answer of v0.80 was used for that |
+| §1 | The range of v0.75 held for 81% of brands in eight other categories with the error of one list. With the error of both, as this study uses it, v0.75's log gives 88% | Both figures stand there |
+| §5 | The cases with six categories left out how often a small real gap gets a yes | One sentence, from the same file: up to 10.5% with a gap of 0.05 |
+
+**What Entry 2f left unclear about v1.45.** Its line can be read as if v1.45 couldn't tell whether several writers help at all. What was undetermined is its main test: three writers against twice the questions by one. At the same number of questions three writers cut the squared miss by 16% (13% to 19%). The session of Entry 2f read that in a note between sessions, and so did this one. Neither opened v0.80's answers, codes or results. Another session of the program scored v0.80 and is to run the lock steps, so it knows that result. §1 now says what was seen. The questions, the rules and the bars are those of December 25, before v0.80's first answer.
+
+**What it does to the study.** No question, call, rule, bar, label or figure is changed. In `scripts/` two sentences of the scorer, its printed table and one test are new. The second and the blind scorer are unchanged.
+
+**What stays weak.** The rule for a yes is the same: with six categories alike and two with a gap as in v0.75 it still says yes in 63% of made-up studies. No person checked these entries.

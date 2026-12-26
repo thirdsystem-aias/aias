@@ -291,6 +291,16 @@ class Rule(unittest.TestCase):
                 self.assertAlmostEqual(got["ours_asked_again"], st.mean(again_))
                 self.assertIn(S.REPEAT, S.outcome(v))
 
+    def test_every_category_is_printed_with_the_result(self):
+        with study():
+            for rule in (alike, back):
+                v = S.verdicts(rows(records(rule)), S.old())
+                t = S.outcome(v)
+                self.assertIn("On average over these categories, ", t)
+                for c in v["categories"]:
+                    x = v["beside"]["one_category"][c]
+                    self.assertIn(f"| {K.NAMES[c]} | {x['order']:.2f} | {100 * x['move']:.0f} points |", t)
+
     def test_joins(self):
         with study() as d:
             (K.DATA / "joins_v0_99.csv").write_text("category,spelling,brand\njeans,Zzyzx Denim Co,Zzyzx\njeans,Zzyzx,Zzyzx\njeans,Levys,Levi's\njeans,Look at the seams,\n", encoding="utf-8")

@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.99 (do our questions match what shoppers type into Amazon?): three AI models get the words of real shoppers, the same needs said by an AI, and our own questions
 
-**Revision r2, draft of December 25, 2026.** No model has been asked anything for this study.
+**Revision r2, draft of December 26, 2026.** No model has been asked anything for this study.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -39,7 +39,7 @@ Searches are short and mostly name a feature or a buyer ("waterproof jackets for
 |---|---|
 | Public chat logs (WildChat, Arena) | Read on December 25, 2026: about eight usable questions in skincare, one in spirits, none in makeup, hotels or car insurance |
 | LMSYS-Chat-1M, MS MARCO, ORCAS, GooAQ, InsuranceQA | Their terms rule out publishing the questions or commercial use |
-| The widened margin of v0.75 as the main test | It holds 89% of brands even when their names are shuffled, so nearly everything passes. It is printed beside the result |
+| The widened margin of v0.75 as the main test | With the error of both lists counted, it holds 89% of v0.75's brands even when their names are shuffled, so passing it says little. The range as we print it for one list held for 107 of 132 brands (81%) in eight other categories, looked at after the result, and with the error of both lists counted, as here, for 116 (88%). So it isn't a 95% margin. It is printed beside the result |
 | Our questions against people's words alone | It would mix what is asked for with who asks |
 
 **Three simple explanations, and what happens to each.**
@@ -52,7 +52,7 @@ Searches are short and mostly name a feature or a buyer ("waterproof jackets for
 
 **What a no wouldn't tell.** A search often names one item ("brown mascara"), and our questions ask for brands of the whole category. An AI may name makers of mascara for the first and makers of everything for the second. That is a real difference between the two kinds of question, and it counts as one. It doesn't show that either list is wrong.
 
-**Known before this text.** The drafter, an AI, had read v0.75's results, the 40 random searches a category of the design and then all the searches, and v0.80's questions. No answer of v0.80 existed when the searches, the sentences, the rules and the bars were fixed (December 25, 2026).
+**Known before this text.** The drafter, an AI, had read v0.75's results, the 40 random searches a category of the design and then all the searches, and v0.80's questions. No answer of v0.80 existed when the searches, the sentences of the twins, the rules and the bars were fixed (December 25, 2026). The changes of December 26 came after v0.80's answers were public, and the last ones after its score. The sessions that made them opened none of its answers, codes or results. Two of them had read the main result of v1.45, a free study on v0.80's answers (`DEVIATIONS.md`, Entries 2f and 2g). No question, rule or bar was changed on that day.
 
 ## §2 Design
 
@@ -114,7 +114,7 @@ Examples, number 7 of each set in outdoor jackets:
 
 For each category two lists of 24, joined, each brand once:
 
-- **from questions like ours:** the brands named in the most answers of v0.80's four main sets. **Open until v0.80 is scored:** `inputs_v0_99.py` then writes them by this rule, and the lock can't be made without them.
+- **from questions like ours:** the brands named in the most answers of v0.80's four main sets, as v0.80's own program read and joined them. **Open until v0.80 is scored:** `inputs_v0_99.py` then writes them by this rule, and the lock can't be made without them.
 - **from shoppers' words:** the brands named most in the answers to the 48 searches here, counting the searches that all three models answered. This list can only be made after the calls, by this rule.
 
 Of equals, the first in the alphabet, compared as in §3. So a category has 24 to 48 brands. A list from v0.80 alone would leave out what only shoppers' words bring up, and would favor a yes (§5). The result with v0.80's 24 alone is printed beside, and so is the share of names outside them, for shoppers' words and for ours.
@@ -168,9 +168,9 @@ The bars are choices, made before any answer. Two lists that differ by chance al
 
 **SECOND: kind or writer?** In each category, the gap of twins against ours less the gap of people against twins. KIND if the whole interval is above zero, WRITER if it is below, otherwise CAN'T TELL. For people against twins only the first 24 searches count, in pairs.
 
-**THIRD: which of v0.80's four sets is nearest?** The gap between people's words here and each of v0.80's four sets of 12 (the grid, Claude's, OpenAI's, Google's), from v0.80's own answers, read again by §3. The nearest is the set with the smallest mean gap (of equals to nine decimals, the first in the alphabet). It is named only if the interval of its lead over the second is above zero. Nothing is compared if our 24 questions moved by more than 5 points (typical move, over the questions that count on both days) between v0.80's day and this one.
+**THIRD: which of v0.80's four sets is nearest?** The gap between people's words here and each of v0.80's four sets of 12 (the grid, Claude's, OpenAI's, Google's), from the lines that v0.80's reader kept of its answers, read again by §3. For each answer it kept the lines that it took for names: one for each different brand, five at most, without what follows a dash, a bracket or a colon, and cut at 60 characters. This study's answers are read from their full text. The nearest is the set with the smallest mean gap (of equals to nine decimals, the first in the alphabet). It is named only if the interval of its lead over the second is above zero. Nothing is compared if our 24 questions moved by more than 5 points (typical move, over the questions that count on both days) between v0.80's day, from the same kept lines, and this one.
 
-**Described only.** v0.75's widened margin, 1.96 × √(p(1 - p) × (0.559 × (1/48 + 1/24) + 2 × 0.149)), with p the mean of the two shares weighted by their numbers of questions, for the brands with p between 0 and 1: the share of brands inside it, and the same with our brands shuffled. If the two are within 10 points, no text says that the margin works. The result without the three brands most named in v0.80, without the brands that shoppers' words added, and without each model (over the questions that all three answered); if the label changes, the text says so. Every category. Bare searches against the same with our question, and searches against their twins: of the listed brands that either answer names, the share that both name. The typical move between kinds of question (twins against ours) beside the typical move between repeats (our questions on v0.80's day against the same questions here). Each brand.
+**Described only.** v0.75's widened margin, 1.96 × √(p(1 - p) × (0.559 × (1/48 + 1/24) + 2 × 0.149)), with p the mean of the two shares weighted by their numbers of questions, for the brands with p between 0 and 1: the share of brands inside it, and the same with our brands shuffled. If the two are within 10 points, no text says that the margin works. Whatever comes out, no text calls it a 95% margin, because the printed range held for 81% of brands in eight other categories. The result without the three brands most named in v0.80, without the brands that shoppers' words added, and without each model (over the questions that all three answered); if the label changes, the text says so. Every category. Bare searches against the same with our question, and searches against their twins: of the listed brands that either answer names, the share that both name. The typical move between kinds of question (twins against ours) beside the typical move between repeats (our questions on v0.80's day against the same questions here). Each brand.
 
 **That last pair has no verdict and no bar, and no sentence will say which of the two is larger.** Three weaknesses: a new version of a model between the two dates counts as a repeat's move; the twins and our questions have different AI writers, so the first figure holds the writer as well as the kind; and the first compares different questions and the second the same ones, so only the first holds the chance in which questions were taken.
 
@@ -184,36 +184,50 @@ Made-up AIs answered the three sets, and the study's own rules read them (`made_
 
 | Made-up AI | Order | Typical move | Yes / no / can't tell, % | Kind / writer named, % |
 |---|---|---|---|---|
-| answers both kinds and both writers alike | 0.81 | 6 | 100 / 0 / 0 | 2 / 2 |
+| answers both kinds and both writers alike | 0.81 | 6 | 100 / 0 / 0 | 1.5 / 2.5 |
 | names the same few brands whatever is asked | 1.00 | 0 | 100 / 0 / 0 | 0 / 0 |
-| names the leader most, the rest by the question | 0.82 | 5 | 100 / 0 / 0 | 2 / 8 |
-| a small gap (0.03), mostly by kind | 0.70 | 9 | 48 / 2 / 50 | 34 / 0 |
-| a gap of 0.05, mostly by kind | 0.64 | 11 | 8 / 18 / 74 | 94 / 0 |
-| a gap of 0.05, by writer only | 0.64 | 11 | 8 / 16 / 76 | 0 / 100 |
-| a gap of 0.10, mostly by kind | 0.52 | 15 | 0 / 90 / 10 | 100 / 0 |
-| a gap of 0.10, half and half | 0.51 | 14 | 0 / 90 / 10 | 2 / 2 |
+| names the leader most, the rest by the question | 0.82 | 5 | 100 / 0 / 0 | 1.5 / 8 |
+| a small gap (0.03), mostly by kind | 0.70 | 9 | 48 / 2.5 / 49.5 | 33.5 / 0 |
+| a gap of 0.05, mostly by kind | 0.64 | 11 | 7.5 / 18 / 74.5 | 93.5 / 0 |
+| a gap of 0.05, by writer only | 0.64 | 11 | 8.5 / 16 / 75.5 | 0 / 100 |
+| a gap of 0.10, mostly by kind | 0.52 | 15 | 0 / 90 / 10 | 99.5 / 0 |
+| a gap of 0.10, half and half | 0.51 | 14 | 0 / 90.5 / 9.5 | 2 / 2 |
 | a gap as in v0.75 (0.15), mostly by kind | 0.44 | 18 | 0 / 100 / 0 | 100 / 0 |
-| a gap as in v0.75 (0.15), mostly by writer | 0.45 | 17 | 0 / 100 / 0 | 0 / 100 |
+| a gap as in v0.75 (0.15), mostly by writer | 0.45 | 17 | 0 / 99.5 / 0.5 | 0 / 100 |
 | three famous brands always first, the rest reshuffled | 0.07 | 16 | 0 / 100 / 0 | 100 / 0 |
 | brands reshuffled for our questions | -0.20 | 24 | 0 / 100 / 0 | 100 / 0 |
-| shoppers' words bring up three brands that ours don't | 0.54 | 7 | 0 / 98 / 2 | 0 / 99 |
+| shoppers' words bring up three brands that ours don't | 0.54 | 7 | 0 / 97.5 / 2.5 | 0 / 99 |
 
-**What it can see.** With no gap the answer is yes in 100% of studies. With a gap as large as in v0.75 it is no in 99% or more, whichever the cause, and yes in none. In between it often can't tell: with a gap of 0.10 the answer is no in 90%, and with 0.05 it is mostly "can't tell".
+**What it can see.** With no gap the answer is yes in 100% of studies. With a gap as large as in v0.75 it is no in 99.5% or more, whichever the cause, and yes in none. In between it often can't tell: with a gap of 0.10 the answer is no in 90%, and with 0.05 it is mostly "can't tell".
 
-**Why two lists of brands.** In the last row, three brands that our questions rarely bring up are strong for shoppers' words. With v0.80's 24 alone the answer would be yes in 97% of studies. With the two lists it is no in 98% and yes in 0%. The price: two lists that agree have an order of 0.81, against 0.83 with v0.80's 24 alone. Names split by spelling, or left unjoined, would push toward a no.
+**Why two lists of brands.** In the last row, three brands that our questions rarely bring up are strong for shoppers' words. With v0.80's 24 alone the answer would be yes in 97% of studies. With the two lists it is no in 97.5% and yes in 0%. The price: two lists that agree have an order of 0.81, against 0.83 with v0.80's 24 alone. Names split by spelling, or left unjoined, would push toward a no.
 
-**Where it can mislead.** With a real gap of 0.05 a yes still comes up in about 8%. So a yes means "roughly" and never "the same". When kind and writer have no part at all, one of them is still named in up to 8%.
+**Where it can mislead.** With a real gap of 0.05 a yes still comes up in about 8.5%. So a yes means "roughly" and never "the same". When kind and writer have no part at all, one of the two is still named in up to 9.5%, both directions together.
 
-**The nearest set.** Four sets equally far (0.15): one of them is named in 0%. One near (0.05), three far (0.15): the right one is named in 93% and a wrong one in 0%. In steps (0.05, 0.10, 0.15, 0.20): the right one is named in 68% and a wrong one in 0%.
+**When the categories don't behave alike.** These cases were added on December 26, 2026, before the lock (`design/mixed_categories_v0_99.py`, 200 studies a row; every case that was tried is here). In the last three rows the three models nearly always give the same answer to a question.
 
-**With six categories** (§2.4) the same rows give yes in 100% with no gap, and no in 94% and 92% with gaps as in v0.75.
+| Made-up AI | Order | Typical move | Yes / no / can't tell, % | Kind / writer named, % |
+|---|---|---|---|---|
+| six categories alike, two with brands reshuffled for our questions | 0.56 | 10 | 0 / 0 / 100 | 0 / 0 |
+| four categories alike, four with brands reshuffled for our questions | 0.31 | 15 | 0 / 2 / 98 | 73 / 0 |
+| seven categories alike, one with brands reshuffled for our questions | 0.69 | 8 | 4 / 0 / 96 | 0 / 0 |
+| six categories alike, two with a gap as in v0.75 (0.15), mostly by kind | 0.72 | 9 | 63 / 0 / 37 | 0 / 0 |
+| models that share their habits, no gap | 0.77 | 7 | 96.5 / 0 / 3.5 | 1 / 2.5 |
+| models that share their habits, a gap of 0.05, mostly by kind | 0.61 | 12 | 3.5 / 32.5 / 64 | 78 / 0 |
+| models that share their habits, a gap as in v0.75 (0.15), mostly by kind | 0.43 | 18 | 0 / 99.5 / 0.5 | 100 / 0 |
+
+If six categories agree and two differ as much as the lists in v0.75, the answer is still yes in 63%. So a yes speaks of the categories on average. It doesn't say that our questions stand in for shoppers' words in each of them, and one or two may differ a lot under a yes. The figures of every category are printed with the result, and a yes has to be read beside them. Models that share their habits don't turn a gap as in v0.75 into a yes.
+
+**The nearest set.** Four sets equally far (0.15): one of them is named in 0.5% (1 of 200 studies). One near (0.05), three far (0.15): the right one is named in 93% and a wrong one in 0%. In steps (0.05, 0.10, 0.15, 0.20): the right one is named in 68% and a wrong one in 0%.
+
+**With six categories** (§2.4) the same rows give yes in 100% with no gap, and no in 94.5% and 92.5% with gaps as in v0.75. With a real gap of 0.05 a yes comes up in up to 10.5%.
 
 ## §6 What each ending says
 
 | Ending | Text |
 |---|---|
-| YES | In these categories, the brands that three AI models name for our 24 questions come in roughly the same order as for the words that shoppers typed into Amazon's search box, and the typical brand's share moves by 15 points or less. |
-| NO | In these categories, our 24 questions don't stand in for the words that shoppers typed into Amazon's search box: the order of the brands isn't close enough. Or: the shares of the brands are too far apart. Or: the order of the brands isn't close enough, and their shares are too far apart. |
+| YES | On average over these categories, the brands that three AI models name for our 24 questions come in roughly the same order as for the words that shoppers typed into Amazon's search box, and the typical brand's share moves by 15 points or less. |
+| NO | On average over these categories, our 24 questions don't stand in for the words that shoppers typed into Amazon's search box: the order of the brands isn't close enough. Or: the shares of the brands are too far apart. Or: the order of the brands isn't close enough, and their shares are too far apart. |
 | CAN'T TELL | The study can't say whether our 24 questions stand in for the words that shoppers typed into Amazon's search box. |
 | Too few answers | The study can't answer the question: too few categories have enough answers from all three models. |
 
@@ -229,7 +243,7 @@ Beside every ending except the last stand two sentences, one from each group:
 
 Every ending carries this: "The words are searches on Amazon by US shoppers, from a public file that Amazon put together, and nobody in it asked an AI. The study doesn't show what people type into an AI, that any set of questions is the true one, or that being named sells anything."
 
-**What a brand manager can do with it.** *Yes:* a figure from questions like ours says roughly what shoppers' words would give in these categories. *No:* a figure belongs to its list of questions, so ask any supplier who wrote the list and what it asks for. *Can't tell:* nothing new, and the list of questions stays an open point. **What we do with it.** *No* means that these 24 questions a category aren't used by themselves for a score. *Yes* removes one objection to them, for these categories and this form of answer.
+**What a brand manager can do with it.** *Yes:* on average over these categories, a figure from questions like ours says roughly what shoppers' words would give, and a single category can differ. *No:* a figure belongs to its list of questions, so ask any supplier who wrote the list and what it asks for. *Can't tell:* nothing new, and the list of questions stays an open point. **What we do with it.** *No* means that these 24 questions a category aren't used by themselves for a score. *Yes* removes one objection to them, for these categories and this form of answer.
 
 ## §7 Cost and spending stop
 
@@ -255,7 +269,7 @@ Until v0.80's bill is known, expected is v0.80's own estimate for a call with th
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects. The searches are published data without user numbers.
 
-**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, read the searches, and wrote the twins, the scripts and the tests. The author takes responsibility for the publication.
+**Use of AI tools.** Two models of Anthropic wrote this text. Claude Opus 5.6 proposed the design, wrote the first text, read the searches, and wrote the twins, the scripts and the tests. On December 26, 2026, before the lock, Claude Fable 5.2, which is also one of the three models asked here, changed two sentences on v0.75's margin and the lock steps (`DEVIATIONS.md`, Entries 2d and 2e), and Claude Opus 5.6 made the last changes (Entries 2f and 2g). The author takes responsibility for the publication.
 
 ## §9 Limits
 
@@ -269,10 +283,11 @@ Until v0.80's bill is known, expected is v0.80's own estimate for a call with th
 8. Half of the list of brands comes from the same answers that are compared. That adds brands which shoppers' words named a lot by luck. In made-up answers it costs a little of the order (§5) and creates no false no.
 9. Asking for five names cuts off the sixth.
 10. Three models, one sitting, US English, developer services, no web search. The apps may answer differently.
+11. The program that reads the answers misses some printed forms. A name that stands wholly in brackets at the start of a line isn't read ("(Olay)"). After a colon, a name is lost and the word in front of it is taken for a name ("Brand: Olay"). If a line of a list holds two names, only the first counts ("Tide and Gain"). A short sentence without any of the words of §3, step 4, counts as a name of its own ("It works well") until the joining step sorts it out. The rule is the same for all sets of questions.
 
 ## §10 Order of events
 
-1. The searches, the twins, the questions, the rules and the scripts: December 25, 2026, before v0.80's first answer.
+1. The searches, the twins, the questions, the rules and the scripts: December 25, 2026, before v0.80's first answer. On December 26, after v0.80's score, two sentences of the endings and one table of the printed result were changed in the scoring program (`DEVIATIONS.md`, Entry 2g).
 2. A separate review, with a scoring program written blind from §3 and §4.
 3. v0.80 is scored and public. Then one program copies its answers, fixes the brands, the spellings and the size (`inputs_v0_99.py`), and fills in §2.3, §2.4 and §7. The shoppers' list follows from the answers.
 4. The author's yes, and the lock.
@@ -285,4 +300,4 @@ Until v0.80's bill is known, expected is v0.80's own estimate for a call with th
 - Reddy, C. K., Màrquez, L., Valero, F., Rao, N., Zaragoza, H., Bandyopadhyay, S., Biswas, A., Xing, A., & Subbian, K. (2022). Shopping queries dataset: A large-scale ESCI benchmark for improving product search. arXiv:2206.06588. Data: https://github.com/amazon-science/esci-data (read December 25, 2026).
 - v0.75 and v0.80 of this program: OSF `ec6wh`, folders `v75` and `v80`.
 
-**Change log.** r1, December 25, 2026: first text. r2, December 25, 2026, after the separate review and before any answer: two lists of brands instead of one; six categories first; the rule for a search worded as it was applied; places in §3 and §4 that could be read in two ways; Amazon named in the texts of the endings. Changed the same day, before the lock: "It" isn't read as IT Cosmetics (`DEVIATIONS.md`, Entry 2). Then, the same day: no further searches, and one described line more (Entry 2b).
+**Change log.** r1, December 25, 2026: first text. r2, December 25, 2026, after the separate review and before any answer: two lists of brands instead of one; six categories first; the rule for a search worded as it was applied; places in §3 and §4 that could be read in two ways; Amazon named in the texts of the endings. Changed the same day, before the lock: "It" isn't read as IT Cosmetics (`DEVIATIONS.md`, Entry 2). Then, the same day: no further searches, and one described line more (Entry 2b). On December 26, 2026, before the lock: two sentences on v0.75's margin, in §1 and §4 (Entry 2d); made-up cases with categories that don't behave alike and exact figures in §5, the models that wrote the text in §8, the forms that the reader misses in §9 (Entry 2f); after a second look, "on average" in the texts of a yes and a no, every category in the printed result, and exact words on what is read of v0.80's answers (Entry 2g).

@@ -157,8 +157,8 @@ def same_day(rows, before, listed, cats):
 
 
 TEXT = {
- "YES": "In these categories, the brands that three AI models name for our 24 questions come in roughly the same order as for the words that shoppers typed into Amazon's search box, and the typical brand's share moves by 15 points or less.",
- "NO": "In these categories, our 24 questions don't stand in for the words that shoppers typed into Amazon's search box:",
+ "YES": "On average over these categories, the brands that three AI models name for our 24 questions come in roughly the same order as for the words that shoppers typed into Amazon's search box, and the typical brand's share moves by 15 points or less.",
+ "NO": "On average over these categories, our 24 questions don't stand in for the words that shoppers typed into Amazon's search box:",
  "CAN'T TELL": "The study can't say whether our 24 questions stand in for the words that shoppers typed into Amazon's search box.",
  "fault": "The study can't answer the question: too few categories have enough answers from all three models."}
 WHY = {"order": "the order of the brands isn't close enough.", "move": "the shares of the brands are too far apart.", "both": "the order of the brands isn't close enough, and their shares are too far apart."}
@@ -224,6 +224,7 @@ def outcome(v):
           f"| Names outside v0.80's 24 brands, for shoppers' words and for our questions | {100 * b['names_outside_v0_80_s_24']['people']:.0f}%, {100 * b['names_outside_v0_80_s_24']['ours']:.0f}% |",
           f"| Inside v0.75's widened margin, and with our brands shuffled | {100 * b['margin_of_v0_75']['held']:.0f}%, {100 * b['margin_of_v0_75']['held_when_shuffled']:.0f}% |", f"| Typical move between kinds of question: the twins against our questions | {100 * b['move_by_kind_and_by_repeat']['twins_against_ours']:.0f} points |",
           f"| Typical move between repeats: our questions, v0.80's day against this one | {100 * b['move_by_kind_and_by_repeat']['ours_asked_again']:.0f} points |", "", REPEAT, ""]
+    L += ["| Category (no test of its own) | Order | Typical move |", "|---|---|---|", *(f"| {K.NAMES[c]} | {x['order']:.2f} | {100 * x['move']:.0f} points |" for c, x in b["one_category"].items()), ""]
     return "\n".join(L + [LIMIT]) + "\n"
 
 
