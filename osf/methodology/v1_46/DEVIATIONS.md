@@ -111,3 +111,11 @@ d7eef89e45849ae323e9c0eb91de7273325480cd4544b24ec1e8e6223bb8cc0c  osf/methodolog
 The other files of Entry 2 are as they were.
 
 **Effect on the question, the data, the rules, the scorers and the word:** none.
+
+## Entry 4 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v1.46-r2 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier version stays available.
+
+SHA-256 of the PDF: `bf3e5598a1a2ee7d889a47a3aef670d1282cb5684a1f716f2df5388d72ec9d59`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
