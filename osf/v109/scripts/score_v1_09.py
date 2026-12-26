@@ -1,4 +1,4 @@
-"""score_v1_09.py -- the one scoring run of v1.09. It gives figures and fixed sentences. It tests no hypothesis and gives no verdict.
+"""score_v1_09.py: the one scoring run of v1.09. It gives figures and fixed sentences. It tests no hypothesis and gives no verdict.
 
 python3 score_v1_09.py                 the real run: refuses without the lock and the anchor, and refuses a second time
 python3 score_v1_09.py --files DIR OUT  a run on made-up files (tests): DIR holds one file for each key of prereg/inputs_v1_09.json, named KEY.txt
@@ -139,6 +139,8 @@ def sentences(out, figs, by_id):
         gaps = [t["gap_points"]] + [x for k in w for x in w[k]["three_gap_points"]]
         s.append(f"{g['label']}: the three largest brands on the list hold {pct(t['sales_part'])} of its {K.MEASURE[i]}. They got {pct(t['part_of_mentions'])} of the mentions of listed brands. "
                  f"A draw by share would give them {pct(t['by_share'])}. The difference is {pts(t['gap_points'])} points ({span(gaps)} with any one brand, question or model left out).")
+        c = f["concentration"]
+        s.append(f"{g['label']}: the three most-named brands, whichever they are, got {pct(c['answers']['three'])} of the mentions of listed brands. In a draw by share the three largest get {pct(c['by_share']['three'])}.")
         if f["exponent"] is not None:
             ex = [f["exponent"]] + [x for k in w if w[k]["exponent"] for x in w[k]["exponent"]]
             s.append(f"{g['label']}: on a scale where 1 is a draw by share and 0 is no regard to size, naming rose with size at {f['exponent']:.2f} "

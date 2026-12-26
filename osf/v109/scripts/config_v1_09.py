@@ -1,4 +1,4 @@
-"""config_v1_09.py -- every fixed choice of v1.09 (the largest brands' part of AI's recommendations, beside a draw by share). Nothing here opens an answer."""
+"""config_v1_09.py: every fixed choice of v1.09 (the largest brands' part of AI's recommendations, beside a draw by share). Nothing here opens an answer."""
 from pathlib import Path
 
 STUDY = Path(__file__).resolve().parents[1]

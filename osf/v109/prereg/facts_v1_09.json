@@ -1,0 +1,191 @@
+{
+ "airlines": {
+  "answers": 432,
+  "brands": 10,
+  "largest_part_of_list": 0.21612499347371417,
+  "list_part_of_market": 0.976819,
+  "models": 9,
+  "questions": 16,
+  "runs_of_a_model": 27,
+  "three_part_of_list": 0.6155725881662826
+ },
+ "airlines_december": {
+  "answers": 60,
+  "brands": 9,
+  "list_part_of_market": 0.960954,
+  "models": 3,
+  "questions": 4,
+  "runs_of_a_model": 15
+ },
+ "banks": {
+  "answers": 432,
+  "brands": 25,
+  "largest_part_of_list": 0.18122326595980534,
+  "list_part_of_market": 0.6450109999999999,
+  "models": 9,
+  "questions": 16,
+  "runs_of_a_model": 27,
+  "three_part_of_list": 0.4708663883251604
+ },
+ "cities": {
+  "answers_a_city": [
+   18
+  ],
+  "cities": 71,
+  "largest_bank_surely_listed": 16,
+  "list_part_highest": 0.955836,
+  "list_part_lowest": 0.603616,
+  "list_part_middle": 0.786137,
+  "listed_banks_in_a_used_city": [
+   8,
+   23
+  ],
+  "panel_banks": 48,
+  "used": 39,
+  "used_at_50": 45,
+  "used_at_70": 31,
+  "with_enough_listed_banks": 51
+ },
+ "inputs": {
+  "answer_files": 7,
+  "files": 23
+ },
+ "rough": {
+  "brands": [
+   11,
+   25
+  ],
+  "by_group": {
+   "GRO": {
+    "answers": 54,
+    "brands": 19,
+    "models": 3,
+    "questions": 6,
+    "runs_of_a_model": 9,
+    "study": "v0.44"
+   },
+   "INS": {
+    "answers": 54,
+    "brands": 22,
+    "models": 3,
+    "questions": 6,
+    "runs_of_a_model": 9,
+    "study": "v0.44"
+   },
+   "PHA": {
+    "answers": 54,
+    "brands": 13,
+    "models": 3,
+    "questions": 6,
+    "runs_of_a_model": 9,
+    "study": "v0.44"
+   },
+   "bourbon": {
+    "answers": 60,
+    "brands": 25,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.72"
+   },
+   "brandy": {
+    "answers": 60,
+    "brands": 18,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.72"
+   },
+   "canadian": {
+    "answers": 60,
+    "brands": 20,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.72"
+   },
+   "clothing": {
+    "answers": 60,
+    "brands": 22,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.73"
+   },
+   "furniture": {
+    "answers": 60,
+    "brands": 11,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.73"
+   },
+   "gin": {
+    "answers": 60,
+    "brands": 25,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.72"
+   },
+   "investing": {
+    "answers": 60,
+    "brands": 11,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.73"
+   },
+   "restaurants": {
+    "answers": 60,
+    "brands": 25,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.73"
+   },
+   "rum": {
+    "answers": 60,
+    "brands": 25,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.72"
+   },
+   "scotch": {
+    "answers": 60,
+    "brands": 25,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.72"
+   },
+   "stores": {
+    "answers": 60,
+    "brands": 13,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.73"
+   },
+   "tequila": {
+    "answers": 60,
+    "brands": 25,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.72"
+   },
+   "vodka": {
+    "answers": 60,
+    "brands": 25,
+    "models": 3,
+    "questions": 4,
+    "runs_of_a_model": 15,
+    "study": "v0.72"
+   }
+  },
+  "groups": 16,
+  "used": 16
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "note": "A draw by share on the public lists of block A. Worked out by core_v1_09.chances, no random number.",
+ "lists": {
+  "US airlines, passenger miles": {
+   "brands": 10,
+   "largest_part_of_sales": 0.21612499347371417,
+   "three_part_of_sales": 0.6155725881662826,
+   "index_of_sales": 0.1690626728555102,
+   "rows": [
+    {
+     "names_an_answer": 1,
+     "largest_named_in": 0.21612499347281086,
+     "largest_part_of_mentions": 0.21612499347281086,
+     "most_a_brand_can_have": 1.0,
+     "three_part_of_mentions": 0.6155725881637097,
+     "index_of_mentions": 0.16906267285409696
+    },
+    {
+     "names_an_answer": 2,
+     "largest_named_in": 0.4178883945130895,
+     "largest_part_of_mentions": 0.20894419725654476,
+     "most_a_brand_can_have": 0.5,
+     "three_part_of_mentions": 0.6003246490698292,
+     "index_of_mentions": 0.16438049333840163
+    },
+    {
+     "names_an_answer": 3,
+     "largest_named_in": 0.6011951855706591,
+     "largest_part_of_mentions": 0.2003983951902197,
+     "most_a_brand_can_have": 0.3333333333333333,
+     "three_part_of_mentions": 0.5812985297257898,
+     "index_of_mentions": 0.15877956918547675
+    },
+    {
+     "names_an_answer": 4,
+     "largest_named_in": 0.7593605373740734,
+     "largest_part_of_mentions": 0.18984013434351835,
+     "most_a_brand_can_have": 0.25,
+     "three_part_of_mentions": 0.5563331978761081,
+     "index_of_mentions": 0.15182334209534262
+    },
+    {
+     "names_an_answer": 5,
+     "largest_named_in": 0.8804791626735372,
+     "largest_part_of_mentions": 0.17609583253470745,
+     "most_a_brand_can_have": 0.2,
+     "three_part_of_mentions": 0.5210728430985822,
+     "index_of_mentions": 0.142685559964536
+    },
+    {
+     "names_an_answer": 6,
+     "largest_named_in": 0.9551859197648344,
+     "largest_part_of_mentions": 0.15919765329413907,
+     "most_a_brand_can_have": 0.16666666666666666,
+     "three_part_of_mentions": 0.4745985655533405,
+     "index_of_mentions": 0.131719301503074
+    },
+    {
+     "names_an_answer": 8,
+     "largest_named_in": 0.998472430749814,
+     "largest_part_of_mentions": 0.12480905384372674,
+     "most_a_brand_can_have": 0.125,
+     "three_part_of_mentions": 0.37430171407966617,
+     "index_of_mentions": 0.11221316147215227
+    }
+   ]
+  },
+  "US banks, deposits": {
+   "brands": 25,
+   "largest_part_of_sales": 0.18122326595980534,
+   "three_part_of_sales": 0.47086638832516037,
+   "index_of_sales": 0.09353837373753628,
+   "rows": [
+    {
+     "names_an_answer": 1,
+     "largest_named_in": 0.18122326595890198,
+     "largest_part_of_mentions": 0.18122326595890198,
+     "most_a_brand_can_have": 1.0,
+     "three_part_of_mentions": 0.47086638832281325,
+     "index_of_mentions": 0.09353837373660374
+    },
+    {
+     "names_an_answer": 2,
+     "largest_named_in": 0.34211587470861515,
+     "largest_part_of_mentions": 0.17105793735430758,
+     "most_a_brand_can_have": 0.5,
+     "three_part_of_mentions": 0.4514874645108902,
+     "index_of_mentions": 0.08831334634374359
+    },
+    {
+     "names_an_answer": 3,
+     "largest_named_in": 0.4821884029042356,
+     "largest_part_of_mentions": 0.1607294676347452,
+     "most_a_brand_can_have": 0.3333333333333333,
+     "three_part_of_mentions": 0.43090272086608294,
+     "index_of_mentions": 0.08315267065100533
+    },
+    {
+     "names_an_answer": 4,
+     "largest_named_in": 0.6014582218459334,
+     "largest_part_of_mentions": 0.15036455546148336,
+     "most_a_brand_can_have": 0.25,
+     "three_part_of_mentions": 0.409292912393328,
+     "index_of_mentions": 0.0781388694818633
+    },
+    {
+     "names_an_answer": 5,
+     "largest_named_in": 0.7005737231559082,
+     "largest_part_of_mentions": 0.14011474463118162,
+     "most_a_brand_can_have": 0.2,
+     "three_part_of_mentions": 0.38697932939148316,
+     "index_of_mentions": 0.07336466161082726
+    },
+    {
+     "names_an_answer": 6,
+     "largest_named_in": 0.7808115938626893,
+     "largest_part_of_mentions": 0.13013526564378156,
+     "most_a_brand_can_have": 0.16666666666666666,
+     "three_part_of_mentions": 0.3643583763076091,
+     "index_of_mentions": 0.0689136543648067
+    },
+    {
+     "names_an_answer": 8,
+     "largest_named_in": 0.8922459197675799,
+     "largest_part_of_mentions": 0.11153073997094749,
+     "most_a_brand_can_have": 0.125,
+     "three_part_of_mentions": 0.3198314477461465,
+     "index_of_mentions": 0.061201783443339444
+    }
+   ]
+  }
+ }
+}

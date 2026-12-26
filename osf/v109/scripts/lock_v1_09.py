@@ -1,4 +1,4 @@
-"""lock_v1_09.py -- manifest, the tag as origin has it, and the anchor file. Opens no answer.
+"""lock_v1_09.py: manifest, the tag as origin has it, and the anchor file. Opens no answer.
 
 --manifest   writes prereg/LOCK_MANIFEST_v1_09.sha256
 --check      exit 1 if a file differs from it

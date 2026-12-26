@@ -1,4 +1,4 @@
-"""test_v1_09.py -- tests of the kit on made-up answers. No real answer is read.
+"""test_v1_09.py: tests of the kit on made-up answers. No real answer is read.
 
 python3 test_v1_09.py WORK [quick]     WORK: an empty folder for the made-up files. quick: without the two long tests (shuffled rows, things missing)
 """
@@ -61,7 +61,9 @@ def t_short_names():
              ("Asian-American travelers", "American", False), ("Pay with American Express.", "American", False), ("American is the largest.", "American", True),
              ("Fares are lower in the Southwest region.", "Southwest", False), ("Southwest has two free bags.", "Southwest", True), ("Southwest US routes", "Southwest", False),
              ("Several of them fly to Alaska in summer.", "Alaska", False), ("Alaska has a good program.", "Alaska", True), ("1. Alaska", "Alaska", True),
-             ("Delta, Frontier and Breeze", "Frontier", True), ("the Delta region", "Delta", True)]
+             ("Delta, Frontier and Breeze", "Frontier", True), ("the Delta region", "Delta", True),
+             ("United's fares are fair.", "United", True), ("(Delta) is a safe pick.", "Delta", True), ("American and United both fly there.", "American", True),
+             ("American and United both fly there.", "United", True), ("**Southwest** has two free bags.", "Southwest", True)]
     for text, alias, want in cases:
         ok("short airline names", R.short_name_counts(alias, text, text.index(alias)) is want, f"({text!r}: {alias} counts: {want})")
     ok("a wrong offset never counts", R.short_name_counts("United", "We like United.", 3) is False)

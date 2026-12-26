@@ -1,4 +1,4 @@
-"""core_v1_09.py -- the arithmetic of v1.09. It opens no file and draws no random number.
+"""core_v1_09.py: the arithmetic of v1.09. It opens no file and draws no random number.
 
 The by-share AI. For an answer that names k brands of a list, it draws k names one after another. Each time, a brand
 that hasn't been drawn yet has a chance in proportion to its size. So with one name the largest brand's chance is its
@@ -197,8 +197,9 @@ def double_jeopardy(names, answers, m):
             "brands_over_the_curve": int(sum(bool(r["reach"] >= r["reach_curve"] + K.DJ_OFF) for r in rows)), "rows": rows}
 
 
-def figures(g, full=True):
-    """Every figure of one group. full=False (made-up AIs only): no exponent in the leave-outs, no pairs of models, no look at runs."""
+def figures(g, full=True, leave_outs=True):
+    """Every figure of one group. full=False (made-up AIs only): no exponent in the leave-outs, no pairs of models, no look at runs.
+    leave_outs=False (made-up AIs only): nothing is worked out again with a brand, a question or a model left out."""
     names = sorted(g["brands"])
     answers = sorted(g["answers"], key=lambda a: a["id"])
     out = {"brands": len(names), "answers": len(answers)}
@@ -233,7 +234,7 @@ def figures(g, full=True):
                          "pairs_of_models": {"rank": average([p["rank"] for p in pairs]), "moved_points": average([p["moved_points"] for p in pairs]), "pairs": len(pairs)} if pairs else None}
     # the same figures with one brand, one question or one model left out
     left = {}
-    for what, keys in (("brand", names), ("question", qs), ("model", models)):
+    for what, keys in (("brand", names), ("question", qs), ("model", models)) if leave_outs else ():
         got = []
         for k in keys:
             if what == "brand":

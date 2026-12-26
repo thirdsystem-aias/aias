@@ -1,4 +1,4 @@
-"""inputs_v1_09.py -- the list of input files: public branch, commit, path and SHA-256. It prints no line of any file.
+"""inputs_v1_09.py: the list of input files: public branch, commit, path and SHA-256. It prints no line of any file.
 
 --write   pins every file at the commit its branch has on origin now, and writes prereg/inputs_v1_09.json (before the lock only)
 --check   every pinned file is there and has its SHA-256; prints the number of files, bytes and lines
@@ -31,6 +31,17 @@ def git(*a):
     if r.returncode:
         sys.exit("git " + " ".join(a) + " failed")
     return r.stdout
+
+
+def public(key):
+    """The text of a pinned input that holds no answer: a list of brands, a size figure, the questions, or a published result. Refuses an answer file."""
+    if key in ANSWERS:
+        sys.exit(f"REFUSED: {key} holds answers")
+    p = json.loads(K.INPUTS.read_text())["files"][key]
+    blob = git("show", f"{p['commit']}:{p['path']}")
+    if hashlib.sha256(blob).hexdigest() != p["sha256"]:
+        sys.exit(f"REFUSED: {key} is not the pinned file")
+    return blob.decode("utf-8")
 
 
 if __name__ == "__main__":

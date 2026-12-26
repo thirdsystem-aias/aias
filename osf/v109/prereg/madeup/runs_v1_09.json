@@ -1,0 +1,101 @@
+{
+ "note": "Made-up AIs, 200 made-up studies a line. A list of 20 made-up brands. Each run of a model is taken as a buyer.",
+ "rows": [
+  {
+   "design": "9 models, 3 runs each, 16 questions (the design of the November answers)",
+   "made_up_ai": "one naming rate for each brand, and nothing else",
+   "runs": 27,
+   "reach_with_repeat": 0.6779143510525367,
+   "reach_with_repeat_on_the_curve": 0.6885487348528667,
+   "reach_explained_by_the_curve": 0.9898619208536904,
+   "repeat_explained_by_the_curve": 0.9992388832277505,
+   "brands_under_the_curve": 0.0085,
+   "brands_over_the_curve": 0.0125,
+   "studies": 200
+  },
+  {
+   "design": "9 models, 3 runs each, 16 questions (the design of the November answers)",
+   "made_up_ai": "each model has tastes of its own",
+   "runs": 27,
+   "reach_with_repeat": 0.796550085214178,
+   "reach_with_repeat_on_the_curve": 0.6922336014234804,
+   "reach_explained_by_the_curve": 0.879851352012276,
+   "repeat_explained_by_the_curve": 0.9833495336990891,
+   "brands_under_the_curve": 0.28625,
+   "brands_over_the_curve": 0.001,
+   "studies": 200
+  },
+  {
+   "design": "9 models, 3 runs each, 16 questions (the design of the November answers)",
+   "made_up_ai": "each question pulls brands of its own",
+   "runs": 27,
+   "reach_with_repeat": 0.6697519328552424,
+   "reach_with_repeat_on_the_curve": 0.6952377703626166,
+   "reach_explained_by_the_curve": 0.9852073622656998,
+   "repeat_explained_by_the_curve": 0.9990757074243678,
+   "brands_under_the_curve": 0.00825,
+   "brands_over_the_curve": 0.019000000000000003,
+   "studies": 200
+  },
+  {
+   "design": "9 models, 3 runs each, 16 questions (the design of the November answers)",
+   "made_up_ai": "both",
+   "runs": 27,
+   "reach_with_repeat": 0.7701490765848443,
+   "reach_with_repeat_on_the_curve": 0.6901817441697853,
+   "reach_explained_by_the_curve": 0.9021438331414945,
+   "repeat_explained_by_the_curve": 0.9882197450549005,
+   "brands_under_the_curve": 0.23425,
+   "brands_over_the_curve": 0.00125,
+   "studies": 200
+  },
+  {
+   "design": "3 models, 5 runs each, 4 questions (the design of the December answers)",
+   "made_up_ai": "one naming rate for each brand, and nothing else",
+   "runs": 15,
+   "reach_with_repeat": 0.8324981161932834,
+   "reach_with_repeat_on_the_curve": 0.8882187601243391,
+   "reach_explained_by_the_curve": 0.9871381379246196,
+   "repeat_explained_by_the_curve": 0.9465541970488657,
+   "brands_under_the_curve": 0.01975,
+   "brands_over_the_curve": 0.02375,
+   "studies": 200
+  },
+  {
+   "design": "3 models, 5 runs each, 4 questions (the design of the December answers)",
+   "made_up_ai": "each model has tastes of its own",
+   "runs": 15,
+   "reach_with_repeat": 0.8201395070358498,
+   "reach_with_repeat_on_the_curve": 0.8891690719824316,
+   "reach_explained_by_the_curve": 0.9497363154457497,
+   "repeat_explained_by_the_curve": 0.8320043935534904,
+   "brands_under_the_curve": 0.1405,
+   "brands_over_the_curve": 0.007000000000000001,
+   "studies": 200
+  },
+  {
+   "design": "3 models, 5 runs each, 4 questions (the design of the December answers)",
+   "made_up_ai": "each question pulls brands of its own",
+   "runs": 15,
+   "reach_with_repeat": 0.8066234529686755,
+   "reach_with_repeat_on_the_curve": 0.8912537940888007,
+   "reach_explained_by_the_curve": 0.9824517820775709,
+   "repeat_explained_by_the_curve": 0.9406283874220952,
+   "brands_under_the_curve": 0.00875,
+   "brands_over_the_curve": 0.05925,
+   "studies": 200
+  },
+  {
+   "design": "3 models, 5 runs each, 4 questions (the design of the December answers)",
+   "made_up_ai": "both",
+   "runs": 15,
+   "reach_with_repeat": 0.7953766242073148,
+   "reach_with_repeat_on_the_curve": 0.8911608244789249,
+   "reach_explained_by_the_curve": 0.9642685292743465,
+   "repeat_explained_by_the_curve": 0.8601250782270539,
+   "brands_under_the_curve": 0.09225,
+   "brands_over_the_curve": 0.02775,
+   "studies": 200
+  }
+ ]
+}

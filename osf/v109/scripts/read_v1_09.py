@@ -1,4 +1,4 @@
-"""read_v1_09.py -- turns the public files of five earlier studies into groups of brands with answers. It works out nothing.
+"""read_v1_09.py: turns the public files of five earlier studies into groups of brands with answers. It works out nothing.
 
 files: a dict from a key of prereg/inputs_v1_09.json to the text of that file. Rows are matched by name or id, never by their place in a file.
 A group: {"id", "block", "study", "label", "brands": {name: size}, "answers": [{"id", "model", "question", "run", "named": set}], "questions": [...],

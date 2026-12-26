@@ -1,4 +1,4 @@
-"""make_files_v1_09.py -- a folder of made-up input files for the tests of v1.09.
+"""make_files_v1_09.py: a folder of made-up input files for the tests of v1.09.
 
 python3 make_files_v1_09.py OUT [seed] [power]
 
@@ -8,10 +8,8 @@ the program refuses to open a file that holds AI answers or their coding.
 It also writes OUT/_truth.json: how often each brand of the two named groups was drawn, counted here and not by the kit.
 """
 import csv
-import hashlib
 import io
 import json
-import subprocess
 import sys
 from pathlib import Path
 
@@ -26,15 +24,7 @@ TRAPS = {"United": "Flights within the United States are covered.", "American": 
          "Southwest": "Fares are lower in the Southwest region."}
 
 
-def public(key):
-    """A public input that holds no answer, as pinned."""
-    if key in I.ANSWERS:
-        sys.exit(f"REFUSED: {key} holds answers")
-    p = json.loads(K.INPUTS.read_text())["files"][key]
-    r = subprocess.run(["git", "show", f"{p['commit']}:{p['path']}"], cwd=K.ROOT, capture_output=True)
-    if r.returncode or hashlib.sha256(r.stdout).hexdigest() != p["sha256"]:
-        sys.exit(f"REFUSED: {key} is not the pinned file")
-    return r.stdout.decode("utf-8")
+public = I.public      # a public input that holds no answer, as pinned; it refuses an answer file
 
 
 def table(text):
