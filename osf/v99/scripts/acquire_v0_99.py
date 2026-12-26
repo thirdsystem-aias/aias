@@ -880,9 +880,6 @@ def run_collection(specs, ledger, raw_path, runners, log=print, write=None):
 
     for bi, block in enumerate(BLOCKS):
         todo = [s for s in specs if s["block"] == bi and s["call_id"] not in done]
-        if todo and block[0] == K.EXTRA_BLOCK and block not in started and ledger.cap - ledger.spent() < K.EXTRA_ROOM:
-            log(f"the extra searches aren't asked: under ${K.EXTRA_ROOM:.0f} left; {ledger.summary()}")
-            continue
         if todo:
             log(f"block {bi + 1} {block}: {len(todo)} calls to send; {ledger.summary()}")
             groups = [[s for s in todo if s["model"]["model_id"] == m["model_id"]] for m in PANEL]

@@ -6,7 +6,7 @@
 export LOCK_ENV=/full/path/to/lock_env_99.sh
 ```
 
-**Hard stop: $40, repeats included**, pause at $34, both locked in `config_v0_99.py`. **Only one paid collection at a time**: the collector refuses to start beside another. Look at Google's spending limit first: this study needs about $18 there, $28 if answers run long.
+**Hard stop: $40, repeats included**, pause at $34, both locked in `config_v0_99.py`. **Only one paid collection at a time**: the collector refuses to start beside another. Look at Google's spending limit first: this study needs about $15 there, $24 if answers run long.
 
 | When (US Central) | What | How long |
 |---|---|---|
@@ -57,7 +57,7 @@ git status --short
 )
 ```
 
-**Expect:** `1`; `8 categories, 956 questions, 2868 calls; comes out the same` (with six: `756` and `2268`); `OK`; the manifest count; `manifest up to date`; a clean tree. Read the vendors' price pages on the day. If a price went up, stop and write an entry first.
+**Expect:** `1`; `8 categories, 800 questions, 2400 calls; comes out the same` (with six: `600` and `1800`); `OK`; the manifest count; `manifest up to date`; a clean tree. Read the vendors' price pages on the day. If a price went up, stop and write an entry first.
 
 ## 2. Tag
 
@@ -147,7 +147,7 @@ $PY -B $S/acquire_v0_99.py --dry-run | tail -8
 
 **Expect:** `OK: the study can start`, then the pause at $34, the hard stop at $40 and `nothing sent`. **STOP** if a model isn't served, and never swap in another.
 
-## 7. The questions (2,868 calls, about $32)
+## 7. The questions (2,400 calls, about $25)
 
 ```bash
 (
@@ -159,7 +159,7 @@ nohup caffeinate -i $PY -B $S/acquire_v0_99.py --collect >> $LOGS/collect99.log 
 )
 ```
 
-**Expect** at the end of the log: `result: done`. If the log says that the further searches aren't asked, that is the rule on money (registration, §2.5). Then run the same block once more: it sends only what failed. Don't read answers. `result: pause` means $34 was reached. The main sets of the first six categories come first, so by then the main test can normally be scored. Go on only with the author's word, adding `--approve-past-pause "WHO, WHEN"` after `--collect`. `result: stop` means the $40, the time limit or five wrong models in a row. **Nothing may raise the $40.**
+**Expect** at the end of the log: `result: done`. Then run the same block once more: it sends only what failed. Don't read answers. `result: pause` means $34 was reached. The main sets of the first six categories come first, so by then the main test can normally be scored. Go on only with the author's word, adding `--approve-past-pause "WHO, WHEN"` after `--collect`. `result: stop` means the $40, the time limit or five wrong models in a row. **Nothing may raise the $40.**
 
 ## 8. Commit the answers
 

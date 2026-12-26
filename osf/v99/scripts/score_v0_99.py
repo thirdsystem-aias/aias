@@ -133,23 +133,6 @@ def margin(S, cats, rng, times=200):
     return {"held": share(np.concatenate([held(*q) for q in L])), "held_when_shuffled": float(np.mean([share(np.concatenate([held(x, rng.permutation(y), a, b) for x, y, a, b in L])) for _ in range(times)]))}
 
 
-def halves(rows, listed, cats):
-    """The three categories with 100 searches: the first 50 of the draw against the other 50."""
-    out = {}
-    for c in [c for c in K.EXTRA if c in cats]:
-        A, B_ = cube(rows, c, "people", listed[c]), cube(rows, c, "more", listed[c])
-        X, n = np.concatenate([A[0], B_[0]], 1), A[1] + B_[1]
-        if len(n) < 0.9 * (K.N_PEOPLE + K.N_MORE):
-            continue
-        a, b = (X[:, [i for i, k in enumerate(n) if (k <= 50) == first]] for first in (True, False))
-        x, y, z = a.mean(1), b.mean(1), X.mean(1)
-        ok = np.abs(x - y) <= 1.959964 * np.sqrt(a.var(1, ddof=1) / a.shape[1] + b.var(1, ddof=1) / b.shape[1]) + 1e-9
-        i = [k for k in range(len(z)) if z[k] >= K.FLOOR - 1e-9]
-        far = [abs(z[g] - z[h]) > 1.959964 * np.sqrt((X[g] - X[h]).var(ddof=1) / X.shape[1]) for g in i for h in i if h < g]
-        out[c] = {"order": R.order(x, y), "move": R.move(x, y), "inside_the_range": float(ok[(x + y) > 0].mean()), "pairs_told_apart": float(np.mean(far)) if far else None}
-    return out
-
-
 def alike(rows, a, b, listed):
     """Of all listed brands that either of two answers names, the share that both name; same model, same need."""
     names = lambda r: {x for x in r["names"].split("; ") if x in listed.get(r["category"], ())}      # noqa: E731
@@ -186,6 +169,8 @@ KIND = {
 WRITERS = {"grid": "the grid of needs, budgets and buyers", "claude": "Claude", "openai": "an OpenAI model", "google": "a Google model"}
 NEAR = {"claim": "Of v0.80's four question sets, the one by {w} comes closest to the words of Amazon's shoppers.", "none": "Which of v0.80's four question sets comes closest to the words of Amazon's shoppers can't be told.",
         "moved": "v0.80's four question sets aren't compared, because the answers to our own questions moved too much between the two days."}
+REPEAT = ("The typical move between two kinds of question stands beside the one between two askings of the same questions as a description, without a verdict. A new version of a model between the two dates would count as a "
+          "repeat's move. The twins and our questions have different AI writers. And the first figure compares different questions, so it also holds the chance in which questions were taken.")
 LIMIT = "The words are searches on Amazon by US shoppers, from a public file that Amazon put together, and nobody in it asked an AI. The study doesn't show what people type into an AI, that any set of questions is the true one, or that being named sells anything."
 
 
@@ -208,8 +193,9 @@ def verdicts(rows, before):
                    "chance_alone": deal(S, cats, rng), "margin_of_v0_75": margin(S, cats, rng), "without_the_three_most_named": keep(R.study(less)),
                    "without_a_model": {m: keep(R.study(sets(rows, listed, cats, [x for x in K.MODELS if x != m]))) for m in K.MODELS},
                    "one_category": {c: {"order": R.order(S[c]["people"].mean(1), S[c]["ours"].mean(1)), "move": R.move(S[c]["people"].mean(1), S[c]["ours"].mean(1)), "gap_by_kind": R.gap(S[c]["twins"], S[c]["ours"]), "gap_by_writer": R.gap(S[c]["matched"], S[c]["twins"], True)} for c in cats},
-                   "same_names_search_and_sentence": alike(rows, "people", "twins", listed), "same_names_with_and_without_our_question": alike(rows, "people", "bare", listed), "halves_of_100": halves(rows, listed, cats),
+                   "same_names_search_and_sentence": alike(rows, "people", "twins", listed), "same_names_with_and_without_our_question": alike(rows, "people", "bare", listed),
                    "answers_without_a_listed_brand": {s: float(np.mean([not set(r["names"].split("; ")) & set(listed.get(r["category"], ())) for r in rows if r["set"] == s and r["answered"] and r["category"] in cats])) for s in ("people", "twins", "ours")}}
+    v["beside"]["move_by_kind_and_by_repeat"] = {"twins_against_ours": float(np.mean([R.move(S[c]["twins"].mean(1), S[c]["ours"].mean(1)) for c in cats])), "ours_asked_again": moved}
     v["brands"] = [{"category": c, "brand": b, "from_v0_80": int(b in first[c]), "top_three_in_v0_80": int(first[c].get(b, False)), **{k: round(100 * float(S[c][k].mean(1)[i]), 1) for k in ("people", "twins", "ours")}} for c in cats for i, b in enumerate(listed[c])]
     return v
 
@@ -236,7 +222,8 @@ def outcome(v):
           f"| Without the three most named brands | {two(b['without_the_three_most_named']['order'])}, {pts(b['without_the_three_most_named']['move'])} |",
           f"| With v0.80's 24 brands alone | {two(b['with_v0_80_s_24_alone']['order'])}, {pts(b['with_v0_80_s_24_alone']['move'])} |",
           f"| Names outside v0.80's 24 brands, for shoppers' words and for our questions | {100 * b['names_outside_v0_80_s_24']['people']:.0f}%, {100 * b['names_outside_v0_80_s_24']['ours']:.0f}% |",
-          f"| Inside v0.75's widened margin, and with our brands shuffled | {100 * b['margin_of_v0_75']['held']:.0f}%, {100 * b['margin_of_v0_75']['held_when_shuffled']:.0f}% |", f"| Our questions, v0.80's day against this one | {100 * v['closest']['move_between_the_days']:.0f} points |", ""]
+          f"| Inside v0.75's widened margin, and with our brands shuffled | {100 * b['margin_of_v0_75']['held']:.0f}%, {100 * b['margin_of_v0_75']['held_when_shuffled']:.0f}% |", f"| Typical move between kinds of question: the twins against our questions | {100 * b['move_by_kind_and_by_repeat']['twins_against_ours']:.0f} points |",
+          f"| Typical move between repeats: our questions, v0.80's day against this one | {100 * b['move_by_kind_and_by_repeat']['ours_asked_again']:.0f} points |", "", REPEAT, ""]
     return "\n".join(L + [LIMIT]) + "\n"
 
 

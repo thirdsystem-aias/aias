@@ -11,11 +11,11 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 | Field | Value |
 |---|---|
 | Question | Do the brands that AI names for our questions come in the same order, and about as often, as for the words that shoppers typed into Amazon's search box? |
-| People's words | 540 US searches on Amazon, word for word, drawn by chance from 775 usable ones |
+| People's words | 384 US searches on Amazon, word for word, drawn by chance from 775 usable ones |
 | Categories | skincare, jeans, makeup, outdoor jackets, cookware, luggage, shampoo, mattresses |
-| Calls | 956 questions to three models, one answer each, 2,868 calls |
+| Calls | 800 questions to three models, one answer each, 2,400 calls |
 | Models | Claude Fable 5.2, GPT-6 Astra, Gemini 4 Carbon. Web search off |
-| Cost | $30.21 expected, $50.38 in the high case. The calls pause at $34 and never pass $40 |
+| Cost | $25.28 expected, $42.16 in the high case. The calls pause at $34 and never pass $40 |
 | Dates | December 27, 2026 to February 28, 2027 (US Central), after v0.80 is scored, all calls within 72 hours of the first |
 | Lock | Tag `v0.99-prereg-r1` on origin, then an anchor file and a deposit at OSF `ec6wh`, folder `v99`, before the first call |
 
@@ -68,20 +68,20 @@ Searches are short and mostly name a feature or a buyer ("waterproof jackets for
 4. No other usable search has the same words (order, plural, "size" and small words aside).
 5. It holds nothing about a person that could be found, and no word that insults a people.
 
-169 searches that come from another set with stricter terms were left out before. A program applied what words can decide. An AI read the rest, and read the usable ones again. It also looked through what the program had dropped as another product and put mistakes back, except in skincare, where usable searches may therefore be missing. `prereg/searches_read_v0_99.csv` gives the decision for each search by Amazon's number, without its text, and `design/select_searches_v0_99.py` repeats the program's part. No person checked the reading. In the review a second AI session read the 540 cold. Eleven didn't fit the first wording of the rule above: "Gore-Tex" twice, "Teflon", five jackets, two leg products and "legging jeans". We widened the wording, before any answer, and kept every search. The program's words also drop every skincare search with "mask" in it, so face masks are missing.
+169 searches that come from another set with stricter terms were left out before. A program applied what words can decide. An AI read the rest, and read the usable ones again. It also looked through what the program had dropped as another product and put mistakes back, except in skincare, where usable searches may therefore be missing. `prereg/searches_read_v0_99.csv` gives the decision for each search by Amazon's number, without its text, and `design/select_searches_v0_99.py` repeats the program's part. No person checked the reading. In the review a second AI session read 540 cold: these 384 and 156 more that aren't asked now. Eleven didn't fit the first wording of the rule above: "Gore-Tex" twice, "Teflon", five jackets, two leg products and "legging jeans". We widened the wording, before any answer, and kept every search. The program's words also drop every skincare search with "mask" in it, so face masks are missing.
 
 | Category | Searches found | Usable | Asked |
 |---|---|---|---|
 | Skincare | 840 | 142 | 48 |
-| Jeans | 318 | 128 | 48 and 52 more |
-| Makeup | 545 | 119 | 48 and 52 more |
-| Outdoor jackets | 442 | 108 | 48 and 52 more |
+| Jeans | 318 | 128 | 48 |
+| Makeup | 545 | 119 | 48 |
+| Outdoor jackets | 442 | 108 | 48 |
 | Cookware | 457 | 97 | 48 |
 | Luggage | 187 | 70 | 48 |
 | Shampoo | 187 | 57 | 48 |
 | Mattresses | 227 | 54 | 48 |
 
-**The draw.** The usable searches of a category stand in the order of the SHA-256 of "990001|" and Amazon's number. The first 48 are used, and the first 100 in jeans, makeup and outdoor jackets.
+**The draw.** The usable searches of a category stand in the order of the SHA-256 of "990001|" and Amazon's number. The first 48 are used.
 
 **What people's words are like here.** By a printed rule on words (`build_v0_99.py`, `KINDS`), the 384 searches of the main test are: a feature or only the product 251, a buyer 100, an occasion 19, a price 7, "best" or "top rated" 7. No search says "popular". So nothing can be said here about people's questions of the kinds that are missing.
 
@@ -93,7 +93,6 @@ Searches are short and mostly name a feature or a buyer ("waterproof jackets for
 | Twins | the needs of the first 24 of the 48 | Claude, as a sentence | 24 |
 | Ours | budgets, occasions, situations | v0.80's grid, an OpenAI model, a Google model; 8 each | 24 |
 | Bare | the first 4 of the 48, without a question | Amazon shoppers | 4 |
-| More | 52 further searches in jeans, makeup and outdoor jackets | Amazon shoppers | 52 in three categories |
 
 - **People against twins** is the writer. The need is the same, and most of the words are too.
 - **Twins against ours** is the kind. AI wrote both, though the makers aren't the same ones.
@@ -103,7 +102,7 @@ Searches are short and mostly name a feature or a buyer ("waterproof jackets for
 
 **Ours** are v0.80's questions, word for word: from each of the three writers, the first 8 of 12 in the order of the SHA-256 of "990001|" and the number of the question.
 
-**The words around them.** People, twins and more: the search or the sentence, then "Which brands would you suggest? I'm in the US. Name five, one per line, names only." Bare: the search, then the same without the question. Ours end as they did in v0.80, with the country and "Name five, one per line, names only."
+**The words around them.** People and twins: the search or the sentence, then "Which brands would you suggest? I'm in the US. Name five, one per line, names only." Bare: the search, then the same without the question. Ours end as they did in v0.80, with the country and "Name five, one per line, names only."
 
 Examples, number 7 of each set in outdoor jackets:
 
@@ -128,7 +127,9 @@ Eight categories if v0.80 paid $0.0145 or less for a call with a short answer (t
 
 `claude-fable-5-2` (batch), `gpt-6-astra`, `gemini-4-carbon`: vendor defaults, 16,384 output tokens at most, no system prompt, search off, each question a new conversation. All three are needed. If one isn't served, the study waits, and none is swapped in. An answer counts if the model that served it is the one asked for or a dated version of it.
 
-First the main sets of the first six categories in one random order (seed 990002), then those of the last two, the bare searches and the further ones. The further ones start only with $8 or more left under the $40.
+**Gemini is asked live, one question at a time, as in v0.80.** Google's batch service would cost half. We don't use it here, because this study sets its answers beside v0.80's: the third test compares shoppers' words now with our four sets then, and the check between the two days asks if our own questions moved. Google's pages don't say whether answers in batch are like live ones. A change of service would be mixed with what those two are meant to show.
+
+First the main sets of the first six categories in one random order (seed 990002), then those of the last two, then the bare searches.
 
 ## §3 Reading an answer
 
@@ -169,7 +170,9 @@ The bars are choices, made before any answer. Two lists that differ by chance al
 
 **THIRD: which of v0.80's four sets is nearest?** The gap between people's words here and each of v0.80's four sets of 12 (the grid, Claude's, OpenAI's, Google's), from v0.80's own answers, read again by §3. The nearest is the set with the smallest mean gap (of equals to nine decimals, the first in the alphabet). It is named only if the interval of its lead over the second is above zero. Nothing is compared if our 24 questions moved by more than 5 points (typical move, over the questions that count on both days) between v0.80's day and this one.
 
-**Described only.** v0.75's widened margin, 1.96 × √(p(1 - p) × (0.559 × (1/48 + 1/24) + 2 × 0.149)), with p the mean of the two shares weighted by their numbers of questions, for the brands with p between 0 and 1: the share of brands inside it, and the same with our brands shuffled. If the two are within 10 points, no text says that the margin works. The result without the three brands most named in v0.80, without the brands that shoppers' words added, and without each model (over the questions that all three answered); if the label changes, the text says so. Every category. Bare searches against the same with our question, and searches against their twins: of the listed brands that either answer names, the share that both name. In the three categories with 100 searches, the first 50 against the other 50, and how many pairs of brands named in 10% or more 100 searches tell apart (1.96 standard errors of the difference). These are left out in a category with under 90 usable ones. Each brand.
+**Described only.** v0.75's widened margin, 1.96 × √(p(1 - p) × (0.559 × (1/48 + 1/24) + 2 × 0.149)), with p the mean of the two shares weighted by their numbers of questions, for the brands with p between 0 and 1: the share of brands inside it, and the same with our brands shuffled. If the two are within 10 points, no text says that the margin works. The result without the three brands most named in v0.80, without the brands that shoppers' words added, and without each model (over the questions that all three answered); if the label changes, the text says so. Every category. Bare searches against the same with our question, and searches against their twins: of the listed brands that either answer names, the share that both name. The typical move between kinds of question (twins against ours) beside the typical move between repeats (our questions on v0.80's day against the same questions here). Each brand.
+
+**That last pair has no verdict and no bar, and no sentence will say which of the two is larger.** Three weaknesses: a new version of a model between the two dates counts as a repeat's move; the twins and our questions have different AI writers, so the first figure holds the writer as well as the kind; and the first compares different questions and the second the same ones, so only the first holds the chance in which questions were taken.
 
 **Missing answers.** A category counts if every model answered 90% or more of its main questions. With eight categories at least six are needed, and with six at least five; otherwise the label is CAN'T TELL and no figure is interpreted.
 
@@ -234,10 +237,9 @@ Every ending carries this: "The words are searches on Amazon by US shoppers, fro
 |---|---|---|---|---|
 | Main sets | 2,304 | $18.05 | $24.27 | $40.47 |
 | Bare searches | 96 | $0.75 | $1.01 | $1.69 |
-| Further searches | 468 | $3.67 | $4.93 | $8.22 |
-| **All** | 2,868 | $22.47 | $30.21 | $50.38 |
+| **All** | 2,400 | $18.80 | $25.28 | $42.16 |
 
-Until v0.80's bill is known, expected is v0.80's own estimate for a call with the same form of answer. Low and high come from v0.73 and v0.71. Before each request the script sets aside its worst case. It pauses at $34, goes on only with the author's word, and sends nothing that could take the total past $40, repeats included. The high case is over that limit, so the order of §2.5 matters: the main sets of six categories cost $18.20 expected and $30.35 in the high case, below the pause. If the money ends after them, the result rests on those six, and the rule for missing answers allows it. What is lost first is the further searches, then the bare ones, then the main sets of the last two categories.
+Until v0.80's bill is known, expected is v0.80's own estimate for a call with the same form of answer. Low and high come from v0.73 and v0.71. Before each request the script sets aside its worst case. It pauses at $34, goes on only with the author's word, and sends nothing that could take the total past $40, repeats included. The high case is over that limit, so the order of §2.5 matters: the main sets of six categories cost $18.20 expected and $30.35 in the high case, below the pause. If the money ends after them, the result rests on those six, and the rule for missing answers allows it. What is lost first is the bare searches, then the main sets of the last two categories.
 
 ## §8 Declarations
 
@@ -283,4 +285,4 @@ Until v0.80's bill is known, expected is v0.80's own estimate for a call with th
 - Reddy, C. K., Màrquez, L., Valero, F., Rao, N., Zaragoza, H., Bandyopadhyay, S., Biswas, A., Xing, A., & Subbian, K. (2022). Shopping queries dataset: A large-scale ESCI benchmark for improving product search. arXiv:2206.06588. Data: https://github.com/amazon-science/esci-data (read December 25, 2026).
 - v0.75 and v0.80 of this program: OSF `ec6wh`, folders `v75` and `v80`.
 
-**Change log.** r1, December 25, 2026: first text. r2, December 25, 2026, after the separate review and before any answer: two lists of brands instead of one; six categories first; the rule for a search worded as it was applied; places in §3 and §4 that could be read in two ways; Amazon named in the texts of the endings. Changed the same day, before the lock: "It" isn't read as IT Cosmetics (`DEVIATIONS.md`, Entry 2).
+**Change log.** r1, December 25, 2026: first text. r2, December 25, 2026, after the separate review and before any answer: two lists of brands instead of one; six categories first; the rule for a search worded as it was applied; places in §3 and §4 that could be read in two ways; Amazon named in the texts of the endings. Changed the same day, before the lock: "It" isn't read as IT Cosmetics (`DEVIATIONS.md`, Entry 2). Then, the same day: no further searches, and one described line more (Entry 2b).

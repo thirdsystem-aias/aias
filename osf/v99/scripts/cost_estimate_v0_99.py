@@ -11,8 +11,8 @@ CALL = {"claude-fable-5-2": (0.0032, 0.0075, 0.0126), "gpt-6-astra": (0.0049, 0.
 
 
 def main():
-    c, e = len(K.CATEGORIES), len([x for x in K.EXTRA if x in K.CATEGORIES])
-    parts = {"main": c * (K.N_PEOPLE + K.N_TWINS + 3 * K.N_EACH), "bare": c * K.N_BARE, "extra": e * K.N_MORE}
+    c = len(K.CATEGORIES)
+    parts = {"main": c * (K.N_PEOPLE + K.N_TWINS + 3 * K.N_EACH), "bare": c * K.N_BARE}
     per = {m: (v[0], K.USD_PER_CALL.get(m, v[1]), max(v[2], 1.6 * K.USD_PER_CALL.get(m, 0))) for m, v in CALL.items()}
     rows = [{"part": p, "calls": 3 * n, "usd": [round(sum(n * per[m][i] for m in K.MODELS), 2) for i in range(3)]} for p, n in parts.items()]
     t = [round(sum(r["usd"][i] for r in rows), 2) for i in range(3)]

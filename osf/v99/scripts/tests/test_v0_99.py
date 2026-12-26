@@ -116,7 +116,7 @@ number = lambda b: "\n".join(f"{i}. {x}" for i, x in enumerate(b, 1))      # noq
 alike = lambda p, g: number(five(p["substrate"], g))      # noqa: E731
 fixed = lambda p, g: number(FAME[p["substrate"]][:5])      # noqa: E731
 back = lambda p, g: number(five(p["substrate"], g, names=FAME[p["substrate"]][::-1]) if p["frame_id"] == "ours" else five(p["substrate"], g))      # noqa: E731
-writer = lambda p, g: number(five(p["substrate"], g, names=FAME[p["substrate"]][::-1]) if p["frame_id"] in ("people", "more", "bare") else five(p["substrate"], g))      # noqa: E731
+writer = lambda p, g: number(five(p["substrate"], g, names=FAME[p["substrate"]][::-1]) if p["frame_id"] in ("people", "bare") else five(p["substrate"], g))      # noqa: E731
 
 
 class Design(unittest.TestCase):
@@ -127,14 +127,15 @@ class Design(unittest.TestCase):
         self.assertEqual((len(Q), K.N_CALLS), (K.N_PROBES, 3 * K.N_PROBES))
         n = Counter((p["substrate"], p["frame_id"]) for p in Q)
         for c in K.CATEGORIES:
-            self.assertEqual([n[c, f] for f in ("people", "twins", "ours", "bare", "more")], [48, 24, 24, 4, 52 if c in K.EXTRA else 0])
+            self.assertEqual([n[c, f] for f in ("people", "twins", "ours", "bare")], [48, 24, 24, 4])
+        self.assertEqual({p["frame_id"] for p in Q}, {"people", "twins", "ours", "bare"})
 
     def test_the_draw(self):
         read, S_ = B.rows("searches_read_v0_99.csv"), B.rows("searches_v0_99.csv")
         for c in K.NAMES:
             order = sorted((r["query_id"] for r in read if r["category"] == c and r["decision"] == "usable"), key=B.place)
             mine = [r["query_id"] for r in S_ if r["category"] == c]
-            self.assertEqual(mine, order[:100 if c in K.EXTRA else 48], c)
+            self.assertEqual(mine, order[:48], c)
             self.assertEqual([int(r["place"]) for r in S_ if r["category"] == c], list(range(1, len(mine) + 1)))
         self.assertTrue(all(r["kind"] == B.kind(r["search"]) for r in S_))
         self.assertNotIn("search", read[0])      # no text of a search that isn't used
@@ -165,7 +166,7 @@ class Design(unittest.TestCase):
 
     def test_everybody_gets_the_same_ending(self):
         self.assertTrue(all(p["prompt"].endswith("Name five, one per line, names only.") for p in Q))
-        self.assertTrue(all(p["prompt"].endswith(f"{K.ASK} {K.ENDING}") for p in Q if p["frame_id"] in ("people", "twins", "more")))
+        self.assertTrue(all(p["prompt"].endswith(f"{K.ASK} {K.ENDING}") for p in Q if p["frame_id"] in ("people", "twins")))
 
 
 class AfterV080(unittest.TestCase):
@@ -261,11 +262,34 @@ class Rule(unittest.TestCase):
     def test_brands_that_only_shoppers_bring_up(self):
         """Fifteen new names share a third of the answers to shoppers' words. v0.80's 24 alone can't see them; the two lists together can."""
         new = [f"Zzyzx{x}" for x in "abcdefghijklmno"]
-        some = lambda p, g: number(g.sample(new, 5) if p["frame_id"] in ("people", "bare", "more") and g.random() < .35 else five(p["substrate"], g))      # noqa: E731
+        some = lambda p, g: number(g.sample(new, 5) if p["frame_id"] in ("people", "bare") and g.random() < .35 else five(p["substrate"], g))      # noqa: E731
         v = self.both(some)
         self.assertEqual((v["label"], v["beside"]["with_v0_80_s_24_alone"]["label"]), ("NO", "YES"))
         self.assertGreaterEqual(min(v["beside"]["brands_added"].values()), 5)
         self.assertGreater(v["beside"]["names_outside_v0_80_s_24"]["people"], v["beside"]["names_outside_v0_80_s_24"]["ours"])
+
+    def test_kinds_beside_repeats(self):
+        """The described pair, worked out again from the rows by hand. No label and no other figure moves with it."""
+        import statistics as st
+        for rule in (alike, back, writer):
+            with study():
+                now, then = rows(records(rule)), S.old()
+                v = S.verdicts(now, then)
+                L, kind, again_ = S.both_lists(now, S.brands(), v["categories"]), [], []
+
+                def share(rs, b):
+                    return sum(b in r["names"].split("; ") for r in rs) / len(rs)
+                for c in v["categories"]:
+                    ours = [r for r in now if r["category"] == c and r["set"] == "ours"]
+                    refs = {r["ref"] for r in ours}
+                    for out, other in ((kind, [r for r in now if r["category"] == c and r["set"] == "twins"]), (again_, [r for r in then if r["ref"] in refs])):
+                        self.assertEqual((len(ours), len(other)), (72, 72))
+                        p = [(share(other, b), share(ours, b)) for b in L[c]]
+                        out.append(st.median([abs(x - y) for x, y in p if (x + y) / 2 >= .1 - 1e-9] or [0]))
+                got = v["beside"]["move_by_kind_and_by_repeat"]
+                self.assertAlmostEqual(got["twins_against_ours"], st.mean(kind))
+                self.assertAlmostEqual(got["ours_asked_again"], st.mean(again_))
+                self.assertIn(S.REPEAT, S.outcome(v))
 
     def test_joins(self):
         with study() as d:
@@ -363,7 +387,7 @@ class Collector(unittest.TestCase):
     def test_end_to_end_and_resume(self):
         with study() as d:
             st, led, path, n = self.rehearse(200, K.DATA)
-            self.assertEqual((st, sum(n.values()), set(n)), ("done", K.N_CALLS, {"1", "2", "3", "4"} if len(K.CATEGORIES) == 8 else {"1", "3", "4"}))
+            self.assertEqual((st, sum(n.values()), set(n)), ("done", K.N_CALLS, {"1", "2", "3"} if len(K.CATEGORIES) == 8 else {"1", "3"}))
             self.assertEqual(sum(self.rehearse(200, K.DATA)[3].values()), 0)      # nothing is sent twice
             with contextlib.redirect_stdout(io.StringIO()):
                 S.main(["--served"]), S.main(["--others"])
@@ -377,7 +401,6 @@ class Collector(unittest.TestCase):
                         S.main(["--run"])      # once
             v = json.loads((K.DATA / "v99_verdicts.json").read_text())
             self.assertEqual(v["label"], "YES")
-            self.assertEqual(set(v["beside"]["halves_of_100"]), set(K.EXTRA))
             o = S2.score(d, [json.loads(x) for x in path.read_text().splitlines()])
             self.assertEqual(S2.differences(o, v), [])
 
@@ -397,20 +420,16 @@ class Collector(unittest.TestCase):
             self.skipTest("only with eight categories")
         with study():
             st, led, path, n = self.rehearse(620, K.DATA)      # a little over the high case
-            self.assertEqual((st, n["1"], n["4"]), ("pause", 3 * 96 * 6, 0))
+            self.assertEqual((st, n["1"], n["3"]), ("pause", 3 * 96 * 6, 0))
             v = S.verdicts(S.coded(), S.old())
             self.assertFalse(v["fault"])
             self.assertEqual(v["categories"], K.CATEGORIES[:6])
 
-    def test_the_extra_searches_need_eight_dollars(self):
-        with study():
-            st, led, _, n = self.rehearse(500, K.DATA)
-            spent = led.spent()
-        with study(), unittest.mock.patch.object(K, "EXTRA_ROOM", K.STOP_USD):
-            st, led, _, n = self.rehearse(200, K.DATA)
-            self.assertEqual((st, n["4"]), ("done", 0))
-            self.assertEqual(n["1"] + n["2"], 3 * 96 * len(K.CATEGORIES))
-        self.assertGreater(spent, 0)
+    def test_gemini_is_asked_as_in_v0_80(self):
+        """v0.80's answers came live. The third test and the check between the two days set answers beside them, so Gemini stays live here."""
+        self.assertEqual({m["model_id"]: m["mode"] for m in K.PANEL}, {"claude-fable-5-2": "batch", "gpt-6-astra": "standard", "gemini-4-carbon": "standard"})
+        old = (K.ROOT / "osf/v80/scripts/config_v0_80.py").read_text(encoding="utf-8")
+        self.assertIn('"batch" if m.startswith("claude") else "standard"', old)
 
     def test_refusals(self):
         for t in (datetime(2026, 12, 27, tzinfo=timezone.utc), datetime(2027, 3, 2, tzinfo=timezone.utc)):

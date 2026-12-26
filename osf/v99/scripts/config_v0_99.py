@@ -21,16 +21,14 @@ _size = json.loads(SIZE.read_text(encoding="utf-8")) if SIZE.exists() else {"cat
 CATEGORIES = _size["categories"]
 USD_PER_CALL = _size["usd_per_call"]
 FEW, MOST_USD_PER_CALL = 6, 0.0145      # above this cost of a call in v0.80, only the first six categories are asked
-EXTRA = ["jeans", "makeup", "jackets"]      # 100 searches instead of 48
 
 # ---- question sets
-N_PEOPLE, N_TWINS, N_EACH, N_BARE, N_MORE = 48, 24, 8, 4, 52      # a category; N_EACH questions from each of the three writers of OURS
+N_PEOPLE, N_TWINS, N_EACH, N_BARE = 48, 24, 8, 4      # a category; N_EACH questions from each of the three writers of OURS
 OURS = ("grid", "openai", "google")
 OLD_SETS = ("grid", "claude", "openai", "google")      # v0.80's four sets, 12 questions a category
 ASK, ENDING = "Which brands would you suggest?", "I'm in the US. Name five, one per line, names only."
 FIRST = 6      # the main sets of the first six categories are asked first: if the money ends later, six whole categories are there and the rule can be read
-BLOCKS = [("1", "S0", 1), ("2", "S0", 1), ("3", "S0", 1), ("4", "S0", 1)]      # the main sets of the first six categories; of the other two; the bare searches; the extra searches
-EXTRA_BLOCK, EXTRA_ROOM = "4", 8.0      # the extra searches start only with this much left under the hard stop
+BLOCKS = [("1", "S0", 1), ("2", "S0", 1), ("3", "S0", 1)]      # the main sets of the first six categories; of the other two; the bare searches
 MAX_BATCH = 20
 
 # ---- rules (shares, 0 to 1)
@@ -46,8 +44,7 @@ PAUSE_USD, STOP_USD = 34.0, 40.0
 WINDOW_START = datetime(2026, 12, 27, 6, 0, 0, tzinfo=timezone.utc)
 WINDOW_HARD_END = datetime(2027, 3, 1, 5, 59, 59, tzinfo=timezone.utc)
 DEPS = ["osf/v45/scripts/budget_v0_45.py"]
-_extra = [c for c in EXTRA if c in CATEGORIES]
-N_PROBES = len(CATEGORIES) * (N_PEOPLE + N_TWINS + 3 * N_EACH + N_BARE) + len(_extra) * N_MORE      # 956 with eight categories
+N_PROBES = len(CATEGORIES) * (N_PEOPLE + N_TWINS + 3 * N_EACH + N_BARE)      # 800 with eight categories
 N_CALLS = N_PROBES * len(MODELS)
 
 
