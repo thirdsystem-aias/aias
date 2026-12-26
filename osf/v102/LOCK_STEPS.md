@@ -26,6 +26,8 @@ $PY -B $S/google_batch.py --served gemini-4-carbon
 
 ## 0b. Two questions by the other two makers (MODEL CALLS, two to four; by the control chat only, and only if there is time for a read before the lock)
 
+**Done on December 26, 2026** (`DEVIATIONS.md`, Entry 5). Gemini 4 Carbon's question 2 is in. GPT-6 Astra's second try failed the read, and its first had been, word for word, our own question 3, so `wordings_v1_02.py --same 3` put that one back. Nothing here is run again. What follows is the step as it was planned.
+
 The program has drawn which two of the six questions are written anew and by whom. Each writer gets one page of rules and no wording of ours. The step counts toward the $36. Without it the study can be locked as it stands: the registration then says that one AI wrote all six.
 
 ```bash

@@ -7,7 +7,9 @@
                  Every answer is kept in prereg/wordings/writing_raw.jsonl
 --check          are both in, and do they keep the rules a program can check? Prints them as a buyer would type them
 --entry          prints the dated entry for DEVIATIONS.md, with every version of both
+--same Q         our wording of question Q again, and only that one. Refused unless its writer's first answer was, word for word, the same (writing_raw.jsonl)
 --undo           the six wordings of the first draft again
+The page has asked for the buyer's purpose (rule 3) since December 26, 2026, after both writers had answered. The page that they got is in writing_raw.jsonl.
 Nothing changes once the lock tag exists. A writer never sees a wording of ours or the other writer's."""
 import json
 import random
@@ -46,10 +48,11 @@ For example, for a hotel and for an airline (BRAND stands for the brand's name):
 Rules:
 1. One or two sentences, {words} words at most once the pieces are filled in.
 2. The brand's name has to be in it. {{B}} is the name, and {{doing}} and {{friend}} contain it. Use only pieces from the list, as often as you need, each spelled exactly like that.
-3. Name no other company. Don't ask for other companies, a comparison, a choice or a ranking, and don't hint at any.
-4. No price, no place, no date, no number, and nothing about the age, sex, origin or beliefs of the buyer.
-5. Don't say how long or in what form the answer should be. We add a line for that.
-6. Plain everyday English, the way people type. It has to read well for every kind of business.
+3. Say what the buyer wants, with at least one of these pieces: {{doing}}, {{for_}}, {{do}} or {{friend}}. {{B}} alone isn't enough, since a brand can be in more than one business.
+4. Name no other company. Don't ask for other companies, a comparison, a choice or a ranking, and don't hint at any.
+5. No price, no place, no date, no number, and nothing about the age, sex, origin or beliefs of the buyer.
+6. Don't say how long or in what form the answer should be. We add a line for that.
+7. Plain everyday English, the way people type. It has to read well for every kind of business.
 
 Reply with the question only, with its pieces in curly brackets."""
 AGAIN = "\n\nYour last question was:\n{text}\n\nIt broke a rule: {faults}. Please write a new one."
@@ -84,6 +87,8 @@ def faults(text, on_file=None):
         return ["a piece that isn't on the list: " + ", ".join(sorted(set(used) - set(PIECES)))]
     if not {"B", "doing", "friend"} & set(used):
         out.append("the brand's name isn't in it")
+    if not set(PIECES[1:]) & set(used):
+        out.append("it doesn't say what the buyer wants")
     if not re.search(r"[.?]$", text.strip()):
         out.append("no full stop or question mark at the end")
     bare = re.sub(r"\{\w+\}", "it", text)
@@ -100,10 +105,13 @@ def faults(text, on_file=None):
         out.append(f"it may name a place or a company ({caps[0]})")
     if any(RD.found(re.sub(r"\{\w+\}", "it", text), k) for k in M.KINDS):
         out.append("it names a company of the list")
-    same = lambda x: re.sub(r"\W+", " ", x).strip().lower()      # noqa: E731
     if same(text) in {same(x) for x in (on_file if on_file is not None else M.ASK.values())}:
         out.append("it repeats a question that we have already")
     return out
+
+
+def same(x):
+    return re.sub(r"\W+", " ", x).strip().lower()
 
 
 def before_the_lock():
@@ -165,13 +173,35 @@ def ask(model, sender=None):
     return 1
 
 
+def wrote_the_same(q, d):
+    """Was the first answer of the writer of question q, word for word, the question that we had?"""
+    m, was = draw().get(q), d[str(q)].get("was", d[str(q)])
+    first = [x["text"] for x in kept() if x["probe_id"] == f"wording-{q}" and x["model_requested"] == m and x["status"] == "ok" and x["run"] == 1]
+    return bool(first) and same(first[0]) == same(was["text"])
+
+
+def put_back(q):
+    before_the_lock()
+    d = load()
+    if q not in draw() or not wrote_the_same(q, d):
+        sys.exit(f"REFUSED: the first answer to question {q} isn't the wording that we had")
+    x = d[str(q)]
+    if "also_by" in x:
+        sys.exit(f"REFUSED: question {q} is back already")
+    d[str(q)] = {**x["was"], "also_by": x["by"], "dropped": x["text"], "was": x["was"]}
+    FILE.write_text(text_of(d), encoding="utf-8")
+    print(f"question {q}: back in the words that {x['was']['by']} and {x['by']} each wrote; no other question changed")
+    return 0
+
+
 def check():
     d, bad = load(), 0
     for q, m in draw().items():
         x = d[str(q)]
-        f = ["it isn't written yet"] if x["by"] != m else faults(x["text"], [y["was"]["text"] if "was" in y else y["text"] for y in d.values()] + [y["text"] for k, y in d.items() if k != str(q)])
+        f = ([] if x["also_by"] == m and x["text"] == x["was"]["text"] and wrote_the_same(q, d) else ["the two writers' words aren't the same"]) + faults(x["text"], [y["text"] for k, y in d.items() if k != str(q)]) if "also_by" in x else \
+            ["it isn't written yet"] if x["by"] != m else faults(x["text"], [y["was"]["text"] if "was" in y else y["text"] for y in d.values()] + [y["text"] for k, y in d.items() if k != str(q)])
         bad += bool(f)
-        print(f"question {q} ({m}; {'hopes for a yes' if q in K.ASKS_FOR_A_YES else 'only asks to be told'}): " + ("; ".join(f) or x["text"]))
+        print(f"question {q} ({x['by'] + ' and ' + m + ', the same words' if 'also_by' in x else m}; {'hopes for a yes' if q in K.ASKS_FOR_A_YES else 'only asks to be told'}): " + ("; ".join(f) or x["text"]))
         if not f:
             for kind in M.KINDS:
                 print("   " + fill(x["text"], {"bacon": "Hormel", "chicken": "Tyson"}.get(kind, "BRAND"), kind) + M.REPLY)
@@ -183,7 +213,7 @@ def entry():
     d, now = load(), datetime.now(timezone.utc).strftime("%Y-%m-%d")
     t = [f"\n## Entry 5 (ex ante, {now}): two questions by the other two makers\n",
          "Before the lock and before any question of the study. One AI had written all six. A program drew one question of each half and who writes it, from a seed fixed on December 26, 2026 (`scripts/wordings_v1_02.py --draw`). "
-         "Both writers got the same page of rules and neither saw a wording of ours. Their answers are in `prereg/wordings/writing_raw.jsonl`.\n", "| Question | Before | Now | Written by |", "|---|---|---|---|"]
+         "Both writers got the same page of rules, and no wording of ours was on it. Their answers are in `prereg/wordings/writing_raw.jsonl`.\n", "| Question | Before | Now | Written by |", "|---|---|---|---|"]
     t += [f"| {q} | {d[str(q)]['was']['text']} | {d[str(q)]['text']} | {m} |" for q, m in draw().items()]
     t += ["\n**Every version.** " + " ".join(f"{x['model_requested']}, call {x['run']}: \"{x['text'].strip()}\"." for x in kept() if x["status"] == "ok"),
           "\n**Unchanged:** the brands, the halves, the rule, the bars, the scorers, the models and the stop. The cost table was worked out again for the new lengths. No answer to a question of the study has been seen.",
@@ -214,6 +244,8 @@ if __name__ == "__main__":
     if a == ["--entry"]:
         print(entry(), end="")
         sys.exit(0)
+    if len(a) == 2 and a[0] == "--same" and a[1].isdigit():
+        sys.exit(put_back(int(a[1])))
     if a == ["--undo"]:
         sys.exit(undo())
     sys.exit(__doc__)

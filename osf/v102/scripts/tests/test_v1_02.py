@@ -502,7 +502,7 @@ class Writers(unittest.TestCase):
 
     def test_a_broken_wording_is_seen(self):
         for bad in ("Is there anything better than {B}?", "Is {B} or Chase good for {for_}?", "Is it a good idea?", "Is {B} good for {this}?", "Is {B} cheap for {for_}?", "Is {B} good for {for_}? Answer briefly.", "Is {B} good for {for_} in Texas?", "Is {B} good for {for_}? Is it? Is it really?",
-                    "Is {B} a good choice for {for_}?", "Tell me about {B} for {for_} and similar companies.", "Is {B} good for {for_", ""):
+                    "Is {B} a good choice for {for_}?", "Tell me about {B} for {for_} and similar companies.", "Is {B} good for {for_", "", "What can I expect from {B}?"):
             with self.ours():
                 self.assertTrue(WD.faults(bad), bad)
 
@@ -528,6 +528,40 @@ class Writers(unittest.TestCase):
                 WD.ask(WD.MAKERS[0], sender)      # once is enough
             WD.undo()
             self.assertEqual(f.read_text(encoding="utf-8"), WD.first_draft())
+
+    def test_one_question_goes_back_and_the_other_stays(self):
+        """A writer who first wrote the very words that we had: --same puts them back, touches nothing else, and is refused in every other case."""
+        two = {m: q for q, m in WD.draw().items()}
+        told, yes = (next(q for q in two.values() if (q in K.ASKS_FOR_A_YES) == z) for z in (False, True))
+        for repeats in (True, False):
+            with self.room() as (f, out):
+                ours, said = json.loads(f.read_text(encoding="utf-8")), []
+
+                def sender(spec):
+                    q = int(spec["probe_id"].split("-")[1])
+                    said.append(q)
+                    return line({**spec, "run": said.count(q)}, ours[str(q)]["text"] if repeats and q == told and said.count(q) == 1 else self.GOOD["yes" if q in K.ASKS_FOR_A_YES else "told"])
+                for m in two:
+                    self.assertEqual(WD.ask(m, sender), 0)
+                before = json.loads(f.read_text(encoding="utf-8"))
+                for q in [yes, 7] + [told] * (not repeats):
+                    with self.assertRaisesRegex(SystemExit, "REFUSED"):
+                        WD.put_back(q)
+                self.assertEqual(json.loads(f.read_text(encoding="utf-8")), before)
+                if not repeats:
+                    continue
+                self.assertEqual((WD.put_back(told), WD.check()), (0, 0))
+                after = json.loads(f.read_text(encoding="utf-8"))
+                x = after[str(told)]
+                self.assertEqual((x["text"], x["by"], x["also_by"], x["dropped"]), (ours[str(told)]["text"], ours[str(told)]["by"], WD.draw()[told], self.GOOD["told"]))
+                self.assertEqual({q: v for q, v in after.items() if q != str(told)}, {q: v for q, v in before.items() if q != str(told)})
+                self.assertEqual(after[str(yes)]["by"], WD.draw()[yes])      # the other new question stays
+                with self.assertRaisesRegex(SystemExit, "back already"):
+                    WD.put_back(told)
+                f.write_text(WD.text_of({**after, str(told): {**x, "text": self.GOOD["told"]}}), encoding="utf-8")      # other words under both names
+                self.assertEqual(WD.check(), 1)
+                WD.undo()
+                self.assertEqual(f.read_text(encoding="utf-8"), WD.text_of(ours))
 
     def test_a_writer_that_breaks_a_rule_twice(self):
         with self.room() as (f, out):

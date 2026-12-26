@@ -69,14 +69,22 @@ v.update({"H_OLD": f"{half['first_draft']:.0f}", "H_NEW": f"{half['halves_90']:.
           **{f"{n}_{e}": x for n, g in (("U", MIDDLE), ("N", FLAT), ("C", CLEAR), ("D", habits)) for e, x in zip(("LO", "HI"), und(g))}})
 CL, NAME = "Claude Opus 5.6", {"gpt-6-astra": "GPT-6 Astra", "gemini-4-carbon": "Gemini 4 Carbon"}
 new = {q: NAME[x] for q, x in M.WRITER.items() if x != CL}
-assert len(new) in (0, 2), "one of the two writers is missing: finish block 0b or undo it"
+alike = {q: NAME[x] for q, x in M.ALIKE.items()}
+assert len(new) + len(alike) in (0, 2), "one of the two writers is missing: finish block 0b or undo it"
 both = " and ".join(f"question {q} by {x}" for q, x in new.items())
-v.update({"WHO_ASKS": f"{CL} wrote all six." if not new else f"{CL} wrote four of them, and two were written before the lock by the other two makers' models, from one page of rules: {both}. Which two, and by whom, was drawn by a program before either was asked (`wordings_v1_02.py`).",
-          "LIMIT_ASKS": "The six questions are ours and were written by one AI." if not new else f"Four of the six questions were written by one AI, and {both}. Each of the three makers has a model that wrote questions and one that answers them.",
-          "MAKERS_ASK": "" if not new else f" Each of the three also answers one question or more that it wrote or that a model of its maker wrote ({both}).",
-          "TOOLS_ASK": "" if not new else f" Two questions were written by other AIs: {both}.",
+if alike:
+    (q2, a2), (q3, a3) = *new.items(), *alike.items()      # one new question, and one that both wrote
+    dropped = M._F[str(q3)]["dropped"].replace("{B}", "KeyBank")
+v.update({"WHO_ASKS": f"{CL} wrote all six." if not new else f"{CL} wrote four of them, and two were written before the lock by the other two makers' models, from one page of rules: {both}. Which two, and by whom, was drawn by a program before either was asked (`wordings_v1_02.py`)." if not alike else
+          f"{CL} wrote four of them and {a2} wrote question {q2}. Question {q3} stands in words that {CL} and {a3} each wrote. This is how it came about. Before the lock the other two makers' models were asked for one question each, from one page of rules without a wording of ours. "
+          f"Which two, and by whom, was drawn by a program first (`wordings_v1_02.py`). {a3}'s first answer was, word for word, the question that we had, and the program refused it as a repeat. Its second one, \"{dropped}\", left out what the buyer wants. We dropped it before any answer to a question of the study existed (`DEVIATIONS.md`, Entry 5).",
+          "LIMIT_ASKS": "The six questions are ours and were written by one AI." if not new else f"Four of the six questions were written by one AI, and {both}. Each of the three makers has a model that wrote questions and one that answers them." if not alike else
+          f"Four of the six questions were written by one AI, Claude, and question {q2} by {a2}. For question {q3}, Claude and {a3} each wrote the same words. The models of these three makers also answer.",
+          "MAKERS_ASK": "" if not new else f" Each of the three also answers one question or more that it wrote or that a model of its maker wrote ({both})." if not alike else
+          f" Claude Fable 5.2 answers five questions that another model of its maker wrote. {a3} wrote the words of one of these too (question {q3}), and answers it. {a2} answers one that it wrote (question {q2}).",
+          "TOOLS_ASK": "" if not new else f" Two questions were written by other AIs: {both}." if not alike else f" {a2} wrote question {q2}, and {a3} wrote the same words as Claude for question {q3}.",
           "WRITE_COST": "" if not new else " The writing of two questions before the lock counts toward both.",
-          "LOG_ASKS": "" if not new else " The same revision: two of the six questions come from the other two makers' models (Entry 5)."})
+          "LOG_ASKS": "" if not new else " The same revision: two of the six questions come from the other two makers' models (Entry 5)." if not alike else f" The same revision: question {q2} comes from {a2}, and question {q3} stands in words that Claude and {a3} each wrote (Entry 5)."})
 t = (HERE / "registration_v1_02.txt").read_text(encoding="utf-8")
 for k, x in v.items():
     assert "{" + k + "}" in t, k

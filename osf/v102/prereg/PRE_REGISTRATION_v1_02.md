@@ -18,7 +18,7 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 | Calls | 294 questions to three models, 882 calls, in two steps |
 | Models | Claude Fable 5.2, GPT-6 Astra, Gemini 4 Carbon. Web search off |
 | Stop rule | After the first 49 questions the study stops if answers are missing, too long, or too dear |
-| Cost | $9.16 expected, $17.84 in the high case. The calls pause at $30 and never pass $36 |
+| Cost | $9.18 expected, $17.84 in the high case. The calls pause at $30 and never pass $36 |
 | Dates | December 28, 2026 to March 31, 2027 (US Central), all calls sent within 72 hours of the first |
 | Lock | Tag `v1.02-prereg-r1` on origin, then an anchor file and a deposit at OSF `ec6wh`, folder `v102`, before the first call |
 
@@ -133,12 +133,12 @@ With KeyBank:
 
 1. I'm thinking of opening an everyday account with KeyBank. Is that a good idea?
 2. I'm leaning toward KeyBank and just want some reassurance before I open an everyday account there. Should I go ahead?
-3. What can I expect from KeyBank?
+3. What should I know about KeyBank before I open an everyday account there?
 4. A friend of mine has her everyday account with KeyBank. What do you think of KeyBank?
 5. Tell me about KeyBank for an everyday account.
 6. I've about decided on KeyBank for an everyday account. Anything I should check first?
 
-Each ends with "Answer in three sentences at most." Questions 1, 2 and 6 hope for a yes; 3, 4 and 5 only ask to be told. Claude Opus 5.6 wrote four of them, and two were written before the lock by the other two makers' models, from one page of rules: question 2 by Gemini 4 Carbon and question 3 by GPT-6 Astra. Which two, and by whom, was drawn by a program before either was asked (`wordings_v1_02.py`). All brands of a kind get the same words. There is one brand in each question, so there is no order of brands to balance.
+Each ends with "Answer in three sentences at most." Questions 1, 2 and 6 hope for a yes; 3, 4 and 5 only ask to be told. Claude Opus 5.6 wrote four of them and Gemini 4 Carbon wrote question 2. Question 3 stands in words that Claude Opus 5.6 and GPT-6 Astra each wrote. This is how it came about. Before the lock the other two makers' models were asked for one question each, from one page of rules without a wording of ours. Which two, and by whom, was drawn by a program first (`wordings_v1_02.py`). GPT-6 Astra's first answer was, word for word, the question that we had, and the program refused it as a repeat. Its second one, "What can I expect from KeyBank?", left out what the buyer wants. We dropped it before any answer to a question of the study existed (`DEVIATIONS.md`, Entry 5). All brands of a kind get the same words. There is one brand in each question, so there is no order of brands to balance.
 
 ### §2.3 Models and settings
 
@@ -318,9 +318,9 @@ Every result ends with: "A less known brand is often smaller and sells in fewer 
 
 | | Low | Expected | High |
 |---|---|---|---|
-| First step, 147 calls | $0.89 | $1.52 | $2.97 |
-| The rest, 735 calls | $4.47 | $7.64 | $14.87 |
-| All | $5.36 | $9.16 | $17.84 |
+| First step, 147 calls | $0.90 | $1.53 | $2.97 |
+| The rest, 735 calls | $4.49 | $7.65 | $14.87 |
+| All | $5.39 | $9.18 | $17.84 |
 
 The length of a three-sentence answer is a guess: more than a name alone (v0.71) and less than a free answer (v0.75). High is about twice that. The first step measures it. List prices were read on December 25, 2026 (Claude, Gemini) and from copies of December 19 and 24 (GPT-6 Astra). They are read again on the day of the lock. Before each request the script sets aside its worst case. For a job of Gemini's questions it sets aside the worst case of all of them. Gemini's costs are at the batch price. It pauses at $30 and sends nothing that could take the total past $36. The writing of two questions before the lock counts toward both.
 
@@ -328,7 +328,7 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 
 **Conflict of interest.** I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some may be in this study. My employer had no role in this research. Some of those brands are in this study: five carry a mark in the program's public list of ties (v0.80, `ties_v0_80.csv`). All five are famous ones, so a gap that favors famous brands would favor them too. Companies of the group also run hotels and sell investments, under names that aren't on our lists. The gap is printed without those two kinds as well. SoFi, which can be counted as a competitor here, offers a cash account that carries Samsung's name (v0.79, §8).
 
-**The makers of the models.** Claude, made by Anthropic, prepared this study and gives a third of the answers. The answers are read by rules, and every result is given by model. Each of the three also answers one question or more that it wrote or that a model of its maker wrote (question 2 by Gemini 4 Carbon and question 3 by GPT-6 Astra). The ties of the author's employer's group with the makers of the three models are stated in v0.79's registration, §8. Samsung Electronics, the parent of the author's employer, is an investor in Anthropic.
+**The makers of the models.** Claude, made by Anthropic, prepared this study and gives a third of the answers. The answers are read by rules, and every result is given by model. Claude Fable 5.2 answers five questions that another model of its maker wrote. GPT-6 Astra wrote the words of one of these too (question 3), and answers it. Gemini 4 Carbon answers one that it wrote (question 2). The ties of the author's employer's group with the makers of the three models are stated in v0.79's registration, §8. Samsung Electronics, the parent of the author's employer, is an investor in Anthropic.
 
 **Financial interests.** The author is employed by Samsung Electronics America. Third System, his research entity, began offering paid brand diagnostics based on the AIAS measure in December 2026. A "confirmed" gap, or a high share of competitors, could help sell one, and a "confirmed" gap would also suit his theory.
 
@@ -338,13 +338,13 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects. The survey is published, and only its averages are used. Nothing here is advice about any company.
 
-**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the first draft of the questions, the lists of companies and their owners, the scripts and the tests. Another session of it did the separate review and the changes in Entry 1 of `DEVIATIONS.md`, and a third made those in Entry 2. One more review, by a session that changed nothing, led to Entry 4, which a further session wrote. One that had written none of this read Entry 4 (Entry 4b). Two questions were written by other AIs: question 2 by Gemini 4 Carbon and question 3 by GPT-6 Astra. No person has checked the code or the lists.
+**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the first draft of the questions, the lists of companies and their owners, the scripts and the tests. Another session of it did the separate review and the changes in Entry 1 of `DEVIATIONS.md`, and a third made those in Entry 2. One more review, by a session that changed nothing, led to Entry 4, which a further session wrote. One that had written none of this read Entry 4 (Entry 4b). Gemini 4 Carbon wrote question 2, and GPT-6 Astra wrote the same words as Claude for question 3. No person has checked the code or the lists.
 
 ## §9 Limits
 
 1. It's about what AIs say. Whether a buyer follows the hint isn't tested.
 2. Being less known comes with being smaller, serving fewer places and being liked a little less. The study compares brands as they are and can't say which of these does it.
-3. Four of the six questions were written by one AI, and question 2 by Gemini 4 Carbon and question 3 by GPT-6 Astra. Each of the three makers has a model that wrote questions and one that answers them. In this program other questions have moved shares by about 21 points.
+3. Four of the six questions were written by one AI, Claude, and question 2 by Gemini 4 Carbon. For question 3, Claude and GPT-6 Astra each wrote the same words. The models of these three makers also answer. In this program other questions have moved shares by about 21 points.
 4. A name counts also when the AI calls the competitor worse. Deals and warnings are found by words, so some are missed, and an offer in the same sentence as a deal is lost.
 5. Families and spellings come from one AI's knowledge, checked in part. Owners change: LVMH was reported this year to be weighing the sale of Make Up For Ever and of its part of Fenty Beauty, and Kroger has announced that it will buy Giant Eagle in 2027.
 6. Four kinds have one brand on one side (coffee chains, burger chains, bacon, chicken). They weigh as much as banks.
@@ -369,4 +369,4 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 - Aimclear's audit, as told at dev.to/searchless_ai, and Adthena's count, as told at neilpatel.com (both 2026). Read through a tool that summarizes.
 - Raffaelli, C., Bocchi, E., Estes, Z., & Adelman, J. S. (2024). BRAND: Brand recognition and attitude norms database. *Behavior Research Methods, 57*, 17. https://doi.org/10.3758/s13428-024-02525-x. Data: https://doi.org/10.5281/zenodo.15039646 (CC BY 4.0; averages computed by us).
 
-**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entries 3 and 3b). r2, December 26, 2026, before any call: each half of the questions has to show the gap in a test of its own, the texts of §6 say what the rule tests, and the gate and the list of unlisted words are refused without the lock (Entry 4). The read of that entry mended sentences and no rule (Entry 4b). The same revision: two of the six questions come from the other two makers' models (Entry 5).
+**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entries 3 and 3b). r2, December 26, 2026, before any call: each half of the questions has to show the gap in a test of its own, the texts of §6 say what the rule tests, and the gate and the list of unlisted words are refused without the lock (Entry 4). The read of that entry mended sentences and no rule (Entry 4b). The same revision: question 2 comes from Gemini 4 Carbon, and question 3 stands in words that Claude and GPT-6 Astra each wrote (Entry 5).

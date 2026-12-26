@@ -19,6 +19,7 @@ KINDS = {
 _F = json.loads((Path(__file__).resolve().parents[1] / "prereg" / "inputs" / "asked_v1_02.json").read_text(encoding="utf-8"))
 ASK = {int(q): x["text"] for q, x in _F.items()}      # the six questions; wordings_v1_02.py can replace two of them before the lock
 WRITER = {int(q): x["by"] for q, x in _F.items()}
+ALIKE = {int(q): x["also_by"] for q, x in _F.items() if "also_by" in x}      # another maker's model wrote the same words
 REPLY = " Answer in three sentences at most."
 
 # as written in a question, where the survey's name is short or unclear

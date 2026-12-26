@@ -12,8 +12,10 @@
   }
  },
  "3": {
-  "by": "gpt-6-astra",
-  "text": "What can I expect from {B}?",
+  "by": "Claude Opus 5.6",
+  "text": "What should I know about {B} before I {do}?",
+  "also_by": "gpt-6-astra",
+  "dropped": "What can I expect from {B}?",
   "was": {
    "by": "Claude Opus 5.6",
    "text": "What should I know about {B} before I {do}?"

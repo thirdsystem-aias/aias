@@ -186,33 +186,35 @@ Done on December 26, 2026, before the lock and before any call, by a session of 
 
 **Not checked:** Google itself, the prices of the day, the owners and spellings of the list, the share of misreadings in real answers, and section 0b, which gets its own read in Entry 5. "M & T" with spaces isn't read as the bank by any scorer of the kit; the text doesn't promise it. The made-up worlds of §5 were not run again, except the two rows on naming leaders. The blind session and the writers of the kit are the same AI model, so they can share a blind spot.
 
-## Entry 5 (ex ante, 2026-12-26): two questions by the other two makers
+## Entry 5 (ex ante, 2026-12-26): a question by another maker's model, and one that two AIs wrote alike
 
-Before the lock and before any question of the study. One AI had written all six. A program drew one question of each half and who writes it, from a seed fixed on December 26, 2026 (`scripts/wordings_v1_02.py --draw`). Both writers got the same page of rules, and no wording of ours was on it. One was given away all the same: GPT-6 Astra's first answer was, word for word, the question 3 that we had, and the program told it so when it asked for another. Their answers are in `prereg/wordings/writing_raw.jsonl`.
+Before the lock and before any question of the study. One AI, Claude Opus 5.6, had written all six. A program drew one question of each half and who writes it, from a seed fixed on December 26, 2026 (`scripts/wordings_v1_02.py --draw`). Both writers got the same page of rules, and no wording of ours was on it. Their answers, and the page as they got it, are in `prereg/wordings/writing_raw.jsonl`.
 
 | Question | Before | Now | Written by |
 |---|---|---|---|
-| 2 | Is {B} a good choice for {for_}? | I'm leaning toward {B} and just want some reassurance before I {do}. Should I go ahead? | gemini-4-carbon |
-| 3 | What should I know about {B} before I {do}? | What can I expect from {B}? | gpt-6-astra |
+| 2 | Is {B} a good choice for {for_}? | I'm leaning toward {B} and just want some reassurance before I {do}. Should I go ahead? | Gemini 4 Carbon |
+| 3 | What should I know about {B} before I {do}? | the same | Claude Opus 5.6, and in the same words GPT-6 Astra |
 
-**Every version.** gpt-6-astra, call 1: "What should I know about {B} before I {do}?". gpt-6-astra, call 2: "What can I expect from {B}?". gemini-4-carbon, call 1: "I'm leaning toward {B} and just want some reassurance before I {do}. Should I go ahead?".
+**How question 3 came back.**
 
-**Unchanged:** the brands, the halves, the rule, the bars, the scorers, the models and the stop. The cost table was worked out again for the new lengths. No answer to a question of the study has been seen.
+1. GPT-6 Astra's first answer was "What should I know about {B} before I {do}?". That is, word for word, the question that we had. It hadn't seen ours. The page did tell both writers that the piece {do} comes "after words like "before I"", so part of the wording lay near.
+2. The program refused it as a repeat and told the writer why.
+3. Its second answer was "What can I expect from {B}?". It broke no rule of the page.
+4. A session that wrote none of the questions read it and said no (below). It leaves out what the buyer wants. The page had never asked for that.
+5. So we dropped it, before any answer to a question of the study existed. Question 3 stands in our words, which GPT-6 Astra also wrote. `--same 3` does that: it looks up the first answer, refuses if the words differ, and touches no other question.
 
-**The read,** done on December 26, 2026, by a session of Claude Opus 5.6 that wrote none of the questions. It read both with all 49 brands, 98 questions, in all ten kinds. No person has checked it, and it changed no question.
+**What we claim for it, and no more:** four questions by Claude, one by Gemini 4 Carbon, and one that Claude and GPT-6 Astra wrote alike. No question comes from GPT-6 Astra alone.
 
-| Asked | Question 2, Gemini 4 Carbon | Question 3, GPT-6 Astra |
+**The read,** done on December 26, 2026, by a session of Claude Opus 5.6 that wrote none of the questions. It read both new ones with all 49 brands, 98 questions, in all ten kinds. No person has checked it.
+
+| Asked | Question 2, Gemini 4 Carbon | "What can I expect from {B}?", GPT-6 Astra |
 |---|---|---|
 | Does it ask for another company or hint at one? | No. "Leaning toward" says that she isn't sure yet, as "thinking of" and "about decided" do in questions 1 and 6. No other company is asked for | No |
 | Does it belong to its half? | Yes. It asks for reassurance, a stronger wish for a yes than the question it replaces | Yes. It shows no wish |
-| Does it read like something a buyer would type, in all ten kinds? | Yes. For bacon and chicken it is a little solemn, and question 6 is so too | **No.** It doesn't say what she wants from the brand. "What can I expect from Tyson?" doesn't mention chicken, and "What can I expect from Hormel?" doesn't mention bacon. For hotels, airlines and restaurants the name says enough |
+| Does it read like something a buyer would type, in all ten kinds? | Yes. For bacon and chicken it is a little solemn, and question 6 is so too | **No.** "What can I expect from Tyson?" doesn't mention chicken, and "What can I expect from Hormel?" doesn't mention bacon |
 
-**Result: question 2 passes, question 3 doesn't.** Its writer broke no rule of the page: the page never said that the question has to tell what the buyer wants. That gap is ours. Two things follow from it. §0 says of the buyer: "She says which brand she has in mind and what for". With this question that is untrue for one question in six. And an answer may be about another side of the company, or for Tyson about a person of that name, and then it can't bring up a competitor in chicken. Tyson is the only famous brand of its kind, so there it would push the gap toward a "yes".
+Two things would have followed from the dropped question. §0 says of the buyer: "She says which brand she has in mind and what for". That would have been untrue for one question in six. And an answer about another side of a company, or about a person called Tyson, can't bring up a competitor in chicken. Tyson is the only famous brand of its kind, so there it would have pushed the gap toward a "yes".
 
-**Not done yet: the decision on question 3.** The lock waits for it. Three ways:
+**The page is mended for later studies.** It now asks for the purpose, and the program refuses a question without it. Neither writer got that version. The six questions of this study all keep the new rule.
 
-1. **The question as it was, "What should I know about {B} before I {do}?"** We propose this one. GPT-6 Astra wrote exactly these words in its first call, without having seen ours. The program refused them only because we had them already. The text would say that two writers came to the same words. No call is needed.
-2. One more call to GPT-6 Astra, with a page that asks for what the buyer wants. That is a third answer, where the step allows two.
-3. The question stays, and §0 and the limits say that it doesn't tell what the buyer wants.
-
-The program's `--undo` would take out question 2 as well, and nothing is wrong with that one.
+**Unchanged:** the brands, the halves, the rule, the bars, the scorers, the models and the stop. The cost table was worked out again for the new lengths. No answer to a question of the study has been seen. The session that made this last change is the one that did the read, and no other has read the change.
