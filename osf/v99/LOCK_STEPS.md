@@ -51,6 +51,7 @@ sed -i '' "s/^\*\*Revision r\([0-9]\), draft of .*$/**Revision r\1, locked on $(
 grep -c 'locked on' osf/v99/prereg/PRE_REGISTRATION_v0_99.md
 $PY -B $S/build_v0_99.py
 $PY -B $S/tests/test_v0_99.py 2>&1 | tail -1
+$PY -B osf/v99/checks/lock_steps_check_v0_99.py
 $PY -B $S/lock_v0_99.py --manifest
 $PY -B $S/lock_v0_99.py --check
 git add osf/v99
@@ -59,7 +60,7 @@ git status --short
 )
 ```
 
-**Expect:** `1`; `8 categories, 800 questions, 2400 calls; comes out the same` (with six: `600` and `1800`); `OK`; the manifest count; `manifest up to date`; a clean tree. Read the vendors' price pages on the day. If a price went up, stop and write an entry first.
+**Expect:** `1`; `8 categories, 800 questions, 2400 calls; comes out the same` (with six: `600` and `1800`); `OK`; a line that starts with `LOCK STEPS: OK`; the manifest count; `manifest up to date`; a clean tree. Read the vendors' price pages on the day. If a price went up, stop and write an entry first.
 
 ## 2. Tag
 
@@ -101,7 +102,8 @@ set -eo pipefail
 cd $WT
 test "$(git ls-remote origin refs/tags/v0.99-prereg-r1 | cut -f1)" = "$(git rev-parse refs/tags/v0.99-prereg-r1)" || { echo "STOP: origin does not show the tag v0.99-prereg-r1. Section 3 first"; exit 1; }
 mkdir $LOGS/stage99
-git archive v0.99-prereg-r1 osf/v99 | tar -x -C $LOGS/stage99
+git archive -o $LOGS/stage99.tar v0.99-prereg-r1 osf/v99
+tar -x -f $LOGS/stage99.tar -C $LOGS/stage99
 $PY $OSFD $LOGS/stage99/osf/v99 v99 --dry-run
 )
 ```

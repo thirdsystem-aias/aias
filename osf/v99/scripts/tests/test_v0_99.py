@@ -470,39 +470,6 @@ class Texts(unittest.TestCase):
             self.assertTrue(S.near_text(c).endswith("."))
 
 
-class LockSteps(unittest.TestCase):
-    """The lock steps as a text. A step that has to come after a push can't start when that push failed."""
-    def blocks(self):
-        t = (K.STUDY / "LOCK_STEPS.md").read_text(encoding="utf-8")
-        return [(m[1], b.splitlines()) for m in re.finditer(r"(?ms)^## (\w+)\. .*?(?=^## |\Z)", t) for b in re.findall(r"(?ms)^```bash\n(.*?)^```", m[0])]
-
-    def test_a_push_is_followed_by_a_question_to_origin(self):
-        head = ["(", "set -eo pipefail", '. "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"', "cd $WT"]
-        asks = lambda x: x.startswith('test "$(git ls-remote origin refs/') and x.endswith("exit 1; }")      # noqa: E731
-        pushed, n = False, Counter()
-        for s, b in self.blocks():
-            self.assertEqual((b[:4], b[-1]), (head, ")"), s)      # every block stops at its first failure
-            body = b[4:-1]
-            for i, x in enumerate(body):
-                if "git push" in x:
-                    n[s] += 1
-                    self.assertTrue(x.startswith("git push origin refs/heads/${BRANCH}:refs/heads/v0.99") and asks(body[i + 1]), (s, x))
-                    self.assertTrue(body[-1].startswith('echo "ON ORIGIN: '), s)
-                    self.assertFalse([y for y in body[i + 1:-1] if not asks(y)], s)      # after a push only questions to origin, then the line that says so
-            if pushed and "git push" not in body[0]:
-                self.assertTrue(asks(body[0]), (s, body[0]))      # what comes after a push asks origin first
-            pushed = pushed or bool(n[s])
-        self.assertEqual(dict(n), {"3": 1, "5": 1, "8": 1, "9": 1, "10": 1})
-
-    def test_no_score_before_the_joins_are_on_origin(self):
-        score = [b for s, b in self.blocks() if any("score_v0_99.py --run" in x for x in b)]
-        self.assertEqual(len(score), 1)
-        b = score[0]
-        i = next(k for k, x in enumerate(b) if "score_v0_99.py --run" in x)
-        self.assertTrue(b[4].startswith('test "$(git ls-remote origin refs/heads/v0.99 | cut -f1)" = "$(git rev-parse HEAD)"'))
-        self.assertTrue(any("joins_v0_99.csv" in x and "git show HEAD:" in x for x in b[4:i]))
-
-
 sys.path.insert(0, str(K.DESIGN))
 if __name__ == "__main__":
     warnings.simplefilter("ignore")
