@@ -328,3 +328,15 @@ cd650e359598ae5671221c43e03bc8295df0e2a561cb8408c70a7f6804c354bb  site:scripts/r
 A session of Claude that wrote no part of this study, and saw no file of the other studies that will use these answers, got the alphabetical list of the 768 names that aren't in the file of spellings, without counts and without the AI that gave them. It joined 80 of them: 80 to a brand and 0 as no brand. The file `data/joins_v0_80.csv` was committed before anything was scored.
 
 **Effect on the questions, the rules and the bars:** none.
+
+## Entry 14 (after the score, December 26, 2026): the codes and the joins reached GitHub one minute after the score
+
+The plan says that the coded answers and the joined spellings are on GitHub before anything is scored. That order failed by about a minute. The commit with both files (`8d87a167`, made at 16:00:27 UTC) was sent at once, and GitHub answered with a server error at 16:00:29 UTC (its request ID: `EA04:121517:1723D00:1AB2E97:6B2FE49C`). The sheet's next line ran all the same, and the scoring program wrote its result at 16:00:30 UTC. The same commit, unchanged, was sent again and reached GitHub at 16:01 UTC.
+
+**What speaks for the order.** The commit carries its own time, three seconds before the result. The joining session reported the sum of its file before the score, and the file in the commit has that sum (`944e49ced4a2ceca6c26b438e36ec3d6fe3f43f17a0ea5c76924852a582f2a6a`). Entry 13, with the count of 80, was committed ten seconds earlier (`9102280e`). The answers had been public at their tag since about 15:37 UTC.
+
+**What it can't show.** A time inside a commit is set by the computer that makes it. For these three seconds a reader has our word and no outside record: GitHub's own record of the two files begins at 16:01 UTC.
+
+**What we change.** In the sheets of later studies the score can't start when the push before it has failed.
+
+**Effect on the verdicts:** none. The score ran once, on the files of that commit.
