@@ -1370,6 +1370,8 @@ def build_closing_story(styles: dict, brand: dict) -> list:
         f"<b>Methodology log:</b> {content.CLOSING['methodology_log']}.",
         styles["disclaimer"]))
     s.append(Paragraph("<b>Inquiries:</b> hello@thirdsystem.ai", styles["disclaimer"]))
+    s.append(Spacer(1, 10))
+    s.append(Paragraph("Revision TS-CS-v0.37-r4, December 25, 2026: one sentence on page 9 no longer announces a follow-up study, which wasn\u2019t run. No number and no finding changed.", styles["disclaimer"]))
     return s
 
 
