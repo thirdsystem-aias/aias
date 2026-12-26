@@ -97,3 +97,29 @@ f4ca1f48dac764eefd5eceb42988a3afe666457c4058f9759895140d8d4ed7a3  scripts/build_
 **If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
 
 **Effect on the question, the data, the rules and the scorers:** none.
+
+## Entry 5 (after the lock and before v0.80's first call, December 25, 2026): two cases that the text leaves open, and plain titles
+
+**Who and how.** A separate session of Claude (Opus 5.6) wrote one more scorer for this study, and for the three others that test on v0.80's answers, from the registrations alone, and froze it before it opened any scorer of the four. On 234 made-up sets of answers it gave the same label every time, and the same numbers in all but one. This entry was made at 21:49 US Central on December 25, 2026. v0.80 hadn't asked its first question.
+
+1. **A category in which one writer never misses.** If every judged brand has exactly the same share in all four sets, one writer's squared miss is zero and the number of the test can't be divided by it. The text doesn't say what happens then. The locked scorer leaves the category out, and it no longer counts toward the 14. That reading counts. The new scorer had taken the number as zero, and that was the one difference. It came up only with made-up AIs that nearly always give the same list.
+
+   Leaving such a category out isn't neutral. Its writers agree completely, so a mix gains nothing there, and without it the average is a little friendlier to CONFIRMED. If a category leaves for this reason, the paper, the brief and the site will name it and say this. That sentence comes after the score.
+2. **If v0.80 has fewer than 14 usable categories.** Section 3 says UNDETERMINED with fewer than 14 categories, and the locked scorer writes that word. Section 5 says that this study has no result if v0.80 has none. The two don't clash: v0.80's own registration (§4) calls everything UNDETERMINED with fewer than 14 categories, so v0.80 then has a label. "No result of v0.80" is the case in which v0.80 is never scored, as Entry 4 already treats it (point 5). The three other studies on these answers define the case of fewer than 14 as NO RESULT in their own registrations. So the same shortage can carry two names, and any text that shows the four studies together says so. The texts of Entry 4 already give the number of categories that had enough answers. No figure on the question is interpreted under either name.
+
+**Plain titles.** The titles of Entry 4 were hard to understand. The report and the site have new ones, one for each ending, and the site has a new line under each. They were written before v0.80's first call. Each title says the registered finding or advice of its ending in plain words, or asks the question if there's none. The paper's title stays.
+
+| Ending | Title |
+|---|---|
+| CONFIRMED | Want a steadier AI score? Let several writers ask |
+| FALSIFIED | Want a steadier AI score? Ask more questions first |
+| UNDETERMINED, too few categories, no result | More questions or more writers: what makes an AI score steadier? |
+
+The other sentences, the rules and the choice of the ending are as in Entry 4, and the made-up result files of Entry 4 were run again with these texts. These files replace those of Entry 4, and the others keep their sums:
+
+```
+4f75dbf38c46dd5abb15d3745faf818b4f7ef7cd372eca68b93a2ec62a8f6a51  reports/brief_v1_45_content.py
+496c47bd29051cba2266ee365b558685b363e223a85cec13780c6d16035a6de5  scripts/site_v1_45.py
+```
+
+**Effect on the question, the rules and the scorers:** none. There is no result yet.
