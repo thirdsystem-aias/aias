@@ -37,6 +37,6 @@ The registration carries the program's current statement. It names one brand, TD
 ### Part D. Still to come before the lock
 
 - A separate review by a session that wrote none of this, with a second scorer written from the registration alone.
-- A rehearsal of the lock steps on a copy with made-up answers.
+- The lock steps were rehearsed on a copy with made-up answers on December 26, 2026, without the deposits (`LOCK_STEPS.md`).
 - A line for this study, and one for the stopped first plan, in a new version of the public register of December 25, 2026.
 - The author's yes to this form.
