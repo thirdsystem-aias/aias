@@ -167,3 +167,11 @@ No verdict, bar, test or registered figure changes. The result was public (commi
 **A note on the results file.** `data/v144_verdicts.json` has the word NaN in one place: the comparison of the six on the day with December's, for the run with GPT-4o mini, which the scorer does not work out. Strict readers of JSON stop there. The file stays as the scorer wrote it.
 
 **What it means for jumps already published.** By section 5, a bridge is used for its own questions only. Every jump that the program has published was measured on its six questions a category, and this study doesn't show that it holds for others. No verdict of an earlier study changes.
+
+## Entry 5 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v1.44-r2 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier version stays available.
+
+SHA-256 of the PDF: `e9b64dbb0bc2307ed3326c05e5d6c47cddfe8ec4b0f0e0f54406cfdca8d0bb35`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
