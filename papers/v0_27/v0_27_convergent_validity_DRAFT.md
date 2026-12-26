@@ -38,7 +38,7 @@ header-includes:
 {\normalsize SVA MPS Branding Program, New York, NY\par}
 {\normalsize Third System\textsuperscript{TM} — research entity\par}
 \vspace{1.5em}
-{\normalsize May 2026\par}
+{\normalsize May 2026. References corrected on 25 December 2026\par}
 \vfill
 {\small Pre-registered before data acquisition. Hypotheses, thresholds, and exclusions locked at git commit prior to instrument pull. Data and code: OSF \texttt{osf.io/ec6wh}.\par}
 \end{titlepage}
@@ -61,11 +61,11 @@ Pre-registered working paper. The pre-registration was locked across five revisi
 
 # 1. Introduction
 
-The Ehrenberg-Bass account of brand growth rests on two measurable layers: mental availability — the brand's propensity to come to mind in buying situations — and physical availability — the ease of finding and buying it [@sharp2010; @romaniuk2016]. The Tri-System program proposes a third layer for an environment in which a growing share of category research and shortlisting happens inside large language models: **AI availability**, the brand's propensity to be surfaced, ranked, and recommended when a buyer poses a category question to a generative model. Third System\textsuperscript{TM} operationalizes this layer as the AIAS\textsuperscript{TM} measurement program, of which the present study is one phase.
+The Ehrenberg-Bass account of brand growth rests on two measurable layers: mental availability — the brand's propensity to come to mind in buying situations — and physical availability — the ease of finding and buying it (Sharp, 2010; Romaniuk & Sharp, 2016). The Tri-System program proposes a third layer for an environment in which a growing share of category research and shortlisting happens inside large language models: **AI availability**, the brand's propensity to be surfaced, ranked, and recommended when a buyer poses a category question to a generative model. Third System\textsuperscript{TM} operationalizes this layer as the AIAS\textsuperscript{TM} measurement program, of which the present study is one phase.
 
 AIAS Presence is the program's first published component. It is measured as **recall-SOM** — a brand's share of category-leadership recall across a fixed panel of models, given a generic "leading platforms in this category" prompt. The measure is deliberately *category-competitive*: it asks whether a brand surfaces when a buyer asks about the category, not whether a model can produce text about the brand when named. That framing is the construct under test.
 
-A measure earns its place by validating against external criteria. Two prior phases established the bracket. In v0.25, AIAS recall-SOM converged with Google Trends category-prominence at ρ = 0.74 — strong convergent validity against an established real-world demand signal. In v0.26, the same presence family stood orthogonal to Amazon Best-Sellers Rank — discriminant validity against a sales-rank criterion the construct should *not* reduce to. Together these are the convergent and discriminant arms of a Campbell-Fiske validation [@campbell1959; @cronbach1955].
+A measure earns its place by validating against external criteria. Two prior phases established the bracket. In v0.25, AIAS recall-SOM converged with Google Trends category-prominence at ρ = 0.74 — strong convergent validity against an established real-world demand signal. In v0.26, the same presence family stood orthogonal to Amazon Best-Sellers Rank — discriminant validity against a sales-rank criterion the construct should *not* reduce to. Together these are the convergent and discriminant arms of a Campbell-Fiske validation (Campbell & Fiske, 1959; Cronbach & Meehl, 1955).
 
 This phase asks a question that is now commercially live. A class of "AI visibility" or "answer engine optimization" (AEO) tools has appeared, selling brands a score for how present they are inside ChatGPT, Perplexity, and Gemini. If AIAS Presence and these commercial instruments measure the same thing, the program gains a cheap external criterion and practitioners gain a bridge between the two. We pre-registered a convergent test of AIAS recall-SOM against the most accessible such instrument — the HubSpot AEO Grader — and pre-committed it as the convergent *floor*: a brand-absolute, un-category-scopeable, free-tier instrument whose construct match to recall-SOM we rated, in advance, as loose.
 
@@ -225,15 +225,15 @@ Campbell, D. T., & Fiske, D. W. (1959). Convergent and discriminant validation b
 
 Cronbach, L. J., & Meehl, P. E. (1955). Construct validity in psychological tests. *Psychological Bulletin*, 52(4), 281–302.
 
-González Castro, P. U. (2026). *AIAS Presence Measurement Protocol: Convergent Validity against Search-Interest Criteria* (v0.25). Working paper, Third System / SSRN.
+González Castro, P. U. (2026). *Predictive Validity of AI Presence Index Against Google Trends Search Interest on the B2B SaaS Substrate* (v0.25). Working paper, Third System. https://thirdsystem.ai/studies/v0-25/
 
-González Castro, P. U. (2026). *AIAS Presence and Amazon Best-Sellers Rank: A Discriminant-Validity Test* (v0.26). Working paper, SSRN 6847678.
+González Castro, P. U. (2026). *What AI Presence Does Not Predict: Amazon Best Sellers Rank as Discriminant Validity Evidence for the AIAS Construct* (v0.26). Working paper, SSRN 6847678.
 
 Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics*, 6(2), 65–70.
 
 Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences*, 115(11), 2600–2606.
 
-Romaniuk, J., & Sharp, B. (2016). *Building Distinctive Brand Assets*. Oxford University Press.
+Romaniuk, J., & Sharp, B. (2016). *How Brands Grow: Part 2*. Oxford University Press.
 
 Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know*. Oxford University Press.
 
@@ -256,3 +256,15 @@ SVA MPS Branding Program, New York, NY (primary academic affiliation)
 Third System\textsuperscript{TM} (research entity; data archive and methodology venue)
 Correspondence: pablou@pablou.com · pablou.com
 ORCID: 0009-0003-8968-9990
+
+\newpage
+
+# Corrections of 25 December 2026 {-}
+
+Another session of the same AI model that helps to write these papers checked every reference against public records after publication. In this paper:
+
+1. Two citations in the text were printed as codes, so readers saw no source. They now read (Sharp, 2010; Romaniuk & Sharp, 2016) and (Campbell & Fiske, 1959; Cronbach & Meehl, 1955).
+2. The list gave *Building Distinctive Brand Assets* as a book by Romaniuk and Sharp from 2016. That book is by Romaniuk alone and appeared in 2018. The source meant is *How Brands Grow: Part 2* (2016).
+3. The papers of v0.25 and v0.26 were listed under titles that they do not have. Their own titles are now in the list.
+
+No number, score or verdict changes.

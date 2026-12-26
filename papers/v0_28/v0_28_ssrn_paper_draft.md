@@ -56,7 +56,7 @@ header-includes: |
 Data, scoring, and verdicts deposited under \texttt{osf.io/ec6wh} (v28).\par}
 
 \vfill
-{\footnotesize June 2026\par}
+{\footnotesize June 2026. References corrected on 25 December 2026\par}
 \end{titlepage}
 
 # Abstract {-}
@@ -71,7 +71,7 @@ AI Availability --- the degree to which a brand is surfaced, recognized, and rec
 
 # 1. Introduction
 
-Ehrenberg-Bass theory frames brand growth through two forms of availability: mental availability, the propensity of a brand to be thought of in buying situations, and physical availability, the ease of finding and buying it (Sharp 2010; Romaniuk & Sharp 2022). A third layer has been proposed --- AI Availability, the propensity of a brand to be surfaced, recognized, and recalled by the large language models that increasingly mediate discovery and recommendation (González Castro 2026b). The AIAS\texttrademark{} (AI Availability Score) program operationalizes the first observable slice of this layer as **Presence**: a composite of whether models recognize a brand in its category and whether they recall it under category and cultural cues.
+Ehrenberg-Bass theory frames brand growth through two forms of availability: mental availability, the propensity of a brand to be thought of in buying situations, and physical availability, the ease of finding and buying it (Sharp 2010; Romaniuk & Sharp 2021). A third layer has been proposed --- AI Availability, the propensity of a brand to be surfaced, recognized, and recalled by the large language models that increasingly mediate discovery and recommendation (González Castro 2026b). The AIAS\texttrademark{} (AI Availability Score) program operationalizes the first observable slice of this layer as **Presence**: a composite of whether models recognize a brand in its category and whether they recall it under category and cultural cues.
 
 A new construct earns its place only by surviving construct validation. Convergent evidence has been reported: AIAS Presence correlates with an external interest signal (Google Trends) at ρ ≈ 0.74 (González Castro 2026c). Convergence alone is insufficient. A measure that merely re-indexes how well known a brand already is would be redundant with existing, cheaper human norms --- it would have convergent validity and no discriminant validity. The multitrait--multimethod logic of Campbell and Fiske requires that a measure correlate less with conceptually distinct traits than with itself across methods (Campbell & Fiske 1959). Two human brand norms make the sharpest adversarial tests: **familiarity**, a direct fame rating, and **recognition sensitivity** (\textit{d}′), a signal-detection measure of how reliably people distinguish a real brand from a foil.
 
@@ -196,17 +196,17 @@ Campbell, D. T., & Fiske, D. W. (1959). Convergent and discriminant validation b
 
 Efron, B. (1987). Better bootstrap confidence intervals. *Journal of the American Statistical Association*, 82(397), 171--185.
 
-González Castro, P. U. (2026a). *AIAS Presence Measurement Protocol, Version 1.6.* SSRN Working Paper 6816340.
+González Castro, P. U. (2026a). *Substrate Pre-Screening, Independent Moderator Pathway, and Phantom Brand Persistence Phase B Extension* (Protocol v1.6). SSRN Working Paper 6816340.
 
-González Castro, P. U. (2026b). *AIAS 1.0 Synthesis.* SSRN Working Paper 6817841.
+González Castro, P. U. (2026b). *AI Availability as a Third Measurable Layer of Brand Availability: Five-Substrate Empirical Anchoring of the AIAS\texttrademark{} Presence Measurement Protocol --- Synthesis under Locked v1.6 Methodology* (AIAS 1.0). SSRN Working Paper 6817841.
 
-González Castro, P. U. (2026c). *Convergent validity of AIAS Presence (B2B SaaS).* SSRN Working Paper (v0.25).
+González Castro, P. U. (2026c). *Predictive Validity of AI Presence Index Against Google Trends Search Interest on the B2B SaaS Substrate* (v0.25). Working paper, Third System. https://thirdsystem.ai/studies/v0-25/
 
-González Castro, P. U. (2026d). *Amazon BSR discriminant validity of AIAS Presence.* SSRN Working Paper 6847678 (v0.26).
+González Castro, P. U. (2026d). *What AI Presence Does Not Predict: Amazon Best Sellers Rank as Discriminant Validity Evidence for the AIAS Construct* (v0.26). SSRN Working Paper 6847678.
 
-Raffaelli, Q., Bocchi, A., Estes, Z., & Adelman, J. S. (2025). The BRAND database: Familiarity and recognition norms for the Brand Finance US 500. *Behavior Research Methods*, 57(1), 17.
+Raffaelli, C., Bocchi, E., Estes, Z., & Adelman, J. S. (2025). BRAND: Brand recognition and attitude norms database. *Behavior Research Methods*, 57(1), 17. https://doi.org/10.3758/s13428-024-02525-x
 
-Romaniuk, J., & Sharp, B. (2022). *How Brands Grow: Part 2* (rev. ed.). Oxford University Press.
+Romaniuk, J., & Sharp, B. (2021). *How Brands Grow: Part 2 Revised. Including Emerging Markets, Services, Durables, B2B and Luxury Brands* (2nd ed.). Oxford University Press.
 
 Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know.* Oxford University Press.
 
@@ -223,3 +223,15 @@ Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know.* Oxford Universit
 # Author Information {-}
 
 Pablo Ulpiano González Castro --- MPS Branding Program, School of Visual Arts, New York, NY (primary academic affiliation); Third System\texttrademark{} (research entity; data archive and methodology venue). Correspondence: pablou@pablou.com \textperiodcentered{} pablou.com. ORCID: 0009-0003-8968-9990.
+
+\newpage
+
+# Corrections of 25 December 2026 {-}
+
+Another session of the same AI model that helps to write these papers checked every reference against public records after publication. In this paper:
+
+1. The BRAND database, the only outside measure in this study, was cited with a title that no paper has and with wrong initials for its first two authors. The article is "BRAND: Brand recognition and attitude norms database", by Carolina Raffaelli, Elena Bocchi, Zachary Estes and James S. Adelman. The journal, the volume, the article number and the data used were right.
+2. The revised edition of *How Brands Grow: Part 2* is from 2021. The paper said 2022, in the text and in the list.
+3. Four of our own papers were listed under descriptions. Their own titles are now in the list.
+
+No number, score or verdict changes.
