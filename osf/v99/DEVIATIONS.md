@@ -59,3 +59,13 @@ Done on December 25, 2026, before any call, by another session of the same AI mo
 ## Entry 2c: the separate review of Entry 2b (before the lock)
 
 Done on December 25, 2026, before any call, by another session of the same AI model that hadn't written that change. A program compared the files before and after it: the 800 questions are the old 956 without the 52 further searches of three categories, in the same words and order, and the 384 searches are the old list without them. The scorers, the tests and the text name the further searches nowhere else. Entry 2b tells what was there. Gemini goes out by single calls, with the settings of v0.80. Nothing in the kit was changed. The drafts of the paper still spoke of 100 searches and would have failed on the new result file; they follow Entry 2b now.
+
+## Entry 2d: two sentences on v0.75's margin (before the lock)
+
+Done on December 26, 2026, before any call of this study, by a session of Claude Fable 5.2, a model of the same maker as the one that wrote the kit and one of the three models that this study asks. A separate review of the January registrations had asked for both changes on December 25. v0.80's answers had been collected by then and were public. The session that made this change opened none of them, and no result of v0.80. **No other session has reviewed this entry yet.**
+
+**What changed.** Two sentences of the registration. In §1 the table said of v0.75's widened margin that "nearly everything passes", which could be read as if the margin worked. It now says that passing it says little, and it adds how the range that we print for one list did when it was looked at after v0.75's result: it held for 107 of 132 brands (81%) in eight other categories. §4 keeps its promise for the case that the two shares are within 10 points, and adds that no text calls the range a 95% margin, whatever comes out. The change log at the end of the registration names this entry, and the draft line at its top carries the new date.
+
+**What it does to the labels.** Nothing. The margin is described only, as before. No question, call, bar, test, program or scorer was changed.
+
+**Where the two figures come from.** The 89% was worked out on v0.75's public answers when this study was designed: its 36 questions against 28 older ones, 68 brands, with the brands of one list shuffled 2,000 times. Run again for this entry, it gave 89% (84% to 94%). The program of that run isn't in this folder. The 107 of 132 is in v0.75's log, Entry 13. Both were seen after v0.75's result.
