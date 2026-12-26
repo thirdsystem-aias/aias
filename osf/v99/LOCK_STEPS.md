@@ -266,7 +266,7 @@ echo "ON ORIGIN: v0.99 at $(git rev-parse --short HEAD)"
 )
 ```
 
-**Expect:** `exit 0` from the first of the two, then a last line that starts with `ON ORIGIN:` from the second. Without it there is no score: run the second block again. Then run the first block of this section once more: the joined names are gone from the list.
+**Expect:** `exit 0` from the first of the two, then a last line that starts with `ON ORIGIN:` from the second. Without it there is no score: run the second block again. Then run the first block of this section once more: the spellings joined to a listed brand and the lines that are no brand are gone from the list. The spellings of a new brand stay on it, and they are read as one brand.
 
 ## 10. Score (once) and commit, then push, then deposit
 
