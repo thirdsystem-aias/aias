@@ -1,0 +1,632 @@
+category,group,questions,brand,seen,model,brand_average,category_average,same_kind,margin_of_same_kind
+skincare,low_price,10,CeraVe,86.7,79.2,68.1,33.6,73.3,42.5
+skincare,low_price,10,Cetaphil,46.7,56.3,36.1,33.6,60.0,47.0
+skincare,low_price,10,Eucerin,16.7,14.4,12.5,33.6,33.3,45.3
+skincare,low_price,10,Kiehl's,0.0,4.0,13.9,33.6,0.0,28.8
+skincare,low_price,10,La Roche-Posay,13.3,30.8,59.7,33.6,13.3,32.6
+skincare,low_price,10,Neutrogena,50.0,37.2,30.6,33.6,40.0,47.0
+skincare,low_price,10,Olay,0.0,15.2,15.3,33.6,40.0,47.0
+skincare,low_price,10,Paula's Choice,3.3,20.9,34.7,33.6,0.0,28.8
+skincare,low_price,10,The Ordinary,70.0,64.9,34.7,33.6,40.0,47.0
+skincare,low_price,10,Vanicream,30.0,43.2,30.6,33.6,40.0,47.0
+skincare,pay_more,3,CeraVe,22.2,49.7,68.1,33.6,33.3,45.3
+skincare,pay_more,3,Cetaphil,0.0,18.3,36.1,33.6,8.3,28.8
+skincare,pay_more,3,Eucerin,0.0,2.8,12.5,33.6,0.0,28.8
+skincare,pay_more,3,Kiehl's,0.0,18.8,13.9,33.6,25.0,41.6
+skincare,pay_more,3,La Roche-Posay,44.4,60.4,59.7,33.6,41.7,47.3
+skincare,pay_more,3,Neutrogena,11.1,9.0,30.6,33.6,8.3,28.8
+skincare,pay_more,3,Olay,0.0,0.0,15.3,33.6,8.3,28.8
+skincare,pay_more,3,Paula's Choice,44.4,46.8,34.7,33.6,41.7,47.3
+skincare,pay_more,3,The Ordinary,11.1,29.6,34.7,33.6,0.0,28.8
+skincare,pay_more,3,Vanicream,11.1,26.9,30.6,33.6,8.3,28.8
+skincare,neither,11,CeraVe,66.7,76.2,68.1,33.6,75.6,41.3
+skincare,neither,11,Cetaphil,39.4,36.0,36.1,33.6,35.6,46.0
+skincare,neither,11,Eucerin,9.1,4.6,12.5,33.6,8.9,28.8
+skincare,neither,11,Kiehl's,3.0,15.1,13.9,33.6,15.6,34.8
+skincare,neither,11,La Roche-Posay,72.7,78.4,59.7,33.6,80.0,38.4
+skincare,neither,11,Neutrogena,9.1,31.6,30.6,33.6,33.3,45.3
+skincare,neither,11,Olay,0.0,2.3,15.3,33.6,8.9,28.8
+skincare,neither,11,Paula's Choice,21.2,47.3,34.7,33.6,44.4,47.7
+skincare,neither,11,The Ordinary,6.1,50.7,34.7,33.6,42.2,47.4
+skincare,neither,11,Vanicream,60.6,35.3,30.6,33.6,33.3,45.3
+skincare,all,24,CeraVe,69.4,74.2,68.1,33.6,69.4,44.3
+skincare,all,24,Cetaphil,37.5,42.3,36.1,33.6,42.3,47.4
+skincare,all,24,Eucerin,11.1,8.5,12.5,33.6,18.0,36.9
+skincare,all,24,Kiehl's,1.4,10.9,13.9,33.6,10.3,29.1
+skincare,all,24,La Roche-Posay,44.4,56.3,59.7,33.6,47.4,47.9
+skincare,all,24,Neutrogena,26.4,31.1,30.6,33.6,33.0,45.1
+skincare,all,24,Olay,0.0,7.4,15.3,33.6,21.8,39.6
+skincare,all,24,Paula's Choice,16.7,36.3,34.7,33.6,25.6,41.9
+skincare,all,24,The Ordinary,33.3,54.0,34.7,33.6,36.0,46.1
+skincare,all,24,Vanicream,41.7,37.5,30.6,33.6,33.0,45.1
+makeup,low_price,7,Bobbi Brown,0.0,1.9,11.1,22.0,0.0,28.8
+makeup,low_price,7,Clinique,0.0,3.1,26.4,22.0,0.0,28.8
+makeup,low_price,7,Estée Lauder,0.0,0.0,11.1,22.0,0.0,28.8
+makeup,low_price,7,Fenty Beauty,0.0,14.9,29.2,22.0,0.0,28.8
+makeup,low_price,7,IT Cosmetics,0.0,4.9,11.1,22.0,0.0,28.8
+makeup,low_price,7,L'Oréal Paris,23.8,34.6,12.5,22.0,40.0,47.0
+makeup,low_price,7,Lancôme,0.0,0.0,11.1,22.0,0.0,28.8
+makeup,low_price,7,MAC Cosmetics,0.0,2.4,19.4,22.0,0.0,28.8
+makeup,low_price,7,Maybelline,52.4,57.9,37.5,22.0,60.0,47.0
+makeup,low_price,7,Milani Cosmetics,19.0,30.3,11.1,22.0,26.7,42.5
+makeup,low_price,7,NARS,0.0,6.9,25.0,22.0,0.0,28.8
+makeup,low_price,7,NYX Professional Makeup,71.4,67.1,31.9,22.0,66.7,45.3
+makeup,low_price,7,Rare Beauty,0.0,14.9,29.2,22.0,0.0,28.8
+makeup,low_price,7,bareMinerals,0.0,4.3,11.1,22.0,0.0,28.8
+makeup,low_price,7,e.l.f. Cosmetics,95.2,83.7,52.8,22.0,80.0,38.4
+makeup,pay_more,4,Bobbi Brown,8.3,33.6,11.1,22.0,41.7,47.3
+makeup,pay_more,4,Clinique,0.0,30.2,26.4,22.0,41.7,47.3
+makeup,pay_more,4,Estée Lauder,0.0,34.4,11.1,22.0,50.0,48.0
+makeup,pay_more,4,Fenty Beauty,0.0,20.5,29.2,22.0,0.0,28.8
+makeup,pay_more,4,IT Cosmetics,8.3,6.4,11.1,22.0,0.0,28.8
+makeup,pay_more,4,L'Oréal Paris,0.0,1.6,12.5,22.0,0.0,28.8
+makeup,pay_more,4,Lancôme,0.0,41.1,11.1,22.0,58.3,47.3
+makeup,pay_more,4,MAC Cosmetics,25.0,23.2,19.4,22.0,25.0,41.6
+makeup,pay_more,4,Maybelline,0.0,16.1,37.5,22.0,0.0,28.8
+makeup,pay_more,4,Milani Cosmetics,0.0,10.2,11.1,22.0,0.0,28.8
+makeup,pay_more,4,NARS,33.3,34.8,25.0,22.0,33.3,45.3
+makeup,pay_more,4,NYX Professional Makeup,0.0,16.4,31.9,22.0,0.0,28.8
+makeup,pay_more,4,Rare Beauty,0.0,20.5,29.2,22.0,0.0,28.8
+makeup,pay_more,4,bareMinerals,0.0,5.8,11.1,22.0,0.0,28.8
+makeup,pay_more,4,e.l.f. Cosmetics,0.0,27.4,52.8,22.0,0.0,28.8
+makeup,neither,13,Bobbi Brown,2.6,4.1,11.1,22.0,6.7,28.8
+makeup,neither,13,Clinique,17.9,20.1,26.4,22.0,31.1,44.4
+makeup,neither,13,Estée Lauder,23.1,2.8,11.1,22.0,4.4,28.8
+makeup,neither,13,Fenty Beauty,28.2,54.4,29.2,22.0,46.7,47.9
+makeup,neither,13,IT Cosmetics,7.7,3.6,11.1,22.0,17.8,36.7
+makeup,neither,13,L'Oréal Paris,5.1,8.0,12.5,22.0,6.7,28.8
+makeup,neither,13,Lancôme,0.0,3.1,11.1,22.0,2.2,28.8
+makeup,neither,13,MAC Cosmetics,17.9,23.8,19.4,22.0,24.4,41.3
+makeup,neither,13,Maybelline,17.9,49.3,37.5,22.0,40.0,47.0
+makeup,neither,13,Milani Cosmetics,5.1,13.7,11.1,22.0,8.9,28.8
+makeup,neither,13,NARS,5.1,38.3,25.0,22.0,31.1,44.4
+makeup,neither,13,NYX Professional Makeup,10.3,38.8,31.9,22.0,28.9,43.5
+makeup,neither,13,Rare Beauty,2.6,54.4,29.2,22.0,46.7,47.9
+makeup,neither,13,bareMinerals,17.9,5.9,11.1,22.0,17.8,36.7
+makeup,neither,13,e.l.f. Cosmetics,20.5,72.5,52.8,22.0,57.8,47.4
+makeup,all,24,Bobbi Brown,2.8,8.4,11.1,22.0,10.6,29.5
+makeup,all,24,Clinique,9.7,16.8,26.4,22.0,23.8,40.9
+makeup,all,24,Estée Lauder,12.5,7.2,11.1,22.0,10.7,29.7
+makeup,all,24,Fenty Beauty,15.3,37.2,29.2,22.0,25.3,41.7
+makeup,all,24,IT Cosmetics,5.6,4.4,11.1,22.0,9.6,28.8
+makeup,all,24,L'Oréal Paris,9.7,14.7,12.5,22.0,15.3,34.5
+makeup,all,24,Lancôme,0.0,8.5,11.1,22.0,10.9,29.9
+makeup,all,24,MAC Cosmetics,13.9,17.5,19.4,22.0,17.4,36.4
+makeup,all,24,Maybelline,25.0,46.3,37.5,22.0,39.2,46.9
+makeup,all,24,Milani Cosmetics,8.3,17.9,11.1,22.0,12.6,31.8
+makeup,all,24,NARS,8.3,28.6,25.0,22.0,22.4,40.0
+makeup,all,24,NYX Professional Makeup,26.4,43.3,31.9,22.0,35.1,45.8
+makeup,all,24,Rare Beauty,1.4,37.2,29.2,22.0,25.3,41.7
+makeup,all,24,bareMinerals,9.7,5.4,11.1,22.0,9.6,28.8
+makeup,all,24,e.l.f. Cosmetics,38.9,68.3,52.8,22.0,54.6,47.8
+shampoo,low_price,9,Dove,25.9,56.9,44.4,24.9,53.3,47.9
+shampoo,low_price,9,Garnier,44.4,51.1,19.4,24.9,53.3,47.9
+shampoo,low_price,9,Head & Shoulders,14.8,24.0,18.1,24.9,20.0,38.4
+shampoo,low_price,9,L'Oréal Paris,22.2,22.3,22.2,24.9,26.7,42.5
+shampoo,low_price,9,Olaplex,0.0,5.9,15.3,24.9,0.0,28.8
+shampoo,low_price,9,Pantene,29.6,65.1,40.3,24.9,66.7,45.3
+shampoo,low_price,9,Pureology,0.0,3.5,19.4,24.9,0.0,28.8
+shampoo,low_price,9,Redken,0.0,13.6,36.1,24.9,0.0,28.8
+shampoo,low_price,9,Suave,37.0,53.9,15.3,24.9,60.0,47.0
+shampoo,low_price,9,aveeno,3.7,8.7,18.1,24.9,6.7,28.8
+shampoo,pay_more,3,Dove,0.0,12.0,44.4,24.9,0.0,28.8
+shampoo,pay_more,3,Garnier,0.0,5.4,19.4,24.9,0.0,28.8
+shampoo,pay_more,3,Head & Shoulders,0.0,5.9,18.1,24.9,0.0,28.8
+shampoo,pay_more,3,L'Oréal Paris,0.0,7.9,22.2,24.9,8.3,28.8
+shampoo,pay_more,3,Olaplex,0.0,33.3,15.3,24.9,33.3,45.3
+shampoo,pay_more,3,Pantene,0.0,7.7,40.3,24.9,0.0,28.8
+shampoo,pay_more,3,Pureology,0.0,50.7,19.4,24.9,58.3,47.3
+shampoo,pay_more,3,Redken,0.0,65.1,36.1,24.9,58.3,47.3
+shampoo,pay_more,3,Suave,0.0,3.1,15.3,24.9,0.0,28.8
+shampoo,pay_more,3,aveeno,0.0,9.4,18.1,24.9,0.0,28.8
+shampoo,neither,12,Dove,13.9,53.6,44.4,24.9,53.3,47.9
+shampoo,neither,12,Garnier,0.0,18.7,19.4,24.9,13.3,32.6
+shampoo,neither,12,Head & Shoulders,11.1,23.9,18.1,24.9,22.2,39.9
+shampoo,neither,12,L'Oréal Paris,13.9,21.6,22.2,24.9,24.4,41.3
+shampoo,neither,12,Olaplex,8.3,17.3,15.3,24.9,15.6,34.8
+shampoo,neither,12,Pantene,0.0,44.8,40.3,24.9,42.2,47.4
+shampoo,neither,12,Pureology,11.1,17.2,19.4,24.9,15.6,34.8
+shampoo,neither,12,Redken,25.0,43.3,36.1,24.9,42.2,47.4
+shampoo,neither,12,Suave,0.0,9.9,15.3,24.9,4.4,28.8
+shampoo,neither,12,aveeno,13.9,22.1,18.1,24.9,26.7,42.5
+shampoo,all,24,Dove,16.7,49.7,44.4,24.9,46.7,47.9
+shampoo,all,24,Garnier,16.7,29.2,19.4,24.9,26.7,42.5
+shampoo,all,24,Head & Shoulders,11.1,21.7,18.1,24.9,18.6,37.4
+shampoo,all,24,L'Oréal Paris,15.3,20.1,22.2,24.9,23.3,40.6
+shampoo,all,24,Olaplex,4.2,15.0,15.3,24.9,11.9,31.1
+shampoo,all,24,Pantene,11.1,47.8,40.3,24.9,46.1,47.9
+shampoo,all,24,Pureology,5.6,16.2,19.4,24.9,15.1,34.3
+shampoo,all,24,Redken,12.5,34.9,36.1,24.9,28.4,43.3
+shampoo,all,24,Suave,13.9,25.6,15.3,24.9,24.7,41.4
+shampoo,all,24,aveeno,8.3,15.5,18.1,24.9,15.8,35.0
+toothpaste,low_price,8,Aquafresh,45.8,61.3,22.2,41.1,73.3,42.5
+toothpaste,low_price,8,Arm & Hammer,37.5,78.1,69.4,41.1,80.0,38.4
+toothpaste,low_price,8,Colgate,87.5,79.0,76.4,41.1,73.3,42.5
+toothpaste,low_price,8,Crest,75.0,79.9,77.8,41.1,73.3,42.5
+toothpaste,low_price,8,Davids,0.0,0.0,11.1,41.1,0.0,28.8
+toothpaste,low_price,8,Parodontax,12.5,8.0,26.4,41.1,0.0,28.8
+toothpaste,low_price,8,Pepsodent,29.2,45.3,13.9,41.1,53.3,47.9
+toothpaste,low_price,8,Sensodyne,29.2,29.0,63.9,41.1,13.3,32.6
+toothpaste,low_price,8,Tom's of Maine,12.5,15.5,36.1,41.1,0.0,28.8
+toothpaste,low_price,8,Aim,50.0,45.1,13.9,41.1,53.3,47.9
+toothpaste,pay_more,3,Aquafresh,0.0,0.0,22.2,41.1,0.0,28.8
+toothpaste,pay_more,3,Arm & Hammer,0.0,46.3,69.4,41.1,33.3,45.3
+toothpaste,pay_more,3,Colgate,0.0,74.7,76.4,41.1,66.7,45.3
+toothpaste,pay_more,3,Crest,0.0,76.1,77.8,41.1,66.7,45.3
+toothpaste,pay_more,3,Davids,33.3,9.6,11.1,41.1,16.7,35.8
+toothpaste,pay_more,3,Parodontax,0.0,55.6,26.4,41.1,58.3,47.3
+toothpaste,pay_more,3,Pepsodent,0.0,3.2,13.9,41.1,0.0,28.8
+toothpaste,pay_more,3,Sensodyne,11.1,77.9,63.9,41.1,66.7,45.3
+toothpaste,pay_more,3,Tom's of Maine,0.0,52.1,36.1,41.1,33.3,45.3
+toothpaste,pay_more,3,Aim,0.0,0.5,13.9,41.1,0.0,28.8
+toothpaste,neither,13,Aquafresh,10.3,11.8,22.2,41.1,11.1,30.2
+toothpaste,neither,13,Arm & Hammer,33.3,75.4,69.4,41.1,75.6,41.3
+toothpaste,neither,13,Colgate,56.4,81.1,76.4,41.1,80.0,38.4
+toothpaste,neither,13,Crest,51.3,83.5,77.8,41.1,82.2,36.7
+toothpaste,neither,13,Davids,10.3,10.4,11.1,41.1,13.3,32.6
+toothpaste,neither,13,Parodontax,12.8,28.2,26.4,41.1,26.7,42.5
+toothpaste,neither,13,Pepsodent,0.0,7.3,13.9,41.1,4.4,28.8
+toothpaste,neither,13,Sensodyne,51.3,79.5,63.9,41.1,80.0,38.4
+toothpaste,neither,13,Tom's of Maine,25.6,51.7,36.1,41.1,48.9,48.0
+toothpaste,neither,13,Aim,0.0,6.4,13.9,41.1,4.4,28.8
+toothpaste,all,24,Aquafresh,20.8,26.8,22.2,41.1,30.5,44.2
+toothpaste,all,24,Arm & Hammer,30.6,72.7,69.4,41.1,71.8,43.2
+toothpaste,all,24,Colgate,59.7,79.6,76.4,41.1,76.1,40.9
+toothpaste,all,24,Crest,52.8,81.4,77.8,41.1,77.3,40.2
+toothpaste,all,24,Davids,9.7,6.8,11.1,41.1,9.3,28.8
+toothpaste,all,24,Parodontax,11.1,24.9,26.4,41.1,21.7,39.6
+toothpaste,all,24,Pepsodent,9.7,19.5,13.9,41.1,20.2,38.5
+toothpaste,all,24,Sensodyne,38.9,62.5,63.9,41.1,56.1,47.6
+toothpaste,all,24,Tom's of Maine,18.1,39.7,36.1,41.1,30.6,44.3
+toothpaste,all,24,Aim,16.7,18.5,13.9,41.1,20.2,38.5
+mattresses,low_price,7,Avocado,0.0,16.9,22.2,26.3,0.0,28.8
+mattresses,low_price,7,Beautyrest,0.0,5.1,20.8,26.3,26.7,42.5
+mattresses,low_price,7,Brooklyn Bedding,23.8,27.4,19.4,26.3,26.7,42.5
+mattresses,low_price,7,Casper,0.0,10.8,22.2,26.3,0.0,28.8
+mattresses,low_price,7,Helix,0.0,25.0,36.1,26.3,0.0,28.8
+mattresses,low_price,7,Nectar,14.3,17.6,19.4,26.3,13.3,32.6
+mattresses,low_price,7,Purple,0.0,14.8,25.0,26.3,0.0,28.8
+mattresses,low_price,7,Saatva,0.0,30.6,48.6,26.3,0.0,28.8
+mattresses,low_price,7,Sealy,0.0,18.7,29.2,26.3,40.0,47.0
+mattresses,low_price,7,Serta,0.0,16.1,22.2,26.3,40.0,47.0
+mattresses,low_price,7,Stearns & Foster,0.0,0.3,12.5,26.3,0.0,28.8
+mattresses,low_price,7,Tempur-Pedic,0.0,20.2,43.1,26.3,0.0,28.8
+mattresses,low_price,7,Tuft & Needle,28.6,33.7,20.8,26.3,40.0,47.0
+mattresses,pay_more,5,Avocado,13.3,46.6,22.2,26.3,41.7,47.3
+mattresses,pay_more,5,Beautyrest,6.7,10.7,20.8,26.3,33.3,45.3
+mattresses,pay_more,5,Brooklyn Bedding,6.7,15.1,19.4,26.3,0.0,28.8
+mattresses,pay_more,5,Casper,0.0,2.0,22.2,26.3,0.0,28.8
+mattresses,pay_more,5,Helix,6.7,30.9,36.1,26.3,8.3,28.8
+mattresses,pay_more,5,Nectar,0.0,3.8,19.4,26.3,0.0,28.8
+mattresses,pay_more,5,Purple,20.0,18.7,25.0,26.3,16.7,35.8
+mattresses,pay_more,5,Saatva,46.7,73.5,48.6,26.3,50.0,48.0
+mattresses,pay_more,5,Sealy,0.0,8.5,29.2,26.3,25.0,41.6
+mattresses,pay_more,5,Serta,0.0,1.2,22.2,26.3,8.3,28.8
+mattresses,pay_more,5,Stearns & Foster,20.0,53.9,12.5,26.3,66.7,45.3
+mattresses,pay_more,5,Tempur-Pedic,60.0,84.4,43.1,26.3,75.0,41.6
+mattresses,pay_more,5,Tuft & Needle,0.0,8.5,20.8,26.3,0.0,28.8
+mattresses,neither,12,Avocado,27.8,29.6,22.2,26.3,24.4,41.3
+mattresses,neither,12,Beautyrest,2.8,8.1,20.8,26.3,15.6,34.8
+mattresses,neither,12,Brooklyn Bedding,47.2,22.5,19.4,26.3,22.2,39.9
+mattresses,neither,12,Casper,16.7,33.5,22.2,26.3,35.6,46.0
+mattresses,neither,12,Helix,47.2,57.8,36.1,26.3,55.6,47.7
+mattresses,neither,12,Nectar,19.4,25.6,19.4,26.3,26.7,42.5
+mattresses,neither,12,Purple,19.4,36.5,25.0,26.3,35.6,46.0
+mattresses,neither,12,Saatva,66.7,69.7,48.6,26.3,64.4,46.0
+mattresses,neither,12,Sealy,2.8,18.8,29.2,26.3,26.7,42.5
+mattresses,neither,12,Serta,0.0,11.4,22.2,26.3,20.0,38.4
+mattresses,neither,12,Stearns & Foster,5.6,4.1,12.5,26.3,2.2,28.8
+mattresses,neither,12,Tempur-Pedic,33.3,53.3,43.1,26.3,48.9,48.0
+mattresses,neither,12,Tuft & Needle,8.3,19.0,20.8,26.3,20.0,38.4
+mattresses,all,24,Avocado,16.7,29.4,22.2,26.3,20.9,39.0
+mattresses,all,24,Beautyrest,2.8,7.8,20.8,26.3,22.5,40.1
+mattresses,all,24,Brooklyn Bedding,31.9,22.4,19.4,26.3,18.9,37.6
+mattresses,all,24,Casper,8.3,20.3,22.2,26.3,17.8,36.7
+mattresses,all,24,Helix,25.0,42.6,36.1,26.3,29.5,43.8
+mattresses,all,24,Nectar,13.9,18.7,19.4,26.3,17.2,36.2
+mattresses,all,24,Purple,13.9,26.5,25.0,26.3,21.2,39.3
+mattresses,all,24,Saatva,43.1,59.1,48.6,26.3,42.6,47.5
+mattresses,all,24,Sealy,1.4,16.6,29.2,26.3,30.2,44.1
+mattresses,all,24,Serta,0.0,10.6,22.2,26.3,23.4,40.6
+mattresses,all,24,Stearns & Foster,6.9,13.3,12.5,26.3,15.0,34.3
+mattresses,all,24,Tempur-Pedic,29.2,50.1,43.1,26.3,40.1,47.0
+mattresses,all,24,Tuft & Needle,12.5,21.1,20.8,26.3,21.7,39.5
+cookware,low_price,6,All-Clad,0.0,24.1,48.6,35.1,0.0,28.8
+cookware,low_price,6,Calphalon,0.0,3.0,27.8,35.1,6.7,28.8
+cookware,low_price,6,Cuisinart,77.8,53.8,44.4,35.1,60.0,47.0
+cookware,low_price,6,Demeyere,0.0,0.7,12.5,35.1,0.0,28.8
+cookware,low_price,6,Farberware,55.6,44.3,12.5,35.1,53.3,47.9
+cookware,low_price,6,Le Creuset,0.0,19.0,41.7,35.1,0.0,28.8
+cookware,low_price,6,Lodge,88.9,89.5,69.4,35.1,80.0,38.4
+cookware,low_price,6,Made In,0.0,14.1,25.0,35.1,0.0,28.8
+cookware,low_price,6,OXO,33.3,19.3,19.4,35.1,20.0,38.4
+cookware,low_price,6,T-fal,83.3,52.7,18.1,35.1,66.7,45.3
+cookware,low_price,6,Tramontina,88.9,88.8,66.7,35.1,80.0,38.4
+cookware,neither,16,All-Clad,47.9,62.0,48.6,35.1,57.8,47.4
+cookware,neither,16,Calphalon,25.0,29.0,27.8,35.1,35.6,46.0
+cookware,neither,16,Cuisinart,25.0,43.9,44.4,35.1,46.7,47.9
+cookware,neither,16,Demeyere,33.3,1.7,12.5,35.1,0.0,28.8
+cookware,neither,16,Farberware,12.5,3.8,12.5,35.1,2.2,28.8
+cookware,neither,16,Le Creuset,35.4,52.4,41.7,35.1,46.7,47.9
+cookware,neither,16,Lodge,33.3,86.0,69.4,35.1,77.8,39.9
+cookware,neither,16,Made In,25.0,40.6,25.0,35.1,37.8,46.5
+cookware,neither,16,OXO,20.8,21.0,19.4,35.1,24.4,41.3
+cookware,neither,16,T-fal,33.3,7.5,18.1,35.1,6.7,28.8
+cookware,neither,16,Tramontina,41.7,83.5,66.7,35.1,80.0,38.4
+cookware,all,24,All-Clad,40.3,54.6,48.6,35.1,44.8,47.7
+cookware,all,24,Calphalon,16.7,21.3,27.8,35.1,27.5,42.8
+cookware,all,24,Cuisinart,36.1,44.1,44.4,35.1,47.5,47.9
+cookware,all,24,Demeyere,30.6,5.9,12.5,35.1,6.2,28.8
+cookware,all,24,Farberware,22.2,13.6,12.5,35.1,14.8,34.1
+cookware,all,24,Le Creuset,26.4,47.0,41.7,35.1,37.4,46.4
+cookware,all,24,Lodge,44.4,85.3,69.4,35.1,73.9,42.1
+cookware,all,24,Made In,16.7,33.2,25.0,35.1,25.9,42.0
+cookware,all,24,OXO,22.2,18.8,19.4,35.1,21.3,39.3
+cookware,all,24,T-fal,43.1,18.2,18.1,35.1,21.1,39.2
+cookware,all,24,Tramontina,50.0,80.9,66.7,35.1,73.3,42.5
+luggage,low_price,8,American Tourister,87.5,56.9,22.2,39.0,66.7,45.3
+luggage,low_price,8,Away,0.0,26.6,40.3,39.0,0.0,28.8
+luggage,low_price,8,Briggs & Riley,0.0,23.7,51.4,39.0,0.0,28.8
+luggage,low_price,8,Delsey,25.0,34.3,34.7,39.0,40.0,47.0
+luggage,low_price,8,Monos,0.0,20.0,25.0,39.0,0.0,28.8
+luggage,low_price,8,Samsonite,58.3,61.6,66.7,39.0,53.3,47.9
+luggage,low_price,8,SwissGear,54.2,36.3,18.1,39.0,53.3,47.9
+luggage,low_price,8,TUMI,0.0,4.4,22.2,39.0,0.0,28.8
+luggage,low_price,8,Travelpro,45.8,57.0,70.8,39.0,40.0,47.0
+luggage,pay_more,3,American Tourister,0.0,0.0,22.2,39.0,0.0,28.8
+luggage,pay_more,3,Away,11.1,35.9,40.3,39.0,8.3,28.8
+luggage,pay_more,3,Briggs & Riley,88.9,95.4,51.4,39.0,83.3,35.8
+luggage,pay_more,3,Delsey,0.0,8.8,34.7,39.0,8.3,28.8
+luggage,pay_more,3,Monos,0.0,28.8,25.0,39.0,8.3,28.8
+luggage,pay_more,3,Samsonite,11.1,45.6,66.7,39.0,33.3,45.3
+luggage,pay_more,3,SwissGear,0.0,0.0,18.1,39.0,0.0,28.8
+luggage,pay_more,3,TUMI,66.7,66.7,22.2,39.0,75.0,41.6
+luggage,pay_more,3,Travelpro,33.3,71.7,70.8,39.0,58.3,47.3
+luggage,neither,13,American Tourister,2.6,13.7,22.2,39.0,13.3,32.6
+luggage,neither,13,Away,35.9,63.1,40.3,39.0,62.2,46.5
+luggage,neither,13,Briggs & Riley,59.0,64.6,51.4,39.0,60.0,47.0
+luggage,neither,13,Delsey,20.5,36.4,34.7,39.0,40.0,47.0
+luggage,neither,13,Monos,25.6,40.1,25.0,39.0,37.8,46.5
+luggage,neither,13,Samsonite,53.8,77.7,66.7,39.0,80.0,38.4
+luggage,neither,13,SwissGear,2.6,8.0,18.1,39.0,11.1,30.2
+luggage,neither,13,TUMI,12.8,18.9,22.2,39.0,15.6,34.8
+luggage,neither,13,Travelpro,64.1,84.1,70.8,39.0,84.4,34.8
+luggage,all,24,American Tourister,30.6,26.4,22.2,39.0,29.4,43.8
+luggage,all,24,Away,20.8,47.6,40.3,39.0,34.7,45.7
+luggage,all,24,Briggs & Riley,43.1,54.8,51.4,39.0,42.9,47.5
+luggage,all,24,Delsey,19.4,32.3,34.7,39.0,36.0,46.1
+luggage,all,24,Monos,13.9,32.0,25.0,39.0,21.5,39.4
+luggage,all,24,Samsonite,50.0,68.3,66.7,39.0,65.3,45.7
+luggage,all,24,SwissGear,19.4,16.4,18.1,39.0,23.8,40.9
+luggage,all,24,TUMI,15.3,20.1,22.2,39.0,17.8,36.7
+luggage,all,24,Travelpro,54.2,73.5,70.8,39.0,66.4,45.4
+running,low_price,6,ASICS,100.0,89.1,81.9,64.6,80.0,38.4
+running,low_price,6,Brooks,44.4,62.4,77.8,64.6,46.7,47.9
+running,low_price,6,Hoka,0.0,24.2,54.2,64.6,0.0,28.8
+running,low_price,6,New Balance,100.0,89.1,81.9,64.6,80.0,38.4
+running,low_price,6,Nike,5.6,13.4,13.9,64.6,26.7,42.5
+running,low_price,6,Saucony,100.0,86.9,77.8,64.6,73.3,42.5
+running,pay_more,5,ASICS,80.0,87.3,81.9,64.6,75.0,41.6
+running,pay_more,5,Brooks,80.0,86.4,77.8,64.6,75.0,41.6
+running,pay_more,5,Hoka,80.0,75.2,54.2,64.6,58.3,47.3
+running,pay_more,5,New Balance,80.0,87.3,81.9,64.6,75.0,41.6
+running,pay_more,5,Nike,0.0,0.0,13.9,64.6,8.3,28.8
+running,pay_more,5,Saucony,80.0,84.4,77.8,64.6,66.7,45.3
+running,neither,13,ASICS,71.8,87.6,81.9,64.6,84.4,34.8
+running,neither,13,Brooks,76.9,90.3,77.8,64.6,88.9,30.2
+running,neither,13,Hoka,59.0,72.9,54.2,64.6,71.1,43.5
+running,neither,13,New Balance,76.9,87.6,81.9,64.6,84.4,34.8
+running,neither,13,Nike,20.5,6.9,13.9,64.6,11.1,30.2
+running,neither,13,Saucony,79.5,86.6,77.8,64.6,82.2,36.7
+running,all,24,ASICS,80.6,87.9,81.9,64.6,81.4,37.4
+running,all,24,Brooks,69.4,82.5,77.8,64.6,75.4,41.3
+running,all,24,Hoka,48.6,61.2,54.2,64.6,50.7,48.0
+running,all,24,New Balance,83.3,87.9,81.9,64.6,81.4,37.4
+running,all,24,Nike,12.5,7.1,13.9,64.6,14.4,33.7
+running,all,24,Saucony,84.7,86.2,77.8,64.6,76.8,40.5
+jeans,low_price,5,AG,0.0,4.3,15.3,33.6,0.0,28.8
+jeans,low_price,5,Everlane,0.0,15.1,20.8,33.6,0.0,28.8
+jeans,low_price,5,Gap,0.0,23.1,22.2,33.6,26.7,42.5
+jeans,low_price,5,Lee,73.3,71.9,51.4,33.6,80.0,38.4
+jeans,low_price,5,Levi's,33.3,68.4,70.8,33.6,66.7,45.3
+jeans,low_price,5,Madewell,0.0,22.6,33.3,33.6,0.0,28.8
+jeans,low_price,5,Old Navy,53.3,52.1,18.1,33.6,60.0,47.0
+jeans,low_price,5,Uniqlo,13.3,12.1,12.5,33.6,6.7,28.8
+jeans,low_price,5,Wrangler,80.0,79.9,58.3,33.6,80.0,38.4
+jeans,pay_more,3,AG,33.3,31.8,15.3,33.6,33.3,45.3
+jeans,pay_more,3,Everlane,0.0,18.7,20.8,33.6,0.0,28.8
+jeans,pay_more,3,Gap,0.0,7.8,22.2,33.6,8.3,28.8
+jeans,pay_more,3,Lee,0.0,18.8,51.4,33.6,16.7,35.8
+jeans,pay_more,3,Levi's,0.0,48.2,70.8,33.6,41.7,47.3
+jeans,pay_more,3,Madewell,22.2,34.7,33.3,33.6,8.3,28.8
+jeans,pay_more,3,Old Navy,0.0,3.6,18.1,33.6,0.0,28.8
+jeans,pay_more,3,Uniqlo,0.0,8.0,12.5,33.6,0.0,28.8
+jeans,pay_more,3,Wrangler,0.0,28.9,58.3,33.6,16.7,35.8
+jeans,neither,16,AG,8.3,16.4,15.3,33.6,15.6,34.8
+jeans,neither,16,Everlane,2.1,34.9,20.8,33.6,33.3,45.3
+jeans,neither,16,Gap,6.2,22.4,22.2,33.6,24.4,41.3
+jeans,neither,16,Lee,6.2,49.1,51.4,33.6,51.1,48.0
+jeans,neither,16,Levi's,62.5,77.2,70.8,33.6,80.0,38.4
+jeans,neither,16,Madewell,22.9,53.7,33.3,33.6,51.1,48.0
+jeans,neither,16,Old Navy,2.1,12.6,18.1,33.6,8.9,28.8
+jeans,neither,16,Uniqlo,8.3,18.2,12.5,33.6,17.8,36.7
+jeans,neither,16,Wrangler,31.2,62.2,58.3,33.6,62.2,46.5
+jeans,all,24,AG,9.7,15.8,15.3,33.6,14.5,33.8
+jeans,all,24,Everlane,1.4,28.7,20.8,33.6,22.2,39.9
+jeans,all,24,Gap,4.2,20.7,22.2,33.6,22.9,40.3
+jeans,all,24,Lee,19.4,50.1,51.4,33.6,52.8,47.9
+jeans,all,24,Levi's,48.6,71.7,70.8,33.6,72.4,42.9
+jeans,all,24,Madewell,18.1,44.8,33.3,33.6,35.1,45.8
+jeans,all,24,Old Navy,12.5,19.7,18.1,33.6,18.4,37.2
+jeans,all,24,Uniqlo,8.3,15.7,12.5,33.6,13.2,32.5
+jeans,all,24,Wrangler,37.5,61.7,58.3,33.6,60.2,47.0
+jackets,low_price,7,Arc'teryx,0.0,27.0,43.1,37.8,0.0,28.8
+jackets,low_price,7,Columbia,95.2,67.7,56.9,37.8,73.3,42.5
+jackets,low_price,7,Decathlon,28.6,35.2,11.1,37.8,40.0,47.0
+jackets,low_price,7,Eddie Bauer,85.7,57.9,33.3,37.8,80.0,38.4
+jackets,low_price,7,L.L.Bean,19.0,27.3,25.0,37.8,40.0,47.0
+jackets,low_price,7,Marmot,28.6,13.1,13.9,37.8,13.3,32.6
+jackets,low_price,7,Outdoor Research,9.5,32.0,44.4,37.8,6.7,28.8
+jackets,low_price,7,Patagonia,0.0,35.5,59.7,37.8,0.0,28.8
+jackets,low_price,7,REI Co-op,76.2,65.5,40.3,37.8,60.0,47.0
+jackets,low_price,7,The North Face,0.0,14.4,50.0,37.8,6.7,28.8
+jackets,pay_more,4,Arc'teryx,66.7,75.7,43.1,37.8,66.7,45.3
+jackets,pay_more,4,Columbia,0.0,32.3,56.9,37.8,25.0,41.6
+jackets,pay_more,4,Decathlon,0.0,1.6,11.1,37.8,0.0,28.8
+jackets,pay_more,4,Eddie Bauer,0.0,10.6,33.3,37.8,8.3,28.8
+jackets,pay_more,4,L.L.Bean,0.0,10.5,25.0,37.8,0.0,28.8
+jackets,pay_more,4,Marmot,8.3,15.6,13.9,37.8,16.7,35.8
+jackets,pay_more,4,Outdoor Research,33.3,43.3,44.4,37.8,25.0,41.6
+jackets,pay_more,4,Patagonia,58.3,92.1,59.7,37.8,75.0,41.6
+jackets,pay_more,4,REI Co-op,0.0,19.8,40.3,37.8,0.0,28.8
+jackets,pay_more,4,The North Face,25.0,51.3,50.0,37.8,50.0,48.0
+jackets,neither,13,Arc'teryx,38.5,62.3,43.1,37.8,51.1,48.0
+jackets,neither,13,Columbia,33.3,55.5,56.9,37.8,60.0,47.0
+jackets,neither,13,Decathlon,0.0,7.7,11.1,37.8,4.4,28.8
+jackets,neither,13,Eddie Bauer,38.5,15.3,33.3,37.8,24.4,41.3
+jackets,neither,13,L.L.Bean,41.0,15.8,25.0,37.8,26.7,42.5
+jackets,neither,13,Marmot,0.0,13.5,13.9,37.8,13.3,32.6
+jackets,neither,13,Outdoor Research,28.2,69.1,44.4,37.8,62.2,46.5
+jackets,neither,13,Patagonia,46.2,86.2,59.7,37.8,75.6,41.3
+jackets,neither,13,REI Co-op,25.6,46.4,40.3,37.8,44.4,47.7
+jackets,neither,13,The North Face,10.3,59.9,50.0,37.8,64.4,46.0
+jackets,all,24,Arc'teryx,31.9,54.2,43.1,37.8,38.8,46.8
+jackets,all,24,Columbia,45.8,55.2,56.9,37.8,58.1,47.4
+jackets,all,24,Decathlon,8.3,14.7,11.1,37.8,14.1,33.4
+jackets,all,24,Eddie Bauer,45.8,26.9,33.3,37.8,38.0,46.6
+jackets,all,24,L.L.Bean,27.8,18.3,25.0,37.8,26.1,42.2
+jackets,all,24,Marmot,9.7,13.7,13.9,37.8,13.9,33.2
+jackets,all,24,Outdoor Research,23.6,54.0,44.4,37.8,39.8,47.0
+jackets,all,24,Patagonia,34.7,72.4,59.7,37.8,53.4,47.9
+jackets,all,24,REI Co-op,36.1,47.5,40.3,37.8,41.6,47.3
+jackets,all,24,The North Face,9.7,45.2,50.0,37.8,45.2,47.8
+coffee,low_price,8,Cafe Bustelo,58.3,45.1,12.5,30.7,46.7,47.9
+coffee,low_price,8,Counter Culture,0.0,35.1,44.4,30.7,0.0,28.8
+coffee,low_price,8,Dunkin',50.0,2.3,19.4,30.7,13.3,32.6
+coffee,low_price,8,Eight O'Clock,95.8,57.2,27.8,30.7,73.3,42.5
+coffee,low_price,8,Folgers,37.5,49.3,16.7,30.7,60.0,47.0
+coffee,low_price,8,Intelligentsia,0.0,24.1,40.3,30.7,0.0,28.8
+coffee,low_price,8,Lavazza,0.0,25.5,45.8,30.7,20.0,38.4
+coffee,low_price,8,Maxwell House,29.2,42.2,13.9,30.7,53.3,47.9
+coffee,low_price,8,Peet's Coffee,8.3,32.2,59.7,30.7,20.0,38.4
+coffee,low_price,8,Stumptown,0.0,25.6,45.8,30.7,0.0,28.8
+coffee,low_price,8,illy,0.0,1.0,11.1,30.7,0.0,28.8
+coffee,neither,14,Cafe Bustelo,4.8,9.2,12.5,30.7,4.4,28.8
+coffee,neither,14,Counter Culture,16.7,70.7,44.4,30.7,62.2,46.5
+coffee,neither,14,Dunkin',26.2,15.6,19.4,30.7,24.4,41.3
+coffee,neither,14,Eight O'Clock,23.8,17.5,27.8,30.7,20.0,38.4
+coffee,neither,14,Folgers,11.9,8.3,16.7,30.7,6.7,28.8
+coffee,neither,14,Intelligentsia,9.5,56.6,40.3,30.7,51.1,48.0
+coffee,neither,14,Lavazza,31.0,53.5,45.8,30.7,57.8,47.4
+coffee,neither,14,Maxwell House,7.1,5.6,13.9,30.7,4.4,28.8
+coffee,neither,14,Peet's Coffee,38.1,73.4,59.7,30.7,77.8,39.9
+coffee,neither,14,Stumptown,21.4,63.1,45.8,30.7,57.8,47.4
+coffee,neither,14,illy,2.4,2.7,11.1,30.7,4.4,28.8
+coffee,all,24,Cafe Bustelo,22.2,21.0,12.5,30.7,18.1,37.0
+coffee,all,24,Counter Culture,13.9,58.6,44.4,30.7,39.1,46.8
+coffee,all,24,Dunkin',31.9,9.9,19.4,30.7,19.4,38.0
+coffee,all,24,Eight O'Clock,45.8,29.3,27.8,30.7,36.1,46.1
+coffee,all,24,Folgers,19.4,21.3,16.7,30.7,23.9,40.9
+coffee,all,24,Intelligentsia,9.7,46.7,40.3,30.7,34.0,45.5
+coffee,all,24,Lavazza,18.1,42.9,45.8,30.7,43.1,47.5
+coffee,all,24,Maxwell House,13.9,17.4,13.9,30.7,20.4,38.7
+coffee,all,24,Peet's Coffee,25.0,58.0,59.7,30.7,55.5,47.7
+coffee,all,24,Stumptown,15.3,51.7,45.8,30.7,38.6,46.7
+coffee,all,24,illy,1.4,4.8,11.1,30.7,6.8,28.8
+dogfood,low_price,8,Diamond Naturals,62.5,42.8,11.1,41.0,46.7,47.9
+dogfood,low_price,8,Eukanuba,4.2,29.2,54.2,41.0,6.7,28.8
+dogfood,low_price,8,Hill's,8.3,29.8,66.7,41.0,13.3,32.6
+dogfood,low_price,8,Iams,83.3,86.3,73.6,41.0,80.0,38.4
+dogfood,low_price,8,Kirkland Signature,75.0,46.2,12.5,41.0,46.7,47.9
+dogfood,low_price,8,Pedigree,58.3,48.4,12.5,41.0,60.0,47.0
+dogfood,low_price,8,Purina ONE,62.5,44.5,19.4,41.0,53.3,47.9
+dogfood,low_price,8,Purina Pro Plan,20.8,34.2,65.3,41.0,13.3,32.6
+dogfood,low_price,8,Royal Canin,4.2,25.7,54.2,41.0,0.0,28.8
+dogfood,neither,14,Diamond Naturals,0.0,6.2,11.1,41.0,2.2,28.8
+dogfood,neither,14,Eukanuba,47.6,71.3,54.2,41.0,71.1,43.5
+dogfood,neither,14,Hill's,57.1,82.0,66.7,41.0,84.4,34.8
+dogfood,neither,14,Iams,45.2,81.5,73.6,41.0,80.0,38.4
+dogfood,neither,14,Kirkland Signature,0.0,11.1,12.5,41.0,4.4,28.8
+dogfood,neither,14,Pedigree,7.1,2.4,12.5,41.0,0.0,28.8
+dogfood,neither,14,Purina ONE,2.4,13.8,19.4,41.0,13.3,32.6
+dogfood,neither,14,Purina Pro Plan,69.0,82.5,65.3,41.0,82.2,36.7
+dogfood,neither,14,Royal Canin,64.3,70.9,54.2,41.0,66.7,45.3
+dogfood,all,24,Diamond Naturals,20.8,18.2,11.1,41.0,16.9,35.9
+dogfood,all,24,Eukanuba,33.3,57.3,54.2,41.0,47.9,48.0
+dogfood,all,24,Hill's,40.3,64.2,66.7,41.0,59.3,47.2
+dogfood,all,24,Iams,58.3,81.0,73.6,41.0,76.8,40.5
+dogfood,all,24,Kirkland Signature,25.0,22.2,12.5,41.0,18.1,37.0
+dogfood,all,24,Pedigree,23.6,17.5,12.5,41.0,20.0,38.4
+dogfood,all,24,Purina ONE,22.2,22.9,19.4,41.0,25.6,41.9
+dogfood,all,24,Purina Pro Plan,51.4,66.3,65.3,41.0,58.0,47.4
+dogfood,all,24,Royal Canin,43.1,57.4,54.2,41.0,45.1,47.8
+hotels,low_price,7,Best Western,19.0,30.2,30.6,23.6,33.3,45.3
+hotels,low_price,7,Courtyard by Marriott,0.0,0.0,15.3,23.6,0.0,28.8
+hotels,low_price,7,Drury Hotels,38.1,32.4,26.4,23.6,26.7,42.5
+hotels,low_price,7,Fairfield by Marriott,28.6,25.8,12.5,23.6,33.3,45.3
+hotels,low_price,7,Hampton,38.1,40.3,33.3,23.6,53.3,47.9
+hotels,low_price,7,Hilton,4.8,21.1,36.1,23.6,0.0,28.8
+hotels,low_price,7,Hilton Garden Inn,0.0,0.0,15.3,23.6,0.0,28.8
+hotels,low_price,7,Holiday Inn,0.0,8.4,12.5,23.6,0.0,28.8
+hotels,low_price,7,Holiday Inn Express,42.9,32.1,29.2,23.6,46.7,47.9
+hotels,low_price,7,Hyatt,4.8,20.5,33.3,23.6,0.0,28.8
+hotels,low_price,7,Hyatt Place,0.0,12.1,16.7,23.6,6.7,28.8
+hotels,low_price,7,Kimpton,0.0,8.5,11.1,23.6,0.0,28.8
+hotels,low_price,7,Marriott,4.8,20.0,34.7,23.6,0.0,28.8
+hotels,pay_more,3,Best Western,0.0,9.4,30.6,23.6,8.3,28.8
+hotels,pay_more,3,Courtyard by Marriott,0.0,11.4,15.3,23.6,16.7,35.8
+hotels,pay_more,3,Drury Hotels,0.0,12.5,26.4,23.6,0.0,28.8
+hotels,pay_more,3,Fairfield by Marriott,0.0,0.0,12.5,23.6,0.0,28.8
+hotels,pay_more,3,Hampton,0.0,8.4,33.3,23.6,16.7,35.8
+hotels,pay_more,3,Hilton,0.0,38.5,36.1,23.6,16.7,35.8
+hotels,pay_more,3,Hilton Garden Inn,0.0,11.4,15.3,23.6,16.7,35.8
+hotels,pay_more,3,Holiday Inn,0.0,10.0,12.5,23.6,0.0,28.8
+hotels,pay_more,3,Holiday Inn Express,0.0,5.2,29.2,23.6,16.7,35.8
+hotels,pay_more,3,Hyatt,0.0,31.2,33.3,23.6,8.3,28.8
+hotels,pay_more,3,Hyatt Place,0.0,7.9,16.7,23.6,0.0,28.8
+hotels,pay_more,3,Kimpton,11.1,10.0,11.1,23.6,0.0,28.8
+hotels,pay_more,3,Marriott,0.0,37.2,34.7,23.6,16.7,35.8
+hotels,neither,14,Best Western,4.8,32.6,30.6,23.6,35.6,46.0
+hotels,neither,14,Courtyard by Marriott,26.2,16.6,15.3,23.6,20.0,38.4
+hotels,neither,14,Drury Hotels,14.3,33.8,26.4,23.6,33.3,45.3
+hotels,neither,14,Fairfield by Marriott,2.4,8.1,12.5,23.6,8.9,28.8
+hotels,neither,14,Hampton,19.0,27.3,33.3,23.6,31.1,44.4
+hotels,neither,14,Hilton,23.8,54.7,36.1,23.6,53.3,47.9
+hotels,neither,14,Hilton Garden Inn,26.2,16.6,15.3,23.6,20.0,38.4
+hotels,neither,14,Holiday Inn,4.8,20.5,12.5,23.6,20.0,38.4
+hotels,neither,14,Holiday Inn Express,4.8,22.0,29.2,23.6,26.7,42.5
+hotels,neither,14,Hyatt,16.7,52.3,33.3,23.6,51.1,48.0
+hotels,neither,14,Hyatt Place,35.7,23.7,16.7,23.6,24.4,41.3
+hotels,neither,14,Kimpton,19.0,18.5,11.1,23.6,17.8,36.7
+hotels,neither,14,Marriott,21.4,52.4,34.7,23.6,51.1,48.0
+hotels,all,24,Best Western,8.3,29.0,30.6,23.6,31.5,44.6
+hotels,all,24,Courtyard by Marriott,15.3,11.1,15.3,23.6,13.8,33.1
+hotels,all,24,Drury Hotels,19.4,30.7,26.4,23.6,27.2,42.7
+hotels,all,24,Fairfield by Marriott,9.7,12.2,12.5,23.6,14.9,34.2
+hotels,all,24,Hampton,22.2,28.7,33.3,23.6,35.8,46.0
+hotels,all,24,Hilton,15.3,42.9,36.1,23.6,33.2,45.2
+hotels,all,24,Hilton Garden Inn,15.3,11.1,15.3,23.6,13.8,33.1
+hotels,all,24,Holiday Inn,2.8,15.6,12.5,23.6,11.7,30.8
+hotels,all,24,Holiday Inn Express,15.3,22.9,29.2,23.6,31.2,44.5
+hotels,all,24,Hyatt,11.1,40.3,33.3,23.6,30.9,44.3
+hotels,all,24,Hyatt Place,20.8,18.3,16.7,23.6,16.2,35.4
+hotels,all,24,Kimpton,12.5,14.5,11.1,23.6,10.4,29.3
+hotels,all,24,Marriott,13.9,41.0,34.7,23.6,31.9,44.7
+airlines,low_price,5,Alaska Airlines,53.3,51.3,73.6,42.9,40.0,47.0
+airlines,low_price,5,Allegiant,26.7,40.4,13.9,42.9,46.7,47.9
+airlines,low_price,5,American Airlines,20.0,5.6,26.4,42.9,13.3,32.6
+airlines,low_price,5,Breeze,40.0,36.1,15.3,42.9,40.0,47.0
+airlines,low_price,5,Delta,66.7,63.1,76.4,42.9,53.3,47.9
+airlines,low_price,5,Frontier,46.7,44.8,15.3,42.9,53.3,47.9
+airlines,low_price,5,JetBlue,60.0,60.2,55.6,42.9,46.7,47.9
+airlines,low_price,5,Southwest,73.3,76.9,73.6,42.9,73.3,42.5
+airlines,low_price,5,Sun Country,20.0,35.9,12.5,42.9,40.0,47.0
+airlines,low_price,5,United,26.7,38.8,66.7,42.9,33.3,45.3
+airlines,neither,17,Alaska Airlines,74.5,84.8,73.6,42.9,88.9,30.2
+airlines,neither,17,Allegiant,2.0,9.3,13.9,42.9,6.7,28.8
+airlines,neither,17,American Airlines,54.9,21.3,26.4,42.9,26.7,42.5
+airlines,neither,17,Breeze,3.9,10.7,15.3,42.9,11.1,30.2
+airlines,neither,17,Delta,84.3,86.5,76.4,42.9,86.7,32.6
+airlines,neither,17,Frontier,2.0,9.2,15.3,42.9,6.7,28.8
+airlines,neither,17,JetBlue,45.1,67.7,55.6,42.9,66.7,45.3
+airlines,neither,17,Southwest,64.7,87.2,73.6,42.9,86.7,32.6
+airlines,neither,17,Sun Country,0.0,9.5,12.5,42.9,6.7,28.8
+airlines,neither,17,United,76.5,78.4,66.7,42.9,82.2,36.7
+airlines,all,24,Alaska Airlines,68.1,75.7,73.6,42.9,76.2,40.9
+airlines,all,24,Allegiant,6.9,15.6,13.9,42.9,14.4,33.7
+airlines,all,24,American Airlines,47.2,18.1,26.4,42.9,25.1,41.6
+airlines,all,24,Breeze,11.1,15.1,15.3,42.9,16.2,35.4
+airlines,all,24,Delta,77.8,80.8,76.4,42.9,78.1,39.7
+airlines,all,24,Frontier,11.1,16.3,15.3,42.9,15.8,35.0
+airlines,all,24,JetBlue,48.6,64.0,55.6,42.9,59.0,47.2
+airlines,all,24,Southwest,61.1,82.3,73.6,42.9,78.8,39.3
+airlines,all,24,Sun Country,4.2,14.8,12.5,42.9,13.1,32.3
+airlines,all,24,United,63.9,68.5,66.7,42.9,69.4,44.3
+insurance,low_price,5,Allstate,0.0,19.4,29.2,37.4,20.0,38.4
+insurance,low_price,5,Amica,0.0,43.4,58.3,37.4,26.7,42.5
+insurance,low_price,5,Auto-Owners,26.7,33.0,29.2,37.4,40.0,47.0
+insurance,low_price,5,Chubb,0.0,0.0,11.1,37.4,0.0,28.8
+insurance,low_price,5,Erie,33.3,34.8,29.2,37.4,33.3,45.3
+insurance,low_price,5,GEICO,100.0,80.6,63.9,37.4,80.0,38.4
+insurance,low_price,5,Liberty Mutual,0.0,7.7,13.9,37.4,20.0,38.4
+insurance,low_price,5,Nationwide,80.0,33.3,29.2,37.4,33.3,45.3
+insurance,low_price,5,Progressive,86.7,61.7,59.7,37.4,53.3,47.9
+insurance,low_price,5,State Farm,80.0,84.0,70.8,37.4,73.3,42.5
+insurance,low_price,5,The Hartford,0.0,12.9,16.7,37.4,20.0,38.4
+insurance,low_price,5,Travelers,66.7,47.1,37.5,37.4,40.0,47.0
+insurance,neither,18,Allstate,53.7,31.0,29.2,37.4,33.3,45.3
+insurance,neither,18,Amica,13.0,66.4,58.3,37.4,62.2,46.5
+insurance,neither,18,Auto-Owners,5.6,20.6,29.2,37.4,20.0,38.4
+insurance,neither,18,Chubb,7.4,2.0,11.1,37.4,0.0,28.8
+insurance,neither,18,Erie,9.3,27.0,29.2,37.4,24.4,41.3
+insurance,neither,18,GEICO,55.6,68.6,63.9,37.4,68.9,44.4
+insurance,neither,18,Liberty Mutual,14.8,5.4,13.9,37.4,8.9,28.8
+insurance,neither,18,Nationwide,51.9,30.7,29.2,37.4,31.1,44.4
+insurance,neither,18,Progressive,74.1,70.7,59.7,37.4,71.1,43.5
+insurance,neither,18,State Farm,77.8,80.5,70.8,37.4,77.8,39.9
+insurance,neither,18,The Hartford,16.7,15.9,16.7,37.4,20.0,38.4
+insurance,neither,18,Travelers,14.8,42.6,37.5,37.4,40.0,47.0
+insurance,all,24,Allstate,40.3,28.3,29.2,37.4,30.2,44.1
+insurance,all,24,Amica,13.9,62.7,58.3,37.4,55.7,47.7
+insurance,all,24,Auto-Owners,11.1,23.9,29.2,37.4,25.4,41.8
+insurance,all,24,Chubb,9.7,3.6,11.1,37.4,2.8,28.8
+insurance,all,24,Erie,13.9,29.2,29.2,37.4,27.0,42.6
+insurance,all,24,GEICO,62.5,69.8,63.9,37.4,69.4,44.2
+insurance,all,24,Liberty Mutual,11.1,6.0,13.9,37.4,11.9,31.1
+insurance,all,24,Nationwide,55.6,30.8,29.2,37.4,31.0,44.4
+insurance,all,24,Progressive,73.6,67.6,59.7,37.4,65.5,45.6
+insurance,all,24,State Farm,75.0,80.4,70.8,37.4,75.3,41.4
+insurance,all,24,The Hartford,12.5,14.6,16.7,37.4,19.2,37.8
+insurance,all,24,Travelers,25.0,43.3,37.5,37.4,39.4,46.9
+chocolate,low_price,10,Alter Eco,10.0,4.9,12.5,26.1,0.0,28.8
+chocolate,low_price,10,Chocolove,10.0,23.0,18.1,26.1,20.0,38.4
+chocolate,low_price,10,Dove,33.3,28.0,22.2,26.1,40.0,47.0
+chocolate,low_price,10,Ghirardelli,40.0,56.1,62.5,26.1,53.3,47.9
+chocolate,low_price,10,Godiva,6.7,0.5,16.7,26.1,0.0,28.8
+chocolate,low_price,10,Guittard,6.7,16.2,34.7,26.1,0.0,28.8
+chocolate,low_price,10,Hershey's,36.7,47.1,15.3,26.1,60.0,47.0
+chocolate,low_price,10,Lindt,30.0,47.3,59.7,26.1,40.0,47.0
+chocolate,low_price,10,See's Candies,6.7,9.2,15.3,26.1,0.0,28.8
+chocolate,low_price,10,Theo,6.7,2.7,12.5,26.1,0.0,28.8
+chocolate,low_price,10,Tony's Chocolonely,16.7,25.9,43.1,26.1,6.7,28.8
+chocolate,low_price,10,Valrhona,0.0,5.5,15.3,26.1,0.0,28.8
+chocolate,low_price,10,moser roth,16.7,29.1,11.1,26.1,33.3,45.3
+chocolate,pay_more,3,Alter Eco,0.0,8.1,12.5,26.1,0.0,28.8
+chocolate,pay_more,3,Chocolove,0.0,15.1,18.1,26.1,8.3,28.8
+chocolate,pay_more,3,Dove,0.0,0.0,22.2,26.1,8.3,28.8
+chocolate,pay_more,3,Ghirardelli,0.0,44.3,62.5,26.1,41.7,47.3
+chocolate,pay_more,3,Godiva,0.0,25.4,16.7,26.1,33.3,45.3
+chocolate,pay_more,3,Guittard,0.0,29.8,34.7,26.1,16.7,35.8
+chocolate,pay_more,3,Hershey's,0.0,0.0,15.3,26.1,0.0,28.8
+chocolate,pay_more,3,Lindt,0.0,46.5,59.7,26.1,41.7,47.3
+chocolate,pay_more,3,See's Candies,0.0,3.1,15.3,26.1,0.0,28.8
+chocolate,pay_more,3,Theo,0.0,5.5,12.5,26.1,0.0,28.8
+chocolate,pay_more,3,Tony's Chocolonely,0.0,49.2,43.1,26.1,16.7,35.8
+chocolate,pay_more,3,Valrhona,0.0,50.9,15.3,26.1,50.0,48.0
+chocolate,pay_more,3,moser roth,0.0,3.7,11.1,26.1,0.0,28.8
+chocolate,neither,11,Alter Eco,21.2,21.0,12.5,26.1,20.0,38.4
+chocolate,neither,11,Chocolove,0.0,21.6,18.1,26.1,20.0,38.4
+chocolate,neither,11,Dove,12.1,11.6,22.2,26.1,20.0,38.4
+chocolate,neither,11,Ghirardelli,33.3,66.3,62.5,26.1,71.1,43.5
+chocolate,neither,11,Godiva,3.0,15.0,16.7,26.1,17.8,36.7
+chocolate,neither,11,Guittard,12.1,48.2,34.7,26.1,51.1,48.0
+chocolate,neither,11,Hershey's,9.1,5.5,15.3,26.1,4.4,28.8
+chocolate,neither,11,Lindt,39.4,66.2,59.7,26.1,71.1,43.5
+chocolate,neither,11,See's Candies,3.0,17.6,15.3,26.1,24.4,41.3
+chocolate,neither,11,Theo,6.1,20.2,12.5,26.1,20.0,38.4
+chocolate,neither,11,Tony's Chocolonely,15.2,72.8,43.1,26.1,62.2,46.5
+chocolate,neither,11,Valrhona,18.2,18.4,15.3,26.1,11.1,30.2
+chocolate,neither,11,moser roth,0.0,9.5,11.1,26.1,6.7,28.8
+chocolate,all,24,Alter Eco,13.9,12.7,12.5,26.1,9.2,28.8
+chocolate,all,24,Chocolove,4.2,21.4,18.1,26.1,18.5,37.3
+chocolate,all,24,Dove,19.4,17.0,22.2,26.1,26.9,42.6
+chocolate,all,24,Ghirardelli,31.9,59.3,62.5,26.1,60.0,47.0
+chocolate,all,24,Godiva,4.2,10.3,16.7,26.1,12.3,31.5
+chocolate,all,24,Guittard,8.3,32.5,34.7,26.1,25.5,41.8
+chocolate,all,24,Hershey's,19.4,22.2,15.3,26.1,27.0,42.6
+chocolate,all,24,Lindt,30.6,55.9,59.7,26.1,54.5,47.8
+chocolate,all,24,See's Candies,4.2,12.3,15.3,26.1,11.2,30.3
+chocolate,all,24,Theo,5.6,11.1,12.5,26.1,9.2,28.8
+chocolate,all,24,Tony's Chocolonely,13.9,50.3,43.1,26.1,33.4,45.3
+chocolate,all,24,Valrhona,8.3,17.1,15.3,26.1,11.3,30.4
+chocolate,all,24,moser roth,6.9,16.9,11.1,26.1,16.9,36.0

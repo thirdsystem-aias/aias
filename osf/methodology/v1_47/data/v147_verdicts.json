@@ -1,0 +1,483 @@
+{
+ "source_commit": "0761348aaa3f47ed99136dd6bcbc8b93a4313900",
+ "first_call_utc": "2026-12-26T06:05:08.991744+00:00",
+ "usable_categories": [
+  "skincare",
+  "makeup",
+  "shampoo",
+  "toothpaste",
+  "mattresses",
+  "cookware",
+  "luggage",
+  "running",
+  "jeans",
+  "jackets",
+  "coffee",
+  "dogfood",
+  "hotels",
+  "airlines",
+  "insurance",
+  "chocolate"
+ ],
+ "categories": 16,
+ "miss_points": {
+  "model": 15.03,
+  "average": 25.83,
+  "category": 26.51,
+  "same_kind": 11.59
+ },
+ "needed_for_90_points": 30.0,
+ "H_Same_Price": "CONFIRMED",
+ "H_Model_Adds": "FALSIFIED",
+ "H_Margin": "CONFIRMED",
+ "cut_against": {
+  "same_kind, against average": {
+   "value": 0.5512733786656067,
+   "low": 0.4240743070521706,
+   "high": 0.6784724502790427
+  },
+  "same_kind, against category": {
+   "value": 0.5626860597697336,
+   "low": 0.4625797540419837,
+   "high": 0.6627923654974835
+  },
+  "model, against same_kind": {
+   "value": -0.2963624708052366,
+   "low": -0.5278474237829713,
+   "high": -0.06487751782750181
+  },
+  "model, against average": {
+   "value": 0.4182876484508601,
+   "low": 0.33619602554123584,
+   "high": 0.5003792713604843
+  }
+ },
+ "inside_margin": {
+  "value": 0.9582604895104895,
+  "low": 0.9225847143456236,
+  "high": 0.9939362646753553
+ },
+ "median_half_width_points": 35.8,
+ "by_category": {
+  "skincare": {
+   "model": 11.3,
+   "average": 20.3,
+   "category": 24.6,
+   "same_kind": 10.6
+  },
+  "makeup": {
+   "model": 11.7,
+   "average": 19.5,
+   "category": 22.1,
+   "same_kind": 8.1
+  },
+  "shampoo": {
+   "model": 16.4,
+   "average": 20.6,
+   "category": 19.7,
+   "same_kind": 13.4
+  },
+  "toothpaste": {
+   "model": 24.9,
+   "average": 30.8,
+   "category": 29.3,
+   "same_kind": 24.2
+  },
+  "mattresses": {
+   "model": 13.5,
+   "average": 19.6,
+   "category": 21.1,
+   "same_kind": 11.0
+  },
+  "cookware": {
+   "model": 12.9,
+   "average": 32.1,
+   "category": 36.0,
+   "same_kind": 6.8
+  },
+  "luggage": {
+   "model": 16.0,
+   "average": 32.6,
+   "category": 30.8,
+   "same_kind": 7.1
+  },
+  "running": {
+   "model": 9.6,
+   "average": 16.9,
+   "category": 32.6,
+   "same_kind": 12.4
+  },
+  "jeans": {
+   "model": 14.0,
+   "average": 27.3,
+   "category": 28.2,
+   "same_kind": 9.8
+  },
+  "jackets": {
+   "model": 17.8,
+   "average": 29.3,
+   "category": 30.4,
+   "same_kind": 9.6
+  },
+  "coffee": {
+   "model": 23.6,
+   "average": 38.1,
+   "category": 26.9,
+   "same_kind": 13.6
+  },
+  "dogfood": {
+   "model": 17.9,
+   "average": 46.1,
+   "category": 29.2,
+   "same_kind": 8.6
+  },
+  "hotels": {
+   "model": 11.3,
+   "average": 19.8,
+   "category": 20.3,
+   "same_kind": 7.6
+  },
+  "airlines": {
+   "model": 7.1,
+   "average": 15.8,
+   "category": 16.7,
+   "same_kind": 10.0
+  },
+  "insurance": {
+   "model": 17.2,
+   "average": 24.0,
+   "category": 35.7,
+   "same_kind": 19.4
+  },
+  "chocolate": {
+   "model": 15.3,
+   "average": 20.5,
+   "category": 20.4,
+   "same_kind": 13.2
+  }
+ },
+ "beside": {
+  "all 24 questions of the others as they are": {
+   "categories": 16,
+   "miss_points": {
+    "model": 14.12,
+    "average": 12.14,
+    "category": 16.14,
+    "same_kind": 11.16
+   },
+   "needed_for_90_points": 23.9,
+   "cut_against": {
+    "same_kind, against average": {
+     "value": 0.08068670169699688,
+     "low": 0.0037155994407349485,
+     "high": 0.1576578039532588
+    },
+    "same_kind, against category": {
+     "value": 0.3087107957854136,
+     "low": 0.14082958529476472,
+     "high": 0.47659200627606246
+    },
+    "model, against same_kind": {
+     "value": -0.26487612813844374,
+     "low": -0.36357079576649565,
+     "high": -0.16618146051039182
+    },
+    "model, against average": {
+     "value": -0.1628174453036848,
+     "low": -0.2501538635665233,
+     "high": -0.07548102704084629
+    }
+   },
+   "inside_margin": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0
+   },
+   "median_half_width_points": 41.4
+  },
+  "questions with no word on price": {
+   "categories": 16,
+   "miss_points": {
+    "model": 17.33,
+    "average": 13.28,
+    "category": 18.62,
+    "same_kind": 16.3
+   },
+   "needed_for_90_points": 36.2,
+   "cut_against": {
+    "same_kind, against average": {
+     "value": -0.22695212448332414,
+     "low": -0.3381224542664592,
+     "high": -0.11578179470018908
+    },
+    "same_kind, against category": {
+     "value": 0.12477758869491484,
+     "low": -0.10001305507542921,
+     "high": 0.3495682324652589
+    },
+    "model, against same_kind": {
+     "value": -0.06350317656784599,
+     "low": -0.119757625967081,
+     "high": -0.007248727168610962
+    },
+    "model, against average": {
+     "value": -0.30486748188468216,
+     "low": -0.45351646980903415,
+     "high": -0.15621849396033013
+    }
+   },
+   "inside_margin": {
+    "value": 0.966120337995338,
+    "low": 0.9361174089902298,
+    "high": 0.9961232670004463
+   },
+   "median_half_width_points": 39.9
+  },
+  "low price alone": {
+   "categories": 16,
+   "miss_points": {
+    "model": 13.13,
+    "average": 25.19,
+    "category": 26.11,
+    "same_kind": 10.35
+   },
+   "needed_for_90_points": 26.7,
+   "cut_against": {
+    "same_kind, against average": {
+     "value": 0.5891128177963366,
+     "low": 0.4665340367348263,
+     "high": 0.7116915988578469
+    },
+    "same_kind, against category": {
+     "value": 0.6036968654814652,
+     "low": 0.5103206995074415,
+     "high": 0.6970730314554888
+    },
+    "model, against same_kind": {
+     "value": -0.2688317444841175,
+     "low": -0.5751452738113758,
+     "high": 0.03748178484314085
+    },
+    "model, against average": {
+     "value": 0.47865329981836235,
+     "low": 0.41560301015391465,
+     "high": 0.54170358948281
+    }
+   },
+   "inside_margin": {
+    "value": 0.9828598484848484,
+    "low": 0.963156737575086,
+    "high": 1.0025629593946108
+   },
+   "median_half_width_points": 38.4
+  },
+  "ready to pay more alone": {
+   "categories": 11,
+   "miss_points": {
+    "model": 17.47,
+    "average": 24.33,
+    "category": 25.99,
+    "same_kind": 13.36
+   }
+  },
+  "without claude-fable-5-2": {
+   "categories": 16,
+   "miss_points": {
+    "model": 14.93,
+    "average": 25.04,
+    "category": 26.3,
+    "same_kind": 11.68
+   },
+   "needed_for_90_points": 30.0,
+   "cut_against": {
+    "same_kind, against average": {
+     "value": 0.5336888208520401,
+     "low": 0.39964168242875636,
+     "high": 0.6677359592753238
+    },
+    "same_kind, against category": {
+     "value": 0.5560145034404804,
+     "low": 0.44735122357976204,
+     "high": 0.6646777833011988
+    },
+    "model, against same_kind": {
+     "value": -0.27822221576888895,
+     "low": -0.5012968367624341,
+     "high": -0.05514759477534384
+    },
+    "model, against average": {
+     "value": 0.40395069135169126,
+     "low": 0.32271246536297626,
+     "high": 0.48518891734040626
+    }
+   },
+   "inside_margin": {
+    "value": 0.9693983100233101,
+    "low": 0.944760934247663,
+    "high": 0.9940356857989572
+   },
+   "median_half_width_points": 31.7
+  },
+  "without gpt-6-astra": {
+   "categories": 16,
+   "miss_points": {
+    "model": 14.81,
+    "average": 25.08,
+    "category": 26.65,
+    "same_kind": 11.43
+   },
+   "needed_for_90_points": 31.2,
+   "cut_against": {
+    "same_kind, against average": {
+     "value": 0.5443274493886688,
+     "low": 0.43697359691511706,
+     "high": 0.6516813018622206
+    },
+    "same_kind, against category": {
+     "value": 0.571189275883177,
+     "low": 0.47358142667748454,
+     "high": 0.6687971250888696
+    },
+    "model, against same_kind": {
+     "value": -0.2959563490335946,
+     "low": -0.47620041042493677,
+     "high": -0.11571228764225239
+    },
+    "model, against average": {
+     "value": 0.4094682649549134,
+     "low": 0.3188682111746978,
+     "high": 0.5000683187351289
+    }
+   },
+   "inside_margin": {
+    "value": 0.9616166819291819,
+    "low": 0.9231784646974199,
+    "high": 1.000054899160944
+   },
+   "median_half_width_points": 31.7
+  },
+  "without gemini-4-carbon": {
+   "categories": 16,
+   "miss_points": {
+    "model": 15.58,
+    "average": 25.64,
+    "category": 27.21,
+    "same_kind": 12.29
+   },
+   "needed_for_90_points": 30.0,
+   "cut_against": {
+    "same_kind, against average": {
+     "value": 0.5206425603686868,
+     "low": 0.3682355921156943,
+     "high": 0.6730495286216793
+    },
+    "same_kind, against category": {
+     "value": 0.5483020511515403,
+     "low": 0.43008937857242047,
+     "high": 0.6665147237306601
+    },
+    "model, against same_kind": {
+     "value": -0.26753650150314523,
+     "low": -0.5156738608114197,
+     "high": -0.019399142194870683
+    },
+    "model, against average": {
+     "value": 0.3923969480002203,
+     "low": 0.300283898751571,
+     "high": 0.48450999724886956
+    }
+   },
+   "inside_margin": {
+    "value": 0.9545127666451195,
+    "low": 0.9131710049014012,
+    "high": 0.9958545283888378
+   },
+   "median_half_width_points": 38.4
+  },
+  "only the questions of set openai": {
+   "categories": 16,
+   "miss_points": {
+    "model": 15.8,
+    "average": 26.9,
+    "category": 28.89,
+    "same_kind": 13.12
+   },
+   "needed_for_90_points": 28.9,
+   "cut_against": {
+    "same_kind, against average": {
+     "value": 0.5122644157402547,
+     "low": 0.3568815202665746,
+     "high": 0.6676473112139348
+    },
+    "same_kind, against category": {
+     "value": 0.5458907503441326,
+     "low": 0.43853979503443763,
+     "high": 0.6532417056538276
+    },
+    "model, against same_kind": {
+     "value": -0.20395273982153483,
+     "low": -0.5032088951712324,
+     "high": 0.09530341552816268
+    },
+    "model, against average": {
+     "value": 0.4127894070220226,
+     "low": 0.3422922994154707,
+     "high": 0.4832865146285745
+    }
+   },
+   "inside_margin": {
+    "value": 0.9828598484848484,
+    "low": 0.963156737575086,
+    "high": 1.0025629593946108
+   },
+   "median_half_width_points": 38.4
+  },
+  "only the questions of set google": {
+   "categories": 11,
+   "miss_points": {
+    "model": 15.02,
+    "average": 24.34,
+    "category": 22.81,
+    "same_kind": 11.45
+   }
+  },
+  "only the grid to fit on": {
+   "categories": 16,
+   "miss_points": {
+    "model": 14.87,
+    "average": 22.34,
+    "category": 24.78,
+    "same_kind": 11.67
+   },
+   "needed_for_90_points": 33.3,
+   "cut_against": {
+    "same_kind, against average": {
+     "value": 0.4775889242887378,
+     "low": 0.3650134871863969,
+     "high": 0.5901643613910786
+    },
+    "same_kind, against category": {
+     "value": 0.5291211752939227,
+     "low": 0.41932322942770117,
+     "high": 0.6389191211601442
+    },
+    "model, against same_kind": {
+     "value": -0.27418724679501016,
+     "low": -0.42341429798112185,
+     "high": -0.12496019560889846
+    },
+    "model, against average": {
+     "value": 0.3343504697442472,
+     "low": 0.2410629872770584,
+     "high": 0.42763795221143597
+    }
+   },
+   "inside_margin": {
+    "value": 0.9544843177655677,
+    "low": 0.9247093816848586,
+    "high": 0.9842592538462769
+   },
+   "median_half_width_points": 35.8
+  }
+ }
+}
