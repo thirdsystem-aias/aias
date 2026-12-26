@@ -1,0 +1,488 @@
+category,brand,found_in,only_on_its_own_list,only_on_the_leaderboard,points,swaps_won
+airlines,Alaska Airlines,claude+google,Allegiant|Frontier|Sun Country,Delta|Southwest|United,-16.6667,0.0
+airlines,Alaska Airlines,claude+openai,Frontier,Delta,4.0,1.0
+airlines,Alaska Airlines,grid+claude,Allegiant|Breeze|Frontier,Delta|Southwest|United,-17.3913,0.0
+airlines,Alaska Airlines,grid+google,Breeze|Frontier,Southwest|United,-5.8824,0.375
+airlines,American Airlines,claude+openai,JetBlue,United,11.7647,1.0
+airlines,American Airlines,grid+claude,JetBlue,Southwest,-10.5263,0.0
+airlines,American Airlines,grid+openai,JetBlue,United,3.5714,1.0
+airlines,American Airlines,openai+google,Southwest,United,13.2075,1.0
+airlines,Delta,claude+google,Allegiant|Frontier|Sun Country,Alaska Airlines|Southwest|United,5.5556,0.7222
+airlines,Delta,claude+openai,Allegiant|Breeze|Frontier,Alaska Airlines|Southwest|United,28.3333,1.0
+airlines,Delta,grid+claude,Allegiant|Breeze|Frontier,Alaska Airlines|Southwest|United,12.5,1.0
+airlines,Delta,grid+google,Allegiant|Breeze|JSX,Alaska Airlines|Southwest|United,10.2564,0.6667
+airlines,Delta,grid+openai,Breeze|Frontier|JetBlue,Alaska Airlines|Southwest|United,31.1111,0.7778
+airlines,Delta,openai+google,Emirates|Etihad|Frontier,Alaska Airlines|Southwest|United,9.8039,0.5
+airlines,JetBlue,claude+google,United,Alaska Airlines,6.0606,1.0
+airlines,JetBlue,grid+claude,United,Alaska Airlines,5.4054,1.0
+airlines,JetBlue,grid+google,United,Southwest,-4.0,0.0
+airlines,JetBlue,grid+openai,Southwest,Alaska Airlines,0.0,0.5
+airlines,Southwest,claude+google,Allegiant|Breeze|Frontier,Alaska Airlines|Delta|United,-38.0952,0.0
+airlines,Southwest,claude+openai,American Airlines,Delta,-26.6667,0.0
+airlines,Southwest,grid+claude,Allegiant|Breeze|Sun Country,Alaska Airlines|Delta|United,-39.2857,0.0
+airlines,Southwest,grid+google,Breeze,United,-41.1765,0.0
+airlines,United,claude+openai,Breeze|Frontier,Alaska Airlines|Delta,-17.1429,0.0
+airlines,United,grid+claude,Allegiant|Breeze|Frontier,Alaska Airlines|Delta|Southwest,-24.359,0.0
+airlines,United,grid+google,JetBlue,Southwest,-20.0,0.0
+airlines,United,grid+openai,Breeze|JetBlue,Delta|Southwest,-9.2593,0.0
+chocolate,Dove,grid+google,Guittard,Hershey's,18.9655,1.0
+chocolate,Dove,grid+openai,Taza,Hershey's,-6.4516,0.0
+chocolate,Dove,openai+google,Alter Eco,Hershey's,8.9286,1.0
+chocolate,Ghirardelli,claude+google,Alter Eco|Hershey's,Guittard|Lindt,11.8421,1.0
+chocolate,Ghirardelli,claude+openai,Alter Eco|Taza,Guittard|Lindt,4.6512,0.875
+chocolate,Ghirardelli,grid+claude,Alter Eco|Chocolove,Guittard|Lindt,4.0816,0.5
+chocolate,Ghirardelli,grid+google,Alter Eco|Dick Taylor,Dove|Lindt,9.0909,0.625
+chocolate,Ghirardelli,grid+openai,Alter Eco|Taza|Valrhona,Dove|Hershey's|Lindt,-3.5088,0.2778
+chocolate,Ghirardelli,openai+google,Alter Eco|pascha,Dove|Lindt,7.4074,0.5
+chocolate,Hershey's,grid+google,Guittard,Dove,21.6667,1.0
+chocolate,Hershey's,grid+openai,Taza,Dove,-6.4516,0.0
+chocolate,Hershey's,openai+google,Alter Eco,Dove,0.0,0.5
+chocolate,Lindt,claude+google,Alter Eco|Hershey's,Ghirardelli|Guittard,11.5385,1.0
+chocolate,Lindt,claude+openai,Alter Eco|Hershey's,Ghirardelli|Guittard,7.7778,0.875
+chocolate,Lindt,grid+claude,Alter Eco|Chocolove,Ghirardelli|Guittard,2.0,0.5
+chocolate,Lindt,grid+google,Dick Taylor,Ghirardelli,-2.9412,0.0
+chocolate,Lindt,grid+openai,Dandelion|Taza,Dove|Ghirardelli,-7.5,0.0
+chocolate,Lindt,openai+google,pascha,Ghirardelli,-13.7931,0.0
+chocolate,Tony's Chocolonely,claude+google,Hershey's,Guittard,9.8361,1.0
+chocolate,Tony's Chocolonely,claude+openai,Dove,Guittard,10.7692,1.0
+chocolate,Tony's Chocolonely,grid+claude,Dove,Guittard,14.5161,1.0
+coffee,Counter Culture,claude+google,Dunkin'|Eight O'Clock,Lavazza|Stumptown,31.25,1.0
+coffee,Counter Culture,claude+openai,Cafe Bustelo|Dunkin'|Eight O'Clock,Lavazza|Peet's Coffee|Stumptown,6.7708,0.6111
+coffee,Counter Culture,grid+claude,Eight O'Clock,Stumptown,50.0,1.0
+coffee,Counter Culture,openai+google,Cafe Bustelo,Peet's Coffee,-25.0,0.0
+coffee,Dunkin',grid+claude,Counter Culture,Lavazza,0.0,0.5
+coffee,Dunkin',grid+openai,Counter Culture|Stumptown,Eight O'Clock|Lavazza,16.129,1.0
+coffee,Eight O'Clock,grid+claude,Counter Culture,Lavazza,0.0,0.5
+coffee,Eight O'Clock,grid+google,Stumptown,Dunkin',61.3636,1.0
+coffee,Eight O'Clock,grid+openai,Counter Culture|Stumptown,Dunkin'|Lavazza,26.4151,1.0
+coffee,Eight O'Clock,openai+google,Lavazza|Stumptown,Cafe Bustelo|Dunkin',48.0769,1.0
+coffee,Folgers,grid+openai,Lavazza,Dunkin',25.3968,1.0
+coffee,Intelligentsia,claude+google,Cafe Bustelo|Eight O'Clock,Counter Culture|Stumptown,35.0877,1.0
+coffee,Intelligentsia,claude+openai,Dunkin'|Eight O'Clock,Counter Culture|Stumptown,26.5625,1.0
+coffee,Intelligentsia,grid+claude,Eight O'Clock,Stumptown,43.0769,1.0
+coffee,La Colombe,claude+openai,Eight O'Clock,Stumptown,26.4706,1.0
+coffee,Lavazza,claude+google,Eight O'Clock,Stumptown,30.6122,1.0
+coffee,Lavazza,claude+openai,Dunkin'|Eight O'Clock,Peet's Coffee|Stumptown,13.3929,1.0
+coffee,Lavazza,grid+claude,Intelligentsia,Peet's Coffee,-1.6949,0.0
+coffee,Lavazza,grid+google,Folgers|Maxwell House,Dunkin'|Peet's Coffee,-4.7619,0.25
+coffee,Lavazza,grid+openai,Folgers,Peet's Coffee,-2.0408,0.0
+coffee,Lavazza,openai+google,Cafe Bustelo,Peet's Coffee,-7.6923,0.0
+coffee,Maxwell House,grid+openai,Lavazza,Dunkin',20.8955,1.0
+coffee,McCafé,grid+openai,Lavazza,Dunkin',20.0,1.0
+coffee,Peet's Coffee,claude+google,Cafe Bustelo|Eight O'Clock|Folgers,Counter Culture|Lavazza|Stumptown,25.5814,1.0
+coffee,Peet's Coffee,claude+openai,Cafe Bustelo|Eight O'Clock|Folgers,Counter Culture|Lavazza|Stumptown,18.3007,1.0
+coffee,Peet's Coffee,grid+claude,Eight O'Clock|Folgers|Maxwell House,Counter Culture|Lavazza|Stumptown,22.8395,1.0
+coffee,Peet's Coffee,grid+google,Folgers|Maxwell House,Dunkin'|Lavazza,14.0625,0.75
+coffee,Peet's Coffee,grid+openai,Folgers|Maxwell House,Dunkin'|Lavazza,8.75,0.875
+coffee,Stumptown,claude+google,Cafe Bustelo|Dunkin'|Eight O'Clock,Counter Culture|Lavazza|Peet's Coffee,24.5283,0.8333
+coffee,Stumptown,claude+openai,Cafe Bustelo|Dunkin'|Eight O'Clock,Counter Culture|Lavazza|Peet's Coffee,10.7527,0.7222
+coffee,Stumptown,grid+claude,Eight O'Clock,Counter Culture,52.459,1.0
+coffee,Stumptown,grid+google,Dunkin',Lavazza,34.2105,1.0
+coffee,Stumptown,openai+google,Cafe Bustelo,Peet's Coffee,-15.3846,0.0
+coffee,illy,grid+claude,Counter Culture,Lavazza,-2.8169,0.0
+cookware,All-Clad,claude+google,T-fal,Le Creuset,56.5217,1.0
+cookware,All-Clad,claude+openai,T-fal,Le Creuset,33.3333,1.0
+cookware,All-Clad,grid+openai,T-fal,Lodge,-5.8824,0.0
+cookware,Calphalon,grid+google,Demeyere,Cuisinart,-21.0526,0.0
+cookware,Calphalon,openai+google,All-Clad,T-fal,30.7692,1.0
+cookware,Cuisinart,claude+google,Le Creuset,Tramontina,15.7895,1.0
+cookware,Cuisinart,grid+claude,Le Creuset,Tramontina,4.3478,1.0
+cookware,Cuisinart,grid+google,All-Clad|Demeyere|Le Creuset,Lodge|T-fal|Tramontina,-6.0606,0.2778
+cookware,Cuisinart,grid+openai,All-Clad|Demeyere|Le Creuset,Lodge|T-fal|Tramontina,-0.0,0.5
+cookware,Cuisinart,openai+google,All-Clad|Demeyere,Lodge|Tramontina,-16.25,0.25
+cookware,Demeyere,grid+claude,Cuisinart,All-Clad,28.0,1.0
+cookware,Demeyere,openai+google,Cuisinart,Lodge,-28.5714,0.0
+cookware,Farberware,grid+google,All-Clad,Lodge,-4.918,0.0
+cookware,Farberware,grid+openai,All-Clad,Cuisinart,27.8689,1.0
+cookware,Farberware,openai+google,All-Clad,T-fal,49.2063,1.0
+cookware,GreenPan,openai+google,All-Clad,T-fal,30.0,1.0
+cookware,Le Creuset,claude+google,Cuisinart,All-Clad,41.5094,1.0
+cookware,Le Creuset,claude+openai,Cuisinart,All-Clad,37.037,1.0
+cookware,Le Creuset,grid+claude,Cuisinart,All-Clad,15.0943,1.0
+cookware,Le Creuset,grid+openai,T-fal,Lodge,-7.1429,0.0
+cookware,Le Creuset,openai+google,Cuisinart,Lodge,2.381,1.0
+cookware,Lodge,claude+google,T-fal,Le Creuset,8.8235,1.0
+cookware,Lodge,claude+openai,T-fal,Le Creuset,-4.5455,0.0
+cookware,Lodge,grid+claude,Demeyere,Tramontina,-10.0,0.0
+cookware,Lodge,grid+google,All-Clad|Demeyere,Cuisinart|T-fal,-8.3333,0.375
+cookware,Lodge,grid+openai,All-Clad|Demeyere,Cuisinart|T-fal,8.9286,0.875
+cookware,Made In,claude+openai,Cuisinart,All-Clad,15.3846,1.0
+cookware,Made In,grid+claude,Cuisinart,All-Clad,1.6667,1.0
+cookware,OXO,grid+google,Demeyere,Cuisinart,-13.7931,0.0
+cookware,OXO,grid+openai,All-Clad,Cuisinart,27.5862,1.0
+cookware,OXO,openai+google,All-Clad,T-fal,32.7586,1.0
+cookware,T-fal,grid+google,All-Clad|Demeyere,Cuisinart|Lodge,-6.0,0.5
+cookware,T-fal,grid+openai,All-Clad|Demeyere,Cuisinart|Tramontina,-4.5455,0.5
+cookware,T-fal,openai+google,Demeyere,Tramontina,-45.7627,0.0
+cookware,Tramontina,grid+claude,Demeyere|Le Creuset,Cuisinart|Lodge,25.0,1.0
+cookware,Tramontina,grid+google,All-Clad|Demeyere|Le Creuset,Cuisinart|Lodge|T-fal,15.1515,0.7778
+cookware,Tramontina,grid+openai,All-Clad|Demeyere|Le Creuset,Cuisinart|Lodge|T-fal,20.8333,0.9444
+cookware,Tramontina,openai+google,Demeyere|Le Creuset,Lodge|T-fal,22.9167,1.0
+dogfood,Diamond Naturals,claude+google,Royal Canin,Iams,-17.5439,0.0
+dogfood,Diamond Naturals,openai+google,Hill's,Iams,0.0,0.5
+dogfood,Eukanuba,claude+google,Kirkland Signature,Hill's,14.8936,1.0
+dogfood,Eukanuba,claude+openai,Kirkland Signature|Pedigree,Hill's|Purina Pro Plan,-9.1837,0.0
+dogfood,Eukanuba,grid+claude,Purina ONE,Purina Pro Plan,4.1667,1.0
+dogfood,Eukanuba,grid+openai,Pedigree|Purina ONE,Hill's|Purina Pro Plan,-10.2941,0.0
+dogfood,Eukanuba,openai+google,Kirkland Signature|Pedigree,Purina Pro Plan|Royal Canin,9.0909,1.0
+dogfood,Hill's,claude+google,Diamond Naturals|Kirkland Signature,Purina Pro Plan|Royal Canin,36.1111,1.0
+dogfood,Hill's,claude+openai,Kirkland Signature|Pedigree,Purina Pro Plan|Royal Canin,4.878,0.75
+dogfood,Hill's,grid+claude,Diamond Naturals|Pedigree,Purina Pro Plan|Royal Canin,20.9302,1.0
+dogfood,Hill's,grid+google,Diamond Naturals|Kirkland Signature,Purina Pro Plan|Royal Canin,48.0769,1.0
+dogfood,Hill's,grid+openai,Kirkland Signature|Pedigree,Purina Pro Plan|Royal Canin,4.8387,0.75
+dogfood,Hill's,openai+google,Kirkland Signature|Pedigree,Purina Pro Plan|Royal Canin,27.0833,1.0
+dogfood,Iams,grid+claude,Fromm|Open Farm,Purina Pro Plan|Royal Canin,-45.0,0.0
+dogfood,Kirkland Signature,claude+google,Hill's,Iams,1.8519,1.0
+dogfood,Kirkland Signature,openai+google,Hill's,Iams,1.5873,1.0
+dogfood,Pedigree,claude+openai,Hill's,Iams,4.6154,1.0
+dogfood,Pedigree,openai+google,Hill's,Iams,4.7619,1.0
+dogfood,Purina ONE,grid+google,Royal Canin,Iams,0.0,0.5
+dogfood,Purina ONE,openai+google,Hill's,Iams,1.7241,1.0
+dogfood,Purina Pro Plan,claude+google,Diamond Naturals|Kirkland Signature,Hill's|Royal Canin,36.1111,1.0
+dogfood,Purina Pro Plan,claude+openai,Kirkland Signature|Pedigree,Hill's|Royal Canin,15.7143,1.0
+dogfood,Purina Pro Plan,grid+claude,Pedigree|Purina ONE,Hill's|Royal Canin,37.1429,1.0
+dogfood,Purina Pro Plan,grid+google,Diamond Naturals|Kirkland Signature,Hill's|Royal Canin,54.0,1.0
+dogfood,Purina Pro Plan,grid+openai,Kirkland Signature|Pedigree,Hill's|Royal Canin,20.8333,1.0
+dogfood,Purina Pro Plan,openai+google,Kirkland Signature|Pedigree,Hill's|Royal Canin,26.0,1.0
+dogfood,Royal Canin,claude+google,Kirkland Signature,Hill's,18.6047,1.0
+dogfood,Royal Canin,claude+openai,Kirkland Signature|Pedigree,Hill's|Purina Pro Plan,-8.3333,0.125
+dogfood,Royal Canin,grid+claude,Purina ONE,Purina Pro Plan,19.5122,1.0
+dogfood,Royal Canin,grid+google,Purina ONE,Hill's,50.0,1.0
+dogfood,Royal Canin,grid+openai,Pedigree|Purina ONE,Hill's|Purina Pro Plan,1.6129,0.5
+dogfood,Royal Canin,openai+google,Kirkland Signature|Pedigree,Hill's|Purina Pro Plan,-1.5152,0.25
+hotels,Best Western,claude+openai,Drury Hotels|Hampton|Residence Inn,Hilton|Hyatt|Marriott,5.5556,0.6667
+hotels,Best Western,grid+claude,Drury Hotels,Marriott,6.0606,1.0
+hotels,Best Western,grid+google,Hilton Garden Inn,Holiday Inn Express,-5.3571,0.0
+hotels,Best Western,grid+openai,Courtyard by Marriott,Holiday Inn Express,-3.5714,0.0
+hotels,Courtyard by Marriott,grid+openai,Fairfield by Marriott,Residence Inn,-4.6154,0.0
+hotels,Courtyard by Marriott,openai+google,Drury Hotels,Hampton,3.2787,1.0
+hotels,Drury Hotels,grid+claude,Best Western,Hyatt,-3.4483,0.0
+hotels,Drury Hotels,openai+google,Hyatt Place,Hampton,-18.8679,0.0
+hotels,Fairfield by Marriott,grid+openai,Courtyard by Marriott,Holiday Inn Express,0.0,0.5
+hotels,Hampton,grid+google,Four Seasons|Hilton|Marriott,Drury Hotels|Hilton Garden Inn|Holiday Inn Express,26.6667,0.8889
+hotels,Hampton,grid+openai,Four Seasons|Homewood Suites,Courtyard by Marriott|Holiday Inn Express,3.2787,1.0
+hotels,Hampton,openai+google,Hilton,Hyatt Place,52.0833,1.0
+hotels,Hilton,claude+google,Hampton|Hyatt Place,Hyatt|Marriott,31.1594,1.0
+hotels,Hilton,claude+openai,Hyatt Place|Residence Inn,Hyatt|Marriott,17.5,1.0
+hotels,Hilton,grid+claude,Drury Hotels|Holiday Inn Express,Hyatt|Marriott,18.8525,1.0
+hotels,Hilton Garden Inn,grid+google,Hilton,Drury Hotels,12.1212,1.0
+hotels,Hilton Garden Inn,openai+google,Drury Hotels,Hampton,4.918,1.0
+hotels,Holiday Inn,claude+openai,Drury Hotels|Hampton,Hyatt|Marriott,14.0845,1.0
+hotels,Holiday Inn,grid+claude,Drury Hotels|Holiday Inn Express,Hilton|Marriott,4.2857,1.0
+hotels,Holiday Inn Express,grid+google,Four Seasons|Hilton|Marriott,Drury Hotels|Hampton|Hilton Garden Inn,18.5792,0.8333
+hotels,Holiday Inn Express,grid+openai,Four Seasons|Hyatt Place,Courtyard by Marriott|Hampton,1.6129,0.625
+hotels,Holiday Inn Express,openai+google,Hyatt Place,Hampton,1.9608,1.0
+hotels,Homewood Suites,grid+openai,Courtyard by Marriott,Residence Inn,4.5455,1.0
+hotels,Homewood Suites,openai+google,Drury Hotels,Residence Inn,22.2222,1.0
+hotels,Hyatt,claude+google,Hampton|Hyatt Place,Hilton|Marriott,27.4648,1.0
+hotels,Hyatt,claude+openai,Hyatt Place|Residence Inn,Hilton|Marriott,11.9048,1.0
+hotels,Hyatt,grid+claude,Drury Hotels|Holiday Inn Express,Hilton|Marriott,13.2812,1.0
+hotels,Hyatt Place,grid+google,Best Western,Drury Hotels,3.4483,1.0
+hotels,Hyatt Place,grid+openai,Fairfield by Marriott,Residence Inn,-3.3898,0.0
+hotels,Hyatt Place,openai+google,Hilton,Hampton,21.6667,1.0
+hotels,Kimpton,grid+claude,Best Western|Holiday Inn Express,Hilton|Marriott,-3.1746,0.5
+hotels,La Quinta,openai+google,Hyatt Place,Hampton,-14.2857,0.0
+hotels,Marriott,claude+google,Hampton|Hyatt Place,Hilton|Hyatt,31.1594,1.0
+hotels,Marriott,claude+openai,Hyatt Place|Residence Inn,Hilton|Hyatt,15.5738,1.0
+hotels,Marriott,grid+claude,Drury Hotels|Holiday Inn Express,Hilton|Hyatt,16.9355,1.0
+hotels,Residence Inn,grid+openai,Fairfield by Marriott,Courtyard by Marriott,-4.6154,0.0
+hotels,Residence Inn,openai+google,Drury Hotels|Hilton,Homewood Suites|Hyatt Place,23.913,1.0
+hotels,Staybridge Suites,grid+openai,Courtyard by Marriott,Residence Inn,4.3478,1.0
+hotels,Staybridge Suites,openai+google,Drury Hotels|Hyatt Place,Homewood Suites|Residence Inn,19.4444,1.0
+insurance,Allstate,grid+claude,Amica,Progressive,-51.1628,0.0
+insurance,Allstate,grid+google,Amica|Auto-Owners,GEICO|Progressive,-40.2174,0.0
+insurance,Allstate,grid+openai,Travelers,Progressive,-31.1111,0.0
+insurance,GEICO,claude+openai,Amica,Nationwide,29.7297,1.0
+insurance,GEICO,grid+claude,Auto-Owners|Erie,Progressive|State Farm,-40.7407,0.0
+insurance,GEICO,grid+google,Auto-Owners,Progressive,-37.5,0.0
+insurance,GEICO,grid+openai,Amica|Erie,Nationwide|Progressive,-5.5556,0.375
+insurance,Liberty Mutual,grid+claude,Amica,Progressive,-56.25,0.0
+insurance,Liberty Mutual,grid+google,Amica,GEICO,-39.1304,0.0
+insurance,Liberty Mutual,grid+openai,Nationwide,Progressive,-35.3846,0.0
+insurance,Nationwide,grid+claude,Amica,GEICO,-28.125,0.0
+insurance,Nationwide,grid+openai,Amica,Progressive,-32.6087,0.0
+insurance,Progressive,claude+google,Auto-Owners|Nationwide,GEICO|State Farm,0.0,0.5
+insurance,Progressive,claude+openai,Amica,GEICO,50.0,1.0
+insurance,Progressive,grid+claude,Auto-Owners|Erie,GEICO|State Farm,-13.1579,0.125
+insurance,Progressive,grid+google,Auto-Owners|Erie,GEICO|State Farm,-14.2857,0.25
+insurance,Progressive,grid+openai,Amica|Erie,GEICO|Nationwide,7.8947,0.75
+insurance,Progressive,openai+google,Allstate,GEICO,-24.1379,0.0
+insurance,State Farm,claude+google,Lemonade,GEICO,-44.4444,0.0
+insurance,State Farm,grid+claude,Auto-Owners|Erie,GEICO|Progressive,-30.5556,0.0
+insurance,State Farm,grid+openai,Amica|Auto-Owners,Nationwide|Progressive,9.5238,0.75
+insurance,Travelers,grid+claude,Amica,GEICO,-42.5926,0.0
+jackets,Arc'teryx,claude+google,Eddie Bauer|REI Co-op,Outdoor Research|Patagonia,36.3636,1.0
+jackets,Arc'teryx,claude+openai,Eddie Bauer,Patagonia,38.0,1.0
+jackets,Arc'teryx,grid+claude,Eddie Bauer|REI Co-op,Patagonia|The North Face,37.7551,1.0
+jackets,Arc'teryx,grid+google,REI Co-op,Patagonia,22.5,1.0
+jackets,Carhartt,grid+google,Arc'teryx,Eddie Bauer,14.9254,1.0
+jackets,Carhartt,openai+google,Arc'teryx,REI Co-op,4.6154,1.0
+jackets,Columbia,claude+openai,Outdoor Research,REI Co-op,30.7692,1.0
+jackets,Columbia,grid+claude,Arc'teryx,The North Face,41.0256,1.0
+jackets,Columbia,grid+google,Arc'teryx|Outdoor Research,Eddie Bauer|REI Co-op,24.1935,1.0
+jackets,Columbia,grid+openai,Arc'teryx|Outdoor Research,Eddie Bauer|REI Co-op,38.2353,1.0
+jackets,Columbia,openai+google,Arc'teryx|Outdoor Research,Eddie Bauer|REI Co-op,25.8065,1.0
+jackets,Eddie Bauer,claude+google,Outdoor Research,Columbia,12.8205,1.0
+jackets,Eddie Bauer,claude+openai,Outdoor Research,Columbia,30.0,1.0
+jackets,Eddie Bauer,grid+claude,Arc'teryx|Outdoor Research,Columbia|The North Face,25.641,1.0
+jackets,Eddie Bauer,grid+google,Arc'teryx|Outdoor Research,Columbia|REI Co-op,23.4043,1.0
+jackets,Eddie Bauer,grid+openai,Arc'teryx|Outdoor Research,Columbia|REI Co-op,36.4583,1.0
+jackets,Eddie Bauer,openai+google,Arc'teryx|Outdoor Research,Columbia|REI Co-op,27.0833,1.0
+jackets,L.L.Bean,claude+google,Outdoor Research,Columbia,-12.2449,0.0
+jackets,L.L.Bean,grid+claude,Arc'teryx,Columbia,7.6923,1.0
+jackets,L.L.Bean,grid+google,Arc'teryx|Outdoor Research,Columbia|Eddie Bauer,12.7273,0.75
+jackets,L.L.Bean,grid+openai,Patagonia,REI Co-op,35.0877,1.0
+jackets,L.L.Bean,openai+google,Arc'teryx|Patagonia,Columbia|REI Co-op,22.2222,1.0
+jackets,Lands' End,claude+google,Outdoor Research,Columbia,-20.0,0.0
+jackets,Lands' End,grid+google,Arc'teryx,Eddie Bauer,25.3968,1.0
+jackets,Lands' End,grid+openai,Patagonia,REI Co-op,31.25,1.0
+jackets,Lands' End,openai+google,Arc'teryx|Patagonia,Columbia|Eddie Bauer,10.8696,0.75
+jackets,Marmot,grid+google,Arc'teryx,Patagonia,-13.4328,0.0
+jackets,Marmot,grid+openai,L.L.Bean,REI Co-op,-13.6364,0.0
+jackets,Outdoor Research,claude+google,Eddie Bauer|REI Co-op,Arc'teryx|Patagonia,26.2712,1.0
+jackets,Outdoor Research,claude+openai,Eddie Bauer,Patagonia,32.6923,1.0
+jackets,Outdoor Research,grid+claude,Eddie Bauer|REI Co-op,Patagonia|The North Face,33.6364,1.0
+jackets,Outdoor Research,grid+google,L.L.Bean,Patagonia,0.0,0.5
+jackets,Patagonia,claude+google,Eddie Bauer|REI Co-op,Arc'teryx|Outdoor Research,47.9592,1.0
+jackets,Patagonia,claude+openai,Eddie Bauer,Arc'teryx,56.5217,1.0
+jackets,Patagonia,grid+claude,Eddie Bauer|REI Co-op,Outdoor Research|The North Face,53.1915,1.0
+jackets,REI Co-op,claude+google,Outdoor Research,Columbia,-13.3333,0.0
+jackets,REI Co-op,grid+google,Arc'teryx|The North Face,Columbia|Eddie Bauer,12.5,0.75
+jackets,REI Co-op,grid+openai,Arc'teryx,Eddie Bauer,40.9091,1.0
+jackets,REI Co-op,openai+google,Arc'teryx|Outdoor Research,Columbia|Eddie Bauer,8.1395,0.5
+jackets,Rab,grid+google,REI Co-op,Patagonia,-12.1212,0.0
+jackets,The North Face,claude+google,Eddie Bauer|REI Co-op,Arc'teryx|Patagonia,18.6441,1.0
+jackets,The North Face,claude+openai,Eddie Bauer,Patagonia,16.6667,1.0
+jackets,The North Face,grid+claude,Eddie Bauer|REI Co-op,Outdoor Research|Patagonia,18.4615,1.0
+jackets,The North Face,grid+google,REI Co-op,Patagonia,14.8936,1.0
+jeans,AG,claude+google,Lee,Madewell,32.8125,1.0
+jeans,Abercrombie & Fitch,claude+google,Lee,Madewell,29.4118,1.0
+jeans,Abercrombie & Fitch,openai+google,Lee,American Eagle,45.7143,1.0
+jeans,American Eagle,openai+google,dickies,Lee,-47.7612,0.0
+jeans,Everlane,claude+google,Lee,Madewell,27.1429,1.0
+jeans,Good American,claude+google,Lee,Madewell,23.6111,1.0
+jeans,Good American,openai+google,Lee,American Eagle,45.7143,1.0
+jeans,Lee,grid+claude,Everlane,Wrangler,-25.8621,0.0
+jeans,Lee,grid+google,AG,Wrangler,-16.2791,0.0
+jeans,Lee,grid+openai,Madewell,Old Navy,36.1702,1.0
+jeans,Levi's,claude+google,Good American|Nudie Jeans,Lee|Madewell,-4.5455,0.5
+jeans,Levi's,claude+openai,Old Navy,Madewell,-3.125,0.0
+jeans,Levi's,grid+claude,Nudie Jeans|iron heart|naked and famous,Lee|Madewell|Wrangler,-11.7117,0.1111
+jeans,Levi's,grid+google,Nudie Jeans|iron heart|pure blue japan,Lee|Madewell|Wrangler,-15.3846,0.1667
+jeans,Levi's,grid+openai,Nudie Jeans|iron heart,Lee|Old Navy,2.0,0.5
+jeans,Levi's,openai+google,dickies,Lee,-9.5238,0.0
+jeans,Madewell,openai+google,Lee,American Eagle,47.9167,1.0
+jeans,Old Navy,claude+openai,Madewell,Lee,-1.5873,0.0
+jeans,Old Navy,openai+google,dickies,American Eagle,-1.6949,0.0
+jeans,Wrangler,claude+google,Good American,Lee,-10.0,0.0
+jeans,Wrangler,claude+openai,American Eagle,Lee,6.6667,1.0
+jeans,Wrangler,grid+claude,Everlane,Lee,-4.4444,0.0
+jeans,Wrangler,grid+google,AG,Lee,10.0,1.0
+jeans,Wrangler,grid+openai,American Eagle|Madewell,Lee|Old Navy,24.2857,1.0
+jeans,Wrangler,openai+google,Madewell,Lee,26.6667,1.0
+luggage,American Tourister,grid+openai,Briggs & Riley,Delsey,57.6271,1.0
+luggage,Away,claude+openai,American Tourister,Briggs & Riley,-8.4746,0.0
+luggage,Away,grid+claude,Delsey,Briggs & Riley,-12.2807,0.0
+luggage,Away,grid+openai,American Tourister,Delsey,7.5,1.0
+luggage,Away,openai+google,American Tourister,Briggs & Riley,2.3256,1.0
+luggage,Briggs & Riley,claude+google,Amazon Basics|American Tourister|Osprey,Away|Samsonite|Travelpro,-16.0,0.3333
+luggage,Briggs & Riley,claude+openai,American Tourister,Away,25.5814,1.0
+luggage,Briggs & Riley,grid+claude,Delsey,Away,17.0732,1.0
+luggage,Briggs & Riley,grid+openai,American Tourister,Delsey,30.7692,1.0
+luggage,Delsey,grid+google,Rimowa,Samsonite,-49.0566,0.0
+luggage,Delsey,grid+openai,Briggs & Riley,American Tourister,44.0678,1.0
+luggage,Eagle Creek,grid+openai,American Tourister,Delsey,0.0,0.5
+luggage,Rimowa,grid+google,Delsey,Briggs & Riley,-23.8806,0.0
+luggage,Rimowa,openai+google,American Tourister,Briggs & Riley,-22.7273,0.0
+luggage,Samsonite,claude+google,Eagle Creek|Osprey,Away|Travelpro,1.7241,0.5
+luggage,Samsonite,claude+openai,Amazon Basics|American Tourister|Rockland,Away|Briggs & Riley|Travelpro,-18.9189,0.0
+luggage,Samsonite,grid+claude,American Tourister,Away,11.1111,1.0
+luggage,Samsonite,grid+google,Eagle Creek|Rimowa,Delsey|Travelpro,4.3478,0.5
+luggage,Samsonite,grid+openai,Briggs & Riley|Rimowa,Delsey|Travelpro,20.9677,1.0
+luggage,Samsonite,openai+google,Eagle Creek|Osprey,American Tourister|Travelpro,-8.3333,0.25
+luggage,SwissGear,grid+openai,Briggs & Riley,Delsey,51.5152,1.0
+luggage,TUMI,grid+claude,Delsey,Briggs & Riley,-14.7541,0.0
+luggage,TUMI,grid+google,Delsey,Briggs & Riley,-17.7419,0.0
+luggage,Travelpro,claude+google,Eagle Creek|Osprey|Patagonia,Away|Briggs & Riley|Samsonite,2.4691,0.4444
+luggage,Travelpro,claude+openai,Amazon Basics|American Tourister|Rockland,Away|Briggs & Riley|Samsonite,-0.9804,0.5
+luggage,Travelpro,grid+claude,American Tourister|Rockland|SwissGear,Away|Briggs & Riley|Samsonite,7.0707,0.7778
+luggage,Travelpro,grid+google,Eagle Creek|Rimowa,Delsey|Samsonite,12.5,0.875
+luggage,Travelpro,grid+openai,Amazon Basics|Rockland,Delsey|Samsonite,16.6667,1.0
+luggage,Travelpro,openai+google,Eagle Creek|Osprey,Briggs & Riley|Samsonite,-2.381,0.375
+makeup,CoverGirl,grid+openai,Clinique|MAC Cosmetics,Maybelline|NYX Professional Makeup,-20.7143,0.0
+makeup,Essence,claude+google,Fenty Beauty,NYX Professional Makeup,-10.1449,0.0
+makeup,Estée Lauder,grid+google,Maybelline,Clinique,30.303,1.0
+makeup,Fenty Beauty,grid+claude,Clinique,Maybelline,-18.0328,0.0
+makeup,IT Cosmetics,grid+google,Maybelline,Clinique,36.7647,1.0
+makeup,L'Oréal Paris,grid+claude,Fenty Beauty|Rare Beauty,Maybelline|NYX Professional Makeup,-11.5385,0.0
+makeup,L'Oréal Paris,grid+google,Estée Lauder,NYX Professional Makeup,-24.6154,0.0
+makeup,L'Oréal Paris,grid+openai,Clinique|MAC Cosmetics,Maybelline|NYX Professional Makeup,-15.9091,0.0
+makeup,Lancôme,grid+google,Maybelline,Clinique,31.9444,1.0
+makeup,MAC Cosmetics,grid+google,Maybelline,Clinique,31.0345,1.0
+makeup,Maybelline,grid+claude,Clinique|MAC Cosmetics,Fenty Beauty|NYX Professional Makeup,-4.6296,0.0
+makeup,Maybelline,grid+google,Estée Lauder|Giorgio Armani Beauty,NYX Professional Makeup|e.l.f. Cosmetics,-34.5238,0.0
+makeup,Maybelline,grid+openai,MAC Cosmetics,NYX Professional Makeup,-8.6957,0.0
+makeup,Maybelline,openai+google,juvias place,NYX Professional Makeup,-13.3333,0.0
+makeup,Milani Cosmetics,claude+google,Fenty Beauty,NYX Professional Makeup,-6.0606,0.0
+makeup,Milani Cosmetics,claude+openai,Fenty Beauty,NYX Professional Makeup,-4.5455,0.0
+makeup,Milani Cosmetics,grid+claude,Fenty Beauty,NYX Professional Makeup,-4.5455,0.0
+makeup,NARS,grid+google,Maybelline,Clinique,25.0,1.0
+makeup,NYX Professional Makeup,claude+google,NARS,Maybelline,-1.8182,0.0
+makeup,NYX Professional Makeup,grid+claude,Clinique|NARS,Maybelline|e.l.f. Cosmetics,-5.6604,0.0
+makeup,NYX Professional Makeup,grid+google,Estée Lauder|Giorgio Armani Beauty,Maybelline|e.l.f. Cosmetics,-34.7826,0.0
+makeup,NYX Professional Makeup,grid+openai,Clinique|Estée Lauder,Maybelline|e.l.f. Cosmetics,-12.766,0.0
+makeup,NYX Professional Makeup,openai+google,Fenty Beauty|danessa myricks,Maybelline|e.l.f. Cosmetics,-10.2041,0.5
+makeup,Wet n Wild,claude+google,Fenty Beauty,NYX Professional Makeup,-3.125,0.0
+makeup,Wet n Wild,claude+openai,Fenty Beauty,NYX Professional Makeup,-1.5625,0.0
+makeup,Wet n Wild,grid+google,Maybelline,NYX Professional Makeup,14.2857,1.0
+makeup,Wet n Wild,grid+openai,Clinique|MAC Cosmetics,Maybelline|NYX Professional Makeup,-16.6667,0.0
+makeup,Wet n Wild,openai+google,Make Up For Ever,NYX Professional Makeup,-24.6154,0.0
+makeup,bareMinerals,grid+google,Maybelline,Clinique,38.806,1.0
+makeup,colourpop,claude+openai,Fenty Beauty,NYX Professional Makeup,-7.3529,0.0
+makeup,colourpop,openai+google,Make Up For Ever,NYX Professional Makeup,-26.8657,0.0
+makeup,e.l.f. Cosmetics,claude+google,Clinique|Giorgio Armani Beauty,Maybelline|NYX Professional Makeup,15.5556,0.875
+makeup,e.l.f. Cosmetics,claude+openai,Laura Mercier|MAC Cosmetics,Maybelline|NYX Professional Makeup,14.1509,1.0
+makeup,e.l.f. Cosmetics,grid+claude,Bobbi Brown|Clinique|MAC Cosmetics,Fenty Beauty|Maybelline|NYX Professional Makeup,0.7576,0.5556
+makeup,e.l.f. Cosmetics,grid+google,Estée Lauder|Giorgio Armani Beauty,Maybelline|NYX Professional Makeup,4.0,0.5
+makeup,e.l.f. Cosmetics,grid+openai,Clinique|Estée Lauder,Maybelline|NYX Professional Makeup,15.1515,1.0
+makeup,e.l.f. Cosmetics,openai+google,Fenty Beauty|Make Up For Ever,Maybelline|NYX Professional Makeup,5.8824,0.75
+mattresses,Avocado,grid+claude,Sealy,Helix,-23.3333,0.0
+mattresses,Avocado,grid+openai,Sealy,Tempur-Pedic,-40.0,0.0
+mattresses,Beautyrest,grid+openai,Helix,Tempur-Pedic,-5.7143,0.0
+mattresses,Helix,claude+openai,Linenspa|Lucid|Zinus,Purple|Saatva|Tempur-Pedic,-9.8361,0.1667
+mattresses,Helix,grid+claude,Beautyrest|Serta,Saatva|Tempur-Pedic,-24.0741,0.0
+mattresses,Helix,grid+google,Beautyrest,Brooklyn Bedding,-20.5128,0.0
+mattresses,Helix,grid+openai,Beautyrest|Sealy|Zinus,Brooklyn Bedding|Saatva|Tempur-Pedic,-17.0543,0.0
+mattresses,Helix,openai+google,Linenspa|Zinus,Brooklyn Bedding|Tempur-Pedic,-9.7826,0.0
+mattresses,Nectar,openai+google,Zinus,Tempur-Pedic,-32.7586,0.0
+mattresses,Purple,claude+openai,Zinus,Tempur-Pedic,-13.8462,0.0
+mattresses,Purple,grid+openai,Tuft & Needle,Tempur-Pedic,-27.2727,0.0
+mattresses,Purple,openai+google,Zinus,Tempur-Pedic,-20.3704,0.0
+mattresses,Saatva,claude+google,Linenspa|Zinus,Helix|Tempur-Pedic,21.2766,1.0
+mattresses,Saatva,claude+openai,Linenspa|Lucid|Zinus,Helix|Purple|Tempur-Pedic,4.1667,0.7222
+mattresses,Saatva,grid+claude,Beautyrest|Serta,Helix|Tempur-Pedic,-12.1951,0.0
+mattresses,Saatva,grid+google,Beautyrest|Serta,Brooklyn Bedding|Tempur-Pedic,-18.3333,0.0
+mattresses,Saatva,grid+openai,Tuft & Needle|Zinus,Brooklyn Bedding|Tempur-Pedic,1.6129,0.625
+mattresses,Saatva,openai+google,Linenspa|Lucid,Brooklyn Bedding|Tempur-Pedic,-5.4054,0.375
+mattresses,Sealy,grid+openai,Helix,Tempur-Pedic,-3.0303,0.0
+mattresses,Stearns & Foster,grid+openai,Tuft & Needle,Tempur-Pedic,-33.3333,0.0
+mattresses,Tempur-Pedic,claude+google,Avocado,Helix,-5.4545,0.0
+mattresses,Tempur-Pedic,claude+openai,Brooklyn Bedding|Zinus,Helix|Purple,18.0,1.0
+mattresses,Tempur-Pedic,grid+claude,Brooklyn Bedding|Tuft & Needle,Helix|Saatva,2.9412,0.625
+mattresses,Tempur-Pedic,grid+google,Serta,Saatva,-33.3333,0.0
+mattresses,Tempur-Pedic,grid+openai,Tuft & Needle|Zinus,Saatva|Sealy,8.1081,0.5
+mattresses,Tuft & Needle,grid+openai,Helix,Brooklyn Bedding,17.4603,1.0
+mattresses,WinkBed,openai+google,Zinus,Brooklyn Bedding,-6.0606,0.0
+running,ASICS,claude+google,Allbirds|veja,New Balance|Saucony,-25.0,0.0
+running,ASICS,grid+claude,361 Degrees|Diadora|Karhu,Brooks|New Balance|Saucony,-35.7143,0.0
+running,ASICS,grid+openai,361 Degrees|Topo Athletic,Brooks|New Balance,-11.5385,0.375
+running,ASICS,openai+google,Hoka,New Balance,0.0,0.5
+running,Adidas,claude+google,Brooks,Saucony,-8.1967,0.0
+running,Adidas,grid+google,Brooks,Saucony,-7.6923,0.0
+running,Brooks,grid+claude,361 Degrees|Skechers,New Balance|Saucony,-59.0909,0.0
+running,New Balance,claude+google,Allbirds|veja,ASICS|Saucony,-12.5,0.25
+running,New Balance,grid+claude,361 Degrees|Diadora|Karhu,ASICS|Brooks|Saucony,-27.7778,0.0
+running,New Balance,grid+openai,361 Degrees|Diadora|Karhu,ASICS|Brooks|Saucony,-20.5128,0.0556
+running,New Balance,openai+google,Hoka|Salomon,ASICS|Brooks,-7.6923,0.25
+running,Reebok,claude+openai,Brooks,ASICS,-4.4776,0.0
+running,Saucony,claude+google,Allbirds|veja,ASICS|New Balance,-35.7143,0.0
+running,Saucony,grid+openai,361 Degrees,Brooks,-30.7692,0.0
+shampoo,Briogeo,grid+openai,Pantene,L'Oréal Paris,16.9231,1.0
+shampoo,Briogeo,openai+google,Dove,Vanicream,39.3939,1.0
+shampoo,Dove,claude+google,SheaMoisture|Suave,Garnier|Pantene,3.7736,0.875
+shampoo,Dove,claude+openai,Briogeo|SheaMoisture,Head & Shoulders|Pantene,2.7273,0.625
+shampoo,Dove,grid+claude,Olaplex|Pureology,L'Oréal Paris|Pantene,-6.6667,0.0
+shampoo,Dove,grid+google,Kérastase|Paul Mitchell|Redken,Garnier|L'Oréal Paris|Pantene,10.3704,0.7778
+shampoo,Dove,grid+openai,Paul Mitchell|Pureology,L'Oréal Paris|Pantene,4.2553,1.0
+shampoo,Garnier,claude+google,SheaMoisture,Pantene,5.0847,1.0
+shampoo,Garnier,claude+openai,SheaMoisture,Pantene,1.6949,1.0
+shampoo,Garnier,grid+google,Kérastase|Paul Mitchell|Redken,Dove|L'Oréal Paris|Pantene,-1.6949,0.3333
+shampoo,Garnier,grid+openai,Paul Mitchell|Pureology,Dove|L'Oréal Paris,-9.322,0.125
+shampoo,Head & Shoulders,claude+openai,SheaMoisture,Pantene,-12.1212,0.0
+shampoo,Kérastase,grid+openai,Pantene,Redken,5.8824,1.0
+shampoo,L'Oréal Paris,grid+google,Kérastase|Redken,Garnier|Pantene,-5.0847,0.5
+shampoo,L'Oréal Paris,grid+openai,Paul Mitchell,Pantene,-12.9032,0.0
+shampoo,Olaplex,claude+google,Garnier,Redken,0.0,0.5
+shampoo,Pantene,claude+google,SheaMoisture|Vanicream,Dove|Head & Shoulders,5.3571,1.0
+shampoo,Pantene,claude+openai,Briogeo|SheaMoisture,Dove|Head & Shoulders,3.7037,0.75
+shampoo,Pantene,grid+claude,Olaplex|Pureology,Dove|L'Oréal Paris,-7.0312,0.0
+shampoo,Pantene,grid+google,Kérastase|Paul Mitchell|Redken,Dove|Garnier|L'Oréal Paris,5.0314,0.5556
+shampoo,Pantene,grid+openai,Paul Mitchell|Pureology,Dove|L'Oréal Paris,2.9412,0.5
+shampoo,Paul Mitchell,grid+google,Garnier,L'Oréal Paris,3.1746,1.0
+shampoo,Paul Mitchell,grid+openai,Pantene,Redken,7.5758,1.0
+shampoo,Pureology,claude+openai,Head & Shoulders,Redken,3.0769,1.0
+shampoo,Pureology,grid+claude,L'Oréal Paris,Redken,5.8824,1.0
+shampoo,Pureology,grid+openai,Pantene,Redken,16.9231,1.0
+shampoo,Redken,claude+openai,Garnier,Head & Shoulders,11.4754,1.0
+shampoo,Redken,grid+claude,Garnier,L'Oréal Paris,7.9365,1.0
+shampoo,Redken,grid+openai,Garnier,L'Oréal Paris,12.7273,1.0
+shampoo,Redken,openai+google,Garnier,Paul Mitchell,28.2609,1.0
+shampoo,SEEN,openai+google,Dove,Vanicream,37.5,1.0
+shampoo,Suave,grid+google,Paul Mitchell|Redken,L'Oréal Paris|Pantene,5.6452,0.5
+shampoo,Suave,grid+openai,Paul Mitchell,Dove,-25.8065,0.0
+shampoo,TRESemmé,grid+google,Paul Mitchell,Dove,-23.8806,0.0
+shampoo,TRESemmé,grid+openai,Paul Mitchell,L'Oréal Paris,-5.9701,0.0
+shampoo,malibu c,openai+google,Dove,Paul Mitchell,36.1111,1.0
+shampoo,mielle organics,openai+google,Dove,SheaMoisture,37.5,1.0
+skincare,Avène,openai+google,The Ordinary,Vanicream,4.2857,1.0
+skincare,CeraVe,claude+google,cocokind|good molecules,La Roche-Posay|The Ordinary,-14.8148,0.25
+skincare,CeraVe,claude+openai,Paula's Choice|SkinCeuticals,Cetaphil|The Ordinary,15.5172,1.0
+skincare,CeraVe,grid+claude,Clinique|Kiehl's,Cetaphil|La Roche-Posay,-15.9091,0.0
+skincare,CeraVe,grid+google,Clinique|SkinCeuticals,Cetaphil|Vanicream,9.375,0.625
+skincare,CeraVe,grid+openai,Paula's Choice|SkinCeuticals,Cetaphil|Neutrogena,5.5556,0.875
+skincare,CeraVe,openai+google,SkinCeuticals,Cetaphil,17.3913,1.0
+skincare,Cetaphil,claude+openai,Paula's Choice,The Ordinary,5.5556,1.0
+skincare,Cetaphil,grid+google,Paula's Choice,Vanicream,37.8378,1.0
+skincare,Cetaphil,grid+openai,Paula's Choice,Neutrogena,15.2174,1.0
+skincare,Cetaphil,openai+google,The Ordinary,Vanicream,21.7391,1.0
+skincare,Eucerin,grid+claude,Paula's Choice,Cetaphil,-15.625,0.0
+skincare,Eucerin,grid+google,Paula's Choice,Vanicream,-5.9701,0.0
+skincare,La Roche-Posay,grid+claude,Neutrogena,The Ordinary,-7.5,0.0
+skincare,La Roche-Posay,grid+google,Neutrogena,Vanicream,0.0,0.5
+skincare,La Roche-Posay,openai+google,The Ordinary,Cetaphil,-17.2414,0.0
+skincare,Neutrogena,claude+google,Vanicream,The Ordinary,12.0,1.0
+skincare,Neutrogena,claude+openai,Vanicream,Cetaphil,16.3636,1.0
+skincare,Neutrogena,grid+claude,Paula's Choice,Cetaphil,-9.434,0.0
+skincare,Neutrogena,grid+openai,Paula's Choice,Cetaphil,-9.434,0.0
+skincare,Olay,grid+claude,Paula's Choice,Cetaphil,-20.8333,0.0
+skincare,Paula's Choice,claude+google,Cetaphil|Vanicream,La Roche-Posay|The Ordinary,13.4615,1.0
+skincare,Paula's Choice,claude+openai,Vanicream,La Roche-Posay,8.6207,1.0
+skincare,Paula's Choice,grid+google,Cetaphil,La Roche-Posay,8.1633,1.0
+skincare,Paula's Choice,grid+openai,Neutrogena,La Roche-Posay,-18.1818,0.0
+skincare,Paula's Choice,openai+google,Cetaphil,La Roche-Posay,10.6383,1.0
+skincare,The Ordinary,claude+openai,Vanicream,Cetaphil,5.1724,1.0
+skincare,Vanicream,grid+claude,Paula's Choice,Cetaphil,9.5238,1.0
+skincare,Vanicream,grid+google,Neutrogena,Cetaphil,17.5,1.0
+skincare,Vanicream,grid+openai,Paula's Choice,Cetaphil,20.0,1.0
+skincare,Vanicream,openai+google,The Ordinary,Cetaphil,8.0,1.0
+toothpaste,Aim,grid+claude,Sensodyne,Arm & Hammer,10.0,1.0
+toothpaste,Aim,grid+google,Sensodyne,Arm & Hammer,13.5593,1.0
+toothpaste,Aquafresh,grid+claude,Sensodyne,Arm & Hammer,8.7719,1.0
+toothpaste,Aquafresh,grid+google,Sensodyne,Arm & Hammer,12.2807,1.0
+toothpaste,Arm & Hammer,claude+openai,Aim,Sensodyne,-13.5135,0.0
+toothpaste,Arm & Hammer,grid+claude,Davids,Sensodyne,-8.0,0.0
+toothpaste,Arm & Hammer,grid+google,Boka,Sensodyne,-11.4286,0.0
+toothpaste,Arm & Hammer,grid+openai,Boka,Sensodyne,-11.4286,0.0
+toothpaste,Arm & Hammer,openai+google,Aquafresh,Sensodyne,-22.7273,0.0
+toothpaste,Closys,grid+openai,Arm & Hammer,Sensodyne,1.4706,1.0
+toothpaste,Colgate,claude+google,Bite|Davids|huppy,Arm & Hammer|Crest|Sensodyne,4.1667,0.5556
+toothpaste,Colgate,claude+openai,Boka|Hello|Tom's of Maine,Arm & Hammer|Crest|Sensodyne,9.3333,0.6111
+toothpaste,Colgate,grid+claude,Boka|Davids|Pepsodent,Arm & Hammer|Crest|Sensodyne,11.4943,0.7778
+toothpaste,Colgate,grid+google,Bite|Boka|Davids,Arm & Hammer|Crest|Sensodyne,12.6984,0.8333
+toothpaste,Colgate,grid+openai,Boka|Davids|Hello,Arm & Hammer|Crest|Sensodyne,9.0909,0.7778
+toothpaste,Colgate,openai+google,Biotene|Boka|Closys,Arm & Hammer|Crest|Sensodyne,1.9608,0.4444
+toothpaste,Crest,claude+google,Bite|Davids,Arm & Hammer|Sensodyne,6.0,0.625
+toothpaste,Crest,claude+openai,Boka|Hello|Tom's of Maine,Arm & Hammer|Colgate|Sensodyne,2.2989,0.3889
+toothpaste,Crest,grid+claude,Boka|Davids|Pepsodent,Arm & Hammer|Colgate|Sensodyne,3.9216,0.6111
+toothpaste,Crest,grid+google,Bite|Boka|Davids,Arm & Hammer|Colgate|Sensodyne,15.873,0.9444
+toothpaste,Crest,grid+openai,Boka|Davids|Hello,Arm & Hammer|Colgate|Sensodyne,2.6667,0.4444
+toothpaste,Crest,openai+google,Boka|Closys,Arm & Hammer|Colgate,12.5,0.75
+toothpaste,Hello,grid+openai,Arm & Hammer,Sensodyne,-1.5152,0.0
+toothpaste,Parodontax,claude+google,Arm & Hammer,Sensodyne,5.3571,1.0
+toothpaste,Parodontax,grid+openai,Arm & Hammer,Sensodyne,4.918,1.0
+toothpaste,Pepsodent,grid+claude,Sensodyne,Arm & Hammer,9.2308,1.0
+toothpaste,Sensodyne,claude+google,Aquafresh,Arm & Hammer,11.1111,1.0
+toothpaste,Sensodyne,claude+openai,Aim,Arm & Hammer,-9.5238,0.0
+toothpaste,Sensodyne,grid+openai,Aim,Arm & Hammer,2.9412,1.0
+toothpaste,Sensodyne,openai+google,Aquafresh,Arm & Hammer,-7.6923,0.0
+toothpaste,Tom's of Maine,grid+openai,Arm & Hammer,Sensodyne,0.0,0.5

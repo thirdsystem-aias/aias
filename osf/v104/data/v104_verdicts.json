@@ -1,0 +1,68 @@
+{
+ "study": "v1.04",
+ "points": 0.02561630709085637,
+ "low": -0.03853962043260556,
+ "high": 0.0897722346143183,
+ "categories": 16,
+ "by_category": {
+  "airlines": -0.049569921241325386,
+  "chocolate": 0.04877398075152811,
+  "coffee": 0.186351125548298,
+  "cookware": 0.09685534907445813,
+  "dogfood": 0.11633479164432042,
+  "hotels": 0.09655885289672263,
+  "insurance": -0.21355099626491586,
+  "jackets": 0.20694572224344873,
+  "jeans": 0.08247725849028377,
+  "luggage": 0.040616341187238725,
+  "makeup": -0.015965393902036364,
+  "mattresses": -0.10671686587949855,
+  "running": -0.20476908553868606,
+  "shampoo": 0.05687752588286131,
+  "skincare": 0.04095963591781223,
+  "toothpaste": 0.027682592643192033
+ },
+ "word": "CAN'T TELL",
+ "only_which_ai": false,
+ "by_little": false,
+ "categories_left_out": [],
+ "beside": {
+  "brands_looked_at_a_split": 181.83333333333334,
+  "cases": 1091,
+  "cases_with_two_different_lists": 487,
+  "categories_where_the_own_list_is_ahead": 11,
+  "word_without_one_category": {},
+  "lists_differ": {
+   "mean": 0.4505858013191042,
+   "low": 0.39616067568823754,
+   "high": 0.5050109269499709
+  },
+  "swaps_won": {
+   "mean": 0.5402709260268426,
+   "low": 0.42409412678907366,
+   "high": 0.6564477252646115
+  },
+  "against_each_ais_own_leaderboard_points": {
+   "mean": 0.028203948914745064,
+   "low": -0.03409783571548839,
+   "high": 0.09050573354497851
+  },
+  "own_list_in_the_first_five_there": {
+   "mean": 0.7592724631014094,
+   "low": 0.6795213618929659,
+   "high": 0.8390235643098529
+  },
+  "leaderboard_in_the_first_five_there": {
+   "mean": 0.7275328170497295,
+   "low": 0.6378211544361674,
+   "high": 0.8172444796632916
+  },
+  "lists_of_five_points": {
+   "mean": 0.04905380519325718,
+   "low": 0.009495472465000966,
+   "high": 0.0886121379215134
+  }
+ },
+ "lock_commit": "754495058c36b076639ad3cddc50b0faf130cf00",
+ "v0.80_commit": "0761348aaa3f47ed99136dd6bcbc8b93a4313900"
+}
