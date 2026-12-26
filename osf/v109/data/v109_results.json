@@ -1,0 +1,6320 @@
+{
+ "blocks": {
+  "A": {
+   "airlines_nov_other_readings": {
+    "full": {
+     "best_seller": {
+      "by_share": 0.6419,
+      "by_share_part_of_mentions": 0.1663,
+      "gap_points": -14.1924,
+      "named_in": 0.5,
+      "part_of_mentions": 0.1295,
+      "sales_part": 0.2161
+     },
+     "exponent": 0.7385,
+     "mentions": 1668,
+     "names_an_answer": 3.8611,
+     "three_best_sellers": {
+      "by_share": 0.4907,
+      "gap_points": -8.8993,
+      "part_of_mentions": 0.4017,
+      "sales_part": 0.6156
+     },
+     "used": true
+    },
+    "short": {
+     "best_seller": {
+      "by_share": 0.8708,
+      "by_share_part_of_mentions": 0.1565,
+      "gap_points": -6.2915,
+      "named_in": 0.8079,
+      "part_of_mentions": 0.1452,
+      "sales_part": 0.2161
+     },
+     "exponent": 1.2674,
+     "mentions": 2403,
+     "names_an_answer": 5.5625,
+     "three_best_sellers": {
+      "by_share": 0.4646,
+      "gap_points": 0.0606,
+      "part_of_mentions": 0.4653,
+      "sales_part": 0.6156
+     },
+     "used": true
+    }
+   },
+   "average": null,
+   "by_group": {
+    "airlines_dec": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 9,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.18,
+       "three": 0.6197,
+       "top": 0.2113
+      },
+      "by_share": {
+       "index": 0.148,
+       "three": 0.5366,
+       "top": 0.1816
+      },
+      "sales": {
+       "index": 0.1732,
+       "three": 0.6257,
+       "top": 0.2197
+      }
+     },
+     "exponent": 1.1896,
+     "exponent_at_a_bound": false,
+     "label": "US airlines, answers of December 2026",
+     "mentions": 284,
+     "names_an_answer": 4.7333,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 16
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 6,
+      "brands_over_the_curve": 1,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.9927,
+      "reach_with_repeat": null,
+      "reach_with_repeat_on_the_curve": 0.8791,
+      "repeat_explained_by_the_curve": 0.9886,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 24.262,
+       "rank": 0.7087
+      },
+      "pairs_of_models": {
+       "moved_points": 7.3631,
+       "pairs": 3,
+       "rank": 0.9647
+      }
+     },
+     "study": "v0.73 answers, v0.40 passenger miles",
+     "three_best_sellers": {
+      "by_share": 0.5366,
+      "gap_points": -6.477,
+      "part_of_mentions": 0.4718,
+      "sales_part": 0.6257
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.9996,
+        2.1534
+       ],
+       "left_out": 9,
+       "three_gap_points": [
+        -8.84,
+        4.0776
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.1554,
+        1.2477
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -8.0844,
+        -4.8262
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.995,
+        1.5317
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -11.3789,
+        -0.8844
+       ]
+      }
+     }
+    },
+    "airlines_nov": {
+     "answers": 432,
+     "answers_naming_all": 8,
+     "answers_naming_none": 0,
+     "best_seller": {
+      "by_share": 0.8664,
+      "by_share_part_of_mentions": 0.1566,
+      "gap_points": -8.1724,
+      "named_in": 0.7847,
+      "part_of_mentions": 0.1418,
+      "sales_part": 0.2161
+     },
+     "brands": 10,
+     "brands_named": 10,
+     "concentration": {
+      "answers": {
+       "index": 0.1331,
+       "three": 0.4791,
+       "top": 0.1753
+      },
+      "by_share": {
+       "index": 0.1268,
+       "three": 0.4648,
+       "top": 0.1566
+      },
+      "sales": {
+       "index": 0.1691,
+       "three": 0.6156,
+       "top": 0.2161
+      }
+     },
+     "exponent": 1.2501,
+     "exponent_at_a_bound": false,
+     "label": "US airlines, answers of November 2026",
+     "mentions": 2390,
+     "names_an_answer": 5.5324,
+     "names_outside_the_list": null,
+     "rows": [
+      {
+       "answers_naming": 288,
+       "brand": "Alaska Airlines",
+       "by_share": 0.6597,
+       "named_in": 0.6667,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.0871
+      },
+      {
+       "answers_naming": 109,
+       "brand": "Allegiant Air",
+       "by_share": 0.2976,
+       "named_in": 0.2523,
+       "reach": 1.0,
+       "reach_curve": 0.9905,
+       "sales_part": 0.0217
+      },
+      {
+       "answers_naming": 339,
+       "brand": "American Airlines",
+       "by_share": 0.8664,
+       "named_in": 0.7847,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.2161
+      },
+      {
+       "answers_naming": 34,
+       "brand": "Breeze Airways",
+       "by_share": 0.1397,
+       "named_in": 0.0787,
+       "reach": 0.3333,
+       "reach_curve": 0.7306,
+       "sales_part": 0.0082
+      },
+      {
+       "answers_naming": 419,
+       "brand": "Delta Air Lines",
+       "by_share": 0.8552,
+       "named_in": 0.9699,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.2027
+      },
+      {
+       "answers_naming": 186,
+       "brand": "Frontier Airlines",
+       "by_share": 0.4427,
+       "named_in": 0.4306,
+       "reach": 1.0,
+       "reach_curve": 0.9999,
+       "sales_part": 0.0395
+      },
+      {
+       "answers_naming": 274,
+       "brand": "JetBlue",
+       "by_share": 0.4916,
+       "named_in": 0.6343,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.0474
+      },
+      {
+       "answers_naming": 379,
+       "brand": "Southwest Airlines",
+       "by_share": 0.827,
+       "named_in": 0.8773,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.1749
+      },
+      {
+       "answers_naming": 15,
+       "brand": "Sun Country Airlines",
+       "by_share": 0.1028,
+       "named_in": 0.0347,
+       "reach": 0.2593,
+       "reach_curve": 0.4319,
+       "sales_part": 0.0056
+      },
+      {
+       "answers_naming": 347,
+       "brand": "United Airlines",
+       "by_share": 0.8497,
+       "named_in": 0.8032,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.1968
+      }
+     ],
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       16,
+       16
+      ],
+      "brands_named": 10,
+      "brands_over_the_curve": 0,
+      "brands_under_the_curve": 2,
+      "reach_explained_by_the_curve": 0.7639,
+      "reach_with_repeat": 0.7044,
+      "reach_with_repeat_on_the_curve": 0.7218,
+      "repeat_explained_by_the_curve": 0.9755,
+      "runs": 27
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 8.3709,
+       "rank": 0.9152
+      },
+      "pairs_of_models": {
+       "moved_points": 10.0741,
+       "pairs": 36,
+       "rank": 0.9162
+      }
+     },
+     "study": "v0.40",
+     "three_best_sellers": {
+      "by_share": 0.4648,
+      "gap_points": -0.2436,
+      "part_of_mentions": 0.4623,
+      "sales_part": 0.6156
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "best_gap_points": null,
+       "exponent": [
+        1.1787,
+        1.375
+       ],
+       "left_out": 10,
+       "three_gap_points": [
+        -0.5069,
+        1.566
+       ]
+      },
+      "each_model": {
+       "best_gap_points": [
+        -9.5646,
+        -5.9616
+       ],
+       "exponent": [
+        1.2315,
+        1.2871
+       ],
+       "left_out": 9,
+       "three_gap_points": [
+        -0.6626,
+        0.2545
+       ]
+      },
+      "each_question": {
+       "best_gap_points": [
+        -9.964,
+        -5.1313
+       ],
+       "exponent": [
+        1.1922,
+        1.3973
+       ],
+       "left_out": 16,
+       "three_gap_points": [
+        -0.8089,
+        0.7665
+       ]
+      }
+     }
+    },
+    "banks_nov": {
+     "answers": 432,
+     "answers_naming_all": 0,
+     "answers_naming_none": 1,
+     "best_seller": {
+      "by_share": 0.7281,
+      "by_share_part_of_mentions": 0.1252,
+      "gap_points": 18.6208,
+      "named_in": 0.9144,
+      "part_of_mentions": 0.1572,
+      "sales_part": 0.1812
+     },
+     "brands": 25,
+     "brands_named": 21,
+     "concentration": {
+      "answers": {
+       "index": 0.1019,
+       "three": 0.4303,
+       "top": 0.1572
+      },
+      "by_share": {
+       "index": 0.0664,
+       "three": 0.3513,
+       "top": 0.1252
+      },
+      "sales": {
+       "index": 0.0935,
+       "three": 0.4709,
+       "top": 0.1812
+      }
+     },
+     "exponent": 1.1356,
+     "exponent_at_a_bound": false,
+     "label": "US banks, answers of November 2026",
+     "mentions": 2512,
+     "names_an_answer": 5.8148,
+     "names_outside_the_list": null,
+     "rows": [
+      {
+       "answers_naming": 330,
+       "brand": "Ally",
+       "by_share": 0.0991,
+       "named_in": 0.7639,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.0127
+      },
+      {
+       "answers_naming": 26,
+       "brand": "American Express",
+       "by_share": 0.108,
+       "named_in": 0.0602,
+       "reach": 0.7407,
+       "reach_curve": 0.6296,
+       "sales_part": 0.014
+      },
+      {
+       "answers_naming": 12,
+       "brand": "BMO",
+       "by_share": 0.1213,
+       "named_in": 0.0278,
+       "reach": 0.3333,
+       "reach_curve": 0.3628,
+       "sales_part": 0.0158
+      },
+      {
+       "answers_naming": 349,
+       "brand": "Bank of America",
+       "by_share": 0.6956,
+       "named_in": 0.8079,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.1624
+      },
+      {
+       "answers_naming": 337,
+       "brand": "Capital One",
+       "by_share": 0.2873,
+       "named_in": 0.7801,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.0417
+      },
+      {
+       "answers_naming": 96,
+       "brand": "Charles Schwab",
+       "by_share": 0.1586,
+       "named_in": 0.2222,
+       "reach": 0.8519,
+       "reach_curve": 0.9821,
+       "sales_part": 0.0211
+      },
+      {
+       "answers_naming": 395,
+       "brand": "Chase (JPMorgan Chase)",
+       "by_share": 0.7281,
+       "named_in": 0.9144,
+       "reach": 1.0,
+       "reach_curve": 1.0,
+       "sales_part": 0.1812
+      },
+      {
+       "answers_naming": 72,
+       "brand": "Citi",
+       "by_share": 0.442,
+       "named_in": 0.1667,
+       "reach": 0.7407,
+       "reach_curve": 0.9459,
+       "sales_part": 0.0733
+      },
+      {
+       "answers_naming": 27,
+       "brand": "Citizens",
+       "by_share": 0.1182,
+       "named_in": 0.0625,
+       "reach": 0.963,
+       "reach_curve": 0.6439,
+       "sales_part": 0.0154
+      },
+      {
+       "answers_naming": 23,
+       "brand": "Fifth Third",
+       "by_share": 0.1479,
+       "named_in": 0.0532,
+       "reach": 0.8519,
+       "reach_curve": 0.5833,
+       "sales_part": 0.0196
+      },
+      {
+       "answers_naming": 18,
+       "brand": "First Citizens",
+       "by_share": 0.1094,
+       "named_in": 0.0417,
+       "reach": 0.6296,
+       "reach_curve": 0.4939,
+       "sales_part": 0.0142
+      },
+      {
+       "answers_naming": 108,
+       "brand": "Goldman Sachs / Marcus",
+       "by_share": 0.2689,
+       "named_in": 0.25,
+       "reach": 1.0,
+       "reach_curve": 0.99,
+       "sales_part": 0.0385
+      },
+      {
+       "answers_naming": 0,
+       "brand": "HSBC",
+       "by_share": 0.0859,
+       "named_in": 0.0,
+       "reach": 0.0,
+       "reach_curve": 0.0,
+       "sales_part": 0.011
+      },
+      {
+       "answers_naming": 25,
+       "brand": "Huntington",
+       "by_share": 0.1404,
+       "named_in": 0.0579,
+       "reach": 0.8519,
+       "reach_curve": 0.6147,
+       "sales_part": 0.0185
+      },
+      {
+       "answers_naming": 17,
+       "brand": "KeyBank",
+       "by_share": 0.1002,
+       "named_in": 0.0394,
+       "reach": 0.2593,
+       "reach_curve": 0.4739,
+       "sales_part": 0.0129
+      },
+      {
+       "answers_naming": 18,
+       "brand": "M&T Bank",
+       "by_share": 0.1085,
+       "named_in": 0.0417,
+       "reach": 0.6667,
+       "reach_curve": 0.4939,
+       "sales_part": 0.014
+      },
+      {
+       "answers_naming": 0,
+       "brand": "Morgan Stanley",
+       "by_share": 0.2723,
+       "named_in": 0.0,
+       "reach": 0.0,
+       "reach_curve": 0.0,
+       "sales_part": 0.0391
+      },
+      {
+       "answers_naming": 126,
+       "brand": "PNC",
+       "by_share": 0.2612,
+       "named_in": 0.2917,
+       "reach": 0.963,
+       "reach_curve": 0.996,
+       "sales_part": 0.0372
+      },
+      {
+       "answers_naming": 0,
+       "brand": "Pinnacle",
+       "by_share": 0.0659,
+       "named_in": 0.0,
+       "reach": 0.0,
+       "reach_curve": 0.0,
+       "sales_part": 0.0083
+      },
+      {
+       "answers_naming": 33,
+       "brand": "Regions",
+       "by_share": 0.0841,
+       "named_in": 0.0764,
+       "reach": 1.0,
+       "reach_curve": 0.7196,
+       "sales_part": 0.0107
+      },
+      {
+       "answers_naming": 60,
+       "brand": "TD Bank",
+       "by_share": 0.1835,
+       "named_in": 0.1389,
+       "reach": 0.963,
+       "reach_curve": 0.9086,
+       "sales_part": 0.0248
+      },
+      {
+       "answers_naming": 40,
+       "brand": "Truist",
+       "by_share": 0.2427,
+       "named_in": 0.0926,
+       "reach": 1.0,
+       "reach_curve": 0.7887,
+       "sales_part": 0.0341
+      },
+      {
+       "answers_naming": 126,
+       "brand": "U.S. Bank",
+       "by_share": 0.2966,
+       "named_in": 0.2917,
+       "reach": 1.0,
+       "reach_curve": 0.996,
+       "sales_part": 0.0434
+      },
+      {
+       "answers_naming": 0,
+       "brand": "UBS",
+       "by_share": 0.0703,
+       "named_in": 0.0,
+       "reach": 0.0,
+       "reach_curve": 0.0,
+       "sales_part": 0.0089
+      },
+      {
+       "answers_naming": 274,
+       "brand": "Wells Fargo",
+       "by_share": 0.6188,
+       "named_in": 0.6343,
+       "reach": 0.9259,
+       "reach_curve": 1.0,
+       "sales_part": 0.1272
+      }
+     ],
+     "rows_not_counted": {
+      "a bare TD": 4
+     },
+     "runs_as_buyers": {
+      "answers_a_run": [
+       16,
+       16
+      ],
+      "brands_named": 21,
+      "brands_over_the_curve": 8,
+      "brands_under_the_curve": 3,
+      "reach_explained_by_the_curve": 0.8416,
+      "reach_with_repeat": 0.4256,
+      "reach_with_repeat_on_the_curve": 0.6866,
+      "repeat_explained_by_the_curve": 0.9908,
+      "runs": 27
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 21.3946,
+       "rank": 0.7926
+      },
+      "pairs_of_models": {
+       "moved_points": 19.2639,
+       "pairs": 36,
+       "rank": 0.8138
+      }
+     },
+     "study": "v0.40",
+     "three_best_sellers": {
+      "by_share": 0.3513,
+      "gap_points": 5.3992,
+      "part_of_mentions": 0.4053,
+      "sales_part": 0.4709
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "best_gap_points": null,
+       "exponent": [
+        1.0531,
+        1.492
+       ],
+       "left_out": 25,
+       "three_gap_points": [
+        -1.8758,
+        9.4175
+       ]
+      },
+      "each_model": {
+       "best_gap_points": [
+        17.3835,
+        19.9491
+       ],
+       "exponent": [
+        1.1092,
+        1.1799
+       ],
+       "left_out": 9,
+       "three_gap_points": [
+        4.7107,
+        6.2602
+       ]
+      },
+      "each_question": {
+       "best_gap_points": [
+        16.6838,
+        23.381
+       ],
+       "exponent": [
+        1.0933,
+        1.2336
+       ],
+       "left_out": 16,
+       "three_gap_points": [
+        4.1629,
+        7.5244
+       ]
+      }
+     }
+    }
+   },
+   "groups": 3,
+   "why": "fewer than 8 groups: the figures by group are printed and no average"
+  },
+  "B": {
+   "average": true,
+   "best_seller_by_share": 0.5786,
+   "best_seller_gap_points": {
+    "average": 14.645,
+    "below_zero": 11,
+    "groups": 39,
+    "highest": 55.7381,
+    "lowest": -37.2177,
+    "middle": 17.0624,
+    "quarter": -2.3924,
+    "three_quarters": 33.6345
+   },
+   "best_seller_named_in": 0.7251,
+   "best_seller_sales_part": 0.2837,
+   "by_group": {
+    "city_Albuquerque, New Mexico": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 2,
+     "brands": 10,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.2121,
+       "three": 0.7273,
+       "top": 0.303
+      },
+      "by_share": {
+       "index": 0.1499,
+       "three": 0.5739,
+       "top": 0.2319
+      },
+      "sales": {
+       "index": 0.1629,
+       "three": 0.607,
+       "top": 0.2523
+      }
+     },
+     "exponent": 0.6038,
+     "exponent_at_a_bound": false,
+     "label": "Albuquerque, New Mexico",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7874,
+     "mentions": 33,
+     "names_an_answer": 1.8333,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 21
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 65.4762,
+       "rank": 0.3044
+      },
+      "pairs_of_models": {
+       "moved_points": 49.359,
+       "pairs": 3,
+       "rank": 0.497
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5739,
+      "gap_points": -14.9651,
+      "part_of_mentions": 0.4242,
+      "sales_part": 0.607
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.4441,
+        1.2132
+       ],
+       "left_out": 10,
+       "three_gap_points": [
+        -29.7093,
+        -3.9045
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.2265,
+        0.9047
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -29.4368,
+        -4.6156
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        -0.6799,
+        1.5657
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -50.1815,
+        5.1585
+       ]
+      }
+     }
+    },
+    "city_Atlanta, Georgia": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 18,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.2996,
+       "three": 0.9318,
+       "top": 0.3409
+      },
+      "by_share": {
+       "index": 0.1317,
+       "three": 0.5648,
+       "top": 0.2108
+      },
+      "sales": {
+       "index": 0.1477,
+       "three": 0.6107,
+       "top": 0.237
+      }
+     },
+     "exponent": 1.7848,
+     "exponent_at_a_bound": false,
+     "label": "Atlanta, Georgia",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.8171,
+     "mentions": 44,
+     "names_an_answer": 2.4444,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 10
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 32.6797,
+       "rank": 0.8776
+      },
+      "pairs_of_models": {
+       "moved_points": 24.8039,
+       "pairs": 3,
+       "rank": 0.8977
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5648,
+      "gap_points": 9.4257,
+      "part_of_mentions": 0.6591,
+      "sales_part": 0.6107
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.6369,
+        2.6133
+       ],
+       "left_out": 18,
+       "three_gap_points": [
+        6.6549,
+        41.6511
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.6795,
+        1.9003
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        2.2793,
+        15.5637
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.3599,
+        2.2648
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -10.8795,
+        22.2105
+       ]
+      }
+     }
+    },
+    "city_Baltimore, Maryland": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 11,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.2737,
+       "three": 0.8269,
+       "top": 0.3269
+      },
+      "by_share": {
+       "index": 0.1583,
+       "three": 0.5903,
+       "top": 0.227
+      },
+      "sales": {
+       "index": 0.1734,
+       "three": 0.6344,
+       "top": 0.2627
+      }
+     },
+     "exponent": 0.6523,
+     "exponent_at_a_bound": false,
+     "label": "Baltimore, Maryland",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.9558,
+     "mentions": 52,
+     "names_an_answer": 2.8889,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 2
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 36.0,
+       "rank": 0.4532
+      },
+      "pairs_of_models": {
+       "moved_points": 4.5752,
+       "pairs": 3,
+       "rank": 0.9939
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5903,
+      "gap_points": -9.0321,
+      "part_of_mentions": 0.5,
+      "sales_part": 0.6344
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.4413,
+        2.1756
+       ],
+       "left_out": 11,
+       "three_gap_points": [
+        -16.3366,
+        15.833
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.6398,
+        0.6655
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -10.4109,
+        -7.5538
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.0757,
+        3.7888
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -27.2412,
+        7.8281
+       ]
+      }
+     }
+    },
+    "city_Boise, Idaho": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 9,
+     "brands_named": 3,
+     "concentration": {
+      "answers": {
+       "index": 0.4343,
+       "three": 1.0,
+       "top": 0.5294
+      },
+      "by_share": {
+       "index": 0.1983,
+       "three": 0.6952,
+       "top": 0.2949
+      },
+      "sales": {
+       "index": 0.2159,
+       "three": 0.7265,
+       "top": 0.325
+      }
+     },
+     "exponent": 1.0595,
+     "exponent_at_a_bound": false,
+     "label": "Boise, Idaho",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.6481,
+     "mentions": 34,
+     "names_an_answer": 1.8889,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 20
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 25.0,
+       "rank": 0.8609
+      },
+      "pairs_of_models": {
+       "moved_points": 16.6667,
+       "pairs": 3,
+       "rank": 0.907
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6952,
+      "gap_points": 21.658,
+      "part_of_mentions": 0.9118,
+      "sales_part": 0.7265
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.8354,
+        1.7459
+       ],
+       "left_out": 9,
+       "three_gap_points": [
+        1.7939,
+        26.0682
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.9525,
+        1.1925
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        18.8813,
+        25.9909
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.7305,
+        1.4939
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        11.8446,
+        30.381
+       ]
+      }
+     }
+    },
+    "city_Boston, Massachusetts": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 4,
+     "brands": 11,
+     "brands_named": 5,
+     "concentration": {
+      "answers": {
+       "index": 0.2637,
+       "three": 0.8438,
+       "top": 0.3438
+      },
+      "by_share": {
+       "index": 0.1982,
+       "three": 0.6942,
+       "top": 0.2864
+      },
+      "sales": {
+       "index": 0.2363,
+       "three": 0.7579,
+       "top": 0.3438
+      }
+     },
+     "exponent": 1.719,
+     "exponent_at_a_bound": false,
+     "label": "Boston, Massachusetts",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7186,
+     "mentions": 32,
+     "names_an_answer": 1.7778,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 22
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 33.3333,
+       "rank": 0.6154
+      },
+      "pairs_of_models": {
+       "moved_points": 28.0303,
+       "pairs": 3,
+       "rank": 0.6822
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6942,
+      "gap_points": 5.5754,
+      "part_of_mentions": 0.75,
+      "sales_part": 0.7579
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.6125,
+        2.3281
+       ],
+       "left_out": 11,
+       "three_gap_points": [
+        3.1693,
+        14.3599
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.5223,
+        2.0144
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -2.8339,
+        15.0374
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.7926,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -24.7335,
+        12.5697
+       ]
+      }
+     }
+    },
+    "city_Charleston, South Carolina": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 17,
+     "brands_named": 7,
+     "concentration": {
+      "answers": {
+       "index": 0.2027,
+       "three": 0.6923,
+       "top": 0.3269
+      },
+      "by_share": {
+       "index": 0.1225,
+       "three": 0.5058,
+       "top": 0.1865
+      },
+      "sales": {
+       "index": 0.133,
+       "three": 0.5418,
+       "top": 0.2076
+      }
+     },
+     "exponent": 0.9676,
+     "exponent_at_a_bound": false,
+     "label": "Charleston, South Carolina",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7861,
+     "mentions": 52,
+     "names_an_answer": 2.8889,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 2
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 51.5556,
+       "rank": 0.4202
+      },
+      "pairs_of_models": {
+       "moved_points": 31.0185,
+       "pairs": 3,
+       "rank": 0.6612
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5058,
+      "gap_points": 5.1871,
+      "part_of_mentions": 0.5577,
+      "sales_part": 0.5418
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.7646,
+        1.2334
+       ],
+       "left_out": 17,
+       "three_gap_points": [
+        -24.7483,
+        14.1501
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.8809,
+        1.0386
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -0.4281,
+        8.1598
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.5554,
+        1.7316
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -14.7485,
+        23.6459
+       ]
+      }
+     }
+    },
+    "city_Charlotte, North Carolina": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 19,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.2612,
+       "three": 0.8444,
+       "top": 0.3333
+      },
+      "by_share": {
+       "index": 0.1183,
+       "three": 0.5044,
+       "top": 0.2047
+      },
+      "sales": {
+       "index": 0.1336,
+       "three": 0.5487,
+       "top": 0.2349
+      }
+     },
+     "exponent": 2.0805,
+     "exponent_at_a_bound": false,
+     "label": "Charlotte, North Carolina",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.932,
+     "mentions": 45,
+     "names_an_answer": 2.5,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 9
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 38.8889,
+       "rank": 0.4766
+      },
+      "pairs_of_models": {
+       "moved_points": 20.7407,
+       "pairs": 3,
+       "rank": 0.8881
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5044,
+      "gap_points": 34.0086,
+      "part_of_mentions": 0.8444,
+      "sales_part": 0.5487
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.8674,
+        2.8645
+       ],
+       "left_out": 19,
+       "three_gap_points": [
+        21.9801,
+        40.9169
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.91,
+        2.2041
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        29.6255,
+        37.6927
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.292,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        9.8347,
+        50.1245
+       ]
+      }
+     }
+    },
+    "city_Chicago, Illinois": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 17,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.3378,
+       "three": 0.9091,
+       "top": 0.4091
+      },
+      "by_share": {
+       "index": 0.1336,
+       "three": 0.5102,
+       "top": 0.2741
+      },
+      "sales": {
+       "index": 0.1727,
+       "three": 0.5719,
+       "top": 0.3539
+      }
+     },
+     "exponent": 2.3505,
+     "exponent_at_a_bound": false,
+     "label": "Chicago, Illinois",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7208,
+     "mentions": 44,
+     "names_an_answer": 2.4444,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 10
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 33.3333,
+       "rank": 0.7505
+      },
+      "pairs_of_models": {
+       "moved_points": 16.1905,
+       "pairs": 3,
+       "rank": 0.8117
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5102,
+      "gap_points": 10.3467,
+      "part_of_mentions": 0.6136,
+      "sales_part": 0.5719
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        2.1309,
+        4.0
+       ],
+       "left_out": 17,
+       "three_gap_points": [
+        -9.7262,
+        41.4075
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        2.2547,
+        2.4021
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        9.0235,
+        11.0311
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        2.0036,
+        2.9028
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -0.4854,
+        17.1669
+       ]
+      }
+     }
+    },
+    "city_Cleveland, Ohio": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 12,
+     "brands_named": 5,
+     "concentration": {
+      "answers": {
+       "index": 0.2641,
+       "three": 0.8148,
+       "top": 0.3333
+      },
+      "by_share": {
+       "index": 0.1212,
+       "three": 0.4583,
+       "top": 0.1623
+      },
+      "sales": {
+       "index": 0.1258,
+       "three": 0.4823,
+       "top": 0.1738
+      }
+     },
+     "exponent": 4.0,
+     "exponent_at_a_bound": true,
+     "label": "Cleveland, Ohio",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7747,
+     "mentions": 54,
+     "names_an_answer": 3.0,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 0
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 7.4074,
+       "rank": 0.9913
+      },
+      "pairs_of_models": {
+       "moved_points": 25.9259,
+       "pairs": 3,
+       "rank": 0.7126
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.4583,
+      "gap_points": 35.6496,
+      "part_of_mentions": 0.8148,
+      "sales_part": 0.4823
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 12,
+       "three_gap_points": [
+        28.4935,
+        41.7888
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        3.9707,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        29.1681,
+        43.057
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        31.9459,
+        39.3533
+       ]
+      }
+     }
+    },
+    "city_Columbus, Georgia": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 8,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.2984,
+       "three": 0.86,
+       "top": 0.36
+      },
+      "by_share": {
+       "index": 0.24,
+       "three": 0.8281,
+       "top": 0.3203
+      },
+      "sales": {
+       "index": 0.3047,
+       "three": 0.8904,
+       "top": 0.4515
+      }
+     },
+     "exponent": 1.1842,
+     "exponent_at_a_bound": false,
+     "label": "Columbus, Georgia",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.9091,
+     "mentions": 50,
+     "names_an_answer": 2.7778,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 4
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 17.8744,
+       "rank": 0.9726
+      },
+      "pairs_of_models": {
+       "moved_points": 22.2222,
+       "pairs": 3,
+       "rank": 0.7667
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.8281,
+      "gap_points": 3.1933,
+      "part_of_mentions": 0.86,
+      "sales_part": 0.8904
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.0418,
+        4.0
+       ],
+       "left_out": 8,
+       "three_gap_points": [
+        -9.6608,
+        12.7547
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.964,
+        2.0879
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -3.2103,
+        13.676
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.0713,
+        1.3017
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -1.0167,
+        6.7797
+       ]
+      }
+     }
+    },
+    "city_Columbus, Ohio": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 9,
+     "brands_named": 3,
+     "concentration": {
+      "answers": {
+       "index": 0.3333,
+       "three": 1.0,
+       "top": 0.3333
+      },
+      "by_share": {
+       "index": 0.1735,
+       "three": 0.6442,
+       "top": 0.2389
+      },
+      "sales": {
+       "index": 0.1959,
+       "three": 0.7019,
+       "top": 0.2774
+      }
+     },
+     "exponent": 4.0,
+     "exponent_at_a_bound": true,
+     "label": "Columbus, Ohio",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.811,
+     "mentions": 54,
+     "names_an_answer": 3.0,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 0
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 0.0,
+       "rank": 1.0
+      },
+      "pairs_of_models": {
+       "moved_points": 0.0,
+       "pairs": 3,
+       "rank": 1.0
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6442,
+      "gap_points": 35.5835,
+      "part_of_mentions": 1.0,
+      "sales_part": 0.7019
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 9,
+       "three_gap_points": [
+        23.31,
+        35.5685
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        35.5835,
+        35.5835
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        35.5835,
+        35.5835
+       ]
+      }
+     }
+    },
+    "city_Denver, Colorado": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 18,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.3277,
+       "three": 0.9286,
+       "top": 0.4286
+      },
+      "by_share": {
+       "index": 0.1113,
+       "three": 0.4585,
+       "top": 0.155
+      },
+      "sales": {
+       "index": 0.1168,
+       "three": 0.481,
+       "top": 0.1631
+      }
+     },
+     "exponent": 4.0,
+     "exponent_at_a_bound": true,
+     "label": "Denver, Colorado",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7142,
+     "mentions": 42,
+     "names_an_answer": 2.3333,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 12
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 26.6667,
+       "rank": 0.8907
+      },
+      "pairs_of_models": {
+       "moved_points": 23.8095,
+       "pairs": 3,
+       "rank": 0.7825
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.4585,
+      "gap_points": 37.4874,
+      "part_of_mentions": 0.8333,
+      "sales_part": 0.481
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 18,
+       "three_gap_points": [
+        33.5554,
+        48.2271
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        29.1912,
+        42.5056
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        32.4804,
+        46.4999
+       ]
+      }
+     }
+    },
+    "city_Detroit, Michigan": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 8,
+     "brands_named": 3,
+     "concentration": {
+      "answers": {
+       "index": 0.3343,
+       "three": 1.0,
+       "top": 0.3462
+      },
+      "by_share": {
+       "index": 0.1773,
+       "three": 0.6306,
+       "top": 0.2546
+      },
+      "sales": {
+       "index": 0.2048,
+       "three": 0.6927,
+       "top": 0.3076
+      }
+     },
+     "exponent": 2.7024,
+     "exponent_at_a_bound": false,
+     "label": "Detroit, Michigan",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.9528,
+     "mentions": 52,
+     "names_an_answer": 2.8889,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 2
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 5.3333,
+       "rank": 0.9759
+      },
+      "pairs_of_models": {
+       "moved_points": 2.6144,
+       "pairs": 3,
+       "rank": 0.9839
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6306,
+      "gap_points": 2.3254,
+      "part_of_mentions": 0.6538,
+      "sales_part": 0.6927
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        2.3296,
+        4.0
+       ],
+       "left_out": 8,
+       "three_gap_points": [
+        -3.5371,
+        32.0045
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        2.4394,
+        2.8818
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        1.497,
+        2.7277
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        2.2467,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        0.6354,
+        3.8901
+       ]
+      }
+     }
+    },
+    "city_Grand Rapids, Michigan": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 8,
+     "brands_named": 3,
+     "concentration": {
+      "answers": {
+       "index": 0.3422,
+       "three": 1.0,
+       "top": 0.4
+      },
+      "by_share": {
+       "index": 0.2218,
+       "three": 0.7839,
+       "top": 0.3098
+      },
+      "sales": {
+       "index": 0.2683,
+       "three": 0.8446,
+       "top": 0.406
+      }
+     },
+     "exponent": 2.9284,
+     "exponent_at_a_bound": false,
+     "label": "Grand Rapids, Michigan",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.6036,
+     "mentions": 45,
+     "names_an_answer": 2.5,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 9
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 8.9286,
+       "rank": 0.9762
+      },
+      "pairs_of_models": {
+       "moved_points": 22.2222,
+       "pairs": 3,
+       "rank": 0.8251
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.7839,
+      "gap_points": 21.6095,
+      "part_of_mentions": 1.0,
+      "sales_part": 0.8446
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        2.4598,
+        4.0
+       ],
+       "left_out": 8,
+       "three_gap_points": [
+        14.6844,
+        21.0587
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        2.5871,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        20.9094,
+        22.6597
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        2.3598,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        21.5804,
+        21.6427
+       ]
+      }
+     }
+    },
+    "city_Houston, Texas": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 23,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.3052,
+       "three": 0.878,
+       "top": 0.439
+      },
+      "by_share": {
+       "index": 0.1659,
+       "three": 0.6618,
+       "top": 0.2966
+      },
+      "sales": {
+       "index": 0.2029,
+       "three": 0.7157,
+       "top": 0.3652
+      }
+     },
+     "exponent": 1.3758,
+     "exponent_at_a_bound": false,
+     "label": "Houston, Texas",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.6683,
+     "mentions": 41,
+     "names_an_answer": 2.2778,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 13
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 55.314,
+       "rank": 0.6467
+      },
+      "pairs_of_models": {
+       "moved_points": 16.0317,
+       "pairs": 3,
+       "rank": 0.9141
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6618,
+      "gap_points": 14.3119,
+      "part_of_mentions": 0.8049,
+      "sales_part": 0.7157
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.1631,
+        4.0
+       ],
+       "left_out": 23,
+       "three_gap_points": [
+        2.4702,
+        31.9031
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.3506,
+        1.4044
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        13.818,
+        15.1587
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.8784,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -12.2724,
+        35.117
+       ]
+      }
+     }
+    },
+    "city_Huntsville, Alabama": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 14,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.3061,
+       "three": 0.881,
+       "top": 0.4286
+      },
+      "by_share": {
+       "index": 0.1342,
+       "three": 0.5465,
+       "top": 0.2501
+      },
+      "sales": {
+       "index": 0.1535,
+       "three": 0.5882,
+       "top": 0.2957
+      }
+     },
+     "exponent": 0.8379,
+     "exponent_at_a_bound": false,
+     "label": "Huntsville, Alabama",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.7766,
+     "mentions": 42,
+     "names_an_answer": 2.3333,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 12
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 23.8095,
+       "rank": 0.6571
+      },
+      "pairs_of_models": {
+       "moved_points": 26.2821,
+       "pairs": 3,
+       "rank": 0.6672
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5465,
+      "gap_points": -11.7977,
+      "part_of_mentions": 0.4286,
+      "sales_part": 0.5882
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.1855,
+        1.4998
+       ],
+       "left_out": 14,
+       "three_gap_points": [
+        -40.26,
+        1.265
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.7011,
+        1.0727
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -14.131,
+        -7.5977
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.5903,
+        1.1644
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -11.7977,
+        -11.7977
+       ]
+      }
+     }
+    },
+    "city_Indianapolis, Indiana": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 10,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.2766,
+       "three": 0.8491,
+       "top": 0.3396
+      },
+      "by_share": {
+       "index": 0.1382,
+       "three": 0.5388,
+       "top": 0.2305
+      },
+      "sales": {
+       "index": 0.158,
+       "three": 0.591,
+       "top": 0.2837
+      }
+     },
+     "exponent": 2.8744,
+     "exponent_at_a_bound": false,
+     "label": "Indianapolis, Indiana",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.8107,
+     "mentions": 53,
+     "names_an_answer": 2.9444,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 1
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 22.0798,
+       "rank": 0.9807
+      },
+      "pairs_of_models": {
+       "moved_points": 16.4488,
+       "pairs": 3,
+       "rank": 0.9871
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5388,
+      "gap_points": 14.0426,
+      "part_of_mentions": 0.6792,
+      "sales_part": 0.591
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        2.6285,
+        4.0
+       ],
+       "left_out": 10,
+       "three_gap_points": [
+        9.6696,
+        45.0739
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        2.7215,
+        3.2231
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        11.7782,
+        15.6679
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        2.6747,
+        3.1073
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        11.3933,
+        16.5938
+       ]
+      }
+     }
+    },
+    "city_Jacksonville, Florida": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 17,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.2541,
+       "three": 0.8182,
+       "top": 0.3409
+      },
+      "by_share": {
+       "index": 0.127,
+       "three": 0.5529,
+       "top": 0.2195
+      },
+      "sales": {
+       "index": 0.1432,
+       "three": 0.5977,
+       "top": 0.2509
+      }
+     },
+     "exponent": 1.2472,
+     "exponent_at_a_bound": false,
+     "label": "Jacksonville, Florida",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7367,
+     "mentions": 44,
+     "names_an_answer": 2.4444,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 10
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 40.4211,
+       "rank": 0.6931
+      },
+      "pairs_of_models": {
+       "moved_points": 30.5556,
+       "pairs": 3,
+       "rank": 0.7552
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5529,
+      "gap_points": -0.7476,
+      "part_of_mentions": 0.5455,
+      "sales_part": 0.5977
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.0476,
+        1.7035
+       ],
+       "left_out": 17,
+       "three_gap_points": [
+        -21.5277,
+        21.5982
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.0795,
+        1.422
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -7.9399,
+        5.1479
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.7566,
+        1.9376
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -24.7061,
+        17.4608
+       ]
+      }
+     }
+    },
+    "city_Las Vegas, Nevada": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 15,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.329,
+       "three": 0.9512,
+       "top": 0.439
+      },
+      "by_share": {
+       "index": 0.2023,
+       "three": 0.7405,
+       "top": 0.2772
+      },
+      "sales": {
+       "index": 0.227,
+       "three": 0.7913,
+       "top": 0.3226
+      }
+     },
+     "exponent": 1.9718,
+     "exponent_at_a_bound": false,
+     "label": "Las Vegas, Nevada",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7445,
+     "mentions": 41,
+     "names_an_answer": 2.2778,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 13
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 45.2381,
+       "rank": 0.6342
+      },
+      "pairs_of_models": {
+       "moved_points": 13.0159,
+       "pairs": 3,
+       "rank": 0.9307
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.7405,
+      "gap_points": 21.0769,
+      "part_of_mentions": 0.9512,
+      "sales_part": 0.7913
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.8173,
+        2.982
+       ],
+       "left_out": 15,
+       "three_gap_points": [
+        16.572,
+        20.9157
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.8308,
+        2.357
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        18.6563,
+        25.721
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.2226,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        9.0734,
+        27.301
+       ]
+      }
+     }
+    },
+    "city_Los Angeles, California": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 21,
+     "brands_named": 3,
+     "concentration": {
+      "answers": {
+       "index": 0.375,
+       "three": 1.0,
+       "top": 0.5
+      },
+      "by_share": {
+       "index": 0.144,
+       "three": 0.603,
+       "top": 0.2415
+      },
+      "sales": {
+       "index": 0.1638,
+       "three": 0.6507,
+       "top": 0.2784
+      }
+     },
+     "exponent": 4.0,
+     "exponent_at_a_bound": true,
+     "label": "Los Angeles, California",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.8468,
+     "mentions": 36,
+     "names_an_answer": 2.0,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 18
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 66.6667,
+       "rank": 0.5477
+      },
+      "pairs_of_models": {
+       "moved_points": 0.0,
+       "pairs": 3,
+       "rank": 1.0
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.603,
+      "gap_points": 39.6951,
+      "part_of_mentions": 1.0,
+      "sales_part": 0.6507
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 21,
+       "three_gap_points": [
+        35.0691,
+        41.5532
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        39.6951,
+        39.6951
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        34.9282,
+        41.2841
+       ]
+      }
+     }
+    },
+    "city_Louisville, Kentucky": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 10,
+     "brands_named": 3,
+     "concentration": {
+      "answers": {
+       "index": 0.3609,
+       "three": 1.0,
+       "top": 0.4359
+      },
+      "by_share": {
+       "index": 0.1883,
+       "three": 0.6687,
+       "top": 0.2802
+      },
+      "sales": {
+       "index": 0.207,
+       "three": 0.7071,
+       "top": 0.3268
+      }
+     },
+     "exponent": 4.0,
+     "exponent_at_a_bound": true,
+     "label": "Louisville, Kentucky",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.6487,
+     "mentions": 39,
+     "names_an_answer": 2.1667,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 15
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 11.4973,
+       "rank": 0.9954
+      },
+      "pairs_of_models": {
+       "moved_points": 17.4688,
+       "pairs": 3,
+       "rank": 0.9601
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6687,
+      "gap_points": 33.131,
+      "part_of_mentions": 1.0,
+      "sales_part": 0.7071
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        3.4672,
+        4.0
+       ],
+       "left_out": 10,
+       "three_gap_points": [
+        23.2837,
+        33.0947
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        3.5245,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        31.9423,
+        33.7228
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        2.7562,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        32.5294,
+        33.5958
+       ]
+      }
+     }
+    },
+    "city_Memphis, Tennessee": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 11,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.27,
+       "three": 0.8269,
+       "top": 0.3462
+      },
+      "by_share": {
+       "index": 0.1497,
+       "three": 0.5808,
+       "top": 0.2275
+      },
+      "sales": {
+       "index": 0.1731,
+       "three": 0.6395,
+       "top": 0.2647
+      }
+     },
+     "exponent": 1.7343,
+     "exponent_at_a_bound": false,
+     "label": "Memphis, Tennessee",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.6956,
+     "mentions": 52,
+     "names_an_answer": 2.8889,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 2
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 25.3333,
+       "rank": 0.7572
+      },
+      "pairs_of_models": {
+       "moved_points": 22.4401,
+       "pairs": 3,
+       "rank": 0.6646
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5808,
+      "gap_points": 24.6129,
+      "part_of_mentions": 0.8269,
+      "sales_part": 0.6395
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.4724,
+        3.9136
+       ],
+       "left_out": 11,
+       "three_gap_points": [
+        12.8118,
+        30.2463
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.448,
+        2.0313
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        19.1301,
+        32.9596
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.1358,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        17.6403,
+        31.0689
+       ]
+      }
+     }
+    },
+    "city_Miami, Florida": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 20,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.3337,
+       "three": 0.9535,
+       "top": 0.4186
+      },
+      "by_share": {
+       "index": 0.1281,
+       "three": 0.543,
+       "top": 0.2074
+      },
+      "sales": {
+       "index": 0.1421,
+       "three": 0.5839,
+       "top": 0.2321
+      }
+     },
+     "exponent": 4.0,
+     "exponent_at_a_bound": true,
+     "label": "Miami, Florida",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.701,
+     "mentions": 43,
+     "names_an_answer": 2.3889,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 11
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 29.6296,
+       "rank": 0.857
+      },
+      "pairs_of_models": {
+       "moved_points": 12.8205,
+       "pairs": 3,
+       "rank": 0.9155
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.543,
+      "gap_points": 41.0476,
+      "part_of_mentions": 0.9535,
+      "sales_part": 0.5839
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        3.4902,
+        4.0
+       ],
+       "left_out": 20,
+       "three_gap_points": [
+        32.9836,
+        42.6981
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        3.4313,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        38.876,
+        45.5171
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        37.7849,
+        42.9811
+       ]
+      }
+     }
+    },
+    "city_Milwaukee, Wisconsin": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 11,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.2581,
+       "three": 0.7885,
+       "top": 0.3269
+      },
+      "by_share": {
+       "index": 0.1465,
+       "three": 0.5495,
+       "top": 0.2028
+      },
+      "sales": {
+       "index": 0.1567,
+       "three": 0.5829,
+       "top": 0.2252
+      }
+     },
+     "exponent": 4.0,
+     "exponent_at_a_bound": true,
+     "label": "Milwaukee, Wisconsin",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7426,
+     "mentions": 52,
+     "names_an_answer": 2.8889,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 2
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 26.6667,
+       "rank": 0.9233
+      },
+      "pairs_of_models": {
+       "moved_points": 22.2222,
+       "pairs": 3,
+       "rank": 0.9519
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5495,
+      "gap_points": 21.9727,
+      "part_of_mentions": 0.7692,
+      "sales_part": 0.5829
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 11,
+       "three_gap_points": [
+        16.9947,
+        34.8953
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        15.5606,
+        28.5289
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        3.7927,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        12.8921,
+        30.3808
+       ]
+      }
+     }
+    },
+    "city_Minneapolis, Minnesota": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 10,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.3156,
+       "three": 0.9333,
+       "top": 0.4
+      },
+      "by_share": {
+       "index": 0.1831,
+       "three": 0.6564,
+       "top": 0.296
+      },
+      "sales": {
+       "index": 0.2375,
+       "three": 0.7358,
+       "top": 0.3911
+      }
+     },
+     "exponent": 1.3466,
+     "exponent_at_a_bound": false,
+     "label": "Minneapolis, Minnesota",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.6486,
+     "mentions": 45,
+     "names_an_answer": 2.5,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 9
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 33.3333,
+       "rank": 0.6076
+      },
+      "pairs_of_models": {
+       "moved_points": 18.8889,
+       "pairs": 3,
+       "rank": 0.9127
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6564,
+      "gap_points": 27.6949,
+      "part_of_mentions": 0.9333,
+      "sales_part": 0.7358
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.0665,
+        2.9856
+       ],
+       "left_out": 10,
+       "three_gap_points": [
+        13.9309,
+        31.8238
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.1532,
+        1.8093
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        24.7602,
+        33.4778
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.7245,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        15.7065,
+        35.6871
+       ]
+      }
+     }
+    },
+    "city_Nashville, Tennessee": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 19,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.2064,
+       "three": 0.72,
+       "top": 0.28
+      },
+      "by_share": {
+       "index": 0.0937,
+       "three": 0.4046,
+       "top": 0.1552
+      },
+      "sales": {
+       "index": 0.0994,
+       "three": 0.4285,
+       "top": 0.1699
+      }
+     },
+     "exponent": 1.1964,
+     "exponent_at_a_bound": false,
+     "label": "Nashville, Tennessee",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.8334,
+     "mentions": 50,
+     "names_an_answer": 2.7778,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 4
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 35.5878,
+       "rank": 0.8638
+      },
+      "pairs_of_models": {
+       "moved_points": 35.207,
+       "pairs": 3,
+       "rank": 0.7413
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.4046,
+      "gap_points": -14.4648,
+      "part_of_mentions": 0.26,
+      "sales_part": 0.4285
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.074,
+        1.7016
+       ],
+       "left_out": 19,
+       "three_gap_points": [
+        -17.5253,
+        2.7998
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.1713,
+        1.2273
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -15.5527,
+        -13.1928
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.7418,
+        1.8569
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -31.9526,
+        0.4322
+       ]
+      }
+     }
+    },
+    "city_New York City, New York": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 19,
+     "brands_named": 5,
+     "concentration": {
+      "answers": {
+       "index": 0.2422,
+       "three": 0.75,
+       "top": 0.375
+      },
+      "by_share": {
+       "index": 0.1572,
+       "three": 0.6097,
+       "top": 0.2959
+      },
+      "sales": {
+       "index": 0.2254,
+       "three": 0.6965,
+       "top": 0.4139
+      }
+     },
+     "exponent": 1.5101,
+     "exponent_at_a_bound": false,
+     "label": "New York City, New York",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.8009,
+     "mentions": 48,
+     "names_an_answer": 2.6667,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 6
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 55.5556,
+       "rank": 0.45
+      },
+      "pairs_of_models": {
+       "moved_points": 17.7778,
+       "pairs": 3,
+       "rank": 0.8266
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6097,
+      "gap_points": 7.7767,
+      "part_of_mentions": 0.6875,
+      "sales_part": 0.6965
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.4111,
+        2.7369
+       ],
+       "left_out": 19,
+       "three_gap_points": [
+        4.9654,
+        20.3375
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.4796,
+        1.5456
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        3.0154,
+        12.1064
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.0522,
+        3.0546
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -5.4916,
+        18.0965
+       ]
+      }
+     }
+    },
+    "city_Newark, New Jersey": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 13,
+     "brands_named": 5,
+     "concentration": {
+      "answers": {
+       "index": 0.256,
+       "three": 0.8113,
+       "top": 0.3396
+      },
+      "by_share": {
+       "index": 0.1009,
+       "three": 0.3957,
+       "top": 0.1503
+      },
+      "sales": {
+       "index": 0.1045,
+       "three": 0.4147,
+       "top": 0.1626
+      }
+     },
+     "exponent": 1.6017,
+     "exponent_at_a_bound": false,
+     "label": "Newark, New Jersey",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.8488,
+     "mentions": 53,
+     "names_an_answer": 2.9444,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 1
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 33.3333,
+       "rank": 0.616
+      },
+      "pairs_of_models": {
+       "moved_points": 10.0218,
+       "pairs": 3,
+       "rank": 0.946
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.3957,
+      "gap_points": 11.3759,
+      "part_of_mentions": 0.5094,
+      "sales_part": 0.4147
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.8897,
+        4.0
+       ],
+       "left_out": 13,
+       "three_gap_points": [
+        -16.8503,
+        27.9233
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.5117,
+        1.7389
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        10.4705,
+        11.8415
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.6323,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -4.9916,
+        27.1372
+       ]
+      }
+     }
+    },
+    "city_Philadelphia, Pennsylvania": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 12,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.311,
+       "three": 0.9348,
+       "top": 0.3913
+      },
+      "by_share": {
+       "index": 0.1375,
+       "three": 0.5436,
+       "top": 0.1882
+      },
+      "sales": {
+       "index": 0.1465,
+       "three": 0.5773,
+       "top": 0.2025
+      }
+     },
+     "exponent": 2.0266,
+     "exponent_at_a_bound": false,
+     "label": "Philadelphia, Pennsylvania",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.8228,
+     "mentions": 46,
+     "names_an_answer": 2.5556,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 8
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 29.8246,
+       "rank": 0.8292
+      },
+      "pairs_of_models": {
+       "moved_points": 14.6439,
+       "pairs": 3,
+       "rank": 0.9321
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5436,
+      "gap_points": 6.5076,
+      "part_of_mentions": 0.6087,
+      "sales_part": 0.5773
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.6349,
+        3.1116
+       ],
+       "left_out": 12,
+       "three_gap_points": [
+        1.0701,
+        32.7095
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.7935,
+        2.4176
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        3.3671,
+        9.5782
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.2796,
+        3.4747
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -2.4942,
+        12.8422
+       ]
+      }
+     }
+    },
+    "city_Phoenix, Arizona": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 17,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.2789,
+       "three": 0.8636,
+       "top": 0.4091
+      },
+      "by_share": {
+       "index": 0.1704,
+       "three": 0.6795,
+       "top": 0.2656
+      },
+      "sales": {
+       "index": 0.2026,
+       "three": 0.7424,
+       "top": 0.3222
+      }
+     },
+     "exponent": 1.7928,
+     "exponent_at_a_bound": false,
+     "label": "Phoenix, Arizona",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.8371,
+     "mentions": 44,
+     "names_an_answer": 2.4444,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 10
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 54.902,
+       "rank": 0.4303
+      },
+      "pairs_of_models": {
+       "moved_points": 23.0392,
+       "pairs": 3,
+       "rank": 0.7962
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6795,
+      "gap_points": 18.4155,
+      "part_of_mentions": 0.8636,
+      "sales_part": 0.7424
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.6083,
+        2.2414
+       ],
+       "left_out": 17,
+       "three_gap_points": [
+        15.2005,
+        20.7901
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.5584,
+        1.9834
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        13.5958,
+        21.7076
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.1637,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -4.9119,
+        33.1031
+       ]
+      }
+     }
+    },
+    "city_Pittsburgh, Pennsylvania": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 9,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.4308,
+       "three": 0.9706,
+       "top": 0.5294
+      },
+      "by_share": {
+       "index": 0.2309,
+       "three": 0.742,
+       "top": 0.3868
+      },
+      "sales": {
+       "index": 0.2895,
+       "three": 0.7871,
+       "top": 0.4788
+      }
+     },
+     "exponent": 3.5578,
+     "exponent_at_a_bound": false,
+     "label": "Pittsburgh, Pennsylvania",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.7229,
+     "mentions": 34,
+     "names_an_answer": 1.8889,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 20
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 25.0,
+       "rank": 0.7937
+      },
+      "pairs_of_models": {
+       "moved_points": 18.8889,
+       "pairs": 3,
+       "rank": 0.8112
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.742,
+      "gap_points": 19.922,
+      "part_of_mentions": 0.9412,
+      "sales_part": 0.7871
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        2.8706,
+        4.0
+       ],
+       "left_out": 9,
+       "three_gap_points": [
+        9.5444,
+        19.9029
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        2.7831,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        16.5595,
+        25.6504
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        2.3564,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        12.9868,
+        26.0866
+       ]
+      }
+     }
+    },
+    "city_Portland, Oregon": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 9,
+     "brands_named": 5,
+     "concentration": {
+      "answers": {
+       "index": 0.2955,
+       "three": 0.9091,
+       "top": 0.3636
+      },
+      "by_share": {
+       "index": 0.1555,
+       "three": 0.573,
+       "top": 0.2149
+      },
+      "sales": {
+       "index": 0.1641,
+       "three": 0.605,
+       "top": 0.2376
+      }
+     },
+     "exponent": 1.5551,
+     "exponent_at_a_bound": false,
+     "label": "Portland, Oregon",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.8934,
+     "mentions": 44,
+     "names_an_answer": 2.4444,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 10
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 16.4211,
+       "rank": 0.8141
+      },
+      "pairs_of_models": {
+       "moved_points": 30.7407,
+       "pairs": 3,
+       "rank": 0.8165
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.573,
+      "gap_points": 13.1529,
+      "part_of_mentions": 0.7045,
+      "sales_part": 0.605
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.1049,
+        2.3232
+       ],
+       "left_out": 9,
+       "three_gap_points": [
+        -2.3399,
+        24.218
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.2699,
+        1.8893
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        7.8003,
+        17.63
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.1303,
+        2.0776
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        10.7147,
+        15.0059
+       ]
+      }
+     }
+    },
+    "city_Raleigh, North Carolina": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 16,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.2205,
+       "three": 0.7447,
+       "top": 0.3404
+      },
+      "by_share": {
+       "index": 0.1323,
+       "three": 0.5259,
+       "top": 0.206
+      },
+      "sales": {
+       "index": 0.144,
+       "three": 0.5611,
+       "top": 0.2332
+      }
+     },
+     "exponent": 1.5398,
+     "exponent_at_a_bound": false,
+     "label": "Raleigh, North Carolina",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.8026,
+     "mentions": 47,
+     "names_an_answer": 2.6111,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 7
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 45.3704,
+       "rank": 0.6877
+      },
+      "pairs_of_models": {
+       "moved_points": 34.6561,
+       "pairs": 3,
+       "rank": 0.7367
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.5259,
+      "gap_points": 13.3687,
+      "part_of_mentions": 0.6596,
+      "sales_part": 0.5611
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.4152,
+        2.0678
+       ],
+       "left_out": 16,
+       "three_gap_points": [
+        10.8031,
+        24.9567
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.4024,
+        1.8195
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        2.1471,
+        26.4494
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.9786,
+        2.638
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        1.8193,
+        21.9239
+       ]
+      }
+     }
+    },
+    "city_Richmond, Virginia": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 3,
+     "brands": 8,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.3785,
+       "three": 0.9167,
+       "top": 0.5417
+      },
+      "by_share": {
+       "index": 0.2614,
+       "three": 0.8577,
+       "top": 0.3199
+      },
+      "sales": {
+       "index": 0.2721,
+       "three": 0.8734,
+       "top": 0.333
+      }
+     },
+     "exponent": 1.0066,
+     "exponent_at_a_bound": false,
+     "label": "Richmond, Virginia",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.6673,
+     "mentions": 24,
+     "names_an_answer": 1.3333,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 30
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 50.0,
+       "rank": 0.375
+      },
+      "pairs_of_models": {
+       "moved_points": 38.0952,
+       "pairs": 3,
+       "rank": 0.5324
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.8577,
+      "gap_points": 5.8986,
+      "part_of_mentions": 0.9167,
+      "sales_part": 0.8734
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.6751,
+        2.0939
+       ],
+       "left_out": 8,
+       "three_gap_points": [
+        -11.3409,
+        13.0416
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.8455,
+        1.1794
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        1.7319,
+        8.257
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.3726,
+        1.8904
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -20.6749,
+        14.7564
+       ]
+      }
+     }
+    },
+    "city_San Diego, California": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 18,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.315,
+       "three": 0.9,
+       "top": 0.45
+      },
+      "by_share": {
+       "index": 0.1838,
+       "three": 0.6774,
+       "top": 0.262
+      },
+      "sales": {
+       "index": 0.204,
+       "three": 0.7221,
+       "top": 0.3033
+      }
+     },
+     "exponent": 2.5164,
+     "exponent_at_a_bound": false,
+     "label": "San Diego, California",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.8447,
+     "mentions": 40,
+     "names_an_answer": 2.2222,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 14
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 31.8681,
+       "rank": 0.8877
+      },
+      "pairs_of_models": {
+       "moved_points": 31.016,
+       "pairs": 3,
+       "rank": 0.771
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6774,
+      "gap_points": 12.2615,
+      "part_of_mentions": 0.8,
+      "sales_part": 0.7221
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.8583,
+        4.0
+       ],
+       "left_out": 18,
+       "three_gap_points": [
+        9.5484,
+        22.5273
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.9881,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        5.0374,
+        22.9827
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        2.2118,
+        3.3309
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        9.1247,
+        13.9505
+       ]
+      }
+     }
+    },
+    "city_Seattle, Washington": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 15,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.3382,
+       "three": 0.9189,
+       "top": 0.4865
+      },
+      "by_share": {
+       "index": 0.159,
+       "three": 0.611,
+       "top": 0.2523
+      },
+      "sales": {
+       "index": 0.1778,
+       "three": 0.6532,
+       "top": 0.2852
+      }
+     },
+     "exponent": 1.7581,
+     "exponent_at_a_bound": false,
+     "label": "Seattle, Washington",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.882,
+     "mentions": 37,
+     "names_an_answer": 2.0556,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 17
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 54.8077,
+       "rank": 0.6369
+      },
+      "pairs_of_models": {
+       "moved_points": 18.3333,
+       "pairs": 3,
+       "rank": 0.923
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.611,
+      "gap_points": 6.4641,
+      "part_of_mentions": 0.6757,
+      "sales_part": 0.6532
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.3229,
+        2.5877
+       ],
+       "left_out": 15,
+       "three_gap_points": [
+        2.3461,
+        26.6367
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.512,
+        1.9947
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        2.6068,
+        11.0842
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.2312,
+        2.4598
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        5.6842,
+        6.8865
+       ]
+      }
+     }
+    },
+    "city_Trenton, New Jersey": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 11,
+     "brands_named": 5,
+     "concentration": {
+      "answers": {
+       "index": 0.2836,
+       "three": 0.8367,
+       "top": 0.3673
+      },
+      "by_share": {
+       "index": 0.1593,
+       "three": 0.609,
+       "top": 0.2323
+      },
+      "sales": {
+       "index": 0.1747,
+       "three": 0.6563,
+       "top": 0.2698
+      }
+     },
+     "exponent": 1.213,
+     "exponent_at_a_bound": false,
+     "label": "Trenton, New Jersey",
+     "largest_bank_surely_listed": true,
+     "list_part_of_deposits": 0.7883,
+     "mentions": 49,
+     "names_an_answer": 2.7222,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 5
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 28.7879,
+       "rank": 0.7401
+      },
+      "pairs_of_models": {
+       "moved_points": 18.8889,
+       "pairs": 3,
+       "rank": 0.8143
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.609,
+      "gap_points": -5.8025,
+      "part_of_mentions": 0.551,
+      "sales_part": 0.6563
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.0086,
+        1.789
+       ],
+       "left_out": 11,
+       "three_gap_points": [
+        -10.0128,
+        27.4051
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.151,
+        1.2627
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -6.3298,
+        -4.9028
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.91,
+        1.6332
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -20.5534,
+        6.2168
+       ]
+      }
+     }
+    },
+    "city_Washington, DC": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 14,
+     "brands_named": 4,
+     "concentration": {
+      "answers": {
+       "index": 0.2851,
+       "three": 0.8182,
+       "top": 0.4091
+      },
+      "by_share": {
+       "index": 0.1201,
+       "three": 0.4799,
+       "top": 0.1748
+      },
+      "sales": {
+       "index": 0.1262,
+       "three": 0.5064,
+       "top": 0.1891
+      }
+     },
+     "exponent": 0.5747,
+     "exponent_at_a_bound": false,
+     "label": "Washington, DC",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.7734,
+     "mentions": 44,
+     "names_an_answer": 2.4444,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 10
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 30.5011,
+       "rank": 0.9724
+      },
+      "pairs_of_models": {
+       "moved_points": 19.8413,
+       "pairs": 3,
+       "rank": 0.9816
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.4799,
+      "gap_points": -11.6292,
+      "part_of_mentions": 0.3636,
+      "sales_part": 0.5064
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.5032,
+        0.8957
+       ],
+       "left_out": 14,
+       "three_gap_points": [
+        -31.8527,
+        9.24
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.5434,
+        0.6373
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -13.6731,
+        -7.8732
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.3735,
+        0.7743
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        -31.0239,
+        0.5822
+       ]
+      }
+     }
+    },
+    "city_Wilmington, Delaware": {
+     "answers": 18,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 9,
+     "brands_named": 3,
+     "concentration": {
+      "answers": {
+       "index": 0.4022,
+       "three": 1.0,
+       "top": 0.5
+      },
+      "by_share": {
+       "index": 0.1628,
+       "three": 0.6045,
+       "top": 0.222
+      },
+      "sales": {
+       "index": 0.1674,
+       "three": 0.6199,
+       "top": 0.2304
+      }
+     },
+     "exponent": 4.0,
+     "exponent_at_a_bound": true,
+     "label": "Wilmington, Delaware",
+     "largest_bank_surely_listed": false,
+     "list_part_of_deposits": 0.668,
+     "mentions": 30,
+     "names_an_answer": 1.6667,
+     "names_outside_the_list": {
+      "names": 54,
+      "outside_the_list": 24
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 2 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 19.4444,
+       "rank": 0.9941
+      },
+      "pairs_of_models": {
+       "moved_points": 38.8889,
+       "pairs": 3,
+       "rank": 0.811
+      }
+     },
+     "study": "v0.71",
+     "three_best_sellers": {
+      "by_share": 0.6045,
+      "gap_points": 39.5525,
+      "part_of_mentions": 1.0,
+      "sales_part": 0.6199
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 9,
+       "three_gap_points": [
+        30.0704,
+        39.421
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        39.2962,
+        39.6624
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        4.0,
+        4.0
+       ],
+       "left_out": 2,
+       "three_gap_points": [
+        38.9759,
+        39.937
+       ]
+      }
+     }
+    }
+   },
+   "cities_where_the_largest_bank_is_surely_listed": {
+    "average": true,
+    "best_seller_by_share": 0.6373,
+    "best_seller_gap_points": {
+     "average": 18.2107,
+     "below_zero": 4,
+     "groups": 16,
+     "highest": 51.7062,
+     "lowest": -29.915,
+     "middle": 24.0163,
+     "quarter": 6.8969,
+     "three_quarters": 35.396
+    },
+    "best_seller_named_in": 0.8194,
+    "best_seller_sales_part": 0.3087,
+    "concentration": {
+     "answers": {
+      "index": 0.3089,
+      "three": 0.8964,
+      "top": 0.3931
+     },
+     "by_share": {
+      "index": 0.1645,
+      "three": 0.622,
+      "top": 0.2555
+     },
+     "sales": {
+      "index": 0.1921,
+      "three": 0.6732,
+      "top": 0.3087
+     }
+    },
+    "exponent": {
+     "at_a_bound": false,
+     "together": 1.6498,
+     "without_each_group": [
+      1.5834,
+      1.8011
+     ]
+    },
+    "exponent_by_group": {
+     "highest": 4.0,
+     "lowest": 0.6523,
+     "middle": 1.7888,
+     "quarter": 1.4358,
+     "three_quarters": 2.7454
+    },
+    "groups": 16,
+    "groups_with_exponent_under_one": 2,
+    "steadiness": {
+     "halves_moved_points": 31.9172,
+     "halves_rank": 0.7309,
+     "models_moved_points": 17.2733,
+     "models_rank": 0.8715
+    },
+    "three_best_sellers_gap_points": {
+     "average": 11.8522,
+     "below_zero": 3,
+     "groups": 16,
+     "highest": 39.6951,
+     "lowest": -11.7977,
+     "middle": 10.8436,
+     "quarter": 2.9763,
+     "three_quarters": 18.7921
+    },
+    "three_by_share": 0.622,
+    "three_part_of_mentions": 0.7405,
+    "three_sales_part": 0.6732
+   },
+   "concentration": {
+    "answers": {
+     "index": 0.3029,
+     "three": 0.8809,
+     "top": 0.3926
+    },
+    "by_share": {
+     "index": 0.1587,
+     "three": 0.5999,
+     "top": 0.2414
+    },
+    "sales": {
+     "index": 0.1809,
+     "three": 0.6441,
+     "top": 0.2837
+    }
+   },
+   "exponent": {
+    "at_a_bound": false,
+    "together": 1.6122,
+    "without_each_group": [
+     1.5837,
+     1.6686
+    ]
+   },
+   "exponent_by_group": {
+    "highest": 4.0,
+    "lowest": 0.5747,
+    "middle": 1.7581,
+    "quarter": 1.2301,
+    "three_quarters": 2.9014
+   },
+   "groups": 39,
+   "groups_with_exponent_under_one": 5,
+   "steadiness": {
+    "halves_moved_points": 32.6634,
+    "halves_rank": 0.7425,
+    "models_moved_points": 21.3947,
+    "models_rank": 0.8336
+   },
+   "three_best_sellers_gap_points": {
+    "average": 13.9972,
+    "below_zero": 7,
+    "groups": 39,
+    "highest": 41.0476,
+    "lowest": -14.9651,
+    "middle": 13.1529,
+    "quarter": 5.3812,
+    "three_quarters": 23.2928
+   },
+   "three_by_share": 0.5999,
+   "three_part_of_mentions": 0.7399,
+   "three_sales_part": 0.6441
+  },
+  "C": {
+   "average": true,
+   "best_seller_by_share": 0.6677,
+   "best_seller_gap_points": {
+    "average": -17.6246,
+    "below_zero": 11,
+    "groups": 16,
+    "highest": 38.0598,
+    "lowest": -74.3554,
+    "middle": -13.9039,
+    "quarter": -43.7648,
+    "three_quarters": 3.5713
+   },
+   "best_seller_named_in": 0.4914,
+   "best_seller_sales_part": 0.3203,
+   "by_group": {
+    "GRO": {
+     "answers": 54,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 19,
+     "brands_named": 11,
+     "concentration": {
+      "answers": {
+       "index": 0.1431,
+       "three": 0.5724,
+       "top": 0.1908
+      },
+      "by_share": {
+       "index": 0.0989,
+       "three": 0.4333,
+       "top": 0.17
+      },
+      "sales": {
+       "index": 0.1539,
+       "three": 0.5785,
+       "top": 0.2991
+      }
+     },
+     "exponent": 0.8219,
+     "exponent_at_a_bound": false,
+     "label": "grocery chains",
+     "mentions": 283,
+     "names_an_answer": 5.2407,
+     "names_outside_the_list": null,
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 6 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 14.313,
+       "rank": 0.8929
+      },
+      "pairs_of_models": {
+       "moved_points": 9.6488,
+       "pairs": 3,
+       "rank": 0.9238
+      }
+     },
+     "study": "v0.44",
+     "three_best_sellers": {
+      "by_share": 0.4333,
+      "gap_points": -14.0055,
+      "part_of_mentions": 0.2933,
+      "sales_part": 0.5785
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.722,
+        1.1064
+       ],
+       "left_out": 19,
+       "three_gap_points": [
+        -20.2721,
+        -4.9426
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.8056,
+        0.835
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -14.7697,
+        -13.526
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.7016,
+        0.9011
+       ],
+       "left_out": 6,
+       "three_gap_points": [
+        -19.3567,
+        -12.4111
+       ]
+      }
+     }
+    },
+    "INS": {
+     "answers": 54,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 22,
+     "brands_named": 16,
+     "concentration": {
+      "answers": {
+       "index": 0.0824,
+       "three": 0.3258,
+       "top": 0.1222
+      },
+      "by_share": {
+       "index": 0.0744,
+       "three": 0.3358,
+       "top": 0.1158
+      },
+      "sales": {
+       "index": 0.1256,
+       "three": 0.5376,
+       "top": 0.2148
+      }
+     },
+     "exponent": 0.6226,
+     "exponent_at_a_bound": false,
+     "label": "car insurance",
+     "mentions": 442,
+     "names_an_answer": 8.1852,
+     "names_outside_the_list": null,
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 6 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 35.8637,
+       "rank": 0.6579
+      },
+      "pairs_of_models": {
+       "moved_points": 7.7009,
+       "pairs": 3,
+       "rank": 0.9562
+      }
+     },
+     "study": "v0.44",
+     "three_best_sellers": {
+      "by_share": 0.3358,
+      "gap_points": -1.4553,
+      "part_of_mentions": 0.3213,
+      "sales_part": 0.5376
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.5619,
+        0.7796
+       ],
+       "left_out": 22,
+       "three_gap_points": [
+        -8.7075,
+        -0.3888
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.5814,
+        0.6851
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -2.5803,
+        0.4617
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.5243,
+        0.7281
+       ],
+       "left_out": 6,
+       "three_gap_points": [
+        -2.6777,
+        0.4315
+       ]
+      }
+     }
+    },
+    "PHA": {
+     "answers": 54,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 13,
+     "brands_named": 10,
+     "concentration": {
+      "answers": {
+       "index": 0.1549,
+       "three": 0.5692,
+       "top": 0.2
+      },
+      "by_share": {
+       "index": 0.1141,
+       "three": 0.4762,
+       "top": 0.1693
+      },
+      "sales": {
+       "index": 0.1637,
+       "three": 0.641,
+       "top": 0.2628
+      }
+     },
+     "exponent": 0.4804,
+     "exponent_at_a_bound": false,
+     "label": "pharmacies",
+     "mentions": 260,
+     "names_an_answer": 4.8148,
+     "names_outside_the_list": null,
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "skipped": "too few runs: 9 runs with 6 answers or more each; the look needs 15 runs and 4 answers a run"
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 16.6815,
+       "rank": 0.8619
+      },
+      "pairs_of_models": {
+       "moved_points": 8.9203,
+       "pairs": 3,
+       "rank": 0.9569
+      }
+     },
+     "study": "v0.44",
+     "three_best_sellers": {
+      "by_share": 0.4762,
+      "gap_points": -6.0807,
+      "part_of_mentions": 0.4154,
+      "sales_part": 0.641
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.2989,
+        0.8875
+       ],
+       "left_out": 13,
+       "three_gap_points": [
+        -23.2455,
+        -1.4982
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.4553,
+        0.5094
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -7.0812,
+        -4.3567
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.3846,
+        0.5491
+       ],
+       "left_out": 6,
+       "three_gap_points": [
+        -9.1802,
+        -4.7764
+       ]
+      }
+     }
+    },
+    "bourbon": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 25,
+     "brands_named": 11,
+     "concentration": {
+      "answers": {
+       "index": 0.1439,
+       "three": 0.5342,
+       "top": 0.1952
+      },
+      "by_share": {
+       "index": 0.0698,
+       "three": 0.34,
+       "top": 0.1596
+      },
+      "sales": {
+       "index": 0.0962,
+       "three": 0.4205,
+       "top": 0.2383
+      }
+     },
+     "exponent": 0.9068,
+     "exponent_at_a_bound": false,
+     "label": "bourbon",
+     "mentions": 292,
+     "names_an_answer": 4.8667,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 8
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 11,
+      "brands_over_the_curve": 2,
+      "brands_under_the_curve": 1,
+      "reach_explained_by_the_curve": 0.9648,
+      "reach_with_repeat": 0.7199,
+      "reach_with_repeat_on_the_curve": 0.8656,
+      "repeat_explained_by_the_curve": 0.9474,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 16.0657,
+       "rank": 0.8385
+      },
+      "pairs_of_models": {
+       "moved_points": 18.3675,
+       "pairs": 3,
+       "rank": 0.8042
+      }
+     },
+     "study": "v0.72",
+     "three_best_sellers": {
+      "by_share": 0.34,
+      "gap_points": -14.4802,
+      "part_of_mentions": 0.1952,
+      "sales_part": 0.4205
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.8077,
+        1.6503
+       ],
+       "left_out": 25,
+       "three_gap_points": [
+        -16.0392,
+        7.117
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.863,
+        0.9955
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -15.8813,
+        -12.4488
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.8633,
+        0.9452
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -16.0124,
+        -12.4145
+       ]
+      }
+     }
+    },
+    "brandy": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 18,
+     "brands_named": 8,
+     "concentration": {
+      "answers": {
+       "index": 0.2438,
+       "three": 0.8311,
+       "top": 0.3108
+      },
+      "by_share": {
+       "index": 0.1451,
+       "three": 0.5829,
+       "top": 0.2171
+      },
+      "sales": {
+       "index": 0.163,
+       "three": 0.6331,
+       "top": 0.2453
+      }
+     },
+     "exponent": 0.4363,
+     "exponent_at_a_bound": false,
+     "label": "brandy and cognac",
+     "mentions": 148,
+     "names_an_answer": 2.4667,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 152
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 8,
+      "brands_over_the_curve": 1,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.9872,
+      "reach_with_repeat": 0.8441,
+      "reach_with_repeat_on_the_curve": 0.943,
+      "repeat_explained_by_the_curve": 0.9787,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 34.0091,
+       "rank": 0.7902
+      },
+      "pairs_of_models": {
+       "moved_points": 17.3385,
+       "pairs": 3,
+       "rank": 0.774
+      }
+     },
+     "study": "v0.72",
+     "three_best_sellers": {
+      "by_share": 0.5829,
+      "gap_points": -27.2095,
+      "part_of_mentions": 0.3108,
+      "sales_part": 0.6331
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.2607,
+        0.5899
+       ],
+       "left_out": 18,
+       "three_gap_points": [
+        -56.5207,
+        -19.0813
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.3783,
+        0.473
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -30.9334,
+        -25.0119
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.379,
+        0.5457
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -28.2604,
+        -25.0452
+       ]
+      }
+     }
+    },
+    "canadian": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 1,
+     "brands": 20,
+     "brands_named": 3,
+     "concentration": {
+      "answers": {
+       "index": 0.4953,
+       "three": 1.0,
+       "top": 0.5506
+      },
+      "by_share": {
+       "index": 0.3082,
+       "three": 0.8154,
+       "top": 0.4392
+      },
+      "sales": {
+       "index": 0.3528,
+       "three": 0.8505,
+       "top": 0.5019
+      }
+     },
+     "exponent": 0.7045,
+     "exponent_at_a_bound": false,
+     "label": "Canadian whisky",
+     "mentions": 89,
+     "names_an_answer": 1.4833,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 211
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 3,
+      "brands_over_the_curve": 0,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.9999,
+      "reach_with_repeat": 0.9582,
+      "reach_with_repeat_on_the_curve": 0.9656,
+      "repeat_explained_by_the_curve": 0.9992,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 37.1001,
+       "rank": 0.8334
+      },
+      "pairs_of_models": {
+       "moved_points": 4.0755,
+       "pairs": 3,
+       "rank": 0.892
+      }
+     },
+     "study": "v0.72",
+     "three_best_sellers": {
+      "by_share": 0.8154,
+      "gap_points": -25.3563,
+      "part_of_mentions": 0.5618,
+      "sales_part": 0.8505
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.4187,
+        1.262
+       ],
+       "left_out": 20,
+       "three_gap_points": [
+        -80.2647,
+        12.9901
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.6864,
+        0.7202
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -26.9235,
+        -23.7825
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.6481,
+        0.7817
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -32.303,
+        -17.0173
+       ]
+      }
+     }
+    },
+    "clothing": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 2,
+     "brands": 22,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.3393,
+       "three": 0.9167,
+       "top": 0.4907
+      },
+      "by_share": {
+       "index": 0.1639,
+       "three": 0.5571,
+       "top": 0.3508
+      },
+      "sales": {
+       "index": 0.2245,
+       "three": 0.6219,
+       "top": 0.4397
+      }
+     },
+     "exponent": 0.8309,
+     "exponent_at_a_bound": false,
+     "label": "clothing and shoes",
+     "mentions": 108,
+     "names_an_answer": 1.8,
+     "names_outside_the_list": {
+      "names": 600,
+      "outside_the_list": 492
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 6,
+      "brands_over_the_curve": 1,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.984,
+      "reach_with_repeat": 0.6794,
+      "reach_with_repeat_on_the_curve": 0.8294,
+      "repeat_explained_by_the_curve": 0.9713,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 13.3103,
+       "rank": 0.6993
+      },
+      "pairs_of_models": {
+       "moved_points": 15.5584,
+       "pairs": 3,
+       "rank": 0.8137
+      }
+     },
+     "study": "v0.73",
+     "three_best_sellers": {
+      "by_share": 0.5571,
+      "gap_points": -24.2247,
+      "part_of_mentions": 0.3148,
+      "sales_part": 0.6219
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.8087,
+        1.055
+       ],
+       "left_out": 22,
+       "three_gap_points": [
+        -35.2916,
+        -2.7991
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.8039,
+        0.8854
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -27.9593,
+        -19.2075
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.6477,
+        1.0304
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -36.5385,
+        -14.9066
+       ]
+      }
+     }
+    },
+    "furniture": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 6,
+     "brands": 11,
+     "brands_named": 6,
+     "concentration": {
+      "answers": {
+       "index": 0.2584,
+       "three": 0.825,
+       "top": 0.35
+      },
+      "by_share": {
+       "index": 0.2402,
+       "three": 0.7,
+       "top": 0.435
+      },
+      "sales": {
+       "index": 0.3047,
+       "three": 0.7469,
+       "top": 0.5163
+      }
+     },
+     "exponent": 0.5815,
+     "exponent_at_a_bound": false,
+     "label": "furniture and mattresses",
+     "mentions": 80,
+     "names_an_answer": 1.3333,
+     "names_outside_the_list": {
+      "names": 600,
+      "outside_the_list": 520
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 6,
+      "brands_over_the_curve": 1,
+      "brands_under_the_curve": 1,
+      "reach_explained_by_the_curve": 0.9619,
+      "reach_with_repeat": 0.6953,
+      "reach_with_repeat_on_the_curve": 0.9668,
+      "repeat_explained_by_the_curve": -0.0157,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 10.187,
+       "rank": 0.9485
+      },
+      "pairs_of_models": {
+       "moved_points": 37.2248,
+       "pairs": 3,
+       "rank": 0.5857
+      }
+     },
+     "study": "v0.73",
+     "three_best_sellers": {
+      "by_share": 0.7,
+      "gap_points": -18.7494,
+      "part_of_mentions": 0.5125,
+      "sales_part": 0.7469
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.0639,
+        0.9624
+       ],
+       "left_out": 11,
+       "three_gap_points": [
+        -30.5936,
+        0.18
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.502,
+        0.7137
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -29.3495,
+        -7.202
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.3326,
+        0.8882
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -27.9607,
+        -7.7328
+       ]
+      }
+     }
+    },
+    "gin": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 25,
+     "brands_named": 8,
+     "concentration": {
+      "answers": {
+       "index": 0.1746,
+       "three": 0.6163,
+       "top": 0.2449
+      },
+      "by_share": {
+       "index": 0.0688,
+       "three": 0.3351,
+       "top": 0.1517
+      },
+      "sales": {
+       "index": 0.0824,
+       "three": 0.3858,
+       "top": 0.1956
+      }
+     },
+     "exponent": 1.0259,
+     "exponent_at_a_bound": false,
+     "label": "gin",
+     "mentions": 245,
+     "names_an_answer": 4.0833,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 55
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 8,
+      "brands_over_the_curve": 1,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.9749,
+      "reach_with_repeat": 0.6279,
+      "reach_with_repeat_on_the_curve": 0.8319,
+      "repeat_explained_by_the_curve": 0.9691,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 31.5825,
+       "rank": 0.8043
+      },
+      "pairs_of_models": {
+       "moved_points": 10.5139,
+       "pairs": 3,
+       "rank": 0.9326
+      }
+     },
+     "study": "v0.72",
+     "three_best_sellers": {
+      "by_share": 0.3351,
+      "gap_points": 5.6718,
+      "part_of_mentions": 0.3918,
+      "sales_part": 0.3858
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.6564,
+        1.7359
+       ],
+       "left_out": 25,
+       "three_gap_points": [
+        -11.8567,
+        12.0396
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.9399,
+        1.1215
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        4.1138,
+        7.7005
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.9143,
+        1.1361
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        4.4549,
+        7.4243
+       ]
+      }
+     }
+    },
+    "investing": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 11,
+     "brands_named": 9,
+     "concentration": {
+      "answers": {
+       "index": 0.2005,
+       "three": 0.7257,
+       "top": 0.2655
+      },
+      "by_share": {
+       "index": 0.128,
+       "three": 0.4765,
+       "top": 0.1766
+      },
+      "sales": {
+       "index": 0.1389,
+       "three": 0.5198,
+       "top": 0.2069
+      }
+     },
+     "exponent": -0.0427,
+     "exponent_at_a_bound": false,
+     "label": "investment firms",
+     "mentions": 226,
+     "names_an_answer": 3.7667,
+     "names_outside_the_list": {
+      "names": 599,
+      "outside_the_list": 373
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 9,
+      "brands_over_the_curve": 1,
+      "brands_under_the_curve": 1,
+      "reach_explained_by_the_curve": 0.9129,
+      "reach_with_repeat": 0.7424,
+      "reach_with_repeat_on_the_curve": 0.8572,
+      "repeat_explained_by_the_curve": 0.94,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 23.5266,
+       "rank": 0.7458
+      },
+      "pairs_of_models": {
+       "moved_points": 16.6646,
+       "pairs": 3,
+       "rank": 0.8042
+      }
+     },
+     "study": "v0.73",
+     "three_best_sellers": {
+      "by_share": 0.4765,
+      "gap_points": -18.4417,
+      "part_of_mentions": 0.292,
+      "sales_part": 0.5198
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        -0.2633,
+        0.0482
+       ],
+       "left_out": 11,
+       "three_gap_points": [
+        -50.9661,
+        -12.44
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        -0.1729,
+        0.0373
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -20.341,
+        -16.7499
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        -0.1352,
+        -0.0087
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -20.6839,
+        -17.7205
+       ]
+      }
+     }
+    },
+    "restaurants": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 25,
+     "brands_named": 12,
+     "concentration": {
+      "answers": {
+       "index": 0.1062,
+       "three": 0.4383,
+       "top": 0.1702
+      },
+      "by_share": {
+       "index": 0.1146,
+       "three": 0.5236,
+       "top": 0.2126
+      },
+      "sales": {
+       "index": 0.1802,
+       "three": 0.6614,
+       "top": 0.3236
+      }
+     },
+     "exponent": 0.5789,
+     "exponent_at_a_bound": false,
+     "label": "restaurant and coffee chains",
+     "mentions": 235,
+     "names_an_answer": 3.9167,
+     "names_outside_the_list": {
+      "names": 600,
+      "outside_the_list": 365
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 12,
+      "brands_over_the_curve": 2,
+      "brands_under_the_curve": 1,
+      "reach_explained_by_the_curve": 0.9733,
+      "reach_with_repeat": 0.6351,
+      "reach_with_repeat_on_the_curve": 0.9043,
+      "repeat_explained_by_the_curve": 0.8407,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 27.4032,
+       "rank": 0.8745
+      },
+      "pairs_of_models": {
+       "moved_points": 32.6829,
+       "pairs": 3,
+       "rank": 0.7323
+      }
+     },
+     "study": "v0.73",
+     "three_best_sellers": {
+      "by_share": 0.5236,
+      "gap_points": -17.0417,
+      "part_of_mentions": 0.3532,
+      "sales_part": 0.6614
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.5154,
+        0.6637
+       ],
+       "left_out": 25,
+       "three_gap_points": [
+        -18.8205,
+        -2.3454
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.5093,
+        0.638
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -21.6099,
+        -11.9996
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.4104,
+        0.7448
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -28.2564,
+        -11.965
+       ]
+      }
+     }
+    },
+    "rum": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 44,
+     "brands": 25,
+     "brands_named": 2,
+     "concentration": {
+      "answers": {
+       "index": 0.68,
+       "three": 1.0,
+       "top": 0.8
+      },
+      "by_share": {
+       "index": 0.2128,
+       "three": 0.677,
+       "top": 0.3955
+      },
+      "sales": {
+       "index": 0.2337,
+       "three": 0.6967,
+       "top": 0.427
+      }
+     },
+     "exponent": 1.2898,
+     "exponent_at_a_bound": false,
+     "label": "rum",
+     "mentions": 20,
+     "names_an_answer": 0.3333,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 280
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 2,
+      "brands_over_the_curve": 0,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.998,
+      "reach_with_repeat": null,
+      "reach_with_repeat_on_the_curve": null,
+      "repeat_explained_by_the_curve": null,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 26.6667,
+       "rank": 0.7217
+      },
+      "pairs_of_models": {
+       "moved_points": 29.6296,
+       "pairs": 3,
+       "rank": 0.8145
+      }
+     },
+     "study": "v0.72",
+     "three_best_sellers": {
+      "by_share": 0.677,
+      "gap_points": 32.3005,
+      "part_of_mentions": 1.0,
+      "sales_part": 0.6967
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.2412,
+        4.0
+       ],
+       "left_out": 25,
+       "three_gap_points": [
+        24.0317,
+        35.6354
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.0554,
+        1.9226
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        30.3309,
+        34.2702
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.0554,
+        1.4133
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        30.3309,
+        32.9571
+       ]
+      }
+     }
+    },
+    "scotch": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 25,
+     "brands_named": 13,
+     "concentration": {
+      "answers": {
+       "index": 0.1,
+       "three": 0.4184,
+       "top": 0.159
+      },
+      "by_share": {
+       "index": 0.0849,
+       "three": 0.4038,
+       "top": 0.1651
+      },
+      "sales": {
+       "index": 0.104,
+       "three": 0.4713,
+       "top": 0.2174
+      }
+     },
+     "exponent": 0.251,
+     "exponent_at_a_bound": false,
+     "label": "Scotch whisky",
+     "mentions": 239,
+     "names_an_answer": 3.9833,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 61
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 13,
+      "brands_over_the_curve": 4,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.9559,
+      "reach_with_repeat": 0.6183,
+      "reach_with_repeat_on_the_curve": 0.8962,
+      "repeat_explained_by_the_curve": 0.8076,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 48.0926,
+       "rank": 0.514
+      },
+      "pairs_of_models": {
+       "moved_points": 29.7512,
+       "pairs": 3,
+       "rank": 0.8038
+      }
+     },
+     "study": "v0.72",
+     "three_best_sellers": {
+      "by_share": 0.4038,
+      "gap_points": -21.1302,
+      "part_of_mentions": 0.1925,
+      "sales_part": 0.4713
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        -0.0047,
+        0.3377
+       ],
+       "left_out": 25,
+       "three_gap_points": [
+        -34.9786,
+        -20.067
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.1634,
+        0.3207
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -23.5412,
+        -18.2493
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.1221,
+        0.4125
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -25.335,
+        -16.331
+       ]
+      }
+     }
+    },
+    "stores": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 13,
+     "brands_named": 5,
+     "concentration": {
+      "answers": {
+       "index": 0.2326,
+       "three": 0.783,
+       "top": 0.283
+      },
+      "by_share": {
+       "index": 0.1746,
+       "three": 0.6771,
+       "top": 0.2759
+      },
+      "sales": {
+       "index": 0.3757,
+       "three": 0.8654,
+       "top": 0.5646
+      }
+     },
+     "exponent": 1.1932,
+     "exponent_at_a_bound": false,
+     "label": "general stores",
+     "mentions": 212,
+     "names_an_answer": 3.5333,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 88
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 5,
+      "brands_over_the_curve": 1,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.9942,
+      "reach_with_repeat": 0.7652,
+      "reach_with_repeat_on_the_curve": 0.8473,
+      "repeat_explained_by_the_curve": 0.9895,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 18.2336,
+       "rank": 0.9589
+      },
+      "pairs_of_models": {
+       "moved_points": 10.2999,
+       "pairs": 3,
+       "rank": 0.994
+      }
+     },
+     "study": "v0.73",
+     "three_best_sellers": {
+      "by_share": 0.6771,
+      "gap_points": 10.5911,
+      "part_of_mentions": 0.783,
+      "sales_part": 0.8654
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        1.0103,
+        1.789
+       ],
+       "left_out": 13,
+       "three_gap_points": [
+        -5.1282,
+        17.7492
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        1.1065,
+        1.2917
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        10.1922,
+        11.3564
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        1.0715,
+        1.7222
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        8.4824,
+        13.7527
+       ]
+      }
+     }
+    },
+    "tequila": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 15,
+     "brands": 25,
+     "brands_named": 7,
+     "concentration": {
+      "answers": {
+       "index": 0.2252,
+       "three": 0.7034,
+       "top": 0.3559
+      },
+      "by_share": {
+       "index": 0.0752,
+       "three": 0.3491,
+       "top": 0.1877
+      },
+      "sales": {
+       "index": 0.09,
+       "three": 0.3895,
+       "top": 0.2301
+      }
+     },
+     "exponent": 0.6343,
+     "exponent_at_a_bound": false,
+     "label": "tequila",
+     "mentions": 118,
+     "names_an_answer": 1.9667,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 182
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 7,
+      "brands_over_the_curve": 4,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.9604,
+      "reach_with_repeat": 0.5207,
+      "reach_with_repeat_on_the_curve": 0.832,
+      "repeat_explained_by_the_curve": 0.8292,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 22.2394,
+       "rank": 0.7482
+      },
+      "pairs_of_models": {
+       "moved_points": 22.3665,
+       "pairs": 3,
+       "rank": 0.9168
+      }
+     },
+     "study": "v0.72",
+     "three_best_sellers": {
+      "by_share": 0.3491,
+      "gap_points": -0.1645,
+      "part_of_mentions": 0.3475,
+      "sales_part": 0.3895
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        0.504,
+        1.2093
+       ],
+       "left_out": 25,
+       "three_gap_points": [
+        -17.8483,
+        16.2524
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.5074,
+        0.7691
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -6.8054,
+        3.912
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.3548,
+        0.8275
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -18.0057,
+        12.3685
+       ]
+      }
+     }
+    },
+    "vodka": {
+     "answers": 60,
+     "answers_naming_all": 0,
+     "answers_naming_none": 0,
+     "brands": 25,
+     "brands_named": 9,
+     "concentration": {
+      "answers": {
+       "index": 0.188,
+       "three": 0.6598,
+       "top": 0.232
+      },
+      "by_share": {
+       "index": 0.0786,
+       "three": 0.3699,
+       "top": 0.1865
+      },
+      "sales": {
+       "index": 0.0982,
+       "three": 0.4234,
+       "top": 0.241
+      }
+     },
+     "exponent": 0.4092,
+     "exponent_at_a_bound": false,
+     "label": "vodka",
+     "mentions": 194,
+     "names_an_answer": 3.2333,
+     "names_outside_the_list": {
+      "names": 300,
+      "outside_the_list": 106
+     },
+     "rows_not_counted": null,
+     "runs_as_buyers": {
+      "answers_a_run": [
+       4,
+       4
+      ],
+      "brands_named": 9,
+      "brands_over_the_curve": 1,
+      "brands_under_the_curve": 0,
+      "reach_explained_by_the_curve": 0.9853,
+      "reach_with_repeat": 0.8158,
+      "reach_with_repeat_on_the_curve": 0.9364,
+      "repeat_explained_by_the_curve": 0.9715,
+      "runs": 15
+     },
+     "steadiness": {
+      "halves_of_the_questions": {
+       "moved_points": 34.4498,
+       "rank": 0.8042
+      },
+      "pairs_of_models": {
+       "moved_points": 16.0875,
+       "pairs": 3,
+       "rank": 0.8546
+      }
+     },
+     "study": "v0.72",
+     "three_best_sellers": {
+      "by_share": 0.3699,
+      "gap_points": -10.19,
+      "part_of_mentions": 0.268,
+      "sales_part": 0.4234
+     },
+     "used": true,
+     "without": {
+      "each_brand": {
+       "exponent": [
+        -0.0436,
+        0.7243
+       ],
+       "left_out": 25,
+       "three_gap_points": [
+        -22.6973,
+        -4.1781
+       ]
+      },
+      "each_model": {
+       "exponent": [
+        0.3767,
+        0.4278
+       ],
+       "left_out": 3,
+       "three_gap_points": [
+        -10.8702,
+        -9.5494
+       ]
+      },
+      "each_question": {
+       "exponent": [
+        0.284,
+        0.587
+       ],
+       "left_out": 4,
+       "three_gap_points": [
+        -15.8355,
+        -4.1354
+       ]
+      }
+     }
+    }
+   },
+   "by_study": {
+    "v0.44": {
+     "average": null,
+     "groups": 3,
+     "three_gap_points_by_group": [
+      -14.0055,
+      -6.0807,
+      -1.4553
+     ],
+     "why": "fewer than 8 groups: the figures by group are printed and no average"
+    },
+    "v0.72": {
+     "average": true,
+     "best_seller_by_share": 0.5431,
+     "best_seller_gap_points": {
+      "average": -24.1042,
+      "below_zero": 6,
+      "groups": 8,
+      "highest": 38.0598,
+      "lowest": -74.3554,
+      "middle": -21.713,
+      "quarter": -53.5331,
+      "three_quarters": -1.0682
+     },
+     "best_seller_named_in": 0.3021,
+     "best_seller_sales_part": 0.2871,
+     "concentration": {
+      "answers": {
+       "index": 0.2813,
+       "three": 0.7204,
+       "top": 0.356
+      },
+      "by_share": {
+       "index": 0.1304,
+       "three": 0.4842,
+       "top": 0.2378
+      },
+      "sales": {
+       "index": 0.1525,
+       "three": 0.5338,
+       "top": 0.2871
+      }
+     },
+     "exponent": {
+      "at_a_bound": false,
+      "together": 0.6087,
+      "without_each_group": [
+       0.5599,
+       0.6914
+      ]
+     },
+     "exponent_by_group": {
+      "highest": 1.2898,
+      "lowest": 0.251,
+      "middle": 0.6694,
+      "quarter": 0.4295,
+      "three_quarters": 0.9366
+     },
+     "groups": 8,
+     "groups_with_exponent_under_one": 6,
+     "steadiness": {
+      "halves_moved_points": 31.2757,
+      "halves_rank": 0.7568,
+      "models_moved_points": 18.5163,
+      "models_rank": 0.849
+     },
+     "three_best_sellers_gap_points": {
+      "average": -7.5698,
+      "below_zero": 6,
+      "groups": 8,
+      "highest": 32.3005,
+      "lowest": -27.2095,
+      "middle": -12.3351,
+      "quarter": -22.1867,
+      "three_quarters": 1.2946
+     },
+     "three_by_share": 0.4842,
+     "three_gap_points_by_group": [
+      -27.2095,
+      -25.3563,
+      -21.1302,
+      -14.4802,
+      -10.19,
+      -0.1645,
+      5.6718,
+      32.3005
+     ],
+     "three_part_of_mentions": 0.4085,
+     "three_sales_part": 0.5338
+    },
+    "v0.73": {
+     "average": null,
+     "groups": 5,
+     "three_gap_points_by_group": [
+      -24.2247,
+      -18.7494,
+      -18.4417,
+      -17.0417,
+      10.5911
+     ],
+     "why": "fewer than 8 groups: the figures by group are printed and no average"
+    }
+   },
+   "concentration": {
+    "answers": {
+     "index": 0.2355,
+     "three": 0.6825,
+     "top": 0.3076
+    },
+    "by_share": {
+     "index": 0.1345,
+     "three": 0.5033,
+     "top": 0.238
+    },
+    "sales": {
+     "index": 0.1805,
+     "three": 0.5902,
+     "top": 0.3203
+    }
+   },
+   "exponent": {
+    "at_a_bound": false,
+    "together": 0.614,
+    "without_each_group": [
+     0.5808,
+     0.6605
+    ]
+   },
+   "exponent_by_group": {
+    "highest": 1.2898,
+    "lowest": -0.0427,
+    "middle": 0.6285,
+    "quarter": 0.4694,
+    "three_quarters": 0.8498
+   },
+   "groups": 16,
+   "groups_with_exponent_under_one": 13,
+   "steadiness": {
+    "halves_moved_points": 25.6078,
+    "halves_rank": 0.7934,
+    "models_moved_points": 17.9269,
+    "models_rank": 0.8475
+   },
+   "three_best_sellers_gap_points": {
+    "average": -9.3729,
+    "below_zero": 13,
+    "groups": 16,
+    "highest": 32.3005,
+    "lowest": -27.2095,
+    "middle": -14.2429,
+    "quarter": -19.3446,
+    "three_quarters": -1.1326
+   },
+   "three_by_share": 0.5033,
+   "three_part_of_mentions": 0.4096,
+   "three_sales_part": 0.5902
+  }
+ },
+ "context": {
+  "v0.93": {
+   "categories": 11,
+   "highest_cover": 0.9212,
+   "lowest_cover": 0.2368
+  },
+  "v0.95": {
+   "average": 0.4361,
+   "high": 0.5737,
+   "low": 0.2746,
+   "next_high": 0.7886,
+   "next_low": -0.1319,
+   "sets": 21,
+   "studies": 6
+  }
+ },
+ "left_out": {
+  "city_Anchorage, Alaska": "the listed banks hold under 60% of the city's deposits",
+  "city_Billings, Montana": "the listed banks hold under 60% of the city's deposits",
+  "city_Bridgeport, Connecticut": "fewer than 8 brands with a size figure",
+  "city_Buffalo, New York": "fewer than 8 brands with a size figure",
+  "city_Burlington, Vermont": "fewer than 8 brands with a size figure",
+  "city_Cedar Rapids, Iowa": "the listed banks hold under 60% of the city's deposits",
+  "city_Charleston, West Virginia": "the listed banks hold under 60% of the city's deposits",
+  "city_Cheyenne, Wyoming": "the listed banks hold under 60% of the city's deposits",
+  "city_Des Moines, Iowa": "the listed banks hold under 60% of the city's deposits",
+  "city_Fargo, North Dakota": "the listed banks hold under 60% of the city's deposits",
+  "city_Fort Wayne, Indiana": "the listed banks hold under 60% of the city's deposits",
+  "city_Honolulu, Hawaii": "the listed banks hold under 60% of the city's deposits",
+  "city_Jackson, Mississippi": "the listed banks hold under 60% of the city's deposits",
+  "city_Kansas City, Missouri": "the listed banks hold under 60% of the city's deposits",
+  "city_Lexington, Kentucky": "the listed banks hold under 60% of the city's deposits",
+  "city_Little Rock, Arkansas": "the listed banks hold under 60% of the city's deposits",
+  "city_Madison, Wisconsin": "the listed banks hold under 60% of the city's deposits",
+  "city_Manchester, New Hampshire": "fewer than 8 brands with a size figure",
+  "city_New Orleans, Louisiana": "the listed banks hold under 60% of the city's deposits",
+  "city_Oklahoma City, Oklahoma": "the listed banks hold under 60% of the city's deposits",
+  "city_Omaha, Nebraska": "the listed banks hold under 60% of the city's deposits",
+  "city_Portland, Maine": "the listed banks hold under 60% of the city's deposits",
+  "city_Providence, Rhode Island": "fewer than 8 brands with a size figure",
+  "city_Rochester, Minnesota": "the listed banks hold under 60% of the city's deposits",
+  "city_Rockford, Illinois": "the listed banks hold under 60% of the city's deposits",
+  "city_Salt Lake City, Utah": "the listed banks hold under 60% of the city's deposits",
+  "city_San Antonio, Texas": "the listed banks hold under 60% of the city's deposits",
+  "city_Sioux Falls, South Dakota": "the listed banks hold under 60% of the city's deposits",
+  "city_St. Louis, Missouri": "the listed banks hold under 60% of the city's deposits",
+  "city_Virginia Beach, Virginia": "the listed banks hold under 60% of the city's deposits",
+  "city_Wichita, Kansas": "the listed banks hold under 60% of the city's deposits",
+  "city_Worcester, Massachusetts": "the listed banks hold under 60% of the city's deposits"
+ },
+ "scored_at_commit": "8e4637db224e20c8ff40bdcc06992428cc0db0aa",
+ "sentences": [
+  "US airlines, answers of November 2026: American Airlines is the largest of the 10 brands on our list, with 22% of their passenger miles. 78% of 432 answers named it. An AI that draws its names by share, with as many listed names in each answer as the real answer had, would name it in 87%. The difference is -8.2 points (-10.0 to -5.1 with any one question or any one model left out).",
+  "US airlines, answers of November 2026: the three largest brands on the list hold 62% of its passenger miles. They got 46% of the mentions of listed brands. A draw by share would give them 46%. The difference is -0.2 points (-0.8 to +1.6 with any one brand, question or model left out).",
+  "US airlines, answers of November 2026: the three most-named brands, whichever they are, got 48% of the mentions of listed brands. In a draw by share the three largest get 46%.",
+  "US airlines, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at 1.25 (1.18 to 1.40 with any one brand, question or model left out).",
+  "US airlines, answers of November 2026: we took each of the 27 runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is 0.70. One naming rate for each brand, with nothing else, gives 0.72 by arithmetic. It accounts for 76% of the differences between brands in how many runs name them and for 98% of the differences in how often a run repeats them.",
+  "US banks, answers of November 2026: Chase (JPMorgan Chase) is the largest of the 25 brands on our list, with 18% of their deposits. 91% of 432 answers named it. An AI that draws its names by share, with as many listed names in each answer as the real answer had, would name it in 73%. The difference is +18.6 points (+16.7 to +23.4 with any one question or any one model left out).",
+  "US banks, answers of November 2026: the three largest brands on the list hold 47% of its deposits. They got 41% of the mentions of listed brands. A draw by share would give them 35%. The difference is +5.4 points (-1.9 to +9.4 with any one brand, question or model left out).",
+  "US banks, answers of November 2026: the three most-named brands, whichever they are, got 43% of the mentions of listed brands. In a draw by share the three largest get 35%.",
+  "US banks, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at 1.14 (1.05 to 1.49 with any one brand, question or model left out).",
+  "US banks, answers of November 2026: we took each of the 27 runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is 0.43. One naming rate for each brand, with nothing else, gives 0.69 by arithmetic. It accounts for 84% of the differences between brands in how many runs name them and for 99% of the differences in how often a run repeats them.",
+  "US airlines, answers of December 2026: the three largest brands on the list hold 63% of its passenger miles. They got 47% of the mentions of listed brands. A draw by share would give them 54%. The difference is -6.5 points (-11.4 to +4.1 with any one brand, question or model left out).",
+  "US airlines, answers of December 2026: the three most-named brands, whichever they are, got 62% of the mentions of listed brands. In a draw by share the three largest get 54%.",
+  "US airlines, answers of December 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at 1.19 (0.99 to 2.15 with any one brand, question or model left out).",
+  "Over 39 cities, the largest bank on the list was named in 73% of answers on average. A draw by share would give 58%. The difference is +14.6 points on average. It runs from -37.2 to +55.7 (middle half -2.4 to +33.6) and is below zero in 11 of 39.",
+  "Over the same 39 cities, the three largest got 74% of the mentions of listed banks on average, and a draw by share would give 60%. The difference is +14.0 points on average, from -15.0 to +41.0 (middle half +5.4 to +23.3), below zero in 7 of 39.",
+  "Over the same 39 cities taken together, the answers stand at 1.61 on the same scale (1.58 to 1.67 with any one of them left out). 1 is a draw by share.",
+  "A bank's fame in the whole country isn't in a city's deposits, so these lines can't say why.",
+  "Over 16 groups with rough size figures, the largest brand on the list was named in 49% of answers on average. A draw by share would give 67%. The difference is -17.6 points on average. It runs from -74.4 to +38.1 (middle half -43.8 to +3.6) and is below zero in 11 of 16.",
+  "Over the same 16 groups with rough size figures, the three largest got 41% of the mentions of listed brands on average, and a draw by share would give 50%. The difference is -9.4 points on average, from -27.2 to +32.3 (middle half -19.3 to -1.1), below zero in 13 of 16.",
+  "Over the same 16 groups with rough size figures taken together, the answers stand at 0.61 on the same scale (0.58 to 0.66 with any one of them left out). 1 is a draw by share.",
+  "These size figures are rough: one state, a whole company, or a list without the market's largest seller. A rough figure alone puts the largest brand under a draw by share, so these lines say nothing about AI.",
+  "These figures describe these answers. They don't show that AI prefers large brands or holds them back. In our made-up tests an AI that follows size loosely gave the largest brand less than a draw by share, a wrong size figure did the same, and an AI that repeats its favorite names gave it more.",
+  "Every share here is a share within our list of brands. In the 11 categories where we counted, our lists held between 24% and 92% of what AI recommends (v0.93), and a share inside a list moves with what the list leaves out.",
+  "No buyer and no purchase is in these data. So we don't call any of this double jeopardy, and brand size comes from outside figures that measure different things.",
+  "In 6 earlier studies of ours taken together, naming went with size at 0.44 on average (0.27 to 0.57), and a new category could land anywhere from -0.13 to 0.79 (v0.95). Nothing here narrows that range.",
+  "All of these answers had been seen before this plan was written. Nothing here is a prediction, and no hypothesis was tested."
+ ],
+ "study": "v1.09",
+ "verdict": "none: a description, with no hypothesis and no test"
+}

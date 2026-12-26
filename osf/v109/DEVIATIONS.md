@@ -56,3 +56,19 @@ A session that wrote none of this reviewed the text and the programs. It wrote a
 The author said yes to this form, a description with no verdict, on December 26, 2026, before the review. After the review he agreed to one more sentence in the statement on conflicts of interest: "Several store chains on our lists sell Samsung products, and v0.73's registration names them." It adds to what Part C of Entry 0 says. No list, rule or figure changed with it.
 
 Version 5 of the public register has a line for this study, which also says that a first plan for the question was stopped on December 25, 2026, before any registration. With this, every point of Part D of Entry 0 is done. No name in a real answer has been counted.
+
+## Entry 3 (after the score, December 26, 2026): the locked second scorer said DIFFERENT
+
+The first scorer ran once on the real answers. The locked second scorer then compared 1,723 figures and answered DIFFERENT: 21 differed by more than 0.0001. Neither result file was changed. We looked into each of the 21 after the result was known.
+
+**Twenty differ over the edge of the exponent's range.** They are the highest value of the exponent with one brand, question or model left out, in 19 cities and in rum. Section 4 says that the exponent is looked for between -1.0 and 4.0. In each of the 20, at least one leave-out gave an exponent above 4. The first scorer puts it at the edge, 4.0, as it does for a whole group. The second scorer left it out of the range and gave the highest value below the edge. The text doesn't spell this case out. It does ask for the highest value over every leave-out, and leaving one out makes the range look narrower than it is. So we keep the first scorer's reading, and a 4.0 is to be read as "4.0 or more". The error is in the second scorer. The made-up answers of the tests had no such case.
+
+In four more cities (Columbus in Ohio, Denver, Los Angeles and Wilmington) every leave-out was above 4. There the locked second scorer had no range, and it passed over those eight figures without saying so.
+
+**One differs over a figure that the first scorer doesn't print.** In rum, the answers named two of the 25 brands. For the part of the differences in repeat that the curve accounts for, the first scorer needs three named brands and gave no figure. The second gave 0.87. Section 4 takes this part over the brands that are named at least once and sets no smallest number. By the text the figure exists, so the first scorer departs from the text here. With two brands it says almost nothing. The result file and the table stay as the one scoring run wrote them, with that cell empty, and this entry gives the figure.
+
+**After the score** we made a copy of the second scorer with one change, the edge of the range (`after/score2_v1_09_after.py`). It compares 1,731 figures, the eight above among them. All agree but one, the figure for rum. It still says DIFFERENT for that reason, and we leave it so.
+
+**What this changes in the result.** No sentence of section 6 rests on any of these figures, and none changed. In the table, eight cities have an exponent of 4.0 for the whole group: Cleveland, Columbus in Ohio, Denver, Los Angeles, Louisville, Miami, Milwaukee and Wilmington. The table has no mark for the edge. Wherever these are printed, they are to be printed as "4.0 or more". The table must not be read without this entry.
+
+**One registered sentence isn't in the result.** Section 6 shows a sentence on runs as buyers for the airlines of December. The scoring run left it out, because every airline that was named at all was named in all 15 runs. With no difference in reach there is no correlation to give. Both scorers agree on this. The other figures of that sentence are in the result file: 0.88 for the correlation on the curve, 99% of the differences in reach and 99% of those in repeat.

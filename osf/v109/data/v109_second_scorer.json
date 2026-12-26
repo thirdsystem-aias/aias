@@ -1,0 +1,112 @@
+{
+ "compared": 1723,
+ "different": 21,
+ "answer": "DIFFERENT",
+ "differences": [
+  [
+   "city_Boston, Massachusetts: exponent, left out",
+   4.0,
+   2.3281414204761597
+  ],
+  [
+   "city_Charlotte, North Carolina: exponent, left out",
+   4.0,
+   2.864514717016018
+  ],
+  [
+   "city_Chicago, Illinois: exponent, left out",
+   4.0,
+   2.9028385346771493
+  ],
+  [
+   "city_Cleveland, Ohio: exponent, left out",
+   4.0,
+   3.9707251441911358
+  ],
+  [
+   "city_Columbus, Georgia: exponent, left out",
+   4.0,
+   2.0878937790135326
+  ],
+  [
+   "city_Detroit, Michigan: exponent, left out",
+   4.0,
+   3.991923581395407
+  ],
+  [
+   "city_Grand Rapids, Michigan: exponent, left out",
+   4.0,
+   2.927574376471669
+  ],
+  [
+   "city_Houston, Texas: exponent, left out",
+   4.0,
+   1.4223573250214927
+  ],
+  [
+   "city_Indianapolis, Indiana: exponent, left out",
+   4.0,
+   3.2231422932687432
+  ],
+  [
+   "city_Las Vegas, Nevada: exponent, left out",
+   4.0,
+   2.9820158696370895
+  ],
+  [
+   "city_Louisville, Kentucky: exponent, left out",
+   4.0,
+   3.908586034473423
+  ],
+  [
+   "city_Memphis, Tennessee: exponent, left out",
+   4.0,
+   3.9135807309064714
+  ],
+  [
+   "city_Miami, Florida: exponent, left out",
+   4.0,
+   3.8891004164499843
+  ],
+  [
+   "city_Milwaukee, Wisconsin: exponent, left out",
+   4.0,
+   3.7926540351138924
+  ],
+  [
+   "city_Minneapolis, Minnesota: exponent, left out",
+   4.0,
+   2.9856333162877697
+  ],
+  [
+   "city_Newark, New Jersey: exponent, left out",
+   4.0,
+   1.8646624500819737
+  ],
+  [
+   "city_Phoenix, Arizona: exponent, left out",
+   4.0,
+   2.241424601377509
+  ],
+  [
+   "city_Pittsburgh, Pennsylvania: exponent, left out",
+   4.0,
+   3.557749107406944
+  ],
+  [
+   "city_San Diego, California: exponent, left out",
+   4.0,
+   3.3308668590188173
+  ],
+  [
+   "rum: exponent, left out",
+   4.0,
+   1.9225986362831318
+  ],
+  [
+   "rum: runs repeat_explained_by_the_curve",
+   null,
+   0.8711737831527632
+  ]
+ ]
+}
