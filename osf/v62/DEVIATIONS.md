@@ -344,6 +344,8 @@ No category is language-sensitive. Pairs of languages (n 112; 95% interval; p): 
 
 **What changes:** the paper can report these items, marked as computed after the scoring run under this entry. **What does not change:** every verdict, the joint reading, `v62_verdicts.json`, the coded tables, the raw file and every locked file. Under the pre-registration's own rules none of these items bears on a verdict: §7.5's abstract rule covers S-Denon, S-Headphones and S-COI only, and S-Language, S-Script and S-Alias give the primary verdict in every language anyway; the §2.3 flag is not raised; MC_Language flags (ES, all answers) and MC_Alias change no code (§2.8).
 
+**Dated note to Entry 7 (Wed 2026-11-25, about 8:15 pm CT = Thu 2026-11-26, 02:15 UTC; written by the runner; a completeness record, nothing recomputed).** The MC_Language paragraph above gives the Phase A (yes/no) shares for Spanish only. `data/v62_planned_items_v0_62.json` (`2.8_manipulation_checks.MC_Language.per_model_language`, key `zh|claude-fable-5-2|A`) also flags one Chinese cell: Claude Fable 5.2, yes/no answers, 83 of 88 in Chinese, share 0.9432, `flag_below_95pct` true. Its all-answers share (170 of 178, 0.9551) and its Phase B share (87 of 90, 0.9667) are not flagged, as stated above; every other KO and ZH cell is 1.0000 or unflagged. The paper (v0.62-paper, §3.10) already reports this flag ("also flags Chinese Claude Fable 5.2 (0.9432)"). Under §2.8 an MC_Language flag changes no code, so this note changes no verdict, coded table or locked file; the sentence "MC_Language flags (ES, all answers)" above should be read as "MC_Language flags (ES, all answers; ZH Claude Fable 5.2, yes/no answers)".
+
 
 ---
 
@@ -364,3 +366,15 @@ No guard decision would have differed: while the call was in flight its reservat
 **(ii) The re-run pass.** §5.3 keeps v0.42's retry policy and re-run pass. The re-run pass of this one call was a later `acquire_v0_62.py --collect --window 2026-11-25 2026-12-02 --deviation-entry 3` with `--approve-projection "Pablo, Wed 2026-11-25 7:15 am CT, control chat: ok to rerun"` from the pre-registrant (`data/collect_v0_62_rerun.log`): start 08:38:44 CT, prereg and window guards passed (deadline 2026-11-28 06:00:30 UTC), 1,601 of 1,602 calls already done, spend $28.1219; the call started 14:38:45.95 UTC and answered ok at 14:39:03.01 UTC (08:38:45–08:39:03 CT; served gemini-4-argon, finish reason STOP, 47 input and 736 output tokens, $0.007454); spend $28.1294; collector exit 0 at 08:39:04 CT. The approval is in `v62_budget_state.json` (recorded 14:38:45.89 UTC, spend at approval $28.1219). The failed attempt line is kept above the answered line (append-only; 1,603 lines, 1,602 calls). The pass ran inside the 72-hour span (last call 8.64 h after the first). Read against the locked `run_collection`, the projection pause applies only while calls of later blocks remain unsent; none did, so this pass would not have paused without the approval either. Acquisition was then locked (commit 37ac08b).
 
 **What does not change:** the recorded spend in the raw file and budget state, the guard code, the coded tables, the scoring and every verdict.
+
+---
+
+## Entry 9 (after publication, 25 December 2026): the pages of one source
+
+**What was wrong.** The paper gave Steenkamp and Baumgartner (1998), *Journal of Consumer Research*, 25(1), as pages 78 to 90. The article runs from 78 to 107 (Crossref record 10.1086/209528).
+
+**What changes.** The pages in the reference list, and a line on the title page that points here. Nothing else in the paper.
+
+**How it was found.** Another session of the same AI model that helps to write our papers checked every reference against public records, and a second one opened the sources again before this note. No person has checked it.
+
+**Effect on the registered verdicts:** none.

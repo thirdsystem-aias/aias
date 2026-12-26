@@ -52,7 +52,7 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 Pre-registration: \texttt{v0.62-prereg-r1} (commit \texttt{e449b6c})\\
 locked on 12 November 2026 and deposited on OSF before the first study call\\[4pt]
 Data and code: OSF \texttt{ec6wh}, \texttt{v62}\\[4pt]
-November 2026 (r2)
+November 2026 (r2). One reference corrected on 25 December 2026 (log, Entry 9)
 
 \end{center}
 \end{titlepage}
@@ -369,7 +369,7 @@ Romaniuk, J., & Sharp, B. (2016). *How Brands Grow: Part 2*. Oxford University P
 
 Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know*. Oxford University Press.
 
-Steenkamp, J.-B. E. M., & Baumgartner, H. (1998). Assessing measurement invariance in cross-national consumer research. *Journal of Consumer Research*, 25(1), 78--90.
+Steenkamp, J.-B. E. M., & Baumgartner, H. (1998). Assessing measurement invariance in cross-national consumer research. *Journal of Consumer Research*, 25(1), 78--107.
 
 Programme records cited by version (OSF `ec6wh`; github.com/thirdsystem-aias/aias): the omnibus registries and phase papers of v0.19 (audiophile headphones, SSRN 6809182), v0.20 (skincare, SSRN 6811441), v0.21 (cosmetics, SSRN 6815378), v0.22 (automotive, SSRN 6829118) and v0.23 (premium spirits, SSRN 6834298); the English t₄ wave v0.42 (pre-registration `v0.42-prereg-r1`, OSF `ec6wh/v42`), whose panel, settings, coder and scored brand table this wave uses, and its erratum of 25 November 2026; and the Ranking instrument v1.14 (Stage 1, commit `3129674`).
 
