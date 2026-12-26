@@ -1,0 +1,998 @@
+{
+ "brands": [
+  "Jetblue Airways",
+  "Alaska Airlines"
+ ],
+ "terms": [
+  "/m/020v6m",
+  "/m/01n7kh"
+ ],
+ "params": {
+  "engine": "google_trends",
+  "data_type": "TIMESERIES",
+  "geo": "US",
+  "tz": "0",
+  "date": "2025-12-21 2026-12-19",
+  "q": "/m/020v6m,/m/01n7kh"
+ },
+ "ok": true,
+ "utc": "2026-12-24T21:53:21.250537+00:00",
+ "tries": [
+  {
+   "response": {
+    "search_metadata": {
+     "id": "6b2d943b5e3c5ccb41f6185a",
+     "status": "Success",
+     "json_endpoint": "https://serpapi.com/searches/p6leX-HS6NiL-MBZsfFp8k10VVrsCqPxEVBnF4nW8YU/6b2d943b5e3c5ccb41f6185a.json",
+     "markdown_endpoint": "https://serpapi.com/searches/p6leX-HS6NiL-MBZsfFp8k10VVrsCqPxEVBnF4nW8YU/6b2d943b5e3c5ccb41f6185a.md",
+     "created_at": "2026-12-24 21:52:59 UTC",
+     "processed_at": "2026-12-24 21:52:59 UTC",
+     "google_trends_url": "https://trends.google.com/trends/embed/explore/TIMESERIES?hl=en&tz=0&req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22%2Fm%2F020v6m%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%2C%7B%22keyword%22%3A%22%2Fm%2F01n7kh%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D",
+     "raw_html_file": "https://serpapi.com/searches/p6leX-HS6NiL-MBZsfFp8k10VVrsCqPxEVBnF4nW8YU/6b2d943b5e3c5ccb41f6185a.html",
+     "prettify_html_file": "https://serpapi.com/searches/p6leX-HS6NiL-MBZsfFp8k10VVrsCqPxEVBnF4nW8YU/6b2d943b5e3c5ccb41f6185a.prettify",
+     "total_time_taken": 1.5
+    },
+    "search_parameters": {
+     "engine": "google_trends",
+     "q": "/m/020v6m,/m/01n7kh",
+     "hl": "en",
+     "geo": "US",
+     "date": "2025-12-21 2026-12-19",
+     "tz": "0",
+     "data_type": "TIMESERIES"
+    },
+    "interest_over_time": {
+     "timeline_data": [
+      {
+       "date": "Dec 21 – 27, 2025",
+       "timestamp": "1766275200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "67",
+         "extracted_value": 67
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "48",
+         "extracted_value": 48
+        }
+       ]
+      },
+      {
+       "date": "Dec 28, 2025 – Jan 3, 2026",
+       "timestamp": "1766880000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "76",
+         "extracted_value": 76
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "54",
+         "extracted_value": 54
+        }
+       ]
+      },
+      {
+       "date": "Jan 4 – 10, 2026",
+       "timestamp": "1767484800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "68",
+         "extracted_value": 68
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "53",
+         "extracted_value": 53
+        }
+       ]
+      },
+      {
+       "date": "Jan 11 – 17, 2026",
+       "timestamp": "1768089600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "46",
+         "extracted_value": 46
+        }
+       ]
+      },
+      {
+       "date": "Jan 18 – 24, 2026",
+       "timestamp": "1768694400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "62",
+         "extracted_value": 62
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        }
+       ]
+      },
+      {
+       "date": "Jan 25 – 31, 2026",
+       "timestamp": "1769299200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "60",
+         "extracted_value": 60
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "42",
+         "extracted_value": 42
+        }
+       ]
+      },
+      {
+       "date": "Feb 1 – 7, 2026",
+       "timestamp": "1769904000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "55",
+         "extracted_value": 55
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "43",
+         "extracted_value": 43
+        }
+       ]
+      },
+      {
+       "date": "Feb 8 – 14, 2026",
+       "timestamp": "1770508800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        }
+       ]
+      },
+      {
+       "date": "Feb 15 – 21, 2026",
+       "timestamp": "1771113600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "69",
+         "extracted_value": 69
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "51",
+         "extracted_value": 51
+        }
+       ]
+      },
+      {
+       "date": "Feb 22 – 28, 2026",
+       "timestamp": "1771718400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "71",
+         "extracted_value": 71
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "55",
+         "extracted_value": 55
+        }
+       ]
+      },
+      {
+       "date": "Mar 1 – 7, 2026",
+       "timestamp": "1772323200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "67",
+         "extracted_value": 67
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "54",
+         "extracted_value": 54
+        }
+       ]
+      },
+      {
+       "date": "Mar 8 – 14, 2026",
+       "timestamp": "1772928000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "76",
+         "extracted_value": 76
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "61",
+         "extracted_value": 61
+        }
+       ]
+      },
+      {
+       "date": "Mar 15 – 21, 2026",
+       "timestamp": "1773532800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "75",
+         "extracted_value": 75
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "56",
+         "extracted_value": 56
+        }
+       ]
+      },
+      {
+       "date": "Mar 22 – 28, 2026",
+       "timestamp": "1774137600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "64",
+         "extracted_value": 64
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "51",
+         "extracted_value": 51
+        }
+       ]
+      },
+      {
+       "date": "Mar 29 – Apr 4, 2026",
+       "timestamp": "1774742400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "51",
+         "extracted_value": 51
+        }
+       ]
+      },
+      {
+       "date": "Apr 5 – 11, 2026",
+       "timestamp": "1775347200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "51",
+         "extracted_value": 51
+        }
+       ]
+      },
+      {
+       "date": "Apr 12 – 18, 2026",
+       "timestamp": "1775952000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "55",
+         "extracted_value": 55
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "50",
+         "extracted_value": 50
+        }
+       ]
+      },
+      {
+       "date": "Apr 19 – 25, 2026",
+       "timestamp": "1776556800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "58",
+         "extracted_value": 58
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "51",
+         "extracted_value": 51
+        }
+       ]
+      },
+      {
+       "date": "Apr 26 – May 2, 2026",
+       "timestamp": "1777161600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "62",
+         "extracted_value": 62
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "50",
+         "extracted_value": 50
+        }
+       ]
+      },
+      {
+       "date": "May 3 – 9, 2026",
+       "timestamp": "1777766400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "68",
+         "extracted_value": 68
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "51",
+         "extracted_value": 51
+        }
+       ]
+      },
+      {
+       "date": "May 10 – 16, 2026",
+       "timestamp": "1778371200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "56",
+         "extracted_value": 56
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "52",
+         "extracted_value": 52
+        }
+       ]
+      },
+      {
+       "date": "May 17 – 23, 2026",
+       "timestamp": "1778976000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "63",
+         "extracted_value": 63
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "53",
+         "extracted_value": 53
+        }
+       ]
+      },
+      {
+       "date": "May 24 – 30, 2026",
+       "timestamp": "1779580800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "53",
+         "extracted_value": 53
+        }
+       ]
+      },
+      {
+       "date": "May 31 – Jun 6, 2026",
+       "timestamp": "1780185600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "58",
+         "extracted_value": 58
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "57",
+         "extracted_value": 57
+        }
+       ]
+      },
+      {
+       "date": "Jun 7 – 13, 2026",
+       "timestamp": "1780790400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "61",
+         "extracted_value": 61
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "57",
+         "extracted_value": 57
+        }
+       ]
+      },
+      {
+       "date": "Jun 14 – 20, 2026",
+       "timestamp": "1781395200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "56",
+         "extracted_value": 56
+        }
+       ]
+      },
+      {
+       "date": "Jun 21 – 27, 2026",
+       "timestamp": "1782000000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "61",
+         "extracted_value": 61
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "59",
+         "extracted_value": 59
+        }
+       ]
+      },
+      {
+       "date": "Jun 28 – Jul 4, 2026",
+       "timestamp": "1782604800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "63",
+         "extracted_value": 63
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "57",
+         "extracted_value": 57
+        }
+       ]
+      },
+      {
+       "date": "Jul 5 – 11, 2026",
+       "timestamp": "1783209600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "80",
+         "extracted_value": 80
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "58",
+         "extracted_value": 58
+        }
+       ]
+      },
+      {
+       "date": "Jul 12 – 18, 2026",
+       "timestamp": "1783814400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "72",
+         "extracted_value": 72
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "57",
+         "extracted_value": 57
+        }
+       ]
+      },
+      {
+       "date": "Jul 19 – 25, 2026",
+       "timestamp": "1784419200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "78",
+         "extracted_value": 78
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "100",
+         "extracted_value": 100
+        }
+       ]
+      },
+      {
+       "date": "Jul 26 – Aug 1, 2026",
+       "timestamp": "1785024000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "69",
+         "extracted_value": 69
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "60",
+         "extracted_value": 60
+        }
+       ]
+      },
+      {
+       "date": "Aug 2 – 8, 2026",
+       "timestamp": "1785628800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "76",
+         "extracted_value": 76
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "59",
+         "extracted_value": 59
+        }
+       ]
+      },
+      {
+       "date": "Aug 9 – 15, 2026",
+       "timestamp": "1786233600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "69",
+         "extracted_value": 69
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "66",
+         "extracted_value": 66
+        }
+       ]
+      },
+      {
+       "date": "Aug 16 – 22, 2026",
+       "timestamp": "1786838400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "55",
+         "extracted_value": 55
+        }
+       ]
+      },
+      {
+       "date": "Aug 23 – 29, 2026",
+       "timestamp": "1787443200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        }
+       ]
+      },
+      {
+       "date": "Aug 30 – Sep 5, 2026",
+       "timestamp": "1788048000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "58",
+         "extracted_value": 58
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "44",
+         "extracted_value": 44
+        }
+       ]
+      },
+      {
+       "date": "Sep 6 – 12, 2026",
+       "timestamp": "1788652800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "50",
+         "extracted_value": 50
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "43",
+         "extracted_value": 43
+        }
+       ]
+      },
+      {
+       "date": "Sep 13 – 19, 2026",
+       "timestamp": "1789257600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "37",
+         "extracted_value": 37
+        }
+       ]
+      },
+      {
+       "date": "Sep 20 – 26, 2026",
+       "timestamp": "1789862400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "49",
+         "extracted_value": 49
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "37",
+         "extracted_value": 37
+        }
+       ]
+      },
+      {
+       "date": "Sep 27 – Oct 3, 2026",
+       "timestamp": "1790467200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "49",
+         "extracted_value": 49
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "41",
+         "extracted_value": 41
+        }
+       ]
+      },
+      {
+       "date": "Oct 4 – 10, 2026",
+       "timestamp": "1791072000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "52",
+         "extracted_value": 52
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "43",
+         "extracted_value": 43
+        }
+       ]
+      },
+      {
+       "date": "Oct 11 – 17, 2026",
+       "timestamp": "1791676800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "54",
+         "extracted_value": 54
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "41",
+         "extracted_value": 41
+        }
+       ]
+      },
+      {
+       "date": "Oct 18 – 24, 2026",
+       "timestamp": "1792281600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "50",
+         "extracted_value": 50
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "38",
+         "extracted_value": 38
+        }
+       ]
+      },
+      {
+       "date": "Oct 25 – 31, 2026",
+       "timestamp": "1792886400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "50",
+         "extracted_value": 50
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "35",
+         "extracted_value": 35
+        }
+       ]
+      },
+      {
+       "date": "Nov 1 – 7, 2026",
+       "timestamp": "1793491200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "56",
+         "extracted_value": 56
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "38",
+         "extracted_value": 38
+        }
+       ]
+      },
+      {
+       "date": "Nov 8 – 14, 2026",
+       "timestamp": "1794096000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "58",
+         "extracted_value": 58
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "43",
+         "extracted_value": 43
+        }
+       ]
+      },
+      {
+       "date": "Nov 15 – 21, 2026",
+       "timestamp": "1794700800",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "60",
+         "extracted_value": 60
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "41",
+         "extracted_value": 41
+        }
+       ]
+      },
+      {
+       "date": "Nov 22 – 28, 2026",
+       "timestamp": "1795305600",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "56",
+         "extracted_value": 56
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "40",
+         "extracted_value": 40
+        }
+       ]
+      },
+      {
+       "date": "Nov 29 – Dec 5, 2026",
+       "timestamp": "1795910400",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "56",
+         "extracted_value": 56
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "43",
+         "extracted_value": 43
+        }
+       ]
+      },
+      {
+       "date": "Dec 6 – 12, 2026",
+       "timestamp": "1796515200",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "48",
+         "extracted_value": 48
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "35",
+         "extracted_value": 35
+        }
+       ]
+      },
+      {
+       "date": "Dec 13 – 19, 2026",
+       "timestamp": "1797120000",
+       "values": [
+        {
+         "query": "/m/020v6m",
+         "query_index": 0,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "/m/01n7kh",
+         "query_index": 1,
+         "value": "38",
+         "extracted_value": 38
+        }
+       ]
+      }
+     ],
+     "averages": [
+      {
+       "query": "/m/020v6m",
+       "value": 61
+      },
+      {
+       "query": "/m/01n7kh",
+       "value": 50
+      }
+     ]
+    }
+   },
+   "problems": []
+  }
+ ]
+}

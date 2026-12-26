@@ -1,0 +1,65 @@
+{
+ "brands_with_both_numbers": 176,
+ "brands_used": 144,
+ "questions": 16,
+ "pull_1_with_pull_2": 0.9982268256998642,
+ "topic_with_words": 0.6415500523684644,
+ "reliability_of_searched": 0.7816393431839888,
+ "correlation": [
+  0.6798478541680122,
+  0.5619762891440764,
+  0.7706576056307589
+ ],
+ "corrected": [
+  0.8017050363623124,
+  0.6627059548115694,
+  0.9087916950200626
+ ],
+ "result": "STOP: TOO CLOSE TO TELL APART",
+ "requests": 194,
+ "joins": {
+  "ok": 90
+ },
+ "topic_and_words_too_far_apart": [
+  "Aveeno",
+  "Benefit",
+  "CLINIQUE",
+  "Calvin Klein",
+  "Campbell's",
+  "Coach",
+  "Colgate",
+  "Delta",
+  "Domino's Pizza",
+  "Fidelity Investments",
+  "Gap",
+  "Hampton Inn",
+  "Hershey's",
+  "Hilton",
+  "Kellogg's",
+  "Lactaid",
+  "Maybelline",
+  "Michael Kors",
+  "Monster",
+  "M·A·C",
+  "Neutrogena",
+  "Nordstrom",
+  "Philadelphia",
+  "Quaker",
+  "Sam's Club",
+  "Spam",
+  "Sprite",
+  "Subway",
+  "Under Armour",
+  "Wayfair",
+  "Wyndham"
+ ],
+ "asked_by_words_only": [
+  "Busch",
+  "Double Tree",
+  "Lactaid",
+  "Lean Cuisine",
+  "Michelob"
+ ],
+ "no_searches_found": [],
+ "read_utc": "2026-12-26T14:47:07.077087+00:00"
+}

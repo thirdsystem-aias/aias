@@ -1,0 +1,50 @@
+{
+ "brands": [
+  "Lean Cuisine"
+ ],
+ "terms": [
+  "/m/0fj04x"
+ ],
+ "params": {
+  "engine": "google_trends",
+  "data_type": "TIMESERIES",
+  "geo": "US",
+  "tz": "0",
+  "date": "2025-12-21 2026-12-19",
+  "q": "/m/0fj04x"
+ },
+ "ok": true,
+ "utc": "2026-12-24T21:38:45.946581+00:00",
+ "tries": [
+  {
+   "response": {
+    "search_metadata": {
+     "id": "6b2d90ccd20e16a0cb2f359b",
+     "status": "Success",
+     "json_endpoint": "https://serpapi.com/searches/k9K0Vb0QNVz1Gvv_PtAW0uO5wi2meHFSW4WjmYKE5A0/6b2d90ccd20e16a0cb2f359b.json",
+     "markdown_endpoint": "https://serpapi.com/searches/k9K0Vb0QNVz1Gvv_PtAW0uO5wi2meHFSW4WjmYKE5A0/6b2d90ccd20e16a0cb2f359b.md",
+     "created_at": "2026-12-24 21:38:20 UTC",
+     "processed_at": "2026-12-24 21:38:20 UTC",
+     "google_trends_url": "https://trends.google.com/trends/embed/explore/TIMESERIES?hl=en&tz=0&req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22%2Fm%2F0fj04x%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D",
+     "raw_html_file": "https://serpapi.com/searches/k9K0Vb0QNVz1Gvv_PtAW0uO5wi2meHFSW4WjmYKE5A0/6b2d90ccd20e16a0cb2f359b.html",
+     "prettify_html_file": "https://serpapi.com/searches/k9K0Vb0QNVz1Gvv_PtAW0uO5wi2meHFSW4WjmYKE5A0/6b2d90ccd20e16a0cb2f359b.prettify",
+     "total_time_taken": 5.66
+    },
+    "search_parameters": {
+     "engine": "google_trends",
+     "q": "/m/0fj04x",
+     "hl": "en",
+     "geo": "US",
+     "date": "2025-12-21 2026-12-19",
+     "tz": "0",
+     "data_type": "TIMESERIES"
+    },
+    "search_information": {
+     "organic_results_state": "Fully empty"
+    },
+    "error": "Google Trends hasn't returned any results for this query."
+   },
+   "problems": []
+  }
+ ]
+}

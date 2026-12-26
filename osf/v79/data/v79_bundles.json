@@ -1,0 +1,1924 @@
+{
+ "bundles": {
+  "supermarkets": [
+   [
+    "Publix",
+    "Kroger",
+    "Whole Foods",
+    "Safeway",
+    "Food Lion"
+   ],
+   [
+    "Food Lion",
+    "Stop & Shop",
+    "Food 4 Less"
+   ]
+  ],
+  "stores": [
+   [
+    "Walmart",
+    "Costco",
+    "Target",
+    "Sam's Club",
+    "Macy's"
+   ],
+   [
+    "Macy's",
+    "Kohl's",
+    "Dollar Tree",
+    "Dollar General",
+    "Nordstrom"
+   ],
+   [
+    "Nordstrom",
+    "Ross Dress For Less",
+    "Marshalls",
+    "T.J. Maxx",
+    "Burlington"
+   ],
+   [
+    "Burlington",
+    "Family Dollar"
+   ]
+  ],
+  "home stores": [
+   [
+    "Home Depot",
+    "Lowe's",
+    "Tractor Supply",
+    "Sherwin-Williams",
+    "HomeGoods"
+   ],
+   [
+    "HomeGoods",
+    "Wayfair"
+   ]
+  ],
+  "banks": [
+   [
+    "Chase",
+    "Capital One",
+    "Bank of America",
+    "Wells Fargo",
+    "Citi"
+   ],
+   [
+    "Citi",
+    "PNC",
+    "U.S. Bank",
+    "Truist",
+    "Huntington"
+   ],
+   [
+    "Huntington",
+    "Regions Financial Corporation",
+    "M&T Bank",
+    "Citizens",
+    "Fifth Third Bank"
+   ],
+   [
+    "Fifth Third Bank",
+    "KeyBank",
+    "Ally"
+   ]
+  ],
+  "investment firms": [
+   [
+    "JP Morgan",
+    "Fidelity Investments",
+    "Charles Schwab",
+    "Vanguard",
+    "Morgan Stanley"
+   ],
+   [
+    "Morgan Stanley",
+    "Goldman Sachs",
+    "Blackrock",
+    "Merrill Lynch",
+    "Raymond James"
+   ],
+   [
+    "Raymond James",
+    "Ameriprise Financial",
+    "State Street",
+    "Franklin Templeton Investments",
+    "Northern Trust"
+   ]
+  ],
+  "restaurants": [
+   [
+    "McDonald's",
+    "Starbucks",
+    "Chick-fil-A",
+    "Taco Bell",
+    "Chipotle"
+   ],
+   [
+    "Chipotle",
+    "Dunkin'",
+    "Subway",
+    "Burger King",
+    "Texas Roadhouse"
+   ],
+   [
+    "Texas Roadhouse",
+    "Wendy's",
+    "Pizza Hut",
+    "Olive Garden",
+    "Panera Bread"
+   ],
+   [
+    "Panera Bread",
+    "KFC",
+    "Domino's Pizza",
+    "Popeyes",
+    "Dutch Bros"
+   ],
+   [
+    "Dutch Bros",
+    "Jack In The Box"
+   ]
+  ],
+  "soft drinks": [
+   [
+    "Coca-Cola",
+    "Dr Pepper",
+    "Monster",
+    "Pepsi",
+    "Gatorade"
+   ],
+   [
+    "Gatorade",
+    "Sprite",
+    "Mountain Dew",
+    "Fanta",
+    "7-Up"
+   ]
+  ],
+  "beers": [
+   [
+    "Budweiser",
+    "Michelob",
+    "Bud Light",
+    "Miller Lite",
+    "Coors Light"
+   ],
+   [
+    "Coors Light",
+    "Busch"
+   ]
+  ],
+  "clothing": [
+   [
+    "Nike",
+    "Coach",
+    "New Balance",
+    "Old Navy",
+    "Victoria's Secret"
+   ],
+   [
+    "Victoria's Secret",
+    "Gap",
+    "Polo Ralph Lauren",
+    "American Eagle Outfitters",
+    "Levi's"
+   ],
+   [
+    "Levi's",
+    "The North Face",
+    "Skechers",
+    "Converse",
+    "Under Armour"
+   ],
+   [
+    "Under Armour",
+    "Michael Kors",
+    "Timberland",
+    "Calvin Klein",
+    "Tommy Hilfiger"
+   ]
+  ],
+  "personal care": [
+   [
+    "Oral-B",
+    "Olay",
+    "Colgate",
+    "Gillette",
+    "Old Spice"
+   ],
+   [
+    "Old Spice",
+    "Arm & Hammer",
+    "Pantene",
+    "Head & Shoulders",
+    "Listerine"
+   ],
+   [
+    "Listerine",
+    "Neutrogena",
+    "Aveeno",
+    "Johnson's"
+   ]
+  ],
+  "make-up": [
+   [
+    "M·A·C",
+    "Estée Lauder",
+    "Benefit",
+    "CLINIQUE",
+    "Maybelline"
+   ]
+  ],
+  "airlines": [
+   [
+    "American Airlines",
+    "Delta",
+    "United Airlines",
+    "Southwest Airlines",
+    "Jetblue Airways"
+   ],
+   [
+    "Jetblue Airways",
+    "Alaska Airlines"
+   ]
+  ],
+  "car and home insurance": [
+   [
+    "Progressive",
+    "Allstate",
+    "GEICO",
+    "Travelers",
+    "The Hartford"
+   ],
+   [
+    "The Hartford",
+    "Chubb",
+    "Cincinnati"
+   ]
+  ],
+  "life insurance": [
+   [
+    "Metlife",
+    "Principal",
+    "Aflac",
+    "Transamerica",
+    "Prudential (US)"
+   ],
+   [
+    "Prudential (US)",
+    "Unum"
+   ]
+  ],
+  "snacks and sweets": [
+   [
+    "Oreo",
+    "Doritos",
+    "Cheetos",
+    "Hershey's",
+    "Lay's"
+   ],
+   [
+    "Lay's",
+    "Ruffles",
+    "Tostitos",
+    "Reese's",
+    "Nature Valley"
+   ],
+   [
+    "Nature Valley",
+    "Pepperidge Farm",
+    "Wrigley's"
+   ]
+  ],
+  "packaged food": [
+   [
+    "Philadelphia",
+    "Spam",
+    "Cheerios",
+    "Campbell's",
+    "Tyson"
+   ],
+   [
+    "Tyson",
+    "Kellogg's",
+    "Lactaid",
+    "Hormel",
+    "Yoplait"
+   ],
+   [
+    "Yoplait",
+    "Oscar Mayer",
+    "Stouffer's",
+    "Lean Cuisine",
+    "McCormick"
+   ],
+   [
+    "McCormick",
+    "Sanderson Farms",
+    "Quaker"
+   ]
+  ],
+  "hotels": [
+   [
+    "Marriott",
+    "Hilton",
+    "Hyatt",
+    "Holiday Inn",
+    "Courtyard"
+   ],
+   [
+    "Courtyard",
+    "Double Tree",
+    "Wyndham",
+    "Hampton Inn",
+    "Ramada"
+   ]
+  ]
+ },
+ "terms": {
+  "Whole Foods": {
+   "category": "supermarkets",
+   "source": "topic",
+   "terms": [
+    "/m/02xf2l",
+    "/m/02xf2l",
+    "whole foods"
+   ]
+  },
+  "Kroger": {
+   "category": "supermarkets",
+   "source": "topic",
+   "terms": [
+    "/m/0204w9",
+    "/m/0204w9",
+    "kroger"
+   ]
+  },
+  "Publix": {
+   "category": "supermarkets",
+   "source": "topic",
+   "terms": [
+    "/m/03p3081",
+    "/m/03p3081",
+    "publix"
+   ]
+  },
+  "Safeway": {
+   "category": "supermarkets",
+   "source": "topic",
+   "terms": [
+    "/m/03lpnx",
+    "/m/03lpnx",
+    "safeway"
+   ]
+  },
+  "Food Lion": {
+   "category": "supermarkets",
+   "source": "topic",
+   "terms": [
+    "/m/03_z9k",
+    "/m/03_z9k",
+    "food lion"
+   ]
+  },
+  "Stop & Shop": {
+   "category": "supermarkets",
+   "source": "topic",
+   "terms": [
+    "/m/0507cl",
+    "/m/0507cl",
+    "stop and shop"
+   ]
+  },
+  "Food 4 Less": {
+   "category": "supermarkets",
+   "source": "topic",
+   "terms": [
+    "/m/0fnf7c",
+    "/m/0fnf7c",
+    "food 4 less"
+   ]
+  },
+  "Target": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/01b39j",
+    "/m/01b39j",
+    "target"
+   ]
+  },
+  "Walmart": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/0841v",
+    "/m/0841v",
+    "walmart"
+   ]
+  },
+  "Kohl's": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/037x4r",
+    "/m/037x4r",
+    "kohls"
+   ]
+  },
+  "Macy's": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/01pkxd",
+    "/m/01pkxd",
+    "macys"
+   ]
+  },
+  "Dollar Tree": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/040rs1",
+    "/m/040rs1",
+    "dollar tree"
+   ]
+  },
+  "Costco": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/029f32",
+    "/m/029f32",
+    "costco"
+   ]
+  },
+  "Marshalls": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/01f3x4",
+    "/m/01f3x4",
+    "marshalls"
+   ]
+  },
+  "T.J. Maxx": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/097b3s",
+    "/m/097b3s",
+    "tj maxx"
+   ]
+  },
+  "Sam's Club": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/02wqsl",
+    "/m/02wqsl",
+    "sams club"
+   ]
+  },
+  "Family Dollar": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/04c5hg",
+    "/m/04c5hg",
+    "family dollar"
+   ]
+  },
+  "Dollar General": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/0204_2",
+    "/m/0204_2",
+    "dollar general"
+   ]
+  },
+  "Nordstrom": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/01fc_q",
+    "/m/01fc_q",
+    "nordstrom"
+   ]
+  },
+  "Burlington": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/03p5mm",
+    "/m/03p5mm",
+    "burlington coat factory"
+   ]
+  },
+  "Ross Dress For Less": {
+   "category": "stores",
+   "source": "topic",
+   "terms": [
+    "/m/08950y",
+    "/m/08950y",
+    "ross dress for less"
+   ]
+  },
+  "Home Depot": {
+   "category": "home stores",
+   "source": "topic",
+   "terms": [
+    "/m/01zj1t",
+    "/m/01zj1t",
+    "home depot"
+   ]
+  },
+  "Lowe's": {
+   "category": "home stores",
+   "source": "topic",
+   "terms": [
+    "/m/037922",
+    "/m/037922",
+    "lowes"
+   ]
+  },
+  "HomeGoods": {
+   "category": "home stores",
+   "source": "topic",
+   "terms": [
+    "/m/026gmzt",
+    "/m/026gmzt",
+    "homegoods"
+   ]
+  },
+  "Wayfair": {
+   "category": "home stores",
+   "source": "topic",
+   "terms": [
+    "/m/02x44_z",
+    "/m/02x44_z",
+    "wayfair"
+   ]
+  },
+  "Sherwin-Williams": {
+   "category": "home stores",
+   "source": "topic",
+   "terms": [
+    "/m/073wzx",
+    "/m/073wzx",
+    "sherwin williams"
+   ]
+  },
+  "Tractor Supply": {
+   "category": "home stores",
+   "source": "topic",
+   "terms": [
+    "/m/0378_f",
+    "/m/0378_f",
+    "tractor supply"
+   ]
+  },
+  "Bank of America": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/01yx7f",
+    "/m/01yx7f",
+    "bank of america"
+   ]
+  },
+  "Wells Fargo": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/01kdws",
+    "/m/01kdws",
+    "wells fargo"
+   ]
+  },
+  "Capital One": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/04c_q_",
+    "/m/04c_q_",
+    "capital one"
+   ]
+  },
+  "Chase": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/0221wv",
+    "/m/0221wv",
+    "chase bank"
+   ]
+  },
+  "Citi": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/01hlzm",
+    "/m/01hlzm",
+    "citibank"
+   ]
+  },
+  "U.S. Bank": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/02l7_f",
+    "/m/02l7_f",
+    "us bank"
+   ]
+  },
+  "PNC": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/04nfwb",
+    "/m/04nfwb",
+    "pnc bank"
+   ]
+  },
+  "Citizens": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/035ks0",
+    "/m/035ks0",
+    "citizens bank"
+   ]
+  },
+  "Ally": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/06dmpk",
+    "/m/06dmpk",
+    "ally bank"
+   ]
+  },
+  "Fifth Third Bank": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/0479p3",
+    "/m/0479p3",
+    "fifth third bank"
+   ]
+  },
+  "Truist": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/04vrhz",
+    "/m/04vrhz",
+    "truist bank"
+   ]
+  },
+  "KeyBank": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/07j0sp",
+    "/m/07j0sp",
+    "keybank"
+   ]
+  },
+  "Huntington": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/026ms7d",
+    "/m/026ms7d",
+    "huntington bank"
+   ]
+  },
+  "M&T Bank": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/03vytj",
+    "/m/03vytj",
+    "m&t bank"
+   ]
+  },
+  "Regions Financial Corporation": {
+   "category": "banks",
+   "source": "topic",
+   "terms": [
+    "/m/09hssh",
+    "/m/09hssh",
+    "regions bank"
+   ]
+  },
+  "Fidelity Investments": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/028q26",
+    "/m/028q26",
+    "fidelity investments"
+   ]
+  },
+  "JP Morgan": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/01hlwv",
+    "/m/01hlwv",
+    "jp morgan"
+   ]
+  },
+  "Vanguard": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/033778",
+    "/m/033778",
+    "vanguard"
+   ]
+  },
+  "Charles Schwab": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/04c_rb",
+    "/m/04c_rb",
+    "charles schwab"
+   ]
+  },
+  "Goldman Sachs": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/01xdn1",
+    "/m/01xdn1",
+    "goldman sachs"
+   ]
+  },
+  "Morgan Stanley": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/0jvs0",
+    "/m/0jvs0",
+    "morgan stanley"
+   ]
+  },
+  "Merrill Lynch": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/01kb4x",
+    "/m/01kb4x",
+    "merrill lynch"
+   ]
+  },
+  "Ameriprise Financial": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/077qlb",
+    "/m/077qlb",
+    "ameriprise financial"
+   ]
+  },
+  "Franklin Templeton Investments": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/04ds24",
+    "/m/04ds24",
+    "franklin templeton"
+   ]
+  },
+  "Raymond James": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/03p31c0",
+    "/m/03p31c0",
+    "raymond james financial"
+   ]
+  },
+  "Blackrock": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/06qnpn",
+    "/m/06qnpn",
+    "blackrock"
+   ]
+  },
+  "Northern Trust": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/0c0vmt",
+    "/m/0c0vmt",
+    "northern trust"
+   ]
+  },
+  "State Street": {
+   "category": "investment firms",
+   "source": "topic",
+   "terms": [
+    "/m/06nlq",
+    "/m/06nlq",
+    "state street bank"
+   ]
+  },
+  "McDonald's": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/07gyp7",
+    "/m/07gyp7",
+    "mcdonalds"
+   ]
+  },
+  "KFC": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/09b6t",
+    "/m/09b6t",
+    "kfc"
+   ]
+  },
+  "Subway": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/0f7q4",
+    "/m/0f7q4",
+    "subway restaurant"
+   ]
+  },
+  "Domino's Pizza": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/03clwm",
+    "/m/03clwm",
+    "dominos"
+   ]
+  },
+  "Burger King": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/01601q",
+    "/m/01601q",
+    "burger king"
+   ]
+  },
+  "Starbucks": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/018c_r",
+    "/m/018c_r",
+    "starbucks"
+   ]
+  },
+  "Wendy's": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/086zn",
+    "/m/086zn",
+    "wendys"
+   ]
+  },
+  "Taco Bell": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/09cg6",
+    "/m/09cg6",
+    "taco bell"
+   ]
+  },
+  "Dunkin'": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/02ccc5",
+    "/m/02ccc5",
+    "dunkin"
+   ]
+  },
+  "Pizza Hut": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/09cfq",
+    "/m/09cfq",
+    "pizza hut"
+   ]
+  },
+  "Chick-fil-A": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/02cctq",
+    "/m/02cctq",
+    "chick fil a"
+   ]
+  },
+  "Chipotle": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/01b566",
+    "/m/01b566",
+    "chipotle"
+   ]
+  },
+  "Olive Garden": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/02_vn6",
+    "/m/02_vn6",
+    "olive garden"
+   ]
+  },
+  "Popeyes": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/03sqmf",
+    "/m/03sqmf",
+    "popeyes"
+   ]
+  },
+  "Panera Bread": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/03pk18",
+    "/m/03pk18",
+    "panera bread"
+   ]
+  },
+  "Texas Roadhouse": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/0b1cnr",
+    "/m/0b1cnr",
+    "texas roadhouse"
+   ]
+  },
+  "Jack In The Box": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/0168fd",
+    "/m/0168fd",
+    "jack in the box"
+   ]
+  },
+  "Dutch Bros": {
+   "category": "restaurants",
+   "source": "topic",
+   "terms": [
+    "/m/05q6535",
+    "/m/05q6535",
+    "dutch bros"
+   ]
+  },
+  "Coca-Cola": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/01yvs",
+    "/m/01yvs",
+    "coca cola"
+   ]
+  },
+  "Pepsi": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/064d7",
+    "/m/064d7",
+    "pepsi"
+   ]
+  },
+  "Mountain Dew": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/0dp88",
+    "/m/0dp88",
+    "mountain dew"
+   ]
+  },
+  "Dr Pepper": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/01k_xm",
+    "/m/01k_xm",
+    "dr pepper"
+   ]
+  },
+  "7-Up": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/0f7m2",
+    "/m/0f7m2",
+    "7up"
+   ]
+  },
+  "Sprite": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/03fqll",
+    "/m/03fqll",
+    "sprite"
+   ]
+  },
+  "Gatorade": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/01ghgx",
+    "/m/01ghgx",
+    "gatorade"
+   ]
+  },
+  "Fanta": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/021_jr",
+    "/m/021_jr",
+    "fanta"
+   ]
+  },
+  "Monster": {
+   "category": "soft drinks",
+   "source": "topic",
+   "terms": [
+    "/m/061dl5",
+    "/m/061dl5",
+    "monster energy"
+   ]
+  },
+  "Budweiser": {
+   "category": "beers",
+   "source": "topic",
+   "terms": [
+    "/m/01jp3",
+    "/m/01jp3",
+    "budweiser"
+   ]
+  },
+  "Bud Light": {
+   "category": "beers",
+   "source": "topic",
+   "terms": [
+    "/g/11c4bftnjd",
+    "/g/11c4bftnjd",
+    "bud light"
+   ]
+  },
+  "Miller Lite": {
+   "category": "beers",
+   "source": "topic",
+   "terms": [
+    "/m/04747g",
+    "/m/04747g",
+    "miller lite"
+   ]
+  },
+  "Coors Light": {
+   "category": "beers",
+   "source": "topic",
+   "terms": [
+    "/m/09ry4fb",
+    "/m/09ry4fb",
+    "coors light"
+   ]
+  },
+  "Michelob": {
+   "category": "beers",
+   "source": "words",
+   "terms": [
+    "michelob",
+    "michelob",
+    "michelob"
+   ]
+  },
+  "Busch": {
+   "category": "beers",
+   "source": "text",
+   "terms": [
+    "busch beer",
+    "busch beer",
+    "busch beer"
+   ]
+  },
+  "Nike": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/0lwkh",
+    "/m/0lwkh",
+    "nike"
+   ]
+  },
+  "Old Navy": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/0263lp",
+    "/m/0263lp",
+    "old navy"
+   ]
+  },
+  "Levi's": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/02j46m",
+    "/m/02j46m",
+    "levis"
+   ]
+  },
+  "Gap": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/01yfp7",
+    "/m/01yfp7",
+    "gap store"
+   ]
+  },
+  "Skechers": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/05x2kg",
+    "/m/05x2kg",
+    "skechers"
+   ]
+  },
+  "Victoria's Secret": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/02pvjn",
+    "/m/02pvjn",
+    "victoria secret"
+   ]
+  },
+  "Under Armour": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/03sdzf",
+    "/m/03sdzf",
+    "under armour"
+   ]
+  },
+  "Converse": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/0140d2",
+    "/m/0140d2",
+    "converse shoes"
+   ]
+  },
+  "Calvin Klein": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/02r33n4",
+    "/m/02r33n4",
+    "calvin klein"
+   ]
+  },
+  "Tommy Hilfiger": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/0b6p4fq",
+    "/m/0b6p4fq",
+    "tommy hilfiger"
+   ]
+  },
+  "New Balance": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/08dr90",
+    "/m/08dr90",
+    "new balance"
+   ]
+  },
+  "Polo Ralph Lauren": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/04lg33",
+    "/m/04lg33",
+    "ralph lauren"
+   ]
+  },
+  "The North Face": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/04n92b",
+    "/m/04n92b",
+    "the north face"
+   ]
+  },
+  "American Eagle Outfitters": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/034zyt",
+    "/m/034zyt",
+    "american eagle"
+   ]
+  },
+  "Timberland": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/05kv16",
+    "/m/05kv16",
+    "timberland boots"
+   ]
+  },
+  "Michael Kors": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/0775qkt",
+    "/m/0775qkt",
+    "michael kors"
+   ]
+  },
+  "Coach": {
+   "category": "clothing",
+   "source": "topic",
+   "terms": [
+    "/m/0s9mxly",
+    "/m/0s9mxly",
+    "coach purse"
+   ]
+  },
+  "Colgate": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/02q67s7",
+    "/m/02q67s7",
+    "colgate toothpaste"
+   ]
+  },
+  "Oral-B": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/08ztxp",
+    "/m/08ztxp",
+    "oral b"
+   ]
+  },
+  "Gillette": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/0yf2y14",
+    "/m/0yf2y14",
+    "gillette"
+   ]
+  },
+  "Old Spice": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/024g32",
+    "/m/024g32",
+    "old spice"
+   ]
+  },
+  "Listerine": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/04qr2",
+    "/m/04qr2",
+    "listerine"
+   ]
+  },
+  "Head & Shoulders": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/05nrjz",
+    "/m/05nrjz",
+    "head and shoulders"
+   ]
+  },
+  "Arm & Hammer": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/036q1c",
+    "/m/036q1c",
+    "arm and hammer"
+   ]
+  },
+  "Neutrogena": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/061t8w",
+    "/m/061t8w",
+    "neutrogena"
+   ]
+  },
+  "Olay": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/07d8ml",
+    "/m/07d8ml",
+    "olay"
+   ]
+  },
+  "Pantene": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/07dwy3",
+    "/m/07dwy3",
+    "pantene"
+   ]
+  },
+  "Aveeno": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/0gf2zj",
+    "/m/0gf2zj",
+    "aveeno"
+   ]
+  },
+  "Johnson's": {
+   "category": "personal care",
+   "source": "topic",
+   "terms": [
+    "/m/011jpl7g",
+    "/m/011jpl7g",
+    "johnsons baby"
+   ]
+  },
+  "Maybelline": {
+   "category": "make-up",
+   "source": "topic",
+   "terms": [
+    "/m/0myrq",
+    "/m/0myrq",
+    "maybelline"
+   ]
+  },
+  "Estée Lauder": {
+   "category": "make-up",
+   "source": "topic",
+   "terms": [
+    "/m/02mr_1",
+    "/m/02mr_1",
+    "estee lauder"
+   ]
+  },
+  "CLINIQUE": {
+   "category": "make-up",
+   "source": "topic",
+   "terms": [
+    "/m/06t208",
+    "/m/06t208",
+    "clinique"
+   ]
+  },
+  "M·A·C": {
+   "category": "make-up",
+   "source": "topic",
+   "terms": [
+    "/m/0gymbj",
+    "/m/0gymbj",
+    "mac cosmetics"
+   ]
+  },
+  "Benefit": {
+   "category": "make-up",
+   "source": "topic",
+   "terms": [
+    "/m/0cmwj9",
+    "/m/0cmwj9",
+    "benefit cosmetics"
+   ]
+  },
+  "Delta": {
+   "category": "airlines",
+   "source": "topic",
+   "terms": [
+    "/m/0k9ts",
+    "/m/0k9ts",
+    "delta airlines"
+   ]
+  },
+  "American Airlines": {
+   "category": "airlines",
+   "source": "topic",
+   "terms": [
+    "/m/0z07",
+    "/m/0z07",
+    "american airlines"
+   ]
+  },
+  "Southwest Airlines": {
+   "category": "airlines",
+   "source": "topic",
+   "terms": [
+    "/m/0gztl",
+    "/m/0gztl",
+    "southwest airlines"
+   ]
+  },
+  "United Airlines": {
+   "category": "airlines",
+   "source": "topic",
+   "terms": [
+    "/m/07y2s",
+    "/m/07y2s",
+    "united airlines"
+   ]
+  },
+  "Jetblue Airways": {
+   "category": "airlines",
+   "source": "topic",
+   "terms": [
+    "/m/020v6m",
+    "/m/020v6m",
+    "jetblue"
+   ]
+  },
+  "Alaska Airlines": {
+   "category": "airlines",
+   "source": "topic",
+   "terms": [
+    "/m/01n7kh",
+    "/m/01n7kh",
+    "alaska airlines"
+   ]
+  },
+  "GEICO": {
+   "category": "car and home insurance",
+   "source": "topic",
+   "terms": [
+    "/m/02r95v",
+    "/m/02r95v",
+    "geico"
+   ]
+  },
+  "Progressive": {
+   "category": "car and home insurance",
+   "source": "topic",
+   "terms": [
+    "/m/032v2q",
+    "/m/032v2q",
+    "progressive insurance"
+   ]
+  },
+  "Allstate": {
+   "category": "car and home insurance",
+   "source": "topic",
+   "terms": [
+    "/m/03ct7b",
+    "/m/03ct7b",
+    "allstate"
+   ]
+  },
+  "Travelers": {
+   "category": "car and home insurance",
+   "source": "topic",
+   "terms": [
+    "/m/065d4n",
+    "/m/065d4n",
+    "travelers insurance"
+   ]
+  },
+  "The Hartford": {
+   "category": "car and home insurance",
+   "source": "topic",
+   "terms": [
+    "/m/0b5_ns",
+    "/m/0b5_ns",
+    "the hartford insurance"
+   ]
+  },
+  "Cincinnati": {
+   "category": "car and home insurance",
+   "source": "topic",
+   "terms": [
+    "/m/06w9pv",
+    "/m/06w9pv",
+    "cincinnati insurance company"
+   ]
+  },
+  "Chubb": {
+   "category": "car and home insurance",
+   "source": "topic",
+   "terms": [
+    "/m/04d8hf",
+    "/m/04d8hf",
+    "chubb insurance"
+   ]
+  },
+  "Aflac": {
+   "category": "life insurance",
+   "source": "topic",
+   "terms": [
+    "/m/01xs7c",
+    "/m/01xs7c",
+    "aflac"
+   ]
+  },
+  "Prudential (US)": {
+   "category": "life insurance",
+   "source": "topic",
+   "terms": [
+    "/m/04fd36",
+    "/m/04fd36",
+    "prudential insurance"
+   ]
+  },
+  "Metlife": {
+   "category": "life insurance",
+   "source": "topic",
+   "terms": [
+    "/m/03kt1t",
+    "/m/03kt1t",
+    "metlife"
+   ]
+  },
+  "Transamerica": {
+   "category": "life insurance",
+   "source": "topic",
+   "terms": [
+    "/m/03y8t4",
+    "/m/03y8t4",
+    "transamerica"
+   ]
+  },
+  "Principal": {
+   "category": "life insurance",
+   "source": "topic",
+   "terms": [
+    "/m/05rj10",
+    "/m/05rj10",
+    "principal financial"
+   ]
+  },
+  "Unum": {
+   "category": "life insurance",
+   "source": "topic",
+   "terms": [
+    "/m/05y62f",
+    "/m/05y62f",
+    "unum insurance"
+   ]
+  },
+  "Oreo": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/0x1bbzb",
+    "/m/0x1bbzb",
+    "oreo"
+   ]
+  },
+  "Hershey's": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/0lq_7",
+    "/m/0lq_7",
+    "hershey chocolate"
+   ]
+  },
+  "Lay's": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/059bp4",
+    "/m/059bp4",
+    "lays chips"
+   ]
+  },
+  "Cheetos": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/03_k9h",
+    "/m/03_k9h",
+    "cheetos"
+   ]
+  },
+  "Doritos": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/0160jl",
+    "/m/0160jl",
+    "doritos"
+   ]
+  },
+  "Nature Valley": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/0130_p84",
+    "/m/0130_p84",
+    "nature valley"
+   ]
+  },
+  "Reese's": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/0557gj",
+    "/m/0557gj",
+    "reeses"
+   ]
+  },
+  "Pepperidge Farm": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/0b8y9w",
+    "/m/0b8y9w",
+    "pepperidge farm"
+   ]
+  },
+  "Tostitos": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/050s87",
+    "/m/050s87",
+    "tostitos"
+   ]
+  },
+  "Ruffles": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/04znjw",
+    "/m/04znjw",
+    "ruffles"
+   ]
+  },
+  "Wrigley's": {
+   "category": "snacks and sweets",
+   "source": "topic",
+   "terms": [
+    "/m/02cl__",
+    "/m/02cl__",
+    "wrigleys"
+   ]
+  },
+  "Kellogg's": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/02nh0x",
+    "/m/02nh0x",
+    "kelloggs"
+   ]
+  },
+  "Cheerios": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/03m1ls",
+    "/m/03m1ls",
+    "cheerios"
+   ]
+  },
+  "Quaker": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/0296dr",
+    "/m/0296dr",
+    "quaker oats"
+   ]
+  },
+  "Campbell's": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/02whvl",
+    "/m/02whvl",
+    "campbells soup"
+   ]
+  },
+  "Yoplait": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/04w3mr",
+    "/m/04w3mr",
+    "yoplait"
+   ]
+  },
+  "Oscar Mayer": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/033swt",
+    "/m/033swt",
+    "oscar mayer"
+   ]
+  },
+  "Spam": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/070rx",
+    "/m/070rx",
+    "spam meat"
+   ]
+  },
+  "McCormick": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/03g830",
+    "/m/03g830",
+    "mccormick spices"
+   ]
+  },
+  "Tyson": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/045_h0",
+    "/m/045_h0",
+    "tyson chicken"
+   ]
+  },
+  "Lean Cuisine": {
+   "category": "packaged food",
+   "source": "words",
+   "terms": [
+    "lean cuisine",
+    "lean cuisine",
+    "lean cuisine"
+   ]
+  },
+  "Philadelphia": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/02p2nn",
+    "/m/02p2nn",
+    "philadelphia cream cheese"
+   ]
+  },
+  "Stouffer's": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/057rq1",
+    "/m/057rq1",
+    "stouffers"
+   ]
+  },
+  "Lactaid": {
+   "category": "packaged food",
+   "source": "text",
+   "terms": [
+    "lactaid",
+    "lactaid",
+    "lactaid"
+   ]
+  },
+  "Hormel": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/012zbs",
+    "/m/012zbs",
+    "hormel"
+   ]
+  },
+  "Sanderson Farms": {
+   "category": "packaged food",
+   "source": "topic",
+   "terms": [
+    "/m/03p339q",
+    "/m/03p339q",
+    "sanderson farms"
+   ]
+  },
+  "Holiday Inn": {
+   "category": "hotels",
+   "source": "topic",
+   "terms": [
+    "/m/03crkh",
+    "/m/03crkh",
+    "holiday inn"
+   ]
+  },
+  "Marriott": {
+   "category": "hotels",
+   "source": "topic",
+   "terms": [
+    "/m/09v0qh",
+    "/m/09v0qh",
+    "marriott"
+   ]
+  },
+  "Hilton": {
+   "category": "hotels",
+   "source": "topic",
+   "terms": [
+    "/m/0cmxrn",
+    "/m/0cmxrn",
+    "hilton hotel"
+   ]
+  },
+  "Hampton Inn": {
+   "category": "hotels",
+   "source": "topic",
+   "terms": [
+    "/m/0838t_",
+    "/m/0838t_",
+    "hampton inn"
+   ]
+  },
+  "Hyatt": {
+   "category": "hotels",
+   "source": "topic",
+   "terms": [
+    "/m/01yq5j",
+    "/m/01yq5j",
+    "hyatt"
+   ]
+  },
+  "Double Tree": {
+   "category": "hotels",
+   "source": "words",
+   "terms": [
+    "doubletree",
+    "doubletree",
+    "doubletree"
+   ]
+  },
+  "Courtyard": {
+   "category": "hotels",
+   "source": "topic",
+   "terms": [
+    "/m/0fs7rm",
+    "/m/0fs7rm",
+    "courtyard marriott"
+   ]
+  },
+  "Ramada": {
+   "category": "hotels",
+   "source": "topic",
+   "terms": [
+    "/m/05hz95",
+    "/m/05hz95",
+    "ramada"
+   ]
+  },
+  "Wyndham": {
+   "category": "hotels",
+   "source": "topic",
+   "terms": [
+    "/m/08wgxj",
+    "/m/08wgxj",
+    "wyndham"
+   ]
+  }
+ }
+}

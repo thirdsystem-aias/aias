@@ -1,0 +1,50 @@
+{
+ "brands": [
+  "Double Tree"
+ ],
+ "terms": [
+  "/m/09mhxq"
+ ],
+ "params": {
+  "engine": "google_trends",
+  "data_type": "TIMESERIES",
+  "geo": "US",
+  "tz": "0",
+  "date": "2025-12-21 2026-12-19",
+  "q": "/m/09mhxq"
+ },
+ "ok": true,
+ "utc": "2026-12-24T21:40:17.905785+00:00",
+ "tries": [
+  {
+   "response": {
+    "search_metadata": {
+     "id": "6b2d912a6b036fe12a28feea",
+     "status": "Success",
+     "json_endpoint": "https://serpapi.com/searches/1p7kiql2jeDXuTF4FWlzMPSsBt8VGt6fS9bxlODrDPQ/6b2d912a6b036fe12a28feea.json",
+     "markdown_endpoint": "https://serpapi.com/searches/1p7kiql2jeDXuTF4FWlzMPSsBt8VGt6fS9bxlODrDPQ/6b2d912a6b036fe12a28feea.md",
+     "created_at": "2026-12-24 21:39:54 UTC",
+     "processed_at": "2026-12-24 21:39:54 UTC",
+     "google_trends_url": "https://trends.google.com/trends/embed/explore/TIMESERIES?hl=en&tz=0&req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22%2Fm%2F09mhxq%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D",
+     "raw_html_file": "https://serpapi.com/searches/1p7kiql2jeDXuTF4FWlzMPSsBt8VGt6fS9bxlODrDPQ/6b2d912a6b036fe12a28feea.html",
+     "prettify_html_file": "https://serpapi.com/searches/1p7kiql2jeDXuTF4FWlzMPSsBt8VGt6fS9bxlODrDPQ/6b2d912a6b036fe12a28feea.prettify",
+     "total_time_taken": 3.25
+    },
+    "search_parameters": {
+     "engine": "google_trends",
+     "q": "/m/09mhxq",
+     "hl": "en",
+     "geo": "US",
+     "date": "2025-12-21 2026-12-19",
+     "tz": "0",
+     "data_type": "TIMESERIES"
+    },
+    "search_information": {
+     "organic_results_state": "Fully empty"
+    },
+    "error": "Google Trends hasn't returned any results for this query."
+   },
+   "problems": []
+  }
+ ]
+}

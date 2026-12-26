@@ -1,0 +1,1952 @@
+{
+ "brands": [
+  "Lay's",
+  "Ruffles",
+  "Tostitos",
+  "Reese's",
+  "Nature Valley"
+ ],
+ "terms": [
+  "lays chips",
+  "ruffles",
+  "tostitos",
+  "reeses",
+  "nature valley"
+ ],
+ "params": {
+  "engine": "google_trends",
+  "data_type": "TIMESERIES",
+  "geo": "US",
+  "tz": "0",
+  "date": "2025-12-21 2026-12-19",
+  "q": "lays chips,ruffles,tostitos,reeses,nature valley"
+ },
+ "ok": true,
+ "utc": "2026-12-26T14:40:16.980433+00:00",
+ "tries": [
+  {
+   "response": {
+    "search_metadata": {
+     "id": "6b2fd1bb0257bb9ac5f92bd4",
+     "status": "Success",
+     "json_endpoint": "https://serpapi.com/searches/828oT6vTwypubTFc02pCuAzvrZ5P4Jp169_3FF-aucQ/6b2fd1bb0257bb9ac5f92bd4.json",
+     "markdown_endpoint": "https://serpapi.com/searches/828oT6vTwypubTFc02pCuAzvrZ5P4Jp169_3FF-aucQ/6b2fd1bb0257bb9ac5f92bd4.md",
+     "created_at": "2026-12-26 14:39:55 UTC",
+     "processed_at": "2026-12-26 14:39:55 UTC",
+     "google_trends_url": "https://trends.google.com/trends/embed/explore/TIMESERIES?hl=en&tz=0&req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22lays+chips%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%2C%7B%22keyword%22%3A%22ruffles%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%2C%7B%22keyword%22%3A%22tostitos%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%2C%7B%22keyword%22%3A%22reeses%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%2C%7B%22keyword%22%3A%22nature+valley%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%222025-12-21+2026-12-19%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D",
+     "raw_html_file": "https://serpapi.com/searches/828oT6vTwypubTFc02pCuAzvrZ5P4Jp169_3FF-aucQ/6b2fd1bb0257bb9ac5f92bd4.html",
+     "prettify_html_file": "https://serpapi.com/searches/828oT6vTwypubTFc02pCuAzvrZ5P4Jp169_3FF-aucQ/6b2fd1bb0257bb9ac5f92bd4.prettify",
+     "total_time_taken": 0.96
+    },
+    "search_parameters": {
+     "engine": "google_trends",
+     "q": "lays chips,ruffles,tostitos,reeses,nature valley",
+     "hl": "en",
+     "geo": "US",
+     "date": "2025-12-21 2026-12-19",
+     "tz": "0",
+     "data_type": "TIMESERIES"
+    },
+    "interest_over_time": {
+     "timeline_data": [
+      {
+       "date": "Dec 21 – 27, 2025",
+       "timestamp": "1766275200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "40",
+         "extracted_value": 40
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "26",
+         "extracted_value": 26
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "56",
+         "extracted_value": 56
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "19",
+         "extracted_value": 19
+        }
+       ]
+      },
+      {
+       "date": "Dec 28, 2025 – Jan 3, 2026",
+       "timestamp": "1766880000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "42",
+         "extracted_value": 42
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "23",
+         "extracted_value": 23
+        }
+       ]
+      },
+      {
+       "date": "Jan 4 – 10, 2026",
+       "timestamp": "1767484800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "28",
+         "extracted_value": 28
+        }
+       ]
+      },
+      {
+       "date": "Jan 11 – 17, 2026",
+       "timestamp": "1768089600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "29",
+         "extracted_value": 29
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "42",
+         "extracted_value": 42
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "31",
+         "extracted_value": 31
+        }
+       ]
+      },
+      {
+       "date": "Jan 18 – 24, 2026",
+       "timestamp": "1768694400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "29",
+         "extracted_value": 29
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "43",
+         "extracted_value": 43
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "31",
+         "extracted_value": 31
+        }
+       ]
+      },
+      {
+       "date": "Jan 25 – 31, 2026",
+       "timestamp": "1769299200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "28",
+         "extracted_value": 28
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "32",
+         "extracted_value": 32
+        }
+       ]
+      },
+      {
+       "date": "Feb 1 – 7, 2026",
+       "timestamp": "1769904000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "52",
+         "extracted_value": 52
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "46",
+         "extracted_value": 46
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "33",
+         "extracted_value": 33
+        }
+       ]
+      },
+      {
+       "date": "Feb 8 – 14, 2026",
+       "timestamp": "1770508800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "100",
+         "extracted_value": 100
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "53",
+         "extracted_value": 53
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "31",
+         "extracted_value": 31
+        }
+       ]
+      },
+      {
+       "date": "Feb 15 – 21, 2026",
+       "timestamp": "1771113600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "98",
+         "extracted_value": 98
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "22",
+         "extracted_value": 22
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "33",
+         "extracted_value": 33
+        }
+       ]
+      },
+      {
+       "date": "Feb 22 – 28, 2026",
+       "timestamp": "1771718400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "87",
+         "extracted_value": 87
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "23",
+         "extracted_value": 23
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "35",
+         "extracted_value": 35
+        }
+       ]
+      },
+      {
+       "date": "Mar 1 – 7, 2026",
+       "timestamp": "1772323200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "56",
+         "extracted_value": 56
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "23",
+         "extracted_value": 23
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "55",
+         "extracted_value": 55
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "34",
+         "extracted_value": 34
+        }
+       ]
+      },
+      {
+       "date": "Mar 8 – 14, 2026",
+       "timestamp": "1772928000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "49",
+         "extracted_value": 49
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "56",
+         "extracted_value": 56
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "36",
+         "extracted_value": 36
+        }
+       ]
+      },
+      {
+       "date": "Mar 15 – 21, 2026",
+       "timestamp": "1773532800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "28",
+         "extracted_value": 28
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "49",
+         "extracted_value": 49
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "23",
+         "extracted_value": 23
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "55",
+         "extracted_value": 55
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "37",
+         "extracted_value": 37
+        }
+       ]
+      },
+      {
+       "date": "Mar 22 – 28, 2026",
+       "timestamp": "1774137600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "43",
+         "extracted_value": 43
+        }
+       ]
+      },
+      {
+       "date": "Mar 29 – Apr 4, 2026",
+       "timestamp": "1774742400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "29",
+         "extracted_value": 29
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "82",
+         "extracted_value": 82
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "34",
+         "extracted_value": 34
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "81",
+         "extracted_value": 81
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "59",
+         "extracted_value": 59
+        }
+       ]
+      },
+      {
+       "date": "Apr 5 – 11, 2026",
+       "timestamp": "1775347200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "96",
+         "extracted_value": 96
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "35",
+         "extracted_value": 35
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "79",
+         "extracted_value": 79
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "69",
+         "extracted_value": 69
+        }
+       ]
+      },
+      {
+       "date": "Apr 12 – 18, 2026",
+       "timestamp": "1775952000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "95",
+         "extracted_value": 95
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "39",
+         "extracted_value": 39
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "76",
+         "extracted_value": 76
+        }
+       ]
+      },
+      {
+       "date": "Apr 19 – 25, 2026",
+       "timestamp": "1776556800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "80",
+         "extracted_value": 80
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "32",
+         "extracted_value": 32
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "51",
+         "extracted_value": 51
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "59",
+         "extracted_value": 59
+        }
+       ]
+      },
+      {
+       "date": "Apr 26 – May 2, 2026",
+       "timestamp": "1777161600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "66",
+         "extracted_value": 66
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "51",
+         "extracted_value": 51
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "52",
+         "extracted_value": 52
+        }
+       ]
+      },
+      {
+       "date": "May 3 – 9, 2026",
+       "timestamp": "1777766400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "70",
+         "extracted_value": 70
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "54",
+         "extracted_value": 54
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "56",
+         "extracted_value": 56
+        }
+       ]
+      },
+      {
+       "date": "May 10 – 16, 2026",
+       "timestamp": "1778371200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "32",
+         "extracted_value": 32
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "95",
+         "extracted_value": 95
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "34",
+         "extracted_value": 34
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "64",
+         "extracted_value": 64
+        }
+       ]
+      },
+      {
+       "date": "May 17 – 23, 2026",
+       "timestamp": "1778976000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "32",
+         "extracted_value": 32
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "76",
+         "extracted_value": 76
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "34",
+         "extracted_value": 34
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "51",
+         "extracted_value": 51
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "65",
+         "extracted_value": 65
+        }
+       ]
+      },
+      {
+       "date": "May 24 – 30, 2026",
+       "timestamp": "1779580800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "32",
+         "extracted_value": 32
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "61",
+         "extracted_value": 61
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "62",
+         "extracted_value": 62
+        }
+       ]
+      },
+      {
+       "date": "May 31 – Jun 6, 2026",
+       "timestamp": "1780185600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "33",
+         "extracted_value": 33
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "58",
+         "extracted_value": 58
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "28",
+         "extracted_value": 28
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "57",
+         "extracted_value": 57
+        }
+       ]
+      },
+      {
+       "date": "Jun 7 – 13, 2026",
+       "timestamp": "1780790400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "33",
+         "extracted_value": 33
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "66",
+         "extracted_value": 66
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "34",
+         "extracted_value": 34
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "73",
+         "extracted_value": 73
+        }
+       ]
+      },
+      {
+       "date": "Jun 14 – 20, 2026",
+       "timestamp": "1781395200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "56",
+         "extracted_value": 56
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "58",
+         "extracted_value": 58
+        }
+       ]
+      },
+      {
+       "date": "Jun 21 – 27, 2026",
+       "timestamp": "1782000000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "32",
+         "extracted_value": 32
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "60",
+         "extracted_value": 60
+        }
+       ]
+      },
+      {
+       "date": "Jun 28 – Jul 4, 2026",
+       "timestamp": "1782604800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "63",
+         "extracted_value": 63
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "55",
+         "extracted_value": 55
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "41",
+         "extracted_value": 41
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "55",
+         "extracted_value": 55
+        }
+       ]
+      },
+      {
+       "date": "Jul 5 – 11, 2026",
+       "timestamp": "1783209600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "38",
+         "extracted_value": 38
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "50",
+         "extracted_value": 50
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "26",
+         "extracted_value": 26
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "53",
+         "extracted_value": 53
+        }
+       ]
+      },
+      {
+       "date": "Jul 12 – 18, 2026",
+       "timestamp": "1783814400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "31",
+         "extracted_value": 31
+        }
+       ]
+      },
+      {
+       "date": "Jul 19 – 25, 2026",
+       "timestamp": "1784419200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "31",
+         "extracted_value": 31
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "48",
+         "extracted_value": 48
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "41",
+         "extracted_value": 41
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "29",
+         "extracted_value": 29
+        }
+       ]
+      },
+      {
+       "date": "Jul 26 – Aug 1, 2026",
+       "timestamp": "1785024000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "49",
+         "extracted_value": 49
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "31",
+         "extracted_value": 31
+        }
+       ]
+      },
+      {
+       "date": "Aug 2 – 8, 2026",
+       "timestamp": "1785628800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "26",
+         "extracted_value": 26
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "46",
+         "extracted_value": 46
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "49",
+         "extracted_value": 49
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "28",
+         "extracted_value": 28
+        }
+       ]
+      },
+      {
+       "date": "Aug 9 – 15, 2026",
+       "timestamp": "1786233600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "52",
+         "extracted_value": 52
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "34",
+         "extracted_value": 34
+        }
+       ]
+      },
+      {
+       "date": "Aug 16 – 22, 2026",
+       "timestamp": "1786838400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "51",
+         "extracted_value": 51
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "32",
+         "extracted_value": 32
+        }
+       ]
+      },
+      {
+       "date": "Aug 23 – 29, 2026",
+       "timestamp": "1787443200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "55",
+         "extracted_value": 55
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "31",
+         "extracted_value": 31
+        }
+       ]
+      },
+      {
+       "date": "Aug 30 – Sep 5, 2026",
+       "timestamp": "1788048000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "26",
+         "extracted_value": 26
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "26",
+         "extracted_value": 26
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "53",
+         "extracted_value": 53
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "31",
+         "extracted_value": 31
+        }
+       ]
+      },
+      {
+       "date": "Sep 6 – 12, 2026",
+       "timestamp": "1788652800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "26",
+         "extracted_value": 26
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "48",
+         "extracted_value": 48
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "51",
+         "extracted_value": 51
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "27",
+         "extracted_value": 27
+        }
+       ]
+      },
+      {
+       "date": "Sep 13 – 19, 2026",
+       "timestamp": "1789257600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "41",
+         "extracted_value": 41
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "23",
+         "extracted_value": 23
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "51",
+         "extracted_value": 51
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "28",
+         "extracted_value": 28
+        }
+       ]
+      },
+      {
+       "date": "Sep 20 – 26, 2026",
+       "timestamp": "1789862400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "42",
+         "extracted_value": 42
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "55",
+         "extracted_value": 55
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "29",
+         "extracted_value": 29
+        }
+       ]
+      },
+      {
+       "date": "Sep 27 – Oct 3, 2026",
+       "timestamp": "1790467200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "57",
+         "extracted_value": 57
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "30",
+         "extracted_value": 30
+        }
+       ]
+      },
+      {
+       "date": "Oct 4 – 10, 2026",
+       "timestamp": "1791072000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "27",
+         "extracted_value": 27
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "22",
+         "extracted_value": 22
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "66",
+         "extracted_value": 66
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "29",
+         "extracted_value": 29
+        }
+       ]
+      },
+      {
+       "date": "Oct 11 – 17, 2026",
+       "timestamp": "1791676800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "66",
+         "extracted_value": 66
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "30",
+         "extracted_value": 30
+        }
+       ]
+      },
+      {
+       "date": "Oct 18 – 24, 2026",
+       "timestamp": "1792281600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "75",
+         "extracted_value": 75
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "78",
+         "extracted_value": 78
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "31",
+         "extracted_value": 31
+        }
+       ]
+      },
+      {
+       "date": "Oct 25 – 31, 2026",
+       "timestamp": "1792886400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "48",
+         "extracted_value": 48
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "23",
+         "extracted_value": 23
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "98",
+         "extracted_value": 98
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "33",
+         "extracted_value": 33
+        }
+       ]
+      },
+      {
+       "date": "Nov 1 – 7, 2026",
+       "timestamp": "1793491200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "48",
+         "extracted_value": 48
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "35",
+         "extracted_value": 35
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "99",
+         "extracted_value": 99
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "33",
+         "extracted_value": 33
+        }
+       ]
+      },
+      {
+       "date": "Nov 8 – 14, 2026",
+       "timestamp": "1794096000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "32",
+         "extracted_value": 32
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "47",
+         "extracted_value": 47
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "30",
+         "extracted_value": 30
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "82",
+         "extracted_value": 82
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "34",
+         "extracted_value": 34
+        }
+       ]
+      },
+      {
+       "date": "Nov 15 – 21, 2026",
+       "timestamp": "1794700800",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "29",
+         "extracted_value": 29
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "73",
+         "extracted_value": 73
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "35",
+         "extracted_value": 35
+        }
+       ]
+      },
+      {
+       "date": "Nov 22 – 28, 2026",
+       "timestamp": "1795305600",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "28",
+         "extracted_value": 28
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "44",
+         "extracted_value": 44
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "58",
+         "extracted_value": 58
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "24",
+         "extracted_value": 24
+        }
+       ]
+      },
+      {
+       "date": "Nov 29 – Dec 5, 2026",
+       "timestamp": "1795910400",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "36",
+         "extracted_value": 36
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "46",
+         "extracted_value": 46
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "22",
+         "extracted_value": 22
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "59",
+         "extracted_value": 59
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "25",
+         "extracted_value": 25
+        }
+       ]
+      },
+      {
+       "date": "Dec 6 – 12, 2026",
+       "timestamp": "1796515200",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "32",
+         "extracted_value": 32
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "45",
+         "extracted_value": 45
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "24",
+         "extracted_value": 24
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "67",
+         "extracted_value": 67
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "25",
+         "extracted_value": 25
+        }
+       ]
+      },
+      {
+       "date": "Dec 13 – 19, 2026",
+       "timestamp": "1797120000",
+       "values": [
+        {
+         "query": "lays chips",
+         "query_index": 0,
+         "value": "35",
+         "extracted_value": 35
+        },
+        {
+         "query": "ruffles",
+         "query_index": 1,
+         "value": "46",
+         "extracted_value": 46
+        },
+        {
+         "query": "tostitos",
+         "query_index": 2,
+         "value": "25",
+         "extracted_value": 25
+        },
+        {
+         "query": "reeses",
+         "query_index": 3,
+         "value": "74",
+         "extracted_value": 74
+        },
+        {
+         "query": "nature valley",
+         "query_index": 4,
+         "value": "23",
+         "extracted_value": 23
+        }
+       ]
+      }
+     ],
+     "averages": [
+      {
+       "query": "lays chips",
+       "value": 32
+      },
+      {
+       "query": "ruffles",
+       "value": 56
+      },
+      {
+       "query": "tostitos",
+       "value": 27
+      },
+      {
+       "query": "reeses",
+       "value": 56
+      },
+      {
+       "query": "nature valley",
+       "value": 39
+      }
+     ]
+    }
+   },
+   "problems": []
+  }
+ ]
+}

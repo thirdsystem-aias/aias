@@ -1,0 +1,178 @@
+category,brand,source,searched,too_far_apart,pull1,pull2,pull3
+supermarkets,Whole Foods,topic,0.642857,0,0.642857,0.642857,0.642857
+supermarkets,Kroger,topic,0.785714,0,0.785714,0.785714,0.785714
+supermarkets,Publix,topic,0.928571,0,0.928571,0.928571,0.928571
+supermarkets,Safeway,topic,0.5,0,0.5,0.5,0.5
+supermarkets,Food Lion,topic,0.357143,0,0.357143,0.357143,0.357143
+supermarkets,Stop & Shop,topic,0.214286,0,0.214286,0.214286,0.214286
+supermarkets,Food 4 Less,topic,0.071429,0,0.071429,0.071429,0.071429
+stores,Target,topic,0.857143,0,0.821429,0.821429,0.892857
+stores,Walmart,topic,0.964286,0,0.964286,0.964286,0.964286
+stores,Kohl's,topic,0.571429,0,0.678571,0.678571,0.464286
+stores,Macy's,topic,0.642857,0,0.607143,0.607143,0.678571
+stores,Dollar Tree,topic,0.571429,0,0.535714,0.535714,0.607143
+stores,Costco,topic,0.857143,0,0.892857,0.892857,0.821429
+stores,Marshalls,topic,0.285714,0,0.25,0.25,0.321429
+stores,T.J. Maxx,topic,0.214286,0,0.178571,0.178571,0.25
+stores,Sam's Club,topic,,1,0.75,0.75,0.392857
+stores,Family Dollar,topic,0.107143,0,0.035714,0.035714,0.178571
+stores,Dollar General,topic,0.5,0,0.464286,0.464286,0.535714
+stores,Nordstrom,topic,,1,0.392857,0.392857,0.75
+stores,Burlington,topic,0.071429,0,0.107143,0.107143,0.035714
+stores,Ross Dress For Less,topic,0.214286,0,0.321429,0.321429,0.107143
+home stores,Home Depot,topic,0.916667,0,0.916667,0.916667,0.916667
+home stores,Lowe's,topic,0.75,0,0.75,0.75,0.75
+home stores,HomeGoods,topic,0.166667,0,0.25,0.25,0.083333
+home stores,Wayfair,topic,,1,0.083333,0.083333,0.416667
+home stores,Sherwin-Williams,topic,0.333333,0,0.416667,0.416667,0.25
+home stores,Tractor Supply,topic,0.583333,0,0.583333,0.583333,0.583333
+banks,Bank of America,topic,0.833333,0,0.833333,0.833333,0.833333
+banks,Wells Fargo,topic,0.833333,0,0.766667,0.766667,0.9
+banks,Capital One,topic,0.933333,0,0.9,0.9,0.966667
+banks,Chase,topic,0.866667,0,0.966667,0.966667,0.766667
+banks,Citi,topic,0.666667,0,0.7,0.7,0.633333
+banks,U.S. Bank,topic,0.633333,0,0.566667,0.566667,0.7
+banks,PNC,topic,0.6,0,0.633333,0.633333,0.566667
+banks,Citizens,topic,0.366667,0,0.233333,0.233333,0.5
+banks,Ally,topic,0.033333,0,0.033333,0.033333,0.033333
+banks,Fifth Third Bank,topic,0.266667,0,0.166667,0.166667,0.366667
+banks,Truist,topic,0.366667,0,0.5,0.5,0.233333
+banks,KeyBank,topic,0.1,0,0.1,0.1,0.1
+banks,Huntington,topic,0.433333,0,0.433333,0.433333,0.433333
+banks,M&T Bank,topic,0.233333,0,0.3,0.3,0.166667
+banks,Regions Financial Corporation,topic,0.333333,0,0.366667,0.366667,0.3
+investment firms,Fidelity Investments,topic,,1,0.884615,0.884615,0.423077
+investment firms,JP Morgan,topic,0.846154,0,0.961538,0.961538,0.730769
+investment firms,Vanguard,topic,0.846154,0,0.730769,0.730769,0.961538
+investment firms,Charles Schwab,topic,0.846154,0,0.807692,0.807692,0.884615
+investment firms,Goldman Sachs,topic,0.615385,0,0.576923,0.576923,0.653846
+investment firms,Morgan Stanley,topic,0.730769,0,0.653846,0.653846,0.807692
+investment firms,Merrill Lynch,topic,0.461538,0,0.423077,0.423077,0.5
+investment firms,Ameriprise Financial,topic,0.269231,0,0.269231,0.269231,0.269231
+investment firms,Franklin Templeton Investments,topic,0.153846,0,0.115385,0.115385,0.192308
+investment firms,Raymond James,topic,0.192308,0,0.346154,0.346154,0.038462
+investment firms,Blackrock,topic,0.538462,0,0.5,0.5,0.576923
+investment firms,Northern Trust,topic,0.192308,0,0.038462,0.038462,0.346154
+investment firms,State Street,topic,0.153846,0,0.192308,0.192308,0.115385
+restaurants,McDonald's,topic,0.916667,0,0.972222,0.972222,0.861111
+restaurants,KFC,topic,0.305556,0,0.25,0.25,0.361111
+restaurants,Subway,topic,,1,0.638889,0.638889,0.027778
+restaurants,Domino's Pizza,topic,,1,0.194444,0.194444,0.694444
+restaurants,Burger King,topic,0.583333,0,0.583333,0.583333,0.583333
+restaurants,Starbucks,topic,0.944444,0,0.916667,0.916667,0.972222
+restaurants,Wendy's,topic,0.388889,0,0.472222,0.472222,0.305556
+restaurants,Taco Bell,topic,0.861111,0,0.805556,0.805556,0.916667
+restaurants,Dunkin',topic,0.666667,0,0.694444,0.694444,0.638889
+restaurants,Pizza Hut,topic,0.444444,0,0.416667,0.416667,0.472222
+restaurants,Chick-fil-A,topic,0.833333,0,0.861111,0.861111,0.805556
+restaurants,Chipotle,topic,0.75,0,0.75,0.75,0.75
+restaurants,Olive Garden,topic,0.388889,0,0.361111,0.361111,0.416667
+restaurants,Popeyes,topic,0.194444,0,0.138889,0.138889,0.25
+restaurants,Panera Bread,topic,0.194444,0,0.305556,0.305556,0.083333
+restaurants,Texas Roadhouse,topic,0.527778,0,0.527778,0.527778,0.527778
+restaurants,Jack In The Box,topic,0.083333,0,0.027778,0.027778,0.138889
+restaurants,Dutch Bros,topic,0.138889,0,0.083333,0.083333,0.194444
+soft drinks,Coca-Cola,topic,0.777778,0,0.944444,0.944444,0.611111
+soft drinks,Pepsi,topic,0.722222,0,0.611111,0.611111,0.833333
+soft drinks,Mountain Dew,topic,0.333333,0,0.277778,0.277778,0.388889
+soft drinks,Dr Pepper,topic,0.777778,0,0.833333,0.833333,0.722222
+soft drinks,7-Up,topic,0.055556,0,0.055556,0.055556,0.055556
+soft drinks,Sprite,topic,,1,0.388889,0.388889,0.944444
+soft drinks,Gatorade,topic,0.5,0,0.5,0.5,0.5
+soft drinks,Fanta,topic,0.166667,0,0.166667,0.166667,0.166667
+soft drinks,Monster,topic,,1,0.722222,0.722222,0.277778
+beers,Budweiser,topic,0.916667,0,0.916667,0.916667,0.916667
+beers,Bud Light,topic,0.583333,0,0.583333,0.583333,0.583333
+beers,Miller Lite,topic,0.333333,0,0.416667,0.416667,0.25
+beers,Coors Light,topic,0.333333,0,0.25,0.25,0.416667
+beers,Michelob,words,0.75,0,0.75,0.75,0.75
+beers,Busch,text,0.083333,0,0.083333,0.083333,0.083333
+clothing,Nike,topic,0.970588,0,0.970588,0.970588,0.970588
+clothing,Old Navy,topic,0.845588,0,0.823529,0.852941,0.852941
+clothing,Levi's,topic,0.411765,0,0.441176,0.441176,0.382353
+clothing,Gap,topic,,1,0.676471,0.676471,0.029412
+clothing,Skechers,topic,0.441176,0,0.382353,0.382353,0.5
+clothing,Victoria's Secret,topic,0.764706,0,0.735294,0.735294,0.794118
+clothing,Under Armour,topic,,1,0.264706,0.264706,0.617647
+clothing,Converse,topic,0.205882,0,0.323529,0.323529,0.088235
+clothing,Calvin Klein,topic,,1,0.088235,0.088235,0.441176
+clothing,Tommy Hilfiger,topic,0.147059,0,0.029412,0.029412,0.264706
+clothing,New Balance,topic,0.860294,0,0.823529,0.794118,0.911765
+clothing,Polo Ralph Lauren,topic,0.676471,0,0.617647,0.617647,0.735294
+clothing,The North Face,topic,0.411765,0,0.5,0.5,0.323529
+clothing,American Eagle Outfitters,topic,0.617647,0,0.558824,0.558824,0.676471
+clothing,Timberland,topic,0.147059,0,0.147059,0.147059,0.147059
+clothing,Michael Kors,topic,,1,0.205882,0.205882,0.558824
+clothing,Coach,topic,,1,0.911765,0.911765,0.205882
+personal care,Colgate,topic,,1,0.791667,0.791667,0.125
+personal care,Oral-B,topic,0.833333,0,0.958333,0.958333,0.708333
+personal care,Gillette,topic,0.833333,0,0.708333,0.708333,0.958333
+personal care,Old Spice,topic,0.625,0,0.625,0.625,0.625
+personal care,Listerine,topic,0.25,0,0.291667,0.291667,0.208333
+personal care,Head & Shoulders,topic,0.333333,0,0.375,0.375,0.291667
+personal care,Arm & Hammer,topic,0.458333,0,0.541667,0.541667,0.375
+personal care,Neutrogena,topic,,1,0.208333,0.208333,0.791667
+personal care,Olay,topic,0.875,0,0.875,0.875,0.875
+personal care,Pantene,topic,0.458333,0,0.458333,0.458333,0.458333
+personal care,Aveeno,topic,,1,0.125,0.125,0.541667
+personal care,Johnson's,topic,0.041667,0,0.041667,0.041667,0.041667
+make-up,Maybelline,topic,,1,0.1,0.1,0.9
+make-up,Estée Lauder,topic,0.6,0,0.7,0.7,0.5
+make-up,CLINIQUE,topic,,1,0.3,0.3,0.7
+make-up,M·A·C,topic,,1,0.9,0.9,0.3
+make-up,Benefit,topic,,1,0.5,0.5,0.1
+airlines,Delta,topic,,1,0.75,0.75,0.25
+airlines,American Airlines,topic,0.916667,0,0.916667,0.916667,0.916667
+airlines,Southwest Airlines,topic,0.5,0,0.416667,0.416667,0.583333
+airlines,United Airlines,topic,0.666667,0,0.583333,0.583333,0.75
+airlines,Jetblue Airways,topic,0.333333,0,0.25,0.25,0.416667
+airlines,Alaska Airlines,topic,0.083333,0,0.083333,0.083333,0.083333
+car and home insurance,GEICO,topic,0.75,0,0.642857,0.785714,0.785714
+car and home insurance,Progressive,topic,0.785714,0,0.928571,0.928571,0.642857
+car and home insurance,Allstate,topic,0.821429,0,0.785714,0.642857,0.928571
+car and home insurance,Travelers,topic,0.5,0,0.5,0.5,0.5
+car and home insurance,The Hartford,topic,0.357143,0,0.357143,0.357143,0.357143
+car and home insurance,Cincinnati,topic,0.071429,0,0.071429,0.071429,0.071429
+car and home insurance,Chubb,topic,0.214286,0,0.214286,0.214286,0.214286
+life insurance,Aflac,topic,0.666667,0,0.583333,0.583333,0.75
+life insurance,Prudential (US),topic,0.25,0,0.25,0.25,0.25
+life insurance,Metlife,topic,0.916667,0,0.916667,0.916667,0.916667
+life insurance,Transamerica,topic,0.5,0,0.416667,0.416667,0.583333
+life insurance,Principal,topic,0.583333,0,0.75,0.75,0.416667
+life insurance,Unum,topic,0.083333,0,0.083333,0.083333,0.083333
+snacks and sweets,Oreo,topic,0.954545,0,0.954545,0.954545,0.954545
+snacks and sweets,Hershey's,topic,,1,0.681818,0.681818,0.318182
+snacks and sweets,Lay's,topic,0.5,0,0.590909,0.590909,0.409091
+snacks and sweets,Cheetos,topic,0.772727,0,0.772727,0.772727,0.772727
+snacks and sweets,Doritos,topic,0.863636,0,0.863636,0.863636,0.863636
+snacks and sweets,Nature Valley,topic,0.363636,0,0.227273,0.227273,0.5
+snacks and sweets,Reese's,topic,0.454545,0,0.318182,0.318182,0.590909
+snacks and sweets,Pepperidge Farm,topic,0.181818,0,0.136364,0.136364,0.227273
+snacks and sweets,Tostitos,topic,0.272727,0,0.409091,0.409091,0.136364
+snacks and sweets,Ruffles,topic,0.590909,0,0.5,0.5,0.681818
+snacks and sweets,Wrigley's,topic,0.045455,0,0.045455,0.045455,0.045455
+snacks and sweets,Mars,none,,0,,,
+packaged food,Kellogg's,topic,,1,0.633333,0.633333,0.233333
+packaged food,Cheerios,topic,0.9,0,0.833333,0.833333,0.966667
+packaged food,Quaker,topic,,1,0.033333,0.033333,0.7
+packaged food,Campbell's,topic,,1,0.766667,0.766667,0.433333
+packaged food,Yoplait,topic,0.45,0,0.366667,0.433333,0.5
+packaged food,Oscar Mayer,topic,0.516667,0,0.433333,0.366667,0.633333
+packaged food,Spam,topic,,1,0.9,0.9,0.1
+packaged food,McCormick,topic,0.1,0,0.166667,0.166667,0.033333
+packaged food,Tyson,topic,0.766667,0,0.7,0.7,0.833333
+packaged food,Lean Cuisine,words,0.3,0,0.233333,0.233333,0.366667
+packaged food,Philadelphia,topic,,1,0.966667,0.966667,0.566667
+packaged food,Stouffer's,topic,0.3,0,0.3,0.3,0.3
+packaged food,Lactaid,text,,1,0.566667,0.566667,0.9
+packaged food,Hormel,topic,0.633333,0,0.5,0.5,0.766667
+packaged food,Sanderson Farms,topic,0.133333,0,0.1,0.1,0.166667
+hotels,Holiday Inn,topic,0.666667,0,0.611111,0.611111,0.722222
+hotels,Marriott,topic,0.944444,0,0.944444,0.944444,0.944444
+hotels,Hilton,topic,,1,0.833333,0.833333,0.388889
+hotels,Hampton Inn,topic,,1,0.166667,0.166667,0.5
+hotels,Hyatt,topic,0.777778,0,0.722222,0.722222,0.833333
+hotels,Double Tree,words,0.277778,0,0.388889,0.388889,0.166667
+hotels,Courtyard,topic,0.388889,0,0.5,0.5,0.277778
+hotels,Ramada,topic,0.055556,0,0.055556,0.055556,0.055556
+hotels,Wyndham,topic,,1,0.277778,0.277778,0.611111
