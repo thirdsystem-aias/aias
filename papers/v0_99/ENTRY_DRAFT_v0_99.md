@@ -23,18 +23,20 @@
 
 **Tests.** 11 made-up results with eight categories and the same 11 with six, scored by the study's own scorer, cover every ending. For each one a program built the paper's text, the report and the site entry, and checked that they carry the registered sentences and the limits, name no employer outside the paper's Declarations, and hold none of a list of phrases that would claim too much. Samples of the pages were looked at. The session of Claude Opus 5.6 that wrote the texts also wrote the tests. Another session of the same model then read every sentence against every result that can lead to it, and corrected the texts. No person has checked them.
 
+**After Entry 2b.** The study doesn't ask the 52 further searches any more, so the paper doesn't speak of them. It prints the typical move between kinds of question beside the one between repeats, with the three registered weaknesses, and says that Gemini was asked by single calls, as in v0.80.
+
 **Changes later.** Before the score, a correction is a dated entry like this one, with new sums. After the score only layout, grammar, dates and links may change, and a sentence on something that happened during the calls goes into the paper's section on the order of events from such an entry. The report and the site entry appear with the paper or after it, because §8 allows no early use.
 
 **SHA-256 of the files**
 
 ```
-dae9ab462d8163518c33333f306f89085843d2b7bf395bfcfe762ab77908837e  papers/v0_99/values_v0_99.py
-bc39d1000ed42f2dd2bb68ee8aef02da4c5e4e8153bd3df110b0653dbf3a4714  papers/v0_99/texts_v0_99.py
+7a2046e5fe5c40606bfe1bbbbce457c901a392a3028fed58e289156b5610180a  papers/v0_99/values_v0_99.py
+1deb514c72e4e6dcaea3e992e4f6ce003da850ceed70693628d5a5ac22cbe642  papers/v0_99/texts_v0_99.py
 76f10e253e1f1d523a999375a60a1e040232f182192d088c464a2dd462f76a49  papers/v0_99/fill_v0_99.py
-c230b85466b3ffc8b75f2c5bde1d5466a34a2f4e89d54b0e2620070c178f03af  papers/v0_99/v0_99_paper_template.md
+1d2b07efdd14ba7471e59de0d75fcb643b55203d98cdf7925558f028397c3d7c  papers/v0_99/v0_99_paper_template.md
 0825c434572f5c782e97ebf49da950d9cfd34e26bb7e0b5a3bca5a37c8c127a0  papers/v0_99/tables_as_tabular.lua
 4be223712f0337b4beb55c5469ef3e4fc7da5aaa117fb1711904394ba3cb6d94  papers/v0_99/make_texts_v0_99.sh
-9637618e27724a0c13985a783c7bfd4b590cdeff72423a836f31f52c959856e9  papers/v0_99/madeup_v0_99.py
+ef7b93c56a5b4500b2589d1cb7d5c1b80dc474ddefbd6595d1314c7e14f9d0f0  papers/v0_99/madeup_v0_99.py
 ae23d6166a674ed2418b118d2ab797831dca0b36bbdc389d1c675965d58ca75f  papers/v0_99/test_texts_v0_99.py
 22612898908ea409b00168ed2a567285e3665f69a8904cd69c623257ba4d0f47  reports/build_brief_v0_99.py
 f2374e750eba895e3af7e07c1d708818fc8daad18d72a942eea4323f4d16dfcc  scripts/build_charts_v0_99.py

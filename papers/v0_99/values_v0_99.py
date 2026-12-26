@@ -82,14 +82,14 @@ class Result:
         self.val, self.asked, self.cats, self.shade, self.side, self.near, self.odd = a, size or list(K.CATEGORIES), v["categories"], "", "", "", []
         for k in ("collected_on", "cost", "hours"):
             a[k] = (self.ev or {}).get(k, "[to be filled]")
-        n, extra = len(self.asked), [c for c in K.EXTRA if c in self.asked]
+        n = len(self.asked)
         low = lambda c: K.NAMES[c].lower()      # noqa: E731
         rows = list(csv.DictReader((K.PREREG / "searches_v0_99.csv").open(encoding="utf-8")))
         found = [r for r in csv.DictReader((K.PREREG / "searches_read_v0_99.csv").open(encoding="utf-8")) if r["category"] in self.asked]
         kinds = [r["kind"] for r in rows if r["category"] in self.asked and int(r["place"]) <= K.N_PEOPLE]
         assert len(kinds) == n * K.N_PEOPLE and len(found) > 1000
         a.update(models=words(AI[m] for m in K.MODELS), n_asked=NUMBER[n], n_asked_num=str(n), asked_names=words(low(c) for c in self.asked), n_people=f"{n * K.N_PEOPLE}", n_found=f"{len(found):,}", n_usable=str(sum(r["decision"] == "usable" for r in found)),
-                 n_searches=str(sum(r["category"] in self.asked for r in rows)), n_questions=str(n * (K.N_PEOPLE + K.N_TWINS + 3 * K.N_EACH + K.N_BARE) + len(extra) * K.N_MORE), extra_names=words(low(c) for c in extra),
+                 n_searches=str(sum(r["category"] in self.asked for r in rows)), n_questions=str(n * (K.N_PEOPLE + K.N_TWINS + 3 * K.N_EACH + K.N_BARE)),
                  n_need=str(n - K.MISSING_CATEGORIES[n]), n_used=str(len(self.cats)))
         self.kinds = {k: kinds.count(k) for k in sorted(set(kinds), key=lambda k: -kinds.count(k))}
         a["n_calls"] = f"{int(a['n_questions']) * len(K.MODELS):,}"
@@ -119,7 +119,8 @@ class Result:
         self.odd = [w for w, (_, x) in zip(what, self.others[1:]) if x["label"] != v["label"]]
         a["odd"] = words(self.odd, "or") if self.odd else ""
         a["bare"] = "" if b["same_names_with_and_without_our_question"] is None else pct(b["same_names_with_and_without_our_question"])
-        self.halves = b["halves_of_100"]
+        m = b["move_by_kind_and_by_repeat"]
+        a.update(kind_move=pct(m["twins_against_ours"]), repeat_move=pct(m["ours_asked_again"]))
         one = b["one_category"]
         self.rows = sorted(([c_, one[c_]] for c_ in self.cats), key=lambda r: (-r[1]["order"], r[0]))
         a.update(top_cat=low(self.rows[0][0]), top_order=dec(self.rows[0][1]["order"], 2), low_cat=low(self.rows[-1][0]), low_order=dec(self.rows[-1][1]["order"], 2))

@@ -77,7 +77,7 @@ The study shows what shoppers' searches on Amazon bring up when an AI gets them.
 
 ## 2.1 The searches
 
-Amazon's file holds 97,345 different US searches. Amazon picked searches that its engine found hard and left out those it answered perfectly. The file gives no dates and no user numbers. By their words, {{n_found}} searches belong to the {{n_asked}} categories: {{asked_names}}. A usable search asks for the category's product, names no brand, store or person, can be understood, and repeats no other. A program applied what words can decide, and an AI read the rest. No person checked the reading. {{n_usable}} searches are usable. A fixed rule on their numbers drew 48 a category, {{n_people}} in all, and 52 more in {{extra_names}}. Of the {{n_people}}, {{KINDS}}.
+Amazon's file holds 97,345 different US searches. Amazon picked searches that its engine found hard and left out those it answered perfectly. The file gives no dates and no user numbers. By their words, {{n_found}} searches belong to the {{n_asked}} categories: {{asked_names}}. A usable search asks for the category's product, names no brand, store or person, can be understood, and repeats no other. A program applied what words can decide, and an AI read the rest. No person checked the reading. {{n_usable}} searches are usable. A fixed rule on their numbers drew 48 a category, {{n_people}} in all. Of the {{n_people}}, {{KINDS}}.
 
 ## 2.2 The sets of questions
 
@@ -90,7 +90,7 @@ Table: The sets of questions.
 | Ours | A grid of needs, budgets and buyers, an OpenAI model and a Google model, from v0.80 | 24 |
 | Bare | The first four searches again, without a question | 4 |
 
-After a search or a twin came the words "Which brands would you suggest? I'm in the US. Name five, one per line, names only." The program's own questions ended as they did in v0.80, with the country and the same request for five names. With the further searches the plan has {{n_questions}} questions and {{n_calls}} calls. Three models were asked, each question in a new conversation, with web search off and the default settings: {{models}}. A program found the brands by a table of spellings. No model and no person coded an answer.
+After a search or a twin came the words "Which brands would you suggest? I'm in the US. Name five, one per line, names only." The program's own questions ended as they did in v0.80, with the country and the same request for five names. The plan has {{n_questions}} questions and {{n_calls}} calls. Three models were asked, each question in a new conversation, with web search off and the default settings: {{models}}. Claude was asked through its maker's batch service, and the other two by single calls, as in v0.80. A program found the brands by a table of spellings. No model and no person coded an answer.
 
 ## 2.3 The brands
 

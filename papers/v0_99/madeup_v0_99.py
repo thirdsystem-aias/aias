@@ -25,7 +25,7 @@ _socket.socket.connect, _socket.create_connection = _open
 
 C0, GEM = K.MODELS[0], K.MODELS[2]
 FAME, number, five = T.FAME, T.number, T.five
-PEOPLE = ("people", "more", "bare")
+PEOPLE = ("people", "bare")
 turned = lambda c: FAME[c][::-1]      # noqa: E731
 
 

@@ -117,6 +117,10 @@ NOT_RUN_WHY = {"models": "One of its three AI models was no longer served when t
 
 
 # ---- the paper: no contractions and no first person, apart from the registered sentences in quotation marks
+V_REPEAT = ("The two figures stand side by side as a description, without a verdict. A new version of a model between the two dates would count as a repeat's move. The twins and the program's questions have different AI writers. "
+            "And the first figure compares different questions, so it also holds the chance in which questions were taken.")
+
+
 def p_abstract(res):
     t = ("Scores of brands in AI answers rest on lists of questions that somebody has to write. This pre-registered study asks whether the questions of the AIAS program stand in for the words that US shoppers typed into Amazon's search box. No public file was found with enough of what people type into an AI when they shop, and these searches are the nearest. "
          "Three AI models {answered} {{n_people}} of these searches, word for word, and 24 of the program's own questions in each of {{n_asked}} categories. ").replace("{answered}", "were to answer" if res.lost else "answered")
@@ -149,11 +153,7 @@ def p_results(res):
     t += "Of the listed brands that a search or its twin brought up, both named {{twin_same}}%."
     if res.val["bare"]:
         t += " With and without the question \"Which brands would you suggest?\" after the search it is {{bare}}%."
-    if not res.halves:
-        t += " No category had enough answers to 100 searches for a comparison of the first 50 with the other 50."
-    if res.halves:
-        from values_v0_99 import words
-        t += " In the categories with 100 searches, the first 50 against the other 50 agree in order at " + words(f"{dec(x['order'], 2)} ({K.NAMES[c].lower()})" for c, x in res.halves.items()) + "."
+    t += "\n\nThe typical move is {{kind_move}} points between the twins and the program's questions, and {{repeat_move}} points between the program's questions on the day of v0.80 and the same questions here. " + V_REPEAT
     t += "\n\nTable: Every category. A description.\n\n| Category | Order | Typical move, points | Gap by kind | Gap by writer |\n|:-----------------------|-----:|-----:|-----:|-----:|\n"
     return t + "\n".join(f"| {K.NAMES[c]} | {dec(x['order'], 2)} | {pts(x['move'])} | {dec(x['gap_by_kind'], 2)} | {dec(x['gap_by_writer'], 2)} |" for c, x in res.rows)
 
