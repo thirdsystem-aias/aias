@@ -18,12 +18,12 @@ def table(text):
 
 
 def frames(text):
-    """Question ids of a probes file (one JSON object a line), in the order in which they first appear."""
+    """Question ids of a probes file (one JSON object a line), in the order in which they first appear. Lines without a question id are passed over."""
     out = []
     for line in text.splitlines():
         if line.strip():
-            f = json.loads(line)["frame_id"]
-            if f not in out:
+            f = json.loads(line).get("frame_id")
+            if f is not None and f not in out:
                 out.append(f)
     return out
 
@@ -80,9 +80,13 @@ def v40(files, reading="main"):
                 if r.get("call_id") in frame:
                     text[r["call_id"]] = r.get("text") or ""
     named = {c: set() for c in frame}
+    never = 0
     for r in table(files["v40_mentions"]):
         c, u = r["call_id"], unit.get(r["entity"])
         if c not in frame or u is None or kind[u] != frame[c]["category"]:
+            continue
+        if r["alias"] in K.V40_NEVER:              # "TD" alone does not count (v0.40, section 5.2)
+            never += 1
             continue
         if r["ambiguous"] == "True":
             if reading == "full":
@@ -96,7 +100,8 @@ def v40(files, reading="main"):
         ans = [{"id": c, "model": r["slot"], "question": r["probe_id"], "run": r["run"], "named": named[c]} for c, r in frame.items() if r["category"] == cat]
         asked = {a["question"] for a in ans}
         out.append({"id": gid, "block": "A", "study": "v0.40", "label": K.LABELS[gid], "brands": {label[u]: z for u, z in sizes[cat].items()}, "answers": ans,
-                    "questions": [q for q in order if q in asked], "may_name": True, "outside": None})
+                    "questions": [q for q in order if q in asked], "may_name": True, "outside": None,
+                    "rows_not_counted": {"a bare TD": never} if cat == "bank" else {}})
     return out
 
 

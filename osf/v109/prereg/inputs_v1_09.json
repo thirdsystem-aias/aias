@@ -3,77 +3,77 @@
  "files": {
   "v40_airlines": {
    "branch": "v0.40",
-   "commit": "9c240a620a5a9bd8817f9622436988065be42e18",
+   "commit": "8c376b339605d2f1299aa8976541f22833a56fb9",
    "path": "osf/v40/registries/out/airlines_current.csv",
    "sha256": "cac2b51d90b61777ba13f1bd38a98e6e4604c2408825f904202c6b7581f05281",
    "bytes": 1486
   },
   "v40_answers": {
    "branch": "v0.40-paper-r2",
-   "commit": "1bcb03d248a03b2d3dbec5393d54e3dcd7d281bc",
+   "commit": "8bbb003a61544659c17d7fe61019f76202887581",
    "path": "osf/v40/data/v40_coded_answers.csv",
    "sha256": "cd5bd02643ee788064a8dca80b94df849643bcf5d3a6a75739aa6c21ca9a9468",
    "bytes": 228966
   },
   "v40_banks": {
    "branch": "v0.40",
-   "commit": "9c240a620a5a9bd8817f9622436988065be42e18",
+   "commit": "8c376b339605d2f1299aa8976541f22833a56fb9",
    "path": "osf/v40/registries/out/banks_current.csv",
    "sha256": "d0ff94d024776458cee37ae09a6d89b583e0cdcec659b8854b78e59301752fa2",
    "bytes": 2750
   },
   "v40_mentions": {
    "branch": "v0.40-paper-r2",
-   "commit": "1bcb03d248a03b2d3dbec5393d54e3dcd7d281bc",
+   "commit": "8bbb003a61544659c17d7fe61019f76202887581",
    "path": "osf/v40/data/v40_mentions.csv",
    "sha256": "0a83b397fa00401cef70570a35e3c443e318e52213752a261f79ac5de14dfffe",
    "bytes": 2707979
   },
   "v40_probes": {
    "branch": "v0.40",
-   "commit": "9c240a620a5a9bd8817f9622436988065be42e18",
+   "commit": "8c376b339605d2f1299aa8976541f22833a56fb9",
    "path": "osf/v40/prereg/probes_v0_40.json",
    "sha256": "be66270135ee9101fe9fecef6552b1160a17dc1e0cfae42082e673744be9b306",
    "bytes": 38190
   },
   "v40_raw": {
    "branch": "v0.40-paper-r2",
-   "commit": "1bcb03d248a03b2d3dbec5393d54e3dcd7d281bc",
+   "commit": "8bbb003a61544659c17d7fe61019f76202887581",
    "path": "osf/v40/data/v40_raw.jsonl",
    "sha256": "c43535e3d9f67e2686ea5d3b41f25e7bdc7bc4f980a350d51d06137c4f2d947f",
    "bytes": 8336487
   },
   "v44_GRO": {
    "branch": "v0.44",
-   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "commit": "2ae3db8fa1a4420d087baa7722c6ced913af0f2d",
    "path": "osf/v44/registries/gro_grocery_chains.csv",
    "sha256": "377544a5d6bcd813d7744edb12d1e15ee52f059df26bf55b4629f0921487b78a",
    "bytes": 7795
   },
   "v44_INS": {
    "branch": "v0.44",
-   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "commit": "2ae3db8fa1a4420d087baa7722c6ced913af0f2d",
    "path": "osf/v44/registries/ins_car_insurance.csv",
    "sha256": "8ec67b1ac67248ca9e393ec648b4f827fd0d66b79c25d89473a06e9f787682ef",
    "bytes": 11659
   },
   "v44_PHA": {
    "branch": "v0.44",
-   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "commit": "2ae3db8fa1a4420d087baa7722c6ced913af0f2d",
    "path": "osf/v44/registries/pha_pharmacies.csv",
    "sha256": "1650ecdba3127318cb2716eddef60f014951407bbe9016c728c0b18633b5b2e3",
    "bytes": 8995
   },
   "v44_phase_b": {
    "branch": "v0.44",
-   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "commit": "2ae3db8fa1a4420d087baa7722c6ced913af0f2d",
    "path": "osf/v44/data/coded/v44_phase_b.csv",
    "sha256": "8df7d49b7d36e141aaff352a181937820346e91bc06b3647b7de3e91a9307519",
    "bytes": 681229
   },
   "v44_probes": {
    "branch": "v0.44",
-   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "commit": "2ae3db8fa1a4420d087baa7722c6ced913af0f2d",
    "path": "osf/v44/prereg/probes_v0_44.jsonl",
    "sha256": "107d9401c18d9ee00ee4d5d717642aaeac7eb812ce843ff559947fe8525c2bb6",
    "bytes": 84060
@@ -147,6 +147,20 @@
    "path": "osf/v73/prereg/probes_v0_73.jsonl",
    "sha256": "d4da1e6c21d1fa1b93d68b6dd02e1b1456fef16b096165e5bb171f0c76b5ea2d",
    "bytes": 9384
+  },
+  "v93_counts": {
+   "branch": "v0.93",
+   "commit": "244a1d00483d082563075086150dbad3dd7337bc",
+   "path": "osf/v93/data/v93_counts.json",
+   "sha256": "06415fbf35893d8e87171e637242a03824cbfd6be9ac179e4a2e4bc69a118249",
+   "bytes": 22738
+  },
+  "v95_result": {
+   "branch": "v0.95",
+   "commit": "3cc96571dcc34ef6c54fea31b8585e8f0363504a",
+   "path": "osf/v95/data/v95_verdicts.json",
+   "sha256": "41ce8160d92ee4a4b449c68599da85ed7bdef7c8a2f3618a4bb16137271665f1",
+   "bytes": 9155
   }
  }
 }

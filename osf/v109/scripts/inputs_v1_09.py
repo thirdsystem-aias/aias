@@ -20,7 +20,10 @@ WHERE = {
     "v73_coded": ("v0.73", "osf/v73/data/v73_coded.csv"), "v73_brands": ("v0.73", "osf/v73/prereg/brands_v0_73.csv"), "v73_probes": ("v0.73", "osf/v73/prereg/probes_v0_73.jsonl"),
     "v44_phase_b": ("v0.44", "osf/v44/data/coded/v44_phase_b.csv"), "v44_probes": ("v0.44", "osf/v44/prereg/probes_v0_44.jsonl"),
     "v44_INS": ("v0.44", "osf/v44/registries/ins_car_insurance.csv"), "v44_GRO": ("v0.44", "osf/v44/registries/gro_grocery_chains.csv"), "v44_PHA": ("v0.44", "osf/v44/registries/pha_pharmacies.csv"),
+    # two published figures that stand beside every figure of this study (score_v1_09.context)
+    "v93_counts": ("v0.93", "osf/v93/data/v93_counts.json"), "v95_result": ("v0.95", "osf/v95/data/v95_verdicts.json"),
 }
+ANSWERS = ("v40_answers", "v40_mentions", "v40_raw", "v71_coded", "v72_coded", "v73_coded", "v44_phase_b")     # the files that hold AI answers or their coding
 
 
 def git(*a):
