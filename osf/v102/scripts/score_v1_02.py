@@ -30,7 +30,7 @@ TEXT = {
     "nearly always": "There's nothing to compare: a competitor came up in 95% of the answers or more, for famous and for less known brands alike.",
     "too few answers": "The study can't answer the question: a model gave too few answers.",
     "too long": "The study stopped after its first step, because a model's answers were too long to be compared.",
-    "too dear": "The study stopped after its first step, because the answers cost more than was set aside."}
+    "too dear": "The study stopped after its first step, because at that step's cost the whole study would have passed its spending limit."}
 END_OF = {"CONFIRMED": "CONFIRMED", "FALSIFIED": "FALSIFIED", "UNDETERMINED": "UNDETERMINED", "not everywhere": "UNDETERMINED, not everywhere", "leaders": "UNDETERMINED, leaders", "the list decides": "UNDETERMINED, the list decides",
           "hardly ever": "NOTHING TO COMPARE, hardly ever", "nearly always": "NOTHING TO COMPARE, nearly always", "too few answers": "NO RESULT, too few answers", "too long": "NO RESULT, too long", "too dear": "NO RESULT, too dear"}
 SMALL = "The whole interval of the gap is above zero and under 15 points."

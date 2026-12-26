@@ -1,6 +1,6 @@
 # LOCK_STEPS: v1.02, from the lock to the score
 
-**Not to be run yet.** The separate review is done (`DEVIATIONS.md`, Entry 1). Two things are open: the read of the changes of December 26 (Entry 4b), and the author's yes to the text. Block 1 stops while the read is open. He said yes to the study and to its stop at $36 on December 25, 2026. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`) and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths (`WT` the worktree, `BRANCH` its branch, `S` its `osf/v102/scripts`, `PY` a Python with numpy, scipy, anthropic, openai and google-genai, `OSFD` the deposit script, `LOGS`), which isn't deposited:
+**Not to be run yet.** The separate review is done (`DEVIATIONS.md`, Entry 1). The changes of December 26 have been read too (Entry 4b). One thing is open: the author's yes to the text. Block 1 stops while a read is open in `DEVIATIONS.md`. He said yes to the study and to its stop at $36 on December 25, 2026. Run the blocks in order, each in a shell that has `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY` (or `GEMINI_API_KEY`) and `OSF_TOKEN` loaded. Never print them. Every block starts by loading a file of local paths (`WT` the worktree, `BRANCH` its branch, `S` its `osf/v102/scripts`, `PY` a Python with numpy, scipy, anthropic, openai and google-genai, `OSFD` the deposit script, `LOGS`), which isn't deposited:
 
 ```bash
 export LOCK_ENV=/full/path/to/lock_env_102.sh
@@ -87,7 +87,7 @@ test "$(git branch --show-current)" = "$BRANCH"
 if grep -q 'Not done yet' osf/v102/DEVIATIONS.md; then echo "STOP: no separate review on file"; exit 1; fi
 test -z "$(git ls-remote origin 'refs/heads/v1.02' 'refs/tags/v1.02*')" || { echo "STOP: v1.02 is on origin already"; exit 1; }
 find osf/v102 -name __pycache__ -prune -exec rm -r {} +
-sed -i '' "s/^\*\*Revision r\([0-9]\), draft of .*$/**Revision r\1, locked on $(date -u +%Y-%m-%d) (UTC).** No model has been asked anything for this study./" osf/v102/prereg/PRE_REGISTRATION_v1_02.md
+sed -i '' "s/^\*\*Revision r\([0-9]\), draft of .*$/**Revision r\1, locked on $(date -u +%Y-%m-%d) (UTC).** None of the study's questions has been put to a model./" osf/v102/prereg/PRE_REGISTRATION_v1_02.md
 grep -c 'locked on' osf/v102/prereg/PRE_REGISTRATION_v1_02.md
 $PY -B $S/build_v1_02.py | tail -1
 $PY -B $S/tests/test_v1_02.py 2>&1 | tail -1

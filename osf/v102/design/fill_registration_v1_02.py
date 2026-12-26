@@ -43,7 +43,6 @@ near = lambda g: [min(x, key=lambda r: abs(r["gap"] - g)) for x in (rare, common
 rng = lambda v: (f"{min(v):.0f}", f"{max(v):.0f}")      # noqa: E731
 nothing = [row[k] for k in ("hardly ever names a rival", "names one now and then, whoever is asked about", "names one often, whoever is asked about", "the same, a quiet AI", "the mere mention of a name brings up others, nearly every time",
                             "goes along with the asker: seldom a rival when she hopes for a yes")]
-no_gap = [rare[0]["FALSIFIED"], common[0]["FALSIFIED"], row["the same, a quiet AI"]["FALSIFIED"]]
 habits = [row["drops the names of leaders into any answer"], row["drops them often"]]
 v = {
     "N_BRANDS": K.N_BRANDS, "NF": len(f), "NL": len(l), "N_PROBES": K.N_PROBES, "N_CALLS": K.N_CALLS, "N_GATE": K.N_GATE, "N_REST": K.N_PROBES - K.N_GATE, "EXPECTED": f"${c['total']['expected']:.2f}", "HIGH": f"${c['total']['high']:.2f}",
@@ -52,7 +51,7 @@ v = {
     "ROWS": "\n".join(f"| {r['made_up_ai']} | {r['famous']:.0f} / {r['less']:.0f} | {num(r['gap'])} | {tri(r, (*LAB, 'NOTHING TO COMPARE'))} | {r['interval_above_0']:.1f} |" for r in w["rows"]),
     "CURVE": "\n".join(f"| {num(a['gap'])} | {tri(a)} | {num(b['gap'])} | {tri(b)} |" for a, b in zip(rare, common)),
     "Y20A": rng([r["CONFIRMED"] for r in near(20)])[0], "Y20B": rng([r["CONFIRMED"] for r in near(20)])[1], "Y13A": rng([r["CONFIRMED"] for r in near(13)])[0], "Y13B": rng([r["CONFIRMED"] for r in near(13)])[1],
-    "N0A": rng(no_gap)[0], "N0B": rng(no_gap)[1], "COV_LO": rng([r["covers"] for r in w["rows"] + w["curve"]])[0], "COV_HI": rng([r["covers"] for r in w["rows"] + w["curve"]])[1],
+    "COV_LO": rng([r["covers"] for r in w["rows"] + w["curve"]])[0], "COV_HI": rng([r["covers"] for r in w["rows"] + w["curve"]])[1],
     "F_LO": f"{min(r['CONFIRMED'] for r in nothing):.1f}", "F_HI": f"{max(r['CONFIRMED'] for r in nothing):.1f}", "HABIT": f"{max(r['CONFIRMED'] for r in habits):.1f}", "HABIT_RAW": f"{max(r['interval_above_0'] for r in habits):.0f}",
     "LIKED": f"{row['goes by how much people like the brand']['CONFIRMED']:.0f}", "REGION": f"{row['names others when a brand serves some states only']['CONFIRMED']:.0f}", "UNKNOWN": f"{row['fills up with others when it hardly knows the brand (under 3 of 7)']['CONFIRMED']:.0f}",
     "ENDINGS": "\n".join(f"| {S.END_OF[k]} | {t} |" for k, t in S.TEXT.items()), "SMALL": S.SMALL, "REVERSED": S.REVERSED, "REGION_TEXT": S.REGION, "NOTE": S.NOTE, "LIMIT": S.LIMIT,
@@ -63,6 +62,7 @@ MIDDLE = [r for r in rare + common if 5 <= r["gap"] <= 15]
 half, c1, c2, c3 = (ST[k] for k in ("goes along with her only if the brand is famous", "lose clearly more", "lose clearly more, a quiet AI", "lose clearly more, but rivals are rare"))
 for x, k in ((half, "goes along with her only if the brand is famous"), (c1, "lose clearly more"), (c2, "lose clearly more, a quiet AI"), (c3, "lose clearly more, but rivals are rare")):
     assert x["halves_90"] == row[k]["CONFIRMED"], (k, x, row[k]["CONFIRMED"])      # the two programs agree on the rule as it is
+v.update(zip(("N0A", "N0B"), rng([r["FALSIFIED"] for r in FLAT])))
 und = lambda g: rng([r["UNDETERMINED"] for r in g])      # noqa: E731
 v.update({"H_OLD": f"{half['first_draft']:.0f}", "H_NEW": f"{half['halves_90']:.0f}", "P1": f"{c1['first_draft'] - c1['halves_90']:.1f}", "P2": f"{c2['first_draft'] - c2['halves_90']:.1f}", "ONEAI": f"{row['one model does it clearly, two don' + chr(39) + 't']['CONFIRMED']:.0f}",
           **{f"C{i}_{n}": f"{x[k]:.0f}" for i, x in ((1, c1), (2, c2), (3, c3)) for n, k in (("OLD", "first_draft"), ("NEW", "halves_90"), ("AI", "halves_and_models_90")) if (i, n) != (3, "AI")},

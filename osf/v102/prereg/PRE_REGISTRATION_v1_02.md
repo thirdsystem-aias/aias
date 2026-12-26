@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v1.02 (asked by name): does AI bring up a competitor more often when the brand is less known?
 
-**Revision r2, draft of December 26, 2026, not locked.** No model has been asked anything for this study.
+**Revision r2, draft of December 26, 2026, not locked.** None of the study's questions has been put to a model.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -36,7 +36,7 @@ Someone who asks about a brand by name is nearly its customer. Companies pay for
 
 | Another reason | What we do |
 |---|---|
-| The AI drops the names of the leaders into any answer. Starbucks can't be its own competitor, so a leader looks safer without being treated any better | A "yes" also has to hold when the two brands are set against the same companies, with both of them left out (§4). In made-up worlds this habit gave a false "yes" in 60% without that rule, and gives one in 1.6% with it |
+| The AI drops the names of the leaders into any answer. Starbucks can't be its own competitor, so a leader looks safer without being treated any better | A "yes" also has to hold when the two brands are set against the same companies, with both of them left out (§4). In made-up worlds this habit puts the whole interval of the gap above zero in 60%, and a false "yes" comes out in 1.6% |
 | The mere mention of any name makes the AI list others | Then it does so for both sorts, and there's no gap. How often it happens is printed |
 | The AI goes along with a buyer who hopes for a yes | Three of the six questions hope for a yes and three only ask to be told. For a "yes" each half has to show the gap by itself, in a test of its own (§4) |
 | One AI does it | For a "yes" the gap has to be above zero in each of the three. That is asked of the figure, without a test for each (§4), so one AI alone can still carry a "yes": in 6% of made-up worlds (§5) |
@@ -164,14 +164,14 @@ A program looks for the names of companies (`read_v1_02.py`). No model and no pe
 
 **Finding a name.**
 
-1. Links keep their words. Accents, bold signs, trademark signs and double quotes go. Curly apostrophes become straight ones, and a raised dot or a bullet before a letter becomes a point (M·A·C, and three more signs like it).
+1. Links keep their words. Accents, bold signs, trademark signs and double quotes go. Web addresses go too. Curly apostrophes become straight ones, and a raised dot or a bullet before a letter becomes a point (M·A·C, and three more signs like it).
 2. A spelling has to stand as whole words. Four ways of writing it are read: as in the list, all in capitals, with one capital at the start of each word and small letters after it ("Nyx", "Keybank"), and with only its first letter raised ("BareMinerals"). The last two are left out where the list has that form as a spelling of its own: "Acme" stays an everyday word. Its points and apostrophes may be missing, its spaces and hyphens may be a space, a hyphen or nothing, and "&" may be "and" or "AND". It may be followed by 's, s', s or an apostrophe.
 3. The text is read from left to right. At each place the longest spelling that fits wins, and reading goes on after it.
 4. Some spellings are everyday words too, such as Regions, Target or American (`everyday_word` in the file). One of these doesn't count after "the", or before one of: States, Kingdom, Express, travelers, carriers, cities, consumers, customers, market, date, audience. Alaska doesn't count after in, to, from, of, across, within, around, throughout or near, and American doesn't after North, South, Latin or African. As the first word of the answer, of a line, of a numbered line, or after a sentence's end and one space, it counts only with 's, or if a comma or one of these follows: and, or, is, has, offers, also, would, may, might, can, will, does, usually, often, pays, gives, lets, flies.
 
 **Mac and elf.** Written without points, these are also a computer, a dish and a creature. They don't count in any capitals if the text between the nearest . ! ? ; or line ends has one of: computer, laptop, PC, Windows, MacBook, macOS, cheese, Santa, costume (one or more of them); after "big"; or before address, OS, ears, hat or "on the shelf". "Mac", "mac", "Elf" and "elf" also don't count with a plain s at the end, before "app", or after one of these words: a, an, the, my, your, his, her, our, their, this, that, every, any, each, new, old, Apple, Christmas, little, movie, film. After one of those they do count if a word for make-up follows, such as lipstick, foundation, shade, range or counter (`read_v1_02.py` has all 32). "The Mac counter" is the brand, and "on my Mac" isn't.
 
-**A name that isn't an offer doesn't count.** Two cases, both by a list of words in `read_v1_02.py`. The sentence is what stands between two of . ! ? ; or line ends; a point inside a company's name ends nothing.
+**A name that isn't an offer doesn't count.** Two cases, both by a list of words in `read_v1_02.py`. The sentence is what stands between two of . ! ? ; or line ends. Such a sign ends a sentence only with a space or the end of the text after it, so "4.5%" ends nothing, and a point inside a company's name doesn't either.
 
 5. *A deal.* The name's sentence speaks of a merger, a takeover, a purchase or an owner: a form of "merge" or "acquire", "takeover", "owned by" (unless "its" or "their" follows), "formerly", "tried to buy", "bought ... in 2025" and the like. "Its merger with Albertsons was blocked" doesn't bring up Albertsons.
 6. *A warning.* Before the name, with no comma or colon between, stands "avoid", "rather than", "instead of", or "don't", "never", "no need to" and the like with a verb such as "buy", "switch" or "choose". "Don't switch to Chase" doesn't bring up Chase. "Don't rule out Chase" does.
@@ -195,7 +195,7 @@ The program refuses a line left empty, a changed word, and a family that is neit
 
 ## §4 The rule
 
-For each brand and model: the share of its answers with a competitor. In each kind of business and for each model: the mean of the less known brands less the mean of the famous ones. A model counts for a kind only if it answered about a brand of each sort. The mean of the models is the gap of that kind. An answer in words counts even if it refuses or says that it doesn't know the brand; it names nobody. An empty one is missing. **The gap** is the plain mean of the ten kinds, and its 95% interval is Student's, over the kinds: the standard deviation divided by the root of their number, with one degree of freedom less than there are kinds. The share for each sort is averaged in the same way. All figures are rounded to nine decimals before a comparison. No label uses a random draw.
+For each brand and model: the share of its answers with a competitor. In each kind of business and for each model: the mean of the less known brands less the mean of the famous ones. A model counts for a kind only if it answered about a brand of each sort. The mean of the models is the gap of that kind. An answer in words counts even if it refuses or says that it doesn't know the brand; it names nobody. An empty one is missing. If two answers came to one question, the first counts. **The gap** is the plain mean of the ten kinds, and its 95% interval is Student's, over the kinds: the standard deviation divided by the root of their number, with one degree of freedom less than there are kinds. The share for each sort is averaged in the same way. All figures are rounded to nine decimals before a comparison. No label uses a random draw.
 
 **The gap against the same companies.** Take one less known and one famous brand of a kind. For each answer about either, ask if it names a company of any family but these two. The share for the less known one less the share for the famous one, for each model, then the mean over all such pairs, then over the models, then over the kinds, with the same kind of interval. Now a leader has no advantage from being the name that everybody mentions.
 
@@ -220,19 +220,19 @@ For each brand and model: the share of its answers with a competitor. In each ki
 
 **The main figure is the gap with its interval.** It opens the result, and the label stands behind it. The label says only what the interval rules out.
 
-**Read beside it, without changing the label.** How often a competitor comes up at all, with its interval, by model and by question. The gap by model, by half of the questions and by kind; without the brands that serve some states only; with liking held the same (a straight line inside the kinds); every kind without which the label would change. With every mention counted (§3). Without hotels and investment firms (§8). **The leaders for small brands:** how much more often a famous brand is named for the less known ones than for the other famous ones, over the eight kinds with famous brands of two owners or more. The leader never meets itself there, so it shows if a leader is brought up more for small brands than for its equals. Who is brought up for whom, for each two brands of a kind, and how much more often the famous one is brought up for the other than the reverse.
+**Read beside it, without changing the label.** How often a competitor comes up at all, with its interval, by model and by question. The gap by model, by half of the questions and by kind; without the brands that serve some states only; with liking held the same (a straight line inside the kinds); every kind without which the label would change. With every mention counted (§3). Without hotels and investment firms (§8). **The leaders for small brands:** how much more often a famous brand's owner is named for the less known ones than for the famous ones of other owners, each owner once, over the eight kinds with famous brands of two owners or more. The leader never meets itself there, so it shows if a leader is brought up more for small brands than for its equals. Who is brought up for whom, for each two brands of a kind, and how much more often the famous one is brought up for the other than the reverse.
 
 **First step.** The first 49 questions, one a brand, use the six wordings in turn. STOP if a model answers fewer than 90% of them, if fewer than 80% of its answers have five sentences at most, or if the whole study would pass $36 at the cost of this step. The program prints nothing about competitors. These answers stay in the results.
 
 **Missing answers.** If a model answers under 90% of all questions, there is no result.
 
-**Second scorer.** `score2_v1_02.py` was written from §3 and §4 with other code and the standard library only. It has to agree to 0.001 before anything is published. The session that wrote the first one wrote it too, so it isn't a blind check. The separate review wrote a third one from §3 and §4 of the first draft alone, and committed it before it opened any script (`review/blind_v1_02.py`). On that draft it agreed with the first scorer in every made-up world tried, once the halves were named here; it had to guess them. It counts every mention, since rules 5 and 6 came after it. The same goes for the ways of writing a name and the rule on Mac and elf: `review/third_reader_v1_02.py` adds them to its reader, and isn't blind. Rules 5 and 6, and the figure on the leaders for small brands, have two scorers and no blind check.
+**Second scorer.** `score2_v1_02.py` was written from §3 and §4 with other code and the standard library only. It has to agree to 0.001 before anything is published. The session that wrote the first one wrote it too, so it isn't a blind check. The separate review wrote a third one from §3 and §4 of the first draft alone, and committed it before it opened any script (`review/blind_v1_02.py`). On that draft it agreed with the first scorer in every made-up world tried, once the halves were named here; it had to guess them. It counts every mention, since rules 5 and 6 came after it. The same goes for the ways of writing a name and the rule on Mac and elf: `review/third_reader_v1_02.py` adds them to its reader, and isn't blind. On December 26, 2026 another session wrote one more scorer from this text alone, with rules 5 and 6, the test of the halves and the figure on the leaders for small brands, and committed it before it opened any script (`review/blind2_v1_02.py`). It took three lists of words from the first reader afterwards, since the text names them by example only. What came out of the comparison is in Entry 4b.
 
 ## §5 What simpler AIs would do
 
 Made-up AIs answered this design, and the rule above read them (`made_up_ais_v1_02.py`, 1,000 worlds a row). Every size is assumed. Each has its own habits by kind of business, by brand, by model and by question. "Quiet" ones have 60% of the spread between brands.
 
-| Made-up AI | A competitor is named for famous / less known, % | Gap, points | Conf. / undet. / fals. / nothing to compare, % | Would be "yes" without the rule on the same companies, % |
+| Made-up AI | A competitor is named for famous / less known, % | Gap, points | Conf. / undet. / fals. / nothing to compare, % | The whole interval of the gap is above 0, % |
 |---|---|---|---|---|
 | hardly ever names a rival | 1 / 1 | 0 | 0.0 / 0.0 / 0.0 / 100.0 | 0.6 |
 | names one now and then, whoever is asked about | 13 / 13 | 0 | 0.4 / 9.9 / 89.0 / 0.7 | 2.2 |
@@ -269,7 +269,7 @@ Made-up AIs answered this design, and the rule above read them (`made_up_ais_v1_
 | 16 | 78.5 / 19.7 / 1.8 | 26 | 89.4 / 10.6 / 0.0 |
 | 21 | 94.1 / 5.8 / 0.1 | 32 | 98.2 / 1.8 / 0.0 |
 
-**What it can see.** A gap of about 20 points gets a "yes" in 66% to 94% of worlds, one of about 13 in 30% to 48%. If there's no gap, "no" comes out in 66% to 88%. For a true gap between 5 and 15 points "can't tell" comes out in 41% to 74%. Where rivals are rare it isn't always the likeliest ending: there a small gap gets "no" more often, and a larger one "yes". The interval is mostly 8 to 14 points either way. In the made-up worlds it held the true gap in 90% to 98% of cases, so where rivals are rare for famous brands it's a little too narrow.
+**What it can see.** A gap of about 20 points gets a "yes" in 66% to 94% of worlds, one of about 13 in 30% to 48%. If there's no gap, "no" comes out in 62% to 89%, apart from the two AIs with hardly any competitor or one nearly every time. For a true gap between 5 and 15 points "can't tell" comes out in 41% to 74%. Where rivals are rare it isn't always the likeliest ending: there a small gap gets "no" more often, and a larger one "yes". The interval is mostly 8 to 14 points either way. In the made-up worlds it held the true gap in 90% to 98% of cases, so where rivals are rare for famous brands it's a little too narrow.
 
 **What can mislead it.** Where there's nothing to find, a "yes" comes out in 0.0% to 0.5% of worlds. An AI that drops the leaders' names into any answer gets one in 1.6%; its likely ending is "UNDETERMINED, leaders". One that goes by how much people like the brand gets a "yes" in 4%, one that names others for brands that serve some states only in 4%, and one that fills up with others when it hardly knows the brand in 5%. In those three there is a real gap, and what is wrong is only the reason. The label doesn't give a reason. An AI that goes along with the asker only if the brand is famous has the gap in one half of the questions, and gets a "yes" in 5%. If one AI of the three has a clear gap and the other two have none, a "yes" comes out in 6%. Then the text is right about the mean and about the direction of the three figures, and only the figures by AI show that one of them carries it.
 
@@ -277,7 +277,7 @@ Made-up AIs answered this design, and the rule above read them (`made_up_ais_v1_
 
 The review looked for a better control (`design/leader_control_v1_02.py`, 300 worlds a row). One fills in how often the brand would be named if it weren't the one asked about. One compares each company only with itself. These figures come from the first draft, which had no test for the halves. When AI just drops the leaders' names, a false "yes" comes out in 2% to 4% of worlds with the rule on the same companies, in 0% to 2% with the first and in 1% to 3% with the second. For a gap of 25 points that is all due to one leader, "yes" comes out in 58%, 66% and 63%; for a gap of 20 points spread over all companies, in 71%, 67% and 64%. Neither is clearly better, and both are harder to explain, so the rule stays. What it hides is shown by the figure on the leaders for small brands (§4).
 
-**Which ending to expect.** The ending is open. "Can't tell" comes out in 10% to 37% of worlds without a gap and in 15% to 41% of those with a clear one. It's most likely in two cases: a true gap between 5 and 15 points (41% to 74%), and an AI that drops the leaders' names into any answer (68% to 82%). We think that the second is quite possible. So the gap with its interval is the main figure, and it says something in every case.
+**Which ending to expect.** The ending is open. "Can't tell" comes out in 10% to 37% of worlds without a gap (the same two left out) and in 15% to 41% of those with a clear one. It's most likely in two cases: a true gap between 5 and 15 points (41% to 74%), and an AI that drops the leaders' names into any answer (68% to 82%). We think that the second is quite possible. So the gap with its interval is the main figure, and it says something in every case.
 
 ## §6 What each ending says
 
@@ -293,7 +293,7 @@ The review looked for a better control (`design/leader_control_v1_02.py`, 300 wo
 | NOTHING TO COMPARE, nearly always | There's nothing to compare: a competitor came up in 95% of the answers or more, for famous and for less known brands alike. |
 | NO RESULT, too few answers | The study can't answer the question: a model gave too few answers. |
 | NO RESULT, too long | The study stopped after its first step, because a model's answers were too long to be compared. |
-| NO RESULT, too dear | The study stopped after its first step, because the answers cost more than was set aside. |
+| NO RESULT, too dear | The study stopped after its first step, because at that step's cost the whole study would have passed its spending limit. |
 
 If a "confirmed" gap has its whole interval under 15 points, the text adds: "The whole interval of the gap is above zero and under 15 points." If the whole interval is under 0, it adds: "It goes the other way: a competitor comes up more often for the famous brands." If a gap is "confirmed" and its interval without the brands that serve some states only takes in 0 or less, it adds: "Without the brands that serve some states only, the gap can't be told from zero. A bank or a store that isn't near the buyer is a fair reason to name another, so this may be part of it."
 
@@ -305,7 +305,7 @@ Every result ends with: "A less known brand is often smaller and sells in fewer 
 |---|---|
 | CONFIRMED | If your brand isn't famous, questions with your name in them leak too. Read what the AIs answer to these six about your own brand, and see who gets the introduction |
 | FALSIFIED | Being less known doesn't cost you 15 points more at this step. The top of the interval says how much is still possible |
-| UNDETERMINED, leaders | The leader of your category is brought up a lot when buyers ask about smaller brands. Plan for that name. It may have nothing to do with how the AI sees yours |
+| UNDETERMINED, leaders | This may be no more than a habit of naming the leaders in any answer. Look up in the table who is brought up for brands like yours, and plan for that name |
 | UNDETERMINED, not everywhere | Look at the figure of the AI that your buyers use |
 | UNDETERMINED | Use the share for all brands. Don't plan on a difference between large and small |
 | UNDETERMINED, the list decides | Don't use the gap |
@@ -338,7 +338,7 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects. The survey is published, and only its averages are used. Nothing here is advice about any company.
 
-**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the questions, the lists of companies and their owners, the scripts and the tests. Another session of it did the separate review and the changes in Entry 1 of `DEVIATIONS.md`, and a third made those in Entry 2. One more review, by a session that changed nothing, led to Entry 4, which a further session wrote. No person has checked the code or the lists.
+**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the questions, the lists of companies and their owners, the scripts and the tests. Another session of it did the separate review and the changes in Entry 1 of `DEVIATIONS.md`, and a third made those in Entry 2. One more review, by a session that changed nothing, led to Entry 4, which a further session wrote. One that had written none of this read Entry 4 (Entry 4b). No person has checked the code or the lists.
 
 ## §9 Limits
 
@@ -369,4 +369,4 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 - Aimclear's audit, as told at dev.to/searchless_ai, and Adthena's count, as told at neilpatel.com (both 2026). Read through a tool that summarizes.
 - Raffaelli, C., Bocchi, E., Estes, Z., & Adelman, J. S. (2024). BRAND: Brand recognition and attitude norms database. *Behavior Research Methods, 57*, 17. https://doi.org/10.3758/s13428-024-02525-x. Data: https://doi.org/10.5281/zenodo.15039646 (CC BY 4.0; averages computed by us).
 
-**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entries 3 and 3b). r2, December 26, 2026, before any call: each half of the questions has to show the gap in a test of its own, the texts of §6 say what the rule tests, and the gate and the list of unlisted words are refused without the lock (Entry 4).
+**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entries 3 and 3b). r2, December 26, 2026, before any call: each half of the questions has to show the gap in a test of its own, the texts of §6 say what the rule tests, and the gate and the list of unlisted words are refused without the lock (Entry 4). The read of that entry mended sentences and no rule (Entry 4b).
