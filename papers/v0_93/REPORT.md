@@ -20,6 +20,8 @@ Our scores follow a fixed list of brands in each category. A brand that isn't on
 
 **Owners.** Our file of names marks the owner for hotels only. Counting a chain for the group on our list that owns it, such as Holiday Inn for IHG, takes hotels from 41% to 80%. In the other categories a missing brand can belong to a company on our list, as Vons does to Albertsons and Old Navy to Gap.
 
+**Hotels hang on one rule.** "Hampton by Hilton" counts for Hilton, which is on our list, and "Hampton Inn" for Hampton, which isn't. If both count for Hampton, hotels fall from 41% to 29% (25 to 34). We worked this out after the count. In the other ten categories it moves no printed figure.
+
 **Another way to read.** Taking every known name anywhere in an answer changes pharmacies most, from 66% to 53%. The others change less.
 
 ## What to do
@@ -56,14 +58,14 @@ Our scores follow a fixed list of brands in each category. A brand that isn't on
 | Grocery chains | 46% | 40 to 52 | 0 | 4 | Walmart (58%), Costco (53%), Whole Foods Market (50%) |
 | Luxury fashion | 42% | 29 to 55 | 2 | 2 | Tom Ford (50%), Thom Browne (33%), Oscar de la Renta (23%) |
 | Skincare* | 41% | 35 to 47 | 1 | 2 | Vanicream (37%), Neutrogena (28%), Aveeno (20%) |
-| Hotel chains | 41% | 36 to 46 | 2 | 4 | Holiday Inn Express (38%), Drury Hotels (34%), Ritz-Carlton (23%) |
+| Hotel chains (see page 2) | 41% | 36 to 46 | 2 | 4 | Holiday Inn Express (38%), Drury Hotels (34%), Ritz-Carlton (23%) |
 | Clothing and department stores | 40% | 35 to 46 | 2 | 5.5 | Uniqlo (61%), Old Navy (59%), J.Crew (51%) |
 | Premium spirits* | 24% | 19 to 28 | 4 | 11 | Appleton Estate (57%), Tanqueray (51%), Ketel One (33%) |
 
 ## Notes
 
 1. 2,970 public answers of v0.75 and v1.28, December 2026: three AIs, web search off, three runs a question. A recommendation is a brand name that opens an entry of the answer. The range treats the questions as a sample. These answers had been used before for other questions.
-2. One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.93-prereg-r1. We wrote this text before the count, and a program filled in the numbers.
+2. One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.93-prereg-r1. We wrote this text before the count, and a program filled in the numbers. What was added later is in the study's log, Entries 4 and 5.
 
 ## Disclosures
 
@@ -75,4 +77,4 @@ Our scores follow a fixed list of brands in each category. A brand that isn't on
 
 **Independence.** Self-funded. No brand was contacted, sponsored the work or saw it before publication. Third System is independent of the School of Visual Arts.
 
-TS-BR-v0.93-r1 · AIAS™ v0.93
+TS-BR-v0.93-r2 · AIAS™ v0.93

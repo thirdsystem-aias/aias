@@ -87,3 +87,49 @@ f123dc08b64a9fd1fcfa3af41d121e181e41e82fc6fb86d3e4906f743faff405  papers/v0_93/m
 ```
 33222c4f9861ec1b9f9022e6088e49d0d20a3afb49ddba76f6899f3c33faf61d  papers/v0_93/texts_v0_93.py
 ```
+
+## Entry 5 (after publication, December 25, 2026): one rule moves hotels a lot
+
+**When and why.** This entry was made at 20:27 US Central on December 25, 2026, after the count and its texts were public. Another session of the same AI model checked the study as an outsider and found it. A second one counted it again with the study's own reader. Both knew the result. No figure of the count, no rule and no file of names is changed.
+
+**What was wrong.** Section 3 of the registration and the paper said that one rule lifts coverage "a little". A short entry that holds a listed name counts for the listed brand alone, so "Hampton by Hilton" counts for Hilton, which is on our list. "Hampton Inn" counts for Hampton, which is missing. In hotels the rule decides 692 of 4,274 entries in the main answers, and it isn't little.
+
+**The second count, worked out after the result and outside the registration.**
+
+| Hotels | As counted | "Hampton by Hilton" as Hampton |
+|---|---|---|
+| Coverage | 41% (36 to 46) | 29% (25 to 34) |
+| Claude Fable 5.2 | 33% | 28% |
+| Gemini 4 Argon | 34% | 24% |
+| Gemini 4 Carbon | 41% | 31% |
+| GPT-6 Astra | 52% | 33% |
+| Hampton, share of answers | 21% | 51% |
+| Hilton | 65% | 41% |
+| Marriott | 57% | 30% |
+| Missing among the first five | 2 | 3 |
+| Places lost, median | 4 | 7 |
+
+If an owner added in any other form is read the same way ("Holiday Inn Express (IHG)", "JW Marriott"), coverage is 28% (23 to 32). If chains whose own name holds the owner's count apart as well, such as Hyatt Place and Hilton Garden Inn, it is 18% (14 to 23). Counted by owner it stays at 80% or more in the first three readings.
+
+**The other ten categories.** We looked at every entry that the rule gave to a listed brand. None opens with a brand outside our list. Two entries in car insurance name a state's "Farm Bureau" and were read as State Farm, which moves no printed figure. In clothing, Nordstrom Rack and Saks OFF 5TH count for Nordstrom and Saks, as registered. Counted as stores of their own they would take clothing from 40% (35 to 46) to 38% (33 to 43). The range over the 11 categories stays at 24% to 92%.
+
+**What changes in the texts.** The count stays as it was locked, and the second count stands beside it. The paper has it in the abstract, in section 3 with a table, in limit 9 and under the table of hotels. The report has a paragraph and a pointer in its table, and is now TS-BR-v0.93-r2. The site text says it too. The AIs shouldn't be compared in hotels by our table.
+
+`posthoc_owner_v0_93.py` does the second count from the pinned answers. It stops if the registered rule doesn't give the published figure first.
+
+**SHA-256 of the files that changed**
+
+```
+2bf056126e517d793a89728c9536313a99a1b5474a110bf7574e46ab098ffbb1  papers/v0_93/texts_v0_93.py
+50ddd1566306657aca487d43cd158b0bdf60ae6a7eb0281b99420169eb2e74b5  papers/v0_93/v0_93_paper_template.md
+ff1b89b40333f1977a2e39ef263739c828af0af73c52d1ab51e67149da01ab2b  papers/v0_93/posthoc_owner_v0_93.py
+c061edb111c26b209a70f9b2493d511f4fdb08498e5240d4866d3481d36872fe  papers/v0_93/posthoc_owner_v0_93.json
+```
+
+## Entry 6 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.93-r3 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `22ad8112f69f606fa30f24818b555902ecb7b4b95df3ac309e67f3d46f887ee5`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.

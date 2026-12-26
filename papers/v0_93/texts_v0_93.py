@@ -3,13 +3,14 @@
 The study is a count without a verdict, so no sentence calls a category or a list good or bad. Figures come from the scorers' files: v93_counts.json, v93_brands.csv and
 v93_anywhere.json. The figures are checked against the table of brands. Usage: see texts_kit.py. The paper's frame is v0_93_paper_template.md."""
 import csv
+import json
 import re
 import sys
 
 sys.dont_write_bytecode = True
 import texts_kit as T  # noqa: E402
 
-NN, CODE = "93", "TS-BR-v0.93-r1"
+NN, CODE = "93", "TS-BR-v0.93-r2"
 PAPER, PAPER_SUB = "How Much of What AI Recommends Is Missing from Our Brand Lists?", "A Count in 11 US Categories, Without a Verdict"
 KICKER, KICKER_2 = "BRIEF · THE BRANDS WE DON'T FOLLOW", "WHAT WE COUNTED AND WHAT IT MEANS"
 SUBJECT = "Brief: what share of the brands that AI recommends is on our fixed lists (AIAS v0.93)."
@@ -65,6 +66,8 @@ def places(x):
 
 
 class Result(T.Base):
+    H = None
+
     def __init__(self, folder, released=False):
         super().__init__(folder, released)
         self.reg = (STUDY / "prereg/PRE_REGISTRATION_v0_93.md").read_text(encoding="utf-8")
@@ -141,6 +144,19 @@ class Result(T.Base):
         none = [c[x]["answers_without_a_listed_brand"] for x in g]
         self.set("none_hi", max(none), pct(max(none)), "answers_without_a_listed_brand")
         self.high = [x for x in g if c[x]["cover"] > .9]
+        p = T.HERE / "posthoc_owner_v0_93.json"                 # after the count: hotels written with their owner (log, Entry 5)
+        self.H = None if self.madeup or not p.exists() else json.loads(p.read_text(encoding="utf-8"))["hotels"]
+        if self.H:
+            a, b = self.H["as counted"], self.H['chain before "by" its owner']
+            if abs(a["cover"] - c["HOT"]["cover"]) > 1e-9:
+                T.stop("the check on hotels doesn't start from the published figure")
+            n = lambda x, k: next(r[2] for r in x["first_ten"] if r[0] == k)      # noqa: E731
+            for k, x in (("ow_b", b["cover"]), ("ow_h1", n(a, "Hampton")), ("ow_h2", n(b, "Hampton")), ("ow_i1", n(a, "Hilton")), ("ow_i2", n(b, "Hilton"))):
+                self.set(k, x, pct(x), "posthoc_owner_v0_93.json")
+            self.set("ow_ci", [b["low"], b["high"]], ci(b), "posthoc_owner_v0_93.json"), self.set("ow_aci", [a["low"], a["high"]], ci(a), "posthoc_owner_v0_93.json")
+            for k, x in (("ow_g1", a), ("ow_g2", b)):
+                v = x["by_ai"].values()
+                self.set(k, max(v) - min(v), T.safe(100 * (max(v) - min(v))), "posthoc_owner_v0_93.json, by_ai, highest less lowest")
         self.set("high", self.high, T.words(CAT[x] for x in self.high), "cover above 90%")
         self.zero = [x for x in g if not c[x]["unlisted_brands"]]
 
@@ -161,6 +177,14 @@ OWNERS_HOT = "Counting a chain for the group on our list that owns it, such as H
 ODD_5 = " ({{top5_odd}} of them only through a name that isn't a brand of its own)"
 CARE = "Above 90% the lower end of a range may be too high, so {{high}} should be read with care."
 INTERESTS = T.INTERESTS.format("this study", "The group has also invested in or works with makers of the AI models measured here. ", "Third System sells brand diagnostics. Low coverage is a flaw in what it sells, and also a reason to sell wider lists.")
+OW_ABS = " In hotels the figure hangs on how an AI writes a name. If \"Hampton by Hilton\" counted for Hampton, which is missing from our list, it would be {{ow_b}} in place of {{own_a}}. This was worked out after the count."
+OW_LIMIT_OLD = "One rule of the program lifts coverage a little: when a short entry holds a listed name and another one, it counts for the listed brand alone."
+OW_LIMIT = "One rule of the program lifts coverage: when a short entry holds a listed name and another one, it counts for the listed brand alone. In hotels this matters, and section 3 gives the figure without it. In the other ten categories no entry opens with a brand outside our list and counts for one on it."
+OW_PAPER = ("**Hotels written with their owner. This was worked out after the count.** \"Hampton by Hilton\" counts for Hilton, which is on our list, and \"Hampton Inn\" counts for Hampton, which is missing. So one chain is on the list or off it by how an AI writes it. The rule was registered with this example, and the count stands. "
+            "If the first form counts for Hampton too, hotels have {{ow_b}} ({{ow_ci}}) in place of {{own_a}} ({{ow_aci}}). Hampton is then in {{ow_h2}} of the answers in place of {{ow_h1}}, and Hilton in {{ow_i2}} in place of {{ow_i1}}. The highest and the lowest AI are {{ow_g2}} points apart in place of {{ow_g1}}, so the AIs should not be compared in hotels by the table of coverage by AI.")
+OW_ROWS = (("As counted", "as counted"), ("\"Hampton by Hilton\" as Hampton", 'chain before "by" its owner'), ("The same, however the owner is added", "chain with its owner, any form"), ("Hyatt Place and the like apart too", "every chain apart"))
+OW_REPORT = "**Hotels hang on one rule.** \"Hampton by Hilton\" counts for Hilton, which is on our list, and \"Hampton Inn\" for Hampton, which isn't. If both count for Hampton, hotels fall from {{own_a}} to {{ow_b}} ({{ow_ci}}). We worked this out after the count. In the other ten categories it moves no printed figure."
+OW_SITE = "One rule matters in hotels: \"Hampton by Hilton\" counts for Hilton, which is on our list, and \"Hampton Inn\" for Hampton, which isn't. If both count for Hampton, hotels fall from {{own_a}} to {{ow_b}} ({{ow_ci}}). We worked this out after the count (log, Entry 5)."
 star = lambda c: T.cap(CAT[c]) + ("*" if c in SEEN else "")      # noqa: E731
 md = lambda rows: "\n".join("| " + " | ".join(r) + " |" for r in rows)      # noqa: E731
 AI_MORE = "Another session of the same model wrote this paper, the report and the site text before the count, and a program put in the figures and chose the sentences."
@@ -176,7 +200,7 @@ def main_line(res):
 
 
 def blocks(res):
-    c, B = res.c, {"GROUP": T.group_text(res.reg, "10. One of a group"), "DECLARATIONS": T.declarations(res.reg, "11. Declarations", AI_MORE), "cannot": res.cannot}
+    c, B = res.c, {"GROUP": T.group_text(res.reg, "10. One of a group"), "DECLARATIONS": T.declarations(res.reg, "11. Declarations", AI_MORE), "cannot": res.cannot, "owner_abstract": "", "owner_limit": OW_LIMIT_OLD}
     if not res.good:
         gone = "More than 2% of the names could not be sorted in any category, or there were no usable answers. By a rule fixed in advance there is no figure."
         return {**B, "abstract": gone, "RESULTS": gone, "discussion": "The study leaves its question open.", "APPENDIX": "No table is printed."}
@@ -198,6 +222,9 @@ def blocks(res):
          "Table: Coverage by AI, in the main answers.", "| Category | " + " | ".join(map(nice, models)) + " |\n|:-------------------------|" + "---:|" * len(models) + "\n" + t4]
     if set(res.good) >= {"GRO", "HOT", "v0.23"}:
         L += ["**A few big names or many small ones? This was worked out after the count.** Both. The five missing brands named most hold {{gap_grocery}} of the missing names in grocery, {{gap_hotel}} in hotels and {{gap_premium}} in premium spirits. The rest is spread over dozens of brands. If our lists held those five, coverage would be {{five_grocery}} in grocery, {{five_hotel}} in hotels and {{five_premium}} in premium spirits. The five were picked by the same answers, so on new answers they would probably add less."]
+    if res.H:
+        L += [OW_PAPER, "Table: Hotels read in four ways, worked out after the count. Coverage in percent, with a 95% interval over the questions, and by AI.", "| How a name is read | On our list | 95% interval | " + " | ".join(map(nice, models)) + " |\n|:-----------------------------|---:|:-------|" + "---:|" * len(models) + "\n" + md([(t, pct(res.H[k]["cover"]), ci(res.H[k]), *(pct(res.H[k]["by_ai"][m]) for m in models)) for t, k in OW_ROWS])]
+        B["owner_abstract"], B["owner_limit"] = OW_ABS, OW_LIMIT
     if later:
         x144 = [x for x in ids if c[x]["v1.44_by_ai"]]
         rows = [(nice(m), *(share(c[x]["v1.44_by_ai"].get(m)) for x in x144)) for m in later]
@@ -206,7 +233,7 @@ def blocks(res):
     A = ["The first ten places in each category when every recommended brand counts. *Share* is the share of answers that recommend the brand, and brands with equal shares have the same place. The public file `v93_brands.csv` has every brand. A brand is missing from our list because we did not follow it. A name stands here because AI gave it, and the brand may have closed or changed its name since. Nothing here is a statement about a company or its products."]
     for x in ids:
         ten = [r for r in res.brands[x] if r["place_open"] <= 10][:15]
-        A += [f"Table: {star(x)}.", "| Place | Brand | Share | Place on our list |\n|---:|:-----------------------------------|---:|---:|\n" + md([(str(r["place_open"]), label(r["brand"]), pct(r["share"]), r["place_on_list"] if r["listed"] else odd(x, r["brand"]) or "missing") for r in ten]), f"**Missing and named most:** {res.named(x, SHOWN)}."]
+        A += [f"Table: {star(x)}.", "| Place | Brand | Share | Place on our list |\n|---:|:-----------------------------------|---:|---:|\n" + md([(str(r["place_open"]), label(r["brand"]), pct(r["share"]), r["place_on_list"] if r["listed"] else odd(x, r["brand"]) or "missing") for r in ten]), f"**Missing and named most:** {res.named(x, SHOWN)}." + (" If \"Hampton by Hilton\" counts for Hampton, Hampton is in {{ow_h2}} of the answers, about as many as Hyatt, and the two stand first (section 3)." if x == "HOT" and res.H else "")]
     B["main_line"] = main_line(res)
     B["RESULTS"], B["APPENDIX"] = "\n\n".join(L), "\n\n".join(A)
     B["abstract"] = main_line(res) + (" In {{top5}} of them" + odd5(res) + " at least one of the five brands named most is missing from our list." if res.top5 else " None of the five brands named most is missing from our list in any of them.")
@@ -222,7 +249,7 @@ def report(res):
             "independence": "Self-funded. No brand was contacted, sponsored the work or saw it before publication. Third System is independent of the School of Visual Arts."}
     base = {"title": "How much of what AI recommends is on our brand lists?", "disc": disc, "chart": bool(res.good),
             "notes": ["2,970 public answers of v0.75 and v1.28, December 2026: three AIs, web search off, three runs a question. A recommendation is a brand name that opens an entry of the answer. The range treats the questions as a sample. These answers had been used before for other questions.",
-                      "One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.93-prereg-r1. We wrote this text before the count, and a program filled in the numbers."]}
+                      "One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.93-prereg-r1. We wrote this text before the count, and a program filled in the numbers." + (" What was added later is in the study's log, Entries 4 and 5." if res.H else "")]}
     if not res.good:
         gone = "Too many names couldn't be sorted, so by our own rule there's no figure."
         return {**base, "stand": "Our scores follow fixed lists of brands. We wanted to count how much of what AI recommends is on them.[1] " + gone + "[2]", "numbers": [("0", "Categories with a figure", "Of 11"), ("11", "Categories without a figure", "Our rule allows 2% unsorted"), ("2,970", "Answers read", "From two studies")],
@@ -233,11 +260,12 @@ def report(res):
              "**Places are another matter.** \"Third of 24\" means third among the brands we thought of. " + ("In {{top5}} of the {{n_fig}} categories" + odd5(res) + " at least one of the five brands named most isn't on our list. " if res.top5 else "None of the five brands named most is missing from our lists in any category with a figure. ")
              + ("The first ten listed brands lose a median of {{lost_lo}} to {{lost_hi}} places, depending on the category, when every recommended brand counts." if res.val["lost_lo"] != res.val["lost_hi"] else "When every recommended brand counts, the median number of places that the first ten listed brands lose is {{lost_hi}}."),
              "**Owners.** " + OWNERS.format(OWNERS_HOT if res.owner else ""),
+             *([OW_REPORT] if res.H else []),
              "**Another way to read.** Taking every known name anywhere in an answer changes {{any_cat}} most, from {{any_a}} to {{any_b}}. The others change less."]
     limits = [f"\u2022 **What no figure here can say.** {res.cannot}", "\u2022 Coverage depends on how many brands we follow, 16 to 24 a category, and on how wide the category is. Spirits runs from whiskey to vodka.", seen,
               *(["\u2022 " + CARE] if res.high else []), "\u2022 One AI session sorted the names. A second session of the same model agreed on 99% of 330. A brand that this model doesn't know can be missed twice.", "\u2022 A few names in our file are other names of listed brands, or no brand. We left them out of the table. Read right, they'd lift no category by more than {{odd_gap}} points.",
               "\u2022 A name is here because AI gave it. The brand may have closed or changed its name.", "\u2022 Three AIs, US English, no web search. The apps your buyers use may answer differently."]
-    rows = [(star(x), pct(res.c[x]["cover"], (90,)), ci(res.c[x]), str(res.c[x]["unlisted_in_open_top_5"]), places(res.c[x]["places_lost_by_listed_top_10_median"]), res.named(x, 3)) for x in res.order] + [(star(x), "no figure", "", "", "", "") for x in res.bad]
+    rows = [(star(x) + (" (see page 2)" if x == "HOT" and res.H else ""), pct(res.c[x]["cover"], (90,)), ci(res.c[x]), str(res.c[x]["unlisted_in_open_top_5"]), places(res.c[x]["places_lost_by_listed_top_10_median"]), res.named(x, 3)) for x in res.order] + [(star(x), "no figure", "", "", "", "") for x in res.bad]
     return {**base, "stand": "Our scores follow a fixed list of brands in each category. A brand that isn't on it is invisible to us, however often AI names it. We counted how much of what three AIs recommend is on our lists, and what's missing.[1] It's a count and gives no verdict.[2]",
             "numbers": [("{{lo}}", "Of recommendations are on our list, at the lowest", T.cap(CAT[res.order[-1]]) + ", {{lo_ci}}"), ("{{hi}}", "Of recommendations are on our list, at the highest", T.cap(CAT[res.order[0]]) + ", {{hi_ci}}"), ("{{top5}}", "Categories where a brand in the top five is missing", "Of {{n_fig}} with a figure")],
             "sections": [("What we counted", found), ("What to do", ["\u2022 **Read your place as \"among the brands we follow\", with the coverage of your category beside it.** The next page has both, and the brands our list left out.", "\u2022 Read your Presence as it stands."]), ("What we'll do", ["\u2022 Our reports will print coverage beside every place, and new lists will start from what AI names."]), ("What it can't show", limits)],
@@ -266,7 +294,7 @@ def site(res):
     return {"title": "How much of what AI recommends is on our brand lists?", "caption": "2,970 archived answers of two studies in 11 US categories, three AI models, web search off, December 2026.", "topic": "What share of AI's brand recommendations goes to the fixed lists behind our scores", "found": found, "ind": ind, "short": head + mid + end,
             "table_title": "One count", "columns": ["Count", "Result"], "intro": "The rules, the lists of names and the program that reads the answers were public before the count. The text was written before it too. The answers had been used before for other questions.",
             "rows": [{"id": "1", "name": "The share of recommendations that goes to brands on our lists.", "role": "Count", "value": value, "bar": "There's no bar and no verdict.", "verdict": "NO VERDICT", "ask": "How much of what AI recommends do our lists hold?", "note": ""}],
-            "more": " ".join(x for x in (by, OWNERS.format(OWNERS_HOT if res.owner else "") if res.good else "", "A few names in our file are other names of listed brands, or no brand. Read right, they'd lift no category by more than {{odd_gap}} points." if res.good else "", "What no figure here can say: " + res.cannot, f"This is one of twelve studies that make no new calls. The register lists them all: {T.REGISTER}.") if x)}
+            "more": " ".join(x for x in (by, OWNERS.format(OWNERS_HOT if res.owner else "") if res.good else "", OW_SITE if res.H else "", "A few names in our file are other names of listed brands, or no brand. Read right, they'd lift no category by more than {{odd_gap}} points." if res.good else "", "What no figure here can say: " + res.cannot, f"This is one of twelve studies that make no new calls. The register lists them all: {T.REGISTER}.") if x)}
 
 
 if __name__ == "__main__":

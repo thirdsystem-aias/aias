@@ -1,0 +1,376 @@
+{
+ "note": "Made after the count and outside the registration. The published figures are the first reading.",
+ "hotels": {
+  "as counted": {
+   "cover": 0.4073049252905368,
+   "low": 0.35663623284823825,
+   "high": 0.45797361773283535,
+   "names": 3614,
+   "unlisted_in_open_top_5": 2,
+   "unlisted_in_open_top_10": 5,
+   "places_lost_by_listed_top_10_median": 4.0,
+   "answers_without_a_listed_brand": 0.09941520467836257,
+   "with_the_owners_smaller_brands": 0.8018815716657444,
+   "by_ai": {
+    "claude-fable-5-2": 0.3302034428794992,
+    "gemini-4-argon": 0.3380952380952381,
+    "gemini-4-carbon": 0.4085889570552147,
+    "gpt-6-astra": 0.522252497729337
+   },
+   "by_study": {
+    "v0.75": 0.4183187946074544,
+    "v1.28": 0.38186813186813184
+   },
+   "v1.44_by_ai": {
+    "claude-opus-4-5": 0.3575418994413408,
+    "gemini-2.5-flash-lite": 0.5615384615384615,
+    "gpt-4o": 0.576,
+    "gpt-4o-mini": 0.42138364779874216
+   },
+   "cover_if_the_list_held_five_more": 0.6045932484781407,
+   "first_ten": [
+    [
+     "Hilton",
+     1,
+     0.6452
+    ],
+    [
+     "Marriott",
+     1,
+     0.5712
+    ],
+    [
+     "Hyatt",
+     1,
+     0.5068
+    ],
+    [
+     "Holiday Inn Express",
+     0,
+     0.384
+    ],
+    [
+     "Drury",
+     0,
+     0.3353
+    ],
+    [
+     "Best Western",
+     1,
+     0.3314
+    ],
+    [
+     "Four Seasons",
+     1,
+     0.2476
+    ],
+    [
+     "Ritz-Carlton",
+     0,
+     0.23
+    ],
+    [
+     "Comfort Inn",
+     0,
+     0.2281
+    ],
+    [
+     "Hampton",
+     0,
+     0.2125
+    ]
+   ]
+  },
+  "chain before \"by\" its owner": {
+   "cover": 0.29411764705882354,
+   "low": 0.2500953362280613,
+   "high": 0.3381399578895858,
+   "names": 3876,
+   "unlisted_in_open_top_5": 3,
+   "unlisted_in_open_top_10": 5,
+   "places_lost_by_listed_top_10_median": 7.0,
+   "answers_without_a_listed_brand": 0.12280701754385964,
+   "with_the_owners_smaller_brands": 0.8152734778121775,
+   "by_ai": {
+    "claude-fable-5-2": 0.2763664357197845,
+    "gemini-4-argon": 0.2386117136659436,
+    "gemini-4-carbon": 0.3052749719416386,
+    "gpt-6-astra": 0.32571428571428573
+   },
+   "by_study": {
+    "v0.75": 0.31273408239700373,
+    "v1.28": 0.25290215588723053
+   },
+   "v1.44_by_ai": {
+    "claude-opus-4-5": 0.29120879120879123,
+    "gemini-2.5-flash-lite": 0.36666666666666664,
+    "gpt-4o": 0.3111111111111111,
+    "gpt-4o-mini": 0.3588235294117647
+   },
+   "cover_if_the_list_held_five_more": 0.5281217750257998,
+   "first_ten": [
+    [
+     "Hampton",
+     0,
+     0.5088
+    ],
+    [
+     "Hyatt",
+     1,
+     0.5068
+    ],
+    [
+     "Hilton",
+     1,
+     0.4055
+    ],
+    [
+     "Holiday Inn Express",
+     0,
+     0.384
+    ],
+    [
+     "Drury",
+     0,
+     0.3353
+    ],
+    [
+     "Best Western",
+     1,
+     0.3294
+    ],
+    [
+     "Fairfield",
+     0,
+     0.2963
+    ],
+    [
+     "Marriott",
+     1,
+     0.2963
+    ],
+    [
+     "Four Seasons",
+     1,
+     0.2476
+    ],
+    [
+     "Courtyard",
+     0,
+     0.2437
+    ]
+   ]
+  },
+  "chain with its owner, any form": {
+   "cover": 0.2768041237113402,
+   "low": 0.23364260932093586,
+   "high": 0.3199656381017446,
+   "names": 3880,
+   "unlisted_in_open_top_5": 3,
+   "unlisted_in_open_top_10": 5,
+   "places_lost_by_listed_top_10_median": 8.0,
+   "answers_without_a_listed_brand": 0.1267056530214425,
+   "with_the_owners_smaller_brands": 0.8154639175257732,
+   "by_ai": {
+    "claude-fable-5-2": 0.26763803680981596,
+    "gemini-4-argon": 0.23542116630669546,
+    "gemini-4-carbon": 0.2915742793791574,
+    "gpt-6-astra": 0.29149463253509494
+   },
+   "by_study": {
+    "v0.75": 0.2903709254402398,
+    "v1.28": 0.24690338563170933
+   },
+   "v1.44_by_ai": {
+    "claude-opus-4-5": 0.2717391304347826,
+    "gemini-2.5-flash-lite": 0.34,
+    "gpt-4o": 0.3037037037037037,
+    "gpt-4o-mini": 0.3411764705882353
+   },
+   "cover_if_the_list_held_five_more": 0.5159793814432989,
+   "first_ten": [
+    [
+     "Hampton",
+     0,
+     0.5088
+    ],
+    [
+     "Hyatt",
+     1,
+     0.5068
+    ],
+    [
+     "Holiday Inn Express",
+     0,
+     0.425
+    ],
+    [
+     "Hilton",
+     1,
+     0.4035
+    ],
+    [
+     "Drury",
+     0,
+     0.3353
+    ],
+    [
+     "Best Western",
+     1,
+     0.3294
+    ],
+    [
+     "Fairfield",
+     0,
+     0.2963
+    ],
+    [
+     "Four Seasons",
+     1,
+     0.2476
+    ],
+    [
+     "Marriott",
+     1,
+     0.2476
+    ],
+    [
+     "Courtyard",
+     0,
+     0.2437
+    ]
+   ]
+  },
+  "every chain apart": {
+   "cover": 0.18466120625465376,
+   "low": 0.14134086725437697,
+   "high": 0.22798154525493056,
+   "names": 4029,
+   "unlisted_in_open_top_5": 5,
+   "unlisted_in_open_top_10": 6,
+   "places_lost_by_listed_top_10_median": 14.5,
+   "answers_without_a_listed_brand": 0.34502923976608185,
+   "with_the_owners_smaller_brands": 0.7034003474807644,
+   "by_ai": {
+    "claude-fable-5-2": 0.18261504747991233,
+    "gemini-4-argon": 0.1346938775510204,
+    "gemini-4-carbon": 0.19423692636072573,
+    "gpt-6-astra": 0.19951338199513383
+   },
+   "by_study": {
+    "v0.75": 0.20050761421319796,
+    "v1.28": 0.15027537372147914
+   },
+   "v1.44_by_ai": {
+    "claude-opus-4-5": 0.18085106382978725,
+    "gemini-2.5-flash-lite": 0.22641509433962265,
+    "gpt-4o": 0.22962962962962963,
+    "gpt-4o-mini": 0.27647058823529413
+   },
+   "cover_if_the_list_held_five_more": 0.4206999255398362,
+   "first_ten": [
+    [
+     "Hampton",
+     0,
+     0.5088
+    ],
+    [
+     "Holiday Inn Express",
+     0,
+     0.425
+    ],
+    [
+     "Drury",
+     0,
+     0.3353
+    ],
+    [
+     "Fairfield",
+     0,
+     0.2963
+    ],
+    [
+     "Hyatt Place",
+     0,
+     0.2885
+    ],
+    [
+     "Best Western",
+     1,
+     0.2495
+    ],
+    [
+     "Four Seasons",
+     1,
+     0.2476
+    ],
+    [
+     "Marriott",
+     1,
+     0.2476
+    ],
+    [
+     "Courtyard",
+     0,
+     0.2437
+    ],
+    [
+     "Hilton",
+     1,
+     0.2359
+    ]
+   ]
+  }
+ },
+ "clothing_with_nordstrom_rack_and_saks_off_5th_apart": {
+  "cover": 0.37611783271962124,
+  "low": 0.3252784614564898,
+  "high": 0.42695720398275266
+ },
+ "entries_that_open_with_a_brand_outside_the_list_and_count_for_a_listed_one": {
+  "skincare": {
+   "entries": 0,
+   "of": 2786
+  },
+  "makeup": {
+   "entries": 0,
+   "of": 2801
+  },
+  "premium spirits": {
+   "entries": 0,
+   "of": 5358
+  },
+  "car insurance": {
+   "entries": 0,
+   "of": 3651
+  },
+  "hotel chains": {
+   "entries": 692,
+   "of": 4274
+  },
+  "grocery chains": {
+   "entries": 0,
+   "of": 1423
+  },
+  "fast food": {
+   "entries": 0,
+   "of": 1114
+  },
+  "clothing and department stores": {
+   "entries": 0,
+   "of": 1923
+  },
+  "pharmacies": {
+   "entries": 0,
+   "of": 1129
+  },
+  "convenience and fuel": {
+   "entries": 0,
+   "of": 1579
+  },
+  "luxury fashion": {
+   "entries": 0,
+   "of": 1299
+  }
+ }
+}

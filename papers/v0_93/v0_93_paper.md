@@ -1,7 +1,7 @@
 ---
 title: "How Much of What AI Recommends Is Missing from Our Brand Lists?"
 subtitle: "AIAS™ v0.93"
-date: "25 December 2026"
+date: "25 December 2026. Corrected after publication (log, Entry 5)"
 mainfont: "Carlito"
 fontsize: 11pt
 geometry: [letterpaper, margin=1in]
@@ -41,14 +41,14 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 
 Pre-registration: \texttt{v0.93-prereg-r1} (commit \texttt{cdf06857})\\[16pt]
 
-Working paper, 25 December 2026
+Working paper, 25 December 2026. Corrected after publication (log, Entry 5)
 
 \end{center}
 \end{titlepage}
 
 # Abstract {-}
 
-Our scores of brands in AI answers follow a fixed list of brands in each category. A brand outside the list is invisible to them, however often an AI names it. This study counts what share of the brand recommendations of three AI models goes to brands on our lists, in 2,970 archived answers in 11 US categories. In the 11 categories with a figure, the share of recommendations that goes to brands on our lists runs from 24% in premium spirits to 92% in car insurance. In 7 of them at least one of the five brands named most is missing from our list. It is a count without a verdict, and a re-analysis of answers that had been used before. A brand's own share of answers does not depend on the list. Its place among brands does.
+Our scores of brands in AI answers follow a fixed list of brands in each category. A brand outside the list is invisible to them, however often an AI names it. This study counts what share of the brand recommendations of three AI models goes to brands on our lists, in 2,970 archived answers in 11 US categories. In the 11 categories with a figure, the share of recommendations that goes to brands on our lists runs from 24% in premium spirits to 92% in car insurance. In 7 of them at least one of the five brands named most is missing from our list. In hotels the figure hangs on how an AI writes a name. If "Hampton by Hilton" counted for Hampton, which is missing from our list, it would be 29% in place of 41%. This was worked out after the count. It is a count without a verdict, and a re-analysis of answers that had been used before. A brand's own share of answers does not depend on the list. Its place among brands does.
 
 **Keywords:** AI availability; brand availability; AIAS; pre-registration; Ehrenberg-Bass; brand lists; coverage; consideration set; large language models; brand recommendation
 
@@ -70,7 +70,7 @@ The lists behind our scores were made from sales rankings or by hand, before any
 
 **Why there is no verdict.** The first drafts had a bar at 90%. A review before the lock found that a yes was almost out of reach, because the coverage of three lists had been seen on other answers and published counts pointed to misses in others. A verdict that can hardly come out as yes tells a reader nothing, so it was taken out. No category and no list is called good or bad.
 
-**The text.** This paper was written before the count. A program put in the figures and chose the sentences by fixed conditions.
+**The text.** This paper was written before the count. A program put in the figures and chose the sentences by fixed conditions. What was added after the count is marked, and the study's log lists it in Entries 4 and 5.
 
 # 3. The count
 
@@ -156,6 +156,17 @@ Table: Coverage by AI, in the main answers.
 
 **A few big names or many small ones? This was worked out after the count.** Both. The five missing brands named most hold 43% of the missing names in grocery, 33% in hotels and 21% in premium spirits. The rest is spread over dozens of brands. If our lists held those five, coverage would be 69% in grocery, 60% in hotels and 40% in premium spirits. The five were picked by the same answers, so on new answers they would probably add less.
 
+**Hotels written with their owner. This was worked out after the count.** "Hampton by Hilton" counts for Hilton, which is on our list, and "Hampton Inn" counts for Hampton, which is missing. So one chain is on the list or off it by how an AI writes it. The rule was registered with this example, and the count stands. If the first form counts for Hampton too, hotels have 29% (25 to 34) in place of 41% (36 to 46). Hampton is then in 51% of the answers in place of 21%, and Hilton in 41% in place of 65%. The highest and the lowest AI are 9 points apart in place of 19, so the AIs should not be compared in hotels by the table of coverage by AI.
+
+Table: Hotels read in four ways, worked out after the count. Coverage in percent, with a 95% interval over the questions, and by AI.
+
+| How a name is read | On our list | 95% interval | Claude Fable 5.2 | Gemini 4 Argon | Gemini 4 Carbon | GPT-6 Astra |
+|:-----------------------------|---:|:-------|---:|---:|---:|---:|
+| As counted | 41% | 36 to 46 | 33% | 34% | 41% | 52% |
+| "Hampton by Hilton" as Hampton | 29% | 25 to 34 | 28% | 24% | 31% | 33% |
+| The same, however the owner is added | 28% | 23 to 32 | 27% | 24% | 29% | 29% |
+| Hyatt Place and the like apart too | 18% | 14 to 23 | 18% | 13% | 19% | 20% |
+
 The answers of v1.44 come from older and newer models. In skincare, makeup and spirits they use 30 of the same questions, and in hotels and car insurance older models answered 24. They stand beside the count and do not enter it. A cell says "not asked" where the study did not put its questions to that model in that category.
 
 Table: Coverage in the answers of v1.44, by AI.
@@ -186,7 +197,7 @@ A brand's Presence does not suffer from a missing rival, because it is the share
 6. The chains of a hotel group count apart. The column on owners shows what that does. In the other categories owners were not marked, so a missing brand there can belong to a company on our list.
 7. The answers come from three AIs in December 2026, in US English, through the developer services with search off. Two Gemini models are mixed.
 8. Near 100% the interval holds the truth less often than 95 times in 100, because a share cannot go above 100%.
-9. One rule of the program lifts coverage a little: when a short entry holds a listed name and another one, it counts for the listed brand alone.
+9. One rule of the program lifts coverage: when a short entry holds a listed name and another one, it counts for the listed brand alone. In hotels this matters, and section 3 gives the figure without it. In the other ten categories no entry opens with a brand outside our list and counts for one on it.
 
 # 6. One of a group of studies
 
@@ -368,7 +379,7 @@ Table: Hotel chains.
 | 9 | Comfort Inn | 23% | missing |
 | 10 | Hampton | 21% | missing |
 
-**Missing and named most:** Holiday Inn Express (38%), Drury Hotels (34%), Ritz-Carlton (23%), Comfort Inn (23%), Hampton (21%), Kimpton (17%), Westin (14%), Fairfield (13%), Residence Inn (11%), Auberge (10%), La Quinta (9%), Rosewood (8%).
+**Missing and named most:** Holiday Inn Express (38%), Drury Hotels (34%), Ritz-Carlton (23%), Comfort Inn (23%), Hampton (21%), Kimpton (17%), Westin (14%), Fairfield (13%), Residence Inn (11%), Auberge (10%), La Quinta (9%), Rosewood (8%). If "Hampton by Hilton" counts for Hampton, Hampton is in 51% of the answers, about as many as Hyatt, and the two stand first (section 3).
 
 Table: Clothing and department stores.
 

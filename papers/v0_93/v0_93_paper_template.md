@@ -1,6 +1,6 @@
 # Abstract {-}
 
-Our scores of brands in AI answers follow a fixed list of brands in each category. A brand outside the list is invisible to them, however often an AI names it. This study counts what share of the brand recommendations of three AI models goes to brands on our lists, in 2,970 archived answers in 11 US categories. {{>abstract}} It is a count without a verdict, and a re-analysis of answers that had been used before. A brand's own share of answers does not depend on the list. Its place among brands does.
+Our scores of brands in AI answers follow a fixed list of brands in each category. A brand outside the list is invisible to them, however often an AI names it. This study counts what share of the brand recommendations of three AI models goes to brands on our lists, in 2,970 archived answers in 11 US categories. {{>abstract}}{{>owner_abstract}} It is a count without a verdict, and a re-analysis of answers that had been used before. A brand's own share of answers does not depend on the list. Its place among brands does.
 
 **Keywords:** AI availability; brand availability; AIAS; pre-registration; Ehrenberg-Bass; brand lists; coverage; consideration set; large language models; brand recommendation
 
@@ -22,7 +22,7 @@ The lists behind our scores were made from sales rankings or by hand, before any
 
 **Why there is no verdict.** The first drafts had a bar at 90%. A review before the lock found that a yes was almost out of reach, because the coverage of three lists had been seen on other answers and published counts pointed to misses in others. A verdict that can hardly come out as yes tells a reader nothing, so it was taken out. No category and no list is called good or bad.
 
-**The text.** This paper was written before the count. A program put in the figures and chose the sentences by fixed conditions.
+**The text.** This paper was written before the count. A program put in the figures and chose the sentences by fixed conditions. What was added after the count is marked, and the study's log lists it in Entries 4 and 5.
 
 # 3. The count
 
@@ -44,7 +44,7 @@ The lists behind our scores were made from sales rankings or by hand, before any
 6. The chains of a hotel group count apart. The column on owners shows what that does. In the other categories owners were not marked, so a missing brand there can belong to a company on our list.
 7. The answers come from three AIs in December 2026, in US English, through the developer services with search off. Two Gemini models are mixed.
 8. Near 100% the interval holds the truth less often than 95 times in 100, because a share cannot go above 100%.
-9. One rule of the program lifts coverage a little: when a short entry holds a listed name and another one, it counts for the listed brand alone.
+9. {{>owner_limit}}
 
 # 6. One of a group of studies
 
