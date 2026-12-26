@@ -30,3 +30,11 @@ Using one of these is logged here before its effect: a series model retired or s
 - The collection ended "done" with 1,402 of 1,404 answers. Two calls to Gemini 4 Carbon failed with connection timeouts and were not asked again. That model is reported apart and does not enter the test.
 - Spend was $4.37, above the high estimate of $2.95, because Gemini 4 Carbon cost $2.37. The pause at $40 and the stop at $60 were not reached.
 - The recheck draw returned no names, so no name was searched again and the recheck file holds its header only.
+
+## Entry 1 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.66-r3 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `88e172c608df37045ecf844c8f97ace8e5eed96634d7da99ae9c42f25e0a7e44`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
