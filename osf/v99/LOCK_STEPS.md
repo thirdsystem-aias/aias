@@ -248,7 +248,7 @@ set -eo pipefail
 cd $WT
 test "$(git ls-remote origin refs/tags/v0.99-acquisition-locked | cut -f1)" = "$(git rev-parse refs/tags/v0.99-acquisition-locked)" || { echo "STOP: origin does not show the answers. Section 8 first, both blocks"; exit 1; }
 test ! -e osf/v99/data/v99_verdicts.json || { echo "STOP: there is a score already"; exit 1; }
-git diff --quiet HEAD -- osf/v99/DEVIATIONS.md && { echo "STOP: the log has no new entry"; exit 1; }
+git diff --quiet HEAD osf/v99/DEVIATIONS.md && { echo "STOP: the log has no new entry"; exit 1; }
 grep -q 'joins_v0_99.csv' osf/v99/DEVIATIONS.md || { echo "STOP: the log does not name joins_v0_99.csv"; exit 1; }
 git add osf/v99/DEVIATIONS.md
 test ! -f osf/v99/data/joins_v0_99.csv || git add osf/v99/data/joins_v0_99.csv
@@ -279,7 +279,7 @@ set -eo pipefail
 cd $WT
 test "$(git ls-remote origin refs/heads/v0.99 | cut -f1)" = "$(git rev-parse HEAD)" || { echo "STOP: origin does not show this commit on v0.99. Section 9 first, all blocks"; exit 1; }
 git show HEAD:osf/v99/DEVIATIONS.md | grep -q 'joins_v0_99.csv' || { echo "STOP: the log does not name the joins. Section 9 first"; exit 1; }
-test -z "$(git status --porcelain -- osf/v99/DEVIATIONS.md osf/v99/data/joins_v0_99.csv)" || { echo "STOP: the joins or the log are not committed. Section 9 first"; exit 1; }
+test -z "$(git status --porcelain osf/v99/DEVIATIONS.md osf/v99/data/joins_v0_99.csv)" || { echo "STOP: the joins or the log are not committed. Section 9 first"; exit 1; }
 $PY -B $S/score_v0_99.py --run
 $PY -B osf/v99/checks/second_scorer_v0_99.py osf/v99 --compare | tee $LOGS/second99.log
 $PY -B osf/v99/checks/blind_scorer_v0_99.py osf/v99 | tee $LOGS/blind99.log
