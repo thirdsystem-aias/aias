@@ -169,3 +169,17 @@ So the sales result is fragile, and advertising is open. The registered verdicts
 **The short statement.** Entry 8 quotes sentences "Added to the paper's Declarations". The author decided on December 24, 2026 that the joint paper prints his own statement in their place, word for word. Since December 25, 2026 it ends its second sentence as in the paper of v0.75, because the registration marks brands with a tie: "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research." The paper points to Entry 8 for the brands, the sources and the figures without them. The marks in the table of brands stay.
 
 **Effect on verdicts.** None.
+
+## Entry 10 (after the result, December 25, 2026): what the interval of `H_Sales` covers
+
+The registration says that the interval speaks for these eight industries. 0.49 (0.304 to 0.62) becomes 0.26 to 0.66 when the industries are drawn again, and 0.21 to 0.75 as a Student interval over one figure per industry. Investing runs the other way (-0.18). Nothing is shown for industries in general.
+
+**Effect on the verdicts:** none.
+
+## Entry 11 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.73-r4 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. One or more sentences on the later checks were added after that. A third session read it again and changed some sentences. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `f9694860272fa8a16570855caa734aa957fa560fca2d914301e3e803f5a3f7fd`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
