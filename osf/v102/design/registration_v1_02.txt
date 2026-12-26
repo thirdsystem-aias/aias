@@ -19,7 +19,7 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 | Models | Claude Fable 5.2, GPT-6 Astra, Gemini 4 Carbon. Web search off |
 | Stop rule | After the first {N_GATE} questions the study stops if answers are missing, too long, or too dear |
 | Cost | {EXPECTED} expected, {HIGH} in the high case. The calls pause at $30 and never pass $36 |
-| Dates | December 28, 2026 to March 31, 2027 (US Central), all calls within 72 hours of the first |
+| Dates | December 28, 2026 to March 31, 2027 (US Central), all calls sent within 72 hours of the first |
 | Lock | Tag `v1.02-prereg-r1` on origin, then an anchor file and a deposit at OSF `ec6wh`, folder `v102`, before the first call |
 
 ---
@@ -106,7 +106,19 @@ Each ends with "{REPLY}" Questions 1, 2 and 6 hope for a yes; 3, 4 and 5 only as
 
 ### §2.3 Models and settings
 
-`claude-fable-5-2` (batch), `gpt-6-astra`, `gemini-4-carbon`: vendor defaults, 16,384 output tokens at most, no system prompt, search off, each question once, one fixed random order (seed 1020001). All three are needed. If one isn't served, or costs more than in `budget_v1_02.py`, on the day of the lock, the text isn't locked as it stands. After the lock none is swapped in, and the study waits. An answer counts if the model that served it is the one asked for or a dated version of it.
+`claude-fable-5-2` (batch), `gpt-6-astra`, `gemini-4-carbon` (batch): vendor defaults, 16,384 output tokens at most, no system prompt, search off, each question once, one fixed random order (seed 1020001). All three are needed. If one isn't served, or costs more than in `budget_v1_02.py`, on the day of the lock, the text isn't locked as it stands. After the lock none is swapped in, and the study waits. An answer counts if the model that served it is the one asked for or a dated version of it.
+
+**Gemini in batch.** We send Gemini's questions through Google's batch service, at half the list price. The question and the settings are the same as in a normal call. Google's pages don't say whether answers in batch are like live ones, and we haven't tested it. Within this study Gemini is always asked the same way, so no comparison here mixes the two ways. Setting its answers beside those of a study that asked it live could mix a change of brands with a change of service.
+
+The rules for it are fixed now (`google_batch.py`):
+
+- Jobs are cut from the locked order. The next job goes out once the one before is done. Each job needs room under the limit for its worst case, so we expect one for the first step and two after it, and small extra ones for questions that are sent again.
+- An answer belongs to its question by a key that Google sends back with it. An empty answer is asked for once more. A question that Google couldn't process is sent up to three times in all.
+- A job that is still open 24 hours after it was sent is late. We cancel it, keep the answers that Google hands back, and stop the study. It goes on only after a dated entry, and only inside the 72 hours. If each job took a full day, the repeats wouldn't fit into the 72 hours, and the study could end with too few answers. Google says that most jobs are much quicker.
+- No question goes to Gemini at the full price in place of a late or lost one. It stays without an answer, and the rule on missing answers applies.
+- For every answer we keep the version of the model that served it, the reason it ended, the job and its place in the job.
+
+The 72 hours count for sending. The last answers can arrive up to a day later.
 
 ## §3 Reading an answer
 
@@ -233,7 +245,7 @@ Every result ends with: "{NOTE}" And: "{LIMIT}"
 |---|---|---|---|
 {COSTS}
 
-The length of a three-sentence answer is a guess: more than a name alone (v0.71) and less than a free answer (v0.75). High is about twice that. The first step measures it. List prices were read on December 25, 2026 (Claude, Gemini) and from copies of December 19 and 24 (GPT-6 Astra). They are read again on the day of the lock. Before each request the script sets aside its worst case. It pauses at $30 and sends nothing that could take the total past $36.
+The length of a three-sentence answer is a guess: more than a name alone (v0.71) and less than a free answer (v0.75). High is about twice that. The first step measures it. List prices were read on December 25, 2026 (Claude, Gemini) and from copies of December 19 and 24 (GPT-6 Astra). They are read again on the day of the lock. Before each request the script sets aside its worst case. For a job of Gemini's questions it sets aside the worst case of all of them. Gemini's costs are at the batch price. It pauses at $30 and sends nothing that could take the total past $36.
 
 ## §8 Declarations
 
@@ -280,4 +292,4 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 - Aimclear's audit, as told at dev.to/searchless_ai, and Adthena's count, as told at neilpatel.com (both 2026). Read through a tool that summarizes.
 - Raffaelli, C., Bocchi, E., Estes, Z., & Adelman, J. S. (2024). BRAND: Brand recognition and attitude norms database. *Behavior Research Methods, 57*, 17. https://doi.org/10.3758/s13428-024-02525-x. Data: https://doi.org/10.5281/zenodo.15039646 (CC BY 4.0; averages computed by us).
 
-**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) and after a check on short names (Entry 2).
+**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entry 3).

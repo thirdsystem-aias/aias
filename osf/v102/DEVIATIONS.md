@@ -76,3 +76,25 @@ Another Claude session, which wrote none of the first draft, reviewed it before 
 **Tests.** 104 made-up lines, 52 of them traps, are in `design/short_names_lines_v1_02.csv`. Set 1 (80 lines) was written before the changed reader ran on it: the old reader got 42 wrong, the new one 3, and none after one mend. Set 2 (24 lines) was written after the mend, and nothing was changed for it: 8 are misread, and section 3 lists them. The two scorers and the third reader (`review/third_reader_v1_02.py`, the frozen blind one with these rules added, so not blind) gave the same reading on all 104 and on 115,836 generated lines. The 120 answers read by hand come out as before, 5 of them wrong.
 
 **Effect on the label.** None can be known. The changes let more names count, for famous and for less known brands alike.
+
+## Entry 3 (ex ante, 2026-12-25): Gemini through Google's batch service
+
+Before the lock and before any call. By one more session of Claude Opus 5.6, which wrote the change, the tests and this entry. **No other session has reviewed it yet.**
+
+**What changed.** We send Gemini's questions through Google's batch service. It costs half: $2.96 in place of $5.93 expected. The whole study now costs $9.16 expected and $17.84 in the high case, against $12.13 and $23.60. The questions, the models, the settings, the number of answers, the scoring, the bars, the pause and the stop are unchanged.
+
+**What it does to the labels.** No rule changed. Whether Gemini answers differently in batch is unknown: Google's pages don't say, and we asked nothing to find out. All of Gemini's answers here come through the same service, so a difference would move both sides of each comparison.
+
+| What could go wrong | What the program does |
+|---|---|
+| A job is sent twice. Google makes two jobs of it | The job's name goes into a journal on the disk before it is sent. After a crash or a lost reply the program looks for that name at Google and takes the job over. If it finds nothing, it stops until a person has looked at Google's page |
+| A job costs more than is left | The worst case of all its questions is set aside first. What has no price stays booked at its worst case |
+| Google is slow | After 24 hours the job is cancelled, the answers that came back count, and the study stops. It goes on only with an entry like this one. Several slow jobs in a row can use up the 72 hours |
+| Answers come back in another order, twice, or for nobody | They are matched by a key, never by their place. The first one counts |
+| Part of a job is missing | Those questions are sent again, up to three times in all |
+| Google sends no keys back | Nothing is written and nothing is guessed. Google keeps the answers for six weeks |
+| A question goes out at the full price | The program has no way to do that |
+
+**Tested** on made-up answers, with Google's own library and a made-up Google behind it, no network and no key (`tests/test_google_batch.py`): the question sent and the answer read are the same as in the live call. It ran every step beside the other two makers, and through lost replies, crashes at every step, late, partial, doubled, failed and expired jobs, and 60 runs with faults drawn by chance (220 more in a longer check). One of those runs showed a fault: a job of one question whose answer was missing made the program stop for good. That is mended, and has its own test. In the end every question ended with one answer and none was sent twice in the same attempt.
+
+**Not tested:** Google itself. The first job of the first step is the first real one.

@@ -346,7 +346,7 @@ class Collector(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             path = Path(d) / "raw.jsonl"
             led = BG.Ledger(path, Path(d) / "s.json")
-            specs = [s for s in AC.questions("1") if s["model"]["mode"] == "batch"]
+            specs = [s for s in AC.questions("1") if s["model"]["provider"] == "anthropic"]
             st = AQ.run_anthropic_batch(specs, led, AQ.make_writer(path, quiet), client=Box(messages=Box(batches=Batches())), poll=0, sleep=quiet, journal=Path(d) / "j.jsonl")
             self.assertEqual((st, len(AC.good(path)), len(path.read_text().splitlines())), ("done", K.N_GATE, K.N_GATE + 2))
             self.assertTrue(all(len(x) <= K.MAX_BATCH for x in sent.values()))

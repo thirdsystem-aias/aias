@@ -12,7 +12,7 @@ PREREG_TAG = "v1.02-prereg-r1"
 
 MODELS = ["claude-fable-5-2", "gpt-6-astra", "gemini-4-carbon"]
 PROVIDER_OF = {"claude": "anthropic", "gpt": "openai", "gemini": "google"}
-PANEL = [{"model_id": m, "provider": PROVIDER_OF[m.split("-")[0]], "mode": "batch" if m.startswith("claude") else "standard"} for m in MODELS]
+PANEL = [{"model_id": m, "provider": PROVIDER_OF[m.split("-")[0]], "mode": "batch" if m.startswith(("claude", "gemini")) else "standard"} for m in MODELS]
 
 # ---- the brands (section 2.1)
 FAMOUS_FROM, MAX_A_SORT = 5.0, 4         # known by people at 5.0 of 7 or more, or under it; four of each sort in a kind at most

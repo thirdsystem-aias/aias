@@ -17,12 +17,14 @@ from functools import partial
 import config_v1_02 as K
 import acquire_v0_79 as AQ
 import budget_v1_02 as BG
+import google_batch as GB
 import build_v1_02 as BD
 import lock_v1_02 as LK
 
 AQ.WINDOW_START, AQ.WINDOW_HARD_END = K.WINDOW_START, K.WINDOW_HARD_END
 AQ.MAX_BATCH = K.MAX_BATCH
 RAW, JOURNAL = K.DATA / "v102_raw.jsonl", K.DATA / "v102_batches.jsonl"
+JOBS = K.DATA / "v102_google_jobs.jsonl"
 STATE, AVAILABLE = K.DATA / "v102_budget_state.json", K.DATA / "v102_availability.json"
 STAGES = ("1", "2")
 
@@ -36,6 +38,14 @@ def questions(stage):
     random.Random(K.SEED_ORDER).shuffle(ps)
     return [{"call_id": f"{p['probe_id']}|{m['model_id']}", "substrate": p["substrate"], "phase": p["phase"], "probe_id": p["probe_id"], "brand_id": p.get("brand"), "frame_id": p["cell"],
              "model": m, "condition": "S0", "run": 1, "block": 0, "system": None, "prompt": p["prompt"]} for m in K.PANEL for p in ps]
+
+
+GOOGLE_STAGES, GOOGLE_UNIT = STAGES, None      # jobs are cut from the random order as it stands
+
+
+def google_route(ledger, raw=RAW, journal=JOBS, **k):
+    """Gemini's way: Google's batch service, by the rules at the top of google_batch.py. It knows the questions of all stages, to take over a job that an earlier run left."""
+    return GB.Route(AQ, "v102", raw, journal, ledger, [s for st in STAGES for s in questions(st)], unit=GOOGLE_UNIT, **k)
 
 
 def good(path):
@@ -100,14 +110,24 @@ def collect(stage, note=None):
     ledger = BG.Ledger(RAW, STATE)
     if note:
         ledger.approve("past_80", note)      # the name in the old ledger; here it means past the pause
-    AQ.DEADLINE = AQ.collection_deadline(RAW)      # 72 hours from the first question
+    google = google_route(ledger)      # sets aside the money of a job that an earlier run left open
+    AQ.DEADLINE = GB.deadline(AQ, RAW, [JOURNAL, JOBS])      # 72 hours from the first question
+    google.ready()
     specs = questions(stage)
     n = AQ.recover_batches([s for st in STAGES for s in questions(st)], ledger, AQ.make_writer(RAW), JOURNAL, RAW)
     print(f"tag {commit[:8]}; {n} batches recovered; {len(specs)} calls in this stage; {ledger.summary()}; no request after {AQ.DEADLINE.isoformat()}")
-    st = run(specs, ledger, RAW, {"batch": partial(AQ.run_anthropic_batch, journal=JOURNAL), "standard": AQ.run_sync})
+    st = run(specs, ledger, RAW, {"batch": GB.by_maker(partial(AQ.run_anthropic_batch, journal=JOURNAL), google.run), "standard": GB.live(AQ.run_sync)})
     left = len({s["call_id"] for s in specs} - set(good(RAW)))
     print(f"result: {st}; {left} calls without an answer; {ledger.summary()}")
     return {"done": 0, "pause": 5, "stop": 6}[st]
+
+
+def settle(name, usd, who):
+    """A person's word on what Google billed for a job that it didn't finish, or that nobody can find. A dated entry says the same."""
+    AQ.other_collection_guard()
+    AQ.require_keys()
+    google_route(BG.Ledger(RAW, STATE)).settle(name, usd, who)
+    return 0
 
 
 if __name__ == "__main__":
@@ -116,7 +136,10 @@ if __name__ == "__main__":
     ap.add_argument("--collect", action="store_true")
     ap.add_argument("--stage", choices=STAGES)
     ap.add_argument("--approve-past-pause", metavar="WHO, WHEN")
+    ap.add_argument("--google-settle", nargs=3, metavar=("JOB", "USD", "WHO, WHEN"))
     a = ap.parse_args()
+    if a.google_settle:
+        sys.exit(settle(*a.google_settle))
     if a.dry_run == a.collect or (a.collect and not a.stage):
         ap.error("choose --dry-run, or --collect with --stage")
     sys.exit(dry_run() if a.dry_run else collect(a.stage, a.approve_past_pause))

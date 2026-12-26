@@ -16,10 +16,11 @@ set -eo pipefail
 . "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
 cd $WT
 $PY -B $S/check_models_v1_02.py --write
+$PY -B $S/google_batch.py --served gemini-4-carbon
 )
 ```
 
-**Expect:** `OK: the study can start`. Then read the price pages of the day: `platform.claude.com/docs/en/about-claude/pricing`, `aistudio.google.com/docs/pricing`, and for GPT-6 Astra its own page, `developers.openai.com/api/docs/models/gpt-6-astra`. **Go on** if every price is at or under the one in `budget_v1_02.py`. **STOP, and don't lock,** if a model is missing, has no public price, or costs more.
+**Expect:** `OK: the study can start`, then `OK, listed for batch`. **STOP** if Google doesn't list Gemini 4 Carbon for batch. Then read the price pages of the day: `platform.claude.com/docs/en/about-claude/pricing`, `aistudio.google.com/docs/pricing`, and for GPT-6 Astra its own page, `developers.openai.com/api/docs/models/gpt-6-astra`. **Go on** if every price (for Claude and Gemini, the batch price) is at or under the one in `budget_v1_02.py`. **STOP, and don't lock,** if a model is missing, has no public price, or costs more.
 
 ## 1. Last checks, one commit
 
@@ -36,6 +37,7 @@ sed -i '' "s/^\*\*Revision r\([0-9]\), draft of .*$/**Revision r\1, locked on $(
 grep -c 'locked on' osf/v102/prereg/PRE_REGISTRATION_v1_02.md
 $PY -B $S/build_v1_02.py | tail -1
 $PY -B $S/tests/test_v1_02.py 2>&1 | tail -1
+$PY -B $S/tests/test_google_batch.py 2>&1 | tail -1
 $PY -B $S/acquire_v1_02.py --dry-run | tail -3
 $PY -B $S/lock_v1_02.py --manifest
 $PY -B $S/lock_v1_02.py --check
@@ -45,7 +47,7 @@ git status --short
 )
 ```
 
-**Expect:** `1`; `49 brands, 294 questions, 882 calls; comes out the same`; `OK`; the cost line and `nothing sent.`; the manifest count and `manifest up to date`; a clean tree.
+**Expect:** `1`; `49 brands, 294 questions, 882 calls; comes out the same`; `OK`, twice; the cost line and `nothing sent.`; the manifest count and `manifest up to date`; a clean tree.
 
 ## 2. Tag
 
@@ -162,7 +164,7 @@ git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v1.02:
 
 **Expect** lines that end in `as asked`, then `"result": "GO"` and what the whole study costs at this rate. If one says `ANOTHER MODEL`, stop and write an entry. If the gate says `STOP`, skip blocks 9 and 11. The text of the result says why the study ended.
 
-## 9. The rest (735 calls, about $10)
+## 9. The rest (735 calls, about $8)
 
 ```bash
 (
@@ -173,7 +175,7 @@ nohup caffeinate -i $PY -B $S/acquire_v1_02.py --collect --stage 2 >> $LOGS/coll
 )
 ```
 
-**Expect** at the end of the log: `result: done; 0 calls without an answer`. Run the same block once more if some are left. Everything has to fit in 72 hours from the first question. `result: pause` means that $30 was reached; go on only with the author's word, adding `--approve-past-pause "WHO, WHEN"`. `result: stop` means the money, the 72 hours or five wrong models in a row. **Nothing may raise the $36.**
+**Expect** at the end of the log: `result: done; 0 calls without an answer`. Run the same block once more if some are left. Google decides how long it takes: hours, by its word, and a day at most for each job. Everything has to be sent within 72 hours of the first question. `result: pause` means that $30 was reached; go on only with the author's word, adding `--approve-past-pause "WHO, WHEN"`. `result: stop` means the money, the 72 hours or five wrong models in a row. **Nothing may raise the $36.**
 
 ## 10. Commit the answers
 
@@ -243,3 +245,29 @@ echo "exit 0"
 ```
 
 **Expect:** the text of the result, `the two scorers agree`, `exit 0`. If they differ, the block ends before the commit: find the reason and write an entry before anything goes out. The score is refused without the anchor, before block 11 is done, and a second time. If a few calls fail again and again, write an entry and add `--as-is` to `--unlisted` and `--run`: the rule on missing answers then decides. **No early use:** no figure of this study is shown to a client or quoted in a sales text before the paper and the full table are public.
+
+## If Google's batch stops the study
+
+The journal of the jobs is `osf/v102/data/v102_google_jobs.jsonl`. It holds no question and no answer. Never edit it, and never send a question again by hand. If the computer sleeps or the program dies, start the same block once more: it looks for its jobs and takes them over.
+
+| The log says | Do |
+|---|---|
+| `REFUSED: nobody knows if job NAME reached Google` | Look for NAME on Google's page of batch jobs. If it is there, start the same block again. If it isn't, settle it at 0 |
+| `job NAME ended as JOB_STATE_CANCELLED`, `_EXPIRED` or `_FAILED` | Read on Google's page what the job cost. It can show a day late. Write a dated entry in `DEVIATIONS.md`, with the number of questions left open. Then settle the job, and start the same block again if the 72 hours allow it |
+| `is late and didn't close when cancelled` | Start the same block an hour later |
+| `its answers don't carry our keys` | Stop. Keep the job's name, write an entry, and have the program looked at. Google keeps the answers for six weeks |
+| `five served IDs in a row are not the requested model` | Stop and write an entry |
+| `Google refused a job (HTTP 429)` | The limit for batch is reached. Nothing was asked. Start the same block later |
+
+To settle a job, with the bill of the whole job in USD:
+
+```bash
+(
+set -eo pipefail
+. "${LOCK_ENV:?set LOCK_ENV to the full path of the paths file first}"
+cd $WT
+$PY -B $S/acquire_v1_02.py --google-settle NAME 0.00 "WHO, WHEN"
+)
+```
+
+If the 72 hours are over, nothing more is sent. The score then needs `--as-is` and an entry, and the rule on missing answers decides.
