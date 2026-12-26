@@ -1,0 +1,143 @@
+{
+ "study": "v0.94",
+ "lead_left": 0.06535572562358277,
+ "low": 0.015355215326970456,
+ "high": 0.11535623592019509,
+ "categories": 7,
+ "by_category": {
+  "coffee": 0.04166666666666667,
+  "hotels": 0.125,
+  "insurance": 0.05208333333333333,
+  "luggage": 0.013888888888888886,
+  "mattresses": 0.06547619047619047,
+  "shampoo": 0.008333333333333342,
+  "skincare": 0.15104166666666669
+ },
+ "word": "CAN'T TELL",
+ "own_order": {
+  "share": 0.7119047619047619,
+  "low": 0.5004235386525043,
+  "high": 0.9233859851570195,
+  "may_be_called_favorites": false
+ },
+ "behind": {
+  "gap_left": 0.03882575757575759,
+  "low": 0.012289474858094961,
+  "high": 0.06536204029342021,
+  "categories": 11,
+  "by_category": {
+   "chocolate": 0.027777777777777773,
+   "coffee": 2.7755575615628914e-17,
+   "dogfood": 0.0,
+   "hotels": 0.013888888888888893,
+   "insurance": 0.08333333333333334,
+   "jeans": 0.10833333333333335,
+   "luggage": 0.09374999999999999,
+   "mattresses": 0.016666666666666663,
+   "shampoo": 0.04166666666666667,
+   "skincare": 0.04166666666666669,
+   "toothpaste": 3.700743415417188e-17
+  },
+  "finds": 60,
+  "word": "THEY DON'T REPEAT",
+  "still_10_points_behind": 0.2,
+  "still_behind_at_all": 0.65
+ },
+ "categories_left_out": [],
+ "beside": {
+  "finds": 42,
+  "still_10_points_ahead": 0.2619047619047619,
+  "still_ahead_at_all": 0.7142857142857143,
+  "average_lead_when_found": 0.251984126984127,
+  "different_brands_found": 23,
+  "against_the_average_of_the_two_others": 0.08432539682539683,
+  "by_ai": {
+   "claude-fable-5-2": {
+    "finds": 19,
+    "lead_left": 0.046052631578947366,
+    "higher_in_its_own_order": 0.6842105263157895
+   },
+   "gpt-6-astra": {
+    "finds": 19,
+    "lead_left": 0.07456140350877194,
+    "higher_in_its_own_order": 0.7368421052631579
+   },
+   "gemini-4-carbon": {
+    "finds": 4,
+    "lead_left": 0.03125,
+    "higher_in_its_own_order": 0.5
+   }
+  },
+  "tested_without_the_makers_own_questions": {
+   "finds": 16,
+   "lead_left": 0.052083333333333336
+  },
+  "how_narrow": {
+   "claude-fable-5-2": {
+    "different_brands_average": 57.0625,
+    "share_of_names_to_its_five_most_named": 0.464731636242628
+   },
+   "gpt-6-astra": {
+    "different_brands_average": 57.25,
+    "share_of_names_to_its_five_most_named": 0.4622395833333333
+   },
+   "gemini-4-carbon": {
+    "different_brands_average": 63.875,
+    "share_of_names_to_its_five_most_named": 0.4025627615062761
+   }
+  }
+ },
+ "expected_from_v0.75": [
+  {
+   "category": "skincare",
+   "brand": "Cetaphil",
+   "ai": "gpt-6-astra",
+   "lead_in_v0.75": 18,
+   "lead_in_v0.80": 29.2
+  },
+  {
+   "category": "skincare",
+   "brand": "Eucerin",
+   "ai": "gpt-6-astra",
+   "lead_in_v0.75": 29,
+   "lead_in_v0.80": 4.2
+  },
+  {
+   "category": "skincare",
+   "brand": "La Roche-Posay",
+   "ai": "claude-fable-5-2",
+   "lead_in_v0.75": 18,
+   "lead_in_v0.80": 8.3
+  },
+  {
+   "category": "insurance",
+   "brand": "Progressive",
+   "ai": "gemini-4-carbon",
+   "lead_in_v0.75": 16,
+   "lead_in_v0.80": -6.2
+  },
+  {
+   "category": "insurance",
+   "brand": "Allstate",
+   "ai": "gemini-4-carbon",
+   "lead_in_v0.75": 28,
+   "lead_in_v0.80": -2.1
+  },
+  {
+   "category": "insurance",
+   "brand": "Travelers",
+   "ai": "gemini-4-carbon",
+   "lead_in_v0.75": 25,
+   "lead_in_v0.80": 4.2
+  },
+  {
+   "category": "insurance",
+   "brand": "Nationwide",
+   "ai": "gemini-4-carbon",
+   "lead_in_v0.75": 28,
+   "lead_in_v0.80": 8.3
+  }
+ ],
+ "lock_commit": "3da794d850ddd7b477c6eda53e48e7cf4b368dfd",
+ "v0.80_commit": "0761348aaa3f47ed99136dd6bcbc8b93a4313900"
+}

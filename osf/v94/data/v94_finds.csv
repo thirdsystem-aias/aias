@@ -1,0 +1,103 @@
+side,category,brand,ai,found_in,points_found,points_left,higher_in_own_order
+ahead,coffee,Kirkland Signature,claude-fable-5-2,grid+openai,20.8333,8.3333,1
+ahead,coffee,Kirkland Signature,claude-fable-5-2,openai+google,20.8333,8.3333,1
+ahead,coffee,Maxwell House,gpt-6-astra,openai+google,20.8333,0.0,0
+ahead,coffee,Seattle's Best,gemini-4-carbon,openai+google,25.0,0.0,0
+ahead,cookware,Farberware,gpt-6-astra,grid+openai,20.8333,8.3333,1
+ahead,cookware,Farberware,gpt-6-astra,grid+google,20.8333,8.3333,1
+ahead,hotels,Drury Hotels,claude-fable-5-2,grid+openai,25.0,12.5,0
+ahead,hotels,Drury Hotels,claude-fable-5-2,grid+google,25.0,12.5,1
+ahead,hotels,Drury Hotels,claude-fable-5-2,openai+google,25.0,12.5,1
+ahead,insurance,Auto-Owners,gpt-6-astra,grid+claude,25.0,4.1667,1
+ahead,insurance,Auto-Owners,gpt-6-astra,grid+google,20.8333,8.3333,1
+ahead,insurance,USAA,claude-fable-5-2,claude+openai,20.8333,4.1667,1
+ahead,insurance,USAA,claude-fable-5-2,claude+google,20.8333,4.1667,1
+ahead,jackets,REI Co-op,claude-fable-5-2,claude+google,20.8333,-8.3333,0
+ahead,jeans,Uniqlo,claude-fable-5-2,claude+openai,25.0,-8.3333,0
+ahead,jeans,Uniqlo,claude-fable-5-2,claude+google,20.8333,-4.1667,0
+ahead,luggage,Monos,claude-fable-5-2,grid+claude,20.8333,-4.1667,0
+ahead,luggage,Delsey,gpt-6-astra,claude+openai,20.8333,8.3333,1
+ahead,luggage,TUMI,gpt-6-astra,claude+google,20.8333,0.0,1
+ahead,makeup,colourpop,gemini-4-carbon,claude+google,20.8333,4.1667,1
+ahead,makeup,colourpop,gemini-4-carbon,openai+google,20.8333,8.3333,1
+ahead,mattresses,Nectar,claude-fable-5-2,grid+claude,37.5,4.1667,1
+ahead,mattresses,Sealy,gpt-6-astra,grid+claude,25.0,4.1667,1
+ahead,mattresses,Avocado,claude-fable-5-2,claude+openai,20.8333,8.3333,1
+ahead,mattresses,Nectar,claude-fable-5-2,claude+openai,33.3333,8.3333,1
+ahead,mattresses,Sealy,gpt-6-astra,claude+openai,20.8333,4.1667,1
+ahead,mattresses,Avocado,claude-fable-5-2,claude+google,25.0,4.1667,1
+ahead,mattresses,Nectar,claude-fable-5-2,claude+google,29.1667,12.5,1
+ahead,running,Adidas,gpt-6-astra,grid+openai,20.8333,-16.6667,0
+ahead,shampoo,Garnier,claude-fable-5-2,grid+claude,25.0,0.0,0
+ahead,shampoo,Head & Shoulders,claude-fable-5-2,grid+claude,20.8333,8.3333,1
+ahead,shampoo,L'Oréal Paris,gpt-6-astra,grid+claude,29.1667,-4.1667,0
+ahead,shampoo,Head & Shoulders,claude-fable-5-2,claude+openai,25.0,4.1667,1
+ahead,shampoo,L'Oréal Paris,gpt-6-astra,claude+google,29.1667,-4.1667,0
+ahead,skincare,Cetaphil,gpt-6-astra,grid+claude,37.5,16.6667,1
+ahead,skincare,Vanicream,gpt-6-astra,grid+claude,37.5,12.5,0
+ahead,skincare,Cetaphil,gpt-6-astra,grid+openai,20.8333,29.1667,1
+ahead,skincare,Clinique,gemini-4-carbon,grid+google,20.8333,0.0,0
+ahead,skincare,Cetaphil,gpt-6-astra,claude+openai,37.5,16.6667,1
+ahead,skincare,Vanicream,gpt-6-astra,claude+openai,37.5,12.5,1
+ahead,skincare,Cetaphil,gpt-6-astra,claude+google,29.1667,20.8333,1
+ahead,skincare,Vanicream,gpt-6-astra,claude+google,33.3333,12.5,1
+behind,airlines,American Airlines,claude-fable-5-2,grid+claude,20.8333,12.5,0
+behind,airlines,American Airlines,claude-fable-5-2,claude+google,20.8333,12.5,0
+behind,chocolate,Lindt,gemini-4-carbon,grid+claude,20.8333,4.1667,0
+behind,chocolate,Dove,gemini-4-carbon,claude+openai,20.8333,0.0,0
+behind,chocolate,Lindt,gemini-4-carbon,claude+google,20.8333,4.1667,0
+behind,coffee,Lavazza,gemini-4-carbon,grid+claude,29.1667,-4.1667,1
+behind,coffee,Eight O'Clock,claude-fable-5-2,claude+google,20.8333,0.0,0
+behind,coffee,Lavazza,gemini-4-carbon,claude+google,20.8333,4.1667,1
+behind,cookware,Made In,gpt-6-astra,claude+openai,20.8333,0.0,0
+behind,cookware,OXO,gpt-6-astra,openai+google,20.8333,-4.1667,0
+behind,dogfood,Eukanuba,gemini-4-carbon,grid+claude,20.8333,0.0,0
+behind,dogfood,Iams,gemini-4-carbon,grid+claude,20.8333,-8.3333,0
+behind,dogfood,Purina Pro Plan,gemini-4-carbon,grid+google,20.8333,8.3333,0
+behind,hotels,Drury Hotels,gpt-6-astra,grid+claude,20.8333,4.1667,0
+behind,hotels,Drury Hotels,gpt-6-astra,claude+google,20.8333,4.1667,0
+behind,hotels,Hyatt,gpt-6-astra,claude+google,25.0,-4.1667,1
+behind,insurance,Travelers,gpt-6-astra,grid+claude,20.8333,12.5,0
+behind,insurance,Allstate,claude-fable-5-2,claude+openai,20.8333,0.0,1
+behind,insurance,Travelers,gpt-6-astra,claude+openai,20.8333,12.5,0
+behind,insurance,Travelers,gpt-6-astra,claude+google,25.0,8.3333,0
+behind,jackets,REI Co-op,gpt-6-astra,grid+claude,20.8333,8.3333,0
+behind,jackets,REI Co-op,gpt-6-astra,claude+openai,37.5,-4.1667,0
+behind,jeans,Everlane,claude-fable-5-2,grid+claude,20.8333,0.0,0
+behind,jeans,Lee,gemini-4-carbon,grid+claude,29.1667,8.3333,0
+behind,jeans,Wrangler,gemini-4-carbon,grid+claude,37.5,8.3333,1
+behind,jeans,Levi's,gemini-4-carbon,grid+google,25.0,16.6667,0
+behind,jeans,Lee,gemini-4-carbon,claude+openai,33.3333,8.3333,1
+behind,jeans,Wrangler,gemini-4-carbon,claude+openai,29.1667,16.6667,0
+behind,jeans,Lee,gemini-4-carbon,claude+google,29.1667,8.3333,0
+behind,jeans,Levi's,gemini-4-carbon,claude+google,25.0,16.6667,0
+behind,jeans,Wrangler,gemini-4-carbon,claude+google,37.5,8.3333,0
+behind,jeans,Levi's,gemini-4-carbon,openai+google,25.0,16.6667,0
+behind,luggage,Monos,gpt-6-astra,grid+claude,20.8333,12.5,0
+behind,luggage,Samsonite,gemini-4-carbon,grid+google,25.0,8.3333,0
+behind,luggage,Monos,gpt-6-astra,claude+openai,25.0,12.5,0
+behind,luggage,Monos,gpt-6-astra,claude+google,33.3333,4.1667,0
+behind,makeup,Maybelline,gemini-4-carbon,claude+google,20.8333,-8.3333,0
+behind,mattresses,Purple,claude-fable-5-2,grid+claude,25.0,8.3333,0
+behind,mattresses,Casper,claude-fable-5-2,claude+openai,20.8333,4.1667,0
+behind,mattresses,Purple,claude-fable-5-2,claude+openai,29.1667,0.0,0
+behind,mattresses,Casper,claude-fable-5-2,claude+google,29.1667,-4.1667,1
+behind,mattresses,Purple,claude-fable-5-2,claude+google,33.3333,0.0,0
+behind,shampoo,Dove,gemini-4-carbon,grid+claude,29.1667,0.0,0
+behind,shampoo,Pantene,gemini-4-carbon,grid+claude,33.3333,4.1667,0
+behind,shampoo,aveeno,claude-fable-5-2,grid+claude,20.8333,4.1667,0
+behind,shampoo,Dove,gemini-4-carbon,claude+openai,25.0,4.1667,0
+behind,shampoo,Pantene,gemini-4-carbon,claude+openai,29.1667,4.1667,0
+behind,shampoo,aveeno,claude-fable-5-2,claude+openai,25.0,0.0,0
+behind,shampoo,Dove,gemini-4-carbon,claude+google,25.0,4.1667,0
+behind,shampoo,Pantene,gemini-4-carbon,claude+google,25.0,12.5,0
+behind,skincare,CeraVe,gemini-4-carbon,grid+claude,33.3333,4.1667,0
+behind,skincare,Neutrogena,gemini-4-carbon,grid+claude,20.8333,4.1667,0
+behind,skincare,CeraVe,gemini-4-carbon,grid+openai,29.1667,8.3333,0
+behind,skincare,CeraVe,gemini-4-carbon,claude+openai,20.8333,16.6667,0
+behind,skincare,Neutrogena,gemini-4-carbon,claude+openai,20.8333,8.3333,0
+behind,skincare,Paula's Choice,gpt-6-astra,claude+openai,25.0,-8.3333,0
+behind,skincare,Paula's Choice,gpt-6-astra,claude+google,20.8333,-4.1667,0
+behind,toothpaste,Crest,gemini-4-carbon,grid+openai,20.8333,0.0,0
+behind,toothpaste,Colgate,gemini-4-carbon,claude+openai,20.8333,4.1667,0
+behind,toothpaste,Crest,gemini-4-carbon,claude+openai,20.8333,-4.1667,0
