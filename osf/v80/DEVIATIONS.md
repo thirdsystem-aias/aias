@@ -269,3 +269,56 @@ Where a text of this study names Entries 7, 8 and 10 for the other uses, this en
 **What it prints.** Places of five by kind of question, by category and by AI. It names no brand, no number one and no order of brands.
 
 **Effect on the verdicts:** none. There is no result yet.
+
+## Entry 12 (after the lock and before the score, 2026-12-25): the page and the report in plain words, a title for each ending, and the layout of the share images
+
+**When.** This entry was made at 21:50 US Central on December 25, 2026. This study hadn't asked its first question. No score of this study exists. No question, call, rule, bar, code or label changes.
+
+**Why.** The titles and many sentences were too hard to understand. Entry 9 gives the sums of the files that make the page and says that a later change gets its own entry. Another session of Claude (Opus 5.6) read the page, the study page, the report and the share images for every ending on made-up results, as a brand manager would on a phone. The words for each ending were again written before the score.
+
+**What changes.**
+
+| Before | Now |
+|---|---|
+| One title for every ending, "The brands AI names most, December 2026" | A title for each ending, listed below. The old title stays as the name of the table |
+| The page opened with a finding and a long paragraph | It opens with three short parts: what we asked, what came out, how sure we are |
+| "Level" was used and not explained in one place | One sentence: "'Level' means too close to call: with other questions these brands could swap places, so we list them from A to Z." |
+| One piece of advice | The same one, and a few lines on what a brand can do if it's named most, at the top with others, further down, or not in the list |
+| "Too close to rank" | "Too close to call" |
+| If brands are "named most" in some categories, the count named them | It still does if they are fewer than five, but never when one of them belongs to the corporate group that employs the author. It also says in how many of those categories a wider margin (0.125) would put other brands level |
+| The report didn't say that such lists aren't new (section 1), or that most changes in our trial runs came from asking 12 other questions (section 6) | It says both, the second one if the main test is falsified |
+| A brand of that group at the top of a category was explained in the notes only | A sentence beside it says so, on its card, in the report and on its image |
+| The longer summary of the study page | It leaves out two sentences that stand on the page and in the report |
+| Long or technical sentences | Shorter ones with the same figures |
+
+**The titles.**
+
+| Ending | Title |
+|---|---|
+| `H_NumberOne` falsified | Which brand does AI name most? It often changes when somebody else asks |
+| `H_NumberOne` confirmed | Which brand does AI name most? Mostly the same one, even when somebody else asks |
+| `H_NumberOne` undetermined | Which brand does AI name most? We don't know yet if the answer holds |
+| Fewer than 14 categories | Which brand does AI name most? Too few answers to say |
+| No result | We asked AI about brands in 16 categories. Too few answers came back |
+
+"Somebody else" is another writer of questions, as in the title of the registration. The first screen says so.
+
+**What stays.** The registered sentences of sections 3, 4 and 7, "No clear number one", "Level at the top" and "named most" with its count, both readings of a shared first place (Entry 6), the sentences on the margin (Entry 9), the marks for ties and the statement of interests. No sentence on what the result means is made stronger. The paper's words don't change.
+
+**Two more changes.** They come from a rehearsal with made-up answers on the same day.
+
+- **Share images.** If a brand's name or a sentence was too long for its image, the program stopped, and the report and the page weren't made. It now uses smaller letters, and if that isn't enough it shows fewer of the brands that follow. Every brand at the top is always shown.
+- **A short summary.** The study page now opens with 55 to 75 words, and the longer summary stands one tap below. The program `gist.py` holds the words for each verdict (a study without a result keeps the longer summary alone) and takes every figure from the same data file as the page.
+
+**SHA-256 of the files.** The first five take the place of their sums in Entry 9. The last is new. `site:scripts/ranking/second.py` hasn't changed.
+
+```
+a22492a242905b4deda8c14231f6bb244e10f70fd75af0b0017650e65eb06042  site:scripts/ranking/build_data.py
+cd650e359598ae5671221c43e03bc8295df0e2a561cb8408c70a7f6804c354bb  site:scripts/ranking/report.py
+6575d157e1c5a6df6578520e2b38cd18e15d0536aa3c85d31bb9a2272db4debb  site:scripts/ranking/site_entries.py
+2e12d01fcea79f813c0cb2fd4d53e59147950561f19efcf615e0214e5a0a46b8  site:scripts/ranking/share-images.mjs
+36e2b7e368e74b9328bb004c617babd4356625d7782c0dc4084cf75fb40175db  site:boards/MostNamed.dc.html
+7d4c0163d9691a6692aba9e794b64ec9352ba701c965fcf85ac2f069807edbd1  site:scripts/ranking/gist.py
+```
+
+**Effect on the verdicts:** none. There is no result yet.
