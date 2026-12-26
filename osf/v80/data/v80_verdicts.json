@@ -1,0 +1,1246 @@
+{
+ "usable_categories": [
+  "skincare",
+  "makeup",
+  "shampoo",
+  "toothpaste",
+  "mattresses",
+  "cookware",
+  "luggage",
+  "running",
+  "jeans",
+  "jackets",
+  "coffee",
+  "dogfood",
+  "hotels",
+  "airlines",
+  "insurance",
+  "chocolate"
+ ],
+ "left_out": [],
+ "tests": {
+  "H_NumberOne": {
+   "same_first": 0.4375,
+   "low": 0.2975472862569277,
+   "high": 0.5774527137430723,
+   "by_category": {
+    "skincare": 1.0,
+    "makeup": 0.5,
+    "shampoo": 0.083,
+    "toothpaste": 0.417,
+    "mattresses": 0.5,
+    "cookware": 0.167,
+    "luggage": 0.5,
+    "running": 0.5,
+    "jeans": 1.0,
+    "jackets": 0.167,
+    "coffee": 0.333,
+    "dogfood": 0.5,
+    "hotels": 0.167,
+    "airlines": 0.333,
+    "insurance": 0.5,
+    "chocolate": 0.333
+   },
+   "label": "FALSIFIED"
+  },
+  "mixed_writers": {
+   "same_first": 0.5104166666666666,
+   "difference": -0.07291666666666666,
+   "low": -0.18742699027980958,
+   "high": 0.04159365694647625
+  },
+  "clear_firsts": {
+   "count": 0,
+   "categories": 16,
+   "by_category": {
+    "skincare": null,
+    "makeup": null,
+    "shampoo": null,
+    "toothpaste": null,
+    "mattresses": null,
+    "cookware": null,
+    "luggage": null,
+    "running": null,
+    "jeans": null,
+    "jackets": null,
+    "coffee": null,
+    "dogfood": null,
+    "hotels": null,
+    "airlines": null,
+    "insurance": null,
+    "chocolate": null
+   }
+  },
+  "check_holds": {
+   "held": 0.8984375,
+   "low": 0.8245909066377359,
+   "high": 0.9722840933622641,
+   "by_luck": 0.45538917654037137,
+   "above_luck_low": 0.27912113361820395,
+   "by_category": {
+    "skincare": 1.0,
+    "makeup": 0.75,
+    "shampoo": 0.625,
+    "toothpaste": 1.0,
+    "mattresses": 0.75,
+    "cookware": 0.75,
+    "luggage": 1.0,
+    "running": 1.0,
+    "jeans": 1.0,
+    "jackets": 1.0,
+    "coffee": 1.0,
+    "dogfood": 1.0,
+    "hotels": 0.75,
+    "airlines": 1.0,
+    "insurance": 1.0,
+    "chocolate": 0.75
+   },
+   "label": "CONFIRMED"
+  },
+  "H_One": {
+   "share": 0.6388888888888888,
+   "low": 0.45963100079569463,
+   "high": 0.818146776982083,
+   "label": "UNDETERMINED"
+  }
+ },
+ "answers_without_a_name": {},
+ "cut_short": 0,
+ "one_model_alone": {
+  "skincare": {
+   "brand": "Cetaphil",
+   "model": "gpt-6-astra",
+   "shares": {
+    "claude-fable-5-2": 27.1,
+    "gpt-6-astra": 56.2,
+    "gemini-4-carbon": 27.1
+   }
+  },
+  "makeup": {
+   "brand": "L'Oréal Paris",
+   "model": "claude-fable-5-2",
+   "shares": {
+    "claude-fable-5-2": 20.8,
+    "gpt-6-astra": 6.2,
+    "gemini-4-carbon": 6.2
+   }
+  },
+  "shampoo": {
+   "brand": "Head & Shoulders",
+   "model": "claude-fable-5-2",
+   "shares": {
+    "claude-fable-5-2": 27.1,
+    "gpt-6-astra": 12.5,
+    "gemini-4-carbon": 4.2
+   }
+  },
+  "toothpaste": {
+   "brand": "Equate",
+   "model": "claude-fable-5-2",
+   "shares": {
+    "claude-fable-5-2": 16.7,
+    "gpt-6-astra": 6.2,
+    "gemini-4-carbon": 6.2
+   }
+  },
+  "mattresses": {
+   "brand": "Nectar",
+   "model": "claude-fable-5-2",
+   "shares": {
+    "claude-fable-5-2": 31.2,
+    "gpt-6-astra": 8.3,
+    "gemini-4-carbon": 10.4
+   }
+  },
+  "cookware": {
+   "brand": "Farberware",
+   "model": "gpt-6-astra",
+   "shares": {
+    "claude-fable-5-2": 12.5,
+    "gpt-6-astra": 27.1,
+    "gemini-4-carbon": 12.5
+   }
+  },
+  "luggage": {
+   "brand": "Delsey",
+   "model": "gpt-6-astra",
+   "shares": {
+    "claude-fable-5-2": 20.8,
+    "gpt-6-astra": 37.5,
+    "gemini-4-carbon": 22.9
+   }
+  },
+  "running": {
+   "brand": "Nike",
+   "model": "gpt-6-astra",
+   "shares": {
+    "claude-fable-5-2": 10.4,
+    "gpt-6-astra": 18.8,
+    "gemini-4-carbon": 10.4
+   }
+  },
+  "jeans": {
+   "brand": "AG",
+   "model": "gemini-4-carbon",
+   "shares": {
+    "claude-fable-5-2": 10.4,
+    "gpt-6-astra": 8.3,
+    "gemini-4-carbon": 18.8
+   }
+  },
+  "jackets": {
+   "brand": "Columbia",
+   "model": "gpt-6-astra",
+   "shares": {
+    "claude-fable-5-2": 43.8,
+    "gpt-6-astra": 58.3,
+    "gemini-4-carbon": 52.1
+   }
+  },
+  "coffee": {
+   "brand": "Kirkland Signature",
+   "model": "claude-fable-5-2",
+   "shares": {
+    "claude-fable-5-2": 18.8,
+    "gpt-6-astra": 2.1,
+    "gemini-4-carbon": 4.2
+   }
+  },
+  "dogfood": {
+   "brand": "Eukanuba",
+   "model": "gpt-6-astra",
+   "shares": {
+    "claude-fable-5-2": 43.8,
+    "gpt-6-astra": 54.2,
+    "gemini-4-carbon": 33.3
+   }
+  },
+  "hotels": {
+   "brand": "Drury Hotels",
+   "model": "claude-fable-5-2",
+   "shares": {
+    "claude-fable-5-2": 39.6,
+    "gpt-6-astra": 8.3,
+    "gemini-4-carbon": 20.8
+   }
+  },
+  "airlines": {
+   "brand": "JetBlue",
+   "model": "claude-fable-5-2",
+   "shares": {
+    "claude-fable-5-2": 60.4,
+    "gpt-6-astra": 45.8,
+    "gemini-4-carbon": 50.0
+   }
+  },
+  "insurance": {
+   "brand": "Auto-Owners",
+   "model": "gpt-6-astra",
+   "shares": {
+    "claude-fable-5-2": 16.7,
+    "gpt-6-astra": 31.2,
+    "gemini-4-carbon": 12.5
+   }
+  },
+  "chocolate": {
+   "brand": "Kit Kat",
+   "model": "gpt-6-astra",
+   "shares": {
+    "claude-fable-5-2": 2.1,
+    "gpt-6-astra": 12.5,
+    "gemini-4-carbon": 2.1
+   }
+  }
+ },
+ "sensitivity": {
+  "without claude-fable-5-2": {
+   "H_NumberOne": {
+    "same_first": 0.3722643097643098,
+    "low": 0.25343102493962805,
+    "high": 0.49109759458899155,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.5,
+     "shampoo": 0.151,
+     "toothpaste": 0.417,
+     "mattresses": 0.5,
+     "cookware": 0.167,
+     "luggage": 0.167,
+     "running": 0.306,
+     "jeans": 0.5,
+     "jackets": 0.167,
+     "coffee": 0.333,
+     "dogfood": 0.5,
+     "hotels": 0.083,
+     "airlines": 0.333,
+     "insurance": 0.5,
+     "chocolate": 0.333
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.45138888888888884,
+    "difference": -0.07912457912457913,
+    "low": -0.1968220137234667,
+    "high": 0.03857285547430843
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.9109375,
+    "low": 0.846962798846692,
+    "high": 0.9749122011533079,
+    "by_luck": 0.49003071581196583,
+    "above_luck_low": 0.27106357927749947,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.75,
+     "shampoo": 0.825,
+     "toothpaste": 1.0,
+     "mattresses": 0.75,
+     "cookware": 0.75,
+     "luggage": 1.0,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 1.0,
+     "coffee": 1.0,
+     "dogfood": 1.0,
+     "hotels": 0.75,
+     "airlines": 1.0,
+     "insurance": 1.0,
+     "chocolate": 0.75
+    },
+    "label": "CONFIRMED"
+   },
+   "H_One": {
+    "share": 0.8020833333333333,
+    "low": 0.6042433462899431,
+    "high": 0.9999233203767234,
+    "label": "CONFIRMED"
+   }
+  },
+  "without gpt-6-astra": {
+   "H_NumberOne": {
+    "same_first": 0.4045138888888889,
+    "low": 0.2578876751899304,
+    "high": 0.5511401025878474,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.333,
+     "shampoo": 0.083,
+     "toothpaste": 0.417,
+     "mattresses": 0.333,
+     "cookware": 0.167,
+     "luggage": 0.5,
+     "running": 0.583,
+     "jeans": 1.0,
+     "jackets": 0.111,
+     "coffee": 0.25,
+     "dogfood": 0.5,
+     "hotels": 0.111,
+     "airlines": 0.333,
+     "insurance": 0.417,
+     "chocolate": 0.333
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.4275297619047619,
+    "difference": -0.02301587301587301,
+    "low": -0.1041882494212781,
+    "high": 0.05815650338953208
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.890625,
+    "low": 0.803354379150902,
+    "high": 0.977895620849098,
+    "by_luck": 0.5043439199689199,
+    "above_luck_low": 0.20399833670441078,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.625,
+     "shampoo": 0.875,
+     "toothpaste": 1.0,
+     "mattresses": 0.75,
+     "cookware": 0.75,
+     "luggage": 1.0,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 1.0,
+     "coffee": 1.0,
+     "dogfood": 1.0,
+     "hotels": 0.5,
+     "airlines": 1.0,
+     "insurance": 1.0,
+     "chocolate": 0.75
+    },
+    "label": "FALSIFIED"
+   },
+   "H_One": {
+    "share": 0.5625,
+    "low": 0.3476963048275409,
+    "high": 0.7773036951724591,
+    "label": "UNDETERMINED"
+   }
+  },
+  "without gemini-4-carbon": {
+   "H_NumberOne": {
+    "same_first": 0.4032986111111111,
+    "low": 0.2596691975332883,
+    "high": 0.5469280246889339,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.5,
+     "shampoo": 0.083,
+     "toothpaste": 0.75,
+     "mattresses": 0.5,
+     "cookware": 0.5,
+     "luggage": 0.167,
+     "running": 0.569,
+     "jeans": 0.5,
+     "jackets": 0.217,
+     "coffee": 0.25,
+     "dogfood": 0.5,
+     "hotels": 0.056,
+     "airlines": 0.083,
+     "insurance": 0.167,
+     "chocolate": 0.611
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.5,
+    "difference": -0.09670138888888889,
+    "low": -0.21603581887894907,
+    "high": 0.0226330411011713
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.8776041666666666,
+    "low": 0.7967473717840832,
+    "high": 0.9584609615492501,
+    "by_luck": 0.46020507780618075,
+    "above_luck_low": 0.2672332499731376,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.75,
+     "shampoo": 0.5,
+     "toothpaste": 1.0,
+     "mattresses": 0.75,
+     "cookware": 1.0,
+     "luggage": 0.75,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 1.0,
+     "coffee": 0.875,
+     "dogfood": 1.0,
+     "hotels": 0.75,
+     "airlines": 1.0,
+     "insurance": 0.75,
+     "chocolate": 0.917
+    },
+    "label": "CONFIRMED"
+   },
+   "H_One": {
+    "share": 0.5520833333333333,
+    "low": 0.33522405357204677,
+    "high": 0.7689426130946198,
+    "label": "UNDETERMINED"
+   }
+  },
+  "without the questions of set grid": {
+   "H_NumberOne": {
+    "same_first": 0.4618055555555555,
+    "low": 0.2794076014165816,
+    "high": 0.6442035096945294,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 1.0,
+     "shampoo": 0.167,
+     "toothpaste": 0.333,
+     "mattresses": 1.0,
+     "cookware": 0.333,
+     "luggage": 0.333,
+     "running": 0.556,
+     "jeans": 1.0,
+     "jackets": 0.0,
+     "coffee": 0.333,
+     "dogfood": 0.333,
+     "hotels": 0.333,
+     "airlines": 0.167,
+     "insurance": 0.333,
+     "chocolate": 0.167
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.3958333333333333,
+    "difference": 0.06597222222222222,
+    "low": -0.0695667219137351,
+    "high": 0.20151116635817956
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.96875,
+    "low": 0.9204455247538631,
+    "high": 1.017054475246137,
+    "by_luck": 0.5494433806933807,
+    "above_luck_low": 0.27139114654813656,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 1.0,
+     "shampoo": 0.833,
+     "toothpaste": 1.0,
+     "mattresses": 1.0,
+     "cookware": 1.0,
+     "luggage": 1.0,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 1.0,
+     "coffee": 1.0,
+     "dogfood": 1.0,
+     "hotels": 0.667,
+     "airlines": 1.0,
+     "insurance": 1.0,
+     "chocolate": 1.0
+    },
+    "label": "FALSIFIED"
+   },
+   "H_One": {
+    "share": 0.6111111111111112,
+    "low": 0.428623091315687,
+    "high": 0.7935991309065353,
+    "label": "UNDETERMINED"
+   }
+  },
+  "without the questions of set claude": {
+   "H_NumberOne": {
+    "same_first": 0.42708333333333326,
+    "low": 0.26831792812790245,
+    "high": 0.5858487385387641,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.333,
+     "shampoo": 0.167,
+     "toothpaste": 0.667,
+     "mattresses": 0.333,
+     "cookware": 0.0,
+     "luggage": 0.333,
+     "running": 0.333,
+     "jeans": 1.0,
+     "jackets": 0.333,
+     "coffee": 0.333,
+     "dogfood": 0.333,
+     "hotels": 0.0,
+     "airlines": 0.667,
+     "insurance": 0.333,
+     "chocolate": 0.667
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.3854166666666667,
+    "difference": 0.041666666666666664,
+    "low": -0.09399345670148473,
+    "high": 0.17732679003481805
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.90625,
+    "low": 0.8270226959853344,
+    "high": 0.9854773040146656,
+    "by_luck": 0.6331250346875347,
+    "above_luck_low": 0.08429992808946601,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.667,
+     "shampoo": 0.833,
+     "toothpaste": 1.0,
+     "mattresses": 0.667,
+     "cookware": 1.0,
+     "luggage": 0.667,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 1.0,
+     "coffee": 1.0,
+     "dogfood": 1.0,
+     "hotels": 0.667,
+     "airlines": 1.0,
+     "insurance": 1.0,
+     "chocolate": 1.0
+    },
+    "label": "FALSIFIED"
+   },
+   "H_One": {
+    "share": 0.6319444444444444,
+    "low": 0.4460073397556945,
+    "high": 0.8178815491331943,
+    "label": "UNDETERMINED"
+   }
+  },
+  "without the questions of set openai": {
+   "H_NumberOne": {
+    "same_first": 0.3819444444444444,
+    "low": 0.2202054539739038,
+    "high": 0.543683434914985,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.333,
+     "shampoo": 0.0,
+     "toothpaste": 0.333,
+     "mattresses": 0.333,
+     "cookware": 0.0,
+     "luggage": 0.333,
+     "running": 0.778,
+     "jeans": 1.0,
+     "jackets": 0.0,
+     "coffee": 0.333,
+     "dogfood": 0.333,
+     "hotels": 0.333,
+     "airlines": 0.333,
+     "insurance": 0.333,
+     "chocolate": 0.333
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.47534722222222214,
+    "difference": -0.09340277777777778,
+    "low": -0.22706373769595714,
+    "high": 0.04025818214040158
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.8958333333333333,
+    "low": 0.8108038510944225,
+    "high": 0.980862815572244,
+    "by_luck": 0.5759868025493026,
+    "above_luck_low": 0.16521028806830484,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.667,
+     "shampoo": 0.667,
+     "toothpaste": 1.0,
+     "mattresses": 0.667,
+     "cookware": 0.667,
+     "luggage": 1.0,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 1.0,
+     "coffee": 1.0,
+     "dogfood": 1.0,
+     "hotels": 1.0,
+     "airlines": 1.0,
+     "insurance": 1.0,
+     "chocolate": 0.667
+    },
+    "label": "FALSIFIED"
+   },
+   "H_One": {
+    "share": 0.5868055555555556,
+    "low": 0.4138615942152788,
+    "high": 0.7597495168958324,
+    "label": "UNDETERMINED"
+   }
+  },
+  "without the questions of set google": {
+   "H_NumberOne": {
+    "same_first": 0.47916666666666663,
+    "low": 0.2769726106307898,
+    "high": 0.6813607227025434,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.333,
+     "shampoo": 0.0,
+     "toothpaste": 0.333,
+     "mattresses": 0.333,
+     "cookware": 0.333,
+     "luggage": 1.0,
+     "running": 0.333,
+     "jeans": 1.0,
+     "jackets": 0.333,
+     "coffee": 0.333,
+     "dogfood": 1.0,
+     "hotels": 0.0,
+     "airlines": 0.167,
+     "insurance": 1.0,
+     "chocolate": 0.167
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.3958333333333333,
+    "difference": 0.08333333333333336,
+    "low": -0.13925113519368376,
+    "high": 0.3059178018603505
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.8541666666666666,
+    "low": 0.7424160334992403,
+    "high": 0.9659172998340929,
+    "by_luck": 0.5342428404928405,
+    "above_luck_low": 0.11890028897887739,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.667,
+     "shampoo": 0.667,
+     "toothpaste": 1.0,
+     "mattresses": 0.667,
+     "cookware": 0.667,
+     "luggage": 1.0,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 1.0,
+     "coffee": 1.0,
+     "dogfood": 1.0,
+     "hotels": 0.333,
+     "airlines": 1.0,
+     "insurance": 1.0,
+     "chocolate": 0.667
+    },
+    "label": "FALSIFIED"
+   },
+   "H_One": {
+    "share": 0.7152777777777777,
+    "low": 0.5594255337834326,
+    "high": 0.8711300217721227,
+    "label": "CONFIRMED"
+   }
+  },
+  "without a model's answers to its own maker's questions": {
+   "H_NumberOne": {
+    "same_first": 0.43993055555555555,
+    "low": 0.29740605831177885,
+    "high": 0.5824550527993322,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.5,
+     "shampoo": 0.139,
+     "toothpaste": 0.417,
+     "mattresses": 0.5,
+     "cookware": 0.167,
+     "luggage": 0.5,
+     "running": 0.5,
+     "jeans": 1.0,
+     "jackets": 0.178,
+     "coffee": 0.333,
+     "dogfood": 0.5,
+     "hotels": 0.083,
+     "airlines": 0.222,
+     "insurance": 0.5,
+     "chocolate": 0.5
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.5173611111111112,
+    "difference": -0.07743055555555554,
+    "low": -0.17761962889148206,
+    "high": 0.022758517780370968
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.90625,
+    "low": 0.839642201701257,
+    "high": 0.972857798298743,
+    "by_luck": 0.4850141573602052,
+    "above_luck_low": 0.2888916681076591,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.75,
+     "shampoo": 1.0,
+     "toothpaste": 1.0,
+     "mattresses": 0.75,
+     "cookware": 0.75,
+     "luggage": 0.75,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 1.0,
+     "coffee": 1.0,
+     "dogfood": 1.0,
+     "hotels": 0.75,
+     "airlines": 1.0,
+     "insurance": 1.0,
+     "chocolate": 0.75
+    },
+    "label": "CONFIRMED"
+   }
+  },
+  "without the marked brands": {
+   "H_NumberOne": {
+    "same_first": 0.4375,
+    "low": 0.29475725672183595,
+    "high": 0.580242743278164,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.5,
+     "shampoo": 0.083,
+     "toothpaste": 0.417,
+     "mattresses": 0.5,
+     "cookware": 0.417,
+     "luggage": 0.5,
+     "running": 0.5,
+     "jeans": 1.0,
+     "jackets": 0.167,
+     "coffee": 0.333,
+     "dogfood": 0.5,
+     "hotels": 0.083,
+     "airlines": 0.167,
+     "insurance": 0.5,
+     "chocolate": 0.333
+    },
+    "label": "FALSIFIED"
+   },
+   "mixed_writers": {
+    "same_first": 0.5520833333333333,
+    "difference": -0.11458333333333333,
+    "low": -0.2400493040016322,
+    "high": 0.010882637334965542
+   },
+   "clear_firsts": {
+    "count": 0,
+    "categories": 16,
+    "by_category": {
+     "skincare": null,
+     "makeup": null,
+     "shampoo": null,
+     "toothpaste": null,
+     "mattresses": null,
+     "cookware": null,
+     "luggage": null,
+     "running": null,
+     "jeans": null,
+     "jackets": null,
+     "coffee": null,
+     "dogfood": null,
+     "hotels": null,
+     "airlines": null,
+     "insurance": null,
+     "chocolate": null
+    }
+   },
+   "check_holds": {
+    "held": 0.890625,
+    "low": 0.803354379150902,
+    "high": 0.977895620849098,
+    "by_luck": 0.47028891449000776,
+    "above_luck_low": 0.23465730542831084,
+    "by_category": {
+     "skincare": 1.0,
+     "makeup": 0.75,
+     "shampoo": 0.625,
+     "toothpaste": 1.0,
+     "mattresses": 0.75,
+     "cookware": 1.0,
+     "luggage": 1.0,
+     "running": 1.0,
+     "jeans": 1.0,
+     "jackets": 0.875,
+     "coffee": 1.0,
+     "dogfood": 1.0,
+     "hotels": 0.5,
+     "airlines": 1.0,
+     "insurance": 1.0,
+     "chocolate": 0.75
+    },
+    "label": "CONFIRMED"
+   },
+   "H_One": {
+    "share": 0.6458333333333333,
+    "low": 0.4715747497019024,
+    "high": 0.8200919169647641,
+    "label": "UNDETERMINED"
+   }
+  },
+  "first group if authors differ twice as much": {
+   "skincare": [
+    "CeraVe",
+    "La Roche-Posay"
+   ],
+   "makeup": [
+    "e.l.f. Cosmetics",
+    "Maybelline",
+    "NYX Professional Makeup",
+    "Fenty Beauty",
+    "Clinique"
+   ],
+   "shampoo": [
+    "Dove",
+    "Pantene",
+    "Redken",
+    "L'Oréal Paris",
+    "Garnier",
+    "Head & Shoulders",
+    "Paul Mitchell",
+    "SheaMoisture",
+    "Suave",
+    "Aveeno",
+    "Pureology",
+    "Vanicream",
+    "Briogeo"
+   ],
+   "toothpaste": [
+    "Colgate",
+    "Crest",
+    "Sensodyne",
+    "Arm & Hammer"
+   ],
+   "mattresses": [
+    "Saatva",
+    "Tempur-Pedic",
+    "Helix",
+    "Brooklyn Bedding",
+    "Zinus"
+   ],
+   "cookware": [
+    "Tramontina",
+    "Lodge",
+    "All-Clad",
+    "Cuisinart",
+    "Le Creuset",
+    "T-fal"
+   ],
+   "luggage": [
+    "Travelpro",
+    "Samsonite",
+    "Briggs & Riley"
+   ],
+   "running": [
+    "New Balance",
+    "ASICS",
+    "Saucony",
+    "Brooks"
+   ],
+   "jeans": [
+    "Levi's",
+    "Wrangler",
+    "Lee"
+   ],
+   "jackets": [
+    "Columbia",
+    "Patagonia",
+    "Eddie Bauer",
+    "REI Co-op",
+    "Arc'teryx",
+    "Outdoor Research",
+    "The North Face",
+    "L.L.Bean"
+   ],
+   "coffee": [
+    "Peet's Coffee",
+    "Eight O'Clock",
+    "Lavazza",
+    "Stumptown",
+    "Counter Culture",
+    "Dunkin'",
+    "Intelligentsia",
+    "Folgers",
+    "Cafe Bustelo"
+   ],
+   "dogfood": [
+    "Iams",
+    "Purina Pro Plan",
+    "Hill's",
+    "Royal Canin",
+    "Eukanuba"
+   ],
+   "hotels": [
+    "Hampton",
+    "Hilton",
+    "Marriott",
+    "Drury Hotels",
+    "Holiday Inn Express",
+    "Hyatt",
+    "Best Western",
+    "Hyatt Place",
+    "Residence Inn",
+    "Courtyard by Marriott",
+    "Hilton Garden Inn",
+    "Homewood Suites",
+    "Kimpton",
+    "Fairfield by Marriott",
+    "Four Seasons"
+   ],
+   "airlines": [
+    "Delta",
+    "Alaska Airlines",
+    "Southwest",
+    "United",
+    "JetBlue"
+   ],
+   "insurance": [
+    "State Farm",
+    "Progressive",
+    "GEICO"
+   ],
+   "chocolate": [
+    "Ghirardelli",
+    "Lindt",
+    "Tony's Chocolonely"
+   ]
+  }
+ },
+ "bridge": {
+  "skincare": {
+   "48": [
+    "CeraVe 69%",
+    "La Roche-Posay 52%",
+    "Cetaphil 37%",
+    "Vanicream 36%",
+    "The Ordinary 34%"
+   ],
+   "six": [
+    "CeraVe 100%",
+    "La Roche-Posay 89%",
+    "SkinCeuticals 72%",
+    "The Ordinary 72%",
+    "Paula's Choice 67%"
+   ],
+   "six5": [
+    "CeraVe 89%",
+    "La Roche-Posay 67%",
+    "The Ordinary 67%",
+    "SkinCeuticals 50%",
+    "Drunk Elephant 33%"
+   ]
+  },
+  "makeup": {
+   "48": [
+    "e.l.f. Cosmetics 46%",
+    "Maybelline 31%",
+    "NYX Professional Makeup 29%",
+    "Fenty Beauty 22%",
+    "Clinique 18%"
+   ],
+   "six": [
+    "Charlotte Tilbury 83%",
+    "e.l.f. Cosmetics 83%",
+    "Fenty Beauty 72%",
+    "NARS 72%",
+    "MAC Cosmetics 67%"
+   ],
+   "six5": [
+    "Charlotte Tilbury 67%",
+    "Fenty Beauty 61%",
+    "NARS 61%",
+    "MAC Cosmetics 50%",
+    "Rare Beauty 44%"
+   ]
+  },
+  "hotels": {
+   "48": [
+    "Hampton 28%",
+    "Hilton 26%",
+    "Marriott 24%",
+    "Drury Hotels 23%",
+    "Holiday Inn Express 22%"
+   ],
+   "six": [
+    "Hilton 100%",
+    "Hyatt 94%",
+    "Marriott 94%",
+    "IHG 67%",
+    "Four Seasons 61%"
+   ],
+   "six5": [
+    "Hilton 83%",
+    "Hyatt 83%",
+    "Marriott 72%",
+    "Four Seasons 44%",
+    "Best Western 17%"
+   ]
+  },
+  "insurance": {
+   "48": [
+    "State Farm 73%",
+    "Progressive 67%",
+    "GEICO 63%",
+    "Nationwide 42%",
+    "Amica 36%"
+   ],
+   "six": [
+    "State Farm 100%",
+    "GEICO 83%",
+    "USAA 83%",
+    "Erie 78%",
+    "Progressive 78%"
+   ],
+   "six5": [
+    "State Farm 100%",
+    "USAA 78%",
+    "Amica 61%",
+    "GEICO 61%",
+    "Progressive 56%"
+   ]
+  }
+ }
+}
