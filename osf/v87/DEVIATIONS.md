@@ -45,3 +45,11 @@ The registration compares the result with made-up models. The texts name three o
 **How.** `papers/v0_87/recompute_v0_87.py` works out the figures again and stops if a registered one differs. One session of Claude (Opus 5.6) wrote the texts. A second one, which hadn't written them, coded the archived answers again, worked out the figures with formulas of its own and corrected the texts. No registered figure came out differently. No person took part.
 
 **Effect on the question, answers, labels, rules, scorers and verdict:** none.
+
+## Entry 3 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.87-r2 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. A third session read it again and changed some sentences. No person checked the figures. The earlier version stays available.
+
+SHA-256 of the PDF: `53f2a46551a3e04183bb2c9e4f9e2175eaf2ee1890f6c7f568c39ae8ee94b971`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
