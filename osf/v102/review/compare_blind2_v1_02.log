@@ -1,0 +1,39 @@
+sets 0 to 199: 0 with a difference; 167685 answers, 0 read in another way; labels {('UNDETERMINED', 'not everywhere'): 23, ('CONFIRMED', ''): 47, ('FALSIFIED', ''): 43, ('UNDETERMINED', 'leaders'): 11, ('UNDETERMINED', 'the list decides'): 25, ('NO RESULT', 'too few answers'): 38, ('NOTHING TO COMPARE', 'hardly ever'): 6, ('UNDETERMINED', ''): 7}
+sets 200 to 399: 0 with a difference; 168202 answers, 0 read in another way; labels {('NO RESULT', 'too few answers'): 35, ('UNDETERMINED', 'the list decides'): 25, ('CONFIRMED', ''): 38, ('FALSIFIED', ''): 60, ('UNDETERMINED', ''): 10, ('NOTHING TO COMPARE', 'hardly ever'): 7, ('UNDETERMINED', 'not everywhere'): 17, ('UNDETERMINED', 'leaders'): 8}
+gate: 200 sets, 0 different; {('GO', ''): 34, ('STOP', 'too long'): 42, ('STOP', 'too few answers'): 109, ('STOP', 'too dear'): 15}
+always 0 NOTHING TO COMPARE nearly always [] same
+always 1 NOTHING TO COMPARE nearly always [] same
+always 2 NOTHING TO COMPARE nearly always [] same
+always 3 NOTHING TO COMPARE nearly always [] same
+always but a few 0 NOTHING TO COMPARE nearly always [] same
+always but a few 1 NOTHING TO COMPARE nearly always [] same
+always but a few 2 NOTHING TO COMPARE nearly always [] same
+always but a few 3 NOTHING TO COMPARE nearly always [] same
+never 0 NOTHING TO COMPARE hardly ever [] same
+never 1 NOTHING TO COMPARE hardly ever [] same
+never 2 NOTHING TO COMPARE hardly ever [] same
+never 3 NOTHING TO COMPARE hardly ever [] same
+about 5% 0 FALSIFIED  [] same
+about 5% 1 UNDETERMINED not everywhere [] same
+about 5% 2 FALSIFIED  [] same
+about 5% 3 FALSIFIED  [] same
+alike 0 FALSIFIED  [] same
+alike 1 FALSIFIED  [] same
+alike 2 FALSIFIED  [] same
+alike 3 FALSIFIED  [] same
+more 0 CONFIRMED  [] same
+more 1 CONFIRMED  [] same
+more 2 CONFIRMED  [] same
+more 3 CONFIRMED  [] same
+leaders 0 FALSIFIED  [] same
+leaders 1 UNDETERMINED leaders [] same
+leaders 2 UNDETERMINED  [] same
+leaders 3 UNDETERMINED  [] same
+small and sure 0 CONFIRMED  [] same
+small and sure 1 CONFIRMED  [] same
+small and sure 2 CONFIRMED  [] same
+small and sure 3 CONFIRMED  [] same
+reverse 0 FALSIFIED  ['other way'] same
+reverse 1 FALSIFIED  ['other way'] same
+reverse 2 FALSIFIED  ['other way'] same
+reverse 3 FALSIFIED  ['other way'] same

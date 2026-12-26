@@ -158,4 +158,30 @@ Where rivals are rare the cost is higher than 5 points, and on the curve of §5 
 
 ## Entry 4b: the read of Entry 4
 
-Not done yet. A session that wrote none of the kit reads Entry 4 and what it changed, and writes a scorer of §4 and of rules 5 and 6 of §3 from the text alone. The lock waits for it.
+Done on December 26, 2026, before the lock and before any call, by a session of Claude Opus 5.6 that had written none of the kit.
+
+**The blind scorer.** `review/blind2_v1_02.py` was written from the registration, the headers of the locked files and the lists that §3 names, and committed before any script, test or entry was opened (SHA-256 c7100950c3e0). It covers the reader with rules 5 and 6, the rule of §4 with the test of the halves, the missing answers, the gate and the figures beside the label. Afterwards it got three lists of words from the first reader (deals, warnings, make-up), which the text names by example only, and four readings of its own were brought in line (`review/blind2_words_v1_02.py`; the blind file stays as committed). Its label rule was not touched.
+
+**The comparison.** 400 sets of made-up answers with holes, refusals, ties, blank and doubled answers, other served names, one weak AI, a gap in one half only, names in deals and warnings, everyday words and added names (`review/compare_blind2_v1_02.py`). In all 400 the label, the reason and every figure are the same in the three scorers, and so is the reading of all 335,887 answers. 73 sets ended for too few answers. The two endings with nothing to compare, the added sentences and the gate have sets of their own (`review/ends_v1_02.py`). A broken line in the file of answers stops both scorers of the kit with an error, before any figure.
+
+| The text could be read in two ways | Now said in |
+|---|---|
+| Does the point in "4.5%" end a sentence, for rules 5 and 6? No | §3 |
+| Two answers to one question: the first counts | §4 |
+| The leaders for small brands: two famous brands of one owner count once | §4 |
+| What a sentence is, for the gate | §4 |
+| Web addresses are left out. What a word is in "one capital at the start of each word" was a slip of the blind file | §3 |
+
+**The read of Entry 4.** The costs of the changed rule are the ones in `design/stricter_rules_v1_02.json`. These sentences said more than their rule, or something else, and were mended:
+
+| Was | Now |
+|---|---|
+| A habit of naming leaders gave a false "yes" "in 60% without" the rule on the same companies. That figure is how often the whole interval of the gap lies above 0. Without that rule alone, all others kept, the "yes" comes out in 27% (1,000 worlds with the seed of §5) | §0 and the last column of the first table in §5 say what the figure is |
+| "If there's no gap, 'no' comes out in 66% to 88%", which left out a row with 62.5% | 62% to 89%, and it says which two made-up AIs are left out, here and under "Which ending to expect" |
+| For a brand manager, "leaders": "The leader of your category is brought up a lot". The label doesn't test that | It may be no more than a habit; the table shows who is brought up |
+| "Too dear": the answers "cost more than was set aside" | At that step's cost the whole study would have passed its limit |
+| "No model has been asked anything", in the line that the lock writes. After section 0b two would have been asked to write a question | None of the study's questions has been put to a model |
+
+**No rule, bar, question, brand, list or model changed**, so the date of the last rule in §1 stands.
+
+**Not checked:** Google itself, the prices of the day, the owners and spellings of the list, the share of misreadings in real answers, and section 0b, which gets its own read in Entry 5. "M & T" with spaces isn't read as the bank by any scorer of the kit; the text doesn't promise it. The made-up worlds of §5 were not run again, except the two rows on naming leaders. The blind session and the writers of the kit are the same AI model, so they can share a blind spot.
