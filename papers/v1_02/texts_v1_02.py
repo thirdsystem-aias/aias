@@ -131,6 +131,8 @@ def registered(res):
 
 def without(res):
     n = res.v["label_changes_without"]
+    if res.key == "list":      # the scorer worked these out with the locked list alone, and that label doesn't stand
+        return ""
     if not n:
         return "The result stays the same without any one kind of business."
     return f"The result changes when any one of {len(n)} kinds of business is left out." if len(n) > 4 else f"The result changes without {words(n, 'or without')}."
