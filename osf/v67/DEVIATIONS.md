@@ -310,3 +310,11 @@ Section 3.4 of the paper says this, and one sentence of the abstract gives the f
 **Who did this.** Claude Opus 5.6 (Anthropic). No person checked the code.
 
 **Effect on verdicts.** None.
+
+## Entry 11 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.67-r2 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. One or more sentences on the later checks were added after that. No person checked the figures. The earlier version stays available.
+
+SHA-256 of the PDF: `5e5e326ce4de46a4856f6d655dbf93c954f7fbd0f45b8e9bfe68d9ecb5450860`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
