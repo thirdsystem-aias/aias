@@ -1,12 +1,12 @@
-# Register: twelve studies begun on December 25, 2026 without new calls
+# Register: thirteen studies begun on December 25, 2026 without new calls
 
-Third System™. Version 2, after the registrations. This file stands at https://osf.io/ec6wh, folder `registers/free_studies_2026-12-25`, and on GitHub in the branch `free-studies-2026-12-25`. We keep it up to date until every study below has a published ending.
+Third System™. Version 3, with a thirteenth study. This file stands at https://osf.io/ec6wh, folder `registers/free_studies_2026-12-25`, and on GitHub in the branch `free-studies-2026-12-25`. We keep it up to date until every study below has a published ending.
 
-On December 25, 2026 we began a group of twelve studies that make no new calls: v0.91 to v0.98 and v1.45 to v1.48. They use answers that the program had collected or was about to collect. Each has one main question. All twelve are listed, whatever they show, and those that were stopped or joined with another stay in the list.
+On December 25, 2026 we began a group of twelve studies that make no new calls: v0.91 to v0.98 and v1.45 to v1.48. **Later on the same day a thirteenth joined them: v1.04.** The first two versions of this register, the registrations of the other studies and Entry 8 in v0.80's log were written before that, and say twelve. All thirteen use answers that the program had collected or was about to collect. Each has one main question. All are listed, whatever they show, and those that were stopped or joined with another stay in the list.
 
-**Two have no verdict.** v0.93 became a plain count and v0.95 a summary on the same day, before either was registered. The registrations of the other studies say that each of the twelve has one rule for its result. That holds for all but these two and the four that were stopped or joined.
+**Two have no verdict.** v0.93 became a plain count and v0.95 a summary on the same day, before either was registered. The registrations of the other studies say that each study of the group has one rule for its result. That holds for all but these two and the four that were stopped or joined.
 
-We don't correct the results for the number of studies. The two last columns give each study's own chance of a yes when there is nothing to find, worked out on made-up answers before its registration. Their sum is the number of false yeses to expect if none of the twelve had anything to find. So far it is 0. That is a sum of rounded figures from made-up answers, and it doesn't cover a real effect that lies just short of a bar: there the chance can be larger, and the last column says so where we know it.
+We don't correct the results for the number of studies. The two last columns give each study's own chance of a yes when there is nothing to find, worked out on made-up answers before its registration. Their sum is the number of false yeses to expect if none of the thirteen had anything to find. So far it is 0. That is a sum of rounded figures from made-up answers, and it doesn't cover a real effect that lies just short of a bar: there the chance can be larger, and the last column says so where we know it.
 
 | Number | Question | Tested on | State | Registration | Result | Chance of a yes by luck | In which made-up case |
 |---|---|---|---|---|---|---|---|
@@ -22,8 +22,9 @@ We don't correct the results for the number of studies. The two last columns giv
 | v1.46 | When another set of questions is asked, does a brand's share of mentions move less than its share of answers? | Older answers, seen before | Registered | Tag `v1.46-prereg-r1`, anchor 2026-12-25 17:02 UTC |   | 0% | The sets don't differ, 1,000 made-up studies. 21% if the true gain is just short of the bar |
 | v1.47 | Do our own low price and pay more questions predict a brand's share on other writers' price questions better than its average over all our questions does? | Answers of v0.80, not collected yet | Registered | Tag `v1.47-prereg-r1`, anchor 2026-12-25 16:54 UTC |   | 0% | Price does nothing in other writers' words, 300 made-up studies a row |
 | v1.48 | How should a fixed number of calls be split between questions, writers and repeats? | No test of its own | Joined with v1.45 before either was registered. Its calculation is in v1.45, section 1 |   |   |   |   |
+| v1.04 | When an answer leaves a brand out, does the brand's own list of who is named instead foretell other questions better than the category's plain list of leaders? | Answers of v0.80, not collected yet | Registered | Tag `v1.04-prereg-r1`, anchor 2026-12-26 00:10 UTC |   | 0% | Only fame and luck, 200 made-up studies. 2% if the names come at random, where the two lists are equal. 98% if each AI has very strong habits: then the list does tell more, and a rule adds that it is only a matter of which AI |
 
-**Studies on the same answers.** Three of these studies test on v0.80's answers: v0.94, v1.45 and v1.47. Their registrations have to be public before v0.80's first call, planned for December 26, 2026, 06:05 UTC. One that isn't can't use those answers as its test. They are scored after v0.80's own result is public and its second scoring program agrees. An odd week or a habit of the three models would touch them all, so results that agree there aren't independent of each other. v0.96 opens no answer of v0.80. It holds forecasts of v0.80's results and is compared with the published labels.
+**Studies on the same answers.** Four of these studies test on v0.80's answers: v0.94, v1.04, v1.45 and v1.47. Their registrations have to be public before v0.80's first call, planned for December 26, 2026, 06:05 UTC. One that isn't can't use those answers as its test. They are scored after v0.80's own result is public and its second scoring program agrees. An odd week or a habit of the three models would touch them all, so results that agree there aren't independent of each other. v0.96 opens no answer of v0.80. It holds forecasts of v0.80's results and is compared with the published labels.
 
 **States.** In preparation; in review; text final; registered; scored; stopped, with the reason; joined with another. A question can still be sharpened until its study is registered. After that the registration's words count.
 
@@ -31,3 +32,4 @@ We don't correct the results for the number of studies. The two last columns giv
 |---|---|---|
 | 1 | December 25, 2026 | First version, before any of the twelve was registered. Three were already stopped, and one was joined with another |
 | 2 | December 25, 2026 | Registrations added, as the tags and anchors on GitHub show them |
+| 3 | December 25, 2026 | v1.04 added, the thirteenth study, begun on the same day after version 2. Its registration as the tag and the anchor on GitHub show it |
