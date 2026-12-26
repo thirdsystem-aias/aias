@@ -91,9 +91,9 @@ def outsiders(y, z):
     return {"never_in_everyday": float(np.mean(new)) if new else None, "same_question": float(np.mean(same)) if same else None, "other_questions": float(np.mean(else_)) if else_ else None}
 
 
-def without_one(by, word):
+def without_one(by, same, word):
     """{category: the word if that category is left out}, only where the word would be another one"""
-    out = {c: D.word(*D.interval([v for d, v in by.items() if d != c])[1:], len(by) - 1) for c in by}
+    out = {c: D.verdict({d: v for d, v in by.items() if d != c}, {d: v for d, v in same.items() if d != c})[0] for c in by}
     return {c: w for c, w in out.items() if w != word}
 
 
@@ -103,7 +103,7 @@ def beside(C, Z, res, kind):
     names = sorted({k["kind"] for k in kind.values()})
     out = {"places_kept_by_kind": {k: over([z["kept"].get(k) for z in Z.values()]) for k in names if k != "aside"},
            "door_in_each_ai": {m: over([z["door_in_ai"][i] for z in Z.values()]) for i, m in enumerate(K.AIS)},
-           "word_without_one_category": without_one(res["by_category"], res["word"]), "categories_with_a_door_of_one_place_or_more": sum(v >= K.BAR - D.EPS for v in res["by_category"].values())}
+           "word_without_one_category": without_one(res["by_category"], {c: z["same_writers"] for c, z in Z.items()}, res["word"]), "categories_with_a_door_of_one_place_or_more": sum(v >= K.BAR - D.EPS for v in res["by_category"].values())}
     for who in ("openai", "google"):                                         # the special questions of one writer alone
         only = {c: (y[:, keep], [k[j] for j in keep]) for c, (y, k, q) in C.items() for keep in [[j for j in range(len(q)) if kind[q[j]]["set"] == who or k[j] == K.EVERYDAY]]}
         v = []

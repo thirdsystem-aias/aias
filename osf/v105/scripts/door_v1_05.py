@@ -83,13 +83,19 @@ def word(lo, hi, n):
     return "THE DOOR OPENS" if lo > K.BAR + EPS else "THE DOOR STAYS NARROW" if hi < K.BAR - EPS else "CAN'T TELL"
 
 
+def verdict(by, same):
+    """Word, blocked or not, the main interval and the one against the same writers. by, same: {category: gap}; same holds None where too few questions exist.
+    A door that is open by its own figure is a yes only if the same writers' other questions leave clearly some of it, and at least half."""
+    main, chk = interval(list(by.values())), interval([v for v in same.values() if v is not None])
+    n, w = sum(v is not None for v in same.values()), word(*main[1:], len(by))
+    blocked = w == "THE DOOR OPENS" and (n < K.MIN_CATEGORIES or chk[1] <= EPS or chk[0] < K.HALF * main[0] - EPS)
+    return "CAN'T TELL" if blocked else w, bool(blocked), main, chk, n
+
+
 def study(Y, **how):
     """Y: {category: (y, kinds)} -> the main figure with its word, and what each category gave"""
     Z = {c: z for c, z in ((c, category(*v, **how)) for c, v in Y.items()) if z}
     by = {c: z["door"] for c, z in Z.items()}
-    m, lo, hi = interval(list(by.values()))
-    same = [z["same_writers"] for z in Z.values() if z["same_writers"] is not None]
-    w, chk = word(lo, hi, len(by)), interval(same)
-    may = w == "THE DOOR OPENS" and (len(same) < K.MIN_CATEGORIES or chk[1] is None or chk[1] <= EPS)
-    return {"door": m, "low": lo, "high": hi, "categories": len(by), "by_category": by, "word": w, "may_be_the_writer": bool(may),
-            "same_writers": {"mean": chk[0], "low": chk[1], "high": chk[2], "categories": len(same)}}, Z
+    w, may, (m, lo, hi), chk, n = verdict(by, {c: z["same_writers"] for c, z in Z.items()})
+    return {"door": m, "low": lo, "high": hi, "categories": len(by), "by_category": by, "word": w, "may_be_the_writer": may,
+            "same_writers": {"mean": chk[0], "low": chk[1], "high": chk[2], "categories": n}}, Z

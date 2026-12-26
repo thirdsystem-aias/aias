@@ -68,8 +68,17 @@ class V105(unittest.TestCase):
         self.assertEqual([D.word(1.01, 2, 8), D.word(.2, .99, 8), D.word(1, 2, 8), D.word(.1, 1, 8), D.word(2, 3, 7), D.word(None, None, 0)],
                          ["THE DOOR OPENS", "THE DOOR STAYS NARROW"] + ["CAN'T TELL"] * 4)
 
+    def test_a_yes_is_blocked(self):
+        """The door is two places in every category (a little noise, so that there is an interval)"""
+        by = {f"c{i}": 2 + (-1) ** i / 10 for i in range(12)}
+        gap = lambda v, n=12: {c: v + (-1) ** i / 20 if i < n else None for i, c in enumerate(by)}
+        for same, blocked in ((gap(1.5), False), (gap(1.0), False), (gap(.9), True), (gap(.01), True), (gap(-1), True), (gap(1.5, 8), False), (gap(1.5, 7), True), (gap(1.5, 0), True)):
+            self.assertEqual(D.verdict(by, same)[:2], ("CAN'T TELL" if blocked else "THE DOOR OPENS", blocked))
+        low = {c: v - 1.9 for c, v in by.items()}
+        self.assertEqual(D.verdict(low, gap(0))[:2], ("THE DOOR STAYS NARROW", False))
+
     def test_known_worlds(self):
-        for world, word, mark in (("Only fame and luck", "THE DOOR STAYS NARROW", False), ("Special needs, very strong", "THE DOOR OPENS", False), ("Only the writers differ, enormously", "THE DOOR OPENS", True)):
+        for world, word, mark in (("Only fame and luck", "THE DOOR STAYS NARROW", False), ("Special needs, very strong", "THE DOOR OPENS", False), ("Only the writers differ, enormously", "CAN'T TELL", True), ("The writers differ a lot, and special needs are weak", "CAN'T TELL", True)):
             r, _ = S.score(rows(made(world)))
             self.assertEqual((r["word"], r["may_be_the_writer"]), (word, mark))
 

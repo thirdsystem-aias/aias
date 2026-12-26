@@ -1,6 +1,6 @@
 # LOCK_STEPS: v1.05, from the lock to the result
 
-**Open:** the review by a separate session with its second setting of the kinds (`DEVIATIONS.md`, Entry 1; block 1 stops without it), and the author's yes. In the same evening, after block 5, v0.80's log and the register get their entries on this study, before the first call. **Blocks 1 to 5 have to end before the first call of v0.80 (planned for December 26, 2026, 00:05 US Central).** If v0.80 has started, stop. Run the blocks in order. Only `OSF_TOKEN` is needed, for the deposits; never print it. No model is called and nothing is spent. Every block loads a file of local paths (`WT` the worktree, `S` its `osf/v105/scripts`, `PY`, `OSFD` the deposit script, `LOGS`), which isn't deposited:
+**Reviewed** by a separate session (`DEVIATIONS.md`, Entry 1; block 1 stops without it). Open: the author's yes. In the same evening, after block 5, v0.80's log and the register get their entries on this study, before the first call. **Blocks 1 to 5 have to end before the first call of v0.80 (planned for December 26, 2026, 00:05 US Central).** If v0.80 has started, stop. Run the blocks in order. Only `OSF_TOKEN` is needed, for the deposits; never print it. No model is called and nothing is spent. Every block loads a file of local paths (`WT` the worktree, `S` its `osf/v105/scripts`, `PY`, `OSFD` the deposit script, `LOGS`), which isn't deposited:
 
 ```bash
 export LOCK_ENV=/full/path/to/lock_env_105.sh

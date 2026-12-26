@@ -11,6 +11,7 @@ AIS = ("claude-fable-5-2", "gpt-6-astra", "gemini-4-carbon")
 EVERYDAY, SPECIAL, MONEY, OTHER, UNCLEAR = "everyday", "special", "money", "other", "unclear"
 PLACES = 5            # names an answer is asked for, and the length of the list of usual names
 BAR = 1.0             # places of five that the usual names lose
+HALF = 0.5            # share of the door that has to be left against the same writers' other questions, or a yes is blocked
 LEVEL = 0.95
 MIN_EVERYDAY = 6      # of 8 everyday questions that a category needs
 MIN_SPECIAL = 6       # questions with a special need that it needs

@@ -1,0 +1,16 @@
+world door gap ncat | plain>1 | low2>0 | low2>.5 | low2>0&mean2>=half | low2>1
+writers a little 0.74 -0.01 13 | 0.0 0.0 0.0 0.0 0.0
+writers a lot 1.71 -0.00 13 | 98.0 2.0 0.0 0.0 0.0
+writers enorm 2.11 0.00 13 | 100.0 3.0 0.0 0.0 0.0
+writers a lot, needs very weak 1.76 0.03 13 | 100.0 4.0 0.0 0.0 0.0
+writers a lot, needs weak 1.77 0.03 13 | 100.0 4.0 0.0 0.0 0.0
+writers a lot, middling 1.86 0.14 13 | 100.0 19.0 0.0 0.0 0.0
+writers a lot, strong 2.03 0.31 13 | 100.0 56.0 0.0 0.0 0.0
+writers a lot, money 1.80 -0.07 13 | 100.0 0.0 0.0 0.0 0.0
+writers mid, weak 1.28 0.12 13 | 52.0 9.0 0.0 0.0 0.0
+mid-strong 1.38 1.38 13 | 96.0 96.0 96.0 96.0 93.0
+strong 1.72 1.72 13 | 100.0 100.0 100.0 100.0 100.0
+strong+money 1.78 0.77 13 | 100.0 99.0 36.0 25.0 0.0
+strong writers little 1.80 1.06 13 | 100.0 100.0 98.0 92.0 5.0
+very strong half 1.02 0.94 13 | 0.0 0.0 0.0 0.0 0.0
+strong spread 1.46 1.47 13 | 50.0 50.0 50.0 50.0 38.0

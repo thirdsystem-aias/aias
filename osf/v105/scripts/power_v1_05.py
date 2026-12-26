@@ -28,6 +28,8 @@ WORLDS = [
     ("Only the writers differ, a little", {"writer": 1.0}),
     ("Only the writers differ, a lot", {"writer": 2.5}),
     ("Only the writers differ, enormously", {"writer": 4.0}),
+    ("The writers differ a lot, and special needs are weak", {"writer": 2.5, "special": 0.7}),
+    ("The writers differ a lot, and special needs are strong", {"writer": 2.5, "special": 2.5}),
     ("Special needs, weak", {"special": 0.7}),
     ("Special needs, weak to middling", {"special": 1.0}),
     ("Special needs, middling", {"special": 1.4}),
@@ -36,6 +38,7 @@ WORLDS = [
     ("Special needs, very strong", {"special": 3.5}),
     ("Special needs, strong, and more luck", {"special": 2.5, "luck": 1.0}),
     ("Special needs, strong, and the writers differ a little", {"special": 2.5, "writer": 1.0}),
+    ("Special needs, strong, and money moves the names", {"special": 2.5, "money": 1.5}),
     ("Special needs, strong on average, very unlike by category", {"special": 2.5, "spread": 1}),
     ("Special needs, very strong, in half of the categories", {"special": 3.5, "some": 2}),
     ("Special needs, very strong, in one category of four", {"special": 3.5, "some": 4})]
@@ -83,7 +86,7 @@ def main(n):
             W.append(r["same_writers"]["mean"])
         true = float(np.mean([g[0] for g in got]))
         out.append({"world": name, "everyday": round(float(np.mean(E)), 2), "special": round(float(np.mean(S)), 2), "door": round(true, 2), "same_writers": round(float(np.mean(W)), 2),
-                    **{k: round(100 * words[k] / n) for k in ("THE DOOR OPENS", "CAN'T TELL", "THE DOOR STAYS NARROW")}, "opens_but_may_be_the_writer": round(100 * words["mark"] / n),
+                    **{k: round(100 * words[k] / n) for k in ("THE DOOR OPENS", "CAN'T TELL", "THE DOOR STAYS NARROW")}, "blocked_may_be_the_writer": round(100 * words["mark"] / n),
                     "covered": round(100 * np.mean([lo <= true <= hi for _, lo, hi in got])), "half_width": round(float(np.mean([hi - m for m, _, hi in got])), 2)})
         print(*out[-1].values(), sep=" | ", flush=True)
     if n >= 200:

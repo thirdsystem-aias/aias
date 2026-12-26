@@ -1,5 +1,5 @@
 """score2_v1_05.py -- second scorer, exact fractions, no function of the first one, written from section 4 of the registration by the same AI session as
-the first. It reads v0.80's codes at the commit that the result names, works out the word and the figures again, and stops if one differs."""
+the first; the rule that blocks a yes was added by the session that reviewed the study. It reads v0.80's codes at the commit that the result names, works out the word and the figures again, and stops if one differs."""
 import csv
 import io
 import json
@@ -70,7 +70,10 @@ def work(codes, kind):
         if len(P) >= 3:
             plain.append(kept(P) - s)
     m, w = interval(door), interval(plain)
-    return {"word": word(*m[1:]), "main": m, "n": len(door), "same": w, "n_same": len(plain), "mark": m[1] is not None and m[1] > 1 + 1e-9 and (w[1] is None or w[1] <= 1e-9)}
+    says = word(*m[1:])
+    clear = w[1] is not None and w[1] > 1e-9 and 2 * w[0] >= m[0] - 1e-9
+    mark = says == "THE DOOR OPENS" and not clear
+    return {"word": "CAN'T TELL" if mark else says, "main": m, "n": len(door), "same": w, "n_same": len(plain), "mark": mark}
 
 
 def same(mine, res):
