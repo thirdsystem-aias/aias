@@ -116,3 +116,11 @@ Logged here before scoring if used: a stopped model; the pause; the cost stop; l
 7. **Post hoc checks.** `osf/v70/posthoc/posthoc_v0_70.json`, reported in Section 3.7 of the paper and labelled there. A separate session of Claude (Opus 5.6) recomputed the coding, the table and the three results with its own program and found no difference except in intervals and p values that rest on random draws. It is the same model as the drafter. No person took part.
 
 **Effect on the verdicts.** None.
+
+## Entry 4 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.70-r3 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. A third session read it again and changed some sentences. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `4ac8687b44c9ac5ed32bfef2ecc35c624ed9fa6a9d61b8f584107eb644edc6df`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
