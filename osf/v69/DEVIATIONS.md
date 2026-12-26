@@ -142,3 +142,11 @@ Joining the names has no effect on either test, because they are all outside the
 **Effect on each verdict.** None. The run without the 25 brands changes neither reading.
 
 **Files.** `posthoc/named_ties_v0_69.py`, `posthoc/named_ties_v0_69.json`. Both post hoc.
+
+## Entry 4 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.69-r3 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. A third session read it again and changed some sentences. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `3b6a184cf33d976bee6814e7369b956ae245cf701c46dce0b06cecc535430db0`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
