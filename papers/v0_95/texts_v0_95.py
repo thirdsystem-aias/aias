@@ -9,7 +9,7 @@ import sys
 sys.dont_write_bytecode = True
 import texts_kit as T  # noqa: E402
 
-NN, CODE = "95", "TS-BR-v0.95-r1"
+NN, CODE = "95", "TS-BR-v0.95-r2"
 PAPER, PAPER_SUB = "How Closely Does AI Naming Follow a Brand's Size?", "A Summary of Six of Our Own Studies, Without a Verdict"
 KICKER, KICKER_2 = "BRIEF · BRAND SIZE IN AI ANSWERS", "WHAT WE PUT TOGETHER AND WHAT IT MEANS"
 SUBJECT = "Brief: how closely the share of AI answers that name a brand follows its sales, over six studies (AIAS v0.95)."
@@ -81,6 +81,7 @@ class Result(T.Base):
         hi, lo = max(rho, key=rho.get), min(rho, key=rho.get)
         for k, s in (("hi", hi), ("lo", lo)):
             self.set(k, rho[s], f2(rho[s]), "sets_v0_95.csv"), self.set(k + "_set", s, s, "sets_v0_95.csv")
+        self.set("pha", None, f2(rho["pharmacies"]) if "pharmacies" in rho else "none", "sets_v0_95.csv"), self.set("v26", None, f2(v["by_study"]["v0.26"]["average"]) if "average" in v["by_study"].get("v0.26", {}) else "none", "by_study, v0.26")
         self.neg = sum(x < 0 for x in rho.values())
         self.set("neg", self.neg, self.neg, "sets under zero")
         m = v["unseen_sets_at_zero_to_halve_the_average"]
@@ -107,6 +108,7 @@ class Result(T.Base):
 # ---------------------------------------------------------------- shared words
 FIGURES = "The average is {{avg}}, and it could be {{avg_ci}}. For a category we haven't looked at, the range is {{nlow}} to {{nhigh}}, and it should hold about nine new categories in ten."
 LATER = "One repeat is still to come: v0.26 with recognition in place of naming, once a correction of that study is public (planned for January 2027)."
+V26 = "v0.26 tested whether AI recognizes a brand, and its published figure was about zero. We used how often AI names the brand, as registered, and that may raise the average. "      # after the sum (log, Entry 4)
 INTERESTS = T.INTERESTS.format("this study", "A company of the group sells headphones, one of the 21 sets of brands. The group has also invested in or works with makers of the AI models measured here. ", "Third System sells brand diagnostics. A close link with size could help sell them, and so could a loose one.")
 AI_MORE = "Another session of the same model wrote this paper, the report and the site text for every place where zero can lie, before the average was worked out, and a program put in the figures and chose the sentences."
 
@@ -173,7 +175,7 @@ def report(res):
              "**How to read it.** 1 means that AI names the brands of a category in the order of their sales. 0 means no link, and below zero the smaller brands are named more.",
              "**Categories differ.** The closest link is in {{hi_set}} ({{hi}}). At the other end stands {{lo_set}} ({{lo}}). " + ("The figure is below zero in {{neg}} of the {{sets}} sets." if res.neg > 1 else "The figure is below zero in one of the {{sets}} sets." if res.neg else "No set is below zero."),
              "**Leave one set out** and the average runs from {{out_lo}} (without {{out_lo_set}}) to {{out_hi}} (without {{out_hi_set}}).",
-             "**Still open.** " + LATER.replace("One repeat is still to come", "One repeat of this sum is still to come") if not res.rec else "**With recognition.** " + later(res)]
+             "**One study with another measure.** " + V26 + LATER.replace("One repeat is still to come", "One repeat of this sum is still to come") if not res.rec else "**With recognition.** " + later(res)]
     do = ["\u2022 **" + res.advice[res.k] + "**"] if res.k is not None else ["\u2022 **Don't plan on this summary.** With so few sets or studies it gives figures and no reading."]
     limits = ["\u2022 **Why.** Big brands are also better known and written about more. An AI that knew only how famous brands are would give a high figure, and none of the six studies measured fame.", f"\u2022 {res.limit}",
               "\u2022 This isn't a test. We'd read most of the published figures before we wrote the rule. What we fixed beforehand is how to put them together, so that nobody can pick the rule by its result.",
@@ -189,7 +191,7 @@ def report(res):
             "lead": "**The link in each category, from the closest to the loosest.** 1 means that AI names brands in the order of their size. <i>Ever named</i> is how many of the brands came up in any answer. One set is a small sample, and luck moves its figure, so a high or a low place here is no result for that category.".replace("<i>", "").replace("</i>", ""),
             "tables": [(head, rows[:n], w), (head, rows[n:], w)],
             "notes": ["{{brands}} entries from v0.26, v0.40, v0.44, v0.67, v0.72 and v0.73, May to December 2026. The link is a rank correlation within a category. The average and its range take into account that studies and categories differ.",
-                      "One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.95-prereg-r1. We wrote this text for every possible result before the sum was done, and a program filled in the numbers."],
+                      "One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.95-prereg-r1. We wrote this text for every possible result before the sum was done, and a program filled in the numbers. What was added later is in the study's log, Entry 4."],
             "disc": {"conflicts_of_interest": INTERESTS, "held_out_brands": "Rum and Canadian whisky are out because AI named only two and three of their brands. Two studies of ours whose publication is held aren't used. The registration lists what we looked at and why it's in or out.",
                      "ai_use": "Anthropic's Claude (Claude Opus 5.6) wrote the rule, the code and this brief. Claude models gave part of the answers in all six studies. " + T.AUTHOR_LINE, "independence": "Self-funded. Third System is independent of the School of Visual Arts."}}
 
@@ -214,7 +216,7 @@ def site(res):
     short = ("Does AI simply name the big brands? Six of our studies set AI answers beside sales, and their figures differ a lot by category. Anybody could pick the one that suits the story, so we put {{sets}} sets of brands together under one rule. "
              + res.says() + " The average link is {{avg}} ({{avg_ci}}), where 1 is the order of sales and 0 is none, and the range for a category we haven't looked at is {{nlow}} to {{nhigh}}, which should hold about nine new categories in ten. " + (res.advice[res.k] + " " if res.k is not None else "") + (f"Without {without(res)} another of our fixed sentences would fit. " if res.other else "")
              + "This is a summary of studies we'd read, it gives no verdict, and it can't say why: " + ("big brands are also more famous, and fame alone would give such a link. " if res.k in (0, 1) else "none of the six studies measured how famous a brand is. ") + "It's one of twelve studies that use answers we already had.")
-    more = " ".join(x for x in (other(res), later(res), "Leaving out one set moves the average between {{out_lo}} and {{out_hi}}.", res.limit, f"This is one of twelve studies that make no new calls. The register lists them all: {T.REGISTER}.") if x)
+    more = " ".join(x for x in (other(res), V26.strip(), later(res), "Leaving out one set moves the average between {{out_lo}} and {{out_hi}}.", res.limit, f"This is one of twelve studies that make no new calls. The register lists them all: {T.REGISTER}.") if x)
     return {"title": "How closely does AI naming follow a brand's size?", "topic": "The link between AI naming and brand size, put together from six of our studies", "found": "Six studies put together: the link of AI naming with brand size averages {{avg}}. The range for a new category is {{nlow}} to {{nhigh}}. No verdict.",
             "ind": ["Airlines", "Banks", "Cars", "Fast food", "Car insurance", "Grocery", "Pharmacies", "Clothing and department stores", "Spirits", "Skincare", "Cosmetics", "Headphones", "Kitchen knives"], "short": short, "table_title": "One summary", "columns": ["Figure", "Result"],
             "caption": "Six of our own studies, May to December 2026. The link is a rank correlation within a category: 1 is the order of size, 0 is no link.",

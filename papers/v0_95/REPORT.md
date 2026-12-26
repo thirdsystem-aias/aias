@@ -20,7 +20,7 @@ Does AI simply name the big brands? Six of our studies set AI answers beside sal
 
 **Leave one set out** and the average runs from 0.42 (without fast food) to 0.48 (without car makes).
 
-**Still open.** One repeat of this sum is still to come: v0.26 with recognition in place of naming, once a correction of that study is public (planned for January 2027).
+**One study with another measure.** v0.26 tested whether AI recognizes a brand, and its published figure was about zero. We used how often AI names the brand, as registered, and that may raise the average. One repeat of this sum is still to come: v0.26 with recognition in place of naming, once a correction of that study is public (planned for January 2027).
 
 ## What to do
 
@@ -68,7 +68,7 @@ Does AI simply name the big brands? Six of our studies set AI answers beside sal
 ## Notes
 
 1. 444 entries from v0.26, v0.40, v0.44, v0.67, v0.72 and v0.73, May to December 2026. The link is a rank correlation within a category. The average and its range take into account that studies and categories differ.
-2. One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.95-prereg-r1. We wrote this text for every possible result before the sum was done, and a program filled in the numbers.
+2. One of twelve studies that make no new AI calls. The register lists all twelve: https://osf.io/ec6wh, folder registers/free_studies_2026-12-25. The rules are at github.com/thirdsystem-aias/aias, tag v0.95-prereg-r1. We wrote this text for every possible result before the sum was done, and a program filled in the numbers. What was added later is in the study's log, Entry 4.
 
 ## Disclosures
 
@@ -80,4 +80,4 @@ Does AI simply name the big brands? Six of our studies set AI answers beside sal
 
 **Independence.** Self-funded. Third System is independent of the School of Visual Arts.
 
-TS-BR-v0.95-r1 · AIAS™ v0.95
+TS-BR-v0.95-r2 · AIAS™ v0.95

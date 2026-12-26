@@ -77,3 +77,30 @@ a7f4b6a41c4410152766c81ea38d4b5eb0b1c6020542a1cee5f0e8cd9e69f574  papers/v0_95/m
 ```
 c985278cc396afc1e909e32744bd528a449076e18068d7906ba2f5451e153d79  papers/v0_95/texts_v0_95.py
 ```
+
+## Entry 4 (after publication, December 25, 2026): what the texts left out
+
+**When and why.** This entry was made at 20:27 US Central on December 25, 2026, after the summary and its texts were public. Another session of the same AI model read the study as an outsider. A second one checked each point against the files. Both knew the result. No figure, no set and no rule is changed.
+
+1. **v0.26 enters with another measure.** That study tested whether AI models recognize a brand, and its published figure was about zero over all 88 brands. This summary uses how often they name the brand. The registration says so, and says that this may raise the average. The paper, the report and the site text only spoke of a repeat to come, and the abstract said that all six studies had set naming beside sales. They now say what was done. Over the four sets of v0.26 the figure with naming is 0.24. Without v0.26 the average is 0.48, as the paper's table already had it.
+2. **Two pharmacy networks are out,** Health Mart and Good Neighbor Pharmacy, because their size was measured in another way. The registration mentions two networks, a script names them, and the paper said nothing. With them the figure for pharmacies is 0.45, as v0.44 published it, in place of 0.52.
+3. **The two intervals.** The fit puts the shift between studies at zero. So the headline interval is wider than that of the sets alone only because it rests on six studies. The paper now says so.
+
+**Checked and left as it was.** The average with one set left out runs from 0.42 (without fast food) to 0.48 (without car makes) in the headline way of pooling, as printed. With the sets alone it runs from 0.41 to 0.47 (without cosmetics).
+
+**No sentence on what the result means is stronger than before.** The report is now TS-BR-v0.95-r2.
+
+**SHA-256 of the files that changed**
+
+```
+b6545bc7b204e1114091da4437587392d4ecc57aea508a77fce2483254b2ebf5  papers/v0_95/texts_v0_95.py
+2066e85db437a1ce144775a9559e8ba6ab72ee35a02f196ac067adc63b4b1cc4  papers/v0_95/v0_95_paper_template.md
+```
+
+## Entry 5 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.95-r3 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `aa03cdfe158a1d2a6d707e9ad0f3d27a628d1a8d7bd6826507360536161faca9`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
