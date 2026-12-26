@@ -35,7 +35,7 @@ git status --short
 )
 ```
 
-**Expect:** `1`; `written: PRE_REGISTRATION_v1_09.md` with its number of words; `1`; `inputs OK: 23 files`; `ALL 68 CHECKS PASSED`; the manifest count; `manifest up to date`; a clean tree. The tests take about two minutes.
+**Expect:** `1`; `written: PRE_REGISTRATION_v1_09.md` with its number of words; `1`; `inputs OK: 23 files`; `ALL 71 CHECKS PASSED`; the manifest count; `manifest up to date`; a clean tree. The tests take about two minutes.
 
 ## 2. Tag, and proof that a push carries this study alone
 
@@ -131,7 +131,7 @@ echo "exit 0"
 )
 ```
 
-**Expect:** the sentences of section 6 with their figures, the second scorer's `SAME`, `exit 0`. A second `score_v1_09.py` answers `REFUSED: a result is on file`. If the second scorer says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published. The run takes about a minute.
+**Expect:** the sentences of section 6 with their figures, the second scorer's `SAME`, `exit 0`. A second `score_v1_09.py` answers `REFUSED: a result is on file`. If the second scorer says `DIFFERENT`, the block ends before the commit: find the reason and write an entry before anything goes out. Whatever came out is published. The first scorer takes about a minute and the second about one more, or a few on a busy machine.
 
 ## 7. The texts wait
 

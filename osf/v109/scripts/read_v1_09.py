@@ -44,14 +44,18 @@ def short_name_counts(alias, text, start):
     if text[start:start + len(alias)] != alias:
         return False
     prev, nxt, hyphen = around(text, start, alias)
+    prev, nxt = prev.lower(), nxt.lower()          # the lists hold in any case: "In Alaska" as well as "in Alaska"
+
+    def on(word, words):
+        return word in [w.strip(EDGE).lower() for w in words]
     if alias == "United":
-        return nxt not in K.AFTER_UNITED
+        return not on(nxt, K.AFTER_UNITED)
     if alias == "American":
-        return not (hyphen or prev in K.BEFORE_AMERICAN or nxt in K.AFTER_AMERICAN)
+        return not (hyphen or on(prev, K.BEFORE_AMERICAN) or on(nxt, K.AFTER_AMERICAN))
     if alias == "Southwest":
-        return not (prev in K.BEFORE_SOUTHWEST or nxt in [w.strip(EDGE) for w in K.AFTER_SOUTHWEST])
+        return not (on(prev, K.BEFORE_SOUTHWEST) or on(nxt, K.AFTER_SOUTHWEST))
     if alias == "Alaska":
-        return prev not in K.BEFORE_ALASKA
+        return not on(prev, K.BEFORE_ALASKA)
     return True
 
 

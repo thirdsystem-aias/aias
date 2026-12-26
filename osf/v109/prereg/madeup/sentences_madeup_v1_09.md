@@ -6,9 +6,9 @@ US airlines, answers of November 2026: the three largest brands on the list hold
 
 US airlines, answers of November 2026: the three most-named brands, whichever they are, got [n]% of the mentions of listed brands. In a draw by share the three largest get [n]%.
 
-US airlines, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, naming rose with size at [n] ([n] to [n] with any one brand, question or model left out).
+US airlines, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at [n] ([n] to [n] with any one brand, question or model left out).
 
-US airlines, answers of November 2026: we took each of the [n] runs of a model as if it were a buyer. Brands that more runs named were also named in more of a run's answers (correlation [n]). One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
+US airlines, answers of November 2026: we took each of the [n] runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is [n]. One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
 
 US banks, answers of November 2026: [its name] is the largest of the [n] brands on our list, with [n]% of their deposits. [n]% of [n] answers named it. An AI that draws its names by share, with as many listed names in each answer as the real answer had, would name it in [n]%. The difference is [n] points ([n] to [n] with any one question or any one model left out).
 
@@ -16,23 +16,23 @@ US banks, answers of November 2026: the three largest brands on the list hold [n
 
 US banks, answers of November 2026: the three most-named brands, whichever they are, got [n]% of the mentions of listed brands. In a draw by share the three largest get [n]%.
 
-US banks, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, naming rose with size at [n] ([n] to [n] with any one brand, question or model left out).
+US banks, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at [n] ([n] to [n] with any one brand, question or model left out).
 
-US banks, answers of November 2026: we took each of the [n] runs of a model as if it were a buyer. Brands that more runs named were also named in more of a run's answers (correlation [n]). One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
+US banks, answers of November 2026: we took each of the [n] runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is [n]. One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
 
 US airlines, answers of December 2026: the three largest brands on the list hold [n]% of its passenger miles. They got [n]% of the mentions of listed brands. A draw by share would give them [n]%. The difference is [n] points ([n] to [n] with any one brand, question or model left out).
 
 US airlines, answers of December 2026: the three most-named brands, whichever they are, got [n]% of the mentions of listed brands. In a draw by share the three largest get [n]%.
 
-US airlines, answers of December 2026: on a scale where 1 is a draw by share and 0 is no regard to size, naming rose with size at [n] ([n] to [n] with any one brand, question or model left out).
+US airlines, answers of December 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at [n] ([n] to [n] with any one brand, question or model left out).
 
-US airlines, answers of December 2026: we took each of the [n] runs of a model as if it were a buyer. Brands that more runs named were also named in more of a run's answers (correlation [n]). One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
+US airlines, answers of December 2026: we took each of the [n] runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is [n]. One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
 
 Over [n] cities, the largest bank on the list was named in [n]% of answers on average. A draw by share would give [n]%. The difference is [n] points on average. It runs from [n] to [n] (middle half [n] to [n]) and is below zero in [n] of [n].
 
 Over the same [n] cities, the three largest got [n]% of the mentions of listed banks on average, and a draw by share would give [n]%. The difference is [n] points on average, from [n] to [n] (middle half [n] to [n]), below zero in [n] of [n].
 
-Over the same [n] cities taken together, naming rose with size at [n] ([n] to [n] with any one of them left out). 1 is a draw by share.
+Over the same [n] cities taken together, the answers stand at [n] on the same scale ([n] to [n] with any one of them left out). 1 is a draw by share.
 
 A bank's fame in the whole country isn't in a city's deposits, so these lines can't say why.
 
@@ -40,7 +40,7 @@ Over [n] groups with rough size figures, the largest brand on the list was named
 
 Over the same [n] groups with rough size figures, the three largest got [n]% of the mentions of listed brands on average, and a draw by share would give [n]%. The difference is [n] points on average, from [n] to [n] (middle half [n] to [n]), below zero in [n] of [n].
 
-Over the same [n] groups with rough size figures taken together, naming rose with size at [n] ([n] to [n] with any one of them left out). 1 is a draw by share.
+Over the same [n] groups with rough size figures taken together, the answers stand at [n] on the same scale ([n] to [n] with any one of them left out). 1 is a draw by share.
 
 These size figures are rough: one state, a whole company, or a list without the market's largest seller. A rough figure alone puts the largest brand under a draw by share, so these lines say nothing about AI.
 

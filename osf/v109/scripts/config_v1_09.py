@@ -28,8 +28,8 @@ AFTER_UNITED = ("States", "Kingdom", "Arab", "Nations")
 BEFORE_AMERICAN = ("North", "South", "Latin", "Central", "Native", "African", "Asian")
 AFTER_AMERICAN = ("carrier", "carriers", "airline", "airlines", "traveler", "travelers", "traveller", "travellers", "flyer", "flyers", "flier", "fliers",
                   "passenger", "passengers", "consumer", "consumers", "customer", "customers", "market", "aviation", "airport", "airports", "city", "cities",
-                  "public", "people", "families", "skies", "company", "companies", "domestic", "Express")
-BEFORE_SOUTHWEST = ("the", "The")
+                  "public", "people", "families", "skies", "company", "companies", "domestic", "Express", "Southwest")
+BEFORE_SOUTHWEST = ("the", "American")
 AFTER_SOUTHWEST = ("region", "states", "US", "U.S.", "United")
 BEFORE_ALASKA = ("to", "in", "from", "of", "across", "within", "throughout", "serving")
 

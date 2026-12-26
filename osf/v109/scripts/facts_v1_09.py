@@ -46,6 +46,7 @@ def facts():
     units = {(r["holder"] if r["holder"] in codes else r["code"]): float(r["holder_share_pct"]) for r in air if (r["holder"] if r["holder"] in codes else r["code"]) == r["code"]}
     banks = {r["HOLDER"]: float(r["share_pct"]) for r in table(I.public("v40_banks")) if r["in_registry"] == "True"}
     f["airlines"] = {"brands": len(units), "list_part_of_market": sum(units.values()) / 100, "largest_part_of_list": max(units.values()) / sum(units.values()), "three_part_of_list": sum(sorted(units.values())[-3:]) / sum(units.values())}
+    f["airlines"]["lead_points"] = sorted(units.values())[-1] - sorted(units.values())[-2]
     f["banks"] = {"brands": len(banks), "list_part_of_market": sum(banks.values()) / 100, "largest_part_of_list": max(banks.values()) / sum(banks.values()), "three_part_of_list": sum(sorted(banks.values())[-3:]) / sum(banks.values())}
     a = [r for r in design("v40_answers") if r["kind"] == "recommendation" and r["condition"] == "S0" and r["slot"] in K.V40_SLOTS]
     for cat in ("airline", "bank"):

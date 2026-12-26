@@ -21,7 +21,7 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 
 A claim goes around, and drafts of our own carry it: AI follows market share and then goes further, so that the leader gets more than its share. Marketing has a name for a pattern of this kind among buyers, double jeopardy. A small brand has fewer buyers, and those buyers also buy it a little less often. If AI treated brands that way, leaders would gain twice.
 
-We tested the claim once. v0.40 asked if the leader's share of AI mentions lies above its market share in US airlines and banks. The registered answer was FALSIFIED. A later entry in that study's log shows that the test couldn't have passed with answers as long as these were. An answer names a brand once at most. With four to six brands in an answer, a leader that is named every single time still holds only a fourth to a sixth of the mentions. So that verdict says little about AI.
+We tested the claim once. v0.40 asked if the leader's share of AI mentions is at least 1.25 times its market share in US airlines and banks. The registered answer was FALSIFIED. A later entry in that study's log shows that the test couldn't have passed with answers as long as these were. An answer names a brand once at most. With four to six brands in an answer, a leader that is named every single time still holds only a fourth to a sixth of the mentions, and in both categories that is under the bar. So that verdict says little about AI.
 
 This study does the plain thing that is left. It counts how often the largest brands are named. Beside each count it sets what arithmetic alone gives: an AI that draws its names by market share, with as many names in each answer as the real answer had. It prints the difference, and it says what else moves that difference (section 7). It can't say why AI names the brands it names.
 
@@ -34,7 +34,7 @@ All the answers are public. The author's AI assistant, which wrote this text and
 - v0.40's published results for airlines and banks: the verdict on the leader, the leader's ratio in both categories, the ceiling in its log, how many brands an answer names on average, in how many answers the largest bank is named, and the table of each brand's share of the mentions;
 - the published results and public tables of v0.44, v0.67, v0.71, v0.72 and v0.73, the summary of v0.95 and the count of v0.93;
 - a first look of ours of December 1, 2026, which isn't published. It took the runs of a model as buyers, on the airline and bank answers of v0.40 and on the eight industries of v0.44. One naming rate for each brand explained 77% to 99% of the pattern, depending on the measure. We give these two figures as that note has them and didn't work them out again;
-- a first plan for this very question, with a test and a verdict. We stopped it on December 25, 2026, before any registration. Made-up answers had shown that its labels wouldn't mean what they say, and section 7 shows the same for this study.
+- a first plan for this very question, with a test and a verdict. We stopped it on December 25, 2026, before any registration, and it was never published. It counted no answer. Made-up answers had shown that its labels wouldn't mean what they say, and section 7 shows the same for this study.
 
 **Not worked out before the lock:** any figure of section 4 on the real answers. The programs ran on made-up answers alone. To write the reader we looked at the names of the columns of each answer file, at the number of its rows, and at which model, question, run, category and city each answer belongs to. We also checked that every place recorded in v0.40's file of mentions points at that name in the answer's text. A program did that and printed two counts, and nobody read a text. No count of the names in any answer was made.
 
@@ -48,7 +48,7 @@ A **group** is a category within a study, with a fixed list of brands. Every bra
 
 | Group | Answers | The list | Size figure, source and date | What the figure measures |
 |---|---|---|---|---|
-| US airlines, answers of November 2026 (v0.40) | 432: 9 models with search off, 16 open questions that ask for a recommendation, three runs | Every US airline with at least 0.5% of domestic passenger miles: 10 brands. Hawaiian counts for Alaska, its owner. Together they fly 97.7% of the miles | Revenue passenger miles on scheduled domestic flights, August 2025 to July 2026. US Bureau of Transportation Statistics, T-100 Domestic Segment. Regional flights count for the brand that sells them | Miles flown by paying passengers. It isn't money, and it isn't the number of customers |
+| US airlines, answers of November 2026 (v0.40) | 432: 9 models with search off, 16 open questions that ask for a recommendation, three runs | Every US airline still flying in November 2026 with at least 0.5% of domestic passenger miles (Spirit closed in May 2026 and isn't on it): 10 brands. Hawaiian counts for Alaska, its owner. Together they fly 97.7% of the miles | Revenue passenger miles on scheduled domestic flights, August 2025 to July 2026. US Bureau of Transportation Statistics, T-100 Domestic Segment. Regional flights count for the brand that sells them | Miles flown by paying passengers. It isn't money, and it isn't the number of customers |
 | US banks, answers of November 2026 (v0.40) | 432, the same design | The 25 bank groups with at least 0.5% of US deposits. Together they hold 64.5% of all deposits | Deposits on June 30, 2026. FDIC, Summary of Deposits | Money held on one day, with companies' money and brokerage accounts in it. It isn't the number of customers. Four of the groups are brokerage and wealth firms |
 | US airlines, answers of December 2026 (answers of v0.73, miles of v0.40) | 60: 3 models with search off, 4 questions that ask for five names, five runs | The 9 airlines of v0.73, each with its own miles, 96.1% of all miles | The same file of passenger miles. Alaska's own miles hold Hawaiian's flights from January 2026 on, as the source reports them | The same. This pairing is new: v0.73 set these answers beside company revenue |
 
@@ -72,9 +72,9 @@ All these figures are as old as their sources, and none was picked to match the 
 
 **Naming.** An answer names a brand when the earlier study's own coding says so. All five studies coded by rules, with no model and no person. For the answers of v0.40 we read its file of mentions with three rules:
 
-1. Discover counts for Capital One, which holds its deposits. v0.40's registration says so, and its own scorer didn't do it.
+1. Discover counts for Capital One, which holds its deposits. v0.40's registration says so, and its own scorer didn't do it. v0.40's file marks "Discover" as a name that is a common word too. Here every row of it counts, with no rule on the words around it.
 2. "TD" alone doesn't count for TD Bank. v0.40's registration says so, its coder counted it, and a public correction of November 30, 2026 records that. The scorer prints how many such rows it passed over.
-3. Short airline names count. v0.40 left out every mention by a short name such as "United" or "Delta", because these are common words too. That loses many namings of the airlines that people call by a short name. Here a short name counts unless the word before or after it shows another sense: "United States", "North American carriers", "to Alaska", "the Southwest region". The word lists are in `config_v1_09.py`. They were written without reading an answer and are tested on made-up sentences. "Delta", "Frontier" and "Breeze" always count. Beside the main count the scorer prints the airline figures of November under the two other readings: full names only, which is v0.40's own count, and every short name.
+3. Short airline names count. v0.40 left out every mention by one of seven short names, because these are common words too: "American", "United", "Delta", "Frontier", "Breeze", "Southwest", "Alaska". That loses many namings of the airlines that people call by a short name. Here such a name counts unless the word right before or right after it, one space away, without its punctuation marks, in capitals or not, is on a list. "United" doesn't count before "States", "Kingdom", "Arab", "Nations". "American" doesn't count after a hyphen, after "North", "South", "Latin", "Central", "Native", "African", "Asian", or before "carrier", "carriers", "airline", "airlines", "traveler", "travelers", "traveller", "travellers", "flyer", "flyers", "flier", "fliers", "passenger", "passengers", "consumer", "consumers", "customer", "customers", "market", "aviation", "airport", "airports", "city", "cities", "public", "people", "families", "skies", "company", "companies", "domestic", "Express", "Southwest". "Southwest" doesn't count after "the", "American", or before "region", "states", "US", "U.S.", "United". "Alaska" doesn't count after "to", "in", "from", "of", "across", "within", "throughout", "serving". The lists were written without reading an answer and are tested on made-up sentences. "Delta", "Frontier" and "Breeze" always count. Beside the main count the scorer prints the airline figures of November under the two other readings: full names only, which is v0.40's own count, and every short name.
 
 **Share.** A brand's share is its part of the total of the brands on the list. Every share in this study is a share within a list. None is a share of the market.
 
@@ -86,10 +86,10 @@ All these figures are as old as their sources, and none was picked to match the 
 2. **The three largest together.** Their part of all mentions of listed brands, beside the by-share AI's, and the difference in points.
 3. **Concentration.** The largest part, the three largest parts together and the sum of the squared parts, three times: of the sales on the list, of the by-share AI's mentions, and of the real mentions, whichever brands hold them.
 4. **The exponent.** One number for the whole list. It is the power of size at which a made-up AI of the same kind would have named brands with the same sum of log sizes as the real answers did. 1 is the by-share AI and 0 is an AI with no regard to size. It is looked for between -1.0 and 4.0.
-5. **The same with something left out.** Figures 1, 2 and 4 again without any one brand, without any one question and without any one model, as the lowest and the highest value.
-6. **How steady the mentions are.** The parts of the mentions in two halves of the questions and in every pair of models: the rank correlation over the brands, and how many points of mentions would have to move.
+5. **The same with something left out.** Figures 2 and 4 again without any one brand, without any one question and without any one model, as the lowest and the highest value. Figure 1 again without any one question and any one model. Without the largest brand it would be a figure about another brand.
+6. **How steady the mentions are.** The parts of the mentions in two halves of the questions (every second one, in the order of their ids) and in every pair of models, as an average over the pairs: the rank correlation over the brands, and how many points of mentions would have to move.
 7. **Names outside the list.** Of all the names that the answers give, the part that falls on no listed brand. The coding of v0.71, v0.72 and v0.73 records such names. The coding of v0.40 and v0.44 looks for listed names alone, so for those groups we can't say.
-8. **Runs as buyers.** Each run of a model is taken as if it were a buyer. Reach is the part of the runs that name the brand at least once. Repeat is the number of a run's answers that name it, on average over the runs that name it. Beside both stands the curve that one naming rate for each brand gives by arithmetic. Printed: the correlation of reach with repeat in the answers and on the curve, the part of the differences between brands that the curve accounts for, and how many brands lie 10% of reach under or over the curve. This needs at least 15 runs with 4 answers each, so it is printed for block A, the spirits and the five industries, and for no city.
+8. **Runs as buyers.** Each run of a model is taken as if it were a buyer. Reach is the part of the runs that name the brand at least once. Repeat is the number of a run's answers that name it, on average over the runs that name it. Beside both stands the curve that one naming rate for each brand gives by arithmetic. Printed: the correlation of reach with repeat in the answers and on the curve, the part of the differences between brands that the curve accounts for, and how many brands lie 10 points of reach or more under or over the curve. That part is one minus the sum of the squared misses of the curve over the sum of the squared differences from the average. It falls below zero where the curve does worse than the average. For reach it is taken over every brand of the list, for repeat and for the correlations over the brands that are named at least once. This needs at least 15 runs with 4 answers each, so it is printed for block A, the spirits and the five industries, and for no city.
 
 **Printed for blocks B and C:** the averages of figures 1 and 2 over the groups, with the lowest value, the quartiles, the highest value and the number of groups below zero; the exponent of all groups taken together, and again with each group left out. No interval is given and nothing is tested. Block B is printed a second time for the cities whose largest bank is surely on the list, and block C by study. Block A has three groups, two of them the same market, so they are printed one by one and never averaged. A block with fewer than 8 groups gets no average.
 
@@ -97,7 +97,7 @@ All these figures are as old as their sources, and none was picked to match the 
 
 **Which brand may be named.** v0.71, v0.72 and v0.73 promise that nobody is told one brand's figure of this kind. We keep that. Figure 1 is printed brand by brand for the airlines and banks of November alone, whose counts v0.40 already published. For every other group we print the three largest together, the concentration, the exponent and the averages, and no brand's own row.
 
-**Not in this study.** Why one brand lies above a draw by share and another below it: how much is written about a brand, or how well people know it. That question belongs to a registered study of ours on what people know about brands, and a re-analysis mustn't answer it first. It would need a registration of its own, with its measures chosen before anybody looks at a difference.
+**Not in this study.** Why one brand lies above a draw by share and another below it: how much is written about a brand, or how well people know it. That question needs a registration of its own, with its measures chosen before anybody looks at a difference.
 
 ## 5. Why there is no verdict
 
@@ -109,7 +109,7 @@ So this study prints figures and the sentences of section 6, which were fixed be
 
 ## 6. What we will say, and what nobody may say
 
-**The sentences.** They are fixed in `score_v1_09.py`, and the one scoring run fills in the figures. No sentence holds a word that a rule picks, such as "more" or "less". Below they stand as the program printed them on made-up answers (`tests/make_files_v1_09.py`, seed 1), with [n] in place of every figure and of the largest brand's name, so that no made-up figure stands beside a real brand.
+**The sentences.** They are fixed in `score_v1_09.py`, and the one scoring run fills in the figures. No sentence holds a word that a rule picks, such as "more" or "less", and none says which way a figure points. Below they stand as the program printed them on made-up answers (`tests/make_files_v1_09.py`, seed 1), with [n] in place of every figure and of the largest brand's name, so that no made-up figure stands beside a real brand.
 
 > US airlines, answers of November 2026: [its name] is the largest of the [n] brands on our list, with [n]% of their passenger miles. [n]% of [n] answers named it. An AI that draws its names by share, with as many listed names in each answer as the real answer had, would name it in [n]%. The difference is [n] points ([n] to [n] with any one question or any one model left out).
 >
@@ -117,9 +117,9 @@ So this study prints figures and the sentences of section 6, which were fixed be
 >
 > US airlines, answers of November 2026: the three most-named brands, whichever they are, got [n]% of the mentions of listed brands. In a draw by share the three largest get [n]%.
 >
-> US airlines, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, naming rose with size at [n] ([n] to [n] with any one brand, question or model left out).
+> US airlines, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at [n] ([n] to [n] with any one brand, question or model left out).
 >
-> US airlines, answers of November 2026: we took each of the [n] runs of a model as if it were a buyer. Brands that more runs named were also named in more of a run's answers (correlation [n]). One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
+> US airlines, answers of November 2026: we took each of the [n] runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is [n]. One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
 >
 > US banks, answers of November 2026: [its name] is the largest of the [n] brands on our list, with [n]% of their deposits. [n]% of [n] answers named it. An AI that draws its names by share, with as many listed names in each answer as the real answer had, would name it in [n]%. The difference is [n] points ([n] to [n] with any one question or any one model left out).
 >
@@ -127,23 +127,23 @@ So this study prints figures and the sentences of section 6, which were fixed be
 >
 > US banks, answers of November 2026: the three most-named brands, whichever they are, got [n]% of the mentions of listed brands. In a draw by share the three largest get [n]%.
 >
-> US banks, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, naming rose with size at [n] ([n] to [n] with any one brand, question or model left out).
+> US banks, answers of November 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at [n] ([n] to [n] with any one brand, question or model left out).
 >
-> US banks, answers of November 2026: we took each of the [n] runs of a model as if it were a buyer. Brands that more runs named were also named in more of a run's answers (correlation [n]). One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
+> US banks, answers of November 2026: we took each of the [n] runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is [n]. One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
 >
 > US airlines, answers of December 2026: the three largest brands on the list hold [n]% of its passenger miles. They got [n]% of the mentions of listed brands. A draw by share would give them [n]%. The difference is [n] points ([n] to [n] with any one brand, question or model left out).
 >
 > US airlines, answers of December 2026: the three most-named brands, whichever they are, got [n]% of the mentions of listed brands. In a draw by share the three largest get [n]%.
 >
-> US airlines, answers of December 2026: on a scale where 1 is a draw by share and 0 is no regard to size, naming rose with size at [n] ([n] to [n] with any one brand, question or model left out).
+> US airlines, answers of December 2026: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at [n] ([n] to [n] with any one brand, question or model left out).
 >
-> US airlines, answers of December 2026: we took each of the [n] runs of a model as if it were a buyer. Brands that more runs named were also named in more of a run's answers (correlation [n]). One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
+> US airlines, answers of December 2026: we took each of the [n] runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is [n]. One naming rate for each brand, with nothing else, gives [n] by arithmetic. It accounts for [n]% of the differences between brands in how many runs name them and for [n]% of the differences in how often a run repeats them.
 >
 > Over [n] cities, the largest bank on the list was named in [n]% of answers on average. A draw by share would give [n]%. The difference is [n] points on average. It runs from [n] to [n] (middle half [n] to [n]) and is below zero in [n] of [n].
 >
 > Over the same [n] cities, the three largest got [n]% of the mentions of listed banks on average, and a draw by share would give [n]%. The difference is [n] points on average, from [n] to [n] (middle half [n] to [n]), below zero in [n] of [n].
 >
-> Over the same [n] cities taken together, naming rose with size at [n] ([n] to [n] with any one of them left out). 1 is a draw by share.
+> Over the same [n] cities taken together, the answers stand at [n] on the same scale ([n] to [n] with any one of them left out). 1 is a draw by share.
 >
 > A bank's fame in the whole country isn't in a city's deposits, so these lines can't say why.
 >
@@ -151,7 +151,7 @@ So this study prints figures and the sentences of section 6, which were fixed be
 >
 > Over the same [n] groups with rough size figures, the three largest got [n]% of the mentions of listed brands on average, and a draw by share would give [n]%. The difference is [n] points on average, from [n] to [n] (middle half [n] to [n]), below zero in [n] of [n].
 >
-> Over the same [n] groups with rough size figures taken together, naming rose with size at [n] ([n] to [n] with any one of them left out). 1 is a draw by share.
+> Over the same [n] groups with rough size figures taken together, the answers stand at [n] on the same scale ([n] to [n] with any one of them left out). 1 is a draw by share.
 >
 > These size figures are rough: one state, a whole company, or a list without the market's largest seller. A rough figure alone puts the largest brand under a draw by share, so these lines say nothing about AI.
 >
@@ -212,7 +212,7 @@ Everything in this section comes from made-up answers (`madeup_v1_09.py`; the re
 | 8 | 89.2% | 11.2% | 12.5% | 32.0% |
 
 
-With one name an answer, the largest airline is named in 21.6% of the answers, which is its share of the list. With four names it is named in 76% of the answers and holds 19.0% of the mentions. With six it holds 15.9%. Nothing leans against it. A brand can be named once in an answer, so the more names an answer has, the flatter the mentions are. Any count of mentions set straight against market share will show the leader "under its share". This is why v0.40's test couldn't pass, and why every figure here stands beside the by-share AI.
+With one name an answer, the largest airline is named in 21.6% of the answers, which is its share of the list. With four names it is named in 76% of the answers and holds 19.0% of the mentions. With six it holds 15.9%. Nothing leans against it. A brand can be named once in an answer, so the more names an answer has, the flatter the mentions are. A count of mentions set straight against market share puts the leader of a by-share AI "under its share" as soon as an answer names two brands. This is why v0.40's test couldn't pass, and why every figure here stands beside the by-share AI.
 
 **Table 2. Runs of a model taken as buyers.**
 
@@ -230,7 +230,7 @@ Made-up AIs, 200 made-up studies a line. A list of 20 made-up brands. Each run o
 | 3 models, 5 runs each, 4 questions (the design of the December answers) | both | 0.80 | 0.89 | 96% | 86% | 9% | 3% |
 
 
-The first line of each design is an AI that has one naming rate for each brand and nothing else: no memory, no loyalty, no buyer. Brands that more runs name are also named in more of a run's answers (0.68, and 0.69 on the curve). The curve accounts for 99.0% of the differences between brands in reach and 99.9% in repeat. So the pattern that looks like double jeopardy is what naming rates give by arithmetic, as our first look found on real answers. When each model has tastes of its own, some brands are named by one model and passed over by the others. Then 29% of the brands lie under the curve, and the curve still accounts for 88% of the differences in reach. What is left over is a difference between models, which our Consistency score already measures. That is why this look is printed beside its curve and carries no law's name.
+The first line of each design is an AI that has one naming rate for each brand and nothing else: no memory, no loyalty, no buyer. Brands that more runs name are also named in more of a run's answers (0.68, and 0.69 on the curve). The curve accounts for 99.0% of the differences between brands in reach and 99.9% in repeat. So the pattern that looks like double jeopardy is what naming rates give by arithmetic. When each model has tastes of its own, some brands are named by one model and passed over by the others. Then 29% of the brands lie under the curve, and the curve still accounts for 88% of the differences in reach. What is left over is a difference between models, which our Consistency score already measures. That is why this look is printed beside its curve and carries no law's name.
 
 **Table 3. The same AI seen through different lists.**
 
@@ -344,13 +344,14 @@ The other lines add cases of the same kinds: questions that pull premium brands 
 
 ## 9. Corrections that touch what this study uses
 
-A package of corrections to earlier studies is planned for about January 4, 2027, and some entries are public already. We went through the program's list of corrections for the six studies this one draws on.
+A package of corrections to earlier studies is planned for about January 4, 2027, and some entries are public already. We went through the program's list of corrections for the seven studies this one draws on: the five whose answers it counts, and v0.93 and v0.95, whose figures it quotes.
 
 | Study | Correction | Public? | What this study does |
 |---|---|---|---|
 | v0.40 | Its coder counted "TD" alone for TD Bank, against its registration | Yes, since November 30, 2026. An addition that says which published values that changes is waiting | A bare "TD" never counts here, and the scorer prints the rows it passed over. This study reads answers with search off, and by the public note no such answer names TD Bank that way alone |
 | v0.40 | Its scorer didn't count Discover for Capital One | Yes, in its log | Discover counts for Capital One here, as registered |
 | v0.40 | Its interest statement left out ties of banks on its list | Waiting | Section 12 uses the current statement. No figure changes |
+| v0.40 | It promised every result with and without each brand that has a tie, and gave only the verdicts for two of them | Waiting | This study makes no such promise. It prints how far a figure moves without any one brand, question or model |
 | v0.40 | Its texts don't say that one closed airline has most of the namings of closed brands | Waiting | That airline isn't on the list of current airlines, so it is in no figure here |
 | v0.40 | "Could not have passed" holds for answers as long as these were, and some of its texts leave the condition out | Waiting, for the next revision of its paper | Section 1 says it with the condition |
 | v0.44 | Its interest statement; one clothing brand ranked on its whole company's sales; a mislabelled range | Waiting | The clothing list isn't used. No figure here changes |
@@ -373,7 +374,7 @@ None of these replaces a file of answers or a size file. The lock pins each of t
 4. A fresh session reproduces the result with the second scorer.
 5. Report and paper, after the corrections of section 9 are public.
 
-**One of a group.** On December 25, 2026 we began a group of studies that make no new calls, and a public register lists them: https://osf.io/ec6wh, folder `registers/free_studies_2026-12-25`. This study was begun that evening, after the register's fourth version, and so was the first plan of section 2 that we stopped. Both get a line in a new version of the register before this text is locked. This study has no rule for a yes, so it adds nothing to the register's count of false yeses. Studies that share answers share their accidents, so this one isn't independent of v0.40, v0.44, v0.71, v0.72, v0.73 or v0.95.
+**One of a group.** On December 25, 2026 we began a group of studies that make no new calls, and a public register lists them: https://osf.io/ec6wh, folder `registers/free_studies_2026-12-25`. This study was begun that evening, after the register's fourth version. It gets a line in a new version of the register before this text is locked, and that line says that a first plan was stopped on the same day before any registration. This study has no rule for a yes, so it adds nothing to the register's count of false yeses. Studies that share answers share their accidents, so this one isn't independent of v0.40, v0.44, v0.71, v0.72, v0.73 or v0.95.
 
 **Stopping rule.** None on results. Anything worked out beyond this text is labeled post hoc.
 
@@ -381,7 +382,7 @@ None of these replaces a file of answers or a size file. The lock pins each of t
 
 1. It describes answers of two months, from a handful of models with search off, to questions that AI models wrote.
 2. Two national markets, one product in cities, and groups whose size figures are rough. It speaks for these groups.
-3. The size figures measure different things: miles, deposits, premiums, store sales, prescriptions, company revenue, liters in one state. None is a count of buyers.
+3. The size figures measure different things: miles, deposits, premiums, store sales, prescriptions, company revenue, liters in one state. None is a count of buyers. The largest airline by miles leads the second by 1.3 points of all miles, so another measure of size could put another airline first.
 4. The answers of November come from nine models, six of them old. The others come from three. Figures aren't comparable across the blocks for that reason too.
 5. The rule for short airline names was written without reading the answers and may misread some. The two other readings are printed.
 6. The by-share AI is given the number of listed names of each real answer. Table 3 shows the small rest that this leaves when the list holds part of a larger market.
@@ -399,7 +400,7 @@ None of these replaces a file of answers or a size file. The lock pins each of t
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects.
 
-**Use of AI tools.** Anthropic's Claude wrote this text, the programs and the tests. Two sessions wrote them, one after the other. The first set the three blocks and wrote first programs that had not run. The second, of Claude Fable 5.2, checked and mended them, replaced the first yardstick by the exact one, and wrote the rest. Claude models gave part of the answers in all five studies. The review of section 10 and its second scorer are still to come, and this paragraph will say what they found.
+**Use of AI tools.** Anthropic's Claude wrote this text, the programs and the tests. Two sessions wrote them, one after the other. The first set the three blocks and wrote first programs that had not run. The second, of Claude Fable 5.2, checked and mended them, replaced the first yardstick by the exact one, and wrote the rest. Claude models gave part of the answers in all five studies. A third session, of Claude Opus 5.6, reviewed them. It wrote a second scorer from this text alone, noted its checksum, and only then opened the first. On one set of made-up answers 1,731 figures were compared. All but 6 agreed, and those differed in one place that this text had left open: whether brands that no answer names count in the part of reach that the curve accounts for. They do, and section 4 now says so. The review also had the word lists, the leave-outs and the bar of v0.40 written out, and two fixed sentences reworded so that they stay true whichever way a figure points. Its list is Entry 1 of `DEVIATIONS.md`.
 
 The author takes responsibility for the publication.
 

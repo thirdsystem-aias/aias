@@ -143,12 +143,12 @@ def sentences(out, figs, by_id):
         s.append(f"{g['label']}: the three most-named brands, whichever they are, got {pct(c['answers']['three'])} of the mentions of listed brands. In a draw by share the three largest get {pct(c['by_share']['three'])}.")
         if f["exponent"] is not None:
             ex = [f["exponent"]] + [x for k in w if w[k]["exponent"] for x in w[k]["exponent"]]
-            s.append(f"{g['label']}: on a scale where 1 is a draw by share and 0 is no regard to size, naming rose with size at {f['exponent']:.2f} "
+            s.append(f"{g['label']}: on a scale where 1 is a draw by share and 0 is no regard to size, these answers stand at {f['exponent']:.2f} "
                      f"({min(ex):.2f} to {max(ex):.2f} with any one brand, question or model left out)." + (" That is the edge of the scale we look at." if f["exponent_at_a_bound"] else ""))
         d = f["runs_as_buyers"]
         if "skipped" not in d and None not in (d["reach_explained_by_the_curve"], d["repeat_explained_by_the_curve"], d["reach_with_repeat"], d["reach_with_repeat_on_the_curve"]):
-            s.append(f"{g['label']}: we took each of the {d['runs']} runs of a model as if it were a buyer. Brands that more runs named were also named in more of a run's answers "
-                     f"(correlation {d['reach_with_repeat']:.2f}). One naming rate for each brand, with nothing else, gives {d['reach_with_repeat_on_the_curve']:.2f} by arithmetic. "
+            s.append(f"{g['label']}: we took each of the {d['runs']} runs of a model as if it were a buyer. The correlation between how many runs name a brand and in how many of its answers such a run names it is "
+                     f"{d['reach_with_repeat']:.2f}. One naming rate for each brand, with nothing else, gives {d['reach_with_repeat_on_the_curve']:.2f} by arithmetic. "
                      f"It accounts for {pct(d['reach_explained_by_the_curve'])} of the differences between brands in how many runs name them and for {pct(d['repeat_explained_by_the_curve'])} "
                      f"of the differences in how often a run repeats them.")
     for b, what, thing, extra in (("B", "cities", "bank", "A bank's fame in the whole country isn't in a city's deposits, so these lines can't say why."),
@@ -164,7 +164,7 @@ def sentences(out, figs, by_id):
                  f"The difference is {pts(t['average'])} points on average, from {pts(t['lowest'])} to {pts(t['highest'])} (middle half {pts(t['quarter'])} to {pts(t['three_quarters'])}), below zero in {t['below_zero']} of {n}.")
         if e["together"] is not None:
             rng = f" ({e['without_each_group'][0]:.2f} to {e['without_each_group'][1]:.2f} with any one of them left out)" if e["without_each_group"] else ""
-            s.append(f"Over the same {n} {what} taken together, naming rose with size at {e['together']:.2f}{rng}. 1 is a draw by share.")
+            s.append(f"Over the same {n} {what} taken together, the answers stand at {e['together']:.2f} on the same scale{rng}. 1 is a draw by share.")
         s.append(extra)
     s.append(C1)
     c = out["context"]

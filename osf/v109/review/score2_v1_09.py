@@ -23,9 +23,9 @@ EXCLUDED_PHARMACY = 'Rx revenue'          # the two networks with another measur
 NOT_BEFORE = {'United': 'States Kingdom Arab Nations',
               'American': 'carrier carriers airline airlines traveler travelers traveller travellers flyer flyers flier fliers '
                           'passenger passengers consumer consumers customer customers market aviation airport airports city cities '
-                          'public people families skies company companies domestic Express',
+                          'public people families skies company companies domestic Express Southwest',
               'Southwest': 'region states US U.S United'}
-NOT_AFTER = {'American': 'North South Latin Central Native African Asian', 'Southwest': 'the The',
+NOT_AFTER = {'American': 'North South Latin Central Native African Asian', 'Southwest': 'the American',
              'Alaska': 'to in from of across within throughout serving'}
 
 
@@ -253,8 +253,8 @@ def short_name_counts(text, start, alias):
     m = re.match(r' ([^ \n]*)', text[start + len(alias):]); after = m.group(1).strip(marks) if m else ''
     m = re.search(r'([^ \n]*) $', text[:start]); before = m.group(1).strip(marks) if m else ''
     if alias == 'American' and text[:start].endswith('-'): return False
-    if after and after in NOT_BEFORE.get(alias, '').split(): return False
-    return not (before and before in NOT_AFTER.get(alias, '').split())
+    if after and after.lower() in NOT_BEFORE.get(alias, '').lower().split(): return False
+    return not (before and before.lower() in NOT_AFTER.get(alias, '').lower().split())
 
 
 def table(t): return list(csv.DictReader(io.StringIO(t.lstrip('\ufeff'))))

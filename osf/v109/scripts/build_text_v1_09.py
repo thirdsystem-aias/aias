@@ -17,7 +17,7 @@ import inputs_v1_09 as I
 import madeup_v1_09 as M
 import score_v1_09 as S
 
-FORMATS = {"int": lambda x: f"{int(x):,}", "p0": M.p0, "p1": M.p1, "pt": M.pt, "pt2": lambda x: f"{(round(x, 2) or 0.0):+.2f}", "f1": lambda x: f"{x:.1f}", "f2": M.f2, None: str}
+FORMATS = {"int": lambda x: f"{int(x):,}", "p0": M.p0, "p1": M.p1, "pt": M.pt, "pt2": lambda x: f"{(round(x, 2) or 0.0):+.2f}", "f1": lambda x: f"{x:.1f}", "f2": M.f2, "words": lambda x: ", ".join(f'"{w}"' for w in x), None: str}
 
 
 KEEP = ("November 2026", "December 2026", "v0.93", "v0.95", "1 is a draw by share and 0 is no regard to size", "1 is a draw by share")
@@ -49,7 +49,7 @@ def data(sentences):
                       "exp_min": min(x["exponent"] for x in rows), "exp_max": max(x["exponent"] for x in rows), "without_the_leader": sum(x["markets_largest_is_listed"] == 0 for x in rows)}
     c = S.context({"v93_counts": I.public("v93_counts"), "v95_result": I.public("v95_result")})
     said = [x for x in Path(sentences).read_text(encoding="utf-8").split("\n\n")[1:] if x.strip()]
-    return {"f": json.loads((K.PREREG / "facts_v1_09.json").read_text()), "k": {n: getattr(K, n) for n in dir(K) if n.isupper()},
+    return {"v": json.loads((K.STUDY / "review" / "blind_comparison_v1_09.json").read_text()), "f": json.loads((K.PREREG / "facts_v1_09.json").read_text()), "k": {n: getattr(K, n) for n in dir(K) if n.isupper()},
             "a": {str(i): {str(x["names_an_answer"]): x for x in d["rows"]} for i, d in enumerate(a["lists"].values())},
             "r": {str(i): x for i, x in enumerate(r["rows"])}, "l": lists, "w": {str(i): dict(w["rows"][n], name=n) for i, (n, _, _) in enumerate(M.WORLDS)},
             "c": {"v93": c["v0.93"], "v95": c["v0.95"]}, "table": M.tables(mu), "sentences": "\n>\n".join("> " + form(x.strip()) for x in said)}
