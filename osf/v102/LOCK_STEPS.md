@@ -175,7 +175,7 @@ nohup caffeinate -i $PY -B $S/acquire_v1_02.py --collect --stage 2 >> $LOGS/coll
 )
 ```
 
-**Expect** at the end of the log: `result: done; 0 calls without an answer`. Run the same block once more if some are left. Google decides how long it takes: hours, by its word, and a day at most for each job. Everything has to be sent within 72 hours of the first question. `result: pause` means that $30 was reached; go on only with the author's word, adding `--approve-past-pause "WHO, WHEN"`. `result: stop` means the money, the 72 hours or five wrong models in a row. **Nothing may raise the $36.**
+**Expect** at the end of the log: `result: done; 0 calls without an answer`. Run the same block once more if some are left. Google decides how long it takes: hours, by its word, and under two days at most for each job. Everything has to be sent within 72 hours of the first question. `result: pause` means that $30 was reached; go on only with the author's word, adding `--approve-past-pause "WHO, WHEN"`. `result: stop` means the money, the 72 hours or five wrong models in a row. **Nothing may raise the $36.**
 
 ## 10. Commit the answers
 
@@ -255,6 +255,8 @@ The journal of the jobs is `osf/v102/data/v102_google_jobs.jsonl`. It holds no q
 | `REFUSED: nobody knows if job NAME reached Google` | Look for NAME on Google's page of batch jobs. If it is there, start the same block again. If it isn't, settle it at 0 |
 | `job NAME ended as JOB_STATE_CANCELLED`, `_EXPIRED` or `_FAILED` | Read on Google's page what the job cost. It can show a day late. Write a dated entry in `DEVIATIONS.md`, with the number of questions left open. Then settle the job, and start the same block again if the 72 hours allow it |
 | `is late and didn't close when cancelled` | Start the same block an hour later |
+| `REFUSED: Google's list can't be read now` | Try again later. Don't settle the job in another way |
+| `a second job of the name NAME; booked at` | Nothing to do for the study: the program cancelled it. Read on Google's page the next day what it cost, and say it in `DEVIATIONS.md` |
 | `its answers don't carry our keys` | Stop. Keep the job's name, write an entry, and have the program looked at. Google keeps the answers for six weeks |
 | `five served IDs in a row are not the requested model` | Stop and write an entry |
 | `Google refused a job (HTTP 429)` | The limit for batch is reached. Nothing was asked. Start the same block later |

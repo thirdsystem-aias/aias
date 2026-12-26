@@ -98,3 +98,20 @@ Before the lock and before any call. By one more session of Claude Opus 5.6, whi
 **Tested** on made-up answers, with Google's own library and a made-up Google behind it, no network and no key (`tests/test_google_batch.py`): the question sent and the answer read are the same as in the live call. It ran every step beside the other two makers, and through lost replies, crashes at every step, late, partial, doubled, failed and expired jobs, and 60 runs with faults drawn by chance (220 more in a longer check). One of those runs showed a fault: a job of one question whose answer was missing made the program stop for good. That is mended, and has its own test. In the end every question ended with one answer and none was sent twice in the same attempt.
 
 **Not tested:** Google itself. The first job of the first step is the first real one.
+
+## Entry 3b (ex ante, 2026-12-25): the separate review of Entry 3
+
+Before the lock and before any call. By another session of Claude Opus 5.6 that hadn't written the route. It read Google's pages again (batch service, its reference, prices, limits), planted faults of its own and mended what they showed.
+
+| What was wrong | Now |
+|---|---|
+| A job was cancelled after 24 hours. Google only aims at 24 and lets a job run for 48, and its pages don't promise that a cancelled job hands back anything. So a job of 25 hours could have been thrown away and paid | Cancelled after 44 hours |
+| If a job showed up in Google's list after a person had settled it at $0, nobody looked for it again. It would have been billed without a line in the count | The list is read at each start and at the end. Such a job is cancelled, booked at its worst case and never read |
+| A job could be settled at $0 while Google's list couldn't be read | Refused until the list can be read |
+| After a crash between two notes on a doubled job, the copy was booked twice | Booked once |
+| If Google called a job done before all its answers were there, the missing ones were asked and paid again | The program looks twice more, over six minutes, before it asks again |
+| The program's notes said that Google says nothing on the order of the answers | Google's reference says that they come in the order of the questions. We match by the key all the same |
+
+**Fewer jobs, or several at once?** Neither helps. The worst case of every open question is set aside under the stop, and that decides how many can be open at a time, in one job or in ten. A lower limit of output would make room, and then the question wouldn't be the one of a live call. The 72 hours stay. If jobs take a day each, the study can end short; that risk is printed in the registration.
+
+**Unchanged:** the questions, the settings, the models, the scoring, the bars, the pause, the stop and the cost. **Not tested:** Google itself. Google's pages don't say what a cancelled or failed job costs, so such a job stays booked at its worst case until a person has read the bill.

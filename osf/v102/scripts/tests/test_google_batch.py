@@ -379,6 +379,46 @@ class Lost(Case):
                 self.assertEqual((len(r.rows()), len(g.J)), (32, 2))      # one empty answer and one fault, asked again once
                 self.assertAlmostEqual(r.led.actual, sum(x["cost_usd"] for x in r.rows()))
 
+    def test_a_job_that_shows_up_after_it_was_settled(self):
+        """Google's list didn't show it, a person settled it at 0, and the questions went out again. The old job is billed all the same: booked, cancelled, never read."""
+        g = Google(self.clock, create=["lost after"], list_after=10 ** 6)
+        self.assertEqual(Run(self.d, g, self.clock).go(self.N), "stop")
+        r = Run(self.d, g, self.clock)
+        r.route.settle(next(iter(r.route.jobs())), 0, "a test, today")
+        r.route.close()
+        r = Run(self.d, g, self.clock)
+        self.assertEqual((r.go(self.N), len(g.J)), ("done", 2))      # still hidden
+        g.list_after = 0
+        r = Run(self.d, g, self.clock)
+        self.assertEqual((r.go(self.N), len(g.J)), ("done", 2))
+        self.once(g, r.rows(), self.N)
+        self.assertGreater(r.led.actual, 30 * EACH)
+        self.assertEqual([e["job"] for e in GB.events(self.d / "jobs.jsonl") if e["event"] == "copy"], ["batches/b000"])
+        again = Run(self.d, g, self.clock)
+        self.assertEqual(again.go(self.N), "done")
+        self.assertAlmostEqual(again.led.actual, r.led.actual)      # booked once
+
+    def test_not_settled_while_the_list_is_closed(self):
+        g = Google(self.clock, create=["lost after"], list_after=10 ** 6)
+        self.assertEqual(Run(self.d, g, self.clock).go(self.N), "stop")
+        r = Run(self.d, g, self.clock)
+        with unittest.mock.patch.object(type(r.route.client.batches), "list", side_effect=httpx.ConnectError("x")), self.assertRaises(SystemExit) as e:
+            r.route.settle(next(iter(r.route.jobs())), 0, "a test, today")
+        self.assertIn("can't be read", str(e.exception))
+        r.route.close()
+
+    def test_crash_between_a_copy_and_its_original(self):
+        g = Google(self.clock, create=["twice"])
+        r = Run(self.d, g, self.clock)
+        note = r.route._note
+        r.route._note = lambda e, *a, **q: (_ for _ in ()).throw(Crash()) if e == "created" else note(e, *a, **q)
+        with self.assertRaises(Crash):
+            r.go(self.N)
+        r = Run(self.d, g, self.clock)
+        self.assertEqual(r.go(self.N), "done")
+        self.once(g, r.rows(), self.N)
+        self.assertAlmostEqual(r.led.actual, 30 * EACH + sum(x["cost_usd"] for x in r.rows()))      # the copy is booked once
+
     def test_a_torn_line_in_the_journal(self):
         g = Google(self.clock)
         (self.d / "jobs.jsonl").write_text('{"event": "sending", "name": "v0-x", "requ')
@@ -398,12 +438,53 @@ class Lost(Case):
 class Faults(Case):
     N = SPECS[:40]
 
+    def test_no_unit_is_cut(self):
+        """At any room under the limit, and beside others who take money at the same moment, a job ends where a unit ends."""
+        from types import SimpleNamespace
+        pend = [(SimpleNamespace(u=i // 24), 1, 0) for i in range(24 * 6)]
+        for room in range(1, 150, 7):
+            for grab in (0, 2, 9):
+                with self.subTest(room=room, grab=grab), tempfile.TemporaryDirectory() as d:
+                    r = Run(d, Google(self.clock), self.clock)
+                    r.route.unit, r.led.cap, r.route.sent_one, r.led.pause_at = (lambda s: s.u), (room + .5) * EACH, True, 1e9
+                    fit = r.led.fit
+
+                    def busy(each, n):
+                        if grab:
+                            r.led.reserved["other"] = grab * EACH
+                        return fit(each, n)
+                    r.led.fit = busy
+                    st, k, token = r.route._size(pend, EACH)
+                    self.assertTrue(st in ("wait", "stop") if room - grab < 24 else st == "ok" and k % 24 == 0 and k, (st, k))
+                    self.assertEqual({t for t in r.led.reserved if t != "other"}, {token} - {None})
+                    r.route.close()
+
+    def test_answers_that_come_a_little_later(self):
+        """Google says done and shows half of the answers; the others are there minutes later. Nothing is asked twice."""
+        g = Google(self.clock)
+        full, looks = g.results, []
+
+        def half(j):
+            looks.append(1)
+            return full(j)[:len(j["q"]) // 2] if len(looks) < 3 else full(j)
+        g.results = half
+        r = Run(self.d, g, self.clock)
+        self.assertEqual((r.go(self.N), len(g.J)), ("done", 1))
+        self.once(g, r.rows(), self.N)
+
+    def test_slow_but_in_time(self):
+        """A job of 40 hours isn't thrown away: Google lets it run for 48."""
+        g = Google(self.clock, hours=40)
+        r = Run(self.d, g, self.clock)
+        self.assertEqual((r.go(self.N), [j["cancelled"] for j in g.J.values()]), ("done", [False]))
+        self.once(g, r.rows(), self.N)
+
     def test_late(self):
         g = Google(self.clock, hours=1000)
         r, t = Run(self.d, g, self.clock), self.clock()
         self.assertEqual(r.go(self.N), "stop")
         self.assertIn("CANCELLED", r.led.halt_reason)
-        self.assertTrue(timedelta(hours=24) <= self.clock() - t < timedelta(hours=24.1))
+        self.assertTrue(timedelta(hours=44) <= self.clock() - t < timedelta(hours=44.1))
         self.assertEqual((len(r.rows()), len(g.J)), (20, 1))      # what Google handed back counts; the others aren't in the file
         self.assertEqual({x["call_id"] for x in r.rows()} & set(GB.events(self.d / "jobs.jsonl")[-1]["not_answered"]), set())
         self.assertAlmostEqual(r.led.actual, sum(x["cost_usd"] for x in r.rows()) + 20 * EACH)
@@ -421,7 +502,7 @@ class Faults(Case):
         self.once(g, r.rows(), self.N)
 
     def test_late_and_stuck(self):
-        g = Google(self.clock, hours=30, stuck=True)
+        g = Google(self.clock, hours=47, stuck=True)
         r = Run(self.d, g, self.clock)
         self.assertEqual((r.go(self.N), r.rows()), ("stop", []))
         self.clock.sleep(6 * 3600)

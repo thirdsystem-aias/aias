@@ -114,11 +114,11 @@ The rules for it are fixed now (`google_batch.py`):
 
 - Jobs are cut from the locked order. The next job goes out once the one before is done. Each job needs room under the limit for its worst case, so we expect one for the first step and two after it, and small extra ones for questions that are sent again.
 - An answer belongs to its question by a key that Google sends back with it. An empty answer is asked for once more. A question that Google couldn't process is sent up to three times in all.
-- A job that is still open 24 hours after it was sent is late. We cancel it, keep the answers that Google hands back, and stop the study. It goes on only after a dated entry, and only inside the 72 hours. If each job took a full day, the repeats wouldn't fit into the 72 hours, and the study could end with too few answers. Google says that most jobs are much quicker.
+- Google aims at 24 hours a job and lets one expire without results after 48. A job that is still open 44 hours after it was sent is late. We cancel it, keep the answers that Google hands back, and stop the study. It goes on only after a dated entry, and only inside the 72 hours. If each job took a full day, the repeats wouldn't fit into the 72 hours, and the study could end with too few answers. Google says that most jobs are much quicker. More jobs at the same time wouldn't help: together they would need the same room under the limit.
 - No question goes to Gemini at the full price in place of a late or lost one. It stays without an answer, and the rule on missing answers applies.
 - For every answer we keep the version of the model that served it, the reason it ended, the job and its place in the job.
 
-The 72 hours count for sending. The last answers can arrive up to a day later.
+The 72 hours count for sending. The last answers can arrive up to two days later.
 
 ## §3 Reading an answer
 
@@ -292,4 +292,4 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 - Aimclear's audit, as told at dev.to/searchless_ai, and Adthena's count, as told at neilpatel.com (both 2026). Read through a tool that summarizes.
 - Raffaelli, C., Bocchi, E., Estes, Z., & Adelman, J. S. (2024). BRAND: Brand recognition and attitude norms database. *Behavior Research Methods, 57*, 17. https://doi.org/10.3758/s13428-024-02525-x. Data: https://doi.org/10.5281/zenodo.15039646 (CC BY 4.0; averages computed by us).
 
-**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entry 3).
+**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entries 3 and 3b).

@@ -5,19 +5,22 @@ collector (`AQ` below). Only the way to Google differs.
 
 What Google says (aistudio.google.com/docs/batch-api, ai.google.dev/api/batch-api, read December 25, 2026): half the standard price; answers aimed at
 within 24 hours; a job that waited or ran for more than 48 hours expires without results; sending the same job twice makes two jobs; every question can
-carry `metadata`, which comes back with its answer; results are kept for six weeks. It says nothing on the order of the answers.
+carry `metadata`, which comes back with its answer; results are kept for six weeks. The answers to questions sent
+inside the job come in the order of the questions. It doesn't say if a cancelled job hands back what was ready, or what a cancelled or failed job costs.
 
 Rules, fixed before the first call:
 1. ONCE. A job gets a name that is used once. The name and its questions are written to the journal, and to the disk, before anything is sent. If the
    program dies or Google's reply is lost, the next step looks the name up in Google's list and takes that job over. If the name isn't there, nothing
    more is sent until a person has looked at Google's page and written down what the job cost (--google-settle). The library's own repeats are off.
+   A job of one of our names that shows up later is cancelled, booked at its worst case and never read; the list is read at each start and at the end.
 2. MONEY. The worst case of every question of a job is set aside before the job is sent. What can't be priced stays booked at its worst case.
-3. LATE. A job that is still open 24 hours after it was sent is cancelled. The answers that Google hands back count. The study stops there, and goes on
-   only after --google-settle, with a dated entry.
+3. LATE. A job that is still open 44 hours after it was sent is cancelled, before Google lets it expire at 48. The answers that Google hands back count.
+   The study stops there, and goes on only after --google-settle, with a dated entry.
 4. PRICE. Nothing here can ask Google at the full price. A question that finds no answer in batch stays without one.
 5. MATCHING. An answer belongs to a question by the key in `metadata`, never by its place. The first answer to a key counts. Others are counted in the
    money and never read. If a job's answers come back without keys, it is left as it is, and the study stops.
-6. ORDER. Jobs are cut from the locked order and go one after the other. With `unit`, a job holds whole units (a product with all its versions).
+6. ORDER. Jobs are cut from the locked order and go one after the other. With `unit`, a job holds whole units (a product with all its versions),
+   and if there's no room for a whole one, none is sent.
 
   python google_batch.py --served MODEL      free: does Google list the model for batch? Asks no question."""
 import fcntl
@@ -29,10 +32,11 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-LATE_HOURS = 24
+LATE_HOURS = 44
 GRACE_HOURS = 1            # for a cancelled job to close
 POLL = 60                  # seconds
 LOOKS = (0, 60, 300, 600)  # seconds before each look for a name in Google's list
+REREAD = (60, 300)         # seconds before each further look at a finished job that has fewer answers than questions
 LEAVE = 5.0                # USD kept free for the other makers' calls while they run
 SMALLEST = 60              # no smaller job than this while others still hold money, unless that is all there is
 MAX_JOB = 500
@@ -144,13 +148,14 @@ class Route:
         for e in events(self.journal):
             n, k = e["name"], e["event"]
             if k == "sending":
-                J[n] = {"state": "sending", "sent": e["utc"], "requests": e["requests"], "reserve": e["reserve_usd"], "each": e["each_usd"], "job": None, "booked": 0.0, "lines_usd": 0.0}
+                J[n] = {"state": "sending", "sent": e["utc"], "requests": e["requests"], "reserve": e["reserve_usd"], "each": e["each_usd"], "job": None, "booked": 0.0, "lines_usd": 0.0, "copies": []}
             elif k == "created":
                 J[n].update(state="open", job=e["job"])
             elif k == "refused":
                 J[n].update(state="refused")
             elif k == "copy":
                 J[n]["booked"] += e["booked_usd"]
+                J[n]["copies"].append(e["job"])
             elif k == "recorded":
                 J[n].update(state="closed" if e["google_said"] in WHOLE else "held", lines_usd=e["lines_usd"], booked=J[n]["booked"] + e["booked_usd"], why=e["google_said"])
             elif k == "settled":
@@ -177,7 +182,31 @@ class Route:
                 sys.exit(f"REFUSED: nobody knows if job {n} reached Google. Look at Google's page, then --google-settle {n} USD 'WHO, WHEN' (0 if it isn't there)")
             if j["state"] == "held":
                 sys.exit(f"REFUSED: job {n} ended as {j['why']}. Write a dated entry, then --google-settle {n} USD 'WHO, WHEN' with what Google billed for it")
+        self.strays()
         return True
+
+    def _copy(self, name, j, b):
+        """A second job of one of our names: booked at its worst case, cancelled, never read."""
+        self._note("copy", name, job=b.name, booked_usd=j["reserve"])
+        self.ledger.settle(None, j["reserve"])
+        if not b.state or b.state.name not in ENDED:
+            self._cancel(b.name)
+        self.log(f"{b.name}: a second job of the name {name}; booked at ${j['reserve']:.2f}, cancelled and never read")
+
+    def strays(self):
+        """Jobs of our names that showed up in Google's list after we had stopped looking for them."""
+        J = self.jobs()
+        if not J:
+            return
+        try:
+            found = [b for b in self.client.batches.list(config={"page_size": 100}) if b.display_name in J]
+        except Exception as e:
+            self.log(f"Google's list can't be read: {type(e).__name__}; look at Google's page for jobs named {self.study}-")
+            return
+        for b in found:
+            j = J[b.display_name]
+            if j["state"] != "sending" and b.name != j["job"] and b.name not in j["copies"]:
+                self._copy(b.display_name, j, b)
 
     def settle(self, name, usd, who):
         """A person's word on a job that Google didn't finish or that nobody can find: what it cost in all. It also allows the study to go on."""
@@ -186,6 +215,8 @@ class Route:
             sys.exit("REFUSED: name of a job, its bill in USD, and WHO, WHEN")
         if j["state"] == "sending" and self._find(name, j):
             sys.exit(f"Job {name} is at Google after all, and is taken over. Start the collection again; there's nothing to settle")
+        if j["state"] == "sending" and not self.list_read:
+            sys.exit("REFUSED: Google's list can't be read now, so nobody can say that the job isn't there. Try again later")
         if j["state"] not in ("sending", "held"):
             sys.exit(f"REFUSED: job {name} is {j['state']}")
         self._note("settled", name, bill_usd=usd, note=who)
@@ -194,20 +225,20 @@ class Route:
 
     def _find(self, name, j):
         """Looks for the name in Google's list. The earliest job of that name is ours; copies are cancelled, booked and never read."""
+        self.list_read = False
         for wait in LOOKS:
             if wait:
                 self.sleep(wait)
             try:
-                hits = [b for b in self.client.batches.list(config={"page_size": 100}) if b.display_name == name]
+                hits = [b for b in self.client.batches.list(config={"page_size": 100}) if b.display_name == name and b.name not in j["copies"]]
+                self.list_read = True
             except Exception as e:
                 self.log(f"Google's list can't be read: {type(e).__name__}")
                 continue
             if hits:
                 hits.sort(key=lambda b: (str(b.create_time), b.name))
                 for b in hits[1:]:
-                    self._note("copy", name, job=b.name, booked_usd=j["reserve"])
-                    self.ledger.settle(None, j["reserve"])
-                    self._cancel(b.name)
+                    self._copy(name, j, b)
                 self._note("created", name, job=hits[0].name, found_by_name=True)
                 return hits[0].name
         return None
@@ -227,10 +258,19 @@ class Route:
         if others and not L.halted and k < min(n, SMALLEST):
             return "wait", 0, None
         k = min(n, k) if k > 0 else n
-        if self.unit and k < len(pending):
-            u = [self.unit(s) for s, _, _ in pending[:k + 1]]
-            k = next((i for i in range(k, 0, -1) if u[i] != u[i - 1]), 0) or k
-        return L.fit(each, k)
+        if not self.unit:
+            return L.fit(each, k)
+        u = [self.unit(s) for s, _, _ in pending] + [None]
+        whole = lambda k: next((i for i in range(k, 0, -1) if u[i] != u[i - 1]), 0)      # noqa: E731
+        k = whole(k) or k
+        while True:
+            st, got, token = L.fit(each, k)
+            if st != "ok" or whole(got) == got:
+                return st, got, token
+            L.settle(token, 0.0)      # the room ends inside a unit: only the whole ones before it
+            k = whole(got)
+            if not k:
+                return ("wait", 0, None) if L.reserved else (self._stop("less room under the limit than one whole unit needs"), 0, None)
 
     def _send(self, chunk, each, token):
         """-> (name, job) | ("refused", HTTP code) | ("unknown", name)"""
@@ -285,6 +325,14 @@ class Route:
         if b is None:
             return self._stop(f"job {name} is late and didn't close when cancelled; the next start reads it"), []
         state, whole, each = b.state.name, b.state.name in WHOLE, j["each"]
+        for wait in REREAD if whole else ():      # done, but not all answers there yet: look again before anything is asked twice
+            if b.dest and (b.dest.file_name or len(b.dest.inlined_responses or []) >= len(j["requests"])):
+                break
+            self.sleep(wait)
+            try:
+                b = self.client.batches.get(name=j["job"])
+            except Exception as e:
+                self.log(f"{j['job']}: can't be read ({type(e).__name__})")
         got, booked, keys = {}, 0.0, {r["key"] for r in j["requests"]}
         lines = (b.dest.inlined_responses if b.dest else None) or []
         if (b.dest and b.dest.file_name) or (lines and not any((x.metadata or {}).get("key") for x in lines)):
@@ -377,6 +425,7 @@ class Route:
             if st != "ok":
                 return st
             pending = retry + pending[k:]
+        self.strays()
         return "done"
 
 
