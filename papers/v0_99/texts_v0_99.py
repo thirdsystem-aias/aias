@@ -10,11 +10,15 @@ from values_v0_99 import K, S, STOPS, advice
 LIMIT = S.LIMIT
 P_LIMIT = ("The words are searches on Amazon by US shoppers, from a public file that Amazon put together, and nobody in it asked an AI. The study does not show what people type into an AI, that any set of questions is the true one, or that being named sells anything.")
 
-TITLE = {
-    "yes": "Our questions bring up brands in roughly the same order as the words shoppers typed into Amazon",
-    "no": "Our questions don't stand in for the words shoppers typed into Amazon",
-    "cant": "Do our questions stand in for the words shoppers typed into Amazon? We can't tell",
-    "few": "Do our questions stand in for the words shoppers typed into Amazon? Too few answers to say"}
+ASK = "Do our questions find the same brands as what shoppers type into Amazon?"
+TITLE = {k: ASK for k in ("yes", "no", "cant", "few")}
+LINE = {      # the line under the title of the report
+    "yes": "Roughly, yes. The order agrees at {{order}}, where 1 is the same.",
+    "no_order": "No. The brands come in an order that's too different ({{order}}, where 1 is the same).",
+    "no_move": "No. The typical brand's share moves by {{move}} points.",
+    "no_both": "No. The order is too different, and the typical brand's share moves by {{move}} points.",
+    "cant": "We can't tell. The order agrees at {{order}}, and it could be {{order_lo}} to {{order_hi}}.",
+    "few": "We can't say. Too few categories had enough answers."}
 
 FOUND = {      # at most 160 characters
     "yes": "Our questions and the words shoppers typed into Amazon bring up brands in roughly the same order ({{order}}, where 1 is the same).",
@@ -34,18 +38,6 @@ def pick(d, res):
 
 
 LEFT = " Left out for lack of answers: {{lost_names}}."
-ASK = "{gave} three AI models {{n_people}} searches that US shoppers typed into Amazon's search box, and 24 questions of our own in each of the same {{n_asked}} categories. "
-
-
-def standfirst(res):
-    ASK_ = ASK.replace("{gave}", "We set out to give" if res.lost else "We gave")
-    return pick({
-        "yes": ASK_ + "The brands came in roughly the same order, and the typical brand's share moved by 15 points or less. That holds for these categories, and it says nothing about what people ask an AI.",
-        "no_order": ASK_ + "The brands didn't come in an order that's close enough. The words come from Amazon, and nobody who typed them was asking an AI.",
-        "no_move": ASK_ + "The brands' shares were too far apart. The words come from Amazon, and nobody who typed them was asking an AI.",
-        "no_both": ASK_ + "The order of the brands wasn't close enough, and their shares were too far apart. The words come from Amazon, and nobody who typed them was asking an AI.",
-        "cant": ASK_ + "The figures fit lists that agree roughly and lists that don't, so we can't tell. The words come from Amazon, and nobody who typed them was asking an AI.",
-        "few": ASK_ + "Too few categories had enough answers from all three models, so the study gives no result."}, res) + (LEFT if res.lost and res.key != "few" else "")
 
 
 NO = "That doesn't show that either list is wrong. A search often names one item, and our questions ask about brands of the whole category."
@@ -80,7 +72,7 @@ def todo(res):
 
 def cant_show(res):
     a, b = re.split(r"(?<=[.?!]) (?=The study)", LIMIT)
-    t = ["**What people ask an AI.** " + a + " " + b, "**How often a thing is searched for.** Amazon chose the searches and left out the easy ones. Different searches may come from the same person."]
+    t = ["**Amazon searches only.** " + a + " " + b, "**How often a thing is searched for.** Amazon chose the searches and left out the easy ones. Different searches may come from the same person."]
     if res.key in STOPS:
         t.append("**The question stays open.** This ending says nothing for or against our questions.")
     else:

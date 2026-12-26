@@ -17,7 +17,7 @@
 5. *Missing categories.* If some are left out, the texts name them and say that the questions were to be asked in all of them.
 6. *One sentence more in the paper's Declarations:* the group of the author's employer has also invested in, or works with, makers of the models. The registration points to v0.80's for that.
 
-**Advice.** The report prints the registered sentences for a brand manager and on our own use, word for word, with the one to take away in bold. It adds that "shoppers' words" are the searches on Amazon, and which questions our own use is about. The site entry repeats the row. A program reads the sentences from the registration, and a test compares the two. After too few answers it says that there's no advice.
+**Advice.** The report prints the registered sentences for a brand manager and on our own use, word for word. It adds that "shoppers' words" are the searches on Amazon, and which questions our own use is about. The site entry repeats the row. A program reads the sentences from the registration, and a test compares the two. After too few answers it says that there's no advice.
 
 **What can still change.** v0.80's score fixes the brands and whether there are six or eight categories. The texts count categories, searches and calls from the study's own files, and they were tested with both sizes.
 
@@ -25,23 +25,26 @@
 
 **After Entry 2b.** The study doesn't ask the 52 further searches any more, so the paper doesn't speak of them. It prints the typical move between kinds of question beside the one between repeats, with the three registered weaknesses, and says that Gemini was asked by single calls, as in v0.80.
 
+**The plain report.** Later on December 25, 2026, still before the lock and before any answer, the report was rewritten in plain words: a first page that can be read alone, a second page with the limits and a box with every figure, and a table. The titles are plainer too, in the report and on the site. The registered sentences are in the box word for word, and the registered advice stands on page 1. No figure, rule or label changed, and the paper's words are the same.
+
 **Changes later.** Before the score, a correction is a dated entry like this one, with new sums. After the score only layout, grammar, dates and links may change, and a sentence on something that happened during the calls goes into the paper's section on the order of events from such an entry. The report and the site entry appear with the paper or after it, because §8 allows no early use.
 
 **SHA-256 of the files**
 
 ```
 7a2046e5fe5c40606bfe1bbbbce457c901a392a3028fed58e289156b5610180a  papers/v0_99/values_v0_99.py
-1deb514c72e4e6dcaea3e992e4f6ce003da850ceed70693628d5a5ac22cbe642  papers/v0_99/texts_v0_99.py
+e63ee098068b9cf1577881a2fbc91d1ec88dbe81f1fa5b94de3e9f42c39892df  papers/v0_99/texts_v0_99.py
 76f10e253e1f1d523a999375a60a1e040232f182192d088c464a2dd462f76a49  papers/v0_99/fill_v0_99.py
 1d2b07efdd14ba7471e59de0d75fcb643b55203d98cdf7925558f028397c3d7c  papers/v0_99/v0_99_paper_template.md
 0825c434572f5c782e97ebf49da950d9cfd34e26bb7e0b5a3bca5a37c8c127a0  papers/v0_99/tables_as_tabular.lua
-4be223712f0337b4beb55c5469ef3e4fc7da5aaa117fb1711904394ba3cb6d94  papers/v0_99/make_texts_v0_99.sh
+aa7bd0fb595d7a8cf0106b5f663ac3afadfc6ad783ae8c9b072c6925fdbdaf28  papers/v0_99/make_texts_v0_99.sh
 ef7b93c56a5b4500b2589d1cb7d5c1b80dc474ddefbd6595d1314c7e14f9d0f0  papers/v0_99/madeup_v0_99.py
-ae23d6166a674ed2418b118d2ab797831dca0b36bbdc389d1c675965d58ca75f  papers/v0_99/test_texts_v0_99.py
-22612898908ea409b00168ed2a567285e3665f69a8904cd69c623257ba4d0f47  reports/build_brief_v0_99.py
+9df21b4c656a4d5eb8693be8212c123e995367c53d36a57e9e985dd131efb75a  papers/v0_99/test_texts_v0_99.py
+45c5937c2b7717664073687e530849f644880e363a20b3a5d43ef695d0091645  reports/build_brief_v0_99.py
 f2374e750eba895e3af7e07c1d708818fc8daad18d72a942eea4323f4d16dfcc  scripts/build_charts_v0_99.py
 bf35aa1aab2e2a15d3cedf7aee1a943b4aae9840e7d74c57ed7ef966c4c30e1d  scripts/build_paper_v0_99.py
 916c2d42e8fa65751f1413f2e6041f5977313441fc672ae813cf8e437cf3dd86  scripts/site_v0_99.py
+5fafe5943feacd7f4e1682a5b18b9b6149adb45ceea9a6ab6fe4e5bbf967d862  reports/plain/plain_ending.py
 ```
 
 **Effect on the questions, the rules, the labels and the scorers:** none.

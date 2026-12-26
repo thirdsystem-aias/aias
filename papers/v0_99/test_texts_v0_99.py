@@ -66,14 +66,14 @@ for name, (want, *_) in Q.WORLDS.items():
             check(res.val["lost_names"] in s or res.key == "few", f"{name}: {x} doesn't name the lost categories")
     title = t["SITE_PAGE.md"].split("# ", 1)[1].split(" AIAS")[0]
     check("Amazon" in title and "Amazon" in json.loads((out / "site_entries.json").read_text())["plain.json"]["v0.99"]["found"], f"{name}: the title or the short line doesn't name Amazon")
-    do = t["REPORT.md"].split("## What it tells you")[1].split("## ")[0]
+    do = t["REPORT.md"].split("## What to do on Monday")[1].split("## ")[0]
     if res.key in WORDS:
         check(WORDS[res.key] in t["PAPER.md"] and SITE[res.key] in t["SITE_PAGE.md"], f"{name}: the label is missing")
         check(flat(" ".join(T.todo(res)).replace("**", "")) in t["SITE_PAGE.md"], f"{name}: the site lacks the advice")
         check(not [w for k, w in WORDS.items() if k != res.key and w in t["PAPER.md"]], f"{name}: another ending's label")
         check(all(flat(y) in s for y in res.beside() for s in t.values()), f"{name}: the second or third question")
         a = V.advice({"yes": "Yes", "no": "No", "cant": "Can't tell"}[res.key])
-        check(do.count("**") == 2 and flat(do.replace("- ", "").replace("**", "").replace('"Shoppers\' words" are the searches on Amazon.', "").replace("What we do with our 24 questions a category: ", "")).strip() == flat(" ".join(a)) and all(flat(x).replace('"', "")[1:] in flat(V.REG.replace("*", "")) for x in a), f"{name}: the advice isn't the registered one")
+        check(flat(do.replace("- ", "").replace("**", "").replace('"Shoppers\' words" are the searches on Amazon.', "").replace("What we do with our 24 questions a category: ", "")).strip() == flat(" ".join(a)) and all(flat(x).replace('"', "")[1:] in flat(V.REG.replace("*", "")) for x in a), f"{name}: the advice isn't the registered one")
     else:
         check("No result" in t["SITE_PAGE.md"] and "stays open" in t["REPORT.md"] and "No advice" in do, f"{name}: a stop has to say that there's no result")
     check(json.loads((out / "provenance.json").read_text())["made_up"], f"{name}: provenance")
