@@ -1,0 +1,152 @@
+{
+ "note": "Public branches of github.com/thirdsystem-aias/aias. The same files are in the OSF project ec6wh, in the folder of each study.",
+ "files": {
+  "v40_airlines": {
+   "branch": "v0.40",
+   "commit": "9c240a620a5a9bd8817f9622436988065be42e18",
+   "path": "osf/v40/registries/out/airlines_current.csv",
+   "sha256": "cac2b51d90b61777ba13f1bd38a98e6e4604c2408825f904202c6b7581f05281",
+   "bytes": 1486
+  },
+  "v40_answers": {
+   "branch": "v0.40-paper-r2",
+   "commit": "1bcb03d248a03b2d3dbec5393d54e3dcd7d281bc",
+   "path": "osf/v40/data/v40_coded_answers.csv",
+   "sha256": "cd5bd02643ee788064a8dca80b94df849643bcf5d3a6a75739aa6c21ca9a9468",
+   "bytes": 228966
+  },
+  "v40_banks": {
+   "branch": "v0.40",
+   "commit": "9c240a620a5a9bd8817f9622436988065be42e18",
+   "path": "osf/v40/registries/out/banks_current.csv",
+   "sha256": "d0ff94d024776458cee37ae09a6d89b583e0cdcec659b8854b78e59301752fa2",
+   "bytes": 2750
+  },
+  "v40_mentions": {
+   "branch": "v0.40-paper-r2",
+   "commit": "1bcb03d248a03b2d3dbec5393d54e3dcd7d281bc",
+   "path": "osf/v40/data/v40_mentions.csv",
+   "sha256": "0a83b397fa00401cef70570a35e3c443e318e52213752a261f79ac5de14dfffe",
+   "bytes": 2707979
+  },
+  "v40_probes": {
+   "branch": "v0.40",
+   "commit": "9c240a620a5a9bd8817f9622436988065be42e18",
+   "path": "osf/v40/prereg/probes_v0_40.json",
+   "sha256": "be66270135ee9101fe9fecef6552b1160a17dc1e0cfae42082e673744be9b306",
+   "bytes": 38190
+  },
+  "v40_raw": {
+   "branch": "v0.40-paper-r2",
+   "commit": "1bcb03d248a03b2d3dbec5393d54e3dcd7d281bc",
+   "path": "osf/v40/data/v40_raw.jsonl",
+   "sha256": "c43535e3d9f67e2686ea5d3b41f25e7bdc7bc4f980a350d51d06137c4f2d947f",
+   "bytes": 8336487
+  },
+  "v44_GRO": {
+   "branch": "v0.44",
+   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "path": "osf/v44/registries/gro_grocery_chains.csv",
+   "sha256": "377544a5d6bcd813d7744edb12d1e15ee52f059df26bf55b4629f0921487b78a",
+   "bytes": 7795
+  },
+  "v44_INS": {
+   "branch": "v0.44",
+   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "path": "osf/v44/registries/ins_car_insurance.csv",
+   "sha256": "8ec67b1ac67248ca9e393ec648b4f827fd0d66b79c25d89473a06e9f787682ef",
+   "bytes": 11659
+  },
+  "v44_PHA": {
+   "branch": "v0.44",
+   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "path": "osf/v44/registries/pha_pharmacies.csv",
+   "sha256": "1650ecdba3127318cb2716eddef60f014951407bbe9016c728c0b18633b5b2e3",
+   "bytes": 8995
+  },
+  "v44_phase_b": {
+   "branch": "v0.44",
+   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "path": "osf/v44/data/coded/v44_phase_b.csv",
+   "sha256": "8df7d49b7d36e141aaff352a181937820346e91bc06b3647b7de3e91a9307519",
+   "bytes": 681229
+  },
+  "v44_probes": {
+   "branch": "v0.44",
+   "commit": "9a9048914e70bd2b57806e04e842e312af2bb7ce",
+   "path": "osf/v44/prereg/probes_v0_44.jsonl",
+   "sha256": "107d9401c18d9ee00ee4d5d717642aaeac7eb812ce843ff559947fe8525c2bb6",
+   "bytes": 84060
+  },
+  "v71_cities": {
+   "branch": "v0.71",
+   "commit": "672d11364b19c295e5a1913a6102aaa1acd2d5d9",
+   "path": "osf/v71/prereg/cities_v0_71.csv",
+   "sha256": "1833fc8073a525990119007c10ddcf90aa2c8df55298bd3cf6c2eded312cf343",
+   "bytes": 3414
+  },
+  "v71_coded": {
+   "branch": "v0.71",
+   "commit": "672d11364b19c295e5a1913a6102aaa1acd2d5d9",
+   "path": "osf/v71/data/v71_coded.csv",
+   "sha256": "58712b26bbe0c8559d81ecd8ad96d52c88a069e70b0749e56c7034c24a00d2e6",
+   "bytes": 173291
+  },
+  "v71_pairs": {
+   "branch": "v0.71",
+   "commit": "672d11364b19c295e5a1913a6102aaa1acd2d5d9",
+   "path": "osf/v71/prereg/pairs_v0_71.csv",
+   "sha256": "859c869024904d3d9cdc2fa65c67371d7aaa4114b8e1600af315551fbefce694",
+   "bytes": 193149
+  },
+  "v71_probes": {
+   "branch": "v0.71",
+   "commit": "672d11364b19c295e5a1913a6102aaa1acd2d5d9",
+   "path": "osf/v71/prereg/probes_v0_71.jsonl",
+   "sha256": "b1753075a147b324f693fdd6b63237be41eeef8e6fc84831e4a25c80893c1c69",
+   "bytes": 43358
+  },
+  "v72_brands": {
+   "branch": "v0.72",
+   "commit": "86bb88b2e43a33a5a54cf6d63e5c9a0b56917dce",
+   "path": "osf/v72/prereg/brands_v0_72.csv",
+   "sha256": "1626324abb777898d2e92aa644564ee4a9beedcbcb59af3a731c63d283a67280",
+   "bytes": 17709
+  },
+  "v72_coded": {
+   "branch": "v0.72",
+   "commit": "86bb88b2e43a33a5a54cf6d63e5c9a0b56917dce",
+   "path": "osf/v72/data/v72_coded.csv",
+   "sha256": "139c82bba5a256285894b54fd8ace5336455c4001cec45d7d997e19730cfc47d",
+   "bytes": 85691
+  },
+  "v72_probes": {
+   "branch": "v0.72",
+   "commit": "86bb88b2e43a33a5a54cf6d63e5c9a0b56917dce",
+   "path": "osf/v72/prereg/probes_v0_72.jsonl",
+   "sha256": "6e901c1fc168d63ff8481437aa983ca76ac9902863328b79acdd98c9647c8049",
+   "bytes": 8308
+  },
+  "v73_brands": {
+   "branch": "v0.73",
+   "commit": "0a5fca3d70c9e1f93abeece16da06dd870a3643b",
+   "path": "osf/v73/prereg/brands_v0_73.csv",
+   "sha256": "2d29b8437abd85a3e26ec30cdbeba2fa332db48ded6edaaf11231ab194b360f5",
+   "bytes": 15931
+  },
+  "v73_coded": {
+   "branch": "v0.73",
+   "commit": "0a5fca3d70c9e1f93abeece16da06dd870a3643b",
+   "path": "osf/v73/data/v73_coded.csv",
+   "sha256": "97b452037ba54313e81c19dfde52330f488cce0b87d51549f86ac281d78f036b",
+   "bytes": 109322
+  },
+  "v73_probes": {
+   "branch": "v0.73",
+   "commit": "0a5fca3d70c9e1f93abeece16da06dd870a3643b",
+   "path": "osf/v73/prereg/probes_v0_73.jsonl",
+   "sha256": "d4da1e6c21d1fa1b93d68b6dd02e1b1456fef16b096165e5bb171f0c76b5ea2d",
+   "bytes": 9384
+  }
+ }
+}
