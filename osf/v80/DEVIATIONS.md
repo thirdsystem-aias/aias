@@ -340,3 +340,15 @@ The plan says that the coded answers and the joined spellings are on GitHub befo
 **What we change.** In the sheets of later studies the score can't start when the push before it has failed.
 
 **Effect on the verdicts:** none. The score ran once, on the files of that commit.
+
+## Entry 15 (after the score and before the release, December 26, 2026): one column of the site's data file
+
+The file of all brands that the website offers has a column on ties with the corporate group that employs the author. It was built to repeat the registered table, with the names of the companies and the years. The website doesn't name companies of that group, so the site's file now says what kind of tie it is (an agency, or supply, sale or joint work) and points to section 8 of the registration. The table with the names and years, `data/table_v0_80.csv`, is unchanged here and on OSF.
+
+**SHA-256 of the changed program.** It takes the place of its sum in Entry 12.
+
+```
+79b28d2edbb03c053a3b4cedd0f75b377e11f1a548f3a03486af53cb830d3905  site:scripts/ranking/build_data.py
+```
+
+**Effect on the verdicts, the shares and the marks:** none.
