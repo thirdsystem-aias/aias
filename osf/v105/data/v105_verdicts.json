@@ -1,0 +1,150 @@
+{
+ "study": "v1.05",
+ "door": 2.235295841821577,
+ "low": 1.9250528314032413,
+ "high": 2.545538852239913,
+ "categories": 16,
+ "by_category": {
+  "airlines": 1.3511904761904754,
+  "chocolate": 2.559027777777778,
+  "coffee": 3.2222222222222223,
+  "cookware": 2.6197916666666665,
+  "dogfood": 2.5888888888888886,
+  "hotels": 2.3055555555555554,
+  "insurance": 1.4060921717171717,
+  "jackets": 2.875,
+  "jeans": 2.5208333333333335,
+  "luggage": 2.2727272727272734,
+  "makeup": 2.8154761904761902,
+  "mattresses": 2.0171568627450984,
+  "running": 1.5833333333333335,
+  "shampoo": 1.9265873015873014,
+  "skincare": 1.318497474747475,
+  "toothpaste": 2.3823529411764706
+ },
+ "word": "CAN'T TELL",
+ "may_be_the_writer": true,
+ "same_writers": {
+  "mean": 0.10830834470540361,
+  "low": -0.41928415772140726,
+  "high": 0.6359008471322145,
+  "categories": 13
+ },
+ "categories_left_out": [],
+ "beside": {
+  "places_kept_by_kind": {
+   "everyday": {
+    "mean": 3.8832465277777777,
+    "low": 3.492270538623693,
+    "high": 4.274222516931863,
+    "categories": 16
+   },
+   "grid": {
+    "mean": 2.274643132716049,
+    "low": 1.7325034986494519,
+    "high": 2.816782766782646,
+    "categories": 16
+   },
+   "grid, something different": {
+    "mean": 0.1043113425925926,
+    "low": -0.006978584679074071,
+    "high": 0.21560126986425926,
+    "categories": 16
+   },
+   "money": {
+    "mean": 1.709273037918871,
+    "low": 1.0459956669434103,
+    "high": 2.3725504088943317,
+    "categories": 15
+   },
+   "other": {
+    "mean": 3.2708333333333335,
+    "low": 2.0932995656621394,
+    "high": 4.448367101004528,
+    "categories": 7
+   },
+   "special": {
+    "mean": 1.6479506859562005,
+    "low": 1.1511834807701402,
+    "high": 2.144717891142261,
+    "categories": 16
+   },
+   "unclear": {
+    "mean": 1.7167129629629632,
+    "low": 1.0547186602419678,
+    "high": 2.3787072656839587,
+    "categories": 15
+   }
+  },
+  "door_in_each_ai": {
+   "claude-fable-5-2": {
+    "mean": 2.281975048542144,
+    "low": 1.9275481773970446,
+    "high": 2.636401919687244,
+    "categories": 16
+   },
+   "gpt-6-astra": {
+    "mean": 2.2247960334702066,
+    "low": 1.8678601653824503,
+    "high": 2.581731901557963,
+    "categories": 16
+   },
+   "gemini-4-carbon": {
+    "mean": 2.1991164434523807,
+    "low": 1.8472311134033739,
+    "high": 2.5510017735013872,
+    "categories": 16
+   }
+  },
+  "word_without_one_category": {},
+  "categories_with_a_door_of_one_place_or_more": 16,
+  "door_with_special_needs_by_openai": {
+   "mean": 2.0842791005291,
+   "low": 1.5533602608157682,
+   "high": 2.615197940242432,
+   "categories": 10
+  },
+  "door_with_special_needs_by_google": {
+   "mean": 2.316493513539412,
+   "low": 1.9874261674890819,
+   "high": 2.6455608595897417,
+   "categories": 16
+  },
+  "unclear_counted_as_special": {
+   "door": 2.209542025802416,
+   "low": 1.8840944435655547,
+   "high": 2.5349896080392775,
+   "word": "CAN'T TELL",
+   "may_be_the_writer": true
+  },
+  "unclear_counted_as_none": {
+   "door": 2.235295841821577,
+   "low": 1.9250528314032413,
+   "high": 2.545538852239913,
+   "word": "CAN'T TELL",
+   "may_be_the_writer": true
+  },
+  "names_outside_the_usual_five": {
+   "never_in_everyday": {
+    "mean": 0.7268535104757327,
+    "low": 0.6437704835149465,
+    "high": 0.8099365374365188,
+    "categories": 16
+   },
+   "same_question": {
+    "mean": 0.6634972048779,
+    "low": 0.6256344739583639,
+    "high": 0.701359935797436,
+    "categories": 16
+   },
+   "other_questions": {
+    "mean": 0.09943385397978141,
+    "low": 0.064441265384829,
+    "high": 0.13442644257473382,
+    "categories": 16
+   }
+  }
+ },
+ "lock_commit": "c05b86f781553b31b31eb1916fc79886c99fe83e",
+ "v0.80_commit": "0761348aaa3f47ed99136dd6bcbc8b93a4313900"
+}
