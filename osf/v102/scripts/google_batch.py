@@ -430,7 +430,8 @@ class Route:
 
 
 def served(model, client=None):
-    m = (client or make_client()).models.get(model=model)
+    client = client or make_client()      # under a name: a client that nobody holds closes itself before it sends
+    m = client.models.get(model=model)
     ok = "batchGenerateContent" in (m.supported_actions or [])
     print(f"{m.name}: " + ("OK, listed for batch" if ok else "STOP: not listed for batch; it lists " + ", ".join(m.supported_actions or ["nothing"])))
     return 0 if ok else 1

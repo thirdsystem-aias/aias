@@ -131,6 +131,8 @@ Before the lock and before any call. No model had been asked anything, so no cha
 | 7 | "Can't tell is the likely ending" for a gap of 5 to 15 points held only where rivals are common | Said | §5 |
 | 8 | A step of the lock sheet could start although a push had failed | Every step that needs an earlier push asks GitHub for the commit first. A section says what to do after a failed push | Lock sheet |
 | 9 | Nothing on the sister studies that share brands, and a source without authors or title | Added. The record of the source was read on arXiv's page on December 26, 2026 | §1, §11 |
+| 10 | The tag could be made although the last checks of block 1 had stopped. A rehearsal showed it | The tag waits for a clean folder, a text that says "locked on" and a manifest that fits | Lock sheet |
+| 11 | The check that Google lists the model for batch stopped on the real service, in a sister study with the same file, on December 26, 2026: "Cannot send a request, as the client has been closed". The program had not kept hold of its client, and the library closes a client that nobody holds | The client has a name until the answer is in. No other call in the kit is made on a client without a name. A new test goes the same way as the real call; it fails with the old line and passes with the new one | `google_batch.py`, tests |
 
 **What change 1 costs.** We fixed before the comparison what would count as cheap: 5 points or less from the "confirmed" that a clear gap gets. 1,000 made-up worlds a row, the same worlds as in §5, percent that end "confirmed" (`design/stricter_rules_v1_02.py`):
 
