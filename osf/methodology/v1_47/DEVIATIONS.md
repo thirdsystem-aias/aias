@@ -67,3 +67,26 @@ e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v1_47/t
 **If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
 
 **Effect on the question, the rules and the scorers:** none.
+
+## Entry 3 (after the lock and before v0.80's first call, December 25, 2026): one more scorer, and plain titles
+
+**One more scorer.** A separate session of Claude (Opus 5.6) wrote one for this study, and for the three others that test on v0.80's answers, from the registrations alone, and froze it before it opened any scorer of the four (`blind649.py`, SHA-256 `91f15ad02a93046aa6b446243a277d21f9938ce79f90212aa1d245b3e2911e07`). On 234 made-up sets of answers its labels and figures were those of the locked scorer every time. It found nothing that the text leaves open. This entry was made at 21:49 US Central on December 25, 2026. v0.80 hadn't asked its first question.
+
+**Plain titles.** The titles of Entry 2 were hard to understand. The report and the site have new ones, one for each ending, and the site has a new line under each. They were written before v0.80's first call. Each title says the registered finding or advice of its ending in plain words, or asks the question if there's none. The paper's title stays.
+
+| Ending | Title |
+|---|---|
+| CONFIRMED | Cheap or premium: two AI scores tell you more than one |
+| FALSIFIED | Cheap or premium? Stay with one AI score |
+| UNDETERMINED, too few categories, NO RESULT | Cheap or premium: do you need an AI score for each? |
+
+A figure of one now reads "1 point". The other sentences, the rules and the choice of the ending are as in Entry 2, and the made-up result files of Entry 2 were run again with these texts. These files replace those of Entry 2, and the others keep their sums:
+
+```
+bc49db98391313424d1e32b318a64e11581ae34dc466642c4b26b239b3116b73  papers/v1_47/kit_v1_47.py
+fc03543b1fef94e80a093745cd33658b196f34cf378eb108cfa1a863ab61d257  reports/brief_v1_47_content.py
+5027a53aefffabf0ff11c9511b5b17e96d2305831b4157f78f6f6a3ac8fd09f2  reports/build_brief_v1_47.py
+19dc91549f4224e64d9e6141196eabfdbba013960b2b0fa7bed3bb5223ebc081  scripts/site_v1_47.py
+```
+
+**Effect on the question, the rules and the scorers:** none. There is no result yet.
