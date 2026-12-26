@@ -97,3 +97,26 @@ Each quotation in Parts B and C was copied from the record named beside it, read
 **Approval.** Pablo, 2026-12-02 07:38 CST (control chat, "as suggested"), option (a): this change, the DEVIATIONS entry, tests, tag, push, OSF anchor, then the re-run of pull 1 before midnight CT so it ends before t5.
 
 **Tests.** `osf/arm_a/tests/test_pull_arm_a.py` gains four tests: a pull whose responses all miss only the pull month (December 2026) continues and records 25 months; a first response missing the pull month and one other month stops; a first response missing a middle month still stops ("plan 26"); and the helper accepts the Dec 2 response shape (November 2024–November 2026) for a pull on 2026-12-02 and rejects it for another pull month, a truncated body and a duplicated month. The helper also returns True on the saved Dec 2 response itself. Full Arm A suite (`python3 osf/arm_a/tests/run_all_arm_a.py`): 92 of 92 passed (88 before, plus 4 new), record in `prereg/tests_arm_a.txt`. `pull_arm_a.py --pull 1 --plan`: 76 domains by 26 months, $0.1512 per request, $11.4912 expected, unchanged.
+
+## Entry 3 (after pull 1, before any other pull): pull 2 is left out, and `H_A7` can't be tested as registered
+
+**Date:** Fri 2026-12-25, US Central. **Status:** after the lock (tag `arm-a-prereg-r1`) and Entries 1 and 2. Pull 1 is complete (2026-12-02). No pull has been made since. The repository holds no sales values and no result of this study.
+
+**`H_A7`.** It compares each car brand's change in AI presence from the November wave (t₄) to the February wave (t₆). §2.8 says that `H_A7` is UNDETERMINED if t₆ does not use t₄'s panel. One of t₄'s three models was Gemini 4 Argon. Google retired it from its developer service on 2026-12-15, and requests for it now go to Gemini 4 Carbon (https://aistudio.google.com/docs/deprecations). We asked Argon through that service. A February wave asked in the same way can't use t₄'s panel, so `H_A7` is UNDETERMINED by its own condition. We record this before any February answer or search figure exists.
+
+**Pull 2.** The pull planned for Mon 2027-01-04 (fallback to 2027-01-29) is left out, and no later date takes its place. The cost would have been $9.39 (76 × $0.1236). Pull 3 stays as registered: Mon 2027-03-01, or no later than 2027-04-05, with every month from November 2024.
+
+**What still works.** `H_A1` to `H_A6` take their search figures from pull 1. The registered check for restated figures compares pulls 1 and 3. The exploratory reading that §2.8 puts in the place of `H_A7`, from t₄ to t₅, takes both of its windows from pull 3. We ran the study's analysis script on simulated figures with pull 2 and without it. Apart from the list of flagged months in pull 2 itself, the output was identical.
+
+**What is lost.**
+
+1. The figures for December 2026 as they stood in January, and their comparison with pull 3 (§6.1).
+2. The comparison of November 2026 between pulls 1 and 2 (§6.1). November is still compared between pulls 1 and 3.
+3. The overlap of pull 2 as a second look at the exploratory reading from t₄ to t₅ (§2.8).
+4. An early start. The exploratory analyses of t₅ that need December wait for pull 3.
+
+**Spending.** So far $11.55, with the first attempt of pull 1. Pull 3 is expected to cost $11.76, which makes about $23.31 in all, where §5.2 expected $32.65. The limits in §5.4 don't change.
+
+**Effect on the registered verdicts.** `H_A7` is UNDETERMINED by its own condition, with or without pull 2. Leaving out pull 2 changes no test, bar, brand, date of pull 3 or script, and no other label.
+
+**Approval.** The author, 2026-12-25, 20:28 US Central.
