@@ -53,7 +53,7 @@ for name, (want, *_) in Q.WORLDS.items():
         check(not re.search(r"(?<![\d.])1 points", s), f"{name}: {x} says '1 points'")
         check(not re.search(r"(?<!cannot )proves?\b|real questions|people's questions|what people ask AI", s), f"{name}: {x} claims too much")
         for y in re.split(r"(?<=[.?!]) |\n+", (out / x).read_text(encoding="utf-8").replace("’", "'")):
-            check(not re.search(r"(shoppers|people)['’]s? (own )?(words|searches)", y, re.I) or "Amazon" in y or y.lstrip("*- ").startswith(("A figure from questions like ours", "For a brand manager: A figure")), f"{name}: {x} speaks of shoppers' words without Amazon: {y[:160]}")
+            check(not re.search(r"(shoppers|people)['’]s? (own )?(words|searches)", y, re.I) or "Amazon" in y or y.lstrip("*- ").startswith(("On average over these categories, a figure from questions like ours", "For a brand manager: On average over these categories, a figure")), f"{name}: {x} speaks of shoppers' words without Amazon: {y[:160]}")
             check(not ASKED.search(y) or DENIED.search(y), f"{name}: {x} speaks of people who ask an AI: {y[:160]}")
         if x != "PAPER.md":
             check(not re.search(r"\b(I|my|me)\b", re.sub(r'"[^"]*"|> .*? \*\*', "", s)), f"{name}: {x} speaks as I")
@@ -78,6 +78,20 @@ for name, (want, *_) in Q.WORLDS.items():
         check("No result" in t["SITE_PAGE.md"] and "stays open" in t["REPORT.md"] and "No advice" in do, f"{name}: a stop has to say that there's no result")
     check(json.loads((out / "provenance.json").read_text())["made_up"], f"{name}: provenance")
 
+reg = V.REG      # the rows of section 5, the average and the writers of the registration
+for name in Q.WORLDS:
+    p = flat((WORK / "out" / name / "PAPER.md").read_text(encoding="utf-8")) if (WORK / "out" / name / "PAPER.md").exists() else ""
+    r = flat((WORK / "out" / name / "REPORT.md").read_text(encoding="utf-8")) if p else ""
+    k = json.loads((WORK / "out" / name / "provenance.json").read_text())["ending"] if p else ""
+    d = json.loads((V.STUDY / "design/made_up_ais_v0_99.json").read_text())["rows_with_six_categories" if Q.SIX else "rows"]
+    want_rows = [x for x in d if x["made_up_ai"] in F.SHOWN] + V.mixed()
+    check(len(want_rows) == 16 and all(f"| {x['order']:.2f} | {x['yes']:g} | {x['no']:g} | {x['cant_tell']:g} |" in p for x in want_rows), f"{name}: the paper lacks a row of section 5")
+    if not Q.SIX:
+        check(all(f"{x['yes']:g} / {x['no']:g} / {x['cant_tell']:g} |" in reg for x in want_rows), f"{name}: a row isn't the registration's")
+    check("Two models of Anthropic wrote the registration" in p and "Claude Fable 5.2, one of the three models that answered, changed" in r, f"{name}: one writer is missing")
+    check(k not in ("yes", "no") or (p.count("On average over these categories") >= 2 and "On average over these categories" in r), f"{name}: the average isn't named")
+    check(k != "yes" or (p.count("still yes in 63% of studies") == 2 and "still yes in 63% of studies" in r), f"{name}: a yes hides that a category can differ")
+    check("95% margin" not in p or "It is not a 95% margin" in p, f"{name}: the margin")
 if not Q.SIX:
     for x in (("yes", ""), ("no", "order"), ("no", "move"), ("no", "both"), ("cant", ""), ("few", ""), "kind", "writer", "cant", "none", "moved", "claude", "odd"):
         check(x in seen, f"no made-up result shows {x}")

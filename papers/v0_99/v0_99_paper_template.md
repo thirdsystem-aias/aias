@@ -108,7 +108,7 @@ Table: The registered rule for the main question, people against ours.
 | No | The upper end of the order is under 0.70, or the lower end of the typical move is over 15 points |
 | Undetermined | Anything else, or too few answers |
 
-The bars are choices, made before any answer. A second test compares the gap by kind of question (twins against ours) with the gap by writer (people against twins). A third asks which of v0.80's four sets of questions comes closest to the searches. The three tests carry no correction, and the main one gives the paper its title.
+The bars are choices, made before any answer. A second test compares the gap by kind of question (twins against ours) with the gap by writer (people against twins). A third asks which of v0.80's four sets of questions comes closest to the searches. For it, the answers of v0.80 are read from the lines that v0.80's own program kept: one for each different brand, five at most, cut at a comment and at 60 characters. The three tests carry no correction, and the main one gives the paper its title.
 
 ## 2.5 What the rule can detect
 
@@ -120,13 +120,21 @@ Table: Some of the made-up AI systems, from the registration. Labels in 100 stud
 |:----------------------------------------------------------------|---:|---:|---:|---:|
 {{WORLDS}}
 
+Table: Made-up AI systems whose categories do not behave alike, and models that share their habits, from the registration. Eight categories. Labels in 100 studies.
+
+| Made-up AI | Order | Yes | No | Undetermined |
+|:----------------------------------------------------------------|---:|---:|---:|---:|
+{{MIXED}}
+
+The label speaks of the categories on average. With six categories that agree and two that differ as much as the lists of v0.75, it is still yes in {{mixed_yes}}% of studies. This weakness was found before the lock and the rule was left as it was.
+
 Two lists that differ by chance alone reach an order of about 0.8, because 48 and 24 questions leave chance in. A real gap of 0.05 mostly ends undetermined and now and then in a yes. A gap of 0.03 ends in a yes about half of the time.
 
 ## 2.6 Order of events
 
-The searches, the twins, the questions, the rules and the scripts were fixed on 25 December 2026, before v0.80 had its first answer. A separate session of the AI model that wrote the study reviewed it. After v0.80 was scored, one program filled in its brands, its spellings and the number of categories, and the registration was locked at a public tag before any call. Names without a known spelling were joined by a new session of an AI that saw no counts, before the score. The calls cost ${{cost}}. The scorer ran once, and two other scorers gave the same result.
+The searches, the twins, the questions, the rules and the scripts were fixed on 25 December 2026, before v0.80 had its first answer. A separate session of the AI model that wrote the study reviewed it. On 26 December, when v0.80's answers were public and in part after its score, the text of the registration was corrected, made-up cases were added to it, and two sentences and one table of the scorer's printed result were changed. No question, rule or bar changed. The sessions that did this opened none of v0.80's answers or results. Two of them had read the main result of a study on those answers (v1.45), and the log says so. After v0.80 was scored, one program filled in its brands, its spellings and the number of categories, and the registration was locked at a public tag before any call. Names without a known spelling were joined by a new session of an AI that saw no counts, before the score. The calls cost ${{cost}}. The scorer ran once, and two other scorers gave the same result.
 
-The words of this paper for every possible ending were written on 25 December 2026, before the lock and before any answer existed. A program chose among them and put in the figures.{{TEXT_NOTE}}
+The words of this paper for every possible ending were written on 25 December 2026 and corrected on 26 December, before the lock and before any answer to this study's questions existed. A program chose among them and put in the figures.{{TEXT_NOTE}}
 
 # 3. Results
 
@@ -147,6 +155,7 @@ The words of this paper for every possible ending were written on 25 December 20
 7. **The list of brands.** Half of it comes from the same answers that are compared.
 8. **Five names.** The request cuts off the sixth.
 9. **Setting.** Three models, one sitting, US English, an interface for programs, no web search. The apps may answer differently.
+10. **The program that reads the answers.** It misses a name that stands wholly in brackets, a name after a colon, and the second of two names in one line. The rule is the same for all sets of questions.
 
 # 6. Future research
 
@@ -180,7 +189,7 @@ Not applicable; no human subjects. The searches are published data without user 
 
 ## Use of AI tools {-}
 
-Anthropic's Claude (Claude Opus 5.6) proposed the design and wrote the registration, read the searches, and wrote the twins, the scripts and the tests. Another session of the same model reviewed them. A further session wrote the texts of this paper before any answer existed, and one more checked and corrected them, also before any answer. Claude Fable 5.2, from the same vendor, was one of the three models that answer. The author takes responsibility for the publication.
+{{WHO}} Other sessions of Claude Opus 5.6 reviewed the study. Others again wrote the texts of this paper for every ending, and checked and corrected them, before any answer to its questions existed. The author takes responsibility for the publication.
 
 ## Data and code availability {-}
 

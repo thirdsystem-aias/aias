@@ -34,7 +34,7 @@ if STOP:
 else:
     left.append(({"yes": "Roughly the same brands", "no": "The two lists part ways", "cant": "The answer isn't clear"}[k], ["The order of the brands agrees at {{order}}. A 1 would be the same order, and a 0 no order at all. The typical brand's share moves by {{move}} points.", "Chance alone would give about {{chance_order}} and {{chance_move}} points."]))
     more = " The answer changes {{odd}}, so take it with care." if res.odd else ""
-    right = [{"yes": ("What a yes means here", ["It means roughly, and never the same. In made-up tests, lists with a small real gap still got a yes in about {{yes_at_5}}% of studies." + more]),
+    right = [{"yes": ("What a yes means here", ["It means roughly and on average, and never the same. One or two categories may differ a lot. In made-up tests with six categories that agree and two that differ as much as the lists in our study v0.75, the answer was still yes in {{mixed_yes}}% of studies." + more]),
               "no": ("What it doesn't show", [T.NO + more]),
               "cant": ("Why we can't tell", ["The order could be {{order_lo}} to {{order_hi}}, and the shares could move by {{move_lo}} to {{move_hi}} points. That fits lists that agree roughly, and lists that don't." + more])}[k]]
 right.append(("What to do on Monday", ["• " + x.replace("**", "") for x in T.todo(res)]))
@@ -56,7 +56,7 @@ X = {"code": "TS-BR-v0.99-r1", "kicker": "BRIEF · WHOSE WORDS", "title": res.fi
               "The registration of our study v0.80 lists ties with brands in these categories. The group has also invested in or works with makers of the AI models measured here. The author's employer had no role in this research. "
               "Amazon had no part in it either, and sells products under brands of its own in some of these categories. Third System sells brand diagnostics, and a yes would help to sell them.",
               "held_out_brands": "None. No brand is named in this report. The shares of all brands are in the public files.",
-              "ai_use": "Anthropic's Claude (Claude Opus 5.6) proposed the study, read the searches and wrote the rules, the code, the sentences of the third list and this report. The words for every ending were written before any answer. One of the three models that answered is also a Claude model. " + P.AUTHOR,
+              "ai_use": "Two models of Anthropic prepared this study. Claude Opus 5.6 proposed it, read the searches and wrote the rules, the code, the sentences of the third list and this report. Claude Fable 5.2, one of the three models that answered, changed two sentences of the registration and the steps of the lock. The words for every ending were written before any answer to our questions. " + P.AUTHOR,
               "independence": "Self-funded. No brand was contacted, sponsored the work or saw it before publication. Third System is independent of the School of Visual Arts."}}
 X["left"], X["right"], X["limits"] = ([(html(h), [html(p) for p in ps]) for h, ps in v] for v in (X["left"], X["right"], X["limits"]))
 X["numbers"], X["pointer"], X["disc"] = [(html(h), html(t)) for h, t in X["numbers"]], html(X["pointer"]), {n: html(x) for n, x in X["disc"].items()}

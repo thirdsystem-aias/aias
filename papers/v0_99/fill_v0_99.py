@@ -32,9 +32,20 @@ def worlds(res):
     """The registration's rows for the size that was locked."""
     d = json.loads((V.STUDY / "design/made_up_ais_v0_99.json").read_text(encoding="utf-8"))
     rows = {r["made_up_ai"]: r for r in d["rows" if len(res.asked) == 8 else "rows_with_six_categories"]}
-    said = lambda n: n.replace("ours don't", "the program's questions do not").replace("shoppers' words", "the Amazon searches")      # noqa: E731
+    return table(rows[n] for n in SHOWN)
+
+
+def table(rows):
+    said = lambda n: n.replace("ours don't", "the program's questions do not").replace("our questions", "the program's questions").replace("shoppers' words", "the Amazon searches")      # noqa: E731
     name = lambda n: said(n)[0].upper() + said(n)[1:]      # noqa: E731
-    return "\n".join(f"| {name(n)} | {V.dec(rows[n]['order'], 2)} | " + " | ".join(f"{rows[n][k]:.0f}" for k in ("yes", "no", "cant_tell")) + " |" for n in SHOWN)
+    return "\n".join(f"| {name(r['made_up_ai'])} | {V.dec(r['order'], 2)} | " + " | ".join(f"{r[k]:g}" for k in ("yes", "no", "cant_tell")) + " |" for r in rows)
+
+
+def who_wrote():
+    """The registration's paragraph on the AI models that wrote it, word for word but for \"this text\", without its last sentence."""
+    t, last = locked("Use of AI tools."), " The author takes responsibility for the publication."
+    assert t.count("this text") == 1 and t.endswith(last)
+    return t.replace("this text", "the registration")[:-len(last)]
 
 
 def kinds(res):
@@ -44,7 +55,7 @@ def kinds(res):
 def paper(res, final=False, day="[to be filled: date]", note=""):
     commit, on = lock_facts()
     b = {"paper_date": day, "lock_commit": commit, "lock_date": on, "status": f"Working paper, {day}" if final else ("MADE-UP TEST. NOTHING HERE IS A RESULT. " if res.madeup else "") + "DRAFT. Text not yet approved by the author.",
-         "ABSTRACT": T.p_abstract(res), "RESULTS": T.p_results(res), "DISCUSSION": T.p_discussion(res), "FUTURE": T.p_future(res), "WORLDS": worlds(res), "KINDS": kinds(res), "TEXT_NOTE": (" " + note.strip()) if note else "",
+         "ABSTRACT": T.p_abstract(res), "RESULTS": T.p_results(res), "DISCUSSION": T.p_discussion(res), "FUTURE": T.p_future(res), "WORLDS": worlds(res), "MIXED": table(V.mixed()), "WHO": who_wrote(), "KINDS": kinds(res), "TEXT_NOTE": (" " + note.strip()) if note else "",
          "COI": locked("Conflict of interest."), "MAKERS": locked("The makers of the models.") + " The group has also invested in, or works with, makers of these models.", "AMAZON": locked("Amazon."), "FIN": locked("Financial interests."), "NOEARLY": locked("No early use.")}
     t = (HERE / "v0_99_paper_template.md").read_text(encoding="utf-8")
     for k, x in b.items():

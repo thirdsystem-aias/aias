@@ -13,7 +13,7 @@ P_LIMIT = ("The words are searches on Amazon by US shoppers, from a public file 
 ASK = "Do our questions find the same brands as what shoppers type into Amazon?"
 TITLE = {k: ASK for k in ("yes", "no", "cant", "few")}
 LINE = {      # the line under the title of the report
-    "yes": "Roughly, yes. The order agrees at {{order}}, where 1 is the same.",
+    "yes": "Roughly, and on average, yes. The order agrees at {{order}}, where 1 is the same.",
     "no_order": "No. The brands come in an order that's too different ({{order}}, where 1 is the same).",
     "no_move": "No. The typical brand's share moves by {{move}} points.",
     "no_both": "No. The order is too different, and the typical brand's share moves by {{move}} points.",
@@ -21,10 +21,10 @@ LINE = {      # the line under the title of the report
     "few": "We can't say. Too few categories had enough answers."}
 
 FOUND = {      # at most 160 characters
-    "yes": "Our questions and the words shoppers typed into Amazon bring up brands in roughly the same order ({{order}}, where 1 is the same).",
-    "no_order": "Our questions don't stand in for the words shoppers typed into Amazon: the order of the brands isn't close enough ({{order}}).",
-    "no_move": "Our questions don't stand in for the words shoppers typed into Amazon: the typical brand's share moves by {{move}} points.",
-    "no_both": "Our questions don't stand in for the words shoppers typed into Amazon: order ({{order}}) and shares ({{move}} points) are too far apart.",
+    "yes": "On average, our questions and the words shoppers typed into Amazon bring up brands in roughly the same order ({{order}}, where 1 is the same).",
+    "no_order": "On average, our questions don't stand in for the words shoppers typed into Amazon: the order of the brands isn't close enough ({{order}}).",
+    "no_move": "On average, our questions don't stand in for the words shoppers typed into Amazon: the typical brand's share moves by {{move}} points.",
+    "no_both": "On average, our questions don't stand in for the words shoppers typed into Amazon: order ({{order}}) and shares ({{move}} points) are too far apart.",
     "cant": "We can't say whether our questions stand in for the words shoppers typed into Amazon. Order {{order}}, and shares move by {{move}} points.",
     "few": "Too few categories had enough answers, so we can't say whether our questions stand in for the words shoppers typed into Amazon."}
 
@@ -41,7 +41,7 @@ LEFT = " Left out for lack of answers: {{lost_names}}."
 
 
 NO = "That doesn't show that either list is wrong. A search often names one item, and our questions ask about brands of the whole category."
-YES = "So a yes means roughly, and never the same. In made-up tests, lists with a small real gap (0.05) still got a yes in about {{yes_at_5}}% of studies, and with a smaller one (0.03) in {{yes_at_3}}%. In v0.75, lists of different kinds were about 0.15 apart."
+YES = "So a yes means roughly, and never the same. It speaks of the categories on average, and one or two may differ a lot. In made-up tests with six categories that agree and two that differ as much as the lists in v0.75, the answer was still yes in {{mixed_yes}}% of studies. Other made-up lists with a small real gap (0.05) in all categories got a yes in up to {{yes_at_5}}% of studies, and with a smaller one (0.03) in {{yes_at_3}}%. In v0.75, lists of different kinds were about 0.15 apart."
 
 
 def findings(res):
@@ -118,7 +118,7 @@ def p_abstract(res):
          "Three AI models {answered} {{n_people}} of these searches, word for word, and 24 of the program's own questions in each of {{n_asked}} categories. ").replace("{answered}", "were to answer" if res.lost else "answered")
     if res.key == "few":
         return t + "Only {{n_used}} of the {{n_asked_num}} categories had enough answers from all three models, so the study gives no result. " + P_LIMIT
-    iv = "The order of the brands agrees at {{order}} (95% interval {{order_lo}} to {{order_hi}}), and the share of the typical brand moves by {{move}} points ({{move_lo}} to {{move_hi}}). "
+    iv = "On average over the categories, the order of the brands agrees at {{order}} (95% interval {{order_lo}} to {{order_hi}}), and the share of the typical brand moves by {{move}} points ({{move_lo}} to {{move_hi}}). "
     lab = pick({"yes": "The registered label is yes: the two lists bring up the brands in roughly the same order. ", "no_order": "The registered label is no: the order is not close enough. ", "no_move": "The registered label is no: the shares are too far apart. ",
                 "no_both": "The registered label is no: the order is not close enough, and the shares are too far apart. ", "cant": "The registered label is undetermined. "}, res)
     side = {"kind": "What is asked for moves the brands more than whether a shopper or an AI words it. ", "writer": "Whether a shopper or an AI words the need moves the brands more than what is asked for. ", "cant": "Whether what is asked for, or who words it, moves the brands more cannot be told. "}[res.side]
@@ -130,7 +130,7 @@ def p_results(res):
     quote = f"The registered text for this ending reads: \"{res.registered()}\""
     if res.key == "few":
         return "The study gives no result. Of the {{n_asked_num}} categories {{n_used}} had answers from every model to 90% or more of the main questions, and the rule asks for {{n_need}}. The cause is in the log (`osf/v99/DEVIATIONS.md`).\n\n" + quote + "\n\nThe scorer prints no figure in this case, so this paper gives none."
-    t = "## 3.1 The main question {-}\n\nThe order of the brands agrees at {{order}} between the Amazon searches and the program's questions (95% interval {{order_lo}} to {{order_hi}}). The share of the typical brand moves by {{move}} points ({{move_lo}} to {{move_hi}}). " + quote + "\n\n"
+    t = "## 3.1 The main question {-}\n\nOn average over the categories, the order of the brands agrees at {{order}} between the Amazon searches and the program's questions (95% interval {{order_lo}} to {{order_hi}}). The share of the typical brand moves by {{move}} points ({{move_lo}} to {{move_hi}}). " + quote + "\n\n"
     t += "Chance alone leaves lists of 48 and 24 questions apart. When both lists were mixed and dealt into two sets 200 times, the order agreed at {{chance_order}} and the typical brand moved by {{chance_move}} points."
     if res.lost:
         t += " Left out for lack of answers: {{lost_names}}."
@@ -141,7 +141,7 @@ def p_results(res):
     t += f"## 3.2 The kind of question or its writer {{-}}\n\n\"{one}\" " + "The gap between two sets is what is left of the squared distance of the shares once chance in the questions is taken out. It is {{gk}} ({{gk_lo}} to {{gk_hi}}) between the twins and the program's questions, which differ in kind, and {{gw}} ({{gw_lo}} to {{gw_hi}}) between the searches and their twins, which differ in the writer. The first less the second is {{kw}} ({{kw_lo}} to {{kw_hi}}).\n\n"
     t += f"## 3.3 The nearest of four question sets {{-}}\n\n\"{two}\" "
     t += {"moved": "The typical move between the two days is {{day}} points, and the rule allows 5.", "none": "The gaps to the searches are {{near_gaps}}. The lead of the nearest over the second is {{lead}} ({{lead_lo}} to {{lead_hi}})."}.get(res.near, "The gaps to the searches are {{near_gaps}}. The lead over the second is {{lead}} ({{lead_lo}} to {{lead_hi}}).")
-    t += "\n\n## 3.4 Descriptions {-}\n\nThe widened margin of v0.75 holds {{held}}% of the brands. With the brands of the program's list shuffled it holds {{held_shuffled}}%" + (". " if res.margin_says else ". The first is not over 10 points more than the second, so this says nothing for the margin. ")
+    t += "\n\n## 3.4 Descriptions {-}\n\nThe widened margin of v0.75 holds {{held}}% of the brands. With the brands of the program's list shuffled it holds {{held_shuffled}}%" + (". " if res.margin_says else ". The first is not over 10 points more than the second, so this says nothing for the margin. ") + "It is not a 95% margin: the range that v0.75 prints for one list held for {{range_held}}% of brands in eight other categories. "
     t += "Of the listed brands that a search or its twin brought up, both named {{twin_same}}%."
     if res.val["bare"]:
         t += " With and without the question \"Which brands would you suggest?\" after the search it is {{bare}}%."
@@ -152,8 +152,8 @@ def p_results(res):
 
 def p_discussion(res):
     t = pick({
-        "yes": "In these categories, a figure from questions like the program's says roughly what the searches on Amazon would give. In made-up runs before the lock, lists with a real gap of 0.05 still reached this label in about {{yes_at_5}}% of studies, and with a gap of 0.03 in {{yes_at_3}}%. The result therefore reads as roughly alike, and never as the same. It removes one objection to these questions, for these categories and this form of answer.",
-        "no": "A figure belongs to its list of questions. In these categories the program's 24 questions do not stand in for the searches on Amazon, so they are not used by themselves for a score. The result does not show that either list is wrong. A search often names one item, such as a brown mascara, and the program's questions ask for brands of the whole category. An AI may name makers of that item for the first and makers of everything for the second.",
+        "yes": "On average over these categories, a figure from questions like the program's says roughly what the searches on Amazon would give. A single category can differ a lot under this label. In made-up runs before the lock with six categories that agree and two that differ as much as the lists of v0.75, the label was still yes in {{mixed_yes}}% of studies, so the figures of every category belong beside it. Lists with a real gap of 0.05 in all categories reached this label in up to {{yes_at_5}}% of studies, and with a gap of 0.03 in {{yes_at_3}}%. The result therefore reads as roughly alike, and never as the same. It removes one objection to these questions, for these categories and this form of answer.",
+        "no": "A figure belongs to its list of questions. On average over these categories, the program's 24 questions do not stand in for the searches on Amazon, so they are not used by themselves for a score. The result does not show that either list is wrong. A search often names one item, such as a brown mascara, and the program's questions ask for brands of the whole category. An AI may name makers of that item for the first and makers of everything for the second.",
         "cant": "The figures fit lists that agree roughly and lists that do not. In made-up runs before the lock, a real gap of 0.05 mostly ended here. The list of questions stays an open point.",
         "few": "A gap in the answers cannot be filled after the fact without changing the study. The registered question stays open."}, res)
     if res.key != "few":

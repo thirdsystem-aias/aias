@@ -53,6 +53,11 @@ def pct(x):
     return dec(100 * x)
 
 
+def mixed():
+    """The registration's made-up cases with categories that don't behave alike and models that share their habits."""
+    return json.loads((STUDY / "design/mixed_categories_v0_99.json").read_text(encoding="utf-8"))["rows"]
+
+
 def words(v, last="and"):
     v = list(v)
     return v[0] if len(v) == 1 else ", ".join(v[:-1]) + f" {last} " + v[-1]
@@ -95,7 +100,9 @@ class Result:
         a["n_calls"] = f"{int(a['n_questions']) * len(K.MODELS):,}"
         self.lost = [c for c in self.asked if c not in self.cats]
         w = {r["made_up_ai"]: r["yes"] for r in json.loads((STUDY / "design/made_up_ais_v0_99.json").read_text(encoding="utf-8"))["rows" if n == 8 else "rows_with_six_categories"]}
-        a.update(yes_at_3=f"{w['a small gap (0.03), mostly by kind']:.0f}", yes_at_5=f"{w['a gap of 0.05, mostly by kind']:.0f}")
+        a.update(yes_at_3=f"{w['a small gap (0.03), mostly by kind']:g}", yes_at_5=f"{max(w['a gap of 0.05, mostly by kind'], w['a gap of 0.05, by writer only']):g}")
+        a["mixed_yes"] = f"{next(r['yes'] for r in mixed() if r['made_up_ai'].startswith('six categories alike, two with a gap')):g}"      # worked out with eight categories
+        a["range_held"] = re.search(r"held for \d+ of \d+ brands \((\d+)%\) in eight other categories", REG)[1]
         a["lost_names"] = words(low(c) for c in self.lost) if self.lost else ""
         if v["fault"]:
             self.key = "few"
