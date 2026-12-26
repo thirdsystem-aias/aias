@@ -253,3 +253,19 @@ Where a text of this study names Entries 7 and 8 for the other uses, this entry 
 **What it prints.** For a brand whose two lists differ, the names that stand on only one of them, in alphabetical order, with the distance between them in points. It prints no number one and no order of brands.
 
 **Effect on the verdicts:** none. There is no result yet.
+
+## Entry 11 (after the lock and before the first call, 2026-12-25): one more study will use these answers
+
+**What changes for the reader.** Entries 7, 8 and 10 name the other uses of these answers: a check of a margin, v0.81's comparison, and four studies that make no new calls. This entry adds a fifth study of that kind, begun later on the same day:
+
+| Study | Question |
+|---|---|
+| v1.05 | When a buyer states a special need, how many of the five places in an answer go to brands outside the category's five usual names, beyond what everyday questions already give them? |
+
+Where a text of this study names Entries 7, 8 and 10 for the other uses, this entry belongs with them. v1.05 is the fourteenth study of Entry 8's group. The texts that say twelve or thirteen were written before and stay as they are. The register lists it from its fourth version on: https://osf.io/ec6wh, folder `registers/free_studies_2026-12-25`.
+
+**The same terms.** Everything that Entry 8 says about those studies holds for v1.05 too: its registration and anchor have to be public before the first call here, it is scored once and after all that Entry 8 puts first, it uses the codes and joins as published, and it has no result if this study has none.
+
+**What it prints.** Places of five by kind of question, by category and by AI. It names no brand, no number one and no order of brands.
+
+**Effect on the verdicts:** none. There is no result yet.
