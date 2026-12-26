@@ -173,3 +173,27 @@ The five tests keep their labels in every run: CONFIRMED, MARGINAL, CONFIRMED, C
 **The short statement.** Entry 5 quotes sentences "Added to the paper's Declarations". The author decided on December 24, 2026 that the paper prints his own statement in their place, word for word. Since December 25, 2026 it ends its second sentence as in the paper of v0.75, because the registration marks brands with a tie: "I work for Samsung Electronics America, the US consumer electronics company. Other companies in the Samsung group, including its ad agencies, work with many brands, and some of those brands are in this study. My employer had no role in this research." The paper points to Entry 5 for the brands, the sources and the figures without them. The marks in the table of brands stay.
 
 **Effect on the registered verdicts:** none.
+
+## Entry 7 (after publication, 25 December 2026): what one source says about its settings
+
+**What was wrong.** The paper said that a company page on a newer model "gives no settings" (Robinson, 2026, https://www.evertune.ai/resources/insights-on-ai/chatgpt-gets-pickier-gpt-5-4-mini-recommends-37-percent-fewer-brands). It does give some. The page says that about 220,000 prompts in nine categories were put to GPT-5 mini and GPT-5.4 mini, with the models answering from what they know and without search results. It gives no test dates and no interval.
+
+**What changes.** The sentence in section 1, and a line on the title page that points here. `after_v0_68.py` and `CHANGES_AFTER_RESULT.md` keep the earlier wording as a record.
+
+**How it was found.** Another session of the same AI model that helps to write our papers checked every reference against public records, and a second one opened the sources again before this note. No person has checked it.
+
+**Effect on the registered verdicts:** none.
+
+## Entry 8 (after the result, December 25, 2026): one company at a time
+
+`H_Carry` for Presence, 0.82 (0.72 to 0.88), is for the average of three models. Each older model against its successor, 112 brands, brands drawn again inside each category: Claude 0.90 (0.81 to 0.94), Gemini 0.66 (0.50 to 0.78), GPT 0.60 (0.43 to 0.74). Without Claude the average is 0.69. The interval printed in the paper draws brands again and keeps the models fixed.
+
+**Effect on the verdicts:** none.
+
+## Entry 9 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.68-r4 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. One or more sentences on the later checks were added after that. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `aa7d9ddef248a59ddf6a92848640daa244364c696e9f1466f6029872e92e501d`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
