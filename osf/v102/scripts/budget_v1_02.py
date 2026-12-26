@@ -21,6 +21,6 @@ def spent_in(path):
 
 
 class Ledger(_B.Ledger):
-    def __init__(self, raw_path, state_path, cap=K.STOP_USD, pause_at=K.PAUSE_USD):
+    def __init__(self, raw_path, state_path, cap=K.STOP_USD, pause_at=K.PAUSE_USD, writing=None):
         super().__init__(raw_path, state_path, cap, pause_at, 0.0)      # no model reads an answer, so nothing is kept back
-        self.actual += spent_in(K.WRITING)
+        self.actual += spent_in(writing or K.WRITING)

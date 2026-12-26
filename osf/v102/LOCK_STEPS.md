@@ -52,13 +52,14 @@ $PY -B $S/cost_estimate_v1_02.py --write
 $PY -B osf/v102/design/fill_registration_v1_02.py
 $PY -B $S/wordings_v1_02.py --entry >> osf/v102/DEVIATIONS.md
 $PY -B $S/tests/test_v1_02.py 2>&1 | tail -1
+$PY -B $S/tests/test_google_batch.py 2>&1 | tail -1
 $PY -B $S/lock_v1_02.py --manifest
 git add osf/v102
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "v1.02: two questions by the other two makers, before the lock"
 )
 ```
 
-**Expect:** `comes out the same`, the cost, the number of words, `OK`, the manifest count. Then a session that wrote none of the questions reads the two new ones and answers in Entry 5, in place of `Not done yet`: does it ask for another company or hint at one, does it belong to its half, and does it read like something a buyer would type, in all ten kinds? If one fails, undo:
+**Expect:** `comes out the same`, the cost, the number of words, `OK` twice, the manifest count. Then a session that wrote none of the questions reads the two new ones and answers in Entry 5, in place of `Not done yet`: does it ask for another company or hint at one, does it belong to its half, and does it read like something a buyer would type, in all ten kinds? If one fails, undo:
 
 ```bash
 (
