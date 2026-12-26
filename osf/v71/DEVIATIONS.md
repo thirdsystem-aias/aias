@@ -180,3 +180,23 @@ None of the 1,296 answers names Coinbase or Bastion among its first three names 
 **A source described wrongly.** Section 1 of the pre-registration says that a study in Australia found smaller banks named more than their deposits suggest. The article (IT Brief Australia, December 1, 2026) says that the four largest banks appeared in 69% to 76% of the answers and hold 72% of household deposits. Smaller banks did better on a score of the strength of the recommendation. The paper corrects this. The locked text stays as it is.
 
 **Effect on the registered verdicts:** none.
+
+## Entry 10 (after publication, 25 December 2026): how many institutions a source studied
+
+**What was wrong.** The paper, and the registration before it, said that an industry report (Backbase, 2026) covers 100 US institutions. The report starts from a list of 100 and analyzes 82 (working paper, version 1.2, draft). The registration is locked and keeps its sentence.
+
+**What changes.** The sentence in section 1, and a line on the title page that points here. The weak link between visibility and assets that the paper mentions is in the report (r of about -0.28 between asset rank and visibility).
+
+**What we could not do.** The address in the reference list now leads to an error page for our program. The report was read in a stored copy.
+
+**How it was found.** Another session of the same AI model that helps to write our papers checked every reference against public records, and a second one opened the sources again before this note. No person has checked it.
+
+**Effect on the registered verdicts:** none.
+
+## Entry 11 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.71-r4 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier versions stay available.
+
+SHA-256 of the PDF: `45113f34ce751d3303ded07b84807349a092068b3e9b39a366226894f22ba66d`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
