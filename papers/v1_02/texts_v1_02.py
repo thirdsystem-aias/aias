@@ -428,7 +428,7 @@ def discussion(res):
          "hardly": "A competitor was so rare that no comparison was possible. When a buyer names a brand, these systems stay with it in a short answer. The place where they choose among brands is then the open question.",
          "nearly": "A competitor came up so often that no comparison was possible. When a buyer names a brand, these systems bring in another one, whichever brand it is."}[k]
     x = theory(res)
-    t += "\n\n" + ("The registration fixed what the result means for the theory behind this program, which says that AI makes the disadvantage of small brands worse: " + quote(" ".join(x)) if x else "For the theory behind this program, which says that AI makes the disadvantage of small brands worse, the result settles nothing.")
+    t += "\n\n" + ("The theory behind this program says that AI makes the disadvantage of small brands worse. The registration fixed what this result means for it: " + quote(" ".join(x)) if x else "For the theory behind this program, which says that AI makes the disadvantage of small brands worse, the result settles nothing.")
     t += "\n\n" + quote(S.NOTE)
     return t + "\n\nFor a brand manager, in the words of the registration: " + quote(" ".join(advice(res))) + "\n\n" + P_LIMIT
 
@@ -437,7 +437,7 @@ def worlds():
     rows = {r["made_up_ai"]: r for r in json.loads((K.DESIGN / "made_up_ais_v1_02.json").read_text(encoding="utf-8"))["rows"]}
     keep = ("hardly ever names a rival", "names one often, whoever is asked about", "the mere mention of a name brings up others, nearly every time", "drops the names of leaders into any answer", "goes along with her only if the brand is famous", "lose clearly more", "one model does it clearly, two don't", "goes by how much people like the brand", "names others when a brand serves some states only", "less known brands lose less")
     say = lambda n: cap({"lose clearly more": "less known brands lose clearly more"}.get(n, n)).replace("don't", "do not").replace("goes along with her", "agrees with the asker")      # noqa: E731
-    return "\n".join(f"| {say(n)} | {T.rnd(rows[n]['gap'])} | " + " | ".join(T.rnd(rows[n][x]) for x in ("CONFIRMED", "UNDETERMINED", "FALSIFIED", "NOTHING TO COMPARE")) + " |" for n in keep).replace("| -0 |", "| 0 |").replace("| -", "| " + T.MINUS)
+    return "\n".join(f"| {say(n)} | {rows[n]['gap']:.0f} | " + " | ".join(f"{rows[n][x]:.0f}" for x in ("CONFIRMED", "UNDETERMINED", "FALSIFIED", "NOTHING TO COMPARE")) + " |" for n in keep).replace("| -0 |", "| 0 |").replace("| -", "| " + T.MINUS)
 
 
 def appendix(res):
