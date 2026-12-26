@@ -39,3 +39,19 @@ Done on December 25, 2026, by a session of the same AI model that had written no
 Done on December 25, 2026, by another session of the same AI model. No answer of any study entered it. Made-up lines with short brand names were run through this kit. MAC, NYX, e.l.f., L'Oréal and Wet n Wild were read in every spelling tried. One thing was wrong: v0.80's list has the short name "IT", capitals don't matter in this reader, and so a line such as "It needs a primer" counted as IT Cosmetics.
 
 "IT" now has to be in capitals. "It Cosmetics" is read as before. A line that starts with "It" goes on to step 5 of section 3, so it is among the names to be sorted before the score. All three programs have the change, the blind one too, and its first version stays in commit 57da2bfd. The questions, the calls, the bars and the labels are unchanged. The same reader reads v0.80's answers here.
+
+## Entry 2b: no further searches, one described line more, and Gemini stays live (before the lock)
+
+Done on December 25, 2026, before any call, by another session of the same AI model. **No other session has reviewed it yet.**
+
+**What changed.** We don't ask the 52 further searches in jeans, makeup and outdoor jackets. The study has 800 questions and 2,400 calls in place of 956 and 2,868. It is expected to cost $25.28 in place of $30.21, and $42.16 in place of $50.38 in the high case.
+
+**What it does to the labels.** Nothing. No label used those searches, and the rule on money dropped them first. The 48 searches of each category, their order in the draw, the twins, our questions, the bars, the pause and the stop are the same.
+
+**What we lose.** Two things that were only described: whether the first 50 of 100 searches agree with the other 50, and how many pairs of brands 100 searches can tell apart. So this study won't say how much steadier 100 searches are than 48.
+
+**Why Gemini stays live.** Other studies of the program that aren't locked yet move Gemini to Google's batch service, at half the price. Here that would save about $7.32. We decided against it. v0.80 asked Gemini live, and this study sets its answers beside v0.80's twice: in the third test, and in the check between the two days. The check would notice a typical move of more than 5 points and would then drop the third test. A smaller change of service would pass it unseen.
+
+**One described line more.** We print the typical move between two kinds of question (twins against ours) beside the typical move between two askings of our own questions (v0.80's day against this one). No call is added, and no label, bar or verdict rests on it. Its weaknesses are printed with it: a new version of a model between the dates counts as a repeat's move, the twins and our questions have different AI writers, and only the first figure holds the chance in which questions were taken. The second figure is one more reason to ask Gemini the same way as in v0.80.
+
+**In the files.** The program that builds the questions, the cost, the scorer's two described figures, the collector's rule on money for those searches, the list of searches (384 in place of 540) and the tests. The second scorer and the blind one never used them and are unchanged. The review of Entry 1 read all 540.

@@ -33,7 +33,7 @@ def text():
     v = {
         "NSEARCH": str(len(search)), "NUSABLE": str(sum(use[c] for c in K.CATEGORIES)), "NFOUND": f"{len(read):,}", "NPEOPLEALL": str(len(main)), "NPROBES": str(K.N_PROBES), "NCALLS": f"{K.N_CALLS:,}",
         "CATLIST": ", ".join(K.NAMES[c].lower() for c in K.CATEGORIES), "EXPECTED": f"${c['total']['expected']:.2f}", "HIGH": f"${c['total']['high']:.2f}",
-        "USABLE_TABLE": "\n".join(["| Category | Searches found | Usable | Asked |", "|---|---|---|---|"] + [f"| {n} | {found[k]} | {use[k]} | {'48' if k not in K.EXTRA else '48 and 52 more'} |" for k, n in K.NAMES.items()]),
+        "USABLE_TABLE": "\n".join(["| Category | Searches found | Usable | Asked |", "|---|---|---|---|"] + [f"| {n} | {found[k]} | {use[k]} | 48 |" for k, n in K.NAMES.items()]),
         "KINDS": ", ".join(f"{call[k]} {n}" for k, n in kinds.most_common()), "ASK": K.ASK, "ENDING": K.ENDING,
         "EXAMPLES": "\n\n" + "\n".join(f"- {p['frame_id'].capitalize()}: \"{p['prompt']}\"" for p in ex),
         "BRANDS": "They are in `prereg/brands_v0_99.csv`, in the order of the alphabet, and fixed before our first call." if done else "**Open until v0.80 is scored:** `inputs_v0_99.py` then writes them by this rule, and the lock can't be made without them.",
@@ -48,7 +48,7 @@ def text():
         "S_NONE": f(six[none]["yes"]), "S_BIGK": f(six[bigk]["no"]), "S_BIGW": f(six[bigw]["no"]),
         "T_YES": S.TEXT["YES"], "T_NO": S.TEXT["NO"], "T_CANT": S.TEXT["CAN'T TELL"], "T_FAULT": S.TEXT["fault"], **{"W_" + k.upper(): t for k, t in S.WHY.items()}, "K_KIND": S.KIND["KIND"], "K_WRITER": S.KIND["WRITER"], "K_CANT": S.KIND["CAN'T TELL"],
         "N_CLAIM": S.NEAR["claim"].replace("{w}", "[the writer]"), "N_NONE": S.NEAR["none"], "N_MOVED": S.NEAR["moved"], "WRITERS": ", ".join(S.WRITERS.values()), "LIMIT": S.LIMIT,
-        "COST_TABLE": "\n".join(["| Part | Calls | Low | Expected | High |", "|---|---|---|---|---|"] + [f"| {n} | {r['calls']:,} | " + " | ".join(f"${x:.2f}" for x in r["usd"]) + " |" for n, r in zip(("Main sets", "Bare searches", "Further searches"), c["rows"])]
+        "COST_TABLE": "\n".join(["| Part | Calls | Low | Expected | High |", "|---|---|---|---|---|"] + [f"| {n} | {r['calls']:,} | " + " | ".join(f"${x:.2f}" for x in r["usd"]) + " |" for n, r in zip(("Main sets", "Bare searches"), c["rows"])]
                                 + [f"| **All** | {K.N_CALLS:,} | " + " | ".join(f"${c['total'][k]:.2f}" for k in ("low", "expected", "high")) + " |"]),
         "COST_SOURCE": "Expected is what v0.80 paid for a call of the same models with the same form of answer. Low and high come from v0.73 and v0.71." if done else "Until v0.80's bill is known, expected is v0.80's own estimate for a call with the same form of answer. Low and high come from v0.73 and v0.71."}
     t = (HERE / "registration_v0_99.txt").read_text(encoding="utf-8")

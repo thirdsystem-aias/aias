@@ -58,10 +58,7 @@ def probes():
         s = sorted(S[c], key=lambda r: int(r["place"]))
         for i, r in enumerate(s):
             n = i + 1
-            if n <= K.N_PEOPLE:
-                add(main, "people", c, n, f"{r['search'].rstrip(' .,')}. {K.ASK} {K.ENDING}", r["query_id"])
-            else:
-                add("4", "more", c, n, f"{r['search'].rstrip(' .,')}. {K.ASK} {K.ENDING}", r["query_id"])
+            add(main, "people", c, n, f"{r['search'].rstrip(' .,')}. {K.ASK} {K.ENDING}", r["query_id"])
             if n <= K.N_TWINS:
                 add(main, "twins", c, n, f"{T[c, n]} {K.ASK} {K.ENDING}", r["query_id"])
             if n <= K.N_BARE:
