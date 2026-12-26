@@ -1,0 +1,37 @@
+{
+ "compared": 1731,
+ "different": 6,
+ "answer": "DIFFERENT",
+ "differences": [
+  [
+   "bourbon: runs reach_explained_by_the_curve",
+   0.9756,
+   0.9737334791092704
+  ],
+  [
+   "brandy: runs reach_explained_by_the_curve",
+   0.9599,
+   0.9476269109215985
+  ],
+  [
+   "canadian: runs reach_explained_by_the_curve",
+   0.9959,
+   0.9939145822059483
+  ],
+  [
+   "clothing: runs reach_explained_by_the_curve",
+   0.9883,
+   0.9861492233869075
+  ],
+  [
+   "rum: runs reach_explained_by_the_curve",
+   0.9947,
+   0.9933537263198257
+  ],
+  [
+   "vodka: runs reach_explained_by_the_curve",
+   0.9736,
+   0.9716035353743508
+  ]
+ ]
+}

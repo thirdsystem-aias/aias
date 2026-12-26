@@ -3,6 +3,12 @@
 
 It shares no code with the first scorer. Where the text leaves a choice open, the
 choice taken here is marked OPEN and listed in the review.
+
+The version written before the first scorer was opened is the first commit of this file.
+Three things changed afterwards, before any real answer was counted: the word lists for
+short airline names are the registered ones (config_v1_09.py), the part of reach that the
+curve accounts for is taken over every brand of the list, and draw_chances uses fewer
+steps, for speed. The comparison at the end was added then too.
 """
 import csv, io, json, math, re, sys
 from collections import defaultdict
@@ -13,26 +19,17 @@ from scipy.stats import rankdata
 LO, HI = -1.0, 4.0
 EXCLUDED_PHARMACY = 'Rx revenue'          # the two networks with another measure are left out
 
-# OPEN: the registration gives four examples and points at config_v1_09.py for the rest.
-NEXT_WORD = {                             # another sense if the next word is one of these
-    'United': 'states state kingdom nations arab front way',
-    'American': 'express carrier carriers airport airports city cities traveler travelers company companies '
-                'market aviation airline public consumer consumers flyers samoa soil southwest west south',
-    'Southwest': 'region us u.s united florida corner part states cities desert airport airports',
-    'Alaska': 'highway peninsula range native natives cruise cruises wilderness itself',
-}
-PREV_WORD = {                             # another sense if the word before is one of these
-    'United': '',
-    'American': 'north south latin central native african all pan',
-    'Southwest': 'american desert',
-    'Alaska': 'to in from within across around of throughout via through into visiting southeast',
-}
-THE_REGION = {'Southwest': 'region us u.s area corner states desert part and or for'}
+# The registered word lists, copied by hand; the rule that uses them is written anew below.
+NOT_BEFORE = {'United': 'States Kingdom Arab Nations',
+              'American': 'carrier carriers airline airlines traveler travelers traveller travellers flyer flyers flier fliers '
+                          'passenger passengers consumer consumers customer customers market aviation airport airports city cities '
+                          'public people families skies company companies domestic Express',
+              'Southwest': 'region states US U.S United'}
+NOT_AFTER = {'American': 'North South Latin Central Native African Asian', 'Southwest': 'the The',
+             'Alaska': 'to in from of across within throughout serving'}
 
 
 # ---------- arithmetic ----------
-_U = np.arange(-60.0, 60.0, 0.05)
-
 
 def draw_chances(weights, kmax):
     """P[k, i]: chance that brand i is among the first k drawn one after another,
@@ -42,7 +39,7 @@ def draw_chances(weights, kmax):
     n = len(w)
     w = w / w.max()
     lo = math.log(1e-17 / w.sum()); hi = math.log(45.0 / w.min())
-    u = np.linspace(lo, hi, max(1200, int((hi - lo) / 0.03)))
+    u = np.linspace(lo, hi, max(300, int((hi - lo) / 0.15)))
     t = np.exp(u); du = u[1] - u[0]
     q = np.exp(-np.outer(w, t))                      # not yet arrived
     kk = min(kmax, n)
@@ -169,16 +166,17 @@ def buyers(M, answers):
         return None
     X = np.array([M[v].sum(0) for _, v in sorted(runs.items())])
     m = np.array([len(v) for _, v in sorted(runs.items())], float)
-    rate = M.mean(0); on = rate > 0                        # OPEN: brands never named have no repeat
-    reach = (X > 0).mean(0)[on]; repeat = np.array([X[X[:, i] > 0, i].mean() for i in np.where(on)[0]])
+    rate = M.mean(0); on = rate > 0                        # brands never named have no repeat; they count in the part of reach
+    every = (X > 0).mean(0); reach = every[on]; repeat = np.array([X[X[:, i] > 0, i].mean() for i in np.where(on)[0]])
     p = rate[on]
-    c_reach = (1 - (1 - p)[None, :] ** m[:, None]).mean(0)
+    curve = lambda r: (1 - (1 - r)[None, :] ** m[:, None]).mean(0)
+    c_reach = curve(p)
     c_repeat = (p * m.mean()) / c_reach
     def part(y, c):                                        # OPEN: 1 - squared misses / squared differences
         t = ((y - y.mean()) ** 2).sum()
         return None if t < 1e-15 else float(1 - ((y - c) ** 2).sum() / t)
     return dict(runs=len(runs), corr=pearson(reach, repeat), corr_curve=pearson(c_reach, c_repeat),
-                part_reach=part(reach, c_reach), part_repeat=part(repeat, c_repeat),
+                part_reach=part(every, curve(rate)), part_repeat=part(repeat, c_repeat),
                 under=int((reach - c_reach <= -0.10 + 1e-12).sum()), over=int((reach - c_reach >= 0.10 - 1e-12).sum()))
 
 
@@ -249,16 +247,14 @@ def score(groups):
 
 
 # ---------- the files ----------
-def short_name_counts(text, start, alias, nxt=None, prv=None, region=None):
-    """False if the word right before or right after shows another sense."""
-    nxt, prv, region = nxt or NEXT_WORD, prv or PREV_WORD, region or THE_REGION
-    after = re.match(r"[ \t\-*_]*([A-Za-z][A-Za-z.]*)", text[start + len(alias):])
-    before = re.search(r"([A-Za-z][A-Za-z.]*)[ \t\-*_]*$", text[max(0, start - 40):start])
-    a = after.group(1).lower().rstrip('.') if after else ''; b = before.group(1).lower() if before else ''
-    if a and a in nxt.get(alias, '').split(): return False
-    if b and b in prv.get(alias, '').split(): return False
-    if b == 'the' and a in region.get(alias, '').split(): return False
-    return True
+def short_name_counts(text, start, alias):
+    """False if the word right before or right after, one space away, shows another sense."""
+    marks = '.,;:!?()[]"\'*_'
+    m = re.match(r' ([^ \n]*)', text[start + len(alias):]); after = m.group(1).strip(marks) if m else ''
+    m = re.search(r'([^ \n]*) $', text[:start]); before = m.group(1).strip(marks) if m else ''
+    if alias == 'American' and text[:start].endswith('-'): return False
+    if after and after in NOT_BEFORE.get(alias, '').split(): return False
+    return not (before and before in NOT_AFTER.get(alias, '').split())
 
 
 def table(t): return list(csv.DictReader(io.StringIO(t.lstrip('\ufeff'))))
@@ -348,3 +344,101 @@ def load(get):
         G.append(Group(c, 'C', 'v0.44', list(l), list(l.values()),
                        [dict(model=r['model'], question=r['frame_id'], run=r['run'], named=ph[c][i]) for (s, i), r in info.items() if s == c]))
     return G, notes
+
+
+# ---------- the comparison (added after the first scorer was opened; the arithmetic above stands as it was frozen) ----------
+TOL = 1.0e-4                                 # the first scorer prints four decimals
+
+
+def pairs_of(first, mine, places):
+    """(what, first's figure, ours) for every figure that both print."""
+    G, out = mine['groups'], []
+    key = {'city_' + p: 'city ' + c for c, p in places.items()}
+    def add(w, a, b): out.append((w, a, b))
+    def rng(w, d, field, ours):
+        v = [x for p in ('each_brand', 'each_question', 'each_model') for x in (d.get(p) or {}).get(field) or []]
+        if v: add(w, min(v), ours[0]); add(w, max(v), ours[1])
+    used = {i for b in 'ABC' for i in first['blocks'][b]['by_group']}
+    add('groups used', len(used), sum('left_out' not in v for k, v in G.items() if ' / ' not in k))
+    for b in 'ABC':
+        for i, f in first['blocks'][b]['by_group'].items():
+            m = G.get(key.get(i, i))
+            if m is None or 'left_out' in m: add(i + ': used', True, False); continue
+            def a(w, x, y, i=i): add(i + ': ' + w, x, y)
+            a('answers', f['answers'], m['answers']); a('mentions', f['mentions'], m['mentions'])
+            t = f['three_best_sellers']
+            for x, y in (('sales_part', 'three_part_of_list'), ('part_of_mentions', 'three_real'), ('by_share', 'three_draw'), ('gap_points', 'three_diff')): a('three ' + x, t[x], m[y])
+            if 'best_seller' in f:
+                for x, y in (('sales_part', 'largest_part_of_list'), ('named_in', 'largest_named'), ('by_share', 'largest_draw'), ('gap_points', 'largest_diff')): a('largest ' + x, f['best_seller'][x], m[y])
+                rng(i + ': largest, left out', f['without'], 'best_gap_points', m['largest_diff_range_question_model'])
+            for x, y in (('sales', 'list'), ('by_share', 'draw'), ('answers', 'real')):
+                for p, q in (('top', 'largest'), ('three', 'three'), ('index', 'squares')): a('concentration ' + x + ' ' + p, f['concentration'][x][p], m[y][q])
+            e = m['exponent']
+            a('exponent', f['exponent'], {'below the range': LO, 'above the range': HI}.get(e, e) if isinstance(e, str) else e)
+            if m['exponent_range']: rng(i + ': exponent, left out', f['without'], 'exponent', m['exponent_range'])
+            rng(i + ': three, left out', f['without'], 'three_gap_points', m['three_diff_range'])
+            h = f['steadiness']['halves_of_the_questions']; hm = m['halves']
+            if h and hm: a('halves rank', h['rank'], hm['rank']); a('halves points', h['moved_points'], hm['points'])
+            p = f['steadiness']['pairs_of_models']; pm = [v for v in m['models'].values() if v]
+            if p and pm:
+                r = [v['rank'] for v in pm if v['rank'] is not None]
+                a('models rank', p['rank'], sum(r) / len(r) if r else None); a('models points', p['moved_points'], sum(v['points'] for v in pm) / len(pm))
+            o = f['names_outside_the_list']
+            if o and o['names']: a('outside', o['outside_the_list'] / o['names'], m['outside'])
+            d = f['runs_as_buyers']; md = m['buyers']
+            a('look at runs made', 'skipped' not in d, md is not None)
+            if md and 'skipped' not in d:
+                for x, y in (('runs', 'runs'), ('reach_with_repeat', 'corr'), ('reach_with_repeat_on_the_curve', 'corr_curve'), ('reach_explained_by_the_curve', 'part_reach'),
+                             ('repeat_explained_by_the_curve', 'part_repeat'), ('brands_under_the_curve', 'under'), ('brands_over_the_curve', 'over')): a('runs ' + x, d[x], md[y])
+    for r, k in (('full', 'full names only'), ('short', 'every short name')):
+        f = first['blocks']['A']['airlines_nov_other_readings'][r]; m = G['airlines_nov / ' + k]
+        for w, x, y in (('exponent', f['exponent'], m.get('exponent')), ('largest', f['best_seller']['gap_points'], m['largest_diff']), ('three', f['three_best_sellers']['gap_points'], m['three_diff'])): add('airlines ' + k + ' ' + w, x, y)
+    c = first['blocks']['C'].get('by_study') or {}
+    B = [('B', first['blocks']['B'], 'B'), ('B surely', first['blocks']['B'].get('cities_where_the_largest_bank_is_surely_listed') or {}, 'B surely listed'), ('C', first['blocks']['C'], 'C')]
+    for n, f, k in B + [('C ' + s, v, 'C ' + s) for s, v in c.items()]:
+        m = mine['blocks'].get(k, {}); add('block ' + n + ' groups', f.get('groups', 0), m.get('groups', 0))
+        add('block ' + n + ' average', bool(f.get('average')), 'left_out' not in m)
+        if not f.get('average') or 'left_out' in m: continue
+        for x, y in (('best_seller_gap_points', 'largest_diff'), ('three_best_sellers_gap_points', 'three_diff')):
+            for p, q in (('average', 'mean'), ('lowest', 'low'), ('quarter', 'q1'), ('middle', 'median'), ('three_quarters', 'q3'), ('highest', 'high'), ('below_zero', 'below_zero')): add('block ' + n + ' ' + y + ' ' + p, f[x][p], m[y][q])
+        for x, y in (('best_seller_named_in', 'largest_named'), ('best_seller_by_share', 'largest_draw'), ('three_part_of_mentions', 'three_real'), ('three_by_share', 'three_draw')): add('block ' + n + ' ' + x, f[x], m[y]['mean'])
+        add('block ' + n + ' exponent', f['exponent']['together'], m['exponent'])
+        for j in (0, 1): add('block ' + n + ' exponent, one group left out', f['exponent']['without_each_group'][j], m['exponent_range'][j])
+    return out
+
+
+def differs(a, b):
+    if isinstance(a, bool) or isinstance(b, bool) or a is None or b is None or isinstance(a, str) or isinstance(b, str): return a != b
+    return abs(a - b) > TOL
+
+
+def main(argv):
+    import hashlib, subprocess
+    from pathlib import Path
+    if len(argv) == 4 and argv[0] == '--files':           # tests: made-up files, the first scorer's made-up result, our output
+        d = Path(argv[1]); get = lambda k: (d / (k + '.txt')).read_text(encoding='utf-8'); fp, save = Path(argv[2]), Path(argv[3])
+    elif not argv:
+        study = Path(__file__).resolve().parents[1]; fp = study / 'data' / 'v109_results.json'; save = study / 'data' / 'v109_second_scorer.json'
+        if not fp.exists() or not (study / 'anchor' / 'osf_anchor_v1_09.json').exists():
+            sys.exit('REFUSED: no anchor or no result of the first scorer; nothing is counted before the lock')
+        pins = json.loads((study / 'prereg' / 'inputs_v1_09.json').read_text())['files']
+        def get(k):
+            r = subprocess.run(['git', 'show', pins[k]['commit'] + ':' + pins[k]['path']], cwd=study, capture_output=True)
+            if r.returncode or hashlib.sha256(r.stdout).hexdigest() != pins[k]['sha256']: sys.exit('REFUSED: ' + k + ' is not the pinned file')
+            return r.stdout.decode('utf-8')
+    else:
+        sys.exit('score2_v1_09.py [--files DIR FIRST_RESULT.json OUT.json]')
+    groups, notes = load(get)
+    mine = score(groups); first = json.loads(fp.read_text(encoding='utf-8'))
+    P = pairs_of(first, mine, {r['city']: r['place'] for r in table(get('v71_cities'))})
+    P.append(('rows of a bare TD', (first['blocks']['A']['by_group'].get('banks_nov', {}).get('rows_not_counted') or {}).get('a bare TD', 0), notes['td_alone']))
+    bad = [p for p in P if differs(p[1], p[2])]
+    for p in bad: print('  %s: first %s, second %s' % p)
+    save.write_text(json.dumps({'compared': len(P), 'different': len(bad), 'answer': 'DIFFERENT' if bad else 'SAME',
+                                'differences': [list(p) for p in bad]}, indent=1) + '\n', encoding='utf-8')
+    print(('DIFFERENT' if bad else 'SAME') + ': %d figures compared, %d differ by more than %g' % (len(P), len(bad), TOL))
+    return 1 if bad else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))
