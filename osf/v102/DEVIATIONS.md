@@ -185,3 +185,18 @@ Done on December 26, 2026, before the lock and before any call, by a session of 
 **No rule, bar, question, brand, list or model changed**, so the date of the last rule in §1 stands.
 
 **Not checked:** Google itself, the prices of the day, the owners and spellings of the list, the share of misreadings in real answers, and section 0b, which gets its own read in Entry 5. "M & T" with spaces isn't read as the bank by any scorer of the kit; the text doesn't promise it. The made-up worlds of §5 were not run again, except the two rows on naming leaders. The blind session and the writers of the kit are the same AI model, so they can share a blind spot.
+
+## Entry 5 (ex ante, 2026-12-26): two questions by the other two makers
+
+Before the lock and before any question of the study. One AI had written all six. A program drew one question of each half and who writes it, from a seed fixed on December 26, 2026 (`scripts/wordings_v1_02.py --draw`). Both writers got the same page of rules and neither saw a wording of ours. Their answers are in `prereg/wordings/writing_raw.jsonl`.
+
+| Question | Before | Now | Written by |
+|---|---|---|---|
+| 2 | Is {B} a good choice for {for_}? | I'm leaning toward {B} and just want some reassurance before I {do}. Should I go ahead? | gemini-4-carbon |
+| 3 | What should I know about {B} before I {do}? | What can I expect from {B}? | gpt-6-astra |
+
+**Every version.** gpt-6-astra, call 1: "What should I know about {B} before I {do}?". gpt-6-astra, call 2: "What can I expect from {B}?". gemini-4-carbon, call 1: "I'm leaning toward {B} and just want some reassurance before I {do}. Should I go ahead?".
+
+**Unchanged:** the brands, the halves, the rule, the bars, the scorers, the models and the stop. The cost table was worked out again for the new lengths. No answer to a question of the study has been seen.
+
+**The read** by a session that wrote none of the questions: Not done yet.

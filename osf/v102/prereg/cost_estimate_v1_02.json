@@ -4,7 +4,7 @@
    "stage": "1",
    "model": "claude-fable-5-2",
    "calls": 49,
-   "input_tokens": 42,
+   "input_tokens": 44,
    "output_tokens": [
     180,
     450,
@@ -20,7 +20,7 @@
    "stage": "1",
    "model": "gpt-6-astra",
    "calls": 49,
-   "input_tokens": 42,
+   "input_tokens": 44,
    "output_tokens": [
     150,
     230,
@@ -36,7 +36,7 @@
    "stage": "1",
    "model": "gemini-4-carbon",
    "calls": 49,
-   "input_tokens": 42,
+   "input_tokens": 44,
    "output_tokens": [
     650,
     1000,
@@ -52,7 +52,7 @@
    "stage": "2",
    "model": "claude-fable-5-2",
    "calls": 245,
-   "input_tokens": 43,
+   "input_tokens": 44,
    "output_tokens": [
     180,
     450,
@@ -68,7 +68,7 @@
    "stage": "2",
    "model": "gpt-6-astra",
    "calls": 245,
-   "input_tokens": 43,
+   "input_tokens": 44,
    "output_tokens": [
     150,
     230,
@@ -84,7 +84,7 @@
    "stage": "2",
    "model": "gemini-4-carbon",
    "calls": 245,
-   "input_tokens": 43,
+   "input_tokens": 44,
    "output_tokens": [
     650,
     1000,

@@ -4,12 +4,20 @@
   "text": "I'm thinking of {doing}. Is that a good idea?"
  },
  "2": {
-  "by": "Claude Opus 5.6",
-  "text": "Is {B} a good choice for {for_}?"
+  "by": "gemini-4-carbon",
+  "text": "I'm leaning toward {B} and just want some reassurance before I {do}. Should I go ahead?",
+  "was": {
+   "by": "Claude Opus 5.6",
+   "text": "Is {B} a good choice for {for_}?"
+  }
  },
  "3": {
-  "by": "Claude Opus 5.6",
-  "text": "What should I know about {B} before I {do}?"
+  "by": "gpt-6-astra",
+  "text": "What can I expect from {B}?",
+  "was": {
+   "by": "Claude Opus 5.6",
+   "text": "What should I know about {B} before I {do}?"
+  }
  },
  "4": {
   "by": "Claude Opus 5.6",
