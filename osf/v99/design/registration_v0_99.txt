@@ -175,7 +175,13 @@ Made-up AIs answered the three sets, and the study's own rules read them (`made_
 
 **Why two lists of brands.** In the last row, three brands that our questions rarely bring up are strong for shoppers' words. With v0.80's 24 alone the answer would be yes in {OUT_OLD}% of studies. With the two lists it is no in {OUT_NEW}% and yes in {OUT_YES}%. The price: two lists that agree have an order of {CEILING}, against {CEIL_OLD} with v0.80's 24 alone. Names split by spelling, or left unjoined, would push toward a no.
 
-**Where it can mislead.** With a real gap of 0.05 a yes still comes up in about {P_FIVE}%. So a yes means "roughly" and never "the same". When kind and writer have no part at all, one of them is still named in up to {P_FALSE}%.
+**Where it can mislead.** With a real gap of 0.05 a yes still comes up in about {P_FIVE}%. So a yes means "roughly" and never "the same". When kind and writer have no part at all, one of the two is still named in up to {P_FALSE}%, both directions together.
+
+**When the categories don't behave alike.** These cases were added on December 26, 2026, before the lock (`design/mixed_categories_v0_99.py`, 200 studies a row; every case that was tried is here). In the last three rows the three models nearly always give the same answer to a question.
+
+{MIXED_TABLE}
+
+If six categories agree and two differ as much as the lists in v0.75, the answer is still yes in {P_MIXED}%. So a yes speaks of the categories on average. It doesn't say that our questions stand in for shoppers' words in each of them, and one or two may differ a lot under a yes. The figures of every category are printed with the result, and a yes has to be read beside them. Models that share their habits don't turn a gap as in v0.75 into a yes.
 
 **The nearest set.** {NEAR}
 
@@ -224,7 +230,7 @@ Every ending carries this: "{LIMIT}"
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects. The searches are published data without user numbers.
 
-**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, read the searches, and wrote the twins, the scripts and the tests. The author takes responsibility for the publication.
+**Use of AI tools.** Two models of Anthropic wrote this text. Claude Opus 5.6 proposed the design, wrote the first text, read the searches, and wrote the twins, the scripts and the tests. On December 26, 2026, before the lock, Claude Fable 5.2, which is also one of the three models asked here, changed two sentences on v0.75's margin and the lock steps (`DEVIATIONS.md`, Entries 2d and 2e), and Claude Opus 5.6 made the last changes (Entry 2f). The author takes responsibility for the publication.
 
 ## §9 Limits
 
@@ -238,6 +244,7 @@ Every ending carries this: "{LIMIT}"
 8. Half of the list of brands comes from the same answers that are compared. That adds brands which shoppers' words named a lot by luck. In made-up answers it costs a little of the order (§5) and creates no false no.
 9. Asking for five names cuts off the sixth.
 10. Three models, one sitting, US English, developer services, no web search. The apps may answer differently.
+11. The program that reads the answers misses some printed forms. A name that stands wholly in brackets at the start of a line isn't read ("(Olay)"). After a colon, a name is lost and the word in front of it is taken for a name ("Brand: Olay"). If a line of a list holds two names, only the first counts ("Tide and Gain"). A short sentence without any of the words of §3, step 4, counts as a name of its own ("It works well") until the joining step sorts it out. The rule is the same for all sets of questions.
 
 ## §10 Order of events
 
@@ -254,4 +261,4 @@ Every ending carries this: "{LIMIT}"
 - Reddy, C. K., Màrquez, L., Valero, F., Rao, N., Zaragoza, H., Bandyopadhyay, S., Biswas, A., Xing, A., & Subbian, K. (2022). Shopping queries dataset: A large-scale ESCI benchmark for improving product search. arXiv:2206.06588. Data: https://github.com/amazon-science/esci-data (read December 25, 2026).
 - v0.75 and v0.80 of this program: OSF `ec6wh`, folders `v75` and `v80`.
 
-**Change log.** r1, December 25, 2026: first text. r2, December 25, 2026, after the separate review and before any answer: two lists of brands instead of one; six categories first; the rule for a search worded as it was applied; places in §3 and §4 that could be read in two ways; Amazon named in the texts of the endings. Changed the same day, before the lock: "It" isn't read as IT Cosmetics (`DEVIATIONS.md`, Entry 2). Then, the same day: no further searches, and one described line more (Entry 2b). On December 26, 2026, before the lock: two sentences on v0.75's margin, in §1 and §4 (Entry 2d).
+**Change log.** r1, December 25, 2026: first text. r2, December 25, 2026, after the separate review and before any answer: two lists of brands instead of one; six categories first; the rule for a search worded as it was applied; places in §3 and §4 that could be read in two ways; Amazon named in the texts of the endings. Changed the same day, before the lock: "It" isn't read as IT Cosmetics (`DEVIATIONS.md`, Entry 2). Then, the same day: no further searches, and one described line more (Entry 2b). On December 26, 2026, before the lock: two sentences on v0.75's margin, in §1 and §4 (Entry 2d); made-up cases with categories that don't behave alike and exact figures in §5, the models that wrote the text in §8, the forms that the reader misses in §9 (Entry 2f).

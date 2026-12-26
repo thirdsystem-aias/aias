@@ -79,3 +79,18 @@ Done on December 26, 2026, before any call of this study, by the session of Entr
 **What changed.** `LOCK_STEPS.md` and one new program in `checks/`, nothing else. Every push now stands in a block of its own, which can be run again. After the push the block asks origin, and it goes on only if origin shows the commit. Every block that has to come after a push asks origin first. The anchor waits for the receipt of the deposit, and the calls wait for the receipt of the anchor's deposit. One step is new: the joins of spellings and the entry that names them are pushed before the score, and the score refuses to start until origin shows them. Before, they were committed before the score and pushed with the result. A new program, `checks/lock_steps_check_v0_99.py`, reads the lock steps, and section 1 runs it before the lock. It fails if a push isn't followed by that question to origin, or if the score could start before the joins are on origin. One sentence of the steps was wrong and is set right: after the joins, the spellings of a new brand stay on the list of names. The spellings joined to a listed brand leave it, and so do the lines that are no brand. The line that copies the tagged files for the deposit no longer sends `git archive` through a pipe into `tar`. On made-up runs that pipe ended with an error by chance, in 2 of 80 tries, with every file in place, and it stopped a block once.
 
 **What it does to the study.** Nothing. The registration, the questions, the calls, the rules, the bars, the three scorers and every file in `scripts/` are unchanged. The registration's promise on the joins (§3: committed before the score and named in this log) stands, and the steps now ask for more than it does.
+
+## Entry 2f: section 5 on mixed categories, exact figures, and three smaller corrections of the text (before the lock)
+
+Done on December 26, 2026, before any call of this study, by Claude Opus 5.6, in the session that had made Entries 2d and 2e as Claude Fable 5.2. **No other session has reviewed this entry yet.**
+
+**What was seen.** v0.80 had been scored and was public by then. This session opened none of its answers, codes or results. It did read one line with the main result of v1.45, a free study on v0.80's answers: whether several writers do better than one was undetermined, and at the same number of questions three writers cut the squared miss by 16%. The four corrections had been decided before that line was read, and none of them rests on it.
+
+| Where | What was wrong or missing | What the text says now |
+|---|---|---|
+| §5 | No made-up case had categories that don't behave alike, and none had models that share their habits | Seven cases, all that were tried, with their program and file in `design/`. With six categories alike and two with a gap as in v0.75 the answer is still yes in 63% of studies. So a yes speaks of the categories on average and has to be read beside each category's figures |
+| §5 | "Up to 8%" counted one direction only. Halves were rounded away, so 0.5% was printed as 0% | 9.5%, both directions together. All shares in §5 are printed as they came out, 0.5% (1 of 200 studies) included |
+| §8 | One model was named as the writer of the text | Both are named, with what each did |
+| §9 | It didn't say which printed forms the reader misses | Limit 11 names four of them |
+
+**What it does to the study.** No question, call, rule, bar, label, scorer or sentence of an ending was changed, and no file in `scripts/`. The weakness in the first row is described and not mended: the rule for a yes is the same as before.
