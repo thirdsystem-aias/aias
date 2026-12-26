@@ -1,7 +1,7 @@
 ---
 title: "Does a Brand's Line Work on AI? A Pre-Registered Test of 77 US Advertising Lines"
 subtitle: "AIAS™ v0.85"
-date: "25 December 2026"
+date: "25 December 2026. Corrected after publication (log, Entry 5)"
 mainfont: "Carlito"
 fontsize: 11pt
 geometry: [letterpaper, margin=1in]
@@ -50,7 +50,7 @@ ORCID: \href{https://orcid.org/0009-0003-8968-9990}{0009-0003-8968-9990}\\[20pt]
 Pre-registration: \texttt{v0.85-prereg-r1} (commit \texttt{8fa15a58}), locked on 25 December 2026 (UTC)\\
 Answers collected: 25 December 2026 (UTC)\\[16pt]
 
-Working paper, 25 December 2026
+Working paper, 25 December 2026. Corrected after publication (log, Entry 5)
 
 \end{center}
 \end{titlepage}
@@ -71,7 +71,7 @@ Among people, Romaniuk (2018) measures a brand asset by two figures. Fame is the
 
 A gain would have a simple explanation that has nothing to do with advertising. **A model that has never seen the line, and only knows what each brand sells or is known for, would show the same gain.** The study was not built to exclude this, and the registration says so. A yes is therefore a statement about a brand and an idea. It says nothing about the line.
 
-Earlier work has tested models on slogans for other purposes. Ożóg et al. (2026) ask four small open models which brand a slogan belongs to, as part of a method for making models forget brands. Moore (2026) audits the recall of 1,000 business software brands by category, without slogans. On pictures, models often give a brand for logos that hold no text (Li et al., 2025), and one image model still produced recognizable cars after the badge was removed (Malarz et al., 2025). No study was found that asks for the idea of a line as a buyer would and counts who is recommended. The search took one evening and is no proof that none exists.
+Earlier work has tested models on slogans for other purposes. Ożóg et al. (2026) ask four small open models which brand a slogan belongs to, as part of a method for making models forget brands. Moore (2026) audits the recall of 1,000 business software brands by category, without slogans. On pictures, models often give a brand for logos that hold no text (Li et al., 2025), and in 99 finished images of BMW cars from which the badge had been removed, a model that reads images still recognized the brand every time (Malarz et al., 2025). No study was found that asks for the idea of a line as a buyer would and counts who is recommended. The search took one evening and is no proof that none exists.
 
 # 2. Method
 
@@ -146,7 +146,7 @@ Models that know only fame, guess the leader or know slogans word for word are n
 
 ## 2.7 Order of events
 
-The registration, the ideas, the questions and the scorers were locked at a public tag on 25 December 2026 (UTC) and deposited. A separate session of the same AI model had reviewed the study and written its own scorer from the text alone. The text of this paper for every possible result was written after the lock and before the first call, and a program filled in the figures and chose the sentences. Some of the wording was corrected before the score, without sight of any answer, and Entry 3 of the study's log lists those changes. After the score, names, grammar and layout were corrected, and the abstract was changed to say how much the lines differ. Entry 4 lists this. From the first call to the last it took about an hour and a half, and the calls cost $9.00. The scorer ran once.
+The registration, the ideas, the questions and the scorers were locked at a public tag on 25 December 2026 (UTC) and deposited. A separate session of the same AI model had reviewed the study and written its own scorer from the text alone. The text of this paper for every possible result was written after the lock and before the first call, and a program filled in the figures and chose the sentences. Some of the wording was corrected before the score, without sight of any answer, and Entry 3 of the study's log lists those changes. After the score, names, grammar and layout were corrected, and the abstract was changed to say how much the lines differ. Entry 4 lists this, and Entry 5 lists three corrections made after publication. From the first call to the last it took about an hour and a half, and the calls cost $9.00. The scorer ran once.
 
 The drafter had seen people's scores for the lines and the naming rates of the brands while writing the rules. No model had been asked any of these questions.
 
@@ -154,7 +154,7 @@ The drafter had seen people's scores for the lines and the naming rates of the b
 
 ## 3.1 Answers
 
-The models answered all 1,704 calls. Of the 1,116 answers to buyers' questions, 3 name no brand (0 by Claude Fable 5.2, 2 by GPT-6 Astra and 1 by Gemini 4 Carbon). They count as not naming the owner.
+The models answered all 1,704 calls. A call that failed was sent again. Of the 1,116 answers to buyers' questions, 3 name no brand (0 by Claude Fable 5.2, 2 by GPT-6 Astra and 1 by Gemini 4 Carbon). They count as not naming the owner.
 
 ## 3.2 The lift
 
@@ -205,7 +205,7 @@ These three readings are further tests, and they err more often than the main on
 
 Shown the line itself, the models name its owner in 89% of answers on average. Of the answers that name any brand, 84% name the owner and no other. The owner is given in at least 90% of answers for 61 of the 77 lines. Knowing a line is a different matter from recommending its brand. Of these 61 lines, 32 have a lift under ten points.
 
-For the 13 other assets the owner is named in 100%. The eight made-up lines are given to some brand in 63% of answers and to the most named brand of the category in 21%. People's scores and the models' knowledge of a line have a rank correlation of 0.49 (0.29 to 0.65) inside the categories. This figure carries no label.
+For the 13 other assets the owner is named in 100%. The eight made-up lines are given to some brand in 63% of answers and to the most named brand of the category in 21%. People's scores and the models' knowledge of a line have a rank correlation of 0.49 (0.29 to 0.65) inside the categories, with the brand's usual naming rate held. Without that it is 0.46 (0.25 to 0.63). This figure carries no label.
 
 ## 3.8 A check made after the result
 
@@ -279,7 +279,7 @@ González Castro, P. U. (2026). *How Far Would a Brand's AI Score Move with Othe
 
 Li, S., Chen, H., Cai, Y., Ye, Q., Chen, L., Yuan, J., & Wang, Y. (2025). Vision language models map logos to text via semantic entanglement in the visual projector. *arXiv preprint* arXiv:2510.12287. Read in abstract only.
 
-Malarz, D., Manjak, F., Zięba, M., Spurek, P., & Kasymov, A. (2025). From unlearning to UNBRANDING: A benchmark for trademark-safe text-to-image generation. *arXiv preprint* arXiv:2512.13953.
+Malarz, D., Manjak, F., Zięba, M., Spurek, P., & Kasymov, A. (2025). From unlearning to UNBRANDING: A benchmark for trademark-safe text-to-image generation. *arXiv preprint* arXiv:2512.13953, version 2.
 
 Moore, B. (2026). Brand recall and category accuracy in language models: An audit of 1,000 B2B SaaS brands. *arXiv preprint* arXiv:2611.33322.
 

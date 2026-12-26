@@ -18,7 +18,7 @@ A_KNOWN = {True: "The models give the right brand for nearly every line that the
 A_JOBS = {"C": "", "F": "A model can know a line and still give its brand less than ten points more on the line's idea, as with {{n_known_low}} of the 77 lines.", "U": "", "X": ""}
 
 # ---------------------------------------------------------------- 3.1
-GOT = {True: "The models answered {{n_answers}} of the 1,704 calls ({{got}}). Another {{n_missing}} stayed without an answer after the repeats.", False: "The models answered all 1,704 calls."}
+GOT = {True: "The models answered {{n_answers}} of the 1,704 calls ({{got}}). Another {{n_missing}} stayed without an answer after the repeats.", False: "The models answered all 1,704 calls. A call that failed was sent again."}
 NOBRAND = {True: "Each of the {{buyers}} answers to buyers' questions names a brand.", False: "Of the {{buyers}} answers to buyers' questions, {{nobrand}} name no brand ({{nobrand_by}}). They count as not naming the owner."}
 FAULT = {
     "answers": "{{bad_model}} answered {{bad_n}} of its {{bad_of}} questions ({{bad_pct}}). The registration asks for at least 90% from every model.",
@@ -66,7 +66,8 @@ SIDE_CARE = "These three readings are further tests, and they err more often tha
 SHOWN = "Shown the line itself, the models name its owner in {{fame}} of answers on average. Of the answers that name any brand, {{unique}} name the owner and no other. The owner is given in at least 90% of answers for {{known}} of the 77 lines."
 KNOWN_NO = "Knowing a line is a different matter from recommending its brand. Of these {{known}} lines, {{n_known_low}} have a lift under ten points."
 KNOWN_YES = "None of these lines has a lift under ten points."
-SHOWN_REST = "For the 13 other assets the owner is named in {{fame_other}}. The eight made-up lines are given to some brand in {{made}} of answers and to the most named brand of the category in {{made_lead}}. People's scores and the models' knowledge of a line have a rank correlation of {{fame_link}} ({{fame_link_ci}}) inside the categories. This figure carries no label."
+FAME_FREE = " Without that it is 0.46 (0.25 to 0.63)."      # after publication (log, Entry 5): papers/v0_85/posthoc_fame_v0_85.json
+SHOWN_REST = "For the 13 other assets the owner is named in {{fame_other}}. The eight made-up lines are given to some brand in {{made}} of answers and to the most named brand of the category in {{made_lead}}. People's scores and the models' knowledge of a line have a rank correlation of {{fame_link}} ({{fame_link_ci}}) inside the categories, with the brand's usual naming rate held.{0} This figure carries no label."
 
 # ---------------------------------------------------------------- 3.8, after the result (Entry 4)
 POST = """## 3.8 A check made after the result
@@ -113,5 +114,5 @@ def blocks(res):
             "spread": SPREAD, "few": FEW if res.few else "", "parts": PARTS, "rest": REST, "odd": ODD[bool(res.odd)], "low": LOW[bool(res.low)],
             "leader": LEADER, "leader_says": side["leader"], "outside": OUTSIDE if res.outside else "", "check": CHECK, "check_says": side["checkable"], "check_read": CHECK_READ.get((h, res.v["checkable"]), ""),
             "people": PEOPLE, "people_says": side["link"], "reverse": REVERSE if res.reverse else "", "side_care": SIDE_CARE,
-            "shown": SHOWN, "known_no": "" if not int(res.val["known"]) else KNOWN_NO if int(res.val["n_known_low"]) else KNOWN_YES, "post": POST if res.post else "", "known_all": QUOTE.format(reg["KNOWN"]) if res.known else "", "shown_rest": SHOWN_REST,
+            "shown": SHOWN, "known_no": "" if not int(res.val["known"]) else KNOWN_NO if int(res.val["n_known_low"]) else KNOWN_YES, "post": POST if res.post else "", "known_all": QUOTE.format(reg["KNOWN"]) if res.known else "", "shown_rest": SHOWN_REST.replace("{0}", "" if res.madeup else FAME_FREE),
             "d3": D3, "romaniuk": ROMANIUK[h], "practice": PRACTICE.format(PRACTICE_WORDS[h]), "practice_row": PRACTICE_ROW}

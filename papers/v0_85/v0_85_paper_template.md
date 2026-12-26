@@ -71,7 +71,7 @@ Among people, Romaniuk (2018) measures a brand asset by two figures. Fame is the
 
 A gain would have a simple explanation that has nothing to do with advertising. **A model that has never seen the line, and only knows what each brand sells or is known for, would show the same gain.** The study was not built to exclude this, and the registration says so. A yes is therefore a statement about a brand and an idea. It says nothing about the line.
 
-Earlier work has tested models on slogans for other purposes. Ożóg et al. (2026) ask four small open models which brand a slogan belongs to, as part of a method for making models forget brands. Moore (2026) audits the recall of 1,000 business software brands by category, without slogans. On pictures, models often give a brand for logos that hold no text (Li et al., 2025), and one image model still produced recognizable cars after the badge was removed (Malarz et al., 2025). No study was found that asks for the idea of a line as a buyer would and counts who is recommended. The search took one evening and is no proof that none exists.
+Earlier work has tested models on slogans for other purposes. Ożóg et al. (2026) ask four small open models which brand a slogan belongs to, as part of a method for making models forget brands. Moore (2026) audits the recall of 1,000 business software brands by category, without slogans. On pictures, models often give a brand for logos that hold no text (Li et al., 2025), and in 99 finished images of BMW cars from which the badge had been removed, a model that reads images still recognized the brand every time (Malarz et al., 2025). No study was found that asks for the idea of a line as a buyer would and counts who is recommended. The search took one evening and is no proof that none exists.
 
 # 2. Method
 
@@ -136,7 +136,7 @@ Models that know only fame, guess the leader or know slogans word for word are n
 
 ## 2.7 Order of events
 
-The registration, the ideas, the questions and the scorers were locked at a public tag on 25 December 2026 (UTC) and deposited. A separate session of the same AI model had reviewed the study and written its own scorer from the text alone. The text of this paper for every possible result was written after the lock and before the first call, and a program filled in the figures and chose the sentences. Some of the wording was corrected before the score, without sight of any answer, and Entry 3 of the study's log lists those changes. After the score, names, grammar and layout were corrected, and the abstract was changed to say how much the lines differ. Entry 4 lists this. From the first call to the last it took {{hours}}, and the calls cost ${{cost_usd}}. The scorer ran once.
+The registration, the ideas, the questions and the scorers were locked at a public tag on 25 December 2026 (UTC) and deposited. A separate session of the same AI model had reviewed the study and written its own scorer from the text alone. The text of this paper for every possible result was written after the lock and before the first call, and a program filled in the figures and chose the sentences. Some of the wording was corrected before the score, without sight of any answer, and Entry 3 of the study's log lists those changes. After the score, names, grammar and layout were corrected, and the abstract was changed to say how much the lines differ. Entry 4 lists this, and Entry 5 lists three corrections made after publication. From the first call to the last it took {{hours}}, and the calls cost ${{cost_usd}}. The scorer ran once.
 
 The drafter had seen people's scores for the lines and the naming rates of the brands while writing the rules. No model had been asked any of these questions.
 
@@ -269,7 +269,7 @@ González Castro, P. U. (2026). *How Far Would a Brand's AI Score Move with Othe
 
 Li, S., Chen, H., Cai, Y., Ye, Q., Chen, L., Yuan, J., & Wang, Y. (2025). Vision language models map logos to text via semantic entanglement in the visual projector. *arXiv preprint* arXiv:2510.12287. Read in abstract only.
 
-Malarz, D., Manjak, F., Zięba, M., Spurek, P., & Kasymov, A. (2025). From unlearning to UNBRANDING: A benchmark for trademark-safe text-to-image generation. *arXiv preprint* arXiv:2512.13953.
+Malarz, D., Manjak, F., Zięba, M., Spurek, P., & Kasymov, A. (2025). From unlearning to UNBRANDING: A benchmark for trademark-safe text-to-image generation. *arXiv preprint* arXiv:2512.13953, version 2.
 
 Moore, B. (2026). Brand recall and category accuracy in language models: An audit of 1,000 B2B SaaS brands. *arXiv preprint* arXiv:2611.33322.
 

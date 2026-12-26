@@ -171,3 +171,30 @@ b2fbf73e8e29c7181883130d1d7124c3e059046f9a995823256af73c0ea4e14f  papers/v0_85/t
 ```
 
 **Effect on the question, the lines, the ideas, the questions, the rules and the scorers:** none.
+
+## Entry 5 (after publication, December 25, 2026): a source, a figure and a call
+
+**When and why.** This entry was made at 20:27 US Central on December 25, 2026, after the result and its texts were public. Another session of the same AI model read the study as an outsider. A second one checked each point against the source and the files. No label, lift, interval or rule is changed.
+
+1. **A source was told wrongly.** The paper said that an image model "still produced recognizable cars after the badge was removed" (Malarz et al., 2025). In that paper (arXiv:2512.13953, version 2, section 6) the badges were removed from 99 finished images of BMW cars, and a model that reads images still recognized the brand every time. The registration had it right.
+2. **What a correlation holds.** The paper gave 0.49 (0.29 to 0.65) for people's scores and the models' knowledge of a line "inside the categories". The figure also holds the brand's usual naming rate, and the paper didn't say so. Without that it is 0.46 (0.25 to 0.63). This figure carries no label. `posthoc_fame_v0_85.py` works out both and prints no score of a line.
+3. **One call.** A call to Gemini 4 Carbon timed out and was sent again, as the steps of the study provide. The raw file has both rows. The paper said that the models answered all 1,704 calls, which is true, and now adds that a failed call was sent again.
+
+The report has none of the three and stays as it was, TS-BR-v0.85-r1. On the site only the paper changes.
+
+**SHA-256 of the files that changed**
+
+```
+a4ea8b478d1128fe176cfc8e7a158a03b58ed708817a477db650becac8ddeda9  papers/v0_85/texts_v0_85.py
+f27bb9adc218eead6cd9cae233ecbd9f8d4353a9d51113c84572af0d1d09b9a2  papers/v0_85/v0_85_paper_template.md
+69e4ef2937195fdc9b230203587d59cfd2f48d82c77a080579efcbaf3f1a30a3  papers/v0_85/posthoc_fame_v0_85.py
+f69615a6150b44abf1c54e26900e550324b0acc9f1e7194276e2ffefcd077ed7  papers/v0_85/posthoc_fame_v0_85.json
+```
+
+## Entry 6 (after the result, December 25, 2026): a report in plainer words
+
+TS-BR-v0.85-r2 is a report in plainer words. It is now the report on the study's page. Another session of the same AI model wrote it after the result, and a second one worked out its figures again from the public files. No person checked the figures. The earlier version stays available.
+
+SHA-256 of the PDF: `eeabfc41502f795aa554b0b0c6cd4cd42fb2f7b143a4458d5da509d25e33f1d1`
+
+**Effect on the questions, the rules, the registered figures and the verdicts:** none.
