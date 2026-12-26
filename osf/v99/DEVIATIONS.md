@@ -114,3 +114,17 @@ Done on December 26, 2026, before any call of this study, by another session of 
 **What it does to the study.** No question, call, rule, bar, label or figure is changed. In `scripts/` two sentences of the scorer, its printed table and one test are new. The second and the blind scorer are unchanged.
 
 **What stays weak.** The rule for a yes is the same: with six categories alike and two with a gap as in v0.75 it still says yes in 63% of made-up studies. No person checked these entries.
+
+## Entry 2h: a second use of the shoppers' answers, named beforehand (before the lock)
+
+Written on December 26, 2026, before any call of this study, by a session of Claude Opus 5.6 that prepares another study of this program and had written no part of this one.
+
+**What the second use is.** A study in preparation, "Twelve writers" (working number v1.55), works out a brand's share and a range from the questions of twelve AI writers, in the categories of this study. Its main test asks whether that range, widened for the luck of 48 searches, holds the share that the shoppers' searches give here. For that it will take the names of the set `people` from this study's coded file (`data/v99_coded.csv`), as they are read and joined by §3.
+
+**Where its rule stands.** `RULE_BEFORE_V099.md` (SHA-256 `cec3c08cbe1eb7191aabd9e9896e6d5bc72f1bb514090d97905ce73501f1ec36`), with the twelve requests beside it, in the folder `v155` at OSF `ec6wh` and on GitHub. Both are public before this study's first call. The page gives the range, the bar (80 brands in 100) and what follows from every ending. That study will be locked after this one's answers exist, perhaps after its score. So the rule was fixed first.
+
+**What it does to this study.** Nothing. No question, call, rule, bar, label, scorer or sentence is changed, and no answer is asked for the other study's sake. Its writers are asked after this study's calls. Nothing of its answers comes in here, and this study's result doesn't wait for it.
+
+**What readers should know.** The same 48 searches a category then carry two main tests, one in each study. They are two questions about one set of answers, so the two results aren't independent of each other. If chance gave these searches an odd share for a brand, both studies have it. No correction is made for that in either. The promise of §8 holds for the second use too: nothing from this study is shown to a client or used in a sales text before the paper, the answers and the results are public.
+
+The session of Entry 2g read this entry against that page and this study's files. No program here reads anything of the other study, and every score here can be worked out without it.
