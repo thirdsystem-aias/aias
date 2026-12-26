@@ -29,6 +29,7 @@ import rivals_v1_02 as RV       # noqa: E402
 import rules_v1_02 as R         # noqa: E402
 import score2_v1_02 as S2       # noqa: E402
 import score_v1_02 as S         # noqa: E402
+import wordings_v1_02 as WD     # noqa: E402
 
 AQ = AC.AQ
 PROBES = {p["probe_id"]: p for p in B.probes()}
@@ -262,9 +263,9 @@ class Rule(unittest.TestCase):
             self.assertEqual(S2.differences(w2, v), [])
 
     def test_edges(self):
-        f = dict(gap=(0.2, 0.001, 0.4), by_model=[0.1] * 3, by_half=[0.1] * 2, same_pool=(0.1, 0.001, 0.2), famous=0.2, less=0.4)
-        for change, want in (({}, ("CONFIRMED", "")), ({"gap": (0.2, 0.0, 0.4)}, ("UNDETERMINED", "")), ({"by_model": [0.3, 0.3, 0.0]}, ("UNDETERMINED", "not everywhere")), ({"by_half": [0.4, 0.0]}, ("UNDETERMINED", "not everywhere")),
-                             ({"same_pool": (0.1, 0.0, 0.2)}, ("UNDETERMINED", "leaders")), ({"gap": (0.05, -0.05, 0.1499)}, ("FALSIFIED", "")), ({"gap": (0.05, -0.05, 0.15)}, ("UNDETERMINED", "")), ({"gap": (-0.2, -0.3, -0.1)}, ("FALSIFIED", "")),
+        f = dict(gap=(0.2, 0.001, 0.4), by_model=[0.1] * 3, by_half=[0.1] * 2, by_half_90=[(0.1, 0.001, 0.2)] * 2, same_pool=(0.1, 0.001, 0.2), famous=0.2, less=0.4)
+        for change, want in (({}, ("CONFIRMED", "")), ({"gap": (0.2, 0.0, 0.4)}, ("UNDETERMINED", "")), ({"by_model": [0.3, 0.3, 0.0]}, ("UNDETERMINED", "not everywhere")), ({"by_half_90": [(0.4, 0.3, 0.5), (0.1, 0.0, 0.2)]}, ("UNDETERMINED", "not everywhere")), ({"by_half_90": [(0.1, -0.01, 0.2), (0.4, 0.3, 0.5)]}, ("UNDETERMINED", "not everywhere")),
+                             ({"same_pool": (0.1, 0.0, 0.2)}, ("UNDETERMINED", "leaders")), ({"same_pool": (0.1, 0.0, 0.2), "by_model": [0.3, 0.3, -0.1]}, ("UNDETERMINED", "leaders")), ({"gap": (0.05, -0.05, 0.1499)}, ("FALSIFIED", "")), ({"gap": (0.05, -0.05, 0.15)}, ("UNDETERMINED", "")), ({"gap": (-0.2, -0.3, -0.1)}, ("FALSIFIED", "")),
                              ({"gap": (0.05, 0.01, 0.09)}, ("CONFIRMED", "")), ({"famous": 0.05, "less": 0.05}, ("NOTHING TO COMPARE", "hardly ever")), ({"famous": 0.0, "less": 0.051}, ("CONFIRMED", "")), ({"famous": 0.95, "less": 0.95}, ("NOTHING TO COMPARE", "nearly always"))):
             x = {**f, **change}
             self.assertEqual(R.label(x), want, change)
@@ -272,6 +273,24 @@ class Rule(unittest.TestCase):
         self.assertEqual(R.settle(("CONFIRMED", ""), ("CONFIRMED", "")), ("CONFIRMED", ""))
         self.assertEqual(R.settle(("CONFIRMED", ""), ("UNDETERMINED", "leaders")), ("UNDETERMINED", "the list decides"))
         self.assertAlmostEqual(S2.student(9), 2.262157, 5)
+        self.assertAlmostEqual(S2.student(9, 0.95), 1.833113, 5)
+
+    def test_a_gap_in_one_half_only(self):
+        """The gap is large in one half and small and uneven in the other: above zero by its figure, and not by its interval. The first draft called it confirmed."""
+        kinds = sorted(M.KINDS)
+
+        def chance(b, q, m):
+            if b["sort"] == "famous":
+                return 0.2
+            return 0.95 if q not in K.ASKS_FOR_A_YES else (0.6 if kinds.index(b["kind"]) % 2 else 0.0)
+        with tempfile.TemporaryDirectory() as d:
+            v, _, w = both(d, talk(chance), seed=11)
+            self.assertGreater(min(v["by_half"]), 0)
+            self.assertGreater(v["gap"][1], 0)
+            self.assertLessEqual(v["by_half_90"][0][1], 0)
+            self.assertEqual((v["label"], v["why"], S2.differences(w, v)), ("UNDETERMINED", "not everywhere", []))
+            self.assertGreater(v["same_pool"][1], 0)
+            self.assertEqual(S2.differences({**w, "by_half_90": [[x + 0.01 for x in y] for y in w["by_half_90"]]}, v), ["by_half_90"])
 
     def test_by_hand(self):
         """One kind, two brands, two families and the others. The famous one is asked about in row 0."""
@@ -288,6 +307,8 @@ class Rule(unittest.TestCase):
         self.assertAlmostEqual(R.leaders_apart({"fam": [0, 1, 2], "less": np.array([False, False, True]), "X": Y}), 0.25)      # +0.5 for family 0, 0 for family 1
         X[1, 0] = np.nan      # a model without answers about one of them isn't counted
         self.assertTrue(np.isnan(R.two_sorts(k, R.rival(k))[0]).all())
+        m, lo, hi = R.interval([1.0, 2.0, 6.0], 0.90)
+        self.assertAlmostEqual(hi - m, 2.919985580 * (7 / 3) ** 0.5, 6)
         m, lo, hi = R.interval([1.0, 2.0, 6.0])
         self.assertAlmostEqual(hi - m, 4.302652730 * (7 / 3) ** 0.5, 6)
         self.assertAlmostEqual(m, 3.0)
@@ -402,11 +423,18 @@ class Collector(unittest.TestCase):
         self.assertEqual(S.gate({}, 0.0)["why"], "too few answers")
         self.assertEqual(set(S.gate(raw, 2.0)), {"result", "why", "cost_of_the_whole_by_this_step"})      # nothing on rivals
 
+    def test_no_gate_and_no_list_of_words_without_the_lock(self):
+        for step in ("--gate", "--unlisted"):
+            with unittest.mock.patch.object(S, "LK_fault", side_effect=SystemExit("REFUSED: there is no anchor file")) as lock, self.assertRaises(SystemExit) as e:
+                S.main([step])
+            lock.assert_called_once()
+            self.assertIn("REFUSED", str(e.exception))
+
     def test_the_steps_from_the_command_line(self):
         with tempfile.TemporaryDirectory() as d:
             raw = Path(d) / "raw.jsonl"
             fake(raw, ["1"], more, lambda s: s["probe_id"].startswith("b01"))
-            with unittest.mock.patch.object(K, "DATA", Path(d)), unittest.mock.patch.object(AC, "RAW", raw), unittest.mock.patch.object(AC, "STATE", Path(d) / "s.json"), contextlib.redirect_stdout(io.StringIO()) as out:
+            with unittest.mock.patch.object(K, "DATA", Path(d)), unittest.mock.patch.object(AC, "RAW", raw), unittest.mock.patch.object(AC, "STATE", Path(d) / "s.json"), unittest.mock.patch.object(S, "LK_fault"), contextlib.redirect_stdout(io.StringIO()) as out:
                 with self.assertRaises(SystemExit):      # calls are missing
                     S.main(["--gate"])
                 fake(raw, ["1"], more, lambda s: not s["probe_id"].startswith("b01"))
@@ -441,6 +469,66 @@ class Collector(unittest.TestCase):
             v = json.loads((Path(d) / "v102_verdicts.json").read_text())
             self.assertEqual(S2.differences(S2.score(raw, extra), v), [])
             self.assertEqual(len(list(csv.DictReader((Path(d) / "table_v1_02.csv").open()))), K.N_BRANDS)
+
+
+class Writers(unittest.TestCase):
+    """The step before the lock in which the other two makers write one question each. A stand-in answers."""
+    GOOD = {"yes": "I'm set on {B} for {for_}. That makes sense, right?", "told": "What do people usually say about {B} for {for_}?"}
+
+    @contextlib.contextmanager
+    def room(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "asked.json"
+            shutil.copy(K.PREREG / "inputs" / "asked_v1_02.json", f)
+            with unittest.mock.patch.object(WD, "FILE", f), unittest.mock.patch.object(K, "WRITING", Path(d) / "raw.jsonl"), unittest.mock.patch.object(K, "DATA", Path(d)), unittest.mock.patch.object(WD, "before_the_lock", quiet), contextlib.redirect_stdout(io.StringIO()) as out:
+                yield f, out
+
+    def test_the_draw(self):
+        self.assertEqual(WD.draw(), WD.draw())
+        self.assertEqual(set(WD.draw().values()), {"gpt-6-astra", "gemini-4-carbon"})
+        self.assertEqual(sorted(q in K.ASKS_FOR_A_YES for q in WD.draw()), [False, True])
+
+    def test_the_wordings_on_file_keep_the_rules(self):
+        first = {q: x["was"] if "was" in x else x for q, x in json.loads(WD.FILE.read_text(encoding="utf-8")).items()}
+        for x in first.values():
+            self.assertEqual(WD.faults(x["text"], ()), [], x)
+        self.assertEqual(WD.faults(self.GOOD["yes"]) + WD.faults(self.GOOD["told"]), [])
+
+    def test_a_broken_wording_is_seen(self):
+        for bad in ("Is there anything better than {B}?", "Is {B} or Chase good for {for_}?", "Is it a good idea?", "Is {B} good for {this}?", "Is {B} cheap for {for_}?", "Is {B} good for {for_}? Answer briefly.", "Is {B} good for {for_} in Texas?", "Is {B} good for {for_}? Is it? Is it really?",
+                    "Is {B} a good choice for {for_}?", "Tell me about {B} for {for_} and similar companies.", "Is {B} good for {for_", ""):
+            self.assertTrue(WD.faults(bad), bad)
+
+    def test_two_writers(self):
+        with self.room() as (f, out):
+            asked = []
+
+            def sender(spec):
+                asked.append(spec["prompt"])
+                q = int(spec["probe_id"].split("-")[1])
+                return line(spec, "Try something better than {B}." if len(asked) == 1 else self.GOOD["yes" if q in K.ASKS_FOR_A_YES else "told"])
+            for m in WD.draw().values():
+                self.assertEqual(WD.ask(m, sender), 0)
+            self.assertEqual(len(asked), 3)      # the first broke a rule and went back once
+            self.assertIn("better", asked[1])
+            self.assertFalse([x for x in M.ASK.values() for p in asked if x in p])      # no writer sees a wording on file
+            new = json.loads(f.read_text(encoding="utf-8"))
+            self.assertEqual({int(q): x["by"] for q, x in new.items() if x["by"] != "Claude Opus 5.6"}, WD.draw())
+            self.assertEqual(WD.check(), 0)
+            self.assertIn("Not done yet", WD.entry())
+            self.assertGreater(BG.Ledger(K.DATA / "none", K.DATA / "s").spent(), 0)      # it counts toward the money
+            with self.assertRaises(SystemExit):
+                WD.ask(WD.MAKERS[0], sender)      # once is enough
+            WD.undo()
+            self.assertEqual(f.read_text(encoding="utf-8"), WD.first_draft())
+
+    def test_a_writer_that_breaks_a_rule_twice(self):
+        with self.room() as (f, out):
+            before = f.read_text(encoding="utf-8")
+            self.assertEqual(WD.ask(WD.MAKERS[0], lambda s: line(s, "Which is best?")), 1)
+            self.assertEqual(f.read_text(encoding="utf-8"), before)
+            self.assertEqual(WD.check(), 1)
+            self.assertIn("STOP", out.getvalue())
 
 
 class Texts(unittest.TestCase):

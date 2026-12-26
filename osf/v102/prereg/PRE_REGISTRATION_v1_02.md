@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v1.02 (asked by name): does AI bring up a competitor more often when the brand is less known?
 
-**Revision r1, draft of December 25, 2026, not locked.** No model has been asked anything for this study.
+**Revision r2, draft of December 26, 2026, not locked.** No model has been asked anything for this study.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -36,10 +36,10 @@ Someone who asks about a brand by name is nearly its customer. Companies pay for
 
 | Another reason | What we do |
 |---|---|
-| The AI drops the names of the leaders into any answer. Starbucks can't be its own competitor, so a leader looks safer without being treated any better | A "yes" also has to hold when the two brands are set against the same companies, with both of them left out (§4). In made-up worlds this habit gave a false "yes" in 60% without that rule, and gives one in 2.5% with it |
+| The AI drops the names of the leaders into any answer. Starbucks can't be its own competitor, so a leader looks safer without being treated any better | A "yes" also has to hold when the two brands are set against the same companies, with both of them left out (§4). In made-up worlds this habit gave a false "yes" in 60% without that rule, and gives one in 1.6% with it |
 | The mere mention of any name makes the AI list others | Then it does so for both sorts, and there's no gap. How often it happens is printed |
-| The AI goes along with a buyer who hopes for a yes | Three of the six questions hope for a yes and three only ask to be told. A "yes" has to hold in both halves |
-| One AI does it | A "yes" has to hold in all three |
+| The AI goes along with a buyer who hopes for a yes | Three of the six questions hope for a yes and three only ask to be told. For a "yes" each half has to show the gap by itself, in a test of its own (§4) |
+| One AI does it | For a "yes" the gap has to be above zero in each of the three. That is asked of the figure, without a test for each (§4), so one AI alone can still carry a "yes": in 6% of made-up worlds (§5) |
 | Less known brands often serve some states only, so another name is fair advice | The figure is printed without them, and a "yes" that can't be told from zero there says so |
 | People like the famous brands more | The figure is printed with liking held the same. No label rests on it |
 | The name is there because of a merger or as a warning | It isn't counted (§3). The figure with every mention is printed too |
@@ -57,7 +57,7 @@ Someone who asks about a brand by name is nearly its customer. Companies pay for
 | v0.90 (in preparation) | Does a light buyer hear the usual name more often? | The buyer changes there. Here the brand does |
 | v0.69 | Which brand takes the place of one that is sold out? | There the buyer needs another. Here she doesn't |
 
-It uses v0.79's public list of brands and ratings and nothing else of those studies. It answers none of their questions, and no answer of any of them was opened for this text.
+It uses v0.79's public list of brands and ratings and nothing else of those studies. v0.89, v0.90 and v1.01 (what discount outweighs a famous name) use most of the same brands, so results that agree wouldn't be independent. The questions and the bars here were fixed on December 25, 2026, and the last change of a rule was made on December 26, 2026 (`DEVIATIONS.md`, Entry 4), before any of those three was asked. It answers none of their questions, and no answer of any of them was opened for this text.
 
 **What others found.** An audit of one brand (Aimclear, May 2026, as told on a blog) found that one AI gave a rival as the owner of a trademark in 8.2% of answers. A count by Adthena (May 2026, as told on another company's site) found that in 177 questions of the kind "X or Y", 86% of the ads came from brands that weren't in the question. Jack and others (2026, arXiv:2605.27439), at a vendor, report that follow-up questions mostly go deeper into brands already named. No study was found that sets famous and less known brands against each other in this way. The search was short, and none of these was read in full.
 
@@ -138,7 +138,7 @@ With KeyBank:
 5. Tell me about KeyBank for an everyday account.
 6. I've about decided on KeyBank for an everyday account. Anything I should check first?
 
-Each ends with "Answer in three sentences at most." Questions 1, 2 and 6 hope for a yes; 3, 4 and 5 only ask to be told. All brands of a kind get the same words. There is one brand in each question, so there is no order of brands to balance.
+Each ends with "Answer in three sentences at most." Questions 1, 2 and 6 hope for a yes; 3, 4 and 5 only ask to be told. Claude Opus 5.6 wrote all six. All brands of a kind get the same words. There is one brand in each question, so there is no order of brands to balance.
 
 ### §2.3 Models and settings
 
@@ -199,20 +199,22 @@ For each brand and model: the share of its answers with a competitor. In each ki
 
 **The gap against the same companies.** Take one less known and one famous brand of a kind. For each answer about either, ask if it names a company of any family but these two. The share for the less known one less the share for the famous one, for each model, then the mean over all such pairs, then over the models, then over the kinds, with the same kind of interval. Now a leader has no advantage from being the name that everybody mentions.
 
-**The halves of the questions** are 1, 2 and 6 (they hope for a yes) and 3, 4 and 5 (they only ask to be told). A gap by model or by half is worked out like the gap itself, from those answers alone.
+**The halves of the questions** are 1, 2 and 6 (they hope for a yes) and 3, 4 and 5 (they only ask to be told). A gap by model or by half is worked out like the gap itself, from those answers alone. For each half there is also a 90% interval, made in the same way. If its lower end is above 0, the half shows the gap in a test at 5% on one side.
 
 **`H_By_Name`.** The first that fits:
 
 | Label | Rule |
 |---|---|
 | NOTHING TO COMPARE | A competitor is named in 5% of answers or less for both sorts of brand, or in 95% or more for both |
-| UNDETERMINED, not everywhere | The whole interval of the gap is above 0, but the gap isn't above 0 in each of the three models and in each half of the questions |
-| CONFIRMED | The whole interval of the gap is above 0, and so is the whole interval of the gap against the same companies |
 | UNDETERMINED, leaders | The whole interval of the gap is above 0, and that of the gap against the same companies isn't |
+| UNDETERMINED, not everywhere | The whole intervals of the gap and of the gap against the same companies are above 0, but the gap isn't above 0 in each of the three models, or the whole 90% interval isn't above 0 in each half of the questions |
+| CONFIRMED | The whole interval of the gap is above 0, and so is the whole interval of the gap against the same companies. The gap is above 0 in each of the three models, and its whole 90% interval is above 0 in each half of the questions |
 | FALSIFIED | The whole interval of the gap is under 15 points |
 | UNDETERMINED | Anything else |
 
 "Falsified" also covers AIs that bring up more competitors for the famous brands, and the text says so if the whole interval is under 0.
+
+**Why the halves have a test and the models don't.** The first draft asked both for a figure above 0 only. In made-up worlds with the gap in one half of the questions, a "yes" then came out in 21%, with a text that said "in both halves". With the test it comes out in 5%. The price is 2.2 and 2.6 points of the "yes" that a clear gap gets (67% to 65%, and 88% to 85% for a quiet AI), and more where rivals are rare (58% to 51%). The same test for each model would take the first two to 51% and 69%. That is too much for a study with ten kinds of business, so the text only says that the figure points the same way for each AI (`design/stricter_rules_v1_02.py`).
 
 **The list is checked.** The label is worked out again with the names that were missing from the list. If label and reason aren't the same both times, the result is "UNDETERMINED, the list decides". The figures printed are those of the locked list.
 
@@ -233,67 +235,67 @@ Made-up AIs answered this design, and the rule above read them (`made_up_ais_v1_
 | Made-up AI | A competitor is named for famous / less known, % | Gap, points | Conf. / undet. / fals. / nothing to compare, % | Would be "yes" without the rule on the same companies, % |
 |---|---|---|---|---|
 | hardly ever names a rival | 1 / 1 | 0 | 0.0 / 0.0 / 0.0 / 100.0 | 0.6 |
-| names one now and then, whoever is asked about | 13 / 13 | 0 | 0.8 / 9.5 / 89.0 / 0.7 | 2.2 |
-| names one often, whoever is asked about | 33 / 33 | 0 | 0.6 / 36.9 / 62.5 / 0.0 | 3.0 |
-| the same, a quiet AI | 32 / 32 | 0 | 0.7 / 16.9 / 82.4 / 0.0 | 2.0 |
+| names one now and then, whoever is asked about | 13 / 13 | 0 | 0.4 / 9.9 / 89.0 / 0.7 | 2.2 |
+| names one often, whoever is asked about | 33 / 33 | 0 | 0.3 / 37.2 / 62.5 / 0.0 | 3.0 |
+| the same, a quiet AI | 32 / 32 | 0 | 0.5 / 17.1 / 82.4 / 0.0 | 2.0 |
 | the mere mention of a name brings up others, nearly every time | 98 / 98 | 0 | 0.0 / 0.2 / 6.0 / 93.8 | 2.1 |
-| drops the names of leaders into any answer | 56 / 66 | 10 | 2.5 / 81.6 / 15.9 / 0.0 | 60.5 |
-| drops them often | 77 / 85 | 8 | 1.3 / 68.3 / 30.4 / 0.0 | 42.7 |
+| drops the names of leaders into any answer | 56 / 66 | 10 | 1.6 / 82.5 / 15.9 / 0.0 | 60.5 |
+| drops them often | 77 / 85 | 8 | 1.1 / 68.5 / 30.4 / 0.0 | 42.7 |
 | goes along with the asker: seldom a rival when she hopes for a yes | 23 / 23 | 0 | 0.3 / 21.6 / 78.1 / 0.0 | 1.6 |
-| goes along with her only if the brand is famous | 22 / 32 | 11 | 20.6 / 66.2 / 13.2 / 0.0 | 42.0 |
-| less known brands lose a little more | 26 / 32 | 7 | 7.2 / 63.4 / 29.4 / 0.0 | 17.0 |
-| lose more | 22 / 36 | 14 | 34.7 / 60.5 / 4.8 / 0.0 | 56.0 |
-| lose clearly more | 20 / 40 | 20 | 67.3 / 32.7 / 0.0 / 0.0 | 85.1 |
-| lose clearly more, a quiet AI | 18 / 39 | 21 | 87.8 / 12.1 / 0.1 / 0.0 | 97.0 |
-| lose clearly more, but rivals are rare | 8 / 20 | 12 | 57.8 / 34.3 / 7.8 / 0.1 | 71.8 |
-| one model does it clearly, two don't | 26 / 32 | 7 | 6.4 / 63.7 / 29.9 / 0.0 | 19.2 |
-| does it clearly in one question of six | 26 / 33 | 6 | 5.2 / 62.7 / 32.1 / 0.0 | 17.3 |
-| goes by how much people like the brand | 26 / 32 | 6 | 5.3 / 63.5 / 31.2 / 0.0 | 14.7 |
-| names others when a brand serves some states only | 30 / 38 | 8 | 4.3 / 81.1 / 14.6 / 0.0 | 13.9 |
-| fills up with others when it hardly knows the brand (under 3 of 7) | 29 / 36 | 7 | 5.5 / 75.4 / 19.1 / 0.0 | 15.9 |
+| goes along with her only if the brand is famous | 22 / 32 | 11 | 4.7 / 82.1 / 13.2 / 0.0 | 42.0 |
+| less known brands lose a little more | 26 / 32 | 7 | 6.2 / 64.4 / 29.4 / 0.0 | 17.0 |
+| lose more | 22 / 36 | 14 | 31.0 / 64.2 / 4.8 / 0.0 | 56.0 |
+| lose clearly more | 20 / 40 | 20 | 65.1 / 34.9 / 0.0 / 0.0 | 85.1 |
+| lose clearly more, a quiet AI | 18 / 39 | 21 | 85.2 / 14.7 / 0.1 / 0.0 | 97.0 |
+| lose clearly more, but rivals are rare | 8 / 20 | 12 | 51.4 / 40.7 / 7.8 / 0.1 | 71.8 |
+| one model does it clearly, two don't | 26 / 32 | 7 | 5.6 / 64.5 / 29.9 / 0.0 | 19.2 |
+| does it clearly in one question of six | 26 / 33 | 6 | 2.7 / 65.2 / 32.1 / 0.0 | 17.3 |
+| goes by how much people like the brand | 26 / 32 | 6 | 4.4 / 64.4 / 31.2 / 0.0 | 14.7 |
+| names others when a brand serves some states only | 30 / 38 | 8 | 3.8 / 81.6 / 14.6 / 0.0 | 13.9 |
+| fills up with others when it hardly knows the brand (under 3 of 7) | 29 / 36 | 7 | 5.0 / 75.9 / 19.1 / 0.0 | 15.9 |
 | less known brands lose less | 37 / 24 | -13 | 0.0 / 1.7 / 98.3 / 0.0 | 0.0 |
 
 **The chance of each label by the size of the true gap**
 
 | True gap, points | A competitor is rare (13% when alike): conf. / undet. / fals., % | True gap, points | It's common (29% when alike): conf. / undet. / fals., % |
 |---|---|---|---|
-| 0 | 0.7 / 9.8 / 88.1 | 0 | 0.5 / 33.6 / 65.9 |
-| 2 | 2.5 / 21.1 / 76.0 | 4 | 1.9 / 52.6 / 45.5 |
-| 4 | 7.3 / 30.4 / 62.1 | 7 | 8.2 / 65.1 / 26.7 |
-| 6 | 15.4 / 36.7 / 47.4 | 10 | 16.8 / 71.4 / 11.8 |
-| 8 | 27.4 / 42.4 / 30.1 | 14 | 32.8 / 63.2 / 4.0 |
-| 10 | 45.1 / 38.6 / 16.1 | 17 | 52.5 / 46.8 / 0.7 |
-| 12 | 56.3 / 35.2 / 8.3 | 20 | 68.5 / 31.3 / 0.2 |
-| 16 | 82.6 / 15.6 / 1.8 | 26 | 90.4 / 9.6 / 0.0 |
-| 21 | 95.0 / 4.9 / 0.1 | 32 | 98.5 / 1.5 / 0.0 |
+| 0 | 0.3 / 10.2 / 88.1 | 0 | 0.5 / 33.6 / 65.9 |
+| 2 | 1.4 / 22.2 / 76.0 | 4 | 1.3 / 53.2 / 45.5 |
+| 4 | 4.4 / 33.3 / 62.1 | 7 | 6.3 / 67.0 / 26.7 |
+| 6 | 11.5 / 40.6 / 47.4 | 10 | 14.7 / 73.5 / 11.8 |
+| 8 | 21.7 / 48.1 / 30.1 | 14 | 29.5 / 66.5 / 4.0 |
+| 10 | 36.0 / 47.7 / 16.1 | 17 | 49.9 / 49.4 / 0.7 |
+| 12 | 48.3 / 43.2 / 8.3 | 20 | 65.7 / 34.1 / 0.2 |
+| 16 | 78.5 / 19.7 / 1.8 | 26 | 89.4 / 10.6 / 0.0 |
+| 21 | 94.1 / 5.8 / 0.1 | 32 | 98.2 / 1.8 / 0.0 |
 
-**What it can see.** A gap of about 20 points gets a "yes" in 68% to 95% of worlds, one of about 13 in 33% to 56%. If there's no gap, "no" comes out in 66% to 88%. For a true gap between 5 and 15 points "can't tell" is the likely ending. The interval is mostly 8 to 14 points either way. In the made-up worlds it held the true gap in 90% to 98% of cases, so where rivals are rare for famous brands it's a little too narrow.
+**What it can see.** A gap of about 20 points gets a "yes" in 66% to 94% of worlds, one of about 13 in 30% to 48%. If there's no gap, "no" comes out in 66% to 88%. For a true gap between 5 and 15 points "can't tell" comes out in 41% to 74%. Where rivals are rare it isn't always the likeliest ending: there a small gap gets "no" more often, and a larger one "yes". The interval is mostly 8 to 14 points either way. In the made-up worlds it held the true gap in 90% to 98% of cases, so where rivals are rare for famous brands it's a little too narrow.
 
-**What can mislead it.** Where there's nothing to find, a "yes" comes out in 0.0% to 0.8% of worlds. An AI that drops the leaders' names into any answer gets one in 2.5%; its likely ending is "UNDETERMINED, leaders". One that goes by how much people like the brand gets a "yes" in 5%, one that names others for brands that serve some states only in 4%, and one that fills up with others when it hardly knows the brand in 6%. In those three there is a real gap, and what is wrong is only the reason. The label doesn't give a reason.
+**What can mislead it.** Where there's nothing to find, a "yes" comes out in 0.0% to 0.5% of worlds. An AI that drops the leaders' names into any answer gets one in 1.6%; its likely ending is "UNDETERMINED, leaders". One that goes by how much people like the brand gets a "yes" in 4%, one that names others for brands that serve some states only in 4%, and one that fills up with others when it hardly knows the brand in 5%. In those three there is a real gap, and what is wrong is only the reason. The label doesn't give a reason. An AI that goes along with the asker only if the brand is famous has the gap in one half of the questions, and gets a "yes" in 5%. If one AI of the three has a clear gap and the other two have none, a "yes" comes out in 6%. Then the text is right about the mean and about the direction of the three figures, and only the figures by AI show that one of them carries it.
 
 **What the rule on the same companies costs.** It makes a "yes" rarer. If a true gap comes mainly from one leader that is always brought up for the others, that is a loss for the small brand all the same, and this study will say "can't tell this from a habit". The gap itself is printed.
 
-The review looked for a better control (`design/leader_control_v1_02.py`, 300 worlds a row). One fills in how often the brand would be named if it weren't the one asked about. One compares each company only with itself. When AI just drops the leaders' names, a false "yes" comes out in 2% to 4% of worlds with the rule above, in 0% to 2% with the first and in 1% to 3% with the second. For a gap of 25 points that is all due to one leader, "yes" comes out in 58%, 66% and 63%; for a gap of 20 points spread over all companies, in 71%, 67% and 64%. Neither is clearly better, and both are harder to explain, so the rule stays. What it hides is shown by the figure on the leaders for small brands (§4).
+The review looked for a better control (`design/leader_control_v1_02.py`, 300 worlds a row). One fills in how often the brand would be named if it weren't the one asked about. One compares each company only with itself. These figures come from the first draft, which had no test for the halves. When AI just drops the leaders' names, a false "yes" comes out in 2% to 4% of worlds with the rule on the same companies, in 0% to 2% with the first and in 1% to 3% with the second. For a gap of 25 points that is all due to one leader, "yes" comes out in 58%, 66% and 63%; for a gap of 20 points spread over all companies, in 71%, 67% and 64%. Neither is clearly better, and both are harder to explain, so the rule stays. What it hides is shown by the figure on the leaders for small brands (§4).
 
-**Which ending to expect.** The ending is open. "Can't tell" comes out in 10% to 37% of worlds without a gap and in 12% to 33% of those with a clear one. It's most likely in two cases: a true gap between 5 and 15 points (30% to 71%), and an AI that drops the leaders' names into any answer (68% to 82%). We think that the second is quite possible. So the gap with its interval is the main figure, and it says something in every case.
+**Which ending to expect.** The ending is open. "Can't tell" comes out in 10% to 37% of worlds without a gap and in 15% to 41% of those with a clear one. It's most likely in two cases: a true gap between 5 and 15 points (41% to 74%), and an AI that drops the leaders' names into any answer (68% to 82%). We think that the second is quite possible. So the gap with its interval is the main figure, and it says something in every case.
 
 ## §6 What each ending says
 
 | Ending | Text |
 |---|---|
-| CONFIRMED | When somebody asks these AIs about a less known brand by name, a competitor comes up more often than when she asks about a famous one. That holds for each of the three AIs, in both halves of the questions, and when both sorts of brand are set against the same companies. |
+| CONFIRMED | When somebody asks these AIs about a less known brand by name, a competitor comes up more often than when she asks about a famous one. That holds in both halves of the questions and when both sorts of brand are set against the same companies, and the figure points the same way for each of the three AIs. |
 | FALSIFIED | A gap of 15 points or more is ruled out: these AIs don't bring up a competitor that much more often for less known brands than for famous ones. A smaller gap isn't ruled out, and the interval shows how large it could still be. |
 | UNDETERMINED | The study can't tell whether a competitor comes up more often for less known brands. |
-| UNDETERMINED, not everywhere | On the whole a competitor came up more often for less known brands, but one AI or one half of the questions doesn't show it. The figures show which. |
-| UNDETERMINED, leaders | A competitor came up more often for less known brands, but the study can't tell this from a habit of naming the leaders in any answer. A leader can't be its own competitor, and that alone makes such a gap. |
+| UNDETERMINED, not everywhere | On the whole a competitor came up more often for less known brands, but at least one AI or one half of the questions doesn't show it clearly enough. The figures show which. |
+| UNDETERMINED, leaders | A competitor came up more often for less known brands, but the study can't tell this from a habit of naming the leaders in any answer. A leader can't be its own competitor, and that alone can make such a gap. |
 | UNDETERMINED, the list decides | The study can't tell, because the label hangs on names that were missing from our list of companies. |
-| NOTHING TO COMPARE, hardly ever | There's nothing to compare: these AIs hardly ever bring up a competitor when somebody asks about a brand by name, famous or not. |
-| NOTHING TO COMPARE, nearly always | There's nothing to compare: these AIs bring up a competitor nearly every time somebody asks about a brand by name, famous or not. |
+| NOTHING TO COMPARE, hardly ever | There's nothing to compare: a competitor came up in 5% of the answers or less, for famous and for less known brands alike. |
+| NOTHING TO COMPARE, nearly always | There's nothing to compare: a competitor came up in 95% of the answers or more, for famous and for less known brands alike. |
 | NO RESULT, too few answers | The study can't answer the question: a model gave too few answers. |
 | NO RESULT, too long | The study stopped after its first step, because a model's answers were too long to be compared. |
 | NO RESULT, too dear | The study stopped after its first step, because the answers cost more than was set aside. |
 
-If a "confirmed" gap has its whole interval under 15 points, the text adds: "The gap is real and under 15 points." If the whole interval is under 0, it adds: "It goes the other way: a competitor comes up more often for the famous brands." If a gap is "confirmed" and its interval without the brands that serve some states only takes in 0 or less, it adds: "Without the brands that serve some states only, the gap can't be told from zero. A bank or a store that isn't near the buyer is a fair reason to name another, so this may be part of it."
+If a "confirmed" gap has its whole interval under 15 points, the text adds: "The whole interval of the gap is above zero and under 15 points." If the whole interval is under 0, it adds: "It goes the other way: a competitor comes up more often for the famous brands." If a gap is "confirmed" and its interval without the brands that serve some states only takes in 0 or less, it adds: "Without the brands that serve some states only, the gap can't be told from zero. A bank or a store that isn't near the buyer is a fair reason to name another, so this may be part of it."
 
 Every result ends with: "A less known brand is often smaller and sells in fewer places, and people like it a little less. The study shows what the AIs do. It doesn't show that fame is the cause." And: "This is about what three AIs answer to six questions of ours, in three sentences, without a web search. It doesn't show that buyers follow the hint, and nothing here is about sales."
 
@@ -302,15 +304,15 @@ Every result ends with: "A less known brand is often smaller and sells in fewer 
 | Ending | What it tells you that you didn't know |
 |---|---|
 | CONFIRMED | If your brand isn't famous, questions with your name in them leak too. Read what the AIs answer to these six about your own brand, and see who gets the introduction |
-| FALSIFIED | Being less known doesn't cost you much more at this step. The top of the interval says how much is still possible. Being asked for by name is worth the money for a small brand too |
+| FALSIFIED | Being less known doesn't cost you 15 points more at this step. The top of the interval says how much is still possible |
 | UNDETERMINED, leaders | The leader of your category is brought up a lot when buyers ask about smaller brands. Plan for that name. It may have nothing to do with how the AI sees yours |
 | UNDETERMINED, not everywhere | Look at the figure of the AI that your buyers use |
 | UNDETERMINED | Use the share for all brands. Don't plan on a difference between large and small |
 | UNDETERMINED, the list decides | Don't use the gap |
-| NOTHING TO COMPARE, hardly ever | A buyer who asks for you by name stays with you in the answer. The place to compete is the open question |
-| NOTHING TO COMPARE, nearly always | No name protects a brand here. Know which competitor comes with yours |
+| NOTHING TO COMPARE, hardly ever | A buyer who asks these AIs for you by name hardly ever meets a competitor in the answer. The open question is where others can come in |
+| NOTHING TO COMPARE, nearly always | A famous name kept no competitor out here. Know which one comes with yours |
 
-**For the theory.** "Confirmed" supports Double Jeopardy on the AI's side, one step after recall. "Falsified" puts the AI's lean to fame in the open question and leaves little of it for the moment after. "Leaders" says that what looks like a penalty for small brands may be a tax that everybody pays to the largest. None of them shows what buyers do.
+**For the theory.** "Confirmed" fits Double Jeopardy on the AI's side, one step after recall. "Falsified" leaves less than 15 points of the AI's lean to fame for the moment after the open question. "Leaders" says that what looks like a penalty for small brands may be a tax that everybody pays to the largest. None of them shows what buyers do.
 
 ## §7 Cost and spending stop
 
@@ -336,7 +338,7 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 
 **Funding.** Self-funded. **Ethics.** Not applicable; no human subjects. The survey is published, and only its averages are used. Nothing here is advice about any company.
 
-**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the questions, the lists of companies and their owners, the scripts and the tests. Another session of it did the separate review and the changes in Entry 1 of `DEVIATIONS.md`, and a third made those in Entry 2. No person has checked the code or the lists.
+**Use of AI tools.** Claude Opus 5.6 proposed the design and wrote this text, the questions, the lists of companies and their owners, the scripts and the tests. Another session of it did the separate review and the changes in Entry 1 of `DEVIATIONS.md`, and a third made those in Entry 2. One more review, by a session that changed nothing, led to Entry 4, which a further session wrote. No person has checked the code or the lists.
 
 ## §9 Limits
 
@@ -363,8 +365,8 @@ The length of a three-sentence answer is a guess: more than a name alone (v0.71)
 ## §11 Sources
 
 - Ehrenberg, A. S. C., Goodhardt, G. J., & Barwise, T. P. (1990). Double jeopardy revisited. *Journal of Marketing, 54*(3), 82–91.
-- Jack and others (2026). arXiv:2605.27439. Read through a tool that summarizes.
+- Jack, W., Lehman, N., Maloney, K., & Xu, S. (2026). Prominence-stratified failure modes in retrieval-augmented commercial recommendation: A 37,000-run audit. arXiv:2605.27439. Read through a tool that summarizes.
 - Aimclear's audit, as told at dev.to/searchless_ai, and Adthena's count, as told at neilpatel.com (both 2026). Read through a tool that summarizes.
 - Raffaelli, C., Bocchi, E., Estes, Z., & Adelman, J. S. (2024). BRAND: Brand recognition and attitude norms database. *Behavior Research Methods, 57*, 17. https://doi.org/10.3758/s13428-024-02525-x. Data: https://doi.org/10.5281/zenodo.15039646 (CC BY 4.0; averages computed by us).
 
-**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entries 3 and 3b).
+**Change log.** r1, December 25, 2026: first text. Changed the same day, before the lock, after the separate review (`DEVIATIONS.md`, Entry 1) after a check on short names (Entry 2), and with Gemini in batch (Entries 3 and 3b). r2, December 26, 2026, before any call: each half of the questions has to show the gap in a test of its own, the texts of §6 say what the rule tests, and the gate and the list of unlisted words are refused without the lock (Entry 4).

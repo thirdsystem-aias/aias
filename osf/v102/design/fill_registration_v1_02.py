@@ -13,6 +13,7 @@ import cost_estimate_v1_02 as CE  # noqa: E402
 import materials_v1_02 as M  # noqa: E402
 import score_v1_02 as S  # noqa: E402
 
+ST = {r["world"]: r for r in json.loads((HERE / "stricter_rules_v1_02.json").read_text(encoding="utf-8"))["rows"]}
 w, c, bs, rv = json.loads((HERE / "made_up_ais_v1_02.json").read_text(encoding="utf-8")), CE.main(), B.brands(), B.read("rivals_v1_02.csv")
 row = {r["made_up_ai"]: r for r in w["rows"]}
 f, l = ([b for b in bs if b["sort"] == s] for s in B.SORTS)
@@ -56,6 +57,26 @@ v = {
     "LIKED": f"{row['goes by how much people like the brand']['CONFIRMED']:.0f}", "REGION": f"{row['names others when a brand serves some states only']['CONFIRMED']:.0f}", "UNKNOWN": f"{row['fills up with others when it hardly knows the brand (under 3 of 7)']['CONFIRMED']:.0f}",
     "ENDINGS": "\n".join(f"| {S.END_OF[k]} | {t} |" for k, t in S.TEXT.items()), "SMALL": S.SMALL, "REVERSED": S.REVERSED, "REGION_TEXT": S.REGION, "NOTE": S.NOTE, "LIMIT": S.LIMIT,
     "COSTS": "\n".join(f"| {n} | " + " | ".join(f"${x:.2f}" for x in t) + " |" for n, t in ((f"First step, {3 * K.N_GATE} calls", c["by_stage_low_expected_high"]["1"]), (f"The rest, {3 * (K.N_PROBES - K.N_GATE)} calls", c["by_stage_low_expected_high"]["2"]), ("All", [c["total"][k] for k in ("low", "expected", "high")])))}
+CLEAR = [r for k, r in row.items() if k.startswith("lose clearly more")]
+FLAT = [row[k] for k in ("names one now and then, whoever is asked about", "names one often, whoever is asked about", "the same, a quiet AI", "goes along with the asker: seldom a rival when she hopes for a yes")] + [rare[0], common[0]]
+MIDDLE = [r for r in rare + common if 5 <= r["gap"] <= 15]
+half, c1, c2, c3 = (ST[k] for k in ("goes along with her only if the brand is famous", "lose clearly more", "lose clearly more, a quiet AI", "lose clearly more, but rivals are rare"))
+for x, k in ((half, "goes along with her only if the brand is famous"), (c1, "lose clearly more"), (c2, "lose clearly more, a quiet AI"), (c3, "lose clearly more, but rivals are rare")):
+    assert x["halves_90"] == row[k]["CONFIRMED"], (k, x, row[k]["CONFIRMED"])      # the two programs agree on the rule as it is
+und = lambda g: rng([r["UNDETERMINED"] for r in g])      # noqa: E731
+v.update({"H_OLD": f"{half['first_draft']:.0f}", "H_NEW": f"{half['halves_90']:.0f}", "P1": f"{c1['first_draft'] - c1['halves_90']:.1f}", "P2": f"{c2['first_draft'] - c2['halves_90']:.1f}", "ONEAI": f"{row['one model does it clearly, two don' + chr(39) + 't']['CONFIRMED']:.0f}",
+          **{f"C{i}_{n}": f"{x[k]:.0f}" for i, x in ((1, c1), (2, c2), (3, c3)) for n, k in (("OLD", "first_draft"), ("NEW", "halves_90"), ("AI", "halves_and_models_90")) if (i, n) != (3, "AI")},
+          **{f"{n}_{e}": x for n, g in (("U", MIDDLE), ("N", FLAT), ("C", CLEAR), ("D", habits)) for e, x in zip(("LO", "HI"), und(g))}})
+CL, NAME = "Claude Opus 5.6", {"gpt-6-astra": "GPT-6 Astra", "gemini-4-carbon": "Gemini 4 Carbon"}
+new = {q: NAME[x] for q, x in M.WRITER.items() if x != CL}
+assert len(new) in (0, 2), "one of the two writers is missing: finish block 0b or undo it"
+both = " and ".join(f"question {q} by {x}" for q, x in new.items())
+v.update({"WHO_ASKS": f"{CL} wrote all six." if not new else f"{CL} wrote four of them, and two were written before the lock by the makers' other models from one page of rules: {both}. Which two, and by whom, was drawn by a program before either was asked (`wordings_v1_02.py`).",
+          "LIMIT_ASKS": "The six questions are ours and were written by one AI." if not new else f"Four of the six questions were written by one AI, and {both}. All three AIs that wrote questions are also among those that answer.",
+          "MAKERS_ASK": "" if not new else f" Each of the three also answers one question or more that it wrote or that a model of its maker wrote ({both}).",
+          "TOOLS_ASK": "" if not new else f" Two questions were written by other AIs: {both}.",
+          "WRITE_COST": "" if not new else " The writing of two questions before the lock counts toward both.",
+          "LOG_ASKS": "" if not new else " The same revision: two of the six questions come from the other two makers' models (Entry 5)."})
 t = (HERE / "registration_v1_02.txt").read_text(encoding="utf-8")
 for k, x in v.items():
     assert "{" + k + "}" in t, k

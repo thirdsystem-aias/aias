@@ -115,3 +115,45 @@ Before the lock and before any call. By another session of Claude Opus 5.6 that 
 **Fewer jobs, or several at once?** Neither helps. The worst case of every open question is set aside under the stop, and that decides how many can be open at a time, in one job or in ten. A lower limit of output would make room, and then the question wouldn't be the one of a live call. The 72 hours stay. If jobs take a day each, the study can end short; that risk is printed in the registration.
 
 **Unchanged:** the questions, the settings, the models, the scoring, the bars, the pause, the stop and the cost. **Not tested:** Google itself. Google's pages don't say what a cancelled or failed job costs, so such a job stays booked at its worst case until a person has read the bill.
+
+## Entry 4 (ex ante, 2026-12-26): mends after one more separate review
+
+Before the lock and before any call. No model had been asked anything, so no change touches any data. Another session of Claude Opus 5.6 reviewed the text, the batch entry and the lock sheet and changed nothing. A further one made the changes below and wrote this entry. The registration is r2.
+
+| # | Found | Changed | Where |
+|---|---|---|---|
+| 1 | The text of "confirmed" said that the gap holds in both halves of the questions. The rule only asked that the figure of each half lies above 0. In made-up worlds with the gap in one half only, 20.6% ended "confirmed" with that text | **A change of the rule.** For "confirmed" the whole 90% interval of the gap has to be above 0 in each half, which is a test at 5% on one side. In those worlds "confirmed" now comes out in 4.7% | `rules`, both scorers, §4, §5 |
+| 2 | The same text said that the gap holds for each of the three AIs. Here too the rule only asks for the figure of each | The rule stays. The text now says that the figure points the same way for each AI | First scorer, §0, §6 |
+| 3 | With change 1, an AI that drops leaders' names into any answer would often have got the reason "not everywhere" in place of "leaders" | "Leaders" is asked first. Only the reason can change by this, never the label | `rules`, second scorer, §4 |
+| 4 | "Hardly ever", "nearly always", "one AI or one half", "the gap is real" and three rows for a brand manager said more or something else than the rule | They say what the rule tests | First scorer, §6 |
+| 5 | The gate and the list of unlisted words ran without the lock check, so a script changed after the lock would have gone unseen there | Both are refused without the lock and its anchor | First scorer, tests |
+| 6 | Ranges typed by hand in "Which ending to expect", two of them slightly off | A program fills them in | §5 |
+| 7 | "Can't tell is the likely ending" for a gap of 5 to 15 points held only where rivals are common | Said | §5 |
+| 8 | A step of the lock sheet could start although a push had failed | Every step that needs an earlier push asks GitHub for the commit first. A section says what to do after a failed push | Lock sheet |
+| 9 | Nothing on the sister studies that share brands, and a source without authors or title | Added. The record of the source was read on arXiv's page on December 26, 2026 | §1, §11 |
+
+**What change 1 costs.** We fixed before the comparison what would count as cheap: 5 points or less from the "confirmed" that a clear gap gets. 1,000 made-up worlds a row, the same worlds as in §5, percent that end "confirmed" (`design/stricter_rules_v1_02.py`):
+
+| Made-up AI | First draft | Each half, 95% interval | **Each half, 90% (the rule)** | Each half and each AI, 90% |
+|---|---|---|---|---|
+| the gap is in one half of the questions only | 20.6 | 2.3 | 4.7 | 3.4 |
+| one model does it clearly, two don't | 6.4 | 4.3 | 5.6 | 0.5 |
+| lose clearly more | 67.3 | 58.6 | 65.1 | 51.0 |
+| lose clearly more, a quiet AI | 87.8 | 77.8 | 85.2 | 68.9 |
+| lose clearly more, but rivals are rare | 57.8 | 38.9 | 51.4 | 29.6 |
+| lose more | 34.7 | 23.6 | 31.0 | 16.9 |
+| drops the names of leaders into any answer | 2.5 | 1.1 | 1.6 | 0.6 |
+
+Where rivals are rare the cost is higher than 5 points, and on the curve of §5 it reaches 9.1 for middling gaps. Those rows weren't among the two that we had named. The 95% interval for the halves and any interval for each AI cost too much. The table and the curve of §5 were worked out again.
+
+**A step that can still come, before the lock (section 0b of the lock sheet).** One AI wrote all six questions. The other two makers' models can write one each. The two questions and their writers were drawn on December 26, 2026, before either was asked: question 2 (hopes for a yes): gemini-4-carbon; question 3 (only asks to be told): gpt-6-astra. The six wordings moved into a file of their own for that (`prereg/inputs/asked_v1_02.json`), without a change of a letter. If the step is done, it gets Entry 5.
+
+**Effect on the labels.** Change 1 can turn a "confirmed" into "undetermined, not everywhere", and nothing else. The questions, the brands, the list, the bars of 15 points and 5%, the models, the pause, the stop and the cost are as they were.
+
+**Checks.** Both scorers were changed by the same session. They agree on every made-up AI of the kit's tests, one of them with a gap that only one half shows clearly. The blind scorer in `review/` is frozen and knows neither this rule nor rules 5 and 6 of §3.
+
+**Entry 3** says that no other session had reviewed the batch route. That was so when it was written. The review is Entry 3b.
+
+## Entry 4b: the read of Entry 4
+
+Not done yet. A session that wrote none of the kit reads Entry 4 and what it changed, and writes a scorer of §4 and of rules 5 and 6 of §3 from the text alone. The lock waits for it.

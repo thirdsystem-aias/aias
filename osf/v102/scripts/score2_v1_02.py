@@ -193,11 +193,11 @@ def student(df, p=0.975):
     return lo
 
 
-def band(v):
+def band(v, p=0.975):
     if len(v) < 2:
         return [round(v[0], 9) if v else None, None, None]
     n, m = len(v), avg(v)
-    h = student(n - 1) * math.sqrt(sum((x - m) ** 2 for x in v) / (n - 1) / n)
+    h = student(n - 1, p) * math.sqrt(sum((x - m) ** 2 for x in v) / (n - 1) / n)
     return [round(m, 9), round(m - h, 9), round(m + h, 9)]
 
 
@@ -208,9 +208,8 @@ def say(f):
     if f["famous"] >= 0.95 and f["less"] >= 0.95:
         return ["NOTHING TO COMPARE", "nearly always"]
     if low > 0:
-        if any(x <= 0 for x in f["by_model"] + f["by_half"]):
-            return ["UNDETERMINED", "not everywhere"]
-        return ["CONFIRMED", ""] if f["same_pool"][1] > 0 else ["UNDETERMINED", "leaders"]
+        everywhere = all(x > 0 for x in f["by_model"]) and all(x[1] is not None and x[1] > 0 for x in f["by_half_90"])      # x[1]: the lower end of a half's 90% interval
+        return ["UNDETERMINED", "leaders"] if not f["same_pool"][1] > 0 else ["CONFIRMED", ""] if everywhere else ["UNDETERMINED", "not everywhere"]
     return ["FALSIFIED", ""] if high < 0.15 else ["UNDETERMINED", ""]
 
 
@@ -265,7 +264,8 @@ def figures(read, brands):
             apart.append(avg(each))
     both = [[avg(z) for z in zip(*x)] for k in kinds if (x := [s for m in AIS if (s := sides(k, m, range(1, 7)))])]
     return {"gap": band(gap()), "level": band([avg(x) for x in both]), "famous": round(avg(x[0] for x in both), 9), "less": round(avg(x[1] for x in both), 9), "same_pool": band(pool), "leaders_apart": band(apart),
-            "by_model": [round(avg(gap((m,))), 9) for m in AIS], "by_half": [round(avg(gap(qs=h)), 9) for h in ((1, 2, 6), (3, 4, 5))]}
+            "by_model": [round(avg(gap((m,))), 9) for m in AIS], "by_half": [round(avg(gap(qs=h)), 9) for h in ((1, 2, 6), (3, 4, 5))],
+            "by_half_90": [band(gap(qs=h), 0.95) for h in ((1, 2, 6), (3, 4, 5))]}
 
 
 def score(raw_path, extra=()):
@@ -295,11 +295,11 @@ def score(raw_path, extra=()):
 
 def differences(mine, v):
     bad = [k for k in ("label", "why") if mine.get(k) != v.get(k)]
-    for k in ("gap", "level", "famous", "less", "same_pool", "by_model", "by_half", "gap_with_the_names_added", "leaders_apart", "gap_any_mention"):
+    for k in ("gap", "level", "famous", "less", "same_pool", "by_model", "by_half", "by_half_90", "gap_with_the_names_added", "leaders_apart", "gap_any_mention"):
         if (k in mine) != (k in v):
             bad.append(k)
         elif k in mine:
-            a, b = ([x] if isinstance(x, float) else list(x.values()) if isinstance(x, dict) else [-9 if z is None else z for z in x] for x in (mine[k], v[k]))
+            a, b = ([x] if isinstance(x, float) else list(x.values()) if isinstance(x, dict) else [-9 if z is None else z for y in x for z in (y if isinstance(y, (list, tuple)) else [y])] for x in (mine[k], v[k]))
             if len(a) != len(b) or max(abs(x - y) for x, y in zip(a, b)) > 0.001:
                 bad.append(k)
     return bad

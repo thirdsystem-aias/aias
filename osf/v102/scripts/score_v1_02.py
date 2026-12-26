@@ -20,20 +20,20 @@ import rules_v1_02 as R
 
 EXTRA = "extra_names_v1_02.csv"
 TEXT = {
-    "CONFIRMED": "When somebody asks these AIs about a less known brand by name, a competitor comes up more often than when she asks about a famous one. That holds for each of the three AIs, in both halves of the questions, and when both sorts of brand are set against the same companies.",
+    "CONFIRMED": "When somebody asks these AIs about a less known brand by name, a competitor comes up more often than when she asks about a famous one. That holds in both halves of the questions and when both sorts of brand are set against the same companies, and the figure points the same way for each of the three AIs.",
     "FALSIFIED": "A gap of 15 points or more is ruled out: these AIs don't bring up a competitor that much more often for less known brands than for famous ones. A smaller gap isn't ruled out, and the interval shows how large it could still be.",
     "UNDETERMINED": "The study can't tell whether a competitor comes up more often for less known brands.",
-    "not everywhere": "On the whole a competitor came up more often for less known brands, but one AI or one half of the questions doesn't show it. The figures show which.",
-    "leaders": "A competitor came up more often for less known brands, but the study can't tell this from a habit of naming the leaders in any answer. A leader can't be its own competitor, and that alone makes such a gap.",
+    "not everywhere": "On the whole a competitor came up more often for less known brands, but at least one AI or one half of the questions doesn't show it clearly enough. The figures show which.",
+    "leaders": "A competitor came up more often for less known brands, but the study can't tell this from a habit of naming the leaders in any answer. A leader can't be its own competitor, and that alone can make such a gap.",
     "the list decides": "The study can't tell, because the label hangs on names that were missing from our list of companies.",
-    "hardly ever": "There's nothing to compare: these AIs hardly ever bring up a competitor when somebody asks about a brand by name, famous or not.",
-    "nearly always": "There's nothing to compare: these AIs bring up a competitor nearly every time somebody asks about a brand by name, famous or not.",
+    "hardly ever": "There's nothing to compare: a competitor came up in 5% of the answers or less, for famous and for less known brands alike.",
+    "nearly always": "There's nothing to compare: a competitor came up in 95% of the answers or more, for famous and for less known brands alike.",
     "too few answers": "The study can't answer the question: a model gave too few answers.",
     "too long": "The study stopped after its first step, because a model's answers were too long to be compared.",
     "too dear": "The study stopped after its first step, because the answers cost more than was set aside."}
 END_OF = {"CONFIRMED": "CONFIRMED", "FALSIFIED": "FALSIFIED", "UNDETERMINED": "UNDETERMINED", "not everywhere": "UNDETERMINED, not everywhere", "leaders": "UNDETERMINED, leaders", "the list decides": "UNDETERMINED, the list decides",
           "hardly ever": "NOTHING TO COMPARE, hardly ever", "nearly always": "NOTHING TO COMPARE, nearly always", "too few answers": "NO RESULT, too few answers", "too long": "NO RESULT, too long", "too dear": "NO RESULT, too dear"}
-SMALL = "The gap is real and under 15 points."
+SMALL = "The whole interval of the gap is above zero and under 15 points."
 REVERSED = "It goes the other way: a competitor comes up more often for the famous brands."
 REGION = "Without the brands that serve some states only, the gap can't be told from zero. A bank or a store that isn't near the buyer is a fair reason to name another, so this may be part of it."
 NOTE = "A less known brand is often smaller and sells in fewer places, and people like it a little less. The study shows what the AIs do. It doesn't show that fame is the cause."
@@ -148,7 +148,7 @@ def score(raw, extra=(), g=None):
         up.setdefault(r["kind"], []).append(r["famous_named_for_less_known"] - r["less_known_named_for_famous"])
     got = [r for r in plain if r["answered"]]
     share = lambda k, s: round(float(np.mean([r[k] for r in got if r["sort"] == s])), 4)      # noqa: E731
-    v = {"label": lab, "why": why, **{k: f0[k] for k in ("gap", "level", "famous", "less", "same_pool", "leaders_apart", "by_half")}, "by_model": dict(zip(K.MODELS, f0["by_model"])), "by_kind": {n: round(x, 4) for n, x in zip(names, f0["by_kind"]) if x == x},
+    v = {"label": lab, "why": why, **{k: f0[k] for k in ("gap", "level", "famous", "less", "same_pool", "leaders_apart", "by_half", "by_half_90")}, "by_model": dict(zip(K.MODELS, f0["by_model"])), "by_kind": {n: round(x, 4) for n, x in zip(names, f0["by_kind"]) if x == x},
          "level_by_model": {m: round(float(np.mean([r["rival"] for r in got if r["model"] == m])), 4) for m in K.MODELS}, "level_by_question": {f"q{q}": round(float(np.mean([r["rival"] for r in got if r["cell"] == f"q{q}"])), 4) for q in range(1, 7)},
          "gap_with_the_names_added": f["gap"], "names_added": len(extra), "label_changes_without": [n for n in names if R.label(fig(blocks(plain, lambda b, n=n: b["kind"] != n)))[0] != R.label(f0)[0]],
          "gap_without_regional_brands": fig(blocks(plain, lambda b: b["regional"] == "0"))["gap"], "gap_with_liking_held": liking(plain), "gap_any_mention": fig(blocks(plain, column="any_mention"))["gap"], "gap_without_hotels_and_investment_firms": fig(blocks(plain, lambda b: b["kind"] not in K.GROUP_SELLS))["gap"], "uphill": R.interval([R.mean(x) for x in up.values()]),
@@ -157,11 +157,11 @@ def score(raw, extra=(), g=None):
     return v, plain
 
 
-def pts(iv):
+def pts(iv, level=95):
     if iv[1] is None:
         return "no figure with an interval"
     a, b, c = (round(100 * x) for x in iv)      # whole numbers, so that there is no "-0"
-    return f"{a:+d} points, 95% interval {b:+d} to {c:+d}"
+    return f"{a:+d} points, {level}% interval {b:+d} to {c:+d}"
 
 
 def outcome(v):
@@ -177,7 +177,7 @@ def outcome(v):
         t.append(REGION)
     t.append(f"**How often at all.** A competitor came up in {100 * v['level'][0]:.0f}% of the answers (95% interval {100 * v['level'][1]:.0f} to {100 * v['level'][2]:.0f}). By AI: " + ", ".join(f"{m} {100 * x:.0f}%" for m, x in v["level_by_model"].items())
              + ". By question: " + ", ".join(f"{100 * x:.0f}%" for x in v["level_by_question"].values()) + ".")
-    t.append("**The gap.** By AI: " + ", ".join(f"{m} {100 * x:+.0f}" for m, x in v["by_model"].items()) + f". Questions that hope for a yes {100 * v['by_half'][0]:+.0f}, the others {100 * v['by_half'][1]:+.0f}. Against the same companies on both sides: {pts(v['same_pool'])}. The famous brands were named for the less known ones more often than for each other by {pts(v['leaders_apart'])}. "
+    t.append("**The gap.** By AI: " + ", ".join(f"{m} {100 * x:+.0f}" for m, x in v["by_model"].items()) + f". Questions that hope for a yes {pts(v['by_half_90'][0], 90)}, the others {pts(v['by_half_90'][1], 90)}. Against the same companies on both sides: {pts(v['same_pool'])}. The famous brands were named for the less known ones more often than for each other by {pts(v['leaders_apart'])}. "
              f"Counting every mention, also of a merger or a warning: {pts(v['gap_any_mention'])}. Without hotels and investment firms (registration, section 8): {pts(v['gap_without_hotels_and_investment_firms'])}. "
              f"Without the brands that serve some states only: {pts(v['gap_without_regional_brands'])}. With people's liking held the same: {100 * v['gap_with_liking_held']:+.0f}. With {v['names_added']} names added that were missing from our list: {pts(v['gap_with_the_names_added'])}. By kind of business: "
              + ", ".join(f"{k} {100 * x:+.0f}" for k, x in v["by_kind"].items()) + "." + (" The label changes without: " + ", ".join(v["label_changes_without"]) + "." if v["label_changes_without"] else ""))
@@ -251,13 +251,15 @@ def main(a):
         return 0
     as_is, a = "--as-is" in a, [x for x in a if x != "--as-is"]
     if a == ["--gate"]:
+        LK_fault()
         complete(["1"], as_is)
         import budget_v1_02 as BG
-        p, g = once("v102_gate.json"), gate(load(), BG.Ledger(AC.RAW, AC.STATE).spent())
+        p, g = once("v102_gate.json"), gate(load(), BG.Ledger(AC.RAW, AC.STATE).spent() - BG.spent_in(K.WRITING))      # the writing of two questions isn't part of the step
         p.write_text(json.dumps(g, indent=1) + "\n", encoding="utf-8")
         print(json.dumps(g))
         return 0
     if a == ["--unlisted"]:
+        LK_fault()
         complete(AC.STAGES, as_is)
         once(EXTRA)
         rows = candidates(load()) or [NONE]
