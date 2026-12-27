@@ -138,3 +138,7 @@ f9eabeebd7eb1f1f097c1df30cbf9424c0a84494a023680f2cc23316a8a0b52b  site:scripts/d
 **If a text changes after this,** the change gets its own entry, with the reason. No sentence on what the result means is made stronger.
 
 **Effect on the verdict:** none. There is no result yet.
+
+## Entry 6 (after the answers, before the score, 2026-12-26): spellings joined before the score
+
+A session of Claude that wrote no part of the kit got the alphabetical list of the 1031 names of all four AIs that aren't in the file of spellings, without counts and without the AI. It joined 92: 92 to a brand and 0 as no brand. It added 12 rows to the table of owners, each with a public page. Both files were committed before anything was scored. As registered in §4 and §5.
