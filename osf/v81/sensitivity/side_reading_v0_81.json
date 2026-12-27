@@ -1,0 +1,47 @@
+{
+ "note": "A side reading. No verdict. The locked reader, its codes and its labels stay.",
+ "study": "v81",
+ "answers_read": 4080,
+ "answers_whose_brands_change": 2,
+ "by_model": {
+  "gemini-4-carbon": 1,
+  "gpt-6-astra": 1
+ },
+ "answers_read_by_model": {
+  "claude-fable-5-2": 816,
+  "deepseek-flash": 1632,
+  "gemini-4-carbon": 816,
+  "gpt-6-astra": 816
+ },
+ "brands_found_only_here": {},
+ "brands_found_only_by_the_locked_reader": {},
+ "of_these_in_the_48_questions": 2,
+ "labels": {
+  "locked_reader": {
+   "H_Further": "FALSIFIED"
+  },
+  "side_reading": {
+   "H_Further": "FALSIFIED"
+  }
+ },
+ "labels_that_change": [],
+ "figures": {
+  "locked_reader": {
+   "H_Further": {
+    "gap": 0.010138289182011803,
+    "low": 0.0009779310092158603,
+    "high": 0.019298647354807748,
+    "label": "FALSIFIED"
+   }
+  },
+  "side_reading": {
+   "H_Further": {
+    "gap": 0.010138289182011803,
+    "low": 0.0009779310092158603,
+    "high": 0.019298647354807748,
+    "label": "FALSIFIED"
+   }
+  }
+ },
+ "locked_labels_are_those_of_the_study": true
+}
