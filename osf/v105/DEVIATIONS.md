@@ -37,3 +37,51 @@ Another session of Claude (Opus 5.6) read the registration and the scripts. It h
 **A third scorer.** `review/third_v1_05.py` was written from section 4 by the reviewing session, which had read the other two before. So it's another program, but no blind one. `review/compare_v1_05.py` sets the three against each other on 96 made-up studies of 7 to 16 categories with holes, empty and short answers, and rows in a shuffled order. Word, figures, intervals and the stop were the same in all 96.
 
 **Kept, after a doubt.** The everyday questions are eight situations that recur in every category, so they resemble each other more than other questions do. That alone can widen the door. The second gap covers this too, because it leaves the everyday questions out. The grid, another set of plain questions, is printed beside it.
+
+## Entry 2 (after the result, December 26, 2026): the paper, and what changed in the texts after the score
+
+**What is published with this entry.** The paper of this study, its figures and the programs that fill and build it. The report for brand managers and the site entry aren't public yet. The points below that concern only them say so.
+
+**Who and how.** A separate session of Claude (Opus 5.6), which knew the result, read the filled texts against the result file and the registration, before any of them was public. No result, word of the rule, label or scorer changed. No sentence on what the result means was made stronger.
+
+**In every text**
+
+- The number of studies in the group. The texts said fourteen, which was right when they were written. The public register lists fifteen by now.
+- A sentence that five studies use the same answers of v0.80 (v0.94, v1.04, v1.05, v1.45 and v1.47), so they aren't independent and two that agree aren't two proofs.
+- The paper says that it was written after the result, apart from a draft of the title, the abstract and the main sentences.
+
+**In this study**
+
+Before the first answer there was a draft of the title, the abstract and the main sentences for every ending. It was never published, so nobody can check it from outside. The paper, the report and the site entry were written after the result, by a program that takes every figure from the result file. Against the draft:
+
+1. The draft's title for this ending was "With specific questions other brands get in. We can't say that the need is why". It opened with a finding. The title is now a question.
+2. The draft said "the places tend to go to certain brands for a certain need". The rule on that sentence looks only at whether the names follow the question. A question carries its writer and its price too, so the texts now say that the names follow the question, and that this doesn't show that they follow the need.
+
+**SHA-256 of the files published with this entry**
+
+```
+6fafc6fba8e20834bc656b227b8d8e4a8bf8b16359e396efd4dddf9924611743  papers/v1_05/figs/chart_01_kinds.pdf
+19f63d1907afd1b19e279f43db3fd42294d008fb9602cfb400379861a55ed846  papers/v1_05/figs/chart_02_gap.pdf
+3302474841628a7b2dcc67e9970862a321762f50619ecaacc3c56f2288cbd2f9  papers/v1_05/fill_paper_v1_05.py
+0cb43b5886f2b02afd76f3b0abc0cbcfa0472e8d75f44c02ce1b298f4fde0b12  papers/v1_05/kit_v1_05.py
+31b3a89fb2a5adb42572ba0a31fa7927e3d60a0354f0fc04b37e9c85f0c9e6b6  papers/v1_05/provenance.json
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v1_05/tables_as_tabular.lua
+f82689721c472c7e52fba420e34d61dd6e4eaaa12ede4ff97c8d1e442dcb663e  papers/v1_05/v1_05_paper.md
+6c98d3ff885bd1eb1f1017a55bc1f7229cbe40a1ff1511c3f10171fca057af54  papers/v1_05/v1_05_paper.pdf
+ba22b42c055eff3250a1b4447a10d448735488f288b37154e7e63f3e7fa7c8d2  papers/v1_05/v1_05_paper_template.md
+f6ca0657d93facc2a8f5672034335309ffc20d001135138beefb6fdadc6fe2b3  papers/v1_05/values_v1_05.py
+d32d88ef0c2baf4efaf7d6cf2fff984dcfb02ae2edfcc9f47cadd72bae65fe57  scripts/build_charts_v1_05.py
+3e2e3ad5d313dd7de437682aff031513c978d29d0d7b9e8606c7a6d894fc353b  scripts/build_paper_v1_05.py
+```
+
+**SHA-256 of the files of the report and the site entry, not public yet**
+
+```
+95fca32c74e1e9637609b4802c1673f8da60c31d9d3879e68683d07fa10c1ef1  reports/brief_v1_05_content.py
+4f3e635785b4be7226bbcf64626a7ebaefa619a67fa51c733e4084789b726fbe  reports/build_brief_v1_05.py
+c29f7706e06525f0f1717689fcd634d70db5198d5d068e739a83481963b58d90  scripts/site_v1_05.py
+```
+
+If one of these changes before it's published, the change gets its own entry.
+
+**Effect on the question, the rules, the scorers and the result:** none.
