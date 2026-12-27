@@ -1,0 +1,205 @@
+{
+ "made_up": false,
+ "outcome": "U",
+ "worked_out_here": {
+  "miss24": "the miss of 24 questions by one writer in points: the root of one writer's squared miss less the credit for doubling, both from the scorer's figures by category",
+  "against": "whether the misses in points, all categories pooled, lean the other way from the verdict",
+  "elsewhere": "the variations whose interval lies on another side of zero than that of the test",
+  "n_for": "categories in which the number of the test is above zero"
+ },
+ "values": {
+  "anchored": {
+   "value": "2026-12-25T16:51:19.942469+00:00",
+   "printed": "25 December 2026 (UTC)",
+   "source": "times"
+  },
+  "bottom": {
+   "value": "running",
+   "printed": "running shoes",
+   "source": "H_Writers, by category"
+  },
+  "bottom_gain": {
+   "value": -0.1596324214265604,
+   "printed": "−16%",
+   "source": "H_Writers, by category"
+  },
+  "brands": {
+   "value": 187,
+   "printed": "187",
+   "source": "brands"
+  },
+  "closest": {
+   "value": 15.257981977307649,
+   "printed": "15",
+   "source": "closest single writer"
+  },
+  "commit80": {
+   "value": "0761348aaa3f47ed99136dd6bcbc8b93a4313900",
+   "printed": "0761348a",
+   "source": "v0_80_commit"
+  },
+  "down": {
+   "value": [
+    "without the Claude set"
+   ],
+   "printed": "without the Claude set",
+   "source": "beside, side of zero"
+  },
+  "first_call": {
+   "value": "2026-12-26T06:05:08.991744+00:00",
+   "printed": "26 December 2026 (UTC)",
+   "source": "times"
+  },
+  "gain": {
+   "value": 0.03222412910353983,
+   "printed": "3%",
+   "source": "H_Writers"
+  },
+  "gain_ci": {
+   "value": [
+    -0.016137870456291253,
+    0.0805861286633709
+   ],
+   "printed": "−2% to 8%",
+   "source": "H_Writers"
+  },
+  "gap_12_1": {
+   "value": 49.9,
+   "printed": "50",
+   "source": "smallest gap, these answers"
+  },
+  "gap_12_3": {
+   "value": 40.1,
+   "printed": "40",
+   "source": "smallest gap, these answers"
+  },
+  "gap_24_1": {
+   "value": 43.6,
+   "printed": "44",
+   "source": "smallest gap, these answers"
+  },
+  "half": {
+   "value": -0.09682267270922883,
+   "printed": "−10%",
+   "source": "half the questions"
+  },
+  "half_ci": {
+   "value": [
+    -0.1659112435089875,
+    -0.027734101909470135
+   ],
+   "printed": "−17% to −3%",
+   "source": "half the questions"
+  },
+  "kappa": {
+   "value": 0.7337423148532622,
+   "printed": "0.73",
+   "source": "kappa"
+  },
+  "mix12": {
+   "value": 18.910530447372093,
+   "printed": "19",
+   "source": "points"
+  },
+  "n_else": {
+   "value": 3,
+   "printed": "3",
+   "source": "the variations whose interval lies on another side of zero than that of the test"
+  },
+  "n_for": {
+   "value": null,
+   "printed": "twelve of the sixteen",
+   "source": "categories in which the number of the test is above zero"
+  },
+  "n_of": {
+   "value": 16,
+   "printed": "all 16",
+   "source": "categories"
+  },
+  "n_sides": {
+   "value": 10,
+   "printed": "ten",
+   "source": "beside, those with a figure"
+  },
+  "no_claude": {
+   "value": -0.023833629064853715,
+   "printed": "−2%",
+   "source": "without the set claude, same number of questions"
+  },
+  "no_claude_ci": {
+   "value": [
+    -0.0962281441004753,
+    0.04856088597076787
+   ],
+   "printed": "−10% to 5%",
+   "source": "without the set claude, same number of questions"
+  },
+  "one": {
+   "value": 20.796103618280753,
+   "printed": "21",
+   "source": "points"
+  },
+  "one24": {
+   "value": 19.506125960835995,
+   "printed": "20",
+   "source": "the miss of 24 questions by one writer in points: the root of one writer's squared miss less the credit for doubling, both from the scorer's figures by category"
+  },
+  "same": {
+   "value": 0.16127093091630848,
+   "printed": "16%",
+   "source": "same number of questions"
+  },
+  "same_ci": {
+   "value": [
+    0.133635502596405,
+    0.18890635923621196
+   ],
+   "printed": "13% to 19%",
+   "source": "same number of questions"
+  },
+  "style": {
+   "value": 0.06833436769343648,
+   "printed": "0.068",
+   "source": "style"
+  },
+  "style_own": {
+   "value": 0.12481825959541076,
+   "printed": "0.125",
+   "source": "style by pair of sets, grid and claude"
+  },
+  "style_rest": {
+   "value": [
+    -0.002603159734891601,
+    0.008080393741482167,
+    0.013124826052110069,
+    0.12195034915282209,
+    0.15651149402203743
+   ],
+   "printed": "−0.003 to 0.157",
+   "source": "style by pair of sets, the five others"
+  },
+  "tie": {
+   "value": 0.0291795783656758,
+   "printed": "3% (−2% to 8%)",
+   "source": "without the brands with a tie"
+  },
+  "top": {
+   "value": "hotels",
+   "printed": "hotel chains",
+   "source": "H_Writers, by category"
+  },
+  "top_gain": {
+   "value": 0.16679985916341203,
+   "printed": "17%",
+   "source": "H_Writers, by category"
+  },
+  "up": {
+   "value": [
+    "without Gemini 4 Carbon",
+    "with brands from 20%"
+   ],
+   "printed": "without Gemini 4 Carbon and with brands from 20%",
+   "source": "beside, side of zero"
+  }
+ }
+}

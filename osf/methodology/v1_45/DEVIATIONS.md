@@ -123,3 +123,54 @@ The other sentences, the rules and the choice of the ending are as in Entry 4, a
 ```
 
 **Effect on the question, the rules and the scorers:** none. There is no result yet.
+
+## Entry 6 (after the result, December 26, 2026): the paper, and what changed in the texts after the score
+
+**What is published with this entry.** The paper of this study, its figures and the programs that fill and build it. The report for brand managers and the site entry aren't public yet. The points below that concern only them say so.
+
+**What isn't public yet.** Entries 4 and 5 give the sums of the texts as they were before v0.80's first call. The paper's files are public from this entry on, in their present form. The versions with the sums of Entries 4 and 5 and the programs that tested the texts aren't public yet.
+
+**Who and how.** A separate session of Claude (Opus 5.6), which knew the result, read the filled texts against the result file and the registration, before any of them was public. No result, word of the rule, label or scorer changed. No sentence on what the result means was made stronger.
+
+**In every text**
+
+- The number of studies in the group. The texts said twelve, which was right when they were written. The public register lists fifteen by now.
+- A sentence that five studies use the same answers of v0.80 (v0.94, v1.04, v1.05, v1.45 and v1.47), so they aren't independent and two that agree aren't two proofs.
+- The paper says that sentences were added or reworded after the result, and leads to this log. The report and the site entry will say it too.
+- The programs that tested the texts check them as they were before the result. They aren't kept up.
+- The program that fills the paper checks that it names the author's employer in the Declarations only. It now looks for that one name. Before, it had a longer list of words. No sentence depends on it.
+
+**In this study**
+
+1. **The gain at the same number of questions hangs on one of the four sets.** The texts gave the gain with its interval and without a verdict. They listed "without the Claude set" among the choices under which the range leaves zero, and didn't say on which side. Without that set the test falls below zero, and the gain at the same number of questions is gone. The abstract, the paper, the report and the site entry now say so. This makes the texts more careful.
+2. The text on the high bar now says what an open result means: the test doesn't show that sharing beats twice the questions, and doesn't show that it can't.
+3. Report and site only: one line for a brand manager (nothing yet), and plainer labels under the three numbers on the first page.
+
+**SHA-256 of the files published with this entry**
+
+```
+ade47567af1c0b19b8ac4ccebb63b45d90eccf60737d848cb88446e738417450  papers/v1_45/figs/chart_01_writers.pdf
+e52c27dd98ee7c2c3be8764f3278076c1cddb380625a0faa6894893a0e4368e8  papers/v1_45/fill_paper_v1_45.py
+ad76865d5922289eca39318fc94e145c9c0719bd59b693123974233dd18d8e7a  papers/v1_45/kit_v1_45.py
+ea6c1116174185e6189314042366e342efe84ada256cf235a417f09be4eb125d  papers/v1_45/provenance.json
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v1_45/tables_as_tabular.lua
+3b14b6c2531396a863c644e171b559f2361eb3b3f7a24fa7547d80ba2cad8e17  papers/v1_45/texts_v1_45.py
+6339fb8f3703806b9c9609b0c635a9ee02bdecdbe3fa8b64d23c3c4c7c0e204a  papers/v1_45/v1_45_paper.md
+505e10e0f6cc79f8ec40c036780b4556305961d135ef96ec6462fc2632b6d46a  papers/v1_45/v1_45_paper.pdf
+a50fa25a079c004dd2d9ff6e4d558ab8381b8de45df602a8d9de6c5c70319023  papers/v1_45/v1_45_paper_template.md
+ce44d633f44a742c0e179fda8a9142aa9948e2a009ccb64bf7c74916347eb93f  papers/v1_45/values_v1_45.py
+f4ca1f48dac764eefd5eceb42988a3afe666457c4058f9759895140d8d4ed7a3  scripts/build_charts_v1_45.py
+762c0809c30fb938d4122e87fc1c8f819ea06baed6ef329d9c97fb0705e17538  scripts/build_paper_v1_45.py
+```
+
+**SHA-256 of the files of the report and the site entry, not public yet**
+
+```
+72508959c509f6a44cee361cc6bea229a7826f80b9fa11477a82657b4cbf8b9b  reports/brief_v1_45_content.py
+20fa409f8d97739d7924b6d9f4ac9859dd9836e91ef0be8289e65c7539201e5a  reports/build_brief_v1_45.py
+a1fd3ed52e0349082dff09bf26ce4d4e856d11041d7884017bdf5bc67cc51f5e  scripts/site_v1_45.py
+```
+
+If one of these changes before it's published, the change gets its own entry.
+
+**Effect on the question, the rules, the scorers and the result:** none.
