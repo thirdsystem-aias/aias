@@ -103,3 +103,56 @@ fe13ed4fa3d52908625ee6801df513bd5410ac5c5f751885ee2655c9c4f6659a  scripts/build_
 **If a text changes after this.** The change gets its own entry, with the reason. Corrections of figures, layout and grammar are allowed. No sentence on what the result means is made stronger.
 
 **Effect on the question, the rules and the scorers:** none.
+
+## Entry 3 (after the result, December 26, 2026): the paper, and what changed in the texts after the score
+
+**What is published with this entry.** The paper of this study, its figures and the programs that fill and build it. The report for brand managers and the site entry aren't public yet. The points below that concern only them say so.
+
+**A promise kept late.** Entry 2 says that the files of the texts become public with the result. The result was published on December 26, 2026, without them. The paper's files are public from this entry on, in their present form. The versions with the sums of Entry 2 and the programs that tested the texts aren't public yet.
+
+**Who and how.** A separate session of Claude (Opus 5.6), which knew the result, read the filled texts against the result file and the registration, before any of them was public. No result, word of the rule, label or scorer changed. No sentence on what the result means was made stronger.
+
+**In every text**
+
+- The number of studies in the group. The texts said thirteen, which was right when they were written. The public register lists fifteen by now.
+- A sentence that five studies use the same answers of v0.80 (v0.94, v1.04, v1.05, v1.45 and v1.47), so they aren't independent and two that agree aren't two proofs.
+- The paper says that sentences were added or reworded after the result, and leads to this log. The report and the site entry will say it too.
+- The programs that tested the texts check them as they were before the result. They aren't kept up.
+- The program that fills the paper checks that it names the author's employer in the Declarations only. It now looks for that one name. Before, it had a longer list of words. No sentence depends on it.
+
+**In this study**
+
+1. The report had a paragraph "A small gain mostly ends this way". It read as if there were a small gain. It now says that an open result isn't a tie, and doesn't show that a brand's own list is a little better. The paper's discussion says the same.
+2. The paper's file carried its title twice, once as the subtitle.
+3. Report only: the first page showed the number of categories in which the own list was ahead. That leans to one side under a result that can't tell. It now shows how many names of each list came back. The number of categories stays in the paper.
+4. Report only: a third page has every category. It also gives the side count with lists of five names, whose range lies above zero, and says that it has no verdict and doesn't change the result. The paper had it already.
+5. The paper quotes a registered sentence that has quotation marks of its own. They are single ones now, so that the two pairs can be told apart.
+
+**SHA-256 of the files published with this entry**
+
+```
+dbe8b34e73429ecebc8e38f9db1f27fd90d45bdc8c39f08c6c9d33acca95d134  papers/v1_04/figs/chart_01_points.pdf
+53044aa3ebe1728f4ec78b6da7b8e7d633436b9f4ab42cfc0d624c6ac880e532  papers/v1_04/fill_paper_v1_04.py
+eff1780c38b2e008946d999cb09641ac4c1542831dfde4901188c0881ef57dce  papers/v1_04/kit_v1_04.py
+92fdf975c1da2753bcdcc6939413cc5a9e8bc7422e426520b1fb319057fc99bb  papers/v1_04/provenance.json
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v1_04/tables_as_tabular.lua
+5ff4abc3484f69d514106a0e992b1b72d482bbec92bd094736b26b10ef1a95b5  papers/v1_04/texts_v1_04.py
+14b181962726cf8a7ce7a58574f10117d03452b2fedfb0dbf6cdd94d6804868c  papers/v1_04/v1_04_paper.md
+a7559841a0925f35bd77fdf9eb9cc25563633117fdb538afd6b890c82fad1ef5  papers/v1_04/v1_04_paper.pdf
+5022ebc984a79ef43ca9a368d9cc20fadf26c1836a37a09bea37f974b3cdaaf7  papers/v1_04/v1_04_paper_template.md
+f99baf40712fd9ab17c3afd5a4422a7fa1842b2dd4f7ab43cdc609d70a860179  papers/v1_04/values_v1_04.py
+fe13ed4fa3d52908625ee6801df513bd5410ac5c5f751885ee2655c9c4f6659a  scripts/build_charts_v1_04.py
+4e0742a7a927fe157e0d4a20f1c4810d223e29017e22f9d51ce140e36ed02a15  scripts/build_paper_v1_04.py
+```
+
+**SHA-256 of the files of the report and the site entry, not public yet**
+
+```
+03168ffecfdddcefd5ba625c9fc32d505644b601411ca81a5a2bc71f8558e951  reports/brief_v1_04_content.py
+765fe6e94b937b9df367b9b154167b137e57b9ba924a80c32f2ccde604c8ef68  reports/build_brief_v1_04.py
+1fbfe4e0fc50ebb687dab5176c5431b58aaea3c491e07f705b6d910dc5b0115d  scripts/site_v1_04.py
+```
+
+If one of these changes before it's published, the change gets its own entry.
+
+**Effect on the question, the rules, the scorers and the result:** none.

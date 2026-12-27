@@ -1,0 +1,133 @@
+{
+ "made_up": false,
+ "outcome": "U",
+ "values": {
+  "board5": {
+   "value": 0.7275328170497295,
+   "printed": "73%",
+   "source": "beside.leaderboard_in_the_first_five_there"
+  },
+  "bottom": {
+   "value": "insurance",
+   "printed": "car insurance",
+   "source": "by_category"
+  },
+  "bottom_pts": {
+   "value": -0.21355099626491586,
+   "printed": "−21",
+   "source": "by_category"
+  },
+  "cases": {
+   "value": 1091,
+   "printed": "1091",
+   "source": "beside.cases"
+  },
+  "cases_two": {
+   "value": 487,
+   "printed": "487",
+   "source": "beside.cases_with_two_different_lists"
+  },
+  "differ": {
+   "value": 0.4505858013191042,
+   "printed": "45%",
+   "source": "beside.lists_differ"
+  },
+  "five": {
+   "value": 0.04905380519325718,
+   "printed": "5",
+   "source": "beside.lists_of_five_points"
+  },
+  "five_ci": {
+   "value": [
+    0.009495472465000966,
+    0.0886121379215134
+   ],
+   "printed": "1 to 9",
+   "source": "beside.lists_of_five_points"
+  },
+  "five_u": {
+   "value": "5",
+   "printed": "points",
+   "source": "the unit of five"
+  },
+  "n_ahead": {
+   "value": 11,
+   "printed": "11",
+   "source": "beside.categories_where_the_own_list_is_ahead"
+  },
+  "n_cat": {
+   "value": 16,
+   "printed": "16",
+   "source": "categories"
+  },
+  "own5": {
+   "value": 0.7592724631014094,
+   "printed": "76%",
+   "source": "beside.own_list_in_the_first_five_there"
+  },
+  "pts": {
+   "value": 0.02561630709085637,
+   "printed": "3",
+   "source": "points"
+  },
+  "pts_ci": {
+   "value": [
+    -0.03853962043260556,
+    0.0897722346143183
+   ],
+   "printed": "−4 to 9",
+   "source": "points"
+  },
+  "pts_u": {
+   "value": "3",
+   "printed": "points",
+   "source": "the unit of pts"
+  },
+  "second": {
+   "value": 0.028203948914745064,
+   "printed": "3",
+   "source": "beside.against_each_ais_own_leaderboard_points"
+  },
+  "second_ci": {
+   "value": [
+    -0.03409783571548839,
+    0.09050573354497851
+   ],
+   "printed": "−3 to 9",
+   "source": "beside.against_each_ais_own_leaderboard_points"
+  },
+  "second_u": {
+   "value": "3",
+   "printed": "points",
+   "source": "the unit of second"
+  },
+  "top": {
+   "value": "jackets",
+   "printed": "outdoor jackets",
+   "source": "by_category"
+  },
+  "top_pts": {
+   "value": 0.20694572224344873,
+   "printed": "21",
+   "source": "by_category"
+  },
+  "top_u": {
+   "value": 0.20694572224344873,
+   "printed": "points",
+   "source": "the unit of top"
+  },
+  "won": {
+   "value": 0.5402709260268426,
+   "printed": "54%",
+   "source": "beside.swaps_won"
+  },
+  "won_ci": {
+   "value": [
+    0.42409412678907366,
+    0.6564477252646115
+   ],
+   "printed": "42% to 66%",
+   "source": "beside.swaps_won"
+  }
+ }
+}
