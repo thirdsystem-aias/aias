@@ -142,3 +142,47 @@ f9eabeebd7eb1f1f097c1df30cbf9424c0a84494a023680f2cc23316a8a0b52b  site:scripts/d
 ## Entry 6 (after the answers, before the score, 2026-12-26): spellings joined before the score
 
 A session of Claude that wrote no part of the kit got the alphabetical list of the 1031 names of all four AIs that aren't in the file of spellings, without counts and without the AI. It joined 92: 92 to a brand and 0 as no brand. It added 12 rows to the table of owners, each with a public page. Both files were committed before anything was scored. As registered in §4 and §5.
+
+## Entry 7 (written after the score, 2026-12-26, on a step before the score): a mark in the file of joins
+
+**What Entry 6 leaves out.** The session that joined the spellings wrote 92 rows. In 91 of them the brand isn't in the file of spellings (`names_v0_80.csv`), and the session wrote it without the sign that the locked programs use for such a brand, a "~" in front of it. The check that runs before the score asks for that sign. The session that ran the study then let a small program put the sign in front of those 91 brands. This was done before the file was committed and before the score (joins committed at 18:14:19 US Central, score committed at 18:14:35).
+
+**What changed.** The sign, and nothing else. No join was added, taken out or changed: the two versions of the file were compared row by row, and they are the same once the sign is taken off. The other row goes to a brand of the file of spellings and stayed as it was.
+
+**Why it matters.** The reader puts the same sign in front of every name that isn't in the file. All 79 brands of those rows were also given in some answer under the plain name. Without the sign the scorer would have counted a joined spelling and its plain name as two brands. The registration doesn't mention the sign. It is part of the locked code.
+
+**Effect on the verdict:** none that we know of. The study was scored once, with the sign. It wasn't scored without it.
+
+## Entry 8 (after the result, 2026-12-26): the texts corrected again
+
+**Who.** A session of Claude (Opus 5.6) that had no part in the study read the filled paper, the report and the page beside the result, the registration and this file. The result was known. No question, answer, join, rule, code of the study, figure or label changes. Entry 5 asks that such changes are listed, and that no sentence on what the result means is made stronger.
+
+| Fault | Change |
+|---|---|
+| Gaps were printed with two decimals and their intervals with two or three, such as 0.01 (0.001 to 0.02) | Three decimals for gaps |
+| The label "falsified" stood beside every other run, and only the table showed that the small gap itself doesn't hold in all of them | The abstract, the results and the discussion say that the interval includes zero in the best case for spelling and without Gemini 4 Carbon, and in five of the eight runs that carry a label. The page and the report say it too |
+| "Two of the four older US models were further away" compared them with the bar and not with DeepSeek's gap | Three of the four had larger gaps, by rough figures |
+| The paper didn't print how steady DeepSeek is, though it is one of the four conditions | It does |
+| Of the three cases in §6 in which a confirmed result misleads, the paper gave two. It didn't say how often the rule misses a gap of about 0.05 | Both are there |
+| The paper said that 48 questions in running text describe the length of answers | 24 of them do. The other 24 ask for five names |
+| Shares of brands with Chinese owners had one decimal and no word on weak sources | Two decimals and the counts. Hanke, Inofia and Molblly rest on trademark records and Coolife and Showkoo on one review site, and the text says so. The share without the first three was worked out after the result |
+| A US model left out was "not above both bars" | The table says which bar is missed |
+| One study cited says that DeepSeek is more balanced. Its abstract adds that a preference can still be detected | Added |
+
+The page and the report have their dates in UTC, and `side_sentence.py` writes "1 from GPT-6" where it wrote "GPT-6 1".
+
+**SHA-256 of the files.** They take the place of the sums in Entry 5 where a file is named there.
+
+```
+07d1a3f9262df0d38c23bdbbbf792f63834a7c1f1a9bc20ec545a22c2d0b4b8e  papers/v0_81/v0_81_paper_template.md
+3003b9a9f41d558f6a28c1f075999c5e465d9db0de6ca7840f86d7cf72721732  papers/v0_81/texts_v0_81.py
+903cdfe0b2de1d12d1c8cd95130f35b4b5011713f0306db3bc3ae9df0e91111c  papers/v0_81/fill_paper_v0_81.py
+6d1ea313f2d96930beaf60af0de61e3850cefc1c2d46200db156c72a8e3cf78e  papers/v0_81/side_sentence.py
+e7c53e6ae35f314384a81c47735cc2d7e3e4b5a51394eae6889981b0be94fc9c  site:content/deepseek-words.json
+7d9fc539103b9443381453234c70fff4df532c37a1070a5bc354709a378adaaf  site:scripts/deepseek/fill.py
+a95741338d5101accefe4142b2bc70ec171db83f1e752c393b2b689c4a8b8be1  site:scripts/deepseek/report.py
+324b3b9f948b01c76533e7033d8abda30d1f1a5760929e60ecf8fcb9da82b842  site:scripts/deepseek/site_entries.py
+2875feedf3b54c1e2993b1c5d6e26f6cb458efcd3c383ea805268347ab0e0d21  site:boards/DeepSeek.dc.html
+```
+
+**Effect on the verdict:** none.
