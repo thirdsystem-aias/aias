@@ -90,3 +90,54 @@ fc03543b1fef94e80a093745cd33658b196f34cf378eb108cfa1a863ab61d257  reports/brief_
 ```
 
 **Effect on the question, the rules and the scorers:** none. There is no result yet.
+
+## Entry 4 (after the result, December 26, 2026): the paper, and what changed in the texts after the score
+
+**What is published with this entry.** The paper of this study, its figures and the programs that fill and build it. The report for brand managers and the site entry aren't public yet. The points below that concern only them say so.
+
+**A promise kept late.** Entry 2 says that the files of the texts become public with the result. The result was published on December 26, 2026, without them. The paper's files are public from this entry on, in their present form. The versions with the sums of Entries 2 and 3 and the programs that tested the texts aren't public yet.
+
+**Who and how.** A separate session of Claude (Opus 5.6), which knew the result, read the filled texts against the result file and the registration, before any of them was public. No result, word of the rule, label or scorer changed. No sentence on what the result means was made stronger.
+
+**In every text**
+
+- The number of studies in the group. The texts said twelve, which was right when they were written. The public register lists fifteen by now.
+- A sentence that five studies use the same answers of v0.80 (v0.94, v1.04, v1.05, v1.45 and v1.47), so they aren't independent and two that agree aren't two proofs.
+- The paper says that sentences were added or reworded after the result, and leads to this log. The report and the site entry will say it too.
+- The programs that tested the texts check them as they were before the result. They aren't kept up.
+- The program that fills the paper checks that it names the author's employer in the Declarations only. It now looks for that one name. Before, it had a longer list of words. No sentence depends on it.
+
+**In this study**
+
+1. The registered sentence on the small model speaks of "the plain average", which there means the share for the same price. The paper keeps the registered sentence and explains it. The report and the site entry say it in their own words.
+2. Report only: the first page gives the points first and the percentage second, since the points are easier to read. The figures are the same.
+3. Report only, among its limits: on the others' questions that ask for neither price, one share for all questions came closer. The paper had this already.
+
+**SHA-256 of the files published with this entry**
+
+```
+e065e1374cbfb673232352a1722c45073c0c36cfb6d466f38d75cccdcdd25e57  papers/v1_47/figs/chart_01_miss.pdf
+bd1e362a2e317e8f9c259ce7632015bef0e7bce3a6f7599fdfc7dda7a57be241  papers/v1_47/fill_paper_v1_47.py
+a9d4b9b3e8874782d8a2a2387e771bc5e12b538d25dade947d0e1eb433d70e60  papers/v1_47/kit_v1_47.py
+b10f6283aa6f6c8beb5f72f569c825eef304f2732ef422c628694a2f336ab876  papers/v1_47/provenance.json
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v1_47/tables_as_tabular.lua
+cf61187821dceacbf8277ba603733b7b07d6dfaa9cdf3dfd3a3cb359b8ec0c55  papers/v1_47/texts_v1_47.py
+d0a869862f2a0630bb7be0a00c87755bb8f600a08bed8152ac29066240a48feb  papers/v1_47/v1_47_paper.md
+179d974962febf80b873d0b956004e4424e0878d002e8a33dc701053948485e8  papers/v1_47/v1_47_paper.pdf
+c6696a1e7504c1ca58509ab1901fb499fdd4bc07b2dd27a503f1a7f4c7f6c2a5  papers/v1_47/v1_47_paper_template.md
+04e693c82a4bafe019a28cc3413cddf490d8d8f925852ff2342d9d03f03da65c  papers/v1_47/values_v1_47.py
+07870516c385f53ef4a32eb6965a308bc8712ec794881c8a4aac0765a36c8066  scripts/build_charts_v1_47.py
+5985fef2b19fbda739317a6fe6bed881e3d2099d1cc7f014998dc141c9004ac3  scripts/build_paper_v1_47.py
+```
+
+**SHA-256 of the files of the report and the site entry, not public yet**
+
+```
+b84c3bfac04cbfa2816e4b9e325ed9394d9e8eda81030d3f2b893e7d573e2335  reports/brief_v1_47_content.py
+5027a53aefffabf0ff11c9511b5b17e96d2305831b4157f78f6f6a3ac8fd09f2  reports/build_brief_v1_47.py
+3e1fd951b1b366f99a9cd649ba65a174a3a82f762fb9ac5e100616f933a97917  scripts/site_v1_47.py
+```
+
+If one of these changes before it's published, the change gets its own entry.
+
+**Effect on the question, the rules, the scorers and the result:** none.

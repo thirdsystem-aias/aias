@@ -1,0 +1,165 @@
+{
+ "made_up": false,
+ "outcome": "C",
+ "counted_here": {
+  "n_better": "categories in which the figure for the same price missed by less than the brand's average",
+  "n_brands": "judged brands with a price group",
+  "q_low, q_more, c_low, c_more": "questions and categories of each price group that count"
+ },
+ "values": {
+  "c_low": {
+   "value": null,
+   "printed": "16",
+   "source": "v147_brands.csv, categories"
+  },
+  "c_more": {
+   "value": null,
+   "printed": "11",
+   "source": "v147_brands.csv, categories"
+  },
+  "cut": {
+   "value": 0.5512733786656067,
+   "printed": "55%",
+   "source": "cut_against"
+  },
+  "cut_all": {
+   "value": 0.5626860597697336,
+   "printed": "56%",
+   "source": "cut_against"
+  },
+  "cut_all_ci": {
+   "value": [
+    0.4625797540419837,
+    0.6627923654974835
+   ],
+   "printed": "46% to 66%",
+   "source": "cut_against"
+  },
+  "cut_ci": {
+   "value": [
+    0.4240743070521706,
+    0.6784724502790427
+   ],
+   "printed": "42% to 68%",
+   "source": "cut_against"
+  },
+  "cut_model": {
+   "value": -0.2963624708052366,
+   "printed": "−30%",
+   "source": "cut_against"
+  },
+  "cut_model_ci": {
+   "value": [
+    -0.5278474237829713,
+    -0.06487751782750181
+   ],
+   "printed": "−53% to −6%",
+   "source": "cut_against"
+  },
+  "first_call": {
+   "value": "2026-12-26T06:05:08.991744+00:00",
+   "printed": "26 December 2026 (UTC)",
+   "source": "first_call_utc"
+  },
+  "half": {
+   "value": 35.8,
+   "printed": "36",
+   "source": "median_half_width_points"
+  },
+  "inside": {
+   "value": 0.9582604895104895,
+   "printed": "96%",
+   "source": "inside_margin"
+  },
+  "inside_ci": {
+   "value": [
+    0.9225847143456236,
+    0.9939362646753553
+   ],
+   "printed": "92% to 99%",
+   "source": "inside_margin"
+  },
+  "miss_average": {
+   "value": 25.83,
+   "printed": "25.8",
+   "source": "miss_points"
+  },
+  "miss_category": {
+   "value": 26.51,
+   "printed": "26.5",
+   "source": "miss_points"
+  },
+  "miss_model": {
+   "value": 15.03,
+   "printed": "15.0",
+   "source": "miss_points"
+  },
+  "miss_same_kind": {
+   "value": 11.59,
+   "printed": "11.6",
+   "source": "miss_points"
+  },
+  "n_better": {
+   "value": null,
+   "printed": "16",
+   "source": "by_category; categories in which the figure for the same price missed by less than the brand's average"
+  },
+  "n_brands": {
+   "value": null,
+   "printed": "171",
+   "source": "v147_brands.csv; judged brands with a price group"
+  },
+  "n_cat": {
+   "value": 16,
+   "printed": "16",
+   "source": "categories"
+  },
+  "n_usable": {
+   "value": [
+    "skincare",
+    "makeup",
+    "shampoo",
+    "toothpaste",
+    "mattresses",
+    "cookware",
+    "luggage",
+    "running",
+    "jeans",
+    "jackets",
+    "coffee",
+    "dogfood",
+    "hotels",
+    "airlines",
+    "insurance",
+    "chocolate"
+   ],
+   "printed": "16",
+   "source": "usable_categories"
+  },
+  "needed": {
+   "value": 30.0,
+   "printed": "30",
+   "source": "needed_for_90_points"
+  },
+  "none_average": {
+   "value": 13.28,
+   "printed": "13.3",
+   "source": "beside, no word on price"
+  },
+  "none_same": {
+   "value": 16.3,
+   "printed": "16.3",
+   "source": "beside, no word on price"
+  },
+  "q_low": {
+   "value": null,
+   "printed": "116",
+   "source": "v147_brands.csv, questions"
+  },
+  "q_more": {
+   "value": null,
+   "printed": "39",
+   "source": "v147_brands.csv, questions"
+  }
+ }
+}
