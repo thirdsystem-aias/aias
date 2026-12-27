@@ -1,0 +1,106 @@
+{
+ "made_up": false,
+ "outcome": "T",
+ "counted_here": {
+  "n_ahead, n_behind": "rows of v94_favorites.csv, brands that lead or trail by 20 points over all 48 questions and in each of the four sets"
+ },
+ "values": {
+  "back": {
+   "value": 0.2,
+   "printed": "20%",
+   "source": "behind.still_10_points_behind"
+  },
+  "back_any": {
+   "value": 0.65,
+   "printed": "65%",
+   "source": "behind.still_behind_at_all"
+  },
+  "brands": {
+   "value": 23,
+   "printed": "23",
+   "source": "beside.different_brands_found"
+  },
+  "finds": {
+   "value": 42,
+   "printed": "42",
+   "source": "beside.finds"
+  },
+  "finds_b": {
+   "value": 60,
+   "printed": "60",
+   "source": "behind.finds"
+  },
+  "gap": {
+   "value": 0.03882575757575759,
+   "printed": "4",
+   "source": "behind.gap_left"
+  },
+  "gap_ci": {
+   "value": [
+    0.012289474858094961,
+    0.06536204029342021
+   ],
+   "printed": "1 to 7",
+   "source": "behind.gap_left"
+  },
+  "lead": {
+   "value": 0.06535572562358277,
+   "printed": "7",
+   "source": "lead_left"
+  },
+  "lead_ci": {
+   "value": [
+    0.015355215326970456,
+    0.11535623592019509
+   ],
+   "printed": "2 to 12",
+   "source": "lead_left"
+  },
+  "n_ahead": {
+   "value": null,
+   "printed": "2",
+   "source": "rows of v94_favorites.csv, brands that lead or trail by 20 points over all 48 questions and in each of the four sets"
+  },
+  "n_behind": {
+   "value": null,
+   "printed": "2",
+   "source": "rows of v94_favorites.csv, brands that lead or trail by 20 points over all 48 questions and in each of the four sets"
+  },
+  "n_cat": {
+   "value": 7,
+   "printed": "7",
+   "source": "categories"
+  },
+  "n_cat_b": {
+   "value": 11,
+   "printed": "11",
+   "source": "behind.categories"
+  },
+  "own": {
+   "value": 0.7119047619047619,
+   "printed": "71%",
+   "source": "own_order"
+  },
+  "own2": {
+   "value": 0.5628,
+   "printed": "56%",
+   "source": "other_reading_v0_94.json"
+  },
+  "own2_ci": {
+   "value": [
+    0.4436,
+    0.6819
+   ],
+   "printed": "44% to 68%",
+   "source": "other_reading_v0_94.json"
+  },
+  "own_ci": {
+   "value": [
+    0.5004235386525043,
+    0.9233859851570195
+   ],
+   "printed": "50.04% to 92%",
+   "source": "own_order"
+  }
+ }
+}

@@ -113,3 +113,69 @@ d8d064e1021686945c4cb163d1bd7a7bb8df08f5813b1e2f140d428dcb67d659  scripts/site_v
 ```
 
 **Effect on the question, the rules and the scorers:** none. There is no result yet.
+
+## Entry 4 (after the result, December 26, 2026): the paper, and what changed in the texts after the score
+
+**What is published with this entry.** The paper of this study, its figures and the programs that fill and build it. The report for brand managers and the site entry aren't public yet. The points below that concern only them say so.
+
+**A promise kept late.** Entry 2 says that the files of the texts become public with the result, and Entry 3 says the same of three programs. The result was published on December 26, 2026, without any of them. The paper's files are public from this entry on, in their present form. The versions with the sums of Entries 2 and 3 and the programs that tested the texts aren't public yet.
+
+**Three programs, as cleaned copies.** The three programs of Entry 3 are published here under other names, and with other notes in their first lines. The originals carried an internal label there and in two of the file names. The arithmetic is the same: a program compared the code of each pair, without the notes and the names, and found no difference. The sums of Entry 3 belong to the originals, so they don't fit these copies, and nobody outside can check that step.
+
+| In Entry 3 | Its sum begins | Published copy |
+|---|---|---|
+| `blind649.py` | `91f15ad02a93046a…` | `osf/v94/review/separate_scorer_best_place.py` |
+| `blind649b.py` | `8551f2185061b244…` | `osf/v94/review/separate_scorer_middle_place.py` |
+| `other_reading.py` | `71bca33bc225a51e…` | `osf/v94/review/two_readings.py` |
+
+Run on v0.80's public codes, `two_readings.py` gives both shares of section 3.2 of the paper: 71% (50.04% to 92%) and 56% (44% to 68%). It also gives the locked scorer's figures for the leads and the gaps. It reads two public files or folders: `osf/v80/data` in the branch `v0.80`, and `osf/methodology/v1_47/prereg/traits_v1_47.csv` in the branch `v1.47`.
+
+**Who and how.** A separate session of Claude (Opus 5.6), which knew the result, read the filled texts against the result file and the registration, before any of them was public. No result, word of the rule, label or scorer changed. No sentence on what the result means was made stronger.
+
+**In every text**
+
+- The number of studies in the group. The texts said twelve, which was right when they were written. The public register lists fifteen by now.
+- A sentence that five studies use the same answers of v0.80 (v0.94, v1.04, v1.05, v1.45 and v1.47), so they aren't independent and two that agree aren't two proofs.
+- The paper says that sentences were added or reworded after the result, and leads to this log. The report and the site entry will say it too.
+- The programs that tested the texts check them as they were before the result. They aren't kept up.
+- The program that fills the paper checks that it names the author's employer in the Declarations only. It now looks for that one name. Before, it had a longer list of words. No sentence depends on it.
+
+**In this study**
+
+1. The text for this ending went on to say "That says something too: one AI seldom names a brand 20 points more often than both others". It's gone, and so is its sentence in the paper. The main test can't tell, and that sentence read like a finding.
+2. New: what is left of the leads in the seven categories that had enough finds, with its interval. It includes the bar, so these seven don't settle the question either. Without this, seven of eight could read like a near miss.
+3. The share of step 6 under two readings, as Entry 3 had promised. Neither allows the word favorite, because the leads aren't shown to repeat.
+4. Report only: the line above the title said "One AI's favorites". The registration keeps the word favorite for leads that repeat. The line now says "When AIs disagree on your brand".
+
+**SHA-256 of the files published with this entry**
+
+```
+8a4261b085df9c917abf7a98eb35d4a57188e4b8f1f57593c6fe654a5a67ba19  papers/v0_94/figs/chart_01_left.pdf
+ab7780085873fac786d9db7e1211853a1c3e726296409e730e0aadadee80d27d  papers/v0_94/fill_paper_v0_94.py
+2b7e88e2456f5c9c6173211a3dc76d70e202faa06f95b81e3f6b610e81103b28  papers/v0_94/kit_v0_94.py
+df7f6940c75556193cdec642d79e4cf41e22824c52f804ec33e3e03920852b48  papers/v0_94/other_reading_v0_94.json
+551c945561ee695bb38cb54223b2122684ae2e148fb210f4388d3604617e1b6f  papers/v0_94/provenance.json
+e2df0382ddc2bb554abd1d5573deb4f4949178afb9d95f3ada5db41aded8471f  papers/v0_94/tables_as_tabular.lua
+94d86960cf7a314cc777a15ab064779cdd50596bcc3482cff41dbc58eca00e0c  papers/v0_94/texts_v0_94.py
+73099ef7d7ab5509d94af6bf40a2ba6ccfb0f8009f310778099dc42dc68f8e09  papers/v0_94/v0_94_paper.md
+cd7d733999e24a7806f9b862f85a6d60a499f40e31951184fa42ffeaaf2d899f  papers/v0_94/v0_94_paper.pdf
+a85d1b2be1a343ad8dc2d3ab00a584ad316fdae03231000fae2275c46407686c  papers/v0_94/v0_94_paper_template.md
+5976a8908a676bf3fd1799271f48015b27e753b3ecec845076421abbd14ce442  papers/v0_94/values_v0_94.py
+57173123ef20b1de24d02b9809aeb86e712b11e0c240c78926dd48a9704123ad  scripts/build_charts_v0_94.py
+99c163fdf5712d0ed047163972cab657c8d34f1d6acafafd285bb73a3a8e6e94  scripts/build_paper_v0_94.py
+4fc75a957426d8859159f3dda399eef4fd3090f15e9bcc7d5852dba4842aa101  osf/v94/review/separate_scorer_best_place.py
+22291034a538e895081c7ea90346e0847c659b0a156ab0c0b4c4a9d5290481d9  osf/v94/review/separate_scorer_middle_place.py
+971af0a3b3957ea703cf201c1f84dd3d0835ef57b74d1ba9ffdcb6dbd6a3db05  osf/v94/review/two_readings.py
+```
+
+**SHA-256 of the files of the report and the site entry, not public yet**
+
+```
+db789fbb08abd8dd61fc9cae2c3579f37d2276d9633206780a5d5a4efecc9186  reports/brief_v0_94_content.py
+e6e9b5db8bd6e997e1bf61067ffe344ab9cc57a8c9b64882e5d54cc406ef2ad2  reports/build_brief_v0_94.py
+d93e8feebec74f614a9cdec2230ec3ef88f8cd069bfa840e6d508cb978cdeb14  scripts/site_v0_94.py
+```
+
+If one of these changes before it's published, the change gets its own entry.
+
+**Effect on the question, the rules, the scorers and the result:** none.
