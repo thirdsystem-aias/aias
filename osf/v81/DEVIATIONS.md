@@ -186,3 +186,29 @@ a95741338d5101accefe4142b2bc70ec171db83f1e752c393b2b689c4a8b8be1  site:scripts/d
 ```
 
 **Effect on the verdict:** none.
+
+## Entry 9 (after the result, 2026-12-26): links on the page, and new sums
+
+**What changed.** After Entry 8, three of the site files listed there were changed so that the page can go out:
+
+- `scripts/deepseek/fill.py`: the page's list of files. It links the paper, the registration on GitHub, four files with their own addresses on OSF, and the ZIP of folder v81.
+- `scripts/deepseek/site_entries.py`: the study's card and its data name the paper, with its SHA-256.
+- `boards/DeepSeek.dc.html`: one sentence of the footer, now the same as on most pages of the site.
+
+`content/deepseek-words.json` and `scripts/deepseek/report.py` are as in Entry 8. The report was built again without the draft stamp. No finding, figure, label or caveat changed.
+
+**Where the files are.** The paper says that its files stand in the repository under `osf/v81/`. They are on the branch v0.81.
+
+**SHA-256 of the site files.** They take the place of the sums of the site files in Entry 8. The last two are the page's data and the report.
+
+```
+e7c53e6ae35f314384a81c47735cc2d7e3e4b5a51394eae6889981b0be94fc9c  site:content/deepseek-words.json
+05eb94af034fbaf8ea00b34f2462fd92ac78d2d179fc743134d79f8f9d855657  site:scripts/deepseek/fill.py
+a95741338d5101accefe4142b2bc70ec171db83f1e752c393b2b689c4a8b8be1  site:scripts/deepseek/report.py
+45ad6fdf0190e65cecdd6668b5d87445bcd5aa288832e50525d94defc2521bdb  site:scripts/deepseek/site_entries.py
+47b1196daf8a9ead0b7d3881061b91eec8b95208f58e4f11186e12fb23112ada  site:boards/DeepSeek.dc.html
+6513cb49d319fb08e9211db7b3434af5d5211e2ce54ebda7abd3b8a847fb8e1e  site:content/deepseek.json
+3655de0e179e8bd079eff1b3617a5803f07e46261fa7fbcc760c701d901a9eaf  site:public/files/reports/TS-BR-v0.81-r1.pdf
+```
+
+**Effect on the verdict:** none.
